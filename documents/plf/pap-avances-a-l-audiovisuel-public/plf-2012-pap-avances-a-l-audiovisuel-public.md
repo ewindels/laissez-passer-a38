@@ -535,12 +535,10 @@ Sources des données : France Télévisions et projet de COM 2011-2015.
 <!-- tableau id=p025-t123 pages=25 -->
 Indicateur de suivi 1-1-1 : Part des investissements dans la création consacrés à l’écriture et au développement :
 
-| Unité | 2008 Réalisation | 2009 Réalisation | 2010 Réalisation |
-| --- | --- | --- | --- |
-| % | 2,3 | 2,7 | 2,0 |
+|  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Réalisation |
+| --- | --- | --- | --- | --- |
+| Part des investissements dans la création consacrés à l’écriture et au développement | % | 2,3 | 2,7 | 2,0 |
 <!-- /tableau -->
-
-Part des investissements dans la création consacrés à l’écriture et au développement
 
 Précisions méthodologiques : part des investissements dans la création audiovisuelle française et européenne consacrée aux conventions de développement. Source des données : France Télévisions. Indicateur de suivi 1-1-2 : Part des programmes français dans les programmes de création diffusés :
 
@@ -1836,41 +1834,22 @@ Pour 2011 et 2012, une meilleure visibilité sera offerte aux podcasts grâce à
 <!-- tableau id=p068-t161 pages=68 -->
 (du point de vue du citoyen)
 
-| Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision actualisée | 2012 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| % | 25,8 | 25,5 | ≥ 25,8 | ≥ 25,8 | ≥ 25,8 |
-| % | 10,2 | 10,2 | ≥ 10,2 | ≥ 10,2 | ≥ 10,2 |
-| % | 6,8 | 7,2 | ≥ 7 | ≥ 7 | ≥ 7 |
-| % | 8,8 | 8,4 | ≥ 8,8 | ≥ 8,8 | ≥ 8,8 |
-| % | 0,9 | 0,7 | ≥ 1,5 | ≥ 0,6 | ≥ 1 |
-| % | 2,0 | 2,0 | ≥ 2,2 | ≥ 2,2 | ≥ 2,2 |
-| % | 8,1 | 8,2 | ≥ 8,1 | ≥ 8,1 | ≥ 8,1 |
-| % | 10,9 | 10,6 | ≥ 10,9 | ≥ 10,9 | ≥ 10,9 |
+|  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision actualisée | 2012 Prévision | 2014 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Audience nationale cumulée sur un jour moyen |  |  |  |  |  |  |  |
+| - Radio France | % | 25,8 | 25,5 | ≥ 25,8 | ≥ 25,8 | ≥ 25,8 | ≥ 25,8 |
+| - France Inter | % | 10,2 | 10,2 | ≥ 10,2 | ≥ 10,2 | ≥ 10,2 | ≥ 10,2 |
+| - France Bleu | % | 6,8 | 7,2 | ≥ 7 | ≥ 7 | ≥ 7 | ≥ 7 |
+| - France Info | % | 8,8 | 8,4 | ≥ 8,8 | ≥ 8,8 | ≥ 8,8 | ≥ 8,8 |
+| - Le Mouv’ | % | 0,9 | 0,7 | ≥ 1,5 | ≥ 0,6 | ≥ 1 | ≥ 1,5 |
+| Audience cumulée sur sa zone de diffusion sur un jour moyen |  |  |  |  |  |  |  |
+| - FIP | % | 2,0 | 2,0 | ≥ 2,2 | ≥ 2,2 | ≥ 2,2 | ≥ 2,2 |
+| Audience cumulée sur 3 semaines |  |  |  |  |  |  |  |
+| - France Culture | % | 8,1 | 8,2 | ≥ 8,1 | ≥ 8,1 | ≥ 8,1 | ≥ 8,1 |
+| - France Musique | % | 10,9 | 10,6 | ≥ 10,9 | ≥ 10,9 | ≥ 10,9 | ≥ 10,9 |
 <!-- /tableau -->
 
-2014 Cible
-
-Audience nationale cumulée sur un jour moyen
-
-- Radio France ≥ 25,8
-
-- France Inter ≥ 10,2
-
-- France Bleu ≥ 7
-
-- France Info ≥ 8,8
-
-- Le Mouv’ ≥ 1,5
-
-Audience cumulée sur sa zone de diffusion sur un jour moyen
-
-- FIP ≥ 2,2
-
-Audience cumulée sur 3 semaines
-
-- France Culture ≥ 8,1
-
-- France Musique ≥ 10,9 Précisions méthodologiques
+Précisions méthodologiques
 
 Audience cumulée des antennes de Radio France.
 

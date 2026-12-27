@@ -974,32 +974,12 @@ L’AFT est dépendante pour la bonne exécution de ses opérations des diligenc
 <!-- tableau id=p047-t664 pages=47 -->
 (du point de vue du citoyen)
 
-| Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision actualisée | 2010 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| Nombre d’occurrence s | 0 | 0 | 0 | 0 | 0 |
-| Note entre 1 et 4 | 2 | 2 | 1 | 1 | 1 |
-| Note entre 1 et 4 | 1 | 1 | 1 | 1 | 1 |
+|  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision actualisée | 2010 Prévision | 2010 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Incidents ou infractions au cahier interne de procédures. | Nombre d’occurrences | 0 | 0 | 0 | 0 | 0 | 0 |
+| Notation externe du contrôle interne : Système de contrôle des opérations et des procédures internes | Note entre 1 et 4 | 2 | 2 | 1 | 1 | 1 | 1 |
+| Notation externe du contrôle interne : Organisation comptable et traitement de l’information | Note entre 1 et 4 | 1 | 1 | 1 | 1 | 1 | 1 |
 <!-- /tableau -->
-
-2010 Cible
-
-Incidents ou infractions au cahier interne
-
-0
-
-de procédures.
-
-Notation externe du contrôle interne :
-
-1
-
-Système de contrôle des opérations et des procédures internes
-
-Notation externe du contrôle interne :
-
-1
-
-Organisation comptable et traitement de l’information
 
 <!-- p. 48 -->
 <!-- entete-page: 48 Charge de la dette et trésorerie de l’État (crédits évaluatifs) Programme n° 117 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2010 -->

@@ -495,42 +495,14 @@ Cet objectif est rattaché à l’action n° 05 « Autres régimes ». Il est mi
 <!-- tableau id=p023-t564 pages=23 -->
 (du point de vue du citoyen)
 
-| Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision actualisée | 2011 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| Nombre | 1650 | 1745 | Sans objet | Sans objet | Sans objet |
-| Nombre | 1420 | 1239 | Sans objet | Sans objet | Sans objet |
-| Nombre | 416 | 380 | Sans objet | Sans objet | Sans objet |
-| % | 86 | 71 | 85 | 85 | 85 |
-| % | 29,3 | 30,7 | 30 | 30 | 30 |
+|  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision actualisée | 2011 Prévision | 2013 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Départs en CFA sur la période (a) | Nombre | 1650 | 1745 | Sans objet | Sans objet | Sans objet | Sans objet |
+| Nombre de conducteurs embauchés au titre du CFA (b) | Nombre | 1420 | 1239 | Sans objet | Sans objet | Sans objet | Sans objet |
+| Nombre de jeunes conducteurs embauchés au titre du CFA (c) | Nombre | 416 | 380 | Sans objet | Sans objet | Sans objet | Sans objet |
+| Pourcentage de conducteurs embauchés par rapport au nombre de départs au titre du dispositif de CFA (ratio b/a) | % | 86 | 71 | 85 | 85 | 85 | 85 |
+| Pourcentage de jeunes conducteurs embauchés par rapport au nombre total de conducteurs embauchés au titre du CFA (ration c/b) | % | 29,3 | 30,7 | 30 | 30 | 30 | 30 |
 <!-- /tableau -->
-
-2013 Cible
-
-Départs en CFA sur la période (a) Sans objet
-
-Nombre de conducteurs embauchés au
-
-Sans objet
-
-titre du CFA (b)
-
-Nombre de jeunes conducteurs
-
-Sans objet
-
-embauchés au titre du CFA (c)
-
-Pourcentage de conducteurs embauchés
-
-85
-
-par rapport au nombre de départs au titre du dispositif de CFA (ratio b/a)
-
-Pourcentage de jeunes conducteurs
-
-30
-
-embauchés par rapport au nombre total de conducteurs embauchés au titre du CFA (ration c/b)
 
 Précisions méthodologiques
 

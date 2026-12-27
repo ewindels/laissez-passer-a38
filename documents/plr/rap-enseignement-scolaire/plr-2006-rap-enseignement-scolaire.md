@@ -4496,12 +4496,15 @@ Pour cet objectif majeur du programme, les résultats 2006 n'apparaissent pas à
 
 - Pour les lycées professionnels qui constituent toujours des points où la vigilance s’impose, l’écart entre prévision et réalisation est relativement important (-3 points). On constate cependant que l’écart est de –2 par rapport à la réalisation 2005 et de -0,1 par rapport à 2004. On peut donc souligner globalement une limitation de la hausse des faits de violence dans les LP, avec une prévision d'une baisse de – 5 points, trop forte pour 2006. Ces phénomènes et leurs évolutions, qui font l'objet d'une attention partagée par le responsable de programme et les autorités déconcentrées, conduisent à une poursuite et une amplification de la politique de prévention et de lutte contre la violence engagée en particulier dans un cadre interministériel depuis la signature de la circulaire du 31 août 2006 et à un ciblage des actions sur les zones les plus en difficulté, particulièrement en direction des collèges. OBJECTIF n° 2 : Promouvoir la santé des élèves (du point de vue du citoyen)
 
+## INDICATEUR 2.1 : Proportion d’élèves ayant bénéficié du bilan de santé dans leur 6ème année.
+
 <!-- tableau id=p142-t578 pages=142 -->
-|  |
-| --- |
-| INDICATEUR 2.1 : Proportion d’élèves ayant bénéficié du bilan de santé dans leur 6ème année. |
-| Unité 2004 2005 2006 2006 2006 2010 Réalisation Réalisation Prévision Prévision Réalisation Cible PAP 2006 PAP 2007 PAP 2006 % 70 73,5 75 75 70,9 > 80 INDICATEUR 2.2 : Pourcentage de lycées "non-fumeur". |
+| Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | 2010 Cible PAP 2006 |
+| --- | --- | --- | --- | --- | --- | --- |
+| % | 70 | 73,5 | 75 | 75 | 70,9 | > 80 |
 <!-- /tableau -->
+
+## INDICATEUR 2.2 : Pourcentage de lycées "non-fumeur".
 
 <!-- tableau id=p142-t747 pages=142 -->
 | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | 2010 Cible PAP 2006 |
@@ -7495,63 +7498,17 @@ Commentaires techniques : Source des données : SG-DGRH (*) Pour le second degr�
 <!-- tableau id=p238-t513 pages=238 -->
 INDICATEUR 1.2 : Nombre d’épreuves d’examens et de concours annulées et reportées et effectifs des candidats concernés
 
-| Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation |
-| --- | --- | --- | --- | --- | --- |
-| nombre | nd | 1 | 0 | 0 | 2 |
-| nombre | nd | 12 | 0 | 0 | 97 |
-| nombre | nd | 0 | 0 | 0 | 0 |
-| nombre | nd | 0 | 0 | 0 | 0 |
-| nombre | 0 | 2 | 0 | 0 | 3 |
-| nombre | 0 | 13 245 | 0 | 0 | 17 379 |
-| nombre | 2 | 1 | 0 | 0 | 2 |
-| nombre | 1 915 | 25 | 0 | 0 | 1 279 |
+|  | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | 2006 Cible PAP 2006 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Epreuves du baccalauréat | nombre | nd | 1 | 0 | 0 | 2 | 0 |
+| Effectifs de candidats concernés au baccalauréat | nombre | nd | 12 | 0 | 0 | 97 | 0 |
+| Epreuves des concours enseignants du premier degré | nombre | nd | 0 | 0 | 0 | 0 | 0 |
+| Effectifs de candidats concernés aux concours enseignants du premier degré | nombre | nd | 0 | 0 | 0 | 0 | 0 |
+| Epreuves des concours enseignants du second degré | nombre | 0 | 2 | 0 | 0 | 3 | 0 |
+| Effectifs de candidats concernés aux concours enseignants du second degré | nombre | 0 | 13 245 | 0 | 0 | 17 379 | 0 |
+| Epreuves des concours des personnels administratifs | nombre | 2 | 1 | 0 | 0 | 2 | 0 |
+| Effectifs de candidats concernés aux concours de personnels administratifs | nombre | 1 915 | 25 | 0 | 0 | 1 279 | 0 |
 <!-- /tableau -->
-
-2006 Cible PAP 2006
-
-Epreuves du baccalauréat 0
-
-Effectifs de candidats concernés au
-
-0
-
-baccalauréat
-
-Epreuves des concours enseignants du
-
-0
-
-premier degré
-
-Effectifs de candidats concernés aux
-
-0
-
-concours enseignants du premier degré
-
-Epreuves des concours enseignants du
-
-0
-
-second degré
-
-Effectifs de candidats concernés aux
-
-0
-
-concours enseignants du second degré
-
-Epreuves des concours des personnels
-
-0
-
-administratifs
-
-Effectifs de candidats concernés aux
-
-0
-
-concours de personnels administratifs
 
 Commentaires techniques : Source des données : DGESCO/SG-DGRH Les effectifs de candidats pris en compte sont les effectifs d’inscrits aux épreuves d’admissibilité et les effectifs d’admissibles pour les épreuves d’admission.
 
@@ -7729,61 +7686,34 @@ Commentaires techniques : Sources des données : SG-DAF L’indicateur est const
 <!-- tableau id=p243-t451 pages=243 -->
 INDICATEUR 2.6 : Part des surnombres disciplinaires
 
-| Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation |
-| --- | --- | --- | --- | --- | --- |
-| nombre % |  | 565,97 |  | - |  |
-| + |  | 1,40 |  |  |  |
-| nombre % |  | 34,69 |  | - |  |
-| + |  | 0,12 |  |  |  |
-| nombre % |  | 309,13 |  | - |  |
-| + |  | 4,20 |  |  |  |
-| nombre % |  | 46,02 |  | - |  |
-| + |  | 0,39 |  |  |  |
-| nombre % nombre % nombre % nombre % nombre % nombre % |  | 502,60 |  | - |  |
-| + |  | 1,70 |  |  |  |
-| nombre % nombre % nombre % nombre % |  |  |  | - |  |
-| nombre % |  | 109,92 |  | - |  |
-|  |  | 0,97 |  |  |  |
-| nombre % | 3800 0,99 | 3418 0,89 | <3500 <0,91 | <3500 <0,91 | 3000 |
+|  | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | 2008 Cible PAP 2006 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Lettres | nombre |  | 565,97 |  | - |  |  |
+| + | % |  | 1,40 |  |  |  |  |
+| Anglais | nombre |  | 34,69 |  | - |  |  |
+| + | % |  | 0,12 |  |  |  |  |
+| Allemand | nombre |  | 309,13 |  | - |  |  |
+| + | % |  | 4,20 |  |  |  |  |
+| Espagnol | nombre |  | 46,02 |  | - |  |  |
+| + | % |  | 0,39 |  |  |  |  |
+| Histoire-Géographie | nombre % |  |  |  |  |  |  |
+| Mathématiques | nombre % |  |  |  |  |  |  |
+| Technologie | nombre % |  |  |  |  |  |  |
+| Sciences physiques | nombre % |  |  |  |  |  |  |
+| Sciences et vie de la terre | nombre % |  |  |  |  |  |  |
+| Education physique et sportive | nombre |  | 502,60 |  | - |  |  |
+| + | % |  | 1,70 |  |  |  |  |
+| Documentation | nombre % |  |  |  |  |  |  |
+| Autres disciplines de l’enseignement général et technique | nombre % |  |  |  |  |  |  |
+| Enseignement professionnel | nombre % |  |  |  | - |  |  |
+| Professeurs d’enseignement général de collège | nombre % |  |  |  |  |  |  |
+| Conseillers principaux d’éducation | nombre |  | 109,92 |  | - |  |  |
+| + | % |  | 0,97 |  |  |  |  |
+| Total | nombre | 3800 | 3418 | <3500 | <3500 | 3000 | <2500 |
+| + | % | 0,99 | 0,89 | <0,91 | <0,91 |  | <0,65 |
 <!-- /tableau -->
 
-2008 Cible PAP 2006
-
-Lettres
-
-Anglais
-
-Allemand
-
-Espagnol
-
-Histoire-Géographie
-
-Mathématiques
-
-Technologie
-
-Sciences physiques
-
-Sciences et vie de la terre
-
-Education physique et sportive
-
-Documentation
-
-Autres disciplines de l’enseignement général et technique
-
-Enseignement professionnel
-
-Professeurs d’enseignement général de collège
-
-Conseillers principaux d’éducation
-
-Total
-
-<2500
-
-<0,65 Commentaires techniques : Sources des données : SG-DGRH
+Commentaires techniques : Sources des données : SG-DGRH
 
 <!-- p. 244 -->
 <!-- entete-page: 244 Soutien de la politique de l’éducation nationale Programme n° 214 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2006 -->

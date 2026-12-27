@@ -6839,32 +6839,12 @@ Nota : Les résultats atteints par les autres services météorologiques nationa
 <!-- tableau id=p238-t257 pages=238 -->
 (du point de vue du contribuable)
 
-| Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision actualisée | 2008 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| Indice | 100 | 99,6 | 99,4 | 99,4 | 99,1 |
-| Indice | 100 | 98,8 | 100,4 | 100,4 | 100,4 |
-| Indice | 100 | 125,1 | 104 | 129 | 133 |
+|  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision actualisée | 2008 Prévision | 2008 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Evolution en euros constants du coût de la mission de service public à partir de la référence 2005 (indice 100) | Indice | 100 | 99,6 | 99,4 | 99,4 | 99,1 | 99,1 |
+| Evolution des gains de productivité réalisés sur les produits et services de Météo-France par rapport à la référence 2005 (indice 100) | Indice | 100 | 98,8 | 100,4 | 100,4 | 100,4 | 100,6 |
+| Evolution des gains de productivité réalisés sur les produits et services que Météo-France obtient de ses filiales par rapport à la référence 2005 (indice 100) | Indice | 100 | 125,1 | 104 | 129 | 133 | 106 |
 <!-- /tableau -->
-
-2008 Cible
-
-Evolution en euros constants du coût de la
-
-99,1
-
-mission de service public à partir de la référence 2005 (indice 100)
-
-Evolution des gains de productivité réalisés
-
-100,6
-
-sur les produits et services de Météo-France par rapport à la référence 2005 (indice 100)
-
-Evolution des gains de productivité réalisés
-
-106
-
-sur les produits et services que Météo-France obtient de ses filiales par rapport à la référence 2005 (indice 100)
 
 Précisions méthodologiques : Trois sous-indicateurs évaluent l’évolution de la productivité de Météo-France. Le premier évalue l’évolution en euros constants du coût de la mission de service public de l’établissement, en prenant pour référence l’exercice 2005 et pour inflation l’indice des prix à la consommation hors tabac. Le deuxième évalue l’évolution de la productivité des produits et services vendus par Météo-France en calculant l’évolution par rapport à la référence de 2005 (indice 100) du ratio entre les recettes générées par ces produits et services d’une part et le coût de ces produits et services d’autre part. Le dernier évalue l’évolution de la productivité des produits et services échangés par Météo-France avec ses filiales en calculant l’évolution par rapport à la référence de 2005 (indice 100) de la différence entre les recettes générées par ces produits et services d’une part et le coût de ces produits et services d’autre part. Le terme de filiale est à prendre au sens large en intégrant aussi les sociétés dans lesquelles Météo-France a une participation non majoritaire. Les sociétés concernées par cet indicateur sont les suivantes : Météo-France International, Météorage, Predict Services. Ces différents indicateurs sont issus du compte financier et de la comptabilité analytique de l’établissement.
 
@@ -9756,32 +9736,12 @@ Les zones vulnérables au titre de la pollution par les nitrates couvrent 60 % d
 <!-- tableau id=p335-t144 pages=335 -->
 (du point de vue de l’usager)
 
-| Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision actualisée | 2008 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| % | 73 | 79,6 | 93 | 91 | 94 |
-| % | 81 | nd | 91 | 91 | 91 |
-| % | 83 | nd | 90 | 90 | 90 |
+|  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision actualisée | 2008 Prévision | 2011 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Taux de conformité aux normes européennes en équipement des stations d’épuration : stations en agglomérations de + de 10 000 EH en zones sensibles | % | 73 | 79,6 | 93 | 91 | 94 | 100 |
+| Taux de conformité aux normes européennes en équipement des stations d’épuration : stations en agglomérations de + de 15 000 EH en zones normales | % | 81 | nd | 91 | 91 | 91 | 96 |
+| Taux de conformité aux normes européennes en équipement de stations d’épuration : stations en autres agglomérations de + de 2 000 EH | % | 83 | nd | 90 | 90 | 90 | 95 |
 <!-- /tableau -->
-
-2011 Cible
-
-Taux de conformité aux normes
-
-100
-
-européennes en équipement des stations d’épuration : stations en agglomérations de + de 10 000 EH en zones sensibles
-
-Taux de conformité aux normes
-
-96
-
-européennes en équipement des stations d’épuration : stations en agglomérations de + de 15 000 EH en zones normales
-
-Taux de conformité aux normes
-
-95
-
-européennes en équipement de stations d’épuration : stations en autres agglomérations de + de 2 000 EH
 
 La France a été condamnée le 23 septembre 2004 par la Cour de Justice des Communautés européennes pour retard de mise en conformité des installations d’assainissement soumises à l’échéance du 31/12/1998, ainsi que pour insuffisance de délimitation des zones sensibles. La Commission a engagé en 2005, à l’encontre de la France, la procédure de l’article 228 du traité instituant la Communauté Européenne pour obtenir dans les meilleurs délais le respect total de cette échéance. Les retards importants pourront à terme donner lieu à la condamnation de la France au paiement de très lourdes astreintes. La Commission a également engagé en juillet 2004 contre la France un pré-contentieux portant sur le retard de mise en conformité des agglomérations soumises à l’échéance du 31/12/2000. Cette procédure risque d’aboutir à l’engagement d’un contentieux et, ultérieurement, à une condamnation similaire à celle qui a été prononcée en septembre 2004. L’indicateur « traitement des eaux usées » indique la situation de conformité en termes d’équipement des stations d’épuration en fonction de la taille des agglomérations d’assainissement et de la sensibilité du milieu de rejet. Trois échéances ont été fixées par la directive du 21 mai 1991 relative aux eaux résiduaires urbaines (ERU) : -Échéance 1998 : rejets des stations d'épuration en agglomérations de + 10.000 EH en zones sensibles (EH = équivalent-habitant) -Échéance 2000 : rejets des stations d'épuration en agglomérations de + 15.000 EH en zones normales -Échéance 2005 : toutes les autres agglomérations L’assainissement collectif constitue une compétence des collectivités territoriales (communes et leurs groupements). Néanmoins devant les retards d’application de la directive  « ERU » le MEDAD a été conduit à agir dans ce domaine afin d’assurer dans les meilleurs délais la résorption des retards constatés et d’assurer le suivi de l’avancement des procédures de mise en conformité (dont la France doit rendre régulièrement compte à la Commission européenne). En 2008, l’Office national de l’eau et des milieux aquatiques (ONEMA) sera particulièrement chargé de la solidarité inter-bassins dans le domaine de l‘assainissement, notamment au bénéfice des DOM et COM. Précisions méthodologiques : Les données de la base de données ERU sont généralement réactualisées au cours du premier semestre de l'année N+1. Les premiers résultats de l’année 2006 ne seront connus que dans le courant du dernier trimestre 2007. Dans l’attente de ces résultats, les prévisions pour 2007 ont tenu compte des dernières indications apportées par les services  et celles de 2008 ont été modifiées en fonction des prévisions connues. La cible du sous-indicateur relatif aux stations en agglomérations de plus de 10 000 EH en zones sensibles a été changée car il est prévu d’atteindre 100 % de conformité en 2011 et non plus en 2015. Les cibles affichées pour l’année 2011 pour les stations en agglomérations de plus de 15 000 EH en zones normales et pour les stations en autres agglomérations de plus de 2000 EH sont des cibles intermédiaires, l’atteinte des 100 % de conformité restant prévue pour 2015. -Numérateur = nombre de stations d’épuration conformes ; -Dénominateur = nombre de stations d’épuration. Source : base de données ERU déployée dans les DIREN fin 2003.
 
@@ -12692,42 +12652,14 @@ Source des données : ADEME
 <!-- tableau id=p422-t269 pages=422 -->
 (du point de vue du citoyen)
 
-| Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision actualisée | 2008 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| m2 | 60 390 | 79 000 |  | 97 000 | 146 000 |
-| % | 37 | 31 | 31 | 23 | 51 |
-| tep | 257 550 | 317 000 |  | 435 000 | 510 000 |
-| % | 17 | 23 | 22 | 15 | 19 |
-| % | 35 | 60 | 30 | 30 | 30 |
+|  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision actualisée | 2008 Prévision | 2010 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| a) surface cumulée de capteurs solaires thermiques dans le secteur tertiaire et le secteur collectif due à l’action de l’ADEME | m2 | 60 390 | 79 000 |  | 97 000 | 146 000 | 290 000 |
+| b) évolution annuelle de la surface de capteur solaires thermiques dans le secteur tertiaire et le secteur collectif due à l’action de l’ADEME (entre prévision n et prévision n+1, réalisation n et réalisation n+1) | % | 37 | 31 | 31 | 23 | 51 | 38 |
+| c) quantité d’énergie thermique produite par la consommation de bois dans les chaufferies due à l’action de l’ADEME | tep | 257 550 | 317 000 |  | 435 000 | 510 000 | 590 000 |
+| d) évolution annuelle de la quantité d’énergie thermique produite par la consommation de bois dans les chaufferies due à l’action de l’ADEME (entre prévision n et prévision n+1, réalisation n et réalisation n+1) | % | 17 | 23 | 22 | 15 | 19 | 16 |
+| e) évolution annuelle du nombre de pompes à chaleur, chauffe-eau solaires individuels et appareils à bois bénéficiant du crédits d’impôt ouvert aux particuliers | % | 35 | 60 | 30 | 30 | 30 | 30 |
 <!-- /tableau -->
-
-2010 Cible
-
-a) surface cumulée de capteurs solaires
-
-290 000
-
-thermiques dans le secteur tertiaire et le secteur collectif due à l’action de l’ADEME b) évolution annuelle de la surface de
-
-38
-
-capteur solaires thermiques dans le secteur tertiaire et le secteur collectif due à l’action de l’ADEME (entre prévision n et prévision n+1, réalisation n et réalisation n+1)
-
-c) quantité d’énergie thermique produite
-
-590 000
-
-par la consommation de bois dans les chaufferies due à l’action de l’ADEME d) évolution annuelle de la quantité
-
-16
-
-d’énergie thermique produite par la consommation de bois dans les chaufferies due à l’action de l’ADEME (entre prévision n et prévision n+1, réalisation n et réalisation n+1)
-
-e) évolution annuelle du nombre de
-
-30
-
-pompes à chaleur, chauffe-eau solaires individuels et appareils à bois bénéficiant du crédits d’impôt ouvert aux particuliers
 
 Précisions méthodologiques :
 
@@ -12814,39 +12746,13 @@ Modalités d’interprétation : mesure de la performance du DPSM en termes de p
 <!-- tableau id=p425-t164 pages=425 -->
 (du point de vue du contribuable)
 
-| Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision actualisée | 2008 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| % | 13 | -2.5 | <=13 | < 13 | < 10 |
-| % | 0,2 | 0.17 | <=0,2 | < 0.2 | < 0.2 |
-| mois | 7.5 | 6.5 | <=7 | <7 | < 7 |
-| % | \+14 | \+1.8 | <=+9 | < +9 | < +8 |
+|  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision actualisée | 2008 Prévision | 2010 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Ecart moyen entre les devis et le coût des travaux in fine pour les chantiers achevés dans l’année. | % | 13 | -2.5 | <=13 | < 13 | < 10 | < 10 |
+| Ecart moyen entre le nombre de mois prévus et le nombre de mois constatés pour la réalisation des travaux pour les chantiers achevés dans l’année. | % | 0,2 | 0.17 | <=0,2 | < 0.2 | < 0.2 | 0 |
+| Délai moyen d’indemnisation des expropriés | mois | 7.5 | 6.5 | <=7 | <7 | < 7 | < 7 |
+| Ecart moyen entre l’indemnisation effectivement versée aux expropriés, dans le cadre d’expropriations réglées à l’amiable, et l’estimation des domaines. | % | \+14 | \+1.8 | <=+9 | < +9 | < +8 | < +5 |
 <!-- /tableau -->
-
-2010 Cible
-
-Ecart moyen entre les devis et le coût des
-
-< 10
-
-travaux in fine pour les chantiers achevés dans l’année.
-
-Ecart moyen entre le nombre de mois
-
-0
-
-prévus et le nombre de mois constatés pour la réalisation des travaux pour les chantiers achevés dans l’année.
-
-Délai moyen d’indemnisation des
-
-< 7
-
-expropriés
-
-Ecart moyen entre l’indemnisation
-
-< +5
-
-effectivement versée aux expropriés, dans le cadre d’expropriations réglées à l’amiable, et l’estimation des domaines.
 
 Précisions méthodologiques :
 

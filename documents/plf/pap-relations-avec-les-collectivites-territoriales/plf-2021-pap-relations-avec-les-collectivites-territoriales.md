@@ -1696,26 +1696,12 @@ INDICATEUR : 2.3 – Volumes financiers relatifs consacrés à la péréquation
 <!-- tableau id=p055-t646 pages=55 -->
 indicateur de la mission
 
-| Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2019 | 2020 Prévision actualisée | 2021 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| % | 1,84 | 1,81 | 1,8 | 1,79 | 1,76 |
-| % | 3,2 | 3,43 | 2,8 | 4,49 | 3,9 |
-| % | 1.27 | 1,33 | 1,7 | 1,73 | 2 |
+|  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2019 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Péréquation horizontale communale (en % de la somme des potentiels financiers agrégés) | % | 1,84 | 1,81 | 1,8 | 1,79 | 1,76 | 1,68 |
+| Péréquation horizontale départementale (en % de la somme des potentiels financiers) | % | 3,2 | 3,43 | 2,8 | 4,49 | 3,9 | 4 |
+| Péréquation horizontale régionale (en % de la somme des produits post taxe professionnelle des régions) | % | 1.27 | 1,33 | 1,7 | 1,73 | 2 | 5 |
 <!-- /tableau -->
-
-2023 Cible
-
-Péréquation horizontale communale (en % de la somme des potentiels financiers agrégés)
-
-1,68
-
-Péréquation horizontale départementale (en % de la somme des potentiels financiers)
-
-4
-
-Péréquation horizontale régionale (en % de la somme des produits post taxe professionnelle des régions)
-
-5
 
 <!-- p. 56 -->
 <!-- entete-page: 56 Objectifs et indicateurs de résultats des prélèvements sur recettes Annexes RELATIONS AVEC LES COLLECTIVITÉS TERRITORIALES PLF 2021 -->

@@ -638,38 +638,25 @@ Commentaires techniques : L’échéance de transposition des deux directives 20
 <!-- tableau id=p026-t299 pages=26 -->
 INDICATEUR 3.2 : Nombre de directives restant à  transposer et dont la date de transposition est dépassée.
 
-| Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation |
-| --- | --- | --- | --- | --- | --- |
-| Nombre | 8 | 6 | 1 | 1 | 1 |
-| % | 50 | 55 | 14 | 14 | 14 |
-| Nombre | 1 | 0 | 0 | 0 | 1 |
-| › % | 100 | 0 | 0 | 0 | 14 |
+|  | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | 2008 Cible PAP 2006 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Nombre de directives nécessitant des mesures de transposition de nature législative et dont la date limite de transposition est dépassée | Nombre | 8 | 6 | 1 | 1 | 1 | 0 |
+| Pourcentage | % | 50 | 55 | 14 | 14 | 14 | 0 |
+| Nombre de directives nécessitant des mesures de transposition de nature réglementaire et dont la date limite de transposition est dépassée | Nombre | 1 | 0 | 0 | 0 | 1 | 0 |
+| Pourcentage | › % | 100 | 0 | 0 | 0 | 14 | 0 |
 <!-- /tableau -->
 
-2008 Cible PAP 2006
+Commentaires techniques : La directive 2003-41 IRP Assurance a été transposée avec retard. La partie législative a été transposée le 23 mars 2006, la partie réglementaire les 27 juin et en fin 2006). OBJECTIF n° 4 :  Fournir aux administrations un appui efficace dans la mise en oeuvre de la modernisation de l’Etat (du point de vue de l’usager)
 
-Nombre de directives nécessitant des
-
-0
-
-mesures de transposition de nature législative et dont la date limite de transposition est dépassée
-
-Pourcentage 0
-
-Nombre de directives nécessitant des
-
-0
-
-mesures de transposition de nature réglementaire et dont la date limite de transposition est dépassée
-
-Pourcentage 0 Commentaires techniques : La directive 2003-41 IRP Assurance a été transposée avec retard. La partie législative a été transposée le 23 mars 2006, la partie réglementaire les 27 juin et en fin 2006). OBJECTIF n° 4 :  Fournir aux administrations un appui efficace dans la mise en oeuvre de la modernisation de l’Etat (du point de vue de l’usager)
+### INDICATEUR 4.1 : Pourcentage des personnels d’encadrement de l’Etat estimant que la DRB apporte un appui efficace dans la mise en oeuvre de la réforme budgétaire, à travers ses actions
 
 <!-- tableau id=p026-t522 pages=26 -->
-|  |
-| --- |
-| INDICATEUR 4.1 : Pourcentage des personnels d’encadrement de l’Etat estimant que la DRB apporte un appui efficace dans la mise en oeuvre de la réforme budgétaire, à travers ses actions |
-| Unité 2004 2005 2006 2006 2006 2006 Réalisation Réalisation Prévision Prévision Réalisation Cible PAP 2006 PAP 2007 PAP 2006 % NR 58 60 50 82 60 ANALYSE DES RÉSULTATS |
+| Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | 2006 Cible PAP 2006 |
+| --- | --- | --- | --- | --- | --- | --- |
+| % | NR | 58 | 60 | 50 | 82 | 60 |
 <!-- /tableau -->
+
+### ANALYSE DES RÉSULTATS
 
 La première enquête de satisfaction conduite par la Direction générale de la modernisation de l’État (celle menée en 2005 concernait la direction de la réforme budgétaire, DRB), dans le cadre de la mesure de la performance de la direction, a été réalisée entre le 13 et le 22 décembre 2006 :
 
@@ -2103,12 +2090,15 @@ Commentaires techniques : L’indicateur recouvre le seul délai de traitement i
 
 Dans le PAP 2006, la prévision 2006 avait été estimée à 0,15 puis revue à la hausse dans le PAP 2007 pour une valeur de 0,18. Le résultat définitif de l’année 2006 est 0,11. La progression des transferts dématérialisés et l’effort particulier porté cette année sur cet objectif, expliquent ce résultat très favorable. En 2007 et 2008, les travaux de préparation au changement de nomenclature d’activité économique française (NAF Rév. 2) début janvier 2008 et les enquêtes administratives prévues pour cette opération supplémentaire, mobiliseront les mêmes équipes gestionnaires du répertoire. La cible 2008 initialement fixée à 0,10 dans le PAP 2006 est relevée à 0,15 dans le PAP 2007 pour prendre en compte la nouvelle charge induite. OBJECTIF n° 4 : Améliorer la pertinence des études sectorielles sur l’industrie française (du point de vue du contribuable)
 
+### INDICATEUR 4.1 : Part des études économiques sur l’industrie française consacrées à des problématiques prioritaires
+
 <!-- tableau id=p072-t308 pages=72 -->
-|  |
-| --- |
-| INDICATEUR 4.1 : Part des études économiques sur l’industrie française consacrées à des problématiques prioritaires |
-| Unité 2004 2005 2006 2006 2006 2008 Réalisation Réalisation Prévision Prévision Réalisation Cible PAP 2006 PAP 2007 PAP 2006 % ND 95 95 /// 95,8 97 ANALYSE DES RÉSULTATS |
+| Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | 2008 Cible PAP 2006 |
+| --- | --- | --- | --- | --- | --- | --- |
+| % | ND | 95 | 95 | /// | 95,8 | 97 |
 <!-- /tableau -->
+
+### ANALYSE DES RÉSULTATS
 
 Le résultat indique dans quelle mesure est atteint l’objectif de réaliser des études dans quatre domaines : « économie générale » ; « recherche et développement, innovation, TIC » ; « mondialisation et structures industrielles » ; « études sectorielles ». En 2006, le SESSI parvient à atteindre la cible fixée, malgré un léger retard sur quelques études sectorielles qui conduira à ne les faire paraître qu’en début 2007. Un suivi mensuel a été mis en place, avec des cibles intermédiaires, de façon à pouvoir prendre les mesures correctives en cours d’année. Cet indicateur n’est plus retenu à partir du PAP 2007. OBJECTIF n° 5 :  Alléger la charge de réponse des entreprises aux enquêtes statistiques (du point de vue de l’usager)
 

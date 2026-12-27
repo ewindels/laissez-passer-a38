@@ -1182,44 +1182,16 @@ Les administrations financières s’engagent à améliorer les conditions dans 
 <!-- tableau id=p052-t617 pages=52 -->
 (du point de vue du contribuable)
 
-| Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision actualisée | 2009 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| % | 1,23 | 1,20 | 1,16 | 1,17 | 1,15 |
-| % | 0,81 | 0,80 | 0,79 | 0,78 | 0,77 |
-| % | 1,17 | 1,14 | 1,11 | 1,12 | 1,10 |
-| % | 1,32 | 1,30 | 1,27 | 1,34 | 1,32 |
-| Millions d’€ | 650 | 654 | 660 | 695 | 711 |
-| Millions d’€ | 4 516 | 4 513 | 4 456 | 4 470 | 4 465 |
-| Millions d’€ | 514 | 499 | 488 | 488 | 488 |
+|  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision actualisée | 2009 Prévision | 2011 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Taux d’intervention sur l’impôt (DGFiP)* | % | 1,23 | 1,20 | 1,16 | 1,17 | 1,15 | 1,10 |
+| Taux d’intervention sur les recettes douanières | % | 0,81 | 0,80 | 0,79 | 0,78 | 0,77 | 0,75 |
+| Taux d’intervention global sur les recettes fiscales (DGFiP - DGDDI)* | % | 1,17 | 1,14 | 1,11 | 1,12 | 1,10 | 1,06 |
+| Taux d’intervention sur les produits locaux | % | 1,32 | 1,30 | 1,27 | 1,34 | 1,32 | 1,23 |
+| Coûts de gestion des produits locaux | Millions d’€ | 650 | 654 | 660 | 695 | 711 | 712 |
+| Coûts de gestion des impôts (DGFiP) | Millions d’€ | 4 516 | 4 513 | 4 456 | 4 470 | 4 465 | 4 440 |
+| Coûts de gestion des recettes douanières (DGDDI) | Millions d’€ | 514 | 499 | 488 | 488 | 488 | 483 |
 <!-- /tableau -->
-
-2011 Cible
-
-Taux d’intervention sur l’impôt (DGFiP)* 1,10
-
-Taux d’intervention sur les recettes
-
-0,75
-
-douanières
-
-Taux d’intervention global sur les recettes
-
-1,06
-
-fiscales (DGFiP - DGDDI)*
-
-Taux d’intervention sur les produits locaux 1,23
-
-Coûts de gestion des produits locaux 712
-
-Coûts de gestion des impôts (DGFiP) 4 440
-
-Coûts de gestion des recettes douanières
-
-483
-
-(DGDDI)
 
 <!-- p. 53 -->
 <!-- entete-page: PLF 2009 Gestion fiscale et financière de l’État et du secteur public local OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 156 53 -->
@@ -1239,35 +1211,13 @@ Précisions méthodologiques : * : Les chiffres présentés pour les prévisions
 <!-- tableau id=p053-t638 pages=53 -->
 (du point de vue du contribuable)
 
-| Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision actualisée | 2009 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| % | 0,098 | 0,095 | 0,099 | 0,101 | 0,104 |
-| % | 0,176 | 0,170 | 0,170 | 0,172 | 0,169 |
-| M€ | 248 | 241 | 255 | 256 | 263 |
-| M€ | 594 | 606 | 606,5 | 641 | 657 |
+|  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision actualisée | 2009 Prévision | 2011 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Taux d’intervention sur les dépenses de l’Etat | % | 0,098 | 0,095 | 0,099 | 0,101 | 0,104 | 0,110 |
+| Taux d’intervention sur les dépenses du secteur public local | % | 0,176 | 0,170 | 0,170 | 0,172 | 0,169 | 0,154 |
+| Coût de gestion des dépenses de l’Etat | M€ | 248 | 241 | 255 | 256 | 263 | 278 |
+| Coût de gestion des dépenses du secteur public local | M€ | 594 | 606 | 606,5 | 641 | 657 | 656 |
 <!-- /tableau -->
-
-2011 Cible
-
-Taux d’intervention sur les dépenses de
-
-0,110
-
-l’Etat
-
-Taux d’intervention sur les dépenses du
-
-0,154
-
-secteur public local
-
-Coût de gestion des dépenses de l’Etat 278
-
-Coût de gestion des dépenses du secteur
-
-656
-
-public local
 
 Précisions méthodologiques :
 
@@ -6736,42 +6686,18 @@ La DGDDI, à travers les contrôles qu’elle exerce, veille à l’application 
 <!-- tableau id=p231-t418 pages=231 -->
 (du point de vue du citoyen)
 
-| Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision actualisée | 2009 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| Nombre | 5 300 | 5 644 | 5500 | 5 500 | 5 650 |
-| M€ | 45,9 | 49 | 50 | 50 | 51,5 |
-| M€ | 271,2 | 288 | 320 | 320 | 320 |
-| Nombre | 11 160 | 12 309 | 11500 | 12 000 | 12 500 |
-| Million d’articles | 4 | 4,6 | 4,8 | 4,8 | 5 |
+|  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision actualisée | 2009 Prévision | 2011 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Nombre total de contentieux à enjeu de lutte contre la fraude | Nombre | 5 300 | 5 644 | 5500 | 5 500 | 5 650 | 5 850 |
+| Montant des saisies de tabacs et cigarettes de contrebande | M€ | 45,9 | 49 | 50 | 50 | 51,5 | 54,5 |
+| Montant des saisies de stupéfiants | M€ | 271,2 | 288 | 320 | 320 | 320 | 340 |
+| Nombre de constatations portant sur les tabacs et cigarettes | Nombre | 11 160 | 12 309 | 11500 | 12 000 | 12 500 | 13 000 |
+| Nombre d’articles de contrefaçon saisis | Million d’articles | 4 | 4,6 | 4,8 | 4,8 | 5 | 5,5 |
 <!-- /tableau -->
-
-2011 Cible
-
-Nombre total de contentieux à enjeu de
-
-5 850
-
-lutte contre la fraude
-
-Montant des saisies de tabacs et cigarettes
-
-54,5
-
-de contrebande
-
-Montant des saisies de stupéfiants 340
-
-Nombre de constatations portant sur les tabacs et cigarettes
-
-Nombre d’articles de contrefaçon saisis
-
-5,5
 
 Précisions méthodologiques : L'indicateur retraçant l'évolution des constatations douanières à enjeu est calculé à partir du nombre de dossiers contentieux réalisés dans les secteurs des stupéfiants (saisies de plus de 500 €), des tabacs (saisies de plus de 2 000 €), des contrefaçons (saisies de plus de 100 articles), des manquements à l’obligation déclarative des sommes, titres ou valeurs (montants des quantités reconnues de plus de 37 000 € en cas de transaction et de plus de 250 000 € en cas de procédure judiciaire), des armes de guerre ou de défense (saisies de plus de 2 armes) et des articles saisis dans le cadre de la Convention de Washington sur le commerce international des espèces de faune et de flore sauvage menacées d'extinction (saisies de plus de 50 articles). La valeur des cigarettes et tabacs est obtenue en additionnant les saisies par catégorie et en valorisant la quantité totale. Cet indicateur est disponible trimestriellement et annuellement. La valeur des stupéfiants est obtenue en additionnant les saisies par catégorie homogène (cocaïne, héroïne, cannabis, amphétamines, etc.) et en valorisant la quantité totale à partir d’un barème commun à l’ensemble des services. Cet indicateur est disponible trimestriellement et annuellement. L'indicateur retraçant l'évolution du nombre d'articles de contrefaçon saisis ne comprend pas les contrefaçons de cigarettes et tabacs, qui sont reprises dans les indicateurs portant sur les cigarettes et tabacs. Source des données : système d’information de la DGDDI. OBJECTIF n° 2 : Augmenter la vitesse de passage en douane
 
 La globalisation des échanges internationaux et le développement du cadre institutionnel européen ont considérablement fait évoluer l’environnement de la DGDDI, qui exerce un rôle nouveau dans la défense d’intérêts nationaux. Ainsi, outre son action en matière de politiques tarifaire et commerciale, la DGDDI participe à la démarche collective de renforcement de l’attractivité douanière du territoire national. A cet égard, l’un des principaux axes d’action consiste à intégrer au mieux la fonction douanière dans la logique des flux internationaux de marchandises et dans la stratégie des entreprises du commerce international. Il s’agit en particulier de redéfinir la politique des contrôles, d’en moderniser les méthodes, d’intégrer dans le processus du dédouanement les impératifs de sûreté et de sécurité, ou encore d’alléger les tâches de gestion. Cette démarche prolonge les orientations et réglementations fixées au niveau européen, qui visent à simplifier les procédures douanières et à profiter pleinement des opportunités offertes par les technologies de l’information, dans le cadre du projet communautaire « e-Douane » pour le traitement dématérialisé des opérations de dédouanement et de la compatibilité des systèmes électroniques des douanes européennes. Elle s’inscrit dans la politique de développement de l’administration de service. L’indicateur rend compte du niveau d’incidence directe de l’intervention de la DGDDI sur les flux de marchandises, au moment de leur placement sous un régime douanier. L’objectif est de réduire progressivement ce délai et de tendre vers une harmonisation nationale.
-
-[^13]: 13 000
 
 <!-- p. 232 -->
 <!-- entete-page: 232 Facilitation et sécurisation des échanges Programme n° 302 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2009 -->

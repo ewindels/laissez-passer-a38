@@ -1252,25 +1252,11 @@ Source des données : DGPAAT
 <!-- tableau id=p045-t523 pages=45 -->
 (du point de vue du contribuable)
 
-| Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision mi 2010 | 2010 Réalisation |
-| --- | --- | --- | --- | --- | --- |
-| % | 0,71 | 0,39 | 1,10 | 0,67 | 0,75 |
-| % | 0,31 | 0,01 | 0,11 | 0,33 | 0,00 |
+|  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision mi 2010 | 2010 Réalisation | 2011 Cible PAP 2010 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Montant des pénalités financières (refus d’apurement) relatives aux aides du 1er pilier versées au cours de la campagne communautaire N / Montant des aides versées au titre du 1er pilier au cours de la campagne communautaire N | % | 0,71 | 0,39 | 1,10 | 0,67 | 0,75 | 0,70 |
+| Montant des pénalités financières (refus d’apurement) relatives aux aides du 2nd pilier versées au cours de la campagne communautaire N / Montant des aides versées au titre du 2nd pilier au cours de la campagne N | % | 0,31 | 0,01 | 0,11 | 0,33 | 0,00 | 0,5 |
 <!-- /tableau -->
-
-2011 Cible PAP 2010
-
-Montant des pénalités financières (refus
-
-0,70
-
-d’apurement) relatives aux aides du 1er pilier versées au cours de la campagne communautaire N / Montant des aides versées au titre du 1er pilier au cours de la campagne communautaire N
-
-Montant des pénalités financières (refus
-
-0,5
-
-d’apurement) relatives aux aides du 2nd pilier versées au cours de la campagne communautaire N / Montant des aides versées au titre du 2nd pilier au cours de la campagne N
 
 Commentaires techniques
 

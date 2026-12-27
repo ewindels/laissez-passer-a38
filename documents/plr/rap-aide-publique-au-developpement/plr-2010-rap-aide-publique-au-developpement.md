@@ -2461,25 +2461,11 @@ Aussi, ce sous-indicateur a-t-il été supprimé dans le PAP 2011 et remplacé p
 <!-- tableau id=p075-t148 pages=75 -->
 (du point de vue du citoyen)
 
-| Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision mi 2010 | 2010 Réalisation |
-| --- | --- | --- | --- | --- | --- |
-| % | 79,2 | 79,5 | 80 |  | 79,8 |
-| Nombre | 18 | 20 | 45 |  | 32 |
+|  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision mi 2010 | 2010 Réalisation | 2011 Cible PAP 2010 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Appui aux réformes des systèmes de sécurité : pourcentage d’atteinte des objectifs fixés dans les lettres de missions des assistants techniques (sur un échantillon de pays) | % | 79,2 | 79,5 | 80 |  | 79,8 | 80 |
+| Nombre d’étudiants ou stagiaires ressortissants d’un échantillon de pays, inscrits dans une formation administrative ou financière française (ENA, écoles du Trésor, des impôts et des douanes) ou à l’ENM | Nombre | 18 | 20 | 45 |  | 32 | 45 |
 <!-- /tableau -->
-
-2011 Cible PAP 2010
-
-Appui aux réformes des systèmes de
-
-80
-
-sécurité : pourcentage d’atteinte des objectifs fixés dans les lettres de missions des assistants techniques (sur un échantillon de pays)
-
-Nombre d’étudiants ou stagiaires
-
-45
-
-ressortissants d’un échantillon de pays, inscrits dans une formation administrative ou financière française (ENA, écoles du Trésor, des impôts et des douanes) ou à l’ENM
 
 Commentaires techniques
 
@@ -2752,32 +2738,12 @@ Le nombre des inscrits aux diplômes et tests de français en 2010 est stable pa
 <!-- tableau id=p083-t372 pages=83 -->
 (du point de vue du citoyen)
 
-| Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision mi 2010 | 2010 Réalisation |
-| --- | --- | --- | --- | --- | --- |
-| % | 38 | 60* | 41 |  | 55 |
-| Nombre | 95 765 | 99 119* | 101 169 | 101 900 | 101 900 ** |
-| Nombre | 14 359 | 15 463* | 15 177 | 15 600 | 15 900 ** |
+|  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision mi 2010 | 2010 Réalisation | 2011 Cible PAP 2010 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Pourcentage de bacheliers étrangers issus de l’enseignement français à l’étranger poursuivant leurs études supérieures en France ou dans le cadre de notre coopération universitaire | % | 38 | 60* | 41 |  | 55 | 42 |
+| Nombre d’étudiants étrangers inscrits en master et doctorat dans l’enseignement supérieur français - Ressortissants des pays en développement | Nombre | 95 765 | 99 119* | 101 169 | 101 900 | 101 900 ** | 103 987 |
+| Nombre d’étudiants étrangers inscrits en master et doctorat dans l’enseignement supérieur français - Ressortissants de certains pays émergents (Brésil, Chine, Inde et Mexique) | Nombre | 14 359 | 15 463* | 15 177 | 15 600 | 15 900 ** | 15 604 |
 <!-- /tableau -->
-
-2011 Cible PAP 2010
-
-Pourcentage de bacheliers étrangers issus
-
-42
-
-de l’enseignement français à l’étranger poursuivant leurs études supérieures en France ou dans le cadre de notre coopération universitaire
-
-Nombre d’étudiants étrangers inscrits en
-
-103 987
-
-master et doctorat dans l’enseignement supérieur français - Ressortissants des pays en développement
-
-Nombre d’étudiants étrangers inscrits en
-
-15 604
-
-master et doctorat dans l’enseignement supérieur français - Ressortissants de certains pays émergents (Brésil, Chine, Inde et Mexique)
 
 Commentaires techniques
 

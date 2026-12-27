@@ -1123,63 +1123,17 @@ Commentaires techniques : Source des données : DEPP. La réalisation 2004 n’�
 <!-- tableau id=p038-t459 pages=38 -->
 INDICATEUR 1.2 : Insertion professionnelle des jeunes diplômés trois ans après leur sortie de formation initiale
 
-| Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation |
-| --- | --- | --- | --- | --- | --- |
-| % | 78 |  |  | 81 |  |
-| % | 69 |  |  | 71 |  |
-| % | 63 |  |  | 67 |  |
-| % | 80 |  |  | 83 |  |
-| % | 87 |  |  | 90,7 |  |
-| % | 69 |  |  | 72 |  |
-| % | 83 |  |  | 86,5 |  |
-| % | 81 |  |  | 84,7 |  |
+|  | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | 2010 Cible PAP 2006 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| % des titulaires de L,M et D employés au niveau cadre ou profession intermédiaire (tous types d’emplois, tous domaines: ensemble) | % | 78 |  |  | 81 |  | 88 |
+| % employés en CDI (*) | % | 69 |  |  | 71 |  | 75 |
+| % des titulaires de L employés au niveau cadre ou profession intermédiaire (tous types d’emplois, tous domaines) | % | 63 |  |  | 67 |  | 75 |
+| % des titulaires de M employés au niveau cadre ou profession libérale (tous types d’emplois, tous domaines) | % | 80 |  |  | 83 |  | 90 |
+| % des titualires de D employés au niveau cadre ou profession intermédiaire (tous types d’emplois, tous domaines) | % | 87 |  |  | 90,7 |  | 98 |
+| % des titulaires de L, M et D employés au niveau cadre ou profession intermédiaire (tous types d’emplois, lettres et sciences humaines) | % | 69 |  |  | 72 |  | 78 |
+| % des titulaires de L, M et D employés au niveau cadre ou profession intermédiaire (tous types d’emplois, sciences et techniques) | % | 83 |  |  | 86,5 |  | 94 |
+| % des titulaires de L, M et D employés au niveau cadre ou profession intermédiaire (tous types d’emplois, droit, économie, gestion) | % | 81 |  |  | 84,7 |  | 92 |
 <!-- /tableau -->
-
-2010 Cible PAP 2006
-
-% des titulaires de L,M et D employés au
-
-88
-
-niveau cadre ou profession intermédiaire (tous types d’emplois, tous domaines: ensemble)
-
-% employés en CDI (*) 75
-
-% des titulaires de L employés au niveau
-
-75
-
-cadre ou profession intermédiaire (tous types d’emplois, tous domaines)
-
-% des titulaires de M employés au niveau
-
-90
-
-cadre ou profession libérale (tous types d’emplois, tous domaines)
-
-% des titualires de D employés au niveau
-
-98
-
-cadre ou profession intermédiaire (tous types d’emplois, tous domaines)
-
-% des titulaires de L, M et D employés au
-
-78
-
-niveau cadre ou profession intermédiaire (tous types d’emplois, lettres et sciences humaines)
-
-% des titulaires de L, M et D employés au
-
-94
-
-niveau cadre ou profession intermédiaire (tous types d’emplois, sciences et techniques)
-
-% des titulaires de L, M et D employés au
-
-92
-
-niveau cadre ou profession intermédiaire (tous types d’emplois, droit, économie, gestion)
 
 Commentaires techniques : Source des données : CEREQ / DEPP. Ces données sont renseignées par une enquête triennale. La prochaine enquête aura lieu en 2007 et l’indicateur sera actualisé en avril 2008 pour le RAP 2007.
 
@@ -1210,38 +1164,20 @@ INDICATEUR 2.1 : Pourcentage d’établissements disposant d’un dispositif d�
 <!-- entete-page: 40 Formations supérieures et recherche universitaire Programme n° 150 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2006 -->
 
 <!-- tableau id=p040-t113 pages=40 -->
-| Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation |
-| --- | --- | --- | --- | --- | --- |
-| % |  | 2,9 |  |  | 0 |
-| % |  | 21,2 |  |  | 22,7 |
-| % |  | 63,6 |  |  | 59,1 |
-| % |  | 12,1 |  |  | 18,2 |
-| % |  | 3 |  |  | 0 |
-| % |  | 22,9 |  |  | 13,6 |
-| % |  | 65,7 |  |  | 81,8 |
-| % |  | 8,6 |  |  | 4,5 |
-| % |  | 2,9 |  |  | 0 |
+|  | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | 2010 Cible PAP 2006 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Politique de formation: Cote 3 | % |  | 2,9 |  |  | 0 | 10 |
+| Politique scientifique: Cote 0 | % |  | 21,2 |  |  | 22,7 | 0 |
+| Politique scientifique: Cote 1 | % |  | 63,6 |  |  | 59,1 | 40 |
+| Politique scientifique: Cote 2 | % |  | 12,1 |  |  | 18,2 | 40 |
+| Politique scientifique: Cote 3 | % |  | 3 |  |  | 0 | 20 |
+| Management: Cote 0 | % |  | 22,9 |  |  | 13,6 | 0 |
+| Management: Cote 1 | % |  | 65,7 |  |  | 81,8 | 60 |
+| Management: Cote 2 | % |  | 8,6 |  |  | 4,5 | 30 |
+| Management: Cote 3 | % |  | 2,9 |  |  | 0 | 10 |
 <!-- /tableau -->
 
-2010 Cible PAP 2006
-
-Politique de formation: Cote 3 10
-
-Politique scientifique: Cote 0 0
-
-Politique scientifique: Cote 1 40
-
-Politique scientifique: Cote 2 40
-
-Politique scientifique: Cote 3 20
-
-Management: Cote 0 0
-
-Management: Cote 1 60
-
-Management: Cote 2 30
-
-Management: Cote 3 10 Commentaires techniques : Source des données : DGES. Les données sont collectées lors de la présentation de leur bilan quadriennal par les établissements d’une vague contractuelle. Les données 2005 correspondent au bilan quadriennal des établissements de la vague A (2003-2006). Les données 2006 correspondent au bilan quadriennal des établissements de la vague B (2004 – 2007). Cet indicateur ne sera complet qu’après un cycle de quatre années. Dans le PAP 2007, il a été jugé opportun de rattacher cet indicateur non plus à l’objectif 2 mais à l’objectif 12 «optimiser la gestion des établissements de l’enseignement supérieur et l’évolution du patrimoine immobilier».
+Commentaires techniques : Source des données : DGES. Les données sont collectées lors de la présentation de leur bilan quadriennal par les établissements d’une vague contractuelle. Les données 2005 correspondent au bilan quadriennal des établissements de la vague A (2003-2006). Les données 2006 correspondent au bilan quadriennal des établissements de la vague B (2004 – 2007). Cet indicateur ne sera complet qu’après un cycle de quatre années. Dans le PAP 2007, il a été jugé opportun de rattacher cet indicateur non plus à l’objectif 2 mais à l’objectif 12 «optimiser la gestion des établissements de l’enseignement supérieur et l’évolution du patrimoine immobilier».
 
 ##### INDICATEUR 2.2 : Part des inscrits dans les formations professionnelles courtes STS et IUT parmi les néobacheliers techniques et professionnels poursuivant leurs études dans l’enseignement supérieur.
 
@@ -1533,49 +1469,19 @@ Commentaires techniques : Source des données : DGES. Les données portant sur l
 <!-- tableau id=p048-t385 pages=48 -->
 INDICATEUR 6.2 : Nombre de documents communiqués sur place, prêtés à domicile et téléchargés et taux de demandes satisfaites
 
-| Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation |
-| --- | --- | --- | --- | --- | --- |
-| Nombre | 19.325.631 | 18.456.191 | 20.500.000 | 20 500 000 | 17.700.000 |
-| % | 96 | 98 | 98 | 98 | 98 |
-| Nombre | 4.057.333 | 6.536.202 | 8.300.000 | 8 300 000 | 10.000.000 |
-| % | 28 | 54 | 75 | 75 | 60 |
-| Nombre | 9.462.623 | 13.077.851 | 16.000.000 | 16 000 000 | 18.000.000 |
-| % | 50 | 63,5 | 75 | 75 | 70 |
-| Nombre |  | 15 370 574 |  | 20 000 000 |  |
-| % |  | 21 |  | 60 |  |
+|  | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | 2008 Cible PAP 2006 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Communications et prêts : Nombre de documents | Nombre | 19.325.631 | 18.456.191 | 20.500.000 | 20 500 000 | 17.700.000 | 22.000.000 |
+| % de réponses | % | 96 | 98 | 98 | 98 | 98 | 100 |
+| Bases de données Nombre de documents téléchargés | Nombre | 4.057.333 | 6.536.202 | 8.300.000 | 8 300 000 | 10.000.000 | 15.000.000 |
+| % de réponses | % | 28 | 54 | 75 | 75 | 60 | 90 |
+| Périodiques électroniques Nombre de documents téléchargés | Nombre | 9.462.623 | 13.077.851 | 16.000.000 | 16 000 000 | 18.000.000 | 30.000.000 |
+| % de réponses | % | 50 | 63,5 | 75 | 75 | 70 | 90 |
+| Consultation du site Web (internet) Nombre de documents téléchargés | Nombre |  | 15 370 574 |  | 20 000 000 |  |  |
+| % de réponses | % |  | 21 |  | 60 |  |  |
 <!-- /tableau -->
 
-2008 Cible PAP 2006
-
-Communications et prêts : Nombre de
-
-22.000.000
-
-documents
-
-% de réponses 100
-
-Bases de données Nombre de documents
-
-15.000.000
-
-téléchargés
-
-% de réponses 90
-
-Périodiques électroniques Nombre de
-
-30.000.000
-
-documents téléchargés
-
-% de réponses 90
-
-Consultation du site Web (internet)
-
-Nombre de documents téléchargés
-
-% de réponses Commentaires techniques : Source des données : DGES. Les données portant sur la réalisation 2006 sont des données provisoires. Elles résultent de l’enquête statistique annuelle des bibliothèques universitaires qui débute au mois de mars pour l’année n-1. Elles ne pourront être consolidées que dans le RAP 2007. Ceci explique les écarts des taux de réponse entre la prévision 2006 et la réalisation 2006, ce chiffre n’étant pas définitif. ANALYSE DES RÉSULTATS
+Commentaires techniques : Source des données : DGES. Les données portant sur la réalisation 2006 sont des données provisoires. Elles résultent de l’enquête statistique annuelle des bibliothèques universitaires qui débute au mois de mars pour l’année n-1. Elles ne pourront être consolidées que dans le RAP 2007. Ceci explique les écarts des taux de réponse entre la prévision 2006 et la réalisation 2006, ce chiffre n’étant pas définitif. ANALYSE DES RÉSULTATS
 
 L’objectif d’améliorer l’accès aux ressources documentaires pour la formation et la recherche progresse continuellement grâce aux diverses actions engagées pour atteindre cet objectif :
 
@@ -1649,32 +1555,12 @@ INDICATEUR 7.2 : Reconnaissance scientifique des opérateurs du programme. Cet i
 <!-- tableau id=p051-t199 pages=51 -->
 INDICATEUR 8.1 : Réactivité scientifique thématique des opérateurs du programme
 
-| Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation |
-| --- | --- | --- | --- | --- | --- |
-| % | 67 |  |  | 65,3 |  |
-| % | 8 |  |  | 8,3 |  |
-| % | 2,8 |  |  | 2,7 à 3 |  |
+|  | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | 2009 Cible PAP 2006 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Part des publications de référence internationale des opérateurs du programme dans les domaines scientifiques définis comme prioritaires en référence française | % | 67 |  |  | 65,3 |  | 65,3 |
+| Part des publications de référence internationale des opérateurs du programme dans les domaines scientifiques définis comme prioritaires en référence européenne (UE25) | % | 8 |  |  | 8,3 |  | 8,5 |
+| Part des publications de référence internationale des opérateurs du programme dans les domaines scientifiques définis comme prioritaires en référence mondiale | % | 2,8 |  |  | 2,7 à 3 |  | 2,5 à 3 |
 <!-- /tableau -->
-
-2009 Cible PAP 2006
-
-Part des publications de référence
-
-65,3
-
-internationale des opérateurs du programme dans les domaines scientifiques définis comme prioritaires en référence française
-
-Part des publications de référence
-
-8,5
-
-internationale des opérateurs du programme dans les domaines scientifiques définis comme prioritaires en référence européenne (UE25)
-
-Part des publications de référence
-
-2,5 à 3
-
-internationale des opérateurs du programme dans les domaines scientifiques définis comme prioritaires en référence mondiale
 
 Commentaires techniques : Source des données : Thomson scientific institute for scientific information - OST. Cet indicateur est un indicateur qu’il n’est pas pertinent de mesurer de manière infra-annuelle et dont le cycle de renseignement est lui-même annualisé selon les contraintes suivantes :
 
@@ -1742,25 +1628,11 @@ INDICATEUR 9.3 : Intensité du partenariat avec les entreprises. Si la part des 
 <!-- tableau id=p053-t542 pages=53 -->
 INDICATEUR 10.1 : Attractivité des opérateurs du programme
 
-| Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation |
-| --- | --- | --- | --- | --- | --- |
-| % | 6,7 |  |  | 6,8 |  |
-| % | 3,9 |  |  | 2,5 |  |
+|  | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | 2008 Cible PAP 2006 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Proportion d’étrangers parmi les chercheurs, enseignants chercheurs, post-doctorants et ingénieurs de recherche rémunérés par l’Etat à partir du programme ou par les opérateurs du programme. | % | 6,7 |  |  | 6,8 |  | 8 |
+| Proportion d’étrangers de l’Union Européenne (UE 25) parmi les chercheurs, enseignants chercheurs, post-doctorants et ingénieurs de recherche rémunérés par l’Etat à partir du programme ou par les opérateurs du programme. | % | 3,9 |  |  | 2,5 |  | 3 |
 <!-- /tableau -->
-
-2008 Cible PAP 2006
-
-Proportion d’étrangers parmi les
-
-8
-
-chercheurs, enseignants chercheurs, post-doctorants et ingénieurs de recherche rémunérés par l’Etat à partir du programme ou par les opérateurs du programme.
-
-Proportion d’étrangers de l’Union
-
-3
-
-Européenne (UE 25) parmi les chercheurs, enseignants chercheurs, post-doctorants et ingénieurs de recherche rémunérés par l’Etat à partir du programme ou par les opérateurs du programme.
 
 Commentaires techniques : Source des données : DEPP. La DEPP, qui produit cet indicateur, n’est pas en mesure de fournir les données 2005 et 2006. En effet, les données de cet indicateur sont disponibles en juillet n+2 pour l’année n. Les dernières données disponibles à ce jour sont donc les données 2004. La réalisation 2005 sera renseignée dans le PAP 2008. Le calendrier de livraison des données sera avancé pour permettre de renseigner pour le RAP 2008 la réalisation 2007 consolidée. Les cibles 2008 ont été revues dans le PAP 2007 :
 
@@ -4559,37 +4431,15 @@ Commentaires techniques : Source des données : DEPP Un nouveau mode de présent
 <!-- tableau id=p133-t154 pages=133 -->
 INDICATEUR 1.3 : Taux de réussite des boursiers.
 
-| Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation |
-| --- | --- | --- | --- | --- | --- |
-| Points |  |  |  |  |  |
-| % |  |  |  |  |  |
-| % |  |  |  |  |  |
-| Points |  |  |  |  |  |
-| % |  |  |  |  |  |
-| % |  |  |  |  |  |
+|  | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | Cible PAP 2006 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| (1)Ecart de taux de réussite en Licence | Points |  |  |  |  |  |  |
+| (1a)Taux de réussite des boursiers en Licence | % |  |  |  |  |  |  |
+| (1b)Taux de réussite des non boursiers en Licence | % |  |  |  |  |  |  |
+| (2)Ecart de taux de réussite en Master | Points |  |  |  |  |  |  |
+| (2a)Taux de réussite des boursiers en Master | % |  |  |  |  |  |  |
+| (2b)Taux de réussite des non boursiers en Master | % |  |  |  |  |  |  |
 <!-- /tableau -->
-
-Cible PAP 2006
-
-(1)Ecart de taux de réussite en Licence
-
-(1a)Taux de réussite des boursiers en
-
-Licence
-
-(1b)Taux de réussite des non boursiers en
-
-Licence
-
-(2)Ecart de taux de réussite en Master
-
-(2a)Taux de réussite des boursiers en
-
-Master
-
-(2b)Taux de réussite des non boursiers en
-
-Master
 
 Commentaires techniques : Source des données : DEPP Indicateur en cours de construction. Comme mentionné dans le PAP 2006, cet indicateur ne pourra être renseigné que dans le PAP 2009.
 
@@ -4721,39 +4571,13 @@ Lors de l’élaboration du PAP 2007, il est apparu nécessaire de remplacer l�
 <!-- tableau id=p137-t199 pages=137 -->
 INDICATEUR 4.1 : Taux de participation étudiante aux élections universitaires (universités, CROUS, …).
 
-| Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation |
-| --- | --- | --- | --- | --- | --- |
-| % | 8,25 |  | 11 | 11 | 4,45 |
-| % | 13,85 |  | 14,5 | 14,5 |  |
-| % | 7,31 |  | 7,7 | 7,7 |  |
-| % | 13,89 |  | 14,6 | 14,6 |  |
+|  | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | 2010 Cible PAP 2006 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Taux de participation étudiante aux élections des CROUS (1) | % | 8,25 |  | 11 | 11 | 4,45 | 15 |
+| Taux de participation, au plan national, dans les conseils d’universités: Conseil d’administration (CA) (2) | % | 13,85 |  | 14,5 | 14,5 |  | 18 |
+| Taux de participation, au plan national, dans les conseils d’universités: Conseil scientifique (CS)(2) | % | 7,31 |  | 7,7 | 7,7 |  | 10 |
+| Taux de participation, au plan national, dans les conseils d’universités: Conseil des études et de la vie universitaire (CEVU) (2) | % | 13,89 |  | 14,6 | 14,6 |  | 18 |
 <!-- /tableau -->
-
-2010 Cible PAP 2006
-
-Taux de participation étudiante aux
-
-15
-
-élections des CROUS (1)
-
-Taux de participation, au plan national,
-
-18
-
-dans les conseils d’universités: Conseil d’administration (CA) (2)
-
-Taux de participation, au plan national,
-
-10
-
-dans les conseils d’universités: Conseil scientifique (CS)(2)
-
-Taux de participation, au plan national,
-
-18
-
-dans les conseils d’universités: Conseil des études et de la vie universitaire (CEVU) (2)
 
 Commentaires techniques : Source des données : CNOUS / DGES. L’étude déterminant le taux de participation des étudiants en 2005 et 2006 aux élections des CA, CS et CEVU devra être engagée en 2007, ce qui explique une absence de résultat en 2005 et 2006 sur ces trois catégories. ANALYSE DES RÉSULTATS
 
@@ -6101,25 +5925,11 @@ Commentaires techniques : Rappel du réalisé 2003 :
 <!-- tableau id=p183-t307 pages=183 -->
 INDICATEUR 3.3 : Intensité du partenariat avec les entreprises.
 
-| Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation |
-| --- | --- | --- | --- | --- | --- |
-| % | 1.6 |  |  | 2.0 |  |
-| % | 9.7 |  |  | 9.9 |  |
+|  | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | 2008 Cible PAP 2006 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Part des contrats de recherche passés avec des entreprises publiques ou privées, françaises ou étrangères, dans les ressources recherche totales des opérateurs du programme (EPST) | % | 1.6 |  |  | 2.0 |  | 3 |
+| Part des contrats de recherche passés avec des entreprises, publiques ou privées, françaises ou étrangères, dans les ressources recherche totales des opérateurs du programme (autres établissements) | % | 9.7 |  |  | 9.9 |  | 10 |
 <!-- /tableau -->
-
-2008 Cible PAP 2006
-
-Part des contrats de recherche passés
-
-3
-
-avec des entreprises publiques ou privées, françaises ou étrangères, dans les ressources recherche totales des opérateurs du programme (EPST)
-
-Part des contrats de recherche passés
-
-10
-
-avec des entreprises, publiques ou privées, françaises ou étrangères, dans les ressources recherche totales des opérateurs du programme (autres établissements)
 
 Commentaires techniques : Rappel du réalisé 2003 :
 
@@ -7895,46 +7705,14 @@ En 2004, la part des opérateurs dans les publications françaises a progressé 
 <!-- tableau id=p244-t422 pages=244 -->
 INDICATEUR 2.1 : Efficacité de la politique de valorisation exprimée par
 
-| Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation |
-| --- | --- | --- | --- | --- | --- |
-| % | 0,2 | 0,2 | 0,2 | 0,2 |  |
-| % | 0,2 | 0,3 | 0,2 | 0,2 |  |
-| % | 0,2 | n.d. | n.d. | 0,2 | n.d. |
-| % | 0,03 | 0,05 | 0,03 | 0,03 |  |
-| Nombre | 77 | 96 | 91 | 91 | 99 |
+|  | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | 2008 Cible PAP 2006 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Part des opérateurs du programme dans les brevets déposés à l’INPI par des déposants français | % | 0,2 | 0,2 | 0,2 | 0,2 |  | 0,22 |
+| Part des opérateurs du programme dans les brevets déposés à l’OEB par des déposants français | % | 0,2 | 0,3 | 0,2 | 0,2 |  | 0,22 |
+| Part des opérateurs du programme dans les brevets déposés à l’INPI par des déposants européens | % | 0,2 | n.d. | n.d. | 0,2 | n.d. | n.d. |
+| Part des opérateurs du programme dans les brevets déposés à l’OEB par des déposants européens | % | 0,03 | 0,05 | 0,03 | 0,03 |  | 0,03 |
+| Nombre de brevets, certificats d’obtention végétale et logiciels déposés par les opérateurs du programme | Nombre | 77 | 96 | 91 | 91 | 99 | 100 |
 <!-- /tableau -->
-
-2008 Cible PAP 2006
-
-Part des opérateurs du programme dans
-
-0,22
-
-les brevets déposés à l’INPI par des déposants français
-
-Part des opérateurs du programme dans
-
-0,22
-
-les brevets déposés à l’OEB par des déposants français
-
-Part des opérateurs du programme dans
-
-n.d.
-
-les brevets déposés à l’INPI par des déposants européens
-
-Part des opérateurs du programme dans
-
-0,03
-
-les brevets déposés à l’OEB par des déposants européens
-
-Nombre de brevets, certificats d’obtention
-
-100
-
-végétale et logiciels déposés par les opérateurs du programme
 
 Commentaires techniques : L’indicateur « Part des opérateurs du programme dans les brevets déposés à l’INPI par des déposants européens » a été supprimé à partir du PLF 2007 car sans signification, et n’est donc pas renseigné ici. La valeur pour 2005 des parts de brevets à l’INPI et à l’OEB est la valeur provisoire 2005 qui a été fournie par l'OST pour le PAP 2007. La logique du PAP dans laquelle l'OST s'est inscrit à la demande du niveau ministériel, fait qu'au moment de la préparation du RAP 2006, il n’a pu procurer que les valeurs provisoires de 2005 alors que la logique du RAP voudrait qu'au 1er trimestre de l'année N soient renseignées les valeurs définitives de N-1. Le ministère examine donc avec l'OST la possibilité de revoir l'organisation de son cycle annuel de production dans une logique non plus de PAP mais de RAP, plus conforme au demeurant à la nature de ces indicateurs.
 
@@ -11087,25 +10865,13 @@ INDICATEUR 4.1 : Pourcentage des doctorants allocataires soutenant leur thèse e
 <!-- entete-page: 348 Orientation et pilotage de la recherche Programme n° 172 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2006 -->
 
 <!-- tableau id=p348-t113 pages=348 -->
-| Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation |
-| --- | --- | --- | --- | --- | --- |
-| % | n.d. |  |  |  |  |
-| % | 37 | (estimation) 39,4 |  |  |  |
-| % | n.d. |  |  |  |  |
-| % | n.d. |  |  |  |  |
+|  | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | 2010 Cible PAP 2006 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Ecart entre doctorants allocataires et non allocataires (a-b) | % | n.d. |  |  |  |  |  |
+| Pourcentage de doctorants CIFRE soutenant leur thèse en 3 ans au plus (c) | % | 37 | (estimation) 39,4 |  |  |  |  |
+| Pourcentage de doctorants non CIFRE soutenant leur thèse en 3 ans au plus (d) | % | n.d. |  |  |  |  |  |
+| Ecart entre doctorants CIFRE et non CIFRE (c-d) | % | n.d. |  |  |  |  |  |
 <!-- /tableau -->
-
-2010 Cible PAP 2006
-
-Ecart entre doctorants allocataires et non allocataires (a-b)
-
-Pourcentage de doctorants CIFRE soutenant leur thèse en 3 ans au plus (c)
-
-Pourcentage de doctorants non CIFRE soutenant leur thèse en 3 ans au plus (d)
-
-Ecart entre doctorants CIFRE et non
-
-CIFRE (c-d)
 
 Commentaires techniques : La réalisation 2006 de cet indicateur n’est pas encore finalisée, même pour les conventions CIFRE. Elle ne le sera qu’en fin d’année 2007, il faut en effet disposer de l’ensemble des thèses soutenues jusqu’en mars 2007 compris. Une première estimation de l’indicateur CIFRE pour 2005, est de 39,4 %. Il correspond aux thèses soutenues jusqu’en mars 2006. L’ANRT doit confirmer cette estimation dans les semaines qui viennent après enquête auprès des docteurs CIFRE.
 
@@ -11114,26 +10880,12 @@ Commentaires techniques : La réalisation 2006 de cet indicateur n’est pas enc
 <!-- tableau id=p348-t354 pages=348 -->
 INDICATEUR 4.2 : Indicateur d’insertion professionnelle.
 
-| Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation |
-| --- | --- | --- | --- | --- | --- |
-| % | 90,8 |  |  |  |  |
-| % | 93,8 |  |  | 93 | 93 |
-| % | (*) |  |  |  |  |
+|  | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | 2008 Cible PAP 2006 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Proportion de docteurs allocataires insérés professionnellement (CDI+CDD) trois ans après leur thèse | % | 90,8 |  |  |  |  | 93 |
+| proportion de docteurs CIFRE insérés professionnellement (CDD+CDI) trois ans après leur thèse | % | 93,8 |  |  | 93 | 93 | 95 |
+| Proportion de techniciens CORTECHS (conventions de formation par la recherche des techniciens supérieurs) insérés professionnellement (CDI+CDD) 6 mois après la fin de la convention ANVAR/entreprise | % | (*) |  |  |  |  |  |
 <!-- /tableau -->
-
-2008 Cible PAP 2006
-
-Proportion de docteurs allocataires insérés
-
-93
-
-professionnellement (CDI+CDD) trois ans après leur thèse proportion de docteurs CIFRE insérés
-
-95
-
-professionnellement (CDD+CDI) trois ans après leur thèse
-
-Proportion de techniciens CORTECHS (conventions de formation par la recherche des techniciens supérieurs) insérés professionnellement (CDI+CDD) 6 mois après la fin de la convention ANVAR/entreprise
 
 Commentaires techniques : Le CEREQ ne produit son enquête « génération » que tous les trois ans ; le dernier indicateur connu fourni par le CEREQ est celui de 2004 ; celui de 2005 est inconnu ; pour obtenir le résultat 2006, la DGRI a commandé une enquête spécifique à l’IREDU (d’un coût total de 90 k€), qui a utilisé rigoureusement la même méthodologie que le CEREQ afin d’assurer la comparabilité. ANALYSE DES RÉSULTATS
 
@@ -12363,26 +12115,12 @@ ACTION n° 05 : Pilotage du programme et recherche partenariale en appui aux pol
 ##### INDICATEUR 1.1 : PRODUCTION SCIENTIFIQUE DES ETABLISSEMENTS DU PROGRAMME (instituts de recherche : INERIS, IRSN)
 
 <!-- tableau id=p391-t286 pages=391 -->
-| Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation |
-| --- | --- | --- | --- | --- | --- |
-| % | 0.234 | n.d. |  | 0.234 | n.d. |
-| % | 0.031 | n.d. |  | 0.031 | n.d. |
-| % | 0.010 | n.d. |  | 0.010 | n.d. |
+|  | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | 2009 Cible PAP 2006 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| PART DES PUBLICATIONS DE RÉFÉRENCE INTERNATIONALE DES ÉTABLISSEMENTS DU PROGRAMME DANS LA PRODUCTION SCIENTIFIQUE FRANÇAISE | % | 0.234 | n.d. |  | 0.234 | n.d. |  |
+| PART DES PUBLICATIONS DE RÉFÉRENCE INTERNATIONALE DES ÉTABLISSEMENTS DU PROGRAMME DANS LA PRODUCTION SCIENTIFIQUE EUROPÉENNE (UE 25) | % | 0.031 | n.d. |  | 0.031 | n.d. |  |
+| PART DES PUBLICATIONS DE RÉFÉRENCE INTERNATIONALE DES ÉTABLISSEMENTS DU PROGRAMME DANS LA PRODUCTION SCIENTIFIQUE MONDIALE | % | 0.010 | n.d. |  | 0.010 | n.d. |  |
 <!-- /tableau -->
-
-2009 Cible PAP 2006
-
-PART DES PUBLICATIONS DE
-
-RÉFÉRENCE INTERNATIONALE DES ÉTABLISSEMENTS DU PROGRAMME DANS LA PRODUCTION SCIENTIFIQUE FRANÇAISE
-
-PART DES PUBLICATIONS DE
-
-RÉFÉRENCE INTERNATIONALE DES ÉTABLISSEMENTS DU PROGRAMME DANS LA PRODUCTION SCIENTIFIQUE EUROPÉENNE (UE 25)
-
-PART DES PUBLICATIONS DE
-
-RÉFÉRENCE INTERNATIONALE DES ÉTABLISSEMENTS DU PROGRAMME DANS LA PRODUCTION SCIENTIFIQUE MONDIALE
 
 Commentaires techniques : Les trois sous-indicateurs sont harmonisés avec les autres programmes de la mission « recherche et enseignement supérieur ». Ils permettent de mesurer la part des publications de niveau international des opérateurs du programme au niveau de la France, de l’Union européenne et du monde. Les chiffres donnés en 2006, correspondent à l’année 2004 et sont provisoires car fondés sur des données incomplètes. Pour des raisons techniques, d’actualisation des bases de données, l’OST ne peut fournir ces indicateurs qu’une seule fois par an en juin. Les chiffres définitifs de l’année 2004 ainsi que les chiffres provisoires pour l’année 2005 ne seront connus qu’à cette date. Afin de fournir un élément de comparaison, les chiffres 2003 sont rappelés ci-dessous :
 
@@ -13586,39 +13324,13 @@ Il n’y a pas de valeur réalisée en 2006 dans la mesure où le contrat d’ob
 <!-- tableau id=p433-t416 pages=433 -->
 INDICATEUR 3.1 : Mesure de la qualité des travaux du CEA et de l’IFP et de leur impact auprès des industriels.
 
-| Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation |
-| --- | --- | --- | --- | --- | --- |
-| Nombre | 29 | 39 | 52 | 40 | 41 |
-| nombre | 18 | 17 | 24 | 19 | 39 |
-| % | 0 | 0 | 3 | 2,5 | 2,4 |
-| % | 0 | 0 | 3 | 5 | 15 |
+|  | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | 2010 Cible PAP 2006 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Nombre de brevets CEA déposés dans le domaine des NTE | Nombre | 29 | 39 | 52 | 40 | 41 | 60 |
+| Nombre de brevets IFP déposés dans le domaine des NTE | nombre | 18 | 17 | 24 | 19 | 39 | 35 |
+| Nombre de brevets CEA dans le domaine des NTE faisant l’objet d’accord de licences d’exploitation ou de cession, rapporté au nombre de brevets déposés | % | 0 | 0 | 3 | 2,5 | 2,4 | 10 |
+| Nombre de brevets IFP dans le domaine des NTE faisant l’objet d’accord de licences d’exploitation ou de cession, rapporté au nombre de brevets déposés | % | 0 | 0 | 3 | 5 | 15 | 20 |
 <!-- /tableau -->
-
-2010 Cible PAP 2006
-
-Nombre de brevets CEA déposés dans le
-
-60
-
-domaine des NTE
-
-Nombre de brevets IFP déposés dans le
-
-35
-
-domaine des NTE
-
-Nombre de brevets CEA dans le domaine
-
-10
-
-des NTE faisant l’objet d’accord de licences d’exploitation ou de cession, rapporté au nombre de brevets déposés
-
-Nombre de brevets IFP dans le domaine
-
-20
-
-des NTE faisant l’objet d’accord de licences d’exploitation ou de cession, rapporté au nombre de brevets déposés
 
 Commentaires techniques : Les brevets représentent les brevets en premier dépôt, dits « prioritaires », sans considération de leurs éventuelles extensions ultérieures à d’autres pays pour le CEA, uniquement en France pour l’IFP. Sont pris en compte au numérateur tous les brevets ayant fait dans l’année l’objet d’accords de licence d’exploitation ou de licence d’exploitation ou de cession, à titre onéreux ou gratuit (les brevets ayant fait l’objet de plusieurs accords sont comptés pour autant d’accords). Le dénominateur est constitué par le nombre de brevets déposés dans l’année. Les séries de valeurs CEA et IFP ont été recalculées dans le PAP 2007 pour tenir compte d’une évolution du périmètre des NTE dans les deux établissements. Au CEA, le périmètre de calcul du nombre de brevets du segment NTE a été réajusté entre le PLF 2006 et le PLF 2007 pour mieux prendre en compte les brevets exclusivement financés sur le programme. Le nombre de brevets indiqué dans le PAP 2006 prenait en compte des brevets déposés par des unités travaillant à la fois sur les NTE et sur d’autres domaines connexes. A l’IFP, les "véhicules hybrides" ont été retirés du périmètre. Le périmètre d'activités NTE correspond aux priorités stratégiques n°4 et 5 du Contrat d'Objectifs Etat-IFP 2006-2010, signé le 13 février 2007. Il recouvre, en particulier, d'une part l'ensemble des activités de R&D conduites dans les domaines des biocarburants, de la transformation des énergies fossiles hors pétrole (gaz naturel et charbon) en carburants liquides et de la production d'hydrogène et, d'autre part, les recherches liées au captage et stockage du CO2. Les valeurs indiquées correspondent au périmètre de l’indicateur du PAP 2007 (sauf pour les valeurs du PAP 2006 relatives à la prévision 2006 et à la cible).
 
@@ -13636,20 +13348,12 @@ INDICATEUR 3.2 : Mesure de l’effet de levier des crédits incitatifs alloués 
 Commentaires techniques : Cet indicateur a été reformulé dans le PAP 2007 en « Mesure de l’incitation à la recherche industrielle sur les NTE et l’URE : participation des industriels au financement des projets de recherche financés sur fonds publics par l’ADEME, le CEA et l’IFP » (fonds privés sur financement total public et privé). Son mode de calcul a été modifié. Les chiffres indiqués ci-après correspondent à la nouvelle définition.
 
 <!-- tableau id=p434-t322 pages=434 -->
-| Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP2006 | 2006 Prévision PAP2007 | 2006 Réalisation |
-| --- | --- | --- | --- | --- | --- |
-| % | 50 | 52 | _ | 55 | 57 |
-| % | 17,2 | 8,7 | _ | 5,1 | 12,6 |
-| % | ND | ND | _ | 5 | 4,7 |
+|  | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP2006 | 2006 Prévision PAP2007 | 2006 Réalisation | 2010 Cible PAP2007 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| ADEME | % | 50 | 52 | _ | 55 | 57 | 66 |
+| CEA | % | 17,2 | 8,7 | _ | 5,1 | 12,6 | 7 |
+| IFP | % | ND | ND | _ | 5 | 4,7 | 7 |
 <!-- /tableau -->
-
-2010 Cible PAP2007
-
-ADEME 66
-
-CEA 7
-
-IFP 7
 
 CEA : le ratio se calcule de la façon suivante : recettes externes des industriels / dépenses du segment NTE. Pour le CEA, est retenu le montant de la subvention de l’Etat au CEA affectée aux NTE, à travers ce programme et le programme 191 « Recherche duale ». Un indicateur spécifique au programme « Recherche dans le domaine de l’énergie » ne peut être isolé car il n’est pas possible d’évaluer au numérateur le montant du financement privé issu des seuls crédits de ce programme. Ces derniers étant majoritaires, l’action du programme exerce toutefois une influence prépondérante sur la valeur de l’indicateur. IFP : le numérateur est la somme des produits générés par les prestations et les travaux de recherche collaborative réalisés par l'IFP pour des industriels dans le domaine des NTE (hors redevances et dividendes), le dénominateur étant la somme de ces produits avec la dotation budgétaire associée aux NTE. On notera que le calcul a légèrement évolué depuis le PAP 2007, le dénominateur excluant désormais les fonds propres de l’IFP affectés aux NTE, ces derniers ne sont en effet pas considérés comme représentatifs de choix de financement des industriels en raison du statut de l’IFP opérateur de l’Etat. Pour l’IFP cet indicateur est calculable depuis l’exercice 2006 car auparavant les NTE ne constituaient pas un objectif fixé par l’Etat et aucune dotation budgétaire n’était allouée sur ce segment. Pour l’IFP et l’ADEME, le montant des fonds publics pris en compte au dénominateur est celui du programme, à l’exclusion de toute autre source de financement public (ANR, union européenne, etc.) ANALYSE DES RÉSULTATS
 
@@ -13692,32 +13396,12 @@ Indicateur 4.1 : l’objectif 2006 a été atteint notamment grâce aux excellen
 <!-- tableau id=p436-t537 pages=436 -->
 INDICATEUR 5.1 : Mesure de l’efficience de la recherche.
 
-| Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation |
-| --- | --- | --- | --- | --- | --- |
-| % | Non significatif | 0 | Non significatif | 0,05 | 0 |
-| % | Non significatif | 12,6 | Non significatif | 11 | - |
-| % |  |  | 11 |  | - |
+|  | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | 2010 Cible PAP 2006 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Produit des redevances et licences sur brevets CEA dans le domaine des NTE / charges directes de l’établissement relatives aux NTE | % | Non significatif | 0 | Non significatif | 0,05 | 0 | 1 |
+| Produit des redevances et licences sur brevets IFP dans le domaine des NTE / charges directes de l’établissement relatives aux NTE | % | Non significatif | 12,6 | Non significatif | 11 | - | 2 |
+| Produit des redevances et licences sur les brevets IFP hors NTE / charges directes sur même périmètre (hors dividendes) | % |  |  | 11 |  | - | 13 |
 <!-- /tableau -->
-
-2010 Cible PAP 2006
-
-Produit des redevances et licences sur
-
-1
-
-brevets CEA dans le domaine des NTE / charges directes de l’établissement relatives aux NTE
-
-Produit des redevances et licences sur
-
-2
-
-brevets IFP dans le domaine des NTE / charges directes de l’établissement relatives aux NTE
-
-Produit des redevances et licences sur les
-
-13
-
-brevets IFP hors NTE / charges directes sur même périmètre (hors dividendes)
 
 Commentaires techniques : L’indicateur a été reformulé dans le PAP 2007 en « Mesure de la valorisation des programmes de recherche » et les deux sous-indicateurs relatifs aux brevets IFP ont été fusionnés. Les données chiffrées dans le nouveau format figurent ci-dessous.
 
@@ -16243,14 +15927,15 @@ L’indicateur 1-1 « effet de levier des crédits incitatifs » atteint 1,29 en
 
 ##### OBJECTIF n° 2 : Mobiliser les ressources de la recherche publique et privée sur les nouvelles thématiques prioritaires (du point de vue du contribuable)
 
-<!-- tableau id=p519-t138 pages=519 -->
-OBJECTIF n° 2 : Mobiliser les ressources de la recherche publique et privée sur les nouvelles thématiques prioritaires (du point de vue du contribuable)
+##### INDICATEUR 2.1 : Part des thématiques prioritaires dans l’effort financier réalisé.
 
-|  |
-| --- |
-| INDICATEUR 2.1 : Part des thématiques prioritaires dans l’effort financier réalisé. |
-| Unité 2004 2005 2006 2006 2006 2008 Réalisation Réalisation Prévision Prévision Réalisation Cible PAP 2006 PAP 2007 PAP 2006 % 54 % 54 % 54 % 54 % 50 % 56 % ANALYSE DES RÉSULTATS |
+<!-- tableau id=p519-t138 pages=519 -->
+| Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | 2008 Cible PAP 2006 |
+| --- | --- | --- | --- | --- | --- | --- |
+| % | 54 % | 54 % | 54 % | 54 % | 50 % | 56 % |
 <!-- /tableau -->
+
+##### ANALYSE DES RÉSULTATS
 
 Les programmes incitatifs et les établissements doivent consacrer majoritairement leurs efforts sur la sécurité routière, le transport de marchandises, le développement durable des constructions et des villes, l’équilibre des territoires et habitat. Ce montant atteint 50 % pour une prévision initiale de 54 % en raison de la mise en œuvre de nouvelles thématiques : valoriser les infrastructures existantes et matériaux et structures économes en ressources non renouvelables. OBJECTIF n° 3 : Développer l’excellence des organismes de recherche aux niveaux européen et international (du point de vue du contribuable)
 
@@ -16285,15 +15970,19 @@ A ce stade de l’année le recensement des publications n’est pas terminé, l
 
 ##### ANALYSE DES RÉSULTATS
 
-<!-- tableau id=p520-t159 pages=520 -->
-ANALYSE DES RÉSULTATS
+La valeur de réalisation en 2006 de 1,71 est en retrait par rapport à la prévision de 1,8, la cible est cependant maintenue pour 2007. Il est à noter que la recherche publique (ONERA) subventionnée à 100 % à bien été associée aux actions de recherche menées par les industriels ce qui a favorisé l’effet de levier.
 
-|  |
-| --- |
-| La valeur de réalisation en 2006 de 1,71 est en retrait par rapport à la prévision de 1,8, la cible est cependant maintenue pour 2007. Il est à noter que la recherche publique (ONERA) subventionnée à 100 % à bien été associée aux actions de recherche menées par les industriels ce qui a favorisé l’effet de levier. OBJECTIF n° 5 : Maintenir ou améliorer la part de marché de l’industrie aéronautique (du point de vue du contribuable) |
-| INDICATEUR 5.1 : Taux de remboursement cumulé et actualisé des avances remboursables allouées depuis la mise en oeuvre de ce dispositif au profit de la construction aéronautique civile. |
-| Unité 2004 2005 2006 2006 2006 2006 Réalisation Réalisation Prévision Prévision Réalisation Cible PAP 2006 PAP 2007 PAP 2006 % 51,4 53,2 52,7 54,2 54,2 52,7 ANALYSE DES RÉSULTATS |
+##### OBJECTIF n° 5 : Maintenir ou améliorer la part de marché de l’industrie aéronautique (du point de vue du contribuable)
+
+##### INDICATEUR 5.1 : Taux de remboursement cumulé et actualisé des avances remboursables allouées depuis la mise en oeuvre de ce dispositif au profit de la construction aéronautique civile.
+
+<!-- tableau id=p520-t159 pages=520 -->
+| Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | 2006 Cible PAP 2006 |
+| --- | --- | --- | --- | --- | --- | --- |
+| % | 51,4 | 53,2 | 52,7 | 54,2 | 54,2 | 52,7 |
 <!-- /tableau -->
+
+##### ANALYSE DES RÉSULTATS
 
 L’indicateur taux de remboursement traduit les bons niveaux de livraisons constatés en 2006, en particulier s’agissant des avions Airbus, des moteurs SNECMA, des avions d’affaires et des hélicoptères.
 
@@ -18217,25 +17906,13 @@ Cet objectif vise à mesurer la qualité de la recherche française à travers l
 <!-- tableau id=p585-t492 pages=585 -->
 INDICATEUR 3.1 : Evolution du nombre de visites des bases de données et des collections en ligne dans les domaines suivants :
 
-| Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation |
-| --- | --- | --- | --- | --- | --- |
-| % |  | \+20 |  | \+10 | \+100 |
-| Nombre | 7.246 | 9.024 |  | 9.900 | 18.085 |
-| Nombre | 388 | Chiffres intégrés dans la ligne patrimoines |  |  | Chiffres intégrés dans la ligne patrimoines |
-| % |  | Chiffres intégrés dans la ligne patrimoines |  |  | Chiffres intégrés dans la ligne patrimoines |
+|  | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | 2007 Cible PAP 2006 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Taux d’évolution du nombre de visites des sites Patrimoines | % |  | \+20 |  | \+10 | \+100 |  |
+| Nombre de visites des sites Patrimoines | Nombre | 7.246 | 9.024 |  | 9.900 | 18.085 | \+ |
+| Nombre de visites des sites Création | Nombre | 388 | Chiffres intégrés dans la ligne patrimoines |  |  | Chiffres intégrés dans la ligne patrimoines | \+ |
+| Taux d’évolution du nombre de visites des sites création | % |  | Chiffres intégrés dans la ligne patrimoines |  |  | Chiffres intégrés dans la ligne patrimoines |  |
 <!-- /tableau -->
-
-2007 Cible PAP 2006
-
-Taux d’évolution du nombre de visites des sites Patrimoines
-
-Nombre de visites des sites Patrimoines +
-
-Nombre de visites des sites Création
-
-+
-
-Taux d’évolution du nombre de visites des sites création
 
 Commentaires techniques : NB : tous les chiffres de fréquentation ont été ramenés en milliers Ont été prises en compte les bases suivantes : pour le patrimoine, base du laboratoire de recherche des monuments historiques (nb de visites en 2006 : 147.105) ; grands sites archéologiques (nb de visites en 2006 : 2.482.896) ; Célébrations nationales (nb de visites en 2006 : 963.860); Archidoc (nb de visites en 2006 : 123.349); Mérimée (nb de visites en 2006 : 5.479.050); Mémoire (nb de visites en 2006 : 3.298.411); Palissy (nb de visites en 2006 : 1.902.023) Joconde (nb de visites en 2006 : 3.689.039). En raison de modifications techniques, les bases Philidor et RICERCAR (base du centre d’études supérieures de la renaissance à tours) n’ont pas été pris en compte dans les calculs afin de préserver la comparabilité des périmètres. Sources des données : les données sont accessibles sur les sites Mistral, Weblog et httpanalyse. La collecte des données est effectuée par le DSI sous la coordination de la DDAI/MRT.
 

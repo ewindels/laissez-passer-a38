@@ -1189,25 +1189,11 @@ Source des données : DGPAAT
 <!-- tableau id=p042-t519 pages=42 -->
 (du point de vue du contribuable)
 
-| Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision mi 2011 | 2011 Réalisation |
-| --- | --- | --- | --- | --- | --- |
-| % | 0,4 | 0,8 | 0,7 | 1,0 | 0,8 |
-| % | 0,01 | 0,00 | <0,5 | 0,5 | 0,00 |
+|  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision mi 2011 | 2011 Réalisation | 2013 Cible PAP 2011 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Montant des pénalités financières (refus d’apurement) relatives aux aides du 1er pilier versées au cours de la campagne communautaire N / Montant des aides versées au titre du 1er pilier au cours de la campagne communautaire N | % | 0,4 | 0,8 | 0,7 | 1,0 | 0,8 | 0,70 |
+| Montant des pénalités financières (refus d’apurement) relatives aux aides du 2nd pilier versées au cours de la campagne communautaire N / Montant des aides versées au titre du 2nd pilier au cours de la campagne N | % | 0,01 | 0,00 | <0,5 | 0,5 | 0,00 | 0,5 |
 <!-- /tableau -->
-
-2013 Cible PAP 2011
-
-Montant des pénalités financières (refus
-
-0,70
-
-d’apurement) relatives aux aides du 1er pilier versées au cours de la campagne communautaire N / Montant des aides versées au titre du 1er pilier au cours de la campagne communautaire N
-
-Montant des pénalités financières (refus
-
-0,5
-
-d’apurement) relatives aux aides du 2nd pilier versées au cours de la campagne communautaire N / Montant des aides versées au titre du 2nd pilier au cours de la campagne N
 
 Commentaires techniques
 
@@ -6197,25 +6183,11 @@ Source des données : Le nombre de doses unités (NODU) de pesticides est calcul
 <!-- tableau id=p174-t160 pages=174 -->
 (du point de vue du citoyen)
 
-| Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision mi 2011 | 2011 Réalisation |
-| --- | --- | --- | --- | --- | --- |
-| % | 18,6 | 14 | 18 | 18 | ND |
-| % | 0,04 | 0,14 | <0,05 | <0,05 | 0,11 |
+|  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision mi 2011 | 2011 Réalisation | 2013 Cible PAP 2011 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Taux d’élevages ne respectant pas les normes de santé publique vétérinaire dans le domaine de l’identification et de la traçabilité des bovins | % | 18,6 | 14 | 18 | 18 | ND | 16 |
+| Taux d’élevage ne respectant pas les normes de santé publique vétérinaire dans le domaine des résidus d’antibiotiques chez les porcins | % | 0,04 | 0,14 | <0,05 | <0,05 | 0,11 | <0,05 |
 <!-- /tableau -->
-
-2013 Cible PAP 2011
-
-Taux d’élevages ne respectant pas les
-
-16
-
-normes de santé publique vétérinaire dans le domaine de l’identification et de la traçabilité des bovins
-
-Taux d’élevage ne respectant pas les
-
-<0,05
-
-normes de santé publique vétérinaire dans le domaine des résidus d’antibiotiques chez les porcins
 
 Commentaires techniques
 

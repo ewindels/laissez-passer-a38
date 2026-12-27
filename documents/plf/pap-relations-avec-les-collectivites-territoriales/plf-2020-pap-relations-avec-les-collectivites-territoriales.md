@@ -1541,26 +1541,12 @@ Pour illustrer l’objectif de cette double péréquation, deux indicateurs ont 
 
 indicateur de la mission
 
-| Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| % | 30,85 | 32,73 | 34 | 34,09 | 35,23 |
-| % | 17,23 | 17,34 | 17,5 | 17,47 | 17,58 |
-| % | 4,91 | SO | SO | SO | SO |
+|  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2022 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Péréquation verticale communale (en % de la somme de la DGF des communes et des EPCI) | % | 30,85 | 32,73 | 34 | 34,09 | 35,23 | 37,5 |
+| Péréquation verticale départementale (en % de la somme de la DGF des départements) | % | 17,23 | 17,34 | 17,5 | 17,47 | 17,58 | 17,82 |
+| Péréquation verticale régionale (en % de la somme de la DGF des régions) | % | 4,91 | SO | SO | SO | SO | SO |
 <!-- /tableau -->
-
-2022 Cible
-
-Péréquation verticale communale (en % de la somme de la DGF des communes et des EPCI)
-
-37,5
-
-Péréquation verticale départementale (en % de la somme de la DGF des départements)
-
-17,82
-
-Péréquation verticale régionale (en % de la somme de la DGF des régions)
-
-SO
 
 Précisions méthodologiques
 
@@ -1602,26 +1588,12 @@ On constate aussi qu’après passage de la péréquation verticale,  davantage 
 
 indicateur de la mission
 
-| Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| % | 1,83 | 1,84 | 1,83 | 1,81 | 1,77 |
-| % | 1,65 | 3,2 | 1,7 | 4,04 | 3,89 |
-| % | 1,66 | 1.27 | 1,66 | 1,33 | 1,33 |
+|  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2022 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Péréquation horizontale communale (en % de la somme des potentiels financiers agrégés) | % | 1,83 | 1,84 | 1,83 | 1,81 | 1,77 | 1,71 |
+| Péréquation horizontale départementale (en % de la somme des potentiels financiers) | % | 1,65 | 3,2 | 1,7 | 4,04 | 3,89 | 3,06 |
+| Péréquation horizontale régionale (en % de la somme des produits post taxe professionnelle des régions) | % | 1,66 | 1.27 | 1,66 | 1,33 | 1,33 | 1,33 |
 <!-- /tableau -->
-
-2022 Cible
-
-Péréquation horizontale communale (en % de la somme des potentiels financiers agrégés)
-
-1,71
-
-Péréquation horizontale départementale (en % de la somme des potentiels financiers)
-
-3,06
-
-Péréquation horizontale régionale (en % de la somme des produits post taxe professionnelle des régions)
-
-1,33
 
 <!-- p. 54 -->
 <!-- entete-page: 54 Objectifs et indicateurs de résultats des prélèvements sur recettes Annexe 1 PLF 2020 -->
@@ -1651,26 +1623,12 @@ Il s’agit de veiller à ce que les groupements à fiscalité propre soient eff
 <!-- tableau id=p054-t710 pages=54 -->
 INDICATEUR 3.1 Niveau du CIF (du point de vue du citoyen)
 
-| Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP | 2019 Réalisation | 2020 Cible | 2021 Cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| Ratio | 0,352 | 0,353 | 0,360 | 0,364 | 0,375 | 0,386 |
-| Ratio | 0,356 | 0,356 | 0,360 | 0,372 | 0,388 | 0,404 |
-| Ratio | 0,334 | 0,334 | 0,340 | 0,349 | 0,364 | 0,379 |
+|  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP | 2019 Réalisation | 2020 Cible | 2021 Cible | 2022 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Communautés d’agglomération (CA) | Ratio | 0,352 | 0,353 | 0,360 | 0,364 | 0,375 | 0,386 | 0,397 |
+| Communautés de communes à FPU | Ratio | 0,356 | 0,356 | 0,360 | 0,372 | 0,388 | 0,404 | 0,420 |
+| Communautés de communes à fiscalité additionnelle | Ratio | 0,334 | 0,334 | 0,340 | 0,349 | 0,364 | 0,379 | 0,394 |
 <!-- /tableau -->
-
-2022 Cible
-
-Communautés d’agglomération (CA)
-
-0,397
-
-Communautés de communes à FPU
-
-0,420
-
-Communautés de communes à fiscalité additionnelle
-
-0,394
 
 <!-- p. 55 -->
 <!-- entete-page: PLF 2020 Objectifs et indicateurs de résultats des prélèvements sur recettes Annexe 1 55 -->

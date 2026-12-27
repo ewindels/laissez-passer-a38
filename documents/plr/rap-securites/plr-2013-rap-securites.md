@@ -4786,39 +4786,13 @@ Les données communiquées pour 2013 sont provisoires. Tout accident corporel de
 <!-- entete-page: PLR 2013 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 207 Sécurité et éducation routières 145 -->
 
 <!-- tableau id=p145-t113 pages=145 -->
-| Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée PAP 2014 | 2013 Réalisation |
-| --- | --- | --- | --- | --- | --- |
-| % | 19,3 | 18,5 | 16 | 16 | NC |
-| % | 20,5 | 13,9 | 16 | 13 | NC |
-| % | 25 | 18,8 | 17 | 17 | NC |
-| % | 20,7 | 14,1 | 16 | 13 | NC |
+|  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée PAP 2014 | 2013 Réalisation | 2015 Cible PAP 2013 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Pourcentage de motocyclistes tués (France métropolitaine et départements d’outre-mer) | % | 19,3 | 18,5 | 16 | 16 | NC | 12 |
+| Pourcentage de personnes tuées appartenant à la classe d’âge 18/24 ans (France métropolitaine) | % | 20,5 | 13,9 | 16 | 13 | NC | 10 |
+| Pourcentage de personnes tuées appartenant à la classe d’âge 18/24 ans (Départements d’outre-mer) | % | 25 | 18,8 | 17 | 17 | NC | 13 |
+| Pourcentage de personnes tuées appartenant à la classe d’âge 18/24 ans (France métropolitaine et départements d’outre-mer) | % | 20,7 | 14,1 | 16 | 13 | NC | 10 |
 <!-- /tableau -->
-
-2015 Cible PAP 2013
-
-Pourcentage de motocyclistes tués
-
-12
-
-(France métropolitaine et départements d’outre-mer)
-
-Pourcentage de personnes tuées
-
-10
-
-appartenant à la classe d’âge 18/24 ans (France métropolitaine)
-
-Pourcentage de personnes tuées
-
-13
-
-appartenant à la classe d’âge 18/24 ans (Départements d’outre-mer)
-
-Pourcentage de personnes tuées
-
-10
-
-appartenant à la classe d’âge 18/24 ans (France métropolitaine et départements d’outre-mer)
 
 Commentaires techniques
 

@@ -723,55 +723,25 @@ L’objectif d’achever les opérations de codification le 1er avril de l’ann
 <!-- entete-page: PLR 2007 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 221 Stratégie économique et financière et réforme de l’État 27 -->
 
 <!-- tableau id=p027-t113 pages=27 -->
-| Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision mi 2007 | 2007 Réalisation |
-| --- | --- | --- | --- | --- | --- |
-| % | 40 | 25 | 14 | 0 | 0 |
-| Nombre | 0 | 0 | 0 | 0 | 0 |
-| › % | 0 | 0 | 0 | 0 | 0 |
+|  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision mi 2007 | 2007 Réalisation | 2008 Cible PAP 2007 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Pourcentage | % | 40 | 25 | 14 | 0 | 0 | 0 |
+| Nombre de directives nécessitant des mesures de transposition de nature réglementaire et dont la date limite de transposition est intervenue au cours de l’année de référence | Nombre | 0 | 0 | 0 | 0 | 0 | 0 |
+| Pourcentage | › % | 0 | 0 | 0 | 0 | 0 | 0 |
 <!-- /tableau -->
-
-2008 Cible PAP 2007
-
-Pourcentage 0
-
-Nombre de directives nécessitant des
-
-0
-
-mesures de transposition de nature réglementaire et dont la date limite de transposition est intervenue au cours de l’année de référence
-
-Pourcentage 0
 
 #### INDICATEUR 3.2 : Nombre de directives restant à transposer et dont la date de transposition est dépassée.
 
 <!-- tableau id=p027-t274 pages=27 -->
 (du point de vue du citoyen)
 
-| Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision mi 2007 | 2007 Réalisation |
-| --- | --- | --- | --- | --- | --- |
-| Nombre | 6 | 1 | 1 | 0 | 0 |
-| › % | 55 | 14 | 0 | 0 | 0 |
-| Nombre | 0 | 0 | 0 | 0 | 0 |
-| › % | 0 | 0 | 0 | 0 | 0 |
+|  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision mi 2007 | 2007 Réalisation | 2008 Cible PAP 2007 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Nombre de directives nécessitant des mesures de transposition de nature législative et dont la date limite de transposition est dépassée | Nombre | 6 | 1 | 1 | 0 | 0 | 0 |
+| Pourcentage | › % | 55 | 14 | 0 | 0 | 0 | 0 |
+| Nombre de directives nécessitant des mesures de transposition de nature réglementaire et dont la date limite de transposition est dépassée | Nombre | 0 | 0 | 0 | 0 | 0 | 0 |
+| Pourcentage | › % | 0 | 0 | 0 | 0 | 0 | 0 |
 <!-- /tableau -->
-
-2008 Cible PAP 2007
-
-Nombre de directives nécessitant des
-
-0
-
-mesures de transposition de nature législative et dont la date limite de transposition est dépassée
-
-Pourcentage 0
-
-Nombre de directives nécessitant des
-
-0
-
-mesures de transposition de nature réglementaire et dont la date limite de transposition est dépassée
-
-Pourcentage 0
 
 ANALYSE DES RÉSULTATS
 

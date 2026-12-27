@@ -670,61 +670,25 @@ La France continue à jouer le rôle déterminant qu’elle a toujours tenu pour
 ### INDICATEUR 2.1 : Evaluation au sein des instances européennes du progrès des intérêts français concernant les principaux dossiers européens
 
 <!-- tableau id=p031-t282 pages=31 -->
-| Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| Nombre | 11 |  | 12 | 12 | 12 |
-| tendance | 3,2 |  | 4,2 | 4,2 | 4,1 |
-| tendance | 2 |  | 3 | 4 | 4 |
-| tendance | 4 |  | 5 | 4 | 3 |
-| tendance | 2 |  | 5 | 5 | 5 |
-| tendance |  |  | 4 | 4 | 4 |
-| tendance | 3 |  | 5 | 5 | 5 |
-| tendance | 5 |  | 5 | 4 | 4 |
-| tendance | 2 |  | 4 | 4 | 4 |
-| tendance | 4 |  | 4 | 4 | 4 |
-| tendance | 4 |  | 4 | 4 | 4 |
-| tendance | 4 |  | 4 | 4 | 5 |
-| tendance | 3 |  | 4 | 4 | 4 |
-| tendance | 2 |  | 4 | 5 | 4 |
+|  | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2008 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Définition d’une liste de priorités européennes pour la France, assorties d’objectifs précis | Nombre | 11 |  | 12 | 12 | 12 | 12 |
+| Moyenne de l’évaluation de la contribution du programme 105 à leur progression (sur 5) | tendance | 3,2 |  | 4,2 | 4,2 | 4,1 | 4.8 |
+| 1.Avenir de l’Union | tendance | 2 |  | 3 | 4 | 4 | 5 |
+| 2.Budget | tendance | 4 |  | 5 | 4 | 3 | 5 |
+| 3.Marché intérieur | tendance | 2 |  | 5 | 5 | 5 | 5 |
+| 4.Croissance durable | tendance |  |  | 4 | 4 | 4 | 5 |
+| 5.Justice affaires intérieures (JAI) | tendance | 3 |  | 5 | 5 | 5 | 5 |
+| 6.Elargissement | tendance | 5 |  | 5 | 4 | 4 | 4 |
+| 7.Stabilisation environnement immédiat de l’UE | tendance | 2 |  | 4 | 4 | 4 | 5 |
+| 8.Relation de l’UE avec les Etats-Unis | tendance | 4 |  | 4 | 4 | 4 | 5 |
+| 9.Relations UE avec ses autres grands partenaires | tendance | 4 |  | 4 | 4 | 4 | 5 |
+| 10.Affirmer le rôle de l’UE dans le monde | tendance | 4 |  | 4 | 4 | 5 | 5 |
+| 11.Développement de la PESD | tendance | 3 |  | 4 | 4 | 4 | 5 |
+| 12.Relations commerciales extérieures | tendance | 2 |  | 4 | 5 | 4 | 4 |
 <!-- /tableau -->
 
-2008 Cible
-
-Définition d’une liste de priorités européennes pour la France, assorties d’objectifs précis
-
-12
-
-Moyenne de l’évaluation de la contribution du programme 105 à leur progression (sur 5)
-
-4.8
-
-1.Avenir de l’Union 5
-
-2.Budget 5
-
-3.Marché intérieur 5
-
-4.Croissance durable 5
-
-5.Justice affaires intérieures (JAI) 5
-
-6.Elargissement 4
-
-7.Stabilisation environnement immédiat de l’UE
-
-5
-
-8.Relation de l’UE avec les Etats-Unis 5
-
-9.Relations UE avec ses autres grands partenaires
-
-5
-
-10.Affirmer le rôle de l’UE dans le monde 5
-
-11.Développement de la PESD 5
-
-12.Relations commerciales extérieures 4 Précisions : Source des données : MAE Dans le cas d’une contribution positive ou très positive du programme 105 sur une année à la gestion d’un dossier européen, un 4 ou un 5 est inscrit dans la case correspondante ; un 3 correspond à une absence d’avancées notables ; un 2 ou un 1 indique que l’objectif correspondant s’est éloigné malgré nos efforts. Les priorités principales suivies par le programme 105 et retenues dans le cadre de ce document sont : Sous indicateur 1 - Avenir de l’Union. (Ce nouveau sous-indicateur est destiné à tenir compte d’un élément désormais essentiel du débat européen).
+Précisions : Source des données : MAE Dans le cas d’une contribution positive ou très positive du programme 105 sur une année à la gestion d’un dossier européen, un 4 ou un 5 est inscrit dans la case correspondante ; un 3 correspond à une absence d’avancées notables ; un 2 ou un 1 indique que l’objectif correspondant s’est éloigné malgré nos efforts. Les priorités principales suivies par le programme 105 et retenues dans le cadre de ce document sont : Sous indicateur 1 - Avenir de l’Union. (Ce nouveau sous-indicateur est destiné à tenir compte d’un élément désormais essentiel du débat européen).
 
 Objectifs : Permettre à l’Union européenne de répondre aux interrogations qui, lors du processus de ratification du traité constitutionnel, se sont exprimées sur le sens et les développements du projet européen.
 
@@ -836,52 +800,24 @@ Le monde est aujourd’hui confronté à des menaces qui sont plus variées et m
 ### INDICATEUR 3.1 : Evaluation du traitement des principales crises en fonction des objectifs poursuivis par la France.
 
 <!-- tableau id=p034-t457 pages=34 -->
-| Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| nombre | 11 |  | 11 | 11 | 11 |
-| tendance | 3,3 |  | 3,9 | 3,6 | 3,8 |
-| tendance | 4 |  | 4 | 3 | 3 |
-| tendance | 2 |  | 4 | 4 | 4 |
-| tendance | 4 |  | 4 | 4 | 3 |
-| tendance | 3 |  | 4 | 4 | 4 |
-| tendance | 3 |  | 4 | 3 | 4 |
-| tendance | 4 |  | 2 | 3 | 4 |
-| tendance | 4 |  | 4 | 4 | 4 |
-| tendance | 4 |  | 4 | 3 | 3 |
-| tendance | 3 |  | 5 | 4 | 4 |
-| tendance | 4 |  | 4 | 4 | 4 |
-| tendance | 2 |  | 4 | 4 | 5 |
+|  | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2008 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Nombre de crises | nombre | 11 |  | 11 | 11 | 11 | 11 |
+| Moyenne de l’évaluation de la contribution du programme 105 à leur solution (sur 5) | tendance | 3,3 |  | 3,9 | 3,6 | 3,8 | 4,3 |
+| 1.Afghanistan | tendance | 4 |  | 4 | 3 | 3 | 4 |
+| 2.Côte d’Ivoire | tendance | 2 |  | 4 | 4 | 4 | 5 |
+| 3.Grands Lacs Africains | tendance | 4 |  | 4 | 4 | 3 | 4 |
+| 4.Soudan | tendance | 3 |  | 4 | 4 | 4 | 4 |
+| 5.Haïti | tendance | 3 |  | 4 | 3 | 4 | 4 |
+| 6.Iran | tendance | 4 |  | 2 | 3 | 4 | 4 |
+| 7.Iraq | tendance | 4 |  | 4 | 4 | 4 | 4 |
+| 8.Processus de paix au Proche-Orient | tendance | 4 |  | 4 | 3 | 3 | 4 |
+| 9.Syrie-Liban | tendance | 3 |  | 5 | 4 | 4 | 5 |
+| 10.Kosovo | tendance | 4 |  | 4 | 4 | 4 | 5 |
+| 11.Haut Karabakh | tendance | 2 |  | 4 | 4 | 5 | 5 |
 <!-- /tableau -->
 
-2008 Cible
-
-Nombre de crises 11
-
-Moyenne de l’évaluation de la contribution du programme 105 à leur solution (sur 5)
-
-4,3
-
-1.Afghanistan 4
-
-2.Côte d’Ivoire 5
-
-3.Grands Lacs Africains 4
-
-4.Soudan 4
-
-5.Haïti 4
-
-6.Iran 4
-
-7.Iraq 4
-
-8.Processus de paix au Proche-Orient 4
-
-9.Syrie-Liban 5
-
-10.Kosovo 5
-
-11.Haut Karabakh 5 Dans le cas d’une contribution positive ou très positive du programme 105 sur une année à la gestion d’une crise, un 4 ou un 5 est inscrit dans la case correspondante ; un 3 correspond à une absence d’avancées notables ; un 2 ou un 1 indique que l’objectif correspondant s’est éloigné malgré nos efforts. Source de données : MAE Les crises principales suivies par le programme 105 et retenues dans le cadre du présent document concernent : Sous-indicateur 1- l’Afghanistan
+Dans le cas d’une contribution positive ou très positive du programme 105 sur une année à la gestion d’une crise, un 4 ou un 5 est inscrit dans la case correspondante ; un 3 correspond à une absence d’avancées notables ; un 2 ou un 1 indique que l’objectif correspondant s’est éloigné malgré nos efforts. Source de données : MAE Les crises principales suivies par le programme 105 et retenues dans le cadre du présent document concernent : Sous-indicateur 1- l’Afghanistan
 
 Objectifs : Stabiliser et reconstruire le pays dans le cadre du Pacte pour l'Afghanistan signé à Londres le 31 janvier 2006, et de la stratégie intérimaire afghane de développement national : il s'agira d'appuyer les forces de sécurité afghanes, notamment l'armée, d'étendre et de renforcer la présence de l'État dans l'ensemble des provinces, d'intensifier la lutte contre la drogue, d'enraciner la démocratie parlementaire et État de droit, de contribuer à l'effort de reconstruction.
 
@@ -986,67 +922,27 @@ Conformément à un engagement ancien et profond, la France souhaite contribuer 
 <!-- tableau id=p038-t215 pages=38 -->
 INDICATEUR 4.1 : Evaluation des principales négociations dans les enceintes multilatérales en fonction des objectifs poursuivis par la France.
 
-| Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| nombre |  |  | 14 | 14 | 14 |
-| tendance |  |  | 3,9 | 3,8 | 4 |
-| tendance |  |  | 1 | 2 | 3 |
-| tendance |  |  | 5 | 4 | 4 |
-| tendance |  |  | 2 | 3 | 4 |
-| tendance |  |  | 5 | 4 | 4 |
-| tendance |  |  | 5 | 4 | 4 |
-| tendance |  |  | 5 | 4 | 4 |
-| tendance |  |  | 3 | 5 | 4 |
-| tendance |  |  | 5 | 4 | 4 |
-| tendance |  |  | 4 | 5 | 5 |
-| tendance |  |  | 4 | 4 | 4 |
-| tendance |  |  | 4 | 4 | 4 |
-| tendance |  |  | 4 | 3 | 4 |
-| tendance |  |  | 4 | 4 | 4 |
-| tendance |  |  | 4 | 4 | 4 |
+|  | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2008 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Nombre de négociations retenues dans le cadre de ce document | nombre |  |  | 14 | 14 | 14 | 14 |
+| Moyenne de l’évaluation de la contribution du programme 105 à leur réussite (sur 5) | tendance |  |  | 3,9 | 3,8 | 4 | 4,8 |
+| 1.Clonage | tendance |  |  | 1 | 2 | 3 | 3 |
+| 2.Bioéthique | tendance |  |  | 5 | 4 | 4 | 5 |
+| 3.Diversité biologique | tendance |  |  | 2 | 3 | 4 | 5 |
+| 4.Règlement sanitaire international | tendance |  |  | 5 | 4 | 4 | 5 |
+| 5.Diversité culturelle | tendance |  |  | 5 | 4 | 4 | 5 |
+| 6.Disparitions forcées | tendance |  |  | 5 | 4 | 4 | 5 |
+| 7.Populations autochtones | tendance |  |  | 3 | 5 | 4 | 5 |
+| 8.Dopage dans le sport | tendance |  |  | 5 | 4 | 4 | 5 |
+| 9.Société de l’information | tendance |  |  | 4 | 5 | 5 | 5 |
+| 10.Financement innovant du développement | tendance |  |  | 4 | 4 | 4 | 5 |
+| 11.Négociation climat | tendance |  |  | 4 | 4 | 4 | 5 |
+| 12.Prolifération des armes de destruction massive | tendance |  |  | 4 | 3 | 4 | 5 |
+| 13.Terrorisme et criminalité organisée | tendance |  |  | 4 | 4 | 4 | 5 |
+| 14.Prolifération classique | tendance |  |  | 4 | 4 | 4 | 5 |
 <!-- /tableau -->
 
-2008 Cible
-
-Nombre de négociations retenues dans le cadre de ce document
-
-14
-
-Moyenne de l’évaluation de la contribution du programme 105 à leur réussite (sur 5)
-
-4,8
-
-1.Clonage 3
-
-2.Bioéthique 5
-
-3.Diversité biologique 5
-
-4.Règlement sanitaire international 5
-
-5.Diversité culturelle 5
-
-6.Disparitions forcées 5
-
-7.Populations autochtones 5
-
-8.Dopage dans le sport 5
-
-9.Société de l’information 5
-
-10.Financement innovant du développement
-
-5
-
-11.Négociation climat 5
-
-12.Prolifération des armes de destruction massive
-
-5
-
-13.Terrorisme et criminalité organisée 5
-
-14.Prolifération classique 5 Dans le cas d’une contribution positive ou très positive du programme 105 sur une année à une négociation, un 4 ou un 5  est inscrit dans la case correspondante ; un 3 correspond à une absence d’avancées notables ; un 2 ou un 1 indique que l’objectif correspondant s’est éloigné malgré nos efforts. Source des données : MAE Les principales négociations suivies par le programme 105 et retenues dans le cadre de ce document concernent : Sous-indicateur 1 - le clonage
+Dans le cas d’une contribution positive ou très positive du programme 105 sur une année à une négociation, un 4 ou un 5  est inscrit dans la case correspondante ; un 3 correspond à une absence d’avancées notables ; un 2 ou un 1 indique que l’objectif correspondant s’est éloigné malgré nos efforts. Source des données : MAE Les principales négociations suivies par le programme 105 et retenues dans le cadre de ce document concernent : Sous-indicateur 1 - le clonage
 
 Objectif : Dans le cadre d'une initiative franco-allemande, l'objectif était la conclusion d'une convention d'interdiction du clonage reproductif de portée universelle.
 
@@ -1140,45 +1036,19 @@ Prévisions 2007-2008 : Nous soutiendrons, individuellement et collectivement (u
 <!-- tableau id=p041-t508 pages=41 -->
 INDICATEUR 4.2 : Evaluation des principales réformes apportées au fonctionnement et à l’architecture des organisations internationales en fonction des objectifs poursuivis par la France.
 
-| Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| nombre |  |  | 6 | 6 | 6 |
-| tendance |  |  | 4 | 4,3 | 4,3 |
-| tendance |  |  | 3 | 5 | 5 |
-| tendance |  |  | 3 | 3 | 4 |
-| tendance |  |  | 5 | 5 | 5 |
-| tendance |  |  | 4 | 3 | 4 |
-| tendance |  |  | 5 | 5 | 4 |
-| tendance |  |  | 5 | 5 | 4 |
+|  | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2008 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Nombre de réformes retenues dans le cadre de ce document | nombre |  |  | 6 | 6 | 6 | 6 |
+| Moyenne de l’évaluation de la contribution du programme 105 à leur réussite (sur 5) | tendance |  |  | 4 | 4,3 | 4,3 | 5 |
+| 1.Gouvernance internationale de l’environnement | tendance |  |  | 3 | 5 | 5 | 5 |
+| 2.Conseil de sécurité | tendance |  |  | 3 | 3 | 4 | 5 |
+| 3.Consolidation de la paix | tendance |  |  | 5 | 5 | 5 | 5 |
+| 4.Gouvernance internationale en matière économique et sociale | tendance |  |  | 4 | 3 | 4 | 5 |
+| 5.Promotion et protection des droits de l’homme | tendance |  |  | 5 | 5 | 4 | 5 |
+| 6.Réforme de l’OCDE | tendance |  |  | 5 | 5 | 4 | 4 |
 <!-- /tableau -->
 
-2008 Cible
-
-Nombre de réformes retenues dans le cadre de ce document
-
-6
-
-Moyenne de l’évaluation de la contribution du programme 105 à leur réussite (sur 5)
-
-5
-
-1.Gouvernance internationale de l’environnement
-
-5
-
-2.Conseil de sécurité 5
-
-3.Consolidation de la paix 5
-
-4.Gouvernance internationale en matière économique et sociale
-
-5
-
-5.Promotion et protection des droits de l’homme
-
-5
-
-6.Réforme de l’OCDE 4 Précisions : Source des données : MAE Dans le cas d’une contribution positive ou très positive du programme 105 sur une année à une réforme des O.I., un 4 ou un 5  est inscrit dans la case correspondante ; un 3 correspond à une absence d’avancées notables ; un 2 ou un 1 indique que l’objectif correspondant s’est éloigné malgré nos efforts. Les principales réformes suivies par le programme 105 et retenues dans le cadre de ce document concernent : Sous-indicateur 1 - la gouvernance internationale de l’environnement (GIE)
+Précisions : Source des données : MAE Dans le cas d’une contribution positive ou très positive du programme 105 sur une année à une réforme des O.I., un 4 ou un 5  est inscrit dans la case correspondante ; un 3 correspond à une absence d’avancées notables ; un 2 ou un 1 indique que l’objectif correspondant s’est éloigné malgré nos efforts. Les principales réformes suivies par le programme 105 et retenues dans le cadre de ce document concernent : Sous-indicateur 1 - la gouvernance internationale de l’environnement (GIE)
 
 Objectif : Renforcer la GIE en transformant le PNUE en une ONUE.
 
@@ -1290,46 +1160,22 @@ INDICATEUR 5.4 : Taux de dématérialisation des procédures
 <!-- entete-page: PLF 2007 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 105 Action de la France en Europe et dans le monde 45 -->
 
 <!-- tableau id=p045-t113 pages=45 -->
-| Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| % |  |  | 30 | 50 | 70 |
-| % |  |  | 0 | 1 | 20 |
-| % |  |  | 47 | 54 | 60 |
-| % |  |  | 0 | 10 | 25 |
-| % |  |  | 5 | 10 | 40 |
-| % |  |  | 5 | 10 | 50 |
-| % |  |  | 0 | 0 | 30 |
-| % |  |  | 69,9 | 69 | 70 |
-| % |  |  | 100 | 100 | 100 |
-| % |  |  | 25 | 25 | 25 |
-| % |  |  | 50 | 50 | 100 |
+|  | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2007 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Base d’information unifiée | % |  |  | 30 | 50 | 70 | 70 |
+| Demande de visa | % |  |  | 0 | 1 | 20 | 20 |
+| Demande d’actes d’Etat civil | % |  |  | 47 | 54 | 60 | 60 |
+| Administration des français | % |  |  | 0 | 10 | 25 | 25 |
+| Prise de rendez-vous en ligne | % |  |  | 5 | 10 | 40 | 40 |
+| Inscription des étudiants étrangers dans une université française | % |  |  | 5 | 10 | 50 | 50 |
+| Gestion et circulation du courrier | % |  |  | 0 | 0 | 30 | 30 |
+| Inscription aux concours | % |  |  | 69,9 | 69 | 70 | 70 |
+| Notation | % |  |  | 100 | 100 | 100 | 100 |
+| Absences et congés | % |  |  | 25 | 25 | 25 | 25 |
+| Mutations | % |  |  | 50 | 50 | 100 | 100 |
 <!-- /tableau -->
 
-2007 Cible
-
-Base d’information unifiée 70
-
-Demande de visa 20
-
-Demande d’actes d’Etat civil 60
-
-Administration des français 25
-
-Prise de rendez-vous en ligne 40
-
-Inscription des étudiants étrangers dans une université française
-
-50
-
-Gestion et circulation du courrier 30
-
-Inscription aux concours 70
-
-Notation 100
-
-Absences et congés 25
-
-Mutations 100 Précisions méthodologiques Source de données  MAE Mode de calcul : 4 domaines de dématérialisation (diplomatique, consulaire, coopération développement, gestion) sont identifiés, répartis en 12 téléprocédures ou téléservices, dont 7 sont de nature interne aux services du MAE et 5 de nature externe accessibles au public.
+Précisions méthodologiques Source de données  MAE Mode de calcul : 4 domaines de dématérialisation (diplomatique, consulaire, coopération développement, gestion) sont identifiés, répartis en 12 téléprocédures ou téléservices, dont 7 sont de nature interne aux services du MAE et 5 de nature externe accessibles au public.
 
 <!-- p. 46 -->
 <!-- entete-page: 46 Action de la France en Europe et dans le monde Programme n° 105 JUSTIFICATION AU PREMIER EURO PLF 2007 -->
@@ -3179,44 +3025,18 @@ Ces premiers résultats doivent être interprétés avec une grande prudence et 
 <!-- tableau id=p098-t319 pages=98 -->
 INDICATEUR 5.1 : Nombre et répartition des élèves français (dont boursiers), nationaux et étrangers tiers dans les établissements d’enseignement français à l’étranger
 
-| Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| Nombre | 70 449 |  | 71 763 | 72 149 | 72 510 |
-| % | 44,5 |  | 45,2 | 45,2 | 45,2 |
-| Nombre | 66 537 |  | 66 133 | 66 488 | 66 821 |
-| % | 42,1 |  | 41,6 | 41,6 | 41,6 |
-| Nombre | 21 146 |  | 21 050 | 21 163 | 21 269 |
-| % | 13,4 |  | 13,2 | 13,2 | 13,2 |
-| Nombre | 158 132 |  | 158 946 | 159 800 | 160 600 |
+|  | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2007 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Nombre d’enfants français dans les établissements d’enseignement français à l’étranger | Nombre | 70 449 |  | 71 763 | 72 149 | 72 510 | 72 510 |
+| Part d’enfants français dans les établissements d’enseignement français à l’étranger | % | 44,5 |  | 45,2 | 45,2 | 45,2 | 45,2 |
+| Nombre d’enfants étrangers nationaux dans les établissements d’enseignement français à l’étranger | Nombre | 66 537 |  | 66 133 | 66 488 | 66 821 | 66 821 |
+| Part d’enfants étrangers nationaux dans les établissements d’enseignement français à l’étranger | % | 42,1 |  | 41,6 | 41,6 | 41,6 | 41,6 |
+| Nombre d’enfants étrangers tiers dans les établissements d’enseignement français à l’étranger | Nombre | 21 146 |  | 21 050 | 21 163 | 21 269 | 21 269 |
+| Part d’enfants étrangers tiers dans les établissements d’enseignement français à l’étranger | % | 13,4 |  | 13,2 | 13,2 | 13,2 | 13,2 |
+| Total | Nombre | 158 132 |  | 158 946 | 159 800 | 160 600 | 160 600 |
 <!-- /tableau -->
 
-2007 Cible
-
-Nombre d’enfants français dans les établissements d’enseignement français à l’étranger
-
-72 510
-
-Part d’enfants français dans les établissements d’enseignement français à l’étranger
-
-45,2
-
-Nombre d’enfants étrangers nationaux dans les établissements d’enseignement français à l’étranger
-
-66 821
-
-Part d’enfants étrangers nationaux dans les établissements d’enseignement français à l’étranger
-
-41,6
-
-Nombre d’enfants étrangers tiers dans les établissements d’enseignement français à l’étranger
-
-21 269
-
-Part d’enfants étrangers tiers dans les établissements d’enseignement français à l’étranger
-
-13,2
-
-Total 160 600 Précisions méthodologiques : Sources des données : AEFE. L’indicateur rend compte de l’évolution du nombre d’élèves scolarisés dans les établissements d’enseignement français à l’étranger. Dans la mesure où l’inscription à nos établissements résulte d’un libre choix, la connaissance des effectifs scolarisés permet d’apprécier l’attractivité du système éducatif français. Pour une année N, sont comptabilisées les inscriptions de la rentrée scolaire N/N+1 dans les établissements à gestion directe (EGD) et les sections homologuées des établissements conventionnés (CONV) et pour tous les cycles à l'exception du post-bac. Le nombre d'établissements entrant dans le périmètre de l'indicateur peut donc varier d'une année sur l'autre. La liste des établissements est publiée au Journal Officiel autant que de besoin. La publication prise en compte pour ce PAP est celle de juillet 2005 : 251 établissements dont 73 EGD et 178 CONV.
+Précisions méthodologiques : Sources des données : AEFE. L’indicateur rend compte de l’évolution du nombre d’élèves scolarisés dans les établissements d’enseignement français à l’étranger. Dans la mesure où l’inscription à nos établissements résulte d’un libre choix, la connaissance des effectifs scolarisés permet d’apprécier l’attractivité du système éducatif français. Pour une année N, sont comptabilisées les inscriptions de la rentrée scolaire N/N+1 dans les établissements à gestion directe (EGD) et les sections homologuées des établissements conventionnés (CONV) et pour tous les cycles à l'exception du post-bac. Le nombre d'établissements entrant dans le périmètre de l'indicateur peut donc varier d'une année sur l'autre. La liste des établissements est publiée au Journal Officiel autant que de besoin. La publication prise en compte pour ce PAP est celle de juillet 2005 : 251 établissements dont 73 EGD et 178 CONV.
 
 Hypothèses retenues pour 2006 et 2007 : Augmentation de 800 élèves chaque année, correspondant à la tendance 2004/2005, Répartition constante entre nationalités, Proportion constante d'élèves français boursiers, Périmètre constant en terme du nombre d'établissements, Dans la limite de la capacité d'accueil existante des établissements
 

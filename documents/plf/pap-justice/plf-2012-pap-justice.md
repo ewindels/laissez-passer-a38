@@ -1011,42 +1011,14 @@ Le taux de mise à exécution représente la part des peines prononcées présen
 <!-- entete-page: PLF 2012 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 166 Justice judiciaire 41 -->
 
 <!-- tableau id=p041-t113 pages=41 -->
-| Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision actualisée | 2012 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| Mois | 6,9 | 4,2 | 6,2 | 6,2 | 5,5 |
-| Mois | 6,9 | 2,2 | 6,0 | 6,2 | 5,8 |
-| Mois | 16,6 | 13,4 | 14 | 15 | 14 |
-| Mois | 17,2 | 13,9 | 15,0 | 16 | 15 |
-| Mois | 15,2 | 10,2 | 14,0 | 14,5 | 13,5 |
+|  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision actualisée | 2012 Prévision | 2013 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Sursis avec mise à l’épreuve (jugements contradictoires) | Mois | 6,9 | 4,2 | 6,2 | 6,2 | 5,5 | 5 |
+| Amende (jugements contradictoires) | Mois | 6,9 | 2,2 | 6,0 | 6,2 | 5,8 | 5,5 |
+| Emprisonnement ferme (jugements contradictoires à signifier) | Mois | 16,6 | 13,4 | 14 | 15 | 14 | 12 |
+| Sursis avec mise à l’épreuve (jugements contradictoires à signifier) | Mois | 17,2 | 13,9 | 15,0 | 16 | 15 | 13 |
+| Amende (jugements contradictoires à signifier) | Mois | 15,2 | 10,2 | 14,0 | 14,5 | 13,5 | 13 |
 <!-- /tableau -->
-
-2013 Cible
-
-Sursis avec mise à l’épreuve (jugements
-
-5
-
-contradictoires)
-
-Amende (jugements contradictoires) 5,5
-
-Emprisonnement ferme (jugements
-
-12
-
-contradictoires à signifier)
-
-Sursis avec mise à l’épreuve (jugements
-
-13
-
-contradictoires à signifier)
-
-Amende (jugements contradictoires à
-
-13
-
-signifier)
 
 Précisions méthodologiques
 
@@ -3328,39 +3300,13 @@ Ainsi le taux peut baisser car l’effectif des personnes détenues augmente plu
 <!-- tableau id=p103-t448 pages=103 -->
 (du point de vue du citoyen)
 
-| Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision actualisée | 2012 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| % | 8,5 | 8,5 | 9,3 | 9,3 | 10 |
-| % | 23,4 | 24,6 | 23,4 | 23,4 | 25 |
-| heures | 3 601 661 | 3 445 771 |  |  |  |
-| heures de cours | 487 008 | 497 204 |  |  |  |
+|  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision actualisée | 2012 Prévision | 2013 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Pourcentage de personnes détenues stagiaires de la formation professionnelle | % | 8,5 | 8,5 | 9,3 | 9,3 | 10 | 10,2 |
+| Pourcentage de personnes détenues scolarisées par l’Education Nationale | % | 23,4 | 24,6 | 23,4 | 23,4 | 25 | 25,2 |
+| Indicateur de contexte: nombre d’heures stagiaires de la formation professionnelle (heures stagiaires) | heures | 3 601 661 | 3 445 771 |  |  |  | - |
+| Indicateur de contexte: nombre d’heures professeurs de l’Education nationale (heures de cours collectifs) | heures de cours | 487 008 | 497 204 |  |  |  | - |
 <!-- /tableau -->
-
-2013 Cible
-
-Pourcentage de personnes détenues
-
-10,2
-
-stagiaires de la formation professionnelle
-
-Pourcentage de personnes détenues
-
-25,2
-
-scolarisées par l’Education Nationale
-
-Indicateur de contexte: nombre d’heures
-
--
-
-stagiaires de la formation professionnelle (heures stagiaires)
-
-Indicateur de contexte: nombre d’heures
-
--
-
-professeurs de l’Education nationale (heures de cours collectifs)
 
 Précisions méthodologiques
 
@@ -5293,39 +5239,13 @@ Comme toute administration publique, la protection judiciaire de la jeunesse a l
 <!-- entete-page: PLF 2012 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 182 Protection judiciaire de la jeunesse 159 -->
 
 <!-- tableau id=p159-t113 pages=159 -->
-| Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision actualisée | 2012 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| % | 90 | 93 |  | 93 | 94 |
-| % | 86 | 87 | 90 | 88 | 89 |
-| % | 82 | 81 |  | 84 | 88 |
-| % | 73 | 72 | 75 | 73 | 75 |
+|  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision actualisée | 2012 Prévision | 2013 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Taux de prescription des Centres éducatifs renforcés (CER) secteurs public et associatif | % | 90 | 93 |  | 93 | 94 | 95 |
+| Taux d’occupation des Centres éducatifs renforcés (CER) secteurs public et associatif | % | 86 | 87 | 90 | 88 | 89 | 90 |
+| Taux de prescription des Centres éducatifs fermés (CEF) secteurs public et associatif | % | 82 | 81 |  | 84 | 88 | 90 |
+| Taux d’occupation des Centres éducatifs fermés (CEF) secteurs public et associatif | % | 73 | 72 | 75 | 73 | 75 | 80 |
 <!-- /tableau -->
-
-2013 Cible
-
-Taux de prescription des Centres éducatifs
-
-95
-
-renforcés (CER) secteurs public et associatif
-
-Taux d’occupation des Centres éducatifs
-
-90
-
-renforcés (CER) secteurs public et associatif
-
-Taux de prescription des Centres éducatifs
-
-90
-
-fermés (CEF) secteurs public et associatif
-
-Taux d’occupation des Centres éducatifs
-
-80
-
-fermés (CEF) secteurs public et associatif
 
 Précisions méthodologiques
 
@@ -7912,53 +7832,15 @@ La mesure de la performance porte sur des projets judiciaires et pénitentiaires
 <!-- entete-page: PLF 2012 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 310 Conduite et pilotage de la politique de la justice 241 -->
 
 <!-- tableau id=p241-t113 pages=241 -->
-| Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision actualisée | 2012 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| Nbre | 1 | 1 | 1 | 5 | 5 |
-| › % | 1,8 | 0,2 | <1 | 1,3 | < 1,2 |
-| Nbre | 39 | 30 | 37 | 28 | 45 |
-| Nbre | 8 | 7 | 1 | 12 | 12 |
-| Nbre | 4 | 13 | 2 | 11 | 11 |
-| % | 0,4 | 5,4 | < 1 | 3,4 | < 3 |
+|  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision actualisée | 2012 Prévision | 2013 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Nombre de projets en dépassement de coût (immobilier judiciaire) | Nbre | 1 | 1 | 1 | 5 | 5 | < 2 |
+| Pourcentage de surcoût sur l’ensemble des opérations judiciaires (immobilier judiciaire) | › % | 1,8 | 0,2 | <1 | 1,3 | < 1,2 | < 1 |
+| Nombre de projets (immobilier pénitentiaire) | Nbre | 39 | 30 | 37 | 28 | 45 | 57 |
+| Nombre de projets en retard (immobilier pénitentiaire) | Nbre | 8 | 7 | 1 | 12 | 12 | < 4 |
+| Nombre de projets en dépassement de coût (immobilier pénitentiaire) | Nbre | 4 | 13 | 2 | 11 | 11 | < 3 |
+| Pourcentage de surcoût sur l’ensemble des opérations pénitentiaires commandées (immobilier pénitentiaire) | % | 0,4 | 5,4 | < 1 | 3,4 | < 3 | < 2 |
 <!-- /tableau -->
-
-2013 Cible
-
-Nombre de projets en dépassement de
-
-< 2
-
-coût (immobilier judiciaire)
-
-Pourcentage de surcoût sur l’ensemble
-
-< 1
-
-des opérations judiciaires (immobilier judiciaire)
-
-Nombre de projets (immobilier
-
-57
-
-pénitentiaire)
-
-Nombre de projets en retard (immobilier
-
-< 4
-
-pénitentiaire)
-
-Nombre de projets en dépassement de
-
-< 3
-
-coût (immobilier pénitentiaire)
-
-Pourcentage de surcoût sur l’ensemble
-
-< 2
-
-des opérations pénitentiaires commandées (immobilier pénitentiaire)
 
 Précisions méthodologiques
 

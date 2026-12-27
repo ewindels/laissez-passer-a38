@@ -1619,55 +1619,17 @@ Sources des données : direction générale des infrastructures, des transports 
 <!-- tableau id=p053-t314 pages=53 -->
 (du point de vue du citoyen)
 
-| Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision mi 2011 | 2011 Réalisation |
-| --- | --- | --- | --- | --- | --- |
-| % | 16,1 | 15,0 | 17,5 | 17,5 | 14,8 |
-| % | 7,3 | 6,4 | 7,3 | 7,3 | 5,8 |
-| % | 13,0 | 11,8 | 14,0 | 14,0 | 11,6 |
-| % | 7,4 | 6,4 | 7,5 | 7,5 | 5,7 |
-| % | 26,5 | 24,8 | 27,5 | 27,5 | 25,2 |
-| % | 10,5 | 10,1 | 10,0 | 10,0 | 10,4 |
-| % | 19,9 | 19,3 | 22,0 | 22,0 | 19,1 |
-| % | 6,6 | 5,7 | 6,5 | 6,5 | 5,2 |
+|  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision mi 2011 | 2011 Réalisation | 2013 Cible PAP 2011 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| % du trafic total | % | 16,1 | 15,0 | 17,5 | 17,5 | 14,8 | >17,5 |
+| % du trafic conteneurisé | % | 7,3 | 6,4 | 7,3 | 7,3 | 5,8 | >7,5 |
+| % du trafic total sur la façade Manche - Mer du Nord | % | 13,0 | 11,8 | 14,0 | 14,0 | 11,6 | >14,0 |
+| % du trafic conteneurisé sur la façade Manche - Mer du Nord | % | 7,4 | 6,4 | 7,5 | 7,5 | 5,7 | >8,5 |
+| % du trafic total sur la façade Atlantique | % | 26,5 | 24,8 | 27,5 | 27,5 | 25,2 | >26,5 |
+| % du trafic conteneurisé sur la façade Atlantique | % | 10,5 | 10,1 | 10,0 | 10,0 | 10,4 | >9,0 |
+| % du trafic total sur la façade Méditerranée | % | 19,9 | 19,3 | 22,0 | 22,0 | 19,1 | >22,5 |
+| % du trafic conteneurisé sur la façade Méditerranée | % | 6,6 | 5,7 | 6,5 | 6,5 | 5,2 | >5,5 |
 <!-- /tableau -->
-
-2013 Cible PAP 2011
-
-% du trafic total >17,5
-
-% du trafic conteneurisé >7,5
-
-% du trafic total sur la façade Manche -
-
->14,0
-
-Mer du Nord
-
-% du trafic conteneurisé sur la façade
-
->8,5
-
-Manche - Mer du Nord
-
-% du trafic total sur la façade Atlantique >26,5
-
-% du trafic conteneurisé sur la façade
-
->9,0
-
-Atlantique
-
-% du trafic total  sur la façade
-
->22,5
-
-Méditerranée
-
-% du trafic conteneurisé sur la façade
-
->5,5
-
-Méditerranée
 
 Commentaires techniques
 
@@ -6069,7 +6031,7 @@ Un navire identifié est un navire en activité auteur d’une pollution. Une so
 
 |  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision mi 2011 | 2011 Réalisation | 2013 Cible PAP 2011 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| Pourcentage de navires étrangers contrôlés | % | 26,55 | 25,8 | n.d =100 | =100 | 83 % de l’obligation communautai re | n.d =100 |
+| Pourcentage de navires étrangers contrôlés | % | 26,55 | 25,8 | n.d =100 | =100 | 83 % de l’obligation communautaire | n.d =100 |
 | Nombre de contrôles de navires distincts au titre de l’Etat du port | Nombre | 1 588 | 1520 | 1 592 | 1 520 | 1 266 | sans objet |
 | Nombre de navires étrangers faisant escale dans les ports français | Nombre | 5 696 | 5 891 | sans objet |  |  | sans objet |
 <!-- /tableau -->
@@ -16648,35 +16610,17 @@ Enfin, depuis 2009 le nombre de sites de mesure SO2 en dépassement a été réd
 <!-- tableau id=p478-t656 pages=478 -->
 (du point de vue du contribuable)
 
-| Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision mi 2011 | 2011 Réalisation |
-| --- | --- | --- | --- | --- | --- |
-| € / t CO2 | 60 (estimé) | 49 | 60 |  | 43 |
-| € / t CO2 | 45 (estimé) | 22 | 45 |  | 21 |
-| € / t CO2 | 90 (estimé) | 81 | 90 |  | 70 |
-| € / t CO2 | n.d | nd | n.d |  | nd |
-| € / t CO2 | 389 (estimé) | 257 | 389 |  | 136 |
-| € / t CO2 | 390 (estimé) | 480 | 390 |  | 432 |
-| € / t CO2 | 355 (estimé) | 99 | 355 |  | 55 |
-| € / t CO2 | 55 (estimé) | 31 | 55 |  | 28 |
+|  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision mi 2011 | 2011 Réalisation | 2013 Cible PAP 2011 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Chaudières à condensation | € / t CO2 | 60 (estimé) | 49 | 60 |  | 43 | 60 |
+| Parois opaques (Toits) | € / t CO2 | 45 (estimé) | 22 | 45 |  | 21 | 45 |
+| Parois vitrées | € / t CO2 | 90 (estimé) | 81 | 90 |  | 70 | 90 |
+| Appareils de régulation de chauffage | € / t CO2 | n.d | nd | n.d |  | nd | n.d |
+| Capteurs solaires | € / t CO2 | 389 (estimé) | 257 | 389 |  | 136 | 389 |
+| Solaire thermique | € / t CO2 | 390 (estimé) | 480 | 390 |  | 432 | 390 |
+| Pompes à chaleur | € / t CO2 | 355 (estimé) | 99 | 355 |  | 55 | 355 |
+| Chaudières à bois | € / t CO2 | 55 (estimé) | 31 | 55 |  | 28 | 55 |
 <!-- /tableau -->
-
-2013 Cible PAP 2011
-
-Chaudières à condensation 60
-
-Parois opaques (Toits) 45
-
-Parois vitrées 90
-
-Appareils de régulation de chauffage n.d
-
-Capteurs solaires 389
-
-Solaire thermique 390
-
-Pompes à chaleur 355
-
-Chaudières à bois 55
 
 <!-- p. 479 -->
 <!-- entete-page: PLR 2011 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 174 Énergie, climat et après-mines 479 -->

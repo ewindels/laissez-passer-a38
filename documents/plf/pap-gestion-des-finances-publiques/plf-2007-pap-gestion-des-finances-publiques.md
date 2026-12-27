@@ -895,40 +895,16 @@ Les administrations financières s’engagent à améliorer les conditions dans 
 <!-- tableau id=p038-t384 pages=38 -->
 INDICATEUR 4.1 : Taux d’intervention sur les recettes.
 
-| Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| % | 1,35 | 1,34 | 1,32 | 1,28 | 1,26 |
-| % | 0,92 | 0,91 | 0,86 | 0,84 | 0,81 |
-| % | 1,29 | 1,28 | 1,25 | 1,22 | 1,19 |
-| % | 1,34 | ND | 1,34 | 1,32 | 1,30 |
-| Millions d’€ | 609 | ND | 627 | 628 | 631 |
-| Millions d’€ | 4 423 |  | 4 542 | 4 509 | 4 498 |
-| Millions d’€ | 540 | 538 | 520 | 514 | 501 |
+|  | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2008 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Taux d’intervention sur l’impôt (DGI-DGCP) | % | 1,35 | 1,34 | 1,32 | 1,28 | 1,26 | 1,22 |
+| Taux d’intervention sur les recettes douanières | % | 0,92 | 0,91 | 0,86 | 0,84 | 0,81 | 0,79 |
+| Taux d’intervention global sur les recettes fiscales | % | 1,29 | 1,28 | 1,25 | 1,22 | 1,19 | 1,15 |
+| Taux d’intervention sur les produits locaux | % | 1,34 | ND | 1,34 | 1,32 | 1,30 | 1,26 |
+| Coûts de gestion des produits locaux | Millions d’€ | 609 | ND | 627 | 628 | 631 | 624,5 |
+| Coûts de gestion des impôts (DGI-DGCP) | Millions d’€ | 4 423 |  | 4 542 | 4 509 | 4 498 | 4 441,9 |
+| Coûts de gestion des recettes douanières (DGDDI) | Millions d’€ | 540 | 538 | 520 | 514 | 501 | 490 |
 <!-- /tableau -->
-
-2008 Cible
-
-Taux d’intervention sur l’impôt (DGI-DGCP)
-
-1,22
-
-Taux d’intervention sur les recettes douanières
-
-0,79
-
-Taux d’intervention global sur les recettes fiscales
-
-1,15
-
-Taux d’intervention sur les produits locaux 1,26
-
-Coûts de gestion des produits locaux 624,5
-
-Coûts de gestion des impôts (DGI-DGCP) 4 441,9
-
-Coûts de gestion des recettes douanières (DGDDI)
-
-490
 
 Précisions méthodologiques : Taux d’intervention sur les recettes : Les chiffres présentés pour les prévisions et les cibles ont été calculés sur la base d’hypothèses d’évolution des recettes fiscales pour l’année 2007, reconduites par convention pour l’année 2008, en l’absence de données connues et stabilisées. Au numérateur : coûts correspondant aux contrats de performance pour 2007 et 2008 ; Au dénominateur : pour 2008, application, par convention, du taux de variation calculé entre prévisions 2007 et recettes 2006 - Taux d’intervention sur l’impôt (DGI-DGCP) : La DGI et la DGCP établissent le taux d’intervention de l’impôt qui correspond au rapport suivant : au numérateur, les coûts complets de la gestion des impôts et au dénominateur, le produit des impôts gérés par l’administration fiscale. Ce taux est complété, pour chaque impôt, d’un calcul de son coût de gestion propre. Le taux d’intervention est calculé sur une base méthodologique constante par rapport à sa création, lors du rapport Lépine (1997), c’est-à-dire notamment avec un taux de contribution au CAS pensions stable, afin de mesurer les évolutions de coûts imputables aux administrations concernées. Cette présentation est conforme à celle qui a été retenue dans les contrats de performance conclus pour la période 2006-2008 par la DGI et la DGCP. Source des données : DGI et DGCP - Taux d’intervention sur les recettes douanières : Le sous-indicateur comporte :
 

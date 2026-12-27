@@ -514,31 +514,13 @@ Précisions méthodologiques : pour 2007, France Télévisions indique ne pas ê
 <!-- tableau id=p023-t443 pages=23 -->
 (du point de vue du citoyen)
 
-| Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision mi 2007 | 2007 Réalisation |
-| --- | --- | --- | --- | --- | --- |
-| % | 86,7 | 85,9 selon l’ancienne norme / 84,3 selon la norme nouvelle | stabilité | > 75 | 82,5 |
-| % | 76,9 | 74,7 selon AN / 73,3 selon NN | stabilité |  | 71,0 |
-| % | 74,1 | 73,0 selon AN / 71,6 selon NN | stabilité |  | 68,8 |
-| % | 32,1 | 31,5 selon AN / 30,6 selon NN | stabilité |  | 28,6 |
+|  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision mi 2007 | 2007 Réalisation | 2010 Cible PAP 2007 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| France Télévisions | % | 86,7 | 85,9 selon l’ancienne norme / 84,3 selon la norme nouvelle | stabilité | > 75 | 82,5 | stabilité |
+| France 2 | % | 76,9 | 74,7 selon AN / 73,3 selon NN | stabilité |  | 71,0 | stabilité |
+| France 3 | % | 74,1 | 73,0 selon AN / 71,6 selon NN | stabilité |  | 68,8 | stabilité |
+| France 5 | % | 32,1 | 31,5 selon AN / 30,6 selon NN | stabilité |  | 28,6 | stabilité |
 <!-- /tableau -->
-
-2010 Cible PAP 2007
-
-France Télévisions
-
-stabilité
-
-France 2
-
-stabilité
-
-France 3
-
-stabilité
-
-France 5
-
-stabilité
 
 Précisions méthodologiques : pourcentage des téléspectateurs ayant regardé les chaînes publiques pendant au moins quinze minutes non consécutives dans la semaine (les données pour France 4, chaîne diffusée en numérique, ne sont pas connues). (*) Lors d’un changement de logiciel survenu début 2007, Médiamétrie a modifié certains modes de calcul dont celui de l’audience cumulée hebdomadaire. Cela entraîne des différences dans les résultats. Pour pouvoir comparer les chiffres de 2007 à ceux de 2006, ces derniers sont mentionnés selon l’ancienne et la nouvelle norme. Source des données : France Télévisions (à partir des données de Médiamétrie).
 

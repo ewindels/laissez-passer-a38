@@ -524,43 +524,17 @@ Précisions méthodologiques : Chiffres en fin d'année. Le secteur HCR (Hôtels
 <!-- tableau id=p029-t552 pages=29 -->
 INDICATEUR 1.2 : Croissance de l’emploi dans le secteur des services à la personne
 
-| Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| milliers | \+68,5 |  | \+72 | \+100 | \+130 |
-| % | \+5,6% |  | \+5,9% | \+7,3% | \+9% |
-| milliers | 1 288 |  | 1 360 | 1 460 | 1 590 |
-| milliers | \+15,7 |  | \+52,3 | \+62,5 | \+62,4 |
-| % | \+0,1% |  | \+0,3% | \+0,4% | \+0,4% |
-| milliers | 15 436,9 |  | 15 489,2 | 15 551,7 | 15 613,9 |
+|  | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2008 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Secteur des services à la personne (2ème trimestre) : création nette d’emploi | milliers | \+68,5 |  | \+72 | \+100 | \+130 | \+160 |
+| Secteur des services à la personne (2ème trimestre) : taux de croissance de l’emploi | % | \+5,6% |  | \+5,9% | \+7,3% | \+9% | \+10,2% |
+| Secteur des services à la personne (2ème trimestre) : effectifs salariés | milliers | 1 288 |  | 1 360 | 1 460 | 1 590 | 1 750 |
+| Ensemble des secteurs concurrentiels (année pleine) : création nette d’emplois | milliers | \+15,7 |  | \+52,3 | \+62,5 | \+62,4 | \+62,2 |
+| Ensemble des secteurs concurrentiels (année pleine) : taux de croissance de l’empoi | % | \+0,1% |  | \+0,3% | \+0,4% | \+0,4% | \+0,4% |
+| Ensemble des secteurs concurrentiels (année pleine) : effectifs salariés | milliers | 15 436,9 |  | 15 489,2 | 15 551,7 | 15 613,9 | 15 676,3 |
 <!-- /tableau -->
 
-2008 Cible
-
-Secteur des services à la personne (2ème trimestre) : création nette d’emploi
-
-+160
-
-Secteur des services à la personne (2ème trimestre) : taux de croissance de l’emploi
-
-+10,2%
-
-Secteur des services à la personne (2ème trimestre) : effectifs salariés
-
-Ensemble des secteurs concurrentiels (année pleine) : création nette d’emplois
-
-+62,2
-
-Ensemble des secteurs concurrentiels (année pleine) : taux de croissance de l’empoi
-
-+0,4%
-
-Ensemble des secteurs concurrentiels (année pleine) : effectifs salariés
-
 Le développement spécifique de l’emploi dans le secteur des services à la personne devrait résulter de la réduction des barrières à l’entrée pour exercer ces activités. L’indicateur présente des éléments de contexte sur l’évolution de l’emploi et permet d’identifier la création d’emplois dans le secteur des services à la personne au regard de la variation de l’emploi total. Précisions méthodologiques : Chiffres à la fin du 2ème trimestre de l’année. L’emploi dans le secteur des services à la personne est estimé par la DARES à partir des statistiques collectées par l’IRCEM sur le champ des particuliers employeurs et des assistantes maternelles et des effectifs des organismes prestataires agréés transmis par les DDTEFP à la DARES.  Ces emplois sont dans leur grande majorité des emplois à temps partiel. Les secteurs concurrentiels sont définis à partir de la nomenclature économique de synthèse au niveau 16 (Secteurs EB à EP de la NES16). Source des données : DARES-IRCEM. A terme cet indicateur sera produit par l’INSEE. OBJECTIF n° 2 : Promouvoir, par l’accompagnement, la création d’activités et d’emplois nouveaux (du point de vue du citoyen)
-
-[^1]: 1 750
-
-[^15]: 15 676,3
 
 <!-- p. 30 -->
 <!-- entete-page: 30 Développement de l’emploi Programme n° 133 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2007 -->
@@ -638,23 +612,15 @@ Source des données : enquête CNASEA/DARES à construire auprès des structures
 <!-- tableau id=p032-t445 pages=32 -->
 INDICATEUR 4.2 : Effet de levier des concours de la mission "travail et emploi" dans les structures IAE
 
-| Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| % |  |  |  |  |  |
-| % |  |  |  |  |  |
-| % |  |  |  |  |  |
-| % |  |  |  |  |  |
+|  | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2008 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Entreprise d’insertion (EI) | % |  |  |  |  |  |  |
+| Entreprise de travail temporaire d’insertion (ETTI) | % |  |  |  |  |  |  |
+| Association intermédiaire (AI) | % |  |  |  |  |  |  |
+| Atelier chantier d’insertion (ACI) | % |  |  |  |  |  |  |
 <!-- /tableau -->
 
-2008 Cible
-
-Entreprise d’insertion (EI)
-
-Entreprise de travail temporaire d’insertion (ETTI)
-
-Association intermédiaire (AI)
-
-Atelier chantier d’insertion (ACI) Précisions méthodologiques : L’indicateur est à construire. Il sera disponible pour le PLF 2008, Source  des données : CNASEA
+Précisions méthodologiques : L’indicateur est à construire. Il sera disponible pour le PLF 2008, Source  des données : CNASEA
 
 <!-- p. 33 -->
 <!-- entete-page: PLF 2007 JUSTIFICATION AU PREMIER EURO Programme n° 133 Développement de l’emploi 33 -->
@@ -1476,31 +1442,13 @@ Précisions méthodologiques : Indicateur en construction. L’indicateur sera d
 <!-- tableau id=p064-t340 pages=64 -->
 INDICATEUR 2.3 : Contrôles des demandeurs d’emploi indemnisés effectués par la DDTEPP
 
-| Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| % | 0,40 | 0,42 |  | 0,60 | 0,80 |
-| % | 1,00 | 0,93 |  | 1,20 | 1,50 |
-| Nombre | n.d | n.d | n.d | 50 | 70 |
-| Nombre | n.d | n.d | n.d | 40 | 50 |
+|  | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2008 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Pourcentage des demandeurs d’emploi indemnisés par le régime d’assurance chômage contrôlés | % | 0,40 | 0,42 |  | 0,60 | 0,80 | 1 |
+| Pourcentage de demandeurs d’emploi indemnisés par le régime de solidarité contrôlés | % | 1,00 | 0,93 |  | 1,20 | 1,50 | 2 |
+| Nombres de contrôles par agent pour le régime assurance chômage (moyenne mensuelle) | Nombre | n.d | n.d | n.d | 50 | 70 | 90 |
+| Nombres de contrôles par agent pour le régime de solidarité (moyenne mensuelle) | Nombre | n.d | n.d | n.d | 40 | 50 | 60 |
 <!-- /tableau -->
-
-2008 Cible
-
-Pourcentage des demandeurs d’emploi indemnisés par le régime d’assurance chômage contrôlés
-
-1
-
-Pourcentage de demandeurs d’emploi indemnisés par le régime de solidarité contrôlés
-
-2
-
-Nombres de contrôles par agent pour le régime assurance chômage (moyenne mensuelle)
-
-90
-
-Nombres de contrôles par agent pour le régime de solidarité (moyenne mensuelle)
-
-60
 
 Précisions méthodologiques : Deux sous indicateurs ; pourcentage de demandeurs d’emploi indemnisés contrôlés et nombre (moyenne mensuelle) de contrôles des demandeurs d’emploi indemnisés les agents au sein des services du contrôle de la recherche d’emploi (SCRE) des directions départementales du travail, de l’emploi et de la formation professionnelle (DDTEFP). Premier sous-indicateur : Ratio (Nombre de contrôles effectués par les DDTEFP en allocation de retour à l’emploi – ARE) / (nombre de demandeurs d’emploi indemnisés en ARE). Ratio similaire pour le régime de solidarité. Source des données : DDTEFP - Unédic. Second sous-indicateur : Ratio (nombre de contrôles effectués par les DDTEFP en allocation de retour à l’emploi – ARE) / (nombre d’agents chargés du contrôle en ETP). Ratio similaire pour le régime de solidarité. Moyenne mensuelle. Source des données : DDTEFP. La notion de contrôle recouvre toutes les situations de contrôle :
 
@@ -1618,46 +1566,16 @@ La variété des situations individuelles et des possibilités d'embauches condu
 <!-- tableau id=p067-t295 pages=67 -->
 INDICATEUR 4.1 : Taux d’insertion dans l’emploi durable, 6 mois après la sortie des contrats aidés CIE et CAE, contrats d’avenir et CI-RMA
 
-| Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| % |  |  |  | 58 | 61 |
-| % |  |  |  | 59 | 62 |
-| % |  |  |  | 23 | 28 |
-| % |  |  |  | 21 | 26 |
-| % |  |  |  | 22 | 26 |
-| % |  |  |  | 28 | 30 |
-| % |  |  |  | 25 | 28 |
+|  | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2008 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| CIE : Demandeurs d’emploi de longue durée sortis d’un CIE et ayant retrouvé un emploi durable / total des sorties du CIE | % |  |  |  | 58 | 61 | 65 |
+| CIE : Seniors sortis d’un CIE et ayant retrouvé un emploi durable / total des sorties du CIE | % |  |  |  | 59 | 62 | 65 |
+| CAE : Demandeurs d’emploi de longue durée sortis d’un CAE et ayant retrouvé un emploi durable / total des sorties du CAE | % |  |  |  | 23 | 28 | 35 |
+| CAE : Seniors sortis d’un CAE et ayant retrouvé un emploi durable / total des sorties du CAE | % |  |  |  | 21 | 26 | 35 |
+| Contrat d’avenir : bénéficiaires du RMI sortis d’un contrat d’avenir et ayant retrouvé un emploi durable/total des sorties du contrat d’avenir | % |  |  |  | 22 | 26 | 30 |
+| Contrat d’avenir : bénéficiaires de l’ASS, de l’API et de l’AAH sortis d’un contrat d’avenir et ayant retrouvé un emploi durable/total des sorties du contrat d’avenir | % |  |  |  | 28 | 30 | 32 |
+| CIRMA : bénéficiaires de l’ASS, de l’API et de l’AAH sortis d’un CI-RMA et ayant retrouvé un emploi durable/total des sorties du CI-RMA | % |  |  |  | 25 | 28 | 31 |
 <!-- /tableau -->
-
-2008 Cible
-
-CIE : Demandeurs d’emploi de longue durée sortis d’un CIE et ayant retrouvé un emploi durable / total des sorties du CIE
-
-65
-
-CIE : Seniors sortis d’un CIE et ayant retrouvé un emploi durable / total des sorties du CIE
-
-65
-
-CAE : Demandeurs d’emploi de longue durée sortis d’un CAE et ayant retrouvé un emploi durable / total des sorties du CAE
-
-35
-
-CAE : Seniors sortis d’un CAE et ayant retrouvé un emploi durable / total des sorties du CAE
-
-35
-
-Contrat d’avenir : bénéficiaires du RMI sortis d’un contrat d’avenir et ayant retrouvé un emploi durable/total des sorties du contrat d’avenir
-
-30
-
-Contrat d’avenir : bénéficiaires de l’ASS, de l’API et de l’AAH sortis d’un contrat d’avenir et ayant retrouvé un emploi durable/total des sorties du contrat d’avenir
-
-32
-
-CIRMA : bénéficiaires de l’ASS, de l’API et de l’AAH sortis d’un CI-RMA et ayant retrouvé un emploi durable/total des sorties du CI-RMA
-
-31
 
 Précisions méthodologiques : Pour les sortants de CIE ou CAE demandeurs d’emploi de 2 ans ou plus ou seniors à l’entrée en contrat : (Nombre de personnes en CDI ou CDD de plus de 6 mois, 6 mois après la sortie de CIE ou CAE) / (nombre total de sortants de CIE ou CAE). Pour les sortants de Contrats d’avenir bénéficiaires du RMI ou de l’ASS, de l’AAH, de l’API : (Nombre de personnes en CDI ou CDD de plus de 6 mois, 6 mois après la sortie de contrat d’avenir) / (nombre total de sortants de contrats d’avenir). Pour les sortants de CI-RMA bénéficiaires de l’ASS, de l’AAH, de l’API : (Nombre de personnes en CDI ou CDD de plus de 6 mois, 6 mois après la sortie de CI-RMA) / (nombre total de sortants de CI-RMA). Ces contrats ayant été créés en 2005, seules les données à partir de 2006 pourront être mesurées. Cet indicateur sera disponible pour le RAP 2007. Sources de données : CNASEA / DARES
 
@@ -4389,26 +4307,14 @@ Cet objectif est transversal à l’ensemble du programme. Pour contribuer effic
 <!-- tableau id=p160-t474 pages=160 -->
 INDICATEUR 1.1 : Part des contrôles portant sur les priorités de la politique du travail
 
-| Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| % |  |  |  |  |  |
-| % |  |  |  |  |  |
-| % |  |  |  |  |  |
-| % |  |  |  |  |  |
-| % |  |  |  |  |  |
+|  | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2009 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Part des contrôles portant sur les priorités de la politique du travail | % |  |  |  |  |  |  |
+| Part des contrôles portant sur la prévention des risques différés | % |  |  |  |  |  |  |
+| Part des contrôles portant sur la situation des salariés en situation de précarité (en CDD ou contrat d’intérim) | % |  |  |  |  |  |  |
+| Part des contrôles portant sur l’organisation d’élections de délégués du personnel | % |  |  |  |  |  |  |
+| Part des contrôles portant sur le travail illégal | % |  |  |  |  |  |  |
 <!-- /tableau -->
-
-2009 Cible
-
-Part des contrôles portant sur les priorités de la politique du travail
-
-Part des contrôles portant sur la prévention des risques différés
-
-Part des contrôles portant sur la situation des salariés en situation de précarité (en CDD ou contrat d’intérim)
-
-Part des contrôles portant sur l’organisation d’élections de délégués du personnel
-
-Part des contrôles portant sur le travail illégal
 
 Indicateur de synthèse : Précisions méthodologiques : Il s’agit de la proportion de contrôles effectués par les services d’inspection du travail sur les quatre grandes priorités de la politique du travail détaillées par les sous-indicateurs ci après, au regard du nombre total de contrôles effectués. Sous-indicateur 1: Précisions méthodologiques : Il s’agit de la proportion de contrôles effectués par les services d’inspection du travail sur la prévention des risques différés, au regard du nombre total de contrôles effectués. La notion de « risques différés » recouvre les risques à effets retardés pesant sur la santé des salariés et qui se déclenchent tardivement après une certaine période d’exposition. Sous-indicateur 2: Précisions méthodologiques : Il s’agit de la proportion de contrôles effectués par les services d’inspection du travail sur la situation des salariés en situation de précarité, au regard du nombre total de contrôles effectués. Sous-indicateur 3: Précisions méthodologiques : Il s’agit de la proportion de contrôles effectués par les services d’inspection du travail sur l’organisation d’élections de délégués du personnel, au regard du nombre total de contrôles effectués.
 

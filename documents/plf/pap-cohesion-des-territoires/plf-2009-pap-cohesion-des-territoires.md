@@ -752,25 +752,11 @@ Malgré ses limites (les performances identiques entre deux « 115 » pouvant  s
 <!-- tableau id=p034-t268 pages=34 -->
 (du point de vue de l’usager)
 
-| Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision actualisée | 2009 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| coef. de variation | 0,8 | 0,9 |  | 0,7 | 0,65 |
-| › % | nd | nd |  | 20 | 22 |
+|  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision actualisée | 2009 Prévision | 2011 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| "Taux de répartition territoriale des maisons-relais au regard des publics cibles relevant du dispositif " | coef. de variation | 0,8 | 0,9 |  | 0,7 | 0,65 | 0,55 |
+| "Proportion de places en logement adapté par rapport au nombre de places d’hébergement" | › % | nd | nd |  | 20 | 22 | 26 |
 <!-- /tableau -->
-
-2011 Cible
-
-"Taux de répartition territoriale des
-
-0,55
-
-maisons-relais au regard des publics cibles relevant du dispositif "
-
-"Proportion de places en logement adapté
-
-26
-
-par rapport au nombre de places d’hébergement"
 
 Précisions méthodologiques sous- indicateur 1 : Cet indicateur mesure la bonne adéquation de la répartition des maisons relais sur le territoire en fonction de la  population cible Le coefficient de variation est un indicateur de dispersion (écart type par rapport à la moyenne). Plus on se rapproche de zéro, plus l’objectif de couverture du territoire est réalisé. Source : Enquête annuelle à partir des recueils de données CNAF et DGAS / DRASS / DDASS. Au numérateur : écart-type du ratio nombre de places en maisons-relais/ population cible (bénéficiaires de l’AAH, du RMI, isolés et âgés de plus de 40 ans). Source des données : DGAS/DRASS/DDASS. Enquête annuelle à partir du recueil des données CNAF et DGAS. Périodicité : annuelle Cette présentation est connue des services déconcentrés et ne pose pas de problème. La DGAS fournit chaque année pour chaque département le coefficient de variation qui le regarde. Précisions méthodologiques sous-indicateur 2 : Nombre de places en résidences d’accueil et maisons-relais / Nombre de places d’hébergement (CHU et CHRS). Source des données : Maison-relais : base de données nationale Hébergement (CHU et CHRS) : tableau de bord DGAS
 
@@ -1846,57 +1832,21 @@ Instauré dans le cadre du plan de cohésion sociale et de la loi de programmati
 <!-- tableau id=p075-t154 pages=75 -->
 (du point de vue du citoyen)
 
-| Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision actualisée | 2009 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| % | 5,5 | 4,2 |  |  |  |
-| % | 4,9 | 4,1 |  |  |  |
-| % | 2,5 | 2,1 |  |  |  |
-| points | 0,6 | 0,2 | 1,2 | 0,2 | 0,2 |
-| points | 2,4 | 2 | 2,0 | 1,8 | 1,5 |
-| % | 64,2 | 70,3 |  |  |  |
-| % | 66,7 | 70,8 |  |  |  |
-| % | 80,4 | 83,4 |  |  |  |
-| points | -2,5 | -0,5 | -3,0 | -0,5 | -0,5 |
-| points | -13,7 | -12,6 | -9 | -11 | -10 |
+|  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision actualisée | 2009 Prévision | 2011 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| % d’élèves en retard de 2 ans ou plus en 6ème dans les collèges situés en ZUS et sur lesquels intervient une ERE (a) | % | 5,5 | 4,2 |  |  |  | - |
+| % d’élèves en retard de 2 ans ou plus en 6ème dans les collèges situés en ZUS (b) | % | 4,9 | 4,1 |  |  |  | - |
+| % d’élèves en retard de 2 ans ou plus en 6ème dans les collèges situés hors ZUS (c) | % | 2,5 | 2,1 |  |  |  | - |
+| écart (a)-(b) | points | 0,6 | 0,2 | 1,2 | 0,2 | 0,2 | 0 |
+| écart (b-c) | points | 2,4 | 2 | 2,0 | 1,8 | 1,5 | 1,0 |
+| taux de réussite au brevet des collèges des élèves scolarisés en ZUS et sur lesquels intervient une ERE(a’) | % | 64,2 | 70,3 |  |  |  | - |
+| taux de réussite au brevet des collèges des élèves scolarisés en ZUS (b’) | % | 66,7 | 70,8 |  |  |  | - |
+| taux de réussite au brevet des collèges des élèves scolarisés hors ZUS (c’) | % | 80,4 | 83,4 |  |  |  | - |
+| écart (a’)-(b’) | points | -2,5 | -0,5 | -3,0 | -0,5 | -0,5 | 0 |
+| écart (b’’)-(c’’) | points | -13,7 | -12,6 | -9 | -11 | -10 | -5 |
 <!-- /tableau -->
 
-2011 Cible
-
-% d’élèves en retard de 2 ans ou plus en
-
--
-
-6ème dans les collèges situés en ZUS et sur lesquels intervient une ERE (a)
-
-% d’élèves en retard de 2 ans ou plus en
-
-6ème dans les collèges situés en ZUS (b) -
-
-% d’élèves en retard de 2 ans ou plus en
-
--
-
-6ème dans les collèges situés hors ZUS (c)
-
-écart (a)-(b) 0 écart (b-c) 1,0 taux de réussite au brevet des collèges
-
--
-
-des élèves scolarisés en ZUS et sur lesquels intervient une ERE(a’)
-
-taux de réussite au brevet des collèges
-
--
-
-des élèves scolarisés en ZUS (b’)
-
-taux de réussite au brevet des collèges
-
--
-
-des élèves scolarisés hors ZUS (c’)
-
-écart (a’)-(b’) 0 écart (b’’)-(c’’) -5 Précisions méthodologiques :
+Précisions méthodologiques :
 
 Sources des données :
 
@@ -1985,32 +1935,12 @@ Source de données : délégation interministérielle à la ville – système G
 <!-- tableau id=p077-t476 pages=77 -->
 (du point de vue de l’usager)
 
-| Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision actualisée | 2009 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| % | 34 | 34 | 12 | 25 | 15 |
-| % | n.d | 96 |  | 95 | 96 |
-| % | n.d | 24 |  | 16 | 14 |
+|  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision actualisée | 2009 Prévision | 2010 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Evolution de la diffusion par la DIV d’informations par NTIC | % | 34 | 34 | 12 | 25 | 15 | 12 |
+| Indice de satisfaction des utilisateurs des informations diffusées par l’INTERNET de la DIV | % | n.d | 96 |  | 95 | 96 | 100 |
+| Evolution de la fréquentation des centres de ressources régionaux | % | n.d | 24 |  | 16 | 14 | 14 |
 <!-- /tableau -->
-
-2010 Cible
-
-Evolution de la diffusion par la DIV
-
-12
-
-d’informations par NTIC
-
-Indice de satisfaction des utilisateurs des
-
-100
-
-informations diffusées par l’INTERNET de la DIV
-
-Evolution de la fréquentation des centres
-
-14
-
-de ressources régionaux
 
 Précisions méthodologiques
 
@@ -2123,28 +2053,12 @@ Parmi les 751 zones urbaines sensibles et les quartiers ayant obtenu une déroga
 <!-- tableau id=p080-t475 pages=80 -->
 (du point de vue du contribuable)
 
-| Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision actualisée | 2009 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| % | 74 | 75 | 70 | 74 | 73 |
-| % | 13 | 16 | 22 | 17 | 18 |
-| % | 13 | 9 | 8 | 9 | 9 |
+|  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision actualisée | 2009 Prévision | 2013 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| part des crédits réservés aux 189 sites prioritaires | % | 74 | 75 | 70 | 74 | 73 | 70 |
+| part des crédits consacrés aux sites relevant du 2ème cercle de priorité | % | 13 | 16 | 22 | 17 | 18 | 25 |
+| part des crédits consacrés aux autres ZUS et sites dérogatoires | % | 13 | 9 | 8 | 9 | 9 | 5 |
 <!-- /tableau -->
-
-2013 Cible
-
-part des crédits réservés aux 189 sites
-
-70
-
-prioritaires part des crédits consacrés aux sites
-
-25
-
-relevant du 2ème cercle de priorité part des crédits consacrés aux autres ZUS
-
-5
-
-et sites dérogatoires
 
 Précisions méthodologiques :
 
@@ -2178,41 +2092,17 @@ Précisions méthodologiques : indicateur nouveau. Sources des données : systè
 <!-- tableau id=p081-t399 pages=81 -->
 (du point de vue du contribuable)
 
-| Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision actualisée | 2009 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| points | 105,4 | 110,5 |  |  |  |
-| points | 1,6 | 0,2 |  | 0 | 0 |
-| points | 101,0 | 100,6 |  |  |  |
-| points | -6,0 | -9,6 |  | 0 | 0 |
-| points | 100,5 | 106,3 |  |  |  |
-| points | -6,5 | -3,9 |  | 0 | 0 |
+|  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision actualisée | 2009 Prévision | 2013 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Evolution du coût moyen du m² de logement social construit (indice base 100 en 2005) | points | 105,4 | 110,5 |  |  |  | sans objet |
+| Différence | points | 1,6 | 0,2 |  | 0 | 0 | < 0 |
+| Evolution du coût moyen du m² de logement social détruit (indice base 100 en 2005) | points | 101,0 | 100,6 |  |  |  | s.o |
+| Différence | points | -6,0 | -9,6 |  | 0 | 0 | s.o |
+| Evolution du coût moyen du m² de logement social réhabilité (indice base 100 en 2005) | points | 100,5 | 106,3 |  |  |  | sans objet |
+| Différence | points | -6,5 | -3,9 |  | 0 | 0 | < 0 |
 <!-- /tableau -->
 
-2013 Cible
-
-Evolution du coût moyen du m² de
-
-sans objet
-
-logement social construit (indice base 100 en 2005)
-
-Différence < 0
-
-Evolution du coût moyen du m² de
-
-s.o
-
-logement social détruit (indice base 100 en 2005)
-
-Différence s.o
-
-Evolution du coût moyen du m² de
-
-sans objet
-
-logement social réhabilité (indice base 100 en 2005)
-
-Différence < 0 Précisions méthodologiques :
+Précisions méthodologiques :
 
 Sources des données : délégation interministérielle à la ville - agence nationale pour la rénovation urbaine. Explications sur la construction de l’indicateur :
 
@@ -4538,25 +4428,16 @@ Par ailleurs, tout particulièrement dans les zones tendues, il convient d’agi
 <!-- tableau id=p157-t520 pages=157 -->
 (du point de vue du contribuable)
 
-| Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision actualisée | 2009 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| % | 22,6 | 22,5 | 22,4 | 22,4 | 21 |
-| % | 20 | 19,9 | 19,8 | 19,8 | 19,4 |
-| % | 18,2 | 18,1 | 18 | 18 | 17,6 |
-| % | 9,5 |  |  | 9,5 | 10 |
+|  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision actualisée | 2009 Prévision | 2011 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 1-1-1 Pourcentage des demandeurs de logement social pour lesquels l’ancienneté de la demande est supérieure à 1,5 fois l’ancienneté moyenne en zone tendue, moyennement tendue et détendue |  |  |  |  |  |  |  |
+| En zone tendue | % | 22,6 | 22,5 | 22,4 | 22,4 | 21 | 20 |
+| En zone moyennement tendue | % | 20 | 19,9 | 19,8 | 19,8 | 19,4 | 18 |
+| En zone détendue | % | 18,2 | 18,1 | 18 | 18 | 17,6 | 16 |
+| 1-1-2 Taux de mobilité dans le parc social | % | 9,5 |  |  | 9,5 | 10 | 12 |
 <!-- /tableau -->
 
-2011 Cible
-
-1-1-1 Pourcentage des demandeurs de logement social pour lesquels l’ancienneté de la demande est supérieure à 1,5 fois l’ancienneté moyenne en zone tendue, moyennement tendue et détendue
-
-En zone tendue 20
-
-En zone moyennement tendue 18
-
-En zone détendue 16
-
-1-1-2 Taux de mobilité dans le parc social 12 Précisions méthodologiques :
+Précisions méthodologiques :
 
 - Sous-indicateur 1-1-1 « Pourcentage des demandeurs de logement social pour lesquels l’ancienneté de la demande est supérieure à 1,5 fois l’ancienneté moyenne ». Les données permettant de renseigner cet indicateur sont issues du fichier du « numéro unique d’enregistrement des demandes de logement social » instauré par la loi du 29 juillet 1998 relative à la lutte contre l’exclusion. Les zones tendues, moyennement tendues et détendues auxquelles il est fait référence correspondent respectivement aux zones A, B et C du dispositif dit « amortissement Robien » institué par la loi du 2 juillet 2003 urbanisme et habitat. Source des données : Ministère du logement et de la ville.
 
@@ -4645,39 +4526,13 @@ Objectif concourant aux politiques transversales suivantes :
 <!-- tableau id=p159-t573 pages=159 -->
 (du point de vue du citoyen)
 
-| Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision actualisée | 2009 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| % | 62 | 66 | 129 | 129 | 100 |
-| % | 100 | 93 | 163 | 163 | 100 |
-| % | 157 | 136 | 266 | 266 | 150 |
-| % | 475 | 292 | 641 | 641 | 300 |
+|  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision actualisée | 2009 Prévision | 2011 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Communes ayant entre 0 et 5 % de logements locatifs sociaux | % | 62 | 66 | 129 | 129 | 100 | >=100 |
+| Communes ayant entre 5 et 10 % de logements locatifs sociaux | % | 100 | 93 | 163 | 163 | 100 | >=100 |
+| Communes ayant entre 10 et 15% de logements locatifs sociaux | % | 157 | 136 | 266 | 266 | 150 | >=100 |
+| Communes ayant entre 15 et 20 % de logements locatifs sociaux | % | 475 | 292 | 641 | 641 | 300 | >=100 |
 <!-- /tableau -->
-
-2011 Cible
-
-Communes ayant entre 0 et 5 % de
-
->=100
-
-logements locatifs sociaux
-
-Communes ayant entre 5 et 10 % de
-
->=100
-
-logements locatifs sociaux
-
-Communes ayant entre 10 et 15% de
-
->=100
-
-logements locatifs sociaux
-
-Communes ayant entre 15 et 20 % de
-
->=100
-
-logements locatifs sociaux
 
 Précisions méthodologiques : Les communes soumises à l’article 55 de la loi SRU sont réparties chaque année en 4 tranches au regard de leur taux de logements locatifs sociaux de l’année précédente. L’échéancier de réalisation des logements locatifs sociaux est découpé par période triennale à partir du 1er janvier 2002. Chaque période triennale est assortie d’un objectif de réalisation actualisé en tenant compte de l’évolution du parc de résidences principales et des logements locatifs sociaux mis en service au terme de la période triennale. L’objectif triennal donne lieu à des objectifs annuels moyens.
 

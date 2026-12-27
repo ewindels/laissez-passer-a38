@@ -1965,32 +1965,12 @@ La part des adoptions réalisées par l’intermédiaire de l’AFA en 2013 est 
 <!-- entete-page: 62 Actions en faveur des familles vulnérables Programme n° 106 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2013 -->
 
 <!-- tableau id=p062-t113 pages=62 -->
-| Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée PAP 2014 | 2013 Réalisation |
-| --- | --- | --- | --- | --- | --- |
-| % | 5,6 | 5,6 | 5,6 | 6 | 6,7 |
-| % | 35,8 | 37,5 | 35 | 35 | 38,8 |
-| % | 82 | 82 | 80 | 80 | ND |
+|  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée PAP 2014 | 2013 Réalisation | 2015 Cible PAP 2013 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Taux d’appels traités par un écoutant du SNATED (pour 100 appels décrochés par le pré-accueil) | % | 5,6 | 5,6 | 5,6 | 6 | 6,7 | 6 |
+| Taux d’appels transmis aux conseils généraux (pour 100 appels traités) | % | 35,8 | 37,5 | 35 | 35 | 38,8 | 35,5 |
+| Taux d’appels transmis aux conseils généraux ayant donné lieu à une décision de protection de l’enfance (pour 100 appels transmis) | % | 82 | 82 | 80 | 80 | ND | 80 |
 <!-- /tableau -->
-
-2015 Cible PAP 2013
-
-Taux d’appels traités par un écoutant du
-
-6
-
-SNATED (pour 100 appels décrochés par le pré-accueil)
-
-Taux d’appels transmis aux conseils
-
-35,5
-
-généraux (pour 100 appels traités)
-
-Taux d’appels transmis aux conseils
-
-80
-
-généraux ayant donné lieu à une décision de protection de l’enfance (pour 100 appels transmis)
 
 Commentaires techniques
 

@@ -986,25 +986,11 @@ De plus, afin de renforcer le système de défense sanitaire, un nouvel établis
 <!-- tableau id=p049-t291 pages=49 -->
 (du point de vue de l’usager)
 
-| Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision actualisée | 2009 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| % | 75 | 60 | 80 | 80 | 85 |
-| % | 79 | 80 | 75 | 75 | 75 |
+|  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision actualisée | 2009 Prévision | 2011 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Pourcentage de plans sur lesquels il y a eu soit retour d’expérience, soit exercice, au cours des trois dernières années | % | 75 | 60 | 80 | 80 | 85 | 100 |
+| Pourcentage de procédures modifiées ou créées dans un délai de douze mois à la suite d’alertes sanitaires ayant fait l’objet d’un retour d’expérience | % | 79 | 80 | 75 | 75 | 75 | 80 |
 <!-- /tableau -->
-
-2011 Cible
-
-Pourcentage de plans sur lesquels il y a eu
-
-100
-
-soit retour d’expérience, soit exercice, au cours des trois dernières années
-
-Pourcentage de procédures modifiées ou
-
-80
-
-créées dans un délai de douze mois à la suite d’alertes sanitaires ayant fait l’objet d’un retour d’expérience
 
 Précisions méthodologiques : Il s’agit des plans nationaux et procédures créées ou modifiées suite à des alertes sanitaires ayant fait l’objet d’un retour d’expérience en administration centrale, en services déconcentrés, et au sein des agences sanitaires. Certains plans peuvent faire l’objet de plusieurs améliorations dans ce délai ; une seule prise en compte est retenue pour la sincérité du résultat global. Source des données : Département des urgences sanitaires (direction générale de la santé), directions régionales et départementales des affaires sanitaires et sociales, Agences de sécurité sanitaire.
 
@@ -4539,25 +4525,11 @@ L’évolution des dépenses moyennes par bénéficiaire de la CMUc doit être c
 <!-- tableau id=p155-t396 pages=155 -->
 (du point de vue du contribuable)
 
-| Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision actualisée | 2009 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| % | 60 | 36 | 25 | 25 | 25 |
-| % | n.c. | 5,2 | 25 | 25 | 25 |
+|  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision actualisée | 2009 Prévision | 2011 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Nombre de divergences constatées entre les ressources déclarées et les ressources vérifiées auprès de la DGI ou de la CAF | % | 60 | 36 | 25 | 25 | 25 | 25 |
+| Nombre de bénéficiaires à consommation atypique / total des bénéficiaires de la CMUc ayant fait l’objet d’un contrôle de carte vitale | % | n.c. | 5,2 | 25 | 25 | 25 | 25 |
 <!-- /tableau -->
-
-2011 Cible
-
-Nombre de divergences constatées entre
-
-25
-
-les ressources déclarées et les ressources vérifiées auprès de la DGI ou de la CAF
-
-Nombre de bénéficiaires à consommation
-
-25
-
-atypique / total des bénéficiaires de la CMUc ayant fait l’objet d’un contrôle de carte vitale
 
 Précisions méthodologiques :
 
@@ -4569,32 +4541,12 @@ Précisions méthodologiques :
 <!-- tableau id=p155-t696 pages=155 -->
 (du point de vue du contribuable)
 
-| Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision actualisée | 2009 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| % | 64 | n.c. | 60 | 60 | 60 |
-| % | 27 | 27 | 25 | 25 | 25 |
-| % | 6,6 | 6,7 | 5 | 5 | 5 |
+|  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision actualisée | 2009 Prévision | 2011 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Ecart sur la dépense totale hors ALD (affections de longue durée) | % | 64 | n.c. | 60 | 60 | 60 | 60 |
+| Ecart sur la dépense en soins de ville hors ALD | % | 27 | 27 | 25 | 25 | 25 | 25 |
+| Evolution de la part complémentaire moyenne de la dépense d’un bénéficiaire de la CMUc | % | 6,6 | 6,7 | 5 | 5 | 5 | 5 |
 <!-- /tableau -->
-
-2011 Cible
-
-Ecart sur la dépense totale hors ALD
-
-60
-
-(affections de longue durée)
-
-Ecart sur la dépense en soins de ville hors
-
-25
-
-ALD
-
-Evolution de la part complémentaire
-
-5
-
-moyenne de la dépense d’un bénéficiaire de la CMUc
 
 <!-- p. 156 -->
 <!-- entete-page: 156 Protection maladie Programme n° 183 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2009 -->

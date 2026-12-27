@@ -3033,32 +3033,12 @@ Le premier sous-indicateur est construit en effectuant la moyenne des marges des
 <!-- tableau id=p099-t148 pages=99 -->
 (du point de vue du citoyen)
 
-| Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision mi 2010 | 2010 Réalisation |
-| --- | --- | --- | --- | --- | --- |
-| % | 5,68 | 5,61 | 6,5 | 6 | 4,75 |
-| % | 17,39 | 18,04 | 30 | 25 | 10,01 |
-| % | 95,12 | 96,64 | 93 | 96 | 96,87 |
+|  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision mi 2010 | 2010 Réalisation | 2011 Cible PAP 2010 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Taux de transformation des dépôts d’épargne-logement en prêts épargne-logement | % | 5,68 | 5,61 | 6,5 | 6 | 4,75 | 7 |
+| Taux de clôtures de PEL donnant lieu à un prêt d’épargne-logement | % | 17,39 | 18,04 | 30 | 25 | 10,01 | 40 |
+| Part des dépôts épargne-logement finançant les prêts à l’habitat | % | 95,12 | 96,64 | 93 | 96 | 96,87 | 93 |
 <!-- /tableau -->
-
-2011 Cible PAP 2010
-
-Taux de transformation des dépôts
-
-7
-
-d’épargne-logement en prêts épargne-logement
-
-Taux de clôtures de PEL donnant lieu à un
-
-40
-
-prêt d’épargne-logement
-
-Part des dépôts épargne-logement
-
-93
-
-finançant les prêts à l’habitat
 
 Commentaires techniques
 

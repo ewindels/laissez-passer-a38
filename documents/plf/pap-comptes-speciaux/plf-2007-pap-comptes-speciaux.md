@@ -5115,43 +5115,19 @@ Le succès des opérations de cessions résulte en second lieu de l’intérêt 
 <!-- tableau id=p216-t478 pages=216 -->
 INDICATEUR 2.1 : Écarts entre les recettes de cessions et les valeurs intrinsèque et boursière des participations cédées
 
-| Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| M€ | \+ 253,7 | > 0 | \+ 727 | > 0 | > 0 |
-| % | 3,60 | > 0 | 5,30 | > 0 | > 0 |
-| M€ | - 73 | < 0 | - 21 | 0 | 0 |
-| › % | - 2,82 | - 3 / + 1 | - 0,60 | - 3 / + 1 | - 3 / + 1 |
-| M€ | - 61 |  | - 143 | 0 | 0 |
-| › % | - 2,35 |  | - 4,13 | - 3 / + 1 | - 3 / + 1 |
-| M€ | - 133 |  | - 164 | 0 | 0 |
-| › % | - 5,18 |  | - 4,77 | - 3 / + 1 | - 3 / + 1 |
+|  | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2008 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Écart entre les recettes de cessions et leur valeur fixée par la CPT | M€ | \+ 253,7 | > 0 | \+ 727 | > 0 | > 0 | > 0 |
+| Ratio Écart / Recettes de cessions | % | 3,60 | > 0 | 5,30 | > 0 | > 0 | > 0 |
+| Écart entre les recettes de cessions et la valeur boursière moyenne sur les 30 jours de bourse précédents chaque opération | M€ | - 73 | < 0 | - 21 | 0 | 0 | 0 |
+| Ratio Écart / Recettes de cessions | › % | - 2,82 | - 3 / + 1 | - 0,60 | - 3 / + 1 | - 3 / + 1 | 0 |
+| Écart entre les recettes de cessions et la valeur boursière moyenne sur les 30 jours de bourse suivants chaque opération | M€ | - 61 |  | - 143 | 0 | 0 | 0 |
+| Ratio Écart / Recettes de cessions | › % | - 2,35 |  | - 4,13 | - 3 / + 1 | - 3 / + 1 | 0 |
+| Écart entre les recettes de cessions et la valeur boursière moyenne sur les 30 jours de bourse précédents et suivants chaque opération | M€ | - 133 |  | - 164 | 0 | 0 | 0 |
+| Ratio Écart / Recettes de cessions | › % | - 5,18 |  | - 4,77 | - 3 / + 1 | - 3 / + 1 | 0 |
 <!-- /tableau -->
 
-2008 Cible
-
-Écart entre les recettes de cessions et leur valeur fixée par la CPT
-
-\> 0
-
-Ratio  Écart / Recettes de cessions > 0
-
-Écart entre les recettes de cessions et la valeur boursière moyenne sur les 30 jours de bourse précédents chaque opération
-
-0
-
-Ratio  Écart / Recettes de cessions 0
-
-Écart entre les recettes de cessions et la valeur boursière moyenne sur les 30 jours de bourse suivants chaque opération
-
-0
-
-Ratio  Écart / Recettes de cessions 0
-
-Écart entre les recettes de cessions et la valeur boursière moyenne sur les 30 jours de bourse précédents et suivants chaque opération
-
-0
-
-Ratio  Écart / Recettes de cessions 0 Explications sur la construction de l’indicateur : Les deux premières lignes de valeurs de l’indicateur concernent les cessions directes d’entreprises, pour lesquelles un avis CPT est requis par les lois de privatisations. Les six autres lignes de valeurs de l’indicateur concernent les cessions d’entreprises dont le capital est déjà ouvert et qui sont donc cotées en bourse (le cours relevé est le cours de clôture pour chacune des valeurs concernées). Les écarts sont donnés en valeur, en rapportant le prix effectif de cession (qu’il s’agisse d’une cession dans le cadre d’une offre à prix ouvert [OPO] ou d’un placement global garanti [PGG]) au prix fixé par la CPT, pour les deux premières lignes, et à la moyenne des cours de bourse 30 jours avant et/ou après l’opération, pour les six autres lignes. Les opérations qui rentrent dans la construction des deux premières lignes de valeurs sont :
+Explications sur la construction de l’indicateur : Les deux premières lignes de valeurs de l’indicateur concernent les cessions directes d’entreprises, pour lesquelles un avis CPT est requis par les lois de privatisations. Les six autres lignes de valeurs de l’indicateur concernent les cessions d’entreprises dont le capital est déjà ouvert et qui sont donc cotées en bourse (le cours relevé est le cours de clôture pour chacune des valeurs concernées). Les écarts sont donnés en valeur, en rapportant le prix effectif de cession (qu’il s’agisse d’une cession dans le cadre d’une offre à prix ouvert [OPO] ou d’un placement global garanti [PGG]) au prix fixé par la CPT, pour les deux premières lignes, et à la moyenne des cours de bourse 30 jours avant et/ou après l’opération, pour les six autres lignes. Les opérations qui rentrent dans la construction des deux premières lignes de valeurs sont :
 
 - pour 2004 : l’ouverture du capital de Snecma (juin), la cession secondaire de titres France Télécom (septembre) et la cession secondaire de titres Air France-KLM (décembre) ;
 
@@ -5173,35 +5149,17 @@ Les opérations qui entrent dans la construction des six dernières lignes de va
 <!-- tableau id=p217-t277 pages=217 -->
 INDICATEUR 2.2 : Taux des commissions versées par l’État à ses conseils
 
-| Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| % | 0,68 | 0,93 | 0,93 | << 1 | << 1 |
-| % | 0,50 | 0,71 | 0,31 | << 1 | << 1 |
-| % | 1,83 | 1,27 | 1,25 | << 1,8 | << 1,8 |
-| % | 1,83 | 1,1 | 1,2 | << 1,8 | << 1,8 |
-| % | 3,71 | 3,5 | 2,67 | << 3,5 | << 3,5 |
-| % | 3,7 | 3,5 | 3,5 | << 3,5 | << 3,5 |
+|  | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2008 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Taux moyen des commissions versées lors des opérations conduites sous la forme de placements privés par construction accélérée de livres d’ordre | % | 0,68 | 0,93 | 0,93 | << 1 | << 1 | << 1 |
+| Taux pondéré par le produit des cessions | % | 0,50 | 0,71 | 0,31 | << 1 | << 1 | << 1 |
+| Taux moyen des commissions versées lors des opérations de placement traditionnelles auprès d’investisseurs institutionnels | % | 1,83 | 1,27 | 1,25 | << 1,8 | << 1,8 | << 1,5 |
+| Taux pondéré par le produit des cessions | % | 1,83 | 1,1 | 1,2 | << 1,8 | << 1,8 | << 1,5 |
+| Taux moyen des commissions versées lors des opérations de placement auprès des particuliers | % | 3,71 | 3,5 | 2,67 | << 3,5 | << 3,5 | << 3,5 |
+| Taux pondéré par le produit des cessions | % | 3,7 | 3,5 | 3,5 | << 3,5 | << 3,5 | << 3,5 |
 <!-- /tableau -->
 
-2008 Cible
-
-Taux moyen des commissions versées lors des opérations conduites sous la forme de placements privés par construction accélérée de livres d’ordre
-
-<< 1
-
-Taux pondéré par le produit des cessions << 1
-
-Taux moyen des commissions versées lors des opérations de placement traditionnelles auprès d’investisseurs institutionnels
-
-<< 1,5
-
-Taux pondéré par le produit des cessions << 1,5
-
-Taux moyen des commissions versées lors des opérations de placement auprès des particuliers
-
-<< 3,5
-
-Taux pondéré par le produit des cessions << 3,5 Explications sur la construction de l’indicateur : les coûts incluent les études conduites pour le compte de l’État préalablement à une cession ainsi que les commissions versées par l’État dans le cadre des syndicats constitués pour la conduite des opérations de marché sur ses participations (commissions de placement, de garantie de placement, commissions de succès). Trois types de placements, qui présentent des degrés de complexité et de mobilisation des réseaux bancaires différents (très forts pour une opération de placement auprès de particuliers, très faibles dans le cadre d’une opération de placement sous la forme d’ABB), font chacun l’objet de deux lignes de valeurs de l’indicateur. Pour chacun des trois types de placements, deux calculs sont effectués : le premier est une moyenne simple des taux, le second rapporte le montant cumulé des commissions au produit annuel des opérations. Les opérations qui rentrent dans la construction de l’indicateur sont :
+Explications sur la construction de l’indicateur : les coûts incluent les études conduites pour le compte de l’État préalablement à une cession ainsi que les commissions versées par l’État dans le cadre des syndicats constitués pour la conduite des opérations de marché sur ses participations (commissions de placement, de garantie de placement, commissions de succès). Trois types de placements, qui présentent des degrés de complexité et de mobilisation des réseaux bancaires différents (très forts pour une opération de placement auprès de particuliers, très faibles dans le cadre d’une opération de placement sous la forme d’ABB), font chacun l’objet de deux lignes de valeurs de l’indicateur. Pour chacun des trois types de placements, deux calculs sont effectués : le premier est une moyenne simple des taux, le second rapporte le montant cumulé des commissions au produit annuel des opérations. Les opérations qui rentrent dans la construction de l’indicateur sont :
 
 - pour 2004 : l’ouverture du capital de Snecma (juin), la cession secondaire de titres France Télécom (septembre), l’ouverture du capital d’APRR (novembre) et la cession secondaire de titres Air France-KLM (décembre) ;
 

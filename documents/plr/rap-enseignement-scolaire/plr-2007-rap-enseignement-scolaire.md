@@ -899,16 +899,13 @@ C’est la première année que des résultats concernant l’acquisition par le
 <!-- tableau id=p031-t233 pages=31 -->
 (du point de vue du citoyen)
 
-| Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision mi 2007 | 2007 Réalisation |
-| --- | --- | --- | --- | --- | --- |
-| point point |  |  |  |  |  |
-| › % |  |  |  |  | - 14,8 (± 4,4) |
-| › % |  |  |  |  | - 15,2 (± 4) |
+|  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision mi 2007 | 2007 Réalisation | Cible PAP 2007 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| écart ZEP-REP/hors ZEP-REP en français | point |  |  |  |  |  |  |
+| écart ZEP-REP/hors ZEP-REP en mathématiques | point |  |  |  |  |  |  |
+| écart réseaux "Ambition Réussite"/hors réseaux "Ambition Réussite" en français | % |  |  |  |  | - 14,8 (± 4,4) |  |
+| écart réseaux "Ambition Réussite"/hors réseaux "Ambition Réussite" en mathématiques | % |  |  |  |  | - 15,2 (± 4) |  |
 <!-- /tableau -->
-
-Cible PAP 2007
-
-écart ZEP-REP/hors ZEP-REP en français écart ZEP-REP/hors ZEP-REP en mathématiques écart réseaux "Ambition Réussite"/hors réseaux "Ambition Réussite" en français écart réseaux "Ambition Réussite"/hors réseaux "Ambition Réussite" en mathématiques
 
 Commentaires techniques : Dans l’attente des résultats concernant le socle commun de connaissances et de compétences, cet indicateur est établi annuellement grâce à une évaluation standardisée passée en mars par un échantillon représentatif d’élèves des CM2 des écoles publiques. Compte tenu de ce mode d’évaluation (réalisé avec un niveau de confiance de 95%), il faut tenir compte d’une marge d’incertitude pour interpréter les éventuelles évolutions de l’indicateur.
 

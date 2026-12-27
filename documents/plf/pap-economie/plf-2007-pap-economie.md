@@ -1090,26 +1090,12 @@ Source des données : Observatoire de l’énergie (DGEMP). Précisions méthodo
 <!-- tableau id=p042-t260 pages=42 -->
 INDICATEUR 4.1 : Accroissement annuel de la production d’énergie renouvelable thermique résultant des aides de l’ADEME et du crédit d’impôt pour les particuliers
 
-| Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| % | 25 | 40 | 50 | 30 | 30 |
-| % | 30 | 25 | 18 | 30 | 30 |
-| % | ND | 20 | 35 | 40 | 30 |
+|  | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2010 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| a) Evolution annuelle de la surface de capteurs solaires thermiques dans le secteur tertiaire et le secteur collectif due à l’action de l’ADEME | % | 25 | 40 | 50 | 30 | 30 | 30 |
+| b) Evolution annuelle de la quantité d’énergie thermique produite par la consommation de bois dans les chaufferies due à l’action de l’ADEME | % | 30 | 25 | 18 | 30 | 30 | 30 |
+| c) Evolution annuelle du nombre des pompes à chaleur, chauffe-eau solaires individuels et appareils à bois bénéficiant du crédit d’impôt ouvert aux particuliers | % | ND | 20 | 35 | 40 | 30 | 30 |
 <!-- /tableau -->
-
-2010 Cible
-
-a) Evolution annuelle de la surface de capteurs solaires thermiques dans le secteur tertiaire et le secteur collectif due à l’action de l’ADEME
-
-30
-
-b) Evolution annuelle de la quantité d’énergie thermique produite par la consommation de bois dans les chaufferies due à l’action de l’ADEME
-
-30
-
-c) Evolution annuelle du nombre des pompes à chaleur, chauffe-eau solaires individuels et appareils à bois bénéficiant du crédit d’impôt ouvert aux particuliers
-
-30
 
 Précisions méthodologiques : Modalités d’interprétation : Le sous-indicateur a) mesure l’accroissement annuel de la consommation de chaleur d’origine solaire pour les installations réalisées au titre du Plan Soleil de l’ADEME, en place depuis 2000. En raisonnant en m2 construits au titre du plan Soleil, le parc était de 30 000 m2 en 2004 et 45 000 m2 en 2005, pour une contribution énergétique globale estimée respectivement à 15 et 22,5 ktep, en hausse de 50%. Le sous-indicateur b) mesure la consommation d’énergie primaire cumulée du parc de chaufferies collectives construites au titre du plan bois-énergie de l’ADEME depuis 2000. La consommation était de 220 000 ktep en 2004 et de 260 000 ktep en 2005. Le sous-indicateur c) mesure le nombre d’appareils ayant bénéficié d’un crédit d’impôt (Art. 200 quater du CGI). Le taux de celui-ci, qui a été porté de 15 à 40% depuis le 1er janvier 2005, a fait croître très fortement le marché des appareils de chauffage domestiques fonctionnant à partir d’énergies renouvelables. En 2005 le marché estimé était de 16 000 systèmes solaires (eau-chaude sanitaire ou chauffage), 420 000 appareils fonctionnant au bois et 35 000 pompes à chaleur performantes, en hausse de près de 35% par rapport au marché estimé en 2004. La contribution énergétique de l’ensemble de ces équipements vendus en 2005 est de l’ordre de 160 – 200 ktep selon les hypothèses prises sur les usages de chaleur associés à chacun de ces équipements. S’agissant du sous-indicateur c), on notera que la prévision 2006 doit être ramenée à 30%. En effet, si le nombre des équipements installés par an s’accroît, le taux d’augmentation décroît, le numérateur n’augmentant pas suffisamment pour compenser l’augmentation de dénominateur (parc déjà installé). Source des données : ADEME. L’énergie solaire thermique (sous-indicateur a) et les chaufferies au bois (sous-indicateur b) font l’objet de programmes pluriannuels de l’ADEME relevant d’une comptabilité particulière. Un tableau de bord sera élaboré en 2006 par la DGEMP et l’ADEME pour évaluer les statistiques d’équipements bénéficiant du crédit d’impôt. L’évaluation est faite par sondages auprès des vendeurs et des distributeurs (sous-indicateur c). OBJECTIF n°5 : Développer l’efficience et l’attractivité des formations des écoles du programme (du point de vue du citoyen et du contribuable)
 

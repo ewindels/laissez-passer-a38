@@ -1701,22 +1701,12 @@ L’indicateur retenu est le coût moyen de l’élection par électeur inscrit 
 <!-- entete-page: PLF 2015 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 232 Vie politique, cultuelle et associative 55 -->
 
 <!-- tableau id=p055-t113 pages=55 -->
-| Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée | 2015 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| €/électeur inscrit | 3,50 |  |  |  |  |
-| €/électeur inscrit | 1,82 |  |  |  |  |
-| €/électeur inscrit | - |  |  |  |  |
+|  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée | 2015 Prévision | 2017 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 1.1.7 - Législatives 2012 | €/électeur inscrit | 3,50 |  |  |  |  |  |
+| Part du coût de la propagande par électeur - Élections législatives | €/électeur inscrit | 1,82 |  |  |  |  |  |
+| 1.1.8 - Référendum | €/électeur inscrit | - |  |  |  |  |  |
 <!-- /tableau -->
-
-2017 Cible
-
-##### 1.1.7 - Législatives 2012
-
-Part du coût de la propagande par électeur
-
-- Élections législatives
-
-##### 1.1.8 - Référendum
 
 Précisions méthodologiques
 

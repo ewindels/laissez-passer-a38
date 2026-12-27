@@ -2684,32 +2684,16 @@ Par ailleurs, tout particulièrement dans les zones tendues, il convient d’agi
 <!-- tableau id=p103-t622 pages=103 -->
 (du point de vue du contribuable)
 
-| Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision actualisée | 2011 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| % |  |  |  |  |  |
-| % | 22,6 | 22,9 | 21 | 22,3 | 21 |
-| % | 20,1 | 19,6 | 19,4 | 19,4 | 19 |
-| % | 18,2 | 17,7 | 17,6 | 17,6 | 17 |
-| % | 9,6 | 9,8 | 10 | 9,9 | 10 |
-| % | 6,1 | 6,3 |  | 6,4 | 6,5 |
-| % | 9 | 9,1 |  | 9,4 | 9,5 |
+|  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision actualisée | 2011 Prévision | 2013 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 1-1-1 Pourcentage des demandeurs de logement social pour lesquels l’ancienneté de la demande est supérieure à 1,5 fois l’ancienneté moyenne en zone tendue, moyennement tendue et détendue | % |  |  |  |  |  |  |
+| En zone tendue | % | 22,6 | 22,9 | 21 | 22,3 | 21 | 2012 : 20 |
+| En zone moyennement tendue | % | 20,1 | 19,6 | 19,4 | 19,4 | 19 | 2012 : 18 |
+| En zone détendue | % | 18,2 | 17,7 | 17,6 | 17,6 | 17 | 2012 : 16 |
+| 1-1-2 Taux de mobilité dans le parc social | % | 9,6 | 9,8 | 10 | 9,9 | 10 | 10,2 |
+| En zone A | % | 6,1 | 6,3 |  | 6,4 | 6,5 | 6,6 |
+| En zone B1 | % | 9 | 9,1 |  | 9,4 | 9,5 | 9,6 |
 <!-- /tableau -->
-
-2013 Cible
-
-1-1-1 Pourcentage des demandeurs de logement social pour lesquels l’ancienneté de la demande est supérieure à 1,5 fois l’ancienneté moyenne en zone tendue, moyennement tendue et détendue
-
-En zone tendue 2012 : 20
-
-En zone moyennement tendue 2012 : 18
-
-En zone détendue 2012 : 16
-
-1-1-2 Taux de mobilité dans le parc social 10,2
-
-En zone A 6,6
-
-En zone B1 9,6
 
 [^7]: 7 Dispositif fiscal « Borloo dans l’ancien » créé par la loi n° 2006-872 du 13 juillet 2006 portant engagement national pour le logement.
 
@@ -3021,25 +3005,11 @@ Promouvoir le développement durable devient aujourd’hui un objectif majeur, �
 <!-- tableau id=p111-t471 pages=111 -->
 (du point de vue du citoyen)
 
-| Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision actualisée | 2011 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| Twh | 503 | nd | 580 | 507 | 507 |
-| Twh | 349 | nd | 400 | 346 | 344 |
+|  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision actualisée | 2011 Prévision | 2015 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Consommation énergétique globale des logements, corrigée des variations climatiques | Twh | 503 | nd | 580 | 507 | 507 | 499 |
+| Dont consommation d’énergie pour le chauffage | Twh | 349 | nd | 400 | 346 | 344 | 326 |
 <!-- /tableau -->
-
-2015 Cible
-
-Consommation énergétique globale des
-
-499
-
-logements, corrigée des variations climatiques
-
-Dont consommation d’énergie pour le
-
-326
-
-chauffage
 
 Précisions méthodologiques
 

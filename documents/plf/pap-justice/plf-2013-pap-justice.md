@@ -748,56 +748,16 @@ Il est à noter que certaines réalisations 2011 ont fait l’objet d’une actu
 <!-- tableau id=p029-t389 pages=29 -->
 (du point de vue du citoyen)
 
-| Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| % | 74,2 | 92,4 | 88 | 92,8 | 93,0 |
-| % | 85,1 | 97,1 | 91,5 | 97,2 | 97,3 |
-| % | 83,9 | 97,2 | 91 | 97,2 | 97,4 |
-| % | 73,6 | 81,8 | 56,5 | 82,0 | 82,3 |
-| % | 61,8 | 74,7 | 46 | 74,8 | 75,0 |
-| % | 54,5 | 73,0 | 55 | 73,2 | 73,5 |
-| % | 66,9 | 65,1 | 41 | 65,3 | 65,5 |
+|  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Emprisonnement ferme (jugements contradictoires) | % | 74,2 | 92,4 | 88 | 92,8 | 93,0 | 93,5 |
+| Travail d’intérêt général (jugements contradictoires) | % | 85,1 | 97,1 | 91,5 | 97,2 | 97,3 | 97,5 |
+| Sursis avec mise à l’épreuve (jugements contradictoires) | % | 83,9 | 97,2 | 91 | 97,2 | 97,4 | 97,5 |
+| Amende (jugements contradictoires) | % | 73,6 | 81,8 | 56,5 | 82,0 | 82,3 | 82,0 |
+| Emprisonnement ferme (jugements contradictoires à signifier) | % | 61,8 | 74,7 | 46 | 74,8 | 75,0 | 75,5 |
+| Sursis avec mise à l’épreuve (jugements contradictoires à signifier) | % | 54,5 | 73,0 | 55 | 73,2 | 73,5 | 75,0 |
+| Amende (jugements contradictoires à signifier) | % | 66,9 | 65,1 | 41 | 65,3 | 65,5 | 67,0 |
 <!-- /tableau -->
-
-2015 Cible
-
-Emprisonnement ferme (jugements
-
-93,5
-
-contradictoires)
-
-Travail d’intérêt général (jugements
-
-97,5
-
-contradictoires)
-
-Sursis avec mise à l’épreuve (jugements
-
-97,5
-
-contradictoires)
-
-Amende (jugements contradictoires) 82,0
-
-Emprisonnement ferme (jugements
-
-75,5
-
-contradictoires à signifier)
-
-Sursis avec mise à l’épreuve (jugements
-
-75,0
-
-contradictoires à signifier)
-
-Amende (jugements contradictoires à
-
-67,0
-
-signifier)
 
 Précisions méthodologiques
 
@@ -2891,25 +2851,11 @@ Le premier indicateur de contexte mesure le nombre d’heures stagiaires de la f
 <!-- entete-page: 92 Administration pénitentiaire Programme n° 107 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2013 -->
 
 <!-- tableau id=p092-t113 pages=92 -->
-| Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| M€ | 35,7 | 37,5 | 39,2 | 38 | 38,5 |
-| M€ | 21,4 | 22,8 | 20,6 | nd | nd |
+|  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Indicateur de contexte: masse salariale des activités de production à l’intérieur des établissements pénitentiaires (en brut) | M€ | 35,7 | 37,5 | 39,2 | 38 | 38,5 | 40 |
+| Indicateur de contexte : masse salariale du service général (en net) | M€ | 21,4 | 22,8 | 20,6 | nd | nd | nd |
 <!-- /tableau -->
-
-2015 Cible
-
-Indicateur de contexte: masse salariale
-
-40
-
-des activités de production à l’intérieur des établissements pénitentiaires (en brut)
-
-Indicateur de contexte : masse salariale du
-
-nd
-
-service général (en net)
 
 Précisions méthodologiques
 
@@ -4393,53 +4339,15 @@ Comme toute administration publique, la protection judiciaire de la jeunesse a l
 <!-- tableau id=p139-t608 pages=139 -->
 (du point de vue du contribuable)
 
-| Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| % | 83 | 85 | 88 | 90 | 90 |
-| % | 69 | 69 | 75 | 70 | 75 |
-| % | 93 | 90 | 94 | 97 | 97 |
-| % | 87 | 86 | 89 | 87 | 88 |
-| % | 81 | 85 | 88 | 88 | 90 |
-| % | 72 | 73 | 75 | 75 | 76 |
+|  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Taux de prescription des Etablissements de placement éducatif EPE-UEHC du secteur public. | % | 83 | 85 | 88 | 90 | 90 | 90 |
+| Taux d’occupation des Etablissements de placement éducatif EPE-UEHC du secteur public | % | 69 | 69 | 75 | 70 | 75 | 80 |
+| Taux de prescription des Centres éducatifs renforcés (CER) secteurs public et associatif | % | 93 | 90 | 94 | 97 | 97 | 97 |
+| Taux d’occupation des Centres éducatifs renforcés (CER) secteurs public et associatif | % | 87 | 86 | 89 | 87 | 88 | 90 |
+| Taux de prescription des Centres éducatifs fermés (CEF) secteurs public et associatif | % | 81 | 85 | 88 | 88 | 90 | 90 |
+| Taux d’occupation des Centres éducatifs fermés (CEF) secteurs public et associatif | % | 72 | 73 | 75 | 75 | 76 | 80 |
 <!-- /tableau -->
-
-2015 Cible
-
-Taux de prescription des Etablissements
-
-90
-
-de placement éducatif EPE-UEHC du secteur public.
-
-Taux d’occupation des Etablissements de
-
-80
-
-placement éducatif EPE-UEHC du secteur public
-
-Taux de prescription des Centres éducatifs
-
-97
-
-renforcés (CER) secteurs public et associatif
-
-Taux d’occupation des Centres éducatifs
-
-90
-
-renforcés (CER) secteurs public et associatif
-
-Taux de prescription des Centres éducatifs
-
-90
-
-fermés (CEF) secteurs public et associatif
-
-Taux d’occupation des Centres éducatifs
-
-80
-
-fermés (CEF) secteurs public et associatif
 
 <!-- p. 140 -->
 <!-- entete-page: 140 Protection judiciaire de la jeunesse Programme n° 182 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2013 -->
@@ -6631,31 +6539,13 @@ La modernisation du ministère de la justice est accompagnée par la mise en œu
 <!-- tableau id=p207-t148 pages=207 -->
 (du point de vue du contribuable)
 
-| Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| nombre | 2 | 2 |  | 3 | 3 |
-| nombre | 0 | 0 |  | 0 | 0 |
-| nombre | 0 | 0 |  | 0 | 0 |
-| % | 0 | 0 |  | 0 | 0 |
+|  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Nombre de projets | nombre | 2 | 2 |  | 3 | 3 | 3 |
+| Nombre de projets en retard | nombre | 0 | 0 |  | 0 | 0 | 1 |
+| Nombre de projets en dépassement de coût | nombre | 0 | 0 |  | 0 | 0 | 1 |
+| Pourcentage de surcoût sur l’ensemble des projets | % | 0 | 0 |  | 0 | 0 | 10 |
 <!-- /tableau -->
-
-2015 Cible
-
-Nombre de projets 3
-
-Nombre de projets en retard 1
-
-Nombre de projets en dépassement de
-
-1
-
-coût
-
-Pourcentage de surcoût sur l’ensemble
-
-10
-
-des projets
 
 Précisions méthodologiques
 

@@ -1878,56 +1878,18 @@ L’indicateur 2.2 « Part des subventions octroyées pour des opérations ayant
 <!-- tableau id=p071-t272 pages=71 -->
 (du point de vue du contribuable)
 
-| Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision actualisée | 2010 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| Nombre décimal | - 7,9 | - 3,4 | -4 | 4 | 2 |
-| Nombre décimal | 53,4 | 2,4 | 0 | 0 | 0 |
-| Nombre décimal | NS | 10,8 | - 20 | 5 | 5 |
-| Nombre décimal | - 0,4 | - 11,5 | 0 | - 5 | 0 |
-| Nombre décimal | 15,4 | 33,3 | 10 | 20 | 10 |
-| Nombre décimal | _ | - 9,7 | 0 | 0 | 4 |
-| Nombre décimal | - 0,1 | 0,4 | 0 | 2 | 0 |
-| Nombre décimal | _ | 11,6 | 0 | 8 | 5 |
-| Nombre décimal | 0 | 0 | 0 | 0 | 0 |
+|  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision actualisée | 2010 Prévision | 2013 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Guadeloupe | Nombre décimal | - 7,9 | - 3,4 | -4 | 4 | 2 | 0 |
+| Martinique | Nombre décimal | 53,4 | 2,4 | 0 | 0 | 0 | 0 |
+| Guyane | Nombre décimal | NS | 10,8 | - 20 | 5 | 5 | 0 |
+| Réunion | Nombre décimal | - 0,4 | - 11,5 | 0 | - 5 | 0 | 0 |
+| Saint-Pierre-et-Miquelon | Nombre décimal | 15,4 | 33,3 | 10 | 20 | 10 | 0 |
+| Mayotte | Nombre décimal | _ | - 9,7 | 0 | 0 | 4 | 0 |
+| Nouvelle-Calédonie | Nombre décimal | - 0,1 | 0,4 | 0 | 2 | 0 | 0 |
+| Polynésie française | Nombre décimal | _ | 11,6 | 0 | 8 | 5 | 0 |
+| Iles Wallis et Futuna | Nombre décimal | 0 | 0 | 0 | 0 | 0 | 0 |
 <!-- /tableau -->
-
-2013 Cible
-
-Guadeloupe
-
-0
-
-Martinique
-
-0
-
-Guyane
-
-0
-
-Réunion
-
-0
-
-Saint-Pierre-et-Miquelon
-
-0
-
-Mayotte
-
-0
-
-Nouvelle-Calédonie
-
-0
-
-Polynésie française
-
-0
-
-Iles Wallis et Futuna
-
-0
 
 Précisions méthodologiques
 

@@ -3806,55 +3806,21 @@ Commentaires techniques : Source des données relatives aux allocataires avec in
 <!-- tableau id=p133-t558 pages=133 -->
 (du point de vue du citoyen)
 
-| Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision mi 2007 | 2007 Réalisation |
-| --- | --- | --- | --- | --- | --- |
-| % | 23,8 | 23,1 | 22,6 | sans objet |  |
-| % | 47,9 | 47,3 | 47 | sans objet |  |
-| % | 1 | 1,2 | 1 | sans objet |  |
-| % | 27,3 | 28,5 | 28,8 | sans objet |  |
-| % | 46,5 | 48,1 | 43,2 | sans objet |  |
-| % | 4,5 | 3,9 | 8 | sans objet |  |
-| % | 3 | 2,6 | 3 | sans objet |  |
-| % | 46 | 45,4 | 45,8 | sans objet |  |
-| % | 18,4 | 17,2 | 17,4 | sans objet |  |
-| % | 58,3 | 57,5 | 57 | sans objet |  |
-| % | 0,4 | 0,9 | 1 | sans objet |  |
-| % | 22,9 | 24,4 | 24,6 | sans objet |  |
+|  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision mi 2007 | 2007 Réalisation | 2007 Cible PAP 2007 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Sortie vers le RMI | % | 23,8 | 23,1 | 22,6 | sans objet |  | 22,6 |
+| Toujours à l’API | % | 47,9 | 47,3 | 47 | sans objet |  | 47 |
+| Sortie vers les autres minima sociaux | % | 1 | 1,2 | 1 | sans objet |  | 1 |
+| Sortie des minima sociaux | % | 27,3 | 28,5 | 28,8 | sans objet |  | 28,8 |
+| API courte : Sortie vers le RMI | % | 46,5 | 48,1 | 43,2 | sans objet |  | 43,2 |
+| API courte : Toujours à l’API | % | 4,5 | 3,9 | 8 | sans objet |  | 8 |
+| API courte : Sortie vers les autres minima sociaux | % | 3 | 2,6 | 3 | sans objet |  | 3 |
+| API courte : Sortie des minima sociaux | % | 46 | 45,4 | 45,8 | sans objet |  | 45,8 |
+| API longue : Sortie vers le RMI | % | 18,4 | 17,2 | 17,4 | sans objet |  | 17,4 |
+| API longue : Toujours à l’API | % | 58,3 | 57,5 | 57 | sans objet |  | 57 |
+| API longue : Sortie vers les autres minima sociaux | % | 0,4 | 0,9 | 1 | sans objet |  | 1 |
+| API longue : Sortie des minima sociaux | % | 22,9 | 24,4 | 24,6 | sans objet |  | 24,6 |
 <!-- /tableau -->
-
-2007 Cible PAP 2007
-
-Sortie vers le RMI 22,6
-
-Toujours à l’API 47
-
-Sortie vers les autres minima sociaux 1
-
-Sortie des minima sociaux 28,8
-
-API courte : Sortie vers le RMI 43,2
-
-API courte : Toujours à l’API 8
-
-API courte : Sortie vers les autres minima
-
-3
-
-sociaux
-
-API courte : Sortie des minima sociaux 45,8
-
-API longue : Sortie vers le RMI 17,4
-
-API longue : Toujours à l’API 57
-
-API longue : Sortie vers les autres minima
-
-1
-
-sociaux
-
-API longue : Sortie des minima sociaux 24,6
 
 <!-- p. 134 -->
 <!-- entete-page: 134 Actions en faveur des familles vulnérables Programme n° 106 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2007 -->

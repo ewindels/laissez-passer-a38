@@ -844,53 +844,15 @@ Les drogues restent aujourd’hui un problème majeur de société qui touche di
 <!-- tableau id=p035-t495 pages=35 -->
 (du point de vue du citoyen)
 
-| Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision actualisée | 2009 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| % | - | - | - | - | 40 |
-| % | - | - | - | - | 40 |
-| % | - | - | - | - | 40 |
-| % | - | - | - | - | 40 |
-| % | - | - | - | - | 40 |
-| % | - | - | - | - | 40 |
+|  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision actualisée | 2009 Prévision | 2011 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Taux de réalisation des 44 objectifs du plan | % | - | - | - | - | 40 | 100 |
+| Taux de réalisation des 14 objectifs du champ « prévention, communication, information » | % | - | - | - | - | 40 | 100 |
+| Taux de réalisation des 8 objectifs du champ « application de la loi » | % | - | - | - | - | 40 | 100 |
+| Taux de réalisation des 11 objectifs du champ « prise en charge sanitaire et sociale » | % | - | - | - | - | 40 | 100 |
+| Taux de réalisation des 8 objectifs du champ « recherche, formation » | % | - | - | - | - | 40 | 100 |
+| Taux de réalisation des 3 objectifs du champ « action internationale » | % | - | - | - | - | 40 | 100 |
 <!-- /tableau -->
-
-2011 Cible
-
-Taux de réalisation des 44 objectifs du
-
-100
-
-plan
-
-Taux de réalisation des 14 objectifs du
-
-100
-
-champ « prévention, communication, information »
-
-Taux de réalisation des 8 objectifs du
-
-100
-
-champ « application de la loi »
-
-Taux de réalisation des 11 objectifs du
-
-100
-
-champ « prise en charge sanitaire et sociale »
-
-Taux de réalisation des 8 objectifs du
-
-100
-
-champ « recherche, formation »
-
-Taux de réalisation des 3 objectifs du
-
-100
-
-champ « action internationale »
 
 Précisions méthodologiques : Les 60 objectifs du plan gouvernemental 2004-2008 ont tous été atteints au début de l’année 2008, comme le prévoyait l’indicateur figurant dans le projet annuel de performances du programme 136 « Drogue et toxicomanie ». Le nouveau plan gouvernemental a pour sa part été préparé au cours du premier semestre 2008 ; il comporte 44 objectifs répartis sur 5 champs d’action et sera lancé dès le second semestre 2008. Sources des données : La MILDT fournit les données à partir des documents suivants :
 

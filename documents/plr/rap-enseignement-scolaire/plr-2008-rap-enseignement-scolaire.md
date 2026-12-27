@@ -902,26 +902,14 @@ Commentaires techniques
 <!-- tableau id=p031-t166 pages=31 -->
 (du point de vue du citoyen)
 
-| Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision mi 2008 | 2008 Réalisation |
-| --- | --- | --- | --- | --- | --- |
-| % |  |  |  |  |  |
-| % |  |  |  |  |  |
-| % |  |  |  |  |  |
+|  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision mi 2008 | 2008 Réalisation | Cible PAP 2008 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| rapport RAR / hors EP |  |  |  |  |  |  |  |
+| rapport RRS / hors EP |  |  |  |  |  |  |  |
+| pourcentage en RAR (Réseaux Ambition Réussite) | % |  |  |  |  |  |  |
+| pourcentage en RRS (Réseaux de Réussite Scolaire) | % |  |  |  |  |  |  |
+| pourcentage hors EP (Education Prioritaire) | % |  |  |  |  |  |  |
 <!-- /tableau -->
-
-Cible PAP 2008
-
-rapport RAR / hors EP rapport RRS / hors EP pourcentage en RAR (Réseaux Ambition
-
-Réussite)
-
-pourcentage en RRS (Réseaux de
-
-Réussite Scolaire)
-
-pourcentage hors EP (Education
-
-Prioritaire)
 
 ### INDICATEUR 2.3 : Rapports des proportions d’élèves maîtrisant en fin de CM2 les compétences de base en français et en mathématiques en RAR / hors EP et en RRS / hors EP
 
@@ -2618,26 +2606,14 @@ L’objectif, qui est de conduire le maximum d’élèves aux niveaux de compét
 <!-- tableau id=p076-t245 pages=76 -->
 (du point de vue du citoyen)
 
-| Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision mi 2008 | 2008 Réalisation |
-| --- | --- | --- | --- | --- | --- |
-|  |  |  |  |  | * |
-|  |  |  |  |  | * |
-| % |  |  |  |  | * |
-| % |  |  |  |  | * |
-| % |  |  |  |  | * |
+|  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision mi 2008 | 2008 Réalisation | Cible PAP 2008 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| rapport des proportions RAR / hors EP |  |  |  |  |  | * |  |
+| rapport des proportions RRS / hors EP |  |  |  |  |  | * |  |
+| proportions d’élèves maitrisant le socle en RAR (Réseaux Ambition Réussite) | % |  |  |  |  | * |  |
+| proportions d’élèves maitrisant le socle en RRS (Réseaux de Réussite Scolaire) | % |  |  |  |  | * |  |
+| proportions d’élèves maitrisant le socle hors EP (hors Education Prioritaire) | % |  |  |  |  | * |  |
 <!-- /tableau -->
-
-Cible PAP 2008
-
-rapport des proportions RAR / hors EP rapport des proportions  RRS / hors EP proportions d’élèves maitrisant le socle en
-
-RAR (Réseaux Ambition Réussite)
-
-proportions d’élèves maitrisant le socle en
-
-RRS (Réseaux de Réussite Scolaire)
-
-proportions d’élèves maitrisant le socle hors EP (hors Education Prioritaire)
 
 Commentaires techniques
 
@@ -6260,19 +6236,17 @@ Commentaires techniques
 <!-- tableau id=p175-t613 pages=175 -->
 (du point de vue du citoyen)
 
-| Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision mi 2008 | 2008 Réalisation |
-| --- | --- | --- | --- | --- | --- |
-| % |  |  | - |  |  |
-| % | 0,36 | 0,38 | - |  | 0,38 |
-| % | 0,49 | 0,52 | - |  | 0,52 |
-| % | 0,56 | 0,59 | - |  | 0,59 |
-| % | 0,78 | 0,8 | - |  | 0,8 |
-| % | 0,88 | 0,92 | 83 |  | 0,92 |
+|  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision mi 2008 | 2008 Réalisation | 2010 Cible PAP 2008 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| ensemble | % |  |  | - |  |  | - |
+| a- non diplômés | % | 0,36 | 0,38 | - |  | 0,38 | - |
+| b- titulaires du brevet ou CFG | % | 0,49 | 0,52 | - |  | 0,52 | - |
+| c- titulaires d’un CAP ou BEP | % | 0,56 | 0,59 | - |  | 0,59 | - |
+| d- titulaires d’un BAC Pro | % | 0,78 | 0,8 | - |  | 0,8 | - |
+| e- titulaires d’un BTS | % | 0,88 | 0,92 | 83 |  | 0,92 | 85 |
 <!-- /tableau -->
 
-2010 Cible PAP 2008
-
-ensemble - a- non diplômés - b- titulaires du brevet ou CFG - c- titulaires d’un CAP ou BEP - d- titulaires d’un BAC Pro - e- titulaires d’un BTS 85 Commentaires techniques
+Commentaires techniques
 
 - Source : MEN-DEPP - Champ : Enseignement public et privé, France métro + DOM La réalisation de l’année n porte sur des élèves sortis en juin n-2 et juin n-1 (observés en février n et février n+1). Leur taux d’emploi est rapporté à celui des enquêtes Emploi du 1er trimestre des années n et n+1.
 
@@ -7724,80 +7698,32 @@ Pour le second degré : Le nombre de postes non pourvus est fourni début septem
 <!-- tableau id=p216-t478 pages=216 -->
 (du point de vue du contribuable)
 
-| Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision mi 2008 | 2008 Réalisation |
-| --- | --- | --- | --- | --- | --- |
-| euro | - |  | - |  |  |
-| euro |  |  | - |  | 1,7 |
-| euro | 2,5 | 2,8 | 2,4 | 2,4 | 3,4 |
-| euro |  |  | - |  | 6,6 |
-| euro | - |  | - |  |  |
-| euro | 19,8 | 20,4 | 19,5 |  | 17,3 |
-| euro | 27,8 | 27,4 | 26 | 26 | 26,3 |
-| euro | 37,8 | 36,7 | 32,5 |  | 38,1 |
-| euro | - |  | - |  |  |
-| euro | 46,1 | 47,6 | 46 |  | 49,4 |
-| euro | 58,4 | 57,5 | 57 | 59,5 | 59,6 |
-| euro | 69,2 | 69 | 64 |  | 74,5 |
-| euro | - |  | - |  |  |
-| euro | 102,7 | 104,2 | 102 |  | 105,4 |
-| euro | 126,9 | 142,9 | 120 | 133 | 131,5 |
-| euro | 150,0 | 176,4 | 140 |  | 176,3 |
-| euro | - |  | - |  |  |
-| euro |  |  | - |  |  |
-| euro | 163,0 | 157 | 150 | 155 | 171,5 |
-| euro |  |  | - |  |  |
-| euro | - |  | - |  |  |
-| euro |  |  | - |  |  |
-| euro | 197,0 | 221,8 | 186 | 210 | 217,9 |
+|  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision mi 2008 | 2008 Réalisation | 2010 Cible PAP 2008 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Brevet | euro | - |  | - |  |  | - |
+| Coût moyen minimum | euro |  |  | - |  | 1,7 | (*) |
+| Coût moyen | euro | 2,5 | 2,8 | 2,4 | 2,4 | 3,4 | (*) |
+| Coût moyen maximum | euro |  |  | - |  | 6,6 | (*) |
+| CAP/BEP | euro | - |  | - |  |  | - |
+| Coût moyen minimum | euro | 19,8 | 20,4 | 19,5 |  | 17,3 | 19 |
+| Coût moyen | euro | 27,8 | 27,4 | 26 | 26 | 26,3 | 25 |
+| Coût moyen maximum | euro | 37,8 | 36,7 | 32,5 |  | 38,1 | 28 |
+| BAC | euro | - |  | - |  |  | - |
+| Coût moyen minimum | euro | 46,1 | 47,6 | 46 |  | 49,4 | 46 |
+| Coût moyen | euro | 58,4 | 57,5 | 57 | 59,5 | 59,6 | 54 |
+| Coût moyen maximum | euro | 69,2 | 69 | 64 |  | 74,5 | 59 |
+| BTS | euro | - |  | - |  |  | - |
+| Coût moyen minimum | euro | 102,7 | 104,2 | 102 |  | 105,4 | 102 |
+| Coût moyen | euro | 126,9 | 142,9 | 120 | 133 | 131,5 | 114 |
+| Coût moyen maximum | euro | 150,0 | 176,4 | 140 |  | 176,3 | 131 |
+| Concours des professeurs des écoles | euro | - |  | - |  |  | - |
+| Coût moyen minimum | euro |  |  | - |  |  | 112 |
+| Coût moyen | euro | 163,0 | 157 | 150 | 155 | 171,5 | 146 |
+| Coût moyen maximum | euro |  |  | - |  |  | 170 |
+| Concours des personnels du second degré | euro | - |  | - |  |  | - |
+| Coût moyen minimum | euro |  |  | - |  |  | 131 |
+| Coût moyen | euro | 197,0 | 221,8 | 186 | 210 | 217,9 | 171 |
 <!-- /tableau -->
-
-2010 Cible PAP 2008
-
-Brevet -
-
-Coût moyen minimum (*)
-
-Coût moyen (*)
-
-Coût moyen maximum (*)
-
-CAP/BEP -
-
-Coût moyen minimum 19
-
-Coût moyen 25
-
-Coût moyen maximum 28
-
-BAC -
-
-Coût moyen minimum 46
-
-Coût moyen 54
-
-Coût moyen maximum 59
-
-BTS -
-
-Coût moyen minimum 102
-
-Coût moyen 114
-
-Coût moyen maximum 131
-
-Concours des professeurs des écoles -
-
-Coût moyen minimum 112
-
-Coût moyen 146
-
-Coût moyen maximum 170
-
-Concours des personnels du second degré -
-
-Coût moyen minimum 131
-
-Coût moyen 171
 
 <!-- p. 217 -->
 <!-- entete-page: PLR 2008 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 214 Soutien de la politique de l’éducation nationale 217 -->
@@ -7980,39 +7906,20 @@ Commentaires techniques
 <!-- entete-page: PLR 2008 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 214 Soutien de la politique de l’éducation nationale 221 -->
 
 <!-- tableau id=p221-t113 pages=221 -->
-| Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision mi 2008 | 2008 Réalisation |
-| --- | --- | --- | --- | --- | --- |
-| nombre et % | 110,91 | 46,64 |  |  | 20,31 |
-| + | 2,50 | 1,04 |  |  | 0,45 |
-| nombre et % | 71,23 | 49,81 |  |  | 25,18 |
-| + | 1,80 | 1,27 |  |  | 0,65 |
-| nombre et % | 318,64 | 251,82 |  |  | 156,61 |
-| + | 0,55 | 0,43 |  |  | 0,27 |
-| nombre et % | 30,87 | 31,34 |  |  | 0 |
-| + | 0,16 | 0,18 |  |  |  |
-| nombre et | 109,92 | 65,91 |  |  | 0 |
-| % | 0,97 | 0,58 |  |  |  |
+|  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision mi 2008 | 2008 Réalisation | 2010 Cible PAP 2008 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Lettres anglais | nombre et | 110,91 | 46,64 |  |  | 20,31 | - |
+| + | % | 2,50 | 1,04 |  |  | 0,45 |  |
+| Génie électrique | nombre et | 71,23 | 49,81 |  |  | 25,18 | - |
+| + | % | 1,80 | 1,27 |  |  | 0,65 |  |
+| Autre enseignement professionnel | nombre et | 318,64 | 251,82 |  |  | 156,61 | - |
+| + | % | 0,55 | 0,43 |  |  | 0,27 |  |
+| Autres disciplines "Education" |  |  |  |  |  |  | - |
+| Professeurs d’enseignement général de collège | nombre et | 30,87 | 31,34 |  |  | 0 | - |
+| + | % | 0,16 | 0,18 |  |  |  |  |
+| Conseillers principaux d’éducation | nombre et | 109,92 | 65,91 |  |  | 0 | - |
+| + | % | 0,97 | 0,58 |  |  |  |  |
 <!-- /tableau -->
-
-2010 Cible PAP 2008
-
-Lettres anglais -
-
-Génie électrique -
-
-Autre enseignement professionnel -
-
-Autres disciplines "Education" -
-
-Professeurs d’enseignement général de
-
--
-
-collège
-
-Conseillers principaux d’éducation
-
--
 
 Commentaires techniques
 

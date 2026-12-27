@@ -850,32 +850,12 @@ Sources des données : OPUS DRAC. Au 04/04/08, 22 DRAC ont renseigné l’indica
 <!-- tableau id=p039-t684 pages=39 -->
 (du point de vue du contribuable)
 
-| Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision actualisée | 2009 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| % | 126,18 | 107,39 | 100,14 | 100 | 100 |
-| % | 16,98 | 20,21 | < 15 | < 15 | < 15 |
-| % | 86,50 | 86,87 | 90 | 90 | 90 |
+|  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision actualisée | 2009 Prévision | 2011 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Coût réel / coût prévisionnel des opérations terminées dans l’année | % | 126,18 | 107,39 | 100,14 | 100 | 100 | 100 |
+| Conséquences des modifications de programme des opérations de maîtrise d’ouvrage Etat | % | 16,98 | 20,21 | < 15 | < 15 | < 15 | < 15 |
+| Part des projets de restauration des MH programmés pour l’année n débutés l’année n | % | 86,50 | 86,87 | 90 | 90 | 90 | 90 |
 <!-- /tableau -->
-
-2011 Cible
-
-Coût réel / coût prévisionnel des
-
-100
-
-opérations terminées dans l’année
-
-Conséquences des modifications de
-
-< 15
-
-programme des opérations de maîtrise d’ouvrage Etat
-
-Part des projets de restauration des MH
-
-90
-
-programmés pour l’année n débutés l’année n
 
 <!-- p. 40 -->
 <!-- entete-page: 40 Patrimoines Programme n° 175 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2009 -->
@@ -896,32 +876,12 @@ On peut également noter que les grandes manifestations telles les Journées eur
 <!-- tableau id=p041-t426 pages=41 -->
 (du point de vue du citoyen)
 
-| Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision actualisée | 2009 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| % | 94,98 | 92,55 | 95,4 | 95 | > 95 |
-| €/m² | 249 | 269 | 250 | 250 | 250 |
-| % | 94,72 | 84 | 94,5 | 84 | 84 |
+|  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision actualisée | 2009 Prévision | 2011 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Musées nationaux : taux d’ouverture des salles | % | 94,98 | 92,55 | 95,4 | 95 | > 95 | > 95 |
+| Musées nationaux : coût de la surveillance par m2 de salles ouvertes | €/m² | 249 | 269 | 250 | 250 | 250 | 250 |
+| Archives : part des fonds accessibles (classés) par rapport au nombre total des fonds conservés | % | 94,72 | 84 | 94,5 | 84 | 84 | > 85 |
 <!-- /tableau -->
-
-2011 Cible
-
-Musées nationaux : taux d’ouverture des
-
-\> 95
-
-salles
-
-Musées nationaux : coût de la surveillance
-
-250
-
-par m2 de salles ouvertes
-
-Archives : part des fonds accessibles
-
-\> 85
-
-(classés) par rapport au nombre total des fonds conservés
 
 Précisions méthodologiques :
 
@@ -3763,32 +3723,12 @@ Précisions méthodologiques : 22 DRAC, en 2006 et 23 DRAC, en 2007 ont renseign
 <!-- tableau id=p122-t591 pages=122 -->
 (du point de vue du citoyen)
 
-| Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision actualisée | 2009 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| % | 47,3 | 46,1 | 48,50 | 45,5 | 46 |
-| % | 41,6 | 43 | - | 38 | 37 |
-| % | 50,4 | 47,8 | - | 50 | 51 |
+|  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision actualisée | 2009 Prévision | 2011 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Taux de la création par rapport au nombre de fauteuils mis en vente | % | 47,3 | 46,1 | 48,50 | 45,5 | 46 | 47 |
+| Pour information : taux de la création dans les institutions de répertoire | % | 41,6 | 43 | - | 38 | 37 | 37 |
+| Pour information : taux de la création hors institutions de répertoire | % | 50,4 | 47,8 | - | 50 | 51 | 52 |
 <!-- /tableau -->
-
-2011 Cible
-
-Taux de la création par rapport au nombre
-
-47
-
-de fauteuils mis en vente
-
-Pour information : taux de la création dans
-
-37
-
-les institutions de répertoire
-
-Pour information : taux de la création hors
-
-52
-
-institutions de répertoire
 
 Précisions méthodologiques : La formule de calcul est modifiée en moyenne triennale dans le cadre de la préparation du PLF 2009 ; les données réalisées sont ajustées en conséquence. L’indicateur présente désormais un rappel pour information des résultats et cibles différenciées selon que les institutions sont, ou non, “ de répertoire ”. Par ailleurs, l’affinement du mode de calcul de la prévision, en particulier sur la base des premières lettres de missions des directeurs,  aboutit à un ajustement à la baisse de la moyenne générale des prévisions  et de la cible. Sources des données : enquête réalisée par la DMDTS auprès des centres dramatiques, de l’Opéra national de Paris, des théâtres nationaux et de l’Opéra Comique. N1/N2 en % où : N1 = Nombre de fauteuils mis à la vente dans le cadre de la programmation de créations au cours des saisons n-2, n-1 et n. On entend par création une première présentation au public français d’une œuvre ou une nouvelle production d’une œuvre créée antérieurement.
 

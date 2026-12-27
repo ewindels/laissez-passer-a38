@@ -774,79 +774,21 @@ Les dossiers d'investissements étrangers sont transmis à la DGA par le minist�
 <!-- tableau id=p034-t337 pages=34 -->
 (du point de vue du citoyen)
 
-| Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision actualisée | 2009 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| % | ND | 98 |  | 98 | 98 |
-| % | ND | 89 |  | 89 | 90 |
-| % | ND | 98 |  | 98 | 98 |
-| % | ND | 100 |  | 100 | 100 |
-| K euros | ND | 76,79 |  | 77 | 77 |
-| K euros | ND | 55,29 |  | 56 | 56 |
-| K euros | ND | 79,19 |  | 80 | 80 |
-| K euros | ND | 119,39 |  | 120 | 120 |
-| Unité | ND | 2 |  | 2,1 | 2,2 |
-| Unité | ND | 0,9 |  | 0,95 | 1 |
-| Unité | ND | 0,324 |  | 0,35 | 0,39 |
-| Unité | ND | 1,7 |  | 1,8 | 1,9 |
+|  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision actualisée | 2009 Prévision | 2011 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Taux de placement à 6 mois des élèves civils: ENSTA | % | ND | 98 |  | 98 | 98 | 98 |
+| Taux de placement à 6 mois des élèves : ENSIETA | % | ND | 89 |  | 89 | 90 | 92 |
+| Taux de placement à 6 mois des élèves : ISAé | % | ND | 98 |  | 98 | 98 | 98 |
+| Taux de placement à 6 mois des élèves : Polytechnique | % | ND | 100 |  | 100 | 100 | 100 |
+| Coût de formation par élève : ENSTA | K euros | ND | 76,79 |  | 77 | 77 | 77 |
+| Coût de formation par élève : ENSIETA | K euros | ND | 55,29 |  | 56 | 56 | 56 |
+| Coût de formation par élève : ISAé | K euros | ND | 79,19 |  | 80 | 80 | 80 |
+| Coût de formation par élève : Polytechnique | K euros | ND | 119,39 |  | 120 | 120 | 120 |
+| Nombre de publications par chercheur : ENSTA | Unité | ND | 2 |  | 2,1 | 2,2 | 2,4 |
+| Publications par chercheur : ENSIETA | Unité | ND | 0,9 |  | 0,95 | 1 | 1,1 |
+| Nombre de publications par chercheur : ISAé | Unité | ND | 0,324 |  | 0,35 | 0,39 | 0,5 |
+| Nombre de publications par chercheur : Polytechnique | Unité | ND | 1,7 |  | 1,8 | 1,9 | 2,1 |
 <!-- /tableau -->
-
-2011 Cible
-
-Taux de placement à 6 mois des élèves
-
-98
-
-civils: ENSTA
-
-Taux de placement à 6 mois des élèves :
-
-92
-
-ENSIETA
-
-Taux de placement à 6 mois des élèves :
-
-98
-
-ISAé
-
-Taux de placement à 6 mois des élèves :
-
-100
-
-Polytechnique
-
-Coût de formation par élève : ENSTA 77
-
-Coût de formation par élève : ENSIETA 56
-
-Coût de formation par élève : ISAé 80
-
-Coût de formation par élève :
-
-120
-
-Polytechnique
-
-Nombre de publications par chercheur :
-
-2,4
-
-ENSTA
-
-Publications par chercheur : ENSIETA 1,1
-
-Nombre de publications par chercheur :
-
-0,5
-
-ISAé
-
-Nombre de publications par chercheur :
-
-2,1
-
-Polytechnique
 
 Sous-indicateur 3.1: Taux de placement à 6 mois des élèves par école Précisions méthodologiques sur l'indicateur : Cet indicateur permet de mesurer l'attrait de la formation de chaque école pour les recruteurs potentiels. Il est basé sur la comparaison, par école du délai moyen d'obtention d'un premier emploi en deçà du seuil des 6 mois. Le délai moyen par école est répertorié dans les contrats d'objectifs et de moyens 2007-2011 des écoles. Service responsable de la synthèse des données : DGA/D4S Sous-indicateur 3.2: Coût de formation par élève pour chaque école Précisions méthodologiques sur l'indicateur : Cet indicateur permet de mesurer l'investissement que réalise l'Etat par élève pour chaque école. Il est calculé sur la base du budget de chaque école ramené au nombre d'étudiants en formation. Service responsable de la synthèse des données : DGA/D4S Sous-indicateur 3.3: Nombre de publications par chercheur pour chaque école
 
@@ -3899,26 +3841,16 @@ Dans l'hypothèse d’un conflit de grande ampleur, il importe de disposer d'une
 <!-- tableau id=p118-t257 pages=118 -->
 (du point de vue du citoyen)
 
-| Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision actualisée | 2009 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| % | (61,4) | (54,8) |  | 65 | 65 |
-| % | (72,2) | (72,9) |  | 73 | 75 |
-| % | (55) | (55) |  | 70 | 76 |
-| % | (74,3) | (73,5) |  | 74 | 74 |
-| % | (61,4) | (58,8) |  | 70 | 93 |
+|  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision actualisée | 2009 Prévision | 2011 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Matériel aéronautique de l’armée de terre | % | (61,4) | (54,8) |  | 65 | 65 | 65 |
+| Matériel tactique de l’armée de terre | % | (72,2) | (72,9) |  | 73 | 75 | 75 |
+| Matériel aéronautique de la marine | % | (55) | (55) |  | 70 | 76 | 76 |
+| Bâtiments de la marine | % | (74,3) | (73,5) |  | 74 | 74 | 74 |
+| Matériel aéronautique de l’armée de l’air | % | (61,4) | (58,8) |  | 70 | 93 | 95 |
 <!-- /tableau -->
 
-2011 Cible
-
-Matériel aéronautique de l’armée de terre 65
-
-Matériel tactique de l’armée de terre 75
-
-Matériel aéronautique de la marine 76
-
-Bâtiments de la marine 74
-
-Matériel aéronautique de l’armée de l’air 95 Le bon fonctionnement des matériels, traduit en taux de disponibilité par rapport aux contrats opérationnels et aux besoins organiques, conditionne l'efficacité d'armées modernes. Les leviers d'action sont la diminution du risque industriel par la contractualisation pluriannuelle et une programmation précise des opérations d'entretien, ainsi que la mise en place d'une politique de gestion des parcs fondée sur le juste besoin, quand le volume des matériels est suffisant et que les conditions d’emploi le permettent. Précisions méthodologiques : Le niveau de réalisation du maintien en condition opérationnelle est une composante essentielle de la disponibilité opérationnelle. La définition des cibles à atteindre sont le fruit des retours d'expérience. Cet indicateur est rénové dans la logique du fil directeur des contrats opérationnels. Il substitue à l’appréciation ancienne portée sur un parc, une mesure de la disponibilité rapportée aux besoins opérationnel et organique. Par ailleurs, les périmètres entre armées sont homogénéisés et la définition de la disponibilité, plus précise, limitent les biais. Explications sur la construction de l'indicateur : Le niveau de réalisation de la composante MCO mesure le ratio entre le niveau de disponibilité technique opérationnelle (DTO) constaté sur le trimestre et le besoin nécessaire pour la réalisation des contrats opérationnels, en particulier, le plus dimensionnant (avec un mode de calcul différent à compter de 2009 ; pour le mode de calcul antérieur se reporter au RAP 2007 et au PAP2008). Le matériel qui répond aux exigences de sa finalité principale est considéré comme disponible. Par ailleurs, pour les matériels requis par les contrats OPEX, un potentiel minimum d'heures avant réparation industrielle est exigé pour le déploiement. Sources des données : Les données proviennent de l'armée de terre, de la marine nationale et de l'armée de l'air.
+Le bon fonctionnement des matériels, traduit en taux de disponibilité par rapport aux contrats opérationnels et aux besoins organiques, conditionne l'efficacité d'armées modernes. Les leviers d'action sont la diminution du risque industriel par la contractualisation pluriannuelle et une programmation précise des opérations d'entretien, ainsi que la mise en place d'une politique de gestion des parcs fondée sur le juste besoin, quand le volume des matériels est suffisant et que les conditions d’emploi le permettent. Précisions méthodologiques : Le niveau de réalisation du maintien en condition opérationnelle est une composante essentielle de la disponibilité opérationnelle. La définition des cibles à atteindre sont le fruit des retours d'expérience. Cet indicateur est rénové dans la logique du fil directeur des contrats opérationnels. Il substitue à l’appréciation ancienne portée sur un parc, une mesure de la disponibilité rapportée aux besoins opérationnel et organique. Par ailleurs, les périmètres entre armées sont homogénéisés et la définition de la disponibilité, plus précise, limitent les biais. Explications sur la construction de l'indicateur : Le niveau de réalisation de la composante MCO mesure le ratio entre le niveau de disponibilité technique opérationnelle (DTO) constaté sur le trimestre et le besoin nécessaire pour la réalisation des contrats opérationnels, en particulier, le plus dimensionnant (avec un mode de calcul différent à compter de 2009 ; pour le mode de calcul antérieur se reporter au RAP 2007 et au PAP2008). Le matériel qui répond aux exigences de sa finalité principale est considéré comme disponible. Par ailleurs, pour les matériels requis par les contrats OPEX, un potentiel minimum d'heures avant réparation industrielle est exigé pour le déploiement. Sources des données : Les données proviennent de l'armée de terre, de la marine nationale et de l'armée de l'air.
 
 ### INDICATEUR 2.2 : Niveau de réalisation des activités et de l’entraînement
 
@@ -3971,63 +3903,19 @@ La protection des citoyens et du territoire est la fonction première des forces
 <!-- tableau id=p120-t144 pages=120 -->
 (du point de vue du citoyen)
 
-| Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision actualisée | 2009 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| % | 100 | 100 |  | 100 | 100 |
-| % | 98,4 | 99 |  | 100 | 100 |
-| % | ND | ND |  | 96,67 | 100 |
-| % | ND | ND |  | 95 | 99 |
-| % | ND | ND |  | 100 | 100 |
-| % | ND | ND |  | 93,4 | 95 |
-| % | ND | 74/NC |  | 74/NC | 74/90 |
-| % | 97,68 | 97,48 |  | 99,7 | 100 |
+|  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision actualisée | 2009 Prévision | 2011 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Niveau de réalisation des contrats (alertes) pour l’armée de terre | % | 100 | 100 |  | 100 | 100 | 100 |
+| Niveau de réalisation des contrats (alertes) pour la marine | % | 98,4 | 99 |  | 100 | 100 | 100 |
+| Niveau de réalisation des contrats (alertes) pour l’armée de l’air | % | ND | ND |  | 96,67 | 100 | 100 |
+| Niveau de réalisation des contrats (alertes) pour la DCSSA | % | ND | ND |  | 95 | 99 | 100 |
+| Niveau de réalisation des contrats (alertes) pour la DCSEA | % | ND | ND |  | 100 | 100 | 100 |
+| Niveau de réalisation des contrats (alertes) pour la DIRISI | % | ND | ND |  | 93,4 | 95 | 98 |
+| Niveau de réalisation de la couverture des zones de surveillance | % | ND | 74/NC |  | 74/NC | 74/90 | 74/100 |
+| Niveau de réalisation des interceptions | % | 97,68 | 97,48 |  | 99,7 | 100 | 100 |
 <!-- /tableau -->
 
-2011 Cible
-
-Niveau de réalisation des contrats (alertes)
-
-100
-
-pour l’armée de terre
-
-Niveau de réalisation des contrats (alertes)
-
-100
-
-pour la marine
-
-Niveau de réalisation des contrats (alertes)
-
-100
-
-pour l’armée de l’air
-
-Niveau de réalisation des contrats (alertes)
-
-100
-
-pour la DCSSA
-
-Niveau de réalisation des contrats (alertes)
-
-100
-
-pour la DCSEA
-
-Niveau de réalisation des contrats (alertes)
-
-98
-
-pour la DIRISI
-
-Niveau de réalisation de la couverture des
-
-74/100
-
-zones de surveillance
-
-Niveau de réalisation des interceptions 100 Précisions méthodologiques : Ces indicateurs traduisent la performance des armées, directions et services pour faire face, seuls ou dans un cadre interministériel, aux exigences de sécurité des Français. Ils permettent à la fois de mesurer le respect du contrat opérationnel mais aussi le degré d’implication des armées et leur efficacité dans une mission s’inscrivant dans un cadre interministériel. La performance recherchée consiste à pouvoir, dans des délais adaptés à chaque type de menace (de quelques minutes pour une interception aérienne à plusieurs jours pour un pistage de cargo trafiquant) assurer une surveillance suffisante et dissuasive ainsi qu’une réaction efficace, sur un très grand panel de tâches (sauvetages, luttes contre les catastrophes naturelles et les trafics, surveillances militaire et environnementale…). Explications sur la construction de l’indicateur : Les six premiers sous-indicateurs mesurent, pour chacune des composantes, le niveau de réalisation du contrat opérationnel de protection qui se traduit concrètement par des tenues d’alerte adaptées aux différents types de missions définies ci-dessus. En complément, deux sous-indicateurs mesurent les résultats pratiques :
+Précisions méthodologiques : Ces indicateurs traduisent la performance des armées, directions et services pour faire face, seuls ou dans un cadre interministériel, aux exigences de sécurité des Français. Ils permettent à la fois de mesurer le respect du contrat opérationnel mais aussi le degré d’implication des armées et leur efficacité dans une mission s’inscrivant dans un cadre interministériel. La performance recherchée consiste à pouvoir, dans des délais adaptés à chaque type de menace (de quelques minutes pour une interception aérienne à plusieurs jours pour un pistage de cargo trafiquant) assurer une surveillance suffisante et dissuasive ainsi qu’une réaction efficace, sur un très grand panel de tâches (sauvetages, luttes contre les catastrophes naturelles et les trafics, surveillances militaire et environnementale…). Explications sur la construction de l’indicateur : Les six premiers sous-indicateurs mesurent, pour chacune des composantes, le niveau de réalisation du contrat opérationnel de protection qui se traduit concrètement par des tenues d’alerte adaptées aux différents types de missions définies ci-dessus. En complément, deux sous-indicateurs mesurent les résultats pratiques :
 
 - le taux de couverture, successivement (2 chiffres) des zones de surveillance aérienne et maritime. Certaines zones sont activées en permanence (couverture radar dans le cadre de la défense aérienne du territoire), d’autres conjoncturellement (sécurité de sortie de port d’un navire précieux), d’autres selon des règles de probabilité de détection (zones économiques exclusives) ;
 
@@ -4096,89 +3984,27 @@ Le premier facteur d'efficacité des armées réside dans un personnel qualifié
 <!-- tableau id=p122-t664 pages=122 -->
 (du point de vue du contribuable)
 
-| Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision actualisée | 2009 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| € | 4621 | 4577 | 5000 | 5000 | 5000 |
-| nombre de recrutés | 14676 | 14975 | 15 000 | 15000 | 14100 |
-| € | 4 512 | 4438 | 4 700 | 4700 | 4700 |
-| Nombre de recrutés | 3566 | 3596 | 3 800 | 3800 | 3050 |
-| € | 3966 | 5259 | 4 800 | 5000 | 4800 |
+|  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision actualisée | 2009 Prévision | 2011 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Coût annuel de recrutement par personne ayant été recrutée : terre | € | 4621 | 4577 | 5000 | 5000 | 5000 | 5000 |
+| Nombre de personnes ayant été recrutées : terre | nombre de recrutés | 14676 | 14975 | 15 000 | 15000 | 14100 | 13000 |
+| Coût annuel de recrutement par personne ayant été recrutée : mer | € | 4 512 | 4438 | 4 700 | 4700 | 4700 | 4 700 |
+| Nombre de personnes ayant été recrutées : mer | Nombre de recrutés | 3566 | 3596 | 3 800 | 3800 | 3050 | 3000 |
+| Coût annuel de recrutement par personne ayant été recrutée : air | € | 3966 | 5259 | 4 800 | 5000 | 4800 | 4700 |
 <!-- /tableau -->
-
-2011 Cible
-
-Coût annuel de recrutement par personne
-
-5000
-
-ayant été recrutée : terre
-
-Nombre de personnes ayant été recrutées
-
-13000
-
-: terre
-
-Coût annuel de recrutement par personne ayant été recrutée : mer
-
-Nombre de personnes ayant été recrutées
-
-3000
-
-: mer
-
-Coût annuel de recrutement par personne
-
-4700
-
-ayant été recrutée : air
-
-[^4]: 4 700
 
 <!-- p. 123 -->
 <!-- entete-page: PLF 2009 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 178 Préparation et emploi des forces 123 -->
 
 <!-- tableau id=p123-t113 pages=123 -->
-| Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision actualisée | 2009 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| Nombre de recrutés | 4844 | 3322 | 4 500 | 3500 | 2800 |
-| € | 1079 | 1040 | 3 400 | 1100 | 1100 |
-| Nombre de recrutés | 139 | 278 | 85 | 260 | 260 |
-| € | 3529 | 3310 | 3 404 | 3400 | 3200 |
-| Nombre de recrutés | 625 | 528 | 670 | 564 | 575 |
+|  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision actualisée | 2009 Prévision | 2011 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Nombre de personnes ayant été recrutées : air | Nombre de recrutés | 4844 | 3322 | 4 500 | 3500 | 2800 | 2650 |
+| Coût annuel de recrutement par personne ayant été recrutée : Service des essences des armées (SEA) | € | 1079 | 1040 | 3 400 | 1100 | 1100 | 1100 |
+| Nombre de personnes ayant été recrutées : Service des essences des armées (SEA) | Nombre de recrutés | 139 | 278 | 85 | 260 | 260 | 260 |
+| Coût annuel de recrutement par personne ayant été recrutée : Service de santé des armées (SSA) | € | 3529 | 3310 | 3 404 | 3400 | 3200 | 3200 |
+| Nombre de personnes ayant été recrutées : Service de santé des armées (SSA) | Nombre de recrutés | 625 | 528 | 670 | 564 | 575 | 565 |
 <!-- /tableau -->
-
-2011 Cible
-
-Nombre de personnes ayant été recrutées
-
-2650
-
-: air
-
-Coût annuel de recrutement par personne
-
-1100
-
-ayant été recrutée : Service des essences des armées (SEA)
-
-Nombre de personnes ayant été recrutées
-
-260
-
-: Service des essences des armées (SEA)
-
-Coût annuel de recrutement par personne
-
-3200
-
-ayant été recrutée : Service de santé des armées (SSA)
-
-Nombre de personnes ayant été recrutées
-
-565
-
-: Service de santé des armées (SSA)
 
 Précisions méthodologiques : Cet indicateur permet de mesurer, en regard des besoins annuels en recrutement, l'évolution des coûts des recrutés militaires, et donne une indication de l'efficience de la fonction recrutement. Il présente malgré tout un léger biais puisque, compte tenu de coûts fixes, le coût unitaire déterminé dépend largement du nombre de recrutés. Les leviers d'action les mutualisations comme celles des bureaux de recrutement prévues par la RGPP qui généreront également des économies de frais généraux. Il est recherché globalement un maintien des coûts en euros constants, soit un gain de productivité d'environ 2% par an. Explications sur la construction de l’indicateur : L’indicateur est le ratio de la somme des coûts de la chaîne de recrutement et des prestations versées aux recrutés sur le nombre de recrutés militaires dans l’année. Source des données : Les états-majors d'armée, directions et services.
 
@@ -14211,32 +14037,12 @@ Les programmes ou opérations d’armement concernés sont :
 <!-- entete-page: PLF 2009 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 146 Équipement des forces 385 -->
 
 <!-- tableau id=p385-t113 pages=385 -->
-| Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision actualisée | 2009 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| % | ND | 100 | 90 | 90 | 90 |
-| % | 106,1 | 110 | 90 | 90 | 90 |
-| % | ND | ND |  | 85 | 85 |
+|  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision actualisée | 2009 Prévision | 2011 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Taux moyen de réalisation des performances techniques des opérations d’armement principales du système de forces | % | ND | 100 | 90 | 90 | 90 | 90 |
+| Indice de réalisation des besoins en autres équipements participant à la cohérence opérationnelle du système de forces | % | 106,1 | 110 | 90 | 90 | 90 | 90 |
+| Taux de réalisation des livraisons valorisées | % | ND | ND |  | 85 | 85 | 90 |
 <!-- /tableau -->
-
-2011 Cible
-
-Taux moyen de réalisation des
-
-90
-
-performances techniques des opérations d’armement principales du système de forces
-
-Indice de réalisation des besoins en autres
-
-90
-
-équipements participant à la cohérence opérationnelle du système de forces
-
-Taux de réalisation des livraisons
-
-90
-
-valorisées
 
 Les programmes ou opérations d’armement concernés sont :
 
@@ -14247,46 +14053,14 @@ Les programmes ou opérations d’armement concernés sont :
 <!-- tableau id=p385-t415 pages=385 -->
 (du point de vue du citoyen)
 
-| Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision actualisée | 2009 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| % | 70 | 66 | 85 | 41 | 85 |
-| mois | 1,91 | -0,08 | 2,25 | 2,25 | 2,25 |
-| % | ND | 100 | 90 | 90 | 90 |
-| % | 95,6 | 38 | 90 | 90 | 90 |
-| % | ND | ND |  | 85 | 85 |
+|  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision actualisée | 2009 Prévision | 2011 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Progression dans la réalisation des opérations d’armement principales du système de forces | % | 70 | 66 | 85 | 41 | 85 | 87,5 |
+| Évolution annuelle moyenne des délais de réalisation des opérations d’armement principales du système de forces | mois | 1,91 | -0,08 | 2,25 | 2,25 | 2,25 | 1,75 |
+| Taux moyen de réalisation des performances techniques des opérations d’armement principales du système de forces | % | ND | 100 | 90 | 90 | 90 | 90 |
+| Indice de réalisation des besoins en autres équipements participant à la cohérence opérationnelle du système de forces | % | 95,6 | 38 | 90 | 90 | 90 | 90 |
+| Taux de réalisation des livraisons valorisées | % | ND | ND |  | 85 | 85 | 90 |
 <!-- /tableau -->
-
-2011 Cible
-
-Progression dans la réalisation des
-
-87,5
-
-opérations d’armement principales du système de forces
-
-Évolution annuelle moyenne des délais de
-
-1,75
-
-réalisation des opérations d’armement principales du système de forces
-
-Taux moyen de réalisation des
-
-90
-
-performances techniques des opérations d’armement principales du système de forces
-
-Indice de réalisation des besoins en autres
-
-90
-
-équipements participant à la cohérence opérationnelle du système de forces
-
-Taux de réalisation des livraisons
-
-90
-
-valorisées
 
 Les programmes ou opérations d’armement concernés sont :
 
@@ -14306,39 +14080,13 @@ Les programmes ou opérations d’armement concernés sont :
 <!-- entete-page: 386 Équipement des forces Programme n° 146 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2009 -->
 
 <!-- tableau id=p386-t113 pages=386 -->
-| Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision actualisée | 2009 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| mois | 6,31 | 1,76 | 2,25 | 2,5 | 2,25 |
-| % | ND | 99,3 | 90 | 90 | 90 |
-| % | 63,8 | 75 | 90 | 90 | 90 |
-| % | ND | ND |  | 85 | 85 |
+|  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision actualisée | 2009 Prévision | 2011 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Évolution annuelle moyenne des délais de réalisation des opérations d’armement principales du système de forces | mois | 6,31 | 1,76 | 2,25 | 2,5 | 2,25 | 1,75 |
+| Taux moyen de réalisation des performances techniques des opérations d’armement principales du système de forces | % | ND | 99,3 | 90 | 90 | 90 | 90 |
+| Indice de réalisation des besoins en autres équipements participant à la cohérence opérationnelle du système de forces | % | 63,8 | 75 | 90 | 90 | 90 | 90 |
+| Taux de réalisation des livraisons valorisées | % | ND | ND |  | 85 | 85 | 90 |
 <!-- /tableau -->
-
-2011 Cible
-
-Évolution annuelle moyenne des délais de
-
-1,75
-
-réalisation des opérations d’armement principales du système de forces
-
-Taux moyen de réalisation des
-
-90
-
-performances techniques des opérations d’armement principales du système de forces
-
-Indice de réalisation des besoins en autres
-
-90
-
-équipements participant à la cohérence opérationnelle du système de forces
-
-Taux de réalisation des livraisons
-
-90
-
-valorisées
 
 Les programmes ou opérations d’armement concernés sont :
 
@@ -14351,46 +14099,14 @@ Les programmes ou opérations d’armement concernés sont :
 <!-- tableau id=p386-t533 pages=386 -->
 (du point de vue du citoyen)
 
-| Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision actualisée | 2009 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| % | 74,6 | 64 | 85 | 85 | 85 |
-| mois | 2,16 | 2,14 | 2,25 | 2,25 | 2,25 |
-| % | ND | 100 | 90 | 90 | 90 |
-| % | 97,5 | 104 | 90 | 90 | 90 |
-| % | ND | ND |  | 85 | 85 |
+|  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision actualisée | 2009 Prévision | 2011 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Progression dans la réalisation des opérations d’armement principales du système de forces | % | 74,6 | 64 | 85 | 85 | 85 | 87,5 |
+| Évolution annuelle moyenne des délais de réalisation des opérations d’armement principales du système de forces | mois | 2,16 | 2,14 | 2,25 | 2,25 | 2,25 | 1,75 |
+| Taux moyen de réalisation des performances techniques des opérations d’armement principales du système de forces | % | ND | 100 | 90 | 90 | 90 | 90 |
+| Indice de réalisation des besoins en autres équipements participant à la cohérence opérationnelle du système de forces | % | 97,5 | 104 | 90 | 90 | 90 | 90 |
+| Taux de réalisation des livraisons valorisées | % | ND | ND |  | 85 | 85 | 90 |
 <!-- /tableau -->
-
-2011 Cible
-
-Progression dans la réalisation des
-
-87,5
-
-opérations d’armement principales du système de forces
-
-Évolution annuelle moyenne des délais de
-
-1,75
-
-réalisation des opérations d’armement principales du système de forces
-
-Taux moyen de réalisation des
-
-90
-
-performances techniques des opérations d’armement principales du système de forces
-
-Indice de réalisation des besoins en autres
-
-90
-
-équipements participant à la cohérence opérationnelle du système de forces
-
-Taux de réalisation des livraisons
-
-90
-
-valorisées
 
 Les programmes ou opérations d’armement concernés sont :
 

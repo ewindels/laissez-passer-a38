@@ -2491,31 +2491,13 @@ Ainsi, le plan « Qualité Tourisme » voulu par le Gouvernement devrait couvrir
 <!-- tableau id=p091-t460 pages=91 -->
 INDICATEUR 3.1 : Corrélation entre l’action sur l’offre et la satisfaction de la clientèle.
 
-| Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| % |  |  | 0,01 | 5,6 | 10,5 |
-| % |  |  | 0,03 | 8,6 | 10,8 |
-| % |  |  | NC | > 1 | > 1 |
-| % |  |  | NC | > 1 | > 1 |
+|  | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2008 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Nombre d’établissements détenteurs de la marque "Qualité Tourisme"/ Nombre d’entreprises du secteur : hôtellerie | % |  |  | 0,01 | 5,6 | 10,5 | 11,8 |
+| Nombre d’établissements détenteurs de la marque "Qualité Tourisme"/ Nombre d’entreprises du secteur : campings | % |  |  | 0,03 | 8,6 | 10,8 | 11,3 |
+| Taux d’occupation des établissements détenteurs de la marque "Qualité Tourisme"/ taux d’occupation des établissements du secteur : hôtellerie | % |  |  | NC | > 1 | > 1 | > 1 |
+| Taux d’occupation des établissements détenteurs de la marque "Qualité Tourisme"/ taux d’occupation des établissements du secteur : campings | % |  |  | NC | > 1 | > 1 | > 1 |
 <!-- /tableau -->
-
-2008 Cible
-
-Nombre d’établissements détenteurs de la marque "Qualité Tourisme"/ Nombre d’entreprises du secteur : hôtellerie
-
-11,8
-
-Nombre d’établissements détenteurs de la marque "Qualité Tourisme"/ Nombre d’entreprises du secteur : campings
-
-11,3
-
-Taux d’occupation des établissements détenteurs de la marque "Qualité Tourisme"/ taux d’occupation des établissements du secteur : hôtellerie
-
-\> 1
-
-Taux d’occupation des établissements détenteurs de la marque "Qualité Tourisme"/ taux d’occupation des établissements du secteur : campings
-
-\> 1
 
 Précisions méthodologiques :
 

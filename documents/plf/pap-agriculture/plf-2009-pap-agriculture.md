@@ -1196,28 +1196,14 @@ L’indicateur permet de mesurer, en zone vulnérable, la part d’azote pouvant
 <!-- tableau id=p051-t347 pages=51 -->
 (du point de vue du citoyen)
 
-| Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision actualisée | 2009 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| Nombre | 4054 | 2917 | 2500 | 2840 | 2840 |
-| nombre | 2165 | 2089 | 2200 | 2480 | 2480 |
-| nombre | 16213 | 11793 | 8500 | 8045 | 8045 |
+|  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision actualisée | 2009 Prévision | 2011 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Nombre d’inspections de navires de pêche en mer | Nombre | 4054 | 2917 | 2500 | 2840 | 2840 | 2840 |
+| Nombre d’inspections de navires de pêche au débarquement | nombre | 2165 | 2089 | 2200 | 2480 | 2480 | 2480 |
+| Nombre d’inspections à terre | nombre | 16213 | 11793 | 8500 | 8045 | 8045 | 8045 |
 <!-- /tableau -->
 
-2011 Cible
-
-Nombre d’inspections de navires de pêche
-
-2840
-
-en mer
-
-Nombre d’inspections de navires de pêche
-
-2480
-
-au débarquement
-
-Nombre d’inspections à terre 8045 Précisions méthodologiques Source de données : Pour le nombre d’inspections réalisées, la source des données est constituée par les informations assemblées par les directions régionales des affaires maritimes. Un système d’information dédié au suivi des inspections dans le cadre du régime de contrôle applicable à la politique commune de la pêche est disponible depuis septembre 2006. Ce système SATI (système automatique de traitement des rapports d’inspection) a été développé par le ministère de l’agriculture et de la pêche et est diffusé au plan interministériel. En ce qui concerne les objectifs de contrôle, chaque année, les objectifs sont révisés au vu de l’évolution de la réglementation. En effet, dans le cadre de la politique commune de la pêche, le Conseil européen fixe chaque année et pour chaque espèce des totaux admissibles de capture (TAC) et impose un plafond quantitatif au prélèvement sur la ressource (quotas). Chaque année, les objectifs nationaux sont donc révisés en procédant à une analyse de risque fondée sur les espèces sensibles, les données disponibles par navire de l’année précédente et la disponibilité des moyens de contrôle et d’inspection. Cette analyse et les objectifs annuels sont publiés par voie de circulaire. Pour l’année 2008, il est fait référence à la circulaire DPMA/SDPM/C2007-9601 du 29 janvier 2007. En 2006, le nombre élevé de contrôles à terre s’explique par le contentieux « poisson sous taille » qui était alors en cours et a suscité une très forte mobilisation de toutes les administrations.
+Précisions méthodologiques Source de données : Pour le nombre d’inspections réalisées, la source des données est constituée par les informations assemblées par les directions régionales des affaires maritimes. Un système d’information dédié au suivi des inspections dans le cadre du régime de contrôle applicable à la politique commune de la pêche est disponible depuis septembre 2006. Ce système SATI (système automatique de traitement des rapports d’inspection) a été développé par le ministère de l’agriculture et de la pêche et est diffusé au plan interministériel. En ce qui concerne les objectifs de contrôle, chaque année, les objectifs sont révisés au vu de l’évolution de la réglementation. En effet, dans le cadre de la politique commune de la pêche, le Conseil européen fixe chaque année et pour chaque espèce des totaux admissibles de capture (TAC) et impose un plafond quantitatif au prélèvement sur la ressource (quotas). Chaque année, les objectifs nationaux sont donc révisés en procédant à une analyse de risque fondée sur les espèces sensibles, les données disponibles par navire de l’année précédente et la disponibilité des moyens de contrôle et d’inspection. Cette analyse et les objectifs annuels sont publiés par voie de circulaire. Pour l’année 2008, il est fait référence à la circulaire DPMA/SDPM/C2007-9601 du 29 janvier 2007. En 2006, le nombre élevé de contrôles à terre s’explique par le contentieux « poisson sous taille » qui était alors en cours et a suscité une très forte mobilisation de toutes les administrations.
 
 #### INDICATEUR 4.4 : Volume de consommation de gazole rapporté à la capacité de pêche
 
@@ -1286,25 +1272,11 @@ La majeure partie des soutiens publics apportés à l’agriculture en France l�
 <!-- tableau id=p053-t407 pages=53 -->
 (du point de vue du contribuable)
 
-| Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision actualisée | 2009 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| % | 2,81 | 2,56 | 2,89 | 2,84 | ND |
-| % | 6,21 | 6,61 |  | 5,96 | ND |
+|  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision actualisée | 2009 Prévision | 2011 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Coût de mise en oeuvre des aides du 1er pilier / montant des soutiens 1er pilier reçus. | % | 2,81 | 2,56 | 2,89 | 2,84 | ND | ND |
+| Coût de mise en oeuvre des aides du 2nd pilier / montant des soutiens 2nd pilier reçus | % | 6,21 | 6,61 |  | 5,96 | ND | ND |
 <!-- /tableau -->
-
-2011 Cible
-
-Coût de mise en oeuvre des aides du 1er
-
-ND
-
-pilier / montant des soutiens 1er pilier reçus.
-
-Coût de mise en oeuvre des aides du 2nd
-
-ND
-
-pilier / montant des soutiens 2nd pilier reçus
 
 Précisions méthodologiques :
 
@@ -1347,25 +1319,11 @@ Sources des données : DGPAAT Explications sur la construction de l’indicateur
 <!-- tableau id=p054-t665 pages=54 -->
 (du point de vue du contribuable)
 
-| Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision actualisée | 2009 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| % | 1,32 | 1,07 | 0,9 | 0,81 | 0,70 |
-| % | 0,99 | 0,98 | 0,4 | 0,4 | 0,1 |
+|  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision actualisée | 2009 Prévision | 2011 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Montant des pénalités financières (refus d’apurement) relatives aux aides du 1er pilier versé au cours de la campagne communautaire N /Montant des aides versées au titre du 1er pilier au cours de la campagne communautaire N | % | 1,32 | 1,07 | 0,9 | 0,81 | 0,70 | 0,70 |
+| Montant des pénalités financières (refus d’apurement ) au titre du 2nd pilier au cours de la campagne communautaire N / Montant des aides versées au titre du 2nd pilier au cours de la campagne N | % | 0,99 | 0,98 | 0,4 | 0,4 | 0,1 | <1 |
 <!-- /tableau -->
-
-2011 Cible
-
-Montant des pénalités financières (refus
-
-0,70
-
-d’apurement) relatives aux aides du 1er pilier versé au cours de la campagne communautaire N /Montant des aides versées au titre du 1er pilier au cours de la campagne communautaire N
-
-Montant des pénalités financières (refus
-
-<1
-
-d’apurement ) au titre du 2nd pilier  au cours de la campagne communautaire N / Montant des aides versées au titre du 2nd pilier au cours de la campagne N
 
 <!-- p. 55 -->
 <!-- entete-page: PLF 2009 Économie et développement durable de l’agriculture, de la pêche et des territoires OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 154 55 -->
@@ -4691,28 +4649,12 @@ Le respect des normes de santé publique vétérinaire est :
 <!-- tableau id=p166-t509 pages=166 -->
 (du point de vue du citoyen)
 
-| Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision actualisée | 2009 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| % | 13,9 | 12,6 | <12 | 12 | 11,5 |
-| % | 0 | 0 | 0 | 0 | 0 |
-| % | 0,06 | 0,08 | <0,30 | <0,20 | <0,10 |
+|  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision actualisée | 2009 Prévision | 2011 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| de l’identification et de la traçabilité des bovins | % | 13,9 | 12,6 | <12 | 12 | 11,5 | <10 |
+| des résidus d’activateurs de croissance chez les veaux de boucherie et les jeunes bovins | % | 0 | 0 | 0 | 0 | 0 | 0 |
+| des résidus d’antibiotiques chez les porcins | % | 0,06 | 0,08 | <0,30 | <0,20 | <0,10 | <0,10 |
 <!-- /tableau -->
-
-2011 Cible
-
-de l’identification et de la traçabilité des
-
-<10
-
-bovins des résidus d’activateurs de croissance
-
-0
-
-chez les veaux de boucherie et les jeunes bovins des résidus d’antibiotiques chez les
-
-<0,10
-
-porcins
 
 Précisions méthodologiques :
 

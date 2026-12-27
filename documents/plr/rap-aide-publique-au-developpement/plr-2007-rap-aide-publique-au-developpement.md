@@ -2129,29 +2129,17 @@ Les actions de Solidarité à l’égard des pays en voie de développement men�
 <!-- tableau id=p070-t610 pages=70 -->
 (du point de vue du citoyen)
 
-| Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision mi 2007 | 2007 Réalisation |
-| --- | --- | --- | --- | --- | --- |
-| Indice | 3,1 | 3,0 | 3,3 |  |  |
-| Indice | 2,3 | 2,2 | 2,5 |  |  |
-| Indice | 2,6 | 2,7 | 2,9 |  |  |
-| Indice | 3,2 | 3,2 | 3,3 |  |  |
-| Indice | 2,2 | 2,2 | 2,5 |  |  |
-| Indice | 2,4 | 2,4 |  |  |  |
+|  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision mi 2007 | 2007 Réalisation | 2010 Cible PAP 2007 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Cameroun | Indice | 3,1 | 3,0 | 3,3 |  |  | 3,4 |
+| Comores | Indice | 2,3 | 2,2 | 2,5 |  |  | 2,6 |
+| Congo (République du) | Indice | 2,6 | 2,7 | 2,9 |  |  | 3,0 |
+| Niger | Indice | 3,2 | 3,2 | 3,3 |  |  | 3,4 |
+| République centrafricaine | Indice | 2,2 | 2,2 | 2,5 |  |  | 2,6 |
+| Tchad | Indice | 2,4 | 2,4 |  |  |  | 2,6 |
 <!-- /tableau -->
 
-2010 Cible PAP 2007
-
-Cameroun 3,4
-
-Comores 2,6
-
-Congo (République du) 3,0
-
-Niger 3,4
-
-République centrafricaine 2,6
-
-Tchad 2,6 Source des données : Banque mondiale. Commentaires techniques : La Banque mondiale détermine l’allocation de ressources en faveur des pays bénéficiaires de son guichet concessionnel en référence à un indice, le CPIA (Country performance and institutional assessment), qui comprend quatre composantes. Cet indicateur repose sur la composante « gestion publique et institutions » qui prend en compte les critères suivants : droits de propriété et règles de gouvernance, qualité de la gestion budgétaire et financière ; efficience de l’utilisation des recettes ; qualité de l’administration publique ; transparence, « redevabilité », corruption dans le secteur public. Les données CPIA ont été rendues publiques pour la première fois pour l’année 2005. Il a été décidé pour le projet annuel de performance (PAP) 2007 de présenter les indices CPIA pour un échantillon de six États sub-saharien dans lesquels la France intervient de façon préférentielle en matière de gouvernance. (*) Les données 2007 ne sont pas encore disponibles.
+Source des données : Banque mondiale. Commentaires techniques : La Banque mondiale détermine l’allocation de ressources en faveur des pays bénéficiaires de son guichet concessionnel en référence à un indice, le CPIA (Country performance and institutional assessment), qui comprend quatre composantes. Cet indicateur repose sur la composante « gestion publique et institutions » qui prend en compte les critères suivants : droits de propriété et règles de gouvernance, qualité de la gestion budgétaire et financière ; efficience de l’utilisation des recettes ; qualité de l’administration publique ; transparence, « redevabilité », corruption dans le secteur public. Les données CPIA ont été rendues publiques pour la première fois pour l’année 2005. Il a été décidé pour le projet annuel de performance (PAP) 2007 de présenter les indices CPIA pour un échantillon de six États sub-saharien dans lesquels la France intervient de façon préférentielle en matière de gouvernance. (*) Les données 2007 ne sont pas encore disponibles.
 
 <!-- p. 71 -->
 <!-- entete-page: PLR 2007 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 209 Solidarité à l’égard des pays en développement 71 -->

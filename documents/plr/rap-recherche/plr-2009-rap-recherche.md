@@ -3026,35 +3026,19 @@ La part des articles co-publiés est en constante progression depuis 2002 : 20,7
 <!-- entete-page: 74 Formations supérieures et recherche universitaire Programme n° 150 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2009 -->
 
 <!-- tableau id=p074-t113 pages=74 -->
-| Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision mi 2009 | 2009 Réalisation |
-| --- | --- | --- | --- | --- | --- |
-| % | 24,8 | 21,8 |  |  | 4,35 |
-| % | 51,5 | 52,4 |  |  | 65,22 |
-| % | 20,8 | 22,4 |  |  | 30,43 |
-| % | 3 | 3, 4 |  |  | 0,0 |
-| % | 24,5 | 21,6 |  |  | 0,0 |
-| % | 62,7 | 63,5 |  |  | 78,26 |
-| % | 11,8 | 13,5 |  |  | 21,74 |
-| % | 1 | 1,4 |  |  | 0,0 |
+|  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision mi 2009 | 2009 Réalisation | 2012 Cible PAP 2009 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Politique scientifique: Cote 0 | % | 24,8 | 21,8 |  |  | 4,35 | 0 |
+| Politique scientifique: Cote 1 | % | 51,5 | 52,4 |  |  | 65,22 | 7,8 |
+| Politique scientifique: Cote 2 | % | 20,8 | 22,4 |  |  | 30,43 | 66,7 |
+| Politique scientifique: Cote 3 | % | 3 | 3, 4 |  |  | 0,0 | 25,5 |
+| Management: Cote 0 | % | 24,5 | 21,6 |  |  | 0,0 | 0 |
+| Management: Cote 1 | % | 62,7 | 63,5 |  |  | 78,26 | 6,9 |
+| Management: Cote 2 | % | 11,8 | 13,5 |  |  | 21,74 | 70,6 |
+| Management: Cote 3 | % | 1 | 1,4 |  |  | 0,0 | 22,5 |
 <!-- /tableau -->
 
-2012 Cible PAP 2009
-
-Politique scientifique: Cote 0 0
-
-Politique scientifique: Cote 1 7,8
-
-Politique scientifique: Cote 2 66,7
-
-Politique scientifique: Cote 3 25,5
-
-Management: Cote 0 0
-
-Management: Cote 1 6,9
-
-Management: Cote 2 70,6
-
-Management: Cote 3 22,5 Commentaires techniques
+Commentaires techniques
 
 Source des données : DGESIP-Pôle A
 
@@ -11148,45 +11132,15 @@ L’indicateur 1.1 est de nature quantitative : il mesure la part des publicatio
 <!-- tableau id=p257-t539 pages=257 -->
 (du point de vue du contribuable)
 
-| Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision mi 2009 | 2009 Réalisation |
-| --- | --- | --- | --- | --- | --- |
-| Euros | 159,3 | 210,0 | n.s. | 224,7 | 240,04 |
-| Euros | 101,9 | 106,4 | n.s. | 106,5 | 97,95 |
-| Euros | 315,8 | 287,8 | n.s. | 290,0 | 317,598 |
-| Euros | 2363,5 | 2486,8 | n.s. | 2627,9 | 2619,924 |
-| % | 82,63 | 109,9 | - | 114,2 | 106,43 |
-| % | 9,74 | 11,4 | - | 11,4 | 11,51 |
+|  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision mi 2009 | 2009 Réalisation | 2010 Cible PAP 2009 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Financement de l’ANR (A) | Euros | 159,3 | 210,0 | n.s. | 224,7 | 240,04 | n.s. |
+| Financement européens du PCRD (B) | Euros | 101,9 | 106,4 | n.s. | 106,5 | 97,95 | n.s. |
+| Dotation de base de fonctionnement des laboratoires sur SCSP (C) | Euros | 315,8 | 287,8 | n.s. | 290,0 | 317,598 | n.s. |
+| Rémunérations des personnels de recherche financées en tout ou partie sur SCSP (D) | Euros | 2363,5 | 2486,8 | n.s. | 2627,9 | 2619,924 | n.s. |
+| Rapport entre le financement sur projets et le financement récurrent des laboratoires hors rémunération sur subvention des personnels : (A+B)/C | % | 82,63 | 109,9 | - | 114,2 | 106,43 | - |
+| Rapport entre le financement sur projets et le financement récurrent des laboratoires y compris rémunération sur subvention des personnels : (A+B)/(C+D) | % | 9,74 | 11,4 | - | 11,4 | 11,51 | - |
 <!-- /tableau -->
-
-2010 Cible PAP 2009
-
-Financement de l’ANR (A) n.s.
-
-Financement européens du PCRD (B) n.s.
-
-Dotation de base de fonctionnement des
-
-n.s.
-
-laboratoires sur SCSP (C)
-
-Rémunérations des personnels de
-
-n.s.
-
-recherche financées en tout ou partie sur SCSP (D)
-
-Rapport entre le financement sur projets et
-
--
-
-le financement récurrent des laboratoires hors rémunération sur subvention des personnels : (A+B)/C
-
-Rapport entre le financement sur projets et
-
--
-
-le financement récurrent des laboratoires y compris rémunération sur subvention des personnels : (A+B)/(C+D)
 
 Commentaires techniques
 
@@ -19795,23 +19749,15 @@ Les valeurs absolues « nombre de résultats atteints » et « nombre de résult
 <!-- tableau id=p513-t516 pages=513 -->
 (du point de vue de l’usager)
 
-| Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision mi 2009 | 2009 Réalisation |
-| --- | --- | --- | --- | --- | --- |
-| % | 45 | 49 | 47 | 50 | 55 |
-| % | 39 |  | 33 | 35 | 46 |
-| % | 17 |  | 22 | 26 | 24 |
-| % | 54 |  | 64 | 64 | 66 |
+|  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision mi 2009 | 2009 Réalisation | 2011 Cible PAP 2009 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Taux de participation des industriels et des partenaires au financement de la recherche en matière nucléaire (CEA) (mesure du crédit porté par les industriels à la recherche réalisée par le CEA). | % | 45 | 49 | 47 | 50 | 55 | 50 |
+| dont recherche sur les déchets nucléaires | % | 39 |  | 33 | 35 | 46 | 32 |
+| dont systèmes nucléaires du futur | % | 17 |  | 22 | 26 | 24 | 22 |
+| dont optimisation du nucléaire industriel | % | 54 |  | 64 | 64 | 66 | 61 |
 <!-- /tableau -->
 
-2011 Cible PAP 2009
-
-Taux de participation des industriels et des
-
-50
-
-partenaires au financement de la recherche en matière nucléaire (CEA) (mesure du crédit porté par les industriels à la recherche réalisée par le CEA).
-
-dont recherche sur les déchets nucléaires 32 dont systèmes nucléaires du futur 22 dont optimisation du nucléaire industriel 61 Commentaires techniques
+Commentaires techniques
 
 Précisions méthodologiques :
 
@@ -23094,32 +23040,12 @@ Cet indicateur a été élaboré dans le cadre d’un système de financement de
 <!-- tableau id=p608-t552 pages=608 -->
 (du point de vue du contribuable)
 
-| Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision mi 2009 | 2009 Réalisation |
-| --- | --- | --- | --- | --- | --- |
-| % | 12,23 | 11,09 | 13,31 | 14,12 | 16,12 |
-| % | 1,65 | 1,78 | 2,47 | 1,21 | 1,21 |
-| % | 2,65 | 2,82 | 2,76 | 3,90 | 3,90 |
+|  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision mi 2009 | 2009 Réalisation | 2011 Cible PAP 2009 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Part des contrats de recherche sur les recettes totales des organismes | % | 12,23 | 11,09 | 13,31 | 14,12 | 16,12 | 15,50 |
+| Part des contrats des partenaires économiques dans les recettes totales des organismes | % | 1,65 | 1,78 | 2,47 | 1,21 | 1,21 | 3,90 |
+| Part des contrats européens dans les recettes totales des organismes | % | 2,65 | 2,82 | 2,76 | 3,90 | 3,90 | 3,80 |
 <!-- /tableau -->
-
-2011 Cible PAP 2009
-
-Part des contrats de recherche sur les
-
-15,50
-
-recettes totales des organismes
-
-Part des contrats des partenaires
-
-3,90
-
-économiques dans les recettes totales des organismes
-
-Part des contrats européens dans les
-
-3,80
-
-recettes totales des organismes
 
 Commentaires techniques
 

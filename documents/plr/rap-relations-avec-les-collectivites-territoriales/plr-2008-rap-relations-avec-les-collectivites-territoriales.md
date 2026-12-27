@@ -475,52 +475,16 @@ ACTION n° 02 : Dotation générale de décentralisation
 <!-- tableau id=p022-t451 pages=22 -->
 (du point de vue du contribuable)
 
-| Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision mi 2008 | 2008 Réalisation |
-| --- | --- | --- | --- | --- | --- |
-| % | - 8,54% | \+ 0,2% | 0% | Indicateur abandonné dans le PAP 2009 | \+ 6,5% |
-| % | \+ 4% | \+ 2,9% | \+ 2,6% | Indicateur abandonné dans le PAP 2009 | \+ 2,6% |
-| Points | - 12,54 | - 2,7 | - 2,6 | Indicateur abandonné dans le PAP 2009 | \+ 3,9 |
-| % | - 12,33% | - 10,7% | 0% | Indicateur abandonné dans le PAP 2009 | - 9% |
-| Points | - 16,33 | - 13,6 | - 2,6 | Indicateur abandonné dans le PAP 2009 | - 11,6 |
-| % |  | \+ 42,8% | \+ 2,6% | Indicateur abandonné dans le PAP 2009 | - 17,7% |
-| Points |  | \+ 39,9 | 0 | Indicateur abandonné dans le PAP 2009 | - 20,3 |
+|  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision mi 2008 | 2008 Réalisation | 2009 Cible PAP 2008 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Taux d’évolution des investissements réalisés grâce à la DGE (a) | % | - 8,54% | \+ 0,2% | 0% | Indicateur abandonné dans le PAP 2009 | \+ 6,5% | \+1,5% |
+| Taux d’évolution de la FBCF (b) | % | \+ 4% | \+ 2,9% | \+ 2,6% | Indicateur abandonné dans le PAP 2009 | \+ 2,6% | \+ 1,5% |
+| Différentiel (a-b) | Points | - 12,54 | - 2,7 | - 2,6 | Indicateur abandonné dans le PAP 2009 | \+ 3,9 | 0 |
+| Taux d’évolution des investissements réalisés grâce à la 1ère part de la DDR (c) | % | - 12,33% | - 10,7% | 0% | Indicateur abandonné dans le PAP 2009 | - 9% | \+ 1,5% |
+| Différentiel (c-b) | Points | - 16,33 | - 13,6 | - 2,6 | Indicateur abandonné dans le PAP 2009 | - 11,6 | 0 |
+| Taux d’évolution des investissements réalisés grâce à la 2ème part de la DDR (d) | % |  | \+ 42,8% | \+ 2,6% | Indicateur abandonné dans le PAP 2009 | - 17,7% | \+ 1,5% |
+| Différentiel (d-b) | Points |  | \+ 39,9 | 0 | Indicateur abandonné dans le PAP 2009 | - 20,3 | 0 |
 <!-- /tableau -->
-
-2009 Cible PAP 2008
-
-Taux d’évolution des investissements
-
-+1,5%
-
-réalisés grâce à la DGE (a)
-
-Taux d’évolution de la FBCF (b)
-
-+ 1,5%
-
-Différentiel (a-b)
-
-0
-
-Taux d’évolution des investissements
-
-+ 1,5%
-
-réalisés grâce à la 1ère part de la DDR (c)
-
-Différentiel (c-b)
-
-0
-
-Taux d’évolution des investissements
-
-+ 1,5%
-
-réalisés grâce à la 2ème part de la DDR (d)
-
-Différentiel (d-b)
-
-0
 
 <!-- p. 23 -->
 <!-- entete-page: PLR 2008 Concours financiers aux communes et groupements de communes OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 119 23 -->

@@ -574,32 +574,12 @@ Cela explique que, pour 2017, la cible est considérée comme « sans objet » (
 <!-- tableau id=p023-t173 pages=23 -->
 (du point de vue de l’usager)
 
-| Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée | 2015 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| % | 4,4 | 5,7 | 5,3 | 6,0 | 6,5 |
-| % | 5,2 | 5,2 | 5,8 | 5,5 | 6,0 |
-| % | 25,3 | 27,6 | 28,0 | 28,0 | 28,5 |
+|  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée | 2015 Prévision | 2017 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Moyens financiers consacrés à des actions en direction des personnes handicapées / total des moyens mobilisés | % | 4,4 | 5,7 | 5,3 | 6,0 | 6,5 | 7,0 |
+| Moyens financiers consacrés à des actions en direction des jeunes filles et des femmes / total des moyens mobilisés | % | 5,2 | 5,2 | 5,8 | 5,5 | 6,0 | 6,5 |
+| Moyens financiers consacrés à des actions en direction des territoires socialement défavorisés / total des moyens mobilisés | % | 25,3 | 27,6 | 28,0 | 28,0 | 28,5 | 29,5 |
 <!-- /tableau -->
-
-2017 Cible
-
-Moyens financiers consacrés à des actions
-
-7,0
-
-en direction des personnes handicapées / total des moyens mobilisés
-
-Moyens financiers consacrés à des actions
-
-6,5
-
-en direction des jeunes filles et des femmes / total des moyens mobilisés
-
-Moyens financiers consacrés à des actions
-
-29,5
-
-en direction des territoires socialement défavorisés / total des moyens mobilisés
 
 Précisions méthodologiques
 
@@ -647,25 +627,11 @@ Afin de renforcer son influence sur la rigueur financière et l’efficacité de
 <!-- tableau id=p024-t260 pages=24 -->
 (du point de vue du contribuable)
 
-| Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée | 2015 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| nombre | 9 | 8 | 9 | 9 | 9 |
-| nombre | 6 | 7 | 5 | 8 | 6 |
+|  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée | 2015 Prévision | 2017 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Nombre de fédérations sportives présentant une situation financière fragile | nombre | 9 | 8 | 9 | 9 | 9 | 8 |
+| Nombre de fédérations sportives présentant une situation financière dégradée | nombre | 6 | 7 | 5 | 8 | 6 | 5 |
 <!-- /tableau -->
-
-2017 Cible
-
-Nombre de fédérations sportives
-
-8
-
-présentant une situation financière fragile
-
-Nombre de fédérations sportives
-
-5
-
-présentant une situation financière dégradée
 
 Précisions méthodologiques
 
@@ -703,25 +669,11 @@ Les prévisions prennent en compte l’impact attendu des compétitions ainsi qu
 <!-- tableau id=p025-t148 pages=25 -->
 (du point de vue du contribuable)
 
-| Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée | 2015 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| nombre | 4 | 5 | 4 | 4 | 4 |
-| nombre | 74 | 63 | 70 | 63 | 61 |
+|  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée | 2015 Prévision | 2017 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Nombre de fédérations sportives présentant un taux d’autofinancement inférieur à 50% (Subvention Ministère chargé des sports >50%) | nombre | 4 | 5 | 4 | 4 | 4 | 4 |
+| Nombre de fédérations sportives présentant un taux d’autofinancement inférieur à 90% (Subvention Ministère chargé des sports >10%) | nombre | 74 | 63 | 70 | 63 | 61 | 59 |
 <!-- /tableau -->
-
-2017 Cible
-
-Nombre de fédérations sportives
-
-4
-
-présentant un taux d’autofinancement inférieur à 50% (Subvention Ministère chargé des sports >50%)
-
-Nombre de fédérations sportives
-
-59
-
-présentant un taux d’autofinancement inférieur à 90% (Subvention Ministère chargé des sports >10%)
 
 Précisions méthodologiques
 

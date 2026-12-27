@@ -2310,25 +2310,11 @@ L’acquisition de la nationalité française est, pour un grand nombre de migra
 <!-- tableau id=p077-t148 pages=77 -->
 (du point de vue du citoyen)
 
-| Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision actualisée | 2012 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| Jour | 400 | 331 | 380 | 360 | 350 |
-| % | - | - | 5 | 4 | 4 |
+|  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision actualisée | 2012 Prévision | 2013 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Durée moyenne d’instruction d’un dossier de naturalisation | Jour | 400 | 331 | 380 | 360 | 350 | 340 |
+| Taux de réformation pour irrecevabilité des propositions de naturalisation transmises par les préfectures | % | - | - | 5 | 4 | 4 | 3 |
 <!-- /tableau -->
-
-2013 Cible
-
-Durée moyenne d’instruction d’un dossier
-
-340
-
-de naturalisation
-
-Taux de réformation pour irrecevabilité des
-
-3
-
-propositions de naturalisation transmises par les préfectures
 
 Précisions méthodologiques
 

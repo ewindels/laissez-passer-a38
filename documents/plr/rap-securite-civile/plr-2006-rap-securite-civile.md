@@ -1876,12 +1876,15 @@ Le Bureau Prévention Enquête Accident (BPAE), créé au sein de l’inspection
 <!-- p. 64 -->
 <!-- entete-page: 64 Coordination des moyens de secours Programme n° 128 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2006 -->
 
+## INDICATEUR 4.1 : Coût de l’action support / coût total de la mission (hors crédits d’intervention relatifs aux secours d’extrême urgence et aux colonnes de renfort)
+
 <!-- tableau id=p064-t269 pages=64 -->
-|  |
-| --- |
-| INDICATEUR 4.1 : Coût de l’action support / coût total de la mission (hors crédits d’intervention relatifs aux secours d’extrême urgence et aux colonnes de renfort) |
-| Unité 2004 2005 2006 2006 2006 2008 Réalisation Réalisation Prévision Prévision Réalisation Cible PAP 2006 PAP 2007 PAP 2006 % 8,36 10,58 8,30 ANALYSE DES RÉSULTATS |
+| Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | 2008 Cible PAP 2006 |
+| --- | --- | --- | --- | --- | --- | --- |
+| % |  |  | 8,36 |  | 10,58 | 8,30 |
 <!-- /tableau -->
+
+## ANALYSE DES RÉSULTATS
 
 L’indicateur n°1 de l’objectif n°4 “ Optimiser l’efficacité de l’action support du programme ” a été supprimé dans le PAP 2007, celui-ci étant jugé comme un indicateur d’activité et non comme un indicateur de performance.
 

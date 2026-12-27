@@ -1362,25 +1362,11 @@ Cet objectif vise, d’une part, à freiner la progression des mesures de protec
 <!-- tableau id=p048-t709 pages=48 -->
 (du point de vue du citoyen)
 
-| Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| % | 10,6 | 10,71 | 12,7 |  | 13 |
-| % | 85,5 | 87,6 | 88 |  | 88,7 |
+|  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Taux de sortie des mesures de protection judiciaire par rapport au stock au 1er janvier de l’année de référence | % | 10,6 | 10,71 | 12,7 |  | 13 | 14 |
+| Taux relatif au nombre de sorties par rapport au nombre d’entrées | % | 85,5 | 87,6 | 88 |  | 88,7 | 89 |
 <!-- /tableau -->
-
-2015 Cible
-
-Taux de sortie des mesures de protection
-
-14
-
-judiciaire par rapport au stock au 1er janvier de l’année de référence
-
-Taux relatif au nombre de sorties par
-
-89
-
-rapport au nombre d’entrées
 
 <!-- p. 49 -->
 <!-- entete-page: PLF 2013 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 106 Actions en faveur des familles vulnérables 49 -->

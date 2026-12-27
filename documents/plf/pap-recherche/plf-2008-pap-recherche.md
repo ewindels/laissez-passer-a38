@@ -1443,25 +1443,11 @@ L’activité de recherche est aujourd’hui de plus en plus internationalisée 
 <!-- tableau id=p057-t167 pages=57 -->
 (du point de vue du citoyen)
 
-| Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision actualisée | 2008 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| % | 6,7 |  | 6,9 | 6,9 | 7 |
-| % | 3,9 |  | 4 | 4 | 4 |
+|  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision actualisée | 2008 Prévision | 2012 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Proportion d’étrangers parmi les chercheurs, enseignants chercheurs, post-doctorants et ingénieurs de recherche rémunérés par l’Etat à partir du programme ou par les opérateurs du programme. | % | 6,7 |  | 6,9 | 6,9 | 7 | 7,4 |
+| Proportion d’étrangers de l’Union Européenne (UE 25) parmi les chercheurs, enseignants chercheurs, post-doctorants et ingénieurs de recherche rémunérés par l’Etat à partir du programme ou par les opérateurs du programme. | % | 3,9 |  | 4 | 4 | 4 | 4,4 |
 <!-- /tableau -->
-
-2012 Cible
-
-Proportion d’étrangers parmi les
-
-7,4
-
-chercheurs, enseignants chercheurs, post-doctorants et ingénieurs de recherche rémunérés par l’Etat à partir du programme ou par les opérateurs du programme.
-
-Proportion d’étrangers de l’Union
-
-4,4
-
-Européenne (UE 25) parmi les chercheurs, enseignants chercheurs, post-doctorants et ingénieurs de recherche rémunérés par l’Etat à partir du programme ou par les opérateurs du programme.
 
 Précisions méthodologiques : Numérateur : nombre de chercheurs étrangers (DR, PR, CR, MCF, IR, Ingénieurs et cadres confirmés et non confirmés, hors boursiers) Dénominateur : total des chercheurs (étrangers  +français + non ventilés). Source des données : DEPP Commentaires : L’encouragement à la coopération et à la création des Pôles de recherche et d’enseignement supérieur (PRES) devrait permettre d’accroître la proportion d’étrangers parmi les chercheurs, enseignants chercheurs, post-doctorants et ingénieurs de recherche rémunérés par l’Etat et concourir de ce fait au développement de l’attractivité internationale de la recherche française. OBJECTIF n° 11 : Consolider l’Europe de la recherche
 
@@ -1530,47 +1516,23 @@ L’optimisation de la gestion des établissements et l’évolution du patrimoi
 <!-- tableau id=p059-t549 pages=59 -->
 (du point de vue de l’usager)
 
-| Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision actualisée | 2008 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| % | 29,4 | 9,1 | 25 |  |  |
-| % | 52,9 | 77,3 | 55 |  |  |
-| % | 14,7 | 13,6 | 15 |  |  |
-| % | 2,9 | 0 | 5 |  |  |
-| % | 21,2 | 22,7 | 15 |  |  |
-| % | 63,6 | 59,1 | 55 |  |  |
-| % | 12,1 | 18,2 | 20 |  |  |
-| % | 3 | 0 | 10 |  |  |
-| % | 22,9 | 13,6 | 15 |  |  |
-| % | 65,7 | 81,8 | 65 |  |  |
-| % | 8,6 | 4,5 | 15 |  |  |
-| % | 2,9 | 0 | 5 |  |  |
+|  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision actualisée | 2008 Prévision | 2012 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Politique de formation: Cote 0 | % | 29,4 | 9,1 | 25 |  |  | 0 |
+| Politique de formation: Cote 1 | % | 52,9 | 77,3 | 55 |  |  | 55 |
+| Politique de formation: Cote 2 | % | 14,7 | 13,6 | 15 |  |  | 35 |
+| Politique de formation: Cote 3 | % | 2,9 | 0 | 5 |  |  | 10 |
+| Politique scientifique: Cote 0 | % | 21,2 | 22,7 | 15 |  |  | 0 |
+| Politique scientifique: Cote 1 | % | 63,6 | 59,1 | 55 |  |  | 30 |
+| Politique scientifique: Cote 2 | % | 12,1 | 18,2 | 20 |  |  | 50 |
+| Politique scientifique: Cote 3 | % | 3 | 0 | 10 |  |  | 20 |
+| Management: Cote 0 | % | 22,9 | 13,6 | 15 |  |  | 0 |
+| Management: Cote 1 | % | 65,7 | 81,8 | 65 |  |  | 58 |
+| Management: Cote 2 | % | 8,6 | 4,5 | 15 |  |  | 32 |
+| Management: Cote 3 | % | 2,9 | 0 | 5 |  |  | 10 |
 <!-- /tableau -->
 
-2012 Cible
-
-Politique de formation: Cote 0 0
-
-Politique de formation: Cote 1 55
-
-Politique de formation: Cote 2 35
-
-Politique de formation: Cote 3 10
-
-Politique scientifique: Cote 0 0
-
-Politique scientifique: Cote 1 30
-
-Politique scientifique: Cote 2 50
-
-Politique scientifique: Cote 3 20
-
-Management: Cote 0 0
-
-Management: Cote 1 58
-
-Management: Cote 2 32
-
-Management: Cote 3 10 Précisions méthodologiques : % d’établissements relevant des cotations suivantes : Cote 0 : il n’y a pas d’action ou de projet significatif contribuant à ce but Cote 1 : un plan d’action a été défini et mis en œuvre
+Précisions méthodologiques : % d’établissements relevant des cotations suivantes : Cote 0 : il n’y a pas d’action ou de projet significatif contribuant à ce but Cote 1 : un plan d’action a été défini et mis en œuvre
 
 <!-- p. 60 -->
 <!-- entete-page: 60 Formations supérieures et recherche universitaire Programme n° 150 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2008 -->

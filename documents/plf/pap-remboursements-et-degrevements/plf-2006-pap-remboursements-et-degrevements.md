@@ -420,13 +420,13 @@ La réalisation de cet objectif s’appuie sur la bonne orientation, dès récep
 <!-- tableau id=p018-t143 pages=18 -->
 Indicateur n° 1 : Taux de demandes de remboursement de crédit TVA non imputable et de restitutions d’impôts sur les sociétés remboursées dans un délai inférieur ou égal à 30 jours.
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| % | 50,7 |  | 61 | 80 |  |  |
-| % |  |  |  |  | 80 | 80* |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| TVA | % | 50,7 |  | 61 | 80 |  |  |
+| TVA+IS** | % |  |  |  |  | 80 | 80* |
 <!-- /tableau -->
 
-TVA TVA+IS** * chiffre provisoire ; contrat de performance en cours de mise au point. ** Jusqu’en 2005 l’indicateur ne concerne que les remboursements de TVA ; il sera étendu à partir de 2006 aux restitutions d’IS.
+* chiffre provisoire ; contrat de performance en cours de mise au point. ** Jusqu’en 2005 l’indicateur ne concerne que les remboursements de TVA ; il sera étendu à partir de 2006 aux restitutions d’IS.
 
 ###### Précisions méthodologiques :
 

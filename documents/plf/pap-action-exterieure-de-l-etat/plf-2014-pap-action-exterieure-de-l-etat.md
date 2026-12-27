@@ -3298,28 +3298,12 @@ Les ambitions de notre pays dans le domaine de la coopération culturelle, scien
 <!-- tableau id=p099-t314 pages=99 -->
 (du point de vue du contribuable)
 
-| Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée | 2014 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| M€ | 174,6 | 186,8 | 150 | 160 | 165 |
-| % | 55,6 | 58,2 | 57,6 | 57,6 | 58,5 |
-| % | 67 | 68 | 50 | 68,5 | 69 |
+|  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée | 2014 Prévision | 2015 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 1. Montant des cofinancements levés | M€ | 174,6 | 186,8 | 150 | 160 | 165 | 170* |
+| 2. Part des ressources propres dans les ressources des établissements d’enseignement français à l’étranger | % | 55,6 | 58,2 | 57,6 | 57,6 | 58,5 | 59,4 |
+| 3. Taux d’autofinancement des établissements à autonomie financière pluridisciplinaires hors personnel MAE | % | 67 | 68 | 50 | 68,5 | 69 | 69,5 |
 <!-- /tableau -->
-
-2015 Cible
-
-\1. Montant des cofinancements levés 170*
-
-\2. Part des ressources propres dans les
-
-59,4
-
-ressources des établissements d’enseignement français à l’étranger
-
-\3. Taux d’autofinancement des
-
-69,5
-
-établissements à autonomie financière pluridisciplinaires hors personnel MAE
 
 Précisions méthodologiques
 
@@ -5560,37 +5544,17 @@ Concernant le délai moyen de délivrance des visas court séjour, si la croissa
 <!-- tableau id=p160-t148 pages=160 -->
 (du point de vue du contribuable)
 
-| Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée | 2014 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| € | 35 | 36,9 | 35 | 35 | 35 |
-| € | 46 | 47,5 | 45 | 45 | 45 |
-| € | 5 | 4,4 | 5 | 5 | 5 |
-| € | 46,7 ** | 53,4 ** | *** | 52 | 50 |
-| € | 4 | 4 | 4 | 4 | 3-4 |
-| € | 16 | 16,3 | 16-19 | 16-17 | 16-17 |
+|  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée | 2014 Prévision | 2015 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 1. Instruction d’un passeport (réseau*) | € | 35 | 36,9 | 35 | 35 | 35 | 35 |
+| 2. Cartes nationales d’identité | € | 46 | 47,5 | 45 | 45 | 45 | 40-45 |
+| 3. Coût du support CTDS par CNIS (carte nationale d’identité sécurisée) | € | 5 | 4,4 | 5 | 5 | 5 | 5 |
+| 4. Actes d’état civil : établissement et transcription (SCEC) | € | 46,7 ** | 53,4 ** | *** | 52 | 50 | 50 |
+| 5. Actes d’état civil : exploitation (SCEC) | € | 4 | 4 | 4 | 4 | 3-4 | 3-4 |
+| 6. Visas | € | 16 | 16,3 | 16-19 | 16-17 | 16-17 | 16-17 |
 <!-- /tableau -->
 
-2015 Cible
-
-\1. Instruction d’un passeport (réseau*) 35
-
-\2. Cartes nationales d’identité 40-45
-
-\3. Coût du support CTDS par CNIS (carte
-
-5
-
-nationale d’identité sécurisée)
-
-\4. Actes d’état civil : établissement et
-
-50
-
-transcription (SCEC)
-
-\5. Actes d’état civil : exploitation (SCEC) 3-4
-
-\6. Visas 16-17 Précisions méthodologiques
+Précisions méthodologiques
 
 * : les indicateurs mesurés sur le réseau sont calculés sur la base d’un outil de contrôle de gestion mis en place dans un ensemble de postes pilotes (56 postes à partir de 2013 : Agadir, Amman, Bamako, Bangalore, Bangkok, Barcelone, Berlin, Beyrouth, Bombay, Boston, Brasilia, Bratislava, Bruxelles, Budapest, Buenos Aires, Calcutta, Canton, Casablanca, Chicago, Copenhague, Dakar, Dubaï, Francfort, Genève, Hong-Kong, Houston, Libreville, Londres, Madrid, Marrakech, Mexico, Miami, Montréal, Moscou, Munich, New Delhi, New York, Oran, Pékin, Pondichéry, Prague, Québec, Rabat, Rio de Janeiro, Saint-Pétersbourg, Sao Paulo, Shanghai, Singapour, Sydney, Tel-Aviv, Tokyo, Toronto, Vancouver, Vienne, Washington, Wellington). ** : valeurs des indicateurs recalculées suite au changement de périmètre de calcul. *** : prévision initiale 2013 non significative, ayant été calculée selon l'ancien périmètre de calcul. Les demandes de passeports, de CNIS et de visas sont instruites et le coût de l’instruction est  mesuré dans les postes. Ces prestations sont calculées en coût direct réseau, c’est-à-dire avec les seules charges du programme 151 (essentiellement la masse salariale). Les coûts immobiliers ou de fonctionnement supportés par le programme 105 n’apparaissent pas, ni les coûts d’autres programmes support (par exemple les déversements du programme 309  « Entretien des bâtiments de l’État »). En effet, contrairement à la comptabilité d’analyse des coûts qui intègre tous les programmes liés concourant à la même politique publique pour restituer le coût complet des actions, les coûts ci-dessus ne représentent que le coût direct imputable au présent programme. ADMINISTRATION DES FRANÇAIS Instruction des demandes de passeports, CNIS (réseau) : ces coûts (en charges de personnel uniquement) sont des moyennes, pondérées par les volumes traités, des coûts observés dans les postes pilotes du contrôle de gestion. Coût du support CTDS par CNIS : cet indicateur correspond au traitement d’une demande de CNIS par le CTDS, à savoir la saisie des données arrivées sous format papier, la transmission des demandes de fabrication de CNIS, leur réception et leur envoi aux postes. ÉTAT CIVIL L’indicateur concernant le coût d’établissement est modifié à partir de 2013. Il est calculé au SCEC sur la base des actes établis par les bureaux de rédaction et des actes transcrits par le Bureau de Transcription du Maghreb (BTM) afin de refléter au mieux l’activité de délivrance du SCEC. L’intégration des activités du BTM dans cet indicateur a nécessité de rétropoler la nouvelle méthode de calcul sur les années antérieures à 2013. L’indicateur relatif à l’exploitation des actes établis est également calculé au SCEC (copies et extraits d’actes, appositions de mentions, livrets de famille,…). VISAS Instruction d’une demande de visa (réseau) : cet indicateur (en charges de personnel uniquement) correspond à la moyenne pondérée des coûts observés dans les postes pilotes du contrôle de gestion. Il n’intègre pas les coûts d’administration centrale. Rappelons encore que le coût du visa présenté n’intègre ni les charges induites par le passage à la biométrie ni celles versées par le programme 105 en comptabilité d’analyse des coûts (gaz, immobilier, mobilier, électricité, fournitures etc.). Source des données : (1), (2), et (6) : les coûts mesurés dans le réseau consulaire sont basés sur l’outil de contrôle de gestion mis en place dans le panel de postes consulaires (3), (4) et (5) : ces coûts sont mesurés par l'outil de contrôle de gestion spécifique aux services d’administration centrale, fonctionnant sur le même principe que l’outil mis à disposition des postes consulaires.
 

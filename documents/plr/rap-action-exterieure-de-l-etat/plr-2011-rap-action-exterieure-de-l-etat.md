@@ -7185,37 +7185,17 @@ Le « Délai moyen de délivrance des visas de court séjour » correspond à un
 <!-- tableau id=p202-t148 pages=202 -->
 (du point de vue du contribuable)
 
-| Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision mi 2011 | 2011 Réalisation |
-| --- | --- | --- | --- | --- | --- |
-| € | 39 | 35 | 35 | 35-40 | 35 |
-| € | 52 | 46 | 45 | 45-50 | 46 |
-| € | 5,8 | 5 | 5 | 5-6 | 5 |
-| € | 41 | 43 | 45 | 45 | 49 |
-| € | 3,6 | 3,7 | 4 | 4 | 4 |
-| € | 19 | 17 | 19-20 | 17-19 | 16 |
+|  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision mi 2011 | 2011 Réalisation | 2013 Cible PAP 2011 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 1. Instruction d’un passeport (réseau*) | € | 39 | 35 | 35 | 35-40 | 35 | 35 |
+| 2. Cartes nationales d’identité | € | 52 | 46 | 45 | 45-50 | 46 | 45 |
+| 3. Coût du support CTDS par CNIS (carte nationale d’identité sécurisée) | € | 5,8 | 5 | 5 | 5-6 | 5 | 5 |
+| 4. Actes d’état civil - établissement consécutif à l’obtention de la nationalité française (SCEC) | € | 41 | 43 | 45 | 45 | 49 | 45 |
+| 5. Actes d’état civil - exploitation (SCEC) | € | 3,6 | 3,7 | 4 | 4 | 4 | 4 |
+| 6. Visas | € | 19 | 17 | 19-20 | 17-19 | 16 | 19-20 |
 <!-- /tableau -->
 
-2013 Cible PAP 2011
-
-\1. Instruction d’un passeport (réseau*) 35
-
-\2. Cartes nationales d’identité 45
-
-\3. Coût du support CTDS par CNIS (carte
-
-5
-
-nationale d’identité sécurisée)
-
-\4. Actes d’état civil - établissement
-
-45
-
-consécutif à l’obtention de la nationalité française (SCEC)
-
-\5. Actes d’état civil - exploitation (SCEC) 4
-
-\6. Visas 19-20 Commentaires techniques
+Commentaires techniques
 
 * : les indicateurs mesurés sur le réseau sont calculés sur la base d’un outil de contrôle de gestion mis en place dans un ensemble de postes pilotes (40 postes concernés en 2011 : AMMAN, BAMAKO, BANGALORE, BANGKOK, BARCELONE, BERLIN, BOMBAY, BRASILIA, BRATISLAVA, BRUXELLES, BUDAPEST, CALCUTTA, CANTON, DAKAR, EKATERINBOURG, FRANCFORT, GENEVE, HONG KONG, LONDRES, MADRID, MEXICO, MONTREAL, MOSCOU, MUNICH, NEW-DELHI, NEW-YORK, PEKIN, PONDICHERY, PRAGUE, QUEBEC, RABAT, RIO DE JANEIRO, SAO PAULO, SHANGHAI, ST PETERSBOURG, TORONTO, VANCOUVER, VIENNE, WASHINGTON, WELLINGTON.). Les demandes de passeports, de CNIS et de visas (autorisations administratives d’entrée sur le territoire français) étant instruites dans le réseau, le coût de l’instruction doit être mesuré dans les postes. Ces prestations sont calculées en coût direct réseau, c’est-à-dire avec les seules charges du programme 151 (essentiellement la masse salariale). Les coûts immobiliers ou de fonctionnement de la fonction supportés par le programme 105 n’apparaissent pas. Ainsi les éléments liés à la comptabilité d’analyse des coûts ne sont pas pris en compte. La mise en place progressive du contrôle de gestion dans les postes pilotes depuis 2005 donne à la DFAE une première indication sur la valeur des indicateurs de coût. Avec un système fiable d’extraction en administration centrale des données de gestion des postes consulaires et une application informatique dédiée au contrôle de gestion qui sont en cours de développement, l’extension du nombre et de la diversité des postes pilotes se poursuivra. ADMINISTRATION DES FRANÇAIS
 

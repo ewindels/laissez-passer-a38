@@ -664,33 +664,17 @@ La maîtrise des délais de jugement constitue la préoccupation majeure des jur
 <!-- tableau id=p031-t458 pages=31 -->
 (du point de vue de l’usager)
 
-| Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision actualisée | 2009 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| Mois | 18,71 | 16,16 | 17 | 17 | 16 |
-| Mois | 13,28 | 12,7 | 12 | 12 | 12 |
-| Mois | 6,58 | 6,8 | 6 | 6,5 | 6,5 |
-| Mois | 4,76 | 4,8 | 3 | 4,5 | 4,5 |
-| Mois | 12,37 | 12,5 | 10 | 10 | 9,5 |
-| Mois | 4,76 | ND | 5 | ND | ND |
+|  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision actualisée | 2009 Prévision | 2011 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Cour de Cassation | Mois | 18,71 | 16,16 | 17 | 17 | 16 | <16 |
+| Cours d’appel | Mois | 13,28 | 12,7 | 12 | 12 | 12 | < 10 |
+| Tribunaux de grande instance | Mois | 6,58 | 6,8 | 6 | 6,5 | 6,5 | < 6 |
+| Tribunaux d’instance (dont justice de proximité) | Mois | 4,76 | 4,8 | 3 | 4,5 | 4,5 | < 3 |
+| Conseils de prud’hommes | Mois | 12,37 | 12,5 | 10 | 10 | 9,5 | < 9 |
+| Tribunaux de commerce | Mois | 4,76 | ND | 5 | ND | ND | <5 |
 <!-- /tableau -->
 
-2011 Cible
-
-Cour de Cassation <16
-
-Cours d’appel < 10
-
-Tribunaux de grande instance < 6
-
-Tribunaux d’instance (dont justice de
-
-< 3
-
-proximité)
-
-Conseils de prud’hommes < 9
-
-Tribunaux de commerce <5 Précisions méthodologiques : Pour la Cour de cassation, il s’agit du calcul du délai moyen entre la date d’enregistrement et la date de décision mettant fin à l’instance, pour toutes les décisions rendues dans l’année, n’ayant pas fait l’objet d’un retrait du rôle. Pour les autres juridictions, cet indicateur mesure la moyenne des délais de traitement de toutes les affaires terminées dans l’année (les référés sont pris en compte) par décision au fond ou non. Le délai de traitement  correspond à la durée, en nombre de mois, des affaires entre la date de la saisine de la juridiction et la date de la décision la dessaisissant. La mesure de l’indicateur est annuelle : une mesure évaluative concernant les cours d’appel, tribunaux de grande instance et conseils des prud’hommes est faite en février n + 1, une mesure provisoire en avril n + 1 et une mesure définitive pour l’ensemble des juridictions en juin n + 1. Les données sont disponibles en août n+1 (sauf pour les tribunaux de commerce, pour lesquels elles le sont au dernier trimestre n+1). Les données relatives aux CPH n’incluent pas les référés. Modalités d’interprétation : L’évolution de la durée moyenne des affaires terminées doit s’interpréter en parallèle avec l’évolution du stock (cf. indicateur 1.3). Une durée moyenne en baisse alors que le stock augmente pourrait signifier que la juridiction s’attache à évacuer les affaires simples au détriment des affaires complexes. Inversement, une hausse de la durée (pendant un an ou deux) alors que le stock diminue peut signifier que la juridiction assainit la situation en terminant des affaires très anciennes. Source des données : Les données sont issues du répertoire général civil (restitution directe pour les tribunaux d’instance, tribunaux de commerce et juridictions de proximité) et des tableaux de bord civils des cours d’appel, des tribunaux de grande instance et des conseils de prud’hommes.
+Précisions méthodologiques : Pour la Cour de cassation, il s’agit du calcul du délai moyen entre la date d’enregistrement et la date de décision mettant fin à l’instance, pour toutes les décisions rendues dans l’année, n’ayant pas fait l’objet d’un retrait du rôle. Pour les autres juridictions, cet indicateur mesure la moyenne des délais de traitement de toutes les affaires terminées dans l’année (les référés sont pris en compte) par décision au fond ou non. Le délai de traitement  correspond à la durée, en nombre de mois, des affaires entre la date de la saisine de la juridiction et la date de la décision la dessaisissant. La mesure de l’indicateur est annuelle : une mesure évaluative concernant les cours d’appel, tribunaux de grande instance et conseils des prud’hommes est faite en février n + 1, une mesure provisoire en avril n + 1 et une mesure définitive pour l’ensemble des juridictions en juin n + 1. Les données sont disponibles en août n+1 (sauf pour les tribunaux de commerce, pour lesquels elles le sont au dernier trimestre n+1). Les données relatives aux CPH n’incluent pas les référés. Modalités d’interprétation : L’évolution de la durée moyenne des affaires terminées doit s’interpréter en parallèle avec l’évolution du stock (cf. indicateur 1.3). Une durée moyenne en baisse alors que le stock augmente pourrait signifier que la juridiction s’attache à évacuer les affaires simples au détriment des affaires complexes. Inversement, une hausse de la durée (pendant un an ou deux) alors que le stock diminue peut signifier que la juridiction assainit la situation en terminant des affaires très anciennes. Source des données : Les données sont issues du répertoire général civil (restitution directe pour les tribunaux d’instance, tribunaux de commerce et juridictions de proximité) et des tableaux de bord civils des cours d’appel, des tribunaux de grande instance et des conseils de prud’hommes.
 
 <!-- p. 32 -->
 <!-- entete-page: 32 Justice judiciaire Programme n° 166 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2009 -->
@@ -4251,60 +4235,16 @@ Le résultat 2006 et en 2007 relatif aux prises en charge de jeunes par éducate
 <!-- tableau id=p149-t336 pages=149 -->
 (du point de vue du contribuable)
 
-| Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision actualisée | 2009 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| € | 11,40 | 9,86 | 11,87 | 10,34 | 10,41 |
-| € | 3 131 | 3 042 | 3177,10 | 3 087 | 3 087 |
-| € | 496 | 467 |  | 461 | 456 |
-| € | 179 | 193 |  | 194 | 194 |
-| € | 453 | 465 | 497,80 | 487 | 488 |
-| € | 602 | 642 |  | 634 | 622 |
-| € | 121 | 116 | 119,07 | 111 | 111 |
+|  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision actualisée | 2009 Prévision | 2011 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Prix de journée d’une mesure de milieu ouvert, d’enquête sociale ou d’investigation et d’orientation éducative (secteur public) | € | 11,40 | 9,86 | 11,87 | 10,34 | 10,41 | 10,67 |
+| Prix d’une mesure d’investigation et orientation éducative (secteur associatif habilité) | € | 3 131 | 3 042 | 3177,10 | 3 087 | 3 087 | 3 087 |
+| Prix d’une journée de placement en établissement de placement éducatif UEHC (secteur public) | € | 496 | 467 |  | 461 | 456 | 403 |
+| Prix d’une journée de placement collectif mineurs délinquants hors CER et CEF (secteur associatif habilité) | € | 179 | 193 |  | 194 | 194 | 183 |
+| Prix d’une journée de placement CER (secteurs public et associatif habilité) | € | 453 | 465 | 497,80 | 487 | 488 | 446 |
+| Prix d’une journée de placement CEF (secteurs public et associatif habilité) | € | 602 | 642 |  | 634 | 622 | 536 |
+| Prix d’une journée de placement jeunes majeurs (secteur associatif habilité) | € | 121 | 116 | 119,07 | 111 | 111 | 111 |
 <!-- /tableau -->
-
-2011 Cible
-
-Prix de journée d’une mesure de milieu
-
-10,67
-
-ouvert, d’enquête sociale ou d’investigation et d’orientation éducative (secteur public)
-
-Prix d’une mesure d’investigation et
-
-3 087
-
-orientation éducative (secteur associatif habilité)
-
-Prix d’une journée de placement en
-
-403
-
-établissement de placement éducatif UEHC (secteur public)
-
-Prix d’une journée de placement collectif
-
-183
-
-mineurs délinquants hors CER et CEF (secteur associatif habilité)
-
-Prix d’une journée de placement CER
-
-446
-
-(secteurs public et associatif habilité)
-
-Prix d’une journée de placement CEF
-
-536
-
-(secteurs public et associatif habilité)
-
-Prix d’une journée de placement jeunes
-
-111
-
-majeurs (secteur associatif habilité)
 
 Précisions méthodologiques sur la méthode de calcul des coûts complets : L’activité des services est mesurée différemment selon le type de mesure :
 

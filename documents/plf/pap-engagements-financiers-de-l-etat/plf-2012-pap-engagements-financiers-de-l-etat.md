@@ -883,39 +883,13 @@ Pour ces deux derniers sous-indicateurs, l’actualisation des prévisions pour 
 <!-- entete-page: PLF 2012 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 117 Charge de la dette et trésorerie de l’État (crédits évaluatifs) 41 -->
 
 <!-- tableau id=p041-t113 pages=41 -->
-| Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision actualisée | 2012 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| Note entre 1 et 4 | 1 | 1 | 1 | 1 | 1 |
-| Note entre 1 et 4 | 1 | 1 | 1 | 1 | 1 |
-| Note entre 1 et 4 | 1 | 1 | 1 | 1 | 1 |
-| Note entre 1 et 4 | 1 | 1 | 1 | 1 | 1 |
+|  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision actualisée | 2012 Prévision | 2013 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Notation externe du contrôle interne : Organisation comptable et traitement de l’information | Note entre 1 et 4 | 1 | 1 | 1 | 1 | 1 | 1 |
+| Notation externe du contrôle interne : Système de mesure des risques et des résultats | Note entre 1 et 4 | 1 | 1 | 1 | 1 | 1 | 1 |
+| Notation externe du contrôle interne : Système de surveillance et de maîtrise des risques | Note entre 1 et 4 | 1 | 1 | 1 | 1 | 1 | 1 |
+| Notation externe du contrôle interne : Système de documentation et d’information | Note entre 1 et 4 | 1 | 1 | 1 | 1 | 1 | 1 |
 <!-- /tableau -->
-
-2013 Cible
-
-Notation externe du contrôle interne :
-
-1
-
-Organisation comptable et traitement de l’information
-
-Notation externe du contrôle interne :
-
-1
-
-Système de mesure des risques et des résultats
-
-Notation externe du contrôle interne :
-
-1
-
-Système de surveillance et de maîtrise des risques
-
-Notation externe du contrôle interne :
-
-1
-
-Système de documentation et d’information
 
 Précisions méthodologiques
 

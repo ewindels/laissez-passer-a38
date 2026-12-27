@@ -711,39 +711,13 @@ Précision méthodologique : l'article 24 de la LOLF prévoit que la dérogation
 <!-- tableau id=p035-t470 pages=35 -->
 (du point de vue du contribuable)
 
-| Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision mi 2007 | 2007 Réalisation |
-| --- | --- | --- | --- | --- | --- |
-| Nombre | 2 (a) | 1 (b) | 0 | 1 (c) | 2 (c) |
-| Nombre | 0 | 0 | 0 | 0 | 0 |
-| Nombre | 0 | 2 (d) | 0 | 0 | 0 |
-| Nombre | 0 | 0 | 0 | 0 | 2 (e) |
+|  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision mi 2007 | 2007 Réalisation | 2008 Cible PAP 2007 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Avances ayant donné lieu, au cours de l’année, à renouvellement | Nombre | 2 (a) | 1 (b) | 0 | 1 (c) | 2 (c) | 0 |
+| Avances ayant donné lieu, au cours de l’année, à décision de recouvrement immédiat ou, à défaut, à poursuites effectives | Nombre | 0 | 0 | 0 | 0 | 0 | 0 |
+| Avances ayant donné lieu, au cours de l’année, à rééchelonnement | Nombre | 0 | 2 (d) | 0 | 0 | 0 | 0 |
+| Avances ayant donné lieu, au cours de l’année, à constatation d’une perte probable | Nombre | 0 | 0 | 0 | 0 | 2 (e) | 0 |
 <!-- /tableau -->
-
-2008 Cible PAP 2007
-
-Avances ayant donné lieu, au cours de
-
-0
-
-l’année, à renouvellement
-
-Avances ayant donné lieu, au cours de
-
-0
-
-l’année, à décision de recouvrement immédiat ou, à défaut, à poursuites effectives
-
-Avances ayant donné lieu, au cours de
-
-0
-
-l’année, à rééchelonnement
-
-Avances ayant donné lieu, au cours de
-
-0
-
-l’année, à constatation d’une perte probable
 
 (a) : Bénéficiaires : le CNASEA, pour un montant de 47 millions €, et l'ODEADOM, pour un montant de 9 millions € ; (b) : Bénéficiaire : l’ODEADOM, pour un montant de 21,5 millions € ; (c) : Bénéficiaires : l’ODEADOM, pour un montant de 32,5 millions €, et ’INRAP, pour un montant de 7,5 millions € ; (d) : Bénéficiaires : l’INRAP, pour un montant de 23 millions €, et l’OFIMER, pour un montant de 50 millions € ; (e) : Bénéficiaires : l’OFIMER et le CNASEA pour un montant de 69,6 millions €.
 

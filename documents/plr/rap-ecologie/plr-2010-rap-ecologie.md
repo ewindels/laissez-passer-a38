@@ -1377,32 +1377,12 @@ Champs : Opérations de développement du réseau routier national non concédé
 <!-- tableau id=p041-t148 pages=41 -->
 (du point de vue du contribuable)
 
-| Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision mi 2010 | 2010 Réalisation |
-| --- | --- | --- | --- | --- | --- |
-| €/€ | -0,3 | \+0,9 | \+1,6 | \+0,8 | \+0,6 |
-| €/€ | 7,0 | 8,5 | 6,5 | 4,5 | 4,6 |
-| €/€ | 5,0 | 4,0 | 3,5 | 3,5 | 3,5 |
+|  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision mi 2010 | 2010 Réalisation | 2011 Cible PAP 2010 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Somme des bénéfices actualisés des opérations ferroviaires, fluviales et portuaires par euro public investi | €/€ | -0,3 | \+0,9 | \+1,6 | \+0,8 | \+0,6 | > 0,3 |
+| Intérêt socio-économique des opérations routières mises en service (bénéfice actualisé ramené par euro investi des opérations mises en service dans l’exercice) | €/€ | 7,0 | 8,5 | 6,5 | 4,5 | 4,6 | 5,00 |
+| Intérêt socio-économique des opérations routières mises en service (médiane des bénéfices actualisés par euro investi des opérations mises en service dans l’exercice) | €/€ | 5,0 | 4,0 | 3,5 | 3,5 | 3,5 | 2,00 |
 <!-- /tableau -->
-
-2011 Cible PAP 2010
-
-Somme des bénéfices actualisés des
-
-\> 0,3
-
-opérations ferroviaires, fluviales et portuaires par euro public investi
-
-Intérêt socio-économique des opérations
-
-5,00
-
-routières mises en service (bénéfice actualisé ramené par euro investi des opérations mises en service dans l’exercice)
-
-Intérêt socio-économique des opérations
-
-2,00
-
-routières mises en service (médiane des bénéfices actualisés par euro investi des opérations mises en service dans l’exercice)
 
 Commentaires techniques
 
@@ -7368,39 +7348,13 @@ Les résultats des modèles des autres services météorologiques nationaux et d
 <!-- tableau id=p197-t160 pages=197 -->
 (du point de vue du citoyen)
 
-| Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision mi 2010 | 2010 Réalisation |
-| --- | --- | --- | --- | --- | --- |
-| % | 18 | 17 | <23 | <23 | 14 |
-| % | 2 | 2 | <5 | <5 | 2 |
-| % | 84 | 88 | >81 | >81 | 87 |
-| % | 77 | 83 | >81 | >81 | 85 |
+|  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision mi 2010 | 2010 Réalisation | 2011 Cible PAP 2010 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| % de fausses alarmes au niveau départemental | % | 18 | 17 | <23 | <23 | 14 | <22 |
+| % de non-détections au niveau départemental | % | 2 | 2 | <5 | <5 | 2 | <5 |
+| % d’événements détectés avec une anticipation supérieure à 3 heures | % | 84 | 88 | >81 | >81 | 87 | >82 |
+| % de bulletins marine de sécurité pertinents | % | 77 | 83 | >81 | >81 | 85 | >82 |
 <!-- /tableau -->
-
-2011 Cible PAP 2010
-
-% de fausses alarmes au niveau
-
-<22
-
-départemental
-
-% de non-détections au niveau
-
-<5
-
-départemental
-
-% d’événements détectés avec une
-
->82
-
-anticipation supérieure à 3 heures
-
-% de bulletins marine de sécurité
-
->82
-
-pertinents
 
 Commentaires techniques
 
@@ -12509,28 +12463,14 @@ Les préfectures saisissent les dates d’approbation des PPRN grâce au logicie
 <!-- tableau id=p351-t148 pages=351 -->
 (du point de vue du citoyen)
 
-| Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision mi 2010 | 2010 Réalisation |
-| --- | --- | --- | --- | --- | --- |
-| % | 11,4 | 16,1 | 20 | 20 | 16,1 |
-| % | 54 | 60 | 70 | 70 | 85 |
-| % | 75 | 87 | 83 | 83 | 82 |
+|  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision mi 2010 | 2010 Réalisation | 2012 Cible PAP 2010 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Pourcentage de la population habitant en zone inondable protégée par un projet subventionné | % | 11,4 | 16,1 | 20 | 20 | 16,1 | 32 |
+| Sécurité des barrages : taux de contrôle des barrages intéressant la sécurité publique | % | 54 | 60 | 70 | 70 | 85 | 90 |
+| Fiabilité de la carte vigilance crues | % | 75 | 87 | 83 | 83 | 82 | 88 |
 <!-- /tableau -->
 
-2012 Cible PAP 2010
-
-Pourcentage de la population habitant en
-
-32
-
-zone inondable protégée par un projet subventionné
-
-Sécurité des barrages : taux de contrôle
-
-90
-
-des barrages intéressant la sécurité publique
-
-Fiabilité de la carte vigilance crues 88 Commentaires techniques
+Commentaires techniques
 
 Rappel : l’indicateur relatif aux masses d’eau en bon état, mesurant la qualité des eaux au titre du programme « ressources, territoires et habitats », participe également à l’efficience de la prévention des inondations.
 

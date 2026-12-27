@@ -739,39 +739,13 @@ Le ministère de la culture et de la communication souhaite assurer la protectio
 <!-- tableau id=p035-t154 pages=35 -->
 (du point de vue de l’usager)
 
-| Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision actualisée | 2008 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| % | 19,80 | 26,26 | 26 | 35 | 40 |
-| % | 3,53 | 6,87 | 24 | 21 | 40 |
-| % | 115,52 | 108,31 | 116 | 112 | 112 |
-| semaines | 7 | 7 | 6 | 6 | 7 |
+|  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision actualisée | 2008 Prévision | 2010 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Patrimoine monumental : capacité de traitement des demandes de protection d’édifices | % | 19,80 | 26,26 | 26 | 35 | 40 | 50 |
+| Musées de France : effort d’élaboration des plans de récolement décennal des musées | % | 3,53 | 6,87 | 24 | 21 | 40 | 52 |
+| Livre et lecture : rapport entre le nombre d’ouvrages imprimés "dépôt légal" et le total de la production éditoriale commercialisée | % | 115,52 | 108,31 | 116 | 112 | 112 | > 115 |
+| Livre et lecture : délai moyen de catalogage des ouvrages reçus en dépôt légal | semaines | 7 | 7 | 6 | 6 | 7 | 7 |
 <!-- /tableau -->
-
-2010 Cible
-
-Patrimoine monumental : capacité de
-
-50
-
-traitement des demandes de protection d’édifices
-
-Musées de France : effort d’élaboration
-
-52
-
-des plans de récolement décennal des musées
-
-Livre et lecture : rapport entre le nombre
-
-\> 115
-
-d’ouvrages imprimés "dépôt légal" et le total de la production éditoriale commercialisée
-
-Livre et lecture : délai moyen de
-
-7
-
-catalogage des ouvrages reçus en dépôt légal
 
 Précisions méthodologiques : Sources des données : 1ère ligne : OPUS DRAC. 19 DRAC ont renseigné l’indicateur pour 2005 et 21 pour 2006 (selon les anciennes modalités de calcul). La valeur 2005 a été mise à jour suite à l’amélioration du taux de renseignement des DRAC. 2ème ligne : Musées nationaux : direction des musées de France Musées de France hors musées nationaux : OPUS DRAC. 22 DRAC ont renseigné l’indicateur pour 2005, 24 pour 2006. Lorsque l’ensemble des musées de France aura établi un plan de récolement décennal, l’indicateur mesurera la réalisation du récolement lui-même. 3ème et 4ème lignes : Rapport annuel BnF et application interne dépôt légal. Mode de calcul de l’indicateur : 1ère ligne : A partir de 2007, le mode de calcul est modifié pour intégrer les demandes arrivées en cours d’année. N1/(N2+N3) en % avec : N1 = nombre de dossiers examinés par les CRPS (commissions régionales du patrimoine et des sites, y compris les délégations permanentes) pendant l’année n ; N2 = nombre de demandes de protection considérées comme recevables et à instruire, en stock, par les DRAC au 31 décembre n-1 ; N3 = nombre de demandes de protection considérées comme recevables et à instruire arrivées au cours de l’année n. La valeur 2005 a été mise à jour suite à l’amélioration du taux de renseignement des DRAC. NB : L’ajustement du mode de calcul en 2007 nécessitera une mise à jour des données historiques, prévisionnelles et cibles. 2ème ligne : N1/N2 en % avec : N1 = nombre de plans de récolement décennal validés pour les musées de France ; N2 = nombre de plans de récolement à réaliser dans les musées de France. 3ème ligne : Le dépôt légal s’applique également aux productions non commerciales. N1/N2 en % avec : N1 = nombre d’ouvrages imprimés (dépôt légal)  ; N2 = total de la production éditoriale française commercialisée. 4ème ligne : Délai moyen entre la date de réception de l’ouvrage en dépôt légal et la date d’affichage de la notice dans BN OPALE Plus. L’ouvrage n’est accessible qu’une fois signalé. NB : La circulaire sur le récolement du 27 juillet 2006 constitue le « vade-mecum pour les opérations de récolement ». Les musées qui sont aujourd'hui considérés comme ayant un plan de récolement décennal sont donc ceux qui ont réalisé ce document ou ceux qui ont achevé leur récolement depuis le 12 juin 2004 (pour les musées nationaux : Arts déco, CNAC-GP, Picasso, Magnin, Cluny), mais il faudra désormais vérifier la conformité des documents produits par les musées avec les critères de la circulaire.
 

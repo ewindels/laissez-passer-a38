@@ -1340,42 +1340,16 @@ Précisions méthodologiques
 <!-- tableau id=p055-t279 pages=55 -->
 (du point de vue de l’usager)
 
-| Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision actualisée | 2012 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| % | 84 | 85 | 84 | 84 | 84 |
-| % | 95 | 97 | 96 | 96 | 96 |
-| % | 86,0 | 86,0 | 86,4 | 86,4 | 86,5 |
-| % | 93 | 92 | 92 | 92 | 92 |
-| NL* | 1,105 | 1,108 | 1,089 | 1,084 | 1,080 |
+|  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision actualisée | 2012 Prévision | 2013 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Etat des structures de chaussées sur le réseau routier non concédé | % | 84 | 85 | 84 | 84 | 84 | >84 |
+| Etat des structures de chaussées sur le réseau routier concédé | % | 95 | 97 | 96 | 96 | 96 | >96 |
+| Etat des ouvrages d’art sur le réseau routier non concédé | % | 86,0 | 86,0 | 86,4 | 86,4 | 86,5 | >87,1 |
+| Etat des ouvrages d’art du réseau routier concédé | % | 93 | 92 | 92 | 92 | 92 | >94 |
+| Etat des voies du réseau ferré national | NL* | 1,105 | 1,108 | 1,089 | 1,084 | 1,080 | <1,085 |
 <!-- /tableau -->
 
-2013 Cible
-
-Etat des structures de chaussées sur le
-
->84
-
-réseau routier non concédé
-
-Etat des structures de chaussées sur le
-
->96
-
-réseau routier concédé
-
-Etat des ouvrages d’art sur le réseau
-
->87,1
-
-routier non concédé
-
-Etat des ouvrages d’art du réseau routier
-
->94
-
-concédé
-
-Etat des voies du réseau ferré national <1,085 Précisions méthodologiques
+Précisions méthodologiques
 
 L’unité de l’indicateur « Etat des voies du réseau ferré national » est le millimètre (mm). 2.2.1 et 2.2.2 État des structures de chaussées sur le réseau concédé et non concédé
 
@@ -1563,55 +1537,17 @@ UTI = unité de transport intermodal type conteneur ou semi-remorque. Ces deux s
 <!-- tableau id=p062-t148 pages=62 -->
 (du point de vue du citoyen)
 
-| Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision actualisée | 2012 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| % | 16,1 | 15,0 | 17,5 | 17,5 | 17,5 |
-| % | 7,3 | 7,0 | 7,3 | 7,3 | 7,5 |
-| % | 13,0 | 11,6 | 14,0 | 14,0 | 14,0 |
-| % | 7,4 | 6,9 | 7,5 | 7,5 | 7,5 |
-| % | 26,5 | 25,8 | 27,5 | 27,5 | 27,5 |
-| % | 10,5 | 9,7 | 10,0 | 10,0 | 10,0 |
-| % | 19,9 | 19,4 | 22,0 | 22,0 | 22,0 |
-| % | 6,6 | 7,0 | 6,5 | 6,5 | 7,0 |
+|  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision actualisée | 2012 Prévision | 2013 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| % du trafic total | % | 16,1 | 15,0 | 17,5 | 17,5 | 17,5 | >17,5 |
+| % du trafic conteneurisé | % | 7,3 | 7,0 | 7,3 | 7,3 | 7,5 | >7,5 |
+| % du trafic total sur la façade Manche - Mer du Nord | % | 13,0 | 11,6 | 14,0 | 14,0 | 14,0 | >14,0 |
+| % du trafic conteneurisé sur la façade Manche - Mer du Nord | % | 7,4 | 6,9 | 7,5 | 7,5 | 7,5 | >8,5 |
+| % du trafic total sur la façade Atlantique | % | 26,5 | 25,8 | 27,5 | 27,5 | 27,5 | >26,5 |
+| % du trafic conteneurisé sur la façade Atlantique | % | 10,5 | 9,7 | 10,0 | 10,0 | 10,0 | >9,0 |
+| % du trafic total sur la façade Méditerranée | % | 19,9 | 19,4 | 22,0 | 22,0 | 22,0 | >22,5 |
+| % du trafic conteneurisé sur la façade Méditerranée | % | 6,6 | 7,0 | 6,5 | 6,5 | 7,0 | >5,5 |
 <!-- /tableau -->
-
-2013 Cible
-
-% du trafic total >17,5
-
-% du trafic conteneurisé >7,5
-
-% du trafic total sur la façade Manche -
-
->14,0
-
-Mer du Nord
-
-% du trafic conteneurisé sur la façade
-
->8,5
-
-Manche - Mer du Nord
-
-% du trafic total sur la façade Atlantique >26,5
-
-% du trafic conteneurisé sur la façade
-
->9,0
-
-Atlantique
-
-% du trafic total  sur la façade
-
->22,5
-
-Méditerranée
-
-% du trafic conteneurisé sur la façade
-
->5,5
-
-Méditerranée
 
 Précisions méthodologiques
 
@@ -3632,32 +3568,12 @@ La stabilisation du coût du permis, dans un contexte de hausse très nette des 
 <!-- tableau id=p118-t618 pages=118 -->
 (du point de vue du citoyen)
 
-| Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision actualisée | 2012 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| % | 10,9 | 10,7 | 10,5 | 10,5 | 10,2 |
-| % | 19,2 | 19,2 | 18,5 | 18,5 | 18,2 |
-| % | 25.8 | 26,2 | 25,2 | 25,2 | 24,8 |
+|  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision actualisée | 2012 Prévision | 2013 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Taux des conducteurs ayant leur permis depuis moins d’un an impliqués dans un accident corporel | % | 10,9 | 10,7 | 10,5 | 10,5 | 10,2 | < 10 |
+| Taux des conducteurs ayant leur permis depuis moins de deux ans impliqués dans un accident corporel | % | 19,2 | 19,2 | 18,5 | 18,5 | 18,2 | < 17,8 |
+| Taux des conducteurs ayant leur permis depuis moins de trois ans impliqués dans un accident corporel | % | 25.8 | 26,2 | 25,2 | 25,2 | 24,8 | < 24,5 |
 <!-- /tableau -->
-
-2013 Cible
-
-Taux des conducteurs ayant leur permis
-
-< 10
-
-depuis moins d’un an impliqués dans un accident corporel
-
-Taux des conducteurs ayant leur permis
-
-< 17,8
-
-depuis moins de deux ans impliqués dans un accident corporel
-
-Taux des conducteurs ayant leur permis
-
-< 24,5
-
-depuis moins de trois ans impliqués dans un accident corporel
 
 Précisions méthodologiques
 
@@ -6360,35 +6276,15 @@ Source des données : données financières Météo-France. Mode de calcul : Les
 <!-- tableau id=p201-t347 pages=201 -->
 (du point de vue du citoyen)
 
-| Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision actualisée | 2012 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| Nombre | 112 | 138 | 116 | 120 | 120 |
-| Nombre | 25 | 26 | 26 | 26 | 27 |
-| Nombre | 1,49 | 1,55 |  | 1,5 | 1,5 |
-| Nombre | 65 | 70 | 72 | 72 | 72 |
+|  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision actualisée | 2012 Prévision | 2013 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Nombre de publications scientifiques réalisées par Météo-France (compte de présence) - données OST | Nombre | 112 | 138 | 116 | 120 | 120 | 120 |
+| Nombre de publications scientifiques réalisées par Météo-France dans les domaines du changement climatique et de ses impacts | Nombre | 25 | 26 | 26 | 26 | 27 | 27 |
+| Nombre de publications scientifiques par chercheur | Nombre | 1,49 | 1,55 |  | 1,5 | 1,5 | 1,5 |
+| Nombre de contrats de recherche en cours | Nombre | 65 | 70 | 72 | 72 | 72 | 74 |
 <!-- /tableau -->
 
-2013 Cible
-
-Nombre de publications scientifiques
-
-120
-
-réalisées par Météo-France (compte de présence) - données OST
-
-Nombre de publications scientifiques
-
-27
-
-réalisées par Météo-France dans les domaines du changement climatique et de ses impacts
-
-Nombre de publications scientifiques par
-
-1,5
-
-chercheur
-
-Nombre de contrats de recherche en cours 74 Précisions méthodologiques
+Précisions méthodologiques
 
 Sources des données : Observatoire des Sciences et des Techniques (sous-indicateurs 2.3.1) Météo-France (sous-indicateurs 2.3.2, 2.3.3 et 2.3.4) Mode de calcul : Sous-indicateurs 2.3.1 et 2.3.2 : Un changement est intervenu à compter de 2009 dans la comptabilisation des publications : désormais, seules sont retenues les publications dans des revues scientifiques de rang A, d’impact au sens de l’ISI web supérieur à 1. Il s’agit de revues qui se situent au meilleur niveau international et qui disposent d’un comité de lecture qui sélectionne les articles dont la publication est proposée par leurs auteurs. Toutes les publications de ce type signées ou co-signées par Météo-France sont comptabilisées (compte de présence). Sous-indicateur 2.3.3 : Les chercheurs pris en compte sont ceux qui font l’objet d’une évaluation de type recherche. À noter que ce nombre peut évoluer d’une année sur l’autre, en fonction du nombre d’agents de Météo-France qui peuvent effectivement se consacrer prioritairement à une activité de recherche, compte tenu des activités de développement qu’ils peuvent être conduits à réaliser pour le compte de l’établissement. On observera enfin une progression régulière du nombre de publications, cette dernière trouvera toutefois nécessairement une asymptote compte tenu des effectifs concernés qui sont au mieux stables. Sous-indicateur 2.3.4 : Le nombre de contrats correspond au nombre de contrats de recherche en cours pendant l’année et non uniquement les contrats nouveaux. Commentaires : Globalement, les résultats 2009/2010 et les prévisions 2011/2012 démontrent le dynamisme de l'établissement en matière de recherche et les cibles fixées pour 2013 devraient être atteintes.
 
@@ -11791,25 +11687,11 @@ Le programme vise à assurer l’arrêt de l’exploitation minière dans les me
 <!-- tableau id=p375-t173 pages=375 -->
 (du point de vue de l’usager)
 
-| Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision actualisée | 2012 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| % | 42 | 55 | 70 | 80 | 90 |
-| nombre | 9 | 6 | 45 | 45 | 40 |
+|  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision actualisée | 2012 Prévision | 2013 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Pourcentage des études d’aléas approfondies réalisées suite à l’inventaire des risques miniers | % | 42 | 55 | 70 | 80 | 90 | 100 |
+| Nombre de défaillances sur les installations hydrauliques de sécurité ayant généré une indisponibilité supérieure à 2 heures. | nombre | 9 | 6 | 45 | 45 | 40 | 35 |
 <!-- /tableau -->
-
-2013 Cible
-
-Pourcentage des études d’aléas
-
-100
-
-approfondies réalisées suite à l’inventaire des risques miniers
-
-Nombre de défaillances sur les
-
-35
-
-installations hydrauliques de sécurité ayant généré une indisponibilité supérieure à 2 heures.
 
 Précisions méthodologiques
 
@@ -14584,35 +14466,19 @@ Cet indicateur constitue un instrument de suivi et de pilotage de cette dépense
 <!-- tableau id=p454-t407 pages=454 -->
 (du point de vue du contribuable)
 
-| Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision actualisée | 2012 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| € / t CO2 | 60 (estimé) | 43 | 60 |  | 60 |
-| € / t CO2 | 45 (estimé) | 21 | 45 |  | 45 |
-| € / t CO2 | 90 (estimé) | 70 | 90 |  | 90 |
-| € / t CO2 | n.d |  | n.d |  | n.d |
-| € / t CO2 | 389 (estimé) | 136 | 389 |  | 389 |
-| € / t CO2 | 390 (estimé) | 432 | 390 |  | 390 |
-| € / t CO2 | 355 (estimé) | 55 | 355 |  | 355 |
-| € / t CO2 | 55 (estimé) | 28 | 55 |  | 55 |
+|  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision actualisée | 2012 Prévision | 2013 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Chaudières à condensation | € / t CO2 | 60 (estimé) | 43 | 60 |  | 60 | 60 |
+| Parois opaques (Toits) | € / t CO2 | 45 (estimé) | 21 | 45 |  | 45 | 45 |
+| Parois vitrées | € / t CO2 | 90 (estimé) | 70 | 90 |  | 90 | 90 |
+| Appareils de régulation de chauffage | € / t CO2 | n.d |  | n.d |  | n.d | n.d |
+| Capteurs solaires | € / t CO2 | 389 (estimé) | 136 | 389 |  | 389 | 389 |
+| Solaire thermique | € / t CO2 | 390 (estimé) | 432 | 390 |  | 390 | 390 |
+| Pompes à chaleur | € / t CO2 | 355 (estimé) | 55 | 355 |  | 355 | 355 |
+| Chaudières à bois | € / t CO2 | 55 (estimé) | 28 | 55 |  | 55 | 55 |
 <!-- /tableau -->
 
-2013 Cible
-
-Chaudières à condensation 60
-
-Parois opaques (Toits) 45
-
-Parois vitrées 90
-
-Appareils de régulation de chauffage n.d
-
-Capteurs solaires 389
-
-Solaire thermique 390
-
-Pompes à chaleur 355
-
-Chaudières à bois 55 Précisions méthodologiques
+Précisions méthodologiques
 
 Un des objectifs du CIDD est d’inciter les particuliers à investir dans des équipements permettant des économies d’énergie et des baisses d’émissions de gaz à effet de serre. Néanmoins, tous les équipements n’ont pas la même efficacité environnementale. Au regard de ce critère mais également d’éléments de développement industriel des filières, il convient d’axer le crédit d’impôt sur les dispositifs les plus efficaces et de le recentrer lorsqu’arrivent sur le marché des équipements plus performants.
 

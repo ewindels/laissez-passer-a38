@@ -815,25 +815,11 @@ INDICATEUR 4.2 : Sécurité et entretien : mesure de l’impact d’un projet su
 <!-- entete-page: PLR 2006 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 181 Prévention des risques et lutte contre les pollutions 35 -->
 
 <!-- tableau id=p035-t113 pages=35 -->
-| Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation |
-| --- | --- | --- | --- | --- | --- |
-| % | 1,5 | 4,5 | 4,2 | 6,7 | 7,5 |
-| % | 0,1 | nd | 2,5 | nd |  |
+|  | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | 2015 Cible PAP 2006 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Pourcentage de la population habitant en zone inondable et ayant bénéficié d’une baisse d’aléa significative du fait de l’engagement depuis le 1er janvier 2004 d’un projet subventionné ramenée à la population résidant en zone inondable | % | 1,5 | 4,5 | 4,2 | 6,7 | 7,5 | 33 |
+| Pourcentage de la population habitant en zone inondable et ayant bénéficié d’une baisse d’aléa significative du fait du solde depuis le 1er janvier 2004 d’opérations d’un projet subventionné ramenée à la population résidant en zone inondable | % | 0,1 | nd | 2,5 | nd |  | 33 |
 <!-- /tableau -->
-
-2015 Cible PAP 2006
-
-Pourcentage de la population habitant en
-
-33
-
-zone inondable et ayant bénéficié d’une baisse d’aléa significative du fait de l’engagement depuis le 1er janvier 2004 d’un projet subventionné ramenée à la population résidant en zone inondable
-
-Pourcentage de la population habitant en
-
-33
-
-zone inondable et ayant bénéficié d’une baisse d’aléa significative du fait du solde depuis le 1er janvier 2004 d’opérations d’un projet subventionné ramenée à la population résidant en zone inondable
 
 Commentaires techniques : Les données de cet indicateur sont renseignées par une enquête auprès des DIREN. ANALYSE DES RÉSULTATS
 
@@ -2788,15 +2774,19 @@ ACTION n° 04 : Incitation à la gestion durable du patrimoine naturel
 
 # OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p098-t127 pages=98 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+## OBJECTIF n° 1 : Satisfaire aux obligations communautaires de bon état de l’eau et des milieux aquatiques en conciliant les différents usages de l’eau. (du point de vue du citoyen et du contribuable)
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Satisfaire aux obligations communautaires de bon état de l’eau et des milieux aquatiques en conciliant les différents usages de l’eau. (du point de vue du citoyen et du contribuable) |
-| Objectif rattaché à l’action n° 01 : Préservation du bon état écologique de l’eau et des milieux aquatiques. INDICATEUR 1.1 : Réalisation des objectifs environnementaux de la directive cadre sur l’eau (DCE) (en construction) |
-| Unité 2004 2005 2006 2006 2006 Réalisation Réalisation Prévision Prévision Réalisation Cible PAP 2006 PAP 2007 PAP 2006 % nd nd nd nd INDICATEUR 1.2 : Evolution de l’efficacité de la police de l’eau |
+Objectif rattaché à l’action n° 01 : Préservation du bon état écologique de l’eau et des milieux aquatiques.
+
+## INDICATEUR 1.1 : Réalisation des objectifs environnementaux de la directive cadre sur l’eau (DCE) (en construction)
+
+<!-- tableau id=p098-t127 pages=98 -->
+| Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | Cible PAP 2006 |
+| --- | --- | --- | --- | --- | --- | --- |
+| % | nd | nd | nd | nd |  |  |
 <!-- /tableau -->
+
+## INDICATEUR 1.2 : Evolution de l’efficacité de la police de l’eau
 
 <!-- tableau id=p098-t403 pages=98 -->
 |  | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | 2007 Cible PAP 2006 |

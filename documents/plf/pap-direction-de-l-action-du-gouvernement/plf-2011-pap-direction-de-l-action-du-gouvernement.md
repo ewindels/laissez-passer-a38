@@ -1096,53 +1096,15 @@ L'indicateur correspond au ratio du nombre de mesures réalisées sur les 193 me
 <!-- tableau id=p043-t148 pages=43 -->
 (du point de vue du citoyen)
 
-| Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision actualisée | 2011 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| % | - | 43,6 | 73 | 76,8 | 100 |
-| % | - | 45 | 77 | 80 | 100 |
-| % | - | 52 | 80 | 81 | 100 |
-| % | - | 38 | 69 | 69 | 100 |
-| % | - | 35 | 66 | 73 | 100 |
-| % | - | 48 | 76 | 81 | 100 |
+|  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision actualisée | 2011 Prévision | 2011 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Taux de réalisation des 44 objectifs du plan | % | - | 43,6 | 73 | 76,8 | 100 | 100 |
+| Taux de réalisation des 14 objectifs du champ « prévention, communication, information » | % | - | 45 | 77 | 80 | 100 | 100 |
+| Taux de réalisation des 8 objectifs du champ « application de la loi » | % | - | 52 | 80 | 81 | 100 | 100 |
+| Taux de réalisation des 11 objectifs du champ « prise en charge sanitaire et sociale » | % | - | 38 | 69 | 69 | 100 | 100 |
+| Taux de réalisation des 8 objectifs du champ « recherche, formation » | % | - | 35 | 66 | 73 | 100 | 100 |
+| Taux de réalisation des 3 objectifs du champ « action internationale » | % | - | 48 | 76 | 81 | 100 | 100 |
 <!-- /tableau -->
-
-2011 Cible
-
-Taux de réalisation des 44 objectifs du
-
-100
-
-plan
-
-Taux de réalisation des 14 objectifs du
-
-100
-
-champ « prévention, communication, information »
-
-Taux de réalisation des 8 objectifs du
-
-100
-
-champ « application de la loi »
-
-Taux de réalisation des 11 objectifs du
-
-100
-
-champ « prise en charge sanitaire et sociale »
-
-Taux de réalisation des 8 objectifs du
-
-100
-
-champ « recherche, formation »
-
-Taux de réalisation des 3 objectifs du
-
-100
-
-champ « action internationale »
 
 Précisions méthodologiques
 
@@ -1166,32 +1128,12 @@ Le Centre d’analyse stratégique (CAS) est chargé d’une mission « d’expe
 <!-- tableau id=p044-t148 pages=44 -->
 (du point de vue de l’usager)
 
-| Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision actualisée | 2011 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| nb | - | - |  | 47 400 | 49 400 |
-| nb | - | - |  | 3 100 | 3 300 |
-| % | - | - |  | 60% | 65% |
+|  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision actualisée | 2011 Prévision | 2013 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Diffusion des publications du CAS et des organismes rattachés | nb | - | - |  | 47 400 | 49 400 | 51 400 |
+| Visibilité médiatique des travaux du CAS et des organismes rattachés | nb | - | - |  | 3 100 | 3 300 | 3 500 |
+| Taux de satisfaction à l’égard des travaux stratégiques et prospectifs | % | - | - |  | 60% | 65% | 75% |
 <!-- /tableau -->
-
-2013 Cible
-
-Diffusion des publications du CAS et des
-
-51 400
-
-organismes rattachés
-
-Visibilité médiatique des travaux du CAS et
-
-3 500
-
-des organismes rattachés
-
-Taux de satisfaction à l’égard des travaux
-
-75%
-
-stratégiques et prospectifs
 
 Précisions méthodologiques
 
@@ -2618,19 +2560,11 @@ Par souci de rationalisation de la présentation du projet annuel de performance
 L’imprégnation du devoir de mémoire au sein de la jeunesse constitue un point clé de la réussite de sa mission. L’Ordre de la Libération a ainsi retenu l’indicateur suivant pour mesurer sa performance :
 
 <!-- tableau id=p079-t554 pages=79 -->
-| Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision actualisée | 2011 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| Nbre | 31 | 44 | 35 | 40 | 40 |
-|  | 0 | 0 | - | 0 | 0 |
+|  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision actualisée | 2011 Prévision | 2012 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Nombre d’activités organisées par an par l’Ordre de la Libération au profit de la jeunesse | Nbre | 31 | 44 | 35 | 40 | 40 | 0 |
+| Part relative des dépenses engagées à ce titre |  | 0 | 0 | - | 0 | 0 | 0 |
 <!-- /tableau -->
-
-2012 Cible
-
-Nombre d’activités organisées par an par l’Ordre de la Libération au profit de la jeunesse
-
-0
-
-Part relative des dépenses engagées à ce titre 0
 
 Cet indicateur décompte les activités pédagogiques organisées au profit de la jeunesse, celle-ci s’entendant comme l’ensemble des groupes d’étudiants et des groupes scolaires ou parascolaires, depuis l’école primaire jusqu’au lycée, ayant pu bénéficier des services de l’Ordre de la Libération. Il est complété par un sous-indicateur précisant la part relative des dépenses engagées à ce titre par rapport au budget total de l’Ordre de la Libération. En 2012 les travaux de rénovation du Musée de l’Ordre de la Libération auront commencé, ce qui explique que le musée ne pourra recevoir de visites.
 
@@ -4190,27 +4124,15 @@ Sources des données : Les données sont fournies par :
 <!-- tableau id=p124-t538 pages=124 -->
 (du point de vue du contribuable)
 
-| Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision actualisée | 2011 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| €/m2 | 20 | 15,09 |  | 15 | 20 |
-| €/m2 | 117 | 212 |  | 143 | 100 |
-| €/m2 | NC | 16,80 |  | 16,80 | 16,80 |
-| €/m2 | 35,2 | 65,05 |  | 65,51 | 65,51 |
+|  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision actualisée | 2011 Prévision | 2013 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Ratio entretien courant / SUB du Médiateur de la République | €/m2 | 20 | 15,09 |  | 15 | 20 | 12 |
+| Ratio entretien courant / SUB de la CNIL | €/m2 | 117 | 212 |  | 143 | 100 | 100 |
+| Ratio entretien courant / SUB du CSA | €/m2 | NC | 16,80 |  | 16,80 | 16,80 | 16,80 |
+| Ratio entretien courant / SUB de la HALDE | €/m2 | 35,2 | 65,05 |  | 65,51 | 65,51 | 65,51 |
 <!-- /tableau -->
 
-2013 Cible
-
-Ratio entretien courant / SUB du Médiateur
-
-12
-
-de la République
-
-Ratio entretien courant / SUB de la CNIL 100
-
-Ratio entretien courant / SUB du CSA 16,80
-
-Ratio entretien courant / SUB de la HALDE 65,51 Précisions méthodologiques
+Précisions méthodologiques
 
 Sources des données : Les données sont fournies par :
 
@@ -4228,39 +4150,13 @@ Explication des prévisions : Médiateur de la République Pour ce qui concerne 
 <!-- tableau id=p125-t327 pages=125 -->
 (du point de vue du contribuable)
 
-| Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision actualisée | 2011 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| % | 4 | 4 |  | 4 | 4 |
-| % | 2,33 | 2,78 |  | 2,98 | 2,78 |
-| % | - | 2,07 |  | 2,07 | 2,05 |
-| % | 2,5 | 2,3 |  | 2,3 | 2,2 |
+|  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision actualisée | 2011 Prévision | 2013 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Ratio d’efficience de la gestion des ressources humaines du Médiateur de la République | % | 4 | 4 |  | 4 | 4 | 4 |
+| Ratio d’efficience de la gestion des ressources humaines de la CNIL | % | 2,33 | 2,78 |  | 2,98 | 2,78 | 2,58 |
+| Ratio d’efficience de la gestion des ressources humaines du CSA | % | - | 2,07 |  | 2,07 | 2,05 | 2,05 |
+| Ratio d’efficience de la gestion des ressources humaines de la HALDE | % | 2,5 | 2,3 |  | 2,3 | 2,2 | 2,2 |
 <!-- /tableau -->
-
-2013 Cible
-
-Ratio d’efficience de la gestion des
-
-4
-
-ressources humaines du Médiateur de la République
-
-Ratio d’efficience de la gestion des
-
-2,58
-
-ressources humaines de la CNIL
-
-Ratio d’efficience de la gestion des
-
-2,05
-
-ressources humaines du CSA
-
-Ratio d’efficience de la gestion des
-
-2,2
-
-ressources humaines de la HALDE
 
 Précisions méthodologiques
 
@@ -4278,39 +4174,13 @@ Sources des données : Les données sont fournies par :
 <!-- tableau id=p126-t160 pages=126 -->
 (du point de vue du citoyen)
 
-| Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision actualisée | 2011 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| % | 3 | 4 |  | 5 | 6 |
-| % | 1,8 | 1,6 |  | 2,1 | 2,6 |
-| % | - | 1,96 |  | 2,5 | 3 |
-| % | 7,9 | 6,9 |  | 6,5 | 6,5 |
+|  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision actualisée | 2011 Prévision | 2013 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Part de l’effectif du Médiateur de la République bénéficiaire de l’obligation d’emploi prévue par la loi n°87-517 du 10 juillet 1987 | % | 3 | 4 |  | 5 | 6 | 6 |
+| Part de l’effectif de la CNIL bénéficiaire de l’obligation d’emploi prévue par la loi n°87-517 du 10 juillet 1987 | % | 1,8 | 1,6 |  | 2,1 | 2,6 | 3,5 |
+| Part de l’effectif du CSA bénéficiaire de l’obligation d’emploi prévue par la loi n°87-517 du 10 juillet 1987 | % | - | 1,96 |  | 2,5 | 3 | 4 |
+| Part de l’effectif de la HALDE bénéficiaire de l’obligation d’emploi prévue par la loi n°87-517 du 10 juillet 1987 | % | 7,9 | 6,9 |  | 6,5 | 6,5 | 6 |
 <!-- /tableau -->
-
-2013 Cible
-
-Part de l’effectif du Médiateur de la
-
-6
-
-République bénéficiaire de l’obligation d’emploi prévue par la loi n°87-517 du 10 juillet 1987
-
-Part de l’effectif de la CNIL bénéficiaire de
-
-3,5
-
-l’obligation d’emploi prévue par la loi n°87-517 du 10 juillet 1987
-
-Part de l’effectif du CSA bénéficiaire de
-
-4
-
-l’obligation d’emploi prévue par la loi n°87-517 du 10 juillet 1987
-
-Part de l’effectif de la HALDE bénéficiaire
-
-6
-
-de l’obligation d’emploi prévue par la loi n°87-517 du 10 juillet 1987
 
 Précisions méthodologiques
 

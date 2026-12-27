@@ -4184,141 +4184,47 @@ Cet objectif porte à la fois sur la disponibilité des matériels et l’entra�
 <!-- tableau id=p129-t487 pages=129 -->
 (du point de vue du citoyen)
 
-| Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision actualisée | 2011 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| % | (73,1) | (76) | 100 | 100 | 95 |
-| % | NC | 93,55 | 100 | 100 | 90 |
-| % | NC | 53,88 | 100 | 100 | 95 |
-| % | NC | 100 | 100 | 100 | 95 |
-| % | NC | 80,02 | 100 | 100 | 95 |
-| % | NC |  | 100 | 100 | 95 |
-| % | (54,4) | (58) | 100 | 100 | 95 |
-| % | NC |  | 100 | 100 | 95 |
-| % | NC |  | 100 | 100 | 95 |
-| % | NC | 49,5 | 100 | 73 | 75 |
-| % | NC | 63 |  | 60 | 60 |
-| % | (70,9) | 73,4 | 100 | 80 | 80 |
-| % | 73,65 | 67 | 100 | 80 | 80 |
-| % | 83,90 | 97,3 | 100 | 100 | 100 |
-| % | 75,94 | 85,25 | 100 | 75 | 75 |
-| % | 79,58 | 79 | 100 | 80 | 85 |
-| % | (50,9) | 76 | 100 | 76 | 76 |
-| % | 59,23 | 72 | 100 | 75 | 75 |
+|  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision actualisée | 2011 Prévision | 2013 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Synthèse matériels tactiques de l’armée de terre | % | (73,1) | (76) | 100 | 100 | 95 | 90 |
+| Armée de terre Char Leclerc | % | NC | 93,55 | 100 | 100 | 90 | 85 |
+| Armée de terre AMX 10 RCR | % | NC | 53,88 | 100 | 100 | 95 | 90 |
+| Armée de terre VAB | % | NC | 100 | 100 | 100 | 95 | 90 |
+| Armée de terre VBCI + AMX 10 P | % | NC | 80,02 | 100 | 100 | 95 | 90 |
+| Armée de terre Pièces de 155 mm | % | NC |  | 100 | 100 | 95 | 90 |
+| Synthèse matériels aéronautiques de l’armée de terre | % | (54,4) | (58) | 100 | 100 | 95 | 90 |
+| Armée de terre Hélicoptères de manoeuvre | % | NC |  | 100 | 100 | 95 | 90 |
+| Armée de terre Hélicoptères d’attaque ou de reconnaissance | % | NC |  | 100 | 100 | 95 | 90 |
+| Marine nationale Porte avions | % | NC | 49,5 | 100 | 73 | 75 | 75 |
+| Marine nationale SNA | % | NC | 63 |  | 60 | 60 | 60 |
+| Synthèse autres bâtiments de la marine | % | (70,9) | 73,4 | 100 | 80 | 80 | 76 |
+| Marine nationale Composante frégates | % | 73,65 | 67 | 100 | 80 | 80 | 70 |
+| Marine nationale Composante Guerre des mines | % | 83,90 | 97,3 | 100 | 100 | 100 | 95 |
+| Marine nationale Bâtiments amphibie | % | 75,94 | 85,25 | 100 | 75 | 75 | 80 |
+| Marine nationale Bâtiments de souveraineté et de présence | % | 79,58 | 79 | 100 | 80 | 85 | 80 |
+| Synthèse matériels aéronautiques de la marine | % | (50,9) | 76 | 100 | 76 | 76 | 69 |
+| Marine nationale Aéronefs embarqués | % | 59,23 | 72 | 100 | 75 | 75 | 70 |
 <!-- /tableau -->
-
-2013 Cible
-
-Synthèse matériels tactiques de l’armée de
-
-90
-
-terre
-
-Armée de terre Char Leclerc 85
-
-Armée de terre AMX 10 RCR 90
-
-Armée de terre VAB 90
-
-Armée de terre VBCI + AMX 10 P 90
-
-Armée de terre Pièces de 155 mm 90
-
-Synthèse matériels aéronautiques de
-
-90
-
-l’armée de terre
-
-Armée de terre Hélicoptères de manoeuvre 90
-
-Armée de terre Hélicoptères d’attaque ou
-
-90
-
-de reconnaissance
-
-Marine nationale Porte avions 75
-
-Marine nationale SNA 60
-
-Synthèse autres bâtiments de la marine 76
-
-Marine nationale Composante frégates 70
-
-Marine nationale Composante Guerre des
-
-95
-
-mines
-
-Marine nationale Bâtiments amphibie 80
-
-Marine nationale Bâtiments de
-
-80
-
-souveraineté et de présence
-
-Synthèse matériels aéronautiques de la
-
-69
-
-marine
-
-Marine nationale Aéronefs embarqués 70
 
 <!-- p. 130 -->
 <!-- entete-page: 130 Préparation et emploi des forces Programme n° 178 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2011 -->
 
 <!-- tableau id=p130-t113 pages=130 -->
-| Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision actualisée | 2011 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| % | NC | 92 |  | 79 | 79 |
-| % | 80,36 | 63,3 | 100 | 75 | 75 |
-| % | (60,6) | 93,4 | 90,57 | 93 | 93 |
-| % | 50,69 | 95,7 | 93 | 95 | 95 |
-| % | 63,99 | 84,7 | 85 | 85 | 85 |
-| % | 93,33 | 97,7 | 92 | 96 | 95 |
-| % | 94,87 | 106 | 100 | 85 | 90 |
-| % | 69,12 | 79 | 72 | 72 | 72 |
-| % | 63,99 | 90,6 | 97 | 97 | 97 |
-| % | 70,98 | 97,6 | 95 | 95 | 95 |
+|  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision actualisée | 2011 Prévision | 2013 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Marine nationale Hélicoptères (service public et combat) | % | NC | 92 |  | 79 | 79 | 70 |
+| Marine nationale Patrouille maritime | % | 80,36 | 63,3 | 100 | 75 | 75 | 65 |
+| Matériels aéronautiques de l’armée de l’air | % | (60,6) | 93,4 | 90,57 | 93 | 93 | 93 |
+| Armée de l’air Avions de combat | % | 50,69 | 95,7 | 93 | 95 | 95 | 95 |
+| Armée de l’air Avions de transport tactique | % | 63,99 | 84,7 | 85 | 85 | 85 | 85 |
+| Armée de l’air Avions de transport stratégique | % | 93,33 | 97,7 | 92 | 96 | 95 | 95 |
+| Armée de l’air Avions à usage gouvernemental | % | 94,87 | 106 | 100 | 85 | 90 | 90 |
+| Armée de l’air Avions spéciaux | % | 69,12 | 79 | 72 | 72 | 72 | 72 |
+| Armée de l’air Hélicoptères de manoeuvre | % | 63,99 | 90,6 | 97 | 97 | 97 | 97 |
+| Armée de l’air Hélicoptères légers | % | 70,98 | 97,6 | 95 | 95 | 95 | 95 |
 <!-- /tableau -->
 
-2013 Cible
-
-Marine nationale Hélicoptères (service
-
-70
-
-public et combat)
-
-Marine nationale Patrouille maritime 65
-
-Matériels aéronautiques de l’armée de l’air 93
-
-Armée de l’air Avions de combat 95
-
-Armée de l’air Avions de transport tactique 85
-
-Armée de l’air Avions de transport
-
-95
-
-stratégique
-
-Armée de l’air Avions à usage
-
-90
-
-gouvernemental
-
-Armée de l’air Avions spéciaux 72
-
-Armée de l’air Hélicoptères de manoeuvre 97
-
-Armée de l’air Hélicoptères légers 95 Précisions méthodologiques
+Précisions méthodologiques
 
 Indicateur PLF 2010 conservé au PLF 2011 Cet indicateur répond à la volonté de mettre en cohérence la démarche de contrat opérationnel dont le référentiel n’est plus l’ensemble du parc mais les matériels nécessaires à la satisfaction de ces contrats et aux besoins de préparation opérationnelle. Les leviers d'action sont la diminution du risque industriel par la contractualisation pluriannuelle et une programmation précise des opérations d'entretien, ainsi que la mise en place d'une politique de gestion des parcs fondée sur le juste besoin, quand elle est possible (volume suffisant de matériel). Deux sous indicateurs ont été  introduits au PAP 2011 : marine nationale SNA et marine nationale hélicoptères (service public et combat). Le bon fonctionnement des matériels, traduit en taux de disponibilité par rapport aux contrats opérationnels et aux besoins organiques, conditionne l'efficacité d'armées modernes. Le niveau de réalisation du maintien en condition opérationnelle est une composante essentielle de la disponibilité opérationnelle. La définition des cibles à atteindre est le fruit des retours d'expérience. Cet indicateur a été rénové lors du PLF 2010. Il a substitué à l’appréciation ancienne portée sur un parc une mesure de la disponibilité rapportée aux besoins opérationnels et d’entraînement. Par ailleurs, les périmètres entre armées ont été homogénéisés et la définition de la disponibilité, plus précise, limite les biais. Cependant cette évolution de périmètre rend difficile les comparaisons avec les années antérieures. Explications sur la construction de l'indicateur : L’indicateur mesure le ratio entre le niveau du matériel effectivement disponible par rapport au besoin généré par les contrats opérationnels les plus dimensionnant et au besoin organique (formation, plastron, essais…). Le matériel qui répond aux exigences de sa finalité principale est considéré comme disponible. Par ailleurs, pour les matériels requis par les contrats OPEX, un potentiel minimum d'heures avant maintenance industrielle est exigé pour le déploiement. Pour la synthèse des bâtiments de la marine, le calcul de la disponibilité intègre une pondération du coût des différents types de bâtiments. Sources des données : Les données proviennent de l'armée de terre, de la marine nationale et de l'armée de l'air.
 
@@ -4469,31 +4375,13 @@ La mise en œuvre de la réforme globale du ministère est un axe prioritaire po
 <!-- tableau id=p135-t507 pages=135 -->
 (du point de vue de l’usager)
 
-| Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision actualisée | 2011 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| % | NC | 27,46 |  | 38 | 47 |
-| % | 26,07 | 23,98 | 24,24 | 24,24 | 24 |
-| % | (1,78) 1,96 | 1,92 | 1,79 | 1,90 | 1,78 |
-| % | 5,41 | 5,39 | 5,23 | 5,11 | 4,94 |
+|  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision actualisée | 2011 Prévision | 2013 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Taux de rationalisation de la fonction RH | % | NC | 27,46 |  | 38 | 47 | 64 |
+| Efficience de la fonction formation | % | 26,07 | 23,98 | 24,24 | 24,24 | 24 | NC |
+| Efficience de la fonction organisation des finances | % | (1,78) 1,96 | 1,92 | 1,79 | 1,90 | 1,78 | 1,57 |
+| Efficience de la fonction restauration - hébergement | % | 5,41 | 5,39 | 5,23 | 5,11 | 4,94 | 4,79 |
 <!-- /tableau -->
-
-2013 Cible
-
-Taux de rationalisation de la fonction RH 64
-
-Efficience de la fonction formation NC
-
-Efficience de la fonction organisation des
-
-1,57
-
-finances
-
-Efficience de la fonction restauration -
-
-4,79
-
-hébergement
 
 Précisions méthodologiques
 

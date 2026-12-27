@@ -418,13 +418,11 @@ Les deux indicateurs retenus (évolution du nombre de crimes et délits et taux 
 <!-- tableau id=p015-t593 pages=15 -->
 Indicateur n° 1 : Nombre de crimes et délits constatés en zone Police
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| nombre | 2 834 555 |  | 2 757 599 | 2 674 800 |  | - |
-| % | -3,31 |  | -2,71 | -3,00 | [-1,00 à - 4,00%] | - |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Nombre de crimes et délits constatés en zone Police | nombre | 2 834 555 |  | 2 757 599 | 2 674 800 |  | - |
+| Evolution du nombre de crimes et délits constatés en zone Police | % | -3,31 |  | -2,71 | -3,00 | [-1,00 à - 4,00%] | - |
 <!-- /tableau -->
-
-Nombre de crimes et délits constatés en zone Police Evolution du nombre de crimes et délits constatés en zone Police
 
 Source des données : Etat 4001 établi par la DCPJ. Sur la période 2002-2004, la baisse globale de la délinquance est de -7,25% pour la police nationale (-1,40% en 2002, -3,31% en 2003 et -2,71% en 2004).
 
@@ -453,13 +451,11 @@ La délinquance de voie publique regroupe des infractions diverses (en particuli
 <!-- tableau id=p016-t316 pages=16 -->
 Indicateur n° 1 : Nombre de crimes et délits constatés en délinquance de voie publique (DVP) en zone Police
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| nombre | 1 532 364 |  | 1 419 289 | 1 362 091 |  | - |
-| % | -8,66 |  | -7,38 | -4,03 | [-2,00 à - 5,00%] | - |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Nombre de crimes et délits constatés en délinquance de voie publique en zone Police | nombre | 1 532 364 |  | 1 419 289 | 1 362 091 |  | - |
+| Evolution du nombre de crimes et délits constatés en délinquance de voie publique en zone Police | % | -8,66 |  | -7,38 | -4,03 | [-2,00 à - 5,00%] | - |
 <!-- /tableau -->
-
-Nombre de crimes et délits constatés en délinquance de voie publique en zone Police Evolution du nombre de crimes et délits constatés en délinquance de voie publique en zone Police
 
 Sources des données : Etat 4001 établi par la DCPJ. La délinquance de voie publique constatée par les services de police a enregistré une baisse de – 3,90% en 2002 par rapport à l’année précédente.
 
@@ -476,31 +472,29 @@ L’évolution globale de l’insécurité routière est mesurée par l’indica
 <!-- tableau id=p017-t097 pages=17 -->
 Indicateur n° 1 : Nombre des accidents, des tués et des blessés (ATB) en zone Police
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| nombre | 62 484 |  | 55 764 | 54 956 |  | - |
-| nombre | 61 434 |  | 54 388 | 53 600 |  |  |
-| nombre | 1 050 |  | 1 376 | 1 356 |  |  |
-| nombre | 1 508 |  | 1 426 | 1 337 |  | - |
-| nombre | 1 476 |  | 1 375 | 1 289 |  |  |
-| nombre | 32 |  | 51 | 48 |  |  |
-| nombre | 74 907 |  | 73 146 | 72 424 |  | - |
-| nombre | 73 564 |  | 71 405 | 70 700 |  |  |
-| nombre | 1 343 |  | 1 741 | 1 724 |  |  |
-| % | -9,41 |  | -10,75 | -1,45 | [-0,5 à - 3,00%] | - |
-| % | -9,60 |  | -11,47 |  |  |  |
-| % | 3,04 |  | 31,05 |  |  |  |
-| % | -23,26 |  | -5,44 | -6,25 | [-1,00 à - 4,00%] | - |
-| % | -23,28 |  | -6,84 |  |  |  |
-| % | -21,95 |  | 59,38 |  |  |  |
-| % | 5,44 |  | -2,35 | -1,00 | [-0,5 à -2,5 %] | - |
-| % | 5,42 |  | -2,93 |  |  |  |
-| % | 6,50 |  | 29,64 |  |  |  |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Nombre total d’accidents en zone Police | nombre | 62 484 |  | 55 764 | 54 956 |  | - |
+| dont Métropole | nombre | 61 434 |  | 54 388 | 53 600 |  |  |
+| dont DOM | nombre | 1 050 |  | 1 376 | 1 356 |  |  |
+| Nombre total de tués en zone Police | nombre | 1 508 |  | 1 426 | 1 337 |  | - |
+| dont Métropole | nombre | 1 476 |  | 1 375 | 1 289 |  |  |
+| dont DOM | nombre | 32 |  | 51 | 48 |  |  |
+| Nombre total de blessés en zone Police | nombre | 74 907 |  | 73 146 | 72 424 |  | - |
+| dont Métropole | nombre | 73 564 |  | 71 405 | 70 700 |  |  |
+| dont DOM | nombre | 1 343 |  | 1 741 | 1 724 |  |  |
+| Evolution globale du nombre d’accidents en zone Police | % | -9,41 |  | -10,75 | -1,45 | [-0,5 à - 3,00%] | - |
+| en Métropole | % | -9,60 |  | -11,47 |  |  |  |
+| dans les DOM | % | 3,04 |  | 31,05 |  |  |  |
+| Evolution globale du nombre de tués en zone Police | % | -23,26 |  | -5,44 | -6,25 | [-1,00 à - 4,00%] | - |
+| en Métropole | % | -23,28 |  | -6,84 |  |  |  |
+| dans les DOM | % | -21,95 |  | 59,38 |  |  |  |
+| Evolution globale du nombre de blessés en zone Police | % | 5,44 |  | -2,35 | -1,00 | [-0,5 à -2,5 %] | - |
+| en Métropole | % | 5,42 |  | -2,93 |  |  |  |
+| dans les DOM | % | 6,50 |  | 29,64 |  |  |  |
 <!-- /tableau -->
 
-Nombre total d’accidents en zone Police dont Métropole dont DOM Nombre total de tués en zone Police dont Métropole dont DOM Nombre total de blessés en zone Police dont Métropole dont DOM Evolution globale du nombre d’accidents en zone Police en Métropole dans les DOM Evolution globale du nombre de tués en zone Police en Métropole dans les DOM Evolution globale du nombre de blessés en zone Police
-
-en Métropole dans les DOM Précisions méthodologiques :
+Précisions méthodologiques :
 
 Le décompte des ATB (Accidents /Tués /Blessés) est fourni par les directions centrales et la préfecture de police et collationné par la DLPAJ (données Métropole et DOM).
 
@@ -900,14 +894,14 @@ La généralisation de la main courante informatisée (MCI) à l’ensemble des 
 <!-- tableau id=p025-t333 pages=25 -->
 Indicateur n° 2 : Nombre d’éloignements effectifs.
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| nombre | 11 692 | 16 000 | 15 660 | 23 000 | 25 000 | \+ |
-| nombre | 10 686 |  | 15 526 |  |  | \+ |
-| nombre | 22 578 |  | 31 186 |  |  | \+ |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Nombre d’éloignements en métropole | nombre | 11 692 | 16 000 | 15 660 | 23 000 | 25 000 | \+ |
+| Nombre d’éloignements en Outre-Mer | nombre | 10 686 |  | 15 526 |  |  | \+ |
+| Nombre total d’éloignements | nombre | 22 578 |  | 31 186 |  |  | \+ |
 <!-- /tableau -->
 
-Nombre d’éloignements en métropole Nombre d’éloignements en Outre-Mer Nombre total d’éloignements Précisions méthodologiques :
+Précisions méthodologiques :
 
 Sont comptabilisés les étrangers effectivement éloignés du territoire national en application d’une mesure administrative (expulsion, APRF, remise) ou judiciaire (Interdiction temporaire ou définitive du territoire) d’éloignement.
 
@@ -948,14 +942,14 @@ L’indicateur relatif aux aidants (au sens de l’article L 622-1 du CESEDA : e
 <!-- tableau id=p026-t322 pages=26 -->
 Indicateur n° 1 : Nombre d’interpellations d’"aidants".
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| nombre | 1 393 | 1 462 | 1 892 | 1 987 | 2 000 | \+ |
-| nombre | 325 |  | 297 | 300 | 300 | \+ |
-| nombre | 1 718 |  | 2 189 | 2 287 | 2 300 | \+ |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Activité PAF (base PAFISA 2) | nombre | 1 393 | 1 462 | 1 892 | 1 987 | 2 000 | \+ |
+| Activité des autres services de police (index 70 - état 4001) | nombre | 325 |  | 297 | 300 | 300 | \+ |
+| Nombre total des interpellations | nombre | 1 718 |  | 2 189 | 2 287 | 2 300 | \+ |
 <!-- /tableau -->
 
-Activité PAF (base PAFISA 2) Activité des autres services de police (index 70 - état 4001) Nombre total des interpellations Précisions méthodologiques :
+Précisions méthodologiques :
 
 Données de l’état 4001 (DCPJ) et de la base de données PAFISA 2 (DCPAF). L’index 70 de l’état 4001 enregistre uniquement le nombre de procédures, quel que soit le nombre de personnes mises en cause (au moins une personne par procédure) ; la base PAFISA 2 enregistre le nombre de personnes interpellées. Pour approcher au plus près le nombre d’aidants interpellés, il convient de comptabiliser les interpellations réalisées par la PAF et enregistrées dans la base PAFISA 2 et d’y ajouter le nombre de procédures réalisées par les autres services de police et obtenu, par déduction (nombre de procédures police – nombre de procédures PAF), à partir de l’état 4001.
 
@@ -1019,17 +1013,17 @@ Le taux d’élucidation est présenté globalement et, pour tenir compte de sa 
 <!-- tableau id=p027-t521 pages=27 -->
 Indicateur n° 1 : Taux d’élucidation des grandes catégories de la délinquance et de l’indicateur de la violence contre les personnes
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| % | 26,20 |  | 29,15 | 30,00 | 30,40 | \+ |
-| % | 11,29 |  | 12,11 | 12,46 | 12,63 | \+ |
-| % | 42,03 |  | 48,78 | 50,20 | 50,87 | \+ |
-| % | 65,72 |  | 69,19 | 71,20 | 72,15 | \+ |
-| % | 41,51 |  | 45,48 | 46,80 | 47,42 | \+ |
-| % | 48,77 |  | 51,90 | 53,00 | 54,00 | \+ |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Taux global d’élucidation | % | 26,20 |  | 29,15 | 30,00 | 30,40 | \+ |
+| dont:Vols, y compris recels | % | 11,29 |  | 12,11 | 12,46 | 12,63 | \+ |
+| dont:Infractions économiques et financières | % | 42,03 |  | 48,78 | 50,20 | 50,87 | \+ |
+| dont:Crimes et délits contre les personnes | % | 65,72 |  | 69,19 | 71,20 | 72,15 | \+ |
+| dont:Autres infractions dont stupéfiants | % | 41,51 |  | 45,48 | 46,80 | 47,42 | \+ |
+| Indicateur de la violence contre les personnes | % | 48,77 |  | 51,90 | 53,00 | 54,00 | \+ |
 <!-- /tableau -->
 
-Taux global d’élucidation dont:Vols, y compris recels dont:Infractions économiques et financières dont:Crimes et délits contre les personnes dont:Autres infractions dont stupéfiants Indicateur de la violence contre les personnes Précisions méthodologiques :
+Précisions méthodologiques :
 
 Les prévisions des taux d’élucidation des 4 grandes catégories d’infractions ont été calculées sur la base d’une part constante des catégories dans l’ensemble des faits constatés et d’une répartition également constante des taux d’élucidation des catégories concernées dans le taux global d’élucidation. Il convient, pour une analyse pertinente du taux d’élucidation, de rappeler qu’un fait constaté en 2004 ne sera pas systématiquement élucidé la même année mais peut s’intégrer dans le taux d’élucidation de l’année suivante.
 
@@ -1165,13 +1159,13 @@ Sources des données : DAPN/STSI et DSIC (SG).
 <!-- tableau id=p030-t364 pages=30 -->
 Indicateur n° 3 : Taux d’indisponibilité des véhicules de la Police Nationale.
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2009 cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| % | 8,00 | 8,00 | 7,06 | 7,00 | 6,95 | 6,50 |
-| % | 2,70 | 2,70 | 1,87 | 1,75 | 1,50 | 1,00 |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2009 cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Taux d’immobilisation | % | 8,00 | 8,00 | 7,06 | 7,00 | 6,95 | 6,50 |
+| Taux d’indisponibilité | % | 2,70 | 2,70 | 1,87 | 1,75 | 1,50 | 1,00 |
 <!-- /tableau -->
 
-Taux d’immobilisation Taux d’indisponibilité Précisions méthodologiques :
+Précisions méthodologiques :
 
 Ces deux sous-indicateurs sont nationaux et font l’objet d’une synthèse trimestrielle par la sous-direction de la logistique (SDL) de la DAPN. Les taux présentés concernent uniquement les directions actives de la police. Le calcul des indicateurs est facilité par la mise en place en 2005 de l’application de gestion des moyens mobiles de la police nationale (GMMPN).
 
@@ -2817,16 +2811,11 @@ Le premier objectif OS1 est de réduire la délinquance globale.
 <!-- tableau id=p064-t284 pages=64 -->
 Indicateur n° 1 : Nombre de crimes et délits constatés
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision entre 1013293 et | 2006 › cible entre 1013293 et |
-| --- | --- | --- | --- | --- | --- | --- |
-| Nombre |  |  | 1067843 | 1023528 | 982587 | 982587 |
-|  |  |  |  |  | entre -1 et - | entre -1 et - |
-| % |  |  | -6,34 | -4,15 | 4 | 4 |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2006 › cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Nombre | Nombre |  |  | 1067843 | 1023528 | entre 1013293 et 982587 | entre 1013293 et 982587 |
+| Evolution | % |  |  | -6,34 | -4,15 | entre -1 et - 4 | entre -1 et - 4 |
 <!-- /tableau -->
-
-Nombre
-
-Evolution
 
 Indicateur associé : IS 11 = Nombre de crimes et délits constatés :
 
@@ -2855,16 +2844,11 @@ Le deuxième objectif OS2 est de réduire la délinquance de voie publique .
 <!-- tableau id=p064-t669 pages=64 -->
 Indicateur n° 1 : Nombre de crimes et délits constatés en DVP
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision entre 472481 et | 2006 › cible entre 472481 et |
-| --- | --- | --- | --- | --- | --- | --- |
-| Nombre |  |  | 510347 | 482123 | 458017 | 458017 |
-|  |  |  |  |  | entre - 2 et - | entre - 2 et - |
-| % |  |  | - 11,29 | - 5,54 | 5 | 5 |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2006 › cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Nombre | Nombre |  |  | 510347 | 482123 | entre 472481 et 458017 | entre 472481 et 458017 |
+| Evolution | % |  |  | - 11,29 | - 5,54 | entre - 2 et - 5 | entre - 2 et - 5 |
 <!-- /tableau -->
-
-Nombre
-
-Evolution
 
 <!-- p. 65 -->
 <!-- entete-page: PLF 2006 Programme 152 : Gendarmerie nationale -->
@@ -2885,32 +2869,15 @@ Le troisième objectif OS3 est de réduire les Accidents-tués-blessés (ATB).
 <!-- tableau id=p065-t254 pages=65 -->
 Indicateur n° 1 : Nombre des accidents, des tués et des blessés (ATB)
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision entre 26991 | 2006 › cible entre 26991 |
-| --- | --- | --- | --- | --- | --- | --- |
-| Nombre |  |  | 28639 | 27127 | et 26313 | et 26313 |
-|  |  |  |  |  | entre 3940 | entre 3940 |
-| Nombre |  |  | 4316 | 3980 | et 3821 | et 3821 |
-|  |  |  |  |  | entre 37278 | entre 37278 |
-| Nombre |  |  | 39525 | 37466 | et 36529 | et 36529 |
-|  |  |  |  |  | entre -0,5 et | entre -0,5 et |
-| % |  |  |  | -5,28 | -3 | -3 |
-|  |  |  |  |  | entre -1 et - | entre -1 et - |
-| % |  |  |  | -7,78 | 4 | 4 |
-|  |  |  |  |  | entre -0,5 et | entre -0,5 et |
-| % |  |  |  | -5,21 | -2,50 | -2,50 |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2006 › cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Nombre d’accidents | Nombre |  |  | 28639 | 27127 | entre 26991 et 26313 | entre 26991 et 26313 |
+| Nombre de tués | Nombre |  |  | 4316 | 3980 | entre 3940 et 3821 | entre 3940 et 3821 |
+| Nombre de blessés | Nombre |  |  | 39525 | 37466 | entre 37278 et 36529 | entre 37278 et 36529 |
+| Evolution du nombre d’accidents | % |  |  |  | -5,28 | entre -0,5 et -3 | entre -0,5 et -3 |
+| Evolution du nombre de tués | % |  |  |  | -7,78 | entre -1 et - 4 | entre -1 et - 4 |
+| Evolution du nombre de blessés | % |  |  |  | -5,21 | entre -0,5 et -2,50 | entre -0,5 et -2,50 |
 <!-- /tableau -->
-
-Nombre d’accidents
-
-Nombre de tués
-
-Nombre de blessés
-
-Evolution du nombre d’accidents
-
-Evolution du nombre de tués
-
-Evolution du nombre de blessés
 
 ###### Indicateur associé : IS3 = Nombre d’ATB (métropole et DOM2)
 
@@ -3027,13 +2994,13 @@ Choix des indicateurs : mesurer la réponse apportée par la gendarmerie sur le 
 <!-- tableau id=p068-t097 pages=68 -->
 Indicateur n° 1 : Taux d’interventions réalisées dans un délai supérieur à 2 fois le délai moyen
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2006 › cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| % |  |  | ND | ND | ND | ND |
-| % |  |  | 3,73 | < 3,41 | < 3,41 | < 3,41 |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2006 › cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Interventions diurnes | % |  |  | ND | ND | ND | ND |
+| Interventions nocturnes | % |  |  | 3,73 | < 3,41 | < 3,41 | < 3,41 |
 <!-- /tableau -->
 
-Interventions diurnes Interventions nocturnes Cet indicateur mesure le temps d’intervention moyen entre le moment où les services sont alertés et celui où ils arrivent sur les lieux de l’intervention. Il traduit la pertinence des dispositifs mis en place et de leur mise en œuvre pour faire face aux nécessités d’intervention sur le terrain. L’indicateur doit évoluer à la baisse. Il se décomposera en interventions diurnes et nocturnes. En l’état, il n’est disponible que pour les interventions de nuit car les Centres opérationnels de gendarmerie (COG) ne centralisent pas encore les appels de jour.
+Cet indicateur mesure le temps d’intervention moyen entre le moment où les services sont alertés et celui où ils arrivent sur les lieux de l’intervention. Il traduit la pertinence des dispositifs mis en place et de leur mise en œuvre pour faire face aux nécessités d’intervention sur le terrain. L’indicateur doit évoluer à la baisse. Il se décomposera en interventions diurnes et nocturnes. En l’état, il n’est disponible que pour les interventions de nuit car les Centres opérationnels de gendarmerie (COG) ne centralisent pas encore les appels de jour.
 
 ###### Précisions méthodologiques :
 
@@ -3313,15 +3280,15 @@ Choix des indicateurs : évaluation de la performance en matière d’élucidati
 <!-- tableau id=p073-t257 pages=73 -->
 Indicateur n° 1 : Taux d’élucidation détaillé pour chacune des 4 grandes catégories de la délinquance
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2006 › cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| % | 14,09 |  | 15 | 15,24 | 15,3 | 15,3 |
-| % | 93,89 |  | 105,28 | 106,97 | 107,44 | 107,44 |
-| % | 79,29 |  | 81,99 | 83,32 | 83,68 | 83,68 |
-| % | 66,26 |  | 72,47 | 73,65 | 73,93 | 73,93 |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2006 › cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Vols y compris recels | % | 14,09 |  | 15 | 15,24 | 15,3 | 15,3 |
+| Infractions économiques et financières | % | 93,89 |  | 105,28 | 106,97 | 107,44 | 107,44 |
+| Crimes et délits contre les personnes | % | 79,29 |  | 81,99 | 83,32 | 83,68 | 83,68 |
+| Autres infractions dont stupéfiants | % | 66,26 |  | 72,47 | 73,65 | 73,93 | 73,93 |
 <!-- /tableau -->
 
-Vols y compris recels Infractions économiques et financières Crimes et délits contre les personnes Autres infractions dont stupéfiants Cet indicateur mesure le taux d’élucidation des crimes et délits constatés en matière de vols, d’infractions économiques et financières, de crimes et délits contre les personnes et des autres infractions, dont celles relatives aux stupéfiants. Il traduit la performance obtenue en matière de recherche et de mise en cause des auteurs de crimes et délits. L’indicateur doit évoluer à la hausse.
+Cet indicateur mesure le taux d’élucidation des crimes et délits constatés en matière de vols, d’infractions économiques et financières, de crimes et délits contre les personnes et des autres infractions, dont celles relatives aux stupéfiants. Il traduit la performance obtenue en matière de recherche et de mise en cause des auteurs de crimes et délits. L’indicateur doit évoluer à la hausse.
 
 Les vols (y compris recels) comprennent les vols à main armée, les autres vols avec violences sans arme à feu, les cambriolages, les vols liés à l’automobile…
 
@@ -3394,13 +3361,13 @@ Choix des indicateurs : Ces indicateurs visent à mesurer l’atteinte des objec
 <!-- tableau id=p075-t097 pages=75 -->
 Indicateur n° 1 : Pourcentage de réalisation des objectifs de formation collective fixés par la LPM
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2006 › cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| % |  |  | 68,57 | 74 | 74 | 74 |
-| % |  |  | 53,93 | 54,40 | 55 | 55 |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2006 › cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Gendarmerie mobile | % |  |  | 68,57 | 74 | 74 | 74 |
+| Gendarmerie départementale | % |  |  | 53,93 | 54,40 | 55 | 55 |
 <!-- /tableau -->
 
-Gendarmerie mobile Gendarmerie départementale Cet indicateur traduit le niveau de préparation des unités au regard des objectifs de formation collective fixés par la loi de préparation militaire (qui sont respectivement de 35 jours par an pour la gendarmerie mobile et de 15 jours par an pour la gendarmerie départementale). Il est à rapprocher de l’évolution globale de l’activité opérationnelle qui, lorsqu’elle s’accroît, vient contraindre le temps disponible pour la formation collective. L’indicateur doit évoluer à la hausse. Les cibles fixées en 2005 et 2006 sont un compromis entre la formation idéale à atteindre et le réalisable constaté.
+Cet indicateur traduit le niveau de préparation des unités au regard des objectifs de formation collective fixés par la loi de préparation militaire (qui sont respectivement de 35 jours par an pour la gendarmerie mobile et de 15 jours par an pour la gendarmerie départementale). Il est à rapprocher de l’évolution globale de l’activité opérationnelle qui, lorsqu’elle s’accroît, vient contraindre le temps disponible pour la formation collective. L’indicateur doit évoluer à la hausse. Les cibles fixées en 2005 et 2006 sont un compromis entre la formation idéale à atteindre et le réalisable constaté.
 
 ###### Précisions méthodologiques :
 
@@ -3413,12 +3380,12 @@ Gendarmerie mobile Gendarmerie départementale Cet indicateur traduit le niveau 
 <!-- tableau id=p075-t330 pages=75 -->
 Indicateur n° 2 : Taux de disponibilité des véhicules
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2006 › cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| % |  |  | 95,53 | > 90 | > 90 | > 90 |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2006 › cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Disponibilité des véhicules opérationnels | % |  |  | 95,53 | > 90 | > 90 | > 90 |
 <!-- /tableau -->
 
-Disponibilité des véhicules opérationnels L’indicateur permet de rendre compte du pourcentage de véhicules disponibles (c’est-à-dire immobilisés moins d’une semaine le mois considéré). Il doit évoluer à la hausse.
+L’indicateur permet de rendre compte du pourcentage de véhicules disponibles (c’est-à-dire immobilisés moins d’une semaine le mois considéré). Il doit évoluer à la hausse.
 
 ###### Précisions méthodologiques :
 

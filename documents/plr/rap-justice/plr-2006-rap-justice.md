@@ -699,38 +699,20 @@ ACTION n° 07 : Formation
 ## INDICATEUR 1.1 : Délai moyen de traitement des procédures, par type de juridiction.
 
 <!-- tableau id=p029-t274 pages=29 -->
-| Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation |
-| --- | --- | --- | --- | --- | --- |
-| mois | 21,91 | 20,48 | 18 | 19 | 18,71 |
-| Mois | 15,4 | 14,2 | 15 | 15 | 13,28 |
-| mois | Nd | Nd | 13,5 | 13,5 |  |
-| Mois | 7,2 | 6,7 | 7 | 7 | 6,58 |
-| mois | Nd | 10,7 | 9 | 9 |  |
-| Mois | 4,7 | 4,7 | 4,5 | 4,5 |  |
-| Mois | Nd | Nd | Nd | Nd |  |
-| Mois | 10 | 12,1 | 10 | 10 | 12,37 |
-| Mois | Nd | 5 | 5,2 | 5,2 |  |
+|  | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | 2007 Cible PAP 2006 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Cour de Cassation | mois | 21,91 | 20,48 | 18 | 19 | 18,71 | 16 |
+| Cours d’appel | Mois | 15,4 | 14,2 | 15 | 15 | 13,28 | 12 |
+| Dont divorce (CA) | mois | Nd | Nd | 13,5 | 13,5 |  | 12 |
+| Tribunaux de grande instance | Mois | 7,2 | 6,7 | 7 | 7 | 6,58 | 6 |
+| Dont divorce (TGI) | mois | Nd | 10,7 | 9 | 9 |  | 6 |
+| Tribunaux d’instance | Mois | 4,7 | 4,7 | 4,5 | 4,5 |  | 3 |
+| Justice de proximité | Mois | Nd | Nd | Nd | Nd |  | Nd |
+| Conseils de prud’hommes | Mois | 10 | 12,1 | 10 | 10 | 12,37 | 9,5 |
+| Tribunaux de commerce | Mois | Nd | 5 | 5,2 | 5,2 |  | 5 |
 <!-- /tableau -->
 
-2007 Cible PAP 2006
-
-Cour de Cassation 16
-
-Cours d’appel 12
-
-Dont divorce (CA) 12
-
-Tribunaux de grande instance 6
-
-Dont divorce (TGI) 6
-
-Tribunaux d’instance 3
-
-Justice de proximité Nd
-
-Conseils de prud’hommes 9,5
-
-Tribunaux de commerce 5 Commentaires techniques : 1/ Cour de cassation : si les délais atteints sont légèrement supérieurs à ceux envisagés au moment de la communication des indicateurs de performance de la Cour, les chiffres effectifs sont très proches de la prévision réalisée. La réduction systématique des délais d'instruction dans certains types de contentieux, l'utilisation systématique de la procédure de non-admission pour tous les pourvois qui le justifient sont les moyens d'action qui doivent permettre d'atteindre les objectifs fixés pour 2007 ; 2/ Cours d’appel : pour la 1ère fois depuis 2004, on observe une diminution du nombre des affaires nouvelles ; parallèlement les CA ont maintenu l’augmentation annuelle du nombre d’affaires traitées observée depuis 2002.  Ce constat emporte une double conséquence : une diminution du délai moyen de traitement et une diminution de l’âge moyen du stock ; 3/ Tribunaux de grande instance : Pas de commentaire significatif possible ; 4/ Tribunaux d’instance : chiffres 2006 non encore disponibles ; le sous-indicateur « justice de proximité » est rattaché au sous-indicateur « tribunaux d’instance » à compter du PAP 2007, les données étant déjà incluses dans ce sous-indicateur et étant indissociables de celui-ci ; 5/ Conseils de prud’hommes : Le nombre d’affaires entrantes et sortantes est équivalent. La part des affaires anciennes traitées par rapport aux affaires nouvelles entraîne une légère augmentation du délai de traitement ; 6/ Tribunaux de commerce : chiffres 2006 non encore disponibles.
+Commentaires techniques : 1/ Cour de cassation : si les délais atteints sont légèrement supérieurs à ceux envisagés au moment de la communication des indicateurs de performance de la Cour, les chiffres effectifs sont très proches de la prévision réalisée. La réduction systématique des délais d'instruction dans certains types de contentieux, l'utilisation systématique de la procédure de non-admission pour tous les pourvois qui le justifient sont les moyens d'action qui doivent permettre d'atteindre les objectifs fixés pour 2007 ; 2/ Cours d’appel : pour la 1ère fois depuis 2004, on observe une diminution du nombre des affaires nouvelles ; parallèlement les CA ont maintenu l’augmentation annuelle du nombre d’affaires traitées observée depuis 2002.  Ce constat emporte une double conséquence : une diminution du délai moyen de traitement et une diminution de l’âge moyen du stock ; 3/ Tribunaux de grande instance : Pas de commentaire significatif possible ; 4/ Tribunaux d’instance : chiffres 2006 non encore disponibles ; le sous-indicateur « justice de proximité » est rattaché au sous-indicateur « tribunaux d’instance » à compter du PAP 2007, les données étant déjà incluses dans ce sous-indicateur et étant indissociables de celui-ci ; 5/ Conseils de prud’hommes : Le nombre d’affaires entrantes et sortantes est équivalent. La part des affaires anciennes traitées par rapport aux affaires nouvelles entraîne une légère augmentation du délai de traitement ; 6/ Tribunaux de commerce : chiffres 2006 non encore disponibles.
 
 ## INDICATEUR 1.2 : Dispersion de la durée moyenne de traitement des affaires, par type de juridiction
 
@@ -2457,39 +2439,16 @@ ACTION n° 05 : Formation (ENAP)
 ## INDICATEUR 1.1 : Nombre d’évasions (sous garde pénitentiaire/hors de l’établissement).
 
 <!-- tableau id=p086-t262 pages=86 -->
-| Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation |
-| --- | --- | --- | --- | --- | --- |
-| Ratio | 3,6 | 3,1 | 3,6 | 3,6 | 1,88 |
-| Ratio | 0,4 | 0,7 | 1,2 | 1,2 | 0 |
-| Ratio | 3,2 | 2,4 | 2,4 | 2,4 | 1,88 |
-| Ratio | 35,8 |  | 35,8 |  | 32,8 |
-| Ratio | 8,8 |  | 8,8 |  | 4,2 |
-| Ratio | 3,8 |  | 3,8 |  | 2,05 |
+|  | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | 2010 Cible PAP 2006 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Nombre d’évasions sous garde pénitentiaire | Ratio | 3,6 | 3,1 | 3,6 | 3,6 | 1,88 | 3,4 |
+| - de détenu particulièrement signalé | Ratio | 0,4 | 0,7 | 1,2 | 1,2 | 0 | 1,1 |
+| - de détenu autre | Ratio | 3,2 | 2,4 | 2,4 | 2,4 | 1,88 | 2,3 |
+| Nombre d’évasions hors établissements |  |  |  |  |  |  |  |
+| - en milieu ouvert | Ratio | 35,8 |  | 35,8 |  | 32,8 | 35,8 |
+| - lors d’hospitalisation d’office | Ratio | 8,8 |  | 8,8 |  | 4,2 | 8,8 |
+| - sous escorte (extractions hospitalières ou judiciaires) | Ratio | 3,8 |  | 3,8 |  | 2,05 | 3 |
 <!-- /tableau -->
-
-2010 Cible PAP 2006
-
-Nombre d’évasions sous garde
-
-3,4
-
-pénitentiaire
-
-- de détenu particulièrement signalé 1,1
-
-- de détenu autre 2,3
-
-Nombre d’évasions hors établissements
-
-- en milieu ouvert 35,8
-
-- lors d’hospitalisation d’office 8,8
-
-- sous escorte (extractions hospitalières ou
-
-3
-
-judiciaires)
 
 Nombre d’évasions au cours de l’année considérée pour 10 000 détenus. Tous les indicateurs concernant les évasions sont en baisse. Ces résultats sont la conséquence d’une politique efficace de gestion des affectations des détenus et de sécurisation des établissements dans leur ensemble. Il convient de rester prudent quant aux prévisions, notamment sur les évasions de Détenus Particulièrement Signalés (DPS) qui présentent par nature un risque permanent d’évasion. Concernant les 11 évasions sous garde pénitentiaire (11/5,8=1,88), la plupart d’entre elles ont été réalisées par ruse, le détenu profitant du défaut de vigilance des personnels. Si le chiffre atteint est bas, on parvient désormais à un seuil quasi-incompressible en deçà duquel il sera difficile de descendre. Il en va de même pour les évasions lors des hospitalisations d’office, d’autant que la décision d’hospitalisation appartient aux médecins et que les lieux où elles se déroulent sont très diversement sécurisés. Pour information, le taux moyen d’évasion en Europe (Allemagne, Angleterre, Italie, Espagne, Pays Bas) est de 6,42 évasions pour 10 000 détenus en 2004. Source : statistique pénale annuelle du conseil de l’Europe.
 
@@ -3846,53 +3805,15 @@ L’ouverture mi 2007 des premiers établissements pour mineurs mènera à une r
 <!-- tableau id=p137-t192 pages=137 -->
 INDICATEUR 1.2 : Délais de prise en charge (secteur public)
 
-| Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation |
-| --- | --- | --- | --- | --- | --- |
-| jours | 21.16 | 22.6 | 12 | 17.3 | 16.81 |
-| jours | 21.85 | 19.13 | 12 | 15.57 | 19.74 |
-| jours | 15.94 | 16.60 | 12 | 14.3 | 15.69 |
-| jours | 28.26 | 24.35 | 20 | 18.18 | 23.64 |
-| jours | 1.4 | 0.79 | 1 | 1 | 1.01 |
-| jours | 1.32 | 1.32 | 1 | 1 | 0.72 |
+|  | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | 2007 Cible PAP 2006 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Mesures d’investigation civil (délais imputables aux services PJJ) | jours | 21.16 | 22.6 | 12 | 17.3 | 16.81 | 12 |
+| Mesures d’investigation pénal (délais imputables aux services PJJ) | jours | 21.85 | 19.13 | 12 | 15.57 | 19.74 | 12 |
+| Mesures de milieu ouvert civil (délais imputables aux services PJJ) | jours | 15.94 | 16.60 | 12 | 14.3 | 15.69 | 12 |
+| Délais de milieu ouvert pénal (délais imputables aux services PJJ) | jours | 28.26 | 24.35 | 20 | 18.18 | 23.64 | 12 |
+| délais de placement (délais imputables aux servicesPJJ) | jours | 1.4 | 0.79 | 1 | 1 | 1.01 | 1 |
+| Délais de placement pénal (délais imputables aux services PJJ) | jours | 1.32 | 1.32 | 1 | 1 | 0.72 | 1 |
 <!-- /tableau -->
-
-2007 Cible PAP 2006
-
-Mesures d’investigation civil (délais
-
-12
-
-imputables aux services PJJ)
-
-Mesures d’investigation pénal (délais
-
-12
-
-imputables aux services PJJ)
-
-Mesures de milieu ouvert civil (délais
-
-12
-
-imputables aux services PJJ)
-
-Délais de milieu ouvert pénal (délais
-
-12
-
-imputables aux services PJJ)
-
-délais de placement (délais imputables aux
-
-1
-
-servicesPJJ)
-
-Délais de placement pénal (délais
-
-1
-
-imputables aux services PJJ)
 
 Commentaires techniques : L’indicateur décrit le délai moyen de prise en charge des mesures judiciaires par les services de la protection judiciaire de la jeunesse, c’est à dire le délai entre la notification de la mesure au service PJJ et la prise en charge effective du jeune. Cet indicateur traduit la réactivité des services de la PJJ et son aptitude à mettre en œuvre les mesures judiciaires dans les délais prescrits. Il se justifie par des raisons éducatives : il convient de réduire au maximum la durée s’écoulant entre les faits à l’origine de la mesure éducative et le début de la mesure tant au pénal qu’au civil faute de quoi la réponse aussi bien judiciaire qu’éducative ne sera pas nécessairement perçue comme directement liée à ces faits. Il est également justifié par la nécessité de mettre rapidement fin à un trouble à l’ordre public (au pénal) ou à une situation de danger pour le mineur (au civil). Il vient en continuité d’un objectif concernant les tribunaux qui consiste à décrire la prise en charge d’un mineur par l’ensemble de la chaîne judiciaire. Cet indicateur est inscrit pour partie dans la loi d’orientation et de programmation pour la justice (améliorer la prise en charge en milieu ouvert) qui vise à réduire, pour fin 2007, les délais de prise en charge des mesures éducatives et des peines en secteur public de 51.9 jours à 15 jours. Il convient de souligner que ce délai optimal de quinze jours intègre le délai de notification de la décision judiciaire au service (délai entre le prononcé de la décision et sa notification au service)  qui dépend entièrement des services judiciaires. En fonction des orientations nationales, les services de la PJJ ont priorisé les prises en charge de mesures ayant un fondement juridique pénal pour les mesures de milieu ouvert en 2006. Par ailleurs, le travail sur la complémentarité entre secteurs public et associatif sur certains territoires a pu avoir pour conséquence la réorientation d’un certain nombre de mesures du secteur associatif vers le secteur public afin de limiter la suractivité du SAH, ralentissant la baisse des délais du secteur public. L’objectif fixé par la LOPJ concernant les délais strictement imputables aux services de la PJJ a été fixé à 12 jours pour les mesures d’investigation et de milieu ouvert civil et à 20 jours pour le milieu ouvert pénal. Cet objectif n’est pas atteint en raison notamment d’une augmentation de l’activité prescrite sur les mesures pénales et d’une stagnation des effectifs. Malgré ces contraintes, les délais ont globalement diminué en 2005 et en 2006. Pour les réduire davantage, un rééquilibrage des effectifs en fonction des besoins locaux est en cours, dans le cadre des travaux sur la carte des emplois. Les résultats par catégories de mesures sont assez contrastés : En matière d’investigation, le délai pénal ne s’améliore pas entre 2005 et 2006 mais il convient de souligner que le nombre de mesures dites d’investigation et d’orientation éducative (IOE) prescrites (flux d’entrées) comme terminées (flux de sorties) progresse de +9% entre 2005 et 2006 dans un contexte d’effectifs RH constants. Cette dégradation du délai pénal ne semble néanmoins pas préjudiciable en ce sens que les investigations pénales sont composées de 92% de mesures dites de recueil de renseignement socio-éducatif (RRSE) - réalisés en 10 jours et dont le délai est inférieur à 4 jours - et de 8% d’IOE et enquêtes sociales (ES). En effet, il y a 1 IOE/ES pénale pour 9 IOE/ES civiles : les mineurs font presque exclusivement l’objet d’enquêtes approfondies au titre civil (mineurs en danger), leur dossier pénal étant, pour l’immense majorité, complété par  une simple actualisation et synthèse des informations antérieures sous la forme d’un RRSE. S’agissant des investigations civiles, le délai passe de 23 à 17 jours entre 2005 et 2006. La gestion des priorités dans un contexte marqué par la croissance de l’activité (+4% suivies) et la stabilité des moyens dédiés a donc été correctement gérée dans l’intérêt du magistrat prescripteur, du mineur justiciable et du contribuable. Concernant le milieu ouvert, la diminution des délais civils (-0,8 jours) intervient pour une activité stable (-2%) dont le volume représente 23% du milieu ouvert. Le délai pénal s’améliore un peu (-0,6 jours) quand l’activité progresse de +5% et représente 77% de l’ensemble du milieu ouvert. Le milieu ouvert pénal comporte 10 mesures très différentes et les délais des mesures stratégiques diminuent sensiblement entre 2005 et 2006 : les sursis avec mise à l’épreuve améliorent leur délai de 30% (de 26 à 18 jours entre 2005 et 2006), les  libertés conditionnelles de 20%, les liberté surveillées de 12% (de 22,4 jours à 19,6 jours). En revanche, les délais des réparations se dégradent. Quant au placement,  les délais particulièrement courts sont maintenus. Sources des données : logiciel GAME. Mode de calcul : nombre moyen de jours entre la date de notification de la décision au service PJJ secteur public (date d’arrivée du courrier au service) et la prise en charge effective par le service. Le délai est calculé pour chaque grand type de prise en charge (investigation, milieu ouvert, placement) et par fondement juridique de la mesure (civil, pénal).
 
@@ -3916,25 +3837,11 @@ Commentaires techniques : L’organisation de la complémentarité des intervent
 <!-- tableau id=p138-t635 pages=138 -->
 INDICATEUR 1.4 : Taux de pluridisciplinarité des services et établissements (secteur public)
 
-| Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation |
-| --- | --- | --- | --- | --- | --- |
-| % | 92.27 | 93.55 | 90 | 94 | 94.24 |
-| % | 57.02 | 64.75 | 57 | 65 | 76.61 |
+|  | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | 2009 Cible PAP 2006 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Nombre de services de milieu ouvert et investigation (SP) qui comportent, au sein de leurs effectifs réels, au moins une fonction santé (physique ou psychologique) et sociale en support de la fonction éducative / Nombre total de services et établissements de MO et investigations | % | 92.27 | 93.55 | 90 | 94 | 94.24 | 95 |
+| Nombre de services et établissements de placement qui comportent, au sein de leurs effectifs réels, une fonction santé en support de la fonction éducative / Nombre total de services et établissements de placement | % | 57.02 | 64.75 | 57 | 65 | 76.61 | 70 |
 <!-- /tableau -->
-
-2009 Cible PAP 2006
-
-Nombre de services de milieu ouvert et
-
-95
-
-investigation (SP) qui comportent, au sein de leurs effectifs réels, au moins une fonction santé (physique ou psychologique) et sociale en support de la fonction éducative / Nombre total de services et établissements de MO et investigations
-
-Nombre de services et établissements de
-
-70
-
-placement qui comportent, au sein de leurs effectifs réels, une fonction santé en support de la fonction éducative / Nombre total de services et établissements de placement
 
 <!-- p. 139 -->
 <!-- entete-page: PLR 2006 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 182 Protection judiciaire de la jeunesse 139 -->
@@ -3996,52 +3903,16 @@ Ces mesures sont principalement les enquêtes sociales et les mesures d'investig
 <!-- tableau id=p141-t358 pages=141 -->
 INDICATEUR 3.1 : Taux d’occupation des établissements
 
-| Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation |
-| --- | --- | --- | --- | --- | --- |
-| % | 54.80 | 56.69 | 58.70 | 58.70 | 59.59 |
-| % | 50.88 | 57.34 | 55 | 58 | 62.16 |
-| % |  | 49.89 |  | 87.06 | 80.71 |
-| % | 63.6 | 63.64 | 66.16 | 66.16 | 60.66 |
-| % |  | 77.82 |  | 89.18 | 89.08 |
-| % | 55.57 | 67.81 | 60 | 70 | 72.46 |
-| % |  | 75.06 | 80 | 80 | 75.28 |
+|  | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | 2009 Cible PAP 2006 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| placement collectif classique (civil, pénal) secteur public | % | 54.80 | 56.69 | 58.70 | 58.70 | 59.59 | 75 |
+| Centre de placement immédiat (civil, pénal)secteur public | % | 50.88 | 57.34 | 55 | 58 | 62.16 | 75 |
+| Centre de placement immédiat (civil, pénal) SAH | % |  | 49.89 |  | 87.06 | 80.71 |  |
+| Centre éducatif renforcé (pénal uniquement) secteur public | % | 63.6 | 63.64 | 66.16 | 66.16 | 60.66 | 75 |
+| Centre éducatif renforcé (pénal uniquement) SAH | % |  | 77.82 |  | 89.18 | 89.08 |  |
+| Centre éducatif fermé (pénal uniquement) SP | % | 55.57 | 67.81 | 60 | 70 | 72.46 | 80 |
+| Centre éducatif fermé (pénal uniquement) SAH | % |  | 75.06 | 80 | 80 | 75.28 | 80 |
 <!-- /tableau -->
-
-2009 Cible PAP 2006
-
-placement collectif classique (civil, pénal)
-
-75
-
-secteur public
-
-Centre de placement immédiat (civil,
-
-75
-
-pénal)secteur public
-
-Centre de placement immédiat (civil, pénal) SAH
-
-Centre éducatif renforcé (pénal
-
-75
-
-uniquement) secteur public
-
-Centre éducatif renforcé (pénal uniquement) SAH
-
-Centre éducatif fermé (pénal uniquement)
-
-80
-
-SP
-
-Centre éducatif fermé (pénal uniquement)
-
-80
-
-SAH
 
 Commentaires techniques : Cet indicateur décrit l’utilisation des équipements des services de la protection judiciaire de la jeunesse en matière de placement. Le taux d’occupation en journées réalisées traduit le taux de présence des jeunes dans les établissements PJJ au regard des capacités théoriques. Il ne peut atteindre 100% afin de garantir la capacité d’accueil d’urgence. Les objectifs 2006 du secteur public sont tous (à l’exception des CER) dépassés. Cette amélioration s’inscrit dans une dynamique de réflexion sur le dispositif hébergement. Une démarche d’optimisation des structures d’hébergement du secteur public est en cours. Elle comporte un bilan individualisé de la situation des établissements qui ont connu une sous-utilisation importante et durable afin de prendre des mesures correctives. Dans le cadre de la mise en œuvre de la LOLF, une prise en compte de la performance en fonction de la réalisation des objectifs de taux d’occupation a été introduite en 2006 pour les responsables de BOP. En effet, une modulation budgétaire liée à la réalisation de ces objectifs a impacté le BOP de chaque responsable. Concernant les CER du secteur public, ces 5 établissements ont un encadrement plus limité que ceux du secteur associatif. Leur taux d’occupation est légèrement inférieur au niveau de 2005 et inférieur à l’objectif du PAP. Les autres structures de placement du secteur public connaissent au contraire une amélioration très sensible avec un dépassement des objectifs du PAP. Concernant les CER associatifs, le taux d’occupation est conforme à la prévision et en augmentation par rapport à 2005. Il convient également de signaler qu’une partie des places non occupées par des mineurs délinquants est utilisée au bénéfice de mineurs placés en assistance éducative. Le taux d’occupation prévisionnel des centres de placement immédiat du SAH n’est pas atteint. Cependant il est en progression. Il convient également de signaler qu’une partie des places non occupées par des mineurs délinquants est utilisée au bénéfice de mineurs placés en assistance éducative. S’agissant des CEF associatifs, le taux d’occupation progresse légèrement et reste très proche de l’objectif de 80% alors que, pour les quatre CEF mis en service durant l’année 2006, le mode de calcul conduit à présupposer que le taux de 100% pourrait être atteint dès le premier jour de l’ouverture de chacun d’eux, ce qui n’est pas le cas dans la réalité. Précision méthodologique : Si en matière d’hébergement collectif classique, il n’est pas possible de déterminer une capacité installée  correspondant aux seules prises en charge PJJ dans le secteur associatif (qui reçoit dans les mêmes structures des jeunes confiés au Conseil Général) donc de calculer un taux d’occupation, l’exercice est rendu possible pour les CPI, CER et CEF du secteur associatif qui ne prennent en charge qu’au pénal sur ordonnance judiciaire. La mise en œuvre du logiciel IMAGE (relatif à la comptabilité de l’activité du secteur associatif habilité) nous permettra dès 2006 d’avoir des informations sur le taux d’occupation des structures du SAH (CER, CPI, CEF). Les réalisations 2003 et 2004 des CEF associatifs sont peu significatives au regard de la montée en charge du dispositif pendant cette période. Sources des données : Logiciel d’activité PJJ SP GAME (journées réalisées), données d’inventaire sur les capacités théoriques des établissements ; logiciel d’activité IMAGES mis en place en 2005 avec premiers résultats début 2006.
 
@@ -4069,57 +3940,29 @@ Commentaires techniques : Les données 2005 intègrent les effectifs titulaires,
 <!-- tableau id=p142-t595 pages=142 -->
 INDICATEUR 3.3 : Coût complet des mesures judiciaires par journée ou par acte
 
-| Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation |
-| --- | --- | --- | --- | --- | --- |
-| € | 10,02 | 12.10 |  |  | 11.40 |
-| € | 15.87 | 16.01 | 16.57 | 2 909.96 | 2 782.49 |
-| € | 1 686.72 | 1 725.13 | 1 767.36 | 1 807.26 | 1 711.66 |
-| € | 699.98 | 729.58 | 758.60 | 743.50 | 696.00 |
-| € | 465,38 | 468.9 |  |  | 472.37 |
-| € | 143.06 | 146.51 | 155.48 | 153.21 | 154.03 |
-| € | 656.66 | 657 |  |  | 550.54 |
+|  | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | Cible PAP 2006 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Prix de journée d’une mesure de milieu ouvert, d’enquête sociale ou d’investigation et d’orientation éducative (secteur public) | € | 10,02 | 12.10 |  |  | 11.40 |  |
+| Prix de journée d’une mesure d’investigation et orientation éducative (secteur associatif habilité) | € | 15.87 | 16.01 | 16.57 | 2 909.96 | 2 782.49 |  |
+| Dépense d’une mesure d’enquête sociale (secteur associatif habilité) | € | 1 686.72 | 1 725.13 | 1 767.36 | 1 807.26 | 1 711.66 |  |
+| Dépense d’une mesure de réparation (secteur associatif habilité) | € | 699.98 | 729.58 | 758.60 | 743.50 | 696.00 |  |
+| dépense d’une journée de placement classique FAE (secteur public) | € | 465,38 | 468.9 |  |  | 472.37 |  |
+| Dépense d’une journée de placement classique MECS (secteur associatif habilité) | € | 143.06 | 146.51 | 155.48 | 153.21 | 154.03 |  |
+| Dépense d’une journée de placement CPI (secteur public) | € | 656.66 | 657 |  |  | 550.54 |  |
 <!-- /tableau -->
-
-Cible PAP 2006
-
-Prix de journée d’une mesure de milieu ouvert, d’enquête sociale ou d’investigation et d’orientation éducative (secteur public)
-
-Prix de journée d’une mesure d’investigation et orientation éducative (secteur associatif habilité)
-
-Dépense d’une mesure d’enquête sociale (secteur associatif habilité)
-
-Dépense d’une mesure de réparation (secteur associatif habilité)
-
-dépense d’une journée de placement classique FAE (secteur public)
-
-Dépense d’une journée de placement classique MECS (secteur associatif habilité)
-
-Dépense d’une journée de placement CPI (secteur public)
 
 <!-- p. 143 -->
 <!-- entete-page: PLR 2006 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 182 Protection judiciaire de la jeunesse 143 -->
 
 <!-- tableau id=p143-t113 pages=143 -->
-| Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation |
-| --- | --- | --- | --- | --- | --- |
-| € | 376.57 | 418.66 | 406.16 | 406.77 | 313.38 |
-| € | 701 | 877.5 |  |  | 766.33 |
-| € | 376.57 | 418.66 | 406.16 | 406.77 | 415.64 |
-| € | 728,27 | 731.3 |  |  | 636.05 |
-| € | 683.95 | 608.82 | 598.43 | 606.91 | 621.95 |
+|  | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | Cible PAP 2006 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Dépense d’une journée de placement CPI (secteur associatif habilité) | € | 376.57 | 418.66 | 406.16 | 406.77 | 313.38 |  |
+| Dépense d’une journée de placement CER (secteur public) | € | 701 | 877.5 |  |  | 766.33 |  |
+| Dépense d’une journée de placement CER (secteur associatif habilité) | € | 376.57 | 418.66 | 406.16 | 406.77 | 415.64 |  |
+| Dépense d’une journée de placement CEF (secteur public) | € | 728,27 | 731.3 |  |  | 636.05 |  |
+| Dépense d’une journée de placement CEF (secteur associatif habilité) | € | 683.95 | 608.82 | 598.43 | 606.91 | 621.95 |  |
 <!-- /tableau -->
-
-Cible PAP 2006
-
-Dépense d’une journée de placement CPI (secteur associatif habilité)
-
-Dépense d’une journée de placement CER (secteur public)
-
-Dépense d’une journée de placement CER (secteur associatif habilité)
-
-Dépense d’une journée de placement CEF (secteur public)
-
-Dépense d’une journée de placement CEF (secteur associatif habilité)
 
 Commentaires techniques : Cet indicateur met en rapport l’ensemble des dépenses (crédits de personnel, de fonctionnement, d’équipement) et l’activité (nombre de mesures ou de journées). L’activité des services est mesurée différemment selon le type de mesure : Elle est mesurée en nombre d’actes (ou nombre de mesures terminées) pour les mesures de réparation pénale, pour les enquêtes sociales et, depuis 2006, pour les mesures d’investigation et orientation éducative dans le secteur associatif (ce qui explique la rupture en terme de coût). Elle est mesurée en nombre de journées de prise en charge pour les mesures de milieu ouvert (secteur public) ou les mesures de placement (secteur public et secteur associatif). Le nombre de journées est le nombre de jours s’écoulant entre la date de début de prise en charge et la date de fin de prise en charge. 1) Méthode de calcul des dépenses complètes a – secteur public
 
@@ -5609,20 +5452,12 @@ Dans le cadre du PAP 2007, l’action 03 «aide aux victimes» s’appuie sur un
 <!-- tableau id=p193-t245 pages=193 -->
 INDICATEUR 5.1 : Indice de satisfaction des victimes d’infractions.
 
-| Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation |
-| --- | --- | --- | --- | --- | --- |
-| % |  |  |  |  | 56 |
-| % |  |  |  |  | 45 |
-| % |  |  |  |  | 35 |
+|  | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | Cible PAP 2006 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| % de victimes se déclarant satisfaites des délais de traitement de leur dossier | % |  |  |  |  | 56 |  |
+| % de victimes se déclarant satisfaites des modalités de recouvrement de l’indemnisation | % |  |  |  |  | 45 |  |
+| % de victimes se déclarant satisfaites du suivi de l’exécution des indemnisations par l’institution judiciaire | % |  |  |  |  | 35 |  |
 <!-- /tableau -->
-
-Cible PAP 2006
-
-% de victimes se déclarant satisfaites des délais de traitement de leur dossier
-
-% de victimes se déclarant satisfaites des modalités de recouvrement de l’indemnisation
-
-% de victimes se déclarant satisfaites du suivi de l’exécution des indemnisations par l’institution judiciaire
 
 Commentaires techniques : Le Ministère de la Justice a décidé en novembre 2004 de lancer un programme d’enquête de suivi auprès de personnes majeures, victimes d’un délit ayant reçu une réponse pénale en 2005. Cette enquête a visé à répondre à deux objectifs : vérifier la compréhension des procédures par les justiciables pour repérer les points à améliorer, et connaître l’effectivité des décisions de justice. Conçu en interne au sein d’un groupe de travail inter-direction, ce questionnaire a été soumis au Conseil National des Barreaux et à l’INAVEM qui ont pu l’amender, et a été testé auprès d’un échantillon de victimes d’infraction(s) pénales en novembre 2005. L’enquête a eu lieu en mars et avril 2006, elle a été confiée à l’institut TNS SOFRES : 5 000 entretiens téléphoniques complets d’une durée d’environ 15 minutes ont été réalisés sur la base de ce questionnaire. Les personnes interrogées sont des victimes d’infraction(s) pénale(s) qui, au cours du second semestre 2005, ont obtenu une réponse pénale (jugement ou alternative aux poursuites). Une nouvelle enquête étendue à l’ensemble des TGI est en cours de déroulement actuellement, à partir du même questionnaire. Par la suite il est prévu d’en réaliser une tous les deux ans afin de disposer d’évaluations chiffrées pertinentes dans la durée. Cette enquête, à laquelle plus de 83 % des personnes interrogées ont accepté de répondre, fait ressortir que 46,4 % des victimes estiment avoir été aidées par l’association d’aide aux victimes contactée dans leurs démarches auprès de l’institution judiciaire, et que 40,7 % des victimes déclarent avoir obtenu de l’association contactée une aide leur permettant de réunir les documents nécessaires pour formuler une demande en dommages et intérêts. Concernant les sous-indicateurs définis lors de la prévision 2006, les principales tendances suivantes peuvent être dégagées :
 

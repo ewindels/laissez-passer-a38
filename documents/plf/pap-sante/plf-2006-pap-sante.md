@@ -727,16 +727,11 @@ Cet objectif porte sur la capacité de l’administration à préparer et diffus
 <!-- tableau id=p022-t342 pages=22 -->
 Indicateur n° 1 : Nombre et pourcentage de textes d’application publiés rapporté au nombre total de textes à publier.
 
-| Unités | 2003 › Réalisation › Non | 2004 › Prévision › Non | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2006 › cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| nombre | disponible | disponible | 19 | 30 | 50 | 50 |
-|  | Non | Non |  |  |  |  |
-| % | disponible | disponible | 10 | 16 | 30 | 30 |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2006 › cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Nombre de textes publiés. | nombre | Non disponible | Non disponible | 19 | 30 | 50 | 50 |
+| % de textes publiés. | % | Non disponible | Non disponible | 10 | 16 | 30 | 30 |
 <!-- /tableau -->
-
-Nombre de textes publiés.
-
-% de textes publiés.
 
 Précisions méthodologiques : En 2004, deux lois majeures ont augmenté la quantité de textes à produire de 90 unités. Chaque année de nouveaux textes, de complexités inégales, sont à rédiger rendant illusoire de fixer une cible à une échéance supérieure à l’année à venir. L’indicateur reflète la capacité d’adaptation de l’administration dans son travail normatif, travail majeur et en forte évolution.
 
@@ -795,15 +790,11 @@ L’indicateur proposé vise à suivre le délai moyen de traitement et d’anal
 <!-- tableau id=p023-t514 pages=23 -->
 Indicateur n° 1 : Délai moyen de traitement des certificats de décès
 
-| Unités | 2003 › Réalisation › Non | 2004 › Prévision › Non | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| jours | disponible | disponible | 90 | 90 | 75 | 30 |
-| An ou mois | Non disponible | Non disponible | 3 ans | 3 ans | 2,5 ans | 11 mois |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 › cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Délai moyen de transmission des certificats de décès | jours | Non disponible | Non disponible | 90 | 90 | 75 | 30 |
+| Délai moyen de traitement et d’analyse des certificats de décès | An ou mois | Non disponible | Non disponible | 3 ans | 3 ans | 2,5 ans | 11 mois |
 <!-- /tableau -->
-
-Délai moyen de transmission des certificats de décès
-
-Délai moyen de traitement et d’analyse des certificats de décès
 
 La stratégie d’action retenue consiste à :
 
@@ -973,16 +964,11 @@ Les chiffres 2000 résultent du dernier baromètre santé. La valeur de l’indi
 <!-- tableau id=p027-t097 pages=27 -->
 Indicateur n° 2 : Pourcentage des jeunes de 18 à 24 ans ayant utilisé un préservatif lors de leur dernier rapport.
 
-| Unités | 2003 › Réalisation › Non | 2004 › Prévision › Non | 2004 › Réalisation › Non | 2005 › Prévision | 2006 › Prévision | 2009 cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| % | disponible | disponible | disponible | 59 | 59,5 | 61 |
-|  | Non | Non | Non |  |  |  |
-| % | disponible | disponible | disponible | 48 | 49 | 52 |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2009 › cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Hommes | % | Non disponible | Non disponible | Non disponible | 59 | 59,5 | 61 |
+| Femmes | % | Non disponible | Non disponible | Non disponible | 48 | 49 | 52 |
 <!-- /tableau -->
-
-Hommes
-
-Femmes
 
 ###### Précisions méthodologiques :
 
@@ -3117,12 +3103,12 @@ Afin de mesurer l’atteinte de cet objectif, a été retenu un indicateur qui p
 <!-- tableau id=p077-t472 pages=77 -->
 Indicateur n° 1 : Prise en compte des objectifs opérationnels du plan gouvernemental dans les stratégies de chaque ministère et de leurs services déconcentrés à travers la mise en oeuvre des instructions nationales
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| % |  |  | 4 | 15 | 30 | 60 |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Nombre d’objectifs mis en oeuvre comparé au nombre total d’objectifs du plan | % |  |  | 4 | 15 | 30 | 60 |
 <!-- /tableau -->
 
-Nombre d’objectifs mis en oeuvre comparé au nombre total d’objectifs du plan Précisions méthodologiques :
+Précisions méthodologiques :
 
 Sources des données : relevés de décision du comité interministériel, rapports annuels des programmes des ministères, comptes rendus des comités de pilotages interministériels. Collecte des objectifs opérationnels du plan et mise en forme des tableaux de bord réalisés par la MILDT avec l’ensemble des ministères et l’aide de l’OFDT.
 
@@ -3149,13 +3135,13 @@ Cet objectif s’accompagne d’un ensemble de deux indicateurs, qui rend compte
 <!-- tableau id=p078-t180 pages=78 -->
 Indicateur n° 1 : Degré d’articulation du plan quinquennal et des plans territoriaux avec les autres dispositifs nationaux et locaux (santé publique, prévention de la délinquance, sécurité routière, contrats de plan, politique de la ville…)
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| nombre |  |  |  |  | 4 | 9 |
-| nombre |  |  |  |  | 252 | 505 |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Nombre de coopérations formalisées au niveau national avec les principaux plans nationaux entrant dans le champ. | nombre |  |  |  |  | 4 | 9 |
+| Nombre de coopérations formalisées au niveau local avec les principaux plans territoriaux entrant dans le champ | nombre |  |  |  |  | 252 | 505 |
 <!-- /tableau -->
 
-Nombre de coopérations formalisées au niveau national avec les principaux plans nationaux entrant dans le champ. Nombre de coopérations formalisées au niveau local avec les principaux plans territoriaux entrant dans le champ Précisions méthodologiques :
+Précisions méthodologiques :
 
 Chaque année en fonction du nombre de plans (au sens large) existants nationaux et locaux.
 
@@ -3180,15 +3166,15 @@ Sources des données : rapport d’activité des chefs de projet.
 <!-- tableau id=p078-t535 pages=78 -->
 Indicateur n° 2 : Effet levier des financements MILDT : capacité de la MILDT à susciter des financements additionnels
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| % |  |  |  | 30 | 50 | 60 |
-| % |  |  |  | 20 | 20 | 30 |
-| % |  |  |  | 10 | 25 | 25 |
-| % |  |  |  | 0 | 5 | 5 |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Part des crédits hors MILDT dans le financement des plans territoriaux MILDT (total) | % |  |  |  | 30 | 50 | 60 |
+| dont crédits d’autres programmes | % |  |  |  | 20 | 20 | 30 |
+| dont crédits d’autres partenaires publics | % |  |  |  | 10 | 25 | 25 |
+| dont crédits de partenaires privés | % |  |  |  | 0 | 5 | 5 |
 <!-- /tableau -->
 
-Part des crédits hors MILDT dans le financement des plans territoriaux MILDT (total) dont crédits d’autres programmes dont crédits d’autres partenaires publics dont crédits de partenaires privés Précisions méthodologiques : les plans territoriaux étant en cours d’élaboration en 2005, les prévisions 2005 et 2006 sont renseignées avec fragilité
+Précisions méthodologiques : les plans territoriaux étant en cours d’élaboration en 2005, les prévisions 2005 et 2006 sont renseignées avec fragilité
 
 Sources des données : Rapport d’activité des chefs de projet.
 
@@ -3246,12 +3232,10 @@ Afin de mesurer l’atteinte de cet objectif a été retenu un indicateur qui pe
 <!-- tableau id=p079-t713 pages=79 -->
 Indicateur n° 1 : Nombre de reprises de dispositifs expérimentaux jugés pertinents par d’autres administrations et partenaires
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| nombre |  |  |  | 2 | 3 | 6 |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Nombre de dispositifs repris | nombre |  |  |  | 2 | 3 | 6 |
 <!-- /tableau -->
-
-Nombre de dispositifs repris
 
 <!-- p. 80 -->
 <!-- entete-page: PLF 2006 Programme 136 : Drogue et toxicomanie -->
@@ -3316,12 +3300,12 @@ Afin d’améliorer les résultats attendus des actions d’assistance technique
 <!-- tableau id=p081-t164 pages=81 -->
 Indicateur n° 1 : Pertinence des actions coordonnées d’assistance technique dans les zones géographiques prioritaires
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| % |  |  |  | 10 | 20 | 50 |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Taux de reprise de projets coordonnés mis en place dans les zones prioritaires, par les Etats ou les organismes internationaux | % |  |  |  | 10 | 20 | 50 |
 <!-- /tableau -->
 
-Taux de reprise de projets coordonnés mis en place dans les zones prioritaires, par les Etats ou les organismes internationaux Précisions méthodologiques : zones prioritaires en 2005 : Etats de la CEI, Afrique, Amérique latine, Etats de la Caraïbe
+Précisions méthodologiques : zones prioritaires en 2005 : Etats de la CEI, Afrique, Amérique latine, Etats de la Caraïbe
 
 ###### Sources des données : Ministère des Affaires Etrangères, Ministère de l’Intérieur., direction des douanes, direction de la gendarmerie, CIFAD, chefs de projet de régions frontalières
 

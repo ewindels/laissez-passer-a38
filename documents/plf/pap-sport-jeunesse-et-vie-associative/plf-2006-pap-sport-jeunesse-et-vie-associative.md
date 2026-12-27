@@ -606,13 +606,13 @@ Deux indicateurs d’efficience sont associés à cet objectif :
 <!-- tableau id=p021-t658 pages=21 -->
 Indicateur n° 1 : Nombre de fédérations sportives présentant une situation financière fragile ou dégradée
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| nombre | 7 |  | 9 | 9 | 8 | 7 |
-| nombre | 9 |  | 7 | 6 | 6 | 5 |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Situation financière fragile | nombre | 7 |  | 9 | 9 | 8 | 7 |
+| Situation financière dégradée | nombre | 9 |  | 7 | 6 | 6 | 5 |
 <!-- /tableau -->
 
-Situation financière fragile Situation financière dégradée Précisions méthodologiques :
+Précisions méthodologiques :
 
 La rigueur financière des fédérations sportives est appréciée à travers le ratio total des fonds propres / total de l’actif net :
 
@@ -677,12 +677,12 @@ Un indicateur mesurant la part des montants affectés à des actions en directio
 <!-- tableau id=p023-t097 pages=23 -->
 Indicateur n° 1 : Nombre de licences féminines / Nombre total de licences délivrées par les fédérations sportives.
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| % | 33,9 | 34,1 | 34,2 | 34,4 | 34,6 | 34,8 |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Ratio licences féminines/nombre total de licences | % | 33,9 | 34,1 | 34,2 | 34,4 | 34,6 | 34,8 |
 <!-- /tableau -->
 
-Ratio licences féminines/nombre total de licences Précisions méthodologiques :
+Précisions méthodologiques :
 
 Pour le chiffre indiqué en 2004 - Réalisation : il s’agit d’une estimation. Sources des données : Ces données sont obtenues à partir d’une enquête annuelle effectuée par le ministère chargé des sports auprès des fédérations sportives. Les données transmises par les fédérations sont contrôlées par la mission statistique et bases de données du ministère au niveau de leur cohérence interne et de leur évolution. Les chiffres indiqués regroupent les licences stricto sensu et les autres titres de participation délivrés, par exemple, pour une pratique sportive occasionnelle. Les données de l’année n sont en général disponibles au mois de septembre de l’année n+1. Les prévisions et valeur cible résultent d’une extrapolation du taux de croissance (+0,2 point) constaté pour cette donnée au cours des dernières années.
 
@@ -691,14 +691,14 @@ Pour le chiffre indiqué en 2004 - Réalisation : il s’agit d’une estimation
 <!-- tableau id=p023-t348 pages=23 -->
 Indicateur n° 2 : Montants affectés par le MJSVA à des actions en direction des « publics cibles » rapportés au montant total des aides attribuées par le ministère.
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| % | 1,57 |  | 3,45 | 3,49 | 3,54 | 3,6 |
-| % | 1,93 |  | 2,96 | 3,00 | 3,04 | 3,1 |
-| % |  |  | 12,27 | 12,43 | 12,59 | 12,9 |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Moyens financiers consacrés à des actions en direction des personnes handicapées / total des moyens mobilisés | % | 1,57 |  | 3,45 | 3,49 | 3,54 | 3,6 |
+| Moyens financiers consacrés à des actions en direction des jeunes filles et des femmes / total des moyens mobilisés | % | 1,93 |  | 2,96 | 3,00 | 3,04 | 3,1 |
+| Moyens financiers consacrés à des actions en direction des publics socialement défavorisés / total des moyens mobilisés | % |  |  | 12,27 | 12,43 | 12,59 | 12,9 |
 <!-- /tableau -->
 
-Moyens financiers consacrés à des actions en direction des personnes handicapées / total des moyens mobilisés Moyens financiers consacrés à des actions en direction des jeunes filles et des femmes / total des moyens mobilisés Moyens financiers consacrés à des actions en direction des publics socialement défavorisés / total des moyens mobilisés Précisions méthodologiques :
+Précisions méthodologiques :
 
 Sources des données : Données extraites du système d’information du ministère mis en place courant 2003, prenant son sens après clôture de la gestion : les données de l’année n, concernant les projets locaux financés tant sur crédits budgétaires que sur le Fonds national pour le développement du sport (FNDS) et le futur Centre national pour le développement du sport (CNDS), sont disponibles en juin de l’année n + 1. Une enquête spécifique a été lancée début 2005 auprès des services déconcentrés du MJSVA pour connaître plus tôt les réalisations 2004.
 
@@ -809,13 +809,13 @@ Un indicateur de résultat est associé à cet objectif concernant l’évolutio
 <!-- tableau id=p026-t228 pages=26 -->
 Indicateur n° 1 : Rang sportif de la France
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
-| --- | --- | --- | --- | --- | --- | --- |
-|  |  |  | 6 | 6 | 6 | 6 |
-|  | 7 |  | 7 | 6 | 6 | 6 |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Apprécié à partir des résultats des finalistes aux Jeux olympiques |  |  |  | 6 | 6 | 6 | 6 |
+| Apprécié à partir des résultats mondiaux d’un panel de fédérations |  | 7 |  | 7 | 6 | 6 | 6 |
 <!-- /tableau -->
 
-Apprécié à partir des résultats des finalistes aux Jeux olympiques Apprécié à partir des résultats mondiaux d’un panel de fédérations Précisions méthodologiques :
+Précisions méthodologiques :
 
 Le rang aux Jeux olympiques est établi sur la base de l’indice PO (huit points au premier, … un point au huitième) plus représentatif que le rang établi sur le nombre de médailles d’or ou du total de médailles. Des difficultés sont apparues pour étendre ce concept à tous les sports reconnus de haut niveau. C’est pourquoi, une estimation du rang sportif de la France est faite sur la base d’un échantillon de 25 fédérations. Les prévisions et valeurs cibles sont établies sur la base d’un maintien du rang sportif de la France aux Jeux olympiques. Pour mémoire, sur la base de l’indice PO, la France était classée 5ème en 1992 et 1996 et 6ème en 2000 et 2004.
 
@@ -828,13 +828,13 @@ Le désir d’obtenir des résultats sportifs au plus haut niveau peut parfois c
 <!-- tableau id=p026-t591 pages=26 -->
 Indicateur n° 1 : Nombre de sportifs de haut niveau ou « espoirs » ayant satisfait aux obligations de suivi médical au cours de l’année rapporté au nombre total de sportifs de haut niveau ou espoirs
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| % | 42 |  | 53 | 77 | 90 | 100 |
-| % |  |  | 35 | 70 | 78 | 100 |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Nombre de sportifs de haut niveau ayant bénéficié d’un suivi médical complet / nombre de sportifs de haut niveau sur la liste du ministère | % | 42 |  | 53 | 77 | 90 | 100 |
+| Nombre de sportifs « espoirs » ayant bénéficié d’un suivi médical complet / nombre de sportifs « espoirs » sur la liste du ministère | % |  |  | 35 | 70 | 78 | 100 |
 <!-- /tableau -->
 
-Nombre de sportifs de haut niveau ayant bénéficié d’un suivi médical complet / nombre de sportifs de haut niveau sur la liste du ministère Nombre de sportifs « espoirs » ayant bénéficié d’un suivi médical complet / nombre de sportifs « espoirs »  sur la liste du ministère Précisions méthodologiques :
+Précisions méthodologiques :
 
 Le nombre de sportifs de haut niveau est celui des inscrits sur la liste arrêtée par le ministre chargé des sports. A  compter de 2004, le suivi est étendu progressivement aux espoirs inscrits dans les filières d’accès au sport de haut niveau. Compte tenu des décalages temporels entre la proposition (par la fédération) et la décision (par le ministre) d’inscription, le nombre de sportifs bénéficiant d’un suivi médical peut être plus important que le nombre de sportifs inscrits. Par ailleurs, certaines fédérations n’inscrivent pas autant de sportifs de haut niveau que le quota qui leur est alloué par le ministre.
 
@@ -869,14 +869,14 @@ Les pourcentages fournis doivent être interprétés au regard de la mise en œu
 <!-- tableau id=p027-t555 pages=27 -->
 Indicateur n° 1 : Nombre de sportif(ve)s déclaré(e)s positif(ve)s aux contrôles antidopage / nombre de sportif(ve)s contrôlé(e)s
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| % | 7,3 |  | 6,3 | 5,3 | 4,3 | 3,0 |
-| % | 1,3 |  | 0,5 | 0,8 | 1,0 | 1,5 |
-| % | 6,3 |  | 4,8 | 4,2 | 3,3 | 2,6 |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Nombre de cas positifs à l’occasion de contrôles en compétition / nombre de contrôles en compétition | % | 7,3 |  | 6,3 | 5,3 | 4,3 | 3,0 |
+| Nombre de cas positifs à l’occasion de contrôles hors compétition / nombre de contrôles hors compétition | % | 1,3 |  | 0,5 | 0,8 | 1,0 | 1,5 |
+| Nombre total de cas positifs / nombre total de contrôles | % | 6,3 |  | 4,8 | 4,2 | 3,3 | 2,6 |
 <!-- /tableau -->
 
-Nombre de cas positifs à l’occasion de contrôles en compétition / nombre de contrôles en compétition Nombre de cas positifs à l’occasion de contrôles hors compétition / nombre de contrôles hors compétition Nombre total de cas positifs / nombre total de contrôles Précisions méthodologiques :
+Précisions méthodologiques :
 
 Les données distinguent les contrôles effectués en compétition (6.484 en 2004 soit 73% des contrôles) des contrôles hors compétition (2.431 en 2004 soit 27% des contrôles).
 
@@ -893,13 +893,13 @@ Le projet de loi présenté au Parlement en 2005 relatif à la lutte contre le d
 <!-- tableau id=p028-t097 pages=28 -->
 Indicateur n° 2 : Contrôle des établissements d’activités physiques et sportives (EAPS)
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| % | 12,73 |  | 12,93 | 15 | 18 | 25 |
-| % | 47,87 |  | 52,85 | 50 | 50 | 50 |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Nombre d’établissements contrôlés/ nombre d’établissements déclarés (assujettis au contrôle) | % | 12,73 |  | 12,93 | 15 | 18 | 25 |
+| Nombre d’établissements ayant donné lieu à des observations/nombre d’établissements contrôlés | % | 47,87 |  | 52,85 | 50 | 50 | 50 |
 <!-- /tableau -->
 
-Nombre d’établissements contrôlés/ nombre d’établissements déclarés (assujettis au contrôle) Nombre d’établissements ayant donné lieu à des observations/nombre d’établissements contrôlés Précisions méthodologiques :
+Précisions méthodologiques :
 
 Source des données : les données résultent d’une enquête spécifique réalisée auprès des services déconcentrés du ministère début 2005 (95% de réponses).
 
@@ -946,13 +946,13 @@ En ce qui concerne la fixation de la cible (90%), il est souligné que la valeur
 <!-- tableau id=p029-t097 pages=29 -->
 Indicateur n° 2 : Qualification et insertion professionnelle des sportif(ve)s de haut niveau
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| % | 83,3 | 87 | 82,9 | 83,4 | 84 | 85 |
-| % | 81,2 |  | 86,7 | 89 | 90 | 90 |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Taux de réussite des sportifs de haut niveau dans leur projet scolaire ou professionnel notamment par le biais des filières mises en place par le ministère chargé des sports | % | 83,3 | 87 | 82,9 | 83,4 | 84 | 85 |
+| Pourcentage d’ancien(ne)s sportif(ve)s de haut niveau en situation d’insertion professionnelle deux ans après leur sortie des listes de sportifs de haut niveau | % | 81,2 |  | 86,7 | 89 | 90 | 90 |
 <!-- /tableau -->
 
-Taux de réussite des sportifs de haut niveau dans leur projet scolaire ou professionnel notamment par le biais des filières mises en place par le ministère chargé des sports Pourcentage d’ancien(ne)s sportif(ve)s de haut niveau en situation d’insertion professionnelle deux ans après leur sortie des listes de sportifs de haut niveau Précisions méthodologiques :
+Précisions méthodologiques :
 
 ###### Sous indicateur n°1. Taux de réussite des sportifs de haut niveau dans leur projet scolaire ou professionnel notamment par le biais des filières mises en place par le ministère chargé des sports
 
@@ -2233,13 +2233,13 @@ Le développement de la vie associative et des autres formes de l’économie so
 <!-- tableau id=p062-t364 pages=62 -->
 Indicateur n° 1 : qualité de service rendu.
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2009 cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| % |  |  |  |  | 60 | 85 |
-| % |  |  |  |  | 60 | 85 |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2009 cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Proportion des usagers institutionnels satisfaits des informations délivrées relatives à la vie associative. | % |  |  |  |  | 60 | 85 |
+| Proportion des usagers institutionnels satisfaits des informations délivrées relatives aux autres formes de l’économie sociale et solidaire. | % |  |  |  |  | 60 | 85 |
 <!-- /tableau -->
 
-Proportion des usagers institutionnels satisfaits des informations délivrées relatives à la vie associative. Proportion des usagers institutionnels satisfaits des informations délivrées relatives aux autres formes de l’économie sociale et solidaire. Précisions méthodologiques :
+Précisions méthodologiques :
 
 ###### Les informations seront tirées d’une enquête annuelle réalisée auprès des usagers institutionnels locaux (élus, CCI, CM, patronat, syndicats, fédérations,….)
 
@@ -2332,12 +2332,12 @@ Il s’agit aussi de mesurer l’impact réel de l’intervention de l’Etat su
 <!-- tableau id=p064-t389 pages=64 -->
 Indicateur n° 1 : Pourcentage de crédits dévolus aux communes éligibles à la Dotation de solidarité urbaine (DSU) ou à la Dotation de solidarité rurale (DSR-1) par rapport à l’enveloppe budgétaire totale (à enveloppe budgétaire constante).
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2009 cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| % | 47,4 |  | 50 | 60 | 70 | 100 |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2009 cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Pourcentage des crédits attribués aux communes en DSU ou en DSR-1 par rapport à la dotation totale | % | 47,4 |  | 50 | 60 | 70 | 100 |
 <!-- /tableau -->
 
-Pourcentage des crédits attribués aux communes en DSU ou en DSR-1 par rapport à la dotation totale Précisions méthodologiques :
+Précisions méthodologiques :
 
 L’enveloppe budgétaire totale à laquelle il est fait référence dans l’indicateur est l’enveloppe consacrée aux projets éducatifs locaux sur le programme jeunesse et vie associative.
 
@@ -2346,12 +2346,12 @@ L’enveloppe budgétaire totale à laquelle il est fait référence dans l’in
 <!-- tableau id=p064-t559 pages=64 -->
 Indicateur n° 2 : Nombre de jeunes (11-17 ans) pratiquant au moins une activité régulière dans les territoires éligibles à la DSU et/ou à la DSR-1 par rapport au nombre de jeunes de la même tranche d’âge habitant ces mêmes territoires.
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| % | 41,3 |  | 45 | 50 | 55 | 75 |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Pourcentage de jeunes pratiquant régulièrement une activité en rapport avec le nombre de jeunes du même âge pouvant potentiellement pratiquer une activité. | % | 41,3 |  | 45 | 50 | 55 | 75 |
 <!-- /tableau -->
 
-Pourcentage de jeunes pratiquant régulièrement une activité en rapport avec le nombre de jeunes du même âge pouvant potentiellement pratiquer une activité. Précisions méthodologiques :
+Précisions méthodologiques :
 
 En 2003, 1 294 contrats éducatifs locaux ont été appliqués dans les communes éligibles à la dotation de solidarité rurale (DSR-1) et 415 dans les communes éligibles à la dotation de solidarité urbaine (DSU).
 
@@ -2404,12 +2404,10 @@ L’objectif est de rechercher une répartition plus équilibrée des postes sur
 <!-- tableau id=p065-t688 pages=65 -->
 Indicateur n° 1 : Nombre de départements ayant une dotation en postes FONJEP comprise entre 80% et 120% d’une dotation théorique de postes FONJEP calculée en fonction de critères démographiques corrigés par les critères d’attribution de la DSR et de la DSU.
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| Nombre | 45 |  | 45 | 51 | 56 | 75 |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Nombre de départements compris dans la fourchette (80% à 120% de la dotation théorique). | Nombre | 45 |  | 45 | 51 | 56 | 75 |
 <!-- /tableau -->
-
-Nombre de départements compris dans la fourchette (80% à 120% de la dotation théorique).
 
 <!-- p. 66 -->
 <!-- entete-page: PLF 2006 Programme 163 : Jeunesse et vie associative -->
@@ -2444,13 +2442,13 @@ L’indicateur n°2 évalue la qualité des accueils de mineurs contrôlés par 
 <!-- tableau id=p066-t472 pages=66 -->
 Indicateur n° 1 : Nombre de contrôles / nombre d’accueils déclarés.
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| % |  |  | 20,5 | 21 | 22 | 25 |
-| % |  |  | 17,4 | 18 | 19 | 20 |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Lors des séjours avec hébergement | % |  |  | 20,5 | 21 | 22 | 25 |
+| Lors des séjours sans hébergement | % |  |  | 17,4 | 18 | 19 | 20 |
 <!-- /tableau -->
 
-Lors des séjours avec hébergement Lors des séjours sans hébergement Précisions méthodologiques :
+Précisions méthodologiques :
 
 La réglementation actuelle définit les séjours avec hébergement comme étant des accueils d’au moins 12 mineurs et pour une période de 7 jours au plus.
 
@@ -3817,13 +3815,13 @@ L’indicateur permettra de mesurer ce recentrage sur le cœur de métier des ce
 <!-- tableau id=p098-t245 pages=98 -->
 Indicateur n° 1 : Nombre de CREPS certifiés ISO 9001 / nombre de CREPS.
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| % | 0 | 4,17 | 0 | 21 | 42 | 100 |
-|  | 0 | 1 | 0 | 3 | 6 | 24 |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Pourcentage | % | 0 | 4,17 | 0 | 21 | 42 | 100 |
+| Nombre |  | 0 | 1 | 0 | 3 | 6 | 24 |
 <!-- /tableau -->
 
-Pourcentage Nombre Précisions méthodologiques :
+Précisions méthodologiques :
 
 L’indicateur permet de mesurer la qualité des prestations des CREPS. La démarche a été engagée en 2003 par 11 établissements publics nationaux (EPN) du ministère de la jeunesse, des sports et de la vie associative volontaires dont 3 écoles (ENE, ENSA, ENV) et l’INSEP. Depuis, 4 autres CREPS les ont rejoints sur la base du volontariat. L’objectif final est que tous les EPN du ministère de la jeunesse, des sports et de la vie associative soient certifiés d’ici 2010 (dont les 24 CREPS, ce qui correspond à la valeur cible de 100%).
 
@@ -3836,13 +3834,13 @@ La certification ISO est la procédure par laquelle une tierce partie donne une 
 <!-- tableau id=p098-t493 pages=98 -->
 Indicateur n° 2 : Pourcentage de CREPS pour lesquels le taux de ressources propres est supérieur ou égal à 50 %.
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| % | 72,7 | 81,8 | 86,3 | 86,3 | 90,9 | 100 |
-|  | 16 | 18 | 19 | 19 | 20 | 22 |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Pourcentage | % | 72,7 | 81,8 | 86,3 | 86,3 | 90,9 | 100 |
+| Nombre |  | 16 | 18 | 19 | 19 | 20 | 22 |
 <!-- /tableau -->
 
-Pourcentage Nombre Précisions méthodologiques :
+Précisions méthodologiques :
 
 Les données sont obtenues à partir des budgets primitifs et des comptes financiers des CREPS dont la comptabilité permet de distinguer les subventions versées par l’administration de tutelle de leurs ressources propres (RP) qui couvrent à la fois le produit de leurs ventes directes et les subventions reçues des collectivités territoriales. Ne sont pas pris en compte les dépenses de personnels de l’Etat et les investissements financés directement par l’Etat.
 

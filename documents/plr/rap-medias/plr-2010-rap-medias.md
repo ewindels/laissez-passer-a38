@@ -2204,25 +2204,11 @@ Au moment du calcul de l’indicateur sont pris en compte les objectifs réalis�
 <!-- tableau id=p082-t435 pages=82 -->
 (du point de vue du citoyen)
 
-| Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision mi 2010 | 2010 Réalisation |
-| --- | --- | --- | --- | --- | --- |
-| % |  |  | Inconnu | 90% | 93,9% |
-| % |  |  | Inconnu | Inconnu | 30,3% |
+|  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision mi 2010 | 2010 Réalisation | 2011 Cible PAP 2010 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Information de la population à l’échelle nationale : pourcentage de la population au niveau national connaissant la date butoir de son passage au tout numérique | % |  |  | Inconnu | 90% | 93,9% | 100 |
+| Information de la population à l’échelle locale : pourcentage de la population au niveau local (située sur les zones à éteindre dans les 12 mois qui suivent) connaissant la date butoir de son passage au tout numérique | % |  |  | Inconnu | Inconnu | 30,3% | 100 |
 <!-- /tableau -->
-
-2011 Cible PAP 2010
-
-Information de la population à l’échelle
-
-100
-
-nationale : pourcentage de la population au niveau national connaissant la date butoir de son passage au tout numérique
-
-Information de la population à l’échelle
-
-100
-
-locale : pourcentage de la population au niveau local (située sur les zones à éteindre dans les 12 mois qui suivent) connaissant la date butoir de son passage au tout numérique
 
 Commentaires techniques
 

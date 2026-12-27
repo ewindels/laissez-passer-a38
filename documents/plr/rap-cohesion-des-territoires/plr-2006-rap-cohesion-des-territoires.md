@@ -1408,52 +1408,30 @@ Selon les dernières données disponibles, relatives à l’année 2005, la prog
 <!-- tableau id=p055-t590 pages=55 -->
 INDICATEUR 2.1 : évolution des chances de "réussite scolaire" des élèves des ZUS
 
-| Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation |
-| --- | --- | --- | --- | --- | --- |
-| % | 6,23 | 5,8 |  | - | 4,9 |
-| % | 3,26 | 2,9 |  | - | 2,5 |
-| points | 3,0 | 2,9 | 2,4 | 2,4 | 2,4 |
-| % | 67,20 | 68,3 |  | - | 66,7 |
-| % | 77,1 | 80,9 |  | - | 80,4 |
-| points | -9,9 | -12,6 | -7,9 | -7,9 | -13,7 |
-| % |  |  |  |  |  |
+|  | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | 2009 Cible PAP 2006 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| % d’élèves en retard de 2 ans ou plus en 6ème dans les collèges situés en ZUS (a) | % | 6,23 | 5,8 |  | - | 4,9 |  |
+| % d’élèves en retard de 2 ans ou plus en 6ème dans les collèges situés hors ZUS (b) | % | 3,26 | 2,9 |  | - | 2,5 |  |
+| écart (a)-(b) | points | 3,0 | 2,9 | 2,4 | 2,4 | 2,4 | 1,5 |
+| taux de réussite au brevet des collèges des élèves scolarisés en ZUS (a’) | % | 67,20 | 68,3 |  | - | 66,7 |  |
+| taux de réussite au brevet des collèges des élèves scolarisés hors ZUS (b’) | % | 77,1 | 80,9 |  | - | 80,4 |  |
+| écart (a’)-(b’) | points | -9,9 | -12,6 | -7,9 | -7,9 | -13,7 | -5 |
+| taux d’interruptions prématurées de scolarité dans les collèges situés en ZUS et sur lesquels intervient une ERE (a’’) | % |  |  |  |  |  |  |
 <!-- /tableau -->
-
-2009 Cible PAP 2006
-
-% d’élèves en retard de 2 ans ou plus en
-
-6ème dans les collèges situés en ZUS (a)
-
-% d’élèves en retard de 2 ans ou plus en
-
-6ème dans les collèges situés hors ZUS (b)
-
-écart (a)-(b) 1,5 taux de réussite au brevet des collèges des élèves scolarisés en ZUS (a’)
-
-taux de réussite au brevet des collèges des élèves scolarisés hors ZUS (b’)
-
-écart (a’)-(b’) -5 taux d’interruptions prématurées de scolarité dans les collèges situés en ZUS et sur lesquels intervient une ERE (a’’)
 
 <!-- p. 56 -->
 <!-- entete-page: 56 Équité sociale et territoriale et soutien Programme n° 147 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2006 -->
 
 <!-- tableau id=p056-t113 pages=56 -->
-| Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation |
-| --- | --- | --- | --- | --- | --- |
-| % |  |  |  |  |  |
-| % points points |  | -12,6 |  | -7,9 |  |
+|  | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | 2009 Cible PAP 2006 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| taux d’interruptions prématurées de scolarité dans les collèges situés en ZUS et sur lesquels n’intervient aucune ERE (b’’) | % |  |  |  |  |  |  |
+| taux d’interruptions prématurées de scolarité dans les collèges situés hors ZUS (c’’) | % |  |  |  |  |  |  |
+| écart (a’’)-(b’’) | points |  |  |  |  |  |  |
+| écart (b’’)-(c’’) | points |  | -12,6 |  | -7,9 |  |  |
 <!-- /tableau -->
 
-2009 Cible PAP 2006
-
-taux d’interruptions prématurées de scolarité dans les collèges situés en ZUS et sur lesquels n’intervient aucune ERE (b’’)
-
-taux d’interruptions prématurées de scolarité dans les collèges situés hors ZUS (c’’)
-
-écart (a’’)-(b’’)
-
-écart (b’’)-(c’’) Commentaires techniques : Le troisième sous indicateur a été supprimé lors de l’élaboration du PAP 2007 en raison de l’indisponibilité des données permettant  de le calculer, il n’est donc pas possible de chiffrer les réalisations. ANALYSE DES RÉSULTATS
+Commentaires techniques : Le troisième sous indicateur a été supprimé lors de l’élaboration du PAP 2007 en raison de l’indisponibilité des données permettant  de le calculer, il n’est donc pas possible de chiffrer les réalisations. ANALYSE DES RÉSULTATS
 
 Le mouvement de réduction des retards scolaires de deux ans au niveau de la 6ème se poursuit sur la dernière année scolaire (2005-2006). La réduction est, en points par rapport à l’année scolaire précédente, plus importante dans les collèges situés en ZUS que dans les autres (baisse de 0,9 point dans les ZUS contre 0,5 point ailleurs) il résulte de ces deux variations une réduction de l’indicateur d’écart de 0,5 point, en nette accélération par rapport à l’évolution antérieure et qui s’inscrit dans une tendance permettant d’atteindre sur la période 2004-2009 une division par deux de l’écart entre les ZUS et les autres quartiers (valeur cible de l’indicateur). Les résultats enregistrés au niveau de la 3ème sont par contre moins favorables pour les collèges situés en ZUS puisque le taux de réussite au brevet des collèges recule sensiblement plus qu’ailleurs par rapport à l’année scolaire précédente, contrairement à l’objectif du programme. On observe, sur les deux dernières années, une accentuation de l’écart entre les ZUS et les autres territoires au regard de ce critère. Il est beaucoup trop tôt pour que le programme de réussite éducative, en phase d’implantation progressive sur les territoires fragiles au cours de l’année 2005-2006 puisse produire des effets sur des résultats enregistrés en fin d’année au niveau du brevet d’autant plus que ce programme s’inscrit dans une perspective longue en mettant l’accent sur la prise en charge précoce des difficultés des plus jeunes enfants. Des explications sur la détérioration des performances des élèves de 3ème en ZUS à la session de juin 2006 du brevet peuvent peut-être être recherchées ailleurs, dans des facteurs conjoncturels, en contrecoup de la crise qui a affectée plus particulièrement ces quartiers et leurs adolescents au dernier trimestre 2005 ou encore dans des facteurs plus structurels avec l’accentuation des disparités spatiales de répartition des catégories sociales qui renforce la concentration des populations les plus défavorisées dans le quartiers situés en ZUS et sans doute plus encore dans les collèges qui y sont implantés. OBJECTIF n° 3 : Soutenir l’innovation, capitaliser les expériences et diffuser l’information (du point de vue du citoyen et de l’usager)
 
@@ -2294,35 +2272,20 @@ ACTION n° 02 : Accompagnement des publics en difficulté
 ## INDICATEUR 1.1 : taux d’effort brut moyen et taux d’effort net moyen des ménages en locatif (avec charges) sur trois catégories de ménages : bénéficiaires de minima sociaux, salariés et étudiants
 
 <!-- tableau id=p091-t286 pages=91 -->
-| Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation |
-| --- | --- | --- | --- | --- | --- |
-| % |  |  |  |  |  |
-| % | 17,7 | 19,5 | 20,2 | 19,5 | 21 |
-| % |  |  |  |  |  |
-| % | 25,7 | 27,4 | 27,6 | 27,4 | 27,6 |
-| % |  |  |  |  |  |
-| % | 24,8 | 25,8 | 26,3 | 25,8 | 26,5 |
+|  | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | 2009 Cible PAP 2006 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Bénéficiaires de minima sociaux : |  |  |  |  |  |  |  |
+| Taux d’effort brut moyen | % |  |  |  |  |  |  |
+| Taux d’effort net moyen | % | 17,7 | 19,5 | 20,2 | 19,5 | 21 | 20,2 |
+| Salariés : |  |  |  |  |  |  |  |
+| Taux d’effort brut moyen | % |  |  |  |  |  |  |
+| Taux d’effort net moyen | % | 25,7 | 27,4 | 27,6 | 27,4 | 27,6 | 27,6 |
+| Étudiants : |  |  |  |  |  |  |  |
+| Taux d’effort brut moyen | % |  |  |  |  |  |  |
+| Taux d’effort net moyen | % | 24,8 | 25,8 | 26,3 | 25,8 | 26,5 | 26,3 |
 <!-- /tableau -->
 
-2009 Cible PAP 2006
-
-Bénéficiaires de minima sociaux :
-
-Taux d’effort brut moyen
-
-Taux d’effort net moyen 20,2
-
-Salariés :
-
-Taux d’effort brut moyen
-
-Taux d’effort net moyen 27,6
-
-Étudiants :
-
-Taux d’effort brut moyen
-
-Taux d’effort net moyen 26,3 Commentaires techniques : Les indicateurs mesurant le taux d’effort brut pour les trois catégories de ménage ne sont pas disponibles et ont été abandonnés dans le PAP 2007. En effet, les taux d’efforts bruts ne dépendant pas des aides personnelles au logement, celles ci ayant un impact sur les seuls taux d’efforts nets, il était impossible de définir une valeur cible sur les taux d’effort bruts. Ainsi, les taux d’effort bruts ont finalement été retirés de l’indicateur de performance. S’agissant des indicateurs mesurant le taux d’effort net, l’évaluation est fiable à 100% (calculs sur cas types). A partir du PAP 2007, l’indicateur s’intitule « Taux d’effort net moyen des ménages en locatif (avec charges) sur trois catégories de ménages : bénéficiaires de minima sociaux, salariés et étudiants (dont boursiers et non boursiers) ».
+Commentaires techniques : Les indicateurs mesurant le taux d’effort brut pour les trois catégories de ménage ne sont pas disponibles et ont été abandonnés dans le PAP 2007. En effet, les taux d’efforts bruts ne dépendant pas des aides personnelles au logement, celles ci ayant un impact sur les seuls taux d’efforts nets, il était impossible de définir une valeur cible sur les taux d’effort bruts. Ainsi, les taux d’effort bruts ont finalement été retirés de l’indicateur de performance. S’agissant des indicateurs mesurant le taux d’effort net, l’évaluation est fiable à 100% (calculs sur cas types). A partir du PAP 2007, l’indicateur s’intitule « Taux d’effort net moyen des ménages en locatif (avec charges) sur trois catégories de ménages : bénéficiaires de minima sociaux, salariés et étudiants (dont boursiers et non boursiers) ».
 
 ## INDICATEUR 1.2 : part des crédits d’aides personnelles affectée à chacune de ces catégories
 

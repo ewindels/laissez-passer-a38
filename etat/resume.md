@@ -4,29 +4,29 @@
 
 ## Points
 
-- 279655 points dans 646 documents ; 223843 valeurs distinctes, dont 42910 imprimées plus d'une fois.
+- 279659 points dans 646 documents ; 223845 valeurs distinctes, dont 42910 imprimées plus d'une fois.
 - Documents lus sans aucun point : 0 ; en échec : 0.
 
 ## Anomalies
 
-61237 anomalies dans 3121 documents.
+60970 anomalies dans 3120 documents.
 
 | Détecteur | Anomalies | Documents |
 | --- | --- | --- |
 | `caractere-prive` | 160 | 68 |
 | `cascade-de-niveaux` | 473 | 260 |
 | `cellules-indiscernables` | 6 | 4 |
-| `chevron-seul` | 15908 | 2147 |
+| `chevron-seul` | 15907 | 2147 |
 | `contradiction` | 16 | 23 |
 | `donnee-en-tete` | 208 | 35 |
-| `en-tete-repete` | 26037 | 2371 |
+| `en-tete-repete` | 26030 | 2366 |
 | `hors-vocabulaire` | 60 | 9 |
 | `masse-salariale-en-texte` | 43 | 23 |
 | `montant-en-double` | 1166 | 549 |
 | `montant-illisible` | 691 | 200 |
-| `nombres-isoles` | 9327 | 1381 |
+| `nombres-isoles` | 9068 | 1315 |
 | `plusieurs-montants` | 4980 | 1194 |
-| `rangee-coupee` | 988 | 512 |
+| `rangee-coupee` | 988 | 511 |
 | `somme-des-actions` | 1 | 1 |
 | `sous-code-sans-niveau` | 191 | 61 |
 | `suivi-cp-en-grille` | 11 | 10 |

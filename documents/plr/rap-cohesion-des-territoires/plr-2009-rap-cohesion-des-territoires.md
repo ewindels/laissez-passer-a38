@@ -2528,32 +2528,12 @@ Source des données : ACSÉ, SG-CIV Explications sur la construction de l’indi
 <!-- tableau id=p091-t166 pages=91 -->
 (du point de vue de l’usager)
 
-| Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision mi 2009 | 2009 Réalisation |
-| --- | --- | --- | --- | --- | --- |
-| % | 34 |  | 15 | 17 | 22 |
-| % | 96 |  | 96 |  |  |
-| % | 24 | 38 | 14 | 20 | 38 |
+|  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision mi 2009 | 2009 Réalisation | 2010 Cible PAP 2009 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Evolution de la diffusion par la DIV d’informations par NTIC | % | 34 |  | 15 | 17 | 22 | 12 |
+| Indice de satisfaction des utilisateurs des informations diffusées par l’INTERNET de la DIV | % | 96 |  | 96 |  |  | 100 |
+| Evolution de la fréquentation des centres de ressources régionaux | % | 24 | 38 | 14 | 20 | 38 | 14 |
 <!-- /tableau -->
-
-2010 Cible PAP 2009
-
-Evolution de la diffusion par la DIV
-
-12
-
-d’informations par NTIC
-
-Indice de satisfaction des utilisateurs des
-
-100
-
-informations diffusées par l’INTERNET de la DIV
-
-Evolution de la fréquentation des centres
-
-14
-
-de ressources régionaux
 
 Commentaires techniques
 

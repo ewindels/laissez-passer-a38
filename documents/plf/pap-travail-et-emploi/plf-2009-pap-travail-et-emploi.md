@@ -919,39 +919,13 @@ Précisions méthodologiques : Ratio entre le total des bénéficiaires de l’o
 <!-- entete-page: 38 Accès et retour à l’emploi Programme n° 102 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2009 -->
 
 <!-- tableau id=p038-t113 pages=38 -->
-| Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision actualisée | 2009 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| % | 19,2 | 17,9 | 25 | 19 | 20 |
-| % | - | - | - | 50 | 60 |
-| % | - | - | - | 35 | 40 |
-| % | - | - | - | - | 55 |
+|  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision actualisée | 2009 Prévision | 2011 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Jeunes résidant en ZUS dans le total des entrées en CIVIS | % | 19,2 | 17,9 | 25 | 19 | 20 | 25 |
+| Jeunes non qualifiés (niveaux VI, V bis et V sans diplôme) dans le total des entrées en EPIDe | % | - | - | - | 50 | 60 | 70 |
+| Jeunes résidant en ZUS dans le total des entrées en EPIDe | % | - | - | - | 35 | 40 | 50 |
+| Jeunes non qualifiés (niveaux VI, V bis et V sans diplôme) dans le total des entrées en contrat d’autonomie | % | - | - | - | - | 55 | 60 |
 <!-- /tableau -->
-
-2011 Cible
-
-Jeunes résidant en ZUS dans le total des
-
-25
-
-entrées en CIVIS
-
-Jeunes non qualifiés (niveaux VI, V bis et
-
-70
-
-V sans diplôme) dans le total des entrées en EPIDe
-
-Jeunes résidant en ZUS dans le total des
-
-50
-
-entrées en EPIDe
-
-Jeunes non qualifiés (niveaux VI, V bis et
-
-60
-
-V sans diplôme) dans le total des entrées en contrat d’autonomie
 
 Précisions méthodologiques : Le contrat d’autonomie est orienté exclusivement vers les jeunes résidant en quartiers politique de la ville. Le ciblage des jeunes en ZUS dans les entrées ne présente donc pas d’intérêt. Ratio (nombre de jeunes de niveaux VI, V bis et V sans diplôme entrés en CIVIS, en EPIDe ou en contrat d’autonomie) / (nombre total de jeunes entrés en CIVIS, en EPIDe ou en contrat d’autonomie) Ratio (nombre de jeunes résidant en ZUS entrés en CIVIS, en EPIDe ou en contrat d’autonomie) / (nombre total de jeunes entrés en CIVIS, en EPIDe ou en contrat d’autonomie) Source des données : DARES (logiciel Parcours 3) pour le CIVIS, EPIDe / DGEFP pour l’EPIDe et DGEFP pour le contrat d’autonomie.
 

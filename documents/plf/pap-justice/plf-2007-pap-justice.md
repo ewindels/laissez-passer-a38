@@ -2071,23 +2071,13 @@ Un programme de construction d’établissements pénitentiaires est actuellemen
 <!-- tableau id=p078-t723 pages=78 -->
 INDICATEUR 2.1 : Coût de la journée de détention
 
-| Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| € | 10,58 | 11,76 | 12,31 | 13,59 |  |
-| € | 12,62 | 14,62 | 15,25 | 14,26 |  |
-| € |  |  |  |  |  |
-| € |  |  |  |  |  |
+|  | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Coût en MA en gestion publique | € | 10,58 | 11,76 | 12,31 | 13,59 |  |  |
+| Coût en EP pour peine en gestion publique | € | 12,62 | 14,62 | 15,25 | 14,26 |  |  |
+| Coût en MA en gestion mixte | € |  |  |  |  |  |  |
+| Coût en EP pour peine en gestion mixte | € |  |  |  |  |  |  |
 <!-- /tableau -->
-
-Cible
-
-Coût en MA en gestion publique
-
-Coût en EP pour peine en gestion publique
-
-Coût en MA en gestion mixte
-
-Coût en EP pour peine en gestion mixte
 
 <!-- p. 79 -->
 <!-- entete-page: PLF 2007 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 107 Administration pénitentiaire 79 -->
@@ -3222,41 +3212,15 @@ Cet indicateur décrit  la proportion des places en quartiers mineurs où s’ex
 <!-- tableau id=p118-t298 pages=118 -->
 INDICATEUR 1.2 : Délais de prise en charge (secteur public)
 
-| Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| jours | 21.16 | 19.10 | 22.6 | 17.3 | 12 |
-| jours | 21.85 | 13.91 | 19.13 | 15.57 | 12 |
-| jours | 15.94 | 15.44 | 16.60 | 14.3 | 12 |
-| jours | 28.26 | 18.74 | 24.35 | 18.18 | 12 |
-| jours | 1.4 | 0.42 | 0.79 | 1 | 1 |
-| jours | 1.32 | 0.67 | 1.32 | 1 | 1 |
+|  | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2007 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Mesures d’investigation civil (délais imputables aux services PJJ) | jours | 21.16 | 19.10 | 22.6 | 17.3 | 12 | 12 |
+| Mesures d’investigation pénal (délais imputables aux services PJJ) | jours | 21.85 | 13.91 | 19.13 | 15.57 | 12 | 12 |
+| Mesures de milieu ouvert civil (délais imputables aux services PJJ) | jours | 15.94 | 15.44 | 16.60 | 14.3 | 12 | 12 |
+| Délais de milieu ouvert pénal (délais imputables aux services PJJ) | jours | 28.26 | 18.74 | 24.35 | 18.18 | 12 | 12 |
+| Délais de placement civil (délais imputables aux services PJJ) | jours | 1.4 | 0.42 | 0.79 | 1 | 1 | 1 |
+| Délais de placement pénal (délais imputables aux services PJJ) | jours | 1.32 | 0.67 | 1.32 | 1 | 1 | 1 |
 <!-- /tableau -->
-
-2007 Cible
-
-Mesures d’investigation civil (délais imputables aux services PJJ)
-
-12
-
-Mesures d’investigation pénal (délais imputables aux services PJJ)
-
-12
-
-Mesures de milieu ouvert civil (délais imputables aux services PJJ)
-
-12
-
-Délais de milieu ouvert pénal (délais imputables aux services PJJ)
-
-12
-
-Délais de placement civil (délais imputables aux services PJJ)
-
-1
-
-Délais de placement pénal (délais imputables aux services PJJ)
-
-1
 
 L’indicateur décrit le délai moyen de prise en charge des mesures judiciaires par les services de la protection judiciaire de la jeunesse. Cet indicateur traduit la réactivité des services de la PJJ et son aptitude à exécuter les mesures judiciaires dans les délais prescrits. Il se justifie par des raisons pédagogiques : il convient de réduire au maximum la durée s’écoulant entre les faits à l’origine de la mesure éducative et le début de la mesure tant au pénal qu’au civil faute de quoi la  réponse éducative ne sera pas nécessairement perçue comme directement liée à ces faits. Il est également justifié par la nécessité de mettre rapidement fin à un trouble à l’ordre public (au pénal) ou à une situation de danger pour le mineur (au civil). Il vient en continuité d’un objectif concernant les tribunaux qui consiste à décrire la prise en charge d’un mineur par l’ensemble de la chaîne judiciaire. Cet indicateur est inscrit pour partie dans la loi d’orientation et de programmation pour la justice (améliorer la prise en charge en milieu ouvert) qui vise à réduire, pour fin 2007, les délais de prise en charge des mesures éducatives et des peines en secteur public de 51.9 jours à 15 jours. Il convient de souligner que ce délai optimal de quinze jours intègre le délai de notification de la décision judiciaire au service (délai entre le prononcé de la décision et sa notification au service)  qui dépend entièrement des services judiciaires. L’objectif concernant les délais strictement imputable aux services de la PJJ sera de 12 jours. En fonction des orientations nationales, les services de la PJJ ont priorisé les prises en charge de mesures ayant un fondement juridique pénal (73% des mesures de milieu ouvert en 2005) . Ceci explique la diminution des délais de prise en charge au pénal et l’effet mécanique, à moyens constants, de la légère remontée au civil. Ce même mouvement a lieu pour les mesures d’investigations. Par ailleurs, le travail sur la complémentarité entre secteurs public et associatif sur certains territoires a pu avoir pour conséquence la réorientation d’un certain nombre de mesures du secteur associatif vers le secteur public afin de limiter la suractivité du SAH, limitant ainsi une baisse significative des délais du secteur public. Cet objectif est un objectif LOPJ. Sources des données : logiciel GAME. Mode de calcul : nombre moyen de jours entre la date de notification de la décision au service PJJ secteur public (date d’arrivée du courrier au service) et la prise en charge effective par le service. Le délai est calculé pour chaque grand type de prise en charge (investigation, milieu ouvert, placement) et par fondement juridique de la mesure (civil, pénal).
 
@@ -3280,21 +3244,11 @@ L’organisation de la complémentarité des interventions des secteurs public e
 <!-- tableau id=p119-t512 pages=119 -->
 INDICATEUR 1.4 : Taux de pluridisciplinarité des services et établissements (secteur public)
 
-| Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| % | 92.27 | 89.78 | 93.55 | 94 | 94 |
-| % | 57.02 | 54.92 | 64.75 | 65 | 65 |
+|  | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2009 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Nombre de services de milieu ouvert et investigation (SP) qui comportent, au sein de leurs effectifs réels, au moins une fonction santé (physique ou psychologique) et sociale en support de la fonction éducative / Nombre total de services et établissements de MO et investigations | % | 92.27 | 89.78 | 93.55 | 94 | 94 | 95 |
+| Nombre de services et établissements de placement qui comportent, au sein de leurs effectifs réels, une fonction santé en support de la fonction éducative / Nombre total de services et établissements de placement | % | 57.02 | 54.92 | 64.75 | 65 | 65 | 70 |
 <!-- /tableau -->
-
-2009 Cible
-
-Nombre de services de milieu ouvert et investigation (SP) qui comportent, au sein de leurs effectifs réels, au moins une fonction santé (physique ou psychologique) et sociale en support de la fonction éducative / Nombre total de services et établissements de MO et investigations
-
-95
-
-Nombre de services et établissements de placement qui comportent, au sein de leurs effectifs réels, une fonction santé en support de la fonction éducative / Nombre total de services et établissements de placement
-
-70
 
 La mesure du taux de pluridisciplinarité des services et établissements du secteur public permet de s’assurer que l’efficacité de la gestion ne porte pas que sur une démarche de rationalisation mais sur la qualité de la répartition de la ressource humaine en adéquation avec les missions confiées aux services. Il s’agit dans un premier temps de se donner un objectif minimal de garantie de la pluridisciplinarité (éducateur, psychologue ou assistante sociale), ce qui n’exclut pas la prise en compte d’autres filières professionnelles qui doivent être présentes dans les équipes éducatives et dans l’ensemble des services. Cet indicateur concourt à la qualité du service rendu à l’usager en garantissant les moyens d’une prise en charge adaptée à sa situation. Les données 2005 intègrent les effectifs titulaires, contractuels et vacataires (au 31/12/2005). Les résultats de cet indicateur traduisent une amélioration sensible de la structuration des emplois. La mise en place prochaine d’une carte des emplois (répartissant les emplois existants selon les effectifs cibles) permettra de poursuivre cette démarche.
 
@@ -3333,46 +3287,16 @@ En ce domaine elle se doit d’adopter et de généraliser les méthodes et les 
 <!-- tableau id=p121-t488 pages=121 -->
 INDICATEUR 3.1 : Taux d’occupation des établissements
 
-| Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| % | 54.80 | 56.44 | 56.69 | 58.70 | 64.13 |
-| % | 50.88 | 51.90 | 57.34 | 58 | 63.66 |
-| % | 61.67 |  | 49.89 | 87.06 | 87,06 |
-| % | 63.6 | 64.87 | 63.64 | 66.16 | 69.11 |
-| % | 87 |  | 77.82 | 89.18 | 89,18 |
-| % | 55.57 | 56.68 | 67.81 | 70 | 73.33 |
-| % | 68.88 | 65 | 75.06 | 80 | 80 |
+|  | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2009 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| placement collectif classique (civil, pénal) secteur public | % | 54.80 | 56.44 | 56.69 | 58.70 | 64.13 | 75 |
+| Centre de placement immédiat (civil, pénal)secteur public | % | 50.88 | 51.90 | 57.34 | 58 | 63.66 | 75 |
+| Centre de placement immédiat (civil, pénal) SAH | % | 61.67 |  | 49.89 | 87.06 | 87,06 | 87,06 |
+| Centre éducatif renforcé (pénal uniquement) secteur public | % | 63.6 | 64.87 | 63.64 | 66.16 | 69.11 | 75 |
+| Centre éducatif renforcé (pénal uniquement) SAH | % | 87 |  | 77.82 | 89.18 | 89,18 | 89,18 |
+| Centre éducatif fermé (pénal uniquement) SP | % | 55.57 | 56.68 | 67.81 | 70 | 73.33 | 80 |
+| Centre éducatif fermé (pénal uniquement) SAH | % | 68.88 | 65 | 75.06 | 80 | 80 | 80 |
 <!-- /tableau -->
-
-2009 Cible
-
-placement collectif classique (civil, pénal) secteur public
-
-75
-
-Centre de placement immédiat (civil, pénal)secteur public
-
-75
-
-Centre de placement immédiat (civil, pénal) SAH
-
-87,06
-
-Centre éducatif renforcé (pénal uniquement) secteur public
-
-75
-
-Centre éducatif renforcé (pénal uniquement) SAH
-
-89,18
-
-Centre éducatif fermé (pénal uniquement) SP
-
-80
-
-Centre éducatif fermé (pénal uniquement) SAH
-
-80
 
 Cet indicateur décrit l’utilisation des équipements des services de la protection judiciaire de la jeunesse en matière de placement. Le taux d’occupation en journées réalisées traduit le taux de présence des jeunes dans les établissements PJJ au regard des capacités théoriques. Il ne peut atteindre 100% afin de garantir la capacité d’accueil d’urgence. Les objectifs 2005 du secteur public sont tous (à l’exception des CER) dépassés, ce à moyens constants. Cette amélioration s’inscrit dans une dynamique de réflexion sur  le dispositif hébergement. Plusieurs groupes de travail sur ce thème ont été mis en place cette année au sein de l’administration centrale. Une démarche d’optimisation des structures d’hébergement du secteur public est en cours. Elle comporte un bilan individualisé de la situation des établissements qui ont connu une sous-utilisation importante et durable afin de prendre des mesures correctives. Dans le cadre de la mise en œuvre de la LOLF, une prise en compte de la performance en fonction de la réalisation des objectifs de taux d’occupation a été introduite en 2006 pour les responsables de BOP. En effet, une modulation budgétaire liée à la réalisation de ces objectifs impactera le BOP de chaque responsable. Concernant les CER du secteur public, ces 5 établissements ont un encadrement plus limité que ceux du secteur associatif. Leur taux d’occupation reste néanmoins au niveau de 2004. Concernant les CER associatifs la baisse du taux d’occupation en 2005 est liée à la transformation d’un des quatre CPI en foyer. En enlevant la capacité d’accueil et l’activité réalisée de ce CPI on obtiendrait un réalisé de 71 % sur le même exercice au niveau national.
 
@@ -3400,45 +3324,17 @@ Les données 2005 intègrent les effectifs titulaires, contractuels et vacataire
 <!-- tableau id=p122-t585 pages=122 -->
 INDICATEUR 3.3 : Coût complet des mesures judiciaires par journée ou par acte
 
-| Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| € | 10,02 |  | 12.1 |  |  |
-| € | 15.64 | 16.17 | 16.01 | 2909.96 | 2910 |
-| € | 1692.27 | 1724.51 | 1725.13 | 1807.26 | 1893.01 |
-| € | 705.96 | 740.21 | 729.58 | 743.50 | 764.01 |
-| € | 465,38 |  | 468.9 |  |  |
-| € | 141.90 | 151.71 | 146.51 | 153.21 | 158.83 |
-| € | 656.66 |  | 657 |  |  |
-| € | 371.81 | 396.31 | 418.66 | 406.77 | 417.68 |
+|  | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2007 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Prix de journée d’une mesure de milieu ouvert, d’enquête sociale ou d’investigation et d’orientation éducative (secteur public) | € | 10,02 |  | 12.1 |  |  |  |
+| Prix de journée d’une mesure d’investigation et orientation éducative (secteur associatif habilité) | € | 15.64 | 16.17 | 16.01 | 2909.96 | 2910 | 2910 |
+| Dépense d’une mesure d’enquête sociale (secteur associatif habilité) | € | 1692.27 | 1724.51 | 1725.13 | 1807.26 | 1893.01 | 1893.01 |
+| Dépense d’une mesure de réparation (secteur associatif habilité) | € | 705.96 | 740.21 | 729.58 | 743.50 | 764.01 | 764.01 |
+| Dépense d’une journée de placement classique FAE (secteur public) | € | 465,38 |  | 468.9 |  |  |  |
+| Dépense d’une journée de placement classique MECS (secteur associatif habilité) | € | 141.90 | 151.71 | 146.51 | 153.21 | 158.83 | 158.83 |
+| Dépense d’une journée de placement CPI (secteur public) | € | 656.66 |  | 657 |  |  |  |
+| Dépense d’une journée de placement CPI (secteur associatif habilité) | € | 371.81 | 396.31 | 418.66 | 406.77 | 417.68 | 417.68 |
 <!-- /tableau -->
-
-2007 Cible
-
-Prix de journée d’une mesure de milieu ouvert, d’enquête sociale ou d’investigation et d’orientation éducative (secteur public)
-
-Prix de journée d’une mesure d’investigation et orientation éducative (secteur associatif habilité)
-
-2910
-
-Dépense d’une mesure d’enquête sociale (secteur associatif habilité)
-
-1893.01
-
-Dépense d’une mesure de réparation (secteur associatif habilité)
-
-764.01
-
-Dépense d’une journée de placement classique FAE (secteur public)
-
-Dépense d’une journée de placement classique MECS (secteur associatif habilité)
-
-158.83
-
-Dépense d’une journée de placement CPI (secteur public)
-
-Dépense d’une journée de placement CPI (secteur associatif habilité)
-
-417.68
 
 <!-- p. 123 -->
 <!-- entete-page: PLF 2007 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 182 Protection judiciaire de la jeunesse 123 -->
@@ -5356,45 +5252,17 @@ L’objectif de performance s’applique pour les textes d’initiative Chancell
 ## INDICATEUR 1.1 : Taux de publication des décrets d’application des lois.
 
 <!-- tableau id=p197-t312 pages=197 -->
-| Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| % | 44 | 45 | 31 | 50 | 60 |
-| % | 81 | 80 | 54 | 90 | 90 |
-| % | 30 | 40 | 37,5 | 50 | 60 |
-| % | 75 | 100 | 75 | 90 | 90 |
-| % | 44 | 45 | 70 | 50 | 60 |
-| % | 81 | 80 | 81 | 90 | 90 |
-| % | 30 | 40 | 50 | 50 | 60 |
-| % | 75 | 100 | 80 | 90 | 90 |
+|  | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2009 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Indicateur brut : au civil, dans le délai de six mois | % | 44 | 45 | 31 | 50 | 60 | 70 |
+| Indicateur brut : au civil, dans l’année | % | 81 | 80 | 54 | 90 | 90 | 100 |
+| Indicateur brut : au pénal, dans le délai de six mois | % | 30 | 40 | 37,5 | 50 | 60 | 60 |
+| Indicateur brut : au pénal, dans l’année | % | 75 | 100 | 75 | 90 | 90 | 100 |
+| Indicateur pondéré : au civil, dans le délais de six mois | % | 44 | 45 | 70 | 50 | 60 | 70 |
+| Indicateur pondéré : au civil, dans l’année | % | 81 | 80 | 81 | 90 | 90 | 100 |
+| Indicateur pondéré : au pénal, dans le délai de six mois | % | 30 | 40 | 50 | 50 | 60 | 70 |
+| Indicateur pondéré : au pénal, dans l’année | % | 75 | 100 | 80 | 90 | 90 | 100 |
 <!-- /tableau -->
-
-2009 Cible
-
-Indicateur brut : au civil, dans le délai de six mois
-
-70
-
-Indicateur brut : au civil, dans l’année 100
-
-Indicateur brut : au pénal, dans le délai de six mois
-
-60
-
-Indicateur brut : au pénal, dans l’année 100
-
-Indicateur pondéré : au civil, dans le délais de six mois
-
-70
-
-Indicateur pondéré : au civil, dans l’année 100
-
-Indicateur pondéré : au pénal, dans le délai de six mois
-
-70
-
-Indicateur pondéré : au pénal, dans l’année
-
-100
 
 Précisions méthodologiques : Pour chaque année de référence N, est calculé le pourcentage de décrets d’application des lois pilotées par la Chancellerie publiés l’année N et qui sont intervenus dans les 6 mois et dans les 12 mois suivant la date de publication de ces lois au journal officiel ou suivant la date d’entrée en vigueur de certaines dispositions lorsque celle-ci a été reportée à une date fixée dans la loi. L’indicateur est double. L’indicateur brut présente le nombre de décrets publiés dans les six mois et dans les douze mois suivants la publication de la loi dont il est fait application. L’indicateur pondéré affecte chaque décret retenu d’un coefficient correspondant au nombre de dispositions législatives dont il est fait application. Cette pondération permet de ne pas mettre sur le même plan des décrets dont les portées normatives respectives sont sans commune mesure. Chaque article de loi dont il est fait application dans le décret compte pour une unité de coefficient. Sources des données : Statistiques tenues par les directions normatives ; le point de départ du décompte du délai est la publication de la loi au Journal officiel. OBJECTIF n° 2 :  Assurer une réduction maximale du délai moyen d’affectation sur les postes de l’administration centrale ouverts au recrutement dans les programmes (du point de vue de l’usager)
 

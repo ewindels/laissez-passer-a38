@@ -484,39 +484,13 @@ Depuis 2009, les moyens déconcentrés du CNDS sont répartis au seul niveau ré
 <!-- tableau id=p020-t612 pages=20 -->
 (du point de vue de l’usager)
 
-| Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision mi 2012 | 2012 Réalisation |
-| --- | --- | --- | --- | --- | --- |
-| % | 4,2 | 4,7 | 4,6 | 4,8 | 4,4 |
-| % | 5,2 | 5,3 | 5,2 | 5,4 | 5,2 |
-| % | 28,4 | 27,1 | 24,5 | 27,3 | 25,3 |
-| % | 34,6 | 33,5 | 41,0 | 34,0 | 34,0 |
+|  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision mi 2012 | 2012 Réalisation | 2013 Cible PAP 2012 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Moyens financiers consacrés à des actions en direction des personnes handicapées / total des moyens mobilisés | % | 4,2 | 4,7 | 4,6 | 4,8 | 4,4 | 4,7 |
+| Moyens financiers consacrés à des actions en direction des jeunes filles et des femmes / total des moyens mobilisés | % | 5,2 | 5,3 | 5,2 | 5,4 | 5,2 | 5,2 |
+| Moyens financiers consacrés à des actions en direction des publics socialement défavorisés / total des moyens mobilisés | % | 28,4 | 27,1 | 24,5 | 27,3 | 25,3 | 25,0 |
+| Moyens financiers consacrés à des actions en direction des jeunes scolarisés / total des moyens mobilisés | % | 34,6 | 33,5 | 41,0 | 34,0 | 34,0 | 42,0 |
 <!-- /tableau -->
-
-2013 Cible PAP 2012
-
-Moyens financiers consacrés à des actions
-
-4,7
-
-en direction des personnes handicapées / total des moyens mobilisés
-
-Moyens financiers consacrés à des actions
-
-5,2
-
-en direction des jeunes filles et des femmes / total des moyens mobilisés
-
-Moyens financiers consacrés à des actions
-
-25,0
-
-en direction des publics socialement défavorisés / total des moyens mobilisés
-
-Moyens financiers consacrés à des actions
-
-42,0
-
-en direction des jeunes scolarisés / total des moyens mobilisés
 
 <!-- p. 21 -->
 <!-- entete-page: PLR 2012 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 219 Sport 21 -->

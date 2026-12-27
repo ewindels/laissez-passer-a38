@@ -1074,19 +1074,19 @@ Précisions méthodologiques : C’est un indicateur conjoncturel qui mesure le 
 <!-- tableau id=p030-t318 pages=30 -->
 Indicateur n° 2 : Insertion professionnelle des jeunes diplômés trois ans après leur sortie de formation initiale
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| % |  |  | 78 |  |  | 88 |
-| % |  |  | 69 |  |  | 75 |
-| % |  |  | 63 |  |  | 75 |
-| % |  |  | 80 |  |  | 90 |
-| % |  |  | 87 |  |  | 98 |
-| % |  |  | 69 |  |  | 78 |
-| % |  |  | 83 |  |  | 94 |
-| % |  |  | 81 |  |  | 92 |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| % des titulaires de L,M et D employés au niveau cadre ou profession intermédiaire (tous types d’emplois, tous domaines: ensemble) | % |  |  | 78 |  |  | 88 |
+| % employés en CDI (*) | % |  |  | 69 |  |  | 75 |
+| % des titulaires de L employés au niveau cadre ou profession intermédiaire (tous types d’emplois, tous domaines) | % |  |  | 63 |  |  | 75 |
+| % des titulaires de M employés au niveau cadre ou profession libérale (tous types d’emplois, tous domaines) | % |  |  | 80 |  |  | 90 |
+| % des titualires de D employés au niveau cadre ou profession intermédiaire (tous types d’emplois, tous domaines) | % |  |  | 87 |  |  | 98 |
+| % des titulaires de L, M et D employés au niveau cadre ou profession intermédiaire (tous types d’emplois, lettres et sciences humaines) | % |  |  | 69 |  |  | 78 |
+| % des titulaires de L, M et D employés au niveau cadre ou profession intermédiaire (tous types d’emplois, sciences et techniques) | % |  |  | 83 |  |  | 94 |
+| % des titulaires de L, M et D employés au niveau cadre ou profession intermédiaire (tous types d’emplois, droit, économie, gestion) | % |  |  | 81 |  |  | 92 |
 <!-- /tableau -->
 
-% des titulaires de L,M et D employés au niveau cadre ou profession intermédiaire (tous types d’emplois, tous domaines: ensemble) % employés en CDI (*) % des titulaires de L employés au niveau cadre ou profession intermédiaire (tous types d’emplois, tous domaines) % des titulaires de M employés au niveau cadre ou profession libérale (tous types d’emplois, tous domaines) % des titualires de D employés au niveau cadre ou profession intermédiaire (tous types d’emplois, tous domaines) % des titulaires de L, M et D employés au niveau cadre ou profession intermédiaire (tous types d’emplois, lettres et sciences humaines) % des titulaires de L, M et D employés au niveau cadre ou profession intermédiaire (tous types d’emplois, sciences et techniques) % des titulaires de L, M et D employés au niveau cadre ou profession intermédiaire (tous types d’emplois, droit, économie, gestion) (*) la pertinence de cet indicateur est liée à l’évolution du Code du travail
+(*) la pertinence de cet indicateur est liée à l’évolution du Code du travail
 
 Précisions méthodologiques :  Enquête génération réalisée tous les  trois ans. Champ : élèves, étudiants ou apprentis, inscrits dans un établissement scolaire en 2000-2001 et n’ayant pas repris leurs études pendant l’année qui a suivi leur entrée sur le marché du travail, interrogés en 2004.
 
@@ -1117,23 +1117,23 @@ On retiendra également la mesure de la réalisation d’un enjeu majeur : l’a
 <!-- tableau id=p031-t331 pages=31 -->
 Indicateur n° 1 : Pourcentage d’établissements disposant d’un dispositif d’autoévaluation ou d’assurance qualité.
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| % |  |  |  |  |  | 0 |
-| % |  |  |  |  |  | 60 |
-| % |  |  |  |  |  | 30 |
-| % |  |  |  |  |  | 10 |
-| % |  |  |  |  |  | 0 |
-| % |  |  |  |  |  | 40 |
-| % |  |  |  |  |  | 40 |
-| % |  |  |  |  |  | 20 |
-| % |  |  |  |  |  | 0 |
-| % |  |  |  |  |  | 60 |
-| % |  |  |  |  |  | 30 |
-| % |  |  |  |  |  | 10 |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Politique de formation: Cote 0 | % |  |  |  |  |  | 0 |
+| Politique de formation: Cote 1 | % |  |  |  |  |  | 60 |
+| Politique de formation: Cote 2 | % |  |  |  |  |  | 30 |
+| Politique de formation: Cote 3 | % |  |  |  |  |  | 10 |
+| Politique scientifique: Cote 0 | % |  |  |  |  |  | 0 |
+| Politique scientifique: Cote 1 | % |  |  |  |  |  | 40 |
+| Politique scientifique: Cote 2 | % |  |  |  |  |  | 40 |
+| Politique scientifique: Cote 3 | % |  |  |  |  |  | 20 |
+| Management: Cote 0 | % |  |  |  |  |  | 0 |
+| Management: Cote 1 | % |  |  |  |  |  | 60 |
+| Management: Cote 2 | % |  |  |  |  |  | 30 |
+| Management: Cote 3 | % |  |  |  |  |  | 10 |
 <!-- /tableau -->
 
-Politique de formation: Cote 0 Politique de formation: Cote 1 Politique de formation: Cote 2 Politique de formation: Cote 3 Politique scientifique: Cote 0 Politique scientifique: Cote 1 Politique scientifique: Cote 2 Politique scientifique: Cote 3 Management: Cote 0 Management: Cote 1 Management: Cote 2 Management: Cote 3 Précisions méthodologiques : % d’établissements relevant des cotations suivantes :
+Précisions méthodologiques : % d’établissements relevant des cotations suivantes :
 
 ###### Cote 0 : il n’y a pas d’action ou de projet significatif contribuant à ce but
 
@@ -1162,12 +1162,12 @@ Les données seront collectées lors de la présentation de leur bilan quadrienn
 <!-- tableau id=p032-t107 pages=32 -->
 Indicateur n° 2 : Part des inscrits dans les formations professionnelles courtes STS et IUT parmi les néobacheliers techniques et professionnels poursuivant leurs études dans l’enseignement supérieur.
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| % | 70 |  |  |  | 74 | 80 |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Bacheliers technologiques et professionnels en IUT et en STS | % | 70 |  |  |  | 74 | 80 |
 <!-- /tableau -->
 
-Bacheliers technologiques et professionnels en IUT et en STS Précisions méthodologiques : Champ : enseignement public et privé sous contrat – Universités, IUT, STS et CPGE
+Précisions méthodologiques : Champ : enseignement public et privé sous contrat – Universités, IUT, STS et CPGE
 
 ###### Source des données : DEP.
 
@@ -1176,12 +1176,12 @@ Bacheliers technologiques et professionnels en IUT et en STS Précisions méthod
 <!-- tableau id=p032-t253 pages=32 -->
 Indicateur n° 3 : Jeunes sortis non diplômés de  l’enseignement supérieur.
 
-| Unités | 2002 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| % | 23 |  |  |  | 19 | 15 |
+|  | Unités | 2002 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Part des sortants de DEUG, DUT, BTS sans diplôme en % de l’ensemble des sortants du supérieur | % | 23 |  |  |  | 19 | 15 |
 <!-- /tableau -->
 
-Part des sortants de DEUG, DUT, BTS sans diplôme en % de l’ensemble des sortants du supérieur Source des données : INSEE
+Source des données : INSEE
 
 Valeur données 2002 : Les données sont disponibles en été de l’année n+2 pour les sortants de l’année n.
 
@@ -1258,13 +1258,13 @@ Précisions méthodologiques : l’indicateur traite des regroupements instituti
 <!-- tableau id=p033-t556 pages=33 -->
 Indicateur n° 3 : Part des mentions à faibles effectifs (L et M)
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| % |  |  | 45,2 |  | 42 | 35 |
-| % |  |  | 41,2 |  | 39 | 35 |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Part des mentions à faibles effectifs (L): inférieur à 50 | % |  |  | 45,2 |  | 42 | 35 |
+| Part des mentions à faibles effectifs (M): inférieur à 30 | % |  |  | 41,2 |  | 39 | 35 |
 <!-- /tableau -->
 
-Part des mentions à faibles effectifs (L): inférieur à 50 Part des mentions à faibles effectifs (M): inférieur à 30 Précisions méthodologiques : Mode de calcul : Nombre de mentions L (ou M) présentant un nombre d’inscrits inférieur à 50 (à 30) / Nombre de mention L (ou M). Les étudiants pris en compte sont ceux inscrits en 3ème année de L ou en 2ème  année de M.
+Précisions méthodologiques : Mode de calcul : Nombre de mentions L (ou M) présentant un nombre d’inscrits inférieur à 50 (à 30) / Nombre de mention L (ou M). Les étudiants pris en compte sont ceux inscrits en 3ème année de L ou en 2ème  année de M.
 
 ###### Source des données : DEP
 
@@ -1311,14 +1311,14 @@ Précisions méthodologiques : Cet indicateur rapporte le nombre de diplômés i
 <!-- tableau id=p034-t542 pages=34 -->
 Indicateur n° 2 : Nombre des validations des acquis de l’expérience dans les universités et au CNAM.
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| Nombre | 14930 |  |  |  | 15000 | 15000 |
-| Nombre | 2780 |  |  |  | 3200 | 3700 |
-| Nombre | 827 |  |  |  | 900 | 1000 |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Validation décret 1985 (décret 85-906) | Nombre | 14930 |  |  |  | 15000 | 15000 |
+| VAE (loi du 17/01/2002) | Nombre | 2780 |  |  |  | 3200 | 3700 |
+| dont diplôme obtenu en totalité | Nombre | 827 |  |  |  | 900 | 1000 |
 <!-- /tableau -->
 
-Validation décret 1985 (décret 85-906) VAE (loi du 17/01/2002) dont diplôme obtenu en totalité Précisions méthodologiques :
+Précisions méthodologiques :
 
 - Le dispositif mis en place par le décret n°85-906 du 23 août 1985 permet par l’octroi d’une dispense, la poursuite d’études aux différents niveaux post-baccalauréat aux candidats qui n’ont pas les titres et diplômes requis pour s’inscrire à une formation. La dispense est accordée par une commission pédagogique au vu des acquis personnels et professionnels des candidats
 
@@ -1349,15 +1349,15 @@ Afin de mesurer la profondeur de l’internationalisation du système français 
 <!-- tableau id=p035-t452 pages=35 -->
 Indicateur n° 1 : Mesure de la mobilité des étudiants (au sein de l’OCDE).
 
-| Unités | 2002 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| % | 2,5 |  |  |  | 3,2 | 4 |
-| % | 4,1 |  |  |  |  |  |
-| % | 2,4 |  |  |  | 3,2 | 4 |
-| % | 3,3 |  |  |  |  |  |
+|  | Unités | 2002 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| % d’étudiants français poursuivant leurs études dans d’autres pays de l’OCDE | % | 2,5 |  |  |  | 3,2 | 4 |
+| Moyenne OCDE | % | 4,1 |  |  |  |  |  |
+| % d’étudiants originaires des pays de l’OCDE dans l’effectif total d’étudiants en France | % | 2,4 |  |  |  | 3,2 | 4 |
+| Moyenne OCDE | % | 3,3 |  |  |  |  |  |
 <!-- /tableau -->
 
-% d’étudiants français poursuivant leurs études dans d’autres pays de l’OCDE Moyenne OCDE % d’étudiants originaires des pays de l’OCDE dans l’effectif total d’étudiants en France Moyenne OCDE Source des données : OCDE.
+Source des données : OCDE.
 
 Les données sont disponibles en été de l’année n+2 pour l’année universitaire n-1/n.
 
@@ -1366,13 +1366,13 @@ Les données sont disponibles en été de l’année n+2 pour l’année univers
 <!-- tableau id=p035-t661 pages=35 -->
 Indicateur n° 2 : Part des étudiants étrangers inscrits en Master et en Doctorat (non titulaires du baccalauréat en France)
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| % | 13,3 |  |  |  | 14 | 15 |
-| % |  |  |  |  |  |  |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| inscrits en master | % | 13,3 |  |  |  | 14 | 15 |
+| inscrits en doctorat | % |  |  |  |  |  |  |
 <!-- /tableau -->
 
-inscrits en master inscrits en doctorat Précisions méthodologiques :
+Précisions méthodologiques :
 
 ###### Nombre d’étudiants étrangers non titulaires d’un baccalauréat inscrits dans des diplômes équivalents au cursus Master hors santé rapporté à l’ensemble des inscrits de ces mêmes formations
 
@@ -1389,13 +1389,13 @@ Nombre d’étudiants étrangers non titulaires d’un baccalauréat inscrits da
 <!-- tableau id=p036-t165 pages=36 -->
 Indicateur n° 3 : Ratio de réussite comparé des étudiants étrangers par rapport aux étudiants français en licence, master.
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| % | 44,8 |  |  |  | 51 | 60 |
-| % | 85,5 |  |  |  | 87 | 90 |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Cursus Licence | % | 44,8 |  |  |  | 51 | 60 |
+| Cursus Master | % | 85,5 |  |  |  | 87 | 90 |
 <!-- /tableau -->
 
-Cursus Licence Cursus Master Précisions méthodologiques : Le ratio est le suivant : (nombre de diplômés étrangers non bacheliers d’une licence(ou d’un master)/nombre d’étrangers non bacheliers inscrits en année terminale du cursus) rapporté à (nombre de diplômés français d’une licence(ou d’un master) / nombre d’inscrits français en année terminale du cursus).
+Précisions méthodologiques : Le ratio est le suivant : (nombre de diplômés étrangers non bacheliers d’une licence(ou d’un master)/nombre d’étrangers non bacheliers inscrits en année terminale du cursus) rapporté à (nombre de diplômés français d’une licence(ou d’un master) / nombre d’inscrits français en année terminale du cursus).
 
 ###### Source des données : DEP.
 
@@ -1404,13 +1404,11 @@ Cursus Licence Cursus Master Précisions méthodologiques : Le ratio est le suiv
 <!-- tableau id=p036-t335 pages=36 -->
 Indicateur n° 4 : Nombre de diplômes conjoints aux niveaux M et D.
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| Nbre |  |  | 546 |  | 600 | 700 |
-| Nbre |  |  |  |  |  | 200 |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Nombre de thèses délivrées sous co-tutelle | Nbre |  |  | 546 |  | 600 | 700 |
+| Nombre de cursus en Master conjoint | Nbre |  |  |  |  |  | 200 |
 <!-- /tableau -->
-
-Nombre de thèses délivrées sous co-tutelle Nombre de cursus en Master conjoint
 
 ###### dont 185 co-tutelles pour les 35 pays signataires de l’espace européen de l’enseignement supérieur (EEES)
 
@@ -1458,19 +1456,19 @@ Champ couvert : services communs de documentation des universités et services i
 <!-- tableau id=p037-t184 pages=37 -->
 Indicateur n° 2 : Nombre de documents communiqués sur place, prêtés à domicile et téléchargés et taux de demandes satisfaites
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| Nombre | 18.740.772 |  | 19.325.631 | 19.800.000 | 20.500.000 | 22.000.000 |
-| % | 95 |  | 96 | 97 | 98 | 100 |
-| Nombre | 3.386.761 |  | 3.726.031 | 5.600.000 | 8.300.000 | 15.000.000 |
-| % | 24 |  | 28 | 50 | 75 | 90 |
-| Nombre | 6.910.712 |  | 9.111.550 | 11.500.000 | 16.000.000 | 30.000.000 |
-| % | 43 |  | 50 | 55 | 75 | 90 |
-| Nombre |  |  |  |  |  |  |
-| % |  |  |  |  |  |  |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Communications et prêts : Nombre de documents | Nombre | 18.740.772 |  | 19.325.631 | 19.800.000 | 20.500.000 | 22.000.000 |
+| % de réponses | % | 95 |  | 96 | 97 | 98 | 100 |
+| Bases de données Nombre de documents téléchargés | Nombre | 3.386.761 |  | 3.726.031 | 5.600.000 | 8.300.000 | 15.000.000 |
+| % de réponses | % | 24 |  | 28 | 50 | 75 | 90 |
+| Périodiques électroniques Nombre de documents téléchargés | Nombre | 6.910.712 |  | 9.111.550 | 11.500.000 | 16.000.000 | 30.000.000 |
+| % de réponses | % | 43 |  | 50 | 55 | 75 | 90 |
+| Consultation du site Web (internet) Nombre de documents téléchargés | Nombre |  |  |  |  |  |  |
+| % de réponses | % |  |  |  |  |  |  |
 <!-- /tableau -->
 
-Communications et prêts : Nombre de documents % de réponses Bases de données Nombre de documents téléchargés % de réponses Périodiques électroniques Nombre de documents téléchargés % de réponses Consultation du site Web (internet) Nombre de documents téléchargés % de réponses Précisions méthodologiques : Enquête statistique générale sur les bibliothèques universitaires, effectuée par voie électronique auprès des universités et autres établissements d’enseignement supérieur.
+Précisions méthodologiques : Enquête statistique générale sur les bibliothèques universitaires, effectuée par voie électronique auprès des universités et autres établissements d’enseignement supérieur.
 
 ###### Indicateur : Consultation du site Web (Internet), nombre de documents téléchargés : indicateur disponible PLF 2007
 
@@ -1485,14 +1483,14 @@ La qualité de la science française se manifeste par sa capacité à produire d
 <!-- tableau id=p037-t538 pages=37 -->
 Indicateur n° 1 : Production scientifique des opérateurs du programme
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2009 cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| % | 65,5 |  |  |  |  | 65,5 |
-| % | 8,9 |  |  |  |  | 8,5 à 9,5 |
-| % | 3 |  |  |  |  | 2,6 à 3,1 |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2009 cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Part des publications de référence internationale des opérateurs du programme dans la production scientifique française | % | 65,5 |  |  |  |  | 65,5 |
+| Part des publications de référence internationale des opérateurs du programme dans la production scientifique de l’Union européenne | % | 8,9 |  |  |  |  | 8,5 à 9,5 |
+| Part des publications de référence internationale des opérateurs du programme dans la production scientifique du monde | % | 3 |  |  |  |  | 2,6 à 3,1 |
 <!-- /tableau -->
 
-Part des publications de référence internationale des opérateurs du programme dans la production scientifique française Part des publications de référence internationale des opérateurs du programme dans la production scientifique de l’Union européenne Part des publications de référence internationale des opérateurs du programme dans la production scientifique du monde Précisions méthodologiques :
+Précisions méthodologiques :
 
 Cet indicateur permet de mesurer la production des opérateurs du programme dans la recherche de niveau international au niveau de la France de l’Union européenne et du monde. Chacun des établissements du programme identifie les articles qu’il a produits dans la base de données maintenue par l’Observatoire des sciences et des techniques (OST). Cette base est construite à partir des données de la base éditée par ISI Thomson Scientific, Philadelphie, qui fait référence au niveau international pour mesurer la production d’articles scientifiques en sciences de la matière et de la vie. La base de l’OST est une sélection qualitative de revues de niveau international et non le reflet de la totalité de la production des opérateurs.
 
@@ -1515,12 +1513,12 @@ Cette année, le calcul est fait sur la base d’une reconnaissance semi-automat
 <!-- tableau id=p038-t379 pages=38 -->
 Indicateur n° 2 : Reconnaisance scientifique des opérateurs du programme
 
-| Unités | 2002 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2011 cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| indice | 0,89 |  |  |  |  | 0,93 |
+|  | Unités | 2002 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2011 cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Indice de citation à deux ans des publications des opérateurs du programme | indice | 0,89 |  |  |  |  | 0,93 |
 <!-- /tableau -->
 
-Indice de citation à deux ans des publications des opérateurs du programme Valeur 2002 : 0,89
+Valeur 2002 : 0,89
 
 Disponibilité : pour les citations à deux ans, l’année la plus récente disponible par construction est l’année n-3.
 
@@ -1543,14 +1541,14 @@ Pour être compétitive au plan international, la recherche publique doit faire 
 <!-- tableau id=p039-t097 pages=39 -->
 Indicateur n° 1 : Réactivité scientifique thématique des opérateurs du programme
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2009 cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| % | 65,3 |  |  |  |  | 65,3 |
-| % | 8,1 |  |  |  |  | 8,5 |
-| % | 2,9 |  |  |  |  | 2,5 à 3 |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2009 cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Part des publications de référence internationale des opérateurs du programme dans les domaines scientifiques définis comme prioritaires en référence française | % | 65,3 |  |  |  |  | 65,3 |
+| Part des publications de référence internationale des opérateurs du programme dans les domaines scientifiques définis comme prioritaires en référence européenne (UE25) | % | 8,1 |  |  |  |  | 8,5 |
+| Part des publications de référence internationale des opérateurs du programme dans les domaines scientifiques définis comme prioritaires en référence mondiale | % | 2,9 |  |  |  |  | 2,5 à 3 |
 <!-- /tableau -->
 
-Part des publications de référence internationale des opérateurs du programme dans les domaines scientifiques définis comme prioritaires en référence française Part des publications de référence internationale des opérateurs du programme dans les domaines scientifiques définis comme prioritaires en référence européenne (UE25) Part des publications de référence internationale des opérateurs du programme dans les domaines scientifiques définis comme prioritaires en référence mondiale * Les chiffres de l’année 2003 sont provisoires car basés sur des données incomplètes.
+* Les chiffres de l’année 2003 sont provisoires car basés sur des données incomplètes.
 
 ###### Précisions méthodologiques :
 
@@ -1569,13 +1567,13 @@ Les opérateurs de recherche du programme forment un socle de production de conn
 <!-- tableau id=p039-t603 pages=39 -->
 Indicateur n° 1 : Efficacité de la politique de valorisation
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| % |  |  | 1 |  |  | 1,2 |
-| % |  |  | 1 |  |  | 1,2 |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Part des opérateurs du programme dans les brevets déposés à l’INPI par des déposants français | % |  |  | 1 |  |  | 1,2 |
+| Part des opérateurs du programme dans les brevets déposés à l’OEB par des déposants français | % |  |  | 1 |  |  | 1,2 |
 <!-- /tableau -->
 
-Part des opérateurs du programme dans les brevets déposés à l’INPI par des déposants français Part des opérateurs du programme dans les brevets déposés à l’OEB par des déposants français Précisions méthodologiques :
+Précisions méthodologiques :
 
 Cet indicateur mesure la part des demandes de dépôts de brevets faites par les opérateurs du programme calculées dans la base brevets de l’OST à partir des données enregistrées à l’INPI d’une part, à l’OEB (office européen de brevets) ; voie directe et PCT, de l’autre.
 
@@ -1596,24 +1594,24 @@ Source des données : INPI-OEB, indicateurs OST.
 <!-- tableau id=p040-t198 pages=40 -->
 Indicateur n° 2 : Efficience de la politique de valorisation
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| % | 0,17 |  |  |  |  | 0,2 |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Part des ressources apportées par les redevances sur titres de propriétés intellectuelle dans les ressources recherche totales des opérateurs du programme. | % | 0,17 |  |  |  |  | 0,2 |
 <!-- /tableau -->
 
-Part des ressources apportées par les redevances sur titres de propriétés intellectuelle dans les ressources recherche totales des opérateurs du programme. Source des données : DEP
+Source des données : DEP
 
 ###### Indicateur n° 3 : Intensité du partenariat avec les entreprises
 
 <!-- tableau id=p040-t355 pages=40 -->
 Indicateur n° 3 : Intensité du partenariat avec les entreprises
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| % | 3,3 |  |  |  |  | 3,5 |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Part des contrats de recherche passés avec des entreprises publiques ou privées, françaises ou étrangères, dans les ressources recherche totales des opérateurs du programme. | % | 3,3 |  |  |  |  | 3,5 |
 <!-- /tableau -->
 
-Part des contrats de recherche passés avec des entreprises publiques ou privées, françaises ou étrangères, dans les ressources recherche totales des opérateurs du programme. Précisions méthodologiques : Numérateur: ressources contrats de recherche. Dénominateur: ressources recherche totales des établissements
+Précisions méthodologiques : Numérateur: ressources contrats de recherche. Dénominateur: ressources recherche totales des établissements
 
 ###### Source des données : DEP
 
@@ -1630,13 +1628,13 @@ L’activité de recherche est aujourd’hui de plus en plus internationalisée 
 <!-- tableau id=p041-t097 pages=41 -->
 Indicateur n° 1 : Attractivité des opérateurs du programme
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| % | 6,7 |  |  |  |  | 8 |
-| % | 2,2 |  |  |  |  | 3 |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Proportion d’étrangers parmi les chercheurs, enseignants chercheurs, post-doctorants et ingénieurs de recherche rémunérés par l’Etat à partir du programme ou par les opérateurs du programme. | % | 6,7 |  |  |  |  | 8 |
+| Proportion d’étrangers de l’Union Européenne (UE 25) parmi les chercheurs, enseignants chercheurs, post-doctorants et ingénieurs de recherche rémunérés par l’Etat à partir du programme ou par les opérateurs du programme. | % | 2,2 |  |  |  |  | 3 |
 <!-- /tableau -->
 
-Proportion d’étrangers parmi les chercheurs, enseignants chercheurs, post-doctorants et ingénieurs de recherche rémunérés par l’Etat à partir du programme ou par les opérateurs du programme. Proportion d’étrangers de l’Union Européenne (UE 25) parmi les chercheurs, enseignants chercheurs, post-doctorants et ingénieurs de recherche rémunérés par l’Etat à partir du programme ou par les opérateurs du programme. Précisions méthodologiques :
+Précisions méthodologiques :
 
 ###### Numérateur : nombre de chercheurs étrangers (DR, PR, CR, MCF, IR, Ingénieurs et cadres confirmés et non confirmés, hors boursiers)
 
@@ -4683,15 +4681,15 @@ Qui plus est, il est important que les étudiants boursiers puissent bénéficie
 <!-- tableau id=p108-t484 pages=108 -->
 Indicateur n° 1 : Accès à l’enseignement supérieur des jeunes de 20/21 ans selon leur origine sociale.
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| % | 74 |  |  |  | 74 | 74 |
-| % | 37 |  |  |  | 43 | 50 |
-|  | Non sign. |  |  |  |  |  |
-| % | 51 |  |  |  | 55 | 60 |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Employeurs, cadres, professions intermédiaires | % | 74 |  |  |  | 74 | 74 |
+| Employés, Ouvriers | % | 37 |  |  |  | 43 | 50 |
+| Autres |  | Non sign. |  |  |  |  |  |
+| Ensemble des jeunes de 20-21 ans | % | 51 |  |  |  | 55 | 60 |
 <!-- /tableau -->
 
-Employeurs, cadres, professions intermédiaires Employés, Ouvriers Autres Ensemble des jeunes de 20-21 ans Précisions méthodologiques : Pourcentage de ceux suivants ou ayant suivi des études supérieures, parmi l’ensemble des jeunes âgés de 20-21 ans en début d’année dont le père relève de telle catégorie socioprofesionnelles (nomenclature INSEE), calcul d’une moyenne annuelle.
+Précisions méthodologiques : Pourcentage de ceux suivants ou ayant suivi des études supérieures, parmi l’ensemble des jeunes âgés de 20-21 ans en début d’année dont le père relève de telle catégorie socioprofesionnelles (nomenclature INSEE), calcul d’une moyenne annuelle.
 
 ###### Source des données : Enquête emplois INSEE
 
@@ -4704,14 +4702,14 @@ Employeurs, cadres, professions intermédiaires Employés, Ouvriers Autres Ensem
 <!-- tableau id=p109-t107 pages=109 -->
 Indicateur n° 2 : Evolution de la représentation des origines socio-professionnelles des étudiants selon le niveau de formation.
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| % | 26,2 |  |  |  | 27 | 28 |
-| % | 15,9 |  |  |  | 17,5 | 20 |
-| % | 9,8 |  |  |  | 10,7 | 12 |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Equivalent "L" Ouvriers,employés | % | 26,2 |  |  |  | 27 | 28 |
+| Equivalent "M" Ouvriers,employés | % | 15,9 |  |  |  | 17,5 | 20 |
+| Equivalent "D" Ouvriers,employés | % | 9,8 |  |  |  | 10,7 | 12 |
 <!-- /tableau -->
 
-Equivalent "L" Ouvriers,employés Equivalent "M" Ouvriers,employés Equivalent "D" Ouvriers,employés Précisions méthodologiques : Le niveau visé de chaque diplôme a été reclassé suivant le cursus L, M et D
+Précisions méthodologiques : Le niveau visé de chaque diplôme a été reclassé suivant le cursus L, M et D
 
 ###### Source des données : DEP
 
@@ -4748,15 +4746,15 @@ b : nombre de diplômés d’une licence (ou master) non boursiers rapporté au 
 <!-- tableau id=p109-t621 pages=109 -->
 Indicateur n° 4 : Taux de paiement des bourses pour les mois de novembre et de décembre.
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| Nombre | 399.224 |  | 411.933 |  |  |  |
-| › % | 84,6 | 90 | 85 |  | 90 | 95 |
-| Nombre | 439.565 |  | 447.189 |  |  |  |
-| › % | 93,2 |  | 92,3 |  | 95 | 98 |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Nombre | Nombre | 399.224 |  | 411.933 |  |  |  |
+| pourcentage d’étudiants ayant reçu le 1er versement de leur bourse avant le 30/11 | › % | 84,6 | 90 | 85 |  | 90 | 95 |
+| Nombre | Nombre | 439.565 |  | 447.189 |  |  |  |
+| pourcentage d’étudiants ayant reçu le 1er versement de leur bourse avant le 30/12 | › % | 93,2 |  | 92,3 |  | 95 | 98 |
 <!-- /tableau -->
 
-Nombre pourcentage d’étudiants ayant reçu le 1er versement de leur bourse avant le 30/11 Nombre pourcentage d’étudiants ayant reçu le 1er versement de leur bourse avant le 30/12 Source des données : CNOUS
+Source des données : CNOUS
 
 <!-- p. 110 -->
 <!-- entete-page: PLF 2006 Programme 231 : Vie étudiante -->
@@ -4783,14 +4781,14 @@ Le développement de l’accueil d’étudiants étrangers dans les établisseme
 <!-- tableau id=p110-t407 pages=110 -->
 Indicateur n° 1 : Répartition de la couverture des besoins en logements.
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| Nombre | 30,5 | 31 | 30,5 | 31 | 32 |  |
-| Nombre | 9 | 9 | 9 | 8 | 8 |  |
-| Nombre | 7 | 7 | 7 | 7 | 7 |  |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Nombre de places pour 100 étudiants boursiers | Nombre | 30,5 | 31 | 30,5 | 31 | 32 |  |
+| Nombre d’académies ayant un nombre de places pour 100 boursiers < 30 Nombre | Nombre | 9 | 9 | 9 | 8 | 8 |  |
+| Nombre d’académies ayant un nombre de places pour 100 boursiers > 40 | Nombre | 7 | 7 | 7 | 7 | 7 |  |
 <!-- /tableau -->
 
-Nombre de places pour 100 étudiants boursiers Nombre d’académies ayant un nombre de places pour 100 boursiers < 30 Nombre Nombre d’académies ayant un nombre de places pour 100 boursiers > 40 Précisions méthodologiques :
+Précisions méthodologiques :
 
 Cet indicateur présente la moyenne de l’offre CROUS pour les étudiants boursiers. Le nombre d’académies qui ne sont pas dans une fourchette moyenne permet de mesurer la disparité de l’offre et son évolution.
 
@@ -4801,13 +4799,13 @@ Cet indicateur présente la moyenne de l’offre CROUS pour les étudiants bours
 <!-- tableau id=p110-t640 pages=110 -->
 Indicateur n° 2 : Bilan des enquêtes de satisfaction sur le logement et la restauration.
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| Note sur 5 | 3,5 |  |  |  | 3,6 | 4 |
-| Note sur 5 | 2,8 |  |  |  | 3 | 4 |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Note attribuée par les étudiants sur la qualité des restaurants universitaires | Note sur 5 | 3,5 |  |  |  | 3,6 | 4 |
+| Note attribuée par les étudiants sur la qualité des logements universitaires | Note sur 5 | 2,8 |  |  |  | 3 | 4 |
 <!-- /tableau -->
 
-Note attribuée par les étudiants sur la qualité des restaurants universitaires Note attribuée par les étudiants sur la qualité des logements universitaires Précisions méthodologiques :
+Précisions méthodologiques :
 
 Cet indicateur est basé sur les enquêtes de l’OVE. L’enquête triennale mesure la satisfaction des étudiants sur 10 critères notés sur 5. Il est proposé à ce niveau de retenir la seule note d’ensemble.
 
@@ -4822,13 +4820,13 @@ Cet indicateur est basé sur les enquêtes de l’OVE. L’enquête triennale me
 <!-- tableau id=p111-t138 pages=111 -->
 Indicateur n° 3 : Coût de fonctionnement par lit et par repas.
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| €/lit | 1712 |  | 1697* | 1700 | 1702 | 1705 |
-| €/repas | 4,74 | 4,83 | 4,59 | 4,65 | 4,7 | 4,75 |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Coût de fonctionnement par lit (1) | €/lit | 1712 |  | 1697* | 1700 | 1702 | 1705 |
+| Coût du repas (2) | €/repas | 4,74 | 4,83 | 4,59 | 4,65 | 4,7 | 4,75 |
 <!-- /tableau -->
 
-Coût de fonctionnement par lit (1) Coût du repas (2) * La baisse observée en 2004 est liée essentiellement au changement de caisse de retraite des personnels ouvriers
+* La baisse observée en 2004 est liée essentiellement au changement de caisse de retraite des personnels ouvriers
 
 Précisions méthodologiques : (1) Coût de fonctionnement par lit par rapport au coût complet de fonctionnement par lit (hors amortissement). Charges de fonctionnement divisées par nombre de lits. Sont déduites des charges, les subventions versées aux foyers agréés et les dotations aux amortissements et provisions.
 
@@ -4882,15 +4880,15 @@ Enfin, les initiatives étudiantes dans le domaine associatif sont soutenues et 
 <!-- tableau id=p112-t180 pages=112 -->
 Indicateur n° 1 : Taux de participation étudiante aux élections universitaires (universités, CROUS, …).
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| % |  |  | 8,25 |  | 11 | 15 |
-| % |  |  | 13,85 |  | 14,5 | 18 |
-| % |  |  | 7,31 |  | 7,7 | 10 |
-| % |  |  | 13,89 |  | 14,6 | 18 |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Taux de participation étudiante aux élections des CROUS (1) | % |  |  | 8,25 |  | 11 | 15 |
+| Taux de participation, au plan national, dans les conseils d’universités: Conseil d’administration (CA) (2) | % |  |  | 13,85 |  | 14,5 | 18 |
+| Taux de participation, au plan national, dans les conseils d’universités: Conseil scientifique (CS)(2) | % |  |  | 7,31 |  | 7,7 | 10 |
+| Taux de participation, au plan national, dans les conseils d’universités: Conseil des études et de la vie universitaire (CEVU) (2) | % |  |  | 13,89 |  | 14,6 | 18 |
 <!-- /tableau -->
 
-Taux de participation étudiante aux élections des CROUS (1) Taux de participation, au plan national, dans les conseils d’universités: Conseil d’administration (CA) (2) Taux de participation, au plan national, dans les conseils d’universités: Conseil scientifique (CS)(2) Taux de participation, au plan national, dans les conseils d’universités: Conseil des études et de la vie universitaire (CEVU) (2) Précisions méthodologiques :
+Précisions méthodologiques :
 
 (2) Lors de l’enquête réalisée lors de l’année universitaire  2003/2004, 67 établissements ont répondu sur 81.
 
@@ -5946,14 +5944,14 @@ La qualité de la science française se manifeste principalement par sa capacit�
 <!-- tableau id=p141-t536 pages=141 -->
 Indicateur n° 1 : Production scientifique des opérateurs du programme
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| % | 51,4 |  |  |  |  | 51,4 |
-| % | 7,0 |  |  |  |  | 8 |
-| % | 2,4 |  |  |  |  | 2,8 |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Part des publications de référence internationale des opérateurs du programme dans la production scientifique française | % | 51,4 |  |  |  |  | 51,4 |
+| Part des publications de référence internationale des opérateurs du programme dans la production scientifique européenne (UE 25) | % | 7,0 |  |  |  |  | 8 |
+| Part des publications de référence internationale des opérateurs du programme dans la production scientifique mondiale | % | 2,4 |  |  |  |  | 2,8 |
 <!-- /tableau -->
 
-Part des publications de référence internationale des opérateurs du programme dans la production scientifique française Part des publications de référence internationale des opérateurs du programme dans la production scientifique européenne (UE 25) Part des publications de référence internationale des opérateurs du programme dans la production scientifique mondiale Les chiffres de l ‘année 2003 sont provisoires car basés sur des données incomplètes. Les chiffres 2002 disponibles sont les suivants :
+Les chiffres de l ‘année 2003 sont provisoires car basés sur des données incomplètes. Les chiffres 2002 disponibles sont les suivants :
 
 - part des publications des opérateurs du programme dans la production scientifique française : 53,5 % ;
 
@@ -6014,14 +6012,14 @@ Pour être compétitive au plan international, la recherche publique doit faire 
 <!-- tableau id=p143-t192 pages=143 -->
 Indicateur n° 1 : Réactivité scientifique thématique des opérateurs du programme.
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| % | 35,9 |  |  |  |  | 35,9 |
-| % | 4,5 |  |  |  |  | 5,1 |
-| % | 1,6 |  |  |  |  | 1,8 |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Part des publications des opérateurs du programme dans le domaine des sciences de la vie en référence française | % | 35,9 |  |  |  |  | 35,9 |
+| Part des publications des opérateurs du programme dans le domaine des sciences de la vie en référence européenne (UE25) | % | 4,5 |  |  |  |  | 5,1 |
+| part des publications des opérateurs du programme dans le domaine des sciences de la vie en référence mondiale | % | 1,6 |  |  |  |  | 1,8 |
 <!-- /tableau -->
 
-Part des publications des opérateurs du programme dans le domaine des sciences de la vie en référence française Part des publications des opérateurs du programme dans le domaine des sciences de la vie en référence européenne (UE25) part des publications des opérateurs du programme dans le domaine des sciences de la vie en référence mondiale Les chiffres de l’année 2003 sont provisoires car basés sur des données incomplètes. Les chiffres 2002 disponibles sont les suivants :
+Les chiffres de l’année 2003 sont provisoires car basés sur des données incomplètes. Les chiffres 2002 disponibles sont les suivants :
 
 - part des publications des opérateurs du programme en SDV en référence française : 35,7 % ;
 
@@ -6054,14 +6052,14 @@ Les organismes de recherche du programme forment un socle de production de conna
 <!-- tableau id=p144-t097 pages=144 -->
 Indicateur n° 1 : Efficacité de la politique de valorisation.
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| % | 3,3 | 3,3 |  |  |  | 3,5 |
-| % | 4,6 | 5,0 |  |  |  | 5,3 |
-| % | 0,7 | 0,7 |  |  |  | 0,75 |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Part des opérateurs du programme dans les brevets déposés à l’INPI par rapport à l’ensemble des déposants français | % | 3,3 | 3,3 |  |  |  | 3,5 |
+| Part des opérateurs du programme dans les brevets déposés à l’OEB par rapport à l’ensemble des déposants français | % | 4,6 | 5,0 |  |  |  | 5,3 |
+| Part des opérateurs du programme dans les brevets déposés à l’OEB par rapport à l’ensemble des déposants européens | % | 0,7 | 0,7 |  |  |  | 0,75 |
 <!-- /tableau -->
 
-Part des opérateurs du programme dans les brevets déposés à l’INPI par rapport à l’ensemble des déposants français Part des opérateurs du programme dans les brevets déposés à l’OEB par rapport à l’ensemble des déposants français Part des opérateurs du programme dans les brevets déposés à l’OEB par rapport à l’ensemble des déposants européens Précisions méthodologiques :
+Précisions méthodologiques :
 
 Cet indicateur mesure la part des demandes de dépôts de brevets faites par les opérateurs du programme, en référence française ou européenne (UE 25), enregistrées à l’INPI et à l’OEB (office européen de brevets), en demande directe et en PCT (Patent Cooperation Treaty) - cette voie permet à tout déposant, où qu’il soit dans le monde, de déposer une demande de brevets simultanément dans 120 pays. La date utilisée est ici celle de la publication de la demande de dépôt. Toutes les demandes de brevets n’aboutissent pas à une délivrance, mais elles reflètent convenablement l’activité inventive. Même si les variations de l’indicateur sont lentes, c’est son tendanciel au cours du temps qui constitue le signal le plus important.
 
@@ -6074,13 +6072,13 @@ Source des données : INPI-OEB, indicateurs OST.
 <!-- tableau id=p144-t418 pages=144 -->
 Indicateur n° 2 : Efficience de la politique de valorisation.
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| % | 1,9 |  |  |  |  | 2,1 |
-| % | 4,3 |  |  |  |  | 4,5 |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Part des ressources apportées par les redevances sur titres de propriété intellectuelle dans les ressources recherche totales des opérateurs du programme (EPST) | % | 1,9 |  |  |  |  | 2,1 |
+| Part des ressources apportées par les redevances sur titres de propriété intellectuelle dans les ressources recherche totales des opérateurs du programme (autres établissements) | % | 4,3 |  |  |  |  | 4,5 |
 <!-- /tableau -->
 
-Part des ressources apportées par les redevances sur titres de propriété intellectuelle dans les ressources recherche totales des opérateurs du programme (EPST) Part des ressources apportées par les redevances sur titres de propriété intellectuelle dans les ressources recherche totales des opérateurs du programme (autres établissements) Précisions méthodologiques :
+Précisions méthodologiques :
 
 Cet indicateur est construit par la DEP, à partir d’enquêtes menées auprès des organismes et services publics. Pour certains organismes, les redevances sur brevets et logiciels ne sont pas affectées aux ressources recherche. En tout état de cause, l’indicateur devra être rapproché des autres indicateurs relatifs à la propriété intellectuelle.
 
@@ -6095,13 +6093,13 @@ Mode de calcul : ressources apportées par les redevances sur brevets et logicie
 <!-- tableau id=p145-t097 pages=145 -->
 Indicateur n° 3 : Intensité du partenariat avec les entreprises.
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| % | 1,6 |  |  |  |  | 3 |
-| % | 8,6 |  |  |  |  | 10 |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Part des contrats de recherche passés avec des entreprises publiques ou privées, françaises ou étrangères, dans les ressources recherche totales des opérateurs du programme (EPST) | % | 1,6 |  |  |  |  | 3 |
+| Part des contrats de recherche passés avec des entreprises, publiques ou privées, françaises ou étrangères, dans les ressources recherche totales des opérateurs du programme (autres établissements) | % | 8,6 |  |  |  |  | 10 |
 <!-- /tableau -->
 
-Part des contrats de recherche passés avec des entreprises publiques ou privées, françaises ou étrangères, dans les ressources recherche totales des opérateurs du programme (EPST) Part des contrats de recherche passés avec des entreprises, publiques ou privées, françaises ou étrangères, dans les ressources recherche totales des opérateurs du programme (autres établissements) Précisions méthodologiques :
+Précisions méthodologiques :
 
 Cet indicateur  est construit par la DEP sur la base d’une enquête sur les organismes de recherche et les services publics. Il ne prend toutefois en compte que la recherche sur le territoire français (les chercheurs travaillant à l’étranger ne sont pas pris en compte). Par ailleurs, la progression de l’indicateur ne signifie pas automatiquement une évolution du volume des contrats, mais peut traduire une évolution des subventions. L’indicateur devra donc être systématiquement rapproché des volumes de subventions et dotations.
 
@@ -7839,14 +7837,12 @@ Le maintien de la part des publications de référence internationale des opéra
 <!-- tableau id=p189-t411 pages=189 -->
 Indicateur n° 1 : Production scientifique des opérateurs du programme
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| % | 5,6 |  |  |  | 5,6 | 5,6 |
-| % | 0,8 |  |  |  | 0,8 | 0,9 |
-| % | 0,3 |  |  |  | 0,3 | 0,35 |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| exprimée par la part des publications de référence internationale des opérateurs du programme dans la production scientifique française | % | 5,6 |  |  |  | 5,6 | 5,6 |
+| exprimée par la part des publications de référence internationale des opérateurs du programme dans la production scientifique de l’Union européenne | % | 0,8 |  |  |  | 0,8 | 0,9 |
+| exprimée par la part des publications de référence internationale des opérateurs du programme dans la production scientifique du monde | % | 0,3 |  |  |  | 0,3 | 0,35 |
 <!-- /tableau -->
-
-exprimée par la part des publications de référence internationale des opérateurs du programme dans la production scientifique française exprimée par la part des publications de référence internationale des opérateurs du programme dans la production scientifique de l’Union européenne exprimée par la part des publications de référence internationale des opérateurs du programme dans la production scientifique du monde
 
 Les chiffres de l’année 2003 sont provisoires car basés sur des données incomplètes. Les chiffres 2002 disponibles sont les suivants :
 
@@ -7917,16 +7913,16 @@ Le maintien de la part des dépôts de brevet des opérateurs du programme const
 <!-- tableau id=p191-t170 pages=191 -->
 Indicateur n° 1 : Efficacité de la politique de valorisation exprimée par
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| % | 0,2 |  | 0,2 |  | 0,2 | 0,22 |
-| % | 0,2 |  | 0,2 |  | 0,2 | 0,22 |
-| % | n.d. |  | n.d. |  | n.d. | n.d. |
-| % | 0,03 |  | 0,03 |  | 0,03 | 0,03 |
-| Nombre | 82 |  | 77 | 85 | 91 | 100 |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Part des opérateurs du programme dans les brevets déposés à l’INPI par des déposants français | % | 0,2 |  | 0,2 |  | 0,2 | 0,22 |
+| Part des opérateurs du programme dans les brevets déposés à l’OEB par des déposants français | % | 0,2 |  | 0,2 |  | 0,2 | 0,22 |
+| Part des opérateurs du programme dans les brevets déposés à l’INPI par des déposants européens | % | n.d. |  | n.d. |  | n.d. | n.d. |
+| Part des opérateurs du programme dans les brevets déposés à l’OEB par des déposants européens | % | 0,03 |  | 0,03 |  | 0,03 | 0,03 |
+| Nombre de brevets, certificats d’obtention végétale et logiciels déposés par les opérateurs du programme | Nombre | 82 |  | 77 | 85 | 91 | 100 |
 <!-- /tableau -->
 
-Part des opérateurs du programme dans les brevets déposés à l’INPI par des déposants français Part des opérateurs du programme dans les brevets déposés à l’OEB par des déposants français Part des opérateurs du programme dans les brevets déposés à l’INPI par des déposants européens Part des opérateurs du programme dans les brevets déposés à l’OEB par des déposants européens Nombre de brevets, certificats d’obtention végétale et logiciels déposés par les opérateurs du programme Précisions méthodologiques
+Précisions méthodologiques
 
 Cet indicateur permet de mesurer la part des demandes de dépôts de brevets faites par les opérateurs du programme enregistrées à l’INPI (Institut national de la propriété industrielle) et à l’OEB (Office européen des brevets) en demandes directes et en PCT (Patent Cooperation Treaty) - cette voie permet à tout déposant, où qu’il soit dans le monde, de déposer une demande de brevets simultanément dans 120 pays.
 
@@ -7979,13 +7975,13 @@ Limites et biais connus : cet indicateur ne prend pas en compte les coûts inter
 <!-- tableau id=p192-t246 pages=192 -->
 Indicateur n° 3 : Intensité du partenariat avec les entreprises exprimée par la part des contrats de recherche passés avec des entreprises publiques ou privées, françaises ou étrangères, dans les ressources de recherche totales des opérateurs du programme (pour les EPST et les autres établissements).
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| % | 1,6 |  |  |  | 1,6 | 3 |
-| % | 4,3 |  |  |  | 4,4 | 5 |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| EPST | % | 1,6 |  |  |  | 1,6 | 3 |
+| Autres établissements | % | 4,3 |  |  |  | 4,4 | 5 |
 <!-- /tableau -->
 
-EPST Autres établissements Précisions méthodologiques :
+Précisions méthodologiques :
 
 ###### Sources des données
 
@@ -11091,14 +11087,12 @@ L’augmentation de la part des crédits consacrés aux domaines prioritaires et
 <!-- tableau id=p264-t652 pages=264 -->
 Indicateur n° 1 : Part des crédits recherche de la mission consacrée à chacun des domaines prioritaires de l’action gouvernementale définis en comité interministériel (sciences du vivant et sciences et technologies de l’information et de la communication)
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| % | 24 |  | 25 | 27 |  | 30 |
-| % | 10 |  | 10 | 9 |  | 12 |
-| % |  |  |  | 70 |  |  |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Part des crédits de la mission attribués aux sciences de la vie (SDV) | % | 24 |  | 25 | 27 |  | 30 |
+| Part des crédits de la mission attribués aux sciences et technologies de l’information et de la communication (STIC) | % | 10 |  | 10 | 9 |  | 12 |
+| Part des moyens de l’ANR relevant de domaines prioritaires | % |  |  |  | 70 |  |  |
 <!-- /tableau -->
-
-Part des crédits de la mission attribués aux sciences de la vie (SDV) Part des crédits de la mission attribués aux sciences et technologies de l’information et de la communication (STIC) Part des moyens de l’ANR relevant de domaines prioritaires
 
 <!-- p. 265 -->
 <!-- entete-page: PLF 2006 Programme 172 : Orientation et pilotage de la recherche -->
@@ -11115,15 +11109,15 @@ Les parts respectives des SDV et des STIC représentent en prévision 2005 40 % 
 <!-- tableau id=p265-t267 pages=265 -->
 Indicateur n° 2 : Proportion d’allocations de recherche et de conventions CIFRE attribuées dans chacun des domaines prioritaires (sciences du vivant et sciences et technologies de l’information et de la communication).
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| % | 21 |  | 21,5 |  |  | 25 |
-| % | 13 |  | 12,5 |  |  | 16 |
-| % | 13 |  | 12 |  |  | n.d. |
-| % | n.d. |  | n.d. |  |  | n.d. |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Proportion d’allocations attribuées en sciences de la vie | % | 21 |  | 21,5 |  |  | 25 |
+| Proportion d’allocations attribuées en sciences et technologies de l’information et de la communication (STIC) | % | 13 |  | 12,5 |  |  | 16 |
+| Proportion de conventions CIFRE attribuées en sciences de la vie | % | 13 |  | 12 |  |  | n.d. |
+| Proportion de conventions CIFRE attribuées en sciences et technologies de l’information et de la communication | % | n.d. |  | n.d. |  |  | n.d. |
 <!-- /tableau -->
 
-Proportion d’allocations attribuées en sciences de la vie Proportion d’allocations attribuées en sciences et technologies de l’information et de la communication (STIC) Proportion de conventions CIFRE attribuées en sciences de la vie Proportion de conventions CIFRE attribuées en sciences et technologies de l’information et de la communication Précisions méthodologiques :
+Précisions méthodologiques :
 
 Cet indicateur est construit à partir d’une enquête annuelle sur les écoles doctorales (et les conventions CIFRE) menée par le ministère de la recherche et tend à mesurer la part de financement consacrée à la formation d’un vivier de compétences scientifiques de haut niveau dans les disciplines définies comme prioritaires, les sciences du vivant et les sciences et technologies de l’information et de la communication.
 
@@ -11251,17 +11245,17 @@ Un dispositif équivalent (les conventions CIFRE) permet de favoriser la prépar
 <!-- tableau id=p267-t522 pages=267 -->
 Indicateur n° 1 : Pourcentage des doctorants allocataires soutenant leur thèse en trois ans au plus dans les principales disciplines et pourcentage des doctorants CIFRE soutenant leur thèse en trois ans au plus
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| % |  |  | 33 |  |  | 60 |
-| % |  |  | n.d. |  |  |  |
-| % |  |  | n.d. |  |  |  |
-| % |  |  | 37 |  |  |  |
-| % |  |  | n.d. |  |  |  |
-| % |  |  | n.d. |  |  |  |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Pourcentage de doctorants allocataires soutenant leur thèse en 3 ans au plus (a) | % |  |  | 33 |  |  | 60 |
+| Pourcentage de doctorants non allocataires soutenant leur thèse en 3 ans au plus (b) | % |  |  | n.d. |  |  |  |
+| Ecart entre doctorants allocataires et non allocataires (a-b) | % |  |  | n.d. |  |  |  |
+| Pourcentage de doctorants CIFRE soutenant leur thèse en 3 ans au plus (c) | % |  |  | 37 |  |  |  |
+| Pourcentage de doctorants non CIFRE soutenant leur thèse en 3 ans au plus (d) | % |  |  | n.d. |  |  |  |
+| Ecart entre doctorants CIFRE et non CIFRE (c-d) | % |  |  | n.d. |  |  |  |
 <!-- /tableau -->
 
-Pourcentage de doctorants allocataires soutenant leur thèse en 3 ans au plus (a) Pourcentage de doctorants non allocataires soutenant leur thèse en 3 ans au plus (b) Ecart entre doctorants allocataires et non allocataires (a-b) Pourcentage de doctorants CIFRE soutenant leur thèse en 3 ans au plus (c) Pourcentage de doctorants non CIFRE soutenant leur thèse en 3 ans au plus (d) Ecart entre doctorants CIFRE et non CIFRE (c-d) Précisions méthodologiques :
+Précisions méthodologiques :
 
 Cet indicateur mesure l’efficacité respective des dispositifs « allocataires » et CIFRE. Il prend en compte les thèses soutenues par les doctorants jusqu’au 31 décembre qui suit la fin de leur 3ème année universitaire.
 
@@ -11278,14 +11272,14 @@ Le sous-indicateur relatif aux conventions CIFRE est produit à partir des donn�
 <!-- tableau id=p268-t180 pages=268 -->
 Indicateur n° 2 : Indicateur d’insertion professionnelle.
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| % |  |  | 90,8 |  |  | 93 |
-| % |  |  | 93,8 |  |  | 95 |
-| % |  |  | (*) |  |  |  |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Proportion de docteurs allocataires insérés professionnellement (CDI+CDD) trois ans après leur thèse | % |  |  | 90,8 |  |  | 93 |
+| proportion de docteurs CIFRE insérés professionnellement (CDD+CDI) trois ans après leur thèse | % |  |  | 93,8 |  |  | 95 |
+| Proportion de techniciens CORTECHS (conventions de formation par la recherche des techniciens supérieurs) insérés professionnellement (CDI+CDD) 6 mois après la fin de la convention ANVAR/entreprise | % |  |  | (*) |  |  |  |
 <!-- /tableau -->
 
-Proportion de docteurs allocataires insérés professionnellement (CDI+CDD) trois ans après leur thèse proportion de docteurs CIFRE insérés professionnellement (CDD+CDI) trois ans après leur thèse Proportion de techniciens CORTECHS (conventions de formation par la recherche des techniciens supérieurs) insérés professionnellement (CDI+CDD) 6 mois après la fin de la convention ANVAR/entreprise Précisions méthodologiques :
+Précisions méthodologiques :
 
 Le Centre d’études et de recherches sur les qualifications (CEREQ) a réalisé depuis 1987 une série de cinq enquêtes sur l’insertion des sortants de l’enseignement supérieur. Ces enquêtes rétrospectives ont permis de reconstituer les trois premières années de vie active des jeunes diplômés sur le marché du travail. Ces enquêtes dites « Génération » portent sur des populations de jeunes de nationalité française et âgés de moins de 35 ans. Les enquêtes « Génération » ne portent que sur « des primo-sortants »,  c’est-à-dire des jeunes qui n’ont pas connu d’interruption d’études de plus d’un an. L’indicateur n’étant disponible que tous les trois ans, le relais sera pris par un indicateur annuel produit par la DEP à partir de l’enquête « suivi des doctorants et des docteurs ».
 
@@ -11300,13 +11294,11 @@ La place croissante des technologies dans notre vie quotidienne, la rapidité de
 <!-- tableau id=p268-t629 pages=268 -->
 Indicateur n° 1 : Qualité des liens entre science et société.
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| % |  |  | 73 |  |  | 78 |
-| % |  |  | 12 |  |  | 23 |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Part de la population européenne qui estime que la science et la technologie améliorent la qualité de vie (santé, bien-être, confort) | % |  |  | 73 |  |  | 78 |
+| Part de la population européenne qui estime que les progrès scientifiques et technologiques permettront de rendre les ressources naturelles de la planète inépuisables | % |  |  | 12 |  |  | 23 |
 <!-- /tableau -->
-
-Part de la population européenne qui estime que la science et la technologie améliorent la qualité de vie (santé, bien-être, confort) Part de la population européenne qui estime que les progrès scientifiques et technologiques permettront de rendre les ressources naturelles de la planète inépuisables
 
 <!-- p. 269 -->
 <!-- entete-page: PLF 2006 Programme 172 : Orientation et pilotage de la recherche -->
@@ -13732,12 +13724,12 @@ Le périmètre des activités concernées au sein du CEA correspond aux programm
 <!-- tableau id=p330-t107 pages=330 -->
 Indicateur n° 1 : Taux d’atteinte des résultats dans les délais prévus sur le volet « déchets radioactifs, maîtrise de l’impact des activités nucléaires » (CEA).
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| % | 33 | 100 | 100 | 100 | 100 | 100 |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Déchets et maîtrise de l’impact | % | 33 | 100 | 100 | 100 | 100 | 100 |
 <!-- /tableau -->
 
-Déchets et maîtrise de l’impact Précisions méthodologiques : nombre de résultats effectivement livrés sur ce volet et sur la période considérée rapporté au nombre de résultats prévus.
+Précisions méthodologiques : nombre de résultats effectivement livrés sur ce volet et sur la période considérée rapporté au nombre de résultats prévus.
 
 Parmi les jalons réalisés, on peut citer :
 
@@ -13778,15 +13770,15 @@ En effet, celui-ci peut s’effectuer sous trois formes : les contrats de recher
 <!-- tableau id=p331-t097 pages=331 -->
 Indicateur n° 1 : Mesure de la qualité des travaux du CEA et de l’IFP et de leur impact auprès des industriels.
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| Nombre | 41 |  | 48 | 50 | 52 | 60 |
-| nombre |  |  | 21 | 22 | 24 | 35 |
-| % |  |  | 0 | 0 | 3 | 10 |
-| % |  |  | 0 | 0 | 3 | 20 |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Nombre de brevets CEA déposés dans le domaine des NTE | Nombre | 41 |  | 48 | 50 | 52 | 60 |
+| Nombre de brevets IFP déposés dans le domaine des NTE | nombre |  |  | 21 | 22 | 24 | 35 |
+| Nombre de brevets CEA dans le domaine des NTE faisant l’objet d’accord de licences d’exploitation ou de cession, rapporté au nombre de brevets déposés | % |  |  | 0 | 0 | 3 | 10 |
+| Nombre de brevets IFP dans le domaine des NTE faisant l’objet d’accord de licences d’exploitation ou de cession, rapporté au nombre de brevets déposés | % |  |  | 0 | 0 | 3 | 20 |
 <!-- /tableau -->
 
-Nombre de brevets CEA déposés dans le domaine des NTE Nombre de brevets IFP déposés dans le domaine des NTE Nombre de brevets CEA dans le domaine des NTE faisant l’objet d’accord de licences d’exploitation ou de cession, rapporté au nombre de brevets déposés Nombre de brevets IFP dans le domaine des NTE faisant l’objet d’accord de licences d’exploitation ou de cession, rapporté au nombre de brevets déposés Précisions méthodologiques :
+Précisions méthodologiques :
 
 ###### Source des données : CEA et IFP
 
@@ -13915,19 +13907,14 @@ recherche exploratoire).
 <!-- tableau id=p333-t445 pages=333 -->
 Indicateur n° 1 : Mesure de l’efficience de la recherche.
 
-| Unités | 2003 › Réalisation › Non | 2004 › Prévision | 2004 › Réalisation › Non | 2005 › Prévision › Non | 2006 › Prévision › Non | 2010 cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| % | significatif |  | significatif | significatif | significatif | 1 |
-|  |  |  | Non | Non | Non |  |
-| % |  |  | significatif | significatif | significatif | 2 |
-| % |  | 11 |  | 11 | 11 | 13 |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 › cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Produit des redevances et licences sur brevets CEA dans le domaine des NTE / charges directes de l’établissement relatives aux NTE | % | Non significatif |  | Non significatif | Non significatif | Non significatif | 1 |
+| Produit des redevances et licences sur brevets IFP dans le domaine des NTE / charges directes de l’établissement relatives aux NTE | % |  |  | Non significatif | Non significatif | Non significatif | 2 |
+| Produit des redevances et licences sur les brevets IFP hors NTE / charges directes sur même périmètre (hors dividendes) | % |  | 11 |  | 11 | 11 | 13 |
 <!-- /tableau -->
 
-Produit des redevances et licences sur brevets CEA dans le domaine des NTE / charges directes de l’établissement relatives aux NTE
-
-Produit des redevances et licences sur brevets IFP dans le domaine des NTE / charges directes de l’établissement relatives aux NTE
-
-Produit des redevances et licences sur les brevets IFP hors NTE / charges directes sur même périmètre (hors dividendes) Précisions méthodologiques :
+Précisions méthodologiques :
 
 ###### Source des données : CEA et IFP
 
@@ -16089,13 +16076,13 @@ Choix des indicateurs : Dans un contexte d’action partenariale l’effort dire
 <!-- tableau id=p387-t564 pages=387 -->
 Indicateur n° 1 : Effet de levier des crédits incitatifs.
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| ratio | 1,48 | 1,48 | 1,48 | 1,46 | 1,57 | 1,70 |
-| ratio | 0,63 | 0,63 | 0,63 | 0,63 | 0,68 | 0,80 |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| effet de levier des crédits incitatifs | ratio | 1,48 | 1,48 | 1,48 | 1,46 | 1,57 | 1,70 |
+| effet de levier des crédits incitatifs sur les partenaires économiques | ratio | 0,63 | 0,63 | 0,63 | 0,63 | 0,68 | 0,80 |
 <!-- /tableau -->
 
-effet de levier des crédits incitatifs effet de levier des crédits incitatifs sur les partenaires économiques Précisions méthodologiques :
+Précisions méthodologiques :
 
 ###### Sources des données : RGCU, PUCA, PREDIT.
 
@@ -16110,14 +16097,14 @@ Explications sur la construction de l’indicateur : C’est le montant total de
 <!-- tableau id=p388-t097 pages=388 -->
 Indicateur n° 2 : Part des contrats de recherche sur les recettes totales des organismes.
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| % | 12 | 12 | 12 | 12 | 12 | 15 |
-| % | 2 | 2 | 2 | 3 | 3 | 4 |
-| % | 2 | 3 | 3 | 3 | 3 | 4 |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| part des contrats de recherche sur les recettes totales des organismes | % | 12 | 12 | 12 | 12 | 12 | 15 |
+| part des contrats des partenaires économiques dans les recettes totales des organismes | % | 2 | 2 | 2 | 3 | 3 | 4 |
+| part des contrats européens dans les recettes totales des organismes | % | 2 | 3 | 3 | 3 | 3 | 4 |
 <!-- /tableau -->
 
-part des contrats de recherche sur les recettes totales des organismes part des contrats des partenaires économiques dans les recettes totales des organismes part des contrats européens dans les recettes totales des organismes Précisions méthodologiques :
+Précisions méthodologiques :
 
 Sources des données : Organismes (CSTB, LCPC, INRETS).
 
@@ -17607,12 +17594,10 @@ Le second enjeu stratégique est de soutenir le développement et la structurati
 <!-- tableau id=p428-t355 pages=428 -->
 dans les domaines du patrimoine et de la création
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| Nombre |  |  | 0,68 | 0,68 | 0,74 | 1 |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Moyenne des publications dans les laboratoires (CRCDG, C2RMF et LRMH) | Nombre |  |  | 0,68 | 0,68 | 0,74 | 1 |
 <!-- /tableau -->
-
-Moyenne des publications dans les laboratoires (CRCDG, C2RMF et LRMH)
 
 ###### Précisions méthodologiques :
 
@@ -17653,12 +17638,10 @@ Cet objectif vise à mesurer la qualité de la recherche française à travers s
 <!-- tableau id=p429-t311 pages=429 -->
 Indicateur n° 1 : Part des crédits destinés à des projets de recherche menés en coopération avec des institutions européennes ou soutenus par des fonds de la communauté européenne par rapport au total des crédits destinés à des projets de recherche :
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| % |  |  | 8,62% | 7,52% | 8% | 12% |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Moyenne pour les 3 laboratoires de la part des crédits affectés à des projets européens | % |  |  | 8,62% | 7,52% | 8% | 12% |
 <!-- /tableau -->
-
-Moyenne pour les 3 laboratoires de la part des crédits affectés à des projets européens
 
 ###### Précisions méthodologiques :
 
@@ -17681,15 +17664,13 @@ La Cité des Sciences et de l'industrie (CSI) participe également à cette diff
 <!-- tableau id=p430-t107 pages=430 -->
 Indicateur n° 1 : Evolution du nombre de visites des bases de données et des collections en ligne dans les domaines suivants :
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| % |  |  |  |  |  |  |
-| Nombre |  |  | 7.245.831 |  |  | \+ |
-| Nombre |  |  | 387.800 |  |  | \+ |
-| % |  |  |  |  |  |  |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Taux d’évolution du nombre de visites des sites Patrimoines | % |  |  |  |  |  |  |
+| Nombre de visites des sites Patrimoines | Nombre |  |  | 7.245.831 |  |  | \+ |
+| Nombre de visites des sites Création | Nombre |  |  | 387.800 |  |  | \+ |
+| Taux d’évolution du nombre de visites des sites création | % |  |  |  |  |  |  |
 <!-- /tableau -->
-
-Taux d’évolution du nombre de visites des sites Patrimoines Nombre de visites des sites Patrimoines Nombre de visites des sites Création Taux d’évolution du nombre de visites des sites création
 
 ###### Précisions méthodologiques :
 
@@ -17704,15 +17685,13 @@ Ont été prises en compte les bases suivantes : pour le patrimoine, base du lab
 <!-- tableau id=p430-t406 pages=430 -->
 Indicateur n° 2 : Evolution du nombre annuel de visites virtuelles de la CSI  et du Palais de la Découverte.
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| Nombre | 3.168.862 |  | 5.283.147 | 5.400.000 | 5.550.000 | 5.550.000 |
-| % |  |  | \+66,7% | \+2,2% | \+2,8% | 0% |
-| Nombre |  |  |  |  |  |  |
-| % |  |  |  |  |  |  |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| CSI : nombre de visites virtuelles | Nombre | 3.168.862 |  | 5.283.147 | 5.400.000 | 5.550.000 | 5.550.000 |
+| CSI : taux d’évolution du nombre de visites virtuelles | % |  |  | \+66,7% | \+2,2% | \+2,8% | 0% |
+| Palais de la Découverte : nombre de visites virtuelles | Nombre |  |  |  |  |  |  |
+| Palais de la Découverte : taux d’évolution du nombre de visites virtuelles | % |  |  |  |  |  |  |
 <!-- /tableau -->
-
-CSI : nombre de visites virtuelles CSI : taux d’évolution du nombre de visites virtuelles Palais de la Découverte : nombre de visites virtuelles Palais de la Découverte : taux d’évolution du nombre de visites virtuelles
 
 ###### Précisions méthodologiques :
 
@@ -17727,12 +17706,11 @@ CSI : nombre de visites virtuelles CSI : taux d’évolution du nombre de visite
 <!-- tableau id=p430-t661 pages=430 -->
 Indicateur n° 3 : Temps moyen de connexion aux sites de la CSI et du Palais de la Découverte
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| Nombre de pages vues |  |  | 5,6 |  | 5,8 | 6 |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 › cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| CSI | Nombre de pages vues |  |  | 5,6 |  | 5,8 | 6 |
+| Palais de la Découverte |  |  |  |  |  |  |  |
 <!-- /tableau -->
-
-CSI Palais de la Découverte
 
 <!-- p. 431 -->
 <!-- entete-page: PLF 2006 Programme 186 : Recherche culturelle et culture scientifique -->
@@ -17751,15 +17729,13 @@ CSI Palais de la Découverte
 <!-- tableau id=p431-t210 pages=431 -->
 Indicateur n° 4 : Evolution du nombre annuel de visites physiques de la CSI et du Palais de la Découverte
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| Nombre | 2.914.000 |  | 2.813.000 | 2.838.862 | 2.779.080 | 3.089.080 |
-| % |  |  | -3,47% | 0,92% | -2,11% | 11,15% |
-| % |  |  |  |  |  |  |
-| % |  |  |  |  |  |  |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| CSI : fréquentation physique | Nombre | 2.914.000 |  | 2.813.000 | 2.838.862 | 2.779.080 | 3.089.080 |
+| CSI : taux d’évolution de la fréquentation | % |  |  | -3,47% | 0,92% | -2,11% | 11,15% |
+| Palais de la Découverte : fréquentation physique | % |  |  |  |  |  |  |
+| Palais de la Découverte : taux d’évolution de la fréquentation | % |  |  |  |  |  |  |
 <!-- /tableau -->
-
-CSI : fréquentation physique CSI : taux d’évolution de la fréquentation Palais de la Découverte : fréquentation physique Palais de la Découverte : taux d’évolution de la fréquentation
 
 ###### Précisions méthodologiques :
 
@@ -17798,13 +17774,11 @@ L'augmentation de la fréquentation, la recherche de partenariats via la fondati
 <!-- tableau id=p432-t097 pages=432 -->
 Indicateur n° 1 : Part de ressources propres de la CSI et du Palais de la Découverte.
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| % | 21,99% | 21,40% | 21,40% | 21,22% | 19,55% | 22% |
-| % |  |  |  |  |  |  |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| CSI | % | 21,99% | 21,40% | 21,40% | 21,22% | 19,55% | 22% |
+| Palais de la Découverte | % |  |  |  |  |  |  |
 <!-- /tableau -->
-
-CSI Palais de la Découverte
 
 ###### Précisions méthodologiques :
 

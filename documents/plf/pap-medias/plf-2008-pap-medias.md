@@ -417,35 +417,17 @@ Deux indicateurs ont été retenus pour cet objectif : la pénétration commerci
 <!-- tableau id=p023-t532 pages=23 -->
 (du point de vue du citoyen)
 
-| Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision actualisée | 2008 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| Nbre | 264 | 281 | 275 | 302 | 308 |
-| Nbre | 338 | 383 | 415 | 400 | 466 |
-| Nbre | 166 | 176 | 175 | 179 | 212 |
-| Nbre | 570 | 583 | 600 | 620 | 720 |
-| Nbre | 745 | 793 | 785 | 781 | 882 |
-| Nbre | 1 384 | 1 429 | 1 350 | 1 420 | 1 549 |
-| Nbre | 318 | 344 | 350 | 371 | 406 |
-| Nbre | 3 785 | 3 989 | 3 950 | 4 073 | 4 541 |
+|  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision actualisée | 2008 Prévision | 2012 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Afrique | Nbre | 264 | 281 | 275 | 302 | 308 | Variation positive de l’indicateur |
+| Amérique latine | Nbre | 338 | 383 | 415 | 400 | 466 | Variation positive de l’indicateur |
+| Amérique du Nord | Nbre | 166 | 176 | 175 | 179 | 212 | Variation positive de l’indicateur |
+| Asie | Nbre | 570 | 583 | 600 | 620 | 720 | Variation positive de l’indicateur |
+| Europe | Nbre | 745 | 793 | 785 | 781 | 882 | Variation positive de l’indicateur |
+| France | Nbre | 1 384 | 1 429 | 1 350 | 1 420 | 1 549 | Variation positive de l’indicateur |
+| Moyen-Orient | Nbre | 318 | 344 | 350 | 371 | 406 | Variation positive de l’indicateur |
+| Total | Nbre | 3 785 | 3 989 | 3 950 | 4 073 | 4 541 | Variation positive de l’indicateur |
 <!-- /tableau -->
-
-2012 Cible
-
-Afrique Variation positive de l’indicateur
-
-Amérique latine Variation positive de l’indicateur
-
-Amérique du Nord Variation positive de l’indicateur
-
-Asie Variation positive de l’indicateur
-
-Europe Variation positive de l’indicateur
-
-France Variation positive de l’indicateur
-
-Moyen-Orient Variation positive de l’indicateur
-
-Total Variation positive de l’indicateur
 
 <!-- p. 24 -->
 <!-- entete-page: 24 Presse Programme n° 180 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2008 -->

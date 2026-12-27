@@ -1610,27 +1610,13 @@ La sincérité de la loi de finances implique que la qualité des prévisions fo
 <!-- tableau id=p063-t435 pages=63 -->
 (du point de vue du citoyen)
 
-| Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision actualisée | 2008 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| Points | 1,7 | 2,0 | ND | 2,0 | voir RESF 2008 |
-| Points | 1,7 | 2 | ND | 2,0-2,5 | voir RESF 2008 |
-| Points | 1,8 | 1,6 | ND | 1,8 | voir RESF 2008 |
-| Points | 1,8 | 1,6 | ND | 1,7 | voir RESF 2008 |
+|  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision actualisée | 2008 Prévision | 2008 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Ecart prévisions de croissance des instituts de conjoncture / réalisation | Points | 1,7 | 2,0 | ND | 2,0 | voir RESF 2008 |  |
+| Ecart prévision de croissance du Gouvernement / réalisation | Points | 1,7 | 2 | ND | 2,0-2,5 | voir RESF 2008 |  |
+| Ecart prévision d’inflation du Gouvernement / réalisation | Points | 1,8 | 1,6 | ND | 1,8 | voir RESF 2008 |  |
+| Ecart prévisions d’inflation des instituts de conjoncture / réalisation | Points | 1,8 | 1,6 | ND | 1,7 | voir RESF 2008 |  |
 <!-- /tableau -->
-
-2008 Cible
-
-Ecart prévisions de croissance des instituts de conjoncture /  réalisation
-
-Ecart prévision de croissance du
-
-Gouvernement / réalisation
-
-Ecart prévision d’inflation du
-
-Gouvernement / réalisation
-
-Ecart prévisions d’inflation des instituts de conjoncture / réalisation
 
 Source des données : Pour 2005 (respectivement 2006 et 2007), les prévisions sont extraites du rapport économique social et financier 2005 (respectivement 2006 et 2007). Les prévisions des instituts de conjoncture correspondent aux prévisions du groupe technique. A l’heure d’impression des projets annuels de performances, les prévisions 2008 du Gouvernement en matière de croissance et d’inflation n’ont pas encore été arrêtées. En revanche lors de la publication des projets annuels de performances, ces prévisions seront accessibles dans le Rapport économique social et financier 2008.
 
@@ -1674,62 +1660,30 @@ Les normes européennes contribuent à renforcer l’harmonisation des condition
 <!-- tableau id=p065-t241 pages=65 -->
 (du point de vue du citoyen)
 
-| Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision actualisée | 2008 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| Nombre | 2 | 1 | 1 | 0 | 0 |
-| % | 40 | 25 | 14 | 0 | 0 |
-| Nombre | 0 | 0 | 0 | 0 | 0 |
-| › % | 0 | 0 | 0 | 0 | 0 |
+|  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision actualisée | 2008 Prévision | 2008 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Nombre de directives nécessitant des mesures de transposition de nature législative et dont la date limite de transposition est intervenue au cours de l’année de référence | Nombre | 2 | 1 | 1 | 0 | 0 | 0 |
+| Pourcentage | % | 40 | 25 | 14 | 0 | 0 | 0 |
+| Nombre de directives nécessitant des mesures de transposition de nature réglementaire et dont la date limite de transposition est intervenue au cours de l’année de référence | Nombre | 0 | 0 | 0 | 0 | 0 | 0 |
+| Pourcentage | › % | 0 | 0 | 0 | 0 | 0 | 0 |
 <!-- /tableau -->
 
-2008 Cible
-
-Nombre de directives nécessitant des
-
-0
-
-mesures de transposition de nature législative et dont la date limite de transposition est intervenue au cours de l’année de référence
-
-Pourcentage 0
-
-Nombre de directives nécessitant des
-
-0
-
-mesures de transposition de nature réglementaire et dont la date limite de transposition est intervenue au cours de l’année de référence
-
-Pourcentage 0 Précisions méthodologiques : Source des données : SGAE (ex-SGCI), DGTPE L’indicateur est construit à partir d’un tableau de bord des textes de transposition des directives communautaires relevant du périmètre de compétence de la DGTPE. Les transpositions par voie législative correspondent aux transpositions législatives stricto sensu ainsi qu’aux textes réglementaires d’application. Les transpositions par voie réglementaire correspondent aux directives ne nécessitant pas l’adoption de mesures de nature législative. Le flux est constitué par l’ensemble des directives dont la date de transposition arrive à échéance l’année considérée.
+Précisions méthodologiques : Source des données : SGAE (ex-SGCI), DGTPE L’indicateur est construit à partir d’un tableau de bord des textes de transposition des directives communautaires relevant du périmètre de compétence de la DGTPE. Les transpositions par voie législative correspondent aux transpositions législatives stricto sensu ainsi qu’aux textes réglementaires d’application. Les transpositions par voie réglementaire correspondent aux directives ne nécessitant pas l’adoption de mesures de nature législative. Le flux est constitué par l’ensemble des directives dont la date de transposition arrive à échéance l’année considérée.
 
 ### INDICATEUR 3.2 : Nombre de directives restant à transposer et dont la date de transposition est dépassée
 
 <!-- tableau id=p065-t524 pages=65 -->
 (du point de vue du citoyen)
 
-| Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision actualisée | 2008 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| Nombre | 6 | 1 | 1 | 1 | 0 |
-| % | 55 | 14 | 0 | 14 | 0 |
-| Nombre | 0 | 0 | 0 | 0 | 0 |
-| › % | 0 | 14 | 0 | 0 | 0 |
+|  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision actualisée | 2008 Prévision | 2008 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Nombre de directives nécessitant des mesures de transposition de nature législative et dont la date limite de transposition est dépassée | Nombre | 6 | 1 | 1 | 1 | 0 | 0 |
+| Pourcentage | % | 55 | 14 | 0 | 14 | 0 | 0 |
+| Nombre de directives nécessitant des mesures de transposition de nature réglementaire et dont la date limite de transposition est dépassée | Nombre | 0 | 0 | 0 | 0 | 0 | 0 |
+| Pourcentage | › % | 0 | 14 | 0 | 0 | 0 | 0 |
 <!-- /tableau -->
 
-2008 Cible
-
-Nombre de directives nécessitant des
-
-0
-
-mesures de transposition de nature législative et dont la date limite de transposition est dépassée
-
-Pourcentage 0
-
-Nombre de directives nécessitant des
-
-0
-
-mesures de transposition de nature réglementaire et dont la date limite de transposition est dépassée
-
-Pourcentage 0 Précisions méthodologiques : Source des données : SGAE (ex SGCI). L’indicateur est construit à partir d’un tableau de bord des textes de transposition des directives communautaires relevant du périmètre de compétence de la DGTPE. Les transpositions par voie législative correspondent aux transpositions législatives stricto sensu ainsi qu’aux textes réglementaires d’application. Les transpositions par voie réglementaire correspondent aux directives ne nécessitant pas l’adoption de mesures de nature législative. Le stock est constitué par l’ensemble des directives dont la date de transposition est dépassée, c’est-à-dire le stock des directives de l’année n-1 auquel s’ajoute le flux de l’année.
+Précisions méthodologiques : Source des données : SGAE (ex SGCI). L’indicateur est construit à partir d’un tableau de bord des textes de transposition des directives communautaires relevant du périmètre de compétence de la DGTPE. Les transpositions par voie législative correspondent aux transpositions législatives stricto sensu ainsi qu’aux textes réglementaires d’application. Les transpositions par voie réglementaire correspondent aux directives ne nécessitant pas l’adoption de mesures de nature législative. Le stock est constitué par l’ensemble des directives dont la date de transposition est dépassée, c’est-à-dire le stock des directives de l’année n-1 auquel s’ajoute le flux de l’année.
 
 <!-- p. 66 -->
 <!-- entete-page: 66 Politique économique et de l’emploi Programme n° 305 JUSTIFICATION AU PREMIER EURO PLF 2008 -->

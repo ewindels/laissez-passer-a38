@@ -1698,24 +1698,14 @@ Sources des données :  CES.
 <!-- tableau id=p059-t440 pages=59 -->
 INDICATEUR 1.2 : Etre un lieu d’échange et de dialogue
 
-| Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation |
-| --- | --- | --- | --- | --- | --- |
-| Nombre | 298 | 329 |  | ND | 354 |
-| Nombre | 16 | 13 |  | ND | 17 |
-| Nombre | 117 | 230 |  | ND | 223 |
-| Nombre | 74 | 65 |  | ND | 63 |
-| Nombre | 21 | 19 |  | ND | 18 |
+|  | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | Cible PAP 2006 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Nombre de réunions de sections | Nombre | 298 | 329 |  | ND | 354 |  |
+| Nombre de plénières | Nombre | 16 | 13 |  | ND | 17 |  |
+| Nombre d’auditions de personnalités extérieures en section | Nombre | 117 | 230 |  | ND | 223 |  |
+| Nombre de colloques tenus au Conseil économique et social | Nombre | 74 | 65 |  | ND | 63 |  |
+| dont colloques organisés par le Conseil économique et social ou en partenariat | Nombre | 21 | 19 |  | ND | 18 |  |
 <!-- /tableau -->
-
-Cible PAP 2006
-
-Nombre de réunions de sections
-
-Nombre de plénières
-
-Nombre d’auditions de personnalités extérieures en section
-
-Nombre de colloques tenus au Conseil économique et social dont colloques organisés par le Conseil économique et social ou en partenariat
 
 Sources des données :  CES.
 

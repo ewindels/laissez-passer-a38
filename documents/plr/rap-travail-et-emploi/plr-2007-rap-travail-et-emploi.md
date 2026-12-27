@@ -2070,70 +2070,24 @@ L’action de l’ANPE en faveur des demandeurs d’emploi en 2007 traduit la po
 <!-- tableau id=p077-t626 pages=77 -->
 (du point de vue du citoyen)
 
-| Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision mi 2007 | 2007 Réalisation |
-| --- | --- | --- | --- | --- | --- |
-| % |  | 46 | 61 | 44 | 67 |
-| % |  | 42 | 62 | 47 | 62 |
-| % |  | 21 | 28 | 26 | 14 |
-| % |  | 20 | 26 | 22 | 17 |
+|  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision mi 2007 | 2007 Réalisation | 2008 Cible PAP 2007 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| CIE : Demandeurs d’emploi de longue durée sortis d’un CIE et ayant retrouvé un emploi durable / total des sorties du CIE | % |  | 46 | 61 | 44 | 67 | 65 |
+| CIE : Seniors sortis d’un CIE et ayant retrouvé un emploi durable / total des sorties du CIE | % |  | 42 | 62 | 47 | 62 | 65 |
+| CAE : Demandeurs d’emploi de longue durée sortis d’un CAE et ayant retrouvé un emploi durable / total des sorties du CAE | % |  | 21 | 28 | 26 | 14 | 35 |
+| CAE : Seniors sortis d’un CAE et ayant retrouvé un emploi durable / total des sorties du CAE | % |  | 20 | 26 | 22 | 17 | 35 |
 <!-- /tableau -->
-
-2008 Cible PAP 2007
-
-CIE : Demandeurs d’emploi de longue
-
-65
-
-durée sortis d’un CIE et ayant retrouvé un emploi durable / total des sorties du CIE
-
-CIE : Seniors sortis d’un CIE et ayant
-
-65
-
-retrouvé un emploi durable / total des sorties du CIE
-
-CAE : Demandeurs d’emploi de longue
-
-35
-
-durée sortis d’un CAE et ayant retrouvé un emploi durable / total des sorties du CAE
-
-CAE : Seniors sortis d’un CAE et ayant
-
-35
-
-retrouvé un emploi durable / total des sorties du CAE
 
 <!-- p. 78 -->
 <!-- entete-page: 78 Accès et retour à l’emploi Programme n° 102 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2007 -->
 
 <!-- tableau id=p078-t113 pages=78 -->
-| Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision mi 2007 | 2007 Réalisation |
-| --- | --- | --- | --- | --- | --- |
-| % |  | 15 | 26 | 16 | 15 |
-| % |  | 20 | 30 | 20 | 21 |
-| % |  | 26 | 28 | 25 | 35 |
+|  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision mi 2007 | 2007 Réalisation | 2008 Cible PAP 2007 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Contrat d’avenir : bénéficiaires du RMI sortis d’un contrat d’avenir et ayant retrouvé un emploi durable/total des sorties du contrat d’avenir | % |  | 15 | 26 | 16 | 15 | 30 |
+| Contrat d’avenir : bénéficiaires de l’ASS, de l’API et de l’AAH sortis d’un contrat d’avenir et ayant retrouvé un emploi durable/total des sorties du contrat d’avenir | % |  | 20 | 30 | 20 | 21 | 32 |
+| CIRMA : bénéficiaires de l’ASS, de l’API et de l’AAH sortis d’un CI-RMA et ayant retrouvé un emploi durable/total des sorties du CI-RMA | % |  | 26 | 28 | 25 | 35 | 31 |
 <!-- /tableau -->
-
-2008 Cible PAP 2007
-
-Contrat d’avenir : bénéficiaires du RMI
-
-30
-
-sortis d’un contrat d’avenir et ayant retrouvé un emploi durable/total des sorties du contrat d’avenir
-
-Contrat d’avenir : bénéficiaires de l’ASS,
-
-32
-
-de l’API et de l’AAH sortis d’un contrat d’avenir et ayant retrouvé un emploi durable/total des sorties du contrat d’avenir
-
-CIRMA : bénéficiaires de l’ASS, de l’API et
-
-31
-
-de l’AAH sortis d’un CI-RMA et ayant retrouvé un emploi durable/total des sorties du CI-RMA
 
 Commentaires techniques : Source des données : CNASEA - DARES Périmètre des données : Numérateur : Nombre de personnes en CDI, en CDD de plus de 6 mois, de titulaires de la fonction publique et de travailleurs indépendants, 6 mois après la sortie de contrats aidés CIE, CAE, contrats d’avenir ou CI-RMA. Période de référence couverte : les données 2007 couvrent le premier trimestre 2007. Fiabilité des données : les données fournies sont de bonne qualité, étant obtenues par enquête menée par le CNASEA auprès des sortants de contrats aidés et retraitées par la DARES. Cependant, pour 2007, les données n’ont pas fait l’objet d’un retraitement de la DARES tenant compte de la non-réponse. Il s’agit donc de données brutes issues directement de l’enquête sortants de contrats aidés.
 

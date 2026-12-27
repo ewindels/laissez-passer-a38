@@ -811,13 +811,11 @@ S'agissant de la pertinence et de la qualité des outils de diffusion dématéri
 <!-- tableau id=p031-t257 pages=31 -->
 Indicateur n° 1 : nombre de visiteurs uniques sur les sites
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| milliers |  |  | 10298 | 10500 | 10700 | 10800 |
-| milliers |  |  | 3082 | 3200 | 3400 | 3500 |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Site Legifrance | milliers |  |  | 10298 | 10500 | 10700 | 10800 |
+| Site Journal Officiel | milliers |  |  | 3082 | 3200 | 3400 | 3500 |
 <!-- /tableau -->
-
-Site Legifrance Site Journal Officiel
 
 ###### Précisions méthodologiques :
 
@@ -836,13 +834,11 @@ Site Legifrance Site Journal Officiel
 <!-- tableau id=p031-t518 pages=31 -->
 Indicateur n° 2 : satisfaction des visiteurs des sites
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| % |  |  |  |  |  |  |
-| % |  |  |  | 58 | 60 |  |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Site Legifrance | % |  |  |  |  |  |  |
+| Site Journal Officiel | % |  |  |  | 58 | 60 |  |
 <!-- /tableau -->
-
-Site Legifrance Site Journal Officiel
 
 ###### Précisions méthodologiques :
 

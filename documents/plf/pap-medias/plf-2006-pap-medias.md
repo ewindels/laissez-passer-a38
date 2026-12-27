@@ -393,19 +393,19 @@ L’indicateur retenu pour cet objectif (la pénétration commerciale par zone g
 <!-- tableau id=p017-t300 pages=17 -->
 Indicateur n° 1 : Pénétration commerciale par zone géographique (nombre de clients).
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| Nbre | 223 |  | 229 | 240 | 252 |  |
-| Nbre | 278 |  | 275 | 291 | 308 |  |
-| Nbre | 259 |  | 254 | 284 | 318 |  |
-| Nbre | 400 |  | 440 | 449 | 458 |  |
-| Nbre | 536 |  | 592 | 607 | 622 |  |
-| Nbre | 1.381 |  | 1.369 | 1.380 | 1.391 |  |
-| Nbre | 233 |  | 253 | 279 | 308 |  |
-| Nbre | 3310 |  | 3412 | 3530 | 3657 | 3767 |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Afrique | Nbre | 223 |  | 229 | 240 | 252 |  |
+| Amérique latine | Nbre | 278 |  | 275 | 291 | 308 |  |
+| Amérique du Nord | Nbre | 259 |  | 254 | 284 | 318 |  |
+| Asie | Nbre | 400 |  | 440 | 449 | 458 |  |
+| Europe | Nbre | 536 |  | 592 | 607 | 622 |  |
+| France | Nbre | 1.381 |  | 1.369 | 1.380 | 1.391 |  |
+| Moyen-Orient | Nbre | 233 |  | 253 | 279 | 308 |  |
+| Total | Nbre | 3310 |  | 3412 | 3530 | 3657 | 3767 |
 <!-- /tableau -->
 
-Afrique Amérique latine Amérique du Nord Asie Europe France Moyen-Orient Total Source des données : AFP.
+Source des données : AFP.
 
 ###### Objectif n° 2 (du point de vue du citoyen) : Veiller à l’efficacité de la gestion de l’AFP.
 

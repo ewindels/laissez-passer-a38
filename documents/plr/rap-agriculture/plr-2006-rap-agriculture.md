@@ -2920,37 +2920,19 @@ Commentaires techniques : L’année 2006 a été marquée par la mise en œuvre
 <!-- tableau id=p093-t382 pages=93 -->
 INDICATEUR 4.2 : Respect du calendrier de versement des aides PAC aux exploitants (aides directes).
 
-| Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation |
-| --- | --- | --- | --- | --- | --- |
-| % | 91,57 | 94,03% |  | N.D | 97,12 |
-| % | 95,15 |  |  |  | 97,03 |
-| % | 73,24 |  |  |  | 88,77 |
-| % | 96,80 |  |  |  | 91,97 |
-| % | 93,17 |  |  |  | * |
-| % | 0,96 | 2,3 |  | N.D | 0,76 |
-| % | 0,95 |  |  |  | 0,67 |
-| % | 1,12 |  |  |  | 3,66 |
-| % | 0,47 |  |  |  | 2,35 |
-| % | 1,06 |  |  |  | * |
+|  | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | Cible PAP 2006 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| % de dossiers payés dans un délai inférieur à 8 jours suivant la date prévue pour le paiement | % | 91,57 | 94,03% |  | N.D | 97,12 | N/D (*) |
+| dont aides aux productions végétales | % | 95,15 |  |  |  | 97,03 |  |
+| PMTVA | % | 73,24 |  |  |  | 88,77 |  |
+| prime à la brebis et à la chèvre | % | 96,80 |  |  |  | 91,97 |  |
+| aide directe laitière | % | 93,17 |  |  |  | * |  |
+| % de dossiers non encore payés dans un délai de 2 mois suivant la date fixée pour le paiement | % | 0,96 | 2,3 |  | N.D | 0,76 | N/D (*) |
+| dont aides aux productions végétales | % | 0,95 |  |  |  | 0,67 |  |
+| PMTVA | % | 1,12 |  |  |  | 3,66 |  |
+| prime à la brebis et à la chèvre | % | 0,47 |  |  |  | 2,35 |  |
+| aide directe laitière | % | 1,06 |  |  |  | * |  |
 <!-- /tableau -->
-
-Cible PAP 2006
-
-% de dossiers payés dans un délai
-
-N/D (*)
-
-inférieur à 8 jours suivant la date prévue pour le paiement dont aides aux productions végétales
-
-PMTVA prime à la brebis et à la chèvre aide directe laitière
-
-% de dossiers non encore payés dans un
-
-N/D (*)
-
-délai de 2 mois suivant la date fixée pour le paiement dont aides aux productions végétales
-
-PMTVA prime à la brebis et à la chèvre aide directe laitière
 
 - Sources des données : Organismes payeurs des aides et DGPEI.
 

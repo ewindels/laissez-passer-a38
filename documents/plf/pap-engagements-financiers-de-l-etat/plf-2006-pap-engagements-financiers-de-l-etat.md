@@ -649,13 +649,13 @@ Indicateur n° 1 : Adjudications non couvertes ( 31 juillet 2005).
 <!-- tableau id=p022-t504 pages=22 -->
 Indicateur n° 2 : Taux de couverture moyen des adjudications ( 31 juillet 2005).
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| % |  |  | 371 | 200 | 200 | 200 |
-| % |  |  | 256 | 150 | 150 | 150 |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Adjudications de BTF | % |  |  | 371 | 200 | 200 | 200 |
+| Adjudications d’OAT et de BTAN | % |  |  | 256 | 150 | 150 | 150 |
 <!-- /tableau -->
 
-Adjudications de BTF Adjudications d’OAT et de BTAN Précisions méthodologiques :
+Précisions méthodologiques :
 
 Les indicateurs sont construits à partir des données de chaque adjudication. Le taux de couverture moyen est égal à la moyenne pour chaque adjudication du rapport entre volume demandé et volume servi pondérée par le volume émis.
 
@@ -688,12 +688,10 @@ Compte tenu de la nécessité d’une action qui soit lisible pour le marché et
 <!-- tableau id=p023-t648 pages=23 -->
 Indicateur n° 1 : Indicateur temps.
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| Points en équivalent |  |  | -0,8 | \+10 à -10 | \+10 à -10 | \+10 à -10 |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Ecart de performance entre la stratégie d’émission réelle et les résultats qu’une réalisation linéaire du programme d’émission aurait obtenus (mesurés en valeur de marché et exprimés en points de base) | Points en équivalent |  |  | -0,8 | \+10 à -10 | \+10 à -10 | \+10 à -10 |
 <!-- /tableau -->
-
-Ecart de performance entre la stratégie d’émission réelle et les résultats qu’une réalisation linéaire du programme d’émission aurait obtenus (mesurés en valeur de marché et exprimés en points de base)
 
 <!-- p. 24 -->
 <!-- entete-page: PLF 2006 Programme 117 : Charge de la dette et trésorerie de l’État (crédits évaluatifs) -->
@@ -708,12 +706,10 @@ En partant de l’ensemble des obligations émises au cours d’une année (en r
 <!-- tableau id=p024-t242 pages=24 -->
 Indicateur n° 2 : Indicateur allocation.
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| Points en équivalent |  |  | -2,6 | \+10 à -10 | \+10 à -10 | \+10 à -10 |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Ecart de performance entre le programme réel d’émission et les résultats que la stratégie de référence définie en début d’exercice aurait obtenus (mesuré en valeur de marché et exprimé en points de base équivalent 10 ans) | Points en équivalent |  |  | -2,6 | \+10 à -10 | \+10 à -10 | \+10 à -10 |
 <!-- /tableau -->
-
-Ecart de performance entre le programme réel d’émission et les résultats que la stratégie de référence définie en début d’exercice aurait obtenus (mesuré en valeur de marché et exprimé en points de base équivalent 10 ans)
 
 Un écart de -4,5 signifie que le programme réalisé par l’Agence, traduit dans son équivalent 10 ans (c’est-à-dire traduit en un endettement sur 10 ans seulement) est moins coûteux en charge d’intérêt de 4,5 points de base que le programme de référence (endettement réalisé de manière normative selon un schéma pré-déterminé) traduit dans son équivalent 10 ans. Précisions méthodologiques :
 
@@ -1161,28 +1157,16 @@ L’Agence France Trésor est dépendante pour la bonne exécution de ses opéra
 <!-- tableau id=p033-t562 pages=33 -->
 Indicateur n° 1 : Qualité du système de contrôle (occurrence des incidents ou infractions).
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| Nombre d’occurenc es | ND |  | 0 | 0 | 0 | 0 |
-| › % |  |  |  |  |  |  |
-| Note entre 1 et 4 | 2 |  | 2 | 2 | 2 | 1 |
-| Note entre 1 et 4 | 1 |  | 1 | 1 | 1 | 1 |
-| Note entre 1 et 4 | 1 |  | 1 | 1 | 1 | 1 |
-| Note entre 1 et 4 | 1 |  | 1 | 1 | 1 | 1 |
-| Note entre 1 et 4 | 2 |  | 1 | 1 | 1 | 1 |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Incidents ou infractions au cahier interne de procédures. | Nombre d’occurences | ND |  | 0 | 0 | 0 | 0 |
+| Notation externe du contrôle interne : | › % |  |  |  |  |  |  |
+| Système de contrôle des opérations et des procédures internes | Note entre 1 et 4 | 2 |  | 2 | 2 | 2 | 1 |
+| Organisation comptable et traitement de l’information | Note entre 1 et 4 | 1 |  | 1 | 1 | 1 | 1 |
+| Système de mesure des risques et des résultats | Note entre 1 et 4 | 1 |  | 1 | 1 | 1 | 1 |
+| Système de surveillance et de maîtrise des risques | Note entre 1 et 4 | 1 |  | 1 | 1 | 1 | 1 |
+| Système de documentation et d’information | Note entre 1 et 4 | 2 |  | 1 | 1 | 1 | 1 |
 <!-- /tableau -->
-
-Incidents ou infractions au cahier interne de procédures.
-
-Notation externe du contrôle interne : Système de contrôle des opérations et des procédures internes
-
-Organisation comptable et traitement de l’information
-
-Système de mesure des risques et des résultats
-
-Système de surveillance et de maîtrise des risques
-
-Système de documentation et d’information
 
 <!-- p. 34 -->
 <!-- entete-page: PLF 2006 Programme 117 : Charge de la dette et trésorerie de l’État (crédits évaluatifs) -->
@@ -1193,14 +1177,12 @@ Système de documentation et d’information
 <!-- tableau id=p034-t097 pages=34 -->
 Indicateur n° 2 : Nombre d’incidents d’exécution des opérations de dette et de trésorerie.
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| Nombre | 3 | 0 | 2 | 0 | 0 |  |
-| Nombre | 28 | ND | 41 | 20 | 10 | 0 |
-| Nombre | 6 | ND | 5 | 0 | 0 | 0 |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Incidents qui dégradent le niveau du compte à la Banque de France | Nombre | 3 | 0 | 2 | 0 | 0 |  |
+| Incidents qui ne dégradent pas ou qui même peuvent améliorer le solde à la Banque de France | Nombre | 28 | ND | 41 | 20 | 10 | 0 |
+| Autres incidents | Nombre | 6 | ND | 5 | 0 | 0 | 0 |
 <!-- /tableau -->
-
-Incidents qui dégradent le niveau du compte à la Banque de France Incidents qui ne dégradent pas ou qui même peuvent améliorer le solde à la Banque de France Autres incidents
 
 <!-- p. 35 -->
 <!-- entete-page: PLF 2006 Programme 117 : Charge de la dette et trésorerie de l’État (crédits évaluatifs) -->
@@ -2400,13 +2382,13 @@ Pour concourir à une gestion équilibrée à moyen terme du risque pris par l�
 <!-- tableau id=p060-t472 pages=60 -->
 Indicateur n° 1 : Indice moyen pondéré du portefeuille des risques de l’assurance-crédit.
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| indice | 3,905 | 3,743 | 3,704 | ND | ND | 2 - 4,5 |
-| Indice | 2,75 | 2,754 | 2,75 | ND | ND | 2 - 4,5 |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Appliqué au stock | indice | 3,905 | 3,743 | 3,704 | ND | ND | 2 - 4,5 |
+| Appliqué au flux annuel | Indice | 2,75 | 2,754 | 2,75 | ND | ND | 2 - 4,5 |
 <!-- /tableau -->
 
-Appliqué au stock Appliqué au flux annuel Précisions méthodologiques :
+Précisions méthodologiques :
 
 Pour les stocks, on somme pour i égal 1 à 7 les quantités i*(encours Coface sur les pays de catégorie OCDE i), et divise le chiffre obtenu par l’encours Coface total (toutes catégories confondues). La méthode est la même pour les flux.
 

@@ -1458,32 +1458,12 @@ L’État met en place une véritable politique immobilière, pilotée par Franc
 <!-- tableau id=p059-t148 pages=59 -->
 (du point de vue du contribuable)
 
-| Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision actualisée | 2011 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| % | - | - |  | * | 21 |
-| % | - | - |  | - | \+1,2 |
-| % | 94,55 | 93,27 |  | - | 93,50 |
+|  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision actualisée | 2011 Prévision | 2013 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Taux de proposition à la signature des conventions d’utilisation de l’Etat | % | - | - |  | * | 21 | 100 |
+| Taux annuel d’augmentation du nombre d’immeubles contrôlés par l’Etat (dans Chorus) évalués sur place | % | - | - |  | - | \+1,2 | \+1 |
+| Taux de respect du délai d’un mois pour la réponse aux demandes d’évaluations réglementaires | % | 94,55 | 93,27 |  | - | 93,50 | 93,50 |
 <!-- /tableau -->
-
-2013 Cible
-
-Taux de proposition à la signature des
-
-100
-
-conventions d’utilisation de l’Etat
-
-Taux annuel d’augmentation du nombre
-
-+1
-
-d’immeubles contrôlés par l’Etat (dans Chorus) évalués sur place
-
-Taux de respect du délai d’un mois pour la
-
-93,50
-
-réponse aux demandes d’évaluations réglementaires
 
 Précisions méthodologiques
 
@@ -7307,40 +7287,18 @@ Dans le cadre de sa mission de veille en matière de lutte contre la fraude, le 
 <!-- tableau id=p223-t608 pages=223 -->
 (du point de vue du citoyen)
 
-| Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision actualisée | 2011 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| Nombre | 6 927 | 7 600 | 5 750 | 5 750 | 5 850 |
-| M€ | 58,9 | 60,8 | 53 | 53 | 54,5 |
-| M€ | 321,4 | 310,3 | 330 | 330 | 340 |
-| Nombre | 12 920 | 14 040 | 12 750 | 12 750 | 13 000 |
-| Million d’articles | 6,4 | 7 | 5,2 | 5,2 | 5,5 |
+|  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision actualisée | 2011 Prévision | 2013 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Nombre total de contentieux à enjeu de lutte contre la fraude | Nombre | 6 927 | 7 600 | 5 750 | 5 750 | 5 850 | 6 500 |
+| Montant des saisies de tabacs et cigarettes de contrebande | M€ | 58,9 | 60,8 | 53 | 53 | 54,5 | 60 |
+| Montant des saisies de stupéfiants | M€ | 321,4 | 310,3 | 330 | 330 | 340 | 340 |
+| Nombre de constatations portant sur les tabacs et cigarettes | Nombre | 12 920 | 14 040 | 12 750 | 12 750 | 13 000 | 13 500 |
+| Nombre d’articles de contrefaçon saisis | Million d’articles | 6,4 | 7 | 5,2 | 5,2 | 5,5 | 6,5 |
 <!-- /tableau -->
-
-2013 Cible
-
-Nombre total de contentieux à enjeu de lutte contre la fraude
-
-Montant des saisies de tabacs et cigarettes
-
-60
-
-de contrebande
-
-Montant des saisies de stupéfiants 340
-
-Nombre de constatations portant sur les tabacs et cigarettes
-
-Nombre d’articles de contrefaçon saisis
-
-6,5
 
 Précisions méthodologiques
 
 Les  prévisions pour 2010 et 2011 correspondent à celles fixées dans le cadre du contrat pluriannuel de performance 2009-2011 (à l'exception du sous indicateur « nombre de constatations portant sur les cigarettes » qui ne figure pas dans le contrat), ce qui explique l'écart important avec les réalisations 2009 des sous-indicateurs  « nombre total de contentieux à enjeu de lutte contre la fraude » et « nombre d'articles de contrefaçons saisis ».
-
-[^6]: 6 500
-
-[^13]: 13 500
 
 <!-- p. 224 -->
 <!-- entete-page: 224 Facilitation et sécurisation des échanges Programme n° 302 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2011 -->

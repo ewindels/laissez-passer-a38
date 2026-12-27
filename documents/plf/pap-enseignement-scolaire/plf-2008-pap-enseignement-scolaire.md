@@ -895,21 +895,19 @@ Précisions méthodologiques Source des données : MEN - DEPP Mode de calcul : E
 <!-- tableau id=p035-t347 pages=35 -->
 (du point de vue du citoyen)
 
-| Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision actualisée | 2008 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| % |  |  |  |  |  |
-| % |  |  |  |  |  |
-| % |  |  |  |  |  |
-| % |  |  |  |  |  |
-| % |  |  |  |  |  |
-| % |  |  |  |  |  |
-| % |  |  |  |  |  |
-| % |  |  |  |  |  |
+|  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision actualisée | 2008 Prévision | Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| compétence 1 : "maîtrise de la langue française" | % |  |  |  |  |  |  |
+| compétence 2 : "pratique d’une langue vivante étrangère" | % |  |  |  |  |  |  |
+| compétence 3 : "mathématiques et culture scientifique" | % |  |  |  |  |  |  |
+| compétence 4 : "B2i école" | % |  |  |  |  |  |  |
+| compétence 5 : "culture humaniste" | % |  |  |  |  |  |  |
+| compétence 6 : "compétences sociales et civiques" | % |  |  |  |  |  |  |
+| compétence 7 : "autonomie et initiative" | % |  |  |  |  |  |  |
+| le socle commun | % |  |  |  |  |  |  |
 <!-- /tableau -->
 
-Cible
-
-compétence 1 : "maîtrise de la langue française" compétence 2 : "pratique d’une langue vivante étrangère" compétence 3 : "mathématiques et culture scientifique" compétence 4 : "B2i école" compétence 5 : "culture humaniste" compétence 6 : "compétences sociales et civiques" compétence 7 : "autonomie et initiative" le socle commun Précisions méthodologiques Source des données : MEN - DEPP Mode de calcul : En cours de réalisation. Grâce à l’installation du système d’information du premier degré, il sera possible de comptabiliser le pourcentage d’élèves, en fin de CM2, maîtrisant les compétences du palier 2 du socle commun.
+Précisions méthodologiques Source des données : MEN - DEPP Mode de calcul : En cours de réalisation. Grâce à l’installation du système d’information du premier degré, il sera possible de comptabiliser le pourcentage d’élèves, en fin de CM2, maîtrisant les compétences du palier 2 du socle commun.
 
 ### INDICATEUR 1.4 : Proportion d’élèves entrant en sixième avec au moins un an de retard
 
@@ -3139,19 +3137,11 @@ Cet objectif renvoie à la responsabilité de l’école à l’égard des élè
 <!-- entete-page: PLF 2008 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 141 Enseignement scolaire public du second degré 101 -->
 
 <!-- tableau id=p101-t113 pages=101 -->
-| Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision actualisée | 2008 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| % |  |  |  |  |  |
-| % |  |  |  |  |  |
+|  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision actualisée | 2008 Prévision | Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| proportions d’élèves maitrisant le socle en RRS (Réseaux de Réussite Scolaire) | % |  |  |  |  |  |  |
+| proportions d’élèves maitrisant le socle hors EP (hors Education Prioritaire) | % |  |  |  |  |  |  |
 <!-- /tableau -->
-
-Cible
-
-proportions d’élèves maitrisant le socle en
-
-RRS (Réseaux de Réussite Scolaire)
-
-proportions d’élèves maitrisant le socle hors EP (hors Education Prioritaire)
 
 Précisions méthodologiques Source des données : MEN. DEPP Mode de calcul : En cours d’élaboration, en attendant les résultats sur le socle commun. Il s’agit de mesurer  la réussite scolaire des élèves en RAR et en RRS, en la comparant (rapport) avec les résultats des élèves hors EP. Comme pour l’indicateur 1.6, le rapport sera effectué ensuite, concernant les RAR d’une part, les RRS d’autre part.
 
@@ -8476,56 +8466,26 @@ Précisions méthodologiques :
 <!-- entete-page: PLF 2008 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 214 Soutien de la politique de l’éducation nationale 257 -->
 
 <!-- tableau id=p257-t113 pages=257 -->
-| Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision actualisée | 2008 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| euro | 46,1 | 46,1 | 47,4 | 46 | 46 |
-| euro | 61,1 | 58,4 | 57,2 | 57,2 | 57 |
-| euro | 75,7 | 69,2 | 66,7 | 66,7 | 64 |
-| euro | - | - | - | - | - |
-| euro | 102,9 | 102,7 | 105,2 | 102,5 | 102 |
-| euro | 140,1 | 126,9 | 123,6 | 123,6 | 120 |
-| euro | 182,0 | 150,0 | 145,1 | 145,1 | 140 |
-| euro | - | - | - | - | - |
-| euro | 131,2 |  | 113,6 | 113,6 | - |
-| euro | 167,0 | 163,0 | 150,4 | 150,4 | 150 |
-| euro | 226,5 |  | 194,8 | 194,8 | - |
-| euro | - | - | - | - | - |
-| euro |  |  | 135,5 | 135,5 | - |
-| euro | 214,1 | 197,0 | 186,4 | 186,4 | 186 |
-| euro |  |  | 259,9 | 259,9 | - |
+|  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision actualisée | 2008 Prévision | 2010 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Coût moyen minimum | euro | 46,1 | 46,1 | 47,4 | 46 | 46 | 46 |
+| Coût moyen | euro | 61,1 | 58,4 | 57,2 | 57,2 | 57 | 54 |
+| Coût moyen maximum | euro | 75,7 | 69,2 | 66,7 | 66,7 | 64 | 59 |
+| BTS | euro | - | - | - | - | - | - |
+| Coût moyen minimum | euro | 102,9 | 102,7 | 105,2 | 102,5 | 102 | 102 |
+| Coût moyen | euro | 140,1 | 126,9 | 123,6 | 123,6 | 120 | 114 |
+| Coût moyen maximum | euro | 182,0 | 150,0 | 145,1 | 145,1 | 140 | 131 |
+| Concours des professeurs des écoles | euro | - | - | - | - | - | - |
+| Coût moyen minimum | euro | 131,2 |  | 113,6 | 113,6 | - | 112 |
+| Coût moyen | euro | 167,0 | 163,0 | 150,4 | 150,4 | 150 | 146 |
+| Coût moyen maximum | euro | 226,5 |  | 194,8 | 194,8 | - | 170 |
+| Concours des personnels du second degré | euro | - | - | - | - | - | - |
+| Coût moyen minimum | euro |  |  | 135,5 | 135,5 | - | 131 |
+| Coût moyen | euro | 214,1 | 197,0 | 186,4 | 186,4 | 186 | 171 |
+| Coût moyen maximum | euro |  |  | 259,9 | 259,9 | - | 203 |
 <!-- /tableau -->
 
-2010 Cible
-
-Coût moyen minimum 46
-
-Coût moyen 54
-
-Coût moyen maximum 59
-
-BTS -
-
-Coût moyen minimum 102
-
-Coût moyen 114
-
-Coût moyen maximum 131
-
-Concours des professeurs des écoles -
-
-Coût moyen minimum 112
-
-Coût moyen 146
-
-Coût moyen maximum 170
-
-Concours des personnels du second degré -
-
-Coût moyen minimum 131
-
-Coût moyen 171
-
-Coût moyen maximum 203 Précisions méthodologiques :
+Précisions méthodologiques :
 
 - Sources des données : DGESCO / SG-DGRH.
 

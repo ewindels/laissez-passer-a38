@@ -1663,25 +1663,11 @@ Synthèse graphique – Evolution comparée des recrutements effectués dans l�
 
 indicateur de la mission
 
-| Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée PAP 2014 | 2013 Réalisation |
-| --- | --- | --- | --- | --- | --- |
-| % | 1,49 actualisation 7ème PCRD - 2011 | 1,46 actualisation 7ème PCRD - 2012 | 1,5 | 1,43 | 2,1 actualisation 7ème PCRD - 2013 |
-| % | 2,36 actualisation 7ème PCRD - 2011 | 2,30 actualisation 7ème PCRD - 2012 | >= 2 | 2,48 | 3,14 actualisation 7ème PCRD - 2013 |
+|  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée PAP 2014 | 2013 Réalisation | 2015 Cible PAP 2013 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Taux de participation des opérateurs du programme dans les projets financés par les programmes cadres de R&D de l’Union européenne | % | 1,49 actualisation 7ème PCRD - 2011 | 1,46 actualisation 7ème PCRD - 2012 | 1,5 | 1,43 | 2,1 actualisation 7ème PCRD - 2013 | >= 2 |
+| Taux de coordination des opérateurs du programme dans les projets financés par les programmes cadres de R&D de l’Union Européenne | % | 2,36 actualisation 7ème PCRD - 2011 | 2,30 actualisation 7ème PCRD - 2012 | >= 2 | 2,48 | 3,14 actualisation 7ème PCRD - 2013 | >= 2 |
 <!-- /tableau -->
-
-2015 Cible PAP 2013
-
-Taux de participation des opérateurs du
-
->= 2
-
-programme dans les projets financés par les programmes cadres de R&D de l’Union européenne
-
-Taux de coordination des opérateurs du
-
->= 2
-
-programme dans les projets financés par les programmes cadres de R&D de l’Union Européenne
 
 Commentaires techniques
 

@@ -804,12 +804,12 @@ Cet objectif vise à mesurer la performance du Service d’Information du Gouver
 <!-- tableau id=p020-t524 pages=20 -->
 Indicateur n° 1 : Visibilité des campagnes de communication gouvernementales
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| % | 58 |  | 59 | 60 | 60 | 70 |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Pourcentage de personnes interrogées dans le cadre du baromètre SIG de la communication et déclarant "avoir l’impression de voir, lire ou entendre régulièrement ou de temps en temps des campagnes de publicité faites par les pouvoirs publics" | % | 58 |  | 59 | 60 | 60 | 70 |
 <!-- /tableau -->
 
-Pourcentage de personnes interrogées dans le cadre du baromètre SIG de la communication et déclarant "avoir l’impression de voir, lire ou entendre régulièrement ou de temps en temps des campagnes de publicité faites par les pouvoirs publics" Précisions méthodologiques :
+Précisions méthodologiques :
 
 Sources des données : enquêtes quantitatives auprès d’un échantillon national représentatif de 1.000 Français âgés de 15 ans et plus, réalisées 5 fois par an par le SIG.
 
@@ -850,12 +850,12 @@ Le même type d’indicateur a été retenu pour le service téléphonique « Al
 <!-- tableau id=p021-t442 pages=21 -->
 Indicateur n° 1 : Coût unitaire du renseignement administratif disponible sur "service-public.fr"
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| € |  |  |  | 0,115 | 0,103 |  |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Coût par consultation unitaire du site | € |  |  |  | 0,115 | 0,103 |  |
 <!-- /tableau -->
 
-Coût par consultation unitaire du site Précisions méthodologiques :
+Précisions méthodologiques :
 
 L’indicateur est renseigné dans le présent PAP à  partir des données synthétiques aujourd’hui disponibles. Du fait d‘un changement en cours du système de comptabilité analytique de la Documentation française, les données futures seront plus précises et plus complètes. Les premières données définitives relatives à l’année 2005, issues de restitutions de ce nouveau système à compter de janvier 2006, seront disponibles dans le PAP annexé au PLF 2007.
 
@@ -880,12 +880,12 @@ Ces dépenses, dont la seule progression prévue aura lieu en 2007 (+ 200 000 �
 <!-- tableau id=p022-t097 pages=22 -->
 Indicateur n° 2 : Coût unitaire du renseignement administratif sur "Allô 3939"
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2009 cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| € |  |  | 3,65 | 4,45 | 3,61 | 3,4 |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2009 cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Coût unitaire d’un renseignement administratif délivré par téléphone | € |  |  | 3,65 | 4,45 | 3,61 | 3,4 |
 <!-- /tableau -->
 
-Coût unitaire d’un renseignement administratif délivré par téléphone Précisions méthodologiques :
+Précisions méthodologiques :
 
 Pour le calcul du coût d’un renseignement administratif délivré par téléphone, un compte de résultat annuel de cette activité a été construit en prenant en compte toutes les charges et les produits se rattachant à la production de ce service pour l’usager. Le périmètre considéré comprend donc :
 
@@ -936,14 +936,14 @@ L’indicateur « nombre total de visites satisfaites » est calculé selon les 
 <!-- tableau id=p023-t107 pages=23 -->
 Indicateur n° 1 : Pourcentage de visiteurs satisfaits du portail "Service-public.fr" - Nombre de "visites satisfaites" sur le portail "Service-public.fr"
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| % | 96 | 96 | 96 | 96 | 96 | 97 |
-| millions | 20,9 | 24 | 26,4 | 29,1 | 34,4 | 41 |
-| millions | 20 | 23 | 25,3 | 28 | 33 | 40 |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Taux de satisfaction des visiteurs | % | 96 | 96 | 96 | 96 | 96 | 97 |
+| Nombre total de visites sur le portail "Service-public.fr" | millions | 20,9 | 24 | 26,4 | 29,1 | 34,4 | 41 |
+| Nombre total de visites "satisfaites" sur le portail "Service-public.fr" | millions | 20 | 23 | 25,3 | 28 | 33 | 40 |
 <!-- /tableau -->
 
-Taux de satisfaction des visiteurs Nombre total de visites sur le portail "Service-public.fr" Nombre total de visites "satisfaites" sur le portail "Service-public.fr" Précisions méthodologiques sur l’indicateur « nombre total de visites satisfaites » :
+Précisions méthodologiques sur l’indicateur « nombre total de visites satisfaites » :
 
 -indicateur de performance, il prend en compte la progression du nombre de visites des internautes, suivie mensuellement depuis novembre 2000, qui peut par ailleurs être comparée à celle d’autres sites de l’administration ou de sites d’information. NB : La Documentation française publie aussi le nombre de pages vues, pour chacune des rubriques du portail.
 
@@ -972,12 +972,10 @@ L’indicateur porte sur le nombre total d’exemplaires d’ouvrages et de pér
 <!-- tableau id=p023-t610 pages=23 -->
 Indicateur n° 1 : Diffusion commerciale des nouveaux ouvrages édités par la Documentation française
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| base 100=valeur 2004 |  |  | 100 | 103 | 105 |  |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Cumul annuel du nombre d’exemplaires des titres nouveaux diffusés vendus (ouvrages et périodiques) / Nombre de titres nouveaux disponibles à la vente | base 100=valeur 2004 |  |  | 100 | 103 | 105 |  |
 <!-- /tableau -->
-
-Cumul annuel du nombre d’exemplaires des titres nouveaux diffusés vendus (ouvrages et périodiques) / Nombre de titres nouveaux disponibles à la vente
 
 L’indicateur est calculé selon les modalités suivantes :
 
@@ -1030,12 +1028,10 @@ En vue d’apprécier l’efficience de la gestion assurée par la DSAF, trois i
 <!-- tableau id=p024-t661 pages=24 -->
 Indicateur n° 1 : Economies réalisées par la globalisation des achats
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| % |  |  |  |  |  | 15 |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Pourcentage des économies réalisées par la globalisation des achats | % |  |  |  |  |  | 15 |
 <!-- /tableau -->
-
-Pourcentage des économies réalisées par la globalisation des achats
 
 ###### Précisions méthodologiques :
 
@@ -1070,12 +1066,10 @@ La cible de résultat est fixée pour 2008.
 <!-- tableau id=p025-t395 pages=25 -->
 Indicateur n° 2 : Dépenses immobilières par m²
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| € |  |  | 90 |  |  |  |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Evaluation du montant des dépenses immobilières par m² | € |  |  | 90 |  |  |  |
 <!-- /tableau -->
-
-Evaluation du montant des dépenses immobilières par m²
 
 ###### Précisions méthodologiques :
 
@@ -1118,12 +1112,10 @@ A cette fin, la gestion des travaux doit être articulée autour de trois object
 <!-- tableau id=p026-t165 pages=26 -->
 Indicateur n° 3 : Effectifs gérés (en nombre d’agents) par gestionnaire de ressources humaines
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| nombre d’agents |  |  | 33 |  |  |  |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Nombre d’agents gérés par gestionnaire de ressources humaines | nombre d’agents |  |  | 33 |  |  |  |
 <!-- /tableau -->
-
-Nombre d’agents gérés par gestionnaire de ressources humaines
 
 ###### Précisions méthodologiques :
 
@@ -2706,12 +2698,10 @@ La DGAFP a notamment pour mission d’assurer, en liaison avec l’observatoire 
 <!-- tableau id=p064-t242 pages=64 -->
 Indicateur n° 1 : Transparence de l’emploi public pour les administrations de l’Etat.
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| Indice | 15 | 17 | Non disponible | 10 | 12 | 18 |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Connaissance de leurs effectifs par les départements ministériels | Indice | 15 | 17 | Non disponible | 10 | 12 | 18 |
 <!-- /tableau -->
-
-Connaissance de leurs effectifs par les départements ministériels
 
 ###### Précisions méthodologiques :
 
@@ -2762,12 +2752,10 @@ Il est donc nécessaire de favoriser la constitution de CAP locales. Pour y parv
 <!-- tableau id=p065-t206 pages=65 -->
 Indicateur n° 1 : Pourcentage d’agents dont plus de la moitié des actes de gestion soumis à CAP sont déconcentrés
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| % | 68 | 68 | 68 | 70 | 70 | 75 |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Pourcentage d’agents dont plus de la moitié des actes de gestion soumis à CAP sont déconcentrés | % | 68 | 68 | 68 | 70 | 70 | 75 |
 <!-- /tableau -->
-
-Pourcentage d’agents dont plus de la moitié des actes de gestion soumis à CAP sont déconcentrés
 
 ###### Précisions méthodologiques :
 
@@ -2790,12 +2778,10 @@ Cette expérimentation est étendue à tous les directeurs des ministères expé
 <!-- tableau id=p065-t644 pages=65 -->
 Indicateur n° 1 : Nombre de cadres concernés par le dispositif de rémunération à la performance
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2006 › cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| Nombre | 0 | 45 | 44 | 80 | 185 | 185 |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2006 › cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Nombre de cadres concernés par le dispositif | Nombre | 0 | 45 | 44 | 80 | 185 | 185 |
 <!-- /tableau -->
-
-Nombre de cadres concernés par le dispositif
 
 ###### Précisions méthodologiques :
 
@@ -2814,12 +2800,10 @@ La DGAFP verse une subvention de fonctionnement à l’ENA et aux IRA qui permet
 <!-- tableau id=p066-t226 pages=66 -->
 Indicateur n° 1 : Dépenses consacrées à la formation initiale dans les IRA.
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| € | sans objet | 44 200 | 44 200 | 44 200 | 44 200 | 44 000 |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Coût complet par élève | € | sans objet | 44 200 | 44 200 | 44 200 | 44 200 | 44 000 |
 <!-- /tableau -->
-
-Coût complet par élève
 
 ###### Précisions méthodologiques :
 
@@ -2832,12 +2816,12 @@ La DGAFP, en liaison avec les IRA, a défini en 2004 une méthode de comptabilit
 <!-- tableau id=p066-t420 pages=66 -->
 Indicateur n° 2 : Dépenses consacrées à la formation initiale à l’ENA
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| € | - | - | - | 60 000 |  |  |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Coût par élève | € | - | - | - | 60 000 |  |  |
 <!-- /tableau -->
 
-Coût par élève Précisions méthodologiques :
+Précisions méthodologiques :
 
 ###### Sources des données : ENA
 
@@ -2852,12 +2836,10 @@ La DGAFP souhaite disposer d’outils qui lui permettent d’apprécier la quali
 <!-- tableau id=p066-t660 pages=66 -->
 Indicateur n° 1 : Enquête annuelle externe auprès des administrations et des anciens élèves des IRA.
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| % | Sans objet | Sans objet | 94 | 90 | 93 | 95 |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Pourcentage des employeurs considérant que les compétences et capacités constatées chez les anciens élèves correspondent (totalement ou partiellement) à leurs attentes | % | Sans objet | Sans objet | 94 | 90 | 93 | 95 |
 <!-- /tableau -->
-
-Pourcentage des employeurs considérant que les compétences et capacités constatées chez les anciens élèves correspondent (totalement ou partiellement) à leurs attentes
 
 <!-- p. 67 -->
 <!-- entete-page: PLF 2006 Programme 148 : Fonction publique -->
@@ -2880,12 +2862,10 @@ Entre le moment où l’administration lance un concours de recrutement et le mo
 <!-- tableau id=p067-t306 pages=67 -->
 Indicateur n° 1 : Délai entre l’inscription au concours et le début de la formation.
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| Mois | 15 | 15 | 13 | 12 | 10 | 9 |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Délai entre l’inscription au concours et le début de la formation | Mois | 15 | 15 | 13 | 12 | 10 | 9 |
 <!-- /tableau -->
-
-Délai entre l’inscription au concours et le début de la formation
 
 ###### Précisions méthodologiques :
 
@@ -2906,12 +2886,10 @@ Le nombre annuel de journées de formation organisées en 2003 était de 140 au 
 <!-- tableau id=p067-t645 pages=67 -->
 Indicateur n° 1 : Actions organisées au niveau déconcentré : dépense moyenne d’un jour stagiaire.
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2006 › cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| € | 51 | 51 | Non disponible | 60 | 60 | 60 |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2006 › cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Dépense moyenne d’un jour stagiaire | € | 51 | 51 | Non disponible | 60 | 60 | 60 |
 <!-- /tableau -->
-
-Dépense moyenne d’un jour stagiaire
 
 <!-- p. 68 -->
 <!-- entete-page: PLF 2006 Programme 148 : Fonction publique -->
@@ -2922,12 +2900,12 @@ Dépense moyenne d’un jour stagiaire
 <!-- tableau id=p068-t097 pages=68 -->
 Indicateur n° 2 : Actions organisées au niveau central : dépense moyenne d’un jour stagiaire.
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2006 › cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| € | 246 | 150 | 258 | 170 | 170 | 170 |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2006 › cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Dépense moyenne d’un jour stagiaire | € | 246 | 150 | 258 | 170 | 170 | 170 |
 <!-- /tableau -->
 
-Dépense moyenne d’un jour stagiaire Précisions méthodologiques :
+Précisions méthodologiques :
 
 ###### Sources des données : bureau du recrutement et de la formation de la DGAFP (FP5)
 
@@ -2950,12 +2928,10 @@ Cette action, lancée en 2004 et qui devrait s’achever en 2007, vise à décon
 <!-- tableau id=p068-t454 pages=68 -->
 Indicateur n° 1 : Part des crédits d’action sociale gérée par les préfets de région.
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| % | 2,00 | 2,50 | 2,50 | 3,00 | 6,50 | 8,00 |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Part des crédits d’investissement d’action sociale gérée par les préfets de région | % | 2,00 | 2,50 | 2,50 | 3,00 | 6,50 | 8,00 |
 <!-- /tableau -->
-
-Part des crédits d’investissement d’action sociale gérée par les préfets de région
 
 ###### Précisions méthodologiques :
 
@@ -2980,12 +2956,10 @@ La DGAFP fait appel à un prestataire extérieur, la mutualité fonction publiqu
 <!-- tableau id=p069-t097 pages=69 -->
 Indicateur n° 1 : Coût de gestion du prestataire extérieur en charge de la gestion de certaines prestations d’action sociale.
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| % | 7,83 | 7,50 | 7,03 | 8,14 | 7,97 | 7,90 |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Part du coût de gestion du prestataire extérieur en charge de la gestion de certaines prestations d’action sociale dans le coût total pour l’Etat | % | 7,83 | 7,50 | 7,03 | 8,14 | 7,97 | 7,90 |
 <!-- /tableau -->
-
-Part du coût de gestion du prestataire extérieur en charge de la gestion de certaines prestations d’action sociale dans le coût total pour l’Etat
 
 ###### Précisions méthodologiques :
 

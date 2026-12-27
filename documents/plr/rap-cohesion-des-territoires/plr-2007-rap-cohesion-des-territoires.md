@@ -1548,45 +1548,19 @@ Selon les dernières données disponibles, relatives à l’année 2006, la prog
 <!-- entete-page: 54 Équité sociale et territoriale et soutien Programme n° 147 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2007 -->
 
 <!-- tableau id=p054-t113 pages=54 -->
-| Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision mi 2007 | 2007 Réalisation |
-| --- | --- | --- | --- | --- | --- |
-| % | 2,9 | 2,5 | - |  |  |
-| points | 2,5 | 0,6 | 1,9 | 1,2 |  |
-| points | 2,9 | 2,4 | 2,5 | 2,2 |  |
-| % | 60,4 | 64,2 | - |  |  |
-| % | 68,3 | 66,7 | - |  |  |
-| % | 80,9 | 80,4 | - |  |  |
-| points | -7,9 | -2,5 | -5,4 | -3 |  |
-| points | -12,6 | -13,7 | -9 | -11 |  |
+|  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision mi 2007 | 2007 Réalisation | 2009 Cible PAP 2007 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| % d’élèves en retard de 2 ans ou plus en 6ème dans les collèges situés hors ZUS (c) | % | 2,9 | 2,5 | - |  |  | sans objet |
+| écart (a)-(b) | points | 2,5 | 0,6 | 1,9 | 1,2 |  | 1,2 |
+| écart (b-c) | points | 2,9 | 2,4 | 2,5 | 2,2 |  | 1,5 |
+| taux de réussite au brevet des collèges des élèves scolarisés en ZUS et sur lesquels intervient une ERE(a’) | % | 60,4 | 64,2 | - |  |  | sans objet |
+| taux de réussite au brevet des collèges des élèves scolarisés en ZUS (b’) | % | 68,3 | 66,7 | - |  |  | sans objet |
+| taux de réussite au brevet des collèges des élèves scolarisés hors ZUS (c’) | % | 80,9 | 80,4 | - |  |  | sans objet |
+| écart (a’)-(b’) | points | -7,9 | -2,5 | -5,4 | -3 |  | -3,0 |
+| écart (b’’)-(c’’) | points | -12,6 | -13,7 | -9 | -11 |  | -5 |
 <!-- /tableau -->
 
-2009 Cible PAP 2007
-
-% d’élèves en retard de 2 ans ou plus en
-
-sans objet
-
-6ème dans les collèges situés hors ZUS (c)
-
-écart (a)-(b) 1,2 écart (b-c) 1,5 taux de réussite au brevet des collèges
-
-sans objet
-
-des élèves scolarisés en ZUS et sur lesquels intervient une ERE(a’)
-
-taux de réussite au brevet des collèges
-
-sans objet
-
-des élèves scolarisés en ZUS (b’)
-
-taux de réussite au brevet des collèges
-
-sans objet
-
-des élèves scolarisés hors ZUS (c’)
-
-écart (a’)-(b’) -3,0 écart (b’’)-(c’’) -5 ANALYSE DES RÉSULTATS
+ANALYSE DES RÉSULTATS
 
 Le mouvement de réduction des retards scolaires de deux ans au niveau de la 6ème se poursuit sur la dernière année scolaire (2005-2006). La réduction est, en points par rapport à l’année scolaire précédente, plus importante dans les collèges situés en ZUS que dans les autres (baisse de 0,9 point dans les ZUS contre 0,4 point ailleurs). Il résulte de ces deux variations une réduction de l’indicateur d’écart de 0,5 point, en nette accélération par rapport à l’évolution antérieure et qui s’inscrit dans une tendance permettant d’atteindre sur la période 2004-2009 une division par deux de l’écart entre les ZUS et les autres quartiers (valeur cible de l’indicateur). Les résultats enregistrés au niveau de la 3ème sont par contre moins favorables pour les collèges situés en ZUS puisque le taux de réussite au brevet des collèges recule sensiblement plus qu’ailleurs par rapport à l’année scolaire précédente, contrairement à l’objectif du programme. On observe, sur les deux dernières années, une accentuation de l’écart entre les ZUS et les autres territoires au regard de ce critère. Il est encore trop tôt pour que le programme de réussite éducative (ERE), en phase d’implantation progressive sur les territoires fragiles au cours de l’année 2005-2006, puisse produire des effets sur des résultats enregistrés en fin d’année au niveau du brevet d’autant plus que ce programme s’inscrit dans une perspective longue en mettant l’accent sur la prise en charge précoce des difficultés des plus jeunes enfants. Par ailleurs, des explications sur la détérioration des performances des élèves de 3ème en ZUS à la session de juin 2006 du brevet peuvent peut-être être recherchées ailleurs, dans des facteurs conjoncturels, en contrecoup de la crise qui a affectée plus particulièrement ces quartiers et leurs adolescents au dernier trimestre 2005 ou encore dans des facteurs plus structurels avec l’accentuation des disparités spatiales de répartition des catégories sociales qui renforce la concentration des populations les plus défavorisées dans le quartiers situés en ZUS et sans doute plus encore dans les collèges qui y sont implantés. OBJECTIF n° 3 : Soutenir l’innovation, capitaliser les expériences et diffuser l’information
 

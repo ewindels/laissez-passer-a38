@@ -585,67 +585,17 @@ Dans le but d’améliorer l’accès et le retour à l’emploi durable, une di
 <!-- tableau id=p024-t148 pages=24 -->
 (du point de vue du citoyen)
 
-| Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée | 2015 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| % | 35,9 | nd | 45 | 40 | 43 |
-| % | 21,9 | nd | 30 | 23 | 25 |
-| % | 20,8 | nd | 25 | 22 | 23 |
-| % | 65,9 | nd | 78 | 67 | 71 |
-| % | 56,8 | nd | 68 | 60 | 63 |
-| % | 50,9 | nd | 59 | 51 | 52 |
-| % | nd | nd | 70 | 70 | 72 |
-| % | nd | nd | 50 | 50 | 52 |
+|  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée | 2015 Prévision | 2017 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Taux d’insertion dans l’emploi à l’issue d’un CAE (CUI non marchand) | % | 35,9 | nd | 45 | 40 | 43 | 45 |
+| Taux d’insertion dans l’emploi durable à l’issue d’un CAE (CUI non marchand) | % | 21,9 | nd | 30 | 23 | 25 | 30 |
+| Taux d’insertion dans l’emploi durable des travailleurs handicapés à l’issue d’un CAE (CUI non-marchand) | % | 20,8 | nd | 25 | 22 | 23 | 24 |
+| Taux d’insertion dans l’emploi à l’issue d’un CIE (CUI marchand) | % | 65,9 | nd | 78 | 67 | 71 | 75 |
+| Taux d’insertion dans l’emploi durable à l’issue d’un CIE (CUI marchand) | % | 56,8 | nd | 68 | 60 | 63 | 66 |
+| Taux d’insertion dans l’emploi durable des travailleurs handicapés à l’issue d’un CIE (CUI marchand) | % | 50,9 | nd | 59 | 51 | 52 | 53 |
+| Taux d’insertion dans l’emploi des jeunes bénéficiaires d’un emploi d’avenir | % | nd | nd | 70 | 70 | 72 | 75 |
+| Taux d’insertion dans l’emploi durable des jeunes bénéficiaires d’un emploi d’avenir | % | nd | nd | 50 | 50 | 52 | 55 |
 <!-- /tableau -->
-
-2017 Cible
-
-Taux d’insertion dans l’emploi à l’issue
-
-45
-
-d’un CAE (CUI non marchand)
-
-Taux d’insertion dans l’emploi durable à
-
-30
-
-l’issue d’un CAE (CUI non marchand)
-
-Taux d’insertion dans l’emploi durable des
-
-24
-
-travailleurs handicapés à l’issue d’un CAE (CUI non-marchand)
-
-Taux d’insertion dans l’emploi à l’issue
-
-75
-
-d’un CIE (CUI marchand)
-
-Taux d’insertion dans l’emploi durable à
-
-66
-
-l’issue d’un CIE (CUI marchand)
-
-Taux d’insertion dans l’emploi durable des
-
-53
-
-travailleurs handicapés à l’issue d’un CIE (CUI marchand)
-
-Taux d’insertion dans l’emploi des jeunes
-
-75
-
-bénéficiaires d’un emploi d’avenir
-
-Taux d’insertion dans l’emploi durable des
-
-55
-
-jeunes bénéficiaires d’un emploi d’avenir
 
 Précisions méthodologiques
 
@@ -759,25 +709,11 @@ Le graphique ci-dessous permet de mettre en perspective les objectifs fixés jus
 <!-- tableau id=p026-t709 pages=26 -->
 (du point de vue du citoyen)
 
-| Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée | 2015 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| % | 1,3 | nd | 1,4 | 1,4 | 1,5 |
-| % | 51,2 | 56,3 | 52,3 | 54 | 55 |
+|  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée | 2015 Prévision | 2017 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Taux de retour à l’emploi durable des travailleurs handicapés inscrits à PE | % | 1,3 | nd | 1,4 | 1,4 | 1,5 | 1,6 |
+| Taux de retour à l’emploi durable des travailleurs handicapés accompagnés par les Cap Emploi | % | 51,2 | 56,3 | 52,3 | 54 | 55 | 57 |
 <!-- /tableau -->
-
-2017 Cible
-
-Taux de retour à l’emploi durable des
-
-1,6
-
-travailleurs handicapés inscrits à PE
-
-Taux de retour à l’emploi durable des
-
-57
-
-travailleurs handicapés accompagnés par les Cap Emploi
 
 <!-- p. 27 -->
 <!-- entete-page: PLF 2015 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 102 Accès et retour à l’emploi 27 -->

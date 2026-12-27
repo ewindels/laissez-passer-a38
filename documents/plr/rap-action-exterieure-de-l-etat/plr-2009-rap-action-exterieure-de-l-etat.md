@@ -1040,43 +1040,17 @@ La diffusion de nos idées, la promotion de nos valeurs, la défense de nos int�
 <!-- tableau id=p035-t598 pages=35 -->
 (du point de vue du citoyen)
 
-| Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision mi 2009 | 2009 Réalisation |
-| --- | --- | --- | --- | --- | --- |
-| Tendance | 5 | 4 | 4 | NC | 5 |
-| Tendance | 4 | 4 | 4 | NC | 4 |
-| Tendance | 5 | 5 | 5 | NC | 5 |
-| Tendance | NC | NC | 5 | NC | 5 |
-| Tendance | 4 | 5 | 5 | NC | 5 |
-| Tendance | 4 | 4 | 4 | NC | 4 |
-| Tendance | 4 | 4 | 5 | NC | 4 |
-| Tendance | 4 | 4 | 4 | NC | 4 |
+|  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision mi 2009 | 2009 Réalisation | 2011 Cible PAP 2009 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 1.Avenir de l’Union | Tendance | 5 | 4 | 4 | NC | 5 | 4 |
+| 2.Budget de l’Union | Tendance | 4 | 4 | 4 | NC | 4 | 5 |
+| 3.Marché intérieur | Tendance | 5 | 5 | 5 | NC | 5 | 5 |
+| 4.Stratégie de Lisbonne | Tendance | NC | NC | 5 | NC | 5 | 5 |
+| 5.Justice et affaires intérieures (JAI) | Tendance | 4 | 5 | 5 | NC | 5 | 5 |
+| 6.Relations de l’UE avec ses grands partenaires | Tendance | 4 | 4 | 4 | NC | 4 | 5 |
+| 7.Développement de la PESD et stratégie européenne | Tendance | 4 | 4 | 5 | NC | 4 | 5 |
+| 8.Relations commerciales extérieures | Tendance | 4 | 4 | 4 | NC | 4 | 5 |
 <!-- /tableau -->
-
-2011 Cible PAP 2009
-
-1.Avenir de l’Union 4
-
-2.Budget de l’Union 5
-
-3.Marché intérieur 5
-
-4.Stratégie de Lisbonne 5
-
-5.Justice et affaires intérieures (JAI) 5
-
-6.Relations de l’UE avec ses grands
-
-5
-
-partenaires
-
-7.Développement de la PESD et stratégie
-
-5
-
-européenne
-
-8.Relations commerciales extérieures 5
 
 <!-- p. 36 -->
 <!-- entete-page: 36 Action de la France en Europe et dans le monde Programme n° 105 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2009 -->
@@ -1455,32 +1429,12 @@ La France a continué de jouer un rôle moteur dans ces domaines :
 <!-- tableau id=p044-t371 pages=44 -->
 (du point de vue du citoyen)
 
-| Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision mi 2009 | 2009 Réalisation |
-| --- | --- | --- | --- | --- | --- |
-| % | 16 | 17 | 18 | 18 | 14 |
-| % | NC | NC | - | NC | 100 |
-| Nombre | 9 | 4 | 12 | NC | 12 |
+|  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision mi 2009 | 2009 Réalisation | 2011 Cible PAP 2009 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 1.Taux des coopérants placés auprès des élites militaires étrangères | % | 16 | 17 | 18 | 18 | 14 | 20 |
+| 2.Taux des projets conduits en partenariat multilatéral | % | NC | NC | - | NC | 100 | 100 |
+| 3.Nombre de projets soutenus par la DCMD prenant en compte les nouveaux enjeux sécuritaires | Nombre | 9 | 4 | 12 | NC | 12 | 15 |
 <!-- /tableau -->
-
-2011 Cible PAP 2009
-
-1.Taux des coopérants placés auprès des
-
-20
-
-élites militaires étrangères
-
-2.Taux des projets conduits en partenariat
-
-100
-
-multilatéral
-
-3.Nombre de projets soutenus par la
-
-15
-
-DCMD prenant en compte les nouveaux enjeux sécuritaires
 
 Commentaires techniques
 
@@ -1544,29 +1498,15 @@ Le monde est resté confronté en 2009 à des menaces toujours plus variées et 
 <!-- tableau id=p045-t650 pages=45 -->
 (du point de vue du citoyen)
 
-| Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision mi 2009 | 2009 Réalisation |
-| --- | --- | --- | --- | --- | --- |
-| Tendance | NC | NC | 4 | NC | 4 |
-| Tendance | 4 | 4 | 4 | NC | 4 |
-| Tendance | 4 | 4 | 4 | NC | 4 |
-| Tendance | 4 | 5 | 4 | NC | 4 |
-| Tendance | 4 | 4 | 4 | NC | 4 |
-| Tendance | 4 | 4 | 4 | NC | 4 |
+|  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision mi 2009 | 2009 Réalisation | 2011 Cible PAP 2009 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 1.Enfants dans les conflits armés | Tendance | NC | NC | 4 | NC | 4 | 4 |
+| 2.Diversité biologique | Tendance | 4 | 4 | 4 | NC | 4 | 5 |
+| 3.Règlement sanitaire international | Tendance | 4 | 4 | 4 | NC | 4 | 5 |
+| 4.Société de l’information | Tendance | 4 | 5 | 4 | NC | 4 | 4 |
+| 5.Financement innovant du développement | Tendance | 4 | 4 | 4 | NC | 4 | 4 |
+| 6.Négociation climat | Tendance | 4 | 4 | 4 | NC | 4 | 5 |
 <!-- /tableau -->
-
-2011 Cible PAP 2009
-
-1.Enfants dans les conflits armés 4
-
-2.Diversité biologique 5
-
-3.Règlement sanitaire international 5
-
-4.Société de l’information 4
-
-5.Financement innovant du développement 4
-
-6.Négociation climat 5
 
 <!-- p. 46 -->
 <!-- entete-page: 46 Action de la France en Europe et dans le monde Programme n° 105 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2009 -->
@@ -6005,33 +5945,15 @@ Passeports et CNIS : Les applications informatiques du MAEE ne permettaient pas 
 <!-- tableau id=p172-t681 pages=172 -->
 (du point de vue du contribuable)
 
-| Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision mi 2009 | 2009 Réalisation |
-| --- | --- | --- | --- | --- | --- |
-| € | 35 | 31 | 25 | 35 | 39 |
-| € | 3 | 2,4 | 3-4 | 3-4 | 2,2 |
-| € | 45 | 40 | 45 | 45 | 52 |
-| € | 5 | 4 | 5 | 5 | 5,8 |
-| € | ND | 73 | 66 | 70-75 | 69 |
-| € | 4 | 4 | 4-5 | 4-5 | 3,6 |
+|  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision mi 2009 | 2009 Réalisation | 2011 Cible PAP 2009 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Instruction d’un passeport (réseau*) | € | 35 | 31 | 25 | 35 | 39 | 25 |
+| Coût du support CTDS par passeport | € | 3 | 2,4 | 3-4 | 3-4 | 2,2 | 3-4 |
+| Instruction d’une carte nationale d’identité sécurisée (réseau*) | € | 45 | 40 | 45 | 45 | 52 | 45 |
+| Coût du support CTDS par CNIS | € | 5 | 4 | 5 | 5 | 5,8 | 5 |
+| Actes d’état civil - établissement (réseau*) | € | ND | 73 | 66 | 70-75 | 69 | 66 |
+| Actes d’état civil - exploitation (SCEC) | € | 4 | 4 | 4-5 | 4-5 | 3,6 | 4-5 |
 <!-- /tableau -->
-
-2011 Cible PAP 2009
-
-Instruction d’un passeport (réseau*) 25
-
-Coût du support CTDS par passeport 3-4
-
-Instruction d’une carte nationale d’identité
-
-45
-
-sécurisée (réseau*)
-
-Coût du support CTDS par CNIS 5
-
-Actes d’état civil - établissement (réseau*) 66
-
-Actes d’état civil - exploitation (SCEC) 4-5
 
 <!-- p. 173 -->
 <!-- entete-page: PLR 2009 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 151 Français à l’étranger et affaires consulaires 173 -->

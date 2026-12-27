@@ -3272,7 +3272,7 @@ Une source identifiée est un navire à l’origine de rejets illicites et pollu
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| Pourcentage de navires étrangers contrôlés | % | 25,8 | 80 % de l’obligation communautai re | =100 | =100 | =100 | =100 |
+| Pourcentage de navires étrangers contrôlés | % | 25,8 | 80 % de l’obligation communautaire | =100 | =100 | =100 | =100 |
 | Nombre de contrôles de navires distincts au titre de l’Etat du port | Nombre | 1520 | 1 220 | sans objet | sans objet | sans objet | sans objet |
 <!-- /tableau -->
 
@@ -5195,39 +5195,13 @@ Par ailleurs, l’aboutissement à moyen terme du projet AROME qui vise à amél
 <!-- tableau id=p148-t468 pages=148 -->
 (du point de vue du citoyen)
 
-| Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| % | 14 | 20 | <22 | <22 | <21 |
-| % | 2 | 8 | <4 | <4 | <4 |
-| % | 87 | 80 | >82 | >82 | >83 |
-| % | 85 | 85 | >82 | >82 | >83 |
+|  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| % de fausses alarmes au niveau départemental | % | 14 | 20 | <22 | <22 | <21 | <19 |
+| % de non-détections au niveau départemental | % | 2 | 8 | <4 | <4 | <4 | <3 |
+| % d’événements détectés avec une anticipation supérieure à 3 heures | % | 87 | 80 | >82 | >82 | >83 | >85 |
+| % de bulletins marine de sécurité pertinents | % | 85 | 85 | >82 | >82 | >83 | >83 |
 <!-- /tableau -->
-
-2015 Cible
-
-% de fausses alarmes au niveau
-
-<19
-
-départemental
-
-% de non-détections au niveau
-
-<3
-
-départemental
-
-% d’événements détectés avec une
-
->85
-
-anticipation supérieure à 3 heures
-
-% de bulletins marine de sécurité
-
->83
-
-pertinents
 
 Précisions méthodologiques
 
@@ -5330,35 +5304,15 @@ S’agissant des dépenses de fonctionnement, l’objectif pour 2013 est une ré
 <!-- tableau id=p151-t378 pages=151 -->
 (du point de vue du citoyen)
 
-| Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| Nombre | 138 | 116 | 120 | 117 | 118 |
-| Nombre | 26 | 26 | 27 | 27 | 27 |
-| Nombre | 1,55 | 1,45 | 1,5 | 1,5 | 1,5 |
-| Nombre | 70 | 72 | 72 | 72 | 74 |
+|  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Nombre de publications scientifiques réalisées par Météo-France (compte de présence) - données OST | Nombre | 138 | 116 | 120 | 117 | 118 | 120 |
+| Nombre de publications scientifiques réalisées par Météo-France dans les domaines du changement climatique et de ses impacts | Nombre | 26 | 26 | 27 | 27 | 27 | 29 |
+| Nombre de publications scientifiques par chercheur | Nombre | 1,55 | 1,45 | 1,5 | 1,5 | 1,5 | 1,5 |
+| Nombre de contrats de recherche en cours | Nombre | 70 | 72 | 72 | 72 | 74 | 74 |
 <!-- /tableau -->
 
-2015 Cible
-
-Nombre de publications scientifiques
-
-120
-
-réalisées par Météo-France (compte de présence) - données OST
-
-Nombre de publications scientifiques
-
-29
-
-réalisées par Météo-France dans les domaines du changement climatique et de ses impacts
-
-Nombre de publications scientifiques par
-
-1,5
-
-chercheur
-
-Nombre de contrats de recherche en cours 74 Précisions méthodologiques
+Précisions méthodologiques
 
 Sources des données : Observatoire des Sciences et des Techniques (sous-indicateurs 2.3.1) Météo-France (sous-indicateurs 2.3.2, 2.3.3 et 2.3.4) Mode de calcul : Sous-indicateurs 2.3.1 et 2.3.2 : Un changement est intervenu à compter de 2009 dans la comptabilisation des publications : désormais, seules sont retenues les publications dans des revues scientifiques de rang A, d’impact au sens de l’ISI web supérieur à 1. Il s’agit de revues qui se situent au meilleur niveau international et qui disposent d’un comité de lecture qui sélectionne les articles dont la publication est proposée par leurs auteurs. Toutes les publications de ce type signées ou co-signées par Météo-France sont comptabilisées (compte de présence). Sous-indicateur 2.3.3 : Les chercheurs pris en compte sont ceux qui font l’objet d’une évaluation de type recherche. À noter que ce nombre peut évoluer d’une année sur l’autre, en fonction du nombre d’agents de Météo-France qui peuvent effectivement se consacrer prioritairement à une activité de recherche, compte tenu des activités de développement qu’ils peuvent être conduits à réaliser pour le compte de l’établissement. On observera enfin une progression régulière du nombre de publications, cette dernière trouvera toutefois nécessairement une asymptote compte tenu des effectifs concernés qui sont au mieux stables. Sous-indicateur 2.3.4 : Le nombre de contrats correspond au nombre de contrats de recherche en cours pendant l’année et non uniquement les contrats nouveaux. Commentaires :
 
@@ -8653,25 +8607,11 @@ Le retard pris au démarrage de la cartographie semi-automatique du 1:25.000 a u
 <!-- tableau id=p243-t341 pages=243 -->
 (du point de vue du citoyen)
 
-| Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| % | 59,9 | 68 | 73 | 72,1 | 76 |
-| % | 0 | 0 | 10 | 1 | 12 |
+|  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Taux de disponibilité de la BD parcellaire sous forme vecteur | % | 59,9 | 68 | 73 | 72,1 | 76 | 84 |
+| Pourcentage du territoire où la BD parcellaire et le plan cadastral ont des géométries communes | % | 0 | 0 | 10 | 1 | 12 | 55 |
 <!-- /tableau -->
-
-2015 Cible
-
-Taux de disponibilité de la BD parcellaire
-
-84
-
-sous forme vecteur
-
-Pourcentage du territoire où la BD
-
-55
-
-parcellaire et le plan cadastral ont des géométries communes
 
 Précisions méthodologiques
 
@@ -9899,25 +9839,11 @@ Le programme vise à assurer l’arrêt de l’exploitation minière dans les me
 <!-- tableau id=p280-t372 pages=280 -->
 (du point de vue de l’usager)
 
-| Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| % | 55 | 92 | 90 | 90 | 98 |
-| nombre | 6 | 7 | 40 | 40 | 20 |
+|  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Pourcentage des études d’aléas approfondies réalisées suite à l’inventaire des risques miniers | % | 55 | 92 | 90 | 90 | 98 | 100 |
+| Nombre de défaillances sur les installations hydrauliques de sécurité ayant généré une indisponibilité supérieure à 2 heures. | nombre | 6 | 7 | 40 | 40 | 20 | 20 |
 <!-- /tableau -->
-
-2015 Cible
-
-Pourcentage des études d’aléas
-
-100
-
-approfondies réalisées suite à l’inventaire des risques miniers
-
-Nombre de défaillances sur les
-
-20
-
-installations hydrauliques de sécurité ayant généré une indisponibilité supérieure à 2 heures.
 
 Précisions méthodologiques
 
@@ -14468,32 +14394,12 @@ La mise en œuvre des moyens de formation est un des axes stratégiques des mini
 <!-- tableau id=p403-t148 pages=403 -->
 (du point de vue de l’usager)
 
-| Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| % | N.D. | N.D. |  | 50 | 80,0 |
-| % | N.D. | N.D. |  | 7 | 10 |
-| jours | 6.4 | 6.5 | 7,5 | 7.5 | 7.5 |
+|  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Ratio relatif à l’accompagnement des agents en reconversion | % | N.D. | N.D. |  | 50 | 80,0 | 90,0 |
+| Ratio relatif à la formation des agents en reconversion | % | N.D. | N.D. |  | 7 | 10 | 15 |
+| Nombre moyen de jours de formation suivis par agent | jours | 6.4 | 6.5 | 7,5 | 7.5 | 7.5 | 7,5 |
 <!-- /tableau -->
-
-2015 Cible
-
-Ratio relatif à l’accompagnement des
-
-90,0
-
-agents en reconversion
-
-Ratio relatif à la formation des agents en
-
-15
-
-reconversion
-
-Nombre moyen de jours de formation
-
-7,5
-
-suivis par agent
 
 Précisions méthodologiques
 

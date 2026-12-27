@@ -945,54 +945,18 @@ Précisions méthodologiques : C’est un indicateur conjoncturel qui mesure le 
 <!-- tableau id=p043-t166 pages=43 -->
 INDICATEUR 1.2 : Insertion professionnelle des jeunes diplômés trois ans après leur sortie de formation initiale
 
-| Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| % | 78 |  |  | 81 | 86 |
-| % | 69 |  |  | 71 | 72 |
-| % | 63 |  |  | 67 | 69 |
-| % | 80 |  |  | 83 | 85 |
-| % | 87 |  |  | 90,7 | 90 |
-| % | 90,8 |  |  |  | 90 |
-| % | 69 |  |  | 72 | 73,5 |
-| % | 83 |  |  | 86,5 | 88,5 |
-| % | 81 |  |  | 84,7 | 86,5 |
+|  | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2010 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| % des titulaires de L, M et D employés au niveau cadre ou profession intermédiaire (tous types d’emplois, tous domaines: ensemble) | % | 78 |  |  | 81 | 86 | 88 |
+| dont CDI | % | 69 |  |  | 71 | 72 | 75 |
+| % des titulaires de L employés au niveau cadre ou profession intermédiaire (tous types d’emplois, tous domaines) | % | 63 |  |  | 67 | 69 | 75 |
+| % des titulaires de M employés au niveau cadre ou profession libérale (tous types d’emplois, tous domaines) | % | 80 |  |  | 83 | 85 | 90 |
+| % des titualires de D employés au niveau cadre ou profession intermédiaire (tous types d’emplois, tous domaines) | % | 87 |  |  | 90,7 | 90 | 92 |
+| % de docteurs allocataires insérés professionnellement (CDI et CDD) trois ans après leur thèse | % | 90,8 |  |  |  | 90 | 92 |
+| % des titulaires de L, M et D employés au niveau cadre ou profession intermédiaire (tous types d’emplois, lettres et sciences humaines) | % | 69 |  |  | 72 | 73,5 | 78 |
+| % des titulaires de L, M et D employés au niveau cadre ou profession intermédiaire (tous types d’emplois, sciences et techniques) | % | 83 |  |  | 86,5 | 88,5 | 94 |
+| % des titulaires de L, M et D employés au niveau cadre ou profession intermédiaire (tous types d’emplois, droit, économie, gestion) | % | 81 |  |  | 84,7 | 86,5 | 92 |
 <!-- /tableau -->
-
-2010 Cible
-
-% des titulaires de L, M et D employés au niveau cadre ou profession intermédiaire (tous types d’emplois, tous domaines: ensemble)
-
-88
-
-dont CDI 75
-
-% des titulaires de L employés au niveau cadre ou profession intermédiaire (tous types d’emplois, tous domaines)
-
-75
-
-% des titulaires de M employés au niveau cadre ou profession libérale (tous types d’emplois, tous domaines)
-
-90
-
-% des titualires de D employés au niveau cadre ou profession intermédiaire (tous types d’emplois, tous domaines)
-
-92
-
-% de docteurs allocataires insérés professionnellement (CDI et CDD) trois ans après leur thèse
-
-92
-
-% des titulaires de L, M et D employés au niveau cadre ou profession intermédiaire (tous types d’emplois, lettres et sciences humaines)
-
-78
-
-% des titulaires de L, M et D employés au niveau cadre ou profession intermédiaire (tous types d’emplois, sciences et techniques)
-
-94
-
-% des titulaires de L, M et D employés au niveau cadre ou profession intermédiaire (tous types d’emplois, droit, économie, gestion)
-
-92
 
 Précisions méthodologiques : Enquête génération réalisée tous les trois ans. Champ : élèves, étudiants ou apprentis, inscrits dans un établissement scolaire en 2000-2001 et n’ayant pas repris leurs études pendant l’année qui a suivi leur entrée sur le marché du travail, interrogés en 2004. Source des données : CEREQ
 
@@ -1254,39 +1218,21 @@ Précisions méthodologiques : Champ couvert : services communs de documentation
 <!-- tableau id=p050-t446 pages=50 -->
 INDICATEUR 6.2 : Nombre de documents communiqués sur place, prêtés à domicile et téléchargés et taux de demandes satisfaites
 
-| Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| Nombre | 19 325 631 | 19 800 000 |  | 20 500 000 | 21 000 000 |
-| % | 96 | 97 |  | 98 | 98 |
-| Nombre | 4 057 333 | 5 600 000 |  | 8 300 000 | 12 000 000 |
-| % | 28 | 50 |  | 75 | 80 |
-| Nombre | 9 462 623 | 11 500 000 |  | 16 000 000 | 22 000 000 |
-| % | 50 | 55 |  | 75 | 80 |
-| Nombre | 10 347 373 |  | 15 370 574 | 20 000 000 | 25 000 000 |
-| % | 16 |  | 21 | 60 | 80 |
+|  | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2008 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Communications et prêts : Nombre de documents | Nombre | 19 325 631 | 19 800 000 |  | 20 500 000 | 21 000 000 | 22 000 000 |
+| taux de réponses | % | 96 | 97 |  | 98 | 98 | 100 |
+| Bases de données Nombre de documents téléchargés | Nombre | 4 057 333 | 5 600 000 |  | 8 300 000 | 12 000 000 | 15 000 000 |
+| taux de réponses | % | 28 | 50 |  | 75 | 80 | 90 |
+| Périodiques électroniques Nombre de documents téléchargés | Nombre | 9 462 623 | 11 500 000 |  | 16 000 000 | 22 000 000 | 30 000 000 |
+| taux de réponses | % | 50 | 55 |  | 75 | 80 | 90 |
+| Consultation du site Web (internet) Nombre de documents téléchargés | Nombre | 10 347 373 |  | 15 370 574 | 20 000 000 | 25 000 000 | 32 000 000 |
+| taux de réponses | % | 16 |  | 21 | 60 | 80 | 90 |
 <!-- /tableau -->
 
-2008 Cible
-
-Communications et prêts : Nombre de documents
-
-22 000 000
-
-taux de réponses 100
-
-Bases de données Nombre de documents téléchargés taux de réponses 90
-
-Périodiques électroniques Nombre de documents téléchargés taux de réponses 90
-
-Consultation du site Web (internet) Nombre de documents téléchargés taux de réponses 90 Précisions méthodologiques : Enquête statistique générale sur les bibliothèques universitaires, effectuée par voie électronique auprès des universités et autres établissements d’enseignement supérieur. Source des données : DGES. OBJECTIF n° 7 : Produire des connaissances scientifiques au meilleur niveau international (du point de vue du citoyen)
+Précisions méthodologiques : Enquête statistique générale sur les bibliothèques universitaires, effectuée par voie électronique auprès des universités et autres établissements d’enseignement supérieur. Source des données : DGES. OBJECTIF n° 7 : Produire des connaissances scientifiques au meilleur niveau international (du point de vue du citoyen)
 
 La qualité de la science française se manifeste par sa capacité à produire des connaissances de niveau international. Deux indicateurs mesurent la position internationale de la production scientifique des opérateurs du programme.
-
-[^15]: 15 000 000
-
-[^30]: 30 000 000
-
-[^32]: 32 000 000
 
 <!-- p. 51 -->
 <!-- entete-page: PLF 2007 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 150 Formations supérieures et recherche universitaire 51 -->
@@ -1329,26 +1275,12 @@ Pour être compétitive au plan international, la recherche publique doit faire 
 <!-- tableau id=p052-t249 pages=52 -->
 INDICATEUR 8.1 : Réactivité scientifique thématique des opérateurs du programme
 
-| Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| % | 67 |  |  | 65,3 | 67 |
-| % | 8 |  |  | 8,3 | 8 |
-| % | 2,8 |  |  | 2,7 à 3 | 2,6 à 2,8 |
+|  | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2009 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Part des publications de référence internationale des opérateurs du programme dans les domaines scientifiques définis comme prioritaires en référence française | % | 67 |  |  | 65,3 | 67 | 67,5 |
+| Part des publications de référence internationale des opérateurs du programme dans les domaines scientifiques définis comme prioritaires en référence européenne (UE25) | % | 8 |  |  | 8,3 | 8 | 8 |
+| Part des publications de référence internationale des opérateurs du programme dans les domaines scientifiques définis comme prioritaires en référence mondiale | % | 2,8 |  |  | 2,7 à 3 | 2,6 à 2,8 | 2,5 à 2,8 |
 <!-- /tableau -->
-
-2009 Cible
-
-Part des publications de référence internationale des opérateurs du programme dans les domaines scientifiques définis comme prioritaires en référence française
-
-67,5
-
-Part des publications de référence internationale des opérateurs du programme dans les domaines scientifiques définis comme prioritaires en référence européenne (UE25)
-
-8
-
-Part des publications de référence internationale des opérateurs du programme dans les domaines scientifiques définis comme prioritaires en référence mondiale
-
-2,5 à 2,8
 
 * Les chiffres de l’année 2004 sont provisoires car basés sur des données incomplètes. Précisions méthodologiques : Indicateur ajusté par rapport à l’année dernière pour tenir compte des données consolidées qui n’étaient pas disponibles lors du PLF 2006. Les domaines prioritaires sont actuellement les sciences de la vie (SDV)  et les sciences et technologies de l’information et de la communication (STIC). Le champ de ce dernier domaine étant actuellement en cours de définition, les publications référentes ne sont pas pris en compte actuellement. Mode de calcul : nbre d’articles des opérateurs du programme/ nombre d’articles dans le domaine considéré comme prioritaire (en référence France) Source des données : OST OBJECTIF n°9 : Contribuer à l’amélioration de la compétitivité de l’économie nationale par le transfert et la valorisation des résultats de la recherche (du point de vue du citoyen et du contribuable)
 
@@ -4244,29 +4176,15 @@ Source des données : DEPP Lecture : en 2004, les étudiants de pères ouvriers,
 <!-- tableau id=p143-t203 pages=143 -->
 INDICATEUR 1.3 : Taux de réussite des boursiers par rapport aux non-boursiers
 
-| Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| Points |  |  |  |  |  |
-| % |  |  |  |  |  |
-| % |  |  |  |  |  |
-| Points |  |  |  |  |  |
-| % |  |  |  |  |  |
-| % |  |  |  |  |  |
+|  | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| (1)Ecart de taux de réussite en Licence | Points |  |  |  |  |  |  |
+| (1a)Taux de réussite des boursiers en Licence | % |  |  |  |  |  |  |
+| (1b)Taux de réussite des non boursiers en Licence | % |  |  |  |  |  |  |
+| (2)Ecart de taux de réussite en Master | Points |  |  |  |  |  |  |
+| (2a)Taux de réussite des boursiers en Master | % |  |  |  |  |  |  |
+| (2b)Taux de réussite des non boursiers en Master | % |  |  |  |  |  |  |
 <!-- /tableau -->
-
-Cible
-
-(1)Ecart de taux de réussite en Licence
-
-(1a)Taux de réussite des boursiers en Licence
-
-(1b)Taux de réussite des non boursiers en Licence
-
-(2)Ecart de taux de réussite en Master
-
-(2a)Taux de réussite des boursiers en Master
-
-(2b)Taux de réussite des non boursiers en Master
 
 Précisions méthodologiques : Indicateur en cours de construction. Date de livraison PLF 2009. Ce délai est lié à la généralisation pour l’année universitaire 2006-2007 de la nouvelle version de l’application de gestion des aides sociales par les CROUS. Elle intègre dorénavant un numéro identifiant national pour chaque étudiant avec une codification par niveau d’études. En attendant, un indicateur provisoire pourra être proposé pour 2008 : il s’appuiera sur un échantillon d’établissements disposant du logiciel de gestion de la scolarité APOGEE et sur des enquêtes spécifiques. Ecart a-b a : nombre de diplômés d’une licence (ou master) boursiers rapporté au nombre d’inscrits boursiers en année terminale de cursus licence (ou master) b : nombre de diplômés d’une licence (ou master) non boursiers rapporté au nombre d’inscrits non boursiers en année terminale de cursus licence (ou master) Source des données : DEPP
 
@@ -4368,31 +4286,13 @@ Enfin, les initiatives étudiantes dans le domaine associatif sont soutenues et 
 <!-- tableau id=p146-t204 pages=146 -->
 INDICATEUR 4.1 : Taux de participation étudiante aux élections universitaires (universités, CROUS, …).
 
-| Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| % | 8,25 |  |  | 11 | so |
-| % | 13,85 |  |  | 14,5 | so |
-| % | 7,31 |  |  | 7,7 | so |
-| % | 13,89 |  |  | 14,6 | so |
+|  | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2010 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Taux de participation étudiante aux élections des CROUS (1) | % | 8,25 |  |  | 11 | so | 15 |
+| Taux de participation, au plan national, dans les conseils d’universités: Conseil d’administration (CA) (2) | % | 13,85 |  |  | 14,5 | so | 18 |
+| Taux de participation, au plan national, dans les conseils d’universités: Conseil scientifique (CS)(2) | % | 7,31 |  |  | 7,7 | so | 10 |
+| Taux de participation, au plan national, dans les conseils d’universités: Conseil des études et de la vie universitaire (CEVU) (2) | % | 13,89 |  |  | 14,6 | so | 18 |
 <!-- /tableau -->
-
-2010 Cible
-
-Taux de participation étudiante aux élections des CROUS (1)
-
-15
-
-Taux de participation, au plan national, dans les conseils d’universités: Conseil d’administration (CA) (2)
-
-18
-
-Taux de participation, au plan national, dans les conseils d’universités: Conseil scientifique (CS)(2)
-
-10
-
-Taux de participation, au plan national, dans les conseils d’universités: Conseil des études et de la vie universitaire (CEVU) (2)
-
-18
 
 Précisions méthodologiques : (1) Les élections ont lieu tous les deux ans mais à des dates variables. En 2006, le taux de participation a été de 4,45 % (2) Il est difficile de fixer une périodicité de la mesure dés lors que les élections des représentants des étudiants n’ont pas lieu à la même date dans tous les établissements. Le mandat des étudiants est de deux ans. Les élections sont organisés par établissement, sous la responsabilité du chef d’établissement.  Lors de l’enquête réalisée lors de l’année universitaire  2003/2004, 67 établissements ont répondu sur 81. Source des données : (1) CNOUS (2) DGES
 
@@ -8798,12 +8698,10 @@ Précisions méthodologiques :
 <!-- tableau id=p309-t588 pages=309 -->
 INDICATEUR 1.2 : Indicateur de reconnaissance scientifique.
 
-| Unité | 2004 | 2005 | 2005 | 2006 | 2007 | 2010 |
-| --- | --- | --- | --- | --- | --- | --- |
-|  | Réalisation | Prévision | Réalisation | Prévision | Prévision | Cible |
+|  | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2010 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Indice de citation à 2 ans des publications françaises dans le domaine de la recherche spatiale |  |  |  |  |  |  |  |
 <!-- /tableau -->
-
-Indice de citation à 2 ans des publications françaises dans le domaine de la recherche spatiale
 
 Précisions méthodologiques :
 

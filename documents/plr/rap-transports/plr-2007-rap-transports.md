@@ -908,42 +908,14 @@ Commentaires techniques : Cet indicateur a été abandonné à partir du RAP 200
 <!-- tableau id=p029-t657 pages=29 -->
 (du point de vue de l’usager)
 
-| Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision mi 2007 | 2007 Réalisation |
-| --- | --- | --- | --- | --- | --- |
-| Note/10 | 7,30 | 7,10 | 7,30 | 7,10 | 7,10 |
-| Note/10 | 8,55 | 8,35 | 8,55 | 8,45 | 8,45 |
-| Note/10 | 9,10 | 9,10 | 9,10 | 9,30 | 9,30 |
-| Note/10 | 6,80 | 6,45 | 6,80 | 6,35 | 6,35 |
-| Note/10 | 7,80 | 7,65 | 7,80 | 7,80 | 7,80 |
+|  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision mi 2007 | 2007 Réalisation | 2010 Cible PAP 2007 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| note relative à l’état physique du réseau non concédé (hors autoroutes) | Note/10 | 7,30 | 7,10 | 7,30 | 7,10 | 7,10 | 7,50 |
+| note relative à l’état physique du réseau autoroutier non concédé | Note/10 | 8,55 | 8,35 | 8,55 | 8,45 | 8,45 | 8,60 |
+| note relative à l’état physique du réseau concédé | Note/10 | 9,10 | 9,10 | 9,10 | 9,30 | 9,30 | 9,15 |
+| note relative aux services à l’usager sur le réseau non concédé (hors autoroutes) | Note/10 | 6,80 | 6,45 | 6,80 | 6,35 | 6,35 | 7,00 |
+| note relative aux services à l’usager sur le réseau autoroutier non concédé | Note/10 | 7,80 | 7,65 | 7,80 | 7,80 | 7,80 | 7,85 |
 <!-- /tableau -->
-
-2010 Cible PAP 2007
-
-note relative à l’état physique du réseau
-
-7,50
-
-non concédé (hors autoroutes)
-
-note relative à l’état physique du réseau
-
-8,60
-
-autoroutier non concédé note relative à l’état physique du réseau
-
-9,15
-
-concédé note relative aux services à l’usager sur le
-
-7,00
-
-réseau non concédé (hors autoroutes)
-
-note relative aux services à l’usager sur le
-
-7,85
-
-réseau autoroutier non concédé
 
 <!-- p. 30 -->
 <!-- entete-page: 30 Réseau routier national Programme n° 203 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2007 -->
@@ -5517,35 +5489,15 @@ La réalisation 2007 est supérieure à la prévision de réalisation 2007 actua
 <!-- tableau id=p177-t319 pages=177 -->
 (du point de vue de l’usager)
 
-| Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision mi 2007 | 2007 Réalisation |
-| --- | --- | --- | --- | --- | --- |
-| % | 70,40 | 71,66 | 72 | 72 | 75,84 |
-| Nombre | 2.062 | 2.060 | sans objet | sans objet | 2.012 |
-| Nombre | 868 | 815 | sans objet | sans objet | 642 |
-| Nombre | 2.930 | 2.875 | sans objet | sans objet | 2.653 |
+|  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision mi 2007 | 2007 Réalisation | 2010 Cible PAP 2007 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Pourcentage des personnes affectées à des missions opérationnelles | % | 70,40 | 71,66 | 72 | 72 | 75,84 | 75 |
+| Effectifs affectés à des missions opérationnelles ou au contact direct des usagers | Nombre | 2.062 | 2.060 | sans objet | sans objet | 2.012 | sans objet |
+| Effectifs affectés à des missions réglementaires ou de gestion | Nombre | 868 | 815 | sans objet | sans objet | 642 | sans objet |
+| Total | Nombre | 2.930 | 2.875 | sans objet | sans objet | 2.653 | sans objet |
 <!-- /tableau -->
 
-2010 Cible PAP 2007
-
-Pourcentage des personnes affectées à
-
-75
-
-des missions opérationnelles
-
-Effectifs affectés à des missions
-
-sans objet
-
-opérationnelles ou au contact direct des usagers
-
-Effectifs affectés à des missions
-
-sans objet
-
-réglementaires ou de gestion
-
-Total sans objet Source des données : Direction Générale du Personnel et de l’Administration, par l’outil de suivi des activités du ministère. Commentaires techniques : La ventilation par activité repose sur un système déclaratif individuel, dont le référentiel est désormais mieux intégré et stabilisé et la distinction entre activités opérationnelles et activités de gestion mieux comprise. La marge d’erreur dans le décompte des équivalents temps plein travaillés (ETPT) oeuvrant pour le programme « Sécurité et affaires maritimes » est donc en diminution, l’écart avec les réalisations des années précédentes pouvant être expliqué en partie par cette imprécision. Par ailleurs, et comme indiqué dans le PAP 2007, les ETPT de l’enseignement maritime ont été exclus du calcul. ANALYSE DES RÉSULTATS
+Source des données : Direction Générale du Personnel et de l’Administration, par l’outil de suivi des activités du ministère. Commentaires techniques : La ventilation par activité repose sur un système déclaratif individuel, dont le référentiel est désormais mieux intégré et stabilisé et la distinction entre activités opérationnelles et activités de gestion mieux comprise. La marge d’erreur dans le décompte des équivalents temps plein travaillés (ETPT) oeuvrant pour le programme « Sécurité et affaires maritimes » est donc en diminution, l’écart avec les réalisations des années précédentes pouvant être expliqué en partie par cette imprécision. Par ailleurs, et comme indiqué dans le PAP 2007, les ETPT de l’enseignement maritime ont été exclus du calcul. ANALYSE DES RÉSULTATS
 
 Plusieurs éléments peuvent être avancés pour expliquer la réalisation 2007 sur cet indicateur, qui résulte à la fois d’une diminution du total des ETPT et des ETPT affectées à des missions de gestions administratives, et d’une relative stabilité des ETPT affectés à des missions opérationnelles. La diminution du nombre total d’ETPT attribués au programme « Sécurité et affaires maritimes » résulte du rendu d’emploi réalisé en 2007, de l’existence de postes non pourvus en services déconcentrés, ainsi que du temps consacré par les agents à des missions relevant d’autres programmes (Aménagement, urbanisme et ingénierie publique et Transports terrestres et maritimes pour l’essentiel). L’évolution différenciée en matière d’effectifs affectés à des missions opérationnelles ou de gestion administrative est le résultat de créations de postes supplémentaires dans les domaines stratégiques de la sécurité maritime (CROSS...) et du dispositif de contrôle et de surveillance (création d’une ULAM en Manche), et de la priorité donnée au remplacement des postes opérationnels au détriments de ceux purement administratifs. Le pourcentage est donc en augmentation et excède la cible 2010. Cependant, hormis dans le cas d’un mouvement de mutualisation accru entre services du Ministère de l’Ecologie, de l’Energie, du Développement Durable et de l’Aménagement du Territoire, la révision de la cible n’est pas envisagée, cette dernière figurant déjà une répartition optimale entre gestion administrative et missions opérationnelles.
 
@@ -7638,39 +7590,13 @@ ACTION n° 02 : Recherche dans le domaine météorologique
 <!-- tableau id=p248-t274 pages=248 -->
 (du point de vue de l’usager)
 
-| Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision mi 2007 | 2007 Réalisation |
-| --- | --- | --- | --- | --- | --- |
-| m | 18,2 | 17,1 | <17 | <17 | 16,9 |
-| m | 18,2 | 17,0 | sans objet | sans objet | 16,9 |
-| m | 15,4 | 14,9 | sans objet | sans objet | 14,6 |
-| m | 21,1 | 20,0 | sans objet | sans objet | 20,5 |
+|  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision mi 2007 | 2007 Réalisation | 2008 Cible PAP 2007 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Résultat du Modèle Arpège de Météo-France | m | 18,2 | 17,1 | <17 | <17 | 16,9 | <16 |
+| Résultat atteint par le meilleur modèle de prévision numérique des services météorologiques nationaux | m | 18,2 | 17,0 | sans objet | sans objet | 16,9 | sans objet |
+| Résultat atteint par le modèle du Centre européen de prévision météorologique à moyen terme | m | 15,4 | 14,9 | sans objet | sans objet | 14,6 | sans objet |
+| Moyenne des résultats des différents modèles | m | 21,1 | 20,0 | sans objet | sans objet | 20,5 | sans objet |
 <!-- /tableau -->
-
-2008 Cible PAP 2007
-
-Résultat du Modèle Arpège de Météo-
-
-<16
-
-France
-
-Résultat atteint par le meilleur modèle de
-
-sans objet
-
-prévision numérique des services météorologiques nationaux
-
-Résultat atteint par le modèle du Centre
-
-sans objet
-
-européen de prévision météorologique à moyen terme
-
-Moyenne des résultats des différents
-
-sans objet
-
-modèles
 
 Nota : Les résultats atteints par les autres services météorologiques nationaux ne font pas l’objet de prévisions car ils ne dépendent pas de Météo-France. Ils sont mentionnés à titre de comparaison. Commentaires techniques : Les résultats de cet indicateur sont suivis et fournis par l’Organisation Météorologique Mondiale (OMM) depuis plus de vingt ans. Leur fiabilité est donc éprouvée et aucun événement particulier n’est intervenu en 2007. Il est rappelé que la qualité des modèles de prévision numérique est mesurée par l’écart en mètres (écart type de l’erreur) entre la prévision numérique du modèle et les radiosondages qui sont des observations de référence en altitude. S’agissant d’un écart entre une prévision et la situation constatée, plus la valeur de ce paramètre est proche de zéro, meilleure est la prévision. La performance du modèle national mis en œuvre par Météo-France s’apprécie principalement par rapport à celle des autres modèles et non par la valeur absolue atteinte qui dépend de la prévisibilité du temps. L’observation elle-même contient en outre une part d’erreur : il n’est donc pas possible de viser un écart type de l’erreur de prévision strictement nul. La performance du modèle de Météo-France est comparée sur l’Europe à la moyenne des résultats des modèles disponibles et au meilleur d’entre eux. Parmi les modèles suivis, on peut citer ceux des principaux services météorologiques nationaux (Royaume-Uni, Allemagne, Canada, Japon, États-Unis). Les résultats du Centre européen de prévision à moyen terme (CEPMMT) qui est un partenaire de Météo-France sont présentés de façon spécifique. Les performances atteintes par le CEPMMT qui n’est pas soumis aux contraintes opérationnelles des services météorologiques nationaux ne peuvent pas en effet être atteintes par ces services. Elles constituent néanmoins une référence intéressante.
 
@@ -7679,32 +7605,12 @@ Nota : Les résultats atteints par les autres services météorologiques nationa
 <!-- tableau id=p248-t614 pages=248 -->
 (du point de vue du contribuable)
 
-| Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision mi 2007 | 2007 Réalisation |
-| --- | --- | --- | --- | --- | --- |
-| Indice | 100 | 99,6 | 99,4 | 99,4 |  |
-| Indice | 100 | 98,8 | 100,4 | 100,4 |  |
-| Indice | 100 | 125,1 | 104 | 129 |  |
+|  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision mi 2007 | 2007 Réalisation | 2008 Cible PAP 2007 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Evolution en euros constants du coût de la mission de service public à partir de la référence 2005 (indice 100) | Indice | 100 | 99,6 | 99,4 | 99,4 |  | 99,1 |
+| Evolution des gains de productivité réalisés sur les produits et services de Météo-France par rapport à la référence 2005 (indice 100) | Indice | 100 | 98,8 | 100,4 | 100,4 |  | 100,6 |
+| Evolution des gains de productivité réalisés sur les produits et services que Météo-France obtient de ses filiales par rapport à la référence 2005 (indice 100) | Indice | 100 | 125,1 | 104 | 129 |  | 106 |
 <!-- /tableau -->
-
-2008 Cible PAP 2007
-
-Evolution en euros constants du coût de la
-
-99,1
-
-mission de service public à partir de la référence 2005 (indice 100)
-
-Evolution des gains de productivité réalisés
-
-100,6
-
-sur les produits et services de Météo-France par rapport à la référence 2005 (indice 100)
-
-Evolution des gains de productivité réalisés
-
-106
-
-sur les produits et services que Météo-France obtient de ses filiales par rapport à la référence 2005 (indice 100)
 
 Commentaires techniques : Plusieurs sous-indicateurs sont mis en place pour évaluer l’évolution de la productivité du service public de la météorologie. Le premier évalue l’évolution en euros constants du coût de la mission de service public de Météo-France, en prenant pour référence l’exercice 2005 et pour inflation l’indice des prix à la consommation hors tabac.
 

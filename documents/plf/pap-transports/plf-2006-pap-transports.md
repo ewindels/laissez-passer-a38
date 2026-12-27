@@ -774,13 +774,13 @@ Quatre indicateurs sont proposés pour couvrir les champs du citoyen, de l’usa
 <!-- tableau id=p021-t586 pages=21 -->
 Indicateur n° 1 : Coût kilométrique de construction.
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2006 › cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| €/10 km |  |  |  |  | 50 M€ | 50 M€ |
-| € |  |  |  |  |  |  |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2006 › cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Sur le réseau non concédé | €/10 km |  |  |  |  | 50 M€ | 50 M€ |
+| Sur le réseau concédé | € |  |  |  |  |  |  |
 <!-- /tableau -->
 
-Sur le réseau non concédé Sur le réseau concédé Précisions méthodologiques :
+Précisions méthodologiques :
 
 Sources des données : Système d’information du SETRA sur le coût des ouvrages.
 
@@ -825,14 +825,14 @@ Champ : Réseau non concédé.
 <!-- tableau id=p022-t413 pages=22 -->
 Indicateur n° 3 : Linéaire de route présentant un niveau de service dégradé.
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2006 › cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| % | 9,5 | 9,9 |  | 10,2 | 10,2 | 10,2 |
-| % | 15,5 | 16,4 |  | 17,3 | 17,3 | 17,3 |
-| % | 7,2 | 8,2 |  | 9,3 | 9,3 | 9,3 |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2006 › cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Part du linéaire de routes à 2 voies présentant un niveau de service dégradé | % | 9,5 | 9,9 |  | 10,2 | 10,2 | 10,2 |
+| Part du linéaire de routes à 3 voies présentant un niveau de service dégradé | % | 15,5 | 16,4 |  | 17,3 | 17,3 | 17,3 |
+| Pourcentage de temps gêné sur les corridors principaux de circulation | % | 7,2 | 8,2 |  | 9,3 | 9,3 | 9,3 |
 <!-- /tableau -->
 
-Part du linéaire de routes à 2 voies présentant un niveau de service dégradé Part du linéaire de routes à 3 voies présentant un niveau de service dégradé Pourcentage de temps gêné sur les corridors principaux de circulation Précisions méthodologiques :
+Précisions méthodologiques :
 
 Sources des données : Système d’information trafic du SETRA.
 
@@ -896,18 +896,14 @@ Compte tenu du transfert aux départements d’une partie du réseau routier nat
 <!-- tableau id=p023-t648 pages=23 -->
 Indicateur n° 1 : État des structures de chaussées.
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| % |  |  |  |  |  |  |
-| % | 89 |  | 90 | 89 |  |  |
-| % | 91 |  | 91 | 90 |  |  |
-| % | 89 |  | 87 | 86 |  |  |
-| % |  |  |  |  |  |  |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Sur le réseau non concédé : | % |  |  |  |  |  |  |
+| - Voies rapides urbaines | % | 89 |  | 90 | 89 |  |  |
+| - Voies à caractéristiques autoroutières | % | 91 |  | 91 | 90 |  |  |
+| - Grandes liaisons d’aménagement du territoire | % | 89 |  | 87 | 86 |  |  |
+| Sur le réseau concédé : | % |  |  |  |  |  |  |
 <!-- /tableau -->
-
-Sur le réseau non concédé :
-
-- Voies rapides urbaines - Voies à caractéristiques autoroutières - Grandes liaisons d’aménagement du territoire Sur le réseau concédé :
 
 <!-- p. 24 -->
 <!-- entete-page: PLF 2006 Programme 203 : Réseau routier national -->
@@ -932,13 +928,13 @@ Des tests sont en cours pour une extension de cet indicateur aux chaussées bét
 <!-- tableau id=p024-t324 pages=24 -->
 Indicateur n° 2 : État des ouvrages d’art.
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| % | 84 | 85 |  | 86 |  |  |
-| % |  |  |  |  |  |  |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Sur le réseau non concédé | % | 84 | 85 |  | 86 |  |  |
+| Sur le réseau concédé | % |  |  |  |  |  |  |
 <!-- /tableau -->
 
-Sur le réseau non concédé Sur le réseau concédé Précisions méthodologiques :
+Précisions méthodologiques :
 
 Le libellé complet de cet indicateur est « État des ouvrages d’art (ponts et murs) du réseau routier national prenant en compte à la fois la pérennité du patrimoine et la perception des équipements de sécurité pour les usagers et les riverains ».
 
@@ -965,17 +961,17 @@ L’extension de cet indicateur aux murs est envisagée pour le PAP annexé au P
 <!-- tableau id=p025-t097 pages=25 -->
 Indicateur n° 3 : Satisfaction des usagers.
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| Note/10 |  |  |  | 7,30 | 7,30 |  |
-| Note/10 |  |  |  | 8,55 | 8,55 |  |
-| Note/10 |  |  |  | 9,10 | 9,10 |  |
-| Note/10 |  |  |  | 6,80 | 6,80 |  |
-| Note/10 |  |  |  | 7,80 | 7,80 |  |
-| Note/10 |  |  |  | 9,00 | 9,00 |  |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Note relative à l’état physique du réseau non concédé (hors autoroutes) | Note/10 |  |  |  | 7,30 | 7,30 |  |
+| Note relative à l’état physique du réseau autoroutier non concédé | Note/10 |  |  |  | 8,55 | 8,55 |  |
+| Note relative à l’état physique du réseau concédé | Note/10 |  |  |  | 9,10 | 9,10 |  |
+| Note relative aux services à l’usager sur le réseau non concédé (hors autoroutes) | Note/10 |  |  |  | 6,80 | 6,80 |  |
+| Note relative aux services à l’usager sur le réseau autoroutier non concédé | Note/10 |  |  |  | 7,80 | 7,80 |  |
+| Note relative aux services à l’usager sur le réseau concédé | Note/10 |  |  |  | 9,00 | 9,00 |  |
 <!-- /tableau -->
 
-Note relative à l’état physique du réseau non concédé (hors autoroutes) Note relative à l’état physique du réseau autoroutier non concédé Note relative à l’état physique du réseau concédé Note relative aux services à l’usager sur le réseau non concédé (hors autoroutes) Note relative aux services à l’usager sur le réseau autoroutier non concédé Note relative aux services à l’usager sur le réseau concédé Précisions méthodologiques :
+Précisions méthodologiques :
 
 Le libellé complet de cet indicateur est « Satisfaction générale des usagers par rapport à l’état général du réseau routier national concédé et non concédé et aux services offerts ».
 
@@ -2011,20 +2007,16 @@ Ce dernier sous-indicateur est construit en liaison avec la caisse nationale d�
 <!-- tableau id=p049-t097 pages=49 -->
 Indicateur n° 1 : Evolution de l’opinion et des comportements (baromètre gouvernemental).
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2006 › cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| % | 23 |  | 28 | 27 | 26 | 26 |
-| % | 66 |  | 73 | 75 | 77 | 77 |
-| % | 88 |  | 87 | 87 | 89 | 89 |
-| % | 50 |  | 56 | 56 | 58 | 58 |
-| % | 88 |  | 90 | 90 | 90 | 90 |
-| % | non disponible |  | 67 | 70 | 72 | 72 |
-| % | non disponible |  | 60 | 64 | 68 | 68 |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2006 › cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| % des personnes interrogées déclarant ne pas respecter les limites de vitesse. | % | 23 |  | 28 | 27 | 26 | 26 |
+| % des personnes interrogées déclarant mettre leur ceinture de sécurité à l’arrière. | % | 66 |  | 73 | 75 | 77 | 77 |
+| % des personnes interrogées déclarant respecter les taux d’alcoolémie autorisés | % | 88 |  | 87 | 87 | 89 | 89 |
+| % des personnes interrogées déclarant ayant connaissance de l’évolution de la réglementation routière | % | 50 |  | 56 | 56 | 58 | 58 |
+| % des personnes interrogées déclarant ayant souvenir des campagnes de communication | % | 88 |  | 90 | 90 | 90 | 90 |
+| % des personnes interrogées trouvant efficaces les campagnes de communication | % | non disponible |  | 67 | 70 | 72 | 72 |
+| % des personnes interrogées déclarant avoir adopté un nouveau comportement sur les routes suite aux campagnes de communication sur la sécurité routière vis à vis des règles du code de la route | % | non disponible |  | 60 | 64 | 68 | 68 |
 <!-- /tableau -->
-
-% des personnes interrogées déclarant ne pas respecter les limites de vitesse. % des personnes interrogées déclarant mettre leur ceinture de sécurité à l’arrière. % des personnes interrogées déclarant respecter les taux d’alcoolémie autorisés % des personnes interrogées déclarant ayant connaissance de l’évolution de la réglementation routière % des personnes interrogées déclarant ayant souvenir des campagnes de communication % des personnes interrogées trouvant efficaces les campagnes de communication
-
-% des personnes interrogées déclarant avoir adopté un nouveau comportement sur les routes suite aux campagnes de communication sur la sécurité routière vis à vis des règles du code de la route
 
 Précisions méthodologiques : sur l’indicateur n° 3 de l’objectif n° 2 :
 
@@ -2039,14 +2031,12 @@ Méthodologie d’enquête : l’enquête se déroule deux fois par an, en févr
 <!-- tableau id=p049-t580 pages=49 -->
 Indicateur n° 2 : Evolution de la part des accidents mortels du travail liés à la route par rapport à l’ensemble des accidents mortels de la circulation et par rapport à l’ensemble des accidents mortels du travail
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2006 › cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| % | 15,15 |  | 14,9 | 14 | 13,7 | 13,7 |
-| % | ND |  | ND |  | ND | ND |
-| % | ND |  | ND |  | ND | ND |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2006 › cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Part des accidents mortels du travail liés à la route par rapport à l’ensemble des accidents mortels de la circulation | % | 15,15 |  | 14,9 | 14 | 13,7 | 13,7 |
+| Part des accidents mortels du travail liés à la route par rapport à l’ensemble des accidents mortels du travail : - entreprises ayant signé une charte - ensemble des entreprises | % | ND |  | ND |  | ND | ND |
+| Evolution des accidents routiers mortels du travail dans les entreprises ayant signé une charte de prévention du risque routier (rapportée au nombre de salariés concernés) | % | ND |  | ND |  | ND | ND |
 <!-- /tableau -->
-
-Part des accidents mortels du travail liés à la route par rapport à l’ensemble des accidents mortels de la circulation Part des accidents mortels du travail liés à la route par rapport à l’ensemble des accidents mortels du travail : - entreprises ayant signé une charte  - ensemble des entreprises Evolution des accidents routiers mortels du travail dans les entreprises ayant signé une charte de prévention du risque routier (rapportée au nombre de salariés concernés)
 
 <!-- p. 50 -->
 <!-- entete-page: PLF 2006 Programme 207 : Sécurité routière -->
@@ -2199,15 +2189,11 @@ L'action se traduit par la mise en œuvre et le maintien sur le réseau routier 
 <!-- tableau id=p052-t386 pages=52 -->
 Indicateur n° 1 : Temps perdu dans les encombrements (à réseau et demande de trafic constants, sur les réseaux de voies rapides urbaines des deux principales agglomérations françaises)
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| Heures X Km | ND |  | ND |  | 820200 |  |
-| Heures X Km | ND |  | ND | ND | 104000 |  |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Paris | Heures X Km | ND |  | ND |  | 820200 |  |
+| Lyon | Heures X Km | ND |  | ND | ND | 104000 |  |
 <!-- /tableau -->
-
-Paris
-
-Lyon
 
 ###### Précisions méthodologiques :
 
@@ -3781,13 +3767,13 @@ L’évolution des parts de marché des  ports autonomes métropolitains dans le
 <!-- tableau id=p088-t107 pages=88 -->
 Indicateur n° 1 : Volume de transport combiné par fer, voie fluviale et cabotage maritime rapporté aux aides en transport combiné
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| UTI |  |  | 5,2 | 5,2 | 5,2 | 5,2 |
-| UTI |  |  | 9,5 | 9,7 | 9,8 | 9,9 |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Volume de transport combiné par fer pour 100 € d’aide | UTI |  |  | 5,2 | 5,2 | 5,2 | 5,2 |
+| volume de transport combiné fluvial pour 100 € d’aide | UTI |  |  | 9,5 | 9,7 | 9,8 | 9,9 |
 <!-- /tableau -->
 
-Volume de transport combiné par fer pour 100 € d’aide volume de transport combiné fluvial pour 100 € d’aide Précisions méthodologiques :
+Précisions méthodologiques :
 
 UTI = unité de transport intermodal type conteneur ou semi-remorque.
 
@@ -3804,13 +3790,13 @@ Sources des données : direction générale de la mer et des transports – donn
 <!-- tableau id=p088-t461 pages=88 -->
 Indicateur n° 2 : Part des ports autonomes métropolitains français dans le trafic des principaux ports d’Europe occidentale.
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2009 cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| % | 17,9 | 17,5 | 17,2 | 17,5 | 17,5 | 18 |
-| % | 7,3 | 7,6 | 7,4 | 7,5 | 7,5 | 7,5 |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2009 cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| % trafic total | % | 17,9 | 17,5 | 17,2 | 17,5 | 17,5 | 18 |
+| % trafic conteneurisé | % | 7,3 | 7,6 | 7,4 | 7,5 | 7,5 | 7,5 |
 <!-- /tableau -->
 
-% trafic total % trafic conteneurisé Précisions méthodologiques :
+Précisions méthodologiques :
 
 Sources des données : Les données proviennent de 32 ports européens et des  ports autonomes métropolitains. La fréquence d’obtention des résultats est annuelle.
 
@@ -5707,14 +5693,14 @@ Par ailleurs, les services phares et balises gèrent en métropole et outre-mer 
 <!-- tableau id=p137-t571 pages=137 -->
 Indicateur n° 1 : Ratio entre le nombre de personnes saines et sauves et le nombre de personnes impliquées après une opération de sauvetage coordonnée par les centres régionaux opérationnels de surveillance et de sauvetage (CROSS).
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2006 › cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| Nombre | 15.442 |  | 14.719 |  |  |  |
-| Nombre | 15.660 |  | 14.982 |  |  |  |
-| › % | 98,6 | > 97 | 98.2 | > 97 | > 97 | > 97 |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2006 › cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Nombre de personnes saines et sauves | Nombre | 15.442 |  | 14.719 |  |  |  |
+| Nombre de personnes impliquées (y compris morts et disparus) | Nombre | 15.660 |  | 14.982 |  |  |  |
+| Ratio | › % | 98,6 | > 97 | 98.2 | > 97 | > 97 | > 97 |
 <!-- /tableau -->
 
-Nombre de personnes saines et sauves Nombre de personnes impliquées (y compris morts et disparus) Ratio Précisions méthodologiques :
+Précisions méthodologiques :
 
 Source des données : Direction des affaires maritimes (DAM) à partir des statistiques des centres régionaux opérationnels de surveillance et de sauvetage (CROSS).
 
@@ -5727,14 +5713,14 @@ Source des données : Direction des affaires maritimes (DAM) à partir des stati
 <!-- tableau id=p138-t097 pages=138 -->
 Indicateur n° 2 : Taux de disponibilité des aides à la navigation et des moyens de surveillance.
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2006 › cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| % |  |  |  |  |  |  |
-| % |  |  |  |  |  |  |
-| % | 97 | 97,15 |  | 97,29 | 97,29 | 97,29 |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2006 › cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Taux de disponibilité des moyens radars | % |  |  |  |  |  |  |
+| Taux de disponibilité de l’identification automatique des navires (AIS) | % |  |  |  |  |  |  |
+| Taux de disponibilité des aides à la navigation | % | 97 | 97,15 |  | 97,29 | 97,29 | 97,29 |
 <!-- /tableau -->
 
-Taux de disponibilité des moyens radars Taux de disponibilité de l’identification automatique des navires (AIS) Taux de disponibilité des aides à la navigation Précisions méthodologiques :
+Précisions méthodologiques :
 
 Source des données : Direction des affaires maritimes (DAM) à partir des statistiques des CROSS, des subdivisions des phares et balises des directions départementales de l’équipement (DDE) et des services maritimes spécialisés (SM).
 
@@ -5761,14 +5747,14 @@ S’agissant des contrôles de sécurité, les gouvernements de la plupart des p
 <!-- tableau id=p139-t097 pages=139 -->
 Indicateur n° 1 : Taux d’identification des messages pollution report (POLREP).
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2006 › cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| Nombre | 56 |  | 48 |  |  |  |
-| Nombre | 594 |  | 474 |  |  |  |
-| % | 9,40 | 9,60 | 10,1 | 10 | 10 | 10 |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2006 › cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Nombre de POLREP identifiés | Nombre | 56 |  | 48 |  |  |  |
+| Nombre total de POLREP | Nombre | 594 |  | 474 |  |  |  |
+| Taux d’identification | % | 9,40 | 9,60 | 10,1 | 10 | 10 | 10 |
 <!-- /tableau -->
 
-Nombre de POLREP identifiés Nombre total de POLREP Taux d’identification Précisions méthodologiques :
+Précisions méthodologiques :
 
 ###### Source des données : DAM (CROSS).
 
@@ -5783,12 +5769,12 @@ Pas de base de données fiables avant 2002.
 <!-- tableau id=p139-t331 pages=139 -->
 Indicateur n° 2 : Pourcentage d’inspection de navires étrangers faisant escale dans les ports français / nombre de navires contrôlés au titre du memorandum of understanding (MOU).
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2006 › cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| % | 30,1 | > 25 | 27,6 | > 25 | > 25 | >25 |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2006 › cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Pourcentage de navires étrangers contrôlés | % | 30,1 | > 25 | 27,6 | > 25 | > 25 | >25 |
 <!-- /tableau -->
 
-Pourcentage de navires étrangers contrôlés Précisions méthodologiques :
+Précisions méthodologiques :
 
 Source des données : Direction des affaires maritimes (DAM) à partir des statistiques des centres de sécurité des navires (CSN).
 
@@ -5823,14 +5809,14 @@ En 2003, 7000 élèves ou stagiaires y ont été formés au titre de la formatio
 <!-- tableau id=p140-t174 pages=140 -->
 Indicateur n° 1 : Taux des actifs maritimes (c’est à dire employés dans les domaines maritime et para maritime) parmi les anciens élèves des établissements d’enseignement maritime aprés 5 ans d’activité.
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2006 › cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| % | 75 |  | 84,3 | 84,3 | 84,3 | 84,3 |
-| % |  |  | 89,5 | 89,5 | 89,5 | 89,5 |
-| % |  |  | 83 | 83 | 83 | 83 |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2006 › cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Taux d’actifs maritimes | % | 75 |  | 84,3 | 84,3 | 84,3 | 84,3 |
+| Taux d’actifs maritimes parmi les élèves sortis des EMM | % |  |  | 89,5 | 89,5 | 89,5 | 89,5 |
+| Taux d’actifs maritimes parmi les élèves sortis des LPM | % |  |  | 83 | 83 | 83 | 83 |
 <!-- /tableau -->
 
-Taux d’actifs maritimes Taux d’actifs maritimes parmi les élèves sortis des EMM Taux d’actifs maritimes parmi les élèves sortis des LPM Précisions méthodologiques :
+Précisions méthodologiques :
 
 Le taux d’activité des personnes formées par les établissements d’enseignement professionnel maritime peut être sensible à la conjoncture économique. Il montre cependant que la qualité de la formation est reconnue par les armements, mais également par l’ensemble des activités maritime ou para maritime, où le nombre de reconversions à moyen terme est important. Le taux 2003 est une estimation. Le taux 2004 a fait l’objet d’une enquête de suivi des élèves sortis en 1999 des lycées et des écoles, qui a obtenu un taux très satisfaisant de réponses (50,1%). Le résultat est nettement supérieur aux estimations antérieures : il prend en compte évidemment (mais c’est la nouveauté) les anciens marins qui ont quitté la profession mais pas le secteur. Il reste cependant partiel : compte tenu des délais fixés un établissement (sur les 16) n’a pu participer à l’enquête, d’autres ont ciblé la seule formation initiale. La démarche sera reconduite dans de meilleures conditions en 2005 pour les élèves sortis en 2000, permettant de mieux cerner la qualité de l’indicateur.
 
@@ -5881,14 +5867,14 @@ L’indicateur présenté concerne l’ensemble du monde maritime. Le système d
 <!-- tableau id=p141-t407 pages=141 -->
 Indicateur n° 2 : Taux d’infractions constatées à la législation du travail par rapport au nombre de contrôles effectués.
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2006 › cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| Nombre | 321 | 370 | 398 | 405 | 405 |  |
-| Nombre | 201 | 224 | 272 | 238 | 238 |  |
-| % | 1,60 | 1,65 | 1,46 | 1,7 | 1,7 | 1,7 |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2006 › cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Nombre d’infractions constatées | Nombre | 321 | 370 | 398 | 405 | 405 |  |
+| Nombre de contrôles effectués | Nombre | 201 | 224 | 272 | 238 | 238 |  |
+| Ratio | % | 1,60 | 1,65 | 1,46 | 1,7 | 1,7 | 1,7 |
 <!-- /tableau -->
 
-Nombre d’infractions constatées Nombre de contrôles effectués Ratio Précisions méthodologiques :
+Précisions méthodologiques :
 
 Source des données : Rapport annuel d’activité de l’inspection du travail maritime.
 
@@ -5923,14 +5909,14 @@ L’analyse des résultats 2004 est délicate dans la mesure où la méthode de 
 <!-- tableau id=p142-t539 pages=142 -->
 Indicateur n° 1 : Rapport du nombre d’infractions constatées à la pêche / nombre total de contrôles des pêches.
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| Nombre | 9.962 | 10.500 | 19.064 | 11.000 | 14.000 | 25.000 |
-| Nombre | 1.280 | 1.365 | 2.227 | 1.480 | 1.890 | 2.500 |
-| › % | 12,8 | 13 | 11,7 | 13,5 | 13,5 | 10 |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Nombre de contrôles des pêches | Nombre | 9.962 | 10.500 | 19.064 | 11.000 | 14.000 | 25.000 |
+| Nombre d’infractions constatées | Nombre | 1.280 | 1.365 | 2.227 | 1.480 | 1.890 | 2.500 |
+| Ratio | › % | 12,8 | 13 | 11,7 | 13,5 | 13,5 | 10 |
 <!-- /tableau -->
 
-Nombre de contrôles des pêches Nombre d’infractions constatées Ratio Précisions méthodologiques :
+Précisions méthodologiques :
 
 Source des données : Données (DAM) (dispositif de contrôle et de surveillance des affaires maritimes).
 
@@ -5939,14 +5925,12 @@ Source des données : Données (DAM) (dispositif de contrôle et de surveillance
 <!-- tableau id=p142-t682 pages=142 -->
 Indicateur n° 2 : Rapport du nombre d’infractions constatées hors pêche / nombre total de contrôles hors pêches.
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| Nombre | 2.500 | 2.850 | 1.321 | 2.650 | 2.000 | 2.000 |
-| Nombre | 25.300 | 26.000 | 29.330 | 26.500 | 20.000 | 22.000 |
-| › % | 10 | 11 | 4,5 | 10 | 10 | 9 |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Nombre d’infractions hors pêche | Nombre | 2.500 | 2.850 | 1.321 | 2.650 | 2.000 | 2.000 |
+| Nombre de contrôles hors pêche | Nombre | 25.300 | 26.000 | 29.330 | 26.500 | 20.000 | 22.000 |
+| Ratio | › % | 10 | 11 | 4,5 | 10 | 10 | 9 |
 <!-- /tableau -->
-
-Nombre d’infractions hors pêche Nombre de contrôles hors pêche Ratio
 
 <!-- p. 143 -->
 <!-- entete-page: PLF 2006 Programme 205 : Sécurité et affaires maritimes -->
@@ -5979,15 +5963,13 @@ L’indicateur retenu recense la part des effectifs consacrés à des missions o
 <!-- tableau id=p143-t518 pages=143 -->
 Indicateur n° 1 : Pourcentage des personnes affectées à des missions opérationnelles par rapport au nombre de personnes affectées à des missions de gestion administrative.
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| Nombre |  | 2.215 | 1.893 | 2054 |  |  |
-| Nombre | 1.089 | 1.089 | 779 | 876 |  |  |
-| Nombre |  | 3.304 | 2.672 | 2930 |  |  |
-| % |  | 67 | 70.8 | 70.17 | 70.37 | 70.57 |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Effectifs affectés à des missions opérationnelles ou au contact direct des usagers | Nombre |  | 2.215 | 1.893 | 2054 |  |  |
+| Effectifs affectés à des missions réglementaires ou de gestion | Nombre | 1.089 | 1.089 | 779 | 876 |  |  |
+| Total | Nombre |  | 3.304 | 2.672 | 2930 |  |  |
+| Pourcentage des personnes affectées à des missions opérationnelles | % |  | 67 | 70.8 | 70.17 | 70.37 | 70.57 |
 <!-- /tableau -->
-
-Effectifs affectés à des missions opérationnelles ou au contact direct des usagers Effectifs affectés à des missions réglementaires ou de gestion Total Pourcentage des personnes affectées à des missions opérationnelles
 
 ###### Précisions méthodologiques :
 
@@ -6028,13 +6010,13 @@ Les deux indicateurs retenus pour apprécier l’amélioration de l’efficacit�
 <!-- tableau id=p144-t312 pages=144 -->
 Indicateur n° 1 : Nombre de navires sous pavillon français
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| navires | 207 |  | 212 | 212 | 225 | 250 |
-| navires | 90 |  | 93 | 92 | 105 | 130 |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Nombre de navires sous pavillon français | navires | 207 |  | 212 | 212 | 225 | 250 |
+| Dont nombre de navires sous registres TAAF et RIF | navires | 90 |  | 93 | 92 | 105 | 130 |
 <!-- /tableau -->
 
-Nombre de navires sous pavillon français Dont nombre de navires sous registres TAAF et RIF Précisions méthodologiques :
+Précisions méthodologiques :
 
 Cet indicateur s’appuie sur le décompte effectué au 1er janvier et au 1er juillet de chaque année des navires de transport maritime de plus de cent unités de jauge brute (navires à passagers et navires de charge) naviguant sous pavillon français, tous registres confondus et par registre. Ce décompte ne comprend pas la flotte auxiliaire ni les navires de servitude.
 
@@ -6047,15 +6029,15 @@ Le nouveau registre international français (RIF) créé par la loi du 3 mai 200
 <!-- tableau id=p144-t526 pages=144 -->
 Indicateur n° 2 : Nombre de marins français
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 cible |
-| --- | --- | --- | --- | --- | --- | --- |
-|  | 9740 |  | 10 016 | 10 050 | 10 100 | 10 250 |
-| % | 1 557 |  | 1 622 | 1 590 | 1 650 | 1 790 |
-| % | 45 |  | 45 | 44 | 40 | 35 |
-| % |  |  | 15 | 14 | 10 | 5 |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Nombre de marins français |  | 9740 |  | 10 016 | 10 050 | 10 100 | 10 250 |
+| Dont nombre de marins français employés sur les navires immatriculés au TAAF et au RIF | % | 1 557 |  | 1 622 | 1 590 | 1 650 | 1 790 |
+| Pourcentage des marins français par rapport au total des marins embarqués sur les navires immatriculés au TAAF et au RIF | % | 45 |  | 45 | 44 | 40 | 35 |
+| Pourcentage des marins français au-delà des seuils légaux sur les navires immatriculés au-delà des seuils légaux sur les navires immatriculés au TAAF et au RIF | % |  |  | 15 | 14 | 10 | 5 |
 <!-- /tableau -->
 
-Nombre de marins français Dont nombre de marins français employés sur les navires immatriculés au TAAF et au RIF Pourcentage des marins français par rapport au total des marins embarqués sur les navires immatriculés au TAAF et au RIF Pourcentage des marins français au-delà des seuils légaux sur les navires immatriculés au-delà des seuils légaux sur les navires immatriculés au TAAF et au RIF Précisions méthodologiques :
+Précisions méthodologiques :
 
 Le recensement des marins (titulaire d’un titre professionnel maritime) français et étrangers naviguant sur des navires battant pavillon français est effectué annuellement sur la base d’un panel comprenant les principaux armements français.
 
@@ -7337,14 +7319,14 @@ Cet indicateur permet d’apprécier la qualité de l’exploitation subventionn
 <!-- tableau id=p173-t356 pages=173 -->
 Indicateur n° 1 : Ratio entre le coût annuel de l’intervention de l’Etat par rapport au gain de temps moyen par passager utilisant les liaisons subventionnées.
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2009 cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| heures |  |  | 1.36 | 1.18 | 1.20 | 1.25 |
-| › M€ |  |  | 15.92 | 19.5 | 18.4 | 25 |
-| › Ratio (M€/h) |  |  | 11.72 | 16.5 | 15.3 | 20 |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2009 cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| gain de temps moyen | heures |  |  | 1.36 | 1.18 | 1.20 | 1.25 |
+| Dépense annuelle | › M€ |  |  | 15.92 | 19.5 | 18.4 | 25 |
+| indicateur | › Ratio (M€/h) |  |  | 11.72 | 16.5 | 15.3 | 20 |
 <!-- /tableau -->
 
-gain de temps moyen Dépense annuelle indicateur Précisions méthodologiques :
+Précisions méthodologiques :
 
 Cet indicateur est calculé en trois étapes.
 
@@ -8395,15 +8377,15 @@ L’objectif est également d’améliorer de façon continue la fiabilité des 
 <!-- tableau id=p199-t375 pages=199 -->
 Indicateur n° 1 : Comparaison des performances du modèle numérique Arpège de Météo-France aux autres modèles de prévision numérique du temps à l’échéance de 48 heures.
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| m | 20,7 | 20 | 20,1 | 19 | 18 | 16 |
-| m | 20 | - | 19,6 | - | - | - |
-| m | 16,4 | - | 16,2 | - | - | - |
-| m | 23,4 | - | 21,8 | - | - | - |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Résultat du Modèle Arpège de Météo-France | m | 20,7 | 20 | 20,1 | 19 | 18 | 16 |
+| Résultat atteint par le meilleur modèle de prévision numérique des services météorologiques nationaux | m | 20 | - | 19,6 | - | - | - |
+| Résultat atteint par le modèle du Centre européen de prévision météorologique à moyen terme | m | 16,4 | - | 16,2 | - | - | - |
+| Moyenne des résultats des différents modèles | m | 23,4 | - | 21,8 | - | - | - |
 <!-- /tableau -->
 
-Résultat du Modèle Arpège de Météo-France Résultat atteint par le meilleur modèle de prévision numérique des services météorologiques nationaux Résultat atteint par le modèle du Centre européen de prévision météorologique à moyen terme Moyenne des résultats des différents modèles Nota : Les résultats atteints par les autres services météorologiques nationaux ne font pas l’objet de prévisions.
+Nota : Les résultats atteints par les autres services météorologiques nationaux ne font pas l’objet de prévisions.
 
 ###### Précisions méthodologiques :
 
@@ -8426,13 +8408,13 @@ Les données de prévision ne sont pas disponibles pour les autres services mét
 <!-- tableau id=p200-t159 pages=200 -->
 Indicateur n° 2 : Indicateur de productivité
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| Indice |  |  |  | 100 | 99,7 | 99,1 |
-| Indice |  |  |  | 100 | 100,2 | 100,6 |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Evolution en euros constants du coût de la mission de service public à partir de la référence 2005 (indice 100) | Indice |  |  |  | 100 | 99,7 | 99,1 |
+| Evolution des gains de productivité réalisés sur les produits et services de Météo-France par rapport à la référence 2005 (indice 100) | Indice |  |  |  | 100 | 100,2 | 100,6 |
 <!-- /tableau -->
 
-Evolution en euros constants du coût de la mission de service public à partir de la référence 2005 (indice 100) Evolution des gains de productivité réalisés sur les produits et services de Météo-France par rapport à la référence 2005 (indice 100) Précisions méthodologiques :
+Précisions méthodologiques :
 
 Deux sous-indicateurs sont mis en place à compter de l’exercice 2005 pour évaluer l’évolution de la productivité de Météo-France. Le premier évalue l’évolution en euros constants du coût de la mission de service public de l’établissement, en prenant pour référence l’exercice 2005 et pour inflation l’indice des prix à la consommation hors tabac.
 
@@ -8445,15 +8427,15 @@ La cible correspond à l’année 2008, dernière année du contrat d’objectif
 <!-- tableau id=p200-t422 pages=200 -->
 Indicateur n° 3 : Taux de fiabilité des prévisions météorologiques publiées par Météo-France (bulletins départementaux et marine).
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| % | - | - | - | - | 80 | 85 |
-| % | - | - | - | - | 65 | 70 |
-| % | - | - | - | - | 45 | 50 |
-| % | - | - | - | - | 75 | 80 |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Taux de fiabilité des bulletins départementaux pour le lendemain | % | - | - | - | - | 80 | 85 |
+| Taux de fiabilité des prévisions à 3 jours | % | - | - | - | - | 65 | 70 |
+| Taux de fiabilité des prévisions à 7 jours | % | - | - | - | - | 45 | 50 |
+| Taux de fiabilité des bulletins marine | % | - | - | - | - | 75 | 80 |
 <!-- /tableau -->
 
-Taux de fiabilité des bulletins départementaux pour le lendemain Taux de fiabilité des prévisions à 3 jours Taux de fiabilité des prévisions à 7 jours Taux de fiabilité des bulletins marine Nota : Indicateur mis en place en 2006
+Nota : Indicateur mis en place en 2006
 
 ###### Précisions méthodologiques :
 
@@ -8478,15 +8460,15 @@ L’indicateur retenu porte sur la pertinence des informations données (taux d�
 <!-- tableau id=p201-t170 pages=201 -->
 Indicateur n° 1 : Taux de pertinence de la procédure de vigilance météorologique et des bulletins marine de sécurité :
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| % | 21 | - | 23 | 21 | 20 | 18 |
-| % | 6 | - | 6 | 6 | 5 | 5 |
-| % | 63 | - | 52 | 66 | 70 | 75 |
-| % | - | - | - | - | 75 | 80 |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| % de fausses alarmes au niveau départemental | % | 21 | - | 23 | 21 | 20 | 18 |
+| % de non-détections au niveau départemental | % | 6 | - | 6 | 6 | 5 | 5 |
+| % d’événements détectés avec une anticipation supérieure à 3 heures | % | 63 | - | 52 | 66 | 70 | 75 |
+| % de bulletins marine de sécurité pertinents | % | - | - | - | - | 75 | 80 |
 <!-- /tableau -->
 
-% de fausses alarmes au niveau départemental % de non-détections au niveau départemental % d’événements détectés avec une anticipation supérieure à 3 heures % de bulletins marine de sécurité pertinents Précisions méthodologiques :
+Précisions méthodologiques :
 
 La pertinence d’une mise en vigilance ou la défaillance de la procédure est appréciée à partir de plusieurs critères : l’occurrence effective de l’événement météorologique, l’estimation correcte de son intensité, sa bonne anticipation sur les zones concernées, la précision de sa localisation géographique et temporelle.
 
@@ -8519,15 +8501,15 @@ Le développement de l’utilisation des produits météorologiques peut donc ê
 <!-- tableau id=p202-t097 pages=202 -->
 Indicateur n° 1 : Taux de confiance et de satisfaction des usagers dans les prestations météorologiques.
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| % | 75 |  | 78 | 72 | > 70 | 75 |
-| % | 48 |  | 50 | 46 | > 45 | 48 |
-| % | 16 |  | 17 | >15 | > 15 | 16 |
-| % |  |  | 7,3 | 7,4 | 7,5 | 7,5 |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Taux de confiance dans les prévisions du lendemain | % | 75 |  | 78 | 72 | > 70 | 75 |
+| Taux de confiance dans les prévisions pour les 2 ou 3 jours à venir | % | 48 |  | 50 | 46 | > 45 | 48 |
+| Taux de confiance dans les prévisions pour les 7 jours à venir | % | 16 |  | 17 | >15 | > 15 | 16 |
+| Note de satisfaction des clients ayant fait appel à Météo-France (note comprise entre 1 et 10) | % |  |  | 7,3 | 7,4 | 7,5 | 7,5 |
 <!-- /tableau -->
 
-Taux de confiance dans les prévisions du lendemain Taux de confiance dans les prévisions pour les 2 ou 3 jours à venir Taux de confiance dans les prévisions pour les 7 jours à venir Note de satisfaction des clients ayant fait appel à Météo-France (note comprise entre 1 et 10) Précisions méthodologiques :
+Précisions méthodologiques :
 
 Les trois premiers résultats sont issus d’une enquête détaillée réalisée annuellement par le CREDOC (Centre de recherche pour l’étude et l’observation des conditions de vie) sur les Français et les prévisions météorologiques.
 
@@ -8538,14 +8520,14 @@ Le dernier résultat est issu d’une enquête réalisée par un Institut spéci
 <!-- tableau id=p202-t346 pages=202 -->
 Indicateur n° 2 : Evolution des recettes propres de l’établissement.
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| m€ | 39,8 | 42,8 | 41,1 | 43,8 | 44,8 | 46,8 |
-| % | \+ 2,8 | \+ 7,5 | \+ 3,2 | \+ 6,5 | \+ 2,3 | \+ 2,2 |
-| % | 21 | 22 | 21,5 | 22,2 | 22,4 | 22,7 |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Montant | m€ | 39,8 | 42,8 | 41,1 | 43,8 | 44,8 | 46,8 |
+| Evolution annuelle | % | \+ 2,8 | \+ 7,5 | \+ 3,2 | \+ 6,5 | \+ 2,3 | \+ 2,2 |
+| Part relative par rapport à la subvention de l’Etat | % | 21 | 22 | 21,5 | 22,2 | 22,4 | 22,7 |
 <!-- /tableau -->
 
-Montant Evolution annuelle Part relative par rapport à la subvention de l’Etat Précisions méthodologiques :
+Précisions méthodologiques :
 
 Les recettes prises en compte ici sont celles des serveurs kiosques de l’établissement, des produits disponibles sur le serveur internet et le minitel et celles relatives aux prestations réalisées au profit des professionnels. La part relative par rapport à la subvention de l’Etat est calculée par le ratio entre le montant des recettes commerciales et le montant de la somme des recettes commerciales et des subventions de l’Etat.
 
@@ -8574,14 +8556,14 @@ Sans naturellement pouvoir donner un éclairage complet sur le niveau des travau
 <!-- tableau id=p203-t097 pages=203 -->
 Indicateur n° 1 : Nombre de publications de niveau international par les chercheurs de l’établissement public.
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| Nombre |  |  |  | 66 | 68 | 70 |
-| Nombre |  |  |  | 54 | 56 | 56 |
-| Nombre |  |  |  | 1,2 | 1,2 | 1,25 |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Nombre de publications dans des revues de rang A | Nombre |  |  |  | 66 | 68 | 70 |
+| Nombre de chercheurs | Nombre |  |  |  | 54 | 56 | 56 |
+| Ratio | Nombre |  |  |  | 1,2 | 1,2 | 1,25 |
 <!-- /tableau -->
 
-Nombre de publications dans des revues de rang A Nombre de chercheurs Ratio Précisions méthodologiques :
+Précisions méthodologiques :
 
 Seules sont retenues les publications, dont un des auteurs est un des chercheurs, dans des revues scientifiques de rang A, c’est-à-dire les revues qui se situent au meilleur niveau international et qui disposent d’un comité de lecture qui sélectionne les articles dont la publication est proposée par leurs auteurs. Les chercheurs pris en compte sont ceux qui font l’objet d’une évaluation de type recherche.
 
@@ -8592,13 +8574,13 @@ La cible correspond à l’année 2008, dernière année du contrat d’objectif
 <!-- tableau id=p203-t297 pages=203 -->
 Indicateur n° 2 : Nombre de contrats de recherche, en tant que chef de file et en tant que partenaire associé.
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| Nombre | 36 | 37 | 41 | 42 | 43 | 45 |
-| Nombre | 3 | 3 | 3 | 3 | 3 | 3 |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Nombre de contrats de recherche en cours | Nombre | 36 | 37 | 41 | 42 | 43 | 45 |
+| Dont nombre de contrats en tant que chef de file | Nombre | 3 | 3 | 3 | 3 | 3 | 3 |
 <!-- /tableau -->
 
-Nombre de contrats de recherche en cours Dont nombre de contrats en tant que chef de file Précisions méthodologiques :
+Précisions méthodologiques :
 
 Le nombre de contrats correspond au nombre de contrats de recherche en cours pendant l’année et non uniquement les contrats nouveaux. Une large part de ces contrats provient de l’Union européenne.
 
@@ -9864,12 +9846,10 @@ Les indicateurs sur les délais de réponse ne peuvent être mis en œuvre qu’
 <!-- tableau id=p231-t705 pages=231 -->
 Indicateur n° 1 : Délais de réponse aux demandes spécifiques adressées aux directions de soutien, par thématique :
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2009 cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| % |  |  |  |  | 75 | 85 |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2009 cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Demandes d’assistance ou de conseil : % de prestations réalisées dans les délais à effectifs constants | % |  |  |  |  | 75 | 85 |
 <!-- /tableau -->
-
-Demandes d’assistance ou  de conseil : % de prestations réalisées dans les délais à effectifs constants
 
 <!-- p. 232 -->
 <!-- entete-page: PLF 2006 Programme 217 : Conduite et pilotage des politiques d’équipement -->
@@ -9916,14 +9896,12 @@ La notion d’effectif constant vise par rapport à une base 2006 permet de neut
 <!-- tableau id=p232-t544 pages=232 -->
 Indicateur n° 2 : Taux de satisfaction des services auxquels les services de soutien offrent des prestations, par thématique :
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| % |  |  |  |  | 75 | 85 |
-| % |  |  |  |  | 80 | 96 |
-| % |  |  |  |  | 81 | 90 |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Satisfaction (globale) | % |  |  |  |  | 75 | 85 |
+| Dossiers qui ont fait l’objet de demandes de conseil et d’assistance juridiques | % |  |  |  |  | 80 | 96 |
+| Conseil et assistance en management de l’information | % |  |  |  |  | 81 | 90 |
 <!-- /tableau -->
-
-Satisfaction (globale) Dossiers qui ont fait l’objet de demandes de conseil et d’assistance juridiques Conseil et assistance en management de l’information
 
 ###### Précisions méthodologiques :
 
@@ -9960,14 +9938,13 @@ L’action de la politique et de la gestion des systèmes d’information et des
 <!-- tableau id=p233-t439 pages=233 -->
 Indicateur n° 1 : Coût de la fonction immobilière rapporté à la surface utile
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| €/su |  |  |  |  | 515 | 515 |
-|  |  |  |  |  |  | 10 (cible |
-| €/m² |  |  | 4 |  | 5 | 2010) |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 › cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Gestion immobilière : €/ surface utile (m2 ). | €/su |  |  |  |  | 515 | 515 |
+| Maintenance immobilière en service déconcentré | €/m² |  |  | 4 |  | 5 | 10 (cible 2010) |
 <!-- /tableau -->
 
-Gestion immobilière : €/ surface utile (m2 ). Maintenance immobilière en service déconcentré Précisions méthodologiques :
+Précisions méthodologiques :
 
 ###### Sources des données :
 
@@ -9990,14 +9967,12 @@ Le sous-indicateur relatif à la maintenance immobilière en service déconcentr
 <!-- tableau id=p234-t097 pages=234 -->
 Indicateur n° 2 : Frais de gestion par domaine spécifique :
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| % |  |  | 5 |  | 5 | 5 |
-| € |  |  |  |  | 420 | 400 |
-| Ratio |  |  |  |  |  |  |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| ETP gestionnaire de personnel / ETP gérés | % |  |  | 5 |  | 5 | 5 |
+| Informatique: dépense par poste de travail | € |  |  |  |  | 420 | 400 |
+| Action juridique : coût de l’action ramenée au nombre d’affaires traitées | Ratio |  |  |  |  |  |  |
 <!-- /tableau -->
-
-ETP gestionnaire de personnel / ETP gérés Informatique: dépense par poste de travail Action juridique : coût de l’action ramenée au nombre d’affaires traitées
 
 ###### Précisions méthodologiques :
 
@@ -10046,12 +10021,12 @@ Le commentaire pourra faire ressortir les disparités existantes suivant les typ
 <!-- tableau id=p235-t206 pages=235 -->
 Indicateur n° 2 : Délai moyen pour pourvoir les postes dans les régions prioritaires.
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| mois |  |  |  |  | nd |  |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Proportion | mois |  |  |  |  | nd |  |
 <!-- /tableau -->
 
-Proportion Précisions méthodologiques :
+Précisions méthodologiques :
 
 Les régions prioritaires seront déterminées par référence au constat qui sera effectué fin 2005 sur les difficultés à y pourvoir des postes au cours des dernières années. Leur nombre sera réduit (entre 3 et 6 régions) afin que l’effet de la mesure soit très sensible pour chacune d’elles.
 
@@ -10062,12 +10037,10 @@ L’indicateur sera calculé sur les postes les plus sensibles et les catégorie
 <!-- tableau id=p235-t405 pages=235 -->
 Indicateur n° 3 : Nombre de jours de formation dispensés aux nouveaux métiers/nombre total de jours de formation
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| % |  |  | 2 |  | 2,2 |  |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Proportion | % |  |  | 2 |  | 2,2 |  |
 <!-- /tableau -->
-
-Proportion
 
 ###### Précisions méthodologiques :
 

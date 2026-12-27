@@ -450,34 +450,16 @@ L’État, les collectivités territoriales et leurs groupements, les fédérati
 
 indicateur de la mission
 
-| Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée | 2014 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| Million | 17,5 | 17,5 | 17,9 | 17,7 | 17,9 |
-| % | 27,1 | 26,8 | 27,6 | 27,0 | 27,2 |
-| % | 48,1 | 48,7 | N.D. | 48,9 | 49,1 |
-| % | 19,4 | 19,6 | 19,9 | 19,9 | 20,1 |
-| % | 12,1 | 12,4 | 12,6 | 12,6 | 12,8 |
+|  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée | 2014 Prévision | 2015 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Nombre de licences (y compris COM) | Million | 17,5 | 17,5 | 17,9 | 17,7 | 17,9 | 18,1 |
+| Taux de licences au plan national (hors COM) | % | 27,1 | 26,8 | 27,6 | 27,0 | 27,2 | 27,4 |
+| Taux de licences des jeunes de 14 à 20 ans (hors COM) | % | 48,1 | 48,7 | N.D. | 48,9 | 49,1 | 49,3 |
+| Taux de licences féminines (hors COM) | % | 19,4 | 19,6 | 19,9 | 19,9 | 20,1 | 20,3 |
+| Taux de licences en ZUS (hors COM) | % | 12,1 | 12,4 | 12,6 | 12,6 | 12,8 | 13,0 |
 <!-- /tableau -->
 
-2015 Cible
-
-Nombre de licences (y compris COM) 18,1
-
-Taux de licences au plan national (hors
-
-27,4
-
-COM)
-
-Taux de licences des jeunes de 14 à 20
-
-49,3
-
-ans (hors COM)
-
-Taux de licences féminines (hors COM) 20,3
-
-Taux de licences en ZUS (hors COM) 13,0 Précisions méthodologiques
+Précisions méthodologiques
 
 Sources des données : Mission des Études, de l’Observation et des Statistiques (MEOS) Mode de calcul : Le champ géographique est la France métropolitaine et les départements d’outre mer hors collectivités d’outre mer (COM) à l’exception du sous-indicateur nombre de licences qui inclut les COM et du sous-indicateur taux de licences en ZUS qui ne concerne que la France Métropolitaine. Les chiffres indiqués regroupent les licences stricto sensu et les autres titres de participation délivrés le plus souvent pour une pratique sportive occasionnelle, à l’exception du sous-indicateur taux de licences en ZUS qui ne concerne que les licences stricto sensu. Les données définitives sont disponibles au mois de septembre de l’année n+1. Le nombre de licences est obtenu à partir d’un recensement annuel effectué auprès des fédérations sportives par la mission des études, de l’observation et des statistiques (MEOS), service statistique ministériel jeunesse et sports, qui contrôle la cohérence interne et l’évolution des données transmises par les fédérations. Cet indicateur rend compte de la pratique sportive licenciée dans un club sportif affilié à une fédération française sportive agréée mais il ne permet pas de mesurer la totalité de la pratique sportive. Ainsi, l’enquête réalisée en 2010 sur la pratique physique et sportive en France permet d’estimer que plus des 2/3 des pratiquants de plus de 15 ans ne sont pas adhérents d’une structure (association ou club privé marchand). Le calcul s’appuie sur les fichiers détaillés de licences transmis par les fédérations sportives agréées par le ministère chargé des sports. Le traitement a consisté en une affectation du code commune à l’adresse de chaque licence et à la géolocalisation des adresses pour déterminer les licences en ZUS. Ce travail a été fait en collaboration avec l’INSEE pour l'affectation des codes communes et  pour la géolocalisation des licences en ZUS. Du fait du temps de traitement des fichiers, à la fois par le ministère chargé des sports et par l’INSEE, il y a un an de décalage avec les autres indicateurs. De ce fait, la réalisation 2012 de l’indicateur taux de licences en ZUS s’appuie sur des données de base en référence à 2011. 78 fédérations ont envoyé leur fichier de licences, et 10 682 297 licences ont servi de base au calcul du taux de licences en ZUS. La  population en ZUS utilisée pour le calcul de l’indicateur est celle de 2006, dernière année disponible (arrêté du 26 février 2009). De nouveaux chiffres seront établis en 2014 sur la base des populations légales 2011. Le nombre de licences en ZUS des fédérations n’ayant pas fourni de fichiers détaillés a été estimé à partir des fichiers détaillés transmis par les autres fédérations. Le géocodage des ZUS suit cette année une nouvelle procédure, impliquant une définition des ZUS en contours exacts et non plus en îlots entiers. Il en résulte une non comparabilité stricte aux résultats de l’année précédente. Cette modification induit une révision à la baisse (estimée à environ 5%) du nombre total de personnes résidant en ZUS par rapport au comptage en îlots entiers, hors toute autre évolution. A partir des taux de licences des différents types de publics, on calcule des écarts de pratique sous forme d’indice en comparant le taux de licences au plan national et le taux de licences d’une catégorie particulière : jeunes de 14 à 20 ans, femmes, habitants des ZUS :
 
@@ -599,25 +581,11 @@ Afin de renforcer son influence sur la rigueur financière et l’efficacité de
 <!-- tableau id=p024-t531 pages=24 -->
 (du point de vue du contribuable)
 
-| Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée | 2014 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| nombre | 9 | 10 | 10 | 9 | 9 |
-| nombre | 9 | 6 | 7 | 5 | 5 |
+|  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée | 2014 Prévision | 2016 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Nombre de fédérations sportives présentant une situation financière fragile | nombre | 9 | 10 | 10 | 9 | 9 | 9 |
+| Nombre de fédérations sportives présentant une situation financière dégradée | nombre | 9 | 6 | 7 | 5 | 5 | 4 |
 <!-- /tableau -->
-
-2016 Cible
-
-Nombre de fédérations sportives
-
-9
-
-présentant une situation financière fragile
-
-Nombre de fédérations sportives
-
-4
-
-présentant une situation financière dégradée
 
 Précisions méthodologiques
 

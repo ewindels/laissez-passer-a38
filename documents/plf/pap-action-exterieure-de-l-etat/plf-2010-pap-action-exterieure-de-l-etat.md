@@ -5472,30 +5472,14 @@ Les services consulaires accueillent les Français établis hors de France ou de
 <!-- tableau id=p162-t406 pages=162 -->
 (du point de vue de l’usager)
 
-| Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision actualisée | 2010 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| Jour | 21 | 17,5 | 15 | 18 | 14 |
-| Jour | 65 | 64 | 45 | 57 | 45 |
-| Jour | 20 | ND | 20 | 20 | 20 |
-| Jour | 6 | 5 | 6 | 5-6 | 5-6 |
-| Jour | 6 | 5 | 6 | 5-6 | 5-6 |
+|  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision actualisée | 2010 Prévision | 2011 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Passeports (réseau) | Jour | 21 | 17,5 | 15 | 18 | 14 | 14 |
+| Cartes nationales d’identité (réseau) | Jour | 65 | 64 | 45 | 57 | 45 | 40 |
+| État Civil - transcription des actes (réseau) | Jour | 20 | ND | 20 | 20 | 20 | 20 |
+| État Civil - exploitation des actes (SCEC) | Jour | 6 | 5 | 6 | 5-6 | 5-6 | 6 |
+| Délai de délivrance des visas de court séjour | Jour | 6 | 5 | 6 | 5-6 | 5-6 | 6 |
 <!-- /tableau -->
-
-2011 Cible
-
-Passeports (réseau) 14
-
-Cartes nationales d’identité (réseau) 40
-
-État Civil - transcription des actes (réseau) 20
-
-État Civil - exploitation des actes (SCEC) 6
-
-Délai de délivrance des visas de court
-
-6
-
-séjour
 
 Précisions méthodologiques
 
@@ -5539,40 +5523,16 @@ Le délai moyen de délivrance d’un visa de court séjour est de 12,3 jours lo
 <!-- tableau id=p163-t399 pages=163 -->
 (du point de vue du contribuable)
 
-| Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision actualisée | 2010 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| € | 21 | 31 | 25 | 35 | 35 |
-| € | 3 | 2,4 | 3-4 | 3-4 | 3-4 |
-| € | 45 | 40 | 45 | 45 | 45 |
-| € | 5 | 4 | 5 | 5 | 5 |
-| € | 31 | 73 | 66 | 70-75 | 70-75 |
-| € | 5 | 4,1 | 4-5 | 4-5 | 4-5 |
-| € | 21 | 16 | 18 | 18 | 18 |
+|  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision actualisée | 2010 Prévision | 2011 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Instruction d’un passeport (réseau*) | € | 21 | 31 | 25 | 35 | 35 | 35 |
+| Coût du support CTDS par passeport | € | 3 | 2,4 | 3-4 | 3-4 | 3-4 | 3-4 |
+| Instruction d’une carte nationale d’identité sécurisée (réseau*) | € | 45 | 40 | 45 | 45 | 45 | 45 |
+| Coût du support CTDS par CNIS | € | 5 | 4 | 5 | 5 | 5 | 5 |
+| Actes d’état civil - établissement (réseau*) | € | 31 | 73 | 66 | 70-75 | 70-75 | 70-75 |
+| Actes d’état civil - exploitation (SCEC) | € | 5 | 4,1 | 4-5 | 4-5 | 4-5 | 4-5 |
+| Instruction d’une demande de visa (réseau*). | € | 21 | 16 | 18 | 18 | 18 | 18 |
 <!-- /tableau -->
-
-2011 Cible
-
-Instruction d’un passeport (réseau*) 35
-
-Coût du support CTDS par passeport 3-4
-
-Instruction d’une carte nationale d’identité
-
-45
-
-sécurisée (réseau*)
-
-Coût du support CTDS par CNIS 5
-
-Actes d’état civil - établissement (réseau*) 70-75
-
-Actes d’état civil - exploitation (SCEC) 4-5
-
-Instruction d’une demande de visa
-
-18
-
-(réseau*).
 
 Précisions méthodologiques
 
@@ -5623,23 +5583,15 @@ Rappelons encore que le coût du visa présenté n’intègre ni les charges ind
 <!-- tableau id=p165-t148 pages=165 -->
 (du point de vue du contribuable)
 
-| Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision actualisée | 2010 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| Nombre | 188 | 150 | 190 | 190 | 190 |
-| Nombre | 89 | 95 | 115 | 100 | 100 |
-| Nombre | 984 | 1025 | 990 | 1000 | 1000 |
-| Nombre | 260 | 306 | 260 | 300 | 300 |
+|  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision actualisée | 2010 Prévision | 2011 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Administration des Français (réseau)* | Nombre | 188 | 150 | 190 | 190 | 190 | 190 |
+| Actes d’état civil - établissement (SCEC) | Nombre | 89 | 95 | 115 | 100 | 100 | 120 |
+| Actes d’état civil - exploitation (SCEC) | Nombre | 984 | 1025 | 990 | 1000 | 1000 | 1000 |
+| Visas (réseau)* | Nombre | 260 | 306 | 260 | 300 | 300 | 300 |
 <!-- /tableau -->
 
-2011 Cible
-
-Administration des Français (réseau)* 190
-
-Actes d’état civil - établissement (SCEC) 120
-
-Actes d’état civil - exploitation (SCEC) 1000
-
-Visas (réseau)* 300 Précisions méthodologiques
+Précisions méthodologiques
 
 * : les indicateurs mesurés sur le réseau sont calculés sur la base d’un outil de contrôle de gestion mis en place dans un ensemble de postes pilotes appelé à s’étendre et à se diversifier. Pour l’administration des Français les documents délivrés concernent : les passeports, les CNIS et les inscriptions au Registre mondial. L’indicateur 1.3 permet la mesure d’une productivité moyenne mensuelle. Il est à manier avec une extrême prudence car il ne tient compte ni des spécificités du traitement des demandes en poste, ni de la structure des équipes consulaires. Il est en effet plus difficile de rationaliser l’organisation dans les petits postes (deux ou trois agents totalement polyvalents). De plus il faut prendre en considération que les agents dédiés à l’administration des Français (hors État civil) cumulent également d’autres activités diverses telles que : l’inscription sur liste électorale, l’établissement de procurations de vote, la délivrance des certificats de vie, l’enregistrement des déclarations de pertes et vols, …. Ces activités ne sont pas prises en compte dans ce calcul, de même que le service de renseignements apporté à nos compatriotes. De plus cet indicateur ne tient pas compte du statut et du niveau de qualification des agents, qui peuvent être des leviers d’optimisation des ressources humaines. Les changements d’organisation du traitement des passeports, CNIS et visas évoqués plus haut ne permettent pas pour l’heure d’évaluer avec précision la progression potentielle pour les années 2009 et 2011. Au Service Central de l’État Civil comme pour l’instruction des visas, les cibles ont été fixées en fonction des résultats constatés. Aucun gain de productivité significatif n’est en effet envisagé à court terme. Concernant l’administration des français, en raison de la nature très hétérogène de l’activité et des spécificités structurelles des postes, il est mal aisé de déterminer une cible claire à l’horizon 2011.
 

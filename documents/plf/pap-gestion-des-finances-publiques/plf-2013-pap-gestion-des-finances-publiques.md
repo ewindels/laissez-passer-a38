@@ -3511,25 +3511,11 @@ Si la phase d’ouverture du marché a été marquée par la nécessité de trai
 <!-- tableau id=p097-t271 pages=97 -->
 (du point de vue du citoyen)
 
-| Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| Mois | ND | 3,6 | 4 | 3,5 | 3,5 |
-| Mois | 3 | <1 | 2,5 | 2,5 | 2 |
+|  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Délai d’instruction des demandes d’agrément, de modification assimilée à une nouvelle demande d’agrément ou de renouvellement | Mois | ND | 3,6 | 4 | 3,5 | 3,5 | <4 |
+| Durée des procédures lancées à l’encontre des opérateurs agréés conduisant à la saisine de la Commission des sanctions | Mois | 3 | <1 | 2,5 | 2,5 | 2 | 1,5 |
 <!-- /tableau -->
-
-2015 Cible
-
-Délai d’instruction des demandes
-
-<4
-
-d’agrément, de modification assimilée à une nouvelle demande d’agrément ou de renouvellement
-
-Durée des procédures lancées à l’encontre
-
-1,5
-
-des opérateurs agréés conduisant à la saisine de la Commission des sanctions
 
 Précisions méthodologiques
 
@@ -4939,32 +4925,12 @@ L’amélioration de la qualité des services rendus à destination des usagers 
 <!-- tableau id=p134-t431 pages=134 -->
 (du point de vue de l’usager)
 
-| Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| % | 91 | 92 | 92 | 92 | 92 |
-| % | 90,6 | 92,1 | 91,5 | 91 | 92 |
-| % | 92,5 | 90,1 | 90 | 85 | 85 |
+|  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Taux de satisfaction des commanditaires des missions de l’IGF (1) | % | 91 | 92 | 92 | 92 | 92 | 92 |
+| Taux de satisfaction des directions partenaires du CGEFI (2) | % | 90,6 | 92,1 | 91,5 | 91 | 92 | 93 |
+| Taux de satisfaction des structures clientes sur les consultations juridiques de la DAJ, tant sur le fond et la forme que sur les délais de traitement (3) | % | 92,5 | 90,1 | 90 | 85 | 85 | 86 |
 <!-- /tableau -->
-
-2015 Cible
-
-Taux de satisfaction des commanditaires
-
-92
-
-des missions de l’IGF (1)
-
-Taux de satisfaction des directions
-
-93
-
-partenaires du CGEFI (2)
-
-Taux de satisfaction des structures clientes
-
-86
-
-sur les consultations juridiques de la DAJ, tant sur le fond et la forme que sur les délais de traitement (3)
 
 Précisions méthodologiques
 

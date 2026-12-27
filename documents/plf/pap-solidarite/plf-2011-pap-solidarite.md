@@ -1398,25 +1398,11 @@ Cet objectif vise, d’une part, à freiner la progression des mesures de protec
 <!-- tableau id=p064-t677 pages=64 -->
 (du point de vue du citoyen)
 
-| Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision actualisée | 2011 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| % | 9 | 10,6 | 8,51 | 12 | 12,3 |
-| % | 44 | 48 | 42,2 | 48 | 46,7 |
+|  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision actualisée | 2011 Prévision | 2013 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Taux de sortie des mesures de protection judiciaire par rapport au stock au 1er janvier de l’année de référence | % | 9 | 10,6 | 8,51 | 12 | 12,3 | 13 |
+| Taux relatif au nombre de sorties par rapport au flux (entrées + sorties) | % | 44 | 48 | 42,2 | 48 | 46,7 | 47 |
 <!-- /tableau -->
-
-2013 Cible
-
-Taux de sortie des mesures de protection
-
-13
-
-judiciaire par rapport au stock au 1er janvier de l’année de référence
-
-Taux relatif au nombre de sorties par
-
-47
-
-rapport au flux (entrées + sorties)
 
 Précisions méthodologiques
 

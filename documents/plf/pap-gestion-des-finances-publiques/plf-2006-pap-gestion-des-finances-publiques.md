@@ -1022,16 +1022,14 @@ Source des données : Selon les engagements du programme PVFI, les mesures sont 
 <!-- tableau id=p027-t097 pages=27 -->
 Indicateur n° 2 : Niveau de développement des procédures dématérialisées, commun à la DGI et à la DGCP.
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| % | 49,8 |  | 54,1 | 55 | 55-57 | 70** |
-| Nombre | 601 000 |  | 1 275 167 | 3 739 493 * | 6 000 000 à 10 000 000 | 8 000 000 à 15 000 000** |
-| % | 36,04 | 36 | 38,85 | 40,55 | 42 | 45 |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Part des recettes TVA acquittées par télérèglement | % | 49,8 |  | 54,1 | 55 | 55-57 | 70** |
+| Nombre de particuliers ayant souscrit leurs déclarations de revenus par Internet | Nombre | 601 000 |  | 1 275 167 | 3 739 493 * | 6 000 000 à 10 000 000 | 8 000 000 à 15 000 000** |
+| Taux de paiement dématérialisé des impôts des particuliers (IR-TH-TF) | % | 36,04 | 36 | 38,85 | 40,55 | 42 | 45 |
 <!-- /tableau -->
 
-Part des recettes TVA acquittées par télérèglement Nombre de particuliers ayant souscrit leurs déclarations de revenus par Internet
-
-Taux de paiement dématérialisé des impôts des particuliers (IR-TH-TF) * Pour ce sous-indicateur, il s’agit de la réalisation 2005. ** Chiffres provisoires : contrat de performance en cours de mise au point. S’agissant de la TVA (part des recettes acquittées par télérèglement), la cible reste conditionnée à l’extension du champ de l’obligation faite aux entreprises de télédéclarer. Précisions méthodologiques :
+* Pour ce sous-indicateur, il s’agit de la réalisation 2005. ** Chiffres provisoires : contrat de performance en cours de mise au point. S’agissant de la TVA (part des recettes acquittées par télérèglement), la cible reste conditionnée à l’extension du champ de l’obligation faite aux entreprises de télédéclarer. Précisions méthodologiques :
 
 ###### Part des recettes TVA acquittées par télérèglement
 
@@ -1128,17 +1126,17 @@ La mesure des gains de productivité réalisés, quelle que soit leur source (di
 <!-- tableau id=p029-t232 pages=29 -->
 Indicateur n° 1 : Taux d’intervention sur les recettes.
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| % | 1,41 | ND | 1,35 | 1,34 | ** | ** |
-| % | 0,96 | ND | 0,92 | 0,91 | 0,90 | 0,89 |
-| % | 1,33 | ND | 1,29 | 1,28 | 1,26 | ** |
-| % | 1,24 | ND | 1,24 | 1,23 * | 1,20 * | ** |
-| Millions d’€ |  | ND | 4 963 | 4 961* | ** | ** |
-| Millions d’€ | 549 | ND | 540 | 538 | 535 | 533 |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Taux d’intervention sur l’impôt (DGI-DGCP) | % | 1,41 | ND | 1,35 | 1,34 | ** | ** |
+| Taux d’intervention sur les recettes douanières | % | 0,96 | ND | 0,92 | 0,91 | 0,90 | 0,89 |
+| Taux d’intervention global sur les recettes fiscales | % | 1,33 | ND | 1,29 | 1,28 | 1,26 | ** |
+| Taux d’intervention sur les produits locaux | % | 1,24 | ND | 1,24 | 1,23 * | 1,20 * | ** |
+| Coûts de gestion des impôts (DGI-DGCP-DGDDI) *** | Millions d’€ |  | ND | 4 963 | 4 961* | ** | ** |
+| Coûts de gestion des recettes douanières (DGDDI) *** | Millions d’€ | 549 | ND | 540 | 538 | 535 | 533 |
 <!-- /tableau -->
 
-Taux d’intervention sur l’impôt (DGI-DGCP) Taux d’intervention sur les recettes douanières Taux d’intervention global sur les recettes fiscales Taux d’intervention sur les produits locaux Coûts de gestion des impôts (DGI-DGCP-DGDDI)  *** Coûts de gestion des recettes douanières (DGDDI) *** * Ces prévisions ont été effectuées à périmètre de calcul constant par rapport à celui de 2003-2004. ** En cours de finalisation dans le cadre de la mise au point des contrats de performance. *** Méthodologie en cours de finalisation dans le cadre des contrats de performance Précisions méthodologiques :
+*** * Ces prévisions ont été effectuées à périmètre de calcul constant par rapport à celui de 2003-2004. ** En cours de finalisation dans le cadre de la mise au point des contrats de performance. *** Méthodologie en cours de finalisation dans le cadre des contrats de performance Précisions méthodologiques :
 
 Taux d’intervention sur l’impôt (DGI-DGCP) :
 
@@ -1189,15 +1187,15 @@ Ce sous indicateur indique la valeur absolue du numérateur du taux d’interven
 <!-- tableau id=p030-t309 pages=30 -->
 Indicateur n° 2 : Taux d’intervention sur les dépenses.
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| % | 0,099 | ND | 0,096 | 0,095 * | 0,094 * | ** |
-| % | 0,170 | ND | 0,167 | 0,166 * | 0,163 * | ** |
-| M€ |  | ND | 228,5 | 232* | 231* | ** |
-| M€ |  | ND | 504 | 510* | 509* | ** |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Taux d’intervention sur les dépenses de l’Etat | % | 0,099 | ND | 0,096 | 0,095 * | 0,094 * | ** |
+| Taux d’intervention sur les dépenses du secteur public local | % | 0,170 | ND | 0,167 | 0,166 * | 0,163 * | ** |
+| Coût de gestion des dépenses de l’Etat | M€ |  | ND | 228,5 | 232* | 231* | ** |
+| Coût de gestion des dépenses du secteur public local | M€ |  | ND | 504 | 510* | 509* | ** |
 <!-- /tableau -->
 
-Taux d’intervention sur les dépenses de l’Etat Taux d’intervention sur les dépenses du secteur public local Coût de gestion des dépenses de l’Etat Coût de gestion des dépenses du secteur public local * Ces prévisions ont été effectuées à périmètre de calcul constant par rapport à celui de 2003-2004. ** En cours de finalisation dans le cadre de la mise au point des contrats de performance.
+* Ces prévisions ont été effectuées à périmètre de calcul constant par rapport à celui de 2003-2004. ** En cours de finalisation dans le cadre de la mise au point des contrats de performance.
 
 ###### Précisions méthodologiques :
 
@@ -1224,14 +1222,14 @@ Ces sous-indicateurs indiquent la valeur absolue du numérateur des deux premier
 <!-- tableau id=p031-t122 pages=31 -->
 Indicateur n° 3 : Indice synthétique de productivité, commun à la DGI et à la DGCP.
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
-| --- | --- | --- | --- | --- | --- | --- |
-|  | 102,3 | ND | 105,0 | 107,1 | 109,8 | 115,8* |
-|  | 102,5 | ND | 105,3 | 107,9 | 110,6 | 116,2* |
-|  | 102,1 | ND | 104,6 | 105,9 | 108,6 | 115,3* |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Indice synthétique commun à la DGI et à la DGCP |  | 102,3 | ND | 105,0 | 107,1 | 109,8 | 115,8* |
+| Indice synthétique propre au réseau de la DGI |  | 102,5 | ND | 105,3 | 107,9 | 110,6 | 116,2* |
+| Indice synthétique propre au réseau de la DGCP |  | 102,1 | ND | 104,6 | 105,9 | 108,6 | 115,3* |
 <!-- /tableau -->
 
-Indice synthétique commun à la DGI et à la DGCP Indice synthétique propre au réseau de la DGI Indice synthétique propre au réseau de la DGCP * Cibles provisoires, en cours de finalisation dans le cadre de la mise au point des contrats de performance. Année de référence 2002 = base 100
+* Cibles provisoires, en cours de finalisation dans le cadre de la mise au point des contrats de performance. Année de référence 2002 = base 100
 
 ###### Précisions méthodologiques :
 
@@ -1334,14 +1332,14 @@ Le troisième sous-indicateur mesure le délai moyen de paiement par les comptab
 <!-- tableau id=p033-t380 pages=33 -->
 Indicateur n° 1 : Délai de paiement des dépenses publiques.
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| Jours | ND | ND | ND | ND | 35 | 28 |
-| Jours | 6,3 | 7,2 | 4,8 | 4,7 | 4,6 | 4,5 |
-| Jours | ND | ND | ND | ND | ND | 9 |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Délai global de paiement des dépenses de l’Etat. | Jours | ND | ND | ND | ND | 35 | 28 |
+| Délai moyen de paiement par les comptables des dépenses de l’Etat. | Jours | 6,3 | 7,2 | 4,8 | 4,7 | 4,6 | 4,5 |
+| Délai de paiement par les comptables des dépenses du secteur local (collectivités sous l’application Hélios) | Jours | ND | ND | ND | ND | ND | 9 |
 <!-- /tableau -->
 
-Délai global de paiement des dépenses de l’Etat. Délai moyen de paiement par les comptables des dépenses de l’Etat. Délai de paiement par les comptables des dépenses du secteur local (collectivités sous l’application Hélios) Précisions méthodologiques :
+Précisions méthodologiques :
 
 Le délai global de paiement des dépenses de l’Etat  correspond au délai moyen constaté au niveau national entre la date de réception de la facture chez le gestionnaire et la date de visa de la dépense par le comptable (hors délais bancaires).
 
@@ -1374,14 +1372,14 @@ Le potentiel ciblé de la dématérialisation est constitué de près de 4600 un
 <!-- tableau id=p034-t378 pages=34 -->
 Indicateur n° 1 : Taux de réalisation des actions des conventions de service comptable et financier (CSCF).
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| % | ND | ND | ND | 30 | 35 | 55 |
-| % | ND | ND | ND | 35 | 40 | 55 |
-| % | ND | ND | ND | 25 | 30 | 45 |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Taux global de réalisation des actions CSCF | % | ND | ND | ND | 30 | 35 | 55 |
+| Taux de réalisation des actions de modernisation des moyens d’encaissement des recettes | % | ND | ND | ND | 35 | 40 | 55 |
+| Taux de réalisation des actions de modernisation des moyens de paiement des dépenses. | % | ND | ND | ND | 25 | 30 | 45 |
 <!-- /tableau -->
 
-Taux global de réalisation des actions CSCF Taux de réalisation des actions de modernisation des moyens d’encaissement des recettes Taux de réalisation des actions de modernisation des moyens de paiement des dépenses. Précisions méthodologiques :
+Précisions méthodologiques :
 
 Le premier sous-indicateur (taux global de réalisation des actions) rapporte le nombre d’actions dont la réalisation est devenue effective avant le 31/12/n, s’agissant des conventions signées au 31/12/n-1, au nombre total d’actions prévues dans les CSCF conclues au 31/12/n-1.
 
@@ -3288,13 +3286,11 @@ La prévision 2005 est en léger retrait par rapport à 2004, année jugée non 
 <!-- tableau id=p074-t382 pages=74 -->
 Indicateur n° 2 : Taux de connaissance déclaré par les agents des évolutions du Minéfi.
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| % | ND | ND | 49 | 50 | 51 | 55 |
-| % | 54 | ND | 50 | 50 | 51 | 55 |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Taux de notoriété globale du processus de changement "Bercy ensemble" : vague d’automne (n). | % | ND | ND | 49 | 50 | 51 | 55 |
+| Taux de notoriété globale du processus de changement "Bercy ensemble" : vague de printemps (n+1). | % | 54 | ND | 50 | 50 | 51 | 55 |
 <!-- /tableau -->
-
-Taux de notoriété globale du processus de changement "Bercy ensemble" : vague d’automne (n). Taux de notoriété globale du processus de changement "Bercy ensemble" : vague de printemps (n+1).
 
 ###### Précisions méthodologiques :
 
@@ -3333,13 +3329,11 @@ Les deux indicateurs du SIRCOM présentent donc l'avantage d'être construits su
 <!-- tableau id=p075-t206 pages=75 -->
 Indicateur n° 3 : Impact de l’activité du médiateur pour l’usager et pour l’administration.
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| % | 69 | ND | 78 | 70 | 65 | 55 |
-| % | 58,62 | 63,04 | 68,27 | 75 | 50 | 75 |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Taux de demandes de médiation ayant nécessité la mise en oeuvre d’une procédure de recommandation auprès de l’administration. | % | 69 | ND | 78 | 70 | 65 | 55 |
+| Taux de recommandations suivies d’effets pour l’administration. | % | 58,62 | 63,04 | 68,27 | 75 | 50 | 75 |
 <!-- /tableau -->
-
-Taux de demandes de médiation ayant nécessité la mise en oeuvre d’une procédure de recommandation auprès de l’administration. Taux de recommandations suivies d’effets pour l’administration.
 
 ###### Précisions méthodologiques :
 

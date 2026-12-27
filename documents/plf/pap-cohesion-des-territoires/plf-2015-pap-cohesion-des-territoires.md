@@ -463,39 +463,13 @@ La cible reste stable pour le triennal. En effet, le nombre de places d’héber
 <!-- tableau id=p022-t403 pages=22 -->
 (du point de vue du citoyen)
 
-| Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée | 2015 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| % | ND | 14 | SO | 17 | 20 |
-| % | ND | 8 | SO | 11 | 14 |
-| % | 10 | 10 | 16 | 13 | 16 |
-| % | 9 | 18 | 26 | 21 | 24 |
+|  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée | 2015 Prévision | 2017 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Taux de conventions pluriannuelles d’objectifs signées entre les opérateurs locaux et l’Etat | % | ND | 14 | SO | 17 | 20 | 23 |
+| Ratio des crédits couverts par les conventions pluriannuelles d’objectifs | % | ND | 8 | SO | 11 | 14 | 17 |
+| Taux de contrats pluriannuels d’objectifs et de moyens signés entre les opérateurs locaux et l’État | % | 10 | 10 | 16 | 13 | 16 | 19 |
+| Ratio des crédits couverts par les contrats pluriannuels d’objectifs et de moyens | % | 9 | 18 | 26 | 21 | 24 | 27 |
 <!-- /tableau -->
-
-2017 Cible
-
-Taux de conventions pluriannuelles
-
-23
-
-d’objectifs signées entre les opérateurs locaux et l’Etat
-
-Ratio des crédits couverts par les
-
-17
-
-conventions pluriannuelles d’objectifs
-
-Taux de contrats pluriannuels d’objectifs et
-
-19
-
-de moyens signés entre les opérateurs locaux et l’État
-
-Ratio des crédits couverts par les contrats
-
-27
-
-pluriannuels d’objectifs et de moyens
 
 Précisions méthodologiques
 

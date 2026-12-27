@@ -627,14 +627,15 @@ Les résultats de 2006 (indicateur 3-3) sont légèrement inférieurs aux prévi
 
 ## OBJECTIF n° 4 : Promouvoir l’expertise française dans le domaine du développement durable et de la gouvernance économique et financière (du point de vue du citoyen et du contribuable)
 
-<!-- tableau id=p026-t138 pages=26 -->
-OBJECTIF n° 4 : Promouvoir l’expertise française dans le domaine du développement durable et de la gouvernance économique et financière (du point de vue du citoyen et du contribuable)
+## INDICATEUR 4.1 : Nombre de jours consacrés à l’assistance technique internationale par le MINEFI par million d’euro de crédit budgétaire
 
-|  |
-| --- |
-| INDICATEUR 4.1 : Nombre de jours consacrés à l’assistance technique internationale par le MINEFI par million d’euro de crédit budgétaire |
-| Unité 2004 2005 2006 2006 2006 2008 Réalisation Réalisation Prévision Prévision Réalisation Cible PAP 2006 PAP 2007 PAP 2006 jours par M€ 1 325 1 821 1 325 1 800 2 253 1 350 INDICATEUR 4.2 : Ratio entre les ressources propres de l’ADETEF et sa dotation budgétaire |
+<!-- tableau id=p026-t138 pages=26 -->
+| Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | 2008 Cible PAP 2006 |
+| --- | --- | --- | --- | --- | --- | --- |
+| jours par M€ | 1 325 | 1 821 | 1 325 | 1 800 | 2 253 | 1 350 |
 <!-- /tableau -->
+
+## INDICATEUR 4.2 : Ratio entre les ressources propres de l’ADETEF et sa dotation budgétaire
 
 <!-- tableau id=p026-t328 pages=26 -->
 | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | 2009 Cible PAP 2006 |
@@ -2149,29 +2150,17 @@ Commentaires techniques : Indicateur non disponible en 2006 et abandonné dans l
 <!-- tableau id=p067-t154 pages=67 -->
 INDICATEUR 1.3 : Amélioration de l’accès à l’éducation de base
 
-| Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation |
-| --- | --- | --- | --- | --- | --- |
-| % |  |  |  |  |  |
-| % | 29 (29) | 31 |  | 35 |  |
-| % | 27 (25) | 28 |  | 35 |  |
-| % | (43) | 45 |  | 53 |  |
-| % | 52 (48) | 55 |  | 59 |  |
-| % | (63) | 62 |  | 65 |  |
+|  | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | Cible PAP 2006 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Nombre d’élèves sortant du cycle primaire/population totale en âge de suivre un cycle primaire : | % |  |  |  |  |  |  |
+| Burkina-Faso | % | 29 (29) | 31 |  | 35 |  |  |
+| Niger | % | 27 (25) | 28 |  | 35 |  |  |
+| Mauritanie | % | (43) | 45 |  | 53 |  |  |
+| Guinée | % | 52 (48) | 55 |  | 59 |  |  |
+| Cameroun | % | (63) | 62 |  | 65 |  |  |
 <!-- /tableau -->
 
-Cible PAP 2006
-
-Nombre d’élèves sortant du cycle primaire/population totale en âge de suivre un cycle primaire :
-
-Burkina-Faso
-
-Niger
-
-Mauritanie
-
-Guinée
-
-Cameroun Source de données : Institut des Statistiques de l'Unesco (ISU) pour les réalisations, documents nationaux pour les prévisions et les cibles. Commentaires techniques :
+Source de données : Institut des Statistiques de l'Unesco (ISU) pour les réalisations, documents nationaux pour les prévisions et les cibles. Commentaires techniques :
 
 L’indicateur choisi correspond à la colonne « taux brut d’admission à la dernière année du primaire » dans les tableaux publiés sur le site Internet de l’ISU
 
@@ -2384,26 +2373,14 @@ Données non disponibles en 2006. Indicateur écarté du PAP 2007
 <!-- tableau id=p073-t187 pages=73 -->
 INDICATEUR 5.1 : Ratio d’efficience du réseau de coopération et d’action culturelle
 
-| Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation |
-| --- | --- | --- | --- | --- | --- |
-| % |  | 84,8 |  | 84,8 | 84,5 |
-| % |  | indisponible |  | 86,1 |  |
-| Euros |  |  | non prévu | non repris | 30 382 878 |
-| Euros |  |  |  |  |  |
-| Euros |  |  |  |  |  |
+|  | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | Cible PAP 2006 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Dépenses de personnel et de fonctionnement / Montants des crédits d’intervention sur projets décaissés dans l’année | % |  | 84,8 |  | 84,8 | 84,5 |  |
+| Dépenses de personnel et de fonctionnement / Montants des crédits d’intervention + montants des cofinancements obtenus sur projets décaissés dans l’année | % |  | indisponible |  | 86,1 |  |  |
+| Dont recettes propres des Etablissements à autonomie financière | Euros |  |  | non prévu | non repris | 30 382 878 |  |
+| Dont cofinancements obtenus des collectivités locales françaises | Euros |  |  |  |  |  |  |
+| Dont cofinancements obtenus des bailleurs multilatéraux | Euros |  |  |  |  |  |  |
 <!-- /tableau -->
-
-Cible PAP 2006
-
-Dépenses de personnel et de fonctionnement / Montants des crédits d’intervention sur projets décaissés dans l’année
-
-Dépenses de personnel et de fonctionnement / Montants des crédits d’intervention + montants des cofinancements obtenus sur projets décaissés dans l’année
-
-Dont recettes propres des Etablissements à autonomie financière
-
-Dont cofinancements obtenus des collectivités locales françaises
-
-Dont cofinancements obtenus des bailleurs multilatéraux
 
 Les données relatives au cofinancement sont non disponibles. Commentaires techniques : L’indicateur dans sa composante cofinancement a été mis en place auprès de quatre postes pilotes (3 sur le programme 185 et 1 sur le programme 209) en 2006. Le retour d’expérience de l’expérimentation est exploité actuellement. Un groupe de travail en tirera des conclusions opérationnelles afin d’élargir l’expérimentation à 6 autres pays en 2007 – 2008, processus qui sera suivi d’une généralisation progressive. ANALYSE DES RÉSULTATS
 

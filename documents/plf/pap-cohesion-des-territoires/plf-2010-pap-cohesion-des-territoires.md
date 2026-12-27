@@ -2820,32 +2820,12 @@ Objectif concourant aux politiques transversales suivantes :
 <!-- entete-page: 102 Développement et amélioration de l’offre de logement Programme n° 135 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2010 -->
 
 <!-- tableau id=p102-t113 pages=102 -->
-| Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision actualisée | 2010 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| % | 93 | 97 | 100 | 100 | 100 |
-| % | 136 | 172 | 150 | 150 | 150 |
-| % | 292 | 359 | 300 | 300 | 300 |
+|  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision actualisée | 2010 Prévision | 2011 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Communes ayant entre 5 et 10 % de logements locatifs sociaux | % | 93 | 97 | 100 | 100 | 100 | >=100 |
+| Communes ayant entre 10 et 15% de logements locatifs sociaux | % | 136 | 172 | 150 | 150 | 150 | >=100 |
+| Communes ayant entre 15 et 20 % de logements locatifs sociaux | % | 292 | 359 | 300 | 300 | 300 | >=100 |
 <!-- /tableau -->
-
-2011 Cible
-
-Communes ayant entre 5 et 10 % de
-
->=100
-
-logements locatifs sociaux
-
-Communes ayant entre 10 et 15% de
-
->=100
-
-logements locatifs sociaux
-
-Communes ayant entre 15 et 20 % de
-
->=100
-
-logements locatifs sociaux
 
 Précisions méthodologiques
 
@@ -4383,57 +4363,21 @@ Instauré dans le cadre du plan de cohésion sociale et de la loi de programmati
 <!-- tableau id=p154-t148 pages=154 -->
 (du point de vue du citoyen)
 
-| Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision actualisée | 2010 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| % | 4,2 | 3,7 |  | - | - |
-| % | 4,1 | 3,7 |  | - | - |
-| % | 2,1 | 1,6 |  | - | - |
-| points | 0,2 | 0 | 0,2 | 0 | 0 |
-| points | 2 | 2,1 | 1,5 | 1,5 | 1,5 |
-| % | 70,3 | 71,6 |  | - | - |
-| % | 70,8 | 71,9 |  | - | - |
-| % | 83,4 | 84 |  | - | - |
-| points | -0,5 | -0,3 | -0,5 | -0,2 | 0 |
-| points | -12,6 | -12,1 | -10 | -12 | -10 |
+|  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision actualisée | 2010 Prévision | 2011 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| % d’élèves en retard de 2 ans ou plus en 6ème dans les collèges situés en ZUS et sur lesquels intervient une ERE (a) | % | 4,2 | 3,7 |  | - | - | - |
+| % d’élèves en retard de 2 ans ou plus en 6ème dans les collèges situés en ZUS (b) | % | 4,1 | 3,7 |  | - | - | - |
+| % d’élèves en retard de 2 ans ou plus en 6ème dans les collèges situés hors ZUS (c) | % | 2,1 | 1,6 |  | - | - | - |
+| écart (a)-(b) | points | 0,2 | 0 | 0,2 | 0 | 0 | 0 |
+| écart (b-c) | points | 2 | 2,1 | 1,5 | 1,5 | 1,5 | 1,0 |
+| taux de réussite au brevet des collèges des élèves scolarisés en ZUS et sur lesquels intervient une ERE (a’) | % | 70,3 | 71,6 |  | - | - | - |
+| taux de réussite au brevet des collèges des élèves scolarisés en ZUS (b’) | % | 70,8 | 71,9 |  | - | - | - |
+| taux de réussite au brevet des collèges des élèves scolarisés hors ZUS (c’) | % | 83,4 | 84 |  | - | - | - |
+| écart (a’)-(b’) | points | -0,5 | -0,3 | -0,5 | -0,2 | 0 | 0 |
+| écart (b’)-(c’) | points | -12,6 | -12,1 | -10 | -12 | -10 | -5 |
 <!-- /tableau -->
 
-2011 Cible
-
-% d’élèves en retard de 2 ans ou plus en
-
--
-
-6ème dans les collèges situés en ZUS et sur lesquels intervient une ERE (a)
-
-% d’élèves en retard de 2 ans ou plus en
-
-6ème dans les collèges situés en ZUS (b) -
-
-% d’élèves en retard de 2 ans ou plus en
-
--
-
-6ème dans les collèges situés hors ZUS (c)
-
-écart (a)-(b) 0 écart (b-c) 1,0 taux de réussite au brevet des collèges
-
--
-
-des élèves scolarisés en ZUS et sur lesquels intervient une ERE (a’)
-
-taux de réussite au brevet des collèges
-
--
-
-des élèves scolarisés en ZUS (b’)
-
-taux de réussite au brevet des collèges
-
--
-
-des élèves scolarisés hors ZUS (c’)
-
-écart (a’)-(b’) 0 écart (b’)-(c’) -5 Précisions méthodologiques
+Précisions méthodologiques
 
 Sources des données :
 

@@ -678,53 +678,15 @@ Précisions L’indicateur est suivi conjointement par la direction générale d
 <!-- tableau id=p026-t547 pages=26 -->
 (du point de vue du citoyen)
 
-| Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision mi 2007 | 2007 Réalisation |
-| --- | --- | --- | --- | --- | --- |
-| Nombre d’occurrence s | 0 | 1 | 0 | 0 | 0 |
-| Note entre 1 et 4 | 2 | 2 | 1 | 1 | 2 |
-| Note entre 1 et 4 | 1 | 1 | 1 | 1 | 1 |
-| Note entre 1 et 4 | 1 | 1 | 1 | 1 | 1 |
-| Note entre 1 et 4 | 1 | 1 | 1 | 1 | 1 |
-| Note entre 1 et 4 | 1 | 1 | 1 | 1 | 1 |
+|  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision mi 2007 | 2007 Réalisation | 2007 Cible PAP 2007 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Incidents ou infractions au cahier interne de procédures. | Nombre d’occurrences | 0 | 1 | 0 | 0 | 0 | 0 |
+| Notation externe du contrôle interne : Système de contrôle des opérations et des procédures internes | Note entre 1 et 4 | 2 | 2 | 1 | 1 | 2 | 1 |
+| Notation externe du contrôle interne : Organisation comptable et traitement de l’information | Note entre 1 et 4 | 1 | 1 | 1 | 1 | 1 | 1 |
+| Notation externe du contrôle interne : Système de mesure des risques et des résultats | Note entre 1 et 4 | 1 | 1 | 1 | 1 | 1 | 1 |
+| Notation externe du contrôle interne : Système de surveillance et de maîtrise des risques | Note entre 1 et 4 | 1 | 1 | 1 | 1 | 1 | 1 |
+| Notation externe du contrôle interne : Système de documentation et d’information | Note entre 1 et 4 | 1 | 1 | 1 | 1 | 1 | 1 |
 <!-- /tableau -->
-
-2007 Cible PAP 2007
-
-Incidents ou infractions au cahier interne
-
-0
-
-de procédures.
-
-Notation externe du contrôle interne :
-
-1
-
-Système de contrôle des opérations et des procédures internes
-
-Notation externe du contrôle interne :
-
-1
-
-Organisation comptable et traitement de l’information
-
-Notation externe du contrôle interne :
-
-1
-
-Système de mesure des risques et des résultats
-
-Notation externe du contrôle interne :
-
-1
-
-Système de surveillance et de maîtrise des risques
-
-Notation externe du contrôle interne :
-
-1
-
-Système de documentation et d’information
 
 <!-- p. 27 -->
 <!-- entete-page: PLR 2007 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 117 Charge de la dette et trésorerie de l’État (crédits évaluatifs) 27 -->

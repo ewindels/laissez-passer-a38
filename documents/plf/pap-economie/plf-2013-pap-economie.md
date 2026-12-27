@@ -428,39 +428,13 @@ Précisions méthodologiques
 <!-- tableau id=p022-t655 pages=22 -->
 (du point de vue du contribuable)
 
-| Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| M€ |  | 4,0 Mds € depuis 2009 | nd |  |  |
-| % | -2,4 | -2,8 | -4% | -4 | -4 |
-| % | 1,5 | 3,0 | 2,5 | 2,8 | 2,8 |
-| % | 2,8 | 1,7 | 1,9 | 1,9 | 1,9 |
+|  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Montant des investissements dans le secteur de la restauration | M€ |  | 4,0 Mds € depuis 2009 | nd |  |  | ND |
+| Evolution de l’indice des prix de la restauration en euros constants juin 2009 | % | -2,4 | -2,8 | -4% | -4 | -4 | -4 |
+| Taux de croissance de l’emploi dans le secteur HCR | % | 1,5 | 3,0 | 2,5 | 2,8 | 2,8 | 2,8 |
+| Taux de croissance de l’emploi dans le tertiaire marchand | % | 2,8 | 1,7 | 1,9 | 1,9 | 1,9 | 1,9 |
 <!-- /tableau -->
-
-2015 Cible
-
-Montant des investissements dans le
-
-ND
-
-secteur de la restauration
-
-Evolution de l’indice des prix de la
-
--4
-
-restauration en euros constants juin 2009
-
-Taux de croissance de l’emploi dans le
-
-2,8
-
-secteur HCR
-
-Taux de croissance de l’emploi dans le
-
-1,9
-
-tertiaire marchand
 
 <!-- p. 23 -->
 <!-- entete-page: PLF 2013 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 134 Développement des entreprises et du tourisme 23 -->
@@ -5051,73 +5025,21 @@ La sincérité de la loi de finances implique que la qualité des prévisions fo
 <!-- tableau id=p148-t442 pages=148 -->
 (du point de vue du citoyen)
 
-| Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| % | 1,7 | 1,7 | INSEE 05/2012 | INSEE 05/2013 | INSEE 05/2014 |
-| % | 0,75 (RESF 2010, 10/2009) | 2,0 (RESF 2011, 10/2010) | RESF 2012 | 0,3 (DOFP, 07/2012) | RESF 2013 |
-| Points | -0,95 | 0,3 | ND | ND | ND |
-| › % | 1,2 (RESF 2010, 10/2009) | 1,5 (RESF 2011, 10/2010) | RESF 2012 | ND | RESF 2013 |
-| Points | -0,5 | -0,2 | ND | ND | ND |
-| % | 1,5 | 2,1 | INSEE 01/2013 | INSEE 01/2013 | INSEE 01/2014 |
-| % | 1,2 (RESF 2010, 10/2009) | 1,5 (RESF 2011, 10/2010) | RESF 2012 | 1,9 (DOFP, 07/2012) | RESF 2013 |
-| Points | -0,3 | -0,6 | ND | ND | ND |
-| › % | 1,2 (RESF 2010, 10/2009) | 1,5 (RESF 2011, 10/2010) | RESF 2012 | ND | RESF 2013 |
-| Points | -0,3 | -0,6 | ND | ND | ND |
+|  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015** Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Croissance du PIB |  |  |  |  |  |  |  |
+| Réalisation | % | 1,7 | 1,7 | INSEE 05/2012 | INSEE 05/2013 | INSEE 05/2014 | ND |
+| Prévision de croissance du Gouvernement | % | 0,75 (RESF 2010, 10/2009) | 2,0 (RESF 2011, 10/2010) | RESF 2012 | 0,3 (DOFP, 07/2012) | RESF 2013 | ND |
+| Ecart prévision de croissance du Gouvernement / réalisation | Points | -0,95 | 0,3 | ND | ND | ND | ND |
+| Prévision de croissance des instituts de conjoncture | % | 1,2 (RESF 2010, 10/2009) | 1,5 (RESF 2011, 10/2010) | RESF 2012 | ND | RESF 2013 | ND |
+| Ecart prévisions de croissance des instituts de conjoncture / réalisation | Points | -0,5 | -0,2 | ND | ND | ND | ND |
+| Inflation |  |  |  |  |  |  |  |
+| Réalisation | % | 1,5 | 2,1 | INSEE 01/2013 | INSEE 01/2013 | INSEE 01/2014 | ND |
+| Prévision d’inflation du Gouvernement | % | 1,2 (RESF 2010, 10/2009) | 1,5 (RESF 2011, 10/2010) | RESF 2012 | 1,9 (DOFP, 07/2012) | RESF 2013 | ND |
+| Ecart prévision d’inflation du Gouvernement / réalisation | Points | -0,3 | -0,6 | ND | ND | ND | ND |
+| Prévision d’inflation des instituts de conjoncture | % | 1,2 (RESF 2010, 10/2009) | 1,5 (RESF 2011, 10/2010) | RESF 2012 | ND | RESF 2013 | ND |
+| Ecart prévisions d’inflation des instituts de conjoncture / réalisation | Points | -0,3 | -0,6 | ND | ND | ND | ND |
 <!-- /tableau -->
-
-2015** Cible
-
-Croissance du PIB
-
-Réalisation ND
-
-Prévision de croissance du Gouvernement
-
-ND
-
-Ecart prévision de croissance du
-
-ND
-
-Gouvernement / réalisation
-
-Prévision de croissance des instituts de
-
-ND
-
-conjoncture
-
-Ecart prévisions de croissance des instituts
-
-ND
-
-de conjoncture / réalisation
-
-Inflation
-
-Réalisation ND
-
-Prévision d’inflation du Gouvernement
-
-ND
-
-Ecart prévision d’inflation du
-
-ND
-
-Gouvernement / réalisation
-
-Prévision d’inflation des instituts de
-
-ND
-
-conjoncture
-
-Ecart prévisions d’inflation des instituts de
-
-ND
-
-conjoncture / réalisation
 
 Précisions méthodologiques
 
@@ -5146,23 +5068,11 @@ Il convient de noter que suite aux tensions sur les marchés financiers et sur l
 <!-- tableau id=p149-t434 pages=149 -->
 (du point de vue du citoyen)
 
-| Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| Md€ | 253,6 | 255,0 | Voies et moyens 2012 | Voies et moyens 2013 | Voies et moyens 2013 |
-| % | -0,6 (réalisation / PLF) | \+0,5% (réalisation / PLF) |  | Voies et moyens 2013 | Voies et moyens 2013 |
+|  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015* Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Montant de recettes fiscales | Md€ | 253,6 | 255,0 | Voies et moyens 2012 | Voies et moyens 2013 | Voies et moyens 2013 | ND |
+| Ecart prévision de recettes fiscales / réalisation | % | -0,6 (réalisation / PLF) | \+0,5% (réalisation / PLF) |  | Voies et moyens 2013 | Voies et moyens 2013 | ND |
 <!-- /tableau -->
-
-2015* Cible
-
-Montant de recettes fiscales
-
-ND
-
-Ecart prévision de recettes fiscales /
-
-ND
-
-réalisation
 
 Précisions méthodologiques
 

@@ -1679,25 +1679,11 @@ La diversité, la vitalité, l'exigence et la plus large diffusion possible de l
 <!-- tableau id=p067-t148 pages=67 -->
 (du point de vue du citoyen)
 
-| Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision actualisée | 2012 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| % | 44,50 | 50,63 | 51,43 | 51,43 | 51,43 |
-| Nombre | 21 054 | 21 312 | 21 500 | 21 500 | 21 800 |
+|  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision actualisée | 2012 Prévision | 2013 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Part des auteurs et des traducteurs bénéficiant pour la 1ère fois des aides à la création (CNL) | % | 44,50 | 50,63 | 51,43 | 51,43 | 51,43 | 51,43 |
+| Nombre de nouveaux titres publiés dans les secteurs de la littérature et des sciences humaines (vente lente) | Nombre | 21 054 | 21 312 | 21 500 | 21 500 | 21 800 | 22 000 |
 <!-- /tableau -->
-
-2013 Cible
-
-Part des auteurs et des traducteurs
-
-51,43
-
-bénéficiant pour la 1ère fois des aides à la création (CNL)
-
-Nombre de nouveaux titres publiés dans
-
-22 000
-
-les secteurs de la littérature et des sciences humaines (vente lente)
 
 Précisions méthodologiques
 
@@ -3879,43 +3865,22 @@ indicateur de la mission
 <!-- entete-page: PLF 2012 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 115 Action audiovisuelle extérieure 135 -->
 
 <!-- tableau id=p135-t113 pages=135 -->
-| Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision actualisée | 2012 Prévision |
-| --- | --- | --- | --- | --- | --- |
-|  | 4,8 | 4,9 | stabilité | 4,9 | stabilité |
-|  | 0,5 | 0,6 | stabilité | 0,6 | stabilité |
-| / 30 derniers jours |  |  |  |  |  |
-|  | 69 | 73 | stabilité | baisse | stabilité |
-|  | 60 | 57 | augmentation | baisse | stabilité |
-|  | 64 | 83 | stabilité | stabilité | stabilité |
-|  | 86 | 85 | stabilité | stabilité | stabilité |
-| / 30 derniers jours | 11,9 | 10,6 | n.c. | baisse | stabilité |
-| / 7 derniers jours |  |  |  |  |  |
-|  | 15,4 | 10,3 | augmentation | stabilité | stabilité |
+|  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision actualisée | 2012 Prévision | 2013 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| - Liban |  | 4,8 | 4,9 | stabilité | 4,9 | stabilité |  |
+| - Arabie Saoudite |  | 0,5 | 0,6 | stabilité | 0,6 | stabilité |  |
+| TV5 Monde |  |  |  |  |  |  |  |
+| a) Afrique francophone (TNS Sofres - Africascope - Population 15+) | / 30 derniers jours |  |  |  |  |  |  |
+| - Abidjan (Côte d’Ivoire) |  | 69 | 73 | stabilité | baisse | stabilité |  |
+| - Dakar (Sénégal) |  | 60 | 57 | augmentation | baisse | stabilité |  |
+| - Kinshasa (RDC) |  | 64 | 83 | stabilité | stabilité | stabilité |  |
+| - Bamako (Mali) |  | 86 | 85 | stabilité | stabilité | stabilité |  |
+| b) Europe (EMS) | / 30 derniers jours | 11,9 | 10,6 | n.c. | baisse | stabilité |  |
+| c) Maghreb, Moyen-Orient (IMMAR) | / 7 derniers jours |  |  |  |  |  |  |
+| - Algérie |  | 15,4 | 10,3 | augmentation | stabilité | stabilité |  |
 <!-- /tableau -->
 
-2013 Cible
-
-- Liban
-
-- Arabie Saoudite
-
-TV5 Monde a) Afrique francophone (TNS Sofres -
-
-Africascope - Population 15+)
-
-- Abidjan (Côte d’Ivoire)
-
-- Dakar (Sénégal)
-
-- Kinshasa (RDC)
-
-- Bamako (Mali)
-
-b) Europe (EMS)
-
-c) Maghreb, Moyen-Orient (IMMAR)
-
-- Algérie Précisions méthodologiques
+Précisions méthodologiques
 
 Les prévisions de stabilité pour 2012 traduisent le volontarisme et l’ambition d’AEF de poursuive sur la dynamique de l’exercice 2011 qui a été marqué par une actualité internationale particulièrement importante : printemps arabe, Japon, Côte d’Ivoire… - Etudes réalisées pour l'Afrique francophone : A compter de 2009, France 24 souscrit à l'étude TNS Sofres – Africascope qu'utilisaient déjà TV5MONDE et RFI. Ce baromètre propose des mesures de l'audience « grand public », réalisées via des entretiens en face à face auprès de la population 15 ans et + habitant dans les grandes villes de l'Afrique francophone. Pour France 24, un dispositif de sur-échantillonnage de 100 personnes issues des catégories « cadres et dirigeants » a été mis en œuvre afin d’appréhender les performances de la chaîne sur une population proche de son cœur de cible d’origine.
 

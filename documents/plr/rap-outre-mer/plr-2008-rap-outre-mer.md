@@ -1977,41 +1977,15 @@ Réunion sur les 24 communes que compte le département. S’agissant de la Guya
 <!-- entete-page: PLR 2008 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 123 Conditions de vie outre-mer 71 -->
 
 <!-- tableau id=p071-t113 pages=71 -->
-| Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision mi 2008 | 2008 Réalisation |
-| --- | --- | --- | --- | --- | --- |
-| Nombre décimal | _ | - 0,4 | 0 | 0 | - 11,5 |
-| Nombre décimal | _ | _ | 0 | 0 | - 9,7 |
-| Nombre décimal | ND | - 0,1 | 0 | 0 | \+ 0,4 |
-| Nombre décimal | _ | _ | 0 | 0 | \+ 11,6 |
-| Nombre décimal | _ | \+ 15,4 | 0 | \+ 25 | \+ 33,3 |
-| Nombre décimal | _ | 0 | 0 | 0 | 0 |
+|  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision mi 2008 | 2008 Réalisation | 2013 Cible PAP 2008 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Réunion | Nombre décimal | _ | - 0,4 | 0 | 0 | - 11,5 | 0 |
+| Mayotte | Nombre décimal | _ | _ | 0 | 0 | - 9,7 | 0 |
+| Nouvelle-Calédonie | Nombre décimal | ND | - 0,1 | 0 | 0 | \+ 0,4 | 0 |
+| Polynésie-française | Nombre décimal | _ | _ | 0 | 0 | \+ 11,6 | 0 |
+| Saint-Pierre-et-Miquelon | Nombre décimal | _ | \+ 15,4 | 0 | \+ 25 | \+ 33,3 | 0 |
+| Iles Wallis et Futuna | Nombre décimal | _ | 0 | 0 | 0 | 0 | 0 |
 <!-- /tableau -->
-
-2013 Cible PAP 2008
-
-Réunion
-
-0
-
-Mayotte
-
-0
-
-Nouvelle-Calédonie
-
-0
-
-Polynésie-française
-
-0
-
-Saint-Pierre-et-Miquelon
-
-0
-
-Iles Wallis et Futuna
-
-0
 
 Commentaires techniques
 
@@ -2026,38 +2000,20 @@ Source des données : Préfectures, hauts-commissariats, administrations supéri
 <!-- tableau id=p071-t542 pages=71 -->
 (du point de vue du contribuable)
 
-| Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision mi 2008 | 2008 Réalisation |
-| --- | --- | --- | --- | --- | --- |
-| € | _ | 0,03 |  | _ | 0,02 |
-| € | _ | 0 |  | _ | 0 |
-| € | _ | 0 |  | _ | 0,02 |
-| € | _ | 0,66 |  | _ | 0,34 |
-| € | _ | _ |  | _ | 0 |
-| € | ND | 0 |  | _ | 0 |
-| € | _ | _ |  | _ | 0 |
-| € | _ | 0 |  | _ | 0 |
-| € | _ | 0 |  | _ | 0 |
+|  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision mi 2008 | 2008 Réalisation | 2013 Cible PAP 2008 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Guadeloupe | € | _ | 0,03 |  | _ | 0,02 |  |
+| Guyane | € | _ | 0 |  | _ | 0 |  |
+| Martinique | € | _ | 0 |  | _ | 0,02 |  |
+| Réunion | € | _ | 0,66 |  | _ | 0,34 |  |
+| Mayotte | € | _ | _ |  | _ | 0 |  |
+| Nouvelle-Calédonie | € | ND | 0 |  | _ | 0 |  |
+| Polynésie-française | € | _ | _ |  | _ | 0 |  |
+| Saint-Pierre-et-Miquelon | € | _ | 0 |  | _ | 0 |  |
+| Iles Wallis et Futuna | € | _ | 0 |  | _ | 0 |  |
 <!-- /tableau -->
 
-2013 Cible PAP 2008
-
-Guadeloupe
-
-Guyane
-
-Martinique
-
-Réunion
-
-Mayotte
-
-Nouvelle-Calédonie
-
-Polynésie-française
-
-Saint-Pierre-et-Miquelon
-
-Iles Wallis et Futuna Commentaires techniques
+Commentaires techniques
 
 Source des données : Préfectures, hauts-commissariats, administrations supérieures. Les contrats visés couvrent la période 2007-2013 dans les départements d’outre-mer (CPER) et à Saint-Pierre-et-Miquelon. Dans les autres collectivités d’outre-mer, les périodes des dispositifs contractuels sont les suivantes : Mayotte – 2008-2014 ; Nouvelle-Calédonie – 2006-2010 ; Polynésie française – 2008-2013 ; Wallis et Futuna – 2007-2011. L’indicateur mesure le rapport entre la participation privée aux opérations contractualisées engagées depuis le début de l’exécution du contrat et le total des financements publics (Etat, collectivités territoriales, établissements publics, communes et EPCI, Union européenne) engagés dans le cadre de ces opérations.
 

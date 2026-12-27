@@ -1737,39 +1737,13 @@ Ce nouvel indicateur vise à mesurer l'effort des antennes de Radio France pour 
 <!-- tableau id=p067-t662 pages=67 -->
 (du point de vue du citoyen)
 
-| Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision actualisée | 2011 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| % | 60 | 55 | ≥ 60 | ≥ 55 | ≥ 55 |
-| % | 60,3 | 62,7 | ≥ 60 | ≥ 60 | ≥ 60 |
-| % | 30 | 28 | ≥ 28 | ≥ 25 | ≥ 25 |
-| nombre | 2 096 | 2 122 | ≥ 1 800 | ≥ 1 800 | ≥ 1 800 |
+|  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision actualisée | 2011 Prévision | 2014 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| France Inter : part de nouveautés parmi les titres diffusés | % | 60 | 55 | ≥ 60 | ≥ 55 | ≥ 55 | ≥ 55 |
+| France Bleu : part de titres francophones parmi les titres diffusés | % | 60,3 | 62,7 | ≥ 60 | ≥ 60 | ≥ 60 | ≥ 60 |
+| Le Mouv’ : part de titres des nouveaux talents francophones diffusés sur l’antenne | % | 30 | 28 | ≥ 28 | ≥ 25 | ≥ 25 | ≥ 25 |
+| FIP : nombre de titres différents dans la programmation musicale de l’antenne | nombre | 2 096 | 2 122 | ≥ 1 800 | ≥ 1 800 | ≥ 1 800 | ≥ 1 800 |
 <!-- /tableau -->
-
-2014 Cible
-
-France Inter : part de nouveautés parmi les
-
-≥  55
-
-titres diffusés
-
-France Bleu : part de titres francophones
-
-≥  60
-
-parmi les titres diffusés
-
-Le Mouv’ : part de titres des nouveaux
-
-≥  25
-
-talents francophones diffusés sur l’antenne
-
-FIP : nombre de titres différents dans la
-
-≥  1 800
-
-programmation musicale de l’antenne
 
 <!-- p. 68 -->
 <!-- entete-page: 68 Radio France Programme n° 843 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2011 -->

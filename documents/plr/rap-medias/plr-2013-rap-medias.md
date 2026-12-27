@@ -3857,37 +3857,19 @@ indicateur de la mission
 <!-- entete-page: 120 Action audiovisuelle extérieure Programme n° 115 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2013 -->
 
 <!-- tableau id=p120-t113 pages=120 -->
-| Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée PAP 2014 | 2013 Réalisation |
-| --- | --- | --- | --- | --- | --- |
-| / 30 derniers jours |  |  |  |  | n.d. |
-|  | 69,5 | 71,6 | stabilité | stabilité | 64 |
-|  | 42,2 | 45,5 | stabilité | stabilité | 41,5 |
-|  | 75,9 | 78,8 | stabilité | stabilité | 75,8 |
-|  | 88,9 | 85,1 | stabilité | stabilité | 89,8 |
-| / 30 derniers jours | 9,3 | 8,4 | stabilité | stabilité | 8,1 |
-| / 7 derniers jours |  |  |  |  | n.d. |
-|  | 13,0 | 15,6 | hausse | stabilité | 39,3 |
+|  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée PAP 2014 | 2013 Réalisation | 2015 Cible PAP 2013 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| a) Afrique francophone (TNS Sofres - Africascope - Population 15+) | / 30 derniers jours |  |  |  |  | n.d. |  |
+| - Abidjan (Côte d’Ivoire) |  | 69,5 | 71,6 | stabilité | stabilité | 64 | stabilité |
+| - Dakar (Sénégal) |  | 42,2 | 45,5 | stabilité | stabilité | 41,5 | stabilité |
+| - Kinshasa (RDC) |  | 75,9 | 78,8 | stabilité | stabilité | 75,8 | stabilité |
+| - Bamako (Mali) |  | 88,9 | 85,1 | stabilité | stabilité | 89,8 | stabilité |
+| b) Europe (EMS) | / 30 derniers jours | 9,3 | 8,4 | stabilité | stabilité | 8,1 | stabilité |
+| c) Maghreb, Moyen-Orient (IMMAR) | / 7 derniers jours |  |  |  |  | n.d. |  |
+| - Algérie |  | 13,0 | 15,6 | hausse | stabilité | 39,3 | stabilité |
 <!-- /tableau -->
 
-2015 Cible PAP 2013
-
-a) Afrique francophone (TNS Sofres -
-
-Africascope - Population 15+)
-
-- Abidjan (Côte d’Ivoire) stabilité
-
-- Dakar (Sénégal) stabilité
-
-- Kinshasa (RDC) stabilité
-
-- Bamako (Mali) stabilité b) Europe (EMS)
-
-stabilité
-
-c) Maghreb, Moyen-Orient (IMMAR)
-
-- Algérie stabilité Commentaires techniques
+Commentaires techniques
 
 Source des données :
 

@@ -3085,39 +3085,13 @@ La prévision du taux d’identification des sources est ramenée à 10% pour 20
 <!-- tableau id=p103-t148 pages=103 -->
 (du point de vue du citoyen)
 
-| Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée | 2015 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| % | 98,7 % de l’obligation communautai re | 94,7 % de l’obligation communautai re | 100 | >100 | >100 |
-| Nombre | 1184 | 1274 | 1064 | 1042 | 1053 |
-| % |  |  | 95 | >95 | >95 |
-| % |  |  | 90 | >90 | >90 |
+|  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée | 2015 Prévision | 2017 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Pourcentage de navires étrangers contrôlés | % | 98,7 % de l’obligation communautaire | 94,7 % de l’obligation communautaire | 100 | >100 | >100 | >100 |
+| Nombre de contrôles de navires étrangers au titre de l’Etat du port | Nombre | 1184 | 1274 | 1064 | 1042 | 1053 | sans objet |
+| Taux de contrôle des navires étrangers à risque élevé à inspection obligatoire | % |  |  | 95 | >95 | >95 | >95 |
+| Taux de contrôle des navires étrangers autres qu’à risque élevé à inspection obligatoire | % |  |  | 90 | >90 | >90 | >90 |
 <!-- /tableau -->
-
-2017 Cible
-
-Pourcentage de navires étrangers
-
->100
-
-contrôlés
-
-Nombre de contrôles de navires étrangers
-
-sans objet
-
-au titre de l’Etat du port
-
-Taux de contrôle des navires étrangers à
-
->95
-
-risque élevé à inspection obligatoire
-
-Taux de contrôle des navires étrangers
-
->90
-
-autres qu’à risque élevé à inspection obligatoire
 
 Précisions méthodologiques
 
@@ -3258,25 +3232,11 @@ La recherche constante d’un meilleur ciblage des contrôles est de nature à m
 <!-- tableau id=p107-t148 pages=107 -->
 (du point de vue du citoyen)
 
-| Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée | 2015 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| % | 124 | 100* | 100 | 100 | 100 |
-| % | 100 | 125 | 100 | 100 | 100 |
+|  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée | 2015 Prévision | 2017 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Nombre d’inspections de navires de pêche en mer et au débarquement réalisées rapporté au nombre de contrôles en mer et au débarquement prévus par le plan de contrôle | % | 124 | 100* | 100 | 100 | 100 | 100 |
+| Nombre d’inspections à terre réalisées rapporté au nombre de contrôles à terre prévus par le plan de contrôle | % | 100 | 125 | 100 | 100 | 100 | 100 |
 <!-- /tableau -->
-
-2017 Cible
-
-Nombre d’inspections de navires de pêche
-
-100
-
-en mer et au débarquement réalisées rapporté au nombre de contrôles en mer et au débarquement prévus par le plan de contrôle
-
-Nombre d’inspections à terre réalisées
-
-100
-
-rapporté au nombre de contrôles à terre prévus par le plan de contrôle
 
 Précisions méthodologiques
 

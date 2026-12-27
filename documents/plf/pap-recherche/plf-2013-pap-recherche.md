@@ -788,25 +788,19 @@ Lancé à la rentrée 2008, le plan pluriannuel pour la réussite en licence, fo
 <!-- tableau id=p027-t296 pages=27 -->
 (du point de vue du citoyen)
 
-| Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| % | 78,2 | 79,8 | 77,4 | 77,4 | 81 |
-| % | 87,3 | 88,4 | 87,3 | 87,3 | ns |
-| % | 77,7 | 80,0 | 77 | 77 | ns |
-| % | 60,3 | 62,9 | 58 | 58 | ns |
-| % | 77,7 | nd | 79 | 79 | 79 |
-| % | 81,6 | nd | 82 | 82 | ns |
-| % | 67,1 | nd | 67,8 | 67,8 | ns |
-| % | 47,6 | nd | 46,5 | 46,5 | ns |
+|  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Taux de réussite au BTS | % | 78,2 | 79,8 | 77,4 | 77,4 | 81 | 81 |
+| dont BAC général (en BTS) | % | 87,3 | 88,4 | 87,3 | 87,3 | ns | ns |
+| dont BAC technologique (en BTS) | % | 77,7 | 80,0 | 77 | 77 | ns | ns |
+| dont BAC professionnel (en BTS) | % | 60,3 | 62,9 | 58 | 58 | ns | ns |
+| Part des inscrits ayant obtenu leur DUT en 3 ans et moins | % | 77,7 | nd | 79 | 79 | 79 | 81 |
+| dont BAC général (en DUT) | % | 81,6 | nd | 82 | 82 | ns | ns |
+| dont BAC technologique (en DUT) | % | 67,1 | nd | 67,8 | 67,8 | ns | ns |
+| dont BAC professionnel (en DUT) | % | 47,6 | nd | 46,5 | 46,5 | ns | ns |
 <!-- /tableau -->
 
-2015 Cible
-
-Taux de réussite au BTS 81 dont BAC général (en BTS) ns dont BAC technologique (en BTS) ns dont BAC professionnel (en BTS) ns
-
-Part des inscrits ayant obtenu leur DUT en
-
-3 ans et moins 81 dont BAC général (en DUT) ns dont BAC technologique (en DUT) ns dont BAC professionnel (en DUT) ns Précisions méthodologiques
+Précisions méthodologiques
 
 Pour le BTS, on rapporte le nombre de candidats admis à l’examen à celui des candidats présentés c’est-à-dire ayant participé à au moins une des épreuves. La réalisation de l’année n concerne la réussite à la session de cette même année. Pour le DUT, les primo-inscrits en 1re année d’IUT une année donnée sont suivis durant trois années universitaires consécutives. Ainsi, la réalisation n constate le taux de primo-inscrits de l’année universitaire n-3/n-2 diplômés en année n. La valeur de l’année n est disponible dès le RAP n pour les STS et au RAP n+1 pour les DUT. En ce qui concerne la part des inscrits dans les formations professionnelles courtes parmi les bacheliers technologiques et professionnels, le sous-indicateur rapporte le nombre de nouveaux bacheliers technologiques et professionnels inscrits dans le périmètre observé au nombre de nouveaux bacheliers technologiques et professionnels inscrits dans l’ensemble de l’enseignement supérieur (enseignement supérieur public et privé sous et hors contrat). Limites et biais connus Ces indicateurs de réussite ne sont pas construits de même. Seul le second résulte d’un suivi de cohorte qui permet d’apprécier la réussite de ceux qui suivent la formation diplômante. Le premier mesure seulement un taux de succès à l’examen de ceux qui s’y présentent et qui d’ailleurs peuvent n’avoir pas suivi la formation correspondante. Source de données : MESR/DGESIP-DGRI/Sous-direction des systèmes d’information et des études statistiques – SD-SIES Les diplômes à Bac+2 professionnalisés ont un poids important dans le nombre total de diplômés en France. Le taux de réussite dans ces filières doit donc augmenter afin de participer pleinement à la réalisation de l'objectif de 50 % d'une classe d'âge diplômée de l'enseignement supérieur. Si les taux de réussite sont variables selon le type de baccalauréat obtenu, les STS sont, par la pédagogie mise en œuvre, les plus propices à faire réussir les bacheliers des filières technologique et professionnelle. En ce qui concerne les IUT, filière importante au regard de l’objectif de conduire 50 % d’une classe d’âge à un diplôme de l’enseignement supérieur, les moyens financiers mis en place au titre du plan pluriannuel pour la réussite en licence sont proportionnels au nombre de bacheliers technologiques et professionnels accueillis, et favorisent un accompagnement pédagogique renforcé de ces étudiants.
 

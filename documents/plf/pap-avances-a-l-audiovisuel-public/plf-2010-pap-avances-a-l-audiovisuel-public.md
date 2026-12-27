@@ -613,12 +613,10 @@ Taux de croissance des investissements dans la création audiovisuelle français
 <!-- tableau id=p028-t310 pages=28 -->
 Sources des données : France Télévisions et COM 2007-2010. Indicateur de contexte 1-1-1 : Part des investissements dans la création consacrés à l’écriture et au développement
 
-| Unité | 2006 Réalisation | 2007 Réalisation | 2008 Réalisation |
-| --- | --- | --- | --- |
-| % | 3,0 | 3,1 | 2,3 |
+|  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Réalisation |
+| --- | --- | --- | --- | --- |
+| Part des investissements dans la création consacrés à l’écriture et au développement | % | 3,0 | 3,1 | 2,3 |
 <!-- /tableau -->
-
-Part des investissements dans la création consacrés à l’écriture et au développement
 
 Précisions méthodologiques : part des investissements dans la création audiovisuelle française et européenne consacrée aux conventions de développement. Sources des données : France Télévisions. Indicateur de contexte 1-1-2 : Part des programmes français dans les programmes de création diffusés
 
@@ -1718,35 +1716,19 @@ Les cibles des indicateurs par chaîne sur le contenu musical de leur programmat
 <!-- tableau id=p070-t268 pages=70 -->
 (du point de vue du citoyen)
 
-| Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision actualisée | 2010 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| % | 26,0 | 25,7 | ≥ 25,3 | 25,5 | ≥ 25,3 |
-| % | 10,0 | 10,0 | ≥ 9,6 | 10,3 | ≥ 10,3 |
-| % | 6,5 | 6,6 | ≥ 6,4 | 6,7 | ≥ 6,5 |
-| % | 9,4 | 9,1 | ≥ 9,1 | 8,7 | ≥ 8,7 |
-| % | 1,1 | 0,9 | ≥ 1,1 | 1,1 | ≥ 1,1 |
-| % | 2,2 | 2,0 | ≥ 2,2 | 2,0 | ≥ 2,0 |
-| % | 9,4 | 8,1 | ≥ 7,8 | 8,1 | ≥ 7,8 |
-| % | 11,0 | 10,2 | ≥ 9,7 | 10,9 | ≥ 10,5 |
+|  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision actualisée | 2010 Prévision | 2010 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Radio France | % | 26,0 | 25,7 | ≥ 25,3 | 25,5 | ≥ 25,3 | ≥ 25,5 |
+| France Inter | % | 10,0 | 10,0 | ≥ 9,6 | 10,3 | ≥ 10,3 | ≥ 10,3 |
+| France Bleu | % | 6,5 | 6,6 | ≥ 6,4 | 6,7 | ≥ 6,5 | ≥ 6,5 |
+| France Info | % | 9,4 | 9,1 | ≥ 9,1 | 8,7 | ≥ 8,7 | ≥ 8,7 |
+| Le Mouv’ | % | 1,1 | 0,9 | ≥ 1,1 | 1,1 | ≥ 1,1 | ≥ 1,1 |
+| FIP | % | 2,2 | 2,0 | ≥ 2,2 | 2,0 | ≥ 2,0 | ≥ 2,0 |
+| France Culture | % | 9,4 | 8,1 | ≥ 7,8 | 8,1 | ≥ 7,8 | ≥ 7,8 |
+| France Musique | % | 11,0 | 10,2 | ≥ 9,7 | 10,9 | ≥ 10,5 | ≥ 10,5 |
 <!-- /tableau -->
 
-2010 Cible
-
-Radio France ≥ 25,5
-
-France Inter ≥ 10,3
-
-France Bleu ≥ 6,5
-
-France Info ≥  8,7
-
-Le Mouv’ ≥ 1,1
-
-FIP ≥ 2,0
-
-France Culture ≥ 7,8
-
-France Musique ≥ 10,5 Précisions méthodologiques
+Précisions méthodologiques
 
 Audience cumulée des antennes de Radio France. En raison des différents formats radiophoniques et environnements concurrentiels, trois modalités différentes de calcul des données sont proposées :
 

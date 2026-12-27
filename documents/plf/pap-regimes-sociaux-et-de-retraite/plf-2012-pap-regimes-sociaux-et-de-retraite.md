@@ -557,42 +557,14 @@ Le congé de fin d’activité est géré par deux organismes paritaires (employ
 <!-- tableau id=p025-t463 pages=25 -->
 (du point de vue du citoyen)
 
-| Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision actualisée | 2012 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| Nombre | 1745 | 1705 | Sans objet | Sans objet | Sans objet |
-| Nombre | 1239 | 1367 | Sans objet | Sans objet | Sans objet |
-| Nombre | 380 | 408 | Sans objet | Sans objet | Sans objet |
-| % | 71 | 80 | 85 | 85 | 85 |
-| % | 30,7 | 29,8 | 30 | 30 | 30 |
+|  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision actualisée | 2012 Prévision | 2013 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Départs en CFA sur la période (a) | Nombre | 1745 | 1705 | Sans objet | Sans objet | Sans objet | Sans objet |
+| Nombre de conducteurs embauchés au titre du CFA (b) | Nombre | 1239 | 1367 | Sans objet | Sans objet | Sans objet | Sans objet |
+| Nombre de jeunes conducteurs embauchés au titre du CFA (c) | Nombre | 380 | 408 | Sans objet | Sans objet | Sans objet | Sans objet |
+| Pourcentage de conducteurs embauchés par rapport au nombre de départs au titre du dispositif de CFA (ratio b/a) | % | 71 | 80 | 85 | 85 | 85 | 85 |
+| Pourcentage de jeunes conducteurs embauchés par rapport au nombre total de conducteurs embauchés au titre du CFA (ration c/b) | % | 30,7 | 29,8 | 30 | 30 | 30 | 30 |
 <!-- /tableau -->
-
-2013 Cible
-
-Départs en CFA sur la période (a) Sans objet
-
-Nombre de conducteurs embauchés au
-
-Sans objet
-
-titre du CFA (b)
-
-Nombre de jeunes conducteurs
-
-Sans objet
-
-embauchés au titre du CFA (c)
-
-Pourcentage de conducteurs embauchés
-
-85
-
-par rapport au nombre de départs au titre du dispositif de CFA (ratio b/a)
-
-Pourcentage de jeunes conducteurs
-
-30
-
-embauchés par rapport au nombre total de conducteurs embauchés au titre du CFA (ration c/b)
 
 Précisions méthodologiques
 

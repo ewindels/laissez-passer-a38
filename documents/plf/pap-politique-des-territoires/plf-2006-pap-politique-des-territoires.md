@@ -2461,13 +2461,13 @@ Cet objectif est relatif à l’appui technique apporté aux autres ministères 
 <!-- tableau id=p057-t482 pages=57 -->
 Indicateur n° 1 : Coût des prestations des services de l’équipement rapporté au montant des travaux, en distinguant construction neuve et travaux d’entretien.
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| % |  |  | 4,3 | 4,2 | 4,2 | 4 |
-| % |  |  | 5,7 | 5,7 | 5,5 | 5,2 |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Constructions neuves | % |  |  | 4,3 | 4,2 | 4,2 | 4 |
+| Travaux d’entretien | % |  |  | 5,7 | 5,7 | 5,5 | 5,2 |
 <!-- /tableau -->
 
-Constructions neuves Travaux d’entretien Précisions méthodologiques :
+Précisions méthodologiques :
 
 Cet indicateur représente le rapport entre d’une part le coût calculé à partir du temps passé et du coût fixé par un barème national de chaque catégorie d’agents et d’autre part le montant constaté dans l’année des travaux faisant l’objet de prestations.
 
@@ -3376,13 +3376,13 @@ La garantie de maîtrise des processus, par là même des données géographique
 <!-- tableau id=p079-t180 pages=79 -->
 Indicateur n° 1 : Age des fonds cartographiques 1:25.000.
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| ans | 11,0 |  | 9,9 | 9,0 | 9,5 | 6 |
-| ans | 20 |  | 20 | 19 | 15 | 11 |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Age moyen | ans | 11,0 |  | 9,9 | 9,0 | 9,5 | 6 |
+| Age au taux de 90 %, c’est-à-dire l’âge maximum des 90 % des fonds les plus récents | ans | 20 |  | 20 | 19 | 15 | 11 |
 <!-- /tableau -->
 
-Age moyen Age au taux de 90 %, c’est-à-dire l’âge maximum des 90 % des fonds les plus récents Précisions méthodologiques :
+Précisions méthodologiques :
 
 L’âge d’une carte est l’âge de la prise de vues aériennes exploitée pour éditer cette carte. S’il y a plusieurs prises de vues, une moyenne par pondération à la surface est utilisée. La valeur cible pour 2006 est celle qui est inscrite depuis 2003 dans le COM.
 
@@ -3395,12 +3395,12 @@ L’âge au taux de 90 % est l’âge maximum des 90 % du territoire où les fon
 <!-- tableau id=p079-t373 pages=79 -->
 Indicateur n° 2 : Evaluation qualité.
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| note/5 | nd |  | 1,8 | 2,8 | 3,2 | 3,5 |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Evaluation de la maîtrise des processus | note/5 | nd |  | 1,8 | 2,8 | 3,2 | 3,5 |
 <!-- /tableau -->
 
-Evaluation de la maîtrise des processus Précisions méthodologiques :
+Précisions méthodologiques :
 
 L’évaluation de la maîtrise des processus est mesurée par la note du dispositif d’auto-évaluation de la Fonction Publique (selon les principes de l’ISO9004).
 
@@ -3445,14 +3445,14 @@ Cet effort porte également sur un recours à la sous-traitance pour produire le
 <!-- tableau id=p080-t340 pages=80 -->
 Indicateur n° 1 : Disponibilité des composantes du RGE.
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| % | 41,3 |  | 60,7 | 74,9 | 92 | 100 |
-| % | 0 |  | 2,6 | 16,0 | 60 | 100 |
-| % | 0 |  | 0 | 50 | 70 | 100 |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| % du territoire où la composante topographique est disponible | % | 41,3 |  | 60,7 | 74,9 | 92 | 100 |
+| % du territoire où la composante parcellaire est disponible | % | 0 |  | 2,6 | 16,0 | 60 | 100 |
+| % du territoire où la composante adresse est disponible | % | 0 |  | 0 | 50 | 70 | 100 |
 <!-- /tableau -->
 
-% du territoire où la composante topographique est disponible % du territoire où la composante parcellaire est disponible % du territoire où la composante adresse est disponible Précisions méthodologiques :
+Précisions méthodologiques :
 
 Le pourcentage du territoire où une composante est disponible, est le ratio de la surface, de cette composante, disponible aux utilisateurs, sur la surface totale du territoire national que couvrira le RGE.
 
@@ -3491,13 +3491,13 @@ L’enjeu est également d’améliorer l’efficience de la gestion. Un indicat
 <!-- tableau id=p081-t132 pages=81 -->
 Indicateur n° 1 : Respect de l’équilibre prévu de financement de l’Institut géographique national (IGN).
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2006 › cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| % | 42,2 |  | 43,4 | 45 | 45 | 46 |
-| M€ | 110,95 |  | 113,27 | 116,7 | 120,6 | 120,6 |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2006 › cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Taux annuel moyen (sur 3 ans) de ressources propres | % | 42,2 |  | 43,4 | 45 | 45 | 46 |
+| Budget annuel moyen (sur 3 ans) de l’IGN | M€ | 110,95 |  | 113,27 | 116,7 | 120,6 | 120,6 |
 <!-- /tableau -->
 
-Taux annuel moyen (sur 3 ans) de ressources propres Budget annuel moyen (sur 3 ans) de l’IGN Précisions méthodologiques :
+Précisions méthodologiques :
 
 Ces valeurs sont moyennées sur les trois dernières années pour limiter l’incidence d’évènements exceptionnels.
 
@@ -3510,12 +3510,12 @@ Le budget correspondra à l’ensemble des ressources annuelles de l’établiss
 <!-- tableau id=p081-t347 pages=81 -->
 Indicateur n° 2 : Gains de productivité
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2006 › cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| Indice | 93 |  | 126 | 130 | 140 | 140 |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2006 › cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Indice de productivité de la cartographie 1:25000. | Indice | 93 |  | 126 | 130 | 140 | 140 |
 <!-- /tableau -->
 
-Indice de productivité de la cartographie 1:25000. Précisions méthodologiques :
+Précisions méthodologiques :
 
 L’indicateur est un indice de quantité produite à coût constant, avec une base 100 en 2002. Il est calculé en euros constants, à partir des coûts complets de production au km2. Il porte sur la partie stabilisée du processus de cartographie au 1:25000.
 
@@ -3564,13 +3564,13 @@ Sources des données : IGN / ENSG. Les valeurs 2003 et 2004 ne portent que sur c
 <!-- tableau id=p082-t265 pages=82 -->
 Indicateur n° 2 : Nombre annuel moyen de publications par chercheur IGN.
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| nb | 0,23 |  | 0,31 | 0,50 | 1 | 1 |
-| nb | 0,73 |  | 0,67 | 0,70 | 1 | 1 |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Ratio nombre de publications de classe 1 / nombre de chercheurs | nb | 0,23 |  | 0,31 | 0,50 | 1 | 1 |
+| Ratio nombre de publications de classe 2 / nombre de chercheurs | nb | 0,73 |  | 0,67 | 0,70 | 1 | 1 |
 <!-- /tableau -->
 
-Ratio nombre de publications de classe 1 / nombre de chercheurs Ratio nombre de publications de classe 2 / nombre de chercheurs Précisions méthodologiques :
+Précisions méthodologiques :
 
 La classification en 2 niveaux des publications (selon la notoriété de l’éditeur ou de l’organisateur), ainsi que les règles de comptage des chercheurs ont fait l’objet d’une validation par le Comité Scientifique et Technique de l’IGN.
 
@@ -4158,13 +4158,13 @@ En dernier lieu, le G.I.P. Bourse Solidarité Vacances favorise le départ en va
 <!-- tableau id=p098-t510 pages=98 -->
 Indicateur n° 1 : Effet de levier induit par la subvention de l’Etat au G.I.E. Maison de la France sur les financements apportés par le partenariat.
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2006 › cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| % | 49,39 | 49,66 | 51,9 | 50,16 | 51 | 51 |
-| M€ | 31,2 | 29,8 | 32,7 | 31,2 | 33 | 33 |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2006 › cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Part du partenariat dans le financement de Maison de la France | % | 49,39 | 49,66 | 51,9 | 50,16 | 51 | 51 |
+| Montant des apports financiers des partenaires en valeur absolue | M€ | 31,2 | 29,8 | 32,7 | 31,2 | 33 | 33 |
 <!-- /tableau -->
 
-Part du partenariat dans le financement de Maison de la France Montant des apports financiers des partenaires en valeur absolue Précisions méthodologiques :
+Précisions méthodologiques :
 
 Sources des données : Le calcul est basé sur le budget consolidé de Maison de la France.
 
@@ -4179,13 +4179,13 @@ Explications sur la construction de l’indicateur : Les parts relatives dans le
 <!-- tableau id=p099-t107 pages=99 -->
 Indicateur n° 2 : Effet de levier induit par la subvention de l’État au G.I.P. ODIT-France sur d’autres sources de financement.
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2006 › cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| % | NS | NS | 63,10 | 66 | 70 | 70 |
-| M€ | NS | NS | 0,81 | 0,85 | 0,892 | 0,892 |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2006 › cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| par la réalisation d’études par ODIT-France | % | NS | NS | 63,10 | 66 | 70 | 70 |
+| par les actions de diffusion des connaissances réalisées par ODIT-France | M€ | NS | NS | 0,81 | 0,85 | 0,892 | 0,892 |
 <!-- /tableau -->
 
-par la réalisation d’études par ODIT-France par les actions de diffusion des connaissances réalisées par ODIT-France Précisions méthodologiques :
+Précisions méthodologiques :
 
 ###### 1) S’agissant de la réalisation d’études, les données utilisées sont :
 
@@ -4206,13 +4206,13 @@ Afin de neutraliser les variations importantes qui pourraient se manifester d’
 <!-- tableau id=p099-t448 pages=99 -->
 Indicateur n° 3 : Valorisation de l’offre collectée par Bourse Solidarité Vacances effectivement utilisée / subvention du ministère chargé du tourisme.
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2006 › cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| Ratio | 18,03 | - | 91,36 | 49,17 | 42,96 | 42,96 |
-| Ratio | 12,42 | - | 21,33 | 15,13 | 16,44 | 16,44 |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2006 › cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Total valorisation de l’offre collectée effectivement utilisée / Subvention du ministère chargé du tourisme | Ratio | 18,03 | - | 91,36 | 49,17 | 42,96 | 42,96 |
+| Total valorisation de l’offre collectée effectivement utilisée / Total subventions publiques | Ratio | 12,42 | - | 21,33 | 15,13 | 16,44 | 16,44 |
 <!-- /tableau -->
 
-Total valorisation de l’offre collectée effectivement utilisée / Subvention du ministère chargé du tourisme Total valorisation de l’offre collectée effectivement utilisée / Total subventions publiques Précisions méthodologiques :
+Précisions méthodologiques :
 
 La valorisation de chaque catégorie d’offre de séjour et de transport collectée effectivement utilisée est réalisée au moyen du produit suivant : (le nombre de partants) X (le coût unitaire de chaque catégorie d’offre collectée).
 
@@ -4299,13 +4299,13 @@ L’indicateur présente le nombre de connexions au site de Maison de la France 
 <!-- tableau id=p101-t361 pages=101 -->
 Indicateur n° 2 : Mesure des équivalents publicitaires des retombées presse et médias suscitées par l’action de Maison de la France à l’étranger.
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2006 › cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| K€ | 65.591 | - | 76.544 | 81.000 | 85.000 | 85.000 |
-| › K€ | 150.612 | - | 126.494 | 130.000 | 132.000 | 132.000 |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2006 › cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Équivalents liés aux accueils de journalistes ou éductours. | K€ | 65.591 | - | 76.544 | 81.000 | 85.000 | 85.000 |
+| Équivalents liés aux autres actions : conférences de presse, dossiers et communiqués de presse, rendez-vous personnalisés,… | › K€ | 150.612 | - | 126.494 | 130.000 | 132.000 | 132.000 |
 <!-- /tableau -->
 
-Équivalents liés aux accueils de journalistes ou éductours. Équivalents liés aux autres actions : conférences de presse, dossiers et communiqués de presse, rendez-vous personnalisés,… Précisions méthodologiques :
+Précisions méthodologiques :
 
 Cet indicateur vise à évaluer la contre-valeur publicitaire des articles de presse publiés consécutivement aux opérations de presse organisées par Maison de la France. Il s’agit des retombées presse et médias suscitées par l’action des 31 bureaux de Maison de la France, situés dans 26 pays.
 
@@ -4378,13 +4378,13 @@ Ainsi, le plan « Qualité France » voulu par le Gouvernement devrait couvrir d
 <!-- tableau id=p103-t275 pages=103 -->
 Indicateur n° 1 : Corrélation entre l’action sur l’offre et la satisfaction de la clientèle.
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| % | - | - | - | 1,97 | - | - |
-| % | - | - | - | - | - | - |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Nombre d’entreprises détentrices de la marque "Qualité Tourisme"/ Nombre d’entreprises du secteur. | % | - | - | - | 1,97 | - | - |
+| Évolution de la fréquentation des établissements détenteurs de la marque "Qualité Tourisme"/ évolution de la fréquentation des établissements du secteur. | % | - | - | - | - | - | - |
 <!-- /tableau -->
 
-Nombre d’entreprises détentrices de la marque "Qualité Tourisme"/ Nombre d’entreprises du secteur. Évolution de la fréquentation des établissements détenteurs de la marque "Qualité Tourisme"/ évolution de la fréquentation des établissements du secteur. Précisions méthodologiques :
+Précisions méthodologiques :
 
 L’indicateur proposé rendra compte, dans un premier temps, de l’évolution du pourcentage d’entreprises détentrices de la marque « Qualité Tourisme » et de l’évolution de leur fréquentation. Il s’agit d’identifier :
 
@@ -4564,17 +4564,17 @@ Dans le cadre de l’aide à la pierre, l’indicateur retenu permet de souligne
 <!-- tableau id=p106-t562 pages=106 -->
 Indicateur n° 1 : Dans le cadre du programme de consolidation des hébergements de tourisme social : Effet de levier induit par le financement conjoint du ministère chargé du tourisme sur les différentes sources de financements publics et privés.
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2006 › cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| % | 15,7 | - | 13,5 | 15 | 15 | 15 |
-| % | 10,9 | - | 8,5 | 9,75 | 9,75 | 9,75 |
-| % | 4,8 | - | 5 | 5,25 | 5,25 | 5,25 |
-| % | 84,3 | - | 86,5 | 85 | 85 | 85 |
-| % | 37,5 | - | 29,5 | 35 | 35 | 35 |
-| % | 46,8 | - | 57,25 | 50 | 50 | 50 |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2006 › cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Financements de l’État, dont : | % | 15,7 | - | 13,5 | 15 | 15 | 15 |
+| > Ministère chargé du tourisme | % | 10,9 | - | 8,5 | 9,75 | 9,75 | 9,75 |
+| > Autres ministères | % | 4,8 | - | 5 | 5,25 | 5,25 | 5,25 |
+| Autres financements publics et privés, dont : | % | 84,3 | - | 86,5 | 85 | 85 | 85 |
+| > Publics (locaux et européens) | % | 37,5 | - | 29,5 | 35 | 35 | 35 |
+| > Privés | % | 46,8 | - | 57,25 | 50 | 50 | 50 |
 <!-- /tableau -->
 
-Financements de l’État, dont : > Ministère chargé du tourisme > Autres ministères Autres financements publics et privés, dont : > Publics (locaux et européens) > Privés Précisions méthodologiques :
+Précisions méthodologiques :
 
 Les financements de l’État correspondent, d’une part, aux moyens apportés par le ministère chargé du tourisme et, d’autre part, à ceux apportés par  d’autres ministères dont la DATAR.
 

@@ -385,32 +385,12 @@ La stratégie de prévention de l’exclusion et d’insertion des personnes vul
 <!-- tableau id=p018-t414 pages=18 -->
 (du point de vue du citoyen)
 
-| Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| % | ND | ND | 25 | 30 | 32 |
-| % | ND | ND | 25 | 20 | 23 |
-| % | 20 | 18,9 | 27,5 | 20 | 21 |
+|  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Part des personnes sortant de CHRS qui accèdent à un logement accompagné | % | ND | ND | 25 | 30 | 32 | 36 |
+| Part des personnes sortant de CHRS qui accèdent à un logement autonome | % | ND | ND | 25 | 20 | 23 | 29 |
+| Part des personnes sortant de CHRS qui accèdent à un emploi | % | 20 | 18,9 | 27,5 | 20 | 21 | 23 |
 <!-- /tableau -->
-
-2015 Cible
-
-Part des personnes sortant de CHRS qui
-
-36
-
-accèdent à un logement accompagné
-
-Part des personnes sortant de CHRS qui
-
-29
-
-accèdent à un logement autonome
-
-Part des personnes sortant de CHRS qui
-
-23
-
-accèdent à un emploi
 
 Précisions méthodologiques
 
@@ -2242,39 +2222,13 @@ Si l’effort, à l’échelle nationale, des communes pour construire plus de l
 <!-- tableau id=p075-t479 pages=75 -->
 (du point de vue du citoyen)
 
-| Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| % | 85 | 69 | >=100 | >=100 | >=100 |
-| % | 128 | 115 | >=100 | >=100 | >=100 |
-| % | 223 | 191 | >=100 | >=100 | >=100 |
-| % | 538 | 429 | >=100 | >=100 | >=100 |
+|  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Communes ayant entre 0 et 5 % de logements locatifs sociaux | % | 85 | 69 | >=100 | >=100 | >=100 | >=100 |
+| Communes ayant entre 5 et 10 % de logements locatifs sociaux | % | 128 | 115 | >=100 | >=100 | >=100 | >=100 |
+| Communes ayant entre 10 et 15% de logements locatifs sociaux | % | 223 | 191 | >=100 | >=100 | >=100 | >=100 |
+| Communes ayant entre 15 et 20 % de logements locatifs sociaux | % | 538 | 429 | >=100 | >=100 | >=100 | >=100 |
 <!-- /tableau -->
-
-2015 Cible
-
-Communes ayant entre 0 et 5 % de
-
->=100
-
-logements locatifs sociaux
-
-Communes ayant entre 5 et 10 % de
-
->=100
-
-logements locatifs sociaux
-
-Communes ayant entre 10 et 15% de
-
->=100
-
-logements locatifs sociaux
-
-Communes ayant entre 15 et 20 % de
-
->=100
-
-logements locatifs sociaux
 
 Précisions méthodologiques
 
@@ -2418,25 +2372,11 @@ Promouvoir le développement durable devient aujourd’hui un objectif majeur à
 <!-- tableau id=p079-t589 pages=79 -->
 (du point de vue du citoyen)
 
-| Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| TWh | 500 | 507 | 508 | 508 | 506 |
-| Twh | 344 | 344 | 342 | 342 | 338 |
+|  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Consommation énergétique globale des logements, corrigée des variations climatiques | TWh | 500 | 507 | 508 | 508 | 506 | 499 |
+| Dont consommation d’énergie pour le chauffage | Twh | 344 | 344 | 342 | 342 | 338 | 326 |
 <!-- /tableau -->
-
-2015 Cible
-
-Consommation énergétique globale des
-
-499
-
-logements, corrigée des variations climatiques
-
-Dont consommation d’énergie pour le
-
-326
-
-chauffage
 
 Précisions méthodologiques
 
@@ -4305,37 +4245,15 @@ L’enjeu est de revitaliser les zones urbaines sensibles en y restaurant une vi
 <!-- tableau id=p133-t490 pages=133 -->
 (du point de vue du citoyen)
 
-| Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| nombre étab./1000h | 41,0 | 41,2 |  |  |  |
-| nombre étab./1000h | 6,2 | 5,9 |  |  |  |
-| nombre étab./1000h | 69,0 | 70,7 |  |  |  |
-| nombre étab./1000h | 9,5 | 9,4 |  |  |  |
-| nombre étab./1000h | -28,0 | -29,5 | -22 | -22 | -20 |
-| nombre étab./1000h | -3,3 | -3,5 | -1,8 | -1,5 | -1,3 |
+|  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| toutes catégories confondues dans les ZFU (a) | nombre étab./1000h | 41,0 | 41,2 |  |  |  |  |
+| dont commerces de détail (a’) | nombre étab./1000h | 6,2 | 5,9 |  |  |  |  |
+| toutes catégories confondues dans les unités urbaines ayant une ZFU (b) | nombre étab./1000h | 69,0 | 70,7 |  |  |  |  |
+| dont commerces de détail (b’) | nombre étab./1000h | 9,5 | 9,4 |  |  |  |  |
+| écart toutes catégories confondues (a-b) | nombre étab./1000h | -28,0 | -29,5 | -22 | -22 | -20 | -18 |
+| écart commerces dans les ZFU et dans les unités urbaines correspondantes (a’-b’) | nombre étab./1000h | -3,3 | -3,5 | -1,8 | -1,5 | -1,3 | -1 |
 <!-- /tableau -->
-
-2015 Cible
-
-toutes catégories confondues dans les
-
-ZFU (a)
-
-dont commerces de détail (a’)
-
-toutes catégories confondues dans les unités urbaines ayant une ZFU (b)
-
-dont commerces de détail (b’)
-
-écart toutes catégories confondues (a-b)
-
--18
-
-écart commerces dans les ZFU et dans les
-
--1
-
-unités urbaines correspondantes (a’-b’)
 
 Précisions méthodologiques
 
@@ -4359,40 +4277,20 @@ Explications sur la construction de l’indicateur :
 <!-- tableau id=p134-t208 pages=134 -->
 (du point de vue du citoyen)
 
-| Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| nombre étab./1000h |  | 22,7 |  |  |  |
-| nombre étab./1000h |  | 40,2 |  |  |  |
-| nombre étab./1000h |  | 14,6 |  |  |  |
-| nombre étab./1000h |  | 23 |  |  |  |
-| nombre étab./1000h |  | 1,1 |  |  |  |
-| nombre étab./1000h |  | 2,5 |  |  |  |
-| points |  | 0,6 |  | 0,6 | 0,7 |
-| points |  | 0,6 |  | 0,6 | 0,7 |
-| › points |  | 0,4 |  | 0,5 | 0,5 |
+|  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Etablissements sans salarié dans les ZFU (a) | nombre étab./1000h |  | 22,7 |  |  |  |  |
+| Etablissements sans salarié dans les unités urbaines ayant une ZFU (b) | nombre étab./1000h |  | 40,2 |  |  |  |  |
+| Etablissements de 1 à 20 salariés dans les ZFU (a’) | nombre étab./1000h |  | 14,6 |  |  |  |  |
+| Etablissements de 1 à 20 salariés dans les unités urbaines ayant une ZFU (b’) | nombre étab./1000h |  | 23 |  |  |  |  |
+| Etablissements de plus de 20 salariés dans les ZFU (a’’) | nombre étab./1000h |  | 1,1 |  |  |  |  |
+| Etablissements de plus de 20 salariés dans les unités urbaines ayant une ZFU (b’’) | nombre étab./1000h |  | 2,5 |  |  |  |  |
+| Ecart (a-b) | points |  | 0,6 |  | 0,6 | 0,7 | 0,8 |
+| Ecart (a’-b’) | points |  | 0,6 |  | 0,6 | 0,7 | 0,8 |
+| Ecart (a’’-b’’) | › points |  | 0,4 |  | 0,5 | 0,5 | 0,8 |
 <!-- /tableau -->
 
-2015 Cible
-
-Etablissements sans salarié dans les ZFU (a)
-
-Etablissements sans salarié dans les unités urbaines ayant une ZFU (b)
-
-Etablissements de 1 à 20 salariés dans les
-
-ZFU (a’)
-
-Etablissements de 1 à 20 salariés dans les unités urbaines ayant une ZFU (b’)
-
-Etablissements de plus de 20 salariés dans les ZFU (a’’)
-
-Etablissements de plus de 20 salariés dans les unités urbaines ayant une ZFU (b’’)
-
-Ecart (a-b) 0,8
-
-Ecart (a’-b’) 0,8
-
-Ecart  (a’’-b’’) 0,8 Précisions méthodologiques
+Précisions méthodologiques
 
 Source des données : fichiers SIRENE, INSEE. Estimations SG-CIV. Champ : sont dénombrés les établissements exerçant une activité d’industrie, de commerce ou de services dans les ZFU (des générations 1996, 2004, 2006) de France métropolitaine, par tranche de taille d’établissement. 5,9% des établissements en ZFU et 8,5% des établissements hors ZFU n’ont pas de tranche d’effectifs connus. Lecture : au 1er janvier 2011, les 93 ZFU de France métropolitaine comptaient 22,7 établissements sans salarié pour 1000 habitants, soit 40% de moins que le reste des unités urbaines ayant une ZFU (40,2 établissements sans salarié pour 1000 habitants). Explications sur la construction de l’indicateur :
 

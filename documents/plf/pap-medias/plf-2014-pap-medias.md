@@ -2535,25 +2535,11 @@ Le soutien aux radios associatives tel que prévu à l’article 80 de la loi du
 <!-- tableau id=p085-t588 pages=85 -->
 (du point de vue du contribuable)
 
-| Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée | 2014 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| % | 93 | 94 | 90 | 90 | 90 |
-| % | 18,9 | 16,5 | 16,3 | 16,5 | 16,5 |
+|  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée | 2014 Prévision | 2015 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Part des radios bénéficiant d’une subvention sélective | % | 93 | 94 | 90 | 90 | 90 | 90 |
+| Part des subventions sélectives au sein du Fonds de soutien à l’expression radiophonique | % | 18,9 | 16,5 | 16,3 | 16,5 | 16,5 | 16,3 |
 <!-- /tableau -->
-
-2015 Cible
-
-Part des radios bénéficiant d’une
-
-90
-
-subvention sélective
-
-Part des subventions sélectives au sein du
-
-16,3
-
-Fonds de soutien à l’expression radiophonique
 
 Précisions méthodologiques
 
@@ -3113,75 +3099,29 @@ indicateur de la mission
 <!-- entete-page: PLF 2014 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 115 Action audiovisuelle extérieure 107 -->
 
 <!-- tableau id=p107-t113 pages=107 -->
-| Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée | 2014 Prévision |
-| --- | --- | --- | --- | --- | --- |
-|  | 36 | 49 | stabilité | stabilité | légère progression |
-|  |  |  |  |  | - |
-| veille |  |  |  |  | - |
-|  | 22 | 30 | stabilité | stabilité | stabilité |
-|  | 15 | 12 | stabilité | stabilité | stabilité |
-|  | 17 | 30 | stabilité | stabilité | stabilité |
-| veille |  |  |  |  | - |
-|  | 5,6 | 5,7 | stabilité | stabilité | stabilité |
-|  | 0,6 | nc | stabilité | nc | nc |
-|  |  |  |  |  | - |
-| / 30 derniers jours |  |  |  |  | - |
-|  | 69,5 | 71,6 | stabilité | stabilité | stabilité |
-|  | 42,2 | 45,5 | stabilité | stabilité | stabilité |
-|  | 75,9 | 78,8 | stabilité | stabilité | stabilité |
-|  | 88,9 | 85,1 | stabilité | stabilité | stabilité |
-| / 30 derniers jours | 9,3 | 8,4 | stabilité | stabilité | stabilité |
-| / 7 derniers jours |  |  |  |  | - |
-|  | 13,0 | 15,6 | - | stabilité | stabilité |
+|  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée | 2014 Prévision | 2015 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| - Egypte |  | 36 | 49 | stabilité | stabilité | légère progression | stabilité |
+| 2.1.2 - RFI |  |  |  |  |  | - | - |
+| a) Afrique francophone (TNS Sofres - Africascope - Population 15+) | veille |  |  |  |  | - | - |
+| - Abidjan (Côte d’Ivoire) |  | 22 | 30 | stabilité | stabilité | stabilité | stabilité |
+| - Dakar (Sénégal) |  | 15 | 12 | stabilité | stabilité | stabilité | stabilité |
+| - Kinshasa (RDC) |  | 17 | 30 | stabilité | stabilité | stabilité | stabilité |
+| b) Proche-Orient (Ipsos-Stat - Population 15+) | veille |  |  |  |  | - | - |
+| - Liban |  | 5,6 | 5,7 | stabilité | stabilité | stabilité | stabilité |
+| - Arabie Saoudite |  | 0,6 | nc | stabilité | nc | nc | stabilité |
+| 2.1.3 - TV5 Monde |  |  |  |  |  | - | - |
+| a) Afrique francophone (TNS Sofres - Africascope - Population 15+) | / 30 derniers jours |  |  |  |  | - | - |
+| - Abidjan (Côte d’Ivoire) |  | 69,5 | 71,6 | stabilité | stabilité | stabilité | stabilité |
+| - Dakar (Sénégal) |  | 42,2 | 45,5 | stabilité | stabilité | stabilité | stabilité |
+| - Kinshasa (RDC) |  | 75,9 | 78,8 | stabilité | stabilité | stabilité | stabilité |
+| - Bamako (Mali) |  | 88,9 | 85,1 | stabilité | stabilité | stabilité | stabilité |
+| b) Europe (EMS) | / 30 derniers jours | 9,3 | 8,4 | stabilité | stabilité | stabilité | stabilité |
+| c) Maghreb, Moyen-Orient (IMMAR) | / 7 derniers jours |  |  |  |  | - | - |
+| - Algérie |  | 13,0 | 15,6 | - | stabilité | stabilité | stabilité |
 <!-- /tableau -->
 
-2015 Cible
-
-- Egypte stabilité
-
-##### 2.1.2 - RFI -
-
-a) Afrique francophone (TNS Sofres -
-
--
-
-Africascope - Population 15+)
-
-- Abidjan (Côte d’Ivoire) stabilité
-
-- Dakar (Sénégal) stabilité
-
-- Kinshasa (RDC) stabilité b) Proche-Orient (Ipsos-Stat - Population
-
-15+) -
-
-- Liban stabilité
-
-- Arabie Saoudite stabilité
-
-##### 2.1.3 - TV5 Monde -
-
-a) Afrique francophone (TNS Sofres -
-
--
-
-Africascope - Population 15+)
-
-- Abidjan (Côte d’Ivoire) stabilité
-
-- Dakar (Sénégal) stabilité
-
-- Kinshasa (RDC) stabilité
-
-- Bamako (Mali) stabilité b) Europe (EMS)
-
-stabilité
-
-c) Maghreb, Moyen-Orient (IMMAR)
-
--
-
-- Algérie stabilité Précisions méthodologiques
+Précisions méthodologiques
 
 <!-- tableau id=p107-t456 pages=107 -->
 Audiences complémentaires pour TV5 Monde :

@@ -736,15 +736,15 @@ Cet objectif sera évalué à l’aide de deux indicateurs :
 <!-- tableau id=p023-t107 pages=23 -->
 Indicateur n° 1 : Fiabilité comparée, au vu des réalisations, des prévisions du Gouvernement présentées dans le RESF et de celles des instituts de conjoncture.
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| Points | 0,8 | 1,7 | 2,3 | 2,5 | ND | ND |
-| Points | 0,8 | 1,6 | 2,3 | 2,2 | ND | ND |
-| points | 2,1 | 1,8 | 2,1 | 1,8 | ND | ND |
-| points | 2,1 | 1,6 | 2,1 | 1,8 | ND | ND |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Ecart prévision de croissance du Gouvernement / réalisation | Points | 0,8 | 1,7 | 2,3 | 2,5 | ND | ND |
+| Ecart prévisions de croissance des instituts de conjoncture / réalisation | Points | 0,8 | 1,6 | 2,3 | 2,2 | ND | ND |
+| Ecart prévision d’inflation du Gouvernement / réalisation | points | 2,1 | 1,8 | 2,1 | 1,8 | ND | ND |
+| Ecart prévisions d’inflation des instituts de conjoncture / réalisation | points | 2,1 | 1,6 | 2,1 | 1,8 | ND | ND |
 <!-- /tableau -->
 
-Ecart prévision de croissance du Gouvernement / réalisation Ecart prévisions de croissance des instituts de conjoncture /  réalisation Ecart prévision d’inflation du Gouvernement / réalisation Ecart prévisions d’inflation des instituts de conjoncture / réalisation Précisions méthodologiques :
+Précisions méthodologiques :
 
 Source des données : rapport économique social et financier, consensus forecast. A l’heure d’impression des projets annuels de performances, les prévisions 2006 du Gouvernement en matière de croissance et d’inflation n’ont pas encore été arrêtées.
 
@@ -753,13 +753,13 @@ Source des données : rapport économique social et financier, consensus forecas
 <!-- tableau id=p023-t326 pages=23 -->
 Indicateur n° 2 : Fiabilité des prévisions de recettes fiscales.
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| M€ | 239,8 | 256,5 | 265,7 | 271,8 | ND | ND |
-| % | 4,42 |  | 3,6 |  |  | ND |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Montant de recettes fiscales | M€ | 239,8 | 256,5 | 265,7 | 271,8 | ND | ND |
+| Ecart prévision de recettes fiscales / réalisation | % | 4,42 |  | 3,6 |  |  | ND |
 <!-- /tableau -->
 
-Montant de recettes fiscales Ecart prévision de recettes fiscales / réalisation Précisions méthodologiques :
+Précisions méthodologiques :
 
 ###### Sources des données : Projets de loi de finances 2004 et 2005, rapport d’exécution des lois de finances 2003 et 2004 (Cour des Comptes)
 
@@ -816,15 +816,15 @@ Le premier indicateur mesure la réduction du flux de directives non transposée
 <!-- tableau id=p025-t107 pages=25 -->
 Indicateur n° 1 : Pourcentage de directives dont la date limite de transposition a été dépassée en cours d’année sans transposition.
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| Nombre | 7 |  | 7 | 3 | 1 | 0 |
-| % | 100 |  | 100 | 60 | 25 | 0 |
-| Nombre | 0 |  | 1 | 0 | 0 | 0 |
-| › % |  |  | 100 |  |  | 0 |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Nombre de directives nécessitant des mesures de transposition de nature législative et dont la date limite de transposition est intervenue au cours de l’année de référence | Nombre | 7 |  | 7 | 3 | 1 | 0 |
+| Pourcentage | % | 100 |  | 100 | 60 | 25 | 0 |
+| Nombre de directives nécessitant des mesures de transposition de nature réglementaire et dont la date limite de transposition est intervenue au cours de l’année de référence | Nombre | 0 |  | 1 | 0 | 0 | 0 |
+| Pourcentage | › % |  |  | 100 |  |  | 0 |
 <!-- /tableau -->
 
-Nombre de directives nécessitant des mesures de transposition de nature législative et dont la date limite de transposition est intervenue au cours de l’année de référence Pourcentage Nombre de directives nécessitant des mesures de transposition de nature réglementaire et dont la date limite de transposition est intervenue au cours de l’année de référence Pourcentage Précisions méthodologiques :
+Précisions méthodologiques :
 
 ###### Source des données : SGCI. DGTPE
 
@@ -835,15 +835,15 @@ L’indicateur est construit à partir d’un tableau de bord des textes de tran
 <!-- tableau id=p025-t410 pages=25 -->
 Indicateur n° 2 : Nombre de directives restant à  transposer et dont la date de transposition est dépassée.
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| Nombre | 9 |  | 8 | 3 | 1 | 0 |
-| % | 81 |  | 50 | 23 | 14 | 0 |
-| Nombre | 0 |  | 1 | 0 | 0 | 0 |
-| › % |  |  | 100 | 0 | 0 | 0 |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Nombre de directives nécessitant des mesures de transposition de nature législative et dont la date limite de transposition est dépassée | Nombre | 9 |  | 8 | 3 | 1 | 0 |
+| Pourcentage | % | 81 |  | 50 | 23 | 14 | 0 |
+| Nombre de directives nécessitant des mesures de transposition de nature réglementaire et dont la date limite de transposition est dépassée | Nombre | 0 |  | 1 | 0 | 0 | 0 |
+| Pourcentage | › % |  |  | 100 | 0 | 0 | 0 |
 <!-- /tableau -->
 
-Nombre de directives nécessitant des mesures de transposition de nature législative et dont la date limite de transposition est dépassée Pourcentage Nombre de directives nécessitant des mesures de transposition de nature réglementaire et dont la date limite de transposition est dépassée Pourcentage Précisions méthodologiques :
+Précisions méthodologiques :
 
 ###### Source des données : SGCI.
 
@@ -928,13 +928,11 @@ L’observatoire de l’administration électronique a pour objectifs :
 <!-- tableau id=p027-t355 pages=27 -->
 Indicateur n° 2 : Taux de dématérialisation des échanges avec les usagers.
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| % | 40 |  | 60 | 65 | 70 | 80 |
-| % | 20 | 25 | 25 | 30 | 45 | 66 |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Feuilles de soins | % | 40 |  | 60 | 65 | 70 | 80 |
+| Autres échanges | % | 20 | 25 | 25 | 30 | 45 | 66 |
 <!-- /tableau -->
-
-Feuilles de soins Autres échanges
 
 ###### Précisions méthodologiques :
 
@@ -2161,17 +2159,15 @@ Sources des données :
 <!-- tableau id=p055-t503 pages=55 -->
 Indicateur n° 2 : Ecart (retards cumulés en jours) entre les délais de fourniture des résultats sectoriels et ceux prévus dans les engagements européens de la France
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| Jours | 7 | ND | 2 | 2 | 0 | 0 |
-| Jours | 0 | ND | 0 | 0 | 0 | 0 |
-| Jours | 0 | ND | 3 | 0 | 0 | 0 |
-| Jours | 15 | ND | 10 | 0 | 0 | 0 |
-| Jours | 0 | ND | 0 | 0 | 0 | 0 |
-| Jours | 0 | ND | 0 | 0 | 0 | 0 |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Indice de la production industrielle | Jours | 7 | ND | 2 | 2 | 0 | 0 |
+| Indice des commandes reçues dans l’industrie | Jours | 0 | ND | 0 | 0 | 0 | 0 |
+| Indice de chiffre d’affaires dans l’industrie | Jours | 0 | ND | 3 | 0 | 0 | 0 |
+| Indice de chiffre d’affaires dans le commerce de détail | Jours | 15 | ND | 10 | 0 | 0 | 0 |
+| Indice de chiffre d’affaires dans le commerce de gros et les services | Jours | 0 | ND | 0 | 0 | 0 | 0 |
+| Indices des prix à la production dans l’industrie | Jours | 0 | ND | 0 | 0 | 0 | 0 |
 <!-- /tableau -->
-
-Indice de la production industrielle Indice des commandes reçues dans l’industrie Indice de chiffre d’affaires dans l’industrie Indice de chiffre d’affaires dans le commerce de détail Indice de chiffre d’affaires dans le commerce de gros et les services Indices des prix à la production dans l’industrie
 
 ###### Précisions méthodologiques :
 
@@ -2314,13 +2310,11 @@ L’enquête « premier emploi » réalisée dans le cadre de la Conférence des
 <!-- tableau id=p058-t471 pages=58 -->
 Indicateur n° 1 : Indice du salaire moyen des jeunes diplômés (employés hors administration) ramené à celui des diplômés des autres grandes écoles comparables
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| Indice | 1,19 | ND | 1,24 | 1,25 | 1,25 | 1,25 |
-| Indice | 1,02 | ND | 1,03 | 1,03 | 1,03 | 1,03 |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| ENSAE | Indice | 1,19 | ND | 1,24 | 1,25 | 1,25 | 1,25 |
+| ENSAI | Indice | 1,02 | ND | 1,03 | 1,03 | 1,03 | 1,03 |
 <!-- /tableau -->
-
-ENSAE ENSAI
 
 ###### Précisions méthodologiques :
 

@@ -734,39 +734,13 @@ Commentaires techniques : Face aux difficultés relevées par les préfectures p
 <!-- tableau id=p027-t216 pages=27 -->
 INDICATEUR 2.2 : Proportion de préfectures qui délivrent dans les délais fixés les cartes grises en temps réel
 
-| Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation |
-| --- | --- | --- | --- | --- | --- |
-| % | 64 | 79 | 75 | 75 | 71 |
-| % | 78 | 81 | 85 | 85 | 78 |
-| % | 73 | 70 | 85 | 85 | 60 |
-| % | 89 | 89* | 95 | 95* | 79 |
+|  | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | 2009 Cible PAP 2006 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Proportion de préfectures de strate 1 qui délivrent dans le délai fixé pour cette strate les cartes grises en temps réel | % | 64 | 79 | 75 | 75 | 71 | 100 |
+| Proportion de préfectures de strate 2 qui délivrent dans le délai fixé pour cette strate les cartes grises en temps réel | % | 78 | 81 | 85 | 85 | 78 | 100 |
+| Proportion de préfectures de strate 3 qui délivrent dans le délai fixé pour cette strate les cartes grises en temps réel | % | 73 | 70 | 85 | 85 | 60 | 100 |
+| Proportion de préfectures de strate 4 qui délivrent dans le délai fixé pour cette strate les cartes grises en temps réel | % | 89 | 89* | 95 | 95* | 79 | 100 * |
 <!-- /tableau -->
-
-2009 Cible PAP 2006
-
-Proportion de préfectures de strate 1 qui
-
-100
-
-délivrent dans le délai fixé pour cette strate les cartes grises en temps réel
-
-Proportion de préfectures de strate 2 qui
-
-100
-
-délivrent dans le délai fixé pour cette strate les cartes grises en temps réel
-
-Proportion de préfectures de strate 3 qui
-
-100
-
-délivrent dans le délai fixé pour cette strate les cartes grises en temps réel
-
-Proportion de préfectures de strate 4  qui
-
-100 *
-
-délivrent dans le délai fixé pour cette strate les cartes grises en temps réel
 
 Commentaires techniques : Sources des données : Préfectures / SDAT - INDIGO Cet indicateur permet de mesurer l’efficacité des services cartes grises des préfectures et sous-préfectures et la qualité du service rendu à l’usager. Seront comptabilisés au numérateur les préfectures qui ont respecté les objectifs fixés pour le délai de délivrance des cartes grises au guichet et au dénominateur le nombre total de préfectures de la strate. Les objectifs de délai de délivrance des cartes grises au guichet fixés aux préfectures sont de : 15 mn pour la strate 1 ; 25 mn pour les strates 2 et 3 ; 45 mn pour la strate 4. Ces sous-indicateurs sont renseignés annuellement. (strate 1 : préfectures des départements dont la population est inférieure à 200 00 ; strate 2 : préfectures des départements dont la population est comprise entre 200 000 et 500 000 ; strate 3 : préfectures des départements dont la population est comprise entre 500 000 et 1 000 000 ; strate 4 : préfectures des départements dont la population est supérieure à 1 000 000). ANALYSE DES RÉSULTATS
 
@@ -1886,23 +1860,13 @@ Objectif rattaché à l’action n° 02 : Organisation des élections.
 ## INDICATEUR 2.1 : Coût moyen de l’élection par électeur inscrit sur les listes électorales.
 
 <!-- tableau id=p062-t606 pages=62 -->
-| Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation |
-| --- | --- | --- | --- | --- | --- |
-| € | 3,36 |  | 0 (pas d’élection) | 0 (pas d’élection) | 0 (pas d’élection) |
-| € | 3,04 |  | 0 (pas d’élection) | 0 (pas d’élection) | 0 (pas d’élection) |
-| € | 2,26 |  | 0 (pas d’élection) | 0 (pas d’élection) | 0 (pas d’élection) |
-| € |  | 2,92 | 0 (pas d’élection) | 0 (pas d’élection) | 0 (pas d’élection) |
+|  | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | Cible PAP 2006 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Cantonales | € | 3,36 |  | 0 (pas d’élection) | 0 (pas d’élection) | 0 (pas d’élection) |  |
+| Régionales | € | 3,04 |  | 0 (pas d’élection) | 0 (pas d’élection) | 0 (pas d’élection) |  |
+| Européennes | € | 2,26 |  | 0 (pas d’élection) | 0 (pas d’élection) | 0 (pas d’élection) |  |
+| Référendum | € |  | 2,92 | 0 (pas d’élection) | 0 (pas d’élection) | 0 (pas d’élection) |  |
 <!-- /tableau -->
-
-Cible PAP 2006
-
-Cantonales
-
-Régionales
-
-Européennes
-
-Référendum
 
 Commentaires techniques : Sources des données : ministère de l’intérieur et de l’aménagement du territoire (secrétariat général - direction de la modernisation et de l’action territoriale - sous-direction des affaires politiques et de la vie associative - bureau des élections et des études politiques). Commentaire : le coût moyen de l’élection par électeur inscrit doit se comparer pour un même type d’élection. Ainsi, le coût moyen de l’élection cantonale de 2004 par électeur est à comparer avec celui de l’élection de 2001, soit 2,94 € / électeur inscrit.
 
@@ -1911,15 +1875,29 @@ Commentaires techniques : Sources des données : ministère de l’intérieur et
 
 Précautions d’interprétation : Lors d’un changement de mode de scrutin, le nombre de candidats ou le nombre de listes peuvent provoquer une augmentation ou une diminution mécanique du coût. Chaque scrutin doit donc faire l’objet d’une analyse complète des facteurs de coûts internes et externes aux services. ANALYSE DES RÉSULTATS
 
+Non pertinent pour 2006, année sans élection générale. Par conséquent, l’indicateur relatif au coût moyen de l’élection par électeur inscrit sur les listes électorales n’est pas renseigné pour cette année.
+
+## OBJECTIF n° 3 : Réduire au minimum les rejets de comptes pour des causes substantielles mais purement matérielles (du point de vue du citoyen)
+
+Objectif rattaché à l’action n° 03 : Commission nationale des comptes de campagne et des financements politiques.
+
+## INDICATEUR 3.1 : Pourcentage des comptes rejetés l’ayant été pour des causes substantielles mais purement matérielles.
+
 <!-- tableau id=p063-t194 pages=63 -->
-|  |
-| --- |
-| Non pertinent pour 2006, année sans élection générale. Par conséquent, l’indicateur relatif au coût moyen de l’élection par électeur inscrit sur les listes électorales n’est pas renseigné pour cette année. OBJECTIF n° 3 : Réduire au minimum les rejets de comptes pour des causes substantielles mais purement matérielles (du point de vue du citoyen) |
-| Objectif rattaché à l’action n° 03 : Commission nationale des comptes de campagne et des financements politiques. INDICATEUR 3.1 : Pourcentage des comptes rejetés l’ayant été pour des causes substantielles mais purement matérielles. |
-| › Unité 2004 2005 2006 2006 2006 2008 Réalisation Réalisation Prévision Prévision Réalisation Cible PAP 2006 PAP 2007 PAP 2006 % 52,9 * 0 25,0 < 30 ANALYSE DES RÉSULTATS |
-| › Non significatif. L’objectif est désormais abandonné. OBJECTIF n° 4 :  Réduire les délais de publication après analyse des éléments d’information sur le respect des obligations légales faites, en matière comptable, aux partis et groupements politiques (du point de vue de l’usager) |
-| Objectif rattaché à l’action n° 03 : Commission nationale des comptes de campagne et des financements politiques. INDICATEUR 4.1 : Délai de traitement des comptes. |
+| Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | 2008 Cible PAP 2006 |
+| --- | --- | --- | --- | --- | --- | --- |
+| % | 52,9 * |  | 0 |  | 25,0 | < 30 |
 <!-- /tableau -->
+
+## ANALYSE DES RÉSULTATS
+
+Non significatif. L’objectif est désormais abandonné.
+
+## OBJECTIF n° 4 :  Réduire les délais de publication après analyse des éléments d’information sur le respect des obligations légales faites, en matière comptable, aux partis et groupements politiques (du point de vue de l’usager)
+
+Objectif rattaché à l’action n° 03 : Commission nationale des comptes de campagne et des financements politiques.
+
+## INDICATEUR 4.1 : Délai de traitement des comptes.
 
 <!-- tableau id=p063-t658 pages=63 -->
 |  | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | 2007 Cible PAP 2006 |
@@ -2948,13 +2926,19 @@ ACTION n° 07 : Libertés publiques
 
 Commentaires techniques : Numérateur : coût du programme (source ACCT) Dénominateur : montant du budget exécuté du ministère (en crédits de paiement) hors dépenses d’intervention. ANALYSE DES RÉSULTATS
 
+Indicateur supprimé au PAP 2007, l’optimisation du coût du programme pouvant être appréciée par les indicateurs associés à ses différentes actions.
+
+## OBJECTIF n° 2 :  Assurer une activité d’expertise, d’audit et de contrôle réactive et opérationnelle (du point de vue de l’usager)
+
+## INDICATEUR 2.1 : Pourcentage de travaux de l’IGA n’ayant pas donné lieu à des suites dans un délai de 6 mois.
+
 <!-- tableau id=p093-t413 pages=93 -->
-|  |
-| --- |
-| Indicateur supprimé au PAP 2007, l’optimisation du coût du programme pouvant être appréciée par les indicateurs associés à ses différentes actions. OBJECTIF n° 2 :  Assurer une activité d’expertise, d’audit et de contrôle réactive et opérationnelle (du point de vue de l’usager) |
-| INDICATEUR 2.1 : Pourcentage de travaux de l’IGA n’ayant pas donné lieu à des suites dans un délai de 6 mois. |
-| Unité 2004 2005 2006 2006 2006 Réalisation Réalisation Prévision Prévision Réalisation Cible PAP 2006 PAP 2007 PAP 2006 % 43% 40% 26% ANALYSE DES RÉSULTATS |
+| Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | Cible PAP 2006 |
+| --- | --- | --- | --- | --- | --- | --- |
+| % |  | 43% |  | 40% | 26% |  |
 <!-- /tableau -->
+
+## ANALYSE DES RÉSULTATS
 
 L’inspection générale de l’administration (IGA) assure une activité d’expertise, d’audit et de contrôle sur saisine du Premier ministre, du ministre de l’intérieur et des membres du Gouvernement. L’indicateur vise à mesurer l’impact à moyen terme des travaux de l’IGA, au-delà de leur appréciation immédiate. Il est renseigné sur la base d’un questionnaire rempli par les chefs de mission en liaison avec le commanditaire permettant de rendre compte des suites données aux rapports selon leur typologie (missions permanentes, de contrôle, d’évaluation et de conseil). Sa valeur 2006 est calculée sur la base des rapports remis au cours du premier semestre 2006 et du deuxième semestre 2005. Au PAP 2006, aucune valeur cible n’avait pu être renseignée. Au vu des premiers résultats obtenus, la valeur cible prévue au PAP 2007 et la prévision d’exécution 2006 avaient été fixées à 40%.
 

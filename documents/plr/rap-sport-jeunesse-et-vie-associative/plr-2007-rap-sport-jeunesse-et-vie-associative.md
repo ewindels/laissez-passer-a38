@@ -884,32 +884,12 @@ Commentaires techniques : La loi n°2006-405 du 5 avril 2006 relative à la lutt
 <!-- tableau id=p033-t628 pages=33 -->
 (du point de vue du citoyen)
 
-| Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision mi 2007 | 2007 Réalisation |
-| --- | --- | --- | --- | --- | --- |
-| % | 13,5 | 14,6 | 18 | N.D. | 10,9 |
-| % | 41 | 50,4 | 44 | N.D. | 33,4 |
-| % | 75 | N.D. | 87 | N.D. | 79,4 |
+|  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision mi 2007 | 2007 Réalisation | 2008 Cible PAP 2007 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Nombre d’établissements contrôlés/ nombre d’établissements déclarés (assujettis au contrôle) | % | 13,5 | 14,6 | 18 | N.D. | 10,9 | 25 |
+| Nombre d’établissements ayant donné lieu à des observations/nombre d’établissements contrôlés | % | 41 | 50,4 | 44 | N.D. | 33,4 | 50 |
+| Nombre d’établissements s’étant mis en conformité avec la totalité des observations formulées sous 12 mois / nombre d’établissements | % | 75 | N.D. | 87 | N.D. | 79,4 | 95 |
 <!-- /tableau -->
-
-2008 Cible PAP 2007
-
-Nombre d’établissements contrôlés/
-
-25
-
-nombre d’établissements déclarés (assujettis au contrôle)
-
-Nombre d’établissements ayant donné lieu
-
-50
-
-à des observations/nombre d’établissements contrôlés
-
-Nombre d’établissements s’étant mis en
-
-95
-
-conformité avec la totalité des observations formulées sous 12 mois / nombre d’établissements
 
 Commentaires techniques :
 
@@ -2534,23 +2514,13 @@ DDJS auprès des usagers institutionnels que sont les élus, les mairies, les co
 <!-- tableau id=p082-t478 pages=82 -->
 (du point de vue de l’usager)
 
-| Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision mi 2007 | 2007 Réalisation |
-| --- | --- | --- | --- | --- | --- |
-| % |  |  |  |  | 91 |
-| % |  |  |  |  |  |
-| % |  |  |  |  |  |
-| % |  |  |  |  |  |
+|  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision mi 2007 | 2007 Réalisation | 2008 Cible PAP 2007 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Proportion des usagers du réseau d’information jeunesse satisfaits des informations délivrées (accueil ou information dématérialisée) | % |  |  |  |  | 91 |  |
+| Proportion des jeunes accueillis dans le réseau d’information jeunesse orientés vers une structure du même type hors MJSVA | % |  |  |  |  |  |  |
+| Proportion des jeunes accueillis dans le réseau information jeunesse s’étant déjà adressé à une structure de même type hors MJSVA | % |  |  |  |  |  |  |
+| Nombre de connexions internet unique sur les sites du réseau d’information jeunesse/nombre de jeunes accueillis physiquement dans le réseau | % |  |  |  |  |  |  |
 <!-- /tableau -->
-
-2008 Cible PAP 2007
-
-Proportion des usagers du réseau d’information jeunesse satisfaits des informations délivrées (accueil ou information dématérialisée)
-
-Proportion des jeunes accueillis dans le réseau d’information jeunesse orientés vers une structure du même type hors MJSVA
-
-Proportion des jeunes accueillis dans le réseau information jeunesse s’étant déjà adressé à une structure de même type hors MJSVA
-
-Nombre de connexions internet unique sur les sites du réseau d’information jeunesse/nombre de jeunes accueillis physiquement dans le réseau
 
 Commentaires techniques : Seule la réalisation 2007 du premier sous indicateur a pu être renseignée. Cette situation s’explique par le fait que les trois autres sous-indicateurs se sont révélés inexploitables en l’état. Plus précisément, deux sous-indicateurs ont été supprimés dans le PAP 2008 après expertise ; en effet, l’identification des jeunes accueillis (entrants et sortants) pose des difficultés déontologiques au regard de la Charte de l’information jeunesse. Le dernier sous-indicateur, difficilement interprétable (variables en numérateur et en dénominateur, sans pouvoir établir leurs liens ou leur interaction) a été modifié dans le PAP 2008.
 

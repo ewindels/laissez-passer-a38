@@ -1752,25 +1752,11 @@ Source : Les données 2007 et 2008 ont été calculées grâce aux éléments su
 <!-- tableau id=p071-t339 pages=71 -->
 (du point de vue du citoyen)
 
-| Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision actualisée | 2010 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| % |  | 79.2 |  | 79.6 | 80 |
-| Nombre | 19 | 18 | 23 | 41 | 45 |
+|  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision actualisée | 2010 Prévision | 2011 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Appui aux réformes des systèmes de sécurité : pourcentage d’atteinte des objectifs fixés dans les lettres de missions des assistants techniques (sur un échantillon de pays) | % |  | 79.2 |  | 79.6 | 80 | 80 |
+| Nombre d’étudiants ou stagiaires ressortissants d’un échantillon de pays, inscrits dans une formation administrative ou financière française (ENA, écoles du Trésor, des impôts et des douanes) ou à l’ENM | Nombre | 19 | 18 | 23 | 41 | 45 | 45 |
 <!-- /tableau -->
-
-2011 Cible
-
-Appui aux réformes des systèmes de
-
-80
-
-sécurité : pourcentage d’atteinte des objectifs fixés dans les lettres de missions des assistants techniques (sur un échantillon de pays)
-
-Nombre d’étudiants ou stagiaires
-
-45
-
-ressortissants d’un échantillon de pays, inscrits dans une formation administrative ou financière française (ENA, écoles du Trésor, des impôts et des douanes) ou à l’ENM
 
 Précisions méthodologiques
 
@@ -1786,25 +1772,11 @@ La prévision 2010 a été fixée à 80 %. Compte tenu de l’existence d’un g
 <!-- tableau id=p072-t367 pages=72 -->
 (du point de vue du citoyen)
 
-| Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision actualisée | 2010 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| M Teq CO2 par an | 2,7 | 3,3 | 2,8 | 2,0 | 2,0 |
-| Millions € | 455 | 735 | 500 | - | 500 |
+|  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision actualisée | 2010 Prévision | 2011 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Tonnes d’équivalent carbone évitées par an grâce aux projets AFD (estimation ex ante pour les projets engagés dans l’année) | M Teq CO2 par an | 2,7 | 3,3 | 2,8 | 2,0 | 2,0 | 3,1 |
+| Engagements du Groupe AFD contribuant directement à la lutte contre le changement climatique (ex ante) | Millions € | 455 | 735 | 500 | - | 500 | 540 |
 <!-- /tableau -->
-
-2011 Cible
-
-Tonnes d’équivalent carbone évitées par
-
-3,1
-
-an grâce aux projets AFD (estimation ex ante pour les projets engagés dans l’année)
-
-Engagements du Groupe AFD contribuant
-
-540
-
-directement à la lutte contre le changement climatique (ex ante)
 
 Précisions méthodologiques
 
@@ -1818,39 +1790,13 @@ Sources des données : AFD Dans le cadre des Objectifs du Millénaire pour le D�
 <!-- tableau id=p073-t148 pages=73 -->
 (du point de vue du contribuable)
 
-| Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision actualisée | 2010 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| % | 89 | 86 | 87 | 88 | 89 |
-| ratio | 4,8 | - | 4,6 | - | 4,7 |
-| Nbre de mois/homme |  | 311 | 600 | 500 | 600 |
-| % | 59 | 52 | - | 58 | 60 |
+|  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision actualisée | 2010 Prévision | 2011 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Taux de projets associant des ONG françaises à des partenaires étrangers non gouvernementaux | % | 89 | 86 | 87 | 88 | 89 | 90 |
+| Collectivités locales : effet de levier des financements DGM | ratio | 4,8 | - | 4,6 | - | 4,7 | 4,8 |
+| Nombre d’experts placés sur financements internationaux | Nbre de mois/homme |  | 311 | 600 | 500 | 600 | 900 |
+| Taux de reprise par les chaînes de télévision partenaires de CFI | % | 59 | 52 | - | 58 | 60 | 62 |
 <!-- /tableau -->
-
-2011 Cible
-
-Taux de projets associant des ONG
-
-90
-
-françaises à des partenaires étrangers non gouvernementaux
-
-Collectivités locales : effet de levier des
-
-4,8
-
-financements DGM
-
-Nombre d’experts placés sur financements
-
-900
-
-internationaux
-
-Taux de reprise par les chaînes de
-
-62
-
-télévision partenaires de CFI
 
 Précisions méthodologiques
 
@@ -1945,25 +1891,11 @@ Les ambitions de notre pays en matière d’Aide Publique au Développement néc
 <!-- tableau id=p077-t554 pages=77 -->
 (du point de vue du citoyen)
 
-| Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision actualisée | 2010 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| % | 72,6 | 58 | 66 | 63 | 69 |
-| % | 39 | 43* | 50 | 46.7 | 50 |
+|  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision actualisée | 2010 Prévision | 2011 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Concentration des crédits AFD : Part des subventions allouées à l’Afrique sub-saharienne. | % | 72,6 | 58 | 66 | 63 | 69 | 80 |
+| Part de l’APD européenne allouée à l’Afrique sub-saharienne. | % | 39 | 43* | 50 | 46.7 | 50 | 55,5 |
 <!-- /tableau -->
-
-2011 Cible
-
-Concentration des crédits AFD : Part des
-
-80
-
-subventions allouées à l’Afrique sub-saharienne.
-
-Part de l’APD européenne allouée à
-
-55,5
-
-l’Afrique sub-saharienne.
 
 Précisions méthodologiques
 

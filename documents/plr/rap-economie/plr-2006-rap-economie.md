@@ -888,28 +888,12 @@ ACTION n° 07 : Développement international de l’économie française
 ### INDICATEUR 1.1 : Ecart entre le taux de croissance des entreprises aidées par l’Etat et le taux de croissance des entreprises comparables
 
 <!-- tableau id=p032-t274 pages=32 -->
-| Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation |
-| --- | --- | --- | --- | --- | --- |
-| points | ND |  | - |  |  |
-| points | ND |  | - |  |  |
-| points | \+ 36 | \+ 45 | \+ 10 | \+ 10 | \+ 58,6 |
+|  | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | 2010 Cible PAP 2006 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| a) Ecart entre le taux de croissance des entreprises participant aux pôles de compétitivité et le taux de croissance de l’ensemble des entreprises industrielles * | points | ND |  | - |  |  | \+ 2 |
+| b) Ecart entre le taux de croissance des entreprises impliquées dans une action collective nationale et le taux de croissance des entreprises du même secteur ** | points | ND |  | - |  |  | \+ 2 |
+| c) Ecart entre le taux de croissance de la valeur ajoutée des entreprises aidées par OSEO-SOFARIS et le taux de croissance de la valeur ajoutée de l’ensemble des entreprises | points | \+ 36 | \+ 45 | \+ 10 | \+ 10 | \+ 58,6 | > 25 |
 <!-- /tableau -->
-
-2010 Cible PAP 2006
-
-a) Ecart entre le taux de croissance des
-
-+ 2
-
-entreprises participant aux pôles de compétitivité et le taux de croissance de l’ensemble des entreprises industrielles * b) Ecart entre le taux de croissance des
-
-+ 2
-
-entreprises impliquées dans une action collective nationale et le taux de croissance des entreprises du même secteur ** c) Ecart entre le taux de croissance de la
-
-\> 25
-
-valeur ajoutée des entreprises aidées par OSEO-SOFARIS et le taux de croissance de la valeur ajoutée de l’ensemble des entreprises
 
 * expérimentation en  2007 sur la base de la labellisation des pôles faite par le CIADT du 12 juillet 2005 ** expérimentation en 2007 sur la base des actions collectives nationales achevées en 2006 Commentaires techniques : Sous-indicateur a : l’expérimentation de cet indicateur actuellement en cours sur la base des pôles labellisés par le Ciadt du 12 juillet 2005 montre que l’indicateur comporte de multiples biais problématiques :
 
@@ -1051,54 +1035,22 @@ Commentaires techniques : Cet indicateur a été supprimé dans le PAP 2007 du f
 <!-- tableau id=p037-t197 pages=37 -->
 INDICATEUR 4.2 : Accroissement annuel de la production d’énergie renouvelable thermique résultant des aides de l’ADEME et du crédit d’impôt pour les particuliers
 
-| Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation |
-| --- | --- | --- | --- | --- | --- |
-| % | 25 |  | 30 | 30 |  |
-| % | 30 |  | 30 | 30 |  |
-| % | ND |  | 40 | 40 |  |
+|  | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | 2010 Cible PAP 2006 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| a) Evolution annuelle de la surface de capteurs solaires thermiques dans le secteur tertiaire et le secteur collectif due à l’action de l’ADEME | % | 25 |  | 30 | 30 |  | 30 |
+| b) Evolution annuelle de la quantité d’énergie thermique produite par la consommation de bois dans les chaufferies due à l’action de l’ADEME | % | 30 |  | 30 | 30 |  | 30 |
+| c) Evolution annuelle du nombre des pompes à chaleur, chauffe-eau solaires individuels et appareils à bois bénéficiant du crédit d’impôt ouvert aux particuliers | % | ND |  | 40 | 40 |  | 30 |
 <!-- /tableau -->
-
-2010 Cible PAP 2006
-
-a) Evolution annuelle de la surface de
-
-30
-
-capteurs solaires thermiques dans le secteur tertiaire et le secteur collectif due à l’action de l’ADEME b) Evolution annuelle de la quantité
-
-30
-
-d’énergie thermique produite par la consommation de bois dans les chaufferies due à l’action de l’ADEME c) Evolution annuelle du nombre des
-
-30
-
-pompes à chaleur, chauffe-eau solaires individuels et appareils à bois bénéficiant du crédit d’impôt ouvert aux particuliers
 
 Commentaires techniques : A l’occasion de l’élaboration du contrat d’objectifs 2007-2010, le mode de calcul des sous-indicateurs a et b a été modifié pour en améliorer la rigueur. L’indicateur est désormais calculé comme suit : [valeur cumulée année n – valeur cumulée année (n-1)] / valeur cumulée année n. Les séries de valeurs ont donc été recalculées :
 
 <!-- tableau id=p037-t396 pages=37 -->
-| Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP2006 | 2006 Prévision PAP2007 | 2006 Réalisation |
-| --- | --- | --- | --- | --- | --- |
-| % | ND | 37 | 23 | 23 | 31 |
-| % | ND | 17 | 16 | 16 | 23 |
-| % | ND | 35 | 40 | 40 | 60 |
+|  | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP2006 | 2006 Prévision PAP2007 | 2006 Réalisation | 2010 Cible PAP2006 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| a) Evolution annuelle de la surface de capteurs solaires thermiques dans le secteur tertiaire et le secteur collectif due à l’action de l’ADEME | % | ND | 37 | 23 | 23 | 31 | 38 |
+| b) Evolution annuelle de la quantité d’énergie thermique produite par la consommation de bois dans les chaufferies due à l’action de l’ADEME | % | ND | 17 | 16 | 16 | 23 | 16 |
+| c) Evolution annuelle du nombre des pompes à chaleur, chauffe-eau solaires individuels et appareils à bois bénéficiant du crédit d’impôt ouvert aux particuliers | % | ND | 35 | 40 | 40 | 60 | 30 |
 <!-- /tableau -->
-
-2010 Cible PAP2006
-
-a) Evolution annuelle de la surface de
-
-38
-
-capteurs solaires thermiques dans le secteur tertiaire et le secteur collectif due à l’action de l’ADEME b) Evolution annuelle de la quantité
-
-16
-
-d’énergie thermique produite par la consommation de bois dans les chaufferies due à l’action de l’ADEME c) Evolution annuelle du nombre des
-
-30
-
-pompes à chaleur, chauffe-eau solaires individuels et appareils à bois bénéficiant du crédit d’impôt ouvert aux particuliers
 
 Définition des sous-indicateurs : a) mesure l’accroissement annuel de la consommation de chaleur d’origine solaire pour les installations réalisées au titre du Plan Soleil de l’ADEME, en place depuis 2000. b) mesure la consommation d’énergie primaire cumulée du parc de chaufferies collectives construites au titre du plan bois-énergie de l’ADEME depuis 2000. c) mesure le nombre d’appareils ayant bénéficié d’un crédit d’impôt (Art. 200 quater du CGI). Ce  sous-indicateur étant calculé à partir des déclarations de revenus, il n’est disponible qu’au troisième trimestre de l’exercice N+1. Le chiffre indiqué pour 2006 est une estimation qui tient compte notamment de l’impact du relèvement du taux du crédit d’impôt à 50%. ANALYSE DES RÉSULTATS
 
@@ -5157,44 +5109,16 @@ Commentaires techniques : Cet indicateur est complété par la mention des valeu
 <!-- tableau id=p162-t260 pages=162 -->
 INDICATEUR 1.4 : Nombre d’indices de pratiques anticoncurrentielles dans un secteur défini/nombre total d’indices recueillis (comparé à la part de ce secteur dans le PIB)
 
-| Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation |
-| --- | --- | --- | --- | --- | --- |
-| % | 21,56 | 21,7 | 21 | indicateur modifié en 2007 | 22,6 |
-| % | > 10 | >10 | ND | Sans objet | ND |
-| % | 1,36 | 1,1 | 1,4 | indicateur modifié en 2007 | 1,5 |
-| % | 2,20 |  | ND | Sans objet | ND |
-| % | 7,69 | 4,3 | 8 | indicateur modifié en 2007 | 8 |
-| % | 5,80 |  | ND | Sans objet | ND |
-| % | 520 | 540 |  | indicateur modifié en 2007 | 539 |
+|  | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | (*) Cible PAP 2006 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Nombre d’indices de PAC dans le secteur du BTP/nombre total d’indices recueillis | % | 21,56 | 21,7 | 21 | indicateur modifié en 2007 | 22,6 | 20 |
+| Part du BTP dans le PIB | % | > 10 | >10 | ND | Sans objet | ND |  |
+| Nombre d’indices de PAC dans le secteur des télécoms/nombre total d’indices recueillis | % | 1,36 | 1,1 | 1,4 | indicateur modifié en 2007 | 1,5 | 2 |
+| Part des télécoms dans le PIB | % | 2,20 |  | ND | Sans objet | ND |  |
+| Nombre d’indices de PAC dans le secteur de la santé/nombre total d’indices recueillis | % | 7,69 | 4,3 | 8 | indicateur modifié en 2007 | 8 | 8 |
+| Part de la santé dans le PIB | % | 5,80 |  | ND | Sans objet | ND |  |
+| Nombre total d’indices recueillis | % | 520 | 540 |  | indicateur modifié en 2007 | 539 |  |
 <!-- /tableau -->
-
-(*) Cible PAP 2006
-
-Nombre d’indices de PAC dans le secteur
-
-20
-
-du BTP/nombre total d’indices recueillis
-
-Part du BTP dans le PIB
-
-Nombre d’indices de PAC dans le secteur
-
-2
-
-des télécoms/nombre total d’indices recueillis
-
-Part des télécoms dans le PIB
-
-Nombre d’indices de PAC dans le secteur
-
-8
-
-de la santé/nombre total d’indices recueillis
-
-Part de la santé dans le PIB
-
-Nombre total d’indices recueillis
 
 Commentaires techniques : Pour obtenir une vision plus globale, cet indicateur a été adapté et remplacé dans le PAP 2007 par la « part des indices ciblés sur les secteurs à enjeux représentant 50% du PIB ». ANALYSE DES RÉSULTATS
 
@@ -7100,16 +7024,25 @@ ACTION n° 04 : Prestations à certains retraités des mines
 
 # OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p220-t127 pages=220 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+### OBJECTIF n° 1 : Mettre en sécurité l’ensemble du territoire minier (du point de vue du citoyen)
 
-|  |
-| --- |
-| OBJECTIF n° 1 : Mettre en sécurité l’ensemble du territoire minier (du point de vue du citoyen) |
-| INDICATEUR 1.1 : Nombre de sinistres constatés sur des terrains miniers inventoriés et non réputés à risque. |
-| Unité 2004 2005 2006 2006 2006 2010 Réalisation Réalisation Prévision Prévision Réalisation Cible PAP 2006 PAP 2007 PAP 2006 Nombre 0 0 0 0 0 0 INDICATEUR 1.2 : Nombre de sinistres constatés sur des concessions mises en sécurité |
-| Unité 2004 2005 2006 2006 2006 2010 Réalisation Réalisation Prévision Prévision Réalisation Cible PAP 2006 PAP 2007 PAP 2006 Nombre ND 0 0 0 0 0 ANALYSE DES RÉSULTATS |
+### INDICATEUR 1.1 : Nombre de sinistres constatés sur des terrains miniers inventoriés et non réputés à risque.
+
+<!-- tableau id=p220-t127 pages=220 -->
+| Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | 2010 Cible PAP 2006 |
+| --- | --- | --- | --- | --- | --- | --- |
+| Nombre | 0 | 0 | 0 | 0 | 0 | 0 |
 <!-- /tableau -->
+
+### INDICATEUR 1.2 : Nombre de sinistres constatés sur des concessions mises en sécurité
+
+<!-- tableau id=p220-t381 pages=220 -->
+| Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | 2010 Cible PAP 2006 |
+| --- | --- | --- | --- | --- | --- | --- |
+| Nombre | ND | 0 | 0 | 0 | 0 | 0 |
+<!-- /tableau -->
+
+### ANALYSE DES RÉSULTATS
 
 Les deux indicateurs proposés sont la résultante d’actions datant d’il y a plusieurs années et n’ont pas de lien strict avec le budget de l’année précédente. Il s’agit d’indicateurs globaux, qui rapportent l’ensemble des sinistres de l’exercice à l’ensemble des zones traitées depuis le début de la mise en œuvre du programme. En effet, la performance de la mise en sécurité en terme d’impact n’est pas mesurable d’un exercice à l’autre, un sinistre pouvant intervenir sur une zone mise en sécurité plusieurs années auparavant. De même, une concession mise en sécurité au cours de l’exercice n sur lequel ne serait constaté aucun sinistre en n+1 ne prouverait pas que la mise en sécurité est réussie. Pour apprécier l’ambition et les actions mises en œuvre au cours de l’exercice par l’administration en matière de progrès dans l’inventaire des terrains à risques et leur mise en sécurité, ces indicateurs sont donc complétés par les données chiffrées suivantes :
 

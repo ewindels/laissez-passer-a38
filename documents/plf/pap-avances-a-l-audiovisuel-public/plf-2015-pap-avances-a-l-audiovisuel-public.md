@@ -1125,39 +1125,13 @@ Les valeurs citoyennes sont fondamentales pour une chaîne de service public. Le
 <!-- tableau id=p043-t498 pages=43 -->
 (du point de vue du citoyen)
 
-| Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée | 2015 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| % | 80 | 79 | 78 | 78 | 78 |
-| % | 3,5 | 3,6 |  | - | - |
-| % | 3,8 | 4,5 |  | - | - |
-| % | 86 | 86 |  | - | - |
+|  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée | 2015 Prévision | 2017 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Part des dépenses de programmes dans les dépenses totales | % | 80 | 79 | 78 | 78 | 78 | ND* |
+| Part du chiffre d’affaires investi dans la production d’oeuvres cinématographiques françaises et européennes | % | 3,5 | 3,6 |  | - | - | - |
+| Part des investissements dans la création consacrés à l’écriture et au développement | % | 3,8 | 4,5 |  | - | - | - |
+| Part des programmes de création européenne dans les programmes de création diffusés | % | 86 | 86 |  | - | - | - |
 <!-- /tableau -->
-
-2017 Cible
-
-Part des dépenses de programmes dans
-
-ND*
-
-les dépenses totales
-
-Part du chiffre d’affaires investi dans la
-
--
-
-production d’oeuvres cinématographiques françaises et européennes
-
-Part des investissements dans la création
-
--
-
-consacrés à l’écriture et au développement
-
-Part des programmes de création
-
--
-
-européenne dans les programmes de création diffusés
 
 Précisions méthodologiques
 

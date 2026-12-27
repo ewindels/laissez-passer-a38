@@ -918,18 +918,16 @@ Précisions méthodologiques :
 <!-- tableau id=p039-t592 pages=39 -->
 (du point de vue de l’usager)
 
-| Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision actualisée | 2009 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| % | - | - | 3,5 | 3,5 | 2 |
-| % | - | - | 4,5 | 4,5 | 3 |
-| % | - | - | 1,5 | 1,5 | 1,25 |
-| % | - | - | 1,5 | 1,5 | 1,25 |
-| % | - | - | 1,7 | 1,7 | 1,4 |
+|  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision actualisée | 2009 Prévision | 2011 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| en CP | % | - | - | 3,5 | 3,5 | 2 | 1 |
+| en CE1 | % | - | - | 4,5 | 4,5 | 3 | 1 |
+| en CE2 | % | - | - | 1,5 | 1,5 | 1,25 | 1 |
+| en CM1 | % | - | - | 1,5 | 1,5 | 1,25 | 1 |
+| en CM2 | % | - | - | 1,7 | 1,7 | 1,4 | 1 |
 <!-- /tableau -->
 
-2011 Cible
-
-en CP 1 en CE1 1 en CE2 1 en CM1 1 en CM2 1 Précisions méthodologiques - Champ : Enseignement public, France métro + DOM - Source : MEN-DEPP - Mode de calcul : en cours d’élaboration Le déploiement de base élève va permettre d’avoir une bonne estimation de cet indicateur pour le RAP 2008
+Précisions méthodologiques - Champ : Enseignement public, France métro + DOM - Source : MEN-DEPP - Mode de calcul : en cours d’élaboration Le déploiement de base élève va permettre d’avoir une bonne estimation de cet indicateur pour le RAP 2008
 
 <!-- p. 40 -->
 <!-- entete-page: 40 Enseignement scolaire public du premier degré Programme n° 140 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2009 -->
@@ -964,34 +962,14 @@ La prévision de 0,9 pour 2011 signifie que le pourcentage d’élèves en « r�
 <!-- tableau id=p041-t156 pages=41 -->
 (du point de vue du citoyen)
 
-| Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision actualisée | 2009 Prévision |
-| --- | --- | --- | --- | --- | --- |
-|  | - | - | - | - | - |
-|  | - | - | - | - | - |
-| › % | - | - | - | - | - |
-| › % | - | - | - | - | - |
-| % | - | - | - | - | - |
+|  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision actualisée | 2009 Prévision | 2011 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| rapport RAR / hors EP |  | - | - | - | - | - | 0,9 |
+| rapport RRS / hors EP |  | - | - | - | - | - | 0,95 |
+| pourcentage en RAR (Réseaux Ambition Réussite) | › % | - | - | - | - | - | - |
+| pourcentage en RRS (Réseaux de Réussite Scolaire) | › % | - | - | - | - | - | - |
+| pourcentage hors EP (Education Prioritaire) | % | - | - | - | - | - | - |
 <!-- /tableau -->
-
-2011 Cible
-
-rapport RAR / hors EP 0,9 rapport RRS / hors EP 0,95 pourcentage en RAR (Réseaux Ambition
-
--
-
-Réussite)
-
-pourcentage en RRS (Réseaux de
-
--
-
-Réussite Scolaire)
-
-pourcentage hors EP (Education
-
--
-
-Prioritaire)
 
 La prévision de 0,9 pour 2011 signifie que  le pourcentage d’élèves en « réseau ambition réussite » maîtrisant les sept compétences du socle commun en fin de CM2 est inférieur de 10 points à celui obtenu hors éducation prioritaire. Cet indicateur doit tendre vers 1, soit une maîtrise égale pour les élèves scolarisés dans ou en dehors des établissements de l’éducation prioritaire. Précisions méthodologiques Source des données : MEN - DEPP Mode de calcul : en s’appuyant en partie sur les évaluations bilan de CM2 et par l’intermédiaire de remontées des circonscriptions, il devrait être possible d’avoir une évaluation de ces rapports de proportions.
 
@@ -3087,29 +3065,17 @@ Précisions méthodologiques Source des données : MEN - DEPP Mode de calcul : I
 <!-- entete-page: 106 Enseignement scolaire public du second degré Programme n° 141 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2009 -->
 
 <!-- tableau id=p106-t113 pages=106 -->
-| Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision actualisée | 2009 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| % | 19 | - | - | - | - |
-| % | 20 | - | - | - | - |
-| % | 26,4 | - | - | - | - |
-| % | 25,7 | - | - | - | - |
-| % | 15,1 | - | - | - | - |
-| % | 12,1 | - | - | - | - |
+|  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision actualisée | 2009 Prévision | 2010 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 5. Royaume-Uni | % | 19 | - | - | - | - | - |
+| 6. Allemagne | % | 20 | - | - | - | - | - |
+| 7. Italie | % | 26,4 | - | - | - | - | - |
+| 8. Espagne | % | 25,7 | - | - | - | - | - |
+| 9. Pays-Bas | % | 15,1 | - | - | - | - | - |
+| 10. Irlande | % | 12,1 | - | - | - | - | - |
 <!-- /tableau -->
 
-2010 Cible
-
-\5. Royaume-Uni -
-
-\6. Allemagne -
-
-\7. Italie -
-
-\8. Espagne -
-
-\9. Pays-Bas -
-
-\10. Irlande - Précisions méthodologiques : Source : MEN. DEPP
+- Précisions méthodologiques : Source : MEN. DEPP
 
 ###### INDICATEUR 1.8 : Taux d’accès à un bac général ou technologique des élèves de 2nde générale et technologique (GT)
 
@@ -3173,24 +3139,16 @@ Cet indicateur apprécie la capacité de l’enseignement professionnel à condu
 <!-- tableau id=p107-t256 pages=107 -->
 (du point de vue du citoyen)
 
-| Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision actualisée | 2009 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| % | 43,5 | 44 | 44,3 | 44,3 | 45 |
-| % | 38,8 | 39 | 41 | 41 | 44 |
-| % | - | 46,2 | - | - | - |
-| % | - | 9,2 | - | - | - |
-| % | - | 56 | - | - | - |
+|  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision actualisée | 2009 Prévision | 2011 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Parmi les élèves de terminale | % | 43,5 | 44 | 44,3 | 44,3 | 45 | 45 |
+| Part des filles dans ces terminales scientifiques et techniques | % | 38,8 | 39 | 41 | 41 | 44 | 46 |
+| pour info : part des filles en terminale S | % | - | 46,2 | - | - | - | - |
+| pour info : part des filles en terminale STI | % | - | 9,2 | - | - | - | - |
+| pour info : part des filles en terminale STL | % | - | 56 | - | - | - | - |
 <!-- /tableau -->
 
-2011 Cible
-
-Parmi les élèves de terminale 45
-
-Part des filles dans ces terminales
-
-46
-
-scientifiques et techniques pour info : part des filles en terminale S - pour info : part des filles en terminale STI - pour info : part des filles en terminale STL - Précisions méthodologiques :
+- Précisions méthodologiques :
 
 - Sources des données : MEN - DEPP.
 
@@ -5154,23 +5112,15 @@ L’école ne peut bien accomplir sa mission que dans un climat de sérénité, 
 <!-- tableau id=p163-t438 pages=163 -->
 (du point de vue du citoyen)
 
-| Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision actualisée | 2009 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| % | - | - | - | - | - |
-| % | 3,4 | 2,4 | 2,5 | 2,5 | 2 |
-| % | 5,4 | 4,6 | 4,4 | 4,4 | 4 |
-| % | 12,3 | 10,9 | 10 | 10 | 7 |
+|  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision actualisée | 2009 Prévision | 2011 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| a : à l’école élémentaire | % | - | - | - | - | - | (*) |
+| b : au collège | % | 3,4 | 2,4 | 2,5 | 2,5 | 2 | 1 |
+| c : au lycée d’enseignement général et technologique | % | 5,4 | 4,6 | 4,4 | 4,4 | 4 | 2,5 |
+| d : au lycée professionnel | % | 12,3 | 10,9 | 10 | 10 | 7 | 5 |
 <!-- /tableau -->
 
-2011 Cible
-
-a : à l’école élémentaire (*)
-
-b : au collège 1 c : au lycée d’enseignement général et
-
-2,5
-
-technologique d : au lycée professionnel 5 Précisions méthodologiques :
+Précisions méthodologiques :
 
 - Source des données : MEN – DEPP.
 
@@ -6987,34 +6937,16 @@ C’est l’un des objectifs majeurs de l’ensemble du programme puisqu’il tr
 <!-- entete-page: PLF 2009 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 139 Enseignement privé du premier et du second degrés 223 -->
 
 <!-- tableau id=p223-t113 pages=223 -->
-| Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision actualisée | 2009 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| % | - | - | - | - | - |
-| % | - | - | - | - | - |
-| % | - | - | - | - | - |
-| % | - | - | - | - | - |
-| % | - | - | - | - | - |
+|  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision actualisée | 2009 Prévision | 2011 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| compétence 4 : "B2i collège" du socle commun | % | - | - | - | - | - | - |
+| compétence 5 : "culture humaniste" du socle commun | % | - | - | - | - | - | - |
+| compétence 6 : "compétence sociale et civique" du socle commun | % | - | - | - | - | - | - |
+| compétence 7 : "autonomie et initiative" du socle commun | % | - | - | - | - | - | - |
+| le socle commun | % | - | - | - | - | - | - |
 <!-- /tableau -->
 
-2011 Cible
-
-compétence 4 : "B2i collège" du socle
-
--
-
-commun compétence 5 : "culture humaniste" du
-
--
-
-socle commun compétence 6 : "compétence sociale et
-
--
-
-civique" du socle commun compétence 7 : "autonomie et initiative" du
-
--
-
-socle commun le socle commun - Précisions méthodologiques
+- Précisions méthodologiques
 
 - Source : MEN - DEPP - Mode de calcul : En cours de réalisation. Une application informatique devra intégrer la saisie des résultats des élèves concernant l’obtention des différentes compétences du socle commun.
 
@@ -7040,41 +6972,21 @@ Précisions méthodologiques :
 <!-- tableau id=p223-t607 pages=223 -->
 (du point de vue du citoyen)
 
-| Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision actualisée | 2009 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| % | 21,7 | - | - | - | 20 |
-| % | 22,5 | - | - | - | - |
-| % | 4,8 | - | - | - | - |
-| % | 15,3 | - | - | - | - |
-| % | 19 | - | - | - | - |
-| % | 20 | - | - | - | - |
-| % | 26,4 | - | - | - | - |
-| % | 25,7 | - | - | - | - |
-| % | 15,1 | - | - | - | - |
-| % | 12,1 | - | - | - | - |
+|  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision actualisée | 2009 Prévision | 2012 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| France | % | 21,7 | - | - | - | 20 | - |
+| Union Européenne | % | 22,5 | - | - | - | - | - |
+| Finlande | % | 4,8 | - | - | - | - | - |
+| Suède | % | 15,3 | - | - | - | - | - |
+| Royaume-Uni | % | 19 | - | - | - | - | - |
+| Allemagne | % | 20 | - | - | - | - | - |
+| Italie | % | 26,4 | - | - | - | - | - |
+| Espagne | % | 25,7 | - | - | - | - | - |
+| Pays-Bas | % | 15,1 | - | - | - | - | - |
+| Irlande | % | 12,1 | - | - | - | - | - |
 <!-- /tableau -->
 
-2012 Cible
-
-France -
-
-Union Européenne -
-
-Finlande -
-
-Suède -
-
-Royaume-Uni -
-
-Allemagne -
-
-Italie -
-
-Espagne -
-
-Pays-Bas -
-
-Irlande - Précisions méthodologiques - Source : MEN-DEPP
+- Précisions méthodologiques - Source : MEN-DEPP
 
 <!-- p. 224 -->
 <!-- entete-page: 224 Enseignement privé du premier et du second degrés Programme n° 139 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2009 -->
@@ -8757,47 +8669,23 @@ Précisions méthodologiques :
 <!-- entete-page: PLF 2009 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 214 Soutien de la politique de l’éducation nationale 267 -->
 
 <!-- tableau id=p267-t113 pages=267 -->
-| Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision actualisée | 2009 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| euro | - | - | - | - | - |
-| euro | 102,7 | 104,2 | 102 | - | - |
-| euro | 126,9 | 142,9 | 120 | 133 | 128 |
-| euro | 150,0 | 176,4 | 140 | - | - |
-| euro | - | - | - | - | - |
-| euro | - | - | - | - | - |
-| euro | 163,0 | 157 | 150 | 155 | 153 |
-| euro | - | - | - | - | - |
-| euro | - | - | - | - | - |
-| euro | - | - | - | - | - |
-| euro | 197,0 | 221,8 | 186 | 210 | 205 |
-| euro | - | - | - | - | - |
+|  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision actualisée | 2009 Prévision | 2010 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| BTS | euro | - | - | - | - | - | - |
+| Coût moyen minimum | euro | 102,7 | 104,2 | 102 | - | - | - |
+| Coût moyen | euro | 126,9 | 142,9 | 120 | 133 | 128 | 125 |
+| Coût moyen maximum | euro | 150,0 | 176,4 | 140 | - | - | - |
+| Concours des professeurs des écoles | euro | - | - | - | - | - | - |
+| Coût moyen minimum | euro | - | - | - | - | - | - |
+| Coût moyen | euro | 163,0 | 157 | 150 | 155 | 153 | 150 |
+| Coût moyen maximum | euro | - | - | - | - | - | - |
+| Concours des personnels du second degré | euro | - | - | - | - | - | - |
+| Coût moyen minimum | euro | - | - | - | - | - | - |
+| Coût moyen | euro | 197,0 | 221,8 | 186 | 210 | 205 | 200 |
+| Coût moyen maximum | euro | - | - | - | - | - | - |
 <!-- /tableau -->
 
-2010 Cible
-
-BTS -
-
-Coût moyen minimum -
-
-Coût moyen 125
-
-Coût moyen maximum -
-
-Concours des professeurs des écoles -
-
-Coût moyen minimum -
-
-Coût moyen 150
-
-Coût moyen maximum -
-
-Concours des personnels du second degré -
-
-Coût moyen minimum -
-
-Coût moyen 200
-
-Coût moyen maximum - Précisions méthodologiques :
+- Précisions méthodologiques :
 
 - Sources des données : DGESCO / SG-DGRH / SG-SAAM / SG-DEPP
 
@@ -11189,23 +11077,15 @@ Cet indicateur reflète une des caractéristiques fortes de l’enseignement agr
 <!-- entete-page: 330 Enseignement technique agricole Programme n° 143 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2009 -->
 
 <!-- tableau id=p330-t113 pages=330 -->
-| Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision actualisée | 2009 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| % | 77,8 | 80,1 | - | 81 | - |
-| % | 82,3 | 81,0 | - | 82 | - |
-| % | 82,4 | 84,4 | - | 86 | - |
-| % | 79,1 | 79,8 | 80.7 | 80,7 | 80,8 |
+|  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision actualisée | 2009 Prévision | 2011 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Bac Pro BTA | % | 77,8 | 80,1 | - | 81 | - | - |
+| BEPA | % | 82,3 | 81,0 | - | 82 | - | - |
+| CAPA | % | 82,4 | 84,4 | - | 86 | - | - |
+| Moyenne pondérée | % | 79,1 | 79,8 | 80.7 | 80,7 | 80,8 | 81 |
 <!-- /tableau -->
 
-2011 Cible
-
-Bac Pro BTA -
-
-BEPA -
-
-CAPA -
-
-Moyenne pondérée 81 Précisions méthodologiques : Sources des données : base nationale de données des examens gérée par la DGER, à laquelle sont rajoutées les données des examens organisés par l’Education nationale (Bac S et quelques Bacs professionnels). Explications sur la construction de l’indicateur : Le taux de réussite aux examens est le rapport entre le nombre d’élèves ayant été admis après l’ensemble des épreuves d’examen et le nombre d’élèves présents aux examens. Les données concernent l’ensemble des candidats (élèves, adultes et apprentis) aux examens par épreuves terminales, avec ou sans contrôle en cours de formation. Elles ne prennent pas en compte les examens par unités capitalisables, relatifs seulement à l’apprentissage et à la formation continue, qui ne sont pas intégrés pour l’instant au logiciel de suivi des examens. Les taux de réussite sont calculés par type de diplôme. Un taux de réussite global est ensuite calculé en faisant la moyenne des taux de réussite à chaque examen, pondérée par la part des présents à chaque examen dans l’ensemble des présents.
+Précisions méthodologiques : Sources des données : base nationale de données des examens gérée par la DGER, à laquelle sont rajoutées les données des examens organisés par l’Education nationale (Bac S et quelques Bacs professionnels). Explications sur la construction de l’indicateur : Le taux de réussite aux examens est le rapport entre le nombre d’élèves ayant été admis après l’ensemble des épreuves d’examen et le nombre d’élèves présents aux examens. Les données concernent l’ensemble des candidats (élèves, adultes et apprentis) aux examens par épreuves terminales, avec ou sans contrôle en cours de formation. Elles ne prennent pas en compte les examens par unités capitalisables, relatifs seulement à l’apprentissage et à la formation continue, qui ne sont pas intégrés pour l’instant au logiciel de suivi des examens. Les taux de réussite sont calculés par type de diplôme. Un taux de réussite global est ensuite calculé en faisant la moyenne des taux de réussite à chaque examen, pondérée par la part des présents à chaque examen dans l’ensemble des présents.
 
 ###### INDICATEUR 1.2 : Taux d’insertion professionnelle
 
@@ -11302,29 +11182,15 @@ Précisions méthodologiques : Sources des données : les informations sont obte
 <!-- tableau id=p333-t156 pages=333 -->
 (du point de vue du contribuable)
 
-| Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision actualisée | 2009 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| % | 10,7 | 11,2 | 10 | 11 | 10,9 |
-| % | 4,4 | 4,5 | - | - | - |
-| % | 2,6 | 2,8 | - | - | - |
-| % | 3,7 | 3,9 | - | - | - |
+|  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision actualisée | 2009 Prévision | 2011 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Pourcentage d’heures devant 10 élèves ou moins (lycées publics) | % | 10,7 | 11,2 | 10 | 11 | 10,9 | 10,7 |
+| dont classes entières | % | 4,4 | 4,5 | - | - | - | - |
+| dont enseignements spécialisés (options ou spécialités) | % | 2,6 | 2,8 | - | - | - | - |
+| dont enseignement dédoublés | % | 3,7 | 3,9 | - | - | - | - |
 <!-- /tableau -->
 
-2011 Cible
-
-Pourcentage d’heures devant 10 élèves ou
-
-10,7
-
-moins (lycées publics)
-
-dont classes entières - dont enseignements spécialisés (options
-
--
-
-ou spécialités)
-
-dont enseignement dédoublés - Précisions méthodologiques : Sources des données : logiciel de gestion des heures d’enseignement à partir des fiches de service des enseignants. Explications sur la construction de l’indicateur : l’enseignement devant 10 élèves et moins peut se dérouler sous trois formes : l’effectif classe entière ; l’effectif qui suit l’enseignement d’une option ou d’une spécialité, lorsqu’une classe est ouverte avec certains cours en tronc commun et d’autres cours où la classe est répartie entre les options et les spécialités ; enfin, les heures de travaux pratiques, la pluridisciplinarité ou les enseignements de mise à niveau, qui doivent se dérouler en petits groupes. Commentaires : l’objectif est de réduire globalement ce taux tout en prenant en compte la nécessité de maintenir certaines spécialités prioritaires. Il s’agit, d’une part, de celles où existent des besoins non satisfaits en main d’œuvre qualifiée, notamment dans les domaines de la production agricole et des industries agroalimentaires. D’autre part, cela concerne également des enseignements situés sur des territoires où il convient de maintenir des possibilités de formation sans imposer des déplacements excessifs aux élèves, en particulier pour des formations de niveau V. Le regroupement de spécialités différentes dans une même classe permet de concilier la nécessité de maintenir ces spécialités à faible effectif avec une diminution de l’indicateur.
+- Précisions méthodologiques : Sources des données : logiciel de gestion des heures d’enseignement à partir des fiches de service des enseignants. Explications sur la construction de l’indicateur : l’enseignement devant 10 élèves et moins peut se dérouler sous trois formes : l’effectif classe entière ; l’effectif qui suit l’enseignement d’une option ou d’une spécialité, lorsqu’une classe est ouverte avec certains cours en tronc commun et d’autres cours où la classe est répartie entre les options et les spécialités ; enfin, les heures de travaux pratiques, la pluridisciplinarité ou les enseignements de mise à niveau, qui doivent se dérouler en petits groupes. Commentaires : l’objectif est de réduire globalement ce taux tout en prenant en compte la nécessité de maintenir certaines spécialités prioritaires. Il s’agit, d’une part, de celles où existent des besoins non satisfaits en main d’œuvre qualifiée, notamment dans les domaines de la production agricole et des industries agroalimentaires. D’autre part, cela concerne également des enseignements situés sur des territoires où il convient de maintenir des possibilités de formation sans imposer des déplacements excessifs aux élèves, en particulier pour des formations de niveau V. Le regroupement de spécialités différentes dans une même classe permet de concilier la nécessité de maintenir ces spécialités à faible effectif avec une diminution de l’indicateur.
 
 <!-- p. 334 -->
 <!-- entete-page: 334 Enseignement technique agricole Programme n° 143 JUSTIFICATION AU PREMIER EURO PLF 2009 -->

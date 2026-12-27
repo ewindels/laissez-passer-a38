@@ -4494,30 +4494,14 @@ Mode de calcul : Le taux d’occupation est calculé selon la formule suivante [
 <!-- tableau id=p133-t148 pages=133 -->
 (du point de vue du citoyen)
 
-| Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision mi 2011 | 2011 Réalisation |
-| --- | --- | --- | --- | --- | --- |
-| nombre | 268 | 528 | 618 | 597 | 597 |
-| nombre | 59 | 59 | 59 | 59 | 59 |
-| nombre | 32 | 32 | 32 | 32 | 32 |
-| nombre | 5 999 | 7 966 | 10 226 | 8 947 | 9503 |
-| % | 5,98 | 7,77 | 6,93 | 7,69 | 7,24 |
+|  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision mi 2011 | 2011 Réalisation | 2013 Cible PAP 2011 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Nombre de places créées en CSL et QSL | nombre | 268 | 528 | 618 | 597 | 597 | 738 |
+| Nombre de places créées en QCP | nombre | 59 | 59 | 59 | 59 | 59 | 648 |
+| Nombre de places créées en CPA | nombre | 32 | 32 | 32 | 32 | 32 | 112 |
+| Nombre total de places créées | nombre | 5 999 | 7 966 | 10 226 | 8 947 | 9503 | 12 941 |
+| Taux de places spécialisées créées /nombre total de places créées | % | 5,98 | 7,77 | 6,93 | 7,69 | 7,24 | 11,58 |
 <!-- /tableau -->
-
-2013 Cible PAP 2011
-
-Nombre de places créées en CSL et QSL 738
-
-Nombre de places créées en QCP 648
-
-Nombre de places créées en CPA 112
-
-Nombre total de places créées 12 941
-
-Taux de places spécialisées créées
-
-11,58
-
-/nombre total de places créées
 
 Commentaires techniques
 

@@ -4076,53 +4076,15 @@ Commentaires techniques : La cible de cet indicateur est désormais atteinte. Il
 <!-- tableau id=p131-t450 pages=131 -->
 (du point de vue de l’usager)
 
-| Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision mi 2007 | 2007 Réalisation |
-| --- | --- | --- | --- | --- | --- |
-| jours | 23 | 17 | 12 | 15 | 17 |
-| jours | 19 | 20 | 12 | 17 | 17 |
-| jours | 17 | 16 | 12 | 14 | 13 |
-| jours | 24 | 23 | 12 | 19 | 21 |
-| jours | 1 | 1 | 1 | 1 | 1 |
-| jours | 1 | 1 | 1 | 1 | 1 |
+|  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision mi 2007 | 2007 Réalisation | 2007 Cible PAP 2007 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Mesures d’investigation civil (délais imputables aux services PJJ) | jours | 23 | 17 | 12 | 15 | 17 | 12 |
+| Mesures d’investigation pénal (délais imputables aux services PJJ) | jours | 19 | 20 | 12 | 17 | 17 | 12 |
+| Mesures de milieu ouvert civil (délais imputables aux services PJJ) | jours | 17 | 16 | 12 | 14 | 13 | 12 |
+| Délais de milieu ouvert pénal (délais imputables aux services PJJ) | jours | 24 | 23 | 12 | 19 | 21 | 12 |
+| Délais de placement civil (délais imputables aux services PJJ) | jours | 1 | 1 | 1 | 1 | 1 | 1 |
+| Délais de placement pénal (délais imputables aux services PJJ) | jours | 1 | 1 | 1 | 1 | 1 | 1 |
 <!-- /tableau -->
-
-2007 Cible PAP 2007
-
-Mesures d’investigation civil (délais
-
-12
-
-imputables aux services PJJ)
-
-Mesures d’investigation pénal (délais
-
-12
-
-imputables aux services PJJ)
-
-Mesures de milieu ouvert civil (délais
-
-12
-
-imputables aux services PJJ)
-
-Délais de milieu ouvert pénal (délais
-
-12
-
-imputables aux services PJJ)
-
-Délais de placement civil (délais
-
-1
-
-imputables aux services PJJ)
-
-Délais de placement pénal (délais
-
-1
-
-imputables aux services PJJ)
 
 Commentaires techniques : L’unité de précision pour la mesure des délais est la journée, c’est pourquoi la moyenne des délais est dorénavant exprimée en journées entières (sans décimales). Les 2 sous indicateurs « délais de placement au civil » et « délais de placement au pénal » seront retirés du PAP 2009 puisque les placements sont réalisés de manière constante dans le délai d’une journée.
 
@@ -4146,25 +4108,11 @@ Commentaires techniques : La mesure de la réalisation 2007 est une donnée prov
 <!-- tableau id=p132-t251 pages=132 -->
 (du point de vue de l’usager)
 
-| Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision mi 2007 | 2007 Réalisation |
-| --- | --- | --- | --- | --- | --- |
-| % | 94 | 94 | 94 | 96 | 97 |
-| % | 65 | 77 | 65 | 80 | 81 |
+|  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision mi 2007 | 2007 Réalisation | 2009 Cible PAP 2007 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Nombre de services de milieu ouvert et investigation (SP) qui comportent, au sein de leurs effectifs réels, au moins une fonction santé (physique ou psychologique) et sociale en support de la fonction éducative / Nombre total de services et établissements de MO et investigations | % | 94 | 94 | 94 | 96 | 97 | 95 |
+| Nombre de services et établissements de placement qui comportent, au sein de leurs effectifs réels, une fonction santé en support de la fonction éducative / Nombre total de services et établissements de placement | % | 65 | 77 | 65 | 80 | 81 | 70 |
 <!-- /tableau -->
-
-2009 Cible PAP 2007
-
-Nombre de services de milieu ouvert et
-
-95
-
-investigation (SP) qui comportent, au sein de leurs effectifs réels, au moins une fonction santé (physique ou psychologique) et sociale en support de la fonction éducative / Nombre total de services et établissements de MO et investigations
-
-Nombre de services et établissements de
-
-70
-
-placement qui comportent, au sein de leurs effectifs réels, une fonction santé en support de la fonction éducative / Nombre total de services et établissements de placement
 
 Commentaires techniques : Dans le PAP 2008, la cible 2009 a été portée à 98 pour les services de milieu ouvert et à 82 pour les services d’hébergement. ANALYSE DES RÉSULTATS
 

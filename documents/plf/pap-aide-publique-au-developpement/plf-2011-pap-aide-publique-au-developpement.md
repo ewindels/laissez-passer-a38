@@ -1707,39 +1707,13 @@ La préservation des Biens publics mondiaux (le climat, la lutte contre les mala
 <!-- tableau id=p069-t148 pages=69 -->
 (du point de vue du contribuable)
 
-| Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision actualisée | 2011 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| % | 86 | 88 | 89 | 89 | 90 |
-| ratio | - | 4,6 | 4,7 | 4,7 | 4,8 |
-| Nombre de mois/homme |  | 172 | 600 | 220 | 230 |
-| Nombre de mois/homme |  | 1026 |  | 1200 | 1250 |
+|  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision actualisée | 2011 Prévision | 2013 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 1. Taux de projets associant des ONG françaises à des partenaires étrangers non gouvernementaux | % | 86 | 88 | 89 | 89 | 90 | 92 |
+| 2. Collectivités locales : effet de levier des financements DGM | ratio | - | 4,6 | 4,7 | 4,7 | 4,8 | 4,9 |
+| 3. Nombre d’experts placés sur financements internationaux | Nombre de mois/homme |  | 172 | 600 | 220 | 230 | 250 |
+| 4. Nombre de jours d’expertise et de formation effectués par CFI au service des opérateurs médias des pays du sud | Nombre de mois/homme |  | 1026 |  | 1200 | 1250 | 1350 |
 <!-- /tableau -->
-
-2013 Cible
-
-\1. Taux de projets associant des ONG
-
-92
-
-françaises à des partenaires étrangers non gouvernementaux
-
-\2. Collectivités locales : effet de levier des
-
-4,9
-
-financements DGM
-
-\3. Nombre d’experts placés sur
-
-250
-
-financements internationaux
-
-\4. Nombre de jours d’expertise et de
-
-1350
-
-formation effectués par CFI au service des opérateurs médias des pays du sud
 
 Précisions méthodologiques
 

@@ -2843,91 +2843,21 @@ Enfin, le troisième ratio indique que 58,2 % des opérations relatives au fonds
 <!-- tableau id=p089-t379 pages=89 -->
 (du point de vue du contribuable)
 
-| Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision mi 2011 | 2011 Réalisation |
-| --- | --- | --- | --- | --- | --- |
-| € | 1092 | 919 | 710 | 710 | 670 |
-| € | 1 060,3 | 1 293 | 689 | 689 | 1 435,6 |
-| € | 1 700,6 | 1 559 | 1105 | 1 105 | 1 370,5 |
-| € | 1 199,9 | 1 152 | 780 | 780 | 1 063,5 |
-| € | 187,2 | 196 | 228 | 228 | 238,2 |
-| € | 615,9 | 581 | 302 | 302 | 299,8 |
-| € | 494,2 | 457 | 442 | 442 | 452,1 |
-| € | 306 | 284 | 278 | 278 | 284,5 |
-| € | 625,4 | 614 | 626 | 626 | 666,5 |
-| € | 754,5 | 754 | 755 | 755 | 758,3 |
-| € | 1742,5 | 1 736 | 1743 | 1743 | 1 466,1 |
-| € | 750,5 | 731 | 751 | 751 | 734 |
+|  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision mi 2011 | 2011 Réalisation | 2013 Cible PAP 2011 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Passeport-mobilité études - Zone Atlantique | € | 1092 | 919 | 710 | 710 | 670 | 710 |
+| Passeport-mobilité études - Zone Océan Indien | € | 1 060,3 | 1 293 | 689 | 689 | 1 435,6 | 689 |
+| Passeport-mobilité études - Zone Pacifique | € | 1 700,6 | 1 559 | 1105 | 1 105 | 1 370,5 | 1105 |
+| Passeport-mobilité études - Total outre-mer | € | 1 199,9 | 1 152 | 780 | 780 | 1 063,5 | 780 |
+| Aide à la continuité territoriale - Zone Atlantique | € | 187,2 | 196 | 228 | 228 | 238,2 | 228 |
+| Aide à la continuité territoriale - Zone Océan Indien | € | 615,9 | 581 | 302 | 302 | 299,8 | 302 |
+| Aide à la continuité territoriale - Zone Pacifique | € | 494,2 | 457 | 442 | 442 | 452,1 | 442 |
+| Aide à la continuité territoriale - Total outre-mer | € | 306 | 284 | 278 | 278 | 284,5 | 278 |
+| Passeport-mobilité formation professionnelle - Zone Atlantique | € | 625,4 | 614 | 626 | 626 | 666,5 | 626 |
+| Passeport-mobilité formation professionnelle - Zone Océan Indien | € | 754,5 | 754 | 755 | 755 | 758,3 | 755 |
+| Passeport-mobilité formation professionnelle - Zone Pacifique | € | 1742,5 | 1 736 | 1743 | 1743 | 1 466,1 | 1743 |
+| Passeport-mobilité formation professionnelle - Total outre-mer | € | 750,5 | 731 | 751 | 751 | 734 | 751 |
 <!-- /tableau -->
-
-2013 Cible PAP 2011
-
-Passeport-mobilité études - Zone
-
-710
-
-Atlantique
-
-Passeport-mobilité études - Zone Océan
-
-689
-
-Indien
-
-Passeport-mobilité études - Zone Pacifique 1105
-
-Passeport-mobilité études - Total outre-
-
-780
-
-mer
-
-Aide à la continuité territoriale - Zone
-
-228
-
-Atlantique
-
-Aide à la continuité territoriale - Zone
-
-302
-
-Océan Indien
-
-Aide à la continuité territoriale - Zone
-
-442
-
-Pacifique
-
-Aide à la continuité territoriale - Total outre-
-
-278
-
-mer
-
-Passeport-mobilité formation
-
-626
-
-professionnelle - Zone Atlantique
-
-Passeport-mobilité formation
-
-755
-
-professionnelle - Zone Océan Indien
-
-Passeport-mobilité formation
-
-1743
-
-professionnelle - Zone Pacifique
-
-Passeport-mobilité formation
-
-751
-
-professionnelle - Total outre-mer
 
 Commentaires techniques
 

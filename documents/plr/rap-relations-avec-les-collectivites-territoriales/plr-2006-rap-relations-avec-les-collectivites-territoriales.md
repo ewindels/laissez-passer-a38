@@ -2780,21 +2780,11 @@ La prévision du rapport entre la population regroupée dans des EPCI à taxe pr
 <!-- tableau id=p110-t288 pages=110 -->
 INDICATEUR 2.1 : Proportion de la population et des communes couvertes par l’intercommunalité
 
-| Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation |
-| --- | --- | --- | --- | --- | --- | --- |
-| % | 86 | 88 | 88 | 89 | 90 | 89,5 |
-| % | 82 | 84 | 84 | 85 | 86 | 84,6 |
+|  | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | 2007 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Proportion de communes couvertes | % | 86 | 88 | 88 | 89 | 90 | 89,5 | 90 |
+| Proportion de la population couverte | % | 82 | 84 | 84 | 85 | 86 | 84,6 | 86 |
 <!-- /tableau -->
-
-2007 Cible
-
-Proportion de communes couvertes
-
-90
-
-Proportion de la population couverte
-
-86
 
 ## ANALYSE DES RÉSULTATS
 

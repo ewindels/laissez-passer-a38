@@ -3315,26 +3315,16 @@ La part de financement de TV5 Monde ne faisant pas appel à la contribution publ
 <!-- tableau id=p111-t430 pages=111 -->
 (du point de vue du contribuable)
 
-| Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| % | 53,9 | 35,2 | n.a (*) | 35,2 | n.a. |
-| % | 35,5 | 35,2 | diminution | 36,5 | n.a. |
-| % | 52,6 | 53,1 | stabilité | 58,3 | n.a. |
-| % | 25,8 | 27,5 | stabilité | 27,7 | stabilité |
-| % | 45,1 | 45,3 |  | 47,2 | augmentation |
+|  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Audiovisuel Extérieur de la France | % | 53,9 | 35,2 | n.a (*) | 35,2 | n.a. | n.a. |
+| France 24 | % | 35,5 | 35,2 | diminution | 36,5 | n.a. | n.a. |
+| RFI | % | 52,6 | 53,1 | stabilité | 58,3 | n.a. | n.a. |
+| TV5 Monde | % | 25,8 | 27,5 | stabilité | 27,7 | stabilité | stabilité |
+| AEF fusionné | % | 45,1 | 45,3 |  | 47,2 | augmentation | stabilité |
 <!-- /tableau -->
 
-2015 Cible
-
-Audiovisuel Extérieur de la France n.a.
-
-France 24 n.a.
-
-RFI n.a.
-
-TV5 Monde stabilité
-
-AEF fusionné stabilité Précisions méthodologiques
+Précisions méthodologiques
 
 (*) dans le cadre du projet de fusion juridique la structure AEF n'a plus de raison d'être en 2012
 

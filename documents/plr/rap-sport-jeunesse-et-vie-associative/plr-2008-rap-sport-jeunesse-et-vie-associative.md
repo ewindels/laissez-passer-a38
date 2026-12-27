@@ -685,32 +685,12 @@ Pour 2008, il a été alloué l’équivalent de 2,06 € de financement de l’
 <!-- tableau id=p025-t154 pages=25 -->
 (du point de vue de l’usager)
 
-| Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision mi 2008 | 2008 Réalisation |
-| --- | --- | --- | --- | --- | --- |
-| % | 3,36 | 3,7 | 3,7 | 3,7 | 3,9 |
-| % | 4,62 | 5,3 | 5,3 | 5,3 | 5,9 |
-| % | 15,48 | 19,3 | 18,5 | 19,5 | 22,8 |
+|  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision mi 2008 | 2008 Réalisation | 2010 Cible PAP 2008 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Moyens financiers consacrés à des actions en direction des personnes handicapées / total des moyens mobilisés | % | 3,36 | 3,7 | 3,7 | 3,7 | 3,9 | 5 |
+| Moyens financiers consacrés à des actions en direction des jeunes filles et des femmes / total des moyens mobilisés | % | 4,62 | 5,3 | 5,3 | 5,3 | 5,9 | 5,5 |
+| Moyens financiers consacrés à des actions en direction des publics socialement défavorisés / total des moyens mobilisés | % | 15,48 | 19,3 | 18,5 | 19,5 | 22,8 | 19,5 |
 <!-- /tableau -->
-
-2010 Cible PAP 2008
-
-Moyens financiers consacrés à des actions
-
-5
-
-en direction des personnes handicapées / total des moyens mobilisés
-
-Moyens financiers consacrés à des actions
-
-5,5
-
-en direction des jeunes filles et des femmes / total des moyens mobilisés
-
-Moyens financiers consacrés à des actions
-
-19,5
-
-en direction des publics socialement défavorisés / total des moyens mobilisés
 
 Commentaires techniques
 

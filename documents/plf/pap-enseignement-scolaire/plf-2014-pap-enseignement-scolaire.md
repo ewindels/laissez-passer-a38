@@ -688,67 +688,17 @@ La refondation de l’École doit en priorité permettre une élévation génér
 <!-- tableau id=p030-t160 pages=30 -->
 (du point de vue du citoyen)
 
-| Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée | 2014 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| % | 77,4 | n.d. | n.d | s.o. | 81,5 |
-| % | 61,7 | n.d. | s.o. | s.o. | 65 |
-| % | 67,2 | n.d. | s.o. | s.o. | 72 |
-| % | 80,2 | s.o. | s.o. | s.o. | 84 |
-| % | 77,8 | s.o. | s.o. | s.o. | 82 |
-| % | 62,5 | n.d. | s.o. | s.o. | 67 |
-| % | 67,7 | n.d. | s.o. | s.o. | 73 |
-| % | 80,6 | s.o. | s.o. | s.o. | 84 |
+|  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée | 2014 Prévision | 2015 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Compétence 1 (maîtrise de la langue française) - total | % | 77,4 | n.d. | n.d | s.o. | 81,5 | s.o. |
+| Compétence 1 (maîtrise de la langue française) - en ECLAIR | % | 61,7 | n.d. | s.o. | s.o. | 65 | s.o. |
+| Compétence 1 (maîtrise de la langue française) - en RRS (Réseaux de réussite scolaire) | % | 67,2 | n.d. | s.o. | s.o. | 72 | s.o. |
+| Compétence 1 (maîtrise de la langue française) - hors EP | % | 80,2 | s.o. | s.o. | s.o. | 84 | s.o. |
+| Compétence 3 (principaux éléments de mathématiques) - total | % | 77,8 | s.o. | s.o. | s.o. | 82 | s.o. |
+| Compétence 3 (principaux éléments de mathématiques) - en ECLAIR | % | 62,5 | n.d. | s.o. | s.o. | 67 | s.o. |
+| Compétence 3 (principaux élements de mathématiques) - en RRS | % | 67,7 | n.d. | s.o. | s.o. | 73 | s.o. |
+| Compétence 3 (principaux éléments de mathématiques) - hors EP | % | 80,6 | s.o. | s.o. | s.o. | 84 | s.o. |
 <!-- /tableau -->
-
-2015 Cible
-
-Compétence 1 (maîtrise de la langue
-
-s.o.
-
-française) - total
-
-Compétence 1 (maîtrise de la langue
-
-s.o.
-
-française) - en ECLAIR
-
-Compétence 1 (maîtrise de la langue
-
-s.o.
-
-française) - en RRS (Réseaux de réussite scolaire)
-
-Compétence 1 (maîtrise de la langue
-
-s.o.
-
-française) - hors EP
-
-Compétence 3 (principaux éléments de
-
-s.o.
-
-mathématiques) - total
-
-Compétence 3 (principaux éléments de
-
-s.o.
-
-mathématiques) - en ECLAIR
-
-Compétence 3 (principaux élements de
-
-s.o.
-
-mathématiques) - en RRS
-
-Compétence 3 (principaux éléments de
-
-s.o.
-
-mathématiques) - hors EP
 
 Précisions méthodologiques
 
@@ -811,27 +761,15 @@ Les hypothèses de progression des résultats des élèves scolarisés en éduca
 <!-- tableau id=p033-t257 pages=33 -->
 (du point de vue du citoyen)
 
-| Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée | 2014 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| % | 12,6 | 12,1 | 10 | 11,5 | 11 |
-| % | 22,1 | 20,4 | s.o | 18 | 16 |
-| % | 18,2 | 17,2 | s.o | 16 | 15 |
-| % | 11,3 | 10,8 | s.o | 10,5 | 10 |
+|  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée | 2014 Prévision | 2015 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Retard à l’entrée en 6ème - total | % | 12,6 | 12,1 | 10 | 11,5 | 11 | 8 |
+| Retard à l’entrée en 6ème - en ECLAIR | % | 22,1 | 20,4 | s.o | 18 | 16 | 14 |
+| Retard à l’entrée en 6ème - en RRS (Réseaux de réussite scolaire) | % | 18,2 | 17,2 | s.o | 16 | 15 | 14 |
+| Retard à l’entrée en 6ième - hors EP | % | 11,3 | 10,8 | s.o | 10,5 | 10 | 7 |
 <!-- /tableau -->
 
-2015 Cible
-
-Retard à l’entrée en 6ème - total 8
-
-Retard à l’entrée en 6ème - en ECLAIR 14
-
-Retard à l’entrée en 6ème - en RRS
-
-14
-
-(Réseaux de réussite scolaire)
-
-Retard à l’entrée en 6ième - hors EP 7 Précisions méthodologiques
+Précisions méthodologiques
 
 Source des données : MEN  - DEPP
 
@@ -2719,53 +2657,15 @@ Les prévisions et la cible de cet indicateur sont étayées par le constat d’
 <!-- tableau id=p088-t160 pages=88 -->
 (du point de vue du citoyen)
 
-| Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée | 2014 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| % | 67,7 | 68,2 | 68,5 | 68,5 | 68,7 |
-| % | 60,8 | n.d. | 62,5 | 62 | 62,5 |
-| % | 63,2 | 62 | 64,5 | 63 | 64 |
-| % | n.d. | n.d. | 56,5 | 56,5 | 56,8 |
-| % | 70,7 | n.d. | 71,5 | 71,5 | 71,7 |
-| % | 63,6 | n.d. | 66 | 64 | 65 |
+|  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée | 2014 Prévision | 2015 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Taux d’accès au diplôme de CAP des élèves de première année de CAP - par la voie scolaire | % | 67,7 | 68,2 | 68,5 | 68,5 | 68,7 | 69 |
+| Taux d’accès au diplôme de CAP des élèves de 1ère année de CAP - par apprentissage | % | 60,8 | n.d. | 62,5 | 62 | 62,5 | 63 |
+| Taux d’accès au baccalauréat professionnel des élèves de seconde professionnelle - par la voie scolaire | % | 63,2 | 62 | 64,5 | 63 | 64 | 65 |
+| Taux d’accès au baccalauréat professionnel des élèves de seconde professionnelle - par apprentissage | % | n.d. | n.d. | 56,5 | 56,5 | 56,8 | 57 |
+| Taux d’accès au BTS des élèves de première année de BTS - par la voie scolaire | % | 70,7 | n.d. | 71,5 | 71,5 | 71,7 | 72 |
+| Taux d’accès au BTS des élèves de première année de BTS - par apprentissage | % | 63,6 | n.d. | 66 | 64 | 65 | 68 |
 <!-- /tableau -->
-
-2015 Cible
-
-Taux d’accès au diplôme de CAP des
-
-69
-
-élèves de première année de CAP - par la voie scolaire
-
-Taux d’accès au diplôme de CAP des
-
-63
-
-élèves de 1ère année de CAP - par apprentissage
-
-Taux d’accès au baccalauréat
-
-65
-
-professionnel des élèves de seconde professionnelle - par la voie scolaire
-
-Taux d’accès au baccalauréat
-
-57
-
-professionnel des élèves de seconde professionnelle - par apprentissage
-
-Taux d’accès au BTS des élèves de
-
-72
-
-première année de BTS - par la voie scolaire
-
-Taux d’accès au BTS des élèves de
-
-68
-
-première année de BTS - par apprentissage
 
 Précisions méthodologiques
 
@@ -3011,26 +2911,14 @@ La prévision actualisée 2013 tient compte de la réalisation 2012 et d’une s
 <!-- tableau id=p095-t663 pages=95 -->
 (du point de vue du citoyen)
 
-| Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée | 2014 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| écart | -58.7 | -61,5 | s.o. | s.o. | s.o. |
-| écart | -50,5 | -51,7 | s.o. | s.o. | s.o. |
-| écart | -43,2 | -42,6 | s.o. | s.o. | s.o. |
-| écart | -27,4 | -27,4 | s.o. | s.o. | s.o. |
-| écart | -16,3 | -13,9 | s.o. | s.o. | s.o. |
+|  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée | 2014 Prévision | 2015 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| a. Non diplômés | écart | -58.7 | -61,5 | s.o. | s.o. | s.o. | s.o. |
+| b. Titulaires du Brevet ou CFG | écart | -50,5 | -51,7 | s.o. | s.o. | s.o. | s.o. |
+| c. Titulaires d’un CAP ou BEP | écart | -43,2 | -42,6 | s.o. | s.o. | s.o. | s.o. |
+| d. Titulaires d’un Bac Pro | écart | -27,4 | -27,4 | s.o. | s.o. | s.o. | s.o. |
+| e. Titulaires d’un BTS | écart | -16,3 | -13,9 | s.o. | s.o. | s.o. | s.o. |
 <!-- /tableau -->
-
-2015 Cible
-
-a. Non diplômés s.o.
-
-b. Titulaires du Brevet ou CFG s.o.
-
-c. Titulaires d’un CAP ou BEP s.o.
-
-d. Titulaires d’un Bac Pro s.o.
-
-e. Titulaires d’un BTS s.o.
 
 <!-- p. 96 -->
 <!-- entete-page: 96 Enseignement scolaire public du second degré Programme n° 141 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2014 -->
@@ -5296,47 +5184,19 @@ La prévision 2013 et la cible 2015 du sous-indicateur « bilan de santé » pou
 <!-- tableau id=p158-t148 pages=158 -->
 (du point de vue du citoyen)
 
-| Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée | 2014 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| % | 83,6 | 81,5 | 85 | 81,5 | 84 |
-| % | 69,6 | 63,7 | 71 | 63,7 | 70 |
-| % | 16,3 | 15,3 | 17 | 15,3 | 16 |
-| % | 21,5 | 15,3 | 20 | 15,3 | 12 |
-| % | 30,9 | 31,3 | 28 | 31,3 | 28 |
-| % | 52,2 | 48,8 | 45 | 48,8 | 45 |
+|  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée | 2014 Prévision | 2015 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 2.2.1 - Proportion d’élèves déclarant un niveau élevé de satisfaction globale de vie (supérieur à 6 sur 10, échelle de Cantril) |  |  |  |  |  |  |  |
+| a) élèves ne se déclarant pas porteurs de handicap | % | 83,6 | 81,5 | 85 | 81,5 | 84 | 84 |
+| b) élèves se déclarant handicapés | % | 69,6 | 63,7 | 71 | 63,7 | 70 | 70 |
+| 2.2.2 - Proportion d’élèves déclarant aimer beaucoup leur collège | % | 16,3 | 15,3 | 17 | 15,3 | 16 | 16 |
+| 2.2.3 - Proportion d’élèves qui trouvent les exigences scolaires excessives | % | 21,5 | 15,3 | 20 | 15,3 | 12 | 12 |
+| 2.2.4 - Proportion d’élèves déclarant avoir été brimé au collège au cours des deux derniers mois |  |  |  |  |  |  |  |
+| a) élèves ne se déclarant pas porteurs de handicap | % | 30,9 | 31,3 | 28 | 31,3 | 28 | 28 |
+| b) élèves se déclarant handicapés | % | 52,2 | 48,8 | 45 | 48,8 | 45 | 45 |
 <!-- /tableau -->
 
-2015 Cible
-
-##### 2.2.1 - Proportion d’élèves déclarant un
-
-niveau élevé de satisfaction globale de vie (supérieur à 6 sur 10, échelle de Cantril)
-
-a) élèves ne se déclarant pas porteurs de
-
-84
-
-handicap b) élèves se déclarant handicapés 70
-
-##### 2.2.2 - Proportion d’élèves déclarant aimer
-
-16
-
-beaucoup leur collège
-
-##### 2.2.3 - Proportion d’élèves qui trouvent les
-
-12
-
-exigences scolaires excessives
-
-##### 2.2.4 - Proportion d’élèves déclarant avoir été brimé au collège au cours des deux derniers mois
-
-a) élèves ne se déclarant pas porteurs de
-
-28
-
-handicap b) élèves se déclarant handicapés 45 Précisions méthodologiques
+Précisions méthodologiques
 
 Source des données : enquête internationale quadriennale Health Behaviour in School-aged children – HBSC – La santé des élèves de 11 à 15 ans (Organisation mondiale de la santé) réalisée tous les 4 ans et pour la France depuis 2002.
 
@@ -6872,25 +6732,11 @@ La mesure de la performance de l’objectif 2 s’effectue sur la base de dix in
 <!-- tableau id=p201-t160 pages=201 -->
 (du point de vue du citoyen)
 
-| Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée | 2014 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| % | 88,9 (± 2,9) | 88,4 (± 2,6) | 91 | 88 | 90,5 |
-| % | 99,4 | 86,6 (± 3,4) | 81 | 83 | 84 |
+|  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée | 2014 Prévision | 2015 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Compétence 1 (maîtrise de la langue française) | % | 88,9 (± 2,9) | 88,4 (± 2,6) | 91 | 88 | 90,5 | 93 |
+| Compétence 3 (principaux éléments de mathématiques et culture scientifique et technologique) | % | 99,4 | 86,6 (± 3,4) | 81 | 83 | 84 | 85 |
 <!-- /tableau -->
-
-2015 Cible
-
-Compétence 1 (maîtrise de la langue
-
-93
-
-française)
-
-Compétence 3 (principaux éléments de
-
-85
-
-mathématiques et culture scientifique et technologique)
 
 Précisions méthodologiques
 
@@ -7370,67 +7216,17 @@ L’indicateur 4.1 (Évolution de la scolarisation des élèves handicapés dans
 <!-- tableau id=p213-t347 pages=213 -->
 (du point de vue du citoyen)
 
-| Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée | 2014 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| % | 90,4 | 88,9 | 92 | 90,6 | 92,3 |
-| Nombre | 2 812 | 2 965 | s.o | s.o | s.o |
-| % | 1,5 | 1,5 | s.o | s.o | s.o |
-| % | 92,7 | 89,7 | 94 | 91,5 | 93,2 |
-| Nombre | 2 472 | 2 876 | s.o | s.o | s.o |
-| % | 1,4 | 1,6 | s.o | s.o | s.o |
-| % | 0,5 | 0,6 | s.o | s.o | s.o |
-| % | 1,2 | 1,3 | s.o | s.o | s.o |
+|  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée | 2014 Prévision | 2015 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 1. 1er degré - Taux de couverture des notifications d’affectation en CLIS | % | 90,4 | 88,9 | 92 | 90,6 | 92,3 | 94 |
+| 2. 1er degré - Pour information : Nombre de notifications d’affectation en CLIS | Nombre | 2 812 | 2 965 | s.o | s.o | s.o | s.o |
+| 3. 1er degré - Pour information : Proportion d’élèves handicapés parmi les élèves de l’école primaire | % | 1,5 | 1,5 | s.o | s.o | s.o | s.o |
+| 4. 2nd degré - Taux de couverture des notifications d’affectation en ULIS | % | 92,7 | 89,7 | 94 | 91,5 | 93,2 | 95 |
+| 5. 2nd degré – Pour information : Nombre de notifications d’affectation en ULIS | Nombre | 2 472 | 2 876 | s.o | s.o | s.o | s.o |
+| 6. 2nd degré - Pour information : Proportion d’élèves handicapés parmi les élèves de collège | % | 1,4 | 1,6 | s.o | s.o | s.o | s.o |
+| 7. 2nd degré - Pour information : Proportion d’élèves handicapés parmi les élèves de LEGT | % | 0,5 | 0,6 | s.o | s.o | s.o | s.o |
+| 8. 2nd degré - Pour information : Proportion d’élèves handicapés parmi les élèves de LP | % | 1,2 | 1,3 | s.o | s.o | s.o | s.o |
 <!-- /tableau -->
-
-2015 Cible
-
-\1. 1er degré - Taux de couverture des
-
-94
-
-notifications d’affectation en CLIS
-
-\2. 1er degré - Pour information : Nombre
-
-s.o
-
-de notifications d’affectation en CLIS
-
-\3. 1er degré - Pour information : Proportion
-
-s.o
-
-d’élèves handicapés parmi les élèves de l’école primaire
-
-\4. 2nd degré - Taux de couverture des
-
-95
-
-notifications d’affectation en ULIS
-
-\5. 2nd degré – Pour information : Nombre
-
-s.o
-
-de notifications d’affectation en ULIS
-
-\6. 2nd degré - Pour information :
-
-s.o
-
-Proportion d’élèves handicapés parmi les élèves de collège
-
-\7. 2nd degré - Pour information :
-
-s.o
-
-Proportion d’élèves handicapés parmi les élèves de LEGT
-
-\8. 2nd degré - Pour information :
-
-s.o
-
-Proportion d’élèves handicapés parmi les élèves de LP
 
 Précisions méthodologiques
 
@@ -9305,39 +9101,13 @@ Cet objectif vise à rendre compte de l’efficience de la gestion des fonctions
 <!-- tableau id=p266-t148 pages=266 -->
 (du point de vue du contribuable)
 
-| Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée | 2014 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| euro | 1 248 | 1 169 | n.d. | 1 101 | 1 038 |
-| euro | 2 417 | 1 844 | n.d. | 1 689 | 1 547 |
-| euro | 1 139 | 1 106 | n.d. | 1 047 | 991 |
-| euro | 876 | 884 | n.d. | 874 | 839 |
+|  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée | 2014 Prévision | 2015 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Fonctionnement courant : moyenne nationale | euro | 1 248 | 1 169 | n.d. | 1 101 | 1 038 | < 1 000 |
+| Fonctionnement courant : administration centrale | euro | 2 417 | 1 844 | n.d. | 1 689 | 1 547 | < 1 450 |
+| Fonctionnement courant : services déconcentrés | euro | 1 139 | 1 106 | n.d. | 1 047 | 991 | < 950 |
+| Fonctionnement immobilier : moyenne nationale | euro | 876 | 884 | n.d. | 874 | 839 | < 820 |
 <!-- /tableau -->
-
-2015 Cible
-
-Fonctionnement courant : moyenne
-
-< 1 000
-
-nationale
-
-Fonctionnement courant : administration
-
-< 1 450
-
-centrale
-
-Fonctionnement courant : services
-
-< 950
-
-déconcentrés
-
-Fonctionnement immobilier : moyenne
-
-< 820
-
-nationale
 
 Précisions méthodologiques
 
@@ -9447,59 +9217,19 @@ S’agissant des dépenses liées aux travaux structurants, elles sont revues à
 <!-- tableau id=p269-t148 pages=269 -->
 (du point de vue du contribuable)
 
-| Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée | 2014 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| Nb | 3 | 3 | 3 | 3 | 3 |
-| % | 66 | 66 | 66 | 66 | 66 |
-| % | 33 | 33 | 33 | 66 | 66 |
-| M€ | 39,8 | 119,8 | 120,0 | 126,5 | 126,5 |
-| Nb | 7 | 7 | 5 | 5 | 5 |
-| % | 71 | 86 | 60 | 80 | 80 |
-| % | 29 | 29 | 20 | 40 | 40 |
-| M€ | 16 | 15,3 | 9,3 | 13,9 | 13,9 |
+|  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée | 2014 Prévision | 2015 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Informatique : nombre de projets (coût initial>10M€) | Nb | 3 | 3 | 3 | 3 | 3 | 3 |
+| Informatique : proportion des projets en retard (retard> 6 mois) | % | 66 | 66 | 66 | 66 | 66 | 66 |
+| Informatique : proportion de projets en dépassement (dépassement de coût>5%) | % | 33 | 33 | 33 | 66 | 66 | 33 |
+| Informatique : dépassement de coût cumulé | M€ | 39,8 | 119,8 | 120,0 | 126,5 | 126,5 | 120,0 |
+| Immobilier : nombre de projets structurants | Nb | 7 | 7 | 5 | 5 | 5 | 5 |
+| Immobilier : proportion des projets en retard (retard>6 mois) | % | 71 | 86 | 60 | 80 | 80 | 60 |
+| Immobilier : proportion de projets en dépassement (dépassement de coût>5%) | % | 29 | 29 | 20 | 40 | 40 | 20 |
+| Immobilier : dépassement de coût cumulé | M€ | 16 | 15,3 | 9,3 | 13,9 | 13,9 | 9,3 |
 <!-- /tableau -->
 
-2015 Cible
-
-Informatique : nombre de projets (coût
-
-3
-
-initial>10M€)
-
-Informatique : proportion des projets en
-
-66
-
-retard (retard> 6 mois)
-
-Informatique : proportion de projets en
-
-33
-
-dépassement (dépassement de coût>5%)
-
-Informatique : dépassement de coût
-
-120,0
-
-cumulé
-
-Immobilier : nombre de projets structurants 5
-
-Immobilier : proportion des projets en
-
-60
-
-retard (retard>6 mois)
-
-Immobilier : proportion de projets en
-
-20
-
-dépassement (dépassement de coût>5%)
-
-Immobilier : dépassement de coût cumulé 9,3 Précisions méthodologiques
+Précisions méthodologiques
 
 Source des données : SG-Directions MOA/STSI, SG – SAAM
 

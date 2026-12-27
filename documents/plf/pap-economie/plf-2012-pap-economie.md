@@ -6928,73 +6928,21 @@ La sincérité de la loi de finances implique que la qualité des prévisions fo
 <!-- tableau id=p202-t442 pages=202 -->
 (du point de vue du citoyen)
 
-| Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision actualisée | 2012 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| % | -2,6 | 1,5 | INSEE 05/2012 | INSEE 05/2012 | INSEE 05/2012 |
-| % | 1,0 (RESF 2009, 10/2008) | 0,75 (RESF 2010 10/2009) | 2 % | 2,0 (Programme de stabilité 2011-2014, 04/2011) | RESF 2012 |
-| Points | 3,6 | 0,75 | ND | ND | ND |
-| › % | 0,8 (RESF 2009, 10/2008) | 1,2 (RESF 2010, 10/2009) | RESF 2011 | NA | RESF 2012 |
-| Points | 3,4 | 0,45 | ND | NA | ND |
-| % | 0,1 | 1,5 | INSEE 01/2012 | INSEE 01/2012 | INSEE 01/2013 |
-| % | 2,0 (RESF 2009, 10/2008) | 1,2 (RESF 2010, 10/2009) | RESF 2011 | 1,8 (Programme de stabilité 2011-2014, 04/2011) | RESF 2012 |
-| Points | 1,9 | - 0,3 | ND | ND | ND |
-| › % | 2,1 (RESF 2009, 10/2008) | 1,2 (RESF 2010, 10/2009) | RESF 2011 | NA | RESF 2012 |
-| Points | 2,0 | - 0,3 | ND | NA | ND |
+|  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision actualisée | 2012 Prévision | 2013 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Croissance du PIB |  |  |  |  |  |  |  |
+| Réalisation | % | -2,6 | 1,5 | INSEE 05/2012 | INSEE 05/2012 | INSEE 05/2012 | ND |
+| Prévision de croissance du Gouvernement | % | 1,0 (RESF 2009, 10/2008) | 0,75 (RESF 2010 10/2009) | 2 % | 2,0 (Programme de stabilité 2011-2014, 04/2011) | RESF 2012 | ND |
+| Ecart prévision de croissance du Gouvernement / réalisation | Points | 3,6 | 0,75 | ND | ND | ND | ND |
+| Prévision de croissance des instituts de conjoncture | % | 0,8 (RESF 2009, 10/2008) | 1,2 (RESF 2010, 10/2009) | RESF 2011 | NA | RESF 2012 | ND |
+| Ecart prévisions de croissance des instituts de conjoncture / réalisation | Points | 3,4 | 0,45 | ND | NA | ND | ND |
+| Inflation |  |  |  |  |  |  |  |
+| Réalisation | % | 0,1 | 1,5 | INSEE 01/2012 | INSEE 01/2012 | INSEE 01/2013 | ND |
+| Prévision d’inflation du Gouvernement | % | 2,0 (RESF 2009, 10/2008) | 1,2 (RESF 2010, 10/2009) | RESF 2011 | 1,8 (Programme de stabilité 2011-2014, 04/2011) | RESF 2012 | ND |
+| Ecart prévision d’inflation du Gouvernement / réalisation | Points | 1,9 | - 0,3 | ND | ND | ND | ND |
+| Prévision d’inflation des instituts de conjoncture | % | 2,1 (RESF 2009, 10/2008) | 1,2 (RESF 2010, 10/2009) | RESF 2011 | NA | RESF 2012 | ND |
+| Ecart prévisions d’inflation des instituts de conjoncture / réalisation | Points | 2,0 | - 0,3 | ND | NA | ND | ND |
 <!-- /tableau -->
-
-2013 Cible
-
-Croissance du PIB
-
-Réalisation ND
-
-Prévision de croissance du Gouvernement
-
-ND
-
-Ecart prévision de croissance du
-
-ND
-
-Gouvernement / réalisation
-
-Prévision de croissance des instituts de
-
-ND
-
-conjoncture
-
-Ecart prévisions de croissance des instituts
-
-ND
-
-de conjoncture / réalisation
-
-Inflation
-
-Réalisation ND
-
-Prévision d’inflation du Gouvernement
-
-ND
-
-Ecart prévision d’inflation du
-
-ND
-
-Gouvernement / réalisation
-
-Prévision d’inflation des instituts de
-
-ND
-
-conjoncture
-
-Ecart prévisions d’inflation des instituts de
-
-ND
-
-conjoncture / réalisation
 
 <!-- p. 203 -->
 <!-- entete-page: PLF 2012 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 305 Stratégie économique et fiscale 203 -->

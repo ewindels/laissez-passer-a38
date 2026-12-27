@@ -823,46 +823,14 @@ L’objectif n° 6 permet, avec l’indicateur « Capacité opérationnelle des 
 
 indicateur de la mission
 
-| Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision actualisée | 2012 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| notation sur 20 | nd | 13 |  | 13 | 14 |
-| notation sur 20 | nd | 13 |  | 13 | 14 |
-| notation sur 20 | nd | 13 |  | 14 | 15 |
-| notation sur 20 | nd | 13 |  | 13 | 14 |
-| notation sur 20 | nd | nd |  | 12 | 13 |
+|  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision actualisée | 2012 Prévision | 2013 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Capacité opérationnelle des moyens nationaux | notation sur 20 | nd | 13 |  | 13 | 14 | 15 |
+| Capacité opérationnelle des avions de la Sécurité Civile | notation sur 20 | nd | 13 |  | 13 | 14 | 15 |
+| Capacité opérationnelle des hélicoptères de la Sécurité Civile | notation sur 20 | nd | 13 |  | 14 | 15 | 16 |
+| Capacité opérationnelle des Unités d’Instruction et d’Intervention de la Sécurité Civile (UIISC) | notation sur 20 | nd | 13 |  | 13 | 14 | 15 |
+| Capacité opérationnelle du service du déminage | notation sur 20 | nd | nd |  | 12 | 13 | 14 |
 <!-- /tableau -->
-
-2013 Cible
-
-Capacité opérationnelle des moyens
-
-15
-
-nationaux
-
-Capacité opérationnelle des avions de la
-
-15
-
-Sécurité Civile
-
-Capacité opérationnelle des hélicoptères
-
-16
-
-de la Sécurité Civile
-
-Capacité opérationnelle des Unités
-
-15
-
-d’Instruction et d’Intervention de la Sécurité Civile (UIISC)
-
-Capacité opérationnelle du service du
-
-14
-
-déminage
 
 Précisions méthodologiques
 
@@ -2070,25 +2038,11 @@ Compte tenu de l’importance du paramètre « anticipation » dans le cadre de 
 
 indicateur de la mission
 
-| Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision actualisée | 2012 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| ratio | 14,4 | 22,2 | 10 | 10 | 10 |
-| % | 92,5 % | 93,6 % | 96 % | 96 % | 96 % |
+|  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision actualisée | 2012 Prévision | 2013 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Nombre d’hectares brûlés en fonction de l’intensité de l’aléa climatique pendant la campagne "saison feux" | ratio | 14,4 | 22,2 | 10 | 10 | 10 | 10 |
+| Pourcentage des incendies ne dépassant pas 5 hectares | % | 92,5 % | 93,6 % | 96 % | 96 % | 96 % | 96 % |
 <!-- /tableau -->
-
-2013 Cible
-
-Nombre d’hectares brûlés en fonction de
-
-10
-
-l’intensité de l’aléa climatique pendant la campagne "saison feux"
-
-Pourcentage des incendies ne dépassant
-
-96 %
-
-pas 5 hectares
 
 Précisions méthodologiques
 

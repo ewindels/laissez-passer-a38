@@ -2599,14 +2599,14 @@ Il s'agit de satisfaire, dans une dimension politique et stratégique, aux oblig
 <!-- tableau id=p066-t107 pages=66 -->
 Indicateur n° 1 : Niveau de certification selon les critères de l’Union Européenne d’un poste de commandement interalliés et interarmées, et capacités de ce dernier
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| % | ND | ND | ND | 79 | 96 | 100 |
-| % | ND | ND | ND | 36 | 80 | 100 |
-| % | ND | ND | ND | ND | ND | ND |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Personnel de l’OHQ identifié | % | ND | ND | ND | 79 | 96 | 100 |
+| Personnel formé selon les critères de l’UE | % | ND | ND | ND | 36 | 80 | 100 |
+| Personnel formé - critères satisfaits (en attente de l’édition des critères par l’UE) | % | ND | ND | ND | ND | ND | ND |
 <!-- /tableau -->
 
-Personnel de l’OHQ identifié Personnel formé selon les critères de l’UE Personnel formé - critères satisfaits (en attente de l’édition des critères par l’UE) Cet indicateur, a vocation, dans un premier temps, à rendre compte de la montée en puissance de la capacité de commandement stratégique de la France au profit de l’Union européenne, à travers la réalisation de l’une des facettes de l’opération « pôle stratégique Paris ». Les travaux de mise à hauteur de l’infrastructure et des moyens de communication ont été réalisés dans le courant de l’année 2005 sur le site du Mont Valérien. L’Operation Headquarters (OHQ), est un état-major multinational destiné à conduire, au niveau « stratégique », une opération de l’Union européenne. Non permanent, il est activé sur décision du conseil de l’Union européenne. Il s’adosse, pour sa partie nationale, au Centre de Planification et de Conduite des Opérations (CPCO) dont il prélève une partie des membres en cas d’activation. Le taux d’identification des membres et de leur formation selon les règles de l’Union européenne, décrite dans le premier sous-indicateur « personnel », permet d’évaluer la capacité à assurer le commandement au niveau requis. Les critères de certification, en cours d’élaboration par l’Union européenne, doivent venir compléter les instruments d’évaluation de cette capacité. Le troisième sous-indicateur traduira le pourcentage de ces critères satisfaits par la France.
+Cet indicateur, a vocation, dans un premier temps, à rendre compte de la montée en puissance de la capacité de commandement stratégique de la France au profit de l’Union européenne, à travers la réalisation de l’une des facettes de l’opération « pôle stratégique Paris ». Les travaux de mise à hauteur de l’infrastructure et des moyens de communication ont été réalisés dans le courant de l’année 2005 sur le site du Mont Valérien. L’Operation Headquarters (OHQ), est un état-major multinational destiné à conduire, au niveau « stratégique », une opération de l’Union européenne. Non permanent, il est activé sur décision du conseil de l’Union européenne. Il s’adosse, pour sa partie nationale, au Centre de Planification et de Conduite des Opérations (CPCO) dont il prélève une partie des membres en cas d’activation. Le taux d’identification des membres et de leur formation selon les règles de l’Union européenne, décrite dans le premier sous-indicateur « personnel », permet d’évaluer la capacité à assurer le commandement au niveau requis. Les critères de certification, en cours d’élaboration par l’Union européenne, doivent venir compléter les instruments d’évaluation de cette capacité. Le troisième sous-indicateur traduira le pourcentage de ces critères satisfaits par la France.
 
 D’autres pays de l’Union européenne ont déclaré avoir une capacité de commandement stratégique au profit de l’Union : le Royaume Uni, l’Allemagne, l’Italie et la Grèce.
 
@@ -2627,14 +2627,14 @@ En ce qui concerne le troisième sous-indicateur, les valeurs seront renseignée
 <!-- tableau id=p066-t571 pages=66 -->
 Indicateur n° 2 : Niveau de certification par l’OTAN des postes de commandements projetables (terre, air, mer), et capacités de ces derniers
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| % | ND | ND | 26 | 35 | 60 | 95 |
-| % | ND | ND | 62 | 95 | 96 | 97 |
-| % | ND | ND | 55 | 95 | 96 | 97 |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Terre | % | ND | ND | 26 | 35 | 60 | 95 |
+| Mer | % | ND | ND | 62 | 95 | 96 | 97 |
+| Air | % | ND | ND | 55 | 95 | 96 | 97 |
 <!-- /tableau -->
 
-Terre Mer Air Conformément à ses engagements, la France développe des postes de commandement capables d’être déployés lors d'opérations extérieures sous l'égide de l'OTAN. Ces états-majors doivent répondre à des critères techniques, opérationnels, administratifs et financiers, imposés et contrôlés par l’OTAN. Le processus abouti à une certification  fondée sur le niveau de satisfaction de ces critères.
+Conformément à ses engagements, la France développe des postes de commandement capables d’être déployés lors d'opérations extérieures sous l'égide de l'OTAN. Ces états-majors doivent répondre à des critères techniques, opérationnels, administratifs et financiers, imposés et contrôlés par l’OTAN. Le processus abouti à une certification  fondée sur le niveau de satisfaction de ces critères.
 
 Les trois armées définissent leurs infrastructures respectives et les dotent en équipements ; ils élaborent l'organisation et les procédures de mise en œuvre ; ils conduisent la formation du personnel, dont une partie provient des armées alliées ; enfin, ils entraînent le poste de commandement à sa mission à travers des exercices qualifiants.
 
@@ -2665,17 +2665,12 @@ La projection des forces et l’action extérieure ont structuré la conception 
 <!-- tableau id=p067-t384 pages=67 -->
 Indicateur n° 1 : Niveau de réalisation par l’armée de terre de son contrat opérationnel en matière d’intervention extérieure
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible › 100 = 5000 |
-| --- | --- | --- | --- | --- | --- | --- |
-| % | ND | ND | 100 | 100 | 100 | hommes |
-|  |  |  |  |  |  | 100 = 5000 hommes [dispositif Guépard (2) |
-| % | ND | ND | 100 | 100 | 100 | complet] |
-| % | ND | ND | 72 | 77 | 85 | 100 = 30000 hommes (3) |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 › cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Renfort des forces de présence et de souveraineté | % | ND | ND | 100 | 100 | 100 | 100 = 5000 hommes |
+| Capacité de réaction immédiate [2000 hommes en alerte à 72 h - complément à une brigade (1) (entre 24h et 15 jours)] | % | ND | ND | 100 | 100 | 100 | 100 = 5000 hommes [dispositif Guépard (2) complet] |
+| Capacité de réaction "à temps" (30 jours) | % | ND | ND | 72 | 77 | 85 | 100 = 30000 hommes (3) |
 <!-- /tableau -->
-
-Renfort des forces de présence et de souveraineté Capacité de réaction immédiate [2000 hommes en alerte à 72 h - complément à une brigade (1) (entre 24h et 15 jours)]
-
-Capacité de réaction "à temps" (30 jours)
 
 (1) dans le cadre de l’OTAN et des pays occidentaux, une brigade est une force de 4 000 à 5 000 hommes comportant un ensemble complet de capacités : commandement, forces légères, forces blindées, appuis, logistique, etc. (2) le dispositif Guépard, armé en permanence par les forces projetables, est articulé en 4 modules comprenant un éventail significatif de capacités légères et blindées mis en alerte à des délais allant de 24h à 15 jours. Si tout ou partie du Guépard est projeté, le dispositif complet est immédiatement reconstitué en métropole. (3) soit l’équivalent de 4 brigades et des renforcements allant jusqu’à la capacité de commandement de deux divisions et  d’un corps d’armée.
 
@@ -2712,15 +2707,15 @@ Le résultat présenté est une moyenne sur l’année qui permet de traduire le
 <!-- tableau id=p068-t361 pages=68 -->
 Indicateur n° 2 : Niveau de réalisation par la marine de son contrat opérationnel en matière d’intervention extérieure
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| % | ND | ND | 100 | 70 | 100 | 100 |
-| % | ND | ND | 92 | 100 | 100 | 100 |
-| % | ND | ND | 100 | 100 | 100 | 100 |
-| % | ND | ND | ND | 99 | 100 | 100 |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Groupe aéronaval (GAN) | % | ND | ND | 100 | 70 | 100 | 100 |
+| Groupe amphibie (GA) | % | ND | ND | 92 | 100 | 100 | 100 |
+| Groupe d’action maritime (GAM) | % | ND | ND | 100 | 100 | 100 | 100 |
+| Autres capacités d’intervention extérieure | % | ND | ND | ND | 99 | 100 | 100 |
 <!-- /tableau -->
 
-Groupe aéronaval (GAN) Groupe amphibie (GA) Groupe d’action maritime (GAM) Autres capacités d’intervention extérieure Cet indicateur, exprimé en pourcentage, traduit par quatre sous indicateurs les taux de satisfaction des contrats fixés en matière de forces navales dédiées à la projection :
+Cet indicateur, exprimé en pourcentage, traduit par quatre sous indicateurs les taux de satisfaction des contrats fixés en matière de forces navales dédiées à la projection :
 
 - groupe aéronaval
 
@@ -2749,14 +2744,14 @@ Pour le groupe aéronaval, ce résultat est pondéré par le taux de disponibili
 <!-- tableau id=p069-t097 pages=69 -->
 Indicateur n° 3 : Niveau de réalisation par l’armée de l’air de son contrat opérationnel en matière d’intervention extérieure
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| % | ND | ND | 86 | 100 | 100 | 100 |
-| % | ND | ND | 40 | 40 | 40 | 60 |
-| % | ND | ND | 86 | 100 | 100 | 100 |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Chasse | % | ND | ND | 86 | 100 | 100 | 100 |
+| Transport | % | ND | ND | 40 | 40 | 40 | 60 |
+| Soutien | % | ND | ND | 86 | 100 | 100 | 100 |
 <!-- /tableau -->
 
-Chasse Transport Soutien L’indicateur permet d’apprécier sur l’année écoulée la capacité de l’armée de l’air à honorer le contrat de projection des moyens aériens correspondant à un scénario « Force de réaction immédiate (FRI) », la posture permanente de sûreté (PPS) et l’entraînement des forces.
+L’indicateur permet d’apprécier sur l’année écoulée la capacité de l’armée de l’air à honorer le contrat de projection des moyens aériens correspondant à un scénario « Force de réaction immédiate (FRI) », la posture permanente de sûreté (PPS) et l’entraînement des forces.
 
 ###### Précisions méthodologiques :
 
@@ -2783,13 +2778,13 @@ Un objectif seuil de disponibilité technique des aéronefs permet d'assurer les
 <!-- tableau id=p069-t540 pages=69 -->
 Indicateur n° 4 : Niveau de réalisation, par le service de santé des armées (SSA), des capacités de soutien nécessaires aux contrats opérationnels
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| % | ND | ND | 69 | 77 | 85 | 100 |
-| % | ND | ND | 33 | 67 | 100 | 100 |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Nombre d’équipes médico-techniques opérationnelles/ nombre d’équipe médico-techniques fixé pour la réalisation du contrat opérationnel | % | ND | ND | 69 | 77 | 85 | 100 |
+| Nombre de formations sanitaires de campagne opérationnelle/ nombre de formations sanitaires de campagne fixé pour la réalisation du contrat opérationnel | % | ND | ND | 33 | 67 | 100 | 100 |
 <!-- /tableau -->
 
-Nombre d’équipes médico-techniques opérationnelles/ nombre d’équipe médico-techniques fixé pour la réalisation du contrat opérationnel Nombre de formations sanitaires de campagne opérationnelle/ nombre de formations sanitaires de campagne fixé pour la réalisation du contrat opérationnel Cet indicateur lié aux contrats opérationnels, permet de mesurer l’effort entrepris par le Service de santé des armées pour atteindre son objectif opérationnel en améliorant ses processus tant en termes de recrutement, de formation que de rationalisation des structures, afin de dégager des ressources pour sa contribution aux contrats opérationnels des forces.
+Cet indicateur lié aux contrats opérationnels, permet de mesurer l’effort entrepris par le Service de santé des armées pour atteindre son objectif opérationnel en améliorant ses processus tant en termes de recrutement, de formation que de rationalisation des structures, afin de dégager des ressources pour sa contribution aux contrats opérationnels des forces.
 
 L’indicateur donne l’état des possibilités de projection du SSA en évaluant respectivement ses capacités dans les domaines clefs des équipes médico-chirurgicales et des formations sanitaires de campagne.
 
@@ -2818,13 +2813,11 @@ La protection sur le territoire et dans les approches aéromaritimes concerne la
 <!-- tableau id=p070-t328 pages=70 -->
 Indicateur n° 1 : Niveau de réalisation par l’armée de terre de son contrat opérationnel en matière de protection
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| % | ND | ND | 100 | 100 | 100 | 100 |
-| Nombre d’hommes | ND | ND | 19 960 | ND | ND | ND |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Protection du territoire : taux de satisfaction | % | ND | ND | 100 | 100 | 100 | 100 |
+| Protection du territoire : charge annuelle | Nombre d’hommes | ND | ND | 19 960 | ND | ND | ND |
 <!-- /tableau -->
-
-Protection du territoire : taux de satisfaction Protection du territoire : charge annuelle
 
 ###### En armant des dispositifs particuliers en métropole et outre-mer et à l’étranger, l’armée de terre contribue à la défense des
 
@@ -2849,13 +2842,13 @@ Pour rendre plus lisible la réalité recouverte par ces indicateurs, les taux d
 <!-- tableau id=p071-t107 pages=71 -->
 Indicateur n° 2 : Niveau de réalisation par la marine de son contrat opérationnel en matière de protection et d’action de l’Etat en mer
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| % | ND | ND | ND | 100 | 100 | 100 |
-| Nombre | ND | ND | ND | 15 | 15 | 15 |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Niveau de réalisation du contrat opérationnel en matière d’alertes des moyens aéromaritimes | % | ND | ND | ND | 100 | 100 | 100 |
+| Couverture des zones économiques exclusives (ZEE) françaises par les moyens navals | Nombre | ND | ND | ND | 15 | 15 | 15 |
 <!-- /tableau -->
 
-Niveau de réalisation du contrat opérationnel en matière d’alertes des moyens aéromaritimes Couverture des zones économiques exclusives (ZEE) françaises par les moyens navals L’implication de la marine en matière de protection peut se décliner en deux missions :
+L’implication de la marine en matière de protection peut se décliner en deux missions :
 
 la participation aux missions de sauvetage, assurée par des moyens dédiés.
 
@@ -2876,12 +2869,10 @@ Celui lié à la surveillance est un taux de présence qui donne le nombre de b�
 <!-- tableau id=p071-t432 pages=71 -->
 Indicateur n° 3 : Niveau de réalisation par l’armée de l’air de son contrat opérationnel en matière de posture permanente de sûreté aérienne
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| % | ND | ND | 2,78 | <5 | <5 | <5 |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Décollages hors délai/ décollages sur alerte | % | ND | ND | 2,78 | <5 | <5 | <5 |
 <!-- /tableau -->
-
-Décollages hors délai/ décollages sur alerte
 
 ###### Précisions méthodologiques :
 
@@ -2916,23 +2907,23 @@ En prévision du PAP 2007, un indicateur mesurant le taux de personnes projetabl
 <!-- tableau id=p072-t186 pages=72 -->
 Indicateur n° 1 : Effort de reconversion
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| Euro |  |  | 7 392 | 7 450 | 6 530 | 6 530 |
-| Euro |  |  | 6 991 | 5 209 | 6 392 | 6 878 |
-| Euro |  |  | ND | ND | ND | ND |
-| › % |  |  | 39,3 | 41 | 41 | 44 |
-| › % |  |  | 22 | 25 | 27 | 27 |
-| › % |  |  | ND | ND | ND | ND |
-| › % |  |  | 45,8 | 47 | 47 | 49 |
-| › % |  |  | 28 | 30 | 29 | 30 |
-| › % |  |  | NC | NC | NC | NC |
-| › % |  |  | 43,3 | 47 | 47 | 51 |
-| › % |  |  | 21 | 18 | 23 | 23 |
-| % |  |  | ND | ND | ND | ND |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Coût annuel de la reconversion par militaire ayant bénéficié d’une aide : armée de terre | Euro |  |  | 7 392 | 7 450 | 6 530 | 6 530 |
+| Coût annuel de la reconversion par militaire ayant bénéficié d’une aide : marine | Euro |  |  | 6 991 | 5 209 | 6 392 | 6 878 |
+| Coût annuel de reconversion par militaire ayant bénéficié d’une aide : armée de l’air | Euro |  |  | ND | ND | ND | ND |
+| Part des militaires ayant bénéficié d’une aide à la reconversion parmi ceux qui y ayant droit : officiers terre | › % |  |  | 39,3 | 41 | 41 | 44 |
+| Part des militaires ayant bénéficié d’une aide à la reconversion parmi ceux qui y ayant droit : officiers marine | › % |  |  | 22 | 25 | 27 | 27 |
+| Part des militaires ayant bénéficié d’une aide à la reconversion parmi ceux qui y ayant droit : officiers air | › % |  |  | ND | ND | ND | ND |
+| Part des militaires ayant bénéficié d’une aide à la reconversion parmi ceux qui y ayant droit : sous-officiers terre | › % |  |  | 45,8 | 47 | 47 | 49 |
+| Part des militaires ayant bénéficié d’une aide à la reconversion parmi ceux qui y ayant droit : sous-officiers marine | › % |  |  | 28 | 30 | 29 | 30 |
+| Part des militaires ayant bénéficié d’une aide à la reconversion parmi ceux qui y ayant droit : sous-officiers air | › % |  |  | NC | NC | NC | NC |
+| Part des militaires ayant bénéficié d’une aide à la reconversion parmi ceux qui y ayant droit : militaires du rang terre | › % |  |  | 43,3 | 47 | 47 | 51 |
+| Part des militaires ayant bénéficié d’une aide à la reconversion parmi ceux qui y ayant droit : militaires du rang marine | › % |  |  | 21 | 18 | 23 | 23 |
+| Part des militaires ayant bénéficié d’une aide à la reconversion parmi ceux qui y ayant droit : militaires du rang air | % |  |  | ND | ND | ND | ND |
 <!-- /tableau -->
 
-Coût annuel de la reconversion par militaire ayant bénéficié d’une aide : armée de terre Coût annuel de la reconversion par militaire ayant bénéficié d’une aide : marine Coût annuel de reconversion par militaire ayant bénéficié d’une aide : armée de l’air Part des militaires ayant bénéficié d’une aide à la reconversion parmi ceux qui y ayant droit : officiers terre Part des militaires ayant bénéficié d’une aide à la reconversion parmi ceux qui y ayant droit : officiers marine Part des militaires ayant bénéficié d’une aide à la reconversion parmi ceux qui y ayant droit : officiers air Part des militaires ayant bénéficié d’une aide à la reconversion parmi ceux qui y ayant droit : sous-officiers terre Part des militaires ayant bénéficié d’une aide à la reconversion parmi ceux qui y ayant droit : sous-officiers marine Part des militaires ayant bénéficié d’une aide à la reconversion parmi ceux qui y ayant droit : sous-officiers air Part des militaires ayant bénéficié d’une aide à la reconversion parmi ceux qui y ayant droit : militaires du rang terre Part des militaires ayant bénéficié d’une aide à la reconversion parmi ceux qui y ayant droit : militaires du rang marine Part des militaires ayant bénéficié d’une aide à la reconversion parmi ceux qui y ayant droit : militaires du rang air Cet indicateur se décompose en deux sous-indicateurs complémentaires :
+Cet indicateur se décompose en deux sous-indicateurs complémentaires :
 
 - la mesure du coût annuel de la reconversion par militaire ayant bénéficié d'une aide à la reconversion,
 
@@ -2969,29 +2960,19 @@ Pour la marine, compte tenu des données disponibles, la part des militaires aya
 <!-- tableau id=p073-t327 pages=73 -->
 Indicateur n° 2 : Coût annuel de recrutement par personnel ayant été recruté
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| € | 3 679 | NC | 5 263 | 4 637 | 5 131 | 5 000 |
-| nombre de recrutés | 19 457 | ND | 14 512 | 15 870 | 14 500 | 15 000 |
-| € | 5 409 | 4 197 | 5 042 | 4 985 | 5 200 | 5 100 |
-| Nombre de recrutés | 5 750 | 5 750 | 4 236 | 4 203 | 4 000 | 4 100 |
-| € | 3 744 | ND | 5 762 | 4 158 | 5 000 | 5 000 |
-| Nombre de recrutés | 4 461 | ND | 3 311 | 5 168 | 4 500 | 4 500 |
-| € | 1 143 | ND | 3 354 | 7 857 | 3 400 | 3 400 |
-| Nombre de recrutés | 137 | ND | 82 | 35 | 85 | 85 |
-| € | 2 978 | ND | 3 623 | 3 404 | 3 404 | 3 404 |
-| Nombre de recrutés | 900 | ND | 621 | 661 | 670 | 670 |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Coût annuel de recrutement par personne ayant été recrutée : terre | € | 3 679 | NC | 5 263 | 4 637 | 5 131 | 5 000 |
+| Coût annuel de recrutement par personne ayant été recrutée : terre | nombre de recrutés | 19 457 | ND | 14 512 | 15 870 | 14 500 | 15 000 |
+| Coût annuel de recrutement par personne ayant été recrutée : mer | € | 5 409 | 4 197 | 5 042 | 4 985 | 5 200 | 5 100 |
+| Coût annuel de recrutement par personne ayant été recrutée : mer | Nombre de recrutés | 5 750 | 5 750 | 4 236 | 4 203 | 4 000 | 4 100 |
+| Coût annuel de recrutement par pesonne ayant été recrutée : air | € | 3 744 | ND | 5 762 | 4 158 | 5 000 | 5 000 |
+| Coût annuel de recrutement par pesonne ayant été recrutée : air | Nombre de recrutés | 4 461 | ND | 3 311 | 5 168 | 4 500 | 4 500 |
+| Coût annuel de recrutement par personne ayant été recrutée : Service des essences des armées (SEA) | € | 1 143 | ND | 3 354 | 7 857 | 3 400 | 3 400 |
+| Coût annuel de recrutement par personne ayant été recrutée : Service des essences des armées (SEA) | Nombre de recrutés | 137 | ND | 82 | 35 | 85 | 85 |
+| Coût annuel de reconversion par personne recrutée : Service de santé des armées (SSA) | € | 2 978 | ND | 3 623 | 3 404 | 3 404 | 3 404 |
+| Coût annuel de reconversion par personne recrutée : Service de santé des armées (SSA) | Nombre de recrutés | 900 | ND | 621 | 661 | 670 | 670 |
 <!-- /tableau -->
-
-Coût annuel de recrutement par personne ayant été recrutée : terre Coût annuel de recrutement par personne ayant été recrutée : terre
-
-Coût annuel de recrutement par personne ayant été recrutée : mer Coût annuel de recrutement par personne ayant été recrutée : mer
-
-Coût annuel de recrutement par pesonne ayant été recrutée : air Coût annuel de recrutement par pesonne ayant été recrutée : air
-
-Coût annuel de recrutement par personne ayant été recrutée : Service des essences des armées (SEA) Coût annuel de recrutement par personne ayant été recrutée : Service des essences des armées (SEA)
-
-Coût annuel de reconversion par personne recrutée : Service de santé des armées (SSA) Coût annuel de reconversion par personne recrutée : Service de santé des armées (SSA)
 
 Cet indicateur, déjà disponible dans le tableau de bord RH du ministre, permet de montrer, en regard des besoins annuels en recrutement, l’évolution des coûts des recrutés militaires. Bien que partiel, cet indicateur est pertinent, compte tenu de l’âge moyen des militaires et des conséquences du choc démographique à partir de 2006. Il sera remplacé par un indicateur mesurant le coût de la fonction RH dès que ce dernier sera disponible.
 
@@ -3010,16 +2991,16 @@ Cet indicateur, déjà disponible dans le tableau de bord RH du ministre, permet
 <!-- tableau id=p074-t097 pages=74 -->
 Indicateur n° 3 : Taux de fidélisation du personnel militaire
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| % | 93,35 | 93,97 | 93,96 | 93,61 | 93,8 | 94 |
-| % | 93,85 | 95,00 | 95,48 | 94,96 | 94,50 | 95,00 |
-| % | 95,89 | ND | 96,24 | 95,27 | ND | ND |
-| % | 93,46 | ND | 95,06 | 95,94 | ND | ND |
-| % | 93,44 | ND | 94,61 | 97,86 | ND | ND |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Terre | % | 93,35 | 93,97 | 93,96 | 93,61 | 93,8 | 94 |
+| Mer | % | 93,85 | 95,00 | 95,48 | 94,96 | 94,50 | 95,00 |
+| Air | % | 95,89 | ND | 96,24 | 95,27 | ND | ND |
+| SSA | % | 93,46 | ND | 95,06 | 95,94 | ND | ND |
+| SEA | % | 93,44 | ND | 94,61 | 97,86 | ND | ND |
 <!-- /tableau -->
 
-Terre Mer Air SSA SEA Cet indicateur vise à mesurer les résultats des efforts de fidélisation du personnel militaire, tels qu’actuellement le fonds de consolidation de la professionnalisation (FCP), le plan d’amélioration de la condition militaire (PACM)…, exercés par le ministère de la défense, c'est à dire son aptitude à diminuer le nombre de départs du personnel militaire compétent et qualifié dont l'institution a besoin.
+Cet indicateur vise à mesurer les résultats des efforts de fidélisation du personnel militaire, tels qu’actuellement le fonds de consolidation de la professionnalisation (FCP), le plan d’amélioration de la condition militaire (PACM)…, exercés par le ministère de la défense, c'est à dire son aptitude à diminuer le nombre de départs du personnel militaire compétent et qualifié dont l'institution a besoin.
 
 ###### Précisions méthodologiques :
 
@@ -3097,16 +3078,16 @@ La restauration du niveau de disponibilité des équipements constitue l’un de
 <!-- tableau id=p075-t531 pages=75 -->
 Indicateur n° 1 : Taux global de disponibilité technique par armée
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| % | 57 | 63 | 60 | 62 | 62 | 75 |
-| % | 74 | 74 | 73 | 74 | 75 | 75 |
-| % | 55 | 64 | 52 | 65 | 67 | 70 |
-| % | 52 | 69 | 66 | 70 | 72 | 75 |
-| % | 63 | ND | 64 | 68 | 68 | 75 |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Matériels aéronautiques de l’armée de terre | % | 57 | 63 | 60 | 62 | 62 | 75 |
+| Matériels tactiques de l’armée de terre | % | 74 | 74 | 73 | 74 | 75 | 75 |
+| Matériels aéronautiques de la marine | % | 55 | 64 | 52 | 65 | 67 | 70 |
+| Bâtiments de la marine | % | 52 | 69 | 66 | 70 | 72 | 75 |
+| Matériels aéronautiques de l’armée de l’air | % | 63 | ND | 64 | 68 | 68 | 75 |
 <!-- /tableau -->
 
-Matériels aéronautiques de l’armée de terre Matériels tactiques de l’armée de terre Matériels aéronautiques de la marine Bâtiments de la marine Matériels aéronautiques de l’armée de l’air Le taux global de disponibilité technique est une notion qui a été créée pour disposer d'une mesure de  la disponibilité technique de matériels de types différents. Elle détermine l’aptitude d’un système à être en état d’accomplir au moins une mission pour laquelle il a été conçu. Pour la marine et l’armée de terre, les aéronefs sont distingués des autres équipements.
+Le taux global de disponibilité technique est une notion qui a été créée pour disposer d'une mesure de  la disponibilité technique de matériels de types différents. Elle détermine l’aptitude d’un système à être en état d’accomplir au moins une mission pour laquelle il a été conçu. Pour la marine et l’armée de terre, les aéronefs sont distingués des autres équipements.
 
 Même si le taux global est calculé selon des modalités différentes pour chaque armée compte tenu de l’hétérogénéité des équipements, l’intérêt de cet indicateur est l’évolution dans le temps de l’écart entre les cibles fixées et l'objectif réalisé.
 
@@ -3143,13 +3124,13 @@ De la qualité du soutien  des forces dépend en grande partie l’efficacité o
 <!-- tableau id=p076-t448 pages=76 -->
 Indicateur n° 1 : Taux de satisfaction global du soutien pétrolier
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| % | ND | ND | 90 | 90 | 90 | 95 |
-| % | ND | ND | 0,20 | 0,20 | 0,20 | 0,15 |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Taux de satisfaction en OPEX (%) | % | ND | ND | 90 | 90 | 90 | 95 |
+| Taux de dysfonctionnement (hors OPEX) | % | ND | ND | 0,20 | 0,20 | 0,20 | 0,15 |
 <!-- /tableau -->
 
-Taux de satisfaction en OPEX (%) Taux de dysfonctionnement (hors OPEX) Le contrat opérationnel du service des essences des armées (SEA) se décline dans le cadre des quatre fonctions stratégiques (dissuasion, protection, prévention et projection) sous forme de missions et de capacités requises.
+Le contrat opérationnel du service des essences des armées (SEA) se décline dans le cadre des quatre fonctions stratégiques (dissuasion, protection, prévention et projection) sous forme de missions et de capacités requises.
 
 Le SEA doit pouvoir assurer le ravitaillement pétrolier des forces terrestres et aériennes dans le cadre d’une opération majeure en multinational (jusqu’à 30 000 hommes et 80 avions de combat) non renouvelable sur un an et, simultanément, d’une opération nationale (jusqu’à 5 000 hommes et 20 avions de combat) relevable (2 relèves par an). Cette projection doit être réalisée avec le personnel militaire mis également à contribution pour le ravitaillement opérationnel en métropole (dissuasion, protection et prévention). Fortement impliqué auprès des forces, le SEA doit fournir des prestations de qualité afin d’accroître l’efficacité opérationnelle.
 
@@ -6616,13 +6597,11 @@ Cet objectif s’attache à mesurer la qualité des services rendus par l’admi
 <!-- tableau id=p150-t208 pages=150 -->
 Indicateur n° 1 : Proportion des décrets, dont la préparation incombe aux services responsables du ministère, pris ou modifiés dans le délai de six mois.
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| % |  |  | 100 | 100 | 100 | 100 |
-| % |  |  | 9 | 5 | < 6 mois | < 6 mois |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Taux d’exécution (décrets pris/décrets à prendre) | % |  |  | 100 | 100 | 100 | 100 |
+| Durée moyenne | % |  |  | 9 | 5 | < 6 mois | < 6 mois |
 <!-- /tableau -->
-
-Taux d’exécution (décrets pris/décrets à prendre) Durée moyenne
 
 ###### Précisions méthodologiques :
 
@@ -6897,12 +6876,10 @@ Le respect de cet objectif est mesuré au moyen de deux indicateurs. Ces indicat
 <!-- tableau id=p154-t620 pages=154 -->
 Indicateur n° 1 : Proportion des aides accordées dans un délai inférieur à 14 jours.
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| % | 33,5 | 40 | 39,44 | 42 | 44 | 50 |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Distinguer selon le cractère d’urgence | % | 33,5 | 40 | 39,44 | 42 | 44 | 50 |
 <!-- /tableau -->
-
-Distinguer selon le cractère d’urgence
 
 ###### Précisions méthodologiques :
 
@@ -9230,15 +9207,15 @@ Afin de disposer d’une vue complète sur la réalisation des équipements de c
 <!-- tableau id=p205-t097 pages=205 -->
 Indicateur n° 1 : Taux de réalisation des équipements principaux de la composante interarmées
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| % | ND | ND | ND | 85 | 85 | 90 |
-| % | ND | ND | ND | 3 | 2 | 2 |
-| Mois | ND | ND | ND | 3 | 3 | 2 |
-| % | ND | ND | ND | ND | ND | ND |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Progression dans la réalisation des opérations d’armement de la composante interarmées | % | ND | ND | ND | 85 | 85 | 90 |
+| Évolution annuelle moyenne des devis à terminaison des équipements de la composante interarmées | % | ND | ND | ND | 3 | 2 | 2 |
+| Évolution annuelle moyenne des délais de réalisation des équipements de la composante interarmées | Mois | ND | ND | ND | 3 | 3 | 2 |
+| Taux moyen de réalisation des performances des équipements de la composante interarmées | % | ND | ND | ND | ND | ND | ND |
 <!-- /tableau -->
 
-Progression dans la réalisation des opérations d’armement de la composante interarmées Évolution annuelle moyenne des devis à terminaison des équipements de la composante interarmées Évolution annuelle moyenne des délais de réalisation des équipements de la composante interarmées Taux moyen de réalisation des performances des équipements de la composante interarmées Les principaux programmes d’armement interarmées concernés sont :
+Les principaux programmes d’armement interarmées concernés sont :
 
 - le programme de missile air-sol moyenne portée amélioré,
 
@@ -9315,15 +9292,15 @@ Explications : A partir de 2007, ce sous-indicateur traduira l'évolution des pe
 <!-- tableau id=p206-t444 pages=206 -->
 Indicateur n° 2 : Taux de réalisation des équipements principaux de l’armée de terre
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| % | ND | 100 | 76 | 85 | 85 | 90 |
-| % | ND | ND | ND | 3 | 3 | 2 |
-| Mois | ND | ND | ND | 3 | 3 | 2 |
-| % | ND | ND | ND | ND | ND | ND |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Progression dans la réalisation des opérations d’armement de l’armée de terre | % | ND | 100 | 76 | 85 | 85 | 90 |
+| Évolution annuelle moyenne des devis à terminaison des équipements de l’armée de terre | % | ND | ND | ND | 3 | 3 | 2 |
+| Évolution annuelle moyenne des délais de réalisation des équipements de l’armée de terre | Mois | ND | ND | ND | 3 | 3 | 2 |
+| Taux moyen de réalisation des performances des équipements de l’armée de terre | % | ND | ND | ND | ND | ND | ND |
 <!-- /tableau -->
 
-Progression dans la réalisation des opérations d’armement de l’armée de terre Évolution annuelle moyenne des devis à terminaison des équipements de l’armée de terre Évolution annuelle moyenne des délais de réalisation des équipements de l’armée de terre Taux moyen de réalisation des performances des équipements de l’armée de terre Les principaux programmes d’armement terrestres concernés sont l’hélicoptère Tigre, le Félin, le char Leclerc, le dépanneur du char Leclerc, la famille de systèmes sol-air futurs (FSAF), MARTHA étape 2, l'Atlas canon, le système d’information et de commandement des forces, le système d’information régimentaire étape 1, la valorisation du RITA, le poste radio VHF de 4e génération (PR4G-VS4-IP), le système de guerre électronique de l’avant valorisé, le système de pose rapide de travures, la valorisation de l’engin blindé du génie, la valorisation VAB, l'AMX 10P, le système anti-char de très courte porté ERYX, le véhicule blindé de haute mobilité, la rénovation de l’AMX 10 RC, le véhicule blindé léger, la rénovation Mistral, l’obus anti-char à effet dirigé, le radar de contre batterie Cobra, la roquette du programme lance roquette multiple de nouvelle génération, le radar Rapsodie, le Porteur polyvalent terrestre, le petit véhicule protégé, la rénovation mi-vie Horizon, le système d’information terminale élémentaire, le drone DRAC, le système d’optimisation du renseignement aéroterrestre, l’opération d’ensemble des systèmes d’information et de commandement terre, les stations terrestres Syracuse III, le programme Melchior.
+Les principaux programmes d’armement terrestres concernés sont l’hélicoptère Tigre, le Félin, le char Leclerc, le dépanneur du char Leclerc, la famille de systèmes sol-air futurs (FSAF), MARTHA étape 2, l'Atlas canon, le système d’information et de commandement des forces, le système d’information régimentaire étape 1, la valorisation du RITA, le poste radio VHF de 4e génération (PR4G-VS4-IP), le système de guerre électronique de l’avant valorisé, le système de pose rapide de travures, la valorisation de l’engin blindé du génie, la valorisation VAB, l'AMX 10P, le système anti-char de très courte porté ERYX, le véhicule blindé de haute mobilité, la rénovation de l’AMX 10 RC, le véhicule blindé léger, la rénovation Mistral, l’obus anti-char à effet dirigé, le radar de contre batterie Cobra, la roquette du programme lance roquette multiple de nouvelle génération, le radar Rapsodie, le Porteur polyvalent terrestre, le petit véhicule protégé, la rénovation mi-vie Horizon, le système d’information terminale élémentaire, le drone DRAC, le système d’optimisation du renseignement aéroterrestre, l’opération d’ensemble des systèmes d’information et de commandement terre, les stations terrestres Syracuse III, le programme Melchior.
 
 ###### Sous-indicateur 2.1 : Progression dans la réalisation des opérations d’armement de l’armée de terre
 
@@ -9370,15 +9347,15 @@ Explications : A partir  de 2007, ce sous-indicateur traduira l'évolution des p
 <!-- tableau id=p207-t572 pages=207 -->
 Indicateur n° 3 : Taux de réalisation des équipements principaux de la marine
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| % | ND | ND | ND | 85 | 85 | 90 |
-| % | ND | ND | ND | 3 | 3 | 2 |
-| % | ND | ND | ND | 3 | 2 | 2 |
-| % | ND | ND | ND | ND | ND | ND |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Progression dans la réalisation des opérations d’armement de la marine | % | ND | ND | ND | 85 | 85 | 90 |
+| Évolution annuelle moyenne des devis à terminaison des équipements de la marine | % | ND | ND | ND | 3 | 3 | 2 |
+| Évolution annuelle moyenne des délais de réalisation des équipements de la marine | % | ND | ND | ND | 3 | 2 | 2 |
+| Taux moyen de réalisation des performances des équipements de la marine | % | ND | ND | ND | ND | ND | ND |
 <!-- /tableau -->
 
-Progression dans la réalisation des opérations d’armement de la marine Évolution annuelle moyenne des devis à terminaison des équipements de la marine Évolution annuelle moyenne des délais de réalisation des équipements de la marine Taux moyen de réalisation des performances des équipements de la marine Les principaux programmes d'armement navals concernés sont :
+Les principaux programmes d'armement navals concernés sont :
 
 - SNLE nouvelle génération (NG), et adaptation M51 des SNLE,
 
@@ -9503,15 +9480,15 @@ Explications : A partir de 2007, ce sous-indicateur  traduira l'évolution des p
 <!-- tableau id=p209-t582 pages=209 -->
 Indicateur n° 4 : Taux de réalisation des équipements principaux de l’armée de l’air
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| % | ND | ND | ND | 85 | 85 | 90 |
-| % | ND | ND | ND | 3 | 3 | 2 |
-| Mois | ND | ND | ND | 4 | 3 | 2 |
-| % | ND | ND | ND | ND | ND | ND |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Progression dans la réalisation des opérations d’armement de l’armée de l’air | % | ND | ND | ND | 85 | 85 | 90 |
+| Évolution annuelle moyenne des devis à terminaison des équipements de l’armée de l’air | % | ND | ND | ND | 3 | 3 | 2 |
+| Évolution annuelle moyenne des délais de réalisation des équipements de l’armée de l’air | Mois | ND | ND | ND | 4 | 3 | 2 |
+| Taux moyen de réalisation des performances des équipements de l’armée de l’air | % | ND | ND | ND | ND | ND | ND |
 <!-- /tableau -->
 
-Progression dans la réalisation des opérations d’armement de l’armée de l’air Évolution annuelle moyenne des devis à terminaison des équipements de l’armée de l’air Évolution annuelle moyenne des délais de réalisation des équipements de l’armée de l’air Taux moyen de réalisation des performances des équipements de l’armée de l’air Les principaux programmes d’armement aérien concernés sont le Rafale, le Mirage 2000 N-K3, l’avion de transport futur, l'avion de Transport à long rayon d’action (TLRA), l’armement air-sol modulaire (AASM), le système de missile de croisière à longue portée d’emploi général (SCALP-EG), le missile d’interception de combat et d’autodéfense (MICA), la famille de systèmes sol-air futurs (FSAF), le système de commandement et de conduite des opérations aériennes (SCCOA), et la rénovation du système de détection et de contrôle aéroporté (SDCA)
+Les principaux programmes d’armement aérien concernés sont le Rafale, le Mirage 2000 N-K3, l’avion de transport futur, l'avion de Transport à long rayon d’action (TLRA), l’armement air-sol modulaire (AASM), le système de missile de croisière à longue portée d’emploi général (SCALP-EG), le missile d’interception de combat et d’autodéfense (MICA), la famille de systèmes sol-air futurs (FSAF), le système de commandement et de conduite des opérations aériennes (SCCOA), et la rénovation du système de détection et de contrôle aéroporté (SDCA)
 
 <!-- p. 210 -->
 <!-- entete-page: PLF 2006 Programme 146 : Équipement des forces -->
@@ -9558,13 +9535,13 @@ Explications : à partir de 2007, ce sous-indicateur  traduira l'évolution des 
 <!-- tableau id=p210-t648 pages=210 -->
 Indicateur n° 5 : Qualité de la dépense pour l’équipement des forces
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| M€ | ND | ND | ND | 20 | 20 | 20 |
-| % | ND | ND | ND | 0,30 | 0,30 | 0,30 |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Montants des intérêts moratoires versés | M€ | ND | ND | ND | 20 | 20 | 20 |
+| Montants des intérêts moratoires versés/montants des paiements | % | ND | ND | ND | 0,30 | 0,30 | 0,30 |
 <!-- /tableau -->
 
-Montants des intérêts moratoires versés Montants des intérêts moratoires versés/montants des paiements La finalité de cet indicateur est de contrôler le montant des intérêts moratoires payés et d’analyser leurs causes pour tenter d’en réduire le montant.
+La finalité de cet indicateur est de contrôler le montant des intérêts moratoires payés et d’analyser leurs causes pour tenter d’en réduire le montant.
 
 <!-- p. 211 -->
 <!-- entete-page: PLF 2006 Programme 146 : Équipement des forces -->

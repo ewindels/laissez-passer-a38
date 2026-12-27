@@ -657,25 +657,11 @@ L’effet de levier est un ratio d’efficience de l’activité de prêt et de 
 <!-- entete-page: 30 Aide économique et financière au développement Programme n° 110 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2009 -->
 
 <!-- tableau id=p030-t113 pages=30 -->
-| Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision actualisée | 2009 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| % | 72 | 74,7 | 80 | 80 | 80 |
-| % | 81 | 82 | 85 | 85 | 85 |
+|  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision actualisée | 2009 Prévision | 2010 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Part des projets de l’AFD qui ont fait l’objet de mesures correctrices parmi ceux qui ont connu des problèmes d’exécution | % | 72 | 74,7 | 80 | 80 | 80 | 80 |
+| Part des projets de la Banque mondiale qui ont fait l’objet de mesures correctrices parmi ceux qui ont connu des problèmes d’exécution | % | 81 | 82 | 85 | 85 | 85 | 85 |
 <!-- /tableau -->
-
-2010 Cible
-
-Part des projets de l’AFD qui ont fait l’objet
-
-80
-
-de mesures correctrices parmi ceux qui ont connu des problèmes d’exécution
-
-Part des projets de la Banque mondiale qui
-
-85
-
-ont fait l’objet de mesures correctrices parmi ceux qui ont connu des problèmes d’exécution
 
 S’agissant des deux premiers sous-indicateurs, afin de disposer d’une cohorte de projets suffisante, l’indicateur est calculé de manière glissante sur la base des projets achevés dans le courant des deux années précédentes. Sont retenus les projets jugés satisfaisants ou très satisfaisants dans la réalisation de leurs objectifs de développement. La stabilité des taux s’explique par l’accroissement des exigences qui portent sur les critères de qualification d’un projet, plutôt que sur l’augmentation du nombre de projets dits de qualité à définition constante de l’appréciation qualitative. S’agissant des deux derniers sous-indicateurs, le taux de pro activité correspond à la part des projets « à problème » ayant bénéficié de mesures correctives dans l’année. La communication de ces données chiffrées est assurée par l’AFD une fois par an lors de son conseil d’administration sur les données de l’année antérieure. Pour la Banque mondiale, l’indicateur inclut, outre la BIRD et l’AID, les guichets du FEM et du Protocole de Montréal. L’année cible, 2010, à été retenue en cohérence avec le cycle de reconstitution de l’AID (AID 15 : 2008/2010). OBJECTIF n° 4 : Promouvoir l’expertise française dans le domaine du développement durable et de la gouvernance économique et financière
 
@@ -688,25 +674,11 @@ L’indicateur associé à cet objectif, rend compte de la part des études sout
 <!-- tableau id=p030-t601 pages=30 -->
 (du point de vue du citoyen)
 
-| Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision actualisée | 2009 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| % | 19 | 21 | 22 | 22 | 25 |
-| % | 82 | 82 | 80 | 80 | 80 |
+|  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision actualisée | 2009 Prévision | 2012 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Part des études FASEP terminées ayant donné lieu à la réalisation du projet d’investissement | % | 19 | 21 | 22 | 22 | 25 | 40 |
+| Part des études FASEP terminées ayant donné lieu à la réalisation du projet étudié avec la participation d’au moins une entreprise française | % | 82 | 82 | 80 | 80 | 80 | 80 |
 <!-- /tableau -->
-
-2012 Cible
-
-Part des études FASEP terminées ayant
-
-40
-
-donné lieu à la réalisation du projet d’investissement
-
-Part des études FASEP terminées ayant
-
-80
-
-donné lieu à la réalisation du projet étudié avec la participation d’au moins une entreprise française
 
 <!-- p. 31 -->
 <!-- entete-page: PLF 2009 Aide économique et financière au développement JUSTIFICATION AU PREMIER EURO Programme n° 110 31 -->
@@ -1824,60 +1796,16 @@ Elle connaît un regain avec l’annonce par le Président de la République du 
 <!-- tableau id=p067-t397 pages=67 -->
 (du point de vue du citoyen)
 
-| Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision actualisée | 2009 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| % | 52 |  |  |  | >50 |
-| % | 38 |  |  |  | 40 |
-| % | 67 | 65 |  |  | >40 |
-| % | 44 | 40 |  |  | >40 |
-| % | 46 |  |  |  | 64 |
-| % | 63 |  |  |  | 74 |
-| Pour 100 000 |  |  |  |  | 640 |
+|  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision actualisée | 2009 Prévision | 2011 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Part des engagements du FED sur les services sociaux et infrastructures (1) | % | 52 |  |  |  | >50 | >50 |
+| Part des engagements du FED sur les services et infrastructures économiques et les secteurs productifs (2) | % | 38 |  |  |  | 40 | 40 |
+| Part des engagements de l’AFD concourant directement à l’atteinte des OMD en matière de lutte contre la pauvreté. | % | 67 | 65 |  |  | >40 | >40 |
+| Part des engagements de l’AFD concourant directement à la croissance équitable et durable. | % | 44 | 40 |  |  | >40 | >40 |
+| Taux d’amélioration de la scolarisation à l’école primaire (taux d’achèvement du primaire) (3) | % | 46 |  |  |  | 64 | 75 |
+| Parité filles/garçons dans l’enseignement secondaire sur un échantillon de quelques pays (3) | % | 63 |  |  |  | 74 | 81 |
+| Taux de mortalité maternelle en Afrique subsaharienne sur un échantillon de quelques pays (3) | Pour 100 000 |  |  |  |  | 640 | 510 |
 <!-- /tableau -->
-
-2011 Cible
-
-Part des engagements du FED sur les
-
->50
-
-services sociaux et infrastructures (1)
-
-Part des engagements du FED sur les
-
-40
-
-services et infrastructures économiques et les secteurs productifs (2)
-
-Part des engagements de l’AFD
-
->40
-
-concourant directement à l’atteinte des OMD en matière de lutte contre la pauvreté.
-
-Part des engagements de l’AFD
-
->40
-
-concourant directement à la croissance équitable et durable.
-
-Taux d’amélioration de la scolarisation à
-
-75
-
-l’école primaire (taux d’achèvement du primaire) (3)
-
-Parité filles/garçons dans l’enseignement
-
-81
-
-secondaire sur un échantillon de quelques pays (3)
-
-Taux de mortalité maternelle en Afrique
-
-510
-
-subsaharienne sur un échantillon de quelques pays (3)
 
 (1) : Éducation, Santé, Population, Eau et Assainissement, Gouvernement et Société Civile, Autres infrastructures sociales (2) : Comprend les services et infrastructures économiques (Transports, Communications, Énergie, Banque, ...) ainsi que les secteurs productifs (Agriculture, Industrie, Commerce, ...) (3) : Le calcul se fait sur la base d’un échantillon de 10 pays qui sont les suivants : Bénin, Burkina, Guinée Conakry, Madagascar, Mali, Mauritanie, Niger, Sénégal, Tchad, Togo. La moyenne de ces 10 pays est pondérée par les populations Sources de données : Fonds Européen de Développement, Agence Française de Développement, Unesco, MAEE Commentaires Pour veiller à l'avancement des actions menées en matière de lutte contre la pauvreté (santé, éducation, formation et développement durable …) il est créé un indicateur composite qui s'attache tout à la fois à suivre les efforts poursuivis à travers le FED (Fonds Européen de Développement) ou l'AFD (Agence Française de Développement) et à analyser l'impact des actions de la France sur ces politiques. La nouveauté de cet indicateur explique en partie l’absence de données, tant pour le réalisé 2007 que pour les prévisions 2008. Précisions méthodologiques : Les données sont issues de l’annexe sur la ventilation sectorielle du FED du rapport annuel sur les politiques de développement et d’aide extérieure de la Communauté européenne et leur mise en œuvre qui comporte les rubriques suivantes :
 
@@ -1898,38 +1826,17 @@ Sous indicateur 6 « Parité filles/garçons dans l'accès à l'enseignement sec
 <!-- tableau id=p069-t154 pages=69 -->
 (du point de vue du citoyen)
 
-| Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision actualisée | 2009 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| Indice | 3,0 | 3,3 | 3,4 | nd | 3,4 |
-| Indice | 2,2 | 2,4 | 2,5 | nd | 2,5 |
-| Indice | 2,7 | 2,7 | 2,9 | nd | 2,9 |
-| Indice | 3,2 | 3,3 | 3,3 | nd | 3,4 |
-| Indice | 2,2 | 2,4 | 2,5 | nd | 2,5 |
-| Indice | 2,4 | 2,9 | 2,5 | nd | 2,9 |
-| Nombre |  |  |  | 23 | 23 |
+|  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision actualisée | 2009 Prévision | 2011 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Indicateur CPIA |  |  |  |  |  |  |  |
+| Cameroun | Indice | 3,0 | 3,3 | 3,4 | nd | 3,4 | 3,5 |
+| Comores | Indice | 2,2 | 2,4 | 2,5 | nd | 2,5 | 2,8 |
+| Congo (République démocratique du) | Indice | 2,7 | 2,7 | 2,9 | nd | 2,9 | 3,2 |
+| Niger | Indice | 3,2 | 3,3 | 3,3 | nd | 3,4 | 3,5 |
+| République centrafricaine | Indice | 2,2 | 2,4 | 2,5 | nd | 2,5 | 2,8 |
+| Tchad | Indice | 2,4 | 2,9 | 2,5 | nd | 2,9 | 3,2 |
+| Nombre d’étudiants ou stagiaires ressortissants de ces pays, inscrits dans une formation administrative ou financière française (ENA, écoles du Trésor, des impôts et des douanes)ou à l’ENM. | Nombre |  |  |  | 23 | 23 | 25 |
 <!-- /tableau -->
-
-2011 Cible
-
-Indicateur CPIA
-
-Cameroun 3,5
-
-Comores 2,8
-
-Congo (République démocratique du) 3,2
-
-Niger 3,5
-
-République centrafricaine 2,8
-
-Tchad 3,2
-
-Nombre d’étudiants ou stagiaires
-
-25
-
-ressortissants de ces pays, inscrits dans une formation administrative ou financière française (ENA, écoles du Trésor, des impôts et des douanes)ou à l’ENM.
 
 Source des données : Banque mondiale - Réseau de coopération et d’action culturelle – ENA, ENM, Ecoles financières françaises Sous-indicateur « CPIA » (“country policy and institutional assessment”) : Commentaires La question de la gouvernance est centrale en matière d’APD : la politique d’aide au développement de la France doit être définie « en tenant compte du respect de la démocratie et de la règle de droit ainsi que de la lutte contre la corruption dans les pays partenaires ». Pour la période 2009-2011, le défi pour les pays producteurs d’hydrocarbures et de ressources minières sera d’utiliser au mieux le haut niveau des prix pour mettre en place une politique budgétaire vertueuse. Pour les accompagner dans leurs politiques, les programmes d’appuis aux administrations financières et économiques cibleront un meilleur fonctionnement des ministères et institutions financières (recettes, marchés publics, contrôles internes) tandis que les soutiens à la gouvernance démocratique viseront les autres institutions et instruments (contrôle parlementaire, droit des affaires, lutte contre la corruption, adhésion à l’initiative sur la transparence des industries extractives). Précisions méthodologiques La Banque mondiale détermine l’allocation de ressources en faveur des pays bénéficiaires de son guichet concessionnel en référence à un indice, le CPIA. Cet indicateur évalue la performance politique et institutionnelle des pays à partir de quatre composantes :
 
@@ -2036,32 +1943,16 @@ La lettre de mission précitée souligne l’importance du « développement de 
 <!-- tableau id=p072-t642 pages=72 -->
 (du point de vue du citoyen)
 
-| Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision actualisée | 2009 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| Nombre | 659 833 | 1 264 479 | 660 000 | nd* | 1 275 000 |
-| Nombre | nd** | 18 | 50 | 50 | 50 |
-| Nombre | nd** | 1 490 | 13 900 | 13 900 | 13 900 |
-| Nombre | 146 037 | 181 295 | 145 000 | nd | 187 500 |
-| Nombre | 102 556 | 128 022 | 113 000 | nd | 140 000 |
+|  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision actualisée | 2009 Prévision | 2011 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Elèves inscrits dans les sections scolaires bilingues | Nombre | 659 833 | 1 264 479 | 660 000 | nd* | 1 275 000 | 1 285 000 |
+| Filières universitaires francophones | Nombre | nd** | 18 | 50 | 50 | 50 | 55 |
+| Etudiants inscrits | Nombre | nd** | 1 490 | 13 900 | 13 900 | 13 900 | 14 000 |
+| Elèves inscrits aux cours de langue | Nombre | 146 037 | 181 295 | 145 000 | nd | 187 500 | 200 000 |
+| Nombre de candidats aux certifications et tests de langue française | Nombre | 102 556 | 128 022 | 113 000 | nd | 140 000 | 150 000 |
 <!-- /tableau -->
 
-2011 Cible
-
-Elèves inscrits dans les sections scolaires bilingues
-
-Filières universitaires francophones 55
-
-Etudiants inscrits 14 000
-
-Elèves inscrits aux cours de langue 200 000
-
-Nombre de candidats aux certifications et tests de langue française
-
 Sources des données : Services de coopération et d’action culturelle *  : Les données ne seront connues qu’à la rentrée scolaire 2008/2009 ** : Les données sont connues qu’à la suite de l’enquête réalisée tous les deux ans, qui porte sur l’année académique en cours 2005-2006. Ainsi, le réalisé 2006 ne sera pas disponible.
-
-[^1]: 1 285 000
-
-[^150]: 150 000
 
 <!-- p. 73 -->
 <!-- entete-page: PLF 2009 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 209 Solidarité à l’égard des pays en développement 73 -->
@@ -2088,32 +1979,12 @@ Sous-indicateur « Nombre de candidats aux certifications et tests de langue fra
 <!-- tableau id=p074-t294 pages=74 -->
 (du point de vue du citoyen)
 
-| Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision actualisée | 2009 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| % | 41 | 38 |  | nd | 40 |
-| Nombre | 89 177 | 93 635 | 93 200 | 96 755 | 98 429 |
-| Nombre | 12 660 | 13 969 | 12 118 | 14 359 | 14 762 |
+|  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision actualisée | 2009 Prévision | 2011 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Pourcentage de bacheliers étrangers issus de l’enseignement français à l’étranger poursuivant leurs études supérieures en France ou dans le cadre de notre coopération universitaire | % | 41 | 38 |  | nd | 40 | 42 |
+| Nombre d’étudiants étrangers inscrits en master et doctorat dans l’enseignement supérieur français - ressortissants des pays en développement | Nombre | 89 177 | 93 635 | 93 200 | 96 755 | 98 429 | 103 987 |
+| Nombre d’étudiants étrangers inscrits en master et doctorat dans l’enseignement supérieur français - Ressortissants de certains pays émergents (Brésil, Chine, Inde et Mexique) | Nombre | 12 660 | 13 969 | 12 118 | 14 359 | 14 762 | 15 604 |
 <!-- /tableau -->
-
-2011 Cible
-
-Pourcentage de bacheliers étrangers issus
-
-42
-
-de l’enseignement français à l’étranger poursuivant leurs études supérieures en France ou dans le cadre de notre coopération universitaire
-
-Nombre d’étudiants étrangers inscrits en
-
-103 987
-
-master et doctorat dans l’enseignement supérieur français - ressortissants des pays en développement
-
-Nombre d’étudiants étrangers inscrits en
-
-15 604
-
-master et doctorat dans l’enseignement supérieur français - Ressortissants de certains pays émergents (Brésil, Chine, Inde et Mexique)
 
 Commentaires Concernant nos partenaires en développement, « l’objectif est de contribuer, par la formation, au renforcement de leurs capacités économiques, administratives et technologiques ». Dans cette perspective, soutenir l’accueil d’étudiants et de chercheurs étrangers dans le système français d’études supérieures est essentiel. Sous-indicateur « Pourcentage de bacheliers étrangers issus de l’enseignement français à l’étranger poursuivant leurs études supérieures en France ou dans le cadre de notre coopération universitaire » : Sources des données : Réseau de coopération et d’action culturelle – AEFE En 2007, 60 % des bacheliers du réseau des établissements d’enseignement français à l’étranger étaient des élèves étrangers. 38% de ces bacheliers étrangers poursuivent leurs études supérieures en France. La création d’un service Orientation et enseignement supérieur en 2007 à l’AEFE vise à accroître progressivement cette proportion et à renforcer l’attractivité de l’enseignement supérieur français. De même, le programme des bourses excellence-major, géré par l’AEFE, a pour objectif de permettre aux meilleurs élèves étrangers du réseau de suivre un enseignement supérieur de haut niveau en France. Ces bourses peuvent être, sous réserve de réussite, d’une durée de 5 ans. 705 étudiants bénéficient actuellement de ce programme. Sous-indicateur « Nombre d'étudiants étrangers inscrits en master et doctorat dans l'enseignement supérieur français - ressortissants des pays en développement » : Sources des données : Enquête (SISE) de la DEP du MENESR. (mai 2008) Les étudiants inscrits dans les établissements hors-tutelle du MENESR ne sont pas comptabilisés. Cet indicateur mesure ainsi une évolution et ne reflète qu’en partie les efforts réalisés par le MAEE dont bénéficient nombre d’écoles ne relevant pas du MENESR (Écoles d’ingénieurs, de commerce, d’architecture et d’agronomie, instituts d’études politiques, etc.). La Biélorussie, la Libye et l’Ukraine (qui représentent en 2007 2 039 étudiants) étaient comptabilisés dans le programme 185 et sont repris dans le programme 209 depuis 2007, d’où une évolution plus importante que prévue du nombre d’étudiants en Master et Doctorat issus de cette zone. La prévision 2008 a donc été actualisée et évaluée à 96 755 étudiants, et les chiffres pour les années suivantes ont été recalculés selon le même schéma. La création en mars 2007 de l’agence CampusFrance, dont l’objectif est de devenir un instrument primordial en faveur de la mobilité étudiante, doit permettre une montée en puissance du nombre d’étudiants étrangers en France dans les années à venir. A ce jour, 104 espaces CampusFrance à l’étranger (dont 28 à procédure « Centre pour les Études en France » – CEF) ont pour mission de faciliter les démarches des étudiants étrangers désireux de poursuivre ou de compléter leur cursus en France. CampusFrance a vocation à présenter aux étudiants étrangers ce que l’enseignement supérieur français offre de mieux d’un point de vue académique et scientifique, notamment au niveau des masters. A la rentrée universitaire 2008, ce dispositif sera complété par des espaces CampusFrance en région dont l’objectif est d’offrir une plate-forme d’accueil en France aux étudiants étrangers. L’évolution prévue sur les années 2009 à 2011 est basée sur une prévision d’augmentation de 3% des effectifs pour le niveau Master et de 2 % pour le niveau Doctorat et correspond à la croissance des flux attendue dans les niveaux retenus comme prioritaires dans la politique d’attractivité mise en œuvre par le gouvernement qui sont le Master et le Doctorat.
 

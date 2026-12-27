@@ -799,39 +799,13 @@ Précision méthodologique : l'article 24 de la LOLF prévoit que la dérogation
 <!-- tableau id=p037-t454 pages=37 -->
 (du point de vue du contribuable)
 
-| Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision mi 2009 | 2009 Réalisation |
-| --- | --- | --- | --- | --- | --- |
-| Nombre | 2 (a) | 1 (c) | 0 | 0 | 0 |
-| Nombre | 0 | 0 | 0 | 0 | 0 |
-| Nombre | 0 | 0 | 0 | 0 | 0 |
-| Nombre | 2 (b) | 1 (d) | 0 | 0 | 0 |
+|  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision mi 2009 | 2009 Réalisation | 2009 Cible PAP 2009 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Avances ayant donné lieu, au cours de l’année, à renouvellement | Nombre | 2 (a) | 1 (c) | 0 | 0 | 0 | 0 |
+| Avances ayant donné lieu, au cours de l’année, à décision de recouvrement immédiat ou, à défaut, à poursuites effectives | Nombre | 0 | 0 | 0 | 0 | 0 | 0 |
+| Avances ayant donné lieu, au cours de l’année, à rééchelonnement | Nombre | 0 | 0 | 0 | 0 | 0 | 0 |
+| Avances ayant donné lieu, au cours de l’année, à constatation d’une perte probable | Nombre | 2 (b) | 1 (d) | 0 | 0 | 0 | 0 |
 <!-- /tableau -->
-
-2009 Cible PAP 2009
-
-Avances ayant donné lieu, au cours de
-
-0
-
-l’année, à renouvellement
-
-Avances ayant donné lieu, au cours de
-
-0
-
-l’année, à décision de recouvrement immédiat ou, à défaut, à poursuites effectives
-
-Avances ayant donné lieu, au cours de
-
-0
-
-l’année, à rééchelonnement
-
-Avances ayant donné lieu, au cours de
-
-0
-
-l’année, à constatation d’une perte probable
 
 Commentaires techniques (a) : Bénéficiaire : l’ODEADOM, pour un montant de 32,5 millions € et l’INRAP pour un montant de 7,5M€ ; (b) : Bénéficiaire : l’OFIMER et le CNASEA, pour un montant en capital de 69,6M€ (article 9 de la loi de règlement du 02 août 2008) ; (c) : Bénéficiaire : l’ODEADOM, pour un montant de 32,5 millions € ; (d) : Bénéficiaire : l’ODEADOM, pour un montant de 32,5 millions € (perte constatée article 8 de la loi de règlement du 10 août 2009).
 

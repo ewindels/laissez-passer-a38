@@ -1158,21 +1158,11 @@ Indicateurs 2.2.1 État des structures de chaussées sur le réseau non concéd�
 L’indicateur présent dans la maquette 2020 a été remplacé dès le PAP 2021 par un nouvel indicateur suite à l’évolution technologique induite par le nouvel outil d’auscultation des chaussées entré en vigueur lors de la campagne d’auscultation 2018. Les valeurs issues de cette campagne 2018 sont disponibles dès 2019 permettant d’initier une nouvelle chronique des données. Les valeurs de réalisation à prendre en compte pour ce RAP 2020 sont donc les suivantes :
 
 <!-- tableau id=p033-t186 pages=33 -->
-| Unité | Indicateur de contexte | Tendance attendue pour l’évolution | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| % | N'est pas un indicateur de contexte | Baisse | Sans objet | 46,10 | Sans objet | 48,9 | 48,9 |
-| % | N'est pas un indicateur de contexte | Baisse | Sans objet | 16,75 | Sans objet | 18,96 | 18,64 |
+|  | Unité | Indicateur de contexte | Tendance attendue pour l’évolution | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| État des structures de chaussées sur le réseau non concédé : proportion des chaussées nécessitant un entretien de surface ou de structure (D à I) | % | N'est pas un indicateur de contexte | Baisse | Sans objet | 46,10 | Sans objet | 48,9 | 48,9 | Non déterminé |
+| dont proportion des chaussées nécessitant un entretien structurel (G à I) | % | N'est pas un indicateur de contexte | Baisse | Sans objet | 16,75 | Sans objet | 18,96 | 18,64 | Non déterminé |
 <!-- /tableau -->
-
-2020 Cible PAP 2020
-
-État des structures de chaussées sur le réseau non concédé : proportion des chaussées nécessitant un entretien de surface ou de structure (D à I)
-
-Non déterminé
-
-dont proportion des chaussées nécessitant un entretien structurel (G à I)
-
-Non déterminé
 
 Champ  : réseau routier national non concédé.
 
@@ -6231,27 +6221,11 @@ Les deux indicateurs (2.2.1 et 2.2.2) ont vocation à être mis à jour suite à
 <!-- tableau id=p155-t528 pages=155 -->
 Nouveaux indicateurs :
 
-| Unité | Indicateur de contexte | Tendance attendue pour l’évolution | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| % | N'est pas un indicateur de contexte | Hausse | ND | ND | ND | ND | 23,5 * |
-| % | N'est pas un indicateur de contexte | Hausse | ND | ND | ND | ND | < 2 * |
+|  | Unité | Indicateur de contexte | Tendance attendue pour l’évolution | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2021 Cible PAP 2021 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Pourcentage du territoire national en aire protégée | % | N'est pas un indicateur de contexte | Hausse | ND | ND | ND | ND | 23,5 * | Hausse |
+| Pourcentage du territoire national sous protection forte | % | N'est pas un indicateur de contexte | Hausse | ND | ND | ND | ND | < 2 * | Hauss e |
 <!-- /tableau -->
-
-2021
-
-Cible
-
-PAP 2021
-
-Pourcentage du territoire national en aire protégée
-
-Hausse
-
-Pourcentage du territoire national sous protection forte
-
-Hauss
-
-e
 
 * : chiffres à consolider
 

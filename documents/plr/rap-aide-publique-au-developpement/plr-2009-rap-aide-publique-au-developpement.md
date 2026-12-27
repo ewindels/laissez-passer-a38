@@ -710,39 +710,13 @@ Mode de calcul : L’effet de levier correspond au rapport entre le montant tota
 <!-- tableau id=p031-t534 pages=31 -->
 (du point de vue du contribuable)
 
-| Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision mi 2009 | 2009 Réalisation |
-| --- | --- | --- | --- | --- | --- |
-| % | 73,3 | 82,5 | 75 | 76 | 75,5 |
-| % | 75,6 | 78,6 | 80 | 80 | 75 |
-| % | 74,7 | 88 | 80 | / | 89,3 |
-| % | 82 | 85 | 85 | / | 82 |
+|  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision mi 2009 | 2009 Réalisation | 2010 Cible PAP 2009 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Part des projets de l’AFD qui sont jugés au moins satisfaisants dans la réalisation de leurs objectifs de développement | % | 73,3 | 82,5 | 75 | 76 | 75,5 | 75 |
+| Part des projets de la Banque mondiale qui sont jugés au moins satisfaisants dans la réalisation de leurs objectifs de développement | % | 75,6 | 78,6 | 80 | 80 | 75 | 80 |
+| Part des projets de l’AFD qui ont fait l’objet de mesures correctrices parmi ceux qui ont connu des problèmes d’exécution | % | 74,7 | 88 | 80 | / | 89,3 | 80 |
+| Part des projets de la Banque mondiale qui ont fait l’objet de mesures correctrices parmi ceux qui ont connu des problèmes d’exécution | % | 82 | 85 | 85 | / | 82 | 85 |
 <!-- /tableau -->
-
-2010 Cible PAP 2009
-
-Part des projets de l’AFD qui sont jugés au
-
-75
-
-moins satisfaisants dans la réalisation de leurs objectifs de développement
-
-Part des projets de la Banque mondiale qui
-
-80
-
-sont jugés au moins satisfaisants dans la réalisation de leurs objectifs de développement
-
-Part des projets de l’AFD qui ont fait l’objet
-
-80
-
-de mesures correctrices parmi ceux qui ont connu des problèmes d’exécution
-
-Part des projets de la Banque mondiale qui
-
-85
-
-ont fait l’objet de mesures correctrices parmi ceux qui ont connu des problèmes d’exécution
 
 Commentaires techniques
 
@@ -2559,38 +2533,17 @@ Ce sous-indicateur a été supprimé du projet annuel de performances 2010 car, 
 <!-- tableau id=p079-t631 pages=79 -->
 (du point de vue du citoyen)
 
-| Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision mi 2009 | 2009 Réalisation |
-| --- | --- | --- | --- | --- | --- |
-| Indice | 3,3 | 3,3 | 3,4 |  |  |
-| Indice | 2,4 | 2,4 | 2,5 |  |  |
-| Indice | 2,7 | 2,9 | 2,9 |  |  |
-| Indice | 3,3 | 3,3 | 3,4 |  |  |
-| Indice | 2,4 | 2,6 | 2,5 |  |  |
-| Indice | 2,9 | 2,6 | 2,9 |  |  |
-| Nombre | 19 | 18 | 23 | 41 | 20 |
+|  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision mi 2009 | 2009 Réalisation | 2011 Cible PAP 2009 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Indicateur CPIA |  |  |  |  |  |  |  |
+| Cameroun | Indice | 3,3 | 3,3 | 3,4 |  |  | 3,5 |
+| Comores | Indice | 2,4 | 2,4 | 2,5 |  |  | 2,8 |
+| Congo (République démocratique du) | Indice | 2,7 | 2,9 | 2,9 |  |  | 3,2 |
+| Niger | Indice | 3,3 | 3,3 | 3,4 |  |  | 3,5 |
+| République centrafricaine | Indice | 2,4 | 2,6 | 2,5 |  |  | 2,8 |
+| Tchad | Indice | 2,9 | 2,6 | 2,9 |  |  | 3,2 |
+| Nombre d’étudiants ou stagiaires ressortissants de ces pays, inscrits dans une formation administrative ou financière française (ENA, écoles du Trésor, des impôts et des douanes) ou à l’ENM. | Nombre | 19 | 18 | 23 | 41 | 20 | 25 |
 <!-- /tableau -->
-
-2011 Cible PAP 2009
-
-Indicateur CPIA
-
-Cameroun 3,5
-
-Comores 2,8
-
-Congo (République démocratique du) 3,2
-
-Niger 3,5
-
-République centrafricaine 2,8
-
-Tchad 3,2
-
-Nombre d’étudiants ou stagiaires
-
-25
-
-ressortissants de ces pays, inscrits dans une formation administrative ou financière française (ENA, écoles du Trésor, des impôts et des douanes) ou à l’ENM.
 
 <!-- p. 80 -->
 <!-- entete-page: 80 Solidarité à l’égard des pays en développement Programme n° 209 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2009 -->
@@ -2628,53 +2581,21 @@ Depuis 2009, l’AFD comptabilise ses actions en faveur de l’adaptation au sei
 <!-- tableau id=p081-t285 pages=81 -->
 (du point de vue du contribuable)
 
-| Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision mi 2009 | 2009 Réalisation |
-| --- | --- | --- | --- | --- | --- |
-| % | 89 | 86 | 87 | 88 | 88 |
-| % | 15 | 28,3 | 20 |  | 7,6 |
-| + | 4,8 |  | 4,6 |  | 4.6 |
-| % | 59 | 52 |  | 58 | 63 |
-| + | 43 |  | 46,0 |  | 51 |
-| + | 48 |  | 51,0 |  | 56 |
-| + | 37 |  | 40,0 |  | 46 |
-|  | 63 |  | 64,0 |  | 92 |
-|  | 89 |  | 91,0 |  | 92 |
-|  | 75,0 |  | 77,0 |  | NA |
+|  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision mi 2009 | 2009 Réalisation | 2011 Cible PAP 2009 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Taux de projets associant des ONG françaises à des partenaires étrangers non gouvernementaux | % | 89 | 86 | 87 | 88 | 88 | 90 |
+| Part du Fonds d’Urgence Humanitaire s’appuyant sur des partenaires locaux | % | 15 | 28,3 | 20 |  | 7,6 | 25 |
+| Collectivités locales : effet de levier des financements DGM |  | 4,8 |  | 4,6 |  | 4.6 | 4,8 |
+| Taux de reprise par les chaînes de télévision partenaires de CFI | % | 59 | 52 |  | 58 | 63 |  |
+| Afrique francophone |  | 43 |  | 46,0 |  | 51 | 60,0 |
+| Afrique anglophone |  | 48 |  | 51,0 |  | 56 | 65 |
+| Afrique lusophone |  | 37 |  | 40,0 |  | 46 | 60,0 |
+| Asie |  | 63 |  | 64,0 |  | 92 | 66,0 |
+| Europe centrale et orientale |  | 89 |  | 91,0 |  | 92 | 91,0 |
+| Monde arabe |  | 75,0 |  | 77,0 |  | NA | 79,0 |
 <!-- /tableau -->
 
-2011 Cible PAP 2009
-
-Taux de projets associant des ONG
-
-90
-
-françaises à des partenaires étrangers non gouvernementaux
-
-Part du Fonds d’Urgence Humanitaire
-
-25
-
-s’appuyant sur des partenaires locaux
-
-Collectivités locales : effet de levier des
-
-4,8
-
-financements DGM
-
-Taux de reprise par les chaînes de télévision partenaires de CFI
-
-Afrique francophone 60,0
-
-Afrique anglophone 65
-
-Afrique lusophone 60,0
-
-Asie 66,0
-
-Europe centrale et orientale 91,0
-
-Monde arabe 79,0 Commentaires techniques
+Commentaires techniques
 
 Source des données : MAEE – Délégation pour l’action extérieure des collectivités territoriales, Mission relation avec la société civile puis AFD pour 2009, Centre de crise Sous-indicateur « Taux de projets associant des ONG françaises à des partenaires étrangers non gouvernementaux » :
 
@@ -2742,32 +2663,12 @@ Casablanca (le plus actif avec 1 137 600 heures de cours et près de 24 000 étu
 <!-- tableau id=p085-t317 pages=85 -->
 (du point de vue du citoyen)
 
-| Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision mi 2009 | 2009 Réalisation |
-| --- | --- | --- | --- | --- | --- |
-| % | 38 | 38 | 40 | 41 | 48 |
-| Nombre | 93 635 | 95 765 | 98 429 | 101 169 | 97 810 |
-| Nombre | 13 969 | 14 359 | 14 762 | 15 177 | 15 200 |
+|  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision mi 2009 | 2009 Réalisation | 2011 Cible PAP 2009 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Pourcentage de bacheliers étrangers issus de l’enseignement français à l’étranger poursuivant leurs études supérieures en France ou dans le cadre de notre coopération universitaire | % | 38 | 38 | 40 | 41 | 48 | 42 |
+| Nombre d’étudiants étrangers inscrits en master et doctorat dans l’enseignement supérieur français - ressortissants des pays en développement | Nombre | 93 635 | 95 765 | 98 429 | 101 169 | 97 810 | 103 987 |
+| Nombre d’étudiants étrangers inscrits en master et doctorat dans l’enseignement supérieur français - Ressortissants de certains pays émergents (Brésil, Chine, Inde et Mexique) | Nombre | 13 969 | 14 359 | 14 762 | 15 177 | 15 200 | 15 604 |
 <!-- /tableau -->
-
-2011 Cible PAP 2009
-
-Pourcentage de bacheliers étrangers issus
-
-42
-
-de l’enseignement français à l’étranger poursuivant leurs études supérieures en France ou dans le cadre de notre coopération universitaire
-
-Nombre d’étudiants étrangers inscrits en
-
-103 987
-
-master et doctorat dans l’enseignement supérieur français - ressortissants des pays en développement
-
-Nombre d’étudiants étrangers inscrits en
-
-15 604
-
-master et doctorat dans l’enseignement supérieur français - Ressortissants de certains pays émergents (Brésil, Chine, Inde et Mexique)
 
 Commentaires techniques
 

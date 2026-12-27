@@ -1080,14 +1080,14 @@ Les entreprises industrielles structurent les territoires, notamment ceux où el
 <!-- tableau id=p028-t107 pages=28 -->
 Indicateur n° 1 : Ecart entre le taux de croissance des entreprises aidées par l’Etat et le taux de croissance des entreprises comparables
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| points | ND | ND | ND | ND | - | \+ 2 |
-| points | ND | ND | ND | ND | - | \+ 2 |
-| points | \+ 25 | ND | \+ 36 | \+ 10 | \+ 10 | > 25 |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| a) Ecart entre le taux de croissance des entreprises participant aux pôles de compétitivité et le taux de croissance de l’ensemble des entreprises industrielles | points | ND | ND | ND | ND | - | \+ 2 |
+| b) Ecart entre le taux de croissance des entreprises impliquées dans une action collective nationale et le taux de croissance des entreprises du même secteur | points | ND | ND | ND | ND | - | \+ 2 |
+| c) Ecart entre le taux de croissance de la valeur ajoutée des entreprises aidées par OSEO-SOFARIS et le taux de croissance de la valeur ajoutée de l’ensemble des entreprises | points | \+ 25 | ND | \+ 36 | \+ 10 | \+ 10 | > 25 |
 <!-- /tableau -->
 
-a) Ecart entre le taux de croissance des entreprises participant aux pôles de compétitivité et le taux de croissance de l’ensemble des entreprises industrielles b) Ecart entre le taux de croissance des entreprises impliquées dans une action collective nationale et le taux de croissance des entreprises du même secteur c) Ecart entre le taux de croissance de la valeur ajoutée des entreprises aidées par OSEO-SOFARIS et le taux de croissance de la valeur ajoutée de l’ensemble des entreprises Précisions méthodologiques :
+Précisions méthodologiques :
 
 - Sous indicateur a : Ecart entre le taux de croissance des entreprises participant aux pôles de compétitivité et le taux de croissance de l’ensemble des entreprises industrielles.
 
@@ -1122,14 +1122,14 @@ Sources des données : OSEO-sofaris et base DIANE.
 <!-- tableau id=p029-t097 pages=29 -->
 Indicateur n° 2 : Taux de survie à trois ans des entreprises aidées
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| points | \+ 29 | ND | \+ 28 | \+ 20 | \+ 20 | > 20 |
-| points | ND | ND | ND | ND | > 10 | > 10 |
-| % | ND | ND | ND | ND | ND | > 80 |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| a) Ecart entre le taux de pérennité à 3 ans des entreprises nouvelles aidées par OSEO-SOFARIS et le taux de survie à 3 ans des entreprises créées en France | points | \+ 29 | ND | \+ 28 | \+ 20 | \+ 20 | > 20 |
+| b) Ecart entre le taux de survie à trois ans des entreprises aidées par le FISAC et le taux de survie des entreprises non aidées des secteurs comparables | points | ND | ND | ND | ND | > 10 | > 10 |
+| c) Taux de survie à 3 ans des entreprises aidées dans le cadre des mutations industrielles | % | ND | ND | ND | ND | ND | > 80 |
 <!-- /tableau -->
 
-a) Ecart entre le taux de pérennité à 3 ans des entreprises nouvelles aidées par OSEO-SOFARIS et le taux de survie à 3 ans des entreprises créées en France b) Ecart entre le taux de survie à trois ans des entreprises aidées par le FISAC et le taux de survie des entreprises non aidées des secteurs comparables c) Taux de survie à 3 ans des entreprises aidées dans le cadre des mutations industrielles Précisions méthodologiques :
+Précisions méthodologiques :
 
 - Sous-indicateur a : écart entre le taux de survie à trois ans des entreprises nouvelles aidées par OSEO-SOFARIS et le taux de survie à trois ans des entreprises créées en France.
 
@@ -1203,12 +1203,12 @@ La montée en puissance des grands pays d’Asie et d’Amérique latine est un 
 <!-- tableau id=p030-t602 pages=30 -->
 Indicateur n° 1 : Nombre d’entreprises clientes des prestations payantes du réseau international du Minéfi et d’UBIFRANCE
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| % | ND | ND | 10 787 | 11 300 | 11 865 | 14 400 |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Nombre d’entreprises clientes des prestations payantes d’UBIFRANCE et du réseau international du MINEFI | % | ND | ND | 10 787 | 11 300 | 11 865 | 14 400 |
 <!-- /tableau -->
 
-Nombre d’entreprises clientes des prestations payantes d’UBIFRANCE et du réseau international du MINEFI Précisions méthodologiques :
+Précisions méthodologiques :
 
 Mode de calcul : nombre d’entreprises distinctes hors administration ayant bénéficié de prestations payantes d’UBIFRANCE et du réseau international du MINEFI au cours de l’année.
 
@@ -1229,12 +1229,10 @@ La collecte des données de base est réalisée par le système automatisé de g
 <!-- tableau id=p031-t196 pages=31 -->
 Indicateur n° 2 : Niveau de satisfaction des entreprises clientes par rapport aux prestations payantes fournies par le réseau international du MINEFI et UBIFRANCE
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| % | ND | ND | 95 | > 90 | > 90 | > 90 |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| taux des prestations payantes d’UBIFRANCE et du réseau international du MINEFI pour lesquelles les clients se sont déclarés satisfaits ou très satisfaits | % | ND | ND | 95 | > 90 | > 90 | > 90 |
 <!-- /tableau -->
-
-taux des prestations payantes d’UBIFRANCE et du réseau international du MINEFI pour lesquelles les clients se sont déclarés satisfaits ou très satisfaits
 
 ###### Précisions méthodologiques :
 
@@ -1301,12 +1299,12 @@ Sources des données : Observatoire de l’énergie (DGEMP).
 <!-- tableau id=p032-t552 pages=32 -->
 Indicateur n° 2 : Efficience des programmes de l’Agence de l’environnement et de la maîtrise de l’énergie (ADEME) en matière d’utilisation rationnelle de l’énergie (énergie économisée grâce aux programmes de l’ADEME relatifs à l’utilisation rationnelle de l’énergie dans les différents secteurs, rapporté au coût de ces programmes)
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2006 › cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| TEP/k€ | 0,85 | 1,69 | 1,23 | 1,79 | 1,77 | 1,77 |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2006 › cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Nombre de tep/an économisés grâce aux programmes de l’Agence de l’environnement et de la maîtrise de l’énergie (ADEME) relatifs à l’utilisation rationnelle de l’énergie dans les différents secteurs, rapporté au coût de ces programmes | TEP/k€ | 0,85 | 1,69 | 1,23 | 1,79 | 1,77 | 1,77 |
 <!-- /tableau -->
 
-Nombre de tep/an économisés grâce aux programmes de l’Agence de l’environnement et de la maîtrise de l’énergie (ADEME) relatifs à l’utilisation rationnelle de l’énergie dans les différents secteurs, rapporté au coût de ces programmes Précisions méthodologiques :
+Précisions méthodologiques :
 
 Mode de calcul : nombre de tonnes équivalant pétrole (tep) économisées chaque année / coût des programmes correspondants de l’ADEME.
 
@@ -1321,13 +1319,11 @@ Le contrat de plan Etat-ADEME arrivant à échéance en 2006, et aucune hypothè
 <!-- tableau id=p033-t091 pages=33 -->
 Afin de faciliter la lecture de l’indicateur, les valeurs absolues permettant son calcul sont fournies à titre d’information :
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision |
-| --- | --- | --- | --- | --- | --- |
-| Tep | 37 300 | 115 000 | 55 100 | 115 000 | 115 000 |
-| Milliers d’euros | 43 750 | 68 034 | 44 904 | 64 136 | 65 000 |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision |
+| --- | --- | --- | --- | --- | --- | --- |
+| Nombre de tep économisées par an | Tep | 37 300 | 115 000 | 55 100 | 115 000 | 115 000 |
+| Coût des programmes correspondants de l’ADEME | Milliers d’euros | 43 750 | 68 034 | 44 904 | 64 136 | 65 000 |
 <!-- /tableau -->
-
-Nombre de tep économisées par an Coût des programmes correspondants de l’ADEME
 
 ###### Sources des données : ADEME
 
@@ -1346,13 +1342,13 @@ Les indicateurs portent sur les principaux leviers de cette action, qui sont, po
 <!-- tableau id=p033-t397 pages=33 -->
 Indicateur n° 1 : Effet des procédures d’appel d’offre et tarifs réglementés sur la production d’électricité d’origine renouvelable
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| % | 100 | 100 | 100 | 100 | 100 | 50 |
-| % | 15 | 16 | 14 | 15 | 15,5 | 21 |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| a) Part de la production d’électricité d’origine renouvelable obtenue par procédure d’appel d’offre ou tarifs réglementés/consommation d’électricité d’origine renouvelable | % | 100 | 100 | 100 | 100 | 100 | 50 |
+| b) Part de la production d’électricité d’origine renouvelable obtenue par procédure d’appel d’offre ou tarifs réglementés/consommation totale d’électricité | % | 15 | 16 | 14 | 15 | 15,5 | 21 |
 <!-- /tableau -->
 
-a) Part de la production d’électricité d’origine renouvelable obtenue par procédure d’appel d’offre ou tarifs réglementés/consommation d’électricité d’origine renouvelable b) Part de la production d’électricité d’origine renouvelable obtenue par procédure d’appel d’offre ou tarifs réglementés/consommation totale d’électricité Précisions méthodologiques :
+Précisions méthodologiques :
 
 Modalités d’interprétation : Le sous indicateur a) risque de rester à 100% tant que les énergies renouvelables ne sont pas compétitives et doivent être soutenues par des dispositifs appropriés (tarifs réglementés et appels d’offre).
 
@@ -1367,14 +1363,12 @@ Source des données : Observatoire de l’énergie (DGEMP) - Le volume de la pro
 <!-- tableau id=p034-t107 pages=34 -->
 Indicateur n° 2 : Accroissement annuel de la production d’énergie renouvelable thermique résultant des aides de l’ADEME et du crédit d’impôt pour les particuliers
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| % | 60 | 60 | 25 | 40 | 30 | 30 |
-| % | 40 | ND | 30 | 25 | 30 | 30 |
-| % | ND | ND | ND | 20 | 40 | 30 |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| a) Evolution annuelle de la surface de capteurs solaires thermiques dans le secteur tertiaire et le secteur collectif due à l’action de l’ADEME | % | 60 | 60 | 25 | 40 | 30 | 30 |
+| b) Evolution annuelle de la quantité d’énergie thermique produite par la consommation de bois dans les chaufferies due à l’action de l’ADEME | % | 40 | ND | 30 | 25 | 30 | 30 |
+| c) Evolution annuelle du nombre des pompes à chaleur, chauffe-eau solaires individuels et appareils à bois bénéficiant du crédit d’impôt ouvert aux particuliers | % | ND | ND | ND | 20 | 40 | 30 |
 <!-- /tableau -->
-
-a) Evolution annuelle de la surface de capteurs solaires thermiques dans le secteur tertiaire et le secteur collectif due à l’action de l’ADEME b) Evolution annuelle de la quantité d’énergie thermique produite par la consommation de bois dans les chaufferies due à l’action de l’ADEME c) Evolution annuelle du nombre des pompes à chaleur, chauffe-eau solaires individuels et appareils à bois bénéficiant du crédit d’impôt ouvert aux particuliers
 
 ###### Précisions méthodologiques :
 
@@ -1409,12 +1403,12 @@ La qualité de l’enseignement et de la recherche pratiquée dans les établiss
 <!-- tableau id=p035-t097 pages=35 -->
 Indicateur n° 1 : Evolution de la productivité des écoles d’ingénieurs
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| % | ND | ND | ND | ND | > 1,8 | > 1,5 |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Evolution de la productivité des écoles d’ingénieurs | % | ND | ND | ND | ND | > 1,8 | > 1,5 |
 <!-- /tableau -->
 
-Evolution de la productivité des écoles d’ingénieurs Précisions méthodologiques :
+Précisions méthodologiques :
 
 ###### Mode de calcul :
 
@@ -1429,14 +1423,14 @@ Les écoles, sur la base du nombre de leurs élèves diplômés (ingénieur, mas
 <!-- tableau id=p035-t317 pages=35 -->
 Indicateur n° 2 : Taux de placement à 6 mois des élèves diplômés des écoles d’ingénieurs et des stagiaires des instituts de promotion commerciale, des chambres de commerce et d’industrie (CCI) et de l’Institut de formation commerciale permanente (IFOCOP)
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| % | ND | ND | ND | ND | > 85 | > 85 |
-| % | 87,14 | 82,16 | ND | 83 | > 85 | > 85 |
-| % | 69,50 | 75 | ND | 75 | > 75 | >75 |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| a) Diplômé des écoles d’ingénieurs (Mines, GET, SUPELEC) et de l’ENSCI | % | ND | ND | ND | ND | > 85 | > 85 |
+| b) Stagiaires de l’IFOCOP | % | 87,14 | 82,16 | ND | 83 | > 85 | > 85 |
+| c) Stagiaires des instituts de promotion commerciale des CCI | % | 69,50 | 75 | ND | 75 | > 75 | >75 |
 <!-- /tableau -->
 
-a) Diplômé des écoles d’ingénieurs (Mines, GET, SUPELEC) et de l’ENSCI b) Stagiaires de l’IFOCOP c) Stagiaires des instituts de promotion commerciale des CCI Précisions méthodologiques :
+Précisions méthodologiques :
 
 ###### Mode de calcul :
 
@@ -1483,13 +1477,13 @@ L’indicateur permet de déterminer si les nouvelles règles édictées produis
 <!-- tableau id=p036-t307 pages=36 -->
 Indicateur n° 1 : Complexité administrative ressentie au moment de la création d’entreprise
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| % | 80 | ND | 72 | ND | 65 | 50 |
-| % | 74 |  | 69 |  |  |  |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| France | % | 80 | ND | 72 | ND | 65 | 50 |
+| Europe | % | 74 |  | 69 |  |  |  |
 <!-- /tableau -->
 
-France Europe Précisions méthodologiques :
+Précisions méthodologiques :
 
 Mode de calcul : % de personnes répondant d’accord ou tout à fait d’accord à la question : « Etes-vous tout à fait d'accord, d'accord, pas d'accord ou pas d'accord du tout, avec l’opinion suivante : Il est difficile de créer sa propre affaire à cause de la complexité des procédures administratives. ».
 
@@ -3808,16 +3802,11 @@ Les principaux leviers d’action mis en œuvre pour atteindre cet objectif sont
 <!-- tableau id=p088-t207 pages=88 -->
 Indicateur n° 1 : Nombre d’accidents dus aux produits, équipements et installations soumis aux contrôles techniques sur une période donnée.
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 cible › Inférieur ou égal à la moyenne des trois dernières |
-| --- | --- | --- | --- | --- | --- | --- |
-| Nombre | ND | ND | ND | ND | ND | années |
-|  |  |  |  |  |  | Inférieur ou égal à la moyenne des trois dernières |
-| Nombre | ND | ND | ND | ND | ND | années |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 › cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Nombre d’accidents ayant entraîné des dommages corporels, et relatifs aux installations de gaz combustible ainsi qu’au transport et à la distribution de gaz par canalisation | Nombre | ND | ND | ND | ND | ND | Inférieur ou égal à la moyenne des trois dernières années |
+| Nombre d’accidents (hors trajets) mortels ou ayant entraîné un arrêt de travail de plus de 56 jours dans les mines et carrières, en application de l’article 85 du code minier et du RGIE | Nombre | ND | ND | ND | ND | ND | Inférieur ou égal à la moyenne des trois dernières années |
 <!-- /tableau -->
-
-Nombre d’accidents ayant entraîné des dommages corporels, et relatifs aux installations de gaz combustible ainsi qu’au transport et à la distribution de gaz par canalisation
-
-Nombre d’accidents (hors trajets) mortels ou ayant entraîné un arrêt de travail de plus de 56 jours dans les mines et carrières, en application de l’article 85 du code minier et du RGIE
 
 Précisions méthodologiques : Indicateur en construction. Les premières données, relatives aux années 2005 et 2006, seront disponibles dans le PAP joint au PLF 2007.
 
@@ -3876,12 +3865,12 @@ Ces actions constituent les leviers d’action spécifiques de l’objectif et c
 <!-- tableau id=p089-t632 pages=89 -->
 Indicateur n° 1 : Proportion des instruments trouvés conformes à la réglementation lors de leur vérification périodique pour les catégories dont le taux de vérification est d’au moins 80 %.
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| % | ND | ND | ND | ND | ≥ 90 | ≥ 90 |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Exemple : parc national des «ensembles de mesurage routiers» (pompes à essences) | % | ND | ND | ND | ND | ≥ 90 | ≥ 90 |
 <!-- /tableau -->
 
-Exemple : parc national des «ensembles de mesurage routiers» (pompes à essences) Précisions méthodologiques :
+Précisions méthodologiques :
 
 Mode de calcul : Nombre d’instruments trouvés conformes à la réglementation (c’est-à-dire commettant une erreur inférieure à l’erreur maximale tolérée) divisé par le nombre total des instruments effectivement vérifiés.
 
@@ -3896,12 +3885,12 @@ Sources des données : La surveillance du parc des instruments de mesure réglem
 <!-- tableau id=p090-t170 pages=90 -->
 Indicateur n° 2 : Réduction du préjudice financier pour les consommateurs usagers des ensembles de mesurage routier (pompes à essences), obtenu par la réduction des erreurs de mesurage grâce aux contrôles réalisés par l’Etat.
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| M€ | ND | ND | ND | ND | > 220 | > 220 |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Réduction du préjudice financier pour les consommateurs de carburant | M€ | ND | ND | ND | ND | > 220 | > 220 |
 <!-- /tableau -->
 
-Réduction du préjudice financier pour les consommateurs de carburant Précisions méthodologiques :
+Précisions méthodologiques :
 
 ###### Mode de calcul : l = [(0,005-Em) x Vt x Pum ] avec
 
@@ -3956,15 +3945,15 @@ La plupart des demandes d’autorisations déposées par les exploitants nécess
 <!-- tableau id=p091-t227 pages=91 -->
 Indicateur n° 1 : Nombre d’incidents ou d’accidents (selon leur classement sur l’échelle internationale des événements nucléaires - INES).
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| Nombre | 148 | ND | 92 | * | * | * |
-| Nombre | 1 | ND | 1 | < 5 | < 5 | < 5 |
-| Nombre | 0 | ND | 0 | ≤ 1 | ≤ 1 | ≤ 1 |
-| Nombre | 0 | ND | 0 | 0 | 0 | 0 |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Incidents de niveau 1 - Anomalie | Nombre | 148 | ND | 92 | * | * | * |
+| Incidents de niveau 2 - Incident | Nombre | 1 | ND | 1 | < 5 | < 5 | < 5 |
+| Incidents de niveau 3 - Incident grave | Nombre | 0 | ND | 0 | ≤ 1 | ≤ 1 | ≤ 1 |
+| Accidents de niveaux 4 à 7 - Accident | Nombre | 0 | ND | 0 | 0 | 0 | 0 |
 <!-- /tableau -->
 
-Incidents de niveau 1 - Anomalie Incidents de niveau 2 - Incident Incidents de niveau 3 - Incident grave Accidents de niveaux 4 à 7 - Accident Il convient d’observer que le seul nombre d’incidents détectés et déclarés l’année N ne détermine pas la probabilité que survienne un accident grave. A périmètre constant, une augmentation importante du nombre d'incidents, comme une diminution, ne signifie pas que la sûreté nucléaire et la radioprotection ont nettement régressé, ou progressé. Dans de tels cas, les pouvoirs publics doivent s'interroger sur les origines de ces variations, une diminution du nombre d'incidents pouvant être liée, par exemple, à une dégradation des capacités de leur détection par les exploitants nucléaires.
+Il convient d’observer que le seul nombre d’incidents détectés et déclarés l’année N ne détermine pas la probabilité que survienne un accident grave. A périmètre constant, une augmentation importante du nombre d'incidents, comme une diminution, ne signifie pas que la sûreté nucléaire et la radioprotection ont nettement régressé, ou progressé. Dans de tels cas, les pouvoirs publics doivent s'interroger sur les origines de ces variations, une diminution du nombre d'incidents pouvant être liée, par exemple, à une dégradation des capacités de leur détection par les exploitants nucléaires.
 
 ###### * : pas de cible, le nombre d’incidents de niveau 1 n’étant pas à lui seul un indicateur de sûreté
 
@@ -3985,15 +3974,15 @@ Source des données : Autorité de sûreté nucléaire (ASN).
 <!-- tableau id=p091-t543 pages=91 -->
 Indicateur n° 2 : Réduction des doses de rayonnements ionisants reçues
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| mSv/an | 0,01 | ND | 0,01 | < 0,02 | < 0,02 | < 0,02 |
-| › * | * | ND | * | * | * | * |
-| › * | * | ND | * | * | * | * |
-| Nombre | 104 | ND | < 120 | < 120 | < 120 | < 120 |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Evolution des doses de rayonnements ionisants reçues par les riverains d’installations nucléaires. | mSv/an | 0,01 | ND | 0,01 | < 0,02 | < 0,02 | < 0,02 |
+| Evolution des doses de rayonnements ionisants reçues par les habitants des zones prioritaires au titre des risques liés au radon. | › * | * | ND | * | * | * | * |
+| Evolution des doses de rayonnements ionisants reçues par les patients, bénéficiaires d’examens de radiologie. | › * | * | ND | * | * | * | * |
+| Evolution des doses de rayonnements ionisants reçues par les travailleurs intervenants en zone nucléaire. | Nombre | 104 | ND | < 120 | < 120 | < 120 | < 120 |
 <!-- /tableau -->
 
-Evolution des doses de rayonnements ionisants reçues par les riverains d’installations nucléaires. Evolution des doses de rayonnements ionisants reçues par les habitants des zones prioritaires au titre des risques liés au radon. Evolution des doses de rayonnements ionisants reçues par les patients, bénéficiaires d’examens de radiologie. Evolution des doses de rayonnements ionisants reçues par les travailleurs intervenants en zone nucléaire. Précisions méthodologiques :
+Précisions méthodologiques :
 
 Il est à noter que les différentes lignes de l’indicateur seront régulièrement revues en fonction de l’évolution des connaissances en matière de « doses » reçues.
 
@@ -4022,13 +4011,11 @@ Par ailleurs, elles devront être ajustées pour gagner en pertinence, à mesure
 <!-- tableau id=p092-t336 pages=92 -->
 Indicateur n° 3 : Maîtrise des délais de publication des décrets et arrêtés individuels et des décisions de l’Autorité de sûreté nucléaire.
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| % | ND | ND | 70 | 75 | 80 | 80 |
-| % | ND | ND | 20 | 25 | 20 | 20 |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Décisions de l’ASN de l’année N prises dans les délais prévus | % | ND | ND | 70 | 75 | 80 | 80 |
+| Décisions de l’ASN de l’année N prises avec un retard inférieur à 30% du délai total. | % | ND | ND | 20 | 25 | 20 | 20 |
 <!-- /tableau -->
-
-Décisions de l’ASN de l’année N prises dans les délais prévus Décisions de l’ASN de l’année N prises avec un retard inférieur à 30% du délai total.
 
 ###### Précisions méthodologiques :
 
@@ -4041,14 +4028,12 @@ Mode de calcul : Le calcul du délai de publication court à compter du dépôt 
 <!-- tableau id=p092-t531 pages=92 -->
 Indicateur n° 4 : Ancienneté moyenne des décisions de l’Autorité de sûreté nucléaire non rendues au 31 décembre.
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| Mois | ND | ND | 24 | 22 | 20 | 18 |
-| Mois | ND | ND | 12 | 11 | 10 | 9 |
-| mois | ND | ND | 5 | 4 | 3 | 3 |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Projets de décret | Mois | ND | ND | 24 | 22 | 20 | 18 |
+| Projets d’arrêté | Mois | ND | ND | 12 | 11 | 10 | 9 |
+| Demandes pour une décision de l’ASN | mois | ND | ND | 5 | 4 | 3 | 3 |
 <!-- /tableau -->
-
-Projets de décret Projets d’arrêté Demandes pour une décision de l’ASN
 
 ###### Précisions méthodologiques :
 
@@ -5998,18 +5983,18 @@ Source des données : Système d’information de la DGCCRF.
 <!-- tableau id=p135-t404 pages=135 -->
 Indicateur n° 4 : Nombre d’indices de pratiques anticoncurrentielles dans un secteur défini/nombre total d’indices recueillis (comparé à la part de ce secteur dans le PIB)
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | (*) cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| % | 21,6 |  | 21,56 | 21,4 | 21 | 20 |
-| % | > 10 |  | > 10 |  |  |  |
-| % | 1,36 |  | 1,36 | 1,4 | 1,4 | 2 |
-| % | 2,17 |  | 2,20 |  |  |  |
-| % | 7,98 |  | 7,69 | 7,7 | 8 | 8 |
-| % | 6,17 |  | 5,80 |  |  |  |
-| % | 514 |  | 520 | 520 |  |  |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | (*) cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Nombre d’indices de PAC dans le secteur du BTP/nombre total d’indices recueillis | % | 21,6 |  | 21,56 | 21,4 | 21 | 20 |
+| Part du BTP dans le PIB | % | > 10 |  | > 10 |  |  |  |
+| Nombre d’indices de PAC dans le secteur des télécoms/nombre total d’indices recueillis | % | 1,36 |  | 1,36 | 1,4 | 1,4 | 2 |
+| Part des télécoms dans le PIB | % | 2,17 |  | 2,20 |  |  |  |
+| Nombre d’indices de PAC dans le secteur de la santé/nombre total d’indices recueillis | % | 7,98 |  | 7,69 | 7,7 | 8 | 8 |
+| Part de la santé dans le PIB | % | 6,17 |  | 5,80 |  |  |  |
+| Nombre total d’indices recueillis | % | 514 |  | 520 | 520 |  |  |
 <!-- /tableau -->
 
-Nombre d’indices de PAC dans le secteur du BTP/nombre total d’indices recueillis Part du BTP dans le PIB Nombre d’indices de PAC dans le secteur des télécoms/nombre total d’indices recueillis Part des télécoms dans le PIB Nombre d’indices de PAC dans le secteur de la santé/nombre total d’indices recueillis Part de la santé dans le PIB Nombre total d’indices recueillis (*) tendance ; la cible détaillée sera liée, chaque année, à la directive annuelle nationale d’orientation, qui pourra modifier les secteurs économiques prioritaires en terme de contrôle.
+(*) tendance ; la cible détaillée sera liée, chaque année, à la directive annuelle nationale d’orientation, qui pourra modifier les secteurs économiques prioritaires en terme de contrôle.
 
 ###### Précisions méthodologiques :
 
@@ -6036,15 +6021,13 @@ Les deux premiers indicateurs mesurent  les délais moyens de réponse des trois
 <!-- tableau id=p136-t319 pages=136 -->
 Indicateur n° 1 : Délai moyen de réponse aux demandes d’avis
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| Jours | 16 |  | 16 | 15 | 15 | 15 |
-| Jours | 21 |  | 21 | 15 | 15 | 15 |
-| Jours | 16 |  | 14 | 14 | 14 | 14 |
-| Mois | 6 |  | 3 | 3 | 3 | 3 |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| ARCEP - avis tarifaires | Jours | 16 |  | 16 | 15 | 15 | 15 |
+| ARCEP - projets de textes | Jours | 21 |  | 21 | 15 | 15 | 15 |
+| CRE | Jours | 16 |  | 14 | 14 | 14 | 14 |
+| Conseil de la concurrence | Mois | 6 |  | 3 | 3 | 3 | 3 |
 <!-- /tableau -->
-
-ARCEP - avis tarifaires ARCEP - projets de textes CRE Conseil de la concurrence
 
 ###### Précisions méthodologiques :
 
@@ -6063,14 +6046,12 @@ Conseil de la concurrence : pas de délai légal, sauf le délai de 3 mois pour 
 <!-- tableau id=p136-t601 pages=136 -->
 Indicateur n° 2 : Délai de traitement des différends et plaintes
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| Mois | 6 |  | 4 | 4 | 4 | 4 |
-| Jours | 81 |  | 57 | 55 | 55 | 55 |
-| Mois | 36 |  | 36 | 18 | 12 | 12 |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| ARCEP | Mois | 6 |  | 4 | 4 | 4 | 4 |
+| CRE | Jours | 81 |  | 57 | 55 | 55 | 55 |
+| Conseil de la concurrence | Mois | 36 |  | 36 | 18 | 12 | 12 |
 <!-- /tableau -->
-
-ARCEP CRE Conseil de la concurrence
 
 ###### Précisions méthodologiques :
 
@@ -6093,14 +6074,12 @@ Conseil de la concurrence : pas de délai légal, le sous-indicateur mesure le d
 <!-- tableau id=p137-t155 pages=137 -->
 Indicateur n° 3 : Taux d’annulation sur la forme des décisions prononcées dans l’année
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| % | 11 | ND | 0 | ND | 0 | 0 |
-| % | 0 | ND | 11 | 5 | 5 | 0 |
-| % | 0,9 | 0 | 0,9 | 0 | 0 | 0 |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| ARCEP | % | 11 | ND | 0 | ND | 0 | 0 |
+| CRE | % | 0 | ND | 11 | 5 | 5 | 0 |
+| Conseil de la concurrence | % | 0,9 | 0 | 0,9 | 0 | 0 | 0 |
 <!-- /tableau -->
-
-ARCEP CRE Conseil de la concurrence
 
 ###### Précisions méthodologiques :
 
@@ -6130,13 +6109,11 @@ L’objectif est d’obtenir que les produits (non alimentaires ou alimentaires)
 <!-- tableau id=p137-t624 pages=137 -->
 Indicateur n° 1 : Taux de fiches de conclusion transmises à l’unité d’alerte dans les 30 jours et taux de contre-visites chez les entreprises déclarant le signalant
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| % | ND | ND | ND | 80 | 95 | 95 |
-| % | ND | ND | ND | 50 | 80 | 80 |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Taux de fiches de conclusion transmises à l’unité d’alerte dans les 30 jours | % | ND | ND | ND | 80 | 95 | 95 |
+| Taux de contre-visites chez les entreprises déclarant le signalant | % | ND | ND | ND | 50 | 80 | 80 |
 <!-- /tableau -->
-
-Taux de fiches de conclusion transmises à l’unité d’alerte dans les 30 jours Taux de contre-visites chez les entreprises déclarant le signalant
 
 <!-- p. 138 -->
 <!-- entete-page: PLF 2006 Programme 199 : Régulation et sécurisation des échanges de biens et services -->
@@ -6181,16 +6158,16 @@ Sur le plan opérationnel, l’action répressive de la DGDDI s’inscrit dans l
 <!-- tableau id=p139-t107 pages=139 -->
 Indicateur n° 1 : Montant des saisies de stupéfiants, de tabacs et d’alcools de contrebande (valeur des marchandises saisies).
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| M€ | 304,2* |  | 291,3 | 300 | 310 | 310**** |
-| M€ | 41,6** |  | 38,3 | 42 | 45 | 50**** |
-| Nombre | ND |  | 8900 | 10000 | 10500 | 11500 |
-| M€ | 1,3 |  | 3,7*** | 2 | 2,5 | 2,5**** |
-| Tonne | 62,7 |  | 75,5 | 80 | 85 | 90**** |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Montant des saisies de stupéfiants | M€ | 304,2* |  | 291,3 | 300 | 310 | 310**** |
+| Montant des saisies de tabacs et cigarettes de contrebande | M€ | 41,6** |  | 38,3 | 42 | 45 | 50**** |
+| Nombre de constatations portant sur les tabacs et cigarettes | Nombre | ND |  | 8900 | 10000 | 10500 | 11500 |
+| Montant des saisies d’alcools de contrebande | M€ | 1,3 |  | 3,7*** | 2 | 2,5 | 2,5**** |
+| Quantités de résine de cannabis saisies | Tonne | 62,7 |  | 75,5 | 80 | 85 | 90**** |
 <!-- /tableau -->
 
-Montant des saisies de stupéfiants Montant des saisies de tabacs et cigarettes de contrebande Nombre de constatations portant sur les tabacs et cigarettes Montant des saisies d’alcools de contrebande Quantités de résine de cannabis saisies * Au cours de l’année 2003, la DGDDI a saisi près de 4 tonnes de cocaïne, ce qui constitue une année exceptionnelle et a pour conséquence un montant des saisies de stupéfiants supérieur à l’année 2004. ** Au cours de la période 2000/2003, la DGDDI a saisi chaque année plus de 210 tonnes de cigarettes contre 171 tonnes en 2004. *** En 2004, la DGDDI a réalisé des saisies exceptionnelles d’alcools, contrastant avec la tendance confirmée ces dernières années d’une diminution des saisies, imputable au recul général de ce type de fraude. **** La cible de résultats est susceptible d’être ajustée dans le cadre du contrat de performance 2006-2008 de la DGDDI, en préparation.
+* Au cours de l’année 2003, la DGDDI a saisi près de 4 tonnes de cocaïne, ce qui constitue une année exceptionnelle et a pour conséquence un montant des saisies de stupéfiants supérieur à l’année 2004. ** Au cours de la période 2000/2003, la DGDDI a saisi chaque année plus de 210 tonnes de cigarettes contre 171 tonnes en 2004. *** En 2004, la DGDDI a réalisé des saisies exceptionnelles d’alcools, contrastant avec la tendance confirmée ces dernières années d’une diminution des saisies, imputable au recul général de ce type de fraude. **** La cible de résultats est susceptible d’être ajustée dans le cadre du contrat de performance 2006-2008 de la DGDDI, en préparation.
 
 ###### Précisions méthodologiques :
 
@@ -6260,13 +6237,13 @@ Cet objectif vise à répondre aux demandes d’information des publics externes
 <!-- tableau id=p140-t605 pages=140 -->
 Indicateur n° 1 : Taux de prise en charge des appels reçus par les centres nationaux d’appel et d’information
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| % | Sans objet | Sans objet | Sans objet | Sans objet | 65 | 65* |
-| % | ND | 50 | 30 | 65 | 66 | 70 |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| DGDDI | % | Sans objet | Sans objet | Sans objet | Sans objet | 65 | 65* |
+| DGCCRF | % | ND | 50 | 30 | 65 | 66 | 70 |
 <!-- /tableau -->
 
-DGDDI DGCCRF *La cible de résultats est susceptible d’être ajustée dans le cadre du contrat de performance 2006-2008 de la DGDDI, en préparation.
+*La cible de résultats est susceptible d’être ajustée dans le cadre du contrat de performance 2006-2008 de la DGDDI, en préparation.
 
 ###### Précisions méthodologiques :
 
@@ -6287,13 +6264,13 @@ Source des données : Systèmes d’information de la DGDDI et de la DGCCRF.
 <!-- tableau id=p141-t165 pages=141 -->
 Indicateur n° 2 : Taux de satisfaction des usagers
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| % | ND | ND | ND | ND | 65 | 65* |
-| % | 81,11 | ND | 83,75 | 83 | 84 | 85 |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Taux de satisfaction des usagers sur leur accueil dans les services de la DGDDI | % | ND | ND | ND | ND | 65 | 65* |
+| Taux de satisfaction sur les réponses écrites aux courriers des consommateurs à la DGCCRF | % | 81,11 | ND | 83,75 | 83 | 84 | 85 |
 <!-- /tableau -->
 
-Taux de satisfaction des usagers sur leur accueil dans les services de la DGDDI Taux de satisfaction sur les réponses écrites aux courriers des consommateurs à la DGCCRF *La cible de résultats est susceptible d’être ajustée dans le cadre du contrat de performance 2006-2008 de la DGDDI, en préparation.
+*La cible de résultats est susceptible d’être ajustée dans le cadre du contrat de performance 2006-2008 de la DGDDI, en préparation.
 
 ###### Précisions méthodologiques :
 
@@ -8416,14 +8393,12 @@ Le souci de l’efficience se traduit également par un quatrième indicateur me
 <!-- tableau id=p185-t536 pages=185 -->
 Indicateur n° 1 : Coût de gestion/encours des prestations
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| M€ |  |  |  | 13,9 | 13,5 |  |
-| M€ |  |  |  | 710 | 695 |  |
-| % | ND | ND | ND | 2 | 2 | 1,8 |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| coût de gestion | M€ |  |  |  | 13,9 | 13,5 |  |
+| Encours des prestations | M€ |  |  |  | 710 | 695 |  |
+| Ratio : Coût de gestion/encours des prestations | % | ND | ND | ND | 2 | 2 | 1,8 |
 <!-- /tableau -->
-
-coût de gestion Encours des prestations Ratio : Coût de gestion/encours des prestations
 
 Les valeurs absolues du ratio établies à titre prévisionnel pour 2005 et 2006 sont fournies à titre d’information, pour compléter la lecture de l’indicateur. L’engagement en termes de performance porte sur le ratio lui-même.
 

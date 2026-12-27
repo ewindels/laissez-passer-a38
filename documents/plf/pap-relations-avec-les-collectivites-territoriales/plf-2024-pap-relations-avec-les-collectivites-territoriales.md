@@ -1523,20 +1523,12 @@ Ils disposent néanmoins d’un dispositif de mesure de la performance adapté �
 <!-- tableau id=p050-t301 pages=50 -->
 INDICATEUR 1.1 : Nombre, montant moyen et volume des rectifications du montant des dotations opérées en cours d’année (du point de vue de l’usager)
 
-| Unité | Indicateur de contexte | Tendance attendue pour l’évolution | 2021 réalisation | 2022 réalisation | 2023 prévision PAP 2023 | 2023 prévision actualisée | 2024 prévision |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Nombre | so | Stable | 5 | 4 | < 150 | < 25 | < 25 |
-| € | so | Stable | 145 233 | 894 197 | < 30 000 | < 500 000 | < 500 000 |
-| % | so | Stable | 0,003 % | 0,01 % | < 0,01 | < 0,01 | < 0,01 |
+|  | Unité | Indicateur de contexte | Tendance attendue pour l’évolution | 2021 réalisation | 2022 réalisation | 2023 prévision PAP 2023 | 2023 prévision actualisée | 2024 prévision | 2025 cible |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Nombre de rectifications | Nombre | so | Stable | 5 | 4 | < 150 | < 25 | < 25 | < 25 |
+| Montant moyen des rectifications | € | so | Stable | 145 233 | 894 197 | < 30 000 | < 500 000 | < 500 000 | < 500 000 |
+| Volume (en % de la DGF et du FSRIF) | % | so | Stable | 0,003 % | 0,01 % | < 0,01 | < 0,01 | < 0,01 | < 0,01 |
 <!-- /tableau -->
-
-2025 cible
-
-Nombre de rectifications < 25
-
-Montant moyen des rectifications < 500 000
-
-Volume (en % de la DGF et du FSRIF) < 0,01
 
 Précisions méthodologiques
 

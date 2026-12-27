@@ -560,53 +560,15 @@ L’objectif est déterminé par la contrainte absolue d’un compte créditeur 
 <!-- tableau id=p024-t235 pages=24 -->
 (du point de vue du citoyen)
 
-| Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée | 2014 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| Nombre d’occurrences | 0 | 2 | 0 | 0 | 0 |
-| Note entre 1 et 4 | 2 | 2 | 1 | 2 | 1 |
-| Note entre 1 et 4 | 1 | 1 | 1 | 1 | 1 |
-| Note entre 1 et 4 | 1 | 1 | 1 | 1 | 1 |
-| Note entre 1 et 4 | 1 | 1 | 1 | 1 | 1 |
-| Note entre 1 et 4 | 1 | 1 | 1 | 1 | 1 |
+|  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée | 2014 Prévision | 2015 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Incidents ou infractions au cahier interne de procédures | Nombre d’occurrences | 0 | 2 | 0 | 0 | 0 | 0 |
+| Notation externe du contrôle interne : Système de contrôle des opérations et des procédures internes | Note entre 1 et 4 | 2 | 2 | 1 | 2 | 1 | 1 |
+| Notation externe du contrôle interne : Organisation comptable et traitement de l’information | Note entre 1 et 4 | 1 | 1 | 1 | 1 | 1 | 1 |
+| Notation externe du contrôle interne : Système de mesure des risques et des résultats | Note entre 1 et 4 | 1 | 1 | 1 | 1 | 1 | 1 |
+| Notation externe du contrôle interne : Système de surveillance et de maîtrise des risques | Note entre 1 et 4 | 1 | 1 | 1 | 1 | 1 | 1 |
+| Notation externe du contrôle interne : Système de documentation et d’information | Note entre 1 et 4 | 1 | 1 | 1 | 1 | 1 | 1 |
 <!-- /tableau -->
-
-2015 Cible
-
-Incidents ou infractions au cahier interne
-
-0
-
-de procédures
-
-Notation externe du contrôle interne :
-
-1
-
-Système de contrôle des opérations et des procédures internes
-
-Notation externe du contrôle interne :
-
-1
-
-Organisation comptable et traitement de l’information
-
-Notation externe du contrôle interne :
-
-1
-
-Système de mesure des risques et des résultats
-
-Notation externe du contrôle interne :
-
-1
-
-Système de surveillance et de maîtrise des risques
-
-Notation externe du contrôle interne :
-
-1
-
-Système de documentation et d’information
 
 Précisions méthodologiques
 

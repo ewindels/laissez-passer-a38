@@ -2117,23 +2117,11 @@ K€
 <!-- tableau id=p068-t661 pages=68 -->
 (du point de vue du contribuable)
 
-| Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision actualisée | 2012 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| k€ | nd | nd |  | 120 000 | 122 000 |
-| % | nd | nd | > 2,2 | > 2,2 | > 2,2 |
+|  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision actualisée | 2012 Prévision | 2013 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Montant des ressources apportées par les contrats de recherche passés avec les entreprises | k€ | nd | nd |  | 120 000 | 122 000 | 125 000 |
+| Part des contrats de recherche passés avec des entreprises publiques ou privées, françaises ou étrangères, dans les ressources recherche totales des opérateurs du programme. | % | nd | nd | > 2,2 | > 2,2 | > 2,2 | 2,5 |
 <!-- /tableau -->
-
-2013 Cible
-
-Montant des ressources apportées par les contrats de recherche passés avec les entreprises
-
-Part des contrats de recherche passés
-
-2,5
-
-avec des entreprises publiques ou privées, françaises ou étrangères, dans les ressources recherche totales des opérateurs du programme.
-
-[^125]: 125 000
 
 <!-- p. 69 -->
 <!-- entete-page: PLF 2012 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 150 Formations supérieures et recherche universitaire 69 -->
@@ -9715,45 +9703,15 @@ La SNRI fixe un cadre de référence des priorités de recherche pour les quatre
 <!-- tableau id=p255-t161 pages=255 -->
 (du point de vue du contribuable)
 
-| Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision actualisée | 2012 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| M€ | 240,0 | 274,4 | n.s. | 273,3 | n.s. |
-| M€ | 98,0 | 123,7 | n.s. | 116,7 | n.s. |
-| M€ | 317,6 | 301,2 | n.s. | 337,9 | n.s. |
-| M€ | 2 619,9 | 2 832,9 | n.s. | 2 883,4 | n.s. |
-| % | 106,4 | 132,2 | 103 | 115,4 | 115,5 |
-| % | 11,5 | 12,7 | 11,8 | 12,1 | 12,2 |
+|  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision actualisée | 2012 Prévision | 2013 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Financement de l’ANR (A) | M€ | 240,0 | 274,4 | n.s. | 273,3 | n.s. | n.s. |
+| Financement européen du PCRD (B) | M€ | 98,0 | 123,7 | n.s. | 116,7 | n.s. | n.s. |
+| Dotation de base de fonctionnement des laboratoires sur SCSP (C) | M€ | 317,6 | 301,2 | n.s. | 337,9 | n.s. | n.s. |
+| Rémunérations des personnels de recherche financées en tout ou partie sur SCSP (D) | M€ | 2 619,9 | 2 832,9 | n.s. | 2 883,4 | n.s. | n.s. |
+| Rapport entre le financement sur projets et le financement récurrent des laboratoires hors rémunération sur subvention des personnels : (A+B)/C | % | 106,4 | 132,2 | 103 | 115,4 | 115,5 | ≥ 110 |
+| Rapport entre le financement sur projets et le financement récurrent des laboratoires y compris rémunération sur subvention des personnels : (A+B)/(C+D) | % | 11,5 | 12,7 | 11,8 | 12,1 | 12,2 | ≥ 12 |
 <!-- /tableau -->
-
-2013 Cible
-
-Financement de l’ANR (A) n.s.
-
-Financement européen du PCRD (B) n.s.
-
-Dotation de base de fonctionnement des
-
-n.s.
-
-laboratoires sur SCSP (C)
-
-Rémunérations des personnels de
-
-n.s.
-
-recherche financées en tout ou partie sur SCSP (D)
-
-Rapport entre le financement sur projets et
-
-≥ 110
-
-le financement récurrent des laboratoires hors rémunération sur subvention des personnels : (A+B)/C
-
-Rapport entre le financement sur projets et
-
-≥ 12
-
-le financement récurrent des laboratoires y compris rémunération sur subvention des personnels : (A+B)/(C+D)
 
 Précisions méthodologiques
 
@@ -15555,32 +15513,12 @@ Un programme spatial complet doit associer nos partenaires européens, en partic
 <!-- tableau id=p423-t678 pages=423 -->
 (du point de vue du citoyen)
 
-| Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision actualisée | 2012 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| % | 77 | 71 | 83 | 70 | 71 |
-| % | 25 | 24 | 26 | 24 | 25 |
-| % | 91 | 87 | 93 | 89 | 90 |
+|  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision actualisée | 2012 Prévision | 2013 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Proportion du budget du CNES consacré à des programmes en coopération européenne | % | 77 | 71 | 83 | 70 | 71 | ≥ 80 |
+| Part du CNES dans le financement de ces programmes en coopération | % | 25 | 24 | 26 | 24 | 25 | 26 |
+| Part, en budget, des programmes spatiaux européens auxquels la France contribue | % | 91 | 87 | 93 | 89 | 90 | ≥ 90 |
 <!-- /tableau -->
-
-2013 Cible
-
-Proportion du budget du CNES consacré à
-
-≥ 80
-
-des programmes en coopération européenne
-
-Part du CNES dans le financement de ces
-
-26
-
-programmes en coopération
-
-Part, en budget, des programmes spatiaux
-
-≥ 90
-
-européens auxquels la France contribue
 
 <!-- p. 424 -->
 <!-- entete-page: 424 Recherche spatiale Programme n° 193 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2012 -->
@@ -19153,25 +19091,11 @@ L’indicateur de performance associé à l’objectif vise à apprécier l'impa
 <!-- tableau id=p541-t486 pages=541 -->
 (du point de vue du citoyen)
 
-| Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision actualisée | 2012 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| Points | >0 |  | >0 |  | >0 |
-| › Points | >0 |  | >0 |  | >0 |
+|  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision actualisée | 2012 Prévision | 2013 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Ecart entre le taux de croissance depuis 2005 de la valeur ajoutée des entreprises de moins de 250 personnes membres d’un pôle de compétitivité et celui des entreprises des mêmes secteurs | Points | >0 |  | >0 |  | >0 | >0,5 |
+| Ecart entre le taux de croissance depuis 2005 du nombre d’emplois de cadres dans les établissements membres des pôles et celui de la France métropolitaine "à structure comparable" en termes de secteur d’activité et de taille des établissements | › Points | >0 |  | >0 |  | >0 | >0 |
 <!-- /tableau -->
-
-2013 Cible
-
-Ecart entre le taux de croissance depuis
-
->0,5
-
-2005 de la valeur ajoutée des entreprises de moins de 250 personnes membres d’un pôle de compétitivité et celui des entreprises des mêmes secteurs
-
-Ecart entre le taux de croissance depuis
-
->0
-
-2005 du nombre d’emplois de cadres dans les établissements membres des pôles et celui de la France métropolitaine "à structure comparable" en termes de secteur d’activité et de taille des établissements
 
 Précisions méthodologiques
 

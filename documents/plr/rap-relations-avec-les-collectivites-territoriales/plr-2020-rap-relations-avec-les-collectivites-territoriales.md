@@ -2037,20 +2037,12 @@ La loi organique relative aux lois de finances ne prévoit pas l’obligation de
 <!-- tableau id=p063-t389 pages=63 -->
 INDICATEUR 1.1 : Nombre, montant moyen et volume des rectifications du montant des dotations opérées en cours d’année (du point de vue de l’usager)
 
-| Unité | Indicateur de contexte | Tendance attendue pour l’évolution | 2018 réalisation | 2019 réalisation | 2020 prévision PAP 2020 | 2020 prévision actualisée | 2020 réalisation |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Nombre | so | Stable | 23 | 10 | < 150 | < 150 | 11 |
-| € | so | Stable | 995000 | 396000 | < 30 000 | < 30 000 | 165076 |
-| % | so | Stable | 0,08 % | 0,01 % | < 0,01 | < 0,01 | 0,01 % |
+|  | Unité | Indicateur de contexte | Tendance attendue pour l’évolution | 2018 réalisation | 2019 réalisation | 2020 prévision PAP 2020 | 2020 prévision actualisée | 2020 réalisation | 2020 cible PAP 2018 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Nombre de rectifications | Nombre | so | Stable | 23 | 10 | < 150 | < 150 | 11 | so |
+| Montant moyen des rectifications | € | so | Stable | 995000 | 396000 | < 30 000 | < 30 000 | 165076 | so |
+| Volume (en % de la DGF et du FSRIF) | % | so | Stable | 0,08 % | 0,01 % | < 0,01 | < 0,01 | 0,01 % | so |
 <!-- /tableau -->
-
-2020 cible PAP 2018
-
-Nombre de rectifications so
-
-Montant moyen des rectifications so
-
-Volume (en % de la DGF et du FSRIF) so
 
 Précisions méthodologiques
 

@@ -987,41 +987,17 @@ Enfin, concernant l’évaluation de l’action entreprise par l’Agence de dé
 ## INDICATEUR 4.1 : Impact, sur le soutien apporté par les collectivités territoriales au cinéma, d’un euro versé par le CNC aux fonds régionaux
 
 <!-- tableau id=p039-t232 pages=39 -->
-| Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation |
-| --- | --- | --- | --- | --- | --- |
-| M€ | 16,4 | 15,7 | 18 |  | 18,3 |
-| M€ | 4,7 | 4,8 | 6 |  | 5,1 |
-| + | 3,5 | 3,2 | 3 |  | 3,6 |
-| M€ | 5,5 | 6,3 | 6,5 |  | 6,4 |
-| M€ | 1,3 | 1,7 | 2 |  | 2,5 |
-| + | 4,25 | 3,7 | 3,25 |  | 2,6 |
+|  | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | 2007 Cible PAP 2006 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Aide à la production de films de long métrage : part régions (a) | M€ | 16,4 | 15,7 | 18 |  | 18,3 | 19 |
+| Aide à la production de films de long métrage : part CNC (b) | M€ | 4,7 | 4,8 | 6 |  | 5,1 | 6 |
+| Aide à la production de films de long métrage : effet de levier (a/b) |  | 3,5 | 3,2 | 3 |  | 3,6 | 3,17 |
+| Aide à la création : part régions (c) | M€ | 5,5 | 6,3 | 6,5 |  | 6,4 | 7 |
+| Aide à la création : part CNC (d) | M€ | 1,3 | 1,7 | 2 |  | 2,5 | 2 |
+| Aide à la création : effet de levier (c/d) |  | 4,25 | 3,7 | 3,25 |  | 2,6 | 3,5 |
 <!-- /tableau -->
 
-2007 Cible PAP 2006
-
-Aide à la production de films de long
-
-19
-
-métrage : part régions  (a)
-
-Aide à la production de films de long
-
-6
-
-métrage : part CNC  (b)
-
-Aide à la production de films de long
-
-3,17
-
-métrage : effet de levier  (a/b)
-
-Aide à la création : part régions  (c) 7
-
-Aide à la création : part CNC  (d) 2
-
-Aide à la création : effet de levier  (c/d) 3,5 Source des données : CNC : Direction de la création, des territoires et des publics : Service de l’action territoriale. Commentaires techniques : Effet de levier production : les règles régissant les fonds régionaux imposent un rapport de 1 € de financement de l’État pour 2 € des collectivités territoriales, dans un plafond, pour la contribution de l’État, de 1 million € par région ; effet de levier création : la création couvre d'une part l'écriture et le développement sur lequel une aide forfaitaire est apportée, et d'autre part le court métrage, sur lequel la règle des 1 € pour 2  € s'applique. L’indicateur mesure l’effort réalisé par les régions au-delà de cette obligation réglementaire. Cet indicateur a été supprimé en PLF 2007.
+Source des données : CNC : Direction de la création, des territoires et des publics : Service de l’action territoriale. Commentaires techniques : Effet de levier production : les règles régissant les fonds régionaux imposent un rapport de 1 € de financement de l’État pour 2 € des collectivités territoriales, dans un plafond, pour la contribution de l’État, de 1 million € par région ; effet de levier création : la création couvre d'une part l'écriture et le développement sur lequel une aide forfaitaire est apportée, et d'autre part le court métrage, sur lequel la règle des 1 € pour 2  € s'applique. L’indicateur mesure l’effort réalisé par les régions au-delà de cette obligation réglementaire. Cet indicateur a été supprimé en PLF 2007.
 
 ## INDICATEUR 4.2 : Dépenses techniques effectuées en France, rapportées aux dépenses techniques des films d’initiative française agréés
 
@@ -2998,19 +2974,11 @@ Précision et fiabilité de l’évaluation de la réalisation 2006 : Les valeur
 <!-- tableau id=p102-t129 pages=102 -->
 Évolution des excès de vitesse de plus de 30 km/h et de plus de 40 km/h :
 
-| Unités | 2003 › Réalisation | 2004 › Réalisation | 2005 › Réalisation | 2006 › Prévision | 2006 › Réalisation | 2010 › Cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| % | 2,38 | 1,45 | 1,03 | 1,00 | 0,98 | 0,91 |
-| % | 0,73 | 0,37 | 0, 25 | 0,24 | 0,23 | 0,20 |
+|  | Unités | 2003 › Réalisation | 2004 › Réalisation | 2005 › Réalisation | 2006 › Prévision | 2006 › Réalisation | 2010 › Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Part des excès de vitesses de plus de 30 km/h | % | 2,38 | 1,45 | 1,03 | 1,00 | 0,98 | 0,91 |
+| Part des excès de vitesses de plus de 40 km/h | % | 0,73 | 0,37 | 0, 25 | 0,24 | 0,23 | 0,20 |
 <!-- /tableau -->
-
-Part des excès de vitesses de
-
-plus de 30 km/h
-
-Part des excès de vitesses de
-
-plus de 40 km/h
 
 ## Dépassement de plus de 10 km/h de la vitesse limite autorisée :
 
@@ -5509,43 +5477,17 @@ Commentaire : Cet indicateur prend en compte en réalisation 2006 la privatisati
 <!-- tableau id=p193-t496 pages=193 -->
 INDICATEUR 2.2 : Taux des commissions versées par l’État à ses conseils
 
-| Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation |
-| --- | --- | --- | --- | --- | --- |
-| % | 0,68 | 0,93 | << 1 | << 1 | Pas d’opération |
-| % | 0,50 | 0,31 | << 1 | << 1 | Pas d’opération |
-| % | 1,83 | 1,25 | << 1,8 | << 1,8 | 2,54 |
-| % | 1,83 | 1,2 | << 1,8 | << 1,8 | 1,46 |
-| % | 3,71 | 2,67 | << 3,5 | << 3,5 | 3,2 |
-| % | 3,7 | 3,5 | << 3,5 | << 3,5 | 3,2 |
+|  | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | 2008 Cible PAP 2006 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Taux moyen des commissions versées lors des opérations conduites sous la forme de placements privés par construction accélérée de livres d’ordre | % | 0,68 | 0,93 | << 1 | << 1 | Pas d’opération | << 1 |
+| Taux pondéré par le produit des cessions | % | 0,50 | 0,31 | << 1 | << 1 | Pas d’opération | << 1 |
+| Taux moyen des commissions versées lors des opérations de placement traditionnelles auprès d’investisseurs institutionnels | % | 1,83 | 1,25 | << 1,8 | << 1,8 | 2,54 | << 1,5 |
+| Taux pondéré par le produit des cessions | % | 1,83 | 1,2 | << 1,8 | << 1,8 | 1,46 | << 1,5 |
+| Taux moyen des commissions versées lors des opérations de placement auprès des particuliers | % | 3,71 | 2,67 | << 3,5 | << 3,5 | 3,2 | << 3,5 |
+| Taux pondéré par le produit des cessions | % | 3,7 | 3,5 | << 3,5 | << 3,5 | 3,2 | << 3,5 |
 <!-- /tableau -->
 
-2008 Cible PAP 2006
-
-Taux moyen des commissions versées lors
-
-<< 1
-
-des opérations conduites sous la forme de placements privés par construction accélérée de livres d’ordre
-
-Taux pondéré par le produit des cessions
-
-<< 1
-
-Taux moyen des commissions versées lors
-
-<< 1,5
-
-des opérations de placement traditionnelles auprès d’investisseurs institutionnels
-
-Taux pondéré par le produit des cessions << 1,5
-
-Taux moyen des commissions versées lors
-
-<< 3,5
-
-des opérations de placement auprès des particuliers
-
-Taux pondéré par le produit des cessions << 3,5 Commentaire : Cet indicateur prend en compte en réalisation 2006 la seule ouverture du capital d’Aéroports de Paris, ce qui en limité la portée pour cette année. Deux opérations ont été réalisées en 2006 et ne rentrent pas dans le cadre de cet indicateur, ce qui pourrait justifier de le compléter :
+Commentaire : Cet indicateur prend en compte en réalisation 2006 la seule ouverture du capital d’Aéroports de Paris, ce qui en limité la portée pour cette année. Deux opérations ont été réalisées en 2006 et ne rentrent pas dans le cadre de cet indicateur, ce qui pourrait justifier de le compléter :
 
 - cession de la participation dans Alstom : 0,360 million € de commission, à rapporter à 1,988 milliard € de produits de cession (soit 0,02 %) dans le cadre d’une opération de gré à gré ;
 
@@ -9430,35 +9372,19 @@ Précision méthodologique : pourcentage des téléspectateurs ayant regardé le
 <!-- tableau id=p334-t401 pages=334 -->
 INDICATEUR 1.7 : Audience cumulée en jour moyen du lundi au vendredi de Radio France
 
-| Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation |
-| --- | --- | --- | --- | --- | --- |
-| % | 27 | 26,5 |  |  | 25,3 |
-| % | 1,2 | 1,2 |  | 1,2 | 1,4 |
-| % | 9,8 | 9,7 |  | 9,8 | 9,1 |
-| % | 1,8 | 1,7 |  | 1,8 | 1,5 |
-| % | 10,4 | 9,9 |  | 10,4 | 9,6 |
-| % | 6,8 | 6,6 |  | 6,8 | 6,4 |
-| % | nd |  |  |  |  |
-| % | 1,1 | 1,1 |  | 1,1 | 1,1 |
+|  | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | 2006 Cible PAP 2006 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Radio France | % | 27 | 26,5 |  |  | 25,3 |  |
+| France Culture | % | 1,2 | 1,2 |  | 1,2 | 1,4 |  |
+| France Info | % | 9,8 | 9,7 |  | 9,8 | 9,1 |  |
+| France Musiques | % | 1,8 | 1,7 |  | 1,8 | 1,5 |  |
+| France Inter | % | 10,4 | 9,9 |  | 10,4 | 9,6 |  |
+| France Bleu | % | 6,8 | 6,6 |  | 6,8 | 6,4 |  |
+| FIP | % | nd |  |  |  |  |  |
+| Le Mouv’ | % | 1,1 | 1,1 |  | 1,1 | 1,1 |  |
 <!-- /tableau -->
 
-2006 Cible PAP 2006
-
-Radio France
-
-France Culture
-
-France Info
-
-France Musiques
-
-France Inter
-
-France Bleu
-
-FIP
-
-Le Mouv’ Source des données : Médiamétrie.
+Source des données : Médiamétrie.
 
 Précision méthodologique : pourcentage des auditeurs ayant écouté les antennes de Radio France pendant au moins quinze minutes par jour, du lundi au vendredi.
 

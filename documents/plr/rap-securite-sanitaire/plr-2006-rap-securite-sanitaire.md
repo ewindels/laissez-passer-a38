@@ -2259,15 +2259,17 @@ ACTION n° 07 : Mise en oeuvre des politiques pour le compte du ministère de l�
 
 # OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
-<!-- tableau id=p075-t127 pages=75 -->
-OBJECTIFS ET INDICATEURS DE PERFORMANCE
+## OBJECTIF n° 1 : S’assurer que les conditions de production des végétaux garantissent la santé publique et la protection de l’environnement (du point de vue du citoyen)
 
-|  |
-| --- |
-| OBJECTIF n° 1 : S’assurer que les conditions de production des végétaux garantissent la santé publique et la protection de l’environnement (du point de vue du citoyen) |
-| INDICATEUR 1.1 : Taux des non conformités au regard des bonnes pratiques d’utilisation des produits phytosanitaires. |
-| Unité 2004 2005 2006 2006 2006 2010 Réalisation Réalisation Prévision Prévision Réalisation Cible PAP 2006 PAP 2007 PAP 2006 % 19,2 19,96 21,0 21,0 19,2 15,0 ANALYSE DES RÉSULTATS |
+## INDICATEUR 1.1 : Taux des non conformités au regard des bonnes pratiques d’utilisation des produits phytosanitaires.
+
+<!-- tableau id=p075-t127 pages=75 -->
+| Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | 2010 Cible PAP 2006 |
+| --- | --- | --- | --- | --- | --- | --- |
+| % | 19,2 | 19,96 | 21,0 | 21,0 | 19,2 | 15,0 |
 <!-- /tableau -->
+
+## ANALYSE DES RÉSULTATS
 
 Le taux de non conformité des contrôles à l'utilisation des produits phytosanitaires permet de mesurer le respect des bonnes pratiques d'utilisation de ces produits qui sont déterminantes pour s'assurer que les conditions de production des végétaux garantissent  la santé publique et de l'environnement. Il avait été prévu lors de la définition des cibles à trois ans que l'augmentation de la pression de contrôle, qui croît de 2005 à 2006 de plus de 19%, révéleraient des non conformités non décelées antérieurement, et donc que l'indicateur se dégraderait dans un premier temps pour s'améliorer dans un deuxième temps. On peut observer dès cette année une amélioration que l'on peut probablement expliquer par l'effort pédagogique entrepris par les services régionaux de la protection des végétaux en accompagnement des actions de contrôle. OBJECTIF n° 2 : Améliorer et préserver l’état sanitaire du cheptel dans l’intérêt de la santé publique et de l’économie de l’élevage (du point de vue du citoyen)
 
@@ -2344,13 +2346,10 @@ La réduction des facteurs de risque des maladies transmises par les aliments im
 <!-- tableau id=p078-t204 pages=78 -->
 INDICATEUR 5.1 : Dépense d’interception à l’importation dans le domaine vétérinaire.
 
-| Unité | 2004 | 2005 | 2006 | 2006 | 2006 |  |
-| --- | --- | --- | --- | --- | --- | --- |
-|  | Réalisation | Réalisation | Prévision | Prévision | Réalisation | Cible |
-|  |  |  | PAP 2006 | PAP 2007 |  | PAP 2006 |
+|  | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | Cible PAP 2006 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Dépenses totales des contrôles à l’importation dans le domaine vétérinaire (charges de personnel, de fonctionnement, et frais d’analyses) / Nombre total d’interceptions à l’importation |  |  |  |  |  |  |  |
 <!-- /tableau -->
-
-Dépenses totales des contrôles à l’importation dans le domaine vétérinaire (charges de personnel, de fonctionnement, et frais d’analyses) / Nombre total d’interceptions à l’importation
 
 Commentaires techniques : Indicateur abandonné dans le PAP 2007.
 

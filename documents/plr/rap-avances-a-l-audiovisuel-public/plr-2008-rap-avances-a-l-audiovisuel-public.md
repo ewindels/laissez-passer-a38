@@ -1989,39 +1989,13 @@ Précisions méthodologiques : part d’audience de Radio France sur les 13-34 a
 <!-- tableau id=p071-t165 pages=71 -->
 (du point de vue du citoyen)
 
-| Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision mi 2008 | 2008 Réalisation |
-| --- | --- | --- | --- | --- | --- |
-| % | 60,2 | 60 | ≥ 60 | >= 60 | 60 |
-| % | 60,6 | 60,1 | ≥ 60 | >= 60 | 60,3 |
-| Nombre | 1 794 | 2 073 | ≥ 1 600 | >= 1 600 | 2 096 |
-| % | 29,2 | 29,8 | ≥ 28 | >= 28 | 30 |
+|  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision mi 2008 | 2008 Réalisation | 2009 Cible PAP 2008 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| France Inter : part de nouveautés parmi les titres diffusés | % | 60,2 | 60 | ≥ 60 | >= 60 | 60 | ≥ 60 |
+| France Bleu : part de titres francophones parmi les titres diffusés | % | 60,6 | 60,1 | ≥ 60 | >= 60 | 60,3 | ≥ 60 |
+| FIP : nombre de titres différents dans la programmation musicale de l’antenne | Nombre | 1 794 | 2 073 | ≥ 1 600 | >= 1 600 | 2 096 | ≥ 1 600 |
+| Le Mouv’ : part de titres des nouveaux talents francophones diffusés sur l’antenne | % | 29,2 | 29,8 | ≥ 28 | >= 28 | 30 | ≥ 28 |
 <!-- /tableau -->
-
-2009 Cible PAP 2008
-
-France Inter : part de nouveautés parmi les
-
-≥ 60
-
-titres diffusés
-
-France Bleu : part de titres francophones
-
-≥ 60
-
-parmi les titres diffusés
-
-FIP : nombre de titres différents dans la
-
-≥ 1 600
-
-programmation musicale de l’antenne
-
-Le Mouv’ : part de titres des nouveaux
-
-≥ 28
-
-talents francophones diffusés sur l’antenne
 
 Commentaires techniques
 

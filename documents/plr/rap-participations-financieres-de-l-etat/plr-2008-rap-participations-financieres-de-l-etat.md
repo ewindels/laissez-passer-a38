@@ -700,41 +700,17 @@ Source des données : Avis publiés par la Commission des participations et des 
 <!-- tableau id=p026-t165 pages=26 -->
 (du point de vue du contribuable)
 
-| Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision mi 2008 | 2008 Réalisation |
-| --- | --- | --- | --- | --- | --- |
-| % | - | 0,7 | << 1 | << 1 | 0 |
-| % | - | 0,7 | << 1 | << 1 | 0 |
-| % | 2,54 | - | << 1,8 | << 1,8 | 0 |
-| % | 1,46 | - | << 1,8 | << 1,8 | 0 |
-| % | 3,2 | - | << 3,5 | << 3,5 | 0 |
-| % | 3,2 | - | << 3,5 | << 3,5 | 0 |
+|  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision mi 2008 | 2008 Réalisation | 2008 Cible PAP 2008 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Taux moyen des commissions versées lors des opérations conduites sous la forme de placements privés par construction accélérée de livres d’ordre | % | - | 0,7 | << 1 | << 1 | 0 | << 1 |
+| Taux pondéré par le produit des cessions | % | - | 0,7 | << 1 | << 1 | 0 | << 1 |
+| Taux moyen des commissions versées lors des opérations de placement traditionnelles auprès d’investisseurs institutionnels | % | 2,54 | - | << 1,8 | << 1,8 | 0 | << 1,5 |
+| Taux pondéré par le produit des cessions | % | 1,46 | - | << 1,8 | << 1,8 | 0 | << 1,5 |
+| Taux moyen des commissions versées lors des opérations de placement auprès des particuliers | % | 3,2 | - | << 3,5 | << 3,5 | 0 | << 3,5 |
+| Taux pondéré par le produit des cessions | % | 3,2 | - | << 3,5 | << 3,5 | 0 | << 3,5 |
 <!-- /tableau -->
 
-2008 Cible PAP 2008
-
-Taux moyen des commissions versées lors
-
-<< 1
-
-des opérations conduites sous la forme de placements privés par construction accélérée de livres d’ordre
-
-Taux pondéré par le produit des cessions << 1
-
-Taux moyen des commissions versées lors
-
-<< 1,5
-
-des opérations de placement traditionnelles auprès d’investisseurs institutionnels
-
-Taux pondéré par le produit des cessions << 1,5
-
-Taux moyen des commissions versées lors
-
-<< 3,5
-
-des opérations de placement auprès des particuliers
-
-Taux pondéré par le produit des cessions << 3,5 Commentaires techniques
+Commentaires techniques
 
 Explication sur la construction de l’indicateur : les coûts incluent les études conduites pour le compte de l’État préalablement à une cession ainsi que les commissions versées par l’État dans le cadre des syndicats constitués pour la conduite des opérations de marché sur ses participations (commissions de placement, de garantie de placement, commissions de succès). Trois types de placements, qui présentent des degrés de complexité et de mobilisation des réseaux bancaires différents (très forts pour une opération de placement auprès de particuliers, très faibles dans le cadre d’une opération de placement sous la forme d’ABB), font chacun l’objet de deux lignes de valeurs de l’indicateur.
 

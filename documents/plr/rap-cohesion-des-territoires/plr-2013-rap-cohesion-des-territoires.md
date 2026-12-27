@@ -4810,26 +4810,16 @@ La réalisation 2013 sera disponible dans le courant de l’été 2014, une fois
 <!-- entete-page: PLR 2013 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 147 Politique de la ville 167 -->
 
 <!-- tableau id=p167-t113 pages=167 -->
-| Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée PAP 2014 | 2013 Réalisation |
-| --- | --- | --- | --- | --- | --- |
-| nombre étab./1000h | 1,1 | 1,1 |  |  | nd |
-| nombre étab./1000h | 2,5 | 2,7 |  |  | nd |
-| points | -17,5 | -18,7 | 0,7 |  | nd |
-| points | -8,4 | -9,3 | 0,7 |  | nd |
-| points | -1,4 | -1,6 | 0,5 |  | nd |
+|  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée PAP 2014 | 2013 Réalisation | 2015 Cible PAP 2013 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Etablissements de plus de 20 salariés dans les ZFU (a’’) | nombre étab./1000h | 1,1 | 1,1 |  |  | nd |  |
+| Etablissements de plus de 20 salariés dans les unités urbaines ayant une ZFU (b’’) | nombre étab./1000h | 2,5 | 2,7 |  |  | nd |  |
+| Ecart (a-b) | points | -17,5 | -18,7 | 0,7 |  | nd | 0,8 |
+| Ecart (a’-b’) | points | -8,4 | -9,3 | 0,7 |  | nd | 0,8 |
+| Ecart (a’’-b’’) | points | -1,4 | -1,6 | 0,5 |  | nd | 0,8 |
 <!-- /tableau -->
 
-2015 Cible PAP 2013
-
-Etablissements de plus de 20 salariés dans les ZFU (a’’)
-
-Etablissements de plus de 20 salariés dans les unités urbaines ayant une ZFU (b’’)
-
-Ecart (a-b) 0,8
-
-Ecart (a’-b’) 0,8
-
-Ecart  (a’’-b’’) 0,8 Commentaires techniques
+Commentaires techniques
 
 Source des données : fichiers SIRENE, INSEE. Estimations SG-CIV. Champ : sont dénombrés les établissements exerçant une activité d’industrie, de commerce ou de services dans les ZFU (des générations 1996, 2004, 2006) de France métropolitaine. Lecture : au 1er janvier 2012, on comptait 24,2 établissements sans salariés pour 1 000 habitants implantés en ZFU quand sur la même période ce ratio est de 42,9 dans les unités urbaines comprenant au moins une ZFU. L’écart est donc de 18,7 établissements pour 1 000 habitants en défaveur des ZFU.
 

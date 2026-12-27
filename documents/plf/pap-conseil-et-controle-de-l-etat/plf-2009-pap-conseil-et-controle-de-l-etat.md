@@ -680,39 +680,13 @@ L'effort de productivité demandé à la juridiction administrative ne doit pas 
 <!-- tableau id=p031-t144 pages=31 -->
 (du point de vue de l’usager)
 
-| Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision actualisée | 2009 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| % | 16,8 | 15,8 | <18 | 16 | <17 |
-| % | 12,5 | 10 | <15 | <14 | <15 |
-| % | 10,7 | 18 | <15 | <16 | <15 |
-| % | 1,1 | 1,4 |  | <1,5 | <1,5 |
+|  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision actualisée | 2009 Prévision | 2011 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Taux d’annulation par les cours administratives d’appel des jugements des tribunaux administratifs. | % | 16,8 | 15,8 | <18 | 16 | <17 | <16 |
+| Taux d’annulation par le Conseil d’Etat des arrêts des cours administratives d’appel. | % | 12,5 | 10 | <15 | <14 | <15 | <15 |
+| Taux d’annulation par le Conseil d’Etat des jugements des tribunaux administratifs. | % | 10,7 | 18 | <15 | <16 | <15 | <15 |
+| Taux d’annulation par le Conseil d’Etat des décisions de la Cour nationale du droit d’asile | % | 1,1 | 1,4 |  | <1,5 | <1,5 | <1,5 |
 <!-- /tableau -->
-
-2011 Cible
-
-Taux d’annulation par les cours
-
-<16
-
-administratives d’appel des jugements des tribunaux administratifs.
-
-Taux d’annulation par le Conseil d’Etat des
-
-<15
-
-arrêts des cours administratives d’appel.
-
-Taux d’annulation par le Conseil d’Etat des
-
-<15
-
-jugements des tribunaux administratifs.
-
-Taux d’annulation par le Conseil d’Etat des
-
-<1,5
-
-décisions de la Cour nationale du droit d’asile
 
 - Sources des données :
 

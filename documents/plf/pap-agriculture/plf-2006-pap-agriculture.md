@@ -813,20 +813,17 @@ Indicateur n° 3 : Quantité d’azote maîtrisable prise en charge dans le cadr
 <!-- tableau id=p022-t275 pages=22 -->
 Indicateur n° 4 : Etat des ressources halieutiques exploitées par les navires français.
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| % |  |  | 0 |  |  | 0 |
-| % |  |  | 45,1 |  |  | Diminution |
-| % |  |  | 33,5 |  |  | Diminution |
-|  |  |  |  |  |  | Augmentati |
-| % |  |  | 18,3 |  |  | on |
-| % |  |  | 3,2 |  |  | Diminution |
-| % |  |  | 100 |  |  |  |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Niveau de biomasse gravement insuffisant | % |  |  | 0 |  |  | 0 |
+| Niveau de biomasse insuffisant | % |  |  | 45,1 |  |  | Diminution |
+| Niveau d’exploitation excessif | % |  |  | 33,5 |  |  | Diminution |
+| Situation satisfaisante | % |  |  | 18,3 |  |  | Augmentation |
+| Situation inconnue | % |  |  | 3,2 |  |  | Diminution |
+| Total | % |  |  | 100 |  |  |  |
 <!-- /tableau -->
 
-Niveau de biomasse gravement insuffisant Niveau de biomasse insuffisant Niveau d’exploitation excessif Situation satisfaisante
-
-Situation inconnue Total Précisions méthodologiques :
+Précisions méthodologiques :
 
 Il s’agit d’un indicateur de contexte : la situation des ressources dépend aussi de facteurs externes aux politiques publiques ; à cet égard, les fluctuations d’une année sur l’autre liées à l’environnement sont trop fortes pour définir des prévisions annuelles. L’effet des politiques publiques ne peut se faire sentir que sur le long terme, d’où l’intérêt de considérer des moyennes sur 5 ans depuis 1990.
 
@@ -835,17 +832,15 @@ L’indicateur « ressources halieutiques » consiste à donner une image synth�
 Cet indicateur, déjà utilisé pour rendre compte à l’Union Européenne de l’état de ces ressources, est basé sur une classification des ressources halieutiques en quatre catégories, selon l’état plus ou moins satisfaisant du stock (plus une catégorie « état inconnu »). Cette classification est cohérente avec celle utilisée au niveau communautaire. Ne sont considérées que les principales ressources intéressant la France et pour lesquelles les conséquences de l’action des autorités françaises peuvent être jugées significatives. L’indicateur exprime la proportion des biomasses des différents stocks se trouvant dans chaque catégorie. Des pondérations appropriées sont appliquées afin de prendre en compte le poids relatif de la France dans la gestion du stock et afin de pouvoir comparer des tonnages de différentes espèces. L’indicateur est composé de 5 chiffres exprimés en pourcentages dont la somme vaut 100 %.
 
 <!-- tableau id=p022-t598 pages=22 -->
-| Unités | Moyenne 1990-1994 › Réalisation | Moyenne 1995-1999 › Réalisation | Moyenne 2000-2004 › Réalisation | 2004 › Réalisation | cible |
-| --- | --- | --- | --- | --- | --- |
-| % | 3,2 | 0 | 0 | 0 | 0 |
-| % | 37,5 | 40,1 | 45,1 | 45,1 | Diminution |
-| % | 39,9 | 43,7 | 33,2 | 33,5 | Diminution |
-| % | 16,2 | 13,1 | 18,5 | 18,3 | Augmentation |
-| % | 3,2 | 3,2 | 3,2 | 3,2 | Diminution |
-| % | 100 | 100 | 100 | 100 |  |
+|  | Unités | Moyenne 1990-1994 › Réalisation | Moyenne 1995-1999 › Réalisation | Moyenne 2000-2004 › Réalisation | 2004 › Réalisation | cible |
+| --- | --- | --- | --- | --- | --- | --- |
+| Niveau de biomasse gravement insuffisant | % | 3,2 | 0 | 0 | 0 | 0 |
+| Niveau de biomasse insuffisant | % | 37,5 | 40,1 | 45,1 | 45,1 | Diminution |
+| Niveau d’exploitation excessif | % | 39,9 | 43,7 | 33,2 | 33,5 | Diminution |
+| Situation satisfaisante | % | 16,2 | 13,1 | 18,5 | 18,3 | Augmentation |
+| Situation inconnue | % | 3,2 | 3,2 | 3,2 | 3,2 | Diminution |
+| Total | % | 100 | 100 | 100 | 100 |  |
 <!-- /tableau -->
-
-Niveau de biomasse gravement insuffisant Niveau de biomasse insuffisant Niveau d’exploitation excessif Situation satisfaisante Situation inconnue Total
 
 <!-- p. 23 -->
 <!-- entete-page: PLF 2006 Programme 154 : Gestion durable de l’agriculture, de la pêche et développement rural -->
@@ -916,13 +911,11 @@ Le total des coûts moyens par type d’aide est rapporté au nombre d’ha moye
 <!-- tableau id=p024-t097 pages=24 -->
 Indicateur n° 4 : Indice de concentration géographique des capacités de pêche.
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| Indice | 0,27 |  | 0,26 | 0,26 | 0,26 | Stabilisation |
-| Indice | 0,19 |  | 0,19 | 0,19 | 0,19 | Stabilisation |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Capacité exprimée en tonneaux de jauge | Indice | 0,27 |  | 0,26 | 0,26 | 0,26 | Stabilisation |
+| Capacité exprimée en puissance totale installée (kilowatts) | Indice | 0,19 |  | 0,19 | 0,19 | 0,19 | Stabilisation |
 <!-- /tableau -->
-
-Capacité exprimée en tonneaux de jauge Capacité exprimée en puissance totale installée (kilowatts)
 
 ###### Précisions méthodologiques :
 
@@ -3217,20 +3210,14 @@ Ainsi seront plus particulièrement suivis, pour les années à venir :
 <!-- tableau id=p070-t097 pages=70 -->
 Indicateur n° 1 : Évolution des regroupements d’organisations de producteurs.
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2009 cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| Nombre | 16 |  | 16 | 5 | 5 | / |
-| Nb (cumul 2002-2009) | 20 |  | 36 | 41 | 46 | 61 |
-| Nombre | 12.060 |  | 16.404 | 3.500 | 5.000 | / |
-| Nb (cumul 2002-2009) | 15.896 |  | 32.300 | 35.800 | 40.800 | 57.000 |
-| Nombre | N/D* | N/D* | N/D* | N/D* | N/D* |  |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2009 cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Nombre de démarches de regroupements | Nombre | 16 |  | 16 | 5 | 5 | / |
+| Nombre de démarches de regroupements (cumul) | Nb (cumul 2002-2009) | 20 |  | 36 | 41 | 46 | 61 |
+| Nombre de producteurs concernés par ces démarches | Nombre | 12.060 |  | 16.404 | 3.500 | 5.000 | / |
+| Nombre de producteurs concernés par ces démarches (cumul) | Nb (cumul 2002-2009) | 15.896 |  | 32.300 | 35.800 | 40.800 | 57.000 |
+| Nombre moyen de producteurs par OP | Nombre | N/D* | N/D* | N/D* | N/D* | N/D* |  |
 <!-- /tableau -->
-
-Nombre de démarches de regroupements Nombre de démarches de regroupements (cumul)
-
-Nombre de producteurs concernés par ces démarches Nombre de producteurs concernés par ces démarches (cumul)
-
-Nombre moyen de producteurs par OP
 
 ###### Précisions méthodologiques :
 
@@ -3286,14 +3273,12 @@ Encourager et fédérer la présence des entreprises françaises sur les salons 
 <!-- tableau id=p071-t373 pages=71 -->
 Indicateur n° 1 : Participation des entreprises françaises aux salons et missions organisés à l’international dans le cadre de démarches institutionnelles collectives.
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2009 cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| Nombre | 39 |  | 52 | 53 | 57 | 62 |
-| Nombre | 1.233 |  | 1.488 | 1.624 | 1.713 | 1.800 |
-| indice | N/D* | N/D* | N/D* | N/D* | N/D* |  |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2009 cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Nombre de salons ou missions auxquels des entreprises françaises ont participé | Nombre | 39 |  | 52 | 53 | 57 | 62 |
+| Nombre d’entreprises françaises ayant participé | Nombre | 1.233 |  | 1.488 | 1.624 | 1.713 | 1.800 |
+| Indice de satisfaction des entreprises ayant participé | indice | N/D* | N/D* | N/D* | N/D* | N/D* |  |
 <!-- /tableau -->
-
-Nombre de salons ou missions auxquels des entreprises françaises ont participé Nombre d’entreprises françaises ayant participé Indice de satisfaction des entreprises ayant participé
 
 ###### Précisions méthodologiques :
 
@@ -3342,21 +3327,19 @@ Indicateur n° 1 : Coût de mise en oeuvre de la PAC / montant des soutiens comm
 <!-- tableau id=p072-t417 pages=72 -->
 Indicateur n° 2 : Respect du calendrier de versement des aides PAC aux exploitants (aides directes).
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| % | ND (*) |  | 91,57 |  |  | N/D (*) |
-| % |  |  | 95,15 |  |  |  |
-| % |  |  | 73,24 |  |  |  |
-| % |  |  | 96,80 |  |  |  |
-| % |  |  | 93,17 |  |  |  |
-| % | ND (*) |  | 0,96 |  |  | N/D (*) |
-| % |  |  | 0,95 |  |  |  |
-| % |  |  | 1,12 |  |  |  |
-| % |  |  | 0,47 |  |  |  |
-| % |  |  | 1,06 |  |  |  |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| % de dossiers payés dans un délai inférieur à 8 jours suivant la date prévue pour le paiement | % | ND (*) |  | 91,57 |  |  | N/D (*) |
+| dont aides aux productions végétales | % |  |  | 95,15 |  |  |  |
+| PMTVA | % |  |  | 73,24 |  |  |  |
+| prime à la brebis et à la chèvre | % |  |  | 96,80 |  |  |  |
+| aide directe laitière | % |  |  | 93,17 |  |  |  |
+| % de dossiers non encore payés dans un délai de 2 mois suivant la date fixée pour le paiement | % | ND (*) |  | 0,96 |  |  | N/D (*) |
+| dont aides aux productions végétales | % |  |  | 0,95 |  |  |  |
+| PMTVA | % |  |  | 1,12 |  |  |  |
+| prime à la brebis et à la chèvre | % |  |  | 0,47 |  |  |  |
+| aide directe laitière | % |  |  | 1,06 |  |  |  |
 <!-- /tableau -->
-
-% de dossiers payés dans un délai inférieur à 8 jours suivant la date prévue pour le paiement dont aides aux productions végétales PMTVA prime à la brebis et à la chèvre aide directe laitière % de dossiers non encore payés dans un délai de 2 mois suivant la date fixée pour le paiement dont aides aux productions végétales PMTVA prime à la brebis et à la chèvre aide directe laitière
 
 ###### Précisions méthodologiques :
 
@@ -4713,12 +4696,10 @@ Les documents de gestion  (« aménagements » pour les forêts publiques ou « 
 <!-- tableau id=p106-t097 pages=106 -->
 Indicateur n° 1 : Surfaces de forêts avec « aménagement » forestier.
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| ha | 352 126 | 452 632 | 443 784 | 270 000 | 270 000 | 270 000 |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Réalisation annuelle | ha | 352 126 | 452 632 | 443 784 | 270 000 | 270 000 | 270 000 |
 <!-- /tableau -->
-
-Réalisation annuelle
 
 ###### Précisions méthodologiques :
 
@@ -6152,13 +6133,11 @@ Cet objectif s’inscrit dans une politique de qualité de service. Il s’agit 
 <!-- tableau id=p137-t159 pages=137 -->
 Indicateur n° 1 : Satisfaction de l’utilisateur des informations sur les marchés : taux de satisfaction et taux de réabonnement.
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 cible |
-| --- | --- | --- | --- | --- | --- | --- |
-| % |  | 60 |  | 62 | 64 | 65 |
-| % |  |  | 89 |  |  | 90 |
+|  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Taux de satisfaction de l’utilisateur des informations sur les marchés. | % |  | 60 |  | 62 | 64 | 65 |
+| Taux de réabonnement aux informations diffusées par le SNM | % |  |  | 89 |  |  | 90 |
 <!-- /tableau -->
-
-Taux de satisfaction de l’utilisateur des informations sur les marchés. Taux de réabonnement aux informations diffusées par le SNM
 
 ###### Précisions méthodologiques :
 

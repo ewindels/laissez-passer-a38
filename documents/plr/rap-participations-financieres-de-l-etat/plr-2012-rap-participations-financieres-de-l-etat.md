@@ -931,7 +931,7 @@ Commentaires techniques
 L’indicateur donne l’impact sur la charge d’intérêt de l’État de l’affectation de recettes au désendettement de l’État, calculé en moyenne annuelle sur les cinq années qui suivent cette affectation. Par hypothèse, l’affectation des recettes au désendettement se traduit par une moindre émission de dette ou par des rachats. En raison d’effets de coupons courus, l’impact budgétaire d’une moindre émission de titres d’État de moyen ou long terme est quasiment nul la première année. Les hypothèses du Consensus Forecast et la courbe des taux forward sont utilisées pour actualiser les flux futurs et pour évaluer le taux de la dette qui prévaudra dans les années à venir. Pour information complémentaire, la part des recettes du compte spécial affectée au désendettement de l’État et d’établissements publics de l’État est la suivante :
 
 <!-- tableau id=p035-t661 pages=35 -->
-| Unité | Unité | 2010 › Réalisation | 2011 › Réalisation | 2012 › Réalisation |
+|  | Unité | 2010 › Réalisation | 2011 › Réalisation | 2012 › Réalisation |
 | --- | --- | --- | --- | --- |
 | Part des recettes du compte affectée au désendettement | % | 0 | 0 | 0 |
 <!-- /tableau -->

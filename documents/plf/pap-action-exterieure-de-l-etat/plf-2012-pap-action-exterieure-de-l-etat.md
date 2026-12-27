@@ -3731,28 +3731,12 @@ Les ambitions de notre pays dans le domaine de la coopération culturelle, scien
 <!-- tableau id=p110-t653 pages=110 -->
 (du point de vue du contribuable)
 
-| Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision actualisée | 2012 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| Millions € | 100,4 | 127,8 | 140 | 140 | 145 |
-| % | 55,1 | 55,1 | 54,9 | 54,9 | 56 |
-| % | 46 | 50,55 | 48 | 48 | 49 |
+|  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision actualisée | 2012 Prévision | 2013 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 1. Montant des cofinancements levés | Millions € | 100,4 | 127,8 | 140 | 140 | 145 | 150 |
+| 2. Part des ressources propres dans les ressources des établissements d’enseignement français à l’étranger | % | 55,1 | 55,1 | 54,9 | 54,9 | 56 | 59 |
+| 3. Taux d’autofinancement des établissements culturels | % | 46 | 50,55 | 48 | 48 | 49 | 50 |
 <!-- /tableau -->
-
-2013 Cible
-
-\1. Montant des cofinancements levés 150
-
-\2. Part des ressources propres dans les
-
-59
-
-ressources des établissements d’enseignement français à l’étranger
-
-\3. Taux d’autofinancement des
-
-50
-
-établissements culturels
 
 Précisions méthodologiques
 
@@ -3784,23 +3768,13 @@ La fusion SCAC-EAF effectuée dans le cadre de la réforme du réseau sera achev
 <!-- tableau id=p111-t696 pages=111 -->
 (du point de vue du contribuable)
 
-| Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision actualisée | 2012 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| % | 92 | 88 | 100 | 100 | 100 |
-| % | nd | 85 | 100 | 100 | 100 |
-| % | nd | nd |  |  | 100 |
-| % | nd | nd |  |  | 100 |
+|  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision actualisée | 2012 Prévision | 2013 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 1. Institut Français | % | 92 | 88 | 100 | 100 | 100 | 100 |
+| 2. AEFE | % | nd | 85 | 100 | 100 | 100 | 100 |
+| 3. Campus France | % | nd | nd |  |  | 100 | 100 |
+| 4. France Expertise Internationale | % | nd | nd |  |  | 100 | 100 |
 <!-- /tableau -->
-
-2013 Cible
-
-\1. Institut Français 100
-
-\2. AEFE 100
-
-\3. Campus France 100
-
-\4. France Expertise Internationale 100
 
 <!-- p. 112 -->
 <!-- entete-page: 112 Diplomatie culturelle et d’influence Programme n° 185 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2012 -->
@@ -5967,34 +5941,16 @@ Les volumes en jeu ont justifié la création d’un outil de suivi des coûts. 
 
 indicateur de la mission
 
-| Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision actualisée | 2012 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| Jour | 11,2 | 11,3 | 11 | <12 | <12 |
-| Jour | 69 | 49 | 50 | <50 | <50 |
-| Jour | 22 | 23 | 20 | 22 | 22 |
-| Jour | 3,5 | 2,2 | 3-4 | 3-4 | 3-4 |
-| Jour | 2,5 | 2,7 | 3 | 3-4 | 3-4 |
+|  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision actualisée | 2012 Prévision | 2013 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 1. Passeports (réseau) | Jour | 11,2 | 11,3 | 11 | <12 | <12 | 11 |
+| 2. Cartes nationales d’identité (réseau) | Jour | 69 | 49 | 50 | <50 | <50 | 45 |
+| 3. État Civil - transcription des actes (réseau) | Jour | 22 | 23 | 20 | 22 | 22 | 20 |
+| 4. État Civil - exploitation des actes (SCEC) Demandes dématérialisées | Jour | 3,5 | 2,2 | 3-4 | 3-4 | 3-4 | 3 |
+| 5. Visas court séjour | Jour | 2,5 | 2,7 | 3 | 3-4 | 3-4 | 3 |
 <!-- /tableau -->
 
-2013 Cible
-
-\1. Passeports (réseau) 11
-
-\2. Cartes nationales d’identité (réseau) 45
-
-\3. État Civil - transcription des actes
-
-20
-
-(réseau)
-
-\4. État Civil - exploitation des actes
-
-3
-
-(SCEC) Demandes dématérialisées
-
-\5. Visas court séjour 3 Précisions méthodologiques
+Précisions méthodologiques
 
 Les délais en poste sont calculés entre la date de dépôt de la demande auprès du consulat ou de la section consulaire et la date de mise à disposition des documents au demandeur. En administration centrale, les délais sont mesurés entre la réception de la demande et l’envoi des documents, soit directement au demandeur, soit au poste consulaire compétent. Les délais d’exploitation des actes d’état civil ne sont mesurés qu’en administration centrale (SCEC à Nantes), dans la mesure où la majeure partie de l’exploitation des actes d’état civil concernant les Français résidant ou nés à l’étranger et dans les pays anciennement sous souveraineté française y est effectuée. Passeports et CNIS : Le délai moyen de délivrance des CNIS ne pourra sensiblement baisser que lorsque le traitement de ces demandes sera intégré dans le système TES, opérationnel pour le traitement des passeports biométriques ; pour des raisons d’adaptation juridique des textes réglementaires cette perspective est repoussée à 2013. État civil : Le délai de transcription des actes dans le réseau est une moyenne, pondérée par les quantités traitées, des délais de transcription constatés dans les postes pilotes du contrôle de gestion. Il est à noter que depuis novembre 2010 l’ensemble des actes d’état civil des postes du Maghreb sont transcrits au Service central d’état Civil de Nantes, suite à la mise en application de la mesure RGPP correspondante (ainsi le SCEC traite plus d’un quart des transcriptions d’état-civil qui relèvent du MAEE). Ces délais restent néanmoins calculés sur la même base que les années précédentes (postes du Maghreb exclus). Le délai d’exploitation (délivrance de copies et d’extraits d’actes) est calculé en administration centrale dans la mesure où la majeure partie de l’exploitation des actes d’état civil destinée aux Français de l’étranger y est effectuée, et que les utilisateurs n’ont pas obligation de faire transiter leur demande par les postes consulaires, ils peuvent s’adresser directement au SCEC. Les demandes dématérialisées constituent plus de 80% des demandes d’exploitation transmises au SCEC, c’est pourquoi le périmètre de l’indicateur a été centré sur ces seules demandes. Visas : Le « délai moyen de délivrance des visas de court séjour » correspond à la moyenne des délais de délivrance des visas de court séjour qui ne nécessitent pas de consultation préalable (administration centrale, ministère de l’Intérieur ou partenaires Schengen) établis dans l’ensemble des représentations consulaires françaises dans le monde. Ce délai est mesuré entre la date de dépôt de la demande et la date d’édition de la vignette visa. Les délais de traitement des demandes de visas qui aboutissent à un refus ne sont pas pris en compte dans cette moyenne ; en effet, à ce jour, aucun outil ne permet de mesurer le délai écoulé entre le dépôt d’une demande de visa et la notification de refus au demandeur.
 

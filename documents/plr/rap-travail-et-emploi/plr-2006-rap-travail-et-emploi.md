@@ -2028,94 +2028,28 @@ Commentaires techniques : Source des données : DARES Motifs de non disponibilit
 <!-- tableau id=p084-t629 pages=84 -->
 INDICATEUR 7.2 : Ciblage des publics en dispositif d’insertion par l’activité économique (titulaires du RMI, de l’ASS ou de l’API ; demandeurs d’emploi de longue durée (plus de deux ans) ; jeunes non qualifiés)
 
-| Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation |
-| --- | --- | --- | --- | --- | --- |
-| % | 36 | 38 | 40 |  |  |
-| % | 26 | 33 | 25 |  |  |
-| % |  |  | 13 |  |  |
-| % | 49 | 48 | 60 |  | 53,6 |
-| % | 27 | 30 | 45 |  |  |
+|  | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | 2008 Cible PAP 2006 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Ensemble des structures : Titulaires d’un minimum social (RMI, ASS, API) | % | 36 | 38 | 40 |  |  | 40 |
+| Ensemble des structures : CLD+ de 2 ans | % | 26 | 33 | 25 |  |  | 25 |
+| Ensembles des structures : Jeunes non qualifiés | % |  |  | 13 |  |  | 13 |
+| Part des titulaires d’un minimum social (RMI, ASS) et des jeunes non qualifiés parmi les personnes embauchées : EI | % | 49 | 48 | 60 |  | 53,6 | 65 |
+| Part des titulaires d’un minimum social (RMI, ASS) et des jeunes non qualifiés parmi les personnes embauchées : ETTI | % | 27 | 30 | 45 |  |  | 50 |
 <!-- /tableau -->
-
-2008 Cible PAP 2006
-
-Ensemble des structures : Titulaires d’un
-
-40
-
-minimum social (RMI, ASS, API)
-
-Ensemble des structures : CLD+ de 2 ans 25
-
-Ensembles des structures : Jeunes non
-
-13
-
-qualifiés
-
-Part des titulaires d’un minimum social
-
-65
-
-(RMI, ASS) et des jeunes non qualifiés parmi les personnes embauchées : EI
-
-Part des titulaires d’un minimum social
-
-50
-
-(RMI, ASS) et des jeunes non qualifiés parmi les personnes embauchées : ETTI
 
 <!-- p. 85 -->
 <!-- entete-page: PLR 2006 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 102 Accès et retour à l’emploi 85 -->
 
 <!-- tableau id=p085-t113 pages=85 -->
-| Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation |
-| --- | --- | --- | --- | --- | --- |
-| % | 23 | 25 | 30 |  |  |
-| % | 78 | 70 | 80 |  | 77 |
-| % | 32 | 27 | 25 |  | 26 |
-| % | 30 | 28 | 30 |  |  |
-| % | 36 | 36 | 35 |  |  |
-| % | 19 | 28 | 45 |  | 29 |
+|  | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | 2008 Cible PAP 2006 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Part des titulaires d’un minimum social (RMI, ASS) et des jeunes non qualifiés parmi les personnes embauchées : AI | % | 23 | 25 | 30 |  |  | 50 |
+| Part des titulaires d’un minimum social (RMI, ASS) et des jeunes non qualifiés parmi les personnes embauchées : ACI | % | 78 | 70 | 80 |  | 77 | 85 |
+| Part des CLD de plus de deux ans parmi les personnes embauchées : EI | % | 32 | 27 | 25 |  | 26 | 30 |
+| Part des CLD de plus de deux ans parmi les personnes embauchées : ETTI | % | 30 | 28 | 30 |  |  | 35 |
+| Part des CLD de plus de deux ans parmi les personnes embauchées : AI | % | 36 | 36 | 35 |  |  | 35 |
+| Part des CLD de plus de deux ans parmi les personnes embauchées : ACI | % | 19 | 28 | 45 |  | 29 | 50 |
 <!-- /tableau -->
-
-2008 Cible PAP 2006
-
-Part des titulaires d’un minimum social
-
-50
-
-(RMI, ASS) et des jeunes non qualifiés parmi les personnes embauchées : AI
-
-Part des titulaires d’un minimum social
-
-85
-
-(RMI, ASS) et des jeunes non qualifiés parmi les personnes embauchées : ACI
-
-Part des CLD de plus de deux ans parmi
-
-30
-
-les personnes embauchées : EI
-
-Part des CLD de plus de deux ans parmi
-
-35
-
-les personnes embauchées : ETTI
-
-Part des CLD de plus de deux ans parmi
-
-35
-
-les personnes embauchées : AI
-
-Part des CLD de plus de deux ans parmi
-
-50
-
-les personnes embauchées : ACI
 
 Commentaires techniques : Source des données : DARES. Motifs de non disponibilité des données : les données 2006 pour les ETTI et les AI ne sont pas encore disponibles en raison de la lenteur des remontées administratives. La mise en place progressive d’un nouveau système d’information permettra à terme de disposer de données exhaustives dans des délais plus courts. Composantes de l’indicateur : les indicateurs fournis ne correspondent pas systématiquement aux définitions initiales du périmètre des indicateurs. Sous indicateur 1 : en 2005, 65 374 titulaires d’un minimum social ont été accueillis dans l’ensemble des SIAE pour un total de 196 984 bénéficiaires accueillis dans l’année. Sous indicateur 2 : en 2005, 73 837 CLD de plus de 2 ans ont été accueillis dans l’ensemble des SIAE pour un total de 196 984 bénéficiaires accueillis dans l’année. Sous indicateur 3 : non disponible. Sous indicateur 4 : en 2005, 7 295 titulaires d’un minimum social ont été accueillis en EI pour un total de 15 180 personnes embauchées. Cet indicateur ne comprend  pas les jeunes non qualifiés, mais concerne les bénéficiaires du RMI, de l’ASS et de l’API En revanche pour l’année 2006, l’indicateur inclut les jeunes non qualifiés. Sous indicateur 5 : en 2005, 6 981 titulaires d’un minimum social ont été accueillis en ETTI pour un total de 23 236 personnes embauchées. Cet indicateur ne comprend ni les jeunes non qualifiés, ni les bénéficiaires de l’API. Sous indicateur 6 : en 2005, 30353 titulaires d’un minimum social ont été accueillis en AI pour un total de 123740 personnes embauchées. Cet indicateur ne comprend ni les jeunes non qualifiés, ni les bénéficiaires de l’API. Sous indicateur 7 : en 2006, 35640 titulaires d’un minimum social et jeunes non qualifiés ont été accueillis en ACI pour un total de 46552 personnes embauchées. Les données fournies pour ce sous indicateur n’ont été calculées que pour les CAE, CIE et contrats d’avenir. Sous indicateur 8 : en 2005, 4 126 CLD de plus de 2 ans ont été accueillis en EI pour un total de 15 180 personnes embauchées. Pour ce sous indicateur, les CLD de plus de deux correspondent à des personnes sans emploi depuis plus de deux ans et non à des personnes au chômage depuis plus de deux ans. Sous indicateur 9 : en 2005, 6 289 CLD de plus de 2 ans ont été accueillis en ETTI pour un total de 22 608 personnes embauchées. Sous indicateur 10 : en 2005, 42 382 CLD de plus de 2 ans ont été accueillis en AI pour un total de 115 099 personnes embauchées. Sous indicateur 11 : en 2006, 13 346 CLD de plus de 2 ans ont été accueillis en ACI pour un total de 46 552 personnes embauchées Date de production des données : février 2007. Période de référence couverte : 2005 et 2006. Périmètre géographique couvert par les données : France métropolitaine sauf pour les sous indicateurs 4, 8 et 11 ainsi que pour les réalisations 2006 du sous indicateur 7. Fiabilité des données : les données 2005 pour les EI  présentent une bonne fiabilité, étant collectées grâce au nouveau système automatisé de gestion du Cnasea. Les données 2005 pour les ACI présentent également une bonne fiabilité (système automatisé de gestion du Cnasea des contrats du PCS). En revanche, pour les ETTI et AI, les données sont de moins bonne qualité car issues de l’ancien système (2005 étant une année de transition, l’exhaustivité n’est pas assurée). ANALYSE DES RÉSULTATS
 

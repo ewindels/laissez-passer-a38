@@ -629,39 +629,13 @@ Une extension du périmètre de cet indicateur aux titres étrangers et aux perm
 <!-- tableau id=p028-t196 pages=28 -->
 (du point de vue de l’usager)
 
-| Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision actualisée | 2008 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| % | 79 | 71 | 75 | 75 | 75 |
-| % | 81 | 78 | 85 | 85 | 85 |
-| % | 70 | 60 | 85 | 85 | 85 |
-| % | 89* | 79* | 95* | 95* | 95* |
+|  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision actualisée | 2008 Prévision | 2011 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Proportion de préfectures de strate 1 qui délivrent dans le délai fixé pour cette strate les cartes grises en temps réel | % | 79 | 71 | 75 | 75 | 75 | 100 |
+| Proportion de préfectures de strate 2 qui délivrent dans le délai fixé pour cette strate les cartes grises en temps réel | % | 81 | 78 | 85 | 85 | 85 | 100 |
+| Proportion de préfectures de strate 3 qui délivrent dans le délai fixé pour cette strate les cartes grises en temps réel | % | 70 | 60 | 85 | 85 | 85 | 100 |
+| Proportion de préfectures de strate 4 qui délivrent dans le délai fixé pour cette strate les cartes grises en temps réel | % | 89* | 79* | 95* | 95* | 95* | 100* |
 <!-- /tableau -->
-
-2011 Cible
-
-Proportion de préfectures de strate 1 qui
-
-100
-
-délivrent dans le délai fixé pour cette strate les cartes grises en temps réel
-
-Proportion de préfectures de strate 2 qui
-
-100
-
-délivrent dans le délai fixé pour cette strate les cartes grises en temps réel
-
-Proportion de préfectures de strate 3 qui
-
-100
-
-délivrent dans le délai fixé pour cette strate les cartes grises en temps réel
-
-Proportion de préfectures de strate 4  qui
-
-100*
-
-délivrent dans le délai fixé pour cette strate les cartes grises en temps réel
 
 Précisions méthodologiques : Sources des données : Préfectures / SDAT. Cet indicateur permet de mesurer l’efficacité des services et la qualité du service rendu à l’usager. Seront comptabilisées au numérateur les préfectures qui ont respecté les objectifs fixés pour le délai de délivrance des cartes grises au guichet et au dénominateur le nombre total de préfectures de la strate. Les objectifs de délai de délivrance des cartes grises au guichet fixés aux préfectures sont de : 15 mn pour la strate 1 ; 25 mn pour les strates 2 et 3 ; 45 mn pour la strate 4. (strate 1 : préfectures des départements dont la population est inférieure à 200 000 ; strate 2 : préfectures des départements dont la population est comprise entre 200 000 et 500 000 ; strate 3 : préfectures des départements dont la population est comprise entre 500 000 et 1 000 000 ; strate 4 : préfectures des départements dont la population est supérieure à 1 000 000). Ces sous-indicateurs sont renseignés annuellement. La mise en place opérationnelle du nouveau système d’immatriculation des véhicules (SIV) en 2009, entraînera une réduction des déplacements des usagers en préfecture et facilitera ainsi, le respect par les services, des objectifs fixés en matière de délais d’attente. * Les chiffres communiqués ne prennent pas en compte Paris car la mission de délivrance des titres relève dans ce département de la compétence du préfet de police. Or, les crédits de la préfecture de police ne sont pas dans le périmètre du programme Administration territoriale. Toutefois, afin de disposer à un moment donné de chiffres nationaux, le nécessaire sera fait pour que les résultats de la capitale soient affichés en 2008 dans le rapport annuel de performance 2007 du programme administration territoriale. De la même façon les résultats des collectivités d’outre-mer nouvellement intégrées au sein du PAT seront recensés en 2008.
 

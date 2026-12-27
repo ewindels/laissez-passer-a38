@@ -592,28 +592,12 @@ Le programme participe à la régulation des migrations principalement par les a
 <!-- tableau id=p029-t459 pages=29 -->
 (du point de vue du contribuable)
 
-| Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision actualisée | 2009 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| Jour | 36 | 21 | 30 | 25 | 25 |
-| Dossier | 1 312 | 1 054 |  | 1 100 | 1 000 |
-| ETPT | 4,80 | 4,30 |  | 4,80 | 4,80 |
+|  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision actualisée | 2009 Prévision | 2011 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Durée moyenne d’instruction des dossiers de recours hiérarchiques visant des décisions de refus d’autorisation de travail traités dans l’année | Jour | 36 | 21 | 30 | 25 | 25 | 20 |
+| Nombre de dossiers traités dans l’année | Dossier | 1 312 | 1 054 |  | 1 100 | 1 000 | 1 000 |
+| Nombre d’agents instructeurs en équivalent temps plein travaillé (ETPT) | ETPT | 4,80 | 4,30 |  | 4,80 | 4,80 | 4,80 |
 <!-- /tableau -->
-
-2011 Cible
-
-Durée moyenne d’instruction des dossiers
-
-20
-
-de recours hiérarchiques visant des décisions de refus d’autorisation de travail traités dans l’année
-
-Nombre de dossiers traités dans l’année 1 000
-
-Nombre d’agents instructeurs en
-
-4,80
-
-équivalent temps plein travaillé (ETPT)
 
 Précisions méthodologiques : Les nouvelles fonctionnalités de l'application informatique de gestion permettent d'obtenir les statistiques en matière de délais de traitement. Le délai ne s'apprécie pas mécaniquement à compter de la date de réception du recours car le recours est traité quand le dossier est complet, soit le plus souvent à la réception, par l'administration centrale, des dossiers en provenance des services déconcentrés. L'évolution de l'indicateur peut être affectée par une baisse des effectifs de l'administration centrale. Nombre de dossiers reçus de recours hiérarchique visant des décisions de refus d’autorisation de travail en 2006 :  1 312 ; 1 054 en 2007. La variation des équivalents temps plein travaillé (ETPT)  est à mettre en relation avec la réorganisation induite par la création du ministère. La mise en œuvre d’une application informatique de suivi des dossiers de recours hiérarchique a permis une nette amélioration de la durée de traitement de ces dossiers. La sous-direction du séjour et du travail a obtenu la certification ISO 9001 de l’Agence française de normalisation. Les modifications législatives et réglementaires intervenues rendent peu aisées les prévisions pour 2008 et 2009. L'ouverture totale du marché du travail à compter du 1er juillet 2008 aux ressortissants des huit nouveaux États membres (NEM) va entraîner une baisse des recours hiérarchiques. Toutefois, de nouveaux contentieux pourront intervenir sur les futurs accords de gestion concertée des flux migratoires et de développement solidaire. Sources des données : MIIINDS - SDST - BIP
 

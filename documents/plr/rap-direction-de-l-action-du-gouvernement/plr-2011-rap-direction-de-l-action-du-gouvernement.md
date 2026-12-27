@@ -1207,39 +1207,13 @@ Projets réalisés 2010 :
 <!-- tableau id=p040-t662 pages=40 -->
 (du point de vue du citoyen)
 
-| Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision mi 2011 | 2011 Réalisation |
-| --- | --- | --- | --- | --- | --- |
-| % | 43,6 | 74 | 100 |  | 95 |
-| % | 45 | 80 | 100 |  | 96 |
-| % | 52 | 86 | 100 |  | 94 |
-| % | 38 | 62,4 | 100 |  | 94 |
+|  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision mi 2011 | 2011 Réalisation | 2011 Cible PAP 2011 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Taux de réalisation des 44 objectifs du plan | % | 43,6 | 74 | 100 |  | 95 | 100 |
+| Taux de réalisation des 14 objectifs du champ « prévention, communication, information » | % | 45 | 80 | 100 |  | 96 | 100 |
+| Taux de réalisation des 8 objectifs du champ « application de la loi » | % | 52 | 86 | 100 |  | 94 | 100 |
+| Taux de réalisation des 11 objectifs du champ « prise en charge sanitaire et sociale » | % | 38 | 62,4 | 100 |  | 94 | 100 |
 <!-- /tableau -->
-
-2011 Cible PAP 2011
-
-Taux de réalisation des 44 objectifs du
-
-100
-
-plan
-
-Taux de réalisation des 14 objectifs du
-
-100
-
-champ « prévention, communication, information »
-
-Taux de réalisation des 8 objectifs du
-
-100
-
-champ « application de la loi »
-
-Taux de réalisation des 11 objectifs du
-
-100
-
-champ « prise en charge sanitaire et sociale »
 
 <!-- p. 41 -->
 <!-- entete-page: PLR 2011 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 129 Coordination du travail gouvernemental 41 -->
@@ -4533,39 +4507,13 @@ Mode de calcul : le nombre de visiteurs uniques par mois est déterminé par l�
 <!-- tableau id=p130-t334 pages=130 -->
 (du point de vue de l’usager)
 
-| Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision mi 2011 | 2011 Réalisation |
-| --- | --- | --- | --- | --- | --- |
-| Nombre d’avis | 9 | 13 | 15 | 16 | 12 |
-| % | 100 | 100 | 100 | 100 | 100 |
-| Nb | 191 | 234 | 500 | 550 | 370 |
-| Nb | 3 635 | 3 654 | 4 500 | 4 820 | 3980 |
+|  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision mi 2011 | 2011 Réalisation | 2013 Cible PAP 2011 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Contribution de la CNCDH sur le plan national | Nombre d’avis | 9 | 13 | 15 | 16 | 12 | 17 |
+| Contribution de la CNCDH sur le plan international | % | 100 | 100 | 100 | 100 | 100 | 100 |
+| Contribution du CCNE au débat sur la bioéthique (retombées presse et entretiens) | Nb | 191 | 234 | 500 | 550 | 370 | 550 |
+| Fréquentation du site du CCNE (visiteurs uniques par mois) | Nb | 3 635 | 3 654 | 4 500 | 4 820 | 3980 | 4 500 |
 <!-- /tableau -->
-
-2013 Cible PAP 2011
-
-Contribution de la CNCDH sur le plan
-
-17
-
-national
-
-Contribution de la CNCDH sur le plan
-
-100
-
-international
-
-Contribution du CCNE au débat sur la
-
-550
-
-bioéthique (retombées presse et entretiens)
-
-Fréquentation du site du CCNE (visiteurs
-
-4 500
-
-uniques par mois)
 
 Commentaires techniques
 

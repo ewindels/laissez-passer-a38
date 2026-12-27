@@ -2891,29 +2891,17 @@ ACTION n° 13 : Personnels en situations diverses
 <!-- tableau id=p090-t268 pages=90 -->
 (du point de vue du citoyen)
 
-| Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision mi 2010 | 2010 Réalisation |
-| --- | --- | --- | --- | --- | --- |
-| % | 62,3 | 65,3 | 65 | 66 | 65,5 |
-| % | 33,6 | 34,9 | - |  | 34,8 |
-| % | 16,3 | 15,9 | - |  | 16,4 |
-| % | 12,4 | 14,5 | - |  | 14,3 |
-| % | 68,3 | 70,9 | - |  | 70,6 |
-| % | 56,7 | 60,5 | - |  | 60,8 |
+|  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision mi 2010 | 2010 Réalisation | 2011 Cible PAP 2010 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Total | % | 62,3 | 65,3 | 65 | 66 | 65,5 | 66 |
+| Bac général | % | 33,6 | 34,9 | - |  | 34,8 | - |
+| Bac technologique | % | 16,3 | 15,9 | - |  | 16,4 | - |
+| Bac professionnel | % | 12,4 | 14,5 | - |  | 14,3 | - |
+| Taux d’accès au baccalauréat des filles | % | 68,3 | 70,9 | - |  | 70,6 | - |
+| Taux d’accès au baccalauréat des garçons | % | 56,7 | 60,5 | - |  | 60,8 | - |
 <!-- /tableau -->
 
-2011 Cible PAP 2010
-
-Total 66
-
-Bac général -
-
-Bac technologique -
-
-Bac professionnel -
-
-Taux d’accès au baccalauréat des filles -
-
-Taux d’accès au baccalauréat des garçons - Commentaires techniques
+- Commentaires techniques
 
 Source : MEN – DEPP Champ : Enseignements public + privé. France métropolitaine + DOM Mode de calcul : Il s'agit de la proportion de bacheliers dans une génération de personnes qui présenteraient, à chaque âge, les taux de candidature et de réussite observés l'année considérée. Ce nombre est obtenu en calculant, pour chaque âge, le rapport du nombre de lauréats à la population totale de cet âge, et en faisant la somme de ces taux par âge. On distingue les bacheliers par âge mais les classes ou regroupements d'âge sont différents selon la série de baccalauréat pour tenir compte de parcours scolaires différents. C'est un indicateur conjoncturel qui mesure le taux d'accès d'une population théorique. Il ne s'agit pas du taux d'accès d’une génération réelle qui ne peut être calculé que lorsque celle-ci a atteint 30 ans. En particulier si les taux de redoublement évoluent et si les taux de réussite se modifient fortement, ce taux conjoncturel est déformé par rapport au taux d'accès réel d'une génération. Portant sur une classe d’âge, ce taux rend compte en fait des résultats de l’ensemble des modes d’accès à ce diplôme (enseignement scolaire public, enseignement privé sous contrat ou non, enseignement agricole public ou privé, candidatures libres…). Cette déclinaison rend compte de la diversité des voies de formation empruntées pour accéder à cette certification ainsi que des évolutions des équilibres entre elles. Exemple d'interprétation pour le taux d’accès au baccalauréat de la session 2009 en France métropolitaine et DOM : l'indicateur vaut 65,3%, cela signifie que si les taux de candidature et de réussite par âge observés à la session 2009 restaient inchangés à l'avenir, 65, 3% de la génération des jeunes âgés de 15 ans en 2009 obtiendraient le baccalauréat. Tous les sous-indicateurs sont calculés selon le même procédé. Valeurs 2008, 2009 et 2010 Les taux d'accès au baccalauréat sont obtenus en rapportant les effectifs des admis à cet examen aux effectifs démographiques des générations correspondantes. Ils sont donc très sensibles à la qualité des données démographiques. Or, ces données, diffusées par l'Insee, font souvent l'objet de révisions, intégrant de nouvelles informations. La diffusion des premiers résultats du Recensement Permanent de la Population (RPP) a ainsi provoqué des changements importants dans les estimations démographiques. Auparavant, les données utilisées étaient fondées sur le recensement de 1999, l'état civil et une estimation des flux migratoires. Les données maintenant disponibles, pour les valeurs 2008, 2009 et 2010, sont principalement calées sur le RPP, et sont le plus souvent supérieures aux précédentes estimations (les flux migratoires semblent avoir été sous-estimés par le passé). En conséquence, le dénominateur des taux d'accès tend à augmenter, ce qui fait diminuer le taux d'accès lui-même. Pour le taux d'accès au baccalauréat, la prise en compte de la nouvelle démographie a conduit à une révision d'environ 1 point à la baisse au niveau national. L'écart peut être plus important pour certaines académies. Avec le RPP, les données de population légales sont publiées trois ans après. La valeur du taux d'accès n'est définitive qu'à partir de ce moment-là et reste provisoire avant. Ainsi, on dispose en 2010 du taux d'accès au baccalauréat définitif pour 2007 : 62,7% et 2008 : 62,3%. Les taux d'accès des sessions suivantes sont provisoires. La cible 2011 a été réajustée au PAP 2011 compte tenu de la valeur de réalisation 2009.
 
@@ -3572,30 +3560,18 @@ Source : MEN – DEPP Champ : Enseignement public, France métropolitaine + DOM 
 <!-- tableau id=p109-t372 pages=109 -->
 (du point de vue du contribuable)
 
-| Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision mi 2010 | 2010 Réalisation |
-| --- | --- | --- | --- | --- | --- |
-| % | 8,2 | 8,5 | 8 |  | 8,4* |
-| % | 2,8 | 3,2 | - |  | 3,2* |
-| % | 37,4 | 30,8 | - |  | 30,3* |
-| % | 19,6 | 19,6 | - |  | 19,6* |
-| % | 6 | 6,1 | - |  | 5,8* |
-| % | 7,8 | 8,3 | - |  | 8* |
-| % | 14 | 13 | - |  | 12,7* |
+|  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision mi 2010 | 2010 Réalisation | 2011 Cible PAP 2010 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Total | % | 8,2 | 8,5 | 8 |  | 8,4* | 8 |
+| collèges | % | 2,8 | 3,2 | - |  | 3,2* | - |
+| SEGPA | % | 37,4 | 30,8 | - |  | 30,3* | - |
+| LP | % | 19,6 | 19,6 | - |  | 19,6* | - |
+| LEGT (pré-bac) | % | 6 | 6,1 | - |  | 5,8* | - |
+| CPGE | % | 7,8 | 8,3 | - |  | 8* | - |
+| STS | % | 14 | 13 | - |  | 12,7* | - |
 <!-- /tableau -->
 
-2011 Cible PAP 2010
-
-Total 8 collèges -
-
-SEGPA -
-
-LP -
-
-LEGT (pré-bac) -
-
-CPGE -
-
-STS - Commentaires techniques
+- Commentaires techniques
 
 *Données provisoires. Les données définitives, issues de la fiabilisation des remontées des services des enseignants, seront disponibles en juin. Source : MEN – DEPP Champ : Enseignement public, France métropolitaine + DOM Mode de calcul : Cet indicateur est construit à partir de deux systèmes de bases relais : système automatisé de gestion et d'information des élèves des établissements du second degré : « SCOLARITE » et système automatisé de gestion des enseignants des établissements du second degré public (EPP). Il rapporte le pourcentage d'heures d'enseignement effectuées face à des structures (divisions ou groupes) de 10 élèves et moins au total des heures d'enseignement. La valeur moyenne gommant des disparités significatives, des sous-indicateurs sont proposés pour rendre compte des situations différentes des collèges, SEGPA, LP, LEGT pré-bac, CPGE et STS. ANALYSE DES RÉSULTATS
 
@@ -9230,66 +9206,29 @@ Mode de calcul : Pour le premier degré : enquête auprès des inspections acad�
 <!-- tableau id=p266-t506 pages=266 -->
 (du point de vue du contribuable)
 
-| Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision mi 2010 | 2010 Réalisation |
-| --- | --- | --- | --- | --- | --- |
-| euro | 1,7 | 1,7 | - |  | 1,7 |
-| euro | 3,4 | 3,1 | 2,5 | 2,9 | 3,2 |
-| euro | 6,6 | 4,5 | - |  | 4,1 |
-| euro | 17,3 | 19,4 | - |  | 16,1 |
-| euro | 26,3 | 27,6 | 25 | 27 | 26,4 |
-| euro | 38,1 | 40,5 | - |  | 40,0 |
-| euro | 49,4 | 45,5 | - |  | 71,9 |
-| euro | 59,6 | 57,8 | 85 | 81 | 83,1 |
-| euro | 74,5 | 84,1 | - |  | 95,9 |
-| euro | 105,4 | 110,7 | - |  | 102,9 |
-| euro | 131,5 | 136,2 | 127 | 135 | 134,5 |
-| euro | 176,3 | 172 | - |  | 166,8 |
-| euro | - |  | - |  | - |
-| euro | 171,5 | 156,9 | 160 | 160 | 167,1 |
-| euro | - |  | - |  | - |
+|  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision mi 2010 | 2010 Réalisation | 2011 Cible PAP 2010 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Brevet |  |  |  |  |  |  |  |
+| Coût moyen minimum | euro | 1,7 | 1,7 | - |  | 1,7 | - |
+| Coût moyen | euro | 3,4 | 3,1 | 2,5 | 2,9 | 3,2 | <2,5 |
+| Coût moyen maximum | euro | 6,6 | 4,5 | - |  | 4,1 | - |
+| CAP/BEP |  |  |  |  |  |  |  |
+| Coût moyen minimum | euro | 17,3 | 19,4 | - |  | 16,1 | - |
+| Coût moyen | euro | 26,3 | 27,6 | 25 | 27 | 26,4 | <25 |
+| Coût moyen maximum | euro | 38,1 | 40,5 | - |  | 40,0 | - |
+| BAC |  |  |  |  |  |  |  |
+| Coût moyen minimum | euro | 49,4 | 45,5 | - |  | 71,9 | - |
+| Coût moyen | euro | 59,6 | 57,8 | 85 | 81 | 83,1 | <82 |
+| Coût moyen maximum | euro | 74,5 | 84,1 | - |  | 95,9 | - |
+| BTS |  |  |  |  |  |  |  |
+| Coût moyen minimum | euro | 105,4 | 110,7 | - |  | 102,9 | - |
+| Coût moyen | euro | 131,5 | 136,2 | 127 | 135 | 134,5 | <127 |
+| Coût moyen maximum | euro | 176,3 | 172 | - |  | 166,8 | - |
+| Concours des professeurs des écoles |  |  |  |  |  |  |  |
+| Coût moyen minimum | euro | - |  | - |  | - | - |
+| Coût moyen | euro | 171,5 | 156,9 | 160 | 160 | 167,1 | 189 |
+| Coût moyen maximum | euro | - |  | - |  | - | - |
 <!-- /tableau -->
-
-2011 Cible PAP 2010
-
-Brevet
-
-Coût moyen minimum -
-
-Coût moyen <2,5
-
-Coût moyen maximum -
-
-CAP/BEP
-
-Coût moyen minimum -
-
-Coût moyen <25
-
-Coût moyen maximum -
-
-BAC
-
-Coût moyen minimum -
-
-Coût moyen <82
-
-Coût moyen maximum -
-
-BTS
-
-Coût moyen minimum -
-
-Coût moyen <127
-
-Coût moyen maximum -
-
-Concours des professeurs des écoles
-
-Coût moyen minimum -
-
-Coût moyen 189
-
-Coût moyen maximum -
 
 <!-- p. 267 -->
 <!-- entete-page: PLR 2010 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 214 Soutien de la politique de l’éducation nationale 267 -->

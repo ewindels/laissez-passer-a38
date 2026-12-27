@@ -7256,38 +7256,20 @@ Source : MEN - DEPP Champ : Privé sous contrat, France métro + DOM. Cet indica
 <!-- entete-page: PLF 2010 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 139 Enseignement privé du premier et du second degrés 237 -->
 
 <!-- tableau id=p237-t113 pages=237 -->
-| Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision actualisée | 2010 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| % | 22,5 | 22,5 | - | - | - |
-| % | 4,8 | 4,8 | - | - | - |
-| % | 15,3 | 15,3 | - | - | - |
-| % | 19 | 19 | - | - | - |
-| % | 20 | 20 | - | - | - |
-| % | 26,4 | 26,4 | - | - | - |
-| % | 25,7 | 25,7 | - | - | - |
-| % | 15,1 | 15,1 | - | - | - |
-| % | 12,1 | 12,1 | - | - | - |
+|  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision actualisée | 2010 Prévision | 2012 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Union Européenne | % | 22,5 | 22,5 | - | - | - | - |
+| Finlande | % | 4,8 | 4,8 | - | - | - | - |
+| Suède | % | 15,3 | 15,3 | - | - | - | - |
+| Royaume-Uni | % | 19 | 19 | - | - | - | - |
+| Allemagne | % | 20 | 20 | - | - | - | - |
+| Italie | % | 26,4 | 26,4 | - | - | - | - |
+| Espagne | % | 25,7 | 25,7 | - | - | - | - |
+| Pays-Bas | % | 15,1 | 15,1 | - | - | - | - |
+| Irlande | % | 12,1 | 12,1 | - | - | - | - |
 <!-- /tableau -->
 
-2012 Cible
-
-Union Européenne -
-
-Finlande -
-
-Suède -
-
-Royaume-Uni -
-
-Allemagne -
-
-Italie -
-
-Espagne -
-
-Pays-Bas -
-
-Irlande - Précisions méthodologiques
+- Précisions méthodologiques
 
 Source : MEN-DEPP Champ : Public + Privé  - élèves de 15 ans, quel que soit leur niveau scolaire Mode de calcul : (nombre d’élèves qui se situent dans les niveaux 0 et 1 de PISA en compréhension de l’écrit) / (nombre total d’élèves) En mars 2006, la France a participé, aux côtés de 56 pays (dont 30 de l’OCDE), à la troisième phase de l’opération PISA (Programme International pour le Suivi des Acquis des élèves), pilotée par l’OCDE et qui a lieu tous les trois ans. La mise en œuvre de l’enquête est basée sur des procédures standardisées afin de garantir la comparabilité des résultats. Les items sont traduits dans vingt langues différentes et sont proposés aux élèves de tous les pays. En France, le champ de l’enquête porte sur tous les élèves de 15 ans (nés en 1990) scolarisés dans les établissements sous tutelle du Ministère de l’éducation nationale (sauf EREA) et du Ministère de l’alimentation, de l’agriculture et de la pêche. La population visée couvre ainsi 95 % de la génération des jeunes de 15 ans, scolarisée en collège ou en lycée. L’enquête porte sur un échantillon de 187 établissements scolaires. Une trentaine d’élèves au maximum est alors sélectionnée aléatoirement dans chaque établissement. L’enquête PISA ayant lieu tous les 3 ans, par convention, les résultats de la dernière enquête publiée (2006) sont reportés pour les deux exercices suivants (2007 et 2008). La prochaine valeur publiée par l’OCDE sera 2009
 
@@ -7491,39 +7473,13 @@ Cet objectif renvoie particulièrement à l’action 7 du programme. Les indicat
 <!-- tableau id=p243-t263 pages=243 -->
 (du point de vue du citoyen)
 
-| Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision actualisée | 2010 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| % | 1,1 | 1,2 | 1,2 | 1,3 | 1,4 |
-| % | - | - | - | - | - |
-| % | 0,6 | 0,7 | 1,3 | 0,8 | 0,9 |
-| % | - | - | - | - | - |
+|  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision actualisée | 2010 Prévision | 2011 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 1. 1er degré - Proportion d’élèves handicapés parmi les élèves de l’école primaire | % | 1,1 | 1,2 | 1,2 | 1,3 | 1,4 | 1,5 |
+| 2. 1er degré - Proportion d’élèves handicapés maîtrisant en fin de CM2 le socle commun (palier 2) | % | - | - | - | - | - | - |
+| 1. 2nd degré - Proportion d’élèves handicapés parmi les élèves du 2nd degré | % | 0,6 | 0,7 | 1,3 | 0,8 | 0,9 | 1 |
+| 2. 2nd degré - Proportion d’élèves handicapés maîtrisant en fin de 3ème le socle commun | % | - | - | - | - | - | - |
 <!-- /tableau -->
-
-2011 Cible
-
-\1. 1er degré - Proportion d’élèves
-
-1,5
-
-handicapés parmi les élèves de l’école primaire
-
-\2. 1er degré - Proportion d’élèves
-
--
-
-handicapés maîtrisant en fin de CM2 le socle commun (palier 2)
-
-\1. 2nd degré - Proportion d’élèves
-
-1
-
-handicapés parmi les élèves du 2nd degré
-
-\2. 2nd degré - Proportion d’élèves
-
--
-
-handicapés maîtrisant en fin de 3ème le socle commun
 
 Précisions méthodologiques
 
@@ -8993,47 +8949,24 @@ Précisions méthodologiques
 <!-- entete-page: PLF 2010 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 214 Soutien de la politique de l’éducation nationale 283 -->
 
 <!-- tableau id=p283-t113 pages=283 -->
-| Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision actualisée | 2010 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| euro | 69 | 74,5 | - | - | - |
-| euro | 104,2 | 105,4 | - | - | - |
-| euro | 142,9 | 131,5 | 128 | 128 | 127 |
-| euro | 176,4 | 176,3 | - | - | - |
-| euro | - | - | - | - | - |
-| euro | 157 | 171,5 | 153 | 160 | 160 |
-| euro | - | - | - | - | - |
-| euro | - | - | - | - | - |
-| euro | 221,8 | 217,9 | 205 | 209 | 209 |
-| euro | - | - | - | - | - |
+|  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision actualisée | 2010 Prévision | 2011 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Coût moyen maximum | euro | 69 | 74,5 | - | - | - | - |
+| BTS |  |  |  |  |  |  |  |
+| Coût moyen minimum | euro | 104,2 | 105,4 | - | - | - | - |
+| Coût moyen | euro | 142,9 | 131,5 | 128 | 128 | 127 | <127 |
+| Coût moyen maximum | euro | 176,4 | 176,3 | - | - | - | - |
+| Concours des professeurs des écoles |  |  |  |  |  |  |  |
+| Coût moyen minimum | euro | - | - | - | - | - | - |
+| Coût moyen | euro | 157 | 171,5 | 153 | 160 | 160 | 189 |
+| Coût moyen maximum | euro | - | - | - | - | - | - |
+| Concours des personnels du second degré |  |  |  |  |  |  |  |
+| Coût moyen minimum | euro | - | - | - | - | - | - |
+| Coût moyen | euro | 221,8 | 217,9 | 205 | 209 | 209 | 231 |
+| Coût moyen maximum | euro | - | - | - | - | - | - |
 <!-- /tableau -->
 
-2011 Cible
-
-Coût moyen maximum -
-
-BTS
-
-Coût moyen minimum -
-
-Coût moyen <127
-
-Coût moyen maximum -
-
-Concours des professeurs des écoles
-
-Coût moyen minimum -
-
-Coût moyen 189
-
-Coût moyen maximum -
-
-Concours des personnels du second degré
-
-Coût moyen minimum -
-
-Coût moyen 231
-
-Coût moyen maximum - Précisions méthodologiques
+- Précisions méthodologiques
 
 - Sources des données : DGESCO / SG-DGRH / SG-SAAM / SG-DEPP
 
@@ -9285,39 +9218,13 @@ Précisions méthodologiques
 <!-- tableau id=p289-t148 pages=289 -->
 (du point de vue du contribuable)
 
-| Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision actualisée | 2010 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| nombre | 3 800 | 3 750 | 3 650 | 3 650 | 3 700 |
-| euros | 1 141 | 1 140 | 1 070 | 1 080 | 1 050 |
-| nombre | 26 000 | 25 600 | 25 400 | 25 400 | 25 600 |
-| euros | 692 | 685 | 685 | 685 | 675 |
+|  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision actualisée | 2010 Prévision | 2011 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Administration centrale : Nombre de postes de travail | nombre | 3 800 | 3 750 | 3 650 | 3 650 | 3 700 | 3 600 |
+| Administration centrale : Ratio d’efficience bureautique | euros | 1 141 | 1 140 | 1 070 | 1 080 | 1 050 | 1 000 |
+| Services déconcentrés : Nombre de postes de travail | nombre | 26 000 | 25 600 | 25 400 | 25 400 | 25 600 | 25 200 |
+| Services déconcentrés : Ratio d’efficience bureautique | euros | 692 | 685 | 685 | 685 | 675 | 675 |
 <!-- /tableau -->
-
-2011 Cible
-
-Administration centrale : Nombre de postes
-
-3 600
-
-de travail
-
-Administration centrale : Ratio d’efficience
-
-1 000
-
-bureautique
-
-Services déconcentrés : Nombre de postes
-
-25 200
-
-de travail
-
-Services déconcentrés : Ratio d’efficience
-
-675
-
-bureautique
 
 Précisions méthodologiques
 
@@ -9328,29 +9235,17 @@ Précisions méthodologiques
 <!-- tableau id=p289-t398 pages=289 -->
 (du point de vue du contribuable)
 
-| Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision actualisée | 2010 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| % | / | / | / | / | 86 |
-| nombre | / | / | / | / | 266 |
-| m²/poste | / | / | / | / | / |
-| €/m² | / | / | / | / | 22 |
-| €/m² | / | / | / | / | 67 |
-| € | / | / | / | / | / |
+|  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision actualisée | 2010 Prévision | 2011 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Surface : ratio SUB/SHON | % | / | / | / | / | 86 | / |
+| Effectifs : ETPT | nombre | / | / | / | / | 266 | / |
+| Occupation : ratio SUN/poste de travail | m²/poste | / | / | / | / | / | / |
+| Entretien courant : ratio coût/SUB | €/m² | / | / | / | / | 22 | / |
+| Entretien lourd : ratio coût/SUB | €/m² | / | / | / | / | 67 | / |
+| Travaux structurants | € | / | / | / | / | / | / |
 <!-- /tableau -->
 
-2011 Cible
-
-Surface : ratio SUB/SHON /
-
-Effectifs : ETPT /
-
-Occupation : ratio SUN/poste de travail /
-
-Entretien courant : ratio coût/SUB /
-
-Entretien lourd : ratio coût/SUB /
-
-Travaux structurants / Précisions méthodologiques
+/ Précisions méthodologiques
 
 Sources des données : SG-SAAM - Les effectifs seront issus de l’outil SERACA LOLF - Pour 2010, les données ne concernent que l’administration centrale - Ce nouvel indicateur est défini dans la circulaire n° 2CM2P-09-3004 du 23 avril 2009 (annexe 3-C). Grâce à un recensement précis des surfaces des services centraux et déconcentrés programmé pour 2010, les éléments constitutifs de cet indicateur devraient être présentés intégralement à partir du PAP 2011. Cet indicateur ne peut être totalement renseigné pour 2010 en l’absence de données précises et exhaustives concernant :
 
@@ -11785,29 +11680,15 @@ Sources des données : les informations sont obtenues à partir de l’ensemble 
 <!-- tableau id=p353-t160 pages=353 -->
 (du point de vue du contribuable)
 
-| Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision actualisée | 2010 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| % | 11,2 | 11,6 | 10,9 | 11,3 | 11 |
-| % | 4,5 | 4,5 | - | - | - |
-| % | 2,8 | 3,2 | - | - | - |
-| % | 3,9 | 3,9 | - | - | - |
+|  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision actualisée | 2010 Prévision | 2011 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Pourcentage d’heures devant 10 élèves ou moins (lycées publics) | % | 11,2 | 11,6 | 10,9 | 11,3 | 11 | 10,7 |
+| dont classes entières | % | 4,5 | 4,5 | - | - | - | - |
+| dont enseignements spécialisés (options ou spécialités) | % | 2,8 | 3,2 | - | - | - | - |
+| dont enseignement dédoublés | % | 3,9 | 3,9 | - | - | - | - |
 <!-- /tableau -->
 
-2011 Cible
-
-Pourcentage d’heures devant 10 élèves ou
-
-10,7
-
-moins (lycées publics)
-
-dont classes entières - dont enseignements spécialisés (options
-
--
-
-ou spécialités)
-
-dont enseignement dédoublés - Précisions méthodologiques
+- Précisions méthodologiques
 
 Sources des données : logiciel de gestion des heures d’enseignement à partir des fiches de service des enseignants. Explications sur la construction de l’indicateur : l’enseignement devant 10 élèves et moins peut se dérouler sous trois formes : l’effectif classe entière ; l’effectif qui suit l’enseignement d’une option ou d’une spécialité, lorsqu’une classe est ouverte avec certains cours en tronc commun et d’autres cours où la classe est répartie entre les options et les spécialités ; enfin, les heures de travaux pratiques, la pluridisciplinarité ou les enseignements de mise à niveau, qui doivent se dérouler en petits groupes. L’objectif est de réduire globalement ce taux tout en prenant en compte la nécessité de maintenir certaines spécialités prioritaires. Il s’agit, d’une part, de celles où existent des besoins non satisfaits en main d’œuvre qualifiée, notamment dans les domaines de la production agricole et des industries agroalimentaires. D’autre part, cela concerne également des enseignements situés sur des territoires où il convient de maintenir des possibilités de formation sans imposer des déplacements excessifs aux élèves, en particulier pour des formations de niveau V. Le regroupement de spécialités différentes dans une même classe permet de concilier la nécessité de maintenir ces spécialités à faible effectif avec une diminution de l’indicateur. L’indicateur n’est décliné qu’au niveau de la réalisation, les prévisions étant réalisées de manière globale.
 

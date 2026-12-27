@@ -1625,58 +1625,22 @@ Historique des valeurs en %
 <!-- tableau id=p048-t148 pages=48 -->
 (du point de vue du citoyen)
 
-| Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision mi 2011 | 2011 Réalisation |
-| --- | --- | --- | --- | --- | --- |
-| % | 76,5 | 78,2 | 77 | 77 | 79,8 |
-| % | 86,2 | 87,3 | 87,0 | 87 | 88,4 |
-| % | 75,5 | 77,7 | 76 | 76 | 80,0 |
-| % | 58,4 | 60,3 | 58,0 | 58 | 62,9 |
-| % | 76,6 | 77,7 | 79,0 | 79 | nd |
-| % | 82 | 81,6 | 84 | 84 | nd |
-| % | 67,8 | 67,1 | 68,0 | 68 | nd |
-| % | 45,6 | 47,6 | 46,5 | 46,5 | nd |
-| % | 71,4 | - | - | - | - |
-| % | 13,0 | 12,8 | 13,5 | 13,5 | 12,7 |
-| % | 3,2 | 3,1 | 3,5 | 3,5 | 2,9 |
-| % | 57 | 55,6 | 57,0 | 57 | 54,9 |
-| % | 74,4 | 68 | 72,0 | 72 | 68,8 |
+|  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision mi 2011 | 2011 Réalisation | 2013 Cible PAP 2011 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Taux de réussite au BTS | % | 76,5 | 78,2 | 77 | 77 | 79,8 | 77,4 |
+| dont BAC général (en BTS) | % | 86,2 | 87,3 | 87,0 | 87 | 88,4 | 88 |
+| dont BAC technologique (en BTS) | % | 75,5 | 77,7 | 76 | 76 | 80,0 | 77 |
+| dont BAC professionnel (en BTS) | % | 58,4 | 60,3 | 58,0 | 58 | 62,9 | 58 |
+| Part des inscrits ayant obtenu leur DUT en 3 ans et moins | % | 76,6 | 77,7 | 79,0 | 79 | nd | 81 |
+| dont BAC général (en DUT) | % | 82 | 81,6 | 84 | 84 | nd | 86 |
+| dont BAC technologique (en DUT) | % | 67,8 | 67,1 | 68,0 | 68 | nd | 70 |
+| dont BAC professionnel (en DUT) | % | 45,6 | 47,6 | 46,5 | 46,5 | nd | 50 |
+| Part des inscrits dans les formations professionnelles courtes STS et IUT parmi les bacheliers technologiques et professionnels poursuivant leurs études dans l’enseignement supérieur | % | 71,4 | - | - | - | - | - |
+| dans les seuls IUT (bacheliers technologiques) | % | 13,0 | 12,8 | 13,5 | 13,5 | 12,7 | 15,6 |
+| dans les seuls IUT (bacheliers professionnels) | % | 3,2 | 3,1 | 3,5 | 3,5 | 2,9 | 6 |
+| dans les seuls STS (bacheliers technologiques) | % | 57 | 55,6 | 57,0 | 57 | 54,9 | 63,5 |
+| dans les seuls STS (bacheliers professionnels) | % | 74,4 | 68 | 72,0 | 72 | 68,8 | 72 |
 <!-- /tableau -->
-
-2013 Cible PAP 2011
-
-Taux de réussite au BTS 77,4 dont BAC général (en BTS) 88 dont BAC technologique (en BTS) 77 dont BAC professionnel (en BTS) 58
-
-Part des inscrits ayant obtenu leur DUT en
-
-3 ans et moins 81 dont BAC général (en DUT) 86 dont BAC technologique (en DUT) 70 dont BAC professionnel (en DUT) 50
-
-Part des inscrits dans les formations
-
--
-
-professionnelles courtes STS et IUT parmi les bacheliers technologiques et professionnels poursuivant leurs études dans l’enseignement supérieur dans les seuls IUT (bacheliers
-
-15,6
-
-technologiques)
-
-dans les seuls IUT (bacheliers
-
-6
-
-professionnels)
-
-dans les seuls STS (bacheliers
-
-63,5
-
-technologiques)
-
-dans les seuls STS (bacheliers
-
-72
-
-professionnels)
 
 Commentaires techniques
 
@@ -21680,77 +21644,25 @@ Sources des données : les programmes de recherche concernés relèvent du MEDDT
 <!-- tableau id=p494-t610 pages=494 -->
 (du point de vue du contribuable)
 
-| Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision mi 2011 | 2011 Réalisation |
-| --- | --- | --- | --- | --- | --- |
-| % | 17,69 | 18,26 | 19,21 | 20,28 | 19,03 |
-| % | 6,55 | 8,80 | 6,82 | 7,90 | 9,64 |
-| % | 55 | 49 | 39 | 51 | 53 |
-| % | 46 | 42 | 33 | 36 | 44 |
+|  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision mi 2011 | 2011 Réalisation | 2013 Cible PAP 2011 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Part des contrats de recherche sur les recettes totales de recherche des organismes (CSTB, INERIS, INRETS, IRSN, LCPC) | % | 17,69 | 18,26 | 19,21 | 20,28 | 19,03 | 20,40 |
+| Part des contrats des partenaires économiques dans les recettes totales de recherche des organismes (CSTB, INERIS, INRETS, IRSN, LCPC) | % | 6,55 | 8,80 | 6,82 | 7,90 | 9,64 | 7,78 |
+| Taux de participation des industriels et des partenaires au financement de la recherche en matière nucléaire (CEA) (mesure du crédit porté par les industriels à la recherche réalisée par le CEA). | % | 55 | 49 | 39 | 51 | 53 | 33 |
+| Taux de participation des industriels et des partenaires au financement de la recherche sur les grands outils pour le développement du nucléaire | % | 46 | 42 | 33 | 36 | 44 | 25 |
 <!-- /tableau -->
-
-2013 Cible PAP 2011
-
-Part des contrats de recherche sur les
-
-20,40
-
-recettes totales de recherche des organismes (CSTB, INERIS, INRETS, IRSN, LCPC)
-
-Part des contrats des partenaires
-
-7,78
-
-économiques dans les recettes totales de recherche des organismes (CSTB, INERIS, INRETS, IRSN, LCPC)
-
-Taux de participation des industriels et des
-
-33
-
-partenaires au financement de la recherche en matière nucléaire (CEA) (mesure du crédit porté par les industriels à la recherche réalisée par le CEA).
-
-Taux de participation des industriels et des
-
-25
-
-partenaires au financement de la recherche sur les grands outils pour le développement du nucléaire
 
 <!-- p. 495 -->
 <!-- entete-page: PLR 2011 Recherche dans les domaines de l’énergie, du développement et de l’aménagement durables OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 190 495 -->
 
 <!-- tableau id=p495-t113 pages=495 -->
-| Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision mi 2011 | 2011 Réalisation |
-| --- | --- | --- | --- | --- | --- |
-| % | 24 | 18 | 13 | 15 | 19 |
-| % | 66 | 81 | 84 | 90 | 83 |
-| % | 37,7 | 42,1 | 51,6 | 55,0 | 54,4 |
-| % | 23 / 10,2 | 39/9,2 | 34 / 9,8 | 48/8,8 | 25,6/8,9 |
+|  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision mi 2011 | 2011 Réalisation | 2013 Cible PAP 2011 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Taux de participation des industriels et des partenaires au financement des systèmes industriels nucléaires du futur (CEA) | % | 24 | 18 | 13 | 15 | 19 | 12 |
+| Taux de participation des industriels et des partenaires au financement de l’optimisation du nucléaire industriel actuel (CEA) | % | 66 | 81 | 84 | 90 | 83 | 84 |
+| Taux de participation des industriels au financement des projets de recherche de l’IFP liés au secteur parapétrolier (IFP) | % | 37,7 | 42,1 | 51,6 | 55,0 | 54,4 | 54,3 |
+| Taux de participation des industriels au financement des recherches sur les nouvelles technologies de l’énergie (CEA, IFP) | % | 23 / 10,2 | 39/9,2 | 34 / 9,8 | 48/8,8 | 25,6/8,9 | 25 / 9,8 |
 <!-- /tableau -->
-
-2013 Cible PAP 2011
-
-Taux de participation des industriels et des
-
-12
-
-partenaires au financement des systèmes industriels nucléaires du futur (CEA)
-
-Taux de participation des industriels et des
-
-84
-
-partenaires au financement de l’optimisation du nucléaire industriel actuel (CEA)
-
-Taux de participation des industriels au
-
-54,3
-
-financement des projets de recherche de l’IFP liés au secteur parapétrolier (IFP)
-
-Taux de participation des industriels au
-
-25 / 9,8
-
-financement des recherches sur les nouvelles technologies de l’énergie (CEA, IFP)
 
 Commentaires techniques
 

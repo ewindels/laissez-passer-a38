@@ -651,25 +651,11 @@ L’indicateur 2.5 est la traduction dans le PAP de l’indicateur 15 (« temps 
 <!-- tableau id=p025-t148 pages=25 -->
 (du point de vue de l’usager)
 
-| Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée | 2014 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| % | 54,8 | 52,1 | 58 | 58 | 60 |
-| % | 55,7 | 58,4 | 58 | 58 | 60 |
+|  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée | 2014 Prévision | 2014 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Taux de satisfaction des demandeurs d’emploi concernant l’adaptation de l’offre de service de Pôle emploi à leurs besoins | % | 54,8 | 52,1 | 58 | 58 | 60 | 60 |
+| Taux de satisfaction des employeurs clients sur l’adaptation de l’offre de service de Pôle emploi à leurs besoins | % | 55,7 | 58,4 | 58 | 58 | 60 | 60 |
 <!-- /tableau -->
-
-2014 Cible
-
-Taux de satisfaction des demandeurs
-
-60
-
-d’emploi concernant l’adaptation de l’offre de service de Pôle emploi à leurs besoins
-
-Taux de satisfaction des employeurs
-
-60
-
-clients sur l’adaptation de l’offre de service de Pôle emploi à leurs besoins
 
 Précisions méthodologiques
 
@@ -807,25 +793,11 @@ Les valeurs cible 2013 sont reconduites en 2014 compte tenu du contexte économi
 <!-- tableau id=p029-t408 pages=29 -->
 (du point de vue du citoyen)
 
-| Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée | 2014 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| % | nd | 1,3 | nd | 1,3 | 1,4 |
-| % | 50,4 | 51,2 | nd | 52,2 | 52,3 |
+|  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée | 2014 Prévision | 2015 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Taux de retour à l’emploi durable des travailleurs handicapés inscrits à PE | % | nd | 1,3 | nd | 1,3 | 1,4 | 1,5 |
+| Taux de retour à l’emploi durable des travailleurs handicapés accompagnés par les Cap Emploi | % | 50,4 | 51,2 | nd | 52,2 | 52,3 | 52,5 |
 <!-- /tableau -->
-
-2015 Cible
-
-Taux de retour à l’emploi durable des
-
-1,5
-
-travailleurs handicapés inscrits à PE
-
-Taux de retour à l’emploi durable des
-
-52,5
-
-travailleurs handicapés accompagnés par les Cap Emploi
 
 Précisions méthodologiques
 

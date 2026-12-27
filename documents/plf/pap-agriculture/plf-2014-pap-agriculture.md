@@ -640,25 +640,11 @@ La majeure partie des soutiens publics apportés à l’agriculture s’inscrit 
 <!-- tableau id=p024-t148 pages=24 -->
 (du point de vue du contribuable)
 
-| Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée | 2014 Prévision |
-| --- | --- | --- | --- | --- | --- |
-| % | 2,48 | 2,44 | 2,28 | 2,49 | 2,43 |
-| % | 5,3 | 5,47 | 5,17 | 5,29 | 5,29 |
+|  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée | 2014 Prévision | 2015 Cible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Coût de mise en oeuvre des aides du 1er pilier / montant des soutiens 1er pilier reçus. | % | 2,48 | 2,44 | 2,28 | 2,49 | 2,43 | 2,5 |
+| Coût de mise en oeuvre des aides du 2nd pilier / montant des soutiens 2nd pilier reçus | % | 5,3 | 5,47 | 5,17 | 5,29 | 5,29 | 5,5 |
 <!-- /tableau -->
-
-2015 Cible
-
-Coût de mise en oeuvre des aides du 1er
-
-2,5
-
-pilier / montant des soutiens 1er pilier reçus.
-
-Coût de mise en oeuvre des aides du 2nd
-
-5,5
-
-pilier / montant des soutiens 2nd pilier reçus
 
 Précisions méthodologiques
 
