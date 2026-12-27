@@ -1,0 +1,6 @@
+tableau	rangee	colonne	valeur	facteur	tags
+p274-t148	*	*			indicateur:depenses-de-rd-privee-supplementaires-par-euro-de-cir mission:recherche-et-enseignement-superieur point-de-vue:contribuable programme:p172 publication:plf unite:ratio
+p274-t148	0	4	1		edition:2010 exercice:2010 statut:prevision
+p274-t148	0	5	1		edition:2011 exercice:2010 statut:prevision
+p274-t148	0	6	1		edition:2011 exercice:2011 statut:prevision
+p274-t148	0	7	1		comparateur:superieur edition:2011 exercice:2013 statut:objectif
