@@ -1,0 +1,162 @@
+cle: dispositif
+sens: un dispositif d'exonération ou d'allègement de cotisations sociales
+absent: tous les dispositifs (le total d'une catégorie)
+# Noms et motifs tirés de l'annexe 4 du PLFSS 2026 (tableaux 13, 14, 21 et 22). Un dispositif renommé
+# reçoit un motif de plus, pas une valeur de plus, tant que son périmètre ne change pas.
+valeurs:
+  reduction-generale:
+    nom: "Réduction générale des cotisations patronales de sécurité sociale"
+    motifs:
+    - ^reduction generale des cotisations patronales\b
+  baisse-taux-allocations-familiales:
+    nom: "Baisse du taux de cotisations d'allocations familiales"
+    motifs:
+    - ^baisse du taux de cotisations d allocations familiales$
+  baisse-taux-allocations-familiales-regimes-speciaux:
+    nom: "Baisse du taux de cotisations d'allocations familiales pour les régimes spéciaux"
+    motifs:
+    - ^baisse du taux de cotisations d allocations familiales pour les regimes speciaux\b
+  baisse-taux-maladie-travailleurs-independants:
+    nom: "Baisse du taux de cotisations maladie des travailleurs indépendants"
+    motifs:
+    - ^baisse du taux de cotisations maladie des travailleurs independants\b
+  baisse-taux-allocations-familiales-travailleurs-independants:
+    nom: "Baisse du taux de cotisations d'allocations familiales travailleurs indépendants"
+    motifs:
+    - ^baisse du taux de cotisations d allocations familiales travailleurs independants\b
+  baisse-taux-maladie-6-points-regimes-speciaux:
+    nom: "Baisse du taux de cotisation maladie de 6 points pour les régimes spéciaux"
+    motifs:
+    - ^baisse du taux de cotisation maladie de 6 points pour les regimes speciaux\b
+  baisse-taux-maladie-6-points:
+    nom: "Baisse du taux de cotisation maladie de 6 points"
+    motifs:
+    - ^baisse du taux de cotisation maladie de 6 points(?! pour)
+  apprentissage:
+    nom: "Apprentissage"
+    motifs:
+    - ^apprentissage$
+  bassins-d-emploi-a-redynamiser:
+    nom: "Bassins d'emploi à redynamiser (BER)"
+    motifs:
+    - ^bassins d emploi a redynamiser\b
+  correspondants-locaux-de-presse:
+    nom: "Correspondants locaux de presse régionale ou départementale"
+    motifs:
+    - ^correspondants locaux de presse\b
+  deduction-forfaitaire-service-a-la-personne:
+    nom: "Déduction forfaitaire service à la personne (métropole)"
+    motifs:
+    - ^deduction forfaitaire service a la personne\b
+  deductions-heures-supplementaires:
+    nom: "Déductions sur les heures supplémentaires (entreprises de moins de 250 salariés)"
+    motifs:
+    - ^deductions sur les heures supplementaires\b
+  structures-de-reinsertion:
+    nom: "Structures de réinsertion socio-professionnelle"
+    motifs:
+    - ^structures de reinsertion\b
+  zones-de-restructuration-de-la-defense:
+    nom: "Zones de restructuration de la défense (ZRD)"
+    motifs:
+    - ^zones de restructuration de la defense\b
+  zfrr-zrr-employeurs:
+    nom: "Employeurs en zones France ruralités revitalisation (ZFRR) ou en zones de revitalisation rurale (ZRR)"
+    motifs:
+    - ^employeurs en zones france ruralites revitalisation\b
+  zfrr-zrr-organismes-d-interet-general:
+    nom: "ZFRR ou ZRR pour organismes d'intérêt général"
+    motifs:
+    - ^zfrr pour organismes d interet general\b
+  aide-a-domicile-particulier:
+    nom: "Aide à domicile employée par un particulier fragile"
+    motifs:
+    - ^aide a domicile employee par un particulier\b
+  aide-a-domicile-association-ou-entreprise:
+    nom: "Aide à domicile employée par une association ou une entreprise auprès d'une personne fragile"
+    motifs:
+    - ^aide a domicile employee par une assoc\b
+  ateliers-et-chantiers-d-insertion:
+    nom: "Ateliers et chantiers d'insertion (ACI), secteur public"
+    motifs:
+    - ^ateliers et chantiers d insertion\b
+  aide-a-la-creation-ou-reprise-d-entreprise:
+    nom: "Aide à la création ou à la reprise d'une entreprise (ACRE)"
+    motifs:
+    - ^aide a la creation ou a la reprise d une entreprise\b
+  travailleurs-occasionnels-demandeurs-d-emploi:
+    nom: "Travailleurs occasionnels demandeurs d'emploi"
+    motifs:
+    - ^travailleurs occasionnels demandeurs d emploi\b
+  lodeom:
+    nom: "Entreprises implantées en outre-mer (LODEOM)"
+    motifs:
+    - ^entreprises implantees en outre mer\b
+  travailleurs-independants-outre-mer:
+    nom: "Travailleurs indépendants implantés en outre-mer"
+    motifs:
+    - ^travailleurs independants implantes en outre mer\b
+  deduction-forfaitaire-particuliers-employeurs-dom:
+    nom: "Déduction forfaitaire pour les particuliers employeurs dans les DOM"
+    motifs:
+    - ^deduction forfaitaire pour les particuliers employeurs dans les dom\b
+  contribution-diffuseur-oeuvres-d-art:
+    nom: "Contribution diffuseur d'œuvres d'art (MDA)"
+    motifs:
+    - ^contribution diffuseur d oeuvres d art\b
+  cotisations-vieillesse-artistes-auteurs:
+    nom: "Prise en charge d'une fraction des cotisations vieillesse pour les artistes-auteurs"
+    motifs:
+    - ^prise en charge d une fraction des cotisations vieillesse pour les artistes auteurs\b
+  porteurs-de-presse:
+    nom: "Porteurs de presse"
+    motifs:
+    - ^porteurs de presse\b
+  entreprises-maritimes:
+    nom: "Exonération de cotisations pour les entreprises maritimes"
+    motifs:
+    - ^exoneration de cotisations pour les entreprises maritimes\b
+  jeunes-entreprises-innovantes:
+    nom: "Jeunes entreprises innovantes"
+    motifs:
+    - ^jeunes entreprises innovantes\b
+  jeunes-entreprises-universitaires:
+    nom: "Jeunes entreprises universitaires"
+    motifs:
+    - ^jeunes entreprises universitaires\b
+  zones-franches-urbaines:
+    nom: "Création d'emplois en zones franches urbaines (ZFU)"
+    motifs:
+    - ^creation d emplois en zones franches urbaines\b
+  arbitres-sportifs:
+    nom: "Arbitres sportifs"
+    motifs:
+    - ^arbitres sportifs\b
+  medecins-cumul-emploi-retraite-zone-de-montagne:
+    nom: "Médecins en cumul emploi-retraite en zone de montagne sous-dense"
+    motifs:
+    - ^medecins en cumul emploi retraite en zone de montagne\b
+  heures-supplementaires-part-salariale:
+    nom: "Exonération sur les heures supplémentaires, part salariale"
+    motifs:
+    - ^exoneration sur les heures supplementaires part salariale\b
+  stagiaires-en-milieu-professionnel:
+    nom: "Stagiaires en milieu professionnel"
+    motifs:
+    - ^stagiaires en milieu professionnel\b
+  cui-cae-secteur-public:
+    nom: "Contrats uniques d'insertion (CUI) et contrats d'accompagnement dans l'emploi (CAE), secteur public"
+    motifs:
+    - ^contrats uniques d insertion\b
+  contrat-de-securisation-professionnelle:
+    nom: "Contrat de sécurisation professionnelle"
+    motifs:
+    - ^contrat de securisation professionnelle\b
+  jeunes-chefs-d-exploitation-agricole:
+    nom: "Exonération en faveur de jeunes chefs d'exploitations agricoles"
+    motifs:
+    - ^exoneration en faveur de jeunes chefs d exploitations? agricoles?\b
+  caedom:
+    nom: "Contrat d'accès à l'emploi en outre-mer (CAEDOM)"
+    motifs:
+    - ^contrat d acces a l emploi en outre mer\b

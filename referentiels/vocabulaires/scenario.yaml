@@ -1,0 +1,6 @@
+cle: scenario
+sens: l'hypothèse d'une prévision, quand la source en donne une autre que la prévision retenue
+absent: la prévision retenue par le texte, ou une valeur qui n'est pas une prévision
+valeurs:
+  tendanciel:
+    nom: Tendanciel (évolution spontanée, avant les mesures du texte)

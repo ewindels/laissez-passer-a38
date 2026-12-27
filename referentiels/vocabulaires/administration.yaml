@@ -16,6 +16,10 @@ valeurs:
     nom: Sécurité sociale
     motifs:
     - \btransferts? a la securite sociale\b
+  robss:
+    nom: Régimes obligatoires de base de sécurité sociale (ROBSS)
+  asso-hors-robss:
+    nom: Administrations de sécurité sociale hors régimes obligatoires de base (Unédic, retraite complémentaire, FNAL…)
   afitf:
     nom: Agence de financement des infrastructures de transport de France (AFITF)
     motifs:

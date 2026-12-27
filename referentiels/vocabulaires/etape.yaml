@@ -17,6 +17,10 @@ valeurs:
     nom: Loi de finances initiale modifiée par les lois de finances rectificatives (LFI+LFR)
     implique:
       statut: prevision
+  plfss:
+    nom: Projet de loi de financement de la sécurité sociale
+    implique:
+      statut: prevision
   prevision-revisee:
     nom: Prévision révisée
     par-edition: true
@@ -26,5 +30,5 @@ valeurs:
     nom: Exécution
     implique:
       statut: realisation
-  # Pour ne pas bloquer les autres familles : plfr, lfr, plfss, lfss, execution-provisoire,
+  # Pour ne pas bloquer les autres familles : plfr, lfr, lfss, execution-provisoire,
   # cible (indicateurs, par-edition, statut objectif).
