@@ -7979,20 +7979,33 @@ En 2020, l’évolution des dépenses (-2,9%) résulterait principalement de la 
 <!-- tableau id=p191-t370 pages=191 -->
 en millions d’euros
 
-|  |  |  |  |  |
-| --- | --- | --- | --- | --- |
-|  | 2018 % | 2019 % | 2020 (p) % | 2021 (p) % |
-| CHARGES NETTES | 76 -0,6 | 75 -1,6 | 73 -2,9 | 72 -1,4 |
-| Prestations sociales - nettes | 68 -0,1 | 66 -3,2 | 63 -4,0 | 62 -1,4 |
-| › Prestations sociale - brutes Prestations légales « AT-MP» nettes Prestations d'incapacité temporaire nettes Prestations exécutées en ville nettes Prestations exécutées en établissements nettes Prestations d'incapacité permanente nettes Indemnités en capital Rentes Autres prestations Dotations aux provisions nettes et pertes sur créances | 68 0,0 68 0,0 4 -10,0 2 7,4 2 -24,5 64 0,7 3 ++ 61 -3,0 0 -2,5 0 - | 66 -3,1 66 -3,1 4 -8,9 2 -5,2 2 -13,2 62 -2,7 3 -8,7 59 -2,4 0 --0 -- | 63 -4,1 63 -4,1 4 1,2 2 -0,5 2 3,4 59 -4,4 1 --58 -1,2 0 - 0 -- | 62 -1,4 62 -1,4 4 -3,0 2 -1,8 2 -4,4 59 -1,3 1 -3,6 58 -1,3 0 - 0 ++ |
-| Transferts | 3 -2,1 | 4 34,0 | 5 9,9 | 4 -2,8 |
-| › Transferts entre régimes de base Prises en charge de prestations Transferts divers entre régimes de base Transferts des régimes de base avec les fonds | 3 -4,2 3 -2,0 0 --0 ++ | 0 --0 --0 - 4 ++ | 0 - 0 - 0 - 5 9,9 | 0 - 0 - 0 - 4 -2,8 |
-| › Charges de gestion courante et autres charges | 5 -6,3 | 5 -1,9 | 5 0,2 | 5 0,5 |
-| PRODUITS NETS | 76 -0,6 | 75 -1,6 | 73 -2,9 | 72 -1,4 |
-| Cotisations, impôts et produits affectés - nets | 72 -5,7 | 72 0,7 | 72 0,0 | 71 -1,4 |
-| › Contributions d'équilibre de l'employeur principal Charges liées au non recouvrement | 72 -5,7 0 - | 72 0,8 0 -- | 72 0,1 0 -- | 71 -1,4 0 -1,3 |
-| › Autres produits | 5 ++ | 3 -38,4 | 1 -- | 1 0,0 |
-| › RESULTAT NET | 0 | 0 | 0 | 0 |
+|  |  |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  | 2018 | 2018 % | 2019 | 2019 % | 2020 (p) | 2020 (p) % | 2021 (p) | 2021 (p) % |
+| CHARGES NETTES | 76 | -0,6 | 75 | -1,6 | 73 | -2,9 | 72 | -1,4 |
+| Prestations sociales - nettes | 68 | -0,1 | 66 | -3,2 | 63 | -4,0 | 62 | -1,4 |
+| › Prestations sociale - brutes | 68 | 0,0 | 66 | -3,1 | 63 | -4,1 | 62 | -1,4 |
+| › Prestations légales « AT-MP» nettes | 68 | 0,0 | 66 | -3,1 | 63 | -4,1 | 62 | -1,4 |
+| › Prestations d'incapacité temporaire nettes | 4 | -10,0 | 4 | -8,9 | 4 | 1,2 | 4 | -3,0 |
+| › Prestations exécutées en ville nettes | 2 | 7,4 | 2 | -5,2 | 2 | -0,5 | 2 | -1,8 |
+| › Prestations exécutées en établissements nettes | 2 | -24,5 | 2 | -13,2 | 2 | 3,4 | 2 | -4,4 |
+| › Prestations d'incapacité permanente nettes | 64 | 0,7 | 62 | -2,7 | 59 | -4,4 | 59 | -1,3 |
+| › Indemnités en capital | 3 | \++ | 3 | -8,7 | 1 | -- | 1 | -3,6 |
+| › Rentes | 61 | -3,0 | 59 | -2,4 | 58 | -1,2 | 58 | -1,3 |
+| › Autres prestations | 0 | -2,5 | 0 | -- | 0 | - | 0 | - |
+| › Dotations aux provisions nettes et pertes sur créances | 0 | - | 0 | -- | 0 | -- | 0 | \++ |
+| Transferts | 3 | -2,1 | 4 | 34,0 | 5 | 9,9 | 4 | -2,8 |
+| › Transferts entre régimes de base | 3 | -4,2 | 0 | -- | 0 | - | 0 | - |
+| › Prises en charge de prestations | 3 | -2,0 | 0 | -- | 0 | - | 0 | - |
+| › Transferts divers entre régimes de base | 0 | -- | 0 | - | 0 | - | 0 | - |
+| › Transferts des régimes de base avec les fonds | 0 | \++ | 4 | \++ | 5 | 9,9 | 4 | -2,8 |
+| › Charges de gestion courante et autres charges | 5 | -6,3 | 5 | -1,9 | 5 | 0,2 | 5 | 0,5 |
+| PRODUITS NETS | 76 | -0,6 | 75 | -1,6 | 73 | -2,9 | 72 | -1,4 |
+| Cotisations, impôts et produits affectés - nets | 72 | -5,7 | 72 | 0,7 | 72 | 0,0 | 71 | -1,4 |
+| › Contributions d'équilibre de l'employeur principal | 72 | -5,7 | 72 | 0,8 | 72 | 0,1 | 71 | -1,4 |
+| › Charges liées au non recouvrement | 0 | - | 0 | -- | 0 | -- | 0 | -1,3 |
+| › Autres produits | 5 | \++ | 3 | -38,4 | 1 | -- | 1 | 0,0 |
+| › RESULTAT NET | 0 |  | 0 |  | 0 |  | 0 |  |
 <!-- /tableau -->
 
 #### 5.6 • Régime spécial des agents de la SNCF
@@ -9211,7 +9224,7 @@ montants en millions d’euros
 | › Produits de gestion courante | 1 | -38,8 | 1 | 5,2 | 1 | 0,0 | 1 | 0,0 |
 | › Produits exceptionnels | 1 | -4,3 | 1 | 26,5 | - | -- | - | - |
 | › Autres produits nets | 1 | -- | 4 | \++ | 0 | -- | 0 | 0,0 |
-| › RÉSULTAT NET | 127 |  | 404 |  | - 6 75 |  | 883 |  |
+| › RÉSULTAT NET | 127 |  | 404 |  | - 675 |  | 883 |  |
 <!-- /tableau -->
 
 #### 5.12 • Caisse nationale d’assurance vieillesse des professions libérales
@@ -10739,7 +10752,27 @@ Tableau 3 ● Passif (en M€)
 | en M€ | 2019 | 2018 | variation 2018/2019 |
 | --- | --- | --- | --- |
 | SITUATION NETTE (CAPITAUX PROPRES) | -61 366,6 | -76 978,5 | 15 612,0 |
-| Dotations Régime général Autres régimes CADES FRR Réserves Régime général Autres régimes FRR Report à nouveau Régime général Autres régimes FSV CADES Résultat de l'exercice Régime général Autres régimes FSV CADES FRR Ecart d'estimation (réévaluation des actifs du FRR en valeur de marché) | 20 737,4 198,7 6 986,8 181,2 13 370,7 22 221,1 3 839,8 7 300,8 11 080,5 - 122 617,6 - 4 572,5 - 4 123,7 - 8 394,4 - 105 527,0 15 386,0 - 299,0 143,5 - 1 553,0 16 253,0 841,5 2 906,5 | 22 291,2 201,6 6 437,6 181,2 15 470,7 21 607,7 3 818,8 7 653,6 10 135,2 - 136 928,3 - 5 043,5 - 4 269,8 - 6 644,2 - 120 970,8 14 945,7 527,4 - 219,4 - 1 751,4 15 443,8 945,2 1 105,2 | -1 553,8 - 2,9 549,2 - - 2 100,0 613,5 21,0 - 352,8 945,2 14 310,6 471,0 146,0 - 1 750,2 15 443,8 440,3 - 826,5 362,9 198,4 809,2 - 103,8 1 801,3 |
+| Dotations | 20 737,4 | 22 291,2 | - 1 553,8 |
+| Régime général | 198,7 | 201,6 | - 2,9 |
+| Autres régimes | 6 986,8 | 6 437,6 | 549,2 |
+| CADES | 181,2 | 181,2 | - |
+| FRR | 13 370,7 | 15 470,7 | - 2 100,0 |
+| Réserves | 22 221,1 | 21 607,7 | 613,5 |
+| Régime général | 3 839,8 | 3 818,8 | 21,0 |
+| Autres régimes | 7 300,8 | 7 653,6 | - 352,8 |
+| FRR | 11 080,5 | 10 135,2 | 945,2 |
+| Report à nouveau | - 122 617,6 | - 136 928,3 | 14 310,6 |
+| Régime général | - 4 572,5 | - 5 043,5 | 471,0 |
+| Autres régimes | - 4 123,7 | - 4 269,8 | 146,0 |
+| FSV | - 8 394,4 | - 6 644,2 | - 1 750,2 |
+| CADES | - 105 527,0 | - 120 970,8 | 15 443,8 |
+| Résultat de l'exercice | 15 386,0 | 14 945,7 | 440,3 |
+| Régime général | - 299,0 | 527,4 | - 826,5 |
+| Autres régimes | 143,5 | - 219,4 | 362,9 |
+| FSV | - 1 553,0 | - 1 751,4 | 198,4 |
+| CADES | 16 253,0 | 15 443,8 | 809,2 |
+| FRR | 841,5 | 945,2 | - 103,8 |
+| Ecart d'estimation (réévaluation des actifs du FRR en valeur de marché) | 2 906,5 | 1 105,2 | 1 801,3 |
 | › PROVISIONS | 17 179,8 | 17 510,2 | -330,3 |
 | Régime général Autres régimes FSV CADES Autres attributaires (AOT, CNSA…)* | 14 835,1 2 048,6 82,4 87,0 126,7 | 15 362,0 1 960,7 59,6 80,2 47,8 | -526,9 88,0 22,8 6,8 79,0 |
 | › PASSIF FINANCIER | 132 500,2 | 142 574,5 | -10 074,4 |

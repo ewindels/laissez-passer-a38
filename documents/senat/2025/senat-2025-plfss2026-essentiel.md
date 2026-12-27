@@ -102,7 +102,8 @@ Comparaison du texte initial avec les propositions de la majorité sénatoriale
 | En Md€, pour la seule sécurité sociale. Champ = PLFSS et textes associés. Signe positif : amélioration du solde. Source : commission des affaires sociales, d’après les textes indiqués › Dépenses Gel des prestations › Ondam Dont transfert aux complémentaires ou aux assurés | Majorité sénatoriale (8/07) › 9,0 11,7 2,5 2,5 › 5,5 5,0 1 | F. Bayrou (15/07) › 9,0 11,7 2,5 2,5 › 5,5 5,0 1 | PLFSS 2026 › 9,1 2,5 › 6,0 2,3 |
 | --- | --- | --- | --- |
 | FIR, Fnas… Suppression de deux jours fériés | 1,0 4,2 |  | 0,4 |
-| Décalage de la réforme des retraites Autres |  |  | - 0,1 0,3 |
+| Décalage de la réforme des retraites |  |  | - 0,1 |
+| Autres |  |  | 0,3 |
 | Recettes Allégements généraux | 1,5 0,0 1,5 |  | 4,3 1,4 |
 | › Niches compléments salariaux Taxe complémentaires santé |  |  | 1,2 1,1 |
 | › Autres TOTAL | 10,5 11,7 |  | 0,6 13,4 |

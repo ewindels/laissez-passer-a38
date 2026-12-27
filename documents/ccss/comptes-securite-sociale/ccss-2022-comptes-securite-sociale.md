@@ -10830,7 +10830,27 @@ Tableau 3 ● Passif (en M€)
 | en M€ | 2021 | 2020 | variation 2021/2020 |  |
 | --- | --- | --- | --- | --- |
 | SITUATION NETTE (FONDS PROPRES) | -93 464,9 | -86 677,7 | -6 787,2 |  |
-| Dotations Régime général Autres régimes CADES FRR Réserves Régime général Autres régimes FRR Report à nouveau Régime général Autres régimes FSV CADES Résultat de l'exercice Régime général Autres régimes FSV CADES FRR Ecart d'estimation (réévaluation des actifs du FRR en valeur de marché) | 21 521,7 3 803,7 8 366,0 181,2 9 170,7 23 535,7 3 804,7 7 086,5 12 644,5 - 136 292,4 - 4 095,3 - 5,8 994,0 - 133 185,4 - 4 885,6 - 22 849,5 125,1 - 1 538,3 17 813,4 1 563,8 2 655,7 | 18 995,4 195,4 7 348,0 181,2 11 270,7 22 930,3 3 807,0 7 201,3 11 922,0 - 108 115,5 5 077,2 - 181,6 - 3 737,1 - 109 274,0 - 22 914,1 - 36 223,7 - 1 041,7 - 2 460,0 16 088,7 722,5 2 426,1 | 2 526,3 3 608,3 1 018,0 - - 2 100,0 605,3 - 2,3 - 114,9 722,5 - 28 177,0 - 9 172,5 175,8 4 731,1 - 23 911,4 18 028,6 13 374,2 1 166,8 921,6 1 724,7 841,2 229,6 |  |
+| Dotations | 21 521,7 | 18 995,4 | 2 526,3 |  |
+| Régime général | 3 803,7 | 195,4 | 3 608,3 |  |
+| Autres régimes | 8 366,0 | 7 348,0 | 1 018,0 |  |
+| CADES | 181,2 | 181,2 | - |  |
+| FRR | 9 170,7 | 11 270,7 | - 2 100,0 |  |
+| Réserves | 23 535,7 | 22 930,3 | 605,3 |  |
+| Régime général | 3 804,7 | 3 807,0 | - 2,3 |  |
+| Autres régimes | 7 086,5 | 7 201,3 | - 114,9 |  |
+| FRR | 12 644,5 | 11 922,0 | 722,5 |  |
+| Report à nouveau | - 136 292,4 | - 108 115,5 | - 28 177,0 |  |
+| Régime général | - 4 095,3 | 5 077,2 | - 9 172,5 |  |
+| Autres régimes | - 5,8 | - 181,6 | 175,8 |  |
+| FSV | 994,0 | - 3 737,1 | 4 731,1 |  |
+| CADES | - 133 185,4 | - 109 274,0 | - 23 911,4 |  |
+| Résultat de l'exercice | - 4 885,6 | - 22 914,1 | 18 028,6 |  |
+| Régime général | - 22 849,5 | - 36 223,7 | 13 374,2 |  |
+| Autres régimes | 125,1 | - 1 041,7 | 1 166,8 |  |
+| FSV | - 1 538,3 | - 2 460,0 | 921,6 |  |
+| CADES | 17 813,4 | 16 088,7 | 1 724,7 |  |
+| FRR | 1 563,8 | 722,5 | 841,2 |  |
+| Ecart d'estimation (réévaluation des actifs du FRR en valeur de marché) | 2 655,7 | 2 426,1 | 229,6 |  |
 | › PROVISIONS | 21 436,5 | 20 852,6 | 583,9 |  |
 | Régime général Autres régimes FSV CADES Autres attributaires (AOT, CNSA…)* | 19 007,2 2 224,0 47,2 76,9 81,3 | 18 375,2 2 227,1 61,7 75,0 113,6 | 632,0 - 3,0 - 14,5 1,8 - 32,4 |  |
 | › PASSIF FINANCIER | 179 228,4 | 178 754,1 | 474,2 |  |

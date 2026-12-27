@@ -18435,7 +18435,16 @@ Figure 6.4-2 complément : Salaires annuels moyens en euros par catégorie socio
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Ensemble dont : total enseignants | 100,0 42,8 |  | 1 390,0 594,9 | 29 304 33 292 | 8 758 4 098 | 828 1 562 | 22,6 10,7 |  | 29,9 12,3 | 38 782 38 159 | 31 919 31 174 |
 | › Ensemble (hors militaires) PCS cadres et professions intellectuelles supérieures (hors militaires) dont : Ensemble des cadres de catégorie A (A et A+) (hors militaires) dont : |  | 80,0 28,0 28,0 | 1 111,7 389,8 389,6 | 30 723 36 321 36 324 | 7 673 10 315 10 318 | 1 036 1 950 1 951 | 19,6 21,7 21,7 |  | 25,0 28,4 28,4 | 39 129 47 470 47 476 | 32 117 39 194 39 200 |
-| ›› Cadres de catégorie A+ (hors militaires) (6) Encadrement et direction (7) dont : directeurs d’administration centrale chefs de service d’administration centrale sous-directeurs d’administration centrale sous-préfets commissaires de police administrateurs et assimilés Juridiction, inspection, contrôle et expertise (8) Enseignement supérieur, recherche et assimilés (9) |  | 1,8 0,7 0,0 0,0 0,0 0,0 0,1 0,2 0,8 0,3 | 25,7 9,7 0,1 0,2 0,4 0,4 1,4 2,3 11,2 4,8 | 50 953 51 263 70 859 64 120 56 510 49 729 46 567 46 344 51 341 49 424 | 30 426 40 570 87 896 66 671 54 924 41 142 32 725 38 883 30 944 8 695 | 203 9 - 4 6 6 2 17 8 1 045 | 36,8 43,5 54,3 50,0 48,2 44,8 40,5 44,7 37,0 14,7 | 59,7 79,1 124,0 104,0 97,2 82,7 70,3 83,9 60,3 17,6 |  | 82 767 93 351 161 769 133 384 113 981 91 832 80 882 86 929 83 638 59 328 | 69 565 78 900 138 772 113 728 97 047 78 013 66 351 73 939 70 394 48 748 |
+| ›› Cadres de catégorie A+ (hors militaires) (6) |  | 1,8 | 25,7 | 50953 | 30426 | 203 | 36,8 | 59,7 |  | 82767 | 69565 |
+| ›› Encadrement et direction (7) dont : |  | 0,7 | 9,7 | 51263 | 40570 | 9 | 43,5 | 79,1 |  | 93351 | 78900 |
+| ›› directeurs d’administration centrale |  | 0,0 | 0,1 | 70859 | 87896 | - | 54,3 | 124,0 |  | 161769 | 138772 |
+| ›› chefs de service d’administration centrale |  | 0,0 | 0,2 | 64120 | 66671 | 4 | 50,0 | 104,0 |  | 133384 | 113728 |
+| ›› sous-directeurs d’administration centrale |  | 0,0 | 0,4 | 56510 | 54924 | 6 | 48,2 | 97,2 |  | 113981 | 97047 |
+| ›› sous-préfets |  | 0,0 | 0,4 | 49729 | 41142 | 6 | 44,8 | 82,7 |  | 91832 | 78013 |
+| ›› commissaires de police |  | 0,1 | 1,4 | 46567 | 32725 | 2 | 40,5 | 70,3 |  | 80882 | 66351 |
+| ›› administrateurs et assimilés |  | 0,2 | 2,3 | 46344 | 38883 | 17 | 44,7 | 83,9 |  | 86929 | 73939 |
+| ›› Juridiction, inspection, contrôle et expertise (8) |  | 0,8 | 11,2 | 51341 | 30944 | 8 | 37,0 | 60,3 |  | 83638 | 70394 |
+| ›› Enseignement supérieur, recherche et assimilés (9) |  | 0,3 | 4,8 | 49424 | 8695 | 1045 | 14,7 | 17,6 |  | 59328 | 48748 |
 | › Cadres de catégorie A (à l’exception des A+) (hors militaires) dont : Attachés et inspecteurs dont attachés et inspecteurs principaux et hors classe Ingénieurs de l’État et assimilés (hors ingénieurs militaires)(10) Professeurs certifiés et agrégés Autres enseignants de catégorie A Police (commandants) Autres cadres de catégorie A (hors militaires)(11) |  | 26,2 3,8 0,9 1,1 18,4 0,1 0,3 2,5 | 363,9 53,3 12,6 15,2 256,1 1,1 3,8 34,5 | 35 290 33 650 39 208 34 353 34 769 39 457 42 117 41 238 | 8 896 17 543 23 201 25 024 5 598 3 211 20 347 11 845 | 2 075 52 66 72 2 914 139 854 29 | 19,8 33,8 36,6 41,5 13,6 7,3 31,9 22,0 |  | 25,2 52,1 59,2 72,8 16,1 8,1 48,3 28,7 | 44 981 51 966 63 425 60 347 41 146 43 694 63 701 53 895 | 37 053 43 395 53 258 51 056 33 698 35 624 51 280 44 490 |
 <!-- /tableau -->
 

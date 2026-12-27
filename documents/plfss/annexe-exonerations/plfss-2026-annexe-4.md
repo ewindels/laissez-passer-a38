@@ -1662,7 +1662,24 @@ Tableau 17 ● Branche accidents du travail et maladies professionnelles – Év
 | Baisse du taux de cotisation maladie de 6 points (L. 241-2-1 CSS) | - | - | - |
 | EXONÉRATIONS CIBLÉES COMPENSÉES ET NON COMPENSÉES | 142 | 144 | 145 |
 | EXONÉRATIONS CIBLÉES COMPENSÉES | 142 | 144 | 145 |
-| MISSION TRAVAIL-EMPLOI Apprentissage Dont exonérations salariales secteur privé (loi de 1979 et loi de 1987) Dont exonérations salariales et patronales secteur public (loi 1992) Bassins d'emploi à redynamiser (BER) Correspondants locaux de presse régionale ou départementale Déduction forfaitaire service à la personne (métropole) Déductions sur les heures supplémentaires (entreprises de moins 250 salariés) Dont entreprises d'au moins 20 et de moins de 250 salariés Dont entreprises de moins de 20 salariés Structures de réinsertion socio-professionnelle Zones de restructuration de la défense (ZRD) Employeurs en zones France ruralités revitalisation (ZFRR) ou en zones de revitalisation rurale (ZRR) ZFRR pour organismes d'intérêt général ou ZRR pour organismes d'intérêt général Aide à domicile employée par un particulier fragile Aide à domicile employée par une assoc. ou une entreprise auprès d'une personne fragile Ateliers et chantiers d'insertion - ACI - secteur public uniquement Aide à la création ou à la reprise d'une entreprise (dont cumul Auto-entr-ACRE) | 128 - - - - - 25 101 42 59 - - - - 0 2 - - 0 | 130 - - - - - 26 102 42 60 - - - - - 2 - - | 131 - - - - - 26 102 43 60 - - - - - 2 - - |
+| MISSION TRAVAIL-EMPLOI | 128 | 130 | 131 |
+| Apprentissage | - | - | - |
+| Dont exonérations salariales secteur privé (loi de 1979 et loi de 1987) | - | - | - |
+| Dont exonérations salariales et patronales secteur public (loi 1992) | - | - | - |
+| Bassins d'emploi à redynamiser (BER) | - | - | - |
+| Correspondants locaux de presse régionale ou départementale | - | - | - |
+| Déduction forfaitaire service à la personne (métropole) | 25 | 26 | 26 |
+| Déductions sur les heures supplémentaires (entreprises de moins 250 salariés) | 101 | 102 | 102 |
+| Dont entreprises d'au moins 20 et de moins de 250 salariés | 42 | 42 | 43 |
+| Dont entreprises de moins de 20 salariés | 59 | 60 | 60 |
+| Structures de réinsertion socio-professionnelle | - | - | - |
+| Zones de restructuration de la défense (ZRD) | - | - | - |
+| Employeurs en zones France ruralités revitalisation (ZFRR) ou en zones de revitalisation rurale (ZRR) | - | - | - |
+| ZFRR pour organismes d'intérêt général ou ZRR pour organismes d'intérêt général | - | - | - |
+| Aide à domicile employée par un particulier fragile | 0 | - | - |
+| Aide à domicile employée par une assoc. ou une entreprise auprès d'une personne fragile | 2 | 2 | 2 |
+| Ateliers et chantiers d'insertion - ACI - secteur public uniquement | - | - | - |
+| Aide à la création ou à la reprise d'une entreprise (dont cumul Auto-entr-ACRE) | - 0 | - | - |
 | MISSION AGRICULTURE, ALIMENTATION, FORÊT ET AFFAIRES RURALES | 9 | 9 | 9 |
 | › Travailleurs occasionnels demandeurs d'emploi | 9 | 9 | 9 |
 | MISSION OUTRE-MER | 5 | 5 | 5 |

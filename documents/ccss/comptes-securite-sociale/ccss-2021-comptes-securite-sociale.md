@@ -11434,7 +11434,27 @@ Tableau 3 ● Passif (en M€)
 | en M€ | 2020 | 2019 | variation 2019/2020 |
 | --- | --- | --- | --- |
 | SITUATION NETTE (FONDS PROPRES) | -86 677,7 | -61 366,6 | -25 311,1 |
-| Dotations Régime général Autres régimes CADES FRR Réserves Régime général Autres régimes FRR Report à nouveau Régime général Autres régimes FSV CADES Résultat de l'exercice Régime général Autres régimes FSV CADES FRR Ecart d'estimation (réévaluation des actifs du FRR en valeur de marché) | 18 995,4 195,4 7 348,0 181,2 11 270,7 22 930,3 3 807,0 7 201,3 11 922,0 - 108 115,5 5 077,2 - 181,6 - 3 737,1 - 109 274,0 - 22 914,1 - 36 223,7 - 1 041,7 - 2 460,0 16 088,7 722,5 2 426,1 | 20 737,4 198,7 6 986,8 181,2 13 370,7 22 221,1 3 839,8 7 300,8 11 080,5 - 122 617,6 - 4 572,5 - 4 123,7 - 8 394,4 - 105 527,0 15 386,0 - 299,0 143,5 - 1 553,0 16 253,0 841,5 2 906,5 | -1 742,0 - 3,3 361,3 - - 2 100,0 709,2 - 32,8 - 99,5 841,5 14 502,2 9 649,7 3 942,1 4 657,4 - 3 747,0 - 38 300,1 - 35 924,6 - 1 185,2 - 907,0 - 164,3 - 118,9 - 480,4 |
+| Dotations | 18 995,4 | 20 737,4 | - 1 742,0 |
+| Régime général | 195,4 | 198,7 | - 3,3 |
+| Autres régimes | 7 348,0 | 6 986,8 | 361,3 |
+| CADES | 181,2 | 181,2 | - |
+| FRR | 11 270,7 | 13 370,7 | - 2 100,0 |
+| Réserves | 22 930,3 | 22 221,1 | 709,2 |
+| Régime général | 3 807,0 | 3 839,8 | - 32,8 |
+| Autres régimes | 7 201,3 | 7 300,8 | - 99,5 |
+| FRR | 11 922,0 | 11 080,5 | 841,5 |
+| Report à nouveau | - 108 115,5 | - 122 617,6 | 14 502,2 |
+| Régime général | 5 077,2 | - 4 572,5 | 9 649,7 |
+| Autres régimes | - 181,6 | - 4 123,7 | 3 942,1 |
+| FSV | - 3 737,1 | - 8 394,4 | 4 657,4 |
+| CADES | - 109 274,0 | - 105 527,0 | - 3 747,0 |
+| Résultat de l'exercice | - 22 914,1 | 15 386,0 | - 38 300,1 |
+| Régime général | - 36 223,7 | - 299,0 | - 35 924,6 |
+| Autres régimes | - 1 041,7 | 143,5 | - 1 185,2 |
+| FSV | - 2 460,0 | - 1 553,0 | - 907,0 |
+| CADES | 16 088,7 | 16 253,0 | - 164,3 |
+| FRR | 722,5 | 841,5 | - 118,9 |
+| Ecart d'estimation (réévaluation des actifs du FRR en valeur de marché) | 2 426,1 | 2 906,5 | - 480,4 |
 | › PROVISIONS | 20 852,6 | 17 179,8 | 3 672,7 |
 | Régime général Autres régimes FSV CADES Autres attributaires (AOT, CNSA…)* | 18 375,2 2 227,1 61,7 75,0 113,6 | 14 835,1 2 048,6 82,4 87,0 126,7 | 3 540,1 178,5 - 20,7 - 12,0 - 13,1 |
 | › PASSIF FINANCIER | 178 754,1 | 132 500,2 | 46 253,9 |
@@ -12930,28 +12950,39 @@ Les pensions vieillesse des régimes PCV ont progressé de 5,0% en 2020 et conti
 <!-- tableau id=p313-t077 pages=313 -->
 en millions d’euros
 
-|  | 2019 % | 2020 % | 2021 (p) % | 2022 (p) % |
-| --- | --- | --- | --- | --- |
-| CHARGES NETTES | 430 16,6 | 920 ++ | 371 -59,7 | 379 2,1 |
-| PRESTATIONS SOCIALES NETTES | 313 10,3 | 610 94,5 | 318 -47,9 | 326 2,5 |
-| Prestations légales « invalidité » | 289 11,8 | 330 14,0 | 290 -12,1 | 297 2,4 |
-| › Droits propres Droits des survivants Allocation temporaire invalidité | 135 12,1 72 0,2 82 23,8 | 125 -7,5 70 -2,0 134 63,5 | 131 4,1 69 -2,4 91 -32,2 | 135 3,8 67 -2,8 95 4,3 |
-| › Prestations légales « décès » | 24 -4,5 | 25 7,0 | 26 3,1 | 27 3,1 |
-| Prestations extralégales | 1 -13,5 | 255 ++ | 1 -- | 1 0,0 |
-| › Actions individualisées d’action sanitaire et sociale | 1 - | 255 ++ | 1 -- | 1 0,0 |
-| CHARGES DE GESTION COURANTE AUTRES CHARGES | 24 8,8 93 48,2 | 22 -6,9 289 ++ | 22 0,7 31 -89,3 | 22 0,7 31 0,0 |
-| › Charges techniques Charges financières Charges exceptionnelles | 30 21,7 2 -93,0 61 ++ | 234 ++ 9 ++ 46 -24,7 | 31 -86,8 0 --0 -- | 31 0,0 0 - 0 - |
-| › PRODUITS NETS | 525 24,8 | 576 9,8 | 400 -30,6 | 404 1,0 |
-| PRODUITS DE GESTION TECHNIQUE NETS COTISATIONS | 432 6,0 381 1,0 | 550 27,2 373 -2,0 | 394 -28,4 374 0,2 | 398 1,0 378 1,0 |
-| Cotisations sociales nettes Cotisations sociales non-salariés | 367 -1,4 364 -2,7 | 366 -0,3 367 0,7 | 367 0,2 370 0,9 | 370 1,0 374 1,0 |
-| › Charges nettes liées au recouvrement des cotisations | 2 ++ | -1 -- | -4 -- | -4 -0,2 |
-| › Cotisations prises en charge par l’État Créateurs ou repreneurs d'entreprises | 13 ++ 13 ++ | 7 -47,2 7 -47,2 | 7 1,0 7 1,0 | 7 0,8 7 0,8 |
-| AUTRES PRODUITS | 144 ++ | 203 40,8 | 26 -87,3 | 26 1,1 |
-| › Produits techniques nets Produits financiers Produits exceptionnels Produits de gestion courante | 2,5 -55,9 49 95,4 88 ++ 5 -18,6 | 133,1 ++ 44 -11,4 22 -74,7 6 16,9 | 5,3 -96,0 15 -66,6 0 --6 -3,9 | 5,3 0,0 15 2,0 0 - 6 0,0 |
-| › Charges nettes liées au recouvrement des autres produits | -1 28,6 | -2 -81,3 | 0 ++ | 0 - |
-| › RESULTAT NET | 95 | -344 | 29 | 25 |
-| › Solde financier et exceptionnel | 75 | 11 | 15 | 15 |
-| › RESULTAT NET HORS SOLDE FINANCIER | 20 | -356 | 14 | 10 |
+|  | 2019 | 2019 % | 2020 | 2020 % | 2021 (p) | 2021 (p) % | 2022 (p) | 2022 (p) % |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| CHARGES NETTES | 430 | 16,6 | 920 | \++ | 371 | -59,7 | 379 | 2,1 |
+| PRESTATIONS SOCIALES NETTES | 313 | 10,3 | 610 | 94,5 | 318 | -47,9 | 326 | 2,5 |
+| Prestations légales « invalidité » | 289 | 11,8 | 330 | 14,0 | 290 | -12,1 | 297 | 2,4 |
+| › Droits propres | 135 | 12,1 | 125 | -7,5 | 131 | 4,1 | 135 | 3,8 |
+| › Droits des survivants | 72 | 0,2 | 70 | -2,0 | 69 | -2,4 | 67 | -2,8 |
+| › Allocation temporaire invalidité | 82 | 23,8 | 134 | 63,5 | 91 | -32,2 | 95 | 4,3 |
+| › Prestations légales « décès » | 24 | -4,5 | 25 | 7,0 | 26 | 3,1 | 27 | 3,1 |
+| Prestations extralégales | 1 | -13,5 | 255 | \++ | 1 | -- | 1 | 0,0 |
+| › Actions individualisées d’action sanitaire et sociale | 1 | - | 255 | \++ | 1 | -- | 1 | 0,0 |
+| CHARGES DE GESTION COURANTE | 24 | 8,8 | 22 | -6,9 | 22 | 0,7 | 22 | 0,7 |
+| AUTRES CHARGES | 93 | 48,2 | 289 | \++ | 31 | -89,3 | 31 | 0,0 |
+| › Charges techniques | 30 | 21,7 | 234 | \++ | 31 | -86,8 | 31 | 0,0 |
+| › Charges financières | 2 | -93,0 | 9 | \++ | 0 | -- | 0 | - |
+| › Charges exceptionnelles | 61 | \++ | 46 | -24,7 | 0 | -- | 0 | - |
+| › PRODUITS NETS | 525 | 24,8 | 576 | 9,8 | 400 | -30,6 | 404 | 1,0 |
+| PRODUITS DE GESTION TECHNIQUE NETS | 432 | 6,0 | 550 | 27,2 | 394 | -28,4 | 398 | 1,0 |
+| COTISATIONS | 381 | 1,0 | 373 | -2,0 | 374 | 0,2 | 378 | 1,0 |
+| Cotisations sociales nettes | 367 | -1,4 | 366 | -0,3 | 367 | 0,2 | 370 | 1,0 |
+| Cotisations sociales non-salariés | 364 | -2,7 | 367 | 0,7 | 370 | 0,9 | 374 | 1,0 |
+| › Charges nettes liées au recouvrement des cotisations | 2 | \++ | -1 | -- | -4 | -- | -4 | -0,2 |
+| › Cotisations prises en charge par l’État | 13 | \++ | 7 | -47,2 | 7 | 1,0 | 7 | 0,8 |
+| › Créateurs ou repreneurs d'entreprises | 13 | \++ | 7 | -47,2 | 7 | 1,0 | 7 | 0,8 |
+| AUTRES PRODUITS | 144 | \++ | 203 | 40,8 | 26 | -87,3 | 26 | 1,1 |
+| › Produits techniques nets | 2,5 | -55,9 | 133,1 | \++ | 5,3 | -96,0 | 5,3 | 0,0 |
+| › Produits financiers | 49 | 95,4 | 44 | -11,4 | 15 | -66,6 | 15 | 2,0 |
+| › Produits exceptionnels | 88 | \++ | 22 | -74,7 | 0 | -- | 0 | - |
+| › Produits de gestion courante | 5 | -18,6 | 6 | 16,9 | 6 | -3,9 | 6 | 0,0 |
+| › Charges nettes liées au recouvrement des autres produits | -1 | 28,6 | -2 | -81,3 | 0 | \++ | 0 | - |
+| › RESULTAT NET | 95 |  | -344 |  | 29 |  | 25 |  |
+| › Solde financier et exceptionnel | 75 |  | 11 |  | 15 |  | 15 |  |
+| › RESULTAT NET HORS SOLDE FINANCIER | 20 |  | -356 |  | 14 |  | 10 |  |
 
 Source:DSS/SDEPF/6A
 <!-- /tableau -->

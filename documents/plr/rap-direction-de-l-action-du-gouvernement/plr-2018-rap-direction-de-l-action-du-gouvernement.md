@@ -1714,9 +1714,15 @@ RAP 2018 / Programme 129 : COORDINATION DU TRAVAIL GOUVERNEMENTAL Ventilation de
 | › Groupement interministériel de contrôle | 12 104 407 | 8 138 850 | 7 184 149 |  |  | 27 427 406 |
 | Action 03 : Coordination de la politique européenne Secrétariat général des affaires européennes (SGAE) Action 10 : Soutien | 10 821 438 10 821 438 43 990 205 | 5 701 419 5 701 419 59 362 315 | - 1 996 328 | 858 000 858 000 7 615 165 | - - | 17 380 857 17 380 857 112 964 013 |
 | Direction des services administratifs et financiers | 43 990 205 | 59 362 315 | 1 996 328 | 7 615 165 |  | 112 964 013 |
-| Action 11 : Stratégie et prospective Commissariat général à la stratégie et à la prospective et organismes associés Action 13 : Ordre de la Légion d'honneur | 13 950 310 13 950 310 - | 3 614 790 3 614 790 24 294 653 | - - | 3 201 646 3 201 646 - | - 2 161 335 | 20 766 746 20 766 746 26 455 988 |
+| Action 11 : Stratégie et prospective | 13 950 310 | 3 614 790 | - | 3 201 646 | - | 20 766 746 |
+| Commissariat général à la stratégie et à la prospective et organismes associés | 13 950 310 | 3 614 790 |  | 3 201 646 |  | 20 766 746 |
+| Action 13 : Ordre de la Légion d'honneur | - | 24 294 653 | - | - | 2 161 335 | 26 455 988 |
 | Grande Chancellerie de la Légion d'honneur |  | 24 294 653 |  |  | 2 161 335 | 26 455 988 |
-| Action 14 : Ordre de la Libération Conseil national des communes "compagnons de la libération" Action 15 : MILDECA Mission interministérielle de lutte contre la drogue et la toxicomanie (MILDECA) Action 16 : Modernisation de l'action publique | - 2 028 395 2 028 395 11 592 264 | - 11 412 747 11 412 747 32 417 946 | - 2 562 079 2 562 079 1 247 090 | - 13 165 285 13 165 285 11 349 000 | - - - | 0 0 29 168 506 29 168 506 56 606 300 |
+| Action 14 : Ordre de la Libération | - | - | - | - | - | 0 |
+| Conseil national des communes "compagnons de la libération" |  |  |  |  |  | 0 |
+| Action 15 : MILDECA | 2 028 395 | 11 412 747 | 2 562 079 | 13 165 285 | - | 29 168 506 |
+| Mission interministérielle de lutte contre la drogue et la toxicomanie (MILDECA) | 2 028 395 | 11 412 747 | 2 562 079 | 13 165 285 |  | 29 168 506 |
+| Action 16 : Modernisation de l'action publique | 11 592 264 | 32 417 946 | 1 247 090 | 11 349 000 | - | 56 606 300 |
 | › Secrétariat général pour la modernisation de l'action publique (SGMAP) | 11 592 264 | 32 417 946 | 1 247 090 | 11 349 000 |  | 56 606 300 |
 | Total | 222 198 329 | 305 032 412 | 30 379 004 | 55 474 748 | 2 114 335 | 615 198 828 |
 | 393 000 499 |  |  |  |  |  |  |

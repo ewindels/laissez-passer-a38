@@ -8884,7 +8884,8 @@ L’EMOC a par ailleurs reçu des crédits d’investissement dans le cadre de c
 | --- | --- | --- | --- | --- | --- | --- |
 | 131 | 1 | DMDTS | 51 | CND Pantin | 800 000 200 000 |  |
 | › 131 | 2 | DAP | 51 | Palais de Tokyo Jeune Création | 1 300 000 | 1 300 000 |
-| Total programme 131 dont 32 Subvention pour charge de service public |  |  |  |  | 2 100 000 - | 1 500 000 - |
+| Total programme 131 |  |  |  |  | 2 100 000 | 1 500 000 |
+| dont 32 Subvention pour charge de service public |  |  |  |  | - | - |
 | dont 175 1 DLL |  |  | 51 51 | Crédits d'investissement | 2 100 000 | 1 500 000 |
 | + |  |  |  | Richelieu BNF/INHA part MCC aménagement et sécurité | 1 615 000 | 3 325 000 |
 | 175 | 3 | DMF | 51 | Bois-Préau | 50 000 | 50 000 |

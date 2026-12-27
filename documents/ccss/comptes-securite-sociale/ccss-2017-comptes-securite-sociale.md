@@ -9241,22 +9241,33 @@ Note de lecture : la distinction entre les deux branches du FSPOEIE, vieillesse 
 <!-- tableau id=p215-t077 pages=215 -->
 en millions d’euros
 
-|  |  |  |  |  |
-| --- | --- | --- | --- | --- |
-|  | 2015 % | 2016 % | 2017 (p) % | 2018 (p) % |
-| CHARGES NETTES | 1 846 -0,2 | 1 841 -0,3 | 1 843 0,1 | 1 862 1,0 |
-| PRESTATIONS SOCIALES NETTES | 1 837 -0,2 | 1 833 -0,2 | 1 835 0,1 | 1 854 1,1 |
-| › Prestations légales « vieillesse » Droits propres Droits dérivés Prestations légales « invalidité » Dotations nettes et pertes sur créances irrécouvrables | 1 660 0,1 1 418 0,4 242 -1,3 177 -3,7 1 | 1 661 0,1 1 424 0,5 237 -2,0 170 -3,6 2 | 1 667 0,3 1 435 0,8 232 -2,2 166 -2,7 2 | 1 688 1,3 1 460 1,7 228 -1,5 164 -1,2 2 |
-| › CHARGES DE GESTION COURANTE AUTRES CHARGES NETTES | 7 -9,2 1 ++ | 7 -10,0 1 -33,3 | 8 18,0 1 11,3 | 8 1,1 1 -10,2 |
-| PRODUITS NETS | 1 902 5,2 | 1 828 -3,9 | 1 791 -2,0 | 1 878 4,8 |
-| COTISATIONS SOCIALES | 460 -7,2 | 434 -5,8 | 402 -7,3 | 368 -8,5 |
-| › Cotisations patronales Cotisations salariales | 360 -7,8 100 -4,9 | 337 -6,4 97 -3,5 | 310 -8,0 92 -4,8 | 282 -9,0 86 -6,6 |
-| TRANSFERTS NETS | 1 441 10,0 | 1 393 -3,3 | 1 389 -0,3 | 1 510 8,7 |
-| › Tranferts entre organismes Compensation démographique Transferts de cotisations entre la CNAVTS et les RS Contributions publiques Remboursement de prestations Subventions d'équilibre | 54 12,5 53 12,8 1 -6,8 1 387 9,9 0 --1 387 10,1 | 57 6,1 56 5,7 1 31,6 1 336 -3,6 0 - 1 336 -3,6 | 65 13,4 64 13,6 1 0,0 1 324 -0,9 0 - 1 324 -0,9 | 72 10,7 71 10,8 1 0,0 1 438 8,6 0 - 1 438 8,6 |
-| › AUTRES PRODUITS NETS | 1 -28,8 | 1 -- | 0 -- | 0 0,0 |
-| › Résultat net | 56 | -13 | -52 | 15 |
-| › Produits nets (avant subventions d'équilibre) | 515 -5,8 | 491 -4,6 | 467 -5,0 | 439 -5,8 |
-| › Besoin de financement | 1 331 | 1 350 | 1 376 | 1 423 |
+|  |  |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  | 2015 | 2015 % | 2016 | 2016 % | 2017 (p) | 2017 (p) % | 2018 (p) | 2018 (p) % |
+| CHARGES NETTES | 1 846 | -0,2 | 1 841 | -0,3 | 1 843 | 0,1 | 1 862 | 1,0 |
+| PRESTATIONS SOCIALES NETTES | 1 837 | -0,2 | 1 833 | -0,2 | 1 835 | 0,1 | 1 854 | 1,1 |
+| › Prestations légales « vieillesse » | 1 660 | 0,1 | 1 661 | 0,1 | 1 667 | 0,3 | 1 688 | 1,3 |
+| › Droits propres | 1 418 | 0,4 | 1 424 | 0,5 | 1 435 | 0,8 | 1 460 | 1,7 |
+| › Droits dérivés | 242 | -1,3 | 237 | -2,0 | 232 | -2,2 | 228 | -1,5 |
+| › Prestations légales « invalidité » | 177 | -3,7 | 170 | -3,6 | 166 | -2,7 | 164 | -1,2 |
+| › Dotations nettes et pertes sur créances irrécouvrables | 1 |  | 2 |  | 2 |  | 2 |  |
+| › CHARGES DE GESTION COURANTE | 7 | -9,2 | 7 | -10,0 | 8 | 18,0 | 8 | 1,1 |
+| › AUTRES CHARGES NETTES | 1 | \++ | 1 | -33,3 | 1 | 11,3 | 1 | -10,2 |
+| PRODUITS NETS | 1 902 | 5,2 | 1 828 | -3,9 | 1 791 | -2,0 | 1 878 | 4,8 |
+| COTISATIONS SOCIALES | 460 | -7,2 | 434 | -5,8 | 402 | -7,3 | 368 | -8,5 |
+| › Cotisations patronales | 360 | -7,8 | 337 | -6,4 | 310 | -8,0 | 282 | -9,0 |
+| › Cotisations salariales | 100 | -4,9 | 97 | -3,5 | 92 | -4,8 | 86 | -6,6 |
+| TRANSFERTS NETS | 1 441 | 10,0 | 1 393 | -3,3 | 1 389 | -0,3 | 1 510 | 8,7 |
+| › Tranferts entre organismes | 54 | 12,5 | 57 | 6,1 | 65 | 13,4 | 72 | 10,7 |
+| › Compensation démographique | 53 | 12,8 | 56 | 5,7 | 64 | 13,6 | 71 | 10,8 |
+| › Transferts de cotisations entre la CNAVTS et les RS | 1 | -6,8 | 1 | 31,6 | 1 | 0,0 | 1 | 0,0 |
+| › Contributions publiques | 1 387 | 9,9 | 1 336 | -3,6 | 1 324 | -0,9 | 1 438 | 8,6 |
+| › Remboursement de prestations | 0 | -- | 0 | - | 0 | - | 0 | - |
+| › Subventions d'équilibre | 1 387 | 10,1 | 1 336 | -3,6 | 1 324 | -0,9 | 1 438 | 8,6 |
+| › AUTRES PRODUITS NETS | 1 | -28,8 | 1 | -- | 0 | -- | 0 | 0,0 |
+| › Résultat net | 56 |  | -13 |  | -52 |  | 15 |  |
+| › Produits nets (avant subventions d'équilibre) | 515 | -5,8 | 491 | -4,6 | 467 | -5,0 | 439 | -5,8 |
+| › Besoin de financement | 1 331 |  | 1 350 |  | 1 376 |  | 1 423 |  |
 <!-- /tableau -->
 
 Source : DSS/SDEPF/6A- Caisse des dépôts et consignations
@@ -9804,23 +9815,41 @@ La RATP équilibre la branche AT-MP via une contribution qui a augmenté en 2016
 <!-- tableau id=p227-t077 pages=227 -->
 en millions d'euros
 
-|  |  |  |  |  |  |
-| --- | --- | --- | --- | --- | --- |
-|  | 2014 | 2015 % | 2016 % | 2017(p) % | 2018(p) % |
-| Charges nettes | 314 | 317 1,1 | 315 -0,7 | 314 -0,4 | 322 2,8 |
-| Prestations sociales nettes | 275 | 274 -0,6 | 278 1,4 | 285 2,6 | 297 4,0 |
-| Prestations légales nettes Prestations maladie nettes Prestations exécutées en ville Prestations exécutées en établissement Prestations maternité nettes Prestations invalidité nettes Prestations décès nettes Prestations extralégales nettes Autres prestations nettes | 263 258 108 150 3 0 2 1 12 | 261 -0,6 259 0,3 110 1,8 149 -0,7 1 --0 -6,0 1 -15,9 1 ++ 12 -2,4 | 266 1,6 263 1,6 108 -1,5 155 3,8 1 ++ 0 2,9 1 6,3 1 --12 -2,0 | 271 2,2 268 2,2 113 4,6 155 0,4 1 -3,6 0 -10,2 2 12,1 2 ++ 12 1,9 | 282 4,1 279 4,0 118 4,0 161 4,0 1 4,0 0 0,0 2 18,7 2 15,5 12 1,3 |
-| Transferts versés nets | 20 | 28 ++ | 21 -22,6 | 12 -- | 10 -- |
-| Transferts entre organismes dont compensation bilatérale / transfert d'équilibrage dont participation aux dépenses du FIR autres transferts entre régimes de base Transferts avec les fonds Autres transferts versés | 18 9 5 4 1 1 | 26 ++ 17 ++ 5 -0,5 5 7,3 1 --1 7,4 | 20 -23,2 12 -28,3 5 -0,1 3 -27,7 1 ++ 1 7,3 | 11 --3 --5 2,1 3 2,1 1 2,1 1 2,1 | 8 --- --5 4,0 4 4,0 1 4,0 1 4,0 |
-| Charges de gestion courante Autres charges nettes | 18 0 | 15 -13,2 0 -- | 14 -6,0 1 -- | 16 9,5 0 -- | 16 0,0 0 -- |
-| Produits nets | 314 | 317 1,1 | 315 -0,7 | 314 -0,4 | 322 2,8 |
-| Cotisations, contributions, impôts et taxes nets | 310 | 314 1,2 | 306 -2,3 | 309 0,9 | 317 2,4 |
-| Cotisations sociales brutes CSG Contribution de l'employeur principal* | 0 122 187 | 0 --124 1,7 189 1,0 | 179 ++ 118 -5,5 10 -- | 184 2,9 110 -6,5 16 -- | 190 3,2 111 1,0 16 -- |
-| Transfert reçus nets | 4 | 3 -9,9 | 7 -- | 3 -- | 5 34,0 |
-| Transfert d'équilibrage Transfert net de la CNSA Autres transferts | - 2 2 | - --2 13,4 2 -- | - --2 6,6 5 -- | - ++ 2 2,1 2 -- | 1 ++ 2 4,0 2 -- |
-| Autres produits nets | 0 | 0 ++ | 2 ++ | 1 ++ | 1 ++ |
-| Résultat net | 0 | 0 | 0 | 0 | 0 |
-| Résultat net avant versements employeur et transfert d'équilibrage | -178 | -173 | -177 | -197 | -207 |
+|  |  |  |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  | 2014 | 2015 | 2015 % | 2016 | 2016 % | 2017(p) | 2017(p) % | 2018(p) | 2018(p) % |
+| Charges nettes | 314 | 317 | 1,1 | 315 | -0,7 | 314 | -0,4 | 322 | 2,8 |
+| Prestations sociales nettes | 275 | 274 | -0,6 | 278 | 1,4 | 285 | 2,6 | 297 | 4,0 |
+| Prestations légales nettes | 263 | 261 | -0,6 | 266 | 1,6 | 271 | 2,2 | 282 | 4,1 |
+| Prestations maladie nettes | 258 | 259 | 0,3 | 263 | 1,6 | 268 | 2,2 | 279 | 4,0 |
+| Prestations exécutées en ville | 108 | 110 | 1,8 | 108 | -1,5 | 113 | 4,6 | 118 | 4,0 |
+| Prestations exécutées en établissement | 150 | 149 | -0,7 | 155 | 3,8 | 155 | 0,4 | 161 | 4,0 |
+| Prestations maternité nettes | 3 | 1 | -- | 1 | \++ | 1 | -3,6 | 1 | 4,0 |
+| Prestations invalidité nettes | 0 | 0 | -6,0 | 0 | 2,9 | 0 | -10,2 | 0 | 0,0 |
+| Prestations décès nettes | 2 | 1 | -15,9 | 1 | 6,3 | 2 | 12,1 | 2 | 18,7 |
+| Prestations extralégales nettes | 1 | 1 | \++ | 1 | -- | 2 | \++ | 2 | 15,5 |
+| Autres prestations nettes | 12 | 12 | -2,4 | 12 | -2,0 | 12 | 1,9 | 12 | 1,3 |
+| Transferts versés nets | 20 | 28 | \++ | 21 | -22,6 | 12 | -- | 10 | -- |
+| Transferts entre organismes | 18 | 26 | \++ | 20 | -23,2 | 11 | -- | 8 | -- |
+| dont compensation bilatérale / transfert d'équilibrage | 9 | 17 | \++ | 12 | -28,3 | 3 | -- | - | -- |
+| dont participation aux dépenses du FIR | 5 | 5 | -0,5 | 5 | -0,1 | 5 | 2,1 | 5 | 4,0 |
+| autres transferts entre régimes de base | 4 | 5 | 7,3 | 3 | -27,7 | 3 | 2,1 | 4 | 4,0 |
+| Transferts avec les fonds | 1 | 1 | -- | 1 | \++ | 1 | 2,1 | 1 | 4,0 |
+| Autres transferts versés | 1 | 1 | 7,4 | 1 | 7,3 | 1 | 2,1 | 1 | 4,0 |
+| Charges de gestion courante | 18 | 15 | -13,2 | 14 | -6,0 | 16 | 9,5 | 16 | 0,0 |
+| Autres charges nettes | 0 | 0 | -- | 1 | -- | 0 | -- | 0 | -- |
+| Produits nets | 314 | 317 | 1,1 | 315 | -0,7 | 314 | -0,4 | 322 | 2,8 |
+| Cotisations, contributions, impôts et taxes nets | 310 | 314 | 1,2 | 306 | -2,3 | 309 | 0,9 | 317 | 2,4 |
+| Cotisations sociales brutes | 0 | 0 | -- | 179 | \++ | 184 | 2,9 | 190 | 3,2 |
+| CSG | 122 | 124 | 1,7 | 118 | -5,5 | 110 | -6,5 | 111 | 1,0 |
+| Contribution de l'employeur principal* | 187 | 189 | 1,0 | 10 | -- | 16 | -- | 16 | -- |
+| Transfert reçus nets | 4 | 3 | -9,9 | 7 | -- | 3 | -- | 5 | 34,0 |
+| Transfert d'équilibrage | - | - | -- | - | -- | - | \++ | 1 | \++ |
+| Transfert net de la CNSA | 2 | 2 | 13,4 | 2 | 6,6 | 2 | 2,1 | 2 | 4,0 |
+| Autres transferts | 2 | 2 | -- | 5 | -- | 2 | -- | 2 | -- |
+| Autres produits nets | 0 | 0 | \++ | 2 | \++ | 1 | \++ | 1 | \++ |
+| Résultat net | 0 | 0 |  | 0 |  | 0 |  | 0 |  |
+| Résultat net avant versements employeur et transfert d'équilibrage | -178 | -173 |  | -177 |  | -197 |  | -207 |  |
 <!-- /tableau -->
 
 Source : DSS/SDEPF/6A et RATP.
@@ -12711,23 +12740,45 @@ Source : Direction de la Sécurité sociale (SDEPF/6A) et AGIRC.
 <!-- tableau id=p299-t318 pages=299 -->
 en millions d’euros
 
-|  |  |  |  |  |  |
-| --- | --- | --- | --- | --- | --- |
-|  | 2014 | 2015 % | 2016 % | 2017 (p) % | 2018 (p) % |
-| CHARGES NETTES | 25 348 | 25 663 1,2 | 25 927 1,0 | 26 265 1,3 | 26 797 2,0 |
-| PRESTATIONS SOCIALES | 24 421 | 24 752 1,4 | 25 052 1,2 | 25 434 1,5 | 25 953 2,0 |
-| Prestations légales Droits propres Droits dérivés Prestations extralégales | 24 357 20 551 3 804 63 | 24 687 1,4 20 825 1,3 3 859 1,5 64 1,6 | 24 987 1,2 21 067 1,2 3 916 1,5 65 1,7 | 25 369 1,5 21 352 1,4 4 011 2,4 65 -0,2 | 25 888 2,0 21 782 2,0 4 100 2,2 65 0,1 |
-| TRANSFERTS NETS (adossement) CHARGES DE GESTION COURANTE AUTRES CHARGES | 399 457 72 | 405 1,5 427 -6,6 80 12,2 | 423 4,4 387 -9,3 65 -19,4 | 429 1,5 383 -1,1 19 -- | 438 2,0 386 0,8 20 3,6 |
-| › Autres charges techniques Charges financières Charges exceptionnelles | 24 23 25 | 13 -43,9 21 --46 83,5 | 12 -14,2 19 -12,6 35 -24,2 | 19 64,1 0 --0 -- | 20 3,6 0 - 0 - |
-| › PRODUITS NETS | 23 422 | 24 270 3,6 | 23 305 -4,0 | 24 340 4,4 | 25 125 3,2 |
-| › COTISATIONS SOCIALES NETTES | 18 016 | 18 412 2,2 | 18 456 0,2 | 19 465 5,5 | 20 160 3,6 |
-| Cotisations sociales salariés Cotisations CET Cotisations tranche B (1 à 4 plafonds) Cotisations tranche C (4 à 8 plafonds) Majorations et pénalités et autres Charges liées au non recouvrement Reprises sur provisions pour cotisations Dotations aux provisions pour cotisations | 18 025 764 15 937 1 301 23 -9 283 -197 | 18 447 2,3 791 3,5 16 288 2,2 1 344 3,3 24 ++ -35 270 -200 | 18 565 0,6 740 -6,5 16 481 1,2 1 316 -2,1 28 19,1 -108 219 -18,9 -281 40,4 | 19 515 5,1 842 13,9 17 236 4,6 1 412 7,3 25 -10,7 -50 252 -226 | 20 212 3,6 870 3,2 17 854 3,6 1 462 3,6 26 3,5 -52 261 -234 |
-| › Pertes sur créances irrécouvrables de cotisations | -94 | -106 | -46 -56,0 | -76 | -79 |
-| › TRANSFERTS NETS | 4 703 | 4 665 -0,8 | 4 585 -1,7 | 4 732 3,2 | 4 864 2,8 |
-| › Prise en charge de cotisations au titre du chômage par le FSV au titre du chômage par l'UNEDIC dans le cadre de l'adossement financier de la CNIEG Prise en charge de l'ASF par l'AGFF Versement par l'AGFF de ses excédents Solidarité AGIRC-ARRCO | 1 138 38 653 447 1 508 854 1 202 | 1 225 7,6 38 -1,0 720 10,3 467 4,5 1 267 -16,0 949 ++ 1 224 1,9 | 1 166 -4,8 36 -5,8 666 -7,5 465 -0,6 1 081 -14,7 1 025 8,1 1 312 7,2 | 1 197 2,7 35 -2,3 674 1,2 488 5,1 1 225 13,3 979 -4,5 1 330 1,4 | 1 219 1,8 35 1,0 678 0,5 506 3,6 1 452 18,5 876 -10,6 1 317 -1,0 |
-| › AUTRES PRODUITS | 703 | 1 193 69,7 | 263 -77,9 | 142 -45,9 | 101 -28,8 |
-| › Produits financiers Produits de gestion courante Produits exceptionnels | 565 80 58 | 1 050 --67 -16,5 77 -- | 135 ++ 62 -7,5 66 -13,8 | 94 --48 -22,0 0 -- | 53 ++ 49 1,0 0 - |
-| › RÉSULTAT NET | -1 925 | -1 394 | -2 622 | -1 925 | -1 671 |
+|  |  |  |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  | 2014 | 2015 | 2015 % | 2016 | 2016 % | 2017 (p) | 2017 (p) % | 2018 (p) | 2018 (p) % |
+| CHARGES NETTES | 25 348 | 25 663 | 1,2 | 25 927 | 1,0 | 26 265 | 1,3 | 26 797 | 2,0 |
+| PRESTATIONS SOCIALES | 24 421 | 24 752 | 1,4 | 25 052 | 1,2 | 25 434 | 1,5 | 25 953 | 2,0 |
+| Prestations légales | 24 357 | 24 687 | 1,4 | 24 987 | 1,2 | 25 369 | 1,5 | 25 888 | 2,0 |
+| Droits propres | 20 551 | 20 825 | 1,3 | 21 067 | 1,2 | 21 352 | 1,4 | 21 782 | 2,0 |
+| Droits dérivés | 3 804 | 3 859 | 1,5 | 3 916 | 1,5 | 4 011 | 2,4 | 4 100 | 2,2 |
+| Prestations extralégales | 63 | 64 | 1,6 | 65 | 1,7 | 65 | -0,2 | 65 | 0,1 |
+| TRANSFERTS NETS (adossement) | 399 | 405 | 1,5 | 423 | 4,4 | 429 | 1,5 | 438 | 2,0 |
+| CHARGES DE GESTION COURANTE | 457 | 427 | -6,6 | 387 | -9,3 | 383 | -1,1 | 386 | 0,8 |
+| AUTRES CHARGES | 72 | 80 | 12,2 | 65 | -19,4 | 19 | -- | 20 | 3,6 |
+| › Autres charges techniques | 24 | 13 | -43,9 | 12 | -14,2 | 19 | 64,1 | 20 | 3,6 |
+| › Charges financières | 23 | 21 | -- | 19 | -12,6 | 0 | -- | 0 | - |
+| › Charges exceptionnelles | 25 | 46 | 83,5 | 35 | -24,2 | 0 | -- | 0 | - |
+| › PRODUITS NETS | 23 422 | 24 270 | 3,6 | 23 305 | -4,0 | 24 340 | 4,4 | 25 125 | 3,2 |
+| › COTISATIONS SOCIALES NETTES | 18 016 | 18 412 | 2,2 | 18 456 | 0,2 | 19 465 | 5,5 | 20 160 | 3,6 |
+| Cotisations sociales salariés | 18 025 | 18 447 | 2,3 | 18 565 | 0,6 | 19 515 | 5,1 | 20 212 | 3,6 |
+| Cotisations CET | 764 | 791 | 3,5 | 740 | -6,5 | 842 | 13,9 | 870 | 3,2 |
+| Cotisations tranche B (1 à 4 plafonds) | 15 937 | 16 288 | 2,2 | 16 481 | 1,2 | 17 236 | 4,6 | 17 854 | 3,6 |
+| Cotisations tranche C (4 à 8 plafonds) | 1 301 | 1 344 | 3,3 | 1 316 | -2,1 | 1 412 | 7,3 | 1 462 | 3,6 |
+| Majorations et pénalités et autres | 23 | 24 | \++ | 28 | 19,1 | 25 | -10,7 | 26 | 3,5 |
+| Charges liées au non recouvrement | -9 | -35 |  | -108 |  | -50 |  | -52 |  |
+| Reprises sur provisions pour cotisations | 283 | 270 |  | 219 | -18,9 | 252 |  | 261 |  |
+| Dotations aux provisions pour cotisations | -197 | -200 |  | -281 | 40,4 | -226 |  | -234 |  |
+| › Pertes sur créances irrécouvrables de cotisations | -94 | -106 |  | -46 | -56,0 | -76 |  | -79 |  |
+| › TRANSFERTS NETS | 4 703 | 4 665 | -0,8 | 4 585 | -1,7 | 4 732 | 3,2 | 4 864 | 2,8 |
+| › Prise en charge de cotisations | 1 138 | 1 225 | 7,6 | 1 166 | -4,8 | 1 197 | 2,7 | 1 219 | 1,8 |
+| › au titre du chômage par le FSV | 38 | 38 | -1,0 | 36 | -5,8 | 35 | -2,3 | 35 | 1,0 |
+| › au titre du chômage par l'UNEDIC | 653 | 720 | 10,3 | 666 | -7,5 | 674 | 1,2 | 678 | 0,5 |
+| › dans le cadre de l'adossement financier de la CNIEG | 447 | 467 | 4,5 | 465 | -0,6 | 488 | 5,1 | 506 | 3,6 |
+| › Prise en charge de l'ASF par l'AGFF | 1 508 | 1 267 | -16,0 | 1 081 | -14,7 | 1 225 | 13,3 | 1 452 | 18,5 |
+| › Versement par l'AGFF de ses excédents | 854 | 949 | \++ | 1 025 | 8,1 | 979 | -4,5 | 876 | -10,6 |
+| › Solidarité AGIRC-ARRCO | 1 202 | 1 224 | 1,9 | 1 312 | 7,2 | 1 330 | 1,4 | 1 317 | -1,0 |
+| › AUTRES PRODUITS | 703 | 1 193 | 69,7 | 263 | -77,9 | 142 | -45,9 | 101 | -28,8 |
+| › Produits financiers | 565 | 1 050 | -- | 135 | \++ | 94 | -- | 53 | \++ |
+| › Produits de gestion courante | 80 | 67 | -16,5 | 62 | -7,5 | 48 | -22,0 | 49 | 1,0 |
+| › Produits exceptionnels | 58 | 77 | -- | 66 | -13,8 | 0 | -- | 0 | - |
+| › RÉSULTAT NET | -1 925 | -1 394 |  | -2 622 |  | -1 925 |  | -1 671 |  |
 <!-- /tableau -->
 
 Source : DSS (SDEPF/6A) et AGIRC.
@@ -13436,27 +13487,43 @@ Globalement, l’excédent comptable des régimes invalidité-décès, qui avait
 <!-- tableau id=p315-t077 pages=315 -->
 En millions d’euros
 
-|  |  |  |  |  |
-| --- | --- | --- | --- | --- |
-|  | 2015 % | 2016 % | 2017 (p) % | 2018 (p) % |
-| CHARGES NETTES | 336 11,3 | 320 -4,6 | 316 -1,3 | 322 1,9 |
-| CHARGES DE GESTION NETTES | 260 2,4 | 267 2,7 | 272 2,0 | 278 2,2 |
-| Prestations légales « invalidité » | 236 2,7 | 244 3,2 | 249 2,1 | 254 2,1 |
-| › Droits propres Avantage principal Majorations Droits des survivants Allocation temporaire invalidité | 100 7,9 86 10,8 14 -7,1 79 -4,1 57 4,3 | 105 5,6 91 6,4 14 0,9 77 -2,5 61 6,7 | 109 3,5 95 3,5 14 3,5 76 -1,1 64 3,9 | 113 3,4 98 3,4 15 3,4 75 -1,3 66 3,9 |
-| › Prestations légales « décès » | 22 9,2 | 22 -0,4 | 23 3,9 | 23 3,9 |
-| › Prestations extralégales Pertes sur créances irrécouvrables sur prestations Dotations nettes pour prestations sociales | 1 17,5 0 --1 26,3 | 1 -21,4 0 -21,6 1 -10,0 | 1 0,0 0 --0 -- | 1 0,0 0 - 0 - |
-| CHARGES DE GESTION COURANTE AUTRES CHARGES | 21 30,4 55 ++ | 23 8,5 31 -44,3 | 21 -11,1 23 -23,1 | 21 0,3 23 0,0 |
-| › Charges techniques Charges financières Charges exceptionnelles | 22 0,9 7 ++ 25 ++ | 23 4,7 2 --5 -- | 23 0,0 0 --0 -- | 23 0,0 0 - 0 - |
-| › PRODUITS NETS | 606 ++ | 354 -41,6 | 345 -2,4 | 346 0,3 |
-| COTISATIONS | 331 1,6 | 327 -1,3 | 325 -0,5 | 326 0,2 |
-| Cotisations sociales nettes Cotisations sociales non-salariés Majorations et pénalités | 332 1,9 329 0,6 1 -29,5 | 329 -0,9 328 -0,4 0 -- | 325 -1,1 328 -0,1 0 0,0 | 326 0,2 328 0,2 0 0,0 |
-| › Charges nettes liées au recouvrement des cotisations Cotisations prises en charge par l’État Charges nettes liées au recouvrement des autres produits | 2 --0,7 ++ -1,25 ++ | 1 --0,0 ---1,8 46,8 | -2 --0 --0 -- | -2 -1,0 0 - 0 - |
-| AUTRES PRODUITS | 275 ++ | 27 -- | 20 -25,1 | 20 1,5 |
-| › Produits techniques nets Produits financiers Produits exceptionnels Produits de gestion courante | 5 27,4 138 ++ 126 ++ 6 -26,7 | 0,2 --14 --7 --6 -9,0 | 4 ++ 16 15,5 0 --0 -- | 4 0,0 16 1,9 0 - 0 - |
-| › RESULTAT NET | 271 | 34 | 29 | 24 |
-| › Solde financier et exceptionnel | 231 | 14 | 16 | 16 |
-| › RESULTAT NET HORS SOLDE FINANCIER | 39 | 20 | 14 | 8 |
-| So rce:DSS/SDEPF/6A |  |  |  |  |
+|  |  |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  | 2015 | 2015 % | 2016 | 2016 % | 2017 (p) | 2017 (p) % | 2018 (p) | 2018 (p) % |
+| CHARGES NETTES | 336 | 11,3 | 320 | -4,6 | 316 | -1,3 | 322 | 1,9 |
+| CHARGES DE GESTION NETTES | 260 | 2,4 | 267 | 2,7 | 272 | 2,0 | 278 | 2,2 |
+| Prestations légales « invalidité » | 236 | 2,7 | 244 | 3,2 | 249 | 2,1 | 254 | 2,1 |
+| › Droits propres | 100 | 7,9 | 105 | 5,6 | 109 | 3,5 | 113 | 3,4 |
+| › Avantage principal | 86 | 10,8 | 91 | 6,4 | 95 | 3,5 | 98 | 3,4 |
+| › Majorations | 14 | -7,1 | 14 | 0,9 | 14 | 3,5 | 15 | 3,4 |
+| › Droits des survivants | 79 | -4,1 | 77 | -2,5 | 76 | -1,1 | 75 | -1,3 |
+| › Allocation temporaire invalidité | 57 | 4,3 | 61 | 6,7 | 64 | 3,9 | 66 | 3,9 |
+| › Prestations légales « décès » | 22 | 9,2 | 22 | -0,4 | 23 | 3,9 | 23 | 3,9 |
+| › Prestations extralégales | 1 | 17,5 | 1 | -21,4 | 1 | 0,0 | 1 | 0,0 |
+| › Pertes sur créances irrécouvrables sur prestations | 0 | -- | 0 | -21,6 | 0 | -- | 0 | - |
+| › Dotations nettes pour prestations sociales | 1 | 26,3 | 1 | -10,0 | 0 | -- | 0 | - |
+| CHARGES DE GESTION COURANTE | 21 | 30,4 | 23 | 8,5 | 21 | -11,1 | 21 | 0,3 |
+| AUTRES CHARGES | 55 | \++ | 31 | -44,3 | 23 | -23,1 | 23 | 0,0 |
+| › Charges techniques | 22 | 0,9 | 23 | 4,7 | 23 | 0,0 | 23 | 0,0 |
+| › Charges financières | 7 | \++ | 2 | -- | 0 | -- | 0 | - |
+| › Charges exceptionnelles | 25 | \++ | 5 | -- | 0 | -- | 0 | - |
+| › PRODUITS NETS | 606 | \++ | 354 | -41,6 | 345 | -2,4 | 346 | 0,3 |
+| COTISATIONS | 331 | 1,6 | 327 | -1,3 | 325 | -0,5 | 326 | 0,2 |
+| Cotisations sociales nettes | 332 | 1,9 | 329 | -0,9 | 325 | -1,1 | 326 | 0,2 |
+| Cotisations sociales non-salariés | 329 | 0,6 | 328 | -0,4 | 328 | -0,1 | 328 | 0,2 |
+| Majorations et pénalités | 1 | -29,5 | 0 | -- | 0 | 0,0 | 0 | 0,0 |
+| › Charges nettes liées au recouvrement des cotisations | 2 | -- | 1 | -- | -2 | -- | -2 | -1,0 |
+| › Cotisations prises en charge par l’État | 0,7 | \++ | 0,0 | -- | 0 | -- | 0 | - |
+| › Charges nettes liées au recouvrement des autres produits | -1,25 | \++ | -1,8 | 46,8 | 0 | -- | 0 | - |
+| AUTRES PRODUITS | 275 | \++ | 27 | -- | 20 | -25,1 | 20 | 1,5 |
+| › Produits techniques nets | 5 | 27,4 | 0,2 | -- | 4 | \++ | 4 | 0,0 |
+| › Produits financiers | 138 | \++ | 14 | -- | 16 | 15,5 | 16 | 1,9 |
+| › Produits exceptionnels | 126 | \++ | 7 | -- | 0 | -- | 0 | - |
+| › Produits de gestion courante | 6 | -26,7 | 6 | -9,0 | 0 | -- | 0 | - |
+| › RESULTAT NET | 271 |  | 34 |  | 29 |  | 24 |  |
+| › Solde financier et exceptionnel | 231 |  | 14 |  | 16 |  | 16 |  |
+| › RESULTAT NET HORS SOLDE FINANCIER | 39 |  | 20 |  | 14 |  | 8 |  |
+| So rce:DSS/SDEPF/6A |  |  |  |  |  |  |  |  |
 <!-- /tableau -->
 
 ##### 8.6 • CNAVPL complémentaire vieillesse et invalidité - décès

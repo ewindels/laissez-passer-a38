@@ -444,7 +444,7 @@ Tableau de synthèse du PLF 2021 pour les programmes 102 et 103, pour les dispos
 | › Autres actions d'accompagnement | 342,97 | 396,92 | 376,94 | 376,94 | 586,40 | 586,40 | 209,46 | 209,46 | 36% | 36% |
 | Total programme 102 | 546,26 | 600,20 | 456,93 | 456,93 | 672,84 | 672,84 | 215,91 | 215,91 | 32% | 32% |
 | Programme 103 |  |  |  |  |  |  |  |  |  |  |
-| Accompagnement des entreprises | 28,56 | 23,04 | 44,65 | 51,71 | 39,41 | 41,46 | - 5,24 | - 1 0,25 | -12% | -20% |
+| Accompagnement des entreprises | 28,56 | 23,04 | 44,65 | 51,71 | 39,41 | 41,46 | - 5,24 | - 10,25 | -12% | -20% |
 | › Appui aux filières, branches, entreprises | 26,84 | 21,32 | 43,45 | 50,51 | 34,51 | 41,46 | - 8,94 | - 9,05 | -21% | -18% |
 | › Cellule d'appui sécurisation parcours (CASP) | 1,72 | 1,72 | 1,20 | 1,20 | 4,90 | - | 3,70 | - 1,20 | 308% | -100% |
 | Alternance | 1 658,38 | 991,91 | 1 506,22 | 1 256,69 | 1 607,33 | 1 407,67 | 101,11 | 150,98 | 7% | 12% |

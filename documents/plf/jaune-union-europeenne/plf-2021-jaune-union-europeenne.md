@@ -927,7 +927,11 @@ La contribution de la France au budget de l’UE de 2008 à 2021
 | › (a) (b) | Ressources propres traditionnelles* |  | 2 079 | 1 666 | 1 837 | 2 062 | 1 979 | 1 887 | 1 916 |
 | ›› | Droits de douane Cotisation sucre et isoglucose |  | 1 772 306 | 1 625 41 | 1 796 41 | 2 013 49 | 1 925 53 | 1 832 54 | 1 935 - 19 |
 | ›› | nouveau périmètre (2010 - …) |  | 16 622 | 18 328 | 17 598 | 18 231 | 19 052 | 22 456 | 20 347 |
-| ›› | Ressource TVA dont correction britannique Ressource RNB Autre prélèvements Versement exceptionnel |  | 4 714 1 723 11 906 2 | 3 630 1 522 14 697 1 | 3 278 898 14 317 2 - | 3 883 966 14 341 7 - | 3 877 1 000 15 168 7 - | 4 041 1 204 16 620 2 1 793 | 4 368 1 427 15 977 3 - |
+| ›› | Ressource TVA |  | 4 714 | 3 630 | 3 278 | 3 883 | 3 877 | 4 041 | 4 368 |
+| ›› | dont correction britannique |  | 1723 | 1522 | 898 | 966 | 1000 | 1204 | 1427 |
+| ›› | Ressource RNB |  | 11 906 | 14 697 | 14 317 | 14 341 | 15 168 | 16 620 | 15 977 |
+| ›› | Autre prélèvements |  | 2 | 1 | 2 | 7 | 7 | 2 | 3 |
+| ›› | Versement exceptionnel |  |  |  | - | - | - | 1 793 | - |
 | ›› (c) |  | Frais de perception (-) | 520 | 417 | 469 | 515 | 498 | 472 | 496 |
 | Exécution (contributions) |  |  |  |  |  |  |  |  |  |
 | › (a)+(b)-(c) | Ancien périmètre (… - 2009) |  | 18 181 | 19 577 | 18 966 | 19 777 | 20 533 | 23 871 | 21 768 |

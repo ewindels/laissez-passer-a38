@@ -8731,7 +8731,9 @@ Socle Exécution 2019 retraitée 11 607,12 Prévision Exécution 2019 hors CAS 
 | Impact du schéma d'emploi EAP schéma d'emplois 2019 Schéma d'emplois 2020 | 26,23 47,05 -20,82 |
 | Mesures catégorielles | 124,32 |
 | Mesures générales Rebasage de la GIPA Variation du point de la fonction publique Mesures bas salaires | 0,40 0,20 0,00 0,20 |
-| GVT solde GVT positif GVT négatif | -15,03 176,65 - 191,69 |
+| GVT solde | -15,03 |
+| GVT positif | 176,65 |
+| GVT négatif | - 191,69 |
 | Rebasage de dépenses au profil atypique - hors GIPA Indemnisation des jours de CET Mesures de restructurations Autres | 394,79 4,80 48,72 341,27 |
 | Autres variations des dépenses de personnel Prestations sociales et allocations diverses - catégorie 23 Autres | -49,47 -10,84 -38,63 |
 | Total | 12 088,36 |

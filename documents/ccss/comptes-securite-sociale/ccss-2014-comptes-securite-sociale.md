@@ -1682,9 +1682,13 @@ D’autres dispositifs ne font l’objet d’aucune compensation. Les exonérati
 <!-- tableau id=p037-t232 pages=37 -->
 montants en millions d’euros
 
-|  | 2 012 % | 2 013 % | 2014 (p) % | 2015 (p) % |
+|  | 2012 % | 2013 % | 2014 (p) % | 2015 (p) % |
 | --- | --- | --- | --- | --- |
-| TVA brute collectée par les producteurs de boissons alcoolisées Contribution sociale sur les bénéfices ART 235 ter ZC CGI Droits de consommation tabacs TVA nette compensant les exonérations sur les heures supplémentaires Dette Etat complétant la compensation des heures supplémentaires | 1 800 225 382 50 26 | - - - 478 42 | - - - 513 - 2 ,50 | - - - 522 - 5 ,72 |
+| TVA brute collectée par les producteurs de boissons alcoolisées | 1 800 | - | - | - |
+| Contribution sociale sur les bénéfices ART 235 ter ZC CGI | 225 | - | - | - |
+| Droits de consommation tabacs | 382 | - | - | - |
+| TVA nette compensant les exonérations sur les heures supplémentaires | 50 | 478 | 513 | 522 |
+| Dette Etat complétant la compensation des heures supplémentaires | 26 | 42 | - 2,50 | - 5,72 |
 | Impots et taxes affectés en compensation des heures supplémentaires | 2 483,38 -25,6% | 520,12 -79,1% | 510,27 -1,9% | 516,28 1,2% |
 | TVA nette compensant l'exonération forfaitaire de cotisations maladie pour les EPM |  | 154,88 | 211,14 | 214,94 |
 | Total TVA nette compensant des exonérations de cotisation |  | 675,00 | 721,42 6,9% | 731,22 1,4% |
@@ -2363,10 +2367,23 @@ Montants de CSG attribués aux régimes maladie
 <!-- tableau id=p049-t194 pages=49 -->
 montants en millions d’euros
 
-|  | 2012 % | 2013 % | 2014 (p) % | 2015 (p) % |
-| --- | --- | --- | --- | --- |
-| CNAM RSI (CANAM) Salariés agricoles Exploitants agricoles CNMSS SNCF CANSSM CRPCEN RATP ENIM CAVIMAC CCIP* Port autonome de Bordeaux | 55 542 4,6 3 349 1,7 1 373 1,7 1 161 1,7 968 1,7 647 1,7 216 1,7 132 1,7 116 1,7 90 1,7 38 1,7 9 1,7 1 1,7 | 55 731 0,3 3 439 2,7 1 410 2,7 1 192 2,7 994 2,7 665 2,7 222 2,7 136 2,7 119 2,7 92 2,7 39 2,7 - 1 2,7 | 55 102 - 1,1 3 542 3,0 1 452 3,0 1 228 3,0 1 024 3,0 685 3,0 229 3,0 140 3,0 122 3,0 95 3,0 40 3,0 - 3,0 1 3,0 | 56 515 2,6 3 602 1,7 1 477 1,7 1 249 1,7 1 041 1,7 696 1,7 233 1,7 142 1,7 124 1,7 97 1,7 40 1,7 - 1,7 1 1,7 |
-| › Régimes maladie hors CNAM Ensemble | 8 099 1,7 63 641 4,2 | 8 309 2,6 64 040 0,6 | 8 558 3,0 63 660 - 0,6 | 8 703 1,7 65 218 2,4 |
+|  | 2012 | 2012 % | 2013 | 2013 % | 2014 (p) | 2014 (p) % | 2015 (p) | 2015 (p) % |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| CNAM | 55 542 | 4,6 | 55 731 | 0,3 | 55 102 | - 1,1 | 56 515 | 2,6 |
+| RSI (CANAM) | 3 349 | 1,7 | 3 439 | 2,7 | 3 542 | 3,0 | 3 602 | 1,7 |
+| Salariés agricoles | 1 373 | 1,7 | 1 410 | 2,7 | 1 452 | 3,0 | 1 477 | 1,7 |
+| Exploitants agricoles | 1 161 | 1,7 | 1 192 | 2,7 | 1 228 | 3,0 | 1 249 | 1,7 |
+| CNMSS | 968 | 1,7 | 994 | 2,7 | 1 024 | 3,0 | 1 041 | 1,7 |
+| SNCF | 647 | 1,7 | 665 | 2,7 | 685 | 3,0 | 696 | 1,7 |
+| CANSSM | 216 | 1,7 | 222 | 2,7 | 229 | 3,0 | 233 | 1,7 |
+| CRPCEN | 132 | 1,7 | 136 | 2,7 | 140 | 3,0 | 142 | 1,7 |
+| RATP | 116 | 1,7 | 119 | 2,7 | 122 | 3,0 | 124 | 1,7 |
+| ENIM | 90 | 1,7 | 92 | 2,7 | 95 | 3,0 | 97 | 1,7 |
+| CAVIMAC | 38 | 1,7 | 39 | 2,7 | 40 | 3,0 | 40 | 1,7 |
+| CCIP* | 9 | 1,7 | - |  | - | 3,0 | - | 1,7 |
+| Port autonome de Bordeaux | 1 | 1,7 | 1 | 2,7 | 1 | 3,0 | 1 | 1,7 |
+| › Régimes maladie hors CNAM | 8 099 | 1,7 | 8 309 | 2,6 | 8 558 | 3,0 | 8 703 | 1,7 |
+| › Ensemble | 63 641 | 4,2 | 64 040 | 0,6 | 63 660 | - 0,6 | 65 218 | 2,4 |
 
 * La CCIP a été intégrée à la CNAM en 2013. Cela explique que l’évolution globale de la CSG attribuée aux régimes autres que la CNAM n’ait globalement progressé que de 2,6% alors que le taux d’évolution était fixé à 2,7%.
 <!-- /tableau -->
@@ -8174,18 +8191,49 @@ Enfin, la compensation du pacte de responsabilité se traduit, par convention, p
 <!-- tableau id=p171-t077 pages=171 -->
 en millions d’euros
 
-|  | 2012 % | 2 013 % | 2014 (p) % | 2015 (p) % |
-| --- | --- | --- | --- | --- |
-| CHARGES NETTES | 18 835 7,5 | 19 690 4,5 | 20 346 3,3 | 19 555 -3,9 |
-| TRANSFERTS NETS | 18 693 7,6 | 19 540 4,5 | 20 196 3,4 | 19 413 -3,9 |
-| › Transferts des régimes de base avec les fonds Prises en charge de cotisations Au titre du service national Au titre du chômage Au titre de la maladie Autres Prises en charge de prestations Au titre du minimum vieillesse Majoration pour coinjoint à charge Au titre du minimum contributif Transferts avec les régimes complémentaires (au titre du chômage) | 18 454 7,9 11 403 8,4 24 4,2 10 006 8,9 1 373 5,3 0 - 7 051 7,0 3 097 2,2 54 -10,1 3 900 11,4 239 -11,9 | 19 262 4,4 12 207 7,1 26 6,7 10 749 7,4 1 433 4,3 0 - 7 054 0,0 3 106 0,3 49 -10,0 3 900 0,0 278 16,2 | 19 904 3,3 12 862 5,4 26 3,5 11 338 5,5 1 480 3,3 18 - 7 041 -0,2 3 095 -0,4 46 -4,4 3 900 0,0 292 5,1 | 19 101 -4,0 12 050 -6,3 27 2,2 10 490 -7,5 1 515 2,3 19 3,5 7 051 0,1 3 107 0,4 43 -6,7 3 900 0,0 312 6,9 |
-| AUTRES CHARGES NETTES | 141 -3,2 | 150 6,4 | 150 0,0 | 142 -5,2 |
-| › Frais d’assiette et de recouvrement (FAR) et dégrèvements Autres | 84 -4,7 57 -0,8 | 94 12,0 56 -1,9 | 93 -0,5 57 0,8 | 85 -8,6 57 0,4 |
-| PRODUITS NETS | 14 697 4,4 | 16 835 14,5 | 16 746 -0,5 | 15 286 -8,7 |
-| CONTRIBUTIONS, IMPÔTS ET TAXES NETS | 14 688 4,5 | 16 831 14,6 | 16 748 -0,5 | 15 290 -8,7 |
-| › CSG et autres contributions CSG nette CSG Charges nettes liées au recouvrement sur la CSG + reprises sur provisions sur CSG - dotations aux provisions sur CSG - pertes sur créances irrécouvrables sur CSG Contributions sociales diverses Forfait social Contributions sur avantages de retraite et de préretraite Prélèvement social sur les revenus du patrimoine Prélèvement social sur les revenus des placements Autres cotisations et contributions sociales diverses Impôts et taxes C.S.S.S. nette C.S.S.S. Contribution additionnelle à la CSSS Charges nettes liées au recouvrement sur la CSSS Redevance au titre de l'utilisation des fréquences (licence UMTS) Taxe sur les salaires Recettes fiscales en compensation du pacte de responsabilité | 11 366 10,1 10 064 4,3 10 154 4,8 -91 2 -41 -51 1 302 ++ 936 ++ 224 ++ 55 9,1 77 15,0 11 3 322 -10,8 1 322 -18,3 355 --1 040 -0,6 -74 -18 --2 019 2,6 0 - | 12 687 11,6 10 598 5,3 10 662 5,0 -63 20 -8 -76 2 088 ++ 1 737 ++ 271 20,9 51 -6,7 17 --13 4 144 24,7 1 980 49,8 977 ++ 1 059 1,7 -55 50 --2 114 4,7 0 - | 11 959 -5,7 10 889 2,7 10 959 2,8 -70 0 6 -76 1 071 -48,7 786 --272 0,6 0 --0 --13 4 788 15,5 2 207 11,4 1 239 26,8 1 023 -3,3 -55 37 -25,6 2 544 20,4 0 - | 11 632 -2,7 10 551 -3,1 10 623 -3,1 -72 0 4 -76 1 081 1,0 791 0,7 277 1,9 0 - 0 - 13 3 657 -23,6 878 --933 -24,7 0 ---55 37 0,0 2 603 2,3 140 - |
-| › AUTRES PRODUITS NETS | 9 -- | 4 -- | -2 -- | -4 ++ |
-| › RÉSULTAT NET | -4 138 | -2 855 | -3 600 | -4 269 |
+|  | 2012 | 2012 % | 2013 | 2013 % | 2014 (p) | 2014 (p) % | 2015 (p) | 2015 (p) % |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| CHARGES NETTES | 18 835 | 7,5 | 19 690 | 4,5 | 20 346 | 3,3 | 19 555 | -3,9 |
+| TRANSFERTS NETS | 18 693 | 7,6 | 19 540 | 4,5 | 20 196 | 3,4 | 19 413 | -3,9 |
+| › Transferts des régimes de base avec les fonds | 18 454 | 7,9 | 19 262 | 4,4 | 19 904 | 3,3 | 19 101 | -4,0 |
+| › Prises en charge de cotisations | 11 403 | 8,4 | 12 207 | 7,1 | 12 862 | 5,4 | 12 050 | -6,3 |
+| › Au titre du service national | 24 | 4,2 | 26 | 6,7 | 26 | 3,5 | 27 | 2,2 |
+| › Au titre du chômage | 10 006 | 8,9 | 10 749 | 7,4 | 11 338 | 5,5 | 10 490 | -7,5 |
+| › Au titre de la maladie | 1 373 | 5,3 | 1 433 | 4,3 | 1 480 | 3,3 | 1 515 | 2,3 |
+| › Autres | 0 | - | 0 | - | 18 | - | 19 | 3,5 |
+| › Prises en charge de prestations | 7 051 | 7,0 | 7 054 | 0,0 | 7 041 | -0,2 | 7 051 | 0,1 |
+| › Au titre du minimum vieillesse | 3 097 | 2,2 | 3 106 | 0,3 | 3 095 | -0,4 | 3 107 | 0,4 |
+| › Majoration pour coinjoint à charge | 54 | -10,1 | 49 | -10,0 | 46 | -4,4 | 43 | -6,7 |
+| › Au titre du minimum contributif | 3 900 | 11,4 | 3 900 | 0,0 | 3 900 | 0,0 | 3 900 | 0,0 |
+| › Transferts avec les régimes complémentaires (au titre du chômage) | 239 | -11,9 | 278 | 16,2 | 292 | 5,1 | 312 | 6,9 |
+| AUTRES CHARGES NETTES | 141 | -3,2 | 150 | 6,4 | 150 | 0,0 | 142 | -5,2 |
+| › Frais d’assiette et de recouvrement (FAR) et dégrèvements | 84 | -4,7 | 94 | 12,0 | 93 | -0,5 | 85 | -8,6 |
+| › Autres | 57 | -0,8 | 56 | -1,9 | 57 | 0,8 | 57 | 0,4 |
+| PRODUITS NETS | 14 697 | 4,4 | 16 835 | 14,5 | 16 746 | -0,5 | 15 286 | -8,7 |
+| CONTRIBUTIONS, IMPÔTS ET TAXES NETS | 14 688 | 4,5 | 16 831 | 14,6 | 16 748 | -0,5 | 15 290 | -8,7 |
+| › CSG et autres contributions | 11 366 | 10,1 | 12 687 | 11,6 | 11 959 | -5,7 | 11 632 | -2,7 |
+| › CSG nette | 10 064 | 4,3 | 10 598 | 5,3 | 10 889 | 2,7 | 10 551 | -3,1 |
+| › CSG | 10 154 | 4,8 | 10 662 | 5,0 | 10 959 | 2,8 | 10 623 | -3,1 |
+| › Charges nettes liées au recouvrement sur la CSG | -91 |  | -63 |  | -70 |  | -72 |  |
+| › \+ reprises sur provisions sur CSG | 2 |  | 20 |  | 0 |  | 0 |  |
+| › - dotations aux provisions sur CSG | -41 |  | -8 |  | 6 |  | 4 |  |
+| › - pertes sur créances irrécouvrables sur CSG | -51 |  | -76 |  | -76 |  | -76 |  |
+| › Contributions sociales diverses | 1 302 | \++ | 2 088 | \++ | 1 071 | -48,7 | 1 081 | 1,0 |
+| › Forfait social | 936 | \++ | 1 737 | \++ | 786 | -- | 791 | 0,7 |
+| › Contributions sur avantages de retraite et de préretraite | 224 | \++ | 271 | 20,9 | 272 | 0,6 | 277 | 1,9 |
+| › Prélèvement social sur les revenus du patrimoine | 55 | 9,1 | 51 | -6,7 | 0 | -- | 0 | - |
+| › Prélèvement social sur les revenus des placements | 77 | 15,0 | 17 | -- | 0 | -- | 0 | - |
+| › Autres cotisations et contributions sociales diverses | 11 |  | 13 |  | 13 |  | 13 |  |
+| › Impôts et taxes | 3 322 | -10,8 | 4 144 | 24,7 | 4 788 | 15,5 | 3 657 | -23,6 |
+| › C.S.S.S. nette | 1 322 | -18,3 | 1 980 | 49,8 | 2 207 | 11,4 | 878 | -- |
+| › C.S.S.S. | 355 | -- | 977 | \++ | 1 239 | 26,8 | 933 | -24,7 |
+| › Contribution additionnelle à la CSSS | 1 040 | -0,6 | 1 059 | 1,7 | 1 023 | -3,3 | 0 | -- |
+| › Charges nettes liées au recouvrement sur la CSSS | -74 |  | -55 |  | -55 |  | -55 |  |
+| › Redevance au titre de l'utilisation des fréquences (licence UMTS) | -18 | -- | 50 | -- | 37 | -25,6 | 37 | 0,0 |
+| › Taxe sur les salaires | 2 019 | 2,6 | 2 114 | 4,7 | 2 544 | 20,4 | 2 603 | 2,3 |
+| › Recettes fiscales en compensation du pacte de responsabilité | 0 | - | 0 | - | 0 | - | 140 | - |
+| › AUTRES PRODUITS NETS | 9 | -- | 4 | -- | -2 | -- | -4 | \++ |
+| › RÉSULTAT NET | -4 138 |  | -2 855 |  | -3 600 |  | -4 269 |  |
 <!-- /tableau -->
 
 Source : DSS/SDEPF/6A
@@ -8318,21 +8366,56 @@ Sous ces hypothèses conventionnelles, le solde comptable de la CNSA serait exc�
 <!-- tableau id=p175-t096 pages=175 -->
 en millions d’euros
 
-|  |  |  |  |  |
-| --- | --- | --- | --- | --- |
-|  | 2012 % | 2013 % | 2014 (p) % | 2015 (p) % |
-| CHARGES NETTES | 20 162,5 5,1 | 20 865,8 3,5 | 21 494,4 3,0 | 21 798,6 1,4 |
-| › Charges techniques nettes | 19 953,0 4,1 | 20 775,5 4,1 | 21 446,8 3,2 | 21 779,9 1,6 |
-| › Prestations extralégales nettes Subvention fonctionnement nette Dont Dépenses modernisation, professionnalisation et formation Plan ALZHEIMER (financement des MAIA) Subvention d'investissement nette dt Plans d'aide à l'investissement (PAI) - personnes âgées* dt Plans d'aide à l'investissement (PAI) - personnes handicapées* Transferts entre organismes Prise en charge de prestations par la CNSA (OGD) OGD - Personnes âgées Financement CNSA Financement ONDAM OGD - Personnes handicapées Financement CNSA Financement ONDAM Autres prises en charge (AEEH et allocation de soutien familial) Subventions nettes aux fonds et organismes Concours versés aux départements APA PCH MDPH Autres financements (GEM, ANESM, ANAP, ATIH) Frais de gestion sur les recouvrements | 184,1 ++ 82,7 1,2 47,2 -25,2 27,6 ++ 101,4 ++ 66,4 ++ 35,0 --17 455,5 4,0 17 455,4 4,0 8 736,0 5,2 691,0 -3,3 8 045,0 6,0 8 719,3 2,8 275,3 21,9 8 444,0 2,3 0,2 --2 290,3 1,8 2 261,1 1,8 1 656,4 1,5 545,0 3,0 59,8 -0,1 29,1 5,2 23,1 -0,2 | 238,2 29,4 100,8 21,9 39,4 -16,4 46,7 ++ 137,4 35,5 96,1 44,7 41,3 18,0 18 161,1 4,0 18 161,1 4,0 9 104,8 4,2 716,3 3,7 8 388,5 4,3 9 056,2 3,9 320,3 16,3 8 735,9 3,5 0,0 --2 360,2 3,1 2 330,6 3,1 1 722,0 4,0 548,6 0,7 60,0 0,3 29,6 1,7 16,0 -30,6 | 345,1 44,9 158,8 ++ 74,4 ++ 57,1 22,5 186,3 35,6 113,4 18,0 62,9 ++ 18 692,2 2,9 18 692,1 2,9 9 419,4 3,5 901,9 25,9 8 517,5 1,5 9 272,7 2,4 299,5 -6,5 8 973,2 2,7 0,1 ++ 2 385,7 1,1 2 350,1 0,8 1 736,5 0,8 549,6 0,2 64,0 6,7 35,6 20,2 23,8 48,2 | 165,3 --165,3 4,1 74,2 -0,2 71,1 24,5 0,0 0,0 0,0 19 169,3 2,6 19 169,2 2,6 9 637,3 2,3 862,8 -4,3 8 774,5 3,0 9 531,9 2,8 265,9 -11,2 9 266,0 3,3 0,1 0,0 2 417,8 1,3 2 384,0 1,4 1 745,9 0,5 564,0 2,6 74,0 15,6 33,8 -5,0 27,6 16,2 |
-| Charges de gestion courante | 14,5 3,5 | 15,4 5,7 | 17,6 14,6 | 18,7 5,9 |
-| › Personnel Fonctionnement | 9,0 13,7 5,5 -9,5 | 9,1 1,2 6,3 13,1 | 9,9 9,1 7,7 22,6 | 10,8 9,1 7,8 1,8 |
-| › Charges exceptionnelles | 195,0 | 75,0 -- | 30,0 -- | 0,0 |
-| PRODUITS NETS | 20 140,8 3,8 | 20 854,6 3,5 | 21 327,0 2,3 | 22 513,2 5,6 |
-| Cotisation, impôts et produits affectés nets CSA nette CSA brute Atténuation de recettes CSG nette CSG brute Atténuation de recettes | 3 552,1 2,3 2 371,4 2,2 2 394,5 2,3 23,1 19,1 1 180,7 2,5 1 190,9 2,8 10,2 ++ | 3 632,2 2,3 2 387,2 0,7 2 407,4 0,5 20,1 -12,9 770,3 -34,8 776,4 -34,8 6,1 -39,7 | 3 764,4 3,6 2 410,5 1,0 2 429,9 0,9 19,4 -3,9 705,5 -8,4 709,6 -8,6 4,1 -32,7 | 4 400,2 16,9 2 465,0 2,3 2 486,0 2,3 21,0 8,6 1 252,7 ++ 1 263,4 ++ 10,7 ++ |
-| › CASA nette CASA Brute Atténuation de recettes |  | 474,7 - 478,5 - 3,8 - | 648,5 36,6 651,7 36,2 3,2 -15,2 | 682,5 5,3 682,5 4,7 0,0 |
-| › Dotation ONDAM Contribution des régimes Vieillesse Contribution de l'Etat au fonds d'aide à domicile Produits financiers Produits exceptionnels | 16 489,6 4,1 69,0 2,1 25,0 3,6 --1,5 -- | 17 124,6 3,9 70,0 1,4 25,0 0,0 1,6 --1,2 -25,0 | 17 490,7 2,1 70,9 1,3 0,0 1,0 -37,5 0,0 | 18 040,5 3,1 71,5 0,9 0,0 1,0 0,0 0,0 |
-| › RESULTAT NET | -21,7 | -11,3 | -167,4 | 714,6 |
-| › Résultat cumulé | 448,8 | 437,6 | 270,2 | 984,8 |
+|  |  |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  | 2012 | 2012 % | 2013 | 2013 % | 2014 (p) | 2014 (p) % | 2015 (p) | 2015 (p) % |
+| CHARGES NETTES | 20 162,5 | 5,1 | 20 865,8 | 3,5 | 21 494,4 | 3,0 | 21 798,6 | 1,4 |
+| › Charges techniques nettes | 19 953,0 | 4,1 | 20 775,5 | 4,1 | 21 446,8 | 3,2 | 21 779,9 | 1,6 |
+| › Prestations extralégales nettes | 184,1 | \++ | 238,2 | 29,4 | 345,1 | 44,9 | 165,3 | -- |
+| › Subvention fonctionnement nette | 82,7 | 1,2 | 100,8 | 21,9 | 158,8 | \++ | 165,3 | 4,1 |
+| › Dont Dépenses modernisation, professionnalisation et formation | 47,2 | -25,2 | 39,4 | -16,4 | 74,4 | \++ | 74,2 | -0,2 |
+| › Plan ALZHEIMER (financement des MAIA) | 27,6 | \++ | 46,7 | \++ | 57,1 | 22,5 | 71,1 | 24,5 |
+| › Subvention d'investissement nette | 101,4 | \++ | 137,4 | 35,5 | 186,3 | 35,6 | 0,0 |  |
+| › dt Plans d'aide à l'investissement (PAI) - personnes âgées* | 66,4 | \++ | 96,1 | 44,7 | 113,4 | 18,0 | 0,0 |  |
+| › dt Plans d'aide à l'investissement (PAI) - personnes handicapées* | 35,0 | -- | 41,3 | 18,0 | 62,9 | \++ | 0,0 |  |
+| › Transferts entre organismes | 17 455,5 | 4,0 | 18 161,1 | 4,0 | 18 692,2 | 2,9 | 19 169,3 | 2,6 |
+| › Prise en charge de prestations par la CNSA (OGD) | 17 455,4 | 4,0 | 18 161,1 | 4,0 | 18 692,1 | 2,9 | 19 169,2 | 2,6 |
+| › OGD - Personnes âgées | 8 736,0 | 5,2 | 9 104,8 | 4,2 | 9 419,4 | 3,5 | 9 637,3 | 2,3 |
+| › Financement CNSA | 691,0 | -3,3 | 716,3 | 3,7 | 901,9 | 25,9 | 862,8 | -4,3 |
+| › Financement ONDAM | 8 045,0 | 6,0 | 8 388,5 | 4,3 | 8 517,5 | 1,5 | 8 774,5 | 3,0 |
+| › OGD - Personnes handicapées | 8 719,3 | 2,8 | 9 056,2 | 3,9 | 9 272,7 | 2,4 | 9 531,9 | 2,8 |
+| › Financement CNSA | 275,3 | 21,9 | 320,3 | 16,3 | 299,5 | -6,5 | 265,9 | -11,2 |
+| › Financement ONDAM | 8 444,0 | 2,3 | 8 735,9 | 3,5 | 8 973,2 | 2,7 | 9 266,0 | 3,3 |
+| › Autres prises en charge (AEEH et allocation de soutien familial) | 0,2 | -- | 0,0 | -- | 0,1 | \++ | 0,1 | 0,0 |
+| › Subventions nettes aux fonds et organismes | 2 290,3 | 1,8 | 2 360,2 | 3,1 | 2 385,7 | 1,1 | 2 417,8 | 1,3 |
+| › Concours versés aux départements | 2 261,1 | 1,8 | 2 330,6 | 3,1 | 2 350,1 | 0,8 | 2 384,0 | 1,4 |
+| › APA | 1 656,4 | 1,5 | 1 722,0 | 4,0 | 1 736,5 | 0,8 | 1 745,9 | 0,5 |
+| › PCH | 545,0 | 3,0 | 548,6 | 0,7 | 549,6 | 0,2 | 564,0 | 2,6 |
+| › MDPH | 59,8 | -0,1 | 60,0 | 0,3 | 64,0 | 6,7 | 74,0 | 15,6 |
+| › Autres financements (GEM, ANESM, ANAP, ATIH) | 29,1 | 5,2 | 29,6 | 1,7 | 35,6 | 20,2 | 33,8 | -5,0 |
+| › Frais de gestion sur les recouvrements | 23,1 | -0,2 | 16,0 | -30,6 | 23,8 | 48,2 | 27,6 | 16,2 |
+| Charges de gestion courante | 14,5 | 3,5 | 15,4 | 5,7 | 17,6 | 14,6 | 18,7 | 5,9 |
+| › Personnel | 9,0 | 13,7 | 9,1 | 1,2 | 9,9 | 9,1 | 10,8 | 9,1 |
+| › Fonctionnement | 5,5 | -9,5 | 6,3 | 13,1 | 7,7 | 22,6 | 7,8 | 1,8 |
+| › Charges exceptionnelles | 195,0 |  | 75,0 | -- | 30,0 | -- | 0,0 |  |
+| PRODUITS NETS | 20 140,8 | 3,8 | 20 854,6 | 3,5 | 21 327,0 | 2,3 | 22 513,2 | 5,6 |
+| Cotisation, impôts et produits affectés nets | 3 552,1 | 2,3 | 3 632,2 | 2,3 | 3 764,4 | 3,6 | 4 400,2 | 16,9 |
+| CSA nette | 2 371,4 | 2,2 | 2 387,2 | 0,7 | 2 410,5 | 1,0 | 2 465,0 | 2,3 |
+| CSA brute | 2 394,5 | 2,3 | 2 407,4 | 0,5 | 2 429,9 | 0,9 | 2 486,0 | 2,3 |
+| Atténuation de recettes | 23,1 | 19,1 | 20,1 | -12,9 | 19,4 | -3,9 | 21,0 | 8,6 |
+| CSG nette | 1 180,7 | 2,5 | 770,3 | -34,8 | 705,5 | -8,4 | 1 252,7 | \++ |
+| CSG brute | 1 190,9 | 2,8 | 776,4 | -34,8 | 709,6 | -8,6 | 1 263,4 | \++ |
+| Atténuation de recettes | 10,2 | \++ | 6,1 | -39,7 | 4,1 | -32,7 | 10,7 | \++ |
+| › CASA nette |  |  | 474,7 | - | 648,5 | 36,6 | 682,5 | 5,3 |
+| › CASA Brute |  |  | 478,5 | - | 651,7 | 36,2 | 682,5 | 4,7 |
+| › Atténuation de recettes |  |  | 3,8 | - | 3,2 | -15,2 | 0,0 |  |
+| › Dotation ONDAM | 16 489,6 | 4,1 | 17 124,6 | 3,9 | 17 490,7 | 2,1 | 18 040,5 | 3,1 |
+| › Contribution des régimes Vieillesse | 69,0 | 2,1 | 70,0 | 1,4 | 70,9 | 1,3 | 71,5 | 0,9 |
+| › Contribution de l'Etat au fonds d'aide à domicile | 25,0 |  | 25,0 | 0,0 | 0,0 |  | 0,0 |  |
+| › Produits financiers | 3,6 | -- | 1,6 | -- | 1,0 | -37,5 | 1,0 | 0,0 |
+| › Produits exceptionnels | 1,5 | -- | 1,2 | -25,0 | 0,0 |  | 0,0 |  |
+| › RESULTAT NET | -21,7 |  | -11,3 |  | -167,4 |  | 714,6 |  |
+| › Résultat cumulé | 448,8 |  | 437,6 |  | 270,2 |  | 984,8 |  |
 
 *Les montants présentés sont nets des reprises sur provisions. Ainsi, la dépense apparaît l'année où la provision est constituée. En revanche, les dépenses versées dans l'année, mais déjà provisionnées, sont consolidées. S DSS/SDEPF/6A
 <!-- /tableau -->
@@ -8467,7 +8550,7 @@ Source : DSS/SDEPF/6A
 <!-- tableau id=p177-t512 pages=177 -->
 en millions d’euros
 
-|  | 2 012 % | 2 013 % | 2014 (p) % | 2015 (p) % |
+|  | 2012 % | 2013 % | 2014 (p) % | 2015 (p) % |
 | --- | --- | --- | --- | --- |
 | Transferts internes aux régimes de base | 29 621 2,2 | 30 986 4,6 | 30 897 -0,3 | 34 126 10,4 |
 | › Compensations démographiques Intégrations financières Prises en charge des cotisations PAM Prises en charge des cotisations AVPF Transferts liés à l'adossement des IEG Transfert CNAM-AT vers CNAMTS Prise en charge de prestations de la CNAM-AT pour la CNAV Prise en charge de cotisations de la CNAM-AT pour la CNAV Prise en charge du congé paternité par la CNAF Transferts de cotisations entre CNAV et régimes spéciaux Transferts "décentralisation" entre FPE et CNRACL Contributions au FCAT et FCATA Autres transferts internes Transfert de la CNAF vers le FSV Transferts entre régimes maladie (étudiants, FIR, FAC et FIQCS) Prises en charge de cotisations dans le cadre de la PAJE | 9 342 -2,2 1 739 -6,9 1 852 6,9 4 516 1,9 2 889 3,0 790 11,3 147 - 129 - 243 -0,7 628 -4,7 681 16,7 95 -7,2 1 - 4 498 2,7 222 - 1 849 3,2 | 9 723 4,1 1 881 8,2 1 894 2,2 4 866 7,7 2 975 3,0 790 0,0 58 - 119 -7,3 253 4,1 547 -12,8 734 7,7 87 -9,0 4 - 4 605 2,4 549 - 1 902 | 9 342 -3,9 2 014 7,1 2 000 5,6 4 804 -1,3 3 038 2,1 790 0,0 81 39,9 119 -0,7 253 0,4 440 -19,6 799 8,8 79 -9,1 0 - 4 656 1,1 533 -2,9 1 949 2,5 | 9 465 1,3 4 649 - 2 106 5,3 4 949 3,0 3 108 2,3 790 0,0 97 19,7 111 -6,6 254 0,4 472 7,4 814 1,9 73 -7,1 0 0,0 4 707 1,1 533 0,0 1 997 2,4 |
@@ -8518,13 +8601,19 @@ Les régimes de base versent des dotations à des fonds dédiés à des financem
 <!-- tableau id=p179-t077 pages=179 -->
 en millions d’euros
 
-|  | 2 012 % | 2 013 % | 2014 (p) % | 2015 (p) % |
-| --- | --- | --- | --- | --- |
-| Transferts internes aux régimes de base | 29 621 2,2 | 30 986 4,6 | 30 897 -0,3 | 34 126 10,4 |
-| › Transferts reçus d'autres organismes et de l'Etat | 44 617 4,6 | 46 395 4,0 | 47 589 2,6 | 42 685 -27,7 |
-| ›› Transferts venant du FSV Prise en charge de prestations Prise en charge de cotisations Transferts venant de la CNSA Versements des régimes complémentaires Contributions publiques Autres | 18 444 8,0 7 040 7,2 11 404 8,4 17 409 3,9 1 071 0,2 7 688 1,1 5 -24,0 | 19 250 4,4 7 042 0,0 12 207 7,0 18 140 4,2 1 096 2,4 7 907 2,8 2 -55,2 | 19 896 3,4 7 034 -0,1 12 862 5,4 18 740 3,3 1 085 -1,0 7 846 -0,8 21 - | 19 097 -66,7 7 046 -6,3 12 050 2,8 19 259 - 1 077 1,1 7 937 6,2 22 -2,3 |
-| › Total des transferts reçus | 72 379 3,3 | 75 736 4,6 | 77 082 1,8 | 80 048 -18,3 |
-| › Transferts reçus non consolidés | 28 106 4,9 | 29 223 4,0 | 30 030 2,8 | 29 250 -2,6 |
+|  | 2012 | 2012 % | 2013 | 2013 % | 2014 (p) | 2014 (p) % | 2015 (p) | 2015 (p) % |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Transferts internes aux régimes de base | 29 621 | 2,2 | 30 986 | 4,6 | 30 897 | -0,3 | 34 126 | 10,4 |
+| › Transferts reçus d'autres organismes et de l'Etat | 44 617 | 4,6 | 46 395 | 4,0 | 47 589 | 2,6 | 42 685 | -27,7 |
+| ›› Transferts venant du FSV | 18 444 | 8,0 | 19 250 | 4,4 | 19 896 | 3,4 | 19 097 | -66,7 |
+| ›› Prise en charge de prestations | 7 040 | 7,2 | 7 042 | 0,0 | 7 034 | -0,1 | 7 046 | -6,3 |
+| ›› Prise en charge de cotisations | 11 404 | 8,4 | 12 207 | 7,0 | 12 862 | 5,4 | 12 050 | 2,8 |
+| ›› Transferts venant de la CNSA | 17 409 | 3,9 | 18 140 | 4,2 | 18 740 | 3,3 | 19 259 | - |
+| ›› Versements des régimes complémentaires | 1 071 | 0,2 | 1 096 | 2,4 | 1 085 | -1,0 | 1 077 | 1,1 |
+| ›› Contributions publiques | 7 688 | 1,1 | 7 907 | 2,8 | 7 846 | -0,8 | 7 937 | 6,2 |
+| ›› Autres | 5 | -24,0 | 2 | -55,2 | 21 | - | 22 | -2,3 |
+| › Total des transferts reçus | 72 379 | 3,3 | 75 736 | 4,6 | 77 082 | 1,8 | 80 048 | -18,3 |
+| › Transferts reçus non consolidés | 28 106 | 4,9 | 29 223 | 4,0 | 30 030 | 2,8 | 29 250 | -2,6 |
 <!-- /tableau -->
 
 Source : DSS/SDEPF/6A
@@ -8534,13 +8623,21 @@ Source : DSS/SDEPF/6A
 <!-- tableau id=p179-t330 pages=179 -->
 en millions d’euros
 
-|  | 2 012 % | 2 013 % | 2014 (p) % | 2015 (p) % |
-| --- | --- | --- | --- | --- |
-| Transferts internes aux régimes de base | 29 621 2,2 | 30 986 4,6 | 30 897 -0,3 | 34 126 10,4 |
-| › Transferts (hors transferts internes) | 24 409 0,0 | 25 318 3,7 | 26 271 3,8 | 27 072 3,1 |
-| ›› Transferts vers la CNSA Prises en charge de cotisations dans le cadre de la PAJE Dotation au FNAL Autres transferts Transferts vers des régimes complémentaires Subventions et participations Dotation au FIVA Dotation aux fonds maladie Autres | 16 510 4,1 1 015 3,2 4 220 3,7 2 663 -23,4 1 749 10,8 619 -60,5 315 -74,4 304 -10,1 295 -10,6 | 17 172 4,0 1 087 7,1 4 430 5,0 2 630 -1,3 1 800 2,9 442 -28,7 115 -63,4 326 7,3 388 31,5 | 17 559 2,3 1 114 2,5 4 548 2,7 3 050 16,0 1 914 6,3 812 83,8 435 - 376 15,3 325 -16,2 | 18 142 3,3 1 141 2,4 4 701 3,4 3 088 1,2 1 953 2,1 796 -1,9 380 -12,6 416 10,5 338 4,1 |
-| Total des transferts versés | 54 030 1,2 | 56 305 4,2 | 57 168 1,5 | 61 198 7,1 |
-| › Transferts versés non consolidés | 7 898 4,9 | 8 146 4,0 | 8 712 2,8 | 8 930 2,5 |
+|  | 2012 | 2012 % | 2013 | 2013 % | 2014 (p) | 2014 (p) % | 2015 (p) | 2015 (p) % |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Transferts internes aux régimes de base | 29 621 | 2,2 | 30 986 | 4,6 | 30 897 | -0,3 | 34 126 | 10,4 |
+| › Transferts (hors transferts internes) | 24 409 | 0,0 | 25 318 | 3,7 | 26 271 | 3,8 | 27 072 | 3,1 |
+| ›› Transferts vers la CNSA | 16 510 | 4,1 | 17 172 | 4,0 | 17 559 | 2,3 | 18 142 | 3,3 |
+| ›› Prises en charge de cotisations dans le cadre de la PAJE | 1 015 | 3,2 | 1 087 | 7,1 | 1 114 | 2,5 | 1 141 | 2,4 |
+| ›› Dotation au FNAL | 4 220 | 3,7 | 4 430 | 5,0 | 4 548 | 2,7 | 4 701 | 3,4 |
+| ›› Autres transferts | 2 663 | -23,4 | 2 630 | -1,3 | 3 050 | 16,0 | 3 088 | 1,2 |
+| ›› Transferts vers des régimes complémentaires | 1 749 | 10,8 | 1 800 | 2,9 | 1 914 | 6,3 | 1 953 | 2,1 |
+| ›› Subventions et participations | 619 | -60,5 | 442 | -28,7 | 812 | 83,8 | 796 | -1,9 |
+| ›› Dotation au FIVA | 315 | -74,4 | 115 | -63,4 | 435 | - | 380 | -12,6 |
+| ›› Dotation aux fonds maladie | 304 | -10,1 | 326 | 7,3 | 376 | 15,3 | 416 | 10,5 |
+| ›› Autres | 295 | -10,6 | 388 | 31,5 | 325 | -16,2 | 338 | 4,1 |
+| Total des transferts versés | 54 030 | 1,2 | 56 305 | 4,2 | 57 168 | 1,5 | 61 198 | 7,1 |
+| › Transferts versés non consolidés | 7 898 | 4,9 | 8 146 | 4,0 | 8 712 | 2,8 | 8 930 | 2,5 |
 <!-- /tableau -->
 
 Source : DSS/SDEPF/6A
@@ -8552,7 +8649,7 @@ Source : DSS/SDEPF/6A
 <!-- tableau id=p179-t597 pages=179 -->
 en millions d’euros
 
-|  | 2 012 % | 2 013 % | 2014 (p) % | 2015 (p) % |
+|  | 2012 % | 2013 % | 2014 (p) % | 2015 (p) % |
 | --- | --- | --- | --- | --- |
 | Prises en charge de cotisations | 11 404 8,4 | 12 207 7,0 | 12 862 5,4 | 12 050 -6,3 |
 | › Régime général Régimes agricoles Régimes des travailleurs indépendants | 11 317 10,0 44 - 42 9,5 | 12 055 6,5 107 ++ 45 7,0 | 12 692 5,3 125 16,0 46 1,9 | 11 882 -6,4 121 -2,7 47 2,2 |
@@ -11091,7 +11188,7 @@ En 2014, l’ensemble des charges et des produits sera retracé dans les comptes
 <!-- tableau id=p247-t080 pages=247 -->
 en millions d’euros
 
-|  | 2 012 % | 2013 % | 2014 (p) % | 2015 (p) % |
+|  | 2012 % | 2013 % | 2014 (p) % | 2015 (p) % |
 | --- | --- | --- | --- | --- |
 | CHARGES NETTES | 399 49,2 | 328 -17,8 | 217 -33,9 | 216 -0,4 |
 | PRESTATIONS SOCIALES NETTES | 221 34,0 | 160 -27,5 | 148 -7,4 | 147 -0,7 |
@@ -12176,7 +12273,7 @@ L’amélioration du solde en 2013 (excédent de 26 M€ après un déficit de 3
 Instauré par l’article 59 de la loi de finances pour 2010, le transfert de décentralisation vise à neutraliser financièrement le coût lié au transfert du personnel de l’Etat vers la fonction publique territoriale. A ce titre, la CNRACL reverse à l’Etat les cotisations perçues pour les agents transférés dans les services des collectivités locales. En contrepartie, l’Etat rembourse à la CNRACL les pensions versées aux personnels décentralisés partis à la retraite ainsi que les charges de compensation démographique supplémentaires engendrées par l’intégration de ces agents. Le dispositif de neutralisation financière de la décentralisation pèse à court terme sur le régime de la CNRACL, les reversements de cotisations par la CNRACL étant supérieurs aux remboursements des pensions par l’Etat. A long terme, ce transfert deviendrait un produit net pour la CNRACL à mesure que les agents décentralisés atteindront l’âge de la retraite. en millions d’euros
 
 <!-- tableau id=p271-t186 pages=271 -->
-|  | 2 012 | 2 013 | 2014 (p) | 2015 (p) |
+|  | 2012 | 2013 | 2014 (p) | 2015 (p) |
 | --- | --- | --- | --- | --- |
 | Charges nettes de décentralisation (au titre des cotisations) | 523 | 534 | 578 | 554 |
 | › Montant réellement versé ou prévu au titre de N | 517 | 526 |  |  |
@@ -14621,7 +14718,7 @@ En 2015, les charges nettes du régime devraient augmenter de 5,3% compte tenu d
 <!-- tableau id=p321-t077 pages=321 -->
 en points
 
-|  | 2 012 | 2 013 | 2014 (p) | 2015 (p) |
+|  | 2012 | 2013 | 2014 (p) | 2015 (p) |
 | --- | --- | --- | --- | --- |
 | Charges nettes | 6,0 | 4,6 | 5,4 | 6,3 |
 | Prestations vieillesse | 5,2 | 4,9 | 4,2 | 4,1 |
@@ -16631,7 +16728,7 @@ Source : DSS/SDEPF/6A
 <!-- tableau id=p365-t620 pages=365 -->
 en points
 
-|  | 2 012 | 2 013 | 2014 (p) | 2015 (p) |
+|  | 2012 | 2013 | 2014 (p) | 2015 (p) |
 | --- | --- | --- | --- | --- |
 | Charges nettes | -7,2 | 4,5 | -4,1 | 5,0 |
 | Prestations légales vieillesse | 4,7 | 5,6 | 4,6 | 4,9 |
