@@ -1,0 +1,21 @@
+tableau	rangee	colonne	valeur	facteur	tags
+p004-t091	*	*			grandeur:quantite statut:realisation unite:litre-d-alcool-pur-par-habitant
+p004-t091	*	1			exercice:2023
+p004-t091	*	2			exercice:2024
+p004-t091	*	3			exercice:2025
+p004-t091	0	*			produit:vins
+p004-t091	1	*			produit:bieres
+p004-t091	2	*			produit:spiritueux
+p004-t091	3	*			produit:boissons-alcoolisees
+p004-t091	0	1	5.42		
+p004-t091	0	2	5.05		
+p004-t091	0	3	4.81		
+p004-t091	1	1	2.6		
+p004-t091	1	2	2.49		
+p004-t091	1	3	2.46		
+p004-t091	2	1	2.19		
+p004-t091	2	2	2.07		
+p004-t091	2	3	1.99		
+p004-t091	3	1	10.35		
+p004-t091	3	2	9.75		
+p004-t091	3	3	9.39		

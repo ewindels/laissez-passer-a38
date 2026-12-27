@@ -1,0 +1,16 @@
+tableau	rangee	colonne	valeur	facteur	tags
+p059-t084	*	*			administration:securite-sociale grandeur:recette unite:euro
+p059-t084	*	1			exercice:2023 statut:realisation
+p059-t084	*	3			exercice:2024 statut:realisation
+p059-t084	*	5			edition:2025 exercice:2025 publication:ccss statut:prevision
+p059-t084	*	7			edition:2025 exercice:2026 publication:ccss scenario:tendanciel statut:prevision
+p059-t084	3	*			impot:taxes-sur-les-tabacs
+p059-t084	7	*			impot:taxes-sur-les-alcools-et-les-boissons
+p059-t084	3	1	13682000000	1000000	
+p059-t084	3	3	13163000000	1000000	
+p059-t084	3	5	12488000000	1000000	
+p059-t084	3	7	11811000000	1000000	
+p059-t084	7	1	4727000000	1000000	
+p059-t084	7	3	4726000000	1000000	
+p059-t084	7	5	5101000000	1000000	
+p059-t084	7	7	5292000000	1000000	

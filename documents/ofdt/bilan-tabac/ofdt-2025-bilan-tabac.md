@@ -57,49 +57,14 @@ Les ventes totales de tabac dans le réseau des buralistes de France continental
 
 Graphique 1. Évolution des ventes totales de tabac (en tonnes) et répartition entre cigarettes, tabac à rouler et autres tabacs (2017-2025)
 
-80 000
-
-100 %
-
 <!-- tableau id=p002-t349 pages=2 -->
-|  |  |  |  |  |  |  |  |  |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 3 % 15 % | 4 % 15 % | 4 % 15 % | 5 % | 6 % | 6 % | 6 % | 7 % | 8 % |
-|  |  |  | 17 % | 17 % | 16 % | 15 % | 15 % | 15 % |
-| › 54 525 | 49 740 | 46 273 |  |  |  |  |  |  |
-| › |  |  | 46 041 | 43 188 | 40 314 | 37 120 |  |  |
-|  |  |  |  |  |  |  | 32 846 | 30 165 |
-| 81 % | 81 % | 80 % | 78 % | 78 % | 79 % | 78 % | 78 % | 77 % |
-| 2017 | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 | 2025 |
+|  | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 | 2025 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Ventes totales de tabac | 54 525 | 49 740 | 46 273 | 46 041 | 43 188 | 40 314 | 37 120 | 32 846 | 30 165 |
+| Ventes de cigarettes | 81 % | 81 % | 80 % | 78 % | 78 % | 79 % | 78 % | 78 % | 77 % |
+| Ventes de tabac à rouler | 15 % | 15 % | 15 % | 17 % | 17 % | 16 % | 15 % | 15 % | 15 % |
+| Ventes autres tabac | 3 % | 4 % | 4 % | 5 % | 6 % | 6 % | 6 % | 7 % | 8 % |
 <!-- /tableau -->
-
-90 %
-
-70 000
-
-80 %
-
-60 000
-
-70 %
-
-50 000
-
-60 %
-
-40 000
-
-50 %
-
-40 %
-
-30 000
-
-30 %
-
-0
-
-Ventes de cigarettes Ventes de tabac à rouler Ventes autres tabac Ventes totales de tabac
 
 Source : DGDDI, exploitation OFDT Lecture : En 2025, les ventes totales de tabac s’élèvent à 30 165 tonnes. Elles se répartissent de la manière suivante : 77 % de cigarettes, 15 % de tabac à rouler et 8 % d’autres tabacs. N.B. : En raison des arrondis à l’unité, la somme des pourcentages n’est pas toujours égale à 100 %.
 

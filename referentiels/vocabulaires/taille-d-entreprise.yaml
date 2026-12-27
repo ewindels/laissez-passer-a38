@@ -1,0 +1,14 @@
+cle: taille-d-entreprise
+sens: la taille des entreprises concernées, en salariés
+absent: toutes les entreprises
+valeurs:
+  0-a-9-salaries:
+    nom: Moins de 10 salariés
+  10-salaries-ou-plus:
+    nom: 10 salariés ou plus
+  10-a-49-salaries:
+    nom: 10 à 49 salariés
+  50-a-249-salaries:
+    nom: 50 à 249 salariés
+  250-salaries-ou-plus:
+    nom: 250 salariés ou plus

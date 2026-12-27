@@ -11,6 +11,8 @@
 {"controle": "chevron-seul", "tableau": "p355-t213"}
 {"controle": "chevron-seul", "tableau": "p462-t406"}
 {"controle": "chevron-seul", "tableau": "p463-t174"}
+{"controle": "contradiction", "tableaux": ["cour-des-comptes-2013-ralfss#p161-t328", "cour-des-comptes-2013-ralfss#p169-t213", "plfss-2013-annexe-5#p244-t103"]}
+{"controle": "contradiction", "tableaux": ["cour-des-comptes-2013-ralfss#p161-t328", "cour-des-comptes-2013-ralfss#p169-t213"]}
 {"controle": "en-tete-repete", "tableau": "p082-t166"}
 {"controle": "en-tete-repete", "tableau": "p096-t198"}
 {"controle": "en-tete-repete", "tableau": "p103-t209"}
@@ -21,6 +23,7 @@
 {"controle": "en-tete-repete", "tableau": "p221-t243"}
 {"controle": "en-tete-repete", "tableau": "p222-t398"}
 {"controle": "en-tete-repete", "tableau": "p295-t195"}
+{"controle": "hors-vocabulaire", "tableau": "p169-t213", "tag": "composante:mesures-non-compensees-et-exemptions-d-assiette"}
 {"controle": "nombres-isoles", "page": 125}
 {"controle": "nombres-isoles", "page": 126}
 {"controle": "nombres-isoles", "page": 132}

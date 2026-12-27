@@ -247,6 +247,8 @@ valeurs:
     nom: "Baisse de la cotisation maladie des exploitants agricoles"
     motifs:
     - ^baisse de la cotisation maladie des exploitants agricoles\b
+  heures-supplementaires:
+    nom: "Heures supplémentaires (la rémunération elle-même)"
   exoneration-heures-supplementaires-tepa:
     nom: "Exonération des heures supplémentaires et complémentaires (loi TEPA, 2007-2012)"
     motifs:
@@ -589,6 +591,10 @@ valeurs:
     nom: "Indemnités de rupture conventionnelle (exemption d'assiette)"
     motifs:
     - ^indemnites de rupture conventionnelle\b
+  prime-de-partage-de-la-valeur:
+    nom: "Prime de partage de la valeur (PPV)"
+    motifs:
+    - ^prime de partage de la valeur\b
   prime-de-partage-des-profits:
     nom: "Prime de partage des profits (LFRSS pour 2011, exemption d'assiette)"
     motifs:

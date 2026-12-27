@@ -1,0 +1,12 @@
+cle: regime
+sens: le régime de retraite qui verse la prestation
+absent: tous les régimes
+valeurs:
+  regime-general:
+    nom: Régime général (Cnav)
+  msa:
+    nom: Régimes agricoles (MSA)
+  sre:
+    nom: Fonction publique de l'État (service des retraites de l'État)
+  cnracl:
+    nom: Fonctions publiques territoriale et hospitalière (CNRACL)

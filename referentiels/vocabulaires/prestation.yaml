@@ -1,0 +1,52 @@
+cle: prestation
+sens: la prestation sociale versée
+absent: la valeur ne porte pas sur une prestation
+valeurs:
+  minima-sociaux:
+    nom: Ensemble des minima sociaux
+  minima-sociaux-allocations:
+    nom: Ensemble des minima sociaux, somme des allocations (un allocataire de deux minima compte deux fois)
+  rsa:
+    nom: Revenu de solidarité active (RSA), RSA socle avant 2016
+  rsa-activite:
+    nom: RSA activité (2009-2015)
+  revenu-minimum-d-insertion:
+    nom: Revenu minimum d'insertion (RMI)
+  allocation-de-parent-isole:
+    nom: Allocation de parent isolé (API)
+  allocation-adultes-handicapes:
+    nom: Allocation aux adultes handicapés (AAH)
+  minimum-vieillesse:
+    nom: Minimum vieillesse (ASV et Aspa)
+  allocation-de-solidarite-specifique:
+    nom: Allocation de solidarité spécifique (ASS)
+  allocation-supplementaire-d-invalidite:
+    nom: Allocation supplémentaire d'invalidité (ASI)
+  allocation-temporaire-d-attente:
+    nom: Allocation temporaire d'attente (ATA), allocation d'insertion (AI) avant 2006
+  allocation-pour-demandeur-d-asile:
+    nom: Allocation pour demandeur d'asile (ADA)
+  allocation-equivalent-retraite:
+    nom: Allocation équivalent retraite de remplacement (AER-R), allocation transitoire de solidarité (ATS)
+  revenu-de-solidarite:
+    nom: Revenu de solidarité (RSO)
+  allocation-veuvage:
+    nom: Allocation veuvage (AV)
+  allocation-des-travailleurs-independants:
+    nom: Allocation des travailleurs indépendants (ATI)
+  aide-a-la-vie-familiale-et-sociale:
+    nom: Aide à la vie familiale et sociale des anciens migrants (AVFS), aide à la réinsertion (ARFS)
+  prime-d-activite:
+    nom: Prime d'activité
+  minimum-contributif:
+    nom: Minimum contributif (Mico)
+  minimum-garanti:
+    nom: Minimum garanti (Miga)
+  pension-majoree-de-reference:
+    nom: Pension majorée de référence (PMR)
+  complement-differentiel-rco:
+    nom: Complément différentiel de retraite complémentaire obligatoire (CD-RCO)
+  minima-de-pension:
+    nom: Ensemble des minima de pension
+  majoration-exceptionnelle-de-pension:
+    nom: Majoration exceptionnelle des petites pensions (réforme de 2023)

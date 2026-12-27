@@ -23,7 +23,7 @@ Trois clés disent de quelle valeur il s'agit dans le temps, chacune pour une se
 - `etape` **ou** (`edition` + `publication`) : qui l'arrête. Un acte du cycle budgétaire (le PLF 2026, la LFI
   2026, l'exécution) arrête une valeur une fois : `etape`. Une estimation se refait d'une édition à l'autre (la
   prévision de l'année en cours, le chiffrage d'une dépense fiscale, une cible, une réalisation d'indicateur) :
-  `edition` (le millésime) et `publication` (`plf`, `plr`, `plfss`).
+  `edition` (le millésime) et `publication` (`plf`, `plr`, `plfss`, `ccss`, `rapport`).
 
 Jamais `etape` avec `edition` ou `publication`, et toujours `edition` et `publication` ensemble. Une prévision ou
 un objectif sans `etape` a toujours une `edition` et une `publication`.

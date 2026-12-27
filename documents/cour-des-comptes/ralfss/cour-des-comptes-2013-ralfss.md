@@ -18,7 +18,12 @@ source:
 reutilisation:
   regime: information-publique
   licence: etalab-2.0
-errata: []
+errata:
+  - page: 169
+    tableau: p169-t213
+    imprime: "En M€"
+    correct: "En Md€"
+    motif: "unité fausse : 22,4 pour les allègements généraux de 2009, soit 22,4 Md€"
 ---
 
 <!-- p. 1 -->

@@ -1,0 +1,7 @@
+cle: serie
+sens: la génération d'une série statistique, quand la source en publie deux pour la même année
+absent: la série en cours
+# À une rupture de série, la source donne la même année selon l'ancienne méthode puis selon la nouvelle.
+valeurs:
+  avant-rupture:
+    nom: Ancienne série, avant la rupture
