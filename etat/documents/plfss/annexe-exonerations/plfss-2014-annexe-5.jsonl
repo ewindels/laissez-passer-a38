@@ -62,13 +62,14 @@
 {"controle": "chevron-seul", "tableau": "p265-t085"}
 {"controle": "chevron-seul", "tableau": "p270-t122"}
 {"controle": "chevron-seul", "tableau": "p271-t085"}
+{"controle": "contradiction", "tableaux": ["plfss-2014-annexe-5#p273-t226", "plfss-2015-annexe-5#p009-t206"]}
+{"controle": "contradiction", "tableaux": ["plfss-2014-annexe-5#p274-t106", "plfss-2015-annexe-5#p009-t206"]}
 {"controle": "en-tete-repete", "tableau": "p035-t099"}
 {"controle": "en-tete-repete", "tableau": "p047-t232"}
 {"controle": "en-tete-repete", "tableau": "p083-t119"}
 {"controle": "en-tete-repete", "tableau": "p195-t387"}
 {"controle": "en-tete-repete", "tableau": "p239-t136"}
 {"controle": "en-tete-repete", "tableau": "p273-t105"}
-{"controle": "en-tete-repete", "tableau": "p273-t226"}
 {"controle": "en-tete-repete", "tableau": "p296-t474"}
 {"controle": "montant-en-double", "tableau": "p284-t213"}
 {"controle": "nombres-isoles", "page": 109}
@@ -82,8 +83,6 @@
 {"controle": "nombres-isoles", "page": 77}
 {"controle": "nombres-isoles", "page": 85}
 {"controle": "plusieurs-montants", "tableau": "p021-t116"}
-{"controle": "plusieurs-montants", "tableau": "p273-t226"}
-{"controle": "plusieurs-montants", "tableau": "p274-t106"}
 {"controle": "plusieurs-montants", "tableau": "p289-t217"}
 {"controle": "plusieurs-montants", "tableau": "p291-t129"}
 {"controle": "plusieurs-montants", "tableau": "p293-t130"}

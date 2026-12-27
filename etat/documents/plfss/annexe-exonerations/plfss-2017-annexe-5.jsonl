@@ -1,5 +1,6 @@
 {"controle": "cascade-de-niveaux", "tableau": "p063-t596"}
 {"controle": "cascade-de-niveaux", "tableau": "p191-t380"}
+{"controle": "cellules-indiscernables", "tableau": "p010-t229"}
 {"controle": "chevron-seul", "tableau": "p011-t257"}
 {"controle": "chevron-seul", "tableau": "p016-t083"}
 {"controle": "chevron-seul", "tableau": "p044-t104"}
@@ -61,7 +62,6 @@
 {"controle": "chevron-seul", "tableau": "p281-t150"}
 {"controle": "chevron-seul", "tableau": "p292-t104"}
 {"controle": "chevron-seul", "tableau": "p305-t209"}
-{"controle": "en-tete-repete", "tableau": "p011-t087"}
 {"controle": "en-tete-repete", "tableau": "p015-t302"}
 {"controle": "en-tete-repete", "tableau": "p016-t083"}
 {"controle": "en-tete-repete", "tableau": "p035-t479"}
@@ -76,6 +76,12 @@
 {"controle": "en-tete-repete", "tableau": "p273-t397"}
 {"controle": "en-tete-repete", "tableau": "p282-t588"}
 {"controle": "en-tete-repete", "tableau": "p283-t084"}
+{"controle": "hors-vocabulaire", "tableau": "p010-t229", "tag": "composante:mesures-ciblees-non-compensees-en-2015-et-2016-compensees-a-partir-de-2017"}
+{"controle": "hors-vocabulaire", "tableau": "p010-t229", "tag": "composante:mesures-ciblees-sur-certains-publics"}
+{"controle": "hors-vocabulaire", "tableau": "p010-t229", "tag": "composante:mesures-ciblees-sur-certains-publics-non-compensees-avant-2017"}
+{"controle": "hors-vocabulaire", "tableau": "p010-t229", "tag": "composante:mesures-ciblees-sur-certains-secteurs-economiques"}
+{"controle": "hors-vocabulaire", "tableau": "p010-t229", "tag": "composante:mesures-ciblees-sur-certains-secteurs-economiques-non-compensees-avant-2017"}
+{"controle": "hors-vocabulaire", "tableau": "p010-t229", "tag": "composante:mesures-ciblees-sur-certains-secteurs-geographiques"}
 {"controle": "nombres-isoles", "page": 101}
 {"controle": "nombres-isoles", "page": 147}
 {"controle": "nombres-isoles", "page": 162}

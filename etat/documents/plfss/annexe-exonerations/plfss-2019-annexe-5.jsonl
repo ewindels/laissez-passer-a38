@@ -55,8 +55,6 @@
 {"controle": "chevron-seul", "tableau": "p280-t482"}
 {"controle": "chevron-seul", "tableau": "p287-t402"}
 {"controle": "chevron-seul", "tableau": "p289-t559"}
-{"controle": "en-tete-repete", "tableau": "p011-t054"}
-{"controle": "en-tete-repete", "tableau": "p012-t071"}
 {"controle": "en-tete-repete", "tableau": "p012-t197"}
 {"controle": "en-tete-repete", "tableau": "p016-t054"}
 {"controle": "en-tete-repete", "tableau": "p016-t532"}
@@ -78,6 +76,15 @@
 {"controle": "en-tete-repete", "tableau": "p205-t150"}
 {"controle": "en-tete-repete", "tableau": "p223-t300"}
 {"controle": "en-tete-repete", "tableau": "p291-t325"}
+{"controle": "hors-vocabulaire", "tableau": "p011-t054", "tag": "composante:apprentissage-compense"}
+{"controle": "hors-vocabulaire", "tableau": "p011-t054", "tag": "composante:exoneration-patronale-secteur-public"}
+{"controle": "hors-vocabulaire", "tableau": "p011-t054", "tag": "composante:exoneration-salariale-secteur-prive"}
+{"controle": "hors-vocabulaire", "tableau": "p011-t054", "tag": "composante:hors-champs-robss-unedic-agirc-arrco-cnsa-fnal"}
+{"controle": "hors-vocabulaire", "tableau": "p011-t054", "tag": "composante:loi-1979"}
+{"controle": "hors-vocabulaire", "tableau": "p011-t054", "tag": "composante:loi-1987"}
+{"controle": "hors-vocabulaire", "tableau": "p011-t054", "tag": "composante:loi-1992"}
+{"controle": "hors-vocabulaire", "tableau": "p011-t054", "tag": "composante:part-hors-regime-obligatoire-de-base-de-la-securite-sociale"}
+{"controle": "hors-vocabulaire", "tableau": "p011-t054", "tag": "composante:part-regime-obligatoire-de-base-de-la-securite-sociale"}
 {"controle": "nombres-isoles", "page": 29}
 {"controle": "nombres-isoles", "page": 37}
 {"controle": "nombres-isoles", "page": 39}

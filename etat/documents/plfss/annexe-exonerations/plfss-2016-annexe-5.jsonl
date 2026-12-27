@@ -1,5 +1,6 @@
 {"controle": "cascade-de-niveaux", "tableau": "p042-t092"}
 {"controle": "cascade-de-niveaux", "tableau": "p051-t054"}
+{"controle": "cellules-indiscernables", "tableau": "p308-t098"}
 {"controle": "chevron-seul", "tableau": "p010-t054"}
 {"controle": "chevron-seul", "tableau": "p017-t091"}
 {"controle": "chevron-seul", "tableau": "p036-t070"}
@@ -69,8 +70,6 @@
 {"controle": "chevron-seul", "tableau": "p277-t118"}
 {"controle": "chevron-seul", "tableau": "p284-t104"}
 {"controle": "chevron-seul", "tableau": "p293-t209"}
-{"controle": "chevron-seul", "tableau": "p308-t098"}
-{"controle": "chevron-seul", "tableau": "p308-t543"}
 {"controle": "chevron-seul", "tableau": "p309-t086"}
 {"controle": "chevron-seul", "tableau": "p318-t098"}
 {"controle": "en-tete-repete", "tableau": "p034-t054"}
@@ -93,6 +92,15 @@
 {"controle": "en-tete-repete", "tableau": "p317-t098"}
 {"controle": "en-tete-repete", "tableau": "p318-t098"}
 {"controle": "en-tete-repete", "tableau": "p319-t087"}
+{"controle": "hors-vocabulaire", "tableau": "p010-t054", "tag": "composante:mesures-ciblees-sur-certains-publics"}
+{"controle": "hors-vocabulaire", "tableau": "p010-t054", "tag": "composante:mesures-ciblees-sur-certains-secteurs-economiques"}
+{"controle": "hors-vocabulaire", "tableau": "p010-t054", "tag": "composante:mesures-ciblees-sur-certains-secteurs-geographiques"}
+{"controle": "hors-vocabulaire", "tableau": "p308-t098", "tag": "composante:mesures-ciblees-sur-certains-publics"}
+{"controle": "hors-vocabulaire", "tableau": "p308-t098", "tag": "composante:mesures-ciblees-sur-certains-secteurs-economiques"}
+{"controle": "hors-vocabulaire", "tableau": "p308-t098", "tag": "composante:mesures-ciblees-sur-certains-secteurs-geographiques"}
+{"controle": "hors-vocabulaire", "tableau": "p308-t543", "tag": "composante:mesures-ciblees-sur-certains-publics"}
+{"controle": "hors-vocabulaire", "tableau": "p308-t543", "tag": "composante:mesures-ciblees-sur-certains-secteurs-economiques"}
+{"controle": "hors-vocabulaire", "tableau": "p308-t543", "tag": "composante:mesures-ciblees-sur-certains-secteurs-geographiques"}
 {"controle": "nombres-isoles", "page": 122}
 {"controle": "nombres-isoles", "page": 138}
 {"controle": "nombres-isoles", "page": 154}
