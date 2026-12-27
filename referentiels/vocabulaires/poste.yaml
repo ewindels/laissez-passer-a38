@@ -16,3 +16,31 @@ valeurs:
     nom: Acomptes contemporains
     motifs:
     - ^acomptes contemporains\b
+  decalage-comptable:
+    nom: Décalage comptable
+    motifs:
+    - ^decalage comptable\b
+  hors-prelevement-a-la-source:
+    nom: Hors prélèvement à la source
+    motifs:
+    - ^hors prelevement a la source\b
+  exercice-courant:
+    nom: Exercice courant
+    motifs:
+    - ^exercice courant\b
+  exercice-precedent:
+    nom: Exercice précédent
+    motifs:
+    - ^exercice precedent\b
+  exercice-anterieur:
+    nom: Exercice antérieur
+    motifs:
+    - ^exercices? anterieurs?\b
+  plus-values-immobilieres:
+    nom: Plus-values immobilières
+    motifs:
+    - ^plus values immobilieres\b
+  pfo-pfu:
+    nom: Prélèvement forfaitaire obligatoire et prélèvement forfaitaire unique (PFO/PFU)
+    motifs:
+    - ^pfo pfu\b
