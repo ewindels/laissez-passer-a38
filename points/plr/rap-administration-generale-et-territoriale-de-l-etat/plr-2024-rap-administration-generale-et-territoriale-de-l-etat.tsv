@@ -1,0 +1,132 @@
+tableau	rangee	colonne	valeur	facteur	tags
+p144-t254	*	*			budget:budget-general exercice:2024 mission:administration-generale-et-territoriale-de-l-etat programme:p216 unite:euro
+p144-t254	*	2			grandeur:ae titre:t2
+p144-t254	*	3			grandeur:ae titre:hors-t2
+p144-t254	*	4			grandeur:ae
+p144-t254	*	5			grandeur:cp titre:t2
+p144-t254	*	6			grandeur:cp titre:hors-t2
+p144-t254	*	7			grandeur:cp
+p144-t254	0	*			action:p216-01 etape:lfi
+p144-t254	1	*			action:p216-01 etape:execution
+p144-t254	2	*			action:p216-03 etape:lfi
+p144-t254	3	*			action:p216-03 etape:execution
+p144-t254	4	*			action:p216-04 etape:lfi
+p144-t254	5	*			action:p216-04 etape:execution
+p144-t254	6	*			action:p216-05 etape:lfi
+p144-t254	7	*			action:p216-05 etape:execution
+p144-t254	8	*			action:p216-06 etape:lfi
+p144-t254	9	*			action:p216-06 etape:execution
+p144-t254	10	*			action:p216-07 etape:lfi
+p144-t254	11	*			action:p216-07 etape:execution
+p144-t254	12	*			action:p216-08 etape:lfi
+p144-t254	13	*			action:p216-08 etape:execution
+p144-t254	14	*			action:p216-09 etape:lfi
+p144-t254	15	*			action:p216-09 etape:execution
+p144-t254	16	*			action:p216-10 etape:lfi
+p144-t254	17	*			action:p216-10 etape:execution
+p144-t254	18	*			action:p216-11 etape:lfi
+p144-t254	19	*			action:p216-11 etape:execution
+p144-t254	20	*			etape:lfi
+p144-t254	23	*			etape:execution
+p144-t254	0	2	686879197		
+p144-t254	0	3	69101620		
+p144-t254	0	4	757005417		fonds-de-concours:inclus
+p144-t254	0	5	686879197		
+p144-t254	0	6	68141099		
+p144-t254	0	7	756044896		fonds-de-concours:inclus
+p144-t254	1	2	658233011		
+p144-t254	1	3	57660534		
+p144-t254	1	4	715893546		
+p144-t254	1	5	658233011		
+p144-t254	1	6	57552981		
+p144-t254	1	7	715785993		
+p144-t254	2	3	338092038		
+p144-t254	2	4	347690898		fonds-de-concours:inclus
+p144-t254	2	6	300161748		
+p144-t254	2	7	309760608		fonds-de-concours:inclus
+p144-t254	3	3	252568904		
+p144-t254	3	4	252568904		
+p144-t254	3	6	257155216		
+p144-t254	3	7	257155216		
+p144-t254	4	3	83616729		
+p144-t254	4	4	85842812		fonds-de-concours:inclus
+p144-t254	4	6	84393256		
+p144-t254	4	7	86619339		fonds-de-concours:inclus
+p144-t254	5	2	46506		
+p144-t254	5	3	92690188		
+p144-t254	5	4	92736694		
+p144-t254	5	5	46506		
+p144-t254	5	6	92520714		
+p144-t254	5	7	92567219		
+p144-t254	6	3	1171361703		
+p144-t254	6	4	1171361703		fonds-de-concours:inclus
+p144-t254	6	6	321131698		
+p144-t254	6	7	321131698		fonds-de-concours:inclus
+p144-t254	7	3	979675350		
+p144-t254	7	4	979675350		
+p144-t254	7	6	281656173		
+p144-t254	7	7	281656173		
+p144-t254	8	3	91749174		
+p144-t254	8	4	91749174		fonds-de-concours:inclus
+p144-t254	8	6	91788177		
+p144-t254	8	7	91788177		fonds-de-concours:inclus
+p144-t254	9	2	215		
+p144-t254	9	3	126100692		
+p144-t254	9	4	126100907		
+p144-t254	9	5	215		
+p144-t254	9	6	125348961		
+p144-t254	9	7	125349177		
+p144-t254	10	3	2109848		
+p144-t254	10	4	2109848		fonds-de-concours:inclus
+p144-t254	10	6	2109848		
+p144-t254	10	7	2109848		fonds-de-concours:inclus
+p144-t254	11	3	1995431		
+p144-t254	11	4	1995431		
+p144-t254	11	6	1956937		
+p144-t254	11	7	1956937		
+p144-t254	12	2	43271153		
+p144-t254	12	4	43271153		fonds-de-concours:inclus
+p144-t254	12	5	43271153		
+p144-t254	12	7	43271153		fonds-de-concours:inclus
+p144-t254	13	2	41676745		
+p144-t254	13	3	1301		
+p144-t254	13	4	41678046		
+p144-t254	13	5	41676745		
+p144-t254	13	6	1301		
+p144-t254	13	7	41678046		
+p144-t254	14	2	131052268		
+p144-t254	14	4	131052268		fonds-de-concours:inclus
+p144-t254	14	5	131052268		
+p144-t254	14	7	131052268		fonds-de-concours:inclus
+p144-t254	15	2	134008930		
+p144-t254	15	4	134008930		
+p144-t254	15	5	134008930		
+p144-t254	15	7	134008930		
+p144-t254	16	3	62432810		
+p144-t254	16	4	62432810		fonds-de-concours:inclus
+p144-t254	16	6	62432810		
+p144-t254	16	7	62432810		fonds-de-concours:inclus
+p144-t254	17	3	46347025		
+p144-t254	17	4	46347025		
+p144-t254	17	6	46279993		
+p144-t254	17	7	46279993		
+p144-t254	18	3	24966969		
+p144-t254	18	4	24966969		fonds-de-concours:inclus
+p144-t254	18	6	24966969		
+p144-t254	18	7	24966969		fonds-de-concours:inclus
+p144-t254	19	3	2474967		
+p144-t254	19	4	2474967		
+p144-t254	19	6	16465040		
+p144-t254	19	7	16465040		
+p144-t254	20	2	861202618		
+p144-t254	20	3	1843430891		
+p144-t254	20	4	2704633509		
+p144-t254	20	5	861202618		
+p144-t254	20	6	955125605		
+p144-t254	20	7	1816328223		
+p144-t254	23	2	833965407		
+p144-t254	23	3	1559514392		
+p144-t254	23	4	2393479799		
+p144-t254	23	5	833965407		
+p144-t254	23	6	878937316		
+p144-t254	23	7	1712902724		

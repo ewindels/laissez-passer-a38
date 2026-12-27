@@ -1,5 +1,5 @@
 tableau	rangee	colonne	valeur	facteur	tags
-p024-t250	*	*			budget:budget-general mission:pensions unite:euro
+p024-t250	*	*			budget:comptes-speciaux mission:pensions unite:euro
 p024-t250	*	2			grandeur:ae
 p024-t250	*	5			grandeur:cp
 p024-t250	0	*			etape:lfi exercice:2023 maquette:2024 programme:p741
@@ -110,7 +110,7 @@ p024-t250	34	2	64359615631
 p024-t250	34	5	64359615631		
 p024-t250	35	2	67583738257		
 p024-t250	35	5	67583738257		
-p035-t265	*	*			budget:budget-general grandeur:ae mission:pensions programme:p741 unite:euro
+p035-t265	*	*			budget:comptes-speciaux grandeur:ae mission:pensions programme:p741 unite:euro
 p035-t265	*	2			titre:t2
 p035-t265	*	3			titre:t3
 p035-t265	*	4			titre:t6
@@ -154,7 +154,7 @@ p035-t265	7	2	64231092692
 p035-t265	7	3	350000		
 p035-t265	7	4	2900000		
 p035-t265	7	5	64234342692		
-p035-t444	*	*			budget:budget-general grandeur:cp mission:pensions programme:p741 unite:euro
+p035-t444	*	*			budget:comptes-speciaux grandeur:cp mission:pensions programme:p741 unite:euro
 p035-t444	*	2			titre:t2
 p035-t444	*	3			titre:t3
 p035-t444	*	4			titre:t6
@@ -198,7 +198,7 @@ p035-t444	7	2	64231092692
 p035-t444	7	3	350000		
 p035-t444	7	4	2900000		
 p035-t444	7	5	64234342692		
-p037-t261	*	*			budget:budget-general etape:plf exercice:2024 mission:pensions programme:p741 unite:euro
+p037-t261	*	*			budget:comptes-speciaux etape:plf exercice:2024 mission:pensions programme:p741 unite:euro
 p037-t261	*	1			grandeur:ae titre:t2
 p037-t261	*	2			grandeur:ae titre:hors-t2
 p037-t261	*	3			grandeur:ae
@@ -232,7 +232,7 @@ p037-t261	3	3	64234342692
 p037-t261	3	4	64231092692		
 p037-t261	3	5	3250000		
 p037-t261	3	6	64234342692		
-p050-t265	*	*			budget:budget-general grandeur:ae mission:pensions programme:p742 unite:euro
+p050-t265	*	*			budget:comptes-speciaux grandeur:ae mission:pensions programme:p742 unite:euro
 p050-t265	*	2			titre:t2
 p050-t265	*	3			titre:t3
 p050-t265	0	*			action:p742-01 etape:lfi exercice:2023 maquette:2024
@@ -275,7 +275,7 @@ p050-t265	8	4	2028565234
 p050-t265	9	2	2045324902		
 p050-t265	9	3	6858040		
 p050-t265	9	4	2052182942		
-p050-t465	*	*			budget:budget-general grandeur:cp mission:pensions programme:p742 unite:euro
+p050-t465	*	*			budget:comptes-speciaux grandeur:cp mission:pensions programme:p742 unite:euro
 p050-t465	*	2			titre:t2
 p050-t465	*	3			titre:t3
 p050-t465	0	*			action:p742-01 etape:lfi exercice:2023 maquette:2024
@@ -318,7 +318,7 @@ p050-t465	8	4	2028565234
 p050-t465	9	2	2045324902		
 p050-t465	9	3	6858040		
 p050-t465	9	4	2052182942		
-p052-t261	*	*			budget:budget-general etape:plf exercice:2024 mission:pensions programme:p742 unite:euro
+p052-t261	*	*			budget:comptes-speciaux etape:plf exercice:2024 mission:pensions programme:p742 unite:euro
 p052-t261	*	1			grandeur:ae titre:t2
 p052-t261	*	2			grandeur:ae titre:hors-t2
 p052-t261	*	3			grandeur:ae
@@ -359,7 +359,7 @@ p052-t261	4	3	2052182942
 p052-t261	4	4	2045324902		
 p052-t261	4	5	6858040		
 p052-t261	4	6	2052182942		
-p062-t265	*	*			budget:budget-general grandeur:ae mission:pensions programme:p743 unite:euro
+p062-t265	*	*			budget:comptes-speciaux grandeur:ae mission:pensions programme:p743 unite:euro
 p062-t265	*	2			titre:t2
 p062-t265	*	3			titre:t3
 p062-t265	*	4			titre:t6
@@ -443,7 +443,7 @@ p062-t265	15	2	16000000
 p062-t265	15	3	482000		
 p062-t265	15	4	1280730623		
 p062-t265	15	5	1297212623		
-p062-t530	*	*			budget:budget-general grandeur:cp mission:pensions programme:p743 unite:euro
+p062-t530	*	*			budget:comptes-speciaux grandeur:cp mission:pensions programme:p743 unite:euro
 p062-t530	*	2			titre:t2
 p062-t530	*	3			titre:t3
 p062-t530	*	4			titre:t6
@@ -527,7 +527,7 @@ p062-t530	15	2	16000000
 p062-t530	15	3	482000		
 p062-t530	15	4	1280730623		
 p062-t530	15	5	1297212623		
-p064-t261	*	*			budget:budget-general etape:plf exercice:2024 mission:pensions programme:p743 unite:euro
+p064-t261	*	*			budget:comptes-speciaux etape:plf exercice:2024 mission:pensions programme:p743 unite:euro
 p064-t261	*	1			grandeur:ae titre:t2
 p064-t261	*	2			grandeur:ae titre:hors-t2
 p064-t261	*	3			grandeur:ae

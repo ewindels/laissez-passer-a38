@@ -1,5 +1,5 @@
 tableau	rangee	colonne	valeur	facteur	tags
-p013-t249	*	*			budget:budget-general mission:prets-et-avances-a-des-particuliers-ou-a-des-organismes-prives unite:euro
+p013-t249	*	*			budget:comptes-speciaux mission:prets-et-avances-a-des-particuliers-ou-a-des-organismes-prives unite:euro
 p013-t249	*	1			etape:lfi exercice:2021 grandeur:ae maquette:2022
 p013-t249	*	2			etape:plf exercice:2022 grandeur:ae
 p013-t249	*	4			etape:lfi exercice:2021 grandeur:cp maquette:2022
@@ -83,24 +83,24 @@ p013-t249	15	1	275050000
 p013-t249	15	2	295050000		
 p013-t249	15	4	717050000		
 p013-t249	15	5	710050000		
-p014-t249	*	*			budget:budget-general mission:prets-et-avances-a-des-particuliers-ou-a-des-organismes-prives unite:euro
+p014-t249	*	*			budget:comptes-speciaux mission:prets-et-avances-a-des-particuliers-ou-a-des-organismes-prives unite:euro
 p014-t249	12	1	275050000		etape:lfi exercice:2021 grandeur:ae maquette:2022
 p014-t249	12	2	295050000		etape:plf exercice:2022 grandeur:ae
 p014-t249	12	4	717050000		etape:lfi exercice:2021 grandeur:cp maquette:2022
 p014-t249	12	5	710050000		etape:plf exercice:2022 grandeur:cp
-p017-t262	*	*			budget:budget-general etape:plf exercice:2022 grandeur:ae mission:prets-et-avances-a-des-particuliers-ou-a-des-organismes-prives programme:p861 titre:t7 unite:euro
+p017-t262	*	*			budget:comptes-speciaux etape:plf exercice:2022 grandeur:ae mission:prets-et-avances-a-des-particuliers-ou-a-des-organismes-prives programme:p861 titre:t7 unite:euro
 p017-t262	0	1	50000		action:p861-04
 p017-t262	1	1	50000		
-p017-t387	*	*			budget:budget-general etape:plf exercice:2022 grandeur:cp mission:prets-et-avances-a-des-particuliers-ou-a-des-organismes-prives programme:p861 titre:t7 unite:euro
+p017-t387	*	*			budget:comptes-speciaux etape:plf exercice:2022 grandeur:cp mission:prets-et-avances-a-des-particuliers-ou-a-des-organismes-prives programme:p861 titre:t7 unite:euro
 p017-t387	0	1	50000		action:p861-04
 p017-t387	1	1	50000		
-p018-t263	*	*			budget:budget-general etape:lfi exercice:2021 grandeur:ae maquette:2022 mission:prets-et-avances-a-des-particuliers-ou-a-des-organismes-prives programme:p861 titre:t7 unite:euro
+p018-t263	*	*			budget:comptes-speciaux etape:lfi exercice:2021 grandeur:ae maquette:2022 mission:prets-et-avances-a-des-particuliers-ou-a-des-organismes-prives programme:p861 titre:t7 unite:euro
 p018-t263	0	1	50000		action:p861-04
 p018-t263	1	1	50000		
-p018-t388	*	*			budget:budget-general etape:lfi exercice:2021 grandeur:cp maquette:2022 mission:prets-et-avances-a-des-particuliers-ou-a-des-organismes-prives programme:p861 titre:t7 unite:euro
+p018-t388	*	*			budget:comptes-speciaux etape:lfi exercice:2021 grandeur:cp maquette:2022 mission:prets-et-avances-a-des-particuliers-ou-a-des-organismes-prives programme:p861 titre:t7 unite:euro
 p018-t388	0	1	50000		action:p861-04
 p018-t388	1	1	50000		
-p020-t286	*	*			budget:budget-general etape:plf exercice:2022 mission:prets-et-avances-a-des-particuliers-ou-a-des-organismes-prives programme:p861 unite:euro
+p020-t286	*	*			budget:comptes-speciaux etape:plf exercice:2022 mission:prets-et-avances-a-des-particuliers-ou-a-des-organismes-prives programme:p861 unite:euro
 p020-t286	*	1			grandeur:ae titre:t2
 p020-t286	*	2			grandeur:ae titre:hors-t2
 p020-t286	*	3			grandeur:ae
@@ -120,21 +120,21 @@ p020-t286	1	3	50000
 p020-t286	1	4	0		
 p020-t286	1	5	50000		
 p020-t286	1	6	50000		
-p029-t262	*	*			budget:budget-general etape:plf exercice:2022 grandeur:ae mission:prets-et-avances-a-des-particuliers-ou-a-des-organismes-prives programme:p862 titre:t7 unite:euro
+p029-t262	*	*			budget:comptes-speciaux etape:plf exercice:2022 grandeur:ae mission:prets-et-avances-a-des-particuliers-ou-a-des-organismes-prives programme:p862 titre:t7 unite:euro
 p029-t262	0	1	75000000		action:p862-01
 p029-t262	1	1	0		action:p862-02
 p029-t262	2	1	75000000		
-p029-t392	*	*			budget:budget-general etape:plf exercice:2022 grandeur:cp mission:prets-et-avances-a-des-particuliers-ou-a-des-organismes-prives programme:p862 titre:t7 unite:euro
+p029-t392	*	*			budget:comptes-speciaux etape:plf exercice:2022 grandeur:cp mission:prets-et-avances-a-des-particuliers-ou-a-des-organismes-prives programme:p862 titre:t7 unite:euro
 p029-t392	0	1	75000000		action:p862-01
 p029-t392	1	1	0		action:p862-02
 p029-t392	2	1	75000000		
-p030-t263	*	*			budget:budget-general etape:lfi exercice:2021 grandeur:ae maquette:2022 mission:prets-et-avances-a-des-particuliers-ou-a-des-organismes-prives programme:p862 titre:t7 unite:euro
+p030-t263	*	*			budget:comptes-speciaux etape:lfi exercice:2021 grandeur:ae maquette:2022 mission:prets-et-avances-a-des-particuliers-ou-a-des-organismes-prives programme:p862 titre:t7 unite:euro
 p030-t263	0	1	75000000		action:p862-01
 p030-t263	1	1	75000000		
-p030-t380	*	*			budget:budget-general etape:lfi exercice:2021 grandeur:cp maquette:2022 mission:prets-et-avances-a-des-particuliers-ou-a-des-organismes-prives programme:p862 titre:t7 unite:euro
+p030-t380	*	*			budget:comptes-speciaux etape:lfi exercice:2021 grandeur:cp maquette:2022 mission:prets-et-avances-a-des-particuliers-ou-a-des-organismes-prives programme:p862 titre:t7 unite:euro
 p030-t380	0	1	75000000		action:p862-01
 p030-t380	1	1	75000000		
-p032-t286	*	*			budget:budget-general etape:plf exercice:2022 mission:prets-et-avances-a-des-particuliers-ou-a-des-organismes-prives programme:p862 unite:euro
+p032-t286	*	*			budget:comptes-speciaux etape:plf exercice:2022 mission:prets-et-avances-a-des-particuliers-ou-a-des-organismes-prives programme:p862 unite:euro
 p032-t286	*	1			grandeur:ae titre:t2
 p032-t286	*	2			grandeur:ae titre:hors-t2
 p032-t286	*	3			grandeur:ae
@@ -161,7 +161,7 @@ p032-t286	2	3	75000000
 p032-t286	2	4	0		
 p032-t286	2	5	75000000		
 p032-t286	2	6	75000000		
-p042-t286	*	*			budget:budget-general etape:plf exercice:2022 mission:prets-et-avances-a-des-particuliers-ou-a-des-organismes-prives programme:p868 unite:euro
+p042-t286	*	*			budget:comptes-speciaux etape:plf exercice:2022 mission:prets-et-avances-a-des-particuliers-ou-a-des-organismes-prives programme:p868 unite:euro
 p042-t286	*	1			grandeur:ae titre:t2
 p042-t286	*	2			grandeur:ae titre:hors-t2
 p042-t286	*	3			grandeur:ae
@@ -181,19 +181,19 @@ p042-t286	1	3	0
 p042-t286	1	4	0		
 p042-t286	1	5	0		
 p042-t286	1	6	0		
-p047-t262	*	*			budget:budget-general etape:plf exercice:2022 grandeur:ae mission:prets-et-avances-a-des-particuliers-ou-a-des-organismes-prives programme:p878 titre:t7 unite:euro
+p047-t262	*	*			budget:comptes-speciaux etape:plf exercice:2022 grandeur:ae mission:prets-et-avances-a-des-particuliers-ou-a-des-organismes-prives programme:p878 titre:t7 unite:euro
 p047-t262	0	1	220000000		action:p878-01
 p047-t262	1	1	220000000		
-p047-t379	*	*			budget:budget-general etape:plf exercice:2022 grandeur:cp mission:prets-et-avances-a-des-particuliers-ou-a-des-organismes-prives programme:p878 titre:t7 unite:euro
+p047-t379	*	*			budget:comptes-speciaux etape:plf exercice:2022 grandeur:cp mission:prets-et-avances-a-des-particuliers-ou-a-des-organismes-prives programme:p878 titre:t7 unite:euro
 p047-t379	0	1	220000000		action:p878-01
 p047-t379	1	1	220000000		
-p048-t263	*	*			budget:budget-general etape:lfi exercice:2021 grandeur:ae maquette:2022 mission:prets-et-avances-a-des-particuliers-ou-a-des-organismes-prives programme:p878 titre:t7 unite:euro
+p048-t263	*	*			budget:comptes-speciaux etape:lfi exercice:2021 grandeur:ae maquette:2022 mission:prets-et-avances-a-des-particuliers-ou-a-des-organismes-prives programme:p878 titre:t7 unite:euro
 p048-t263	0	1	200000000		action:p878-01
 p048-t263	1	1	200000000		
-p048-t380	*	*			budget:budget-general etape:lfi exercice:2021 grandeur:cp maquette:2022 mission:prets-et-avances-a-des-particuliers-ou-a-des-organismes-prives programme:p878 titre:t7 unite:euro
+p048-t380	*	*			budget:comptes-speciaux etape:lfi exercice:2021 grandeur:cp maquette:2022 mission:prets-et-avances-a-des-particuliers-ou-a-des-organismes-prives programme:p878 titre:t7 unite:euro
 p048-t380	0	1	200000000		action:p878-01
 p048-t380	1	1	200000000		
-p050-t286	*	*			budget:budget-general etape:plf exercice:2022 mission:prets-et-avances-a-des-particuliers-ou-a-des-organismes-prives programme:p878 unite:euro
+p050-t286	*	*			budget:comptes-speciaux etape:plf exercice:2022 mission:prets-et-avances-a-des-particuliers-ou-a-des-organismes-prives programme:p878 unite:euro
 p050-t286	*	1			grandeur:ae titre:t2
 p050-t286	*	2			grandeur:ae titre:hors-t2
 p050-t286	*	3			grandeur:ae
@@ -213,19 +213,19 @@ p050-t286	1	3	220000000
 p050-t286	1	4	0		
 p050-t286	1	5	220000000		
 p050-t286	1	6	220000000		
-p055-t262	*	*			budget:budget-general etape:plf exercice:2022 grandeur:ae mission:prets-et-avances-a-des-particuliers-ou-a-des-organismes-prives programme:p876 titre:t7 unite:euro
+p055-t262	*	*			budget:comptes-speciaux etape:plf exercice:2022 grandeur:ae mission:prets-et-avances-a-des-particuliers-ou-a-des-organismes-prives programme:p876 titre:t7 unite:euro
 p055-t262	0	1	0		action:p876-01
 p055-t262	1	1	0		
-p055-t387	*	*			budget:budget-general etape:plf exercice:2022 grandeur:cp mission:prets-et-avances-a-des-particuliers-ou-a-des-organismes-prives programme:p876 titre:t7 unite:euro
+p055-t387	*	*			budget:comptes-speciaux etape:plf exercice:2022 grandeur:cp mission:prets-et-avances-a-des-particuliers-ou-a-des-organismes-prives programme:p876 titre:t7 unite:euro
 p055-t387	0	1	32000000		action:p876-01
 p055-t387	1	1	32000000		
-p056-t263	*	*			budget:budget-general etape:lfi exercice:2021 grandeur:ae maquette:2022 mission:prets-et-avances-a-des-particuliers-ou-a-des-organismes-prives programme:p876 titre:t7 unite:euro
+p056-t263	*	*			budget:comptes-speciaux etape:lfi exercice:2021 grandeur:ae maquette:2022 mission:prets-et-avances-a-des-particuliers-ou-a-des-organismes-prives programme:p876 titre:t7 unite:euro
 p056-t263	0	1	0		action:p876-01
 p056-t263	1	1	0		
-p056-t388	*	*			budget:budget-general etape:lfi exercice:2021 grandeur:cp maquette:2022 mission:prets-et-avances-a-des-particuliers-ou-a-des-organismes-prives programme:p876 titre:t7 unite:euro
+p056-t388	*	*			budget:comptes-speciaux etape:lfi exercice:2021 grandeur:cp maquette:2022 mission:prets-et-avances-a-des-particuliers-ou-a-des-organismes-prives programme:p876 titre:t7 unite:euro
 p056-t388	0	1	26000000		action:p876-01
 p056-t388	1	1	26000000		
-p058-t286	*	*			budget:budget-general etape:plf exercice:2022 mission:prets-et-avances-a-des-particuliers-ou-a-des-organismes-prives programme:p876 unite:euro
+p058-t286	*	*			budget:comptes-speciaux etape:plf exercice:2022 mission:prets-et-avances-a-des-particuliers-ou-a-des-organismes-prives programme:p876 unite:euro
 p058-t286	*	1			grandeur:ae titre:t2
 p058-t286	*	2			grandeur:ae titre:hors-t2
 p058-t286	*	3			grandeur:ae
@@ -245,19 +245,19 @@ p058-t286	1	3	0
 p058-t286	1	4	0		
 p058-t286	1	5	32000000		
 p058-t286	1	6	32000000		
-p064-t262	*	*			budget:budget-general etape:plf exercice:2022 grandeur:ae mission:prets-et-avances-a-des-particuliers-ou-a-des-organismes-prives programme:p869 titre:t7 unite:euro
+p064-t262	*	*			budget:comptes-speciaux etape:plf exercice:2022 grandeur:ae mission:prets-et-avances-a-des-particuliers-ou-a-des-organismes-prives programme:p869 titre:t7 unite:euro
 p064-t262	0	1	0		action:p869-01
 p064-t262	1	1	0		
-p064-t387	*	*			budget:budget-general etape:plf exercice:2022 grandeur:cp mission:prets-et-avances-a-des-particuliers-ou-a-des-organismes-prives programme:p869 titre:t7 unite:euro
+p064-t387	*	*			budget:comptes-speciaux etape:plf exercice:2022 grandeur:cp mission:prets-et-avances-a-des-particuliers-ou-a-des-organismes-prives programme:p869 titre:t7 unite:euro
 p064-t387	0	1	383000000		action:p869-01
 p064-t387	1	1	383000000		
-p065-t263	*	*			budget:budget-general etape:lfi exercice:2021 grandeur:ae maquette:2022 mission:prets-et-avances-a-des-particuliers-ou-a-des-organismes-prives programme:p869 titre:t7 unite:euro
+p065-t263	*	*			budget:comptes-speciaux etape:lfi exercice:2021 grandeur:ae maquette:2022 mission:prets-et-avances-a-des-particuliers-ou-a-des-organismes-prives programme:p869 titre:t7 unite:euro
 p065-t263	0	1	0		action:p869-01
 p065-t263	1	1	0		
-p065-t388	*	*			budget:budget-general etape:lfi exercice:2021 grandeur:cp maquette:2022 mission:prets-et-avances-a-des-particuliers-ou-a-des-organismes-prives programme:p869 titre:t7 unite:euro
+p065-t388	*	*			budget:comptes-speciaux etape:lfi exercice:2021 grandeur:cp maquette:2022 mission:prets-et-avances-a-des-particuliers-ou-a-des-organismes-prives programme:p869 titre:t7 unite:euro
 p065-t388	0	1	416000000		action:p869-01
 p065-t388	1	1	416000000		
-p067-t286	*	*			budget:budget-general etape:plf exercice:2022 mission:prets-et-avances-a-des-particuliers-ou-a-des-organismes-prives programme:p869 unite:euro
+p067-t286	*	*			budget:comptes-speciaux etape:plf exercice:2022 mission:prets-et-avances-a-des-particuliers-ou-a-des-organismes-prives programme:p869 unite:euro
 p067-t286	*	1			grandeur:ae titre:t2
 p067-t286	*	2			grandeur:ae titre:hors-t2
 p067-t286	*	3			grandeur:ae
@@ -277,7 +277,7 @@ p067-t286	1	3	0
 p067-t286	1	4	0		
 p067-t286	1	5	383000000		
 p067-t286	1	6	383000000		
-p080-t286	*	*			budget:budget-general etape:plf exercice:2022 mission:prets-et-avances-a-des-particuliers-ou-a-des-organismes-prives programme:p877 unite:euro
+p080-t286	*	*			budget:comptes-speciaux etape:plf exercice:2022 mission:prets-et-avances-a-des-particuliers-ou-a-des-organismes-prives programme:p877 unite:euro
 p080-t286	*	1			grandeur:ae titre:t2
 p080-t286	*	2			grandeur:ae titre:hors-t2
 p080-t286	*	3			grandeur:ae

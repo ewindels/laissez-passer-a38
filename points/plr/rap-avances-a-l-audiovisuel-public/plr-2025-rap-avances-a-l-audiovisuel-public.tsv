@@ -1,0 +1,58 @@
+tableau	rangee	colonne	valeur	facteur	tags
+p144-t254	*	*			budget:comptes-speciaux exercice:2025 mission:avances-a-l-audiovisuel-public programme:p848 unite:euro
+p144-t254	*	2			grandeur:ae titre:t2
+p144-t254	*	3			grandeur:ae titre:hors-t2
+p144-t254	*	4			grandeur:ae
+p144-t254	*	5			grandeur:cp titre:t2
+p144-t254	*	6			grandeur:cp titre:hors-t2
+p144-t254	*	7			grandeur:cp
+p144-t254	0	*			action:p848-01 etape:lfi fonds-de-concours:inclus
+p144-t254	1	*			action:p848-01 etape:execution
+p144-t254	2	*			action:p848-02 etape:lfi fonds-de-concours:inclus
+p144-t254	3	*			action:p848-02 etape:execution
+p144-t254	4	*			action:p848-03 etape:lfi fonds-de-concours:inclus
+p144-t254	5	*			action:p848-03 etape:execution
+p144-t254	6	*			action:p848-04 etape:lfi fonds-de-concours:inclus
+p144-t254	7	*			action:p848-04 etape:execution
+p144-t254	8	*			action:p848-05 etape:lfi fonds-de-concours:inclus
+p144-t254	9	*			action:p848-05 etape:execution
+p144-t254	10	*			action:p848-06 etape:lfi fonds-de-concours:inclus
+p144-t254	11	*			action:p848-06 etape:execution
+p144-t254	12	*			etape:lfi
+p144-t254	15	*			etape:execution
+p144-t254	0	4	0		
+p144-t254	0	7	0		
+p144-t254	1	4	0		
+p144-t254	1	7	0		
+p144-t254	2	4	0		
+p144-t254	2	7	0		
+p144-t254	3	4	0		
+p144-t254	3	7	0		
+p144-t254	4	4	0		
+p144-t254	4	7	0		
+p144-t254	5	4	0		
+p144-t254	5	7	0		
+p144-t254	6	4	0		
+p144-t254	6	7	0		
+p144-t254	7	4	0		
+p144-t254	7	7	0		
+p144-t254	8	4	0		
+p144-t254	8	7	0		
+p144-t254	9	4	0		
+p144-t254	9	7	0		
+p144-t254	10	4	0		
+p144-t254	10	7	0		
+p144-t254	11	4	0		
+p144-t254	11	7	0		
+p144-t254	12	2	0		
+p144-t254	12	3	0		
+p144-t254	12	4	0		
+p144-t254	12	5	0		
+p144-t254	12	6	0		
+p144-t254	12	7	0		
+p144-t254	15	2	0		
+p144-t254	15	3	0		
+p144-t254	15	4	0		
+p144-t254	15	5	0		
+p144-t254	15	6	0		
+p144-t254	15	7	0		

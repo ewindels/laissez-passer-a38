@@ -1,0 +1,97 @@
+tableau	rangee	colonne	valeur	facteur	tags
+p092-t254	*	*			budget:budget-general exercice:2024 mission:aide-publique-au-developpement programme:p209 unite:euro
+p092-t254	*	2			grandeur:ae titre:t2
+p092-t254	*	3			grandeur:ae titre:hors-t2
+p092-t254	*	4			grandeur:ae
+p092-t254	*	5			grandeur:cp titre:t2
+p092-t254	*	6			grandeur:cp titre:hors-t2
+p092-t254	*	7			grandeur:cp
+p092-t254	0	*			action:p209-02 etape:lfi
+p092-t254	1	*			action:p209-02 etape:execution
+p092-t254	2	*			action:p209-05 etape:lfi
+p092-t254	3	*			action:p209-05 etape:execution
+p092-t254	4	*			action:p209-07 etape:lfi
+p092-t254	5	*			action:p209-07 etape:execution
+p092-t254	6	*			action:p209-08 etape:lfi
+p092-t254	7	*			action:p209-08 etape:execution
+p092-t254	8	*			etape:lfi
+p092-t254	11	*			etape:execution
+p092-t254	0	3	2191295264		
+p092-t254	0	4	2191295264		fonds-de-concours:inclus
+p092-t254	0	6	2184362511		
+p092-t254	0	7	2184362511		fonds-de-concours:inclus
+p092-t254	1	3	1695559233		
+p092-t254	1	4	1695559233		
+p092-t254	1	6	1602074134		
+p092-t254	1	7	1602074134		
+p092-t254	2	3	703639279		
+p092-t254	2	4	703639279		fonds-de-concours:inclus
+p092-t254	2	6	796097862		
+p092-t254	2	7	796097862		fonds-de-concours:inclus
+p092-t254	3	3	621263938		
+p092-t254	3	4	621263938		
+p092-t254	3	6	766148627		
+p092-t254	3	7	766148627		
+p092-t254	4	3	285003004		
+p092-t254	4	4	285003004		fonds-de-concours:inclus
+p092-t254	4	6	285003004		
+p092-t254	4	7	285003004		fonds-de-concours:inclus
+p092-t254	5	3	265294950		
+p092-t254	5	4	265294950		
+p092-t254	5	6	265294950		
+p092-t254	5	7	265294950		
+p092-t254	6	2	169447597		
+p092-t254	6	4	169447597		fonds-de-concours:inclus
+p092-t254	6	5	169447597		
+p092-t254	6	7	169447597		fonds-de-concours:inclus
+p092-t254	7	2	163395195		
+p092-t254	7	4	163395195		
+p092-t254	7	5	163395195		
+p092-t254	7	7	163395195		
+p092-t254	8	2	169447597		
+p092-t254	8	3	3179937547		
+p092-t254	8	4	3349385144		
+p092-t254	8	5	169447597		
+p092-t254	8	6	3265463377		
+p092-t254	8	7	3434910974		
+p092-t254	11	2	163395195		
+p092-t254	11	3	2582118121		
+p092-t254	11	4	2745513316		
+p092-t254	11	5	163395195		
+p092-t254	11	6	2633517711		
+p092-t254	11	7	2796912906		
+p166-t254	*	*			budget:budget-general exercice:2024 mission:aide-publique-au-developpement programme:p370 unite:euro
+p166-t254	*	2			grandeur:ae titre:t2
+p166-t254	*	3			grandeur:ae titre:hors-t2
+p166-t254	*	4			grandeur:ae
+p166-t254	*	5			grandeur:cp titre:t2
+p166-t254	*	6			grandeur:cp titre:hors-t2
+p166-t254	*	7			grandeur:cp
+p166-t254	0	*			action:p370-01 etape:lfi
+p166-t254	1	*			action:p370-01 etape:execution
+p166-t254	2	*			action:p370-02 etape:lfi fonds-de-concours:inclus
+p166-t254	3	*			action:p370-02 etape:execution
+p166-t254	4	*			etape:lfi
+p166-t254	7	*			etape:execution
+p166-t254	0	3	6100806		
+p166-t254	0	4	6100806		fonds-de-concours:inclus
+p166-t254	0	6	6100806		
+p166-t254	0	7	6100806		fonds-de-concours:inclus
+p166-t254	1	4	0		
+p166-t254	1	7	0		
+p166-t254	2	4	0		
+p166-t254	2	7	0		
+p166-t254	3	4	0		
+p166-t254	3	7	0		
+p166-t254	4	2	0		
+p166-t254	4	3	6100806		
+p166-t254	4	4	6100806		
+p166-t254	4	5	0		
+p166-t254	4	6	6100806		
+p166-t254	4	7	6100806		
+p166-t254	7	2	0		
+p166-t254	7	3	0		
+p166-t254	7	4	0		
+p166-t254	7	5	0		
+p166-t254	7	6	0		
+p166-t254	7	7	0		

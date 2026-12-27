@@ -1,0 +1,48 @@
+tableau	rangee	colonne	valeur	facteur	tags
+p019-t254	*	*			budget:comptes-speciaux exercice:2023 mission:avances-aux-collectivites-territoriales programme:p832 unite:euro
+p019-t254	*	2			grandeur:ae titre:t2
+p019-t254	*	3			grandeur:ae titre:hors-t2
+p019-t254	*	4			grandeur:ae
+p019-t254	*	5			grandeur:cp titre:t2
+p019-t254	*	6			grandeur:cp titre:hors-t2
+p019-t254	*	7			grandeur:cp
+p019-t254	0	*			action:p832-01 etape:lfi
+p019-t254	1	*			action:p832-01 etape:execution
+p019-t254	2	*			action:p832-02 etape:lfi fonds-de-concours:inclus
+p019-t254	3	*			action:p832-02 etape:execution
+p019-t254	4	*			action:p832-03 etape:lfi fonds-de-concours:inclus
+p019-t254	5	*			action:p832-03 etape:execution
+p019-t254	6	*			action:p832-04 etape:lfi fonds-de-concours:inclus
+p019-t254	7	*			action:p832-04 etape:execution
+p019-t254	8	*			etape:lfi
+p019-t254	11	*			etape:execution
+p019-t254	0	3	6000000		
+p019-t254	0	4	6000000		fonds-de-concours:inclus
+p019-t254	0	6	6000000		
+p019-t254	0	7	6000000		fonds-de-concours:inclus
+p019-t254	1	4	0		
+p019-t254	1	7	0		
+p019-t254	2	4	0		
+p019-t254	2	7	0		
+p019-t254	3	4	0		
+p019-t254	3	7	0		
+p019-t254	4	4	0		
+p019-t254	4	7	0		
+p019-t254	5	4	0		
+p019-t254	5	7	0		
+p019-t254	6	4	0		
+p019-t254	6	7	0		
+p019-t254	7	4	0		
+p019-t254	7	7	0		
+p019-t254	8	2	0		
+p019-t254	8	3	6000000		
+p019-t254	8	4	6000000		
+p019-t254	8	5	0		
+p019-t254	8	6	6000000		
+p019-t254	8	7	6000000		
+p019-t254	11	2	0		
+p019-t254	11	3	0		
+p019-t254	11	4	0		
+p019-t254	11	5	0		
+p019-t254	11	6	0		
+p019-t254	11	7	0		
