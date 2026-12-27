@@ -418,7 +418,7 @@ La colonne « ETPT » est renseignée de la façon suivante :
 | + | Consommation |  | 330 560 204 |  | 330 560 204 |
 | › 03 – Soutien à la cogénération(nouveau) | Prévision LFI y.c. FDC et ADP |  | 468 200 000 |  | 468 200 000 |
 | + | Consommation |  | 468 786 234 |  | 468 786 234 |
-| › 04 – Compensation carbone(nouveau) |  |  | 93 000 000 |  | 93 000 000 |
+| › 04 – Compensation carbone(nouveau) | Prévision LFI y.c. FDC et ADP |  | 93 000 000 |  | 93 000 000 |
 | › 05 – Frais de support(nouveau) | Prévision LFI y.c. FDC et ADP |  | 93 900 000 |  | 93 900 000 |
 | + | Consommation |  | 99 446 466 |  | 99 446 466 |
 | › 06 – Médiateur de l'énergie(nouveau) | Prévision LFI y.c. FDC et ADP |  | 5 700 000 |  | 5 700 000 |
@@ -451,7 +451,7 @@ La colonne « ETPT » est renseignée de la façon suivante :
 | + | Consommation | 607 904 957 | 594 283 681 | 607 904 957 | 594 283 681 |
 | 16 – Personnels oeuvrant pour les politiques du programme "Prévention des risques" | Prévision LFI y.c. FDC et ADP | 233 720 377 | 232 576 473 | 233 720 377 | 232 576 473 |
 | + | Consommation | 226 537 148 | 234 372 966 | 226 537 148 | 234 372 966 |
-| 18 – Personnels relevant de programmes d'autres ministères |  | 8 302 878 | 6 260 683 | 8 302 878 | 6 260 683 |
+| 18 – Personnels relevant de programmes d'autres ministères | Consommation | 8 302 878 | 6 260 683 | 8 302 878 | 6 260 683 |
 | 22 – Personnels transférés aux collectivités territoriales | Prévision LFI y.c. FDC et ADP | 173 546 998 | 85 146 273 | 173 546 998 | 85 146 273 |
 | + | Consommation | 89 044 963 | 49 984 669 | 89 044 963 | 49 984 669 |
 | 23 – Personnels oeuvrant pour les politiques des programmes "énergie, climat et après-mines" | Prévision LFI y.c. FDC et ADP | 55 732 443 | 54 848 052 | 55 732 443 | 54 848 052 |
@@ -17158,7 +17158,7 @@ Concernant le CAS « Transition énergétique », 82 % des charges 2016 ont ét�
 | + | Consommation 2016 | 2 787 110 | 327 773 094 | 330 560 204 |  |
 | 03 – Soutien à la cogénération(nouveau) | Prévision LFI 2016 |  | 468 200 000 | 468 200 000 | 468 200 000 |
 | + | Consommation 2016 |  | 468 786 234 | 468 786 234 |  |
-| 04 – Compensation carbone(nouveau) |  |  | 93 000 000 | 93 000 000 | 93 000 000 |
+| 04 – Compensation carbone(nouveau) | Prévision LFI 2016 |  | 93 000 000 | 93 000 000 | 93 000 000 |
 | 05 – Frais de support(nouveau) | Prévision LFI 2016 |  | 93 900 000 | 93 900 000 | 93 900 000 |
 | + | Consommation 2016 |  | 99 446 466 | 99 446 466 |  |
 | 06 – Médiateur de l'énergie(nouveau) | Prévision LFI 2016 | 5 700 000 |  | 5 700 000 | 5 700 000 |
@@ -17183,7 +17183,7 @@ Concernant le CAS « Transition énergétique », 82 % des charges 2016 ont ét�
 | + | Consommation 2016 | 2 787 110 | 327 773 094 | 330 560 204 |  |
 | 03 – Soutien à la cogénération(nouveau) | Prévision LFI 2016 |  | 468 200 000 | 468 200 000 | 468 200 000 |
 | + | Consommation 2016 |  | 468 786 234 | 468 786 234 |  |
-| 04 – Compensation carbone(nouveau) |  |  | 93 000 000 | 93 000 000 | 93 000 000 |
+| 04 – Compensation carbone(nouveau) | Prévision LFI 2016 |  | 93 000 000 | 93 000 000 | 93 000 000 |
 | 05 – Frais de support(nouveau) | Prévision LFI 2016 |  | 93 900 000 | 93 900 000 | 93 900 000 |
 | + | Consommation 2016 |  | 99 446 466 | 99 446 466 |  |
 | 06 – Médiateur de l'énergie(nouveau) | Prévision LFI 2016 | 5 700 000 |  | 5 700 000 | 5 700 000 |
@@ -17272,7 +17272,7 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 | + | Consommation |  | 330 560 204 | 330 560 204 |  | 330 560 204 | 330 560 204 |
 | 03 – Soutien à la cogénération(nouveau) | Prévision LFI |  | 468 200 000 | 468 200 000 |  | 468 200 000 | 468 200 000 |
 | + | Consommation |  | 468 786 234 | 468 786 234 |  | 468 786 234 | 468 786 234 |
-| 04 – Compensation carbone(nouveau) |  |  | 93 000 000 | 93 000 000 |  | 93 000 000 | 93 000 000 |
+| 04 – Compensation carbone(nouveau) | Prévision LFI |  | 93 000 000 | 93 000 000 |  | 93 000 000 | 93 000 000 |
 | 05 – Frais de support(nouveau) | Prévision LFI |  | 93 900 000 | 93 900 000 |  | 93 900 000 | 93 900 000 |
 | + | Consommation |  | 99 446 466 | 99 446 466 |  | 99 446 466 | 99 446 466 |
 | 06 – Médiateur de l'énergie(nouveau) | Prévision LFI |  | 5 700 000 | 5 700 000 |  | 5 700 000 | 5 700 000 |
@@ -18049,7 +18049,7 @@ L’enquête de recensement des bénéficiaires de l’obligation d’emploi de 
 | + | Consommation 2016 | 594 283 681 |  |  |  | 594 283 681 |  |
 | 16 – Personnels oeuvrant pour les politiques du programme "Prévention des risques" | Prévision LFI 2016 | 232 576 473 |  |  |  | 232 576 473 | 232 576 473 |
 | + | Consommation 2016 | 234 372 966 |  |  |  | 234 372 966 |  |
-| 18 – Personnels relevant de programmes d'autres ministères |  | 6 260 683 |  |  |  | 6 260 683 |  |
+| 18 – Personnels relevant de programmes d'autres ministères | Consommation 2016 | 6 260 683 |  |  |  | 6 260 683 |  |
 | 22 – Personnels transférés aux collectivités territoriales | Prévision LFI 2016 | 9 436 273 |  |  |  | 9 436 273 | 85 146 273 |
 | + | Consommation 2016 | 49 984 669 |  |  |  | 49 984 669 |  |
 | 23 – Personnels oeuvrant pour les politiques des programmes "énergie, climat et après-mines" | Prévision LFI 2016 | 54 848 052 |  |  |  | 54 848 052 | 54 848 052 |
@@ -18106,7 +18106,7 @@ L’enquête de recensement des bénéficiaires de l’obligation d’emploi de 
 | + | Consommation 2016 | 594 283 681 |  |  |  | 594 283 681 |  |
 | 16 – Personnels oeuvrant pour les politiques du programme "Prévention des risques" | Prévision LFI 2016 | 232 576 473 |  |  |  | 232 576 473 | 232 576 473 |
 | + | Consommation 2016 | 234 372 966 |  |  |  | 234 372 966 |  |
-| 18 – Personnels relevant de programmes d'autres ministères |  | 6 260 683 |  |  |  | 6 260 683 |  |
+| 18 – Personnels relevant de programmes d'autres ministères | Consommation 2016 | 6 260 683 |  |  |  | 6 260 683 |  |
 | 22 – Personnels transférés aux collectivités territoriales | Prévision LFI 2016 | 9 436 273 |  |  |  | 9 436 273 | 85 146 273 |
 | + | Consommation 2016 | 49 984 669 |  |  |  | 49 984 669 |  |
 | 23 – Personnels oeuvrant pour les politiques des programmes "énergie, climat et après-mines" | Prévision LFI 2016 | 54 848 052 |  |  |  | 54 848 052 | 54 848 052 |
@@ -18165,7 +18165,7 @@ L’enquête de recensement des bénéficiaires de l’obligation d’emploi de 
 | + | Consommation 2015 | 607 904 957 |  |  |  |  | 607 904 957 |
 | 16 – Personnels oeuvrant pour les politiques du programme "Prévention des risques" | Prévision LFI 2015 | 233 720 377 |  |  |  | 233 720 377 | 233 720 377 |
 | + | Consommation 2015 | 226 537 148 |  |  |  |  | 226 537 148 |
-| 18 – Personnels relevant de programmes d'autres ministères |  | 8 314 149 | -11 271 |  |  |  | 8 302 878 |
+| 18 – Personnels relevant de programmes d'autres ministères | Consommation 2015 | 8 314 149 | -11 271 |  |  |  | 8 302 878 |
 | 22 – Personnels transférés aux collectivités territoriales | Prévision LFI 2015 | 8 276 998 |  |  |  | 8 276 998 | 173 546 998 |
 | + | Consommation 2015 | 89 044 963 |  |  |  |  | 89 044 963 |
 | 23 – Personnels oeuvrant pour les politiques des programmes "énergie, climat et après-mines" | Prévision LFI 2015 | 55 732 443 |  |  |  | 55 732 443 | 55 732 443 |
@@ -18216,7 +18216,7 @@ L’enquête de recensement des bénéficiaires de l’obligation d’emploi de 
 | + | Consommation 2015 | 607 904 957 |  |  |  |  | 607 904 957 |
 | 16 – Personnels oeuvrant pour les politiques du programme "Prévention des risques" | Prévision LFI 2015 | 233 720 377 |  |  |  | 233 720 377 | 233 720 377 |
 | + | Consommation 2015 | 226 537 148 |  |  |  |  | 226 537 148 |
-| 18 – Personnels relevant de programmes d'autres ministères |  | 8 314 149 | -11 271 |  |  |  | 8 302 878 |
+| 18 – Personnels relevant de programmes d'autres ministères | Consommation 2015 | 8 314 149 | -11 271 |  |  |  | 8 302 878 |
 | 22 – Personnels transférés aux collectivités territoriales | Prévision LFI 2015 | 8 276 998 |  |  |  | 8 276 998 | 173 546 998 |
 | + | Consommation 2015 | 89 044 963 |  |  |  |  | 89 044 963 |
 | 23 – Personnels oeuvrant pour les politiques des programmes "énergie, climat et après-mines" | Prévision LFI 2015 | 55 732 443 |  |  |  | 55 732 443 | 55 732 443 |
@@ -18492,7 +18492,7 @@ DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (1)
 | + | Consommation | 594 283 681 | 0 | 594 283 681 | 594 283 681 | 0 | 594 283 681 |
 | 16 – Personnels oeuvrant pour les politiques du programme "Prévention des risques" | Prévision LFI | 232 576 473 | 0 | 232 576 473 | 232 576 473 | 0 | 232 576 473 |
 | + | Consommation | 234 372 966 | 0 | 234 372 966 | 234 372 966 | 0 | 234 372 966 |
-| 18 – Personnels relevant de programmes d'autres ministères |  | 6 260 683 | 0 | 6 260 683 | 6 260 683 | 0 | 6 260 683 |
+| 18 – Personnels relevant de programmes d'autres ministères | Consommation | 6 260 683 | 0 | 6 260 683 | 6 260 683 | 0 | 6 260 683 |
 | 22 – Personnels transférés aux collectivités territoriales | Prévision LFI | 9 436 273 | 0 | 85 146 273 | 9 436 273 | 0 | 85 146 273 |
 | + | Consommation | 49 984 669 | 0 | 49 984 669 | 49 984 669 | 0 | 49 984 669 |
 | 23 – Personnels oeuvrant pour les politiques des programmes "énergie, climat et après-mines" | Prévision LFI | 54 848 052 | 0 | 54 848 052 | 54 848 052 | 0 | 54 848 052 |

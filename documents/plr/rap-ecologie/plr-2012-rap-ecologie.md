@@ -360,10 +360,10 @@ La colonne « ETPT » est renseignée de la façon suivante :
 | + | Consommation | 338 678 315 | 325 281 903 | 339 658 485 | 326 308 040 |
 | 01 Urbanisme, aménagement et sites - planification | Prévision LFI y.c. FDC et ADP | 74 525 634 | 73 342 293 | 73 244 166 | 73 682 293 |
 | + | Consommation | 77 683 286 | 66 547 654 | 77 934 392 | 65 084 906 |
-| 02 Appui technique |  | 123 229 | -3 928 | 0 | 0 |
+| 02 Appui technique | Consommation | 123 229 | -3 928 | 0 | 0 |
 | 07 Gestion des milieux et biodiversité | Prévision LFI y.c. FDC et ADP | 280 013 789 | 286 143 276 | 278 065 711 | 272 802 141 |
 | + | Consommation | 260 871 800 | 242 879 228 | 261 724 093 | 254 892 716 |
-| 08 Fonds d’investissement pour la biodiversité et la restauration écologique (FIBRE) (nouveau) |  |  | 15 858 949 |  | 6 330 418 |
+| 08 Fonds d’investissement pour la biodiversité et la restauration écologique (FIBRE) (nouveau) | Consommation |  | 15 858 949 |  | 6 330 418 |
 | 159 Information géographique et cartographique | Prévision LFI y.c. FDC et ADP | 81 942 889 | 96 131 958 | 81 936 787 | 96 131 958 |
 | + | Consommation | 80 478 736 | 94 795 350 | 80 432 986 | 94 727 278 |
 | › 01 Production de l’information géographique | Prévision LFI y.c. FDC et ADP | 66 701 566 | 80 459 666 | 66 701 566 | 80 459 666 |
@@ -422,7 +422,7 @@ La colonne « ETPT » est renseignée de la façon suivante :
 | + | Consommation | 207 708 986 | 205 175 555 | 207 708 986 | 205 175 555 |
 | 16 Personnels oeuvrant pour les politiques du programme "Prévention des risques" | Prévision LFI y.c. FDC et ADP | 203 476 896 | 207 064 482 | 203 476 896 | 207 064 482 |
 | + | Consommation | 210 178 984 | 216 448 706 | 210 178 984 | 216 448 706 |
-| 18 Personnels relevant de programmes d’autres ministères |  | 35 630 511 | 11 136 141 | 35 630 511 | 11 136 141 |
+| 18 Personnels relevant de programmes d’autres ministères | Consommation | 35 630 511 | 11 136 141 | 35 630 511 | 11 136 141 |
 | 22 Personnels transférés aux collectivités territoriales | Prévision LFI y.c. FDC et ADP | 243 856 639 | 215 499 447 | 243 856 639 | 215 499 447 |
 | + | Consommation | 229 597 819 | 205 077 012 | 229 597 819 | 205 077 012 |
 | 23 Personnels oeuvrant pour les politiques des programmes "énergie, climat et après-mines" | Prévision LFI y.c. FDC et ADP | 54 991 487 | 52 248 943 | 54 991 487 | 52 248 943 |
@@ -8116,10 +8116,10 @@ Globalement, on observe pour 2012 une diminution des deux composantes coûts du 
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Urbanisme, aménagement et sites - planification | Prévision LFI 2012 | 23 962 044 | 3 000 000 | 46 191 769 |  | 73 153 813 | 73 342 293 |
 | + |  | Consommation 2012 | 23 533 099 | 52 376 | 42 962 179 | 0 | 66 547 654 |  |
-| 02 | Appui technique |  | -3 928 |  |  |  | -3 928 |  |
+| 02 | Appui technique | Consommation 2012 | -3 928 |  |  |  | -3 928 |  |
 | 07 | Gestion des milieux et biodiversité | Prévision LFI 2012 | 190 045 023 | 1 776 000 | 90 322 253 |  | 282 143 276 | 286 143 276 |
 | + |  | Consommation 2012 | 153 940 122 | 604 823 | 79 748 352 | 8 585 669 | 242 879 228 |  |
-| 08 | Fonds d’investissement pour la biodiversité et la restauration écologique (FIBRE) (nouveau) |  | 835 107 |  | 14 863 842 | 160 000 | 15 858 949 |  |
+| 08 | Fonds d’investissement pour la biodiversité et la restauration écologique (FIBRE) (nouveau) | Consommation 2012 | 835 107 |  | 14 863 842 | 160 000 | 15 858 949 |  |
 | Total des AE prévues en LFI |  |  | 214 007 067 | 4 776 000 | 136 514 022 |  | 355 297 089 | 359 485 569 |
 | Ouvertures par voie de FDC et ADP |  |  | \+5 364 044 |  |  |  | \+5 364 044 |  |
 | Ouvertures / annulations (hors FDC et ADP) |  |  | -7 655 114 |  |  |  | -7 655 114 |  |
@@ -8141,7 +8141,7 @@ Consommations sur le titre 1 : 262
 | 02 | Appui technique |  | 0 |  |  |  | 0 |  |
 | 07 | Gestion des milieux et biodiversité | Prévision LFI 2012 | 179 027 211 | 1 345 000 | 88 429 930 |  | 268 802 141 | 272 802 141 |
 | + |  | Consommation 2012 | 163 377 957 | 1 091 825 | 88 064 472 | 2 358 200 | 254 892 716 |  |
-| 08 | Fonds d’investissement pour la biodiversité et la restauration écologique (FIBRE) (nouveau) |  | 582 000 |  | 5 748 418 | 0 | 6 330 418 |  |
+| 08 | Fonds d’investissement pour la biodiversité et la restauration écologique (FIBRE) (nouveau) | Consommation 2012 | 582 000 |  | 5 748 418 | 0 | 6 330 418 |  |
 | Total des CP prévus en LFI |  |  | 203 119 255 | 4 345 000 | 132 681 699 | 850 000 | 340 995 954 | 346 484 434 |
 | Ouvertures par voie de FDC et ADP |  |  | \+6 264 044 |  |  |  | \+6 264 044 |  |
 | Ouvertures / annulations (hors FDC et ADP) |  |  | -18 596 694 |  |  |  | -18 596 694 |  |
@@ -8486,10 +8486,10 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX, PRISES EN CHARGE PAR L’ÉTA
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Urbanisme, aménagement et sites - planification | Prévision LFI |  | 73 153 813 | 73 342 293 |  | 72 193 813 | 73 682 293 |
 | + |  | Consommation |  | 66 547 654 | 66 547 654 |  | 65 084 906 | 65 084 906 |
-| 02 | Appui technique |  |  | -3 928 | -3 928 |  | 0 | 0 |
+| 02 | Appui technique | Consommation |  | -3 928 | -3 928 |  | 0 | 0 |
 | 07 | Gestion des milieux et biodiversité | Prévision LFI |  | 282 143 276 | 286 143 276 |  | 268 802 141 | 272 802 141 |
 | + |  | Consommation |  | 242 879 228 | 242 879 228 |  | 254 892 716 | 254 892 716 |
-| 08 | Fonds d’investissement pour la biodiversité et la restauration écologique (FIBRE) (nouveau) |  |  | 15 858 949 | 15 858 949 |  | 6 330 418 | 6 330 418 |
+| 08 | Fonds d’investissement pour la biodiversité et la restauration écologique (FIBRE) (nouveau) | Consommation |  | 15 858 949 | 15 858 949 |  | 6 330 418 | 6 330 418 |
 | Total des crédits prévus en LFI |  |  |  | 355 297 089 | 359 485 569 |  | 340 995 954 | 346 484 434 |
 | Ouvertures / annulations y.c. FDC et ADP |  |  | 0 | -2 291 070 | -2 291 070 | 0 | -12 332 650 | -12 332 650 |
 | Total des crédits ouverts |  |  | 0 | 353 006 019 | 353 006 019 | 0 | 328 663 304 | 328 663 304 |
@@ -18103,8 +18103,8 @@ En outre, dans un contexte de réformes de l’action publique, les deux minist�
 | 16 | Personnels oeuvrant pour les politiques du programme | 207 064 482 |  |  |  | 207 064 482 | 207 064 482 |
 | + |  | 216 448 706 |  |  |  | 216 448 706 |  |
 |  | "Prévention des risques" |  |  |  |  |  |  |
-| 18 | Personnels relevant de |  |  |  |  |  |  |
-|  | programmes d’autres ministères | 11 136 141 |  |  |  | 11 136 141 |  |
+| 18 | Personnels relevant de programmes d’autres ministères |  |  |  |  |  |  |
+| + |  | 11 136 141 |  |  |  | 11 136 141 |  |
 | 22 | Personnels transférés aux collectivités territoriales | 25 939 447 |  |  |  | 25 939 447 | 215 499 447 |
 | + |  | 205 077 012 |  |  |  | 205 077 012 |  |
 | 23 | Personnels oeuvrant pour les politiques des programmes | 52 248 943 |  |  |  | 52 248 943 | 52 248 943 |
@@ -18174,8 +18174,8 @@ En outre, dans un contexte de réformes de l’action publique, les deux minist�
 | 16 | Personnels oeuvrant pour les politiques du programme | 207 064 482 |  |  |  | 207 064 482 | 207 064 482 |
 | + |  | 216 448 706 |  |  |  | 216 448 706 |  |
 |  | "Prévention des risques" |  |  |  |  |  |  |
-| 18 | Personnels relevant de |  |  |  |  |  |  |
-|  | programmes d’autres ministères | 11 136 141 |  |  |  | 11 136 141 |  |
+| 18 | Personnels relevant de programmes d’autres ministères |  |  |  |  |  |  |
+| + |  | 11 136 141 |  |  |  | 11 136 141 |  |
 | 22 | Personnels transférés aux collectivités territoriales | 25 939 447 |  |  |  | 25 939 447 | 215 499 447 |
 | + |  | 205 077 012 |  |  |  | 205 077 012 |  |
 | 23 | Personnels oeuvrant pour les politiques des programmes | 52 248 943 |  |  |  | 52 248 943 | 52 248 943 |
@@ -18615,7 +18615,7 @@ DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT  (1)
 | + |  | Consommation | 205 175 555 | 0 | 205 175 555 | 205 175 555 | 0 | 205 175 555 |
 | 16 | Personnels oeuvrant pour les politiques du programme "Prévention des risques" | Prévision LFI | 207 064 482 | 0 | 207 064 482 | 207 064 482 | 0 | 207 064 482 |
 | + |  | Consommation | 216 448 706 | 0 | 216 448 706 | 216 448 706 | 0 | 216 448 706 |
-| 18 | Personnels relevant de programmes d’autres ministères |  | 11 136 141 | 0 | 11 136 141 | 11 136 141 | 0 | 11 136 141 |
+| 18 | Personnels relevant de programmes d’autres ministères | Consommation | 11 136 141 | 0 | 11 136 141 | 11 136 141 | 0 | 11 136 141 |
 | 22 | Personnels transférés aux collectivités territoriales | Prévision LFI | 25 939 447 | 0 | 215 499 447 | 25 939 447 | 0 | 215 499 447 |
 | + |  | Consommation | 205 077 012 | 0 | 205 077 012 | 205 077 012 | 0 | 205 077 012 |
 | 23 | Personnels oeuvrant pour les politiques des programmes "énergie, climat et après-mines" | Prévision LFI | 52 248 943 | 0 | 52 248 943 | 52 248 943 | 0 | 52 248 943 |

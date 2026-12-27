@@ -348,9 +348,9 @@ RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 | + | Consommation | 38 121 323 | 38 481 732 | 37 258 468 | 37 585 907 |
 | › 07 Fonds social européen - Assistance technique | Prévision LFI y.c. FDC et ADP | 25 200 000 | 17 000 000 | 25 200 000 | 17 000 000 |
 | + | Consommation | 11 304 755 | 9 155 583 | 7 375 023 | 9 640 547 |
-| 330 Investissements dans la formation en alternance (nouveau) |  |  | 500 000 000 |  | 500 000 000 |
+| 330 Investissements dans la formation en alternance (nouveau) | Consommation |  | 500 000 000 |  | 500 000 000 |
 | › 01 Modernisation de l’appareil de formation en alternance (nouveau) |  |  | 250 000 000 |  | 250 000 000 |
-| › 02 Création ou consolidation de solutions d’hébergement (nouveau) |  |  | 250 000 000 |  | 250 000 000 |
+| › 02 Création ou consolidation de solutions d’hébergement (nouveau) | Consommation |  | 250 000 000 |  | 250 000 000 |
 <!-- /tableau -->
 
 <!-- p. 18 -->
@@ -396,7 +396,7 @@ RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 | + | Consommation | 14 050 365 | 4 078 206 | 14 784 078 | 8 359 790 |
 | Titre 6. Dépenses d’intervention | Prévision LFI y.c. FDC et ADP | 4 000 000 | 10 004 500 | 4 000 000 | 10 004 500 |
 | + | Consommation | 14 605 742 | 15 806 375 | 16 888 556 | 19 231 576 |
-| 330 / Investissements dans la formation en alternance (nouveau) |  |  | 500 000 000 |  | 500 000 000 |
+| 330 / Investissements dans la formation en alternance (nouveau) | Consommation |  | 500 000 000 |  | 500 000 000 |
 | › Titre 3. Dépenses de fonctionnement |  |  | 7 500 000 |  | 7 500 000 |
 | › Titre 7. Dépenses d’opérations financières |  |  | 492 500 000 |  | 492 500 000 |
 | Total des crédits prévus |  | 12 109 200 475 | 11 426 094 981 | 12 195 561 835 | 11 478 594 761 |

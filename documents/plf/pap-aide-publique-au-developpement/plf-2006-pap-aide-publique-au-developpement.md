@@ -209,12 +209,9 @@ Autorisations d’engagement
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Titre 7 › Dépenses d’o érations p financières | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Aide économique et financière |  |  |  |  |  |
-|  | multilatérale |  | 1.127.626.913 | 0 | 1.127.626.913 |  |
-| › 02 | Aide économique et financière |  |  |  |  |  |
-|  | bilatérale | 30.850.000 | 1.740.000.000 |  | 1.770.850.000 |  |
-| › 03 | Traitement de la dette des pays |  |  |  |  |  |
-|  | pauvres |  | 236.200.000 |  | 236.200.000 |  |
+| 01 | Aide économique et financière multilatérale |  | 1.127.626.913 | 0 | 1.127.626.913 |  |
+| › 02 | Aide économique et financière bilatérale | 30.850.000 | 1.740.000.000 |  | 1.770.850.000 |  |
+| › 03 | Traitement de la dette des pays pauvres |  | 236.200.000 |  | 236.200.000 |  |
 | Totaux |  | 30.850.000 | 3.103.826.913 | 0 | 3.134.676.913 |  |
 <!-- /tableau -->
 
@@ -225,12 +222,9 @@ Crédits de paiement
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Titre 7 › Dépenses d’o érations p financières | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Aide économique et financière |  |  |  |  |  |
-|  | multilatérale |  | 606.828.377 | 5.532.500 | 612.360.877 |  |
-| › 02 | Aide économique et financière |  |  |  |  |  |
-|  | bilatérale | 30.650.000 | 152.200.000 |  | 182.850.000 |  |
-| › 03 | Traitement de la dette des pays |  |  |  |  |  |
-|  | pauvres |  | 171.200.000 |  | 171.200.000 |  |
+| 01 | Aide économique et financière multilatérale |  | 606.828.377 | 5.532.500 | 612.360.877 |  |
+| › 02 | Aide économique et financière bilatérale | 30.650.000 | 152.200.000 |  | 182.850.000 |  |
+| › 03 | Traitement de la dette des pays pauvres |  | 171.200.000 |  | 171.200.000 |  |
 | Totaux |  | 30.650.000 | 930.228.377 | 5.532.500 | 966.410.877 |  |
 <!-- /tableau -->
 
@@ -247,12 +241,9 @@ Autorisations d’engagement
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Titre 7 › Dépenses d’o érations p financières | Total pour 2005 | Prévisions de fonds de concours 2005 |
 | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Aide économique et financière |  |  |  |  |  |
-|  | multilatérale |  | 231.960.000 | 0 | 231.960.000 |  |
-| › 02 | Aide économique et financière |  |  |  |  |  |
-|  | bilatérale | 30.990.000 | 133.800.000 |  | 164.790.000 |  |
-| › 03 | Traitement de la dette des pays |  |  |  |  |  |
-|  | pauvres |  | 181.040.000 |  | 181.040.000 |  |
+| 01 | Aide économique et financière multilatérale |  | 231.960.000 | 0 | 231.960.000 |  |
+| › 02 | Aide économique et financière bilatérale | 30.990.000 | 133.800.000 |  | 164.790.000 |  |
+| › 03 | Traitement de la dette des pays pauvres |  | 181.040.000 |  | 181.040.000 |  |
 | Totaux |  | 30.990.000 | 546.800.000 | 0 | 577.790.000 |  |
 <!-- /tableau -->
 
@@ -263,12 +254,9 @@ Crédits de paiement
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Titre 7 › Dépenses d’o érations p financières | Total pour 2005 | Prévisions de fonds de concours 2005 |
 | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Aide économique et financière |  |  |  |  |  |
-|  | multilatérale |  | 498.095.000 | 27.800.000 | 525.895.000 |  |
-| › 02 | Aide économique et financière |  |  |  |  |  |
-|  | bilatérale | 30.990.000 | 148.840.000 |  | 179.830.000 |  |
-| › 03 | Traitement de la dette des pays |  |  |  |  |  |
-|  | pauvres |  | 181.040.000 |  | 181.040.000 |  |
+| 01 | Aide économique et financière multilatérale |  | 498.095.000 | 27.800.000 | 525.895.000 |  |
+| › 02 | Aide économique et financière bilatérale | 30.990.000 | 148.840.000 |  | 179.830.000 |  |
+| › 03 | Traitement de la dette des pays pauvres |  | 181.040.000 |  | 181.040.000 |  |
 | Totaux |  | 30.990.000 | 827.975.000 | 27.800.000 | 886.765.000 |  |
 <!-- /tableau -->
 
@@ -1428,18 +1416,12 @@ Autorisations d’engagement
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Animation et coordination de l’aide au |  |  |  |  |  |  |
-|  | développement | 28.979.632 | 5.478.000 |  | 1.260.000 | 35.717.632 |  |
-| › 02 | Affirmation de la dimension culturelle |  |  |  |  |  |  |
-|  | du développement | 60.720.030 | 33.258.000 | 2.000.000 | 103.193.000 | 199.171.030 | 165.600 |
-| › 03 | Promotion de l’enseignement supérieur et recherche au service du |  |  |  |  |  |  |
-|  | développement | 26.761.791 | 8.153.000 |  | 106.090.000 | 141.004.791 |  |
-| › 04 | Aide en faveur du développement durable et lutte contre la pauvreté et |  |  |  |  |  |  |
-|  | les inégalités | 81.444.680 | 5.224.000 |  | 585.762.000 | 672.430.680 |  |
-| › 05 | Participation aux débats sur les enjeux globaux et aux dispositifs multilatéraux |  |  |  |  |  |  |
-|  | d’aide publique au développement | 3.536.474 |  |  | 1.073.231.000 | 1.076.767.474 |  |
-| › 06 | Aide aux populations touchées par les |  |  |  |  |  |  |
-|  | crises | 1.110.671 |  |  | 49.734.000 | 50.844.671 |  |
+| 01 | Animation et coordination de l’aide au développement | 28.979.632 | 5.478.000 |  | 1.260.000 | 35.717.632 |  |
+| › 02 | Affirmation de la dimension culturelle du développement | 60.720.030 | 33.258.000 | 2.000.000 | 103.193.000 | 199.171.030 | 165.600 |
+| › 03 | Promotion de l’enseignement supérieur et recherche au service du développement | 26.761.791 | 8.153.000 |  | 106.090.000 | 141.004.791 |  |
+| › 04 | Aide en faveur du développement durable et lutte contre la pauvreté et les inégalités | 81.444.680 | 5.224.000 |  | 585.762.000 | 672.430.680 |  |
+| › 05 | Participation aux débats sur les enjeux globaux et aux dispositifs multilatéraux d’aide publique au développement | 3.536.474 |  |  | 1.073.231.000 | 1.076.767.474 |  |
+| › 06 | Aide aux populations touchées par les crises | 1.110.671 |  |  | 49.734.000 | 50.844.671 |  |
 | Totaux |  | 202.553.278 | 52.113.000 | 2.000.000 | 1.919.270.000 | 2.175.936.278 | 165.600 |
 <!-- /tableau -->
 
@@ -1450,18 +1432,12 @@ Crédits de paiement
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Animation et coordination de l’aide au |  |  |  |  |  |  |
-|  | développement | 28.979.632 | 5.478.000 |  | 1.260.000 | 35.717.632 |  |
-| › 02 | Affirmation de la dimension culturelle |  |  |  |  |  |  |
-|  | du développement | 60.720.030 | 33.258.000 | 950.000 | 103.820.000 | 198.748.030 | 165.600 |
-| › 03 | Promotion de l’enseignement supérieur et recherche au service du |  |  |  |  |  |  |
-|  | développement | 26.761.791 | 8.153.000 |  | 111.379.000 | 146.293.791 |  |
-| › 04 | Aide en faveur du développement durable et lutte contre la pauvreté et |  |  |  |  |  |  |
-|  | les inégalités | 81.444.680 | 5.224.000 |  | 443.270.000 | 529.938.680 |  |
-| › 05 | Participation aux débats sur les enjeux globaux et aux dispositifs multilatéraux |  |  |  |  |  |  |
-|  | d’aide publique au développement | 3.536.474 |  |  | 1.073.507.000 | 1.077.043.474 |  |
-| › 06 | Aide aux populations touchées par les |  |  |  |  |  |  |
-|  | crises | 1.110.671 |  |  | 58.734.000 | 59.844.671 |  |
+| 01 | Animation et coordination de l’aide au développement | 28.979.632 | 5.478.000 |  | 1.260.000 | 35.717.632 |  |
+| › 02 | Affirmation de la dimension culturelle du développement | 60.720.030 | 33.258.000 | 950.000 | 103.820.000 | 198.748.030 | 165.600 |
+| › 03 | Promotion de l’enseignement supérieur et recherche au service du développement | 26.761.791 | 8.153.000 |  | 111.379.000 | 146.293.791 |  |
+| › 04 | Aide en faveur du développement durable et lutte contre la pauvreté et les inégalités | 81.444.680 | 5.224.000 |  | 443.270.000 | 529.938.680 |  |
+| › 05 | Participation aux débats sur les enjeux globaux et aux dispositifs multilatéraux d’aide publique au développement | 3.536.474 |  |  | 1.073.507.000 | 1.077.043.474 |  |
+| › 06 | Aide aux populations touchées par les crises | 1.110.671 |  |  | 58.734.000 | 59.844.671 |  |
 | Totaux |  | 202.553.278 | 52.113.000 | 950.000 | 1.791.970.000 | 2.047.586.278 | 165.600 |
 <!-- /tableau -->
 
@@ -1478,18 +1454,12 @@ Autorisations d’engagement
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2005 | Prévisions de fonds de concours 2005 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Animation et coordination de l’aide au |  |  |  |  |  |  |
-|  | développement | 67.183.947 | 4.674.542 |  | 1.260.360 | 73.118.849 |  |
-| › 02 | Affirmation de la dimension culturelle |  |  |  |  |  |  |
-|  | du développement | 42.026.155 | 34.366.051 | 1.474.000 | 96.740.617 | 174.606.823 |  |
-| › 03 | Promotion de l’enseignement supérieur et recherche au service du |  |  |  |  |  |  |
-|  | développement | 72.124.142 | 8.934.936 |  | 101.670.454 | 182.729.532 |  |
-| › 04 | Aide en faveur du développement durable et lutte contre la pauvreté et |  |  |  |  |  |  |
-|  | les inégalités | 109.945.803 | 5.523.970 |  | 474.541.217 | 590.010.990 |  |
-| › 05 | Participation aux débats sur les enjeux globaux et aux dispositifs multilatéraux |  |  |  |  |  |  |
-|  | d’aide publique au développement | 744.927 | 193.000 |  | 249.991.704 | 250.929.631 |  |
-| › 06 | Aide aux populations touchées par les |  |  |  |  |  |  |
-|  | crises | 837.374 |  |  | 63.276.725 | 64.114.099 |  |
+| 01 | Animation et coordination de l’aide au développement | 67.183.947 | 4.674.542 |  | 1.260.360 | 73.118.849 |  |
+| › 02 | Affirmation de la dimension culturelle du développement | 42.026.155 | 34.366.051 | 1.474.000 | 96.740.617 | 174.606.823 |  |
+| › 03 | Promotion de l’enseignement supérieur et recherche au service du développement | 72.124.142 | 8.934.936 |  | 101.670.454 | 182.729.532 |  |
+| › 04 | Aide en faveur du développement durable et lutte contre la pauvreté et les inégalités | 109.945.803 | 5.523.970 |  | 474.541.217 | 590.010.990 |  |
+| › 05 | Participation aux débats sur les enjeux globaux et aux dispositifs multilatéraux d’aide publique au développement | 744.927 | 193.000 |  | 249.991.704 | 250.929.631 |  |
+| › 06 | Aide aux populations touchées par les crises | 837.374 |  |  | 63.276.725 | 64.114.099 |  |
 | Totaux |  | 292.862.348 | 53.692.499 | 1.474.000 | 987.481.077 | 1.335.509.924 |  |
 <!-- /tableau -->
 
@@ -1500,18 +1470,12 @@ Crédits de paiement
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2005 | Prévisions de fonds de concours 2005 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Animation et coordination de l’aide au |  |  |  |  |  |  |
-|  | développement | 67.183.947 | 4.674.542 |  | 1.260.360 | 73.118.849 |  |
-| › 02 | Affirmation de la dimension culturelle |  |  |  |  |  |  |
-|  | du développement | 42.026.155 | 33.663.751 | 1.000.000 | 108.448.617 | 185.138.523 |  |
-| › 03 | Promotion de l’enseignement supérieur et recherche au service du |  |  |  |  |  |  |
-|  | développement | 72.124.142 | 8.934.936 |  | 116.062.854 | 197.121.932 |  |
-| › 04 | Aide en faveur du développement durable et lutte contre la pauvreté et |  |  |  |  |  |  |
-|  | les inégalités | 109.945.803 | 5.523.970 |  | 468.199.487 | 583.669.260 |  |
-| › 05 | Participation aux débats sur les enjeux globaux et aux dispositifs multilatéraux |  |  |  |  |  |  |
-|  | d’aide publique au développement | 744.927 | 193.000 |  | 877.991.704 | 878.929.631 |  |
-| › 06 | Aide aux populations touchées par les |  |  |  |  |  |  |
-|  | crises | 837.374 |  |  | 53.276.725 | 54.114.099 |  |
+| 01 | Animation et coordination de l’aide au développement | 67.183.947 | 4.674.542 |  | 1.260.360 | 73.118.849 |  |
+| › 02 | Affirmation de la dimension culturelle du développement | 42.026.155 | 33.663.751 | 1.000.000 | 108.448.617 | 185.138.523 |  |
+| › 03 | Promotion de l’enseignement supérieur et recherche au service du développement | 72.124.142 | 8.934.936 |  | 116.062.854 | 197.121.932 |  |
+| › 04 | Aide en faveur du développement durable et lutte contre la pauvreté et les inégalités | 109.945.803 | 5.523.970 |  | 468.199.487 | 583.669.260 |  |
+| › 05 | Participation aux débats sur les enjeux globaux et aux dispositifs multilatéraux d’aide publique au développement | 744.927 | 193.000 |  | 877.991.704 | 878.929.631 |  |
+| › 06 | Aide aux populations touchées par les crises | 837.374 |  |  | 53.276.725 | 54.114.099 |  |
 | Totaux |  | 292.862.348 | 52.990.199 | 1.000.000 | 1.625.239.747 | 1.972.092.294 |  |
 <!-- /tableau -->
 

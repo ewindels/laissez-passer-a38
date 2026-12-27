@@ -264,14 +264,11 @@ Autorisations d’engagement
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Traitement et jugement des |  |  |  |  |  |  |
-|  | contentieux civils | 641.926.571 | 63.014.893 |  | 2.031.081 | 706.972.545 | 120.000 |
-| 02 | Conduite de la politique pénale et |  |  |  |  |  |  |
-|  | jugement des affaires pénales | 726.670.829 | 251.745.633 |  |  | 978.416.462 | 40.000 |
+| 01 | Traitement et jugement des contentieux civils | 641.926.571 | 63.014.893 |  | 2.031.081 | 706.972.545 | 120.000 |
+| 02 | Conduite de la politique pénale et jugement des affaires pénales | 726.670.829 | 251.745.633 |  |  | 978.416.462 | 40.000 |
 | 03 | Cassation | 37.144.251 | 7.751.368 |  |  | 44.895.619 | 350.000 |
 | 04 | Conseil supérieur de la magistrature | 1.780.557 | 348.900 |  |  | 2.129.457 |  |
-| 05 | Enregistrement des décisions |  |  |  |  |  |  |
-|  | judiciaires | 10.425.023 | 1.563.103 |  |  | 11.988.126 |  |
+| 05 | Enregistrement des décisions judiciaires | 10.425.023 | 1.563.103 |  |  | 11.988.126 |  |
 | 06 | Soutien | 237.611.769 | 314.381.172 | 306.040.000 | 4.029.297 | 862.062.238 |  |
 | 07 | Formation | 8.924.717 | 56.120.165 |  |  | 65.044.882 |  |
 | Totaux |  | 1.664.483.717 | 694.925.234 | 306.040.000 | 6.060.378 | 2.671.509.329 | 510.000 |
@@ -284,14 +281,11 @@ Crédits de paiement
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Traitement et jugement des |  |  |  |  |  |  |
-|  | contentieux civils | 641.926.571 | 63.014.893 |  | 2.031.081 | 706.972.545 | 120.000 |
-| 02 | Conduite de la politique pénale et |  |  |  |  |  |  |
-|  | jugement des affaires pénales | 726.670.829 | 251.745.633 |  |  | 978.416.462 | 40.000 |
+| 01 | Traitement et jugement des contentieux civils | 641.926.571 | 63.014.893 |  | 2.031.081 | 706.972.545 | 120.000 |
+| 02 | Conduite de la politique pénale et jugement des affaires pénales | 726.670.829 | 251.745.633 |  |  | 978.416.462 | 40.000 |
 | 03 | Cassation | 37.144.251 | 7.751.368 |  |  | 44.895.619 | 350.000 |
 | 04 | Conseil supérieur de la magistrature | 1.780.557 | 348.900 |  |  | 2.129.457 |  |
-| 05 | Enregistrement des décisions |  |  |  |  |  |  |
-|  | judiciaires | 10.425.023 | 1.563.103 |  |  | 11.988.126 |  |
+| 05 | Enregistrement des décisions judiciaires | 10.425.023 | 1.563.103 |  |  | 11.988.126 |  |
 | 06 | Soutien | 237.611.769 | 314.381.172 | 110.800.000 | 4.029.297 | 666.822.238 |  |
 | 07 | Formation | 8.924.717 | 56.120.165 |  |  | 65.044.882 |  |
 | Totaux |  | 1.664.483.717 | 694.925.234 | 110.800.000 | 6.060.378 | 2.476.269.329 | 510.000 |
@@ -2126,11 +2120,9 @@ Autorisations d’engagement
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Garde et contrôle des personnes |  |  |  |  |  |  |
-|  | placées sous main de justice | 956.510.436 | 606.088.031 | 356.977.475 | 6.000.000 | 1.925.575.942 |  |
+| 01 | Garde et contrôle des personnes placées sous main de justice | 956.510.436 | 606.088.031 | 356.977.475 | 6.000.000 | 1.925.575.942 |  |
 | 02 | Accueil des personnes en détention | 156.809.948 | 349.377.568 | 1.471.358 | 1.802.412 | 509.461.286 |  |
-| 03 | Accompagnement et réinsertion des personnes placées sous main de |  |  |  |  |  |  |
-|  | justice | 163.534.602 | 41.456.131 | 3.121.528 | 32.510.607 | 240.622.868 |  |
+| 03 | Accompagnement et réinsertion des personnes placées sous main de justice | 163.534.602 | 41.456.131 | 3.121.528 | 32.510.607 | 240.622.868 |  |
 | 04 | Soutien | 71.322.462 | 25.545.387 | 7.578.535 | 0 | 104.446.384 |  |
 | 05 | Formation (ENAP) | 8.721.251 | 32.473.818 | 1.844.712 | 0 | 43.039.781 |  |
 | Totaux |  | 1.356.898.699 | 1.054.940.935 | 370.993.608 | 40.313.019 | 2.823.146.261 |  |
@@ -2143,11 +2135,9 @@ Crédits de paiement
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Garde et contrôle des personnes |  |  |  |  |  |  |
-|  | placées sous main de justice | 956.510.436 | 44.986.455 | 231.467.475 | 5.200.000 | 1.238.164.366 |  |
+| 01 | Garde et contrôle des personnes placées sous main de justice | 956.510.436 | 44.986.455 | 231.467.475 | 5.200.000 | 1.238.164.366 |  |
 | 02 | Accueil des personnes en détention | 156.809.948 | 348.574.721 | 1.471.358 | 1.802.412 | 508.658.439 |  |
-| 03 | Accompagnement et réinsertion des personnes placées sous main de |  |  |  |  |  |  |
-|  | justice | 163.534.602 | 41.360.553 | 3.121.528 | 32.510.607 | 240.527.290 |  |
+| 03 | Accompagnement et réinsertion des personnes placées sous main de justice | 163.534.602 | 41.360.553 | 3.121.528 | 32.510.607 | 240.527.290 |  |
 | 04 | Soutien | 71.322.462 | 25.545.387 | 7.578.535 | 0 | 104.446.384 |  |
 | 05 | Formation (ENAP) | 8.721.251 | 32.473.818 | 1.844.712 | 0 | 43.039.781 |  |
 | Totaux |  | 1.356.898.699 | 492.940.934 | 245.483.608 | 39.513.019 | 2.134.836.260 |  |
@@ -4143,13 +4133,10 @@ Autorisations d’engagement
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Mise en oeuvre des mesures |  |  |  |  |  |  |
-|  | judiciaires : mineurs délinquants | 174.813.305 | 158.191.910 | 2.822.790 |  | 335.828.005 |  |
-| › 02 | Mise en oeuvre des mesures judiciaires : mineurs en danger et |  |  |  |  |  |  |
-|  | jeunes majeurs | 97.992.111 | 159.573.341 | 1.936.830 |  | 259.502.282 |  |
+| 01 | Mise en oeuvre des mesures judiciaires : mineurs délinquants | 174.813.305 | 158.191.910 | 2.822.790 |  | 335.828.005 |  |
+| › 02 | Mise en oeuvre des mesures judiciaires : mineurs en danger et jeunes majeurs | 97.992.111 | 159.573.341 | 1.936.830 |  | 259.502.282 |  |
 | › 03 | Soutien | 75.774.994 | 14.441.985 | 19.452.450 | 3.074.173 | 112.743.602 | 238.000 |
-| › 04 | Formation (Centre national de |  |  |  |  |  |  |
-|  | formation et d’études) | 24.134.016 | 6.840.218 | 2.687.930 |  | 33.662.164 |  |
+| › 04 | Formation (Centre national de formation et d’études) | 24.134.016 | 6.840.218 | 2.687.930 |  | 33.662.164 |  |
 | Totaux |  | 372.714.426 | 339.047.454 | 26.900.000 | 3.074.173 | 741.736.053 | 238.000 |
 <!-- /tableau -->
 
@@ -4160,13 +4147,10 @@ Crédits de paiement
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Mise en oeuvre des mesures |  |  |  |  |  |  |
-|  | judiciaires : mineurs délinquants | 174.813.305 | 158.191.910 | 2.822.790 |  | 335.828.005 |  |
-| › 02 | Mise en oeuvre des mesures judiciaires : mineurs en danger et |  |  |  |  |  |  |
-|  | jeunes majeurs | 97.992.111 | 159.573.341 | 1.936.830 |  | 259.502.282 |  |
+| 01 | Mise en oeuvre des mesures judiciaires : mineurs délinquants | 174.813.305 | 158.191.910 | 2.822.790 |  | 335.828.005 |  |
+| › 02 | Mise en oeuvre des mesures judiciaires : mineurs en danger et jeunes majeurs | 97.992.111 | 159.573.341 | 1.936.830 |  | 259.502.282 |  |
 | › 03 | Soutien | 75.774.994 | 14.441.985 | 11.452.450 | 3.074.173 | 104.743.602 | 238.000 |
-| › 04 | Formation (Centre national de |  |  |  |  |  |  |
-|  | formation et d’études) | 24.134.016 | 6.840.218 | 6.687.930 |  | 37.662.164 |  |
+| › 04 | Formation (Centre national de formation et d’études) | 24.134.016 | 6.840.218 | 6.687.930 |  | 37.662.164 |  |
 | Totaux |  | 372.714.426 | 339.047.454 | 22.900.000 | 3.074.173 | 737.736.053 | 238.000 |
 <!-- /tableau -->
 
@@ -5804,8 +5788,7 @@ Autorisations d’engagement
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Aide juridictionnelle | 17.972.370 |  | 304.714.000 | 322.686.370 |  |
-| 02 | Développement de l’accès au droit et |  |  |  |  |  |
-|  | du réseau judiciaire de proximité | 8.162.780 | 4.157.960 | 43.600 | 12.364.340 |  |
+| 02 | Développement de l’accès au droit et du réseau judiciaire de proximité | 8.162.780 | 4.157.960 | 43.600 | 12.364.340 |  |
 | 03 | Aide aux victimes | 1.584.439 |  | 9.205.736 | 10.790.175 |  |
 | Totaux |  | 27.719.589 | 4.157.960 | 313.963.336 | 345.840.885 |  |
 <!-- /tableau -->
@@ -5818,8 +5801,7 @@ Crédits de paiement
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Aide juridictionnelle | 17.972.370 |  | 304.714.000 | 322.686.370 |  |
-| 02 | Développement de l’accès au droit et |  |  |  |  |  |
-|  | du réseau judiciaire de proximité | 8.162.780 | 4.157.960 | 43.600 | 12.364.340 |  |
+| 02 | Développement de l’accès au droit et du réseau judiciaire de proximité | 8.162.780 | 4.157.960 | 43.600 | 12.364.340 |  |
 | 03 | Aide aux victimes | 1.584.439 |  | 9.205.736 | 10.790.175 |  |
 | Totaux |  | 27.719.589 | 4.157.960 | 313.963.336 | 345.840.885 |  |
 <!-- /tableau -->
@@ -6947,16 +6929,12 @@ Autorisations d’engagement
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | État major : ministres, cabinets, bureau |  |  |  |  |  |  |
-|  | du cabinet, communication | 8.155.356 | 3.495.266 |  |  | 11.650.622 |  |
+| 01 | État major : ministres, cabinets, bureau du cabinet, communication | 8.155.356 | 3.495.266 |  |  | 11.650.622 |  |
 | 02 | Activité normative | 20.709.001 |  |  |  | 20.709.001 |  |
-| 03 | Évaluation, contrôle, études et |  |  |  |  |  |  |
-|  | recherche | 9.532.560 | 1.898.295 |  |  | 11.430.855 |  |
+| 03 | Évaluation, contrôle, études et recherche | 9.532.560 | 1.898.295 |  |  | 11.430.855 |  |
 | 04 | Gestion administrative commune | 55.569.006 | 159.821.494 | 28.930.000 | 600.176 | 244.920.676 |  |
-| 05 | Commission nationale informatique et |  |  |  |  |  |  |
-|  | libertés | 5.329.943 | 3.670.000 |  |  | 8.999.943 |  |
-| 06 | Haut Conseil au commissariat aux |  |  |  |  |  |  |
-|  | comptes | 775.861 | 300.000 |  |  | 1.075.861 |  |
+| 05 | Commission nationale informatique et libertés | 5.329.943 | 3.670.000 |  |  | 8.999.943 |  |
+| 06 | Haut Conseil au commissariat aux comptes | 775.861 | 300.000 |  |  | 1.075.861 |  |
 | 07 | Ordre de la Légion d’honneur |  | 23.113.122 |  |  | 23.113.122 |  |
 | 08 | Ordre de la Libération |  | 810.000 |  |  | 810.000 |  |
 | Totaux |  | 100.071.727 | 193.108.177 | 28.930.000 | 600.176 | 322.710.080 |  |
@@ -6969,16 +6947,12 @@ Crédits de paiement
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | État major : ministres, cabinets, bureau |  |  |  |  |  |  |
-|  | du cabinet, communication | 8.155.356 | 3.495.266 |  |  | 11.650.622 |  |
+| 01 | État major : ministres, cabinets, bureau du cabinet, communication | 8.155.356 | 3.495.266 |  |  | 11.650.622 |  |
 | 02 | Activité normative | 20.709.001 |  |  |  | 20.709.001 |  |
-| 03 | Évaluation, contrôle, études et |  |  |  |  |  |  |
-|  | recherche | 9.532.560 | 1.898.295 |  |  | 11.430.855 |  |
+| 03 | Évaluation, contrôle, études et recherche | 9.532.560 | 1.898.295 |  |  | 11.430.855 |  |
 | 04 | Gestion administrative commune | 55.569.006 | 124.254.204 | 6.476.000 | 600.176 | 186.899.386 |  |
-| 05 | Commission nationale informatique et |  |  |  |  |  |  |
-|  | libertés | 5.329.943 | 3.670.000 |  |  | 8.999.943 |  |
-| 06 | Haut Conseil au commissariat aux |  |  |  |  |  |  |
-|  | comptes | 775.861 | 300.000 |  |  | 1.075.861 |  |
+| 05 | Commission nationale informatique et libertés | 5.329.943 | 3.670.000 |  |  | 8.999.943 |  |
+| 06 | Haut Conseil au commissariat aux comptes | 775.861 | 300.000 |  |  | 1.075.861 |  |
 | 07 | Ordre de la Légion d’honneur |  | 23.113.122 |  |  | 23.113.122 |  |
 | 08 | Ordre de la Libération |  | 810.000 |  |  | 810.000 |  |
 | Totaux |  | 100.071.727 | 157.540.887 | 6.476.000 | 600.176 | 264.688.790 |  |

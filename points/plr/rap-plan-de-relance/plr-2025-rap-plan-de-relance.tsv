@@ -1,7 +1,351 @@
 tableau	rangee	colonne	valeur	facteur	tags
+p012-t315	*	*			budget:budget-general etape:execution exercice:2025 mission:plan-de-relance unite:euro
+p012-t315	11	1	-132516948		grandeur:ae
+p012-t315	11	2	1486364093		grandeur:cp
+p013-t239	*	*			budget:budget-general etape:execution exercice:2025 mission:plan-de-relance unite:euro
+p013-t239	*	3			grandeur:ae
+p013-t239	*	5			grandeur:cp
+p013-t239	1	*			programme:p362
+p013-t239	3	*			action:p362-01 programme:p362
+p013-t239	5	*			action:p362-02 programme:p362
+p013-t239	7	*			action:p362-03 programme:p362
+p013-t239	9	*			action:p362-04 programme:p362
+p013-t239	11	*			action:p362-05 programme:p362
+p013-t239	13	*			action:p362-06 programme:p362
+p013-t239	15	*			action:p362-07 programme:p362
+p013-t239	17	*			action:p362-08 programme:p362
+p013-t239	19	*			action:p362-09 programme:p362
+p013-t239	21	*			programme:p363
+p013-t239	23	*			action:p363-01 programme:p363
+p013-t239	25	*			action:p363-02 programme:p363
+p013-t239	27	*			action:p363-03 programme:p363
+p013-t239	29	*			action:p363-04 programme:p363
+p013-t239	31	*			action:p363-05 programme:p363
+p013-t239	33	*			action:p363-06 programme:p363
+p013-t239	1	3	-142766208		
+p013-t239	1	5	1215076252		
+p013-t239	3	3	-21461991		
+p013-t239	3	5	240060257		
+p013-t239	5	3	-8823067		
+p013-t239	5	5	130016375		
+p013-t239	7	3	-93126997		
+p013-t239	7	5	74803245		
+p013-t239	9	3	0		
+p013-t239	9	5	58154498		
+p013-t239	11	3	-5878473		
+p013-t239	11	5	73814107		
+p013-t239	13	3	-7932		
+p013-t239	13	5	30825500		
+p013-t239	15	3	-2561230		
+p013-t239	15	5	342825252		
+p013-t239	17	3	0		
+p013-t239	17	5	192862722		
+p013-t239	19	3	-10906519		
+p013-t239	19	5	71714296		
+p013-t239	21	3	10249261		
+p013-t239	21	5	271287841		
+p013-t239	23	3	68827346		
+p013-t239	23	5	106661423		
+p013-t239	25	3	-162187		
+p013-t239	25	5	94791080		
+p013-t239	27	3	-4312943		
+p013-t239	27	5	3027634		
+p013-t239	29	3	-48315700		
+p013-t239	29	5	43157735		
+p013-t239	31	3	-5765800		
+p013-t239	31	5	18759560		
+p013-t239	33	3	-21456		
+p013-t239	33	5	4890409		
 p021-t554	*	*			edition:2025 indicateur:emissions-moyennes-de-co2-des-vehicules-neufs mission:plan-de-relance point-de-vue:citoyen programme:p362 publication:plr
 p021-t554	0	2	96.6		exercice:2023 statut:realisation
 p021-t554	0	3	93.8		exercice:2024 statut:realisation
 p021-t554	0	4	97.8		exercice:2025 statut:objectif
 p021-t554	0	5	88.8		exercice:2025 statut:realisation
 p021-t554	0	7	88.6		exercice:2026 statut:objectif
+p022-t244	*	*			budget:budget-general exercice:2025 grandeur:ae mission:plan-de-relance programme:p362 unite:euro
+p022-t244	*	2			etape:execution titre:t3
+p022-t244	*	3			etape:execution titre:t5
+p022-t244	*	4			etape:execution titre:t6
+p022-t244	1	*			action:p362-01
+p022-t244	3	*			action:p362-02
+p022-t244	5	*			action:p362-03
+p022-t244	9	*			action:p362-05
+p022-t244	11	*			action:p362-06
+p022-t244	13	*			action:p362-07
+p022-t244	17	*			action:p362-09
+p022-t244	0	6	0		action:p362-01 etape:lfi
+p022-t244	1	2	4626694		
+p022-t244	1	3	-511115		
+p022-t244	1	4	-24792096		
+p022-t244	1	5	-785474		etape:execution titre:t7
+p022-t244	1	6	-21461991		etape:execution
+p022-t244	2	6	0		action:p362-02 etape:lfi
+p022-t244	3	2	-123110		
+p022-t244	3	3	-2040		
+p022-t244	3	4	-8697917		
+p022-t244	3	6	-8823067		etape:execution
+p022-t244	4	6	0		action:p362-03 etape:lfi
+p022-t244	5	2	166033		
+p022-t244	5	4	-93293030		
+p022-t244	5	6	-93126997		etape:execution
+p022-t244	6	6	0		action:p362-04 etape:lfi
+p022-t244	7	6	0		action:p362-04 etape:execution
+p022-t244	8	6	0		action:p362-05 etape:lfi
+p022-t244	9	2	-14038		
+p022-t244	9	4	-5864435		
+p022-t244	9	6	-5878473		etape:execution
+p022-t244	10	6	0		action:p362-06 etape:lfi
+p022-t244	11	2	-7932		
+p022-t244	11	6	-7932		etape:execution
+p022-t244	12	6	0		action:p362-07 etape:lfi
+p022-t244	13	2	-80593		
+p022-t244	13	3	-1238327		
+p022-t244	13	4	-1242310		
+p022-t244	13	6	-2561230		etape:execution
+p022-t244	14	6	0		action:p362-08 etape:lfi
+p022-t244	15	6	0		action:p362-08 etape:execution
+p022-t244	16	6	0		action:p362-09 etape:lfi
+p022-t244	17	4	-10906519		
+p022-t244	17	6	-10906519		etape:execution
+p022-t244	18	6	0		etape:lfi
+p022-t612	*	*			budget:budget-general exercice:2025 grandeur:cp mission:plan-de-relance programme:p362 unite:euro
+p022-t612	*	2			etape:execution titre:t3
+p022-t612	*	3			etape:execution titre:t5
+p022-t612	*	4			etape:execution titre:t6
+p022-t612	*	5			etape:execution titre:t7
+p022-t612	1	*			action:p362-01
+p022-t612	3	*			action:p362-02
+p022-t612	5	*			action:p362-03
+p022-t612	7	*			action:p362-04
+p022-t612	9	*			action:p362-05
+p022-t612	11	*			action:p362-06
+p022-t612	13	*			action:p362-07
+p022-t612	15	*			action:p362-08
+p022-t612	17	*			action:p362-09
+p022-t612	0	6	0		action:p362-01 etape:lfi
+p022-t612	1	2	9903456		
+p022-t612	1	3	83780201		
+p022-t612	1	4	105268952		
+p022-t612	1	5	41107649		
+p022-t612	1	6	240060257		etape:execution
+p022-t612	2	6	0		action:p362-02 etape:lfi
+p022-t612	3	2	49430		
+p022-t612	3	3	1717865		
+p022-t612	3	4	128249080		
+p022-t612	3	6	130016375		etape:execution
+p022-t612	4	6	0		action:p362-03 etape:lfi
+p022-t612	5	2	805341		
+p022-t612	5	4	73997904		
+p022-t612	5	6	74803245		etape:execution
+p022-t612	6	6	0		action:p362-04 etape:lfi
+p022-t612	7	4	58154498		
+p022-t612	7	6	58154498		etape:execution
+p022-t612	8	6	0		action:p362-05 etape:lfi
+p022-t612	9	2	38500		
+p022-t612	9	4	73775607		
+p022-t612	9	6	73814107		etape:execution
+p022-t612	10	6	0		action:p362-06 etape:lfi
+p022-t612	11	2	37500		
+p022-t612	11	3	603000		
+p022-t612	11	4	30185000		
+p022-t612	11	6	30825500		etape:execution
+p022-t612	12	6	0		action:p362-07 etape:lfi
+p022-t612	13	2	4371592		
+p022-t612	13	3	1228244		
+p022-t612	13	4	337225416		
+p022-t612	13	6	342825252		etape:execution
+p022-t612	14	6	0		action:p362-08 etape:lfi
+p022-t612	15	4	191262722		
+p022-t612	15	5	1600000		
+p022-t612	15	6	192862722		etape:execution
+p022-t612	16	6	0		action:p362-09 etape:lfi
+p022-t612	17	4	71714296		
+p022-t612	17	6	71714296		etape:execution
+p022-t612	18	6	0		etape:lfi
+p027-t254	*	*			budget:budget-general exercice:2025 mission:plan-de-relance programme:p362 unite:euro
+p027-t254	*	2			grandeur:ae titre:t2
+p027-t254	*	3			grandeur:ae titre:hors-t2
+p027-t254	*	4			grandeur:ae
+p027-t254	*	5			grandeur:cp titre:t2
+p027-t254	*	6			grandeur:cp titre:hors-t2
+p027-t254	*	7			grandeur:cp
+p027-t254	1	*			action:p362-01 etape:execution
+p027-t254	3	*			action:p362-02 etape:execution
+p027-t254	5	*			action:p362-03 etape:execution
+p027-t254	7	*			action:p362-04 etape:execution
+p027-t254	9	*			action:p362-05 etape:execution
+p027-t254	11	*			action:p362-06 etape:execution
+p027-t254	13	*			action:p362-07 etape:execution
+p027-t254	15	*			action:p362-08 etape:execution
+p027-t254	17	*			action:p362-09 etape:execution
+p027-t254	18	*			etape:lfi
+p027-t254	21	*			etape:execution
+p027-t254	1	3	-21461991		
+p027-t254	1	4	-21461991		
+p027-t254	1	6	240060257		
+p027-t254	1	7	240060257		
+p027-t254	3	3	-8823067		
+p027-t254	3	4	-8823067		
+p027-t254	3	6	130016375		
+p027-t254	3	7	130016375		
+p027-t254	5	3	-93126997		
+p027-t254	5	4	-93126997		
+p027-t254	5	6	74803245		
+p027-t254	5	7	74803245		
+p027-t254	7	4	0		
+p027-t254	7	6	58154498		
+p027-t254	7	7	58154498		
+p027-t254	9	3	-5878473		
+p027-t254	9	4	-5878473		
+p027-t254	9	6	73814107		
+p027-t254	9	7	73814107		
+p027-t254	11	3	-7932		
+p027-t254	11	4	-7932		
+p027-t254	11	6	30825500		
+p027-t254	11	7	30825500		
+p027-t254	13	3	-2561230		
+p027-t254	13	4	-2561230		
+p027-t254	13	6	342825252		
+p027-t254	13	7	342825252		
+p027-t254	15	4	0		
+p027-t254	15	6	192862722		
+p027-t254	15	7	192862722		
+p027-t254	17	3	-10906519		
+p027-t254	17	4	-10906519		
+p027-t254	17	6	71714296		
+p027-t254	17	7	71714296		
+p027-t254	18	2	0		
+p027-t254	18	3	0		
+p027-t254	18	4	0		
+p027-t254	18	5	0		
+p027-t254	18	6	0		
+p027-t254	18	7	0		
+p027-t254	21	2	0		
+p027-t254	21	3	-142766208		
+p027-t254	21	4	-142766208		
+p027-t254	21	5	0		
+p027-t254	21	6	1215076252		
+p027-t254	21	7	1215076252		
+p068-t244	*	*			budget:budget-general exercice:2025 grandeur:ae mission:plan-de-relance programme:p363 unite:euro
+p068-t244	*	2			etape:execution titre:t3
+p068-t244	*	3			etape:execution titre:t5
+p068-t244	*	4			etape:execution titre:t6
+p068-t244	1	*			action:p363-01
+p068-t244	3	*			action:p363-02
+p068-t244	5	*			action:p363-03
+p068-t244	7	*			action:p363-04
+p068-t244	9	*			action:p363-05
+p068-t244	11	*			action:p363-06
+p068-t244	0	5	0		action:p363-01 etape:lfi
+p068-t244	1	2	27999600		
+p068-t244	1	3	-45677		
+p068-t244	1	4	40873423		
+p068-t244	1	5	68827346		etape:execution
+p068-t244	2	5	0		action:p363-02 etape:lfi
+p068-t244	3	4	-162187		
+p068-t244	3	5	-162187		etape:execution
+p068-t244	4	5	0		action:p363-03 etape:lfi
+p068-t244	5	3	-153		
+p068-t244	5	4	-4312790		
+p068-t244	5	5	-4312943		etape:execution
+p068-t244	6	5	0		action:p363-04 etape:lfi
+p068-t244	7	2	-2580303		
+p068-t244	7	3	-864242		
+p068-t244	7	4	-44871155		
+p068-t244	7	5	-48315700		etape:execution
+p068-t244	8	5	0		action:p363-05 etape:lfi
+p068-t244	9	2	14591		
+p068-t244	9	3	-15235		
+p068-t244	9	4	-5765156		
+p068-t244	9	5	-5765800		etape:execution
+p068-t244	10	5	0		action:p363-06 etape:lfi
+p068-t244	11	2	-5512		
+p068-t244	11	3	-15944		
+p068-t244	11	5	-21456		etape:execution
+p068-t244	12	5	0		etape:lfi
+p068-t546	*	*			budget:budget-general exercice:2025 grandeur:cp mission:plan-de-relance programme:p363 unite:euro
+p068-t546	*	2			etape:execution titre:t3
+p068-t546	*	3			etape:execution titre:t5
+p068-t546	*	4			etape:execution titre:t6
+p068-t546	1	*			action:p363-01
+p068-t546	3	*			action:p363-02
+p068-t546	5	*			action:p363-03
+p068-t546	7	*			action:p363-04
+p068-t546	9	*			action:p363-05
+p068-t546	11	*			action:p363-06
+p068-t546	0	5	0		action:p363-01 etape:lfi
+p068-t546	1	2	28288000		
+p068-t546	1	4	78373423		
+p068-t546	1	5	106661423		etape:execution
+p068-t546	2	5	0		action:p363-02 etape:lfi
+p068-t546	3	4	94791080		
+p068-t546	3	5	94791080		etape:execution
+p068-t546	4	5	0		action:p363-03 etape:lfi
+p068-t546	5	4	3027634		
+p068-t546	5	5	3027634		etape:execution
+p068-t546	6	5	0		action:p363-04 etape:lfi
+p068-t546	7	2	16964317		
+p068-t546	7	3	8868810		
+p068-t546	7	4	17324607		
+p068-t546	7	5	43157735		etape:execution
+p068-t546	8	5	0		action:p363-05 etape:lfi
+p068-t546	9	2	57824		
+p068-t546	9	3	6162110		
+p068-t546	9	4	12539627		
+p068-t546	9	5	18759560		etape:execution
+p068-t546	10	5	0		action:p363-06 etape:lfi
+p068-t546	11	2	11149		
+p068-t546	11	3	4879260		
+p068-t546	11	5	4890409		etape:execution
+p068-t546	12	5	0		etape:lfi
+p072-t254	*	*			budget:budget-general exercice:2025 mission:plan-de-relance programme:p363 unite:euro
+p072-t254	*	2			grandeur:ae titre:t2
+p072-t254	*	3			grandeur:ae titre:hors-t2
+p072-t254	*	4			grandeur:ae
+p072-t254	*	5			grandeur:cp titre:t2
+p072-t254	*	6			grandeur:cp titre:hors-t2
+p072-t254	*	7			grandeur:cp
+p072-t254	1	*			action:p363-01 etape:execution
+p072-t254	3	*			action:p363-02 etape:execution
+p072-t254	5	*			action:p363-03 etape:execution
+p072-t254	7	*			action:p363-04 etape:execution
+p072-t254	9	*			action:p363-05 etape:execution
+p072-t254	11	*			action:p363-06 etape:execution
+p072-t254	12	*			etape:lfi
+p072-t254	15	*			etape:execution
+p072-t254	1	3	68827346		
+p072-t254	1	4	68827346		
+p072-t254	1	6	106661423		
+p072-t254	1	7	106661423		
+p072-t254	3	3	-162187		
+p072-t254	3	4	-162187		
+p072-t254	3	6	94791080		
+p072-t254	3	7	94791080		
+p072-t254	5	3	-4312943		
+p072-t254	5	4	-4312943		
+p072-t254	5	6	3027634		
+p072-t254	5	7	3027634		
+p072-t254	7	3	-48315700		
+p072-t254	7	4	-48315700		
+p072-t254	7	6	43157735		
+p072-t254	7	7	43157735		
+p072-t254	9	3	-5765800		
+p072-t254	9	4	-5765800		
+p072-t254	9	6	18759560		
+p072-t254	9	7	18759560		
+p072-t254	11	3	-21456		
+p072-t254	11	4	-21456		
+p072-t254	11	6	4890409		
+p072-t254	11	7	4890409		
+p072-t254	12	2	0		
+p072-t254	12	3	0		
+p072-t254	12	4	0		
+p072-t254	12	5	0		
+p072-t254	12	6	0		
+p072-t254	12	7	0		
+p072-t254	15	2	0		
+p072-t254	15	3	10249261		
+p072-t254	15	4	10249261		
+p072-t254	15	5	0		
+p072-t254	15	6	271287841		
+p072-t254	15	7	271287841		

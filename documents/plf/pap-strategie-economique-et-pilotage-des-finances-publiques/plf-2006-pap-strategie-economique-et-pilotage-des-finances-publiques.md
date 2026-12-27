@@ -205,14 +205,11 @@ Autorisations d’engagement
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Définition et mise en oeuvre de la politique économique et financière de la France dans le cadre national, |  |  |  |  |  |
-|  | international et européen | 46.041.282 | 154.000.000 |  | 200.041.282 |  |
-| › 02 | Politique des finances publiques et analyse de la performance des |  |  |  |  |  |
-|  | politiques publiques | 27.569.035 | 1.089.000 |  | 28.658.035 |  |
+| 01 | Définition et mise en oeuvre de la politique économique et financière de la France dans le cadre national, international et européen | 46.041.282 | 154.000.000 |  | 200.041.282 |  |
+| › 02 | Politique des finances publiques et analyse de la performance des politiques publiques | 27.569.035 | 1.089.000 |  | 28.658.035 |  |
 | › 03 | Elaboration de la législation fiscale | 12.471.876 | 189.119 |  | 12.660.995 |  |
 | › 04 | Modernisation de l’Etat | 13.476.890 | 42.887.000 |  | 56.363.890 |  |
-| › 05 | Systèmes d’information financière de |  |  |  |  |  |
-|  | l’Etat | 13.399.320 | 1.700.000 | 210.000.000 | 225.099.320 |  |
+| › 05 | Systèmes d’information financière de l’Etat | 13.399.320 | 1.700.000 | 210.000.000 | 225.099.320 |  |
 | Totaux |  | 112.958.403 | 199.865.119 | 210.000.000 | 522.823.522 |  |
 <!-- /tableau -->
 
@@ -223,14 +220,11 @@ Crédits de paiement
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Définition et mise en oeuvre de la politique économique et financière de la France dans le cadre national, |  |  |  |  |  |
-|  | international et européen | 46.041.282 | 154.000.000 |  | 200.041.282 |  |
-| › 02 | Politique des finances publiques et analyse de la performance des |  |  |  |  |  |
-|  | politiques publiques | 27.569.035 | 1.089.000 |  | 28.658.035 |  |
+| 01 | Définition et mise en oeuvre de la politique économique et financière de la France dans le cadre national, international et européen | 46.041.282 | 154.000.000 |  | 200.041.282 |  |
+| › 02 | Politique des finances publiques et analyse de la performance des politiques publiques | 27.569.035 | 1.089.000 |  | 28.658.035 |  |
 | › 03 | Elaboration de la législation fiscale | 12.471.876 | 189.119 |  | 12.660.995 |  |
 | › 04 | Modernisation de l’Etat | 13.476.890 | 39.167.000 |  | 52.643.890 |  |
-| › 05 | Systèmes d’information financière de |  |  |  |  |  |
-|  | l’Etat | 13.399.320 | 1.700.000 | 103.000.000 | 118.099.320 |  |
+| › 05 | Systèmes d’information financière de l’Etat | 13.399.320 | 1.700.000 | 103.000.000 | 118.099.320 |  |
 | Totaux |  | 112.958.403 | 196.145.119 | 103.000.000 | 412.103.522 |  |
 <!-- /tableau -->
 
@@ -247,14 +241,11 @@ Autorisations d’engagement
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Total pour 2005 | Prévisions de fonds de concours 2005 |
 | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Définition et mise en oeuvre de la politique économique et financière de la France dans le cadre national, |  |  |  |  |  |
-|  | international et européen | 40.955.016 | 152.300.000 |  | 193.255.016 |  |
-| › 02 | Politique des finances publiques et analyse de la performance des |  |  |  |  |  |
-|  | politiques publiques | 26.868.131 | 589.000 |  | 27.457.131 |  |
+| 01 | Définition et mise en oeuvre de la politique économique et financière de la France dans le cadre national, international et européen | 40.955.016 | 152.300.000 |  | 193.255.016 |  |
+| › 02 | Politique des finances publiques et analyse de la performance des politiques publiques | 26.868.131 | 589.000 |  | 27.457.131 |  |
 | › 03 | Elaboration de la législation fiscale | 11.528.906 | 189.119 |  | 11.718.025 |  |
 | › 04 | Modernisation de l’Etat | 3.590.743 | 52.090.829 |  | 55.681.572 |  |
-| › 05 | Systèmes d’information financière de |  |  |  |  |  |
-|  | l’Etat | 13.036.387 | 3.000.000 | 138.000.000 | 154.036.387 |  |
+| › 05 | Systèmes d’information financière de l’Etat | 13.036.387 | 3.000.000 | 138.000.000 | 154.036.387 |  |
 | Totaux |  | 95.979.183 | 208.168.948 | 138.000.000 | 442.148.131 |  |
 <!-- /tableau -->
 
@@ -265,14 +256,11 @@ Crédits de paiement
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Total pour 2005 | Prévisions de fonds de concours 2005 |
 | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Définition et mise en oeuvre de la politique économique et financière de la France dans le cadre national, |  |  |  |  |  |
-|  | international et européen | 40.955.016 | 152.300.000 |  | 193.255.016 |  |
-| › 02 | Politique des finances publiques et analyse de la performance des |  |  |  |  |  |
-|  | politiques publiques | 26.868.131 | 589.000 |  | 27.457.131 |  |
+| 01 | Définition et mise en oeuvre de la politique économique et financière de la France dans le cadre national, international et européen | 40.955.016 | 152.300.000 |  | 193.255.016 |  |
+| › 02 | Politique des finances publiques et analyse de la performance des politiques publiques | 26.868.131 | 589.000 |  | 27.457.131 |  |
 | › 03 | Elaboration de la législation fiscale | 11.528.906 | 189.119 |  | 11.718.025 |  |
 | › 04 | Modernisation de l’Etat | 3.590.743 | 52.090.829 |  | 55.681.572 |  |
-| › 05 | Systèmes d’information financière de |  |  |  |  |  |
-|  | l’Etat | 13.036.387 | 3.000.000 | 65.000.000 | 81.036.387 |  |
+| › 05 | Systèmes d’information financière de l’Etat | 13.036.387 | 3.000.000 | 65.000.000 | 81.036.387 |  |
 | Totaux |  | 95.979.183 | 208.168.948 | 65.000.000 | 369.148.131 |  |
 <!-- /tableau -->
 
@@ -1743,8 +1731,7 @@ Autorisations d’engagement
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Infrastructure statistique | 113.930.254 | 21.474.820 |  | 17.933.604 | 153.338.678 | 9.800.000 |
-| 02 | Information sur les entreprises et |  |  |  |  |  |  |
-|  | synthèses économiques | 77.049.616 | 4.035.504 |  |  | 81.085.120 | 4.990.000 |
+| 02 | Information sur les entreprises et synthèses économiques | 77.049.616 | 4.035.504 |  |  | 81.085.120 | 4.990.000 |
 | 03 | Information démographique et sociale | 91.823.922 | 6.468.095 |  |  | 98.292.017 | 5.100.000 |
 | 04 | Formation | 13.498.571 | 2.770.848 |  | 624.923 | 16.894.342 | 920.000 |
 | 05 | Soutien | 86.457.553 | 22.117.006 | 2.888.000 | 65.200 | 111.527.759 |  |
@@ -1759,8 +1746,7 @@ Crédits de paiement
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Infrastructure statistique | 113.930.254 | 19.313.820 |  | 17.933.604 | 151.177.678 | 9.800.000 |
-| 02 | Information sur les entreprises et |  |  |  |  |  |  |
-|  | synthèses économiques | 77.049.616 | 2.647.504 |  |  | 79.697.120 | 4.990.000 |
+| 02 | Information sur les entreprises et synthèses économiques | 77.049.616 | 2.647.504 |  |  | 79.697.120 | 4.990.000 |
 | 03 | Information démographique et sociale | 91.823.922 | 6.019.095 |  |  | 97.843.017 | 5.100.000 |
 | 04 | Formation | 13.498.571 | 2.277.848 |  | 624.923 | 16.401.342 | 920.000 |
 | 05 | Soutien | 86.457.553 | 18.808.006 | 2.500.000 | 65.200 | 107.830.759 |  |

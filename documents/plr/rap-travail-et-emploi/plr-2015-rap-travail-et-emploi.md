@@ -306,7 +306,7 @@ RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 | › 03 – Dialogue social et démocratie sociale | Prévision LFI y.c. FDC et ADP | 77 065 102 | 97 513 751 | 29 240 321 | 45 415 358 |
 | + | Consommation | 27 565 578 | 108 145 430 | 27 748 792 | 38 154 632 |
 | › 04 – Lutte contre le travail illégal |  |  |  |  |  |
-| › 05 – Fonds national de soutien relatif à la pénibilité |  |  | -3 500 000 |  | 0 |
+| › 05 – Fonds national de soutien relatif à la pénibilité | Consommation |  | -3 500 000 |  | 0 |
 | 155 – Conception, gestion et évaluation des politiques de l'emploi et du travail | Prévision LFI y.c. FDC et ADP | 788 072 487 | 773 224 755 | 798 142 890 | 779 166 622 |
 | + | Consommation | 736 518 822 | 731 935 949 | 741 382 801 | 740 445 931 |
 | › 02 – Gestion des effectifs du programme « accès et retour à l’emploi »(ancien) | Prévision LFI y.c. FDC et ADP | 98 477 077 |  | 98 477 077 |  |
@@ -5610,7 +5610,7 @@ L'indicateur 5.2 a comptabilisé un total de 256 amendes administratives et proc
 | 03 – Dialogue social et démocratie sociale | Prévision LFI 2015 | 13 232 251 |  | 84 281 500 | 97 513 751 | 97 513 751 |
 | + | Consommation 2015 | 3 993 282 | 398 683 | 103 753 465 | 108 145 430 |  |
 | 04 – Lutte contre le travail illégal |  |  |  |  |  |  |
-| 05 – Fonds national de soutien relatif à la pénibilité |  |  |  | -3 500 000 | -3 500 000 |  |
+| 05 – Fonds national de soutien relatif à la pénibilité | Consommation 2015 |  |  | -3 500 000 | -3 500 000 |  |
 | Total des AE prévues en LFI |  | 33 638 318 |  | 99 921 500 | 133 559 818 | 133 559 818 |
 | Ouvertures par voie de FDC et ADP |  |  |  |  |  |  |
 | Ouvertures / annulations (hors FDC et ADP) |  | \+20 010 778 |  |  | \+20 010 778 |  |
@@ -5792,7 +5792,7 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (7)
 | 03 – Dialogue social et démocratie sociale | Prévision LFI |  | 97 513 751 | 97 513 751 |  | 45 415 358 | 45 415 358 |
 | + | Consommation |  | 108 145 430 | 108 145 430 |  | 38 154 632 | 38 154 632 |
 | 04 – Lutte contre le travail illégal |  |  |  |  |  |  |  |
-| 05 – Fonds national de soutien relatif à la pénibilité |  |  | -3 500 000 | -3 500 000 |  | 0 | 0 |
+| 05 – Fonds national de soutien relatif à la pénibilité | Consommation |  | -3 500 000 | -3 500 000 |  | 0 | 0 |
 | Total des crédits prévus en LFI |  |  | 133 559 818 | 133 559 818 |  | 81 638 091 | 81 638 091 |
 | Ouvertures / annulations y.c. FDC et ADP |  | 0 | \+20 010 778 | \+20 010 778 | 0 | \+2 088 714 | \+2 088 714 |
 | Total des crédits ouverts |  | 0 | 153 570 596 | 153 570 596 | 0 | 83 726 805 | 83 726 805 |

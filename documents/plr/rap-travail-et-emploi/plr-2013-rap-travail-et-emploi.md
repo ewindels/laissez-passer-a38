@@ -306,8 +306,8 @@ RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 | + | Consommation | 7 736 052 | 8 730 750 | 8 512 048 | 8 317 462 |
 | 03 Dialogue social et démocratie sociale | Prévision LFI y.c. FDC et ADP | 21 710 449 | 6 946 757 | 43 120 449 | 32 427 553 |
 | + | Consommation | 22 154 627 | 3 276 914 | 45 793 932 | 30 020 408 |
-| 04 Lutte contre le travail illégal |  | 916 |  | 916 |  |
-| 05 Fonds national de soutien relatif à la pénibilité |  | 10 000 000 | 0 | 5 000 000 | 1 500 000 |
+| 04 Lutte contre le travail illégal | Consommation | 916 |  | 916 |  |
+| 05 Fonds national de soutien relatif à la pénibilité | Consommation | 10 000 000 | 0 | 5 000 000 | 1 500 000 |
 | 155 Conception, gestion et évaluation des politiques de l’emploi et du travail | Prévision LFI y.c. FDC et ADP | 745 308 088 | 825 958 593 | 749 058 088 | 788 668 593 |
 | + | Consommation | 747 376 140 | 767 910 412 | 761 695 506 | 778 447 038 |
 | › 02 Gestion des effectifs du programme « accès et retour à l’emploi » (libellé modifié) | Prévision LFI y.c. FDC et ADP | 87 109 126 | 102 457 198 | 87 109 126 | 102 457 198 |
@@ -5455,7 +5455,7 @@ Le résultat de l’indicateur 5.2 ne peut être renseigné faute de disponibili
 | 03 | Dialogue social et démocratie sociale | Prévision LFI 2013 | 5 897 553 |  | 26 530 000 | 32 427 553 | 32 427 553 |
 | + |  | Consommation 2013 | 4 039 023 | 420 304 | 25 561 081 | 30 020 408 |  |
 | 04 | Lutte contre le travail illégal |  |  |  |  |  |  |
-| 05 | Fonds national de soutien relatif à la pénibilité |  |  |  | 1 500 000 | 1 500 000 |  |
+| 05 | Fonds national de soutien relatif à la pénibilité | Consommation 2013 |  |  | 1 500 000 | 1 500 000 |  |
 | Total des CP prévus en LFI |  |  | 36 607 553 |  | 42 212 165 | 78 819 718 | 78 819 718 |
 | Ouvertures par voie de FDC et ADP |  |  |  |  |  |  |  |
 | Ouvertures / annulations (hors FDC et ADP) |  |  | \+8 400 194 |  |  | \+8 400 194 |  |
@@ -5664,7 +5664,7 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (7)
 | 03 | Dialogue social et démocratie sociale | Prévision LFI |  | 6 946 757 | 6 946 757 |  | 32 427 553 | 32 427 553 |
 | + |  | Consommation |  | 3 276 914 | 3 276 914 |  | 30 020 408 | 30 020 408 |
 | 04 | Lutte contre le travail illégal |  |  |  |  |  |  |  |
-| 05 | Fonds national de soutien relatif à la pénibilité |  |  | 0 | 0 |  | 1 500 000 | 1 500 000 |
+| 05 | Fonds national de soutien relatif à la pénibilité | Consommation |  | 0 | 0 |  | 1 500 000 | 1 500 000 |
 | Total des crédits prévus en LFI |  |  |  | 78 569 657 | 78 569 657 |  | 78 819 718 | 78 819 718 |
 | Ouvertures / annulations y.c. FDC et ADP |  |  | 0 | \+11 312 | \+11 312 | 0 | \+8 400 194 | \+8 400 194 |
 | Total des crédits ouverts |  |  | 0 | 78 580 969 | 78 580 969 | 0 | 87 219 912 | 87 219 912 |

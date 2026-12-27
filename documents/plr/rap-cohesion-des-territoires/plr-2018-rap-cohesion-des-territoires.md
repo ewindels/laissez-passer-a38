@@ -6642,10 +6642,10 @@ Concernant la Martinique, sur les 504 prélèvements analysés dans le cadre du 
 | + | Consommation 2018 | 989 102 | 25 823 | 5 723 462 | 6 738 387 |  |
 | 04 – Programme exceptionnel d'investissements en faveur de la Corse | Prévision LFI 2018 |  |  | 27 425 964 | 27 425 964 | 52 425 964 |
 | + | Consommation 2018 | 18 329 |  | 38 454 539 | 38 472 868 |  |
-| 06 – Plan gouvernemental sur le Marais |  |  |  | 997 308 | 997 308 | 997 308 |
-| Poitevin - Poitou Charentes |  | 3 428 833 |  | -2 514 841 | 913 992 |  |
-| 08 – Plan chlordécone en Martinique et en |  | 1 003 664 |  | 990 952 | 1 994 616 | 1 994 616 |
-| Guadeloupe |  | 1 412 249 | 75 102 | 611 538 | 2 098 889 |  |
+| 06 – Plan gouvernemental sur le Marais Poitevin - Poitou Charentes | Prévision LFI 2018 |  |  | 997 308 | 997 308 | 997 308 |
+| + | Consommation 2018 | 3 428 833 |  | -2 514 841 | 913 992 |  |
+| 08 – Plan chlordécone en Martinique et en Guadeloupe | Prévision LFI 2018 | 1 003 664 |  | 990 952 | 1 994 616 | 1 994 616 |
+| + | Consommation 2018 | 1 412 249 | 75 102 | 611 538 | 2 098 889 |  |
 | 09 – Plan littoral 21(nouveau) | Prévision LFI 2018 |  |  | 997 308 | 997 308 | 997 308 |
 | + | Consommation 2018 | 57 520 |  | 909 869 | 967 389 |  |
 | Total des AE prévues en LFI |  | 2 190 331 |  | 31 718 134 | 33 908 465 | 58 908 465 |
@@ -6666,10 +6666,10 @@ Concernant la Martinique, sur les 504 prélèvements analysés dans le cadre du 
 | + | Consommation 2018 | 1 115 683 | 77 113 | 4 916 895 | 6 109 691 |  |
 | 04 – Programme exceptionnel d'investissements en faveur de la Corse | Prévision LFI 2018 |  |  | 19 933 185 | 19 933 185 | 39 933 185 |
 | + | Consommation 2018 | 14 906 |  | 45 544 641 | 45 559 547 |  |
-| 06 – Plan gouvernemental sur le Marais |  |  |  | 1 594 655 | 1 594 655 | 1 594 655 |
-| Poitevin - Poitou Charentes |  | 1 480 710 |  | 236 383 | 1 717 093 |  |
-| 08 – Plan chlordécone en Martinique et en |  | 1 003 664 |  | 989 655 | 1 993 319 | 1 993 319 |
-| Guadeloupe |  | 1 242 166 | 75 102 | 787 842 | 2 105 110 |  |
+| 06 – Plan gouvernemental sur le Marais Poitevin - Poitou Charentes | Prévision LFI 2018 |  |  | 1 594 655 | 1 594 655 | 1 594 655 |
+| + | Consommation 2018 | 1 480 710 |  | 236 383 | 1 717 093 |  |
+| 08 – Plan chlordécone en Martinique et en Guadeloupe | Prévision LFI 2018 | 1 003 664 |  | 989 655 | 1 993 319 | 1 993 319 |
+| + | Consommation 2018 | 1 242 166 | 75 102 | 787 842 | 2 105 110 |  |
 | 09 – Plan littoral 21(nouveau) | Prévision LFI 2018 |  |  | 498 330 | 498 330 | 498 330 |
 | + | Consommation 2018 | 1 080 |  | 223 892 | 224 972 |  |
 | Total des CP prévus en LFI |  | 2 131 307 |  | 25 177 158 | 27 308 465 | 47 308 465 |
@@ -6847,8 +6847,8 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 | + | Consommation |  | 6 738 387 | 6 738 387 |  | 6 109 691 | 6 109 691 |
 | 04 – Programme exceptionnel d'investissements en faveur de la Corse | Prévision LFI |  | 27 425 964 | 52 425 964 |  | 19 933 185 | 39 933 185 |
 | + | Consommation |  | 38 472 868 | 38 472 868 |  | 45 559 547 | 45 559 547 |
-| 06 – Plan gouvernemental sur le Marais |  |  | 997 308 | 997 308 |  | 1 594 655 | 1 594 655 |
-| Poitevin - Poitou Charentes |  |  | 913 992 | 913 992 |  | 1 717 093 | 1 717 093 |
+| 06 – Plan gouvernemental sur le Marais Poitevin - Poitou Charentes | Prévision LFI |  | 997 308 | 997 308 |  | 1 594 655 | 1 594 655 |
+| + | Consommation |  | 913 992 | 913 992 |  | 1 717 093 | 1 717 093 |
 | 08 – Plan chlordécone en Martinique et en Guadeloupe | Prévision LFI |  | 1 994 616 | 1 994 616 |  | 1 993 319 | 1 993 319 |
 | + | Consommation |  | 2 098 889 | 2 098 889 |  | 2 105 110 | 2 105 110 |
 | 09 – Plan littoral 21(nouveau) | Prévision LFI |  | 997 308 | 997 308 |  | 498 330 | 498 330 |
@@ -7973,8 +7973,8 @@ A la date de rédaction de ce rapport, les données de 2018 relatives au NPNRU n
 
 | Numéro et intitulé de l'action / sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 – Actions territorialisées et |  |  | 1 112 320 |  | 332 814 925 |  | 333 927 245 | 334 277 245 |
-| Dispositifs spécifiques de la politique de la ville |  |  | 725 584 |  | 302 029 315 |  | 302 754 899 |  |
+| 01 – Actions territorialisées et Dispositifs spécifiques de la politique de la ville | Prévision LFI 2018 |  | 1 112 320 |  | 332 814 925 |  | 333 927 245 | 334 277 245 |
+| + | Consommation 2018 |  | 725 584 |  | 302 029 315 |  | 302 754 899 |  |
 | 02 – Revitalisation économique et emploi | Prévision LFI 2018 |  | 26 268 998 |  | 21 480 000 | 2 581 002 | 50 330 000 | 50 330 000 |
 | + | Consommation 2018 |  | 24 807 002 |  | 30 880 704 | 2 374 522 | 58 062 228 |  |
 | 03 – Stratégie, ressources et évaluation | Prévision LFI 2018 | 19 966 354 | 5 000 000 | 200 000 | 4 200 000 |  | 29 366 354 | 29 366 354 |
@@ -7995,8 +7995,8 @@ A la date de rédaction de ce rapport, les données de 2018 relatives au NPNRU n
 
 | Numéro et intitulé de l'action / sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 – Actions territorialisées et |  |  | 1 112 320 |  | 332 814 925 |  | 333 927 245 | 334 277 245 |
-| Dispositifs spécifiques de la politique de la ville |  |  | 759 268 |  | 302 045 426 |  | 302 804 694 |  |
+| 01 – Actions territorialisées et Dispositifs spécifiques de la politique de la ville | Prévision LFI 2018 |  | 1 112 320 |  | 332 814 925 |  | 333 927 245 | 334 277 245 |
+| + | Consommation 2018 |  | 759 268 |  | 302 045 426 |  | 302 804 694 |  |
 | 02 – Revitalisation économique et emploi | Prévision LFI 2018 |  | 26 268 998 |  | 21 480 000 | 2 581 002 | 50 330 000 | 50 330 000 |
 | + | Consommation 2018 |  | 24 807 002 |  | 30 880 704 | 2 374 522 | 58 062 228 |  |
 | 03 – Stratégie, ressources et évaluation | Prévision LFI 2018 | 19 966 354 | 5 000 000 | 200 000 | 4 200 000 |  | 29 366 354 | 29 366 354 |
@@ -8028,7 +8028,7 @@ A la date de rédaction de ce rapport, les données de 2018 relatives au NPNRU n
 | + | Consommation 2017 |  | 25 268 998 |  | 26 657 000 | 2 581 002 |  | 54 507 000 |
 | 03 – Stratégie, ressources et évaluation | Prévision LFI 2017 | 20 430 219 | 5 083 291 | 200 000 | 4 200 000 |  | 29 913 510 | 29 913 510 |
 | + | Consommation 2017 | 2 040 479 | 5 384 719 | 652 320 | 17 246 402 |  |  | 25 323 920 |
-| 04 – Rénovation urbaine et amélioration du cadre de vie |  |  |  |  | 100 036 000 |  | 100 036 000 | 100 036 000 |
+| 04 – Rénovation urbaine et amélioration du cadre de vie | Prévision LFI 2017 |  |  |  | 100 036 000 |  | 100 036 000 | 100 036 000 |
 | Total des AE prévues en LFI |  | 20 430 219 | 39 367 281 | 200 000 | 454 362 160 |  | 514 359 660 | 514 709 660 |
 | Total des AE consommées |  | 2 040 479 | 31 103 943 | 652 320 | 330 018 881 | 2 581 002 |  | 366 396 625 |
 <!-- /tableau -->
@@ -8046,7 +8046,7 @@ A la date de rédaction de ce rapport, les données de 2018 relatives au NPNRU n
 | + | Consommation 2017 |  | 25 268 998 |  | 26 657 000 | 2 581 002 |  | 54 507 000 |
 | 03 – Stratégie, ressources et évaluation | Prévision LFI 2017 | 20 430 219 | 5 083 291 | 200 000 | 4 200 000 |  | 29 913 510 | 29 913 510 |
 | + | Consommation 2017 | 2 040 479 | 8 476 289 | 37 074 | 16 638 437 |  |  | 27 192 279 |
-| 04 – Rénovation urbaine et amélioration du cadre de vie |  |  |  |  | 15 036 000 |  | 15 036 000 | 15 036 000 |
+| 04 – Rénovation urbaine et amélioration du cadre de vie | Prévision LFI 2017 |  |  |  | 15 036 000 |  | 15 036 000 | 15 036 000 |
 | Total des CP prévus en LFI |  | 20 430 219 | 39 367 281 | 200 000 | 369 362 160 |  | 429 359 660 | 429 709 660 |
 | Total des CP consommés |  | 2 040 479 | 34 529 946 | 37 074 | 329 417 747 | 2 581 002 |  | 368 606 248 |
 <!-- /tableau -->
@@ -8253,8 +8253,8 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX, PRISES EN CHARGE PAR L'ÉTAT 
 
 | Numéro et intitulé de l’action / sous-action |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 – Actions territorialisées et |  |  | 333 927 245 | 334 277 245 |  | 333 927 245 | 334 277 245 |
-| Dispositifs spécifiques de la politique de la ville |  |  | 302 754 899 | 302 754 899 |  | 302 804 694 | 302 804 694 |
+| 01 – Actions territorialisées et Dispositifs spécifiques de la politique de la ville | Prévision LFI |  | 333 927 245 | 334 277 245 |  | 333 927 245 | 334 277 245 |
+| + | Consommation |  | 302 754 899 | 302 754 899 |  | 302 804 694 | 302 804 694 |
 | 02 – Revitalisation économique et emploi | Prévision LFI |  | 50 330 000 | 50 330 000 |  | 50 330 000 | 50 330 000 |
 | + | Consommation |  | 58 062 228 | 58 062 228 |  | 58 062 228 | 58 062 228 |
 | 03 – Stratégie, ressources et évaluation | Prévision LFI | 19 966 354 | 9 400 000 | 29 366 354 | 19 966 354 | 9 400 000 | 29 366 354 |

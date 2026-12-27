@@ -1,0 +1,649 @@
+tableau	rangee	colonne	valeur	facteur	tags
+p007-t391	*	*			budget:budget-general etape:execution exercice:2007 mission:ecologie-et-developpement-durable unite:euro
+p007-t391	16	3	263942467		grandeur:ae
+p007-t391	16	4	410146042		grandeur:cp
+p008-t226	*	*			budget:budget-general etape:execution exercice:2007 mission:ecologie-et-developpement-durable unite:euro
+p008-t226	*	3			grandeur:ae
+p008-t226	*	5			grandeur:cp
+p008-t226	1	*			programme:p181
+p008-t226	3	*			action:p181-01 programme:p181
+p008-t226	5	*			action:p181-02 programme:p181
+p008-t226	7	*			action:p181-03 programme:p181
+p008-t226	9	*			action:p181-04 programme:p181
+p008-t226	11	*			action:p181-05 programme:p181
+p008-t226	15	*			programme:p153
+p008-t226	17	*			action:p153-01 programme:p153
+p008-t226	19	*			action:p153-02 programme:p153
+p008-t226	21	*			action:p153-03 programme:p153
+p008-t226	23	*			action:p153-04 programme:p153
+p008-t226	25	*			programme:p211
+p008-t226	27	*			action:p211-01 programme:p211
+p008-t226	29	*			action:p211-02 programme:p211
+p008-t226	31	*			action:p211-03 programme:p211
+p008-t226	33	*			action:p211-04 programme:p211
+p008-t226	35	*			action:p211-05 programme:p211
+p008-t226	37	*			action:p211-06 programme:p211
+p008-t226	39	*			action:p211-07 programme:p211
+p008-t226	41	*			action:p211-08 programme:p211
+p008-t226	1	3	-12074076		
+p008-t226	1	5	144832141		
+p008-t226	3	3	17335681		
+p008-t226	3	5	54527967		
+p008-t226	5	3	16435455		
+p008-t226	5	5	20496386		
+p008-t226	7	3	41128406		
+p008-t226	7	5	52072408		
+p008-t226	9	3	-97490162		
+p008-t226	9	5	6817262		
+p008-t226	11	3	10516544		
+p008-t226	11	5	10918118		
+p008-t226	15	3	189282074		
+p008-t226	15	5	180937889		
+p008-t226	17	3	39235143		
+p008-t226	17	5	35535247		
+p008-t226	19	3	8166828		
+p008-t226	19	5	8073000		
+p008-t226	21	3	67827048		
+p008-t226	21	5	68524148		
+p008-t226	23	3	74053055		
+p008-t226	23	5	68805494		
+p008-t226	25	3	86734469		
+p008-t226	25	5	84376012		
+p008-t226	27	3	18404977		
+p008-t226	27	5	19851610		
+p008-t226	29	3	2754729		
+p008-t226	29	5	2118529		
+p008-t226	31	3	2436591		
+p008-t226	31	5	2136951		
+p008-t226	33	3	60991		
+p008-t226	33	5	77486		
+p008-t226	35	3	56464183		
+p008-t226	35	5	53618679		
+p008-t226	37	3	3518845		
+p008-t226	37	5	3578787		
+p008-t226	39	3	1947881		
+p008-t226	39	5	1822405		
+p008-t226	41	3	1146272		
+p008-t226	41	5	1171565		
+p016-t254	*	*			budget:budget-general exercice:2007 grandeur:ae mission:ecologie-et-developpement-durable programme:p181 unite:euro
+p016-t254	*	3			titre:t3
+p016-t254	*	4			titre:t5
+p016-t254	*	5			titre:t6
+p016-t254	0	*			action:p181-01 etape:lfi
+p016-t254	1	*			action:p181-01 etape:execution
+p016-t254	2	*			action:p181-02 etape:lfi
+p016-t254	3	*			action:p181-02 etape:execution
+p016-t254	4	*			action:p181-03 etape:lfi
+p016-t254	5	*			action:p181-03 etape:execution
+p016-t254	6	*			action:p181-04 etape:lfi
+p016-t254	7	*			action:p181-04 etape:execution
+p016-t254	8	*			action:p181-05 etape:lfi
+p016-t254	9	*			action:p181-05 etape:execution
+p016-t254	10	*			etape:lfi
+p016-t254	14	*			etape:execution
+p016-t254	0	3	52166927		
+p016-t254	0	4	4270000		
+p016-t254	0	5	4612000		
+p016-t254	0	6	61048927		
+p016-t254	1	3	14559244		
+p016-t254	1	4	2201170		
+p016-t254	1	5	575267		
+p016-t254	1	6	17335681		
+p016-t254	2	3	8234453		
+p016-t254	2	5	2793000		
+p016-t254	2	6	11027453		
+p016-t254	3	3	7565821		
+p016-t254	3	4	4067503		
+p016-t254	3	5	4802131		
+p016-t254	3	6	16435455		
+p016-t254	4	3	10926324		
+p016-t254	4	4	9162865		
+p016-t254	4	5	29075000		
+p016-t254	4	6	49164189		
+p016-t254	5	3	13467698		
+p016-t254	5	4	6020784		
+p016-t254	5	5	21639924		
+p016-t254	5	6	41128406		
+p016-t254	6	3	7577021		
+p016-t254	6	5	50000		
+p016-t254	6	6	7627021		
+p016-t254	7	3	-98554297		
+p016-t254	7	4	681120		
+p016-t254	7	5	383015		
+p016-t254	7	6	-97490162		
+p016-t254	8	3	3727288		
+p016-t254	8	4	700000		
+p016-t254	8	5	6450000		
+p016-t254	8	6	10877288		
+p016-t254	9	3	4755359		
+p016-t254	9	4	28500		
+p016-t254	9	5	5732685		
+p016-t254	9	6	10516544		
+p016-t254	10	3	82632013		
+p016-t254	10	4	14132865		
+p016-t254	10	5	42980000		
+p016-t254	10	6	139744878		
+p016-t254	14	3	-58206175		
+p016-t254	14	4	12999077		
+p016-t254	14	5	33133022		
+p016-t254	14	6	-12074076		
+p016-t525	*	*			budget:budget-general exercice:2007 grandeur:cp mission:ecologie-et-developpement-durable programme:p181 unite:euro
+p016-t525	*	3			titre:t3
+p016-t525	*	4			titre:t5
+p016-t525	*	5			titre:t6
+p016-t525	0	*			action:p181-01 etape:lfi
+p016-t525	1	*			action:p181-01 etape:execution
+p016-t525	2	*			action:p181-02 etape:lfi
+p016-t525	3	*			action:p181-02 etape:execution
+p016-t525	4	*			action:p181-03 etape:lfi
+p016-t525	5	*			action:p181-03 etape:execution
+p016-t525	6	*			action:p181-04 etape:lfi
+p016-t525	7	*			action:p181-04 etape:execution
+p016-t525	8	*			action:p181-05 etape:lfi
+p016-t525	9	*			action:p181-05 etape:execution
+p016-t525	10	*			etape:lfi
+p016-t525	14	*			etape:execution
+p016-t525	0	3	54591885		
+p016-t525	0	4	4945042		
+p016-t525	0	5	3512000		
+p016-t525	0	6	63048927		
+p016-t525	1	3	48923866		
+p016-t525	1	4	1290133		
+p016-t525	1	5	4313968		
+p016-t525	1	6	54527967		
+p016-t525	2	3	6941453		
+p016-t525	2	5	2416000		
+p016-t525	2	6	9357453		
+p016-t525	3	3	9426426		
+p016-t525	3	4	331236		
+p016-t525	3	5	10738724		
+p016-t525	3	6	20496386		
+p016-t525	4	3	13026324		
+p016-t525	4	4	10880000		
+p016-t525	4	5	19161000		
+p016-t525	4	6	43067324		
+p016-t525	5	3	17760007		
+p016-t525	5	4	5423799		
+p016-t525	5	5	28888602		
+p016-t525	5	6	52072408		
+p016-t525	6	3	7229521		
+p016-t525	6	5	50000		
+p016-t525	6	6	7279521		
+p016-t525	7	3	6462324		
+p016-t525	7	4	57027		
+p016-t525	7	5	297911		
+p016-t525	7	6	6817262		
+p016-t525	8	3	3697288		
+p016-t525	8	4	800000		
+p016-t525	8	5	4846065		
+p016-t525	8	6	9343353		
+p016-t525	9	3	4286209		
+p016-t525	9	4	39149		
+p016-t525	9	5	6592760		
+p016-t525	9	6	10918118		
+p016-t525	10	3	85486471		
+p016-t525	10	4	16625042		
+p016-t525	10	5	29985065		
+p016-t525	10	6	132096578		
+p016-t525	14	3	86858832		
+p016-t525	14	4	7141344		
+p016-t525	14	5	50831965		
+p016-t525	14	6	144832141		
+p036-t221	*	*			budget:budget-general exercice:2007 mission:ecologie-et-developpement-durable programme:p181 unite:euro
+p036-t221	*	4			grandeur:ae titre:hors-t2
+p036-t221	*	5			etape:execution grandeur:ae
+p036-t221	*	7			grandeur:cp titre:hors-t2
+p036-t221	*	8			etape:execution grandeur:cp
+p036-t221	0	*			action:p181-01 etape:lfi
+p036-t221	1	*			action:p181-01
+p036-t221	2	*			action:p181-02 etape:lfi
+p036-t221	3	*			action:p181-02
+p036-t221	4	*			action:p181-03 etape:lfi
+p036-t221	5	*			action:p181-03
+p036-t221	6	*			action:p181-04 etape:lfi
+p036-t221	7	*			action:p181-04
+p036-t221	8	*			action:p181-05 etape:lfi
+p036-t221	9	*			action:p181-05
+p036-t221	10	*			etape:lfi
+p036-t221	0	4	61048927		
+p036-t221	0	7	63048927		
+p036-t221	1	4	17335681		etape:execution
+p036-t221	1	5	17335681		
+p036-t221	1	7	54527967		etape:execution
+p036-t221	1	8	54527967		
+p036-t221	2	4	11027453		
+p036-t221	2	7	9357453		
+p036-t221	3	4	16435455		etape:execution
+p036-t221	3	5	16435455		
+p036-t221	3	7	20496386		etape:execution
+p036-t221	3	8	20496386		
+p036-t221	4	4	49164189		
+p036-t221	4	7	43067324		
+p036-t221	5	4	41128406		etape:execution
+p036-t221	5	5	41128406		
+p036-t221	5	7	52072408		etape:execution
+p036-t221	5	8	52072408		
+p036-t221	6	4	7627021		
+p036-t221	6	7	7279521		
+p036-t221	7	4	-97490162		etape:execution
+p036-t221	7	5	-97490162		
+p036-t221	7	7	6817262		etape:execution
+p036-t221	7	8	6817262		
+p036-t221	8	4	10877288		
+p036-t221	8	7	9343353		
+p036-t221	9	4	10516544		etape:execution
+p036-t221	9	5	10516544		
+p036-t221	9	7	10918118		etape:execution
+p036-t221	9	8	10918118		
+p036-t221	10	4	139744878		
+p036-t221	10	7	132096578		
+p036-t221	13	4	-12074076		etape:execution
+p036-t221	13	5	-12074076		
+p036-t221	13	7	144832141		etape:execution
+p036-t221	13	8	144832141		
+p077-t254	*	*			budget:budget-general exercice:2007 grandeur:ae mission:ecologie-et-developpement-durable programme:p153 unite:euro
+p077-t254	*	3			titre:t3
+p077-t254	*	4			titre:t5
+p077-t254	*	5			titre:t6
+p077-t254	0	*			action:p153-01 etape:lfi
+p077-t254	1	*			action:p153-01 etape:execution
+p077-t254	2	*			action:p153-02 etape:lfi
+p077-t254	3	*			action:p153-02 etape:execution
+p077-t254	4	*			action:p153-03 etape:lfi
+p077-t254	5	*			action:p153-03 etape:execution
+p077-t254	6	*			action:p153-04 etape:lfi
+p077-t254	7	*			action:p153-04 etape:execution
+p077-t254	8	*			etape:lfi
+p077-t254	12	*			etape:execution
+p077-t254	0	3	39562672		
+p077-t254	0	4	490000		
+p077-t254	0	5	1777100		
+p077-t254	0	6	41829772		
+p077-t254	1	3	36524085		
+p077-t254	1	4	161341		
+p077-t254	1	5	2549717		
+p077-t254	1	6	39235143		
+p077-t254	2	3	4887759		
+p077-t254	2	4	170000		
+p077-t254	2	5	1769000		
+p077-t254	2	6	6826759		
+p077-t254	3	3	4774149		
+p077-t254	3	4	1338816		
+p077-t254	3	5	2053863		
+p077-t254	3	6	8166828		
+p077-t254	4	3	50067000		
+p077-t254	4	5	15163379		
+p077-t254	4	6	65230379		
+p077-t254	5	3	54967734		
+p077-t254	5	4	493644		
+p077-t254	5	5	12365670		
+p077-t254	5	6	67827048		
+p077-t254	6	3	37415000		
+p077-t254	6	5	48264448		
+p077-t254	6	6	85679448		
+p077-t254	7	3	31684649		
+p077-t254	7	4	1181565		
+p077-t254	7	5	41186841		
+p077-t254	7	6	74053055		
+p077-t254	8	3	131932431		
+p077-t254	8	4	660000		
+p077-t254	8	5	66973927		
+p077-t254	8	6	199566358		
+p077-t254	12	3	127950617		
+p077-t254	12	4	3175366		
+p077-t254	12	5	58156091		
+p077-t254	12	6	189282074		
+p077-t513	*	*			budget:budget-general exercice:2007 grandeur:cp mission:ecologie-et-developpement-durable programme:p153 unite:euro
+p077-t513	*	3			titre:t3
+p077-t513	*	4			titre:t5
+p077-t513	*	5			titre:t6
+p077-t513	0	*			action:p153-01 etape:lfi
+p077-t513	1	*			action:p153-01 etape:execution
+p077-t513	2	*			action:p153-02 etape:lfi
+p077-t513	3	*			action:p153-02 etape:execution
+p077-t513	4	*			action:p153-03 etape:lfi
+p077-t513	5	*			action:p153-03 etape:execution
+p077-t513	6	*			action:p153-04 etape:lfi
+p077-t513	7	*			action:p153-04 etape:execution
+p077-t513	8	*			etape:lfi
+p077-t513	12	*			etape:execution
+p077-t513	0	3	31957672		
+p077-t513	0	4	430000		
+p077-t513	0	5	4132900		
+p077-t513	0	6	36520572		
+p077-t513	1	3	27794917		
+p077-t513	1	4	299866		
+p077-t513	1	5	7440464		
+p077-t513	1	6	35535247		
+p077-t513	2	3	5327759		
+p077-t513	2	4	170000		
+p077-t513	2	5	1269000		
+p077-t513	2	6	6766759		
+p077-t513	3	3	4864724		
+p077-t513	3	4	882802		
+p077-t513	3	5	2325474		
+p077-t513	3	6	8073000		
+p077-t513	4	3	48067000		
+p077-t513	4	5	15792809		
+p077-t513	4	6	63859809		
+p077-t513	5	3	57140562		
+p077-t513	5	4	151000		
+p077-t513	5	5	11232586		
+p077-t513	5	6	68524148		
+p077-t513	6	3	35935500		
+p077-t513	6	5	44584518		
+p077-t513	6	6	80520018		
+p077-t513	7	3	30296305		
+p077-t513	7	4	711388		
+p077-t513	7	5	37797801		
+p077-t513	7	6	68805494		
+p077-t513	8	3	121287931		
+p077-t513	8	4	600000		
+p077-t513	8	5	65779227		
+p077-t513	8	6	187667158		
+p077-t513	12	3	120096508		
+p077-t513	12	4	2045056		
+p077-t513	12	5	58796325		
+p077-t513	12	6	180937889		
+p094-t221	*	*			budget:budget-general exercice:2007 mission:ecologie-et-developpement-durable programme:p153 unite:euro
+p094-t221	*	4			grandeur:ae titre:hors-t2
+p094-t221	*	5			etape:execution grandeur:ae
+p094-t221	*	7			grandeur:cp titre:hors-t2
+p094-t221	*	8			etape:execution grandeur:cp
+p094-t221	0	*			action:p153-01 etape:lfi
+p094-t221	1	*			action:p153-01
+p094-t221	2	*			action:p153-02 etape:lfi
+p094-t221	3	*			action:p153-02
+p094-t221	4	*			action:p153-03 etape:lfi
+p094-t221	5	*			action:p153-03
+p094-t221	6	*			action:p153-04 etape:lfi
+p094-t221	7	*			action:p153-04
+p094-t221	8	*			etape:lfi
+p094-t221	0	4	41829772		
+p094-t221	0	7	36520572		
+p094-t221	1	4	39235143		etape:execution
+p094-t221	1	5	39235143		
+p094-t221	1	7	35535247		etape:execution
+p094-t221	1	8	35535247		
+p094-t221	2	4	6826759		
+p094-t221	2	7	6766759		
+p094-t221	3	4	8166828		etape:execution
+p094-t221	3	5	8166828		
+p094-t221	3	7	8073000		etape:execution
+p094-t221	3	8	8073000		
+p094-t221	4	4	65230379		
+p094-t221	4	7	63859809		
+p094-t221	5	4	67827048		etape:execution
+p094-t221	5	5	67827048		
+p094-t221	5	7	68524148		etape:execution
+p094-t221	5	8	68524148		
+p094-t221	6	4	85679448		
+p094-t221	6	7	80520018		
+p094-t221	7	4	74053055		etape:execution
+p094-t221	7	5	74053055		
+p094-t221	7	7	68805494		etape:execution
+p094-t221	7	8	68805494		
+p094-t221	8	4	199566358		
+p094-t221	8	7	187667158		
+p094-t221	11	4	189282074		etape:execution
+p094-t221	11	5	189282074		
+p094-t221	11	7	180937889		etape:execution
+p094-t221	11	8	180937889		
+p142-t254	*	*			budget:budget-general exercice:2007 grandeur:ae mission:ecologie-et-developpement-durable programme:p211 unite:euro
+p142-t254	*	3			titre:t2
+p142-t254	*	4			titre:t3
+p142-t254	*	5			titre:t5
+p142-t254	*	6			titre:t6
+p142-t254	0	*			action:p211-01 etape:lfi
+p142-t254	1	*			action:p211-01 etape:execution
+p142-t254	2	*			action:p211-02 etape:lfi
+p142-t254	3	*			action:p211-02 etape:execution
+p142-t254	4	*			action:p211-03 etape:lfi
+p142-t254	5	*			action:p211-03 etape:execution
+p142-t254	6	*			action:p211-04 etape:lfi
+p142-t254	7	*			action:p211-04 etape:execution
+p142-t254	8	*			action:p211-05 etape:lfi
+p142-t254	9	*			action:p211-05 etape:execution
+p142-t254	10	*			action:p211-06 etape:lfi
+p142-t254	11	*			action:p211-06 etape:execution
+p142-t254	12	*			action:p211-07 etape:lfi
+p142-t254	13	*			action:p211-07 etape:execution
+p142-t254	14	*			action:p211-08 etape:lfi
+p142-t254	15	*			action:p211-08 etape:execution
+p142-t254	16	*			etape:lfi
+p142-t254	20	*			etape:execution
+p142-t254	0	4	12295235		
+p142-t254	0	6	7471965		
+p142-t254	0	7	19767200		
+p142-t254	1	4	11452028		
+p142-t254	1	5	-61848		
+p142-t254	1	6	7014797		
+p142-t254	1	7	18404977		
+p142-t254	2	4	2502256		
+p142-t254	2	5	150000		
+p142-t254	2	6	456000		
+p142-t254	2	7	3108256		
+p142-t254	3	4	2287784		
+p142-t254	3	6	466945		
+p142-t254	3	7	2754729		
+p142-t254	4	4	715069		
+p142-t254	4	6	1727543		
+p142-t254	4	7	2442612		
+p142-t254	5	4	231464		
+p142-t254	5	6	2205127		
+p142-t254	5	7	2436591		
+p142-t254	6	4	1843418		
+p142-t254	6	7	1843418		
+p142-t254	7	4	60991		
+p142-t254	7	7	60991		
+p142-t254	8	3	225912943		
+p142-t254	8	4	88997518		
+p142-t254	8	5	6845801		
+p142-t254	8	7	321756262		
+p142-t254	9	3	8576692		
+p142-t254	9	4	44705850		
+p142-t254	9	5	3175641		
+p142-t254	9	6	6000		
+p142-t254	9	7	56464183		
+p142-t254	10	4	2048624		
+p142-t254	10	6	62500		
+p142-t254	10	7	2111124		
+p142-t254	11	4	3395345		
+p142-t254	11	6	123500		
+p142-t254	11	7	3518845		
+p142-t254	12	4	3254808		
+p142-t254	12	6	888727		
+p142-t254	12	7	4143535		
+p142-t254	13	4	1160997		
+p142-t254	13	5	33447		
+p142-t254	13	6	753437		
+p142-t254	13	7	1947881		
+p142-t254	14	3	1134057		
+p142-t254	14	4	796252		
+p142-t254	14	7	1930309		
+p142-t254	15	3	692755		
+p142-t254	15	4	453517		
+p142-t254	15	7	1146272		
+p142-t254	16	3	227047000		
+p142-t254	16	4	112453180		
+p142-t254	16	5	6995801		
+p142-t254	16	6	10606735		
+p142-t254	16	7	357102716		
+p142-t254	20	3	9269447		
+p142-t254	20	4	63747976		
+p142-t254	20	5	3147240		
+p142-t254	20	6	10569806		
+p142-t254	20	7	86734469		
+p143-t254	*	*			budget:budget-general exercice:2007 grandeur:cp mission:ecologie-et-developpement-durable programme:p211 unite:euro
+p143-t254	*	3			titre:t2
+p143-t254	*	4			titre:t3
+p143-t254	*	5			titre:t5
+p143-t254	*	6			titre:t6
+p143-t254	0	*			action:p211-01 etape:lfi
+p143-t254	1	*			action:p211-01 etape:execution
+p143-t254	2	*			action:p211-02 etape:lfi
+p143-t254	3	*			action:p211-02 etape:execution
+p143-t254	4	*			action:p211-03 etape:lfi
+p143-t254	5	*			action:p211-03 etape:execution
+p143-t254	6	*			action:p211-04 etape:lfi
+p143-t254	7	*			action:p211-04 etape:execution
+p143-t254	8	*			action:p211-05 etape:lfi
+p143-t254	9	*			action:p211-05 etape:execution
+p143-t254	10	*			action:p211-06 etape:lfi
+p143-t254	11	*			action:p211-06 etape:execution
+p143-t254	12	*			action:p211-07 etape:lfi
+p143-t254	13	*			action:p211-07 etape:execution
+p143-t254	14	*			action:p211-08 etape:lfi
+p143-t254	15	*			action:p211-08 etape:execution
+p143-t254	16	*			etape:lfi
+p143-t254	20	*			etape:execution
+p143-t254	0	4	12295235		
+p143-t254	0	6	7470431		
+p143-t254	0	7	19765666		
+p143-t254	1	4	11370836		
+p143-t254	1	6	8480774		
+p143-t254	1	7	19851610		
+p143-t254	2	4	2502256		
+p143-t254	2	5	150000		
+p143-t254	2	6	456000		
+p143-t254	2	7	3108256		
+p143-t254	3	4	1651981		
+p143-t254	3	6	466548		
+p143-t254	3	7	2118529		
+p143-t254	4	4	715069		
+p143-t254	4	6	1818651		
+p143-t254	4	7	2533720		
+p143-t254	5	4	92442		
+p143-t254	5	6	2044509		
+p143-t254	5	7	2136951		
+p143-t254	6	4	1843418		
+p143-t254	6	7	1843418		
+p143-t254	7	4	77486		
+p143-t254	7	7	77486		
+p143-t254	8	3	225912943		
+p143-t254	8	4	48574211		
+p143-t254	8	5	5679534		
+p143-t254	8	7	280166688		
+p143-t254	9	3	8576692		
+p143-t254	9	4	40340553		
+p143-t254	9	5	4695434		
+p143-t254	9	6	6000		
+p143-t254	9	7	53618679		
+p143-t254	10	4	2048624		
+p143-t254	10	6	62500		
+p143-t254	10	7	2111124		
+p143-t254	11	4	3455287		
+p143-t254	11	6	123500		
+p143-t254	11	7	3578787		
+p143-t254	12	4	3254808		
+p143-t254	12	6	888727		
+p143-t254	12	7	4143535		
+p143-t254	13	4	1109836		
+p143-t254	13	6	712569		
+p143-t254	13	7	1822405		
+p143-t254	14	3	1134057		
+p143-t254	14	4	796252		
+p143-t254	14	7	1930309		
+p143-t254	15	3	692755		
+p143-t254	15	4	478810		
+p143-t254	15	7	1171565		
+p143-t254	16	3	227047000		
+p143-t254	16	4	72029873		
+p143-t254	16	5	5829534		
+p143-t254	16	6	10696309		
+p143-t254	16	7	315602716		
+p143-t254	20	3	9269447		
+p143-t254	20	4	58577231		
+p143-t254	20	5	4695434		
+p143-t254	20	6	11833900		
+p143-t254	20	7	84376012		
+p161-t221	*	*			budget:budget-general exercice:2007 mission:ecologie-et-developpement-durable programme:p211 unite:euro
+p161-t221	*	3			grandeur:ae titre:t2
+p161-t221	*	4			grandeur:ae titre:hors-t2
+p161-t221	*	5			etape:execution grandeur:ae
+p161-t221	*	6			grandeur:cp titre:t2
+p161-t221	*	7			grandeur:cp titre:hors-t2
+p161-t221	*	8			etape:execution grandeur:cp
+p161-t221	0	*			action:p211-01 etape:lfi
+p161-t221	1	*			action:p211-01
+p161-t221	2	*			action:p211-02 etape:lfi
+p161-t221	3	*			action:p211-02
+p161-t221	4	*			action:p211-03 etape:lfi
+p161-t221	5	*			action:p211-03
+p161-t221	6	*			action:p211-04 etape:lfi
+p161-t221	7	*			action:p211-04
+p161-t221	8	*			action:p211-05 etape:lfi
+p161-t221	9	*			action:p211-05
+p161-t221	10	*			action:p211-06 etape:lfi
+p161-t221	11	*			action:p211-06
+p161-t221	12	*			action:p211-07 etape:lfi
+p161-t221	13	*			action:p211-07
+p161-t221	14	*			action:p211-08 etape:lfi
+p161-t221	15	*			action:p211-08
+p161-t221	16	*			etape:lfi
+p161-t221	0	4	19767200		
+p161-t221	0	7	19765666		
+p161-t221	1	4	18404977		etape:execution
+p161-t221	1	5	18404977		
+p161-t221	1	7	19851610		etape:execution
+p161-t221	1	8	19851610		
+p161-t221	2	4	3108256		
+p161-t221	2	7	3108256		
+p161-t221	3	4	2754729		etape:execution
+p161-t221	3	5	2754729		
+p161-t221	3	7	2118529		etape:execution
+p161-t221	3	8	2118529		
+p161-t221	4	4	2442612		
+p161-t221	4	7	2533720		
+p161-t221	5	4	2436591		etape:execution
+p161-t221	5	5	2436591		
+p161-t221	5	7	2136951		etape:execution
+p161-t221	5	8	2136951		
+p161-t221	6	4	1843418		
+p161-t221	6	7	1843418		
+p161-t221	7	4	60991		etape:execution
+p161-t221	7	5	60991		
+p161-t221	7	7	77486		etape:execution
+p161-t221	7	8	77486		
+p161-t221	8	3	225912943		
+p161-t221	8	4	95843319		
+p161-t221	8	6	225912943		
+p161-t221	8	7	54253745		
+p161-t221	9	3	8576692		etape:execution
+p161-t221	9	4	47887491		etape:execution
+p161-t221	9	5	56464183		
+p161-t221	9	6	8576692		etape:execution
+p161-t221	9	7	45041987		etape:execution
+p161-t221	9	8	53618679		
+p161-t221	10	4	2111124		
+p161-t221	10	7	2111124		
+p161-t221	11	4	3518845		etape:execution
+p161-t221	11	5	3518845		
+p161-t221	11	7	3578787		etape:execution
+p161-t221	11	8	3578787		
+p161-t221	12	4	4143535		
+p161-t221	12	7	4143535		
+p161-t221	13	4	1947881		etape:execution
+p161-t221	13	5	1947881		
+p161-t221	13	7	1822405		etape:execution
+p161-t221	13	8	1822405		
+p161-t221	14	3	1134057		
+p161-t221	14	4	796252		
+p161-t221	14	6	1134057		
+p161-t221	14	7	796252		
+p161-t221	15	3	692755		etape:execution
+p161-t221	15	4	453517		etape:execution
+p161-t221	15	5	1146272		
+p161-t221	15	6	692755		etape:execution
+p161-t221	15	7	478810		etape:execution
+p161-t221	15	8	1171565		
+p161-t221	16	3	227047000		
+p161-t221	16	4	130055716		
+p161-t221	16	6	227047000		
+p161-t221	16	7	88555716		
+p161-t221	19	3	9269447		etape:execution
+p161-t221	19	4	77465022		etape:execution
+p161-t221	19	5	86734469		
+p161-t221	19	6	9269447		etape:execution
+p161-t221	19	7	75106565		etape:execution
+p161-t221	19	8	84376012		

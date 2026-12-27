@@ -391,7 +391,7 @@ La colonne « ETPT » est renseignée de la façon suivante :
 | + | Consommation | 315 148 263 | 338 678 315 | 330 875 143 | 339 658 485 |
 | 01 Urbanisme, aménagement et sites - planification | Prévision LFI y.c. FDC et ADP | 77 081 500 | 74 525 634 | 75 731 500 | 73 244 166 |
 | + | Consommation | 56 525 974 | 77 683 286 | 80 986 538 | 77 934 392 |
-| 02 Appui technique |  |  | 123 229 |  | 0 |
+| 02 Appui technique | Consommation |  | 123 229 |  | 0 |
 | 07 Gestion des milieux et biodiversité | Prévision LFI y.c. FDC et ADP | 283 282 730 | 280 013 789 | 276 931 595 | 278 065 711 |
 | + | Consommation | 258 622 289 | 260 871 800 | 249 888 605 | 261 724 093 |
 | 159 Information géographique et cartographique | Prévision LFI y.c. FDC et ADP | 73 650 000 | 81 942 889 | 73 650 000 | 81 936 787 |
@@ -450,7 +450,7 @@ La colonne « ETPT » est renseignée de la façon suivante :
 | + | Consommation | 209 914 166 | 207 708 986 | 209 914 166 | 207 708 986 |
 | 16 Personnels oeuvrant pour les politiques du programme "Prévention des risques" | Prévision LFI y.c. FDC et ADP | 189 250 937 | 203 476 896 | 189 250 937 | 203 476 896 |
 | + | Consommation | 205 109 846 | 210 178 984 | 205 109 846 | 210 178 984 |
-| 18 Personnels relevant de programmes d’autres ministères |  | 68 685 254 | 35 630 511 | 68 685 254 | 35 630 511 |
+| 18 Personnels relevant de programmes d’autres ministères | Consommation | 68 685 254 | 35 630 511 | 68 685 254 | 35 630 511 |
 | 22 Personnels transférés aux collectivités territoriales | Prévision LFI y.c. FDC et ADP | 31 057 615 | 243 856 639 | 31 057 615 | 243 856 639 |
 | + | Consommation | 96 433 100 | 229 597 819 | 96 433 100 | 229 597 819 |
 | 23 Personnels oeuvrant pour les politiques des programmes "énergie, climat et après-mines" (libellé modifié) | Prévision LFI y.c. FDC et ADP | 48 495 586 | 54 991 487 | 48 495 586 | 54 991 487 |
@@ -8163,7 +8163,7 @@ La Trame verte et bleue (TVB), dispositif prévu par la loi de programmation rel
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Urbanisme, aménagement et sites - planification | Prévision LFI 2011 | 25 923 984 | 4 000 000 | 44 439 650 | 0 | 74 363 634 | 74 525 634 |
 | + |  | Consommation 2011 | 27 243 176 | 852 639 | 49 587 471 | 0 | 77 683 286 |  |
-| 02 | Appui technique |  | 13 447 |  | 109 782 |  | 123 229 |  |
+| 02 | Appui technique | Consommation 2011 | 13 447 |  | 109 782 |  | 123 229 |  |
 | 07 | Gestion des milieux et biodiversité | Prévision LFI 2011 | 172 765 892 | 1 826 000 | 101 121 897 |  | 275 713 789 | 280 013 789 |
 | + |  | Consommation 2011 | 169 032 332 | 2 154 799 | 89 684 669 |  | 260 871 800 |  |
 | Total des AE prévues en LFI |  |  | 198 689 876 | 5 826 000 | 145 561 547 | 0 | 350 077 423 | 354 539 423 |
@@ -9027,7 +9027,7 @@ Le coût de gestion du réseau Natura 2000 (indicateur 6.1) fait l'objet d'une d
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Urbanisme, aménagement et sites - planification | Prévision LFI |  | 74 363 634 | 74 525 634 |  | 73 082 166 | 73 244 166 |
 | + |  | Consommation |  | 77 683 286 | 77 683 286 |  | 77 934 392 | 77 934 392 |
-| 02 | Appui technique |  |  | 123 229 | 123 229 |  | 0 | 0 |
+| 02 | Appui technique | Consommation |  | 123 229 | 123 229 |  | 0 | 0 |
 | 07 | Gestion des milieux et biodiversité | Prévision LFI |  | 275 713 789 | 280 013 789 |  | 272 203 081 | 278 065 711 |
 | + |  | Consommation |  | 260 871 800 | 260 871 800 |  | 261 724 093 | 261 724 093 |
 | Total des crédits prévus en LFI |  |  |  | 350 077 423 | 354 539 423 |  | 345 285 247 | 351 309 877 |
@@ -17954,8 +17954,8 @@ Le bilan stratégique du programme 217 avec près des deux tiers des prévisions
 | 16 | Personnels oeuvrant pour les politiques du programme | 203 476 896 |  |  |  |  | 203 476 896 | 203 476 896 |
 | + |  | 210 178 984 |  |  |  |  | 210 178 984 |  |
 |  | "Prévention des risques" |  |  |  |  |  |  |  |
-| 18 | Personnels relevant de |  |  |  |  |  |  |  |
-|  | programmes d’autres ministères | 35 630 511 |  |  |  |  | 35 630 511 |  |
+| 18 | Personnels relevant de programmes d’autres ministères |  |  |  |  |  |  |  |
+| + |  | 35 630 511 |  |  |  |  | 35 630 511 |  |
 | 22 | Personnels transférés aux collectivités territoriales | 30 556 639 |  |  |  |  | 30 556 639 | 243 856 639 |
 | + |  | 229 596 915 | 904 |  |  |  | 229 597 819 |  |
 | 23 | Personnels oeuvrant pour les politiques des programmes | 54 991 487 |  |  |  |  | 54 991 487 | 54 991 487 |
@@ -18029,8 +18029,8 @@ Le bilan stratégique du programme 217 avec près des deux tiers des prévisions
 | 16 | Personnels oeuvrant pour les politiques du programme | 203 476 896 |  |  |  |  | 203 476 896 | 203 476 896 |
 | + |  | 210 178 984 |  |  |  |  | 210 178 984 |  |
 |  | "Prévention des risques" |  |  |  |  |  |  |  |
-| 18 | Personnels relevant de |  |  |  |  |  |  |  |
-|  | programmes d’autres ministères | 35 630 511 |  |  |  |  | 35 630 511 |  |
+| 18 | Personnels relevant de programmes d’autres ministères |  |  |  |  |  |  |  |
+| + |  | 35 630 511 |  |  |  |  | 35 630 511 |  |
 | 22 | Personnels transférés aux collectivités territoriales | 30 556 639 |  |  |  |  | 30 556 639 | 243 856 639 |
 | + |  | 229 596 915 | 904 |  |  |  | 229 597 819 |  |
 | 23 | Personnels oeuvrant pour les politiques des programmes | 54 991 487 |  |  |  |  | 54 991 487 | 54 991 487 |
@@ -19098,7 +19098,7 @@ Les dispositifs d’incitation pour l’emploi des travailleurs handicapés doiv
 | + |  | Consommation | 207 708 986 | 0 | 207 708 986 | 207 708 986 | 0 | 207 708 986 |
 | 16 | Personnels oeuvrant pour les politiques du programme "Prévention des risques" | Prévision LFI | 203 476 896 | 0 | 203 476 896 | 203 476 896 | 0 | 203 476 896 |
 | + |  | Consommation | 210 178 984 | 0 | 210 178 984 | 210 178 984 | 0 | 210 178 984 |
-| 18 | Personnels relevant de programmes d’autres ministères |  | 35 630 511 | 0 | 35 630 511 | 35 630 511 | 0 | 35 630 511 |
+| 18 | Personnels relevant de programmes d’autres ministères | Consommation | 35 630 511 | 0 | 35 630 511 | 35 630 511 | 0 | 35 630 511 |
 | 22 | Personnels transférés aux collectivités territoriales | Prévision LFI | 30 556 639 | 0 | 243 856 639 | 30 556 639 | 0 | 243 856 639 |
 | + |  | Consommation | 229 596 915 | 904 | 229 597 819 | 229 596 915 | 904 | 229 597 819 |
 | 23 | Personnels oeuvrant pour les politiques des programmes "énergie, climat et après-mines" (libellé modifié) | Prévision LFI | 54 991 487 | 0 | 54 991 487 | 54 991 487 | 0 | 54 991 487 |

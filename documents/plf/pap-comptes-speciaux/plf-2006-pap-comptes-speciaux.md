@@ -1176,8 +1176,7 @@ Autorisations d’engagement
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Production et création audiovisuelles |  | 215.329.000 | 215.329.000 |  |
-| 02 | Promotion et vente de programmes audiovisuels en France et sur les |  |  |  |  |
-|  | marchés étrangers |  | 4.230.000 | 4.230.000 |  |
+| 02 | Promotion et vente de programmes audiovisuels en France et sur les marchés étrangers |  | 4.230.000 | 4.230.000 |  |
 | 03 | Soutien aux industries techniques |  | 1.550.000 | 1.550.000 |  |
 | 04 | Fonction support | 10.661.000 |  | 10.661.000 |  |
 | Totaux |  | 10.661.000 | 221.109.000 | 231.770.000 |  |
@@ -1191,8 +1190,7 @@ Crédits de paiement
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Production et création audiovisuelles |  | 215.329.000 | 215.329.000 |  |
-| 02 | Promotion et vente de programmes audiovisuels en France et sur les |  |  |  |  |
-|  | marchés étrangers |  | 4.230.000 | 4.230.000 |  |
+| 02 | Promotion et vente de programmes audiovisuels en France et sur les marchés étrangers |  | 4.230.000 | 4.230.000 |  |
 | 03 | Soutien aux industries techniques |  | 1.550.000 | 1.550.000 |  |
 | 04 | Fonction support | 10.661.000 |  | 10.661.000 |  |
 | Totaux |  | 10.661.000 | 221.109.000 | 231.770.000 |  |
@@ -1685,8 +1683,7 @@ Autorisations d’engagement
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- |
-| 01 | Soutien à l’expression radiophonique |  |  |  |  |
-|  | locale |  | 23.655.000 | 23.655.000 |  |
+| 01 | Soutien à l’expression radiophonique locale |  | 23.655.000 | 23.655.000 |  |
 | 02 | Fonction support | 95.000 |  | 95.000 |  |
 | Totaux |  | 95.000 | 23.655.000 | 23.750.000 |  |
 <!-- /tableau -->
@@ -1698,8 +1695,7 @@ Crédits de paiement
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- |
-| 01 | Soutien à l’expression radiophonique |  |  |  |  |
-|  | locale |  | 23.655.000 | 23.655.000 |  |
+| 01 | Soutien à l’expression radiophonique locale |  | 23.655.000 | 23.655.000 |  |
 | 02 | Fonction support | 95.000 |  | 95.000 |  |
 | Totaux |  | 95.000 | 23.655.000 | 23.750.000 |  |
 <!-- /tableau -->
@@ -2007,8 +2003,7 @@ Autorisations d’engagement
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Radars | 50.000.000 | 70.000.000 |  | 120.000.000 |  |
-| 02 | Aide au financement du permis de |  |  |  |  |  |
-|  | conduire des jeunes |  |  | 11.000.000 | 11.000.000 |  |
+| 02 | Aide au financement du permis de conduire des jeunes |  |  | 11.000.000 | 11.000.000 |  |
 | 03 | Fichier national du permis de conduire |  | 9.000.000 |  | 9.000.000 |  |
 | Totaux |  | 50.000.000 | 79.000.000 | 11.000.000 | 140.000.000 |  |
 <!-- /tableau -->
@@ -2021,8 +2016,7 @@ Crédits de paiement
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Radars | 50.000.000 | 70.000.000 |  | 120.000.000 |  |
-| 02 | Aide au financement du permis de |  |  |  |  |  |
-|  | conduire des jeunes |  |  | 11.000.000 | 11.000.000 |  |
+| 02 | Aide au financement du permis de conduire des jeunes |  |  | 11.000.000 | 11.000.000 |  |
 | 03 | Fichier national du permis de conduire |  | 9.000.000 |  | 9.000.000 |  |
 | Totaux |  | 50.000.000 | 79.000.000 | 11.000.000 | 140.000.000 |  |
 <!-- /tableau -->
@@ -2888,8 +2882,7 @@ Autorisations d’engagement
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- |
-| 01 | Contribution au désendettement de |  |  |  |  |
-|  | l’État | 60.000.000 |  | 60.000.000 |  |
+| 01 | Contribution au désendettement de l’État | 60.000.000 |  | 60.000.000 |  |
 | 02 | Dépenses immobilières |  | 340.000.000 | 340.000.000 |  |
 | Totaux |  | 60.000.000 | 340.000.000 | 400.000.000 |  |
 <!-- /tableau -->
@@ -2901,8 +2894,7 @@ Crédits de paiement
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- |
-| 01 | Contribution au désendettement de |  |  |  |  |
-|  | l’État | 60.000.000 |  | 60.000.000 |  |
+| 01 | Contribution au désendettement de l’État | 60.000.000 |  | 60.000.000 |  |
 | 02 | Dépenses immobilières |  | 340.000.000 | 340.000.000 |  |
 | Totaux |  | 60.000.000 | 340.000.000 | 400.000.000 |  |
 <!-- /tableau -->
@@ -3234,14 +3226,11 @@ Autorisations d’engagement
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 7 › Dépenses d’opérations financières | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- |
-| 01 | Augmentations de capital, dotations en fonds propres, avances d’actionnaire |  |  |
-|  | et prêts assimilés | 1.900.000.000 |  |
-| › 02 | Désendettement de l’État ou |  |  |
-|  | d’établissements publics de l’État | 11.950.000.000 |  |
+| 01 | Augmentations de capital, dotations en fonds propres, avances d’actionnaire et prêts assimilés | 1.900.000.000 |  |
+| › 02 | Désendettement de l’État ou d’établissements publics de l’État | 11.950.000.000 |  |
 | › 03 | Achats ou souscriptions de titres, parts ou droits de société |  |  |
 | › 04 | Autres investissements financiers de nature patrimoniale |  |  |
-| › 05 | Prestations de services : commissions bancaires, frais juridiques et frais liés aux opérations de gestion des |  |  |
-|  | participations financières de l’État | 150.000.000 |  |
+| › 05 | Prestations de services : commissions bancaires, frais juridiques et frais liés aux opérations de gestion des participations financières de l’État | 150.000.000 |  |
 | Totaux |  | 14.000.000.000 |  |
 <!-- /tableau -->
 
@@ -3252,14 +3241,11 @@ Crédits de paiement
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 7 › Dépenses d’opérations financières | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- |
-| 01 | Augmentations de capital, dotations en fonds propres, avances d’actionnaire |  |  |
-|  | et prêts assimilés | 1.900.000.000 |  |
-| › 02 | Désendettement de l’État ou |  |  |
-|  | d’établissements publics de l’État | 11.950.000.000 |  |
+| 01 | Augmentations de capital, dotations en fonds propres, avances d’actionnaire et prêts assimilés | 1.900.000.000 |  |
+| › 02 | Désendettement de l’État ou d’établissements publics de l’État | 11.950.000.000 |  |
 | › 03 | Achats ou souscriptions de titres, parts ou droits de société |  |  |
 | › 04 | Autres investissements financiers de nature patrimoniale |  |  |
-| › 05 | Prestations de services : commissions bancaires, frais juridiques et frais liés aux opérations de gestion des |  |  |
-|  | participations financières de l’État | 150.000.000 |  |
+| › 05 | Prestations de services : commissions bancaires, frais juridiques et frais liés aux opérations de gestion des participations financières de l’État | 150.000.000 |  |
 | Totaux |  | 14.000.000.000 |  |
 <!-- /tableau -->
 
@@ -4113,10 +4099,8 @@ Autorisations d’engagement
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- |
-| 01 | Fonctionnaires civils relevant du code des pensions civiles et militaires de |  |  |  |  |
-|  | retraite | 29.616.200.000 | 2.508.100.000 | 32.124.300.000 |  |
-| › 02 | Militaires relevant du code des |  |  |  |  |
-|  | pensions civiles et militaires de retraite | 8.323.000.000 | 50.000.000 | 8.373.000.000 |  |
+| 01 | Fonctionnaires civils relevant du code des pensions civiles et militaires de retraite | 29.616.200.000 | 2.508.100.000 | 32.124.300.000 |  |
+| › 02 | Militaires relevant du code des pensions civiles et militaires de retraite | 8.323.000.000 | 50.000.000 | 8.373.000.000 |  |
 | › 03 | Allocations temporaires d’invalidité | 136.100.000 |  | 136.100.000 |  |
 | Totaux |  | 38.075.300.000 | 2.558.100.000 | 40.633.400.000 |  |
 <!-- /tableau -->
@@ -4128,10 +4112,8 @@ Crédits de paiement
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- |
-| 01 | Fonctionnaires civils relevant du code des pensions civiles et militaires de |  |  |  |  |
-|  | retraite | 29.616.200.000 | 2.508.100.000 | 32.124.300.000 |  |
-| › 02 | Militaires relevant du code des |  |  |  |  |
-|  | pensions civiles et militaires de retraite | 8.323.000.000 | 50.000.000 | 8.373.000.000 |  |
+| 01 | Fonctionnaires civils relevant du code des pensions civiles et militaires de retraite | 29.616.200.000 | 2.508.100.000 | 32.124.300.000 |  |
+| › 02 | Militaires relevant du code des pensions civiles et militaires de retraite | 8.323.000.000 | 50.000.000 | 8.373.000.000 |  |
 | › 03 | Allocations temporaires d’invalidité | 136.100.000 |  | 136.100.000 |  |
 | Totaux |  | 38.075.300.000 | 2.558.100.000 | 40.633.400.000 |  |
 <!-- /tableau -->
@@ -4579,8 +4561,7 @@ Autorisations d’engagement
 | 02 | Cessations anticipées d’activité | 127.900.000 |  |  | 127.900.000 |  |
 | 03 | Autres dépenses spécifiques | 1.000.000 |  | 1.000.000 | 2.000.000 |  |
 | 04 | Gestion du régime |  | 8.200.000 |  | 8.200.000 |  |
-| 05 | Rentes accidents du travail des ouvriers civils des établissements |  |  |  |  |  |
-|  | militaires (RATOCEM) | 58.940.000 |  |  | 58.940.000 |  |
+| 05 | Rentes accidents du travail des ouvriers civils des établissements militaires (RATOCEM) | 58.940.000 |  |  | 58.940.000 |  |
 | Totaux |  | 1.696.140.000 | 8.200.000 | 1.000.000 | 1.705.340.000 |  |
 <!-- /tableau -->
 
@@ -4595,8 +4576,7 @@ Crédits de paiement
 | 02 | Cessations anticipées d’activité | 127.900.000 |  |  | 127.900.000 |  |
 | 03 | Autres dépenses spécifiques | 1.000.000 |  | 1.000.000 | 2.000.000 |  |
 | 04 | Gestion du régime |  | 8.200.000 |  | 8.200.000 |  |
-| 05 | Rentes accidents du travail des ouvriers civils des établissements |  |  |  |  |  |
-|  | militaires (RATOCEM) | 58.940.000 |  |  | 58.940.000 |  |
+| 05 | Rentes accidents du travail des ouvriers civils des établissements militaires (RATOCEM) | 58.940.000 |  |  | 58.940.000 |  |
 | Totaux |  | 1.696.140.000 | 8.200.000 | 1.000.000 | 1.705.340.000 |  |
 <!-- /tableau -->
 
@@ -5091,12 +5071,9 @@ Autorisations d’engagement
 | 01 | Reconnaissance de la Nation |  | 641.798.287 | 641.798.287 |  |
 | 02 | Réparation |  | 2.143.030.000 | 2.143.030.000 |  |
 | 03 | Pensions d’Alsace-Lorraine | 13.930.000 |  | 13.930.000 |  |
-| 04 | Allocations de reconnaissance des |  |  |  |  |
-|  | anciens supplétifs |  | 100.000.000 | 100.000.000 |  |
-| 05 | Pensions des anciens agents du |  |  |  |  |
-|  | chemin de fer franco-éthiopien |  | 130.000 | 130.000 |  |
-| 06 | Pensions des sapeurs-pompiers et anciens agents de la défense passive |  |  |  |  |
-|  | victimes d’accident |  | 11.854.921 | 11.854.921 |  |
+| 04 | Allocations de reconnaissance des anciens supplétifs |  | 100.000.000 | 100.000.000 |  |
+| 05 | Pensions des anciens agents du chemin de fer franco-éthiopien |  | 130.000 | 130.000 |  |
+| 06 | Pensions des sapeurs-pompiers et anciens agents de la défense passive victimes d’accident |  | 11.854.921 | 11.854.921 |  |
 | 07 | Pensions de l’ORTF |  | 800.000 | 800.000 |  |
 | Totaux |  | 13.930.000 | 2.897.613.208 | 2.911.543.208 |  |
 <!-- /tableau -->
@@ -5111,12 +5088,9 @@ Crédits de paiement
 | 01 | Reconnaissance de la Nation |  | 641.798.287 | 641.798.287 |  |
 | 02 | Réparation |  | 2.143.030.000 | 2.143.030.000 |  |
 | 03 | Pensions d’Alsace-Lorraine | 13.930.000 |  | 13.930.000 |  |
-| 04 | Allocations de reconnaissance des |  |  |  |  |
-|  | anciens supplétifs |  | 100.000.000 | 100.000.000 |  |
-| 05 | Pensions des anciens agents du |  |  |  |  |
-|  | chemin de fer franco-éthiopien |  | 130.000 | 130.000 |  |
-| 06 | Pensions des sapeurs-pompiers et anciens agents de la défense passive |  |  |  |  |
-|  | victimes d’accident |  | 11.854.921 | 11.854.921 |  |
+| 04 | Allocations de reconnaissance des anciens supplétifs |  | 100.000.000 | 100.000.000 |  |
+| 05 | Pensions des anciens agents du chemin de fer franco-éthiopien |  | 130.000 | 130.000 |  |
+| 06 | Pensions des sapeurs-pompiers et anciens agents de la défense passive victimes d’accident |  | 11.854.921 | 11.854.921 |  |
 | 07 | Pensions de l’ORTF |  | 800.000 | 800.000 |  |
 | Totaux |  | 13.930.000 | 2.897.613.208 | 2.911.543.208 |  |
 <!-- /tableau -->
@@ -5674,8 +5648,7 @@ Autorisations d’engagement
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 6 › Dépenses d’intervention | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- |
-| 01 | Relations avec les banques centrales liées à la France par un accord |  |  |
-|  | international | 0 |  |
+| 01 | Relations avec les banques centrales liées à la France par un accord international | 0 |  |
 | Totaux |  | 0 |  |
 <!-- /tableau -->
 
@@ -5686,8 +5659,7 @@ Crédits de paiement
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 6 › Dépenses d’intervention | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- |
-| 01 | Relations avec les banques centrales liées à la France par un accord |  |  |
-|  | international | 0 |  |
+| 01 | Relations avec les banques centrales liées à la France par un accord international | 0 |  |
 | Totaux |  | 0 |  |
 <!-- /tableau -->
 
@@ -6001,10 +5973,8 @@ Crédits de paiement
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 7 › Dépenses d’opérations financières | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- |
-| 01 | Avances du Trésor à l’Agence centrale des organismes d’intervention dans le |  |  |
-|  | secteur agricole (ACOFA) | 13.500.000.000 |  |
-| › 02 | Avances du Trésor à d’autres services de l’État ou organismes gérant des |  |  |
-|  | services publics | 100.000.000 |  |
+| 01 | Avances du Trésor à l’Agence centrale des organismes d’intervention dans le secteur agricole (ACOFA) | 13.500.000.000 |  |
+| › 02 | Avances du Trésor à d’autres services de l’État ou organismes gérant des services publics | 100.000.000 |  |
 | Totaux |  | 13.600.000.000 |  |
 <!-- /tableau -->
 
@@ -7495,8 +7465,7 @@ Autorisations d’engagement
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 7 › Dépenses d’opérations financières | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- |
-| 01 | Avances sur le montant des impositions revenant aux régions, départements, communes, |  |  |
-|  | établissements et divers organismes | 70.110.000.000 |  |
+| 01 | Avances sur le montant des impositions revenant aux régions, départements, communes, établissements et divers organismes | 70.110.000.000 |  |
 | Totaux |  | 70.110.000.000 |  |
 <!-- /tableau -->
 
@@ -7507,8 +7476,7 @@ Crédits de paiement
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 7 › Dépenses d’opérations financières | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- |
-| 01 | Avances sur le montant des impositions revenant aux régions, départements, communes, |  |  |
-|  | établissements et divers organismes | 70.110.000.000 |  |
+| 01 | Avances sur le montant des impositions revenant aux régions, départements, communes, établissements et divers organismes | 70.110.000.000 |  |
 | Totaux |  | 70.110.000.000 |  |
 <!-- /tableau -->
 
@@ -7525,8 +7493,7 @@ Autorisations d’engagement
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 7 › Dépenses d’opérations financières | Prévisions de fonds de concours 2005 |
 | --- | --- | --- | --- |
-| 01 | Avances sur le montant des impositions revenant aux régions, départements, communes, |  |  |
-|  | établissements et divers organismes | 63.901.000.000 |  |
+| 01 | Avances sur le montant des impositions revenant aux régions, départements, communes, établissements et divers organismes | 63.901.000.000 |  |
 | Totaux |  | 63.901.000.000 |  |
 <!-- /tableau -->
 
@@ -7537,8 +7504,7 @@ Crédits de paiement
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 7 › Dépenses d’opérations financières | Prévisions de fonds de concours 2005 |
 | --- | --- | --- | --- |
-| 01 | Avances sur le montant des impositions revenant aux régions, départements, communes, |  |  |
-|  | établissements et divers organismes | 63.901.000.000 |  |
+| 01 | Avances sur le montant des impositions revenant aux régions, départements, communes, établissements et divers organismes | 63.901.000.000 |  |
 | Totaux |  | 63.901.000.000 |  |
 <!-- /tableau -->
 
@@ -8105,8 +8071,7 @@ Autorisations d’engagement
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 7 › Dépenses d’opérations financières | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- |
-| 01 | Prêts résultant de l’exécution d’accords conclus avec les gouvernements étrangers et portant consolidation des |  |  |
-|  | dettes de leur pays envers la France | 314.060.000 |  |
+| 01 | Prêts résultant de l’exécution d’accords conclus avec les gouvernements étrangers et portant consolidation des dettes de leur pays envers la France | 314.060.000 |  |
 | Totaux |  | 314.060.000 |  |
 <!-- /tableau -->
 
@@ -8117,8 +8082,7 @@ Crédits de paiement
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 7 › Dépenses d’opérations financières | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- |
-| 01 | Prêts résultant de l’exécution d’accords conclus avec les gouvernements étrangers et portant consolidation des |  |  |
-|  | dettes de leur pays envers la France | 314.060.000 |  |
+| 01 | Prêts résultant de l’exécution d’accords conclus avec les gouvernements étrangers et portant consolidation des dettes de leur pays envers la France | 314.060.000 |  |
 | Totaux |  | 314.060.000 |  |
 <!-- /tableau -->
 
@@ -8149,8 +8113,7 @@ Crédits de paiement
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 7 › Dépenses d’opérations financières | Prévisions de fonds de concours 2005 |
 | --- | --- | --- | --- |
-| 01 | Prêts résultant de l’exécution d’accords conclus avec les gouvernements étrangers et portant consolidation des |  |  |
-|  | dettes de leur pays envers la France | 618.660.000 |  |
+| 01 | Prêts résultant de l’exécution d’accords conclus avec les gouvernements étrangers et portant consolidation des dettes de leur pays envers la France | 618.660.000 |  |
 | Totaux |  | 618.660.000 |  |
 <!-- /tableau -->
 
@@ -8303,8 +8266,7 @@ Autorisations d’engagement
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 7 › Dépenses d’opérations financières | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- |
-| 01 | Prêts à l’Agence française de développement en vue de favoriser le développement économique et social |  |  |
-|  | dans des États étrangers | 474.600.000 |  |
+| 01 | Prêts à l’Agence française de développement en vue de favoriser le développement économique et social dans des États étrangers | 474.600.000 |  |
 | Totaux |  | 474.600.000 |  |
 <!-- /tableau -->
 
@@ -8315,8 +8277,7 @@ Crédits de paiement
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 7 › Dépenses d’opérations financières | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- |
-| 01 | Prêts à l’Agence française de développement en vue de favoriser le développement économique et social |  |  |
-|  | dans des États étrangers | 103.200.000 |  |
+| 01 | Prêts à l’Agence française de développement en vue de favoriser le développement économique et social dans des États étrangers | 103.200.000 |  |
 | Totaux |  | 103.200.000 |  |
 <!-- /tableau -->
 
@@ -8347,8 +8308,7 @@ Crédits de paiement
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 7 › Dépenses d’opérations financières | Prévisions de fonds de concours 2005 |
 | --- | --- | --- | --- |
-| 01 | Prêts à l’Agence française de développement en vue de favoriser le développement économique et social |  |  |
-|  | dans des États étrangers | 100.000.000 |  |
+| 01 | Prêts à l’Agence française de développement en vue de favoriser le développement économique et social dans des États étrangers | 100.000.000 |  |
 | Totaux |  | 100.000.000 |  |
 <!-- /tableau -->
 
@@ -8679,15 +8639,11 @@ Crédits de paiement
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 7 › Dépenses d’opérations financières | Prévisions de fonds de concours 2005 |
 | --- | --- | --- | --- |
-| 01 | Avances aux fonctionnaires de l’État pour l’acquisition de moyens de |  |  |
-|  | transport | 1.200.000 |  |
-| › 02 | Avances aux agents de l’État pour |  |  |
-|  | l’amélioration de l’habitat | 1.400.000 |  |
+| 01 | Avances aux fonctionnaires de l’État pour l’acquisition de moyens de transport | 1.200.000 |  |
+| › 02 | Avances aux agents de l’État pour l’amélioration de l’habitat | 1.400.000 |  |
 | › 03 | Avances aux associations participant à des tâches d’intérêt général |  |  |
-| › 04 | Avances aux agents de l’État à l’étranger pour la prise en location d’un |  |  |
-|  | logement | 1.800.000 |  |
-| › 05 | Prêts pour le développement |  |  |
-|  | économique et social | 5.000.000 |  |
+| › 04 | Avances aux agents de l’État à l’étranger pour la prise en location d’un logement | 1.800.000 |  |
+| › 05 | Prêts pour le développement économique et social | 5.000.000 |  |
 | Totaux |  | 9.400.000 |  |
 <!-- /tableau -->
 

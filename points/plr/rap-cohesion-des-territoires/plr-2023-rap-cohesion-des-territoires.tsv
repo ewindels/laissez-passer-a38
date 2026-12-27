@@ -5,12 +5,283 @@ p013-t498	0	3	19.3		exercice:2022 statut:realisation
 p013-t498	0	4	19.9		exercice:2023 statut:objectif
 p013-t498	0	5	19.1		exercice:2023 statut:realisation
 p013-t498	0	7	19.9		exercice:2024 statut:objectif
+p017-t295	*	*			budget:budget-general etape:execution exercice:2023 mission:cohesion-des-territoires unite:euro
+p017-t295	32	1	18833733899		grandeur:ae
+p017-t295	32	2	18510603798		grandeur:cp
+p018-t239	*	*			budget:budget-general etape:execution exercice:2023 mission:cohesion-des-territoires unite:euro
+p018-t239	*	3			grandeur:ae
+p018-t239	*	5			grandeur:cp
+p018-t239	1	*			programme:p177
+p018-t239	3	*			action:p177-11 programme:p177
+p018-t239	5	*			action:p177-12 programme:p177
+p018-t239	7	*			action:p177-14 programme:p177
+p018-t239	9	*			programme:p109
+p018-t239	11	*			action:p109-01 programme:p109
+p018-t239	13	*			action:p109-02 programme:p109
+p018-t239	15	*			programme:p135
+p018-t239	17	*			action:p135-01 programme:p135
+p018-t239	19	*			action:p135-02 programme:p135
+p018-t239	21	*			action:p135-03 programme:p135
+p018-t239	23	*			action:p135-04 programme:p135
+p018-t239	25	*			action:p135-05 programme:p135
+p018-t239	27	*			action:p135-07 programme:p135
+p018-t239	29	*			action:p135-09 programme:p135
+p018-t239	31	*			action:p135-10 programme:p135
+p018-t239	33	*			programme:p112
+p018-t239	35	*			action:p112-11 programme:p112
+p018-t239	37	*			action:p112-12 programme:p112
+p018-t239	39	*			action:p112-13 programme:p112
+p018-t239	41	*			action:p112-14 programme:p112
+p018-t239	43	*			programme:p147
+p018-t239	45	*			action:p147-01 programme:p147
+p018-t239	47	*			action:p147-02 programme:p147
+p018-t239	49	*			action:p147-03 programme:p147
+p018-t239	51	*			action:p147-04 programme:p147
+p018-t239	53	*			programme:p162
+p018-t239	55	*			action:p162-02 programme:p162
+p018-t239	57	*			action:p162-04 programme:p162
+p018-t239	59	*			action:p162-08 programme:p162
+p018-t239	61	*			action:p162-09 programme:p162
+p018-t239	63	*			action:p162-10 programme:p162
+p018-t239	65	*			action:p162-11 programme:p162
+p018-t239	67	*			action:p162-12 programme:p162
+p018-t239	69	*			action:p162-13 programme:p162
+p018-t239	1	3	3068738778		
+p018-t239	1	5	3076455061		
+p018-t239	3	3	37292124		
+p018-t239	3	5	36692188		
+p018-t239	5	3	3011450210		
+p018-t239	5	5	3020438843		
+p018-t239	7	3	19996444		
+p018-t239	7	5	19324030		
+p018-t239	9	3	13290817301		
+p018-t239	9	5	13290817301		
+p018-t239	11	3	13281818700		
+p018-t239	11	5	13281818700		
+p018-t239	13	3	8998601		
+p018-t239	13	5	8998601		
+p018-t239	15	3	1395611709		
+p018-t239	15	5	1089160083		
+p018-t239	17	3	675800863		
+p018-t239	17	5	262922686		
+p018-t239	19	3	3710720		
+p018-t239	19	5	3710720		
+p018-t239	21	3	10275136		
+p018-t239	21	5	12091162		
+p018-t239	23	3	439484124		
+p018-t239	23	5	442666332		
+p018-t239	25	3	36771822		
+p018-t239	25	5	35821556		
+p018-t239	27	3	232183625		
+p018-t239	27	5	230364724		
+p018-t239	29	3	1643234		
+p018-t239	29	5	8926406		
+p018-t239	31	3	-4257815		
+p018-t239	31	5	92656497		
+p018-t239	33	3	396848191		
+p018-t239	33	5	340133915		
+p018-t239	35	3	188302417		
+p018-t239	35	5	130857087		
+p018-t239	37	3	132106051		
+p018-t239	37	5	126318923		
+p018-t239	39	3	78502069		
+p018-t239	39	5	78036412		
+p018-t239	41	3	-2062346		
+p018-t239	41	5	4921492		
+p018-t239	43	3	565354518		
+p018-t239	43	5	565534111		
+p018-t239	45	3	508604150		
+p018-t239	45	5	508699805		
+p018-t239	47	3	39778749		
+p018-t239	47	5	39778749		
+p018-t239	49	3	2721618		
+p018-t239	49	5	2805558		
+p018-t239	51	3	14250000		
+p018-t239	51	5	14250000		
+p018-t239	53	3	116363403		
+p018-t239	53	5	148503326		
+p018-t239	55	3	7418805		
+p018-t239	55	5	5996106		
+p018-t239	57	3	45379846		
+p018-t239	57	5	60555591		
+p018-t239	59	3	6679236		
+p018-t239	59	5	6567410		
+p018-t239	61	3	8399046		
+p018-t239	61	5	3861187		
+p018-t239	63	3	40890857		
+p018-t239	63	5	65587015		
+p018-t239	65	3	56516		
+p018-t239	65	5	1308733		
+p018-t239	67	3	2028605		
+p018-t239	67	5	2028543		
+p018-t239	69	3	5510490		
+p018-t239	69	5	2598741		
+p030-t244	*	*			budget:budget-general exercice:2023 grandeur:ae mission:cohesion-des-territoires programme:p177 unite:euro
+p030-t244	*	2			titre:t3
+p030-t244	*	3			titre:t6
+p030-t244	0	*			action:p177-11 etape:lfi
+p030-t244	1	*			action:p177-11 etape:execution
+p030-t244	2	*			action:p177-12 etape:lfi
+p030-t244	3	*			action:p177-12 etape:execution
+p030-t244	4	*			action:p177-14 etape:lfi
+p030-t244	5	*			action:p177-14 etape:execution
+p030-t244	0	3	31771000		
+p030-t244	0	4	31771000		
+p030-t244	1	2	174086		
+p030-t244	1	3	37118039		
+p030-t244	1	4	37292124		
+p030-t244	2	3	2785682838		
+p030-t244	2	4	2785682838		
+p030-t244	3	2	44971599		
+p030-t244	3	3	2966478610		
+p030-t244	3	4	3011450210		
+p030-t244	4	2	2859000		
+p030-t244	4	3	5513700		
+p030-t244	4	4	8372700		
+p030-t244	5	2	5659050		
+p030-t244	5	3	14337394		
+p030-t244	5	4	19996444		
+p030-t473	*	*			budget:budget-general exercice:2023 grandeur:cp mission:cohesion-des-territoires programme:p177 unite:euro
+p030-t473	*	2			titre:t3
+p030-t473	*	3			titre:t6
+p030-t473	0	*			action:p177-11 etape:lfi
+p030-t473	1	*			action:p177-11 etape:execution
+p030-t473	2	*			action:p177-12 etape:lfi
+p030-t473	3	*			action:p177-12 etape:execution
+p030-t473	4	*			action:p177-14 etape:lfi
+p030-t473	5	*			action:p177-14 etape:execution
+p030-t473	0	3	31771000		
+p030-t473	0	4	31771000		
+p030-t473	1	2	94445		
+p030-t473	1	3	36597742		
+p030-t473	1	4	36692188		
+p030-t473	2	3	2810436282		
+p030-t473	2	4	2810436282		
+p030-t473	3	2	60705982		
+p030-t473	3	3	2959732861		
+p030-t473	3	4	3020438843		
+p030-t473	4	2	2859000		
+p030-t473	4	3	5513700		
+p030-t473	4	4	8372700		
+p030-t473	5	2	4994786		
+p030-t473	5	3	14329244		
+p030-t473	5	4	19324030		
+p036-t254	*	*			budget:budget-general exercice:2023 mission:cohesion-des-territoires programme:p177 unite:euro
+p036-t254	*	2			grandeur:ae titre:t2
+p036-t254	*	3			grandeur:ae titre:hors-t2
+p036-t254	*	4			grandeur:ae
+p036-t254	*	5			grandeur:cp titre:t2
+p036-t254	*	6			grandeur:cp titre:hors-t2
+p036-t254	*	7			grandeur:cp
+p036-t254	0	*			action:p177-11 etape:lfi
+p036-t254	1	*			action:p177-11 etape:execution
+p036-t254	2	*			action:p177-12 etape:lfi
+p036-t254	3	*			action:p177-12 etape:execution
+p036-t254	4	*			action:p177-14 etape:lfi
+p036-t254	5	*			action:p177-14 etape:execution
+p036-t254	6	*			etape:lfi
+p036-t254	9	*			etape:execution
+p036-t254	0	3	31771000		
+p036-t254	0	6	31771000		
+p036-t254	1	3	37292124		
+p036-t254	1	4	37292124		
+p036-t254	1	6	36692188		
+p036-t254	1	7	36692188		
+p036-t254	2	3	2785682838		
+p036-t254	2	6	2810436282		
+p036-t254	3	3	3011450210		
+p036-t254	3	4	3011450210		
+p036-t254	3	6	3020438843		
+p036-t254	3	7	3020438843		
+p036-t254	4	3	8372700		
+p036-t254	4	6	8372700		
+p036-t254	5	3	19996444		
+p036-t254	5	4	19996444		
+p036-t254	5	6	19324030		
+p036-t254	5	7	19324030		
+p036-t254	6	2	0		
+p036-t254	6	3	2825826538		
+p036-t254	6	4	2825826538		
+p036-t254	6	5	0		
+p036-t254	6	6	2850579982		
+p036-t254	6	7	2850579982		
+p036-t254	9	2	0		
+p036-t254	9	3	3068738778		
+p036-t254	9	4	3068738778		
+p036-t254	9	5	0		
+p036-t254	9	6	3076455061		
+p036-t254	9	7	3076455061		
 p057-t353	*	*			edition:2023 indicateur:taux-d-effort-net-median-des-beneficiaires-d-aides-personnelles-au-logement mission:cohesion-des-territoires point-de-vue:citoyen programme:p109 publication:plr unite:pourcentage
 p057-t353	0	2	20		exercice:2021 statut:realisation
 p057-t353	0	3	19.3		exercice:2022 statut:realisation
 p057-t353	0	4	19.9		exercice:2023 statut:objectif
 p057-t353	0	5	19.1		exercice:2023 statut:realisation
 p057-t353	0	7	19.9		exercice:2024 statut:objectif
+p060-t244	*	*			budget:budget-general exercice:2023 grandeur:ae mission:cohesion-des-territoires programme:p109 unite:euro
+p060-t244	*	2			titre:t6
+p060-t244	0	*			action:p109-01 etape:lfi
+p060-t244	1	*			action:p109-01 etape:execution
+p060-t244	2	*			action:p109-02 etape:lfi
+p060-t244	3	*			action:p109-02 etape:execution
+p060-t244	0	2	13362000000		
+p060-t244	0	3	13362000000		
+p060-t244	1	2	13281818700		
+p060-t244	1	3	13281818700		
+p060-t244	2	2	9300000		
+p060-t244	2	3	9300000		
+p060-t244	3	2	8998601		
+p060-t244	3	3	8998601		
+p060-t451	*	*			budget:budget-general exercice:2023 grandeur:cp mission:cohesion-des-territoires programme:p109 unite:euro
+p060-t451	*	2			titre:t6
+p060-t451	0	*			action:p109-01 etape:lfi
+p060-t451	1	*			action:p109-01 etape:execution
+p060-t451	2	*			action:p109-02 etape:lfi
+p060-t451	3	*			action:p109-02 etape:execution
+p060-t451	0	2	13362000000		
+p060-t451	0	3	13362000000		
+p060-t451	1	2	13281818700		
+p060-t451	1	3	13281818700		
+p060-t451	2	2	9300000		
+p060-t451	2	3	9300000		
+p060-t451	3	2	8998601		
+p060-t451	3	3	8998601		
+p064-t254	*	*			budget:budget-general exercice:2023 mission:cohesion-des-territoires programme:p109 unite:euro
+p064-t254	*	2			grandeur:ae titre:t2
+p064-t254	*	3			grandeur:ae titre:hors-t2
+p064-t254	*	4			grandeur:ae
+p064-t254	*	5			grandeur:cp titre:t2
+p064-t254	*	6			grandeur:cp titre:hors-t2
+p064-t254	*	7			grandeur:cp
+p064-t254	0	*			action:p109-01 etape:lfi
+p064-t254	1	*			action:p109-01 etape:execution
+p064-t254	2	*			action:p109-02 etape:lfi
+p064-t254	3	*			action:p109-02 etape:execution
+p064-t254	4	*			etape:lfi
+p064-t254	7	*			etape:execution
+p064-t254	0	3	13362000000		
+p064-t254	0	6	13362000000		
+p064-t254	1	3	13281818700		
+p064-t254	1	4	13281818700		
+p064-t254	1	6	13281818700		
+p064-t254	1	7	13281818700		
+p064-t254	2	3	9300000		
+p064-t254	2	6	9300000		
+p064-t254	3	3	8998601		
+p064-t254	3	4	8998601		
+p064-t254	3	6	8998601		
+p064-t254	3	7	8998601		
+p064-t254	4	2	0		
+p064-t254	4	3	13371300000		
+p064-t254	4	4	13371300000		
+p064-t254	4	5	0		
+p064-t254	4	6	13371300000		
+p064-t254	4	7	13371300000		
+p064-t254	7	2	0		
+p064-t254	7	3	13290817301		
+p064-t254	7	4	13290817301		
+p064-t254	7	5	0		
+p064-t254	7	6	13290817301		
+p064-t254	7	7	13290817301		
 p077-t265	*	*			edition:2023 mission:cohesion-des-territoires point-de-vue:citoyen programme:p135 publication:plr unite:pourcentage
 p077-t265	*	2			exercice:2021 statut:realisation
 p077-t265	*	3			exercice:2022 statut:realisation
@@ -29,3 +300,645 @@ p077-t265	1	3	17.93
 p077-t265	1	4	19.37		
 p077-t265	1	5	18.2		
 p077-t265	1	7	20.07		
+p087-t244	*	*			budget:budget-general exercice:2023 grandeur:ae mission:cohesion-des-territoires programme:p135 unite:euro
+p087-t244	*	2			titre:t3
+p087-t244	*	3			action:p135-05 titre:t5
+p087-t244	*	4			titre:t6
+p087-t244	0	*			action:p135-01 etape:lfi
+p087-t244	1	*			action:p135-01 etape:execution
+p087-t244	2	*			action:p135-02 etape:lfi
+p087-t244	3	*			action:p135-02 etape:execution
+p087-t244	4	*			action:p135-03 etape:lfi
+p087-t244	5	*			action:p135-03 etape:execution
+p087-t244	6	*			action:p135-04 etape:lfi
+p087-t244	7	*			action:p135-04 etape:execution
+p087-t244	8	*			etape:lfi
+p087-t244	9	*			etape:execution
+p087-t244	10	*			action:p135-07 etape:lfi
+p087-t244	11	*			action:p135-07 etape:execution
+p087-t244	13	*			action:p135-09 etape:execution
+p087-t244	15	*			action:p135-10 etape:execution
+p087-t244	0	2	1780000		
+p087-t244	0	4	41208760		
+p087-t244	0	5	42988760		
+p087-t244	1	2	1599485		
+p087-t244	1	4	674201378		
+p087-t244	1	5	675800863		
+p087-t244	2	2	4100000		
+p087-t244	2	5	4100000		
+p087-t244	3	2	3710720		
+p087-t244	3	5	3710720		
+p087-t244	4	2	2750000		
+p087-t244	4	4	12750000		
+p087-t244	4	5	15500000		
+p087-t244	5	2	4398978		
+p087-t244	5	4	5876158		
+p087-t244	5	5	10275136		
+p087-t244	6	2	47800000		
+p087-t244	6	4	407503800		
+p087-t244	6	5	455303800		
+p087-t244	7	2	50801636		
+p087-t244	7	4	388682488		
+p087-t244	7	5	439484124		
+p087-t244	8	2	19150000		action:p135-05
+p087-t244	8	3	16158401		
+p087-t244	8	5	35308401		action:p135-05
+p087-t244	9	2	31175311		action:p135-05
+p087-t244	9	3	2963262		
+p087-t244	9	4	2633249		action:p135-05
+p087-t244	9	5	36771822		action:p135-05
+p087-t244	10	2	8916000		
+p087-t244	10	4	240958909		
+p087-t244	10	5	249874909		
+p087-t244	11	2	6049271		
+p087-t244	11	4	226134354		
+p087-t244	11	5	232183625		
+p087-t244	12	5	0		action:p135-09 etape:lfi
+p087-t244	13	4	1643234		
+p087-t244	13	5	1643234		
+p087-t244	14	5	0		action:p135-10 etape:lfi
+p087-t244	15	4	-4257815		
+p087-t244	15	5	-4257815		
+p087-t582	*	*			budget:budget-general exercice:2023 grandeur:cp mission:cohesion-des-territoires programme:p135 unite:euro
+p087-t582	*	2			titre:t3
+p087-t582	*	3			action:p135-05 titre:t5
+p087-t582	*	4			titre:t6
+p087-t582	0	*			action:p135-01 etape:lfi
+p087-t582	1	*			action:p135-01 etape:execution
+p087-t582	2	*			action:p135-02 etape:lfi
+p087-t582	3	*			action:p135-02 etape:execution
+p087-t582	4	*			action:p135-03 etape:lfi
+p087-t582	5	*			action:p135-03 etape:execution
+p087-t582	6	*			action:p135-04 etape:lfi
+p087-t582	7	*			action:p135-04 etape:execution
+p087-t582	8	*			etape:lfi
+p087-t582	9	*			etape:execution
+p087-t582	10	*			action:p135-07 etape:lfi
+p087-t582	11	*			action:p135-07 etape:execution
+p087-t582	13	*			action:p135-09 etape:execution
+p087-t582	15	*			action:p135-10 etape:execution
+p087-t582	0	2	1780000		
+p087-t582	0	4	16208760		
+p087-t582	0	5	17988760		
+p087-t582	1	2	222218		
+p087-t582	1	4	262700468		
+p087-t582	1	5	262922686		
+p087-t582	2	2	4100000		
+p087-t582	2	5	4100000		
+p087-t582	3	2	3710720		
+p087-t582	3	5	3710720		
+p087-t582	4	2	2750000		
+p087-t582	4	4	12750000		
+p087-t582	4	5	15500000		
+p087-t582	5	2	4186843		
+p087-t582	5	4	7904320		
+p087-t582	5	5	12091162		
+p087-t582	6	2	47800000		
+p087-t582	6	4	407503800		
+p087-t582	6	5	455303800		
+p087-t582	7	2	54443654		
+p087-t582	7	4	388222678		
+p087-t582	7	5	442666332		
+p087-t582	8	2	17800000		action:p135-05
+p087-t582	8	3	15208401		
+p087-t582	8	5	33008401		action:p135-05
+p087-t582	9	2	28825920		action:p135-05
+p087-t582	9	3	3681408		
+p087-t582	9	4	3314228		action:p135-05
+p087-t582	9	5	35821556		action:p135-05
+p087-t582	10	2	8916000		
+p087-t582	10	4	245958909		
+p087-t582	10	5	254874909		
+p087-t582	11	2	6423829		
+p087-t582	11	4	223940895		
+p087-t582	11	5	230364724		
+p087-t582	12	5	0		action:p135-09 etape:lfi
+p087-t582	13	4	8926406		
+p087-t582	13	5	8926406		
+p087-t582	14	5	0		action:p135-10 etape:lfi
+p087-t582	15	4	92656497		
+p087-t582	15	5	92656497		
+p100-t254	*	*			budget:budget-general exercice:2023 mission:cohesion-des-territoires programme:p135 unite:euro
+p100-t254	*	2			grandeur:ae titre:t2
+p100-t254	*	3			grandeur:ae titre:hors-t2
+p100-t254	*	4			grandeur:ae
+p100-t254	*	5			grandeur:cp titre:t2
+p100-t254	*	6			grandeur:cp titre:hors-t2
+p100-t254	*	7			grandeur:cp
+p100-t254	0	*			action:p135-01 etape:lfi
+p100-t254	1	*			action:p135-01 etape:execution
+p100-t254	2	*			action:p135-02 etape:lfi
+p100-t254	3	*			action:p135-02 etape:execution
+p100-t254	4	*			action:p135-03 etape:lfi
+p100-t254	5	*			action:p135-03 etape:execution
+p100-t254	6	*			action:p135-04 etape:lfi
+p100-t254	7	*			action:p135-04 etape:execution
+p100-t254	8	*			action:p135-05 etape:lfi
+p100-t254	9	*			action:p135-05 etape:execution
+p100-t254	10	*			action:p135-07 etape:lfi
+p100-t254	11	*			action:p135-07 etape:execution
+p100-t254	13	*			action:p135-09 etape:execution
+p100-t254	15	*			action:p135-10 etape:execution
+p100-t254	16	*			etape:lfi
+p100-t254	19	*			etape:execution
+p100-t254	0	3	42988760		
+p100-t254	0	6	17988760		
+p100-t254	1	3	675800863		
+p100-t254	1	4	675800863		
+p100-t254	1	6	262922686		
+p100-t254	1	7	262922686		
+p100-t254	2	3	4100000		
+p100-t254	2	6	4100000		
+p100-t254	3	3	3710720		
+p100-t254	3	4	3710720		
+p100-t254	3	6	3710720		
+p100-t254	3	7	3710720		
+p100-t254	4	3	15500000		
+p100-t254	4	6	15500000		
+p100-t254	5	3	10275136		
+p100-t254	5	4	10275136		
+p100-t254	5	6	12091162		
+p100-t254	5	7	12091162		
+p100-t254	6	3	455303800		
+p100-t254	6	6	455303800		
+p100-t254	7	3	439484124		
+p100-t254	7	4	439484124		
+p100-t254	7	6	442666332		
+p100-t254	7	7	442666332		
+p100-t254	8	3	35308401		
+p100-t254	8	6	33008401		
+p100-t254	9	3	36771822		
+p100-t254	9	4	36771822		
+p100-t254	9	6	35821556		
+p100-t254	9	7	35821556		
+p100-t254	10	3	249874909		
+p100-t254	10	6	254874909		
+p100-t254	11	3	232183625		
+p100-t254	11	4	232183625		
+p100-t254	11	6	230364724		
+p100-t254	11	7	230364724		
+p100-t254	13	3	1643234		
+p100-t254	13	4	1643234		
+p100-t254	13	6	8926406		
+p100-t254	13	7	8926406		
+p100-t254	15	3	-4257815		
+p100-t254	15	4	-4257815		
+p100-t254	15	6	92656497		
+p100-t254	15	7	92656497		
+p100-t254	16	2	0		
+p100-t254	16	3	803075870		
+p100-t254	16	4	803075870		
+p100-t254	16	5	0		
+p100-t254	16	6	780775870		
+p100-t254	16	7	780775870		
+p100-t254	19	2	0		
+p100-t254	19	3	1395611709		
+p100-t254	19	4	1395611709		
+p100-t254	19	5	0		
+p100-t254	19	6	1089160083		
+p100-t254	19	7	1089160083		
+p161-t244	*	*			budget:budget-general exercice:2023 grandeur:ae mission:cohesion-des-territoires programme:p112 unite:euro
+p161-t244	*	2			titre:t3
+p161-t244	*	4			titre:t6
+p161-t244	0	*			action:p112-11 etape:lfi
+p161-t244	1	*			action:p112-11 etape:execution
+p161-t244	2	*			action:p112-12 etape:lfi
+p161-t244	3	*			action:p112-12 etape:execution
+p161-t244	4	*			action:p112-13 etape:lfi
+p161-t244	5	*			action:p112-13 etape:execution
+p161-t244	7	*			action:p112-14 etape:execution
+p161-t244	0	4	196556726		
+p161-t244	0	6	196556726		
+p161-t244	1	2	1509146		
+p161-t244	1	4	186793271		
+p161-t244	1	6	188302417		
+p161-t244	2	4	64903299		
+p161-t244	2	6	64903299		
+p161-t244	3	2	354045		
+p161-t244	3	4	131752006		
+p161-t244	3	6	132106051		
+p161-t244	4	2	67961442		
+p161-t244	4	6	67961442		
+p161-t244	5	2	67258031		
+p161-t244	5	3	2000000		titre:t5
+p161-t244	5	4	5444038		
+p161-t244	5	5	3800000		titre:t7
+p161-t244	5	6	78502069		
+p161-t244	6	6	0		action:p112-14 etape:lfi
+p161-t244	7	4	-2062346		
+p161-t244	7	6	-2062346		
+p161-t511	*	*			budget:budget-general exercice:2023 grandeur:cp mission:cohesion-des-territoires programme:p112 unite:euro
+p161-t511	*	2			titre:t3
+p161-t511	*	4			titre:t6
+p161-t511	0	*			action:p112-11 etape:lfi
+p161-t511	1	*			action:p112-11 etape:execution
+p161-t511	2	*			action:p112-12 etape:lfi
+p161-t511	3	*			action:p112-12 etape:execution
+p161-t511	4	*			action:p112-13 etape:lfi
+p161-t511	5	*			action:p112-13 etape:execution
+p161-t511	6	*			action:p112-14 etape:lfi
+p161-t511	7	*			action:p112-14 etape:execution
+p161-t511	0	4	118818189		
+p161-t511	0	6	118818189		
+p161-t511	1	2	782458		
+p161-t511	1	4	130074630		
+p161-t511	1	6	130857087		
+p161-t511	2	4	63370841		
+p161-t511	2	6	63370841		
+p161-t511	3	2	367441		
+p161-t511	3	4	125951482		
+p161-t511	3	6	126318923		
+p161-t511	4	2	67961442		
+p161-t511	4	6	67961442		
+p161-t511	5	2	67267695		
+p161-t511	5	3	2000000		titre:t5
+p161-t511	5	4	4968718		
+p161-t511	5	5	3800000		titre:t7
+p161-t511	5	6	78036412		
+p161-t511	6	4	12297672		
+p161-t511	6	6	12297672		
+p161-t511	7	4	4921492		
+p161-t511	7	6	4921492		
+p171-t254	*	*			budget:budget-general exercice:2023 mission:cohesion-des-territoires programme:p112 unite:euro
+p171-t254	*	2			grandeur:ae titre:t2
+p171-t254	*	3			grandeur:ae titre:hors-t2
+p171-t254	*	4			grandeur:ae
+p171-t254	*	5			grandeur:cp titre:t2
+p171-t254	*	6			grandeur:cp titre:hors-t2
+p171-t254	*	7			grandeur:cp
+p171-t254	0	*			action:p112-11 etape:lfi
+p171-t254	1	*			action:p112-11 etape:execution
+p171-t254	2	*			action:p112-12 etape:lfi
+p171-t254	3	*			action:p112-12 etape:execution
+p171-t254	4	*			action:p112-13 etape:lfi
+p171-t254	5	*			action:p112-13 etape:execution
+p171-t254	7	*			action:p112-14 etape:execution
+p171-t254	8	*			etape:lfi
+p171-t254	11	*			etape:execution
+p171-t254	0	3	196556726		
+p171-t254	0	6	118818189		
+p171-t254	1	3	188302417		
+p171-t254	1	4	188302417		
+p171-t254	1	6	130857087		
+p171-t254	1	7	130857087		
+p171-t254	2	3	64903299		
+p171-t254	2	6	63370841		
+p171-t254	3	3	132106051		
+p171-t254	3	4	132106051		
+p171-t254	3	6	126318923		
+p171-t254	3	7	126318923		
+p171-t254	4	3	67961442		
+p171-t254	4	6	67961442		
+p171-t254	5	3	78502069		
+p171-t254	5	4	78502069		
+p171-t254	5	6	78036412		
+p171-t254	5	7	78036412		
+p171-t254	6	6	12297672		action:p112-14 etape:lfi
+p171-t254	7	3	-2062346		
+p171-t254	7	4	-2062346		
+p171-t254	7	6	4921492		
+p171-t254	7	7	4921492		
+p171-t254	8	2	0		
+p171-t254	8	3	329421467		
+p171-t254	8	4	329421467		
+p171-t254	8	5	0		
+p171-t254	8	6	262448144		
+p171-t254	8	7	262448144		
+p171-t254	11	2	0		
+p171-t254	11	3	396848191		
+p171-t254	11	4	396848191		
+p171-t254	11	5	0		
+p171-t254	11	6	340133915		
+p171-t254	11	7	340133915		
+p208-t244	*	*			budget:budget-general exercice:2023 grandeur:ae mission:cohesion-des-territoires programme:p147 unite:euro
+p208-t244	*	2			action:p147-03 titre:t2
+p208-t244	*	3			titre:t3
+p208-t244	*	4			titre:t6
+p208-t244	0	*			action:p147-01 etape:lfi
+p208-t244	1	*			action:p147-01 etape:execution
+p208-t244	2	*			action:p147-02 etape:lfi
+p208-t244	3	*			action:p147-02 etape:execution
+p208-t244	4	*			etape:lfi
+p208-t244	5	*			etape:execution
+p208-t244	6	*			action:p147-04 etape:lfi
+p208-t244	7	*			action:p147-04 etape:execution
+p208-t244	0	3	1406486		
+p208-t244	0	4	521345916		
+p208-t244	0	5	522752402		
+p208-t244	1	3	556648		
+p208-t244	1	4	508047502		
+p208-t244	1	5	508604150		
+p208-t244	2	3	38926490		
+p208-t244	2	4	1990597		
+p208-t244	2	5	40917087		
+p208-t244	3	3	33539390		
+p208-t244	3	4	6239359		
+p208-t244	3	5	39778749		
+p208-t244	4	2	18871649		
+p208-t244	4	5	18871649		action:p147-03
+p208-t244	5	2	1347086		
+p208-t244	5	3	1374532		action:p147-03
+p208-t244	5	5	2721618		action:p147-03
+p208-t244	6	4	15000000		
+p208-t244	6	5	15000000		
+p208-t244	7	4	14250000		
+p208-t244	7	5	14250000		
+p208-t495	*	*			budget:budget-general exercice:2023 grandeur:cp mission:cohesion-des-territoires programme:p147 unite:euro
+p208-t495	*	2			action:p147-03 titre:t2
+p208-t495	*	3			titre:t3
+p208-t495	*	4			titre:t6
+p208-t495	0	*			action:p147-01 etape:lfi
+p208-t495	1	*			action:p147-01 etape:execution
+p208-t495	2	*			action:p147-02 etape:lfi
+p208-t495	3	*			action:p147-02 etape:execution
+p208-t495	4	*			etape:lfi
+p208-t495	5	*			etape:execution
+p208-t495	6	*			action:p147-04 etape:lfi
+p208-t495	7	*			action:p147-04 etape:execution
+p208-t495	0	3	1406486		
+p208-t495	0	4	521345916		
+p208-t495	0	5	522752402		
+p208-t495	1	3	514718		
+p208-t495	1	4	508185087		
+p208-t495	1	5	508699805		
+p208-t495	2	3	38926490		
+p208-t495	2	4	1990597		
+p208-t495	2	5	40917087		
+p208-t495	3	3	33539390		
+p208-t495	3	4	6239359		
+p208-t495	3	5	39778749		
+p208-t495	4	2	18871649		
+p208-t495	4	5	18871649		action:p147-03
+p208-t495	5	2	1347086		
+p208-t495	5	3	1409449		action:p147-03
+p208-t495	5	4	49023		action:p147-03
+p208-t495	5	5	2805558		action:p147-03
+p208-t495	6	4	15000000		
+p208-t495	6	5	15000000		
+p208-t495	7	4	14250000		
+p208-t495	7	5	14250000		
+p216-t254	*	*			budget:budget-general exercice:2023 mission:cohesion-des-territoires programme:p147 unite:euro
+p216-t254	*	2			grandeur:ae titre:t2
+p216-t254	*	3			grandeur:ae titre:hors-t2
+p216-t254	*	4			grandeur:ae
+p216-t254	*	5			grandeur:cp titre:t2
+p216-t254	*	6			grandeur:cp titre:hors-t2
+p216-t254	*	7			grandeur:cp
+p216-t254	0	*			action:p147-01 etape:lfi
+p216-t254	1	*			action:p147-01 etape:execution
+p216-t254	2	*			action:p147-02 etape:lfi
+p216-t254	3	*			action:p147-02 etape:execution
+p216-t254	4	*			action:p147-03 etape:lfi
+p216-t254	5	*			action:p147-03 etape:execution
+p216-t254	6	*			action:p147-04 etape:lfi
+p216-t254	7	*			action:p147-04 etape:execution
+p216-t254	8	*			etape:lfi
+p216-t254	11	*			etape:execution
+p216-t254	0	3	522752402		
+p216-t254	0	6	522752402		
+p216-t254	1	3	508604150		
+p216-t254	1	4	508604150		
+p216-t254	1	6	508699805		
+p216-t254	1	7	508699805		
+p216-t254	2	3	40917087		
+p216-t254	2	6	40917087		
+p216-t254	3	3	39778749		
+p216-t254	3	4	39778749		
+p216-t254	3	6	39778749		
+p216-t254	3	7	39778749		
+p216-t254	4	2	18871649		
+p216-t254	4	5	18871649		
+p216-t254	5	2	1347086		
+p216-t254	5	3	1374532		
+p216-t254	5	4	2721618		
+p216-t254	5	5	1347086		
+p216-t254	5	6	1458472		
+p216-t254	5	7	2805558		
+p216-t254	6	3	15000000		
+p216-t254	6	6	15000000		
+p216-t254	7	3	14250000		
+p216-t254	7	4	14250000		
+p216-t254	7	6	14250000		
+p216-t254	7	7	14250000		
+p216-t254	8	2	18871649		
+p216-t254	8	3	578669489		
+p216-t254	8	4	597541138		
+p216-t254	8	5	18871649		
+p216-t254	8	6	578669489		
+p216-t254	8	7	597541138		
+p216-t254	11	2	1347086		
+p216-t254	11	3	564007431		
+p216-t254	11	4	565354518		
+p216-t254	11	5	1347086		
+p216-t254	11	6	564187025		
+p216-t254	11	7	565534111		
+p245-t244	*	*			budget:budget-general exercice:2023 grandeur:ae mission:cohesion-des-territoires programme:p162 unite:euro
+p245-t244	*	2			titre:t3
+p245-t244	*	3			action:p162-10 titre:t5
+p245-t244	*	4			titre:t6
+p245-t244	0	*			action:p162-02 etape:lfi
+p245-t244	1	*			action:p162-02 etape:execution
+p245-t244	2	*			action:p162-04 etape:lfi
+p245-t244	3	*			action:p162-04 etape:execution
+p245-t244	4	*			action:p162-08 etape:lfi
+p245-t244	5	*			action:p162-08 etape:execution
+p245-t244	6	*			action:p162-09 etape:lfi
+p245-t244	7	*			action:p162-09 etape:execution
+p245-t244	8	*			etape:lfi
+p245-t244	9	*			etape:execution
+p245-t244	10	*			action:p162-11 etape:lfi
+p245-t244	11	*			action:p162-11 etape:execution
+p245-t244	12	*			action:p162-12 etape:lfi
+p245-t244	13	*			action:p162-12 etape:execution
+p245-t244	14	*			action:p162-13 etape:lfi
+p245-t244	15	*			action:p162-13 etape:execution
+p245-t244	0	2	1482356		
+p245-t244	0	4	485125		
+p245-t244	0	5	1967481		
+p245-t244	1	2	2401300		
+p245-t244	1	4	5017506		
+p245-t244	1	5	7418805		
+p245-t244	2	4	50000000		
+p245-t244	2	5	50000000		
+p245-t244	3	4	45379846		
+p245-t244	3	5	45379846		
+p245-t244	4	2	2132940		
+p245-t244	4	4	2317060		
+p245-t244	4	5	4450000		
+p245-t244	5	2	981564		
+p245-t244	5	4	5697671		
+p245-t244	5	5	6679236		
+p245-t244	6	2	700000		
+p245-t244	6	4	9300000		
+p245-t244	6	5	10000000		
+p245-t244	7	2	-954		
+p245-t244	7	4	8400000		
+p245-t244	7	5	8399046		
+p245-t244	8	2	222988		action:p162-10
+p245-t244	8	3	2815227		
+p245-t244	8	4	9077115		action:p162-10
+p245-t244	8	5	12115330		action:p162-10
+p245-t244	9	2	698072		action:p162-10
+p245-t244	9	3	27296286		
+p245-t244	9	4	12896500		action:p162-10
+p245-t244	9	5	40890857		action:p162-10
+p245-t244	10	4	59491		
+p245-t244	10	5	59491		
+p245-t244	11	4	56516		
+p245-t244	11	5	56516		
+p245-t244	12	4	2158091		
+p245-t244	12	5	2158091		
+p245-t244	13	4	2028605		
+p245-t244	13	5	2028605		
+p245-t244	14	4	5070000		
+p245-t244	14	5	5070000		
+p245-t244	15	2	2722856		
+p245-t244	15	4	2787635		
+p245-t244	15	5	5510490		
+p245-t582	*	*			budget:budget-general exercice:2023 grandeur:cp mission:cohesion-des-territoires programme:p162 unite:euro
+p245-t582	*	2			titre:t3
+p245-t582	*	3			action:p162-10 titre:t5
+p245-t582	*	4			titre:t6
+p245-t582	0	*			action:p162-02 etape:lfi
+p245-t582	1	*			action:p162-02 etape:execution
+p245-t582	2	*			action:p162-04 etape:lfi
+p245-t582	3	*			action:p162-04 etape:execution
+p245-t582	4	*			action:p162-08 etape:lfi
+p245-t582	5	*			action:p162-08 etape:execution
+p245-t582	6	*			action:p162-09 etape:lfi
+p245-t582	7	*			action:p162-09 etape:execution
+p245-t582	8	*			etape:lfi
+p245-t582	9	*			etape:execution
+p245-t582	10	*			action:p162-11 etape:lfi
+p245-t582	11	*			action:p162-11 etape:execution
+p245-t582	12	*			action:p162-12 etape:lfi
+p245-t582	13	*			action:p162-12 etape:execution
+p245-t582	14	*			action:p162-13 etape:lfi
+p245-t582	15	*			action:p162-13 etape:execution
+p245-t582	0	2	1167967		
+p245-t582	0	4	796522		
+p245-t582	0	5	1964489		
+p245-t582	1	2	1897925		
+p245-t582	1	4	4098181		
+p245-t582	1	5	5996106		
+p245-t582	2	4	30652138		
+p245-t582	2	5	30652138		
+p245-t582	3	4	60555591		
+p245-t582	3	5	60555591		
+p245-t582	4	2	2399540		
+p245-t582	4	4	2050460		
+p245-t582	4	5	4450000		
+p245-t582	5	2	1248184		
+p245-t582	5	4	5319227		
+p245-t582	5	5	6567410		
+p245-t582	6	2	200000		
+p245-t582	6	4	4226794		
+p245-t582	6	5	4426794		
+p245-t582	7	4	3861187		
+p245-t582	7	5	3861187		
+p245-t582	8	2	449586		action:p162-10
+p245-t582	8	3	3774477		
+p245-t582	8	4	7922955		action:p162-10
+p245-t582	8	5	12147018		action:p162-10
+p245-t582	9	2	111360		action:p162-10
+p245-t582	9	3	55087664		
+p245-t582	9	4	10387992		action:p162-10
+p245-t582	9	5	65587015		action:p162-10
+p245-t582	10	4	693403		
+p245-t582	10	5	693403		
+p245-t582	11	4	1308733		
+p245-t582	11	5	1308733		
+p245-t582	12	4	2158025		
+p245-t582	12	5	2158025		
+p245-t582	13	4	2028543		
+p245-t582	13	5	2028543		
+p245-t582	14	4	5070000		
+p245-t582	14	5	5070000		
+p245-t582	15	2	1579150		
+p245-t582	15	4	1019591		
+p245-t582	15	5	2598741		
+p250-t254	*	*			budget:budget-general exercice:2023 mission:cohesion-des-territoires programme:p162 unite:euro
+p250-t254	*	2			grandeur:ae titre:t2
+p250-t254	*	3			grandeur:ae titre:hors-t2
+p250-t254	*	4			grandeur:ae
+p250-t254	*	5			grandeur:cp titre:t2
+p250-t254	*	6			grandeur:cp titre:hors-t2
+p250-t254	*	7			grandeur:cp
+p250-t254	0	*			action:p162-02 etape:lfi
+p250-t254	1	*			action:p162-02 etape:execution
+p250-t254	2	*			action:p162-04 etape:lfi
+p250-t254	3	*			action:p162-04 etape:execution
+p250-t254	4	*			action:p162-08 etape:lfi
+p250-t254	5	*			action:p162-08 etape:execution
+p250-t254	6	*			action:p162-09 etape:lfi
+p250-t254	7	*			action:p162-09 etape:execution
+p250-t254	8	*			action:p162-10 etape:lfi
+p250-t254	9	*			action:p162-10 etape:execution
+p250-t254	10	*			action:p162-11 etape:lfi
+p250-t254	11	*			action:p162-11 etape:execution
+p250-t254	12	*			action:p162-12 etape:lfi
+p250-t254	13	*			action:p162-12 etape:execution
+p250-t254	14	*			action:p162-13 etape:lfi
+p250-t254	15	*			action:p162-13 etape:execution
+p250-t254	16	*			etape:lfi
+p250-t254	19	*			etape:execution
+p250-t254	0	3	1967481		
+p250-t254	0	6	1964489		
+p250-t254	1	3	7418805		
+p250-t254	1	4	7418805		
+p250-t254	1	6	5996106		
+p250-t254	1	7	5996106		
+p250-t254	2	3	50000000		
+p250-t254	2	6	30652138		
+p250-t254	3	3	45379846		
+p250-t254	3	4	45379846		
+p250-t254	3	6	60555591		
+p250-t254	3	7	60555591		
+p250-t254	4	3	4450000		
+p250-t254	4	6	4450000		
+p250-t254	5	3	6679236		
+p250-t254	5	4	6679236		
+p250-t254	5	6	6567410		
+p250-t254	5	7	6567410		
+p250-t254	6	3	10000000		
+p250-t254	6	6	4426794		
+p250-t254	7	3	8399046		
+p250-t254	7	4	8399046		
+p250-t254	7	6	3861187		
+p250-t254	7	7	3861187		
+p250-t254	8	3	12115330		
+p250-t254	8	6	12147018		
+p250-t254	9	3	40890857		
+p250-t254	9	4	40890857		
+p250-t254	9	6	65587015		
+p250-t254	9	7	65587015		
+p250-t254	10	3	59491		
+p250-t254	10	6	693403		
+p250-t254	11	3	56516		
+p250-t254	11	4	56516		
+p250-t254	11	6	1308733		
+p250-t254	11	7	1308733		
+p250-t254	12	3	2158091		
+p250-t254	12	6	2158025		
+p250-t254	13	3	2028605		
+p250-t254	13	4	2028605		
+p250-t254	13	6	2028543		
+p250-t254	13	7	2028543		
+p250-t254	14	3	5070000		
+p250-t254	14	6	5070000		
+p250-t254	15	3	5510490		
+p250-t254	15	4	5510490		
+p250-t254	15	6	2598741		
+p250-t254	15	7	2598741		
+p250-t254	16	2	0		
+p250-t254	16	3	85820393		
+p250-t254	16	4	85820393		
+p250-t254	16	5	0		
+p250-t254	16	6	61561867		
+p250-t254	16	7	61561867		
+p250-t254	19	2	0		
+p250-t254	19	3	116363403		
+p250-t254	19	4	116363403		
+p250-t254	19	5	0		
+p250-t254	19	6	148503326		
+p250-t254	19	7	148503326		

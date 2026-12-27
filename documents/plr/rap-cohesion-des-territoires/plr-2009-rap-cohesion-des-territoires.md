@@ -328,7 +328,7 @@ Avertissement Le présent document contient des données relatives aux autorisat
 | + | Consommation | 8 083 887 | 9 110 191 | 5 672 893 | 9 453 672 |
 | › 05 Soutien | Prévision LFI y.c. FDC et ADP | 168 397 628 | 175 848 483 | 167 332 827 | 175 849 405 |
 | + | Consommation | 14 234 390 | 14 765 928 | 10 732 640 | 13 394 929 |
-| › 06 Délégués du préfet dans les quartiers (nouveau) (libellé modifié) |  |  | 22 362 523 |  | 22 362 523 |
+| › 06 Délégués du préfet dans les quartiers (nouveau) (libellé modifié) | Prévision LFI y.c. FDC et ADP |  | 22 362 523 |  | 22 362 523 |
 <!-- /tableau -->
 
 <!-- p. 15 -->
@@ -4613,7 +4613,7 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 | + |  | Consommation 2009 |  | 8 935 098 |  | 175 093 | 9 110 191 |  |
 | 05 | Soutien | Prévision LFI 2009 | 163 571 304 | 12 147 179 |  |  | 175 718 483 | 175 848 483 |
 | + |  | Consommation 2009 |  | 12 192 866 | -28 959 | 2 602 021 | 14 765 928 |  |
-| 06 | Délégués du préfet dans les quartiers (nouveau) (libellé modifié) |  | 22 362 523 |  |  |  | 22 362 523 | 22 362 523 |
+| 06 | Délégués du préfet dans les quartiers (nouveau) (libellé modifié) | Prévision LFI 2009 | 22 362 523 |  |  |  | 22 362 523 | 22 362 523 |
 | Total des AE prévues en LFI |  |  | 185 933 827 | 23 474 719 |  | 584 108 702 | 793 517 248 | 793 647 248 |
 | Ouvertures par voie de FDC et ADP |  |  | 0 | \+115 414 |  |  | \+115 414 |  |
 | Ouvertures / annulations (hors FDC et ADP) |  |  | -175 338 415 | \+246 022 051 |  |  | \+70 683 636 |  |
@@ -4638,7 +4638,7 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 | + |  | Consommation 2009 |  | 4 773 879 |  | 4 679 793 | 9 453 672 |  |
 | 05 | Soutien | Prévision LFI 2009 | 163 571 304 | 12 148 101 |  |  | 175 719 405 | 175 849 405 |
 | + |  | Consommation 2009 |  | 9 456 378 | 2 105 | 3 936 446 | 13 394 929 |  |
-| 06 | Délégués du préfet dans les quartiers (nouveau) (libellé modifié) |  | 22 362 523 |  |  |  | 22 362 523 | 22 362 523 |
+| 06 | Délégués du préfet dans les quartiers (nouveau) (libellé modifié) | Prévision LFI 2009 | 22 362 523 |  |  |  | 22 362 523 | 22 362 523 |
 | Total des CP prévus en LFI |  |  | 185 933 827 | 23 476 448 |  | 590 986 973 | 800 397 248 | 800 527 248 |
 | Ouvertures par voie de FDC et ADP |  |  | 0 | \+115 414 |  |  | \+115 414 |  |
 | Ouvertures / annulations (hors FDC et ADP) |  |  | -175 338 415 | \+128 654 771 |  |  | -46 683 644 |  |
@@ -5409,7 +5409,7 @@ La consommation énergétique globale des logements, corrigée des variations cl
 | + |  | Consommation |  | 9 110 191 | 9 110 191 |  | 9 453 672 | 9 453 672 |
 | 05 | Soutien | Prévision LFI | 163 571 304 | 12 147 179 | 175 848 483 | 163 571 304 | 12 148 101 | 175 849 405 |
 | + |  | Consommation |  | 14 765 928 | 14 765 928 |  | 13 394 929 | 13 394 929 |
-| 06 | Délégués du préfet dans les quartiers (libellé modifié) (nouveau) |  | 22 362 523 | 0 | 22 362 523 | 22 362 523 | 0 | 22 362 523 |
+| 06 | Délégués du préfet dans les quartiers (libellé modifié) (nouveau) | Prévision LFI | 22 362 523 | 0 | 22 362 523 | 22 362 523 | 0 | 22 362 523 |
 | Total des crédits prévus en LFI |  |  | 185 933 827 | 607 583 421 | 793 647 248 | 185 933 827 | 614 463 421 | 800 527 248 |
 | Ouvertures / annulations y.c. FDC et ADP |  |  | -175 338 415 | \+246 137 465 | \+70 799 050 | -175 338 415 | \+128 770 185 | -46 568 230 |
 | Total des crédits ouverts |  |  | 10 595 412 | 853 720 886 | 864 316 298 | 10 595 412 | 743 233 606 | 753 829 018 |

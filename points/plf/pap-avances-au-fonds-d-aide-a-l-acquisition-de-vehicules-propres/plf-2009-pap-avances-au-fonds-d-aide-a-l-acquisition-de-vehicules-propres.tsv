@@ -1,0 +1,94 @@
+tableau	rangee	colonne	valeur	facteur	tags
+p010-t242	*	*			budget:budget-general mission:avances-au-fonds-d-aide-a-l-acquisition-de-vehicules-propres unite:euro
+p010-t242	*	1			etape:lfi exercice:2008 grandeur:ae
+p010-t242	*	2			etape:plf exercice:2009 grandeur:ae
+p010-t242	*	4			etape:lfi exercice:2008 grandeur:cp
+p010-t242	*	5			etape:plf exercice:2009 grandeur:cp
+p010-t242	0	*			programme:p871
+p010-t242	1	*			action:p871-01 programme:p871
+p010-t242	2	*			programme:p872
+p010-t242	3	*			action:p872-01 programme:p872
+p010-t242	0	1	455700000		
+p010-t242	0	2	473000000		
+p010-t242	0	4	455700000		
+p010-t242	0	5	473000000		
+p010-t242	1	1	455700000		
+p010-t242	1	2	473000000		
+p010-t242	1	4	455700000		
+p010-t242	1	5	473000000		
+p010-t242	2	1	27300000		
+p010-t242	2	2	5000000		
+p010-t242	2	4	27300000		
+p010-t242	2	5	5000000		
+p010-t242	3	1	27300000		
+p010-t242	3	2	5000000		
+p010-t242	3	4	27300000		
+p010-t242	3	5	5000000		
+p016-t254	*	*			budget:budget-general etape:plf exercice:2009 grandeur:ae mission:avances-au-fonds-d-aide-a-l-acquisition-de-vehicules-propres programme:p871 titre:t7 unite:euro
+p016-t254	0	2	473000000		action:p871-01
+p016-t254	1	2	473000000		
+p016-t395	*	*			budget:budget-general etape:plf exercice:2009 grandeur:cp mission:avances-au-fonds-d-aide-a-l-acquisition-de-vehicules-propres programme:p871 titre:t7 unite:euro
+p016-t395	0	2	473000000		action:p871-01
+p016-t395	1	2	473000000		
+p017-t255	*	*			budget:budget-general etape:lfi exercice:2008 grandeur:ae mission:avances-au-fonds-d-aide-a-l-acquisition-de-vehicules-propres programme:p871 titre:t7 unite:euro
+p017-t255	0	2	455700000		action:p871-01
+p017-t255	1	2	455700000		
+p017-t395	*	*			budget:budget-general etape:lfi exercice:2008 grandeur:cp mission:avances-au-fonds-d-aide-a-l-acquisition-de-vehicules-propres programme:p871 titre:t7 unite:euro
+p017-t395	0	2	455700000		action:p871-01
+p017-t395	1	2	455700000		
+p019-t236	*	*			budget:budget-general etape:plf exercice:2009 mission:avances-au-fonds-d-aide-a-l-acquisition-de-vehicules-propres programme:p871 unite:euro
+p019-t236	*	2			grandeur:ae
+p019-t236	*	3			grandeur:cp
+p019-t236	0	*			action:p871-01
+p019-t236	0	2	473000000		
+p019-t236	0	3	473000000		
+p019-t236	1	2	473000000		
+p019-t236	1	3	473000000		
+p023-t221	*	*			budget:budget-general etape:plf exercice:2009 mission:avances-au-fonds-d-aide-a-l-acquisition-de-vehicules-propres programme:p871 unite:euro
+p023-t221	*	3			grandeur:ae titre:hors-t2
+p023-t221	*	4			grandeur:ae
+p023-t221	*	6			grandeur:cp titre:hors-t2
+p023-t221	*	7			grandeur:cp
+p023-t221	0	*			action:p871-01
+p023-t221	0	3	473000000		
+p023-t221	0	4	473000000		
+p023-t221	0	6	473000000		
+p023-t221	0	7	473000000		
+p023-t221	1	3	473000000		
+p023-t221	1	4	473000000		
+p023-t221	1	6	473000000		
+p023-t221	1	7	473000000		
+p030-t254	*	*			budget:budget-general etape:plf exercice:2009 grandeur:ae mission:avances-au-fonds-d-aide-a-l-acquisition-de-vehicules-propres programme:p872 titre:t7 unite:euro
+p030-t254	0	2	5000000		action:p872-01
+p030-t254	1	2	5000000		
+p030-t411	*	*			budget:budget-general etape:plf exercice:2009 grandeur:cp mission:avances-au-fonds-d-aide-a-l-acquisition-de-vehicules-propres programme:p872 titre:t7 unite:euro
+p030-t411	0	2	5000000		action:p872-01
+p030-t411	1	2	5000000		
+p031-t255	*	*			budget:budget-general etape:lfi exercice:2008 grandeur:ae mission:avances-au-fonds-d-aide-a-l-acquisition-de-vehicules-propres programme:p872 titre:t7 unite:euro
+p031-t255	0	2	27300000		action:p872-01
+p031-t255	1	2	27300000		
+p031-t411	*	*			budget:budget-general etape:lfi exercice:2008 grandeur:cp mission:avances-au-fonds-d-aide-a-l-acquisition-de-vehicules-propres programme:p872 titre:t7 unite:euro
+p031-t411	0	2	27300000		action:p872-01
+p031-t411	1	2	27300000		
+p033-t236	*	*			budget:budget-general etape:plf exercice:2009 mission:avances-au-fonds-d-aide-a-l-acquisition-de-vehicules-propres programme:p872 unite:euro
+p033-t236	*	2			grandeur:ae
+p033-t236	*	3			grandeur:cp
+p033-t236	0	*			action:p872-01
+p033-t236	0	2	5000000		
+p033-t236	0	3	5000000		
+p033-t236	1	2	5000000		
+p033-t236	1	3	5000000		
+p037-t221	*	*			budget:budget-general etape:plf exercice:2009 mission:avances-au-fonds-d-aide-a-l-acquisition-de-vehicules-propres programme:p872 unite:euro
+p037-t221	*	3			grandeur:ae titre:hors-t2
+p037-t221	*	4			grandeur:ae
+p037-t221	*	6			grandeur:cp titre:hors-t2
+p037-t221	*	7			grandeur:cp
+p037-t221	0	*			action:p872-01
+p037-t221	0	3	5000000		
+p037-t221	0	4	5000000		
+p037-t221	0	6	5000000		
+p037-t221	0	7	5000000		
+p037-t221	1	3	5000000		
+p037-t221	1	4	5000000		
+p037-t221	1	6	5000000		
+p037-t221	1	7	5000000		

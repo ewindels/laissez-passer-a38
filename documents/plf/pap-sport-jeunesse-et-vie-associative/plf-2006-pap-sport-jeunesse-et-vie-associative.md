@@ -218,12 +218,9 @@ Autorisations d’engagement
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Promotion du sport pour le plus grand |  |  |  |  |  |
-|  | nombre | 1.821.197 |  | 46.457.501 | 48.278.698 | 1.310.000 |
-| › 02 | Développement du sport de haut |  |  |  |  |  |
-|  | niveau | 1.473.998 | 101.610.000 | 82.032.172 | 185.116.170 |  |
-| › 03 | Prévention par le sport et protection |  |  |  |  |  |
-|  | des sportifs | 6.165.628 |  | 9.241.957 | 15.407.585 |  |
+| 01 | Promotion du sport pour le plus grand nombre | 1.821.197 |  | 46.457.501 | 48.278.698 | 1.310.000 |
+| › 02 | Développement du sport de haut niveau | 1.473.998 | 101.610.000 | 82.032.172 | 185.116.170 |  |
+| › 03 | Prévention par le sport et protection des sportifs | 6.165.628 |  | 9.241.957 | 15.407.585 |  |
 | › 04 | Promotion des métiers du sport | 9.126.532 |  | 7.031.515 | 16.158.047 |  |
 | Totaux |  | 18.587.355 | 101.610.000 | 144.763.145 | 264.960.500 | 1.310.000 |
 <!-- /tableau -->
@@ -235,12 +232,9 @@ Crédits de paiement
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Promotion du sport pour le plus grand |  |  |  |  |  |
-|  | nombre | 1.821.197 |  | 46.717.999 | 48.539.196 | 1.310.000 |
-| › 02 | Développement du sport de haut |  |  |  |  |  |
-|  | niveau | 1.473.998 | 30.100.000 | 80.721.282 | 112.295.280 |  |
-| › 03 | Prévention par le sport et protection |  |  |  |  |  |
-|  | des sportifs | 6.165.628 |  | 9.241.957 | 15.407.585 |  |
+| 01 | Promotion du sport pour le plus grand nombre | 1.821.197 |  | 46.717.999 | 48.539.196 | 1.310.000 |
+| › 02 | Développement du sport de haut niveau | 1.473.998 | 30.100.000 | 80.721.282 | 112.295.280 |  |
+| › 03 | Prévention par le sport et protection des sportifs | 6.165.628 |  | 9.241.957 | 15.407.585 |  |
 | › 04 | Promotion des métiers du sport | 9.126.532 |  | 7.031.515 | 16.158.047 |  |
 | Totaux |  | 18.587.355 | 30.100.000 | 143.712.753 | 192.400.108 | 1.310.000 |
 <!-- /tableau -->
@@ -1841,13 +1835,10 @@ Autorisations d’engagement
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Développement de la vie associative | 1.978.000 | 10.962.500 | 12.940.500 |  |
-| › 02 | Promotion des actions en faveur de la |  |  |  |  |
-|  | jeunesse | 4.648.603 | 48.259.537 | 52.908.140 |  |
-| › 03 | Promotion des actions en faveur de |  |  |  |  |
-|  | l’éducation populaire | 2.718.679 | 42.825.912 | 45.544.591 |  |
+| › 02 | Promotion des actions en faveur de la jeunesse | 4.648.603 | 48.259.537 | 52.908.140 |  |
+| › 03 | Promotion des actions en faveur de l’éducation populaire | 2.718.679 | 42.825.912 | 45.544.591 |  |
 | › 04 | Protection des jeunes |  | 1.662.000 | 1.662.000 |  |
-| › 05 | Promotion de l’animation et de |  |  |  |  |
-|  | l’encadrement associatif | 733.271 | 8.188.149 | 8.921.420 |  |
+| › 05 | Promotion de l’animation et de l’encadrement associatif | 733.271 | 8.188.149 | 8.921.420 |  |
 | Totaux |  | 10.078.553 | 111.898.098 | 121.976.651 |  |
 <!-- /tableau -->
 
@@ -1859,13 +1850,10 @@ Crédits de paiement
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Développement de la vie associative | 1.978.000 | 10.700.000 | 12.678.000 |  |
-| › 02 | Promotion des actions en faveur de la |  |  |  |  |
-|  | jeunesse | 4.648.603 | 48.259.537 | 52.908.140 |  |
-| › 03 | Promotion des actions en faveur de |  |  |  |  |
-|  | l’éducation populaire | 2.718.679 | 42.825.912 | 45.544.591 |  |
+| › 02 | Promotion des actions en faveur de la jeunesse | 4.648.603 | 48.259.537 | 52.908.140 |  |
+| › 03 | Promotion des actions en faveur de l’éducation populaire | 2.718.679 | 42.825.912 | 45.544.591 |  |
 | › 04 | Protection des jeunes |  | 5.140.000 | 5.140.000 |  |
-| › 05 | Promotion de l’animation et de |  |  |  |  |
-|  | l’encadrement associatif | 733.271 | 8.188.149 | 8.921.420 |  |
+| › 05 | Promotion de l’animation et de l’encadrement associatif | 733.271 | 8.188.149 | 8.921.420 |  |
 | Totaux |  | 10.078.553 | 115.113.598 | 125.192.151 |  |
 <!-- /tableau -->
 
@@ -3448,14 +3436,11 @@ Autorisations d’engagement
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Personnels du programme "Sport" | 188.466.586 |  |  | 188.466.586 |  |
-| › 02 | Personnels du programme "Jeunesse |  |  |  |  |  |
-|  | et vie associative" | 37.335.841 |  |  | 37.335.841 |  |
+| › 02 | Personnels du programme "Jeunesse et vie associative" | 37.335.841 |  |  | 37.335.841 |  |
 | › 03 | Personnels du programme "Conduite et pilotage de la politique du sport de |  |  |  |  |  |
 |  | , la jeunesse et de la vie associative" | 135.840.115 |  |  | 135.840.115 |  |
-| › 04 | Recrutement, formation et action |  |  |  |  |  |
-|  | sociale | 729.070 | 4.134.856 |  | 4.863.926 |  |
-| › 05 | Logistique, investissements et moyens généraux de l’administration centrale, des services déconcentrés et des |  |  |  |  |  |
-|  | établissements |  | 46.256.560 | 9.850.000 | 56.106.560 | 4.779.766 |
+| › 04 | Recrutement, formation et action sociale | 729.070 | 4.134.856 |  | 4.863.926 |  |
+| › 05 | Logistique, investissements et moyens généraux de l’administration centrale, des services déconcentrés et des établissements |  | 46.256.560 | 9.850.000 | 56.106.560 | 4.779.766 |
 | Totaux |  | 362.371.612 | 50.391.416 | 9.850.000 | 422.613.028 | 4.779.766 |
 <!-- /tableau -->
 
@@ -3467,14 +3452,10 @@ Crédits de paiement
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Personnels du programme "Sport" | 188.466.586 |  |  | 188.466.586 |  |
-| › 02 | Personnels du programme "Jeunesse |  |  |  |  |  |
-|  | et vie associative" | 37.335.841 |  |  | 37.335.841 |  |
-| › 03 | Personnels du programme "Conduite et pilotage de la politique du sport, de |  |  |  |  |  |
-|  | la jeunesse et de la vie associative" | 135.840.115 |  |  | 135.840.115 |  |
-| › 04 | Recrutement, formation et action |  |  |  |  |  |
-|  | sociale | 729.070 | 4.134.856 |  | 4.863.926 |  |
-| › 05 | Logistique, investissements et moyens généraux de l’administration centrale, des services déconcentrés et des |  |  |  |  |  |
-|  | établissements |  | 46.256.560 | 9.136.000 | 55.392.560 | 4.753.804 |
+| › 02 | Personnels du programme "Jeunesse et vie associative" | 37.335.841 |  |  | 37.335.841 |  |
+| › 03 | Personnels du programme "Conduite et pilotage de la politique du sport, de la jeunesse et de la vie associative" | 135.840.115 |  |  | 135.840.115 |  |
+| › 04 | Recrutement, formation et action sociale | 729.070 | 4.134.856 |  | 4.863.926 |  |
+| › 05 | Logistique, investissements et moyens généraux de l’administration centrale, des services déconcentrés et des établissements |  | 46.256.560 | 9.136.000 | 55.392.560 | 4.753.804 |
 | Totaux |  | 362.371.612 | 50.391.416 | 9.136.000 | 421.899.028 | 4.753.804 |
 <!-- /tableau -->
 
@@ -3492,14 +3473,10 @@ Autorisations d’engagement
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Total pour 2005 | Prévisions de fonds de concours 2005 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Personnels du programme "Sport" | 141.631.036 |  |  | 141.631.036 |  |
-| › 02 | Personnels du programme "Jeunesse |  |  |  |  |  |
-|  | et vie associative" | 26.518.129 |  |  | 26.518.129 |  |
-| › 03 | Personnels du programme "Conduite et pilotage de la politique du sport, de |  |  |  |  |  |
-|  | la jeunesse et de la vie associative" | 99.301.545 |  |  | 99.301.545 |  |
-| › 04 | Recrutement, formation et action |  |  |  |  |  |
-|  | sociale | 600.827 | 4.134.856 |  | 4.735.683 |  |
-| › 05 | Logistique, investissements et moyens généraux de l’administration centrale, des services déconcentrés et des |  |  |  |  |  |
-|  | établissements |  | 41.163.314 | 7.300.000 | 48.463.314 |  |
+| › 02 | Personnels du programme "Jeunesse et vie associative" | 26.518.129 |  |  | 26.518.129 |  |
+| › 03 | Personnels du programme "Conduite et pilotage de la politique du sport, de la jeunesse et de la vie associative" | 99.301.545 |  |  | 99.301.545 |  |
+| › 04 | Recrutement, formation et action sociale | 600.827 | 4.134.856 |  | 4.735.683 |  |
+| › 05 | Logistique, investissements et moyens généraux de l’administration centrale, des services déconcentrés et des établissements |  | 41.163.314 | 7.300.000 | 48.463.314 |  |
 | Totaux |  | 268.051.537 | 45.298.170 | 7.300.000 | 320.649.707 |  |
 <!-- /tableau -->
 
@@ -3511,14 +3488,10 @@ Crédits de paiement
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Total pour 2005 | Prévisions de fonds de concours 2005 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Personnels du programme "Sport" | 141.631.036 |  |  | 141.631.036 |  |
-| › 02 | Personnels du programme "Jeunesse |  |  |  |  |  |
-|  | et vie associative" | 26.518.129 |  |  | 26.518.129 |  |
-| › 03 | Personnels du programme "Conduite et pilotage de la politique du sport, de |  |  |  |  |  |
-|  | la jeunesse et de la vie associative" | 99.301.545 |  |  | 99.301.545 |  |
-| › 04 | Recrutement, formation et action |  |  |  |  |  |
-|  | sociale | 600.827 | 4.134.856 |  | 4.735.683 |  |
-| › 05 | Logistique, investissements et moyens généraux de l’administration centrale, des services déconcentrés et des |  |  |  |  |  |
-|  | établissements |  | 41.163.314 | 7.866.000 | 49.029.314 |  |
+| › 02 | Personnels du programme "Jeunesse et vie associative" | 26.518.129 |  |  | 26.518.129 |  |
+| › 03 | Personnels du programme "Conduite et pilotage de la politique du sport, de la jeunesse et de la vie associative" | 99.301.545 |  |  | 99.301.545 |  |
+| › 04 | Recrutement, formation et action sociale | 600.827 | 4.134.856 |  | 4.735.683 |  |
+| › 05 | Logistique, investissements et moyens généraux de l’administration centrale, des services déconcentrés et des établissements |  | 41.163.314 | 7.866.000 | 49.029.314 |  |
 | Totaux |  | 268.051.537 | 45.298.170 | 7.866.000 | 321.215.707 |  |
 <!-- /tableau -->
 

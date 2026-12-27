@@ -197,10 +197,8 @@ Autorisations d’engagement
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Participation de l’État à la lutte contre |  |  |  |  |  |
-|  | les feux de forêts | 53.079.413 | 58.851.142 | 10.873.000 | 122.803.555 |  |
-| 02 | Interventions spécialisées sur les autres catastrophes naturelles et |  |  |  |  |  |
-|  | technologiques | 27.713.665 | 3.916.712 | 1.392.000 | 33.022.377 |  |
+| 01 | Participation de l’État à la lutte contre les feux de forêts | 53.079.413 | 58.851.142 | 10.873.000 | 122.803.555 |  |
+| 02 | Interventions spécialisées sur les autres catastrophes naturelles et technologiques | 27.713.665 | 3.916.712 | 1.392.000 | 33.022.377 |  |
 | 03 | Secours à personne par hélicoptère | 25.399.587 | 31.389.760 | 14.123.000 | 70.912.347 | 550.000 |
 | 04 | Neutralisation des engins explosifs | 22.593.731 | 3.587.500 | 7.257.661 | 33.438.892 | 350.000 |
 | Totaux |  | 128.786.396 | 97.745.114 | 33.645.661 | 260.177.171 | 900.000 |
@@ -213,10 +211,8 @@ Crédits de paiement
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Participation de l’État à la lutte contre |  |  |  |  |  |
-|  | les feux de forêts | 53.079.413 | 44.764.142 | 29.780.000 | 127.623.555 |  |
-| 02 | Interventions spécialisées sur les autres catastrophes naturelles et |  |  |  |  |  |
-|  | technologiques | 27.713.665 | 3.203.712 | 1.194.000 | 32.111.377 |  |
+| 01 | Participation de l’État à la lutte contre les feux de forêts | 53.079.413 | 44.764.142 | 29.780.000 | 127.623.555 |  |
+| 02 | Interventions spécialisées sur les autres catastrophes naturelles et technologiques | 27.713.665 | 3.203.712 | 1.194.000 | 32.111.377 |  |
 | 03 | Secours à personne par hélicoptère | 25.399.587 | 31.089.760 | 9.905.000 | 66.394.347 | 550.000 |
 | 04 | Neutralisation des engins explosifs | 22.593.731 | 3.587.500 | 3.797.661 | 29.978.892 | 350.000 |
 | Totaux |  | 128.786.396 | 82.645.114 | 44.676.661 | 256.108.171 | 900.000 |
@@ -1349,8 +1345,7 @@ Autorisations d’engagement
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Préparation et gestion des crises | 1.873.890 | 1.716.638 | 1.006.000 | 1.780.983 | 6.377.511 |  |
-| 02 | Coordination des acteurs de la sécurité |  |  |  |  |  |  |
-|  | civile | 1.841.170 | 7.414.844 |  | 155.181.833 | 164.437.847 |  |
+| 02 | Coordination des acteurs de la sécurité civile | 1.841.170 | 7.414.844 |  | 155.181.833 | 164.437.847 |  |
 | 03 | Soutien à la politique de sécurité civile | 28.229.860 | 9.708.927 | 744.150 | 41.500 | 38.724.437 | 1.506 |
 | Totaux |  | 31.944.920 | 18.840.409 | 1.750.150 | 157.004.316 | 209.539.795 | 1.506 |
 <!-- /tableau -->
@@ -1363,8 +1358,7 @@ Crédits de paiement
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Préparation et gestion des crises | 1.873.890 | 1.716.638 | 1.006.000 | 1.780.983 | 6.377.511 |  |
-| 02 | Coordination des acteurs de la sécurité |  |  |  |  |  |  |
-|  | civile | 1.841.170 | 7.414.844 |  | 153.031.833 | 162.287.847 |  |
+| 02 | Coordination des acteurs de la sécurité civile | 1.841.170 | 7.414.844 |  | 153.031.833 | 162.287.847 |  |
 | 03 | Soutien à la politique de sécurité civile | 28.229.860 | 9.708.927 | 744.150 | 41.500 | 38.724.437 | 1.506 |
 | Totaux |  | 31.944.920 | 18.840.409 | 1.750.150 | 154.854.316 | 207.389.795 | 1.506 |
 <!-- /tableau -->

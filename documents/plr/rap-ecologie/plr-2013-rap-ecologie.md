@@ -440,7 +440,7 @@ La colonne « ETPT » est renseignée de la façon suivante :
 | + | Consommation | 205 175 555 | 678 702 228 | 205 175 555 | 678 702 228 |
 | 16 Personnels oeuvrant pour les politiques du programme "Prévention des risques" | Prévision LFI y.c. FDC et ADP | 207 064 482 | 221 057 642 | 207 064 482 | 221 057 642 |
 | + | Consommation | 216 448 706 | 232 893 520 | 216 448 706 | 232 893 520 |
-| 18 Personnels relevant de programmes d’autres ministères |  | 11 136 141 | 10 539 151 | 11 136 141 | 10 539 151 |
+| 18 Personnels relevant de programmes d’autres ministères | Consommation | 11 136 141 | 10 539 151 | 11 136 141 | 10 539 151 |
 | 22 Personnels transférés aux collectivités territoriales | Prévision LFI y.c. FDC et ADP | 215 499 447 | 195 916 533 | 215 499 447 | 195 916 533 |
 | + | Consommation | 205 077 012 | 193 160 448 | 205 077 012 | 193 160 448 |
 | 23 Personnels oeuvrant pour les politiques des programmes "énergie, climat et après-mines" | Prévision LFI y.c. FDC et ADP | 52 248 943 | 53 720 415 | 52 248 943 | 53 720 415 |
@@ -6871,7 +6871,7 @@ On observe pour 2013 une légère diminution du coût moyen par hectare de l’�
 | + |  | Consommation 2013 | 6 441 064 |  | 120 625 |  | 6 561 689 |  |
 | 07 | Gestion des milieux et biodiversité | Prévision LFI 2013 | 174 517 344 | 3 370 000 | 88 267 870 | 2 900 000 | 269 055 214 | 276 116 718 |
 | + |  | Consommation 2013 | 136 970 924 | 333 400 | 78 392 196 | 3 950 740 | 219 647 260 |  |
-| 08 | Fonds d’investissement pour la biodiversité et la restauration écologique |  | 350 059 | 180 338 | 287 596 | 0 | 817 993 |  |
+| 08 | Fonds d’investissement pour la biodiversité et la restauration écologique | Consommation 2013 | 350 059 | 180 338 | 287 596 | 0 | 817 993 |  |
 | Total des AE prévues en LFI |  |  | 181 257 344 | 3 370 000 | 91 673 870 | 2 900 000 | 279 201 214 | 286 262 718 |
 | Ouvertures par voie de FDC et ADP |  |  | \+4 000 727 |  |  |  | \+4 000 727 |  |
 | Ouvertures / annulations (hors FDC et ADP) |  |  | -29 241 667 |  |  |  | -29 241 667 |  |
@@ -16083,8 +16083,8 @@ L’enquête de recensement des bénéficiaires de l’obligation d’emploi de 
 | 16 | Personnels oeuvrant pour les politiques du programme | 221 057 642 |  |  |  | 221 057 642 | 221 057 642 |
 | + |  | 232 893 520 |  |  |  | 232 893 520 |  |
 |  | "Prévention des risques" |  |  |  |  |  |  |
-| 18 | Personnels relevant de |  |  |  |  |  |  |
-|  | programmes d’autres ministères | 10 538 051 |  |  | 1 100 | 10 539 151 |  |
+| 18 | Personnels relevant de programmes d’autres ministères |  |  |  |  |  |  |
+| + |  | 10 538 051 |  |  | 1 100 | 10 539 151 |  |
 | 22 | Personnels transférés aux collectivités territoriales | 14 829 533 |  |  |  | 14 829 533 | 195 916 533 |
 | + |  | 193 160 448 |  |  |  | 193 160 448 |  |
 | 23 | Personnels oeuvrant pour les politiques des programmes | 53 720 415 |  |  |  | 53 720 415 | 53 720 415 |
@@ -16155,8 +16155,8 @@ L’enquête de recensement des bénéficiaires de l’obligation d’emploi de 
 | 16 | Personnels oeuvrant pour les politiques du programme | 221 057 642 |  |  |  | 221 057 642 | 221 057 642 |
 | + |  | 232 893 520 |  |  |  | 232 893 520 |  |
 |  | "Prévention des risques" |  |  |  |  |  |  |
-| 18 | Personnels relevant de |  |  |  |  |  |  |
-|  | programmes d’autres ministères | 10 538 051 |  |  | 1 100 | 10 539 151 |  |
+| 18 | Personnels relevant de programmes d’autres ministères |  |  |  |  |  |  |
+| + |  | 10 538 051 |  |  | 1 100 | 10 539 151 |  |
 | 22 | Personnels transférés aux collectivités territoriales | 14 829 533 |  |  |  | 14 829 533 | 195 916 533 |
 | + |  | 193 160 448 |  |  |  | 193 160 448 |  |
 | 23 | Personnels oeuvrant pour les politiques des programmes | 53 720 415 |  |  |  | 53 720 415 | 53 720 415 |
@@ -16587,7 +16587,7 @@ DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT  (1)
 | + |  | Consommation | 678 702 089 | 139 | 678 702 228 | 678 702 089 | 139 | 678 702 228 |
 | 16 | Personnels oeuvrant pour les politiques du programme "Prévention des risques" | Prévision LFI | 221 057 642 | 0 | 221 057 642 | 221 057 642 | 0 | 221 057 642 |
 | + |  | Consommation | 232 893 520 | 0 | 232 893 520 | 232 893 520 | 0 | 232 893 520 |
-| 18 | Personnels relevant de programmes d’autres ministères |  | 10 538 051 | 1 100 | 10 539 151 | 10 538 051 | 1 100 | 10 539 151 |
+| 18 | Personnels relevant de programmes d’autres ministères | Consommation | 10 538 051 | 1 100 | 10 539 151 | 10 538 051 | 1 100 | 10 539 151 |
 | 22 | Personnels transférés aux collectivités territoriales | Prévision LFI | 14 829 533 | 0 | 195 916 533 | 14 829 533 | 0 | 195 916 533 |
 | + |  | Consommation | 193 160 448 | 0 | 193 160 448 | 193 160 448 | 0 | 193 160 448 |
 | 23 | Personnels oeuvrant pour les politiques des programmes "énergie, climat et après-mines" | Prévision LFI | 53 720 415 | 0 | 53 720 415 | 53 720 415 | 0 | 53 720 415 |

@@ -8254,8 +8254,8 @@ La Guyane compte 4 micro-folies dont celle de Saint-Laurent du Maroni qui prése
 | + | Consommation 2023 | 981 564 |  | 5 697 671 | 6 679 236 |  |
 | 09 – Plan littoral 21 | Prévision LFI 2023 | 700 000 |  | 9 300 000 | 10 000 000 | 10 000 000 |
 | + | Consommation 2023 | -954 |  | 8 400 000 | 8 399 046 |  |
-| 10 – Fonds interministériel pour la transformation de la |  | 222 988 | 2 815 227 | 9 077 115 | 12 115 330 | 64 298 330 |
-| Guyane |  | 698 072 | 27 296 286 | 12 896 500 | 40 890 857 |  |
+| 10 – Fonds interministériel pour la transformation de la Guyane | Prévision LFI 2023 | 222 988 | 2 815 227 | 9 077 115 | 12 115 330 | 64 298 330 |
+| + | Consommation 2023 | 698 072 | 27 296 286 | 12 896 500 | 40 890 857 |  |
 | 11 – Reconquête de la qualité des cours d'eau en Pays de la Loire | Prévision LFI 2023 |  |  | 59 491 | 59 491 | 59 491 |
 | + | Consommation 2023 |  |  | 56 516 | 56 516 |  |
 | 12 – Service d'incendie et de secours à Wallis-et-Futuna | Prévision LFI 2023 |  |  | 2 158 091 | 2 158 091 | 2 158 091 |
@@ -8284,8 +8284,8 @@ La Guyane compte 4 micro-folies dont celle de Saint-Laurent du Maroni qui prése
 | + | Consommation 2023 | 1 248 184 |  | 5 319 227 | 6 567 410 |  |
 | 09 – Plan littoral 21 | Prévision LFI 2023 | 200 000 |  | 4 226 794 | 4 426 794 | 4 426 794 |
 | + | Consommation 2023 |  |  | 3 861 187 | 3 861 187 |  |
-| 10 – Fonds interministériel pour la transformation de la |  | 449 586 | 3 774 477 | 7 922 955 | 12 147 018 | 55 076 768 |
-| Guyane |  | 111 360 | 55 087 664 | 10 387 992 | 65 587 015 |  |
+| 10 – Fonds interministériel pour la transformation de la Guyane | Prévision LFI 2023 | 449 586 | 3 774 477 | 7 922 955 | 12 147 018 | 55 076 768 |
+| + | Consommation 2023 | 111 360 | 55 087 664 | 10 387 992 | 65 587 015 |  |
 | 11 – Reconquête de la qualité des cours d'eau en Pays de la Loire | Prévision LFI 2023 |  |  | 693 403 | 693 403 | 693 403 |
 | + | Consommation 2023 |  |  | 1 308 733 | 1 308 733 |  |
 | 12 – Service d'incendie et de secours à Wallis-et-Futuna | Prévision LFI 2023 |  |  | 2 158 025 | 2 158 025 | 2 158 025 |
@@ -8528,8 +8528,8 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 | + | Consommation |  | 40 890 857 | 40 890 857 |  | 65 587 015 | 65 587 015 |
 | 11 – Reconquête de la qualité des cours d'eau en Pays de la Loire | Prévision LFI |  | 59 491 | 59 491 |  | 693 403 | 693 403 |
 | + | Consommation |  | 56 516 | 56 516 |  | 1 308 733 | 1 308 733 |
-| 12 – Service d'incendie et de secours à |  |  | 2 158 091 | 2 158 091 |  | 2 158 025 | 2 158 025 |
-| Wallis-et-Futuna |  |  | 2 028 605 | 2 028 605 |  | 2 028 543 | 2 028 543 |
+| 12 – Service d'incendie et de secours à Wallis-et-Futuna | Prévision LFI |  | 2 158 091 | 2 158 091 |  | 2 158 025 | 2 158 025 |
+| + | Consommation |  | 2 028 605 | 2 028 605 |  | 2 028 543 | 2 028 543 |
 | 13 – Plan Sargasses II | Prévision LFI |  | 5 070 000 | 5 070 000 |  | 5 070 000 | 5 070 000 |
 | + | Consommation |  | 5 510 490 | 5 510 490 |  | 2 598 741 | 2 598 741 |
 | Total des crédits prévus en LFI * |  | 0 | 85 820 393 | 85 820 393 | 0 | 61 561 867 | 61 561 867 |

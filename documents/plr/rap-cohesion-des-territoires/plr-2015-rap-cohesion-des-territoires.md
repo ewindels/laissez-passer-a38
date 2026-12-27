@@ -318,9 +318,9 @@ RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 | › 07 – Urbanisme et aménagement | Prévision LFI y.c. FDC et ADP | 45 761 041 | 145 024 630 | 45 556 979 | 60 024 630 |
 | + | Consommation | 33 332 043 | 73 641 660 | 47 054 985 | 55 716 064 |
 | › 08 – Grand Paris |  |  |  |  |  |
-| 337 – Conduite et pilotage des politiques du logement et de l’égalité des territoires (libellé modifié) |  | 804 087 341 | 777 192 852 | 804 087 341 | 777 192 852 |
-| › 01 – Personnels oeuvrant pour les politiques de l'urbanisme, de l'aménagement, du logement et de l'habitat |  | 689 341 454 | 660 619 702 | 689 341 454 | 660 619 702 |
-| › 02 – Personnels oeuvrant au soutien du programme " Conduite et pilotage des politiques du logement et de l’égalité des territoires "(libellé modifié) |  | 114 745 887 | 116 573 150 | 114 745 887 | 116 573 150 |
+| 337 – Conduite et pilotage des politiques du logement et de l’égalité des territoires (libellé modifié) | Prévision LFI y.c. FDC et ADP | 804 087 341 | 777 192 852 | 804 087 341 | 777 192 852 |
+| › 01 – Personnels oeuvrant pour les politiques de l'urbanisme, de l'aménagement, du logement et de l'habitat | Prévision LFI y.c. FDC et ADP | 689 341 454 | 660 619 702 | 689 341 454 | 660 619 702 |
+| › 02 – Personnels oeuvrant au soutien du programme " Conduite et pilotage des politiques du logement et de l’égalité des territoires "(libellé modifié) | Prévision LFI y.c. FDC et ADP | 114 745 887 | 116 573 150 | 114 745 887 | 116 573 150 |
 <!-- /tableau -->
 
 <!-- p. 14 -->
@@ -350,7 +350,7 @@ RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 | › Titre 6. Dépenses d’intervention | Prévision LFI y.c. FDC et ADP | 495 607 535 | 521 342 604 | 320 594 755 | 202 742 604 |
 | + | Consommation | 429 642 619 | 449 824 125 | 461 630 464 | 443 232 726 |
 | › Titre 7. Dépenses d’opérations financières |  |  | 388 000 |  | 0 |
-| 337 / Conduite et pilotage des politiques du logement et de l’égalité des territoires (libellé modifié) |  | 804 087 341 | 777 192 852 | 804 087 341 | 777 192 852 |
+| 337 / Conduite et pilotage des politiques du logement et de l’égalité des territoires (libellé modifié) | Prévision LFI y.c. FDC et ADP | 804 087 341 | 777 192 852 | 804 087 341 | 777 192 852 |
 | Total des crédits prévus |  | 7 809 140 268 | 13 733 960 951 | 7 807 068 768 | 13 631 360 951 |
 | Total des crédits consommés dont : |  | 7 132 598 004 | 12 810 041 662 | 7 175 884 468 | 12 803 424 384 |
 | Titre 3. Dépenses de fonctionnement | Prévision LFI y.c. FDC et ADP | 84 054 086 | 80 691 844 | 256 995 366 | 296 691 844 |

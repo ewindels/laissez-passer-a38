@@ -334,9 +334,9 @@ RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 | › 07 – Urbanisme et aménagement | Prévision LFI y.c. FDC et ADP | 145 024 630 | 64 951 630 | 60 024 630 | 104 951 630 |
 | + | Consommation | 73 641 660 | 85 633 511 | 55 716 064 | 93 236 449 |
 | › 08 – Grand Paris |  |  |  |  |  |
-| 337 – Conduite et pilotage des politiques du logement et de l’égalité des territoires |  | 777 192 852 | 765 547 578 | 777 192 852 | 765 547 578 |
-| › 01 – Personnels oeuvrant pour les politiques de l'urbanisme, de l'aménagement, du logement et de l'habitat |  | 660 619 702 | 650 080 483 | 660 619 702 | 650 080 483 |
-| › 02 – Personnels oeuvrant au soutien du programme " Conduite et pilotage des politiques du logement et de l’égalité des territoires " |  | 116 573 150 | 115 467 095 | 116 573 150 | 115 467 095 |
+| 337 – Conduite et pilotage des politiques du logement et de l’égalité des territoires | Prévision LFI y.c. FDC et ADP | 777 192 852 | 765 547 578 | 777 192 852 | 765 547 578 |
+| › 01 – Personnels oeuvrant pour les politiques de l'urbanisme, de l'aménagement, du logement et de l'habitat | Prévision LFI y.c. FDC et ADP | 660 619 702 | 650 080 483 | 660 619 702 | 650 080 483 |
+| › 02 – Personnels oeuvrant au soutien du programme " Conduite et pilotage des politiques du logement et de l’égalité des territoires " | Prévision LFI y.c. FDC et ADP | 116 573 150 | 115 467 095 | 116 573 150 | 115 467 095 |
 <!-- /tableau -->
 
 <!-- p. 14 -->
@@ -366,7 +366,7 @@ RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 | Titre 6. Dépenses d’intervention | Prévision LFI y.c. FDC et ADP | 521 342 604 | 564 259 741 | 202 742 604 | 354 259 741 |
 | + | Consommation | 449 824 125 | 766 982 654 | 443 232 726 | 745 789 657 |
 | Titre 7. Dépenses d’opérations financières |  | 388 000 | -1 000 | 0 | 43 045 |
-| 337 / Conduite et pilotage des politiques du logement et de l’égalité des territoires |  | 777 192 852 | 765 547 578 | 777 192 852 | 765 547 578 |
+| 337 / Conduite et pilotage des politiques du logement et de l’égalité des territoires | Prévision LFI y.c. FDC et ADP | 777 192 852 | 765 547 578 | 777 192 852 | 765 547 578 |
 | Total des crédits prévus |  | 13 733 960 951 | 18 371 263 387 | 13 631 360 951 | 18 431 263 387 |
 | Total des crédits consommés dont : |  | 12 810 041 662 | 17 957 425 925 | 12 803 424 384 | 17 936 416 169 |
 | Titre 3. Dépenses de fonctionnement | Prévision LFI y.c. FDC et ADP | 80 691 844 | 85 886 893 | 296 691 844 | 355 886 893 |

@@ -285,8 +285,7 @@ Autorisations d’engagement
 | --- | --- | --- | --- | --- | --- |
 | 01 | Prévention de l’exclusion |  | 60.008.274 | 60.008.274 |  |
 | 02 | Actions en faveur des plus vulnérables |  | 741.115.245 | 741.115.245 | 12.200.000 |
-| 03 | Conduite et animation de la politique |  |  |  |  |
-|  | de lutte contre l’exclusion | 1.660.963 | 30.167.303 | 31.828.266 |  |
+| 03 | Conduite et animation de la politique de lutte contre l’exclusion | 1.660.963 | 30.167.303 | 31.828.266 |  |
 | 04 | Rapatriés |  | 177.800.000 | 177.800.000 |  |
 | Totaux |  | 1.660.963 | 1.009.090.822 | 1.010.751.785 | 12.200.000 |
 <!-- /tableau -->
@@ -300,8 +299,7 @@ Crédits de paiement
 | --- | --- | --- | --- | --- | --- |
 | 01 | Prévention de l’exclusion |  | 60.008.274 | 60.008.274 |  |
 | 02 | Actions en faveur des plus vulnérables |  | 740.863.460 | 740.863.460 | 12.200.000 |
-| 03 | Conduite et animation de la politique |  |  |  |  |
-|  | de lutte contre l’exclusion | 1.660.963 | 30.387.303 | 32.048.266 |  |
+| 03 | Conduite et animation de la politique de lutte contre l’exclusion | 1.660.963 | 30.387.303 | 32.048.266 |  |
 | 04 | Rapatriés |  | 177.800.000 | 177.800.000 |  |
 | Totaux |  | 1.660.963 | 1.009.059.037 | 1.010.720.000 | 12.200.000 |
 <!-- /tableau -->
@@ -1445,13 +1443,10 @@ Autorisations d’engagement
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Population et participation à la |  |  |  |  |  |
-|  | régulation des migrations |  |  | 12.255.619 | 12.255.619 | 486.000 |
-| › 02 | Prise en charge sociale des |  |  |  |  |  |
-|  | demandeurs d’asile |  |  | 318.758.052 | 318.758.052 | 2.632.000 |
+| 01 | Population et participation à la régulation des migrations |  |  | 12.255.619 | 12.255.619 | 486.000 |
+| › 02 | Prise en charge sociale des demandeurs d’asile |  |  | 318.758.052 | 318.758.052 | 2.632.000 |
 | › 03 | Intégration |  | 39.133.856 | 180.115.200 | 219.249.056 | 850.000 |
-| › 05 | Haute autorité de lutte contre les |  |  |  |  |  |
-|  | discriminations et pour l’égalité | 5.787.049 | 4.912.951 |  | 10.700.000 |  |
+| › 05 | Haute autorité de lutte contre les discriminations et pour l’égalité | 5.787.049 | 4.912.951 |  | 10.700.000 |  |
 | Totaux |  | 5.787.049 | 44.046.807 | 511.128.871 | 560.962.727 | 3.968.000 |
 <!-- /tableau -->
 
@@ -1462,13 +1457,10 @@ Crédits de paiement
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Population et participation à la |  |  |  |  |  |
-|  | régulation des migrations |  |  | 12.255.619 | 12.255.619 | 486.000 |
-| › 02 | Prise en charge sociale des |  |  |  |  |  |
-|  | demandeurs d’asile |  |  | 318.758.052 | 318.758.052 | 2.632.000 |
+| 01 | Population et participation à la régulation des migrations |  |  | 12.255.619 | 12.255.619 | 486.000 |
+| › 02 | Prise en charge sociale des demandeurs d’asile |  |  | 318.758.052 | 318.758.052 | 2.632.000 |
 | › 03 | Intégration |  | 39.133.856 | 180.115.200 | 219.249.056 | 850.000 |
-| › 05 | Haute autorité de lutte contre les |  |  |  |  |  |
-|  | discriminations et pour l’égalité | 5.787.049 | 4.912.951 |  | 10.700.000 |  |
+| › 05 | Haute autorité de lutte contre les discriminations et pour l’égalité | 5.787.049 | 4.912.951 |  | 10.700.000 |  |
 | Totaux |  | 5.787.049 | 44.046.807 | 511.128.871 | 560.962.727 | 3.968.000 |
 <!-- /tableau -->
 
@@ -3022,10 +3014,8 @@ Autorisations d’engagement
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- |
-| 01 | Accompagnement des familles dans |  |  |  |  |
-|  | leur rôle de parents |  | 23.053.149 | 23.053.149 |  |
-| › 02 | Soutien en faveur des familles |  |  |  |  |
-|  | monoparentales |  | 875.000.000 | 875.000.000 |  |
+| 01 | Accompagnement des familles dans leur rôle de parents |  | 23.053.149 | 23.053.149 |  |
+| › 02 | Soutien en faveur des familles monoparentales |  | 875.000.000 | 875.000.000 |  |
 | › 03 | Protection des enfants et des familles | 5.930.000 | 198.916.851 | 204.846.851 |  |
 | Totaux |  | 5.930.000 | 1.096.970.000 | 1.102.900.000 |  |
 <!-- /tableau -->
@@ -3037,10 +3027,8 @@ Crédits de paiement
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- |
-| 01 | Accompagnement des familles dans |  |  |  |  |
-|  | leur rôle de parents |  | 23.053.149 | 23.053.149 |  |
-| › 02 | Soutien en faveur des familles |  |  |  |  |
-|  | monoparentales |  | 875.000.000 | 875.000.000 |  |
+| 01 | Accompagnement des familles dans leur rôle de parents |  | 23.053.149 | 23.053.149 |  |
+| › 02 | Soutien en faveur des familles monoparentales |  | 875.000.000 | 875.000.000 |  |
 | › 03 | Protection des enfants et des familles | 5.930.000 | 198.916.851 | 204.846.851 |  |
 | Totaux |  | 5.930.000 | 1.096.970.000 | 1.102.900.000 |  |
 <!-- /tableau -->
@@ -4107,12 +4095,10 @@ Autorisations d’engagement
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Évaluation et orientation personnalisée |  |  |  |  |  |
-|  | des personnes handicapées |  |  | 13.824.470 | 13.824.470 |  |
+| 01 | Évaluation et orientation personnalisée des personnes handicapées |  |  | 13.824.470 | 13.824.470 |  |
 | 02 | Incitation à l’activité professionnelle |  |  | 2.229.570.000 | 2.229.570.000 |  |
 | 03 | Ressources d’existence | 304.622.694 |  | 5.186.872.459 | 5.491.495.153 |  |
-| 04 | Compensation des conséquences du |  |  |  |  |  |
-|  | handicap | 13.047.881 | 1.220.000 | 79.657.354 | 93.925.235 |  |
+| 04 | Compensation des conséquences du handicap | 13.047.881 | 1.220.000 | 79.657.354 | 93.925.235 |  |
 | 05 | Personnes âgées |  |  | 26.577.378 | 26.577.378 |  |
 | 06 | Pilotage du programme | 12.500 |  | 5.563.569 | 5.576.069 |  |
 | Totaux |  | 317.683.075 | 1.220.000 | 7.542.065.230 | 7.860.968.305 |  |
@@ -4125,12 +4111,10 @@ Crédits de paiement
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Évaluation et orientation personnalisée |  |  |  |  |  |
-|  | des personnes handicapées |  |  | 13.824.470 | 13.824.470 |  |
+| 01 | Évaluation et orientation personnalisée des personnes handicapées |  |  | 13.824.470 | 13.824.470 |  |
 | 02 | Incitation à l’activité professionnelle |  |  | 2.229.570.000 | 2.229.570.000 |  |
 | 03 | Ressources d’existence | 304.622.694 |  | 5.186.872.459 | 5.491.495.153 |  |
-| 04 | Compensation des conséquences du |  |  |  |  |  |
-|  | handicap | 13.047.881 | 1.220.000 | 76.781.354 | 91.049.235 |  |
+| 04 | Compensation des conséquences du handicap | 13.047.881 | 1.220.000 | 76.781.354 | 91.049.235 |  |
 | 05 | Personnes âgées |  |  | 16.975.378 | 16.975.378 |  |
 | 06 | Pilotage du programme | 12.500 |  | 5.563.569 | 5.576.069 |  |
 | Totaux |  | 317.683.075 | 1.220.000 | 7.529.587.230 | 7.848.490.305 |  |
@@ -5482,11 +5466,9 @@ Autorisations d’engagement
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- |
-| 01 | Accès à la protection maladie |  |  |  |  |
-|  | complémentaire | 500 | 323.532.650 | 323.533.150 |  |
+| 01 | Accès à la protection maladie complémentaire | 500 | 323.532.650 | 323.533.150 |  |
 | › 02 | Aide médicale de l’Etat |  | 233.480.000 | 233.480.000 |  |
-| › 03 | Fonds d’indemnisation des victimes de |  |  |  |  |
-|  | l’amiante |  | 50.000.000 | 50.000.000 |  |
+| › 03 | Fonds d’indemnisation des victimes de l’amiante |  | 50.000.000 | 50.000.000 |  |
 | Totaux |  | 500 | 607.012.650 | 607.013.150 |  |
 <!-- /tableau -->
 
@@ -5497,11 +5479,9 @@ Crédits de paiement
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- |
-| 01 | Accès à la protection maladie |  |  |  |  |
-|  | complémentaire | 500 | 323.532.650 | 323.533.150 |  |
+| 01 | Accès à la protection maladie complémentaire | 500 | 323.532.650 | 323.533.150 |  |
 | › 02 | Aide médicale de l’Etat |  | 233.480.000 | 233.480.000 |  |
-| › 03 | Fonds d’indemnisation des victimes de |  |  |  |  |
-|  | l’amiante |  | 50.000.000 | 50.000.000 |  |
+| › 03 | Fonds d’indemnisation des victimes de l’amiante |  | 50.000.000 | 50.000.000 |  |
 | Totaux |  | 500 | 607.012.650 | 607.013.150 |  |
 <!-- /tableau -->
 
@@ -6344,13 +6324,11 @@ Autorisations d’engagement
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Accès des femmes aux responsabilités |  |  |  |  |  |
-|  | et à la prise de décision |  |  | 881.164 | 881.164 |  |
+| 01 | Accès des femmes aux responsabilités et à la prise de décision |  |  | 881.164 | 881.164 |  |
 | 02 | Égalité professionnelle |  |  | 5.000.294 | 5.000.294 | 79.821 |
 | 03 | Égalité en droit et en dignité |  |  | 10.915.221 | 10.915.221 | 169.218 |
 | 04 | Articulation des temps de vie |  |  | 203.321 | 203.321 |  |
-| 05 | Soutien du programme égalité entre |  |  |  |  |  |
-|  | les hommes et les femmes | 9.472.180 | 970.000 |  | 10.442.180 |  |
+| 05 | Soutien du programme égalité entre les hommes et les femmes | 9.472.180 | 970.000 |  | 10.442.180 |  |
 | Totaux |  | 9.472.180 | 970.000 | 17.000.000 | 27.442.180 | 249.039 |
 <!-- /tableau -->
 
@@ -6361,13 +6339,11 @@ Crédits de paiement
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Accès des femmes aux responsabilités |  |  |  |  |  |
-|  | et à la prise de décision |  |  | 881.164 | 881.164 |  |
+| 01 | Accès des femmes aux responsabilités et à la prise de décision |  |  | 881.164 | 881.164 |  |
 | 02 | Égalité professionnelle |  |  | 5.000.294 | 5.000.294 | 79.821 |
 | 03 | Égalité en droit et en dignité |  |  | 10.915.221 | 10.915.221 | 169.218 |
 | 04 | Articulation des temps de vie |  |  | 203.321 | 203.321 |  |
-| 05 | Soutien du programme égalité entre |  |  |  |  |  |
-|  | les hommes et les femmes | 9.472.180 | 970.000 |  | 10.442.180 |  |
+| 05 | Soutien du programme égalité entre les hommes et les femmes | 9.472.180 | 970.000 |  | 10.442.180 |  |
 | Totaux |  | 9.472.180 | 970.000 | 17.000.000 | 27.442.180 | 249.039 |
 <!-- /tableau -->
 
@@ -7488,8 +7464,7 @@ Autorisations d’engagement
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | État-major de l’administration sanitaire |  |  |  |  |  |  |
-|  | et sociale | 43.256.699 | 16.042.553 | 438.000 | 4.983.000 | 64.720.252 | 3.811 |
+| 01 | État-major de l’administration sanitaire et sociale | 43.256.699 | 16.042.553 | 438.000 | 4.983.000 | 64.720.252 | 3.811 |
 | 02 | Statistiques, études et recherche | 22.756.002 | 16.019.000 | 1.500.000 | 900.000 | 41.175.002 | 281.000 |
 | 03 | Gestion des politiques sociales | 251.398.538 | 491.511 |  |  | 251.890.049 |  |
 | › 03-01 Gestion du programme "Politiques en faveur de l’inclusion sociale" |  | 88.566.616 |  |  |  | 88.566.616 |  |
@@ -7504,8 +7479,7 @@ Autorisations d’engagement
 | › 04-03 Gestion du programme "Offre de soins et qualité du système de soins" |  | 112.764.362 |  |  |  | 112.764.362 |  |
 | › 04-04 Gestion du programme "Drogue et toxicomanie" |  | 2.926.517 |  |  |  | 2.926.517 |  |
 | 05 | Pilotage de la sécurité sociale | 41.713.031 | 942.211 |  |  | 42.655.242 |  |
-| 06 | Soutien de l’administration sanitaire et |  |  |  |  |  |  |
-|  | sociale | 128.226.384 | 231.805.375 | 23.376.500 |  | 383.408.259 | 804.452 |
+| 06 | Soutien de l’administration sanitaire et sociale | 128.226.384 | 231.805.375 | 23.376.500 |  | 383.408.259 | 804.452 |
 | Totaux |  | 776.219.252 | 265.300.650 | 25.314.500 | 5.883.000 | 1.072.717.402 | 1.659.401 |
 <!-- /tableau -->
 
@@ -7516,8 +7490,7 @@ Crédits de paiement
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | État-major de l’administration sanitaire |  |  |  |  |  |  |
-|  | et sociale | 43.256.699 | 16.042.553 | 438.000 | 4.983.000 | 64.720.252 | 3.811 |
+| 01 | État-major de l’administration sanitaire et sociale | 43.256.699 | 16.042.553 | 438.000 | 4.983.000 | 64.720.252 | 3.811 |
 | 02 | Statistiques, études et recherche | 22.756.002 | 15.329.000 | 1.310.000 | 900.000 | 40.295.002 | 281.000 |
 | 03 | Gestion des politiques sociales | 251.398.538 | 491.511 |  |  | 251.890.049 |  |
 | › 03-01 Gestion du programme "Politiques en faveur de l’inclusion sociale" |  | 88.566.616 |  |  |  | 88.566.616 |  |
@@ -7553,14 +7526,12 @@ Autorisations d’engagement
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2005 | Prévisions de fonds de concours 2005 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | État-major de l’administration sanitaire |  |  |  |  |  |  |
-|  | et sociale | 24.877.322 | 16.163.818 | 0 | 3.683.000 | 44.724.140 |  |
+| 01 | État-major de l’administration sanitaire et sociale | 24.877.322 | 16.163.818 | 0 | 3.683.000 | 44.724.140 |  |
 | 02 | Statistiques, études et recherche | 8.674.175 | 16.924.000 | 1.216.000 |  | 26.814.175 |  |
 | 03 | Gestion des politiques sociales | 241.141.325 | 5.665.675 |  |  | 246.807.000 |  |
 | 04 | Gestion des politiques sanitaires | 217.912.008 | 4.499.628 |  |  | 222.411.636 |  |
 | 05 | Pilotage de la sécurité sociale | 51.305.094 | 1.735.370 |  |  | 53.040.464 |  |
-| 06 | Soutien de l’administration sanitaire et |  |  |  |  |  |  |
-|  | sociale | 211.420.029 | 195.803.953 | 16.000.000 |  | 423.223.982 |  |
+| 06 | Soutien de l’administration sanitaire et sociale | 211.420.029 | 195.803.953 | 16.000.000 |  | 423.223.982 |  |
 | Totaux |  | 755.329.953 | 240.792.444 | 17.216.000 | 3.683.000 | 1.017.021.397 |  |
 <!-- /tableau -->
 
@@ -7571,14 +7542,12 @@ Crédits de paiement
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2005 | Prévisions de fonds de concours 2005 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | État-major de l’administration sanitaire |  |  |  |  |  |  |
-|  | et sociale | 24.877.322 | 16.260.118 | 650.000 | 4.554.700 | 46.342.140 |  |
+| 01 | État-major de l’administration sanitaire et sociale | 24.877.322 | 16.260.118 | 650.000 | 4.554.700 | 46.342.140 |  |
 | 02 | Statistiques, études et recherche | 8.674.175 | 13.103.000 | 936.000 |  | 22.713.175 |  |
 | 03 | Gestion des politiques sociales | 241.141.325 | 5.665.675 |  |  | 246.807.000 |  |
 | 04 | Gestion des politiques sanitaires | 217.912.008 | 4.499.628 |  |  | 222.411.636 |  |
 | 05 | Pilotage de la sécurité sociale | 51.305.094 | 1.735.370 |  |  | 53.040.464 |  |
-| 06 | Soutien de l’administration sanitaire et |  |  |  |  |  |  |
-|  | sociale | 211.420.029 | 195.803.953 | 16.964.000 |  | 424.187.982 |  |
+| 06 | Soutien de l’administration sanitaire et sociale | 211.420.029 | 195.803.953 | 16.964.000 |  | 424.187.982 |  |
 | Totaux |  | 755.329.953 | 237.067.744 | 18.550.000 | 4.554.700 | 1.015.502.397 |  |
 <!-- /tableau -->
 

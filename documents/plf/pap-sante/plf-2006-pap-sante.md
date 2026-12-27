@@ -206,8 +206,7 @@ Autorisations d’engagement
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- |
-| 01 | Pilotage de la politique de santé |  |  |  |  |
-|  | publique | 8.567.473 | 20.438.714 | 29.006.187 |  |
+| 01 | Pilotage de la politique de santé publique | 8.567.473 | 20.438.714 | 29.006.187 |  |
 | 02 | Déterminants de santé | 7.688.403 | 28.417.097 | 36.105.500 |  |
 | 03 | Pathologies à forte morbidité/mortalité | 52.890.574 | 146.759.544 | 199.650.118 |  |
 | 04 | Qualité de la vie et handicaps | 2.423.648 | 3.887.930 | 6.311.578 |  |
@@ -221,8 +220,7 @@ Crédits de paiement
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- |
-| 01 | Pilotage de la politique de santé |  |  |  |  |
-|  | publique | 8.452.482 | 19.931.410 | 28.383.892 |  |
+| 01 | Pilotage de la politique de santé publique | 8.452.482 | 19.931.410 | 28.383.892 |  |
 | 02 | Déterminants de santé | 7.675.924 | 27.063.902 | 34.739.826 |  |
 | 03 | Pathologies à forte morbidité/mortalité | 52.860.084 | 137.514.790 | 190.374.874 |  |
 | 04 | Qualité de la vie et handicaps | 2.419.648 | 3.702.790 | 6.122.438 |  |
@@ -2832,10 +2830,8 @@ Autorisations d’engagement
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- |
-| 01 | Coordination interministérielle des |  |  |  |  |
-|  | volets préventif, sanitaire et répressif | 12.130.000 | 18.500.000 | 30.630.000 | 1.200.000 |
-| › 02 | Expérimentation de nouveaux dispositifs partenariaux de prévention, de prise en charge et d’application de |  |  |  |  |
-|  | la loi |  | 5.500.000 | 5.500.000 |  |
+| 01 | Coordination interministérielle des volets préventif, sanitaire et répressif | 12.130.000 | 18.500.000 | 30.630.000 | 1.200.000 |
+| › 02 | Expérimentation de nouveaux dispositifs partenariaux de prévention, de prise en charge et d’application de la loi |  | 5.500.000 | 5.500.000 |  |
 | › 03 | Coopération internationale |  | 1.200.000 | 1.200.000 |  |
 | Totaux |  | 12.130.000 | 25.200.000 | 37.330.000 | 1.200.000 |
 <!-- /tableau -->
@@ -2847,10 +2843,8 @@ Crédits de paiement
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- |
-| 01 | Coordination interministérielle des |  |  |  |  |
-|  | volets préventif, sanitaire et répressif | 12.130.000 | 18.500.000 | 30.630.000 | 1.200.000 |
-| › 02 | Expérimentation de nouveaux dispositifs partenariaux de prévention, de prise en charge et d’application de |  |  |  |  |
-|  | la loi |  | 5.500.000 | 5.500.000 |  |
+| 01 | Coordination interministérielle des volets préventif, sanitaire et répressif | 12.130.000 | 18.500.000 | 30.630.000 | 1.200.000 |
+| › 02 | Expérimentation de nouveaux dispositifs partenariaux de prévention, de prise en charge et d’application de la loi |  | 5.500.000 | 5.500.000 |  |
 | › 03 | Coopération internationale |  | 1.200.000 | 1.200.000 |  |
 | Totaux |  | 12.130.000 | 25.200.000 | 37.330.000 | 1.200.000 |
 <!-- /tableau -->
@@ -2868,10 +2862,8 @@ Autorisations d’engagement
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total pour 2005 | Prévisions de fonds de concours 2005 |
 | --- | --- | --- | --- | --- | --- |
-| 01 | Coordination interministérielle des |  |  |  |  |
-|  | volets préventif, sanitaire et répressif | 12.800.000 | 18.000.000 | 30.800.000 |  |
-| › 02 | Expérimentation de nouveaux dispositifs partenariaux de prévention, de prise en charge et d’application de |  |  |  |  |
-|  | la loi |  | 6.035.000 | 6.035.000 |  |
+| 01 | Coordination interministérielle des volets préventif, sanitaire et répressif | 12.800.000 | 18.000.000 | 30.800.000 |  |
+| › 02 | Expérimentation de nouveaux dispositifs partenariaux de prévention, de prise en charge et d’application de la loi |  | 6.035.000 | 6.035.000 |  |
 | › 03 | Coopération internationale |  | 1.200.000 | 1.200.000 |  |
 | Totaux |  | 12.800.000 | 25.235.000 | 38.035.000 |  |
 <!-- /tableau -->
@@ -2883,10 +2875,8 @@ Crédits de paiement
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total pour 2005 | Prévisions de fonds de concours 2005 |
 | --- | --- | --- | --- | --- | --- |
-| 01 | Coordination interministérielle des |  |  |  |  |
-|  | volets préventif, sanitaire et répressif | 12.800.000 | 18.000.000 | 30.800.000 |  |
-| › 02 | Expérimentation de nouveaux dispositifs partenariaux de prévention, de prise en charge et d’application de |  |  |  |  |
-|  | la loi |  | 6.035.000 | 6.035.000 |  |
+| 01 | Coordination interministérielle des volets préventif, sanitaire et répressif | 12.800.000 | 18.000.000 | 30.800.000 |  |
+| › 02 | Expérimentation de nouveaux dispositifs partenariaux de prévention, de prise en charge et d’application de la loi |  | 6.035.000 | 6.035.000 |  |
 | › 03 | Coopération internationale |  | 1.200.000 | 1.200.000 |  |
 | Totaux |  | 12.800.000 | 25.235.000 | 38.035.000 |  |
 <!-- /tableau -->

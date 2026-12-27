@@ -1966,12 +1966,9 @@ Autorisations d’engagement
 | Numéro et intitulé de l’action / sous-action | + | Titre 6 › Dépenses d’intervention | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- |
 | 01 | Agriculture et environnement | 600.000 |  |
-| 02 | Soutien au domaine social, logement, |  |  |
-|  | santé | 300.000 |  |
-| 03 | Financement des entreprises et |  |  |
-|  | industrie | 64.000.000 |  |
-| 04 | Développement international de |  |  |
-|  | l’économie française | 51.000.000 |  |
+| 02 | Soutien au domaine social, logement, santé | 300.000 |  |
+| 03 | Financement des entreprises et industrie | 64.000.000 |  |
+| 04 | Développement international de l’économie française | 51.000.000 |  |
 | 04-01 Assurance-crédit |  |  |  |
 | 04-02 Assurance-prospection |  | 31.000.000 |  |
 | 04-03 Garantie de change |  |  |  |
@@ -1989,12 +1986,9 @@ Crédits de paiement
 | Numéro et intitulé de l’action / sous-action | + | Titre 6 › Dépenses d’intervention | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- |
 | 01 | Agriculture et environnement | 600.000 |  |
-| 02 | Soutien au domaine social, logement, |  |  |
-|  | santé | 300.000 |  |
-| 03 | Financement des entreprises et |  |  |
-|  | industrie | 64.000.000 |  |
-| 04 | Développement international de |  |  |
-|  | l’économie française | 51.000.000 |  |
+| 02 | Soutien au domaine social, logement, santé | 300.000 |  |
+| 03 | Financement des entreprises et industrie | 64.000.000 |  |
+| 04 | Développement international de l’économie française | 51.000.000 |  |
 | 04-01 Assurance-crédit |  |  |  |
 | 04-02 Assurance-prospection |  | 31.000.000 |  |
 | 04-03 Garantie de change |  |  |  |
@@ -2813,8 +2807,7 @@ Autorisations d’engagement
 | Numéro et intitulé de l’action / sous-action | + | Titre 6 › Dépenses d’intervention | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- |
 | 01 | Épargne logement | 1.191.060.000 |  |
-| 02 | Instruments de financement du |  |  |
-|  | logement | 8.940.000 |  |
+| 02 | Instruments de financement du logement | 8.940.000 |  |
 | Totaux |  | 1.200.000.000 |  |
 <!-- /tableau -->
 
@@ -2826,8 +2819,7 @@ Crédits de paiement
 | Numéro et intitulé de l’action / sous-action | + | Titre 6 › Dépenses d’intervention | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- |
 | 01 | Épargne logement | 1.191.060.000 |  |
-| 02 | Instruments de financement du |  |  |
-|  | logement | 8.940.000 |  |
+| 02 | Instruments de financement du logement | 8.940.000 |  |
 | Totaux |  | 1.200.000.000 |  |
 <!-- /tableau -->
 
@@ -3552,8 +3544,7 @@ Autorisations d’engagement
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 6 › Dépenses d’intervention | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- |
-| 01 | Participation de l’État aux majorations |  |  |
-|  | de rentes viagères | 237.000.000 |  |
+| 01 | Participation de l’État aux majorations de rentes viagères | 237.000.000 |  |
 | Totaux |  | 237.000.000 |  |
 <!-- /tableau -->
 
@@ -3564,8 +3555,7 @@ Crédits de paiement
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 6 › Dépenses d’intervention | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- |
-| 01 | Participation de l’État aux majorations |  |  |
-|  | de rentes viagères | 237.000.000 |  |
+| 01 | Participation de l’État aux majorations de rentes viagères | 237.000.000 |  |
 | Totaux |  | 237.000.000 |  |
 <!-- /tableau -->
 
@@ -3771,8 +3761,7 @@ Autorisations d’engagement
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- |
-| 01 | Prestations et versements obligatoires |  |  |
-|  | relatifs au personnel en activité | 0 |  |
+| 01 | Prestations et versements obligatoires relatifs au personnel en activité | 0 |  |
 | Totaux |  | 0 |  |
 <!-- /tableau -->
 
@@ -3783,8 +3772,7 @@ Crédits de paiement
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- |
-| 01 | Prestations et versements obligatoires |  |  |
-|  | relatifs au personnel en activité | 0 |  |
+| 01 | Prestations et versements obligatoires relatifs au personnel en activité | 0 |  |
 | Totaux |  | 0 |  |
 <!-- /tableau -->
 

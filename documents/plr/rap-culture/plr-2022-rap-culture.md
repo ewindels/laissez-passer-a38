@@ -993,8 +993,8 @@ Il convient de souligner que la hausse de l’indicateur était attendue compte 
 | + | Consommation 2022 | 355 521 | 120 760 513 | 73 028 081 | 168 867 508 | 122 405 996 | 485 417 619 |  |
 | 02 – Architecture et sites patrimoniaux | Prévision LFI 2022 |  | 17 717 775 |  | 16 702 000 | 685 313 | 35 105 088 | 35 105 088 |
 | + | Consommation 2022 |  | 22 164 772 |  | 11 265 971 | 757 111 | 34 187 854 |  |
-| 03 – Patrimoine des musées de |  |  | 298 124 990 | 9 259 249 | 35 579 959 | 25 763 738 | 368 727 936 | 368 727 936 |
-| France |  |  | 324 840 048 | 9 365 438 | 34 748 682 | 23 040 849 | 391 995 017 |  |
+| 03 – Patrimoine des musées de France | Prévision LFI 2022 |  | 298 124 990 | 9 259 249 | 35 579 959 | 25 763 738 | 368 727 936 | 368 727 936 |
+| + | Consommation 2022 |  | 324 840 048 | 9 365 438 | 34 748 682 | 23 040 849 | 391 995 017 |  |
 | 04 – Patrimoine archivistique | Prévision LFI 2022 |  | 13 411 024 | 4 133 174 | 8 480 050 |  | 26 024 248 | 26 024 248 |
 | + | Consommation 2022 |  | 16 020 782 | 16 746 647 | 9 618 784 |  | 42 386 213 |  |
 | 08 – Acquisition et enrichissement des collections publiques | Prévision LFI 2022 |  | 50 000 | 2 546 448 | 3 925 118 | 3 253 745 | 9 775 311 | 9 775 311 |
@@ -1019,8 +1019,8 @@ Il convient de souligner que la hausse de l’indicateur était attendue compte 
 | + | Consommation 2022 | 355 521 | 120 638 670 | 68 144 852 | 160 038 215 | 130 210 024 | 479 387 282 |  |
 | 02 – Architecture et sites patrimoniaux | Prévision LFI 2022 |  | 17 717 775 |  | 16 702 000 | 685 313 | 35 105 088 | 35 105 088 |
 | + | Consommation 2022 |  | 21 074 029 |  | 11 308 816 | 757 111 | 33 139 956 |  |
-| 03 – Patrimoine des musées de |  |  | 301 024 990 | 9 461 785 | 35 579 959 | 18 417 486 | 364 484 220 | 364 484 220 |
-| France |  |  | 320 344 071 | 7 807 188 | 29 905 704 | 25 819 613 | 383 876 576 |  |
+| 03 – Patrimoine des musées de France | Prévision LFI 2022 |  | 301 024 990 | 9 461 785 | 35 579 959 | 18 417 486 | 364 484 220 | 364 484 220 |
+| + | Consommation 2022 |  | 320 344 071 | 7 807 188 | 29 905 704 | 25 819 613 | 383 876 576 |  |
 | 04 – Patrimoine archivistique | Prévision LFI 2022 |  | 13 411 024 | 12 683 174 | 8 480 050 |  | 34 574 248 | 34 574 248 |
 | + | Consommation 2022 |  | 14 752 474 | 10 067 578 | 7 847 977 |  | 32 668 029 |  |
 | 08 – Acquisition et enrichissement des collections publiques | Prévision LFI 2022 |  | 50 000 | 2 546 448 | 3 925 118 | 3 253 745 | 9 775 311 | 9 775 311 |
@@ -14478,8 +14478,8 @@ En matière d’activités locatives, l’année 2022 a permis de confirmer la b
 | + | Consommation 2022 | 145 776 940 | 1 410 000 | 91 389 322 | 13 878 991 | 252 455 253 |  |
 | 02 – Soutien à la démocratisation et à l'éducation artistique et culturelle | Prévision LFI 2022 | 4 000 000 | 15 000 000 | 362 174 454 |  | 381 174 454 | 381 174 454 |
 | + | Consommation 2022 | 9 294 845 | 57 420 | 385 727 024 |  | 395 079 289 |  |
-| 03 – Langue française et langues de |  |  |  | 4 224 338 |  | 4 224 338 | 4 224 338 |
-| France |  | 389 518 |  | 3 704 765 |  | 4 094 283 |  |
+| 03 – Langue française et langues de France | Prévision LFI 2022 |  |  | 4 224 338 |  | 4 224 338 | 4 224 338 |
+| + | Consommation 2022 | 389 518 |  | 3 704 765 |  | 4 094 283 |  |
 | 04 – Recherche culturelle et culture scientifique et technique | Prévision LFI 2022 | 105 628 216 | 451 140 | 4 692 058 | 1 648 190 | 112 419 604 | 113 349 604 |
 | + | Consommation 2022 | 98 973 928 | 305 877 | 3 823 745 | 5 448 358 | 108 551 907 |  |
 | Total des AE prévues en LFI |  | 249 291 739 | 21 248 309 | 474 690 786 | 11 116 990 | 756 347 824 | 759 077 824 |
@@ -14500,8 +14500,8 @@ En matière d’activités locatives, l’année 2022 a permis de confirmer la b
 | + | Consommation 2022 | 145 955 229 | 17 132 177 | 91 205 708 | 16 361 206 | 270 654 320 |  |
 | 02 – Soutien à la démocratisation et à l'éducation artistique et culturelle | Prévision LFI 2022 | 4 000 000 | 3 000 000 | 362 347 753 |  | 369 347 753 | 369 347 753 |
 | + | Consommation 2022 | 9 434 093 | 57 420 | 376 808 838 |  | 386 300 351 |  |
-| 03 – Langue française et langues de |  |  |  | 4 224 338 |  | 4 224 338 | 4 224 338 |
-| France |  | 391 039 |  | 3 704 764 |  | 4 095 803 |  |
+| 03 – Langue française et langues de France | Prévision LFI 2022 |  |  | 4 224 338 |  | 4 224 338 | 4 224 338 |
+| + | Consommation 2022 | 391 039 |  | 3 704 764 |  | 4 095 803 |  |
 | 04 – Recherche culturelle et culture scientifique et technique | Prévision LFI 2022 | 105 066 238 | 451 140 | 4 692 058 | 1 648 190 | 111 857 626 | 112 787 626 |
 | + | Consommation 2022 | 99 104 291 | 315 502 | 3 829 505 | 5 448 358 | 108 697 656 |  |
 | Total des CP prévus en LFI |  | 248 729 761 | 14 932 166 | 473 111 625 | 11 116 990 | 747 890 542 | 750 620 542 |
@@ -14733,8 +14733,8 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 | + | Consommation |  | 252 455 253 | 252 455 253 |  | 270 654 320 | 270 654 320 |
 | 02 – Soutien à la démocratisation et à l'éducation artistique et culturelle | Prévision LFI |  | 381 174 454 | 381 174 454 |  | 369 347 753 | 369 347 753 |
 | + | Consommation |  | 395 079 289 | 395 079 289 |  | 386 300 351 | 386 300 351 |
-| 03 – Langue française et langues de |  |  | 4 224 338 | 4 224 338 |  | 4 224 338 | 4 224 338 |
-| France |  |  | 4 094 283 | 4 094 283 |  | 4 095 803 | 4 095 803 |
+| 03 – Langue française et langues de France | Prévision LFI |  | 4 224 338 | 4 224 338 |  | 4 224 338 | 4 224 338 |
+| + | Consommation |  | 4 094 283 | 4 094 283 |  | 4 095 803 | 4 095 803 |
 | 04 – Recherche culturelle et culture scientifique et technique | Prévision LFI |  | 112 419 604 | 113 349 604 |  | 111 857 626 | 112 787 626 |
 | + | Consommation |  | 108 551 907 | 108 551 907 |  | 108 697 656 | 108 697 656 |
 | Total des crédits prévus en LFI * |  | 0 | 756 347 824 | 756 347 824 | 0 | 747 890 542 | 747 890 542 |

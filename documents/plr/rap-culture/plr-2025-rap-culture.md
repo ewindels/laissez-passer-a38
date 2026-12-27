@@ -13415,8 +13415,8 @@ Le taux de ressources propres constaté en 2025 est proche de 19 % et excède la
 | + | Consommation 2025 | 172 288 709 | 26 302 979 | 99 757 727 | 4 874 479 | 303 223 895 |  |
 | 02 – Soutien à la démocratisation et à l'éducation artistique et culturelle | Prévision LFI 2025 | 4 843 000 |  | 318 313 205 |  | 323 156 205 | 323 156 205 |
 | + | Consommation 2025 | 6 580 940 |  | 340 410 683 |  | 346 991 622 |  |
-| 03 – Langue française et langues de |  |  |  | 4 224 338 |  | 4 224 338 | 4 224 338 |
-| France |  | 512 280 |  | 3 608 661 |  | 4 120 941 |  |
+| 03 – Langue française et langues de France | Prévision LFI 2025 |  |  | 4 224 338 |  | 4 224 338 | 4 224 338 |
+| + | Consommation 2025 | 512 280 |  | 3 608 661 |  | 4 120 941 |  |
 | 04 – Recherche culturelle et culture scientifique et technique | Prévision LFI 2025 | 108 221 712 | 9 799 330 | 4 717 426 |  | 122 738 468 | 122 738 468 |
 | + | Consommation 2025 | 104 886 115 | 9 031 940 | 3 994 310 |  | 117 912 365 |  |
 | Total des AE prévues en LFI 268 431 015 98 076 041 444 274 905 0 |  |  |  |  |  | 810 781 961 | 810 781 961 |
@@ -13437,8 +13437,8 @@ Le taux de ressources propres constaté en 2025 est proche de 19 % et excède la
 | + | Consommation 2025 | 158 808 758 | 26 552 979 | 103 583 231 | 5 800 000 | 294 744 968 |  |
 | 02 – Soutien à la démocratisation et à l'éducation artistique et culturelle | Prévision LFI 2025 | 4 843 000 |  | 309 380 040 |  | 314 223 040 | 314 223 040 |
 | + | Consommation 2025 | 6 605 028 | 33 899 | 332 720 183 |  | 339 359 110 |  |
-| 03 – Langue française et langues de |  |  |  | 4 224 338 |  | 4 224 338 | 4 224 338 |
-| France |  | 439 378 |  | 3 608 661 |  | 4 048 039 |  |
+| 03 – Langue française et langues de France | Prévision LFI 2025 |  |  | 4 224 338 |  | 4 224 338 | 4 224 338 |
+| + | Consommation 2025 | 439 378 |  | 3 608 661 |  | 4 048 039 |  |
 | 04 – Recherche culturelle et culture scientifique et technique | Prévision LFI 2025 | 107 659 734 | 9 799 330 | 4 717 426 |  | 122 176 490 | 122 176 490 |
 | + | Consommation 2025 | 104 811 286 | 9 001 879 | 3 994 310 |  | 117 807 475 |  |
 | Total des CP prévus en LFI 267 869 037 62 537 534 429 504 280 0 |  |  |  |  |  | 759 910 851 | 759 910 851 |
@@ -13642,8 +13642,8 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 | + | Consommation |  | 303 223 895 | 303 223 895 |  | 294 744 968 | 294 744 968 |
 | 02 – Soutien à la démocratisation et à l'éducation artistique et culturelle | Prévision LFI |  | 323 156 205 | 323 156 205 |  | 314 223 040 | 314 223 040 |
 | + | Consommation |  | 346 991 622 | 346 991 622 |  | 339 359 110 | 339 359 110 |
-| 03 – Langue française et langues de |  |  | 4 224 338 | 4 224 338 |  | 4 224 338 | 4 224 338 |
-| France |  |  | 4 120 941 | 4 120 941 |  | 4 048 039 | 4 048 039 |
+| 03 – Langue française et langues de France | Prévision LFI |  | 4 224 338 | 4 224 338 |  | 4 224 338 | 4 224 338 |
+| + | Consommation |  | 4 120 941 | 4 120 941 |  | 4 048 039 | 4 048 039 |
 | 04 – Recherche culturelle et culture scientifique et technique | Prévision LFI |  | 122 738 468 | 122 738 468 |  | 122 176 490 | 122 176 490 |
 | + | Consommation |  | 117 912 365 | 117 912 365 |  | 117 807 475 | 117 807 475 |
 | Total des crédits prévus en LFI * |  | 0 | 810 781 961 | 810 781 961 | 0 | 759 910 851 | 759 910 851 |

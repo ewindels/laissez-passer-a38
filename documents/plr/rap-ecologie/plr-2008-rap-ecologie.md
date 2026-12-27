@@ -329,7 +329,7 @@ Avertissement Le présent document contient des données relatives aux autorisat
 | + | Consommation | 72 961 555 | 58 743 844 | 68 476 125 | 67 734 446 |
 | › 01 Urbanisme, planification et aménagement | Prévision LFI y.c. FDC et ADP | 46 828 700 | 47 454 728 | 53 607 175 | 54 147 335 |
 | + | Consommation | 54 606 650 | 39 511 825 | 47 983 554 | 48 306 806 |
-| › 02 Appui technique de proximité aux collectivités territoriales et tiers |  |  | 10 000 |  | 10 000 |
+| › 02 Appui technique de proximité aux collectivités territoriales et tiers | Prévision LFI y.c. FDC et ADP |  | 10 000 |  | 10 000 |
 | › 03 Appui technique au ministère chargé de l’écologie (ancien) |  |  |  |  |  |
 | › 04 Appui technique aux autres ministères |  |  |  |  |  |
 | › 05 Personnels relevant du programme "développement et amélioration de l’offre de logement" de la mission "ville et logement" (ancien) |  | 0 |  | 0 |  |
@@ -393,14 +393,14 @@ Avertissement Le présent document contient des données relatives aux autorisat
 | + | Consommation | 777 671 693 | 774 724 681 | 777 671 693 | 774 724 681 |
 | 14 Personnels oeuvrant pour les politiques des programmes "Recherche dans le domaine des risques et des pollutions" et "Recherche dans le domaine des transports, de l’équipement et de l’habitat" | Prévision LFI y.c. FDC et ADP | 4 298 163 | 4 638 169 | 4 298 163 | 4 638 169 |
 | + | Consommation | 4 451 916 | 5 295 466 | 4 451 916 | 5 295 466 |
-| 15 Personnels relevant du programme "développement et amélioration de l’offre de logement" de la mission "ville et logement" |  | 173 097 265 | 136 735 680 | 173 097 265 | 136 735 680 |
+| 15 Personnels relevant du programme "développement et amélioration de l’offre de logement" de la mission "ville et logement" | Consommation | 173 097 265 | 136 735 680 | 173 097 265 | 136 735 680 |
 | 16 Personnels oeuvrant pour les politiques du programme "protection de l’environnement et prévention des risques" | Prévision LFI y.c. FDC et ADP | 293 714 902 | 301 600 874 | 293 714 902 | 301 600 874 |
 | + | Consommation | 136 339 303 | 140 350 946 | 136 339 303 | 140 350 946 |
-| 17 Personnels relevant du programme "conduite et pilotage des politiques de l’agriculture" de la mission "agriculture, pêche, forêt et affaires rurales" |  | 936 922 | 397 121 | 936 922 | 397 121 |
-| 18 Personnels relevant du programme "patrimoines" de la mission "culture" |  | 7 680 700 | 7 196 316 | 7 680 700 | 7 196 316 |
-| 19 Personnels relevant du programme "transmission des savoirs et démocratisation de la culture" de la mission "culture" |  | 9 506 693 | 9 000 064 | 9 506 693 | 9 000 064 |
-| 20 Personnels relevant du programme "soutien de la politique de l’éducation nationale" de la mission "enseignement scolaire" |  | 2 506 433 | 52 947 | 2 506 433 | 52 947 |
-| 21 Personnels relevant du programme "Conduite et soutien des politiques sanitaires et sociales" de la mission "solidarité et intégration" |  | 1 233 469 | 1 208 999 | 1 233 469 | 1 208 999 |
+| 17 Personnels relevant du programme "conduite et pilotage des politiques de l’agriculture" de la mission "agriculture, pêche, forêt et affaires rurales" | Consommation | 936 922 | 397 121 | 936 922 | 397 121 |
+| 18 Personnels relevant du programme "patrimoines" de la mission "culture" | Consommation | 7 680 700 | 7 196 316 | 7 680 700 | 7 196 316 |
+| 19 Personnels relevant du programme "transmission des savoirs et démocratisation de la culture" de la mission "culture" | Consommation | 9 506 693 | 9 000 064 | 9 506 693 | 9 000 064 |
+| 20 Personnels relevant du programme "soutien de la politique de l’éducation nationale" de la mission "enseignement scolaire" | Consommation | 2 506 433 | 52 947 | 2 506 433 | 52 947 |
+| 21 Personnels relevant du programme "Conduite et soutien des politiques sanitaires et sociales" de la mission "solidarité et intégration" | Consommation | 1 233 469 | 1 208 999 | 1 233 469 | 1 208 999 |
 | 22 Personnels transférés aux collectivités territoriales (libellé modifié) | Prévision LFI y.c. FDC et ADP | 1 132 237 084 | 306 868 827 | 1 132 237 084 | 306 868 827 |
 | + | Consommation | 950 581 059 | 276 548 519 | 950 581 059 | 276 548 519 |
 | 23 Personnels oeuvrant pour les politiques des programmes "énergie et matières premières" et "recherches dans le domaine de l’énergie" (nouveau) | Prévision LFI y.c. FDC et ADP | 17 604 986 | 17 950 547 | 17 604 986 | 17 950 547 |
@@ -8551,7 +8551,7 @@ Les prestations de solidarité dues au titre de l’assistance technique de l’
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Urbanisme, planification et aménagement | Prévision LFI 2008 | 886 693 | 0 | 36 318 035 | 0 | 37 204 728 | 47 454 728 |
 | + |  | Consommation 2008 | 1 181 435 | 271 815 | 38 058 575 | 0 | 39 511 825 |  |
-| 02 | Appui technique de proximité aux collectivités territoriales et tiers |  |  |  | 10 000 |  | 10 000 | 10 000 |
+| 02 | Appui technique de proximité aux collectivités territoriales et tiers | Prévision LFI 2008 |  |  | 10 000 |  | 10 000 | 10 000 |
 | 04 | Appui technique aux autres ministères |  |  |  |  |  |  |  |
 | 06 | Soutien au programme | Prévision LFI 2008 | 25 154 433 |  |  |  | 25 154 433 | 25 314 433 |
 | + |  | Consommation 2008 | 17 748 369 | 772 519 | 711 131 |  | 19 232 019 |  |
@@ -8571,7 +8571,7 @@ Les prestations de solidarité dues au titre de l’assistance technique de l’
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Urbanisme, planification et aménagement | Prévision LFI 2008 | 886 693 | 3 467 956 | 29 825 470 | 3 517 216 | 37 697 335 | 54 147 335 |
 | + |  | Consommation 2008 | 796 632 | 8 152 898 | 35 961 113 | 3 396 163 | 48 306 806 |  |
-| 02 | Appui technique de proximité aux collectivités territoriales et tiers |  |  |  | 10 000 |  | 10 000 | 10 000 |
+| 02 | Appui technique de proximité aux collectivités territoriales et tiers | Prévision LFI 2008 |  |  | 10 000 |  | 10 000 | 10 000 |
 | 04 | Appui technique aux autres ministères |  |  |  |  |  |  |  |
 | 06 | Soutien au programme | Prévision LFI 2008 | 24 661 826 |  |  |  | 24 661 826 | 24 821 826 |
 | + |  | Consommation 2008 | 17 244 032 | 1 258 101 | 925 507 |  | 19 427 640 |  |
@@ -9156,7 +9156,7 @@ Néanmoins, des opérations peuvent présenter des valeurs ponctuelles qui s'éc
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Urbanisme, planification et aménagement | Prévision LFI |  | 37 204 728 | 47 454 728 |  | 37 697 335 | 54 147 335 |
 | + |  | Consommation |  | 39 511 825 | 39 511 825 |  | 48 306 806 | 48 306 806 |
-| 02 | Appui technique de proximité aux collectivités territoriales et tiers |  |  | 10 000 | 10 000 |  | 10 000 | 10 000 |
+| 02 | Appui technique de proximité aux collectivités territoriales et tiers | Prévision LFI |  | 10 000 | 10 000 |  | 10 000 | 10 000 |
 | 04 | Appui technique aux autres ministères |  |  |  |  |  |  |  |
 | 06 | Soutien au programme | Prévision LFI |  | 25 154 433 | 25 314 433 |  | 24 661 826 | 24 821 826 |
 | + |  | Consommation |  | 19 232 019 | 19 232 019 |  | 19 427 640 | 19 427 640 |
@@ -17105,14 +17105,14 @@ L'outil d'échanges, outre son rôle de recensement, va aussi permettre d'agir d
 | + |  | Consommation | 774 724 681 | 0 | 774 724 681 | 774 724 681 | 0 | 774 724 681 |
 | 14 | Personnels oeuvrant pour les politiques des programmes "Recherche dans le domaine des risques et des pollutions" et "Recherche dans le domaine des transports, de l’équipement et de l’habitat" | Prévision LFI | 4 638 169 | 0 | 4 638 169 | 4 638 169 | 0 | 4 638 169 |
 | + |  | Consommation | 5 295 466 | 0 | 5 295 466 | 5 295 466 | 0 | 5 295 466 |
-| 15 | Personnels relevant du programme "développement et amélioration de l’offre de logement" de la mission "ville et logement" |  | 136 735 680 | 0 | 136 735 680 | 136 735 680 | 0 | 136 735 680 |
+| 15 | Personnels relevant du programme "développement et amélioration de l’offre de logement" de la mission "ville et logement" | Consommation | 136 735 680 | 0 | 136 735 680 | 136 735 680 | 0 | 136 735 680 |
 | 16 | Personnels oeuvrant pour les politiques du programme "protection de l’environnement et prévention des risques" | Prévision LFI | 301 500 874 | 0 | 301 600 874 | 301 500 874 | 0 | 301 600 874 |
 | + |  | Consommation | 140 350 946 | 0 | 140 350 946 | 140 350 946 | 0 | 140 350 946 |
-| 17 | Personnels relevant du programme "conduite et pilotage des politiques de l’agriculture" de la mission "agriculture, pêche, forêt et affaires rurales" |  | 397 121 | 0 | 397 121 | 397 121 | 0 | 397 121 |
-| 18 | Personnels relevant du programme "patrimoines" de la mission "culture" |  | 7 196 316 | 0 | 7 196 316 | 7 196 316 | 0 | 7 196 316 |
-| 19 | Personnels relevant du programme "transmission des savoirs et démocratisation de la culture" de la mission "culture" |  | 9 000 064 | 0 | 9 000 064 | 9 000 064 | 0 | 9 000 064 |
-| 20 | Personnels relevant du programme "soutien de la politique de l’éducation nationale" de la mission "enseignement scolaire" |  | 52 947 | 0 | 52 947 | 52 947 | 0 | 52 947 |
-| 21 | Personnels relevant du programme "Conduite et soutien des politiques sanitaires et sociales" de la mission "solidarité et intégration" |  | 1 208 999 | 0 | 1 208 999 | 1 208 999 | 0 | 1 208 999 |
+| 17 | Personnels relevant du programme "conduite et pilotage des politiques de l’agriculture" de la mission "agriculture, pêche, forêt et affaires rurales" | Consommation | 397 121 | 0 | 397 121 | 397 121 | 0 | 397 121 |
+| 18 | Personnels relevant du programme "patrimoines" de la mission "culture" | Consommation | 7 196 316 | 0 | 7 196 316 | 7 196 316 | 0 | 7 196 316 |
+| 19 | Personnels relevant du programme "transmission des savoirs et démocratisation de la culture" de la mission "culture" | Consommation | 9 000 064 | 0 | 9 000 064 | 9 000 064 | 0 | 9 000 064 |
+| 20 | Personnels relevant du programme "soutien de la politique de l’éducation nationale" de la mission "enseignement scolaire" | Consommation | 52 947 | 0 | 52 947 | 52 947 | 0 | 52 947 |
+| 21 | Personnels relevant du programme "Conduite et soutien des politiques sanitaires et sociales" de la mission "solidarité et intégration" | Consommation | 1 208 999 | 0 | 1 208 999 | 1 208 999 | 0 | 1 208 999 |
 | 22 | Personnels transférés aux collectivités territoriales (libellé modifié) | Prévision LFI | 265 168 827 | 0 | 306 868 827 | 265 168 827 | 0 | 306 868 827 |
 | + |  | Consommation | 276 548 519 | 0 | 276 548 519 | 276 548 519 | 0 | 276 548 519 |
 | 23 | Personnels oeuvrant pour les politiques des programmes "énergie et matières premières" et "recherches dans le domaine de l’énergie" (nouveau) | Prévision LFI | 17 950 547 | 0 | 17 950 547 | 17 950 547 | 0 | 17 950 547 |

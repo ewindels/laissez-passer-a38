@@ -1,0 +1,813 @@
+tableau	rangee	colonne	valeur	facteur	tags
+p011-t407	*	*			budget:budget-general etape:execution exercice:2009 mission:travail-et-emploi unite:euro
+p011-t407	21	3	13722443125		grandeur:ae
+p011-t407	21	4	13650698783		grandeur:cp
+p013-t242	*	*			budget:budget-general etape:execution exercice:2009 mission:travail-et-emploi unite:euro
+p013-t242	*	3			grandeur:ae
+p013-t242	*	5			grandeur:cp
+p013-t242	1	*			programme:p102
+p013-t242	3	*			action:p102-01 programme:p102
+p013-t242	5	*			action:p102-02 programme:p102
+p013-t242	7	*			programme:p103
+p013-t242	9	*			action:p103-01 programme:p103
+p013-t242	11	*			action:p103-02 programme:p103
+p013-t242	13	*			action:p103-03 programme:p103
+p013-t242	15	*			programme:p111
+p013-t242	17	*			action:p111-01 programme:p111
+p013-t242	19	*			action:p111-02 programme:p111
+p013-t242	21	*			action:p111-03 programme:p111
+p013-t242	24	*			programme:p155
+p013-t242	26	*			action:p155-02 programme:p155
+p013-t242	28	*			action:p155-03 programme:p155
+p013-t242	30	*			action:p155-04 programme:p155
+p013-t242	32	*			action:p155-05 programme:p155
+p013-t242	34	*			action:p155-06 programme:p155
+p013-t242	36	*			action:p155-07 programme:p155
+p013-t242	1	3	6253055608		
+p013-t242	1	5	6182063903		
+p013-t242	3	3	3098918955		
+p013-t242	3	5	3095998559		
+p013-t242	5	3	3154136653		
+p013-t242	5	5	3086065344		
+p013-t242	7	3	6628672097		
+p013-t242	7	5	6597183359		
+p013-t242	9	3	809763923		
+p013-t242	9	5	762076298		
+p013-t242	11	3	3815508687		
+p013-t242	11	5	3829131205		
+p013-t242	13	3	2003399487		
+p013-t242	13	5	2005975856		
+p013-t242	15	3	49367701		
+p013-t242	15	5	84457834		
+p013-t242	17	3	24603072		
+p013-t242	17	5	25021929		
+p013-t242	19	3	21119964		
+p013-t242	19	5	30497709		
+p013-t242	21	3	3644665		
+p013-t242	21	5	28938196		
+p013-t242	24	3	791347719		
+p013-t242	24	5	786993687		
+p013-t242	26	3	93708772		
+p013-t242	26	5	93708772		
+p013-t242	28	3	78168867		
+p013-t242	28	5	78168867		
+p013-t242	30	3	248288793		
+p013-t242	30	5	248288793		
+p013-t242	32	3	321755209		
+p013-t242	32	5	322193764		
+p013-t242	34	3	38121323		
+p013-t242	34	5	37258468		
+p013-t242	36	3	11304755		
+p013-t242	36	5	7375023		
+p020-t254	*	*			budget:budget-general exercice:2009 grandeur:ae mission:travail-et-emploi programme:p102 unite:euro
+p020-t254	*	3			titre:t3
+p020-t254	*	4			titre:t6
+p020-t254	0	*			action:p102-01 etape:lfi
+p020-t254	1	*			action:p102-01 etape:execution
+p020-t254	2	*			action:p102-01 etape:lfi sous-action:p102-01-01
+p020-t254	3	*			action:p102-01 etape:execution sous-action:p102-01-01
+p020-t254	4	*			action:p102-01 etape:lfi sous-action:p102-01-02
+p020-t254	5	*			action:p102-01 etape:execution sous-action:p102-01-02
+p020-t254	6	*			action:p102-02 etape:lfi
+p020-t254	7	*			action:p102-02 etape:execution
+p020-t254	8	*			action:p102-02 etape:lfi sous-action:p102-02-01
+p020-t254	9	*			action:p102-02 etape:execution sous-action:p102-02-01
+p020-t254	10	*			action:p102-02 etape:lfi sous-action:p102-02-02
+p020-t254	11	*			action:p102-02 etape:execution sous-action:p102-02-02
+p020-t254	12	*			etape:lfi
+p020-t254	16	*			etape:execution
+p020-t254	0	3	1446587963		
+p020-t254	0	4	1736370061		
+p020-t254	0	5	3182958024		
+p020-t254	1	3	1262115420		
+p020-t254	1	4	1836803535		
+p020-t254	1	5	3098918955		
+p020-t254	2	3	86587963		
+p020-t254	2	4	1627657061		
+p020-t254	2	5	1714245024		
+p020-t254	3	3	86735596		
+p020-t254	3	4	1647971166		
+p020-t254	3	5	1734706762		
+p020-t254	4	3	1360000000		
+p020-t254	4	4	108713000		
+p020-t254	4	5	1468713000		
+p020-t254	5	3	1175379824		
+p020-t254	5	4	188832369		
+p020-t254	5	5	1364212193		
+p020-t254	6	3	232572383		
+p020-t254	6	4	2561574417		
+p020-t254	6	5	2794146800		
+p020-t254	7	3	238457240		
+p020-t254	7	4	2915679413		
+p020-t254	7	5	3154136653		
+p020-t254	8	3	38742383		
+p020-t254	8	4	1814177617		
+p020-t254	8	5	1852920000		
+p020-t254	9	3	29946592		
+p020-t254	9	4	2146105840		
+p020-t254	9	5	2176052432		
+p020-t254	10	3	193830000		
+p020-t254	10	4	747396800		
+p020-t254	10	5	941226800		
+p020-t254	11	3	208510648		
+p020-t254	11	4	769573573		
+p020-t254	11	5	978084221		
+p020-t254	12	3	1679160346		
+p020-t254	12	4	4297944478		
+p020-t254	12	5	5977104824		
+p020-t254	16	3	1500572660		
+p020-t254	16	4	4752482948		
+p020-t254	16	5	6253055608		
+p021-t254	*	*			budget:budget-general exercice:2009 grandeur:cp mission:travail-et-emploi programme:p102 unite:euro
+p021-t254	*	3			titre:t3
+p021-t254	*	4			titre:t6
+p021-t254	0	*			action:p102-01 etape:lfi
+p021-t254	1	*			action:p102-01 etape:execution
+p021-t254	2	*			action:p102-01 etape:lfi sous-action:p102-01-01
+p021-t254	3	*			action:p102-01 etape:execution sous-action:p102-01-01
+p021-t254	4	*			action:p102-01 etape:lfi sous-action:p102-01-02
+p021-t254	5	*			action:p102-01 etape:execution sous-action:p102-01-02
+p021-t254	6	*			action:p102-02 etape:lfi
+p021-t254	7	*			action:p102-02 etape:execution
+p021-t254	8	*			action:p102-02 etape:lfi sous-action:p102-02-01
+p021-t254	9	*			action:p102-02 etape:execution sous-action:p102-02-01
+p021-t254	10	*			action:p102-02 etape:lfi sous-action:p102-02-02
+p021-t254	11	*			action:p102-02 etape:execution sous-action:p102-02-02
+p021-t254	12	*			etape:lfi
+p021-t254	16	*			etape:execution
+p021-t254	0	3	1446587963		
+p021-t254	0	4	1746623047		
+p021-t254	0	5	3193211010		
+p021-t254	1	3	1265718114		
+p021-t254	1	4	1830280445		
+p021-t254	1	5	3095998559		
+p021-t254	2	3	86587963		
+p021-t254	2	4	1637910047		
+p021-t254	2	5	1724498010		
+p021-t254	3	3	86735596		
+p021-t254	3	4	1648493235		
+p021-t254	3	5	1735228831		
+p021-t254	4	3	1360000000		
+p021-t254	4	4	108713000		
+p021-t254	4	5	1468713000		
+p021-t254	5	3	1178982518		
+p021-t254	5	4	181787210		
+p021-t254	5	5	1360769728		
+p021-t254	6	3	213742383		
+p021-t254	6	4	2623692791		
+p021-t254	6	5	2837435174		
+p021-t254	7	3	152196466		
+p021-t254	7	4	2933868878		
+p021-t254	7	5	3086065344		
+p021-t254	8	3	38742383		
+p021-t254	8	4	1868795991		
+p021-t254	8	5	1907538374		
+p021-t254	9	3	44132265		
+p021-t254	9	4	2149365907		
+p021-t254	9	5	2193498172		
+p021-t254	10	3	175000000		
+p021-t254	10	4	754896800		
+p021-t254	10	5	929896800		
+p021-t254	11	3	108064201		
+p021-t254	11	4	784502971		
+p021-t254	11	5	892567172		
+p021-t254	12	3	1660330346		
+p021-t254	12	4	4370315838		
+p021-t254	12	5	6030646184		
+p021-t254	16	3	1417914580		
+p021-t254	16	4	4764149323		
+p021-t254	16	5	6182063903		
+p044-t221	*	*			budget:budget-general exercice:2009 mission:travail-et-emploi programme:p102 unite:euro
+p044-t221	*	4			grandeur:ae titre:hors-t2
+p044-t221	*	5			etape:execution grandeur:ae
+p044-t221	*	7			grandeur:cp titre:hors-t2
+p044-t221	*	8			etape:execution grandeur:cp
+p044-t221	0	*			action:p102-01 etape:lfi
+p044-t221	1	*			action:p102-01
+p044-t221	2	*			action:p102-01 etape:lfi sous-action:p102-01-01
+p044-t221	3	*			action:p102-01 sous-action:p102-01-01
+p044-t221	4	*			action:p102-01 etape:lfi sous-action:p102-01-02
+p044-t221	5	*			action:p102-01 sous-action:p102-01-02
+p044-t221	6	*			action:p102-02 etape:lfi
+p044-t221	7	*			action:p102-02
+p044-t221	8	*			action:p102-02 etape:lfi sous-action:p102-02-01
+p044-t221	9	*			action:p102-02 sous-action:p102-02-01
+p044-t221	10	*			action:p102-02 etape:lfi sous-action:p102-02-02
+p044-t221	11	*			action:p102-02 sous-action:p102-02-02
+p044-t221	12	*			etape:lfi
+p044-t221	0	4	3182958024		
+p044-t221	0	7	3193211010		
+p044-t221	1	4	3098918955		etape:execution
+p044-t221	1	5	3098918955		
+p044-t221	1	7	3095998559		etape:execution
+p044-t221	1	8	3095998559		
+p044-t221	2	4	1714245024		
+p044-t221	2	7	1724498010		
+p044-t221	3	4	1734706762		etape:execution
+p044-t221	3	5	1734706762		
+p044-t221	3	7	1735228831		etape:execution
+p044-t221	3	8	1735228831		
+p044-t221	4	4	1468713000		
+p044-t221	4	7	1468713000		
+p044-t221	5	4	1364212193		etape:execution
+p044-t221	5	5	1364212193		
+p044-t221	5	7	1360769728		etape:execution
+p044-t221	5	8	1360769728		
+p044-t221	6	4	2794146800		
+p044-t221	6	7	2837435174		
+p044-t221	7	4	3154136653		etape:execution
+p044-t221	7	5	3154136653		
+p044-t221	7	7	3086065344		etape:execution
+p044-t221	7	8	3086065344		
+p044-t221	8	4	1852920000		
+p044-t221	8	7	1907538374		
+p044-t221	9	4	2176052432		etape:execution
+p044-t221	9	5	2176052432		
+p044-t221	9	7	2193498172		etape:execution
+p044-t221	9	8	2193498172		
+p044-t221	10	4	941226800		
+p044-t221	10	7	929896800		
+p044-t221	11	4	978084221		etape:execution
+p044-t221	11	5	978084221		
+p044-t221	11	7	892567172		etape:execution
+p044-t221	11	8	892567172		
+p044-t221	12	4	5977104824		
+p044-t221	12	7	6030646184		
+p044-t221	15	4	6253055608		etape:execution
+p044-t221	15	5	6253055608		
+p044-t221	15	7	6182063903		etape:execution
+p044-t221	15	8	6182063903		
+p096-t254	*	*			budget:budget-general exercice:2009 grandeur:ae mission:travail-et-emploi programme:p103 unite:euro
+p096-t254	*	3			titre:t3
+p096-t254	*	4			titre:t6
+p096-t254	0	*			action:p103-01 etape:lfi
+p096-t254	1	*			action:p103-01 etape:execution
+p096-t254	2	*			action:p103-01 etape:lfi sous-action:p103-01-01
+p096-t254	3	*			action:p103-01 etape:execution sous-action:p103-01-01
+p096-t254	4	*			action:p103-01 etape:lfi sous-action:p103-01-02
+p096-t254	5	*			action:p103-01 etape:execution sous-action:p103-01-02
+p096-t254	6	*			action:p103-02 etape:lfi
+p096-t254	7	*			action:p103-02 etape:execution
+p096-t254	8	*			action:p103-02 etape:lfi sous-action:p103-02-03
+p096-t254	9	*			action:p103-02 etape:execution sous-action:p103-02-03
+p096-t254	10	*			action:p103-02 etape:lfi sous-action:p103-02-04
+p096-t254	11	*			action:p103-02 etape:execution sous-action:p103-02-04
+p096-t254	12	*			action:p103-03 etape:lfi
+p096-t254	13	*			action:p103-03 etape:execution
+p096-t254	14	*			action:p103-03 etape:lfi sous-action:p103-03-01
+p096-t254	15	*			action:p103-03 etape:execution sous-action:p103-03-01
+p096-t254	16	*			action:p103-03 etape:lfi sous-action:p103-03-02
+p096-t254	17	*			action:p103-03 etape:execution sous-action:p103-03-02
+p096-t254	18	*			etape:lfi
+p096-t254	22	*			etape:execution
+p096-t254	0	3	2017456		
+p096-t254	0	4	474870397		
+p096-t254	0	5	476887853		
+p096-t254	1	3	2040226		
+p096-t254	1	4	807723697		
+p096-t254	1	5	809763923		
+p096-t254	2	4	61800000		
+p096-t254	2	5	61800000		
+p096-t254	3	4	87055075		
+p096-t254	3	5	87055075		
+p096-t254	4	3	2017456		
+p096-t254	4	4	413070397		
+p096-t254	4	5	415087853		
+p096-t254	5	3	2040226		
+p096-t254	5	4	720668622		
+p096-t254	5	5	722708848		
+p096-t254	6	3	5486000		
+p096-t254	6	4	3167801670		
+p096-t254	6	5	3173287670		
+p096-t254	7	3	-15720346		
+p096-t254	7	4	3831229033		
+p096-t254	7	5	3815508687		
+p096-t254	8	4	75200000		
+p096-t254	8	5	75200000		
+p096-t254	9	4	64984408		
+p096-t254	9	5	64984408		
+p096-t254	10	3	5486000		
+p096-t254	10	4	3092601670		
+p096-t254	10	5	3098087670		
+p096-t254	11	3	-15720346		
+p096-t254	11	4	3766244625		
+p096-t254	11	5	3750524279		
+p096-t254	12	3	30731728		
+p096-t254	12	4	1564882663		
+p096-t254	12	5	1595614391		
+p096-t254	13	3	23755158		
+p096-t254	13	4	1979644329		
+p096-t254	13	5	2003399487		
+p096-t254	14	3	10731728		
+p096-t254	14	4	1333382663		
+p096-t254	14	5	1344114391		
+p096-t254	15	3	8800582		
+p096-t254	15	4	1741489098		
+p096-t254	15	5	1750289680		
+p096-t254	16	3	20000000		
+p096-t254	16	4	231500000		
+p096-t254	16	5	251500000		
+p096-t254	17	3	14954576		
+p096-t254	17	4	238155231		
+p096-t254	17	5	253109807		
+p096-t254	18	3	38235184		
+p096-t254	18	4	5207554730		
+p096-t254	18	5	5245789914		
+p096-t254	22	3	10075038		
+p096-t254	22	4	6618597059		
+p096-t254	22	5	6628672097		
+p097-t254	*	*			budget:budget-general exercice:2009 grandeur:cp mission:travail-et-emploi programme:p103 unite:euro
+p097-t254	*	3			titre:t3
+p097-t254	*	4			titre:t6
+p097-t254	0	*			action:p103-01 etape:lfi
+p097-t254	1	*			action:p103-01 etape:execution
+p097-t254	2	*			action:p103-01 etape:lfi sous-action:p103-01-01
+p097-t254	3	*			action:p103-01 etape:execution sous-action:p103-01-01
+p097-t254	4	*			action:p103-01 etape:lfi sous-action:p103-01-02
+p097-t254	5	*			action:p103-01 etape:execution sous-action:p103-01-02
+p097-t254	6	*			action:p103-02 etape:lfi
+p097-t254	7	*			action:p103-02 etape:execution
+p097-t254	8	*			action:p103-02 etape:lfi sous-action:p103-02-03
+p097-t254	9	*			action:p103-02 etape:execution sous-action:p103-02-03
+p097-t254	10	*			action:p103-02 etape:lfi sous-action:p103-02-04
+p097-t254	11	*			action:p103-02 etape:execution sous-action:p103-02-04
+p097-t254	12	*			action:p103-03 etape:lfi
+p097-t254	13	*			action:p103-03 etape:execution
+p097-t254	14	*			action:p103-03 etape:lfi sous-action:p103-03-01
+p097-t254	15	*			action:p103-03 etape:execution sous-action:p103-03-01
+p097-t254	16	*			action:p103-03 etape:lfi sous-action:p103-03-02
+p097-t254	17	*			action:p103-03 etape:execution sous-action:p103-03-02
+p097-t254	18	*			etape:lfi
+p097-t254	22	*			etape:execution
+p097-t254	0	3	2017456		
+p097-t254	0	4	483070397		
+p097-t254	0	5	485087853		
+p097-t254	1	3	2139640		
+p097-t254	1	4	759936658		
+p097-t254	1	5	762076298		
+p097-t254	2	4	61800000		
+p097-t254	2	5	61800000		
+p097-t254	3	4	70731670		
+p097-t254	3	5	70731670		
+p097-t254	4	3	2017456		
+p097-t254	4	4	421270397		
+p097-t254	4	5	423287853		
+p097-t254	5	3	2139640		
+p097-t254	5	4	689204988		
+p097-t254	5	5	691344628		
+p097-t254	6	3	5486000		
+p097-t254	6	4	3167801670		
+p097-t254	6	5	3173287670		
+p097-t254	7	3	10916938		
+p097-t254	7	4	3818214267		
+p097-t254	7	5	3829131205		
+p097-t254	8	4	75200000		
+p097-t254	8	5	75200000		
+p097-t254	9	4	64920401		
+p097-t254	9	5	64920401		
+p097-t254	10	3	5486000		
+p097-t254	10	4	3092601670		
+p097-t254	10	5	3098087670		
+p097-t254	11	3	10916938		
+p097-t254	11	4	3753293866		
+p097-t254	11	5	3764210804		
+p097-t254	12	3	30731728		
+p097-t254	12	4	1564882663		
+p097-t254	12	5	1595614391		
+p097-t254	13	3	28800022		
+p097-t254	13	4	1977175834		
+p097-t254	13	5	2005975856		
+p097-t254	14	3	10731728		
+p097-t254	14	4	1333382663		
+p097-t254	14	5	1344114391		
+p097-t254	15	3	8800582		
+p097-t254	15	4	1741389098		
+p097-t254	15	5	1750189680		
+p097-t254	16	3	20000000		
+p097-t254	16	4	231500000		
+p097-t254	16	5	251500000		
+p097-t254	17	3	19999440		
+p097-t254	17	4	235786736		
+p097-t254	17	5	255786176		
+p097-t254	18	3	38235184		
+p097-t254	18	4	5215754730		
+p097-t254	18	5	5253989914		
+p097-t254	22	3	41856600		
+p097-t254	22	4	6555326759		
+p097-t254	22	5	6597183359		
+p125-t221	*	*			budget:budget-general exercice:2009 mission:travail-et-emploi programme:p103 unite:euro
+p125-t221	*	4			grandeur:ae titre:hors-t2
+p125-t221	*	5			etape:execution grandeur:ae
+p125-t221	*	7			grandeur:cp titre:hors-t2
+p125-t221	*	8			etape:execution grandeur:cp
+p125-t221	0	*			action:p103-01 etape:lfi
+p125-t221	1	*			action:p103-01
+p125-t221	2	*			action:p103-01 etape:lfi sous-action:p103-01-01
+p125-t221	3	*			action:p103-01 sous-action:p103-01-01
+p125-t221	4	*			action:p103-01 etape:lfi sous-action:p103-01-02
+p125-t221	5	*			action:p103-01 sous-action:p103-01-02
+p125-t221	6	*			action:p103-02 etape:lfi
+p125-t221	7	*			action:p103-02
+p125-t221	8	*			action:p103-02 etape:lfi sous-action:p103-02-03
+p125-t221	9	*			action:p103-02 sous-action:p103-02-03
+p125-t221	10	*			action:p103-02 etape:lfi sous-action:p103-02-04
+p125-t221	11	*			action:p103-02 sous-action:p103-02-04
+p125-t221	12	*			action:p103-03 etape:lfi
+p125-t221	13	*			action:p103-03
+p125-t221	14	*			action:p103-03 etape:lfi sous-action:p103-03-01
+p125-t221	15	*			action:p103-03 sous-action:p103-03-01
+p125-t221	16	*			action:p103-03 etape:lfi sous-action:p103-03-02
+p125-t221	17	*			action:p103-03 sous-action:p103-03-02
+p125-t221	18	*			etape:lfi
+p125-t221	0	4	476887853		
+p125-t221	0	7	485087853		
+p125-t221	1	4	809763923		etape:execution
+p125-t221	1	5	809763923		
+p125-t221	1	7	762076298		etape:execution
+p125-t221	1	8	762076298		
+p125-t221	2	4	61800000		
+p125-t221	2	7	61800000		
+p125-t221	3	4	87055075		etape:execution
+p125-t221	3	5	87055075		
+p125-t221	3	7	70731670		etape:execution
+p125-t221	3	8	70731670		
+p125-t221	4	4	415087853		
+p125-t221	4	7	423287853		
+p125-t221	5	4	722708848		etape:execution
+p125-t221	5	5	722708848		
+p125-t221	5	7	691344628		etape:execution
+p125-t221	5	8	691344628		
+p125-t221	6	4	3173287670		
+p125-t221	6	7	3173287670		
+p125-t221	7	4	3815508687		etape:execution
+p125-t221	7	5	3815508687		
+p125-t221	7	7	3829131205		etape:execution
+p125-t221	7	8	3829131205		
+p125-t221	8	4	75200000		
+p125-t221	8	7	75200000		
+p125-t221	9	4	64984408		etape:execution
+p125-t221	9	5	64984408		
+p125-t221	9	7	64920401		etape:execution
+p125-t221	9	8	64920401		
+p125-t221	10	4	3098087670		
+p125-t221	10	7	3098087670		
+p125-t221	11	4	3750524279		etape:execution
+p125-t221	11	5	3750524279		
+p125-t221	11	7	3764210804		etape:execution
+p125-t221	11	8	3764210804		
+p125-t221	12	4	1595614391		
+p125-t221	12	7	1595614391		
+p125-t221	13	4	2003399487		etape:execution
+p125-t221	13	5	2003399487		
+p125-t221	13	7	2005975856		etape:execution
+p125-t221	13	8	2005975856		
+p125-t221	14	4	1344114391		
+p125-t221	14	7	1344114391		
+p125-t221	15	4	1750289680		etape:execution
+p125-t221	15	5	1750289680		
+p125-t221	15	7	1750189680		etape:execution
+p125-t221	15	8	1750189680		
+p125-t221	16	4	251500000		
+p125-t221	16	7	251500000		
+p125-t221	17	4	253109807		etape:execution
+p125-t221	17	5	253109807		
+p125-t221	17	7	255786176		etape:execution
+p125-t221	17	8	255786176		
+p125-t221	18	4	5245789914		
+p125-t221	18	7	5253989914		
+p125-t221	21	4	6628672097		etape:execution
+p125-t221	21	5	6628672097		
+p125-t221	21	7	6597183359		etape:execution
+p125-t221	21	8	6597183359		
+p172-t254	*	*			budget:budget-general exercice:2009 grandeur:ae mission:travail-et-emploi programme:p111 unite:euro
+p172-t254	*	3			titre:t2
+p172-t254	*	4			titre:t3
+p172-t254	*	5			etape:execution titre:t5
+p172-t254	*	6			titre:t6
+p172-t254	0	*			action:p111-01 etape:lfi
+p172-t254	1	*			action:p111-01 etape:execution
+p172-t254	2	*			action:p111-02 etape:lfi
+p172-t254	3	*			action:p111-02 etape:execution
+p172-t254	4	*			action:p111-03 etape:lfi
+p172-t254	5	*			action:p111-03
+p172-t254	7	*			etape:lfi
+p172-t254	0	4	18710586		
+p172-t254	0	6	5943927		
+p172-t254	0	7	24654513		
+p172-t254	1	4	18950026		
+p172-t254	1	6	5653046		
+p172-t254	1	7	24603072		
+p172-t254	2	3	1998000		
+p172-t254	2	4	6050000		
+p172-t254	2	6	10984823		
+p172-t254	2	7	19032823		
+p172-t254	3	3	845558		
+p172-t254	3	4	9666414		
+p172-t254	3	6	10607992		
+p172-t254	3	7	21119964		
+p172-t254	4	4	2000000		
+p172-t254	4	6	3000000		
+p172-t254	4	7	5000000		
+p172-t254	5	4	1562355		etape:execution
+p172-t254	5	5	320381		
+p172-t254	5	6	1761929		etape:execution
+p172-t254	5	7	3644665		etape:execution
+p172-t254	7	3	1998000		
+p172-t254	7	4	26760586		
+p172-t254	7	6	19928750		
+p172-t254	7	7	48687336		
+p172-t254	11	3	845558		etape:execution
+p172-t254	11	4	30178795		etape:execution
+p172-t254	11	5	320381		
+p172-t254	11	6	18022967		etape:execution
+p172-t254	11	7	49367701		etape:execution
+p172-t502	*	*			budget:budget-general exercice:2009 grandeur:cp mission:travail-et-emploi programme:p111 unite:euro
+p172-t502	*	3			titre:t2
+p172-t502	*	4			titre:t3
+p172-t502	*	5			etape:execution titre:t5
+p172-t502	*	6			titre:t6
+p172-t502	0	*			action:p111-01 etape:lfi
+p172-t502	1	*			action:p111-01 etape:execution
+p172-t502	2	*			action:p111-02 etape:lfi
+p172-t502	3	*			action:p111-02 etape:execution
+p172-t502	4	*			action:p111-03 etape:lfi
+p172-t502	5	*			action:p111-03
+p172-t502	7	*			etape:lfi
+p172-t502	0	4	18710586		
+p172-t502	0	6	6713927		
+p172-t502	0	7	25424513		
+p172-t502	1	4	19134020		
+p172-t502	1	6	5887909		
+p172-t502	1	7	25021929		
+p172-t502	2	3	1998000		
+p172-t502	2	4	18100000		
+p172-t502	2	6	10984823		
+p172-t502	2	7	31082823		
+p172-t502	3	3	845558		
+p172-t502	3	4	17078554		
+p172-t502	3	6	12573597		
+p172-t502	3	7	30497709		
+p172-t502	4	6	29600000		
+p172-t502	4	7	29600000		
+p172-t502	5	4	519978		etape:execution
+p172-t502	5	5	0		
+p172-t502	5	6	28418218		etape:execution
+p172-t502	5	7	28938196		etape:execution
+p172-t502	7	3	1998000		
+p172-t502	7	4	36810586		
+p172-t502	7	6	47298750		
+p172-t502	7	7	86107336		
+p172-t502	11	3	845558		etape:execution
+p172-t502	11	4	36732552		etape:execution
+p172-t502	11	5	0		
+p172-t502	11	6	46879724		etape:execution
+p172-t502	11	7	84457834		etape:execution
+p190-t221	*	*			budget:budget-general exercice:2009 mission:travail-et-emploi programme:p111 unite:euro
+p190-t221	*	3			grandeur:ae titre:t2
+p190-t221	*	4			grandeur:ae titre:hors-t2
+p190-t221	*	5			etape:execution grandeur:ae
+p190-t221	*	6			grandeur:cp titre:t2
+p190-t221	*	7			grandeur:cp titre:hors-t2
+p190-t221	*	8			etape:execution grandeur:cp
+p190-t221	0	*			action:p111-01 etape:lfi
+p190-t221	1	*			action:p111-01
+p190-t221	2	*			action:p111-02 etape:lfi
+p190-t221	3	*			action:p111-02
+p190-t221	4	*			action:p111-03 etape:lfi
+p190-t221	5	*			action:p111-03
+p190-t221	7	*			etape:lfi
+p190-t221	0	4	24654513		
+p190-t221	0	7	25424513		
+p190-t221	1	4	24603072		etape:execution
+p190-t221	1	5	24603072		
+p190-t221	1	7	25021929		etape:execution
+p190-t221	1	8	25021929		
+p190-t221	2	3	1998000		
+p190-t221	2	4	17034823		
+p190-t221	2	6	1998000		
+p190-t221	2	7	29084823		
+p190-t221	3	3	845558		etape:execution
+p190-t221	3	4	20274406		etape:execution
+p190-t221	3	5	21119964		
+p190-t221	3	6	845558		etape:execution
+p190-t221	3	7	29652151		etape:execution
+p190-t221	3	8	30497709		
+p190-t221	4	4	5000000		
+p190-t221	4	7	29600000		
+p190-t221	5	4	3644665		etape:execution
+p190-t221	5	5	3644665		
+p190-t221	5	7	28938196		etape:execution
+p190-t221	5	8	28938196		
+p190-t221	7	3	1998000		
+p190-t221	7	4	46689336		
+p190-t221	7	6	1998000		
+p190-t221	7	7	84109336		
+p190-t221	10	3	845558		etape:execution
+p190-t221	10	4	48522143		etape:execution
+p190-t221	10	5	49367701		
+p190-t221	10	6	845558		etape:execution
+p190-t221	10	7	83612276		etape:execution
+p190-t221	10	8	84457834		
+p210-t254	*	*			budget:budget-general exercice:2009 grandeur:ae mission:travail-et-emploi programme:p155 unite:euro
+p210-t254	*	3			titre:t2
+p210-t254	*	4			titre:t3
+p210-t254	*	5			titre:t5
+p210-t254	*	6			titre:t6
+p210-t254	0	*			action:p155-02 etape:lfi
+p210-t254	1	*			action:p155-02 etape:execution
+p210-t254	2	*			action:p155-03 etape:lfi
+p210-t254	3	*			action:p155-03 etape:execution
+p210-t254	4	*			action:p155-04 etape:lfi
+p210-t254	5	*			action:p155-04 etape:execution
+p210-t254	6	*			action:p155-05 etape:lfi
+p210-t254	7	*			action:p155-05 etape:execution
+p210-t254	8	*			action:p155-06 etape:lfi
+p210-t254	9	*			action:p155-06 etape:execution
+p210-t254	11	*			action:p155-07 etape:execution
+p210-t254	12	*			etape:lfi
+p210-t254	16	*			etape:execution
+p210-t254	0	3	107028781		
+p210-t254	0	7	107028781		
+p210-t254	1	3	93708772		
+p210-t254	1	7	93708772		
+p210-t254	2	3	83281125		
+p210-t254	2	7	83281125		
+p210-t254	3	3	78168867		
+p210-t254	3	7	78168867		
+p210-t254	4	3	244799480		
+p210-t254	4	7	244799480		
+p210-t254	5	3	248288793		
+p210-t254	5	7	248288793		
+p210-t254	6	3	131228246		
+p210-t254	6	4	176401583		
+p210-t254	6	5	17763742		
+p210-t254	6	6	4000000		
+p210-t254	6	7	329393571		
+p210-t254	7	3	134003876		
+p210-t254	7	4	159446322		
+p210-t254	7	5	14050365		
+p210-t254	7	6	14254646		
+p210-t254	7	7	321755209		
+p210-t254	8	3	21163352		
+p210-t254	8	4	17552092		
+p210-t254	8	7	38715444		
+p210-t254	9	3	21025361		
+p210-t254	9	4	17027516		
+p210-t254	9	6	68446		
+p210-t254	9	7	38121323		
+p210-t254	11	4	11022105		
+p210-t254	11	6	282650		
+p210-t254	11	7	11304755		
+p210-t254	12	3	587500984		
+p210-t254	12	4	193953675		
+p210-t254	12	5	17763742		
+p210-t254	12	6	4000000		
+p210-t254	12	7	803218401		
+p210-t254	16	3	575195669		
+p210-t254	16	4	187495943		
+p210-t254	16	5	14050365		
+p210-t254	16	6	14605742		
+p210-t254	16	7	791347719		
+p211-t254	*	*			budget:budget-general exercice:2009 grandeur:cp mission:travail-et-emploi programme:p155 unite:euro
+p211-t254	*	3			titre:t2
+p211-t254	*	4			titre:t3
+p211-t254	*	5			titre:t5
+p211-t254	*	6			titre:t6
+p211-t254	0	*			action:p155-02 etape:lfi
+p211-t254	1	*			action:p155-02 etape:execution
+p211-t254	2	*			action:p155-03 etape:lfi
+p211-t254	3	*			action:p155-03 etape:execution
+p211-t254	4	*			action:p155-04 etape:lfi
+p211-t254	5	*			action:p155-04 etape:execution
+p211-t254	6	*			action:p155-05 etape:lfi
+p211-t254	7	*			action:p155-05 etape:execution
+p211-t254	8	*			action:p155-06 etape:lfi
+p211-t254	9	*			action:p155-06 etape:execution
+p211-t254	11	*			action:p155-07 etape:execution
+p211-t254	12	*			etape:lfi
+p211-t254	16	*			etape:execution
+p211-t254	0	3	107028781		
+p211-t254	0	7	107028781		
+p211-t254	1	3	93708772		
+p211-t254	1	7	93708772		
+p211-t254	2	3	83281125		
+p211-t254	2	7	83281125		
+p211-t254	3	3	78168867		
+p211-t254	3	7	78168867		
+p211-t254	4	3	244799480		
+p211-t254	4	7	244799480		
+p211-t254	5	3	248288793		
+p211-t254	5	7	248288793		
+p211-t254	6	3	131228246		
+p211-t254	6	4	167451583		
+p211-t254	6	5	13913742		
+p211-t254	6	6	4000000		
+p211-t254	6	7	316593571		
+p211-t254	7	3	134003876		
+p211-t254	7	4	156517254		
+p211-t254	7	5	14784078		
+p211-t254	7	6	16888556		
+p211-t254	7	7	322193764		
+p211-t254	8	3	21163352		
+p211-t254	8	4	17552092		
+p211-t254	8	7	38715444		
+p211-t254	9	3	21025361		
+p211-t254	9	4	16233107		
+p211-t254	9	6	0		
+p211-t254	9	7	37258468		
+p211-t254	11	4	7375023		
+p211-t254	11	6	0		
+p211-t254	11	7	7375023		
+p211-t254	12	3	587500984		
+p211-t254	12	4	185003675		
+p211-t254	12	5	13913742		
+p211-t254	12	6	4000000		
+p211-t254	12	7	790418401		
+p211-t254	16	3	575195669		
+p211-t254	16	4	180125384		
+p211-t254	16	5	14784078		
+p211-t254	16	6	16888556		
+p211-t254	16	7	786993687		
+p225-t221	*	*			budget:budget-general exercice:2009 mission:travail-et-emploi programme:p155 unite:euro
+p225-t221	*	3			grandeur:ae titre:t2
+p225-t221	*	4			grandeur:ae titre:hors-t2
+p225-t221	*	5			etape:execution grandeur:ae
+p225-t221	*	6			grandeur:cp titre:t2
+p225-t221	*	7			grandeur:cp titre:hors-t2
+p225-t221	*	8			etape:execution grandeur:cp
+p225-t221	0	*			action:p155-02 etape:lfi
+p225-t221	1	*			action:p155-02
+p225-t221	2	*			action:p155-03 etape:lfi
+p225-t221	3	*			action:p155-03
+p225-t221	4	*			action:p155-04 etape:lfi
+p225-t221	5	*			action:p155-04
+p225-t221	6	*			action:p155-05 etape:lfi
+p225-t221	7	*			action:p155-05
+p225-t221	8	*			action:p155-06 etape:lfi
+p225-t221	9	*			action:p155-06
+p225-t221	11	*			action:p155-07
+p225-t221	12	*			etape:lfi
+p225-t221	0	3	107028781		
+p225-t221	0	4	0		
+p225-t221	0	6	107028781		
+p225-t221	0	7	0		
+p225-t221	1	3	93708772		etape:execution
+p225-t221	1	4	0		etape:execution
+p225-t221	1	5	93708772		
+p225-t221	1	6	93708772		etape:execution
+p225-t221	1	7	0		etape:execution
+p225-t221	1	8	93708772		
+p225-t221	2	3	83281125		
+p225-t221	2	4	0		
+p225-t221	2	6	83281125		
+p225-t221	2	7	0		
+p225-t221	3	3	78168867		etape:execution
+p225-t221	3	4	0		etape:execution
+p225-t221	3	5	78168867		
+p225-t221	3	6	78168867		etape:execution
+p225-t221	3	7	0		etape:execution
+p225-t221	3	8	78168867		
+p225-t221	4	3	244799480		
+p225-t221	4	4	0		
+p225-t221	4	6	244799480		
+p225-t221	4	7	0		
+p225-t221	5	3	248288793		etape:execution
+p225-t221	5	4	0		etape:execution
+p225-t221	5	5	248288793		
+p225-t221	5	6	248288793		etape:execution
+p225-t221	5	7	0		etape:execution
+p225-t221	5	8	248288793		
+p225-t221	6	3	131228246		
+p225-t221	6	4	198165325		
+p225-t221	6	6	131228246		
+p225-t221	6	7	185365325		
+p225-t221	7	3	134003876		etape:execution
+p225-t221	7	4	187751333		etape:execution
+p225-t221	7	5	321755209		
+p225-t221	7	6	134003876		etape:execution
+p225-t221	7	7	188189888		etape:execution
+p225-t221	7	8	322193764		
+p225-t221	8	3	21163352		
+p225-t221	8	4	17552092		
+p225-t221	8	6	21163352		
+p225-t221	8	7	17552092		
+p225-t221	9	3	21025361		etape:execution
+p225-t221	9	4	17095962		etape:execution
+p225-t221	9	5	38121323		
+p225-t221	9	6	21025361		etape:execution
+p225-t221	9	7	16233107		etape:execution
+p225-t221	9	8	37258468		
+p225-t221	11	4	11304755		etape:execution
+p225-t221	11	5	11304755		
+p225-t221	11	7	7375023		etape:execution
+p225-t221	11	8	7375023		
+p225-t221	12	3	587500984		
+p225-t221	12	4	215717417		
+p225-t221	12	6	587500984		
+p225-t221	12	7	202917417		
+p225-t221	15	3	575195669		etape:execution
+p225-t221	15	4	216152050		etape:execution
+p225-t221	15	5	791347719		
+p225-t221	15	6	575195669		etape:execution
+p225-t221	15	7	211798018		etape:execution
+p225-t221	15	8	786993687		

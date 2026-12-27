@@ -7248,16 +7248,16 @@ Le plan de surveillance mis en œuvre en Guadeloupe cible principalement les pro
 | + | Consommation 2020 | 1 021 848 | 12 200 | 5 728 541 | 6 762 589 |  |
 | 04 – Programme exceptionnel d'investissements en faveur de la Corse | Prévision LFI 2020 | 180 000 |  | 16 588 407 | 16 768 407 | 36 768 407 |
 | + | Consommation 2020 |  |  | 45 761 271 | 45 761 271 |  |
-| 06 – Plan gouvernemental sur le Marais Poitevin - Poitou |  |  |  |  | 0 | 0 |
-| › Charentes |  | 187 015 |  | -209 311 | -22 296 |  |
+| 06 – Plan gouvernemental sur le Marais Poitevin - Poitou Charentes | Prévision LFI 2020 |  |  |  | 0 | 0 |
+| + | Consommation 2020 | 187 015 |  | -209 311 | -22 296 |  |
 | 08 – Volet territorialisé du plan national d'action chlordécone | Prévision LFI 2020 | 3 495 000 |  | 1 493 424 | 4 988 424 | 4 988 424 |
 | + | Consommation 2020 | 1 466 781 | 31 770 | 2 814 648 | 4 313 199 |  |
 | 09 – Plan littoral 21 | Prévision LFI 2020 | 682 397 |  | 4 120 564 | 4 802 961 | 4 802 961 |
 | + | Consommation 2020 | 104 100 |  | 4 496 617 | 4 600 717 |  |
-| 10 – Fonds interministériel pour la transformation de la |  | 100 000 |  | 16 688 087 | 16 788 087 | 16 788 087 |
-| Guyane |  | 714 964 | 6 002 445 | 12 281 599 | 18 999 008 |  |
-| 11 – Reconquête de la qualité des cours d'eau en Pays de la |  |  |  | 59 768 | 59 768 | 59 768 |
-| Loire |  |  |  | 3 257 377 | 3 257 377 |  |
+| 10 – Fonds interministériel pour la transformation de la Guyane | Prévision LFI 2020 | 100 000 |  | 16 688 087 | 16 788 087 | 16 788 087 |
+| + | Consommation 2020 | 714 964 | 6 002 445 | 12 281 599 | 18 999 008 |  |
+| 11 – Reconquête de la qualité des cours d'eau en Pays de la Loire | Prévision LFI 2020 |  |  | 59 768 | 59 768 | 59 768 |
+| + | Consommation 2020 |  |  | 3 257 377 | 3 257 377 |  |
 | Total des AE prévues en LFI |  | 5 366 982 | 0 | 40 017 037 | 45 384 019 | 65 384 019 |
 | Ouvertures / annulations par FdC et AdP +34 948 544 (hors titre 2) |  |  |  |  | \+34 948 544 |  |
 | Ouvertures / annulations hors FdC et AdP +30 402 220 (hors titre 2) |  |  |  |  | \+30 402 220 |  |
@@ -7276,16 +7276,16 @@ Le plan de surveillance mis en œuvre en Guadeloupe cible principalement les pro
 | + | Consommation 2020 | 1 145 708 | 12 200 | 5 265 301 | 6 423 209 |  |
 | 04 – Programme exceptionnel d'investissements en faveur de la Corse | Prévision LFI 2020 | 180 000 |  | 17 600 838 | 17 780 838 | 37 780 838 |
 | + | Consommation 2020 | 64 727 |  | 33 371 402 | 33 436 129 |  |
-| 06 – Plan gouvernemental sur le Marais Poitevin - Poitou |  | 652 888 |  | 793 411 | 1 446 299 | 1 446 299 |
-| Charentes |  | 1 424 003 |  |  | 1 424 003 |  |
+| 06 – Plan gouvernemental sur le Marais Poitevin - Poitou Charentes | Prévision LFI 2020 | 652 888 |  | 793 411 | 1 446 299 | 1 446 299 |
+| + | Consommation 2020 | 1 424 003 |  |  | 1 424 003 |  |
 | 08 – Volet territorialisé du plan national d'action chlordécone | Prévision LFI 2020 | 3 495 000 |  | 1 490 708 | 4 985 708 | 4 985 708 |
 | + | Consommation 2020 | 1 399 763 | 31 770 | 2 338 204 | 3 769 737 |  |
 | 09 – Plan littoral 21 | Prévision LFI 2020 | 590 000 |  | 3 851 668 | 4 441 668 | 4 441 668 |
 | + | Consommation 2020 | 136 640 |  | 2 927 856 | 3 064 496 |  |
-| 10 – Fonds interministériel pour la transformation de la |  | 100 000 |  | 7 326 693 | 7 426 693 | 7 426 693 |
-| Guyane |  | 71 071 | 490 963 | 6 108 112 | 6 670 146 |  |
-| 11 – Reconquête de la qualité des cours d'eau en Pays de la |  |  |  | 696 665 | 696 665 | 696 665 |
-| Loire |  |  |  | 667 712 | 667 712 |  |
+| 10 – Fonds interministériel pour la transformation de la Guyane | Prévision LFI 2020 | 100 000 |  | 7 326 693 | 7 426 693 | 7 426 693 |
+| + | Consommation 2020 | 71 071 | 490 963 | 6 108 112 | 6 670 146 |  |
+| 11 – Reconquête de la qualité des cours d'eau en Pays de la Loire | Prévision LFI 2020 |  |  | 696 665 | 696 665 | 696 665 |
+| + | Consommation 2020 |  |  | 667 712 | 667 712 |  |
 | Total des CP prévus en LFI |  | 6 070 200 | 0 | 32 482 970 | 38 553 170 | 58 553 170 |
 | Ouvertures / annulations par FdC et AdP +13 939 421 (hors titre 2) |  |  |  |  | \+13 939 421 |  |
 | Ouvertures / annulations hors FdC et AdP |  | \+14 122 625 (hors titre 2) |  |  | \+14 122 625 |  |
@@ -7329,8 +7329,8 @@ Le plan de surveillance mis en œuvre en Guadeloupe cible principalement les pro
 | + | Consommation 2019 | 1 088 310 | -62 | 6 367 026 |  | 7 455 275 |
 | 04 – Programme exceptionnel d'investissements en faveur de la Corse | Prévision LFI 2019 |  |  | 17 833 407 | 17 833 407 | 37 833 407 |
 | + | Consommation 2019 | 39 910 |  | 33 807 470 |  | 33 847 380 |
-| 06 – Plan gouvernemental sur le Marais Poitevin - Poitou |  |  |  | 1 594 345 | 1 594 345 | 1 594 345 |
-| Charentes |  | 1 468 602 |  | 77 913 |  | 1 546 515 |
+| 06 – Plan gouvernemental sur le Marais Poitevin - Poitou Charentes | Prévision LFI 2019 |  |  | 1 594 345 | 1 594 345 | 1 594 345 |
+| + | Consommation 2019 | 1 468 602 |  | 77 913 |  | 1 546 515 |
 | 08 – Volet territorialisé du plan national d'action chlordécone | Prévision LFI 2019 | 996 097 |  | 985 393 | 1 981 490 | 1 981 490 |
 | + | Consommation 2019 | 1 330 842 | 15 376 | 957 293 |  | 2 303 511 |
 | 09 – Plan littoral 21 | Prévision LFI 2019 |  |  | 2 476 863 | 2 476 863 | 2 476 863 |
@@ -7490,8 +7490,8 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 | + | Consommation |  | 6 762 589 | 6 762 589 |  | 6 423 209 | 6 423 209 |
 | 04 – Programme exceptionnel d'investissements en faveur de la Corse | Prévision LFI |  | 16 768 407 | 36 768 407 |  | 17 780 838 | 37 780 838 |
 | + | Consommation |  | 45 761 271 | 45 761 271 |  | 33 436 129 | 33 436 129 |
-| 06 – Plan gouvernemental sur le Marais |  |  |  | 0 |  | 1 446 299 | 1 446 299 |
-| Poitevin - Poitou Charentes |  |  | -22 296 | -22 296 |  | 1 424 003 | 1 424 003 |
+| 06 – Plan gouvernemental sur le Marais Poitevin - Poitou Charentes | Prévision LFI |  |  | 0 |  | 1 446 299 | 1 446 299 |
+| + | Consommation |  | -22 296 | -22 296 |  | 1 424 003 | 1 424 003 |
 | 08 – Volet territorialisé du plan national d'action chlordécone | Prévision LFI |  | 4 988 424 | 4 988 424 |  | 4 985 708 | 4 985 708 |
 | + | Consommation |  | 4 313 199 | 4 313 199 |  | 3 769 737 | 3 769 737 |
 | 09 – Plan littoral 21 | Prévision LFI |  | 4 802 961 | 4 802 961 |  | 4 441 668 | 4 441 668 |

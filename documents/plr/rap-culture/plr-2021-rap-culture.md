@@ -12908,8 +12908,8 @@ Après une diminution de plus de 60 % en 2020 par rapport à 2019, le niveau de
 | + | Consommation 2021 | 140 368 382 | 3 221 232 | 69 078 989 | 31 344 528 | 244 013 131 |  |
 | 02 – Soutien à la démocratisation et à l'éducation artistique et culturelle | Prévision LFI 2021 | 4 000 000 |  | 216 180 506 |  | 220 180 506 | 220 180 506 |
 | + | Consommation 2021 | 8 777 710 | 57 420 | 254 163 197 | 100 000 | 263 098 327 |  |
-| 03 – Langue française et langues de |  |  |  | 3 224 338 |  | 3 224 338 | 3 224 338 |
-| France |  | 310 390 |  | 3 974 116 |  | 4 284 506 |  |
+| 03 – Langue française et langues de France | Prévision LFI 2021 |  |  | 3 224 338 |  | 3 224 338 | 3 224 338 |
+| + | Consommation 2021 | 310 390 |  | 3 974 116 |  | 4 284 506 |  |
 | 04 – Recherche culturelle et culture scientifique et technique | Prévision LFI 2021 | 106 234 953 | 503 125 | 4 692 058 | 1 148 190 | 112 578 326 | 113 508 326 |
 | + | Consommation 2021 | 101 437 409 | 728 705 | 4 426 381 | 27 938 714 | 134 531 210 |  |
 | Total des AE prévues en LFI |  | 249 994 960 | 6 300 294 | 314 196 838 | 11 044 771 | 581 536 863 | 584 266 863 |
@@ -12930,8 +12930,8 @@ Après une diminution de plus de 60 % en 2020 par rapport à 2019, le niveau de
 | + | Consommation 2021 | 140 234 189 | 6 237 855 | 91 622 755 | 10 980 528 | 249 075 327 |  |
 | 02 – Soutien à la démocratisation et à l'éducation artistique et culturelle | Prévision LFI 2021 | 4 000 000 |  | 216 353 805 |  | 220 353 805 | 220 353 805 |
 | + | Consommation 2021 | 8 774 449 |  | 255 040 805 | 100 000 | 263 915 254 |  |
-| 03 – Langue française et langues de |  |  |  | 3 224 338 |  | 3 224 338 | 3 224 338 |
-| France |  | 227 522 |  | 3 980 616 |  | 4 208 138 |  |
+| 03 – Langue française et langues de France | Prévision LFI 2021 |  |  | 3 224 338 |  | 3 224 338 | 3 224 338 |
+| + | Consommation 2021 | 227 522 |  | 3 980 616 |  | 4 208 138 |  |
 | 04 – Recherche culturelle et culture scientifique et technique | Prévision LFI 2021 | 105 540 455 | 503 125 | 4 692 058 | 1 148 190 | 111 883 828 | 112 813 828 |
 | + | Consommation 2021 | 100 547 590 | 1 656 801 | 4 610 440 | 27 938 714 | 134 753 545 |  |
 | Total des CP prévus en LFI |  | 249 300 462 | 3 684 151 | 312 617 677 | 11 044 771 | 576 647 061 | 579 377 061 |
@@ -13156,8 +13156,8 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 | + | Consommation |  | 244 013 131 | 244 013 131 |  | 249 075 327 | 249 075 327 |
 | 02 – Soutien à la démocratisation et à l'éducation artistique et culturelle | Prévision LFI |  | 220 180 506 | 220 180 506 |  | 220 353 805 | 220 353 805 |
 | + | Consommation |  | 263 098 327 | 263 098 327 |  | 263 915 254 | 263 915 254 |
-| 03 – Langue française et langues de |  |  | 3 224 338 | 3 224 338 |  | 3 224 338 | 3 224 338 |
-| France |  |  | 4 284 506 | 4 284 506 |  | 4 208 138 | 4 208 138 |
+| 03 – Langue française et langues de France | Prévision LFI |  | 3 224 338 | 3 224 338 |  | 3 224 338 | 3 224 338 |
+| + | Consommation |  | 4 284 506 | 4 284 506 |  | 4 208 138 | 4 208 138 |
 | 04 – Recherche culturelle et culture scientifique et technique | Prévision LFI |  | 112 578 326 | 113 508 326 |  | 111 883 828 | 112 813 828 |
 | + | Consommation |  | 134 531 210 | 134 531 210 |  | 134 753 545 | 134 753 545 |
 | Total des crédits prévus en LFI * |  | 0 | 581 536 863 | 581 536 863 | 0 | 576 647 061 | 576 647 061 |

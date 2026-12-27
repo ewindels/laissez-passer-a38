@@ -220,8 +220,7 @@ Autorisations d’engagement
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 6 › Dépenses d’intervention | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- |
-| 01 | Soutien aux projets des communes et |  |  |
-|  | groupements de communes | 584.396.000 |  |
+| 01 | Soutien aux projets des communes et groupements de communes | 584.396.000 |  |
 | 02 | Dotation générale de décentralisation | 207.525.832 |  |
 | Totaux |  | 791.921.832 |  |
 <!-- /tableau -->
@@ -233,8 +232,7 @@ Crédits de paiement
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 6 › Dépenses d’intervention | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- |
-| 01 | Soutien aux projets des communes et |  |  |
-|  | groupements de communes | 516.062.000 |  |
+| 01 | Soutien aux projets des communes et groupements de communes | 516.062.000 |  |
 | 02 | Dotation générale de décentralisation | 207.525.832 |  |
 | Totaux |  | 723.587.832 |  |
 <!-- /tableau -->
@@ -653,8 +651,7 @@ Autorisations d’engagement
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 6 › Dépenses d’intervention | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- |
-| 01 | Aides à l’équipement des |  |  |
-|  | départements | 629.017.000 |  |
+| 01 | Aides à l’équipement des départements | 629.017.000 |  |
 | 02 | Dotation générale de décentralisation | 157.026.390 |  |
 | Totaux |  | 786.043.390 |  |
 <!-- /tableau -->
@@ -666,8 +663,7 @@ Crédits de paiement
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 6 › Dépenses d’intervention | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- |
-| 01 | Aides à l’équipement des |  |  |
-|  | départements | 614.132.000 |  |
+| 01 | Aides à l’équipement des départements | 614.132.000 |  |
 | 02 | Dotation générale de décentralisation | 157.026.390 |  |
 | Totaux |  | 771.158.390 |  |
 <!-- /tableau -->
@@ -1366,10 +1362,8 @@ Autorisations d’engagement
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Aides exceptionnelles aux collectivités |  |  |  |  |  |  |
-|  | territoriales |  |  |  | 14.200.000 | 14.200.000 |  |
-| › 02 | Administration des relations avec les |  |  |  |  |  |  |
-|  | collectivités territoriales | 8.141.627 | 1.071.000 | 1.930.000 |  | 11.142.627 | 604.458 |
+| 01 | Aides exceptionnelles aux collectivités territoriales |  |  |  | 14.200.000 | 14.200.000 |  |
+| › 02 | Administration des relations avec les collectivités territoriales | 8.141.627 | 1.071.000 | 1.930.000 |  | 11.142.627 | 604.458 |
 | Totaux |  | 8.141.627 | 1.071.000 | 1.930.000 | 14.200.000 | 25.342.627 | 604.458 |
 <!-- /tableau -->
 
@@ -1380,10 +1374,8 @@ Crédits de paiement
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Aides exceptionnelles aux collectivités |  |  |  |  |  |  |
-|  | territoriales |  |  |  | 14.200.000 | 14.200.000 |  |
-| › 02 | Administration des relations avec les |  |  |  |  |  |  |
-|  | collectivités territoriales | 8.141.627 | 1.071.000 | 2.014.000 |  | 11.226.627 | 604.458 |
+| 01 | Aides exceptionnelles aux collectivités territoriales |  |  |  | 14.200.000 | 14.200.000 |  |
+| › 02 | Administration des relations avec les collectivités territoriales | 8.141.627 | 1.071.000 | 2.014.000 |  | 11.226.627 | 604.458 |
 | Totaux |  | 8.141.627 | 1.071.000 | 2.014.000 | 14.200.000 | 25.426.627 | 604.458 |
 <!-- /tableau -->
 

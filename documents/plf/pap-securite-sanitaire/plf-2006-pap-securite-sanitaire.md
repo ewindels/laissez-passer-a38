@@ -201,10 +201,8 @@ Autorisations d’engagement
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Veille, surveillance, expertise et alerte | 48.527.299 | 3.122.382 | 51.649.681 |  |
-| 02 | Gestion des urgences, des situations |  |  |  |  |
-|  | exceptionnelles et des crises | 6.557.408 | 1.411.005 | 7.968.413 | 177.661.000 |
-| 03 | Production et mise en oeuvre de règles, de recommandations, de |  |  |  |  |
-|  | décisions et autres dispositifs | 21.180.281 | 11.073.929 | 32.254.210 | 5.500.000 |
+| 02 | Gestion des urgences, des situations exceptionnelles et des crises | 6.557.408 | 1.411.005 | 7.968.413 | 177.661.000 |
+| 03 | Production et mise en oeuvre de règles, de recommandations, de décisions et autres dispositifs | 21.180.281 | 11.073.929 | 32.254.210 | 5.500.000 |
 | 04 | Information et formation | 10.141.106 | 2.049.182 | 12.190.288 |  |
 | Totaux |  | 86.406.094 | 17.656.498 | 104.062.592 | 183.161.000 |
 <!-- /tableau -->
@@ -217,10 +215,8 @@ Crédits de paiement
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Veille, surveillance, expertise et alerte | 48.499.295 | 3.076.845 | 51.576.140 |  |
-| 02 | Gestion des urgences, des situations |  |  |  |  |
-|  | exceptionnelles et des crises | 6.495.957 | 1.383.339 | 7.879.296 | 177.661.000 |
-| 03 | Production et mise en oeuvre de règles, de recommandations, de |  |  |  |  |
-|  | décisions et autres dispositifs | 21.105.385 | 10.945.257 | 32.050.642 | 5.500.000 |
+| 02 | Gestion des urgences, des situations exceptionnelles et des crises | 6.495.957 | 1.383.339 | 7.879.296 | 177.661.000 |
+| 03 | Production et mise en oeuvre de règles, de recommandations, de décisions et autres dispositifs | 21.105.385 | 10.945.257 | 32.050.642 | 5.500.000 |
 | 04 | Information et formation | 10.124.420 | 2.009.002 | 12.133.422 |  |
 | Totaux |  | 86.225.057 | 17.414.443 | 103.639.500 | 183.161.000 |
 <!-- /tableau -->
@@ -1982,18 +1978,12 @@ Autorisations d’engagement
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Prévention et gestion des risques |  |  |  |  |  |  |
-|  | inhérents à la production végétale |  | 13.930.000 | 850.000 | 2.730.000 | 17.510.000 | 2.520.000 |
-| › 02 | Lutte contre les maladies animales et |  |  |  |  |  |  |
-|  | protection des animaux |  | 68.889.764 | 60.000 | 21.471.676 | 90.421.440 | 33.070.000 |
-| › 03 | Prévention et gestion des risques sanitaires liés aux denrées |  |  |  |  |  |  |
-|  | alimentaires |  | 10.438.560 |  | 9.200.000 | 19.638.560 | 150.000 |
-| › 04 | Acquisition et mobilisation des moyens scientifiques et techniques pour |  |  |  |  |  |  |
-|  | maîtriser les risques sanitaires |  | 48.079.526 |  |  | 48.079.526 | 0 |
-| › 05 | Elimination des farines et des |  |  |  |  |  |  |
-|  | coproduits animaux |  |  |  | 406.400.000 | 406.400.000 |  |
-| › 06 | Mise en oeuvre de la politique de sécurité et de qualité sanitaires de |  |  |  |  |  |  |
-|  | l’alimentation | 238.684.612 | 15.596.127 | 950.000 |  | 255.230.739 | 42.000 |
+| 01 | Prévention et gestion des risques inhérents à la production végétale |  | 13.930.000 | 850.000 | 2.730.000 | 17.510.000 | 2.520.000 |
+| › 02 | Lutte contre les maladies animales et protection des animaux |  | 68.889.764 | 60.000 | 21.471.676 | 90.421.440 | 33.070.000 |
+| › 03 | Prévention et gestion des risques sanitaires liés aux denrées alimentaires |  | 10.438.560 |  | 9.200.000 | 19.638.560 | 150.000 |
+| › 04 | Acquisition et mobilisation des moyens scientifiques et techniques pour maîtriser les risques sanitaires |  | 48.079.526 |  |  | 48.079.526 | 0 |
+| › 05 | Elimination des farines et des coproduits animaux |  |  |  | 406.400.000 | 406.400.000 |  |
+| › 06 | Mise en oeuvre de la politique de sécurité et de qualité sanitaires de l’alimentation | 238.684.612 | 15.596.127 | 950.000 |  | 255.230.739 | 42.000 |
 | › 07 | Mise en oeuvre des politiques pour le compte du ministère de l’environnement et du développement durable |  |  |  |  |  |  |
 | Totaux |  | 238.684.612 | 156.933.977 | 1.860.000 | 439.801.676 | 837.280.265 | 35.782.000 |
 <!-- /tableau -->
@@ -2005,18 +1995,12 @@ Crédits de paiement
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Prévention et gestion des risques |  |  |  |  |  |  |
-|  | inhérents à la production végétale |  | 13.930.000 | 850.000 | 2.730.000 | 17.510.000 | 2.520.000 |
-| › 02 | Lutte contre les maladies animales et |  |  |  |  |  |  |
-|  | protection des animaux |  | 77.495.984 | 60.000 | 22.159.027 | 99.715.011 | 33.070.000 |
-| › 03 | Prévention et gestion des risques sanitaires liés aux denrées |  |  |  |  |  |  |
-|  | alimentaires |  | 10.168.815 |  | 9.469.745 | 19.638.560 | 150.000 |
-| › 04 | Acquisition et mobilisation des moyens scientifiques et techniques pour |  |  |  |  |  |  |
-|  | maîtriser les risques sanitaires |  | 47.218.302 |  |  | 47.218.302 | 0 |
-| › 05 | Elimination des farines et des |  |  |  |  |  |  |
-|  | coproduits animaux |  |  |  | 99.000.000 | 99.000.000 |  |
-| › 06 | Mise en oeuvre de la politique de sécurité et de qualité sanitaires de |  |  |  |  |  |  |
-|  | l’alimentation | 238.684.612 | 15.596.127 | 950.000 |  | 255.230.739 | 42.000 |
+| 01 | Prévention et gestion des risques inhérents à la production végétale |  | 13.930.000 | 850.000 | 2.730.000 | 17.510.000 | 2.520.000 |
+| › 02 | Lutte contre les maladies animales et protection des animaux |  | 77.495.984 | 60.000 | 22.159.027 | 99.715.011 | 33.070.000 |
+| › 03 | Prévention et gestion des risques sanitaires liés aux denrées alimentaires |  | 10.168.815 |  | 9.469.745 | 19.638.560 | 150.000 |
+| › 04 | Acquisition et mobilisation des moyens scientifiques et techniques pour maîtriser les risques sanitaires |  | 47.218.302 |  |  | 47.218.302 | 0 |
+| › 05 | Elimination des farines et des coproduits animaux |  |  |  | 99.000.000 | 99.000.000 |  |
+| › 06 | Mise en oeuvre de la politique de sécurité et de qualité sanitaires de l’alimentation | 238.684.612 | 15.596.127 | 950.000 |  | 255.230.739 | 42.000 |
 | › 07 | Mise en oeuvre des politiques pour le compte du ministère de l’environnement et du développement durable |  |  |  |  |  |  |
 | Totaux |  | 238.684.612 | 164.409.228 | 1.860.000 | 133.358.772 | 538.312.612 | 35.782.000 |
 <!-- /tableau -->
@@ -2034,18 +2018,12 @@ Autorisations d’engagement
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2005 | Prévisions de fonds de concours 2005 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Prévention et gestion des risques |  |  |  |  |  |  |
-|  | inhérents à la production végétale |  | 11.281.600 | 850.000 | 3.500.000 | 15.631.600 |  |
-| › 02 | Lutte contre les maladies animales et |  |  |  |  |  |  |
-|  | protection des animaux |  | 121.789.669 | 30.000 | 43.743.608 | 165.563.277 |  |
-| › 03 | Prévention et gestion des risques sanitaires liés aux denrées |  |  |  |  |  |  |
-|  | alimentaires |  | 14.208.955 |  | 8.932.926 | 23.141.881 |  |
-| › 04 | Acquisition et mobilisation des moyens scientifiques et techniques pour |  |  |  |  |  |  |
-|  | maîtriser les risques sanitaires |  | 50.874.623 |  | 26.000 | 50.900.623 |  |
-| › 05 | Elimination des farines et des |  |  |  |  |  |  |
-|  | coproduits animaux |  |  |  | 85.828.000 | 85.828.000 |  |
-| › 06 | Mise en oeuvre de la politique de sécurité et de qualité sanitaires de |  |  |  |  |  |  |
-|  | l’alimentation | 218.167.264 | 12.399.511 | 700.000 |  | 231.266.775 |  |
+| 01 | Prévention et gestion des risques inhérents à la production végétale |  | 11.281.600 | 850.000 | 3.500.000 | 15.631.600 |  |
+| › 02 | Lutte contre les maladies animales et protection des animaux |  | 121.789.669 | 30.000 | 43.743.608 | 165.563.277 |  |
+| › 03 | Prévention et gestion des risques sanitaires liés aux denrées alimentaires |  | 14.208.955 |  | 8.932.926 | 23.141.881 |  |
+| › 04 | Acquisition et mobilisation des moyens scientifiques et techniques pour maîtriser les risques sanitaires |  | 50.874.623 |  | 26.000 | 50.900.623 |  |
+| › 05 | Elimination des farines et des coproduits animaux |  |  |  | 85.828.000 | 85.828.000 |  |
+| › 06 | Mise en oeuvre de la politique de sécurité et de qualité sanitaires de l’alimentation | 218.167.264 | 12.399.511 | 700.000 |  | 231.266.775 |  |
 | › 07 | Mise en oeuvre des politiques pour le compte du ministère de l’environnement et du développement durable |  |  |  |  |  |  |
 | Totaux |  | 218.167.264 | 210.554.358 | 1.580.000 | 142.030.534 | 572.332.156 |  |
 <!-- /tableau -->
@@ -2057,18 +2035,12 @@ Crédits de paiement
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2005 | Prévisions de fonds de concours 2005 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Prévention et gestion des risques |  |  |  |  |  |  |
-|  | inhérents à la production végétale |  | 11.281.600 | 996.000 | 3.500.000 | 15.777.600 |  |
-| › 02 | Lutte contre les maladies animales et |  |  |  |  |  |  |
-|  | protection des animaux |  | 68.467.147 | 30.000 | 35.609.261 | 104.106.408 |  |
-| › 03 | Prévention et gestion des risques sanitaires liés aux denrées |  |  |  |  |  |  |
-|  | alimentaires |  | 10.785.979 |  | 6.565.748 | 17.351.727 |  |
-| › 04 | Acquisition et mobilisation des moyens scientifiques et techniques pour |  |  |  |  |  |  |
-|  | maîtriser les risques sanitaires |  | 48.717.646 |  | 26.000 | 48.743.646 |  |
-| › 05 | Elimination des farines et des |  |  |  |  |  |  |
-|  | coproduits animaux |  |  |  | 85.828.000 | 85.828.000 |  |
-| › 06 | Mise en oeuvre de la politique de sécurité et de qualité sanitaires de |  |  |  |  |  |  |
-|  | l’alimentation | 218.167.264 | 12.399.511 | 700.000 |  | 231.266.775 |  |
+| 01 | Prévention et gestion des risques inhérents à la production végétale |  | 11.281.600 | 996.000 | 3.500.000 | 15.777.600 |  |
+| › 02 | Lutte contre les maladies animales et protection des animaux |  | 68.467.147 | 30.000 | 35.609.261 | 104.106.408 |  |
+| › 03 | Prévention et gestion des risques sanitaires liés aux denrées alimentaires |  | 10.785.979 |  | 6.565.748 | 17.351.727 |  |
+| › 04 | Acquisition et mobilisation des moyens scientifiques et techniques pour maîtriser les risques sanitaires |  | 48.717.646 |  | 26.000 | 48.743.646 |  |
+| › 05 | Elimination des farines et des coproduits animaux |  |  |  | 85.828.000 | 85.828.000 |  |
+| › 06 | Mise en oeuvre de la politique de sécurité et de qualité sanitaires de l’alimentation | 218.167.264 | 12.399.511 | 700.000 |  | 231.266.775 |  |
 | › 07 | Mise en oeuvre des politiques pour le compte du ministère de l’environnement et du développement durable |  |  |  |  |  |  |
 | Totaux |  | 218.167.264 | 151.651.883 | 1.726.000 | 131.529.009 | 503.074.156 |  |
 <!-- /tableau -->

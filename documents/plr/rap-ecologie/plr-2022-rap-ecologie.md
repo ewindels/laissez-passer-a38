@@ -19292,7 +19292,7 @@ La production de biométhane injecté dans un réseau de gaz naturel a fortement
 | › 14.03 – Autres dispositifs de lutte contre la précarité énergétique 6 570 362 86 602 227 |  |  |  | 6 570 362 86 602 227 | 6 570 362 |
 | 15 – Frais divers 117 455 114 67 732 60 444 978 |  |  |  | 117 455 114 60 512 710 | 117 455 114 |
 | › 15.01 – Frais financiers et de gestion des contrats 117 039 218 60 096 814 |  |  |  | 117 039 218 60 096 814 | 117 039 218 |
-| › 15.02 – Frais d'intermédiation 415 896 67 732 348 164 |  |  |  | 415 896 415 896 | 415 896 |
+| › 15.02 – Frais d'intermédiation 415 896 67 732 348 164 | Prévision LFI 2022 |  |  | 415 896 415 896 | 415 896 |
 | › 15.03 – Compléments de prix liés à l'accès régulé à l'électricité nucléaire historique | Prévision LFI 2022 |  |  | 0 | 0 |
 | + | Consommation 2022 |  |  | 0 |  |
 | 17 – Mesures exceptionnelles de protection des consommateurs 281 595 4 620 371 498 |  |  |  | 0 4 620 653 093 | 0 |
@@ -19371,16 +19371,16 @@ La production de biométhane injecté dans un réseau de gaz naturel a fortement
 | + | Consommation 2021 |  | 1 851 595 149 |  | 1 851 595 149 |
 | › 09.02 – Eolien en mer | Prévision LFI 2021 |  |  | 0 | 0 |
 | + | Consommation 2021 |  |  |  | 0 |
-| › 09.03 – Solaire photovoltaïque 2 901 341 881 2 901 341 881 |  |  |  | 2 901 341 881 | 2 901 341 881 2 901 341 881 |
-| › 09.04 – Bio-énergies 712 560 630 712 560 630 |  |  |  | 712 560 630 | 712 560 630 712 560 630 |
-| › 09.05 – Autres énergies 307 118 058 307 118 058 |  |  |  | 307 118 058 | 307 118 058 307 118 058 |
+| › 09.03 – Solaire photovoltaïque 2 901 341 881 2 901 341 881 | Prévision LFI 2021 |  |  | 2 901 341 881 | 2 901 341 881 2 901 341 881 |
+| › 09.04 – Bio-énergies 712 560 630 712 560 630 | Prévision LFI 2021 |  |  | 712 560 630 | 712 560 630 712 560 630 |
+| › 09.05 – Autres énergies 307 118 058 307 118 058 | Prévision LFI 2021 |  |  | 307 118 058 | 307 118 058 307 118 058 |
 | 10 – Soutien à l'injection de biométhane 543 798 600 496 021 461 |  |  |  | 543 798 600 | 543 798 600 496 021 461 |
 | › 10.01 – Soutien à l'injection de biométhane 543 798 600 496 021 461 |  |  |  | 543 798 600 | 543 798 600 496 021 461 |
 | 11 – Soutien dans les zones non interconnectées au réseau métropolitain 2 136 740 633 2 137 874 038 |  |  |  | 2 136 740 633 | 2 136 740 633 2 137 874 038 |
 | › 11.01 – Soutien à la transition énergétique dans les ZNI 678 562 304 628 219 606 |  |  |  | 678 562 304 | 678 562 304 628 219 606 |
 | › 11.02 – Mécanismes de solidarité avec les ZNI 1 458 178 329 1 509 654 432 |  |  |  | 1 458 178 329 | 1 458 178 329 1 509 654 432 |
 | 12 – Soutien à la cogénération au gaz naturel et autres moyens thermiques 677 625 077 677 625 077 |  |  |  | 677 625 077 | 677 625 077 677 625 077 |
-| › 12.01 – Soutien à la cogénération au gaz naturel et autres moyens 677 625 077 thermiques 677 625 077 |  |  |  | 677 625 077 | 677 625 077 677 625 077 |
+| › 12.01 – Soutien à la cogénération au gaz naturel et autres moyens 677 625 077 thermiques 677 625 077 | Prévision LFI 2021 |  |  | 677 625 077 | 677 625 077 677 625 077 |
 | 13 – Soutien aux effacements de consommation 6 000 000 |  |  |  | 6 000 000 | 6 000 000 0 |
 | › 13.01 – Soutien aux effacements 6 000 000 |  |  |  | 6 000 000 | 6 000 000 0 |
 | 14 – Dispositions sociales pour les consommateurs en situation de précarité 28 335 124 énergétique 21 901 632 |  |  |  | 28 335 124 | 28 335 124 21 901 632 |
@@ -19389,7 +19389,7 @@ La production de biométhane injecté dans un réseau de gaz naturel a fortement
 | › 14.03 – Autres dispositifs de lutte contre la précarité énergétique 3 962 075 789 676 |  |  |  | 3 962 075 | 3 962 075 789 676 |
 | 15 – Frais divers 72 419 229 154 712 43 182 792 |  |  |  | 72 419 229 | 72 419 229 43 337 504 |
 | › 15.01 – Frais financiers et de gestion des contrats 71 683 257 42 601 532 |  |  |  | 71 683 257 | 71 683 257 42 601 532 |
-| › 15.02 – Frais d'intermédiation 735 972 154 712 581 260 |  |  |  | 735 972 | 735 972 735 972 |
+| › 15.02 – Frais d'intermédiation 735 972 154 712 581 260 | Prévision LFI 2021 |  |  | 735 972 | 735 972 735 972 |
 | › 15.03 – Compléments de prix liés à l'accès régulé à l'électricité nucléaire historique | Prévision LFI 2021 |  |  | 0 | 0 |
 | + | Consommation 2021 |  |  |  | 0 |
 | 17 – Mesures exceptionnelles de protection des consommateurs | Prévision LFI 2021 |  |  | 0 | 0 |

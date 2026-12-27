@@ -358,9 +358,9 @@ RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 | + | Consommation | 24 377 467 | 21 183 306 | 24 771 032 | 21 981 600 |
 | › 04 – Rénovation urbaine et amélioration du cadre de vie | Prévision LFI y.c. FDC et ADP | 2 063 000 | 25 000 | 4 263 000 | 2 936 503 |
 | + | Consommation | -1 636 597 170 | -466 341 | 8 124 000 | 2 769 337 |
-| 337 – Conduite et pilotage des politiques de l’égalité des territoires, du logement et de la ville |  | 816 131 016 | 804 087 341 | 816 131 016 | 804 087 341 |
-| › 01 – Personnels oeuvrant pour les politiques de l'urbanisme, de l'aménagement, du logement et de l'habitat |  | 701 605 071 | 689 341 454 | 701 605 071 | 689 341 454 |
-| › 02 – Personnels oeuvrant au soutien du programme Conduite et pilotage de l'égalité des territoires, du logement et de la ville |  | 114 525 945 | 114 745 887 | 114 525 945 | 114 745 887 |
+| 337 – Conduite et pilotage des politiques de l’égalité des territoires, du logement et de la ville | Prévision LFI y.c. FDC et ADP | 816 131 016 | 804 087 341 | 816 131 016 | 804 087 341 |
+| › 01 – Personnels oeuvrant pour les politiques de l'urbanisme, de l'aménagement, du logement et de l'habitat | Prévision LFI y.c. FDC et ADP | 701 605 071 | 689 341 454 | 701 605 071 | 689 341 454 |
+| › 02 – Personnels oeuvrant au soutien du programme Conduite et pilotage de l'égalité des territoires, du logement et de la ville | Prévision LFI y.c. FDC et ADP | 114 525 945 | 114 745 887 | 114 525 945 | 114 745 887 |
 <!-- /tableau -->
 
 <!-- p. 15 -->
@@ -403,7 +403,7 @@ RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 | + | Consommation | 38 334 660 | 33 236 400 | 38 503 568 | 34 119 850 |
 | Titre 6. Dépenses d’intervention | Prévision LFI y.c. FDC et ADP | 463 901 941 | 450 155 918 | 463 984 239 | 440 867 819 |
 | + | Consommation | -1 212 309 039 | 400 292 024 | 432 059 752 | 403 594 307 |
-| 337 / Conduite et pilotage des politiques de l’égalité des territoires, du logement et de la ville |  | 816 131 016 | 804 087 341 | 816 131 016 | 804 087 341 |
+| 337 / Conduite et pilotage des politiques de l’égalité des territoires, du logement et de la ville | Prévision LFI y.c. FDC et ADP | 816 131 016 | 804 087 341 | 816 131 016 | 804 087 341 |
 | Total des crédits prévus |  | 8 084 933 111 | 8 314 606 304 | 8 019 906 409 | 8 303 246 705 |
 | Total des crédits consommés dont : |  | 5 949 285 532 | 7 567 470 051 | 7 617 971 632 | 7 614 942 248 |
 | Titre 2. Dépenses de personnel | Prévision LFI y.c. FDC et ADP | 816 130 016 | 825 644 378 | 816 130 016 | 825 644 378 |
@@ -5437,8 +5437,8 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX, PRISES EN CHARGE PAR L'ÉTAT 
 
 | Numéro et intitulé de l’action / sous-action |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 – Actions territorialisées et |  |  | 332 610 327 | 332 610 327 |  | 332 610 327 | 332 610 327 |
-| Dispositifs spécifiques de la politique de la ville |  |  | 300 467 037 | 300 467 037 |  | 300 608 142 | 300 608 142 |
+| 01 – Actions territorialisées et Dispositifs spécifiques de la politique de la ville | Prévision LFI |  | 332 610 327 | 332 610 327 |  | 332 610 327 | 332 610 327 |
+| + | Consommation |  | 300 467 037 | 300 467 037 |  | 300 608 142 | 300 608 142 |
 | 02 – Revitalisation économique et emploi | Prévision LFI |  | 130 727 591 | 130 727 591 |  | 118 500 364 | 118 500 364 |
 | + | Consommation |  | 113 688 045 | 113 688 045 |  | 113 698 701 | 113 698 701 |
 | 03 – Stratégie, ressources et évaluation | Prévision LFI | 21 557 037 | 20 546 081 | 42 103 118 | 21 557 037 | 20 573 706 | 42 130 743 |

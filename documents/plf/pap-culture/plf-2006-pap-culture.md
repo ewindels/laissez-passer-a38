@@ -230,17 +230,14 @@ Autorisations d’engagement
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Patrimoine monumental et |  |  |  |  |  |  |
-|  | archéologique | 17.709.290 | 29.585.821 | 113.358.904 | 126.927.383 | 287.581.398 | 36.509.700 |
+| 01 | Patrimoine monumental et archéologique | 17.709.290 | 29.585.821 | 113.358.904 | 126.927.383 | 287.581.398 | 36.509.700 |
 | 02 | Architecture | 586.918 | 14.265.989 | 2.740.207 | 12.660.214 | 30.253.328 |  |
 | 03 | Patrimoine des musées de France | 54.263.200 | 316.682.605 | 7.323.000 | 24.648.951 | 402.917.756 | 820.000 |
-| 04 | Patrimoine archivistique et célébrations |  |  |  |  |  |  |
-|  | nationales | 23.870.960 | 5.618.111 | 64.393.000 | 6.643.056 | 100.525.127 | 2.372.050 |
+| 04 | Patrimoine archivistique et célébrations nationales | 23.870.960 | 5.618.111 | 64.393.000 | 6.643.056 | 100.525.127 | 2.372.050 |
 | 05 | Patrimoine écrit et documentaire | 80.515.839 | 121.663.475 | 3.300.000 | 2.741.862 | 208.221.176 |  |
 | 06 | Patrimoine cinématographique |  | 13.158.000 | 5.275.000 | 7.626.308 | 26.059.308 |  |
 | 07 | Patrimoine linguistique | 1.138.673 | 0 |  | 2.276.888 | 3.415.561 | 10.000 |
-| 08 | Acquisition et enrichissement des |  |  |  |  |  |  |
-|  | collections publiques | 122.654 |  | 14.496.635 | 8.570.863 | 23.190.152 |  |
+| 08 | Acquisition et enrichissement des collections publiques | 122.654 |  | 14.496.635 | 8.570.863 | 23.190.152 |  |
 | Totaux |  | 178.207.534 | 500.974.001 | 210.886.746 | 192.095.525 | 1.082.163.806 | 39.711.750 |
 <!-- /tableau -->
 
@@ -251,17 +248,14 @@ Crédits de paiement
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Patrimoine monumental et |  |  |  |  |  |  |
-|  | archéologique | 17.709.290 | 29.531.921 | 88.065.749 | 127.608.394 | 262.915.354 | 24.209.700 |
+| 01 | Patrimoine monumental et archéologique | 17.709.290 | 29.531.921 | 88.065.749 | 127.608.394 | 262.915.354 | 24.209.700 |
 | 02 | Architecture | 586.918 | 14.235.329 | 3.378.874 | 12.349.842 | 30.550.963 |  |
 | 03 | Patrimoine des musées de France | 54.263.200 | 283.118.880 | 5.858.281 | 27.829.159 | 371.069.520 | 820.000 |
-| 04 | Patrimoine archivistique et célébrations |  |  |  |  |  |  |
-|  | nationales | 23.870.960 | 5.618.111 | 22.446.699 | 6.691.841 | 58.627.611 | 2.372.050 |
+| 04 | Patrimoine archivistique et célébrations nationales | 23.870.960 | 5.618.111 | 22.446.699 | 6.691.841 | 58.627.611 | 2.372.050 |
 | 05 | Patrimoine écrit et documentaire | 80.515.839 | 115.163.475 | 0 | 2.741.862 | 198.421.176 |  |
 | 06 | Patrimoine cinématographique |  | 13.158.000 | 7.225.663 | 7.626.308 | 28.009.971 |  |
 | 07 | Patrimoine linguistique | 1.138.673 | 0 |  | 2.276.888 | 3.415.561 | 10.000 |
-| 08 | Acquisition et enrichissement des |  |  |  |  |  |  |
-|  | collections publiques | 122.654 |  | 14.496.635 | 8.570.863 | 23.190.152 |  |
+| 08 | Acquisition et enrichissement des collections publiques | 122.654 |  | 14.496.635 | 8.570.863 | 23.190.152 |  |
 | Totaux |  | 178.207.534 | 460.825.716 | 141.471.901 | 195.695.157 | 976.200.308 | 27.411.750 |
 <!-- /tableau -->
 
@@ -2856,14 +2850,10 @@ Autorisations d’engagement
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Soutien à la création, à la production et |  |  |  |  |  |  |
-|  | à la diffusion du spectacle vivant | 7.182.795 | 279.174.463 | 8.608.000 | 304.456.180 | 599.421.438 |  |
-| › 02 | Soutien à la création, à la production et |  |  |  |  |  |  |
-|  | à la diffusion des arts plastiques | 28.221.347 | 11.368.544 | 11.388.116 | 52.607.614 | 103.585.621 | 1.520.000 |
-| › 03 | Soutien à la création, à la production, à la diffusion et à la valorisation du livre |  |  |  |  |  |  |
-|  | et de la lecture | 13.030.083 | 6.766.762 |  | 173.923.417 | 193.720.262 |  |
-| › 04 | Économie des professions et des |  |  |  |  |  |  |
-|  | industries culturelles |  | 1.927.847 |  | 40.642.717 | 42.570.564 |  |
+| 01 | Soutien à la création, à la production et à la diffusion du spectacle vivant | 7.182.795 | 279.174.463 | 8.608.000 | 304.456.180 | 599.421.438 |  |
+| › 02 | Soutien à la création, à la production et à la diffusion des arts plastiques | 28.221.347 | 11.368.544 | 11.388.116 | 52.607.614 | 103.585.621 | 1.520.000 |
+| › 03 | Soutien à la création, à la production, à la diffusion et à la valorisation du livre et de la lecture | 13.030.083 | 6.766.762 |  | 173.923.417 | 193.720.262 |  |
+| › 04 | Économie des professions et des industries culturelles |  | 1.927.847 |  | 40.642.717 | 42.570.564 |  |
 | Totaux |  | 48.434.225 | 299.237.616 | 19.996.116 | 571.629.928 | 939.297.885 | 1.520.000 |
 <!-- /tableau -->
 
@@ -2874,14 +2864,10 @@ Crédits de paiement
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Soutien à la création, à la production et |  |  |  |  |  |  |
-|  | à la diffusion du spectacle vivant | 7.182.795 | 280.851.963 | 6.158.146 | 314.553.213 | 608.746.117 |  |
-| › 02 | Soutien à la création, à la production et |  |  |  |  |  |  |
-|  | à la diffusion des arts plastiques | 28.221.347 | 11.530.694 | 13.423.366 | 50.779.633 | 103.955.040 | 1.520.000 |
-| › 03 | Soutien à la création, à la production, à la diffusion et à la valorisation du livre |  |  |  |  |  |  |
-|  | et de la lecture | 13.030.083 | 6.766.762 |  | 174.381.216 | 194.178.061 |  |
-| › 04 | Économie des professions et des |  |  |  |  |  |  |
-|  | industries culturelles |  | 1.927.847 |  | 40.692.906 | 42.620.753 |  |
+| 01 | Soutien à la création, à la production et à la diffusion du spectacle vivant | 7.182.795 | 280.851.963 | 6.158.146 | 314.553.213 | 608.746.117 |  |
+| › 02 | Soutien à la création, à la production et à la diffusion des arts plastiques | 28.221.347 | 11.530.694 | 13.423.366 | 50.779.633 | 103.955.040 | 1.520.000 |
+| › 03 | Soutien à la création, à la production, à la diffusion et à la valorisation du livre et de la lecture | 13.030.083 | 6.766.762 |  | 174.381.216 | 194.178.061 |  |
+| › 04 | Économie des professions et des industries culturelles |  | 1.927.847 |  | 40.692.906 | 42.620.753 |  |
 | Totaux |  | 48.434.225 | 301.077.266 | 19.581.512 | 580.406.968 | 949.499.971 | 1.520.000 |
 <!-- /tableau -->
 
@@ -2898,14 +2884,10 @@ Autorisations d’engagement
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2005 | Prévisions de fonds de concours 2005 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Soutien à la création, à la production et |  |  |  |  |  |  |
-|  | à la diffusion du spectacle vivant | 8.530.007 | 270.911.226 | 9.155.000 | 309.111.902 | 597.708.135 |  |
-| › 02 | Soutien à la création, à la production et |  |  |  |  |  |  |
-|  | à la diffusion des arts plastiques | 25.568.674 | 8.134.626 | 13.735.861 | 58.722.098 | 106.161.259 |  |
-| › 03 | Soutien à la création, à la production, à la diffusion et à la valorisation du livre |  |  |  |  |  |  |
-|  | et de la lecture | 11.073.845 | 6.744.455 |  | 176.625.568 | 194.443.868 |  |
-| › 04 | Économie des professions et des |  |  |  |  |  |  |
-|  | industries culturelles | 5.153.253 | 2.990.875 |  | 40.412.389 | 48.556.517 |  |
+| 01 | Soutien à la création, à la production et à la diffusion du spectacle vivant | 8.530.007 | 270.911.226 | 9.155.000 | 309.111.902 | 597.708.135 |  |
+| › 02 | Soutien à la création, à la production et à la diffusion des arts plastiques | 25.568.674 | 8.134.626 | 13.735.861 | 58.722.098 | 106.161.259 |  |
+| › 03 | Soutien à la création, à la production, à la diffusion et à la valorisation du livre et de la lecture | 11.073.845 | 6.744.455 |  | 176.625.568 | 194.443.868 |  |
+| › 04 | Économie des professions et des industries culturelles | 5.153.253 | 2.990.875 |  | 40.412.389 | 48.556.517 |  |
 | Totaux |  | 50.325.779 | 288.781.182 | 22.890.861 | 584.871.957 | 946.869.779 |  |
 <!-- /tableau -->
 
@@ -2916,14 +2898,10 @@ Crédits de paiement
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2005 | Prévisions de fonds de concours 2005 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Soutien à la création, à la production et |  |  |  |  |  |  |
-|  | à la diffusion du spectacle vivant | 8.530.007 | 276.155.226 | 9.390.685 | 303.677.497 | 597.753.415 |  |
-| › 02 | Soutien à la création, à la production et |  |  |  |  |  |  |
-|  | à la diffusion des arts plastiques | 25.568.674 | 8.158.626 | 10.135.861 | 56.029.805 | 99.892.966 |  |
-| › 03 | Soutien à la création, à la production, à la diffusion et à la valorisation du livre |  |  |  |  |  |  |
-|  | et de la lecture | 11.073.845 | 6.744.455 |  | 176.326.420 | 194.144.720 |  |
-| › 04 | Économie des professions et des |  |  |  |  |  |  |
-|  | industries culturelles | 5.153.253 | 2.990.875 |  | 40.399.712 | 48.543.840 |  |
+| 01 | Soutien à la création, à la production et à la diffusion du spectacle vivant | 8.530.007 | 276.155.226 | 9.390.685 | 303.677.497 | 597.753.415 |  |
+| › 02 | Soutien à la création, à la production et à la diffusion des arts plastiques | 25.568.674 | 8.158.626 | 10.135.861 | 56.029.805 | 99.892.966 |  |
+| › 03 | Soutien à la création, à la production, à la diffusion et à la valorisation du livre et de la lecture | 11.073.845 | 6.744.455 |  | 176.326.420 | 194.144.720 |  |
+| › 04 | Économie des professions et des industries culturelles | 5.153.253 | 2.990.875 |  | 40.399.712 | 48.543.840 |  |
 | Totaux |  | 50.325.779 | 294.049.182 | 19.526.546 | 576.433.434 | 940.334.941 |  |
 <!-- /tableau -->
 
@@ -5164,18 +5142,13 @@ Autorisations d’engagement
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Soutien aux établissements d’enseignement supérieur et insertion |  |  |  |  |  |  |
-|  | professionnelle | 121.912.705 | 129.079.320 | 13.697.265 | 67.139.603 | 331.828.893 |  |
+| 01 | Soutien aux établissements d’enseignement supérieur et insertion professionnelle | 121.912.705 | 129.079.320 | 13.697.265 | 67.139.603 | 331.828.893 |  |
 | › 02 | Soutien à l’éducation artistique | 2.321.066 | 650.000 |  | 28.371.834 | 31.342.900 |  |
-| › 03 | Soutien aux établissements |  |  |  |  |  |  |
-|  | d’enseignement spécialisé | 604.811 |  |  | 34.442.315 | 35.047.126 |  |
-| › 04 | Actions spécifiques en faveur des |  |  |  |  |  |  |
-|  | publics | 244.519 |  | 5.100.000 | 22.274.393 | 27.618.912 |  |
-| › 05 | Actions spécifiques en faveur de |  |  |  |  |  |  |
-|  | l’aménagement du territoire |  |  |  | 34.198.084 | 34.198.084 |  |
+| › 03 | Soutien aux établissements d’enseignement spécialisé | 604.811 |  |  | 34.442.315 | 35.047.126 |  |
+| › 04 | Actions spécifiques en faveur des publics | 244.519 |  | 5.100.000 | 22.274.393 | 27.618.912 |  |
+| › 05 | Actions spécifiques en faveur de l’aménagement du territoire |  |  |  | 34.198.084 | 34.198.084 |  |
 | › 06 | Action culturelle internationale | 943.937 | 70.000 |  | 18.910.478 | 19.924.415 |  |
-| › 07 | Fonctions soutien communes aux trois |  |  |  |  |  |  |
-|  | programmes | 290.133.165 | 77.632.361 | 7.879.764 | 9.310.235 | 384.955.525 | 587.645 |
+| › 07 | Fonctions soutien communes aux trois programmes | 290.133.165 | 77.632.361 | 7.879.764 | 9.310.235 | 384.955.525 | 587.645 |
 | Totaux |  | 416.160.203 | 207.431.681 | 26.677.029 | 214.646.942 | 864.915.855 | 587.645 |
 <!-- /tableau -->
 
@@ -5186,18 +5159,13 @@ Crédits de paiement
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Soutien aux établissements d’enseignement supérieur et insertion |  |  |  |  |  |  |
-|  | professionnelle | 121.912.705 | 130.543.264 | 19.439.995 | 66.775.723 | 338.671.687 | 762.245 |
+| 01 | Soutien aux établissements d’enseignement supérieur et insertion professionnelle | 121.912.705 | 130.543.264 | 19.439.995 | 66.775.723 | 338.671.687 | 762.245 |
 | › 02 | Soutien à l’éducation artistique | 2.321.066 | 650.000 |  | 28.371.834 | 31.342.900 |  |
-| › 03 | Soutien aux établissements |  |  |  |  |  |  |
-|  | d’enseignement spécialisé | 604.811 |  |  | 34.091.893 | 34.696.704 |  |
-| › 04 | Actions spécifiques en faveur des |  |  |  |  |  |  |
-|  | publics | 244.519 |  | 2.234.703 | 21.300.893 | 23.780.115 |  |
-| › 05 | Actions spécifiques en faveur de |  |  |  |  |  |  |
-|  | l’aménagement du territoire |  |  |  | 37.816.484 | 37.816.484 |  |
+| › 03 | Soutien aux établissements d’enseignement spécialisé | 604.811 |  |  | 34.091.893 | 34.696.704 |  |
+| › 04 | Actions spécifiques en faveur des publics | 244.519 |  | 2.234.703 | 21.300.893 | 23.780.115 |  |
+| › 05 | Actions spécifiques en faveur de l’aménagement du territoire |  |  |  | 37.816.484 | 37.816.484 |  |
 | › 06 | Action culturelle internationale | 943.937 | 70.000 |  | 18.910.478 | 19.924.415 |  |
-| › 07 | Fonctions soutien communes aux trois |  |  |  |  |  |  |
-|  | programmes | 290.133.165 | 77.632.361 | 11.205.553 | 11.827.545 | 390.798.624 | 587.645 |
+| › 07 | Fonctions soutien communes aux trois programmes | 290.133.165 | 77.632.361 | 11.205.553 | 11.827.545 | 390.798.624 | 587.645 |
 | Totaux |  | 416.160.203 | 208.895.625 | 32.880.251 | 219.094.850 | 877.030.929 | 1.349.890 |
 <!-- /tableau -->
 

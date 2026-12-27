@@ -258,19 +258,15 @@ Autorisations d’engagement
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Politique de l’énergie et des matières |  |  |  |  |  |  |
-|  | premières | 16.257.971 | 24.868.400 |  | 28.907.250 | 70.033.621 |  |
+| 01 | Politique de l’énergie et des matières premières | 16.257.971 | 24.868.400 |  | 28.907.250 | 70.033.621 |  |
 | › 02 | Développement des PME, du commerce de l’artisanat et des |  |  |  |  |  |  |
 |  | , professions libérales | 14.136.879 |  |  | 277.156.000 | 291.292.879 |  |
-| › 03 | Environnement et compétitivité des |  |  |  |  |  |  |
-|  | entreprises industrielles | 28.529.362 | 55.173.637 |  | 72.269.328 | 155.972.327 |  |
+| › 03 | Environnement et compétitivité des entreprises industrielles | 28.529.362 | 55.173.637 |  | 72.269.328 | 155.972.327 |  |
 | › 04 | Développement des télécommunications des postes et de |  |  |  |  |  |  |
 |  | , la société de l’information |  | 32.870.000 |  | 181.585.623 | 214.455.623 |  |
 | › 05 | Offre de formation aux entreprises | 70.163.078 | 89.250.606 |  | 2.380.030 | 161.793.714 | 10.100.000 |
-| › 06 | Accompagnement des mutations |  |  |  |  |  |  |
-|  | industrielles |  |  |  | 31.650.000 | 31.650.000 | 700.000 |
-| › 07 | Développement international de |  |  |  |  |  |  |
-|  | l’économie française | 133.322.890 | 93.675.894 | 1.500.000 | 14.415.581 | 242.914.365 | 1.980.000 |
+| › 06 | Accompagnement des mutations industrielles |  |  |  | 31.650.000 | 31.650.000 | 700.000 |
+| › 07 | Développement international de l’économie française | 133.322.890 | 93.675.894 | 1.500.000 | 14.415.581 | 242.914.365 | 1.980.000 |
 | Totaux |  | 262.410.180 | 295.838.537 | 1.500.000 | 608.363.812 | 1.168.112.529 | 12.780.000 |
 <!-- /tableau -->
 
@@ -281,19 +277,15 @@ Crédits de paiement
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Politique de l’énergie et des matières |  |  |  |  |  |  |
-|  | premières | 16.257.971 | 22.982.400 |  | 30.444.750 | 69.685.121 |  |
+| 01 | Politique de l’énergie et des matières premières | 16.257.971 | 22.982.400 |  | 30.444.750 | 69.685.121 |  |
 | › 02 | Développement des PME, du commerce de l’artisanat et des |  |  |  |  |  |  |
 |  | , professions libérales | 14.136.879 |  |  | 277.156.000 | 291.292.879 |  |
-| › 03 | Environnement et compétitivité des |  |  |  |  |  |  |
-|  | entreprises industrielles | 28.529.362 | 55.013.637 |  | 65.079.328 | 148.622.327 |  |
+| › 03 | Environnement et compétitivité des entreprises industrielles | 28.529.362 | 55.013.637 |  | 65.079.328 | 148.622.327 |  |
 | › 04 | Développement des télécommunications des postes et de |  |  |  |  |  |  |
 |  | , la société de l’information |  | 32.570.000 |  | 181.585.623 | 214.155.623 |  |
 | › 05 | Offre de formation aux entreprises | 70.163.078 | 89.000.606 |  | 2.380.030 | 161.543.714 | 10.100.000 |
-| › 06 | Accompagnement des mutations |  |  |  |  |  |  |
-|  | industrielles |  |  |  | 34.440.000 | 34.440.000 | 700.000 |
-| › 07 | Développement international de |  |  |  |  |  |  |
-|  | l’économie française | 133.322.890 | 93.675.894 | 1.500.000 | 14.415.581 | 242.914.365 | 1.980.000 |
+| › 06 | Accompagnement des mutations industrielles |  |  |  | 34.440.000 | 34.440.000 | 700.000 |
+| › 07 | Développement international de l’économie française | 133.322.890 | 93.675.894 | 1.500.000 | 14.415.581 | 242.914.365 | 1.980.000 |
 | Totaux |  | 262.410.180 | 293.242.537 | 1.500.000 | 605.501.312 | 1.162.654.029 | 12.780.000 |
 <!-- /tableau -->
 
@@ -310,19 +302,15 @@ Autorisations d’engagement
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2005 | Prévisions de fonds de concours 2005 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Politique de l’énergie et des matières |  |  |  |  |  |  |
-|  | premières | 13.634.293 | 21.215.850 |  | 59.822.000 | 94.672.143 |  |
+| 01 | Politique de l’énergie et des matières premières | 13.634.293 | 21.215.850 |  | 59.822.000 | 94.672.143 |  |
 | › 02 | Développement des PME, du commerce de l’artisanat et des |  |  |  |  |  |  |
 |  | , professions libérales | 12.096.687 |  |  | 270.965.209 | 283.061.896 |  |
-| › 03 | Environnement et compétitivité des |  |  |  |  |  |  |
-|  | entreprises industrielles | 23.986.313 | 53.623.797 |  | 66.136.815 | 143.746.925 |  |
+| › 03 | Environnement et compétitivité des entreprises industrielles | 23.986.313 | 53.623.797 |  | 66.136.815 | 143.746.925 |  |
 | › 04 | Développement des télécommunications des postes et de |  |  |  |  |  |  |
 |  | , la société de l’information | 198.111 | 27.814.898 |  | 185.859.218 | 213.872.227 |  |
 | › 05 | Offre de formation aux entreprises | 58.535.252 | 87.219.606 |  | 2.336.030 | 148.090.888 |  |
-| › 06 | Accompagnement des mutations |  |  |  |  |  |  |
-|  | industrielles |  |  |  | 28.500.000 | 28.500.000 |  |
-| › 07 | Développement international de |  |  |  |  |  |  |
-|  | l’économie française | 128.370.452 | 113.304.909 | 1.500.000 | 9.582.869 | 252.758.230 |  |
+| › 06 | Accompagnement des mutations industrielles |  |  |  | 28.500.000 | 28.500.000 |  |
+| › 07 | Développement international de l’économie française | 128.370.452 | 113.304.909 | 1.500.000 | 9.582.869 | 252.758.230 |  |
 | Totaux |  | 236.821.108 | 303.179.060 | 1.500.000 | 623.202.141 | 1.164.702.309 |  |
 <!-- /tableau -->
 
@@ -333,19 +321,15 @@ Crédits de paiement
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2005 | Prévisions de fonds de concours 2005 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Politique de l’énergie et des matières |  |  |  |  |  |  |
-|  | premières | 13.634.293 | 21.329.850 |  | 52.022.000 | 86.986.143 |  |
+| 01 | Politique de l’énergie et des matières premières | 13.634.293 | 21.329.850 |  | 52.022.000 | 86.986.143 |  |
 | › 02 | Développement des PME, du commerce de l’artisanat et des |  |  |  |  |  |  |
 |  | , professions libérales | 12.096.687 |  |  | 272.940.209 | 285.036.896 |  |
-| › 03 | Environnement et compétitivité des |  |  |  |  |  |  |
-|  | entreprises industrielles | 23.986.313 | 55.128.797 |  | 69.136.815 | 148.251.925 |  |
+| › 03 | Environnement et compétitivité des entreprises industrielles | 23.986.313 | 55.128.797 |  | 69.136.815 | 148.251.925 |  |
 | › 04 | Développement des télécommunications des postes et de |  |  |  |  |  |  |
 |  | , la société de l’information | 198.111 | 32.814.898 |  | 185.859.218 | 218.872.227 |  |
 | › 05 | Offre de formation aux entreprises | 58.535.252 | 88.719.606 |  | 2.336.030 | 149.590.888 |  |
-| › 06 | Accompagnement des mutations |  |  |  |  |  |  |
-|  | industrielles |  |  |  | 60.004.000 | 60.004.000 |  |
-| › 07 | Développement international de |  |  |  |  |  |  |
-|  | l’économie française | 128.370.452 | 113.304.909 | 1.500.000 | 7.512.869 | 250.688.230 |  |
+| › 06 | Accompagnement des mutations industrielles |  |  |  | 60.004.000 | 60.004.000 |  |
+| › 07 | Développement international de l’économie française | 128.370.452 | 113.304.909 | 1.500.000 | 7.512.869 | 250.688.230 |  |
 | Totaux |  | 236.821.108 | 311.298.060 | 1.500.000 | 649.811.141 | 1.199.430.309 |  |
 <!-- /tableau -->
 
@@ -3256,10 +3240,8 @@ Autorisations d’engagement
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Prévention des nuisances et des risques industriels |  |  |  |  |  |  |
-| › 02 | Contrôles techniques de sécurité et de |  |  |  |  |  |  |
-|  | métrologie | 48.619.835 | 3.040.000 | 50.000 |  | 51.709.835 |  |
-| › 03 | Contrôle de la sûreté nucléaire et de la |  |  |  |  |  |  |
-|  | radioprotection | 30.061.586 | 3.049.000 | 900.000 | 156.000 | 34.166.586 | 230.000 |
+| › 02 | Contrôles techniques de sécurité et de métrologie | 48.619.835 | 3.040.000 | 50.000 |  | 51.709.835 |  |
+| › 03 | Contrôle de la sûreté nucléaire et de la radioprotection | 30.061.586 | 3.049.000 | 900.000 | 156.000 | 34.166.586 | 230.000 |
 | › 04 | Développement industriel | 29.800.806 |  | 440.000 | 74.175.300 | 104.416.106 | 3.000.000 |
 | › 05 | Soutien au réseau des directions régionales de l’industrie de la |  |  |  |  |  |  |
 |  | , recherche et de l’environnement | 41.003.269 | 37.100.000 | 3.400.000 |  | 81.503.269 |  |
@@ -3274,10 +3256,8 @@ Crédits de paiement
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Prévention des nuisances et des risques industriels |  |  |  |  |  |  |
-| › 02 | Contrôles techniques de sécurité et de |  |  |  |  |  |  |
-|  | métrologie | 48.619.835 | 3.040.000 | 50.000 |  | 51.709.835 |  |
-| › 03 | Contrôle de la sûreté nucléaire et de la |  |  |  |  |  |  |
-|  | radioprotection | 30.061.586 | 3.049.000 | 900.000 | 156.000 | 34.166.586 | 230.000 |
+| › 02 | Contrôles techniques de sécurité et de métrologie | 48.619.835 | 3.040.000 | 50.000 |  | 51.709.835 |  |
+| › 03 | Contrôle de la sûreté nucléaire et de la radioprotection | 30.061.586 | 3.049.000 | 900.000 | 156.000 | 34.166.586 | 230.000 |
 | › 04 | Développement industriel | 29.800.806 |  | 440.000 | 62.797.650 | 93.038.456 | 3.000.000 |
 | › 05 | Soutien au réseau des directions régionales de l’industrie de la |  |  |  |  |  |  |
 |  | , recherche et de l’environnement | 41.003.269 | 34.490.000 | 6.240.000 |  | 81.733.269 |  |
@@ -5225,21 +5205,14 @@ Autorisations d’engagement
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Régulation concurrentielle des |  |  |  |  |  |  |
-|  | marchés | 55.088.527 |  |  |  | 55.088.527 |  |
-| › 02 | Protection économique du |  |  |  |  |  |  |
-|  | consommateur | 94.002.566 | 3.811.225 |  | 8.388.775 | 106.202.566 |  |
-| › 03 | Maîtrise et régulation des flux de |  |  |  |  |  |  |
-|  | marchandises | 339.988.962 | 30.884.553 | 2.200.000 | 374.871.682 | 747.945.197 | 2.880.000 |
-| › 04 | Protection de l’espace national et |  |  |  |  |  |  |
-|  | européen | 448.069.490 | 54.403.458 | 27.000.000 | 998.318 | 530.471.266 | 3.030.000 |
+| 01 | Régulation concurrentielle des marchés | 55.088.527 |  |  |  | 55.088.527 |  |
+| › 02 | Protection économique du consommateur | 94.002.566 | 3.811.225 |  | 8.388.775 | 106.202.566 |  |
+| › 03 | Maîtrise et régulation des flux de marchandises | 339.988.962 | 30.884.553 | 2.200.000 | 374.871.682 | 747.945.197 | 2.880.000 |
+| › 04 | Protection de l’espace national et européen | 448.069.490 | 54.403.458 | 27.000.000 | 998.318 | 530.471.266 | 3.030.000 |
 | › 05 | Sécurité du consommateur | 38.769.069 | 250.000 |  |  | 39.019.069 |  |
-| › 06 | Mise en oeuvre indépendante du droit de la concurrence (Conseil de la |  |  |  |  |  |  |
-|  | concurrence) | 8.889.178 | 2.541.027 |  |  | 11.430.205 |  |
-| › 07 | Régulation et contrôle des marchés de |  |  |  |  |  |  |
-|  | l’énergie (CRE) | 10.269.819 | 7.107.950 | 282.050 |  | 17.659.819 | 10.000 |
-| › 08 | Régulation des communications |  |  |  |  |  |  |
-|  | électroniques et des postes (ARCEP) | 13.420.852 | 8.093.454 |  |  | 21.514.306 | 15.000 |
+| › 06 | Mise en oeuvre indépendante du droit de la concurrence (Conseil de la concurrence) | 8.889.178 | 2.541.027 |  |  | 11.430.205 |  |
+| › 07 | Régulation et contrôle des marchés de l’énergie (CRE) | 10.269.819 | 7.107.950 | 282.050 |  | 17.659.819 | 10.000 |
+| › 08 | Régulation des communications électroniques et des postes (ARCEP) | 13.420.852 | 8.093.454 |  |  | 21.514.306 | 15.000 |
 | › 09 | Soutien | 240.853.995 | 100.583.660 | 3.750.000 |  | 345.187.655 | 18.778.000 |
 | Totaux |  | 1.249.352.458 | 207.675.327 | 33.232.050 | 384.258.775 | 1.874.518.610 | 24.713.000 |
 <!-- /tableau -->
@@ -5251,21 +5224,14 @@ Crédits de paiement
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Régulation concurrentielle des |  |  |  |  |  |  |
-|  | marchés | 55.088.527 |  |  |  | 55.088.527 |  |
-| › 02 | Protection économique du |  |  |  |  |  |  |
-|  | consommateur | 94.002.566 | 3.811.225 |  | 8.388.775 | 106.202.566 |  |
-| › 03 | Maîtrise et régulation des flux de |  |  |  |  |  |  |
-|  | marchandises | 339.988.962 | 30.884.553 | 4.600.000 | 374.871.682 | 750.345.197 | 2.880.000 |
-| › 04 | Protection de l’espace national et |  |  |  |  |  |  |
-|  | européen | 448.069.490 | 42.313.458 | 34.000.000 | 998.318 | 525.381.266 | 3.030.000 |
+| 01 | Régulation concurrentielle des marchés | 55.088.527 |  |  |  | 55.088.527 |  |
+| › 02 | Protection économique du consommateur | 94.002.566 | 3.811.225 |  | 8.388.775 | 106.202.566 |  |
+| › 03 | Maîtrise et régulation des flux de marchandises | 339.988.962 | 30.884.553 | 4.600.000 | 374.871.682 | 750.345.197 | 2.880.000 |
+| › 04 | Protection de l’espace national et européen | 448.069.490 | 42.313.458 | 34.000.000 | 998.318 | 525.381.266 | 3.030.000 |
 | › 05 | Sécurité du consommateur | 38.769.069 | 250.000 |  |  | 39.019.069 |  |
-| › 06 | Mise en oeuvre indépendante du droit de la concurrence (Conseil de la |  |  |  |  |  |  |
-|  | concurrence) | 8.889.178 | 2.541.027 |  |  | 11.430.205 |  |
-| › 07 | Régulation et contrôle des marchés de |  |  |  |  |  |  |
-|  | l’énergie (CRE) | 10.269.819 | 7.107.950 | 282.050 |  | 17.659.819 | 10.000 |
-| › 08 | Régulation des communications |  |  |  |  |  |  |
-|  | électroniques et des postes (ARCEP) | 13.420.852 | 7.693.454 |  |  | 21.114.306 | 15.000 |
+| › 06 | Mise en oeuvre indépendante du droit de la concurrence (Conseil de la concurrence) | 8.889.178 | 2.541.027 |  |  | 11.430.205 |  |
+| › 07 | Régulation et contrôle des marchés de l’énergie (CRE) | 10.269.819 | 7.107.950 | 282.050 |  | 17.659.819 | 10.000 |
+| › 08 | Régulation des communications électroniques et des postes (ARCEP) | 13.420.852 | 7.693.454 |  |  | 21.114.306 | 15.000 |
 | › 09 | Soutien | 240.853.995 | 87.923.660 | 6.150.000 |  | 334.927.655 | 18.778.000 |
 | Totaux |  | 1.249.352.458 | 182.525.327 | 45.032.050 | 384.258.775 | 1.861.168.610 | 24.713.000 |
 <!-- /tableau -->
@@ -7848,12 +7814,9 @@ Autorisations d’engagement
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Gestion de l’après-mines | 3.412.000 |  | 71.032.453 | 74.444.453 |  |
-| › 02 | Indemnisation liée aux sinistres de |  |  |  |  |  |
-|  | l’après-mines |  |  | 500.000 | 500.000 |  |
-| › 03 | Travaux de sécurité dans les mines et |  |  |  |  |  |
-|  | expropriations sur les sites miniers |  | 14.000.000 |  | 14.000.000 |  |
-| › 04 | Prestations à certains retraités des |  |  |  |  |  |
-|  | mines | 9.812.000 |  | 576.362.000 | 586.174.000 |  |
+| › 02 | Indemnisation liée aux sinistres de l’après-mines |  |  | 500.000 | 500.000 |  |
+| › 03 | Travaux de sécurité dans les mines et expropriations sur les sites miniers |  | 14.000.000 |  | 14.000.000 |  |
+| › 04 | Prestations à certains retraités des mines | 9.812.000 |  | 576.362.000 | 586.174.000 |  |
 | Totaux |  | 13.224.000 | 14.000.000 | 647.894.453 | 675.118.453 |  |
 <!-- /tableau -->
 
@@ -7865,12 +7828,9 @@ Crédits de paiement
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Gestion de l’après-mines | 3.412.000 |  | 71.032.453 | 74.444.453 |  |
-| › 02 | Indemnisation liée aux sinistres de |  |  |  |  |  |
-|  | l’après-mines |  |  | 500.000 | 500.000 |  |
-| › 03 | Travaux de sécurité dans les mines et |  |  |  |  |  |
-|  | expropriations sur les sites miniers |  | 11.000.000 |  | 11.000.000 |  |
-| › 04 | Prestations à certains retraités des |  |  |  |  |  |
-|  | mines | 9.812.000 |  | 576.362.000 | 586.174.000 |  |
+| › 02 | Indemnisation liée aux sinistres de l’après-mines |  |  | 500.000 | 500.000 |  |
+| › 03 | Travaux de sécurité dans les mines et expropriations sur les sites miniers |  | 11.000.000 |  | 11.000.000 |  |
+| › 04 | Prestations à certains retraités des mines | 9.812.000 |  | 576.362.000 | 586.174.000 |  |
 | Totaux |  | 13.224.000 | 11.000.000 | 647.894.453 | 672.118.453 |  |
 <!-- /tableau -->
 

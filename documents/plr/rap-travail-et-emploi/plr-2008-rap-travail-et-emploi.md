@@ -171,7 +171,7 @@ Avertissement Le présent document contient des données relatives aux autorisat
 | › 04 Lutte contre le travail illégal |  |  |  |  |  |
 | 155 Conception, gestion et évaluation des politiques de l’emploi et du travail | Prévision LFI y.c. FDC et ADP | 821 453 505 | 769 848 215 | 793 391 505 | 742 086 215 |
 | + | Consommation | 710 089 905 | 735 527 991 | 706 243 257 | 729 304 126 |
-| › 01 Gestion du programme « développement de l’emploi » (ancien) |  | 25 309 982 |  | 25 309 982 |  |
+| › 01 Gestion du programme « développement de l’emploi » (ancien) | Prévision LFI y.c. FDC et ADP | 25 309 982 |  | 25 309 982 |  |
 | › 02 Gestion du programme « accès et retour à l’emploi » | Prévision LFI y.c. FDC et ADP | 110 744 521 | 108 129 847 | 110 744 521 | 108 129 847 |
 | + | Consommation | 100 060 153 | 99 904 073 | 100 060 153 | 99 904 073 |
 | › 03 Gestion du programme « accompagnement des mutations économiques et développement de l’emploi » (libellé modifié) | Prévision LFI y.c. FDC et ADP | 68 240 838 | 81 667 775 | 68 240 838 | 81 667 775 |
@@ -184,9 +184,9 @@ Avertissement Le présent document contient des données relatives aux autorisat
 | + | Consommation | 36 317 450 | 37 678 513 | 35 853 154 | 37 898 356 |
 | › 07 Fonds social européen - Assistance technique | Prévision LFI y.c. FDC et ADP | 53 000 000 | 10 200 000 | 53 000 000 | 10 200 000 |
 | + | Consommation | 6 532 357 | 8 993 590 | 4 593 514 | 7 171 679 |
-| 133 Développement de l’emploi (programme supprimé) (ancien) |  | 1 239 243 960 |  | 1 236 519 550 |  |
-| › 01 Baisse du coût du travail pour faciliter le développement de territoires et de secteurs à forts potentiels d’emploi (ancien) |  | 941 009 500 |  | 941 009 500 |  |
-| › 02 Promotion de l’activité (ancien) |  | 298 234 460 |  | 295 510 050 |  |
+| 133 Développement de l’emploi (programme supprimé) (ancien) | Consommation | 1 239 243 960 |  | 1 236 519 550 |  |
+| › 01 Baisse du coût du travail pour faciliter le développement de territoires et de secteurs à forts potentiels d’emploi (ancien) | Consommation | 941 009 500 |  | 941 009 500 |  |
+| › 02 Promotion de l’activité (ancien) | Consommation | 298 234 460 |  | 295 510 050 |  |
 <!-- /tableau -->
 
 <!-- p. 9 -->
@@ -236,7 +236,7 @@ Avertissement Le présent document contient des données relatives aux autorisat
 | + | Consommation | 11 209 130 | 12 425 052 | 15 076 666 | 10 064 213 |
 | Titre 6. Dépenses d’intervention | Prévision LFI y.c. FDC et ADP | 1 058 569 | 4 008 273 | 1 058 569 | 4 008 273 |
 | + | Consommation | 6 424 337 | 8 164 052 | 6 836 795 | 9 502 982 |
-| 133 / Développement de l’emploi (programme supprimé) (ancien) |  | 1 239 243 960 |  | 1 236 519 550 |  |
+| 133 / Développement de l’emploi (programme supprimé) (ancien) | Consommation | 1 239 243 960 |  | 1 236 519 550 |  |
 | › Titre 3. Dépenses de fonctionnement |  | 33 756 412 |  | 33 966 778 |  |
 | › Titre 6. Dépenses d’intervention |  | 1 205 487 548 |  | 1 202 552 772 |  |
 | Total des crédits prévus |  | 12 102 235 588 | 12 574 948 368 | 12 288 563 588 | 12 538 146 368 |
@@ -2761,9 +2761,9 @@ Dans un contexte de repli conjoncturel, l’accès et le maintien du plus grand 
 | + |  | Consommation 2007 | 147 749 041 | 1 200 127 227 |  | 1 347 876 268 |
 | › 02-03 | Reconnaissance des compétences acquises par les personnes | Prévision LFI 2007 |  | 25 327 310 | 25 327 310 | 25 327 310 |
 | + |  | Consommation 2007 | 2 015 191 | 8 659 422 |  | 10 674 613 |
-| 03 | Développement de l’emploi (nouveau) |  | 35 860 145 | 988 029 328 | 1 023 889 473 | 1 023 889 473 |
-| › 03-01 | Baisse du coût du travail pour faciliter le développement de territoires et de secteurs à forts potentiels d’emploi (nouveau) |  | 10 450 000 | 882 640 000 | 893 090 000 | 893 090 000 |
-| › 03-02 | Promotion de l’activité (nouveau) |  | 25 410 145 | 105 389 328 | 130 799 473 | 130 799 473 |
+| 03 | Développement de l’emploi (nouveau) | Prévision LFI 2007 | 35 860 145 | 988 029 328 | 1 023 889 473 | 1 023 889 473 |
+| › 03-01 | Baisse du coût du travail pour faciliter le développement de territoires et de secteurs à forts potentiels d’emploi (nouveau) | Prévision LFI 2007 | 10 450 000 | 882 640 000 | 893 090 000 | 893 090 000 |
+| › 03-02 | Promotion de l’activité (nouveau) | Prévision LFI 2007 | 25 410 145 | 105 389 328 | 130 799 473 | 130 799 473 |
 | Total des AE prévues en LFI |  |  | 211 544 546 | 4 743 427 846 | 4 954 972 392 | 5 043 942 392 |
 | Total des AE consommées |  |  | 154 014 975 | 3 988 546 889 |  | 4 142 561 864 |
 <!-- /tableau -->
@@ -2792,9 +2792,9 @@ Dans un contexte de repli conjoncturel, l’accès et le maintien du plus grand 
 | + |  | Consommation 2007 | 135 440 649 | 1 206 859 946 |  | 1 342 300 595 |
 | › 02-03 | Reconnaissance des compétences acquises par les personnes | Prévision LFI 2007 |  | 25 327 310 | 25 327 310 | 25 327 310 |
 | + |  | Consommation 2007 | 2 031 391 | 8 311 869 |  | 10 343 260 |
-| 03 | Développement de l’emploi (nouveau) |  | 35 860 145 | 988 029 328 | 1 023 889 473 | 1 023 889 473 |
-| › 03-01 | Baisse du coût du travail pour faciliter le développement de territoires et de secteurs à forts potentiels d’emploi (nouveau) |  | 10 450 000 | 882 640 000 | 893 090 000 | 893 090 000 |
-| › 03-02 | Promotion de l’activité (nouveau) |  | 25 410 145 | 105 389 328 | 130 799 473 | 130 799 473 |
+| 03 | Développement de l’emploi (nouveau) | Prévision LFI 2007 | 35 860 145 | 988 029 328 | 1 023 889 473 | 1 023 889 473 |
+| › 03-01 | Baisse du coût du travail pour faciliter le développement de territoires et de secteurs à forts potentiels d’emploi (nouveau) | Prévision LFI 2007 | 10 450 000 | 882 640 000 | 893 090 000 | 893 090 000 |
+| › 03-02 | Promotion de l’activité (nouveau) | Prévision LFI 2007 | 25 410 145 | 105 389 328 | 130 799 473 | 130 799 473 |
 | Total des CP prévus en LFI |  |  | 199 544 546 | 4 743 427 846 | 4 942 972 392 | 5 031 942 392 |
 | Total des CP consommés |  |  | 141 723 389 | 3 979 204 101 |  | 4 120 927 490 |
 <!-- /tableau -->
@@ -6502,7 +6502,7 @@ Le programme 155, programme support des politiques publiques de la mission Trava
 
 | Numéro et intitulé de l’action / sous-action | + |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Gestion du programme « développement de l’emploi » |  | 25 309 982 |  |  |  | 25 309 982 | 25 309 982 |
+| 01 | Gestion du programme « développement de l’emploi » | Prévision LFI 2007 | 25 309 982 |  |  |  | 25 309 982 | 25 309 982 |
 | 02 | Gestion du programme « accès et retour à l’emploi » | Prévision LFI 2007 | 110 744 521 |  |  |  | 110 744 521 | 110 744 521 |
 | + |  | Consommation 2007 | 100 060 153 |  |  |  |  | 100 060 153 |
 | 03 | Gestion du programme « accompagnement des mutations économiques et développement de l’emploi » (libellé modifié) | Prévision LFI 2007 | 68 240 838 |  |  |  | 68 240 838 | 68 240 838 |
@@ -6529,7 +6529,7 @@ Le programme 155, programme support des politiques publiques de la mission Trava
 
 | Numéro et intitulé de l’action / sous-action | + |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Gestion du programme « développement de l’emploi » |  | 25 309 982 |  |  |  | 25 309 982 | 25 309 982 |
+| 01 | Gestion du programme « développement de l’emploi » | Prévision LFI 2007 | 25 309 982 |  |  |  | 25 309 982 | 25 309 982 |
 | 02 | Gestion du programme « accès et retour à l’emploi » | Prévision LFI 2007 | 110 744 521 |  |  |  | 110 744 521 | 110 744 521 |
 | + |  | Consommation 2007 | 100 060 153 |  |  |  |  | 100 060 153 |
 | 03 | Gestion du programme « accompagnement des mutations économiques et développement de l’emploi » (libellé modifié) | Prévision LFI 2007 | 68 240 838 |  |  |  | 68 240 838 | 68 240 838 |

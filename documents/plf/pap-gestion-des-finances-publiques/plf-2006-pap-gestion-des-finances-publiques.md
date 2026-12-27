@@ -215,15 +215,11 @@ Autorisations d’engagement
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Fiscalité des grandes entreprises | 47.475.608 | 8.440.744 |  |  | 55.916.352 |  |
 | 02 | Fiscalité des PME | 1.714.325.452 |  |  |  | 1.714.325.452 | 1.388.650 |
-| 03 | Fiscalité des particuliers et fiscalité |  |  |  |  |  |  |
-|  | directe locale | 1.902.267.994 | 57.500.000 |  |  | 1.959.767.994 | 1.028.250 |
-| 04 | Fiscalité des marchandises et des |  |  |  |  |  |  |
-|  | moyens de transport | 50.092.188 |  |  |  | 50.092.188 |  |
-| 05 | Gestion financière de l’État hors |  |  |  |  |  |  |
-|  | fiscalité | 445.329.524 | 22.750.000 |  |  | 468.079.524 | 2.460.000 |
+| 03 | Fiscalité des particuliers et fiscalité directe locale | 1.902.267.994 | 57.500.000 |  |  | 1.959.767.994 | 1.028.250 |
+| 04 | Fiscalité des marchandises et des moyens de transport | 50.092.188 |  |  |  | 50.092.188 |  |
+| 05 | Gestion financière de l’État hors fiscalité | 445.329.524 | 22.750.000 |  |  | 468.079.524 | 2.460.000 |
 | 06 | Gestion des pensions | 58.269.409 | 7.750.972 |  |  | 66.020.381 |  |
-| 07 | Gestion financière du secteur public |  |  |  |  |  |  |
-|  | local hors fiscalité | 1.238.362.446 | 23.750.000 |  |  | 1.262.112.446 | 4.000.000 |
+| 07 | Gestion financière du secteur public local hors fiscalité | 1.238.362.446 | 23.750.000 |  |  | 1.262.112.446 | 4.000.000 |
 | 08 | Gestion des fonds déposés | 72.813.585 |  |  |  | 72.813.585 |  |
 | 09 | Soutien | 1.073.184.754 | 1.129.015.371 | 457.454.664 | 80.000 | 2.659.734.789 | 400.500 |
 | › 09-01 Soutien COPERNIC |  | 27.417.924 | 5.080.000 | 179.400.000 |  | 211.897.924 |  |
@@ -240,15 +236,11 @@ Crédits de paiement
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Fiscalité des grandes entreprises | 47.475.608 | 8.027.934 |  |  | 55.503.542 |  |
 | 02 | Fiscalité des PME | 1.714.325.452 |  |  |  | 1.714.325.452 | 1.388.650 |
-| 03 | Fiscalité des particuliers et fiscalité |  |  |  |  |  |  |
-|  | directe locale | 1.902.267.994 | 57.500.000 |  |  | 1.959.767.994 | 1.028.250 |
-| 04 | Fiscalité des marchandises et des |  |  |  |  |  |  |
-|  | moyens de transport | 50.092.188 |  |  |  | 50.092.188 |  |
-| 05 | Gestion financière de l’État hors |  |  |  |  |  |  |
-|  | fiscalité | 445.329.524 | 22.750.000 |  |  | 468.079.524 | 2.460.000 |
+| 03 | Fiscalité des particuliers et fiscalité directe locale | 1.902.267.994 | 57.500.000 |  |  | 1.959.767.994 | 1.028.250 |
+| 04 | Fiscalité des marchandises et des moyens de transport | 50.092.188 |  |  |  | 50.092.188 |  |
+| 05 | Gestion financière de l’État hors fiscalité | 445.329.524 | 22.750.000 |  |  | 468.079.524 | 2.460.000 |
 | 06 | Gestion des pensions | 58.269.409 | 7.750.972 |  |  | 66.020.381 |  |
-| 07 | Gestion financière du secteur public |  |  |  |  |  |  |
-|  | local hors fiscalité | 1.238.362.446 | 23.750.000 |  |  | 1.262.112.446 | 4.000.000 |
+| 07 | Gestion financière du secteur public local hors fiscalité | 1.238.362.446 | 23.750.000 |  |  | 1.262.112.446 | 4.000.000 |
 | 08 | Gestion des fonds déposés | 72.813.585 |  |  |  | 72.813.585 |  |
 | 09 | Soutien | 1.073.184.754 | 983.510.639 | 394.686.206 | 80.000 | 2.451.461.599 | 400.500 |
 | › 09-01 Soutien COPERNIC |  | 27.417.924 | 5.080.000 | 169.500.000 |  | 201.997.924 |  |
@@ -2759,12 +2751,10 @@ Autorisations d’engagement
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Etat-major, médiation et politiques |  |  |  |  |  |
-|  | transversales | 161.978.097 | 145.570.000 | 6.000.000 | 313.548.097 |  |
+| 01 | Etat-major, médiation et politiques transversales | 161.978.097 | 145.570.000 | 6.000.000 | 313.548.097 |  |
 | 02 | Expertise, audit, évaluation et contrôle | 55.609.565 |  |  | 55.609.565 |  |
 | 03 | Promotion de l’action du ministère | 10.005.781 | 14.680.000 |  | 24.685.781 | 5.160.000 |
-| 04 | Contribution au respect du droit et à la |  |  |  |  |  |
-|  | sécurité juridique | 14.859.840 | 6.380.000 |  | 21.239.840 |  |
+| 04 | Contribution au respect du droit et à la sécurité juridique | 14.859.840 | 6.380.000 |  | 21.239.840 |  |
 | 05 | Prestations d’appui et support | 116.079.616 | 174.715.032 | 14.415.600 | 305.210.248 | 810.000 |
 | Totaux |  | 358.532.899 | 341.345.032 | 20.415.600 | 720.293.531 | 5.970.000 |
 <!-- /tableau -->
@@ -2776,12 +2766,10 @@ Crédits de paiement
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Etat-major, médiation et politiques |  |  |  |  |  |
-|  | transversales | 161.978.097 | 145.570.000 | 8.580.000 | 316.128.097 |  |
+| 01 | Etat-major, médiation et politiques transversales | 161.978.097 | 145.570.000 | 8.580.000 | 316.128.097 |  |
 | 02 | Expertise, audit, évaluation et contrôle | 55.609.565 |  |  | 55.609.565 |  |
 | 03 | Promotion de l’action du ministère | 10.005.781 | 13.660.000 |  | 23.665.781 | 5.160.000 |
-| 04 | Contribution au respect du droit et à la |  |  |  |  |  |
-|  | sécurité juridique | 14.859.840 | 6.380.000 |  | 21.239.840 |  |
+| 04 | Contribution au respect du droit et à la sécurité juridique | 14.859.840 | 6.380.000 |  | 21.239.840 |  |
 | 05 | Prestations d’appui et support | 116.079.616 | 164.345.705 | 18.330.000 | 298.755.321 | 810.000 |
 | Totaux |  | 358.532.899 | 329.955.705 | 26.910.000 | 715.398.604 | 5.970.000 |
 <!-- /tableau -->

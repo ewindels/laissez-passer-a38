@@ -1,6 +1,617 @@
 tableau	rangee	colonne	valeur	facteur	tags
+p013-t315	*	*			budget:budget-general etape:execution exercice:2023 mission:culture unite:euro
+p013-t315	22	1	3855636152		grandeur:ae
+p013-t315	22	2	3865698005		grandeur:cp
+p014-t239	*	*			budget:budget-general etape:execution exercice:2023 mission:culture unite:euro
+p014-t239	*	3			grandeur:ae
+p014-t239	*	5			grandeur:cp
+p014-t239	1	*			programme:p175
+p014-t239	3	*			action:p175-01 programme:p175
+p014-t239	5	*			action:p175-02 programme:p175
+p014-t239	7	*			action:p175-03 programme:p175
+p014-t239	9	*			action:p175-04 programme:p175
+p014-t239	11	*			action:p175-08 programme:p175
+p014-t239	13	*			action:p175-09 programme:p175
+p014-t239	15	*			programme:p131
+p014-t239	17	*			action:p131-01 programme:p131
+p014-t239	19	*			action:p131-02 programme:p131
+p014-t239	21	*			action:p131-06 programme:p131
+p014-t239	23	*			programme:p361
+p014-t239	25	*			action:p361-01 programme:p361
+p014-t239	27	*			action:p361-02 programme:p361
+p014-t239	29	*			action:p361-03 programme:p361
+p014-t239	31	*			action:p361-04 programme:p361
+p014-t239	33	*			programme:p224
+p014-t239	35	*			action:p224-06 programme:p224
+p014-t239	37	*			action:p224-07 programme:p224
+p014-t239	1	3	1213872104		
+p014-t239	1	5	1212097228		
+p014-t239	3	3	569614500		
+p014-t239	3	5	573826758		
+p014-t239	5	3	32961374		
+p014-t239	5	5	33503922		
+p014-t239	7	3	404118757		
+p014-t239	7	5	392045734		
+p014-t239	9	3	30095262		
+p014-t239	9	5	34146592		
+p014-t239	11	3	9501490		
+p014-t239	11	5	9565304		
+p014-t239	13	3	167580722		
+p014-t239	13	5	169008918		
+p014-t239	15	3	1002934793		
+p014-t239	15	5	1010354287		
+p014-t239	17	3	765455825		
+p014-t239	17	5	774612739		
+p014-t239	19	3	140384674		
+p014-t239	19	5	139561387		
+p014-t239	21	3	97094294		
+p014-t239	21	5	96180161		
+p014-t239	23	3	827774130		
+p014-t239	23	5	833444197		
+p014-t239	25	3	287535867		
+p014-t239	25	5	290775120		
+p014-t239	27	3	424600397		
+p014-t239	27	5	426705059		
+p014-t239	29	3	4441577		
+p014-t239	29	5	4471544		
+p014-t239	31	3	111196289		
+p014-t239	31	5	111492474		
+p014-t239	33	3	811055124		
+p014-t239	33	5	809802293		
+p014-t239	35	3	8005311		
+p014-t239	35	5	7934336		
+p014-t239	37	3	803049813		
+p014-t239	37	5	801867957		
+p029-t244	*	*			budget:budget-general exercice:2023 grandeur:ae mission:culture programme:p175 unite:euro
+p029-t244	*	2			titre:t3
+p029-t244	*	3			titre:t5
+p029-t244	*	4			titre:t6
+p029-t244	*	5			etape:execution titre:t7
+p029-t244	0	*			action:p175-01 etape:lfi
+p029-t244	1	*			action:p175-01
+p029-t244	2	*			action:p175-02 etape:lfi
+p029-t244	3	*			action:p175-02
+p029-t244	4	*			action:p175-03 etape:lfi
+p029-t244	5	*			action:p175-03
+p029-t244	6	*			action:p175-04 etape:lfi
+p029-t244	7	*			action:p175-04 etape:execution
+p029-t244	8	*			action:p175-08 etape:lfi
+p029-t244	9	*			action:p175-08
+p029-t244	10	*			action:p175-09 etape:lfi
+p029-t244	11	*			action:p175-09
+p029-t244	0	2	109822171		
+p029-t244	0	3	202053205		
+p029-t244	0	4	178577004		
+p029-t244	0	6	490452380		
+p029-t244	1	2	133957955		etape:execution
+p029-t244	1	3	87813156		etape:execution
+p029-t244	1	4	171775355		etape:execution
+p029-t244	1	5	176068034		
+p029-t244	1	6	569614500		etape:execution
+p029-t244	2	2	18332057		
+p029-t244	2	3	685313		
+p029-t244	2	4	17702000		
+p029-t244	2	6	36719370		
+p029-t244	3	2	21633448		etape:execution
+p029-t244	3	4	10676235		etape:execution
+p029-t244	3	5	651691		
+p029-t244	3	6	32961374		etape:execution
+p029-t244	4	2	320887871		
+p029-t244	4	3	31214508		
+p029-t244	4	4	35579959		
+p029-t244	4	6	387682338		
+p029-t244	5	2	329707905		etape:execution
+p029-t244	5	3	22708432		etape:execution
+p029-t244	5	4	31476045		etape:execution
+p029-t244	5	5	20226374		
+p029-t244	5	6	404118757		etape:execution
+p029-t244	6	2	14571912		
+p029-t244	6	3	6058174		
+p029-t244	6	4	8480050		
+p029-t244	6	6	29110136		
+p029-t244	7	2	16244253		
+p029-t244	7	3	3467597		
+p029-t244	7	4	10383412		
+p029-t244	7	6	30095262		
+p029-t244	8	2	50000		
+p029-t244	8	3	5800193		
+p029-t244	8	4	3925118		
+p029-t244	8	6	9775311		
+p029-t244	9	2	119091		etape:execution
+p029-t244	9	3	1891895		etape:execution
+p029-t244	9	4	3468247		etape:execution
+p029-t244	9	5	4022257		
+p029-t244	9	6	9501490		etape:execution
+p029-t244	10	2	92235125		
+p029-t244	10	3	1600000		
+p029-t244	10	4	64108538		
+p029-t244	10	6	157943663		
+p029-t244	11	2	100478206		etape:execution
+p029-t244	11	3	2242252		etape:execution
+p029-t244	11	4	63771132		etape:execution
+p029-t244	11	5	1089132		
+p029-t244	11	6	167580722		etape:execution
+p029-t546	*	*			budget:budget-general exercice:2023 grandeur:cp mission:culture programme:p175 unite:euro
+p029-t546	*	2			titre:t3
+p029-t546	*	3			titre:t5
+p029-t546	*	4			titre:t6
+p029-t546	*	5			etape:execution titre:t7
+p029-t546	0	*			action:p175-01 etape:lfi
+p029-t546	1	*			action:p175-01
+p029-t546	2	*			action:p175-02 etape:lfi
+p029-t546	3	*			action:p175-02
+p029-t546	4	*			action:p175-03 etape:lfi
+p029-t546	5	*			action:p175-03
+p029-t546	6	*			action:p175-04 etape:lfi
+p029-t546	7	*			action:p175-04 etape:execution
+p029-t546	8	*			action:p175-08 etape:lfi
+p029-t546	9	*			action:p175-08
+p029-t546	10	*			action:p175-09 etape:lfi
+p029-t546	11	*			action:p175-09
+p029-t546	0	2	109773931		
+p029-t546	0	3	179419581		
+p029-t546	0	4	177437228		
+p029-t546	0	6	466630740		
+p029-t546	1	2	131032911		etape:execution
+p029-t546	1	3	73749586		etape:execution
+p029-t546	1	4	167706045		etape:execution
+p029-t546	1	5	201338217		
+p029-t546	1	6	573826758		etape:execution
+p029-t546	2	2	18332057		
+p029-t546	2	3	685313		
+p029-t546	2	4	17702000		
+p029-t546	2	6	36719370		
+p029-t546	3	2	21837978		etape:execution
+p029-t546	3	4	11014252		etape:execution
+p029-t546	3	5	651691		
+p029-t546	3	6	33503922		etape:execution
+p029-t546	4	2	323787871		
+p029-t546	4	3	35001668		
+p029-t546	4	4	35579959		
+p029-t546	4	6	394369498		
+p029-t546	5	2	330776768		etape:execution
+p029-t546	5	3	7601385		etape:execution
+p029-t546	5	4	29743191		etape:execution
+p029-t546	5	5	23924391		
+p029-t546	5	6	392045734		etape:execution
+p029-t546	6	2	14571912		
+p029-t546	6	3	11658174		
+p029-t546	6	4	8480050		
+p029-t546	6	6	34710136		
+p029-t546	7	2	15190926		
+p029-t546	7	3	10933996		
+p029-t546	7	4	8021669		
+p029-t546	7	6	34146592		
+p029-t546	8	2	50000		
+p029-t546	8	3	5800193		
+p029-t546	8	4	3925118		
+p029-t546	8	6	9775311		
+p029-t546	9	2	112935		etape:execution
+p029-t546	9	3	2018327		etape:execution
+p029-t546	9	4	3411785		etape:execution
+p029-t546	9	5	4022257		
+p029-t546	9	6	9565304		etape:execution
+p029-t546	10	2	92102605		
+p029-t546	10	3	1600000		
+p029-t546	10	4	64108538		
+p029-t546	10	6	157811143		
+p029-t546	11	2	100647723		etape:execution
+p029-t546	11	3	3572848		etape:execution
+p029-t546	11	4	63699216		etape:execution
+p029-t546	11	5	1089132		
+p029-t546	11	6	169008918		etape:execution
+p037-t254	*	*			budget:budget-general exercice:2023 mission:culture programme:p175 unite:euro
+p037-t254	*	2			grandeur:ae titre:t2
+p037-t254	*	3			grandeur:ae titre:hors-t2
+p037-t254	*	4			grandeur:ae
+p037-t254	*	5			grandeur:cp titre:t2
+p037-t254	*	6			grandeur:cp titre:hors-t2
+p037-t254	*	7			grandeur:cp
+p037-t254	0	*			action:p175-01 etape:lfi
+p037-t254	1	*			action:p175-01 etape:execution
+p037-t254	2	*			action:p175-02 etape:lfi
+p037-t254	3	*			action:p175-02 etape:execution
+p037-t254	4	*			action:p175-03 etape:lfi
+p037-t254	5	*			action:p175-03 etape:execution
+p037-t254	6	*			action:p175-04 etape:lfi
+p037-t254	7	*			action:p175-04 etape:execution
+p037-t254	8	*			action:p175-08 etape:lfi
+p037-t254	9	*			action:p175-08 etape:execution
+p037-t254	10	*			action:p175-09 etape:lfi
+p037-t254	11	*			action:p175-09 etape:execution
+p037-t254	12	*			etape:lfi
+p037-t254	15	*			etape:execution
+p037-t254	0	3	490452380		
+p037-t254	0	6	466630740		
+p037-t254	1	3	569614500		
+p037-t254	1	4	569614500		
+p037-t254	1	6	573826758		
+p037-t254	1	7	573826758		
+p037-t254	2	3	36719370		
+p037-t254	2	6	36719370		
+p037-t254	3	3	32961374		
+p037-t254	3	4	32961374		
+p037-t254	3	6	33503922		
+p037-t254	3	7	33503922		
+p037-t254	4	3	387682338		
+p037-t254	4	6	394369498		
+p037-t254	5	3	404118757		
+p037-t254	5	4	404118757		
+p037-t254	5	6	392045734		
+p037-t254	5	7	392045734		
+p037-t254	6	3	29110136		
+p037-t254	6	6	34710136		
+p037-t254	7	3	30095262		
+p037-t254	7	4	30095262		
+p037-t254	7	6	34146592		
+p037-t254	7	7	34146592		
+p037-t254	8	3	9775311		
+p037-t254	8	6	9775311		
+p037-t254	9	3	9501490		
+p037-t254	9	4	9501490		
+p037-t254	9	6	9565304		
+p037-t254	9	7	9565304		
+p037-t254	10	3	157943663		
+p037-t254	10	6	157811143		
+p037-t254	11	3	167580722		
+p037-t254	11	4	167580722		
+p037-t254	11	6	169008918		
+p037-t254	11	7	169008918		
+p037-t254	12	2	0		
+p037-t254	12	3	1111683198		
+p037-t254	12	4	1111683198		
+p037-t254	12	5	0		
+p037-t254	12	6	1100016198		
+p037-t254	12	7	1100016198		
+p037-t254	15	2	0		
+p037-t254	15	3	1213872104		
+p037-t254	15	4	1213872104		
+p037-t254	15	5	0		
+p037-t254	15	6	1212097228		
+p037-t254	15	7	1212097228		
+p182-t244	*	*			budget:budget-general exercice:2023 grandeur:ae mission:culture programme:p131 unite:euro
+p182-t244	*	2			titre:t3
+p182-t244	*	3			titre:t5
+p182-t244	*	4			titre:t6
+p182-t244	*	5			etape:execution titre:t7
+p182-t244	0	*			action:p131-01 etape:lfi
+p182-t244	1	*			action:p131-01
+p182-t244	2	*			action:p131-02 etape:lfi
+p182-t244	3	*			action:p131-02
+p182-t244	4	*			action:p131-06 etape:lfi
+p182-t244	5	*			action:p131-06 etape:execution
+p182-t244	0	2	265872231		
+p182-t244	0	3	68384000		
+p182-t244	0	4	484014280		
+p182-t244	0	6	818270511		
+p182-t244	1	2	265166272		etape:execution
+p182-t244	1	3	255928		etape:execution
+p182-t244	1	4	473963620		etape:execution
+p182-t244	1	5	26070005		
+p182-t244	1	6	765455825		etape:execution
+p182-t244	2	2	47452353		
+p182-t244	2	3	18253891		
+p182-t244	2	4	64292807		
+p182-t244	2	6	129999051		
+p182-t244	3	2	51249676		etape:execution
+p182-t244	3	3	28053850		etape:execution
+p182-t244	3	4	54328606		etape:execution
+p182-t244	3	5	6752542		
+p182-t244	3	6	140384674		etape:execution
+p182-t244	4	4	62719160		
+p182-t244	4	6	62719160		
+p182-t244	5	2	2990351		
+p182-t244	5	4	94103943		
+p182-t244	5	6	97094294		
+p182-t481	*	*			budget:budget-general exercice:2023 grandeur:cp mission:culture programme:p131 unite:euro
+p182-t481	*	2			titre:t3
+p182-t481	*	3			titre:t5
+p182-t481	*	4			titre:t6
+p182-t481	*	5			etape:execution titre:t7
+p182-t481	0	*			action:p131-01 etape:lfi
+p182-t481	1	*			action:p131-01
+p182-t481	2	*			action:p131-02 etape:lfi
+p182-t481	3	*			action:p131-02
+p182-t481	4	*			action:p131-06 etape:lfi
+p182-t481	5	*			action:p131-06 etape:execution
+p182-t481	0	2	265872231		
+p182-t481	0	3	54106000		
+p182-t481	0	4	482014277		
+p182-t481	0	6	801992508		
+p182-t481	1	2	265162177		etape:execution
+p182-t481	1	3	1428354		etape:execution
+p182-t481	1	4	472342204		etape:execution
+p182-t481	1	5	35680005		
+p182-t481	1	6	774612739		etape:execution
+p182-t481	2	2	47452353		
+p182-t481	2	3	31604781		
+p182-t481	2	4	62392807		
+p182-t481	2	6	141449941		
+p182-t481	3	2	50551380		etape:execution
+p182-t481	3	3	26536254		etape:execution
+p182-t481	3	4	55721211		etape:execution
+p182-t481	3	5	6752542		
+p182-t481	3	6	139561387		etape:execution
+p182-t481	4	4	62719160		
+p182-t481	4	6	62719160		
+p182-t481	5	2	2076218		
+p182-t481	5	4	94103943		
+p182-t481	5	6	96180161		
+p190-t254	*	*			budget:budget-general exercice:2023 mission:culture programme:p131 unite:euro
+p190-t254	*	2			grandeur:ae titre:t2
+p190-t254	*	3			grandeur:ae titre:hors-t2
+p190-t254	*	4			grandeur:ae
+p190-t254	*	5			grandeur:cp titre:t2
+p190-t254	*	6			grandeur:cp titre:hors-t2
+p190-t254	*	7			grandeur:cp
+p190-t254	0	*			action:p131-01 etape:lfi
+p190-t254	1	*			action:p131-01 etape:execution
+p190-t254	2	*			action:p131-02 etape:lfi
+p190-t254	3	*			action:p131-02 etape:execution
+p190-t254	4	*			action:p131-06 etape:lfi
+p190-t254	5	*			action:p131-06 etape:execution
+p190-t254	6	*			etape:lfi
+p190-t254	9	*			etape:execution
+p190-t254	0	3	818270511		
+p190-t254	0	6	801992508		
+p190-t254	1	3	765455825		
+p190-t254	1	4	765455825		
+p190-t254	1	6	774612739		
+p190-t254	1	7	774612739		
+p190-t254	2	3	129999051		
+p190-t254	2	6	141449941		
+p190-t254	3	3	140384674		
+p190-t254	3	4	140384674		
+p190-t254	3	6	139561387		
+p190-t254	3	7	139561387		
+p190-t254	4	3	62719160		
+p190-t254	4	6	62719160		
+p190-t254	5	3	97094294		
+p190-t254	5	4	97094294		
+p190-t254	5	6	96180161		
+p190-t254	5	7	96180161		
+p190-t254	6	2	0		
+p190-t254	6	3	1010988722		
+p190-t254	6	4	1010988722		
+p190-t254	6	5	0		
+p190-t254	6	6	1006161609		
+p190-t254	6	7	1006161609		
+p190-t254	9	2	0		
+p190-t254	9	3	1002934793		
+p190-t254	9	4	1002934793		
+p190-t254	9	5	0		
+p190-t254	9	6	1010354287		
+p190-t254	9	7	1010354287		
 p303-t642	*	*			edition:2023 indicateur:part-des-jeunes-de-18-ans-eligibles-au-pass-culture-ayant-initie-un-compte mission:culture point-de-vue:usager programme:p361 publication:plr unite:pourcentage
 p303-t642	0	3	76		exercice:2022 statut:realisation
 p303-t642	0	4	75		exercice:2023 statut:objectif
 p303-t642	0	5	79		exercice:2023 statut:realisation
 p303-t642	0	7	76		exercice:2024 statut:objectif
+p308-t244	*	*			budget:budget-general exercice:2023 grandeur:ae mission:culture programme:p361 unite:euro
+p308-t244	*	2			titre:t3
+p308-t244	*	3			titre:t5
+p308-t244	*	4			titre:t6
+p308-t244	*	5			etape:execution titre:t7
+p308-t244	0	*			action:p361-01 etape:lfi
+p308-t244	1	*			action:p361-01
+p308-t244	2	*			action:p361-02 etape:lfi
+p308-t244	3	*			action:p361-02 etape:execution
+p308-t244	4	*			action:p361-03 etape:lfi
+p308-t244	5	*			action:p361-03 etape:execution
+p308-t244	6	*			action:p361-04 etape:lfi
+p308-t244	7	*			action:p361-04
+p308-t244	0	2	146452597		
+p308-t244	0	3	31225969		
+p308-t244	0	4	116409936		
+p308-t244	0	6	294088502		
+p308-t244	1	2	151539666		etape:execution
+p308-t244	1	3	-5997987		etape:execution
+p308-t244	1	4	101887477		etape:execution
+p308-t244	1	5	40106711		
+p308-t244	1	6	287535867		etape:execution
+p308-t244	2	2	4000000		
+p308-t244	2	4	383074454		
+p308-t244	2	6	387074454		
+p308-t244	3	2	9261736		
+p308-t244	3	3	49755		
+p308-t244	3	4	415288906		
+p308-t244	3	6	424600397		
+p308-t244	4	4	4224338		
+p308-t244	4	6	4224338		
+p308-t244	5	2	438745		
+p308-t244	5	4	4002832		
+p308-t244	5	6	4441577		
+p308-t244	6	2	107874950		
+p308-t244	6	3	4099330		
+p308-t244	6	4	4717426		
+p308-t244	6	6	116691706		
+p308-t244	7	2	68526868		etape:execution
+p308-t244	7	3	376856		etape:execution
+p308-t244	7	4	36844207		etape:execution
+p308-t244	7	5	5448358		
+p308-t244	7	6	111196289		etape:execution
+p308-t511	*	*			budget:budget-general exercice:2023 grandeur:cp mission:culture programme:p361 unite:euro
+p308-t511	*	2			titre:t3
+p308-t511	*	3			titre:t5
+p308-t511	*	4			titre:t6
+p308-t511	*	5			etape:execution titre:t7
+p308-t511	0	*			action:p361-01 etape:lfi
+p308-t511	1	*			action:p361-01
+p308-t511	2	*			action:p361-02 etape:lfi
+p308-t511	3	*			action:p361-02 etape:execution
+p308-t511	4	*			action:p361-03 etape:lfi
+p308-t511	5	*			action:p361-03 etape:execution
+p308-t511	6	*			action:p361-04 etape:lfi
+p308-t511	7	*			action:p361-04
+p308-t511	0	2	146452597		
+p308-t511	0	3	35709826		
+p308-t511	0	4	111817476		
+p308-t511	0	6	293979899		
+p308-t511	1	2	151462414		etape:execution
+p308-t511	1	3	7275700		etape:execution
+p308-t511	1	4	96280295		etape:execution
+p308-t511	1	5	35756711		
+p308-t511	1	6	290775120		etape:execution
+p308-t511	2	2	4000000		
+p308-t511	2	4	381247753		
+p308-t511	2	6	385247753		
+p308-t511	3	2	9176846		
+p308-t511	3	3	70898		
+p308-t511	3	4	417457314		
+p308-t511	3	6	426705059		
+p308-t511	4	4	4224338		
+p308-t511	4	6	4224338		
+p308-t511	5	2	468712		
+p308-t511	5	4	4002832		
+p308-t511	5	6	4471544		
+p308-t511	6	2	107312972		
+p308-t511	6	3	4099330		
+p308-t511	6	4	4717426		
+p308-t511	6	6	116129728		
+p308-t511	7	2	68661100		etape:execution
+p308-t511	7	3	525114		etape:execution
+p308-t511	7	4	36857902		etape:execution
+p308-t511	7	5	5448358		
+p308-t511	7	6	111492474		etape:execution
+p313-t254	*	*			budget:budget-general exercice:2023 mission:culture programme:p361 unite:euro
+p313-t254	*	2			grandeur:ae titre:t2
+p313-t254	*	3			grandeur:ae titre:hors-t2
+p313-t254	*	4			grandeur:ae
+p313-t254	*	5			grandeur:cp titre:t2
+p313-t254	*	6			grandeur:cp titre:hors-t2
+p313-t254	*	7			grandeur:cp
+p313-t254	0	*			action:p361-01 etape:lfi
+p313-t254	1	*			action:p361-01 etape:execution
+p313-t254	2	*			action:p361-02 etape:lfi
+p313-t254	3	*			action:p361-02 etape:execution
+p313-t254	4	*			action:p361-03 etape:lfi
+p313-t254	5	*			action:p361-03 etape:execution
+p313-t254	6	*			action:p361-04 etape:lfi
+p313-t254	7	*			action:p361-04 etape:execution
+p313-t254	8	*			etape:lfi
+p313-t254	11	*			etape:execution
+p313-t254	0	3	294088502		
+p313-t254	0	6	293979899		
+p313-t254	1	3	287535867		
+p313-t254	1	4	287535867		
+p313-t254	1	6	290775120		
+p313-t254	1	7	290775120		
+p313-t254	2	3	387074454		
+p313-t254	2	6	385247753		
+p313-t254	3	3	424600397		
+p313-t254	3	4	424600397		
+p313-t254	3	6	426705059		
+p313-t254	3	7	426705059		
+p313-t254	4	3	4224338		
+p313-t254	4	6	4224338		
+p313-t254	5	3	4441577		
+p313-t254	5	4	4441577		
+p313-t254	5	6	4471544		
+p313-t254	5	7	4471544		
+p313-t254	6	3	116691706		
+p313-t254	6	6	116129728		
+p313-t254	7	3	111196289		
+p313-t254	7	4	111196289		
+p313-t254	7	6	111492474		
+p313-t254	7	7	111492474		
+p313-t254	8	2	0		
+p313-t254	8	3	802079000		
+p313-t254	8	4	802079000		
+p313-t254	8	5	0		
+p313-t254	8	6	799581718		
+p313-t254	8	7	799581718		
+p313-t254	11	2	0		
+p313-t254	11	3	827774130		
+p313-t254	11	4	827774130		
+p313-t254	11	5	0		
+p313-t254	11	6	833444197		
+p313-t254	11	7	833444197		
+p420-t244	*	*			budget:budget-general exercice:2023 grandeur:ae mission:culture programme:p224 unite:euro
+p420-t244	*	2			action:p224-07 titre:t2
+p420-t244	*	3			titre:t3
+p420-t244	*	4			action:p224-07 titre:t5
+p420-t244	*	5			titre:t6
+p420-t244	0	*			action:p224-06 etape:lfi
+p420-t244	1	*			action:p224-06 etape:execution
+p420-t244	2	*			etape:lfi
+p420-t244	3	*			etape:execution
+p420-t244	0	5	8074895		
+p420-t244	0	7	8074895		
+p420-t244	1	3	662477		
+p420-t244	1	5	7342834		
+p420-t244	1	7	8005311		
+p420-t244	2	2	713484098		
+p420-t244	2	3	81248887		action:p224-07
+p420-t244	2	4	11249277		
+p420-t244	2	7	805982262		action:p224-07
+p420-t244	3	2	705685653		
+p420-t244	3	3	87332690		action:p224-07
+p420-t244	3	4	4484218		
+p420-t244	3	5	5008208		action:p224-07
+p420-t244	3	6	539045		action:p224-07 titre:t7
+p420-t244	3	7	803049813		action:p224-07
+p420-t467	*	*			budget:budget-general exercice:2023 grandeur:cp mission:culture programme:p224 unite:euro
+p420-t467	*	2			action:p224-07 titre:t2
+p420-t467	*	3			titre:t3
+p420-t467	*	4			action:p224-07 titre:t5
+p420-t467	*	5			titre:t6
+p420-t467	0	*			action:p224-06 etape:lfi
+p420-t467	1	*			action:p224-06 etape:execution
+p420-t467	2	*			etape:lfi
+p420-t467	3	*			etape:execution
+p420-t467	0	5	8074895		
+p420-t467	0	7	8074895		
+p420-t467	1	3	582702		
+p420-t467	1	5	7351634		
+p420-t467	1	7	7934336		
+p420-t467	2	2	713484098		
+p420-t467	2	3	79322438		action:p224-07
+p420-t467	2	4	11249277		
+p420-t467	2	7	804055813		action:p224-07
+p420-t467	3	2	705685653		
+p420-t467	3	3	86146597		action:p224-07
+p420-t467	3	4	4699744		
+p420-t467	3	5	4796918		action:p224-07
+p420-t467	3	6	539045		action:p224-07 titre:t7
+p420-t467	3	7	801867957		action:p224-07
+p426-t254	*	*			budget:budget-general exercice:2023 mission:culture programme:p224 unite:euro
+p426-t254	*	2			grandeur:ae titre:t2
+p426-t254	*	3			grandeur:ae titre:hors-t2
+p426-t254	*	4			grandeur:ae
+p426-t254	*	5			grandeur:cp titre:t2
+p426-t254	*	6			grandeur:cp titre:hors-t2
+p426-t254	*	7			grandeur:cp
+p426-t254	0	*			action:p224-06 etape:lfi
+p426-t254	1	*			action:p224-06 etape:execution
+p426-t254	2	*			action:p224-07 etape:lfi
+p426-t254	3	*			action:p224-07 etape:execution
+p426-t254	4	*			etape:lfi
+p426-t254	7	*			etape:execution
+p426-t254	0	3	8074895		
+p426-t254	0	6	8074895		
+p426-t254	1	3	8005311		
+p426-t254	1	4	8005311		
+p426-t254	1	6	7934336		
+p426-t254	1	7	7934336		
+p426-t254	2	2	713484098		
+p426-t254	2	3	92498164		
+p426-t254	2	5	713484098		
+p426-t254	2	6	90571715		
+p426-t254	3	2	705685653		
+p426-t254	3	3	97364160		
+p426-t254	3	4	803049813		
+p426-t254	3	5	705685653		
+p426-t254	3	6	96182304		
+p426-t254	3	7	801867957		
+p426-t254	4	2	713484098		
+p426-t254	4	3	100573059		
+p426-t254	4	4	814057157		
+p426-t254	4	5	713484098		
+p426-t254	4	6	98646610		
+p426-t254	4	7	812130708		
+p426-t254	7	2	705685653		
+p426-t254	7	3	105369471		
+p426-t254	7	4	811055124		
+p426-t254	7	5	705685653		
+p426-t254	7	6	104116640		
+p426-t254	7	7	809802293		

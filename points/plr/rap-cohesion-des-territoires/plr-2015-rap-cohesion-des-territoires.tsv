@@ -5,12 +5,219 @@ p010-t400	2	3	18.8		exercice:2014 publication:plr statut:realisation
 p010-t400	2	4	18.7		exercice:2015 publication:plf statut:prevision
 p010-t400	2	5	18.9		exercice:2015 publication:plr statut:prevision
 p010-t400	2	7	18.7		exercice:2017 publication:plf statut:objectif
+p012-t286	*	*			budget:budget-general etape:execution exercice:2015 mission:egalite-des-territoires-et-logement unite:euro
+p012-t286	21	1	12810041662		grandeur:ae
+p012-t286	21	2	12803424384		grandeur:cp
+p013-t231	*	*			budget:budget-general etape:execution exercice:2015 mission:egalite-des-territoires-et-logement unite:euro
+p013-t231	*	3			grandeur:ae
+p013-t231	*	5			grandeur:cp
+p013-t231	1	*			programme:p177
+p013-t231	3	*			action:p177-11 programme:p177
+p013-t231	5	*			action:p177-12 programme:p177
+p013-t231	7	*			action:p177-14 programme:p177
+p013-t231	9	*			programme:p109
+p013-t231	11	*			action:p109-01 programme:p109
+p013-t231	13	*			action:p109-02 programme:p109
+p013-t231	15	*			action:p109-03 programme:p109
+p013-t231	17	*			programme:p135
+p013-t231	19	*			action:p135-01 programme:p135
+p013-t231	21	*			action:p135-02 programme:p135
+p013-t231	23	*			action:p135-03 programme:p135
+p013-t231	25	*			action:p135-04 programme:p135
+p013-t231	27	*			action:p135-05 programme:p135
+p013-t231	29	*			action:p135-07 programme:p135
+p013-t231	1	3	1590260397		
+p013-t231	1	5	1591274923		
+p013-t231	3	3	64999745		
+p013-t231	3	5	65020323		
+p013-t231	5	3	1508474086		
+p013-t231	5	5	1508951894		
+p013-t231	7	3	16786566		
+p013-t231	7	5	17302706		
+p013-t231	9	3	10754317721		
+p013-t231	9	5	10754317721		
+p013-t231	11	3	10743115591		
+p013-t231	11	5	10743115591		
+p013-t231	13	3	7427998		
+p013-t231	13	5	7427998		
+p013-t231	15	3	3774132		
+p013-t231	15	5	3774132		
+p013-t231	17	3	465463544		
+p013-t231	17	5	457831740		
+p013-t231	19	3	293569981		
+p013-t231	19	5	306916195		
+p013-t231	21	3	3583400		
+p013-t231	21	5	3583400		
+p013-t231	23	3	4781729		
+p013-t231	23	5	5078307		
+p013-t231	25	3	72409320		
+p013-t231	25	5	68577061		
+p013-t231	27	3	17477454		
+p013-t231	27	5	17960713		
+p013-t231	29	3	73641660		
+p013-t231	29	5	55716064		
+p033-t255	*	*			budget:budget-general exercice:2015 grandeur:ae mission:egalite-des-territoires-et-logement programme:p177 unite:euro
+p033-t255	*	2			titre:t3
+p033-t255	*	3			titre:t6
+p033-t255	0	*			action:p177-11 etape:lfi
+p033-t255	1	*			action:p177-11 etape:execution
+p033-t255	2	*			action:p177-12 etape:lfi
+p033-t255	3	*			action:p177-12 etape:execution
+p033-t255	4	*			action:p177-14 etape:lfi
+p033-t255	5	*			action:p177-14 etape:execution
+p033-t255	6	*			etape:lfi
+p033-t255	10	*			etape:execution
+p033-t255	0	3	60911798		
+p033-t255	0	4	60911798		
+p033-t255	1	2	107833		
+p033-t255	1	3	64891912		
+p033-t255	1	4	64999745		
+p033-t255	2	3	1289364935		
+p033-t255	2	4	1289364935		
+p033-t255	3	2	6882969		
+p033-t255	3	3	1501591117		
+p033-t255	3	4	1508474086		
+p033-t255	4	2	200000		
+p033-t255	4	3	15483600		
+p033-t255	4	4	15683600		
+p033-t255	5	2	1503597		
+p033-t255	5	3	15282969		
+p033-t255	5	4	16786566		
+p033-t255	6	2	200000		
+p033-t255	6	3	1365760333		
+p033-t255	6	4	1365960333		
+p033-t255	10	2	8494399		
+p033-t255	10	3	1581765998		
+p033-t255	10	4	1590260397		
+p033-t488	*	*			budget:budget-general exercice:2015 grandeur:cp mission:egalite-des-territoires-et-logement programme:p177 unite:euro
+p033-t488	*	2			titre:t3
+p033-t488	*	3			titre:t6
+p033-t488	0	*			action:p177-11 etape:lfi
+p033-t488	1	*			action:p177-11 etape:execution
+p033-t488	2	*			action:p177-12 etape:lfi
+p033-t488	3	*			action:p177-12 etape:execution
+p033-t488	4	*			action:p177-14 etape:lfi
+p033-t488	5	*			action:p177-14 etape:execution
+p033-t488	6	*			etape:lfi
+p033-t488	10	*			etape:execution
+p033-t488	0	3	60911798		
+p033-t488	0	4	60911798		
+p033-t488	1	2	85830		
+p033-t488	1	3	64934493		
+p033-t488	1	4	65020323		
+p033-t488	2	3	1289364935		
+p033-t488	2	4	1289364935		
+p033-t488	3	2	7442293		
+p033-t488	3	3	1501509601		
+p033-t488	3	4	1508951894		
+p033-t488	4	2	200000		
+p033-t488	4	3	15483600		
+p033-t488	4	4	15683600		
+p033-t488	5	2	2246028		
+p033-t488	5	3	15056678		
+p033-t488	5	4	17302706		
+p033-t488	6	2	200000		
+p033-t488	6	3	1365760333		
+p033-t488	6	4	1365960333		
+p033-t488	10	2	9774151		
+p033-t488	10	3	1581500772		
+p033-t488	10	4	1591274923		
+p040-t224	*	*			budget:budget-general exercice:2015 mission:egalite-des-territoires-et-logement programme:p177 unite:euro
+p040-t224	*	3			grandeur:ae titre:hors-t2
+p040-t224	*	4			etape:execution grandeur:ae
+p040-t224	*	6			grandeur:cp titre:hors-t2
+p040-t224	*	7			etape:execution grandeur:cp
+p040-t224	0	*			action:p177-11 etape:lfi
+p040-t224	1	*			action:p177-11
+p040-t224	2	*			action:p177-12 etape:lfi
+p040-t224	3	*			action:p177-12
+p040-t224	4	*			action:p177-14 etape:lfi
+p040-t224	5	*			action:p177-14
+p040-t224	6	*			etape:lfi
+p040-t224	0	3	60911798		
+p040-t224	0	6	60911798		
+p040-t224	1	3	64999745		etape:execution
+p040-t224	1	4	64999745		
+p040-t224	1	6	65020323		etape:execution
+p040-t224	1	7	65020323		
+p040-t224	2	3	1289364935		
+p040-t224	2	6	1289364935		
+p040-t224	3	3	1508474086		etape:execution
+p040-t224	3	4	1508474086		
+p040-t224	3	6	1508951894		etape:execution
+p040-t224	3	7	1508951894		
+p040-t224	4	3	15683600		
+p040-t224	4	6	15683600		
+p040-t224	5	3	16786566		etape:execution
+p040-t224	5	4	16786566		
+p040-t224	5	6	17302706		etape:execution
+p040-t224	5	7	17302706		
+p040-t224	6	3	1365960333		
+p040-t224	6	6	1365960333		
+p040-t224	9	3	1590260397		etape:execution
+p040-t224	9	4	1590260397		
+p040-t224	9	6	1591274923		etape:execution
+p040-t224	9	7	1591274923		
 p063-t320	*	*			indicateur:taux-d-effort-net-median-des-beneficiaires-d-aides-personnelles-au-logement mission:egalite-des-territoires-et-logement point-de-vue:citoyen programme:p109 unite:pourcentage
 p063-t320	2	2	18.7		edition:2015 exercice:2013 publication:plr statut:realisation
 p063-t320	2	3	18.8		edition:2015 exercice:2014 publication:plr statut:realisation
 p063-t320	2	4	18.7		edition:2015 exercice:2015 publication:plf statut:prevision
 p063-t320	2	5	18.9		edition:2016 exercice:2015 publication:plf statut:prevision
 p063-t320	2	7	18.7		edition:2015 exercice:2017 publication:plf statut:objectif
+p065-t255	*	*			budget:budget-general exercice:2015 grandeur:ae mission:egalite-des-territoires-et-logement programme:p109 titre:t6 unite:euro
+p065-t255	0	2	10966949723		action:p109-01 etape:lfi
+p065-t255	1	2	10743115591		action:p109-01 etape:execution
+p065-t255	2	2	8068000		action:p109-02 etape:lfi
+p065-t255	3	2	7427998		action:p109-02 etape:execution
+p065-t255	4	2	9300000		action:p109-03 etape:lfi
+p065-t255	5	2	3774132		action:p109-03 etape:execution
+p065-t255	6	2	10984317723		etape:lfi
+p065-t255	10	2	10754317721		etape:execution
+p065-t494	*	*			budget:budget-general exercice:2015 grandeur:cp mission:egalite-des-territoires-et-logement programme:p109 titre:t6 unite:euro
+p065-t494	0	2	10966949723		action:p109-01 etape:lfi
+p065-t494	1	2	10743115591		action:p109-01 etape:execution
+p065-t494	2	2	8068000		action:p109-02 etape:lfi
+p065-t494	3	2	7427998		action:p109-02 etape:execution
+p065-t494	4	2	9300000		action:p109-03 etape:lfi
+p065-t494	5	2	3774132		action:p109-03 etape:execution
+p065-t494	6	2	10984317723		etape:lfi
+p065-t494	10	2	10754317721		etape:execution
+p071-t224	*	*			budget:budget-general exercice:2015 mission:egalite-des-territoires-et-logement programme:p109 unite:euro
+p071-t224	*	3			grandeur:ae titre:hors-t2
+p071-t224	*	4			etape:execution grandeur:ae
+p071-t224	*	6			grandeur:cp titre:hors-t2
+p071-t224	*	7			etape:execution grandeur:cp
+p071-t224	0	*			action:p109-01 etape:lfi
+p071-t224	1	*			action:p109-01
+p071-t224	2	*			action:p109-02 etape:lfi
+p071-t224	3	*			action:p109-02
+p071-t224	4	*			action:p109-03 etape:lfi
+p071-t224	5	*			action:p109-03
+p071-t224	6	*			etape:lfi
+p071-t224	0	3	10966949723		
+p071-t224	0	6	10966949723		
+p071-t224	1	3	10743115591		etape:execution
+p071-t224	1	4	10743115591		
+p071-t224	1	6	10743115591		etape:execution
+p071-t224	1	7	10743115591		
+p071-t224	2	3	8068000		
+p071-t224	2	6	8068000		
+p071-t224	3	3	7427998		etape:execution
+p071-t224	3	4	7427998		
+p071-t224	3	6	7427998		etape:execution
+p071-t224	3	7	7427998		
+p071-t224	4	3	9300000		
+p071-t224	4	6	9300000		
+p071-t224	5	3	3774132		etape:execution
+p071-t224	5	4	3774132		
+p071-t224	5	6	3774132		etape:execution
+p071-t224	5	7	3774132		
+p071-t224	6	3	10984317723		
+p071-t224	6	6	10984317723		
+p071-t224	9	3	10754317721		etape:execution
+p071-t224	9	4	10754317721		
+p071-t224	9	6	10754317721		etape:execution
+p071-t224	9	7	10754317721		
 p089-t256	*	*			mission:egalite-des-territoires-et-logement point-de-vue:citoyen programme:p135 unite:pourcentage
 p089-t256	*	2			edition:2015 exercice:2013 publication:plr statut:realisation
 p089-t256	*	3			edition:2015 exercice:2014 publication:plr statut:realisation
@@ -39,3 +246,220 @@ p092-t232	0	4	31		edition:2015 exercice:2015 publication:plf statut:prevision
 p092-t232	0	5	38		edition:2016 exercice:2015 publication:plf statut:prevision
 p092-t232	0	6	37		edition:2015 exercice:2015 publication:plr statut:realisation
 p092-t232	0	7	31		edition:2015 exercice:2017 publication:plf statut:objectif
+p096-t255	*	*			budget:budget-general exercice:2015 grandeur:ae mission:egalite-des-territoires-et-logement programme:p135 unite:euro
+p096-t255	*	2			titre:t3
+p096-t255	*	3			titre:t5
+p096-t255	*	4			titre:t6
+p096-t255	*	5			etape:execution titre:t7
+p096-t255	0	*			action:p135-01 etape:lfi
+p096-t255	1	*			action:p135-01 etape:execution
+p096-t255	2	*			action:p135-02 etape:lfi
+p096-t255	3	*			action:p135-02 etape:execution
+p096-t255	4	*			action:p135-03 etape:lfi
+p096-t255	5	*			action:p135-03 etape:execution
+p096-t255	6	*			action:p135-04 etape:lfi
+p096-t255	7	*			action:p135-04
+p096-t255	8	*			action:p135-05 etape:lfi
+p096-t255	9	*			action:p135-05
+p096-t255	10	*			action:p135-07 etape:lfi
+p096-t255	11	*			action:p135-07 etape:execution
+p096-t255	13	*			etape:lfi
+p096-t255	0	2	5000000		
+p096-t255	0	4	375816848		
+p096-t255	0	6	380816848		
+p096-t255	1	2	344072		
+p096-t255	1	4	293225909		
+p096-t255	1	6	293569981		
+p096-t255	2	2	3895000		
+p096-t255	2	6	3895000		
+p096-t255	3	2	3583400		
+p096-t255	3	6	3583400		
+p096-t255	4	2	804000		
+p096-t255	4	4	4016000		
+p096-t255	4	6	4820000		
+p096-t255	5	2	2171525		
+p096-t255	5	4	2610204		
+p096-t255	5	6	4781729		
+p096-t255	6	2	44098914		
+p096-t255	6	4	4776651		
+p096-t255	6	6	48875565		
+p096-t255	7	2	-13125141		etape:execution
+p096-t255	7	4	85147461		etape:execution
+p096-t255	7	5	387000		
+p096-t255	7	6	72409320		etape:execution
+p096-t255	8	2	10229405		
+p096-t255	8	3	4655595		
+p096-t255	8	4	13000		
+p096-t255	8	6	14898000		
+p096-t255	9	2	12663560		etape:execution
+p096-t255	9	3	3180968		etape:execution
+p096-t255	9	4	1631926		etape:execution
+p096-t255	9	5	1000		
+p096-t255	9	6	17477454		etape:execution
+p096-t255	10	2	8204525		
+p096-t255	10	4	136720105		
+p096-t255	10	6	144924630		
+p096-t255	11	2	6433035		
+p096-t255	11	4	67208625		
+p096-t255	11	6	73641660		
+p096-t255	13	2	72231844		
+p096-t255	13	3	4655595		
+p096-t255	13	4	521342604		
+p096-t255	13	6	598230043		
+p096-t255	17	2	12070451		etape:execution
+p096-t255	17	3	3180968		etape:execution
+p096-t255	17	4	449824125		etape:execution
+p096-t255	17	5	388000		
+p096-t255	17	6	465463544		etape:execution
+p097-t256	*	*			budget:budget-general exercice:2015 grandeur:cp mission:egalite-des-territoires-et-logement programme:p135 unite:euro
+p097-t256	*	2			titre:t3
+p097-t256	*	3			titre:t5
+p097-t256	*	4			titre:t6
+p097-t256	*	5			etape:execution titre:t7
+p097-t256	0	*			action:p135-01 etape:lfi
+p097-t256	1	*			action:p135-01 etape:execution
+p097-t256	2	*			action:p135-02 etape:lfi
+p097-t256	3	*			action:p135-02 etape:execution
+p097-t256	4	*			action:p135-03 etape:lfi
+p097-t256	5	*			action:p135-03 etape:execution
+p097-t256	6	*			action:p135-04 etape:lfi
+p097-t256	7	*			action:p135-04
+p097-t256	8	*			action:p135-05 etape:lfi
+p097-t256	9	*			action:p135-05
+p097-t256	10	*			action:p135-07 etape:lfi
+p097-t256	11	*			action:p135-07 etape:execution
+p097-t256	13	*			etape:lfi
+p097-t256	0	2	5000000		
+p097-t256	0	4	142216848		
+p097-t256	0	6	147216848		
+p097-t256	1	2	2346414		
+p097-t256	1	4	304569781		
+p097-t256	1	6	306916195		
+p097-t256	2	2	3895000		
+p097-t256	2	6	3895000		
+p097-t256	3	2	3583400		
+p097-t256	3	6	3583400		
+p097-t256	4	2	804000		
+p097-t256	4	4	4016000		
+p097-t256	4	6	4820000		
+p097-t256	5	2	2559115		
+p097-t256	5	4	2519192		
+p097-t256	5	6	5078307		
+p097-t256	6	2	44098914		
+p097-t256	6	4	4776651		
+p097-t256	6	6	48875565		
+p097-t256	7	2	-16769447		etape:execution
+p097-t256	7	4	85346508		etape:execution
+p097-t256	7	5	0		
+p097-t256	7	6	68577061		etape:execution
+p097-t256	8	2	10229405		
+p097-t256	8	3	4655595		
+p097-t256	8	4	13000		
+p097-t256	8	6	14898000		
+p097-t256	9	2	13412139		etape:execution
+p097-t256	9	3	2211615		etape:execution
+p097-t256	9	4	2336959		etape:execution
+p097-t256	9	5	0		
+p097-t256	9	6	17960713		etape:execution
+p097-t256	10	2	8204525		
+p097-t256	10	4	51720105		
+p097-t256	10	6	59924630		
+p097-t256	11	2	7255778		
+p097-t256	11	4	48460286		
+p097-t256	11	6	55716064		
+p097-t256	13	2	72231844		
+p097-t256	13	3	4655595		
+p097-t256	13	4	202742604		
+p097-t256	13	6	279630043		
+p097-t256	17	2	12387399		etape:execution
+p097-t256	17	3	2211615		etape:execution
+p097-t256	17	4	443232726		etape:execution
+p097-t256	17	5	0		
+p097-t256	17	6	457831740		etape:execution
+p111-t224	*	*			budget:budget-general exercice:2015 mission:egalite-des-territoires-et-logement programme:p135 unite:euro
+p111-t224	*	3			grandeur:ae titre:hors-t2
+p111-t224	*	4			etape:execution grandeur:ae
+p111-t224	*	6			grandeur:cp titre:hors-t2
+p111-t224	*	7			etape:execution grandeur:cp
+p111-t224	0	*			action:p135-01 etape:lfi
+p111-t224	1	*			action:p135-01
+p111-t224	2	*			action:p135-02 etape:lfi
+p111-t224	3	*			action:p135-02
+p111-t224	4	*			action:p135-03 etape:lfi
+p111-t224	5	*			action:p135-03
+p111-t224	6	*			action:p135-04 etape:lfi
+p111-t224	7	*			action:p135-04
+p111-t224	8	*			action:p135-05 etape:lfi
+p111-t224	9	*			action:p135-05
+p111-t224	10	*			action:p135-07 etape:lfi
+p111-t224	11	*			action:p135-07
+p111-t224	13	*			etape:lfi
+p111-t224	0	3	380816848		
+p111-t224	0	6	147216848		
+p111-t224	1	3	293569981		etape:execution
+p111-t224	1	4	293569981		
+p111-t224	1	6	306916195		etape:execution
+p111-t224	1	7	306916195		
+p111-t224	2	3	3895000		
+p111-t224	2	6	3895000		
+p111-t224	3	3	3583400		etape:execution
+p111-t224	3	4	3583400		
+p111-t224	3	6	3583400		etape:execution
+p111-t224	3	7	3583400		
+p111-t224	4	3	4820000		
+p111-t224	4	6	4820000		
+p111-t224	5	3	4781729		etape:execution
+p111-t224	5	4	4781729		
+p111-t224	5	6	5078307		etape:execution
+p111-t224	5	7	5078307		
+p111-t224	6	3	48875565		
+p111-t224	6	6	48875565		
+p111-t224	7	3	72409320		etape:execution
+p111-t224	7	4	72409320		
+p111-t224	7	6	68577061		etape:execution
+p111-t224	7	7	68577061		
+p111-t224	8	3	14898000		
+p111-t224	8	6	14898000		
+p111-t224	9	3	17477454		etape:execution
+p111-t224	9	4	17477454		
+p111-t224	9	6	17960713		etape:execution
+p111-t224	9	7	17960713		
+p111-t224	10	3	144924630		
+p111-t224	10	6	59924630		
+p111-t224	11	3	73641660		etape:execution
+p111-t224	11	4	73641660		
+p111-t224	11	6	55716064		etape:execution
+p111-t224	11	7	55716064		
+p111-t224	13	3	598230043		
+p111-t224	13	6	279630043		
+p111-t224	16	3	465463544		etape:execution
+p111-t224	16	4	465463544		
+p111-t224	16	6	457831740		etape:execution
+p111-t224	16	7	457831740		
+p153-t255	*	*			budget:budget-general etape:lfi exercice:2015 grandeur:ae mission:egalite-des-territoires-et-logement programme:p337 titre:t2 unite:euro
+p153-t255	0	1	660619702		action:p337-01
+p153-t255	1	1	116573150		action:p337-02
+p153-t255	2	1	777192852		
+p153-t493	*	*			budget:budget-general etape:lfi exercice:2015 grandeur:cp mission:egalite-des-territoires-et-logement programme:p337 titre:t2 unite:euro
+p153-t493	0	1	660619702		action:p337-01
+p153-t493	1	1	116573150		action:p337-02
+p153-t493	2	1	777192852		
+p157-t224	*	*			budget:budget-general etape:lfi exercice:2015 mission:egalite-des-territoires-et-logement programme:p337 unite:euro
+p157-t224	*	1			grandeur:ae titre:t2
+p157-t224	*	2			grandeur:ae titre:hors-t2
+p157-t224	*	4			grandeur:cp titre:t2
+p157-t224	*	5			grandeur:cp titre:hors-t2
+p157-t224	0	*			action:p337-01
+p157-t224	1	*			action:p337-02
+p157-t224	0	1	660619702		
+p157-t224	0	2	0		
+p157-t224	0	4	660619702		
+p157-t224	0	5	0		
+p157-t224	1	1	116573150		
+p157-t224	1	2	0		
+p157-t224	1	4	116573150		
+p157-t224	1	5	0		
+p157-t224	2	1	777192852		
+p157-t224	2	2	0		
+p157-t224	2	4	777192852		
+p157-t224	2	5	0		

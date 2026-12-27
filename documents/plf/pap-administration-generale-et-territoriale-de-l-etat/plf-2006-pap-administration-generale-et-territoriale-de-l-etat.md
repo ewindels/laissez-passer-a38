@@ -225,14 +225,10 @@ Autorisations d’engagement
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Coordination de la sécurité des |  |  |  |  |  |
-|  | personnes et des biens | 199.618.386 | 46.134.592 |  | 245.752.978 | 4.042 |
-| › 02 | Garantie de l’identité et de la |  |  |  |  |  |
-|  | nationalité, délivrance de titres | 528.489.075 | 108.721.404 | 73.580.000 | 710.790.479 | 281.704 |
-| › 03 | Contrôle de légalité et conseil aux |  |  |  |  |  |
-|  | collectivités territoriales | 169.958.514 | 36.240.468 |  | 206.198.982 | 3.148 |
-| › 04 | Pilotage territorial des politiques |  |  |  |  |  |
-|  | gouvernementales | 368.179.735 | 142.041.201 |  | 510.220.936 | 18.551.464 |
+| 01 | Coordination de la sécurité des personnes et des biens | 199.618.386 | 46.134.592 |  | 245.752.978 | 4.042 |
+| › 02 | Garantie de l’identité et de la nationalité, délivrance de titres | 528.489.075 | 108.721.404 | 73.580.000 | 710.790.479 | 281.704 |
+| › 03 | Contrôle de légalité et conseil aux collectivités territoriales | 169.958.514 | 36.240.468 |  | 206.198.982 | 3.148 |
+| › 04 | Pilotage territorial des politiques gouvernementales | 368.179.735 | 142.041.201 |  | 510.220.936 | 18.551.464 |
 | › 05 | Animation du réseau des préfectures | 1.619.266 | 88.253 | 65.707.976 | 67.415.495 | 1.206.093 |
 | Totaux |  | 1.267.864.976 | 333.225.918 | 139.287.976 | 1.740.378.870 | 20.046.451 |
 <!-- /tableau -->
@@ -244,14 +240,10 @@ Crédits de paiement
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Coordination de la sécurité des |  |  |  |  |  |
-|  | personnes et des biens | 199.618.386 | 35.691.483 |  | 235.309.869 | 4.042 |
-| › 02 | Garantie de l’identité et de la |  |  |  |  |  |
-|  | nationalité, délivrance de titres | 528.489.075 | 84.111.032 | 6.016.000 | 618.616.107 | 281.704 |
-| › 03 | Contrôle de légalité et conseil aux |  |  |  |  |  |
-|  | collectivités territoriales | 169.958.514 | 28.037.011 |  | 197.995.525 | 3.148 |
-| › 04 | Pilotage territorial des politiques |  |  |  |  |  |
-|  | gouvernementales | 368.179.735 | 109.888.500 |  | 478.068.235 | 18.551.464 |
+| 01 | Coordination de la sécurité des personnes et des biens | 199.618.386 | 35.691.483 |  | 235.309.869 | 4.042 |
+| › 02 | Garantie de l’identité et de la nationalité, délivrance de titres | 528.489.075 | 84.111.032 | 6.016.000 | 618.616.107 | 281.704 |
+| › 03 | Contrôle de légalité et conseil aux collectivités territoriales | 169.958.514 | 28.037.011 |  | 197.995.525 | 3.148 |
+| › 04 | Pilotage territorial des politiques gouvernementales | 368.179.735 | 109.888.500 |  | 478.068.235 | 18.551.464 |
 | › 05 | Animation du réseau des préfectures | 1.619.266 | 88.253 | 54.918.000 | 56.625.519 | 1.206.093 |
 | Totaux |  | 1.267.864.976 | 257.816.279 | 60.934.000 | 1.586.615.255 | 20.046.451 |
 <!-- /tableau -->
@@ -1704,8 +1696,7 @@ Autorisations d’engagement
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Financement des partis |  |  |  | 73.479.408 | 73.479.408 |  |
 | 02 | Organisation des élections | 1.550.000 | 15.887.992 | 100.000 | 2.450.000 | 19.987.992 |  |
-| 03 | Commission nationale des comptes de campagne et des financements |  |  |  |  |  |  |
-|  | politiques | 1.727.608 | 1.468.190 |  |  | 3.195.798 |  |
+| 03 | Commission nationale des comptes de campagne et des financements politiques | 1.727.608 | 1.468.190 |  |  | 3.195.798 |  |
 | 04 | Cultes | 52.855.535 |  | 500.000 | 1.059.650 | 54.415.185 |  |
 | 05 | Vie associative et soutien | 1.870.801 | 566.200 |  |  | 2.437.001 |  |
 | Totaux |  | 58.003.944 | 17.922.382 | 600.000 | 76.989.058 | 153.515.384 |  |
@@ -1720,8 +1711,7 @@ Crédits de paiement
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Financement des partis |  |  |  | 73.479.408 | 73.479.408 |  |
 | 02 | Organisation des élections | 1.550.000 | 14.061.800 | 100.000 | 2.450.000 | 18.161.800 |  |
-| 03 | Commission nationale des comptes de campagne et des financements |  |  |  |  |  |  |
-|  | politiques | 1.727.608 | 1.294.382 |  |  | 3.021.990 |  |
+| 03 | Commission nationale des comptes de campagne et des financements politiques | 1.727.608 | 1.294.382 |  |  | 3.021.990 |  |
 | 04 | Cultes | 52.855.535 |  | 300.000 | 1.059.650 | 54.215.185 |  |
 | 05 | Vie associative et soutien | 1.870.801 | 566.200 |  |  | 2.437.001 |  |
 | Totaux |  | 58.003.944 | 15.922.382 | 400.000 | 76.989.058 | 151.315.384 |  |
@@ -2669,13 +2659,10 @@ Autorisations d’engagement
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | État-major | 13.485.123 | 7.897.448 |  | 160.071 | 21.542.642 | 192.140 |
 | 02 | Expertise, audit, prévision, études | 10.535.584 | 6.409.330 | 305.000 |  | 17.249.914 | 134.000 |
-| 03 | Système d’information et de |  |  |  |  |  |  |
-|  | communication | 72.972.210 | 69.411.320 | 21.369.000 |  | 163.752.530 | 535.000 |
-| 04 | Fonction soutien de gestion des |  |  |  |  |  |  |
-|  | ressources humaines | 96.931.362 | 32.480.579 | 2.000.000 | 500.000 | 131.911.941 | 1.053.728 |
+| 03 | Système d’information et de communication | 72.972.210 | 69.411.320 | 21.369.000 |  | 163.752.530 | 535.000 |
+| 04 | Fonction soutien de gestion des ressources humaines | 96.931.362 | 32.480.579 | 2.000.000 | 500.000 | 131.911.941 | 1.053.728 |
 | 05 | Affaires financières et immobilières | 14.182.723 | 200.908.784 | 13.200.000 |  | 228.291.507 | 430.000 |
-| 06 | Conseil juridique et traitement du |  |  |  |  |  |  |
-|  | contentieux |  | 82.396.922 |  |  | 82.396.922 |  |
+| 06 | Conseil juridique et traitement du contentieux |  | 82.396.922 |  |  | 82.396.922 |  |
 | 07 | Libertés publiques | 15.577.520 | 2.302.480 |  |  | 17.880.000 |  |
 | Totaux |  | 223.684.522 | 401.806.863 | 36.874.000 | 660.071 | 663.025.456 | 2.344.868 |
 <!-- /tableau -->
@@ -2689,13 +2676,10 @@ Crédits de paiement
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | État-major | 13.485.123 | 7.897.448 |  | 160.071 | 21.542.642 | 192.140 |
 | 02 | Expertise, audit, prévision, études | 10.535.584 | 6.409.330 | 200.000 |  | 17.144.914 | 134.000 |
-| 03 | Système d’information et de |  |  |  |  |  |  |
-|  | communication | 72.972.210 | 59.890.972 | 12.172.000 |  | 145.035.182 | 535.000 |
-| 04 | Fonction soutien de gestion des |  |  |  |  |  |  |
-|  | ressources humaines | 96.931.362 | 32.480.579 | 1.000.000 | 500.000 | 130.911.941 | 1.053.728 |
+| 03 | Système d’information et de communication | 72.972.210 | 59.890.972 | 12.172.000 |  | 145.035.182 | 535.000 |
+| 04 | Fonction soutien de gestion des ressources humaines | 96.931.362 | 32.480.579 | 1.000.000 | 500.000 | 130.911.941 | 1.053.728 |
 | 05 | Affaires financières et immobilières | 14.182.723 | 37.148.784 | 9.100.000 |  | 60.431.507 | 430.000 |
-| 06 | Conseil juridique et traitement du |  |  |  |  |  |  |
-|  | contentieux |  | 82.396.922 |  |  | 82.396.922 |  |
+| 06 | Conseil juridique et traitement du contentieux |  | 82.396.922 |  |  | 82.396.922 |  |
 | 07 | Libertés publiques | 15.577.520 | 2.302.480 |  |  | 17.880.000 |  |
 | Totaux |  | 223.684.522 | 228.526.515 | 22.472.000 | 660.071 | 475.343.108 | 2.344.868 |
 <!-- /tableau -->

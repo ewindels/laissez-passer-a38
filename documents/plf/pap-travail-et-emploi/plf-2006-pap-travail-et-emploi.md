@@ -1089,12 +1089,10 @@ Autorisations d’engagement
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- |
-| 01 | Indemnisation des demandeurs d’emploi et rapprochement de l’offre et |  |  |  |  |
-|  | de la demande d’emploi | 1.488.426.078 | 1.398.979.000 | 2.887.405.078 |  |
+| 01 | Indemnisation des demandeurs d’emploi et rapprochement de l’offre et de la demande d’emploi | 1.488.426.078 | 1.398.979.000 | 2.887.405.078 |  |
 | 01-01 Indemnisation des demandeurs d’emploi |  | 85.281.000 | 1.248.979.000 | 1.334.260.000 |  |
 | 01-02 Rapprochement de l’offre et de la demande d’emploi |  | 1.403.145.078 | 150.000.000 | 1.553.145.078 |  |
-| 02 | Mise en situation d’emploi des publics |  |  |  |  |
-|  | fragiles | 147.624.187 | 4.481.060.735 | 4.628.684.922 | 25.900.000 |
+| 02 | Mise en situation d’emploi des publics fragiles | 147.624.187 | 4.481.060.735 | 4.628.684.922 | 25.900.000 |
 | 02-01 Construction de parcours vers l’emploi durable |  | 40.614.187 | 3.696.945.813 | 3.737.560.000 |  |
 | 02-02 Accompagnement des publics les plus en difficultés |  | 107.010.000 | 784.114.922 | 891.124.922 | 25.900.000 |
 | Totaux |  | 1.636.050.265 | 5.880.039.735 | 7.516.090.000 | 25.900.000 |
@@ -1107,12 +1105,10 @@ Crédits de paiement
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- |
-| 01 | Indemnisation des demandeurs d’emploi et rapprochement de l’offre et |  |  |  |  |
-|  | de la demande d’emploi | 1.488.426.078 | 1.377.479.000 | 2.865.905.078 |  |
+| 01 | Indemnisation des demandeurs d’emploi et rapprochement de l’offre et de la demande d’emploi | 1.488.426.078 | 1.377.479.000 | 2.865.905.078 |  |
 | 01-01 Indemnisation des demandeurs d’emploi |  | 85.281.000 | 1.248.979.000 | 1.334.260.000 |  |
 | 01-02 Rapprochement de l’offre et de la demande d’emploi |  | 1.403.145.078 | 128.500.000 | 1.531.645.078 |  |
-| 02 | Mise en situation d’emploi des publics |  |  |  |  |
-|  | fragiles | 147.624.187 | 4.088.875.235 | 4.236.499.422 | 25.900.000 |
+| 02 | Mise en situation d’emploi des publics fragiles | 147.624.187 | 4.088.875.235 | 4.236.499.422 | 25.900.000 |
 | 02-01 Construction de parcours vers l’emploi durable |  | 40.614.187 | 3.304.760.313 | 3.345.374.500 |  |
 | 02-02 Accompagnement des publics les plus en difficultés |  | 107.010.000 | 784.114.922 | 891.124.922 | 25.900.000 |
 | Totaux |  | 1.636.050.265 | 5.466.354.235 | 7.102.404.500 | 25.900.000 |
@@ -1131,10 +1127,8 @@ Autorisations d’engagement
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2005 | Prévisions de fonds de concours 2005 |
 | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Indemnisation des demandeurs d’emploi et rapprochement de l’offre et |  |  |  |  |  |
-|  | de la demande d’emploi | 1.439.711.481 | 0 | 1.576.748.814 | 3.016.460.295 |  |
-| › 02 | Mise en situation d’emploi des publics |  |  |  |  |  |
-|  | fragiles | 112.834.750 |  | 4.269.056.570 | 4.381.891.320 |  |
+| 01 | Indemnisation des demandeurs d’emploi et rapprochement de l’offre et de la demande d’emploi | 1.439.711.481 | 0 | 1.576.748.814 | 3.016.460.295 |  |
+| › 02 | Mise en situation d’emploi des publics fragiles | 112.834.750 |  | 4.269.056.570 | 4.381.891.320 |  |
 | Totaux |  | 1.552.546.231 | 0 | 5.845.805.384 | 7.398.351.615 |  |
 <!-- /tableau -->
 
@@ -1145,10 +1139,8 @@ Crédits de paiement
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2005 | Prévisions de fonds de concours 2005 |
 | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Indemnisation des demandeurs d’emploi et rapprochement de l’offre et |  |  |  |  |  |
-|  | de la demande d’emploi | 1.445.092.481 | 300.000 | 1.321.748.814 | 2.767.141.295 |  |
-| › 02 | Mise en situation d’emploi des publics |  |  |  |  |  |
-|  | fragiles | 112.834.750 |  | 4.269.056.570 | 4.381.891.320 |  |
+| 01 | Indemnisation des demandeurs d’emploi et rapprochement de l’offre et de la demande d’emploi | 1.445.092.481 | 300.000 | 1.321.748.814 | 2.767.141.295 |  |
+| › 02 | Mise en situation d’emploi des publics fragiles | 112.834.750 |  | 4.269.056.570 | 4.381.891.320 |  |
 | Totaux |  | 1.557.927.231 | 300.000 | 5.590.805.384 | 7.149.032.615 |  |
 <!-- /tableau -->
 
@@ -3564,12 +3556,10 @@ Autorisations d’engagement
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- |
-| 01 | Anticipation des mutations et développement de la mobilité |  |  |  |  |
-|  | professionnelle | 6.160.000 | 533.363.857 | 539.523.857 | 168.420.000 |
+| 01 | Anticipation des mutations et développement de la mobilité professionnelle | 6.160.000 | 533.363.857 | 539.523.857 | 168.420.000 |
 | 01-01 Stimulation et accompagnement de projets collectifs favorables au développement de l’emploi et des ressources humaines |  |  | 97.816.135 | 97.816.135 |  |
 | 01-02 Implication des branches et des entreprises dans la prévention du licenciement et le reclassement des salariés grâce au développement de la mobilité professionnelle |  | 6.160.000 | 435.547.722 | 441.707.722 | 168.420.000 |
-| 02 | Amélioration de l’accès des actifs à la |  |  |  |  |
-|  | qualification | 555.721.513 | 3.300.222.551 | 3.855.944.064 |  |
+| 02 | Amélioration de l’accès des actifs à la qualification | 555.721.513 | 3.300.222.551 | 3.855.944.064 |  |
 | 02-01 Développement de l’alternance à tous les âges |  |  | 2.083.517.035 | 2.083.517.035 |  |
 | 02-02 Réduction des inégalité dans l’accès à la formation et à la qualification |  | 500.001.513 | 1.197.955.526 | 1.697.957.039 |  |
 | 02-03 Reconnaissance des compétences acquises par les personnes |  | 55.720.000 | 18.749.990 | 74.469.990 |  |
@@ -3583,12 +3573,10 @@ Crédits de paiement
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- |
-| 01 | Anticipation des mutations et développement de la mobilité |  |  |  |  |
-|  | professionnelle | 6.160.000 | 523.423.857 | 529.583.857 | 168.420.000 |
+| 01 | Anticipation des mutations et développement de la mobilité professionnelle | 6.160.000 | 523.423.857 | 529.583.857 | 168.420.000 |
 | 01-01 Stimulation et accompagnement de projets collectifs favorables au développement de l’emploi et des ressources humaines |  |  | 87.876.135 | 87.876.135 |  |
 | 01-02 Implication des branches et des entreprises dans la prévention du licenciement et le reclassement des salariés grâce au développement de la mobilité professionnelle |  | 6.160.000 | 435.547.722 | 441.707.722 | 168.420.000 |
-| 02 | Amélioration de l’accès des actifs à la |  |  |  |  |
-|  | qualification | 555.721.513 | 3.300.222.551 | 3.855.944.064 |  |
+| 02 | Amélioration de l’accès des actifs à la qualification | 555.721.513 | 3.300.222.551 | 3.855.944.064 |  |
 | 02-01 Développement de l’alternance à tous les âges |  |  | 2.083.517.035 | 2.083.517.035 |  |
 | 02-02 Réduction des inégalité dans l’accès à la formation et à la qualification |  | 500.001.513 | 1.197.955.526 | 1.697.957.039 |  |
 | 02-03 Reconnaissance des compétences acquises par les personnes |  | 55.720.000 | 18.749.990 | 74.469.990 |  |
@@ -3608,10 +3596,8 @@ Autorisations d’engagement
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total pour 2005 | Prévisions de fonds de concours 2005 |
 | --- | --- | --- | --- | --- | --- |
-| 01 | Anticipation des mutations et développement de la mobilité |  |  |  |  |
-|  | professionnelle | 8.300.000 | 619.377.799 | 627.677.799 |  |
-| › 02 | Amélioration de l’accès des actifs à la |  |  |  |  |
-|  | qualification | 560.669.513 | 3.688.032.827 | 4.248.702.340 |  |
+| 01 | Anticipation des mutations et développement de la mobilité professionnelle | 8.300.000 | 619.377.799 | 627.677.799 |  |
+| › 02 | Amélioration de l’accès des actifs à la qualification | 560.669.513 | 3.688.032.827 | 4.248.702.340 |  |
 | Totaux |  | 568.969.513 | 4.307.410.626 | 4.876.380.139 |  |
 <!-- /tableau -->
 
@@ -3622,10 +3608,8 @@ Crédits de paiement
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total pour 2005 | Prévisions de fonds de concours 2005 |
 | --- | --- | --- | --- | --- | --- |
-| 01 | Anticipation des mutations et développement de la mobilité |  |  |  |  |
-|  | professionnelle | 8.300.000 | 619.377.799 | 627.677.799 |  |
-| › 02 | Amélioration de l’accès des actifs à la |  |  |  |  |
-|  | qualification | 548.669.513 | 3.686.164.827 | 4.234.834.340 |  |
+| 01 | Anticipation des mutations et développement de la mobilité professionnelle | 8.300.000 | 619.377.799 | 627.677.799 |  |
+| › 02 | Amélioration de l’accès des actifs à la qualification | 548.669.513 | 3.686.164.827 | 4.234.834.340 |  |
 | Totaux |  | 556.969.513 | 4.305.542.626 | 4.862.512.139 |  |
 <!-- /tableau -->
 
@@ -6812,17 +6796,12 @@ Autorisations d’engagement
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Gestion du programme « |  |  |  |  |  |  |
-|  | développement de l’emploi » | 26.015.000 |  |  |  | 26.015.000 |  |
-| › 02 | Gestion du programme « accès et |  |  |  |  |  |  |
-|  | retour à l’emploi » | 78.045.000 |  |  |  | 78.045.000 |  |
-| › 03 | Gestion du programme « accompagnement des mutations économiques sociales et |  |  |  |  |  |  |
-|  | , démographiques » | 78.045.000 |  |  |  | 78.045.000 |  |
-| › 04 | Gestion du programme « amélioration de la qualité de l’emploi et des |  |  |  |  |  |  |
-|  | relations du travail » | 161.293.000 |  |  |  | 161.293.000 |  |
+| 01 | Gestion du programme « développement de l’emploi » | 26.015.000 |  |  |  | 26.015.000 |  |
+| › 02 | Gestion du programme « accès et retour à l’emploi » | 78.045.000 |  |  |  | 78.045.000 |  |
+| › 03 | Gestion du programme « accompagnement des mutations économiques, sociales et démographiques » | 78.045.000 |  |  |  | 78.045.000 |  |
+| › 04 | Gestion du programme « amélioration de la qualité de l’emploi et des relations du travail » | 161.293.000 |  |  |  | 161.293.000 |  |
 | › 05 | Soutien | 157.660.850 | 183.991.000 | 13.180.000 | 1.058.569 | 355.890.419 | 23.812.661 |
-| › 06 | Études, statistiques, évaluation et |  |  |  |  |  |  |
-|  | recherche | 24.999.243 | 17.580.000 |  |  | 42.579.243 | 105.000 |
+| › 06 | Études, statistiques, évaluation et recherche | 24.999.243 | 17.580.000 |  |  | 42.579.243 | 105.000 |
 | Totaux |  | 526.058.093 | 201.571.000 | 13.180.000 | 1.058.569 | 741.867.662 | 23.917.661 |
 <!-- /tableau -->
 
@@ -6833,17 +6812,12 @@ Crédits de paiement
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Gestion du programme « |  |  |  |  |  |  |
-|  | développement de l’emploi » | 26.015.000 |  |  |  | 26.015.000 |  |
-| › 02 | Gestion du programme « accès et |  |  |  |  |  |  |
-|  | retour à l’emploi » | 78.045.000 |  |  |  | 78.045.000 |  |
-| › 03 | Gestion du programme « accompagnement des mutations économiques sociales et |  |  |  |  |  |  |
-|  | , démographiques » | 78.045.000 |  |  |  | 78.045.000 |  |
-| › 04 | Gestion du programme « amélioration de la qualité de l’emploi et des |  |  |  |  |  |  |
-|  | relations du travail » | 161.293.000 |  |  |  | 161.293.000 |  |
+| 01 | Gestion du programme « développement de l’emploi » | 26.015.000 |  |  |  | 26.015.000 |  |
+| › 02 | Gestion du programme « accès et retour à l’emploi » | 78.045.000 |  |  |  | 78.045.000 |  |
+| › 03 | Gestion du programme « accompagnement des mutations économiques, sociales et démographiques » | 78.045.000 |  |  |  | 78.045.000 |  |
+| › 04 | Gestion du programme « amélioration de la qualité de l’emploi et des relations du travail » | 161.293.000 |  |  |  | 161.293.000 |  |
 | › 05 | Soutien | 157.660.850 | 165.011.000 | 14.380.000 | 1.058.569 | 338.110.419 | 23.812.661 |
-| › 06 | Études, statistiques, évaluation et |  |  |  |  |  |  |
-|  | recherche | 24.999.243 | 17.390.000 |  |  | 42.389.243 | 105.000 |
+| › 06 | Études, statistiques, évaluation et recherche | 24.999.243 | 17.390.000 |  |  | 42.389.243 | 105.000 |
 | Totaux |  | 526.058.093 | 182.401.000 | 14.380.000 | 1.058.569 | 723.897.662 | 23.917.661 |
 <!-- /tableau -->
 
@@ -6860,17 +6834,12 @@ Autorisations d’engagement
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2005 | Prévisions de fonds de concours 2005 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Gestion du programme « |  |  |  |  |  |  |
-|  | développement de l’emploi » | 26.545.130 |  |  |  | 26.545.130 |  |
-| › 02 | Gestion du programme « accès et |  |  |  |  |  |  |
-|  | retour à l’emploi » | 69.983.313 |  |  |  | 69.983.313 |  |
-| › 03 | Gestion du programme « accompagnement des mutations économiques sociales et |  |  |  |  |  |  |
-|  | , démographiques » | 75.659.372 |  |  |  | 75.659.372 |  |
-| › 04 | Gestion du programme « amélioration de la qualité de l’emploi et des |  |  |  |  |  |  |
-|  | relations du travail » | 129.408.433 |  |  |  | 129.408.433 |  |
+| 01 | Gestion du programme « développement de l’emploi » | 26.545.130 |  |  |  | 26.545.130 |  |
+| › 02 | Gestion du programme « accès et retour à l’emploi » | 69.983.313 |  |  |  | 69.983.313 |  |
+| › 03 | Gestion du programme « accompagnement des mutations économiques, sociales et démographiques » | 75.659.372 |  |  |  | 75.659.372 |  |
+| › 04 | Gestion du programme « amélioration de la qualité de l’emploi et des relations du travail » | 129.408.433 |  |  |  | 129.408.433 |  |
 | › 05 | Soutien | 137.376.966 | 164.628.064 | 8.000.000 | 1.058.569 | 311.063.599 |  |
-| › 06 | Études, statistiques, évaluation et |  |  |  |  |  |  |
-|  | recherche | 13.583.859 | 18.175.054 |  |  | 31.758.913 |  |
+| › 06 | Études, statistiques, évaluation et recherche | 13.583.859 | 18.175.054 |  |  | 31.758.913 |  |
 | Totaux |  | 452.557.073 | 182.803.118 | 8.000.000 | 1.058.569 | 644.418.760 |  |
 <!-- /tableau -->
 
@@ -6881,17 +6850,12 @@ Crédits de paiement
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2005 | Prévisions de fonds de concours 2005 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Gestion du programme « |  |  |  |  |  |  |
-|  | développement de l’emploi » | 26.545.130 |  |  |  | 26.545.130 |  |
-| › 02 | Gestion du programme « accès et |  |  |  |  |  |  |
-|  | retour à l’emploi » | 69.983.313 |  |  |  | 69.983.313 |  |
-| › 03 | Gestion du programme « accompagnement des mutations économiques sociales et |  |  |  |  |  |  |
-|  | , démographiques » | 75.659.372 |  |  |  | 75.659.372 |  |
-| › 04 | Gestion du programme « amélioration de la qualité de l’emploi et des |  |  |  |  |  |  |
-|  | relations du travail » | 129.408.433 |  |  |  | 129.408.433 |  |
+| 01 | Gestion du programme « développement de l’emploi » | 26.545.130 |  |  |  | 26.545.130 |  |
+| › 02 | Gestion du programme « accès et retour à l’emploi » | 69.983.313 |  |  |  | 69.983.313 |  |
+| › 03 | Gestion du programme « accompagnement des mutations économiques, sociales et démographiques » | 75.659.372 |  |  |  | 75.659.372 |  |
+| › 04 | Gestion du programme « amélioration de la qualité de l’emploi et des relations du travail » | 129.408.433 |  |  |  | 129.408.433 |  |
 | › 05 | Soutien | 137.376.966 | 164.628.064 | 6.700.000 | 1.058.569 | 309.763.599 |  |
-| › 06 | Études, statistiques, évaluation et |  |  |  |  |  |  |
-|  | recherche | 13.583.859 | 16.482.054 |  |  | 30.065.913 |  |
+| › 06 | Études, statistiques, évaluation et recherche | 13.583.859 | 16.482.054 |  |  | 30.065.913 |  |
 | Totaux |  | 452.557.073 | 181.110.118 | 6.700.000 | 1.058.569 | 641.425.760 |  |
 <!-- /tableau -->
 

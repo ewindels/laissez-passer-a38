@@ -1,4 +1,359 @@
 tableau	rangee	colonne	valeur	facteur	tags
+p007-t391	*	*			budget:budget-general etape:execution exercice:2008 mission:ville-et-logement unite:euro
+p007-t391	21	3	7487836821		grandeur:ae
+p007-t391	21	4	6890351346		grandeur:cp
+p008-t226	*	*			budget:budget-general etape:execution exercice:2008 mission:ville-et-logement unite:euro
+p008-t226	*	3			grandeur:ae
+p008-t226	*	5			grandeur:cp
+p008-t226	1	*			programme:p202
+p008-t226	3	*			action:p202-03 programme:p202
+p008-t226	5	*			action:p202-04 programme:p202
+p008-t226	7	*			programme:p147
+p008-t226	9	*			action:p147-01 programme:p147
+p008-t226	11	*			action:p147-02 programme:p147
+p008-t226	13	*			action:p147-03 programme:p147
+p008-t226	15	*			programme:p109
+p008-t226	17	*			action:p109-01 programme:p109
+p008-t226	19	*			action:p109-02 programme:p109
+p008-t226	21	*			programme:p135
+p008-t226	23	*			action:p135-01 programme:p135
+p008-t226	25	*			action:p135-02 programme:p135
+p008-t226	27	*			action:p135-03 programme:p135
+p008-t226	29	*			action:p135-04 programme:p135
+p008-t226	31	*			action:p135-05 programme:p135
+p008-t226	1	3	362062279		
+p008-t226	1	5	59221412		
+p008-t226	3	3	362058279		
+p008-t226	3	5	39915653		
+p008-t226	5	3	4000		
+p008-t226	5	5	19305759		
+p008-t226	7	3	763971186		
+p008-t226	7	5	793724028		
+p008-t226	9	3	287192323		
+p008-t226	9	5	341202037		
+p008-t226	11	3	437409698		
+p008-t226	11	5	413037002		
+p008-t226	13	3	39369165		
+p008-t226	13	5	39484989		
+p008-t226	15	3	5094312057		
+p008-t226	15	5	5094312057		
+p008-t226	17	3	5085900000		
+p008-t226	17	5	5085900000		
+p008-t226	19	3	8412057		
+p008-t226	19	5	8412057		
+p008-t226	21	3	1267491299		
+p008-t226	21	5	943093849		
+p008-t226	23	3	1218999653		
+p008-t226	23	5	909825698		
+p008-t226	25	3	4310097		
+p008-t226	25	5	4350121		
+p008-t226	27	3	21863272		
+p008-t226	27	5	12512497		
+p008-t226	29	3	8083887		
+p008-t226	29	5	5672893		
+p008-t226	31	3	14234390		
+p008-t226	31	5	10732640		
+p014-t254	*	*			budget:budget-general exercice:2008 grandeur:ae mission:ville-et-logement programme:p202 titre:t6 unite:euro
+p014-t254	0	3	382299349		action:p202-03 etape:lfi
+p014-t254	1	3	362058279		action:p202-03 etape:execution
+p014-t254	2	3	4000		action:p202-04 etape:execution
+p014-t254	3	3	382299349		etape:lfi
+p014-t254	7	3	362062279		etape:execution
+p014-t456	*	*			budget:budget-general exercice:2008 grandeur:cp mission:ville-et-logement programme:p202 titre:t6 unite:euro
+p014-t456	0	3	197299349		action:p202-03 etape:lfi
+p014-t456	1	3	39915653		action:p202-03 etape:execution
+p014-t456	2	3	30000000		action:p202-04 etape:lfi
+p014-t456	3	3	19305759		action:p202-04 etape:execution
+p014-t456	4	3	227299349		etape:lfi
+p014-t456	8	3	59221412		etape:execution
+p028-t221	*	*			budget:budget-general exercice:2008 mission:ville-et-logement programme:p202 unite:euro
+p028-t221	*	4			grandeur:ae titre:hors-t2
+p028-t221	*	5			etape:execution grandeur:ae
+p028-t221	*	7			grandeur:cp titre:hors-t2
+p028-t221	*	8			etape:execution grandeur:cp
+p028-t221	0	*			action:p202-03 etape:lfi
+p028-t221	1	*			action:p202-03
+p028-t221	3	*			action:p202-04
+p028-t221	4	*			etape:lfi
+p028-t221	0	4	382299349		
+p028-t221	0	7	197299349		
+p028-t221	1	4	362058279		etape:execution
+p028-t221	1	5	362058279		
+p028-t221	1	7	39915653		etape:execution
+p028-t221	1	8	39915653		
+p028-t221	2	7	30000000		action:p202-04 etape:lfi
+p028-t221	3	4	4000		etape:execution
+p028-t221	3	5	4000		
+p028-t221	3	7	19305759		etape:execution
+p028-t221	3	8	19305759		
+p028-t221	4	4	382299349		
+p028-t221	4	7	227299349		
+p028-t221	7	4	362062279		etape:execution
+p028-t221	7	5	362062279		
+p028-t221	7	7	59221412		etape:execution
+p028-t221	7	8	59221412		
+p044-t254	*	*			budget:budget-general exercice:2008 grandeur:ae mission:ville-et-logement programme:p147 unite:euro
+p044-t254	*	3			titre:t3
+p044-t254	*	4			titre:t5
+p044-t254	*	5			titre:t6
+p044-t254	0	*			action:p147-01 etape:lfi
+p044-t254	1	*			action:p147-01 etape:execution
+p044-t254	2	*			action:p147-02 etape:lfi
+p044-t254	3	*			action:p147-02 etape:execution
+p044-t254	4	*			action:p147-03 etape:lfi
+p044-t254	5	*			action:p147-03 etape:execution
+p044-t254	6	*			etape:lfi
+p044-t254	10	*			etape:execution
+p044-t254	0	5	340289968		
+p044-t254	0	6	340289968		
+p044-t254	1	3	-1011727		
+p044-t254	1	5	288204050		
+p044-t254	1	6	287192323		
+p044-t254	2	5	375400000		
+p044-t254	2	6	375400000		
+p044-t254	3	3	52100000		
+p044-t254	3	5	385309698		
+p044-t254	3	6	437409698		
+p044-t254	4	3	15830000		
+p044-t254	4	4	200000		
+p044-t254	4	5	27000000		
+p044-t254	4	6	43030000		
+p044-t254	5	3	14803682		
+p044-t254	5	4	699297		
+p044-t254	5	5	23866186		
+p044-t254	5	6	39369165		
+p044-t254	6	3	15830000		
+p044-t254	6	4	200000		
+p044-t254	6	5	742689968		
+p044-t254	6	6	758719968		
+p044-t254	10	3	65891955		
+p044-t254	10	4	699297		
+p044-t254	10	5	697379934		
+p044-t254	10	6	763971186		
+p044-t479	*	*			budget:budget-general exercice:2008 grandeur:cp mission:ville-et-logement programme:p147 unite:euro
+p044-t479	*	3			titre:t3
+p044-t479	*	4			titre:t5
+p044-t479	*	5			titre:t6
+p044-t479	0	*			action:p147-01 etape:lfi
+p044-t479	1	*			action:p147-01 etape:execution
+p044-t479	2	*			action:p147-02 etape:lfi
+p044-t479	3	*			action:p147-02 etape:execution
+p044-t479	4	*			action:p147-03 etape:lfi
+p044-t479	5	*			action:p147-03 etape:execution
+p044-t479	6	*			etape:lfi
+p044-t479	10	*			etape:execution
+p044-t479	0	5	367489968		
+p044-t479	0	6	367489968		
+p044-t479	1	3	0		
+p044-t479	1	5	341202037		
+p044-t479	1	6	341202037		
+p044-t479	2	5	382200000		
+p044-t479	2	6	382200000		
+p044-t479	3	3	26000000		
+p044-t479	3	5	387037002		
+p044-t479	3	6	413037002		
+p044-t479	4	3	15830000		
+p044-t479	4	4	200000		
+p044-t479	4	5	27000000		
+p044-t479	4	6	43030000		
+p044-t479	5	3	14336858		
+p044-t479	5	4	707754		
+p044-t479	5	5	24440377		
+p044-t479	5	6	39484989		
+p044-t479	6	3	15830000		
+p044-t479	6	4	200000		
+p044-t479	6	5	776689968		
+p044-t479	6	6	792719968		
+p044-t479	10	3	40336858		
+p044-t479	10	4	707754		
+p044-t479	10	5	752679416		
+p044-t479	10	6	793724028		
+p060-t221	*	*			budget:budget-general exercice:2008 mission:ville-et-logement programme:p147 unite:euro
+p060-t221	*	4			grandeur:ae titre:hors-t2
+p060-t221	*	5			etape:execution grandeur:ae
+p060-t221	*	7			grandeur:cp titre:hors-t2
+p060-t221	*	8			etape:execution grandeur:cp
+p060-t221	0	*			action:p147-01 etape:lfi
+p060-t221	1	*			action:p147-01
+p060-t221	2	*			action:p147-02 etape:lfi
+p060-t221	3	*			action:p147-02
+p060-t221	4	*			action:p147-03 etape:lfi
+p060-t221	5	*			action:p147-03
+p060-t221	6	*			etape:lfi
+p060-t221	0	4	340289968		
+p060-t221	0	7	367489968		
+p060-t221	1	4	287192323		etape:execution
+p060-t221	1	5	287192323		
+p060-t221	1	7	341202037		etape:execution
+p060-t221	1	8	341202037		
+p060-t221	2	4	375400000		
+p060-t221	2	7	382200000		
+p060-t221	3	4	437409698		etape:execution
+p060-t221	3	5	437409698		
+p060-t221	3	7	413037002		etape:execution
+p060-t221	3	8	413037002		
+p060-t221	4	4	43030000		
+p060-t221	4	7	43030000		
+p060-t221	5	4	39369165		etape:execution
+p060-t221	5	5	39369165		
+p060-t221	5	7	39484989		etape:execution
+p060-t221	5	8	39484989		
+p060-t221	6	4	758719968		
+p060-t221	6	7	792719968		
+p060-t221	9	4	763971186		etape:execution
+p060-t221	9	5	763971186		
+p060-t221	9	7	793724028		etape:execution
+p060-t221	9	8	793724028		
+p086-t254	*	*			budget:budget-general exercice:2008 grandeur:ae mission:ville-et-logement programme:p109 titre:t6 unite:euro
+p086-t254	0	3	4985900000		action:p109-01 etape:lfi
+p086-t254	1	3	5085900000		action:p109-01 etape:execution
+p086-t254	2	3	8042500		action:p109-02 etape:lfi
+p086-t254	3	3	8412057		action:p109-02 etape:execution
+p086-t254	4	3	4993942500		etape:lfi
+p086-t254	8	3	5094312057		etape:execution
+p086-t456	*	*			budget:budget-general exercice:2008 grandeur:cp mission:ville-et-logement programme:p109 titre:t6 unite:euro
+p086-t456	0	3	4985900000		action:p109-01 etape:lfi
+p086-t456	1	3	5085900000		action:p109-01 etape:execution
+p086-t456	2	3	8042500		action:p109-02 etape:lfi
+p086-t456	3	3	8412057		action:p109-02 etape:execution
+p086-t456	4	3	4993942500		etape:lfi
+p086-t456	8	3	5094312057		etape:execution
+p097-t221	*	*			budget:budget-general exercice:2008 mission:ville-et-logement programme:p109 unite:euro
+p097-t221	*	4			grandeur:ae titre:hors-t2
+p097-t221	*	5			etape:execution grandeur:ae
+p097-t221	*	7			grandeur:cp titre:hors-t2
+p097-t221	*	8			etape:execution grandeur:cp
+p097-t221	0	*			action:p109-01 etape:lfi
+p097-t221	1	*			action:p109-01
+p097-t221	2	*			action:p109-02 etape:lfi
+p097-t221	3	*			action:p109-02
+p097-t221	4	*			etape:lfi
+p097-t221	0	4	4985900000		
+p097-t221	0	7	4985900000		
+p097-t221	1	4	5085900000		etape:execution
+p097-t221	1	5	5085900000		
+p097-t221	1	7	5085900000		etape:execution
+p097-t221	1	8	5085900000		
+p097-t221	2	4	8042500		
+p097-t221	2	7	8042500		
+p097-t221	3	4	8412057		etape:execution
+p097-t221	3	5	8412057		
+p097-t221	3	7	8412057		etape:execution
+p097-t221	3	8	8412057		
+p097-t221	4	4	4993942500		
+p097-t221	4	7	4993942500		
+p097-t221	7	4	5094312057		etape:execution
+p097-t221	7	5	5094312057		
+p097-t221	7	7	5094312057		etape:execution
+p097-t221	7	8	5094312057		
+p109-t254	*	*			budget:budget-general exercice:2008 grandeur:ae mission:ville-et-logement programme:p135 unite:euro
+p109-t254	*	3			etape:lfi titre:t2
+p109-t254	*	4			titre:t3
+p109-t254	*	5			etape:execution titre:t5
+p109-t254	*	6			titre:t6
+p109-t254	0	*			action:p135-01 etape:lfi
+p109-t254	1	*			action:p135-01
+p109-t254	2	*			action:p135-02 etape:lfi
+p109-t254	3	*			action:p135-02 etape:execution
+p109-t254	4	*			action:p135-03 etape:lfi
+p109-t254	5	*			action:p135-03 etape:execution
+p109-t254	6	*			action:p135-04 etape:lfi
+p109-t254	7	*			action:p135-04 etape:execution
+p109-t254	8	*			action:p135-05
+p109-t254	9	*			action:p135-05
+p109-t254	0	4	5762219		
+p109-t254	0	6	1315673848		
+p109-t254	0	7	1321436067		
+p109-t254	1	4	7940090		etape:execution
+p109-t254	1	5	-660		
+p109-t254	1	6	1211060223		etape:execution
+p109-t254	1	7	1218999653		etape:execution
+p109-t254	2	4	4572409		
+p109-t254	2	6	1769965		
+p109-t254	2	7	6342374		
+p109-t254	3	4	4310097		
+p109-t254	3	6	0		
+p109-t254	3	7	4310097		
+p109-t254	4	6	24582846		
+p109-t254	4	7	24582846		
+p109-t254	5	4	2024237		
+p109-t254	5	6	19839035		
+p109-t254	5	7	21863272		
+p109-t254	6	4	688319		
+p109-t254	6	6	7374853		
+p109-t254	6	7	8063172		
+p109-t254	7	4	1569708		
+p109-t254	7	6	6514179		
+p109-t254	7	7	8083887		
+p109-t254	8	3	155051556		
+p109-t254	8	4	13196072		etape:lfi
+p109-t254	8	7	168247628		etape:lfi
+p109-t254	9	4	11274877		etape:execution
+p109-t254	9	5	2938		
+p109-t254	9	6	2956575		etape:execution
+p109-t254	9	7	14234390		etape:execution
+p109-t254	10	3	155051556		
+p109-t254	10	4	24219019		etape:lfi
+p109-t254	10	6	1349401512		etape:lfi
+p109-t254	10	7	1528672087		etape:lfi
+p109-t254	14	4	27119009		etape:execution
+p109-t254	14	5	2278		
+p109-t254	14	6	1240370012		etape:execution
+p109-t254	14	7	1267491299		etape:execution
+p109-t530	*	*			budget:budget-general exercice:2008 grandeur:cp mission:ville-et-logement programme:p135 unite:euro
+p109-t530	*	3			etape:lfi titre:t2
+p109-t530	*	4			titre:t3
+p109-t530	*	5			etape:execution titre:t5
+p109-t530	*	6			titre:t6
+p109-t530	0	*			action:p135-01 etape:lfi
+p109-t530	1	*			action:p135-01
+p109-t530	2	*			action:p135-02 etape:lfi
+p109-t530	3	*			action:p135-02 etape:execution
+p109-t530	4	*			action:p135-03 etape:lfi
+p109-t530	5	*			action:p135-03 etape:execution
+p109-t530	6	*			action:p135-04 etape:lfi
+p109-t530	7	*			action:p135-04 etape:execution
+p109-t530	8	*			action:p135-05
+p109-t530	9	*			action:p135-05
+p109-t530	0	4	5762219		
+p109-t530	0	6	923969734		
+p109-t530	0	7	929731953		
+p109-t530	1	4	6803226		etape:execution
+p109-t530	1	5	0		
+p109-t530	1	6	903022472		etape:execution
+p109-t530	1	7	909825698		etape:execution
+p109-t530	2	4	4554359		
+p109-t530	2	6	1501509		
+p109-t530	2	7	6055868		
+p109-t530	3	4	4307452		
+p109-t530	3	6	42669		
+p109-t530	3	7	4350121		
+p109-t530	4	6	24418821		
+p109-t530	4	7	24418821		
+p109-t530	5	4	881407		
+p109-t530	5	6	11631090		
+p109-t530	5	7	12512497		
+p109-t530	6	4	685600		
+p109-t530	6	6	6347018		
+p109-t530	6	7	7032618		
+p109-t530	7	4	1621699		
+p109-t530	7	6	4051194		
+p109-t530	7	7	5672893		
+p109-t530	8	3	155051556		
+p109-t530	8	4	12131271		etape:lfi
+p109-t530	8	7	167182827		etape:lfi
+p109-t530	9	4	8401110		etape:execution
+p109-t530	9	5	182260		
+p109-t530	9	6	2149270		etape:execution
+p109-t530	9	7	10732640		etape:execution
+p109-t530	10	3	155051556		
+p109-t530	10	4	23133449		etape:lfi
+p109-t530	10	6	956237082		etape:lfi
+p109-t530	10	7	1134422087		etape:lfi
+p109-t530	14	4	22014894		etape:execution
+p109-t530	14	5	182260		
+p109-t530	14	6	920896695		etape:execution
+p109-t530	14	7	943093849		etape:execution
 p131-t475	*	*			edition:2008 indicateur:part-des-beneficiaires-du-ptz-a-revenus-modestes mission:ville-et-logement point-de-vue:citoyen programme:p135 unite:pourcentage
 p131-t475	0	2	42		exercice:2006 publication:plr statut:realisation
 p131-t475	0	3	42		exercice:2007 publication:plr statut:realisation
@@ -6,3 +361,60 @@ p131-t475	0	4	46		exercice:2008 publication:plf statut:prevision
 p131-t475	0	5	44		exercice:2008 publication:plr statut:prevision
 p131-t475	0	6	42		exercice:2008 publication:plr statut:realisation
 p131-t475	0	7	50		exercice:2009 publication:plf statut:objectif
+p133-t221	*	*			budget:budget-general exercice:2008 mission:ville-et-logement programme:p135 unite:euro
+p133-t221	*	3			etape:lfi grandeur:ae titre:t2
+p133-t221	*	4			grandeur:ae titre:hors-t2
+p133-t221	*	5			etape:execution grandeur:ae
+p133-t221	*	6			etape:lfi grandeur:cp titre:t2
+p133-t221	*	7			grandeur:cp titre:hors-t2
+p133-t221	*	8			etape:execution grandeur:cp
+p133-t221	0	*			action:p135-01 etape:lfi
+p133-t221	1	*			action:p135-01
+p133-t221	2	*			action:p135-02 etape:lfi
+p133-t221	3	*			action:p135-02
+p133-t221	4	*			action:p135-03 etape:lfi
+p133-t221	5	*			action:p135-03
+p133-t221	6	*			action:p135-04 etape:lfi
+p133-t221	7	*			action:p135-04
+p133-t221	8	*			action:p135-05
+p133-t221	9	*			action:p135-05
+p133-t221	0	4	1321436067		
+p133-t221	0	7	929731953		
+p133-t221	1	4	1218999653		etape:execution
+p133-t221	1	5	1218999653		
+p133-t221	1	7	909825698		etape:execution
+p133-t221	1	8	909825698		
+p133-t221	2	4	6342374		
+p133-t221	2	7	6055868		
+p133-t221	3	4	4310097		etape:execution
+p133-t221	3	5	4310097		
+p133-t221	3	7	4350121		etape:execution
+p133-t221	3	8	4350121		
+p133-t221	4	4	24582846		
+p133-t221	4	7	24418821		
+p133-t221	5	4	21863272		etape:execution
+p133-t221	5	5	21863272		
+p133-t221	5	7	12512497		etape:execution
+p133-t221	5	8	12512497		
+p133-t221	6	4	8063172		
+p133-t221	6	7	7032618		
+p133-t221	7	4	8083887		etape:execution
+p133-t221	7	5	8083887		
+p133-t221	7	7	5672893		etape:execution
+p133-t221	7	8	5672893		
+p133-t221	8	3	155051556		
+p133-t221	8	4	13196072		etape:lfi
+p133-t221	8	6	155051556		
+p133-t221	8	7	12131271		etape:lfi
+p133-t221	9	4	14234390		etape:execution
+p133-t221	9	5	14234390		
+p133-t221	9	7	10732640		etape:execution
+p133-t221	9	8	10732640		
+p133-t221	10	3	155051556		
+p133-t221	10	4	1373620531		etape:lfi
+p133-t221	10	6	155051556		
+p133-t221	10	7	979370531		etape:lfi
+p133-t221	13	4	1267491299		etape:execution
+p133-t221	13	5	1267491299		
+p133-t221	13	7	943093849		etape:execution
+p133-t221	13	8	943093849		

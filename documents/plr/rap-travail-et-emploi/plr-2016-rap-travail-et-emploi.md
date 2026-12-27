@@ -373,7 +373,7 @@ RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 | › 03 – Dialogue social et démocratie sociale | Prévision LFI y.c. FDC et ADP | 97 513 751 | 19 823 524 | 45 415 358 | 55 439 853 |
 | + | Consommation | 108 145 430 | 26 595 898 | 38 154 632 | 53 895 452 |
 | › 04 – Lutte contre le travail illégal |  |  |  |  |  |
-| › 05 – Fonds national de soutien relatif à la pénibilité(ancien) |  | -3 500 000 |  | 0 |  |
+| › 05 – Fonds national de soutien relatif à la pénibilité(ancien) | Consommation | -3 500 000 |  | 0 |  |
 | 155 – Conception, gestion et évaluation des politiques de l'emploi et du travail | Prévision LFI y.c. FDC et ADP | 773 224 755 | 754 767 090 | 779 166 622 | 767 262 729 |
 | + | Consommation | 731 935 949 | 723 009 788 | 740 445 931 | 716 911 821 |
 | 07 – Fonds social européen - Assistance technique | Prévision LFI y.c. FDC et ADP | 9 000 000 | 3 000 000 | 9 000 000 | 3 000 000 |
@@ -6078,7 +6078,7 @@ S’agissant de l'indicateur 5.2, il a été comptabilisé un total de 1013 sanc
 | + | Consommation 2015 | 306 789 |  | 7 601 361 |  | 7 908 150 |
 | 03 – Dialogue social et démocratie sociale | Prévision LFI 2015 | 13 232 251 |  | 84 281 500 | 97 513 751 | 97 513 751 |
 | + | Consommation 2015 | 3 993 282 | 398 683 | 103 753 465 |  | 108 145 430 |
-| 05 – Fonds national de soutien relatif à la pénibilité |  |  |  | -3 500 000 |  | -3 500 000 |
+| 05 – Fonds national de soutien relatif à la pénibilité | Consommation 2015 |  |  | -3 500 000 |  | -3 500 000 |
 | Total des AE prévues en LFI |  | 33 638 318 |  | 99 921 500 | 133 559 818 | 133 559 818 |
 | Total des AE consommées |  | 24 312 198 | 398 683 | 113 395 375 |  | 138 106 256 |
 <!-- /tableau -->
