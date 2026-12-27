@@ -6,26 +6,6 @@
 {"controle": "chevron-seul", "tableau": "p171-t342"}
 {"controle": "chevron-seul", "tableau": "p226-t301"}
 {"controle": "chevron-seul", "tableau": "p226-t507"}
-{"controle": "contradiction", "tableaux": ["plf-2008-pap-travail-et-emploi#p008-t227", "plf-2008-pap-travail-et-emploi#p015-t255", "plr-2007-rap-travail-et-emploi#p063-t254", "plr-2008-rap-travail-et-emploi#p018-t255"]}
-{"controle": "contradiction", "tableaux": ["plf-2008-pap-travail-et-emploi#p008-t227", "plf-2008-pap-travail-et-emploi#p015-t507", "plr-2007-rap-travail-et-emploi#p063-t530", "plr-2008-rap-travail-et-emploi#p018-t532"]}
-{"controle": "contradiction", "tableaux": ["plf-2008-pap-travail-et-emploi#p008-t227", "plf-2008-pap-travail-et-emploi#p077-t255", "plr-2007-rap-travail-et-emploi#p126-t254", "plr-2008-rap-travail-et-emploi#p092-t255"]}
-{"controle": "contradiction", "tableaux": ["plf-2008-pap-travail-et-emploi#p008-t227", "plf-2008-pap-travail-et-emploi#p078-t254", "plr-2007-rap-travail-et-emploi#p127-t254", "plr-2008-rap-travail-et-emploi#p093-t254"]}
-{"controle": "contradiction", "tableaux": ["plf-2008-pap-travail-et-emploi#p015-t255", "plr-2007-rap-travail-et-emploi#p063-t254", "plr-2008-rap-travail-et-emploi#p018-t255"]}
-{"controle": "contradiction", "tableaux": ["plf-2008-pap-travail-et-emploi#p015-t507", "plr-2007-rap-travail-et-emploi#p063-t530", "plr-2008-rap-travail-et-emploi#p018-t532"]}
-{"controle": "contradiction", "tableaux": ["plf-2008-pap-travail-et-emploi#p077-t255", "plr-2007-rap-travail-et-emploi#p126-t254", "plr-2008-rap-travail-et-emploi#p092-t255"]}
-{"controle": "contradiction", "tableaux": ["plf-2008-pap-travail-et-emploi#p078-t254", "plr-2007-rap-travail-et-emploi#p127-t254", "plr-2008-rap-travail-et-emploi#p093-t254"]}
-{"controle": "contradiction", "tableaux": ["plr-2007-rap-travail-et-emploi#p011-t226", "plr-2007-rap-travail-et-emploi#p063-t254", "plr-2007-rap-travail-et-emploi#p083-t221", "plr-2008-rap-travail-et-emploi#p008-t226", "plr-2008-rap-travail-et-emploi#p018-t255"]}
-{"controle": "contradiction", "tableaux": ["plr-2007-rap-travail-et-emploi#p011-t226", "plr-2007-rap-travail-et-emploi#p063-t530", "plr-2007-rap-travail-et-emploi#p083-t221", "plr-2008-rap-travail-et-emploi#p008-t226", "plr-2008-rap-travail-et-emploi#p018-t532"]}
-{"controle": "contradiction", "tableaux": ["plr-2007-rap-travail-et-emploi#p011-t226", "plr-2007-rap-travail-et-emploi#p126-t254", "plr-2007-rap-travail-et-emploi#p153-t221", "plr-2008-rap-travail-et-emploi#p008-t226", "plr-2008-rap-travail-et-emploi#p092-t255"]}
-{"controle": "contradiction", "tableaux": ["plr-2007-rap-travail-et-emploi#p011-t226", "plr-2007-rap-travail-et-emploi#p127-t254", "plr-2007-rap-travail-et-emploi#p153-t221", "plr-2008-rap-travail-et-emploi#p008-t226", "plr-2008-rap-travail-et-emploi#p093-t254"]}
-{"controle": "contradiction", "tableaux": ["plr-2007-rap-travail-et-emploi#p011-t226", "plr-2007-rap-travail-et-emploi#p222-t254", "plr-2007-rap-travail-et-emploi#p238-t221", "plr-2008-rap-travail-et-emploi#p008-t226", "plr-2008-rap-travail-et-emploi#p208-t255"]}
-{"controle": "contradiction", "tableaux": ["plr-2007-rap-travail-et-emploi#p011-t226", "plr-2007-rap-travail-et-emploi#p223-t254", "plr-2007-rap-travail-et-emploi#p238-t221", "plr-2008-rap-travail-et-emploi#p008-t226", "plr-2008-rap-travail-et-emploi#p209-t254"]}
-{"controle": "contradiction", "tableaux": ["plr-2007-rap-travail-et-emploi#p063-t254", "plr-2007-rap-travail-et-emploi#p083-t221", "plr-2008-rap-travail-et-emploi#p018-t255"]}
-{"controle": "contradiction", "tableaux": ["plr-2007-rap-travail-et-emploi#p063-t530", "plr-2007-rap-travail-et-emploi#p083-t221", "plr-2008-rap-travail-et-emploi#p018-t532"]}
-{"controle": "contradiction", "tableaux": ["plr-2007-rap-travail-et-emploi#p222-t254", "plr-2007-rap-travail-et-emploi#p238-t221", "plr-2008-rap-travail-et-emploi#p208-t255"]}
-{"controle": "contradiction", "tableaux": ["plr-2007-rap-travail-et-emploi#p222-t254", "plr-2008-rap-travail-et-emploi#p208-t255"]}
-{"controle": "contradiction", "tableaux": ["plr-2007-rap-travail-et-emploi#p223-t254", "plr-2007-rap-travail-et-emploi#p238-t221", "plr-2008-rap-travail-et-emploi#p209-t254"]}
-{"controle": "contradiction", "tableaux": ["plr-2007-rap-travail-et-emploi#p223-t254", "plr-2008-rap-travail-et-emploi#p209-t254"]}
 {"controle": "en-tete-repete", "tableau": "p072-t429"}
 {"controle": "en-tete-repete", "tableau": "p072-t602"}
 {"controle": "en-tete-repete", "tableau": "p076-t424"}
