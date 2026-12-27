@@ -44,39 +44,39 @@ p008-t373	7	1	309300000000	1000000000
 p008-t373	7	2	286000000000	1000000000	
 p008-t373	7	3	292700000000	1000000000	
 p008-t373	7	5	306100000000	1000000000	
-p014-t198	*	*			budget:budget-general unite:euro
+p014-t198	*	*			unite:euro
 p014-t198	*	1			etape:execution exercice:2018
 p014-t198	*	2			etape:lfi exercice:2019
 p014-t198	*	3			edition:2020 etape:prevision-revisee exercice:2019
 p014-t198	*	8			etape:plf exercice:2020
-p014-t198	0	*			composante:a-recettes-fiscales grandeur:recette-brute
-p014-t198	1	*			grandeur:recette-brute
-p014-t198	2	*			composante:2-autres-impots-directs-percus-par-voie-d-emission-de-roles grandeur:recette-brute
-p014-t198	3	*			grandeur:recette-brute
-p014-t198	4	*			grandeur:recette-brute
-p014-t198	5	*			composante:4-autres-impots-directs-et-taxes-assimilees grandeur:recette-brute
-p014-t198	6	*			composante:5-taxe-interieure-de-consommation-sur-les-produits-energetiques grandeur:recette-brute
-p014-t198	7	*			composante:6-taxe-sur-la-valeur-ajoutee grandeur:recette-brute
-p014-t198	8	*			composante:7-enregistrement-timbre-autres-contributions-et-taxes-indirectes grandeur:recette-brute
-p014-t198	9	*			grandeur:remboursements-et-degrevements
-p014-t198	10	*			composante:1-impot-sur-le-revenu grandeur:remboursements-et-degrevements
-p014-t198	11	*			composante:2-impot-sur-les-societes grandeur:remboursements-et-degrevements
-p014-t198	12	*			composante:3-taxe-sur-la-valeur-ajoutee grandeur:remboursements-et-degrevements
-p014-t198	13	*			grandeur:remboursements-et-degrevements
-p014-t198	14	*			grandeur:remboursements-et-degrevements
-p014-t198	15	*			grandeur:recette-nette
-p014-t198	16	*			grandeur:recette-nette
-p014-t198	17	*			grandeur:recette-nette
-p014-t198	18	*			grandeur:recette-nette
-p014-t198	19	*			grandeur:recette-nette
-p014-t198	20	*			grandeur:recette-nette
-p014-t198	21	*			composante:d-recettes-non-fiscales grandeur:recette
-p014-t198	22	*			composante:e-prelevements-sur-les-recettes-de-l-etat grandeur:recette
-p014-t198	23	*			composante:1-prelevements-sur-les-recettes-de-l-etat-au-profit-des-collectivites-territoriales grandeur:recette
-p014-t198	24	*			composante:2-prelevement-sur-les-recettes-de-l-etat-au-profit-de-l-union-europeenne grandeur:recette
-p014-t198	25	*			grandeur:recette-nette
-p014-t198	26	*			composante:f-fonds-de-concours-et-attributions-de-produits grandeur:recette
-p014-t198	27	*			grandeur:recette-nette
+p014-t198	0	*			budget:budget-general categorie-recette:recettes-fiscales grandeur:recette-brute
+p014-t198	1	*			ligne-recette:1101
+p014-t198	2	*			budget:budget-general categorie-recette:autres-impots-directs-par-voie-de-roles grandeur:recette-brute
+p014-t198	3	*			ligne-recette:1301
+p014-t198	4	*			budget:budget-general grandeur:recette-brute impot:contribution-sociale-sur-les-benefices
+p014-t198	5	*			budget:budget-general categorie-recette:autres-impots-directs-et-taxes-assimilees grandeur:recette-brute
+p014-t198	6	*			ligne-recette:1501
+p014-t198	7	*			ligne-recette:1601
+p014-t198	8	*			budget:budget-general categorie-recette:enregistrement-timbre-et-taxes-indirectes grandeur:recette-brute
+p014-t198	9	*			budget:budget-general grandeur:remboursements-et-degrevements
+p014-t198	10	*			budget:budget-general grandeur:remboursements-et-degrevements impot:impot-sur-le-revenu
+p014-t198	11	*			budget:budget-general grandeur:remboursements-et-degrevements impot:impot-sur-les-societes
+p014-t198	12	*			budget:budget-general grandeur:remboursements-et-degrevements impot:taxe-sur-la-valeur-ajoutee
+p014-t198	13	*			budget:budget-general categorie-recette:autres-remboursements-d-impots-d-etat grandeur:remboursements-et-degrevements
+p014-t198	14	*			budget:budget-general categorie-recette:remboursements-d-impots-locaux grandeur:remboursements-et-degrevements
+p014-t198	15	*			budget:budget-general categorie-recette:recettes-fiscales grandeur:recette-nette
+p014-t198	16	*			budget:budget-general grandeur:recette-nette impot:impot-sur-le-revenu
+p014-t198	17	*			budget:budget-general grandeur:recette-nette impot:impot-sur-les-societes
+p014-t198	18	*			budget:budget-general grandeur:recette-nette impot:accise-sur-les-produits-energetiques
+p014-t198	19	*			budget:budget-general grandeur:recette-nette impot:taxe-sur-la-valeur-ajoutee
+p014-t198	20	*			budget:budget-general categorie-recette:autres-recettes-fiscales grandeur:recette-nette
+p014-t198	21	*			budget:budget-general categorie-recette:recettes-non-fiscales grandeur:recette
+p014-t198	22	*			budget:budget-general categorie-recette:prelevements-sur-recettes grandeur:recette
+p014-t198	23	*			budget:budget-general categorie-recette:prelevements-sur-recettes-collectivites grandeur:recette
+p014-t198	24	*			budget:budget-general categorie-recette:prelevement-sur-recettes-union-europeenne grandeur:recette
+p014-t198	25	*			budget:budget-general grandeur:recette-nette
+p014-t198	26	*			budget:budget-general categorie-recette:fonds-de-concours grandeur:recette
+p014-t198	27	*			budget:budget-general grandeur:recette-nette
 p014-t198	0	1	421119000000	1000000	
 p014-t198	0	2	409415000000	1000000	
 p014-t198	0	3	421160000000	1000000	
@@ -192,9 +192,9 @@ p016-t201	*	1			etape:execution exercice:2018
 p016-t201	*	2			etape:lfi exercice:2019
 p016-t201	*	3			edition:2020 etape:prevision-revisee exercice:2019
 p016-t201	*	8			etape:plf exercice:2020
-p016-t201	0	*			ligne-recette:1101
+p016-t201	0	*			budget:budget-general grandeur:recette-nette impot:impot-sur-le-revenu
 p016-t201	1	*			ligne-recette:1101
-p016-t201	3	*			budget:budget-general grandeur:recette-brute
+p016-t201	3	*			budget:budget-general composante:autres grandeur:recette-brute
 p016-t201	0	1	73009838000	1000	
 p016-t201	0	2	70426322000	1000	
 p016-t201	0	3	72607751000	1000	
@@ -215,7 +215,7 @@ p021-t120	*	3			etape:plf exercice:2020
 p021-t120	0	*			grandeur:recette-brute
 p021-t120	1	*			grandeur:recette poste:exercice-courant
 p021-t120	2	*			composante:hors-stdr-et-hors-pas grandeur:recette
-p021-t120	3	*			composante:stdr grandeur:recette
+p021-t120	3	*			grandeur:recette poste:stdr
 p021-t120	4	*			composante:decalage-pas grandeur:recette
 p021-t120	5	*			grandeur:recette poste:exercice-precedent
 p021-t120	6	*			grandeur:recette poste:exercice-anterieur
@@ -268,7 +268,7 @@ p024-t215	*	1			etape:execution exercice:2018
 p024-t215	*	2			etape:lfi exercice:2019
 p024-t215	*	3			edition:2020 etape:prevision-revisee exercice:2019
 p024-t215	*	8			etape:plf exercice:2020
-p024-t215	0	*			budget:budget-general composante:autres-impots-directs-percus-par-voie-d-emission-de-roles grandeur:recette-brute
+p024-t215	0	*			budget:budget-general categorie-recette:autres-impots-directs-par-voie-de-roles grandeur:recette-brute
 p024-t215	1	*			ligne-recette:1201
 p024-t215	0	1	3407499000	1000	
 p024-t215	0	2	3415000000	1000	
@@ -283,9 +283,9 @@ p025-t201	*	1			etape:execution exercice:2018
 p025-t201	*	2			etape:lfi exercice:2019
 p025-t201	*	3			edition:2020 etape:prevision-revisee exercice:2019
 p025-t201	*	8			etape:plf exercice:2020
-p025-t201	0	*			ligne-recette:1301
+p025-t201	0	*			budget:budget-general grandeur:recette-nette impot:impot-sur-les-societes
 p025-t201	1	*			ligne-recette:1301
-p025-t201	2	*			budget:budget-general grandeur:recette-brute
+p025-t201	2	*			budget:budget-general grandeur:remboursements-et-degrevements impot:impot-sur-les-societes
 p025-t201	0	1	27386290000	1000	
 p025-t201	0	2	31445274000	1000	
 p025-t201	0	3	31795674000	1000	
@@ -303,9 +303,9 @@ p030-t215	*	1			etape:execution exercice:2018
 p030-t215	*	2			etape:lfi exercice:2019
 p030-t215	*	3			edition:2020 etape:prevision-revisee exercice:2019
 p030-t215	*	8			etape:plf exercice:2020
-p030-t215	0	*			budget:budget-general grandeur:recette-brute
+p030-t215	0	*			budget:budget-general grandeur:recette-nette impot:contribution-sociale-sur-les-benefices
 p030-t215	1	*			ligne-recette:1302
-p030-t215	2	*			budget:budget-general grandeur:recette-brute
+p030-t215	2	*			budget:budget-general grandeur:remboursements-et-degrevements impot:contribution-sociale-sur-les-benefices
 p030-t215	0	1	1118969000	1000	
 p030-t215	0	2	1076805000	1000	
 p030-t215	0	3	1169000000	1000	
@@ -323,7 +323,7 @@ p031-t201	*	1			etape:execution exercice:2018
 p031-t201	*	2			etape:lfi exercice:2019
 p031-t201	*	3			edition:2020 etape:prevision-revisee exercice:2019
 p031-t201	*	8			etape:plf exercice:2020
-p031-t201	0	*			budget:budget-general composante:autres-impots-directs-et-taxes-assimilees grandeur:recette-brute
+p031-t201	0	*			budget:budget-general categorie-recette:autres-impots-directs-et-taxes-assimilees grandeur:recette-brute
 p031-t201	1	*			ligne-recette:1401
 p031-t201	2	*			ligne-recette:1402
 p031-t201	4	*			ligne-recette:1404
@@ -406,11 +406,11 @@ p040-t352	*	*			unite:euro
 p040-t352	*	1			etape:execution exercice:2018
 p040-t352	*	2			edition:2020 etape:prevision-revisee exercice:2019
 p040-t352	*	3			etape:plf exercice:2020
-p040-t352	0	*			composante:taxe-due-par-les-operateurs-de-communications-electroniques grandeur:recette
-p040-t352	1	*			composante:taxe-de-risque-systemique-sur-les-banques grandeur:recette
-p040-t352	2	*			composante:contribution-additionnelle-a-l-is-sur-les-montants-de-dividendes-distribues grandeur:recette
-p040-t352	3	*			composante:ecretemement-cci grandeur:recette
-p040-t352	4	*			composante:rendement-des-taxes-directes-plafonnees-et-recettes-diverses grandeur:recette
+p040-t352	0	*			grandeur:recette impot:taxe-sur-les-operateurs-de-communications-electroniques
+p040-t352	1	*			grandeur:recette impot:taxe-de-risque-systemique
+p040-t352	2	*			grandeur:recette impot:contribution-additionnelle-sur-les-dividendes
+p040-t352	3	*			composante:ecretemement-cci grandeur:recette impot:taxe-sur-les-operateurs-de-communications-electroniques
+p040-t352	4	*			composante:rendement-des-taxes-directes-plafonnees-et-recettes-diverses grandeur:recette impot:taxe-sur-les-operateurs-de-communications-electroniques
 p040-t352	5	*			ligne-recette:1499
 p040-t352	0	1	148000000	1000000	
 p040-t352	0	2	237000000	1000000	
@@ -466,9 +466,9 @@ p044-t201	*	1			etape:execution exercice:2018
 p044-t201	*	2			etape:lfi exercice:2019
 p044-t201	*	3			edition:2020 etape:prevision-revisee exercice:2019
 p044-t201	*	8			etape:plf exercice:2020
-p044-t201	0	*			ligne-recette:1601
+p044-t201	0	*			budget:budget-general grandeur:recette-nette impot:taxe-sur-la-valeur-ajoutee
 p044-t201	1	*			ligne-recette:1601
-p044-t201	2	*			budget:budget-general grandeur:recette-brute
+p044-t201	2	*			budget:budget-general grandeur:remboursements-et-degrevements impot:taxe-sur-la-valeur-ajoutee
 p044-t201	0	1	156728929000	1000	
 p044-t201	0	2	129181719000	1000	
 p044-t201	0	3	129216350000	1000	
@@ -486,7 +486,7 @@ p047-t215	*	1			etape:execution exercice:2018
 p047-t215	*	2			etape:lfi exercice:2019
 p047-t215	*	3			edition:2020 etape:prevision-revisee exercice:2019
 p047-t215	*	8			etape:plf exercice:2020
-p047-t215	0	*			budget:budget-general composante:enregistrement-timbre-autres-contributions-et-taxes-indirectes grandeur:recette-brute
+p047-t215	0	*			budget:budget-general categorie-recette:enregistrement-timbre-et-taxes-indirectes grandeur:recette-brute
 p047-t215	1	*			ligne-recette:1701
 p047-t215	2	*			ligne-recette:1702
 p047-t215	3	*			ligne-recette:1703
@@ -646,15 +646,14 @@ p047-t215	45	1	426751000	1000
 p047-t215	45	2	485000000	1000	
 p047-t215	45	3	598000000	1000	
 p047-t215	45	8	780000000	1000	
-p049-t433	*	*			unite:euro
+p049-t433	*	*			ligne-recette:1705 unite:euro
 p049-t433	*	1			etape:execution exercice:2018
 p049-t433	*	2			edition:2020 etape:prevision-revisee exercice:2019
 p049-t433	*	3			etape:plf exercice:2020
 p049-t433	0	*			composante:donations-hors-stdr grandeur:recette
-p049-t433	1	*			composante:retard-de-comptabilisation grandeur:recette
-p049-t433	2	*			composante:stdr grandeur:recette
-p049-t433	3	*			composante:operations-exceptionnelles grandeur:recette
-p049-t433	4	*			ligne-recette:1705
+p049-t433	1	*			grandeur:recette poste:retard-de-comptabilisation
+p049-t433	2	*			grandeur:recette poste:stdr
+p049-t433	3	*			grandeur:recette poste:operations-exceptionnelles
 p049-t433	0	1	1847000000	1000000	
 p049-t433	0	2	2347000000	1000000	
 p049-t433	0	3	2408000000	1000000	
@@ -670,15 +669,14 @@ p049-t433	3	3	250000000	1000000
 p049-t433	4	1	2678000000	1000000	
 p049-t433	4	2	2629000000	1000000	
 p049-t433	4	3	2658000000	1000000	
-p050-t281	*	*			unite:euro
+p050-t281	*	*			ligne-recette:1706 unite:euro
 p050-t281	*	1			etape:execution exercice:2018
 p050-t281	*	2			edition:2020 etape:prevision-revisee exercice:2019
 p050-t281	*	3			etape:plf exercice:2020
 p050-t281	0	*			composante:successions-hors-stdr grandeur:recette
-p050-t281	1	*			composante:retard-de-comptabilisation grandeur:recette
-p050-t281	2	*			composante:stdr grandeur:recette
-p050-t281	3	*			composante:operations-exceptionnelles grandeur:recette
-p050-t281	4	*			ligne-recette:1706
+p050-t281	1	*			grandeur:recette poste:retard-de-comptabilisation
+p050-t281	2	*			grandeur:recette poste:stdr
+p050-t281	3	*			grandeur:recette poste:operations-exceptionnelles
 p050-t281	0	1	11600000000	1000000	
 p050-t281	0	2	11430000000	1000000	
 p050-t281	0	3	11599000000	1000000	
@@ -700,7 +698,7 @@ p054-t621	*	2			edition:2020 etape:prevision-revisee exercice:2019
 p054-t621	*	3			etape:plf exercice:2020
 p054-t621	0	*			impot:accise-sur-l-electricite
 p054-t621	1	*			impot:accise-sur-les-gaz-naturels
-p054-t621	2	*			composante:taxe-interieure-sur-la-consommation-de-charbon impot:accise-sur-l-electricite
+p054-t621	2	*			impot:accise-sur-les-charbons
 p054-t621	3	*			composante:autres-taxes impot:accise-sur-l-electricite
 p054-t621	4	*			composante:total-autres-taxes-interieures impot:accise-sur-l-electricite
 p054-t621	0	1	7710000000	1000000	
