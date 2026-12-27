@@ -1159,34 +1159,34 @@ Parallèlement à l’effort effectué en vue de garantir leur autonomie financi
 
 ### 2009 / AUTORISATIONS D’ENGAGEMENT
 
-<!-- tableau id=p053-t254 pages=53 -->
+<!-- tableau id=p053-t254 pages=53 lignes="Prévision LFI 2009|Consommation 2009" -->
 2009 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI 2009 Consommation 2009 |  | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP prévus en LFI |
-| --- | --- | --- | --- |
-| 02 | Dotation générale de | 810 922 150 | 810 922 150 |
-|  | décentralisation | 812 485 620 |  |
-| Total des AE prévues en LFI |  | 810 922 150 | 810 922 150 |
-| Ouvertures par voie de FDC et ADP |  |  |  |
-| Ouvertures / annulations (hors FDC et ADP) |  | \+10 713 313 |  |
-| Total des AE ouvertes |  | 821 635 463 |  |
-| Total des AE consommées |  | 812 485 620 |  |
+| Numéro et intitulé de l’action / sous-action |  |  | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP prévus en LFI |
+| --- | --- | --- | --- | --- |
+| 02 | Dotation générale de décentralisation | Prévision LFI 2009 | 810 922 150 | 810 922 150 |
+| + |  | Consommation 2009 | 812 485 620 |  |
+| Total des AE prévues en LFI |  |  | 810 922 150 | 810 922 150 |
+| Ouvertures par voie de FDC et ADP |  |  |  |  |
+| Ouvertures / annulations (hors FDC et ADP) |  |  | \+10 713 313 |  |
+| Total des AE ouvertes |  |  | 821 635 463 |  |
+| Total des AE consommées |  |  | 812 485 620 |  |
 <!-- /tableau -->
 
 ### 2009 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p053-t439 pages=53 -->
+<!-- tableau id=p053-t439 pages=53 lignes="Prévision LFI 2009|Consommation 2009" -->
 2009 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI 2009 Consommation 2009 |  | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP prévus en LFI |
-| --- | --- | --- | --- |
-| 02 | Dotation générale de | 810 922 150 | 810 922 150 |
-|  | décentralisation | 812 485 620 |  |
-| Total des CP prévus en LFI |  | 810 922 150 | 810 922 150 |
-| Ouvertures par voie de FDC et ADP |  |  |  |
-| Ouvertures / annulations (hors FDC et ADP) |  | \+10 713 313 |  |
-| Total des CP ouverts |  | 821 635 463 |  |
-| Total des CP consommés |  | 812 485 620 |  |
+| Numéro et intitulé de l’action / sous-action |  |  | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP prévus en LFI |
+| --- | --- | --- | --- | --- |
+| 02 | Dotation générale de décentralisation | Prévision LFI 2009 | 810 922 150 | 810 922 150 |
+| + |  | Consommation 2009 | 812 485 620 |  |
+| Total des CP prévus en LFI |  |  | 810 922 150 | 810 922 150 |
+| Ouvertures par voie de FDC et ADP |  |  |  |  |
+| Ouvertures / annulations (hors FDC et ADP) |  |  | \+10 713 313 |  |
+| Total des CP ouverts |  |  | 821 635 463 |  |
+| Total des CP consommés |  |  | 812 485 620 |  |
 <!-- /tableau -->
 
 <!-- p. 54 -->
@@ -1196,32 +1196,28 @@ Parallèlement à l’effort effectué en vue de garantir leur autonomie financi
 
 ### 2008 / AUTORISATIONS D’ENGAGEMENT
 
-<!-- tableau id=p054-t255 pages=54 -->
+<!-- tableau id=p054-t255 pages=54 lignes="Prévision LFI 2008|Consommation 2008" -->
 2008 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | + | Titre 6 › Dépenses d’intervention | Total y.c. FDC et ADP |
-| --- | --- | --- | --- |
-| Prévision LFI 2008 |  |  |  |
-| Consommation 2008 |  |  |  |
-| 02 | Dotation générale de | 841 919 083 | 841 919 083 |
-|  | décentralisation | 837 246 691 | 837 246 691 |
-| Total des AE prévues en LFI |  | 841 919 083 | 841 919 083 |
-| Total des AE consommées |  | 837 246 691 | 837 246 691 |
+| Numéro et intitulé de l’action / sous-action | + |  | Titre 6 › Dépenses d’intervention | Total y.c. FDC et ADP |
+| --- | --- | --- | --- | --- |
+| 02 | Dotation générale de décentralisation | Prévision LFI 2008 | 841 919 083 | 841 919 083 |
+| + |  | Consommation 2008 | 837 246 691 | 837 246 691 |
+| Total des AE prévues en LFI |  |  | 841 919 083 | 841 919 083 |
+| Total des AE consommées |  |  | 837 246 691 | 837 246 691 |
 <!-- /tableau -->
 
 ### 2008 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p054-t395 pages=54 -->
+<!-- tableau id=p054-t395 pages=54 lignes="Prévision LFI 2008|Consommation 2008" -->
 2008 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | + | Titre 6 › Dépenses d’intervention | Total y.c. FDC et ADP |
-| --- | --- | --- | --- |
-| Prévision LFI 2008 |  |  |  |
-| Consommation 2008 |  |  |  |
-| 02 | Dotation générale de | 841 919 083 | 841 919 083 |
-|  | décentralisation | 837 246 691 | 837 246 691 |
-| Total des CP prévus en LFI |  | 841 919 083 | 841 919 083 |
-| Total des CP consommés |  | 837 246 691 | 837 246 691 |
+| Numéro et intitulé de l’action / sous-action | + |  | Titre 6 › Dépenses d’intervention | Total y.c. FDC et ADP |
+| --- | --- | --- | --- | --- |
+| 02 | Dotation générale de décentralisation | Prévision LFI 2008 | 841 919 083 | 841 919 083 |
+| + |  | Consommation 2008 | 837 246 691 | 837 246 691 |
+| Total des CP prévus en LFI |  |  | 841 919 083 | 841 919 083 |
+| Total des CP consommés |  |  | 837 246 691 | 837 246 691 |
 <!-- /tableau -->
 
 <!-- p. 55 -->
@@ -1324,18 +1320,18 @@ ACTION n° 02 : Dotation générale de décentralisation
 
 ### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-<!-- tableau id=p059-t221 pages=59 -->
+<!-- tableau id=p059-t221 pages=59 lignes="Prévision LFI|Consommation" -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI Consommation |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| 02 | Dotation générale de |  | 810 922 150 | 810 922 150 |  | 810 922 150 | 810 922 150 |
-|  | décentralisation |  | 812 485 620 | 812 485 620 |  | 812 485 620 | 812 485 620 |
-| Total des crédits prévus en LFI |  |  | 810 922 150 | 810 922 150 |  | 810 922 150 | 810 922 150 |
-| Ouvertures / annulations y.c. FDC et ADP |  | 0 | \+10 713 313 | \+10 713 313 | 0 | \+10 713 313 | \+10 713 313 |
-| Total des crédits ouverts |  | 0 | 821 635 463 | 821 635 463 | 0 | 821 635 463 | 821 635 463 |
-| Total des crédits consommés |  |  | 812 485 620 | 812 485 620 |  | 812 485 620 | 812 485 620 |
-| Crédits consommés - crédits ouverts |  | 0 | -9 149 843 | -9 149 843 | 0 | -9 149 843 | -9 149 843 |
+| Numéro et intitulé de l’action / sous-action |  |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 02 | Dotation générale de décentralisation | Prévision LFI |  | 810 922 150 | 810 922 150 |  | 810 922 150 | 810 922 150 |
+| + |  | Consommation |  | 812 485 620 | 812 485 620 |  | 812 485 620 | 812 485 620 |
+| Total des crédits prévus en LFI |  |  |  | 810 922 150 | 810 922 150 |  | 810 922 150 | 810 922 150 |
+| Ouvertures / annulations y.c. FDC et ADP |  |  | 0 | \+10 713 313 | \+10 713 313 | 0 | \+10 713 313 | \+10 713 313 |
+| Total des crédits ouverts |  |  | 0 | 821 635 463 | 821 635 463 | 0 | 821 635 463 | 821 635 463 |
+| Total des crédits consommés |  |  |  | 812 485 620 | 812 485 620 |  | 812 485 620 | 812 485 620 |
+| Crédits consommés - crédits ouverts |  |  | 0 | -9 149 843 | -9 149 843 | 0 | -9 149 843 | -9 149 843 |
 <!-- /tableau -->
 
 (*) hors FDC et ADP pour les montants de la LFI

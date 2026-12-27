@@ -5008,15 +5008,15 @@ Pour info, le tableau par destination est le suivant :
 
 ### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p122-t149 pages=122 unite="(en milliers d'euros)" -->
+<!-- tableau id=p122-t149 pages=122 unite="(en milliers d'euros)" lignes="Budget initial|Compte financier *" -->
 DÉPENSES PAR DESTINATION
 
-| Destination Budget initial Compte financier * | Personnel | Fonctionnement | Intervention | Investissement | Total |
-| --- | --- | --- | --- | --- | --- |
-| Aucune destination indiquée | 476 800 | 313 620 | 0 | 154 420 | 944 840 |
-|  | 0 | 0 | 0 | 0 | 0 |
-| Total | 476 800 | 313 620 | 0 | 154 420 | 944 840 |
-|  | 0 | 0 | 0 | 0 | 0 |
+| Destination |  | Personnel | Fonctionnement | Intervention | Investissement | Total |
+| --- | --- | --- | --- | --- | --- | --- |
+| Aucune destination indiquée | Budget initial | 476 800 | 313 620 | 0 | 154 420 | 944 840 |
+| + | Compte financier * | 0 | 0 | 0 | 0 | 0 |
+| Total | Budget initial | 476 800 | 313 620 | 0 | 154 420 | 944 840 |
+| + | Compte financier * | 0 | 0 | 0 | 0 | 0 |
 
 * Soumis à l'approbation du conseil d'administration
 <!-- /tableau -->

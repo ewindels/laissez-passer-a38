@@ -1018,30 +1018,28 @@ Les cibles ont été déterminées sur la base de la moyenne constatée de recou
 
 ##### AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p039-t266 pages=39 -->
+<!-- tableau id=p039-t266 pages=39 lignes="LFI 2026|PLF 2027" -->
 AUTORISATIONS D'ENGAGEMENT
 
-| Action / Sous-action › LFI 2026 | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total | FdC et AdP attendus |
-| --- | --- | --- | --- | --- |
-| PLF 2027 |  |  |  |  |
-| 01 – Régimes de retraite et de sécurité sociale des marins | 11 394 716 | 799 873 275 | 811 267 991 | 0 |
-|  | 11 166 850 | 775 745 120 | 786 911 970 | 0 |
-| Totaux | 11 394 716 | 799 873 275 | 811 267 991 | 0 |
-|  | 11 166 850 | 775 745 120 | 786 911 970 | 0 |
+| Action / Sous-action |  | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total | FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- |
+| 01 – Régimes de retraite et de sécurité sociale des marins | LFI 2026 | 11 394 716 | 799 873 275 | 811 267 991 | 0 |
+| + | PLF 2027 | 11 166 850 | 775 745 120 | 786 911 970 | 0 |
+| Totaux | LFI 2026 | 11 394 716 | 799 873 275 | 811 267 991 | 0 |
+| + | PLF 2027 | 11 166 850 | 775 745 120 | 786 911 970 | 0 |
 <!-- /tableau -->
 
 ##### CREDITS DE PAIEMENTS
 
-<!-- tableau id=p039-t398 pages=39 -->
+<!-- tableau id=p039-t398 pages=39 lignes="LFI 2026|PLF 2027" -->
 CREDITS DE PAIEMENTS
 
-| Action / Sous-action › LFI 2026 | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total | FdC et AdP attendus |
-| --- | --- | --- | --- | --- |
-| PLF 2027 |  |  |  |  |
-| 01 – Régimes de retraite et de sécurité sociale des marins | 11 394 716 | 799 873 275 | 811 267 991 | 0 |
-|  | 11 166 850 | 775 745 120 | 786 911 970 | 0 |
-| Totaux | 11 394 716 | 799 873 275 | 811 267 991 | 0 |
-|  | 11 166 850 | 775 745 120 | 786 911 970 | 0 |
+| Action / Sous-action |  | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total | FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- |
+| 01 – Régimes de retraite et de sécurité sociale des marins | LFI 2026 | 11 394 716 | 799 873 275 | 811 267 991 | 0 |
+| + | PLF 2027 | 11 166 850 | 775 745 120 | 786 911 970 | 0 |
+| Totaux | LFI 2026 | 11 394 716 | 799 873 275 | 811 267 991 | 0 |
+| + | PLF 2027 | 11 166 850 | 775 745 120 | 786 911 970 | 0 |
 <!-- /tableau -->
 
 <!-- p. 40 -->

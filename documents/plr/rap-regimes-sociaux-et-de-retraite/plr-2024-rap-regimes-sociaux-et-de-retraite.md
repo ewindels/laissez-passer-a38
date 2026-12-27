@@ -673,22 +673,22 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 ##### ÉLEMENTS DE SYNTHESE DU PROGRAMME
 
-<!-- tableau id=p023-t254 pages=23 -->
+<!-- tableau id=p023-t254 pages=23 lignes="Prévision LFI|Consommation" -->
 ÉLEMENTS DE SYNTHESE DU PROGRAMME
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI Consommation | Autorisations d'engagement › Titre 2 * Dépenses de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total y.c. FdC et AdP | Crédits de paiement › Titre 2 * Dépenses de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total y.c. FdC et AdP |
-| --- | --- | --- | --- | --- | --- | --- |
-| 03 – Régime de retraite du personnel de la |  | 3 464 399 821 | 3 464 399 821 |  | 3 464 399 821 | 3 464 399 821 |
-| SNCF |  | 3 316 564 362 | 3 316 564 362 |  | 3 316 564 362 | 3 316 564 362 |
-| 04 – Régime de retraite du personnel de la |  | 886 500 000 | 886 500 000 |  | 886 500 000 | 886 500 000 |
-| RATP |  | 874 750 000 | 874 750 000 |  | 874 750 000 | 874 750 000 |
-| 05 – Autres régimes |  | 14 795 997 | 14 795 997 |  | 14 795 997 | 14 795 997 |
-|  |  | 14 819 152 | 14 819 152 |  | 14 819 152 | 14 819 152 |
-| Total des crédits prévus en LFI * | 0 | 4 365 695 818 | 4 365 695 818 | 0 | 4 365 695 818 | 4 365 695 818 |
-| Ouvertures / annulations y.c. FdC et AdP |  | -157 488 345 | -157 488 345 |  | -157 488 345 | -157 488 345 |
-| Total des crédits ouverts | 0 | 4 208 207 473 | 4 208 207 473 | 0 | 4 208 207 473 | 4 208 207 473 |
-| Total des crédits consommés | 0 | 4 206 133 514 | 4 206 133 514 | 0 | 4 206 133 514 | 4 206 133 514 |
-| Crédits ouverts - crédits consommés |  | \+2 073 959 | \+2 073 959 |  | \+2 073 959 | \+2 073 959 |
+| Numéro et intitulé de l'action ou de la sous-action |  | Autorisations d'engagement › Titre 2 * Dépenses de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total y.c. FdC et AdP | Crédits de paiement › Titre 2 * Dépenses de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total y.c. FdC et AdP |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 03 – Régime de retraite du personnel de la |  |  | 3 464 399 821 | 3 464 399 821 |  | 3 464 399 821 | 3 464 399 821 |
+| SNCF |  |  | 3 316 564 362 | 3 316 564 362 |  | 3 316 564 362 | 3 316 564 362 |
+| 04 – Régime de retraite du personnel de la |  |  | 886 500 000 | 886 500 000 |  | 886 500 000 | 886 500 000 |
+| RATP |  |  | 874 750 000 | 874 750 000 |  | 874 750 000 | 874 750 000 |
+| 05 – Autres régimes | Prévision LFI |  | 14 795 997 | 14 795 997 |  | 14 795 997 | 14 795 997 |
+| + | Consommation |  | 14 819 152 | 14 819 152 |  | 14 819 152 | 14 819 152 |
+| Total des crédits prévus en LFI * |  | 0 | 4 365 695 818 | 4 365 695 818 | 0 | 4 365 695 818 | 4 365 695 818 |
+| Ouvertures / annulations y.c. FdC et AdP |  |  | -157 488 345 | -157 488 345 |  | -157 488 345 | -157 488 345 |
+| Total des crédits ouverts |  | 0 | 4 208 207 473 | 4 208 207 473 | 0 | 4 208 207 473 | 4 208 207 473 |
+| Total des crédits consommés |  | 0 | 4 206 133 514 | 4 206 133 514 | 0 | 4 206 133 514 | 4 206 133 514 |
+| Crédits ouverts - crédits consommés |  |  | \+2 073 959 | \+2 073 959 |  | \+2 073 959 | \+2 073 959 |
 
 * hors FdC et AdP pour les montants de la LFI
 <!-- /tableau -->
@@ -872,13 +872,13 @@ Cet écart est principalement lié aux facteurs suivants : En ce qui concerne le
 
 #### ACTION 05 – Autres régimes
 
-<!-- tableau id=p028-t167 pages=28 -->
+<!-- tableau id=p028-t167 pages=28 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 05 – Autres régimes
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 05 – Autres régimes |  | 14 795 997 | 14 795 997 |  | 14 795 997 | 14 795 997 |
-|  |  | 14 819 152 | 14 819 152 |  | 14 819 152 | 14 819 152 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 05 – Autres régimes | Prévision LFI y.c. FdC et AdP |  | 14 795 997 | 14 795 997 |  | 14 795 997 | 14 795 997 |
+| + | Réalisation |  | 14 819 152 | 14 819 152 |  | 14 819 152 | 14 819 152 |
 <!-- /tableau -->
 
 ##### CONTRIBUTION AU PLAN DE RELANCE
@@ -1044,49 +1044,49 @@ L’Établissement conserve cependant cette prérogative pour les COM. Sur ce p�
 
 ##### 2024 / AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p034-t244 pages=34 -->
+<!-- tableau id=p034-t244 pages=34 lignes="Prévision LFI 2024|Consommation 2024" -->
 2024 / AUTORISATIONS D'ENGAGEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2024 Consommation 2024 | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FdC et AdP prévus en LFI |
-| --- | --- | --- | --- | --- |
-| 01 – Régimes de retraite et de sécurité sociale des marins | 12 995 065 | 774 342 095 | 787 337 160 | 787 337 160 |
-|  | 12 995 065 | 761 491 058 | 774 486 123 |  |
-| Total des AE prévues en LFI 12 995 065 774 342 095 |  |  | 787 337 160 | 787 337 160 |
-| Ouvertures / annulations par FdC et AdP |  |  |  |  |
-| Ouvertures / annulations hors FdC et AdP | -12 851 037 (hors titre 2) |  | -12 851 037 |  |
-| Total des AE ouvertes | 774 486 123 (hors titre 2) |  | 774 486 123 |  |
-| Total des AE consommées 12 995 065 761 491 058 |  |  | 774 486 123 |  |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FdC et AdP prévus en LFI |
+| --- | --- | --- | --- | --- | --- |
+| 01 – Régimes de retraite et de sécurité sociale des marins | Prévision LFI 2024 | 12 995 065 | 774 342 095 | 787 337 160 | 787 337 160 |
+| + | Consommation 2024 | 12 995 065 | 761 491 058 | 774 486 123 |  |
+| Total des AE prévues en LFI 12 995 065 774 342 095 |  |  |  | 787 337 160 | 787 337 160 |
+| Ouvertures / annulations par FdC et AdP |  |  |  |  |  |
+| Ouvertures / annulations hors FdC et AdP |  | -12 851 037 (hors titre 2) |  | -12 851 037 |  |
+| Total des AE ouvertes |  | 774 486 123 (hors titre 2) |  | 774 486 123 |  |
+| Total des AE consommées 12 995 065 761 491 058 |  |  |  | 774 486 123 |  |
 <!-- /tableau -->
 
 ##### 2024 / CREDITS DE PAIEMENT
 
-<!-- tableau id=p034-t430 pages=34 -->
+<!-- tableau id=p034-t430 pages=34 lignes="Prévision LFI 2024|Consommation 2024" -->
 2024 / CREDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2024 Consommation 2024 | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FdC et AdP prévus en LFI |
-| --- | --- | --- | --- | --- |
-| 01 – Régimes de retraite et de sécurité sociale des marins | 12 995 065 | 774 342 095 | 787 337 160 | 787 337 160 |
-|  | 12 995 065 | 761 491 058 | 774 486 123 |  |
-| Total des CP prévus en LFI 12 995 065 774 342 095 |  |  | 787 337 160 | 787 337 160 |
-| Ouvertures / annulations par FdC et AdP |  |  |  |  |
-| Ouvertures / annulations hors FdC et AdP | -12 851 037 (hors titre 2) |  | -12 851 037 |  |
-| Total des CP ouverts | 774 486 123 (hors titre 2) |  | 774 486 123 |  |
-| Total des CP consommés 12 995 065 761 491 058 |  |  | 774 486 123 |  |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FdC et AdP prévus en LFI |
+| --- | --- | --- | --- | --- | --- |
+| 01 – Régimes de retraite et de sécurité sociale des marins | Prévision LFI 2024 | 12 995 065 | 774 342 095 | 787 337 160 | 787 337 160 |
+| + | Consommation 2024 | 12 995 065 | 761 491 058 | 774 486 123 |  |
+| Total des CP prévus en LFI 12 995 065 774 342 095 |  |  |  | 787 337 160 | 787 337 160 |
+| Ouvertures / annulations par FdC et AdP |  |  |  |  |  |
+| Ouvertures / annulations hors FdC et AdP |  | -12 851 037 (hors titre 2) |  | -12 851 037 |  |
+| Total des CP ouverts |  | 774 486 123 (hors titre 2) |  | 774 486 123 |  |
+| Total des CP consommés 12 995 065 761 491 058 |  |  |  | 774 486 123 |  |
 <!-- /tableau -->
 
 ##### 2023 / PRESENTATION PAR ACTION ET TITRE DES CREDITS VOTES (LFI) ET DES CREDITS CONSOMMES
 
 ##### 2023 / AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p034-t710 pages=34 -->
+<!-- tableau id=p034-t710 pages=34 lignes="Prévision LFI 2023|Consommation 2023" -->
 2023 / AUTORISATIONS D'ENGAGEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2023 Consommation 2023 | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
-| --- | --- | --- | --- | --- |
-| 01 – Régimes de retraite et de sécurité sociale des marins | 10 195 065 | 791 814 305 | 802 009 370 | 802 009 370 |
-|  | 10 195 065 | 791 814 305 |  | 802 009 370 |
-| Total des AE prévues en LFI 10 195 065 791 814 305 |  |  | 802 009 370 | 802 009 370 |
-| Total des AE consommées 10 195 065 791 814 305 |  |  |  | 802 009 370 |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
+| --- | --- | --- | --- | --- | --- |
+| 01 – Régimes de retraite et de sécurité sociale des marins | Prévision LFI 2023 | 10 195 065 | 791 814 305 | 802 009 370 | 802 009 370 |
+| + | Consommation 2023 | 10 195 065 | 791 814 305 |  | 802 009 370 |
+| Total des AE prévues en LFI 10 195 065 791 814 305 |  |  |  | 802 009 370 | 802 009 370 |
+| Total des AE consommées 10 195 065 791 814 305 |  |  |  |  | 802 009 370 |
 <!-- /tableau -->
 
 <!-- p. 35 -->
@@ -1094,15 +1094,15 @@ L’Établissement conserve cependant cette prérogative pour les COM. Sur ce p�
 
 ##### 2023 / CREDITS DE PAIEMENT
 
-<!-- tableau id=p035-t164 pages=35 -->
+<!-- tableau id=p035-t164 pages=35 lignes="Prévision LFI 2023|Consommation 2023" -->
 2023 / CREDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2023 Consommation 2023 | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
-| --- | --- | --- | --- | --- |
-| 01 – Régimes de retraite et de sécurité sociale des marins | 10 195 065 | 791 814 305 | 802 009 370 | 802 009 370 |
-|  | 10 195 065 | 791 814 305 |  | 802 009 370 |
-| Total des CP prévus en LFI 10 195 065 791 814 305 |  |  | 802 009 370 | 802 009 370 |
-| Total des CP consommés 10 195 065 791 814 305 |  |  |  | 802 009 370 |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
+| --- | --- | --- | --- | --- | --- |
+| 01 – Régimes de retraite et de sécurité sociale des marins | Prévision LFI 2023 | 10 195 065 | 791 814 305 | 802 009 370 | 802 009 370 |
+| + | Consommation 2023 | 10 195 065 | 791 814 305 |  | 802 009 370 |
+| Total des CP prévus en LFI 10 195 065 791 814 305 |  |  |  | 802 009 370 | 802 009 370 |
+| Total des CP consommés 10 195 065 791 814 305 |  |  |  |  | 802 009 370 |
 <!-- /tableau -->
 
 ##### PRESENTATION PAR TITRE ET CATEGORIE DES CREDITS CONSOMMES
@@ -2147,13 +2147,13 @@ L’écart de +0,4 % constaté tient majoritairement à une augmentation du nomb
 
 #### ACTION 02 – Régime de retraite de la SEITA
 
-<!-- tableau id=p064-t540 pages=64 -->
+<!-- tableau id=p064-t540 pages=64 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 02 – Régime de retraite de la SEITA
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 02 – Régime de retraite de la SEITA |  | 129 449 070 | 129 449 070 |  | 129 449 070 | 129 449 070 |
-|  |  | 134 965 949 | 134 965 949 |  | 134 965 949 | 134 965 949 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 02 – Régime de retraite de la SEITA | Prévision LFI y.c. FdC et AdP |  | 129 449 070 | 129 449 070 |  | 129 449 070 | 129 449 070 |
+| + | Réalisation |  | 134 965 949 | 134 965 949 |  | 134 965 949 | 134 965 949 |
 <!-- /tableau -->
 
 Le régime spécial de retraite de la Seita est un régime fermé depuis le 1er juillet 1980. La gestion opérationnelle du régime de retraite de la Seita est confiée à l’agence de retraite et prévoyance (APC) La contribution de l’État, qui permet d’assurer l’équilibre du régime de retraite, est versée directement à l’agence de retraite et prévoyance (APC) par le biais de l’action 02 du programme 195.

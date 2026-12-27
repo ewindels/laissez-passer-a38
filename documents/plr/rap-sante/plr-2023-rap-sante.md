@@ -1298,13 +1298,13 @@ En 2023, les sommes suivantes ont été versées :
 
 #### ACTION 12 – Santé des populations
 
-<!-- tableau id=p042-t161 pages=42 -->
+<!-- tableau id=p042-t161 pages=42 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 12 – Santé des populations
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 12 – Santé des populations |  | 1 230 000 | 1 230 000 |  | 1 230 000 | 1 230 000 |
-|  |  | 1 177 900 | 1 177 900 |  | 1 177 900 | 1 177 900 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 12 – Santé des populations | Prévision LFI y.c. FdC et AdP |  | 1 230 000 | 1 230 000 |  | 1 230 000 | 1 230 000 |
+| + | Réalisation |  | 1 177 900 | 1 177 900 |  | 1 177 900 | 1 177 900 |
 <!-- /tableau -->
 
 Corriger les inégalités et garantir pour tous les meilleures chances face à la maladie sont des enjeux essentiels pour la politique de santé publique qui vise à apporter au grand public et particulièrement aux plus fragiles l’information et l’éducation en santé dont ils ont besoin. Les actions menées concourent à la mise en œuvre de la Stratégie nationale de santé (SNS) 2018-2022 et du Plan « priorité prévention ». L’objectif est de créer un environnement favorable à la santé tout au long de la vie, avec une politique incluant la prévention dans tous les milieux et tout au long de la vie. Il s’agit également de lutter contre les inégalités sociales et territoriales d’accès à la santé, en particulier pour les populations en situation de précarité, les gens du voyage ou les personnes migrantes, ainsi que les personnes placées sous main de justice.
@@ -1559,13 +1559,13 @@ En 2023, la SCSP versée à l’Anses a été augmentée de 0,45 M€ par rappor
 
 #### ACTION 16 – Veille et sécurité sanitaire
 
-<!-- tableau id=p050-t468 pages=50 -->
+<!-- tableau id=p050-t468 pages=50 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 16 – Veille et sécurité sanitaire
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 16 – Veille et sécurité sanitaire |  | 3 610 000 | 3 610 000 |  | 3 610 000 | 3 610 000 |
-|  |  | 144 203 355 | 144 203 355 |  | 138 436 128 | 138 436 128 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 16 – Veille et sécurité sanitaire | Prévision LFI y.c. FdC et AdP |  | 3 610 000 | 3 610 000 |  | 3 610 000 | 3 610 000 |
+| + | Réalisation |  | 144 203 355 | 144 203 355 |  | 138 436 128 | 138 436 128 |
 <!-- /tableau -->
 
 Les crédits alloués à l’action 16 « Veille et sécurité sanitaire » permettent de poursuivre quatre objectifs principaux, à savoir l’organisation de la veille et des vigilances sanitaires, l’élaboration et la mise en application d’actions de prévention des risques infectieux émergents, la conduite d’une politique de préparation des crises sanitaires et, enfin, lors de situations sanitaires exceptionnelles, la gestion des alertes et des crises sanitaires. Une attention particulière est également apportée à la démarche qualité du Centre opérationnel de réception et de régulation des urgences sanitaires et sociales (CORRUSS), à la base de données du système d’alerte des établissements de santé et aux travaux de préfiguration d’un nouveau service « centre de crises sanitaires » qui nécessitera en 2024 un investissement sur la formation et la spécialisation des agents. En février 2023, la France s’est vu attribuer un budget important par la Commission européenne pour constituer et maintenir des stocks de contremesures face aux risques NRBC (nucléaires, radiologiques, biologiques et chimiques). Le projet interministériel est coordonné par la DGS.
@@ -1689,13 +1689,13 @@ En 2024, la DGS poursuivra également ses partenariats associatifs avec la Soci�
 
 #### ACTION 18 – Projets régionaux de santé
 
-<!-- tableau id=p054-t480 pages=54 -->
+<!-- tableau id=p054-t480 pages=54 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 18 – Projets régionaux de santé
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 18 – Projets régionaux de santé |  |  | 0 |  |  | 0 |
-|  |  | 608 | 608 |  | 1 050 000 | 1 050 000 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 18 – Projets régionaux de santé | Prévision LFI y.c. FdC et AdP |  |  | 0 |  |  | 0 |
+| + | Réalisation |  | 608 | 608 |  | 1 050 000 | 1 050 000 |
 <!-- /tableau -->
 
 L’action 18 du programme 204 était dédiée aux crédits du fonds d’intervention régional (FIR) versés aux agences régionales de santé, jusqu’en 2017 où le financement du FIR a été transféré à l’assurance maladie. En 2021, l’État a signé une convention avec le conseil régional d’Auvergne-Rhône-Alpes afin de fixer les modalités de financement du volet immobilier de la nouvelle académie de santé de l’OMS à Lyon, en compléments des crédits déjà versés par l’État pour l’académie de santé (cf. action 11 du présent document, partie « affaires européennes et internationales »). Par cette convention, l’État s’est engagé à contribuer à hauteur de 14,65 M€ au financement de ce projet immobilier avec une répartition à parts égales entre les ministères chargés de l’enseignement supérieur, de l’Europe et de la santé (soit un tiers à la charge du ministère de la Santé).
@@ -1719,13 +1719,13 @@ L’action 18 du programme 204 était dédiée aux crédits du fonds d’interve
 
 #### ACTION 19 – Modernisation de l'offre de soins
 
-<!-- tableau id=p055-t386 pages=55 -->
+<!-- tableau id=p055-t386 pages=55 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 19 – Modernisation de l'offre de soins
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 19 – Modernisation de l'offre de soins | 1 000 000 | 54 151 565 | 55 151 565 | 1 000 000 | 55 451 565 | 56 451 565 |
-|  | 97 047 | 57 501 829 | 57 598 876 | 97 047 | 60 003 799 | 60 100 846 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 19 – Modernisation de l'offre de soins | Prévision LFI y.c. FdC et AdP | 1 000 000 | 54 151 565 | 55 151 565 | 1 000 000 | 55 451 565 | 56 451 565 |
+| + | Réalisation | 97 047 | 57 501 829 | 57 598 876 | 97 047 | 60 003 799 | 60 100 846 |
 <!-- /tableau -->
 
 La présente action concourt à l’adéquation de l’offre de soins aux besoins de la population à travers la recherche d’une plus grande efficience et d’un processus d’amélioration de la qualité des prestations proposées.
@@ -2665,13 +2665,13 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 *
 
 #### ACTION 02 – Aide médicale de l'Etat
 
-<!-- tableau id=p083-t193 pages=83 -->
+<!-- tableau id=p083-t193 pages=83 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 02 – Aide médicale de l'Etat
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 02 – Aide médicale de l'Etat |  | 1 212 300 000 | 1 212 300 000 |  | 1 212 300 000 | 1 212 300 000 |
-|  |  | 1 145 986 045 | 1 145 986 045 |  | 1 145 986 104 | 1 145 986 104 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 02 – Aide médicale de l'Etat | Prévision LFI y.c. FdC et AdP |  | 1 212 300 000 | 1 212 300 000 |  | 1 212 300 000 | 1 212 300 000 |
+| + | Réalisation |  | 1 145 986 045 | 1 145 986 045 |  | 1 145 986 104 | 1 145 986 104 |
 <!-- /tableau -->
 
 ##### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -3235,13 +3235,13 @@ ACTION 01 – Compensation à la Sécurité sociale du coût des dons de vaccins
 
 #### ACTION 02 – Ségur investissement du PNRR
 
-<!-- tableau id=p101-t593 pages=101 -->
+<!-- tableau id=p101-t593 pages=101 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 02 – Ségur investissement du PNRR
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 02 – Ségur investissement du PNRR |  | 1 930 400 000 | 1 930 400 000 |  | 1 930 400 000 | 1 930 400 000 |
-|  |  | 1 930 400 000 | 1 930 400 000 |  | 1 930 400 000 | 1 930 400 000 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 02 – Ségur investissement du PNRR | Prévision LFI y.c. FdC et AdP |  | 1 930 400 000 | 1 930 400 000 |  | 1 930 400 000 | 1 930 400 000 |
+| + | Réalisation |  | 1 930 400 000 | 1 930 400 000 |  | 1 930 400 000 | 1 930 400 000 |
 <!-- /tableau -->
 
 Le montant de la dotation pour 2023 au titre du reversement des recettes de la Facilité pour la reprise et la résilience (FRR) de l’Union européenne dédiées au volet investissement du Ségur de la Santé s’élève à 1 930,4 M€. Elle correspond à 15,2 % de l’enveloppe prévisionnelle de la FRR pour 2023 (12,7 Mds) conformément à l’article 6 de la convention du 28 octobre 2022 relative au « plan national pour la relance et la résilience » (PNRR) conclue entre le Ministre de l’économie, des finances et de la souveraineté industrielle et numérique et le Ministre de la santé et de la prévention.

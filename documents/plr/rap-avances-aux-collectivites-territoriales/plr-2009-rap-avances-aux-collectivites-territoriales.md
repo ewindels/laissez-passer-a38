@@ -322,46 +322,42 @@ En 2009, aucune avance n’a été octroyée au titre du programme 832.
 
 ### 2008 / AUTORISATIONS D’ENGAGEMENT
 
-<!-- tableau id=p018-t255 pages=18 -->
+<!-- tableau id=p018-t255 pages=18 lignes="Prévision LFI 2008|Consommation 2008" -->
 2008 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | + | Titre 7 › Dépenses d’opérations financières | Total y.c. FDC et ADP |
-| --- | --- | --- | --- |
-| Prévision LFI 2008 |  |  |  |
-| Consommation 2008 |  |  |  |
-| 01 | Avances de l’article 70 de la loi du | 6 000 000 | 6 000 000 |
-|  | 31 mars 1932 et de l’article L. 2336- | 45 735 | 45 735 |
-|  | 1 du code général des collectivités territoriales |  |  |
-| 02 | Avances de l’article 14 de la loi n° | 800 000 | 800 000 |
-|  | 46-2921 du 23 décembre 1946 et de l’article L. 2236-2 du code général des collectivités territoriales |  |  |
-| 03 | Avances de l’article 34 de la loi n° |  |  |
-|  | 53-1336 du 31 décembre 1953 |  |  |
-|  | (avances spéciales sur recettes budgétaires) |  |  |
-| 04 | Avances à la Nouvelle-Calédonie, au titre de la fiscalité du nickel |  |  |
-| Total des AE prévues en LFI |  | 6 800 000 | 6 800 000 |
-| Total des AE consommées |  | 45 735 | 45 735 |
+| Numéro et intitulé de l’action / sous-action | + |  | Titre 7 › Dépenses d’opérations financières | Total y.c. FDC et ADP |
+| --- | --- | --- | --- | --- |
+| 01 | Avances de l’article 70 de la loi du | Prévision LFI 2008 | 6 000 000 | 6 000 000 |
+| + | 31 mars 1932 et de l’article L. 2336- | Consommation 2008 | 45 735 | 45 735 |
+|  | 1 du code général des collectivités territoriales |  |  |  |
+| 02 | Avances de l’article 14 de la loi n° |  | 800 000 | 800 000 |
+|  | 46-2921 du 23 décembre 1946 et de l’article L. 2236-2 du code général des collectivités territoriales |  |  |  |
+| 03 | Avances de l’article 34 de la loi n° |  |  |  |
+|  | 53-1336 du 31 décembre 1953 |  |  |  |
+| + | (avances spéciales sur recettes budgétaires) |  |  |  |
+| 04 | Avances à la Nouvelle-Calédonie, au titre de la fiscalité du nickel |  |  |  |
+| Total des AE prévues en LFI |  |  | 6 800 000 | 6 800 000 |
+| Total des AE consommées |  |  | 45 735 | 45 735 |
 <!-- /tableau -->
 
 ### 2008 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p018-t512 pages=18 -->
+<!-- tableau id=p018-t512 pages=18 lignes="Prévision LFI 2008|Consommation 2008" -->
 2008 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | + | Titre 7 › Dépenses d’opérations financières | Total y.c. FDC et ADP |
-| --- | --- | --- | --- |
-| Prévision LFI 2008 |  |  |  |
-| Consommation 2008 |  |  |  |
-| 01 | Avances de l’article 70 de la loi du | 6 000 000 | 6 000 000 |
-|  | 31 mars 1932 et de l’article L. 2336- | 45 735 | 45 735 |
-|  | 1 du code général des collectivités territoriales |  |  |
-| 02 | Avances de l’article 14 de la loi n° | 800 000 | 800 000 |
-|  | 46-2921 du 23 décembre 1946 et de l’article L. 2236-2 du code général des collectivités territoriales |  |  |
-| 03 | Avances de l’article 34 de la loi n° |  |  |
-|  | 53-1336 du 31 décembre 1953 |  |  |
-|  | (avances spéciales sur recettes budgétaires) |  |  |
-| 04 | Avances à la Nouvelle-Calédonie, au titre de la fiscalité du nickel |  |  |
-| Total des CP prévus en LFI |  | 6 800 000 | 6 800 000 |
-| Total des CP consommés |  | 45 735 | 45 735 |
+| Numéro et intitulé de l’action / sous-action | + |  | Titre 7 › Dépenses d’opérations financières | Total y.c. FDC et ADP |
+| --- | --- | --- | --- | --- |
+| 01 | Avances de l’article 70 de la loi du | Prévision LFI 2008 | 6 000 000 | 6 000 000 |
+| + | 31 mars 1932 et de l’article L. 2336- | Consommation 2008 | 45 735 | 45 735 |
+|  | 1 du code général des collectivités territoriales |  |  |  |
+| 02 | Avances de l’article 14 de la loi n° |  | 800 000 | 800 000 |
+|  | 46-2921 du 23 décembre 1946 et de l’article L. 2236-2 du code général des collectivités territoriales |  |  |  |
+| 03 | Avances de l’article 34 de la loi n° |  |  |  |
+|  | 53-1336 du 31 décembre 1953 |  |  |  |
+| + | (avances spéciales sur recettes budgétaires) |  |  |  |
+| 04 | Avances à la Nouvelle-Calédonie, au titre de la fiscalité du nickel |  |  |  |
+| Total des CP prévus en LFI |  |  | 6 800 000 | 6 800 000 |
+| Total des CP consommés |  |  | 45 735 | 45 735 |
 <!-- /tableau -->
 
 <!-- p. 19 -->

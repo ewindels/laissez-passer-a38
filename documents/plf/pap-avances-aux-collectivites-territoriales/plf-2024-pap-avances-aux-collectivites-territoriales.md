@@ -359,28 +359,28 @@ Ce programme permet à l’État d’aider diverses collectivités qui connaisse
 
 ##### AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p017-t265 pages=17 -->
+<!-- tableau id=p017-t265 pages=17 lignes="LFI 2023|PLF 2024" -->
 AUTORISATIONS D'ENGAGEMENT
 
-| Action / Sous-action LFI 2023 PLF 2024 | Titre 7 Dépenses d’opérations financières | FdC et AdP attendus |
-| --- | --- | --- |
-| 01 – Avances de l'article L. 2337-1 du code général des collectivités territoriales | 6 000 000 | 0 |
-|  | 6 000 000 | 0 |
-| Totaux | 6 000 000 | 0 |
-|  | 6 000 000 | 0 |
+| Action / Sous-action |  | Titre 7 Dépenses d’opérations financières | FdC et AdP attendus |
+| --- | --- | --- | --- |
+| 01 – Avances de l'article L. 2337-1 du code général des collectivités territoriales | LFI 2023 | 6 000 000 | 0 |
+| + | PLF 2024 | 6 000 000 | 0 |
+| Totaux | LFI 2023 | 6 000 000 | 0 |
+| + | PLF 2024 | 6 000 000 | 0 |
 <!-- /tableau -->
 
 ##### CRÉDITS DE PAIEMENTS
 
-<!-- tableau id=p017-t401 pages=17 -->
+<!-- tableau id=p017-t401 pages=17 lignes="LFI 2023|PLF 2024" -->
 CRÉDITS DE PAIEMENTS
 
-| Action / Sous-action LFI 2023 PLF 2024 | Titre 7 Dépenses d’opérations financières | FdC et AdP attendus |
-| --- | --- | --- |
-| 01 – Avances de l'article L. 2337-1 du code général des collectivités territoriales | 6 000 000 | 0 |
-|  | 6 000 000 | 0 |
-| Totaux | 6 000 000 | 0 |
-|  | 6 000 000 | 0 |
+| Action / Sous-action |  | Titre 7 Dépenses d’opérations financières | FdC et AdP attendus |
+| --- | --- | --- | --- |
+| 01 – Avances de l'article L. 2337-1 du code général des collectivités territoriales | LFI 2023 | 6 000 000 | 0 |
+| + | PLF 2024 | 6 000 000 | 0 |
+| Totaux | LFI 2023 | 6 000 000 | 0 |
+| + | PLF 2024 | 6 000 000 | 0 |
 <!-- /tableau -->
 
 <!-- p. 18 -->
@@ -1141,24 +1141,24 @@ Compte tenu du faible montant restant à rembourser, le taux de remboursement es
 
 ##### AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p043-t265 pages=43 -->
+<!-- tableau id=p043-t265 pages=43 lignes="LFI 2023|PLF 2024" -->
 AUTORISATIONS D'ENGAGEMENT
 
-| Action / Sous-action LFI 2023 PLF 2024 | FdC et AdP attendus |
-| --- | --- |
-| Totaux | 0 |
-|  | 0 |
+| Action / Sous-action |  | FdC et AdP attendus |
+| --- | --- | --- |
+| Totaux | LFI 2023 | 0 |
+| + | PLF 2024 | 0 |
 <!-- /tableau -->
 
 ##### CRÉDITS DE PAIEMENTS
 
-<!-- tableau id=p043-t379 pages=43 -->
+<!-- tableau id=p043-t379 pages=43 lignes="LFI 2023|PLF 2024" -->
 CRÉDITS DE PAIEMENTS
 
-| Action / Sous-action LFI 2023 PLF 2024 | FdC et AdP attendus |
-| --- | --- |
-| Totaux | 0 |
-|  | 0 |
+| Action / Sous-action |  | FdC et AdP attendus |
+| --- | --- | --- |
+| Totaux | LFI 2023 | 0 |
+| + | PLF 2024 | 0 |
 <!-- /tableau -->
 
 ##### PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2023, 2024, 2025 ET 2026

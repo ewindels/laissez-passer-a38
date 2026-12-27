@@ -5785,13 +5785,13 @@ Tableau de financement abrégé (en milliers d’euros)
 
 ### DÉPENSES 2010 DE L’OPÉRATEUR PAR DESTINATION
 
-<!-- tableau id=p155-t516 pages=155 unite="(en milliers d’euros)" -->
+<!-- tableau id=p155-t516 pages=155 unite="(en milliers d’euros)" lignes=Prévision|Consommation -->
 Avertissement : Les dépenses 2010 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
 
-| Destination Prévision Consommation | Personnel | Fonctionnement | Intervention | Investissement | Total |
-| --- | --- | --- | --- | --- | --- |
-| Programmes 185, 209, 150 et 301 | 1 924 | 4 694 |  | 60 | 6 678 |
-|  | 1 897 | 5 056 |  | 153 | 7 106 |
+| Destination |  | Personnel | Fonctionnement | Intervention | Investissement | Total |
+| --- | --- | --- | --- | --- | --- | --- |
+| Programmes 185, 209, 150 et 301 | Prévision | 1 924 | 4 694 |  | 60 | 6 678 |
+| + | Consommation | 1 897 | 5 056 |  | 153 | 7 106 |
 <!-- /tableau -->
 
 Cette répartition tient compte uniquement des charges décaissables (exclusion du compte 68). Le montant des charges non décaissables s’élève à 77 K€ en prévisionnel et 109 K€ en réalisé.
@@ -5931,13 +5931,13 @@ Tableau de financement abrégé (en milliers d’euros)
 
 ### DÉPENSES 2010 DE L’OPÉRATEUR PAR DESTINATION
 
-<!-- tableau id=p158-t624 pages=158 unite="(en milliers d’euros)" -->
+<!-- tableau id=p158-t624 pages=158 unite="(en milliers d’euros)" lignes=Prévision|Consommation -->
 Avertissement : Les dépenses 2010 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
 
-| Destination Prévision Consommation | Personnel | Fonctionnement | Intervention | Investissement | Total |
-| --- | --- | --- | --- | --- | --- |
-| Programmes 185, 209 et 224 | 6 135 | 18 546 |  | 20 | 24 701 |
-|  | 6 844 | 40 296 |  | 225 | 47 365 |
+| Destination |  | Personnel | Fonctionnement | Intervention | Investissement | Total |
+| --- | --- | --- | --- | --- | --- | --- |
+| Programmes 185, 209 et 224 | Prévision | 6 135 | 18 546 |  | 20 | 24 701 |
+| + | Consommation | 6 844 | 40 296 |  | 225 | 47 365 |
 <!-- /tableau -->
 
 Cette répartition a été faite en tenant compte uniquement des charges décaissables, soit hors compte 68 (200 K€ en exécution ; 171 K€ en prévision).

@@ -294,34 +294,32 @@ Dans le cadre des règles financières applicables en matière d’avances, fix�
 
 ### 2008 / AUTORISATIONS D’ENGAGEMENT
 
-<!-- tableau id=p017-t254 pages=17 -->
+<!-- tableau id=p017-t254 pages=17 lignes="Prévision LFI 2008|Consommation 2008" -->
 2008 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI 2008 Consommation 2008 |  | Titre 7 Dépenses d’opérations financières | Total y.c. FDC et ADP |
-| --- | --- | --- | --- |
-| 01 | Avances au titre du préfinancement | 7 500 000 000 | 7 500 000 000 |
-|  | des aides communautaires de la politique agricole commune | 6 680 542 080 |  |
-| Total des AE prévues en LFI |  | 7 500 000 000 | 7 500 000 000 |
-| Ouvertures par voie de FDC et ADP |  |  |  |
-| Ouvertures / annulations (hors FDC et ADP) |  |  |  |
-| Total des AE ouvertes |  | 7 500 000 000 |  |
-| Total des AE consommées |  | 6 680 542 080 |  |
+| Numéro et intitulé de l’action / sous-action |  |  | Titre 7 Dépenses d’opérations financières | Total y.c. FDC et ADP |
+| --- | --- | --- | --- | --- |
+| 01 | Avances au titre du préfinancement des aides communautaires de la politique agricole commune | Prévision LFI 2008 | 7 500 000 000 | 7 500 000 000 |
+| + |  | Consommation 2008 | 6 680 542 080 |  |
+| Total des AE prévues en LFI |  |  | 7 500 000 000 | 7 500 000 000 |
+| Ouvertures par voie de FDC et ADP Ouvertures / annulations (hors FDC et ADP) |  |  |  |  |
+| Total des AE ouvertes |  |  | 7 500 000 000 |  |
+| Total des AE consommées |  |  | 6 680 542 080 |  |
 <!-- /tableau -->
 
 ### 2008 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p017-t445 pages=17 -->
+<!-- tableau id=p017-t445 pages=17 lignes="Prévision LFI 2008|Consommation 2008" -->
 2008 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI 2008 Consommation 2008 |  | Titre 7 Dépenses d’opérations financières | Total y.c. FDC et ADP |
-| --- | --- | --- | --- |
-| 01 | Avances au titre du préfinancement | 7 500 000 000 | 7 500 000 000 |
-|  | des aides communautaires de la politique agricole commune | 6 680 542 080 |  |
-| Total des CP prévus en LFI |  | 7 500 000 000 | 7 500 000 000 |
-| Ouvertures par voie de FDC et ADP |  |  |  |
-| Ouvertures / annulations (hors FDC et ADP) |  |  |  |
-| Total des CP ouverts |  | 7 500 000 000 |  |
-| Total des CP consommés |  | 6 680 542 080 |  |
+| Numéro et intitulé de l’action / sous-action |  |  | Titre 7 Dépenses d’opérations financières | Total y.c. FDC et ADP |
+| --- | --- | --- | --- | --- |
+| 01 | Avances au titre du préfinancement des aides communautaires de la politique agricole commune | Prévision LFI 2008 | 7 500 000 000 | 7 500 000 000 |
+| + |  | Consommation 2008 | 6 680 542 080 |  |
+| Total des CP prévus en LFI |  |  | 7 500 000 000 | 7 500 000 000 |
+| Ouvertures par voie de FDC et ADP Ouvertures / annulations (hors FDC et ADP) |  |  |  |  |
+| Total des CP ouverts |  |  | 7 500 000 000 |  |
+| Total des CP consommés |  |  | 6 680 542 080 |  |
 <!-- /tableau -->
 
 <!-- p. 18 -->
@@ -331,32 +329,28 @@ Dans le cadre des règles financières applicables en matière d’avances, fix�
 
 ### 2007 / AUTORISATIONS D’ENGAGEMENT
 
-<!-- tableau id=p018-t255 pages=18 -->
+<!-- tableau id=p018-t255 pages=18 lignes="Prévision LFI 2007|Consommation 2007" -->
 2007 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | + | Titre 7 › Dépenses d’opérations financières | Total y.c. FDC et ADP |
-| --- | --- | --- | --- |
-| Prévision LFI 2007 |  |  |  |
-| Consommation 2007 |  |  |  |
-| 01 | Avances au titre du préfinancement | 14 000 000 000 | 14 000 000 000 |
-|  | des aides communautaires de la politique agricole commune | 6 721 517 787 | 6 721 517 787 |
-| Total des AE prévues en LFI |  | 14 000 000 000 | 14 000 000 000 |
-| Total des AE consommées |  | 6 721 517 787 | 6 721 517 787 |
+| Numéro et intitulé de l’action / sous-action | + |  | Titre 7 › Dépenses d’opérations financières | Total y.c. FDC et ADP |
+| --- | --- | --- | --- | --- |
+| 01 | Avances au titre du préfinancement des aides communautaires de la politique agricole commune | Prévision LFI 2007 | 14 000 000 000 | 14 000 000 000 |
+| + |  | Consommation 2007 | 6 721 517 787 | 6 721 517 787 |
+| Total des AE prévues en LFI |  |  | 14 000 000 000 | 14 000 000 000 |
+| Total des AE consommées |  |  | 6 721 517 787 | 6 721 517 787 |
 <!-- /tableau -->
 
 ### 2007 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p018-t408 pages=18 -->
+<!-- tableau id=p018-t408 pages=18 lignes="Prévision LFI 2007|Consommation 2007" -->
 2007 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | + | Titre 7 › Dépenses d’opérations financières | Total y.c. FDC et ADP |
-| --- | --- | --- | --- |
-| Prévision LFI 2007 |  |  |  |
-| Consommation 2007 |  |  |  |
-| 01 | Avances au titre du préfinancement | 14 000 000 000 | 14 000 000 000 |
-|  | des aides communautaires de la politique agricole commune | 6 721 517 787 | 6 721 517 787 |
-| Total des CP prévus en LFI |  | 14 000 000 000 | 14 000 000 000 |
-| Total des CP consommés |  | 6 721 517 787 | 6 721 517 787 |
+| Numéro et intitulé de l’action / sous-action | + |  | Titre 7 › Dépenses d’opérations financières | Total y.c. FDC et ADP |
+| --- | --- | --- | --- | --- |
+| 01 | Avances au titre du préfinancement des aides communautaires de la politique agricole commune | Prévision LFI 2007 | 14 000 000 000 | 14 000 000 000 |
+| + |  | Consommation 2007 | 6 721 517 787 | 6 721 517 787 |
+| Total des CP prévus en LFI |  |  | 14 000 000 000 | 14 000 000 000 |
+| Total des CP consommés |  |  | 6 721 517 787 | 6 721 517 787 |
 <!-- /tableau -->
 
 <!-- p. 19 -->
@@ -476,18 +470,18 @@ Un tel principe est conforme au bon usage des deniers publics. Il évite que les
 
 ### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-<!-- tableau id=p023-t221 pages=23 -->
+<!-- tableau id=p023-t221 pages=23 lignes="Prévision LFI|Consommation" -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI Consommation |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Avances au titre du |  | 7 500 000 000 | 7 500 000 000 |  | 7 500 000 000 | 7 500 000 000 |
-|  | préfinancement des aides communautaires de la politique agricole commune |  | 6 680 542 080 | 6 680 542 080 |  | 6 680 542 080 | 6 680 542 080 |
-| Total des crédits prévus en LFI |  |  | 7 500 000 000 | 7 500 000 000 |  | 7 500 000 000 | 7 500 000 000 |
-| Ouvertures / annulations y.c. FDC et ADP |  |  |  |  |  |  |  |
-| Total des crédits ouverts |  |  | 7 500 000 000 | 7 500 000 000 |  | 7 500 000 000 | 7 500 000 000 |
-| Total des crédits consommés |  |  | 6 680 542 080 | 6 680 542 080 |  | 6 680 542 080 | 6 680 542 080 |
-| Crédits consommés - crédits ouverts |  |  | -819 457 920 | -819 457 920 |  | -819 457 920 | -819 457 920 |
+| Numéro et intitulé de l’action / sous-action |  |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 | Avances au titre du préfinancement des aides communautaires de la politique agricole commune | Prévision LFI |  | 7 500 000 000 | 7 500 000 000 |  | 7 500 000 000 | 7 500 000 000 |
+| + |  | Consommation |  | 6 680 542 080 | 6 680 542 080 |  | 6 680 542 080 | 6 680 542 080 |
+| Total des crédits prévus en LFI |  |  |  | 7 500 000 000 | 7 500 000 000 |  | 7 500 000 000 | 7 500 000 000 |
+| Ouvertures / annulations y.c. FDC et ADP |  |  |  |  |  |  |  |  |
+| Total des crédits ouverts |  |  |  | 7 500 000 000 | 7 500 000 000 |  | 7 500 000 000 | 7 500 000 000 |
+| Total des crédits consommés |  |  |  | 6 680 542 080 | 6 680 542 080 |  | 6 680 542 080 | 6 680 542 080 |
+| Crédits consommés - crédits ouverts |  |  |  | -819 457 920 | -819 457 920 |  | -819 457 920 | -819 457 920 |
 <!-- /tableau -->
 
 (*) hors FDC et ADP pour les montants de la LFI
@@ -609,34 +603,32 @@ Dans le cadre des règles financières applicables en matière d'avances, fixée
 
 ### 2008 / AUTORISATIONS D’ENGAGEMENT
 
-<!-- tableau id=p029-t254 pages=29 -->
+<!-- tableau id=p029-t254 pages=29 lignes="Prévision LFI 2008|Consommation 2008" -->
 2008 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI 2008 Consommation 2008 |  | Titre 7 Dépenses d’opérations financières | Total y.c. FDC et ADP |
-| --- | --- | --- | --- |
-| 01 | Avances à des organismes | 50 000 000 | 50 000 000 |
-|  | distincts de l’État et gérant des services publics | 32 500 000 |  |
-| Total des AE prévues en LFI |  | 50 000 000 | 50 000 000 |
-| Ouvertures par voie de FDC et ADP |  |  |  |
-| Ouvertures / annulations (hors FDC et ADP) |  |  |  |
-| Total des AE ouvertes |  | 50 000 000 |  |
-| Total des AE consommées |  | 32 500 000 |  |
+| Numéro et intitulé de l’action / sous-action |  |  | Titre 7 Dépenses d’opérations financières | Total y.c. FDC et ADP |
+| --- | --- | --- | --- | --- |
+| 01 | Avances à des organismes distincts de l’État et gérant des services publics | Prévision LFI 2008 | 50 000 000 | 50 000 000 |
+| + |  | Consommation 2008 | 32 500 000 |  |
+| Total des AE prévues en LFI |  |  | 50 000 000 | 50 000 000 |
+| Ouvertures par voie de FDC et ADP Ouvertures / annulations (hors FDC et ADP) |  |  |  |  |
+| Total des AE ouvertes |  |  | 50 000 000 |  |
+| Total des AE consommées |  |  | 32 500 000 |  |
 <!-- /tableau -->
 
 ### 2008 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p029-t445 pages=29 -->
+<!-- tableau id=p029-t445 pages=29 lignes="Prévision LFI 2008|Consommation 2008" -->
 2008 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI 2008 Consommation 2008 |  | Titre 7 Dépenses d’opérations financières | Total y.c. FDC et ADP |
-| --- | --- | --- | --- |
-| 01 | Avances à des organismes | 50 000 000 | 50 000 000 |
-|  | distincts de l’État et gérant des services publics | 32 500 000 |  |
-| Total des CP prévus en LFI |  | 50 000 000 | 50 000 000 |
-| Ouvertures par voie de FDC et ADP |  |  |  |
-| Ouvertures / annulations (hors FDC et ADP) |  |  |  |
-| Total des CP ouverts |  | 50 000 000 |  |
-| Total des CP consommés |  | 32 500 000 |  |
+| Numéro et intitulé de l’action / sous-action |  |  | Titre 7 Dépenses d’opérations financières | Total y.c. FDC et ADP |
+| --- | --- | --- | --- | --- |
+| 01 | Avances à des organismes distincts de l’État et gérant des services publics | Prévision LFI 2008 | 50 000 000 | 50 000 000 |
+| + |  | Consommation 2008 | 32 500 000 |  |
+| Total des CP prévus en LFI |  |  | 50 000 000 | 50 000 000 |
+| Ouvertures par voie de FDC et ADP Ouvertures / annulations (hors FDC et ADP) |  |  |  |  |
+| Total des CP ouverts |  |  | 50 000 000 |  |
+| Total des CP consommés |  |  | 32 500 000 |  |
 <!-- /tableau -->
 
 <!-- p. 30 -->
@@ -646,32 +638,28 @@ Dans le cadre des règles financières applicables en matière d'avances, fixée
 
 ### 2007 / AUTORISATIONS D’ENGAGEMENT
 
-<!-- tableau id=p030-t255 pages=30 -->
+<!-- tableau id=p030-t255 pages=30 lignes="Prévision LFI 2007|Consommation 2007" -->
 2007 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | + | Titre 7 › Dépenses d’opérations financières | Total y.c. FDC et ADP |
-| --- | --- | --- | --- |
-| Prévision LFI 2007 |  |  |  |
-| Consommation 2007 |  |  |  |
-| 01 | Avances à des organismes | 50 000 000 | 50 000 000 |
-|  | distincts de l’État et gérant des services publics | 40 000 000 | 40 000 000 |
-| Total des AE prévues en LFI |  | 50 000 000 | 50 000 000 |
-| Total des AE consommées |  | 40 000 000 | 40 000 000 |
+| Numéro et intitulé de l’action / sous-action | + |  | Titre 7 › Dépenses d’opérations financières | Total y.c. FDC et ADP |
+| --- | --- | --- | --- | --- |
+| 01 | Avances à des organismes distincts de l’État et gérant des services publics | Prévision LFI 2007 | 50 000 000 | 50 000 000 |
+| + |  | Consommation 2007 | 40 000 000 | 40 000 000 |
+| Total des AE prévues en LFI |  |  | 50 000 000 | 50 000 000 |
+| Total des AE consommées |  |  | 40 000 000 | 40 000 000 |
 <!-- /tableau -->
 
 ### 2007 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p030-t408 pages=30 -->
+<!-- tableau id=p030-t408 pages=30 lignes="Prévision LFI 2007|Consommation 2007" -->
 2007 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | + | Titre 7 › Dépenses d’opérations financières | Total y.c. FDC et ADP |
-| --- | --- | --- | --- |
-| Prévision LFI 2007 |  |  |  |
-| Consommation 2007 |  |  |  |
-| 01 | Avances à des organismes | 50 000 000 | 50 000 000 |
-|  | distincts de l’État et gérant des services publics | 40 000 000 | 40 000 000 |
-| Total des CP prévus en LFI |  | 50 000 000 | 50 000 000 |
-| Total des CP consommés |  | 40 000 000 | 40 000 000 |
+| Numéro et intitulé de l’action / sous-action | + |  | Titre 7 › Dépenses d’opérations financières | Total y.c. FDC et ADP |
+| --- | --- | --- | --- | --- |
+| 01 | Avances à des organismes distincts de l’État et gérant des services publics | Prévision LFI 2007 | 50 000 000 | 50 000 000 |
+| + |  | Consommation 2007 | 40 000 000 | 40 000 000 |
+| Total des CP prévus en LFI |  |  | 50 000 000 | 50 000 000 |
+| Total des CP consommés |  |  | 40 000 000 | 40 000 000 |
 <!-- /tableau -->
 
 <!-- p. 31 -->
@@ -821,18 +809,18 @@ L'objectif reste celui du strict respect des règles de durée.
 
 ### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-<!-- tableau id=p036-t221 pages=36 -->
+<!-- tableau id=p036-t221 pages=36 lignes="Prévision LFI|Consommation" -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI Consommation |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Avances à des organismes |  | 50 000 000 | 50 000 000 |  | 50 000 000 | 50 000 000 |
-|  | distincts de l’État et gérant des services publics |  | 32 500 000 | 32 500 000 |  | 32 500 000 | 32 500 000 |
-| Total des crédits prévus en LFI |  |  | 50 000 000 | 50 000 000 |  | 50 000 000 | 50 000 000 |
-| Ouvertures / annulations y.c. FDC et ADP |  |  |  |  |  |  |  |
-| Total des crédits ouverts |  |  | 50 000 000 | 50 000 000 |  | 50 000 000 | 50 000 000 |
-| Total des crédits consommés |  |  | 32 500 000 | 32 500 000 |  | 32 500 000 | 32 500 000 |
-| Crédits consommés - crédits ouverts |  |  | -17 500 000 | -17 500 000 |  | -17 500 000 | -17 500 000 |
+| Numéro et intitulé de l’action / sous-action |  |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 | Avances à des organismes distincts de l’État et gérant des services publics | Prévision LFI |  | 50 000 000 | 50 000 000 |  | 50 000 000 | 50 000 000 |
+| + |  | Consommation |  | 32 500 000 | 32 500 000 |  | 32 500 000 | 32 500 000 |
+| Total des crédits prévus en LFI |  |  |  | 50 000 000 | 50 000 000 |  | 50 000 000 | 50 000 000 |
+| Ouvertures / annulations y.c. FDC et ADP |  |  |  |  |  |  |  |  |
+| Total des crédits ouverts |  |  |  | 50 000 000 | 50 000 000 |  | 50 000 000 | 50 000 000 |
+| Total des crédits consommés |  |  |  | 32 500 000 | 32 500 000 |  | 32 500 000 | 32 500 000 |
+| Crédits consommés - crédits ouverts |  |  |  | -17 500 000 | -17 500 000 |  | -17 500 000 | -17 500 000 |
 <!-- /tableau -->
 
 (*) hors FDC et ADP pour les montants de la LFI
@@ -958,34 +946,32 @@ Dans le cadre des règles financières applicables en matière d'avances, fixée
 
 ### 2008 / AUTORISATIONS D’ENGAGEMENT
 
-<!-- tableau id=p043-t254 pages=43 -->
+<!-- tableau id=p043-t254 pages=43 lignes="Prévision LFI 2008|Consommation 2008" -->
 2008 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI 2008 Consommation 2008 |  | Titre 7 Dépenses d’opérations financières | Total y.c. FDC et ADP |
-| --- | --- | --- | --- |
-| 01 | Avances au budget annexe « | 103 700 000 | 103 700 000 |
-|  | Contrôle et exploitation aériens » | 103 692 000 |  |
-| Total des AE prévues en LFI |  | 103 700 000 | 103 700 000 |
-| Ouvertures par voie de FDC et ADP |  |  |  |
-| Ouvertures / annulations (hors FDC et ADP) |  |  |  |
-| Total des AE ouvertes |  | 103 700 000 |  |
-| Total des AE consommées |  | 103 692 000 |  |
+| Numéro et intitulé de l’action / sous-action |  |  | Titre 7 Dépenses d’opérations financières | Total y.c. FDC et ADP |
+| --- | --- | --- | --- | --- |
+| 01 | Avances au budget annexe « Contrôle et exploitation aériens » | Prévision LFI 2008 | 103 700 000 | 103 700 000 |
+| + |  | Consommation 2008 | 103 692 000 |  |
+| Total des AE prévues en LFI |  |  | 103 700 000 | 103 700 000 |
+| Ouvertures par voie de FDC et ADP Ouvertures / annulations (hors FDC et ADP) |  |  |  |  |
+| Total des AE ouvertes |  |  | 103 700 000 |  |
+| Total des AE consommées |  |  | 103 692 000 |  |
 <!-- /tableau -->
 
 ### 2008 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p043-t439 pages=43 -->
+<!-- tableau id=p043-t439 pages=43 lignes="Prévision LFI 2008|Consommation 2008" -->
 2008 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI 2008 Consommation 2008 |  | Titre 7 Dépenses d’opérations financières | Total y.c. FDC et ADP |
-| --- | --- | --- | --- |
-| 01 | Avances au budget annexe « | 103 700 000 | 103 700 000 |
-|  | Contrôle et exploitation aériens » | 103 692 000 |  |
-| Total des CP prévus en LFI |  | 103 700 000 | 103 700 000 |
-| Ouvertures par voie de FDC et ADP |  |  |  |
-| Ouvertures / annulations (hors FDC et ADP) |  |  |  |
-| Total des CP ouverts |  | 103 700 000 |  |
-| Total des CP consommés |  | 103 692 000 |  |
+| Numéro et intitulé de l’action / sous-action |  |  | Titre 7 Dépenses d’opérations financières | Total y.c. FDC et ADP |
+| --- | --- | --- | --- | --- |
+| 01 | Avances au budget annexe « Contrôle et exploitation aériens » | Prévision LFI 2008 | 103 700 000 | 103 700 000 |
+| + |  | Consommation 2008 | 103 692 000 |  |
+| Total des CP prévus en LFI |  |  | 103 700 000 | 103 700 000 |
+| Ouvertures par voie de FDC et ADP Ouvertures / annulations (hors FDC et ADP) |  |  |  |  |
+| Total des CP ouverts |  |  | 103 700 000 |  |
+| Total des CP consommés |  |  | 103 692 000 |  |
 <!-- /tableau -->
 
 <!-- p. 44 -->
@@ -995,32 +981,28 @@ Dans le cadre des règles financières applicables en matière d'avances, fixée
 
 ### 2007 / AUTORISATIONS D’ENGAGEMENT
 
-<!-- tableau id=p044-t255 pages=44 -->
+<!-- tableau id=p044-t255 pages=44 lignes="Prévision LFI 2007|Consommation 2007" -->
 2007 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | + | Titre 7 › Dépenses d’opérations financières | Total y.c. FDC et ADP |
-| --- | --- | --- | --- |
-| Prévision LFI 2007 |  |  |  |
-| Consommation 2007 |  |  |  |
-| 01 | Avances au budget annexe « | 103 700 000 | 103 700 000 |
-|  | Contrôle et exploitation aériens » | 103 000 000 | 103 000 000 |
-| Total des AE prévues en LFI |  | 103 700 000 | 103 700 000 |
-| Total des AE consommées |  | 103 000 000 | 103 000 000 |
+| Numéro et intitulé de l’action / sous-action | + |  | Titre 7 › Dépenses d’opérations financières | Total y.c. FDC et ADP |
+| --- | --- | --- | --- | --- |
+| 01 | Avances au budget annexe « Contrôle et exploitation aériens » | Prévision LFI 2007 | 103 700 000 | 103 700 000 |
+| + |  | Consommation 2007 | 103 000 000 | 103 000 000 |
+| Total des AE prévues en LFI |  |  | 103 700 000 | 103 700 000 |
+| Total des AE consommées |  |  | 103 000 000 | 103 000 000 |
 <!-- /tableau -->
 
 ### 2007 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p044-t402 pages=44 -->
+<!-- tableau id=p044-t402 pages=44 lignes="Prévision LFI 2007|Consommation 2007" -->
 2007 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | + | Titre 7 › Dépenses d’opérations financières | Total y.c. FDC et ADP |
-| --- | --- | --- | --- |
-| Prévision LFI 2007 |  |  |  |
-| Consommation 2007 |  |  |  |
-| 01 | Avances au budget annexe « | 103 700 000 | 103 700 000 |
-|  | Contrôle et exploitation aériens » | 103 000 000 | 103 000 000 |
-| Total des CP prévus en LFI |  | 103 700 000 | 103 700 000 |
-| Total des CP consommés |  | 103 000 000 | 103 000 000 |
+| Numéro et intitulé de l’action / sous-action | + |  | Titre 7 › Dépenses d’opérations financières | Total y.c. FDC et ADP |
+| --- | --- | --- | --- | --- |
+| 01 | Avances au budget annexe « Contrôle et exploitation aériens » | Prévision LFI 2007 | 103 700 000 | 103 700 000 |
+| + |  | Consommation 2007 | 103 000 000 | 103 000 000 |
+| Total des CP prévus en LFI |  |  | 103 700 000 | 103 700 000 |
+| Total des CP consommés |  |  | 103 000 000 | 103 000 000 |
 <!-- /tableau -->
 
 <!-- p. 45 -->
@@ -1154,19 +1136,18 @@ L'objectif reste celui du strict respect des règles de durée.
 
 ### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-<!-- tableau id=p050-t221 pages=50 -->
+<!-- tableau id=p050-t221 pages=50 lignes="Prévision LFI|Consommation" -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI Consommation |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Avances au budget annexe « |  | 103 700 000 | 103 700 000 |  | 103 700 000 | 103 700 000 |
-|  | Contrôle et exploitation aériens |  | 103 692 000 | 103 692 000 |  | 103 692 000 | 103 692 000 |
-|  | » |  |  |  |  |  |  |
-| Total des crédits prévus en LFI |  |  | 103 700 000 | 103 700 000 |  | 103 700 000 | 103 700 000 |
-| Ouvertures / annulations y.c. FDC et ADP |  |  |  |  |  |  |  |
-| Total des crédits ouverts |  |  | 103 700 000 | 103 700 000 |  | 103 700 000 | 103 700 000 |
-| Total des crédits consommés |  |  | 103 692 000 | 103 692 000 |  | 103 692 000 | 103 692 000 |
-| Crédits consommés - crédits ouverts |  |  | -8 000 | -8 000 |  | -8 000 | -8 000 |
+| Numéro et intitulé de l’action / sous-action |  |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 | Avances au budget annexe « Contrôle et exploitation aériens » | Prévision LFI |  | 103 700 000 | 103 700 000 |  | 103 700 000 | 103 700 000 |
+| + |  | Consommation |  | 103 692 000 | 103 692 000 |  | 103 692 000 | 103 692 000 |
+| Total des crédits prévus en LFI |  |  |  | 103 700 000 | 103 700 000 |  | 103 700 000 | 103 700 000 |
+| Ouvertures / annulations y.c. FDC et ADP |  |  |  |  |  |  |  |  |
+| Total des crédits ouverts |  |  |  | 103 700 000 | 103 700 000 |  | 103 700 000 | 103 700 000 |
+| Total des crédits consommés |  |  |  | 103 692 000 | 103 692 000 |  | 103 692 000 | 103 692 000 |
+| Crédits consommés - crédits ouverts |  |  |  | -8 000 | -8 000 |  | -8 000 | -8 000 |
 <!-- /tableau -->
 
 (*) hors FDC et ADP pour les montants de la LFI

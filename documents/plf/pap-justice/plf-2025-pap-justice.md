@@ -10266,30 +10266,28 @@ Le Conseil devra proposer a minima la nomination de 4 postes de premier préside
 
 ##### AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p285-t254 pages=285 -->
+<!-- tableau id=p285-t254 pages=285 lignes="LFI 2024|PLF 2025" -->
 AUTORISATIONS D'ENGAGEMENT
 
-| Action / Sous-action › LFI 2024 | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Total | FdC et AdP attendus |
-| --- | --- | --- | --- | --- |
-| PLF 2025 |  |  |  |  |
-| 01 – Conseil supérieur de la magistrature | 3 275 506 | 1 362 523 | 4 638 029 | 0 |
-|  | 3 469 933 | 1 362 523 | 4 832 456 | 0 |
-| Totaux | 3 275 506 | 1 362 523 | 4 638 029 | 0 |
-|  | 3 469 933 | 1 362 523 | 4 832 456 | 0 |
+| Action / Sous-action |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Total | FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- |
+| 01 – Conseil supérieur de la magistrature | LFI 2024 | 3 275 506 | 1 362 523 | 4 638 029 | 0 |
+| + | PLF 2025 | 3 469 933 | 1 362 523 | 4 832 456 | 0 |
+| Totaux | LFI 2024 | 3 275 506 | 1 362 523 | 4 638 029 | 0 |
+| + | PLF 2025 | 3 469 933 | 1 362 523 | 4 832 456 | 0 |
 <!-- /tableau -->
 
 ##### CREDITS DE PAIEMENTS
 
-<!-- tableau id=p285-t385 pages=285 -->
+<!-- tableau id=p285-t385 pages=285 lignes="LFI 2024|PLF 2025" -->
 CREDITS DE PAIEMENTS
 
-| Action / Sous-action › LFI 2024 | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Total | FdC et AdP attendus |
-| --- | --- | --- | --- | --- |
-| PLF 2025 |  |  |  |  |
-| 01 – Conseil supérieur de la magistrature | 3 275 506 | 2 445 316 | 5 720 822 | 0 |
-|  | 3 469 933 | 2 445 316 | 5 915 249 | 0 |
-| Totaux | 3 275 506 | 2 445 316 | 5 720 822 | 0 |
-|  | 3 469 933 | 2 445 316 | 5 915 249 | 0 |
+| Action / Sous-action |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Total | FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- |
+| 01 – Conseil supérieur de la magistrature | LFI 2024 | 3 275 506 | 2 445 316 | 5 720 822 | 0 |
+| + | PLF 2025 | 3 469 933 | 2 445 316 | 5 915 249 | 0 |
+| Totaux | LFI 2024 | 3 275 506 | 2 445 316 | 5 720 822 | 0 |
+| + | PLF 2025 | 3 469 933 | 2 445 316 | 5 915 249 | 0 |
 <!-- /tableau -->
 
 ##### PRESENTATION DES CREDITS PAR TITRE POUR 2024, 2025, 2026 ET 2027

@@ -949,13 +949,13 @@ Le programme 623 regroupe les activités métiers de la DILA. Le montant des res
 
 #### ACTION 01 – Accès au droit et diffusion légale
 
-<!-- tableau id=p037-t208 pages=37 -->
+<!-- tableau id=p037-t208 pages=37 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 01 – Accès au droit et diffusion légale
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 – Accès au droit et diffusion légale |  | 32 771 367 | 32 771 367 |  | 29 727 516 | 29 727 516 |
-|  |  | 27 631 702 | 27 631 702 |  | 28 841 521 | 28 841 521 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Accès au droit et diffusion légale | Prévision LFI y.c. FdC et AdP |  | 32 771 367 | 32 771 367 |  | 29 727 516 | 29 727 516 |
+| + | Réalisation |  | 27 631 702 | 27 631 702 |  | 28 841 521 | 28 841 521 |
 <!-- /tableau -->
 
 L’action n° 1 « Accès au droit et diffusion légale » du programme 623 recouvre les crédits dédiés aux missions d’accès au droit et de transparence économique et financière. Depuis 2022, elle est scindée en deux sous-actions, l’une relative à la diffusion légale et l’autre portant sur les dépenses d’infrastructure et de sécurité. Conformément à l’article 18-II de la loi organique relative aux lois de finances (LOLF), les crédits sont justifiés en distinguant les opérations courantes (titre 3) des opérations en capital (titre 5).
@@ -2023,13 +2023,13 @@ ACTION 02 – Promotion et distribution des publications
 
 #### ACTION 03 – Dépenses de personnel
 
-<!-- tableau id=p071-t631 pages=71 -->
+<!-- tableau id=p071-t631 pages=71 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 03 – Dépenses de personnel
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 03 – Dépenses de personnel | 66 271 937 |  | 66 271 937 | 66 271 937 |  | 66 271 937 |
-|  | 63 364 013 |  | 63 364 013 | 63 364 013 |  | 63 364 013 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 03 – Dépenses de personnel | Prévision LFI y.c. FdC et AdP | 66 271 937 |  | 66 271 937 | 66 271 937 |  | 66 271 937 |
+| + | Réalisation | 63 364 013 |  | 63 364 013 | 63 364 013 |  | 63 364 013 |
 <!-- /tableau -->
 
 <!-- p. 72 -->

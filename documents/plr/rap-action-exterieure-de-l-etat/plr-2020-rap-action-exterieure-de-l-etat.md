@@ -2409,13 +2409,13 @@ Trois subventions ont été octroyées pour un montant total de 0,02 M€ à l'A
 
 ### 02 – Action européenne
 
-<!-- tableau id=p068-t520 pages=68 -->
+<!-- tableau id=p068-t520 pages=68 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 02 – Action européenne
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 02 – Action européenne | 11 297 003 | 45 745 001 | 57 042 004 | 11 297 003 | 45 745 001 | 57 042 004 |
-|  | 8 772 183 | 39 971 179 | 48 743 362 | 8 772 183 | 39 990 666 | 48 762 849 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 02 – Action européenne | Prévision LFI y.c. FdC et AdP | 11 297 003 | 45 745 001 | 57 042 004 | 11 297 003 | 45 745 001 | 57 042 004 |
+| + | Réalisation | 8 772 183 | 39 971 179 | 48 743 362 | 8 772 183 | 39 990 666 | 48 762 849 |
 <!-- /tableau -->
 
 Les montants de l'exécution 2020 reportés infra sont corrigés des principales erreurs d'imputation budgétaire conformément au référentiel de programmation. De même, les rattachements à l'activité des crédits reçus sur ADP et FDC n'ont pas été indiqués.
@@ -2495,13 +2495,13 @@ Le reste des dépenses est globalement conforme à la programmation, à l’exce
 
 ### 04 – Contributions internationales
 
-<!-- tableau id=p070-t383 pages=70 -->
+<!-- tableau id=p070-t383 pages=70 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 04 – Contributions internationales
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 04 – Contributions internationales |  | 669 447 819 | 669 447 819 |  | 671 447 819 | 671 447 819 |
-|  |  | 689 708 186 | 689 708 186 |  | 691 708 186 | 691 708 186 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 04 – Contributions internationales | Prévision LFI y.c. FdC et AdP |  | 669 447 819 | 669 447 819 |  | 671 447 819 | 671 447 819 |
+| + | Réalisation |  | 689 708 186 | 689 708 186 |  | 691 708 186 | 691 708 186 |
 <!-- /tableau -->
 
 Le mécanisme de couverture des risques de change pour 2020 a été mis en place par le ministère avec l’Agence France Trésor à hauteur de 475 millions de dollars (achetés au taux moyen de 1,15$/€) et de 35 millions de francs suisses (achetés au taux moyen de 1,09 CHF/€), soit une couverture de  90% de la programmation des contributions en dollars et 80% des contributions en francs suisses, et de 85 % des dépenses en dollars et 83 % en francs suisses.
@@ -2718,13 +2718,13 @@ Les crédits d’intervention sont dédiés à des projets participant au renfor
 
 ### 06 – Soutien
 
-<!-- tableau id=p075-t262 pages=75 -->
+<!-- tableau id=p075-t262 pages=75 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 06 – Soutien
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 06 – Soutien | 125 443 465 | 101 263 408 | 226 706 873 | 125 443 465 | 108 081 119 | 233 524 584 |
-|  | 126 294 082 | 87 122 564 | 213 416 647 | 126 294 082 | 94 178 264 | 220 472 346 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 06 – Soutien | Prévision LFI y.c. FdC et AdP | 125 443 465 | 101 263 408 | 226 706 873 | 125 443 465 | 108 081 119 | 233 524 584 |
+| + | Réalisation | 126 294 082 | 87 122 564 | 213 416 647 | 126 294 082 | 94 178 264 | 220 472 346 |
 <!-- /tableau -->
 
 Les montants de l'exécution 2020 reportés infra sont corrigés des principales erreurs d'imputation budgétaire conformément au référentiel de programmation. De même, les rattachements à l'activité des crédits reçus sur ADP et FDC n'ont pas été indiqués.
@@ -3079,13 +3079,13 @@ Voir descriptif supra.
 
 ### 07 – Réseau diplomatique
 
-<!-- tableau id=p083-t178 pages=83 -->
+<!-- tableau id=p083-t178 pages=83 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 07 – Réseau diplomatique
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 07 – Réseau diplomatique | 400 826 801 | 240 286 651 | 641 113 452 | 400 826 801 | 229 900 985 | 630 727 786 |
-|  | 410 036 566 | 197 530 084 | 607 566 650 | 410 036 566 | 195 661 104 | 605 697 670 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 07 – Réseau diplomatique | Prévision LFI y.c. FdC et AdP | 400 826 801 | 240 286 651 | 641 113 452 | 400 826 801 | 229 900 985 | 630 727 786 |
+| + | Réalisation | 410 036 566 | 197 530 084 | 607 566 650 | 410 036 566 | 195 661 104 | 605 697 670 |
 <!-- /tableau -->
 
 Les montants de l'exécution 2020 reportés infra sont corrigés des principales erreurs d'imputation budgétaire conformément au référentiel de programmation. De même, les rattachements à l'activité des crédits reçus sur ADP et FDC n'ont pas été indiqués.
@@ -5083,13 +5083,13 @@ Hors charges à payer, le montant total des restes à payer s’élève à 17 92
 
 ### 01 – Appui au réseau
 
-<!-- tableau id=p136-t242 pages=136 -->
+<!-- tableau id=p136-t242 pages=136 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 01 – Appui au réseau
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 – Appui au réseau |  | 40 886 732 | 40 886 732 |  | 40 886 732 | 40 886 732 |
-|  | 50 775 | 44 700 391 | 44 751 166 | 50 775 | 44 849 613 | 44 900 388 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Appui au réseau | Prévision LFI y.c. FdC et AdP |  | 40 886 732 | 40 886 732 |  | 40 886 732 | 40 886 732 |
+| + | Réalisation | 50 775 | 44 700 391 | 44 751 166 | 50 775 | 44 849 613 | 44 900 388 |
 <!-- /tableau -->
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -7426,42 +7426,42 @@ Dans le cadre de la crise sanitaire, les Français de l'étranger ont été invi
 
 ### 2020 / AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p190-t262 pages=190 -->
+<!-- tableau id=p190-t262 pages=190 lignes="Prévision LFI 2020|Consommation 2020" -->
 2020 / AUTORISATIONS D'ENGAGEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2020 Consommation 2020 | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | Total y.c. FdC et AdP prévus en LFI |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 – Offre d'un service public de qualité aux | 181 859 252 | 12 580 377 |  | 17 805 000 | 212 244 629 | 212 244 629 |
-| Français à l'étranger | 170 642 710 | 7 316 279 | 442 374 | 21 912 809 | 200 314 172 |  |
-| 02 – Accès des élèves français au réseau |  |  |  | 105 310 000 | 105 310 000 | 105 310 000 |
-| AEFE |  | 2 542 |  | 140 797 600 | 140 800 142 |  |
-| 03 – Instruction des demandes de visa | 54 978 421 |  |  |  | 54 978 421 | 55 303 421 |
-|  | 57 177 634 | 177 036 |  |  | 57 354 670 |  |
-| Total des AE prévues en LFI | 236 837 673 | 12 580 377 | 0 | 123 115 000 | 372 533 050 | 372 858 050 |
-| Ouvertures / annulations par FdC et AdP +1 745 548 +202 500 (hors titre 2) |  |  |  |  | \+1 948 048 |  |
-| Ouvertures / annulations hors FdC et AdP -7 613 376 +88 622 382 (hors titre 2) |  |  |  |  | \+81 009 006 |  |
-| Total des AE ouvertes 230 969 845 224 520 259 (hors titre 2) |  |  |  |  | 455 490 104 |  |
-| Total des AE consommées | 227 820 344 | 7 495 856 | 442 374 | 162 710 409 | 398 468 983 |  |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | Total y.c. FdC et AdP prévus en LFI |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Offre d'un service public de qualité aux |  | 181 859 252 | 12 580 377 |  | 17 805 000 | 212 244 629 | 212 244 629 |
+| Français à l'étranger |  | 170 642 710 | 7 316 279 | 442 374 | 21 912 809 | 200 314 172 |  |
+| 02 – Accès des élèves français au réseau |  |  |  |  | 105 310 000 | 105 310 000 | 105 310 000 |
+| AEFE |  |  | 2 542 |  | 140 797 600 | 140 800 142 |  |
+| 03 – Instruction des demandes de visa | Prévision LFI 2020 | 54 978 421 |  |  |  | 54 978 421 | 55 303 421 |
+| + | Consommation 2020 | 57 177 634 | 177 036 |  |  | 57 354 670 |  |
+| Total des AE prévues en LFI |  | 236 837 673 | 12 580 377 | 0 | 123 115 000 | 372 533 050 | 372 858 050 |
+| Ouvertures / annulations par FdC et AdP +1 745 548 +202 500 (hors titre 2) |  |  |  |  |  | \+1 948 048 |  |
+| Ouvertures / annulations hors FdC et AdP -7 613 376 +88 622 382 (hors titre 2) |  |  |  |  |  | \+81 009 006 |  |
+| Total des AE ouvertes 230 969 845 224 520 259 (hors titre 2) |  |  |  |  |  | 455 490 104 |  |
+| Total des AE consommées |  | 227 820 344 | 7 495 856 | 442 374 | 162 710 409 | 398 468 983 |  |
 <!-- /tableau -->
 
 ### 2020 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p190-t494 pages=190 -->
+<!-- tableau id=p190-t494 pages=190 lignes="Prévision LFI 2020|Consommation 2020" -->
 2020 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2020 Consommation 2020 | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | Total y.c. FdC et AdP prévus en LFI |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 – Offre d'un service public de qualité aux | 181 859 252 | 12 580 377 |  | 17 805 000 | 212 244 629 | 212 244 629 |
-| Français à l'étranger | 170 642 710 | 7 383 420 | 442 374 | 21 897 008 | 200 365 512 |  |
-| 02 – Accès des élèves français au réseau |  |  |  | 105 310 000 | 105 310 000 | 105 310 000 |
-| AEFE |  | 2 542 |  | 140 797 600 | 140 800 142 |  |
-| 03 – Instruction des demandes de visa | 54 978 421 |  |  |  | 54 978 421 | 55 303 421 |
-|  | 57 177 634 | 149 547 |  |  | 57 327 181 |  |
-| Total des CP prévus en LFI | 236 837 673 | 12 580 377 | 0 | 123 115 000 | 372 533 050 | 372 858 050 |
-| Ouvertures / annulations par FdC et AdP +1 745 548 +202 500 (hors titre 2) |  |  |  |  | \+1 948 048 |  |
-| Ouvertures / annulations hors FdC et AdP -7 613 376 +89 120 650 (hors titre 2) |  |  |  |  | \+81 507 274 |  |
-| Total des CP ouverts 230 969 845 225 018 527 (hors titre 2) |  |  |  |  | 455 988 372 |  |
-| Total des CP consommés | 227 820 344 | 7 535 508 | 442 374 | 162 694 608 | 398 492 834 |  |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | Total y.c. FdC et AdP prévus en LFI |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Offre d'un service public de qualité aux |  | 181 859 252 | 12 580 377 |  | 17 805 000 | 212 244 629 | 212 244 629 |
+| Français à l'étranger |  | 170 642 710 | 7 383 420 | 442 374 | 21 897 008 | 200 365 512 |  |
+| 02 – Accès des élèves français au réseau |  |  |  |  | 105 310 000 | 105 310 000 | 105 310 000 |
+| AEFE |  |  | 2 542 |  | 140 797 600 | 140 800 142 |  |
+| 03 – Instruction des demandes de visa | Prévision LFI 2020 | 54 978 421 |  |  |  | 54 978 421 | 55 303 421 |
+| + | Consommation 2020 | 57 177 634 | 149 547 |  |  | 57 327 181 |  |
+| Total des CP prévus en LFI |  | 236 837 673 | 12 580 377 | 0 | 123 115 000 | 372 533 050 | 372 858 050 |
+| Ouvertures / annulations par FdC et AdP +1 745 548 +202 500 (hors titre 2) |  |  |  |  |  | \+1 948 048 |  |
+| Ouvertures / annulations hors FdC et AdP -7 613 376 +89 120 650 (hors titre 2) |  |  |  |  |  | \+81 507 274 |  |
+| Total des CP ouverts 230 969 845 225 018 527 (hors titre 2) |  |  |  |  |  | 455 988 372 |  |
+| Total des CP consommés |  | 227 820 344 | 7 535 508 | 442 374 | 162 694 608 | 398 492 834 |  |
 <!-- /tableau -->
 
 <!-- p. 191 -->
@@ -7637,22 +7637,22 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 ### ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
 
-<!-- tableau id=p194-t272 pages=194 -->
+<!-- tableau id=p194-t272 pages=194 lignes="Prévision LFI|Consommation" -->
 ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI Consommation | Autorisations d'engagement › Titre 2 * Dépenses de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total y.c. FdC et AdP | Crédits de paiement › Titre 2 * Dépenses de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total y.c. FdC et AdP |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 – Offre d'un service public de qualité aux | 181 859 252 | 30 385 377 | 212 244 629 | 181 859 252 | 30 385 377 | 212 244 629 |
-| Français à l'étranger | 170 642 710 | 29 671 461 | 200 314 172 | 170 642 710 | 29 722 802 | 200 365 512 |
-| 02 – Accès des élèves français au réseau |  | 105 310 000 | 105 310 000 |  | 105 310 000 | 105 310 000 |
-| AEFE |  | 140 800 142 | 140 800 142 |  | 140 800 142 | 140 800 142 |
-| 03 – Instruction des demandes de visa | 54 978 421 |  | 55 303 421 | 54 978 421 |  | 55 303 421 |
-|  | 57 177 634 | 177 036 | 57 354 670 | 57 177 634 | 149 547 | 57 327 181 |
-| Total des crédits prévus en LFI * | 236 837 673 | 135 695 377 | 372 533 050 | 236 837 673 | 135 695 377 | 372 533 050 |
-| Ouvertures / annulations y.c. FdC et AdP | -5 867 828 | \+88 824 882 | \+82 957 054 | -5 867 828 | \+89 323 150 | \+83 455 322 |
-| Total des crédits ouverts | 230 969 845 | 224 520 259 | 455 490 104 | 230 969 845 | 225 018 527 | 455 988 372 |
-| Total des crédits consommés | 227 820 344 | 170 648 639 | 398 468 983 | 227 820 344 | 170 672 490 | 398 492 834 |
-| Crédits ouverts - crédits consommés | \+3 149 501 | \+53 871 620 | \+57 021 121 | \+3 149 501 | \+54 346 037 | \+57 495 537 |
+| Numéro et intitulé de l'action ou de la sous-action |  | Autorisations d'engagement › Titre 2 * Dépenses de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total y.c. FdC et AdP | Crédits de paiement › Titre 2 * Dépenses de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total y.c. FdC et AdP |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Offre d'un service public de qualité aux |  | 181 859 252 | 30 385 377 | 212 244 629 | 181 859 252 | 30 385 377 | 212 244 629 |
+| Français à l'étranger |  | 170 642 710 | 29 671 461 | 200 314 172 | 170 642 710 | 29 722 802 | 200 365 512 |
+| 02 – Accès des élèves français au réseau |  |  | 105 310 000 | 105 310 000 |  | 105 310 000 | 105 310 000 |
+| AEFE |  |  | 140 800 142 | 140 800 142 |  | 140 800 142 | 140 800 142 |
+| 03 – Instruction des demandes de visa | Prévision LFI | 54 978 421 |  | 55 303 421 | 54 978 421 |  | 55 303 421 |
+| + | Consommation | 57 177 634 | 177 036 | 57 354 670 | 57 177 634 | 149 547 | 57 327 181 |
+| Total des crédits prévus en LFI * |  | 236 837 673 | 135 695 377 | 372 533 050 | 236 837 673 | 135 695 377 | 372 533 050 |
+| Ouvertures / annulations y.c. FdC et AdP |  | -5 867 828 | \+88 824 882 | \+82 957 054 | -5 867 828 | \+89 323 150 | \+83 455 322 |
+| Total des crédits ouverts |  | 230 969 845 | 224 520 259 | 455 490 104 | 230 969 845 | 225 018 527 | 455 988 372 |
+| Total des crédits consommés |  | 227 820 344 | 170 648 639 | 398 468 983 | 227 820 344 | 170 672 490 | 398 492 834 |
+| Crédits ouverts - crédits consommés |  | \+3 149 501 | \+53 871 620 | \+57 021 121 | \+3 149 501 | \+54 346 037 | \+57 495 537 |
 
 * hors FdC et AdP pour les montants de la LFI
 <!-- /tableau -->
@@ -8527,13 +8527,13 @@ Les crédits versés et non utilisés en 2020 viendront renforcer le budget 2021
 
 ### 03 – Instruction des demandes de visa
 
-<!-- tableau id=p216-t666 pages=216 -->
+<!-- tableau id=p216-t666 pages=216 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 03 – Instruction des demandes de visa
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 03 – Instruction des demandes de visa | 55 078 421 | 225 000 | 55 303 421 | 55 078 421 | 225 000 | 55 303 421 |
-|  | 57 177 634 | 177 036 | 57 354 670 | 57 177 634 | 149 547 | 57 327 181 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 03 – Instruction des demandes de visa | Prévision LFI y.c. FdC et AdP | 55 078 421 | 225 000 | 55 303 421 | 55 078 421 | 225 000 | 55 303 421 |
+| + | Réalisation | 57 177 634 | 177 036 | 57 354 670 | 57 177 634 | 149 547 | 57 327 181 |
 <!-- /tableau -->
 
 <!-- p. 217 -->

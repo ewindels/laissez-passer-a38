@@ -1380,13 +1380,13 @@ Les restes à payer constatés au 31/12/2021 (18,3 M€) concernent essentielle
 
 #### ACTION 11 – Prévention de l'exclusion
 
-<!-- tableau id=p043-t213 pages=43 -->
+<!-- tableau id=p043-t213 pages=43 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 11 – Prévention de l'exclusion
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 11 – Prévention de l'exclusion |  | 52 361 191 | 52 361 191 |  | 52 361 191 | 52 361 191 |
-|  |  | 72 170 109 | 72 170 109 |  | 71 787 166 | 71 787 166 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 11 – Prévention de l'exclusion | Prévision LFI y.c. FdC et AdP |  | 52 361 191 | 52 361 191 |  | 52 361 191 | 52 361 191 |
+| + | Réalisation |  | 72 170 109 | 72 170 109 |  | 71 787 166 | 71 787 166 |
 <!-- /tableau -->
 
 Les crédits de l’action 11 financent des prestations d’aide sociale à destination des personnes sans domicile fixe âgées ou en situation de handicap. Ils contribuent également à des actions d’accès aux droits, d’information, d’aide à l’insertion et de prévention de l’exclusion en particulier en direction des gens du voyage.
@@ -1470,13 +1470,13 @@ Par ailleurs, cette action soutient également des initiatives en faveur de l’
 
 #### ACTION 12 – Hébergement et logement adapté
 
-<!-- tableau id=p045-t437 pages=45 -->
+<!-- tableau id=p045-t437 pages=45 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 12 – Hébergement et logement adapté
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 12 – Hébergement et logement adapté |  | 2 113 024 919 | 2 113 024 919 |  | 2 138 506 152 | 2 138 506 152 |
-|  |  | 2 786 966 161 | 2 786 966 161 |  | 2 809 370 004 | 2 809 370 004 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 12 – Hébergement et logement adapté | Prévision LFI y.c. FdC et AdP |  | 2 113 024 919 | 2 113 024 919 |  | 2 138 506 152 | 2 138 506 152 |
+| + | Réalisation |  | 2 786 966 161 | 2 786 966 161 |  | 2 809 370 004 | 2 809 370 004 |
 <!-- /tableau -->
 
 L’action 12 « Hébergement et logement adapté » regroupe les crédits d’intervention concourant à la politique d’hébergement et d’accès au logement des personnes sans abri ou mal logées et d’accompagnement individualisé vers l’autonomie par une insertion sociale et professionnelle durable. Ils financent les dispositifs notamment d’hébergement (en structures d’hébergement essentiellement) et de développement des différentes formes de logement adapté et d’accompagnement vers le logement (résidences sociales, pensions de famille, intermédiation locative et ALT1). Ils représentent près de 97 % des crédits exécutés (en CP) sur le programme en 2021.
@@ -2209,13 +2209,13 @@ pour couvrir les engagements non couverts au 31/12/2021
 
 #### ACTION 01 – Aides personnelles
 
-<!-- tableau id=p070-t213 pages=70 -->
+<!-- tableau id=p070-t213 pages=70 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 01 – Aides personnelles
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 – Aides personnelles |  | 12 427 000 000 | 12 427 000 000 |  | 12 427 000 000 | 12 427 000 000 |
-|  |  | 12 429 661 500 | 12 429 661 500 |  | 12 428 768 588 | 12 428 768 588 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Aides personnelles | Prévision LFI y.c. FdC et AdP |  | 12 427 000 000 | 12 427 000 000 |  | 12 427 000 000 | 12 427 000 000 |
+| + | Réalisation |  | 12 429 661 500 | 12 429 661 500 |  | 12 428 768 588 | 12 428 768 588 |
 <!-- /tableau -->
 
 ##### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -2329,13 +2329,13 @@ Ces subventions ont permis de soutenir :
 
 #### ACTION 03 – Sécurisation des risques locatifs
 
-<!-- tableau id=p073-t161 pages=73 -->
+<!-- tableau id=p073-t161 pages=73 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 03 – Sécurisation des risques locatifs
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 03 – Sécurisation des risques locatifs |  | 1 000 000 | 1 000 000 |  | 1 000 000 | 1 000 000 |
-|  |  |  | 0 |  |  | 0 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 03 – Sécurisation des risques locatifs | Prévision LFI y.c. FdC et AdP |  | 1 000 000 | 1 000 000 |  | 1 000 000 | 1 000 000 |
+| + | Réalisation |  |  | 0 |  |  | 0 |
 <!-- /tableau -->
 
 ##### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -3687,13 +3687,13 @@ En outre, ont également financées sur cette enveloppe, pour le compte de la d�
 
 #### ACTION 02 – Soutien à l'accession à la propriété
 
-<!-- tableau id=p117-t445 pages=117 -->
+<!-- tableau id=p117-t445 pages=117 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 02 – Soutien à l'accession à la propriété
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 02 – Soutien à l'accession à la propriété |  | 4 100 000 | 4 100 000 |  | 4 100 000 | 4 100 000 |
-|  |  | 3 636 000 | 3 636 000 |  | 3 636 000 | 3 636 000 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 02 – Soutien à l'accession à la propriété | Prévision LFI y.c. FdC et AdP |  | 4 100 000 | 4 100 000 |  | 4 100 000 | 4 100 000 |
+| + | Réalisation |  | 3 636 000 | 3 636 000 |  | 3 636 000 | 3 636 000 |
 <!-- /tableau -->
 
 ##### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -3715,13 +3715,13 @@ Les crédits du programme dédiés aux frais de gestion des dispositifs d’acce
 
 #### ACTION 03 – Lutte contre l'habitat indigne
 
-<!-- tableau id=p118-t180 pages=118 -->
+<!-- tableau id=p118-t180 pages=118 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 03 – Lutte contre l'habitat indigne
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 03 – Lutte contre l'habitat indigne |  | 15 500 000 | 15 500 000 |  | 19 200 000 | 19 200 000 |
-|  |  | 11 298 442 | 11 298 442 |  | 10 682 888 | 10 682 888 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 03 – Lutte contre l'habitat indigne | Prévision LFI y.c. FdC et AdP |  | 15 500 000 | 15 500 000 |  | 19 200 000 | 19 200 000 |
+| + | Réalisation |  | 11 298 442 | 11 298 442 |  | 10 682 888 | 10 682 888 |
 <!-- /tableau -->
 
 ##### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -3882,13 +3882,13 @@ Ces crédits viennent en complément du versement de 7 M€ au profit de l’An
 
 #### ACTION 05 – Soutien
 
-<!-- tableau id=p122-t161 pages=122 -->
+<!-- tableau id=p122-t161 pages=122 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 05 – Soutien
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 05 – Soutien |  | 26 070 000 | 26 070 000 |  | 25 200 000 | 25 200 000 |
-|  |  | 47 994 378 | 47 994 378 |  | 46 923 652 | 46 923 652 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 05 – Soutien | Prévision LFI y.c. FdC et AdP |  | 26 070 000 | 26 070 000 |  | 25 200 000 | 25 200 000 |
+| + | Réalisation |  | 47 994 378 | 47 994 378 |  | 46 923 652 | 46 923 652 |
 <!-- /tableau -->
 
 ##### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -4007,13 +4007,13 @@ L’offre de formation (incluant la formation à distance) se décline autour de
 
 #### ACTION 07 – Urbanisme et aménagement
 
-<!-- tableau id=p125-t161 pages=125 -->
+<!-- tableau id=p125-t161 pages=125 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 07 – Urbanisme et aménagement
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 07 – Urbanisme et aménagement |  | 241 391 811 | 241 391 811 |  | 238 561 811 | 238 561 811 |
-|  |  | 227 600 914 | 227 600 914 |  | 233 668 221 | 233 668 221 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 07 – Urbanisme et aménagement | Prévision LFI y.c. FdC et AdP |  | 241 391 811 | 241 391 811 |  | 238 561 811 | 238 561 811 |
+| + | Réalisation |  | 227 600 914 | 227 600 914 |  | 233 668 221 | 233 668 221 |
 <!-- /tableau -->
 
 ##### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -4223,13 +4223,13 @@ Le montant total exact de la dotation, également valable pour les exercices ult
 
 #### ACTION 09 – Crédits Relance Cohésion
 
-<!-- tableau id=p131-t317 pages=131 -->
+<!-- tableau id=p131-t317 pages=131 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 09 – Crédits Relance Cohésion
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 09 – Crédits Relance Cohésion |  |  | 0 |  |  | 0 |
-|  |  | 30 675 214 | 30 675 214 |  | 2 829 742 | 2 829 742 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 09 – Crédits Relance Cohésion | Prévision LFI y.c. FdC et AdP |  |  | 0 |  |  | 0 |
+| + | Réalisation |  | 30 675 214 | 30 675 214 |  | 2 829 742 | 2 829 742 |
 <!-- /tableau -->
 
 ##### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -4301,13 +4301,13 @@ En 2021, un projet porté par COALLIA HABITAT avec une subvention de l’État d
 
 #### ACTION 10 – Crédits Relance Écologie
 
-<!-- tableau id=p133-t419 pages=133 -->
+<!-- tableau id=p133-t419 pages=133 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 10 – Crédits Relance Écologie
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 10 – Crédits Relance Écologie |  |  | 0 |  |  | 0 |
-|  |  | 402 236 314 | 402 236 314 |  | 19 965 574 | 19 965 574 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 10 – Crédits Relance Écologie | Prévision LFI y.c. FdC et AdP |  |  | 0 |  |  | 0 |
+| + | Réalisation |  | 402 236 314 | 402 236 314 |  | 19 965 574 | 19 965 574 |
 <!-- /tableau -->
 
 ##### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -4654,15 +4654,15 @@ AUTORISATIONS BUDGÉTAIRES
 
 ##### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p143-t568 pages=143 unite="(en milliers d'euros)" -->
+<!-- tableau id=p143-t568 pages=143 unite="(en milliers d'euros)" lignes="Budget initial|Compte financier *" -->
 DÉPENSES PAR DESTINATION
 
-| Destination › Budget initial Compte financier * | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| DEPENSES | 14 220 | 42 701 | 41 684 | 2 605 300 | 1 927 300 | 14 791 | 15 344 | 2 677 012 | 1 998 548 |
-|  | 12 346 | 74 898 | 63 044 | 3 113 343 | 1 796 521 | 17 999 | 13 645 | 3 218 586 | 1 885 556 |
-| Total | 14 220 | 42 701 | 41 684 | 2 605 300 | 1 927 300 | 14 791 | 15 344 | 2 677 012 | 1 998 548 |
-|  | 12 346 | 74 898 | 63 044 | 3 113 343 | 1 796 521 | 17 999 | 13 645 | 3 218 586 | 1 885 556 |
+| Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| DEPENSES | Budget initial | 14 220 | 42 701 | 41 684 | 2 605 300 | 1 927 300 | 14 791 | 15 344 | 2 677 012 | 1 998 548 |
+| + | Compte financier * | 12 346 | 74 898 | 63 044 | 3 113 343 | 1 796 521 | 17 999 | 13 645 | 3 218 586 | 1 885 556 |
+| Total | Budget initial | 14 220 | 42 701 | 41 684 | 2 605 300 | 1 927 300 | 14 791 | 15 344 | 2 677 012 | 1 998 548 |
+| + | Compte financier * | 12 346 | 74 898 | 63 044 | 3 113 343 | 1 796 521 | 17 999 | 13 645 | 3 218 586 | 1 885 556 |
 
 * Étape du processus de validation du compte financier non indiquée
 <!-- /tableau -->
@@ -4933,15 +4933,15 @@ AUTORISATIONS BUDGÉTAIRES
 
 ##### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p149-t394 pages=149 unite="(en milliers d'euros)" -->
+<!-- tableau id=p149-t394 pages=149 unite="(en milliers d'euros)" lignes="Budget initial|Compte financier *" -->
 DÉPENSES PAR DESTINATION
 
-| Destination › Budget initial Compte financier * | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| DEPENSES | 2 787 | 1 284 | 2 020 | 442 197 | 417 017 | 420 | 439 | 446 688 | 422 263 |
-|  | 2 120 | 1 160 | 1 583 | 406 975 | 406 893 | 59 | 85 | 410 314 | 410 681 |
-| Total | 2 787 | 1 284 | 2 020 | 442 197 | 417 017 | 420 | 439 | 446 688 | 422 263 |
-|  | 2 120 | 1 160 | 1 583 | 406 975 | 406 893 | 59 | 85 | 410 314 | 410 681 |
+| Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| DEPENSES | Budget initial | 2 787 | 1 284 | 2 020 | 442 197 | 417 017 | 420 | 439 | 446 688 | 422 263 |
+| + | Compte financier * | 2 120 | 1 160 | 1 583 | 406 975 | 406 893 | 59 | 85 | 410 314 | 410 681 |
+| Total | Budget initial | 2 787 | 1 284 | 2 020 | 442 197 | 417 017 | 420 | 439 | 446 688 | 422 263 |
+| + | Compte financier * | 2 120 | 1 160 | 1 583 | 406 975 | 406 893 | 59 | 85 | 410 314 | 410 681 |
 
 * Étape du processus de validation du compte financier non indiquée
 <!-- /tableau -->
@@ -5156,15 +5156,15 @@ AUTORISATIONS BUDGÉTAIRES
 
 ##### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p154-t141 pages=154 unite="(en milliers d'euros)" -->
+<!-- tableau id=p154-t141 pages=154 unite="(en milliers d'euros)" lignes="Budget initial|Compte financier *" -->
 DÉPENSES PAR DESTINATION
 
-| Destination › Budget initial Compte financier * | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| DEPENSES | 14 909 | 2 508 | 3 801 | 0 | 0 | 275 | 323 | 17 692 | 19 033 |
-|  | 13 488 | 1 918 | 2 869 | 0 | 0 | 267 | 272 | 15 673 | 16 629 |
-| Total | 14 909 | 2 508 | 3 801 | 0 | 0 | 275 | 323 | 17 692 | 19 033 |
-|  | 13 488 | 1 918 | 2 869 | 0 | 0 | 267 | 272 | 15 673 | 16 629 |
+| Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| DEPENSES | Budget initial | 14 909 | 2 508 | 3 801 | 0 | 0 | 275 | 323 | 17 692 | 19 033 |
+| + | Compte financier * | 13 488 | 1 918 | 2 869 | 0 | 0 | 267 | 272 | 15 673 | 16 629 |
+| Total | Budget initial | 14 909 | 2 508 | 3 801 | 0 | 0 | 275 | 323 | 17 692 | 19 033 |
+| + | Compte financier * | 13 488 | 1 918 | 2 869 | 0 | 0 | 267 | 272 | 15 673 | 16 629 |
 
 * Étape du processus de validation du compte financier non indiquée
 <!-- /tableau -->
@@ -5397,15 +5397,15 @@ AUTORISATIONS BUDGÉTAIRES
 
 ##### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p159-t164 pages=159 unite="(en milliers d'euros)" -->
+<!-- tableau id=p159-t164 pages=159 unite="(en milliers d'euros)" lignes="Budget initial|Compte financier *" -->
 DÉPENSES PAR DESTINATION
 
-| Destination › Budget initial Compte financier * | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| DEPENSES | 0 | 10 | 10 | 566 193 | 566 193 | 0 | 0 | 566 203 | 566 203 |
-|  | 0 | 4 | 4 | 565 836 | 565 836 | 0 | 0 | 565 840 | 565 840 |
-| Total | 0 | 10 | 10 | 566 193 | 566 193 | 0 | 0 | 566 203 | 566 203 |
-|  | 0 | 4 | 4 | 565 836 | 565 836 | 0 | 0 | 565 840 | 565 840 |
+| Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| DEPENSES | Budget initial | 0 | 10 | 10 | 566 193 | 566 193 | 0 | 0 | 566 203 | 566 203 |
+| + | Compte financier * | 0 | 4 | 4 | 565 836 | 565 836 | 0 | 0 | 565 840 | 565 840 |
+| Total | Budget initial | 0 | 10 | 10 | 566 193 | 566 193 | 0 | 0 | 566 203 | 566 203 |
+| + | Compte financier * | 0 | 4 | 4 | 565 836 | 565 836 | 0 | 0 | 565 840 | 565 840 |
 
 * Étape du processus de validation du compte financier non indiquée
 <!-- /tableau -->
@@ -6198,13 +6198,13 @@ Les principaux postes de dépenses concernés par des restes à payer au 31 déc
 
 #### ACTION 11 – FNADT section locale
 
-<!-- tableau id=p185-t213 pages=185 -->
+<!-- tableau id=p185-t213 pages=185 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 11 – FNADT section locale
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 11 – FNADT section locale |  | 75 246 423 | 75 246 423 |  | 103 018 783 | 103 018 783 |
-|  |  | 142 967 531 | 142 967 531 |  | 105 725 020 | 105 725 020 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 11 – FNADT section locale | Prévision LFI y.c. FdC et AdP |  | 75 246 423 | 75 246 423 |  | 103 018 783 | 103 018 783 |
+| + | Réalisation |  | 142 967 531 | 142 967 531 |  | 105 725 020 | 105 725 020 |
 <!-- /tableau -->
 
 Afin de retracer la consommation réelle de l’action 11, il convient de préciser que les consommations en AE indiquées dans le tableau en début de rubrique doivent faire l’objet de plusieurs retraitements.
@@ -6418,13 +6418,13 @@ Les crédits affichés sont de 500 000 € en AE et 300 000 € en CP. Ces c
 
 #### ACTION 12 – FNADT section générale
 
-<!-- tableau id=p191-t264 pages=191 -->
+<!-- tableau id=p191-t264 pages=191 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 12 – FNADT section générale
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 12 – FNADT section générale |  | 51 930 000 | 51 930 000 |  | 56 613 000 | 56 613 000 |
-|  |  | 91 363 114 | 91 363 114 |  | 86 042 209 | 86 042 209 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 12 – FNADT section générale | Prévision LFI y.c. FdC et AdP |  | 51 930 000 | 51 930 000 |  | 56 613 000 | 56 613 000 |
+| + | Réalisation |  | 91 363 114 | 91 363 114 |  | 86 042 209 | 86 042 209 |
 <!-- /tableau -->
 
 ##### Commentaires techniques relatifs à la réalisation
@@ -6554,13 +6554,13 @@ Le financement des chefs de projets a été réalisé, en 2021, par un fonds de 
 
 #### ACTION 13 – Soutien aux Opérateurs
 
-<!-- tableau id=p195-t425 pages=195 -->
+<!-- tableau id=p195-t425 pages=195 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 13 – Soutien aux Opérateurs
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 13 – Soutien aux Opérateurs |  | 65 344 907 | 65 344 907 |  | 65 344 907 | 65 344 907 |
-|  |  | 68 601 450 | 68 601 450 |  | 68 929 789 | 68 929 789 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 13 – Soutien aux Opérateurs | Prévision LFI y.c. FdC et AdP |  | 65 344 907 | 65 344 907 |  | 65 344 907 | 65 344 907 |
+| + | Réalisation |  | 68 601 450 | 68 601 450 |  | 68 929 789 | 68 929 789 |
 <!-- /tableau -->
 
 ##### Commentaires techniques relatifs à la réalisation
@@ -8246,13 +8246,13 @@ Le montant versé en 2021 s’élève à 3,144 M€ correspondant à la compens
 
 #### ACTION 03 – Stratégie, ressources et évaluation
 
-<!-- tableau id=p243-t161 pages=243 -->
+<!-- tableau id=p243-t161 pages=243 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 03 – Stratégie, ressources et évaluation
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 03 – Stratégie, ressources et évaluation | 18 871 649 |  | 18 871 649 | 18 871 649 |  | 18 871 649 |
-|  | 1 307 311 | 14 048 116 | 15 355 427 | 1 307 311 | 14 812 965 | 16 120 276 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 03 – Stratégie, ressources et évaluation | Prévision LFI y.c. FdC et AdP | 18 871 649 |  | 18 871 649 | 18 871 649 |  | 18 871 649 |
+| + | Réalisation | 1 307 311 | 14 048 116 | 15 355 427 | 1 307 311 | 14 812 965 | 16 120 276 |
 <!-- /tableau -->
 
 L’action 03 regroupe certains crédits de fonctionnement spécifiques à la politique de la ville. Il s’agit principalement des crédits d’études ou d’évaluation, de formation et d’accompagnement des acteurs. Cette action porte aussi les dépenses relatives aux délégués du préfet (remboursement des mises à disposition dans des établissements et des collectivités (1,4 M€ en AE et 1,3 M€ en CP) et masse salariale des délégués des préfets (1,3 M€) imputés au compte budgétaire titre 2).
@@ -8833,21 +8833,21 @@ Pour la Martinique, la tendance pourrait s’expliquer par le possible retrait d
 
 ##### 2020 / AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p258-t580 pages=258 -->
+<!-- tableau id=p258-t580 pages=258 lignes="Prévision LFI 2020|Consommation 2020" -->
 2020 / AUTORISATIONS D'ENGAGEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2020 Consommation 2020 | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
-| --- | --- | --- | --- | --- | --- |
-| 02 – Eau - Agriculture en Bretagne 909 585 1 066 787 1 021 848 12 200 5 728 541 |  |  |  | 1 976 372 | 1 976 372 6 762 589 |
-| 04 – Programme exceptionnel d'investissements en faveur 180 000 16 588 407 de la Corse 45 761 271 |  |  |  | 16 768 407 | 36 768 407 45 761 271 |
-| 08 – Volet territorialisé du plan national d'action chlordécone 3 495 000 1 493 424 1 466 781 31 770 2 814 648 |  |  |  | 4 988 424 | 4 988 424 4 313 199 |
-| 09 – Plan littoral 21 682 397 4 120 564 104 100 4 496 617 |  |  |  | 4 802 961 | 4 802 961 4 600 717 |
-| 10 – Fonds interministériel pour la transformation de la 100 000 16 688 087 Guyane 714 964 6 002 445 12 281 599 |  |  |  | 16 788 087 | 16 788 087 18 999 008 |
-| 11 – Reconquête de la qualité des cours d'eau en Pays de 59 768 la Loire 3 257 377 |  |  |  | 59 768 | 59 768 3 257 377 |
-| 12 – Service d'incendie et de secours à Wallis-et-Futuna |  |  |  | 0 | 0 |
-|  |  |  |  |  | 0 |
-| Total des AE prévues en LFI 5 366 982 0 40 017 037 |  |  |  | 45 384 019 | 65 384 019 |
-| Total des AE consommées 3 307 693 6 046 415 74 340 053 |  |  |  |  | 83 694 161 |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
+| --- | --- | --- | --- | --- | --- | --- |
+| 02 – Eau - Agriculture en Bretagne 909 585 1 066 787 1 021 848 12 200 5 728 541 |  |  |  |  | 1 976 372 | 1 976 372 6 762 589 |
+| 04 – Programme exceptionnel d'investissements en faveur 180 000 16 588 407 de la Corse 45 761 271 |  |  |  |  | 16 768 407 | 36 768 407 45 761 271 |
+| 08 – Volet territorialisé du plan national d'action chlordécone 3 495 000 1 493 424 1 466 781 31 770 2 814 648 |  |  |  |  | 4 988 424 | 4 988 424 4 313 199 |
+| 09 – Plan littoral 21 682 397 4 120 564 104 100 4 496 617 |  |  |  |  | 4 802 961 | 4 802 961 4 600 717 |
+| 10 – Fonds interministériel pour la transformation de la 100 000 16 688 087 Guyane 714 964 6 002 445 12 281 599 |  |  |  |  | 16 788 087 | 16 788 087 18 999 008 |
+| 11 – Reconquête de la qualité des cours d'eau en Pays de 59 768 la Loire 3 257 377 |  |  |  |  | 59 768 | 59 768 3 257 377 |
+| 12 – Service d'incendie et de secours à Wallis-et-Futuna | Prévision LFI 2020 |  |  |  | 0 | 0 |
+| + | Consommation 2020 |  |  |  |  | 0 |
+| Total des AE prévues en LFI 5 366 982 0 40 017 037 |  |  |  |  | 45 384 019 | 65 384 019 |
+| Total des AE consommées 3 307 693 6 046 415 74 340 053 |  |  |  |  |  | 83 694 161 |
 <!-- /tableau -->
 
 <!-- p. 259 -->
@@ -8855,21 +8855,21 @@ Pour la Martinique, la tendance pourrait s’expliquer par le possible retrait d
 
 ##### 2020 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p259-t164 pages=259 -->
+<!-- tableau id=p259-t164 pages=259 lignes="Prévision LFI 2020|Consommation 2020" -->
 2020 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2020 Consommation 2020 | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
-| --- | --- | --- | --- | --- | --- |
-| 02 – Eau - Agriculture en Bretagne 1 052 312 722 987 1 145 708 12 200 5 265 301 |  |  |  | 1 775 299 | 1 775 299 6 423 209 |
-| 04 – Programme exceptionnel d'investissements en faveur 180 000 17 600 838 de la Corse 64 727 33 371 402 |  |  |  | 17 780 838 | 37 780 838 33 436 129 |
-| 08 – Volet territorialisé du plan national d'action chlordécone 3 495 000 1 490 708 1 399 763 31 770 2 338 204 |  |  |  | 4 985 708 | 4 985 708 3 769 737 |
-| 09 – Plan littoral 21 590 000 3 851 668 136 640 2 927 856 |  |  |  | 4 441 668 | 4 441 668 3 064 496 |
-| 10 – Fonds interministériel pour la transformation de la 100 000 7 326 693 Guyane 71 071 490 963 6 108 112 |  |  |  | 7 426 693 | 7 426 693 6 670 146 |
-| 11 – Reconquête de la qualité des cours d'eau en Pays de 696 665 la Loire 667 712 |  |  |  | 696 665 | 696 665 667 712 |
-| 12 – Service d'incendie et de secours à Wallis-et-Futuna |  |  |  | 0 | 0 |
-|  |  |  |  |  | 0 |
-| Total des CP prévus en LFI 5 417 312 0 31 689 559 |  |  |  | 37 106 871 | 57 106 871 |
-| Total des CP consommés 2 817 910 534 933 50 678 587 |  |  |  |  | 54 031 430 |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
+| --- | --- | --- | --- | --- | --- | --- |
+| 02 – Eau - Agriculture en Bretagne 1 052 312 722 987 1 145 708 12 200 5 265 301 |  |  |  |  | 1 775 299 | 1 775 299 6 423 209 |
+| 04 – Programme exceptionnel d'investissements en faveur 180 000 17 600 838 de la Corse 64 727 33 371 402 |  |  |  |  | 17 780 838 | 37 780 838 33 436 129 |
+| 08 – Volet territorialisé du plan national d'action chlordécone 3 495 000 1 490 708 1 399 763 31 770 2 338 204 |  |  |  |  | 4 985 708 | 4 985 708 3 769 737 |
+| 09 – Plan littoral 21 590 000 3 851 668 136 640 2 927 856 |  |  |  |  | 4 441 668 | 4 441 668 3 064 496 |
+| 10 – Fonds interministériel pour la transformation de la 100 000 7 326 693 Guyane 71 071 490 963 6 108 112 |  |  |  |  | 7 426 693 | 7 426 693 6 670 146 |
+| 11 – Reconquête de la qualité des cours d'eau en Pays de 696 665 la Loire 667 712 |  |  |  |  | 696 665 | 696 665 667 712 |
+| 12 – Service d'incendie et de secours à Wallis-et-Futuna | Prévision LFI 2020 |  |  |  | 0 | 0 |
+| + | Consommation 2020 |  |  |  |  | 0 |
+| Total des CP prévus en LFI 5 417 312 0 31 689 559 |  |  |  |  | 37 106 871 | 57 106 871 |
+| Total des CP consommés 2 817 910 534 933 50 678 587 |  |  |  |  |  | 54 031 430 |
 <!-- /tableau -->
 
 ##### PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -9291,13 +9291,13 @@ Par ailleurs, le montant des AE non affectées non engagées au 31 décembre 202
 
 #### ACTION 02 – Eau - Agriculture en Bretagne
 
-<!-- tableau id=p270-t213 pages=270 -->
+<!-- tableau id=p270-t213 pages=270 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 02 – Eau - Agriculture en Bretagne
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 02 – Eau - Agriculture en Bretagne |  | 1 967 274 | 1 967 274 |  | 1 964 782 | 1 964 782 |
-|  |  | 6 686 111 | 6 686 111 |  | 6 865 382 | 6 865 382 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 02 – Eau - Agriculture en Bretagne | Prévision LFI y.c. FdC et AdP |  | 1 967 274 | 1 967 274 |  | 1 964 782 | 1 964 782 |
+| + | Réalisation |  | 6 686 111 | 6 686 111 |  | 6 865 382 | 6 865 382 |
 <!-- /tableau -->
 
 Observation : le montant des autorisations d'engagement consommées en 2021 s'élève à 6  852 733,02 € sur l'action 02, avant déduction des 170 527,59 € de retraits d'engagements juridiques bruts (REJB) dont 3 906 € ont été ré-rengagés.
@@ -9628,13 +9628,13 @@ L’objectif de cette stratégie est d’accompagner les professionnels de la p�
 
 #### ACTION 09 – Plan littoral 21
 
-<!-- tableau id=p277-t671 pages=277 -->
+<!-- tableau id=p277-t671 pages=277 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 09 – Plan littoral 21
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 09 – Plan littoral 21 |  | 5 917 372 | 5 917 372 |  | 4 427 454 | 4 427 454 |
-|  |  | 5 569 206 | 5 569 206 |  | 4 220 388 | 4 220 388 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 09 – Plan littoral 21 | Prévision LFI y.c. FdC et AdP |  | 5 917 372 | 5 917 372 |  | 4 427 454 | 4 427 454 |
+| + | Réalisation |  | 5 569 206 | 5 569 206 |  | 4 220 388 | 4 220 388 |
 <!-- /tableau -->
 
 Observation : le montant des autorisations d'engagement consommées en 2021 s'élève à 5  680 676,53 € sur l'action 09, avant déduction des 13 550 € de retraits d'engagements juridiques bruts (REJB).

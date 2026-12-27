@@ -130,15 +130,13 @@ Faute de recettes significatives, le compte a été abrogé par la loi n° 2012-
 
 ### ÉQUILIBRE DU COMPTE
 
-<!-- tableau id=p009-t242 pages=9 -->
-| Programme | Recettes | Autorisations d’engagement | Crédits de paiement | Solde |
-| --- | --- | --- | --- | --- |
-| Prévision LFI |  |  |  |  |
-| › Exécution |  |  |  |  |
-| › Projets de lutte contre la déforestation dans le cadre du financement précoce |  | 30 000 000 | 30 000 000 |  |
-| › Actions des fonds environnementaux contre la déforestation dans le cadre du financement précoce |  | 0 | 0 |  |
-| Total | 30 000 000 | 30 000 000 | 30 000 000 | 0 |
-|  | 415 822 |  |  | \+415 822 |
+<!-- tableau id=p009-t242 pages=9 lignes="Prévision LFI|Exécution" -->
+| Programme |  | Recettes | Autorisations d’engagement | Crédits de paiement | Solde |
+| --- | --- | --- | --- | --- | --- |
+| Projets de lutte contre la déforestation dans le cadre du financement précoce |  |  | 30 000 000 | 30 000 000 |  |
+| › Actions des fonds environnementaux contre la déforestation dans le cadre du financement précoce |  |  | 0 | 0 |  |
+| Total | Prévision LFI | 30 000 000 | 30 000 000 | 30 000 000 | 0 |
+| + | Exécution | 415 822 |  |  | \+415 822 |
 <!-- /tableau -->
 
 (+ : excédent ;   - : charge)

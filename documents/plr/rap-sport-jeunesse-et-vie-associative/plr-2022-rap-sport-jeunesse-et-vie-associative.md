@@ -2053,13 +2053,13 @@ L’essentiel de ces crédits a permis de soutenir 15 associations intervenant d
 
 #### ACTION 04 – Promotion des métiers du sport
 
-<!-- tableau id=p058-t359 pages=58 -->
+<!-- tableau id=p058-t359 pages=58 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 04 – Promotion des métiers du sport
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 04 – Promotion des métiers du sport | 21 548 466 | 24 241 350 | 45 789 816 | 21 548 466 | 24 241 350 | 45 789 816 |
-|  | 19 479 456 | 20 752 629 | 40 232 085 | 19 479 456 | 20 830 296 | 40 309 752 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 04 – Promotion des métiers du sport | Prévision LFI y.c. FdC et AdP | 21 548 466 | 24 241 350 | 45 789 816 | 21 548 466 | 24 241 350 | 45 789 816 |
+| + | Réalisation | 19 479 456 | 20 752 629 | 40 232 085 | 19 479 456 | 20 830 296 | 40 309 752 |
 <!-- /tableau -->
 
 ##### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -2712,15 +2712,15 @@ AUTORISATIONS BUDGÉTAIRES
 
 ##### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p072-t141 pages=72 unite="(en milliers d'euros)" -->
+<!-- tableau id=p072-t141 pages=72 unite="(en milliers d'euros)" lignes="Budget initial|Compte financier *" -->
 DÉPENSES PAR DESTINATION
 
-| Destination Budget initial Compte financier * | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Budget initial 2021 | 12 387 | 8 269 | 8 289 | 0 | 0 | 5 352 | 7 067 | 26 007 | 27 743 |
-|  | 11 847 | 8 309 | 8 482 | 0 | 0 | 4 420 | 4 294 | 24 576 | 24 622 |
-| Total | 12 387 | 8 269 | 8 289 | 0 | 0 | 5 352 | 7 067 | 26 007 | 27 743 |
-|  | 11 847 | 8 309 | 8 482 | 0 | 0 | 4 420 | 4 294 | 24 576 | 24 622 |
+| Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Budget initial 2021 | Budget initial | 12 387 | 8 269 | 8 289 | 0 | 0 | 5 352 | 7 067 | 26 007 | 27 743 |
+| + | Compte financier * | 11 847 | 8 309 | 8 482 | 0 | 0 | 4 420 | 4 294 | 24 576 | 24 622 |
+| Total | Budget initial | 12 387 | 8 269 | 8 289 | 0 | 0 | 5 352 | 7 067 | 26 007 | 27 743 |
+| + | Compte financier * | 11 847 | 8 309 | 8 482 | 0 | 0 | 4 420 | 4 294 | 24 576 | 24 622 |
 
 * Étape du processus de validation du compte financier non indiquée
 <!-- /tableau -->
@@ -4493,13 +4493,13 @@ Le ministère a financé l’organisation des examens et des certifications (log
 
 #### ACTION 04 – Développement du service civique
 
-<!-- tableau id=p115-t701 pages=115 -->
+<!-- tableau id=p115-t701 pages=115 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 04 – Développement du service civique
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 04 – Développement du service civique |  | 498 796 356 | 498 796 356 |  | 498 796 356 | 498 796 356 |
-|  |  | 386 945 484 | 386 945 484 |  | 386 902 849 | 386 902 849 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 04 – Développement du service civique | Prévision LFI y.c. FdC et AdP |  | 498 796 356 | 498 796 356 |  | 498 796 356 | 498 796 356 |
+| + | Réalisation |  | 386 945 484 | 386 945 484 |  | 386 902 849 | 386 902 849 |
 <!-- /tableau -->
 
 <!-- p. 116 -->
@@ -4555,13 +4555,13 @@ Des crédits à hauteur de 6,1 M€ ont en outre été consommés pour l’anim
 
 #### ACTION 06 – Service National Universel
 
-<!-- tableau id=p117-t435 pages=117 -->
+<!-- tableau id=p117-t435 pages=117 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 06 – Service National Universel
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 06 – Service National Universel | 27 220 507 | 82 826 681 | 110 047 188 | 27 220 507 | 82 826 681 | 110 047 188 |
-|  | 18 513 890 | 59 985 136 | 78 499 026 | 18 513 890 | 56 722 949 | 75 236 839 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 06 – Service National Universel | Prévision LFI y.c. FdC et AdP | 27 220 507 | 82 826 681 | 110 047 188 | 27 220 507 | 82 826 681 | 110 047 188 |
+| + | Réalisation | 18 513 890 | 59 985 136 | 78 499 026 | 18 513 890 | 56 722 949 | 75 236 839 |
 <!-- /tableau -->
 
 Le Service national Universel (SNU) a été conçu comme un projet d’émancipation de la jeunesse, complémentaire de l’instruction obligatoire. Il s’adresse aux jeunes âgés de 15 à 17 ans.

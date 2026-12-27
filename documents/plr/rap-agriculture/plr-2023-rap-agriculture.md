@@ -1778,13 +1778,13 @@ Ces crédits financent le fonctionnement des syndicats agricoles conformément a
 
 #### ACTION 25 – Protection sociale
 
-<!-- tableau id=p055-t167 pages=55 -->
+<!-- tableau id=p055-t167 pages=55 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 25 – Protection sociale
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 25 – Protection sociale |  | 134 417 110 | 134 417 110 |  | 134 417 110 | 134 417 110 |
-|  |  | 159 169 878 | 159 169 878 |  | 159 170 585 | 159 170 585 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 25 – Protection sociale | Prévision LFI y.c. FdC et AdP |  | 134 417 110 | 134 417 110 |  | 134 417 110 | 134 417 110 |
+| + | Réalisation |  | 159 169 878 | 159 169 878 |  | 159 170 585 | 159 170 585 |
 <!-- /tableau -->
 
 Cette action vise à soutenir les entreprises et exploitations agricoles par la mise en œuvre de mesures d’exonération de charges sociales, en particulier l’exonération des cotisations sociales pour l’emploi de salariés saisonniers. L’action 25 finance aussi des actions relatives à la réglementation et la sécurité au travail.
@@ -4417,13 +4417,13 @@ Les dépenses de personnel s’inscrivent en hausse de 3,3 M€ par rapport à l
 
 ##### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p112-t565 pages=112 unite="(en milliers d'euros)" -->
+<!-- tableau id=p112-t565 pages=112 unite="(en milliers d'euros)" lignes="Budget initial|Compte financier *" -->
 DÉPENSES PAR DESTINATION
 
-| Destination Budget initial Compte financier * | Personnel | Fonctionnement | Intervention | Investissement | Total |
-| --- | --- | --- | --- | --- | --- |
-| Total | 0 | 0 | 0 | 0 |  |
-|  | 0 | 0 | 0 | 0 |  |
+| Destination |  | Personnel | Fonctionnement | Intervention | Investissement | Total |
+| --- | --- | --- | --- | --- | --- | --- |
+| Total | Budget initial | 0 | 0 | 0 | 0 |  |
+| + | Compte financier * | 0 | 0 | 0 | 0 |  |
 <!-- /tableau -->
 
 0 0
@@ -5669,13 +5669,13 @@ Par ailleurs, des conventions de subventions relatives à la « Santé des forê
 
 #### ACTION 02 – Santé et protection des animaux
 
-<!-- tableau id=p149-t167 pages=149 -->
+<!-- tableau id=p149-t167 pages=149 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 02 – Santé et protection des animaux
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 02 – Santé et protection des animaux |  | 138 409 758 | 138 409 758 |  | 136 267 340 | 136 267 340 |
-|  | 23 | 276 877 148 | 276 877 171 | 23 | 272 240 447 | 272 240 470 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 02 – Santé et protection des animaux | Prévision LFI y.c. FdC et AdP |  | 138 409 758 | 138 409 758 |  | 136 267 340 | 136 267 340 |
+| + | Réalisation | 23 | 276 877 148 | 276 877 171 | 23 | 272 240 447 | 272 240 470 |
 <!-- /tableau -->
 
 Au global en 2023, l’action 2 du programme 206 fait état d’une surconsommation par rapport à la LFI de 141,88 M€ en AE et de 139,39 M€ en CP. Cette surconsommation s’explique notamment par : i) les épizooties d’influenza aviaire hautement pathogène (IAHP) de l’hiver 2022-2023 et 2023-2024 et les derniers engagements de la crise 2021-2022 (marché, police sanitaire et indemnisations sanitaires), et ii) la mise en œuvre de la campagne de vaccination IAHP 2023-2024.
@@ -5921,13 +5921,13 @@ Il s’agit exclusivement de dépenses d’administration centrale relatives au 
 
 #### ACTION 03 – Sécurité sanitaire de l'alimentation
 
-<!-- tableau id=p157-t468 pages=157 -->
+<!-- tableau id=p157-t468 pages=157 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 03 – Sécurité sanitaire de l'alimentation
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 03 – Sécurité sanitaire de l'alimentation |  | 25 322 635 | 25 322 635 |  | 24 771 463 | 24 771 463 |
-|  |  | 62 552 520 | 62 552 520 |  | 35 100 449 | 35 100 449 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 03 – Sécurité sanitaire de l'alimentation | Prévision LFI y.c. FdC et AdP |  | 25 322 635 | 25 322 635 |  | 24 771 463 | 24 771 463 |
+| + | Réalisation |  | 62 552 520 | 62 552 520 |  | 35 100 449 | 35 100 449 |
 <!-- /tableau -->
 
 ##### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -6039,13 +6039,13 @@ Les conventions de subvention ont eu pour objet de soutenir en 2023 :
 
 #### ACTION 04 – Actions transversales
 
-<!-- tableau id=p161-t402 pages=161 -->
+<!-- tableau id=p161-t402 pages=161 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 04 – Actions transversales
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 04 – Actions transversales |  | 92 976 270 | 92 976 270 |  | 92 976 270 | 92 976 270 |
-|  |  | 85 716 224 | 85 716 224 |  | 84 750 467 | 84 750 467 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 04 – Actions transversales | Prévision LFI y.c. FdC et AdP |  | 92 976 270 | 92 976 270 |  | 92 976 270 | 92 976 270 |
+| + | Réalisation |  | 85 716 224 | 85 716 224 |  | 84 750 467 | 84 750 467 |
 <!-- /tableau -->
 
 La consommation totale sur cette action s’élève à 85,72 M€ en AE et 84,75 M€ en CP, contre 92,98 M€ en AE et en CP budgétés en LFI.
@@ -7849,13 +7849,13 @@ Les principaux postes concernés sont :
 
 #### ACTION 01 – Moyens de l'administration centrale
 
-<!-- tableau id=p209-t208 pages=209 -->
+<!-- tableau id=p209-t208 pages=209 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 01 – Moyens de l'administration centrale
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 – Moyens de l'administration centrale | 195 990 702 | 20 890 831 | 216 881 533 | 195 990 702 | 25 421 242 | 221 411 944 |
-|  | 175 195 978 | 24 934 215 | 200 130 193 | 175 195 978 | 28 382 663 | 203 578 641 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Moyens de l'administration centrale | Prévision LFI y.c. FdC et AdP | 195 990 702 | 20 890 831 | 216 881 533 | 195 990 702 | 25 421 242 | 221 411 944 |
+| + | Réalisation | 175 195 978 | 24 934 215 | 200 130 193 | 175 195 978 | 28 382 663 | 203 578 641 |
 <!-- /tableau -->
 
 L’action 1 « Moyens de l’administration centrale » regroupe les postes de dépenses relatifs à l’action sanitaire et sociale de l’ensemble des personnels du ministère, au programme national de formation et, pour ce qui relève des services centraux, à la formation continue, aux loyers et charges de l’administration centrale et aux dépenses de fonctionnement courant des services. Le montant indiqué en consommation ne prend pas en compte les retraits sur engagements antérieurs qui représentent 662 116 € pour l’action 1.
@@ -8171,13 +8171,13 @@ Ces dépenses, soit 115 179 € en AE et 117 603 € en CP, concernent :
 
 #### ACTION 04 – Moyens communs
 
-<!-- tableau id=p217-t167 pages=217 -->
+<!-- tableau id=p217-t167 pages=217 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 04 – Moyens communs
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 04 – Moyens communs | 44 705 143 | 66 564 270 | 111 269 413 | 44 705 143 | 47 779 145 | 92 484 288 |
-|  | 39 181 256 | 33 061 267 | 72 242 523 | 39 181 256 | 33 878 007 | 73 059 263 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 04 – Moyens communs | Prévision LFI y.c. FdC et AdP | 44 705 143 | 66 564 270 | 111 269 413 | 44 705 143 | 47 779 145 | 92 484 288 |
+| + | Réalisation | 39 181 256 | 33 061 267 | 72 242 523 | 39 181 256 | 33 878 007 | 73 059 263 |
 <!-- /tableau -->
 
 L’action 4 « Moyens communs » correspond aux moyens mis à disposition de l’ensemble de la communauté de travail du ministère de l’agriculture et de la souveraineté alimentaire. Le montant indiqué en consommation ne prend pas en compte les retraits sur engagements antérieurs qui représentent 602 556 € pour l’action 4.
@@ -8769,34 +8769,34 @@ La part du travail salarié progresse en agriculture et compte tenu de la nature
 
 ##### 2023 / AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p234-t244 pages=234 -->
+<!-- tableau id=p234-t244 pages=234 lignes="Prévision LFI 2023|Consommation 2023" -->
 2023 / AUTORISATIONS D'ENGAGEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2023 Consommation 2023 | Titre 6 Dépenses d’intervention | Total | Total y.c. FdC et AdP prévus en LFI |
-| --- | --- | --- | --- |
-| 01 – Allègements de cotisations et contributions sociales | 427 000 000 | 427 000 000 | 427 000 000 |
-|  | 433 000 000 | 433 000 000 |  |
-| Total des AE prévues en LFI 427 000 000 |  | 427 000 000 | 427 000 000 |
-| Ouvertures / annulations par FdC et AdP |  |  |  |
-| Ouvertures / annulations hors FdC et AdP +6 000 000 |  | \+6 000 000 |  |
-| Total des AE ouvertes 433 000 000 |  | 433 000 000 |  |
-| Total des AE consommées 433 000 000 |  | 433 000 000 |  |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 6 Dépenses d’intervention | Total | Total y.c. FdC et AdP prévus en LFI |
+| --- | --- | --- | --- | --- |
+| 01 – Allègements de cotisations et contributions sociales | Prévision LFI 2023 | 427 000 000 | 427 000 000 | 427 000 000 |
+| + | Consommation 2023 | 433 000 000 | 433 000 000 |  |
+| Total des AE prévues en LFI 427 000 000 |  |  | 427 000 000 | 427 000 000 |
+| Ouvertures / annulations par FdC et AdP |  |  |  |  |
+| Ouvertures / annulations hors FdC et AdP +6 000 000 |  |  | \+6 000 000 |  |
+| Total des AE ouvertes 433 000 000 |  |  | 433 000 000 |  |
+| Total des AE consommées 433 000 000 |  |  | 433 000 000 |  |
 <!-- /tableau -->
 
 ##### 2023 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p234-t430 pages=234 -->
+<!-- tableau id=p234-t430 pages=234 lignes="Prévision LFI 2023|Consommation 2023" -->
 2023 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2023 Consommation 2023 | Titre 6 Dépenses d’intervention | Total | Total y.c. FdC et AdP prévus en LFI |
-| --- | --- | --- | --- |
-| 01 – Allègements de cotisations et contributions sociales | 427 000 000 | 427 000 000 | 427 000 000 |
-|  | 433 000 000 | 433 000 000 |  |
-| Total des CP prévus en LFI 427 000 000 |  | 427 000 000 | 427 000 000 |
-| Ouvertures / annulations par FdC et AdP |  |  |  |
-| Ouvertures / annulations hors FdC et AdP +6 000 000 |  | \+6 000 000 |  |
-| Total des CP ouverts 433 000 000 |  | 433 000 000 |  |
-| Total des CP consommés 433 000 000 |  | 433 000 000 |  |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 6 Dépenses d’intervention | Total | Total y.c. FdC et AdP prévus en LFI |
+| --- | --- | --- | --- | --- |
+| 01 – Allègements de cotisations et contributions sociales | Prévision LFI 2023 | 427 000 000 | 427 000 000 | 427 000 000 |
+| + | Consommation 2023 | 433 000 000 | 433 000 000 |  |
+| Total des CP prévus en LFI 427 000 000 |  |  | 427 000 000 | 427 000 000 |
+| Ouvertures / annulations par FdC et AdP |  |  |  |  |
+| Ouvertures / annulations hors FdC et AdP +6 000 000 |  |  | \+6 000 000 |  |
+| Total des CP ouverts 433 000 000 |  |  | 433 000 000 |  |
+| Total des CP consommés 433 000 000 |  |  | 433 000 000 |  |
 <!-- /tableau -->
 
 <!-- p. 235 -->
@@ -8806,28 +8806,28 @@ La part du travail salarié progresse en agriculture et compte tenu de la nature
 
 ##### 2022 / AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p235-t244 pages=235 -->
+<!-- tableau id=p235-t244 pages=235 lignes="Prévision LFI 2022|Consommation 2022" -->
 2022 / AUTORISATIONS D'ENGAGEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2022 Consommation 2022 | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
-| --- | --- | --- |
-| 01 – Allègements de cotisations et contributions sociales | 0 | 0 |
-|  |  | 0 |
-| Total des AE prévues en LFI | 0 | 0 |
-| Total des AE consommées |  | 0 |
+| Numéro et intitulé de l'action ou de la sous-action |  | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
+| --- | --- | --- | --- |
+| 01 – Allègements de cotisations et contributions sociales | Prévision LFI 2022 | 0 | 0 |
+| + | Consommation 2022 |  | 0 |
+| Total des AE prévues en LFI |  | 0 | 0 |
+| Total des AE consommées |  |  | 0 |
 <!-- /tableau -->
 
 ##### 2022 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p235-t388 pages=235 -->
+<!-- tableau id=p235-t388 pages=235 lignes="Prévision LFI 2022|Consommation 2022" -->
 2022 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2022 Consommation 2022 | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
-| --- | --- | --- |
-| 01 – Allègements de cotisations et contributions sociales | 0 | 0 |
-|  |  | 0 |
-| Total des CP prévus en LFI | 0 | 0 |
-| Total des CP consommés |  | 0 |
+| Numéro et intitulé de l'action ou de la sous-action |  | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
+| --- | --- | --- | --- |
+| 01 – Allègements de cotisations et contributions sociales | Prévision LFI 2022 | 0 | 0 |
+| + | Consommation 2022 |  | 0 |
+| Total des CP prévus en LFI |  | 0 | 0 |
+| Total des CP consommés |  |  | 0 |
 <!-- /tableau -->
 
 ##### PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -9054,34 +9054,32 @@ Il est à noter que le programme 382 a été supprimé en LFI 2024 et que les cr
 
 ##### 2023 / AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p244-t244 pages=244 -->
+<!-- tableau id=p244-t244 pages=244 lignes="Prévision LFI 2023|Consommation 2023" -->
 2023 / AUTORISATIONS D'ENGAGEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2023 Consommation 2023 | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FdC et AdP prévus en LFI |
-| --- | --- | --- | --- | --- |
-| 01 – Protection animale |  | 1 000 000 | 1 000 000 | 1 000 000 |
-|  | 79 205 | 296 383 | 375 588 |  |
-| Total des AE prévues en LFI 0 1 000 000 |  |  | 1 000 000 | 1 000 000 |
-| Ouvertures / annulations par FdC et AdP |  |  |  |  |
-| Ouvertures / annulations hors FdC et AdP |  |  |  |  |
-| Total des AE ouvertes | 1 000 000 (hors titre 2) |  | 1 000 000 |  |
-| Total des AE consommées 79 205 296 383 |  |  | 375 588 |  |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FdC et AdP prévus en LFI |
+| --- | --- | --- | --- | --- | --- |
+| 01 – Protection animale | Prévision LFI 2023 |  | 1 000 000 | 1 000 000 | 1 000 000 |
+| + | Consommation 2023 | 79 205 | 296 383 | 375 588 |  |
+| Total des AE prévues en LFI 0 1 000 000 |  |  |  | 1 000 000 | 1 000 000 |
+| Ouvertures / annulations par FdC et AdP Ouvertures / annulations hors FdC et AdP |  |  |  |  |  |
+| Total des AE ouvertes |  | 1 000 000 (hors titre 2) |  | 1 000 000 |  |
+| Total des AE consommées 79 205 296 383 |  |  |  | 375 588 |  |
 <!-- /tableau -->
 
 ##### 2023 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p244-t430 pages=244 -->
+<!-- tableau id=p244-t430 pages=244 lignes="Prévision LFI 2023|Consommation 2023" -->
 2023 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2023 Consommation 2023 | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FdC et AdP prévus en LFI |
-| --- | --- | --- | --- | --- |
-| 01 – Protection animale |  | 1 000 000 | 1 000 000 | 1 000 000 |
-|  | 79 205 | 246 383 | 325 588 |  |
-| Total des CP prévus en LFI 0 1 000 000 |  |  | 1 000 000 | 1 000 000 |
-| Ouvertures / annulations par FdC et AdP |  |  |  |  |
-| Ouvertures / annulations hors FdC et AdP |  |  |  |  |
-| Total des CP ouverts | 1 000 000 (hors titre 2) |  | 1 000 000 |  |
-| Total des CP consommés 79 205 246 383 |  |  | 325 588 |  |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FdC et AdP prévus en LFI |
+| --- | --- | --- | --- | --- | --- |
+| 01 – Protection animale | Prévision LFI 2023 |  | 1 000 000 | 1 000 000 | 1 000 000 |
+| + | Consommation 2023 | 79 205 | 246 383 | 325 588 |  |
+| Total des CP prévus en LFI 0 1 000 000 |  |  |  | 1 000 000 | 1 000 000 |
+| Ouvertures / annulations par FdC et AdP Ouvertures / annulations hors FdC et AdP |  |  |  |  |  |
+| Total des CP ouverts |  | 1 000 000 (hors titre 2) |  | 1 000 000 |  |
+| Total des CP consommés 79 205 246 383 |  |  |  | 325 588 |  |
 <!-- /tableau -->
 
 <!-- p. 245 -->
@@ -9091,28 +9089,28 @@ Il est à noter que le programme 382 a été supprimé en LFI 2024 et que les cr
 
 ##### 2022 / AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p245-t244 pages=245 -->
+<!-- tableau id=p245-t244 pages=245 lignes="Prévision LFI 2022|Consommation 2022" -->
 2022 / AUTORISATIONS D'ENGAGEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2022 Consommation 2022 | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
-| --- | --- | --- |
-| 01 – Protection animale | 0 | 0 |
-|  |  | 0 |
-| Total des AE prévues en LFI | 0 | 0 |
-| Total des AE consommées |  | 0 |
+| Numéro et intitulé de l'action ou de la sous-action |  | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
+| --- | --- | --- | --- |
+| 01 – Protection animale | Prévision LFI 2022 | 0 | 0 |
+| + | Consommation 2022 |  | 0 |
+| Total des AE prévues en LFI |  | 0 | 0 |
+| Total des AE consommées |  |  | 0 |
 <!-- /tableau -->
 
 ##### 2022 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p245-t388 pages=245 -->
+<!-- tableau id=p245-t388 pages=245 lignes="Prévision LFI 2022|Consommation 2022" -->
 2022 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2022 Consommation 2022 | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
-| --- | --- | --- |
-| 01 – Protection animale | 0 | 0 |
-|  |  | 0 |
-| Total des CP prévus en LFI | 0 | 0 |
-| Total des CP consommés |  | 0 |
+| Numéro et intitulé de l'action ou de la sous-action |  | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
+| --- | --- | --- | --- |
+| 01 – Protection animale | Prévision LFI 2022 | 0 | 0 |
+| + | Consommation 2022 |  | 0 |
+| Total des CP prévus en LFI |  | 0 | 0 |
+| Total des CP consommés |  |  | 0 |
 <!-- /tableau -->
 
 ##### PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -9142,18 +9140,18 @@ PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
 ##### ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
 
-<!-- tableau id=p246-t254 pages=246 -->
+<!-- tableau id=p246-t254 pages=246 lignes="Prévision LFI|Consommation" -->
 ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI Consommation | Autorisations d'engagement › Titre 2 * Dépenses de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total y.c. FdC et AdP | Crédits de paiement › Titre 2 * Dépenses de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total y.c. FdC et AdP |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 – Protection animale |  | 1 000 000 | 1 000 000 |  | 1 000 000 | 1 000 000 |
-|  |  | 375 588 | 375 588 |  | 325 588 | 325 588 |
-| Total des crédits prévus en LFI * | 0 | 1 000 000 | 1 000 000 | 0 | 1 000 000 | 1 000 000 |
-| Ouvertures / annulations y.c. FdC et AdP |  |  |  |  |  |  |
-| Total des crédits ouverts | 0 | 1 000 000 | 1 000 000 | 0 | 1 000 000 | 1 000 000 |
-| Total des crédits consommés | 0 | 375 588 | 375 588 | 0 | 325 588 | 325 588 |
-| Crédits ouverts - crédits consommés |  | \+624 412 | \+624 412 |  | \+674 412 | \+674 412 |
+| Numéro et intitulé de l'action ou de la sous-action |  | Autorisations d'engagement › Titre 2 * Dépenses de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total y.c. FdC et AdP | Crédits de paiement › Titre 2 * Dépenses de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total y.c. FdC et AdP |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Protection animale | Prévision LFI |  | 1 000 000 | 1 000 000 |  | 1 000 000 | 1 000 000 |
+| + | Consommation |  | 375 588 | 375 588 |  | 325 588 | 325 588 |
+| Total des crédits prévus en LFI * |  | 0 | 1 000 000 | 1 000 000 | 0 | 1 000 000 | 1 000 000 |
+| Ouvertures / annulations y.c. FdC et AdP |  |  |  |  |  |  |  |
+| Total des crédits ouverts |  | 0 | 1 000 000 | 1 000 000 | 0 | 1 000 000 | 1 000 000 |
+| Total des crédits consommés |  | 0 | 375 588 | 375 588 | 0 | 325 588 | 325 588 |
+| Crédits ouverts - crédits consommés |  |  | \+624 412 | \+624 412 |  | \+674 412 | \+674 412 |
 
 * hors FdC et AdP pour les montants de la LFI
 <!-- /tableau -->
@@ -9228,13 +9226,13 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 *
 
 #### ACTION 01 – Protection animale
 
-<!-- tableau id=p248-t208 pages=248 -->
+<!-- tableau id=p248-t208 pages=248 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 01 – Protection animale
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 – Protection animale |  | 1 000 000 | 1 000 000 |  | 1 000 000 | 1 000 000 |
-|  |  | 375 588 | 375 588 |  | 325 588 | 325 588 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Protection animale | Prévision LFI y.c. FdC et AdP |  | 1 000 000 | 1 000 000 |  | 1 000 000 | 1 000 000 |
+| + | Réalisation |  | 375 588 | 375 588 |  | 325 588 | 325 588 |
 <!-- /tableau -->
 
 L’amélioration du bien-être animal et la lutte contre la maltraitance sont des attentes sociétales de plus en plus fortes et sont des priorités pour le Gouvernement. Les dispositifs législatifs et réglementaires ont évolué à la suite de l’adoption de la loi du 30 novembre 2021, visant à lutter contre la maltraitance animale et conforter le lien entre les animaux et les hommes. Ces avancées législatives et réglementaires sont également confortées par des moyens importants alloués par le ministère de l’Agriculture et de la Souveraineté Alimentaire via le plan de relance. Dans le cadre de la loi de finances pour 2023, les parlementaires ont adopté un programme doté d’1 M€ permettant aux associations de protection des animaux de toutes espèces de bénéficier de soutiens financiers.

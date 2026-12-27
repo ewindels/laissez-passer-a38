@@ -2612,13 +2612,13 @@ Tableau de financement abrégé (en milliers d’euros)
 
 Avertissement
 
-<!-- tableau id=p079-t385 pages=79 unite="(en milliers d’euros)" -->
+<!-- tableau id=p079-t385 pages=79 unite="(en milliers d’euros)" lignes=Prévision|Consommation -->
 Les dépenses 2013 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
 
-| Destination Prévision Consommation | Personnel | Fonctionnement | Intervention | Investissement | Total |
-| --- | --- | --- | --- | --- | --- |
-|  | 26 | 10 576 |  | 600 | 11 202 |
-|  | 22 | 11 468 |  | 1 201 | 12 691 |
+| Destination |  | Personnel | Fonctionnement | Intervention | Investissement | Total |
+| --- | --- | --- | --- | --- | --- | --- |
+|  | Prévision | 26 | 10 576 |  | 600 | 11 202 |
+| + | Consommation | 22 | 11 468 |  | 1 201 | 12 691 |
 <!-- /tableau -->
 
 Plus de 90 % des dépenses de l’INPS sont destinées au fonctionnement de l’établissement et servent principalement à l’achat de consommables informatiques.

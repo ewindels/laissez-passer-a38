@@ -2637,13 +2637,13 @@ En conséquence, le fonds de roulement est en diminution de 35,6 M€ pour s'ét
 
 Avertissement
 
-<!-- tableau id=p069-t182 pages=69 unite="(en milliers d’euros)" -->
+<!-- tableau id=p069-t182 pages=69 unite="(en milliers d’euros)" lignes=Prévision|Consommation -->
 Les dépenses 2014 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
 
-| Destination Prévision Consommation | Personnel | Fonctionnement | Intervention | Investissement | Total |
-| --- | --- | --- | --- | --- | --- |
-|  | 84 917 | 34 817 | 606 718 | 12 030 | 738 482 |
-|  | 84 744 | 33 845 | 602 510 | 14 442 | 735 541 |
+| Destination |  | Personnel | Fonctionnement | Intervention | Investissement | Total |
+| --- | --- | --- | --- | --- | --- | --- |
+|  | Prévision | 84 917 | 34 817 | 606 718 | 12 030 | 738 482 |
+| + | Consommation | 84 744 | 33 845 | 602 510 | 14 442 | 735 541 |
 <!-- /tableau -->
 
 ### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -2757,13 +2757,13 @@ La réalisation des dépenses de personnel (0,855 M€) est inférieure à la pr
 
 Avertissement
 
-<!-- tableau id=p071-t649 pages=71 unite="(en milliers d’euros)" -->
+<!-- tableau id=p071-t649 pages=71 unite="(en milliers d’euros)" lignes=Prévision|Consommation -->
 Les dépenses 2014 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
 
-| Destination Prévision Consommation | Personnel | Fonctionnement | Intervention | Investissement | Total |
-| --- | --- | --- | --- | --- | --- |
-|  | 862 | 1 490 | 3 540 | 3 | 5 895 |
-|  | 855 | 1 498 | 3 540 | 3 | 5 896 |
+| Destination |  | Personnel | Fonctionnement | Intervention | Investissement | Total |
+| --- | --- | --- | --- | --- | --- | --- |
+|  | Prévision | 862 | 1 490 | 3 540 | 3 | 5 895 |
+| + | Consommation | 855 | 1 498 | 3 540 | 3 | 5 896 |
 <!-- /tableau -->
 
 <!-- p. 72 -->
@@ -2835,13 +2835,13 @@ La capacité d’autofinancement de l’établissement s’élève à 78 834 €
 
 Avertissement
 
-<!-- tableau id=p073-t296 pages=73 unite="(en milliers d’euros)" -->
+<!-- tableau id=p073-t296 pages=73 unite="(en milliers d’euros)" lignes=Prévision|Consommation -->
 Les dépenses 2014 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
 
-| Destination Prévision Consommation | Personnel | Fonctionnement | Intervention | Investissement | Total |
-| --- | --- | --- | --- | --- | --- |
-|  | 140 | 94 |  | 3 | 237 |
-|  | 134 | 55 |  | 1 | 190 |
+| Destination |  | Personnel | Fonctionnement | Intervention | Investissement | Total |
+| --- | --- | --- | --- | --- | --- | --- |
+|  | Prévision | 140 | 94 |  | 3 | 237 |
+| + | Consommation | 134 | 55 |  | 1 | 190 |
 <!-- /tableau -->
 
 ### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -2950,22 +2950,21 @@ La capacité d'autofinancement s'établit à – 3,9 M€. Le fonds de roulement
 
 Avertissement
 
-<!-- tableau id=p076-t174 pages=76 unite="(en milliers d’euros)" -->
+<!-- tableau id=p076-t174 pages=76 unite="(en milliers d’euros)" lignes=Prévision|Consommation -->
 Les dépenses 2014 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
 
-| Destination |  | Personnel | Fonctionnement | Intervention | Investissement | Total | Total |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Prévision Consommation |  |  |  |  |  |  |  |
-|  |  | 48 324 | 21 052 | 4 864 | 2 000 |  | 76 240 |
-| CONSOLIDATION DES EMPLOIS | DE | 47 809 20 649 3 994 L’OPÉRATEUR Réalisation 2013 (1) Prévision 2014 (2) |  |  | 5 562 Réalisation 2014 |  | 78 014 |
-|  |  | ETP | ETPT | ETP ETPT | ETP | ETPT |  |
-| Emplois rémunérés par l'opérateur : |  | 928 |  | 904 954 | 895 | 921 |  |
-| › - sous plafond |  | 890 |  | 865 911 | 862 | 886 |  |
-| › - hors plafond |  | 38 |  | 39 43 | 33 | 35 |  |
-| dont contrats aidés |  | 35 |  | 36 40 | 30 | 32 |  |
-| Autres emplois en fonction dans l’opérateur : |  |  | 15 | 14 |  | 14 |  |
-| › - rémunérés par l'État par d’autres programmes |  |  | 10 | 10 |  | 10 |  |
-| › - rémunérés par d'autres collectivités ou organismes |  |  | 5 | 4 |  | 4 |  |
+| Destination |  |  | Personnel | Fonctionnement | Intervention | Investissement | Total | Total |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  |  |  | 48 324 | 21 052 | 4 864 | 2 000 |  | 76 240 |
+| CONSOLIDATION DES EMPLOIS | DE | Prévision | 47 809 20 649 3 994 L’OPÉRATEUR Réalisation 2013 (1) Prévision 2014 (2) |  |  | 5 562 Réalisation 2014 |  | 78 014 |
+| + |  | Consommation | ETP | ETPT | ETP ETPT | ETP | ETPT |  |
+| Emplois rémunérés par l'opérateur : |  |  | 928 |  | 904 954 | 895 | 921 |  |
+| › - sous plafond |  |  | 890 |  | 865 911 | 862 | 886 |  |
+| › - hors plafond |  |  | 38 |  | 39 43 | 33 | 35 |  |
+| dont contrats aidés |  |  | 35 |  | 36 40 | 30 | 32 |  |
+| Autres emplois en fonction dans l’opérateur : |  |  |  | 15 | 14 |  | 14 |  |
+| › - rémunérés par l'État par d’autres programmes |  |  |  | 10 | 10 |  | 10 |  |
+| › - rémunérés par d'autres collectivités ou organismes |  |  |  | 5 | 4 |  | 4 |  |
 <!-- /tableau -->
 
 (1) La réalisation 2013 reprend la présentation du RAP 2013. (2) La prévision 2014 fait référence aux plafonds des autorisations d'emplois votés en Loi de finances initiale 2014 ou, le cas échéant, en Loi de finances rectificatives 2014.
@@ -4643,13 +4642,13 @@ L’année 2014 se termine avec :
 
 Avertissement
 
-<!-- tableau id=p116-t720 pages=116 unite="(en milliers d’euros)" -->
+<!-- tableau id=p116-t720 pages=116 unite="(en milliers d’euros)" lignes=Prévision|Consommation -->
 Les dépenses 2014 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
 
-| Destination Prévision Consommation | Personnel | Fonctionnement | Intervention | Investissement | Total |
-| --- | --- | --- | --- | --- | --- |
-|  | 473 100 | 301 800 |  | 180 400 | 955 300 |
-|  | 470 740 | 300 960 |  | 96 000 | 867 700 |
+| Destination |  | Personnel | Fonctionnement | Intervention | Investissement | Total |
+| --- | --- | --- | --- | --- | --- | --- |
+|  | Prévision | 473 100 | 301 800 |  | 180 400 | 955 300 |
+| + | Consommation | 470 740 | 300 960 |  | 96 000 | 867 700 |
 <!-- /tableau -->
 
 <!-- p. 117 -->
@@ -7192,13 +7191,13 @@ Un prélèvement sur le fonds de roulement à hauteur de 2 M€ est réalisé, c
 
 Avertissement
 
-<!-- tableau id=p174-t360 pages=174 unite="(en milliers d’euros)" -->
+<!-- tableau id=p174-t360 pages=174 unite="(en milliers d’euros)" lignes=Prévision|Consommation -->
 Les dépenses 2014 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
 
-| Destination Prévision Consommation | Personnel | Fonctionnement | Intervention | Investissement | Total |
-| --- | --- | --- | --- | --- | --- |
-|  | 87 211 | 39 772 |  | 7 900 | 134 883 |
-|  | 85 458 | 37 003 |  | 9 284 | 131 745 |
+| Destination |  | Personnel | Fonctionnement | Intervention | Investissement | Total |
+| --- | --- | --- | --- | --- | --- | --- |
+|  | Prévision | 87 211 | 39 772 |  | 7 900 | 134 883 |
+| + | Consommation | 85 458 | 37 003 |  | 9 284 | 131 745 |
 <!-- /tableau -->
 
 ### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -9072,15 +9071,15 @@ L'écart entre la récapitulation des subventions pour charge de service public 
 
 ### EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS POUR LE PROGRAMME CHEF DE FILE
 
-<!-- tableau id=p219-t503 pages=219 -->
+<!-- tableau id=p219-t503 pages=219 lignes=ETP|ETPT -->
 EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS POUR LE PROGRAMME CHEF DE FILE
 
-| Intitulé de l’opérateur › ETP ETPT | Réalisation 2013 (1) › ETPT rémunérés par ce programme (2) | Réalisation 2013 (1) › ETP / ETPT rémunérés par les opérateurs › sous plafond | Réalisation 2013 (1) › ETP / ETPT rémunérés par les opérateurs › hors plafond | Réalisation 2013 (1) › ETP / ETPT rémunérés par les opérateurs › dont contrats aidés | Prévision 2014 (3) › ETPT rémunérés par ce programme (2) | Prévision 2014 (3) › ETP / ETPT rémunérés par les opérateurs › sous plafond | Prévision 2014 (3) › ETP / ETPT rémunérés par les opérateurs › hors plafond | Prévision 2014 (3) › ETP / ETPT rémunérés par les opérateurs › dont contrats aidés | Réalisation 2014 › ETPT rémunérés par ce programme (2) | Réalisation 2014 › ETP / ETPT rémunérés par les opérateurs › sous plafond | Réalisation 2014 › ETP / ETPT rémunérés par les opérateurs › hors plafond | Réalisation 2014 › ETP / ETPT rémunérés par les opérateurs › dont contrats aidés |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| INFOMA - Institut national de formation des personnels du ministère de l'agriculture |  | 7 |  |  |  | 7 |  |  |  | 7 |  |  |
-|  | 45 |  |  |  | 45 |  |  |  | 38 |  |  |  |
-| Total ETP Total ETPT |  | 7 |  |  |  | 7 |  |  |  | 7 |  |  |
-|  | 45 |  |  |  | 45 |  |  |  | 38 |  |  |  |
+| Intitulé de l’opérateur |  | Réalisation 2013 (1) › ETPT rémunérés par ce programme (2) | Réalisation 2013 (1) › ETP / ETPT rémunérés par les opérateurs › sous plafond | Réalisation 2013 (1) › ETP / ETPT rémunérés par les opérateurs › hors plafond | Réalisation 2013 (1) › ETP / ETPT rémunérés par les opérateurs › dont contrats aidés | Prévision 2014 (3) › ETPT rémunérés par ce programme (2) | Prévision 2014 (3) › ETP / ETPT rémunérés par les opérateurs › sous plafond | Prévision 2014 (3) › ETP / ETPT rémunérés par les opérateurs › hors plafond | Prévision 2014 (3) › ETP / ETPT rémunérés par les opérateurs › dont contrats aidés | Réalisation 2014 › ETPT rémunérés par ce programme (2) | Réalisation 2014 › ETP / ETPT rémunérés par les opérateurs › sous plafond | Réalisation 2014 › ETP / ETPT rémunérés par les opérateurs › hors plafond | Réalisation 2014 › ETP / ETPT rémunérés par les opérateurs › dont contrats aidés |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| INFOMA - Institut national de formation des personnels du ministère de l'agriculture | ETP |  | 7 |  |  |  | 7 |  |  |  | 7 |  |  |
+| + | ETPT | 45 |  |  |  | 45 |  |  |  | 38 |  |  |  |
+| Total ETP Total ETPT | ETP |  | 7 |  |  |  | 7 |  |  |  | 7 |  |  |
+| + | ETPT | 45 |  |  |  | 45 |  |  |  | 38 |  |  |  |
 <!-- /tableau -->
 
 (1) La réalisation 2013 reprend la présentation du RAP 2013. (2) Emplois des opérateurs inclus dans le plafond d'emplois du ministère. (3) La prévision 2014 fait référence aux plafonds votés en Loi de finances initiale 2014 ou, le cas échéant, en Loi de finances rectificative 2014.

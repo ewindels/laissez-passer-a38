@@ -630,28 +630,28 @@ L’Agence France Trésor est chargée de mettre en œuvre les avances ayant fai
 
 ##### AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p023-t263 pages=23 -->
+<!-- tableau id=p023-t263 pages=23 lignes="LFI 2022|PLF 2023" -->
 AUTORISATIONS D'ENGAGEMENT
 
-| Action / Sous-action LFI 2022 PLF 2023 | Titre 7 Dépenses d’opérations financières | FdC et AdP attendus |
-| --- | --- | --- |
-| 01 – Avances au titre du préfinancement des aides communautaires de la politique agricole commune | 10 000 000 000 | 0 |
-|  | 10 000 000 000 | 0 |
-| Totaux | 10 000 000 000 | 0 |
-|  | 10 000 000 000 | 0 |
+| Action / Sous-action |  | Titre 7 Dépenses d’opérations financières | FdC et AdP attendus |
+| --- | --- | --- | --- |
+| 01 – Avances au titre du préfinancement des aides communautaires de la politique agricole commune | LFI 2022 | 10 000 000 000 | 0 |
+| + | PLF 2023 | 10 000 000 000 | 0 |
+| Totaux | LFI 2022 | 10 000 000 000 | 0 |
+| + | PLF 2023 | 10 000 000 000 | 0 |
 <!-- /tableau -->
 
 ##### CRÉDITS DE PAIEMENTS
 
-<!-- tableau id=p023-t398 pages=23 -->
+<!-- tableau id=p023-t398 pages=23 lignes="LFI 2022|PLF 2023" -->
 CRÉDITS DE PAIEMENTS
 
-| Action / Sous-action LFI 2022 PLF 2023 | Titre 7 Dépenses d’opérations financières | FdC et AdP attendus |
-| --- | --- | --- |
-| 01 – Avances au titre du préfinancement des aides communautaires de la politique agricole commune | 10 000 000 000 | 0 |
-|  | 10 000 000 000 | 0 |
-| Totaux | 10 000 000 000 | 0 |
-|  | 10 000 000 000 | 0 |
+| Action / Sous-action |  | Titre 7 Dépenses d’opérations financières | FdC et AdP attendus |
+| --- | --- | --- | --- |
+| 01 – Avances au titre du préfinancement des aides communautaires de la politique agricole commune | LFI 2022 | 10 000 000 000 | 0 |
+| + | PLF 2023 | 10 000 000 000 | 0 |
+| Totaux | LFI 2022 | 10 000 000 000 | 0 |
+| + | PLF 2023 | 10 000 000 000 | 0 |
 <!-- /tableau -->
 
 <!-- p. 24 -->
@@ -823,28 +823,28 @@ L’Agence France Trésor (AFT) est chargée de la mise en œuvre des avances. E
 
 ##### AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p031-t263 pages=31 -->
+<!-- tableau id=p031-t263 pages=31 lignes="LFI 2022|PLF 2023" -->
 AUTORISATIONS D'ENGAGEMENT
 
-| Action / Sous-action LFI 2022 PLF 2023 | Titre 7 Dépenses d’opérations financières | FdC et AdP attendus |
-| --- | --- | --- |
-| 01 – Avances à des organismes distincts de l'État et gérant des services publics | 332 400 000 | 0 |
-|  | 208 800 000 | 0 |
-| Totaux | 332 400 000 | 0 |
-|  | 208 800 000 | 0 |
+| Action / Sous-action |  | Titre 7 Dépenses d’opérations financières | FdC et AdP attendus |
+| --- | --- | --- | --- |
+| 01 – Avances à des organismes distincts de l'État et gérant des services publics | LFI 2022 | 332 400 000 | 0 |
+| + | PLF 2023 | 208 800 000 | 0 |
+| Totaux | LFI 2022 | 332 400 000 | 0 |
+| + | PLF 2023 | 208 800 000 | 0 |
 <!-- /tableau -->
 
 ##### CRÉDITS DE PAIEMENTS
 
-<!-- tableau id=p031-t398 pages=31 -->
+<!-- tableau id=p031-t398 pages=31 lignes="LFI 2022|PLF 2023" -->
 CRÉDITS DE PAIEMENTS
 
-| Action / Sous-action LFI 2022 PLF 2023 | Titre 7 Dépenses d’opérations financières | FdC et AdP attendus |
-| --- | --- | --- |
-| 01 – Avances à des organismes distincts de l'État et gérant des services publics | 349 400 000 | 0 |
-|  | 208 800 000 | 0 |
-| Totaux | 349 400 000 | 0 |
-|  | 208 800 000 | 0 |
+| Action / Sous-action |  | Titre 7 Dépenses d’opérations financières | FdC et AdP attendus |
+| --- | --- | --- | --- |
+| 01 – Avances à des organismes distincts de l'État et gérant des services publics | LFI 2022 | 349 400 000 | 0 |
+| + | PLF 2023 | 208 800 000 | 0 |
+| Totaux | LFI 2022 | 349 400 000 | 0 |
+| + | PLF 2023 | 208 800 000 | 0 |
 <!-- /tableau -->
 
 <!-- p. 32 -->
@@ -1024,28 +1024,28 @@ Le volet performance retrace la conformité de la mise en œuvre aux règles app
 
 ##### AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p039-t263 pages=39 -->
+<!-- tableau id=p039-t263 pages=39 lignes="LFI 2022|PLF 2023" -->
 AUTORISATIONS D'ENGAGEMENT
 
-| Action / Sous-action LFI 2022 PLF 2023 | Titre 7 Dépenses d’opérations financières | FdC et AdP attendus |
-| --- | --- | --- |
-| 01 – Prêts et avances au budget annexe « Contrôle et exploitation aériens » | 707 000 000 | 0 |
-|  | 198 376 994 | 0 |
-| Totaux | 707 000 000 | 0 |
-|  | 198 376 994 | 0 |
+| Action / Sous-action |  | Titre 7 Dépenses d’opérations financières | FdC et AdP attendus |
+| --- | --- | --- | --- |
+| 01 – Prêts et avances au budget annexe « Contrôle et exploitation aériens » | LFI 2022 | 707 000 000 | 0 |
+| + | PLF 2023 | 198 376 994 | 0 |
+| Totaux | LFI 2022 | 707 000 000 | 0 |
+| + | PLF 2023 | 198 376 994 | 0 |
 <!-- /tableau -->
 
 ##### CRÉDITS DE PAIEMENTS
 
-<!-- tableau id=p039-t398 pages=39 -->
+<!-- tableau id=p039-t398 pages=39 lignes="LFI 2022|PLF 2023" -->
 CRÉDITS DE PAIEMENTS
 
-| Action / Sous-action LFI 2022 PLF 2023 | Titre 7 Dépenses d’opérations financières | FdC et AdP attendus |
-| --- | --- | --- |
-| 01 – Prêts et avances au budget annexe « Contrôle et exploitation aériens » | 707 000 000 | 0 |
-|  | 198 376 994 | 0 |
-| Totaux | 707 000 000 | 0 |
-|  | 198 376 994 | 0 |
+| Action / Sous-action |  | Titre 7 Dépenses d’opérations financières | FdC et AdP attendus |
+| --- | --- | --- | --- |
+| 01 – Prêts et avances au budget annexe « Contrôle et exploitation aériens » | LFI 2022 | 707 000 000 | 0 |
+| + | PLF 2023 | 198 376 994 | 0 |
+| Totaux | LFI 2022 | 707 000 000 | 0 |
+| + | PLF 2023 | 198 376 994 | 0 |
 <!-- /tableau -->
 
 <!-- p. 40 -->
@@ -1227,28 +1227,28 @@ L’Agence France Trésor est chargée de mettre en œuvre les avances ayant fai
 
 ##### AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p047-t263 pages=47 -->
+<!-- tableau id=p047-t263 pages=47 lignes="LFI 2022|PLF 2023" -->
 AUTORISATIONS D'ENGAGEMENT
 
-| Action / Sous-action LFI 2022 PLF 2023 | Titre 7 Dépenses d’opérations financières | FdC et AdP attendus |
-| --- | --- | --- |
-| 01 – Avances à l'ONIAM au titre de l'indemnisation des victimes du Benfluorex | 15 000 000 | 0 |
-|  | 15 000 000 | 0 |
-| Totaux | 15 000 000 | 0 |
-|  | 15 000 000 | 0 |
+| Action / Sous-action |  | Titre 7 Dépenses d’opérations financières | FdC et AdP attendus |
+| --- | --- | --- | --- |
+| 01 – Avances à l'ONIAM au titre de l'indemnisation des victimes du Benfluorex | LFI 2022 | 15 000 000 | 0 |
+| + | PLF 2023 | 15 000 000 | 0 |
+| Totaux | LFI 2022 | 15 000 000 | 0 |
+| + | PLF 2023 | 15 000 000 | 0 |
 <!-- /tableau -->
 
 ##### CRÉDITS DE PAIEMENTS
 
-<!-- tableau id=p047-t398 pages=47 -->
+<!-- tableau id=p047-t398 pages=47 lignes="LFI 2022|PLF 2023" -->
 CRÉDITS DE PAIEMENTS
 
-| Action / Sous-action LFI 2022 PLF 2023 | Titre 7 Dépenses d’opérations financières | FdC et AdP attendus |
-| --- | --- | --- |
-| 01 – Avances à l'ONIAM au titre de l'indemnisation des victimes du Benfluorex | 15 000 000 | 0 |
-|  | 15 000 000 | 0 |
-| Totaux | 15 000 000 | 0 |
-|  | 15 000 000 | 0 |
+| Action / Sous-action |  | Titre 7 Dépenses d’opérations financières | FdC et AdP attendus |
+| --- | --- | --- | --- |
+| 01 – Avances à l'ONIAM au titre de l'indemnisation des victimes du Benfluorex | LFI 2022 | 15 000 000 | 0 |
+| + | PLF 2023 | 15 000 000 | 0 |
+| Totaux | LFI 2022 | 15 000 000 | 0 |
+| + | PLF 2023 | 15 000 000 | 0 |
 <!-- /tableau -->
 
 <!-- p. 48 -->
@@ -1424,28 +1424,28 @@ Les prêts font l’objet de décisions du ministre chargé des finances. Chaque
 
 ##### AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p055-t263 pages=55 -->
+<!-- tableau id=p055-t263 pages=55 lignes="LFI 2022|PLF 2023" -->
 AUTORISATIONS D'ENGAGEMENT
 
-| Action / Sous-action LFI 2022 PLF 2023 | Titre 7 Dépenses d’opérations financières | FdC et AdP attendus |
-| --- | --- | --- |
-| 01 – Prêts aux exploitants d'aéroports touchés par la crise de covid-19 au titre des dépenses de sûreté-sécurité | 150 000 000 | 0 |
-|  | 0 | 0 |
-| Totaux | 150 000 000 | 0 |
-|  | 0 | 0 |
+| Action / Sous-action |  | Titre 7 Dépenses d’opérations financières | FdC et AdP attendus |
+| --- | --- | --- | --- |
+| 01 – Prêts aux exploitants d'aéroports touchés par la crise de covid-19 au titre des dépenses de sûreté-sécurité | LFI 2022 | 150 000 000 | 0 |
+| + | PLF 2023 | 0 | 0 |
+| Totaux | LFI 2022 | 150 000 000 | 0 |
+| + | PLF 2023 | 0 | 0 |
 <!-- /tableau -->
 
 ##### CRÉDITS DE PAIEMENTS
 
-<!-- tableau id=p055-t398 pages=55 -->
+<!-- tableau id=p055-t398 pages=55 lignes="LFI 2022|PLF 2023" -->
 CRÉDITS DE PAIEMENTS
 
-| Action / Sous-action LFI 2022 PLF 2023 | Titre 7 Dépenses d’opérations financières | FdC et AdP attendus |
-| --- | --- | --- |
-| 01 – Prêts aux exploitants d'aéroports touchés par la crise de covid-19 au titre des dépenses de sûreté-sécurité | 150 000 000 | 0 |
-|  | 0 | 0 |
-| Totaux | 150 000 000 | 0 |
-|  | 0 | 0 |
+| Action / Sous-action |  | Titre 7 Dépenses d’opérations financières | FdC et AdP attendus |
+| --- | --- | --- | --- |
+| 01 – Prêts aux exploitants d'aéroports touchés par la crise de covid-19 au titre des dépenses de sûreté-sécurité | LFI 2022 | 150 000 000 | 0 |
+| + | PLF 2023 | 0 | 0 |
+| Totaux | LFI 2022 | 150 000 000 | 0 |
+| + | PLF 2023 | 0 | 0 |
 <!-- /tableau -->
 
 <!-- p. 56 -->
@@ -1607,24 +1607,24 @@ Chaque décision détermine le bénéficiaire, le taux du prêt, sa durée maxim
 
 ##### AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p064-t263 pages=64 -->
+<!-- tableau id=p064-t263 pages=64 lignes="LFI 2022|PLF 2023" -->
 AUTORISATIONS D'ENGAGEMENT
 
-| Action / Sous-action LFI 2022 PLF 2023 | FdC et AdP attendus |
-| --- | --- |
-| Totaux | 0 |
-|  | 0 |
+| Action / Sous-action |  | FdC et AdP attendus |
+| --- | --- | --- |
+| Totaux | LFI 2022 | 0 |
+| + | PLF 2023 | 0 |
 <!-- /tableau -->
 
 ##### CRÉDITS DE PAIEMENTS
 
-<!-- tableau id=p064-t376 pages=64 -->
+<!-- tableau id=p064-t376 pages=64 lignes="LFI 2022|PLF 2023" -->
 CRÉDITS DE PAIEMENTS
 
-| Action / Sous-action LFI 2022 PLF 2023 | FdC et AdP attendus |
-| --- | --- |
-| Totaux | 0 |
-|  | 0 |
+| Action / Sous-action |  | FdC et AdP attendus |
+| --- | --- | --- |
+| Totaux | LFI 2022 | 0 |
+| + | PLF 2023 | 0 |
 <!-- /tableau -->
 
 <!-- p. 65 -->
@@ -1832,24 +1832,24 @@ Seules 12 AOM ont activé la clause de retour à meilleure fortune au 1er septem
 
 ##### AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p073-t263 pages=73 -->
+<!-- tableau id=p073-t263 pages=73 lignes="LFI 2022|PLF 2023" -->
 AUTORISATIONS D'ENGAGEMENT
 
-| Action / Sous-action LFI 2022 PLF 2023 | FdC et AdP attendus |
-| --- | --- |
-| Totaux | 0 |
-|  | 0 |
+| Action / Sous-action |  | FdC et AdP attendus |
+| --- | --- | --- |
+| Totaux | LFI 2022 | 0 |
+| + | PLF 2023 | 0 |
 <!-- /tableau -->
 
 ##### CRÉDITS DE PAIEMENTS
 
-<!-- tableau id=p073-t376 pages=73 -->
+<!-- tableau id=p073-t376 pages=73 lignes="LFI 2022|PLF 2023" -->
 CRÉDITS DE PAIEMENTS
 
-| Action / Sous-action LFI 2022 PLF 2023 | FdC et AdP attendus |
-| --- | --- |
-| Totaux | 0 |
-|  | 0 |
+| Action / Sous-action |  | FdC et AdP attendus |
+| --- | --- | --- |
+| Totaux | LFI 2022 | 0 |
+| + | PLF 2023 | 0 |
 <!-- /tableau -->
 
 <!-- p. 74 -->
@@ -2003,28 +2003,28 @@ Chaque décision détermine le bénéficiaire, le taux du prêt, sa durée maxim
 
 ##### AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p081-t263 pages=81 -->
+<!-- tableau id=p081-t263 pages=81 lignes="LFI 2022|PLF 2023" -->
 AUTORISATIONS D'ENGAGEMENT
 
-| Action / Sous-action LFI 2022 PLF 2023 | Titre 7 Dépenses d’opérations financières | FdC et AdP attendus |
-| --- | --- | --- |
-| 01 – Prêts destinés au financement des infrastructures de transports collectifs du quotidien de la métropole d’Aix-Marseille-Provence | 744 000 000 | 0 |
-|  | 0 | 0 |
-| Totaux | 744 000 000 | 0 |
-|  | 0 | 0 |
+| Action / Sous-action |  | Titre 7 Dépenses d’opérations financières | FdC et AdP attendus |
+| --- | --- | --- | --- |
+| 01 – Prêts destinés au financement des infrastructures de transports collectifs du quotidien de la métropole d’Aix-Marseille-Provence | LFI 2022 | 744 000 000 | 0 |
+| + | PLF 2023 | 0 | 0 |
+| Totaux | LFI 2022 | 744 000 000 | 0 |
+| + | PLF 2023 | 0 | 0 |
 <!-- /tableau -->
 
 ##### CRÉDITS DE PAIEMENTS
 
-<!-- tableau id=p081-t398 pages=81 -->
+<!-- tableau id=p081-t398 pages=81 lignes="LFI 2022|PLF 2023" -->
 CRÉDITS DE PAIEMENTS
 
-| Action / Sous-action LFI 2022 PLF 2023 | Titre 7 Dépenses d’opérations financières | FdC et AdP attendus |
-| --- | --- | --- |
-| 01 – Prêts destinés au financement des infrastructures de transports collectifs du quotidien de la métropole d’Aix-Marseille-Provence | 100 000 000 | 0 |
-|  | 100 000 000 | 0 |
-| Totaux | 100 000 000 | 0 |
-|  | 100 000 000 | 0 |
+| Action / Sous-action |  | Titre 7 Dépenses d’opérations financières | FdC et AdP attendus |
+| --- | --- | --- | --- |
+| 01 – Prêts destinés au financement des infrastructures de transports collectifs du quotidien de la métropole d’Aix-Marseille-Provence | LFI 2022 | 100 000 000 | 0 |
+| + | PLF 2023 | 100 000 000 | 0 |
+| Totaux | LFI 2022 | 100 000 000 | 0 |
+| + | PLF 2023 | 100 000 000 | 0 |
 <!-- /tableau -->
 
 <!-- p. 82 -->
@@ -2202,28 +2202,28 @@ L’Agence France Trésor (AFT) est chargée de la mise en œuvre de ces prêts.
 
 ##### AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p089-t263 pages=89 -->
+<!-- tableau id=p089-t263 pages=89 lignes="LFI 2022|PLF 2023" -->
 AUTORISATIONS D'ENGAGEMENT
 
-| Action / Sous-action LFI 2022 PLF 2023 | Titre 7 Dépenses d’opérations financières | FdC et AdP attendus |
-| --- | --- | --- |
-| 01 – Prêts au titre du financement des aides européennes versées à FranceAgriMer | 0 | 0 |
-|  | 100 000 000 | 0 |
-| Totaux | 0 | 0 |
-|  | 100 000 000 | 0 |
+| Action / Sous-action |  | Titre 7 Dépenses d’opérations financières | FdC et AdP attendus |
+| --- | --- | --- | --- |
+| 01 – Prêts au titre du financement des aides européennes versées à FranceAgriMer | LFI 2022 | 0 | 0 |
+| + | PLF 2023 | 100 000 000 | 0 |
+| Totaux | LFI 2022 | 0 | 0 |
+| + | PLF 2023 | 100 000 000 | 0 |
 <!-- /tableau -->
 
 ##### CRÉDITS DE PAIEMENTS
 
-<!-- tableau id=p089-t398 pages=89 -->
+<!-- tableau id=p089-t398 pages=89 lignes="LFI 2022|PLF 2023" -->
 CRÉDITS DE PAIEMENTS
 
-| Action / Sous-action LFI 2022 PLF 2023 | Titre 7 Dépenses d’opérations financières | FdC et AdP attendus |
-| --- | --- | --- |
-| 01 – Prêts au titre du financement des aides européennes versées à FranceAgriMer | 0 | 0 |
-|  | 100 000 000 | 0 |
-| Totaux | 0 | 0 |
-|  | 100 000 000 | 0 |
+| Action / Sous-action |  | Titre 7 Dépenses d’opérations financières | FdC et AdP attendus |
+| --- | --- | --- | --- |
+| 01 – Prêts au titre du financement des aides européennes versées à FranceAgriMer | LFI 2022 | 0 | 0 |
+| + | PLF 2023 | 100 000 000 | 0 |
+| Totaux | LFI 2022 | 0 | 0 |
+| + | PLF 2023 | 100 000 000 | 0 |
 <!-- /tableau -->
 
 <!-- p. 90 -->

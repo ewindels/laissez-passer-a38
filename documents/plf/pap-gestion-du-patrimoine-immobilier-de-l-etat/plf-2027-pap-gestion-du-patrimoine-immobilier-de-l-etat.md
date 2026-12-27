@@ -396,13 +396,13 @@ PRESENTATION DES CREDITS PAR TITRE POUR 2026, 2027, 2028 ET 2029
 
 ##### PRESENTATION DES CREDITS PAR TITRE ET CATEGORIE POUR 2026 ET 2027
 
-<!-- tableau id=p022-t474 pages=22 -->
+<!-- tableau id=p022-t474 pages=22 lignes="LFI 2026|PLF 2027" -->
 PRESENTATION DES CREDITS PAR TITRE ET CATEGORIE POUR 2026 ET 2027
 
-| Titre / Catégorie LFI 2026 PLF 2027 | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
-| --- | --- | --- | --- | --- |
-| Totaux | 0 | 0 | 0 | 0 |
-|  | 0 | 0 | 0 | 0 |
+| Titre / Catégorie |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- |
+| Totaux | LFI 2026 | 0 | 0 | 0 | 0 |
+| + | PLF 2027 | 0 | 0 | 0 | 0 |
 <!-- /tableau -->
 
 <!-- p. 23 -->

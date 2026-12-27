@@ -2097,13 +2097,13 @@ L’exposition universelle de Dubaï sur le thème « Connecter les Esprits, Co
 
 #### ACTION 08 – Expertise, conseil et inspection
 
-<!-- tableau id=p064-t612 pages=64 -->
+<!-- tableau id=p064-t612 pages=64 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 08 – Expertise, conseil et inspection
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 08 – Expertise, conseil et inspection | 16 562 046 | 89 409 | 16 651 455 | 16 562 046 | 89 409 | 16 651 455 |
-|  | 14 751 453 |  | 14 751 453 | 14 751 453 |  | 14 751 453 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 08 – Expertise, conseil et inspection | Prévision LFI y.c. FdC et AdP | 16 562 046 | 89 409 | 16 651 455 | 16 562 046 | 89 409 | 16 651 455 |
+| + | Réalisation | 14 751 453 |  | 14 751 453 | 14 751 453 |  | 14 751 453 |
 <!-- /tableau -->
 
 Les crédits ouverts en LFI 2022 au titre du fonctionnement courant s’élevaient à 89  409 €. Ces ressources ont été diminuées de 40 000 €, en raison du transfert à l’Autorité de régulation des communications électroniques, des postes et de la distribution de la presse (ARCEP) de la contribution du Conseil général de l’économie (CGE) au financement de l’étude « baromètre du numérique ».
@@ -2328,13 +2328,13 @@ La dépense estimée à 0,43 M€ en AE et en CP a été légèrement dépassé
 
 #### ACTION 23 – Industrie et services
 
-<!-- tableau id=p069-t276 pages=69 -->
+<!-- tableau id=p069-t276 pages=69 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 23 – Industrie et services
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 23 – Industrie et services | 110 567 040 | 526 880 558 | 637 447 598 | 110 567 040 | 529 151 759 | 639 718 799 |
-|  | 107 188 645 | 635 029 535 | 742 218 180 | 107 188 645 | 491 016 924 | 598 205 568 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 23 – Industrie et services | Prévision LFI y.c. FdC et AdP | 110 567 040 | 526 880 558 | 637 447 598 | 110 567 040 | 529 151 759 | 639 718 799 |
+| + | Réalisation | 107 188 645 | 635 029 535 | 742 218 180 | 107 188 645 | 491 016 924 | 598 205 568 |
 <!-- /tableau -->
 
 L’exécution est ainsi de 625 270 601 € en AE et 481 257 990 € en CP pour l’action 23.
@@ -2802,14 +2802,14 @@ EMPLOIS EN FONCTION AU SEIN DES OPÉRATEURS DE L'ÉTAT
 
 ##### EMPLOIS EN FONCTION AU SEIN DES OPÉRATEURS DE L’ÉTAT
 
-<!-- tableau id=p080-t164 pages=80 -->
+<!-- tableau id=p080-t164 pages=80 lignes="Réalisation 2021|Prévision 2022|Réalisation 2022" -->
 EMPLOIS EN FONCTION AU SEIN DES OPÉRATEURS DE L’ÉTAT
 
-| Opérateur Réalisation 2021 Prévision 2022 Réalisation 2022 | ETPT rémunérés par ce programme ou d’autres programmes | ETPT rémunérés par les opérateurs › sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés par d’autres collectivités |
-| --- | --- | --- | --- | --- | --- | --- |
-| Business France | 0 | 1 478 | 72 | 0 | 72 | 0 |
-|  | 0 | 1 443 | 74 | 0 | 74 | 0 |
-|  | 0 | 1 426 | 72 | 0 | 72 | 0 |
+| Opérateur |  | ETPT rémunérés par ce programme ou d’autres programmes | ETPT rémunérés par les opérateurs › sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés par d’autres collectivités |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Business France | Réalisation 2021 | 0 | 1 478 | 72 | 0 | 72 | 0 |
+| + | Prévision 2022 | 0 | 1 443 | 74 | 0 | 74 | 0 |
+| + | Réalisation 2022 | 0 | 1 426 | 72 | 0 | 72 | 0 |
 <!-- /tableau -->
 
 ##### SCHÉMA D’EMPLOIS ET PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DE L'ÉTAT
@@ -3870,30 +3870,30 @@ La dynamique soutenue de raccordements en zone d’initiative publique est amen�
 
 ##### 2021 / AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p106-t189 pages=106 -->
+<!-- tableau id=p106-t189 pages=106 lignes="Prévision LFI 2021|Consommation 2021" -->
 2021 / AUTORISATIONS D'ENGAGEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2021 Consommation 2021 | Titre 6 Dépenses d’intervention | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
-| --- | --- | --- | --- |
-| 01 – Réseaux d'initiative publique 250 000 |  | 250 000 | 250 000 0 |
-| 02 – Autres projets concourant à la mise en œuvre du plan France très haut débit |  | 0 | 0 |
-|  |  |  | 0 |
-| Total des AE prévues en LFI 250 000 |  | 250 000 | 250 000 |
-| Total des AE consommées 0 |  |  | 0 |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 6 Dépenses d’intervention | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
+| --- | --- | --- | --- | --- |
+| 01 – Réseaux d'initiative publique 250 000 |  |  | 250 000 | 250 000 0 |
+| 02 – Autres projets concourant à la mise en œuvre du plan France très haut débit | Prévision LFI 2021 |  | 0 | 0 |
+| + | Consommation 2021 |  |  | 0 |
+| Total des AE prévues en LFI 250 000 |  |  | 250 000 | 250 000 |
+| Total des AE consommées 0 |  |  |  | 0 |
 <!-- /tableau -->
 
 ##### 2021 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p106-t358 pages=106 -->
+<!-- tableau id=p106-t358 pages=106 lignes="Prévision LFI 2021|Consommation 2021" -->
 2021 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2021 Consommation 2021 | Titre 6 Dépenses d’intervention | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
-| --- | --- | --- | --- |
-| 01 – Réseaux d'initiative publique 609 334 823 435 500 000 |  | 609 334 823 | 609 334 823 435 500 000 |
-| 02 – Autres projets concourant à la mise en œuvre du plan France très haut débit |  | 0 | 0 |
-|  |  |  | 0 |
-| Total des CP prévus en LFI 609 334 823 |  | 609 334 823 | 609 334 823 |
-| Total des CP consommés 435 500 000 |  |  | 435 500 000 |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 6 Dépenses d’intervention | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
+| --- | --- | --- | --- | --- |
+| 01 – Réseaux d'initiative publique 609 334 823 435 500 000 |  |  | 609 334 823 | 609 334 823 435 500 000 |
+| 02 – Autres projets concourant à la mise en œuvre du plan France très haut débit | Prévision LFI 2021 |  | 0 | 0 |
+| + | Consommation 2021 |  |  | 0 |
+| Total des CP prévus en LFI 609 334 823 |  |  | 609 334 823 | 609 334 823 |
+| Total des CP consommés 435 500 000 |  |  |  | 435 500 000 |
 <!-- /tableau -->
 
 ##### PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -4122,22 +4122,22 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 *
 
 #### ACTION 01 – Réseaux d'initiative publique
 
-<!-- tableau id=p112-t213 pages=112 -->
+<!-- tableau id=p112-t213 pages=112 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 01 – Réseaux d'initiative publique
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 – Réseaux d'initiative publique |  |  | 0 |  | 600 000 000 | 600 000 000 |
-|  |  | 106 192 871 | 106 192 871 |  | 417 515 689 | 417 515 689 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Réseaux d'initiative publique | Prévision LFI y.c. FdC et AdP |  |  | 0 |  | 600 000 000 | 600 000 000 |
+| + | Réalisation |  | 106 192 871 | 106 192 871 |  | 417 515 689 | 417 515 689 |
 <!-- /tableau -->
 
 En raison d’une erreur d’imputation lors de l’engagement de l’appel de fonds lié à l’action 2 « Autres projets concourant à la mise en œuvre du plan France très haut débit », les consommations ont été imputées à tort sur l’action 1. Le tableau suivant reprend la consommation de l’action 1 corrigée de l’erreur d’imputation :
 
-<!-- tableau id=p112-t353 pages=112 -->
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d’engagement › Titre 2 | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 – Réseaux d’initiative publique |  |  |  |  | 600 000 000 | 600 000 000 |
-|  |  | 88 677 182 | 88 677 182 |  | 400 000 000 | 400 000 000 |
+<!-- tableau id=p112-t353 pages=112 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
+| Action / Sous-action |  | Autorisations d’engagement › Titre 2 | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Réseaux d’initiative publique | Prévision LFI y.c. FdC et AdP |  |  |  |  | 600 000 000 | 600 000 000 |
+| + | Réalisation |  | 88 677 182 | 88 677 182 |  | 400 000 000 | 400 000 000 |
 <!-- /tableau -->
 
 Les crédits ouverts en LFI pour 2022 s’élèvent à 600 M€ en CP pour l’action 1 dédiée aux Réseaux d’initiative publique. Ces crédits ont été minorés de la réserve de précaution ainsi que du solde laissé sans emploi et annulé en deuxième loi de finances rectificative du 1er décembre 2022.
@@ -5396,13 +5396,13 @@ Les transferts aux autres collectivités concernent des subventions à des organ
 
 #### ACTION 06 – Action régionale
 
-<!-- tableau id=p142-t178 pages=142 -->
+<!-- tableau id=p142-t178 pages=142 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 06 – Action régionale
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 06 – Action régionale | 48 349 085 | 960 321 | 49 309 406 | 48 349 085 | 960 018 | 49 309 103 |
-|  | 44 356 101 | 1 170 824 | 45 526 925 | 44 356 101 | 1 212 533 | 45 568 634 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 06 – Action régionale | Prévision LFI y.c. FdC et AdP | 48 349 085 | 960 321 | 49 309 406 | 48 349 085 | 960 018 | 49 309 103 |
+| + | Réalisation | 44 356 101 | 1 170 824 | 45 526 925 | 44 356 101 | 1 212 533 | 45 568 634 |
 <!-- /tableau -->
 
 L’action n° 06 « Action régionale » comprend deux types d’activités, dont le bon exercice nécessite une proximité géographique avec les bénéficiaires que sont les décideurs régionaux et locaux dans les régions, départements et territoires :

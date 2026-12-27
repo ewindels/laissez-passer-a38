@@ -17867,28 +17867,28 @@ Le responsable du programme est le directeur général du Trésor, à laquelle e
 
 ##### AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p481-t263 pages=481 -->
+<!-- tableau id=p481-t263 pages=481 lignes="LFI 2022|PLF 2023" -->
 AUTORISATIONS D'ENGAGEMENT
 
-| Action / Sous-action LFI 2022 PLF 2023 | Titre 4 Charges de la dette de l’État | FdC et AdP attendus |
-| --- | --- | --- |
-| 01 – Charge de la dette de SNCF Réseau reprise par l'État | 836 000 100 | 0 |
-|  | 900 000 000 | 0 |
-| Totaux | 836 000 100 | 0 |
-|  | 900 000 000 | 0 |
+| Action / Sous-action |  | Titre 4 Charges de la dette de l’État | FdC et AdP attendus |
+| --- | --- | --- | --- |
+| 01 – Charge de la dette de SNCF Réseau reprise par l'État | LFI 2022 | 836 000 100 | 0 |
+| + | PLF 2023 | 900 000 000 | 0 |
+| Totaux | LFI 2022 | 836 000 100 | 0 |
+| + | PLF 2023 | 900 000 000 | 0 |
 <!-- /tableau -->
 
 ##### CRÉDITS DE PAIEMENTS
 
-<!-- tableau id=p481-t398 pages=481 -->
+<!-- tableau id=p481-t398 pages=481 lignes="LFI 2022|PLF 2023" -->
 CRÉDITS DE PAIEMENTS
 
-| Action / Sous-action LFI 2022 PLF 2023 | Titre 4 Charges de la dette de l’État | FdC et AdP attendus |
-| --- | --- | --- |
-| 01 – Charge de la dette de SNCF Réseau reprise par l'État | 836 000 100 | 0 |
-|  | 900 000 000 | 0 |
-| Totaux | 836 000 100 | 0 |
-|  | 900 000 000 | 0 |
+| Action / Sous-action |  | Titre 4 Charges de la dette de l’État | FdC et AdP attendus |
+| --- | --- | --- | --- |
+| 01 – Charge de la dette de SNCF Réseau reprise par l'État | LFI 2022 | 836 000 100 | 0 |
+| + | PLF 2023 | 900 000 000 | 0 |
+| Totaux | LFI 2022 | 836 000 100 | 0 |
+| + | PLF 2023 | 900 000 000 | 0 |
 <!-- /tableau -->
 
 <!-- p. 482 -->

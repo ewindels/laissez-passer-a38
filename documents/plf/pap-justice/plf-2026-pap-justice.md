@@ -10071,30 +10071,28 @@ Le Conseil devra proposer a minima la nomination de cinq postes de présidents d
 
 ##### AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p274-t251 pages=274 -->
+<!-- tableau id=p274-t251 pages=274 lignes="LFI 2025|PLF 2026" -->
 AUTORISATIONS D'ENGAGEMENT
 
-| Action / Sous-action › LFI 2025 | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Total | FdC et AdP attendus |
-| --- | --- | --- | --- | --- |
-| PLF 2026 |  |  |  |  |
-| 01 – Conseil supérieur de la magistrature | 3 632 164 | 1 562 523 | 5 194 687 | 0 |
-|  | 3 978 491 | 1 520 051 | 5 498 542 | 0 |
-| Totaux | 3 632 164 | 1 562 523 | 5 194 687 | 0 |
-|  | 3 978 491 | 1 520 051 | 5 498 542 | 0 |
+| Action / Sous-action |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Total | FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- |
+| 01 – Conseil supérieur de la magistrature | LFI 2025 | 3 632 164 | 1 562 523 | 5 194 687 | 0 |
+| + | PLF 2026 | 3 978 491 | 1 520 051 | 5 498 542 | 0 |
+| Totaux | LFI 2025 | 3 632 164 | 1 562 523 | 5 194 687 | 0 |
+| + | PLF 2026 | 3 978 491 | 1 520 051 | 5 498 542 | 0 |
 <!-- /tableau -->
 
 ##### CRÉDITS DE PAIEMENTS
 
-<!-- tableau id=p274-t374 pages=274 -->
+<!-- tableau id=p274-t374 pages=274 lignes="LFI 2025|PLF 2026" -->
 CRÉDITS DE PAIEMENTS
 
-| Action / Sous-action › LFI 2025 | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Total | FdC et AdP attendus |
-| --- | --- | --- | --- | --- |
-| PLF 2026 |  |  |  |  |
-| 01 – Conseil supérieur de la magistrature | 3 632 164 | 2 645 316 | 6 277 480 | 0 |
-|  | 3 978 491 | 2 510 656 | 6 489 147 | 0 |
-| Totaux | 3 632 164 | 2 645 316 | 6 277 480 | 0 |
-|  | 3 978 491 | 2 510 656 | 6 489 147 | 0 |
+| Action / Sous-action |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Total | FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- |
+| 01 – Conseil supérieur de la magistrature | LFI 2025 | 3 632 164 | 2 645 316 | 6 277 480 | 0 |
+| + | PLF 2026 | 3 978 491 | 2 510 656 | 6 489 147 | 0 |
+| Totaux | LFI 2025 | 3 632 164 | 2 645 316 | 6 277 480 | 0 |
+| + | PLF 2026 | 3 978 491 | 2 510 656 | 6 489 147 | 0 |
 <!-- /tableau -->
 
 <!-- p. 275 -->

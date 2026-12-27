@@ -618,28 +618,28 @@ L’Agence France Trésor est chargée de mettre en œuvre les avances ayant fai
 
 ##### AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p023-t224 pages=23 -->
+<!-- tableau id=p023-t224 pages=23 lignes="LFI 2024|PLF 2025" -->
 AUTORISATIONS D'ENGAGEMENT
 
-| Action / Sous-action LFI 2024 PLF 2025 | Titre 7 Dépenses d’opérations financières | FdC et AdP attendus |
-| --- | --- | --- |
-| 01 – Avances au titre du préfinancement des aides communautaires de la politique agricole commune | 10 000 000 000 | 0 |
-|  | 10 000 000 000 | 0 |
-| Totaux | 10 000 000 000 | 0 |
-|  | 10 000 000 000 | 0 |
+| Action / Sous-action |  | Titre 7 Dépenses d’opérations financières | FdC et AdP attendus |
+| --- | --- | --- | --- |
+| 01 – Avances au titre du préfinancement des aides communautaires de la politique agricole commune | LFI 2024 | 10 000 000 000 | 0 |
+| + | PLF 2025 | 10 000 000 000 | 0 |
+| Totaux | LFI 2024 | 10 000 000 000 | 0 |
+| + | PLF 2025 | 10 000 000 000 | 0 |
 <!-- /tableau -->
 
 ##### CREDITS DE PAIEMENTS
 
-<!-- tableau id=p023-t355 pages=23 -->
+<!-- tableau id=p023-t355 pages=23 lignes="LFI 2024|PLF 2025" -->
 CREDITS DE PAIEMENTS
 
-| Action / Sous-action LFI 2024 PLF 2025 | Titre 7 Dépenses d’opérations financières | FdC et AdP attendus |
-| --- | --- | --- |
-| 01 – Avances au titre du préfinancement des aides communautaires de la politique agricole commune | 10 000 000 000 | 0 |
-|  | 10 000 000 000 | 0 |
-| Totaux | 10 000 000 000 | 0 |
-|  | 10 000 000 000 | 0 |
+| Action / Sous-action |  | Titre 7 Dépenses d’opérations financières | FdC et AdP attendus |
+| --- | --- | --- | --- |
+| 01 – Avances au titre du préfinancement des aides communautaires de la politique agricole commune | LFI 2024 | 10 000 000 000 | 0 |
+| + | PLF 2025 | 10 000 000 000 | 0 |
+| Totaux | LFI 2024 | 10 000 000 000 | 0 |
+| + | PLF 2025 | 10 000 000 000 | 0 |
 <!-- /tableau -->
 
 ##### PRESENTATION DES CREDITS PAR TITRE POUR 2024, 2025, 2026 ET 2027
@@ -787,28 +787,28 @@ L’Agence France Trésor (AFT) est chargée de la mise en œuvre des avances. E
 
 ##### AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p031-t266 pages=31 -->
+<!-- tableau id=p031-t266 pages=31 lignes="LFI 2024|PLF 2025" -->
 AUTORISATIONS D'ENGAGEMENT
 
-| Action / Sous-action LFI 2024 PLF 2025 | Titre 7 Dépenses d’opérations financières | FdC et AdP attendus |
-| --- | --- | --- |
-| 01 – Avances à des organismes distincts de l'État et gérant des services publics | 210 000 000 | 0 |
-|  | 260 000 000 | 0 |
-| Totaux | 210 000 000 | 0 |
-|  | 260 000 000 | 0 |
+| Action / Sous-action |  | Titre 7 Dépenses d’opérations financières | FdC et AdP attendus |
+| --- | --- | --- | --- |
+| 01 – Avances à des organismes distincts de l'État et gérant des services publics | LFI 2024 | 210 000 000 | 0 |
+| + | PLF 2025 | 260 000 000 | 0 |
+| Totaux | LFI 2024 | 210 000 000 | 0 |
+| + | PLF 2025 | 260 000 000 | 0 |
 <!-- /tableau -->
 
 ##### CREDITS DE PAIEMENTS
 
-<!-- tableau id=p031-t398 pages=31 -->
+<!-- tableau id=p031-t398 pages=31 lignes="LFI 2024|PLF 2025" -->
 CREDITS DE PAIEMENTS
 
-| Action / Sous-action LFI 2024 PLF 2025 | Titre 7 Dépenses d’opérations financières | FdC et AdP attendus |
-| --- | --- | --- |
-| 01 – Avances à des organismes distincts de l'État et gérant des services publics | 210 000 000 | 0 |
-|  | 260 000 000 | 0 |
-| Totaux | 210 000 000 | 0 |
-|  | 260 000 000 | 0 |
+| Action / Sous-action |  | Titre 7 Dépenses d’opérations financières | FdC et AdP attendus |
+| --- | --- | --- | --- |
+| 01 – Avances à des organismes distincts de l'État et gérant des services publics | LFI 2024 | 210 000 000 | 0 |
+| + | PLF 2025 | 260 000 000 | 0 |
+| Totaux | LFI 2024 | 210 000 000 | 0 |
+| + | PLF 2025 | 260 000 000 | 0 |
 <!-- /tableau -->
 
 ##### PRESENTATION DES CREDITS PAR TITRE POUR 2024, 2025, 2026 ET 2027
@@ -980,28 +980,28 @@ L’Agence France Trésor est chargée de mettre en œuvre les prêts et les ava
 
 ##### AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p039-t266 pages=39 -->
+<!-- tableau id=p039-t266 pages=39 lignes="LFI 2024|PLF 2025" -->
 AUTORISATIONS D'ENGAGEMENT
 
-| Action / Sous-action LFI 2024 PLF 2025 | Titre 7 Dépenses d’opérations financières | FdC et AdP attendus |
-| --- | --- | --- |
-| 01 – Prêts et avances au budget annexe « Contrôle et exploitation aériens » | 238 217 124 | 0 |
-|  | 73 164 171 | 0 |
-| Totaux | 238 217 124 | 0 |
-|  | 73 164 171 | 0 |
+| Action / Sous-action |  | Titre 7 Dépenses d’opérations financières | FdC et AdP attendus |
+| --- | --- | --- | --- |
+| 01 – Prêts et avances au budget annexe « Contrôle et exploitation aériens » | LFI 2024 | 238 217 124 | 0 |
+| + | PLF 2025 | 73 164 171 | 0 |
+| Totaux | LFI 2024 | 238 217 124 | 0 |
+| + | PLF 2025 | 73 164 171 | 0 |
 <!-- /tableau -->
 
 ##### CREDITS DE PAIEMENTS
 
-<!-- tableau id=p039-t398 pages=39 -->
+<!-- tableau id=p039-t398 pages=39 lignes="LFI 2024|PLF 2025" -->
 CREDITS DE PAIEMENTS
 
-| Action / Sous-action LFI 2024 PLF 2025 | Titre 7 Dépenses d’opérations financières | FdC et AdP attendus |
-| --- | --- | --- |
-| 01 – Prêts et avances au budget annexe « Contrôle et exploitation aériens » | 238 217 124 | 0 |
-|  | 73 164 171 | 0 |
-| Totaux | 238 217 124 | 0 |
-|  | 73 164 171 | 0 |
+| Action / Sous-action |  | Titre 7 Dépenses d’opérations financières | FdC et AdP attendus |
+| --- | --- | --- | --- |
+| 01 – Prêts et avances au budget annexe « Contrôle et exploitation aériens » | LFI 2024 | 238 217 124 | 0 |
+| + | PLF 2025 | 73 164 171 | 0 |
+| Totaux | LFI 2024 | 238 217 124 | 0 |
+| + | PLF 2025 | 73 164 171 | 0 |
 <!-- /tableau -->
 
 ##### PRESENTATION DES CREDITS PAR TITRE POUR 2024, 2025, 2026 ET 2027
@@ -1161,28 +1161,28 @@ L’Agence France Trésor est chargée de mettre en œuvre les avances ayant fai
 
 ##### AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p047-t266 pages=47 -->
+<!-- tableau id=p047-t266 pages=47 lignes="LFI 2024|PLF 2025" -->
 AUTORISATIONS D'ENGAGEMENT
 
-| Action / Sous-action LFI 2024 PLF 2025 | Titre 7 Dépenses d’opérations financières | FdC et AdP attendus |
-| --- | --- | --- |
-| 01 – Avances à l'ONIAM au titre de l'indemnisation des victimes du Benfluorex | 15 000 000 | 0 |
-|  | 15 000 000 | 0 |
-| Totaux | 15 000 000 | 0 |
-|  | 15 000 000 | 0 |
+| Action / Sous-action |  | Titre 7 Dépenses d’opérations financières | FdC et AdP attendus |
+| --- | --- | --- | --- |
+| 01 – Avances à l'ONIAM au titre de l'indemnisation des victimes du Benfluorex | LFI 2024 | 15 000 000 | 0 |
+| + | PLF 2025 | 15 000 000 | 0 |
+| Totaux | LFI 2024 | 15 000 000 | 0 |
+| + | PLF 2025 | 15 000 000 | 0 |
 <!-- /tableau -->
 
 ##### CREDITS DE PAIEMENTS
 
-<!-- tableau id=p047-t398 pages=47 -->
+<!-- tableau id=p047-t398 pages=47 lignes="LFI 2024|PLF 2025" -->
 CREDITS DE PAIEMENTS
 
-| Action / Sous-action LFI 2024 PLF 2025 | Titre 7 Dépenses d’opérations financières | FdC et AdP attendus |
-| --- | --- | --- |
-| 01 – Avances à l'ONIAM au titre de l'indemnisation des victimes du Benfluorex | 15 000 000 | 0 |
-|  | 15 000 000 | 0 |
-| Totaux | 15 000 000 | 0 |
-|  | 15 000 000 | 0 |
+| Action / Sous-action |  | Titre 7 Dépenses d’opérations financières | FdC et AdP attendus |
+| --- | --- | --- | --- |
+| 01 – Avances à l'ONIAM au titre de l'indemnisation des victimes du Benfluorex | LFI 2024 | 15 000 000 | 0 |
+| + | PLF 2025 | 15 000 000 | 0 |
+| Totaux | LFI 2024 | 15 000 000 | 0 |
+| + | PLF 2025 | 15 000 000 | 0 |
 <!-- /tableau -->
 
 ##### PRESENTATION DES CREDITS PAR TITRE POUR 2024, 2025, 2026 ET 2027
@@ -1338,28 +1338,24 @@ Les prêts font l’objet de décisions du ministre chargé des finances. Chaque
 
 ##### AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p055-t266 pages=55 -->
+<!-- tableau id=p055-t266 pages=55 lignes="LFI 2024|PLF 2025" -->
 AUTORISATIONS D'ENGAGEMENT
 
-| Action / Sous-action | FdC et AdP attendus |
-| --- | --- |
-| LFI 2024 |  |
-| PLF 2025 |  |
-| Totaux | 0 |
-|  | 0 |
+| Action / Sous-action |  | FdC et AdP attendus |
+| --- | --- | --- |
+| Totaux | LFI 2024 | 0 |
+| + | PLF 2025 | 0 |
 <!-- /tableau -->
 
 ##### CREDITS DE PAIEMENTS
 
-<!-- tableau id=p055-t376 pages=55 -->
+<!-- tableau id=p055-t376 pages=55 lignes="LFI 2024|PLF 2025" -->
 CREDITS DE PAIEMENTS
 
-| Action / Sous-action | FdC et AdP attendus |
-| --- | --- |
-| LFI 2024 |  |
-| PLF 2025 |  |
-| Totaux | 0 |
-|  | 0 |
+| Action / Sous-action |  | FdC et AdP attendus |
+| --- | --- | --- |
+| Totaux | LFI 2024 | 0 |
+| + | PLF 2025 | 0 |
 <!-- /tableau -->
 
 ##### PRESENTATION DES CREDITS PAR TITRE POUR 2024, 2025, 2026 ET 2027
@@ -1508,28 +1504,24 @@ Chaque décision détermine le bénéficiaire, le taux du prêt, sa durée maxim
 
 ##### AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p064-t266 pages=64 -->
+<!-- tableau id=p064-t266 pages=64 lignes="LFI 2024|PLF 2025" -->
 AUTORISATIONS D'ENGAGEMENT
 
-| Action / Sous-action | FdC et AdP attendus |
-| --- | --- |
-| LFI 2024 |  |
-| PLF 2025 |  |
-| Totaux | 0 |
-|  | 0 |
+| Action / Sous-action |  | FdC et AdP attendus |
+| --- | --- | --- |
+| Totaux | LFI 2024 | 0 |
+| + | PLF 2025 | 0 |
 <!-- /tableau -->
 
 ##### CREDITS DE PAIEMENTS
 
-<!-- tableau id=p064-t376 pages=64 -->
+<!-- tableau id=p064-t376 pages=64 lignes="LFI 2024|PLF 2025" -->
 CREDITS DE PAIEMENTS
 
-| Action / Sous-action | FdC et AdP attendus |
-| --- | --- |
-| LFI 2024 |  |
-| PLF 2025 |  |
-| Totaux | 0 |
-|  | 0 |
+| Action / Sous-action |  | FdC et AdP attendus |
+| --- | --- | --- |
+| Totaux | LFI 2024 | 0 |
+| + | PLF 2025 | 0 |
 <!-- /tableau -->
 
 <!-- p. 65 -->
@@ -1751,28 +1743,24 @@ Au total, sur 647 M€ d’avances versées, le capital restant dû s’élève 
 
 ##### AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p073-t266 pages=73 -->
+<!-- tableau id=p073-t266 pages=73 lignes="LFI 2024|PLF 2025" -->
 AUTORISATIONS D'ENGAGEMENT
 
-| Action / Sous-action | FdC et AdP attendus |
-| --- | --- |
-| LFI 2024 |  |
-| PLF 2025 |  |
-| Totaux | 0 |
-|  | 0 |
+| Action / Sous-action |  | FdC et AdP attendus |
+| --- | --- | --- |
+| Totaux | LFI 2024 | 0 |
+| + | PLF 2025 | 0 |
 <!-- /tableau -->
 
 ##### CREDITS DE PAIEMENTS
 
-<!-- tableau id=p073-t376 pages=73 -->
+<!-- tableau id=p073-t376 pages=73 lignes="LFI 2024|PLF 2025" -->
 CREDITS DE PAIEMENTS
 
-| Action / Sous-action | FdC et AdP attendus |
-| --- | --- |
-| LFI 2024 |  |
-| PLF 2025 |  |
-| Totaux | 0 |
-|  | 0 |
+| Action / Sous-action |  | FdC et AdP attendus |
+| --- | --- | --- |
+| Totaux | LFI 2024 | 0 |
+| + | PLF 2025 | 0 |
 <!-- /tableau -->
 
 <!-- p. 74 -->
@@ -1912,28 +1900,28 @@ L’Agence France Trésor est chargée de mettre en œuvre les prêts ayant fait
 
 ##### AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p081-t252 pages=81 -->
+<!-- tableau id=p081-t252 pages=81 lignes="LFI 2024|PLF 2025" -->
 AUTORISATIONS D'ENGAGEMENT
 
-| Action / Sous-action LFI 2024 PLF 2025 | Titre 7 Dépenses d’opérations financières | FdC et AdP attendus |
-| --- | --- | --- |
-| 01 – Prêts au titre du financement des aides européennes versées à FranceAgriMer | 70 000 000 | 0 |
-|  | 70 000 000 | 0 |
-| Totaux | 70 000 000 | 0 |
-|  | 70 000 000 | 0 |
+| Action / Sous-action |  | Titre 7 Dépenses d’opérations financières | FdC et AdP attendus |
+| --- | --- | --- | --- |
+| 01 – Prêts au titre du financement des aides européennes versées à FranceAgriMer | LFI 2024 | 70 000 000 | 0 |
+| + | PLF 2025 | 70 000 000 | 0 |
+| Totaux | LFI 2024 | 70 000 000 | 0 |
+| + | PLF 2025 | 70 000 000 | 0 |
 <!-- /tableau -->
 
 ##### CREDITS DE PAIEMENTS
 
-<!-- tableau id=p081-t383 pages=81 -->
+<!-- tableau id=p081-t383 pages=81 lignes="LFI 2024|PLF 2025" -->
 CREDITS DE PAIEMENTS
 
-| Action / Sous-action LFI 2024 PLF 2025 | Titre 7 Dépenses d’opérations financières | FdC et AdP attendus |
-| --- | --- | --- |
-| 01 – Prêts au titre du financement des aides européennes versées à FranceAgriMer | 70 000 000 | 0 |
-|  | 70 000 000 | 0 |
-| Totaux | 70 000 000 | 0 |
-|  | 70 000 000 | 0 |
+| Action / Sous-action |  | Titre 7 Dépenses d’opérations financières | FdC et AdP attendus |
+| --- | --- | --- | --- |
+| 01 – Prêts au titre du financement des aides européennes versées à FranceAgriMer | LFI 2024 | 70 000 000 | 0 |
+| + | PLF 2025 | 70 000 000 | 0 |
+| Totaux | LFI 2024 | 70 000 000 | 0 |
+| + | PLF 2025 | 70 000 000 | 0 |
 <!-- /tableau -->
 
 ##### PRESENTATION DES CREDITS PAR TITRE POUR 2024, 2025, 2026 ET 2027

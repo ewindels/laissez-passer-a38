@@ -3655,15 +3655,15 @@ Au niveau du résultat comptable, l’amélioration du déficit annuel à 376 K�
 
 Avertissement
 
-<!-- tableau id=p095-t470 pages=95 unite="(en milliers d’euros)" -->
+<!-- tableau id=p095-t470 pages=95 unite="(en milliers d’euros)" lignes="Budget initial 2016|Compte de résultat 2016 (1)" -->
 Les dépenses présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
 
-| Destination › Budget initial 2016 Compte de résultat 2016 (1) | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| EPARECA | 3 850 | 3 525 | 3 525 |  |  | 24 271 | 20 765 | 31 646 | 28 140 |
-|  | 3 601 |  | 3 950 |  |  |  | 16 488 | 3 601 | 24 039 |
-| Budget initial 2016 | 3 850 | 3 525 | 3 525 |  |  | 24 271 | 20 765 | 31 646 | 28 140 |
-| Compte financier 2016 (1) | 3 601 |  | 3 950 |  |  |  | 16 488 | 3 601 | 24 039 |
+| Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| EPARECA | Budget initial 2016 | 3 850 | 3 525 | 3 525 |  |  | 24 271 | 20 765 | 31 646 | 28 140 |
+| + | Compte de résultat 2016 (1) | 3 601 |  | 3 950 |  |  |  | 16 488 | 3 601 | 24 039 |
+| Budget initial 2016 |  | 3 850 | 3 525 | 3 525 |  |  | 24 271 | 20 765 | 31 646 | 28 140 |
+| Compte financier 2016 (1) |  | 3 601 |  | 3 950 |  |  |  | 16 488 | 3 601 | 24 039 |
 <!-- /tableau -->
 
 (1) Voté ou soumis à l’approbation du conseil d’administration ou soumis à certification du commissaire aux comptes.
@@ -3814,15 +3814,15 @@ Tableau de financement abrégé (en milliers d’euros)
 
 Avertissement
 
-<!-- tableau id=p098-t610 pages=98 unite="(en milliers d’euros)" -->
+<!-- tableau id=p098-t610 pages=98 unite="(en milliers d’euros)" lignes="Budget initial 2016|Compte de résultat 2016 (1)" -->
 Les dépenses présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
 
-| Destination › Budget initial 2016 Compte de résultat 2016 (1) | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| FNPCA | 297 | 9 606 | 9 589 |  |  | 7 | 7 | 9 910 | 9 893 |
-|  | 270 | 10 333 | 10 145 |  |  | 3 | 3 | 10 606 | 10 418 |
-| Budget initial 2016 | 297 | 9 606 | 9 589 |  |  | 7 | 7 | 9 910 | 9 893 |
-| Compte financier 2016 (1) | 270 | 10 333 | 10 145 |  |  | 3 | 3 | 10 606 | 10 418 |
+| Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| FNPCA | Budget initial 2016 | 297 | 9 606 | 9 589 |  |  | 7 | 7 | 9 910 | 9 893 |
+| + | Compte de résultat 2016 (1) | 270 | 10 333 | 10 145 |  |  | 3 | 3 | 10 606 | 10 418 |
+| Budget initial 2016 |  | 297 | 9 606 | 9 589 |  |  | 7 | 7 | 9 910 | 9 893 |
+| Compte financier 2016 (1) |  | 270 | 10 333 | 10 145 |  |  | 3 | 3 | 10 606 | 10 418 |
 <!-- /tableau -->
 
 (1) Voté ou soumis à l’approbation du conseil d’administration ou soumis à certification du commissaire aux comptes.
@@ -4198,15 +4198,15 @@ Tableau de financement abrégé (en milliers d’euros)
 
 Avertissement
 
-<!-- tableau id=p106-t610 pages=106 unite="(en milliers d’euros)" -->
+<!-- tableau id=p106-t610 pages=106 unite="(en milliers d’euros)" lignes="Budget initial 2016|Compte de résultat 2016 (1)" -->
 Les dépenses présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
 
-| Destination › Budget initial 2016 Compte de résultat 2016 (1) | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| (en attente de définition) | 104 603 | 91 566 | 89 296 |  |  | 9 957 | 9 411 | 206 126 | 203 310 |
-|  | 99 719 | 93 028 | 86 933 |  |  | 6 682 | 7 219 | 199 429 | 193 871 |
-| Budget initial 2016 | 104 603 | 91 566 | 89 296 |  |  | 9 957 | 9 411 | 206 126 | 203 310 |
-| Compte financier 2016 (1) | 99 719 | 93 028 | 86 933 |  |  | 6 682 | 7 219 | 199 429 | 193 871 |
+| Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| (en attente de définition) | Budget initial 2016 | 104 603 | 91 566 | 89 296 |  |  | 9 957 | 9 411 | 206 126 | 203 310 |
+| + | Compte de résultat 2016 (1) | 99 719 | 93 028 | 86 933 |  |  | 6 682 | 7 219 | 199 429 | 193 871 |
+| Budget initial 2016 |  | 104 603 | 91 566 | 89 296 |  |  | 9 957 | 9 411 | 206 126 | 203 310 |
+| Compte financier 2016 (1) |  | 99 719 | 93 028 | 86 933 |  |  | 6 682 | 7 219 | 199 429 | 193 871 |
 <!-- /tableau -->
 
 (1) Voté ou soumis à l’approbation du conseil d’administration ou soumis à certification du commissaire aux comptes.
@@ -4426,34 +4426,34 @@ Il convient de noter que l’objectif d’une couverture intégrale du territoir
 
 ### 2016 / AUTORISATIONS D’ENGAGEMENT
 
-<!-- tableau id=p114-t255 pages=114 -->
+<!-- tableau id=p114-t255 pages=114 lignes="Prévision LFI 2016|Consommation 2016" -->
 2016 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l'action / sous-action Prévision LFI 2016 Consommation 2016 | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FDC et ADP prévus en LFI |
-| --- | --- | --- | --- | --- | --- |
-| 01 – Réseaux d'initiative publique |  | 188 000 000 |  | 188 000 000 | 188 000 000 |
-|  | 50 000 000 | 721 934 901 | -50 000 000 | 721 934 901 |  |
-| Total des AE prévues en LFI |  | 188 000 000 |  | 188 000 000 | 188 000 000 |
-| Ouvertures par voie de FDC et ADP |  |  |  |  |  |
-| Ouvertures / annulations (hors FDC et ADP) | \+590 938 571 |  |  | \+590 938 571 |  |
-| Total des AE ouvertes | 778 938 571 |  |  | 778 938 571 |  |
-| Total des AE consommées | 50 000 000 | 721 934 901 | -50 000 000 | 721 934 901 |  |
+| Numéro et intitulé de l'action / sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FDC et ADP prévus en LFI |
+| --- | --- | --- | --- | --- | --- | --- |
+| 01 – Réseaux d'initiative publique | Prévision LFI 2016 |  | 188 000 000 |  | 188 000 000 | 188 000 000 |
+| + | Consommation 2016 | 50 000 000 | 721 934 901 | -50 000 000 | 721 934 901 |  |
+| Total des AE prévues en LFI |  |  | 188 000 000 |  | 188 000 000 | 188 000 000 |
+| Ouvertures par voie de FDC et ADP |  |  |  |  |  |  |
+| Ouvertures / annulations (hors FDC et ADP) |  | \+590 938 571 |  |  | \+590 938 571 |  |
+| Total des AE ouvertes |  | 778 938 571 |  |  | 778 938 571 |  |
+| Total des AE consommées |  | 50 000 000 | 721 934 901 | -50 000 000 | 721 934 901 |  |
 <!-- /tableau -->
 
 ### 2016 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p114-t443 pages=114 -->
+<!-- tableau id=p114-t443 pages=114 lignes="Prévision LFI 2016|Consommation 2016" -->
 2016 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action / sous-action Prévision LFI 2016 Consommation 2016 | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FDC et ADP prévus en LFI |
-| --- | --- | --- | --- | --- | --- |
-| 01 – Réseaux d'initiative publique |  | 0 |  | 0 | 0 |
-|  | 50 000 000 | -13 000 000 | -50 000 000 | -13 000 000 |  |
-| Total des CP prévus en LFI |  | 0 |  | 0 | 0 |
-| Ouvertures par voie de FDC et ADP |  |  |  |  |  |
-| Ouvertures / annulations (hors FDC et ADP) | -13 000 000 |  |  | -13 000 000 |  |
-| Total des CP ouverts | -13 000 000 |  |  | -13 000 000 |  |
-| Total des CP consommés | 50 000 000 | -13 000 000 | -50 000 000 | -13 000 000 |  |
+| Numéro et intitulé de l'action / sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FDC et ADP prévus en LFI |
+| --- | --- | --- | --- | --- | --- | --- |
+| 01 – Réseaux d'initiative publique | Prévision LFI 2016 |  | 0 |  | 0 | 0 |
+| + | Consommation 2016 | 50 000 000 | -13 000 000 | -50 000 000 | -13 000 000 |  |
+| Total des CP prévus en LFI |  |  | 0 |  | 0 | 0 |
+| Ouvertures par voie de FDC et ADP |  |  |  |  |  |  |
+| Ouvertures / annulations (hors FDC et ADP) |  | -13 000 000 |  |  | -13 000 000 |  |
+| Total des CP ouverts |  | -13 000 000 |  |  | -13 000 000 |  |
+| Total des CP consommés |  | 50 000 000 | -13 000 000 | -50 000 000 | -13 000 000 |  |
 <!-- /tableau -->
 
 <!-- p. 115 -->
@@ -4463,15 +4463,15 @@ Il convient de noter que l’objectif d’une couverture intégrale du territoir
 
 ### 2015 / AUTORISATIONS D’ENGAGEMENT
 
-<!-- tableau id=p115-t255 pages=115 -->
+<!-- tableau id=p115-t255 pages=115 lignes="Prévision LFI 2015|Consommation 2015" -->
 2015 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l'action / sous-action Prévision LFI 2015 Consommation 2015 | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- |
-| 01 – Réseaux d'initiative publique |  | 1 412 000 000 |  | 1 412 000 000 | 1 412 000 000 |
-|  | 800 000 000 | 1 104 160 000 | -800 000 000 |  | 1 104 160 000 |
-| Total des AE prévues en LFI |  | 1 412 000 000 |  | 1 412 000 000 | 1 412 000 000 |
-| Total des AE consommées | 800 000 000 | 1 104 160 000 | -800 000 000 |  | 1 104 160 000 |
+| Numéro et intitulé de l'action / sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- |
+| 01 – Réseaux d'initiative publique | Prévision LFI 2015 |  | 1 412 000 000 |  | 1 412 000 000 | 1 412 000 000 |
+| + | Consommation 2015 | 800 000 000 | 1 104 160 000 | -800 000 000 |  | 1 104 160 000 |
+| Total des AE prévues en LFI |  |  | 1 412 000 000 |  | 1 412 000 000 | 1 412 000 000 |
+| Total des AE consommées |  | 800 000 000 | 1 104 160 000 | -800 000 000 |  | 1 104 160 000 |
 <!-- /tableau -->
 
 ### 2015 / CRÉDITS DE PAIEMENT
@@ -4553,18 +4553,18 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 ### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-<!-- tableau id=p118-t224 pages=118 -->
+<!-- tableau id=p118-t224 pages=118 lignes="Prévision LFI|Consommation" -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI Consommation | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 – Réseaux d'initiative publique |  | 188 000 000 | 188 000 000 |  | 0 | 0 |
-|  |  | 721 934 901 | 721 934 901 |  | -13 000 000 | -13 000 000 |
-| Total des crédits prévus en LFI |  | 188 000 000 | 188 000 000 |  | 0 | 0 |
-| Ouvertures / annulations y.c. FDC et ADP | 0 | \+590 938 571 | \+590 938 571 | 0 | -13 000 000 | -13 000 000 |
-| Total des crédits ouverts | 0 | 778 938 571 | 778 938 571 | 0 | -13 000 000 | -13 000 000 |
-| Total des crédits consommés |  | 721 934 901 | 721 934 901 |  | -13 000 000 | -13 000 000 |
-| Crédits ouverts - crédits consommés | 0 | \+57 003 670 | \+57 003 670 | 0 | 0 | 0 |
+| Numéro et intitulé de l’action / sous-action |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Réseaux d'initiative publique | Prévision LFI |  | 188 000 000 | 188 000 000 |  | 0 | 0 |
+| + | Consommation |  | 721 934 901 | 721 934 901 |  | -13 000 000 | -13 000 000 |
+| Total des crédits prévus en LFI |  |  | 188 000 000 | 188 000 000 |  | 0 | 0 |
+| Ouvertures / annulations y.c. FDC et ADP |  | 0 | \+590 938 571 | \+590 938 571 | 0 | -13 000 000 | -13 000 000 |
+| Total des crédits ouverts |  | 0 | 778 938 571 | 778 938 571 | 0 | -13 000 000 | -13 000 000 |
+| Total des crédits consommés |  |  | 721 934 901 | 721 934 901 |  | -13 000 000 | -13 000 000 |
+| Crédits ouverts - crédits consommés |  | 0 | \+57 003 670 | \+57 003 670 | 0 | 0 | 0 |
 <!-- /tableau -->
 
 (*) hors FDC et ADP pour les montants de la LFI

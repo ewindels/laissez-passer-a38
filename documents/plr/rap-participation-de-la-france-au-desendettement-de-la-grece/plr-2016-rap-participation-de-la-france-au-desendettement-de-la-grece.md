@@ -121,15 +121,15 @@ b) des rétrocessions de trop-perçu à la Banque de France.
 
 ### ÉQUILIBRE DU COMPTE
 
-<!-- tableau id=p009-t243 pages=9 -->
-| Programme Prévision LFI Exécution | Recettes | Autorisations d’engagement | Crédits de paiement | Solde |
-| --- | --- | --- | --- | --- |
-| Versement de la France à la Grèce au titre de la restitution à cet État des revenus perçus sur les titres grecs |  | 233 000 000 | 325 600 000 |  |
-|  |  | -304 800 000 | 0 |  |
-| Rétrocessions de trop-perçus à la Banque de France |  | 0 | 0 |  |
-| Total | 233 000 000 | 233 000 000 | 325 600 000 | -92 600 000 |
-|  | 233 000 000 | -304 800 000 | 0 | \+233 000 000 |
-| Solde cumulé du compte depuis sa création |  |  |  | \+846 800 000 |
+<!-- tableau id=p009-t243 pages=9 lignes="Prévision LFI|Exécution" -->
+| Programme |  | Recettes | Autorisations d’engagement | Crédits de paiement | Solde |
+| --- | --- | --- | --- | --- | --- |
+| Versement de la France à la Grèce au titre de la restitution à cet État des revenus perçus sur les titres grecs | Prévision LFI |  | 233 000 000 | 325 600 000 |  |
+| + | Exécution |  | -304 800 000 | 0 |  |
+| Rétrocessions de trop-perçus à la Banque de France |  |  | 0 | 0 |  |
+| Total | Prévision LFI | 233 000 000 | 233 000 000 | 325 600 000 | -92 600 000 |
+| + | Exécution | 233 000 000 | -304 800 000 | 0 | \+233 000 000 |
+| Solde cumulé du compte depuis sa création |  |  |  |  | \+846 800 000 |
 <!-- /tableau -->
 
 (+ : excédent ;   - : charge)

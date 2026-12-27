@@ -1675,13 +1675,13 @@ En 2024, 1 998 ETPT ont été affectés à cette action, soit 924 magistrats adm
 
 #### ACTION 04 – Fonction consultative
 
-<!-- tableau id=p047-t540 pages=47 -->
+<!-- tableau id=p047-t540 pages=47 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 04 – Fonction consultative
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 04 – Fonction consultative | 17 511 003 |  | 17 511 003 | 17 511 003 |  | 17 511 003 |
-|  | 17 164 277 |  | 17 164 277 | 17 164 277 |  | 17 164 277 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 04 – Fonction consultative | Prévision LFI y.c. FdC et AdP | 17 511 003 |  | 17 511 003 | 17 511 003 |  | 17 511 003 |
+| + | Réalisation | 17 164 277 |  | 17 164 277 | 17 164 277 |  | 17 164 277 |
 <!-- /tableau -->
 
 L’action 4 recouvre l’ensemble de l’activité consultative du Conseil d’État, des cours administratives d’appel et des tribunaux administratifs. Le Conseil d’État assure un rôle de conseiller juridique pour le Gouvernement, l’Assemblée nationale et le Sénat. Conformément à la constitution, il examine tous les projets de loi et d’ordonnance, avant que ceux-ci ne soient soumis au Conseil des ministres, ainsi que les projets de décrets en Conseil d’État. Il émet un avis sur la régularité juridique des textes, sur leur forme et sur leur opportunité administrative. Le Conseil d’État peut également être saisi par l’Assemblée nationale et le Sénat sur leurs propositions de loi. Sauf exceptions, le Gouvernement n’est pas tenu de suivre l’avis du Conseil d’État, mais il ne peut retenir que le texte adopté par le Conseil d’État ou le projet qui lui a été soumis.
@@ -1764,13 +1764,13 @@ En 2024, 241 ETPT ont été affectés à cette action, soit 17 membres du Consei
 
 #### ACTION 06 – Soutien
 
-<!-- tableau id=p050-t167 pages=50 -->
+<!-- tableau id=p050-t167 pages=50 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 06 – Soutien
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 06 – Soutien | 50 542 620 | 82 566 668 | 133 109 288 | 50 542 620 | 146 836 175 | 197 378 795 |
-|  | 51 050 710 | 95 334 162 | 146 384 871 | 51 050 710 | 136 652 600 | 187 703 310 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 06 – Soutien | Prévision LFI y.c. FdC et AdP | 50 542 620 | 82 566 668 | 133 109 288 | 50 542 620 | 146 836 175 | 197 378 795 |
+| + | Réalisation | 51 050 710 | 95 334 162 | 146 384 871 | 51 050 710 | 136 652 600 | 187 703 310 |
 <!-- /tableau -->
 
 L’action 6 comprend les dépenses de personnel non affectées directement à une autre action, ainsi que l’ensemble des dépenses hors titre 2 exposées pour le programme au titre des fonctions support (fonctionnement courant, immobilier, informatique, formation, etc.). Elle comprend les 2 sous actions suivantes : 06-01 « frais de justice » et 06-02 « soutien (hors frais de justice) ».
@@ -1862,13 +1862,13 @@ S’agissant des dépenses pour immobilisations incorporelles, le niveau de cons
 
 #### ACTION 07 – Cour nationale du droit d'asile
 
-<!-- tableau id=p052-t613 pages=52 -->
+<!-- tableau id=p052-t613 pages=52 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 07 – Cour nationale du droit d'asile
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 07 – Cour nationale du droit d'asile | 49 638 129 |  | 49 638 129 | 49 638 129 |  | 49 638 129 |
-|  | 43 197 540 |  | 43 197 540 | 43 197 540 |  | 43 197 540 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 07 – Cour nationale du droit d'asile | Prévision LFI y.c. FdC et AdP | 49 638 129 |  | 49 638 129 | 49 638 129 |  | 49 638 129 |
+| + | Réalisation | 43 197 540 |  | 43 197 540 | 43 197 540 |  | 43 197 540 |
 <!-- /tableau -->
 
 L L’action 7 retrace l’activité de la Cour nationale du droit d’asile (CNDA). Elle regroupe l’ensemble des crédits de rémunération des personnels affectés à la Cour, les crédits hors dépenses de personnel étant imputés sur l’action 6.
@@ -2605,13 +2605,13 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 *
 
 #### ACTION 04 – Travaux consultatifs
 
-<!-- tableau id=p074-t208 pages=74 -->
+<!-- tableau id=p074-t208 pages=74 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 04 – Travaux consultatifs
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 04 – Travaux consultatifs | 25 582 381 | 6 481 340 | 32 063 721 | 25 582 381 | 6 481 340 | 32 063 721 |
-|  | 18 477 699 | 4 364 770 | 22 842 469 | 18 477 699 | 4 364 770 | 22 842 469 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 04 – Travaux consultatifs | Prévision LFI y.c. FdC et AdP | 25 582 381 | 6 481 340 | 32 063 721 | 25 582 381 | 6 481 340 | 32 063 721 |
+| + | Réalisation | 18 477 699 | 4 364 770 | 22 842 469 | 18 477 699 | 4 364 770 | 22 842 469 |
 <!-- /tableau -->
 
 Le CESE peut être saisi par le Gouvernement et le Parlement de toute question à caractère économique, social et environnemental ; il donne son avis sur les projets de loi, d’ordonnance ou de décret, ainsi que sur les propositions de loi qui lui sont soumises. Le Gouvernement doit, en outre, consulter le CESE sur les projets de loi de programmation à caractère économique, social et environnemental et peut le consulter sur ceux définissant les orientations pluriannuelles des finances publiques. Le CESE peut également être saisi par voie de pétition citoyenne. Il peut, enfin, s’auto-saisir des sujets en lien avec son objet. Par ailleurs, depuis la réforme de 2021, il est devenu la chambre de recueil de la parole citoyenne.
@@ -2656,13 +2656,13 @@ Le CESE mène une stratégie d’internalisation de la conduite des dispositifs 
 
 #### ACTION 05 – Fonctions supports à l'institution
 
-<!-- tableau id=p076-t167 pages=76 -->
+<!-- tableau id=p076-t167 pages=76 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 05 – Fonctions supports à l'institution
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 05 – Fonctions supports à l'institution | 10 417 284 | 4 126 167 | 14 543 451 | 10 417 284 | 4 126 167 | 14 543 451 |
-|  | 17 192 129 | 6 183 703 | 23 375 832 | 17 192 129 | 6 183 703 | 23 375 832 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 05 – Fonctions supports à l'institution | Prévision LFI y.c. FdC et AdP | 10 417 284 | 4 126 167 | 14 543 451 | 10 417 284 | 4 126 167 | 14 543 451 |
+| + | Réalisation | 17 192 129 | 6 183 703 | 23 375 832 | 17 192 129 | 6 183 703 | 23 375 832 |
 <!-- /tableau -->
 
 L’action 05 « Fonctions supports à l’institution » recouvre les dépenses indispensables au bon fonctionnement de l’institution. Il s’agit notamment des dépenses liées à la maintenance et à la gestion du bâtiment, aux ressources humaines, à l’informatique, à la communication, aux moyens généraux ainsi qu’au personnel administratif des fonctions supports du CESE. Ces dépenses intègrent également les dépenses liées à la valorisation du Palais d’Iéna, qui sont en partie refacturées aux organisateurs d’évènements.
@@ -3790,13 +3790,13 @@ La couverture des engagements des années 2024 et antérieures nécessitera en 2
 
 #### ACTION 21 – Examen des comptes publics
 
-<!-- tableau id=p107-t208 pages=107 -->
+<!-- tableau id=p107-t208 pages=107 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 21 – Examen des comptes publics
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 21 – Examen des comptes publics | 50 026 712 | 5 166 000 | 55 192 712 | 50 026 712 | 5 166 000 | 55 192 712 |
-|  | 49 074 880 | 2 594 750 | 51 669 630 | 49 074 880 | 2 731 007 | 51 805 887 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 21 – Examen des comptes publics | Prévision LFI y.c. FdC et AdP | 50 026 712 | 5 166 000 | 55 192 712 | 50 026 712 | 5 166 000 | 55 192 712 |
+| + | Réalisation | 49 074 880 | 2 594 750 | 51 669 630 | 49 074 880 | 2 731 007 | 51 805 887 |
 <!-- /tableau -->
 
 L’action n° 21 « Examen des comptes publics » a mobilisé 363 ETPT en 2024 soit 20 % de l’activité. La répartition des emplois en charge de la réalisation de cette action est la suivante :
@@ -3830,13 +3830,13 @@ Les crédits de fonctionnement exécutés sur cette action (soit 2,73 M€ en CP
 
 #### ACTION 22 – Contrôle des finances publiques
 
-<!-- tableau id=p108-t180 pages=108 -->
+<!-- tableau id=p108-t180 pages=108 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 22 – Contrôle des finances publiques
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 22 – Contrôle des finances publiques | 19 324 294 |  | 19 324 294 | 19 324 294 |  | 19 324 294 |
-|  | 19 026 989 |  | 19 026 989 | 19 026 989 |  | 19 026 989 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 22 – Contrôle des finances publiques | Prévision LFI y.c. FdC et AdP | 19 324 294 |  | 19 324 294 | 19 324 294 |  | 19 324 294 |
+| + | Réalisation | 19 026 989 |  | 19 026 989 | 19 026 989 |  | 19 026 989 |
 <!-- /tableau -->
 
 L’action n° 22 « Contrôle des finances publiques » a mobilisé 149 ETPT en 2024 soit 8 % de l’activité. La répartition des emplois en charge de la réalisation de cette action est la suivante :
@@ -3863,13 +3863,13 @@ Cette action a impliqué la consommation de crédits de masse salariale (dont la
 
 #### ACTION 23 – Contrôle des gestions publiques
 
-<!-- tableau id=p108-t692 pages=108 -->
+<!-- tableau id=p108-t692 pages=108 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 23 – Contrôle des gestions publiques
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 23 – Contrôle des gestions publiques | 71 650 668 |  | 71 650 668 | 71 650 668 |  | 71 650 668 |
-|  | 70 943 972 |  | 70 943 972 | 70 943 972 |  | 70 943 972 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 23 – Contrôle des gestions publiques | Prévision LFI y.c. FdC et AdP | 71 650 668 |  | 71 650 668 | 71 650 668 |  | 71 650 668 |
+| + | Réalisation | 70 943 972 |  | 70 943 972 | 70 943 972 |  | 70 943 972 |
 <!-- /tableau -->
 
 L’action n° 23 « Contrôle des gestions publiques » a mobilisé 554 ETPT en 2024 soit 31 % de l’activité. La répartition des emplois en charge de la réalisation de cette action est la suivante :
@@ -3899,13 +3899,13 @@ Cette action a impliqué la consommation de crédits de masse salariale uniqueme
 
 #### ACTION 24 – Evaluation des politiques publiques
 
-<!-- tableau id=p109-t515 pages=109 -->
+<!-- tableau id=p109-t515 pages=109 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 24 – Evaluation des politiques publiques
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 24 – Evaluation des politiques publiques | 40 967 633 |  | 40 967 633 | 40 967 633 |  | 40 967 633 |
-|  | 40 352 750 |  | 40 352 750 | 40 352 750 |  | 40 352 750 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 24 – Evaluation des politiques publiques | Prévision LFI y.c. FdC et AdP | 40 967 633 |  | 40 967 633 | 40 967 633 |  | 40 967 633 |
+| + | Réalisation | 40 352 750 |  | 40 352 750 | 40 352 750 |  | 40 352 750 |
 <!-- /tableau -->
 
 L’action n° 24 « Évaluation des politiques publiques » a mobilisé 316 ETPT en 2024 soit 18 % de l’activité. La répartition des emplois en charge de la réalisation de cette action est la suivante :
@@ -3933,13 +3933,13 @@ L’action n° 24 « Évaluation des politiques publiques » a mobilisé 316 ETP
 
 #### ACTION 25 – Information des citoyens
 
-<!-- tableau id=p110-t384 pages=110 -->
+<!-- tableau id=p110-t384 pages=110 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 25 – Information des citoyens
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 25 – Information des citoyens | 8 629 199 |  | 8 629 199 | 8 629 199 |  | 8 629 199 |
-|  | 8 479 304 |  | 8 479 304 | 8 479 304 |  | 8 479 304 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 25 – Information des citoyens | Prévision LFI y.c. FdC et AdP | 8 629 199 |  | 8 629 199 | 8 629 199 |  | 8 629 199 |
+| + | Réalisation | 8 479 304 |  | 8 479 304 | 8 479 304 |  | 8 479 304 |
 <!-- /tableau -->
 
 L’action n° 25 « Information des citoyens » a mobilisé 64 ETPT en 2024 soit 4 % de l’activité. La répartition des emplois en charge de la réalisation de cette action est la suivante :

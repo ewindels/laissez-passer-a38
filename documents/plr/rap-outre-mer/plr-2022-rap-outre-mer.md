@@ -1514,13 +1514,13 @@ L’évaluation des engagements non couverts par des paiements au 31 décembre 2
 
 #### ACTION 01 – Soutien aux entreprises
 
-<!-- tableau id=p046-t213 pages=46 -->
+<!-- tableau id=p046-t213 pages=46 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 01 – Soutien aux entreprises
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 – Soutien aux entreprises |  | 1 478 041 760 | 1 478 041 760 |  | 1 478 041 760 | 1 478 041 760 |
-|  |  | 1 725 888 761 | 1 725 888 761 |  | 1 726 533 769 | 1 726 533 769 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Soutien aux entreprises | Prévision LFI y.c. FdC et AdP |  | 1 478 041 760 | 1 478 041 760 |  | 1 478 041 760 | 1 478 041 760 |
+| + | Réalisation |  | 1 725 888 761 | 1 725 888 761 |  | 1 726 533 769 | 1 726 533 769 |
 <!-- /tableau -->
 
 Le dispositif d’allègement et d’exonération de cotisations de sécurité sociale dont bénéficient les entreprises et les travailleurs indépendants ultramarins participe à la lutte contre le chômage et à la compétitivité des entreprises ultramarines grâce à la réduction du coût du travail. Le financement est identique en AE et CP.
@@ -2038,13 +2038,13 @@ Dans une logique de mutualisation, les dépenses d’infrastructures, de réseau
 
 #### ACTION 04 – Financement de l'économie
 
-<!-- tableau id=p059-t323 pages=59 -->
+<!-- tableau id=p059-t323 pages=59 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 04 – Financement de l'économie
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 04 – Financement de l'économie |  | 24 302 576 | 24 302 576 |  | 23 014 576 | 23 014 576 |
-|  |  | 19 603 287 | 19 603 287 |  | 19 234 021 | 19 234 021 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 04 – Financement de l'économie | Prévision LFI y.c. FdC et AdP |  | 24 302 576 | 24 302 576 |  | 23 014 576 | 23 014 576 |
+| + | Réalisation |  | 19 603 287 | 19 603 287 |  | 19 234 021 | 19 234 021 |
 <!-- /tableau -->
 
 L’exécution 2022 en AE comprend les engagements réalisés sur l’année à hauteur de 20,05  M€ et des retraits d’engagements antérieurs de 0,93 M€.
@@ -3552,13 +3552,13 @@ Ces retraits concernent majoritairement les actions 1 « logement » et 2 « 
 
 #### ACTION 01 – Logement
 
-<!-- tableau id=p102-t213 pages=102 -->
+<!-- tableau id=p102-t213 pages=102 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 01 – Logement
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 – Logement |  | 234 620 100 | 234 620 100 |  | 201 001 620 | 201 001 620 |
-|  |  | 181 678 416 | 181 678 416 |  | 174 542 429 | 174 542 429 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Logement | Prévision LFI y.c. FdC et AdP |  | 234 620 100 | 234 620 100 |  | 201 001 620 | 201 001 620 |
+| + | Réalisation |  | 181 678 416 | 181 678 416 |  | 174 542 429 | 174 542 429 |
 <!-- /tableau -->
 
 L’exécution 2022 de l’action 1 comprend des opérations nouvelles sur AE de l’année, qui se sont élevées à 220,40  M€ et des nettoyages d’opérations anciennes à hauteur de 38,72 M€ qui réduisent donc d’autant l’exécution issue de chorus. Ces nettoyages ont été mis en œuvre en vue d’une meilleure maîtrise des restes à payer.
@@ -3715,13 +3715,13 @@ A Mayotte, les crédits ont également permis de financer une partie du fonction
 
 #### ACTION 02 – Aménagement du territoire
 
-<!-- tableau id=p106-t317 pages=106 -->
+<!-- tableau id=p106-t317 pages=106 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 02 – Aménagement du territoire
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 02 – Aménagement du territoire |  | 209 433 809 | 209 433 809 |  | 156 676 612 | 156 676 612 |
-|  |  | 205 152 307 | 205 152 307 |  | 177 491 933 | 177 491 933 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 02 – Aménagement du territoire | Prévision LFI y.c. FdC et AdP |  | 209 433 809 | 209 433 809 |  | 156 676 612 | 156 676 612 |
+| + | Réalisation |  | 205 152 307 | 205 152 307 |  | 177 491 933 | 177 491 933 |
 <!-- /tableau -->
 
 L’exécution 2022 de l’action 2 comprend des opérations nouvelles sur AE de l’année 216,69 M€ et des retraits d’engagements antérieurs à hauteur de 11,54 M€ qui réduisent donc la consommation issue de chorus.
@@ -4265,13 +4265,13 @@ Saint-Pierre-et-Miquelon a financé 0,63 M€ pour un dispositif d’aide face 
 
 #### ACTION 03 – Continuité territoriale
 
-<!-- tableau id=p116-t447 pages=116 -->
+<!-- tableau id=p116-t447 pages=116 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 03 – Continuité territoriale
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 03 – Continuité territoriale |  | 44 987 485 | 44 987 485 |  | 44 882 512 | 44 882 512 |
-|  |  | 39 704 243 | 39 704 243 |  | 39 855 718 | 39 855 718 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 03 – Continuité territoriale | Prévision LFI y.c. FdC et AdP |  | 44 987 485 | 44 987 485 |  | 44 882 512 | 44 882 512 |
+| + | Réalisation |  | 39 704 243 | 39 704 243 |  | 39 855 718 | 39 855 718 |
 <!-- /tableau -->
 
 L’exécution 2022 en AE de l’action 3 comprend des engagements réalisés sur l’année à hauteur de 39,75 M€ et des retraits d’engagements à hauteur de 0,05 M€ qui réduisent d’autant l’exécution issue de chorus.
@@ -4701,13 +4701,13 @@ Le ministère chargé des outre-mer finance un programme de soutien à la produc
 
 #### ACTION 06 – Collectivités territoriales
 
-<!-- tableau id=p126-t477 pages=126 -->
+<!-- tableau id=p126-t477 pages=126 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 06 – Collectivités territoriales
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 06 – Collectivités territoriales |  | 204 974 947 | 204 974 947 |  | 199 471 482 | 199 471 482 |
-|  |  | 220 352 094 | 220 352 094 |  | 176 298 495 | 176 298 495 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 06 – Collectivités territoriales | Prévision LFI y.c. FdC et AdP |  | 204 974 947 | 204 974 947 |  | 199 471 482 | 199 471 482 |
+| + | Réalisation |  | 220 352 094 | 220 352 094 |  | 176 298 495 | 176 298 495 |
 <!-- /tableau -->
 
 L’exécution 2022 en AE de l’action 6 comprend des engagements réalisés sur l’année à hauteur de 225,47  M€ et des retraits d’engagements à hauteur de 5,12 M€ qui réduisent d’autant l’exécution issue de chorus.

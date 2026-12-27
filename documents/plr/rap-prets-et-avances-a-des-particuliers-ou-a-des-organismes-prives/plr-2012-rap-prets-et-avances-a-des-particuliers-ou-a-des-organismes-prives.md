@@ -756,34 +756,34 @@ La sinistralité des prêts accordés en 2009 est supérieure au niveau initiale
 
 ### 2012 / AUTORISATIONS D’ENGAGEMENT
 
-<!-- tableau id=p029-t254 pages=29 -->
+<!-- tableau id=p029-t254 pages=29 lignes="Prévision LFI 2012|Consommation 2012" -->
 2012 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI 2012 Consommation 2012 |  | Titre 7 Dépenses d’opérations financières | Total y.c. FDC et ADP prévus en LFI |
-| --- | --- | --- | --- |
-| 01 | Prêts pour le développement | 10 000 000 | 10 000 000 |
-|  | économique et social | 21 933 333 |  |
-| Total des AE prévues en LFI |  | 10 000 000 | 10 000 000 |
-| Ouvertures par voie de FDC et ADP |  |  |  |
-| Ouvertures / annulations (hors FDC et ADP) |  | \+87 795 483 |  |
-| Total des AE ouvertes |  | 97 795 483 |  |
-| Total des AE consommées |  | 21 933 333 |  |
+| Numéro et intitulé de l’action / sous-action |  |  | Titre 7 Dépenses d’opérations financières | Total y.c. FDC et ADP prévus en LFI |
+| --- | --- | --- | --- | --- |
+| 01 | Prêts pour le développement économique et social | Prévision LFI 2012 | 10 000 000 | 10 000 000 |
+| + |  | Consommation 2012 | 21 933 333 |  |
+| Total des AE prévues en LFI |  |  | 10 000 000 | 10 000 000 |
+| Ouvertures par voie de FDC et ADP |  |  |  |  |
+| Ouvertures / annulations (hors FDC et ADP) |  |  | \+87 795 483 |  |
+| Total des AE ouvertes |  |  | 97 795 483 |  |
+| Total des AE consommées |  |  | 21 933 333 |  |
 <!-- /tableau -->
 
 ### 2012 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p029-t439 pages=29 -->
+<!-- tableau id=p029-t439 pages=29 lignes="Prévision LFI 2012|Consommation 2012" -->
 2012 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI 2012 Consommation 2012 |  | Titre 7 Dépenses d’opérations financières | Total y.c. FDC et ADP prévus en LFI |
-| --- | --- | --- | --- |
-| 01 | Prêts pour le développement | 10 000 000 | 10 000 000 |
-|  | économique et social | 11 933 333 |  |
-| Total des CP prévus en LFI |  | 10 000 000 | 10 000 000 |
-| Ouvertures par voie de FDC et ADP |  |  |  |
-| Ouvertures / annulations (hors FDC et ADP) |  | \+100 067 582 |  |
-| Total des CP ouverts |  | 110 067 582 |  |
-| Total des CP consommés |  | 11 933 333 |  |
+| Numéro et intitulé de l’action / sous-action |  |  | Titre 7 Dépenses d’opérations financières | Total y.c. FDC et ADP prévus en LFI |
+| --- | --- | --- | --- | --- |
+| 01 | Prêts pour le développement économique et social | Prévision LFI 2012 | 10 000 000 | 10 000 000 |
+| + |  | Consommation 2012 | 11 933 333 |  |
+| Total des CP prévus en LFI |  |  | 10 000 000 | 10 000 000 |
+| Ouvertures par voie de FDC et ADP |  |  |  |  |
+| Ouvertures / annulations (hors FDC et ADP) |  |  | \+100 067 582 |  |
+| Total des CP ouverts |  |  | 110 067 582 |  |
+| Total des CP consommés |  |  | 11 933 333 |  |
 <!-- /tableau -->
 
 <!-- p. 30 -->
@@ -793,32 +793,28 @@ La sinistralité des prêts accordés en 2009 est supérieure au niveau initiale
 
 ### 2011 / AUTORISATIONS D’ENGAGEMENT
 
-<!-- tableau id=p030-t255 pages=30 -->
+<!-- tableau id=p030-t255 pages=30 lignes="Prévision LFI 2011|Consommation 2011" -->
 2011 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | + | Titre 7 › Dépenses d’opérations financières | Total y.c. FDC et ADP |
-| --- | --- | --- | --- |
-| Prévision LFI 2011 |  |  |  |
-| Consommation 2011 |  |  |  |
-| 01 | Prêts pour le développement | 30 000 000 | 30 000 000 |
-|  | économique et social | 10 000 000 | 10 000 000 |
-| Total des AE prévues en LFI |  | 30 000 000 | 30 000 000 |
-| Total des AE consommées |  | 10 000 000 | 10 000 000 |
+| Numéro et intitulé de l’action / sous-action | + |  | Titre 7 › Dépenses d’opérations financières | Total y.c. FDC et ADP |
+| --- | --- | --- | --- | --- |
+| 01 | Prêts pour le développement économique et social | Prévision LFI 2011 | 30 000 000 | 30 000 000 |
+| + |  | Consommation 2011 | 10 000 000 | 10 000 000 |
+| Total des AE prévues en LFI |  |  | 30 000 000 | 30 000 000 |
+| Total des AE consommées |  |  | 10 000 000 | 10 000 000 |
 <!-- /tableau -->
 
 ### 2011 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p030-t402 pages=30 -->
+<!-- tableau id=p030-t402 pages=30 lignes="Prévision LFI 2011|Consommation 2011" -->
 2011 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | + | Titre 7 › Dépenses d’opérations financières | Total y.c. FDC et ADP |
-| --- | --- | --- | --- |
-| Prévision LFI 2011 |  |  |  |
-| Consommation 2011 |  |  |  |
-| 01 | Prêts pour le développement | 30 000 000 | 30 000 000 |
-|  | économique et social | 5 000 000 | 5 000 000 |
-| Total des CP prévus en LFI |  | 30 000 000 | 30 000 000 |
-| Total des CP consommés |  | 5 000 000 | 5 000 000 |
+| Numéro et intitulé de l’action / sous-action | + |  | Titre 7 › Dépenses d’opérations financières | Total y.c. FDC et ADP |
+| --- | --- | --- | --- | --- |
+| 01 | Prêts pour le développement économique et social | Prévision LFI 2011 | 30 000 000 | 30 000 000 |
+| + |  | Consommation 2011 | 5 000 000 | 5 000 000 |
+| Total des CP prévus en LFI |  |  | 30 000 000 | 30 000 000 |
+| Total des CP consommés |  |  | 5 000 000 | 5 000 000 |
 <!-- /tableau -->
 
 <!-- p. 31 -->
@@ -872,18 +868,18 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 ### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-<!-- tableau id=p033-t221 pages=33 -->
+<!-- tableau id=p033-t221 pages=33 lignes="Prévision LFI|Consommation" -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI Consommation |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Prêts pour le développement |  | 10 000 000 | 10 000 000 |  | 10 000 000 | 10 000 000 |
-|  | économique et social |  | 21 933 333 | 21 933 333 |  | 11 933 333 | 11 933 333 |
-| Total des crédits prévus en LFI |  |  | 10 000 000 | 10 000 000 |  | 10 000 000 | 10 000 000 |
-| Ouvertures / annulations y.c. FDC et ADP |  | 0 | \+87 795 483 | \+87 795 483 | 0 | \+100 067 582 | \+100 067 582 |
-| Total des crédits ouverts |  | 0 | 97 795 483 | 97 795 483 | 0 | 110 067 582 | 110 067 582 |
-| Total des crédits consommés |  |  | 21 933 333 | 21 933 333 |  | 11 933 333 | 11 933 333 |
-| Crédits ouverts - crédits consommés |  | 0 | \+75 862 150 | \+75 862 150 | 0 | \+98 134 249 | \+98 134 249 |
+| Numéro et intitulé de l’action / sous-action |  |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 | Prêts pour le développement économique et social | Prévision LFI |  | 10 000 000 | 10 000 000 |  | 10 000 000 | 10 000 000 |
+| + |  | Consommation |  | 21 933 333 | 21 933 333 |  | 11 933 333 | 11 933 333 |
+| Total des crédits prévus en LFI |  |  |  | 10 000 000 | 10 000 000 |  | 10 000 000 | 10 000 000 |
+| Ouvertures / annulations y.c. FDC et ADP |  |  | 0 | \+87 795 483 | \+87 795 483 | 0 | \+100 067 582 | \+100 067 582 |
+| Total des crédits ouverts |  |  | 0 | 97 795 483 | 97 795 483 | 0 | 110 067 582 | 110 067 582 |
+| Total des crédits consommés |  |  |  | 21 933 333 | 21 933 333 |  | 11 933 333 | 11 933 333 |
+| Crédits ouverts - crédits consommés |  |  | 0 | \+75 862 150 | \+75 862 150 | 0 | \+98 134 249 | \+98 134 249 |
 <!-- /tableau -->
 
 (*) hors FDC et ADP pour les montants de la LFI
@@ -1129,34 +1125,34 @@ Un de ces deux prêts a été conclu avec la société SynergEthic pour un monta
 
 ### 2012 / AUTORISATIONS D’ENGAGEMENT
 
-<!-- tableau id=p040-t254 pages=40 -->
+<!-- tableau id=p040-t254 pages=40 lignes="Prévision LFI 2012|Consommation 2012" -->
 2012 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI 2012 Consommation 2012 |  | Titre 7 Dépenses d’opérations financières | Total y.c. FDC et ADP prévus en LFI |
-| --- | --- | --- | --- |
-| 02 | Prêts pour le soutien à l’innovation | 0 | 0 |
-|  | de la filière automobile | 300 000 |  |
-| Total des AE prévues en LFI |  | 0 | 0 |
-| Ouvertures par voie de FDC et ADP |  |  |  |
-| Ouvertures / annulations (hors FDC et ADP) |  | \+75 450 000 |  |
-| Total des AE ouvertes |  | 75 450 000 |  |
-| Total des AE consommées |  | 300 000 |  |
+| Numéro et intitulé de l’action / sous-action |  |  | Titre 7 Dépenses d’opérations financières | Total y.c. FDC et ADP prévus en LFI |
+| --- | --- | --- | --- | --- |
+| 02 | Prêts pour le soutien à l’innovation de la filière automobile | Prévision LFI 2012 | 0 | 0 |
+| + |  | Consommation 2012 | 300 000 |  |
+| Total des AE prévues en LFI |  |  | 0 | 0 |
+| Ouvertures par voie de FDC et ADP |  |  |  |  |
+| Ouvertures / annulations (hors FDC et ADP) |  |  | \+75 450 000 |  |
+| Total des AE ouvertes |  |  | 75 450 000 |  |
+| Total des AE consommées |  |  | 300 000 |  |
 <!-- /tableau -->
 
 ### 2012 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p040-t439 pages=40 -->
+<!-- tableau id=p040-t439 pages=40 lignes="Prévision LFI 2012|Consommation 2012" -->
 2012 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI 2012 Consommation 2012 |  | Titre 7 Dépenses d’opérations financières | Total y.c. FDC et ADP prévus en LFI |
-| --- | --- | --- | --- |
-| 02 | Prêts pour le soutien à l’innovation | 0 | 0 |
-|  | de la filière automobile | 9 800 000 |  |
-| Total des CP prévus en LFI |  | 0 | 0 |
-| Ouvertures par voie de FDC et ADP |  |  |  |
-| Ouvertures / annulations (hors FDC et ADP) |  | \+13 400 000 |  |
-| Total des CP ouverts |  | 13 400 000 |  |
-| Total des CP consommés |  | 9 800 000 |  |
+| Numéro et intitulé de l’action / sous-action |  |  | Titre 7 Dépenses d’opérations financières | Total y.c. FDC et ADP prévus en LFI |
+| --- | --- | --- | --- | --- |
+| 02 | Prêts pour le soutien à l’innovation de la filière automobile | Prévision LFI 2012 | 0 | 0 |
+| + |  | Consommation 2012 | 9 800 000 |  |
+| Total des CP prévus en LFI |  |  | 0 | 0 |
+| Ouvertures par voie de FDC et ADP |  |  |  |  |
+| Ouvertures / annulations (hors FDC et ADP) |  |  | \+13 400 000 |  |
+| Total des CP ouverts |  |  | 13 400 000 |  |
+| Total des CP consommés |  |  | 9 800 000 |  |
 <!-- /tableau -->
 
 <!-- p. 41 -->
@@ -1166,32 +1162,28 @@ Un de ces deux prêts a été conclu avec la société SynergEthic pour un monta
 
 ### 2011 / AUTORISATIONS D’ENGAGEMENT
 
-<!-- tableau id=p041-t255 pages=41 -->
+<!-- tableau id=p041-t255 pages=41 lignes="Prévision LFI 2011|Consommation 2011" -->
 2011 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | + | Titre 7 › Dépenses d’opérations financières | Total y.c. FDC et ADP |
-| --- | --- | --- | --- |
-| Prévision LFI 2011 |  |  |  |
-| Consommation 2011 |  |  |  |
-| 02 | Prêts pour le soutien à l’innovation | 0 | 0 |
-|  | de la filière automobile | 13 550 000 | 13 550 000 |
-| Total des AE prévues en LFI |  | 0 | 0 |
-| Total des AE consommées |  | 13 550 000 | 13 550 000 |
+| Numéro et intitulé de l’action / sous-action | + |  | Titre 7 › Dépenses d’opérations financières | Total y.c. FDC et ADP |
+| --- | --- | --- | --- | --- |
+| 02 | Prêts pour le soutien à l’innovation de la filière automobile | Prévision LFI 2011 | 0 | 0 |
+| + |  | Consommation 2011 | 13 550 000 | 13 550 000 |
+| Total des AE prévues en LFI |  |  | 0 | 0 |
+| Total des AE consommées |  |  | 13 550 000 | 13 550 000 |
 <!-- /tableau -->
 
 ### 2011 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p041-t402 pages=41 -->
+<!-- tableau id=p041-t402 pages=41 lignes="Prévision LFI 2011|Consommation 2011" -->
 2011 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | + | Titre 7 › Dépenses d’opérations financières | Total y.c. FDC et ADP |
-| --- | --- | --- | --- |
-| Prévision LFI 2011 |  |  |  |
-| Consommation 2011 |  |  |  |
-| 02 | Prêts pour le soutien à l’innovation | 0 | 0 |
-|  | de la filière automobile | 60 400 000 | 60 400 000 |
-| Total des CP prévus en LFI |  | 0 | 0 |
-| Total des CP consommés |  | 60 400 000 | 60 400 000 |
+| Numéro et intitulé de l’action / sous-action | + |  | Titre 7 › Dépenses d’opérations financières | Total y.c. FDC et ADP |
+| --- | --- | --- | --- | --- |
+| 02 | Prêts pour le soutien à l’innovation de la filière automobile | Prévision LFI 2011 | 0 | 0 |
+| + |  | Consommation 2011 | 60 400 000 | 60 400 000 |
+| Total des CP prévus en LFI |  |  | 0 | 0 |
+| Total des CP consommés |  |  | 60 400 000 | 60 400 000 |
 <!-- /tableau -->
 
 <!-- p. 42 -->
@@ -1245,18 +1237,18 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 ### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-<!-- tableau id=p044-t221 pages=44 -->
+<!-- tableau id=p044-t221 pages=44 lignes="Prévision LFI|Consommation" -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI Consommation |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| 02 | Prêts pour le soutien à |  | 0 | 0 |  | 0 | 0 |
-|  | l’innovation de la filière automobile |  | 300 000 | 300 000 |  | 9 800 000 | 9 800 000 |
-| Total des crédits prévus en LFI |  |  | 0 | 0 |  | 0 | 0 |
-| Ouvertures / annulations y.c. FDC et ADP |  | 0 | \+75 450 000 | \+75 450 000 | 0 | \+13 400 000 | \+13 400 000 |
-| Total des crédits ouverts |  | 0 | 75 450 000 | 75 450 000 | 0 | 13 400 000 | 13 400 000 |
-| Total des crédits consommés |  |  | 300 000 | 300 000 |  | 9 800 000 | 9 800 000 |
-| Crédits ouverts - crédits consommés |  | 0 | \+75 150 000 | \+75 150 000 | 0 | \+3 600 000 | \+3 600 000 |
+| Numéro et intitulé de l’action / sous-action |  |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 02 | Prêts pour le soutien à l’innovation de la filière automobile | Prévision LFI |  | 0 | 0 |  | 0 | 0 |
+| + |  | Consommation |  | 300 000 | 300 000 |  | 9 800 000 | 9 800 000 |
+| Total des crédits prévus en LFI |  |  |  | 0 | 0 |  | 0 | 0 |
+| Ouvertures / annulations y.c. FDC et ADP |  |  | 0 | \+75 450 000 | \+75 450 000 | 0 | \+13 400 000 | \+13 400 000 |
+| Total des crédits ouverts |  |  | 0 | 75 450 000 | 75 450 000 | 0 | 13 400 000 | 13 400 000 |
+| Total des crédits consommés |  |  |  | 300 000 | 300 000 |  | 9 800 000 | 9 800 000 |
+| Crédits ouverts - crédits consommés |  |  | 0 | \+75 150 000 | \+75 150 000 | 0 | \+3 600 000 | \+3 600 000 |
 <!-- /tableau -->
 
 (*) hors FDC et ADP pour les montants de la LFI
@@ -1432,32 +1424,28 @@ Cependant, la dynamique de ces ressources ne saurait parvenir à répondre à de
 
 ### 2011 / AUTORISATIONS D’ENGAGEMENT
 
-<!-- tableau id=p052-t255 pages=52 -->
+<!-- tableau id=p052-t255 pages=52 lignes="Prévision LFI 2011|Consommation 2011" -->
 2011 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | + | Titre 7 › Dépenses d’opérations financières | Total y.c. FDC et ADP |
-| --- | --- | --- | --- |
-| Prévision LFI 2011 |  |  |  |
-| Consommation 2011 |  |  |  |
-| 01 | Prêts et avances au Fonds de | 100 000 000 | 100 000 000 |
-|  | prévention des risques naturels majeurs | 100 000 000 | 100 000 000 |
-| Total des AE prévues en LFI |  | 100 000 000 | 100 000 000 |
-| Total des AE consommées |  | 100 000 000 | 100 000 000 |
+| Numéro et intitulé de l’action / sous-action | + |  | Titre 7 › Dépenses d’opérations financières | Total y.c. FDC et ADP |
+| --- | --- | --- | --- | --- |
+| 01 | Prêts et avances au Fonds de prévention des risques naturels majeurs | Prévision LFI 2011 | 100 000 000 | 100 000 000 |
+| + |  | Consommation 2011 | 100 000 000 | 100 000 000 |
+| Total des AE prévues en LFI |  |  | 100 000 000 | 100 000 000 |
+| Total des AE consommées |  |  | 100 000 000 | 100 000 000 |
 <!-- /tableau -->
 
 ### 2011 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p052-t408 pages=52 -->
+<!-- tableau id=p052-t408 pages=52 lignes="Prévision LFI 2011|Consommation 2011" -->
 2011 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | + | Titre 7 › Dépenses d’opérations financières | Total y.c. FDC et ADP |
-| --- | --- | --- | --- |
-| Prévision LFI 2011 |  |  |  |
-| Consommation 2011 |  |  |  |
-| 01 | Prêts et avances au Fonds de | 100 000 000 | 100 000 000 |
-|  | prévention des risques naturels majeurs | 65 000 000 | 65 000 000 |
-| Total des CP prévus en LFI |  | 100 000 000 | 100 000 000 |
-| Total des CP consommés |  | 65 000 000 | 65 000 000 |
+| Numéro et intitulé de l’action / sous-action | + |  | Titre 7 › Dépenses d’opérations financières | Total y.c. FDC et ADP |
+| --- | --- | --- | --- | --- |
+| 01 | Prêts et avances au Fonds de prévention des risques naturels majeurs | Prévision LFI 2011 | 100 000 000 | 100 000 000 |
+| + |  | Consommation 2011 | 65 000 000 | 65 000 000 |
+| Total des CP prévus en LFI |  |  | 100 000 000 | 100 000 000 |
+| Total des CP consommés |  |  | 65 000 000 | 65 000 000 |
 <!-- /tableau -->
 
 <!-- p. 53 -->

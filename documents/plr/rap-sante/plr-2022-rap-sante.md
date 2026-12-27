@@ -1504,13 +1504,13 @@ En 2022, les sommes suivantes ont été versées :
 
 #### ACTION 12 – Santé des populations
 
-<!-- tableau id=p043-t363 pages=43 -->
+<!-- tableau id=p043-t363 pages=43 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 12 – Santé des populations
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 12 – Santé des populations |  | 1 230 000 | 1 230 000 |  | 1 230 000 | 1 230 000 |
-|  |  | 1 176 500 | 1 176 500 |  | 1 176 500 | 1 176 500 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 12 – Santé des populations | Prévision LFI y.c. FdC et AdP |  | 1 230 000 | 1 230 000 |  | 1 230 000 | 1 230 000 |
+| + | Réalisation |  | 1 176 500 | 1 176 500 |  | 1 176 500 | 1 176 500 |
 <!-- /tableau -->
 
 Corriger les inégalités et garantir pour tous les meilleures chances face à la maladie sont des enjeux essentiels pour la politique de santé publique qui vise à apporter au grand public et particulièrement aux plus fragiles l’information et l’éducation en santé dont ils ont besoin.
@@ -1787,13 +1787,13 @@ En 2022, les missions de l’Anses conduites pour le ministère chargé de la sa
 
 #### ACTION 16 – Veille et sécurité sanitaire
 
-<!-- tableau id=p051-t180 pages=51 -->
+<!-- tableau id=p051-t180 pages=51 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 16 – Veille et sécurité sanitaire
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 16 – Veille et sécurité sanitaire |  | 1 610 000 | 1 610 000 |  | 1 610 000 | 1 610 000 |
-|  |  | 132 119 794 | 132 119 794 |  | 124 146 424 | 124 146 424 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 16 – Veille et sécurité sanitaire | Prévision LFI y.c. FdC et AdP |  | 1 610 000 | 1 610 000 |  | 1 610 000 | 1 610 000 |
+| + | Réalisation |  | 132 119 794 | 132 119 794 |  | 124 146 424 | 124 146 424 |
 <!-- /tableau -->
 
 Les crédits alloués à l’action 16 « Veille et sécurité sanitaire » permettent de poursuivre quatre objectifs principaux, à savoir l’organisation de la veille et des vigilances sanitaires, l’élaboration et la mise en application d’actions de prévention des risques infectieux émergents, la conduite d’une politique de préparation des crises sanitaires et, enfin, lors de situations sanitaires exceptionnelles, la gestion des alertes et des crises sanitaires.
@@ -1964,13 +1964,13 @@ Sur cette thématique, en plus des projets financés via le partenariat associat
 
 #### ACTION 18 – Projets régionaux de santé
 
-<!-- tableau id=p056-t161 pages=56 -->
+<!-- tableau id=p056-t161 pages=56 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 18 – Projets régionaux de santé
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 18 – Projets régionaux de santé |  |  | 0 |  |  | 0 |
-|  |  |  | 0 |  | 2 000 000 | 2 000 000 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 18 – Projets régionaux de santé | Prévision LFI y.c. FdC et AdP |  |  | 0 |  |  | 0 |
+| + | Réalisation |  |  | 0 |  | 2 000 000 | 2 000 000 |
 <!-- /tableau -->
 
 L’action 18 du programme 204 était dédiée aux crédits du fonds d’intervention régional (FIR) versés aux agences régionales de santé, jusqu’en 2017 où le financement du FIR a été transféré à l’assurance maladie.
@@ -1997,13 +1997,13 @@ En 2022, 2 M€ ont été consommés dans ce cadre conformément à la conventi
 
 #### ACTION 19 – Modernisation de l'offre de soins
 
-<!-- tableau id=p056-t700 pages=56 -->
+<!-- tableau id=p056-t700 pages=56 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 19 – Modernisation de l'offre de soins
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 19 – Modernisation de l'offre de soins | 1 000 000 | 54 151 565 | 55 151 565 | 1 000 000 | 55 451 565 | 56 451 565 |
-|  | 423 093 | 59 306 823 | 59 729 916 | 423 093 | 60 908 929 | 61 332 022 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 19 – Modernisation de l'offre de soins | Prévision LFI y.c. FdC et AdP | 1 000 000 | 54 151 565 | 55 151 565 | 1 000 000 | 55 451 565 | 56 451 565 |
+| + | Réalisation | 423 093 | 59 306 823 | 59 729 916 | 423 093 | 60 908 929 | 61 332 022 |
 <!-- /tableau -->
 
 <!-- p. 57 -->
@@ -2988,13 +2988,13 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 *
 
 #### ACTION 02 – Aide médicale de l'Etat
 
-<!-- tableau id=p084-t213 pages=84 -->
+<!-- tableau id=p084-t213 pages=84 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 02 – Aide médicale de l'Etat
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 02 – Aide médicale de l'Etat |  | 1 078 950 000 | 1 078 950 000 |  | 1 078 950 000 | 1 078 950 000 |
-|  |  | 1 014 339 887 | 1 014 339 887 |  | 1 014 339 828 | 1 014 339 828 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 02 – Aide médicale de l'Etat | Prévision LFI y.c. FdC et AdP |  | 1 078 950 000 | 1 078 950 000 |  | 1 078 950 000 | 1 078 950 000 |
+| + | Réalisation |  | 1 014 339 887 | 1 014 339 887 |  | 1 014 339 828 | 1 014 339 828 |
 <!-- /tableau -->
 
 ##### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -3225,34 +3225,34 @@ Les fonds alloués ont été dirigés vers les travaux de mise en œuvre de cett
 
 ##### 2022 / AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p093-t263 pages=93 -->
+<!-- tableau id=p093-t263 pages=93 lignes="Prévision LFI 2022|Consommation 2022" -->
 2022 / AUTORISATIONS D'ENGAGEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2022 Consommation 2022 | Titre 6 Dépenses d’intervention | Total | Total y.c. FdC et AdP prévus en LFI |
-| --- | --- | --- | --- |
-| 01 – Carte vitale biométrique |  | 0 | 0 |
-|  | 4 300 000 | 4 300 000 |  |
-| Total des AE prévues en LFI | 0 | 0 | 0 |
-| Ouvertures / annulations par FdC et AdP |  |  |  |
-| Ouvertures / annulations hors FdC et AdP | \+20 000 000 | \+20 000 000 |  |
-| Total des AE ouvertes | 20 000 000 | 20 000 000 |  |
-| Total des AE consommées | 4 300 000 | 4 300 000 |  |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 6 Dépenses d’intervention | Total | Total y.c. FdC et AdP prévus en LFI |
+| --- | --- | --- | --- | --- |
+| 01 – Carte vitale biométrique | Prévision LFI 2022 |  | 0 | 0 |
+| + | Consommation 2022 | 4 300 000 | 4 300 000 |  |
+| Total des AE prévues en LFI |  | 0 | 0 | 0 |
+| Ouvertures / annulations par FdC et AdP |  |  |  |  |
+| Ouvertures / annulations hors FdC et AdP |  | \+20 000 000 | \+20 000 000 |  |
+| Total des AE ouvertes |  | 20 000 000 | 20 000 000 |  |
+| Total des AE consommées |  | 4 300 000 | 4 300 000 |  |
 <!-- /tableau -->
 
 ##### 2022 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p093-t451 pages=93 -->
+<!-- tableau id=p093-t451 pages=93 lignes="Prévision LFI 2022|Consommation 2022" -->
 2022 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2022 Consommation 2022 | Titre 6 Dépenses d’intervention | Total | Total y.c. FdC et AdP prévus en LFI |
-| --- | --- | --- | --- |
-| 01 – Carte vitale biométrique |  | 0 | 0 |
-|  | 4 300 000 | 4 300 000 |  |
-| Total des CP prévus en LFI | 0 | 0 | 0 |
-| Ouvertures / annulations par FdC et AdP |  |  |  |
-| Ouvertures / annulations hors FdC et AdP | \+20 000 000 | \+20 000 000 |  |
-| Total des CP ouverts | 20 000 000 | 20 000 000 |  |
-| Total des CP consommés | 4 300 000 | 4 300 000 |  |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 6 Dépenses d’intervention | Total | Total y.c. FdC et AdP prévus en LFI |
+| --- | --- | --- | --- | --- |
+| 01 – Carte vitale biométrique | Prévision LFI 2022 |  | 0 | 0 |
+| + | Consommation 2022 | 4 300 000 | 4 300 000 |  |
+| Total des CP prévus en LFI |  | 0 | 0 | 0 |
+| Ouvertures / annulations par FdC et AdP |  |  |  |  |
+| Ouvertures / annulations hors FdC et AdP |  | \+20 000 000 | \+20 000 000 |  |
+| Total des CP ouverts |  | 20 000 000 | 20 000 000 |  |
+| Total des CP consommés |  | 4 300 000 | 4 300 000 |  |
 <!-- /tableau -->
 
 <!-- p. 94 -->
@@ -3331,18 +3331,18 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 ##### ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
 
-<!-- tableau id=p096-t258 pages=96 -->
+<!-- tableau id=p096-t258 pages=96 lignes="Prévision LFI|Consommation" -->
 ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI Consommation | Autorisations d'engagement › Titre 2 * Dépenses de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total y.c. FdC et AdP | Crédits de paiement › Titre 2 * Dépenses de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total y.c. FdC et AdP |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 – Carte vitale biométrique |  |  | 0 |  |  | 0 |
-|  |  | 4 300 000 | 4 300 000 |  | 4 300 000 | 4 300 000 |
-| Total des crédits prévus en LFI * | 0 | 0 | 0 | 0 | 0 | 0 |
-| Ouvertures / annulations y.c. FdC et AdP |  | \+20 000 000 | \+20 000 000 |  | \+20 000 000 | \+20 000 000 |
-| Total des crédits ouverts | 0 | 20 000 000 | 20 000 000 | 0 | 20 000 000 | 20 000 000 |
-| Total des crédits consommés | 0 | 4 300 000 | 4 300 000 | 0 | 4 300 000 | 4 300 000 |
-| Crédits ouverts - crédits consommés |  | \+15 700 000 | \+15 700 000 |  | \+15 700 000 | \+15 700 000 |
+| Numéro et intitulé de l'action ou de la sous-action |  | Autorisations d'engagement › Titre 2 * Dépenses de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total y.c. FdC et AdP | Crédits de paiement › Titre 2 * Dépenses de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total y.c. FdC et AdP |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Carte vitale biométrique | Prévision LFI |  |  | 0 |  |  | 0 |
+| + | Consommation |  | 4 300 000 | 4 300 000 |  | 4 300 000 | 4 300 000 |
+| Total des crédits prévus en LFI * |  | 0 | 0 | 0 | 0 | 0 | 0 |
+| Ouvertures / annulations y.c. FdC et AdP |  |  | \+20 000 000 | \+20 000 000 |  | \+20 000 000 | \+20 000 000 |
+| Total des crédits ouverts |  | 0 | 20 000 000 | 20 000 000 | 0 | 20 000 000 | 20 000 000 |
+| Total des crédits consommés |  | 0 | 4 300 000 | 4 300 000 | 0 | 4 300 000 | 4 300 000 |
+| Crédits ouverts - crédits consommés |  |  | \+15 700 000 | \+15 700 000 |  | \+15 700 000 | \+15 700 000 |
 
 * hors FdC et AdP pour les montants de la LFI
 <!-- /tableau -->
@@ -3404,13 +3404,13 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 *
 
 #### ACTION 01 – Carte vitale biométrique
 
-<!-- tableau id=p098-t213 pages=98 -->
+<!-- tableau id=p098-t213 pages=98 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 01 – Carte vitale biométrique
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 – Carte vitale biométrique |  |  | 0 |  |  | 0 |
-|  |  | 4 300 000 | 4 300 000 |  | 4 300 000 | 4 300 000 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Carte vitale biométrique | Prévision LFI y.c. FdC et AdP |  |  | 0 |  |  | 0 |
+| + | Réalisation |  | 4 300 000 | 4 300 000 |  | 4 300 000 | 4 300 000 |
 <!-- /tableau -->
 
 ##### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -3818,13 +3818,13 @@ Une erreur d’imputation a conduit a consommé l’ensemble des crédits sur l�
 
 #### ACTION 02 – Ségur investissement du PNRR
 
-<!-- tableau id=p109-t603 pages=109 -->
+<!-- tableau id=p109-t603 pages=109 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 02 – Ségur investissement du PNRR
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 02 – Ségur investissement du PNRR |  |  | 0 |  |  | 0 |
-|  |  |  | 0 |  |  | 0 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 02 – Ségur investissement du PNRR | Prévision LFI y.c. FdC et AdP |  |  | 0 |  |  | 0 |
+| + | Réalisation |  |  | 0 |  |  | 0 |
 <!-- /tableau -->
 
 Une erreur d’imputation a conduit a consommé l’ensemble des crédits sur l’action 1 au lieu de les répartir entre les deux actions (233 657 945 € pour les dons de vaccins et 1 124 800 000 € pour le PNRR).

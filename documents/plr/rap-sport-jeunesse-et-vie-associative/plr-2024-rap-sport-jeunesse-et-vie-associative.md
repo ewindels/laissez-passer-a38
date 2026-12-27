@@ -1968,13 +1968,13 @@ Il s’agit principalement d’actions nationales de prévention, qui sont dédi
 
 #### ACTION 04 – Promotion des métiers du sport
 
-<!-- tableau id=p058-t350 pages=58 -->
+<!-- tableau id=p058-t350 pages=58 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 04 – Promotion des métiers du sport
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 04 – Promotion des métiers du sport | 21 935 275 | 26 210 402 | 48 145 677 | 21 935 275 | 26 308 287 | 48 243 562 |
-|  |  | 24 938 009 | 24 938 009 |  | 25 104 839 | 25 104 839 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 04 – Promotion des métiers du sport | Prévision LFI y.c. FdC et AdP | 21 935 275 | 26 210 402 | 48 145 677 | 21 935 275 | 26 308 287 | 48 243 562 |
+| + | Réalisation |  | 24 938 009 | 24 938 009 |  | 25 104 839 | 25 104 839 |
 <!-- /tableau -->
 
 Corrigée des erreurs d’imputation, l’exécution des crédits hors-titre 2 de l’action 4 s’élève à 25 678 055 € en AE et 25 939 236 € en CP, soit, 0,5 M€ en AE et 0,4 M€ en CP par rapport aux crédits inscrits en LFI 2024.
@@ -2559,15 +2559,15 @@ AUTORISATIONS BUDGETAIRES
 
 ##### DEPENSES PAR DESTINATION
 
-<!-- tableau id=p070-t610 pages=70 unite="(en milliers d'euros)" -->
+<!-- tableau id=p070-t610 pages=70 unite="(en milliers d'euros)" lignes="Budget initial|Compte financier *" -->
 DEPENSES PAR DESTINATION
 
-| Destination Budget initial › Compte financier * | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Budget initial 2024 | 14 505 | 13 407 | 13 468 | 0 | 0 | 5 108 | 4 237 | 33 021 | 32 210 |
-|  | 13 240 | 11 649 | 10 325 | 0 | 0 | 4 527 | 4 157 | 29 416 | 27 722 |
-| Total | 14 505 | 13 407 | 13 468 | 0 | 0 | 5 108 | 4 237 | 33 021 | 32 210 |
-|  | 13 240 | 11 649 | 10 325 | 0 | 0 | 4 527 | 4 157 | 29 416 | 27 722 |
+| Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Budget initial 2024 | Budget initial | 14 505 | 13 407 | 13 468 | 0 | 0 | 5 108 | 4 237 | 33 021 | 32 210 |
+| + | Compte financier * | 13 240 | 11 649 | 10 325 | 0 | 0 | 4 527 | 4 157 | 29 416 | 27 722 |
+| Total | Budget initial | 14 505 | 13 407 | 13 468 | 0 | 0 | 5 108 | 4 237 | 33 021 | 32 210 |
+| + | Compte financier * | 13 240 | 11 649 | 10 325 | 0 | 0 | 4 527 | 4 157 | 29 416 | 27 722 |
 
 * Voté
 <!-- /tableau -->
@@ -4374,13 +4374,13 @@ La réalisation 2024, de 1,1 M€ en AE et en CP. L’exécution est en augmenta
 
 #### ACTION 04 – Développement du service civique
 
-<!-- tableau id=p120-t167 pages=120 -->
+<!-- tableau id=p120-t167 pages=120 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 04 – Développement du service civique
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 04 – Développement du service civique |  | 518 796 356 | 518 796 356 |  | 518 796 356 | 518 796 356 |
-|  |  | 418 220 743 | 418 220 743 |  | 418 300 007 | 418 300 007 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 04 – Développement du service civique | Prévision LFI y.c. FdC et AdP |  | 518 796 356 | 518 796 356 |  | 518 796 356 | 518 796 356 |
+| + | Réalisation |  | 418 220 743 | 418 220 743 |  | 418 300 007 | 418 300 007 |
 <!-- /tableau -->
 
 Après correction des erreurs d’imputation, l’exécution des crédits de l’action 4 s’élève à 418 215 541,23 € en AE et 418 294 805,39 € en CP.
@@ -4446,13 +4446,13 @@ Au final, le nombre de volontaires s’établit à 149 900 en 2024, soit un nive
 
 #### ACTION 06 – Service National Universel
 
-<!-- tableau id=p122-t167 pages=122 -->
+<!-- tableau id=p122-t167 pages=122 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 06 – Service National Universel
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 06 – Service National Universel | 40 952 981 | 119 094 207 | 160 047 188 | 40 952 981 | 119 094 207 | 160 047 188 |
-|  | 16 601 447 | 99 456 588 | 116 058 035 | 16 601 447 | 104 476 263 | 121 077 710 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 06 – Service National Universel | Prévision LFI y.c. FdC et AdP | 40 952 981 | 119 094 207 | 160 047 188 | 40 952 981 | 119 094 207 | 160 047 188 |
+| + | Réalisation | 16 601 447 | 99 456 588 | 116 058 035 | 16 601 447 | 104 476 263 | 121 077 710 |
 <!-- /tableau -->
 
 Après correction des erreurs d’imputation, l’exécution des crédits de l’action 6 s’élève à 116 041 651,57 € en AE et 121 061 326,70 € en CP. Créé en 2019, le service national universel (SNU) s’adresse à tous les jeunes de 15 à 17 ans. Son objectif est d’essaimer efficacement et largement les valeurs de la République, l’esprit de défense et de résilience auprès de la jeunesse pour bâtir une Nation engagée et solidaire.

@@ -1014,34 +1014,30 @@ L’indicateur 1.3 relatif au taux de recouvrement « global » des indus affich
 
 ### 2011 / AUTORISATIONS D’ENGAGEMENT
 
-<!-- tableau id=p036-t255 pages=36 -->
+<!-- tableau id=p036-t255 pages=36 lignes="Prévision LFI 2011|Consommation 2011" -->
 2011 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | + | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- |
-| Prévision LFI 2011 |  |  |  |  |  |
-| Consommation 2011 |  |  |  |  |  |
-| 01 | Pensions de retraite des marins | 10 208 279 | 779 120 000 | 789 328 279 | 789 328 279 |
-|  |  | 11 188 672 | 806 811 319 |  | 817 999 991 |
-| 03 | Action sanitaire et sociale des marins | 670 000 | 7 280 000 | 7 950 000 | 7 950 000 |
-| Total des AE prévues en LFI |  | 10 878 279 | 786 400 000 | 797 278 279 | 797 278 279 |
-| Total des AE consommées |  | 11 188 672 | 806 811 319 |  | 817 999 991 |
+| Numéro et intitulé de l’action / sous-action | + |  | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- |
+| 01 | Pensions de retraite des marins | Prévision LFI 2011 | 10 208 279 | 779 120 000 | 789 328 279 | 789 328 279 |
+| + |  | Consommation 2011 | 11 188 672 | 806 811 319 |  | 817 999 991 |
+| 03 | Action sanitaire et sociale des marins |  | 670 000 | 7 280 000 | 7 950 000 | 7 950 000 |
+| Total des AE prévues en LFI |  |  | 10 878 279 | 786 400 000 | 797 278 279 | 797 278 279 |
+| Total des AE consommées |  |  | 11 188 672 | 806 811 319 |  | 817 999 991 |
 <!-- /tableau -->
 
 ### 2011 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p036-t418 pages=36 -->
+<!-- tableau id=p036-t418 pages=36 lignes="Prévision LFI 2011|Consommation 2011" -->
 2011 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | + | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- |
-| Prévision LFI 2011 |  |  |  |  |  |
-| Consommation 2011 |  |  |  |  |  |
-| 01 | Pensions de retraite des marins | 10 208 279 | 779 120 000 | 789 328 279 | 789 328 279 |
-|  |  | 11 188 672 | 806 811 319 |  | 817 999 991 |
-| 03 | Action sanitaire et sociale des marins | 670 000 | 7 280 000 | 7 950 000 | 7 950 000 |
-| Total des CP prévus en LFI |  | 10 878 279 | 786 400 000 | 797 278 279 | 797 278 279 |
-| Total des CP consommés |  | 11 188 672 | 806 811 319 |  | 817 999 991 |
+| Numéro et intitulé de l’action / sous-action | + |  | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- |
+| 01 | Pensions de retraite des marins | Prévision LFI 2011 | 10 208 279 | 779 120 000 | 789 328 279 | 789 328 279 |
+| + |  | Consommation 2011 | 11 188 672 | 806 811 319 |  | 817 999 991 |
+| 03 | Action sanitaire et sociale des marins |  | 670 000 | 7 280 000 | 7 950 000 | 7 950 000 |
+| Total des CP prévus en LFI |  |  | 10 878 279 | 786 400 000 | 797 278 279 | 797 278 279 |
+| Total des CP consommés |  |  | 11 188 672 | 806 811 319 |  | 817 999 991 |
 <!-- /tableau -->
 
 <!-- p. 37 -->

@@ -1607,49 +1607,49 @@ Au titre de l’exécution 2025, les niveaux d’investissement et de désendett
 
 ##### 2025 / AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p058-t244 pages=58 -->
+<!-- tableau id=p058-t244 pages=58 lignes="Prévision LFI 2025|Consommation 2025" -->
 2025 / AUTORISATIONS D'ENGAGEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2025 Consommation 2025 | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FdC et AdP prévus en LFI |
-| --- | --- | --- | --- |
-| 01 – Désendettement de l'État ou d'établissements publics de l'État |  | 0 | 0 |
-|  | 3 004 185 | 3 004 185 |  |
-| Total des AE prévues en LFI 0 |  | 0 | 0 |
-| Ouvertures / annulations par FdC et AdP |  |  |  |
-| Ouvertures / annulations hors FdC et AdP +7 755 105 |  | \+7 755 105 |  |
-| Total des AE ouvertes 7 755 105 |  | 7 755 105 |  |
-| Total des AE consommées 3 004 185 |  | 3 004 185 |  |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FdC et AdP prévus en LFI |
+| --- | --- | --- | --- | --- |
+| 01 – Désendettement de l'État ou d'établissements publics de l'État | Prévision LFI 2025 |  | 0 | 0 |
+| + | Consommation 2025 | 3 004 185 | 3 004 185 |  |
+| Total des AE prévues en LFI 0 |  |  | 0 | 0 |
+| Ouvertures / annulations par FdC et AdP |  |  |  |  |
+| Ouvertures / annulations hors FdC et AdP +7 755 105 |  |  | \+7 755 105 |  |
+| Total des AE ouvertes 7 755 105 |  |  | 7 755 105 |  |
+| Total des AE consommées 3 004 185 |  |  | 3 004 185 |  |
 <!-- /tableau -->
 
 ##### 2025 / CREDITS DE PAIEMENT
 
-<!-- tableau id=p058-t430 pages=58 -->
+<!-- tableau id=p058-t430 pages=58 lignes="Prévision LFI 2025|Consommation 2025" -->
 2025 / CREDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2025 Consommation 2025 | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FdC et AdP prévus en LFI |
-| --- | --- | --- | --- |
-| 01 – Désendettement de l'État ou d'établissements publics de l'État |  | 0 | 0 |
-|  | 3 004 185 | 3 004 185 |  |
-| Total des CP prévus en LFI 0 |  | 0 | 0 |
-| Ouvertures / annulations par FdC et AdP |  |  |  |
-| Ouvertures / annulations hors FdC et AdP +7 755 105 |  | \+7 755 105 |  |
-| Total des CP ouverts 7 755 105 |  | 7 755 105 |  |
-| Total des CP consommés 3 004 185 |  | 3 004 185 |  |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FdC et AdP prévus en LFI |
+| --- | --- | --- | --- | --- |
+| 01 – Désendettement de l'État ou d'établissements publics de l'État | Prévision LFI 2025 |  | 0 | 0 |
+| + | Consommation 2025 | 3 004 185 | 3 004 185 |  |
+| Total des CP prévus en LFI 0 |  |  | 0 | 0 |
+| Ouvertures / annulations par FdC et AdP |  |  |  |  |
+| Ouvertures / annulations hors FdC et AdP +7 755 105 |  |  | \+7 755 105 |  |
+| Total des CP ouverts 7 755 105 |  |  | 7 755 105 |  |
+| Total des CP consommés 3 004 185 |  |  | 3 004 185 |  |
 <!-- /tableau -->
 
 ##### 2024 / PRESENTATION PAR ACTION ET TITRE DES CREDITS VOTES (LFI) ET DES CREDITS CONSOMMES
 
 ##### 2024 / AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p058-t710 pages=58 -->
+<!-- tableau id=p058-t710 pages=58 lignes="Prévision LFI 2024|Consommation 2024" -->
 2024 / AUTORISATIONS D'ENGAGEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2024 Consommation 2024 | Titre 7 Dépenses d’opérations financières | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
-| --- | --- | --- | --- |
-| 01 – Désendettement de l'État ou d'établissements publics de l'État | 6 474 951 599 | 6 474 951 599 | 6 474 951 599 |
-|  | 6 474 951 599 |  | 6 474 951 599 |
-| Total des AE prévues en LFI 6 474 951 599 |  | 6 474 951 599 | 6 474 951 599 |
-| Total des AE consommées 6 474 951 599 |  |  | 6 474 951 599 |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 7 Dépenses d’opérations financières | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
+| --- | --- | --- | --- | --- |
+| 01 – Désendettement de l'État ou d'établissements publics de l'État | Prévision LFI 2024 | 6 474 951 599 | 6 474 951 599 | 6 474 951 599 |
+| + | Consommation 2024 | 6 474 951 599 |  | 6 474 951 599 |
+| Total des AE prévues en LFI 6 474 951 599 |  |  | 6 474 951 599 | 6 474 951 599 |
+| Total des AE consommées 6 474 951 599 |  |  |  | 6 474 951 599 |
 <!-- /tableau -->
 
 <!-- p. 59 -->
@@ -1657,15 +1657,15 @@ Au titre de l’exécution 2025, les niveaux d’investissement et de désendett
 
 ##### 2024 / CREDITS DE PAIEMENT
 
-<!-- tableau id=p059-t164 pages=59 -->
+<!-- tableau id=p059-t164 pages=59 lignes="Prévision LFI 2024|Consommation 2024" -->
 2024 / CREDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2024 Consommation 2024 | Titre 7 Dépenses d’opérations financières | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
-| --- | --- | --- | --- |
-| 01 – Désendettement de l'État ou d'établissements publics de l'État | 6 474 951 599 | 6 474 951 599 | 6 474 951 599 |
-|  | 6 474 951 599 |  | 6 474 951 599 |
-| Total des CP prévus en LFI 6 474 951 599 |  | 6 474 951 599 | 6 474 951 599 |
-| Total des CP consommés 6 474 951 599 |  |  | 6 474 951 599 |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 7 Dépenses d’opérations financières | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
+| --- | --- | --- | --- | --- |
+| 01 – Désendettement de l'État ou d'établissements publics de l'État | Prévision LFI 2024 | 6 474 951 599 | 6 474 951 599 | 6 474 951 599 |
+| + | Consommation 2024 | 6 474 951 599 |  | 6 474 951 599 |
+| Total des CP prévus en LFI 6 474 951 599 |  |  | 6 474 951 599 | 6 474 951 599 |
+| Total des CP consommés 6 474 951 599 |  |  |  | 6 474 951 599 |
 <!-- /tableau -->
 
 ##### PRESENTATION PAR TITRE ET CATEGORIE DES CREDITS CONSOMMES

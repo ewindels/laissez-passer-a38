@@ -2013,13 +2013,13 @@ L’essentiel des consommations de ce programme s’effectue en AE=CP. Néanmoin
 
 #### ACTION 01 – Enseignement pré-élémentaire
 
-<!-- tableau id=p059-t208 pages=59 -->
+<!-- tableau id=p059-t208 pages=59 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 01 – Enseignement pré-élémentaire
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 – Enseignement pré-élémentaire | 6 202 726 186 | 748 217 | 6 203 474 403 | 6 202 726 186 | 748 217 | 6 203 474 403 |
-|  | 6 339 157 990 | 676 360 | 6 339 834 350 | 6 339 157 990 | 640 885 | 6 339 798 875 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Enseignement pré-élémentaire | Prévision LFI y.c. FdC et AdP | 6 202 726 186 | 748 217 | 6 203 474 403 | 6 202 726 186 | 748 217 | 6 203 474 403 |
+| + | Réalisation | 6 339 157 990 | 676 360 | 6 339 834 350 | 6 339 157 990 | 640 885 | 6 339 798 875 |
 <!-- /tableau -->
 
 ##### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -2060,13 +2060,13 @@ Des dépenses d’intervention ont été réalisées pour un montant de 82 168 �
 
 #### ACTION 02 – Enseignement élémentaire
 
-<!-- tableau id=p060-t280 pages=60 -->
+<!-- tableau id=p060-t280 pages=60 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 02 – Enseignement élémentaire
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 02 – Enseignement élémentaire | 12 593 528 998 | 14 927 180 | 12 608 456 178 | 12 593 528 998 | 14 927 180 | 12 608 456 178 |
-|  | 13 142 100 589 | 32 473 911 | 13 174 574 501 | 13 142 100 589 | 32 067 653 | 13 174 168 242 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 02 – Enseignement élémentaire | Prévision LFI y.c. FdC et AdP | 12 593 528 998 | 14 927 180 | 12 608 456 178 | 12 593 528 998 | 14 927 180 | 12 608 456 178 |
+| + | Réalisation | 13 142 100 589 | 32 473 911 | 13 174 574 501 | 13 142 100 589 | 32 067 653 | 13 174 168 242 |
 <!-- /tableau -->
 
 ##### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -2134,13 +2134,13 @@ Par ailleurs, les deux accords couvrant la période 2009-2011, signés le 4 déc
 
 #### ACTION 03 – Besoins éducatifs particuliers
 
-<!-- tableau id=p062-t346 pages=62 -->
+<!-- tableau id=p062-t346 pages=62 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 03 – Besoins éducatifs particuliers
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 03 – Besoins éducatifs particuliers | 2 152 808 209 | 4 540 873 | 2 157 349 082 | 2 152 808 209 | 4 540 873 | 2 157 349 082 |
-|  | 1 896 760 990 | 10 904 651 | 1 907 665 641 | 1 896 760 990 | 10 914 818 | 1 907 675 808 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 03 – Besoins éducatifs particuliers | Prévision LFI y.c. FdC et AdP | 2 152 808 209 | 4 540 873 | 2 157 349 082 | 2 152 808 209 | 4 540 873 | 2 157 349 082 |
+| + | Réalisation | 1 896 760 990 | 10 904 651 | 1 907 665 641 | 1 896 760 990 | 10 914 818 | 1 907 675 808 |
 <!-- /tableau -->
 
 ##### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -2246,13 +2246,13 @@ Ces crédits intègrent également le programme de recherche « Lecture » (500 
 
 #### ACTION 05 – Remplacement
 
-<!-- tableau id=p065-t167 pages=65 -->
+<!-- tableau id=p065-t167 pages=65 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 05 – Remplacement
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 05 – Remplacement | 2 115 899 622 |  | 2 115 899 622 | 2 115 899 622 |  | 2 115 899 622 |
-|  | 2 009 788 248 |  | 2 009 788 248 | 2 009 788 248 |  | 2 009 788 248 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 05 – Remplacement | Prévision LFI y.c. FdC et AdP | 2 115 899 622 |  | 2 115 899 622 | 2 115 899 622 |  | 2 115 899 622 |
+| + | Réalisation | 2 009 788 248 |  | 2 009 788 248 | 2 009 788 248 |  | 2 009 788 248 |
 <!-- /tableau -->
 
 ##### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -2305,13 +2305,13 @@ Les dépenses de l’action 06 « Pilotage et encadrement pédagogique » porten
 
 #### ACTION 07 – Personnels en situations diverses
 
-<!-- tableau id=p066-t415 pages=66 -->
+<!-- tableau id=p066-t415 pages=66 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 07 – Personnels en situations diverses
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 07 – Personnels en situations diverses | 110 148 651 |  | 110 148 651 | 110 148 651 |  | 110 148 651 |
-|  | 138 459 330 | 26 261 957 | 164 721 287 | 138 459 330 | 12 284 265 | 150 743 596 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 07 – Personnels en situations diverses | Prévision LFI y.c. FdC et AdP | 110 148 651 |  | 110 148 651 | 110 148 651 |  | 110 148 651 |
+| + | Réalisation | 138 459 330 | 26 261 957 | 164 721 287 | 138 459 330 | 12 284 265 | 150 743 596 |
 <!-- /tableau -->
 
 ##### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -4148,13 +4148,13 @@ L’essentiel de la consommation de ce programme s’effectue en AE=CP. Néanmoi
 
 #### ACTION 01 – Enseignement en collège
 
-<!-- tableau id=p113-t208 pages=113 -->
+<!-- tableau id=p113-t208 pages=113 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 01 – Enseignement en collège
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 – Enseignement en collège | 12 838 459 444 | 38 777 860 | 12 877 237 304 | 12 838 459 444 | 38 777 860 | 12 877 237 304 |
-|  | 13 075 971 435 | 38 646 167 | 13 114 617 601 | 13 075 971 435 | 38 379 405 | 13 114 350 840 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Enseignement en collège | Prévision LFI y.c. FdC et AdP | 12 838 459 444 | 38 777 860 | 12 877 237 304 | 12 838 459 444 | 38 777 860 | 12 877 237 304 |
+| + | Réalisation | 13 075 971 435 | 38 646 167 | 13 114 617 601 | 13 075 971 435 | 38 379 405 | 13 114 350 840 |
 <!-- /tableau -->
 
 ##### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -4324,13 +4324,13 @@ Les transferts aux autres collectivités, à hauteur de 426 425 € en CP, corre
 
 #### ACTION 04 – Apprentissage
 
-<!-- tableau id=p116-t701 pages=116 -->
+<!-- tableau id=p116-t701 pages=116 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 04 – Apprentissage
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 04 – Apprentissage | 7 048 566 | 623 513 | 7 672 079 | 7 048 566 | 623 513 | 7 672 079 |
-|  | 3 082 913 | 148 982 | 3 231 896 | 3 082 913 | 148 893 | 3 231 806 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 04 – Apprentissage | Prévision LFI y.c. FdC et AdP | 7 048 566 | 623 513 | 7 672 079 | 7 048 566 | 623 513 | 7 672 079 |
+| + | Réalisation | 3 082 913 | 148 982 | 3 231 896 | 3 082 913 | 148 893 | 3 231 806 |
 <!-- /tableau -->
 
 <!-- p. 117 -->
@@ -4420,13 +4420,13 @@ Les dépenses d’intervention s’élèvent à 768 789 € en AE=CP et correspo
 
 #### ACTION 06 – Besoins éducatifs particuliers
 
-<!-- tableau id=p118-t703 pages=118 -->
+<!-- tableau id=p118-t703 pages=118 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 06 – Besoins éducatifs particuliers
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 06 – Besoins éducatifs particuliers | 1 409 671 229 | 5 710 419 | 1 415 381 648 | 1 409 671 229 | 5 710 419 | 1 415 381 648 |
-|  | 1 025 337 587 | 2 214 931 | 1 027 552 518 | 1 025 337 587 | 2 221 341 | 1 027 558 928 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 06 – Besoins éducatifs particuliers | Prévision LFI y.c. FdC et AdP | 1 409 671 229 | 5 710 419 | 1 415 381 648 | 1 409 671 229 | 5 710 419 | 1 415 381 648 |
+| + | Réalisation | 1 025 337 587 | 2 214 931 | 1 027 552 518 | 1 025 337 587 | 2 221 341 | 1 027 558 928 |
 <!-- /tableau -->
 
 <!-- p. 119 -->
@@ -4472,13 +4472,13 @@ Le niveau de consommation de crédits constaté sur la seule action 06 ne reflè
 
 #### ACTION 07 – Aide à l'insertion professionnelle
 
-<!-- tableau id=p120-t167 pages=120 -->
+<!-- tableau id=p120-t167 pages=120 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 07 – Aide à l'insertion professionnelle
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 07 – Aide à l'insertion professionnelle | 56 204 398 | 3 669 830 | 59 874 228 | 56 204 398 | 3 669 830 | 59 874 228 |
-|  | 45 763 636 | 3 360 327 | 49 123 963 | 45 763 636 | 3 362 796 | 49 126 432 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 07 – Aide à l'insertion professionnelle | Prévision LFI y.c. FdC et AdP | 56 204 398 | 3 669 830 | 59 874 228 | 56 204 398 | 3 669 830 | 59 874 228 |
+| + | Réalisation | 45 763 636 | 3 360 327 | 49 123 963 | 45 763 636 | 3 362 796 | 49 126 432 |
 <!-- /tableau -->
 
 ##### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -4525,13 +4525,13 @@ Le dispositif « Ingénieurs pour l’école » (IPE) a bénéficié de la recon
 
 #### ACTION 08 – Information et orientation
 
-<!-- tableau id=p121-t283 pages=121 -->
+<!-- tableau id=p121-t283 pages=121 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 08 – Information et orientation
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 08 – Information et orientation | 355 593 926 | 2 123 730 | 357 717 656 | 355 593 926 | 2 123 730 | 357 717 656 |
-|  | 289 624 156 | 2 420 830 | 292 044 986 | 289 624 156 | 2 424 471 | 292 048 627 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 08 – Information et orientation | Prévision LFI y.c. FdC et AdP | 355 593 926 | 2 123 730 | 357 717 656 | 355 593 926 | 2 123 730 | 357 717 656 |
+| + | Réalisation | 289 624 156 | 2 420 830 | 292 044 986 | 289 624 156 | 2 424 471 | 292 048 627 |
 <!-- /tableau -->
 
 ##### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -4679,13 +4679,13 @@ Les autres dépenses d’intervention (1 182 555 € en CP) correspondent pour l
 
 #### ACTION 11 – Remplacement
 
-<!-- tableau id=p124-t390 pages=124 -->
+<!-- tableau id=p124-t390 pages=124 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 11 – Remplacement
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 11 – Remplacement | 1 604 618 999 |  | 1 604 618 999 | 1 604 618 999 |  | 1 604 618 999 |
-|  | 1 923 658 249 | 862 | 1 923 659 111 | 1 923 658 249 | 862 | 1 923 659 111 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 11 – Remplacement | Prévision LFI y.c. FdC et AdP | 1 604 618 999 |  | 1 604 618 999 | 1 604 618 999 |  | 1 604 618 999 |
+| + | Réalisation | 1 923 658 249 | 862 | 1 923 659 111 | 1 923 658 249 | 862 | 1 923 659 111 |
 <!-- /tableau -->
 
 ##### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -4761,13 +4761,13 @@ Les dépenses d’intervention s’élèvent à 12 985 € en AE=CP, après corr
 
 #### ACTION 13 – Personnels en situations diverses
 
-<!-- tableau id=p126-t167 pages=126 -->
+<!-- tableau id=p126-t167 pages=126 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 13 – Personnels en situations diverses
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 13 – Personnels en situations diverses | 103 717 854 |  | 103 717 854 | 103 717 854 |  | 103 717 854 |
-|  | 186 325 890 | 37 378 961 | 223 704 851 | 186 325 890 | 36 078 502 | 222 404 392 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 13 – Personnels en situations diverses | Prévision LFI y.c. FdC et AdP | 103 717 854 |  | 103 717 854 | 103 717 854 |  | 103 717 854 |
+| + | Réalisation | 186 325 890 | 37 378 961 | 223 704 851 | 186 325 890 | 36 078 502 | 222 404 392 |
 <!-- /tableau -->
 
 ##### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -6189,13 +6189,13 @@ Une subvention totale de 12 144 023 € en CP a été versée à l’ASP en 2023
 
 #### ACTION 02 – Santé scolaire
 
-<!-- tableau id=p166-t324 pages=166 -->
+<!-- tableau id=p166-t324 pages=166 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 02 – Santé scolaire
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 02 – Santé scolaire | 582 311 624 | 6 381 162 | 588 692 786 | 582 311 624 | 6 381 162 | 588 692 786 |
-|  | 616 238 934 | 5 108 652 | 621 347 586 | 616 238 934 | 5 114 616 | 621 353 549 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 02 – Santé scolaire | Prévision LFI y.c. FdC et AdP | 582 311 624 | 6 381 162 | 588 692 786 | 582 311 624 | 6 381 162 | 588 692 786 |
+| + | Réalisation | 616 238 934 | 5 108 652 | 621 347 586 | 616 238 934 | 5 114 616 | 621 353 549 |
 <!-- /tableau -->
 
 ##### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -6326,13 +6326,13 @@ Les subventions de fonctionnement versées aux MDPH se sont élevées à 314 362
 
 #### ACTION 04 – Action sociale
 
-<!-- tableau id=p169-t583 pages=169 -->
+<!-- tableau id=p169-t583 pages=169 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 04 – Action sociale
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 04 – Action sociale | 199 575 249 | 803 815 441 | 1 003 390 690 | 199 575 249 | 803 815 441 | 1 003 390 690 |
-|  | 225 328 267 | 799 207 661 | 1 024 535 928 | 225 328 267 | 798 910 971 | 1 024 239 238 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 04 – Action sociale | Prévision LFI y.c. FdC et AdP | 199 575 249 | 803 815 441 | 1 003 390 690 | 199 575 249 | 803 815 441 | 1 003 390 690 |
+| + | Réalisation | 225 328 267 | 799 207 661 | 1 024 535 928 | 225 328 267 | 798 910 971 | 1 024 239 238 |
 <!-- /tableau -->
 
 <!-- p. 170 -->
@@ -6732,13 +6732,13 @@ L’ensemble de ces données est détaillé dans le tableau ci-après :
 
 #### ACTION 07 – Scolarisation à 3 ans
 
-<!-- tableau id=p179-t408 pages=179 -->
+<!-- tableau id=p179-t408 pages=179 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 07 – Scolarisation à 3 ans
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 07 – Scolarisation à 3 ans |  | 29 042 750 | 29 042 750 |  | 29 042 750 | 29 042 750 |
-|  |  | 48 073 447 | 48 073 447 |  | 48 204 522 | 48 204 522 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 07 – Scolarisation à 3 ans | Prévision LFI y.c. FdC et AdP |  | 29 042 750 | 29 042 750 |  | 29 042 750 | 29 042 750 |
+| + | Réalisation |  | 48 073 447 | 48 073 447 |  | 48 204 522 | 48 204 522 |
 <!-- /tableau -->
 
 ##### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -8076,13 +8076,13 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 *
 
 #### ACTION 01 – Enseignement pré-élémentaire
 
-<!-- tableau id=p213-t208 pages=213 -->
+<!-- tableau id=p213-t208 pages=213 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 01 – Enseignement pré-élémentaire
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 – Enseignement pré-élémentaire | 577 076 480 |  | 577 076 480 | 577 076 480 |  | 577 076 480 |
-|  | 481 793 481 |  | 481 793 481 | 481 793 481 |  | 481 793 481 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Enseignement pré-élémentaire | Prévision LFI y.c. FdC et AdP | 577 076 480 |  | 577 076 480 | 577 076 480 |  | 577 076 480 |
+| + | Réalisation | 481 793 481 |  | 481 793 481 | 481 793 481 |  | 481 793 481 |
 <!-- /tableau -->
 
 ##### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -8101,13 +8101,13 @@ ACTION 01 – Enseignement pré-élémentaire
 
 #### ACTION 02 – Enseignement élémentaire
 
-<!-- tableau id=p213-t577 pages=213 -->
+<!-- tableau id=p213-t577 pages=213 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 02 – Enseignement élémentaire
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 02 – Enseignement élémentaire | 1 533 560 689 |  | 1 533 560 689 | 1 533 560 689 |  | 1 533 560 689 |
-|  | 1 448 435 653 | 45 094 | 1 448 480 747 | 1 448 435 653 | 13 529 | 1 448 449 182 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 02 – Enseignement élémentaire | Prévision LFI y.c. FdC et AdP | 1 533 560 689 |  | 1 533 560 689 | 1 533 560 689 |  | 1 533 560 689 |
+| + | Réalisation | 1 448 435 653 | 45 094 | 1 448 480 747 | 1 448 435 653 | 13 529 | 1 448 449 182 |
 <!-- /tableau -->
 
 <!-- p. 214 -->
@@ -8133,13 +8133,13 @@ La consommation retracée ici au titre des dépenses d’intervention correspond
 
 #### ACTION 03 – Enseignement en collège
 
-<!-- tableau id=p214-t427 pages=214 -->
+<!-- tableau id=p214-t427 pages=214 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 03 – Enseignement en collège
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 03 – Enseignement en collège | 2 162 234 127 |  | 2 162 234 127 | 2 162 234 127 |  | 2 162 234 127 |
-|  | 2 368 182 620 | 21 816 | 2 368 204 436 | 2 368 182 620 | 6 416 | 2 368 189 036 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 03 – Enseignement en collège | Prévision LFI y.c. FdC et AdP | 2 162 234 127 |  | 2 162 234 127 | 2 162 234 127 |  | 2 162 234 127 |
+| + | Réalisation | 2 368 182 620 | 21 816 | 2 368 204 436 | 2 368 182 620 | 6 416 | 2 368 189 036 |
 <!-- /tableau -->
 
 ##### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -8546,13 +8546,13 @@ Cette subvention a été versée à hauteur de 95 % à FORMIRIS, fédération de
 
 #### ACTION 11 – Remplacement
 
-<!-- tableau id=p224-t167 pages=224 -->
+<!-- tableau id=p224-t167 pages=224 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 11 – Remplacement
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 11 – Remplacement | 215 199 878 |  | 215 199 878 | 215 199 878 |  | 215 199 878 |
-|  | 210 608 121 |  | 210 608 121 | 210 608 121 |  | 210 608 121 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 11 – Remplacement | Prévision LFI y.c. FdC et AdP | 215 199 878 |  | 215 199 878 | 215 199 878 |  | 215 199 878 |
+| + | Réalisation | 210 608 121 |  | 210 608 121 | 210 608 121 |  | 210 608 121 |
 <!-- /tableau -->
 
 ##### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -8571,13 +8571,13 @@ ACTION 11 – Remplacement
 
 #### ACTION 12 – Soutien
 
-<!-- tableau id=p224-t536 pages=224 -->
+<!-- tableau id=p224-t536 pages=224 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 12 – Soutien
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 12 – Soutien | 231 150 371 | 3 445 515 | 234 595 886 | 231 150 371 | 3 445 515 | 234 595 886 |
-|  | 149 198 495 | 3 163 016 | 152 361 511 | 149 198 495 | 3 149 947 | 152 348 443 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 12 – Soutien | Prévision LFI y.c. FdC et AdP | 231 150 371 | 3 445 515 | 234 595 886 | 231 150 371 | 3 445 515 | 234 595 886 |
+| + | Réalisation | 149 198 495 | 3 163 016 | 152 361 511 | 149 198 495 | 3 149 947 | 152 348 443 |
 <!-- /tableau -->
 
 ##### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -10611,13 +10611,13 @@ ACTION 01 – Pilotage et mise en oeuvre des politiques éducatives
 
 #### ACTION 02 – Évaluation et contrôle
 
-<!-- tableau id=p275-t632 pages=275 -->
+<!-- tableau id=p275-t632 pages=275 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 02 – Évaluation et contrôle
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 02 – Évaluation et contrôle | 82 086 286 | 5 995 647 | 88 081 933 | 82 086 286 | 5 995 647 | 88 081 933 |
-|  | 101 661 086 | 9 825 421 | 111 486 507 | 101 661 086 | 9 625 882 | 111 286 968 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 02 – Évaluation et contrôle | Prévision LFI y.c. FdC et AdP | 82 086 286 | 5 995 647 | 88 081 933 | 82 086 286 | 5 995 647 | 88 081 933 |
+| + | Réalisation | 101 661 086 | 9 825 421 | 111 486 507 | 101 661 086 | 9 625 882 | 111 286 968 |
 <!-- /tableau -->
 
 L’action « Évaluation et contrôle » rassemble les crédits de rémunération de l’Inspection générale de l’éducation, des sports et de la recherche (IGÉSR), ainsi que les crédits de rémunération et de fonctionnement du Conseil d’évaluation de l’école (CEE), de la direction de l’évaluation, de la prospective et de la performance (DEPP) et des services statistiques académiques.
@@ -10741,13 +10741,13 @@ Les dépenses d’intervention s’élèvent à 895 067 € en AE et CP. Elles c
 
 #### ACTION 03 – Communication
 
-<!-- tableau id=p278-t604 pages=278 -->
+<!-- tableau id=p278-t604 pages=278 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 03 – Communication
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 03 – Communication | 10 207 266 | 4 825 465 | 15 032 731 | 10 207 266 | 4 825 465 | 15 032 731 |
-|  | 13 274 322 | 7 661 553 | 20 935 875 | 13 274 322 | 7 567 808 | 20 842 130 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 03 – Communication | Prévision LFI y.c. FdC et AdP | 10 207 266 | 4 825 465 | 15 032 731 | 10 207 266 | 4 825 465 | 15 032 731 |
+| + | Réalisation | 13 274 322 | 7 661 553 | 20 935 875 | 13 274 322 | 7 567 808 | 20 842 130 |
 <!-- /tableau -->
 
 L’action « Communication » rassemble les crédits de rémunération des personnels de l’administration centrale et des services déconcentrés chargés du pilotage et de la mise en œuvre des politiques d’information et de communication écrite, télématique et audiovisuelle du ministère, ainsi que les crédits de fonctionnement de la Délégation à la communication qui pilote ces activités et coordonne les réseaux des chargés de communication.
@@ -10833,13 +10833,13 @@ Les dépenses d’intervention s’élèvent à 800 € en AE et en CP et corres
 
 #### ACTION 04 – Expertise juridique
 
-<!-- tableau id=p280-t627 pages=280 -->
+<!-- tableau id=p280-t627 pages=280 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 04 – Expertise juridique
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 04 – Expertise juridique | 11 691 763 | 5 979 908 | 17 671 671 | 11 691 763 | 5 979 908 | 17 671 671 |
-|  | 19 153 713 | -2 645 730 | 16 507 983 | 19 153 713 | -2 620 013 | 16 533 700 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 04 – Expertise juridique | Prévision LFI y.c. FdC et AdP | 11 691 763 | 5 979 908 | 17 671 671 | 11 691 763 | 5 979 908 | 17 671 671 |
+| + | Réalisation | 19 153 713 | -2 645 730 | 16 507 983 | 19 153 713 | -2 620 013 | 16 533 700 |
 <!-- /tableau -->
 
 Cette action regroupe :
@@ -10929,13 +10929,13 @@ L’essentiel de la dépense hors titre 2 de l’action 4 est réalisé par les 
 
 #### ACTION 05 – Action internationale
 
-<!-- tableau id=p282-t608 pages=282 -->
+<!-- tableau id=p282-t608 pages=282 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 05 – Action internationale
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 05 – Action internationale | 5 421 591 | 6 905 773 | 12 327 364 | 5 421 591 | 6 905 773 | 12 327 364 |
-|  | 6 133 757 | 6 760 257 | 12 894 013 | 6 133 757 | 6 739 028 | 12 872 785 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 05 – Action internationale | Prévision LFI y.c. FdC et AdP | 5 421 591 | 6 905 773 | 12 327 364 | 5 421 591 | 6 905 773 | 12 327 364 |
+| + | Réalisation | 6 133 757 | 6 760 257 | 12 894 013 | 6 133 757 | 6 739 028 | 12 872 785 |
 <!-- /tableau -->
 
 L’action 5 « action internationale » regroupe les crédits de rémunération des personnels en charge de cette activité, les crédits de formation professionnelle et d’actions de promotion, les crédits de fonctionnement de la Délégation aux relations européennes et internationales et à la coopération (DREIC) et les subventions octroyées par le ministère à des associations, institutions internationales ou opérateurs au titre de la réalisation de projets éducatifs à dimension européenne et internationale.
@@ -11057,13 +11057,13 @@ Le ministère a financé, à titre d’exemple :
 
 #### ACTION 06 – Politique des ressources humaines
 
-<!-- tableau id=p285-t620 pages=285 -->
+<!-- tableau id=p285-t620 pages=285 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 06 – Politique des ressources humaines
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 06 – Politique des ressources humaines | 651 931 277 | 149 007 172 | 800 938 449 | 651 931 277 | 140 307 172 | 792 238 449 |
-|  | 594 664 920 | 134 673 476 | 729 338 396 | 594 664 920 | 126 612 313 | 721 277 233 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 06 – Politique des ressources humaines | Prévision LFI y.c. FdC et AdP | 651 931 277 | 149 007 172 | 800 938 449 | 651 931 277 | 140 307 172 | 792 238 449 |
+| + | Réalisation | 594 664 920 | 134 673 476 | 729 338 396 | 594 664 920 | 126 612 313 | 721 277 233 |
 <!-- /tableau -->
 
 L’action « Politique des ressources humaines » regroupe les crédits de rémunération des personnels de l’administration centrale et des services académiques chargés de la gestion des ressources humaines, les crédits de formation des personnels non enseignants et des apprentis aux métiers administratifs et techniques, les remboursements de frais de changement de résidence, de congés bonifiés et de congés administratifs, les crédits d’organisation des concours de recrutement de l’ensemble des personnels, les crédits d’action sociale et les crédits relatifs aux subventions d’équipement à caractère éducatif et social en faveur des personnels du ministère de l’Éducation nationale et de la Jeunesse et du ministère des Sports et des Jeux Olympiques et Paralympiques.
@@ -12180,13 +12180,13 @@ Ces frais s’élèvent à 8 689 € en AE=CP et correspondent à des transferts
 
 #### ACTION 09 – Certification
 
-<!-- tableau id=p314-t407 pages=314 -->
+<!-- tableau id=p314-t407 pages=314 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 09 – Certification
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 09 – Certification | 185 239 695 | 28 260 505 | 213 500 200 | 185 239 695 | 28 260 505 | 213 500 200 |
-|  | 145 731 841 | 28 308 500 | 174 040 340 | 145 731 841 | 30 395 148 | 176 126 989 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 09 – Certification | Prévision LFI y.c. FdC et AdP | 185 239 695 | 28 260 505 | 213 500 200 | 185 239 695 | 28 260 505 | 213 500 200 |
+| + | Réalisation | 145 731 841 | 28 308 500 | 174 040 340 | 145 731 841 | 30 395 148 | 176 126 989 |
 <!-- /tableau -->
 
 Cette action regroupe les crédits d’organisation des examens de l’enseignement général et technologique (brevet, baccalauréats général et technologique, brevet de technicien supérieur, etc.) et de l’enseignement professionnel (certificat d’aptitude professionnelle, baccalauréat professionnel, etc.), ainsi que les indemnités de jury liées au déroulement de ces épreuves. Les dépenses relevant du titre 2 et les dépenses hors titre 2 représentent respectivement 82,7 % et 17,3 % des crédits de paiement exécutés.
@@ -12294,13 +12294,13 @@ Corrigées d’une erreur d’imputation (339 €), ces dépenses, budgétées e
 
 #### ACTION 10 – Transports scolaires
 
-<!-- tableau id=p317-t167 pages=317 -->
+<!-- tableau id=p317-t167 pages=317 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 10 – Transports scolaires
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 10 – Transports scolaires |  | 3 322 845 | 3 322 845 |  | 3 322 845 | 3 322 845 |
-|  |  | 3 163 971 | 3 163 971 |  | 3 143 365 | 3 143 365 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 10 – Transports scolaires | Prévision LFI y.c. FdC et AdP |  | 3 322 845 | 3 322 845 |  | 3 322 845 | 3 322 845 |
+| + | Réalisation |  | 3 163 971 | 3 163 971 |  | 3 143 365 | 3 143 365 |
 <!-- /tableau -->
 
 L’action « transports scolaires » finance la participation de l’État aux dépenses de transports scolaires (terrestre, maritime et aérien) en Polynésie française, à Saint-Pierre-et-Miquelon et à Wallis-et-Futuna.

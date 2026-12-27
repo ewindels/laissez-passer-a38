@@ -4846,13 +4846,12 @@ L’acquisition de l’immeuble « Le Garance » (Paris 20e), livré en 2015 et 
 
 En application du schéma pluriannuel de stratégie immobilière du ministère, la direction générale de la sécurité intérieure est installée dans un immeuble situé sur la commune de Levallois-Perret, dans les Hauts-de-Seine. Cet immeuble a fait l’objet d’une procédure de location avec option d’achat (LOA) engagée en 2006. Cette option d’achat a été levée le 30 décembre 2016 par le recours à un crédit-bail immobilier dont l’échéancier est présenté ci-dessous.
 
-<!-- tableau id=p124-t230 pages=124 -->
-| AE CP | 2015 et avant › Prévision | 2015 et avant › Consommation | 2016 › Prévision | 2016 › Consommation | 2017 › Prévision | 2017 › Consommation | 2018 › Prévision | 2019 › Prévision | 2020 et après › Prévision |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Investissement |  |  | 183 701 118 | 183 701 118 |  |  |  |  |  |
-|  |  |  | 0 | 0 | 14 970 112 | 14 970 112 | 15 047 842 | 15 492 915 | 138 190 248 |
-| Fonctionnement |  |  |  |  |  |  |  |  |  |
-| Financement |  |  | 5 392 401 | 5 392 401 | 1 029 888 | 1 029 888 | 1 272 158 | 1 153 485 | 5 672 065 |
+<!-- tableau id=p124-t230 pages=124 lignes=AE|CP -->
+|  |  | 2015 et avant › Prévision | 2015 et avant › Consommation | 2016 › Prévision | 2016 › Consommation | 2017 › Prévision | 2017 › Consommation | 2018 › Prévision | 2019 › Prévision | 2020 et après › Prévision |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement Fonctionnement | AE |  |  | 183 701 118 | 183 701 118 |  |  |  |  |  |
+| + | CP |  |  | 0 | 0 | 14 970 112 | 14 970 112 | 15 047 842 | 15 492 915 | 138 190 248 |
+| Financement |  |  |  | 5 392 401 | 5 392 401 | 1 029 888 | 1 029 888 | 1 272 158 | 1 153 485 | 5 672 065 |
 <!-- /tableau -->
 
 ### SUBVENTIONS AUX OPÉRATEURS

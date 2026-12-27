@@ -2892,23 +2892,22 @@ S’agissant du programme 192, quatre décrets de transferts entrants ont opér�
 
 ###### Tableau n° 14 : Description synthétique des mouvements de crédits opérés en cours d'année 2018
 
-<!-- tableau id=p142-t416 pages=142 -->
+<!-- tableau id=p142-t416 pages=142 lignes=2018|LFI -->
 Tableau n° 14 : Description synthétique des mouvements de crédits opérés en cours d'année 2018
 
-| GESTION 2018 | HT2 › AE | HT2 › CP | f › Justiication |
-| --- | --- | --- | --- |
-| LFI |  |  |  |
-| TOTAL REPORTS | 1 371 064 € | 1 266 505 € | cf tableau détaillé |
-| › dont Reports FDC | 1 247 916 € | 927 916 € |  |
-| ›› dont Reports TF | 96 494 € |  |  |
-| › dont Reports généraux hors TF | 26 654 € | 338 589 € |  |
-| TOTAL OUVERTURE FDC + ADP | 1 626 688 € | 1 626 688 € | cf tableau détaillé |
-| › FDC | 1 626 688 € | 1 626 688 € |  |
-| › ADP | ‐ € | ‐ € |  |
-| TOTAL MOUVEMENTS EN GESTION | ‐ 1 968 125 € | ‐ 1 965 699 € |  |
-|  | ‐ 1 968 125 € | ‐ 1 965 699 € | Annulation de la réserve de précaution |
-| LFR du 10 décembre 2018 |  |  |  |
-| TOTAL CREDITS OUVERTS | 1 029 627 € | 927 494 € |  |
+| GESTION |  | HT2 › AE | HT2 › CP | f › Justiication |
+| --- | --- | --- | --- | --- |
+| TOTAL REPORTS |  | 1 371 064 € | 1 266 505 € | cf tableau détaillé |
+| › dont Reports FDC |  | 1 247 916 € | 927 916 € |  |
+| ›› dont Reports TF |  | 96 494 € |  |  |
+| › dont Reports généraux hors TF |  | 26 654 € | 338 589 € |  |
+| TOTAL OUVERTURE FDC + ADP |  | 1 626 688 € | 1 626 688 € | cf tableau détaillé |
+| › FDC |  | 1 626 688 € | 1 626 688 € |  |
+| › ADP |  | ‐ € | ‐ € |  |
+| TOTAL MOUVEMENTS EN GESTION | 2018 | ‐ 1 968 125 € | ‐ 1 965 699 € |  |
+| + | LFI | ‐ 1 968 125 € | ‐ 1 965 699 € | Annulation de la réserve de précaution |
+| LFR du 10 décembre 2018 |  |  |  |  |
+| TOTAL CREDITS OUVERTS |  | 1 029 627 € | 927 494 € |  |
 <!-- /tableau -->
 
 Source : MCC

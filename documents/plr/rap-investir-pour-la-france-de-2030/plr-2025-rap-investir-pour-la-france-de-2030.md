@@ -892,13 +892,13 @@ Les autorisations d’engagement correspondant à l’intégralité du PIA 3 ont
 
 #### ACTION 01 – Nouveaux cursus à l'université
 
-<!-- tableau id=p031-t208 pages=31 -->
+<!-- tableau id=p031-t208 pages=31 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 01 – Nouveaux cursus à l'université
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 – Nouveaux cursus à l'université |  |  | 0 |  | 25 000 000 | 25 000 000 |
-|  |  |  | 0 |  | 4 941 223 | 4 941 223 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Nouveaux cursus à l'université | Prévision LFI y.c. FdC et AdP |  |  | 0 |  | 25 000 000 | 25 000 000 |
+| + | Réalisation |  |  | 0 |  | 4 941 223 | 4 941 223 |
 <!-- /tableau -->
 
 L’action « Nouveaux cursus à l’université » est encadrée par la convention du 14 février 2017 entre l’État et l’Agence nationale de la recherche. Elle a pour objectif de soutenir les universités, les écoles et les regroupements d’établissements qui souhaitent diversifier leur offre de formation en licence afin de répondre aux enjeux auxquels est confronté le système français d’enseignement supérieur. Elle est dotée de 250 M€ de dotations décennales et 30 M€ de subventions. L’action « Grandes universités de recherche » peut également y contribuer (cf. action correspondante). Elle vient naturellement en appui de la réforme du premier cycle universitaire et du Plan étudiants portés par le Gouvernement. Les projets doivent concerner des programmes de grande ampleur et permettre d’expérimenter des modèles de formation innovants qui tirent le meilleur parti des possibilités offertes par le système licence-master-doctorat (LMD) en matière de modularisation des enseignements comme de gestion des rythmes et des modalités de certification. Ils doivent contribuer à renforcer l’autonomie des établissements et leur capacité à maîtriser les dynamiques de transformation pédagogique. Il s’agit, grâce à eux, de favoriser une évolution du système de formation universitaire, fondé sur une individualisation des parcours et une plus grande fluidité de l’offre de formation. Les projets sélectionnés sont financés pour une durée maximale de 10 ans sur la période 2018-2027. L’appel à projet de la vague 2 a été infléchi afin de le mettre davantage en phase avec la loi ORE (Orientation et Réussite des Étudiants) et certains de ces « outils » comme le contrat pédagogique de réussite, et de mettre l’accent sur l’interdisciplinarité, les compétences et les nouvelles approches pédagogiques.
@@ -2507,13 +2507,13 @@ Les autorisations d’engagement correspondant à l’intégralité du PIA 3 ont
 
 #### ACTION 01 – Soutien à l'innovation collaborative
 
-<!-- tableau id=p085-t208 pages=85 -->
+<!-- tableau id=p085-t208 pages=85 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 01 – Soutien à l'innovation collaborative
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 – Soutien à l'innovation collaborative |  |  | 0 |  | 39 500 000 | 39 500 000 |
-|  |  | -123 000 000 | -123 000 000 |  | -73 717 025 | -73 717 025 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Soutien à l'innovation collaborative | Prévision LFI y.c. FdC et AdP |  |  | 0 |  | 39 500 000 | 39 500 000 |
+| + | Réalisation |  | -123 000 000 | -123 000 000 |  | -73 717 025 | -73 717 025 |
 <!-- /tableau -->
 
 L’innovation collaborative, facteur déterminant de croissance et compétitivité, a un rôle important dans l’action du PIA dans le domaine de l’industrie, élargi aux services. En 2017, le Premier ministre a affecté les crédits de l’action « Soutien à l’innovation collaborative » à l’action « Projets de recherche et développement structurants des pôles de compétitivité » (PSPC) des PIA 1 et 2 qui poursuit les mêmes objectifs et qui est encadrée par la convention du 13 octobre 2010 modifiée entre l’État et l’EPIC Bpifrance. A la suite des redéploiements opérés depuis 2018, l’enveloppe de l’action a été portée à 563 M€ (309,6 M€ en subventions et 253,4 M€ en avances remboursables). Dans le cadre des procédures d’appels à projets lancés au titre de cette action, les projets de recherche et développement structurants pour la compétitivité (PSPC) attendus sont des projets de R&D conduits par un consortium qui rassemble des partenaires industriels et des partenaires de recherche. Ils correspondent à des assiettes de travaux d’un montant supérieur à 4 M€ et peuvent atteindre, voire dépasser, 50 M€. De tels projets supposent une collaboration structurée entre des acteurs industriels et académiques. Ils visent des retombées économiques et technologiques directes sous forme de nouveaux produits, services et technologies, et des retombées indirectes en termes de structuration durable de filières. L’objectif est de conforter ou de constituer un tissu de relations industrielles collaboratives durables et pérennes entre grandes, moyennes et petites entreprises. Tous les appels à projets sont à présent clôturés et les projets sélectionnés en phase de mise en œuvre. Les nouveaux dispositifs sont désormais lancés dans le cadre des aides à l’innovation de France 2030.
@@ -2616,13 +2616,13 @@ Un redéploiement de 22,5 M€ en AE à destination des aides nationales du prog
 
 #### ACTION 03 – Industrie du futur
 
-<!-- tableau id=p088-t232 pages=88 -->
+<!-- tableau id=p088-t232 pages=88 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 03 – Industrie du futur
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 03 – Industrie du futur |  |  | 0 |  |  | 0 |
-|  |  |  | 0 |  |  | 0 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 03 – Industrie du futur | Prévision LFI y.c. FdC et AdP |  |  | 0 |  |  | 0 |
+| + | Réalisation |  |  | 0 |  |  | 0 |
 <!-- /tableau -->
 
 L’action « Industrie du futur » était initialement dotée en LFI pour 2017 de 350 M€ (275 M€ en subventions et 75 M€ en avances remboursables). En 2018, 200 M€ avaient été redéployés en LFR au profit du plan « Nano 2022 » du programme 422. En 2019, 150 M€ crédits ont été redéployés vers l’action « Concours d’innovation » du programme 423, opérée par Bpifrance, dont la logique d’intervention en soutien du développement de l’offre est proche.
@@ -2711,13 +2711,13 @@ L’exécution est conforme à la prévision initiale (versement à la Caisse de
 
 #### ACTION 05 – Concours d'innovation
 
-<!-- tableau id=p090-t589 pages=90 -->
+<!-- tableau id=p090-t589 pages=90 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 05 – Concours d'innovation
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 05 – Concours d'innovation |  |  | 0 |  |  | 0 |
-|  |  | -6 000 000 | -6 000 000 |  | -6 000 000 | -6 000 000 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 05 – Concours d'innovation | Prévision LFI y.c. FdC et AdP |  |  | 0 |  |  | 0 |
+| + | Réalisation |  | -6 000 000 | -6 000 000 |  | -6 000 000 | -6 000 000 |
 <!-- /tableau -->
 
 L’action « Concours d’innovation » est dotée de 386 M€ à la suite des redéploiements opérés depuis 2021. Elle est encadrée par la convention du 7 avril 2017 entre l’État et Bpifrance et par la convention du 4 mai 2017 entre l’État et l’ADEME. Les opérateurs de cette action sont Bpifrance, à hauteur de 276 M€ (188,9 M€ en subventions et 87 M€ d’avances remboursables), et l’ADEME pour 110 M€ (73,4 M€ de subventions et 36,6 M€ d’avances remboursables).
@@ -2768,13 +2768,13 @@ Un redéploiement de 6 M€ a été effectué en fin de gestion en faveur des ai
 
 #### ACTION 06 – Fonds national d'amorçage n° 2
 
-<!-- tableau id=p092-t167 pages=92 -->
+<!-- tableau id=p092-t167 pages=92 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 06 – Fonds national d'amorçage n° 2
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 06 – Fonds national d'amorçage n° 2 |  |  | 0 |  |  | 0 |
-|  |  |  | 0 |  |  | 0 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 06 – Fonds national d'amorçage n° 2 | Prévision LFI y.c. FdC et AdP |  |  | 0 |  |  | 0 |
+| + | Réalisation |  |  | 0 |  |  | 0 |
 <!-- /tableau -->
 
 L’action « Fonds national d’amorçage n° 2 » (FNA 2) est dotée de 500 M€ en crédits de fonctionnement ; ces derniers transitent par le compte d’affectation spéciale « Participations financières de l’État ». L’action est encadrée par la convention du 28 décembre 2017 entre l’État et Bpifrance. Créé le 29 juin 2018, le FNA 2 est doté à ce jour de 350 M€ de CP. Un montant de 150 M€ a été versé en 2022 afin de permettre la souscription de la dernière tranche.
@@ -2892,13 +2892,13 @@ CONTRIBUTION AU PLAN DE RELANCE
 
 #### ACTION 09 – Grands défis
 
-<!-- tableau id=p095-t312 pages=95 -->
+<!-- tableau id=p095-t312 pages=95 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 09 – Grands défis
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 09 – Grands défis |  |  | 0 |  | 100 000 000 | 100 000 000 |
-|  |  |  | 0 |  | 100 000 000 | 100 000 000 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 09 – Grands défis | Prévision LFI y.c. FdC et AdP |  |  | 0 |  | 100 000 000 | 100 000 000 |
+| + | Réalisation |  |  | 0 |  | 100 000 000 | 100 000 000 |
 <!-- /tableau -->
 
 L’action « Grands défis » est à présent dotée de deux volets :
@@ -3768,13 +3768,13 @@ En CP, l’exécution 2025 en transferts aux entreprises est composée de 287,4 
 
 #### ACTION 04 – Soutien au déploiement
 
-<!-- tableau id=p120-t689 pages=120 -->
+<!-- tableau id=p120-t689 pages=120 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 04 – Soutien au déploiement
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 04 – Soutien au déploiement |  |  | 0 |  | 821 224 637 | 821 224 637 |
-|  |  | 26 520 124 | 26 520 124 |  | 722 153 182 | 722 153 182 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 04 – Soutien au déploiement | Prévision LFI y.c. FdC et AdP |  |  | 0 |  | 821 224 637 | 821 224 637 |
+| + | Réalisation |  | 26 520 124 | 26 520 124 |  | 722 153 182 | 722 153 182 |
 <!-- /tableau -->
 
 <!-- p. 121 -->
@@ -3942,13 +3942,13 @@ Sur 810 M€ de CP prévus en LFI, 800 M€ étaient prévus pour les investisse
 
 #### ACTION 06 – Industrialisation et déploiement
 
-<!-- tableau id=p126-t475 pages=126 -->
+<!-- tableau id=p126-t475 pages=126 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 06 – Industrialisation et déploiement
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 06 – Industrialisation et déploiement |  |  | 0 |  | 1 531 241 739 | 1 531 241 739 |
-|  |  |  | 0 |  | 434 500 102 | 434 500 102 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 06 – Industrialisation et déploiement | Prévision LFI y.c. FdC et AdP |  |  | 0 |  | 1 531 241 739 | 1 531 241 739 |
+| + | Réalisation |  |  | 0 |  | 434 500 102 | 434 500 102 |
 <!-- /tableau -->
 
 L’action « Industrialisation et déploiement » a été créée avec le lancement de France 2030 et vise à soutenir l’industrialisation et le déploiement de projets stratégiques situés plus en « aval » dans le processus d’innovation, que ceux financés par les actions existantes.

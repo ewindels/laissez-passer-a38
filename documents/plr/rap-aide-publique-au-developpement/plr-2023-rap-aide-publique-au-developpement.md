@@ -3008,13 +3008,13 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 *
 
 #### ACTION 02 – Coopération bilatérale
 
-<!-- tableau id=p098-t208 pages=98 -->
+<!-- tableau id=p098-t208 pages=98 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 02 – Coopération bilatérale
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 02 – Coopération bilatérale |  | 2 166 235 905 | 2 166 235 905 |  | 2 075 081 092 | 2 075 081 092 |
-|  |  | 1 819 088 778 | 1 819 088 778 |  | 1 681 969 778 | 1 681 969 778 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 02 – Coopération bilatérale | Prévision LFI y.c. FdC et AdP |  | 2 166 235 905 | 2 166 235 905 |  | 2 075 081 092 | 2 075 081 092 |
+| + | Réalisation |  | 1 819 088 778 | 1 819 088 778 |  | 1 681 969 778 | 1 681 969 778 |
 <!-- /tableau -->
 
 ##### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -3926,13 +3926,13 @@ En 2023, la France a versé environ la moitié de cette contribution (128 000 �
 
 #### ACTION 05 – Coopération multilatérale
 
-<!-- tableau id=p125-t167 pages=125 -->
+<!-- tableau id=p125-t167 pages=125 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 05 – Coopération multilatérale
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 05 – Coopération multilatérale |  | 1 353 080 208 | 1 353 080 208 |  | 825 438 830 | 825 438 830 |
-|  |  | 1 381 652 963 | 1 381 652 963 |  | 971 624 084 | 971 624 084 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 05 – Coopération multilatérale | Prévision LFI y.c. FdC et AdP |  | 1 353 080 208 | 1 353 080 208 |  | 825 438 830 | 825 438 830 |
+| + | Réalisation |  | 1 381 652 963 | 1 381 652 963 |  | 971 624 084 | 971 624 084 |
 <!-- /tableau -->
 
 ##### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -4582,13 +4582,13 @@ IFPIM – International Fund for Public Interest Media – 8 M € versés en 20
 
 #### ACTION 07 – Coopération communautaire
 
-<!-- tableau id=p147-t616 pages=147 -->
+<!-- tableau id=p147-t616 pages=147 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 07 – Coopération communautaire
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 07 – Coopération communautaire |  | 374 066 490 | 374 066 490 |  | 374 066 490 | 374 066 490 |
-|  |  | 363 738 990 | 363 738 990 |  | 363 738 990 | 363 738 990 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 07 – Coopération communautaire | Prévision LFI y.c. FdC et AdP |  | 374 066 490 | 374 066 490 |  | 374 066 490 | 374 066 490 |
+| + | Réalisation |  | 363 738 990 | 363 738 990 |  | 363 738 990 | 363 738 990 |
 <!-- /tableau -->
 
 Le Fonds européen de développement (FED), créé en 1957, était jusqu’en 2021 le principal instrument de l’aide européenne au développement de l’Union européenne (UE) à destination des 79 pays d’Afrique, des Caraïbes et du Pacifique (ACP). Son objectif principal était l’éradication de la pauvreté, le développement durable et l’intégration des pays ACP dans l’économie mondiale. Le FED, instrument hors budget de l’UE, était alimenté par des contributions volontaires des États membres de l’UE. Son montant total s’élevait à 30,5 Md€ pour la période 2014-2020 (11e FED). Avec une clé de contribution de 17,81 % (soit 5,43 Md€), la France était le deuxième contributeur au 11e FED. Celui-ci comportait une enveloppe destinée aux pays ACP (29 Md€) et une enveloppe de 364,5 M€ allouée aux pays et territoires d’outre-mer (PTOM). 1 Md€ était destiné à couvrir les frais administratifs.
@@ -4916,13 +4916,13 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 *
 
 #### ACTION 01 – BMA_Coopération bilatérale
 
-<!-- tableau id=p159-t208 pages=159 -->
+<!-- tableau id=p159-t208 pages=159 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 01 – BMA_Coopération bilatérale
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 – BMA_Coopération bilatérale |  |  | 0 |  |  | 0 |
-|  |  |  | 0 |  |  | 0 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – BMA_Coopération bilatérale | Prévision LFI y.c. FdC et AdP |  |  | 0 |  |  | 0 |
+| + | Réalisation |  |  | 0 |  |  | 0 |
 <!-- /tableau -->
 
 Aucune ouverture de crédit sur le programme n’a eu lieu en 2023. Les autorisations d’engagement seront ouvertes au fur et à mesure de la cession des biens mal acquis par l’AGRASC et de l’encaissement des recettes liées sur le budget général de l’État (recettes non fiscales). Dans le cadre de la procédure « Obiang », l’AGRASC a procédé à des ventes de biens meubles en fin d’année 2022.
@@ -4935,11 +4935,11 @@ Plusieurs organisations ou opérateurs de l’État, notamment l’Agence franç
 
 #### ACTION 02 – BMA_Coopération multilatérale
 
-<!-- tableau id=p159-t583 pages=159 -->
+<!-- tableau id=p159-t583 pages=159 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 02 – BMA_Coopération multilatérale
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 02 – BMA_Coopération multilatérale |  |  | 0 |  |  | 0 |
-|  |  |  | 0 |  |  | 0 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 02 – BMA_Coopération multilatérale | Prévision LFI y.c. FdC et AdP |  |  | 0 |  |  | 0 |
+| + | Réalisation |  |  | 0 |  |  | 0 |
 <!-- /tableau -->

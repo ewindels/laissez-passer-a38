@@ -537,40 +537,32 @@ L’échéancier conventionnel de versement de TVA nette a été respecté à 10
 
 ### 2013 / AUTORISATIONS D’ENGAGEMENT
 
-<!-- tableau id=p028-t254 pages=28 -->
+<!-- tableau id=p028-t254 pages=28 lignes="Prévision LFI 2013|Consommation 2013" -->
 2013 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | + | Titre 7 › Dépenses d’opérations financières | Total y.c. FDC et ADP prévus en LFI |
-| --- | --- | --- | --- |
-| Prévision LFI 2013 |  |  |  |
-| Consommation 2013 |  |  |  |
-| 01 | Avance à l’ACOSS de la fraction de | 500 000 000 | 500 000 000 |
-|  | TVA affectée aux organismes de sécurité sociale en compensation des exonérations de cotisations sur les heures supplémentaires | 480 447 080 |  |
-|  | (nouveau) |  |  |
-| Total des AE prévues en LFI |  | 500 000 000 | 500 000 000 |
-| Ouvertures par voie de FDC et ADP |  |  |  |
-| Ouvertures / annulations (hors FDC et ADP) |  |  |  |
-| Total des AE ouvertes |  | 500 000 000 |  |
-| Total des AE consommées |  | 480 447 080 |  |
+| Numéro et intitulé de l’action / sous-action | + |  | Titre 7 › Dépenses d’opérations financières | Total y.c. FDC et ADP prévus en LFI |
+| --- | --- | --- | --- | --- |
+| 01 | Avance à l’ACOSS de la fraction de TVA affectée aux organismes de sécurité sociale en compensation des exonérations de cotisations sur les heures supplémentaires (nouveau) | Prévision LFI 2013 | 500 000 000 | 500 000 000 |
+| + |  | Consommation 2013 | 480 447 080 |  |
+| Total des AE prévues en LFI |  |  | 500 000 000 | 500 000 000 |
+| Ouvertures par voie de FDC et ADP Ouvertures / annulations (hors FDC et ADP) |  |  |  |  |
+| Total des AE ouvertes |  |  | 500 000 000 |  |
+| Total des AE consommées |  |  | 480 447 080 |  |
 <!-- /tableau -->
 
 ### 2013 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p028-t469 pages=28 -->
+<!-- tableau id=p028-t469 pages=28 lignes="Prévision LFI 2013|Consommation 2013" -->
 2013 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | + | Titre 7 › Dépenses d’opérations financières | Total y.c. FDC et ADP prévus en LFI |
-| --- | --- | --- | --- |
-| Prévision LFI 2013 |  |  |  |
-| Consommation 2013 |  |  |  |
-| 01 | Avance à l’ACOSS de la fraction de | 500 000 000 | 500 000 000 |
-|  | TVA affectée aux organismes de sécurité sociale en compensation des exonérations de cotisations sur les heures supplémentaires | 480 447 080 |  |
-|  | (nouveau) |  |  |
-| Total des CP prévus en LFI |  | 500 000 000 | 500 000 000 |
-| Ouvertures par voie de FDC et ADP |  |  |  |
-| Ouvertures / annulations (hors FDC et ADP) |  |  |  |
-| Total des CP ouverts |  | 500 000 000 |  |
-| Total des CP consommés |  | 480 447 080 |  |
+| Numéro et intitulé de l’action / sous-action | + |  | Titre 7 › Dépenses d’opérations financières | Total y.c. FDC et ADP prévus en LFI |
+| --- | --- | --- | --- | --- |
+| 01 | Avance à l’ACOSS de la fraction de TVA affectée aux organismes de sécurité sociale en compensation des exonérations de cotisations sur les heures supplémentaires (nouveau) | Prévision LFI 2013 | 500 000 000 | 500 000 000 |
+| + |  | Consommation 2013 | 480 447 080 |  |
+| Total des CP prévus en LFI |  |  | 500 000 000 | 500 000 000 |
+| Ouvertures par voie de FDC et ADP Ouvertures / annulations (hors FDC et ADP) |  |  |  |  |
+| Total des CP ouverts |  |  | 500 000 000 |  |
+| Total des CP consommés |  |  | 480 447 080 |  |
 <!-- /tableau -->
 
 <!-- p. 29 -->
@@ -617,18 +609,18 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 ### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-<!-- tableau id=p031-t221 pages=31 -->
+<!-- tableau id=p031-t221 pages=31 lignes="Prévision LFI|Consommation" -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI Consommation |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Avance à l’ACOSS de la fraction |  | 500 000 000 | 500 000 000 |  | 500 000 000 | 500 000 000 |
-|  | de TVA affectée aux organismes de sécurité sociale en compensation des exonérations de cotisations sur les heures supplémentaires (nouveau) |  | 480 447 080 | 480 447 080 |  | 480 447 080 | 480 447 080 |
-| Total des crédits prévus en LFI |  |  | 500 000 000 | 500 000 000 |  | 500 000 000 | 500 000 000 |
-| Ouvertures / annulations y.c. FDC et ADP |  |  |  |  |  |  |  |
-| Total des crédits ouverts |  |  | 500 000 000 | 500 000 000 |  | 500 000 000 | 500 000 000 |
-| Total des crédits consommés |  |  | 480 447 080 | 480 447 080 |  | 480 447 080 | 480 447 080 |
-| Crédits ouverts - crédits consommés |  |  | \+19 552 920 | \+19 552 920 |  | \+19 552 920 | \+19 552 920 |
+| Numéro et intitulé de l’action / sous-action |  |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 | Avance à l’ACOSS de la fraction de TVA affectée aux organismes de sécurité sociale en compensation des exonérations de cotisations sur les heures supplémentaires (nouveau) | Prévision LFI |  | 500 000 000 | 500 000 000 |  | 500 000 000 | 500 000 000 |
+| + |  | Consommation |  | 480 447 080 | 480 447 080 |  | 480 447 080 | 480 447 080 |
+| Total des crédits prévus en LFI |  |  |  | 500 000 000 | 500 000 000 |  | 500 000 000 | 500 000 000 |
+| Ouvertures / annulations y.c. FDC et ADP |  |  |  |  |  |  |  |  |
+| Total des crédits ouverts |  |  |  | 500 000 000 | 500 000 000 |  | 500 000 000 | 500 000 000 |
+| Total des crédits consommés |  |  |  | 480 447 080 | 480 447 080 |  | 480 447 080 | 480 447 080 |
+| Crédits ouverts - crédits consommés |  |  |  | \+19 552 920 | \+19 552 920 |  | \+19 552 920 | \+19 552 920 |
 <!-- /tableau -->
 
 (*) hors FDC et ADP pour les montants de la LFI
@@ -811,38 +803,32 @@ AVANCE À L’AGENCE CENTRALE DES ORGANISMES DE SÉCURITÉ SOCIALE (ACOSS) DE LA
 
 ### 2013 / AUTORISATIONS D’ENGAGEMENT
 
-<!-- tableau id=p037-t254 pages=37 -->
+<!-- tableau id=p037-t254 pages=37 lignes="Prévision LFI 2013|Consommation 2013" -->
 2013 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | + | Titre 7 › Dépenses d’opérations financières | Total y.c. FDC et ADP prévus en LFI |
-| --- | --- | --- | --- |
-| Prévision LFI 2013 |  |  |  |
-| Consommation 2013 |  |  |  |
-| 01 | Avance à l’ACOSS de la fraction de | 190 000 000 | 190 000 000 |
-|  | TVA affectée aux organismes de sécurité sociale en compensation de l’exonération de cotisations sociales sur les services à la personne (nouveau) | 181 951 805 |  |
-| Total des AE prévues en LFI |  | 190 000 000 | 190 000 000 |
-| Ouvertures par voie de FDC et ADP |  |  |  |
-| Ouvertures / annulations (hors FDC et ADP) |  |  |  |
-| Total des AE ouvertes |  | 190 000 000 |  |
-| Total des AE consommées |  | 181 951 805 |  |
+| Numéro et intitulé de l’action / sous-action | + |  | Titre 7 › Dépenses d’opérations financières | Total y.c. FDC et ADP prévus en LFI |
+| --- | --- | --- | --- | --- |
+| 01 | Avance à l’ACOSS de la fraction de TVA affectée aux organismes de sécurité sociale en compensation de l’exonération de cotisations sociales sur les services à la personne (nouveau) | Prévision LFI 2013 | 190 000 000 | 190 000 000 |
+| + |  | Consommation 2013 | 181 951 805 |  |
+| Total des AE prévues en LFI |  |  | 190 000 000 | 190 000 000 |
+| Ouvertures par voie de FDC et ADP Ouvertures / annulations (hors FDC et ADP) |  |  |  |  |
+| Total des AE ouvertes |  |  | 190 000 000 |  |
+| Total des AE consommées |  |  | 181 951 805 |  |
 <!-- /tableau -->
 
 ### 2013 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p037-t469 pages=37 -->
+<!-- tableau id=p037-t469 pages=37 lignes="Prévision LFI 2013|Consommation 2013" -->
 2013 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | + | Titre 7 › Dépenses d’opérations financières | Total y.c. FDC et ADP prévus en LFI |
-| --- | --- | --- | --- |
-| Prévision LFI 2013 |  |  |  |
-| Consommation 2013 |  |  |  |
-| 01 | Avance à l’ACOSS de la fraction de | 190 000 000 | 190 000 000 |
-|  | TVA affectée aux organismes de sécurité sociale en compensation de l’exonération de cotisations sociales sur les services à la personne (nouveau) | 181 951 805 |  |
-| Total des CP prévus en LFI |  | 190 000 000 | 190 000 000 |
-| Ouvertures par voie de FDC et ADP |  |  |  |
-| Ouvertures / annulations (hors FDC et ADP) |  |  |  |
-| Total des CP ouverts |  | 190 000 000 |  |
-| Total des CP consommés |  | 181 951 805 |  |
+| Numéro et intitulé de l’action / sous-action | + |  | Titre 7 › Dépenses d’opérations financières | Total y.c. FDC et ADP prévus en LFI |
+| --- | --- | --- | --- | --- |
+| 01 | Avance à l’ACOSS de la fraction de TVA affectée aux organismes de sécurité sociale en compensation de l’exonération de cotisations sociales sur les services à la personne (nouveau) | Prévision LFI 2013 | 190 000 000 | 190 000 000 |
+| + |  | Consommation 2013 | 181 951 805 |  |
+| Total des CP prévus en LFI |  |  | 190 000 000 | 190 000 000 |
+| Ouvertures par voie de FDC et ADP Ouvertures / annulations (hors FDC et ADP) |  |  |  |  |
+| Total des CP ouverts |  |  | 190 000 000 |  |
+| Total des CP consommés |  |  | 181 951 805 |  |
 <!-- /tableau -->
 
 <!-- p. 38 -->
@@ -889,19 +875,18 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 ### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-<!-- tableau id=p040-t221 pages=40 -->
+<!-- tableau id=p040-t221 pages=40 lignes="Prévision LFI|Consommation" -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI Consommation |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Avance à l’ACOSS de la fraction |  | 190 000 000 | 190 000 000 |  | 190 000 000 | 190 000 000 |
-|  | de TVA affectée aux organismes de sécurité sociale en compensation de l’exonération de cotisations sociales sur les services à la personne |  | 181 951 805 | 181 951 805 |  | 181 951 805 | 181 951 805 |
-|  | (nouveau) |  |  |  |  |  |  |
-| Total des crédits prévus en LFI |  |  | 190 000 000 | 190 000 000 |  | 190 000 000 | 190 000 000 |
-| Ouvertures / annulations y.c. FDC et ADP |  |  |  |  |  |  |  |
-| Total des crédits ouverts |  |  | 190 000 000 | 190 000 000 |  | 190 000 000 | 190 000 000 |
-| Total des crédits consommés |  |  | 181 951 805 | 181 951 805 |  | 181 951 805 | 181 951 805 |
-| Crédits ouverts - crédits consommés |  |  | \+8 048 195 | \+8 048 195 |  | \+8 048 195 | \+8 048 195 |
+| Numéro et intitulé de l’action / sous-action |  |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 | Avance à l’ACOSS de la fraction de TVA affectée aux organismes de sécurité sociale en compensation de l’exonération de cotisations sociales sur les services à la personne (nouveau) | Prévision LFI |  | 190 000 000 | 190 000 000 |  | 190 000 000 | 190 000 000 |
+| + |  | Consommation |  | 181 951 805 | 181 951 805 |  | 181 951 805 | 181 951 805 |
+| Total des crédits prévus en LFI |  |  |  | 190 000 000 | 190 000 000 |  | 190 000 000 | 190 000 000 |
+| Ouvertures / annulations y.c. FDC et ADP |  |  |  |  |  |  |  |  |
+| Total des crédits ouverts |  |  |  | 190 000 000 | 190 000 000 |  | 190 000 000 | 190 000 000 |
+| Total des crédits consommés |  |  |  | 181 951 805 | 181 951 805 |  | 181 951 805 | 181 951 805 |
+| Crédits ouverts - crédits consommés |  |  |  | \+8 048 195 | \+8 048 195 |  | \+8 048 195 | \+8 048 195 |
 <!-- /tableau -->
 
 (*) hors FDC et ADP pour les montants de la LFI

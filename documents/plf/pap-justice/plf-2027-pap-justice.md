@@ -9954,30 +9954,28 @@ Le Conseil devra proposer au minimum la nomination de 2 postes de premiers prés
 
 ##### AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p285-t267 pages=285 -->
+<!-- tableau id=p285-t267 pages=285 lignes="LFI 2026|PLF 2027" -->
 AUTORISATIONS D'ENGAGEMENT
 
-| Action / Sous-action › LFI 2026 | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Total | FdC et AdP attendus |
-| --- | --- | --- | --- | --- |
-| PLF 2027 |  |  |  |  |
-| 01 – Conseil supérieur de la magistrature | 3 978 491 | 1 483 551 | 5 462 042 | 0 |
-|  | 3 860 818 | 1 580 390 | 5 441 208 | 0 |
-| Totaux | 3 978 491 | 1 483 551 | 5 462 042 | 0 |
-|  | 3 860 818 | 1 580 390 | 5 441 208 | 0 |
+| Action / Sous-action |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Total | FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- |
+| 01 – Conseil supérieur de la magistrature | LFI 2026 | 3 978 491 | 1 483 551 | 5 462 042 | 0 |
+| + | PLF 2027 | 3 860 818 | 1 580 390 | 5 441 208 | 0 |
+| Totaux | LFI 2026 | 3 978 491 | 1 483 551 | 5 462 042 | 0 |
+| + | PLF 2027 | 3 860 818 | 1 580 390 | 5 441 208 | 0 |
 <!-- /tableau -->
 
 ##### CRÉDITS DE PAIEMENTS
 
-<!-- tableau id=p285-t398 pages=285 -->
+<!-- tableau id=p285-t398 pages=285 lignes="LFI 2026|PLF 2027" -->
 CRÉDITS DE PAIEMENTS
 
-| Action / Sous-action › LFI 2026 | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Total | FdC et AdP attendus |
-| --- | --- | --- | --- | --- |
-| PLF 2027 |  |  |  |  |
-| 01 – Conseil supérieur de la magistrature | 3 978 491 | 2 455 357 | 6 433 848 | 0 |
-|  | 3 860 818 | 2 521 958 | 6 382 776 | 0 |
-| Totaux | 3 978 491 | 2 455 357 | 6 433 848 | 0 |
-|  | 3 860 818 | 2 521 958 | 6 382 776 | 0 |
+| Action / Sous-action |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Total | FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- |
+| 01 – Conseil supérieur de la magistrature | LFI 2026 | 3 978 491 | 2 455 357 | 6 433 848 | 0 |
+| + | PLF 2027 | 3 860 818 | 2 521 958 | 6 382 776 | 0 |
+| Totaux | LFI 2026 | 3 978 491 | 2 455 357 | 6 433 848 | 0 |
+| + | PLF 2027 | 3 860 818 | 2 521 958 | 6 382 776 | 0 |
 <!-- /tableau -->
 
 <!-- p. 286 -->

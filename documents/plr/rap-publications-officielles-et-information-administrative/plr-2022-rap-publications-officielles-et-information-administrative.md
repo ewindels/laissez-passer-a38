@@ -435,14 +435,14 @@ Enfin, prévus en LFI pour 2022 à hauteur de 0,5 M€, les encaissements des a
 
 ##### RÉCAPITULATION DES EMPLOIS
 
-<!-- tableau id=p019-t250 pages=19 -->
-| Programme › Prévision LFI Consommation | Emplois rémunérés par l'État › ETPT | Emplois rémunérés par l'État › dont affectés dans un opérateur | Emplois rémunérés par les opérateurs rattachés au programme › Emplois sous plafond * | Emplois rémunérés par les opérateurs rattachés au programme › Emplois hors plafond | Emplois rémunérés par les opérateurs rattachés au programme › Total |
-| --- | --- | --- | --- | --- | --- |
-| P623 – Édition et diffusion |  |  |  |  |  |
-| P624 – Pilotage et ressources humaines | 534 |  |  |  |  |
-|  | 481 |  |  |  |  |
-| Total | 534 |  |  |  |  |
-|  | 481 |  |  |  |  |
+<!-- tableau id=p019-t250 pages=19 lignes="Prévision LFI|Consommation" -->
+| Programme |  | Emplois rémunérés par l'État › ETPT | Emplois rémunérés par l'État › dont affectés dans un opérateur | Emplois rémunérés par les opérateurs rattachés au programme › Emplois sous plafond * | Emplois rémunérés par les opérateurs rattachés au programme › Emplois hors plafond | Emplois rémunérés par les opérateurs rattachés au programme › Total |
+| --- | --- | --- | --- | --- | --- | --- |
+| P623 – Édition et diffusion |  |  |  |  |  |  |
+| P624 – Pilotage et ressources humaines | Prévision LFI | 534 |  |  |  |  |
+| + | Consommation | 481 |  |  |  |  |
+| Total | Prévision LFI | 534 |  |  |  |  |
+| + | Consommation | 481 |  |  |  |  |
 
 * Ces emplois sous plafond font référence aux plafonds des autorisations d'emplois votés en loi de finances initiale 2022 ou, le cas échéant, en lois de finances rectificatives 2022
 <!-- /tableau -->

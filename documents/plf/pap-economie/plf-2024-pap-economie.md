@@ -6001,24 +6001,24 @@ En raison de la nécessité d’articuler le rythme de versement au compte d’a
 
 ##### AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p182-t265 pages=182 -->
+<!-- tableau id=p182-t265 pages=182 lignes="LFI 2023|PLF 2024" -->
 AUTORISATIONS D'ENGAGEMENT
 
-| Action / Sous-action LFI 2023 PLF 2024 | FdC et AdP attendus |
-| --- | --- |
-| Totaux | 0 |
-|  | 0 |
+| Action / Sous-action |  | FdC et AdP attendus |
+| --- | --- | --- |
+| Totaux | LFI 2023 | 0 |
+| + | PLF 2024 | 0 |
 <!-- /tableau -->
 
 ##### CRÉDITS DE PAIEMENTS
 
-<!-- tableau id=p182-t379 pages=182 -->
+<!-- tableau id=p182-t379 pages=182 lignes="LFI 2023|PLF 2024" -->
 CRÉDITS DE PAIEMENTS
 
-| Action / Sous-action LFI 2023 PLF 2024 | FdC et AdP attendus |
-| --- | --- |
-| Totaux | 0 |
-|  | 0 |
+| Action / Sous-action |  | FdC et AdP attendus |
+| --- | --- | --- |
+| Totaux | LFI 2023 | 0 |
+| + | PLF 2024 | 0 |
 <!-- /tableau -->
 
 <!-- p. 183 -->

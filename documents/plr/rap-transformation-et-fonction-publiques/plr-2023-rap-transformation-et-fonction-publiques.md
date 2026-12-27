@@ -849,13 +849,13 @@ Les restes à payer issus des exercices antérieurs ont connu leur plus haut poi
 
 #### ACTION 11 – Etudes
 
-<!-- tableau id=p029-t208 pages=29 -->
+<!-- tableau id=p029-t208 pages=29 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 11 – Etudes
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 11 – Etudes |  | 751 303 | 751 303 |  | 11 018 240 | 11 018 240 |
-|  |  | 6 192 518 | 6 192 518 |  | 12 722 457 | 12 722 457 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 11 – Etudes | Prévision LFI y.c. FdC et AdP |  | 751 303 | 751 303 |  | 11 018 240 | 11 018 240 |
+| + | Réalisation |  | 6 192 518 | 6 192 518 |  | 12 722 457 | 12 722 457 |
 <!-- /tableau -->
 
 Les études comprennent, pour chaque projet immobilier de rénovation lourde, d’une part, des diagnostics préalables à l’élaboration des programmes (étude de structure, diagnostic amiante, étude géotechnique, fouilles archéologiques…), et, d’autre part, des prestations de maîtrise d’œuvre (architecte, bureau d’étude) et d’assistance à maîtrise d’ouvrage tout au long de l’opération (ordonnancement, pilotage et coordination – OPC – des travaux, contrôle technique, sécurité, protection de la santé – SPS – conseil juridique, conseil technique…). Ces dernières sont susceptibles d’entraîner une consommation d’AE jusqu’à la fin de l’opération (ex : assistance à réception de travaux). Les engagements constatés en 2023 sur l’action étude correspondent pour 4 M€ à l’engagement d’études préalables au projet de rénovation de la cité administrative de Nanterre, ainsi qu’à des dépenses de prestations intellectuelles pour les chantiers de rénovation des cités administratives.
@@ -915,13 +915,13 @@ Le décalage de consommation de CP entre les montants réellement exécutés et 
 
 #### ACTION 13 – Acquisitions, construction
 
-<!-- tableau id=p031-t167 pages=31 -->
+<!-- tableau id=p031-t167 pages=31 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 13 – Acquisitions, construction
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 13 – Acquisitions, construction |  |  | 0 |  | 157 517 941 | 157 517 941 |
-|  |  | 46 762 556 | 46 762 556 |  | 185 577 737 | 185 577 737 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 13 – Acquisitions, construction | Prévision LFI y.c. FdC et AdP |  |  | 0 |  | 157 517 941 | 157 517 941 |
+| + | Réalisation |  | 46 762 556 | 46 762 556 |  | 185 577 737 | 185 577 737 |
 <!-- /tableau -->
 
 Certaines opérations immobilières de rénovation des cités administratives de l’État se sont traduites en 2019 par des décisions d’abandonner les sites existants, qui seront cédés, au profit d’acquisitions de nouvelles emprises déjà construites ou d’emprises foncières sur lesquelles des opérations de construction étaient déjà en cours. Le recours à l’acquisition ou la construction ne doit intervenir que dans les cas où ces options sont plus vertueuses que la rénovation, et ce tant sur le plan budgétaire qu’environnemental.
@@ -944,13 +944,13 @@ Les dépenses identifiées en 2023 sur l’action Acquisition construction corre
 
 #### ACTION 14 – Résilience
 
-<!-- tableau id=p031-t665 pages=31 -->
+<!-- tableau id=p031-t665 pages=31 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 14 – Résilience
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 14 – Résilience |  | 150 000 000 | 150 000 000 |  | 150 000 000 | 150 000 000 |
-|  |  | 151 235 303 | 151 235 303 |  | 82 211 218 | 82 211 218 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 14 – Résilience | Prévision LFI y.c. FdC et AdP |  | 150 000 000 | 150 000 000 |  | 150 000 000 | 150 000 000 |
+| + | Réalisation |  | 151 235 303 | 151 235 303 |  | 82 211 218 | 82 211 218 |
 <!-- /tableau -->
 
 <!-- p. 32 -->
@@ -2079,13 +2079,13 @@ Conformément à la convention de mandat du 9 novembre 2023 relative au disposit
 
 #### ACTION 04 – Renouveau démocratique
 
-<!-- tableau id=p065-t167 pages=65 -->
+<!-- tableau id=p065-t167 pages=65 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 04 – Renouveau démocratique
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 04 – Renouveau démocratique |  | 100 000 | 100 000 |  | 100 000 | 100 000 |
-|  |  | 1 385 139 | 1 385 139 |  | 866 487 | 866 487 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 04 – Renouveau démocratique | Prévision LFI y.c. FdC et AdP |  | 100 000 | 100 000 |  | 100 000 | 100 000 |
+| + | Réalisation |  | 1 385 139 | 1 385 139 |  | 866 487 | 866 487 |
 <!-- /tableau -->
 
 Les reports généraux ont été fléchés à hauteur de 3 M€ sur l’action « Renouveau démocratique ». Plusieurs postes de dépense ont été financés sur cette action (1,4 M€ en AE et 0,8 M€ en CP) :
@@ -3795,13 +3795,13 @@ Enfin, un volume de restes à payer pour un montant de 24,3 M€ correspond à d
 
 #### ACTION 01 – Formation des fonctionnaires
 
-<!-- tableau id=p111-t208 pages=111 -->
+<!-- tableau id=p111-t208 pages=111 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 01 – Formation des fonctionnaires
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 – Formation des fonctionnaires | 290 000 | 121 630 679 | 121 920 679 | 290 000 | 121 629 277 | 121 919 277 |
-|  | 158 375 | 123 835 825 | 123 994 200 | 158 375 | 118 157 774 | 118 316 149 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Formation des fonctionnaires | Prévision LFI y.c. FdC et AdP | 290 000 | 121 630 679 | 121 920 679 | 290 000 | 121 629 277 | 121 919 277 |
+| + | Réalisation | 158 375 | 123 835 825 | 123 994 200 | 158 375 | 118 157 774 | 118 316 149 |
 <!-- /tableau -->
 
 La direction générale de l’administration et de la fonction publique (DGAFP) pilote les politiques de formation au sein de la fonction publique à travers la mise en place d’un schéma directeur de la politique de formation professionnelle tout au long de la vie des agents de l’État. Élaboré en lien avec les ministères, ce schéma directeur est un document cadre qui fixe les axes stratégiques et actions prioritaires pour les domaines communs à l’ensemble des ministères. Le schéma directeur défini pour la période 2021-2023 a permis de poursuivre, pour les consolider, les mutualisations, au niveau national (administrations centrales, services déconcentrés, établissements publics et écoles de service public) afin de structurer l’offre de formation dans les domaines transverses, garantir sa qualité, son accessibilité et sa pertinence.
@@ -3916,13 +3916,13 @@ Dans le cadre de la convention d’objectifs et de moyens 2023-2025 en matière 
 
 #### ACTION 02 – Action sociale interministérielle
 
-<!-- tableau id=p115-t430 pages=115 -->
+<!-- tableau id=p115-t430 pages=115 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 02 – Action sociale interministérielle
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 02 – Action sociale interministérielle |  | 150 004 518 | 150 004 518 |  | 155 238 259 | 155 238 259 |
-|  |  | 136 085 952 | 136 085 952 |  | 134 424 509 | 134 424 509 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 02 – Action sociale interministérielle | Prévision LFI y.c. FdC et AdP |  | 150 004 518 | 150 004 518 |  | 155 238 259 | 155 238 259 |
+| + | Réalisation |  | 136 085 952 | 136 085 952 |  | 134 424 509 | 134 424 509 |
 <!-- /tableau -->
 
 L’action sociale interministérielle finance des prestations visant à améliorer, directement ou indirectement, les conditions de travail et de vie des agents de l’État et de leurs familles. Elle s’intègre dans la politique de gestion des ressources humaines de l’État employeur. Les agents de l’État participent à la définition et au suivi des prestations interministérielles d’action sociale, par l’intermédiaire de leurs représentants siégeant au comité interministériel d’action sociale (CIAS) des administrations de l’État. Celui-ci propose les orientations de l’action sociale, conformément à l’article L.731-2 du Code général de la fonction publique. L’action du CIAS est relayée dans les régions par les sections régionales interministérielles d’action sociale (SRIAS). Les prestations interministérielles d’action sociale sont de nature soit individuelle (chèques-vacances, CESU garde d’enfant, aide à l’installation des personnels), directement gérées par la DGAFP au niveau central, soit collective (logement, crèche, restauration) qui font l’objet de délégations de crédits vers le niveau déconcentré.
@@ -5498,13 +5498,13 @@ Cette action regroupe les moyens affectés à la direction interministérielle d
 
 #### ACTION 03 – Renouveau démocratique
 
-<!-- tableau id=p157-t500 pages=157 -->
+<!-- tableau id=p157-t500 pages=157 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 03 – Renouveau démocratique
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 03 – Renouveau démocratique | 260 300 |  | 260 300 | 260 300 |  | 260 300 |
-|  |  |  | 0 |  |  | 0 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 03 – Renouveau démocratique | Prévision LFI y.c. FdC et AdP | 260 300 |  | 260 300 | 260 300 |  | 260 300 |
+| + | Réalisation |  |  | 0 |  |  | 0 |
 <!-- /tableau -->
 
 L’absence d’exécution sur l’action 3 s’explique par la faible volumétrie en emplois et en masse salariale de cette action. En exécution, les dépenses de l’action 3 ont été rattachées à l’action 2.

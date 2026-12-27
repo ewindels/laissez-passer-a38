@@ -2716,13 +2716,13 @@ Concernant les autorisations d’engagement, l’exécution 2021 a été de 221,
 
 #### ACTION 04 – Aide exceptionnelle contrat pro
 
-<!-- tableau id=p073-t161 pages=73 -->
+<!-- tableau id=p073-t161 pages=73 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 04 – Aide exceptionnelle contrat pro
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 04 – Aide exceptionnelle contrat pro |  |  | 0 |  |  | 0 |
-|  |  |  | 0 |  |  | 0 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 04 – Aide exceptionnelle contrat pro | Prévision LFI y.c. FdC et AdP |  |  | 0 |  |  | 0 |
+| + | Réalisation |  |  | 0 |  |  | 0 |
 <!-- /tableau -->
 
 La loi de finance initiale pour 2021 ne prévoyait pas de crédit en autorisation d'engagement et en crédit de paiement sur le programme 102 au titre du dispositif d'aide exceptionnelle aux contrats de professionnalisation.
@@ -4204,26 +4204,26 @@ Commentaire identique à celui de l'indicateur 5.1.
 
 ##### 2020 / AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p111-t259 pages=111 -->
+<!-- tableau id=p111-t259 pages=111 lignes="Prévision LFI 2020|Consommation 2020" -->
 2020 / AUTORISATIONS D'ENGAGEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2020 Consommation 2020 | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
-| --- | --- | --- | --- | --- | --- |
-| 01 – Anticipation et accompagnement des conséquences 404 864 918 des mutations économiques sur l'emploi 112 585 -1 425 614 597 |  |  |  | 404 864 918 | 404 864 918 -1 425 502 011 |
-| › 01.01 – Développement de l'emploi en TPE-PME 281 206 420 1 392 576 -1 320 294 650 |  |  |  | 281 206 420 | 281 206 420 -1 318 902 074 |
-| › 01.02 – Implication des branches et des entreprises dans la 123 658 498 prévention du licenciement et le reclassement des -1 279 991 -105 319 946 salariés |  |  |  | 123 658 498 | 123 658 498 -106 599 937 |
-| 02 – Amélioration de l'insertion dans l'emploi par l'adaptation 114 103 650 1 532 423 213 des qualifications et la reconnaissance des compétences 327 099 064 1 102 552 119 |  |  |  | 1 646 526 863 | 1 646 526 863 1 429 651 183 |
-| › 02.03 – Reconnaissance des compétences acquises par les 1 000 000 personnes 41 695 221 709 |  |  |  | 1 000 000 | 1 000 000 263 404 |
-| › 02.04 – Amélioration de l'accès à la qualification par le 114 103 650 1 531 423 213 développement de l'alternance et de la certification 327 057 369 1 102 330 410 |  |  |  | 1 645 526 863 | 1 645 526 863 1 429 387 779 |
-| 03 – Développement de l'emploi 3 732 163 611 1 221 999 3 819 603 024 |  |  |  | 3 732 163 611 | 3 732 163 611 3 820 825 023 |
-| › 03.01 – Baisse du coût du travail pour faciliter le 2 943 820 242 développement de territoires et de secteurs à forts 2 842 700 055 potentiels d'emploi |  |  |  | 2 943 820 242 | 2 943 820 242 2 842 700 055 |
-| › 03.02 – Promotion de l'activité 788 343 369 1 221 999 798 895 060 |  |  |  | 788 343 369 | 788 343 369 800 117 059 |
-| › 03.03 – Aide à l'embauche 178 007 909 |  |  |  | 0 | 0 178 007 909 |
-| 04 – Plan d'investissement des compétences 864 898 479 314 122 177 1 736 922 345 3 000 000 |  |  |  | 864 898 479 | 2 446 074 997 2 054 044 521 |
-| 05 – Aide exceptionnelle apprentissage |  |  |  | 0 | 0 |
-|  |  |  |  |  | 0 |
-| Total des AE prévues en LFI 114 103 650 6 534 350 221 0 |  |  |  | 6 648 453 871 | 8 229 630 389 |
-| Total des AE consommées 642 555 825 5 233 462 891 3 000 000 |  |  |  |  | 5 879 018 716 |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
+| --- | --- | --- | --- | --- | --- | --- |
+| 01 – Anticipation et accompagnement des conséquences 404 864 918 des mutations économiques sur l'emploi 112 585 -1 425 614 597 |  |  |  |  | 404 864 918 | 404 864 918 -1 425 502 011 |
+| › 01.01 – Développement de l'emploi en TPE-PME 281 206 420 1 392 576 -1 320 294 650 |  |  |  |  | 281 206 420 | 281 206 420 -1 318 902 074 |
+| › 01.02 – Implication des branches et des entreprises dans la 123 658 498 prévention du licenciement et le reclassement des -1 279 991 -105 319 946 salariés |  |  |  |  | 123 658 498 | 123 658 498 -106 599 937 |
+| 02 – Amélioration de l'insertion dans l'emploi par l'adaptation 114 103 650 1 532 423 213 des qualifications et la reconnaissance des compétences 327 099 064 1 102 552 119 |  |  |  |  | 1 646 526 863 | 1 646 526 863 1 429 651 183 |
+| › 02.03 – Reconnaissance des compétences acquises par les 1 000 000 personnes 41 695 221 709 |  |  |  |  | 1 000 000 | 1 000 000 263 404 |
+| › 02.04 – Amélioration de l'accès à la qualification par le 114 103 650 1 531 423 213 développement de l'alternance et de la certification 327 057 369 1 102 330 410 |  |  |  |  | 1 645 526 863 | 1 645 526 863 1 429 387 779 |
+| 03 – Développement de l'emploi 3 732 163 611 1 221 999 3 819 603 024 |  |  |  |  | 3 732 163 611 | 3 732 163 611 3 820 825 023 |
+| › 03.01 – Baisse du coût du travail pour faciliter le 2 943 820 242 développement de territoires et de secteurs à forts 2 842 700 055 potentiels d'emploi |  |  |  |  | 2 943 820 242 | 2 943 820 242 2 842 700 055 |
+| › 03.02 – Promotion de l'activité 788 343 369 1 221 999 798 895 060 |  |  |  |  | 788 343 369 | 788 343 369 800 117 059 |
+| › 03.03 – Aide à l'embauche 178 007 909 |  |  |  |  | 0 | 0 178 007 909 |
+| 04 – Plan d'investissement des compétences 864 898 479 314 122 177 1 736 922 345 3 000 000 |  |  |  |  | 864 898 479 | 2 446 074 997 2 054 044 521 |
+| 05 – Aide exceptionnelle apprentissage | Prévision LFI 2020 |  |  |  | 0 | 0 |
+| + | Consommation 2020 |  |  |  |  | 0 |
+| Total des AE prévues en LFI 114 103 650 6 534 350 221 0 |  |  |  |  | 6 648 453 871 | 8 229 630 389 |
+| Total des AE consommées 642 555 825 5 233 462 891 3 000 000 |  |  |  |  |  | 5 879 018 716 |
 <!-- /tableau -->
 
 ##### 2020 / CRÉDITS DE PAIEMENT
@@ -5918,13 +5918,13 @@ Sur le programme 155, l’exécution est de 15,18 M€ en AE et de 15,66 M€ 
 
 #### ACTION 05 – Aide exceptionnelle apprentissage
 
-<!-- tableau id=p157-t201 pages=157 -->
+<!-- tableau id=p157-t201 pages=157 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 05 – Aide exceptionnelle apprentissage
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 05 – Aide exceptionnelle apprentissage |  |  | 0 |  |  | 0 |
-|  |  |  | 0 |  |  | 0 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 05 – Aide exceptionnelle apprentissage | Prévision LFI y.c. FdC et AdP |  |  | 0 |  |  | 0 |
+| + | Réalisation |  |  | 0 |  |  | 0 |
 <!-- /tableau -->
 
 La loi de finance initiale pour 2021 ne prévoyait pas de crédit en autorisation d'engagement et en crédit de paiement sur le programme 103 au titre du dispositif d'aide exceptionnelle aux contrats d'apprentissage.
@@ -6485,15 +6485,15 @@ A noter également que le versement de la dotation de 2 Md€ le 15 décembre 2
 
 ##### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p171-t510 pages=171 unite="(en milliers d'euros)" -->
+<!-- tableau id=p171-t510 pages=171 unite="(en milliers d'euros)" lignes="Budget initial|Compte financier *" -->
 DÉPENSES PAR DESTINATION
 
-| Destination Budget initial Compte financier * | Personnel | Fonctionnement | Intervention | Investissement | Total |
-| --- | --- | --- | --- | --- | --- |
-| France compétences | 8 213 | 10 346 | 6 699 409 | 3 434 | 6 721 402 |
-|  | 8 213 | 9 106 | 10 732 239 | 3 715 | 10 753 273 |
-| Total | 8 213 | 10 346 | 6 699 409 | 3 434 | 6 721 402 |
-|  | 8 213 | 9 106 | 10 732 239 | 3 715 | 10 753 273 |
+| Destination |  | Personnel | Fonctionnement | Intervention | Investissement | Total |
+| --- | --- | --- | --- | --- | --- | --- |
+| France compétences | Budget initial | 8 213 | 10 346 | 6 699 409 | 3 434 | 6 721 402 |
+| + | Compte financier * | 8 213 | 9 106 | 10 732 239 | 3 715 | 10 753 273 |
+| Total | Budget initial | 8 213 | 10 346 | 6 699 409 | 3 434 | 6 721 402 |
+| + | Compte financier * | 8 213 | 9 106 | 10 732 239 | 3 715 | 10 753 273 |
 
 * Étape du processus de validation du compte financier non indiquée
 <!-- /tableau -->
@@ -6978,34 +6978,34 @@ S’agissant du sous indicateur 2, (part des interventions ayant donné lieu à 
 
 ##### 2020 / AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p187-t259 pages=187 -->
+<!-- tableau id=p187-t259 pages=187 lignes="Prévision LFI 2020|Consommation 2020" -->
 2020 / AUTORISATIONS D'ENGAGEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2020 Consommation 2020 | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
-| --- | --- | --- | --- | --- |
-| 01 – Santé et sécurité au travail 18 235 000 6 350 000 18 659 451 5 639 755 |  |  | 24 585 000 | 24 585 000 24 299 206 |
-| 02 – Qualité et effectivité du droit 1 794 879 15 288 253 465 463 10 615 375 |  |  | 17 083 132 | 17 083 132 11 080 838 |
-| 03 – Dialogue social et démocratie sociale 23 507 009 4 279 350 13 920 067 5 118 263 |  |  | 27 786 359 | 27 786 359 19 038 330 |
-| 04 – Lutte contre le travail illégal |  |  | 0 | 0 |
-|  |  |  |  | 0 |
-| Total des AE prévues en LFI 43 536 888 25 917 603 |  |  | 69 454 491 | 69 454 491 |
-| Total des AE consommées 33 044 981 21 373 393 |  |  |  | 54 418 374 |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
+| --- | --- | --- | --- | --- | --- |
+| 01 – Santé et sécurité au travail 18 235 000 6 350 000 18 659 451 5 639 755 |  |  |  | 24 585 000 | 24 585 000 24 299 206 |
+| 02 – Qualité et effectivité du droit 1 794 879 15 288 253 465 463 10 615 375 |  |  |  | 17 083 132 | 17 083 132 11 080 838 |
+| 03 – Dialogue social et démocratie sociale 23 507 009 4 279 350 13 920 067 5 118 263 |  |  |  | 27 786 359 | 27 786 359 19 038 330 |
+| 04 – Lutte contre le travail illégal | Prévision LFI 2020 |  |  | 0 | 0 |
+| + | Consommation 2020 |  |  |  | 0 |
+| Total des AE prévues en LFI 43 536 888 25 917 603 |  |  |  | 69 454 491 | 69 454 491 |
+| Total des AE consommées 33 044 981 21 373 393 |  |  |  |  | 54 418 374 |
 <!-- /tableau -->
 
 ##### 2020 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p187-t471 pages=187 -->
+<!-- tableau id=p187-t471 pages=187 lignes="Prévision LFI 2020|Consommation 2020" -->
 2020 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2020 Consommation 2020 | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
-| --- | --- | --- | --- | --- |
-| 01 – Santé et sécurité au travail 18 235 000 6 050 000 18 704 512 5 206 660 |  |  | 24 285 000 | 24 285 000 23 911 172 |
-| 02 – Qualité et effectivité du droit 1 794 879 15 288 253 274 122 8 170 771 |  |  | 17 083 132 | 17 083 132 8 444 893 |
-| 03 – Dialogue social et démocratie sociale 19 441 780 38 279 350 13 349 949 37 051 551 |  |  | 57 721 130 | 57 721 130 50 401 500 |
-| 04 – Lutte contre le travail illégal |  |  | 0 | 0 |
-|  |  |  |  | 0 |
-| Total des CP prévus en LFI 39 471 659 59 617 603 |  |  | 99 089 262 | 99 089 262 |
-| Total des CP consommés 32 328 583 50 428 983 |  |  |  | 82 757 565 |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
+| --- | --- | --- | --- | --- | --- |
+| 01 – Santé et sécurité au travail 18 235 000 6 050 000 18 704 512 5 206 660 |  |  |  | 24 285 000 | 24 285 000 23 911 172 |
+| 02 – Qualité et effectivité du droit 1 794 879 15 288 253 274 122 8 170 771 |  |  |  | 17 083 132 | 17 083 132 8 444 893 |
+| 03 – Dialogue social et démocratie sociale 19 441 780 38 279 350 13 349 949 37 051 551 |  |  |  | 57 721 130 | 57 721 130 50 401 500 |
+| 04 – Lutte contre le travail illégal | Prévision LFI 2020 |  |  | 0 | 0 |
+| + | Consommation 2020 |  |  |  | 0 |
+| Total des CP prévus en LFI 39 471 659 59 617 603 |  |  |  | 99 089 262 | 99 089 262 |
+| Total des CP consommés 32 328 583 50 428 983 |  |  |  |  | 82 757 565 |
 <!-- /tableau -->
 
 <!-- p. 188 -->
@@ -7362,13 +7362,13 @@ Le restes à payer avec des paiements prévus en 2022 s'élèvent à 41,58 M€
 
 #### ACTION 01 – Santé et sécurité au travail
 
-<!-- tableau id=p199-t213 pages=199 -->
+<!-- tableau id=p199-t213 pages=199 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 01 – Santé et sécurité au travail
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 – Santé et sécurité au travail |  | 23 855 000 | 23 855 000 |  | 24 155 000 | 24 155 000 |
-|  |  | 24 234 179 | 24 234 179 |  | 24 168 416 | 24 168 416 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Santé et sécurité au travail | Prévision LFI y.c. FdC et AdP |  | 23 855 000 | 23 855 000 |  | 24 155 000 | 24 155 000 |
+| + | Réalisation |  | 24 234 179 | 24 234 179 |  | 24 168 416 | 24 168 416 |
 <!-- /tableau -->
 
 ##### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -7417,13 +7417,13 @@ Les autres dépenses concernent la recherche et l’exploitation des études :
 
 #### ACTION 02 – Qualité et effectivité du droit
 
-<!-- tableau id=p200-t354 pages=200 -->
+<!-- tableau id=p200-t354 pages=200 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 02 – Qualité et effectivité du droit
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 02 – Qualité et effectivité du droit |  | 17 585 021 | 17 585 021 |  | 17 585 021 | 17 585 021 |
-|  |  | 9 355 201 | 9 355 201 |  | 4 933 840 | 4 933 840 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 02 – Qualité et effectivité du droit | Prévision LFI y.c. FdC et AdP |  | 17 585 021 | 17 585 021 |  | 17 585 021 | 17 585 021 |
+| + | Réalisation |  | 9 355 201 | 9 355 201 |  | 4 933 840 | 4 933 840 |
 <!-- /tableau -->
 
 ##### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -7544,13 +7544,13 @@ Enfin, s’agissant du soutien aux acteurs du dialogue social au niveau territor
 
 #### ACTION 04 – Lutte contre le travail illégal
 
-<!-- tableau id=p203-t560 pages=203 -->
+<!-- tableau id=p203-t560 pages=203 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 04 – Lutte contre le travail illégal
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 04 – Lutte contre le travail illégal |  |  | 0 |  |  | 0 |
-|  |  |  | 0 |  |  | 0 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 04 – Lutte contre le travail illégal | Prévision LFI y.c. FdC et AdP |  |  | 0 |  |  | 0 |
+| + | Réalisation |  |  | 0 |  |  | 0 |
 <!-- /tableau -->
 
 ##### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -9515,13 +9515,13 @@ Le premier poste des dépenses d’assistance technique correspond en 2021 aux d
 
 #### ACTION 08 – Fonctionnement des services
 
-<!-- tableau id=p249-t161 pages=249 -->
+<!-- tableau id=p249-t161 pages=249 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 08 – Fonctionnement des services
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 08 – Fonctionnement des services |  | 2 589 118 | 2 589 118 |  | 2 806 597 | 2 806 597 |
-|  | 43 805 | 2 536 924 | 2 580 729 | 43 805 | 2 627 111 | 2 670 916 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 08 – Fonctionnement des services | Prévision LFI y.c. FdC et AdP |  | 2 589 118 | 2 589 118 |  | 2 806 597 | 2 806 597 |
+| + | Réalisation | 43 805 | 2 536 924 | 2 580 729 | 43 805 | 2 627 111 | 2 670 916 |
 <!-- /tableau -->
 
 En LFI 2021, l'action n°08 porte, pour le Ministère chargé du travail, les crédits relatifs :
@@ -9598,13 +9598,13 @@ En gestion 2021, aucun nouveau projet n’a finalement été présenté par Expe
 
 #### ACTION 09 – Systèmes d'information
 
-<!-- tableau id=p251-t161 pages=251 -->
+<!-- tableau id=p251-t161 pages=251 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 09 – Systèmes d'information
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 09 – Systèmes d'information |  | 20 362 887 | 20 362 887 |  | 15 860 853 | 15 860 853 |
-|  | 9 772 | 29 391 808 | 29 401 580 | 9 772 | 23 435 129 | 23 444 901 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 09 – Systèmes d'information | Prévision LFI y.c. FdC et AdP |  | 20 362 887 | 20 362 887 |  | 15 860 853 | 15 860 853 |
+| + | Réalisation | 9 772 | 29 391 808 | 29 401 580 | 9 772 | 23 435 129 | 23 444 901 |
 <!-- /tableau -->
 
 L’action n°09 porte les dépenses liées aux systèmes d’information dans le champ des projets applicatifs des domaines travail, emploi et formation professionnelle (étude, développement, maintenance) et à l’informatique statistique. Ces dépenses ne concernent que l’administration centrale.
@@ -9694,13 +9694,13 @@ Aucune dépense d’intervention n’est constatée en 2021 sur l’action n° 9
 
 #### ACTION 11 – Communication
 
-<!-- tableau id=p253-t375 pages=253 -->
+<!-- tableau id=p253-t375 pages=253 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 11 – Communication
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 11 – Communication |  | 3 417 236 | 3 417 236 |  | 3 489 743 | 3 489 743 |
-|  |  | 6 891 460 | 6 891 460 |  | 5 599 093 | 5 599 093 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 11 – Communication | Prévision LFI y.c. FdC et AdP |  | 3 417 236 | 3 417 236 |  | 3 489 743 | 3 489 743 |
+| + | Réalisation |  | 6 891 460 | 6 891 460 |  | 5 599 093 | 5 599 093 |
 <!-- /tableau -->
 
 L’action n° 11 couvre les dépenses de communication se rapportant aux champs du travail, de l’emploi, de la formation professionnelle et du dialogue social.
@@ -9864,13 +9864,13 @@ Dans ce cadre, la DARES a notamment participé au financement de la Chaire de s�
 
 #### ACTION 13 – Politique des ressources humaines
 
-<!-- tableau id=p257-t636 pages=257 -->
+<!-- tableau id=p257-t636 pages=257 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 13 – Politique des ressources humaines
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 13 – Politique des ressources humaines |  | 30 361 461 | 30 361 461 |  | 29 432 219 | 29 432 219 |
-|  | 42 480 | 26 733 143 | 26 775 623 | 42 480 | 25 575 569 | 25 618 049 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 13 – Politique des ressources humaines | Prévision LFI y.c. FdC et AdP |  | 30 361 461 | 30 361 461 |  | 29 432 219 | 29 432 219 |
+| + | Réalisation | 42 480 | 26 733 143 | 26 775 623 | 42 480 | 25 575 569 | 25 618 049 |
 <!-- /tableau -->
 
 L’action n° 13 regroupe les dépenses de personnel hors masse salariale suivantes :
@@ -10337,15 +10337,15 @@ AUTORISATIONS BUDGÉTAIRES
 
 ##### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p268-t699 pages=268 unite="(en milliers d'euros)" -->
+<!-- tableau id=p268-t699 pages=268 unite="(en milliers d'euros)" lignes="Budget initial|Compte financier *" -->
 DÉPENSES PAR DESTINATION
 
-| Destination › Budget initial Compte financier * | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| INTEFP | 8 620 | 7 392 | 8 044 | 0 | 0 | 962 | 865 | 16 974 | 17 529 |
-|  | 7 571 | 5 189 | 4 913 | 0 | 0 | 1 147 | 755 | 13 907 | 13 239 |
-| Total | 8 620 | 7 392 | 8 044 | 0 | 0 | 962 | 865 | 16 974 | 17 529 |
-|  | 7 571 | 5 189 | 4 913 | 0 | 0 | 1 147 | 755 | 13 907 | 13 239 |
+| Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| INTEFP | Budget initial | 8 620 | 7 392 | 8 044 | 0 | 0 | 962 | 865 | 16 974 | 17 529 |
+| + | Compte financier * | 7 571 | 5 189 | 4 913 | 0 | 0 | 1 147 | 755 | 13 907 | 13 239 |
+| Total | Budget initial | 8 620 | 7 392 | 8 044 | 0 | 0 | 962 | 865 | 16 974 | 17 529 |
+| + | Compte financier * | 7 571 | 5 189 | 4 913 | 0 | 0 | 1 147 | 755 | 13 907 | 13 239 |
 
 * Voté
 <!-- /tableau -->

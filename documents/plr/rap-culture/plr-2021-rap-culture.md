@@ -1669,13 +1669,13 @@ Ces subventions, versées aux associations sur l’ensemble du territoire, visen
 
 #### ACTION 02 – Architecture et espaces protégés
 
-<!-- tableau id=p049-t161 pages=49 -->
+<!-- tableau id=p049-t161 pages=49 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 02 – Architecture et espaces protégés
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 02 – Architecture et espaces protégés |  | 32 576 588 | 32 576 588 |  | 32 676 588 | 32 676 588 |
-|  |  | 30 010 781 | 30 010 781 |  | 30 729 938 | 30 729 938 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 02 – Architecture et espaces protégés | Prévision LFI y.c. FdC et AdP |  | 32 576 588 | 32 576 588 |  | 32 676 588 | 32 676 588 |
+| + | Réalisation |  | 30 010 781 | 30 010 781 |  | 30 729 938 | 30 729 938 |
 <!-- /tableau -->
 
 ##### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -1768,13 +1768,13 @@ L’écart à la LFI, d’un montant de 0,37 M€ en AE=CP, s’explique par un
 
 #### ACTION 03 – Patrimoine des musées de France
 
-<!-- tableau id=p051-t188 pages=51 -->
+<!-- tableau id=p051-t188 pages=51 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 03 – Patrimoine des musées de France
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 03 – Patrimoine des musées de France |  | 359 508 095 | 359 508 095 |  | 363 610 632 | 363 610 632 |
-|  |  | 496 522 906 | 496 522 906 |  | 495 920 682 | 495 920 682 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 03 – Patrimoine des musées de France | Prévision LFI y.c. FdC et AdP |  | 359 508 095 | 359 508 095 |  | 363 610 632 | 363 610 632 |
+| + | Réalisation |  | 496 522 906 | 496 522 906 |  | 495 920 682 | 495 920 682 |
 <!-- /tableau -->
 
 ##### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -2131,13 +2131,13 @@ Au total et toutes natures de dépenses confondues, le Fonds du patrimoine a per
 
 #### ACTION 09 – Patrimoine archéologique
 
-<!-- tableau id=p060-t161 pages=60 -->
+<!-- tableau id=p060-t161 pages=60 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 09 – Patrimoine archéologique
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 09 – Patrimoine archéologique |  | 142 972 761 | 142 972 761 |  | 142 972 761 | 142 972 761 |
-|  |  | 146 533 254 | 146 533 254 |  | 147 364 846 | 147 364 846 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 09 – Patrimoine archéologique | Prévision LFI y.c. FdC et AdP |  | 142 972 761 | 142 972 761 |  | 142 972 761 | 142 972 761 |
+| + | Réalisation |  | 146 533 254 | 146 533 254 |  | 147 364 846 | 147 364 846 |
 <!-- /tableau -->
 
 ##### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -4230,15 +4230,15 @@ AUTORISATIONS BUDGÉTAIRES
 
 ##### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p108-t568 pages=108 unite="(en milliers d'euros)" -->
+<!-- tableau id=p108-t568 pages=108 unite="(en milliers d'euros)" lignes="Budget initial|Compte financier *" -->
 DÉPENSES PAR DESTINATION
 
-| Destination › Budget initial Compte financier * | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| ligne unique | 3 570 | 2 280 | 2 480 | 0 | 0 | 21 280 | 51 353 | 27 130 | 57 403 |
-|  | 2 655 | 8 404 | 3 655 | 0 | 0 | 83 247 | 53 920 | 94 306 | 60 231 |
-| Total | 3 570 | 2 280 | 2 480 | 0 | 0 | 21 280 | 51 353 | 27 130 | 57 403 |
-|  | 2 655 | 8 404 | 3 655 | 0 | 0 | 83 247 | 53 920 | 94 306 | 60 231 |
+| Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| ligne unique | Budget initial | 3 570 | 2 280 | 2 480 | 0 | 0 | 21 280 | 51 353 | 27 130 | 57 403 |
+| + | Compte financier * | 2 655 | 8 404 | 3 655 | 0 | 0 | 83 247 | 53 920 | 94 306 | 60 231 |
+| Total | Budget initial | 3 570 | 2 280 | 2 480 | 0 | 0 | 21 280 | 51 353 | 27 130 | 57 403 |
+| + | Compte financier * | 2 655 | 8 404 | 3 655 | 0 | 0 | 83 247 | 53 920 | 94 306 | 60 231 |
 
 * Étape du processus de validation du compte financier non indiquée
 <!-- /tableau -->
@@ -5026,15 +5026,15 @@ TRÉSORERIE
 
 ##### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p126-t256 pages=126 unite="(en milliers d'euros)" -->
+<!-- tableau id=p126-t256 pages=126 unite="(en milliers d'euros)" lignes="Budget initial|Compte financier *" -->
 DÉPENSES PAR DESTINATION
 
-| Destination Budget initial Compte financier * | Personnel | Fonctionnement | Intervention | Investissement | Total |
-| --- | --- | --- | --- | --- | --- |
-| ligne unique | 9 364 | 3 610 | 0 | 3 620 | 16 594 |
-|  | 0 | 0 | 0 | 0 | 0 |
-| Total | 9 364 | 3 610 | 0 | 3 620 | 16 594 |
-|  | 0 | 0 | 0 | 0 | 0 |
+| Destination |  | Personnel | Fonctionnement | Intervention | Investissement | Total |
+| --- | --- | --- | --- | --- | --- | --- |
+| ligne unique | Budget initial | 9 364 | 3 610 | 0 | 3 620 | 16 594 |
+| + | Compte financier * | 0 | 0 | 0 | 0 | 0 |
+| Total | Budget initial | 9 364 | 3 610 | 0 | 3 620 | 16 594 |
+| + | Compte financier * | 0 | 0 | 0 | 0 | 0 |
 
 * Étape du processus de validation du compte financier non indiquée
 <!-- /tableau -->
@@ -6148,15 +6148,15 @@ AUTORISATIONS BUDGÉTAIRES
 
 ##### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p150-t568 pages=150 unite="(en milliers d'euros)" -->
+<!-- tableau id=p150-t568 pages=150 unite="(en milliers d'euros)" lignes="Budget initial|Compte financier *" -->
 DÉPENSES PAR DESTINATION
 
-| Destination › Budget initial Compte financier * | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| ligne unique | 2 438 | 5 351 | 5 216 | 0 | 0 | 14 828 | 4 514 | 22 617 | 12 168 |
-|  | 1 975 | 5 346 | 4 394 | 0 | 0 | 2 747 | 2 293 | 10 068 | 8 662 |
-| Total | 2 438 | 5 351 | 5 216 | 0 | 0 | 14 828 | 4 514 | 22 617 | 12 168 |
-|  | 1 975 | 5 346 | 4 394 | 0 | 0 | 2 747 | 2 293 | 10 068 | 8 662 |
+| Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| ligne unique | Budget initial | 2 438 | 5 351 | 5 216 | 0 | 0 | 14 828 | 4 514 | 22 617 | 12 168 |
+| + | Compte financier * | 1 975 | 5 346 | 4 394 | 0 | 0 | 2 747 | 2 293 | 10 068 | 8 662 |
+| Total | Budget initial | 2 438 | 5 351 | 5 216 | 0 | 0 | 14 828 | 4 514 | 22 617 | 12 168 |
+| + | Compte financier * | 1 975 | 5 346 | 4 394 | 0 | 0 | 2 747 | 2 293 | 10 068 | 8 662 |
 
 * Étape du processus de validation du compte financier non indiquée
 <!-- /tableau -->
@@ -6388,15 +6388,15 @@ AUTORISATIONS BUDGÉTAIRES
 
 ##### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p155-t568 pages=155 unite="(en milliers d'euros)" -->
+<!-- tableau id=p155-t568 pages=155 unite="(en milliers d'euros)" lignes="Budget initial|Compte financier *" -->
 DÉPENSES PAR DESTINATION
 
-| Destination › Budget initial Compte financier * | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| ligne unique | 323 | 529 | 529 | 0 | 0 | 79 | 79 | 931 | 931 |
-|  | 327 | 705 | 702 | 0 | 0 | 32 | 23 | 1 064 | 1 052 |
-| Total | 323 | 529 | 529 | 0 | 0 | 79 | 79 | 931 | 931 |
-|  | 327 | 705 | 702 | 0 | 0 | 32 | 23 | 1 064 | 1 052 |
+| Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| ligne unique | Budget initial | 323 | 529 | 529 | 0 | 0 | 79 | 79 | 931 | 931 |
+| + | Compte financier * | 327 | 705 | 702 | 0 | 0 | 32 | 23 | 1 064 | 1 052 |
+| Total | Budget initial | 323 | 529 | 529 | 0 | 0 | 79 | 79 | 931 | 931 |
+| + | Compte financier * | 327 | 705 | 702 | 0 | 0 | 32 | 23 | 1 064 | 1 052 |
 
 * Étape du processus de validation du compte financier non indiquée
 <!-- /tableau -->
@@ -6626,15 +6626,15 @@ AUTORISATIONS BUDGÉTAIRES
 
 ##### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p160-t568 pages=160 unite="(en milliers d'euros)" -->
+<!-- tableau id=p160-t568 pages=160 unite="(en milliers d'euros)" lignes="Budget initial|Compte financier *" -->
 DÉPENSES PAR DESTINATION
 
-| Destination › Budget initial Compte financier * | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| ligne unique | 3 345 | 8 104 | 8 718 | 0 | 0 | 2 845 | 2 047 | 14 294 | 14 109 |
-|  | 3 199 | 6 825 | 6 389 | 0 | 0 | 1 115 | 1 169 | 11 139 | 10 757 |
-| Total | 3 345 | 8 104 | 8 718 | 0 | 0 | 2 845 | 2 047 | 14 294 | 14 109 |
-|  | 3 199 | 6 825 | 6 389 | 0 | 0 | 1 115 | 1 169 | 11 139 | 10 757 |
+| Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| ligne unique | Budget initial | 3 345 | 8 104 | 8 718 | 0 | 0 | 2 845 | 2 047 | 14 294 | 14 109 |
+| + | Compte financier * | 3 199 | 6 825 | 6 389 | 0 | 0 | 1 115 | 1 169 | 11 139 | 10 757 |
+| Total | Budget initial | 3 345 | 8 104 | 8 718 | 0 | 0 | 2 845 | 2 047 | 14 294 | 14 109 |
+| + | Compte financier * | 3 199 | 6 825 | 6 389 | 0 | 0 | 1 115 | 1 169 | 11 139 | 10 757 |
 
 * Étape du processus de validation du compte financier non indiquée
 <!-- /tableau -->
@@ -6913,15 +6913,15 @@ TRÉSORERIE
 
 ##### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p167-t646 pages=167 unite="(en milliers d'euros)" -->
+<!-- tableau id=p167-t646 pages=167 unite="(en milliers d'euros)" lignes="Budget initial|Compte financier *" -->
 DÉPENSES PAR DESTINATION
 
-| Destination Budget initial Compte financier * | Personnel | Fonctionnement | Intervention | Investissement | Total |
-| --- | --- | --- | --- | --- | --- |
-| ligne unique | 0 | 0 | 0 | 0 | 0 |
-|  | 0 | 0 | 0 | 0 | 0 |
-| Total | 0 | 0 | 0 | 0 | 0 |
-|  | 0 | 0 | 0 | 0 | 0 |
+| Destination |  | Personnel | Fonctionnement | Intervention | Investissement | Total |
+| --- | --- | --- | --- | --- | --- | --- |
+| ligne unique | Budget initial | 0 | 0 | 0 | 0 | 0 |
+| + | Compte financier * | 0 | 0 | 0 | 0 | 0 |
+| Total | Budget initial | 0 | 0 | 0 | 0 | 0 |
+| + | Compte financier * | 0 | 0 | 0 | 0 | 0 |
 
 * Étape du processus de validation du compte financier non indiquée
 <!-- /tableau -->
@@ -9356,15 +9356,15 @@ AUTORISATIONS BUDGÉTAIRES
 
 ##### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p231-t705 pages=231 unite="(en milliers d'euros)" -->
+<!-- tableau id=p231-t705 pages=231 unite="(en milliers d'euros)" lignes="Budget initial|Compte financier *" -->
 DÉPENSES PAR DESTINATION
 
-| Destination › Budget initial Compte financier * | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Destination Unique | 6 967 | 3 474 | 3 717 | 0 | 0 | 874 | 997 | 11 314 | 11 681 |
-|  | 6 729 | 3 283 | 3 094 | 0 | 0 | 1 053 | 610 | 11 064 | 10 433 |
-| Total | 6 967 | 3 474 | 3 717 | 0 | 0 | 874 | 997 | 11 314 | 11 681 |
-|  | 6 729 | 3 283 | 3 094 | 0 | 0 | 1 053 | 610 | 11 064 | 10 433 |
+| Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Destination Unique | Budget initial | 6 967 | 3 474 | 3 717 | 0 | 0 | 874 | 997 | 11 314 | 11 681 |
+| + | Compte financier * | 6 729 | 3 283 | 3 094 | 0 | 0 | 1 053 | 610 | 11 064 | 10 433 |
+| Total | Budget initial | 6 967 | 3 474 | 3 717 | 0 | 0 | 874 | 997 | 11 314 | 11 681 |
+| + | Compte financier * | 6 729 | 3 283 | 3 094 | 0 | 0 | 1 053 | 610 | 11 064 | 10 433 |
 
 * Voté
 <!-- /tableau -->
@@ -9965,15 +9965,15 @@ AUTORISATIONS BUDGÉTAIRES
 
 ##### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p243-t682 pages=243 unite="(en milliers d'euros)" -->
+<!-- tableau id=p243-t682 pages=243 unite="(en milliers d'euros)" lignes="Budget initial|Compte financier *" -->
 DÉPENSES PAR DESTINATION
 
-| Destination › Budget initial Compte financier * | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Destination unique | 1 325 | 4 865 | 7 003 | 2 998 | 2 992 | 9 114 | 9 192 | 18 302 | 20 512 |
-|  | 1 386 | 4 355 | 7 267 | 6 261 | 6 323 | 4 593 | 4 173 | 16 596 | 19 150 |
-| Total | 1 325 | 4 865 | 7 003 | 2 998 | 2 992 | 9 114 | 9 192 | 18 302 | 20 512 |
-|  | 1 386 | 4 355 | 7 267 | 6 261 | 6 323 | 4 593 | 4 173 | 16 596 | 19 150 |
+| Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Destination unique | Budget initial | 1 325 | 4 865 | 7 003 | 2 998 | 2 992 | 9 114 | 9 192 | 18 302 | 20 512 |
+| + | Compte financier * | 1 386 | 4 355 | 7 267 | 6 261 | 6 323 | 4 593 | 4 173 | 16 596 | 19 150 |
+| Total | Budget initial | 1 325 | 4 865 | 7 003 | 2 998 | 2 992 | 9 114 | 9 192 | 18 302 | 20 512 |
+| + | Compte financier * | 1 386 | 4 355 | 7 267 | 6 261 | 6 323 | 4 593 | 4 173 | 16 596 | 19 150 |
 
 * Voté
 <!-- /tableau -->
@@ -11734,15 +11734,15 @@ AUTORISATIONS BUDGÉTAIRES
 
 ##### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p280-t568 pages=280 unite="(en milliers d'euros)" -->
+<!-- tableau id=p280-t568 pages=280 unite="(en milliers d'euros)" lignes="Budget initial|Compte financier *" -->
 DÉPENSES PAR DESTINATION
 
-| Destination › Budget initial Compte financier * | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Destination unique | 11 005 | 8 539 | 8 539 | 0 | 0 | 780 | 1 230 | 20 325 | 20 775 |
-|  | 9 951 | 7 183 | 5 505 | 0 | 0 | 798 | 1 009 | 17 931 | 16 466 |
-| Total | 11 005 | 8 539 | 8 539 | 0 | 0 | 780 | 1 230 | 20 325 | 20 775 |
-|  | 9 951 | 7 183 | 5 505 | 0 | 0 | 798 | 1 009 | 17 931 | 16 466 |
+| Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Destination unique | Budget initial | 11 005 | 8 539 | 8 539 | 0 | 0 | 780 | 1 230 | 20 325 | 20 775 |
+| + | Compte financier * | 9 951 | 7 183 | 5 505 | 0 | 0 | 798 | 1 009 | 17 931 | 16 466 |
+| Total | Budget initial | 11 005 | 8 539 | 8 539 | 0 | 0 | 780 | 1 230 | 20 325 | 20 775 |
+| + | Compte financier * | 9 951 | 7 183 | 5 505 | 0 | 0 | 798 | 1 009 | 17 931 | 16 466 |
 
 * Voté
 <!-- /tableau -->
@@ -11970,15 +11970,15 @@ AUTORISATIONS BUDGÉTAIRES
 
 ##### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p285-t568 pages=285 unite="(en milliers d'euros)" -->
+<!-- tableau id=p285-t568 pages=285 unite="(en milliers d'euros)" lignes="Budget initial|Compte financier *" -->
 DÉPENSES PAR DESTINATION
 
-| Destination › Budget initial Compte financier * | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Destination unique | 7 641 | 3 648 | 3 543 | 0 | 0 | 1 138 | 1 169 | 12 426 | 12 353 |
-|  | 7 504 | 3 647 | 3 511 | 0 | 0 | 445 | 708 | 11 597 | 11 723 |
-| Total | 7 641 | 3 648 | 3 543 | 0 | 0 | 1 138 | 1 169 | 12 426 | 12 353 |
-|  | 7 504 | 3 647 | 3 511 | 0 | 0 | 445 | 708 | 11 597 | 11 723 |
+| Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Destination unique | Budget initial | 7 641 | 3 648 | 3 543 | 0 | 0 | 1 138 | 1 169 | 12 426 | 12 353 |
+| + | Compte financier * | 7 504 | 3 647 | 3 511 | 0 | 0 | 445 | 708 | 11 597 | 11 723 |
+| Total | Budget initial | 7 641 | 3 648 | 3 543 | 0 | 0 | 1 138 | 1 169 | 12 426 | 12 353 |
+| + | Compte financier * | 7 504 | 3 647 | 3 511 | 0 | 0 | 445 | 708 | 11 597 | 11 723 |
 
 * Voté
 <!-- /tableau -->
@@ -12212,15 +12212,15 @@ AUTORISATIONS BUDGÉTAIRES
 
 ##### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p290-t568 pages=290 unite="(en milliers d'euros)" -->
+<!-- tableau id=p290-t568 pages=290 unite="(en milliers d'euros)" lignes="Budget initial|Compte financier *" -->
 DÉPENSES PAR DESTINATION
 
-| Destination › Budget initial Compte financier * | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Destination unique | 11 143 | 6 294 | 6 294 | 0 | 0 | 1 207 | 1 207 | 18 645 | 18 645 |
-|  | 10 901 | 6 467 | 5 404 | 0 | 0 | 1 391 | 894 | 18 759 | 17 199 |
-| Total | 11 143 | 6 294 | 6 294 | 0 | 0 | 1 207 | 1 207 | 18 645 | 18 645 |
-|  | 10 901 | 6 467 | 5 404 | 0 | 0 | 1 391 | 894 | 18 759 | 17 199 |
+| Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Destination unique | Budget initial | 11 143 | 6 294 | 6 294 | 0 | 0 | 1 207 | 1 207 | 18 645 | 18 645 |
+| + | Compte financier * | 10 901 | 6 467 | 5 404 | 0 | 0 | 1 391 | 894 | 18 759 | 17 199 |
+| Total | Budget initial | 11 143 | 6 294 | 6 294 | 0 | 0 | 1 207 | 1 207 | 18 645 | 18 645 |
+| + | Compte financier * | 10 901 | 6 467 | 5 404 | 0 | 0 | 1 391 | 894 | 18 759 | 17 199 |
 
 * Voté
 <!-- /tableau -->
@@ -12463,15 +12463,15 @@ AUTORISATIONS BUDGÉTAIRES
 
 ##### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p295-t568 pages=295 unite="(en milliers d'euros)" -->
+<!-- tableau id=p295-t568 pages=295 unite="(en milliers d'euros)" lignes="Budget initial|Compte financier *" -->
 DÉPENSES PAR DESTINATION
 
-| Destination › Budget initial Compte financier * | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Destination unique | 7 660 | 4 181 | 4 480 | 0 | 0 | 1 298 | 3 084 | 13 138 | 15 223 |
-|  | 7 832 | 5 409 | 4 211 | 0 | 0 | 2 630 | 3 144 | 15 870 | 15 186 |
-| Total | 7 660 | 4 181 | 4 480 | 0 | 0 | 1 298 | 3 084 | 13 138 | 15 223 |
-|  | 7 832 | 5 409 | 4 211 | 0 | 0 | 2 630 | 3 144 | 15 870 | 15 186 |
+| Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Destination unique | Budget initial | 7 660 | 4 181 | 4 480 | 0 | 0 | 1 298 | 3 084 | 13 138 | 15 223 |
+| + | Compte financier * | 7 832 | 5 409 | 4 211 | 0 | 0 | 2 630 | 3 144 | 15 870 | 15 186 |
+| Total | Budget initial | 7 660 | 4 181 | 4 480 | 0 | 0 | 1 298 | 3 084 | 13 138 | 15 223 |
+| + | Compte financier * | 7 832 | 5 409 | 4 211 | 0 | 0 | 2 630 | 3 144 | 15 870 | 15 186 |
 
 * Voté
 <!-- /tableau -->
@@ -18292,13 +18292,13 @@ Les restes à payer s’élèvent à 32,24 M€. À titres d’exemple, les res
 
 #### ACTION 06 – Action culturelle internationale
 
-<!-- tableau id=p432-t213 pages=432 -->
+<!-- tableau id=p432-t213 pages=432 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 06 – Action culturelle internationale
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 06 – Action culturelle internationale |  | 7 385 969 | 7 385 969 |  | 7 385 969 | 7 385 969 |
-|  |  | 6 864 994 | 6 864 994 |  | 6 856 282 | 6 856 282 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 06 – Action culturelle internationale | Prévision LFI y.c. FdC et AdP |  | 7 385 969 | 7 385 969 |  | 7 385 969 | 7 385 969 |
+| + | Réalisation |  | 6 864 994 | 6 864 994 |  | 6 856 282 | 6 856 282 |
 <!-- /tableau -->
 
 Le montant des dépenses exécuté en 2021 sur le programme 224 au titre de l’action culturelle internationale s’élève à 6,86 M€ en AE et en CP.
@@ -18386,13 +18386,13 @@ Le ministère de la Culture continue d'accompagner l’export des industries cul
 
 #### ACTION 07 – Fonctions de soutien du ministère
 
-<!-- tableau id=p434-t711 pages=434 -->
+<!-- tableau id=p434-t711 pages=434 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 07 – Fonctions de soutien du ministère
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 07 – Fonctions de soutien du ministère | 665 213 470 | 83 027 852 | 748 241 322 | 665 213 470 | 79 273 673 | 744 487 143 |
-|  | 659 817 548 | 79 554 409 | 739 371 957 | 659 817 548 | 76 655 871 | 736 473 419 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 07 – Fonctions de soutien du ministère | Prévision LFI y.c. FdC et AdP | 665 213 470 | 83 027 852 | 748 241 322 | 665 213 470 | 79 273 673 | 744 487 143 |
+| + | Réalisation | 659 817 548 | 79 554 409 | 739 371 957 | 659 817 548 | 76 655 871 | 736 473 419 |
 <!-- /tableau -->
 
 <!-- p. 435 -->

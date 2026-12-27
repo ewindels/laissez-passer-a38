@@ -12277,24 +12277,15 @@ Tableau de financement abrégé (en milliers d’euros)
 
 Avertissement
 
-<!-- tableau id=p310-t182 pages=310 unite="(en milliers d’euros)" -->
+<!-- tableau id=p310-t182 pages=310 unite="(en milliers d’euros)" lignes=Prévision|Consommation -->
 Les dépenses 2014 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
 
-| Destination Prévision Consommation | Personnel | Fonctionnement | Intervention | Investissement | Total |
-| --- | --- | --- | --- | --- | --- |
-|  | 13 408 | 8 411 |  | 544 | 22 363 |
-|  | 12 847 | 8 815 |  | 524 | 22 186 |
-| Centre local du Tampon |  |  |  |  |  |
-| Certifications / DELF-DALF-DILF |  |  |  |  |  |
-| Certifications / TCF |  |  |  |  |  |
-| Coopération en éducation / DCE |  |  |  |  |  |
-| Langue Française / DLF |  |  |  |  |  |
-| Langues et mobilité / DLM |  |  |  |  |  |
-| Reconnaissance diplômes / DRD |  |  |  |  |  |
-| Restauration - Hébergement |  |  |  |  |  |
-| Services communs - Accueil |  |  |  |  |  |
-| Total des crédits prévus | 13 408 | 8 411 |  | 544 | 22 363 |
-| Total des crédits consommés | 12 847 | 8 815 |  | 524 | 22 186 |
+| Destination |  | Personnel | Fonctionnement | Intervention | Investissement | Total |
+| --- | --- | --- | --- | --- | --- | --- |
+| Centre local du Tampon Certifications / DELF-DALF-DILF Certifications / TCF Coopération en éducation / DCE Langue Française / DLF Langues et mobilité / DLM Reconnaissance diplômes / DRD Restauration - Hébergement Services communs - Accueil | Prévision | 13 408 | 8 411 |  | 544 | 22 363 |
+| + | Consommation | 12 847 | 8 815 |  | 524 | 22 186 |
+| Total des crédits prévus |  | 13 408 | 8 411 |  | 544 | 22 363 |
+| Total des crédits consommés |  | 12 847 | 8 815 |  | 524 | 22 186 |
 <!-- /tableau -->
 
 #### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -12707,18 +12698,15 @@ Le montant des investissements au tableau de financement abrégé du compte fina
 
 Avertissement
 
-<!-- tableau id=p319-t182 pages=319 unite="(en milliers d’euros)" -->
+<!-- tableau id=p319-t182 pages=319 unite="(en milliers d’euros)" lignes=Prévision|Consommation -->
 Les dépenses 2014 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
 
-| Destination Prévision Consommation | Personnel | Fonctionnement | Intervention | Investissement | Total |
-| --- | --- | --- | --- | --- | --- |
-|  | 91 765 | 36 932 |  | 4 729 | 133 426 |
-|  | 88 985 | 36 392 |  | 9 264 | 134 641 |
-| Accompagnement pédagogique |  |  |  |  |  |
-| Administration et logistique |  |  |  |  |  |
-| Edition et diffusion |  |  |  |  |  |
-| Total des crédits prévus | 91 765 | 36 932 |  | 4 729 | 133 426 |
-| Total des crédits consommés | 88 985 | 36 392 |  | 9 264 | 134 641 |
+| Destination |  | Personnel | Fonctionnement | Intervention | Investissement | Total |
+| --- | --- | --- | --- | --- | --- | --- |
+| Accompagnement pédagogique Administration et logistique Edition et diffusion | Prévision | 91 765 | 36 932 |  | 4 729 | 133 426 |
+| + | Consommation | 88 985 | 36 392 |  | 9 264 | 134 641 |
+| Total des crédits prévus |  | 91 765 | 36 932 |  | 4 729 | 133 426 |
+| Total des crédits consommés |  | 88 985 | 36 392 |  | 9 264 | 134 641 |
 <!-- /tableau -->
 
 L’écart constaté en exécution 2014 sur les dépenses d’investissements, entre le tableau par destination et le tableau de financement abrégé, s’explique par l’inclusion d’un remboursement de dettes financières (0,6 M€) dans le montant qui figure au tableau de financement abrégé.
@@ -13223,34 +13211,34 @@ En attendant la publication prochaine de la Charte nationale de l’internat pub
 
 #### 2014 / AUTORISATIONS D’ENGAGEMENT
 
-<!-- tableau id=p333-t255 pages=333 -->
+<!-- tableau id=p333-t255 pages=333 lignes="Prévision LFI 2014|Consommation 2014" -->
 2014 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l'action / sous-action Prévision LFI 2014 Consommation 2014 | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP prévus en LFI |
-| --- | --- | --- |
-| 01 – Internats de la réussite(nouveau) | 150 000 000 | 150 000 000 |
-|  | 138 000 000 |  |
-| Total des AE prévues en LFI | 150 000 000 | 150 000 000 |
-| Ouvertures par voie de FDC et ADP |  |  |
-| Ouvertures / annulations (hors FDC et ADP) | -12 000 000 |  |
-| Total des AE ouvertes | 138 000 000 |  |
-| Total des AE consommées | 138 000 000 |  |
+| Numéro et intitulé de l'action / sous-action |  | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP prévus en LFI |
+| --- | --- | --- | --- |
+| 01 – Internats de la réussite(nouveau) | Prévision LFI 2014 | 150 000 000 | 150 000 000 |
+| + | Consommation 2014 | 138 000 000 |  |
+| Total des AE prévues en LFI |  | 150 000 000 | 150 000 000 |
+| Ouvertures par voie de FDC et ADP |  |  |  |
+| Ouvertures / annulations (hors FDC et ADP) |  | -12 000 000 |  |
+| Total des AE ouvertes |  | 138 000 000 |  |
+| Total des AE consommées |  | 138 000 000 |  |
 <!-- /tableau -->
 
 #### 2014 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p333-t442 pages=333 -->
+<!-- tableau id=p333-t442 pages=333 lignes="Prévision LFI 2014|Consommation 2014" -->
 2014 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action / sous-action Prévision LFI 2014 Consommation 2014 | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP prévus en LFI |
-| --- | --- | --- |
-| 01 – Internats de la réussite(nouveau) | 150 000 000 | 150 000 000 |
-|  | 138 000 000 |  |
-| Total des CP prévus en LFI | 150 000 000 | 150 000 000 |
-| Ouvertures par voie de FDC et ADP |  |  |
-| Ouvertures / annulations (hors FDC et ADP) | -12 000 000 |  |
-| Total des CP ouverts | 138 000 000 |  |
-| Total des CP consommés | 138 000 000 |  |
+| Numéro et intitulé de l'action / sous-action |  | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP prévus en LFI |
+| --- | --- | --- | --- |
+| 01 – Internats de la réussite(nouveau) | Prévision LFI 2014 | 150 000 000 | 150 000 000 |
+| + | Consommation 2014 | 138 000 000 |  |
+| Total des CP prévus en LFI |  | 150 000 000 | 150 000 000 |
+| Ouvertures par voie de FDC et ADP |  |  |  |
+| Ouvertures / annulations (hors FDC et ADP) |  | -12 000 000 |  |
+| Total des CP ouverts |  | 138 000 000 |  |
+| Total des CP consommés |  | 138 000 000 |  |
 <!-- /tableau -->
 
 <!-- p. 334 -->
@@ -13305,18 +13293,18 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 #### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-<!-- tableau id=p336-t224 pages=336 -->
+<!-- tableau id=p336-t224 pages=336 lignes="Prévision LFI|Consommation" -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI Consommation | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 – Internats de la réussite(nouveau) |  | 150 000 000 | 150 000 000 |  | 150 000 000 | 150 000 000 |
-|  |  | 138 000 000 | 138 000 000 |  | 138 000 000 | 138 000 000 |
-| Total des crédits prévus en LFI |  | 150 000 000 | 150 000 000 |  | 150 000 000 | 150 000 000 |
-| Ouvertures / annulations y.c. FDC et ADP |  | -12 000 000 | -12 000 000 |  | -12 000 000 | -12 000 000 |
-| Total des crédits ouverts |  | 138 000 000 | 138 000 000 |  | 138 000 000 | 138 000 000 |
-| Total des crédits consommés |  | 138 000 000 | 138 000 000 |  | 138 000 000 | 138 000 000 |
-| Crédits ouverts - crédits consommés |  | 0 | 0 |  | 0 | 0 |
+| Numéro et intitulé de l’action / sous-action |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Internats de la réussite(nouveau) | Prévision LFI |  | 150 000 000 | 150 000 000 |  | 150 000 000 | 150 000 000 |
+| + | Consommation |  | 138 000 000 | 138 000 000 |  | 138 000 000 | 138 000 000 |
+| Total des crédits prévus en LFI |  |  | 150 000 000 | 150 000 000 |  | 150 000 000 | 150 000 000 |
+| Ouvertures / annulations y.c. FDC et ADP |  |  | -12 000 000 | -12 000 000 |  | -12 000 000 | -12 000 000 |
+| Total des crédits ouverts |  |  | 138 000 000 | 138 000 000 |  | 138 000 000 | 138 000 000 |
+| Total des crédits consommés |  |  | 138 000 000 | 138 000 000 |  | 138 000 000 | 138 000 000 |
+| Crédits ouverts - crédits consommés |  |  | 0 | 0 |  | 0 | 0 |
 <!-- /tableau -->
 
 (*) hors FDC et ADP pour les montants de la LFI

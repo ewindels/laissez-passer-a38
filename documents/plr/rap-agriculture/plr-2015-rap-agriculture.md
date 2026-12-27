@@ -2728,15 +2728,15 @@ Au total le résultat de l’établissement est bénéficiaire, avec un apport a
 
 Avertissement
 
-<!-- tableau id=p080-t444 pages=80 unite="(en milliers d’euros)" -->
+<!-- tableau id=p080-t444 pages=80 unite="(en milliers d’euros)" lignes="Prévision 2015|Consommation 2015" -->
 Les dépenses présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
 
-| Destination Prévision 2015 Consommation 2015 | Personnel | Fonctionnement | Intervention | Investissement | Total |
-| --- | --- | --- | --- | --- | --- |
-|  | 902 | 1 640 | 3 540 | 3 | 6 085 |
-|  | 887 | 2 360 | 1 881 | 2 | 5 130 |
-| Total des crédits prévus | 902 | 1 640 | 3 540 | 3 | 6 085 |
-| Total des crédits consommés | 887 | 2 360 | 1 881 | 2 | 5 130 |
+| Destination |  | Personnel | Fonctionnement | Intervention | Investissement | Total |
+| --- | --- | --- | --- | --- | --- | --- |
+|  | Prévision 2015 | 902 | 1 640 | 3 540 | 3 | 6 085 |
+| + | Consommation 2015 | 887 | 2 360 | 1 881 | 2 | 5 130 |
+| Total des crédits prévus |  | 902 | 1 640 | 3 540 | 3 | 6 085 |
+| Total des crédits consommés |  | 887 | 2 360 | 1 881 | 2 | 5 130 |
 <!-- /tableau -->
 
 ### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -2856,15 +2856,15 @@ La capacité d’autofinancement s’établit à 4,882 M€. Le fonds de rouleme
 
 Avertissement
 
-<!-- tableau id=p083-t322 pages=83 unite="(en milliers d’euros)" -->
+<!-- tableau id=p083-t322 pages=83 unite="(en milliers d’euros)" lignes="Prévision 2015|Consommation 2015" -->
 Les dépenses présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
 
-| Destination Prévision 2015 Consommation 2015 | Personnel | Fonctionnement | Intervention | Investissement | Total |
-| --- | --- | --- | --- | --- | --- |
-|  | 48 021 | 19 757 | 4 653 | 2 050 | 74 481 |
-|  | 47 320 | 19 885 | 4 617 | 3 352 | 75 174 |
-| Total des crédits prévus | 48 021 | 19 757 | 4 653 | 2 050 | 74 481 |
-| Total des crédits consommés | 47 320 | 19 885 | 4 617 | 3 352 | 75 174 |
+| Destination |  | Personnel | Fonctionnement | Intervention | Investissement | Total |
+| --- | --- | --- | --- | --- | --- | --- |
+|  | Prévision 2015 | 48 021 | 19 757 | 4 653 | 2 050 | 74 481 |
+| + | Consommation 2015 | 47 320 | 19 885 | 4 617 | 3 352 | 75 174 |
+| Total des crédits prévus |  | 48 021 | 19 757 | 4 653 | 2 050 | 74 481 |
+| Total des crédits consommés |  | 47 320 | 19 885 | 4 617 | 3 352 | 75 174 |
 <!-- /tableau -->
 
 Les charges de fonctionnement non décaissables comprennent, non seulement la valeur nette comptable (VNC) des actifs cédés et la dotation aux amortissements et provisions, mais aussi les charges sur créances irrécouvrables pour un montant de 54 k€.
@@ -4387,15 +4387,15 @@ L’année 2015 se termine avec une capacité d’autofinancement de 76 M€, un
 
 Avertissement
 
-<!-- tableau id=p121-t402 pages=121 unite="(en milliers d’euros)" -->
+<!-- tableau id=p121-t402 pages=121 unite="(en milliers d’euros)" lignes="Prévision 2015|Consommation 2015" -->
 Les dépenses présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
 
-| Destination Prévision 2015 Consommation 2015 | Personnel | Fonctionnement | Intervention | Investissement | Total |
-| --- | --- | --- | --- | --- | --- |
-|  | 473 100 | 308 210 |  | 140 400 | 921 710 |
-|  | 469 946 | 293 993 |  | 151 100 | 915 039 |
-| Total des crédits prévus | 473 100 | 308 210 |  | 140 400 | 921 710 |
-| Total des crédits consommés | 469 946 | 293 993 |  | 151 100 | 915 039 |
+| Destination |  | Personnel | Fonctionnement | Intervention | Investissement | Total |
+| --- | --- | --- | --- | --- | --- | --- |
+|  | Prévision 2015 | 473 100 | 308 210 |  | 140 400 | 921 710 |
+| + | Consommation 2015 | 469 946 | 293 993 |  | 151 100 | 915 039 |
+| Total des crédits prévus |  | 473 100 | 308 210 |  | 140 400 | 921 710 |
+| Total des crédits consommés |  | 469 946 | 293 993 |  | 151 100 | 915 039 |
 <!-- /tableau -->
 
 ### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -6934,15 +6934,15 @@ Au total, l’exercice 2015 se solde par un résultat bénéficiaire de 12,7 M�
 
 Avertissement
 
-<!-- tableau id=p179-t708 pages=179 unite="(en milliers d’euros)" -->
+<!-- tableau id=p179-t708 pages=179 unite="(en milliers d’euros)" lignes="Prévision 2015|Consommation 2015" -->
 Les dépenses présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
 
-| Destination Prévision 2015 Consommation 2015 | Personnel | Fonctionnement | Intervention | Investissement | Total |
-| --- | --- | --- | --- | --- | --- |
-|  | 88 478 | 39 688 |  | 8 979 | 137 145 |
-|  | 87 928 | 35 393 |  | 8 897 | 132 218 |
-| Total des crédits prévus | 88 478 | 39 688 |  | 8 979 | 137 145 |
-| Total des crédits consommés | 87 928 | 35 393 |  | 8 897 | 132 218 |
+| Destination |  | Personnel | Fonctionnement | Intervention | Investissement | Total |
+| --- | --- | --- | --- | --- | --- | --- |
+|  | Prévision 2015 | 88 478 | 39 688 |  | 8 979 | 137 145 |
+| + | Consommation 2015 | 87 928 | 35 393 |  | 8 897 | 132 218 |
+| Total des crédits prévus |  | 88 478 | 39 688 |  | 8 979 | 137 145 |
+| Total des crédits consommés |  | 87 928 | 35 393 |  | 8 897 | 132 218 |
 <!-- /tableau -->
 
 <!-- p. 180 -->
@@ -8724,15 +8724,15 @@ Compte tenu de l’absence exceptionnelle de versement de subvention pour charge
 
 Avertissement
 
-<!-- tableau id=p222-t452 pages=222 unite="(en milliers d’euros)" -->
+<!-- tableau id=p222-t452 pages=222 unite="(en milliers d’euros)" lignes="Prévision 2015|Consommation 2015" -->
 Les dépenses présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
 
-| Destination Prévision 2015 Consommation 2015 | Personnel | Fonctionnement | Intervention | Investissement | Total |
-| --- | --- | --- | --- | --- | --- |
-| Mise en oeuvre des formations initiales et continues | 241 | 1 444 |  | 490 | 2 175 |
-|  | 191 | 1 247 |  | 393 | 1 831 |
-| Total des crédits prévus | 241 | 1 444 |  | 490 | 2 175 |
-| Total des crédits consommés | 191 | 1 247 |  | 393 | 1 831 |
+| Destination |  | Personnel | Fonctionnement | Intervention | Investissement | Total |
+| --- | --- | --- | --- | --- | --- | --- |
+| Mise en oeuvre des formations initiales et continues | Prévision 2015 | 241 | 1 444 |  | 490 | 2 175 |
+| + | Consommation 2015 | 191 | 1 247 |  | 393 | 1 831 |
+| Total des crédits prévus |  | 241 | 1 444 |  | 490 | 2 175 |
+| Total des crédits consommés |  | 191 | 1 247 |  | 393 | 1 831 |
 <!-- /tableau -->
 
 Les données de consommation 2015 des dépenses par destination de l’opérateur comprennent près de 4k€ de crédits correspondant à des crédits d’extourne non employés qui ne sont pas repris au niveau du compte financier.

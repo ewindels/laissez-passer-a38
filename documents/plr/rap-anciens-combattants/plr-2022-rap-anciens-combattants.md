@@ -2270,13 +2270,13 @@ La subvention a été versée intégralement.
 
 #### ACTION 07 – Actions en faveur des rapatriés
 
-<!-- tableau id=p054-t632 pages=54 -->
+<!-- tableau id=p054-t632 pages=54 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 07 – Actions en faveur des rapatriés
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 07 – Actions en faveur des rapatriés |  | 95 135 064 | 95 135 064 |  | 95 135 064 | 95 135 064 |
-|  |  | 110 585 064 | 110 585 064 |  | 110 585 064 | 110 585 064 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 07 – Actions en faveur des rapatriés | Prévision LFI y.c. FdC et AdP |  | 95 135 064 | 95 135 064 |  | 95 135 064 | 95 135 064 |
+| + | Réalisation |  | 110 585 064 | 110 585 064 |  | 110 585 064 | 110 585 064 |
 <!-- /tableau -->
 
 [^1]: [1] Point d’indice servant à calculer le traitement brut des fonctionnaires, magistrats, militaires et de certains agents contractuels
@@ -2372,13 +2372,13 @@ Concernant le droit à réparation, la commission chargée de statuer sur les de
 
 #### ACTION 08 – Liens armées-jeunesse
 
-<!-- tableau id=p057-t161 pages=57 -->
+<!-- tableau id=p057-t161 pages=57 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 08 – Liens armées-jeunesse
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 08 – Liens armées-jeunesse |  | 24 443 424 | 24 443 424 |  | 24 428 414 | 24 428 414 |
-|  |  | 30 995 247 | 30 995 247 |  | 30 836 019 | 30 836 019 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 08 – Liens armées-jeunesse | Prévision LFI y.c. FdC et AdP |  | 24 443 424 | 24 443 424 |  | 24 428 414 | 24 428 414 |
+| + | Réalisation |  | 30 995 247 | 30 995 247 |  | 30 836 019 | 30 836 019 |
 <!-- /tableau -->
 
 ##### PRINCIPALES MESURES DE L’ANNÉE
@@ -2585,13 +2585,13 @@ SUIVI DES FONDS DE CONCOURS
 
 #### ACTION 09 – Politique de mémoire
 
-<!-- tableau id=p061-t685 pages=61 -->
+<!-- tableau id=p061-t685 pages=61 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 09 – Politique de mémoire
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 09 – Politique de mémoire |  | 17 909 000 | 17 909 000 |  | 17 909 000 | 17 909 000 |
-|  |  | 18 091 712 | 18 091 712 |  | 17 695 107 | 17 695 107 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 09 – Politique de mémoire | Prévision LFI y.c. FdC et AdP |  | 17 909 000 | 17 909 000 |  | 17 909 000 | 17 909 000 |
+| + | Réalisation |  | 18 091 712 | 18 091 712 |  | 17 695 107 | 17 695 107 |
 <!-- /tableau -->
 
 <!-- p. 62 -->

@@ -1382,28 +1382,28 @@ Cependant le résultat final de l’indicateur dépendra également – nonobsta
 
 ##### AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p056-t251 pages=56 -->
+<!-- tableau id=p056-t251 pages=56 lignes="LFI 2025|PLF 2026" -->
 AUTORISATIONS D'ENGAGEMENT
 
-| Action / Sous-action LFI 2025 PLF 2026 | Titre 7 Dépenses d’opérations financières | FdC et AdP attendus |
-| --- | --- | --- |
-| 01 – Désendettement de l'État ou d'établissements publics de l'État | 0 | 0 |
-|  | 0 | 0 |
-| Totaux | 0 | 0 |
-|  | 0 | 0 |
+| Action / Sous-action |  | Titre 7 Dépenses d’opérations financières | FdC et AdP attendus |
+| --- | --- | --- | --- |
+| 01 – Désendettement de l'État ou d'établissements publics de l'État | LFI 2025 | 0 | 0 |
+| + | PLF 2026 | 0 | 0 |
+| Totaux | LFI 2025 | 0 | 0 |
+| + | PLF 2026 | 0 | 0 |
 <!-- /tableau -->
 
 ##### CREDITS DE PAIEMENTS
 
-<!-- tableau id=p056-t374 pages=56 -->
+<!-- tableau id=p056-t374 pages=56 lignes="LFI 2025|PLF 2026" -->
 CREDITS DE PAIEMENTS
 
-| Action / Sous-action LFI 2025 PLF 2026 | Titre 7 Dépenses d’opérations financières | FdC et AdP attendus |
-| --- | --- | --- |
-| 01 – Désendettement de l'État ou d'établissements publics de l'État | 0 | 0 |
-|  | 0 | 0 |
-| Totaux | 0 | 0 |
-|  | 0 | 0 |
+| Action / Sous-action |  | Titre 7 Dépenses d’opérations financières | FdC et AdP attendus |
+| --- | --- | --- | --- |
+| 01 – Désendettement de l'État ou d'établissements publics de l'État | LFI 2025 | 0 | 0 |
+| + | PLF 2026 | 0 | 0 |
+| Totaux | LFI 2025 | 0 | 0 |
+| + | PLF 2026 | 0 | 0 |
 <!-- /tableau -->
 
 <!-- p. 57 -->

@@ -4422,13 +4422,13 @@ Le montant de l’enveloppe investissement s’élève à 57 K€ et n’est ain
 
 Avertissement
 
-<!-- tableau id=p119-t660 pages=119 unite="(en milliers d’euros)" -->
+<!-- tableau id=p119-t660 pages=119 unite="(en milliers d’euros)" lignes=Prévision|Consommation -->
 Les dépenses 2013 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
 
-| Destination Prévision Consommation | Personnel | Fonctionnement | Intervention | Investissement | Total |
-| --- | --- | --- | --- | --- | --- |
-| Programmes 209 et 124 | 2 290 | 1 042 | 12 798 | 98 | 16 228 |
-|  | 2 202 | 986 | 9 277 | 57 | 12 522 |
+| Destination |  | Personnel | Fonctionnement | Intervention | Investissement | Total |
+| --- | --- | --- | --- | --- | --- | --- |
+| Programmes 209 et 124 | Prévision | 2 290 | 1 042 | 12 798 | 98 | 16 228 |
+| + | Consommation | 2 202 | 986 | 9 277 | 57 | 12 522 |
 <!-- /tableau -->
 
 Les charges non décaissables ont été déduites du fonctionnement pour un montant de 65 K€ (comptes 68 et 675).

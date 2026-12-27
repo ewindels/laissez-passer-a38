@@ -5925,28 +5925,28 @@ Les équilibres du CAS PFE pour 2023 ne nécessitent pas d’ouvertures de créd
 
 ##### AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p167-t263 pages=167 -->
+<!-- tableau id=p167-t263 pages=167 lignes="LFI 2022|PLF 2023" -->
 AUTORISATIONS D'ENGAGEMENT
 
-| Action / Sous-action LFI 2022 PLF 2023 | Titre 3 Dépenses de fonctionnement | FdC et AdP attendus |
-| --- | --- | --- |
-| 01 – Assurer un niveau de recettes au CAS PFE permettant la réalisation des opérations patrimoniales prévues en 2023 | 748 000 000 | 0 |
-|  | 0 | 0 |
-| Totaux | 748 000 000 | 0 |
-|  | 0 | 0 |
+| Action / Sous-action |  | Titre 3 Dépenses de fonctionnement | FdC et AdP attendus |
+| --- | --- | --- | --- |
+| 01 – Assurer un niveau de recettes au CAS PFE permettant la réalisation des opérations patrimoniales prévues en 2023 | LFI 2022 | 748 000 000 | 0 |
+| + | PLF 2023 | 0 | 0 |
+| Totaux | LFI 2022 | 748 000 000 | 0 |
+| + | PLF 2023 | 0 | 0 |
 <!-- /tableau -->
 
 ##### CRÉDITS DE PAIEMENTS
 
-<!-- tableau id=p167-t398 pages=167 -->
+<!-- tableau id=p167-t398 pages=167 lignes="LFI 2022|PLF 2023" -->
 CRÉDITS DE PAIEMENTS
 
-| Action / Sous-action LFI 2022 PLF 2023 | Titre 3 Dépenses de fonctionnement | FdC et AdP attendus |
-| --- | --- | --- |
-| 01 – Assurer un niveau de recettes au CAS PFE permettant la réalisation des opérations patrimoniales prévues en 2023 | 748 000 000 | 0 |
-|  | 0 | 0 |
-| Totaux | 748 000 000 | 0 |
-|  | 0 | 0 |
+| Action / Sous-action |  | Titre 3 Dépenses de fonctionnement | FdC et AdP attendus |
+| --- | --- | --- | --- |
+| 01 – Assurer un niveau de recettes au CAS PFE permettant la réalisation des opérations patrimoniales prévues en 2023 | LFI 2022 | 748 000 000 | 0 |
+| + | PLF 2023 | 0 | 0 |
+| Totaux | LFI 2022 | 748 000 000 | 0 |
+| + | PLF 2023 | 0 | 0 |
 <!-- /tableau -->
 
 <!-- p. 168 -->

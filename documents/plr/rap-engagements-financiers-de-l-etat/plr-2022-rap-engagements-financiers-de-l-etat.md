@@ -1083,13 +1083,13 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 *
 
 #### ACTION 01 – Dette
 
-<!-- tableau id=p034-t213 pages=34 -->
+<!-- tableau id=p034-t213 pages=34 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 01 – Dette
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 – Dette |  | 37 447 000 000 | 37 447 000 000 |  | 37 447 000 000 | 37 447 000 000 |
-|  |  | 49 486 123 440 | 49 486 123 440 |  | 49 486 123 440 | 49 486 123 440 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Dette | Prévision LFI y.c. FdC et AdP |  | 37 447 000 000 | 37 447 000 000 |  | 37 447 000 000 | 37 447 000 000 |
+| + | Réalisation |  | 49 486 123 440 | 49 486 123 440 |  | 49 486 123 440 | 49 486 123 440 |
 <!-- /tableau -->
 
 L’action « Dette » regroupe, en premier lieu, les charges et produits relatifs aux titres de dette de l’État (OAT et BTF). Cette action retrace également les charges liées à d’anciennes dettes reprises par l’État (1) et aux frais et commissions de gestion de la dette. Ces derniers éléments sont comparativement modestes. La charge induite par les anciennes reprises de dette décroît au fur et à mesure que ces dettes sont amorties. Les frais et commissions de gestion représentent des charges marginales en comparaison des charges sur la dette représentée par un titre d’État.
@@ -1182,13 +1182,13 @@ En 2022, l’encours nominal de la dette négociable a progressé de +112,3 Md�
 
 #### ACTION 03 – Trésorerie
 
-<!-- tableau id=p036-t380 pages=36 -->
+<!-- tableau id=p036-t380 pages=36 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 03 – Trésorerie
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 03 – Trésorerie |  | 1 209 000 000 | 1 209 000 000 |  | 1 209 000 000 | 1 209 000 000 |
-|  |  | 1 227 321 066 | 1 227 321 066 |  | 1 227 321 066 | 1 227 321 066 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 03 – Trésorerie | Prévision LFI y.c. FdC et AdP |  | 1 209 000 000 | 1 209 000 000 |  | 1 209 000 000 | 1 209 000 000 |
+| + | Réalisation |  | 1 227 321 066 | 1 227 321 066 |  | 1 227 321 066 | 1 227 321 066 |
 <!-- /tableau -->
 
 L’impact budgétaire de la gestion de trésorerie de l’État correspond, d’une part, à la rémunération des disponibilités du Trésor par la Banque de France et par les contreparties auprès desquelles elles sont placées, et d’autre part, à celle versée sur les fonds déposés au Trésor. La rémunération des disponibilités du Trésor est depuis 2015 une charge avec les taux d’intérêt négatifs, qui l’étaient encore au premier semestre 2022. La plupart des fonds déposés au Trésor ne sont pas rémunérés (c’est-à-dire qu’ils bénéficient d’une rémunération à 0  %), en particulier ceux des collectivités locales, mais certains correspondants du Trésor disposent de conditions de rémunération particulières. En outre, la rémunération des fonds non consommables destinés au financement des investissements d’avenir est imputée sur cette action, ce qui la rend structurellement déficitaire.
@@ -1876,13 +1876,13 @@ Les dépenses du programme 114 sont réalisées en AE=CP.
 
 #### ACTION 01 – Agriculture et environnement
 
-<!-- tableau id=p058-t213 pages=58 -->
+<!-- tableau id=p058-t213 pages=58 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 01 – Agriculture et environnement
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 – Agriculture et environnement |  | 850 000 | 850 000 |  | 850 000 | 850 000 |
-|  |  | 351 795 | 351 795 |  | 351 795 | 351 795 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Agriculture et environnement | Prévision LFI y.c. FdC et AdP |  | 850 000 | 850 000 |  | 850 000 | 850 000 |
+| + | Réalisation |  | 351 795 | 351 795 |  | 351 795 | 351 795 |
 <!-- /tableau -->
 
 ##### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -2110,13 +2110,13 @@ Les autres dispositifs de soutien financier au commerce extérieur n’ont donn�
 
 #### ACTION 05 – Autres garanties
 
-<!-- tableau id=p064-t343 pages=64 -->
+<!-- tableau id=p064-t343 pages=64 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 05 – Autres garanties
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 05 – Autres garanties |  | 514 009 318 | 514 009 318 |  | 514 009 318 | 514 009 318 |
-|  |  | 26 348 579 | 26 348 579 |  | 26 348 579 | 26 348 579 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 05 – Autres garanties | Prévision LFI y.c. FdC et AdP |  | 514 009 318 | 514 009 318 |  | 514 009 318 | 514 009 318 |
+| + | Réalisation |  | 26 348 579 | 26 348 579 |  | 26 348 579 | 26 348 579 |
 <!-- /tableau -->
 
 ##### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -2667,13 +2667,13 @@ L’exécution du programme s’effectue très majoritairement en AE égales au
 
 #### ACTION 01 – Épargne logement
 
-<!-- tableau id=p084-t213 pages=84 -->
+<!-- tableau id=p084-t213 pages=84 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 01 – Épargne logement
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 – Épargne logement |  | 60 131 884 | 60 131 884 |  | 60 131 884 | 60 131 884 |
-|  |  | 55 946 406 | 55 946 406 |  | 55 946 406 | 55 946 406 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Épargne logement | Prévision LFI y.c. FdC et AdP |  | 60 131 884 | 60 131 884 |  | 60 131 884 | 60 131 884 |
+| + | Réalisation |  | 55 946 406 | 55 946 406 |  | 55 946 406 | 55 946 406 |
 <!-- /tableau -->
 
 L’action 01 « Épargne logement » retrace essentiellement les primes d’épargne-logement payées, sous certaines conditions, par l’État aux détenteurs de comptes et plans d’épargne-logement (CEL et PEL). Le montant de la prime d’État est plafonné par CEL et PEL et calculé en fonction des intérêts acquis pendant la phase d’épargne. Depuis 2002 notamment, le versement de la prime est conditionné à la clôture du PEL / CEL et à la souscription d’un prêt d’épargne-logement. Les PEL ouverts à compter du 1er janvier 2018 n’ouvrent plus droit à la prime d’épargne-logement.
@@ -2882,34 +2882,34 @@ En août 2022, la Grèce est sortie du régime de surveillance renforcée, et es
 
 ##### 2022 / AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p092-t263 pages=92 -->
+<!-- tableau id=p092-t263 pages=92 lignes="Prévision LFI 2022|Consommation 2022" -->
 2022 / AUTORISATIONS D'ENGAGEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2022 Consommation 2022 | Titre 6 Dépenses d’intervention | Total | Total y.c. FdC et AdP prévus en LFI |
-| --- | --- | --- | --- |
-| 01 – Dotation du Mécanisme européen de stabilité | 57 000 000 | 57 000 000 | 57 000 000 |
-|  |  | 0 |  |
-| Total des AE prévues en LFI | 57 000 000 | 57 000 000 | 57 000 000 |
-| Ouvertures / annulations par FdC et AdP |  |  |  |
-| Ouvertures / annulations hors FdC et AdP | -2 666 552 | -2 666 552 |  |
-| Total des AE ouvertes | 54 333 448 | 54 333 448 |  |
-| Total des AE consommées | 0 | 0 |  |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 6 Dépenses d’intervention | Total | Total y.c. FdC et AdP prévus en LFI |
+| --- | --- | --- | --- | --- |
+| 01 – Dotation du Mécanisme européen de stabilité | Prévision LFI 2022 | 57 000 000 | 57 000 000 | 57 000 000 |
+| + | Consommation 2022 |  | 0 |  |
+| Total des AE prévues en LFI |  | 57 000 000 | 57 000 000 | 57 000 000 |
+| Ouvertures / annulations par FdC et AdP |  |  |  |  |
+| Ouvertures / annulations hors FdC et AdP |  | -2 666 552 | -2 666 552 |  |
+| Total des AE ouvertes |  | 54 333 448 | 54 333 448 |  |
+| Total des AE consommées |  | 0 | 0 |  |
 <!-- /tableau -->
 
 ##### 2022 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p092-t451 pages=92 -->
+<!-- tableau id=p092-t451 pages=92 lignes="Prévision LFI 2022|Consommation 2022" -->
 2022 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2022 Consommation 2022 | Titre 6 Dépenses d’intervention | Total | Total y.c. FdC et AdP prévus en LFI |
-| --- | --- | --- | --- |
-| 01 – Dotation du Mécanisme européen de stabilité | 57 000 000 | 57 000 000 | 57 000 000 |
-|  |  | 0 |  |
-| Total des CP prévus en LFI | 57 000 000 | 57 000 000 | 57 000 000 |
-| Ouvertures / annulations par FdC et AdP |  |  |  |
-| Ouvertures / annulations hors FdC et AdP | -2 666 552 | -2 666 552 |  |
-| Total des CP ouverts | 54 333 448 | 54 333 448 |  |
-| Total des CP consommés | 0 | 0 |  |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 6 Dépenses d’intervention | Total | Total y.c. FdC et AdP prévus en LFI |
+| --- | --- | --- | --- | --- |
+| 01 – Dotation du Mécanisme européen de stabilité | Prévision LFI 2022 | 57 000 000 | 57 000 000 | 57 000 000 |
+| + | Consommation 2022 |  | 0 |  |
+| Total des CP prévus en LFI |  | 57 000 000 | 57 000 000 | 57 000 000 |
+| Ouvertures / annulations par FdC et AdP |  |  |  |  |
+| Ouvertures / annulations hors FdC et AdP |  | -2 666 552 | -2 666 552 |  |
+| Total des CP ouverts |  | 54 333 448 | 54 333 448 |  |
+| Total des CP consommés |  | 0 | 0 |  |
 <!-- /tableau -->
 
 <!-- p. 93 -->
@@ -2919,28 +2919,28 @@ En août 2022, la Grèce est sortie du régime de surveillance renforcée, et es
 
 ##### 2021 / AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p093-t259 pages=93 -->
+<!-- tableau id=p093-t259 pages=93 lignes="Prévision LFI 2021|Consommation 2021" -->
 2021 / AUTORISATIONS D'ENGAGEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2021 Consommation 2021 | Titre 6 Dépenses d’intervention | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
-| --- | --- | --- | --- |
-| 01 – Dotation du Mécanisme européen de stabilité | 79 000 000 | 79 000 000 | 79 000 000 |
-|  | 62 357 792 |  | 62 357 792 |
-| Total des AE prévues en LFI 79 000 000 |  | 79 000 000 | 79 000 000 |
-| Total des AE consommées 62 357 792 |  |  | 62 357 792 |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 6 Dépenses d’intervention | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
+| --- | --- | --- | --- | --- |
+| 01 – Dotation du Mécanisme européen de stabilité | Prévision LFI 2021 | 79 000 000 | 79 000 000 | 79 000 000 |
+| + | Consommation 2021 | 62 357 792 |  | 62 357 792 |
+| Total des AE prévues en LFI 79 000 000 |  |  | 79 000 000 | 79 000 000 |
+| Total des AE consommées 62 357 792 |  |  |  | 62 357 792 |
 <!-- /tableau -->
 
 ##### 2021 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p093-t407 pages=93 -->
+<!-- tableau id=p093-t407 pages=93 lignes="Prévision LFI 2021|Consommation 2021" -->
 2021 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2021 Consommation 2021 | Titre 6 Dépenses d’intervention | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
-| --- | --- | --- | --- |
-| 01 – Dotation du Mécanisme européen de stabilité | 79 000 000 | 79 000 000 | 79 000 000 |
-|  | 62 357 791 |  | 62 357 791 |
-| Total des CP prévus en LFI 79 000 000 |  | 79 000 000 | 79 000 000 |
-| Total des CP consommés 62 357 791 |  |  | 62 357 791 |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 6 Dépenses d’intervention | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
+| --- | --- | --- | --- | --- |
+| 01 – Dotation du Mécanisme européen de stabilité | Prévision LFI 2021 | 79 000 000 | 79 000 000 | 79 000 000 |
+| + | Consommation 2021 | 62 357 791 |  | 62 357 791 |
+| Total des CP prévus en LFI 79 000 000 |  |  | 79 000 000 | 79 000 000 |
+| Total des CP consommés 62 357 791 |  |  |  | 62 357 791 |
 <!-- /tableau -->
 
 ##### PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -3163,34 +3163,32 @@ En 2022, aucune dépense n’est intervenue sur le programme 338.
 
 ##### 2022 / AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p101-t263 pages=101 -->
+<!-- tableau id=p101-t263 pages=101 lignes="Prévision LFI 2022|Consommation 2022" -->
 2022 / AUTORISATIONS D'ENGAGEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2022 Consommation 2022 | Total | Total y.c. FdC et AdP prévus en LFI |
-| --- | --- | --- |
-| 01 – Augmentation de capital de la Banque européenne d'investissement | 0 | 0 |
-|  | 0 |  |
-| Total des AE prévues en LFI | 0 | 0 |
-| Ouvertures / annulations par FdC et AdP |  |  |
-| Ouvertures / annulations hors FdC et AdP |  |  |
-| Total des AE ouvertes | 0 |  |
-| Total des AE consommées | 0 |  |
+| Numéro et intitulé de l'action ou de la sous-action |  | Total | Total y.c. FdC et AdP prévus en LFI |
+| --- | --- | --- | --- |
+| 01 – Augmentation de capital de la Banque européenne d'investissement | Prévision LFI 2022 | 0 | 0 |
+| + | Consommation 2022 | 0 |  |
+| Total des AE prévues en LFI |  | 0 | 0 |
+| Ouvertures / annulations par FdC et AdP Ouvertures / annulations hors FdC et AdP |  |  |  |
+| Total des AE ouvertes |  | 0 |  |
+| Total des AE consommées |  | 0 |  |
 <!-- /tableau -->
 
 ##### 2022 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p101-t451 pages=101 -->
+<!-- tableau id=p101-t451 pages=101 lignes="Prévision LFI 2022|Consommation 2022" -->
 2022 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2022 Consommation 2022 | Total | Total y.c. FdC et AdP prévus en LFI |
-| --- | --- | --- |
-| 01 – Augmentation de capital de la Banque européenne d'investissement | 0 | 0 |
-|  | 0 |  |
-| Total des CP prévus en LFI | 0 | 0 |
-| Ouvertures / annulations par FdC et AdP |  |  |
-| Ouvertures / annulations hors FdC et AdP |  |  |
-| Total des CP ouverts | 0 |  |
-| Total des CP consommés | 0 |  |
+| Numéro et intitulé de l'action ou de la sous-action |  | Total | Total y.c. FdC et AdP prévus en LFI |
+| --- | --- | --- | --- |
+| 01 – Augmentation de capital de la Banque européenne d'investissement | Prévision LFI 2022 | 0 | 0 |
+| + | Consommation 2022 | 0 |  |
+| Total des CP prévus en LFI |  | 0 | 0 |
+| Ouvertures / annulations par FdC et AdP Ouvertures / annulations hors FdC et AdP |  |  |  |
+| Total des CP ouverts |  | 0 |  |
+| Total des CP consommés |  | 0 |  |
 <!-- /tableau -->
 
 <!-- p. 102 -->
@@ -3936,34 +3934,32 @@ L’échéance prévue pour 2022, de 1,9 Md€, a été versée à la CDP qui a
 
 ##### 2022 / AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p126-t263 pages=126 -->
+<!-- tableau id=p126-t263 pages=126 lignes="Prévision LFI 2022|Consommation 2022" -->
 2022 / AUTORISATIONS D'ENGAGEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2022 Consommation 2022 | Titre 3 Dépenses de fonctionnement | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FdC et AdP prévus en LFI |
-| --- | --- | --- | --- | --- |
-| 01 – Amortissement de la dette de l’État liée à la covid-19 |  | 165 000 000 000 | 165 000 000 000 | 165 000 000 000 |
-|  | 165 000 000 000 |  | 165 000 000 000 |  |
-| Total des AE prévues en LFI | 0 | 165 000 000 000 | 165 000 000 000 | 165 000 000 000 |
-| Ouvertures / annulations par FdC et AdP |  |  |  |  |
-| Ouvertures / annulations hors FdC et AdP |  |  |  |  |
-| Total des AE ouvertes 165 000 000 000 (hors titre 2) |  |  | 165 000 000 000 |  |
-| Total des AE consommées | 165 000 000 000 | 0 | 165 000 000 000 |  |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FdC et AdP prévus en LFI |
+| --- | --- | --- | --- | --- | --- |
+| 01 – Amortissement de la dette de l’État liée à la covid-19 | Prévision LFI 2022 |  | 165 000 000 000 | 165 000 000 000 | 165 000 000 000 |
+| + | Consommation 2022 | 165 000 000 000 |  | 165 000 000 000 |  |
+| Total des AE prévues en LFI |  | 0 | 165 000 000 000 | 165 000 000 000 | 165 000 000 000 |
+| Ouvertures / annulations par FdC et AdP Ouvertures / annulations hors FdC et AdP |  |  |  |  |  |
+| Total des AE ouvertes 165 000 000 000 (hors titre 2) |  |  |  | 165 000 000 000 |  |
+| Total des AE consommées |  | 165 000 000 000 | 0 | 165 000 000 000 |  |
 <!-- /tableau -->
 
 ##### 2022 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p126-t451 pages=126 -->
+<!-- tableau id=p126-t451 pages=126 lignes="Prévision LFI 2022|Consommation 2022" -->
 2022 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2022 Consommation 2022 | Titre 3 Dépenses de fonctionnement | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FdC et AdP prévus en LFI |
-| --- | --- | --- | --- | --- |
-| 01 – Amortissement de la dette de l’État liée à la covid-19 |  | 1 885 050 000 | 1 885 050 000 | 1 885 050 000 |
-|  | 1 885 050 000 |  | 1 885 050 000 |  |
-| Total des CP prévus en LFI | 0 | 1 885 050 000 | 1 885 050 000 | 1 885 050 000 |
-| Ouvertures / annulations par FdC et AdP |  |  |  |  |
-| Ouvertures / annulations hors FdC et AdP |  |  |  |  |
-| Total des CP ouverts 1 885 050 000 (hors titre 2) |  |  | 1 885 050 000 |  |
-| Total des CP consommés | 1 885 050 000 | 0 | 1 885 050 000 |  |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FdC et AdP prévus en LFI |
+| --- | --- | --- | --- | --- | --- |
+| 01 – Amortissement de la dette de l’État liée à la covid-19 | Prévision LFI 2022 |  | 1 885 050 000 | 1 885 050 000 | 1 885 050 000 |
+| + | Consommation 2022 | 1 885 050 000 |  | 1 885 050 000 |  |
+| Total des CP prévus en LFI |  | 0 | 1 885 050 000 | 1 885 050 000 | 1 885 050 000 |
+| Ouvertures / annulations par FdC et AdP Ouvertures / annulations hors FdC et AdP |  |  |  |  |  |
+| Total des CP ouverts 1 885 050 000 (hors titre 2) |  |  |  | 1 885 050 000 |  |
+| Total des CP consommés |  | 1 885 050 000 | 0 | 1 885 050 000 |  |
 <!-- /tableau -->
 
 <!-- p. 127 -->

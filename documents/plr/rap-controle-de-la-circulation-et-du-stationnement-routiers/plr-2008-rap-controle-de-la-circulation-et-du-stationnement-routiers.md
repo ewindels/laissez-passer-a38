@@ -280,34 +280,34 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
 ### 2008 / AUTORISATIONS D’ENGAGEMENT
 
-<!-- tableau id=p017-t254 pages=17 -->
+<!-- tableau id=p017-t254 pages=17 lignes="Prévision LFI 2008|Consommation 2008" -->
 2008 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI 2008 Consommation 2008 |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Total | Total y.c. FDC et ADP prévus en LFI |
-| --- | --- | --- | --- | --- | --- |
-| 01 | Radars | 91 330 000 | 90 645 000 | 181 975 000 | 181 975 000 |
-|  |  | 88 262 156 | 74 814 531 | 163 076 687 |  |
-| Total des AE prévues en LFI |  | 91 330 000 | 90 645 000 | 181 975 000 | 181 975 000 |
-| Ouvertures par voie de FDC et ADP |  |  |  |  |  |
-| Ouvertures / annulations (hors FDC et ADP) |  | 0 |  | 0 |  |
-| Total des AE ouvertes |  | 181 975 000 |  | 181 975 000 |  |
-| Total des AE consommées |  | 88 262 156 | 74 814 531 | 163 076 687 |  |
+| Numéro et intitulé de l’action / sous-action |  |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Total | Total y.c. FDC et ADP prévus en LFI |
+| --- | --- | --- | --- | --- | --- | --- |
+| 01 | Radars | Prévision LFI 2008 | 91 330 000 | 90 645 000 | 181 975 000 | 181 975 000 |
+| + |  | Consommation 2008 | 88 262 156 | 74 814 531 | 163 076 687 |  |
+| Total des AE prévues en LFI |  |  | 91 330 000 | 90 645 000 | 181 975 000 | 181 975 000 |
+| Ouvertures par voie de FDC et ADP |  |  |  |  |  |  |
+| Ouvertures / annulations (hors FDC et ADP) |  |  | 0 |  | 0 |  |
+| Total des AE ouvertes |  |  | 181 975 000 |  | 181 975 000 |  |
+| Total des AE consommées |  |  | 88 262 156 | 74 814 531 | 163 076 687 |  |
 <!-- /tableau -->
 
 ### 2008 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p017-t432 pages=17 -->
+<!-- tableau id=p017-t432 pages=17 lignes="Prévision LFI 2008|Consommation 2008" -->
 2008 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI 2008 Consommation 2008 |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Total | Total y.c. FDC et ADP prévus en LFI |
-| --- | --- | --- | --- | --- | --- |
-| 01 | Radars | 91 330 000 | 90 645 000 | 181 975 000 | 181 975 000 |
-|  |  | 79 442 255 | 67 671 574 | 147 113 829 |  |
-| Total des CP prévus en LFI |  | 91 330 000 | 90 645 000 | 181 975 000 | 181 975 000 |
-| Ouvertures par voie de FDC et ADP |  |  |  |  |  |
-| Ouvertures / annulations (hors FDC et ADP) |  | \+64 822 207 |  | \+64 822 207 |  |
-| Total des CP ouverts |  | 246 797 207 |  | 246 797 207 |  |
-| Total des CP consommés |  | 79 442 255 | 67 671 574 | 147 113 829 |  |
+| Numéro et intitulé de l’action / sous-action |  |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Total | Total y.c. FDC et ADP prévus en LFI |
+| --- | --- | --- | --- | --- | --- | --- |
+| 01 | Radars | Prévision LFI 2008 | 91 330 000 | 90 645 000 | 181 975 000 | 181 975 000 |
+| + |  | Consommation 2008 | 79 442 255 | 67 671 574 | 147 113 829 |  |
+| Total des CP prévus en LFI |  |  | 91 330 000 | 90 645 000 | 181 975 000 | 181 975 000 |
+| Ouvertures par voie de FDC et ADP |  |  |  |  |  |  |
+| Ouvertures / annulations (hors FDC et ADP) |  |  | \+64 822 207 |  | \+64 822 207 |  |
+| Total des CP ouverts |  |  | 246 797 207 |  | 246 797 207 |  |
+| Total des CP consommés |  |  | 79 442 255 | 67 671 574 | 147 113 829 |  |
 <!-- /tableau -->
 
 <!-- p. 18 -->
@@ -317,32 +317,28 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
 ### 2007 / AUTORISATIONS D’ENGAGEMENT
 
-<!-- tableau id=p018-t255 pages=18 -->
+<!-- tableau id=p018-t255 pages=18 lignes="Prévision LFI 2007|Consommation 2007" -->
 2007 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | + | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- | --- |
-| Prévision LFI 2007 |  |  |  |  |  |  |
-| Consommation 2007 |  |  |  |  |  |  |
-| 01 | Radars | 62 000 000 | 54 000 000 |  | 116 000 000 | 116 000 000 |
-|  |  | 111 472 394 | 8 243 876 | -40 000 |  | 119 676 270 |
-| Total des AE prévues en LFI |  | 62 000 000 | 54 000 000 |  | 116 000 000 | 116 000 000 |
-| Total des AE consommées |  | 111 472 394 | 8 243 876 | -40 000 |  | 119 676 270 |
+| Numéro et intitulé de l’action / sous-action | + |  | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 | Radars | Prévision LFI 2007 | 62 000 000 | 54 000 000 |  | 116 000 000 | 116 000 000 |
+| + |  | Consommation 2007 | 111 472 394 | 8 243 876 | -40 000 |  | 119 676 270 |
+| Total des AE prévues en LFI |  |  | 62 000 000 | 54 000 000 |  | 116 000 000 | 116 000 000 |
+| Total des AE consommées |  |  | 111 472 394 | 8 243 876 | -40 000 |  | 119 676 270 |
 <!-- /tableau -->
 
 ### 2007 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p018-t395 pages=18 -->
+<!-- tableau id=p018-t395 pages=18 lignes="Prévision LFI 2007|Consommation 2007" -->
 2007 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | + | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- | --- |
-| Prévision LFI 2007 |  |  |  |  |  |  |
-| Consommation 2007 |  |  |  |  |  |  |
-| 01 | Radars | 62 000 000 | 54 000 000 |  | 116 000 000 | 116 000 000 |
-|  |  | 54 409 026 | 47 980 827 |  |  | 102 389 853 |
-| Total des CP prévus en LFI |  | 62 000 000 | 54 000 000 |  | 116 000 000 | 116 000 000 |
-| Total des CP consommés |  | 54 409 026 | 47 980 827 |  |  | 102 389 853 |
+| Numéro et intitulé de l’action / sous-action | + |  | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 | Radars | Prévision LFI 2007 | 62 000 000 | 54 000 000 |  | 116 000 000 | 116 000 000 |
+| + |  | Consommation 2007 | 54 409 026 | 47 980 827 |  |  | 102 389 853 |
+| Total des CP prévus en LFI |  |  | 62 000 000 | 54 000 000 |  | 116 000 000 | 116 000 000 |
+| Total des CP consommés |  |  | 54 409 026 | 47 980 827 |  |  | 102 389 853 |
 <!-- /tableau -->
 
 <!-- p. 19 -->
@@ -600,18 +596,18 @@ Le niveau de disponibilité réalisé (92,38 %) est supérieur au niveau prévu 
 
 ### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-<!-- tableau id=p027-t221 pages=27 -->
+<!-- tableau id=p027-t221 pages=27 lignes="Prévision LFI|Consommation" -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI Consommation |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Radars |  | 181 975 000 | 181 975 000 |  | 181 975 000 | 181 975 000 |
-|  |  |  | 163 076 687 | 163 076 687 |  | 147 113 829 | 147 113 829 |
-| Total des crédits prévus en LFI |  |  | 181 975 000 | 181 975 000 |  | 181 975 000 | 181 975 000 |
-| Ouvertures / annulations y.c. FDC et ADP |  | 0 | 0 | 0 | 0 | \+64 822 207 | \+64 822 207 |
-| Total des crédits ouverts |  | 0 | 181 975 000 | 181 975 000 | 0 | 246 797 207 | 246 797 207 |
-| Total des crédits consommés |  |  | 163 076 687 | 163 076 687 |  | 147 113 829 | 147 113 829 |
-| Crédits consommés - crédits ouverts |  | 0 | -18 898 313 | -18 898 313 | 0 | -99 683 378 | -99 683 378 |
+| Numéro et intitulé de l’action / sous-action |  |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 | Radars | Prévision LFI |  | 181 975 000 | 181 975 000 |  | 181 975 000 | 181 975 000 |
+| + |  | Consommation |  | 163 076 687 | 163 076 687 |  | 147 113 829 | 147 113 829 |
+| Total des crédits prévus en LFI |  |  |  | 181 975 000 | 181 975 000 |  | 181 975 000 | 181 975 000 |
+| Ouvertures / annulations y.c. FDC et ADP |  |  | 0 | 0 | 0 | 0 | \+64 822 207 | \+64 822 207 |
+| Total des crédits ouverts |  |  | 0 | 181 975 000 | 181 975 000 | 0 | 246 797 207 | 246 797 207 |
+| Total des crédits consommés |  |  |  | 163 076 687 | 163 076 687 |  | 147 113 829 | 147 113 829 |
+| Crédits consommés - crédits ouverts |  |  | 0 | -18 898 313 | -18 898 313 | 0 | -99 683 378 | -99 683 378 |
 <!-- /tableau -->
 
 (*) hors FDC et ADP pour les montants de la LFI
@@ -1232,34 +1228,34 @@ L’installation du contrôle-sanction-automatisé est à l’origine de la prof
 
 ### 2008 / AUTORISATIONS D’ENGAGEMENT
 
-<!-- tableau id=p043-t254 pages=43 -->
+<!-- tableau id=p043-t254 pages=43 lignes="Prévision LFI 2008|Consommation 2008" -->
 2008 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI 2008 Consommation 2008 |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Total | Total y.c. FDC et ADP prévus en LFI |
-| --- | --- | --- | --- | --- | --- |
-| 01 | Fichier national du permis de | 12 025 000 |  | 12 025 000 | 12 025 000 |
-|  | conduire | 12 762 541 | 524 817 | 13 287 358 |  |
-| Total des AE prévues en LFI |  | 12 025 000 |  | 12 025 000 | 12 025 000 |
-| Ouvertures par voie de FDC et ADP |  |  |  |  |  |
-| Ouvertures / annulations (hors FDC et ADP) |  | \+15 824 399 |  | \+15 824 399 |  |
-| Total des AE ouvertes |  | 27 849 399 |  | 27 849 399 |  |
-| Total des AE consommées |  | 12 762 541 | 524 817 | 13 287 358 |  |
+| Numéro et intitulé de l’action / sous-action |  |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Total | Total y.c. FDC et ADP prévus en LFI |
+| --- | --- | --- | --- | --- | --- | --- |
+| 01 | Fichier national du permis de conduire | Prévision LFI 2008 | 12 025 000 |  | 12 025 000 | 12 025 000 |
+| + |  | Consommation 2008 | 12 762 541 | 524 817 | 13 287 358 |  |
+| Total des AE prévues en LFI |  |  | 12 025 000 |  | 12 025 000 | 12 025 000 |
+| Ouvertures par voie de FDC et ADP |  |  |  |  |  |  |
+| Ouvertures / annulations (hors FDC et ADP) |  |  | \+15 824 399 |  | \+15 824 399 |  |
+| Total des AE ouvertes |  |  | 27 849 399 |  | 27 849 399 |  |
+| Total des AE consommées |  |  | 12 762 541 | 524 817 | 13 287 358 |  |
 <!-- /tableau -->
 
 ### 2008 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p043-t432 pages=43 -->
+<!-- tableau id=p043-t432 pages=43 lignes="Prévision LFI 2008|Consommation 2008" -->
 2008 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI 2008 Consommation 2008 |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Total | Total y.c. FDC et ADP prévus en LFI |
-| --- | --- | --- | --- | --- | --- |
-| 01 | Fichier national du permis de | 12 025 000 |  | 12 025 000 | 12 025 000 |
-|  | conduire | 9 456 394 | 551 521 | 10 007 915 |  |
-| Total des CP prévus en LFI |  | 12 025 000 |  | 12 025 000 | 12 025 000 |
-| Ouvertures par voie de FDC et ADP |  |  |  |  |  |
-| Ouvertures / annulations (hors FDC et ADP) |  | \+21 121 388 |  | \+21 121 388 |  |
-| Total des CP ouverts |  | 33 146 388 |  | 33 146 388 |  |
-| Total des CP consommés |  | 9 456 394 | 551 521 | 10 007 915 |  |
+| Numéro et intitulé de l’action / sous-action |  |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Total | Total y.c. FDC et ADP prévus en LFI |
+| --- | --- | --- | --- | --- | --- | --- |
+| 01 | Fichier national du permis de conduire | Prévision LFI 2008 | 12 025 000 |  | 12 025 000 | 12 025 000 |
+| + |  | Consommation 2008 | 9 456 394 | 551 521 | 10 007 915 |  |
+| Total des CP prévus en LFI |  |  | 12 025 000 |  | 12 025 000 | 12 025 000 |
+| Ouvertures par voie de FDC et ADP |  |  |  |  |  |  |
+| Ouvertures / annulations (hors FDC et ADP) |  |  | \+21 121 388 |  | \+21 121 388 |  |
+| Total des CP ouverts |  |  | 33 146 388 |  | 33 146 388 |  |
+| Total des CP consommés |  |  | 9 456 394 | 551 521 | 10 007 915 |  |
 <!-- /tableau -->
 
 <!-- p. 44 -->
@@ -1269,32 +1265,28 @@ L’installation du contrôle-sanction-automatisé est à l’origine de la prof
 
 ### 2007 / AUTORISATIONS D’ENGAGEMENT
 
-<!-- tableau id=p044-t255 pages=44 -->
+<!-- tableau id=p044-t255 pages=44 lignes="Prévision LFI 2007|Consommation 2007" -->
 2007 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | + | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- |
-| Prévision LFI 2007 |  |  |  |  |  |
-| Consommation 2007 |  |  |  |  |  |
-| 01 | Fichier national du permis de | 9 000 000 | 15 000 000 | 24 000 000 | 24 000 000 |
-|  | conduire | 8 746 498 | 829 001 |  | 9 575 499 |
-| Total des AE prévues en LFI |  | 9 000 000 | 15 000 000 | 24 000 000 | 24 000 000 |
-| Total des AE consommées |  | 8 746 498 | 829 001 |  | 9 575 499 |
+| Numéro et intitulé de l’action / sous-action | + |  | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- |
+| 01 | Fichier national du permis de conduire | Prévision LFI 2007 | 9 000 000 | 15 000 000 | 24 000 000 | 24 000 000 |
+| + |  | Consommation 2007 | 8 746 498 | 829 001 |  | 9 575 499 |
+| Total des AE prévues en LFI |  |  | 9 000 000 | 15 000 000 | 24 000 000 | 24 000 000 |
+| Total des AE consommées |  |  | 8 746 498 | 829 001 |  | 9 575 499 |
 <!-- /tableau -->
 
 ### 2007 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p044-t395 pages=44 -->
+<!-- tableau id=p044-t395 pages=44 lignes="Prévision LFI 2007|Consommation 2007" -->
 2007 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | + | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- |
-| Prévision LFI 2007 |  |  |  |  |  |
-| Consommation 2007 |  |  |  |  |  |
-| 01 | Fichier national du permis de | 9 000 000 | 15 000 000 | 24 000 000 | 24 000 000 |
-|  | conduire | 6 618 594 | 605 826 |  | 7 224 420 |
-| Total des CP prévus en LFI |  | 9 000 000 | 15 000 000 | 24 000 000 | 24 000 000 |
-| Total des CP consommés |  | 6 618 594 | 605 826 |  | 7 224 420 |
+| Numéro et intitulé de l’action / sous-action | + |  | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- |
+| 01 | Fichier national du permis de conduire | Prévision LFI 2007 | 9 000 000 | 15 000 000 | 24 000 000 | 24 000 000 |
+| + |  | Consommation 2007 | 6 618 594 | 605 826 |  | 7 224 420 |
+| Total des CP prévus en LFI |  |  | 9 000 000 | 15 000 000 | 24 000 000 | 24 000 000 |
+| Total des CP consommés |  |  | 6 618 594 | 605 826 |  | 7 224 420 |
 <!-- /tableau -->
 
 <!-- p. 45 -->
@@ -1409,18 +1401,18 @@ L’avancement du projet FAETON de modernisation du système informatique subit 
 
 ### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-<!-- tableau id=p050-t221 pages=50 -->
+<!-- tableau id=p050-t221 pages=50 lignes="Prévision LFI|Consommation" -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI Consommation |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Fichier national du permis de |  | 12 025 000 | 12 025 000 |  | 12 025 000 | 12 025 000 |
-|  | conduire |  | 13 287 358 | 13 287 358 |  | 10 007 915 | 10 007 915 |
-| Total des crédits prévus en LFI |  |  | 12 025 000 | 12 025 000 |  | 12 025 000 | 12 025 000 |
-| Ouvertures / annulations y.c. FDC et ADP |  | 0 | \+15 824 399 | \+15 824 399 | 0 | \+21 121 388 | \+21 121 388 |
-| Total des crédits ouverts |  | 0 | 27 849 399 | 27 849 399 | 0 | 33 146 388 | 33 146 388 |
-| Total des crédits consommés |  |  | 13 287 358 | 13 287 358 |  | 10 007 915 | 10 007 915 |
-| Crédits consommés - crédits ouverts |  | 0 | -14 562 041 | -14 562 041 | 0 | -23 138 473 | -23 138 473 |
+| Numéro et intitulé de l’action / sous-action |  |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 | Fichier national du permis de conduire | Prévision LFI |  | 12 025 000 | 12 025 000 |  | 12 025 000 | 12 025 000 |
+| + |  | Consommation |  | 13 287 358 | 13 287 358 |  | 10 007 915 | 10 007 915 |
+| Total des crédits prévus en LFI |  |  |  | 12 025 000 | 12 025 000 |  | 12 025 000 | 12 025 000 |
+| Ouvertures / annulations y.c. FDC et ADP |  |  | 0 | \+15 824 399 | \+15 824 399 | 0 | \+21 121 388 | \+21 121 388 |
+| Total des crédits ouverts |  |  | 0 | 27 849 399 | 27 849 399 | 0 | 33 146 388 | 33 146 388 |
+| Total des crédits consommés |  |  |  | 13 287 358 | 13 287 358 |  | 10 007 915 | 10 007 915 |
+| Crédits consommés - crédits ouverts |  |  | 0 | -14 562 041 | -14 562 041 | 0 | -23 138 473 | -23 138 473 |
 <!-- /tableau -->
 
 (*) hors FDC et ADP pour les montants de la LFI DÉPENSES HORS PERSONNEL

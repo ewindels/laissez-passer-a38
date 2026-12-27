@@ -3193,13 +3193,13 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 *
 
 #### ACTION 02 – Coopération bilatérale
 
-<!-- tableau id=p103-t208 pages=103 -->
+<!-- tableau id=p103-t208 pages=103 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 02 – Coopération bilatérale
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 02 – Coopération bilatérale |  | 2 191 295 264 | 2 191 295 264 |  | 2 184 362 511 | 2 184 362 511 |
-|  |  | 1 695 559 233 | 1 695 559 233 |  | 1 602 074 134 | 1 602 074 134 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 02 – Coopération bilatérale | Prévision LFI y.c. FdC et AdP |  | 2 191 295 264 | 2 191 295 264 |  | 2 184 362 511 | 2 184 362 511 |
+| + | Réalisation |  | 1 695 559 233 | 1 695 559 233 |  | 1 602 074 134 | 1 602 074 134 |
 <!-- /tableau -->
 
 ##### CONTRIBUTION AU PLAN DE RELANCE
@@ -4238,13 +4238,13 @@ Le Fonds Pacifique permet également de développer les échanges humains dans u
 
 #### ACTION 05 – Coopération multilatérale
 
-<!-- tableau id=p131-t167 pages=131 -->
+<!-- tableau id=p131-t167 pages=131 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 05 – Coopération multilatérale
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 05 – Coopération multilatérale |  | 703 639 279 | 703 639 279 |  | 796 097 862 | 796 097 862 |
-|  |  | 621 263 938 | 621 263 938 |  | 766 148 627 | 766 148 627 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 05 – Coopération multilatérale | Prévision LFI y.c. FdC et AdP |  | 703 639 279 | 703 639 279 |  | 796 097 862 | 796 097 862 |
+| + | Réalisation |  | 621 263 938 | 621 263 938 |  | 766 148 627 | 766 148 627 |
 <!-- /tableau -->
 
 ##### CONTRIBUTION AU PLAN DE RELANCE
@@ -4952,13 +4952,13 @@ Dans le cadre de l’organisation par Sant’ Égidio de la 38e édition de la �
 
 #### ACTION 07 – Coopération communautaire
 
-<!-- tableau id=p155-t167 pages=155 -->
+<!-- tableau id=p155-t167 pages=155 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 07 – Coopération communautaire
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 07 – Coopération communautaire |  | 285 003 004 | 285 003 004 |  | 285 003 004 | 285 003 004 |
-|  |  | 265 294 950 | 265 294 950 |  | 265 294 950 | 265 294 950 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 07 – Coopération communautaire | Prévision LFI y.c. FdC et AdP |  | 285 003 004 | 285 003 004 |  | 285 003 004 | 285 003 004 |
+| + | Réalisation |  | 265 294 950 | 265 294 950 |  | 265 294 950 | 265 294 950 |
 <!-- /tableau -->
 
 ##### CONTRIBUTION AU PLAN DE RELANCE
@@ -5259,19 +5259,19 @@ PRESENTATION PAR TITRE ET CATEGORIE DES CREDITS CONSOMMES
 
 ##### ÉLEMENTS DE SYNTHESE DU PROGRAMME
 
-<!-- tableau id=p166-t254 pages=166 -->
+<!-- tableau id=p166-t254 pages=166 lignes="Prévision LFI|Consommation" -->
 ÉLEMENTS DE SYNTHESE DU PROGRAMME
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI Consommation | Autorisations d'engagement › Titre 2 * Dépenses de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total y.c. FdC et AdP | Crédits de paiement › Titre 2 * Dépenses de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total y.c. FdC et AdP |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 – BMA_Coopération bilatérale | 6 100 806 |  | 6 100 806 0 | 6 100 806 |  | 6 100 806 0 |
-| 02 – BMA_Coopération multilatérale |  |  | 0 |  |  | 0 |
-|  |  |  | 0 |  |  | 0 |
-| Total des crédits prévus en LFI * | 0 6 100 806 |  | 6 100 806 | 0 6 100 806 |  | 6 100 806 |
-| Ouvertures / annulations y.c. FdC et AdP |  |  |  |  |  |  |
-| Total des crédits ouverts | 0 6 100 806 |  | 6 100 806 | 0 6 100 806 |  | 6 100 806 |
-| Total des crédits consommés | 0 0 |  | 0 | 0 0 |  | 0 |
-| Crédits ouverts - crédits consommés | \+6 100 806 |  | \+6 100 806 | \+6 100 806 |  | \+6 100 806 |
+| Numéro et intitulé de l'action ou de la sous-action |  | Autorisations d'engagement › Titre 2 * Dépenses de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total y.c. FdC et AdP | Crédits de paiement › Titre 2 * Dépenses de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total y.c. FdC et AdP |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – BMA_Coopération bilatérale |  | 6 100 806 |  | 6 100 806 0 | 6 100 806 |  | 6 100 806 0 |
+| 02 – BMA_Coopération multilatérale | Prévision LFI |  |  | 0 |  |  | 0 |
+| + | Consommation |  |  | 0 |  |  | 0 |
+| Total des crédits prévus en LFI * |  | 0 6 100 806 |  | 6 100 806 | 0 6 100 806 |  | 6 100 806 |
+| Ouvertures / annulations y.c. FdC et AdP |  |  |  |  |  |  |  |
+| Total des crédits ouverts |  | 0 6 100 806 |  | 6 100 806 | 0 6 100 806 |  | 6 100 806 |
+| Total des crédits consommés |  | 0 0 |  | 0 | 0 0 |  | 0 |
+| Crédits ouverts - crédits consommés |  | \+6 100 806 |  | \+6 100 806 | \+6 100 806 |  | \+6 100 806 |
 
 * hors FdC et AdP pour les montants de la LFI
 <!-- /tableau -->
@@ -5335,13 +5335,13 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 *
 
 #### ACTION 01 – BMA_Coopération bilatérale
 
-<!-- tableau id=p168-t208 pages=168 -->
+<!-- tableau id=p168-t208 pages=168 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 01 – BMA_Coopération bilatérale
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 – BMA_Coopération bilatérale |  | 6 100 806 | 6 100 806 |  | 6 100 806 | 6 100 806 |
-|  |  |  | 0 |  |  | 0 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – BMA_Coopération bilatérale | Prévision LFI y.c. FdC et AdP |  | 6 100 806 | 6 100 806 |  | 6 100 806 | 6 100 806 |
+| + | Réalisation |  |  | 0 |  |  | 0 |
 <!-- /tableau -->
 
 Selon les dispositions de la loi du 4 août 2021 qui créent le mécanisme spécifique de restitution des recettes liées aux confiscations judiciaires de « biens mal acquis », les autorisations d’engagement sont ouvertes sur le programme 370 au fur et à mesure de la cession de ces biens dans le cas d’un dossier correspondant aux critères fixés par la loi.
@@ -5381,13 +5381,13 @@ CONTRIBUTION AU PLAN DE RELANCE
 
 #### ACTION 02 – BMA_Coopération multilatérale
 
-<!-- tableau id=p169-t357 pages=169 -->
+<!-- tableau id=p169-t357 pages=169 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 02 – BMA_Coopération multilatérale
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 02 – BMA_Coopération multilatérale |  |  | 0 |  |  | 0 |
-|  |  |  | 0 |  |  | 0 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 02 – BMA_Coopération multilatérale | Prévision LFI y.c. FdC et AdP |  |  | 0 |  |  | 0 |
+| + | Réalisation |  |  | 0 |  |  | 0 |
 <!-- /tableau -->
 
 ##### CONTRIBUTION AU PLAN DE RELANCE

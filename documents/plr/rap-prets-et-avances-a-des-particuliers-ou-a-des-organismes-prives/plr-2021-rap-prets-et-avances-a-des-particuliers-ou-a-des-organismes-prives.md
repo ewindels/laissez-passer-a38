@@ -457,34 +457,32 @@ Le dispositif « Avances aux agents de l’État à l’étranger pour la pris
 
 ##### 2021 / AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p019-t263 pages=19 -->
+<!-- tableau id=p019-t263 pages=19 lignes="Prévision LFI 2021|Consommation 2021" -->
 2021 / AUTORISATIONS D'ENGAGEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2021 Consommation 2021 | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FdC et AdP prévus en LFI |
-| --- | --- | --- | --- |
-| 04 – Avances aux agents de l'État à l'étranger pour la prise en location d'un logement | 50 000 | 50 000 | 50 000 |
-|  |  | 0 |  |
-| Total des AE prévues en LFI | 50 000 | 50 000 | 50 000 |
-| Ouvertures / annulations par FdC et AdP |  |  |  |
-| Ouvertures / annulations hors FdC et AdP |  |  |  |
-| Total des AE ouvertes | 50 000 | 50 000 |  |
-| Total des AE consommées | 0 | 0 |  |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FdC et AdP prévus en LFI |
+| --- | --- | --- | --- | --- |
+| 04 – Avances aux agents de l'État à l'étranger pour la prise en location d'un logement | Prévision LFI 2021 | 50 000 | 50 000 | 50 000 |
+| + | Consommation 2021 |  | 0 |  |
+| Total des AE prévues en LFI |  | 50 000 | 50 000 | 50 000 |
+| Ouvertures / annulations par FdC et AdP Ouvertures / annulations hors FdC et AdP |  |  |  |  |
+| Total des AE ouvertes |  | 50 000 | 50 000 |  |
+| Total des AE consommées |  | 0 | 0 |  |
 <!-- /tableau -->
 
 ##### 2021 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p019-t451 pages=19 -->
+<!-- tableau id=p019-t451 pages=19 lignes="Prévision LFI 2021|Consommation 2021" -->
 2021 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2021 Consommation 2021 | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FdC et AdP prévus en LFI |
-| --- | --- | --- | --- |
-| 04 – Avances aux agents de l'État à l'étranger pour la prise en location d'un logement | 50 000 | 50 000 | 50 000 |
-|  |  | 0 |  |
-| Total des CP prévus en LFI | 50 000 | 50 000 | 50 000 |
-| Ouvertures / annulations par FdC et AdP |  |  |  |
-| Ouvertures / annulations hors FdC et AdP |  |  |  |
-| Total des CP ouverts | 50 000 | 50 000 |  |
-| Total des CP consommés | 0 | 0 |  |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FdC et AdP prévus en LFI |
+| --- | --- | --- | --- | --- |
+| 04 – Avances aux agents de l'État à l'étranger pour la prise en location d'un logement | Prévision LFI 2021 | 50 000 | 50 000 | 50 000 |
+| + | Consommation 2021 |  | 0 |  |
+| Total des CP prévus en LFI |  | 50 000 | 50 000 | 50 000 |
+| Ouvertures / annulations par FdC et AdP Ouvertures / annulations hors FdC et AdP |  |  |  |  |
+| Total des CP ouverts |  | 50 000 | 50 000 |  |
+| Total des CP consommés |  | 0 | 0 |  |
 <!-- /tableau -->
 
 <!-- p. 20 -->
@@ -494,28 +492,28 @@ Le dispositif « Avances aux agents de l’État à l’étranger pour la pris
 
 ##### 2020 / AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p020-t259 pages=20 -->
+<!-- tableau id=p020-t259 pages=20 lignes="Prévision LFI 2020|Consommation 2020" -->
 2020 / AUTORISATIONS D'ENGAGEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2020 Consommation 2020 | Titre 7 Dépenses d’opérations financières | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
-| --- | --- | --- | --- |
-| 04 – Avances aux agents de l'État à l'étranger pour la prise en location d'un logement | 50 000 | 50 000 | 50 000 |
-|  | 42 740 |  | 42 740 |
-| Total des AE prévues en LFI 50 000 |  | 50 000 | 50 000 |
-| Total des AE consommées 42 740 |  |  | 42 740 |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 7 Dépenses d’opérations financières | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
+| --- | --- | --- | --- | --- |
+| 04 – Avances aux agents de l'État à l'étranger pour la prise en location d'un logement | Prévision LFI 2020 | 50 000 | 50 000 | 50 000 |
+| + | Consommation 2020 | 42 740 |  | 42 740 |
+| Total des AE prévues en LFI 50 000 |  |  | 50 000 | 50 000 |
+| Total des AE consommées 42 740 |  |  |  | 42 740 |
 <!-- /tableau -->
 
 ##### 2020 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p020-t407 pages=20 -->
+<!-- tableau id=p020-t407 pages=20 lignes="Prévision LFI 2020|Consommation 2020" -->
 2020 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2020 Consommation 2020 | Titre 7 Dépenses d’opérations financières | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
-| --- | --- | --- | --- |
-| 04 – Avances aux agents de l'État à l'étranger pour la prise en location d'un logement | 50 000 | 50 000 | 50 000 |
-|  | 42 740 |  | 42 740 |
-| Total des CP prévus en LFI 50 000 |  | 50 000 | 50 000 |
-| Total des CP consommés 42 740 |  |  | 42 740 |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 7 Dépenses d’opérations financières | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
+| --- | --- | --- | --- | --- |
+| 04 – Avances aux agents de l'État à l'étranger pour la prise en location d'un logement | Prévision LFI 2020 | 50 000 | 50 000 | 50 000 |
+| + | Consommation 2020 | 42 740 |  | 42 740 |
+| Total des CP prévus en LFI 50 000 |  |  | 50 000 | 50 000 |
+| Total des CP consommés 42 740 |  |  |  | 42 740 |
 <!-- /tableau -->
 
 ##### PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -808,30 +806,30 @@ Le 2e sous-indicateur est sans objet pour 2021. Il ne pourra être renseigné q
 
 ##### 2020 / AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p031-t259 pages=31 -->
+<!-- tableau id=p031-t259 pages=31 lignes="Prévision LFI 2020|Consommation 2020" -->
 2020 / AUTORISATIONS D'ENGAGEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2020 Consommation 2020 | Titre 7 Dépenses d’opérations financières | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
-| --- | --- | --- | --- |
-| 01 – Prêts pour le développement économique et social 75 000 000 405 671 500 |  | 75 000 000 | 75 000 000 405 671 500 |
-| 02 – Prêts participatifs pour le développement économique et social |  | 0 | 0 |
-|  |  |  | 0 |
-| Total des AE prévues en LFI 75 000 000 |  | 75 000 000 | 75 000 000 |
-| Total des AE consommées 405 671 500 |  |  | 405 671 500 |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 7 Dépenses d’opérations financières | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
+| --- | --- | --- | --- | --- |
+| 01 – Prêts pour le développement économique et social 75 000 000 405 671 500 |  |  | 75 000 000 | 75 000 000 405 671 500 |
+| 02 – Prêts participatifs pour le développement économique et social | Prévision LFI 2020 |  | 0 | 0 |
+| + | Consommation 2020 |  |  | 0 |
+| Total des AE prévues en LFI 75 000 000 |  |  | 75 000 000 | 75 000 000 |
+| Total des AE consommées 405 671 500 |  |  |  | 405 671 500 |
 <!-- /tableau -->
 
 ##### 2020 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p031-t428 pages=31 -->
+<!-- tableau id=p031-t428 pages=31 lignes="Prévision LFI 2020|Consommation 2020" -->
 2020 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2020 Consommation 2020 | Titre 7 Dépenses d’opérations financières | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
-| --- | --- | --- | --- |
-| 01 – Prêts pour le développement économique et social 75 000 000 313 371 500 |  | 75 000 000 | 75 000 000 313 371 500 |
-| 02 – Prêts participatifs pour le développement économique et social |  | 0 | 0 |
-|  |  |  | 0 |
-| Total des CP prévus en LFI 75 000 000 |  | 75 000 000 | 75 000 000 |
-| Total des CP consommés 313 371 500 |  |  | 313 371 500 |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 7 Dépenses d’opérations financières | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
+| --- | --- | --- | --- | --- |
+| 01 – Prêts pour le développement économique et social 75 000 000 313 371 500 |  |  | 75 000 000 | 75 000 000 313 371 500 |
+| 02 – Prêts participatifs pour le développement économique et social | Prévision LFI 2020 |  | 0 | 0 |
+| + | Consommation 2020 |  |  | 0 |
+| Total des CP prévus en LFI 75 000 000 |  |  | 75 000 000 | 75 000 000 |
+| Total des CP consommés 313 371 500 |  |  |  | 313 371 500 |
 <!-- /tableau -->
 
 ##### PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -1088,34 +1086,32 @@ Le programme 868 pourra être abondé à l’avenir si les sanctions américaine
 
 ##### 2021 / AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p041-t263 pages=41 -->
+<!-- tableau id=p041-t263 pages=41 lignes="Prévision LFI 2021|Consommation 2021" -->
 2021 / AUTORISATIONS D'ENGAGEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2021 Consommation 2021 | Total | Total y.c. FdC et AdP prévus en LFI |
-| --- | --- | --- |
-| 01 – Prêts et avances pour le développement du commerce avec l'Iran | 0 | 0 |
-|  | 0 |  |
-| Total des AE prévues en LFI | 0 | 0 |
-| Ouvertures / annulations par FdC et AdP |  |  |
-| Ouvertures / annulations hors FdC et AdP |  |  |
-| Total des AE ouvertes | 0 |  |
-| Total des AE consommées | 0 |  |
+| Numéro et intitulé de l'action ou de la sous-action |  | Total | Total y.c. FdC et AdP prévus en LFI |
+| --- | --- | --- | --- |
+| 01 – Prêts et avances pour le développement du commerce avec l'Iran | Prévision LFI 2021 | 0 | 0 |
+| + | Consommation 2021 | 0 |  |
+| Total des AE prévues en LFI |  | 0 | 0 |
+| Ouvertures / annulations par FdC et AdP Ouvertures / annulations hors FdC et AdP |  |  |  |
+| Total des AE ouvertes |  | 0 |  |
+| Total des AE consommées |  | 0 |  |
 <!-- /tableau -->
 
 ##### 2021 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p041-t451 pages=41 -->
+<!-- tableau id=p041-t451 pages=41 lignes="Prévision LFI 2021|Consommation 2021" -->
 2021 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2021 Consommation 2021 | Total | Total y.c. FdC et AdP prévus en LFI |
-| --- | --- | --- |
-| 01 – Prêts et avances pour le développement du commerce avec l'Iran | 0 | 0 |
-|  | 0 |  |
-| Total des CP prévus en LFI | 0 | 0 |
-| Ouvertures / annulations par FdC et AdP |  |  |
-| Ouvertures / annulations hors FdC et AdP |  |  |
-| Total des CP ouverts | 0 |  |
-| Total des CP consommés | 0 |  |
+| Numéro et intitulé de l'action ou de la sous-action |  | Total | Total y.c. FdC et AdP prévus en LFI |
+| --- | --- | --- | --- |
+| 01 – Prêts et avances pour le développement du commerce avec l'Iran | Prévision LFI 2021 | 0 | 0 |
+| + | Consommation 2021 | 0 |  |
+| Total des CP prévus en LFI |  | 0 | 0 |
+| Ouvertures / annulations par FdC et AdP Ouvertures / annulations hors FdC et AdP |  |  |  |
+| Total des CP ouverts |  | 0 |  |
+| Total des CP consommés |  | 0 |  |
 <!-- /tableau -->
 
 <!-- p. 42 -->
@@ -1258,34 +1254,32 @@ Le prêt a été accordé fin mars 2021 après le remboursement du précédent p
 
 ##### 2021 / AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p049-t263 pages=49 -->
+<!-- tableau id=p049-t263 pages=49 lignes="Prévision LFI 2021|Consommation 2021" -->
 2021 / AUTORISATIONS D'ENGAGEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2021 Consommation 2021 | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FdC et AdP prévus en LFI |
-| --- | --- | --- | --- |
-| 01 – Soutien à la filière nickel en Nouvelle-Calédonie | 200 000 000 | 200 000 000 | 200 000 000 |
-|  | 200 000 000 | 200 000 000 |  |
-| Total des AE prévues en LFI | 200 000 000 | 200 000 000 | 200 000 000 |
-| Ouvertures / annulations par FdC et AdP |  |  |  |
-| Ouvertures / annulations hors FdC et AdP |  |  |  |
-| Total des AE ouvertes | 200 000 000 | 200 000 000 |  |
-| Total des AE consommées | 200 000 000 | 200 000 000 |  |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FdC et AdP prévus en LFI |
+| --- | --- | --- | --- | --- |
+| 01 – Soutien à la filière nickel en Nouvelle-Calédonie | Prévision LFI 2021 | 200 000 000 | 200 000 000 | 200 000 000 |
+| + | Consommation 2021 | 200 000 000 | 200 000 000 |  |
+| Total des AE prévues en LFI |  | 200 000 000 | 200 000 000 | 200 000 000 |
+| Ouvertures / annulations par FdC et AdP Ouvertures / annulations hors FdC et AdP |  |  |  |  |
+| Total des AE ouvertes |  | 200 000 000 | 200 000 000 |  |
+| Total des AE consommées |  | 200 000 000 | 200 000 000 |  |
 <!-- /tableau -->
 
 ##### 2021 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p049-t451 pages=49 -->
+<!-- tableau id=p049-t451 pages=49 lignes="Prévision LFI 2021|Consommation 2021" -->
 2021 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2021 Consommation 2021 | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FdC et AdP prévus en LFI |
-| --- | --- | --- | --- |
-| 01 – Soutien à la filière nickel en Nouvelle-Calédonie | 200 000 000 | 200 000 000 | 200 000 000 |
-|  | 200 000 000 | 200 000 000 |  |
-| Total des CP prévus en LFI | 200 000 000 | 200 000 000 | 200 000 000 |
-| Ouvertures / annulations par FdC et AdP |  |  |  |
-| Ouvertures / annulations hors FdC et AdP |  |  |  |
-| Total des CP ouverts | 200 000 000 | 200 000 000 |  |
-| Total des CP consommés | 200 000 000 | 200 000 000 |  |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FdC et AdP prévus en LFI |
+| --- | --- | --- | --- | --- |
+| 01 – Soutien à la filière nickel en Nouvelle-Calédonie | Prévision LFI 2021 | 200 000 000 | 200 000 000 | 200 000 000 |
+| + | Consommation 2021 | 200 000 000 | 200 000 000 |  |
+| Total des CP prévus en LFI |  | 200 000 000 | 200 000 000 | 200 000 000 |
+| Ouvertures / annulations par FdC et AdP Ouvertures / annulations hors FdC et AdP |  |  |  |  |
+| Total des CP ouverts |  | 200 000 000 | 200 000 000 |  |
+| Total des CP consommés |  | 200 000 000 | 200 000 000 |  |
 <!-- /tableau -->
 
 <!-- p. 50 -->
@@ -1485,34 +1479,32 @@ Le soutien public à ce plan entraînera de nombreux effets positifs pour les é
 
 ##### 2021 / AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p057-t263 pages=57 -->
+<!-- tableau id=p057-t263 pages=57 lignes="Prévision LFI 2021|Consommation 2021" -->
 2021 / AUTORISATIONS D'ENGAGEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2021 Consommation 2021 | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FdC et AdP prévus en LFI |
-| --- | --- | --- | --- |
-| 01 – Prêts octroyés dans le cadre des programmes des investissements d'avenir |  | 0 | 0 |
-|  |  | 0 |  |
-| Total des AE prévues en LFI | 0 | 0 | 0 |
-| Ouvertures / annulations par FdC et AdP |  |  |  |
-| Ouvertures / annulations hors FdC et AdP |  |  |  |
-| Total des AE ouvertes | 0 | 0 |  |
-| Total des AE consommées | 0 | 0 |  |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FdC et AdP prévus en LFI |
+| --- | --- | --- | --- | --- |
+| 01 – Prêts octroyés dans le cadre des programmes des investissements d'avenir | Prévision LFI 2021 |  | 0 | 0 |
+| + | Consommation 2021 |  | 0 |  |
+| Total des AE prévues en LFI |  | 0 | 0 | 0 |
+| Ouvertures / annulations par FdC et AdP Ouvertures / annulations hors FdC et AdP |  |  |  |  |
+| Total des AE ouvertes |  | 0 | 0 |  |
+| Total des AE consommées |  | 0 | 0 |  |
 <!-- /tableau -->
 
 ##### 2021 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p057-t451 pages=57 -->
+<!-- tableau id=p057-t451 pages=57 lignes="Prévision LFI 2021|Consommation 2021" -->
 2021 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2021 Consommation 2021 | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FdC et AdP prévus en LFI |
-| --- | --- | --- | --- |
-| 01 – Prêts octroyés dans le cadre des programmes des investissements d'avenir | 26 000 000 | 26 000 000 | 26 000 000 |
-|  | 26 000 000 | 26 000 000 |  |
-| Total des CP prévus en LFI | 26 000 000 | 26 000 000 | 26 000 000 |
-| Ouvertures / annulations par FdC et AdP |  |  |  |
-| Ouvertures / annulations hors FdC et AdP |  |  |  |
-| Total des CP ouverts | 26 000 000 | 26 000 000 |  |
-| Total des CP consommés | 26 000 000 | 26 000 000 |  |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FdC et AdP prévus en LFI |
+| --- | --- | --- | --- | --- |
+| 01 – Prêts octroyés dans le cadre des programmes des investissements d'avenir | Prévision LFI 2021 | 26 000 000 | 26 000 000 | 26 000 000 |
+| + | Consommation 2021 | 26 000 000 | 26 000 000 |  |
+| Total des CP prévus en LFI |  | 26 000 000 | 26 000 000 | 26 000 000 |
+| Ouvertures / annulations par FdC et AdP Ouvertures / annulations hors FdC et AdP |  |  |  |  |
+| Total des CP ouverts |  | 26 000 000 | 26 000 000 |  |
+| Total des CP consommés |  | 26 000 000 | 26 000 000 |  |
 <!-- /tableau -->
 
 <!-- p. 58 -->
@@ -1522,28 +1514,28 @@ Le soutien public à ce plan entraînera de nombreux effets positifs pour les é
 
 ##### 2020 / AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p058-t259 pages=58 -->
+<!-- tableau id=p058-t259 pages=58 lignes="Prévision LFI 2020|Consommation 2020" -->
 2020 / AUTORISATIONS D'ENGAGEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2020 Consommation 2020 | Titre 7 Dépenses d’opérations financières | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
-| --- | --- | --- | --- |
-| 01 – Prêts octroyés dans le cadre des programmes des investissements d'avenir | 200 000 000 | 200 000 000 | 200 000 000 |
-|  | 200 000 000 |  | 200 000 000 |
-| Total des AE prévues en LFI 200 000 000 |  | 200 000 000 | 200 000 000 |
-| Total des AE consommées 200 000 000 |  |  | 200 000 000 |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 7 Dépenses d’opérations financières | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
+| --- | --- | --- | --- | --- |
+| 01 – Prêts octroyés dans le cadre des programmes des investissements d'avenir | Prévision LFI 2020 | 200 000 000 | 200 000 000 | 200 000 000 |
+| + | Consommation 2020 | 200 000 000 |  | 200 000 000 |
+| Total des AE prévues en LFI 200 000 000 |  |  | 200 000 000 | 200 000 000 |
+| Total des AE consommées 200 000 000 |  |  |  | 200 000 000 |
 <!-- /tableau -->
 
 ##### 2020 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p058-t407 pages=58 -->
+<!-- tableau id=p058-t407 pages=58 lignes="Prévision LFI 2020|Consommation 2020" -->
 2020 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2020 Consommation 2020 | Titre 7 Dépenses d’opérations financières | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
-| --- | --- | --- | --- |
-| 01 – Prêts octroyés dans le cadre des programmes des investissements d'avenir | 100 000 000 | 100 000 000 | 100 000 000 |
-|  | 100 000 000 |  | 100 000 000 |
-| Total des CP prévus en LFI 100 000 000 |  | 100 000 000 | 100 000 000 |
-| Total des CP consommés 100 000 000 |  |  | 100 000 000 |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 7 Dépenses d’opérations financières | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
+| --- | --- | --- | --- | --- |
+| 01 – Prêts octroyés dans le cadre des programmes des investissements d'avenir | Prévision LFI 2020 | 100 000 000 | 100 000 000 | 100 000 000 |
+| + | Consommation 2020 | 100 000 000 |  | 100 000 000 |
+| Total des CP prévus en LFI 100 000 000 |  |  | 100 000 000 | 100 000 000 |
+| Total des CP consommés 100 000 000 |  |  |  | 100 000 000 |
 <!-- /tableau -->
 
 ##### PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS

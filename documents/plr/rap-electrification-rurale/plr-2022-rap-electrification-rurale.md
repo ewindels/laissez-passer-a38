@@ -759,13 +759,13 @@ Le montant estimé de 299,1 M€ de CP 2023 qui serviront à couvrir des engage
 
 #### ACTION 03 – Renforcement des réseaux
 
-<!-- tableau id=p030-t213 pages=30 -->
+<!-- tableau id=p030-t213 pages=30 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 03 – Renforcement des réseaux
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 03 – Renforcement des réseaux |  | 170 000 000 | 170 000 000 |  | 170 000 000 | 170 000 000 |
-|  |  | 182 499 877 | 182 499 877 |  | 170 260 275 | 170 260 275 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 03 – Renforcement des réseaux | Prévision LFI y.c. FdC et AdP |  | 170 000 000 | 170 000 000 |  | 170 000 000 | 170 000 000 |
+| + | Réalisation |  | 182 499 877 | 182 499 877 |  | 170 260 275 | 170 260 275 |
 <!-- /tableau -->
 
 La consommation réelle en AE après traitement des retraits d’engagement s’est élevée à 183 811 806 €.
@@ -794,13 +794,13 @@ Les exécutions en AE comme en CP s’effectuent avec un taux de chute faible. L
 
 #### ACTION 04 – Extension des réseaux
 
-<!-- tableau id=p031-t161 pages=31 -->
+<!-- tableau id=p031-t161 pages=31 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 04 – Extension des réseaux
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 04 – Extension des réseaux |  | 33 000 000 | 33 000 000 |  | 33 000 000 | 33 000 000 |
-|  |  | 24 891 607 | 24 891 607 |  | 26 583 186 | 26 583 186 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 04 – Extension des réseaux | Prévision LFI y.c. FdC et AdP |  | 33 000 000 | 33 000 000 |  | 33 000 000 | 33 000 000 |
+| + | Réalisation |  | 24 891 607 | 24 891 607 |  | 26 583 186 | 26 583 186 |
 <!-- /tableau -->
 
 La consommation réelle en AE après traitement des retraits d’engagement s’est élevée à 25 197 043 €.
@@ -824,13 +824,13 @@ Le niveau des engagements est moindre par rapport à la LFI en raison de transfe
 
 #### ACTION 05 – Enfouissement et pose en façade
 
-<!-- tableau id=p031-t606 pages=31 -->
+<!-- tableau id=p031-t606 pages=31 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 05 – Enfouissement et pose en façade
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 05 – Enfouissement et pose en façade |  | 40 000 000 | 40 000 000 |  | 40 000 000 | 40 000 000 |
-|  |  | 39 761 271 | 39 761 271 |  | 41 574 201 | 41 574 201 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 05 – Enfouissement et pose en façade | Prévision LFI y.c. FdC et AdP |  | 40 000 000 | 40 000 000 |  | 40 000 000 | 40 000 000 |
+| + | Réalisation |  | 39 761 271 | 39 761 271 |  | 41 574 201 | 41 574 201 |
 <!-- /tableau -->
 
 La consommation réelle en AE après traitement des retraits d’engagement s’est élevée à 39 990 333 €.
@@ -914,13 +914,13 @@ Le sous-programme ne fait plus l’objet de programmation nouvelle depuis 2021. 
 
 #### ACTION 08 – Fonctionnement
 
-<!-- tableau id=p033-t607 pages=33 -->
+<!-- tableau id=p033-t607 pages=33 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 08 – Fonctionnement
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 08 – Fonctionnement |  | 300 000 | 300 000 |  | 300 000 | 300 000 |
-|  |  | 458 509 | 458 509 |  | 505 962 | 505 962 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 08 – Fonctionnement | Prévision LFI y.c. FdC et AdP |  | 300 000 | 300 000 |  | 300 000 | 300 000 |
+| + | Réalisation |  | 458 509 | 458 509 |  | 505 962 | 505 962 |
 <!-- /tableau -->
 
 La consommation réelle en AE après traitement des retraits d’engagement s’est élevée à 458 509 €.
@@ -981,13 +981,13 @@ L’avis du gestionnaire de réseaux concerné est requis et le commencement des
 
 #### ACTION 10 – Intempéries
 
-<!-- tableau id=p035-t178 pages=35 -->
+<!-- tableau id=p035-t178 pages=35 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 10 – Intempéries
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 10 – Intempéries |  | 12 700 000 | 12 700 000 |  | 12 700 000 | 12 700 000 |
-|  |  | 18 415 181 | 18 415 181 |  | 15 046 264 | 15 046 264 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 10 – Intempéries | Prévision LFI y.c. FdC et AdP |  | 12 700 000 | 12 700 000 |  | 12 700 000 | 12 700 000 |
+| + | Réalisation |  | 18 415 181 | 18 415 181 |  | 15 046 264 | 15 046 264 |
 <!-- /tableau -->
 
 La consommation réelle en AE après traitement des retraits d’engagement s’est élevée à 18 415 181 €.
@@ -1334,13 +1334,13 @@ Le montant estimé de 7,1 M€ de CP 2023 qui serviront à couvrir des engageme
 
 #### ACTION 02 – Sites isolés
 
-<!-- tableau id=p046-t213 pages=46 -->
+<!-- tableau id=p046-t213 pages=46 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 02 – Sites isolés
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 02 – Sites isolés |  | 1 000 000 | 1 000 000 |  | 1 000 000 | 1 000 000 |
-|  |  | 617 597 | 617 597 |  | 553 640 | 553 640 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 02 – Sites isolés | Prévision LFI y.c. FdC et AdP |  | 1 000 000 | 1 000 000 |  | 1 000 000 | 1 000 000 |
+| + | Réalisation |  | 617 597 | 617 597 |  | 553 640 | 553 640 |
 <!-- /tableau -->
 
 La consommation réelle en AE après traitement des retraits d’engagement s’est élevée à 743 571 €.
@@ -1405,13 +1405,13 @@ Le montant des crédits affectés comprend en sus des reports de l’exercice an
 
 #### ACTION 04 – Maîtrise de la demande d'énergie
 
-<!-- tableau id=p047-t720 pages=47 -->
+<!-- tableau id=p047-t720 pages=47 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 04 – Maîtrise de la demande d'énergie
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 04 – Maîtrise de la demande d'énergie |  | 500 000 | 500 000 |  | 500 000 | 500 000 |
-|  |  | 133 452 | 133 452 |  | 538 076 | 538 076 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 04 – Maîtrise de la demande d'énergie | Prévision LFI y.c. FdC et AdP |  | 500 000 | 500 000 |  | 500 000 | 500 000 |
+| + | Réalisation |  | 133 452 | 133 452 |  | 538 076 | 538 076 |
 <!-- /tableau -->
 
 <!-- p. 48 -->
@@ -1469,13 +1469,13 @@ ACTION 06 – Intempéries - (Engagements antérieurs au 1er janvier 2013)
 
 #### ACTION 07 – Transition énergétique
 
-<!-- tableau id=p049-t358 pages=49 -->
+<!-- tableau id=p049-t358 pages=49 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 07 – Transition énergétique
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 07 – Transition énergétique |  | 1 000 000 | 1 000 000 |  | 1 000 000 | 1 000 000 |
-|  |  | 17 787 554 | 17 787 554 |  | 200 788 | 200 788 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 07 – Transition énergétique | Prévision LFI y.c. FdC et AdP |  | 1 000 000 | 1 000 000 |  | 1 000 000 | 1 000 000 |
+| + | Réalisation |  | 17 787 554 | 17 787 554 |  | 200 788 | 200 788 |
 <!-- /tableau -->
 
 La consommation réelle en AE après traitement des retraits d’engagement s’est élevée à 17 787 554 €.
@@ -1500,13 +1500,13 @@ Le sous-programme a été créé en 2021. Il est abondé par des crédits de rep
 
 #### ACTION 08 – Appel à projets innovants
 
-<!-- tableau id=p050-t161 pages=50 -->
+<!-- tableau id=p050-t161 pages=50 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 08 – Appel à projets innovants
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 08 – Appel à projets innovants |  | 1 000 000 | 1 000 000 |  | 1 000 000 | 1 000 000 |
-|  |  | 842 600 | 842 600 |  |  | 0 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 08 – Appel à projets innovants | Prévision LFI y.c. FdC et AdP |  | 1 000 000 | 1 000 000 |  | 1 000 000 | 1 000 000 |
+| + | Réalisation |  | 842 600 | 842 600 |  |  | 0 |
 <!-- /tableau -->
 
 La consommation réelle en AE après traitement des retraits d’engagement s’est élevée à 842 600 €.

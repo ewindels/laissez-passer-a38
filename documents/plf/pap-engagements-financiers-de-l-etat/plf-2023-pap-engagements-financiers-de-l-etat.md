@@ -2952,28 +2952,28 @@ L’encours de prêt total du MES au 31 décembre 2021 est de 89,9 Md€.
 
 ##### AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p095-t263 pages=95 -->
+<!-- tableau id=p095-t263 pages=95 lignes="LFI 2022|PLF 2023" -->
 AUTORISATIONS D'ENGAGEMENT
 
-| Action / Sous-action LFI 2022 PLF 2023 | Titre 6 Dépenses d’intervention | FdC et AdP attendus |
-| --- | --- | --- |
-| 01 – Dotation du Mécanisme européen de stabilité | 57 000 000 | 0 |
-|  | 50 000 000 | 0 |
-| Totaux | 57 000 000 | 0 |
-|  | 50 000 000 | 0 |
+| Action / Sous-action |  | Titre 6 Dépenses d’intervention | FdC et AdP attendus |
+| --- | --- | --- | --- |
+| 01 – Dotation du Mécanisme européen de stabilité | LFI 2022 | 57 000 000 | 0 |
+| + | PLF 2023 | 50 000 000 | 0 |
+| Totaux | LFI 2022 | 57 000 000 | 0 |
+| + | PLF 2023 | 50 000 000 | 0 |
 <!-- /tableau -->
 
 ##### CRÉDITS DE PAIEMENTS
 
-<!-- tableau id=p095-t398 pages=95 -->
+<!-- tableau id=p095-t398 pages=95 lignes="LFI 2022|PLF 2023" -->
 CRÉDITS DE PAIEMENTS
 
-| Action / Sous-action LFI 2022 PLF 2023 | Titre 6 Dépenses d’intervention | FdC et AdP attendus |
-| --- | --- | --- |
-| 01 – Dotation du Mécanisme européen de stabilité | 57 000 000 | 0 |
-|  | 50 000 000 | 0 |
-| Totaux | 57 000 000 | 0 |
-|  | 50 000 000 | 0 |
+| Action / Sous-action |  | Titre 6 Dépenses d’intervention | FdC et AdP attendus |
+| --- | --- | --- | --- |
+| 01 – Dotation du Mécanisme européen de stabilité | LFI 2022 | 57 000 000 | 0 |
+| + | PLF 2023 | 50 000 000 | 0 |
+| Totaux | LFI 2022 | 57 000 000 | 0 |
+| + | PLF 2023 | 50 000 000 | 0 |
 <!-- /tableau -->
 
 <!-- p. 96 -->
@@ -3137,24 +3137,24 @@ Cependant, dans ses conclusions du 21 juillet 2020, le Conseil européen a appel
 
 ##### AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p104-t263 pages=104 -->
+<!-- tableau id=p104-t263 pages=104 lignes="LFI 2022|PLF 2023" -->
 AUTORISATIONS D'ENGAGEMENT
 
-| Action / Sous-action LFI 2022 PLF 2023 | FdC et AdP attendus |
-| --- | --- |
-| Totaux | 0 |
-|  | 0 |
+| Action / Sous-action |  | FdC et AdP attendus |
+| --- | --- | --- |
+| Totaux | LFI 2022 | 0 |
+| + | PLF 2023 | 0 |
 <!-- /tableau -->
 
 ##### CRÉDITS DE PAIEMENTS
 
-<!-- tableau id=p104-t376 pages=104 -->
+<!-- tableau id=p104-t376 pages=104 lignes="LFI 2022|PLF 2023" -->
 CRÉDITS DE PAIEMENTS
 
-| Action / Sous-action LFI 2022 PLF 2023 | FdC et AdP attendus |
-| --- | --- |
-| Totaux | 0 |
-|  | 0 |
+| Action / Sous-action |  | FdC et AdP attendus |
+| --- | --- | --- |
+| Totaux | LFI 2022 | 0 |
+| + | PLF 2023 | 0 |
 <!-- /tableau -->
 
 <!-- p. 105 -->
@@ -3385,28 +3385,28 @@ Quelles que soient les prévisions concernant le nombre de virements à compter 
 
 ##### AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p114-t263 pages=114 -->
+<!-- tableau id=p114-t263 pages=114 lignes="LFI 2022|PLF 2023" -->
 AUTORISATIONS D'ENGAGEMENT
 
-| Action / Sous-action LFI 2022 PLF 2023 | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | FdC et AdP attendus |
-| --- | --- | --- | --- | --- |
-| 01 – Fonds de soutien relatif aux prêts et contrats financiers structurés à risque | 0 | 0 | 0 | 11 500 000 |
-|  | 0 | 0 | 0 | 11 500 000 |
-| Totaux | 0 | 0 | 0 | 11 500 000 |
-|  | 0 | 0 | 0 | 11 500 000 |
+| Action / Sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- |
+| 01 – Fonds de soutien relatif aux prêts et contrats financiers structurés à risque | LFI 2022 | 0 | 0 | 0 | 11 500 000 |
+| + | PLF 2023 | 0 | 0 | 0 | 11 500 000 |
+| Totaux | LFI 2022 | 0 | 0 | 0 | 11 500 000 |
+| + | PLF 2023 | 0 | 0 | 0 | 11 500 000 |
 <!-- /tableau -->
 
 ##### CRÉDITS DE PAIEMENTS
 
-<!-- tableau id=p114-t398 pages=114 -->
+<!-- tableau id=p114-t398 pages=114 lignes="LFI 2022|PLF 2023" -->
 CRÉDITS DE PAIEMENTS
 
-| Action / Sous-action LFI 2022 PLF 2023 | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | FdC et AdP attendus |
-| --- | --- | --- | --- | --- |
-| 01 – Fonds de soutien relatif aux prêts et contrats financiers structurés à risque | 90 000 | 185 554 664 | 185 644 664 | 11 500 000 |
-|  | 90 000 | 185 760 311 | 185 850 311 | 11 500 000 |
-| Totaux | 90 000 | 185 554 664 | 185 644 664 | 11 500 000 |
-|  | 90 000 | 185 760 311 | 185 850 311 | 11 500 000 |
+| Action / Sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- |
+| 01 – Fonds de soutien relatif aux prêts et contrats financiers structurés à risque | LFI 2022 | 90 000 | 185 554 664 | 185 644 664 | 11 500 000 |
+| + | PLF 2023 | 90 000 | 185 760 311 | 185 850 311 | 11 500 000 |
+| Totaux | LFI 2022 | 90 000 | 185 554 664 | 185 644 664 | 11 500 000 |
+| + | PLF 2023 | 90 000 | 185 760 311 | 185 850 311 | 11 500 000 |
 <!-- /tableau -->
 
 <!-- p. 115 -->
@@ -3725,28 +3725,28 @@ L’atteinte de la cible est analysée par rapport à l’échéancier prévisio
 
 ##### AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p126-t263 pages=126 -->
+<!-- tableau id=p126-t263 pages=126 lignes="LFI 2022|PLF 2023" -->
 AUTORISATIONS D'ENGAGEMENT
 
-| Action / Sous-action LFI 2022 PLF 2023 | Titre 7 Dépenses d’opérations financières | FdC et AdP attendus |
-| --- | --- | --- |
-| 01 – Amortissement de la dette de l’État liée à la covid-19 | 165 000 000 000 | 0 |
-|  | 0 | 0 |
-| Totaux | 165 000 000 000 | 0 |
-|  | 0 | 0 |
+| Action / Sous-action |  | Titre 7 Dépenses d’opérations financières | FdC et AdP attendus |
+| --- | --- | --- | --- |
+| 01 – Amortissement de la dette de l’État liée à la covid-19 | LFI 2022 | 165 000 000 000 | 0 |
+| + | PLF 2023 | 0 | 0 |
+| Totaux | LFI 2022 | 165 000 000 000 | 0 |
+| + | PLF 2023 | 0 | 0 |
 <!-- /tableau -->
 
 ##### CRÉDITS DE PAIEMENTS
 
-<!-- tableau id=p126-t398 pages=126 -->
+<!-- tableau id=p126-t398 pages=126 lignes="LFI 2022|PLF 2023" -->
 CRÉDITS DE PAIEMENTS
 
-| Action / Sous-action LFI 2022 PLF 2023 | Titre 7 Dépenses d’opérations financières | FdC et AdP attendus |
-| --- | --- | --- |
-| 01 – Amortissement de la dette de l’État liée à la covid-19 | 1 885 050 000 | 0 |
-|  | 6 586 486 312 | 0 |
-| Totaux | 1 885 050 000 | 0 |
-|  | 6 586 486 312 | 0 |
+| Action / Sous-action |  | Titre 7 Dépenses d’opérations financières | FdC et AdP attendus |
+| --- | --- | --- | --- |
+| 01 – Amortissement de la dette de l’État liée à la covid-19 | LFI 2022 | 1 885 050 000 | 0 |
+| + | PLF 2023 | 6 586 486 312 | 0 |
+| Totaux | LFI 2022 | 1 885 050 000 | 0 |
+| + | PLF 2023 | 6 586 486 312 | 0 |
 <!-- /tableau -->
 
 <!-- p. 127 -->

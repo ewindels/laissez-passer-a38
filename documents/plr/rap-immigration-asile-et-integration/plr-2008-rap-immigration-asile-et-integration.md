@@ -1468,13 +1468,13 @@ L’écart constaté entre le budget prévisionnel 2008 (314K€) et l'exécutio
 
 ### DÉPENSES 2008 DE L’OPÉRATEUR PAR DESTINATION
 
-<!-- tableau id=p048-t183 pages=48 unite="(en milliers d’euros)" -->
+<!-- tableau id=p048-t183 pages=48 unite="(en milliers d’euros)" lignes=Prévision|Consommation -->
 Avertissement : Les dépenses 2008 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actif.
 
-| Destination Prévision Consommation | Personnel | Fonctionnement | Intervention | Investissement | Total |
-| --- | --- | --- | --- | --- | --- |
-|  | 30 590 | 15 064 |  | 881 | 46 535 |
-|  | 29 042 | 15 484 |  | 721 | 45 247 |
+| Destination |  | Personnel | Fonctionnement | Intervention | Investissement | Total |
+| --- | --- | --- | --- | --- | --- | --- |
+|  | Prévision | 30 590 | 15 064 |  | 881 | 46 535 |
+| + | Consommation | 29 042 | 15 484 |  | 721 | 45 247 |
 <!-- /tableau -->
 
 ### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -1807,23 +1807,23 @@ La refonte des ressources de l'ANAEM a été votée par le Parlement dans le cad
 
 ### 2007 / AUTORISATIONS D’ENGAGEMENT
 
-<!-- tableau id=p059-t181 pages=59 -->
+<!-- tableau id=p059-t181 pages=59 lignes="Prévision LFI 2007|Consommation 2007" -->
 2007 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI 2007 Consommation 2007 | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 | Population et participation à la régulation des migrations |  |  |  |  |  |
-| 02 | Prise en charge sociale des demandeurs d’asile |  |  |  |  |  |
-| 03 | Intégration |  |  |  |  |  |
-| 05 | Haute autorité de lutte contre les discriminations et pour l’égalité |  |  |  |  |  |
-| 11 | Accueil des étrangers primo-arrivants (nouveau) |  | 46 608 685 |  | 46 608 685 | 46 608 685 |
-| 12 | Intégration et lutte contre les discriminations (nouveau) |  | 114 842 499 | 22 666 515 | 137 509 014 | 138 133 014 |
-| 13 | Aide au retour et à la réinsertion (nouveau) |  |  |  |  | 904 286 |
-| 14 | Naturalisation et accès à la nationalité (nouveau) |  | 1 468 000 |  | 1 468 000 | 1 468 000 |
-| 15 | Soutien du programme "intégration | 12 844 334 | 229 115 |  | 13 073 449 | 13 073 449 |
-|  | et accès à la nationalité" (nouveau) | 0 |  |  |  | 0 |
-| Total des AE prévues en LFI |  | 12 844 334 | 163 148 299 | 22 666 515 | 198 659 148 | 200 187 434 |
-| Total des AE consommées |  | 0 |  |  |  | 0 |
+| Numéro et intitulé de l’action / sous-action | + |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 | Population et participation à la régulation des migrations |  |  |  |  |  |  |
+| 02 | Prise en charge sociale des demandeurs d’asile |  |  |  |  |  |  |
+| 03 | Intégration |  |  |  |  |  |  |
+| 05 | Haute autorité de lutte contre les discriminations et pour l’égalité |  |  |  |  |  |  |
+| 11 | Accueil des étrangers primo-arrivants (nouveau) |  |  | 46 608 685 |  | 46 608 685 | 46 608 685 |
+| 12 | Intégration et lutte contre les discriminations (nouveau) |  |  | 114 842 499 | 22 666 515 | 137 509 014 | 138 133 014 |
+| 13 | Aide au retour et à la réinsertion (nouveau) |  |  |  |  |  | 904 286 |
+| 14 | Naturalisation et accès à la nationalité (nouveau) |  |  | 1 468 000 |  | 1 468 000 | 1 468 000 |
+| 15 | Soutien du programme "intégration et accès à la nationalité" (nouveau) | Prévision LFI 2007 | 12 844 334 | 229 115 |  | 13 073 449 | 13 073 449 |
+| + |  | Consommation 2007 | 0 |  |  |  | 0 |
+| Total des AE prévues en LFI |  |  | 12 844 334 | 163 148 299 | 22 666 515 | 198 659 148 | 200 187 434 |
+| Total des AE consommées |  |  | 0 |  |  |  | 0 |
 <!-- /tableau -->
 
 ### 2007 / CRÉDITS DE PAIEMENT

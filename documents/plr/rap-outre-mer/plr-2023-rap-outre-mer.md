@@ -1499,13 +1499,13 @@ Il s’agit principalement des dépenses d’investissement du service militaire
 
 #### ACTION 01 – Soutien aux entreprises
 
-<!-- tableau id=p048-t208 pages=48 -->
+<!-- tableau id=p048-t208 pages=48 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 01 – Soutien aux entreprises
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 – Soutien aux entreprises |  | 1 413 179 003 | 1 413 179 003 |  | 1 413 179 003 | 1 413 179 003 |
-|  |  | 1 816 212 341 | 1 816 212 341 |  | 1 816 212 341 | 1 816 212 341 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Soutien aux entreprises | Prévision LFI y.c. FdC et AdP |  | 1 413 179 003 | 1 413 179 003 |  | 1 413 179 003 | 1 413 179 003 |
+| + | Réalisation |  | 1 816 212 341 | 1 816 212 341 |  | 1 816 212 341 | 1 816 212 341 |
 <!-- /tableau -->
 
 ##### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -1946,13 +1946,13 @@ Dans une logique de mutualisation, les dépenses d’infrastructures, de réseau
 
 #### ACTION 04 – Financement de l'économie
 
-<!-- tableau id=p060-t475 pages=60 -->
+<!-- tableau id=p060-t475 pages=60 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 04 – Financement de l'économie
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 04 – Financement de l'économie |  | 34 302 576 | 34 302 576 |  | 31 848 630 | 31 848 630 |
-|  |  | 17 577 174 | 17 577 174 |  | 16 557 134 | 16 557 134 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 04 – Financement de l'économie | Prévision LFI y.c. FdC et AdP |  | 34 302 576 | 34 302 576 |  | 31 848 630 | 31 848 630 |
+| + | Réalisation |  | 17 577 174 | 17 577 174 |  | 16 557 134 | 16 557 134 |
 <!-- /tableau -->
 
 ##### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -3332,13 +3332,13 @@ Ces efforts ont permis notamment de diminuer les restes à payer les plus ancien
 
 #### ACTION 01 – Logement
 
-<!-- tableau id=p101-t208 pages=101 -->
+<!-- tableau id=p101-t208 pages=101 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 01 – Logement
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 – Logement |  | 242 870 100 | 242 870 100 |  | 183 763 765 | 183 763 765 |
-|  |  | 197 976 057 | 197 976 057 |  | 176 949 981 | 176 949 981 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Logement | Prévision LFI y.c. FdC et AdP |  | 242 870 100 | 242 870 100 |  | 183 763 765 | 183 763 765 |
+| + | Réalisation |  | 197 976 057 | 197 976 057 |  | 176 949 981 | 176 949 981 |
 <!-- /tableau -->
 
 ##### CONTRIBUTION AU PLAN DE RELANCE
@@ -3469,13 +3469,13 @@ A Mayotte, 6,1 M€ ont été engagés, ce qui est inférieur à l’année pré
 
 #### ACTION 02 – Aménagement du territoire
 
-<!-- tableau id=p105-t386 pages=105 -->
+<!-- tableau id=p105-t386 pages=105 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 02 – Aménagement du territoire
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 02 – Aménagement du territoire |  | 212 083 809 | 212 083 809 |  | 158 586 046 | 158 586 046 |
-|  |  | 210 491 632 | 210 491 632 |  | 185 711 334 | 185 711 334 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 02 – Aménagement du territoire | Prévision LFI y.c. FdC et AdP |  | 212 083 809 | 212 083 809 |  | 158 586 046 | 158 586 046 |
+| + | Réalisation |  | 210 491 632 | 210 491 632 |  | 185 711 334 | 185 711 334 |
 <!-- /tableau -->
 
 ##### CONTRIBUTION AU PLAN DE RELANCE
@@ -3909,13 +3909,13 @@ A Wallis-et Futuna, 0,53 M€ en AE et 0,06 M€ en CP ont été mobilisés pour
 
 #### ACTION 03 – Continuité territoriale
 
-<!-- tableau id=p115-t161 pages=115 -->
+<!-- tableau id=p115-t161 pages=115 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 03 – Continuité territoriale
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 03 – Continuité territoriale |  | 51 987 485 | 51 987 485 |  | 51 882 512 | 51 882 512 |
-|  |  | 50 318 796 | 50 318 796 |  | 50 357 033 | 50 357 033 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 03 – Continuité territoriale | Prévision LFI y.c. FdC et AdP |  | 51 987 485 | 51 987 485 |  | 51 882 512 | 51 882 512 |
+| + | Réalisation |  | 50 318 796 | 50 318 796 |  | 50 357 033 | 50 357 033 |
 <!-- /tableau -->
 
 ##### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -4228,13 +4228,13 @@ Le ministère chargé des outre-mer finance un programme de soutien à la produc
 
 #### ACTION 06 – Collectivités territoriales
 
-<!-- tableau id=p123-t161 pages=123 -->
+<!-- tableau id=p123-t161 pages=123 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 06 – Collectivités territoriales
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 06 – Collectivités territoriales |  | 270 504 947 | 270 504 947 |  | 274 685 749 | 274 685 749 |
-|  |  | 341 450 909 | 341 450 909 |  | 292 324 475 | 292 324 475 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 06 – Collectivités territoriales | Prévision LFI y.c. FdC et AdP |  | 270 504 947 | 270 504 947 |  | 274 685 749 | 274 685 749 |
+| + | Réalisation |  | 341 450 909 | 341 450 909 |  | 292 324 475 | 292 324 475 |
 <!-- /tableau -->
 
 ##### ÉLÉMENTS DE LA DÉPENSE PAR NATURE

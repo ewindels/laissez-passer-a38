@@ -12728,13 +12728,13 @@ Le compte financier 2011 de l’ONISEP fait apparaître, au titre des crédits d
 
 #### DÉPENSES 2011 DE L’OPÉRATEUR PAR DESTINATION
 
-<!-- tableau id=p329-t430 pages=329 unite="(en milliers d’euros)" -->
+<!-- tableau id=p329-t430 pages=329 unite="(en milliers d’euros)" lignes=Prévision|Consommation -->
 Avertissement : Les dépenses 2011 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
 
-| Destination Prévision Consommation | Personnel | Fonctionnement | Intervention | Investissement | Total |
-| --- | --- | --- | --- | --- | --- |
-|  | 28 122 | 11 058 |  | 1 348 | 40 528 |
-|  | 27 000 | 11 481 |  | 1 656 | 40 137 |
+| Destination |  | Personnel | Fonctionnement | Intervention | Investissement | Total |
+| --- | --- | --- | --- | --- | --- | --- |
+|  | Prévision | 28 122 | 11 058 |  | 1 348 | 40 528 |
+| + | Consommation | 27 000 | 11 481 |  | 1 656 | 40 137 |
 <!-- /tableau -->
 
 #### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR

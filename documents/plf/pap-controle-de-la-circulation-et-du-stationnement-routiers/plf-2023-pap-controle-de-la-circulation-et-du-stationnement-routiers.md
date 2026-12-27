@@ -1325,28 +1325,28 @@ Mode de calcul :
 
 ##### AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p047-t263 pages=47 -->
+<!-- tableau id=p047-t263 pages=47 lignes="LFI 2022|PLF 2023" -->
 AUTORISATIONS D'ENGAGEMENT
 
-| Action / Sous-action LFI 2022 PLF 2023 | Titre 3 Dépenses de fonctionnement | Titre 7 Dépenses d’opérations financières | Total | FdC et AdP attendus |
-| --- | --- | --- | --- | --- |
-| 01 – Déploiement du procès-verbal électronique | 25 200 000 | 1 000 000 | 26 200 000 | 0 |
-|  | 25 200 000 | 1 000 000 | 26 200 000 | 0 |
-| Totaux | 25 200 000 | 1 000 000 | 26 200 000 | 0 |
-|  | 25 200 000 | 1 000 000 | 26 200 000 | 0 |
+| Action / Sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 7 Dépenses d’opérations financières | Total | FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- |
+| 01 – Déploiement du procès-verbal électronique | LFI 2022 | 25 200 000 | 1 000 000 | 26 200 000 | 0 |
+| + | PLF 2023 | 25 200 000 | 1 000 000 | 26 200 000 | 0 |
+| Totaux | LFI 2022 | 25 200 000 | 1 000 000 | 26 200 000 | 0 |
+| + | PLF 2023 | 25 200 000 | 1 000 000 | 26 200 000 | 0 |
 <!-- /tableau -->
 
 ##### CRÉDITS DE PAIEMENTS
 
-<!-- tableau id=p047-t398 pages=47 -->
+<!-- tableau id=p047-t398 pages=47 lignes="LFI 2022|PLF 2023" -->
 CRÉDITS DE PAIEMENTS
 
-| Action / Sous-action LFI 2022 PLF 2023 | Titre 3 Dépenses de fonctionnement | Titre 7 Dépenses d’opérations financières | Total | FdC et AdP attendus |
-| --- | --- | --- | --- | --- |
-| 01 – Déploiement du procès-verbal électronique | 25 200 000 | 1 000 000 | 26 200 000 | 0 |
-|  | 25 200 000 | 1 000 000 | 26 200 000 | 0 |
-| Totaux | 25 200 000 | 1 000 000 | 26 200 000 | 0 |
-|  | 25 200 000 | 1 000 000 | 26 200 000 | 0 |
+| Action / Sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 7 Dépenses d’opérations financières | Total | FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- |
+| 01 – Déploiement du procès-verbal électronique | LFI 2022 | 25 200 000 | 1 000 000 | 26 200 000 | 0 |
+| + | PLF 2023 | 25 200 000 | 1 000 000 | 26 200 000 | 0 |
+| Totaux | LFI 2022 | 25 200 000 | 1 000 000 | 26 200 000 | 0 |
+| + | PLF 2023 | 25 200 000 | 1 000 000 | 26 200 000 | 0 |
 <!-- /tableau -->
 
 <!-- p. 48 -->
@@ -1768,28 +1768,28 @@ La mise en place d’une politique efficiente en matière de sécurité routièr
 
 ##### AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p063-t263 pages=63 -->
+<!-- tableau id=p063-t263 pages=63 lignes="LFI 2022|PLF 2023" -->
 AUTORISATIONS D'ENGAGEMENT
 
-| Action / Sous-action LFI 2022 PLF 2023 | Titre 6 Dépenses d’intervention | FdC et AdP attendus |
-| --- | --- | --- |
-| 01 – Contribution à l'équipement des collectivités territoriales pour l'amélioration des transports en commun, de la sécurité et de la circulation routières | 600 462 493 | 0 |
-|  | 656 441 463 | 0 |
-| Totaux | 600 462 493 | 0 |
-|  | 656 441 463 | 0 |
+| Action / Sous-action |  | Titre 6 Dépenses d’intervention | FdC et AdP attendus |
+| --- | --- | --- | --- |
+| 01 – Contribution à l'équipement des collectivités territoriales pour l'amélioration des transports en commun, de la sécurité et de la circulation routières | LFI 2022 | 600 462 493 | 0 |
+| + | PLF 2023 | 656 441 463 | 0 |
+| Totaux | LFI 2022 | 600 462 493 | 0 |
+| + | PLF 2023 | 656 441 463 | 0 |
 <!-- /tableau -->
 
 ##### CRÉDITS DE PAIEMENTS
 
-<!-- tableau id=p063-t398 pages=63 -->
+<!-- tableau id=p063-t398 pages=63 lignes="LFI 2022|PLF 2023" -->
 CRÉDITS DE PAIEMENTS
 
-| Action / Sous-action LFI 2022 PLF 2023 | Titre 6 Dépenses d’intervention | FdC et AdP attendus |
-| --- | --- | --- |
-| 01 – Contribution à l'équipement des collectivités territoriales pour l'amélioration des transports en commun, de la sécurité et de la circulation routières | 600 462 493 | 0 |
-|  | 656 441 463 | 0 |
-| Totaux | 600 462 493 | 0 |
-|  | 656 441 463 | 0 |
+| Action / Sous-action |  | Titre 6 Dépenses d’intervention | FdC et AdP attendus |
+| --- | --- | --- | --- |
+| 01 – Contribution à l'équipement des collectivités territoriales pour l'amélioration des transports en commun, de la sécurité et de la circulation routières | LFI 2022 | 600 462 493 | 0 |
+| + | PLF 2023 | 656 441 463 | 0 |
+| Totaux | LFI 2022 | 600 462 493 | 0 |
+| + | PLF 2023 | 656 441 463 | 0 |
 <!-- /tableau -->
 
 <!-- p. 64 -->
@@ -1961,28 +1961,28 @@ Ce versement intègre également une fraction du produit des amendes forfaitaire
 
 ##### AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p071-t263 pages=71 -->
+<!-- tableau id=p071-t263 pages=71 lignes="LFI 2022|PLF 2023" -->
 AUTORISATIONS D'ENGAGEMENT
 
-| Action / Sous-action LFI 2022 PLF 2023 | Titre 3 Dépenses de fonctionnement | FdC et AdP attendus |
-| --- | --- | --- |
-| 01 – Désendettement de l'État | 568 523 343 | 0 |
-|  | 618 165 071 | 0 |
-| Totaux | 568 523 343 | 0 |
-|  | 618 165 071 | 0 |
+| Action / Sous-action |  | Titre 3 Dépenses de fonctionnement | FdC et AdP attendus |
+| --- | --- | --- | --- |
+| 01 – Désendettement de l'État | LFI 2022 | 568 523 343 | 0 |
+| + | PLF 2023 | 618 165 071 | 0 |
+| Totaux | LFI 2022 | 568 523 343 | 0 |
+| + | PLF 2023 | 618 165 071 | 0 |
 <!-- /tableau -->
 
 ##### CRÉDITS DE PAIEMENTS
 
-<!-- tableau id=p071-t398 pages=71 -->
+<!-- tableau id=p071-t398 pages=71 lignes="LFI 2022|PLF 2023" -->
 CRÉDITS DE PAIEMENTS
 
-| Action / Sous-action LFI 2022 PLF 2023 | Titre 3 Dépenses de fonctionnement | FdC et AdP attendus |
-| --- | --- | --- |
-| 01 – Désendettement de l'État | 568 523 343 | 0 |
-|  | 618 165 071 | 0 |
-| Totaux | 568 523 343 | 0 |
-|  | 618 165 071 | 0 |
+| Action / Sous-action |  | Titre 3 Dépenses de fonctionnement | FdC et AdP attendus |
+| --- | --- | --- | --- |
+| 01 – Désendettement de l'État | LFI 2022 | 568 523 343 | 0 |
+| + | PLF 2023 | 618 165 071 | 0 |
+| Totaux | LFI 2022 | 568 523 343 | 0 |
+| + | PLF 2023 | 618 165 071 | 0 |
 <!-- /tableau -->
 
 <!-- p. 72 -->

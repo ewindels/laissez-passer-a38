@@ -2098,13 +2098,13 @@ Cette sous-action finance le fonctionnement des syndicats agricoles conformémen
 
 #### ACTION 25 – Protection sociale
 
-<!-- tableau id=p065-t505 pages=65 -->
+<!-- tableau id=p065-t505 pages=65 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 25 – Protection sociale
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 25 – Protection sociale |  | 156 920 000 | 156 920 000 |  | 156 920 000 | 156 920 000 |
-|  |  | 143 605 980 | 143 605 980 |  | 143 625 211 | 143 625 211 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 25 – Protection sociale | Prévision LFI y.c. FdC et AdP |  | 156 920 000 | 156 920 000 |  | 156 920 000 | 156 920 000 |
+| + | Réalisation |  | 143 605 980 | 143 605 980 |  | 143 625 211 | 143 625 211 |
 <!-- /tableau -->
 
 Cette action vise à soutenir les entreprises et exploitations agricoles par la mise en œuvre de mesures d’exonération de charges sociales, en particulier l’exonération des cotisations sociales pour l’emploi de salariés saisonniers. L’action 25 finance aussi des actions relatives à la réglementation et la sécurité au travail.
@@ -6560,13 +6560,13 @@ En région, il est constaté une exécution de 20 700 € en AE et de 22 747 €
 
 #### ACTION 03 – Sécurité sanitaire de l'alimentation
 
-<!-- tableau id=p176-t232 pages=176 -->
+<!-- tableau id=p176-t232 pages=176 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 03 – Sécurité sanitaire de l'alimentation
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 03 – Sécurité sanitaire de l'alimentation |  | 115 275 905 | 115 275 905 |  | 109 259 453 | 109 259 453 |
-|  |  | 73 018 340 | 73 018 340 |  | 79 641 247 | 79 641 247 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 03 – Sécurité sanitaire de l'alimentation | Prévision LFI y.c. FdC et AdP |  | 115 275 905 | 115 275 905 |  | 109 259 453 | 109 259 453 |
+| + | Réalisation |  | 73 018 340 | 73 018 340 |  | 79 641 247 | 79 641 247 |
 <!-- /tableau -->
 
 Les montants figurants dans le tableau ci-dessus correspondent au PAP. Suite à une moindre réception de fonds de concours sur le programme, on observe un écart de 3 M€ sur ces derniers. Les crédits ouverts en LFI 2025, 112,3 M€ en AE et 106,3 M€ en CP, ont été minorés en gestion, d’une part par un transfert de crédit de 0,09 M€ en AE/CP, et d’autre part par des annulations de 9,2 M€ en AE et de 8,4 M€ en CP au titre de la LFFG 2025.
@@ -6681,13 +6681,13 @@ Les dépenses exécutées, en région, portent sur des conventions relatives à 
 
 #### ACTION 04 – Actions transversales
 
-<!-- tableau id=p180-t444 pages=180 -->
+<!-- tableau id=p180-t444 pages=180 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 04 – Actions transversales
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 04 – Actions transversales |  | 125 617 626 | 125 617 626 |  | 118 163 633 | 118 163 633 |
-|  |  | 101 216 220 | 101 216 220 |  | 97 560 673 | 97 560 673 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 04 – Actions transversales | Prévision LFI y.c. FdC et AdP |  | 125 617 626 | 125 617 626 |  | 118 163 633 | 118 163 633 |
+| + | Réalisation |  | 101 216 220 | 101 216 220 |  | 97 560 673 | 97 560 673 |
 <!-- /tableau -->
 
 Les crédits ouverts en LFI 2025, 125,6 M€ en AE et 118,2 M€ en CP, ont été d’une part, complétés en gestion par des reports d’AE non engagée sur tranche fonctionnelle de 2 734 € et d’autre part, minorés de 5,3 M€ en AE et de 4,9 M€ en CP au titre de transferts, de virements et d’annulation, de crédits par la LFFG 2025.
@@ -8464,13 +8464,13 @@ Les principaux postes concernés sont :
 
 #### ACTION 01 – Moyens de l'administration centrale
 
-<!-- tableau id=p230-t208 pages=230 -->
+<!-- tableau id=p230-t208 pages=230 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 01 – Moyens de l'administration centrale
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 – Moyens de l'administration centrale | 157 473 155 | 23 223 264 | 180 696 419 | 157 473 155 | 24 575 217 | 182 048 372 |
-|  | 191 972 010 | 35 808 051 | 227 780 061 | 191 972 010 | 27 709 243 | 219 681 253 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Moyens de l'administration centrale | Prévision LFI y.c. FdC et AdP | 157 473 155 | 23 223 264 | 180 696 419 | 157 473 155 | 24 575 217 | 182 048 372 |
+| + | Réalisation | 191 972 010 | 35 808 051 | 227 780 061 | 191 972 010 | 27 709 243 | 219 681 253 |
 <!-- /tableau -->
 
 L’action 1 « Moyens de l’administration centrale » regroupe les postes de dépenses relatifs à l’action sanitaire et sociale de l’ensemble des personnels du ministère, au programme national de formation et, pour ce qui relève des services centraux, à la formation continue, aux loyers et charges de l’administration centrale et aux dépenses de fonctionnement courant des services. Le montant indiqué en consommation ne prend pas en compte les retraits sur engagements antérieurs qui représentent 670 923 € pour l’action 1.
@@ -8765,13 +8765,13 @@ Ces dépenses, soit 187 125 € en AE et 180 523 en CP, concernent :
 
 #### ACTION 04 – Moyens communs
 
-<!-- tableau id=p238-t367 pages=238 -->
+<!-- tableau id=p238-t367 pages=238 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 04 – Moyens communs
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 04 – Moyens communs | 36 829 787 | 107 008 956 | 143 838 743 | 36 829 787 | 41 888 297 | 78 718 084 |
-|  | 42 182 955 | 48 378 167 | 90 561 122 | 42 182 955 | 38 027 351 | 80 210 306 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 04 – Moyens communs | Prévision LFI y.c. FdC et AdP | 36 829 787 | 107 008 956 | 143 838 743 | 36 829 787 | 41 888 297 | 78 718 084 |
+| + | Réalisation | 42 182 955 | 48 378 167 | 90 561 122 | 42 182 955 | 38 027 351 | 80 210 306 |
 <!-- /tableau -->
 
 L’action 4 « Moyens communs » correspond aux moyens mis à disposition de l’ensemble de la communauté de travail du ministère de l’agriculture et de la souveraineté alimentaire.
@@ -9301,49 +9301,49 @@ La France, par la conjonction d’un haut niveau de salaire minimum et d’un ha
 
 ##### 2025 / AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p255-t244 pages=255 -->
+<!-- tableau id=p255-t244 pages=255 lignes="Prévision LFI 2025|Consommation 2025" -->
 2025 / AUTORISATIONS D'ENGAGEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2025 Consommation 2025 | Titre 6 Dépenses d’intervention | Total | Total y.c. FdC et AdP prévus en LFI |
-| --- | --- | --- | --- |
-| 01 – Allègements de cotisations et contributions sociales | 448 500 000 | 448 500 000 | 448 500 000 |
-|  | 422 985 964 | 422 985 964 |  |
-| Total des AE prévues en LFI 448 500 000 |  | 448 500 000 | 448 500 000 |
-| Ouvertures / annulations par FdC et AdP |  |  |  |
-| Ouvertures / annulations hors FdC et AdP -25 514 036 |  | -25 514 036 |  |
-| Total des AE ouvertes 422 985 964 |  | 422 985 964 |  |
-| Total des AE consommées 422 985 964 |  | 422 985 964 |  |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 6 Dépenses d’intervention | Total | Total y.c. FdC et AdP prévus en LFI |
+| --- | --- | --- | --- | --- |
+| 01 – Allègements de cotisations et contributions sociales | Prévision LFI 2025 | 448 500 000 | 448 500 000 | 448 500 000 |
+| + | Consommation 2025 | 422 985 964 | 422 985 964 |  |
+| Total des AE prévues en LFI 448 500 000 |  |  | 448 500 000 | 448 500 000 |
+| Ouvertures / annulations par FdC et AdP |  |  |  |  |
+| Ouvertures / annulations hors FdC et AdP -25 514 036 |  |  | -25 514 036 |  |
+| Total des AE ouvertes 422 985 964 |  |  | 422 985 964 |  |
+| Total des AE consommées 422 985 964 |  |  | 422 985 964 |  |
 <!-- /tableau -->
 
 ##### 2025 / CREDITS DE PAIEMENT
 
-<!-- tableau id=p255-t430 pages=255 -->
+<!-- tableau id=p255-t430 pages=255 lignes="Prévision LFI 2025|Consommation 2025" -->
 2025 / CREDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2025 Consommation 2025 | Titre 6 Dépenses d’intervention | Total | Total y.c. FdC et AdP prévus en LFI |
-| --- | --- | --- | --- |
-| 01 – Allègements de cotisations et contributions sociales | 448 500 000 | 448 500 000 | 448 500 000 |
-|  | 422 985 964 | 422 985 964 |  |
-| Total des CP prévus en LFI 448 500 000 |  | 448 500 000 | 448 500 000 |
-| Ouvertures / annulations par FdC et AdP |  |  |  |
-| Ouvertures / annulations hors FdC et AdP -25 514 036 |  | -25 514 036 |  |
-| Total des CP ouverts 422 985 964 |  | 422 985 964 |  |
-| Total des CP consommés 422 985 964 |  | 422 985 964 |  |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 6 Dépenses d’intervention | Total | Total y.c. FdC et AdP prévus en LFI |
+| --- | --- | --- | --- | --- |
+| 01 – Allègements de cotisations et contributions sociales | Prévision LFI 2025 | 448 500 000 | 448 500 000 | 448 500 000 |
+| + | Consommation 2025 | 422 985 964 | 422 985 964 |  |
+| Total des CP prévus en LFI 448 500 000 |  |  | 448 500 000 | 448 500 000 |
+| Ouvertures / annulations par FdC et AdP |  |  |  |  |
+| Ouvertures / annulations hors FdC et AdP -25 514 036 |  |  | -25 514 036 |  |
+| Total des CP ouverts 422 985 964 |  |  | 422 985 964 |  |
+| Total des CP consommés 422 985 964 |  |  | 422 985 964 |  |
 <!-- /tableau -->
 
 2024 / Présentation par action et titre des crédits votés (LFI) et des crédits consommés
 
 ##### 2024 / AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p255-t642 pages=255 -->
+<!-- tableau id=p255-t642 pages=255 lignes="Prévision LFI 2024|Consommation 2024" -->
 2024 / AUTORISATIONS D'ENGAGEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2024 Consommation 2024 | Titre 6 Dépenses d’intervention | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
-| --- | --- | --- | --- |
-| 01 – Allègements de cotisations et contributions sociales | 423 000 000 | 423 000 000 | 423 000 000 |
-|  | 438 427 824 |  | 438 427 824 |
-| Total des AE prévues en LFI 423 000 000 |  | 423 000 000 | 423 000 000 |
-| Total des AE consommées 438 427 824 |  |  | 438 427 824 |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 6 Dépenses d’intervention | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
+| --- | --- | --- | --- | --- |
+| 01 – Allègements de cotisations et contributions sociales | Prévision LFI 2024 | 423 000 000 | 423 000 000 | 423 000 000 |
+| + | Consommation 2024 | 438 427 824 |  | 438 427 824 |
+| Total des AE prévues en LFI 423 000 000 |  |  | 423 000 000 | 423 000 000 |
+| Total des AE consommées 438 427 824 |  |  |  | 438 427 824 |
 <!-- /tableau -->
 
 <!-- p. 256 -->
@@ -9351,15 +9351,15 @@ La France, par la conjonction d’un haut niveau de salaire minimum et d’un ha
 
 ##### 2024 / CREDITS DE PAIEMENT
 
-<!-- tableau id=p256-t136 pages=256 -->
+<!-- tableau id=p256-t136 pages=256 lignes="Prévision LFI 2024|Consommation 2024" -->
 2024 / CREDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2024 Consommation 2024 | Titre 6 Dépenses d’intervention | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
-| --- | --- | --- | --- |
-| 01 – Allègements de cotisations et contributions sociales | 423 000 000 | 423 000 000 | 423 000 000 |
-|  | 438 427 824 |  | 438 427 824 |
-| Total des CP prévus en LFI 423 000 000 |  | 423 000 000 | 423 000 000 |
-| Total des CP consommés 438 427 824 |  |  | 438 427 824 |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 6 Dépenses d’intervention | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
+| --- | --- | --- | --- | --- |
+| 01 – Allègements de cotisations et contributions sociales | Prévision LFI 2024 | 423 000 000 | 423 000 000 | 423 000 000 |
+| + | Consommation 2024 | 438 427 824 |  | 438 427 824 |
+| Total des CP prévus en LFI 423 000 000 |  |  | 423 000 000 | 423 000 000 |
+| Total des CP consommés 438 427 824 |  |  |  | 438 427 824 |
 <!-- /tableau -->
 
 ##### PRESENTATION PAR TITRE ET CATEGORIE DES CREDITS CONSOMMES

@@ -6624,32 +6624,28 @@ Le principal déterminant du dispositif TO-DE est l’évolution du SMIC. Ainsi,
 
 ##### AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p201-t266 pages=201 -->
+<!-- tableau id=p201-t266 pages=201 lignes="LFI 2024|PLF 2025" -->
 AUTORISATIONS D'ENGAGEMENT
 
-| Action / Sous-action | Titre 6 › Dépenses d’intervention | FdC et AdP attendus |
-| --- | --- | --- |
-| LFI 2024 |  |  |
-| PLF 2025 |  |  |
-| 01 – Allègements de cotisations et contributions sociales | 423 000 000 | 0 |
-|  | 448 500 000 | 0 |
-| Totaux | 423 000 000 | 0 |
-|  | 448 500 000 | 0 |
+| Action / Sous-action |  | Titre 6 › Dépenses d’intervention | FdC et AdP attendus |
+| --- | --- | --- | --- |
+| 01 – Allègements de cotisations et contributions sociales | LFI 2024 | 423 000 000 | 0 |
+| + | PLF 2025 | 448 500 000 | 0 |
+| Totaux | LFI 2024 | 423 000 000 | 0 |
+| + | PLF 2025 | 448 500 000 | 0 |
 <!-- /tableau -->
 
 ##### CREDITS DE PAIEMENTS
 
-<!-- tableau id=p201-t398 pages=201 -->
+<!-- tableau id=p201-t398 pages=201 lignes="LFI 2024|PLF 2025" -->
 CREDITS DE PAIEMENTS
 
-| Action / Sous-action | Titre 6 › Dépenses d’intervention | FdC et AdP attendus |
-| --- | --- | --- |
-| LFI 2024 |  |  |
-| PLF 2025 |  |  |
-| 01 – Allègements de cotisations et contributions sociales | 423 000 000 | 0 |
-|  | 448 500 000 | 0 |
-| Totaux | 423 000 000 | 0 |
-|  | 448 500 000 | 0 |
+| Action / Sous-action |  | Titre 6 › Dépenses d’intervention | FdC et AdP attendus |
+| --- | --- | --- | --- |
+| 01 – Allègements de cotisations et contributions sociales | LFI 2024 | 423 000 000 | 0 |
+| + | PLF 2025 | 448 500 000 | 0 |
+| Totaux | LFI 2024 | 423 000 000 | 0 |
+| + | PLF 2025 | 448 500 000 | 0 |
 <!-- /tableau -->
 
 <!-- p. 202 -->

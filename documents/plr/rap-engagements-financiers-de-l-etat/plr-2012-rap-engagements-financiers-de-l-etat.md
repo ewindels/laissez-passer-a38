@@ -3474,34 +3474,32 @@ L’origine de la participation de l’État aux majorations légales de rentes 
 
 ### 2012 / AUTORISATIONS D’ENGAGEMENT
 
-<!-- tableau id=p103-t254 pages=103 -->
+<!-- tableau id=p103-t254 pages=103 lignes="Prévision LFI 2012|Consommation 2012" -->
 2012 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI 2012 Consommation 2012 |  | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP prévus en LFI |
-| --- | --- | --- | --- |
-| 01 | Participation de l’État aux | 185 000 000 | 185 000 000 |
-|  | majorations de rentes viagères | 183 284 829 |  |
-| Total des AE prévues en LFI |  | 185 000 000 | 185 000 000 |
-| Ouvertures par voie de FDC et ADP |  |  |  |
-| Ouvertures / annulations (hors FDC et ADP) |  |  |  |
-| Total des AE ouvertes |  | 185 000 000 |  |
-| Total des AE consommées |  | 183 284 829 |  |
+| Numéro et intitulé de l’action / sous-action |  |  | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP prévus en LFI |
+| --- | --- | --- | --- | --- |
+| 01 | Participation de l’État aux majorations de rentes viagères | Prévision LFI 2012 | 185 000 000 | 185 000 000 |
+| + |  | Consommation 2012 | 183 284 829 |  |
+| Total des AE prévues en LFI |  |  | 185 000 000 | 185 000 000 |
+| Ouvertures par voie de FDC et ADP Ouvertures / annulations (hors FDC et ADP) |  |  |  |  |
+| Total des AE ouvertes |  |  | 185 000 000 |  |
+| Total des AE consommées |  |  | 183 284 829 |  |
 <!-- /tableau -->
 
 ### 2012 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p103-t439 pages=103 -->
+<!-- tableau id=p103-t439 pages=103 lignes="Prévision LFI 2012|Consommation 2012" -->
 2012 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI 2012 Consommation 2012 |  | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP prévus en LFI |
-| --- | --- | --- | --- |
-| 01 | Participation de l’État aux | 185 000 000 | 185 000 000 |
-|  | majorations de rentes viagères | 183 284 829 |  |
-| Total des CP prévus en LFI |  | 185 000 000 | 185 000 000 |
-| Ouvertures par voie de FDC et ADP |  |  |  |
-| Ouvertures / annulations (hors FDC et ADP) |  |  |  |
-| Total des CP ouverts |  | 185 000 000 |  |
-| Total des CP consommés |  | 183 284 829 |  |
+| Numéro et intitulé de l’action / sous-action |  |  | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP prévus en LFI |
+| --- | --- | --- | --- | --- |
+| 01 | Participation de l’État aux majorations de rentes viagères | Prévision LFI 2012 | 185 000 000 | 185 000 000 |
+| + |  | Consommation 2012 | 183 284 829 |  |
+| Total des CP prévus en LFI |  |  | 185 000 000 | 185 000 000 |
+| Ouvertures par voie de FDC et ADP Ouvertures / annulations (hors FDC et ADP) |  |  |  |  |
+| Total des CP ouverts |  |  | 185 000 000 |  |
+| Total des CP consommés |  |  | 183 284 829 |  |
 <!-- /tableau -->
 
 <!-- p. 104 -->
@@ -3511,32 +3509,28 @@ L’origine de la participation de l’État aux majorations légales de rentes 
 
 ### 2011 / AUTORISATIONS D’ENGAGEMENT
 
-<!-- tableau id=p104-t255 pages=104 -->
+<!-- tableau id=p104-t255 pages=104 lignes="Prévision LFI 2011|Consommation 2011" -->
 2011 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | + | Titre 6 › Dépenses d’intervention | Total y.c. FDC et ADP |
-| --- | --- | --- | --- |
-| Prévision LFI 2011 |  |  |  |
-| Consommation 2011 |  |  |  |
-| 01 | Participation de l’État aux | 195 094 301 | 195 094 301 |
-|  | majorations de rentes viagères | 194 722 957 | 194 722 957 |
-| Total des AE prévues en LFI |  | 195 094 301 | 195 094 301 |
-| Total des AE consommées |  | 194 722 957 | 194 722 957 |
+| Numéro et intitulé de l’action / sous-action | + |  | Titre 6 › Dépenses d’intervention | Total y.c. FDC et ADP |
+| --- | --- | --- | --- | --- |
+| 01 | Participation de l’État aux majorations de rentes viagères | Prévision LFI 2011 | 195 094 301 | 195 094 301 |
+| + |  | Consommation 2011 | 194 722 957 | 194 722 957 |
+| Total des AE prévues en LFI |  |  | 195 094 301 | 195 094 301 |
+| Total des AE consommées |  |  | 194 722 957 | 194 722 957 |
 <!-- /tableau -->
 
 ### 2011 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p104-t395 pages=104 -->
+<!-- tableau id=p104-t395 pages=104 lignes="Prévision LFI 2011|Consommation 2011" -->
 2011 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | + | Titre 6 › Dépenses d’intervention | Total y.c. FDC et ADP |
-| --- | --- | --- | --- |
-| Prévision LFI 2011 |  |  |  |
-| Consommation 2011 |  |  |  |
-| 01 | Participation de l’État aux | 195 010 848 | 195 010 848 |
-|  | majorations de rentes viagères | 194 722 957 | 194 722 957 |
-| Total des CP prévus en LFI |  | 195 010 848 | 195 010 848 |
-| Total des CP consommés |  | 194 722 957 | 194 722 957 |
+| Numéro et intitulé de l’action / sous-action | + |  | Titre 6 › Dépenses d’intervention | Total y.c. FDC et ADP |
+| --- | --- | --- | --- | --- |
+| 01 | Participation de l’État aux majorations de rentes viagères | Prévision LFI 2011 | 195 010 848 | 195 010 848 |
+| + |  | Consommation 2011 | 194 722 957 | 194 722 957 |
+| Total des CP prévus en LFI |  |  | 195 010 848 | 195 010 848 |
+| Total des CP consommés |  |  | 194 722 957 | 194 722 957 |
 <!-- /tableau -->
 
 <!-- p. 105 -->
@@ -3567,18 +3561,18 @@ PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
 ### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-<!-- tableau id=p106-t221 pages=106 -->
+<!-- tableau id=p106-t221 pages=106 lignes="Prévision LFI|Consommation" -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI Consommation |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Participation de l’État aux |  | 185 000 000 | 185 000 000 |  | 185 000 000 | 185 000 000 |
-|  | majorations de rentes viagères |  | 183 284 829 | 183 284 829 |  | 183 284 829 | 183 284 829 |
-| Total des crédits prévus en LFI |  |  | 185 000 000 | 185 000 000 |  | 185 000 000 | 185 000 000 |
-| Ouvertures / annulations y.c. FDC et ADP |  |  |  |  |  |  |  |
-| Total des crédits ouverts |  |  | 185 000 000 | 185 000 000 |  | 185 000 000 | 185 000 000 |
-| Total des crédits consommés |  |  | 183 284 829 | 183 284 829 |  | 183 284 829 | 183 284 829 |
-| Crédits ouverts - crédits consommés |  |  | \+1 715 171 | \+1 715 171 |  | \+1 715 171 | \+1 715 171 |
+| Numéro et intitulé de l’action / sous-action |  |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 | Participation de l’État aux majorations de rentes viagères | Prévision LFI |  | 185 000 000 | 185 000 000 |  | 185 000 000 | 185 000 000 |
+| + |  | Consommation |  | 183 284 829 | 183 284 829 |  | 183 284 829 | 183 284 829 |
+| Total des crédits prévus en LFI |  |  |  | 185 000 000 | 185 000 000 |  | 185 000 000 | 185 000 000 |
+| Ouvertures / annulations y.c. FDC et ADP |  |  |  |  |  |  |  |  |
+| Total des crédits ouverts |  |  |  | 185 000 000 | 185 000 000 |  | 185 000 000 | 185 000 000 |
+| Total des crédits consommés |  |  |  | 183 284 829 | 183 284 829 |  | 183 284 829 | 183 284 829 |
+| Crédits ouverts - crédits consommés |  |  |  | \+1 715 171 | \+1 715 171 |  | \+1 715 171 | \+1 715 171 |
 <!-- /tableau -->
 
 (*) hors FDC et ADP pour les montants de la LFI

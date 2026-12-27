@@ -2896,15 +2896,15 @@ RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L’ÉTAT
 
 ### DE FILE
 
-<!-- tableau id=p074-t426 pages=74 -->
+<!-- tableau id=p074-t426 pages=74 lignes=ETP|ETPT -->
 DE FILE
 
-| Intitulé de l’opérateur › ETP ETPT | Réalisation 2014 (1) › ETPT rémunérés par ce programme (2) | Réalisation 2014 (1) › ETP / ETPT rémunérés par les opérateurs › sous plafond | Réalisation 2014 (1) › ETP / ETPT rémunérés par les opérateurs › hors plafond | Réalisation 2014 (1) › ETP / ETPT rémunérés par les opérateurs › dont contrats aidés | LFI 2015 › ETPT rémunérés par ce programme (2) | LFI 2015 › ETPT rémunérés par les opérateurs › sous plafond | LFI 2015 › ETPT rémunérés par les opérateurs › hors plafond | LFI 2015 › ETPT rémunérés par les opérateurs › dont contrats aidés | PLF 2016 › ETPT rémunérés par ce programme (2) | PLF 2016 › ETPT rémunérés par les opérateurs › sous plafond | PLF 2016 › ETPT rémunérés par les opérateurs › hors plafond | PLF 2016 › ETPT rémunérés par les opérateurs › dont contrats aidés |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| ENM - Ecole nationale de la magistrature |  | 173 171 | 4 4 | 0 0 |  |  |  |  |  |  |  |  |
-|  | 669 |  |  |  | 711 | 171 | 6 | 0 | 829 | 192 | 6 | 0 |
-| Total ETP |  | 173 | 4 | 0 |  |  |  |  |  |  |  |  |
-| Total ETPT | 669 | 171 | 4 | 0 | 711 | 171 | 6 | 0 | 829 | 192 | 6 | 0 |
+| Intitulé de l’opérateur |  | Réalisation 2014 (1) › ETPT rémunérés par ce programme (2) | Réalisation 2014 (1) › ETP / ETPT rémunérés par les opérateurs › sous plafond | Réalisation 2014 (1) › ETP / ETPT rémunérés par les opérateurs › hors plafond | Réalisation 2014 (1) › ETP / ETPT rémunérés par les opérateurs › dont contrats aidés | LFI 2015 › ETPT rémunérés par ce programme (2) | LFI 2015 › ETPT rémunérés par les opérateurs › sous plafond | LFI 2015 › ETPT rémunérés par les opérateurs › hors plafond | LFI 2015 › ETPT rémunérés par les opérateurs › dont contrats aidés | PLF 2016 › ETPT rémunérés par ce programme (2) | PLF 2016 › ETPT rémunérés par les opérateurs › sous plafond | PLF 2016 › ETPT rémunérés par les opérateurs › hors plafond | PLF 2016 › ETPT rémunérés par les opérateurs › dont contrats aidés |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| ENM - Ecole nationale de la magistrature | ETP |  | 173 171 | 4 4 | 0 0 |  |  |  |  |  |  |  |  |
+| + | ETPT | 669 |  |  |  | 711 | 171 | 6 | 0 | 829 | 192 | 6 | 0 |
+| Total ETP |  |  | 173 | 4 | 0 |  |  |  |  |  |  |  |  |
+| Total ETPT |  | 669 | 171 | 4 | 0 | 711 | 171 | 6 | 0 | 829 | 192 | 6 | 0 |
 <!-- /tableau -->
 
 (1)  La réalisation 2014 reprend la présentation du RAP 2014. (2)  Emplois des opérateurs inclus dans le plafond d'emplois du ministère.
@@ -5026,15 +5026,15 @@ RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L’ÉTAT
 
 ### DE FILE
 
-<!-- tableau id=p131-t426 pages=131 -->
+<!-- tableau id=p131-t426 pages=131 lignes=ETP|ETPT -->
 DE FILE
 
-| Intitulé de l’opérateur › ETP ETPT | Réalisation 2014 (1) › ETPT rémunérés par ce programme (2) | Réalisation 2014 (1) › ETP / ETPT rémunérés par les opérateurs › sous plafond | Réalisation 2014 (1) › ETP / ETPT rémunérés par les opérateurs › hors plafond | Réalisation 2014 (1) › ETP / ETPT rémunérés par les opérateurs › dont contrats aidés | LFI 2015 › ETPT rémunérés par ce programme (2) | LFI 2015 › ETPT rémunérés par les opérateurs › sous plafond | LFI 2015 › ETPT rémunérés par les opérateurs › hors plafond | LFI 2015 › ETPT rémunérés par les opérateurs › dont contrats aidés | PLF 2016 › ETPT rémunérés par ce programme (2) | PLF 2016 › ETPT rémunérés par les opérateurs › sous plafond | PLF 2016 › ETPT rémunérés par les opérateurs › hors plafond | PLF 2016 › ETPT rémunérés par les opérateurs › dont contrats aidés |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| ENAP - Ecole nationale de l'administration pénitentiaire |  | 218 221 |  |  |  |  |  |  |  |  |  |  |
-|  |  |  |  |  |  | 230 |  |  |  | 236 |  |  |
-| Total ETP |  | 218 |  |  |  |  |  |  |  |  |  |  |
-| Total ETPT |  | 221 |  |  |  | 230 |  |  |  | 236 |  |  |
+| Intitulé de l’opérateur |  | Réalisation 2014 (1) › ETPT rémunérés par ce programme (2) | Réalisation 2014 (1) › ETP / ETPT rémunérés par les opérateurs › sous plafond | Réalisation 2014 (1) › ETP / ETPT rémunérés par les opérateurs › hors plafond | Réalisation 2014 (1) › ETP / ETPT rémunérés par les opérateurs › dont contrats aidés | LFI 2015 › ETPT rémunérés par ce programme (2) | LFI 2015 › ETPT rémunérés par les opérateurs › sous plafond | LFI 2015 › ETPT rémunérés par les opérateurs › hors plafond | LFI 2015 › ETPT rémunérés par les opérateurs › dont contrats aidés | PLF 2016 › ETPT rémunérés par ce programme (2) | PLF 2016 › ETPT rémunérés par les opérateurs › sous plafond | PLF 2016 › ETPT rémunérés par les opérateurs › hors plafond | PLF 2016 › ETPT rémunérés par les opérateurs › dont contrats aidés |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| ENAP - Ecole nationale de l'administration pénitentiaire | ETP |  | 218 221 |  |  |  |  |  |  |  |  |  |  |
+| + | ETPT |  |  |  |  |  | 230 |  |  |  | 236 |  |  |
+| Total ETP |  |  | 218 |  |  |  |  |  |  |  |  |  |  |
+| Total ETPT |  |  | 221 |  |  |  | 230 |  |  |  | 236 |  |  |
 <!-- /tableau -->
 
 (1)  La réalisation 2014 reprend la présentation du RAP 2014. (2)  Emplois des opérateurs inclus dans le plafond d'emplois du ministère.
@@ -8700,19 +8700,19 @@ Le montant total des subventions pour charges de service public inclut une dotat
 
 ### DE FILE
 
-<!-- tableau id=p235-t501 pages=235 -->
+<!-- tableau id=p235-t501 pages=235 lignes=ETP|ETPT -->
 DE FILE
 
-| Intitulé de l’opérateur › ETP ETPT | Réalisation 2014 (1) › ETPT rémunérés par ce programme (2) | Réalisation 2014 (1) › ETP / ETPT rémunérés par les opérateurs › sous plafond | Réalisation 2014 (1) › ETP / ETPT rémunérés par les opérateurs › hors plafond | Réalisation 2014 (1) › ETP / ETPT rémunérés par les opérateurs › dont contrats aidés | LFI 2015 › ETPT rémunérés par ce programme (2) | LFI 2015 › ETPT rémunérés par les opérateurs › sous plafond | LFI 2015 › ETPT rémunérés par les opérateurs › hors plafond | LFI 2015 › ETPT rémunérés par les opérateurs › dont contrats aidés | PLF 2016 › ETPT rémunérés par ce programme (2) | PLF 2016 › ETPT rémunérés par les opérateurs › sous plafond | PLF 2016 › ETPT rémunérés par les opérateurs › hors plafond | PLF 2016 › ETPT rémunérés par les opérateurs › dont contrats aidés |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| APIJ - Agence publique pour l'immobilier de la Justice |  | 109 108 | 2 2 | 2 2 |  |  |  |  |  |  |  |  |
-|  |  |  |  |  |  | 107 | 2 | 2 |  | 105 | 2 | 2 |
-| EPPJP - Etablissement Public du Palais de Justice de Paris |  | 0 0 | 0 0 | 0 0 |  |  |  |  |  |  |  |  |
-|  | 0 |  |  |  | 0 |  |  |  | 0 |  |  |  |
-| Mission de recherche "Droit et Justice" |  | 0 0 | 0 0 | 0 0 |  |  |  |  |  |  |  |  |
-|  | 3 |  |  |  | 5 | 1 |  |  | 5 | 1 | 0 | 0 |
-| Total ETP |  | 109 | 2 | 2 |  |  |  |  |  |  |  |  |
-| Total ETPT | 3 | 108 | 2 | 2 | 5 | 108 | 2 | 2 | 5 | 106 | 2 | 2 |
+| Intitulé de l’opérateur |  | Réalisation 2014 (1) › ETPT rémunérés par ce programme (2) | Réalisation 2014 (1) › ETP / ETPT rémunérés par les opérateurs › sous plafond | Réalisation 2014 (1) › ETP / ETPT rémunérés par les opérateurs › hors plafond | Réalisation 2014 (1) › ETP / ETPT rémunérés par les opérateurs › dont contrats aidés | LFI 2015 › ETPT rémunérés par ce programme (2) | LFI 2015 › ETPT rémunérés par les opérateurs › sous plafond | LFI 2015 › ETPT rémunérés par les opérateurs › hors plafond | LFI 2015 › ETPT rémunérés par les opérateurs › dont contrats aidés | PLF 2016 › ETPT rémunérés par ce programme (2) | PLF 2016 › ETPT rémunérés par les opérateurs › sous plafond | PLF 2016 › ETPT rémunérés par les opérateurs › hors plafond | PLF 2016 › ETPT rémunérés par les opérateurs › dont contrats aidés |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| APIJ - Agence publique pour l'immobilier de la Justice | ETP |  | 109 108 | 2 2 | 2 2 |  |  |  |  |  |  |  |  |
+| + | ETPT |  |  |  |  |  | 107 | 2 | 2 |  | 105 | 2 | 2 |
+| EPPJP - Etablissement Public du Palais de Justice de Paris | ETP |  | 0 0 | 0 0 | 0 0 |  |  |  |  |  |  |  |  |
+| + | ETPT | 0 |  |  |  | 0 |  |  |  | 0 |  |  |  |
+| Mission de recherche "Droit et Justice" | ETP |  | 0 0 | 0 0 | 0 0 |  |  |  |  |  |  |  |  |
+| + | ETPT | 3 |  |  |  | 5 | 1 |  |  | 5 | 1 | 0 | 0 |
+| Total ETP |  |  | 109 | 2 | 2 |  |  |  |  |  |  |  |  |
+| Total ETPT |  | 3 | 108 | 2 | 2 | 5 | 108 | 2 | 2 | 5 | 106 | 2 | 2 |
 <!-- /tableau -->
 
 (1)  La réalisation 2014 reprend la présentation du RAP 2014. (2)  Emplois des opérateurs inclus dans le plafond d'emplois du ministère.

@@ -2613,13 +2613,13 @@ Tableau de financement abrégé (en milliers d’euros)
 
 Avertissement
 
-<!-- tableau id=p074-t340 pages=74 unite="(en milliers d’euros)" -->
+<!-- tableau id=p074-t340 pages=74 unite="(en milliers d’euros)" lignes=Prévision|Consommation -->
 Les dépenses 2014 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
 
-| Destination Prévision Consommation | Personnel | Fonctionnement | Intervention | Investissement | Total |
-| --- | --- | --- | --- | --- | --- |
-|  | 40 700 | 40 030 |  | 2 600 | 83 330 |
-|  | 39 331 | 34 415 |  | 2 445 | 76 191 |
+| Destination |  | Personnel | Fonctionnement | Intervention | Investissement | Total |
+| --- | --- | --- | --- | --- | --- | --- |
+|  | Prévision | 40 700 | 40 030 |  | 2 600 | 83 330 |
+| + | Consommation | 39 331 | 34 415 |  | 2 445 | 76 191 |
 <!-- /tableau -->
 
 #### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -6305,13 +6305,13 @@ Le compte de résultat prévisionnel, issu du budget initial 2015, prévoit une 
 
 Avertissement
 
-<!-- tableau id=p177-t635 pages=177 unite="(en milliers d’euros)" -->
+<!-- tableau id=p177-t635 pages=177 unite="(en milliers d’euros)" lignes=Prévision|Consommation -->
 Les dépenses 2014 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
 
-| Destination Prévision Consommation | Personnel | Fonctionnement | Intervention | Investissement | Total |
-| --- | --- | --- | --- | --- | --- |
-| Dépenses de l'ANACT | 5 768 | 7 001 | 1 800 | 619 | 15 188 |
-|  | 5 718 | 6 936 | 1 594 | 194 | 14 442 |
+| Destination |  | Personnel | Fonctionnement | Intervention | Investissement | Total |
+| --- | --- | --- | --- | --- | --- | --- |
+| Dépenses de l'ANACT | Prévision | 5 768 | 7 001 | 1 800 | 619 | 15 188 |
+| + | Consommation | 5 718 | 6 936 | 1 594 | 194 | 14 442 |
 <!-- /tableau -->
 
 Conformément à la consigne transversale, les charges non décaissables sont désormais exclues de la présentation par destination pour la prévision 2015.
@@ -8297,13 +8297,13 @@ Tableau de financement abrégé (en milliers d’euros)
 
 Avertissement
 
-<!-- tableau id=p226-t720 pages=226 unite="(en milliers d’euros)" -->
+<!-- tableau id=p226-t720 pages=226 unite="(en milliers d’euros)" lignes=Prévision|Consommation -->
 Les dépenses 2014 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
 
-| Destination Prévision Consommation | Personnel | Fonctionnement | Intervention | Investissement | Total |
-| --- | --- | --- | --- | --- | --- |
-| Dépenses de l'opérateur | 7 246 | 8 471 |  | 1 150 | 16 867 |
-|  | 6 832 | 8 844 |  | 871 | 16 547 |
+| Destination |  | Personnel | Fonctionnement | Intervention | Investissement | Total |
+| --- | --- | --- | --- | --- | --- | --- |
+| Dépenses de l'opérateur | Prévision | 7 246 | 8 471 |  | 1 150 | 16 867 |
+| + | Consommation | 6 832 | 8 844 |  | 871 | 16 547 |
 <!-- /tableau -->
 
 <!-- p. 227 -->

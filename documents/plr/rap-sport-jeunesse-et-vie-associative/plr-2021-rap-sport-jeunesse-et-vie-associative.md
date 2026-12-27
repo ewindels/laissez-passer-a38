@@ -2279,13 +2279,13 @@ Enfin, a été financée, à hauteur de 0,16 M€ en AE=CP, une plate-forme per
 
 #### ACTION 04 – Promotion des métiers du sport
 
-<!-- tableau id=p064-t161 pages=64 -->
+<!-- tableau id=p064-t161 pages=64 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 04 – Promotion des métiers du sport
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 04 – Promotion des métiers du sport | 20 796 148 | 24 253 923 | 45 050 071 | 20 796 148 | 24 253 923 | 45 050 071 |
-|  | 18 966 484 | 21 342 898 | 40 309 382 | 18 966 484 | 21 170 856 | 40 137 340 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 04 – Promotion des métiers du sport | Prévision LFI y.c. FdC et AdP | 20 796 148 | 24 253 923 | 45 050 071 | 20 796 148 | 24 253 923 | 45 050 071 |
+| + | Réalisation | 18 966 484 | 21 342 898 | 40 309 382 | 18 966 484 | 21 170 856 | 40 137 340 |
 <!-- /tableau -->
 
 La consommation des crédits est inférieure à la LFI.
@@ -2888,15 +2888,15 @@ AUTORISATIONS BUDGÉTAIRES
 
 ##### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p077-t394 pages=77 unite="(en milliers d'euros)" -->
+<!-- tableau id=p077-t394 pages=77 unite="(en milliers d'euros)" lignes="Budget initial|Compte financier *" -->
 DÉPENSES PAR DESTINATION
 
-| Destination › Budget initial Compte financier * | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Budget initial 2021 | 12 340 | 7 784 | 7 488 | 0 | 0 | 1 819 | 1 859 | 21 943 | 21 687 |
-|  | 11 767 | 7 555 | 7 183 | 0 | 0 | 4 188 | 2 075 | 23 510 | 21 025 |
-| Total | 12 340 | 7 784 | 7 488 | 0 | 0 | 1 819 | 1 859 | 21 943 | 21 687 |
-|  | 11 767 | 7 555 | 7 183 | 0 | 0 | 4 188 | 2 075 | 23 510 | 21 025 |
+| Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Budget initial 2021 | Budget initial | 12 340 | 7 784 | 7 488 | 0 | 0 | 1 819 | 1 859 | 21 943 | 21 687 |
+| + | Compte financier * | 11 767 | 7 555 | 7 183 | 0 | 0 | 4 188 | 2 075 | 23 510 | 21 025 |
+| Total | Budget initial | 12 340 | 7 784 | 7 488 | 0 | 0 | 1 819 | 1 859 | 21 943 | 21 687 |
+| + | Compte financier * | 11 767 | 7 555 | 7 183 | 0 | 0 | 4 188 | 2 075 | 23 510 | 21 025 |
 
 * Voté
 <!-- /tableau -->
@@ -4666,13 +4666,13 @@ Les crédits engagés ont été destinés au financement de la campagne de commu
 
 #### ACTION 04 – Développement du service civique
 
-<!-- tableau id=p124-t161 pages=124 -->
+<!-- tableau id=p124-t161 pages=124 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 04 – Développement du service civique
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 04 – Développement du service civique |  | 498 796 356 | 498 796 356 |  | 498 796 356 | 498 796 356 |
-|  |  | 379 480 124 | 379 480 124 |  | 379 380 464 | 379 380 464 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 04 – Développement du service civique | Prévision LFI y.c. FdC et AdP |  | 498 796 356 | 498 796 356 |  | 498 796 356 | 498 796 356 |
+| + | Réalisation |  | 379 480 124 | 379 480 124 |  | 379 380 464 | 379 380 464 |
 <!-- /tableau -->
 
 Après correction des erreurs d’imputation, l’exécution des crédits de l’action 4 s’élève à 379 487 095 € en AE et 379 380 464 € en CP (soit un écart en AE de +6 971 € en AE).
@@ -4722,13 +4722,13 @@ Les redéploiements ont été effectués vers les politiques de colos apprenante
 
 #### ACTION 06 – Service National Universel
 
-<!-- tableau id=p125-t726 pages=125 -->
+<!-- tableau id=p125-t726 pages=125 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 06 – Service National Universel
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 06 – Service National Universel | 12 623 876 | 49 631 484 | 62 255 360 | 12 623 876 | 49 631 484 | 62 255 360 |
-|  | 11 033 062 | 33 354 720 | 44 387 782 | 11 033 062 | 28 900 173 | 39 933 235 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 06 – Service National Universel | Prévision LFI y.c. FdC et AdP | 12 623 876 | 49 631 484 | 62 255 360 | 12 623 876 | 49 631 484 | 62 255 360 |
+| + | Réalisation | 11 033 062 | 33 354 720 | 44 387 782 | 11 033 062 | 28 900 173 | 39 933 235 |
 <!-- /tableau -->
 
 <!-- p. 126 -->

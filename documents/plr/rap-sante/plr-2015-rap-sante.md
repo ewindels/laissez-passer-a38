@@ -2564,15 +2564,15 @@ Le compte financier 2015 fait apparaître un excédent de 109 K€ mais égaleme
 
 Avertissement
 
-<!-- tableau id=p075-t182 pages=75 unite="(en milliers d’euros)" -->
+<!-- tableau id=p075-t182 pages=75 unite="(en milliers d’euros)" lignes="Prévision 2015|Consommation 2015" -->
 Les dépenses présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
 
-| Destination Prévision 2015 Consommation 2015 | Personnel | Fonctionnement | Intervention | Investissement | Total |
-| --- | --- | --- | --- | --- | --- |
-| Rattachement à l'INPES | 2 559 | 723 |  | 9 | 3 291 |
-|  | 2 545 | 673 |  | 3 | 3 221 |
-| Total des crédits prévus | 2 559 | 723 |  | 9 | 3 291 |
-| Total des crédits consommés | 2 545 | 673 |  | 3 | 3 221 |
+| Destination |  | Personnel | Fonctionnement | Intervention | Investissement | Total |
+| --- | --- | --- | --- | --- | --- | --- |
+| Rattachement à l'INPES | Prévision 2015 | 2 559 | 723 |  | 9 | 3 291 |
+| + | Consommation 2015 | 2 545 | 673 |  | 3 | 3 221 |
+| Total des crédits prévus |  | 2 559 | 723 |  | 9 | 3 291 |
+| Total des crédits consommés |  | 2 545 | 673 |  | 3 | 3 221 |
 <!-- /tableau -->
 
 ### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -3392,15 +3392,15 @@ Les dépenses à la clôture de l’exercice 2015 sont inférieures aux prévisi
 
 Avertissement
 
-<!-- tableau id=p092-t666 pages=92 unite="(en milliers d’euros)" -->
+<!-- tableau id=p092-t666 pages=92 unite="(en milliers d’euros)" lignes="Prévision 2015|Consommation 2015" -->
 Les dépenses présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
 
-| Destination Prévision 2015 Consommation 2015 | Personnel | Fonctionnement | Intervention | Investissement | Total |
-| --- | --- | --- | --- | --- | --- |
-| Action n°12 : Accès à la santé et éducation à la santé" | 10 710 | 47 400 | 17 091 | 1 500 | 76 701 |
-|  | 9 879 | 43 812 | 13 774 | 1 487 | 68 952 |
-| Total des crédits prévus | 10 710 | 47 400 | 17 091 | 1 500 | 76 701 |
-| Total des crédits consommés | 9 879 | 43 812 | 13 774 | 1 487 | 68 952 |
+| Destination |  | Personnel | Fonctionnement | Intervention | Investissement | Total |
+| --- | --- | --- | --- | --- | --- | --- |
+| Action n°12 : Accès à la santé et éducation à la santé" | Prévision 2015 | 10 710 | 47 400 | 17 091 | 1 500 | 76 701 |
+| + | Consommation 2015 | 9 879 | 43 812 | 13 774 | 1 487 | 68 952 |
+| Total des crédits prévus |  | 10 710 | 47 400 | 17 091 | 1 500 | 76 701 |
+| Total des crédits consommés |  | 9 879 | 43 812 | 13 774 | 1 487 | 68 952 |
 <!-- /tableau -->
 
 <!-- p. 93 -->
@@ -3864,30 +3864,30 @@ Aussi, et malgré une nette amélioration de ces délais au troisième[1] et au 
 
 ### 2014 / AUTORISATIONS D’ENGAGEMENT
 
-<!-- tableau id=p106-t255 pages=106 -->
+<!-- tableau id=p106-t255 pages=106 lignes="Prévision LFI 2014|Consommation 2014" -->
 2014 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l'action / sous-action Prévision LFI 2014 Consommation 2014 | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
-| --- | --- | --- | --- | --- |
-| 02 – Aide médicale de l'Etat |  | 604 900 000 | 604 900 000 | 604 900 000 |
-|  | 299 851 | 759 603 088 |  | 759 902 939 |
-| 03 – Fonds d'indemnisation des victimes de l'amiante |  | 0 | 0 | 0 |
-| Total des AE prévues en LFI |  | 604 900 000 | 604 900 000 | 604 900 000 |
-| Total des AE consommées | 299 851 | 759 603 088 |  | 759 902 939 |
+| Numéro et intitulé de l'action / sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- |
+| 02 – Aide médicale de l'Etat | Prévision LFI 2014 |  | 604 900 000 | 604 900 000 | 604 900 000 |
+| + | Consommation 2014 | 299 851 | 759 603 088 |  | 759 902 939 |
+| 03 – Fonds d'indemnisation des victimes de l'amiante |  |  | 0 | 0 | 0 |
+| Total des AE prévues en LFI |  |  | 604 900 000 | 604 900 000 | 604 900 000 |
+| Total des AE consommées |  | 299 851 | 759 603 088 |  | 759 902 939 |
 <!-- /tableau -->
 
 ### 2014 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p106-t421 pages=106 -->
+<!-- tableau id=p106-t421 pages=106 lignes="Prévision LFI 2014|Consommation 2014" -->
 2014 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action / sous-action Prévision LFI 2014 Consommation 2014 | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
-| --- | --- | --- | --- | --- |
-| 02 – Aide médicale de l'Etat |  | 604 900 000 | 604 900 000 | 604 900 000 |
-|  | 299 851 | 759 603 088 |  | 759 902 939 |
-| 03 – Fonds d'indemnisation des victimes de l'amiante |  | 0 | 0 | 0 |
-| Total des CP prévus en LFI |  | 604 900 000 | 604 900 000 | 604 900 000 |
-| Total des CP consommés | 299 851 | 759 603 088 |  | 759 902 939 |
+| Numéro et intitulé de l'action / sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- |
+| 02 – Aide médicale de l'Etat | Prévision LFI 2014 |  | 604 900 000 | 604 900 000 | 604 900 000 |
+| + | Consommation 2014 | 299 851 | 759 603 088 |  | 759 902 939 |
+| 03 – Fonds d'indemnisation des victimes de l'amiante |  |  | 0 | 0 | 0 |
+| Total des CP prévus en LFI |  |  | 604 900 000 | 604 900 000 | 604 900 000 |
+| Total des CP consommés |  | 299 851 | 759 603 088 |  | 759 902 939 |
 <!-- /tableau -->
 
 <!-- p. 107 -->

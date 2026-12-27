@@ -3201,13 +3201,13 @@ Par ailleurs, les frais de réquisition des opérateurs de communication électr
 
 ### 03 – Cassation
 
-<!-- tableau id=p084-t454 pages=84 -->
+<!-- tableau id=p084-t454 pages=84 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 03 – Cassation
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 03 – Cassation | 60 848 784 |  | 60 848 784 | 60 848 784 |  | 60 848 784 |
-|  | 61 334 246 |  | 61 334 246 | 61 334 246 |  | 61 334 246 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 03 – Cassation | Prévision LFI y.c. FdC et AdP | 60 848 784 |  | 60 848 784 | 60 848 784 |  | 60 848 784 |
+| + | Réalisation | 61 334 246 |  | 61 334 246 | 61 334 246 |  | 61 334 246 |
 <!-- /tableau -->
 
 L'action couvre l'ensemble des moyens humains permettant à la Cour de cassation de remplir sa mission, de garantir la régularité des décisions judiciaires qui lui sont déférées et de veiller à l'homogénéité de l'application du droit sur l'ensemble du territoire.
@@ -3266,13 +3266,13 @@ Les dépenses de fonctionnement courant sont inscrites sur l'action support du p
 
 ### 06 – Soutien
 
-<!-- tableau id=p085-t615 pages=85 -->
+<!-- tableau id=p085-t615 pages=85 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 06 – Soutien
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 06 – Soutien | 425 303 662 | 698 622 861 | 1 123 926 523 | 425 303 662 | 588 902 861 | 1 014 206 523 |
-|  | 419 505 138 | 884 271 661 | 1 303 776 799 | 419 505 138 | 517 382 709 | 936 887 846 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 06 – Soutien | Prévision LFI y.c. FdC et AdP | 425 303 662 | 698 622 861 | 1 123 926 523 | 425 303 662 | 588 902 861 | 1 014 206 523 |
+| + | Réalisation | 419 505 138 | 884 271 661 | 1 303 776 799 | 419 505 138 | 517 382 709 | 936 887 846 |
 <!-- /tableau -->
 
 L’action couvre l’ensemble des moyens humains et budgétaires permettant à la direction des services judiciaires de mettre en œuvre ses politiques.
@@ -3443,13 +3443,13 @@ Par ailleurs, un transfert de 0,025 M€ aux collectivités territoriales a ét
 
 ### 07 – Formation
 
-<!-- tableau id=p090-t164 pages=90 -->
+<!-- tableau id=p090-t164 pages=90 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 07 – Formation
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 07 – Formation | 114 271 989 | 41 002 442 | 155 274 431 | 114 271 989 | 41 002 442 | 155 274 431 |
-|  | 119 909 285 | 35 808 059 | 155 717 345 | 119 909 285 | 35 963 725 | 155 873 010 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 07 – Formation | Prévision LFI y.c. FdC et AdP | 114 271 989 | 41 002 442 | 155 274 431 | 114 271 989 | 41 002 442 | 155 274 431 |
+| + | Réalisation | 119 909 285 | 35 808 059 | 155 717 345 | 119 909 285 | 35 963 725 | 155 873 010 |
 <!-- /tableau -->
 
 Au global, les dépenses de fonctionnement imputées sur l'action n° 7 s'élèvent à 35,8 M€ en AE et 36 M€ en CP.
@@ -6226,13 +6226,13 @@ Le montant global des subventions versées aux associations en 2020 s’élève 
 
 ### 04 – Soutien et formation
 
-<!-- tableau id=p159-t521 pages=159 -->
+<!-- tableau id=p159-t521 pages=159 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 04 – Soutien et formation
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 04 – Soutien et formation | 235 395 290 | 154 234 013 | 389 629 303 | 235 395 290 | 132 829 181 | 368 224 471 |
-|  | 267 970 541 | 138 593 958 | 406 564 498 | 267 970 541 | 140 520 006 | 408 490 546 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 04 – Soutien et formation | Prévision LFI y.c. FdC et AdP | 235 395 290 | 154 234 013 | 389 629 303 | 235 395 290 | 132 829 181 | 368 224 471 |
+| + | Réalisation | 267 970 541 | 138 593 958 | 406 564 498 | 267 970 541 | 140 520 006 | 408 490 546 |
 <!-- /tableau -->
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -8148,13 +8148,13 @@ La consommation globale 2020 n'a pas été aussi dynamique que prévue en raison
 
 ### 03 – Soutien
 
-<!-- tableau id=p208-t164 pages=208 -->
+<!-- tableau id=p208-t164 pages=208 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 03 – Soutien
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 03 – Soutien | 92 844 474 | 24 199 553 | 117 044 027 | 92 844 474 | 19 500 798 | 112 345 272 |
-|  | 94 058 678 | 36 431 165 | 130 489 843 | 94 058 678 | 29 538 109 | 123 596 788 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 03 – Soutien | Prévision LFI y.c. FdC et AdP | 92 844 474 | 24 199 553 | 117 044 027 | 92 844 474 | 19 500 798 | 112 345 272 |
+| + | Réalisation | 94 058 678 | 36 431 165 | 130 489 843 | 94 058 678 | 29 538 109 | 123 596 788 |
 <!-- /tableau -->
 
 Les dépenses imputées sur l'action "Soutien" sont relatives à la fonction support de pilotage, de gestion, d'animation et de coordination avec les partenaires. Outre l'administration centrale de la PJJ, cette fonction comprend 2 échelons territoriaux constitués par les 9 directions interrégionales et, au 1 er juillet 2020, les 55 directions territoriales, y compris La Polynésie.
@@ -8245,13 +8245,13 @@ Ces dépenses relatives au financement d'actions spécifiques en lien avec les m
 
 ### 04 – Formation
 
-<!-- tableau id=p210-t403 pages=210 -->
+<!-- tableau id=p210-t403 pages=210 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 04 – Formation
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 04 – Formation | 28 162 720 | 11 708 417 | 39 871 137 | 28 162 720 | 10 933 406 | 39 096 126 |
-|  | 21 466 130 | 8 176 344 | 29 642 474 | 21 466 130 | 8 761 901 | 30 228 031 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 04 – Formation | Prévision LFI y.c. FdC et AdP | 28 162 720 | 11 708 417 | 39 871 137 | 28 162 720 | 10 933 406 | 39 096 126 |
+| + | Réalisation | 21 466 130 | 8 176 344 | 29 642 474 | 21 466 130 | 8 761 901 | 30 228 031 |
 <!-- /tableau -->
 
 Cette action regroupe les dépenses liées à la formation assurée par l'École nationale de protection judiciaire de la jeunesse (ENPJJ), implantée à Roubaix, et les pôles territoriaux de formation (PTF) à vocation interrégionale, ainsi que les dépenses de formation prises en charge par les directions interrégionales et par l'administration centrale.
@@ -8705,36 +8705,36 @@ Afin de s'assurer que les BAV jouent effectivement leur rôle central, le minist
 
 ### 2019 / AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p223-t263 pages=223 -->
+<!-- tableau id=p223-t263 pages=223 lignes="Prévision LFI 2019|Consommation 2019" -->
 2019 / AUTORISATIONS D'ENGAGEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2019 Consommation 2019 | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
-| --- | --- | --- | --- | --- |
-| 01 – Aide juridictionnelle 40 000 423 676 957 40 655 409 126 639 |  |  | 423 716 957 | 423 716 957 409 167 294 |
-| 02 – Développement de l'accès au droit et du réseau judiciaire de proximité 37 350 8 255 000 72 513 7 806 225 |  |  | 8 292 350 | 8 292 350 7 878 739 |
-| 03 – Aide aux victimes 1 935 000 26 350 000 1 622 543 26 439 386 |  |  | 28 285 000 | 28 310 000 28 061 928 |
-| 04 – Médiation familiale et espaces de rencontre 6 516 448 7 712 385 |  |  | 6 516 448 | 6 516 448 7 712 385 |
-| 05 – Indemnisation des avoués |  |  | 0 | 0 |
-|  |  |  |  | 0 |
-| Total des AE prévues en LFI 2 012 350 464 798 405 |  |  | 466 810 755 | 466 835 755 |
-| Total des AE consommées 1 735 711 451 084 635 |  |  |  | 452 820 346 |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
+| --- | --- | --- | --- | --- | --- |
+| 01 – Aide juridictionnelle 40 000 423 676 957 40 655 409 126 639 |  |  |  | 423 716 957 | 423 716 957 409 167 294 |
+| 02 – Développement de l'accès au droit et du réseau judiciaire de proximité 37 350 8 255 000 72 513 7 806 225 |  |  |  | 8 292 350 | 8 292 350 7 878 739 |
+| 03 – Aide aux victimes 1 935 000 26 350 000 1 622 543 26 439 386 |  |  |  | 28 285 000 | 28 310 000 28 061 928 |
+| 04 – Médiation familiale et espaces de rencontre 6 516 448 7 712 385 |  |  |  | 6 516 448 | 6 516 448 7 712 385 |
+| 05 – Indemnisation des avoués | Prévision LFI 2019 |  |  | 0 | 0 |
+| + | Consommation 2019 |  |  |  | 0 |
+| Total des AE prévues en LFI 2 012 350 464 798 405 |  |  |  | 466 810 755 | 466 835 755 |
+| Total des AE consommées 1 735 711 451 084 635 |  |  |  |  | 452 820 346 |
 <!-- /tableau -->
 
 ### 2019 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p223-t498 pages=223 -->
+<!-- tableau id=p223-t498 pages=223 lignes="Prévision LFI 2019|Consommation 2019" -->
 2019 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2019 Consommation 2019 | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
-| --- | --- | --- | --- | --- |
-| 01 – Aide juridictionnelle 40 000 423 676 957 40 655 409 100 584 |  |  | 423 716 957 | 423 716 957 409 141 239 |
-| 02 – Développement de l'accès au droit et du réseau judiciaire de proximité 37 350 8 255 000 81 895 7 806 229 |  |  | 8 292 350 | 8 292 350 7 888 123 |
-| 03 – Aide aux victimes 1 935 000 26 350 000 1 673 785 26 439 386 |  |  | 28 285 000 | 28 310 000 28 113 171 |
-| 04 – Médiation familiale et espaces de rencontre 6 516 448 7 712 385 |  |  | 6 516 448 | 6 516 448 7 712 385 |
-| 05 – Indemnisation des avoués |  |  | 0 | 0 |
-|  |  |  |  | 0 |
-| Total des CP prévus en LFI 2 012 350 464 798 405 |  |  | 466 810 755 | 466 835 755 |
-| Total des CP consommés 1 796 334 451 058 584 |  |  |  | 452 854 918 |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
+| --- | --- | --- | --- | --- | --- |
+| 01 – Aide juridictionnelle 40 000 423 676 957 40 655 409 100 584 |  |  |  | 423 716 957 | 423 716 957 409 141 239 |
+| 02 – Développement de l'accès au droit et du réseau judiciaire de proximité 37 350 8 255 000 81 895 7 806 229 |  |  |  | 8 292 350 | 8 292 350 7 888 123 |
+| 03 – Aide aux victimes 1 935 000 26 350 000 1 673 785 26 439 386 |  |  |  | 28 285 000 | 28 310 000 28 113 171 |
+| 04 – Médiation familiale et espaces de rencontre 6 516 448 7 712 385 |  |  |  | 6 516 448 | 6 516 448 7 712 385 |
+| 05 – Indemnisation des avoués | Prévision LFI 2019 |  |  | 0 | 0 |
+| + | Consommation 2019 |  |  |  | 0 |
+| Total des CP prévus en LFI 2 012 350 464 798 405 |  |  |  | 466 810 755 | 466 835 755 |
+| Total des CP consommés 1 796 334 451 058 584 |  |  |  |  | 452 854 918 |
 <!-- /tableau -->
 
 <!-- p. 224 -->
@@ -9044,13 +9044,13 @@ Les CP 2021 sur des engagements antérieurs à l'année 2021 concernent le numé
 
 ### 01 – Aide juridictionnelle
 
-<!-- tableau id=p232-t242 pages=232 -->
+<!-- tableau id=p232-t242 pages=232 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 01 – Aide juridictionnelle
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 – Aide juridictionnelle |  | 484 341 865 | 484 341 865 |  | 484 341 865 | 484 341 865 |
-|  |  | 419 332 129 | 419 332 129 |  | 419 369 857 | 419 369 857 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Aide juridictionnelle | Prévision LFI y.c. FdC et AdP |  | 484 341 865 | 484 341 865 |  | 484 341 865 | 484 341 865 |
+| + | Réalisation |  | 419 332 129 | 419 332 129 |  | 419 369 857 | 419 369 857 |
 <!-- /tableau -->
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -9466,13 +9466,13 @@ En 2020, 112 500 € (contre 135 500 € en 2019) ont été dépensés en AE
 
 ### 03 – Aide aux victimes
 
-<!-- tableau id=p241-t164 pages=241 -->
+<!-- tableau id=p241-t164 pages=241 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 03 – Aide aux victimes
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 03 – Aide aux victimes |  | 28 800 000 | 28 800 000 |  | 28 800 000 | 28 800 000 |
-|  |  | 30 004 532 | 30 004 532 |  | 28 948 383 | 28 948 383 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 03 – Aide aux victimes | Prévision LFI y.c. FdC et AdP |  | 28 800 000 | 28 800 000 |  | 28 800 000 | 28 800 000 |
+| + | Réalisation |  | 30 004 532 | 30 004 532 |  | 28 948 383 | 28 948 383 |
 <!-- /tableau -->
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -9727,13 +9727,13 @@ En 2020, 133 000 € en AE et en CP (contre 148 500 € en 2019) ont été d�
 
 ### 05 – Indemnisation des avoués
 
-<!-- tableau id=p246-t325 pages=246 -->
+<!-- tableau id=p246-t325 pages=246 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 05 – Indemnisation des avoués
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 05 – Indemnisation des avoués |  |  | 0 |  |  | 0 |
-|  |  |  | 0 |  |  | 0 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 05 – Indemnisation des avoués | Prévision LFI y.c. FdC et AdP |  |  | 0 |  |  | 0 |
+| + | Réalisation |  |  | 0 |  |  | 0 |
 <!-- /tableau -->
 
 <!-- p. 247 -->
@@ -11495,13 +11495,13 @@ Les engagements restant à payer au 31/12/2020 s'élèvent à 419 243 599 € e
 
 ### 01 – État major
 
-<!-- tableau id=p290-t242 pages=290 -->
+<!-- tableau id=p290-t242 pages=290 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 01 – État major
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 – État major | 10 236 761 | 880 000 | 11 116 761 | 10 236 761 | 880 000 | 11 116 761 |
-|  | 8 552 659 | 529 639 | 9 082 298 | 8 552 659 | 542 392 | 9 095 052 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – État major | Prévision LFI y.c. FdC et AdP | 10 236 761 | 880 000 | 11 116 761 | 10 236 761 | 880 000 | 11 116 761 |
+| + | Réalisation | 8 552 659 | 529 639 | 9 082 298 | 8 552 659 | 542 392 | 9 095 052 |
 <!-- /tableau -->
 
 Cette action est le support des dépenses propres aux fonctions d'état-major du ministère, exercées par le garde des sceaux, ministre de la justice, son cabinet et le bureau du cabinet qui leur apporte un appui administratif et logistique. Les moyens de l'action sont constitués de crédits de fonctionnement, d’intervention et de personnel.
@@ -11539,13 +11539,13 @@ Concernant les dépenses d’intervention, l’activité de soutien du garde des
 
 ### 02 – Activité normative
 
-<!-- tableau id=p291-t178 pages=291 -->
+<!-- tableau id=p291-t178 pages=291 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 02 – Activité normative
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 02 – Activité normative | 26 417 512 |  | 26 417 512 | 26 417 512 |  | 26 417 512 |
-|  | 25 717 432 |  | 25 717 432 | 25 717 432 |  | 25 717 432 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 02 – Activité normative | Prévision LFI y.c. FdC et AdP | 26 417 512 |  | 26 417 512 | 26 417 512 |  | 26 417 512 |
+| + | Réalisation | 25 717 432 |  | 25 717 432 | 25 717 432 |  | 25 717 432 |
 <!-- /tableau -->
 
 Le montant des crédits inscrits à cette action correspond aux rémunérations des personnels œuvrant à l'activité normative. L'action « activité normative » a pour finalité de regrouper les fonctions législatives et normatives en matière civile, pénale et de droit public, qu'elles soient exercées au plan national ou au plan international.
@@ -11714,13 +11714,13 @@ Les dépenses d’intervention de l'action 04 s’élèvent à 1 M€ en AE et 
 
 ### 09 – Action informatique ministérielle
 
-<!-- tableau id=p295-t405 pages=295 -->
+<!-- tableau id=p295-t405 pages=295 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 09 – Action informatique ministérielle
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 09 – Action informatique ministérielle | 40 166 576 | 173 128 637 | 213 295 213 | 40 166 576 | 205 987 326 | 246 153 902 |
-|  | 32 169 257 | 227 305 934 | 259 475 191 | 32 169 257 | 196 386 128 | 228 555 384 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 09 – Action informatique ministérielle | Prévision LFI y.c. FdC et AdP | 40 166 576 | 173 128 637 | 213 295 213 | 40 166 576 | 205 987 326 | 246 153 902 |
+| + | Réalisation | 32 169 257 | 227 305 934 | 259 475 191 | 32 169 257 | 196 386 128 | 228 555 384 |
 <!-- /tableau -->
 
 Cette action constitue le support budgétaire des crédits du service du numérique (SNUM) et de l'Agence nationale des techniques d'enquêtes numériques judiciaires (ANTENJ) qui relèvent du secrétariat général. Leurs moyens se composent essentiellement de crédits de personnel, de fonctionnement et d’investissement. Les crédits en faveur des grands projets informatiques sont inscrits sur cette action. L'augmentation des AE est due à la nouvelle instruction d'engagements pluriannuels sur les marchés à commandes récurrentes. Cela concerne dans un premier temps les marchés renouvelés en 2020.
@@ -12131,13 +12131,13 @@ Les immobilisations incorporelles du Secrétariat Général sont également insc
 
 ### 10 – Action sociale ministérielle
 
-<!-- tableau id=p305-t175 pages=305 -->
+<!-- tableau id=p305-t175 pages=305 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 10 – Action sociale ministérielle
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 10 – Action sociale ministérielle | 16 342 398 | 31 221 116 | 47 563 514 | 16 342 398 | 31 221 116 | 47 563 514 |
-|  | 17 047 461 | 29 013 824 | 46 061 286 | 17 047 461 | 29 805 460 | 46 852 922 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 10 – Action sociale ministérielle | Prévision LFI y.c. FdC et AdP | 16 342 398 | 31 221 116 | 47 563 514 | 16 342 398 | 31 221 116 | 47 563 514 |
+| + | Réalisation | 17 047 461 | 29 013 824 | 46 061 286 | 17 047 461 | 29 805 460 | 46 852 922 |
 <!-- /tableau -->
 
 L’action sociale de la mission « Justice » est entièrement financée par le programme 310 « Conduite et pilotage de la politique de la justice ».
@@ -12910,34 +12910,34 @@ Cela posé, que ce soit la formation compétente à l’égard des magistrats du
 
 ### 2020 / AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p327-t262 pages=327 -->
+<!-- tableau id=p327-t262 pages=327 lignes="Prévision LFI 2020|Consommation 2020" -->
 2020 / AUTORISATIONS D'ENGAGEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2020 Consommation 2020 | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Total | Total y.c. FdC et AdP prévus en LFI |
-| --- | --- | --- | --- | --- |
-| 01 – Conseil supérieur de la magistrature | 2 790 523 | 3 183 777 | 5 974 300 | 5 974 300 |
-|  | 2 617 570 | 2 534 669 | 5 152 240 |  |
-| Total des AE prévues en LFI | 2 790 523 | 3 183 777 | 5 974 300 | 5 974 300 |
-| Ouvertures / annulations par FdC et AdP |  |  |  |  |
-| Ouvertures / annulations hors FdC et AdP | -118 978 | \+262 649 | \+143 671 |  |
-| Total des AE ouvertes | 2 671 545 | 3 446 426 | 6 117 971 |  |
-| Total des AE consommées | 2 617 570 | 2 534 669 | 5 152 240 |  |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Total | Total y.c. FdC et AdP prévus en LFI |
+| --- | --- | --- | --- | --- | --- |
+| 01 – Conseil supérieur de la magistrature | Prévision LFI 2020 | 2 790 523 | 3 183 777 | 5 974 300 | 5 974 300 |
+| + | Consommation 2020 | 2 617 570 | 2 534 669 | 5 152 240 |  |
+| Total des AE prévues en LFI |  | 2 790 523 | 3 183 777 | 5 974 300 | 5 974 300 |
+| Ouvertures / annulations par FdC et AdP |  |  |  |  |  |
+| Ouvertures / annulations hors FdC et AdP |  | -118 978 | \+262 649 | \+143 671 |  |
+| Total des AE ouvertes |  | 2 671 545 | 3 446 426 | 6 117 971 |  |
+| Total des AE consommées |  | 2 617 570 | 2 534 669 | 5 152 240 |  |
 <!-- /tableau -->
 
 ### 2020 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p327-t451 pages=327 -->
+<!-- tableau id=p327-t451 pages=327 lignes="Prévision LFI 2020|Consommation 2020" -->
 2020 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2020 Consommation 2020 | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Total | Total y.c. FdC et AdP prévus en LFI |
-| --- | --- | --- | --- | --- |
-| 01 – Conseil supérieur de la magistrature | 2 790 523 | 2 124 777 | 4 915 300 | 4 915 300 |
-|  | 2 617 570 | 1 597 458 | 4 215 029 |  |
-| Total des CP prévus en LFI | 2 790 523 | 2 124 777 | 4 915 300 | 4 915 300 |
-| Ouvertures / annulations par FdC et AdP |  |  |  |  |
-| Ouvertures / annulations hors FdC et AdP | -118 978 | \+305 009 | \+186 031 |  |
-| Total des CP ouverts | 2 671 545 | 2 429 786 | 5 101 331 |  |
-| Total des CP consommés | 2 617 570 | 1 597 458 | 4 215 029 |  |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Total | Total y.c. FdC et AdP prévus en LFI |
+| --- | --- | --- | --- | --- | --- |
+| 01 – Conseil supérieur de la magistrature | Prévision LFI 2020 | 2 790 523 | 2 124 777 | 4 915 300 | 4 915 300 |
+| + | Consommation 2020 | 2 617 570 | 1 597 458 | 4 215 029 |  |
+| Total des CP prévus en LFI |  | 2 790 523 | 2 124 777 | 4 915 300 | 4 915 300 |
+| Ouvertures / annulations par FdC et AdP |  |  |  |  |  |
+| Ouvertures / annulations hors FdC et AdP |  | -118 978 | \+305 009 | \+186 031 |  |
+| Total des CP ouverts |  | 2 671 545 | 2 429 786 | 5 101 331 |  |
+| Total des CP consommés |  | 2 617 570 | 1 597 458 | 4 215 029 |  |
 <!-- /tableau -->
 
 <!-- p. 328 -->
@@ -12947,28 +12947,28 @@ Cela posé, que ce soit la formation compétente à l’égard des magistrats du
 
 ### 2019 / AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p328-t263 pages=328 -->
+<!-- tableau id=p328-t263 pages=328 lignes="Prévision LFI 2019|Consommation 2019" -->
 2019 / AUTORISATIONS D'ENGAGEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2019 Consommation 2019 | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
-| --- | --- | --- | --- | --- |
-| 01 – Conseil supérieur de la magistrature | 2 727 086 | 2 144 683 | 4 871 769 | 4 871 769 |
-|  | 2 364 322 | 1 786 769 |  | 4 151 091 |
-| Total des AE prévues en LFI 2 727 086 2 144 683 |  |  | 4 871 769 | 4 871 769 |
-| Total des AE consommées 2 364 322 1 786 769 |  |  |  | 4 151 091 |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
+| --- | --- | --- | --- | --- | --- |
+| 01 – Conseil supérieur de la magistrature | Prévision LFI 2019 | 2 727 086 | 2 144 683 | 4 871 769 | 4 871 769 |
+| + | Consommation 2019 | 2 364 322 | 1 786 769 |  | 4 151 091 |
+| Total des AE prévues en LFI 2 727 086 2 144 683 |  |  |  | 4 871 769 | 4 871 769 |
+| Total des AE consommées 2 364 322 1 786 769 |  |  |  |  | 4 151 091 |
 <!-- /tableau -->
 
 ### 2019 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p328-t411 pages=328 -->
+<!-- tableau id=p328-t411 pages=328 lignes="Prévision LFI 2019|Consommation 2019" -->
 2019 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2019 Consommation 2019 | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
-| --- | --- | --- | --- | --- |
-| 01 – Conseil supérieur de la magistrature | 2 727 086 | 2 083 683 | 4 810 769 | 4 810 769 |
-|  | 2 364 322 | 1 672 078 |  | 4 036 399 |
-| Total des CP prévus en LFI 2 727 086 2 083 683 |  |  | 4 810 769 | 4 810 769 |
-| Total des CP consommés 2 364 322 1 672 078 |  |  |  | 4 036 399 |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
+| --- | --- | --- | --- | --- | --- |
+| 01 – Conseil supérieur de la magistrature | Prévision LFI 2019 | 2 727 086 | 2 083 683 | 4 810 769 | 4 810 769 |
+| + | Consommation 2019 | 2 364 322 | 1 672 078 |  | 4 036 399 |
+| Total des CP prévus en LFI 2 727 086 2 083 683 |  |  |  | 4 810 769 | 4 810 769 |
+| Total des CP consommés 2 364 322 1 672 078 |  |  |  |  | 4 036 399 |
 <!-- /tableau -->
 
 <!-- p. 329 -->
@@ -13052,18 +13052,18 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 ### ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
 
-<!-- tableau id=p331-t272 pages=331 -->
+<!-- tableau id=p331-t272 pages=331 lignes="Prévision LFI|Consommation" -->
 ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI Consommation | Autorisations d'engagement › Titre 2 * Dépenses de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total y.c. FdC et AdP | Crédits de paiement › Titre 2 * Dépenses de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total y.c. FdC et AdP |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 – Conseil supérieur de la magistrature | 2 790 523 | 3 183 777 | 5 974 300 | 2 790 523 | 2 124 777 | 4 915 300 |
-|  | 2 617 570 | 2 534 669 | 5 152 240 | 2 617 570 | 1 597 458 | 4 215 029 |
-| Total des crédits prévus en LFI * | 2 790 523 | 3 183 777 | 5 974 300 | 2 790 523 | 2 124 777 | 4 915 300 |
-| Ouvertures / annulations y.c. FdC et AdP | -118 978 | \+262 649 | \+143 671 | -118 978 | \+305 009 | \+186 031 |
-| Total des crédits ouverts | 2 671 545 | 3 446 426 | 6 117 971 | 2 671 545 | 2 429 786 | 5 101 331 |
-| Total des crédits consommés | 2 617 570 | 2 534 669 | 5 152 240 | 2 617 570 | 1 597 458 | 4 215 029 |
-| Crédits ouverts - crédits consommés | \+53 975 | \+911 757 | \+965 731 | \+53 975 | \+832 328 | \+886 302 |
+| Numéro et intitulé de l'action ou de la sous-action |  | Autorisations d'engagement › Titre 2 * Dépenses de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total y.c. FdC et AdP | Crédits de paiement › Titre 2 * Dépenses de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total y.c. FdC et AdP |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Conseil supérieur de la magistrature | Prévision LFI | 2 790 523 | 3 183 777 | 5 974 300 | 2 790 523 | 2 124 777 | 4 915 300 |
+| + | Consommation | 2 617 570 | 2 534 669 | 5 152 240 | 2 617 570 | 1 597 458 | 4 215 029 |
+| Total des crédits prévus en LFI * |  | 2 790 523 | 3 183 777 | 5 974 300 | 2 790 523 | 2 124 777 | 4 915 300 |
+| Ouvertures / annulations y.c. FdC et AdP |  | -118 978 | \+262 649 | \+143 671 | -118 978 | \+305 009 | \+186 031 |
+| Total des crédits ouverts |  | 2 671 545 | 3 446 426 | 6 117 971 | 2 671 545 | 2 429 786 | 5 101 331 |
+| Total des crédits consommés |  | 2 617 570 | 2 534 669 | 5 152 240 | 2 617 570 | 1 597 458 | 4 215 029 |
+| Crédits ouverts - crédits consommés |  | \+53 975 | \+911 757 | \+965 731 | \+53 975 | \+832 328 | \+886 302 |
 
 * hors FdC et AdP pour les montants de la LFI
 <!-- /tableau -->

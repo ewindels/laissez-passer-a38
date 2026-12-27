@@ -1202,13 +1202,13 @@ Le niveau élevé des restes à payer s’explique principalement par la recondu
 
 #### ACTION 11 – Prévention de l'exclusion
 
-<!-- tableau id=p040-t208 pages=40 -->
+<!-- tableau id=p040-t208 pages=40 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 11 – Prévention de l'exclusion
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 11 – Prévention de l'exclusion |  | 31 771 000 | 31 771 000 |  | 31 771 000 | 31 771 000 |
-|  |  | 37 292 124 | 37 292 124 |  | 36 692 188 | 36 692 188 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 11 – Prévention de l'exclusion | Prévision LFI y.c. FdC et AdP |  | 31 771 000 | 31 771 000 |  | 31 771 000 | 31 771 000 |
+| + | Réalisation |  | 37 292 124 | 37 292 124 |  | 36 692 188 | 36 692 188 |
 <!-- /tableau -->
 
 Les crédits de l’action 11 financent des actions d’accès aux droits, d’information, d’aide à l’insertion et de prévention de l’exclusion, notamment en direction des gens du voyage. Ils permettent de financer, d’une part, en partenariat avec la Caisse nationale des allocations familiales, le fonctionnement des aires d’accueil des gens du voyage via une aide au logement temporaire (dispositif dit « ALT2 ») servie aux gestionnaires des aires et, d’autre part, des actions en faveur de la résorption des bidonvilles et de la prévention des expulsions locatives ainsi que des subventions à des associations en faveur des gens du voyage.
@@ -1271,13 +1271,13 @@ Par ailleurs, ont été financées des initiatives en faveur de l’insertion so
 
 #### ACTION 12 – Hébergement et logement adapté
 
-<!-- tableau id=p042-t350 pages=42 -->
+<!-- tableau id=p042-t350 pages=42 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 12 – Hébergement et logement adapté
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 12 – Hébergement et logement adapté |  | 2 785 682 838 | 2 785 682 838 |  | 2 810 436 282 | 2 810 436 282 |
-|  |  | 3 011 450 210 | 3 011 450 210 |  | 3 020 438 843 | 3 020 438 843 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 12 – Hébergement et logement adapté | Prévision LFI y.c. FdC et AdP |  | 2 785 682 838 | 2 785 682 838 |  | 2 810 436 282 | 2 810 436 282 |
+| + | Réalisation |  | 3 011 450 210 | 3 011 450 210 |  | 3 020 438 843 | 3 020 438 843 |
 <!-- /tableau -->
 
 ##### Cadre général
@@ -1982,13 +1982,13 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 *
 
 #### ACTION 01 – Aides personnelles
 
-<!-- tableau id=p066-t208 pages=66 -->
+<!-- tableau id=p066-t208 pages=66 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 01 – Aides personnelles
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 – Aides personnelles |  | 13 362 000 000 | 13 362 000 000 |  | 13 362 000 000 | 13 362 000 000 |
-|  |  | 13 281 818 700 | 13 281 818 700 |  | 13 281 818 700 | 13 281 818 700 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Aides personnelles | Prévision LFI y.c. FdC et AdP |  | 13 362 000 000 | 13 362 000 000 |  | 13 362 000 000 | 13 362 000 000 |
+| + | Réalisation |  | 13 281 818 700 | 13 281 818 700 |  | 13 281 818 700 | 13 281 818 700 |
 <!-- /tableau -->
 
 ##### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -3427,13 +3427,13 @@ En 2023, les crédits consommés sur le programme 135 pour la création des aire
 
 #### ACTION 02 – Soutien à l'accession à la propriété
 
-<!-- tableau id=p109-t373 pages=109 -->
+<!-- tableau id=p109-t373 pages=109 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 02 – Soutien à l'accession à la propriété
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 02 – Soutien à l'accession à la propriété |  | 4 100 000 | 4 100 000 |  | 4 100 000 | 4 100 000 |
-|  |  | 3 710 720 | 3 710 720 |  | 3 710 720 | 3 710 720 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 02 – Soutien à l'accession à la propriété | Prévision LFI y.c. FdC et AdP |  | 4 100 000 | 4 100 000 |  | 4 100 000 | 4 100 000 |
+| + | Réalisation |  | 3 710 720 | 3 710 720 |  | 3 710 720 | 3 710 720 |
 <!-- /tableau -->
 
 ##### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -3455,13 +3455,13 @@ Les crédits du programme dédiés aux frais de gestion des dispositifs d’acce
 
 #### ACTION 03 – Lutte contre l'habitat indigne
 
-<!-- tableau id=p110-t167 pages=110 -->
+<!-- tableau id=p110-t167 pages=110 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 03 – Lutte contre l'habitat indigne
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 03 – Lutte contre l'habitat indigne |  | 15 500 000 | 15 500 000 |  | 15 500 000 | 15 500 000 |
-|  |  | 10 275 136 | 10 275 136 |  | 12 091 162 | 12 091 162 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 03 – Lutte contre l'habitat indigne | Prévision LFI y.c. FdC et AdP |  | 15 500 000 | 15 500 000 |  | 15 500 000 | 15 500 000 |
+| + | Réalisation |  | 10 275 136 | 10 275 136 |  | 12 091 162 | 12 091 162 |
 <!-- /tableau -->
 
 ##### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -3731,13 +3731,13 @@ La mobilisation des crédits en 2023 à hauteur de 1,3 M€ en AE et 1,1 M€ en
 
 #### ACTION 07 – Urbanisme et aménagement
 
-<!-- tableau id=p118-t387 pages=118 -->
+<!-- tableau id=p118-t387 pages=118 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 07 – Urbanisme et aménagement
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 07 – Urbanisme et aménagement |  | 249 874 909 | 249 874 909 |  | 254 874 909 | 254 874 909 |
-|  |  | 232 183 625 | 232 183 625 |  | 230 364 724 | 230 364 724 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 07 – Urbanisme et aménagement | Prévision LFI y.c. FdC et AdP |  | 249 874 909 | 249 874 909 |  | 254 874 909 | 254 874 909 |
+| + | Réalisation |  | 232 183 625 | 232 183 625 |  | 230 364 724 | 230 364 724 |
 <!-- /tableau -->
 
 L’action « urbanisme et aménagement » a pour objectif de favoriser un aménagement de l’espace répondant aux attentes des collectivités territoriales et des usagers, dans le respect des politiques menées par l’État en particulier en matière de promotion de la ville durable et de la lutte contre l’artificialisation des sols. Cette action recouvre l’activité d’élaboration et d’évaluation des politiques nationales dans ce domaine. Elle rend compte, par ailleurs, de l’activité des services déconcentrés pour l’observation des territoires, la conduite de réflexions stratégiques, les études et expertises menées en appui aux missions de l’État, l’aide à l’émergence de projets locaux, l’assistance et le conseil auprès des collectivités territoriales, la contribution à des actions locales interministérielles et la gestion des crédits associés (Fonds européen de développement régional – FEDER –, Fonds national d’aménagement et de développement du territoire – FNADT).
@@ -3938,13 +3938,13 @@ La dotation budgétaire versée pour l’année 2023 s’est donc élevée à un
 
 #### ACTION 09 – Crédits Relance Cohésion
 
-<!-- tableau id=p125-t668 pages=125 -->
+<!-- tableau id=p125-t668 pages=125 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 09 – Crédits Relance Cohésion
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 09 – Crédits Relance Cohésion |  |  | 0 |  |  | 0 |
-|  |  | 1 643 234 | 1 643 234 |  | 8 926 406 | 8 926 406 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 09 – Crédits Relance Cohésion | Prévision LFI y.c. FdC et AdP |  |  | 0 |  |  | 0 |
+| + | Réalisation |  | 1 643 234 | 1 643 234 |  | 8 926 406 | 8 926 406 |
 <!-- /tableau -->
 
 <!-- p. 126 -->
@@ -3975,13 +3975,13 @@ En 2023, 17,1 M€ en CP ont été ouverts sur le BOP « personnes précaires »
 
 #### ACTION 10 – Crédits Relance Écologie
 
-<!-- tableau id=p126-t694 pages=126 -->
+<!-- tableau id=p126-t694 pages=126 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 10 – Crédits Relance Écologie
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 10 – Crédits Relance Écologie |  |  | 0 |  |  | 0 |
-|  |  | -4 257 815 | -4 257 815 |  | 92 656 497 | 92 656 497 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 10 – Crédits Relance Écologie | Prévision LFI y.c. FdC et AdP |  |  | 0 |  |  | 0 |
+| + | Réalisation |  | -4 257 815 | -4 257 815 |  | 92 656 497 | 92 656 497 |
 <!-- /tableau -->
 
 <!-- p. 127 -->
@@ -4766,19 +4766,19 @@ AUTORISATIONS BUDGÉTAIRES
 
 ##### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p145-t397 pages=145 unite="(en milliers d'euros)" -->
+<!-- tableau id=p145-t397 pages=145 unite="(en milliers d'euros)" lignes="Budget initial|Compte financier *" -->
 DÉPENSES PAR DESTINATION
 
-| Destination Budget initial › Compte financier * | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| CONTROLE ET | 10 008 | 550 | 603 | 0 | 0 | 0 | 0 | 10 558 | 10 611 |
-| SUITES | 9 286 | 512 | 467 | 0 | 0 | 0 | 0 | 9 798 | 9 753 |
-| ETUDE ET | 1 971 | 746 | 666 | 0 | 0 | 0 | 0 | 2 717 | 2 637 |
-| STATISTIQUES | 1 668 | 330 | 296 | 0 | 0 | 0 | 0 | 1 998 | 1 964 |
-| FONCTIONS | 2 784 | 1 338 | 2 312 | 0 | 0 | 213 | 365 | 4 335 | 5 461 |
-| SUPPORT | 2 389 | 1 412 | 2 127 | 0 | 0 | 202 | 276 | 4 004 | 4 792 |
-| Total | 14 763 | 2 634 | 3 581 | 0 | 0 | 213 | 365 | 17 610 | 18 709 |
-|  | 13 343 | 2 255 | 2 890 | 0 | 0 | 202 | 276 | 15 800 | 16 509 |
+| Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| CONTROLE ET |  | 10 008 | 550 | 603 | 0 | 0 | 0 | 0 | 10 558 | 10 611 |
+| SUITES |  | 9 286 | 512 | 467 | 0 | 0 | 0 | 0 | 9 798 | 9 753 |
+| ETUDE ET |  | 1 971 | 746 | 666 | 0 | 0 | 0 | 0 | 2 717 | 2 637 |
+| STATISTIQUES |  | 1 668 | 330 | 296 | 0 | 0 | 0 | 0 | 1 998 | 1 964 |
+| FONCTIONS |  | 2 784 | 1 338 | 2 312 | 0 | 0 | 213 | 365 | 4 335 | 5 461 |
+| SUPPORT |  | 2 389 | 1 412 | 2 127 | 0 | 0 | 202 | 276 | 4 004 | 4 792 |
+| Total | Budget initial | 14 763 | 2 634 | 3 581 | 0 | 0 | 213 | 365 | 17 610 | 18 709 |
+| + | Compte financier * | 13 343 | 2 255 | 2 890 | 0 | 0 | 202 | 276 | 15 800 | 16 509 |
 
 * Étape du processus de validation du compte financier non indiquée
 <!-- /tableau -->
@@ -5891,13 +5891,13 @@ Les principaux postes de dépenses concernés par des restes à payer au 31 déc
 
 #### ACTION 11 – FNADT section locale
 
-<!-- tableau id=p178-t208 pages=178 -->
+<!-- tableau id=p178-t208 pages=178 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 11 – FNADT section locale
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 11 – FNADT section locale |  | 196 556 726 | 196 556 726 |  | 118 818 189 | 118 818 189 |
-|  |  | 188 302 417 | 188 302 417 |  | 130 857 087 | 130 857 087 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 11 – FNADT section locale | Prévision LFI y.c. FdC et AdP |  | 196 556 726 | 196 556 726 |  | 118 818 189 | 118 818 189 |
+| + | Réalisation |  | 188 302 417 | 188 302 417 |  | 130 857 087 | 130 857 087 |
 <!-- /tableau -->
 
 Afin de retracer la consommation réelle de l’action 11, il convient de préciser que les consommations en AE indiquées dans le tableau en début de rubrique doivent faire l’objet de plusieurs retraitements. Tout d’abord, il convient d’ajouter les clôtures d’engagement juridiques sur des années antérieures à 2023 qui n’ont pas fait l’objet d’une opération autorisée de recyclage dans la mesure où que le nouveau projet n’a pas été conforme aux règles fixées par le recueil des règles budgétaires de l’État. Ces clôtures ont conduit à un ajustement à la baisse du montant des engagements, en générant une écriture négative dans Chorus. Ainsi, un complément de 8 775 285 € en AE doit être ajouté à la consommation présentée pour déterminer la consommation effective 2023.
@@ -6044,13 +6044,13 @@ Enfin, les crédits consacrés aux contrats de convergence et de transformation 
 
 #### ACTION 12 – FNADT section générale
 
-<!-- tableau id=p182-t552 pages=182 -->
+<!-- tableau id=p182-t552 pages=182 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 12 – FNADT section générale
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 12 – FNADT section générale |  | 116 253 299 | 116 253 299 |  | 114 720 841 | 114 720 841 |
-|  |  | 132 106 051 | 132 106 051 |  | 126 318 923 | 126 318 923 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 12 – FNADT section générale | Prévision LFI y.c. FdC et AdP |  | 116 253 299 | 116 253 299 |  | 114 720 841 | 114 720 841 |
+| + | Réalisation |  | 132 106 051 | 132 106 051 |  | 126 318 923 | 126 318 923 |
 <!-- /tableau -->
 
 Afin de retracer la consommation réelle de l’action 12, il convient de préciser que les consommations en AE indiquées dans le tableau en début de rubrique doivent faire l’objet de plusieurs retraitements.
@@ -6124,13 +6124,13 @@ Un transfert de crédit en provenance du plan de relance a été effectué en 20
 
 #### ACTION 13 – Soutien aux Opérateurs
 
-<!-- tableau id=p185-t389 pages=185 -->
+<!-- tableau id=p185-t389 pages=185 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 13 – Soutien aux Opérateurs
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 13 – Soutien aux Opérateurs |  | 67 961 442 | 67 961 442 |  | 67 961 442 | 67 961 442 |
-|  |  | 78 502 069 | 78 502 069 |  | 78 036 412 | 78 036 412 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 13 – Soutien aux Opérateurs | Prévision LFI y.c. FdC et AdP |  | 67 961 442 | 67 961 442 |  | 67 961 442 | 67 961 442 |
+| + | Réalisation |  | 78 502 069 | 78 502 069 |  | 78 036 412 | 78 036 412 |
 <!-- /tableau -->
 
 ##### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -7671,13 +7671,13 @@ Le montant versé en 2023 s’élève à 1,99 M€ correspondant à la compensat
 
 #### ACTION 03 – Stratégie, ressources et évaluation
 
-<!-- tableau id=p228-t167 pages=228 -->
+<!-- tableau id=p228-t167 pages=228 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 03 – Stratégie, ressources et évaluation
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 03 – Stratégie, ressources et évaluation | 18 871 649 |  | 18 871 649 | 18 871 649 |  | 18 871 649 |
-|  | 1 347 086 | 1 374 532 | 2 721 618 | 1 347 086 | 1 458 472 | 2 805 558 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 03 – Stratégie, ressources et évaluation | Prévision LFI y.c. FdC et AdP | 18 871 649 |  | 18 871 649 | 18 871 649 |  | 18 871 649 |
+| + | Réalisation | 1 347 086 | 1 374 532 | 2 721 618 | 1 347 086 | 1 458 472 | 2 805 558 |
 <!-- /tableau -->
 
 L’action 03 regroupe certains crédits de fonctionnement spécifiques à la politique de la ville. Il s’agit principalement des crédits d’études ou d’évaluation, de formation et d’accompagnement des acteurs. Cette action porte aussi sur les dépenses relatives aux délégués du préfet.
@@ -8633,13 +8633,13 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 *
 
 #### ACTION 02 – Eau - Agriculture en Bretagne
 
-<!-- tableau id=p254-t208 pages=254 -->
+<!-- tableau id=p254-t208 pages=254 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 02 – Eau - Agriculture en Bretagne
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 02 – Eau - Agriculture en Bretagne |  | 1 967 481 | 1 967 481 |  | 1 964 489 | 1 964 489 |
-|  |  | 7 418 805 | 7 418 805 |  | 5 996 106 | 5 996 106 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 02 – Eau - Agriculture en Bretagne | Prévision LFI y.c. FdC et AdP |  | 1 967 481 | 1 967 481 |  | 1 964 489 | 1 964 489 |
+| + | Réalisation |  | 7 418 805 | 7 418 805 |  | 5 996 106 | 5 996 106 |
 <!-- /tableau -->
 
 Les montants réellement consommés sur l’action 02 s’élèvent à 6 418 805 e en AE et 5 696 106 en CP (données extraites de Chorus) et non à 7 418 805 € en AE et 5 996 106 € en CP comme indiqués dans les tableaux de synthèse présentés ici. Après déduction des retraits d’engagements juridiques bruts (REJB) d’un montant de 491 084 €, le montant des autorisations d’engagement consommées en 2023 sur l’action 02 s’élèvent à 5 182 159 €.
@@ -8933,13 +8933,13 @@ Une démarche de conseil est également proposée pour les producteurs de fruits
 
 #### ACTION 09 – Plan littoral 21
 
-<!-- tableau id=p261-t167 pages=261 -->
+<!-- tableau id=p261-t167 pages=261 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 09 – Plan littoral 21
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 09 – Plan littoral 21 |  | 10 000 000 | 10 000 000 |  | 4 426 794 | 4 426 794 |
-|  |  | 8 399 046 | 8 399 046 |  | 3 861 187 | 3 861 187 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 09 – Plan littoral 21 | Prévision LFI y.c. FdC et AdP |  | 10 000 000 | 10 000 000 |  | 4 426 794 | 4 426 794 |
+| + | Réalisation |  | 8 399 046 | 8 399 046 |  | 3 861 187 | 3 861 187 |
 <!-- /tableau -->
 
 Les montants réellement consommés sur l’action 09 s’élèvent à 9 399 016 € en AE et 4 161 186 en CP (données extraites de Chorus) et non à 8 399 046 € en AE et 3 861 187 € en CP comme indiqués dans les tableaux de synthèse présentés ici.
@@ -9113,13 +9113,13 @@ Tous les crédits de l’action 12 concernent des dépenses d’intervention et 
 
 #### ACTION 13 – Plan Sargasses II
 
-<!-- tableau id=p266-t626 pages=266 -->
+<!-- tableau id=p266-t626 pages=266 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 13 – Plan Sargasses II
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 13 – Plan Sargasses II |  | 5 070 000 | 5 070 000 |  | 5 070 000 | 5 070 000 |
-|  |  | 5 510 490 | 5 510 490 |  | 2 598 741 | 2 598 741 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 13 – Plan Sargasses II | Prévision LFI y.c. FdC et AdP |  | 5 070 000 | 5 070 000 |  | 5 070 000 | 5 070 000 |
+| + | Réalisation |  | 5 510 490 | 5 510 490 |  | 2 598 741 | 2 598 741 |
 <!-- /tableau -->
 
 <!-- p. 267 -->

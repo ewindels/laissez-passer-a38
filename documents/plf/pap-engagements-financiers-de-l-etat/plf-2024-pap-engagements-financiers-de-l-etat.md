@@ -2866,28 +2866,28 @@ Le responsable du programme est le directeur général du Trésor, à laquelle e
 
 ##### AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p095-t265 pages=95 -->
+<!-- tableau id=p095-t265 pages=95 lignes="LFI 2023|PLF 2024" -->
 AUTORISATIONS D'ENGAGEMENT
 
-| Action / Sous-action LFI 2023 PLF 2024 | Titre 4 Charges de la dette de l’État | FdC et AdP attendus |
-| --- | --- | --- |
-| 01 – Charge de la dette de SNCF Réseau reprise par l'État | 900 000 000 | 0 |
-|  | 807 000 000 | 0 |
-| Totaux | 900 000 000 | 0 |
-|  | 807 000 000 | 0 |
+| Action / Sous-action |  | Titre 4 Charges de la dette de l’État | FdC et AdP attendus |
+| --- | --- | --- | --- |
+| 01 – Charge de la dette de SNCF Réseau reprise par l'État | LFI 2023 | 900 000 000 | 0 |
+| + | PLF 2024 | 807 000 000 | 0 |
+| Totaux | LFI 2023 | 900 000 000 | 0 |
+| + | PLF 2024 | 807 000 000 | 0 |
 <!-- /tableau -->
 
 ##### CRÉDITS DE PAIEMENTS
 
-<!-- tableau id=p095-t401 pages=95 -->
+<!-- tableau id=p095-t401 pages=95 lignes="LFI 2023|PLF 2024" -->
 CRÉDITS DE PAIEMENTS
 
-| Action / Sous-action LFI 2023 PLF 2024 | Titre 4 Charges de la dette de l’État | FdC et AdP attendus |
-| --- | --- | --- |
-| 01 – Charge de la dette de SNCF Réseau reprise par l'État | 900 000 000 | 0 |
-|  | 807 000 000 | 0 |
-| Totaux | 900 000 000 | 0 |
-|  | 807 000 000 | 0 |
+| Action / Sous-action |  | Titre 4 Charges de la dette de l’État | FdC et AdP attendus |
+| --- | --- | --- | --- |
+| 01 – Charge de la dette de SNCF Réseau reprise par l'État | LFI 2023 | 900 000 000 | 0 |
+| + | PLF 2024 | 807 000 000 | 0 |
+| Totaux | LFI 2023 | 900 000 000 | 0 |
+| + | PLF 2024 | 807 000 000 | 0 |
 <!-- /tableau -->
 
 <!-- p. 96 -->
@@ -3162,28 +3162,28 @@ L’encours de prêt total du MES au 31 décembre 2023 est de 82,6 Md€.
 
 ##### AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p105-t265 pages=105 -->
+<!-- tableau id=p105-t265 pages=105 lignes="LFI 2023|PLF 2024" -->
 AUTORISATIONS D'ENGAGEMENT
 
-| Action / Sous-action LFI 2023 PLF 2024 | Titre 6 Dépenses d’intervention | FdC et AdP attendus |
-| --- | --- | --- |
-| 01 – Dotation du Mécanisme européen de stabilité | 50 000 000 | 0 |
-|  | 0 | 0 |
-| Totaux | 50 000 000 | 0 |
-|  | 0 | 0 |
+| Action / Sous-action |  | Titre 6 Dépenses d’intervention | FdC et AdP attendus |
+| --- | --- | --- | --- |
+| 01 – Dotation du Mécanisme européen de stabilité | LFI 2023 | 50 000 000 | 0 |
+| + | PLF 2024 | 0 | 0 |
+| Totaux | LFI 2023 | 50 000 000 | 0 |
+| + | PLF 2024 | 0 | 0 |
 <!-- /tableau -->
 
 ##### CRÉDITS DE PAIEMENTS
 
-<!-- tableau id=p105-t401 pages=105 -->
+<!-- tableau id=p105-t401 pages=105 lignes="LFI 2023|PLF 2024" -->
 CRÉDITS DE PAIEMENTS
 
-| Action / Sous-action LFI 2023 PLF 2024 | Titre 6 Dépenses d’intervention | FdC et AdP attendus |
-| --- | --- | --- |
-| 01 – Dotation du Mécanisme européen de stabilité | 50 000 000 | 0 |
-|  | 0 | 0 |
-| Totaux | 50 000 000 | 0 |
-|  | 0 | 0 |
+| Action / Sous-action |  | Titre 6 Dépenses d’intervention | FdC et AdP attendus |
+| --- | --- | --- | --- |
+| 01 – Dotation du Mécanisme européen de stabilité | LFI 2023 | 50 000 000 | 0 |
+| + | PLF 2024 | 0 | 0 |
+| Totaux | LFI 2023 | 50 000 000 | 0 |
+| + | PLF 2024 | 0 | 0 |
 <!-- /tableau -->
 
 <!-- p. 106 -->
@@ -3331,24 +3331,24 @@ Cependant, dans ses conclusions du 21 juillet 2020, le Conseil européen a appel
 
 ##### AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p114-t265 pages=114 -->
+<!-- tableau id=p114-t265 pages=114 lignes="LFI 2023|PLF 2024" -->
 AUTORISATIONS D'ENGAGEMENT
 
-| Action / Sous-action LFI 2023 PLF 2024 | FdC et AdP attendus |
-| --- | --- |
-| Totaux | 0 |
-|  | 0 |
+| Action / Sous-action |  | FdC et AdP attendus |
+| --- | --- | --- |
+| Totaux | LFI 2023 | 0 |
+| + | PLF 2024 | 0 |
 <!-- /tableau -->
 
 ##### CRÉDITS DE PAIEMENTS
 
-<!-- tableau id=p114-t379 pages=114 -->
+<!-- tableau id=p114-t379 pages=114 lignes="LFI 2023|PLF 2024" -->
 CRÉDITS DE PAIEMENTS
 
-| Action / Sous-action LFI 2023 PLF 2024 | FdC et AdP attendus |
-| --- | --- |
-| Totaux | 0 |
-|  | 0 |
+| Action / Sous-action |  | FdC et AdP attendus |
+| --- | --- | --- |
+| Totaux | LFI 2023 | 0 |
+| + | PLF 2024 | 0 |
 <!-- /tableau -->
 
 ##### PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2023, 2024, 2025 ET 2026
@@ -3559,28 +3559,28 @@ Quelles que soient les prévisions concernant le nombre de virements à compter 
 
 ##### AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p124-t265 pages=124 -->
+<!-- tableau id=p124-t265 pages=124 lignes="LFI 2023|PLF 2024" -->
 AUTORISATIONS D'ENGAGEMENT
 
-| Action / Sous-action LFI 2023 PLF 2024 | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | FdC et AdP attendus |
-| --- | --- | --- | --- | --- |
-| 01 – Fonds de soutien relatif aux prêts et contrats financiers structurés à risque | 0 | 0 | 0 | 11 500 000 |
-|  | 0 | 0 | 0 | 11 500 000 |
-| Totaux | 0 | 0 | 0 | 11 500 000 |
-|  | 0 | 0 | 0 | 11 500 000 |
+| Action / Sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- |
+| 01 – Fonds de soutien relatif aux prêts et contrats financiers structurés à risque | LFI 2023 | 0 | 0 | 0 | 11 500 000 |
+| + | PLF 2024 | 0 | 0 | 0 | 11 500 000 |
+| Totaux | LFI 2023 | 0 | 0 | 0 | 11 500 000 |
+| + | PLF 2024 | 0 | 0 | 0 | 11 500 000 |
 <!-- /tableau -->
 
 ##### CRÉDITS DE PAIEMENTS
 
-<!-- tableau id=p124-t401 pages=124 -->
+<!-- tableau id=p124-t401 pages=124 lignes="LFI 2023|PLF 2024" -->
 CRÉDITS DE PAIEMENTS
 
-| Action / Sous-action LFI 2023 PLF 2024 | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | FdC et AdP attendus |
-| --- | --- | --- | --- | --- |
-| 01 – Fonds de soutien relatif aux prêts et contrats financiers structurés à risque | 90 000 | 185 760 311 | 185 850 311 | 11 500 000 |
-|  | 90 000 | 187 579 310 | 187 669 310 | 11 500 000 |
-| Totaux | 90 000 | 185 760 311 | 185 850 311 | 11 500 000 |
-|  | 90 000 | 187 579 310 | 187 669 310 | 11 500 000 |
+| Action / Sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- |
+| 01 – Fonds de soutien relatif aux prêts et contrats financiers structurés à risque | LFI 2023 | 90 000 | 185 760 311 | 185 850 311 | 11 500 000 |
+| + | PLF 2024 | 90 000 | 187 579 310 | 187 669 310 | 11 500 000 |
+| Totaux | LFI 2023 | 90 000 | 185 760 311 | 185 850 311 | 11 500 000 |
+| + | PLF 2024 | 90 000 | 187 579 310 | 187 669 310 | 11 500 000 |
 <!-- /tableau -->
 
 <!-- p. 125 -->
@@ -3899,28 +3899,28 @@ Les échéances prévues pour 2022 et 2023 ont été versées à la CDP qui a pr
 
 ##### AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p136-t265 pages=136 -->
+<!-- tableau id=p136-t265 pages=136 lignes="LFI 2023|PLF 2024" -->
 AUTORISATIONS D'ENGAGEMENT
 
-| Action / Sous-action LFI 2023 PLF 2024 | Titre 7 Dépenses d’opérations financières | FdC et AdP attendus |
-| --- | --- | --- |
-| 01 – Amortissement de la dette de l’État liée à la covid-19 | 0 | 0 |
-|  | 0 | 0 |
-| Totaux | 0 | 0 |
-|  | 0 | 0 |
+| Action / Sous-action |  | Titre 7 Dépenses d’opérations financières | FdC et AdP attendus |
+| --- | --- | --- | --- |
+| 01 – Amortissement de la dette de l’État liée à la covid-19 | LFI 2023 | 0 | 0 |
+| + | PLF 2024 | 0 | 0 |
+| Totaux | LFI 2023 | 0 | 0 |
+| + | PLF 2024 | 0 | 0 |
 <!-- /tableau -->
 
 ##### CRÉDITS DE PAIEMENTS
 
-<!-- tableau id=p136-t401 pages=136 -->
+<!-- tableau id=p136-t401 pages=136 lignes="LFI 2023|PLF 2024" -->
 CRÉDITS DE PAIEMENTS
 
-| Action / Sous-action LFI 2023 PLF 2024 | Titre 7 Dépenses d’opérations financières | FdC et AdP attendus |
-| --- | --- | --- |
-| 01 – Amortissement de la dette de l’État liée à la covid-19 | 6 586 486 312 | 0 |
-|  | 6 474 951 599 | 0 |
-| Totaux | 6 586 486 312 | 0 |
-|  | 6 474 951 599 | 0 |
+| Action / Sous-action |  | Titre 7 Dépenses d’opérations financières | FdC et AdP attendus |
+| --- | --- | --- | --- |
+| 01 – Amortissement de la dette de l’État liée à la covid-19 | LFI 2023 | 6 586 486 312 | 0 |
+| + | PLF 2024 | 6 474 951 599 | 0 |
+| Totaux | LFI 2023 | 6 586 486 312 | 0 |
+| + | PLF 2024 | 6 474 951 599 | 0 |
 <!-- /tableau -->
 
 <!-- p. 137 -->

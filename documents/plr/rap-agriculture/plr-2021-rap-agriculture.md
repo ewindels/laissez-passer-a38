@@ -2165,13 +2165,13 @@ Ces crédits financent le fonctionnement des syndicats agricoles conformément a
 
 #### ACTION 25 – Protection sociale
 
-<!-- tableau id=p061-t573 pages=61 -->
+<!-- tableau id=p061-t573 pages=61 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 25 – Protection sociale
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 25 – Protection sociale |  | 207 367 110 | 207 367 110 |  | 207 367 110 | 207 367 110 |
-|  |  | 126 258 935 | 126 258 935 |  | 126 258 999 | 126 258 999 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 25 – Protection sociale | Prévision LFI y.c. FdC et AdP |  | 207 367 110 | 207 367 110 |  | 207 367 110 | 207 367 110 |
+| + | Réalisation |  | 126 258 935 | 126 258 935 |  | 126 258 999 | 126 258 999 |
 <!-- /tableau -->
 
 Les montants programmés en LFI 2021, 207 367 110 € en AE=CP, font état d'une sous-consommation de 81 108 175 € en AE et 81 108 111 € en CP, pour s'établir à 126 258 935 € en AE=CP. Il convient de noter que des REJB viennent porter une moindre consommation sur l'action à hauteur de 64 €.
@@ -2592,13 +2592,13 @@ Une dotation en fonds propres a été octroyée à l'établissement.
 
 #### ACTION 28 – Pêche et aquaculture
 
-<!-- tableau id=p070-t665 pages=70 -->
+<!-- tableau id=p070-t665 pages=70 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 28 – Pêche et aquaculture
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 28 – Pêche et aquaculture |  | 47 858 162 | 47 858 162 |  | 47 867 731 | 47 867 731 |
-|  |  | 34 516 522 | 34 516 522 |  | 25 536 124 | 25 536 124 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 28 – Pêche et aquaculture | Prévision LFI y.c. FdC et AdP |  | 47 858 162 | 47 858 162 |  | 47 867 731 | 47 867 731 |
+| + | Réalisation |  | 34 516 522 | 34 516 522 |  | 25 536 124 | 25 536 124 |
 <!-- /tableau -->
 
 Le montant de 34 516 522 € représente la consommation brute en AE non retraitée des REJB. Il convient de noter que des REJB viennent porter une moindre consommation sur l'action à hauteur de 71 953 €. Ces désengagements sont essentiellement imputables à des dépenses de fonctionnement autres que celles de personnel au niveau du contrôle des pêches.
@@ -6274,13 +6274,13 @@ Sur cette activité, il s’agit de dépenses d’administration centrale :
 
 #### ACTION 02 – Santé et protection des animaux
 
-<!-- tableau id=p151-t717 pages=151 -->
+<!-- tableau id=p151-t717 pages=151 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 02 – Santé et protection des animaux
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 02 – Santé et protection des animaux |  | 115 514 009 | 115 514 009 |  | 114 543 591 | 114 543 591 |
-|  |  | 149 906 034 | 149 906 034 |  | 147 948 978 | 147 948 978 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 02 – Santé et protection des animaux | Prévision LFI y.c. FdC et AdP |  | 115 514 009 | 115 514 009 |  | 114 543 591 | 114 543 591 |
+| + | Réalisation |  | 149 906 034 | 149 906 034 |  | 147 948 978 | 147 948 978 |
 <!-- /tableau -->
 
 <!-- p. 152 -->
@@ -6581,13 +6581,13 @@ Les dépenses d’opération financières portent sur la construction de la Base
 
 #### ACTION 03 – Sécurité sanitaire de l'alimentation
 
-<!-- tableau id=p160-t308 pages=160 -->
+<!-- tableau id=p160-t308 pages=160 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 03 – Sécurité sanitaire de l'alimentation
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 03 – Sécurité sanitaire de l'alimentation |  | 22 800 635 | 22 800 635 |  | 22 762 463 | 22 762 463 |
-|  |  | 27 481 527 | 27 481 527 |  | 25 724 206 | 25 724 206 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 03 – Sécurité sanitaire de l'alimentation | Prévision LFI y.c. FdC et AdP |  | 22 800 635 | 22 800 635 |  | 22 762 463 | 22 762 463 |
+| + | Réalisation |  | 27 481 527 | 27 481 527 |  | 25 724 206 | 25 724 206 |
 <!-- /tableau -->
 
 La surexécution constatée sur cette action est principalement due à l'augmentation des coûts liés aux foyers de salmonelles en élevage (activité 33.01).
@@ -6724,13 +6724,13 @@ Sur cette activité, l’exécution a été conforme à la LFI.
 
 #### ACTION 04 – Actions transversales
 
-<!-- tableau id=p164-t222 pages=164 -->
+<!-- tableau id=p164-t222 pages=164 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 04 – Actions transversales
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 04 – Actions transversales |  | 83 096 575 | 83 096 575 |  | 83 148 075 | 83 148 075 |
-|  |  | 75 463 155 | 75 463 155 |  | 76 517 499 | 76 517 499 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 04 – Actions transversales | Prévision LFI y.c. FdC et AdP |  | 83 096 575 | 83 096 575 |  | 83 148 075 | 83 148 075 |
+| + | Réalisation |  | 75 463 155 | 75 463 155 |  | 76 517 499 | 76 517 499 |
 <!-- /tableau -->
 
 La consommation totale sur cette action s’élève à 75,46 M€ en AE et 76,52 M€ en CP, contre 83,10 M€ en AE et 83,15 M€ en CP budgétés en LFI. On observe donc une sous-consommation du 10 % qui s’explique principalement par :
@@ -9044,13 +9044,13 @@ Le montant estimé des engagements non couverts au 31 décembre 2021 est de  39
 
 #### ACTION 01 – Moyens de l'administration centrale
 
-<!-- tableau id=p217-t213 pages=217 -->
+<!-- tableau id=p217-t213 pages=217 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 01 – Moyens de l'administration centrale
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 – Moyens de l'administration centrale | 177 548 038 | 21 062 347 | 198 610 385 | 177 548 038 | 26 991 257 | 204 539 295 |
-|  | 177 720 932 | 21 559 826 | 199 280 757 | 177 720 932 | 27 656 909 | 205 377 840 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Moyens de l'administration centrale | Prévision LFI y.c. FdC et AdP | 177 548 038 | 21 062 347 | 198 610 385 | 177 548 038 | 26 991 257 | 204 539 295 |
+| + | Réalisation | 177 720 932 | 21 559 826 | 199 280 757 | 177 720 932 | 27 656 909 | 205 377 840 |
 <!-- /tableau -->
 
 L’action 1 « Moyens de l’administration centrale » regroupe les postes de dépenses relatifs à l’action sanitaire et sociale de l’ensemble des personnels du ministère, au programme national de formation et, pour ce qui relève des services centraux, à la formation continue, aux loyers et charges de l’administration centrale et aux dépenses de fonctionnement courant des services.
@@ -9418,13 +9418,13 @@ Ces dépenses représentent 1,5 % du total de l’exécution de la sous action 
 
 #### ACTION 04 – Moyens communs
 
-<!-- tableau id=p224-t443 pages=224 -->
+<!-- tableau id=p224-t443 pages=224 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 04 – Moyens communs
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 04 – Moyens communs | 40 617 507 | 48 396 574 | 89 014 081 | 40 617 507 | 39 128 168 | 79 745 675 |
-|  | 39 710 743 | 36 400 981 | 76 111 724 | 39 710 743 | 33 643 435 | 73 354 178 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 04 – Moyens communs | Prévision LFI y.c. FdC et AdP | 40 617 507 | 48 396 574 | 89 014 081 | 40 617 507 | 39 128 168 | 79 745 675 |
+| + | Réalisation | 39 710 743 | 36 400 981 | 76 111 724 | 39 710 743 | 33 643 435 | 73 354 178 |
 <!-- /tableau -->
 
 L'action 4 « moyen communs » correspond aux moyens mis à disposition de l'ensemble de la communauté de travail du ministère de l'agriculture et de l'alimentation.

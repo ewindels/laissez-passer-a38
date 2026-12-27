@@ -2685,32 +2685,28 @@ La cible de 600 établissements devrait ainsi être atteinte au 30 juin 2026 con
 
 ##### AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p100-t267 pages=100 -->
+<!-- tableau id=p100-t267 pages=100 lignes="LFI 2026|PLF 2027" -->
 AUTORISATIONS D'ENGAGEMENT
 
-| Action / Sous-action | Titre 3 › Dépenses de fonctionnement | FdC et AdP attendus |
-| --- | --- | --- |
-| LFI 2026 |  |  |
-| PLF 2027 |  |  |
-| 02 – Ségur investissement du PNRR | 242 000 000 | 0 |
-|  | 242 000 000 | 0 |
-| Totaux | 242 000 000 | 0 |
-|  | 242 000 000 | 0 |
+| Action / Sous-action |  | Titre 3 › Dépenses de fonctionnement | FdC et AdP attendus |
+| --- | --- | --- | --- |
+| 02 – Ségur investissement du PNRR | LFI 2026 | 242 000 000 | 0 |
+| + | PLF 2027 | 242 000 000 | 0 |
+| Totaux | LFI 2026 | 242 000 000 | 0 |
+| + | PLF 2027 | 242 000 000 | 0 |
 <!-- /tableau -->
 
 ##### CRÉDITS DE PAIEMENTS
 
-<!-- tableau id=p100-t398 pages=100 -->
+<!-- tableau id=p100-t398 pages=100 lignes="LFI 2026|PLF 2027" -->
 CRÉDITS DE PAIEMENTS
 
-| Action / Sous-action | Titre 3 › Dépenses de fonctionnement | FdC et AdP attendus |
-| --- | --- | --- |
-| LFI 2026 |  |  |
-| PLF 2027 |  |  |
-| 02 – Ségur investissement du PNRR | 242 000 000 | 0 |
-|  | 242 000 000 | 0 |
-| Totaux | 242 000 000 | 0 |
-|  | 242 000 000 | 0 |
+| Action / Sous-action |  | Titre 3 › Dépenses de fonctionnement | FdC et AdP attendus |
+| --- | --- | --- | --- |
+| 02 – Ségur investissement du PNRR | LFI 2026 | 242 000 000 | 0 |
+| + | PLF 2027 | 242 000 000 | 0 |
+| Totaux | LFI 2026 | 242 000 000 | 0 |
+| + | PLF 2027 | 242 000 000 | 0 |
 <!-- /tableau -->
 
 <!-- p. 101 -->

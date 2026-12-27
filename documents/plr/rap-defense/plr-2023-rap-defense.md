@@ -3951,15 +3951,15 @@ AUTORISATIONS BUDGÉTAIRES
 
 ##### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p097-t397 pages=97 unite="(en milliers d'euros)" -->
+<!-- tableau id=p097-t397 pages=97 unite="(en milliers d'euros)" lignes="Budget initial|Compte financier *" -->
 DÉPENSES PAR DESTINATION
 
-| Destination Budget initial › Compte financier * | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| TOTAL | 4 170 | 18 675 | 18 675 | 0 | 0 | 1 175 | 1 075 | 24 020 | 23 920 |
-|  | 3 825 | 13 032 | 12 207 | 0 | 0 | 704 | 506 | 17 560 | 16 538 |
-| Total | 4 170 | 18 675 | 18 675 | 0 | 0 | 1 175 | 1 075 | 24 020 | 23 920 |
-|  | 3 825 | 13 032 | 12 207 | 0 | 0 | 704 | 506 | 17 560 | 16 538 |
+| Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| TOTAL | Budget initial | 4 170 | 18 675 | 18 675 | 0 | 0 | 1 175 | 1 075 | 24 020 | 23 920 |
+| + | Compte financier * | 3 825 | 13 032 | 12 207 | 0 | 0 | 704 | 506 | 17 560 | 16 538 |
+| Total | Budget initial | 4 170 | 18 675 | 18 675 | 0 | 0 | 1 175 | 1 075 | 24 020 | 23 920 |
+| + | Compte financier * | 3 825 | 13 032 | 12 207 | 0 | 0 | 704 | 506 | 17 560 | 16 538 |
 
 * Étape du processus de validation du compte financier non indiquée
 <!-- /tableau -->
@@ -11780,13 +11780,13 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 *
 
 #### ACTION 04 – Politique immobilière
 
-<!-- tableau id=p284-t208 pages=284 -->
+<!-- tableau id=p284-t208 pages=284 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 04 – Politique immobilière
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 04 – Politique immobilière |  | 772 240 141 | 772 240 141 |  | 595 273 145 | 595 273 145 |
-|  |  | 573 612 028 | 573 612 028 |  | 616 859 968 | 616 859 968 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 04 – Politique immobilière | Prévision LFI y.c. FdC et AdP |  | 772 240 141 | 772 240 141 |  | 595 273 145 | 595 273 145 |
+| + | Réalisation |  | 573 612 028 | 573 612 028 |  | 616 859 968 | 616 859 968 |
 <!-- /tableau -->
 
 ##### CONTENU DE L’ACTION
@@ -12538,13 +12538,13 @@ AUTORISATIONS D’ENGAGEMENTS ET CRÉDITS DE PAIEMENT ANNÉE 2023 (EN €)
 
 #### ACTION 10 – Restructurations
 
-<!-- tableau id=p300-t693 pages=300 -->
+<!-- tableau id=p300-t693 pages=300 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 10 – Restructurations
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 10 – Restructurations |  | 15 830 162 | 15 830 162 |  | 18 340 926 | 18 340 926 |
-|  |  | 10 688 639 | 10 688 639 |  | 15 480 056 | 15 480 056 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 10 – Restructurations | Prévision LFI y.c. FdC et AdP |  | 15 830 162 | 15 830 162 |  | 18 340 926 | 18 340 926 |
+| + | Réalisation |  | 10 688 639 | 10 688 639 |  | 15 480 056 | 15 480 056 |
 <!-- /tableau -->
 
 <!-- p. 301 -->
@@ -12708,13 +12708,13 @@ TABLEAU DES AUTORISATIONS D’ENGAGEMENTS SUR TRANCHES FONCTIONNELLES (EN €)
 
 #### ACTION 11 – Pilotage, soutien et communication
 
-<!-- tableau id=p304-t715 pages=304 -->
+<!-- tableau id=p304-t715 pages=304 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 11 – Pilotage, soutien et communication
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 11 – Pilotage, soutien et communication |  | 360 038 751 | 360 038 751 |  | 386 647 143 | 386 647 143 |
-|  |  | 345 988 462 | 345 988 462 |  | 377 773 459 | 377 773 459 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 11 – Pilotage, soutien et communication | Prévision LFI y.c. FdC et AdP |  | 360 038 751 | 360 038 751 |  | 386 647 143 | 386 647 143 |
+| + | Réalisation |  | 345 988 462 | 345 988 462 |  | 377 773 459 | 377 773 459 |
 <!-- /tableau -->
 
 <!-- p. 305 -->

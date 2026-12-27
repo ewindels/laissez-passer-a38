@@ -532,40 +532,32 @@ A titre exceptionnel, le CAS FACÉ ne dispose pas d’objectifs et d’indicateu
 
 ### 2012 / AUTORISATIONS D’ENGAGEMENT
 
-<!-- tableau id=p028-t254 pages=28 -->
+<!-- tableau id=p028-t254 pages=28 lignes="Prévision LFI 2012|Consommation 2012" -->
 2012 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | + | Titre 6 › Dépenses d’intervention | Total y.c. FDC et ADP prévus en LFI |
-| --- | --- | --- | --- |
-| Prévision LFI 2012 |  |  |  |
-| Consommation 2012 |  |  |  |
-| 01 | Aides pour les opérations de | 8 000 000 | 8 000 000 |
-|  | maîtrise de la demande d’électricité, de production d’électricité par des énergies renouvelables ou de production de proximité dans les zones non interconnectées, déclarations d’utilité publique et intempéries | 14 398 953 |  |
-|  | (nouveau) |  |  |
-| Total des AE prévues en LFI |  | 8 000 000 | 8 000 000 |
-| Ouvertures par voie de FDC et ADP |  |  |  |
-| Ouvertures / annulations (hors FDC et ADP) |  |  |  |
-| Total des AE ouvertes |  | 8 000 000 |  |
-| Total des AE consommées |  | 14 398 953 |  |
+| Numéro et intitulé de l’action / sous-action | + |  | Titre 6 › Dépenses d’intervention | Total y.c. FDC et ADP prévus en LFI |
+| --- | --- | --- | --- | --- |
+| 01 | Aides pour les opérations de maîtrise de la demande d’électricité, de production d’électricité par des énergies renouvelables ou de production de proximité dans les zones non interconnectées, déclarations d’utilité publique et intempéries (nouveau) | Prévision LFI 2012 | 8 000 000 | 8 000 000 |
+| + |  | Consommation 2012 | 14 398 953 |  |
+| Total des AE prévues en LFI |  |  | 8 000 000 | 8 000 000 |
+| Ouvertures par voie de FDC et ADP Ouvertures / annulations (hors FDC et ADP) |  |  |  |  |
+| Total des AE ouvertes |  |  | 8 000 000 |  |
+| Total des AE consommées |  |  | 14 398 953 |  |
 <!-- /tableau -->
 
 ### 2012 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p028-t493 pages=28 -->
+<!-- tableau id=p028-t493 pages=28 lignes="Prévision LFI 2012|Consommation 2012" -->
 2012 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | + | Titre 6 › Dépenses d’intervention | Total y.c. FDC et ADP prévus en LFI |
-| --- | --- | --- | --- |
-| Prévision LFI 2012 |  |  |  |
-| Consommation 2012 |  |  |  |
-| 01 | Aides pour les opérations de | 8 000 000 | 8 000 000 |
-|  | maîtrise de la demande d’électricité, de production d’électricité par des énergies renouvelables ou de production de proximité dans les zones non interconnectées, déclarations d’utilité publique et intempéries | 2 500 478 |  |
-|  | (nouveau) |  |  |
-| Total des CP prévus en LFI |  | 8 000 000 | 8 000 000 |
-| Ouvertures par voie de FDC et ADP |  |  |  |
-| Ouvertures / annulations (hors FDC et ADP) |  |  |  |
-| Total des CP ouverts |  | 8 000 000 |  |
-| Total des CP consommés |  | 2 500 478 |  |
+| Numéro et intitulé de l’action / sous-action | + |  | Titre 6 › Dépenses d’intervention | Total y.c. FDC et ADP prévus en LFI |
+| --- | --- | --- | --- | --- |
+| 01 | Aides pour les opérations de maîtrise de la demande d’électricité, de production d’électricité par des énergies renouvelables ou de production de proximité dans les zones non interconnectées, déclarations d’utilité publique et intempéries (nouveau) | Prévision LFI 2012 | 8 000 000 | 8 000 000 |
+| + |  | Consommation 2012 | 2 500 478 |  |
+| Total des CP prévus en LFI |  |  | 8 000 000 | 8 000 000 |
+| Ouvertures par voie de FDC et ADP Ouvertures / annulations (hors FDC et ADP) |  |  |  |  |
+| Total des CP ouverts |  |  | 8 000 000 |  |
+| Total des CP consommés |  |  | 2 500 478 |  |
 <!-- /tableau -->
 
 <!-- p. 29 -->
@@ -595,19 +587,18 @@ PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
 ### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-<!-- tableau id=p030-t221 pages=30 -->
+<!-- tableau id=p030-t221 pages=30 lignes="Prévision LFI|Consommation" -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI Consommation |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Aides pour les opérations de |  | 8 000 000 | 8 000 000 |  | 8 000 000 | 8 000 000 |
-|  | maîtrise de la demande d’électricité, de production d’électricité par des énergies renouvelables ou de production de proximité dans les zones non interconnectées, déclarations d’utilité publique et intempéries |  | 14 398 953 | 14 398 953 |  | 2 500 478 | 2 500 478 |
-|  | (nouveau) |  |  |  |  |  |  |
-| Total des crédits prévus en LFI |  |  | 8 000 000 | 8 000 000 |  | 8 000 000 | 8 000 000 |
-| Ouvertures / annulations y.c. FDC et ADP |  |  |  |  |  |  |  |
-| Total des crédits ouverts |  |  | 8 000 000 | 8 000 000 |  | 8 000 000 | 8 000 000 |
-| Total des crédits consommés |  |  | 14 398 953 | 14 398 953 |  | 2 500 478 | 2 500 478 |
-| Crédits ouverts - crédits consommés |  |  | -6 398 953 | -6 398 953 |  | \+5 499 522 | \+5 499 522 |
+| Numéro et intitulé de l’action / sous-action |  |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 | Aides pour les opérations de maîtrise de la demande d’électricité, de production d’électricité par des énergies renouvelables ou de production de proximité dans les zones non interconnectées, déclarations d’utilité publique et intempéries (nouveau) | Prévision LFI |  | 8 000 000 | 8 000 000 |  | 8 000 000 | 8 000 000 |
+| + |  | Consommation |  | 14 398 953 | 14 398 953 |  | 2 500 478 | 2 500 478 |
+| Total des crédits prévus en LFI |  |  |  | 8 000 000 | 8 000 000 |  | 8 000 000 | 8 000 000 |
+| Ouvertures / annulations y.c. FDC et ADP |  |  |  |  |  |  |  |  |
+| Total des crédits ouverts |  |  |  | 8 000 000 | 8 000 000 |  | 8 000 000 | 8 000 000 |
+| Total des crédits consommés |  |  |  | 14 398 953 | 14 398 953 |  | 2 500 478 | 2 500 478 |
+| Crédits ouverts - crédits consommés |  |  |  | -6 398 953 | -6 398 953 |  | \+5 499 522 | \+5 499 522 |
 <!-- /tableau -->
 
 (*) hors FDC et ADP pour les montants de la LFI

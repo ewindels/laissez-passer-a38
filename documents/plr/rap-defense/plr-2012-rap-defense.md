@@ -3484,13 +3484,13 @@ Tableau de financement abrégé (en milliers d’euros)
 
 ### DÉPENSES 2012 DE L’OPÉRATEUR PAR DESTINATION
 
-<!-- tableau id=p089-t694 pages=89 unite="(en milliers d’euros)" -->
+<!-- tableau id=p089-t694 pages=89 unite="(en milliers d’euros)" lignes=Prévision|Consommation -->
 Avertissement : Les dépenses 2012 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
 
-| Destination Prévision Consommation | Personnel | Fonctionnement | Intervention | Investissement | Total |
-| --- | --- | --- | --- | --- | --- |
-| Action n°4 | 159 494 | 66 218 |  | 32 534 | 258 246 |
-|  | 154 018 | 63 350 |  | 22 092 | 239 460 |
+| Destination |  | Personnel | Fonctionnement | Intervention | Investissement | Total |
+| --- | --- | --- | --- | --- | --- | --- |
+| Action n°4 | Prévision | 159 494 | 66 218 |  | 32 534 | 258 246 |
+| + | Consommation | 154 018 | 63 350 |  | 22 092 | 239 460 |
 <!-- /tableau -->
 
 <!-- p. 90 -->
@@ -14332,13 +14332,13 @@ Tableau de financement abrégé (en milliers d’euros)
 
 ### DÉPENSES 2012 DE L’OPÉRATEUR PAR DESTINATION
 
-<!-- tableau id=p363-t179 pages=363 unite="(en milliers d’euros)" -->
+<!-- tableau id=p363-t179 pages=363 unite="(en milliers d’euros)" lignes=Prévision|Consommation -->
 Avertissement : Les dépenses 2012 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
 
-| Destination Prévision Consommation | Personnel | Fonctionnement | Intervention | Investissement | Total |
-| --- | --- | --- | --- | --- | --- |
-| Action n°09 : Communication | 16 948 | 3 585 |  | 1 257 | 21 790 |
-|  | 15 181 | 3 369 |  | 1 195 | 19 745 |
+| Destination |  | Personnel | Fonctionnement | Intervention | Investissement | Total |
+| --- | --- | --- | --- | --- | --- | --- |
+| Action n°09 : Communication | Prévision | 16 948 | 3 585 |  | 1 257 | 21 790 |
+| + | Consommation | 15 181 | 3 369 |  | 1 195 | 19 745 |
 <!-- /tableau -->
 
 Le tableau n’inclut pas les montants liés aux conventions de ressources affectées.

@@ -2571,13 +2571,13 @@ L’administration centrale (0,19 M€ en AE et 0,17 M€ en CP) et les servic
 
 ### 04 – Promotion des métiers du sport
 
-<!-- tableau id=p073-t164 pages=73 -->
+<!-- tableau id=p073-t164 pages=73 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 04 – Promotion des métiers du sport
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 04 – Promotion des métiers du sport | 20 757 969 | 24 569 884 | 45 327 853 | 20 757 969 | 24 569 884 | 45 327 853 |
-|  | 21 068 255 | 22 528 273 | 43 596 528 | 21 068 255 | 22 341 995 | 43 410 250 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 04 – Promotion des métiers du sport | Prévision LFI y.c. FdC et AdP | 20 757 969 | 24 569 884 | 45 327 853 | 20 757 969 | 24 569 884 | 45 327 853 |
+| + | Réalisation | 21 068 255 | 22 528 273 | 43 596 528 | 21 068 255 | 22 341 995 | 43 410 250 |
 <!-- /tableau -->
 
 La consommation des crédits hors titre 2 est inférieure à la prévision compte tenu notamment de la réserve de précaution.
@@ -3158,15 +3158,15 @@ AUTORISATIONS BUDGÉTAIRES
 
 ### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p085-t568 pages=85 unite="(en milliers d'euros)" -->
+<!-- tableau id=p085-t568 pages=85 unite="(en milliers d'euros)" lignes="Budget initial|Compte financier *" -->
 DÉPENSES PAR DESTINATION
 
-| Destination Budget initial Compte financier * | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Total | 14 043 | 6 895 | 6 769 | 0 | 0 | 1 848 | 1 988 | 22 786 | 22 800 |
-|  | 12 098 | 4 833 | 5 205 | 0 | 0 | 952 | 1 107 | 17 883 | 18 410 |
-| Total | 14 043 | 6 895 | 6 769 | 0 | 0 | 1 848 | 1 988 | 22 786 | 22 800 |
-|  | 12 098 | 4 833 | 5 205 | 0 | 0 | 952 | 1 107 | 17 883 | 18 410 |
+| Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Total | Budget initial | 14 043 | 6 895 | 6 769 | 0 | 0 | 1 848 | 1 988 | 22 786 | 22 800 |
+| + | Compte financier * | 12 098 | 4 833 | 5 205 | 0 | 0 | 952 | 1 107 | 17 883 | 18 410 |
+| Total | Budget initial | 14 043 | 6 895 | 6 769 | 0 | 0 | 1 848 | 1 988 | 22 786 | 22 800 |
+| + | Compte financier * | 12 098 | 4 833 | 5 205 | 0 | 0 | 952 | 1 107 | 17 883 | 18 410 |
 
 * Voté
 <!-- /tableau -->
@@ -3594,16 +3594,15 @@ AUTORISATIONS BUDGÉTAIRES
 
 ### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p093-t694 pages=93 unite="(en milliers d'euros)" -->
+<!-- tableau id=p093-t694 pages=93 unite="(en milliers d'euros)" lignes="Budget initial|Compte financier *" -->
 DÉPENSES PAR DESTINATION
 
-| Destination Budget initial Compte financier * | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| A - Conservation, activités scientifiques et | 1 280 | 1 236 | 2 055 | 0 | 0 | 1 070 | 830 | 3 585 | 4 165 |
-|  | 1 144 | 812 | 1 595 | 0 | 0 | 1 262 | 393 | 3 218 | 3 132 |
-| mise en valeur du patrimoine |  |  |  |  |  |  |  |  |  |
-| Total | 1 280 | 1 236 | 2 055 | 0 | 0 | 1 070 | 830 | 3 585 | 4 165 |
-|  | 1 144 | 812 | 1 595 | 0 | 0 | 1 262 | 393 | 3 218 | 3 132 |
+| Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| A - Conservation, activités scientifiques et mise en valeur du patrimoine | Budget initial | 1 280 | 1 236 | 2 055 | 0 | 0 | 1 070 | 830 | 3 585 | 4 165 |
+| + | Compte financier * | 1 144 | 812 | 1 595 | 0 | 0 | 1 262 | 393 | 3 218 | 3 132 |
+| Total | Budget initial | 1 280 | 1 236 | 2 055 | 0 | 0 | 1 070 | 830 | 3 585 | 4 165 |
+| + | Compte financier * | 1 144 | 812 | 1 595 | 0 | 0 | 1 262 | 393 | 3 218 | 3 132 |
 
 * Voté
 <!-- /tableau -->
@@ -4071,34 +4070,34 @@ L'activité de contrôle s'est réorganisée en 2019 avec un effort de priorisat
 
 ### 2019 / AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p109-t262 pages=109 -->
+<!-- tableau id=p109-t262 pages=109 lignes="Prévision LFI 2019|Consommation 2019" -->
 2019 / AUTORISATIONS D'ENGAGEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2019 Consommation 2019 | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
-| --- | --- | --- | --- | --- |
-| 01 – Développement de la vie associative 259 260 45 185 142 286 221 40 300 103 |  |  | 45 444 402 | 45 444 402 40 586 323 |
-| 02 – Actions en faveur de la jeunesse et de l'éducation populaire 1 813 661 69 796 666 3 220 953 71 378 315 |  |  | 71 610 327 | 71 610 327 74 599 269 |
-| 04 – Développement du service civique 495 204 729 513 501 572 1 084 477 |  |  | 495 204 729 | 495 204 729 514 586 048 |
-| 06 – Service National Universel |  |  | 0 | 0 |
-|  |  |  |  | 0 |
-| Total des AE prévues en LFI 497 277 650 114 981 808 |  |  | 612 259 458 | 612 259 458 |
-| Total des AE consommées 517 008 745 112 762 894 |  |  |  | 629 771 640 |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
+| --- | --- | --- | --- | --- | --- |
+| 01 – Développement de la vie associative 259 260 45 185 142 286 221 40 300 103 |  |  |  | 45 444 402 | 45 444 402 40 586 323 |
+| 02 – Actions en faveur de la jeunesse et de l'éducation populaire 1 813 661 69 796 666 3 220 953 71 378 315 |  |  |  | 71 610 327 | 71 610 327 74 599 269 |
+| 04 – Développement du service civique 495 204 729 513 501 572 1 084 477 |  |  |  | 495 204 729 | 495 204 729 514 586 048 |
+| 06 – Service National Universel | Prévision LFI 2019 |  |  | 0 | 0 |
+| + | Consommation 2019 |  |  |  | 0 |
+| Total des AE prévues en LFI 497 277 650 114 981 808 |  |  |  | 612 259 458 | 612 259 458 |
+| Total des AE consommées 517 008 745 112 762 894 |  |  |  |  | 629 771 640 |
 <!-- /tableau -->
 
 ### 2019 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p109-t475 pages=109 -->
+<!-- tableau id=p109-t475 pages=109 lignes="Prévision LFI 2019|Consommation 2019" -->
 2019 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2019 Consommation 2019 | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
-| --- | --- | --- | --- | --- |
-| 01 – Développement de la vie associative 259 260 45 185 142 417 040 40 853 357 |  |  | 45 444 402 | 45 444 402 41 270 396 |
-| 02 – Actions en faveur de la jeunesse et de l'éducation populaire 1 813 661 69 796 666 3 293 815 71 401 446 |  |  | 71 610 327 | 71 610 327 74 695 261 |
-| 04 – Développement du service civique 495 204 729 513 989 179 1 084 477 |  |  | 495 204 729 | 495 204 729 515 073 655 |
-| 06 – Service National Universel |  |  | 0 | 0 |
-|  |  |  |  | 0 |
-| Total des CP prévus en LFI 497 277 650 114 981 808 |  |  | 612 259 458 | 612 259 458 |
-| Total des CP consommés 517 700 033 113 339 279 |  |  |  | 631 039 313 |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
+| --- | --- | --- | --- | --- | --- |
+| 01 – Développement de la vie associative 259 260 45 185 142 417 040 40 853 357 |  |  |  | 45 444 402 | 45 444 402 41 270 396 |
+| 02 – Actions en faveur de la jeunesse et de l'éducation populaire 1 813 661 69 796 666 3 293 815 71 401 446 |  |  |  | 71 610 327 | 71 610 327 74 695 261 |
+| 04 – Développement du service civique 495 204 729 513 989 179 1 084 477 |  |  |  | 495 204 729 | 495 204 729 515 073 655 |
+| 06 – Service National Universel | Prévision LFI 2019 |  |  | 0 | 0 |
+| + | Consommation 2019 |  |  |  | 0 |
+| Total des CP prévus en LFI 497 277 650 114 981 808 |  |  |  | 612 259 458 | 612 259 458 |
+| Total des CP consommés 517 700 033 113 339 279 |  |  |  |  | 631 039 313 |
 <!-- /tableau -->
 
 <!-- p. 110 -->
@@ -4735,13 +4734,13 @@ Le ministère a accordé, sur critères sociaux, des aides à la préparation po
 
 ### 04 – Développement du service civique
 
-<!-- tableau id=p128-t615 pages=128 -->
+<!-- tableau id=p128-t615 pages=128 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 04 – Développement du service civique
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 04 – Développement du service civique |  | 505 296 356 | 505 296 356 |  | 505 296 356 | 505 296 356 |
-|  |  | 519 600 051 | 519 600 051 |  | 519 733 530 | 519 733 530 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 04 – Développement du service civique | Prévision LFI y.c. FdC et AdP |  | 505 296 356 | 505 296 356 |  | 505 296 356 | 505 296 356 |
+| + | Réalisation |  | 519 600 051 | 519 600 051 |  | 519 733 530 | 519 733 530 |
 <!-- /tableau -->
 
 Après correction des erreurs d’imputation, l’exécution des crédits de l’action 4 s’élève à 519  626 051 € en AE et à 519 759 530 € en CP (soit +26 000 en AE et CP).
@@ -4791,13 +4790,13 @@ Des éléments complémentaires figurent dans la partie « Opérateurs » du p
 
 ### 06 – Service National Universel
 
-<!-- tableau id=p130-t164 pages=130 -->
+<!-- tableau id=p130-t164 pages=130 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 06 – Service National Universel
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 06 – Service National Universel |  | 29 831 484 | 29 831 484 |  | 29 831 484 | 29 831 484 |
-|  |  | 4 279 972 | 4 279 972 |  | 3 639 028 | 3 639 028 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 06 – Service National Universel | Prévision LFI y.c. FdC et AdP |  | 29 831 484 | 29 831 484 |  | 29 831 484 | 29 831 484 |
+| + | Réalisation |  | 4 279 972 | 4 279 972 |  | 3 639 028 | 3 639 028 |
 <!-- /tableau -->
 
 Après correction des erreurs d’imputation, l’exécution des crédits de l’action 6 s’élève à 4  349 071 € en AE et 3 708 128 en CP (soit +69 099 en AE et CP).

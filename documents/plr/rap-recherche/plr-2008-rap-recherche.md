@@ -5095,13 +5095,13 @@ Tableau de variation 2008/2007
 
 #### DÉPENSES 2008 DE L’OPÉRATEUR PAR DESTINATION
 
-<!-- tableau id=p127-t662 pages=127 unite="(en milliers d’euros)" -->
+<!-- tableau id=p127-t662 pages=127 unite="(en milliers d’euros)" lignes=Prévision|Consommation -->
 Avertissement : Les dépenses 2008 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actif.
 
-| Destination › Prévision › Consommation | Personnel | F | onctionnement | Intervention | Investissement | Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 114 Immobilier | 3 890 |  | 44 602 |  | 161 125 | 209 617 |
-|  | 3 373 |  | 45 111 |  | 141 514 | 189 998 |
+| Destination |  | Personnel | F | onctionnement | Intervention | Investissement | Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 114 Immobilier | Prévision | 3 890 |  | 44 602 |  | 161 125 | 209 617 |
+| + | Consommation | 3 373 |  | 45 111 |  | 141 514 | 189 998 |
 <!-- /tableau -->
 
 <!-- p. 128 -->
@@ -18057,13 +18057,13 @@ NB : les chiffres du compte de résultat relatifs au budget prévisionnel diffè
 
 #### DÉPENSES 2008 DE L’OPÉRATEUR PAR DESTINATION
 
-<!-- tableau id=p511-t183 pages=511 unite="(en milliers d’euros)" -->
+<!-- tableau id=p511-t183 pages=511 unite="(en milliers d’euros)" lignes=Prévision|Consommation -->
 Avertissement : Les dépenses 2008 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actif.
 
-| Destination Prévision Consommation | Personnel | Fonctionnement | Intervention | Investissement | Total |
-| --- | --- | --- | --- | --- | --- |
-|  | 34 600 | 19 600 | 603 800 | 330 400 | 988 400 |
-|  | 31 200 | 25 100 | 619 200 | 306 337 | 981 837 |
+| Destination |  | Personnel | Fonctionnement | Intervention | Investissement | Total |
+| --- | --- | --- | --- | --- | --- | --- |
+|  | Prévision | 34 600 | 19 600 | 603 800 | 330 400 | 988 400 |
+| + | Consommation | 31 200 | 25 100 | 619 200 | 306 337 | 981 837 |
 <!-- /tableau -->
 
 Précisions méthodologiques
@@ -21863,13 +21863,13 @@ Les subventions État ont été inscrites au budget de l'opérateur sans déduct
 
 #### DÉPENSES 2008 DE L’OPÉRATEUR PAR DESTINATION
 
-<!-- tableau id=p624-t183 pages=624 unite="(en milliers d’euros)" -->
+<!-- tableau id=p624-t183 pages=624 unite="(en milliers d’euros)" lignes=Prévision|Consommation -->
 Avertissement : Les dépenses 2008 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actif.
 
-| Destination Prévision Consommation | Personnel | Fonctionnement | Intervention | Investissement | Total |
-| --- | --- | --- | --- | --- | --- |
-| Recherche culturelle et culture scientifique | 51 467 | 49 119 |  | 15 930 | 116 516 |
-|  | 51 413 | 50 085 |  | 10 431 | 111 929 |
+| Destination |  | Personnel | Fonctionnement | Intervention | Investissement | Total |
+| --- | --- | --- | --- | --- | --- | --- |
+| Recherche culturelle et culture scientifique | Prévision | 51 467 | 49 119 |  | 15 930 | 116 516 |
+| + | Consommation | 51 413 | 50 085 |  | 10 431 | 111 929 |
 <!-- /tableau -->
 
 #### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -21968,13 +21968,13 @@ Les charges de fonctionnement intègrent les travaux de sécurité (crédits rev
 
 #### DÉPENSES 2008 DE L’OPÉRATEUR PAR DESTINATION
 
-<!-- tableau id=p626-t570 pages=626 unite="(en milliers d’euros)" -->
+<!-- tableau id=p626-t570 pages=626 unite="(en milliers d’euros)" lignes=Prévision|Consommation -->
 Avertissement : Les dépenses 2008 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actif.
 
-| Destination Prévision Consommation | Personnel | Fonctionnement | Intervention | Investissement | Total |
-| --- | --- | --- | --- | --- | --- |
-| Recherche culturelle et culture scientifique | 10 737 | 10 012 |  | 339 | 21 088 |
-|  | 10 651 | 8 197 |  | 621 | 19 469 |
+| Destination |  | Personnel | Fonctionnement | Intervention | Investissement | Total |
+| --- | --- | --- | --- | --- | --- | --- |
+| Recherche culturelle et culture scientifique | Prévision | 10 737 | 10 012 |  | 339 | 21 088 |
+| + | Consommation | 10 651 | 8 197 |  | 621 | 19 469 |
 <!-- /tableau -->
 
 Précisions méthodologiques

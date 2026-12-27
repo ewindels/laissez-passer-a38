@@ -1813,13 +1813,13 @@ Tableau de financement abrégé (en milliers d’euros)
 
 Avertissement
 
-<!-- tableau id=p056-t602 pages=56 unite="(en milliers d’euros)" -->
+<!-- tableau id=p056-t602 pages=56 unite="(en milliers d’euros)" lignes=Prévision|Consommation -->
 Les dépenses 2013 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
 
-| Destination Prévision Consommation | Personnel | Fonctionnement | Intervention | Investissement | Total |
-| --- | --- | --- | --- | --- | --- |
-|  | 6 644 | 181 545 | 0 | 12 199 | 200 388 |
-|  | 5 905 | 182 401 | 0 | 28 106 | 216 412 |
+| Destination |  | Personnel | Fonctionnement | Intervention | Investissement | Total |
+| --- | --- | --- | --- | --- | --- | --- |
+|  | Prévision | 6 644 | 181 545 | 0 | 12 199 | 200 388 |
+| + | Consommation | 5 905 | 182 401 | 0 | 28 106 | 216 412 |
 <!-- /tableau -->
 
 Les montants prévisionnels sont issus du budget initial de l’opérateur.
@@ -4836,13 +4836,13 @@ Tableau de financement abrégé (en milliers d’euros)
 
 Avertissement
 
-<!-- tableau id=p137-t374 pages=137 unite="(en milliers d’euros)" -->
+<!-- tableau id=p137-t374 pages=137 unite="(en milliers d’euros)" lignes=Prévision|Consommation -->
 Les dépenses 2013 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
 
-| Destination Prévision Consommation | Personnel | Fonctionnement | Intervention | Investissement | Total |
-| --- | --- | --- | --- | --- | --- |
-|  | 13 000 | 3 196 |  | 2 200 | 18 396 |
-|  | 12 213 | 3 068 |  | 1 346 | 16 627 |
+| Destination |  | Personnel | Fonctionnement | Intervention | Investissement | Total |
+| --- | --- | --- | --- | --- | --- | --- |
+|  | Prévision | 13 000 | 3 196 |  | 2 200 | 18 396 |
+| + | Consommation | 12 213 | 3 068 |  | 1 346 | 16 627 |
 <!-- /tableau -->
 
 ### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR

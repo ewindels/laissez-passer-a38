@@ -2000,13 +2000,13 @@ Les 170 000 € en AE =CP affichés comme transferts aux collectivités territ
 
 #### ACTION 04 – Dotations Outre-Mer
 
-<!-- tableau id=p063-t531 pages=63 -->
+<!-- tableau id=p063-t531 pages=63 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 04 – Dotations Outre-Mer
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 04 – Dotations Outre-Mer |  | 144 517 179 | 144 517 179 |  | 144 517 179 | 144 517 179 |
-|  |  | 143 417 710 | 143 417 710 |  | 143 417 710 | 143 417 710 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 04 – Dotations Outre-Mer | Prévision LFI y.c. FdC et AdP |  | 144 517 179 | 144 517 179 |  | 144 517 179 | 144 517 179 |
+| + | Réalisation |  | 143 417 710 | 143 417 710 |  | 143 417 710 | 143 417 710 |
 <!-- /tableau -->
 
 144 517 179 € en AE = CP ont été inscrits en LFI 2021 sur l’action n°04 du programme 122 « dotations outre-mer ». Ces crédits ont été consommés à hauteur 143 417 710€ en AE=CP, soit quasiment l’intégralité des crédits ouverts.

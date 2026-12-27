@@ -1275,13 +1275,13 @@ En 2024, les sommes suivantes ont été versées :
 
 #### ACTION 12 – Santé des populations
 
-<!-- tableau id=p043-t167 pages=43 -->
+<!-- tableau id=p043-t167 pages=43 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 12 – Santé des populations
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 12 – Santé des populations |  | 1 010 000 | 1 010 000 |  | 1 010 000 | 1 010 000 |
-|  |  | 1 197 482 | 1 197 482 |  | 1 262 482 | 1 262 482 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 12 – Santé des populations | Prévision LFI y.c. FdC et AdP |  | 1 010 000 | 1 010 000 |  | 1 010 000 | 1 010 000 |
+| + | Réalisation |  | 1 197 482 | 1 197 482 |  | 1 262 482 | 1 262 482 |
 <!-- /tableau -->
 
 Corriger les inégalités et garantir pour tous les meilleures chances face à la maladie sont des enjeux essentiels pour la politique de santé publique qui vise à apporter au grand public et particulièrement aux plus fragiles l’information et l’éducation en santé dont ils ont besoin.
@@ -1582,13 +1582,13 @@ Pour 2024, la SCSP versée à l’Anses est augmentée de 2 M€ par rapport à 
 
 #### ACTION 16 – Veille et sécurité sanitaire
 
-<!-- tableau id=p051-t598 pages=51 -->
+<!-- tableau id=p051-t598 pages=51 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 16 – Veille et sécurité sanitaire
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 16 – Veille et sécurité sanitaire |  | 57 010 000 | 57 010 000 |  | 57 010 000 | 57 010 000 |
-|  |  | 226 597 272 | 226 597 272 |  | 178 184 034 | 178 184 034 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 16 – Veille et sécurité sanitaire | Prévision LFI y.c. FdC et AdP |  | 57 010 000 | 57 010 000 |  | 57 010 000 | 57 010 000 |
+| + | Réalisation |  | 226 597 272 | 226 597 272 |  | 178 184 034 | 178 184 034 |
 <!-- /tableau -->
 
 Les crédits alloués à l’action 16 « Veille et sécurité sanitaire » permettent de poursuivre quatre objectifs principaux, à savoir l’organisation de la veille et des vigilances sanitaires, l’élaboration et la mise en application d’actions de prévention des risques infectieux émergents, la conduite d’une politique de préparation des crises sanitaires et, enfin, lors de situations sanitaires exceptionnelles, la gestion des alertes et des crises sanitaires. Une attention particulière est également apportée à la montée en puissance du nouveau service « centre de crises sanitaires » qui nécessite un investissement sur la formation et la spécialisation des agents, ainsi qu’à la démarche qualité du Centre opérationnel de réception et de régulation des urgences sanitaires et sociales (CORRUSS).
@@ -1753,13 +1753,13 @@ Antibio’Malin / Mission nationale PRIMO – CRAtb Normandie via le CHU de Caen
 
 #### ACTION 18 – Projets régionaux de santé
 
-<!-- tableau id=p056-t580 pages=56 -->
+<!-- tableau id=p056-t580 pages=56 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 18 – Projets régionaux de santé
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 18 – Projets régionaux de santé |  |  | 0 |  |  | 0 |
-|  |  | -608 | -608 |  |  | 0 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 18 – Projets régionaux de santé | Prévision LFI y.c. FdC et AdP |  |  | 0 |  |  | 0 |
+| + | Réalisation |  | -608 | -608 |  |  | 0 |
 <!-- /tableau -->
 
 <!-- p. 57 -->
@@ -1791,13 +1791,13 @@ CONTRIBUTION AU PLAN DE RELANCE
 
 #### ACTION 19 – Modernisation de l'offre de soins
 
-<!-- tableau id=p057-t522 pages=57 -->
+<!-- tableau id=p057-t522 pages=57 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 19 – Modernisation de l'offre de soins
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 19 – Modernisation de l'offre de soins | 1 300 000 | 55 651 565 | 56 951 565 | 1 300 000 | 56 951 565 | 58 251 565 |
-|  | 1 176 500 | 62 637 132 | 63 813 632 | 1 176 500 | 65 575 499 | 66 751 999 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 19 – Modernisation de l'offre de soins | Prévision LFI y.c. FdC et AdP | 1 300 000 | 55 651 565 | 56 951 565 | 1 300 000 | 56 951 565 | 58 251 565 |
+| + | Réalisation | 1 176 500 | 62 637 132 | 63 813 632 | 1 176 500 | 65 575 499 | 66 751 999 |
 <!-- /tableau -->
 
 La présente action concourt à l’adéquation de l’offre de soins aux besoins de la population à travers la recherche d’une plus grande efficience et d’un processus d’amélioration de la qualité des prestations proposées. Pour ce faire, l’État doit veiller à ce que l’offre de soins soit accessible et dispensée dans des conditions optimales.
@@ -2714,13 +2714,13 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 *
 
 #### ACTION 02 – Aide médicale de l'Etat
 
-<!-- tableau id=p083-t208 pages=83 -->
+<!-- tableau id=p083-t208 pages=83 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 02 – Aide médicale de l'Etat
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 02 – Aide médicale de l'Etat |  | 1 208 300 000 | 1 208 300 000 |  | 1 208 300 000 | 1 208 300 000 |
-|  |  | 1 159 180 000 | 1 159 180 000 |  | 1 159 180 000 | 1 159 180 000 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 02 – Aide médicale de l'Etat | Prévision LFI y.c. FdC et AdP |  | 1 208 300 000 | 1 208 300 000 |  | 1 208 300 000 | 1 208 300 000 |
+| + | Réalisation |  | 1 159 180 000 | 1 159 180 000 |  | 1 159 180 000 | 1 159 180 000 |
 <!-- /tableau -->
 
 ##### 1°) L’AME de droit commun :
@@ -3294,13 +3294,13 @@ CONTRIBUTION AU PLAN DE RELANCE
 
 #### ACTION 02 – Ségur investissement du PNRR
 
-<!-- tableau id=p101-t167 pages=101 -->
+<!-- tableau id=p101-t167 pages=101 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 02 – Ségur investissement du PNRR
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 02 – Ségur investissement du PNRR |  | 906 900 000 | 906 900 000 |  | 906 900 000 | 906 900 000 |
-|  |  | 906 900 000 | 906 900 000 |  | 906 900 000 | 906 900 000 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 02 – Ségur investissement du PNRR | Prévision LFI y.c. FdC et AdP |  | 906 900 000 | 906 900 000 |  | 906 900 000 | 906 900 000 |
+| + | Réalisation |  | 906 900 000 | 906 900 000 |  | 906 900 000 | 906 900 000 |
 <!-- /tableau -->
 
 Le montant de la dotation pour 2024 au titre du reversement des recettes de la Facilité pour la reprise et la résilience (FRR) de l’Union européenne dédiées au volet investissement du Ségur de la Santé s’élève à 906,9 M€.

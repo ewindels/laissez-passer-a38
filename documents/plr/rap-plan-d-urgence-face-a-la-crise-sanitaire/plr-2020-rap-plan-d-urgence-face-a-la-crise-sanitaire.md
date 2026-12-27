@@ -470,34 +470,34 @@ Point d'attention  : les entreprises ayant jusqu'à un an après leur fin de pé
 
 ### 2020 / AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p019-t262 pages=19 -->
+<!-- tableau id=p019-t262 pages=19 lignes="Prévision LFI 2020|Consommation 2020" -->
 2020 / AUTORISATIONS D'ENGAGEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2020 Consommation 2020 | Titre 6 Dépenses d’intervention | Total | Total y.c. FdC et AdP prévus en LFI |
-| --- | --- | --- | --- |
-| 01 – Favoriser le recours à l'activité partielle pour prévenir les licenciements |  | 0 | 0 |
-|  | 17 806 210 861 | 17 806 210 861 |  |
-| Total des AE prévues en LFI | 0 | 0 | 0 |
-| Ouvertures / annulations par FdC et AdP |  |  |  |
-| Ouvertures / annulations hors FdC et AdP | \+22 633 000 000 | \+22 633 000 000 |  |
-| Total des AE ouvertes | 22 633 000 000 | 22 633 000 000 |  |
-| Total des AE consommées | 17 806 210 861 | 17 806 210 861 |  |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 6 Dépenses d’intervention | Total | Total y.c. FdC et AdP prévus en LFI |
+| --- | --- | --- | --- | --- |
+| 01 – Favoriser le recours à l'activité partielle pour prévenir les licenciements | Prévision LFI 2020 |  | 0 | 0 |
+| + | Consommation 2020 | 17 806 210 861 | 17 806 210 861 |  |
+| Total des AE prévues en LFI |  | 0 | 0 | 0 |
+| Ouvertures / annulations par FdC et AdP |  |  |  |  |
+| Ouvertures / annulations hors FdC et AdP |  | \+22 633 000 000 | \+22 633 000 000 |  |
+| Total des AE ouvertes |  | 22 633 000 000 | 22 633 000 000 |  |
+| Total des AE consommées |  | 17 806 210 861 | 17 806 210 861 |  |
 <!-- /tableau -->
 
 ### 2020 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p019-t451 pages=19 -->
+<!-- tableau id=p019-t451 pages=19 lignes="Prévision LFI 2020|Consommation 2020" -->
 2020 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2020 Consommation 2020 | Titre 6 Dépenses d’intervention | Total | Total y.c. FdC et AdP prévus en LFI |
-| --- | --- | --- | --- |
-| 01 – Favoriser le recours à l'activité partielle pour prévenir les licenciements |  | 0 | 0 |
-|  | 17 806 210 861 | 17 806 210 861 |  |
-| Total des CP prévus en LFI | 0 | 0 | 0 |
-| Ouvertures / annulations par FdC et AdP |  |  |  |
-| Ouvertures / annulations hors FdC et AdP | \+22 633 000 000 | \+22 633 000 000 |  |
-| Total des CP ouverts | 22 633 000 000 | 22 633 000 000 |  |
-| Total des CP consommés | 17 806 210 861 | 17 806 210 861 |  |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 6 Dépenses d’intervention | Total | Total y.c. FdC et AdP prévus en LFI |
+| --- | --- | --- | --- | --- |
+| 01 – Favoriser le recours à l'activité partielle pour prévenir les licenciements | Prévision LFI 2020 |  | 0 | 0 |
+| + | Consommation 2020 | 17 806 210 861 | 17 806 210 861 |  |
+| Total des CP prévus en LFI |  | 0 | 0 | 0 |
+| Ouvertures / annulations par FdC et AdP |  |  |  |  |
+| Ouvertures / annulations hors FdC et AdP |  | \+22 633 000 000 | \+22 633 000 000 |  |
+| Total des CP ouverts |  | 22 633 000 000 | 22 633 000 000 |  |
+| Total des CP consommés |  | 17 806 210 861 | 17 806 210 861 |  |
 <!-- /tableau -->
 
 <!-- p. 20 -->
@@ -507,28 +507,28 @@ Point d'attention  : les entreprises ayant jusqu'à un an après leur fin de pé
 
 ### 2019 / AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p020-t263 pages=20 -->
+<!-- tableau id=p020-t263 pages=20 lignes="Prévision LFI 2019|Consommation 2019" -->
 2019 / AUTORISATIONS D'ENGAGEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2019 Consommation 2019 | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
-| --- | --- | --- |
-| 01 – Favoriser le recours à l'activité partielle pour prévenir les licenciements | 0 | 0 |
-|  |  | 0 |
-| Total des AE prévues en LFI | 0 | 0 |
-| Total des AE consommées |  | 0 |
+| Numéro et intitulé de l'action ou de la sous-action |  | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
+| --- | --- | --- | --- |
+| 01 – Favoriser le recours à l'activité partielle pour prévenir les licenciements | Prévision LFI 2019 | 0 | 0 |
+| + | Consommation 2019 |  | 0 |
+| Total des AE prévues en LFI |  | 0 | 0 |
+| Total des AE consommées |  |  | 0 |
 <!-- /tableau -->
 
 ### 2019 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p020-t411 pages=20 -->
+<!-- tableau id=p020-t411 pages=20 lignes="Prévision LFI 2019|Consommation 2019" -->
 2019 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2019 Consommation 2019 | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
-| --- | --- | --- |
-| 01 – Favoriser le recours à l'activité partielle pour prévenir les licenciements | 0 | 0 |
-|  |  | 0 |
-| Total des CP prévus en LFI | 0 | 0 |
-| Total des CP consommés |  | 0 |
+| Numéro et intitulé de l'action ou de la sous-action |  | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
+| --- | --- | --- | --- |
+| 01 – Favoriser le recours à l'activité partielle pour prévenir les licenciements | Prévision LFI 2019 | 0 | 0 |
+| + | Consommation 2019 |  | 0 |
+| Total des CP prévus en LFI |  | 0 | 0 |
+| Total des CP consommés |  |  | 0 |
 <!-- /tableau -->
 
 ### PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -1021,34 +1021,34 @@ Au 31 décembre 2020, il est compté 6 307 242 demandes payées pour 1 897 2
 
 ### 2020 / AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p036-t262 pages=36 -->
+<!-- tableau id=p036-t262 pages=36 lignes="Prévision LFI 2020|Consommation 2020" -->
 2020 / AUTORISATIONS D'ENGAGEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2020 Consommation 2020 | Titre 6 Dépenses d’intervention | Total | Total y.c. FdC et AdP prévus en LFI |
-| --- | --- | --- | --- |
-| 01 – Soutenir les entreprises éligibles au fonds de solidarité |  | 0 | 0 |
-|  | 11 809 872 342 | 11 809 872 342 |  |
-| Total des AE prévues en LFI | 0 | 0 | 0 |
-| Ouvertures / annulations par FdC et AdP | \+877 576 034 | \+877 576 034 |  |
-| Ouvertures / annulations hors FdC et AdP | \+18 860 000 000 | \+18 860 000 000 |  |
-| Total des AE ouvertes | 19 737 576 034 | 19 737 576 034 |  |
-| Total des AE consommées | 11 809 872 342 | 11 809 872 342 |  |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 6 Dépenses d’intervention | Total | Total y.c. FdC et AdP prévus en LFI |
+| --- | --- | --- | --- | --- |
+| 01 – Soutenir les entreprises éligibles au fonds de solidarité | Prévision LFI 2020 |  | 0 | 0 |
+| + | Consommation 2020 | 11 809 872 342 | 11 809 872 342 |  |
+| Total des AE prévues en LFI |  | 0 | 0 | 0 |
+| Ouvertures / annulations par FdC et AdP |  | \+877 576 034 | \+877 576 034 |  |
+| Ouvertures / annulations hors FdC et AdP |  | \+18 860 000 000 | \+18 860 000 000 |  |
+| Total des AE ouvertes |  | 19 737 576 034 | 19 737 576 034 |  |
+| Total des AE consommées |  | 11 809 872 342 | 11 809 872 342 |  |
 <!-- /tableau -->
 
 ### 2020 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p036-t451 pages=36 -->
+<!-- tableau id=p036-t451 pages=36 lignes="Prévision LFI 2020|Consommation 2020" -->
 2020 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2020 Consommation 2020 | Titre 6 Dépenses d’intervention | Total | Total y.c. FdC et AdP prévus en LFI |
-| --- | --- | --- | --- |
-| 01 – Soutenir les entreprises éligibles au fonds de solidarité |  | 0 | 0 |
-|  | 11 809 292 717 | 11 809 292 717 |  |
-| Total des CP prévus en LFI | 0 | 0 | 0 |
-| Ouvertures / annulations par FdC et AdP | \+877 576 034 | \+877 576 034 |  |
-| Ouvertures / annulations hors FdC et AdP | \+18 860 000 000 | \+18 860 000 000 |  |
-| Total des CP ouverts | 19 737 576 034 | 19 737 576 034 |  |
-| Total des CP consommés | 11 809 292 717 | 11 809 292 717 |  |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 6 Dépenses d’intervention | Total | Total y.c. FdC et AdP prévus en LFI |
+| --- | --- | --- | --- | --- |
+| 01 – Soutenir les entreprises éligibles au fonds de solidarité | Prévision LFI 2020 |  | 0 | 0 |
+| + | Consommation 2020 | 11 809 292 717 | 11 809 292 717 |  |
+| Total des CP prévus en LFI |  | 0 | 0 | 0 |
+| Ouvertures / annulations par FdC et AdP |  | \+877 576 034 | \+877 576 034 |  |
+| Ouvertures / annulations hors FdC et AdP |  | \+18 860 000 000 | \+18 860 000 000 |  |
+| Total des CP ouverts |  | 19 737 576 034 | 19 737 576 034 |  |
+| Total des CP consommés |  | 11 809 292 717 | 11 809 292 717 |  |
 <!-- /tableau -->
 
 <!-- p. 37 -->
@@ -1058,28 +1058,28 @@ Au 31 décembre 2020, il est compté 6 307 242 demandes payées pour 1 897 2
 
 ### 2019 / AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p037-t263 pages=37 -->
+<!-- tableau id=p037-t263 pages=37 lignes="Prévision LFI 2019|Consommation 2019" -->
 2019 / AUTORISATIONS D'ENGAGEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2019 Consommation 2019 | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
-| --- | --- | --- |
-| 01 – Soutenir les entreprises éligibles au fonds de solidarité | 0 | 0 |
-|  |  | 0 |
-| Total des AE prévues en LFI | 0 | 0 |
-| Total des AE consommées |  | 0 |
+| Numéro et intitulé de l'action ou de la sous-action |  | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
+| --- | --- | --- | --- |
+| 01 – Soutenir les entreprises éligibles au fonds de solidarité | Prévision LFI 2019 | 0 | 0 |
+| + | Consommation 2019 |  | 0 |
+| Total des AE prévues en LFI |  | 0 | 0 |
+| Total des AE consommées |  |  | 0 |
 <!-- /tableau -->
 
 ### 2019 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p037-t411 pages=37 -->
+<!-- tableau id=p037-t411 pages=37 lignes="Prévision LFI 2019|Consommation 2019" -->
 2019 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2019 Consommation 2019 | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
-| --- | --- | --- |
-| 01 – Soutenir les entreprises éligibles au fonds de solidarité | 0 | 0 |
-|  |  | 0 |
-| Total des CP prévus en LFI | 0 | 0 |
-| Total des CP consommés |  | 0 |
+| Numéro et intitulé de l'action ou de la sous-action |  | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
+| --- | --- | --- | --- |
+| 01 – Soutenir les entreprises éligibles au fonds de solidarité | Prévision LFI 2019 | 0 | 0 |
+| + | Consommation 2019 |  | 0 |
+| Total des CP prévus en LFI |  | 0 | 0 |
+| Total des CP consommés |  |  | 0 |
 <!-- /tableau -->
 
 ### PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -2107,34 +2107,34 @@ Entre février et septembre 2020 (données arrêtées suite aux remontées des D
 
 ### 2020 / AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p069-t262 pages=69 -->
+<!-- tableau id=p069-t262 pages=69 lignes="Prévision LFI 2020|Consommation 2020" -->
 2020 / AUTORISATIONS D'ENGAGEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2020 Consommation 2020 | Titre 6 Dépenses d’intervention | Total | Total y.c. FdC et AdP prévus en LFI |
-| --- | --- | --- | --- |
-| 01 – Soutenir les entreprises dans leur reprise d'activité |  | 0 | 0 |
-|  | 3 900 000 000 | 3 900 000 000 |  |
-| Total des AE prévues en LFI | 0 | 0 | 0 |
-| Ouvertures / annulations par FdC et AdP |  |  |  |
-| Ouvertures / annulations hors FdC et AdP | \+8 200 000 000 | \+8 200 000 000 |  |
-| Total des AE ouvertes | 8 200 000 000 | 8 200 000 000 |  |
-| Total des AE consommées | 3 900 000 000 | 3 900 000 000 |  |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 6 Dépenses d’intervention | Total | Total y.c. FdC et AdP prévus en LFI |
+| --- | --- | --- | --- | --- |
+| 01 – Soutenir les entreprises dans leur reprise d'activité | Prévision LFI 2020 |  | 0 | 0 |
+| + | Consommation 2020 | 3 900 000 000 | 3 900 000 000 |  |
+| Total des AE prévues en LFI |  | 0 | 0 | 0 |
+| Ouvertures / annulations par FdC et AdP |  |  |  |  |
+| Ouvertures / annulations hors FdC et AdP |  | \+8 200 000 000 | \+8 200 000 000 |  |
+| Total des AE ouvertes |  | 8 200 000 000 | 8 200 000 000 |  |
+| Total des AE consommées |  | 3 900 000 000 | 3 900 000 000 |  |
 <!-- /tableau -->
 
 ### 2020 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p069-t451 pages=69 -->
+<!-- tableau id=p069-t451 pages=69 lignes="Prévision LFI 2020|Consommation 2020" -->
 2020 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2020 Consommation 2020 | Titre 6 Dépenses d’intervention | Total | Total y.c. FdC et AdP prévus en LFI |
-| --- | --- | --- | --- |
-| 01 – Soutenir les entreprises dans leur reprise d'activité |  | 0 | 0 |
-|  | 3 900 000 000 | 3 900 000 000 |  |
-| Total des CP prévus en LFI | 0 | 0 | 0 |
-| Ouvertures / annulations par FdC et AdP |  |  |  |
-| Ouvertures / annulations hors FdC et AdP | \+8 200 000 000 | \+8 200 000 000 |  |
-| Total des CP ouverts | 8 200 000 000 | 8 200 000 000 |  |
-| Total des CP consommés | 3 900 000 000 | 3 900 000 000 |  |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 6 Dépenses d’intervention | Total | Total y.c. FdC et AdP prévus en LFI |
+| --- | --- | --- | --- | --- |
+| 01 – Soutenir les entreprises dans leur reprise d'activité | Prévision LFI 2020 |  | 0 | 0 |
+| + | Consommation 2020 | 3 900 000 000 | 3 900 000 000 |  |
+| Total des CP prévus en LFI |  | 0 | 0 | 0 |
+| Ouvertures / annulations par FdC et AdP |  |  |  |  |
+| Ouvertures / annulations hors FdC et AdP |  | \+8 200 000 000 | \+8 200 000 000 |  |
+| Total des CP ouverts |  | 8 200 000 000 | 8 200 000 000 |  |
+| Total des CP consommés |  | 3 900 000 000 | 3 900 000 000 |  |
 <!-- /tableau -->
 
 <!-- p. 70 -->
@@ -2144,28 +2144,28 @@ Entre février et septembre 2020 (données arrêtées suite aux remontées des D
 
 ### 2019 / AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p070-t263 pages=70 -->
+<!-- tableau id=p070-t263 pages=70 lignes="Prévision LFI 2019|Consommation 2019" -->
 2019 / AUTORISATIONS D'ENGAGEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2019 Consommation 2019 | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
-| --- | --- | --- |
-| 01 – Soutenir les entreprises dans leur reprise d'activité | 0 | 0 |
-|  |  | 0 |
-| Total des AE prévues en LFI | 0 | 0 |
-| Total des AE consommées |  | 0 |
+| Numéro et intitulé de l'action ou de la sous-action |  | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
+| --- | --- | --- | --- |
+| 01 – Soutenir les entreprises dans leur reprise d'activité | Prévision LFI 2019 | 0 | 0 |
+| + | Consommation 2019 |  | 0 |
+| Total des AE prévues en LFI |  | 0 | 0 |
+| Total des AE consommées |  |  | 0 |
 <!-- /tableau -->
 
 ### 2019 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p070-t411 pages=70 -->
+<!-- tableau id=p070-t411 pages=70 lignes="Prévision LFI 2019|Consommation 2019" -->
 2019 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2019 Consommation 2019 | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
-| --- | --- | --- |
-| 01 – Soutenir les entreprises dans leur reprise d'activité | 0 | 0 |
-|  |  | 0 |
-| Total des CP prévus en LFI | 0 | 0 |
-| Total des CP consommés |  | 0 |
+| Numéro et intitulé de l'action ou de la sous-action |  | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
+| --- | --- | --- | --- |
+| 01 – Soutenir les entreprises dans leur reprise d'activité | Prévision LFI 2019 | 0 | 0 |
+| + | Consommation 2019 |  | 0 |
+| Total des CP prévus en LFI |  | 0 | 0 |
+| Total des CP consommés |  |  | 0 |
 <!-- /tableau -->
 
 ### PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS

@@ -6472,15 +6472,15 @@ AUTORISATIONS BUDGÉTAIRES
 
 ### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p157-t141 pages=157 unite="(en milliers d'euros)" -->
+<!-- tableau id=p157-t141 pages=157 unite="(en milliers d'euros)" lignes="Budget initial|Compte financier *" -->
 DÉPENSES PAR DESTINATION
 
-| Destination Budget initial Compte financier * | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 114 - Immobilier | 5 977 | 2 948 | 2 926 | 0 | 0 | 75 | 75 | 9 000 | 8 978 |
-|  | 5 561 | 2 453 | 2 408 | 0 | 0 | 33 | 37 | 8 048 | 8 007 |
-| Total | 5 977 | 2 948 | 2 926 | 0 | 0 | 75 | 75 | 9 000 | 8 978 |
-|  | 5 561 | 2 453 | 2 408 | 0 | 0 | 33 | 37 | 8 048 | 8 007 |
+| Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 114 - Immobilier | Budget initial | 5 977 | 2 948 | 2 926 | 0 | 0 | 75 | 75 | 9 000 | 8 978 |
+| + | Compte financier * | 5 561 | 2 453 | 2 408 | 0 | 0 | 33 | 37 | 8 048 | 8 007 |
+| Total | Budget initial | 5 977 | 2 948 | 2 926 | 0 | 0 | 75 | 75 | 9 000 | 8 978 |
+| + | Compte financier * | 5 561 | 2 453 | 2 408 | 0 | 0 | 33 | 37 | 8 048 | 8 007 |
 
 * Voté
 <!-- /tableau -->
@@ -24571,15 +24571,15 @@ Les données ne sont pas encore disponibles, dû au retard de production des com
 
 ### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p594-t141 pages=594 unite="(en milliers d'euros)" -->
+<!-- tableau id=p594-t141 pages=594 unite="(en milliers d'euros)" lignes="Budget initial|Compte financier *" -->
 DÉPENSES PAR DESTINATION
 
-| Destination Budget initial Compte financier * | Personnel | Fonctionnement | Intervention | Investissement | Total |
-| --- | --- | --- | --- | --- | --- |
-| TOTAL | 3 959 | 2 644 | 2 981 | 100 | 9 684 |
-|  | 0 | 0 | 0 | 0 | 0 |
-| Total | 3 959 | 2 644 | 2 981 | 100 | 9 684 |
-|  | 0 | 0 | 0 | 0 | 0 |
+| Destination |  | Personnel | Fonctionnement | Intervention | Investissement | Total |
+| --- | --- | --- | --- | --- | --- | --- |
+| TOTAL | Budget initial | 3 959 | 2 644 | 2 981 | 100 | 9 684 |
+| + | Compte financier * | 0 | 0 | 0 | 0 | 0 |
+| Total | Budget initial | 3 959 | 2 644 | 2 981 | 100 | 9 684 |
+| + | Compte financier * | 0 | 0 | 0 | 0 | 0 |
 
 * Étape du processus de validation du compte financier non indiquée
 <!-- /tableau -->

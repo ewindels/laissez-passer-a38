@@ -3361,13 +3361,13 @@ Le résultat obtenu en 2011 par l’ENSIETA est conforme à celui prévu au budg
 
 ### DÉPENSES 2011 DE L’OPÉRATEUR PAR DESTINATION
 
-<!-- tableau id=p085-t383 pages=85 unite="(en milliers d’euros)" -->
+<!-- tableau id=p085-t383 pages=85 unite="(en milliers d’euros)" lignes=Prévision|Consommation -->
 Avertissement : Les dépenses 2011 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
 
-| Destination Prévision Consommation | Personnel | Fonctionnement | Intervention | Investissement | Total |
-| --- | --- | --- | --- | --- | --- |
-| Action n°4 | 11 568 | 5 065 |  | 2 440 | 19 073 |
-|  | 11 564 | 5 304 |  | 4 940 | 21 808 |
+| Destination |  | Personnel | Fonctionnement | Intervention | Investissement | Total |
+| --- | --- | --- | --- | --- | --- | --- |
+| Action n°4 | Prévision | 11 568 | 5 065 |  | 2 440 | 19 073 |
+| + | Consommation | 11 564 | 5 304 |  | 4 940 | 21 808 |
 <!-- /tableau -->
 
 ### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -3447,13 +3447,13 @@ Pour information, les charges de personnel ont augmenté de 4,3 % entre 2010 et 
 
 ### DÉPENSES 2011 DE L’OPÉRATEUR PAR DESTINATION
 
-<!-- tableau id=p087-t255 pages=87 unite="(en milliers d’euros)" -->
+<!-- tableau id=p087-t255 pages=87 unite="(en milliers d’euros)" lignes=Prévision|Consommation -->
 Avertissement : Les dépenses 2011 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
 
-| Destination Prévision Consommation | Personnel | Fonctionnement | Intervention | Investissement | Total |
-| --- | --- | --- | --- | --- | --- |
-| Action n°4 | 13 684 | 5 919 |  | 3 513 | 23 116 |
-|  | 13 179 | 5 154 |  | 4 015 | 22 348 |
+| Destination |  | Personnel | Fonctionnement | Intervention | Investissement | Total |
+| --- | --- | --- | --- | --- | --- | --- |
+| Action n°4 | Prévision | 13 684 | 5 919 |  | 3 513 | 23 116 |
+| + | Consommation | 13 179 | 5 154 |  | 4 015 | 22 348 |
 <!-- /tableau -->
 
 ### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -3726,13 +3726,13 @@ Les dépenses d’investissement sont constituées en 2011 de travaux divers de 
 
 ### DÉPENSES 2011 DE L’OPÉRATEUR PAR DESTINATION
 
-<!-- tableau id=p093-t242 pages=93 unite="(en milliers d’euros)" -->
+<!-- tableau id=p093-t242 pages=93 unite="(en milliers d’euros)" lignes=Prévision|Consommation -->
 Avertissement : Les dépenses 2011 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
 
-| Destination Prévision Consommation | Personnel | Fonctionnement | Intervention | Investissement | Total |
-| --- | --- | --- | --- | --- | --- |
-| Action n°4 | 61 772 | 23 590 |  | 7 830 | 93 192 |
-|  | 61 694 | 22 274 |  | 8 857 | 92 825 |
+| Destination |  | Personnel | Fonctionnement | Intervention | Investissement | Total |
+| --- | --- | --- | --- | --- | --- | --- |
+| Action n°4 | Prévision | 61 772 | 23 590 |  | 7 830 | 93 192 |
+| + | Consommation | 61 694 | 22 274 |  | 8 857 | 92 825 |
 <!-- /tableau -->
 
 ### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR

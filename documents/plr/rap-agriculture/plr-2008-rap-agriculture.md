@@ -2280,13 +2280,13 @@ Les données figurant dans les colonnes "Budget prévisionnel" sont issues de la
 
 ### DÉPENSES 2008 DE L’OPÉRATEUR PAR DESTINATION
 
-<!-- tableau id=p074-t246 pages=74 unite="(en milliers d’euros)" -->
+<!-- tableau id=p074-t246 pages=74 unite="(en milliers d’euros)" lignes=Prévision|Consommation -->
 Avertissement : Les dépenses 2008 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actif.
 
-| Destination Prévision Consommation | Personnel | Fonctionnement | Intervention | Investissement | Total |
-| --- | --- | --- | --- | --- | --- |
-| Action n° 2 " Politique du cheval " | 43 010 | 23 762 | 11 863 | 15 678 | 94 313 |
-|  | 42 969 | 21 745 | 10 398 | 6 331 | 81 443 |
+| Destination |  | Personnel | Fonctionnement | Intervention | Investissement | Total |
+| --- | --- | --- | --- | --- | --- | --- |
+| Action n° 2 " Politique du cheval " | Prévision | 43 010 | 23 762 | 11 863 | 15 678 | 94 313 |
+| + | Consommation | 42 969 | 21 745 | 10 398 | 6 331 | 81 443 |
 <!-- /tableau -->
 
 ### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -7311,13 +7311,13 @@ Tableau de financement abrégé (en milliers d’euros)
 
 ### DÉPENSES 2008 DE L’OPÉRATEUR PAR DESTINATION
 
-<!-- tableau id=p232-t717 pages=232 unite="(en milliers d’euros)" -->
+<!-- tableau id=p232-t717 pages=232 unite="(en milliers d’euros)" lignes=Prévision|Consommation -->
 Avertissement : Les dépenses 2008 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actif.
 
-| Destination Prévision Consommation | Personnel | Fonctionnement | Intervention | Investissement | Total |
-| --- | --- | --- | --- | --- | --- |
-|  | 330 | 1 500 |  |  | 1 830 |
-|  | 347 | 1 553 |  |  | 1 900 |
+| Destination |  | Personnel | Fonctionnement | Intervention | Investissement | Total |
+| --- | --- | --- | --- | --- | --- | --- |
+|  | Prévision | 330 | 1 500 |  |  | 1 830 |
+| + | Consommation | 347 | 1 553 |  |  | 1 900 |
 <!-- /tableau -->
 
 <!-- p. 233 -->

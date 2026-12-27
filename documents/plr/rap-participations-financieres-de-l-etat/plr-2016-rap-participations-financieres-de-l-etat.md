@@ -128,15 +128,15 @@ Le Commissaire aux participations de l’État, directeur général du service �
 
 ### ÉQUILIBRE DU COMPTE
 
-<!-- tableau id=p009-t243 pages=9 -->
-| Programme Prévision LFI Exécution | Recettes | Autorisations d’engagement | Crédits de paiement | Solde |
-| --- | --- | --- | --- | --- |
-| Opérations en capital intéressant les participations financières de l'État |  | 2 679 000 000 | 2 679 000 000 |  |
-|  |  | 4 004 886 347 | 4 004 886 347 |  |
-| Désendettement de l'État et d'établissements publics de l'État |  | 2 000 000 000 | 2 000 000 000 |  |
-| Total | 5 000 000 000 | 4 679 000 000 | 4 679 000 000 | \+321 000 000 |
-|  | 5 280 647 304 | 4 004 886 347 | 4 004 886 347 | \+1 275 760 957 |
-| Solde cumulé du compte depuis sa création |  |  |  | \+3 675 104 275 |
+<!-- tableau id=p009-t243 pages=9 lignes="Prévision LFI|Exécution" -->
+| Programme |  | Recettes | Autorisations d’engagement | Crédits de paiement | Solde |
+| --- | --- | --- | --- | --- | --- |
+| Opérations en capital intéressant les participations financières de l'État | Prévision LFI |  | 2 679 000 000 | 2 679 000 000 |  |
+| + | Exécution |  | 4 004 886 347 | 4 004 886 347 |  |
+| Désendettement de l'État et d'établissements publics de l'État |  |  | 2 000 000 000 | 2 000 000 000 |  |
+| Total | Prévision LFI | 5 000 000 000 | 4 679 000 000 | 4 679 000 000 | \+321 000 000 |
+| + | Exécution | 5 280 647 304 | 4 004 886 347 | 4 004 886 347 | \+1 275 760 957 |
+| Solde cumulé du compte depuis sa création |  |  |  |  | \+3 675 104 275 |
 <!-- /tableau -->
 
 (+ : excédent ;   - : charge)

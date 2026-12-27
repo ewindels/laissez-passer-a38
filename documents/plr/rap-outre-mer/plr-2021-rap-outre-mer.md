@@ -1411,13 +1411,13 @@ En 2021, le travail d’apurement, notamment sur certaines opérations des dispo
 
 #### ACTION 01 – Soutien aux entreprises
 
-<!-- tableau id=p042-t213 pages=42 -->
+<!-- tableau id=p042-t213 pages=42 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 01 – Soutien aux entreprises
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 – Soutien aux entreprises |  | 1 556 627 434 | 1 556 627 434 |  | 1 556 627 434 | 1 556 627 434 |
-|  |  | 1 378 861 643 | 1 378 861 643 |  | 1 378 215 883 | 1 378 215 883 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Soutien aux entreprises | Prévision LFI y.c. FdC et AdP |  | 1 556 627 434 | 1 556 627 434 |  | 1 556 627 434 | 1 556 627 434 |
+| + | Réalisation |  | 1 378 861 643 | 1 378 861 643 |  | 1 378 215 883 | 1 378 215 883 |
 <!-- /tableau -->
 
 Cette action porte sur l’ensemble des dispositifs d’exonérations de cotisations sociales patronales (y compris sur les périmètres de l’assurance chômage et de la retraire complémentaire) en outre-mer compensés par des crédits budgétaires. Le financement est identique en AE et CP.
@@ -1940,13 +1940,13 @@ Dans une logique de mutualisation, les dépenses d’infrastructures, de réseau
 
 #### ACTION 04 – Financement de l'économie
 
-<!-- tableau id=p054-t323 pages=54 -->
+<!-- tableau id=p054-t323 pages=54 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 04 – Financement de l'économie
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 04 – Financement de l'économie |  | 24 302 576 | 24 302 576 |  | 23 014 576 | 23 014 576 |
-|  |  | 18 546 609 | 18 546 609 |  | 18 822 276 | 18 822 276 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 04 – Financement de l'économie | Prévision LFI y.c. FdC et AdP |  | 24 302 576 | 24 302 576 |  | 23 014 576 | 23 014 576 |
+| + | Réalisation |  | 18 546 609 | 18 546 609 |  | 18 822 276 | 18 822 276 |
 <!-- /tableau -->
 
 L’exécution 2021 en AE de l’action 4 comprend les engagements réalisés sur l’année à hauteur de 19,84  M€ et des retraits d’engagements à hauteur de 1,29 M€ qui réduisent d’autant l’exécution issue de Chorus.
@@ -3378,13 +3378,13 @@ Les restes à payer progressent par rapport à l’exercice précédent de 7 %.
 
 #### ACTION 01 – Logement
 
-<!-- tableau id=p092-t213 pages=92 -->
+<!-- tableau id=p092-t213 pages=92 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 01 – Logement
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 – Logement |  | 224 620 100 | 224 620 100 |  | 176 918 634 | 176 918 634 |
-|  |  | 182 696 808 | 182 696 808 |  | 146 702 394 | 146 702 394 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Logement | Prévision LFI y.c. FdC et AdP |  | 224 620 100 | 224 620 100 |  | 176 918 634 | 176 918 634 |
+| + | Réalisation |  | 182 696 808 | 182 696 808 |  | 146 702 394 | 146 702 394 |
 <!-- /tableau -->
 
 L'exécution 2021 de l’action 1 comprend des opérations nouvelles sur AE de l'année qui se sont élevées à 247,41  M€ d'AE et des nettoyages d'opérations anciennes à hauteur de 64,71 M€ qui réduisent donc d’autant l'exécution issue de Chorus. Ces nettoyages ont été mis en œuvre en vue d’une meilleure maîtrise des restes à payer.
@@ -3621,13 +3621,13 @@ CDC Habitat, soit enfin par l’Établissement public foncier et d’aménagemen
 
 #### ACTION 02 – Aménagement du territoire
 
-<!-- tableau id=p098-t227 pages=98 -->
+<!-- tableau id=p098-t227 pages=98 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 02 – Aménagement du territoire
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 02 – Aménagement du territoire |  | 202 978 567 | 202 978 567 |  | 146 233 508 | 146 233 508 |
-|  |  | 174 239 546 | 174 239 546 |  | 152 358 399 | 152 358 399 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 02 – Aménagement du territoire | Prévision LFI y.c. FdC et AdP |  | 202 978 567 | 202 978 567 |  | 146 233 508 | 146 233 508 |
+| + | Réalisation |  | 174 239 546 | 174 239 546 |  | 152 358 399 | 152 358 399 |
 <!-- /tableau -->
 
 L’exécution 2021 en AE de l’action 2 comprend des opérations nouvelles sur AE de l’année qui se sont élevées à 204,2 M€ d’AE et des nettoyages d’anciennes opérations à hauteur de 30 M€ qui réduisent donc l’exécution issue de Chorus. Ces nettoyages ont été mis en œuvre dans l’objectif de disposer d’une vision plus réaliste du stock d’engagement de l’État et ainsi réduire les restes à payer. Ces nettoyages correspondent à la clôture d’opérations anciennes des précédents CPER qui ont connu une exécution en deçà de la prévision.
@@ -4193,13 +4193,13 @@ La Guyane a engagé 7 opérations pour un montant de 1,31 M€ et versé 0,66 
 
 #### ACTION 03 – Continuité territoriale
 
-<!-- tableau id=p109-t161 pages=109 -->
+<!-- tableau id=p109-t161 pages=109 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 03 – Continuité territoriale
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 03 – Continuité territoriale |  | 46 487 485 | 46 487 485 |  | 41 339 942 | 41 339 942 |
-|  |  | 27 269 825 | 27 269 825 |  | 29 246 797 | 29 246 797 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 03 – Continuité territoriale | Prévision LFI y.c. FdC et AdP |  | 46 487 485 | 46 487 485 |  | 41 339 942 | 41 339 942 |
+| + | Réalisation |  | 27 269 825 | 27 269 825 |  | 29 246 797 | 29 246 797 |
 <!-- /tableau -->
 
 Après retraitement des AE antérieures clôturées et correction des erreurs d’imputation, le montant total de la consommation sur l’action 3 s’élève à 27,34 M€ en AE et 29,25 M€ en CP.
@@ -4512,13 +4512,13 @@ En outre, sous l'égide de la Délégation interministérielle pour l'égalité 
 
 #### ACTION 06 – Collectivités territoriales
 
-<!-- tableau id=p116-t533 pages=116 -->
+<!-- tableau id=p116-t533 pages=116 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 06 – Collectivités territoriales
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 06 – Collectivités territoriales |  | 219 974 947 | 219 974 947 |  | 146 591 275 | 146 591 275 |
-|  |  | 343 295 351 | 343 295 351 |  | 283 029 003 | 283 029 003 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 06 – Collectivités territoriales | Prévision LFI y.c. FdC et AdP |  | 219 974 947 | 219 974 947 |  | 146 591 275 | 146 591 275 |
+| + | Réalisation |  | 343 295 351 | 343 295 351 |  | 283 029 003 | 283 029 003 |
 <!-- /tableau -->
 
 L’exécution 2021 en AE de l’action 6 comprend les engagements réalisés sur l’année à hauteur de 356,11  M€ et des retraits d’engagements à hauteur de 12,82 M€ qui réduisent d’autant l’exécution issue de Chorus.

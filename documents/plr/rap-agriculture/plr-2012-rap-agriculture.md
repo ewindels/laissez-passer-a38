@@ -3426,13 +3426,13 @@ Pour la deuxième année consécutive, l’IFCE se trouve en insuffisance d’au
 
 ### DÉPENSES 2012 DE L’OPÉRATEUR PAR DESTINATION
 
-<!-- tableau id=p095-t295 pages=95 unite="(en milliers d’euros)" -->
+<!-- tableau id=p095-t295 pages=95 unite="(en milliers d’euros)" lignes=Prévision|Consommation -->
 Avertissement : Les dépenses 2012 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
 
-| Destination Prévision Consommation | Personnel | Fonctionnement | Intervention | Investissement | Total |
-| --- | --- | --- | --- | --- | --- |
-|  | 49 309 | 23 605 | 4 344 | 6 977 | 84 235 |
-|  | 49 642 | 24 874 | 5 237 | 6 687 | 86 440 |
+| Destination |  | Personnel | Fonctionnement | Intervention | Investissement | Total |
+| --- | --- | --- | --- | --- | --- | --- |
+|  | Prévision | 49 309 | 23 605 | 4 344 | 6 977 | 84 235 |
+| + | Consommation | 49 642 | 24 874 | 5 237 | 6 687 | 86 440 |
 <!-- /tableau -->
 
 ### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR

@@ -1509,23 +1509,23 @@ Le taux annuel d’évolution de la productivité globale (sous-indicateur 3.1.3
 
 ##### 2020 / AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p044-t461 pages=44 -->
+<!-- tableau id=p044-t461 pages=44 lignes="Prévision LFI 2020|Consommation 2020" -->
 2020 / AUTORISATIONS D'ENGAGEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2020 Consommation 2020 | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 – Fiscalité des grandes entreprises 109 245 336 6 350 000 114 163 747 4 135 057 25 874 |  |  |  |  | 115 595 336 | 115 595 336 118 324 678 |
-| 02 – Fiscalité des PME 1 503 036 401 44 780 000 13 300 000 1 350 923 097 47 778 130 6 551 635 |  |  |  |  | 1 561 116 401 | 1 561 266 401 1 405 252 861 |
-| 03 – Fiscalité des particuliers et fiscalité 2 042 728 480 97 580 000 5 680 000 directe locale 2 028 347 821 85 142 811 10 418 867 |  |  |  |  | 2 145 988 480 | 2 146 638 480 2 123 909 500 |
-| 05 – Gestion financière de l'État hors 682 758 045 18 699 500 40 000 fiscalité 722 512 196 22 658 786 3 076 124 |  |  |  |  | 701 497 545 | 706 857 545 748 247 106 |
-| 06 – Gestion des pensions 64 103 813 8 050 000 69 331 226 9 597 270 262 260 28 000 |  |  |  |  | 72 153 813 | 72 633 813 79 218 755 |
-| 07 – Gestion financière du secteur public 1 303 774 151 29 831 000 950 000 local hors fiscalité 1 279 176 065 28 337 494 1 426 734 |  |  |  |  | 1 334 555 151 | 1 335 855 151 1 308 940 293 |
-| 08 – Gestion des fonds déposés 57 550 565 330 000 51 982 576 746 447 552 227 |  |  |  |  | 57 880 565 | 66 160 565 53 281 250 |
-| 09 – Soutien 1 038 791 842 689 687 800 55 410 000 320 000 1 103 288 083 667 130 305 47 632 924 444 759 |  |  |  |  | 1 784 209 642 | 1 784 989 642 1 818 496 071 |
-| 10 – Élaboration de la législation fiscale |  |  |  |  | 0 | 0 |
-|  |  |  |  |  |  | 0 |
-| Total des AE prévues en LFI 6 801 988 633 895 308 300 75 380 000 320 000 |  |  |  |  | 7 772 996 933 | 7 789 996 933 |
-| Total des AE consommées 6 719 724 809 865 526 300 69 946 646 472 759 |  |  |  |  |  | 7 655 670 514 |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Fiscalité des grandes entreprises 109 245 336 6 350 000 114 163 747 4 135 057 25 874 |  |  |  |  |  | 115 595 336 | 115 595 336 118 324 678 |
+| 02 – Fiscalité des PME 1 503 036 401 44 780 000 13 300 000 1 350 923 097 47 778 130 6 551 635 |  |  |  |  |  | 1 561 116 401 | 1 561 266 401 1 405 252 861 |
+| 03 – Fiscalité des particuliers et fiscalité 2 042 728 480 97 580 000 5 680 000 directe locale 2 028 347 821 85 142 811 10 418 867 |  |  |  |  |  | 2 145 988 480 | 2 146 638 480 2 123 909 500 |
+| 05 – Gestion financière de l'État hors 682 758 045 18 699 500 40 000 fiscalité 722 512 196 22 658 786 3 076 124 |  |  |  |  |  | 701 497 545 | 706 857 545 748 247 106 |
+| 06 – Gestion des pensions 64 103 813 8 050 000 69 331 226 9 597 270 262 260 28 000 |  |  |  |  |  | 72 153 813 | 72 633 813 79 218 755 |
+| 07 – Gestion financière du secteur public 1 303 774 151 29 831 000 950 000 local hors fiscalité 1 279 176 065 28 337 494 1 426 734 |  |  |  |  |  | 1 334 555 151 | 1 335 855 151 1 308 940 293 |
+| 08 – Gestion des fonds déposés 57 550 565 330 000 51 982 576 746 447 552 227 |  |  |  |  |  | 57 880 565 | 66 160 565 53 281 250 |
+| 09 – Soutien 1 038 791 842 689 687 800 55 410 000 320 000 1 103 288 083 667 130 305 47 632 924 444 759 |  |  |  |  |  | 1 784 209 642 | 1 784 989 642 1 818 496 071 |
+| 10 – Élaboration de la législation fiscale | Prévision LFI 2020 |  |  |  |  | 0 | 0 |
+| + | Consommation 2020 |  |  |  |  |  | 0 |
+| Total des AE prévues en LFI 6 801 988 633 895 308 300 75 380 000 320 000 |  |  |  |  |  | 7 772 996 933 | 7 789 996 933 |
+| Total des AE consommées 6 719 724 809 865 526 300 69 946 646 472 759 |  |  |  |  |  |  | 7 655 670 514 |
 <!-- /tableau -->
 
 <!-- p. 45 -->
@@ -1533,23 +1533,23 @@ Le taux annuel d’évolution de la productivité globale (sous-indicateur 3.1.3
 
 ##### 2020 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p045-t136 pages=45 -->
+<!-- tableau id=p045-t136 pages=45 lignes="Prévision LFI 2020|Consommation 2020" -->
 2020 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2020 Consommation 2020 | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 – Fiscalité des grandes entreprises 109 245 336 10 710 000 114 163 747 8 052 860 25 874 |  |  |  |  | 119 955 336 | 119 955 336 122 242 481 |
-| 02 – Fiscalité des PME 1 503 036 401 51 944 000 12 480 000 1 350 923 097 50 141 365 5 760 193 |  |  |  |  | 1 567 460 401 | 1 567 610 401 1 406 824 654 |
-| 03 – Fiscalité des particuliers et fiscalité 2 042 728 480 92 990 000 4 160 000 directe locale 2 028 347 821 83 533 993 8 537 744 |  |  |  |  | 2 139 878 480 | 2 140 528 480 2 120 419 558 |
-| 05 – Gestion financière de l'État hors 682 758 045 14 063 500 4 482 000 fiscalité 722 512 196 11 645 045 3 312 867 |  |  |  |  | 701 303 545 | 706 663 545 737 470 108 |
-| 06 – Gestion des pensions 64 103 813 8 050 000 69 331 226 9 010 080 263 732 28 000 |  |  |  |  | 72 153 813 | 72 633 813 78 633 038 |
-| 07 – Gestion financière du secteur public 1 303 774 151 30 241 000 263 000 local hors fiscalité 1 279 176 065 27 478 780 819 031 |  |  |  |  | 1 334 278 151 | 1 335 578 151 1 307 473 876 |
-| 08 – Gestion des fonds déposés 57 550 565 380 000 4 340 000 51 982 576 738 045 561 109 |  |  |  |  | 62 270 565 | 70 550 565 53 281 730 |
-| 09 – Soutien 1 038 791 842 622 924 723 38 300 000 320 000 1 103 288 083 609 149 693 37 413 885 520 473 |  |  |  |  | 1 700 336 565 | 1 701 116 565 1 750 372 134 |
-| 10 – Élaboration de la législation fiscale |  |  |  |  | 0 | 0 |
-|  |  |  |  |  |  | 0 |
-| Total des CP prévus en LFI 6 801 988 633 831 303 223 64 025 000 320 000 |  |  |  |  | 7 697 636 856 | 7 714 636 856 |
-| Total des CP consommés 6 719 724 809 799 749 862 56 694 435 548 473 |  |  |  |  |  | 7 576 717 579 |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Fiscalité des grandes entreprises 109 245 336 10 710 000 114 163 747 8 052 860 25 874 |  |  |  |  |  | 119 955 336 | 119 955 336 122 242 481 |
+| 02 – Fiscalité des PME 1 503 036 401 51 944 000 12 480 000 1 350 923 097 50 141 365 5 760 193 |  |  |  |  |  | 1 567 460 401 | 1 567 610 401 1 406 824 654 |
+| 03 – Fiscalité des particuliers et fiscalité 2 042 728 480 92 990 000 4 160 000 directe locale 2 028 347 821 83 533 993 8 537 744 |  |  |  |  |  | 2 139 878 480 | 2 140 528 480 2 120 419 558 |
+| 05 – Gestion financière de l'État hors 682 758 045 14 063 500 4 482 000 fiscalité 722 512 196 11 645 045 3 312 867 |  |  |  |  |  | 701 303 545 | 706 663 545 737 470 108 |
+| 06 – Gestion des pensions 64 103 813 8 050 000 69 331 226 9 010 080 263 732 28 000 |  |  |  |  |  | 72 153 813 | 72 633 813 78 633 038 |
+| 07 – Gestion financière du secteur public 1 303 774 151 30 241 000 263 000 local hors fiscalité 1 279 176 065 27 478 780 819 031 |  |  |  |  |  | 1 334 278 151 | 1 335 578 151 1 307 473 876 |
+| 08 – Gestion des fonds déposés 57 550 565 380 000 4 340 000 51 982 576 738 045 561 109 |  |  |  |  |  | 62 270 565 | 70 550 565 53 281 730 |
+| 09 – Soutien 1 038 791 842 622 924 723 38 300 000 320 000 1 103 288 083 609 149 693 37 413 885 520 473 |  |  |  |  |  | 1 700 336 565 | 1 701 116 565 1 750 372 134 |
+| 10 – Élaboration de la législation fiscale | Prévision LFI 2020 |  |  |  |  | 0 | 0 |
+| + | Consommation 2020 |  |  |  |  |  | 0 |
+| Total des CP prévus en LFI 6 801 988 633 831 303 223 64 025 000 320 000 |  |  |  |  |  | 7 697 636 856 | 7 714 636 856 |
+| Total des CP consommés 6 719 724 809 799 749 862 56 694 435 548 473 |  |  |  |  |  |  | 7 576 717 579 |
 <!-- /tableau -->
 
 ##### PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -2560,13 +2560,13 @@ Ils se situent en hausse par rapport à ceux enregistrés en fin de gestion 2020
 
 #### ACTION 01 – Fiscalité des grandes entreprises
 
-<!-- tableau id=p068-t213 pages=68 -->
+<!-- tableau id=p068-t213 pages=68 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 01 – Fiscalité des grandes entreprises
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 – Fiscalité des grandes entreprises | 110 664 864 | 5 200 000 | 115 864 864 | 110 664 864 | 9 900 000 | 120 564 864 |
-|  | 102 171 423 | 9 391 529 | 111 562 952 | 102 171 423 | 7 294 656 | 109 466 079 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Fiscalité des grandes entreprises | Prévision LFI y.c. FdC et AdP | 110 664 864 | 5 200 000 | 115 864 864 | 110 664 864 | 9 900 000 | 120 564 864 |
+| + | Réalisation | 102 171 423 | 9 391 529 | 111 562 952 | 102 171 423 | 7 294 656 | 109 466 079 |
 <!-- /tableau -->
 
 <!-- tableau id=p068-t332 pages=68 -->
@@ -2670,13 +2670,13 @@ Le ratio se base sur un nombre d’établissements ce qui permet une meilleure c
 
 #### ACTION 02 – Fiscalité des PME
 
-<!-- tableau id=p070-t462 pages=70 -->
+<!-- tableau id=p070-t462 pages=70 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 02 – Fiscalité des PME
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 02 – Fiscalité des PME | 1 480 971 736 | 68 987 400 | 1 549 959 136 | 1 480 971 736 | 73 830 005 | 1 554 801 741 |
-|  | 1 404 669 616 | 64 884 854 | 1 469 554 470 | 1 404 669 616 | 65 083 603 | 1 469 753 219 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 02 – Fiscalité des PME | Prévision LFI y.c. FdC et AdP | 1 480 971 736 | 68 987 400 | 1 549 959 136 | 1 480 971 736 | 73 830 005 | 1 554 801 741 |
+| + | Réalisation | 1 404 669 616 | 64 884 854 | 1 469 554 470 | 1 404 669 616 | 65 083 603 | 1 469 753 219 |
 <!-- /tableau -->
 
 <!-- tableau id=p070-t586 pages=70 -->
@@ -3187,13 +3187,13 @@ Ce coût est en baisse de -9 % par rapport à 2020. La diminution des dépense
 
 #### ACTION 06 – Gestion des pensions
 
-<!-- tableau id=p080-t501 pages=80 -->
+<!-- tableau id=p080-t501 pages=80 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 06 – Gestion des pensions
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 06 – Gestion des pensions | 64 811 964 | 10 010 000 | 74 821 964 | 64 811 964 | 9 710 000 | 74 521 964 |
-|  | 69 317 137 | 7 614 502 | 76 931 639 | 69 317 137 | 8 105 559 | 77 422 695 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 06 – Gestion des pensions | Prévision LFI y.c. FdC et AdP | 64 811 964 | 10 010 000 | 74 821 964 | 64 811 964 | 9 710 000 | 74 521 964 |
+| + | Réalisation | 69 317 137 | 7 614 502 | 76 931 639 | 69 317 137 | 8 105 559 | 77 422 695 |
 <!-- /tableau -->
 
 <!-- tableau id=p080-t625 pages=80 -->
@@ -3451,13 +3451,13 @@ Ce coût est en diminution entre 2020 et 2021 suite à une baisse des dépenses 
 
 #### ACTION 08 – Gestion des fonds déposés
 
-<!-- tableau id=p086-t178 pages=86 -->
+<!-- tableau id=p086-t178 pages=86 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 08 – Gestion des fonds déposés
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 08 – Gestion des fonds déposés | 57 357 148 | 11 315 900 | 68 673 048 | 57 357 148 | 11 143 700 | 68 500 848 |
-|  | 47 319 601 | 850 971 | 48 170 572 | 47 319 601 | 905 591 | 48 225 192 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 08 – Gestion des fonds déposés | Prévision LFI y.c. FdC et AdP | 57 357 148 | 11 315 900 | 68 673 048 | 57 357 148 | 11 143 700 | 68 500 848 |
+| + | Réalisation | 47 319 601 | 850 971 | 48 170 572 | 47 319 601 | 905 591 | 48 225 192 |
 <!-- /tableau -->
 
 <!-- tableau id=p086-t302 pages=86 -->
@@ -3759,13 +3759,13 @@ Enfin, des transferts aux collectivités territoriales et autres collectivités 
 
 #### ACTION 10 – Élaboration de la législation fiscale
 
-<!-- tableau id=p093-t586 pages=93 -->
+<!-- tableau id=p093-t586 pages=93 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 10 – Élaboration de la législation fiscale
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 10 – Élaboration de la législation fiscale | 17 905 040 | 520 000 | 18 425 040 | 17 905 040 | 520 000 | 18 425 040 |
-|  | 17 535 862 | 120 895 | 17 656 757 | 17 535 862 | 128 753 | 17 664 615 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 10 – Élaboration de la législation fiscale | Prévision LFI y.c. FdC et AdP | 17 905 040 | 520 000 | 18 425 040 | 17 905 040 | 520 000 | 18 425 040 |
+| + | Réalisation | 17 535 862 | 120 895 | 17 656 757 | 17 535 862 | 128 753 | 17 664 615 |
 <!-- /tableau -->
 
 <!-- tableau id=p093-t724 pages=93 -->
@@ -5768,13 +5768,13 @@ Les dépenses diverses de fonctionnement de l’action n°02 concernent essentie
 
 #### ACTION 05 – Prestations d'appui et support
 
-<!-- tableau id=p144-t712 pages=144 -->
+<!-- tableau id=p144-t712 pages=144 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 05 – Prestations d'appui et support
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 05 – Prestations d'appui et support | 198 253 904 | 154 946 889 | 353 200 793 | 198 253 904 | 149 792 273 | 348 046 177 |
-|  | 202 429 298 | 146 280 136 | 348 709 435 | 202 429 298 | 147 955 909 | 350 385 207 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 05 – Prestations d'appui et support | Prévision LFI y.c. FdC et AdP | 198 253 904 | 154 946 889 | 353 200 793 | 198 253 904 | 149 792 273 | 348 046 177 |
+| + | Réalisation | 202 429 298 | 146 280 136 | 348 709 435 | 202 429 298 | 147 955 909 | 350 385 207 |
 <!-- /tableau -->
 
 <!-- p. 145 -->
@@ -6426,13 +6426,13 @@ L’exécution des dépenses retrace l’amplification de la dynamique d’innov
 
 #### ACTION 09 – Action sociale ministérielle
 
-<!-- tableau id=p158-t504 pages=158 -->
+<!-- tableau id=p158-t504 pages=158 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 09 – Action sociale ministérielle
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 09 – Action sociale ministérielle | 59 307 078 | 121 543 210 | 180 850 288 | 59 307 078 | 121 543 210 | 180 850 288 |
-|  | 54 436 947 | 109 467 458 | 163 904 405 | 54 436 947 | 109 825 184 | 164 262 131 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 09 – Action sociale ministérielle | Prévision LFI y.c. FdC et AdP | 59 307 078 | 121 543 210 | 180 850 288 | 59 307 078 | 121 543 210 | 180 850 288 |
+| + | Réalisation | 54 436 947 | 109 467 458 | 163 904 405 | 54 436 947 | 109 825 184 | 164 262 131 |
 <!-- /tableau -->
 
 ##### Effectifs
@@ -8215,13 +8215,13 @@ Les montants versés en 2021 s’élèvent à 5,42 M€ en AE et CP. Ils corres
 
 #### ACTION 06 – Soutien des services opérationnels
 
-<!-- tableau id=p202-t695 pages=202 -->
+<!-- tableau id=p202-t695 pages=202 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 06 – Soutien des services opérationnels
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 06 – Soutien des services opérationnels | 240 780 894 | 144 056 192 | 384 837 086 | 240 780 894 | 145 818 539 | 386 599 433 |
-|  | 264 229 454 | 235 095 338 | 499 324 792 | 264 229 454 | 236 202 105 | 500 431 558 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 06 – Soutien des services opérationnels | Prévision LFI y.c. FdC et AdP | 240 780 894 | 144 056 192 | 384 837 086 | 240 780 894 | 145 818 539 | 386 599 433 |
+| + | Réalisation | 264 229 454 | 235 095 338 | 499 324 792 | 264 229 454 | 236 202 105 | 500 431 558 |
 <!-- /tableau -->
 
 <!-- p. 203 -->

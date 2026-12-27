@@ -6128,15 +6128,15 @@ AUTORISATIONS BUDGÉTAIRES
 
 ### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p152-t394 pages=152 unite="(en milliers d'euros)" -->
+<!-- tableau id=p152-t394 pages=152 unite="(en milliers d'euros)" lignes="Budget initial|Compte financier *" -->
 DÉPENSES PAR DESTINATION
 
-| Destination Budget initial Compte financier * | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| EGD et services centraux | 773 227 | 133 167 | 125 539 | 105 300 | 105 300 | 55 968 | 48 731 | 1 067 662 | 1 052 797 |
-|  | 773 956 | 289 417 | 283 510 | 99 055 | 99 222 | 56 365 | 42 767 | 1 218 793 | 1 199 455 |
-| Total | 773 227 | 133 167 | 125 539 | 105 300 | 105 300 | 55 968 | 48 731 | 1 067 662 | 1 052 797 |
-|  | 773 956 | 289 417 | 283 510 | 99 055 | 99 222 | 56 365 | 42 767 | 1 218 793 | 1 199 455 |
+| Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| EGD et services centraux | Budget initial | 773 227 | 133 167 | 125 539 | 105 300 | 105 300 | 55 968 | 48 731 | 1 067 662 | 1 052 797 |
+| + | Compte financier * | 773 956 | 289 417 | 283 510 | 99 055 | 99 222 | 56 365 | 42 767 | 1 218 793 | 1 199 455 |
+| Total | Budget initial | 773 227 | 133 167 | 125 539 | 105 300 | 105 300 | 55 968 | 48 731 | 1 067 662 | 1 052 797 |
+| + | Compte financier * | 773 956 | 289 417 | 283 510 | 99 055 | 99 222 | 56 365 | 42 767 | 1 218 793 | 1 199 455 |
 
 * Soumis à l'approbation du conseil d'administration
 <!-- /tableau -->
@@ -6313,15 +6313,15 @@ Ce tableau remplace celui situé ci-dessous. Il est soumis à certification du c
 
 ### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p156-t662 pages=156 unite="(en milliers d'euros)" -->
+<!-- tableau id=p156-t662 pages=156 unite="(en milliers d'euros)" lignes="Budget initial|Compte financier *" -->
 DÉPENSES PAR DESTINATION
 
-| Destination Budget initial Compte financier * | Personnel | Fonctionnement | Intervention | Investissement | Total |
-| --- | --- | --- | --- | --- | --- |
-| Action 1 : Promotion de la | 22 549 | 9 764 | 38 686 | 0 | 70 999 |
-| France et de ses savoir faire | 0 | 0 | 0 | 0 | 0 |
-| Total | 22 549 | 9 764 | 38 686 | 0 | 70 999 |
-|  | 0 | 0 | 0 | 0 | 0 |
+| Destination |  | Personnel | Fonctionnement | Intervention | Investissement | Total |
+| --- | --- | --- | --- | --- | --- | --- |
+| Action 1 : Promotion de la |  | 22 549 | 9 764 | 38 686 | 0 | 70 999 |
+| France et de ses savoir faire |  | 0 | 0 | 0 | 0 | 0 |
+| Total | Budget initial | 22 549 | 9 764 | 38 686 | 0 | 70 999 |
+| + | Compte financier * | 0 | 0 | 0 | 0 | 0 |
 
 * Soumis à certification du commissaire aux comptes
 <!-- /tableau -->
@@ -7178,36 +7178,36 @@ Grâce aux opérations de communication sur le site France Diplomatie, sur les s
 
 ### 2018 / AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p177-t189 pages=177 -->
+<!-- tableau id=p177-t189 pages=177 lignes="Prévision LFI 2018|Consommation 2018" -->
 2018 / AUTORISATIONS D'ENGAGEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2018 Consommation 2018 | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 – Offre d'un service public de qualité aux | 177 584 693 | 12 407 873 | 17 129 853 |  | 207 122 419 | 207 498 419 |
-| Français à l'étranger | 179 060 298 | 11 284 316 | 16 507 159 | 1 620 |  | 206 853 393 |
-| 02 – Accès des élèves français au réseau |  |  | 110 000 000 |  | 110 000 000 | 110 000 000 |
-| AEFE |  |  | 102 300 000 |  |  | 102 300 000 |
-| 03 – Instruction des demandes de visa | 51 572 563 |  |  |  | 51 572 563 | 51 992 563 |
-|  | 53 485 543 | 162 101 |  |  |  | 53 647 644 |
-| Total des AE prévues en LFI | 229 157 256 | 12 407 873 | 127 129 853 |  | 368 694 982 | 369 490 982 |
-| Total des AE consommées | 232 545 841 | 11 446 417 | 118 807 159 | 1 620 |  | 362 801 037 |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Offre d'un service public de qualité aux |  | 177 584 693 | 12 407 873 | 17 129 853 |  | 207 122 419 | 207 498 419 |
+| Français à l'étranger |  | 179 060 298 | 11 284 316 | 16 507 159 | 1 620 |  | 206 853 393 |
+| 02 – Accès des élèves français au réseau |  |  |  | 110 000 000 |  | 110 000 000 | 110 000 000 |
+| AEFE |  |  |  | 102 300 000 |  |  | 102 300 000 |
+| 03 – Instruction des demandes de visa | Prévision LFI 2018 | 51 572 563 |  |  |  | 51 572 563 | 51 992 563 |
+| + | Consommation 2018 | 53 485 543 | 162 101 |  |  |  | 53 647 644 |
+| Total des AE prévues en LFI |  | 229 157 256 | 12 407 873 | 127 129 853 |  | 368 694 982 | 369 490 982 |
+| Total des AE consommées |  | 232 545 841 | 11 446 417 | 118 807 159 | 1 620 |  | 362 801 037 |
 <!-- /tableau -->
 
 ### 2018 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p177-t380 pages=177 -->
+<!-- tableau id=p177-t380 pages=177 lignes="Prévision LFI 2018|Consommation 2018" -->
 2018 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2018 Consommation 2018 | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 – Offre d'un service public de qualité aux | 177 584 693 | 12 407 873 | 17 129 853 |  | 207 122 419 | 207 498 419 |
-| Français à l'étranger | 179 060 298 | 11 879 642 | 16 506 188 | 1 620 |  | 207 447 748 |
-| 02 – Accès des élèves français au réseau |  |  | 110 000 000 |  | 110 000 000 | 110 000 000 |
-| AEFE |  |  | 102 300 000 |  |  | 102 300 000 |
-| 03 – Instruction des demandes de visa | 51 572 563 |  |  |  | 51 572 563 | 51 992 563 |
-|  | 53 485 543 | 162 101 |  |  |  | 53 647 644 |
-| Total des CP prévus en LFI | 229 157 256 | 12 407 873 | 127 129 853 |  | 368 694 982 | 369 490 982 |
-| Total des CP consommés | 232 545 841 | 12 041 743 | 118 806 188 | 1 620 |  | 363 395 392 |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Offre d'un service public de qualité aux |  | 177 584 693 | 12 407 873 | 17 129 853 |  | 207 122 419 | 207 498 419 |
+| Français à l'étranger |  | 179 060 298 | 11 879 642 | 16 506 188 | 1 620 |  | 207 447 748 |
+| 02 – Accès des élèves français au réseau |  |  |  | 110 000 000 |  | 110 000 000 | 110 000 000 |
+| AEFE |  |  |  | 102 300 000 |  |  | 102 300 000 |
+| 03 – Instruction des demandes de visa | Prévision LFI 2018 | 51 572 563 |  |  |  | 51 572 563 | 51 992 563 |
+| + | Consommation 2018 | 53 485 543 | 162 101 |  |  |  | 53 647 644 |
+| Total des CP prévus en LFI |  | 229 157 256 | 12 407 873 | 127 129 853 |  | 368 694 982 | 369 490 982 |
+| Total des CP consommés |  | 232 545 841 | 12 041 743 | 118 806 188 | 1 620 |  | 363 395 392 |
 <!-- /tableau -->
 
 <!-- p. 178 -->
@@ -7354,22 +7354,22 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 ### ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
 
-<!-- tableau id=p181-t264 pages=181 -->
+<!-- tableau id=p181-t264 pages=181 lignes="Prévision LFI|Consommation" -->
 ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI Consommation | Autorisations d'engagement › Titre 2 * Dépenses de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total y.c. FdC et AdP | Crédits de paiement › Titre 2 * Dépenses de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total y.c. FdC et AdP |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 – Offre d'un service public de qualité aux | 183 523 916 | 30 646 128 | 214 170 044 | 183 523 916 | 30 646 128 | 214 170 044 |
-| Français à l'étranger | 173 162 179 | 29 755 080 | 202 917 259 | 173 162 179 | 29 694 394 | 202 856 573 |
-| 02 – Accès des élèves français au réseau |  | 105 300 000 | 105 300 000 |  | 105 300 000 | 105 300 000 |
-| AEFE |  | 101 634 093 | 101 634 093 |  | 101 634 093 | 101 634 093 |
-| 03 – Instruction des demandes de visa | 54 770 324 |  | 55 240 324 | 54 770 324 |  | 55 240 324 |
-|  | 58 021 838 | 356 085 | 58 377 923 | 58 021 838 | 352 883 | 58 374 721 |
-| Total des crédits prévus en LFI * | 238 294 240 | 135 946 128 | 374 240 368 | 238 294 240 | 135 946 128 | 374 240 368 |
-| Ouvertures / annulations y.c. FdC et AdP | -4 870 882 | -2 972 088 | -7 842 970 | -4 870 882 | -2 002 775 | -6 873 657 |
-| Total des crédits ouverts | 233 423 358 | 132 974 040 | 366 397 398 | 233 423 358 | 133 943 353 | 367 366 711 |
-| Total des crédits consommés | 231 184 017 | 131 745 258 | 362 929 275 | 231 184 017 | 131 681 370 | 362 865 388 |
-| Crédits ouverts - crédits consommés | \+2 239 341 | \+1 228 783 | \+3 468 123 | \+2 239 341 | \+2 261 983 | \+4 501 323 |
+| Numéro et intitulé de l'action ou de la sous-action |  | Autorisations d'engagement › Titre 2 * Dépenses de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total y.c. FdC et AdP | Crédits de paiement › Titre 2 * Dépenses de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total y.c. FdC et AdP |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Offre d'un service public de qualité aux |  | 183 523 916 | 30 646 128 | 214 170 044 | 183 523 916 | 30 646 128 | 214 170 044 |
+| Français à l'étranger |  | 173 162 179 | 29 755 080 | 202 917 259 | 173 162 179 | 29 694 394 | 202 856 573 |
+| 02 – Accès des élèves français au réseau |  |  | 105 300 000 | 105 300 000 |  | 105 300 000 | 105 300 000 |
+| AEFE |  |  | 101 634 093 | 101 634 093 |  | 101 634 093 | 101 634 093 |
+| 03 – Instruction des demandes de visa | Prévision LFI | 54 770 324 |  | 55 240 324 | 54 770 324 |  | 55 240 324 |
+| + | Consommation | 58 021 838 | 356 085 | 58 377 923 | 58 021 838 | 352 883 | 58 374 721 |
+| Total des crédits prévus en LFI * |  | 238 294 240 | 135 946 128 | 374 240 368 | 238 294 240 | 135 946 128 | 374 240 368 |
+| Ouvertures / annulations y.c. FdC et AdP |  | -4 870 882 | -2 972 088 | -7 842 970 | -4 870 882 | -2 002 775 | -6 873 657 |
+| Total des crédits ouverts |  | 233 423 358 | 132 974 040 | 366 397 398 | 233 423 358 | 133 943 353 | 367 366 711 |
+| Total des crédits consommés |  | 231 184 017 | 131 745 258 | 362 929 275 | 231 184 017 | 131 681 370 | 362 865 388 |
+| Crédits ouverts - crédits consommés |  | \+2 239 341 | \+1 228 783 | \+3 468 123 | \+2 239 341 | \+2 261 983 | \+4 501 323 |
 
 * hors FdC et AdP pour les montants de la LFI
 <!-- /tableau -->
@@ -8533,16 +8533,16 @@ Toutes les dépenses du G7 n’ont pu faire l’objet d’un paiement sur le P. 
 
 ### 2018 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p212-t358 pages=212 -->
+<!-- tableau id=p212-t358 pages=212 lignes="Prévision LFI 2018|Consommation 2018" -->
 2018 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2018 Consommation 2018 | Titre 3 Dépenses de fonctionnement | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
-| --- | --- | --- | --- |
-| 01 – Préparation et organisation du Sommet du G7 | 9 430 000 | 9 430 000 | 9 430 000 |
-|  | 75 069 |  | 75 069 |
-| 03 – Fonctionnement du Secrétariat général et communication | 220 000 | 220 000 | 220 000 |
-| Total des CP prévus en LFI | 9 650 000 | 9 650 000 | 9 650 000 |
-| Total des CP consommés | 75 069 |  | 75 069 |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 3 Dépenses de fonctionnement | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
+| --- | --- | --- | --- | --- |
+| 01 – Préparation et organisation du Sommet du G7 | Prévision LFI 2018 | 9 430 000 | 9 430 000 | 9 430 000 |
+| + | Consommation 2018 | 75 069 |  | 75 069 |
+| 03 – Fonctionnement du Secrétariat général et communication |  | 220 000 | 220 000 | 220 000 |
+| Total des CP prévus en LFI |  | 9 650 000 | 9 650 000 | 9 650 000 |
+| Total des CP consommés |  | 75 069 |  | 75 069 |
 <!-- /tableau -->
 
 ### PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS

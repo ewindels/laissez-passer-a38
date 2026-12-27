@@ -129,16 +129,14 @@ c) Les versements au profit du budget général ou du désendettement de l'État
 
 ### ÉQUILIBRE DU COMPTE
 
-<!-- tableau id=p009-t242 pages=9 -->
-| Programme | Recettes | Autorisations d’engagement | Crédits de paiement | Solde |
-| --- | --- | --- | --- | --- |
-| Prévision LFI |  |  |  |  |
-| › Exécution |  |  |  |  |
-| › Désendettement de l’État |  | 0 | 0 |  |
-| › Optimisation de l’usage du spectre hertzien |  | 900 000 000 | 900 000 000 |  |
-| › |  | 1 455 975 002 | 1 099 999 258 |  |
-| Total | 900 000 000 1 319 543 503 | 900 000 000 | 900 000 000 1 099 999 258 | 0 +219 544 245 |
-|  |  | 1 455 975 002 |  |  |
+<!-- tableau id=p009-t242 pages=9 lignes="Prévision LFI|Exécution" -->
+| Programme |  | Recettes | Autorisations d’engagement | Crédits de paiement | Solde |
+| --- | --- | --- | --- | --- | --- |
+| Désendettement de l’État |  |  | 0 | 0 |  |
+| › Optimisation de l’usage du spectre hertzien | Prévision LFI |  | 900 000 000 | 900 000 000 |  |
+| + | Exécution |  | 1 455 975 002 | 1 099 999 258 |  |
+| Total | Prévision LFI | 900 000 000 1 319 543 503 | 900 000 000 | 900 000 000 1 099 999 258 | 0 +219 544 245 |
+| + | Exécution |  | 1 455 975 002 |  |  |
 <!-- /tableau -->
 
 (+ : excédent ;   - : charge)

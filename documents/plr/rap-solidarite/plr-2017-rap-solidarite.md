@@ -2155,15 +2155,15 @@ Le budget initial 2017 a été présenté avec un résultat déficitaire. Deux b
 
 Avertissement
 
-<!-- tableau id=p064-t184 pages=64 unite="(en milliers d’euros)" -->
+<!-- tableau id=p064-t184 pages=64 unite="(en milliers d’euros)" lignes="Budget initial 2017|Compte de résultat 2017 (1)" -->
 Les dépenses présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
 
-| Destination › Budget initial 2017 Compte de résultat 2017 (1) | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Dépenses par destination | 1 815 | 611 | 890 |  |  | 20 | 20 | 2 446 | 2 725 |
-|  | 1 649 | 1 600 | 782 |  |  | 75 | 75 | 3 324 | 2 506 |
-| Budget initial 2017 | 1 815 | 611 | 890 |  |  | 20 | 20 | 2 446 | 2 725 |
-| Compte financier 2017 (1) | 1 649 | 1 600 | 782 |  |  | 75 | 75 | 3 324 | 2 506 |
+| Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Dépenses par destination | Budget initial 2017 | 1 815 | 611 | 890 |  |  | 20 | 20 | 2 446 | 2 725 |
+| + | Compte de résultat 2017 (1) | 1 649 | 1 600 | 782 |  |  | 75 | 75 | 3 324 | 2 506 |
+| Budget initial 2017 |  | 1 815 | 611 | 890 |  |  | 20 | 20 | 2 446 | 2 725 |
+| Compte financier 2017 (1) |  | 1 649 | 1 600 | 782 |  |  | 75 | 75 | 3 324 | 2 506 |
 <!-- /tableau -->
 
 (1) Voté ou soumis à l’approbation du conseil d’administration ou soumis à certification du commissaire aux comptes.

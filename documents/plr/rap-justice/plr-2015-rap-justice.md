@@ -3719,15 +3719,15 @@ Une précision importante doit être apportée s'agissant des données d'exécut
 
 ### EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS POUR LE PROGRAMME CHEF DE FILE
 
-<!-- tableau id=p093-t577 pages=93 -->
+<!-- tableau id=p093-t577 pages=93 lignes=ETP|ETPT -->
 EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS POUR LE PROGRAMME CHEF DE FILE
 
-| Intitulé de l’opérateur › ETP ETPT | Réalisation 2014 (1) › ETPT rémunérés par ce programme (2) | Réalisation 2014 (1) › ETP / ETPT rémunérés par les opérateurs › sous plafond | Réalisation 2014 (1) › ETP / ETPT rémunérés par les opérateurs › hors plafond | Réalisation 2014 (1) › ETP / ETPT rémunérés par les opérateurs › dont contrats aidés | Prévision 2015 (3) › ETPT rémunérés par ce programme (2) | Prévision 2015 (3) › ETP / ETPT rémunérés par les opérateurs › sous plafond | Prévision 2015 (3) › ETP / ETPT rémunérés par les opérateurs › hors plafond | Prévision 2015 (3) › ETP / ETPT rémunérés par les opérateurs › dont contrats aidés | Réalisation 2015 › ETPT rémunérés par ce programme (2) | Réalisation 2015 › ETP / ETPT rémunérés par les opérateurs › sous plafond | Réalisation 2015 › ETP / ETPT rémunérés par les opérateurs › hors plafond | Réalisation 2015 › ETP / ETPT rémunérés par les opérateurs › dont contrats aidés |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| ENM - Ecole nationale de la magistrature |  | 173 171 | 4 4 | 0 0 |  |  |  |  |  |  |  |  |
-|  | 669 |  |  |  | 711 | 181 | 6 | 0 | 710 | 175 | 5 | 0 |
-| Total ETP Total ETPT |  | 173 171 | 4 4 | 0 0 |  |  |  |  |  |  |  |  |
-|  | 669 |  |  |  | 711 | 181 | 6 | 0 | 710 | 175 | 5 | 0 |
+| Intitulé de l’opérateur |  | Réalisation 2014 (1) › ETPT rémunérés par ce programme (2) | Réalisation 2014 (1) › ETP / ETPT rémunérés par les opérateurs › sous plafond | Réalisation 2014 (1) › ETP / ETPT rémunérés par les opérateurs › hors plafond | Réalisation 2014 (1) › ETP / ETPT rémunérés par les opérateurs › dont contrats aidés | Prévision 2015 (3) › ETPT rémunérés par ce programme (2) | Prévision 2015 (3) › ETP / ETPT rémunérés par les opérateurs › sous plafond | Prévision 2015 (3) › ETP / ETPT rémunérés par les opérateurs › hors plafond | Prévision 2015 (3) › ETP / ETPT rémunérés par les opérateurs › dont contrats aidés | Réalisation 2015 › ETPT rémunérés par ce programme (2) | Réalisation 2015 › ETP / ETPT rémunérés par les opérateurs › sous plafond | Réalisation 2015 › ETP / ETPT rémunérés par les opérateurs › hors plafond | Réalisation 2015 › ETP / ETPT rémunérés par les opérateurs › dont contrats aidés |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| ENM - Ecole nationale de la magistrature | ETP |  | 173 171 | 4 4 | 0 0 |  |  |  |  |  |  |  |  |
+| + | ETPT | 669 |  |  |  | 711 | 181 | 6 | 0 | 710 | 175 | 5 | 0 |
+| Total ETP Total ETPT | ETP |  | 173 171 | 4 4 | 0 0 |  |  |  |  |  |  |  |  |
+| + | ETPT | 669 |  |  |  | 711 | 181 | 6 | 0 | 710 | 175 | 5 | 0 |
 <!-- /tableau -->
 
 (1) La réalisation 2014 reprend la présentation du RAP 2014. (2) Emplois des opérateurs inclus dans le plafond d'emplois du ministère. (3) La prévision 2015 fait référence aux plafonds votés en Loi de finances initiale 2015 ou, le cas échéant, en Loi de finances rectificative 2015.
@@ -6182,15 +6182,15 @@ L’écart entre le montant de la subvention allouée à l’ENAP et le montant 
 
 ### EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS POUR LE PROGRAMME CHEF DE FILE
 
-<!-- tableau id=p154-t584 pages=154 -->
+<!-- tableau id=p154-t584 pages=154 lignes=ETP|ETPT -->
 EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS POUR LE PROGRAMME CHEF DE FILE
 
-| Intitulé de l’opérateur › ETP ETPT | Réalisation 2014 (1) › ETPT rémunérés par ce programme (2) | Réalisation 2014 (1) › ETP / ETPT rémunérés par les opérateurs › sous plafond | Réalisation 2014 (1) › ETP / ETPT rémunérés par les opérateurs › hors plafond | Réalisation 2014 (1) › ETP / ETPT rémunérés par les opérateurs › dont contrats aidés | Prévision 2015 (3) › ETPT rémunérés par ce programme (2) | Prévision 2015 (3) › ETP / ETPT rémunérés par les opérateurs › sous plafond | Prévision 2015 (3) › ETP / ETPT rémunérés par les opérateurs › hors plafond | Prévision 2015 (3) › ETP / ETPT rémunérés par les opérateurs › dont contrats aidés | Réalisation 2015 › ETPT rémunérés par ce programme (2) | Réalisation 2015 › ETP / ETPT rémunérés par les opérateurs › sous plafond | Réalisation 2015 › ETP / ETPT rémunérés par les opérateurs › hors plafond | Réalisation 2015 › ETP / ETPT rémunérés par les opérateurs › dont contrats aidés |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| ENAP - Ecole nationale de l'administration pénitentiaire |  | 218 221 |  |  |  |  |  |  |  |  |  |  |
-|  |  |  |  |  |  | 239 |  |  |  | 223 | 1 | 1 |
-| Total ETP Total ETPT |  | 218 221 |  |  |  |  |  |  |  |  |  |  |
-|  |  |  |  |  |  | 239 |  |  |  | 223 | 1 | 1 |
+| Intitulé de l’opérateur |  | Réalisation 2014 (1) › ETPT rémunérés par ce programme (2) | Réalisation 2014 (1) › ETP / ETPT rémunérés par les opérateurs › sous plafond | Réalisation 2014 (1) › ETP / ETPT rémunérés par les opérateurs › hors plafond | Réalisation 2014 (1) › ETP / ETPT rémunérés par les opérateurs › dont contrats aidés | Prévision 2015 (3) › ETPT rémunérés par ce programme (2) | Prévision 2015 (3) › ETP / ETPT rémunérés par les opérateurs › sous plafond | Prévision 2015 (3) › ETP / ETPT rémunérés par les opérateurs › hors plafond | Prévision 2015 (3) › ETP / ETPT rémunérés par les opérateurs › dont contrats aidés | Réalisation 2015 › ETPT rémunérés par ce programme (2) | Réalisation 2015 › ETP / ETPT rémunérés par les opérateurs › sous plafond | Réalisation 2015 › ETP / ETPT rémunérés par les opérateurs › hors plafond | Réalisation 2015 › ETP / ETPT rémunérés par les opérateurs › dont contrats aidés |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| ENAP - Ecole nationale de l'administration pénitentiaire | ETP |  | 218 221 |  |  |  |  |  |  |  |  |  |  |
+| + | ETPT |  |  |  |  |  | 239 |  |  |  | 223 | 1 | 1 |
+| Total ETP Total ETPT | ETP |  | 218 221 |  |  |  |  |  |  |  |  |  |  |
+| + | ETPT |  |  |  |  |  | 239 |  |  |  | 223 | 1 | 1 |
 <!-- /tableau -->
 
 (1) La réalisation 2014 reprend la présentation du RAP 2014. (2) Emplois des opérateurs inclus dans le plafond d'emplois du ministère. (3) La prévision 2015 fait référence aux plafonds votés en Loi de finances initiale 2015 ou, le cas échéant, en Loi de finances rectificative 2015.
@@ -6337,15 +6337,15 @@ Le coût total de ces mesures s’élève à 1,4 M€, contre une dotation de 1,
 
 Avertissement
 
-<!-- tableau id=p158-t499 pages=158 unite="(en milliers d’euros)" -->
+<!-- tableau id=p158-t499 pages=158 unite="(en milliers d’euros)" lignes="Prévision 2015|Consommation 2015" -->
 Les dépenses présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
 
-| Destination Prévision 2015 Consommation 2015 | Personnel | Fonctionnement | Intervention | Investissement | Total |
-| --- | --- | --- | --- | --- | --- |
-|  | 14 719 | 10 805 | 0 | 822 | 26 346 |
-|  | 14 260 | 11 295 | 0 | 520 | 26 075 |
-| Total des crédits prévus | 14 719 | 10 805 | 0 | 822 | 26 346 |
-| Total des crédits consommés | 14 260 | 11 295 | 0 | 520 | 26 075 |
+| Destination |  | Personnel | Fonctionnement | Intervention | Investissement | Total |
+| --- | --- | --- | --- | --- | --- | --- |
+|  | Prévision 2015 | 14 719 | 10 805 | 0 | 822 | 26 346 |
+| + | Consommation 2015 | 14 260 | 11 295 | 0 | 520 | 26 075 |
+| Total des crédits prévus |  | 14 719 | 10 805 | 0 | 822 | 26 346 |
+| Total des crédits consommés |  | 14 260 | 11 295 | 0 | 520 | 26 075 |
 <!-- /tableau -->
 
 ### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -11005,15 +11005,15 @@ Le faible niveau des charges d’investissement est principalement dû au report
 
 Avertissement
 
-<!-- tableau id=p278-t721 pages=278 unite="(en milliers d’euros)" -->
+<!-- tableau id=p278-t721 pages=278 unite="(en milliers d’euros)" lignes="Prévision 2015|Consommation 2015" -->
 Les dépenses présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
 
-| Destination Prévision 2015 Consommation 2015 | Personnel | Fonctionnement | Intervention | Investissement | Total |
-| --- | --- | --- | --- | --- | --- |
-|  | 8 573 | 3 278 | 0 | 160 | 12 011 |
-|  | 8 200 | 2 953 | 0 | 118 | 11 271 |
-| Total des crédits prévus | 8 573 | 3 278 | 0 | 160 | 12 011 |
-| Total des crédits consommés | 8 200 | 2 953 | 0 | 118 | 11 271 |
+| Destination |  | Personnel | Fonctionnement | Intervention | Investissement | Total |
+| --- | --- | --- | --- | --- | --- | --- |
+|  | Prévision 2015 | 8 573 | 3 278 | 0 | 160 | 12 011 |
+| + | Consommation 2015 | 8 200 | 2 953 | 0 | 118 | 11 271 |
+| Total des crédits prévus |  | 8 573 | 3 278 | 0 | 160 | 12 011 |
+| Total des crédits consommés |  | 8 200 | 2 953 | 0 | 118 | 11 271 |
 <!-- /tableau -->
 
 <!-- p. 279 -->
@@ -11244,27 +11244,26 @@ Il est à noter que les ressources propres du GIP sont constituées des fonds d�
 
 Avertissement
 
-<!-- tableau id=p284-t174 pages=284 unite="(en milliers d’euros)" -->
+<!-- tableau id=p284-t174 pages=284 unite="(en milliers d’euros)" lignes="Prévision 2015|Consommation 2015" -->
 Les dépenses présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
 
-| Destination | Personnel | Fonctionnement | Fonctionnement | Fonctionnement |  | Intervention | Investissement |  | Total |  |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Prévision 2015 Consommation 2015 |  |  |  |  |  |  |  |  |  |  |
-|  | 10 |  | 998 |  |  | 0 | 0 |  | 1 | 1 008 |
-|  | 1 |  |  | 742 |  | 0 | 0 |  |  | 743 |
-| Total des crédits prévus | 10 |  | 998 |  |  | 0 | 0 |  | 1 | 1 008 |
-| Total des crédits consommés | 1 |  |  | 742 |  | 0 | 0 |  |  | 743 |
-| CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR |  |  |  |  |  |  |  |  |  |  |
-|  | Réalisation 2014 | (1) |  |  | Prévision 2015 (2) |  | Réalisation 2015 |  |  |  |
-|  | ETP |  | ETPT |  |  | ETPT | ETPT |  |  |  |
-| › Emplois rémunérés par l'opérateur | 0 |  | 0 |  |  | 1 |  | 0 |  |  |
-| ›› - sous plafond | 0 |  | 0 |  |  | 1 |  | 0 |  |  |
-| ›› - hors plafond | 0 |  | 0 |  |  |  |  | 0 |  |  |
-| › dont contrats aidés | 0 |  | 0 |  |  |  |  | 0 |  |  |
-| › Autres emplois en fonction dans l’opérateur |  |  | 5 |  |  | 8 |  | 7 |  |  |
-| ›› - rémunérés par l'État par ce programme |  |  | 3 |  |  | 5 |  | 5 |  |  |
-| ›› - rémunérés par l'État par d’autres programmes |  |  | 0 |  |  | 0 |  | 0 |  |  |
-| ›› - rémunérés par d'autres collectivités ou organismes |  |  | 2 |  |  | 3 |  | 2 |  |  |
+| Destination |  | Personnel | Fonctionnement | Fonctionnement | Fonctionnement |  | Intervention | Investissement |  | Total |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  | Prévision 2015 | 10 |  | 998 |  |  | 0 | 0 |  | 1 | 1 008 |
+| + | Consommation 2015 | 1 |  |  | 742 |  | 0 | 0 |  |  | 743 |
+| Total des crédits prévus |  | 10 |  | 998 |  |  | 0 | 0 |  | 1 | 1 008 |
+| Total des crédits consommés |  | 1 |  |  | 742 |  | 0 | 0 |  |  | 743 |
+| CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR |  |  |  |  |  |  |  |  |  |  |  |
+| + | Prévision 2015 | Réalisation 2014 | (1) |  |  | Prévision 2015 (2) |  | Réalisation 2015 |  |  |  |
+| + | Consommation 2015 | ETP |  | ETPT |  |  | ETPT | ETPT |  |  |  |
+| › Emplois rémunérés par l'opérateur |  | 0 |  | 0 |  |  | 1 |  | 0 |  |  |
+| ›› - sous plafond |  | 0 |  | 0 |  |  | 1 |  | 0 |  |  |
+| ›› - hors plafond |  | 0 |  | 0 |  |  |  |  | 0 |  |  |
+| › dont contrats aidés |  | 0 |  | 0 |  |  |  |  | 0 |  |  |
+| › Autres emplois en fonction dans l’opérateur |  |  |  | 5 |  |  | 8 |  | 7 |  |  |
+| ›› - rémunérés par l'État par ce programme |  |  |  | 3 |  |  | 5 |  | 5 |  |  |
+| ›› - rémunérés par l'État par d’autres programmes |  |  |  | 0 |  |  | 0 |  | 0 |  |  |
+| ›› - rémunérés par d'autres collectivités ou organismes |  |  |  | 2 |  |  | 3 |  | 2 |  |  |
 <!-- /tableau -->
 
 (1) La réalisation 2014 reprend la présentation du RAP 2014. (2) La prévision 2015 fait référence aux plafonds des autorisations d'emplois votés en Loi de finances initiale 2015 ou, le cas échéant, en Loi de finances rectificatives 2015.
@@ -11410,34 +11409,34 @@ Ces résultats trouvent leur explication dans la mobilisation particulière des 
 
 ### 2015 / AUTORISATIONS D’ENGAGEMENT
 
-<!-- tableau id=p289-t255 pages=289 -->
+<!-- tableau id=p289-t255 pages=289 lignes="Prévision LFI 2015|Consommation 2015" -->
 2015 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l'action / sous-action Prévision LFI 2015 Consommation 2015 | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FDC et ADP prévus en LFI |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 – Conseil supérieur de la magistrature | 2 657 111 | 964 540 |  |  | 3 621 651 | 3 621 651 |
-|  | 2 334 957 | 825 760 | 14 767 | 922 | 3 176 406 |  |
-| Total des AE prévues en LFI | 2 657 111 | 964 540 |  |  | 3 621 651 | 3 621 651 |
-| Ouvertures par voie de FDC et ADP |  |  |  |  |  |  |
-| Ouvertures / annulations (hors FDC et ADP) | -12 748 | \+884 395 |  |  | \+871 647 |  |
-| Total des AE ouvertes | 2 644 363 | 1 848 935 |  |  | 4 493 298 |  |
-| Total des AE consommées | 2 334 957 | 825 760 | 14 767 | 922 | 3 176 406 |  |
+| Numéro et intitulé de l'action / sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FDC et ADP prévus en LFI |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Conseil supérieur de la magistrature | Prévision LFI 2015 | 2 657 111 | 964 540 |  |  | 3 621 651 | 3 621 651 |
+| + | Consommation 2015 | 2 334 957 | 825 760 | 14 767 | 922 | 3 176 406 |  |
+| Total des AE prévues en LFI |  | 2 657 111 | 964 540 |  |  | 3 621 651 | 3 621 651 |
+| Ouvertures par voie de FDC et ADP |  |  |  |  |  |  |  |
+| Ouvertures / annulations (hors FDC et ADP) |  | -12 748 | \+884 395 |  |  | \+871 647 |  |
+| Total des AE ouvertes |  | 2 644 363 | 1 848 935 |  |  | 4 493 298 |  |
+| Total des AE consommées |  | 2 334 957 | 825 760 | 14 767 | 922 | 3 176 406 |  |
 <!-- /tableau -->
 
 ### 2015 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p289-t445 pages=289 -->
+<!-- tableau id=p289-t445 pages=289 lignes="Prévision LFI 2015|Consommation 2015" -->
 2015 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action / sous-action Prévision LFI 2015 Consommation 2015 | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FDC et ADP prévus en LFI |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 – Conseil supérieur de la magistrature | 2 657 111 | 1 680 461 |  |  | 4 337 572 | 4 337 572 |
-|  | 2 334 957 | 1 567 159 | 0 | 923 | 3 903 039 |  |
-| Total des CP prévus en LFI | 2 657 111 | 1 680 461 |  |  | 4 337 572 | 4 337 572 |
-| Ouvertures par voie de FDC et ADP |  |  |  |  |  |  |
-| Ouvertures / annulations (hors FDC et ADP) | -12 748 | \+794 395 |  |  | \+781 647 |  |
-| Total des CP ouverts | 2 644 363 | 2 474 856 |  |  | 5 119 219 |  |
-| Total des CP consommés | 2 334 957 | 1 567 159 | 0 | 923 | 3 903 039 |  |
+| Numéro et intitulé de l'action / sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FDC et ADP prévus en LFI |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Conseil supérieur de la magistrature | Prévision LFI 2015 | 2 657 111 | 1 680 461 |  |  | 4 337 572 | 4 337 572 |
+| + | Consommation 2015 | 2 334 957 | 1 567 159 | 0 | 923 | 3 903 039 |  |
+| Total des CP prévus en LFI |  | 2 657 111 | 1 680 461 |  |  | 4 337 572 | 4 337 572 |
+| Ouvertures par voie de FDC et ADP |  |  |  |  |  |  |  |
+| Ouvertures / annulations (hors FDC et ADP) |  | -12 748 | \+794 395 |  |  | \+781 647 |  |
+| Total des CP ouverts |  | 2 644 363 | 2 474 856 |  |  | 5 119 219 |  |
+| Total des CP consommés |  | 2 334 957 | 1 567 159 | 0 | 923 | 3 903 039 |  |
 <!-- /tableau -->
 
 <!-- p. 290 -->
@@ -11447,28 +11446,28 @@ Ces résultats trouvent leur explication dans la mobilisation particulière des 
 
 ### 2014 / AUTORISATIONS D’ENGAGEMENT
 
-<!-- tableau id=p290-t255 pages=290 -->
+<!-- tableau id=p290-t255 pages=290 lignes="Prévision LFI 2014|Consommation 2014" -->
 2014 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l'action / sous-action Prévision LFI 2014 Consommation 2014 | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 7 Dépenses d’opérations financières | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- |
-| 01 – Conseil supérieur de la magistrature | 2 790 782 | 1 003 784 |  | 3 794 566 | 3 794 566 |
-|  | 2 343 037 | 873 242 | 909 |  | 3 217 188 |
-| Total des AE prévues en LFI | 2 790 782 | 1 003 784 |  | 3 794 566 | 3 794 566 |
-| Total des AE consommées | 2 343 037 | 873 242 | 909 |  | 3 217 188 |
+| Numéro et intitulé de l'action / sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 7 Dépenses d’opérations financières | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- |
+| 01 – Conseil supérieur de la magistrature | Prévision LFI 2014 | 2 790 782 | 1 003 784 |  | 3 794 566 | 3 794 566 |
+| + | Consommation 2014 | 2 343 037 | 873 242 | 909 |  | 3 217 188 |
+| Total des AE prévues en LFI |  | 2 790 782 | 1 003 784 |  | 3 794 566 | 3 794 566 |
+| Total des AE consommées |  | 2 343 037 | 873 242 | 909 |  | 3 217 188 |
 <!-- /tableau -->
 
 ### 2014 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p290-t405 pages=290 -->
+<!-- tableau id=p290-t405 pages=290 lignes="Prévision LFI 2014|Consommation 2014" -->
 2014 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action / sous-action Prévision LFI 2014 Consommation 2014 | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 7 Dépenses d’opérations financières | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- |
-| 01 – Conseil supérieur de la magistrature | 2 790 782 | 1 392 925 |  | 4 183 707 | 4 183 707 |
-|  | 2 343 037 | 1 141 966 | 906 |  | 3 485 909 |
-| Total des CP prévus en LFI | 2 790 782 | 1 392 925 |  | 4 183 707 | 4 183 707 |
-| Total des CP consommés | 2 343 037 | 1 141 966 | 906 |  | 3 485 909 |
+| Numéro et intitulé de l'action / sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 7 Dépenses d’opérations financières | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- |
+| 01 – Conseil supérieur de la magistrature | Prévision LFI 2014 | 2 790 782 | 1 392 925 |  | 4 183 707 | 4 183 707 |
+| + | Consommation 2014 | 2 343 037 | 1 141 966 | 906 |  | 3 485 909 |
+| Total des CP prévus en LFI |  | 2 790 782 | 1 392 925 |  | 4 183 707 | 4 183 707 |
+| Total des CP consommés |  | 2 343 037 | 1 141 966 | 906 |  | 3 485 909 |
 <!-- /tableau -->
 
 <!-- p. 291 -->

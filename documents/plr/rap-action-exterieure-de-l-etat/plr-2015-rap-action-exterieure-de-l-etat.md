@@ -6109,15 +6109,15 @@ Le MAEDI a versé à Atout France sur l'exercice 2015 une subvention pour charge
 
 Avertissement
 
-<!-- tableau id=p161-t384 pages=161 unite="(en milliers d’euros)" -->
+<!-- tableau id=p161-t384 pages=161 unite="(en milliers d’euros)" lignes="Prévision 2015|Consommation 2015" -->
 Les dépenses présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
 
-| Destination Prévision 2015 Consommation 2015 | Personnel | Fonctionnement | Intervention | Investissement | Total |
-| --- | --- | --- | --- | --- | --- |
-| Action 1 : Promotion de la France et de ses savoir faire | 22 168 | 8 311 | 34 437 | 0 | 64 916 |
-|  | 23 535 | 7 986 | 37 345 | 0 | 68 866 |
-| Total des crédits prévus | 22 168 | 8 311 | 34 437 | 0 | 64 916 |
-| Total des crédits consommés | 23 535 | 7 986 | 37 345 | 0 | 68 866 |
+| Destination |  | Personnel | Fonctionnement | Intervention | Investissement | Total |
+| --- | --- | --- | --- | --- | --- | --- |
+| Action 1 : Promotion de la France et de ses savoir faire | Prévision 2015 | 22 168 | 8 311 | 34 437 | 0 | 64 916 |
+| + | Consommation 2015 | 23 535 | 7 986 | 37 345 | 0 | 68 866 |
+| Total des crédits prévus |  | 22 168 | 8 311 | 34 437 | 0 | 64 916 |
+| Total des crédits consommés |  | 23 535 | 7 986 | 37 345 | 0 | 68 866 |
 <!-- /tableau -->
 
 ### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -6237,15 +6237,15 @@ Les investissements ont été assez largement sous-exécutés par rapport à la 
 
 Avertissement
 
-<!-- tableau id=p164-t182 pages=164 unite="(en milliers d’euros)" -->
+<!-- tableau id=p164-t182 pages=164 unite="(en milliers d’euros)" lignes="Prévision 2015|Consommation 2015" -->
 Les dépenses présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
 
-| Destination Prévision 2015 Consommation 2015 | Personnel | Fonctionnement | Intervention | Investissement | Total |
-| --- | --- | --- | --- | --- | --- |
-| Programmes 185, 209, 150 et 301 | 15 087 | 9 158 |  | 1 744 | 25 989 |
-|  | 15 945 | 8 371 | 0 | 893 | 25 209 |
-| Total des crédits prévus | 15 087 | 9 158 |  | 1 744 | 25 989 |
-| Total des crédits consommés | 15 945 | 8 371 | 0 | 893 | 25 209 |
+| Destination |  | Personnel | Fonctionnement | Intervention | Investissement | Total |
+| --- | --- | --- | --- | --- | --- | --- |
+| Programmes 185, 209, 150 et 301 | Prévision 2015 | 15 087 | 9 158 |  | 1 744 | 25 989 |
+| + | Consommation 2015 | 15 945 | 8 371 | 0 | 893 | 25 209 |
+| Total des crédits prévus |  | 15 087 | 9 158 |  | 1 744 | 25 989 |
+| Total des crédits consommés |  | 15 945 | 8 371 | 0 | 893 | 25 209 |
 <!-- /tableau -->
 
 Pour 2015, les charges non-décaissables ont été déduites du fonctionnement pour un montant de 1,74 M€ (comptes 68 : 1,734 M€ et 675 : 5 k€). L'écart global s'explique principalement par la sous-exécution en matière d'investissement.
@@ -6385,15 +6385,15 @@ Malgré un résultat d’exploitation excédentaire (+1,112 M€), l’Institut 
 
 Avertissement
 
-<!-- tableau id=p168-t182 pages=168 unite="(en milliers d’euros)" -->
+<!-- tableau id=p168-t182 pages=168 unite="(en milliers d’euros)" lignes="Prévision 2015|Consommation 2015" -->
 Les dépenses présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
 
-| Destination Prévision 2015 Consommation 2015 | Personnel | Fonctionnement | Intervention | Investissement | Total |
-| --- | --- | --- | --- | --- | --- |
-| Programmes 185 et 224 | 12 008 | 11 220 | 12 490 | 550 | 36 268 |
-|  | 11 419 | 11 442 | 11 788 | 229 | 34 878 |
-| Total des crédits prévus | 12 008 | 11 220 | 12 490 | 550 | 36 268 |
-| Total des crédits consommés | 11 419 | 11 442 | 11 788 | 229 | 34 878 |
+| Destination |  | Personnel | Fonctionnement | Intervention | Investissement | Total |
+| --- | --- | --- | --- | --- | --- | --- |
+| Programmes 185 et 224 | Prévision 2015 | 12 008 | 11 220 | 12 490 | 550 | 36 268 |
+| + | Consommation 2015 | 11 419 | 11 442 | 11 788 | 229 | 34 878 |
+| Total des crédits prévus |  | 12 008 | 11 220 | 12 490 | 550 | 36 268 |
+| Total des crédits consommés |  | 11 419 | 11 442 | 11 788 | 229 | 34 878 |
 <!-- /tableau -->
 
 Les charges non-décaissables ont été déduites du fonctionnement pour un montant de 5,6 M€ soit : 250 k€ pour le personnel, 1,6 M€ pour le fonctionnement et 3,8 M€ pour les interventions.

@@ -787,36 +787,36 @@ Les cessions prises en compte sont les suivantes :
 
 ##### 2020 / AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p026-t259 pages=26 -->
+<!-- tableau id=p026-t259 pages=26 lignes="Prévision LFI 2020|Consommation 2020" -->
 2020 / AUTORISATIONS D'ENGAGEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2020 Consommation 2020 | Titre 3 Dépenses de fonctionnement | Titre 7 Dépenses d’opérations financières | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
-| --- | --- | --- | --- | --- |
-| 01 – Augmentations de capital, dotations en fonds propres, avances 9 970 000 000 d'actionnaire et prêts assimilés 9 912 425 539 |  |  | 9 970 000 000 | 9 970 000 000 9 912 425 539 |
-| 03 – Achats ou souscriptions de titres, parts ou droits de société 1 141 960 085 |  |  | 0 | 0 1 141 960 085 |
-| 04 – Autres investissements financiers de nature patrimoniale 10 000 000 646 525 000 |  |  | 10 000 000 | 10 000 000 646 525 000 |
-| 05 – Prestations de services : commissions bancaires, frais juridiques et frais 200 000 000 liés aux opérations de gestion des participations financières de l'État 175 207 |  |  | 200 000 000 | 200 000 000 175 207 |
-| 06 – Versements au profit du Mécanisme européen de stabilité |  |  | 0 | 0 |
-|  |  |  |  | 0 |
-| Total des AE prévues en LFI 200 000 000 9 980 000 000 |  |  | 10 180 000 000 | 10 180 000 000 |
-| Total des AE consommées 175 207 11 700 910 624 |  |  |  | 11 701 085 831 |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 7 Dépenses d’opérations financières | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
+| --- | --- | --- | --- | --- | --- |
+| 01 – Augmentations de capital, dotations en fonds propres, avances 9 970 000 000 d'actionnaire et prêts assimilés 9 912 425 539 |  |  |  | 9 970 000 000 | 9 970 000 000 9 912 425 539 |
+| 03 – Achats ou souscriptions de titres, parts ou droits de société 1 141 960 085 |  |  |  | 0 | 0 1 141 960 085 |
+| 04 – Autres investissements financiers de nature patrimoniale 10 000 000 646 525 000 |  |  |  | 10 000 000 | 10 000 000 646 525 000 |
+| 05 – Prestations de services : commissions bancaires, frais juridiques et frais 200 000 000 liés aux opérations de gestion des participations financières de l'État 175 207 |  |  |  | 200 000 000 | 200 000 000 175 207 |
+| 06 – Versements au profit du Mécanisme européen de stabilité | Prévision LFI 2020 |  |  | 0 | 0 |
+| + | Consommation 2020 |  |  |  | 0 |
+| Total des AE prévues en LFI 200 000 000 9 980 000 000 |  |  |  | 10 180 000 000 | 10 180 000 000 |
+| Total des AE consommées 175 207 11 700 910 624 |  |  |  |  | 11 701 085 831 |
 <!-- /tableau -->
 
 ##### 2020 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p026-t493 pages=26 -->
+<!-- tableau id=p026-t493 pages=26 lignes="Prévision LFI 2020|Consommation 2020" -->
 2020 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2020 Consommation 2020 | Titre 3 Dépenses de fonctionnement | Titre 7 Dépenses d’opérations financières | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
-| --- | --- | --- | --- | --- |
-| 01 – Augmentations de capital, dotations en fonds propres, avances 9 970 000 000 d'actionnaire et prêts assimilés 9 912 425 539 |  |  | 9 970 000 000 | 9 970 000 000 9 912 425 539 |
-| 03 – Achats ou souscriptions de titres, parts ou droits de société 1 141 960 085 |  |  | 0 | 0 1 141 960 085 |
-| 04 – Autres investissements financiers de nature patrimoniale 10 000 000 646 525 000 |  |  | 10 000 000 | 10 000 000 646 525 000 |
-| 05 – Prestations de services : commissions bancaires, frais juridiques et frais 200 000 000 liés aux opérations de gestion des participations financières de l'État 175 207 |  |  | 200 000 000 | 200 000 000 175 207 |
-| 06 – Versements au profit du Mécanisme européen de stabilité |  |  | 0 | 0 |
-|  |  |  |  | 0 |
-| Total des CP prévus en LFI 200 000 000 9 980 000 000 |  |  | 10 180 000 000 | 10 180 000 000 |
-| Total des CP consommés 175 207 11 700 910 624 |  |  |  | 11 701 085 831 |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 7 Dépenses d’opérations financières | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
+| --- | --- | --- | --- | --- | --- |
+| 01 – Augmentations de capital, dotations en fonds propres, avances 9 970 000 000 d'actionnaire et prêts assimilés 9 912 425 539 |  |  |  | 9 970 000 000 | 9 970 000 000 9 912 425 539 |
+| 03 – Achats ou souscriptions de titres, parts ou droits de société 1 141 960 085 |  |  |  | 0 | 0 1 141 960 085 |
+| 04 – Autres investissements financiers de nature patrimoniale 10 000 000 646 525 000 |  |  |  | 10 000 000 | 10 000 000 646 525 000 |
+| 05 – Prestations de services : commissions bancaires, frais juridiques et frais 200 000 000 liés aux opérations de gestion des participations financières de l'État 175 207 |  |  |  | 200 000 000 | 200 000 000 175 207 |
+| 06 – Versements au profit du Mécanisme européen de stabilité | Prévision LFI 2020 |  |  | 0 | 0 |
+| + | Consommation 2020 |  |  |  | 0 |
+| Total des CP prévus en LFI 200 000 000 9 980 000 000 |  |  |  | 10 180 000 000 | 10 180 000 000 |
+| Total des CP consommés 175 207 11 700 910 624 |  |  |  |  | 11 701 085 831 |
 <!-- /tableau -->
 
 <!-- p. 27 -->
@@ -1412,34 +1412,34 @@ Aucune opération de désendettement n'est intervenue en 2021, les crédits init
 
 ##### 2021 / AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p046-t263 pages=46 -->
+<!-- tableau id=p046-t263 pages=46 lignes="Prévision LFI 2021|Consommation 2021" -->
 2021 / AUTORISATIONS D'ENGAGEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2021 Consommation 2021 | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FdC et AdP prévus en LFI |
-| --- | --- | --- | --- |
-| 01 – Désendettement de l'État ou d'établissements publics de l'État | 100 000 000 | 100 000 000 | 100 000 000 |
-|  |  | 0 |  |
-| Total des AE prévues en LFI | 100 000 000 | 100 000 000 | 100 000 000 |
-| Ouvertures / annulations par FdC et AdP |  |  |  |
-| Ouvertures / annulations hors FdC et AdP | -100 000 000 | -100 000 000 |  |
-| Total des AE ouvertes | 0 | 0 |  |
-| Total des AE consommées | 0 | 0 |  |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FdC et AdP prévus en LFI |
+| --- | --- | --- | --- | --- |
+| 01 – Désendettement de l'État ou d'établissements publics de l'État | Prévision LFI 2021 | 100 000 000 | 100 000 000 | 100 000 000 |
+| + | Consommation 2021 |  | 0 |  |
+| Total des AE prévues en LFI |  | 100 000 000 | 100 000 000 | 100 000 000 |
+| Ouvertures / annulations par FdC et AdP |  |  |  |  |
+| Ouvertures / annulations hors FdC et AdP |  | -100 000 000 | -100 000 000 |  |
+| Total des AE ouvertes |  | 0 | 0 |  |
+| Total des AE consommées |  | 0 | 0 |  |
 <!-- /tableau -->
 
 ##### 2021 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p046-t451 pages=46 -->
+<!-- tableau id=p046-t451 pages=46 lignes="Prévision LFI 2021|Consommation 2021" -->
 2021 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2021 Consommation 2021 | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FdC et AdP prévus en LFI |
-| --- | --- | --- | --- |
-| 01 – Désendettement de l'État ou d'établissements publics de l'État | 100 000 000 | 100 000 000 | 100 000 000 |
-|  |  | 0 |  |
-| Total des CP prévus en LFI | 100 000 000 | 100 000 000 | 100 000 000 |
-| Ouvertures / annulations par FdC et AdP |  |  |  |
-| Ouvertures / annulations hors FdC et AdP | -100 000 000 | -100 000 000 |  |
-| Total des CP ouverts | 0 | 0 |  |
-| Total des CP consommés | 0 | 0 |  |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FdC et AdP prévus en LFI |
+| --- | --- | --- | --- | --- |
+| 01 – Désendettement de l'État ou d'établissements publics de l'État | Prévision LFI 2021 | 100 000 000 | 100 000 000 | 100 000 000 |
+| + | Consommation 2021 |  | 0 |  |
+| Total des CP prévus en LFI |  | 100 000 000 | 100 000 000 | 100 000 000 |
+| Ouvertures / annulations par FdC et AdP |  |  |  |  |
+| Ouvertures / annulations hors FdC et AdP |  | -100 000 000 | -100 000 000 |  |
+| Total des CP ouverts |  | 0 | 0 |  |
+| Total des CP consommés |  | 0 | 0 |  |
 <!-- /tableau -->
 
 <!-- p. 47 -->
@@ -1449,26 +1449,26 @@ Aucune opération de désendettement n'est intervenue en 2021, les crédits init
 
 ##### 2020 / AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p047-t259 pages=47 -->
+<!-- tableau id=p047-t259 pages=47 lignes="Prévision LFI 2020|Consommation 2020" -->
 2020 / AUTORISATIONS D'ENGAGEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2020 Consommation 2020 | Titre 7 Dépenses d’opérations financières | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
-| --- | --- | --- | --- |
-| 01 – Désendettement de l'État ou d'établissements publics de l'État | 2 000 000 000 | 2 000 000 000 | 2 000 000 000 |
-|  |  |  | 0 |
-| Total des AE prévues en LFI 2 000 000 000 |  | 2 000 000 000 | 2 000 000 000 |
-| Total des AE consommées 0 |  |  | 0 |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 7 Dépenses d’opérations financières | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
+| --- | --- | --- | --- | --- |
+| 01 – Désendettement de l'État ou d'établissements publics de l'État | Prévision LFI 2020 | 2 000 000 000 | 2 000 000 000 | 2 000 000 000 |
+| + | Consommation 2020 |  |  | 0 |
+| Total des AE prévues en LFI 2 000 000 000 |  |  | 2 000 000 000 | 2 000 000 000 |
+| Total des AE consommées 0 |  |  |  | 0 |
 <!-- /tableau -->
 
 ##### 2020 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p047-t407 pages=47 -->
+<!-- tableau id=p047-t407 pages=47 lignes="Prévision LFI 2020|Consommation 2020" -->
 2020 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2020 Consommation 2020 | Titre 7 Dépenses d’opérations financières | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
-| --- | --- | --- | --- |
-| 01 – Désendettement de l'État ou d'établissements publics de l'État | 2 000 000 000 | 2 000 000 000 | 2 000 000 000 |
-|  |  |  | 0 |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 7 Dépenses d’opérations financières | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
+| --- | --- | --- | --- | --- |
+| 01 – Désendettement de l'État ou d'établissements publics de l'État | Prévision LFI 2020 | 2 000 000 000 | 2 000 000 000 | 2 000 000 000 |
+| + | Consommation 2020 |  |  | 0 |
 <!-- /tableau -->
 
 Total des CP prévus en LFI 2 000 000 000 2 000 000 000 2 000 000 000

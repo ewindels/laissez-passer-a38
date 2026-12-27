@@ -2444,19 +2444,19 @@ RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L’ÉTAT
 
 ### EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS POUR LE PROGRAMME CHEF DE FILE
 
-<!-- tableau id=p070-t497 pages=70 -->
+<!-- tableau id=p070-t497 pages=70 lignes=ETP|ETPT -->
 EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS POUR LE PROGRAMME CHEF DE FILE
 
-| Intitulé de l’opérateur › ETP ETPT | Réalisation 2014 (1) › ETPT rémunérés par ce programme (2) | Réalisation 2014 (1) › ETP / ETPT rémunérés par les opérateurs › sous plafond | Réalisation 2014 (1) › ETP / ETPT rémunérés par les opérateurs › hors plafond | Réalisation 2014 (1) › ETP / ETPT rémunérés par les opérateurs › dont contrats aidés | Prévision 2015 (3) › ETPT rémunérés par ce programme (2) | Prévision 2015 (3) › ETP / ETPT rémunérés par les opérateurs › sous plafond | Prévision 2015 (3) › ETP / ETPT rémunérés par les opérateurs › hors plafond | Prévision 2015 (3) › ETP / ETPT rémunérés par les opérateurs › dont contrats aidés | Réalisation 2015 › ETPT rémunérés par ce programme (2) | Réalisation 2015 › ETP / ETPT rémunérés par les opérateurs › sous plafond | Réalisation 2015 › ETP / ETPT rémunérés par les opérateurs › hors plafond | Réalisation 2015 › ETP / ETPT rémunérés par les opérateurs › dont contrats aidés |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| EPIDe - Etablissement public d'insertion de la défense |  | 926 917 |  |  |  |  |  |  |  |  |  |  |
-|  |  |  |  |  |  | 1 076 |  |  |  | 952 |  |  |
-| Fonds de solidarité |  | 13 13 |  |  |  |  |  |  |  |  |  |  |
-|  |  |  |  |  |  | 15 |  |  |  | 12 |  |  |
-| Pôle emploi |  | 46 634 46 634 | 3 486 3 486 | 1 372 1 372 |  |  |  |  |  |  |  |  |
-|  |  |  |  |  |  | 46 742 | 2 680 |  |  | 46 345 | 3 145 | 1 292 |
-| Total ETP Total ETPT |  | 47 573 47 564 | 3 486 3 486 | 1 372 1 372 |  |  |  |  |  |  |  |  |
-|  |  |  |  |  |  | 47 833 | 2 680 |  |  | 47 309 | 3 145 | 1 292 |
+| Intitulé de l’opérateur |  | Réalisation 2014 (1) › ETPT rémunérés par ce programme (2) | Réalisation 2014 (1) › ETP / ETPT rémunérés par les opérateurs › sous plafond | Réalisation 2014 (1) › ETP / ETPT rémunérés par les opérateurs › hors plafond | Réalisation 2014 (1) › ETP / ETPT rémunérés par les opérateurs › dont contrats aidés | Prévision 2015 (3) › ETPT rémunérés par ce programme (2) | Prévision 2015 (3) › ETP / ETPT rémunérés par les opérateurs › sous plafond | Prévision 2015 (3) › ETP / ETPT rémunérés par les opérateurs › hors plafond | Prévision 2015 (3) › ETP / ETPT rémunérés par les opérateurs › dont contrats aidés | Réalisation 2015 › ETPT rémunérés par ce programme (2) | Réalisation 2015 › ETP / ETPT rémunérés par les opérateurs › sous plafond | Réalisation 2015 › ETP / ETPT rémunérés par les opérateurs › hors plafond | Réalisation 2015 › ETP / ETPT rémunérés par les opérateurs › dont contrats aidés |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| EPIDe - Etablissement public d'insertion de la défense | ETP |  | 926 917 |  |  |  |  |  |  |  |  |  |  |
+| + | ETPT |  |  |  |  |  | 1 076 |  |  |  | 952 |  |  |
+| Fonds de solidarité | ETP |  | 13 13 |  |  |  |  |  |  |  |  |  |  |
+| + | ETPT |  |  |  |  |  | 15 |  |  |  | 12 |  |  |
+| Pôle emploi | ETP |  | 46 634 46 634 | 3 486 3 486 | 1 372 1 372 |  |  |  |  |  |  |  |  |
+| + | ETPT |  |  |  |  |  | 46 742 | 2 680 |  |  | 46 345 | 3 145 | 1 292 |
+| Total ETP Total ETPT | ETP |  | 47 573 47 564 | 3 486 3 486 | 1 372 1 372 |  |  |  |  |  |  |  |  |
+| + | ETPT |  |  |  |  |  | 47 833 | 2 680 |  |  | 47 309 | 3 145 | 1 292 |
 <!-- /tableau -->
 
 (1) La réalisation 2014 reprend la présentation du RAP 2014. (2) Emplois des opérateurs inclus dans le plafond d'emplois du ministère. (3) La prévision 2015 fait référence aux plafonds votés en Loi de finances initiale 2015 ou, le cas échéant, en Loi de finances rectificative 2015.
@@ -2767,15 +2767,15 @@ En 2015, les dépenses d’intervention s’élèvent à 2 846 M€ (voir volet 
 
 Avertissement
 
-<!-- tableau id=p078-t182 pages=78 unite="(en milliers d’euros)" -->
+<!-- tableau id=p078-t182 pages=78 unite="(en milliers d’euros)" lignes="Prévision 2015|Consommation 2015" -->
 Les dépenses présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
 
-| Destination Prévision 2015 Consommation 2015 | Personnel | Fonctionnement | Intervention | Investissement | Total |
-| --- | --- | --- | --- | --- | --- |
-|  | 1 178 | 1 448 | 2 881 394 | 246 | 2 884 266 |
-|  | 832 | 663 | 3 055 027 | 150 | 3 056 672 |
-| Total des crédits prévus | 1 178 | 1 448 | 2 881 394 | 246 | 2 884 266 |
-| Total des crédits consommés | 832 | 663 | 3 055 027 | 150 | 3 056 672 |
+| Destination |  | Personnel | Fonctionnement | Intervention | Investissement | Total |
+| --- | --- | --- | --- | --- | --- | --- |
+|  | Prévision 2015 | 1 178 | 1 448 | 2 881 394 | 246 | 2 884 266 |
+| + | Consommation 2015 | 832 | 663 | 3 055 027 | 150 | 3 056 672 |
+| Total des crédits prévus |  | 1 178 | 1 448 | 2 881 394 | 246 | 2 884 266 |
+| Total des crédits consommés |  | 832 | 663 | 3 055 027 | 150 | 3 056 672 |
 <!-- /tableau -->
 
 ### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -2913,15 +2913,15 @@ Concernant Pôle emploi, l’année 2015 a été marquée par la mise en œuvre 
 
 Avertissement
 
-<!-- tableau id=p081-t448 pages=81 unite="(en milliers d’euros)" -->
+<!-- tableau id=p081-t448 pages=81 unite="(en milliers d’euros)" lignes="Prévision 2015|Consommation 2015" -->
 Les dépenses présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
 
-| Destination Prévision 2015 Consommation 2015 | Personnel | Fonctionnement | Intervention | Investissement | Total |
-| --- | --- | --- | --- | --- | --- |
-|  | 3 204 900 | 926 000 | 823 800 | 159 200 | 5 113 900 |
-|  | 3 183 456 | 1 166 767 | 955 907 | 151 461 | 5 457 591 |
-| Total des crédits prévus | 3 204 900 | 926 000 | 823 800 | 159 200 | 5 113 900 |
-| Total des crédits consommés | 3 183 456 | 1 166 767 | 955 907 | 151 461 | 5 457 591 |
+| Destination |  | Personnel | Fonctionnement | Intervention | Investissement | Total |
+| --- | --- | --- | --- | --- | --- | --- |
+|  | Prévision 2015 | 3 204 900 | 926 000 | 823 800 | 159 200 | 5 113 900 |
+| + | Consommation 2015 | 3 183 456 | 1 166 767 | 955 907 | 151 461 | 5 457 591 |
+| Total des crédits prévus |  | 3 204 900 | 926 000 | 823 800 | 159 200 | 5 113 900 |
+| Total des crédits consommés |  | 3 183 456 | 1 166 767 | 955 907 | 151 461 | 5 457 591 |
 <!-- /tableau -->
 
 ### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -5270,15 +5270,15 @@ Tableau de financement abrégé (en milliers d’euros)
 
 Avertissement
 
-<!-- tableau id=p140-t377 pages=140 unite="(en milliers d’euros)" -->
+<!-- tableau id=p140-t377 pages=140 unite="(en milliers d’euros)" lignes="Prévision 2015|Consommation 2015" -->
 Les dépenses présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
 
-| Destination Prévision 2015 Consommation 2015 | Personnel | Fonctionnement | Intervention | Investissement | Total |
-| --- | --- | --- | --- | --- | --- |
-|  | 5 940 | 2 192 |  | 364 | 8 496 |
-|  | 6 232 | 2 203 |  | 185 | 8 620 |
-| Total des crédits prévus | 5 940 | 2 192 |  | 364 | 8 496 |
-| Total des crédits consommés | 6 232 | 2 203 |  | 185 | 8 620 |
+| Destination |  | Personnel | Fonctionnement | Intervention | Investissement | Total |
+| --- | --- | --- | --- | --- | --- | --- |
+|  | Prévision 2015 | 5 940 | 2 192 |  | 364 | 8 496 |
+| + | Consommation 2015 | 6 232 | 2 203 |  | 185 | 8 620 |
+| Total des crédits prévus |  | 5 940 | 2 192 |  | 364 | 8 496 |
+| Total des crédits consommés |  | 6 232 | 2 203 |  | 185 | 8 620 |
 <!-- /tableau -->
 
 ### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -6382,15 +6382,15 @@ Les principales différences entre le budget initial 2015 et le compte financier
 
 Avertissement
 
-<!-- tableau id=p170-t182 pages=170 unite="(en milliers d’euros)" -->
+<!-- tableau id=p170-t182 pages=170 unite="(en milliers d’euros)" lignes="Prévision 2015|Consommation 2015" -->
 Les dépenses présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
 
-| Destination Prévision 2015 Consommation 2015 | Personnel | Fonctionnement | Intervention | Investissement | Total |
-| --- | --- | --- | --- | --- | --- |
-| Dépenses de l'ANACT | 5 792 | 8 431 | 2 000 | 686 | 16 909 |
-|  | 5 481 | 6 918 | 2 183 | 597 | 15 179 |
-| Total des crédits prévus | 5 792 | 8 431 | 2 000 | 686 | 16 909 |
-| Total des crédits consommés | 5 481 | 6 918 | 2 183 | 597 | 15 179 |
+| Destination |  | Personnel | Fonctionnement | Intervention | Investissement | Total |
+| --- | --- | --- | --- | --- | --- | --- |
+| Dépenses de l'ANACT | Prévision 2015 | 5 792 | 8 431 | 2 000 | 686 | 16 909 |
+| + | Consommation 2015 | 5 481 | 6 918 | 2 183 | 597 | 15 179 |
+| Total des crédits prévus |  | 5 792 | 8 431 | 2 000 | 686 | 16 909 |
+| Total des crédits consommés |  | 5 481 | 6 918 | 2 183 | 597 | 15 179 |
 <!-- /tableau -->
 
 Les légers écarts constatés en 2015, entre le compte de résultat prévisionnel et le tableau des dépenses par destination, sont liés à des retraitements de charges calculées.
@@ -8538,15 +8538,15 @@ Tableau de financement abrégé (en milliers d’euros)
 
 Avertissement
 
-<!-- tableau id=p220-t377 pages=220 unite="(en milliers d’euros)" -->
+<!-- tableau id=p220-t377 pages=220 unite="(en milliers d’euros)" lignes="Prévision 2015|Consommation 2015" -->
 Les dépenses présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
 
-| Destination Prévision 2015 Consommation 2015 | Personnel | Fonctionnement | Intervention | Investissement | Total |
-| --- | --- | --- | --- | --- | --- |
-| Dépense de l'opérateur | 3 792 | 1 591 |  | 6 | 5 389 |
-|  | 3 540 | 1 058 |  |  | 4 598 |
-| Total des crédits prévus | 3 792 | 1 591 |  | 6 | 5 389 |
-| Total des crédits consommés | 3 540 | 1 058 |  |  | 4 598 |
+| Destination |  | Personnel | Fonctionnement | Intervention | Investissement | Total |
+| --- | --- | --- | --- | --- | --- | --- |
+| Dépense de l'opérateur | Prévision 2015 | 3 792 | 1 591 |  | 6 | 5 389 |
+| + | Consommation 2015 | 3 540 | 1 058 |  |  | 4 598 |
+| Total des crédits prévus |  | 3 792 | 1 591 |  | 6 | 5 389 |
+| Total des crédits consommés |  | 3 540 | 1 058 |  |  | 4 598 |
 <!-- /tableau -->
 
 ### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR

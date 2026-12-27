@@ -2885,15 +2885,15 @@ Le montant total des produits est de 6,00 M €. Ce montant comprend :
 
 ### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p077-t626 pages=77 unite="(en milliers d'euros)" -->
+<!-- tableau id=p077-t626 pages=77 unite="(en milliers d'euros)" lignes="Budget initial|Compte financier *" -->
 DÉPENSES PAR DESTINATION
 
-| Destination Budget initial Compte financier * | Personnel | Fonctionnement | Intervention | Investissement | Total |
-| --- | --- | --- | --- | --- | --- |
-| Aucune destination indiquée | 3 273 100 | 906 400 | 1 076 400 | 149 300 | 5 405 200 |
-|  | 3 236 884 | 1 109 900 | 1 563 325 | 189 500 | 6 099 609 |
-| Total | 3 273 100 | 906 400 | 1 076 400 | 149 300 | 5 405 200 |
-|  | 3 236 884 | 1 109 900 | 1 563 325 | 189 500 | 6 099 609 |
+| Destination |  | Personnel | Fonctionnement | Intervention | Investissement | Total |
+| --- | --- | --- | --- | --- | --- | --- |
+| Aucune destination indiquée | Budget initial | 3 273 100 | 906 400 | 1 076 400 | 149 300 | 5 405 200 |
+| + | Compte financier * | 3 236 884 | 1 109 900 | 1 563 325 | 189 500 | 6 099 609 |
+| Total | Budget initial | 3 273 100 | 906 400 | 1 076 400 | 149 300 | 5 405 200 |
+| + | Compte financier * | 3 236 884 | 1 109 900 | 1 563 325 | 189 500 | 6 099 609 |
 
 * Étape du processus de validation du compte financier non indiquée
 <!-- /tableau -->
@@ -5676,15 +5676,15 @@ En dehors des subventions publiques, Centre INFFO perçoit des recettes de servi
 
 ### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p146-t141 pages=146 unite="(en milliers d'euros)" -->
+<!-- tableau id=p146-t141 pages=146 unite="(en milliers d'euros)" lignes="Budget initial|Compte financier *" -->
 DÉPENSES PAR DESTINATION
 
-| Destination Budget initial Compte financier * | Personnel | Fonctionnement | Intervention | Investissement | Total |
-| --- | --- | --- | --- | --- | --- |
-| Aucune destination indiquée | 6 018 | 2 554 | 0 | 0 | 8 572 |
-|  | 5 566 | 3 151 | 0 | 0 | 8 716 |
-| Total | 6 018 | 2 554 | 0 | 0 | 8 572 |
-|  | 5 566 | 3 151 | 0 | 0 | 8 716 |
+| Destination |  | Personnel | Fonctionnement | Intervention | Investissement | Total |
+| --- | --- | --- | --- | --- | --- | --- |
+| Aucune destination indiquée | Budget initial | 6 018 | 2 554 | 0 | 0 | 8 572 |
+| + | Compte financier * | 5 566 | 3 151 | 0 | 0 | 8 716 |
+| Total | Budget initial | 6 018 | 2 554 | 0 | 0 | 8 572 |
+| + | Compte financier * | 5 566 | 3 151 | 0 | 0 | 8 716 |
 
 * Étape du processus de validation du compte financier non indiquée
 <!-- /tableau -->
@@ -5807,15 +5807,15 @@ A ces dépenses d’intervention s’ajoutent un budget de fonctionnement et d�
 
 ### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p148-t545 pages=148 unite="(en milliers d'euros)" -->
+<!-- tableau id=p148-t545 pages=148 unite="(en milliers d'euros)" lignes="Budget initial|Compte financier *" -->
 DÉPENSES PAR DESTINATION
 
-| Destination Budget initial Compte financier * | Personnel | Fonctionnement | Intervention | Investissement | Total |
-| --- | --- | --- | --- | --- | --- |
-| Montant | 8 452 | 9 810 | 2 834 693 | 2 248 | 2 855 203 |
-|  | 0 | 0 | 0 | 0 | 0 |
-| Total | 8 452 | 9 810 | 2 834 693 | 2 248 | 2 855 203 |
-|  | 0 | 0 | 0 | 0 | 0 |
+| Destination |  | Personnel | Fonctionnement | Intervention | Investissement | Total |
+| --- | --- | --- | --- | --- | --- | --- |
+| Montant | Budget initial | 8 452 | 9 810 | 2 834 693 | 2 248 | 2 855 203 |
+| + | Compte financier * | 0 | 0 | 0 | 0 | 0 |
+| Total | Budget initial | 8 452 | 9 810 | 2 834 693 | 2 248 | 2 855 203 |
+| + | Compte financier * | 0 | 0 | 0 | 0 | 0 |
 
 * Étape du processus de validation du compte financier non indiquée
 <!-- /tableau -->
@@ -9608,15 +9608,15 @@ AUTORISATIONS BUDGÉTAIRES
 
 ### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p244-t568 pages=244 unite="(en milliers d'euros)" -->
+<!-- tableau id=p244-t568 pages=244 unite="(en milliers d'euros)" lignes="Budget initial|Compte financier *" -->
 DÉPENSES PAR DESTINATION
 
-| Destination Budget initial Compte financier * | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| INTEFP | 8 676 | 9 321 | 8 746 | 0 | 0 | 657 | 657 | 18 654 | 18 080 |
-|  | 7 853 | 8 417 | 7 951 | 0 | 0 | 367 | 405 | 16 637 | 16 209 |
-| Total | 8 676 | 9 321 | 8 746 | 0 | 0 | 657 | 657 | 18 654 | 18 080 |
-|  | 7 853 | 8 417 | 7 951 | 0 | 0 | 367 | 405 | 16 637 | 16 209 |
+| Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| INTEFP | Budget initial | 8 676 | 9 321 | 8 746 | 0 | 0 | 657 | 657 | 18 654 | 18 080 |
+| + | Compte financier * | 7 853 | 8 417 | 7 951 | 0 | 0 | 367 | 405 | 16 637 | 16 209 |
+| Total | Budget initial | 8 676 | 9 321 | 8 746 | 0 | 0 | 657 | 657 | 18 654 | 18 080 |
+| + | Compte financier * | 7 853 | 8 417 | 7 951 | 0 | 0 | 367 | 405 | 16 637 | 16 209 |
 
 * Étape du processus de validation du compte financier non indiquée
 <!-- /tableau -->

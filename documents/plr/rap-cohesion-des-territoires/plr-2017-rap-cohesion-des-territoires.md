@@ -4761,15 +4761,15 @@ S’agissant des autres produits, la baisse constatée entre 2016 et 2017 (-1,3 
 
 Avertissement
 
-<!-- tableau id=p145-t569 pages=145 unite="(en milliers d’euros)" -->
+<!-- tableau id=p145-t569 pages=145 unite="(en milliers d’euros)" lignes="Budget initial 2017|Compte de résultat 2017 (1)" -->
 Les dépenses présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
 
-| Destination › Budget initial 2017 Compte de résultat 2017 (1) | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Dépenses de l'opérateur par destinations | 15 785 | 2 751 | 3 939 | 0 | 0 | 1 320 | 1 240 | 19 856 | 20 964 |
-|  | 15 104 | 10 034 | 3 021 | 0 | 0 | 1 288 | 622 | 26 426 | 18 747 |
-| Budget initial 2017 | 15 785 | 2 751 | 3 939 | 0 | 0 | 1 320 | 1 240 | 19 856 | 20 964 |
-| Compte financier 2017 (1) | 15 104 | 10 034 | 3 021 | 0 | 0 | 1 288 | 622 | 26 426 | 18 747 |
+| Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Dépenses de l'opérateur par destinations | Budget initial 2017 | 15 785 | 2 751 | 3 939 | 0 | 0 | 1 320 | 1 240 | 19 856 | 20 964 |
+| + | Compte de résultat 2017 (1) | 15 104 | 10 034 | 3 021 | 0 | 0 | 1 288 | 622 | 26 426 | 18 747 |
+| Budget initial 2017 |  | 15 785 | 2 751 | 3 939 | 0 | 0 | 1 320 | 1 240 | 19 856 | 20 964 |
+| Compte financier 2017 (1) |  | 15 104 | 10 034 | 3 021 | 0 | 0 | 1 288 | 622 | 26 426 | 18 747 |
 <!-- /tableau -->
 
 (1) Voté ou soumis à l’approbation du conseil d’administration ou soumis à certification du commissaire aux comptes.

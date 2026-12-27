@@ -1024,28 +1024,28 @@ Preuve de son engagement en la matière, France Télévisions a signé en juille
 
 ##### AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p031-t263 pages=31 -->
+<!-- tableau id=p031-t263 pages=31 lignes="LFI 2022|PLF 2023" -->
 AUTORISATIONS D'ENGAGEMENT
 
-| Action / Sous-action LFI 2022 PLF 2023 | Titre 7 Dépenses d’opérations financières | FdC et AdP attendus |
-| --- | --- | --- |
-| 01 – France Télévisions | 2 406 803 300 | 0 |
-|  | 2 430 513 517 | 0 |
-| Totaux | 2 406 803 300 | 0 |
-|  | 2 430 513 517 | 0 |
+| Action / Sous-action |  | Titre 7 Dépenses d’opérations financières | FdC et AdP attendus |
+| --- | --- | --- | --- |
+| 01 – France Télévisions | LFI 2022 | 2 406 803 300 | 0 |
+| + | PLF 2023 | 2 430 513 517 | 0 |
+| Totaux | LFI 2022 | 2 406 803 300 | 0 |
+| + | PLF 2023 | 2 430 513 517 | 0 |
 <!-- /tableau -->
 
 ##### CRÉDITS DE PAIEMENTS
 
-<!-- tableau id=p031-t398 pages=31 -->
+<!-- tableau id=p031-t398 pages=31 lignes="LFI 2022|PLF 2023" -->
 CRÉDITS DE PAIEMENTS
 
-| Action / Sous-action LFI 2022 PLF 2023 | Titre 7 Dépenses d’opérations financières | FdC et AdP attendus |
-| --- | --- | --- |
-| 01 – France Télévisions | 2 406 803 300 | 0 |
-|  | 2 430 513 517 | 0 |
-| Totaux | 2 406 803 300 | 0 |
-|  | 2 430 513 517 | 0 |
+| Action / Sous-action |  | Titre 7 Dépenses d’opérations financières | FdC et AdP attendus |
+| --- | --- | --- | --- |
+| 01 – France Télévisions | LFI 2022 | 2 406 803 300 | 0 |
+| + | PLF 2023 | 2 430 513 517 | 0 |
+| Totaux | LFI 2022 | 2 406 803 300 | 0 |
+| + | PLF 2023 | 2 430 513 517 | 0 |
 <!-- /tableau -->
 
 <!-- p. 32 -->
@@ -1475,28 +1475,28 @@ Conformément aux objectifs fixés par son COM 2020-2022, ARTE France entend obt
 
 ##### AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p045-t263 pages=45 -->
+<!-- tableau id=p045-t263 pages=45 lignes="LFI 2022|PLF 2023" -->
 AUTORISATIONS D'ENGAGEMENT
 
-| Action / Sous-action LFI 2022 PLF 2023 | Titre 7 Dépenses d’opérations financières | FdC et AdP attendus |
-| --- | --- | --- |
-| 01 – ARTE France | 278 645 663 | 0 |
-|  | 303 464 377 | 0 |
-| Totaux | 278 645 663 | 0 |
-|  | 303 464 377 | 0 |
+| Action / Sous-action |  | Titre 7 Dépenses d’opérations financières | FdC et AdP attendus |
+| --- | --- | --- | --- |
+| 01 – ARTE France | LFI 2022 | 278 645 663 | 0 |
+| + | PLF 2023 | 303 464 377 | 0 |
+| Totaux | LFI 2022 | 278 645 663 | 0 |
+| + | PLF 2023 | 303 464 377 | 0 |
 <!-- /tableau -->
 
 ##### CRÉDITS DE PAIEMENTS
 
-<!-- tableau id=p045-t398 pages=45 -->
+<!-- tableau id=p045-t398 pages=45 lignes="LFI 2022|PLF 2023" -->
 CRÉDITS DE PAIEMENTS
 
-| Action / Sous-action LFI 2022 PLF 2023 | Titre 7 Dépenses d’opérations financières | FdC et AdP attendus |
-| --- | --- | --- |
-| 01 – ARTE France | 278 645 663 | 0 |
-|  | 303 464 377 | 0 |
-| Totaux | 278 645 663 | 0 |
-|  | 303 464 377 | 0 |
+| Action / Sous-action |  | Titre 7 Dépenses d’opérations financières | FdC et AdP attendus |
+| --- | --- | --- | --- |
+| 01 – ARTE France | LFI 2022 | 278 645 663 | 0 |
+| + | PLF 2023 | 303 464 377 | 0 |
+| Totaux | LFI 2022 | 278 645 663 | 0 |
+| + | PLF 2023 | 303 464 377 | 0 |
 <!-- /tableau -->
 
 <!-- p. 46 -->
@@ -2062,28 +2062,28 @@ L’index d’égalité professionnelle femmes / hommes de Radio France se situe
 
 ##### AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p061-t263 pages=61 -->
+<!-- tableau id=p061-t263 pages=61 lignes="LFI 2022|PLF 2023" -->
 AUTORISATIONS D'ENGAGEMENT
 
-| Action / Sous-action LFI 2022 PLF 2023 | Titre 7 Dépenses d’opérations financières | FdC et AdP attendus |
-| --- | --- | --- |
-| 01 – Radio France | 588 791 670 | 0 |
-|  | 623 406 038 | 0 |
-| Totaux | 588 791 670 | 0 |
-|  | 623 406 038 | 0 |
+| Action / Sous-action |  | Titre 7 Dépenses d’opérations financières | FdC et AdP attendus |
+| --- | --- | --- | --- |
+| 01 – Radio France | LFI 2022 | 588 791 670 | 0 |
+| + | PLF 2023 | 623 406 038 | 0 |
+| Totaux | LFI 2022 | 588 791 670 | 0 |
+| + | PLF 2023 | 623 406 038 | 0 |
 <!-- /tableau -->
 
 ##### CRÉDITS DE PAIEMENTS
 
-<!-- tableau id=p061-t398 pages=61 -->
+<!-- tableau id=p061-t398 pages=61 lignes="LFI 2022|PLF 2023" -->
 CRÉDITS DE PAIEMENTS
 
-| Action / Sous-action LFI 2022 PLF 2023 | Titre 7 Dépenses d’opérations financières | FdC et AdP attendus |
-| --- | --- | --- |
-| 01 – Radio France | 588 791 670 | 0 |
-|  | 623 406 038 | 0 |
-| Totaux | 588 791 670 | 0 |
-|  | 623 406 038 | 0 |
+| Action / Sous-action |  | Titre 7 Dépenses d’opérations financières | FdC et AdP attendus |
+| --- | --- | --- | --- |
+| 01 – Radio France | LFI 2022 | 588 791 670 | 0 |
+| + | PLF 2023 | 623 406 038 | 0 |
+| Totaux | LFI 2022 | 588 791 670 | 0 |
+| + | PLF 2023 | 623 406 038 | 0 |
 <!-- /tableau -->
 
 <!-- p. 62 -->
@@ -2866,28 +2866,28 @@ FMM poursuit sa politique volontariste en faveur de l’égalité entre les femm
 
 ##### AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p083-t263 pages=83 -->
+<!-- tableau id=p083-t263 pages=83 lignes="LFI 2022|PLF 2023" -->
 AUTORISATIONS D'ENGAGEMENT
 
-| Action / Sous-action LFI 2022 PLF 2023 | Titre 7 Dépenses d’opérations financières | FdC et AdP attendus |
-| --- | --- | --- |
-| 01 – France Médias Monde | 259 562 750 | 0 |
-|  | 284 734 306 | 0 |
-| Totaux | 259 562 750 | 0 |
-|  | 284 734 306 | 0 |
+| Action / Sous-action |  | Titre 7 Dépenses d’opérations financières | FdC et AdP attendus |
+| --- | --- | --- | --- |
+| 01 – France Médias Monde | LFI 2022 | 259 562 750 | 0 |
+| + | PLF 2023 | 284 734 306 | 0 |
+| Totaux | LFI 2022 | 259 562 750 | 0 |
+| + | PLF 2023 | 284 734 306 | 0 |
 <!-- /tableau -->
 
 ##### CRÉDITS DE PAIEMENTS
 
-<!-- tableau id=p083-t398 pages=83 -->
+<!-- tableau id=p083-t398 pages=83 lignes="LFI 2022|PLF 2023" -->
 CRÉDITS DE PAIEMENTS
 
-| Action / Sous-action LFI 2022 PLF 2023 | Titre 7 Dépenses d’opérations financières | FdC et AdP attendus |
-| --- | --- | --- |
-| 01 – France Médias Monde | 259 562 750 | 0 |
-|  | 284 734 306 | 0 |
-| Totaux | 259 562 750 | 0 |
-|  | 284 734 306 | 0 |
+| Action / Sous-action |  | Titre 7 Dépenses d’opérations financières | FdC et AdP attendus |
+| --- | --- | --- | --- |
+| 01 – France Médias Monde | LFI 2022 | 259 562 750 | 0 |
+| + | PLF 2023 | 284 734 306 | 0 |
+| Totaux | LFI 2022 | 259 562 750 | 0 |
+| + | PLF 2023 | 284 734 306 | 0 |
 <!-- /tableau -->
 
 <!-- p. 84 -->
@@ -3423,28 +3423,28 @@ Depuis son instauration en 2018, l’index d’égalité professionnelle femmes 
 
 ##### AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p102-t263 pages=102 -->
+<!-- tableau id=p102-t263 pages=102 lignes="LFI 2022|PLF 2023" -->
 AUTORISATIONS D'ENGAGEMENT
 
-| Action / Sous-action LFI 2022 PLF 2023 | Titre 7 Dépenses d’opérations financières | FdC et AdP attendus |
-| --- | --- | --- |
-| 01 – Institut national de l'audiovisuel | 89 738 042 | 0 |
-|  | 93 629 039 | 0 |
-| Totaux | 89 738 042 | 0 |
-|  | 93 629 039 | 0 |
+| Action / Sous-action |  | Titre 7 Dépenses d’opérations financières | FdC et AdP attendus |
+| --- | --- | --- | --- |
+| 01 – Institut national de l'audiovisuel | LFI 2022 | 89 738 042 | 0 |
+| + | PLF 2023 | 93 629 039 | 0 |
+| Totaux | LFI 2022 | 89 738 042 | 0 |
+| + | PLF 2023 | 93 629 039 | 0 |
 <!-- /tableau -->
 
 ##### CRÉDITS DE PAIEMENTS
 
-<!-- tableau id=p102-t398 pages=102 -->
+<!-- tableau id=p102-t398 pages=102 lignes="LFI 2022|PLF 2023" -->
 CRÉDITS DE PAIEMENTS
 
-| Action / Sous-action LFI 2022 PLF 2023 | Titre 7 Dépenses d’opérations financières | FdC et AdP attendus |
-| --- | --- | --- |
-| 01 – Institut national de l'audiovisuel | 89 738 042 | 0 |
-|  | 93 629 039 | 0 |
-| Totaux | 89 738 042 | 0 |
-|  | 93 629 039 | 0 |
+| Action / Sous-action |  | Titre 7 Dépenses d’opérations financières | FdC et AdP attendus |
+| --- | --- | --- | --- |
+| 01 – Institut national de l'audiovisuel | LFI 2022 | 89 738 042 | 0 |
+| + | PLF 2023 | 93 629 039 | 0 |
+| Totaux | LFI 2022 | 89 738 042 | 0 |
+| + | PLF 2023 | 93 629 039 | 0 |
 <!-- /tableau -->
 
 <!-- p. 103 -->
@@ -3954,28 +3954,28 @@ TV5 Monde entend se maintenir à un niveau supérieur à 96 points sur 100 (exé
 
 ##### AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p116-t263 pages=116 -->
+<!-- tableau id=p116-t263 pages=116 lignes="LFI 2022|PLF 2023" -->
 AUTORISATIONS D'ENGAGEMENT
 
-| Action / Sous-action LFI 2022 PLF 2023 | Titre 7 Dépenses d’opérations financières | FdC et AdP attendus |
-| --- | --- | --- |
-| 01 – TV5 Monde | 77 774 350 | 0 |
-|  | 79 966 333 | 0 |
-| Totaux | 77 774 350 | 0 |
-|  | 79 966 333 | 0 |
+| Action / Sous-action |  | Titre 7 Dépenses d’opérations financières | FdC et AdP attendus |
+| --- | --- | --- | --- |
+| 01 – TV5 Monde | LFI 2022 | 77 774 350 | 0 |
+| + | PLF 2023 | 79 966 333 | 0 |
+| Totaux | LFI 2022 | 77 774 350 | 0 |
+| + | PLF 2023 | 79 966 333 | 0 |
 <!-- /tableau -->
 
 ##### CRÉDITS DE PAIEMENTS
 
-<!-- tableau id=p116-t398 pages=116 -->
+<!-- tableau id=p116-t398 pages=116 lignes="LFI 2022|PLF 2023" -->
 CRÉDITS DE PAIEMENTS
 
-| Action / Sous-action LFI 2022 PLF 2023 | Titre 7 Dépenses d’opérations financières | FdC et AdP attendus |
-| --- | --- | --- |
-| 01 – TV5 Monde | 77 774 350 | 0 |
-|  | 79 966 333 | 0 |
-| Totaux | 77 774 350 | 0 |
-|  | 79 966 333 | 0 |
+| Action / Sous-action |  | Titre 7 Dépenses d’opérations financières | FdC et AdP attendus |
+| --- | --- | --- | --- |
+| 01 – TV5 Monde | LFI 2022 | 77 774 350 | 0 |
+| + | PLF 2023 | 79 966 333 | 0 |
+| Totaux | LFI 2022 | 77 774 350 | 0 |
+| + | PLF 2023 | 79 966 333 | 0 |
 <!-- /tableau -->
 
 <!-- p. 117 -->

@@ -1733,13 +1733,13 @@ Ces subventions, versées aux associations sur l’ensemble du territoire, visen
 
 ### 02 – Architecture et espaces protégés
 
-<!-- tableau id=p054-t164 pages=54 -->
+<!-- tableau id=p054-t164 pages=54 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 02 – Architecture et espaces protégés
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 02 – Architecture et espaces protégés |  | 32 576 588 | 32 576 588 |  | 32 676 588 | 32 676 588 |
-|  |  | 31 130 038 | 31 130 038 |  | 31 030 957 | 31 030 957 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 02 – Architecture et espaces protégés | Prévision LFI y.c. FdC et AdP |  | 32 576 588 | 32 576 588 |  | 32 676 588 | 32 676 588 |
+| + | Réalisation |  | 31 130 038 | 31 130 038 |  | 31 030 957 | 31 030 957 |
 <!-- /tableau -->
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -1844,13 +1844,13 @@ L’écart à la LFI, d’un montant de 0,57 M€ en AE=CP, s’explique par un
 
 ### 03 – Patrimoine des musées de France
 
-<!-- tableau id=p056-t268 pages=56 -->
+<!-- tableau id=p056-t268 pages=56 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 03 – Patrimoine des musées de France
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 03 – Patrimoine des musées de France |  | 345 834 941 | 345 834 941 |  | 350 092 477 | 350 092 477 |
-|  |  | 397 661 605 | 397 661 605 |  | 387 216 380 | 387 216 380 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 03 – Patrimoine des musées de France | Prévision LFI y.c. FdC et AdP |  | 345 834 941 | 345 834 941 |  | 350 092 477 | 350 092 477 |
+| + | Réalisation |  | 397 661 605 | 397 661 605 |  | 387 216 380 | 387 216 380 |
 <!-- /tableau -->
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -2280,13 +2280,13 @@ Au total et toutes natures de dépenses confondues, le Fonds du patrimoine a per
 
 ### 09 – Patrimoine archéologique
 
-<!-- tableau id=p066-t412 pages=66 -->
+<!-- tableau id=p066-t412 pages=66 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 09 – Patrimoine archéologique
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 09 – Patrimoine archéologique |  | 136 972 761 | 136 972 761 |  | 136 972 761 | 136 972 761 |
-|  |  | 153 783 097 | 153 783 097 |  | 159 401 386 | 159 401 386 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 09 – Patrimoine archéologique | Prévision LFI y.c. FdC et AdP |  | 136 972 761 | 136 972 761 |  | 136 972 761 | 136 972 761 |
+| + | Réalisation |  | 153 783 097 | 153 783 097 |  | 159 401 386 | 159 401 386 |
 <!-- /tableau -->
 
 Au total, l’exécution de l’action 9 s’élève à 153,78 M€ en AE et 159,40 M€ en CP :
@@ -12802,13 +12802,13 @@ Au titre de l’entreprenariat culturel, 1,06 M€ en AE et CP ont contribué, 
 
 ### 06 – Action culturelle internationale
 
-<!-- tableau id=p313-t387 pages=313 -->
+<!-- tableau id=p313-t387 pages=313 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 06 – Action culturelle internationale
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 06 – Action culturelle internationale |  | 7 385 969 | 7 385 969 |  | 7 385 969 | 7 385 969 |
-|  |  | 5 680 175 | 5 680 175 |  | 5 967 703 | 5 967 703 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 06 – Action culturelle internationale | Prévision LFI y.c. FdC et AdP |  | 7 385 969 | 7 385 969 |  | 7 385 969 | 7 385 969 |
+| + | Réalisation |  | 5 680 175 | 5 680 175 |  | 5 967 703 | 5 967 703 |
 <!-- /tableau -->
 
 Le montant des dépenses exécuté en 2020 sur le programme 224 au titre de l’action culturelle internationale s’élève à 5,68 M€ en AE et 5,97 M€ en CP.
@@ -12904,13 +12904,13 @@ Le soutien aux industries françaises à l’étranger s’opère notamment dans
 
 ### 07 – Fonctions de soutien du ministère
 
-<!-- tableau id=p316-t550 pages=316 -->
+<!-- tableau id=p316-t550 pages=316 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 07 – Fonctions de soutien du ministère
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 07 – Fonctions de soutien du ministère | 661 067 751 | 63 228 916 | 724 296 667 | 661 067 751 | 61 302 467 | 722 370 218 |
-|  | 650 091 504 | 39 186 117 | 689 277 621 | 650 091 504 | 65 928 756 | 716 020 260 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 07 – Fonctions de soutien du ministère | Prévision LFI y.c. FdC et AdP | 661 067 751 | 63 228 916 | 724 296 667 | 661 067 751 | 61 302 467 | 722 370 218 |
+| + | Réalisation | 650 091 504 | 39 186 117 | 689 277 621 | 650 091 504 | 65 928 756 | 716 020 260 |
 <!-- /tableau -->
 
 En 2020, 689,28 M€ en AE et 716,02 M€ en CP ont été exécutés sur l’action 7 du programme 224 dont 650,09 M€ en AE et en CP au titre des dépenses de personnel (titre 2) et 39,19 M€ en AE et 65,93 M€ en CP au titre des dépenses de fonctionnement du ministère de la Culture (hors titre 2).
@@ -14637,15 +14637,15 @@ AUTORISATIONS BUDGÉTAIRES
 
 ### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p354-t395 pages=354 unite="(en milliers d'euros)" -->
+<!-- tableau id=p354-t395 pages=354 unite="(en milliers d'euros)" lignes="Budget initial|Compte financier *" -->
 DÉPENSES PAR DESTINATION
 
-| Destination Budget initial Compte financier * | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Total | 33 340 | 34 162 | 32 787 | 920 | 920 | 11 076 | 11 419 | 79 498 | 78 466 |
-|  | 31 738 | 38 074 | 36 711 | 0 | 0 | 15 025 | 12 778 | 84 837 | 81 227 |
-| Total | 33 340 | 34 162 | 32 787 | 920 | 920 | 11 076 | 11 419 | 79 498 | 78 466 |
-|  | 31 738 | 38 074 | 36 711 | 0 | 0 | 15 025 | 12 778 | 84 837 | 81 227 |
+| Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Total | Budget initial | 33 340 | 34 162 | 32 787 | 920 | 920 | 11 076 | 11 419 | 79 498 | 78 466 |
+| + | Compte financier * | 31 738 | 38 074 | 36 711 | 0 | 0 | 15 025 | 12 778 | 84 837 | 81 227 |
+| Total | Budget initial | 33 340 | 34 162 | 32 787 | 920 | 920 | 11 076 | 11 419 | 79 498 | 78 466 |
+| + | Compte financier * | 31 738 | 38 074 | 36 711 | 0 | 0 | 15 025 | 12 778 | 84 837 | 81 227 |
 
 * Étape du processus de validation du compte financier non indiquée
 <!-- /tableau -->

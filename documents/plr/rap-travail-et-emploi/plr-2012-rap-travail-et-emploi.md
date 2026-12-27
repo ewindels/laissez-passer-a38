@@ -2700,13 +2700,13 @@ Tableau de financement abrégé (en milliers d’euros)
 
 ### DÉPENSES 2012 DE L’OPÉRATEUR PAR DESTINATION
 
-<!-- tableau id=p074-t560 pages=74 unite="(en milliers d’euros)" -->
+<!-- tableau id=p074-t560 pages=74 unite="(en milliers d’euros)" lignes=Prévision|Consommation -->
 Avertissement : Les dépenses 2012 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
 
-| Destination Prévision Consommation | Personnel | Fonctionnement | Intervention | Investissement | Total |
-| --- | --- | --- | --- | --- | --- |
-|  | 2 940 097 | 1 054 087 | 797 946 | 115 269 | 4 907 399 |
-|  | 2 942 171 | 1 147 131 | 888 677 | 148 793 | 5 126 772 |
+| Destination |  | Personnel | Fonctionnement | Intervention | Investissement | Total |
+| --- | --- | --- | --- | --- | --- | --- |
+|  | Prévision | 2 940 097 | 1 054 087 | 797 946 | 115 269 | 4 907 399 |
+| + | Consommation | 2 942 171 | 1 147 131 | 888 677 | 148 793 | 5 126 772 |
 <!-- /tableau -->
 
 ### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -5267,13 +5267,13 @@ Tableau de financement abrégé (en milliers d’euros)
 
 ### DÉPENSES 2012 DE L’OPÉRATEUR PAR DESTINATION
 
-<!-- tableau id=p137-t179 pages=137 unite="(en milliers d’euros)" -->
+<!-- tableau id=p137-t179 pages=137 unite="(en milliers d’euros)" lignes=Prévision|Consommation -->
 Avertissement : Les dépenses 2012 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
 
-| Destination Prévision Consommation | Personnel | Fonctionnement | Intervention | Investissement | Total |
-| --- | --- | --- | --- | --- | --- |
-|  | 6 352 | 3 934 | 0 | 182 | 10 468 |
-|  | 5 895 | 3 402 | 0 | 73 | 9 370 |
+| Destination |  | Personnel | Fonctionnement | Intervention | Investissement | Total |
+| --- | --- | --- | --- | --- | --- | --- |
+|  | Prévision | 6 352 | 3 934 | 0 | 182 | 10 468 |
+| + | Consommation | 5 895 | 3 402 | 0 | 73 | 9 370 |
 <!-- /tableau -->
 
 Comptes 2012 de l’association non présentés à la date de publication du RAP (avril 2013) : ces données sont donc provisoires.
@@ -6677,13 +6677,13 @@ Tableau de financement abrégé (en milliers d’euros)
 
 ### DÉPENSES 2012 DE L’OPÉRATEUR PAR DESTINATION
 
-<!-- tableau id=p175-t715 pages=175 unite="(en milliers d’euros)" -->
+<!-- tableau id=p175-t715 pages=175 unite="(en milliers d’euros)" lignes=Prévision|Consommation -->
 Avertissement : Les dépenses 2012 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
 
-| Destination Prévision Consommation | Personnel | Fonctionnement | Intervention | Investissement | Total |
-| --- | --- | --- | --- | --- | --- |
-|  | 5 641 | 8 036 | 2 400 | 347 | 16 424 |
-|  | 5 478 | 7 654 | 1 932 | 436 | 15 500 |
+| Destination |  | Personnel | Fonctionnement | Intervention | Investissement | Total |
+| --- | --- | --- | --- | --- | --- | --- |
+|  | Prévision | 5 641 | 8 036 | 2 400 | 347 | 16 424 |
+| + | Consommation | 5 478 | 7 654 | 1 932 | 436 | 15 500 |
 <!-- /tableau -->
 
 <!-- p. 176 -->
@@ -8736,13 +8736,13 @@ Tableau de financement abrégé (en milliers d’euros)
 
 ### DÉPENSES 2012 DE L’OPÉRATEUR PAR DESTINATION
 
-<!-- tableau id=p228-t715 pages=228 unite="(en milliers d’euros)" -->
+<!-- tableau id=p228-t715 pages=228 unite="(en milliers d’euros)" lignes=Prévision|Consommation -->
 Avertissement : Les dépenses 2012 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
 
-| Destination Prévision Consommation | Personnel | Fonctionnement | Intervention | Investissement | Total |
-| --- | --- | --- | --- | --- | --- |
-| Dépense de l’opérateur | 5 346 | 1 507 |  | 100 | 6 953 |
-|  | 4 492 | 1 336 |  | 76 | 5 904 |
+| Destination |  | Personnel | Fonctionnement | Intervention | Investissement | Total |
+| --- | --- | --- | --- | --- | --- | --- |
+| Dépense de l’opérateur | Prévision | 5 346 | 1 507 |  | 100 | 6 953 |
+| + | Consommation | 4 492 | 1 336 |  | 76 | 5 904 |
 <!-- /tableau -->
 
 <!-- p. 229 -->

@@ -1913,13 +1913,13 @@ La recette d’un montant de 66 000 € en provenance du Fonds européen pour le
 
 ### DÉPENSES 2011 DE L’OPÉRATEUR PAR DESTINATION
 
-<!-- tableau id=p055-t288 pages=55 unite="(en milliers d’euros)" -->
+<!-- tableau id=p055-t288 pages=55 unite="(en milliers d’euros)" lignes=Prévision|Consommation -->
 Avertissement : Les dépenses 2011 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
 
-| Destination Prévision Consommation | Personnel | Fonctionnement | Intervention | Investissement | Total |
-| --- | --- | --- | --- | --- | --- |
-| Dépenses totales | 23 611 | 10 638 |  | 526 | 34 775 |
-|  | 23 346 | 10 180 |  | 521 | 34 047 |
+| Destination |  | Personnel | Fonctionnement | Intervention | Investissement | Total |
+| --- | --- | --- | --- | --- | --- | --- |
+| Dépenses totales | Prévision | 23 611 | 10 638 |  | 526 | 34 775 |
+| + | Consommation | 23 346 | 10 180 |  | 521 | 34 047 |
 <!-- /tableau -->
 
 ### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR

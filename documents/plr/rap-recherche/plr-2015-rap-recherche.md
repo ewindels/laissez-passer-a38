@@ -3137,15 +3137,13 @@ Le contrat de partenariat portant sur la rénovation du parc zoologique de Vince
 
 La vétusté des installations du zoo, créé en 1931, a conduit à sa fermeture en 2008 et à imposer une profonde rénovation avec la conception et la réalisation d’un ensemble de cinq biozones, une sixième étant prévue ultérieurement. Le contrat, d’un montant de 136 M€ HT, est principalement financé par les ressources issues de l’exploitation du parc, l’État intervenant pour un montant forfaitaire de 30 M€, soldé en 2013.
 
-<!-- tableau id=p090-t462 pages=90 -->
+<!-- tableau id=p090-t462 pages=90 lignes="Autorisations d’engagement|Crédits de paiement" -->
 Après une période de travaux démarrée en septembre 2011, le parc zoologique est à nouveau en exploitation depuis 2014.
 
-| Autorisations d’engagement Crédits de paiement | Années antérieures › Prévision | Années antérieures › Consommation | 2014 › Prévision | 2014 › Consommation | 2015 › Prévision | 2015 › Consommation |
-| --- | --- | --- | --- | --- | --- | --- |
-| Investissement | 30 | 30 |  |  |  |  |
-|  | 30 | 30 |  |  |  |  |
-| Fonctionnement |  |  |  |  |  |  |
-| Financement |  |  |  |  |  |  |
+|  |  | Années antérieures › Prévision | Années antérieures › Consommation | 2014 › Prévision | 2014 › Consommation | 2015 › Prévision | 2015 › Consommation |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement Fonctionnement Financement | Autorisations d’engagement | 30 | 30 |  |  |  |  |
+| + | Crédits de paiement | 30 | 30 |  |  |  |  |
 <!-- /tableau -->
 
 ### CONTRAT DE PARTENARIAT / UNIVERSITE DE TOULOUSE-LE-MIRAIL (TOULOUSE II)
@@ -3277,15 +3275,14 @@ Le projet permet le transfert de l’UFR MIM et des 5 laboratoires (1250 étudia
 
 Le coût global de l’investissement s’élève à 32,55 M€ HT dont 31,41 M€ HT financé par l’Etat. Ce montant augmenté du dédit a été couvert par une AE de 36,84 M€ sur le programme 150 en 2015. Les frais de procédure engagés en 2014 ont été intégralement payés en 2014, soit 0,7 M€ en AE et CP.
 
-<!-- tableau id=p093-t671 pages=93 -->
+<!-- tableau id=p093-t671 pages=93 lignes="Autorisations d’engagement|Crédits de paiement" -->
 La mise en service est prévue en septembre 2017.
 
-| Autorisations d’engagement Crédits de paiement | Années antérieures › Prévision | Années antérieures › Consommation | 2014 › Prévision | 2014 › Consommation | 2015 › Prévision | 2015 › Consommation |
-| --- | --- | --- | --- | --- | --- | --- |
-| Investissement |  |  |  |  | 37 | 36,8 |
-| Fonctionnement |  |  | 0,7 | 0,7 | 1,2 |  |
-|  |  |  | 0,7 | 0,7 | 1,2 |  |
-| Financement |  |  |  |  |  |  |
+|  |  | Années antérieures › Prévision | Années antérieures › Consommation | 2014 › Prévision | 2014 › Consommation | 2015 › Prévision | 2015 › Consommation |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement |  |  |  |  |  | 37 | 36,8 |
+| Fonctionnement Financement | Autorisations d’engagement |  |  | 0,7 | 0,7 | 1,2 |  |
+| + | Crédits de paiement |  |  | 0,7 | 0,7 | 1,2 |  |
 <!-- /tableau -->
 
 <!-- p. 94 -->
@@ -5632,15 +5629,15 @@ Recettes - budget réalisé provisoire 2015 (en milliers d'euros)
 
 Avertissement
 
-<!-- tableau id=p151-t425 pages=151 unite="(en milliers d’euros)" -->
+<!-- tableau id=p151-t425 pages=151 unite="(en milliers d’euros)" lignes="Prévision 2015|Consommation 2015" -->
 Les dépenses présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
 
-| Destination Prévision 2015 Consommation 2015 | Personnel | Fonctionnement | Intervention | Investissement | Total |
-| --- | --- | --- | --- | --- | --- |
-| 114 - Immobilier | 5 375 | 27 129 |  | 108 216 | 140 720 |
-|  | 4 779 | 26 361 |  | 85 161 | 116 301 |
-| Total des crédits prévus | 5 375 | 27 129 |  | 108 216 | 140 720 |
-| Total des crédits consommés | 4 779 | 26 361 |  | 85 161 | 116 301 |
+| Destination |  | Personnel | Fonctionnement | Intervention | Investissement | Total |
+| --- | --- | --- | --- | --- | --- | --- |
+| 114 - Immobilier | Prévision 2015 | 5 375 | 27 129 |  | 108 216 | 140 720 |
+| + | Consommation 2015 | 4 779 | 26 361 |  | 85 161 | 116 301 |
+| Total des crédits prévus |  | 5 375 | 27 129 |  | 108 216 | 140 720 |
+| Total des crédits consommés |  | 4 779 | 26 361 |  | 85 161 | 116 301 |
 <!-- /tableau -->
 
 ### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -17843,15 +17840,15 @@ Depuis 2012, la subvention pour charges de service public est intégralement ver
 
 Avertissement
 
-<!-- tableau id=p474-t501 pages=474 unite="(en milliers d’euros)" -->
+<!-- tableau id=p474-t501 pages=474 unite="(en milliers d’euros)" lignes="Prévision 2015|Consommation 2015" -->
 Les dépenses présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
 
-| Destination Prévision 2015 Consommation 2015 | Personnel | Fonctionnement | Intervention | Investissement | Total |
-| --- | --- | --- | --- | --- | --- |
-|  | 57 290 | 38 691 | 2 844 | 14 392 | 113 217 |
-|  | 55 009 | 40 116 | 2 988 | 11 435 | 109 548 |
-| Total des crédits prévus | 57 290 | 38 691 | 2 844 | 14 392 | 113 217 |
-| Total des crédits consommés | 55 009 | 40 116 | 2 988 | 11 435 | 109 548 |
+| Destination |  | Personnel | Fonctionnement | Intervention | Investissement | Total |
+| --- | --- | --- | --- | --- | --- | --- |
+|  | Prévision 2015 | 57 290 | 38 691 | 2 844 | 14 392 | 113 217 |
+| + | Consommation 2015 | 55 009 | 40 116 | 2 988 | 11 435 | 109 548 |
+| Total des crédits prévus |  | 57 290 | 38 691 | 2 844 | 14 392 | 113 217 |
+| Total des crédits consommés |  | 55 009 | 40 116 | 2 988 | 11 435 | 109 548 |
 <!-- /tableau -->
 
 <!-- p. 475 -->
@@ -18012,15 +18009,15 @@ La CAF se situe  à 2 117 k€, en raison de la progression du résultat et des 
 
 Avertissement
 
-<!-- tableau id=p478-t592 pages=478 unite="(en milliers d’euros)" -->
+<!-- tableau id=p478-t592 pages=478 unite="(en milliers d’euros)" lignes="Prévision 2015|Consommation 2015" -->
 Les dépenses présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
 
-| Destination Prévision 2015 Consommation 2015 | Personnel | Fonctionnement | Intervention | Investissement | Total |
-| --- | --- | --- | --- | --- | --- |
-|  | 5 817 | 4 650 | 769 | 29 497 | 40 733 |
-|  | 5 874 | 4 737 | 769 | 18 222 | 29 602 |
-| Total des crédits prévus | 5 817 | 4 650 | 769 | 29 497 | 40 733 |
-| Total des crédits consommés | 5 874 | 4 737 | 769 | 18 222 | 29 602 |
+| Destination |  | Personnel | Fonctionnement | Intervention | Investissement | Total |
+| --- | --- | --- | --- | --- | --- | --- |
+|  | Prévision 2015 | 5 817 | 4 650 | 769 | 29 497 | 40 733 |
+| + | Consommation 2015 | 5 874 | 4 737 | 769 | 18 222 | 29 602 |
+| Total des crédits prévus |  | 5 817 | 4 650 | 769 | 29 497 | 40 733 |
+| Total des crédits consommés |  | 5 874 | 4 737 | 769 | 18 222 | 29 602 |
 <!-- /tableau -->
 
 <!-- p. 479 -->
@@ -18162,15 +18159,15 @@ Depuis 2012, la subvention pour charges de service public est intégralement ver
 
 Avertissement
 
-<!-- tableau id=p482-t182 pages=482 unite="(en milliers d’euros)" -->
+<!-- tableau id=p482-t182 pages=482 unite="(en milliers d’euros)" lignes="Prévision 2015|Consommation 2015" -->
 Les dépenses présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
 
-| Destination Prévision 2015 Consommation 2015 | Personnel | Fonctionnement | Intervention | Investissement | Total |
-| --- | --- | --- | --- | --- | --- |
-|  | 117 377 | 36 293 | 1 672 | 24 490 | 179 832 |
-|  | 108 984 | 39 285 | 1 856 | 18 928 | 169 053 |
-| Total des crédits prévus | 117 377 | 36 293 | 1 672 | 24 490 | 179 832 |
-| Total des crédits consommés | 108 984 | 39 285 | 1 856 | 18 928 | 169 053 |
+| Destination |  | Personnel | Fonctionnement | Intervention | Investissement | Total |
+| --- | --- | --- | --- | --- | --- | --- |
+|  | Prévision 2015 | 117 377 | 36 293 | 1 672 | 24 490 | 179 832 |
+| + | Consommation 2015 | 108 984 | 39 285 | 1 856 | 18 928 | 169 053 |
+| Total des crédits prévus |  | 117 377 | 36 293 | 1 672 | 24 490 | 179 832 |
+| Total des crédits consommés |  | 108 984 | 39 285 | 1 856 | 18 928 | 169 053 |
 <!-- /tableau -->
 
 ### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -18305,15 +18302,15 @@ Une actualisation du schéma pluriannuel de stratégie immobilière (SPSI) du LN
 
 Avertissement
 
-<!-- tableau id=p485-t312 pages=485 unite="(en milliers d’euros)" -->
+<!-- tableau id=p485-t312 pages=485 unite="(en milliers d’euros)" lignes="Prévision 2015|Consommation 2015" -->
 Les dépenses présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
 
-| Destination Prévision 2015 Consommation 2015 | Personnel | Fonctionnement | Intervention | Investissement | Total |
-| --- | --- | --- | --- | --- | --- |
-| LNE | 53 705 | 25 905 |  | 5 000 | 84 610 |
-|  | 53 413 | 26 322 |  | 4 469 | 84 204 |
-| Total des crédits prévus | 53 705 | 25 905 |  | 5 000 | 84 610 |
-| Total des crédits consommés | 53 413 | 26 322 |  | 4 469 | 84 204 |
+| Destination |  | Personnel | Fonctionnement | Intervention | Investissement | Total |
+| --- | --- | --- | --- | --- | --- | --- |
+| LNE | Prévision 2015 | 53 705 | 25 905 |  | 5 000 | 84 610 |
+| + | Consommation 2015 | 53 413 | 26 322 |  | 4 469 | 84 204 |
+| Total des crédits prévus |  | 53 705 | 25 905 |  | 5 000 | 84 610 |
+| Total des crédits consommés |  | 53 413 | 26 322 |  | 4 469 | 84 204 |
 <!-- /tableau -->
 
 Le compte de tiers (3 605 k€) se décompose en 2 803 k€ de fonctionnement pour les autres laboratoires nationaux de métrologie, de 1 535 k€ de subvention d’investissement pour les autres laboratoires nationaux de métrologie, de 2 610 k€ de subvention d’investissement pour le LNE enregistrée en compte de tiers dans l’attente d’être comptabilisée, et de - 3 343 k€ correspondant à la partie de subvention d’investissement comptabilisée et engagée par le LNE en 2015 pour investir (poste ressources de l’État du tableau de financement).
@@ -20220,15 +20217,15 @@ Au titre des investissements, l’établissement enregistre en 2015 plusieurs do
 
 Avertissement
 
-<!-- tableau id=p538-t564 pages=538 unite="(en milliers d’euros)" -->
+<!-- tableau id=p538-t564 pages=538 unite="(en milliers d’euros)" lignes="Prévision 2015|Consommation 2015" -->
 Les dépenses présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
 
-| Destination Prévision 2015 Consommation 2015 | Personnel | Fonctionnement | Intervention | Investissement | Total |
-| --- | --- | --- | --- | --- | --- |
-| total | 69 174 | 51 407 |  | 21 113 | 141 694 |
-|  | 66 176 | 55 462 | 0 | 10 230 | 131 868 |
-| Total des crédits prévus | 69 174 | 51 407 |  | 21 113 | 141 694 |
-| Total des crédits consommés | 66 176 | 55 462 | 0 | 10 230 | 131 868 |
+| Destination |  | Personnel | Fonctionnement | Intervention | Investissement | Total |
+| --- | --- | --- | --- | --- | --- | --- |
+| total | Prévision 2015 | 69 174 | 51 407 |  | 21 113 | 141 694 |
+| + | Consommation 2015 | 66 176 | 55 462 | 0 | 10 230 | 131 868 |
+| Total des crédits prévus |  | 69 174 | 51 407 |  | 21 113 | 141 694 |
+| Total des crédits consommés |  | 66 176 | 55 462 | 0 | 10 230 | 131 868 |
 <!-- /tableau -->
 
 Concernant les dépenses de personnels, l’écart entre la prévision et la réalisation résulte avant tout d’une sous-consommation de crédits en lien direct avec les évènements de l’année. De même, le taux de consommation des investissements est particulièrement faible en 2015 (-10 M€ par rapport à la prévision du BI) en raison en grande partie à la fois du report de l’ouverture du centre commercial Vill’up (de mars 2015 vers octobre 2015) et du sinistre survenu en août, qui a bloqué la plupart des projets de travaux de l’établissement.
@@ -21521,15 +21518,15 @@ Tableau de financement abrégé (en milliers d’euros)
 
 Avertissement
 
-<!-- tableau id=p574-t390 pages=574 unite="(en milliers d’euros)" -->
+<!-- tableau id=p574-t390 pages=574 unite="(en milliers d’euros)" lignes="Prévision 2015|Consommation 2015" -->
 Les dépenses présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
 
-| Destination Prévision 2015 Consommation 2015 | Personnel | Fonctionnement | Intervention | Investissement | Total |
-| --- | --- | --- | --- | --- | --- |
-| TOTAL | 3 349 | 2 526 | 3 199 | 90 | 9 164 |
-|  | 3 467 | 2 688 | 3 387 | 30 | 9 572 |
-| Total des crédits prévus | 3 349 | 2 526 | 3 199 | 90 | 9 164 |
-| Total des crédits consommés | 3 467 | 2 688 | 3 387 | 30 | 9 572 |
+| Destination |  | Personnel | Fonctionnement | Intervention | Investissement | Total |
+| --- | --- | --- | --- | --- | --- | --- |
+| TOTAL | Prévision 2015 | 3 349 | 2 526 | 3 199 | 90 | 9 164 |
+| + | Consommation 2015 | 3 467 | 2 688 | 3 387 | 30 | 9 572 |
+| Total des crédits prévus |  | 3 349 | 2 526 | 3 199 | 90 | 9 164 |
+| Total des crédits consommés |  | 3 467 | 2 688 | 3 387 | 30 | 9 572 |
 <!-- /tableau -->
 
 ### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR

@@ -785,38 +785,38 @@ L’Établissement national des invalides de la marine (ENIM) gère le régime s
 
 #### 2008 / AUTORISATIONS D’ENGAGEMENT
 
-<!-- tableau id=p033-t254 pages=33 -->
+<!-- tableau id=p033-t254 pages=33 lignes="Prévision LFI 2008|Consommation 2008" -->
 2008 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI 2008 Consommation 2008 | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
-| --- | --- | --- | --- | --- | --- |
-| 01 | Pensions de retraite des marins | 711 300 000 |  | 711 300 000 | 711 300 000 |
-|  |  | -225 288 000 | 981 488 000 | 756 200 000 |  |
-| 02 | Prévoyance des marins |  |  |  |  |
-| 03 | Action sanitaire et sociale des marins | 7 700 000 |  | 7 700 000 | 7 700 000 |
-| Total des AE prévues en LFI |  | 719 000 000 |  | 719 000 000 | 719 000 000 |
-| Ouvertures par voie de FDC et ADP |  |  |  |  |  |
-| Ouvertures / annulations (hors FDC et ADP) |  | \+37 200 000 |  | \+37 200 000 |  |
-| Total des AE ouvertes |  | 756 200 000 |  | 756 200 000 |  |
-| Total des AE consommées |  | -225 288 000 | 981 488 000 | 756 200 000 |  |
+| Numéro et intitulé de l’action / sous-action | + |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
+| --- | --- | --- | --- | --- | --- | --- |
+| 01 | Pensions de retraite des marins | Prévision LFI 2008 | 711 300 000 |  | 711 300 000 | 711 300 000 |
+| + |  | Consommation 2008 | -225 288 000 | 981 488 000 | 756 200 000 |  |
+| 02 | Prévoyance des marins |  |  |  |  |  |
+| 03 | Action sanitaire et sociale des marins |  | 7 700 000 |  | 7 700 000 | 7 700 000 |
+| Total des AE prévues en LFI |  |  | 719 000 000 |  | 719 000 000 | 719 000 000 |
+| Ouvertures par voie de FDC et ADP |  |  |  |  |  |  |
+| Ouvertures / annulations (hors FDC et ADP) |  |  | \+37 200 000 |  | \+37 200 000 |  |
+| Total des AE ouvertes |  |  | 756 200 000 |  | 756 200 000 |  |
+| Total des AE consommées |  |  | -225 288 000 | 981 488 000 | 756 200 000 |  |
 <!-- /tableau -->
 
 #### 2008 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p033-t479 pages=33 -->
+<!-- tableau id=p033-t479 pages=33 lignes="Prévision LFI 2008|Consommation 2008" -->
 2008 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI 2008 Consommation 2008 | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
-| --- | --- | --- | --- | --- | --- |
-| 01 | Pensions de retraite des marins | 711 300 000 |  | 711 300 000 | 711 300 000 |
-|  |  | 0 | 756 200 000 | 756 200 000 |  |
-| 02 | Prévoyance des marins |  |  |  |  |
-| 03 | Action sanitaire et sociale des marins | 7 700 000 |  | 7 700 000 | 7 700 000 |
-| Total des CP prévus en LFI |  | 719 000 000 |  | 719 000 000 | 719 000 000 |
-| Ouvertures par voie de FDC et ADP |  |  |  |  |  |
-| Ouvertures / annulations (hors FDC et ADP) |  | \+37 200 000 |  | \+37 200 000 |  |
-| Total des CP ouverts |  | 756 200 000 |  | 756 200 000 |  |
-| Total des CP consommés |  | 0 | 756 200 000 | 756 200 000 |  |
+| Numéro et intitulé de l’action / sous-action | + |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
+| --- | --- | --- | --- | --- | --- | --- |
+| 01 | Pensions de retraite des marins | Prévision LFI 2008 | 711 300 000 |  | 711 300 000 | 711 300 000 |
+| + |  | Consommation 2008 | 0 | 756 200 000 | 756 200 000 |  |
+| 02 | Prévoyance des marins |  |  |  |  |  |
+| 03 | Action sanitaire et sociale des marins |  | 7 700 000 |  | 7 700 000 | 7 700 000 |
+| Total des CP prévus en LFI |  |  | 719 000 000 |  | 719 000 000 | 719 000 000 |
+| Ouvertures par voie de FDC et ADP |  |  |  |  |  |  |
+| Ouvertures / annulations (hors FDC et ADP) |  |  | \+37 200 000 |  | \+37 200 000 |  |
+| Total des CP ouverts |  |  | 756 200 000 |  | 756 200 000 |  |
+| Total des CP consommés |  |  | 0 | 756 200 000 | 756 200 000 |  |
 <!-- /tableau -->
 
 <!-- p. 34 -->
@@ -826,32 +826,32 @@ L’Établissement national des invalides de la marine (ENIM) gère le régime s
 
 #### 2007 / AUTORISATIONS D’ENGAGEMENT
 
-<!-- tableau id=p034-t255 pages=34 -->
+<!-- tableau id=p034-t255 pages=34 lignes="Prévision LFI 2007|Consommation 2007" -->
 2007 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI 2007 Consommation 2007 | + | Titre 3 Dépenses de fonctionnement | Total y.c. FDC et ADP |
-| --- | --- | --- | --- |
-| 01 | Pensions de retraite des marins | 710 900 000 | 710 900 000 |
-|  |  | 652 670 000 | 652 670 000 |
-| 02 | Prévoyance des marins | 0 | 0 |
-| 03 | Action sanitaire et sociale des marins | 7 700 000 | 7 700 000 |
-| Total des AE prévues en LFI |  | 718 600 000 | 718 600 000 |
-| Total des AE consommées |  | 652 670 000 | 652 670 000 |
+| Numéro et intitulé de l’action / sous-action | + |  | Titre 3 Dépenses de fonctionnement | Total y.c. FDC et ADP |
+| --- | --- | --- | --- | --- |
+| 01 | Pensions de retraite des marins | Prévision LFI 2007 | 710 900 000 | 710 900 000 |
+| + |  | Consommation 2007 | 652 670 000 | 652 670 000 |
+| 02 | Prévoyance des marins |  | 0 | 0 |
+| 03 | Action sanitaire et sociale des marins |  | 7 700 000 | 7 700 000 |
+| Total des AE prévues en LFI |  |  | 718 600 000 | 718 600 000 |
+| Total des AE consommées |  |  | 652 670 000 | 652 670 000 |
 <!-- /tableau -->
 
 #### 2007 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p034-t441 pages=34 -->
+<!-- tableau id=p034-t441 pages=34 lignes="Prévision LFI 2007|Consommation 2007" -->
 2007 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI 2007 Consommation 2007 | + | Titre 3 Dépenses de fonctionnement | Total y.c. FDC et ADP |
-| --- | --- | --- | --- |
-| 01 | Pensions de retraite des marins | 710 900 000 | 710 900 000 |
-|  |  | 652 670 000 | 652 670 000 |
-| 02 | Prévoyance des marins | 0 | 0 |
-| 03 | Action sanitaire et sociale des marins | 7 700 000 | 7 700 000 |
-| Total des CP prévus en LFI |  | 718 600 000 | 718 600 000 |
-| Total des CP consommés |  | 652 670 000 | 652 670 000 |
+| Numéro et intitulé de l’action / sous-action | + |  | Titre 3 Dépenses de fonctionnement | Total y.c. FDC et ADP |
+| --- | --- | --- | --- | --- |
+| 01 | Pensions de retraite des marins | Prévision LFI 2007 | 710 900 000 | 710 900 000 |
+| + |  | Consommation 2007 | 652 670 000 | 652 670 000 |
+| 02 | Prévoyance des marins |  | 0 | 0 |
+| 03 | Action sanitaire et sociale des marins |  | 7 700 000 | 7 700 000 |
+| Total des CP prévus en LFI |  |  | 718 600 000 | 718 600 000 |
+| Total des CP consommés |  |  | 652 670 000 | 652 670 000 |
 <!-- /tableau -->
 
 <!-- p. 35 -->
@@ -1120,20 +1120,20 @@ Le résultat de l’indicateur « dépenses de gestion pour un euro de dépenses
 
 #### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-<!-- tableau id=p045-t221 pages=45 -->
+<!-- tableau id=p045-t221 pages=45 lignes="Prévision LFI|Consommation" -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI Consommation | + | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Pensions de retraite des marins |  | 711 300 000 | 711 300 000 |  | 711 300 000 | 711 300 000 |
-|  |  |  | 756 200 000 | 756 200 000 |  | 756 200 000 | 756 200 000 |
-| 02 | Prévoyance des marins |  |  |  |  |  |  |
-| 03 | Action sanitaire et sociale des marins |  | 7 700 000 | 7 700 000 |  | 7 700 000 | 7 700 000 |
-| Total des crédits prévus en LFI |  |  | 719 000 000 | 719 000 000 |  | 719 000 000 | 719 000 000 |
-| Ouvertures / annulations y.c. FDC et ADP |  | 0 | \+37 200 000 | \+37 200 000 | 0 | \+37 200 000 | \+37 200 000 |
-| Total des crédits ouverts |  | 0 | 756 200 000 | 756 200 000 | 0 | 756 200 000 | 756 200 000 |
-| Total des crédits consommés |  |  | 756 200 000 | 756 200 000 |  | 756 200 000 | 756 200 000 |
-| Crédits consommés - crédits ouverts |  | 0 | 0 | 0 | 0 | 0 | 0 |
+| Numéro et intitulé de l’action / sous-action | + |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 | Pensions de retraite des marins | Prévision LFI |  | 711 300 000 | 711 300 000 |  | 711 300 000 | 711 300 000 |
+| + |  | Consommation |  | 756 200 000 | 756 200 000 |  | 756 200 000 | 756 200 000 |
+| 02 | Prévoyance des marins |  |  |  |  |  |  |  |
+| 03 | Action sanitaire et sociale des marins |  |  | 7 700 000 | 7 700 000 |  | 7 700 000 | 7 700 000 |
+| Total des crédits prévus en LFI |  |  |  | 719 000 000 | 719 000 000 |  | 719 000 000 | 719 000 000 |
+| Ouvertures / annulations y.c. FDC et ADP |  |  | 0 | \+37 200 000 | \+37 200 000 | 0 | \+37 200 000 | \+37 200 000 |
+| Total des crédits ouverts |  |  | 0 | 756 200 000 | 756 200 000 | 0 | 756 200 000 | 756 200 000 |
+| Total des crédits consommés |  |  |  | 756 200 000 | 756 200 000 |  | 756 200 000 | 756 200 000 |
+| Crédits consommés - crédits ouverts |  |  | 0 | 0 | 0 | 0 | 0 | 0 |
 <!-- /tableau -->
 
 (*) hors FDC et ADP pour les montants de la LFI

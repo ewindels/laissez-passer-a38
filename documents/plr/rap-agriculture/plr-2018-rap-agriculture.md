@@ -4706,15 +4706,15 @@ L’année 2018 se termine avec un fonds de roulement à hauteur de -14,2 M€. 
 
 Avertissement
 
-<!-- tableau id=p118-t374 pages=118 unite="(en milliers d’euros)" -->
+<!-- tableau id=p118-t374 pages=118 unite="(en milliers d’euros)" lignes="Budget initial 2018|Compte de résultat 2018 (1)" -->
 Les dépenses présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
 
-| Destination › Budget initial 2018 Compte de résultat 2018 (1) | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-|  | 473 600 |  | 318 600 |  |  |  | 94 350 | 473 600 | 886 550 |
-|  | 476 407 |  | 316 584 |  |  |  | 121 541 | 476 407 | 914 532 |
-| Budget initial 2018 | 473 600 |  | 318 600 |  |  |  | 94 350 | 473 600 | 886 550 |
-| Compte financier 2018 (1) | 476 407 |  | 316 584 |  |  |  | 121 541 | 476 407 | 914 532 |
+| Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  | Budget initial 2018 | 473 600 |  | 318 600 |  |  |  | 94 350 | 473 600 | 886 550 |
+| + | Compte de résultat 2018 (1) | 476 407 |  | 316 584 |  |  |  | 121 541 | 476 407 | 914 532 |
+| Budget initial 2018 |  | 473 600 |  | 318 600 |  |  |  | 94 350 | 473 600 | 886 550 |
+| Compte financier 2018 (1) |  | 476 407 |  | 316 584 |  |  |  | 121 541 | 476 407 | 914 532 |
 <!-- /tableau -->
 
 (1) Voté ou soumis à l’approbation du conseil d’administration ou soumis à certification du commissaire aux comptes.

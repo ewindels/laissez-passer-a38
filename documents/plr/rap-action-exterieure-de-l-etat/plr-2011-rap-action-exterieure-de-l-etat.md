@@ -6291,13 +6291,13 @@ Le total des transferts de l’État figurant dans le tableau de financement de 
 
 #### DÉPENSES 2011 DE L’OPÉRATEUR PAR DESTINATION
 
-<!-- tableau id=p176-t384 pages=176 unite="(en milliers d’euros)" -->
+<!-- tableau id=p176-t384 pages=176 unite="(en milliers d’euros)" lignes=Prévision|Consommation -->
 Avertissement : Les dépenses 2011 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
 
-| Destination Prévision Consommation | Personnel | Fonctionnement | Intervention | Investissement | Total |
-| --- | --- | --- | --- | --- | --- |
-| Programmes 185, 209, 150 et 301 | 13 769 | 9 358 |  | 1 489 | 24 616 |
-|  | 14 606 | 8 897 |  | 680 | 24 183 |
+| Destination |  | Personnel | Fonctionnement | Intervention | Investissement | Total |
+| --- | --- | --- | --- | --- | --- | --- |
+| Programmes 185, 209, 150 et 301 | Prévision | 13 769 | 9 358 |  | 1 489 | 24 616 |
+| + | Consommation | 14 606 | 8 897 |  | 680 | 24 183 |
 <!-- /tableau -->
 
 Les charges non décaissables ont été déduites du fonctionnement pour un montant de 1 345 K€ en BP 2011 et de 1 596 K€ en exécution 2011.
@@ -6482,13 +6482,13 @@ Variation du fonds de roulement L’apport au fonds de roulement s’élève à 
 
 #### DÉPENSES 2011 DE L’OPÉRATEUR PAR DESTINATION
 
-<!-- tableau id=p180-t481 pages=180 unite="(en milliers d’euros)" -->
+<!-- tableau id=p180-t481 pages=180 unite="(en milliers d’euros)" lignes=Prévision|Consommation -->
 Avertissement : Les dépenses 2011 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
 
-| Destination Prévision Consommation | Personnel | Fonctionnement | Intervention | Investissement | Total |
-| --- | --- | --- | --- | --- | --- |
-| Programmes 185 et 224 | 10 213 | 5 608 | 26 442 | 2 435 | 44 698 |
-|  | 9 465 | 3 808 | 29 695 | 1 768 | 44 736 |
+| Destination |  | Personnel | Fonctionnement | Intervention | Investissement | Total |
+| --- | --- | --- | --- | --- | --- | --- |
+| Programmes 185 et 224 | Prévision | 10 213 | 5 608 | 26 442 | 2 435 | 44 698 |
+| + | Consommation | 9 465 | 3 808 | 29 695 | 1 768 | 44 736 |
 <!-- /tableau -->
 
 Les dotations aux amortissements et provisions ont été déduites du fonctionnement pour un montant de 281 K€ en prévision 2011 et 3,2 M€ en exécution.

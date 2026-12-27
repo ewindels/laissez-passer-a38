@@ -412,14 +412,14 @@ Les recettes diverses sont en hausse en raison principalement du recouvrement de
 
 ### RÉCAPITULATION DES EMPLOIS
 
-<!-- tableau id=p017-t249 pages=17 -->
-| Programme › Prévision LFI Consommation | Emplois rémunérés par l'État › ETPT | Emplois rémunérés par l'État › dont affectés dans un opérateur | Emplois rémunérés par les opérateurs rattachés au programme › Emplois sous plafond | Emplois rémunérés par les opérateurs rattachés au programme › Emplois hors plafond | Emplois rémunérés par les opérateurs rattachés au programme › Total |
-| --- | --- | --- | --- | --- | --- |
-| P623 – Édition et diffusion |  |  |  |  |  |
-| P624 – Pilotage et ressources humaines | 605 |  |  |  |  |
-|  | 495 |  |  |  |  |
-| Total | 605 |  |  |  |  |
-|  | 495 |  |  |  |  |
+<!-- tableau id=p017-t249 pages=17 lignes="Prévision LFI|Consommation" -->
+| Programme |  | Emplois rémunérés par l'État › ETPT | Emplois rémunérés par l'État › dont affectés dans un opérateur | Emplois rémunérés par les opérateurs rattachés au programme › Emplois sous plafond | Emplois rémunérés par les opérateurs rattachés au programme › Emplois hors plafond | Emplois rémunérés par les opérateurs rattachés au programme › Total |
+| --- | --- | --- | --- | --- | --- | --- |
+| P623 – Édition et diffusion |  |  |  |  |  |  |
+| P624 – Pilotage et ressources humaines | Prévision LFI | 605 |  |  |  |  |
+| + | Consommation | 495 |  |  |  |  |
+| Total | Prévision LFI | 605 |  |  |  |  |
+| + | Consommation | 495 |  |  |  |  |
 <!-- /tableau -->
 
 <!-- p. 19 -->

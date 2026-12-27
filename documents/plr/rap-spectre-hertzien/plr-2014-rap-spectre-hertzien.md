@@ -138,15 +138,15 @@ d) Les versements au profit du budget général pour un montant qui ne peut êtr
 
 ### ÉQUILIBRE DU COMPTE
 
-<!-- tableau id=p009-t243 pages=9 -->
-| Programme Prévision LFI Exécution | Recettes | Autorisations d’engagement | Crédits de paiement | Solde |
-| --- | --- | --- | --- | --- |
-| Désendettement de l'État |  |  |  |  |
-| Optimisation de l'usage du spectre hertzien et interception et traitement des émissions électromagnétiques (ministère de la défense) |  | 11 000 000 | 11 000 000 |  |
-|  |  | 16 818 990 | 15 919 477 |  |
-| Optimisation de l'usage du spectre hertzien et des infrastructures du réseau physique de télécommunications du ministère de l'intérieur |  | 0 | 0 |  |
-| Total | 11 000 000 | 11 000 000 | 11 000 000 | 0 |
-|  | 15 795 166 | 16 818 990 | 15 919 477 | -124 311 |
+<!-- tableau id=p009-t243 pages=9 lignes="Prévision LFI|Exécution" -->
+| Programme |  | Recettes | Autorisations d’engagement | Crédits de paiement | Solde |
+| --- | --- | --- | --- | --- | --- |
+| Désendettement de l'État |  |  |  |  |  |
+| Optimisation de l'usage du spectre hertzien et interception et traitement des émissions électromagnétiques (ministère de la défense) | Prévision LFI |  | 11 000 000 | 11 000 000 |  |
+| + | Exécution |  | 16 818 990 | 15 919 477 |  |
+| Optimisation de l'usage du spectre hertzien et des infrastructures du réseau physique de télécommunications du ministère de l'intérieur |  |  | 0 | 0 |  |
+| Total | Prévision LFI | 11 000 000 | 11 000 000 | 11 000 000 | 0 |
+| + | Exécution | 15 795 166 | 16 818 990 | 15 919 477 | -124 311 |
 <!-- /tableau -->
 
 (+ : excédent ;   - : charge)

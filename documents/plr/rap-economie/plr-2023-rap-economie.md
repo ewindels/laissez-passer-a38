@@ -2126,13 +2126,13 @@ Le programme 134 contribue pour le ministère aux dépenses liées à la partici
 
 #### ACTION 08 – Expertise, conseil et inspection
 
-<!-- tableau id=p064-t390 pages=64 -->
+<!-- tableau id=p064-t390 pages=64 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 08 – Expertise, conseil et inspection
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 08 – Expertise, conseil et inspection | 16 185 911 | 89 409 | 16 275 320 | 16 185 911 | 89 409 | 16 275 320 |
-|  | 15 174 383 |  | 15 174 383 | 15 174 383 |  | 15 174 383 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 08 – Expertise, conseil et inspection | Prévision LFI y.c. FdC et AdP | 16 185 911 | 89 409 | 16 275 320 | 16 185 911 | 89 409 | 16 275 320 |
+| + | Réalisation | 15 174 383 |  | 15 174 383 | 15 174 383 |  | 15 174 383 |
 <!-- /tableau -->
 
 Les crédits ouverts en LFI 2023 au titre du fonctionnement courant du Conseil général de l’économie (CGE) s’élevaient à 89 409 €. Ces ressources ont été diminuées de 40 000 €, en raison du versement à l’Autorité de régulation des communications électroniques, des postes et de la distribution de la presse (ARCEP) de la contribution du CGE au financement de l’étude « baromètre du numérique ».
@@ -2344,13 +2344,13 @@ L’enveloppe est inférieure aux prévisions du PAP 2023 (0,62 M€ en AE et 0,
 
 #### ACTION 23 – Industrie et services
 
-<!-- tableau id=p068-t709 pages=68 -->
+<!-- tableau id=p068-t709 pages=68 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 23 – Industrie et services
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 23 – Industrie et services | 114 763 361 | 4 926 925 760 | 5 041 689 121 | 114 763 361 | 4 928 965 760 | 5 043 729 121 |
-|  | 110 958 191 | 2 030 938 580 | 2 141 896 771 | 110 958 191 | 2 099 352 362 | 2 210 310 553 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 23 – Industrie et services | Prévision LFI y.c. FdC et AdP | 114 763 361 | 4 926 925 760 | 5 041 689 121 | 114 763 361 | 4 928 965 760 | 5 043 729 121 |
+| + | Réalisation | 110 958 191 | 2 030 938 580 | 2 141 896 771 | 110 958 191 | 2 099 352 362 | 2 210 310 553 |
 <!-- /tableau -->
 
 <!-- p. 69 -->
@@ -4104,13 +4104,13 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 *
 
 #### ACTION 01 – Réseaux d'initiative publique
 
-<!-- tableau id=p112-t208 pages=112 -->
+<!-- tableau id=p112-t208 pages=112 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 01 – Réseaux d'initiative publique
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 – Réseaux d'initiative publique |  | 65 822 818 | 65 822 818 |  | 434 500 000 | 434 500 000 |
-|  |  | 65 634 177 | 65 634 177 |  | 421 376 594 | 421 376 594 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Réseaux d'initiative publique | Prévision LFI y.c. FdC et AdP |  | 65 822 818 | 65 822 818 |  | 434 500 000 | 434 500 000 |
+| + | Réalisation |  | 65 634 177 | 65 634 177 |  | 421 376 594 | 421 376 594 |
 <!-- /tableau -->
 
 À la suite de la signature de la convention de mandat de gestion entre la DGE et l’ANCT, l’intégralité des autorisations d’engagement disponibles sur l’action 1 a été consommée afin de financer la deuxième vague de l’appel à projets « Création d’infrastructures de génie civil nécessaires aux raccordements finals » du dispositif « Raccordements complexes », ainsi que pour soutenir le déploiement du très haut débit à Mayotte. En CP, la consommation totale en 2023 s’élève à 571,6 M€, soit 421,4 M€ après déduction des rétablissements de crédits intervenus sur l’action (150,2 M€). Ce nouveau chiffre résulte d’une révision à la hausse en cours d’année des besoins de financement de l’activité « Réseaux d’initiative publique », en raison :
@@ -5239,13 +5239,13 @@ Ces dépenses correspondent pour l’essentiel à la dotation forfaitaire versé
 
 #### ACTION 06 – Action régionale
 
-<!-- tableau id=p142-t293 pages=142 -->
+<!-- tableau id=p142-t293 pages=142 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 06 – Action régionale
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 06 – Action régionale | 46 468 482 | 723 120 | 47 191 602 | 46 468 482 | 723 120 | 47 191 602 |
-|  | 43 968 299 | 1 534 348 | 45 502 647 | 43 968 299 | 1 489 772 | 45 458 071 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 06 – Action régionale | Prévision LFI y.c. FdC et AdP | 46 468 482 | 723 120 | 47 191 602 | 46 468 482 | 723 120 | 47 191 602 |
+| + | Réalisation | 43 968 299 | 1 534 348 | 45 502 647 | 43 968 299 | 1 489 772 | 45 458 071 |
 <!-- /tableau -->
 
 L’action n° 06 « Action régionale » comprend deux types d’activités, dont le bon exercice nécessite une proximité géographique avec les bénéficiaires que sont les décideurs régionaux et locaux :

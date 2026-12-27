@@ -3617,13 +3617,13 @@ Au tableau de financement abrégé :
 
 ### DÉPENSES 2011 DE L’OPÉRATEUR PAR DESTINATION
 
-<!-- tableau id=p102-t693 pages=102 unite="(en milliers d’euros)" -->
+<!-- tableau id=p102-t693 pages=102 unite="(en milliers d’euros)" lignes=Prévision|Consommation -->
 Avertissement : Les dépenses 2011 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
 
-| Destination Prévision Consommation | Personnel | Fonctionnement | Intervention | Investissement | Total |
-| --- | --- | --- | --- | --- | --- |
-|  | 24 692 | 7 551 |  | 4 250 | 36 493 |
-|  | 24 690 | 7 537 |  | 4 265 | 36 492 |
+| Destination |  | Personnel | Fonctionnement | Intervention | Investissement | Total |
+| --- | --- | --- | --- | --- | --- | --- |
+|  | Prévision | 24 692 | 7 551 |  | 4 250 | 36 493 |
+| + | Consommation | 24 690 | 7 537 |  | 4 265 | 36 492 |
 <!-- /tableau -->
 
 Les dépenses de fonctionnement  ne comprennent pas les dépenses en ressources affectées (1 535 k€), sans effet sur le résultat et dont le montant est indépendant de l’action de l’agence.
@@ -3721,13 +3721,13 @@ Tableau de financement abrégé (en milliers d’euros)
 
 ### DÉPENSES 2011 DE L’OPÉRATEUR PAR DESTINATION
 
-<!-- tableau id=p105-t179 pages=105 unite="(en milliers d’euros)" -->
+<!-- tableau id=p105-t179 pages=105 unite="(en milliers d’euros)" lignes=Prévision|Consommation -->
 Avertissement : Les dépenses 2011 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
 
-| Destination Prévision Consommation | Personnel | Fonctionnement | Intervention | Investissement | Total |
-| --- | --- | --- | --- | --- | --- |
-|  | 2 043 | 4 032 | 15 077 | 38 | 21 190 |
-|  | 1 887 | 2 960 | 12 729 | 47 | 17 623 |
+| Destination |  | Personnel | Fonctionnement | Intervention | Investissement | Total |
+| --- | --- | --- | --- | --- | --- | --- |
+|  | Prévision | 2 043 | 4 032 | 15 077 | 38 | 21 190 |
+| + | Consommation | 1 887 | 2 960 | 12 729 | 47 | 17 623 |
 <!-- /tableau -->
 
 ### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -3908,13 +3908,13 @@ Tableau de financement abrégé (en milliers d’euros)
 
 ### DÉPENSES 2011 DE L’OPÉRATEUR PAR DESTINATION
 
-<!-- tableau id=p109-t373 pages=109 unite="(en milliers d’euros)" -->
+<!-- tableau id=p109-t373 pages=109 unite="(en milliers d’euros)" lignes=Prévision|Consommation -->
 Avertissement : Les dépenses 2011 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
 
-| Destination Prévision Consommation | Personnel | Fonctionnement | Intervention | Investissement | Total |
-| --- | --- | --- | --- | --- | --- |
-|  | 3 384 | 2 432 | 36 842 | 28 423 | 71 081 |
-|  | 3 290 | 2 084 | 27 730 | 28 665 | 61 769 |
+| Destination |  | Personnel | Fonctionnement | Intervention | Investissement | Total |
+| --- | --- | --- | --- | --- | --- | --- |
+|  | Prévision | 3 384 | 2 432 | 36 842 | 28 423 | 71 081 |
+| + | Consommation | 3 290 | 2 084 | 27 730 | 28 665 | 61 769 |
 <!-- /tableau -->
 
 Dans l’attente de l’approbation par le conseil d’administration des comptes de l’exercice 2011, les montants retenus pour la présentation des états financiers de l’EPARECA correspondent à ceux de la dernière estimation disponible des résultats pour 2011.
@@ -3981,13 +3981,13 @@ Tableau de financement abrégé (en milliers d’euros)
 
 ### DÉPENSES 2011 DE L’OPÉRATEUR PAR DESTINATION
 
-<!-- tableau id=p111-t179 pages=111 unite="(en milliers d’euros)" -->
+<!-- tableau id=p111-t179 pages=111 unite="(en milliers d’euros)" lignes=Prévision|Consommation -->
 Avertissement : Les dépenses 2011 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
 
-| Destination Prévision Consommation | Personnel | Fonctionnement | Intervention | Investissement | Total |
-| --- | --- | --- | --- | --- | --- |
-|  | 382 | 9 528 |  | 0 | 9 910 |
-|  | 332 | 9 330 |  | 2 | 9 664 |
+| Destination |  | Personnel | Fonctionnement | Intervention | Investissement | Total |
+| --- | --- | --- | --- | --- | --- | --- |
+|  | Prévision | 382 | 9 528 |  | 0 | 9 910 |
+| + | Consommation | 332 | 9 330 |  | 2 | 9 664 |
 <!-- /tableau -->
 
 ### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -4071,13 +4071,13 @@ Tableau de financement abrégé (en milliers d’euros)
 
 ### DÉPENSES 2011 DE L’OPÉRATEUR PAR DESTINATION
 
-<!-- tableau id=p113-t179 pages=113 unite="(en milliers d’euros)" -->
+<!-- tableau id=p113-t179 pages=113 unite="(en milliers d’euros)" lignes=Prévision|Consommation -->
 Avertissement : Les dépenses 2011 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
 
-| Destination Prévision Consommation | Personnel | Fonctionnement | Intervention | Investissement | Total |
-| --- | --- | --- | --- | --- | --- |
-|  | 45 467 | 117 300 |  | 48 979 | 211 746 |
-|  | 41 096 | 111 332 |  | 28 370 | 180 798 |
+| Destination |  | Personnel | Fonctionnement | Intervention | Investissement | Total |
+| --- | --- | --- | --- | --- | --- | --- |
+|  | Prévision | 45 467 | 117 300 |  | 48 979 | 211 746 |
+| + | Consommation | 41 096 | 111 332 |  | 28 370 | 180 798 |
 <!-- /tableau -->
 
 ### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -4155,13 +4155,13 @@ Compte de résultat : Dépenses : Les montants des subventions destinées aux au
 
 ### DÉPENSES 2011 DE L’OPÉRATEUR PAR DESTINATION
 
-<!-- tableau id=p115-t619 pages=115 unite="(en milliers d’euros)" -->
+<!-- tableau id=p115-t619 pages=115 unite="(en milliers d’euros)" lignes=Prévision|Consommation -->
 Avertissement : Les dépenses 2011 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
 
-| Destination Prévision Consommation | Personnel | Fonctionnement | Intervention | Investissement | Total |
-| --- | --- | --- | --- | --- | --- |
-|  | 50 300 | 23 820 | 5 400 | 10 700 | 90 220 |
-|  | 48 447 | 25 156 | 5 427 | 10 157 | 89 187 |
+| Destination |  | Personnel | Fonctionnement | Intervention | Investissement | Total |
+| --- | --- | --- | --- | --- | --- | --- |
+|  | Prévision | 50 300 | 23 820 | 5 400 | 10 700 | 90 220 |
+| + | Consommation | 48 447 | 25 156 | 5 427 | 10 157 | 89 187 |
 <!-- /tableau -->
 
 Les dépenses de fonctionnement 2011 intègrent le montant de 1,43 M€ correspondant aux règlements par l’établissement de l’impôt sur les sociétés des exercices précédents. Les dépenses d’intervention recouvrent les montants des subventions destinées aux autres laboratoires nationaux de métrologie, ainsi que les dépenses pour la modernisation de la métrologie française.
@@ -4257,13 +4257,13 @@ Tableau de financement abrégé (en milliers d’euros)
 
 ### DÉPENSES 2011 DE L’OPÉRATEUR PAR DESTINATION
 
-<!-- tableau id=p118-t615 pages=118 unite="(en milliers d’euros)" -->
+<!-- tableau id=p118-t615 pages=118 unite="(en milliers d’euros)" lignes=Prévision|Consommation -->
 Avertissement : Les dépenses 2011 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
 
-| Destination Prévision Consommation | Personnel | Fonctionnement | Intervention | Investissement | Total |
-| --- | --- | --- | --- | --- | --- |
-|  | 80 366 | 24 181 | 56 498 | 7 385 | 168 430 |
-|  | 80 537 | 24 451 | 50 346 | 6 495 | 161 829 |
+| Destination |  | Personnel | Fonctionnement | Intervention | Investissement | Total |
+| --- | --- | --- | --- | --- | --- | --- |
+|  | Prévision | 80 366 | 24 181 | 56 498 | 7 385 | 168 430 |
+| + | Consommation | 80 537 | 24 451 | 50 346 | 6 495 | 161 829 |
 <!-- /tableau -->
 
 La colonne « personnel » comprend aussi les dépenses prévisionnelles et la consommation des VIA. La consommation = budget ajusté approuvé par le CA du 14 décembre 2011, hors IFE et frais de transport VIE (161 624 milliers € en dépenses et recettes). Les amortissements et provisions représentent respectivement 8 230 et 10 165 milliers € pour la prévision de 2011 et le budget ajusté de 2011, au-delà de ces montants.

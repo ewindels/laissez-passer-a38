@@ -346,34 +346,32 @@ Il est composé d’un dispositif « Avances aux agents de l’État à l’ét
 
 ### 2019 / AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p017-t262 pages=17 -->
+<!-- tableau id=p017-t262 pages=17 lignes="Prévision LFI 2019|Consommation 2019" -->
 2019 / AUTORISATIONS D'ENGAGEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2019 Consommation 2019 | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FdC et AdP prévus en LFI |
-| --- | --- | --- | --- |
-| 04 – Avances aux agents de l'État à l'étranger pour la prise en location d'un logement | 50 000 | 50 000 | 50 000 |
-|  | 47 691 | 47 691 |  |
-| Total des AE prévues en LFI | 50 000 | 50 000 | 50 000 |
-| Ouvertures / annulations par FdC et AdP |  |  |  |
-| Ouvertures / annulations hors FdC et AdP |  |  |  |
-| Total des AE ouvertes | 50 000 | 50 000 |  |
-| Total des AE consommées | 47 691 | 47 691 |  |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FdC et AdP prévus en LFI |
+| --- | --- | --- | --- | --- |
+| 04 – Avances aux agents de l'État à l'étranger pour la prise en location d'un logement | Prévision LFI 2019 | 50 000 | 50 000 | 50 000 |
+| + | Consommation 2019 | 47 691 | 47 691 |  |
+| Total des AE prévues en LFI |  | 50 000 | 50 000 | 50 000 |
+| Ouvertures / annulations par FdC et AdP Ouvertures / annulations hors FdC et AdP |  |  |  |  |
+| Total des AE ouvertes |  | 50 000 | 50 000 |  |
+| Total des AE consommées |  | 47 691 | 47 691 |  |
 <!-- /tableau -->
 
 ### 2019 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p017-t450 pages=17 -->
+<!-- tableau id=p017-t450 pages=17 lignes="Prévision LFI 2019|Consommation 2019" -->
 2019 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2019 Consommation 2019 | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FdC et AdP prévus en LFI |
-| --- | --- | --- | --- |
-| 04 – Avances aux agents de l'État à l'étranger pour la prise en location d'un logement | 50 000 | 50 000 | 50 000 |
-|  | 47 691 | 47 691 |  |
-| Total des CP prévus en LFI | 50 000 | 50 000 | 50 000 |
-| Ouvertures / annulations par FdC et AdP |  |  |  |
-| Ouvertures / annulations hors FdC et AdP |  |  |  |
-| Total des CP ouverts | 50 000 | 50 000 |  |
-| Total des CP consommés | 47 691 | 47 691 |  |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FdC et AdP prévus en LFI |
+| --- | --- | --- | --- | --- |
+| 04 – Avances aux agents de l'État à l'étranger pour la prise en location d'un logement | Prévision LFI 2019 | 50 000 | 50 000 | 50 000 |
+| + | Consommation 2019 | 47 691 | 47 691 |  |
+| Total des CP prévus en LFI |  | 50 000 | 50 000 | 50 000 |
+| Ouvertures / annulations par FdC et AdP Ouvertures / annulations hors FdC et AdP |  |  |  |  |
+| Total des CP ouverts |  | 50 000 | 50 000 |  |
+| Total des CP consommés |  | 47 691 | 47 691 |  |
 <!-- /tableau -->
 
 <!-- p. 18 -->
@@ -383,28 +381,28 @@ Il est composé d’un dispositif « Avances aux agents de l’État à l’ét
 
 ### 2018 / AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p018-t189 pages=18 -->
+<!-- tableau id=p018-t189 pages=18 lignes="Prévision LFI 2018|Consommation 2018" -->
 2018 / AUTORISATIONS D'ENGAGEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2018 Consommation 2018 | Titre 7 Dépenses d’opérations financières | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
-| --- | --- | --- | --- |
-| 04 – Avances aux agents de l'État à l'étranger pour la prise en location d'un logement | 250 000 | 250 000 | 250 000 |
-|  | 87 359 |  | 87 359 |
-| Total des AE prévues en LFI | 250 000 | 250 000 | 250 000 |
-| Total des AE consommées | 87 359 |  | 87 359 |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 7 Dépenses d’opérations financières | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
+| --- | --- | --- | --- | --- |
+| 04 – Avances aux agents de l'État à l'étranger pour la prise en location d'un logement | Prévision LFI 2018 | 250 000 | 250 000 | 250 000 |
+| + | Consommation 2018 | 87 359 |  | 87 359 |
+| Total des AE prévues en LFI |  | 250 000 | 250 000 | 250 000 |
+| Total des AE consommées |  | 87 359 |  | 87 359 |
 <!-- /tableau -->
 
 ### 2018 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p018-t336 pages=18 -->
+<!-- tableau id=p018-t336 pages=18 lignes="Prévision LFI 2018|Consommation 2018" -->
 2018 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2018 Consommation 2018 | Titre 7 Dépenses d’opérations financières | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
-| --- | --- | --- | --- |
-| 04 – Avances aux agents de l'État à l'étranger pour la prise en location d'un logement | 250 000 | 250 000 | 250 000 |
-|  | 87 359 |  | 87 359 |
-| Total des CP prévus en LFI | 250 000 | 250 000 | 250 000 |
-| Total des CP consommés | 87 359 |  | 87 359 |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 7 Dépenses d’opérations financières | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
+| --- | --- | --- | --- | --- |
+| 04 – Avances aux agents de l'État à l'étranger pour la prise en location d'un logement | Prévision LFI 2018 | 250 000 | 250 000 | 250 000 |
+| + | Consommation 2018 | 87 359 |  | 87 359 |
+| Total des CP prévus en LFI |  | 250 000 | 250 000 | 250 000 |
+| Total des CP consommés |  | 87 359 |  | 87 359 |
 <!-- /tableau -->
 
 ### PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -645,34 +643,34 @@ Ce second indicateur mesure la pérennité des entreprises soutenues, trois ans 
 
 ### 2019 / AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p027-t262 pages=27 -->
+<!-- tableau id=p027-t262 pages=27 lignes="Prévision LFI 2019|Consommation 2019" -->
 2019 / AUTORISATIONS D'ENGAGEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2019 Consommation 2019 | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FdC et AdP prévus en LFI |
-| --- | --- | --- | --- |
-| 01 – Prêts pour le développement économique et social | 50 000 000 | 50 000 000 | 50 000 000 |
-|  | 41 000 000 | 41 000 000 |  |
-| Total des AE prévues en LFI | 50 000 000 | 50 000 000 | 50 000 000 |
-| Ouvertures / annulations par FdC et AdP |  |  |  |
-| Ouvertures / annulations hors FdC et AdP | \+10 464 000 | \+10 464 000 |  |
-| Total des AE ouvertes | 60 464 000 | 60 464 000 |  |
-| Total des AE consommées | 41 000 000 | 41 000 000 |  |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FdC et AdP prévus en LFI |
+| --- | --- | --- | --- | --- |
+| 01 – Prêts pour le développement économique et social | Prévision LFI 2019 | 50 000 000 | 50 000 000 | 50 000 000 |
+| + | Consommation 2019 | 41 000 000 | 41 000 000 |  |
+| Total des AE prévues en LFI |  | 50 000 000 | 50 000 000 | 50 000 000 |
+| Ouvertures / annulations par FdC et AdP |  |  |  |  |
+| Ouvertures / annulations hors FdC et AdP |  | \+10 464 000 | \+10 464 000 |  |
+| Total des AE ouvertes |  | 60 464 000 | 60 464 000 |  |
+| Total des AE consommées |  | 41 000 000 | 41 000 000 |  |
 <!-- /tableau -->
 
 ### 2019 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p027-t450 pages=27 -->
+<!-- tableau id=p027-t450 pages=27 lignes="Prévision LFI 2019|Consommation 2019" -->
 2019 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2019 Consommation 2019 | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FdC et AdP prévus en LFI |
-| --- | --- | --- | --- |
-| 01 – Prêts pour le développement économique et social | 50 000 000 | 50 000 000 | 50 000 000 |
-|  | 61 000 000 | 61 000 000 |  |
-| Total des CP prévus en LFI | 50 000 000 | 50 000 000 | 50 000 000 |
-| Ouvertures / annulations par FdC et AdP |  |  |  |
-| Ouvertures / annulations hors FdC et AdP | \+35 464 000 | \+35 464 000 |  |
-| Total des CP ouverts | 85 464 000 | 85 464 000 |  |
-| Total des CP consommés | 61 000 000 | 61 000 000 |  |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FdC et AdP prévus en LFI |
+| --- | --- | --- | --- | --- |
+| 01 – Prêts pour le développement économique et social | Prévision LFI 2019 | 50 000 000 | 50 000 000 | 50 000 000 |
+| + | Consommation 2019 | 61 000 000 | 61 000 000 |  |
+| Total des CP prévus en LFI |  | 50 000 000 | 50 000 000 | 50 000 000 |
+| Ouvertures / annulations par FdC et AdP |  |  |  |  |
+| Ouvertures / annulations hors FdC et AdP |  | \+35 464 000 | \+35 464 000 |  |
+| Total des CP ouverts |  | 85 464 000 | 85 464 000 |  |
+| Total des CP consommés |  | 61 000 000 | 61 000 000 |  |
 <!-- /tableau -->
 
 <!-- p. 28 -->
@@ -682,28 +680,28 @@ Ce second indicateur mesure la pérennité des entreprises soutenues, trois ans 
 
 ### 2018 / AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p028-t189 pages=28 -->
+<!-- tableau id=p028-t189 pages=28 lignes="Prévision LFI 2018|Consommation 2018" -->
 2018 / AUTORISATIONS D'ENGAGEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2018 Consommation 2018 | Titre 7 Dépenses d’opérations financières | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
-| --- | --- | --- | --- |
-| 01 – Prêts pour le développement économique et social | 100 000 000 | 100 000 000 | 100 000 000 |
-|  | 92 536 000 |  | 92 536 000 |
-| Total des AE prévues en LFI | 100 000 000 | 100 000 000 | 100 000 000 |
-| Total des AE consommées | 92 536 000 |  | 92 536 000 |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 7 Dépenses d’opérations financières | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
+| --- | --- | --- | --- | --- |
+| 01 – Prêts pour le développement économique et social | Prévision LFI 2018 | 100 000 000 | 100 000 000 | 100 000 000 |
+| + | Consommation 2018 | 92 536 000 |  | 92 536 000 |
+| Total des AE prévues en LFI |  | 100 000 000 | 100 000 000 | 100 000 000 |
+| Total des AE consommées |  | 92 536 000 |  | 92 536 000 |
 <!-- /tableau -->
 
 ### 2018 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p028-t336 pages=28 -->
+<!-- tableau id=p028-t336 pages=28 lignes="Prévision LFI 2018|Consommation 2018" -->
 2018 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2018 Consommation 2018 | Titre 7 Dépenses d’opérations financières | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
-| --- | --- | --- | --- |
-| 01 – Prêts pour le développement économique et social | 100 000 000 | 100 000 000 | 100 000 000 |
-|  | 67 536 000 |  | 67 536 000 |
-| Total des CP prévus en LFI | 100 000 000 | 100 000 000 | 100 000 000 |
-| Total des CP consommés | 67 536 000 |  | 67 536 000 |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 7 Dépenses d’opérations financières | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
+| --- | --- | --- | --- | --- |
+| 01 – Prêts pour le développement économique et social | Prévision LFI 2018 | 100 000 000 | 100 000 000 | 100 000 000 |
+| + | Consommation 2018 | 67 536 000 |  | 67 536 000 |
+| Total des CP prévus en LFI |  | 100 000 000 | 100 000 000 | 100 000 000 |
+| Total des CP consommés |  | 67 536 000 |  | 67 536 000 |
 <!-- /tableau -->
 
 ### PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS

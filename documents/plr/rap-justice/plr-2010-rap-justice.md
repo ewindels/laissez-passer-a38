@@ -10955,36 +10955,36 @@ La poursuite de la mise en œuvre du nouveau système d’information financièr
 
 ##### 2010 / AUTORISATIONS D’ENGAGEMENT
 
-<!-- tableau id=p303-t254 pages=303 -->
+<!-- tableau id=p303-t254 pages=303 lignes="Prévision LFI 2010|Consommation 2010" -->
 2010 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI 2010 Consommation 2010 | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Total | Total y.c. FDC et ADP prévus en LFI |
-| --- | --- | --- | --- | --- | --- | --- |
-| 02 | Activité normative | 190 000 |  |  | 190 000 | 190 000 |
-| 04 | Gestion de l’administration centrale | 555 000 | 4 576 881 |  | 5 131 881 | 5 131 881 |
-|  |  | 704 951 | 4 392 967 | 0 | 5 097 918 |  |
-| Total des AE prévues en LFI |  | 745 000 | 4 576 881 |  | 5 321 881 | 5 321 881 |
-| Ouvertures par voie de FDC et ADP |  |  |  |  |  |  |
-| Ouvertures / annulations (hors FDC et ADP) |  | 0 | \+53 102 |  | \+53 102 |  |
-| Total des AE ouvertes |  | 745 000 | 4 629 983 |  | 5 374 983 |  |
-| Total des AE consommées |  | 704 951 | 4 392 967 | 0 | 5 097 918 |  |
+| Numéro et intitulé de l’action / sous-action | + |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Total | Total y.c. FDC et ADP prévus en LFI |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 02 | Activité normative |  | 190 000 |  |  | 190 000 | 190 000 |
+| 04 | Gestion de l’administration centrale | Prévision LFI 2010 | 555 000 | 4 576 881 |  | 5 131 881 | 5 131 881 |
+| + |  | Consommation 2010 | 704 951 | 4 392 967 | 0 | 5 097 918 |  |
+| Total des AE prévues en LFI |  |  | 745 000 | 4 576 881 |  | 5 321 881 | 5 321 881 |
+| Ouvertures par voie de FDC et ADP |  |  |  |  |  |  |  |
+| Ouvertures / annulations (hors FDC et ADP) |  |  | 0 | \+53 102 |  | \+53 102 |  |
+| Total des AE ouvertes |  |  | 745 000 | 4 629 983 |  | 5 374 983 |  |
+| Total des AE consommées |  |  | 704 951 | 4 392 967 | 0 | 5 097 918 |  |
 <!-- /tableau -->
 
 ##### 2010 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p303-t456 pages=303 -->
+<!-- tableau id=p303-t456 pages=303 lignes="Prévision LFI 2010|Consommation 2010" -->
 2010 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI 2010 Consommation 2010 | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Total | Total y.c. FDC et ADP prévus en LFI |
-| --- | --- | --- | --- | --- | --- | --- |
-| 02 | Activité normative | 190 000 |  |  | 190 000 | 190 000 |
-| 04 | Gestion de l’administration centrale | 555 000 | 4 585 155 |  | 5 140 155 | 5 140 155 |
-|  |  | 704 951 | 4 342 629 | 13 464 | 5 061 044 |  |
-| Total des CP prévus en LFI |  | 745 000 | 4 585 155 |  | 5 330 155 | 5 330 155 |
-| Ouvertures par voie de FDC et ADP |  |  |  |  |  |  |
-| Ouvertures / annulations (hors FDC et ADP) |  | 0 | \+198 471 |  | \+198 471 |  |
-| Total des CP ouverts |  | 745 000 | 4 783 626 |  | 5 528 626 |  |
-| Total des CP consommés |  | 704 951 | 4 342 629 | 13 464 | 5 061 044 |  |
+| Numéro et intitulé de l’action / sous-action | + |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Total | Total y.c. FDC et ADP prévus en LFI |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 02 | Activité normative |  | 190 000 |  |  | 190 000 | 190 000 |
+| 04 | Gestion de l’administration centrale | Prévision LFI 2010 | 555 000 | 4 585 155 |  | 5 140 155 | 5 140 155 |
+| + |  | Consommation 2010 | 704 951 | 4 342 629 | 13 464 | 5 061 044 |  |
+| Total des CP prévus en LFI |  |  | 745 000 | 4 585 155 |  | 5 330 155 | 5 330 155 |
+| Ouvertures par voie de FDC et ADP |  |  |  |  |  |  |  |
+| Ouvertures / annulations (hors FDC et ADP) |  |  | 0 | \+198 471 |  | \+198 471 |  |
+| Total des CP ouverts |  |  | 745 000 | 4 783 626 |  | 5 528 626 |  |
+| Total des CP consommés |  |  | 704 951 | 4 342 629 | 13 464 | 5 061 044 |  |
 <!-- /tableau -->
 
 <!-- p. 304 -->
@@ -11185,19 +11185,19 @@ ACTION n° 04 : Gestion de l’administration centrale
 
 ##### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-<!-- tableau id=p311-t221 pages=311 -->
+<!-- tableau id=p311-t221 pages=311 lignes="Prévision LFI|Consommation" -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI Consommation | + | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| 02 | Activité normative | 190 000 | 0 | 190 000 | 190 000 | 0 | 190 000 |
-| 04 | Gestion de l’administration | 555 000 | 4 576 881 | 5 131 881 | 555 000 | 4 585 155 | 5 140 155 |
-|  | centrale | 704 951 | 4 392 967 | 5 097 918 | 704 951 | 4 356 093 | 5 061 044 |
-| Total des crédits prévus en LFI |  | 745 000 | 4 576 881 | 5 321 881 | 745 000 | 4 585 155 | 5 330 155 |
-| Ouvertures / annulations y.c. FDC et ADP |  | 0 | \+53 102 | \+53 102 | 0 | \+198 471 | \+198 471 |
-| Total des crédits ouverts |  | 745 000 | 4 629 983 | 5 374 983 | 745 000 | 4 783 626 | 5 528 626 |
-| Total des crédits consommés |  | 704 951 | 4 392 967 | 5 097 918 | 704 951 | 4 356 093 | 5 061 044 |
-| Crédits consommés - crédits ouverts |  | -40 049 | -237 016 | -277 065 | -40 049 | -427 533 | -467 582 |
+| Numéro et intitulé de l’action / sous-action | + |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 02 | Activité normative |  | 190 000 | 0 | 190 000 | 190 000 | 0 | 190 000 |
+| 04 | Gestion de l’administration centrale | Prévision LFI | 555 000 | 4 576 881 | 5 131 881 | 555 000 | 4 585 155 | 5 140 155 |
+| + |  | Consommation | 704 951 | 4 392 967 | 5 097 918 | 704 951 | 4 356 093 | 5 061 044 |
+| Total des crédits prévus en LFI |  |  | 745 000 | 4 576 881 | 5 321 881 | 745 000 | 4 585 155 | 5 330 155 |
+| Ouvertures / annulations y.c. FDC et ADP |  |  | 0 | \+53 102 | \+53 102 | 0 | \+198 471 | \+198 471 |
+| Total des crédits ouverts |  |  | 745 000 | 4 629 983 | 5 374 983 | 745 000 | 4 783 626 | 5 528 626 |
+| Total des crédits consommés |  |  | 704 951 | 4 392 967 | 5 097 918 | 704 951 | 4 356 093 | 5 061 044 |
+| Crédits consommés - crédits ouverts |  |  | -40 049 | -237 016 | -277 065 | -40 049 | -427 533 | -467 582 |
 <!-- /tableau -->
 
 <!-- tableau id=p311-t456 pages=311 -->

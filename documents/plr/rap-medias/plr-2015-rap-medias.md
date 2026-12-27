@@ -3267,15 +3267,15 @@ Concernant les dépenses d'interventions, la différence entre le tableau "finan
 
 Avertissement
 
-<!-- tableau id=p095-t344 pages=95 unite="(en milliers d’euros)" -->
+<!-- tableau id=p095-t344 pages=95 unite="(en milliers d’euros)" lignes="Prévision 2015|Consommation 2015" -->
 Les dépenses présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
 
-| Destination Prévision 2015 Consommation 2015 | Personnel | Fonctionnement | Intervention | Investissement | Total |
-| --- | --- | --- | --- | --- | --- |
-| Total | 3 794 | 4 057 | 26 166 | 3 310 | 37 327 |
-|  | 3 494 | 4 913 | 24 299 | 156 | 32 862 |
-| Total des crédits prévus | 3 794 | 4 057 | 26 166 | 3 310 | 37 327 |
-| Total des crédits consommés | 3 494 | 4 913 | 24 299 | 156 | 32 862 |
+| Destination |  | Personnel | Fonctionnement | Intervention | Investissement | Total |
+| --- | --- | --- | --- | --- | --- | --- |
+| Total | Prévision 2015 | 3 794 | 4 057 | 26 166 | 3 310 | 37 327 |
+| + | Consommation 2015 | 3 494 | 4 913 | 24 299 | 156 | 32 862 |
+| Total des crédits prévus |  | 3 794 | 4 057 | 26 166 | 3 310 | 37 327 |
+| Total des crédits consommés |  | 3 494 | 4 913 | 24 299 | 156 | 32 862 |
 <!-- /tableau -->
 
 La différence entre le montant de l'investissement prévisionnel et le niveau de l'exécuté 2015 s'explique par le fait que les prêts et avances (2 M€ consommés au CF 2015), jusqu'alors comptabilisés en investissement sont dorénavant, conformément aux dispositions du décret GBCP, comptabilisés en opérations de trésorerie et n'apparaissent donc plus comme une opération budgétaire.

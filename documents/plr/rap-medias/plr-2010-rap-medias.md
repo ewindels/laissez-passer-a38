@@ -2024,34 +2024,30 @@ puisqu’il apporte depuis 2009 un complément de financement à France Télévi
 
 #### 2009 / AUTORISATIONS D’ENGAGEMENT
 
-<!-- tableau id=p076-t255 pages=76 -->
+<!-- tableau id=p076-t255 pages=76 lignes="Prévision LFI 2009|Consommation 2009" -->
 2009 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | + | Titre 6 › Dépenses d’intervention | Total y.c. FDC et ADP |
-| --- | --- | --- | --- |
-| Prévision LFI 2009 |  |  |  |
-| Consommation 2009 |  |  |  |
-| 01 | France Télévisions (libellé modifié) | 473 000 000 | 473 000 000 |
-|  |  | 458 000 000 | 458 000 000 |
-| 02 | Passage à la télévision tout numérique (nouveau) | 15 000 000 | 15 000 000 |
-| Total des AE prévues en LFI |  | 488 000 000 | 488 000 000 |
-| Total des AE consommées |  | 458 000 000 | 458 000 000 |
+| Numéro et intitulé de l’action / sous-action | + |  | Titre 6 › Dépenses d’intervention | Total y.c. FDC et ADP |
+| --- | --- | --- | --- | --- |
+| 01 | France Télévisions (libellé modifié) | Prévision LFI 2009 | 473 000 000 | 473 000 000 |
+| + |  | Consommation 2009 | 458 000 000 | 458 000 000 |
+| 02 | Passage à la télévision tout numérique (nouveau) |  | 15 000 000 | 15 000 000 |
+| Total des AE prévues en LFI |  |  | 488 000 000 | 488 000 000 |
+| Total des AE consommées |  |  | 458 000 000 | 458 000 000 |
 <!-- /tableau -->
 
 #### 2009 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p076-t418 pages=76 -->
+<!-- tableau id=p076-t418 pages=76 lignes="Prévision LFI 2009|Consommation 2009" -->
 2009 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | + | Titre 6 › Dépenses d’intervention | Total y.c. FDC et ADP |
-| --- | --- | --- | --- |
-| Prévision LFI 2009 |  |  |  |
-| Consommation 2009 |  |  |  |
-| 01 | France Télévisions (libellé modifié) | 473 000 000 | 473 000 000 |
-|  |  | 458 000 000 | 458 000 000 |
-| 02 | Passage à la télévision tout numérique (nouveau) | 15 000 000 | 15 000 000 |
-| Total des CP prévus en LFI |  | 488 000 000 | 488 000 000 |
-| Total des CP consommés |  | 458 000 000 | 458 000 000 |
+| Numéro et intitulé de l’action / sous-action | + |  | Titre 6 › Dépenses d’intervention | Total y.c. FDC et ADP |
+| --- | --- | --- | --- | --- |
+| 01 | France Télévisions (libellé modifié) | Prévision LFI 2009 | 473 000 000 | 473 000 000 |
+| + |  | Consommation 2009 | 458 000 000 | 458 000 000 |
+| 02 | Passage à la télévision tout numérique (nouveau) |  | 15 000 000 | 15 000 000 |
+| Total des CP prévus en LFI |  |  | 488 000 000 | 488 000 000 |
+| Total des CP consommés |  |  | 458 000 000 | 458 000 000 |
 <!-- /tableau -->
 
 <!-- p. 77 -->
@@ -2503,34 +2499,34 @@ Le programme 115 « Action audiovisuelle extérieure » regroupe les crédits bu
 
 #### 2010 / AUTORISATIONS D’ENGAGEMENT
 
-<!-- tableau id=p092-t254 pages=92 -->
+<!-- tableau id=p092-t254 pages=92 lignes="Prévision LFI 2010|Consommation 2010" -->
 2010 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI 2010 Consommation 2010 |  | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP prévus en LFI |
-| --- | --- | --- | --- |
-| 01 | Action audiovisuelle extérieure | 197 570 000 | 197 570 000 |
-|  | (libellé modifié) | 212 870 000 |  |
-| Total des AE prévues en LFI |  | 197 570 000 | 197 570 000 |
-| Ouvertures par voie de FDC et ADP |  |  |  |
-| Ouvertures / annulations (hors FDC et ADP) |  | \+15 300 000 |  |
-| Total des AE ouvertes |  | 212 870 000 |  |
-| Total des AE consommées |  | 212 870 000 |  |
+| Numéro et intitulé de l’action / sous-action |  |  | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP prévus en LFI |
+| --- | --- | --- | --- | --- |
+| 01 | Action audiovisuelle extérieure (libellé modifié) | Prévision LFI 2010 | 197 570 000 | 197 570 000 |
+| + |  | Consommation 2010 | 212 870 000 |  |
+| Total des AE prévues en LFI |  |  | 197 570 000 | 197 570 000 |
+| Ouvertures par voie de FDC et ADP |  |  |  |  |
+| Ouvertures / annulations (hors FDC et ADP) |  |  | \+15 300 000 |  |
+| Total des AE ouvertes |  |  | 212 870 000 |  |
+| Total des AE consommées |  |  | 212 870 000 |  |
 <!-- /tableau -->
 
 #### 2010 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p092-t439 pages=92 -->
+<!-- tableau id=p092-t439 pages=92 lignes="Prévision LFI 2010|Consommation 2010" -->
 2010 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI 2010 Consommation 2010 |  | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP prévus en LFI |
-| --- | --- | --- | --- |
-| 01 | Action audiovisuelle extérieure | 198 070 000 | 198 070 000 |
-|  | (libellé modifié) | 212 870 000 |  |
-| Total des CP prévus en LFI |  | 198 070 000 | 198 070 000 |
-| Ouvertures par voie de FDC et ADP |  |  |  |
-| Ouvertures / annulations (hors FDC et ADP) |  | \+14 800 000 |  |
-| Total des CP ouverts |  | 212 870 000 |  |
-| Total des CP consommés |  | 212 870 000 |  |
+| Numéro et intitulé de l’action / sous-action |  |  | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP prévus en LFI |
+| --- | --- | --- | --- | --- |
+| 01 | Action audiovisuelle extérieure (libellé modifié) | Prévision LFI 2010 | 198 070 000 | 198 070 000 |
+| + |  | Consommation 2010 | 212 870 000 |  |
+| Total des CP prévus en LFI |  |  | 198 070 000 | 198 070 000 |
+| Ouvertures par voie de FDC et ADP |  |  |  |  |
+| Ouvertures / annulations (hors FDC et ADP) |  |  | \+14 800 000 |  |
+| Total des CP ouverts |  |  | 212 870 000 |  |
+| Total des CP consommés |  |  | 212 870 000 |  |
 <!-- /tableau -->
 
 <!-- p. 93 -->
@@ -2540,32 +2536,28 @@ Le programme 115 « Action audiovisuelle extérieure » regroupe les crédits bu
 
 #### 2009 / AUTORISATIONS D’ENGAGEMENT
 
-<!-- tableau id=p093-t255 pages=93 -->
+<!-- tableau id=p093-t255 pages=93 lignes="Prévision LFI 2009|Consommation 2009" -->
 2009 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | + | Titre 6 › Dépenses d’intervention | Total y.c. FDC et ADP |
-| --- | --- | --- | --- |
-| Prévision LFI 2009 |  |  |  |
-| Consommation 2009 |  |  |  |
-| 01 | Action audiovisuelle extérieure | 233 070 000 | 233 070 000 |
-|  | (libellé modifié) | 246 970 000 | 246 970 000 |
-| Total des AE prévues en LFI |  | 233 070 000 | 233 070 000 |
-| Total des AE consommées |  | 246 970 000 | 246 970 000 |
+| Numéro et intitulé de l’action / sous-action | + |  | Titre 6 › Dépenses d’intervention | Total y.c. FDC et ADP |
+| --- | --- | --- | --- | --- |
+| 01 | Action audiovisuelle extérieure (libellé modifié) | Prévision LFI 2009 | 233 070 000 | 233 070 000 |
+| + |  | Consommation 2009 | 246 970 000 | 246 970 000 |
+| Total des AE prévues en LFI |  |  | 233 070 000 | 233 070 000 |
+| Total des AE consommées |  |  | 246 970 000 | 246 970 000 |
 <!-- /tableau -->
 
 #### 2009 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p093-t395 pages=93 -->
+<!-- tableau id=p093-t395 pages=93 lignes="Prévision LFI 2009|Consommation 2009" -->
 2009 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | + | Titre 6 › Dépenses d’intervention | Total y.c. FDC et ADP |
-| --- | --- | --- | --- |
-| Prévision LFI 2009 |  |  |  |
-| Consommation 2009 |  |  |  |
-| 01 | Action audiovisuelle extérieure | 233 070 000 | 233 070 000 |
-|  | (libellé modifié) | 246 970 000 | 246 970 000 |
-| Total des CP prévus en LFI |  | 233 070 000 | 233 070 000 |
-| Total des CP consommés |  | 246 970 000 | 246 970 000 |
+| Numéro et intitulé de l’action / sous-action | + |  | Titre 6 › Dépenses d’intervention | Total y.c. FDC et ADP |
+| --- | --- | --- | --- | --- |
+| 01 | Action audiovisuelle extérieure (libellé modifié) | Prévision LFI 2009 | 233 070 000 | 233 070 000 |
+| + |  | Consommation 2009 | 246 970 000 | 246 970 000 |
+| Total des CP prévus en LFI |  |  | 233 070 000 | 233 070 000 |
+| Total des CP consommés |  |  | 246 970 000 | 246 970 000 |
 <!-- /tableau -->
 
 <!-- p. 94 -->
@@ -3052,18 +3044,18 @@ Le ratio des frais de fonctionnement de TV5 Monde est en baisse en 2010. Les loy
 
 #### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-<!-- tableau id=p108-t221 pages=108 -->
+<!-- tableau id=p108-t221 pages=108 lignes="Prévision LFI|Consommation" -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI Consommation |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Action audiovisuelle extérieure |  | 197 570 000 | 197 570 000 |  | 198 070 000 | 198 070 000 |
-|  | (libellé modifié) |  | 212 870 000 | 212 870 000 |  | 212 870 000 | 212 870 000 |
-| Total des crédits prévus en LFI |  |  | 197 570 000 | 197 570 000 |  | 198 070 000 | 198 070 000 |
-| Ouvertures / annulations y.c. FDC et ADP |  |  | \+15 300 000 | \+15 300 000 |  | \+14 800 000 | \+14 800 000 |
-| Total des crédits ouverts |  |  | 212 870 000 | 212 870 000 |  | 212 870 000 | 212 870 000 |
-| Total des crédits consommés |  |  | 212 870 000 | 212 870 000 |  | 212 870 000 | 212 870 000 |
-| Crédits consommés - crédits ouverts |  |  | 0 | 0 |  | 0 | 0 |
+| Numéro et intitulé de l’action / sous-action |  |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 | Action audiovisuelle extérieure (libellé modifié) | Prévision LFI |  | 197 570 000 | 197 570 000 |  | 198 070 000 | 198 070 000 |
+| + |  | Consommation |  | 212 870 000 | 212 870 000 |  | 212 870 000 | 212 870 000 |
+| Total des crédits prévus en LFI |  |  |  | 197 570 000 | 197 570 000 |  | 198 070 000 | 198 070 000 |
+| Ouvertures / annulations y.c. FDC et ADP |  |  |  | \+15 300 000 | \+15 300 000 |  | \+14 800 000 | \+14 800 000 |
+| Total des crédits ouverts |  |  |  | 212 870 000 | 212 870 000 |  | 212 870 000 | 212 870 000 |
+| Total des crédits consommés |  |  |  | 212 870 000 | 212 870 000 |  | 212 870 000 | 212 870 000 |
+| Crédits consommés - crédits ouverts |  |  |  | 0 | 0 |  | 0 | 0 |
 <!-- /tableau -->
 
 (*) hors FDC et ADP pour les montants de la LFI

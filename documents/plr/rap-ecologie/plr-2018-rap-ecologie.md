@@ -14372,15 +14372,15 @@ Tableau de financement abrégé (en milliers d’euros)
 
 Avertissement
 
-<!-- tableau id=p363-t609 pages=363 unite="(en milliers d’euros)" -->
+<!-- tableau id=p363-t609 pages=363 unite="(en milliers d’euros)" lignes="Budget initial 2018|Compte financier 2018 (1)" -->
 Les dépenses présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
 
-| Destination Budget initial 2018 Compte financier 2018 (1) | Personnel | Fonctionnement | Intervention | Investissement | Total |
-| --- | --- | --- | --- | --- | --- |
-| Expertises scientifiques |  | 5 762 |  | 35 | 5 797 |
-|  |  | 5 178 |  | 24 | 5 202 |
-| Budget initial 2018 |  | 5 762 |  | 35 | 5 797 |
-| Compte financier 2018 (1) |  | 5 178 |  | 24 | 5 202 |
+| Destination |  | Personnel | Fonctionnement | Intervention | Investissement | Total |
+| --- | --- | --- | --- | --- | --- | --- |
+| Expertises scientifiques | Budget initial 2018 |  | 5 762 |  | 35 | 5 797 |
+| + | Compte financier 2018 (1) |  | 5 178 |  | 24 | 5 202 |
+| Budget initial 2018 |  |  | 5 762 |  | 35 | 5 797 |
+| Compte financier 2018 (1) |  |  | 5 178 |  | 24 | 5 202 |
 <!-- /tableau -->
 
 (1) Voté ou soumis à l’approbation du conseil d’administration ou soumis à certification du commissaire aux comptes.

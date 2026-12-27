@@ -860,13 +860,13 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 *
 
 ### 01 – Liens armées-jeunesse
 
-<!-- tableau id=p027-t242 pages=27 -->
+<!-- tableau id=p027-t242 pages=27 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 01 – Liens armées-jeunesse
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 – Liens armées-jeunesse |  | 19 760 670 | 19 760 670 |  | 19 746 092 | 19 746 092 |
-|  |  | 15 127 140 | 15 127 140 |  | 14 604 777 | 14 604 777 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Liens armées-jeunesse | Prévision LFI y.c. FdC et AdP |  | 19 760 670 | 19 760 670 |  | 19 746 092 | 19 746 092 |
+| + | Réalisation |  | 15 127 140 | 15 127 140 |  | 14 604 777 | 14 604 777 |
 <!-- /tableau -->
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -1091,13 +1091,13 @@ SUIVI DES FONDS DE CONCOURS
 
 ### 02 – Politique de mémoire
 
-<!-- tableau id=p032-t164 pages=32 -->
+<!-- tableau id=p032-t164 pages=32 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 02 – Politique de mémoire
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 02 – Politique de mémoire |  | 11 007 428 | 11 007 428 |  | 11 007 428 | 11 007 428 |
-|  |  | 10 642 061 | 10 642 061 |  | 10 978 906 | 10 978 906 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 02 – Politique de mémoire | Prévision LFI y.c. FdC et AdP |  | 11 007 428 | 11 007 428 |  | 11 007 428 | 11 007 428 |
+| + | Réalisation |  | 10 642 061 | 10 642 061 |  | 10 978 906 | 10 978 906 |
 <!-- /tableau -->
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -2996,13 +2996,13 @@ SYNTHÈSE ACTION 03
 
 ### 07 – Actions en faveur des rapatriés
 
-<!-- tableau id=p079-t324 pages=79 -->
+<!-- tableau id=p079-t324 pages=79 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 07 – Actions en faveur des rapatriés
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 07 – Actions en faveur des rapatriés |  | 18 622 944 | 18 622 944 |  | 18 622 944 | 18 622 944 |
-|  |  | 19 561 933 | 19 561 933 |  | 19 561 933 | 19 561 933 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 07 – Actions en faveur des rapatriés | Prévision LFI y.c. FdC et AdP |  | 18 622 944 | 18 622 944 |  | 18 622 944 | 18 622 944 |
+| + | Réalisation |  | 19 561 933 | 19 561 933 |  | 19 561 933 | 19 561 933 |
 <!-- /tableau -->
 
 Les crédits retracés à l’action 7 financent les aides versées au bénéfice des rapatriés et des harkis. Ces aides se composent :

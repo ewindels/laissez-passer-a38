@@ -3274,13 +3274,13 @@ Tableau de financement abrégé (en milliers d’euros)
 
 ### DÉPENSES 2012 DE L’OPÉRATEUR PAR DESTINATION
 
-<!-- tableau id=p089-t634 pages=89 unite="(en milliers d’euros)" -->
+<!-- tableau id=p089-t634 pages=89 unite="(en milliers d’euros)" lignes=Prévision|Consommation -->
 Avertissement : Les dépenses 2012 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
 
-| Destination Prévision Consommation | Personnel | Fonctionnement | Intervention | Investissement | Total |
-| --- | --- | --- | --- | --- | --- |
-| INI+CERAH | 25 024 | 7 729 | 0 | 9 020 | 41 773 |
-|  | 24 500 | 7 112 | 0 | 1 710 | 33 322 |
+| Destination |  | Personnel | Fonctionnement | Intervention | Investissement | Total |
+| --- | --- | --- | --- | --- | --- | --- |
+| INI+CERAH | Prévision | 25 024 | 7 729 | 0 | 9 020 | 41 773 |
+| + | Consommation | 24 500 | 7 112 | 0 | 1 710 | 33 322 |
 <!-- /tableau -->
 
 <!-- p. 90 -->

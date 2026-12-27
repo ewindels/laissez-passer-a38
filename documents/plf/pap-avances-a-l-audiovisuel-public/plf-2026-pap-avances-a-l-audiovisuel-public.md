@@ -860,28 +860,28 @@ L’entreprise s’attachera à maintenir un résultat élevé à l’index éga
 
 ##### AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p028-t251 pages=28 -->
+<!-- tableau id=p028-t251 pages=28 lignes="LFI 2025|PLF 2026" -->
 AUTORISATIONS D'ENGAGEMENT
 
-| Action / Sous-action LFI 2025 PLF 2026 | Titre 6 Dépenses d’intervention | FdC et AdP attendus |
-| --- | --- | --- |
-| 01 – France Télévisions | 2 505 827 000 | 0 |
-|  | 2 440 577 000 | 0 |
-| Totaux | 2 505 827 000 | 0 |
-|  | 2 440 577 000 | 0 |
+| Action / Sous-action |  | Titre 6 Dépenses d’intervention | FdC et AdP attendus |
+| --- | --- | --- | --- |
+| 01 – France Télévisions | LFI 2025 | 2 505 827 000 | 0 |
+| + | PLF 2026 | 2 440 577 000 | 0 |
+| Totaux | LFI 2025 | 2 505 827 000 | 0 |
+| + | PLF 2026 | 2 440 577 000 | 0 |
 <!-- /tableau -->
 
 ##### CREDITS DE PAIEMENTS
 
-<!-- tableau id=p028-t374 pages=28 -->
+<!-- tableau id=p028-t374 pages=28 lignes="LFI 2025|PLF 2026" -->
 CREDITS DE PAIEMENTS
 
-| Action / Sous-action LFI 2025 PLF 2026 | Titre 6 Dépenses d’intervention | FdC et AdP attendus |
-| --- | --- | --- |
-| 01 – France Télévisions | 2 505 827 000 | 0 |
-|  | 2 440 577 000 | 0 |
-| Totaux | 2 505 827 000 | 0 |
-|  | 2 440 577 000 | 0 |
+| Action / Sous-action |  | Titre 6 Dépenses d’intervention | FdC et AdP attendus |
+| --- | --- | --- | --- |
+| 01 – France Télévisions | LFI 2025 | 2 505 827 000 | 0 |
+| + | PLF 2026 | 2 440 577 000 | 0 |
+| Totaux | LFI 2025 | 2 505 827 000 | 0 |
+| + | PLF 2026 | 2 440 577 000 | 0 |
 <!-- /tableau -->
 
 <!-- p. 29 -->
@@ -1261,28 +1261,28 @@ En 2024, l’index égalité femmes-hommes reste très satisfaisant, à 99 sur 1
 
 ##### AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p042-t251 pages=42 -->
+<!-- tableau id=p042-t251 pages=42 lignes="LFI 2025|PLF 2026" -->
 AUTORISATIONS D'ENGAGEMENT
 
-| Action / Sous-action LFI 2025 PLF 2026 | Titre 6 Dépenses d’intervention | FdC et AdP attendus |
-| --- | --- | --- |
-| 01 – ARTE France | 298 114 886 | 0 |
-|  | 298 114 886 | 0 |
-| Totaux | 298 114 886 | 0 |
-|  | 298 114 886 | 0 |
+| Action / Sous-action |  | Titre 6 Dépenses d’intervention | FdC et AdP attendus |
+| --- | --- | --- | --- |
+| 01 – ARTE France | LFI 2025 | 298 114 886 | 0 |
+| + | PLF 2026 | 298 114 886 | 0 |
+| Totaux | LFI 2025 | 298 114 886 | 0 |
+| + | PLF 2026 | 298 114 886 | 0 |
 <!-- /tableau -->
 
 ##### CREDITS DE PAIEMENTS
 
-<!-- tableau id=p042-t374 pages=42 -->
+<!-- tableau id=p042-t374 pages=42 lignes="LFI 2025|PLF 2026" -->
 CREDITS DE PAIEMENTS
 
-| Action / Sous-action LFI 2025 PLF 2026 | Titre 6 Dépenses d’intervention | FdC et AdP attendus |
-| --- | --- | --- |
-| 01 – ARTE France | 298 114 886 | 0 |
-|  | 298 114 886 | 0 |
-| Totaux | 298 114 886 | 0 |
-|  | 298 114 886 | 0 |
+| Action / Sous-action |  | Titre 6 Dépenses d’intervention | FdC et AdP attendus |
+| --- | --- | --- | --- |
+| 01 – ARTE France | LFI 2025 | 298 114 886 | 0 |
+| + | PLF 2026 | 298 114 886 | 0 |
+| Totaux | LFI 2025 | 298 114 886 | 0 |
+| + | PLF 2026 | 298 114 886 | 0 |
 <!-- /tableau -->
 
 <!-- p. 43 -->
@@ -1801,28 +1801,28 @@ L’index de l’égalité professionnelle a été instauré par la loi pour la 
 
 ##### AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p059-t251 pages=59 -->
+<!-- tableau id=p059-t251 pages=59 lignes="LFI 2025|PLF 2026" -->
 AUTORISATIONS D'ENGAGEMENT
 
-| Action / Sous-action LFI 2025 PLF 2026 | Titre 6 Dépenses d’intervention | FdC et AdP attendus |
-| --- | --- | --- |
-| 01 – Radio France | 652 133 908 | 0 |
-|  | 648 033 908 | 0 |
-| Totaux | 652 133 908 | 0 |
-|  | 648 033 908 | 0 |
+| Action / Sous-action |  | Titre 6 Dépenses d’intervention | FdC et AdP attendus |
+| --- | --- | --- | --- |
+| 01 – Radio France | LFI 2025 | 652 133 908 | 0 |
+| + | PLF 2026 | 648 033 908 | 0 |
+| Totaux | LFI 2025 | 652 133 908 | 0 |
+| + | PLF 2026 | 648 033 908 | 0 |
 <!-- /tableau -->
 
 ##### CREDITS DE PAIEMENTS
 
-<!-- tableau id=p059-t374 pages=59 -->
+<!-- tableau id=p059-t374 pages=59 lignes="LFI 2025|PLF 2026" -->
 CREDITS DE PAIEMENTS
 
-| Action / Sous-action LFI 2025 PLF 2026 | Titre 6 Dépenses d’intervention | FdC et AdP attendus |
-| --- | --- | --- |
-| 01 – Radio France | 652 133 908 | 0 |
-|  | 648 033 908 | 0 |
-| Totaux | 652 133 908 | 0 |
-|  | 648 033 908 | 0 |
+| Action / Sous-action |  | Titre 6 Dépenses d’intervention | FdC et AdP attendus |
+| --- | --- | --- | --- |
+| 01 – Radio France | LFI 2025 | 652 133 908 | 0 |
+| + | PLF 2026 | 648 033 908 | 0 |
+| Totaux | LFI 2025 | 652 133 908 | 0 |
+| + | PLF 2026 | 648 033 908 | 0 |
 <!-- /tableau -->
 
 <!-- p. 60 -->
@@ -2490,28 +2490,28 @@ Pour l’année 2026 et suivantes, FMM poursuivra sa politique volontariste en f
 
 ##### AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p078-t251 pages=78 -->
+<!-- tableau id=p078-t251 pages=78 lignes="LFI 2025|PLF 2026" -->
 AUTORISATIONS D'ENGAGEMENT
 
-| Action / Sous-action LFI 2025 PLF 2026 | Titre 6 Dépenses d’intervention | FdC et AdP attendus |
-| --- | --- | --- |
-| 01 – France Médias Monde | 303 883 551 | 0 |
-|  | 303 883 551 | 0 |
-| Totaux | 303 883 551 | 0 |
-|  | 303 883 551 | 0 |
+| Action / Sous-action |  | Titre 6 Dépenses d’intervention | FdC et AdP attendus |
+| --- | --- | --- | --- |
+| 01 – France Médias Monde | LFI 2025 | 303 883 551 | 0 |
+| + | PLF 2026 | 303 883 551 | 0 |
+| Totaux | LFI 2025 | 303 883 551 | 0 |
+| + | PLF 2026 | 303 883 551 | 0 |
 <!-- /tableau -->
 
 ##### CREDITS DE PAIEMENTS
 
-<!-- tableau id=p078-t374 pages=78 -->
+<!-- tableau id=p078-t374 pages=78 lignes="LFI 2025|PLF 2026" -->
 CREDITS DE PAIEMENTS
 
-| Action / Sous-action LFI 2025 PLF 2026 | Titre 6 Dépenses d’intervention | FdC et AdP attendus |
-| --- | --- | --- |
-| 01 – France Médias Monde | 303 883 551 | 0 |
-|  | 303 883 551 | 0 |
-| Totaux | 303 883 551 | 0 |
-|  | 303 883 551 | 0 |
+| Action / Sous-action |  | Titre 6 Dépenses d’intervention | FdC et AdP attendus |
+| --- | --- | --- | --- |
+| 01 – France Médias Monde | LFI 2025 | 303 883 551 | 0 |
+| + | PLF 2026 | 303 883 551 | 0 |
+| Totaux | LFI 2025 | 303 883 551 | 0 |
+| + | PLF 2026 | 303 883 551 | 0 |
 <!-- /tableau -->
 
 <!-- p. 79 -->
@@ -3000,28 +3000,28 @@ Depuis son instauration en 2018, l’index d’égalité professionnelle femmes-
 
 ##### AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p095-t251 pages=95 -->
+<!-- tableau id=p095-t251 pages=95 lignes="LFI 2025|PLF 2026" -->
 AUTORISATIONS D'ENGAGEMENT
 
-| Action / Sous-action LFI 2025 PLF 2026 | Titre 6 Dépenses d’intervention | FdC et AdP attendus |
-| --- | --- | --- |
-| 01 – Institut national de l'audiovisuel | 104 961 144 | 0 |
-|  | 103 461 144 | 0 |
-| Totaux | 104 961 144 | 0 |
-|  | 103 461 144 | 0 |
+| Action / Sous-action |  | Titre 6 Dépenses d’intervention | FdC et AdP attendus |
+| --- | --- | --- | --- |
+| 01 – Institut national de l'audiovisuel | LFI 2025 | 104 961 144 | 0 |
+| + | PLF 2026 | 103 461 144 | 0 |
+| Totaux | LFI 2025 | 104 961 144 | 0 |
+| + | PLF 2026 | 103 461 144 | 0 |
 <!-- /tableau -->
 
 ##### CREDITS DE PAIEMENTS
 
-<!-- tableau id=p095-t374 pages=95 -->
+<!-- tableau id=p095-t374 pages=95 lignes="LFI 2025|PLF 2026" -->
 CREDITS DE PAIEMENTS
 
-| Action / Sous-action LFI 2025 PLF 2026 | Titre 6 Dépenses d’intervention | FdC et AdP attendus |
-| --- | --- | --- |
-| 01 – Institut national de l'audiovisuel | 104 961 144 | 0 |
-|  | 103 461 144 | 0 |
-| Totaux | 104 961 144 | 0 |
-|  | 103 461 144 | 0 |
+| Action / Sous-action |  | Titre 6 Dépenses d’intervention | FdC et AdP attendus |
+| --- | --- | --- | --- |
+| 01 – Institut national de l'audiovisuel | LFI 2025 | 104 961 144 | 0 |
+| + | PLF 2026 | 103 461 144 | 0 |
+| Totaux | LFI 2025 | 104 961 144 | 0 |
+| + | PLF 2026 | 103 461 144 | 0 |
 <!-- /tableau -->
 
 <!-- p. 96 -->
@@ -3471,28 +3471,28 @@ TV5 Monde s’emploiera à maintenir ses résultats d’index égalité femmes-h
 
 ##### AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p111-t251 pages=111 -->
+<!-- tableau id=p111-t251 pages=111 lignes="LFI 2025|PLF 2026" -->
 AUTORISATIONS D'ENGAGEMENT
 
-| Action / Sous-action LFI 2025 PLF 2026 | Titre 6 Dépenses d’intervention | FdC et AdP attendus |
-| --- | --- | --- |
-| 01 – TV5 Monde | 84 242 456 | 0 |
-|  | 84 242 456 | 0 |
-| Totaux | 84 242 456 | 0 |
-|  | 84 242 456 | 0 |
+| Action / Sous-action |  | Titre 6 Dépenses d’intervention | FdC et AdP attendus |
+| --- | --- | --- | --- |
+| 01 – TV5 Monde | LFI 2025 | 84 242 456 | 0 |
+| + | PLF 2026 | 84 242 456 | 0 |
+| Totaux | LFI 2025 | 84 242 456 | 0 |
+| + | PLF 2026 | 84 242 456 | 0 |
 <!-- /tableau -->
 
 ##### CREDITS DE PAIEMENTS
 
-<!-- tableau id=p111-t374 pages=111 -->
+<!-- tableau id=p111-t374 pages=111 lignes="LFI 2025|PLF 2026" -->
 CREDITS DE PAIEMENTS
 
-| Action / Sous-action LFI 2025 PLF 2026 | Titre 6 Dépenses d’intervention | FdC et AdP attendus |
-| --- | --- | --- |
-| 01 – TV5 Monde | 84 242 456 | 0 |
-|  | 84 242 456 | 0 |
-| Totaux | 84 242 456 | 0 |
-|  | 84 242 456 | 0 |
+| Action / Sous-action |  | Titre 6 Dépenses d’intervention | FdC et AdP attendus |
+| --- | --- | --- | --- |
+| 01 – TV5 Monde | LFI 2025 | 84 242 456 | 0 |
+| + | PLF 2026 | 84 242 456 | 0 |
+| Totaux | LFI 2025 | 84 242 456 | 0 |
+| + | PLF 2026 | 84 242 456 | 0 |
 <!-- /tableau -->
 
 <!-- p. 112 -->

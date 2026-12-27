@@ -7387,13 +7387,13 @@ Les services de l’État peuvent se doter de matériel (simulateurs de conduite
 
 #### ACTION 03 – Éducation routière
 
-<!-- tableau id=p192-t331 pages=192 -->
+<!-- tableau id=p192-t331 pages=192 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 03 – Éducation routière
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 03 – Éducation routière |  | 25 868 712 | 25 868 712 |  | 24 973 712 | 24 973 712 |
-|  |  | 26 138 703 | 26 138 703 |  | 24 618 574 | 24 618 574 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 03 – Éducation routière | Prévision LFI y.c. FdC et AdP |  | 25 868 712 | 25 868 712 |  | 24 973 712 | 24 973 712 |
+| + | Réalisation |  | 26 138 703 | 26 138 703 |  | 24 618 574 | 24 618 574 |
 <!-- /tableau -->
 
 Les données ci-dessus ne tiennent pas compte des erreurs d’imputation comptable commises en gestion 2023, ni de l’impact des retraits d’AE opérés après clôture d’engagements juridiques antérieurs à 2023.
@@ -8897,13 +8897,13 @@ La forte hausse des restes à payer constatée à l’issue de l’exercice 2023
 
 #### ACTION 11 – Prévention et gestion de crises
 
-<!-- tableau id=p234-t208 pages=234 -->
+<!-- tableau id=p234-t208 pages=234 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 11 – Prévention et gestion de crises
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 11 – Prévention et gestion de crises | 11 392 873 | 64 776 334 | 76 169 207 | 11 392 873 | 43 896 334 | 55 289 207 |
-|  | 11 252 343 | 59 597 005 | 70 849 347 | 11 252 343 | 45 575 953 | 56 828 296 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 11 – Prévention et gestion de crises | Prévision LFI y.c. FdC et AdP | 11 392 873 | 64 776 334 | 76 169 207 | 11 392 873 | 43 896 334 | 55 289 207 |
+| + | Réalisation | 11 252 343 | 59 597 005 | 70 849 347 | 11 252 343 | 45 575 953 | 56 828 296 |
 <!-- /tableau -->
 
 L’action n° 11 « Prévention et gestion de crises » comprend :

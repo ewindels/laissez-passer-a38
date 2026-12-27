@@ -151,32 +151,28 @@ L’ensemble des documents budgétaires ainsi qu’une synthèse chiffrée sont 
 
 ##### AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p012-t268 pages=12 -->
+<!-- tableau id=p012-t268 pages=12 lignes="LFI 2025|PLF 2026" -->
 AUTORISATIONS D'ENGAGEMENT
 
-| Action / Sous-action | Titre 2 › Dépenses de personnel | FdC et AdP attendus |
-| --- | --- | --- |
-| LFI 2025 |  |  |
-| PLF 2026 |  |  |
-| 01 – Provision relative aux rémunérations publiques | 100 000 000 | 0 |
-|  | 350 000 000 | 0 |
-| Totaux | 100 000 000 | 0 |
-|  | 350 000 000 | 0 |
+| Action / Sous-action |  | Titre 2 › Dépenses de personnel | FdC et AdP attendus |
+| --- | --- | --- | --- |
+| 01 – Provision relative aux rémunérations publiques | LFI 2025 | 100 000 000 | 0 |
+| + | PLF 2026 | 350 000 000 | 0 |
+| Totaux | LFI 2025 | 100 000 000 | 0 |
+| + | PLF 2026 | 350 000 000 | 0 |
 <!-- /tableau -->
 
 ##### CREDITS DE PAIEMENTS
 
-<!-- tableau id=p012-t399 pages=12 -->
+<!-- tableau id=p012-t399 pages=12 lignes="LFI 2025|PLF 2026" -->
 CREDITS DE PAIEMENTS
 
-| Action / Sous-action | Titre 2 › Dépenses de personnel | FdC et AdP attendus |
-| --- | --- | --- |
-| LFI 2025 |  |  |
-| PLF 2026 |  |  |
-| 01 – Provision relative aux rémunérations publiques | 100 000 000 | 0 |
-|  | 350 000 000 | 0 |
-| Totaux | 100 000 000 | 0 |
-|  | 350 000 000 | 0 |
+| Action / Sous-action |  | Titre 2 › Dépenses de personnel | FdC et AdP attendus |
+| --- | --- | --- | --- |
+| 01 – Provision relative aux rémunérations publiques | LFI 2025 | 100 000 000 | 0 |
+| + | PLF 2026 | 350 000 000 | 0 |
+| Totaux | LFI 2025 | 100 000 000 | 0 |
+| + | PLF 2026 | 350 000 000 | 0 |
 <!-- /tableau -->
 
 <!-- p. 13 -->
@@ -287,32 +283,28 @@ Total 350 000 000 350 000 000 0 0
 
 ##### AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p018-t266 pages=18 -->
+<!-- tableau id=p018-t266 pages=18 lignes="LFI 2025|PLF 2026" -->
 AUTORISATIONS D'ENGAGEMENT
 
-| Action / Sous-action | Titre 3 › Dépenses de fonctionnement | FdC et AdP attendus |
-| --- | --- | --- |
-| LFI 2025 |  |  |
-| PLF 2026 |  |  |
-| 01 – Dépenses accidentelles et imprévisibles | 425 000 000 | 0 |
-|  | 425 000 000 | 0 |
-| Totaux | 425 000 000 | 0 |
-|  | 425 000 000 | 0 |
+| Action / Sous-action |  | Titre 3 › Dépenses de fonctionnement | FdC et AdP attendus |
+| --- | --- | --- | --- |
+| 01 – Dépenses accidentelles et imprévisibles | LFI 2025 | 425 000 000 | 0 |
+| + | PLF 2026 | 425 000 000 | 0 |
+| Totaux | LFI 2025 | 425 000 000 | 0 |
+| + | PLF 2026 | 425 000 000 | 0 |
 <!-- /tableau -->
 
 ##### CREDITS DE PAIEMENTS
 
-<!-- tableau id=p018-t398 pages=18 -->
+<!-- tableau id=p018-t398 pages=18 lignes="LFI 2025|PLF 2026" -->
 CREDITS DE PAIEMENTS
 
-| Action / Sous-action | Titre 3 › Dépenses de fonctionnement | FdC et AdP attendus |
-| --- | --- | --- |
-| LFI 2025 |  |  |
-| PLF 2026 |  |  |
-| 01 – Dépenses accidentelles et imprévisibles | 125 000 000 | 0 |
-|  | 125 000 000 | 0 |
-| Totaux | 125 000 000 | 0 |
-|  | 125 000 000 | 0 |
+| Action / Sous-action |  | Titre 3 › Dépenses de fonctionnement | FdC et AdP attendus |
+| --- | --- | --- | --- |
+| 01 – Dépenses accidentelles et imprévisibles | LFI 2025 | 125 000 000 | 0 |
+| + | PLF 2026 | 125 000 000 | 0 |
+| Totaux | LFI 2025 | 125 000 000 | 0 |
+| + | PLF 2026 | 125 000 000 | 0 |
 <!-- /tableau -->
 
 <!-- p. 19 -->

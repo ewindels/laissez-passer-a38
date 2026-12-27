@@ -5811,15 +5811,15 @@ S'agissant des produits, l'écart entre la prévision et la réalisation sur les
 
 Avertissement
 
-<!-- tableau id=p149-t258 pages=149 unite="(en milliers d’euros)" -->
+<!-- tableau id=p149-t258 pages=149 unite="(en milliers d’euros)" lignes="Budget initial 2017|Compte de résultat 2017 (1)" -->
 Les dépenses présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
 
-| Destination › Budget initial 2017 Compte de résultat 2017 (1) | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| EGD et services centraux | 779 710 | 146 998 | 141 271 | 110 000 | 110 000 | 82 864 | 80 068 | 1 119 572 | 1 111 049 |
-|  | 775 797 | 322 993 | 299 005 | 102 082 | 100 687 | 69 001 | 51 791 | 1 269 873 | 1 227 280 |
-| Budget initial 2017 | 779 710 | 146 998 | 141 271 | 110 000 | 110 000 | 82 864 | 80 068 | 1 119 572 | 1 111 049 |
-| Compte financier 2017 (1) | 775 797 | 322 993 | 299 005 | 102 082 | 100 687 | 69 001 | 51 791 | 1 269 873 | 1 227 280 |
+| Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| EGD et services centraux | Budget initial 2017 | 779 710 | 146 998 | 141 271 | 110 000 | 110 000 | 82 864 | 80 068 | 1 119 572 | 1 111 049 |
+| + | Compte de résultat 2017 (1) | 775 797 | 322 993 | 299 005 | 102 082 | 100 687 | 69 001 | 51 791 | 1 269 873 | 1 227 280 |
+| Budget initial 2017 |  | 779 710 | 146 998 | 141 271 | 110 000 | 110 000 | 82 864 | 80 068 | 1 119 572 | 1 111 049 |
+| Compte financier 2017 (1) |  | 775 797 | 322 993 | 299 005 | 102 082 | 100 687 | 69 001 | 51 791 | 1 269 873 | 1 227 280 |
 <!-- /tableau -->
 
 (1) Voté ou soumis à l’approbation du conseil d’administration ou soumis à certification du commissaire aux comptes.

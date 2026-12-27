@@ -289,52 +289,46 @@ En 2008, une collectivité a fait une demande d’avance au titre du programme 8
 
 ### 2008 / AUTORISATIONS D’ENGAGEMENT
 
-<!-- tableau id=p017-t254 pages=17 -->
+<!-- tableau id=p017-t254 pages=17 lignes="Prévision LFI 2008|Consommation 2008" -->
 2008 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | + | Titre 7 › Dépenses d’opérations financières | Total y.c. FDC et ADP |
-| --- | --- | --- | --- |
-| Prévision LFI 2008 |  |  |  |
-| Consommation 2008 |  |  |  |
-| 01 | Avances de l’article 70 de la loi du | 6 000 000 | 6 000 000 |
-|  | 31 mars 1932 et de l’article L. 2336- | 45 735 |  |
-|  | 1 du code général des collectivités territoriales |  |  |
-| 02 | Avances de l’article 14 de la loi n° | 800 000 | 800 000 |
-|  | 46-2921 du 23 décembre 1946 et de l’article L. 2236-2 du code général des collectivités territoriales |  |  |
-| 03 | Avances de l’article 34 de la loi n° |  |  |
-|  | 53-1336 du 31 décembre 1953 |  |  |
-|  | (avances spéciales sur recettes budgétaires) |  |  |
-| 04 | Avances à la Nouvelle-Calédonie, au titre de la fiscalité du nickel |  |  |
-| Total des AE prévues en LFI |  | 6 800 000 | 6 800 000 |
-| Ouvertures par voie de FDC et ADP |  |  |  |
-| Ouvertures / annulations (hors FDC et ADP) |  |  |  |
-| Total des AE ouvertes |  | 6 800 000 |  |
-| Total des AE consommées |  | 45 735 |  |
+| Numéro et intitulé de l’action / sous-action | + |  | Titre 7 › Dépenses d’opérations financières | Total y.c. FDC et ADP |
+| --- | --- | --- | --- | --- |
+| 01 | Avances de l’article 70 de la loi du | Prévision LFI 2008 | 6 000 000 | 6 000 000 |
+| + | 31 mars 1932 et de l’article L. 2336- | Consommation 2008 | 45 735 |  |
+|  | 1 du code général des collectivités territoriales |  |  |  |
+| 02 | Avances de l’article 14 de la loi n° |  | 800 000 | 800 000 |
+|  | 46-2921 du 23 décembre 1946 et de l’article L. 2236-2 du code général des collectivités territoriales |  |  |  |
+| 03 | Avances de l’article 34 de la loi n° |  |  |  |
+|  | 53-1336 du 31 décembre 1953 |  |  |  |
+| + | (avances spéciales sur recettes budgétaires) |  |  |  |
+| 04 | Avances à la Nouvelle-Calédonie, au titre de la fiscalité du nickel |  |  |  |
+| Total des AE prévues en LFI |  |  | 6 800 000 | 6 800 000 |
+| Ouvertures par voie de FDC et ADP Ouvertures / annulations (hors FDC et ADP) |  |  |  |  |
+| Total des AE ouvertes |  |  | 6 800 000 |  |
+| Total des AE consommées |  |  | 45 735 |  |
 <!-- /tableau -->
 
 ### 2008 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p017-t526 pages=17 -->
+<!-- tableau id=p017-t526 pages=17 lignes="Prévision LFI 2008|Consommation 2008" -->
 2008 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | + | Titre 7 › Dépenses d’opérations financières | Total y.c. FDC et ADP |
-| --- | --- | --- | --- |
-| Prévision LFI 2008 |  |  |  |
-| Consommation 2008 |  |  |  |
-| 01 | Avances de l’article 70 de la loi du | 6 000 000 | 6 000 000 |
-|  | 31 mars 1932 et de l’article L. 2336- | 45 735 |  |
-|  | 1 du code général des collectivités territoriales |  |  |
-| 02 | Avances de l’article 14 de la loi n° | 800 000 | 800 000 |
-|  | 46-2921 du 23 décembre 1946 et de l’article L. 2236-2 du code général des collectivités territoriales |  |  |
-| 03 | Avances de l’article 34 de la loi n° |  |  |
-|  | 53-1336 du 31 décembre 1953 |  |  |
-|  | (avances spéciales sur recettes budgétaires) |  |  |
-| 04 | Avances à la Nouvelle-Calédonie, au titre de la fiscalité du nickel |  |  |
-| Total des CP prévus en LFI |  | 6 800 000 | 6 800 000 |
-| Ouvertures par voie de FDC et ADP |  |  |  |
-| Ouvertures / annulations (hors FDC et ADP) |  |  |  |
-| Total des CP ouverts |  | 6 800 000 |  |
-| Total des CP consommés |  | 45 735 |  |
+| Numéro et intitulé de l’action / sous-action | + |  | Titre 7 › Dépenses d’opérations financières | Total y.c. FDC et ADP |
+| --- | --- | --- | --- | --- |
+| 01 | Avances de l’article 70 de la loi du | Prévision LFI 2008 | 6 000 000 | 6 000 000 |
+| + | 31 mars 1932 et de l’article L. 2336- | Consommation 2008 | 45 735 |  |
+|  | 1 du code général des collectivités territoriales |  |  |  |
+| 02 | Avances de l’article 14 de la loi n° |  | 800 000 | 800 000 |
+|  | 46-2921 du 23 décembre 1946 et de l’article L. 2236-2 du code général des collectivités territoriales |  |  |  |
+| 03 | Avances de l’article 34 de la loi n° |  |  |  |
+|  | 53-1336 du 31 décembre 1953 |  |  |  |
+| + | (avances spéciales sur recettes budgétaires) |  |  |  |
+| 04 | Avances à la Nouvelle-Calédonie, au titre de la fiscalité du nickel |  |  |  |
+| Total des CP prévus en LFI |  |  | 6 800 000 | 6 800 000 |
+| Ouvertures par voie de FDC et ADP Ouvertures / annulations (hors FDC et ADP) |  |  |  |  |
+| Total des CP ouverts |  |  | 6 800 000 |  |
+| Total des CP consommés |  |  | 45 735 |  |
 <!-- /tableau -->
 
 <!-- p. 18 -->
@@ -471,22 +465,22 @@ ACTION n° 04 : Avances à la Nouvelle-Calédonie, au titre de la fiscalité du 
 
 ### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-<!-- tableau id=p022-t221 pages=22 -->
+<!-- tableau id=p022-t221 pages=22 lignes="Prévision LFI|Consommation" -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI Consommation | + | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Avances de l’article 70 de la loi |  | 6 000 000 | 6 000 000 |  | 6 000 000 | 6 000 000 |
-|  | du 31 mars 1932 et de l’article L. |  | 45 735 | 45 735 |  | 45 735 | 45 735 |
-|  | 2336-1 du code général des collectivités territoriales |  |  |  |  |  |  |
-| 02 | Avances de l’article 14 de la loi n° 46-2921 du 23 décembre 1946 et de l’article L. 2236-2 du code général des collectivités territoriales |  | 800 000 | 800 000 |  | 800 000 | 800 000 |
-| 03 | Avances de l’article 34 de la loi n° 53-1336 du 31 décembre 1953 (avances spéciales sur recettes budgétaires) |  |  |  |  |  |  |
-| 04 | Avances à la Nouvelle-Calédonie, au titre de la fiscalité du nickel |  |  |  |  |  |  |
-| Total des crédits prévus en LFI |  |  | 6 800 000 | 6 800 000 |  | 6 800 000 | 6 800 000 |
-| Ouvertures / annulations y.c. FDC et ADP |  |  |  |  |  |  |  |
-| Total des crédits ouverts |  |  | 6 800 000 | 6 800 000 |  | 6 800 000 | 6 800 000 |
-| Total des crédits consommés |  |  | 45 735 | 45 735 |  | 45 735 | 45 735 |
-| Crédits consommés - crédits ouverts |  |  | -6 754 265 | -6 754 265 |  | -6 754 265 | -6 754 265 |
+| Numéro et intitulé de l’action / sous-action | + |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 | Avances de l’article 70 de la loi | Prévision LFI |  | 6 000 000 | 6 000 000 |  | 6 000 000 | 6 000 000 |
+| + | du 31 mars 1932 et de l’article L. | Consommation |  | 45 735 | 45 735 |  | 45 735 | 45 735 |
+|  | 2336-1 du code général des collectivités territoriales |  |  |  |  |  |  |  |
+| 02 | Avances de l’article 14 de la loi n° 46-2921 du 23 décembre 1946 et de l’article L. 2236-2 du code général des collectivités territoriales |  |  | 800 000 | 800 000 |  | 800 000 | 800 000 |
+| 03 | Avances de l’article 34 de la loi n° 53-1336 du 31 décembre 1953 (avances spéciales sur recettes budgétaires) |  |  |  |  |  |  |  |
+| 04 | Avances à la Nouvelle-Calédonie, au titre de la fiscalité du nickel |  |  |  |  |  |  |  |
+| Total des crédits prévus en LFI |  |  |  | 6 800 000 | 6 800 000 |  | 6 800 000 | 6 800 000 |
+| Ouvertures / annulations y.c. FDC et ADP |  |  |  |  |  |  |  |  |
+| Total des crédits ouverts |  |  |  | 6 800 000 | 6 800 000 |  | 6 800 000 | 6 800 000 |
+| Total des crédits consommés |  |  |  | 45 735 | 45 735 |  | 45 735 | 45 735 |
+| Crédits consommés - crédits ouverts |  |  |  | -6 754 265 | -6 754 265 |  | -6 754 265 | -6 754 265 |
 <!-- /tableau -->
 
 (*) hors FDC et ADP pour les montants de la LFI

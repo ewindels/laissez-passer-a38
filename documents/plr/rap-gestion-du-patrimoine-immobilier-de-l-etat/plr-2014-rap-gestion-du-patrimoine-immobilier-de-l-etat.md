@@ -757,34 +757,34 @@ Par ailleurs, il convient de compléter la lecture du résultat de cet indicateu
 
 ### 2014 / AUTORISATIONS D’ENGAGEMENT
 
-<!-- tableau id=p035-t255 pages=35 -->
+<!-- tableau id=p035-t255 pages=35 lignes="Prévision LFI 2014|Consommation 2014" -->
 2014 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l'action / sous-action Prévision LFI 2014 Consommation 2014 | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FDC et ADP prévus en LFI |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 – Dépenses immobilières |  | 485 000 000 |  |  | 485 000 000 | 485 000 000 |
-|  | 89 360 280 | 373 859 988 | 5 845 136 | 73 550 000 | 542 615 404 |  |
-| Total des AE prévues en LFI |  | 485 000 000 |  |  | 485 000 000 | 485 000 000 |
-| Ouvertures par voie de FDC et ADP | \+15 606 242 |  |  |  | \+15 606 242 |  |
-| Ouvertures / annulations (hors FDC et ADP) | \+375 326 949 |  |  |  | \+375 326 949 |  |
-| Total des AE ouvertes | 875 933 191 |  |  |  | 875 933 191 |  |
-| Total des AE consommées | 89 360 280 | 373 859 988 | 5 845 136 | 73 550 000 | 542 615 404 |  |
+| Numéro et intitulé de l'action / sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FDC et ADP prévus en LFI |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Dépenses immobilières | Prévision LFI 2014 |  | 485 000 000 |  |  | 485 000 000 | 485 000 000 |
+| + | Consommation 2014 | 89 360 280 | 373 859 988 | 5 845 136 | 73 550 000 | 542 615 404 |  |
+| Total des AE prévues en LFI |  |  | 485 000 000 |  |  | 485 000 000 | 485 000 000 |
+| Ouvertures par voie de FDC et ADP |  | \+15 606 242 |  |  |  | \+15 606 242 |  |
+| Ouvertures / annulations (hors FDC et ADP) |  | \+375 326 949 |  |  |  | \+375 326 949 |  |
+| Total des AE ouvertes |  | 875 933 191 |  |  |  | 875 933 191 |  |
+| Total des AE consommées |  | 89 360 280 | 373 859 988 | 5 845 136 | 73 550 000 | 542 615 404 |  |
 <!-- /tableau -->
 
 ### 2014 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p035-t445 pages=35 -->
+<!-- tableau id=p035-t445 pages=35 lignes="Prévision LFI 2014|Consommation 2014" -->
 2014 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action / sous-action Prévision LFI 2014 Consommation 2014 | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FDC et ADP prévus en LFI |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 – Dépenses immobilières |  | 470 000 000 |  |  | 470 000 000 | 470 000 000 |
-|  | 72 686 322 | 345 746 021 | 7 396 492 | 73 470 000 | 499 298 835 |  |
-| Total des CP prévus en LFI |  | 470 000 000 |  |  | 470 000 000 | 470 000 000 |
-| Ouvertures par voie de FDC et ADP | \+15 606 242 |  |  |  | \+15 606 242 |  |
-| Ouvertures / annulations (hors FDC et ADP) | \+621 491 936 |  |  |  | \+621 491 936 |  |
-| Total des CP ouverts | 1 107 098 178 |  |  |  | 1 107 098 178 |  |
-| Total des CP consommés | 72 686 322 | 345 746 021 | 7 396 492 | 73 470 000 | 499 298 835 |  |
+| Numéro et intitulé de l'action / sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FDC et ADP prévus en LFI |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Dépenses immobilières | Prévision LFI 2014 |  | 470 000 000 |  |  | 470 000 000 | 470 000 000 |
+| + | Consommation 2014 | 72 686 322 | 345 746 021 | 7 396 492 | 73 470 000 | 499 298 835 |  |
+| Total des CP prévus en LFI |  |  | 470 000 000 |  |  | 470 000 000 | 470 000 000 |
+| Ouvertures par voie de FDC et ADP |  | \+15 606 242 |  |  |  | \+15 606 242 |  |
+| Ouvertures / annulations (hors FDC et ADP) |  | \+621 491 936 |  |  |  | \+621 491 936 |  |
+| Total des CP ouverts |  | 1 107 098 178 |  |  |  | 1 107 098 178 |  |
+| Total des CP consommés |  | 72 686 322 | 345 746 021 | 7 396 492 | 73 470 000 | 499 298 835 |  |
 <!-- /tableau -->
 
 <!-- p. 36 -->
@@ -794,28 +794,28 @@ Par ailleurs, il convient de compléter la lecture du résultat de cet indicateu
 
 ### 2013 / AUTORISATIONS D’ENGAGEMENT
 
-<!-- tableau id=p036-t255 pages=36 -->
+<!-- tableau id=p036-t255 pages=36 lignes="Prévision LFI 2013|Consommation 2013" -->
 2013 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l'action / sous-action Prévision LFI 2013 Consommation 2013 | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 – Dépenses immobilières |  | 542 500 000 |  |  | 542 500 000 | 542 500 000 |
-|  | 231 570 523 | 219 779 726 | 6 601 603 | 16 983 112 |  | 474 934 964 |
-| Total des AE prévues en LFI |  | 542 500 000 |  |  | 542 500 000 | 542 500 000 |
-| Total des AE consommées | 231 570 523 | 219 779 726 | 6 601 603 | 16 983 112 |  | 474 934 964 |
+| Numéro et intitulé de l'action / sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Dépenses immobilières | Prévision LFI 2013 |  | 542 500 000 |  |  | 542 500 000 | 542 500 000 |
+| + | Consommation 2013 | 231 570 523 | 219 779 726 | 6 601 603 | 16 983 112 |  | 474 934 964 |
+| Total des AE prévues en LFI |  |  | 542 500 000 |  |  | 542 500 000 | 542 500 000 |
+| Total des AE consommées |  | 231 570 523 | 219 779 726 | 6 601 603 | 16 983 112 |  | 474 934 964 |
 <!-- /tableau -->
 
 ### 2013 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p036-t405 pages=36 -->
+<!-- tableau id=p036-t405 pages=36 lignes="Prévision LFI 2013|Consommation 2013" -->
 2013 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action / sous-action Prévision LFI 2013 Consommation 2013 | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 – Dépenses immobilières |  | 522 500 000 |  |  | 522 500 000 | 522 500 000 |
-|  | 240 531 737 | 227 974 000 | 8 859 168 | 16 983 112 |  | 494 348 017 |
-| Total des CP prévus en LFI |  | 522 500 000 |  |  | 522 500 000 | 522 500 000 |
-| Total des CP consommés | 240 531 737 | 227 974 000 | 8 859 168 | 16 983 112 |  | 494 348 017 |
+| Numéro et intitulé de l'action / sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Dépenses immobilières | Prévision LFI 2013 |  | 522 500 000 |  |  | 522 500 000 | 522 500 000 |
+| + | Consommation 2013 | 240 531 737 | 227 974 000 | 8 859 168 | 16 983 112 |  | 494 348 017 |
+| Total des CP prévus en LFI |  |  | 522 500 000 |  |  | 522 500 000 | 522 500 000 |
+| Total des CP consommés |  | 240 531 737 | 227 974 000 | 8 859 168 | 16 983 112 |  | 494 348 017 |
 <!-- /tableau -->
 
 <!-- p. 37 -->
@@ -927,18 +927,18 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 ### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-<!-- tableau id=p040-t224 pages=40 -->
+<!-- tableau id=p040-t224 pages=40 lignes="Prévision LFI|Consommation" -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI Consommation | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 – Dépenses immobilières |  | 485 000 000 | 485 000 000 |  | 470 000 000 | 470 000 000 |
-|  |  | 542 615 404 | 542 615 404 |  | 499 298 835 | 499 298 835 |
-| Total des crédits prévus en LFI |  | 485 000 000 | 485 000 000 |  | 470 000 000 | 470 000 000 |
-| Ouvertures / annulations y.c. FDC et ADP | 0 | \+390 933 191 | \+390 933 191 | 0 | \+637 098 178 | \+637 098 178 |
-| Total des crédits ouverts | 0 | 875 933 191 | 875 933 191 | 0 | 1 107 098 178 | 1 107 098 178 |
-| Total des crédits consommés |  | 542 615 404 | 542 615 404 |  | 499 298 835 | 499 298 835 |
-| Crédits ouverts - crédits consommés | 0 | \+333 317 787 | \+333 317 787 | 0 | \+607 799 343 | \+607 799 343 |
+| Numéro et intitulé de l’action / sous-action |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Dépenses immobilières | Prévision LFI |  | 485 000 000 | 485 000 000 |  | 470 000 000 | 470 000 000 |
+| + | Consommation |  | 542 615 404 | 542 615 404 |  | 499 298 835 | 499 298 835 |
+| Total des crédits prévus en LFI |  |  | 485 000 000 | 485 000 000 |  | 470 000 000 | 470 000 000 |
+| Ouvertures / annulations y.c. FDC et ADP |  | 0 | \+390 933 191 | \+390 933 191 | 0 | \+637 098 178 | \+637 098 178 |
+| Total des crédits ouverts |  | 0 | 875 933 191 | 875 933 191 | 0 | 1 107 098 178 | 1 107 098 178 |
+| Total des crédits consommés |  |  | 542 615 404 | 542 615 404 |  | 499 298 835 | 499 298 835 |
+| Crédits ouverts - crédits consommés |  | 0 | \+333 317 787 | \+333 317 787 | 0 | \+607 799 343 | \+607 799 343 |
 <!-- /tableau -->
 
 (*) hors FDC et ADP pour les montants de la LFI

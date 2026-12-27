@@ -1621,13 +1621,13 @@ Ces dépenses, financées au titre du fonds asile, migration et intégration (FA
 
 #### ACTION 03 – Lutte contre l'immigration irrégulière
 
-<!-- tableau id=p050-t392 pages=50 -->
+<!-- tableau id=p050-t392 pages=50 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 03 – Lutte contre l'immigration irrégulière
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 03 – Lutte contre l'immigration irrégulière |  | 265 802 060 | 265 802 060 |  | 266 715 524 | 266 715 524 |
-|  |  | 330 336 038 | 330 336 038 |  | 196 202 926 | 196 202 926 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 03 – Lutte contre l'immigration irrégulière | Prévision LFI y.c. FdC et AdP |  | 265 802 060 | 265 802 060 |  | 266 715 524 | 266 715 524 |
+| + | Réalisation |  | 330 336 038 | 330 336 038 |  | 196 202 926 | 196 202 926 |
 <!-- /tableau -->
 
 ##### ÉLEMENTS DE LA DEPENSE PAR NATURE
@@ -1733,13 +1733,13 @@ Les fonds versés par les Britanniques dans le cadre du traité de Sandhurst, re
 
 #### ACTION 04 – Soutien
 
-<!-- tableau id=p053-t376 pages=53 -->
+<!-- tableau id=p053-t376 pages=53 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 04 – Soutien
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 04 – Soutien |  | 89 774 747 | 89 774 747 |  | 78 819 592 | 78 819 592 |
-|  |  | 74 500 319 | 74 500 319 |  | 75 575 299 | 75 575 299 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 04 – Soutien | Prévision LFI y.c. FdC et AdP |  | 89 774 747 | 89 774 747 |  | 78 819 592 | 78 819 592 |
+| + | Réalisation |  | 74 500 319 | 74 500 319 |  | 75 575 299 | 75 575 299 |
 <!-- /tableau -->
 
 L’action 04 du programme 303 regroupe les dépenses relevant du fonctionnement courant des services et des systèmes d’information de la direction générale des étrangers en France (DGEF).
@@ -2955,13 +2955,13 @@ Le développement du partenariat avec les collectivités locales via les CTAI s�
 
 #### ACTION 14 – Accès à la nationalité française
 
-<!-- tableau id=p086-t477 pages=86 -->
+<!-- tableau id=p086-t477 pages=86 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 14 – Accès à la nationalité française
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 14 – Accès à la nationalité française |  | 1 364 409 | 1 364 409 |  | 1 311 966 | 1 311 966 |
-|  |  | 1 124 835 | 1 124 835 |  | 1 172 551 | 1 172 551 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 14 – Accès à la nationalité française | Prévision LFI y.c. FdC et AdP |  | 1 364 409 | 1 364 409 |  | 1 311 966 | 1 311 966 |
+| + | Réalisation |  | 1 124 835 | 1 124 835 |  | 1 172 551 | 1 172 551 |
 <!-- /tableau -->
 
 Les crédits de cette action sont destinés aux dépenses de fonctionnement de la sous-direction de l’accès à la nationalité française (SDANF). Ils ont été exécutés à hauteur de 1,12 M€ en AE et 1,17 € en CP.

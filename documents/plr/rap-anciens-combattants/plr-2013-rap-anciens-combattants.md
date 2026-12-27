@@ -3295,13 +3295,13 @@ Le schéma directeur d'infrastructure de l'INI est pour l'instant gelé. Les dé
 
 Avertissement
 
-<!-- tableau id=p087-t691 pages=87 unite="(en milliers d’euros)" -->
+<!-- tableau id=p087-t691 pages=87 unite="(en milliers d’euros)" lignes=Prévision|Consommation -->
 Les dépenses 2013 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
 
-| Destination Prévision Consommation | Personnel | Fonctionnement | Intervention | Investissement | Total |
-| --- | --- | --- | --- | --- | --- |
-| INI+CERAH | 25 514 | 8 477 | 0 | 7 713 | 41 704 |
-|  | 25 025 | 8 647 | 0 | 4 644 | 38 316 |
+| Destination |  | Personnel | Fonctionnement | Intervention | Investissement | Total |
+| --- | --- | --- | --- | --- | --- | --- |
+| INI+CERAH | Prévision | 25 514 | 8 477 | 0 | 7 713 | 41 704 |
+| + | Consommation | 25 025 | 8 647 | 0 | 4 644 | 38 316 |
 <!-- /tableau -->
 
 <!-- p. 88 -->

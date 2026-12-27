@@ -140,16 +140,14 @@ e) les commissions bancaires, frais juridiques et autres frais qui sont directem
 
 ### ÉQUILIBRE DU COMPTE
 
-<!-- tableau id=p009-t242 pages=9 -->
-| Programme | Recettes | Autorisations d’engagement | Crédits de paiement | Solde |
-| --- | --- | --- | --- | --- |
-| Prévision LFI |  |  |  |  |
-| › Exécution |  |  |  |  |
-| › Opérations en capital intéressant les participations financières de l’État |  | 1 000 000 000 | 1 000 000 000 |  |
-| › |  | 10 223 233 048 | 10 223 233 048 |  |
-| › Désendettement de l’État et d’établissements publics de l’État |  | 4 000 000 000 | 4 000 000 000 |  |
-| Total | 5 000 000 000 9 729 238 445 | 5 000 000 000 | 5 000 000 000 10 223 233 048 | 0 -493 994 603 |
-|  |  | 10 223 233 048 |  |  |
+<!-- tableau id=p009-t242 pages=9 lignes="Prévision LFI|Exécution" -->
+| Programme |  | Recettes | Autorisations d’engagement | Crédits de paiement | Solde |
+| --- | --- | --- | --- | --- | --- |
+| Opérations en capital intéressant les participations financières de l’État | Prévision LFI |  | 1 000 000 000 | 1 000 000 000 |  |
+| + | Exécution |  | 10 223 233 048 | 10 223 233 048 |  |
+| › Désendettement de l’État et d’établissements publics de l’État |  |  | 4 000 000 000 | 4 000 000 000 |  |
+| Total | Prévision LFI | 5 000 000 000 9 729 238 445 | 5 000 000 000 | 5 000 000 000 10 223 233 048 | 0 -493 994 603 |
+| + | Exécution |  | 10 223 233 048 |  |  |
 <!-- /tableau -->
 
 (+ : excédent ;   - : charge)

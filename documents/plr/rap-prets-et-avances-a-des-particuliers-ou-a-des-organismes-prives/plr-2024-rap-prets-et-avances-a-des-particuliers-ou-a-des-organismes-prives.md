@@ -343,49 +343,47 @@ Le dispositif « Avances aux agents de l’État à l’étranger pour la prise 
 
 ##### 2024 / AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p015-t244 pages=15 -->
+<!-- tableau id=p015-t244 pages=15 lignes="Prévision LFI 2024|Consommation 2024" -->
 2024 / AUTORISATIONS D'ENGAGEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2024 Consommation 2024 | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FdC et AdP prévus en LFI |
-| --- | --- | --- | --- |
-| 04 – Avances aux agents de l'État à l'étranger pour la prise en location d'un logement | 50 000 | 50 000 | 50 000 |
-|  |  | 0 |  |
-| Total des AE prévues en LFI 50 000 |  | 50 000 | 50 000 |
-| Ouvertures / annulations par FdC et AdP |  |  |  |
-| Ouvertures / annulations hors FdC et AdP |  |  |  |
-| Total des AE ouvertes 50 000 |  | 50 000 |  |
-| Total des AE consommées 0 |  | 0 |  |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FdC et AdP prévus en LFI |
+| --- | --- | --- | --- | --- |
+| 04 – Avances aux agents de l'État à l'étranger pour la prise en location d'un logement | Prévision LFI 2024 | 50 000 | 50 000 | 50 000 |
+| + | Consommation 2024 |  | 0 |  |
+| Total des AE prévues en LFI 50 000 |  |  | 50 000 | 50 000 |
+| Ouvertures / annulations par FdC et AdP Ouvertures / annulations hors FdC et AdP |  |  |  |  |
+| Total des AE ouvertes 50 000 |  |  | 50 000 |  |
+| Total des AE consommées 0 |  |  | 0 |  |
 <!-- /tableau -->
 
 ##### 2024 / CREDITS DE PAIEMENT
 
-<!-- tableau id=p015-t430 pages=15 -->
+<!-- tableau id=p015-t430 pages=15 lignes="Prévision LFI 2024|Consommation 2024" -->
 2024 / CREDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2024 Consommation 2024 | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FdC et AdP prévus en LFI |
-| --- | --- | --- | --- |
-| 04 – Avances aux agents de l'État à l'étranger pour la prise en location d'un logement | 50 000 | 50 000 | 50 000 |
-|  |  | 0 |  |
-| Total des CP prévus en LFI 50 000 |  | 50 000 | 50 000 |
-| Ouvertures / annulations par FdC et AdP |  |  |  |
-| Ouvertures / annulations hors FdC et AdP |  |  |  |
-| Total des CP ouverts 50 000 |  | 50 000 |  |
-| Total des CP consommés 0 |  | 0 |  |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FdC et AdP prévus en LFI |
+| --- | --- | --- | --- | --- |
+| 04 – Avances aux agents de l'État à l'étranger pour la prise en location d'un logement | Prévision LFI 2024 | 50 000 | 50 000 | 50 000 |
+| + | Consommation 2024 |  | 0 |  |
+| Total des CP prévus en LFI 50 000 |  |  | 50 000 | 50 000 |
+| Ouvertures / annulations par FdC et AdP Ouvertures / annulations hors FdC et AdP |  |  |  |  |
+| Total des CP ouverts 50 000 |  |  | 50 000 |  |
+| Total des CP consommés 0 |  |  | 0 |  |
 <!-- /tableau -->
 
 ##### 2023 / PRESENTATION PAR ACTION ET TITRE DES CREDITS VOTES (LFI) ET DES CREDITS CONSOMMES
 
 ##### 2023 / AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p015-t710 pages=15 -->
+<!-- tableau id=p015-t710 pages=15 lignes="Prévision LFI 2023|Consommation 2023" -->
 2023 / AUTORISATIONS D'ENGAGEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2023 Consommation 2023 | Titre 7 Dépenses d’opérations financières | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
-| --- | --- | --- | --- |
-| 04 – Avances aux agents de l'État à l'étranger pour la prise en location d'un logement | 50 000 | 50 000 | 50 000 |
-|  | 50 000 |  | 50 000 |
-| Total des AE prévues en LFI 50 000 |  | 50 000 | 50 000 |
-| Total des AE consommées 50 000 |  |  | 50 000 |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 7 Dépenses d’opérations financières | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
+| --- | --- | --- | --- | --- |
+| 04 – Avances aux agents de l'État à l'étranger pour la prise en location d'un logement | Prévision LFI 2023 | 50 000 | 50 000 | 50 000 |
+| + | Consommation 2023 | 50 000 |  | 50 000 |
+| Total des AE prévues en LFI 50 000 |  |  | 50 000 | 50 000 |
+| Total des AE consommées 50 000 |  |  |  | 50 000 |
 <!-- /tableau -->
 
 <!-- p. 16 -->
@@ -393,15 +391,15 @@ Le dispositif « Avances aux agents de l’État à l’étranger pour la prise 
 
 ##### 2023 / CREDITS DE PAIEMENT
 
-<!-- tableau id=p016-t164 pages=16 -->
+<!-- tableau id=p016-t164 pages=16 lignes="Prévision LFI 2023|Consommation 2023" -->
 2023 / CREDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2023 Consommation 2023 | Titre 7 Dépenses d’opérations financières | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
-| --- | --- | --- | --- |
-| 04 – Avances aux agents de l'État à l'étranger pour la prise en location d'un logement | 50 000 | 50 000 | 50 000 |
-|  | 50 000 |  | 50 000 |
-| Total des CP prévus en LFI 50 000 |  | 50 000 | 50 000 |
-| Total des CP consommés 50 000 |  |  | 50 000 |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 7 Dépenses d’opérations financières | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
+| --- | --- | --- | --- | --- |
+| 04 – Avances aux agents de l'État à l'étranger pour la prise en location d'un logement | Prévision LFI 2023 | 50 000 | 50 000 | 50 000 |
+| + | Consommation 2023 | 50 000 |  | 50 000 |
+| Total des CP prévus en LFI 50 000 |  |  | 50 000 | 50 000 |
+| Total des CP consommés 50 000 |  |  |  | 50 000 |
 <!-- /tableau -->
 
 ##### PRESENTATION PAR TITRE ET CATEGORIE DES CREDITS CONSOMMES
@@ -643,49 +641,49 @@ Le premier sous-indicateur ressort à 78 % pour l’exercice 2024, en nette amé
 
 ##### 2024 / AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p025-t244 pages=25 -->
+<!-- tableau id=p025-t244 pages=25 lignes="Prévision LFI 2024|Consommation 2024" -->
 2024 / AUTORISATIONS D'ENGAGEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2024 Consommation 2024 | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FdC et AdP prévus en LFI |
-| --- | --- | --- | --- |
-| 01 – Prêts pour le développement économique et social | 75 000 000 | 75 000 000 | 75 000 000 |
-|  | 287 750 000 | 287 750 000 |  |
-| Total des AE prévues en LFI 75 000 000 |  | 75 000 000 | 75 000 000 |
-| Ouvertures / annulations par FdC et AdP |  |  |  |
-| Ouvertures / annulations hors FdC et AdP +405 263 552 |  | \+405 263 552 |  |
-| Total des AE ouvertes 480 263 552 |  | 480 263 552 |  |
-| Total des AE consommées 287 750 000 |  | 287 750 000 |  |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FdC et AdP prévus en LFI |
+| --- | --- | --- | --- | --- |
+| 01 – Prêts pour le développement économique et social | Prévision LFI 2024 | 75 000 000 | 75 000 000 | 75 000 000 |
+| + | Consommation 2024 | 287 750 000 | 287 750 000 |  |
+| Total des AE prévues en LFI 75 000 000 |  |  | 75 000 000 | 75 000 000 |
+| Ouvertures / annulations par FdC et AdP |  |  |  |  |
+| Ouvertures / annulations hors FdC et AdP +405 263 552 |  |  | \+405 263 552 |  |
+| Total des AE ouvertes 480 263 552 |  |  | 480 263 552 |  |
+| Total des AE consommées 287 750 000 |  |  | 287 750 000 |  |
 <!-- /tableau -->
 
 ##### 2024 / CREDITS DE PAIEMENT
 
-<!-- tableau id=p025-t430 pages=25 -->
+<!-- tableau id=p025-t430 pages=25 lignes="Prévision LFI 2024|Consommation 2024" -->
 2024 / CREDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2024 Consommation 2024 | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FdC et AdP prévus en LFI |
-| --- | --- | --- | --- |
-| 01 – Prêts pour le développement économique et social | 75 000 000 | 75 000 000 | 75 000 000 |
-|  | 295 000 000 | 295 000 000 |  |
-| Total des CP prévus en LFI 75 000 000 |  | 75 000 000 | 75 000 000 |
-| Ouvertures / annulations par FdC et AdP |  |  |  |
-| Ouvertures / annulations hors FdC et AdP +466 463 552 |  | \+466 463 552 |  |
-| Total des CP ouverts 541 463 552 |  | 541 463 552 |  |
-| Total des CP consommés 295 000 000 |  | 295 000 000 |  |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FdC et AdP prévus en LFI |
+| --- | --- | --- | --- | --- |
+| 01 – Prêts pour le développement économique et social | Prévision LFI 2024 | 75 000 000 | 75 000 000 | 75 000 000 |
+| + | Consommation 2024 | 295 000 000 | 295 000 000 |  |
+| Total des CP prévus en LFI 75 000 000 |  |  | 75 000 000 | 75 000 000 |
+| Ouvertures / annulations par FdC et AdP |  |  |  |  |
+| Ouvertures / annulations hors FdC et AdP +466 463 552 |  |  | \+466 463 552 |  |
+| Total des CP ouverts 541 463 552 |  |  | 541 463 552 |  |
+| Total des CP consommés 295 000 000 |  |  | 295 000 000 |  |
 <!-- /tableau -->
 
 ##### 2023 / PRESENTATION PAR ACTION ET TITRE DES CREDITS VOTES (LFI) ET DES CREDITS CONSOMMES
 
 ##### 2023 / AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p025-t710 pages=25 -->
+<!-- tableau id=p025-t710 pages=25 lignes="Prévision LFI 2023|Consommation 2023" -->
 2023 / AUTORISATIONS D'ENGAGEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2023 Consommation 2023 | Titre 7 Dépenses d’opérations financières | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
-| --- | --- | --- | --- |
-| 01 – Prêts pour le développement économique et social | 75 000 000 | 75 000 000 | 75 000 000 |
-|  | 143 050 000 |  | 143 050 000 |
-| Total des AE prévues en LFI 75 000 000 |  | 75 000 000 | 75 000 000 |
-| Total des AE consommées 143 050 000 |  |  | 143 050 000 |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 7 Dépenses d’opérations financières | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
+| --- | --- | --- | --- | --- |
+| 01 – Prêts pour le développement économique et social | Prévision LFI 2023 | 75 000 000 | 75 000 000 | 75 000 000 |
+| + | Consommation 2023 | 143 050 000 |  | 143 050 000 |
+| Total des AE prévues en LFI 75 000 000 |  |  | 75 000 000 | 75 000 000 |
+| Total des AE consommées 143 050 000 |  |  |  | 143 050 000 |
 <!-- /tableau -->
 
 <!-- p. 26 -->
@@ -693,15 +691,15 @@ Le premier sous-indicateur ressort à 78 % pour l’exercice 2024, en nette amé
 
 ##### 2023 / CREDITS DE PAIEMENT
 
-<!-- tableau id=p026-t136 pages=26 -->
+<!-- tableau id=p026-t136 pages=26 lignes="Prévision LFI 2023|Consommation 2023" -->
 2023 / CREDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2023 Consommation 2023 | Titre 7 Dépenses d’opérations financières | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
-| --- | --- | --- | --- |
-| 01 – Prêts pour le développement économique et social | 75 000 000 | 75 000 000 | 75 000 000 |
-|  | 91 050 000 |  | 91 050 000 |
-| Total des CP prévus en LFI 75 000 000 |  | 75 000 000 | 75 000 000 |
-| Total des CP consommés 91 050 000 |  |  | 91 050 000 |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 7 Dépenses d’opérations financières | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
+| --- | --- | --- | --- | --- |
+| 01 – Prêts pour le développement économique et social | Prévision LFI 2023 | 75 000 000 | 75 000 000 | 75 000 000 |
+| + | Consommation 2023 | 91 050 000 |  | 91 050 000 |
+| Total des CP prévus en LFI 75 000 000 |  |  | 75 000 000 | 75 000 000 |
+| Total des CP consommés 91 050 000 |  |  |  | 91 050 000 |
 <!-- /tableau -->
 
 ##### PRESENTATION PAR TITRE ET CATEGORIE DES CREDITS CONSOMMES
@@ -915,49 +913,47 @@ Cette mesure de soutien financier témoigne de l’importance accordée par l’
 
 ##### 2024 / AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p035-t244 pages=35 -->
+<!-- tableau id=p035-t244 pages=35 lignes="Prévision LFI 2024|Consommation 2024" -->
 2024 / AUTORISATIONS D'ENGAGEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2024 Consommation 2024 | Total | Total y.c. FdC et AdP prévus en LFI |
-| --- | --- | --- |
-| 01 – Soutien à la filière nickel en Nouvelle-Calédonie | 0 | 0 |
-|  | 0 |  |
-| Total des AE prévues en LFI | 0 | 0 |
-| Ouvertures / annulations par FdC et AdP |  |  |
-| Ouvertures / annulations hors FdC et AdP |  |  |
-| Total des AE ouvertes | 0 |  |
-| Total des AE consommées | 0 |  |
+| Numéro et intitulé de l'action ou de la sous-action |  | Total | Total y.c. FdC et AdP prévus en LFI |
+| --- | --- | --- | --- |
+| 01 – Soutien à la filière nickel en Nouvelle-Calédonie | Prévision LFI 2024 | 0 | 0 |
+| + | Consommation 2024 | 0 |  |
+| Total des AE prévues en LFI |  | 0 | 0 |
+| Ouvertures / annulations par FdC et AdP Ouvertures / annulations hors FdC et AdP |  |  |  |
+| Total des AE ouvertes |  | 0 |  |
+| Total des AE consommées |  | 0 |  |
 <!-- /tableau -->
 
 ##### 2024 / CREDITS DE PAIEMENT
 
-<!-- tableau id=p035-t430 pages=35 -->
+<!-- tableau id=p035-t430 pages=35 lignes="Prévision LFI 2024|Consommation 2024" -->
 2024 / CREDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2024 Consommation 2024 | Total | Total y.c. FdC et AdP prévus en LFI |
-| --- | --- | --- |
-| 01 – Soutien à la filière nickel en Nouvelle-Calédonie | 0 | 0 |
-|  | 0 |  |
-| Total des CP prévus en LFI | 0 | 0 |
-| Ouvertures / annulations par FdC et AdP |  |  |
-| Ouvertures / annulations hors FdC et AdP |  |  |
-| Total des CP ouverts | 0 |  |
-| Total des CP consommés | 0 |  |
+| Numéro et intitulé de l'action ou de la sous-action |  | Total | Total y.c. FdC et AdP prévus en LFI |
+| --- | --- | --- | --- |
+| 01 – Soutien à la filière nickel en Nouvelle-Calédonie | Prévision LFI 2024 | 0 | 0 |
+| + | Consommation 2024 | 0 |  |
+| Total des CP prévus en LFI |  | 0 | 0 |
+| Ouvertures / annulations par FdC et AdP Ouvertures / annulations hors FdC et AdP |  |  |  |
+| Total des CP ouverts |  | 0 |  |
+| Total des CP consommés |  | 0 |  |
 <!-- /tableau -->
 
 ##### 2023 / PRESENTATION PAR ACTION ET TITRE DES CREDITS VOTES (LFI) ET DES CREDITS CONSOMMES
 
 ##### 2023 / AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p035-t710 pages=35 -->
+<!-- tableau id=p035-t710 pages=35 lignes="Prévision LFI 2023|Consommation 2023" -->
 2023 / AUTORISATIONS D'ENGAGEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2023 Consommation 2023 | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
-| --- | --- | --- |
-| 01 – Soutien à la filière nickel en Nouvelle-Calédonie | 0 | 0 |
-|  |  | 0 |
-| Total des AE prévues en LFI | 0 | 0 |
-| Total des AE consommées |  | 0 |
+| Numéro et intitulé de l'action ou de la sous-action |  | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
+| --- | --- | --- | --- |
+| 01 – Soutien à la filière nickel en Nouvelle-Calédonie | Prévision LFI 2023 | 0 | 0 |
+| + | Consommation 2023 |  | 0 |
+| Total des AE prévues en LFI |  | 0 | 0 |
+| Total des AE consommées |  |  | 0 |
 <!-- /tableau -->
 
 <!-- p. 36 -->
@@ -965,15 +961,15 @@ Cette mesure de soutien financier témoigne de l’importance accordée par l’
 
 ##### 2023 / CREDITS DE PAIEMENT
 
-<!-- tableau id=p036-t136 pages=36 -->
+<!-- tableau id=p036-t136 pages=36 lignes="Prévision LFI 2023|Consommation 2023" -->
 2023 / CREDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2023 Consommation 2023 | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
-| --- | --- | --- |
-| 01 – Soutien à la filière nickel en Nouvelle-Calédonie | 0 | 0 |
-|  |  | 0 |
-| Total des CP prévus en LFI | 0 | 0 |
-| Total des CP consommés |  | 0 |
+| Numéro et intitulé de l'action ou de la sous-action |  | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
+| --- | --- | --- | --- |
+| 01 – Soutien à la filière nickel en Nouvelle-Calédonie | Prévision LFI 2023 | 0 | 0 |
+| + | Consommation 2023 |  | 0 |
+| Total des CP prévus en LFI |  | 0 | 0 |
+| Total des CP consommés |  |  | 0 |
 <!-- /tableau -->
 
 ##### PRESENTATION PAR TITRE ET CATEGORIE DES CREDITS CONSOMMES
@@ -1150,49 +1146,47 @@ Plus largement, le plan Nano 2022, qui couvre la période 2018-2022, s’appuie 
 
 ##### 2024 / AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p043-t244 pages=43 -->
+<!-- tableau id=p043-t244 pages=43 lignes="Prévision LFI 2024|Consommation 2024" -->
 2024 / AUTORISATIONS D'ENGAGEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2024 Consommation 2024 | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FdC et AdP prévus en LFI |
-| --- | --- | --- | --- |
-| 01 – Prêts octroyés dans le cadre du plan Nano 2022 |  | 0 | 0 |
-|  |  | 0 |  |
-| Total des AE prévues en LFI 0 |  | 0 | 0 |
-| Ouvertures / annulations par FdC et AdP |  |  |  |
-| Ouvertures / annulations hors FdC et AdP |  |  |  |
-| Total des AE ouvertes 0 |  | 0 |  |
-| Total des AE consommées 0 |  | 0 |  |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FdC et AdP prévus en LFI |
+| --- | --- | --- | --- | --- |
+| 01 – Prêts octroyés dans le cadre du plan Nano 2022 | Prévision LFI 2024 |  | 0 | 0 |
+| + | Consommation 2024 |  | 0 |  |
+| Total des AE prévues en LFI 0 |  |  | 0 | 0 |
+| Ouvertures / annulations par FdC et AdP Ouvertures / annulations hors FdC et AdP |  |  |  |  |
+| Total des AE ouvertes 0 |  |  | 0 |  |
+| Total des AE consommées 0 |  |  | 0 |  |
 <!-- /tableau -->
 
 ##### 2024 / CREDITS DE PAIEMENT
 
-<!-- tableau id=p043-t430 pages=43 -->
+<!-- tableau id=p043-t430 pages=43 lignes="Prévision LFI 2024|Consommation 2024" -->
 2024 / CREDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2024 Consommation 2024 | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FdC et AdP prévus en LFI |
-| --- | --- | --- | --- |
-| 01 – Prêts octroyés dans le cadre du plan Nano 2022 | 11 000 000 | 11 000 000 | 11 000 000 |
-|  |  | 0 |  |
-| Total des CP prévus en LFI 11 000 000 |  | 11 000 000 | 11 000 000 |
-| Ouvertures / annulations par FdC et AdP |  |  |  |
-| Ouvertures / annulations hors FdC et AdP |  |  |  |
-| Total des CP ouverts 11 000 000 |  | 11 000 000 |  |
-| Total des CP consommés 0 |  | 0 |  |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FdC et AdP prévus en LFI |
+| --- | --- | --- | --- | --- |
+| 01 – Prêts octroyés dans le cadre du plan Nano 2022 | Prévision LFI 2024 | 11 000 000 | 11 000 000 | 11 000 000 |
+| + | Consommation 2024 |  | 0 |  |
+| Total des CP prévus en LFI 11 000 000 |  |  | 11 000 000 | 11 000 000 |
+| Ouvertures / annulations par FdC et AdP Ouvertures / annulations hors FdC et AdP |  |  |  |  |
+| Total des CP ouverts 11 000 000 |  |  | 11 000 000 |  |
+| Total des CP consommés 0 |  |  | 0 |  |
 <!-- /tableau -->
 
 ##### 2023 / PRESENTATION PAR ACTION ET TITRE DES CREDITS VOTES (LFI) ET DES CREDITS CONSOMMES
 
 ##### 2023 / AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p043-t708 pages=43 -->
+<!-- tableau id=p043-t708 pages=43 lignes="Prévision LFI 2023|Consommation 2023" -->
 2023 / AUTORISATIONS D'ENGAGEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2023 Consommation 2023 | Titre 7 Dépenses d’opérations financières | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
-| --- | --- | --- | --- |
-| 01 – Prêts octroyés dans le cadre du plan Nano 2022 |  | 0 | 0 |
-|  |  |  | 0 |
-| Total des AE prévues en LFI 0 |  | 0 | 0 |
-| Total des AE consommées 0 |  |  | 0 |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 7 Dépenses d’opérations financières | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
+| --- | --- | --- | --- | --- |
+| 01 – Prêts octroyés dans le cadre du plan Nano 2022 | Prévision LFI 2023 |  | 0 | 0 |
+| + | Consommation 2023 |  |  | 0 |
+| Total des AE prévues en LFI 0 |  |  | 0 | 0 |
+| Total des AE consommées 0 |  |  |  | 0 |
 <!-- /tableau -->
 
 <!-- p. 44 -->
@@ -1200,15 +1194,15 @@ Plus largement, le plan Nano 2022, qui couvre la période 2018-2022, s’appuie 
 
 ##### 2023 / CREDITS DE PAIEMENT
 
-<!-- tableau id=p044-t164 pages=44 -->
+<!-- tableau id=p044-t164 pages=44 lignes="Prévision LFI 2023|Consommation 2023" -->
 2023 / CREDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2023 Consommation 2023 | Titre 7 Dépenses d’opérations financières | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
-| --- | --- | --- | --- |
-| 01 – Prêts octroyés dans le cadre du plan Nano 2022 | 31 000 000 | 31 000 000 | 31 000 000 |
-|  | 31 000 000 |  | 31 000 000 |
-| Total des CP prévus en LFI 31 000 000 |  | 31 000 000 | 31 000 000 |
-| Total des CP consommés 31 000 000 |  |  | 31 000 000 |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 7 Dépenses d’opérations financières | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
+| --- | --- | --- | --- | --- |
+| 01 – Prêts octroyés dans le cadre du plan Nano 2022 | Prévision LFI 2023 | 31 000 000 | 31 000 000 | 31 000 000 |
+| + | Consommation 2023 | 31 000 000 |  | 31 000 000 |
+| Total des CP prévus en LFI 31 000 000 |  |  | 31 000 000 | 31 000 000 |
+| Total des CP consommés 31 000 000 |  |  |  | 31 000 000 |
 <!-- /tableau -->
 
 ##### PRESENTATION PAR TITRE ET CATEGORIE DES CREDITS CONSOMMES

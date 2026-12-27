@@ -5098,34 +5098,34 @@ Pour la mesurer, la SOLIDEO a défini un certain nombre de « jalons » lui pe
 
 ### 2018 / AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p136-t259 pages=136 -->
+<!-- tableau id=p136-t259 pages=136 lignes="Prévision LFI 2018|Consommation 2018" -->
 2018 / AUTORISATIONS D'ENGAGEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2018 Consommation 2018 | Titre 6 Dépenses d’intervention | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
-| --- | --- | --- | --- |
-| 01 – Société de livraison des ouvrages olympiques et paralympiques | 58 000 000 | 58 000 000 | 58 000 000 |
-|  | 58 000 000 |  | 58 000 000 |
-| 02 – Comité d'organisation des jeux olympiques et paralympiques |  |  |  |
-| 03 – Haute performance des jeux olympiques et paralympiques |  |  |  |
-| 04 – Héritage des jeux olympiques et paralympiques |  |  |  |
-| Total des AE prévues en LFI | 58 000 000 | 58 000 000 | 58 000 000 |
-| Total des AE consommées | 58 000 000 |  | 58 000 000 |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 6 Dépenses d’intervention | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
+| --- | --- | --- | --- | --- |
+| 01 – Société de livraison des ouvrages olympiques et paralympiques | Prévision LFI 2018 | 58 000 000 | 58 000 000 | 58 000 000 |
+| + | Consommation 2018 | 58 000 000 |  | 58 000 000 |
+| 02 – Comité d'organisation des jeux olympiques et paralympiques |  |  |  |  |
+| 03 – Haute performance des jeux olympiques et paralympiques |  |  |  |  |
+| 04 – Héritage des jeux olympiques et paralympiques |  |  |  |  |
+| Total des AE prévues en LFI |  | 58 000 000 | 58 000 000 | 58 000 000 |
+| Total des AE consommées |  | 58 000 000 |  | 58 000 000 |
 <!-- /tableau -->
 
 ### 2018 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p136-t471 pages=136 -->
+<!-- tableau id=p136-t471 pages=136 lignes="Prévision LFI 2018|Consommation 2018" -->
 2018 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2018 Consommation 2018 | Titre 6 Dépenses d’intervention | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
-| --- | --- | --- | --- |
-| 01 – Société de livraison des ouvrages olympiques et paralympiques | 48 000 000 | 48 000 000 | 48 000 000 |
-|  | 48 000 000 |  | 48 000 000 |
-| 02 – Comité d'organisation des jeux olympiques et paralympiques |  |  |  |
-| 03 – Haute performance des jeux olympiques et paralympiques |  |  |  |
-| 04 – Héritage des jeux olympiques et paralympiques |  |  |  |
-| Total des CP prévus en LFI | 48 000 000 | 48 000 000 | 48 000 000 |
-| Total des CP consommés | 48 000 000 |  | 48 000 000 |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 6 Dépenses d’intervention | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
+| --- | --- | --- | --- | --- |
+| 01 – Société de livraison des ouvrages olympiques et paralympiques | Prévision LFI 2018 | 48 000 000 | 48 000 000 | 48 000 000 |
+| + | Consommation 2018 | 48 000 000 |  | 48 000 000 |
+| 02 – Comité d'organisation des jeux olympiques et paralympiques |  |  |  |  |
+| 03 – Haute performance des jeux olympiques et paralympiques |  |  |  |  |
+| 04 – Héritage des jeux olympiques et paralympiques |  |  |  |  |
+| Total des CP prévus en LFI |  | 48 000 000 | 48 000 000 | 48 000 000 |
+| Total des CP consommés |  | 48 000 000 |  | 48 000 000 |
 <!-- /tableau -->
 
 <!-- p. 137 -->

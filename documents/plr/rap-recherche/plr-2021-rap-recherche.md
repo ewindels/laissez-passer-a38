@@ -3872,13 +3872,13 @@ La dotation par étudiant passe de 595 € en 2020 à 599 € en 2021.
 
 #### ACTION 05 – Bibliothèques et documentation
 
-<!-- tableau id=p098-t357 pages=98 -->
+<!-- tableau id=p098-t357 pages=98 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 05 – Bibliothèques et documentation
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 05 – Bibliothèques et documentation | 28 166 078 | 428 090 548 | 456 256 626 | 28 166 078 | 428 090 548 | 456 256 626 |
-|  | 35 113 457 | 441 039 575 | 476 153 032 | 35 113 457 | 441 047 375 | 476 160 832 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 05 – Bibliothèques et documentation | Prévision LFI y.c. FdC et AdP | 28 166 078 | 428 090 548 | 456 256 626 | 28 166 078 | 428 090 548 | 456 256 626 |
+| + | Réalisation | 35 113 457 | 441 039 575 | 476 153 032 | 35 113 457 | 441 047 375 | 476 160 832 |
 <!-- /tableau -->
 
 ##### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -3973,13 +3973,13 @@ DEPENSES D’INTERVENTION
 
 #### ACTION 13 – Diffusion des savoirs et musées
 
-<!-- tableau id=p101-t351 pages=101 -->
+<!-- tableau id=p101-t351 pages=101 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 13 – Diffusion des savoirs et musées
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 13 – Diffusion des savoirs et musées | 22 989 704 | 104 721 066 | 127 710 770 | 22 989 704 | 104 721 066 | 127 710 770 |
-|  | 27 796 331 | 106 504 794 | 134 301 125 | 27 796 331 | 106 504 794 | 134 301 125 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 13 – Diffusion des savoirs et musées | Prévision LFI y.c. FdC et AdP | 22 989 704 | 104 721 066 | 127 710 770 | 22 989 704 | 104 721 066 | 127 710 770 |
+| + | Réalisation | 27 796 331 | 106 504 794 | 134 301 125 | 27 796 331 | 106 504 794 | 134 301 125 |
 <!-- /tableau -->
 
 ##### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -4099,13 +4099,13 @@ Une dotation en fonds propres de 0,26 M€ a été versé l’établissement pu
 
 #### ACTION 14 – Immobilier
 
-<!-- tableau id=p104-t161 pages=104 -->
+<!-- tableau id=p104-t161 pages=104 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 14 – Immobilier
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 14 – Immobilier | 45 707 169 | 1 073 392 394 | 1 119 099 563 | 45 707 169 | 1 185 953 694 | 1 231 660 863 |
-|  | 22 941 528 | 1 097 396 852 | 1 120 338 380 | 22 941 528 | 1 160 667 513 | 1 183 609 041 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 14 – Immobilier | Prévision LFI y.c. FdC et AdP | 45 707 169 | 1 073 392 394 | 1 119 099 563 | 45 707 169 | 1 185 953 694 | 1 231 660 863 |
+| + | Réalisation | 22 941 528 | 1 097 396 852 | 1 120 338 380 | 22 941 528 | 1 160 667 513 | 1 183 609 041 |
 <!-- /tableau -->
 
 ##### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -4360,13 +4360,13 @@ Ces dotations ont été versées en 2021 en subventions pour charges de service 
 
 #### ACTION 15 – Pilotage et support du programme
 
-<!-- tableau id=p110-t613 pages=110 -->
+<!-- tableau id=p110-t613 pages=110 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 15 – Pilotage et support du programme
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 15 – Pilotage et support du programme | 113 635 255 | 1 471 716 204 | 1 585 351 459 | 113 635 255 | 1 471 716 204 | 1 585 351 459 |
-|  | 151 918 683 | 1 468 247 028 | 1 620 165 710 | 151 918 683 | 1 467 785 981 | 1 619 704 663 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 15 – Pilotage et support du programme | Prévision LFI y.c. FdC et AdP | 113 635 255 | 1 471 716 204 | 1 585 351 459 | 113 635 255 | 1 471 716 204 | 1 585 351 459 |
+| + | Réalisation | 151 918 683 | 1 468 247 028 | 1 620 165 710 | 151 918 683 | 1 467 785 981 | 1 619 704 663 |
 <!-- /tableau -->
 
 <!-- p. 111 -->
@@ -4538,13 +4538,13 @@ DEPENSES D’OPERATIONS FINANCIERES
 
 #### ACTION 17 – Recherche
 
-<!-- tableau id=p114-t689 pages=114 -->
+<!-- tableau id=p114-t689 pages=114 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 17 – Recherche
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 17 – Recherche | 139 234 414 | 3 894 393 024 | 4 033 627 438 | 139 234 414 | 3 894 393 024 | 4 033 627 438 |
-|  | 50 244 995 | 3 818 804 094 | 3 869 049 089 | 50 244 995 | 3 818 805 246 | 3 869 050 241 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 17 – Recherche | Prévision LFI y.c. FdC et AdP | 139 234 414 | 3 894 393 024 | 4 033 627 438 | 139 234 414 | 3 894 393 024 | 4 033 627 438 |
+| + | Réalisation | 50 244 995 | 3 818 804 094 | 3 869 049 089 | 50 244 995 | 3 818 805 246 | 3 869 050 241 |
 <!-- /tableau -->
 
 <!-- p. 115 -->
@@ -8215,13 +8215,13 @@ Depuis 2008, seuls les contrats de projet État région sont inscrits pour des m
 
 #### ACTION 01 – Aides directes
 
-<!-- tableau id=p204-t213 pages=204 -->
+<!-- tableau id=p204-t213 pages=204 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 01 – Aides directes
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 – Aides directes |  | 2 373 826 114 | 2 373 826 114 |  | 2 373 826 114 | 2 373 826 114 |
-|  |  | 2 505 237 625 | 2 505 237 625 |  | 2 502 186 788 | 2 502 186 788 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Aides directes | Prévision LFI y.c. FdC et AdP |  | 2 373 826 114 | 2 373 826 114 |  | 2 373 826 114 | 2 373 826 114 |
+| + | Réalisation |  | 2 505 237 625 | 2 505 237 625 |  | 2 502 186 788 | 2 502 186 788 |
 <!-- /tableau -->
 
 La consommation des crédits excède de 131,41 M€ en AE et de 131,36 M€ en CP le montant inscrit en LFI, en raison notamment d’un nombre de boursiers plus élevé au premier semestre 2021 que prévu en LFI ainsi que de mesures d’accompagnement spécifiques en faveur des étudiants, telles que l’aide inflation décidée à l’automne 2021. A cet effet, l’intégralité de la réserve a été dégelée, et des crédits provenant de la LFR ont été mobilisés.
@@ -8471,13 +8471,13 @@ Le montant total effectivement rattaché au programme au cours de l’année 202
 
 #### ACTION 02 – Aides indirectes
 
-<!-- tableau id=p209-t354 pages=209 -->
+<!-- tableau id=p209-t354 pages=209 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 02 – Aides indirectes
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 02 – Aides indirectes |  | 367 978 039 | 367 978 039 |  | 367 098 039 | 367 098 039 |
-|  |  | 376 251 971 | 376 251 971 |  | 376 424 640 | 376 424 640 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 02 – Aides indirectes | Prévision LFI y.c. FdC et AdP |  | 367 978 039 | 367 978 039 |  | 367 098 039 | 367 098 039 |
+| + | Réalisation |  | 376 251 971 | 376 251 971 |  | 376 424 640 | 376 424 640 |
 <!-- /tableau -->
 
 L’écart de 8,27 M€ en AE et de 9,33 M€ en CP entre le montant des crédits inscrits en LFI et la consommation résulte principalement d’un abondement de la subvention pour charge de service public du réseau des œuvres atténuée en partie par une consommation moins importante que prévue des crédits de l’enveloppe des opérations immobilières.
@@ -10603,13 +10603,13 @@ Concernant l’évaluation des CP à ouvrir en 2022 et au-delà pour la couvert
 
 #### ACTION 01 – Pilotage et animation
 
-<!-- tableau id=p262-t213 pages=262 -->
+<!-- tableau id=p262-t213 pages=262 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 01 – Pilotage et animation
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 – Pilotage et animation |  | 280 617 612 | 280 617 612 |  | 278 163 291 | 278 163 291 |
-|  |  | 286 366 230 | 286 366 230 |  | 289 467 152 | 289 467 152 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Pilotage et animation | Prévision LFI y.c. FdC et AdP |  | 280 617 612 | 280 617 612 |  | 278 163 291 | 278 163 291 |
+| + | Réalisation |  | 286 366 230 | 286 366 230 |  | 289 467 152 | 289 467 152 |
 <!-- /tableau -->
 
 Au global, l'exécution 2021 de l’action 01 est supérieure à la LFI en raison principalement de la mise en place du fonds CAPNET financé par dégel (31 M€). Cet effet est atténué  par des mouvements intervenus : mise en réserve initiale, transferts de crédit.
@@ -10997,13 +10997,13 @@ Création et diffusion d’une Médaille anniversaire en partenariat avec la Mon
 
 #### ACTION 02 – Agence nationale de la recherche
 
-<!-- tableau id=p270-t391 pages=270 -->
+<!-- tableau id=p270-t391 pages=270 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 02 – Agence nationale de la recherche
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 02 – Agence nationale de la recherche |  | 904 674 378 | 904 674 378 |  | 753 030 513 | 753 030 513 |
-|  |  | 869 022 374 | 869 022 374 |  | 723 444 264 | 723 444 264 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 02 – Agence nationale de la recherche | Prévision LFI y.c. FdC et AdP |  | 904 674 378 | 904 674 378 |  | 753 030 513 | 753 030 513 |
+| + | Réalisation |  | 869 022 374 | 869 022 374 |  | 723 444 264 | 723 444 264 |
 <!-- /tableau -->
 
 L’action 02 du programme 172 porte les crédits de fonctionnement (titre 3) et d’intervention (titre 6) destinés à l’Agence nationale de la recherche.
@@ -16711,13 +16711,13 @@ Sur l’action n° 03, le montant des crédits versés au CNES, représentant la
 
 #### ACTION 04 – Maîtrise de l'accès à l'espace
 
-<!-- tableau id=p396-t445 pages=396 -->
+<!-- tableau id=p396-t445 pages=396 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 04 – Maîtrise de l'accès à l'espace
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 04 – Maîtrise de l'accès à l'espace |  | 607 000 000 | 607 000 000 |  | 607 000 000 | 607 000 000 |
-|  |  | 602 855 000 | 602 855 000 |  | 602 855 000 | 602 855 000 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 04 – Maîtrise de l'accès à l'espace | Prévision LFI y.c. FdC et AdP |  | 607 000 000 | 607 000 000 |  | 607 000 000 | 607 000 000 |
+| + | Réalisation |  | 602 855 000 | 602 855 000 |  | 602 855 000 | 602 855 000 |
 <!-- /tableau -->
 
 Cette action concerne les programmes de lanceurs spatiaux et des infrastructures associées (centre spatial guyanais
@@ -23014,13 +23014,13 @@ Le montant de 6 390 316 € d'AE non couverts par des CP au 31 décembre 2021 c
 
 #### ACTION 01 – Enseignement supérieur
 
-<!-- tableau id=p564-t213 pages=564 -->
+<!-- tableau id=p564-t213 pages=564 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 01 – Enseignement supérieur
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 – Enseignement supérieur | 225 439 422 | 97 796 755 | 323 236 177 | 225 439 422 | 98 659 476 | 324 098 898 |
-|  | 222 569 974 | 92 398 481 | 314 968 454 | 222 569 974 | 94 230 322 | 316 800 296 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Enseignement supérieur | Prévision LFI y.c. FdC et AdP | 225 439 422 | 97 796 755 | 323 236 177 | 225 439 422 | 98 659 476 | 324 098 898 |
+| + | Réalisation | 222 569 974 | 92 398 481 | 314 968 454 | 222 569 974 | 94 230 322 | 316 800 296 |
 <!-- /tableau -->
 
 ##### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -23686,15 +23686,15 @@ AUTORISATIONS BUDGÉTAIRES
 
 ##### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p579-t394 pages=579 unite="(en milliers d'euros)" -->
+<!-- tableau id=p579-t394 pages=579 unite="(en milliers d'euros)" lignes="Budget initial|Compte financier *" -->
 DÉPENSES PAR DESTINATION
 
-| Destination Budget initial Compte financier * | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Total | 68 980 | 159 276 | 161 779 | 0 | 0 | 47 749 | 63 443 | 276 006 | 294 202 |
-|  | 62 529 | 154 920 | 152 771 | 0 | 0 | 41 622 | 40 436 | 259 071 | 255 736 |
-| Total | 68 980 | 159 276 | 161 779 | 0 | 0 | 47 749 | 63 443 | 276 006 | 294 202 |
-|  | 62 529 | 154 920 | 152 771 | 0 | 0 | 41 622 | 40 436 | 259 071 | 255 736 |
+| Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Total | Budget initial | 68 980 | 159 276 | 161 779 | 0 | 0 | 47 749 | 63 443 | 276 006 | 294 202 |
+| + | Compte financier * | 62 529 | 154 920 | 152 771 | 0 | 0 | 41 622 | 40 436 | 259 071 | 255 736 |
+| Total | Budget initial | 68 980 | 159 276 | 161 779 | 0 | 0 | 47 749 | 63 443 | 276 006 | 294 202 |
+| + | Compte financier * | 62 529 | 154 920 | 152 771 | 0 | 0 | 41 622 | 40 436 | 259 071 | 255 736 |
 
 * Voté
 <!-- /tableau -->

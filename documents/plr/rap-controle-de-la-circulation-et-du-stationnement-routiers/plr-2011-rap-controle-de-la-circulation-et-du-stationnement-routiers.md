@@ -1959,34 +1959,34 @@ En 2011, les dépenses réalisées ont permis de couvrir une étude confiée au 
 
 ### 2011 / AUTORISATIONS D’ENGAGEMENT
 
-<!-- tableau id=p049-t254 pages=49 -->
+<!-- tableau id=p049-t254 pages=49 lignes="Prévision LFI 2011|Consommation 2011" -->
 2011 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI 2011 Consommation 2011 |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Total | Total y.c. FDC et ADP prévus en LFI |
-| --- | --- | --- | --- | --- | --- |
-| 01 | Fichier national du permis de | 16 000 000 |  | 16 000 000 | 16 000 000 |
-|  | conduire | 8 154 286 | 7 224 914 | 15 379 200 |  |
-| Total des AE prévues en LFI |  | 16 000 000 |  | 16 000 000 | 16 000 000 |
-| Ouvertures par voie de FDC et ADP |  |  |  |  |  |
-| Ouvertures / annulations (hors FDC et ADP) |  | \+17 619 334 |  | \+17 619 334 |  |
-| Total des AE ouvertes |  | 33 619 334 |  | 33 619 334 |  |
-| Total des AE consommées |  | 8 154 286 | 7 224 914 | 15 379 200 |  |
+| Numéro et intitulé de l’action / sous-action |  |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Total | Total y.c. FDC et ADP prévus en LFI |
+| --- | --- | --- | --- | --- | --- | --- |
+| 01 | Fichier national du permis de conduire | Prévision LFI 2011 | 16 000 000 |  | 16 000 000 | 16 000 000 |
+| + |  | Consommation 2011 | 8 154 286 | 7 224 914 | 15 379 200 |  |
+| Total des AE prévues en LFI |  |  | 16 000 000 |  | 16 000 000 | 16 000 000 |
+| Ouvertures par voie de FDC et ADP |  |  |  |  |  |  |
+| Ouvertures / annulations (hors FDC et ADP) |  |  | \+17 619 334 |  | \+17 619 334 |  |
+| Total des AE ouvertes |  |  | 33 619 334 |  | 33 619 334 |  |
+| Total des AE consommées |  |  | 8 154 286 | 7 224 914 | 15 379 200 |  |
 <!-- /tableau -->
 
 ### 2011 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p049-t432 pages=49 -->
+<!-- tableau id=p049-t432 pages=49 lignes="Prévision LFI 2011|Consommation 2011" -->
 2011 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI 2011 Consommation 2011 |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Total | Total y.c. FDC et ADP prévus en LFI |
-| --- | --- | --- | --- | --- | --- |
-| 01 | Fichier national du permis de | 16 000 000 |  | 16 000 000 | 16 000 000 |
-|  | conduire | 11 468 048 | 925 186 | 12 393 234 |  |
-| Total des CP prévus en LFI |  | 16 000 000 |  | 16 000 000 | 16 000 000 |
-| Ouvertures par voie de FDC et ADP |  |  |  |  |  |
-| Ouvertures / annulations (hors FDC et ADP) |  | \+26 224 300 |  | \+26 224 300 |  |
-| Total des CP ouverts |  | 42 224 300 |  | 42 224 300 |  |
-| Total des CP consommés |  | 11 468 048 | 925 186 | 12 393 234 |  |
+| Numéro et intitulé de l’action / sous-action |  |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Total | Total y.c. FDC et ADP prévus en LFI |
+| --- | --- | --- | --- | --- | --- | --- |
+| 01 | Fichier national du permis de conduire | Prévision LFI 2011 | 16 000 000 |  | 16 000 000 | 16 000 000 |
+| + |  | Consommation 2011 | 11 468 048 | 925 186 | 12 393 234 |  |
+| Total des CP prévus en LFI |  |  | 16 000 000 |  | 16 000 000 | 16 000 000 |
+| Ouvertures par voie de FDC et ADP |  |  |  |  |  |  |
+| Ouvertures / annulations (hors FDC et ADP) |  |  | \+26 224 300 |  | \+26 224 300 |  |
+| Total des CP ouverts |  |  | 42 224 300 |  | 42 224 300 |  |
+| Total des CP consommés |  |  | 11 468 048 | 925 186 | 12 393 234 |  |
 <!-- /tableau -->
 
 <!-- p. 50 -->
@@ -1996,32 +1996,28 @@ En 2011, les dépenses réalisées ont permis de couvrir une étude confiée au 
 
 ### 2010 / AUTORISATIONS D’ENGAGEMENT
 
-<!-- tableau id=p050-t255 pages=50 -->
+<!-- tableau id=p050-t255 pages=50 lignes="Prévision LFI 2010|Consommation 2010" -->
 2010 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | + | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- |
-| Prévision LFI 2010 |  |  |  |  |  |
-| Consommation 2010 |  |  |  |  |  |
-| 01 | Fichier national du permis de | 16 050 000 |  | 16 050 000 | 16 050 000 |
-|  | conduire | 11 744 122 | -1 907 343 |  | 9 836 779 |
-| Total des AE prévues en LFI |  | 16 050 000 |  | 16 050 000 | 16 050 000 |
-| Total des AE consommées |  | 11 744 122 | -1 907 343 |  | 9 836 779 |
+| Numéro et intitulé de l’action / sous-action | + |  | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- |
+| 01 | Fichier national du permis de conduire | Prévision LFI 2010 | 16 050 000 |  | 16 050 000 | 16 050 000 |
+| + |  | Consommation 2010 | 11 744 122 | -1 907 343 |  | 9 836 779 |
+| Total des AE prévues en LFI |  |  | 16 050 000 |  | 16 050 000 | 16 050 000 |
+| Total des AE consommées |  |  | 11 744 122 | -1 907 343 |  | 9 836 779 |
 <!-- /tableau -->
 
 ### 2010 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p050-t395 pages=50 -->
+<!-- tableau id=p050-t395 pages=50 lignes="Prévision LFI 2010|Consommation 2010" -->
 2010 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | + | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- |
-| Prévision LFI 2010 |  |  |  |  |  |
-| Consommation 2010 |  |  |  |  |  |
-| 01 | Fichier national du permis de | 16 050 000 |  | 16 050 000 | 16 050 000 |
-|  | conduire | 10 613 308 | 1 074 506 |  | 11 687 814 |
-| Total des CP prévus en LFI |  | 16 050 000 |  | 16 050 000 | 16 050 000 |
-| Total des CP consommés |  | 10 613 308 | 1 074 506 |  | 11 687 814 |
+| Numéro et intitulé de l’action / sous-action | + |  | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- |
+| 01 | Fichier national du permis de conduire | Prévision LFI 2010 | 16 050 000 |  | 16 050 000 | 16 050 000 |
+| + |  | Consommation 2010 | 10 613 308 | 1 074 506 |  | 11 687 814 |
+| Total des CP prévus en LFI |  |  | 16 050 000 |  | 16 050 000 | 16 050 000 |
+| Total des CP consommés |  |  | 10 613 308 | 1 074 506 |  | 11 687 814 |
 <!-- /tableau -->
 
 <!-- p. 51 -->
@@ -2136,18 +2132,18 @@ L’amélioration du comportement des conducteurs contrevenants en matière de s
 
 ### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-<!-- tableau id=p056-t221 pages=56 -->
+<!-- tableau id=p056-t221 pages=56 lignes="Prévision LFI|Consommation" -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI Consommation |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Fichier national du permis de |  | 16 000 000 | 16 000 000 |  | 16 000 000 | 16 000 000 |
-|  | conduire |  | 15 379 200 | 15 379 200 |  | 12 393 234 | 12 393 234 |
-| Total des crédits prévus en LFI |  |  | 16 000 000 | 16 000 000 |  | 16 000 000 | 16 000 000 |
-| Ouvertures / annulations y.c. FDC et ADP |  | 0 | \+17 619 334 | \+17 619 334 | 0 | \+26 224 300 | \+26 224 300 |
-| Total des crédits ouverts |  | 0 | 33 619 334 | 33 619 334 | 0 | 42 224 300 | 42 224 300 |
-| Total des crédits consommés |  |  | 15 379 200 | 15 379 200 |  | 12 393 234 | 12 393 234 |
-| Crédits consommés - crédits ouverts |  | 0 | -18 240 134 | -18 240 134 | 0 | -29 831 066 | -29 831 066 |
+| Numéro et intitulé de l’action / sous-action |  |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 | Fichier national du permis de conduire | Prévision LFI |  | 16 000 000 | 16 000 000 |  | 16 000 000 | 16 000 000 |
+| + |  | Consommation |  | 15 379 200 | 15 379 200 |  | 12 393 234 | 12 393 234 |
+| Total des crédits prévus en LFI |  |  |  | 16 000 000 | 16 000 000 |  | 16 000 000 | 16 000 000 |
+| Ouvertures / annulations y.c. FDC et ADP |  |  | 0 | \+17 619 334 | \+17 619 334 | 0 | \+26 224 300 | \+26 224 300 |
+| Total des crédits ouverts |  |  | 0 | 33 619 334 | 33 619 334 | 0 | 42 224 300 | 42 224 300 |
+| Total des crédits consommés |  |  |  | 15 379 200 | 15 379 200 |  | 12 393 234 | 12 393 234 |
+| Crédits consommés - crédits ouverts |  |  | 0 | -18 240 134 | -18 240 134 | 0 | -29 831 066 | -29 831 066 |
 <!-- /tableau -->
 
 (*) hors FDC et ADP pour les montants de la LFI
@@ -2307,34 +2303,32 @@ En terme d’équipements déployés, on comptait fin 2011 : 6 582 PDA, 4 300 te
 
 ### 2011 / AUTORISATIONS D’ENGAGEMENT
 
-<!-- tableau id=p063-t254 pages=63 -->
+<!-- tableau id=p063-t254 pages=63 lignes="Prévision LFI 2011|Consommation 2011" -->
 2011 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI 2011 Consommation 2011 |  | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP prévus en LFI |
-| --- | --- | --- | --- |
-| 01 | Déploiement du procès-verbal | 21 220 455 | 21 220 455 |
-|  | électronique (nouveau) | 21 220 455 |  |
-| Total des AE prévues en LFI |  | 21 220 455 | 21 220 455 |
-| Ouvertures par voie de FDC et ADP |  |  |  |
-| Ouvertures / annulations (hors FDC et ADP) |  |  |  |
-| Total des AE ouvertes |  | 21 220 455 |  |
-| Total des AE consommées |  | 21 220 455 |  |
+| Numéro et intitulé de l’action / sous-action |  |  | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP prévus en LFI |
+| --- | --- | --- | --- | --- |
+| 01 | Déploiement du procès-verbal électronique (nouveau) | Prévision LFI 2011 | 21 220 455 | 21 220 455 |
+| + |  | Consommation 2011 | 21 220 455 |  |
+| Total des AE prévues en LFI |  |  | 21 220 455 | 21 220 455 |
+| Ouvertures par voie de FDC et ADP Ouvertures / annulations (hors FDC et ADP) |  |  |  |  |
+| Total des AE ouvertes |  |  | 21 220 455 |  |
+| Total des AE consommées |  |  | 21 220 455 |  |
 <!-- /tableau -->
 
 ### 2011 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p063-t439 pages=63 -->
+<!-- tableau id=p063-t439 pages=63 lignes="Prévision LFI 2011|Consommation 2011" -->
 2011 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI 2011 Consommation 2011 |  | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP prévus en LFI |
-| --- | --- | --- | --- |
-| 01 | Déploiement du procès-verbal | 21 220 455 | 21 220 455 |
-|  | électronique (nouveau) | 21 220 455 |  |
-| Total des CP prévus en LFI |  | 21 220 455 | 21 220 455 |
-| Ouvertures par voie de FDC et ADP |  |  |  |
-| Ouvertures / annulations (hors FDC et ADP) |  |  |  |
-| Total des CP ouverts |  | 21 220 455 |  |
-| Total des CP consommés |  | 21 220 455 |  |
+| Numéro et intitulé de l’action / sous-action |  |  | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP prévus en LFI |
+| --- | --- | --- | --- | --- |
+| 01 | Déploiement du procès-verbal électronique (nouveau) | Prévision LFI 2011 | 21 220 455 | 21 220 455 |
+| + |  | Consommation 2011 | 21 220 455 |  |
+| Total des CP prévus en LFI |  |  | 21 220 455 | 21 220 455 |
+| Ouvertures par voie de FDC et ADP Ouvertures / annulations (hors FDC et ADP) |  |  |  |  |
+| Total des CP ouverts |  |  | 21 220 455 |  |
+| Total des CP consommés |  |  | 21 220 455 |  |
 <!-- /tableau -->
 
 <!-- p. 64 -->
@@ -2463,18 +2457,18 @@ Toutefois, 6 582 PDA ont été déployés fin 2011 au sein des services de polic
 
 ### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-<!-- tableau id=p069-t221 pages=69 -->
+<!-- tableau id=p069-t221 pages=69 lignes="Prévision LFI|Consommation" -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI Consommation |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Déploiement du procès-verbal |  | 21 220 455 | 21 220 455 |  | 21 220 455 | 21 220 455 |
-|  | électronique (nouveau) |  | 21 220 455 | 21 220 455 |  | 21 220 455 | 21 220 455 |
-| Total des crédits prévus en LFI |  |  | 21 220 455 | 21 220 455 |  | 21 220 455 | 21 220 455 |
-| Ouvertures / annulations y.c. FDC et ADP |  |  |  |  |  |  |  |
-| Total des crédits ouverts |  |  | 21 220 455 | 21 220 455 |  | 21 220 455 | 21 220 455 |
-| Total des crédits consommés |  |  | 21 220 455 | 21 220 455 |  | 21 220 455 | 21 220 455 |
-| Crédits consommés - crédits ouverts |  |  | 0 | 0 |  | 0 | 0 |
+| Numéro et intitulé de l’action / sous-action |  |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 | Déploiement du procès-verbal électronique (nouveau) | Prévision LFI |  | 21 220 455 | 21 220 455 |  | 21 220 455 | 21 220 455 |
+| + |  | Consommation |  | 21 220 455 | 21 220 455 |  | 21 220 455 | 21 220 455 |
+| Total des crédits prévus en LFI |  |  |  | 21 220 455 | 21 220 455 |  | 21 220 455 | 21 220 455 |
+| Ouvertures / annulations y.c. FDC et ADP |  |  |  |  |  |  |  |  |
+| Total des crédits ouverts |  |  |  | 21 220 455 | 21 220 455 |  | 21 220 455 | 21 220 455 |
+| Total des crédits consommés |  |  |  | 21 220 455 | 21 220 455 |  | 21 220 455 | 21 220 455 |
+| Crédits consommés - crédits ouverts |  |  |  | 0 | 0 |  | 0 | 0 |
 <!-- /tableau -->
 
 (*) hors FDC et ADP pour les montants de la LFI
@@ -2682,38 +2676,34 @@ La mise en place d’une politique efficiente en matière de sécurité routièr
 
 ### 2011 / AUTORISATIONS D’ENGAGEMENT
 
-<!-- tableau id=p075-t254 pages=75 -->
+<!-- tableau id=p075-t254 pages=75 lignes="Prévision LFI 2011|Consommation 2011" -->
 2011 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | + | Titre 6 › Dépenses d’intervention | Total y.c. FDC et ADP prévus en LFI |
-| --- | --- | --- | --- |
-| Prévision LFI 2011 |  |  |  |
-| Consommation 2011 |  |  |  |
-| 01 | Contribution à l’équipement des | 657 091 719 | 657 091 719 |
-|  | collectivités territoriales pour l’amélioration des transports en commun, de la sécurité et de la circulation routières (nouveau) | 60 000 000 |  |
-| Total des AE prévues en LFI |  | 657 091 719 | 657 091 719 |
-| Ouvertures par voie de FDC et ADP |  |  |  |
-| Ouvertures / annulations (hors FDC et ADP) |  | \+27 149 972 |  |
-| Total des AE ouvertes |  | 684 241 691 |  |
-| Total des AE consommées |  | 60 000 000 |  |
+| Numéro et intitulé de l’action / sous-action | + |  | Titre 6 › Dépenses d’intervention | Total y.c. FDC et ADP prévus en LFI |
+| --- | --- | --- | --- | --- |
+| 01 | Contribution à l’équipement des collectivités territoriales pour l’amélioration des transports en commun, de la sécurité et de la circulation routières (nouveau) | Prévision LFI 2011 | 657 091 719 | 657 091 719 |
+| + |  | Consommation 2011 | 60 000 000 |  |
+| Total des AE prévues en LFI |  |  | 657 091 719 | 657 091 719 |
+| Ouvertures par voie de FDC et ADP |  |  |  |  |
+| Ouvertures / annulations (hors FDC et ADP) |  |  | \+27 149 972 |  |
+| Total des AE ouvertes |  |  | 684 241 691 |  |
+| Total des AE consommées |  |  | 60 000 000 |  |
 <!-- /tableau -->
 
 ### 2011 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p075-t461 pages=75 -->
+<!-- tableau id=p075-t461 pages=75 lignes="Prévision LFI 2011|Consommation 2011" -->
 2011 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | + | Titre 6 › Dépenses d’intervention | Total y.c. FDC et ADP prévus en LFI |
-| --- | --- | --- | --- |
-| Prévision LFI 2011 |  |  |  |
-| Consommation 2011 |  |  |  |
-| 01 | Contribution à l’équipement des | 657 091 719 | 657 091 719 |
-|  | collectivités territoriales pour l’amélioration des transports en commun, de la sécurité et de la circulation routières (nouveau) | 59 632 996 |  |
-| Total des CP prévus en LFI |  | 657 091 719 | 657 091 719 |
-| Ouvertures par voie de FDC et ADP |  |  |  |
-| Ouvertures / annulations (hors FDC et ADP) |  | \+27 149 972 |  |
-| Total des CP ouverts |  | 684 241 691 |  |
-| Total des CP consommés |  | 59 632 996 |  |
+| Numéro et intitulé de l’action / sous-action | + |  | Titre 6 › Dépenses d’intervention | Total y.c. FDC et ADP prévus en LFI |
+| --- | --- | --- | --- | --- |
+| 01 | Contribution à l’équipement des collectivités territoriales pour l’amélioration des transports en commun, de la sécurité et de la circulation routières (nouveau) | Prévision LFI 2011 | 657 091 719 | 657 091 719 |
+| + |  | Consommation 2011 | 59 632 996 |  |
+| Total des CP prévus en LFI |  |  | 657 091 719 | 657 091 719 |
+| Ouvertures par voie de FDC et ADP |  |  |  |  |
+| Ouvertures / annulations (hors FDC et ADP) |  |  | \+27 149 972 |  |
+| Total des CP ouverts |  |  | 684 241 691 |  |
+| Total des CP consommés |  |  | 59 632 996 |  |
 <!-- /tableau -->
 
 <!-- p. 76 -->
@@ -2793,18 +2783,18 @@ ACTION n° 01 : Contribution à l’équipement des collectivités territoriales
 
 ### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-<!-- tableau id=p080-t221 pages=80 -->
+<!-- tableau id=p080-t221 pages=80 lignes="Prévision LFI|Consommation" -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI Consommation |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Contribution à l’équipement des |  | 657 091 719 | 657 091 719 |  | 657 091 719 | 657 091 719 |
-|  | collectivités territoriales pour l’amélioration des transports en commun, de la sécurité et de la circulation routières (nouveau) |  | 60 000 000 | 60 000 000 |  | 59 632 996 | 59 632 996 |
-| Total des crédits prévus en LFI |  |  | 657 091 719 | 657 091 719 |  | 657 091 719 | 657 091 719 |
-| Ouvertures / annulations y.c. FDC et ADP |  |  | \+27 149 972 | \+27 149 972 |  | \+27 149 972 | \+27 149 972 |
-| Total des crédits ouverts |  |  | 684 241 691 | 684 241 691 |  | 684 241 691 | 684 241 691 |
-| Total des crédits consommés |  |  | 60 000 000 | 60 000 000 |  | 59 632 996 | 59 632 996 |
-| Crédits consommés - crédits ouverts |  |  | -624 241 691 | -624 241 691 |  | -624 608 695 | -624 608 695 |
+| Numéro et intitulé de l’action / sous-action |  |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 | Contribution à l’équipement des collectivités territoriales pour l’amélioration des transports en commun, de la sécurité et de la circulation routières (nouveau) | Prévision LFI |  | 657 091 719 | 657 091 719 |  | 657 091 719 | 657 091 719 |
+| + |  | Consommation |  | 60 000 000 | 60 000 000 |  | 59 632 996 | 59 632 996 |
+| Total des crédits prévus en LFI |  |  |  | 657 091 719 | 657 091 719 |  | 657 091 719 | 657 091 719 |
+| Ouvertures / annulations y.c. FDC et ADP |  |  |  | \+27 149 972 | \+27 149 972 |  | \+27 149 972 | \+27 149 972 |
+| Total des crédits ouverts |  |  |  | 684 241 691 | 684 241 691 |  | 684 241 691 | 684 241 691 |
+| Total des crédits consommés |  |  |  | 60 000 000 | 60 000 000 |  | 59 632 996 | 59 632 996 |
+| Crédits consommés - crédits ouverts |  |  |  | -624 241 691 | -624 241 691 |  | -624 608 695 | -624 608 695 |
 <!-- /tableau -->
 
 (*) hors FDC et ADP pour les montants de la LFI
@@ -3074,34 +3064,34 @@ L’année 2011 a été la première année de fonctionnement de la deuxième se
 
 ### 2011 / AUTORISATIONS D’ENGAGEMENT
 
-<!-- tableau id=p089-t254 pages=89 -->
+<!-- tableau id=p089-t254 pages=89 lignes="Prévision LFI 2011|Consommation 2011" -->
 2011 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI 2011 Consommation 2011 |  | Titre 3 Dépenses de fonctionnement | Total y.c. FDC et ADP prévus en LFI |
-| --- | --- | --- | --- |
-| 01 | Désendettement de l’État (nouveau) | 440 817 185 | 440 817 185 |
-|  |  | 362 183 391 |  |
-| Total des AE prévues en LFI |  | 440 817 185 | 440 817 185 |
-| Ouvertures par voie de FDC et ADP |  |  |  |
-| Ouvertures / annulations (hors FDC et ADP) |  | \+24 076 389 |  |
-| Total des AE ouvertes |  | 464 893 574 |  |
-| Total des AE consommées |  | 362 183 391 |  |
+| Numéro et intitulé de l’action / sous-action |  |  | Titre 3 Dépenses de fonctionnement | Total y.c. FDC et ADP prévus en LFI |
+| --- | --- | --- | --- | --- |
+| 01 | Désendettement de l’État (nouveau) | Prévision LFI 2011 | 440 817 185 | 440 817 185 |
+| + |  | Consommation 2011 | 362 183 391 |  |
+| Total des AE prévues en LFI |  |  | 440 817 185 | 440 817 185 |
+| Ouvertures par voie de FDC et ADP |  |  |  |  |
+| Ouvertures / annulations (hors FDC et ADP) |  |  | \+24 076 389 |  |
+| Total des AE ouvertes |  |  | 464 893 574 |  |
+| Total des AE consommées |  |  | 362 183 391 |  |
 <!-- /tableau -->
 
 ### 2011 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p089-t439 pages=89 -->
+<!-- tableau id=p089-t439 pages=89 lignes="Prévision LFI 2011|Consommation 2011" -->
 2011 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI 2011 Consommation 2011 |  | Titre 3 Dépenses de fonctionnement | Total y.c. FDC et ADP prévus en LFI |
-| --- | --- | --- | --- |
-| 01 | Désendettement de l’État (nouveau) | 440 817 185 | 440 817 185 |
-|  |  | 362 183 391 |  |
-| Total des CP prévus en LFI |  | 440 817 185 | 440 817 185 |
-| Ouvertures par voie de FDC et ADP |  |  |  |
-| Ouvertures / annulations (hors FDC et ADP) |  | \+24 076 389 |  |
-| Total des CP ouverts |  | 464 893 574 |  |
-| Total des CP consommés |  | 362 183 391 |  |
+| Numéro et intitulé de l’action / sous-action |  |  | Titre 3 Dépenses de fonctionnement | Total y.c. FDC et ADP prévus en LFI |
+| --- | --- | --- | --- | --- |
+| 01 | Désendettement de l’État (nouveau) | Prévision LFI 2011 | 440 817 185 | 440 817 185 |
+| + |  | Consommation 2011 | 362 183 391 |  |
+| Total des CP prévus en LFI |  |  | 440 817 185 | 440 817 185 |
+| Ouvertures par voie de FDC et ADP |  |  |  |  |
+| Ouvertures / annulations (hors FDC et ADP) |  |  | \+24 076 389 |  |
+| Total des CP ouverts |  |  | 464 893 574 |  |
+| Total des CP consommés |  |  | 362 183 391 |  |
 <!-- /tableau -->
 
 <!-- p. 90 -->
@@ -3181,18 +3171,18 @@ ACTION n° 01 : Désendettement de l’État
 
 ### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-<!-- tableau id=p094-t221 pages=94 -->
+<!-- tableau id=p094-t221 pages=94 lignes="Prévision LFI|Consommation" -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI Consommation |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Désendettement de l’État |  | 440 817 185 | 440 817 185 |  | 440 817 185 | 440 817 185 |
-|  | (nouveau) |  | 362 183 391 | 362 183 391 |  | 362 183 391 | 362 183 391 |
-| Total des crédits prévus en LFI |  |  | 440 817 185 | 440 817 185 |  | 440 817 185 | 440 817 185 |
-| Ouvertures / annulations y.c. FDC et ADP |  |  | \+24 076 389 | \+24 076 389 |  | \+24 076 389 | \+24 076 389 |
-| Total des crédits ouverts |  |  | 464 893 574 | 464 893 574 |  | 464 893 574 | 464 893 574 |
-| Total des crédits consommés |  |  | 362 183 391 | 362 183 391 |  | 362 183 391 | 362 183 391 |
-| Crédits consommés - crédits ouverts |  |  | -102 710 183 | -102 710 183 |  | -102 710 183 | -102 710 183 |
+| Numéro et intitulé de l’action / sous-action |  |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 | Désendettement de l’État (nouveau) | Prévision LFI |  | 440 817 185 | 440 817 185 |  | 440 817 185 | 440 817 185 |
+| + |  | Consommation |  | 362 183 391 | 362 183 391 |  | 362 183 391 | 362 183 391 |
+| Total des crédits prévus en LFI |  |  |  | 440 817 185 | 440 817 185 |  | 440 817 185 | 440 817 185 |
+| Ouvertures / annulations y.c. FDC et ADP |  |  |  | \+24 076 389 | \+24 076 389 |  | \+24 076 389 | \+24 076 389 |
+| Total des crédits ouverts |  |  |  | 464 893 574 | 464 893 574 |  | 464 893 574 | 464 893 574 |
+| Total des crédits consommés |  |  |  | 362 183 391 | 362 183 391 |  | 362 183 391 | 362 183 391 |
+| Crédits consommés - crédits ouverts |  |  |  | -102 710 183 | -102 710 183 |  | -102 710 183 | -102 710 183 |
 <!-- /tableau -->
 
 (*) hors FDC et ADP pour les montants de la LFI

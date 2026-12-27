@@ -3766,13 +3766,12 @@ Le montant à financer s’élève à 48,8 M€ HT. A ce montant il convient d�
 
 Après les phases d’études et de chantier, le contrat aura une durée de 28 années d’exploitation au cours desquelles sera versée une rémunération annuelle de 5 M€ TTC pour un montant cumulé de 140 M€ TTC.
 
-<!-- tableau id=p091-t454 pages=91 unite="(en millions d’euros)" -->
-| Autorisations d’engagement Crédits de paiement | Années antérieures › Prévision | Années antérieures › Consommation | 2008 › Prévision | 2008 › Consommation | 2009 › Prévision | 2009 › Consommation |
-| --- | --- | --- | --- | --- | --- | --- |
-| Investissement |  |  |  |  | 53 | 54 |
-| Fonctionnement | 0 | 0 | 0 | 0 | 1 | 1 |
-|  | 0 | 0 | 0 | 0 | 1 | 1 |
-| Financement |  |  |  |  |  |  |
+<!-- tableau id=p091-t454 pages=91 unite="(en millions d’euros)" lignes="Autorisations d’engagement|Crédits de paiement" -->
+|  |  | Années antérieures › Prévision | Années antérieures › Consommation | 2008 › Prévision | 2008 › Consommation | 2009 › Prévision | 2009 › Consommation |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement |  |  |  |  |  | 53 | 54 |
+| Fonctionnement Financement | Autorisations d’engagement | 0 | 0 | 0 | 0 | 1 | 1 |
+| + | Crédits de paiement | 0 | 0 | 0 | 0 | 1 | 1 |
 <!-- /tableau -->
 
 ###### CONTRAT DE PARTENARIAT / PARIS VII
@@ -19193,13 +19192,13 @@ Les dépenses d’investissements comprennent une partie de remboursement d’em
 
 ###### DÉPENSES 2009 DE L’OPÉRATEUR PAR DESTINATION
 
-<!-- tableau id=p492-t183 pages=492 unite="(en milliers d’euros)" -->
+<!-- tableau id=p492-t183 pages=492 unite="(en milliers d’euros)" lignes=Prévision|Consommation -->
 Avertissement : Les dépenses 2009 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actif.
 
-| Destination Prévision Consommation | Personnel | Fonctionnement | Intervention | Investissement | Total |
-| --- | --- | --- | --- | --- | --- |
-|  | 125 774 | 148 500 |  | 31 994 | 306 268 |
-|  | 119 962 | 147 991 |  | 33 835 | 301 788 |
+| Destination |  | Personnel | Fonctionnement | Intervention | Investissement | Total |
+| --- | --- | --- | --- | --- | --- | --- |
+|  | Prévision | 125 774 | 148 500 |  | 31 994 | 306 268 |
+| + | Consommation | 119 962 | 147 991 |  | 33 835 | 301 788 |
 <!-- /tableau -->
 
 ###### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -22099,13 +22098,13 @@ La ligne « autres subv. d’investissement et dotations » correspond aux dotat
 
 ###### DÉPENSES 2009 DE L’OPÉRATEUR PAR DESTINATION
 
-<!-- tableau id=p580-t258 pages=580 unite="(en milliers d’euros)" -->
+<!-- tableau id=p580-t258 pages=580 unite="(en milliers d’euros)" lignes=Prévision|Consommation -->
 Avertissement : Les dépenses 2009 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actif.
 
-| Destination Prévision Consommation | Personnel | Fonctionnement | Intervention | Investissement | Total |
-| --- | --- | --- | --- | --- | --- |
-|  | 35 400 | 18 700 | 482 500 | 436 060 | 972 660 |
-|  | 32 117 | 22 000 | 363 800 | 308 253 | 726 170 |
+| Destination |  | Personnel | Fonctionnement | Intervention | Investissement | Total |
+| --- | --- | --- | --- | --- | --- | --- |
+|  | Prévision | 35 400 | 18 700 | 482 500 | 436 060 | 972 660 |
+| + | Consommation | 32 117 | 22 000 | 363 800 | 308 253 | 726 170 |
 <!-- /tableau -->
 
 Pour le budget prévisionnel 2009, sont exclues par rapport au tableau « compte financier » les dotations ex ante (257,6 M€ pour 2009) et la dotation aux amortissements (1,2 M€ pour 2009). Pour la consommation 2009, sont exclues par rapport au tableau « compte financier » les dotations ex ante (210,9 M€ pour 2009) et la dotation aux amortissements (1,08 M€ pour 2009). En total, est indiqué le montant avant résultat.
@@ -22379,13 +22378,13 @@ Les dépenses d’investissement auront été moins importantes que prévu en ra
 
 ###### DÉPENSES 2009 DE L’OPÉRATEUR PAR DESTINATION
 
-<!-- tableau id=p586-t693 pages=586 unite="(en milliers d’euros)" -->
+<!-- tableau id=p586-t693 pages=586 unite="(en milliers d’euros)" lignes=Prévision|Consommation -->
 Avertissement : Les dépenses 2009 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actif.
 
-| Destination Prévision Consommation | Personnel | Fonctionnement | Intervention | Investissement | Total |
-| --- | --- | --- | --- | --- | --- |
-|  | 4 017 | 1 313 |  | 704 | 6 034 |
-|  | 4 059 | 2 010 |  | 465 | 6 534 |
+| Destination |  | Personnel | Fonctionnement | Intervention | Investissement | Total |
+| --- | --- | --- | --- | --- | --- | --- |
+|  | Prévision | 4 017 | 1 313 |  | 704 | 6 034 |
+| + | Consommation | 4 059 | 2 010 |  | 465 | 6 534 |
 <!-- /tableau -->
 
 <!-- p. 587 -->
@@ -26508,13 +26507,13 @@ Tableau de financement abrégé (en milliers d’euros)
 
 ###### DÉPENSES 2009 DE L’OPÉRATEUR PAR DESTINATION
 
-<!-- tableau id=p702-t183 pages=702 unite="(en milliers d’euros)" -->
+<!-- tableau id=p702-t183 pages=702 unite="(en milliers d’euros)" lignes=Prévision|Consommation -->
 Avertissement : Les dépenses 2009 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actif.
 
-| Destination Prévision Consommation | Personnel | Fonctionnement | Intervention | Investissement | Total |
-| --- | --- | --- | --- | --- | --- |
-| Recherche culturelle et culture scientifique | 54 295 | 49 110 |  | 20 649 | 124 054 |
-|  | 53 057 | 45 949 |  | 14 305 | 113 311 |
+| Destination |  | Personnel | Fonctionnement | Intervention | Investissement | Total |
+| --- | --- | --- | --- | --- | --- | --- |
+| Recherche culturelle et culture scientifique | Prévision | 54 295 | 49 110 |  | 20 649 | 124 054 |
+| + | Consommation | 53 057 | 45 949 |  | 14 305 | 113 311 |
 <!-- /tableau -->
 
 ###### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -26618,13 +26617,13 @@ Les charges de fonctionnement intègrent les travaux de sécurité (crédits rev
 
 ###### DÉPENSES 2009 DE L’OPÉRATEUR PAR DESTINATION
 
-<!-- tableau id=p704-t369 pages=704 unite="(en milliers d’euros)" -->
+<!-- tableau id=p704-t369 pages=704 unite="(en milliers d’euros)" lignes=Prévision|Consommation -->
 Avertissement : Les dépenses 2009 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actif.
 
-| Destination Prévision Consommation | Personnel | Fonctionnement | Intervention | Investissement | Total |
-| --- | --- | --- | --- | --- | --- |
-| Recherche culturelle et culture scientifique | 11 049 | 12 463 |  | 585 | 24 097 |
-|  | 10 925 | 7 937 |  | 434 | 19 296 |
+| Destination |  | Personnel | Fonctionnement | Intervention | Investissement | Total |
+| --- | --- | --- | --- | --- | --- | --- |
+| Recherche culturelle et culture scientifique | Prévision | 11 049 | 12 463 |  | 585 | 24 097 |
+| + | Consommation | 10 925 | 7 937 |  | 434 | 19 296 |
 <!-- /tableau -->
 
 ###### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -28101,13 +28100,13 @@ L’évolution des lignes en dépenses et en recettes n’appellent pas de comme
 
 ###### DÉPENSES 2009 DE L’OPÉRATEUR PAR DESTINATION
 
-<!-- tableau id=p745-t590 pages=745 unite="(en milliers d’euros)" -->
+<!-- tableau id=p745-t590 pages=745 unite="(en milliers d’euros)" lignes=Prévision|Consommation -->
 Avertissement : Les dépenses 2009 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actif.
 
-| Destination › Prévision › Consommation | Personnel | F | onctionnement | Intervention | Investissement | Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| Mission d’appui aux RMT et aux UMT | 3 119 |  | 2 764 | 3 500 | 74 | 9 457 |
-|  | 2 993 |  | 3 215 | 3 468 | 92 | 9 768 |
+| Destination |  | Personnel | F | onctionnement | Intervention | Investissement | Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Mission d’appui aux RMT et aux UMT | Prévision | 3 119 |  | 2 764 | 3 500 | 74 | 9 457 |
+| + | Consommation | 2 993 |  | 3 215 | 3 468 | 92 | 9 768 |
 <!-- /tableau -->
 
 Les dépenses sont conformes aux prévisions hormis celles de fonctionnement qui ont suivi la hausse de l’activité des associations en 2009. A noter, que les deux opérateurs (ACTA et ACTIA) n’enregistrent pas de dotations aux amortissements dans leur comptes de résultat.
@@ -28231,13 +28230,13 @@ Tableau de financement abrégé (en milliers d’euros)
 
 ###### DÉPENSES 2009 DE L’OPÉRATEUR PAR DESTINATION
 
-<!-- tableau id=p748-t344 pages=748 unite="(en milliers d’euros)" -->
+<!-- tableau id=p748-t344 pages=748 unite="(en milliers d’euros)" lignes=Prévision|Consommation -->
 Avertissement : Les dépenses 2009 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actif.
 
-| Destination Prévision Consommation | Personnel | Fonctionnement | Intervention | Investissement | Total |
-| --- | --- | --- | --- | --- | --- |
-| TOTAL | 45 880 | 99 121 | 10 000 | 40 378 | 195 379 |
-|  | 47 397 | 101 095 | 10 124 | 31 393 | 190 009 |
+| Destination |  | Personnel | Fonctionnement | Intervention | Investissement | Total |
+| --- | --- | --- | --- | --- | --- | --- |
+| TOTAL | Prévision | 45 880 | 99 121 | 10 000 | 40 378 | 195 379 |
+| + | Consommation | 47 397 | 101 095 | 10 124 | 31 393 | 190 009 |
 <!-- /tableau -->
 
 Les dépenses ont été conformes aux prévisions à l’exception notable des investissements dans la mesure où notamment pour Maisons-Alfort des tranches de travaux initialement prévues en 2009 ne le seront que courant 2010.

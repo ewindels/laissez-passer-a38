@@ -15244,15 +15244,15 @@ Le montant des ressources de l’État du compte financier 2016 de 5 061 K€ HT
 
 Avertissement
 
-<!-- tableau id=p393-t491 pages=393 unite="(en milliers d’euros)" -->
+<!-- tableau id=p393-t491 pages=393 unite="(en milliers d’euros)" lignes="Budget initial 2016|Compte de résultat 2016 (1)" -->
 Les dépenses présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
 
-| Destination › Budget initial 2016 Compte de résultat 2016 (1) | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Expertises scientifiques |  |  | 5 416 |  |  |  | 18 |  | 5 434 |
-|  |  |  | 4 865 |  |  |  | 88 |  | 4 953 |
-| Budget initial 2016 |  |  | 5 416 |  |  |  | 18 |  | 5 434 |
-| Compte financier 2016 (1) |  |  | 4 865 |  |  |  | 88 |  | 4 953 |
+| Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Expertises scientifiques | Budget initial 2016 |  |  | 5 416 |  |  |  | 18 |  | 5 434 |
+| + | Compte de résultat 2016 (1) |  |  | 4 865 |  |  |  | 88 |  | 4 953 |
+| Budget initial 2016 |  |  |  | 5 416 |  |  |  | 18 |  | 5 434 |
+| Compte financier 2016 (1) |  |  |  | 4 865 |  |  |  | 88 |  | 4 953 |
 <!-- /tableau -->
 
 (1) Voté ou soumis à l’approbation du conseil d’administration ou soumis à certification du commissaire aux comptes.

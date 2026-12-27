@@ -5290,15 +5290,15 @@ Le budget approuvé pour 2018 par le conseil d’administration prévoyait un r�
 
 Avertissement
 
-<!-- tableau id=p141-t700 pages=141 unite="(en milliers d’euros)" -->
+<!-- tableau id=p141-t700 pages=141 unite="(en milliers d’euros)" lignes="Budget initial 2018|Compte de résultat 2018 (1)" -->
 Les dépenses présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
 
-| Destination › Budget initial 2018 Compte de résultat 2018 (1) | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 114 - Immobilier | 5 733 | 2 242 | 2 332 | 0 | 0 | 15 | 15 | 7 990 | 8 080 |
-|  | 5 503 | 2 339 | 2 106 |  |  | 29 | 52 | 7 871 | 7 661 |
-| Budget initial 2018 | 5 733 | 2 242 | 2 332 | 0 | 0 | 15 | 15 | 7 990 | 8 080 |
-| Compte financier 2018 (1) | 5 503 | 2 339 | 2 106 |  |  | 29 | 52 | 7 871 | 7 661 |
+| Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 114 - Immobilier | Budget initial 2018 | 5 733 | 2 242 | 2 332 | 0 | 0 | 15 | 15 | 7 990 | 8 080 |
+| + | Compte de résultat 2018 (1) | 5 503 | 2 339 | 2 106 |  |  | 29 | 52 | 7 871 | 7 661 |
+| Budget initial 2018 |  | 5 733 | 2 242 | 2 332 | 0 | 0 | 15 | 15 | 7 990 | 8 080 |
+| Compte financier 2018 (1) |  | 5 503 | 2 339 | 2 106 |  |  | 29 | 52 | 7 871 | 7 661 |
 <!-- /tableau -->
 
 (1) Voté ou soumis à l’approbation du conseil d’administration ou soumis à certification du commissaire aux comptes.
@@ -11216,16 +11216,16 @@ Tableau de financement abrégé (en milliers d’euros)
 
 Avertissement
 
-<!-- tableau id=p294-t610 pages=294 unite="(en milliers d’euros)" -->
+<!-- tableau id=p294-t610 pages=294 unite="(en milliers d’euros)" lignes="Budget initial 2018|Compte de résultat 2018 (1)" -->
 Les dépenses présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
 
-| Destination › Budget initial 2018 Compte de résultat 2018 (1) | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Administration générale | 399 | 320 | 320 |  |  | 5 | 5 | 724 | 724 |
-|  | 876 | 947 | 947 | 0 | 0 | 5 | 5 | 1 828 | 1 828 |
-| Sessions des cycles nationaux | 577 | 820 | 820 |  |  |  |  | 1 397 | 1 397 |
-| Budget initial 2018 | 976 | 1 140 | 1 140 |  |  | 5 | 5 | 2 121 | 2 121 |
-| Compte financier 2018 (1) | 876 | 947 | 947 | 0 | 0 | 5 | 5 | 1 828 | 1 828 |
+| Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Administration générale | Budget initial 2018 | 399 | 320 | 320 |  |  | 5 | 5 | 724 | 724 |
+| + | Compte de résultat 2018 (1) | 876 | 947 | 947 | 0 | 0 | 5 | 5 | 1 828 | 1 828 |
+| Sessions des cycles nationaux |  | 577 | 820 | 820 |  |  |  |  | 1 397 | 1 397 |
+| Budget initial 2018 |  | 976 | 1 140 | 1 140 |  |  | 5 | 5 | 2 121 | 2 121 |
+| Compte financier 2018 (1) |  | 876 | 947 | 947 | 0 | 0 | 5 | 5 | 1 828 | 1 828 |
 <!-- /tableau -->
 
 (1) Voté ou soumis à l’approbation du conseil d’administration ou soumis à certification du commissaire aux comptes.
@@ -18511,16 +18511,15 @@ Le financement de l’actif par d’autres tiers que l’État est constitué d�
 
 Avertissement
 
-<!-- tableau id=p476-t256 pages=476 unite="(en milliers d’euros)" -->
+<!-- tableau id=p476-t256 pages=476 unite="(en milliers d’euros)" lignes="Budget initial 2018|Compte de résultat 2018 (1)" -->
 Les dépenses présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
 
-| Destination | Personnel | Fonctionnement |  | Intervention | Investissement |  | Total |  |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Budget initial 2018 Compte de résultat 2018 (1) |  |  |  |  |  |  |  |  |
-| LNE | 50 000 |  | 27 120 |  |  | 4 295 |  | 81 415 |
-|  | 48 955 |  | 22 497 |  |  | 5 347 |  | 76 799 |
-| Budget initial 2018 | 50 000 |  | 27 120 |  |  | 4 295 |  | 81 415 |
-| Compte financier 2018 (1) | 48 955 |  | 22 497 |  |  | 5 347 |  | 76 799 |
+| Destination |  | Personnel | Fonctionnement |  | Intervention | Investissement |  | Total |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| LNE | Budget initial 2018 | 50 000 |  | 27 120 |  |  | 4 295 |  | 81 415 |
+| + | Compte de résultat 2018 (1) | 48 955 |  | 22 497 |  |  | 5 347 |  | 76 799 |
+| Budget initial 2018 |  | 50 000 |  | 27 120 |  |  | 4 295 |  | 81 415 |
+| Compte financier 2018 (1) |  | 48 955 |  | 22 497 |  |  | 5 347 |  | 76 799 |
 <!-- /tableau -->
 
 (1) Voté ou soumis à l’approbation du conseil d’administration ou soumis à certification du commissaire aux comptes.
@@ -21318,15 +21317,15 @@ Tableau de financement abrégé (en milliers d’euros)
 
 Avertissement
 
-<!-- tableau id=p555-t372 pages=555 unite="(en milliers d’euros)" -->
+<!-- tableau id=p555-t372 pages=555 unite="(en milliers d’euros)" lignes="Budget initial 2018|Compte de résultat 2018 (1)" -->
 Les dépenses présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
 
-| Destination › Budget initial 2018 Compte de résultat 2018 (1) | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| TOTAL | 3 882 |  | 2 913 |  | 3 130 |  | 80 | 3 882 | 10 005 |
-|  | 3 990 |  | 2 538 |  | 3 100 |  | 27 | 3 990 | 9 655 |
-| Budget initial 2018 | 3 882 |  | 2 913 |  | 3 130 |  | 80 | 3 882 | 10 005 |
-| Compte financier 2018 (1) | 3 990 |  | 2 538 |  | 3 100 |  | 27 | 3 990 | 9 655 |
+| Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| TOTAL | Budget initial 2018 | 3 882 |  | 2 913 |  | 3 130 |  | 80 | 3 882 | 10 005 |
+| + | Compte de résultat 2018 (1) | 3 990 |  | 2 538 |  | 3 100 |  | 27 | 3 990 | 9 655 |
+| Budget initial 2018 |  | 3 882 |  | 2 913 |  | 3 130 |  | 80 | 3 882 | 10 005 |
+| Compte financier 2018 (1) |  | 3 990 |  | 2 538 |  | 3 100 |  | 27 | 3 990 | 9 655 |
 <!-- /tableau -->
 
 (1) Voté ou soumis à l’approbation du conseil d’administration ou soumis à certification du commissaire aux comptes.

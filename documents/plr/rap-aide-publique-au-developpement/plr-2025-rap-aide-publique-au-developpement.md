@@ -2707,13 +2707,13 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 *
 
 #### ACTION 02 – Coopération bilatérale
 
-<!-- tableau id=p094-t208 pages=94 -->
+<!-- tableau id=p094-t208 pages=94 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 02 – Coopération bilatérale
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 02 – Coopération bilatérale |  | 1 366 865 338 | 1 366 865 338 |  | 1 560 410 937 | 1 560 410 937 |
-|  |  | 1 118 902 349 | 1 118 902 349 |  | 1 518 784 455 | 1 518 784 455 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 02 – Coopération bilatérale | Prévision LFI y.c. FdC et AdP |  | 1 366 865 338 | 1 366 865 338 |  | 1 560 410 937 | 1 560 410 937 |
+| + | Réalisation |  | 1 118 902 349 | 1 118 902 349 |  | 1 518 784 455 | 1 518 784 455 |
 <!-- /tableau -->
 
 ##### CONTRIBUTION AU PLAN DE RELANCE
@@ -3578,13 +3578,13 @@ Le Fonds Pacifique offre donc la possibilité d’émerger de solutions concrèt
 
 #### ACTION 05 – Coopération multilatérale
 
-<!-- tableau id=p119-t271 pages=119 -->
+<!-- tableau id=p119-t271 pages=119 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 05 – Coopération multilatérale
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 05 – Coopération multilatérale |  | 237 098 051 | 237 098 051 |  | 272 413 377 | 272 413 377 |
-|  |  | 113 327 299 | 113 327 299 |  | 204 910 623 | 204 910 623 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 05 – Coopération multilatérale | Prévision LFI y.c. FdC et AdP |  | 237 098 051 | 237 098 051 |  | 272 413 377 | 272 413 377 |
+| + | Réalisation |  | 113 327 299 | 113 327 299 |  | 204 910 623 | 204 910 623 |
 <!-- /tableau -->
 
 ##### CONTRIBUTION AU PLAN DE RELANCE
@@ -3885,13 +3885,13 @@ Les États membres de l’organisation Eurocontrol ont voté fin 2022 la créati
 
 #### ACTION 07 – Coopération communautaire
 
-<!-- tableau id=p129-t684 pages=129 -->
+<!-- tableau id=p129-t684 pages=129 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 07 – Coopération communautaire
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 07 – Coopération communautaire |  | 144 104 662 | 144 104 662 |  | 144 104 662 | 144 104 662 |
-|  |  | 142 573 762 | 142 573 762 |  | 142 573 762 | 142 573 762 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 07 – Coopération communautaire | Prévision LFI y.c. FdC et AdP |  | 144 104 662 | 144 104 662 |  | 144 104 662 | 144 104 662 |
+| + | Réalisation |  | 142 573 762 | 142 573 762 |  | 142 573 762 | 142 573 762 |
 <!-- /tableau -->
 
 <!-- p. 130 -->
@@ -4199,19 +4199,19 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 ##### ÉLEMENTS DE SYNTHESE DU PROGRAMME
 
-<!-- tableau id=p141-t254 pages=141 -->
+<!-- tableau id=p141-t254 pages=141 lignes="Prévision LFI|Consommation" -->
 ÉLEMENTS DE SYNTHESE DU PROGRAMME
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI Consommation | Autorisations d'engagement › Titre 2 * Dépenses de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total y.c. FdC et AdP | Crédits de paiement › Titre 2 * Dépenses de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total y.c. FdC et AdP |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 – BMA_Coopération bilatérale | 32 000 000 |  | 32 000 000 0 |  |  | 0 0 |
-| 02 – BMA_Coopération multilatérale |  |  | 0 |  |  | 0 |
-|  |  |  | 0 |  |  | 0 |
-| Total des crédits prévus en LFI * | 0 32 000 000 |  | 32 000 000 | 0 0 |  | 0 |
-| Ouvertures / annulations y.c. FdC et AdP | \+6 100 806 |  | \+6 100 806 | \+6 100 806 |  | \+6 100 806 |
-| Total des crédits ouverts | 0 38 100 806 |  | 38 100 806 | 0 6 100 806 |  | 6 100 806 |
-| Total des crédits consommés | 0 0 |  | 0 | 0 0 |  | 0 |
-| Crédits ouverts - crédits consommés | \+38 100 806 |  | \+38 100 806 | \+6 100 806 |  | \+6 100 806 |
+| Numéro et intitulé de l'action ou de la sous-action |  | Autorisations d'engagement › Titre 2 * Dépenses de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total y.c. FdC et AdP | Crédits de paiement › Titre 2 * Dépenses de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total y.c. FdC et AdP |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – BMA_Coopération bilatérale |  | 32 000 000 |  | 32 000 000 0 |  |  | 0 0 |
+| 02 – BMA_Coopération multilatérale | Prévision LFI |  |  | 0 |  |  | 0 |
+| + | Consommation |  |  | 0 |  |  | 0 |
+| Total des crédits prévus en LFI * |  | 0 32 000 000 |  | 32 000 000 | 0 0 |  | 0 |
+| Ouvertures / annulations y.c. FdC et AdP |  | \+6 100 806 |  | \+6 100 806 | \+6 100 806 |  | \+6 100 806 |
+| Total des crédits ouverts |  | 0 38 100 806 |  | 38 100 806 | 0 6 100 806 |  | 6 100 806 |
+| Total des crédits consommés |  | 0 0 |  | 0 | 0 0 |  | 0 |
+| Crédits ouverts - crédits consommés |  | \+38 100 806 |  | \+38 100 806 | \+6 100 806 |  | \+6 100 806 |
 
 * hors FdC et AdP pour les montants de la LFI
 <!-- /tableau -->
@@ -4275,13 +4275,13 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 *
 
 #### ACTION 01 – BMA_Coopération bilatérale
 
-<!-- tableau id=p143-t208 pages=143 -->
+<!-- tableau id=p143-t208 pages=143 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 01 – BMA_Coopération bilatérale
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 – BMA_Coopération bilatérale |  | 32 000 000 | 32 000 000 |  |  | 0 |
-|  |  |  | 0 |  |  | 0 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – BMA_Coopération bilatérale | Prévision LFI y.c. FdC et AdP |  | 32 000 000 | 32 000 000 |  |  | 0 |
+| + | Réalisation |  |  | 0 |  |  | 0 |
 <!-- /tableau -->
 
 Selon les dispositions de la loi du 4 août 2021 qui crée le mécanisme spécifique de restitution des recettes liées aux confiscations judiciaires de « biens mal acquis », les autorisations d’engagement sont ouvertes sur le programme 370 au fur et à mesure de la cession de ces biens dans le cas d’un dossier correspondant aux critères fixés par la loi. Deux dossiers sont actuellement en cours et ont fait l’objet d’ouvertures de crédits sur le P370 : la Syrie (cas Rifaat al-Assad) et la Guinée-Équatoriale (cas Obiang) pour un montant total de 38,1 M€. Le calendrier de décaissement dépend de l’avancée des négociations entre le MEAE et les autorités de ces États. Un troisième dossier concernant le Nigéria (cas Abacha) n’a pour l’instant pas fait l’objet d’une ouverture de crédits sur le P370 en l’absence d’accord formel avec les États-Unis sur la répartition des sommes.
@@ -4321,13 +4321,13 @@ CONTRIBUTION AU PLAN DE RELANCE
 
 #### ACTION 02 – BMA_Coopération multilatérale
 
-<!-- tableau id=p144-t357 pages=144 -->
+<!-- tableau id=p144-t357 pages=144 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 02 – BMA_Coopération multilatérale
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 02 – BMA_Coopération multilatérale |  |  | 0 |  |  | 0 |
-|  |  |  | 0 |  |  | 0 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 02 – BMA_Coopération multilatérale | Prévision LFI y.c. FdC et AdP |  |  | 0 |  |  | 0 |
+| + | Réalisation |  |  | 0 |  |  | 0 |
 <!-- /tableau -->
 
 ##### CONTRIBUTION AU PLAN DE RELANCE
@@ -4389,49 +4389,47 @@ En 2025, le programme 384 a notamment procédé à des versements au Fonds mondi
 
 ##### 2025 / AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p148-t244 pages=148 -->
+<!-- tableau id=p148-t244 pages=148 lignes="Prévision LFI 2025|Consommation 2025" -->
 2025 / AUTORISATIONS D'ENGAGEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2025 Consommation 2025 | Titre 6 Dépenses d’intervention | Total | Total y.c. FdC et AdP prévus en LFI |
-| --- | --- | --- | --- |
-| 01 – Fonds de solidarité pour le développement | 738 000 000 | 738 000 000 | 738 000 000 |
-|  | 738 000 000 | 738 000 000 |  |
-| Total des AE prévues en LFI 738 000 000 |  | 738 000 000 | 738 000 000 |
-| Ouvertures / annulations par FdC et AdP |  |  |  |
-| Ouvertures / annulations hors FdC et AdP |  |  |  |
-| Total des AE ouvertes 738 000 000 |  | 738 000 000 |  |
-| Total des AE consommées 738 000 000 |  | 738 000 000 |  |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 6 Dépenses d’intervention | Total | Total y.c. FdC et AdP prévus en LFI |
+| --- | --- | --- | --- | --- |
+| 01 – Fonds de solidarité pour le développement | Prévision LFI 2025 | 738 000 000 | 738 000 000 | 738 000 000 |
+| + | Consommation 2025 | 738 000 000 | 738 000 000 |  |
+| Total des AE prévues en LFI 738 000 000 |  |  | 738 000 000 | 738 000 000 |
+| Ouvertures / annulations par FdC et AdP Ouvertures / annulations hors FdC et AdP |  |  |  |  |
+| Total des AE ouvertes 738 000 000 |  |  | 738 000 000 |  |
+| Total des AE consommées 738 000 000 |  |  | 738 000 000 |  |
 <!-- /tableau -->
 
 ##### 2025 / CREDITS DE PAIEMENT
 
-<!-- tableau id=p148-t430 pages=148 -->
+<!-- tableau id=p148-t430 pages=148 lignes="Prévision LFI 2025|Consommation 2025" -->
 2025 / CREDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2025 Consommation 2025 | Titre 6 Dépenses d’intervention | Total | Total y.c. FdC et AdP prévus en LFI |
-| --- | --- | --- | --- |
-| 01 – Fonds de solidarité pour le développement | 738 000 000 | 738 000 000 | 738 000 000 |
-|  | 738 000 000 | 738 000 000 |  |
-| Total des CP prévus en LFI 738 000 000 |  | 738 000 000 | 738 000 000 |
-| Ouvertures / annulations par FdC et AdP |  |  |  |
-| Ouvertures / annulations hors FdC et AdP |  |  |  |
-| Total des CP ouverts 738 000 000 |  | 738 000 000 |  |
-| Total des CP consommés 738 000 000 |  | 738 000 000 |  |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 6 Dépenses d’intervention | Total | Total y.c. FdC et AdP prévus en LFI |
+| --- | --- | --- | --- | --- |
+| 01 – Fonds de solidarité pour le développement | Prévision LFI 2025 | 738 000 000 | 738 000 000 | 738 000 000 |
+| + | Consommation 2025 | 738 000 000 | 738 000 000 |  |
+| Total des CP prévus en LFI 738 000 000 |  |  | 738 000 000 | 738 000 000 |
+| Ouvertures / annulations par FdC et AdP Ouvertures / annulations hors FdC et AdP |  |  |  |  |
+| Total des CP ouverts 738 000 000 |  |  | 738 000 000 |  |
+| Total des CP consommés 738 000 000 |  |  | 738 000 000 |  |
 <!-- /tableau -->
 
 ##### 2024 / PRESENTATION PAR ACTION ET TITRE DES CREDITS VOTES (LFI) ET DES CREDITS CONSOMMES
 
 ##### 2024 / AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p148-t710 pages=148 -->
+<!-- tableau id=p148-t710 pages=148 lignes="Prévision LFI 2024|Consommation 2024" -->
 2024 / AUTORISATIONS D'ENGAGEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2024 Consommation 2024 | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
-| --- | --- | --- |
-| 01 – Fonds de solidarité pour le développement | 0 | 0 |
-|  |  | 0 |
-| Total des AE prévues en LFI | 0 | 0 |
-| Total des AE consommées |  | 0 |
+| Numéro et intitulé de l'action ou de la sous-action |  | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
+| --- | --- | --- | --- |
+| 01 – Fonds de solidarité pour le développement | Prévision LFI 2024 | 0 | 0 |
+| + | Consommation 2024 |  | 0 |
+| Total des AE prévues en LFI |  | 0 | 0 |
+| Total des AE consommées |  |  | 0 |
 <!-- /tableau -->
 
 <!-- p. 149 -->
@@ -4439,15 +4437,15 @@ En 2025, le programme 384 a notamment procédé à des versements au Fonds mondi
 
 ##### 2024 / CREDITS DE PAIEMENT
 
-<!-- tableau id=p149-t164 pages=149 -->
+<!-- tableau id=p149-t164 pages=149 lignes="Prévision LFI 2024|Consommation 2024" -->
 2024 / CREDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2024 Consommation 2024 | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
-| --- | --- | --- |
-| 01 – Fonds de solidarité pour le développement | 0 | 0 |
-|  |  | 0 |
-| Total des CP prévus en LFI | 0 | 0 |
-| Total des CP consommés |  | 0 |
+| Numéro et intitulé de l'action ou de la sous-action |  | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
+| --- | --- | --- | --- |
+| 01 – Fonds de solidarité pour le développement | Prévision LFI 2024 | 0 | 0 |
+| + | Consommation 2024 |  | 0 |
+| Total des CP prévus en LFI |  | 0 | 0 |
+| Total des CP consommés |  |  | 0 |
 <!-- /tableau -->
 
 ##### PRESENTATION PAR TITRE ET CATEGORIE DES CREDITS CONSOMMES

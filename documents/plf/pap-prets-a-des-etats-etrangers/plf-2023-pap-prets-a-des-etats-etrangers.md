@@ -480,28 +480,28 @@ La prévision actualisée pour 2022 est de 73 %. La prévision 2023 est fixée 
 
 ##### AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p020-t263 pages=20 -->
+<!-- tableau id=p020-t263 pages=20 lignes="LFI 2022|PLF 2023" -->
 AUTORISATIONS D'ENGAGEMENT
 
-| Action / Sous-action LFI 2022 PLF 2023 | Titre 7 Dépenses d’opérations financières | FdC et AdP attendus |
-| --- | --- | --- |
-| 01 – Prêts à des États étrangers en vue de faciliter la vente de biens et de services concourant au développement du commerce extérieur de la France | 1 500 000 000 | 0 |
-|  | 1 000 000 000 | 0 |
-| Totaux | 1 500 000 000 | 0 |
-|  | 1 000 000 000 | 0 |
+| Action / Sous-action |  | Titre 7 Dépenses d’opérations financières | FdC et AdP attendus |
+| --- | --- | --- | --- |
+| 01 – Prêts à des États étrangers en vue de faciliter la vente de biens et de services concourant au développement du commerce extérieur de la France | LFI 2022 | 1 500 000 000 | 0 |
+| + | PLF 2023 | 1 000 000 000 | 0 |
+| Totaux | LFI 2022 | 1 500 000 000 | 0 |
+| + | PLF 2023 | 1 000 000 000 | 0 |
 <!-- /tableau -->
 
 ##### CRÉDITS DE PAIEMENTS
 
-<!-- tableau id=p020-t398 pages=20 -->
+<!-- tableau id=p020-t398 pages=20 lignes="LFI 2022|PLF 2023" -->
 CRÉDITS DE PAIEMENTS
 
-| Action / Sous-action LFI 2022 PLF 2023 | Titre 7 Dépenses d’opérations financières | FdC et AdP attendus |
-| --- | --- | --- |
-| 01 – Prêts à des États étrangers en vue de faciliter la vente de biens et de services concourant au développement du commerce extérieur de la France | 311 302 572 | 0 |
-|  | 647 512 269 | 0 |
-| Totaux | 311 302 572 | 0 |
-|  | 647 512 269 | 0 |
+| Action / Sous-action |  | Titre 7 Dépenses d’opérations financières | FdC et AdP attendus |
+| --- | --- | --- | --- |
+| 01 – Prêts à des États étrangers en vue de faciliter la vente de biens et de services concourant au développement du commerce extérieur de la France | LFI 2022 | 311 302 572 | 0 |
+| + | PLF 2023 | 647 512 269 | 0 |
+| Totaux | LFI 2022 | 311 302 572 | 0 |
+| + | PLF 2023 | 647 512 269 | 0 |
 <!-- /tableau -->
 
 <!-- p. 21 -->
@@ -760,28 +760,28 @@ Dans ce contexte très incertain, cette tendance à des vulnérabilités accrues
 
 ##### AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p031-t263 pages=31 -->
+<!-- tableau id=p031-t263 pages=31 lignes="LFI 2022|PLF 2023" -->
 AUTORISATIONS D'ENGAGEMENT
 
-| Action / Sous-action LFI 2022 PLF 2023 | Titre 7 Dépenses d’opérations financières | FdC et AdP attendus |
-| --- | --- | --- |
-| 01 – Prêts résultant de l'exécution d'accords conclus avec les gouvernements étrangers et portant consolidation des dettes de leur pays envers la France | 224 028 997 | 0 |
-|  | 217 111 952 | 0 |
-| Totaux | 224 028 997 | 0 |
-|  | 217 111 952 | 0 |
+| Action / Sous-action |  | Titre 7 Dépenses d’opérations financières | FdC et AdP attendus |
+| --- | --- | --- | --- |
+| 01 – Prêts résultant de l'exécution d'accords conclus avec les gouvernements étrangers et portant consolidation des dettes de leur pays envers la France | LFI 2022 | 224 028 997 | 0 |
+| + | PLF 2023 | 217 111 952 | 0 |
+| Totaux | LFI 2022 | 224 028 997 | 0 |
+| + | PLF 2023 | 217 111 952 | 0 |
 <!-- /tableau -->
 
 ##### CRÉDITS DE PAIEMENTS
 
-<!-- tableau id=p031-t398 pages=31 -->
+<!-- tableau id=p031-t398 pages=31 lignes="LFI 2022|PLF 2023" -->
 CRÉDITS DE PAIEMENTS
 
-| Action / Sous-action LFI 2022 PLF 2023 | Titre 7 Dépenses d’opérations financières | FdC et AdP attendus |
-| --- | --- | --- |
-| 01 – Prêts résultant de l'exécution d'accords conclus avec les gouvernements étrangers et portant consolidation des dettes de leur pays envers la France | 224 028 997 | 0 |
-|  | 217 111 952 | 0 |
-| Totaux | 224 028 997 | 0 |
-|  | 217 111 952 | 0 |
+| Action / Sous-action |  | Titre 7 Dépenses d’opérations financières | FdC et AdP attendus |
+| --- | --- | --- | --- |
+| 01 – Prêts résultant de l'exécution d'accords conclus avec les gouvernements étrangers et portant consolidation des dettes de leur pays envers la France | LFI 2022 | 224 028 997 | 0 |
+| + | PLF 2023 | 217 111 952 | 0 |
+| Totaux | LFI 2022 | 224 028 997 | 0 |
+| + | PLF 2023 | 217 111 952 | 0 |
 <!-- /tableau -->
 
 <!-- p. 32 -->
@@ -969,28 +969,28 @@ Dans la mesure où les crédits du présent programme complètent les crédits d
 
 ##### AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p039-t263 pages=39 -->
+<!-- tableau id=p039-t263 pages=39 lignes="LFI 2022|PLF 2023" -->
 AUTORISATIONS D'ENGAGEMENT
 
-| Action / Sous-action LFI 2022 PLF 2023 | Titre 7 Dépenses d’opérations financières | FdC et AdP attendus |
-| --- | --- | --- |
-| 01 – Prêts à l'Agence française de développement en vue de favoriser le développement économique et social dans des États étrangers | 0 | 0 |
-|  | 0 | 0 |
-| Totaux | 0 | 0 |
-|  | 0 | 0 |
+| Action / Sous-action |  | Titre 7 Dépenses d’opérations financières | FdC et AdP attendus |
+| --- | --- | --- | --- |
+| 01 – Prêts à l'Agence française de développement en vue de favoriser le développement économique et social dans des États étrangers | LFI 2022 | 0 | 0 |
+| + | PLF 2023 | 0 | 0 |
+| Totaux | LFI 2022 | 0 | 0 |
+| + | PLF 2023 | 0 | 0 |
 <!-- /tableau -->
 
 ##### CRÉDITS DE PAIEMENTS
 
-<!-- tableau id=p039-t398 pages=39 -->
+<!-- tableau id=p039-t398 pages=39 lignes="LFI 2022|PLF 2023" -->
 CRÉDITS DE PAIEMENTS
 
-| Action / Sous-action LFI 2022 PLF 2023 | Titre 7 Dépenses d’opérations financières | FdC et AdP attendus |
-| --- | --- | --- |
-| 01 – Prêts à l'Agence française de développement en vue de favoriser le développement économique et social dans des États étrangers | 190 000 000 | 0 |
-|  | 150 000 000 | 0 |
-| Totaux | 190 000 000 | 0 |
-|  | 150 000 000 | 0 |
+| Action / Sous-action |  | Titre 7 Dépenses d’opérations financières | FdC et AdP attendus |
+| --- | --- | --- | --- |
+| 01 – Prêts à l'Agence française de développement en vue de favoriser le développement économique et social dans des États étrangers | LFI 2022 | 190 000 000 | 0 |
+| + | PLF 2023 | 150 000 000 | 0 |
+| Totaux | LFI 2022 | 190 000 000 | 0 |
+| + | PLF 2023 | 150 000 000 | 0 |
 <!-- /tableau -->
 
 <!-- p. 40 -->
@@ -1168,24 +1168,24 @@ Aucun mouvement en recettes n’est donc attendu pour 2023.
 
 ##### AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p047-t263 pages=47 -->
+<!-- tableau id=p047-t263 pages=47 lignes="LFI 2022|PLF 2023" -->
 AUTORISATIONS D'ENGAGEMENT
 
-| Action / Sous-action LFI 2022 PLF 2023 | FdC et AdP attendus |
-| --- | --- |
-| Totaux | 0 |
-|  | 0 |
+| Action / Sous-action |  | FdC et AdP attendus |
+| --- | --- | --- |
+| Totaux | LFI 2022 | 0 |
+| + | PLF 2023 | 0 |
 <!-- /tableau -->
 
 ##### CRÉDITS DE PAIEMENTS
 
-<!-- tableau id=p047-t376 pages=47 -->
+<!-- tableau id=p047-t376 pages=47 lignes="LFI 2022|PLF 2023" -->
 CRÉDITS DE PAIEMENTS
 
-| Action / Sous-action LFI 2022 PLF 2023 | FdC et AdP attendus |
-| --- | --- |
-| Totaux | 0 |
-|  | 0 |
+| Action / Sous-action |  | FdC et AdP attendus |
+| --- | --- | --- |
+| Totaux | LFI 2022 | 0 |
+| + | PLF 2023 | 0 |
 <!-- /tableau -->
 
 <!-- p. 48 -->

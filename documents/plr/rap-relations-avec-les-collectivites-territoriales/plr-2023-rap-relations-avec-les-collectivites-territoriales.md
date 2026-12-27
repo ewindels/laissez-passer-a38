@@ -2081,13 +2081,13 @@ Comme chaque année, un versement a été effectué au profit de la mission opé
 
 #### ACTION 04 – Dotations Outre-Mer
 
-<!-- tableau id=p067-t167 pages=67 -->
+<!-- tableau id=p067-t167 pages=67 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 04 – Dotations Outre-Mer
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 04 – Dotations Outre-Mer |  | 147 510 458 | 147 510 458 |  | 147 510 458 | 147 510 458 |
-|  |  | 147 587 458 | 147 587 458 |  | 147 587 458 | 147 587 458 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 04 – Dotations Outre-Mer | Prévision LFI y.c. FdC et AdP |  | 147 510 458 | 147 510 458 |  | 147 510 458 | 147 510 458 |
+| + | Réalisation |  | 147 587 458 | 147 587 458 |  | 147 587 458 | 147 587 458 |
 <!-- /tableau -->
 
 147 510 458 € en AE = CP ont été inscrits en LFI 2023 sur l’action n° 04 du programme 122 « dotations outre-mer ». A ces crédits s’ajoute un montant de 80 304 € en AE et en CP mobilisé par mouvement de fongibilité interne depuis la ligne DSEC afin de financer les montants dus aux collectivités territoriales bénéficiaires au titre des évolutions tendancielles au titre de l’année 2023 des dotations globales de compensation (DGC) allouées à la Polynésie française (+57 207 €) et à la collectivité de Saint-Martin (+23 097 €). Le montant disponible total pour les dotations outre-mer s’élève ainsi à 147 590 762 € en AE et en CP en 2023. Ces crédits ont été consommés à hauteur de 147 587 458 € en AE=CP, soit quasiment l’intégralité des crédits ouverts.

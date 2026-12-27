@@ -811,17 +811,17 @@ Dans le cadre de la volonté du gouvernement d’une aide plus transparente et e
 
 ##### 2021 / AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p029-t189 pages=29 -->
+<!-- tableau id=p029-t189 pages=29 lignes="Prévision LFI 2021|Consommation 2021" -->
 2021 / AUTORISATIONS D'ENGAGEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2021 Consommation 2021 | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
-| --- | --- | --- | --- | --- | --- |
-| 01 – Aide économique et financière multilatérale 139 100 000 80 000 000 104 330 055 85 599 659 |  |  |  | 219 100 000 | 219 100 000 189 929 714 |
-| 02 – Aide économique et financière bilatérale 14 350 000 1 148 320 000 5 741 623 1 021 864 200 |  |  |  | 1 162 670 000 | 1 162 670 000 1 027 605 822 |
-| 03 – Traitement de la dette des pays pauvres |  |  |  | 0 | 0 |
-|  |  |  |  |  | 0 |
-| Total des AE prévues en LFI 14 350 000 1 287 420 000 80 000 000 |  |  |  | 1 381 770 000 | 1 381 770 000 |
-| Total des AE consommées 5 741 623 1 126 194 255 85 599 659 |  |  |  |  | 1 217 535 537 |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
+| --- | --- | --- | --- | --- | --- | --- |
+| 01 – Aide économique et financière multilatérale 139 100 000 80 000 000 104 330 055 85 599 659 |  |  |  |  | 219 100 000 | 219 100 000 189 929 714 |
+| 02 – Aide économique et financière bilatérale 14 350 000 1 148 320 000 5 741 623 1 021 864 200 |  |  |  |  | 1 162 670 000 | 1 162 670 000 1 027 605 822 |
+| 03 – Traitement de la dette des pays pauvres | Prévision LFI 2021 |  |  |  | 0 | 0 |
+| + | Consommation 2021 |  |  |  |  | 0 |
+| Total des AE prévues en LFI 14 350 000 1 287 420 000 80 000 000 |  |  |  |  | 1 381 770 000 | 1 381 770 000 |
+| Total des AE consommées 5 741 623 1 126 194 255 85 599 659 |  |  |  |  |  | 1 217 535 537 |
 <!-- /tableau -->
 
 ##### 2021 / CRÉDITS DE PAIEMENT
@@ -3205,13 +3205,13 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 *
 
 #### ACTION 02 – Coopération bilatérale
 
-<!-- tableau id=p100-t213 pages=100 -->
+<!-- tableau id=p100-t213 pages=100 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 02 – Coopération bilatérale
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 02 – Coopération bilatérale |  | 1 728 273 250 | 1 728 273 250 |  | 1 557 702 006 | 1 557 702 006 |
-|  |  | 1 438 053 528 | 1 438 053 528 |  | 1 478 894 416 | 1 478 894 416 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 02 – Coopération bilatérale | Prévision LFI y.c. FdC et AdP |  | 1 728 273 250 | 1 728 273 250 |  | 1 557 702 006 | 1 557 702 006 |
+| + | Réalisation |  | 1 438 053 528 | 1 438 053 528 |  | 1 478 894 416 | 1 478 894 416 |
 <!-- /tableau -->
 
 ##### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -4141,13 +4141,13 @@ En 2022, la France a versé environ la moitié de cette contribution (70  000 
 
 #### ACTION 05 – Coopération multilatérale
 
-<!-- tableau id=p126-t268 pages=126 -->
+<!-- tableau id=p126-t268 pages=126 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 05 – Coopération multilatérale
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 05 – Coopération multilatérale |  | 844 543 569 | 844 543 569 |  | 850 221 062 | 850 221 062 |
-|  |  | 993 351 910 | 993 351 910 |  | 971 027 808 | 971 027 808 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 05 – Coopération multilatérale | Prévision LFI y.c. FdC et AdP |  | 844 543 569 | 844 543 569 |  | 850 221 062 | 850 221 062 |
+| + | Réalisation |  | 993 351 910 | 993 351 910 |  | 971 027 808 | 971 027 808 |
 <!-- /tableau -->
 
 ##### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -4727,13 +4727,13 @@ Le MEAE finance des postes de Volontaires des Nations unies (VNU), spécialistes
 
 #### ACTION 07 – Coopération communautaire
 
-<!-- tableau id=p142-t689 pages=142 -->
+<!-- tableau id=p142-t689 pages=142 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 07 – Coopération communautaire
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 07 – Coopération communautaire |  | 487 316 032 | 487 316 032 |  | 487 316 032 | 487 316 032 |
-|  |  | 488 306 320 | 488 306 320 |  | 488 306 320 | 488 306 320 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 07 – Coopération communautaire | Prévision LFI y.c. FdC et AdP |  | 487 316 032 | 487 316 032 |  | 487 316 032 | 487 316 032 |
+| + | Réalisation |  | 488 306 320 | 488 306 320 |  | 488 306 320 | 488 306 320 |
 <!-- /tableau -->
 
 <!-- p. 143 -->
@@ -4931,34 +4931,32 @@ Ces actions de coopération et de développement ne seront pas comptabilisées e
 
 ##### 2022 / AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p150-t263 pages=150 -->
+<!-- tableau id=p150-t263 pages=150 lignes="Prévision LFI 2022|Consommation 2022" -->
 2022 / AUTORISATIONS D'ENGAGEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2022 Consommation 2022 | Total | Total y.c. FdC et AdP prévus en LFI |
-| --- | --- | --- |
-| 01 – Restitution des "biens mal acquis" | 0 | 0 |
-|  | 0 |  |
-| Total des AE prévues en LFI | 0 | 0 |
-| Ouvertures / annulations par FdC et AdP |  |  |
-| Ouvertures / annulations hors FdC et AdP |  |  |
-| Total des AE ouvertes | 0 |  |
-| Total des AE consommées | 0 |  |
+| Numéro et intitulé de l'action ou de la sous-action |  | Total | Total y.c. FdC et AdP prévus en LFI |
+| --- | --- | --- | --- |
+| 01 – Restitution des "biens mal acquis" | Prévision LFI 2022 | 0 | 0 |
+| + | Consommation 2022 | 0 |  |
+| Total des AE prévues en LFI |  | 0 | 0 |
+| Ouvertures / annulations par FdC et AdP Ouvertures / annulations hors FdC et AdP |  |  |  |
+| Total des AE ouvertes |  | 0 |  |
+| Total des AE consommées |  | 0 |  |
 <!-- /tableau -->
 
 ##### 2022 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p150-t451 pages=150 -->
+<!-- tableau id=p150-t451 pages=150 lignes="Prévision LFI 2022|Consommation 2022" -->
 2022 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2022 Consommation 2022 | Total | Total y.c. FdC et AdP prévus en LFI |
-| --- | --- | --- |
-| 01 – Restitution des "biens mal acquis" | 0 | 0 |
-|  | 0 |  |
-| Total des CP prévus en LFI | 0 | 0 |
-| Ouvertures / annulations par FdC et AdP |  |  |
-| Ouvertures / annulations hors FdC et AdP |  |  |
-| Total des CP ouverts | 0 |  |
-| Total des CP consommés | 0 |  |
+| Numéro et intitulé de l'action ou de la sous-action |  | Total | Total y.c. FdC et AdP prévus en LFI |
+| --- | --- | --- | --- |
+| 01 – Restitution des "biens mal acquis" | Prévision LFI 2022 | 0 | 0 |
+| + | Consommation 2022 | 0 |  |
+| Total des CP prévus en LFI |  | 0 | 0 |
+| Ouvertures / annulations par FdC et AdP Ouvertures / annulations hors FdC et AdP |  |  |  |
+| Total des CP ouverts |  | 0 |  |
+| Total des CP consommés |  | 0 |  |
 <!-- /tableau -->
 
 <!-- p. 151 -->
@@ -5008,18 +5006,18 @@ PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
 ##### ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
 
-<!-- tableau id=p152-t258 pages=152 -->
+<!-- tableau id=p152-t258 pages=152 lignes="Prévision LFI|Consommation" -->
 ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI Consommation | Autorisations d'engagement › Titre 2 * Dépenses de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total y.c. FdC et AdP | Crédits de paiement › Titre 2 * Dépenses de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total y.c. FdC et AdP |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 – Restitution des "biens mal acquis" |  |  | 0 |  |  | 0 |
-|  |  |  | 0 |  |  | 0 |
-| Total des crédits prévus en LFI * | 0 | 0 | 0 | 0 | 0 | 0 |
-| Ouvertures / annulations y.c. FdC et AdP |  |  |  |  |  |  |
-| Total des crédits ouverts | 0 | 0 | 0 | 0 | 0 | 0 |
-| Total des crédits consommés | 0 | 0 | 0 | 0 | 0 | 0 |
-| Crédits ouverts - crédits consommés |  |  |  |  |  |  |
+| Numéro et intitulé de l'action ou de la sous-action |  | Autorisations d'engagement › Titre 2 * Dépenses de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total y.c. FdC et AdP | Crédits de paiement › Titre 2 * Dépenses de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total y.c. FdC et AdP |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Restitution des "biens mal acquis" | Prévision LFI |  |  | 0 |  |  | 0 |
+| + | Consommation |  |  | 0 |  |  | 0 |
+| Total des crédits prévus en LFI * |  | 0 | 0 | 0 | 0 | 0 | 0 |
+| Ouvertures / annulations y.c. FdC et AdP |  |  |  |  |  |  |  |
+| Total des crédits ouverts |  | 0 | 0 | 0 | 0 | 0 | 0 |
+| Total des crédits consommés |  | 0 | 0 | 0 | 0 | 0 | 0 |
+| Crédits ouverts - crédits consommés |  |  |  |  |  |  |  |
 
 * hors FdC et AdP pour les montants de la LFI
 <!-- /tableau -->
@@ -5085,13 +5083,13 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 *
 
 #### ACTION 01 – Restitution des "biens mal acquis"
 
-<!-- tableau id=p154-t213 pages=154 -->
+<!-- tableau id=p154-t213 pages=154 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 01 – Restitution des "biens mal acquis"
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 – Restitution des "biens mal acquis" |  |  | 0 |  |  | 0 |
-|  |  |  | 0 |  |  | 0 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Restitution des "biens mal acquis" | Prévision LFI y.c. FdC et AdP |  |  | 0 |  |  | 0 |
+| + | Réalisation |  |  | 0 |  |  | 0 |
 <!-- /tableau -->
 
 Les autorisations d’engagement seront ouvertes au fur et à mesure de la cession des biens mal acquis par l’AGRASC et de l’encaissement des recettes liées sur le budget général de l’État (recettes non fiscales).

@@ -1463,13 +1463,13 @@ Il s’agit principalement des dépenses du service militaire adapté (62,63 M�
 
 #### ACTION 01 – Soutien aux entreprises
 
-<!-- tableau id=p047-t208 pages=47 -->
+<!-- tableau id=p047-t208 pages=47 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 01 – Soutien aux entreprises
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 – Soutien aux entreprises |  | 1 539 184 352 | 1 539 184 352 |  | 1 539 184 352 | 1 539 184 352 |
-|  |  | 1 628 649 707 | 1 628 649 707 |  | 1 628 649 707 | 1 628 649 707 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Soutien aux entreprises | Prévision LFI y.c. FdC et AdP |  | 1 539 184 352 | 1 539 184 352 |  | 1 539 184 352 | 1 539 184 352 |
+| + | Réalisation |  | 1 628 649 707 | 1 628 649 707 |  | 1 628 649 707 | 1 628 649 707 |
 <!-- /tableau -->
 
 ##### CONTRIBUTION AU PLAN DE RELANCE
@@ -1970,13 +1970,13 @@ La mission outre-mer reste en charge essentiellement de ses immobilisations inco
 
 #### ACTION 04 – Financement de l'économie
 
-<!-- tableau id=p061-t400 pages=61 -->
+<!-- tableau id=p061-t400 pages=61 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 04 – Financement de l'économie
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 04 – Financement de l'économie |  | 35 087 447 | 35 087 447 |  | 32 995 298 | 32 995 298 |
-|  |  | 9 200 653 | 9 200 653 |  | 16 434 626 | 16 434 626 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 04 – Financement de l'économie | Prévision LFI y.c. FdC et AdP |  | 35 087 447 | 35 087 447 |  | 32 995 298 | 32 995 298 |
+| + | Réalisation |  | 9 200 653 | 9 200 653 |  | 16 434 626 | 16 434 626 |
 <!-- /tableau -->
 
 ##### CONTRIBUTION AU PLAN DE RELANCE
@@ -3476,13 +3476,13 @@ La gestion 2024 a généré 636,95 M€ de restes à payer « nouveaux », soit 
 
 #### ACTION 01 – Logement
 
-<!-- tableau id=p107-t208 pages=107 -->
+<!-- tableau id=p107-t208 pages=107 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 01 – Logement
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 – Logement |  | 291 870 100 | 291 870 100 |  | 193 829 728 | 193 829 728 |
-|  |  | 238 624 300 | 238 624 300 |  | 171 943 822 | 171 943 822 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Logement | Prévision LFI y.c. FdC et AdP |  | 291 870 100 | 291 870 100 |  | 193 829 728 | 193 829 728 |
+| + | Réalisation |  | 238 624 300 | 238 624 300 |  | 171 943 822 | 171 943 822 |
 <!-- /tableau -->
 
 ##### CONTRIBUTION AU PLAN DE RELANCE
@@ -3612,13 +3612,13 @@ Par ailleurs, une convention à hauteur de 0,08 M€ en AE et en CP avec SOLIHA 
 
 #### ACTION 02 – Aménagement du territoire
 
-<!-- tableau id=p111-t462 pages=111 -->
+<!-- tableau id=p111-t462 pages=111 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 02 – Aménagement du territoire
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 02 – Aménagement du territoire |  | 233 542 982 | 233 542 982 |  | 174 765 501 | 174 765 501 |
-|  |  | 196 466 213 | 196 466 213 |  | 176 401 870 | 176 401 870 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 02 – Aménagement du territoire | Prévision LFI y.c. FdC et AdP |  | 233 542 982 | 233 542 982 |  | 174 765 501 | 174 765 501 |
+| + | Réalisation |  | 196 466 213 | 196 466 213 |  | 176 401 870 | 176 401 870 |
 <!-- /tableau -->
 
 ##### CONTRIBUTION AU PLAN DE RELANCE
@@ -4132,13 +4132,13 @@ En termes de CP, les remontées de factures ont permis de régler la somme de 0,
 
 #### ACTION 03 – Continuité territoriale
 
-<!-- tableau id=p122-t480 pages=122 -->
+<!-- tableau id=p122-t480 pages=122 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 03 – Continuité territoriale
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 03 – Continuité territoriale |  | 76 296 485 | 76 296 485 |  | 76 191 512 | 76 191 512 |
-|  |  | 77 849 794 | 77 849 794 |  | 77 486 555 | 77 486 555 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 03 – Continuité territoriale | Prévision LFI y.c. FdC et AdP |  | 76 296 485 | 76 296 485 |  | 76 191 512 | 76 191 512 |
+| + | Réalisation |  | 77 849 794 | 77 849 794 |  | 77 486 555 | 77 486 555 |
 <!-- /tableau -->
 
 ##### CONTRIBUTION AU PLAN DE RELANCE
@@ -4626,13 +4626,13 @@ Le ministère des outre-mer finance un programme de soutien à la production aud
 
 #### ACTION 06 – Collectivités territoriales
 
-<!-- tableau id=p134-t167 pages=134 -->
+<!-- tableau id=p134-t167 pages=134 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 06 – Collectivités territoriales
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 06 – Collectivités territoriales |  | 428 929 947 | 428 929 947 |  | 328 358 336 | 328 358 336 |
-|  |  | 381 982 271 | 381 982 271 |  | 351 714 209 | 351 714 209 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 06 – Collectivités territoriales | Prévision LFI y.c. FdC et AdP |  | 428 929 947 | 428 929 947 |  | 328 358 336 | 328 358 336 |
+| + | Réalisation |  | 381 982 271 | 381 982 271 |  | 351 714 209 | 351 714 209 |
 <!-- /tableau -->
 
 ##### CONTRIBUTION AU PLAN DE RELANCE

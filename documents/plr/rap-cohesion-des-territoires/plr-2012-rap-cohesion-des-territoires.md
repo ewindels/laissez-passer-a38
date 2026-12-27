@@ -4267,13 +4267,13 @@ Dans le compte financier présenté au conseil d’administration, le total des 
 
 ### DÉPENSES 2012 DE L’OPÉRATEUR PAR DESTINATION
 
-<!-- tableau id=p136-t377 pages=136 unite="(en milliers d’euros)" -->
+<!-- tableau id=p136-t377 pages=136 unite="(en milliers d’euros)" lignes=Prévision|Consommation -->
 Avertissement : Les dépenses 2012 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
 
-| Destination Prévision Consommation | Personnel | Fonctionnement | Intervention | Investissement | Total |
-| --- | --- | --- | --- | --- | --- |
-| Hors provisions pour charges (dette) | 9 714 | 8 133 | 462 743 | 1 100 | 481 690 |
-|  | 9 048 | 5 705 | 350 527 | 1 304 | 366 584 |
+| Destination |  | Personnel | Fonctionnement | Intervention | Investissement | Total |
+| --- | --- | --- | --- | --- | --- | --- |
+| Hors provisions pour charges (dette) | Prévision | 9 714 | 8 133 | 462 743 | 1 100 | 481 690 |
+| + | Consommation | 9 048 | 5 705 | 350 527 | 1 304 | 366 584 |
 <!-- /tableau -->
 
 ### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -4386,13 +4386,13 @@ dématérialisée de collecte. En 2012, ces contrôles ont porté sur 153 organi
 
 ### DÉPENSES 2012 DE L’OPÉRATEUR PAR DESTINATION
 
-<!-- tableau id=p139-t673 pages=139 unite="(en milliers d’euros)" -->
+<!-- tableau id=p139-t673 pages=139 unite="(en milliers d’euros)" lignes=Prévision|Consommation -->
 Avertissement : Les dépenses 2012 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
 
-| Destination Prévision Consommation | Personnel | Fonctionnement | Intervention | Investissement | Total |
-| --- | --- | --- | --- | --- | --- |
-|  | 2 585 | 1 587 | 221 088 | 11 270 | 236 530 |
-|  | 2 102 | 1 491 | 203 421 | 46 | 207 060 |
+| Destination |  | Personnel | Fonctionnement | Intervention | Investissement | Total |
+| --- | --- | --- | --- | --- | --- | --- |
+|  | Prévision | 2 585 | 1 587 | 221 088 | 11 270 | 236 530 |
+| + | Consommation | 2 102 | 1 491 | 203 421 | 46 | 207 060 |
 <!-- /tableau -->
 
 <!-- p. 140 -->
@@ -6442,13 +6442,13 @@ En outre, comme le prévoient les règles de la comptabilité publique, la SGP d
 
 ### DÉPENSES 2012 DE L’OPÉRATEUR PAR DESTINATION
 
-<!-- tableau id=p194-t515 pages=194 unite="(en milliers d’euros)" -->
+<!-- tableau id=p194-t515 pages=194 unite="(en milliers d’euros)" lignes=Prévision|Consommation -->
 Avertissement : Les dépenses 2012 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
 
-| Destination Prévision Consommation | Personnel | Fonctionnement | Intervention | Investissement | Total |
-| --- | --- | --- | --- | --- | --- |
-|  | 14 500 | 82 603 |  | 73 100 | 170 203 |
-|  | 11 987 | 53 799 |  | 11 169 | 76 955 |
+| Destination |  | Personnel | Fonctionnement | Intervention | Investissement | Total |
+| --- | --- | --- | --- | --- | --- | --- |
+|  | Prévision | 14 500 | 82 603 |  | 73 100 | 170 203 |
+| + | Consommation | 11 987 | 53 799 |  | 11 169 | 76 955 |
 <!-- /tableau -->
 
 ### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR

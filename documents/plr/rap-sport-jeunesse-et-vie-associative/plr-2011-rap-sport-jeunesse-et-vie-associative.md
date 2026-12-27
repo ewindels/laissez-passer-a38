@@ -2243,17 +2243,17 @@ CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 #### CONTRATS DE PROJETS ÉTAT-RÉGION (CPER)
 
-<!-- tableau id=p067-t528 pages=67 -->
+<!-- tableau id=p067-t528 pages=67 lignes="CP 2011|Prévision" -->
 Crédits de paiement de la génération CPER 2000-2006
 
-| CP 2011 › Prévision |  |  | Consommation |  | CP sur engagements › Prévision |  | à couvrir après 2011 | à couvrir après 2011 › Prévision | à couvrir après 2011 › actualisée |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-|  |  |  | 2 458 970 |  |  |  |  |  |  |
-| › Génération CPER | 2007-2013 |  |  |  |  |  |  |  |  |
-| ›› PAP 2011 | Prévision 2011 |  |  |  |  | Consommation 2011 |  |  |  |
-| › Rappel du |  |  | Autorisations |  | Crédits | Autorisations |  |  | Crédits |
-| › montant initial |  | d’engagement |  | de paiement |  | d’engagement |  |  | de paiement |
-| ›› 53 440 000 |  |  | 8 000 000 |  | 13 000 000 |  |  |  | 6 052 191 |
+|  |  |  |  | Consommation |  | CP sur engagements › Prévision |  | à couvrir après 2011 | à couvrir après 2011 › Prévision | à couvrir après 2011 › actualisée |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  |  |  |  | 2 458 970 |  |  |  |  |  |  |
+| › Génération CPER |  | 2007-2013 |  |  |  |  |  |  |  |  |
+| ›› PAP 2011 |  | Prévision 2011 |  |  |  |  | Consommation 2011 |  |  |  |
+| › Rappel du montant initial | CP 2011 |  |  | Autorisations |  | Crédits | Autorisations |  |  | Crédits |
+| + | Prévision |  | d’engagement |  | de paiement |  | d’engagement |  |  | de paiement |
+| ›› 53 440 000 |  |  |  | 8 000 000 |  | 13 000 000 |  |  |  | 6 052 191 |
 <!-- /tableau -->
 
 <!-- tableau id=p067-t682 pages=67 -->
@@ -4021,13 +4021,13 @@ Tableau de financement abrégé (en milliers d’euros)
 
 #### DÉPENSES 2011 DE L’OPÉRATEUR PAR DESTINATION
 
-<!-- tableau id=p120-t667 pages=120 unite="(en milliers d’euros)" -->
+<!-- tableau id=p120-t667 pages=120 unite="(en milliers d’euros)" lignes=Prévision|Consommation -->
 Avertissement : Les dépenses 2011 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
 
-| Destination Prévision Consommation | Personnel | Fonctionnement | Intervention | Investissement | Total |
-| --- | --- | --- | --- | --- | --- |
-|  | 1 400 | 4 347 | 76 835 | 0 | 82 582 |
-|  | 1 278 | 2 488 | 59 559 | 0 | 63 325 |
+| Destination |  | Personnel | Fonctionnement | Intervention | Investissement | Total |
+| --- | --- | --- | --- | --- | --- | --- |
+|  | Prévision | 1 400 | 4 347 | 76 835 | 0 | 82 582 |
+| + | Consommation | 1 278 | 2 488 | 59 559 | 0 | 63 325 |
 <!-- /tableau -->
 
 <!-- p. 121 -->

@@ -1243,13 +1243,13 @@ En 2025, les sommes suivantes ont été versées au titre :
 
 #### ACTION 12 – Santé des populations
 
-<!-- tableau id=p042-t442 pages=42 -->
+<!-- tableau id=p042-t442 pages=42 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 12 – Santé des populations
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 12 – Santé des populations |  | 919 887 | 919 887 |  | 919 887 | 919 887 |
-|  |  | 835 070 | 835 070 |  | 835 070 | 835 070 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 12 – Santé des populations | Prévision LFI y.c. FdC et AdP |  | 919 887 | 919 887 |  | 919 887 | 919 887 |
+| + | Réalisation |  | 835 070 | 835 070 |  | 835 070 | 835 070 |
 <!-- /tableau -->
 
 Corriger les inégalités et garantir pour tous les meilleures chances face à la maladie sont des enjeux essentiels pour la politique de santé publique. Cette politique vise à apporter au grand public, particulièrement aux plus fragiles, l’information et l’éducation en santé dont ils ont besoin. Les actions menées concourent à la mise en œuvre de la Stratégie nationale de santé (SNS). L’objectif est de créer un environnement favorable à la santé tout au long de la vie, avec une politique incluant la prévention dans tous les milieux et tout au long de la vie. Il s’agit également de lutter contre les inégalités sociales et territoriales d’accès à la santé, en particulier pour les populations en situation de précarité, les gens du voyage ou les personnes migrantes, ainsi que les personnes placées sous main de justice.
@@ -1482,13 +1482,13 @@ Le montant de cette subvention s’est élevé à 23,4 M€ en 2025. Son périm�
 
 #### ACTION 16 – Veille et sécurité sanitaire
 
-<!-- tableau id=p049-t675 pages=49 -->
+<!-- tableau id=p049-t675 pages=49 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 16 – Veille et sécurité sanitaire
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 16 – Veille et sécurité sanitaire |  | 19 426 322 | 19 426 322 |  | 19 426 322 | 19 426 322 |
-|  |  | -5 257 188 | -5 257 188 |  | 49 649 524 | 49 649 524 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 16 – Veille et sécurité sanitaire | Prévision LFI y.c. FdC et AdP |  | 19 426 322 | 19 426 322 |  | 19 426 322 | 19 426 322 |
+| + | Réalisation |  | -5 257 188 | -5 257 188 |  | 49 649 524 | 49 649 524 |
 <!-- /tableau -->
 
 Les crédits alloués à l’action 16 « Veille et sécurité sanitaire » permettent de poursuivre quatre objectifs principaux, à savoir l’organisation de la veille et des vigilances sanitaires, l’élaboration et la mise en application d’actions de prévention des risques infectieux émergents, la conduite d’une politique de préparation des crises sanitaires ainsi que la gestion des alertes et des crises sanitaires lors de situations sanitaires exceptionnelles.
@@ -1632,13 +1632,13 @@ Ces crédits ont notamment permis de poursuivre des actions de soutien et de par
 
 #### ACTION 19 – Modernisation de l'offre de soins
 
-<!-- tableau id=p055-t270 pages=55 -->
+<!-- tableau id=p055-t270 pages=55 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 19 – Modernisation de l'offre de soins
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 19 – Modernisation de l'offre de soins | 700 000 | 69 642 517 | 70 342 517 | 700 000 | 61 842 517 | 62 542 517 |
-|  | 1 300 000 | 84 560 359 | 85 860 359 | 1 300 000 | 86 425 634 | 87 725 634 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 19 – Modernisation de l'offre de soins | Prévision LFI y.c. FdC et AdP | 700 000 | 69 642 517 | 70 342 517 | 700 000 | 61 842 517 | 62 542 517 |
+| + | Réalisation | 1 300 000 | 84 560 359 | 85 860 359 | 1 300 000 | 86 425 634 | 87 725 634 |
 <!-- /tableau -->
 
 La présente action concourt à l’adéquation de l’offre de soins aux besoins de la population à travers la recherche d’une plus grande efficience et d’un processus d’amélioration de la qualité des prestations proposées.
@@ -2460,13 +2460,13 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 *
 
 #### ACTION 02 – Aide médicale de l'Etat
 
-<!-- tableau id=p079-t208 pages=79 -->
+<!-- tableau id=p079-t208 pages=79 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 02 – Aide médicale de l'Etat
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 02 – Aide médicale de l'Etat |  | 1 208 300 000 | 1 208 300 000 |  | 1 208 300 000 | 1 208 300 000 |
-|  |  | 1 208 740 000 | 1 208 740 000 |  | 1 208 740 000 | 1 208 740 000 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 02 – Aide médicale de l'Etat | Prévision LFI y.c. FdC et AdP |  | 1 208 300 000 | 1 208 300 000 |  | 1 208 300 000 | 1 208 300 000 |
+| + | Réalisation |  | 1 208 740 000 | 1 208 740 000 |  | 1 208 740 000 | 1 208 740 000 |
 <!-- /tableau -->
 
 ##### 1°) L’AME de droit commun :
@@ -2789,34 +2789,32 @@ A mi-2025, 12 290 places d’EHPAD avaient été livrées sur les plus de 51 000
 
 ##### 2025 / AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p092-t244 pages=92 -->
+<!-- tableau id=p092-t244 pages=92 lignes="Prévision LFI 2025|Consommation 2025" -->
 2025 / AUTORISATIONS D'ENGAGEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2025 Consommation 2025 | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FdC et AdP prévus en LFI |
-| --- | --- | --- | --- | --- |
-| 02 – Ségur investissement du PNRR | 54 000 000 |  | 54 000 000 | 54 000 000 |
-|  |  | 54 000 000 | 54 000 000 |  |
-| Total des AE prévues en LFI 54 000 000 0 |  |  | 54 000 000 | 54 000 000 |
-| Ouvertures / annulations par FdC et AdP |  |  |  |  |
-| Ouvertures / annulations hors FdC et AdP |  |  |  |  |
-| Total des AE ouvertes | 54 000 000 (hors titre 2) |  | 54 000 000 |  |
-| Total des AE consommées 0 54 000 000 |  |  | 54 000 000 |  |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FdC et AdP prévus en LFI |
+| --- | --- | --- | --- | --- | --- |
+| 02 – Ségur investissement du PNRR | Prévision LFI 2025 | 54 000 000 |  | 54 000 000 | 54 000 000 |
+| + | Consommation 2025 |  | 54 000 000 | 54 000 000 |  |
+| Total des AE prévues en LFI 54 000 000 0 |  |  |  | 54 000 000 | 54 000 000 |
+| Ouvertures / annulations par FdC et AdP Ouvertures / annulations hors FdC et AdP |  |  |  |  |  |
+| Total des AE ouvertes |  | 54 000 000 (hors titre 2) |  | 54 000 000 |  |
+| Total des AE consommées 0 54 000 000 |  |  |  | 54 000 000 |  |
 <!-- /tableau -->
 
 ##### 2025 / CREDITS DE PAIEMENT
 
-<!-- tableau id=p092-t430 pages=92 -->
+<!-- tableau id=p092-t430 pages=92 lignes="Prévision LFI 2025|Consommation 2025" -->
 2025 / CREDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2025 Consommation 2025 | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FdC et AdP prévus en LFI |
-| --- | --- | --- | --- | --- |
-| 02 – Ségur investissement du PNRR | 54 000 000 |  | 54 000 000 | 54 000 000 |
-|  |  | 54 000 000 | 54 000 000 |  |
-| Total des CP prévus en LFI 54 000 000 0 |  |  | 54 000 000 | 54 000 000 |
-| Ouvertures / annulations par FdC et AdP |  |  |  |  |
-| Ouvertures / annulations hors FdC et AdP |  |  |  |  |
-| Total des CP ouverts | 54 000 000 (hors titre 2) |  | 54 000 000 |  |
-| Total des CP consommés 0 54 000 000 |  |  | 54 000 000 |  |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FdC et AdP prévus en LFI |
+| --- | --- | --- | --- | --- | --- |
+| 02 – Ségur investissement du PNRR | Prévision LFI 2025 | 54 000 000 |  | 54 000 000 | 54 000 000 |
+| + | Consommation 2025 |  | 54 000 000 | 54 000 000 |  |
+| Total des CP prévus en LFI 54 000 000 0 |  |  |  | 54 000 000 | 54 000 000 |
+| Ouvertures / annulations par FdC et AdP Ouvertures / annulations hors FdC et AdP |  |  |  |  |  |
+| Total des CP ouverts |  | 54 000 000 (hors titre 2) |  | 54 000 000 |  |
+| Total des CP consommés 0 54 000 000 |  |  |  | 54 000 000 |  |
 <!-- /tableau -->
 
 ##### 2024 / PRESENTATION PAR ACTION ET TITRE DES CREDITS VOTES (LFI) ET DES CREDITS CONSOMMES
@@ -2848,15 +2846,15 @@ A mi-2025, 12 290 places d’EHPAD avaient été livrées sur les plus de 51 000
 
 ##### 2024 / CREDITS DE PAIEMENT
 
-<!-- tableau id=p093-t220 pages=93 -->
+<!-- tableau id=p093-t220 pages=93 lignes="Prévision LFI 2024|Consommation 2024" -->
 2024 / CREDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2024 Consommation 2024 | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
-| --- | --- | --- | --- | --- |
-| 02 – Ségur investissement du PNRR | 906 900 000 |  | 906 900 000 | 906 900 000 |
-|  |  | 906 900 000 |  | 906 900 000 |
-| Total des CP prévus en LFI 906 900 000 0 |  |  | 906 900 000 | 906 900 000 |
-| Total des CP consommés 0 906 900 000 |  |  |  | 906 900 000 |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
+| --- | --- | --- | --- | --- | --- |
+| 02 – Ségur investissement du PNRR | Prévision LFI 2024 | 906 900 000 |  | 906 900 000 | 906 900 000 |
+| + | Consommation 2024 |  | 906 900 000 |  | 906 900 000 |
+| Total des CP prévus en LFI 906 900 000 0 |  |  |  | 906 900 000 | 906 900 000 |
+| Total des CP consommés 0 906 900 000 |  |  |  |  | 906 900 000 |
 <!-- /tableau -->
 
 ##### PRESENTATION PAR TITRE ET CATEGORIE DES CREDITS CONSOMMES
@@ -2886,18 +2884,18 @@ PRESENTATION PAR TITRE ET CATEGORIE DES CREDITS CONSOMMES
 
 ##### ÉLEMENTS DE SYNTHESE DU PROGRAMME
 
-<!-- tableau id=p094-t254 pages=94 -->
+<!-- tableau id=p094-t254 pages=94 lignes="Prévision LFI|Consommation" -->
 ÉLEMENTS DE SYNTHESE DU PROGRAMME
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI Consommation | Autorisations d'engagement › Titre 2 * Dépenses de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total y.c. FdC et AdP | Crédits de paiement › Titre 2 * Dépenses de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total y.c. FdC et AdP |
-| --- | --- | --- | --- | --- | --- | --- |
-| 02 – Ségur investissement du PNRR |  | 54 000 000 | 54 000 000 |  | 54 000 000 | 54 000 000 |
-|  |  | 54 000 000 | 54 000 000 |  | 54 000 000 | 54 000 000 |
-| Total des crédits prévus en LFI * | 0 | 54 000 000 | 54 000 000 | 0 | 54 000 000 | 54 000 000 |
-| Ouvertures / annulations y.c. FdC et AdP |  |  |  |  |  |  |
-| Total des crédits ouverts | 0 | 54 000 000 | 54 000 000 | 0 | 54 000 000 | 54 000 000 |
-| Total des crédits consommés | 0 | 54 000 000 | 54 000 000 | 0 | 54 000 000 | 54 000 000 |
-| Crédits ouverts - crédits consommés |  |  |  |  |  |  |
+| Numéro et intitulé de l'action ou de la sous-action |  | Autorisations d'engagement › Titre 2 * Dépenses de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total y.c. FdC et AdP | Crédits de paiement › Titre 2 * Dépenses de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total y.c. FdC et AdP |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 02 – Ségur investissement du PNRR | Prévision LFI |  | 54 000 000 | 54 000 000 |  | 54 000 000 | 54 000 000 |
+| + | Consommation |  | 54 000 000 | 54 000 000 |  | 54 000 000 | 54 000 000 |
+| Total des crédits prévus en LFI * |  | 0 | 54 000 000 | 54 000 000 | 0 | 54 000 000 | 54 000 000 |
+| Ouvertures / annulations y.c. FdC et AdP |  |  |  |  |  |  |  |
+| Total des crédits ouverts |  | 0 | 54 000 000 | 54 000 000 | 0 | 54 000 000 | 54 000 000 |
+| Total des crédits consommés |  | 0 | 54 000 000 | 54 000 000 | 0 | 54 000 000 | 54 000 000 |
+| Crédits ouverts - crédits consommés |  |  |  |  |  |  |  |
 
 * hors FdC et AdP pour les montants de la LFI
 <!-- /tableau -->
@@ -2961,13 +2959,13 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 *
 
 #### ACTION 02 – Ségur investissement du PNRR
 
-<!-- tableau id=p096-t208 pages=96 -->
+<!-- tableau id=p096-t208 pages=96 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 02 – Ségur investissement du PNRR
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 02 – Ségur investissement du PNRR |  | 54 000 000 | 54 000 000 |  | 54 000 000 | 54 000 000 |
-|  |  | 54 000 000 | 54 000 000 |  | 54 000 000 | 54 000 000 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 02 – Ségur investissement du PNRR | Prévision LFI y.c. FdC et AdP |  | 54 000 000 | 54 000 000 |  | 54 000 000 | 54 000 000 |
+| + | Réalisation |  | 54 000 000 | 54 000 000 |  | 54 000 000 | 54 000 000 |
 <!-- /tableau -->
 
 En 2025, les versements de l’Union européenne à la France au titre de la Facilité pour la reprise et la résilience se sont élevés à 3,3 Md€. Le reversement à la sécurité sociale au titre du volet « Ségur investissement » s’est établi à 227,5 M :

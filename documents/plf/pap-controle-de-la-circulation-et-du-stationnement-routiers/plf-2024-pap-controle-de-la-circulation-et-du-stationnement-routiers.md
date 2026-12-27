@@ -1315,28 +1315,28 @@ Depuis fin 2017, les outils de verbalisation ont été remplacés progressivemen
 
 ##### AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p042-t265 pages=42 -->
+<!-- tableau id=p042-t265 pages=42 lignes="LFI 2023|PLF 2024" -->
 AUTORISATIONS D'ENGAGEMENT
 
-| Action / Sous-action LFI 2023 PLF 2024 | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 7 Dépenses d’opérations financières | Total | FdC et AdP attendus |
-| --- | --- | --- | --- | --- | --- |
-| 01 – Déploiement du procès-verbal électronique | 25 200 000 | 0 | 1 000 000 | 26 200 000 | 0 |
-|  | 25 200 000 | 1 000 000 | 0 | 26 200 000 | 0 |
-| Totaux | 25 200 000 | 0 | 1 000 000 | 26 200 000 | 0 |
-|  | 25 200 000 | 1 000 000 | 0 | 26 200 000 | 0 |
+| Action / Sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 7 Dépenses d’opérations financières | Total | FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- | --- |
+| 01 – Déploiement du procès-verbal électronique | LFI 2023 | 25 200 000 | 0 | 1 000 000 | 26 200 000 | 0 |
+| + | PLF 2024 | 25 200 000 | 1 000 000 | 0 | 26 200 000 | 0 |
+| Totaux | LFI 2023 | 25 200 000 | 0 | 1 000 000 | 26 200 000 | 0 |
+| + | PLF 2024 | 25 200 000 | 1 000 000 | 0 | 26 200 000 | 0 |
 <!-- /tableau -->
 
 ##### CRÉDITS DE PAIEMENTS
 
-<!-- tableau id=p042-t401 pages=42 -->
+<!-- tableau id=p042-t401 pages=42 lignes="LFI 2023|PLF 2024" -->
 CRÉDITS DE PAIEMENTS
 
-| Action / Sous-action LFI 2023 PLF 2024 | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 7 Dépenses d’opérations financières | Total | FdC et AdP attendus |
-| --- | --- | --- | --- | --- | --- |
-| 01 – Déploiement du procès-verbal électronique | 25 200 000 | 0 | 1 000 000 | 26 200 000 | 0 |
-|  | 25 200 000 | 1 000 000 | 0 | 26 200 000 | 0 |
-| Totaux | 25 200 000 | 0 | 1 000 000 | 26 200 000 | 0 |
-|  | 25 200 000 | 1 000 000 | 0 | 26 200 000 | 0 |
+| Action / Sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 7 Dépenses d’opérations financières | Total | FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- | --- |
+| 01 – Déploiement du procès-verbal électronique | LFI 2023 | 25 200 000 | 0 | 1 000 000 | 26 200 000 | 0 |
+| + | PLF 2024 | 25 200 000 | 1 000 000 | 0 | 26 200 000 | 0 |
+| Totaux | LFI 2023 | 25 200 000 | 0 | 1 000 000 | 26 200 000 | 0 |
+| + | PLF 2024 | 25 200 000 | 1 000 000 | 0 | 26 200 000 | 0 |
 <!-- /tableau -->
 
 <!-- p. 43 -->
@@ -1775,28 +1775,28 @@ La mise en place d’une politique efficiente en matière de sécurité routièr
 
 ##### AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p057-t265 pages=57 -->
+<!-- tableau id=p057-t265 pages=57 lignes="LFI 2023|PLF 2024" -->
 AUTORISATIONS D'ENGAGEMENT
 
-| Action / Sous-action LFI 2023 PLF 2024 | Titre 6 Dépenses d’intervention | FdC et AdP attendus |
-| --- | --- | --- |
-| 01 – Contribution à l'équipement des collectivités territoriales pour l'amélioration des transports en commun, de la sécurité et de la circulation routières | 656 441 463 | 0 |
-|  | 666 844 266 | 0 |
-| Totaux | 656 441 463 | 0 |
-|  | 666 844 266 | 0 |
+| Action / Sous-action |  | Titre 6 Dépenses d’intervention | FdC et AdP attendus |
+| --- | --- | --- | --- |
+| 01 – Contribution à l'équipement des collectivités territoriales pour l'amélioration des transports en commun, de la sécurité et de la circulation routières | LFI 2023 | 656 441 463 | 0 |
+| + | PLF 2024 | 666 844 266 | 0 |
+| Totaux | LFI 2023 | 656 441 463 | 0 |
+| + | PLF 2024 | 666 844 266 | 0 |
 <!-- /tableau -->
 
 ##### CRÉDITS DE PAIEMENTS
 
-<!-- tableau id=p057-t401 pages=57 -->
+<!-- tableau id=p057-t401 pages=57 lignes="LFI 2023|PLF 2024" -->
 CRÉDITS DE PAIEMENTS
 
-| Action / Sous-action LFI 2023 PLF 2024 | Titre 6 Dépenses d’intervention | FdC et AdP attendus |
-| --- | --- | --- |
-| 01 – Contribution à l'équipement des collectivités territoriales pour l'amélioration des transports en commun, de la sécurité et de la circulation routières | 656 441 463 | 0 |
-|  | 666 844 266 | 0 |
-| Totaux | 656 441 463 | 0 |
-|  | 666 844 266 | 0 |
+| Action / Sous-action |  | Titre 6 Dépenses d’intervention | FdC et AdP attendus |
+| --- | --- | --- | --- |
+| 01 – Contribution à l'équipement des collectivités territoriales pour l'amélioration des transports en commun, de la sécurité et de la circulation routières | LFI 2023 | 656 441 463 | 0 |
+| + | PLF 2024 | 666 844 266 | 0 |
+| Totaux | LFI 2023 | 656 441 463 | 0 |
+| + | PLF 2024 | 666 844 266 | 0 |
 <!-- /tableau -->
 
 <!-- p. 58 -->
@@ -1972,28 +1972,28 @@ Les recettes affectées au programme 755, puis reversées au budget général, s
 
 ##### AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p065-t265 pages=65 -->
+<!-- tableau id=p065-t265 pages=65 lignes="LFI 2023|PLF 2024" -->
 AUTORISATIONS D'ENGAGEMENT
 
-| Action / Sous-action LFI 2023 PLF 2024 | Titre 3 Dépenses de fonctionnement | FdC et AdP attendus |
-| --- | --- | --- |
-| 01 – Désendettement de l'État | 618 165 071 | 0 |
-|  | 627 390 199 | 0 |
-| Totaux | 618 165 071 | 0 |
-|  | 627 390 199 | 0 |
+| Action / Sous-action |  | Titre 3 Dépenses de fonctionnement | FdC et AdP attendus |
+| --- | --- | --- | --- |
+| 01 – Désendettement de l'État | LFI 2023 | 618 165 071 | 0 |
+| + | PLF 2024 | 627 390 199 | 0 |
+| Totaux | LFI 2023 | 618 165 071 | 0 |
+| + | PLF 2024 | 627 390 199 | 0 |
 <!-- /tableau -->
 
 ##### CRÉDITS DE PAIEMENTS
 
-<!-- tableau id=p065-t401 pages=65 -->
+<!-- tableau id=p065-t401 pages=65 lignes="LFI 2023|PLF 2024" -->
 CRÉDITS DE PAIEMENTS
 
-| Action / Sous-action LFI 2023 PLF 2024 | Titre 3 Dépenses de fonctionnement | FdC et AdP attendus |
-| --- | --- | --- |
-| 01 – Désendettement de l'État | 618 165 071 | 0 |
-|  | 627 390 199 | 0 |
-| Totaux | 618 165 071 | 0 |
-|  | 627 390 199 | 0 |
+| Action / Sous-action |  | Titre 3 Dépenses de fonctionnement | FdC et AdP attendus |
+| --- | --- | --- | --- |
+| 01 – Désendettement de l'État | LFI 2023 | 618 165 071 | 0 |
+| + | PLF 2024 | 627 390 199 | 0 |
+| Totaux | LFI 2023 | 618 165 071 | 0 |
+| + | PLF 2024 | 627 390 199 | 0 |
 <!-- /tableau -->
 
 <!-- p. 66 -->

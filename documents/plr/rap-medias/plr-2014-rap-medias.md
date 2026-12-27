@@ -3012,13 +3012,13 @@ Concernant les interventions, seuls les comptes 651 et 657 ont été comptabilis
 
 Avertissement
 
-<!-- tableau id=p090-t182 pages=90 unite="(en milliers d’euros)" -->
+<!-- tableau id=p090-t182 pages=90 unite="(en milliers d’euros)" lignes=Prévision|Consommation -->
 Les dépenses 2014 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
 
-| Destination Prévision Consommation | Personnel | Fonctionnement | Intervention | Investissement | Total |
-| --- | --- | --- | --- | --- | --- |
-| Total | 3 970 | 3 367 | 28 107 | 2 780 | 38 224 |
-|  | 3 566 | 3 688 | 27 531 | 3 221 | 38 006 |
+| Destination |  | Personnel | Fonctionnement | Intervention | Investissement | Total |
+| --- | --- | --- | --- | --- | --- | --- |
+| Total | Prévision | 3 970 | 3 367 | 28 107 | 2 780 | 38 224 |
+| + | Consommation | 3 566 | 3 688 | 27 531 | 3 221 | 38 006 |
 <!-- /tableau -->
 
 ### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR

@@ -3956,24 +3956,24 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
 ### 2010 / AUTORISATIONS D’ENGAGEMENT
 
-<!-- tableau id=p118-t254 pages=118 -->
+<!-- tableau id=p118-t254 pages=118 lignes="Prévision LFI 2010|Consommation 2010" -->
 2010 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI 2010 Consommation 2010 | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FDC et ADP prévus en LFI |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 | Soutien à la construction et à l’accession sociale |  | 10 000 000 |  | 10 000 000 | 10 000 000 |
-| 02 | Accélération de la rénovation urbaine |  | 0 |  | 0 |  |
-| 03 | Lutte contre l’habitat indigne et rénovation thermique du parc privé |  | 0 |  | 0 |  |
-| 04 | Hébergement et structures d’accueil |  | 8 000 000 | 0 | 8 000 000 |  |
-| 05 | Prime de solidarité active |  | -303 781 |  | -303 781 |  |
-| 06 | Prime aux familles modestes ayant des enfants scolarisés |  | 19 777 |  | 19 777 |  |
-| 07 | Revenu supplémentaire temporaire |  | 280 000 000 |  | 280 000 000 | 280 000 000 |
-|  | d’activité | 10 000 000 | 112 000 000 |  | 122 000 000 |  |
-| Total des AE prévues en LFI |  |  | 290 000 000 |  | 290 000 000 | 290 000 000 |
-| Ouvertures par voie de FDC et ADP |  |  |  |  |  |  |
-| Ouvertures / annulations (hors FDC et ADP) |  | -159 743 300 |  |  | -159 743 300 |  |
-| Total des AE ouvertes |  | 130 256 700 |  |  | 130 256 700 |  |
-| Total des AE consommées |  | 10 000 000 | 119 715 996 | 0 | 129 715 996 |  |
+| Numéro et intitulé de l’action / sous-action | + |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FDC et ADP prévus en LFI |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 | Soutien à la construction et à l’accession sociale |  |  | 10 000 000 |  | 10 000 000 | 10 000 000 |
+| 02 | Accélération de la rénovation urbaine |  |  | 0 |  | 0 |  |
+| 03 | Lutte contre l’habitat indigne et rénovation thermique du parc privé |  |  | 0 |  | 0 |  |
+| 04 | Hébergement et structures d’accueil |  |  | 8 000 000 | 0 | 8 000 000 |  |
+| 05 | Prime de solidarité active |  |  | -303 781 |  | -303 781 |  |
+| 06 | Prime aux familles modestes ayant des enfants scolarisés |  |  | 19 777 |  | 19 777 |  |
+| 07 | Revenu supplémentaire temporaire d’activité | Prévision LFI 2010 |  | 280 000 000 |  | 280 000 000 | 280 000 000 |
+| + |  | Consommation 2010 | 10 000 000 | 112 000 000 |  | 122 000 000 |  |
+| Total des AE prévues en LFI |  |  |  | 290 000 000 |  | 290 000 000 | 290 000 000 |
+| Ouvertures par voie de FDC et ADP |  |  |  |  |  |  |  |
+| Ouvertures / annulations (hors FDC et ADP) |  |  | -159 743 300 |  |  | -159 743 300 |  |
+| Total des AE ouvertes |  |  | 130 256 700 |  |  | 130 256 700 |  |
+| Total des AE consommées |  |  | 10 000 000 | 119 715 996 | 0 | 129 715 996 |  |
 <!-- /tableau -->
 
 <!-- p. 119 -->

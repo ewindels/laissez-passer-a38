@@ -3060,15 +3060,15 @@ Au titre de l’investissement, l’INI a exécuté 1,5 M€ en 2016 alors que l
 
 Avertissement
 
-<!-- tableau id=p091-t258 pages=91 unite="(en milliers d’euros)" -->
+<!-- tableau id=p091-t258 pages=91 unite="(en milliers d’euros)" lignes="Budget initial 2016|Compte de résultat 2016 (1)" -->
 Les dépenses présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
 
-| Destination › Budget initial 2016 Compte de résultat 2016 (1) | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| INI+CERAH | 25 794 | 8 347 | 8 218 | 0 | 0 | 2 145 | 3 798 | 36 286 | 37 810 |
-|  | 25 443 | 7 523 | 7 408 |  |  | 1 050 | 1 789 | 34 016 | 34 640 |
-| Budget initial 2016 | 25 794 | 8 347 | 8 218 | 0 | 0 | 2 145 | 3 798 | 36 286 | 37 810 |
-| Compte financier 2016 (1) | 25 443 | 7 523 | 7 408 |  |  | 1 050 | 1 789 | 34 016 | 34 640 |
+| Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| INI+CERAH | Budget initial 2016 | 25 794 | 8 347 | 8 218 | 0 | 0 | 2 145 | 3 798 | 36 286 | 37 810 |
+| + | Compte de résultat 2016 (1) | 25 443 | 7 523 | 7 408 |  |  | 1 050 | 1 789 | 34 016 | 34 640 |
+| Budget initial 2016 |  | 25 794 | 8 347 | 8 218 | 0 | 0 | 2 145 | 3 798 | 36 286 | 37 810 |
+| Compte financier 2016 (1) |  | 25 443 | 7 523 | 7 408 |  |  | 1 050 | 1 789 | 34 016 | 34 640 |
 <!-- /tableau -->
 
 (1) Voté ou soumis à l’approbation du conseil d’administration ou soumis à certification du commissaire aux comptes.

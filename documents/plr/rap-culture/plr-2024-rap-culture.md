@@ -1609,13 +1609,13 @@ Transferts aux autres collectivités  : 16,3 M€ en AE et 19,5 M€ en CP Les c
 
 #### ACTION 02 – Architecture et sites patrimoniaux
 
-<!-- tableau id=p050-t167 pages=50 -->
+<!-- tableau id=p050-t167 pages=50 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 02 – Architecture et sites patrimoniaux
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 02 – Architecture et sites patrimoniaux |  | 37 831 746 | 37 831 746 |  | 37 831 746 | 37 831 746 |
-|  |  | 36 653 636 | 36 653 636 |  | 35 939 903 | 35 939 903 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 02 – Architecture et sites patrimoniaux | Prévision LFI y.c. FdC et AdP |  | 37 831 746 | 37 831 746 |  | 37 831 746 | 37 831 746 |
+| + | Réalisation |  | 36 653 636 | 36 653 636 |  | 35 939 903 | 35 939 903 |
 <!-- /tableau -->
 
 ##### CONTRIBUTION AU PLAN DE RELANCE
@@ -1708,13 +1708,13 @@ Ces crédits sont divisés entre la catégorie des subventions pour charge d’i
 
 #### ACTION 03 – Patrimoine des musées de France
 
-<!-- tableau id=p052-t536 pages=52 -->
+<!-- tableau id=p052-t536 pages=52 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 03 – Patrimoine des musées de France
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 03 – Patrimoine des musées de France |  | 655 400 938 | 655 400 938 |  | 431 144 683 | 431 144 683 |
-|  |  | 607 826 161 | 607 826 161 |  | 411 273 147 | 411 273 147 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 03 – Patrimoine des musées de France | Prévision LFI y.c. FdC et AdP |  | 655 400 938 | 655 400 938 |  | 431 144 683 | 431 144 683 |
+| + | Réalisation |  | 607 826 161 | 607 826 161 |  | 411 273 147 | 411 273 147 |
 <!-- /tableau -->
 
 ##### CONTRIBUTION AU PLAN DE RELANCE
@@ -1860,13 +1860,13 @@ Dans le cadre de la politique territoriale du ministère, ces crédits ont notam
 
 #### ACTION 04 – Patrimoine archivistique
 
-<!-- tableau id=p057-t418 pages=57 -->
+<!-- tableau id=p057-t418 pages=57 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 04 – Patrimoine archivistique
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 04 – Patrimoine archivistique |  | 82 289 117 | 82 289 117 |  | 36 467 007 | 36 467 007 |
-|  |  | 110 780 548 | 110 780 548 |  | 40 718 910 | 40 718 910 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 04 – Patrimoine archivistique | Prévision LFI y.c. FdC et AdP |  | 82 289 117 | 82 289 117 |  | 36 467 007 | 36 467 007 |
+| + | Réalisation |  | 110 780 548 | 110 780 548 |  | 40 718 910 | 40 718 910 |
 <!-- /tableau -->
 
 ##### CONTRIBUTION AU PLAN DE RELANCE
@@ -2063,13 +2063,13 @@ Les crédits déconcentrés sont dédiés aux acquisitions réalisées par les f
 
 #### ACTION 09 – Patrimoine archéologique
 
-<!-- tableau id=p062-t312 pages=62 -->
+<!-- tableau id=p062-t312 pages=62 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 09 – Patrimoine archéologique
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 09 – Patrimoine archéologique |  | 167 859 594 | 167 859 594 |  | 167 727 074 | 167 727 074 |
-|  |  | 175 715 055 | 175 715 055 |  | 167 512 732 | 167 512 732 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 09 – Patrimoine archéologique | Prévision LFI y.c. FdC et AdP |  | 167 859 594 | 167 859 594 |  | 167 727 074 | 167 727 074 |
+| + | Réalisation |  | 175 715 055 | 175 715 055 |  | 167 512 732 | 167 512 732 |
 <!-- /tableau -->
 
 ##### CONTRIBUTION AU PLAN DE RELANCE
@@ -5086,15 +5086,15 @@ TRESORERIE
 
 ##### DEPENSES PAR DESTINATION
 
-<!-- tableau id=p132-t151 pages=132 unite="(en milliers d'euros)" -->
+<!-- tableau id=p132-t151 pages=132 unite="(en milliers d'euros)" lignes="Budget initial|Compte financier *" -->
 DEPENSES PAR DESTINATION
 
-| Destination Budget initial Compte financier * | Personnel | Fonctionnement | Intervention | Investissement | Total |
-| --- | --- | --- | --- | --- | --- |
-| ligne unique | 0 | 0 | 0 | 0 | 0 |
-|  | 0 | 0 | 0 | 0 | 0 |
-| Total | 0 | 0 | 0 | 0 | 0 |
-|  | 0 | 0 | 0 | 0 | 0 |
+| Destination |  | Personnel | Fonctionnement | Intervention | Investissement | Total |
+| --- | --- | --- | --- | --- | --- | --- |
+| ligne unique | Budget initial | 0 | 0 | 0 | 0 | 0 |
+| + | Compte financier * | 0 | 0 | 0 | 0 | 0 |
+| Total | Budget initial | 0 | 0 | 0 | 0 | 0 |
+| + | Compte financier * | 0 | 0 | 0 | 0 | 0 |
 
 * Étape du processus de validation du compte financier non indiquée
 <!-- /tableau -->
@@ -6810,13 +6810,13 @@ TRESORERIE
 
 ##### DEPENSES PAR DESTINATION
 
-<!-- tableau id=p170-t463 pages=170 unite="(en milliers d'euros)" -->
+<!-- tableau id=p170-t463 pages=170 unite="(en milliers d'euros)" lignes="Budget initial|Compte financier *" -->
 DEPENSES PAR DESTINATION
 
-| Destination Budget initial Compte financier * | Personnel | Fonctionnement | Intervention | Investissement | Total |
-| --- | --- | --- | --- | --- | --- |
-| Total | 0 | 0 | 0 | 0 | 0 |
-|  | 0 | 0 | 0 | 0 | 0 |
+| Destination |  | Personnel | Fonctionnement | Intervention | Investissement | Total |
+| --- | --- | --- | --- | --- | --- | --- |
+| Total | Budget initial | 0 | 0 | 0 | 0 | 0 |
+| + | Compte financier * | 0 | 0 | 0 | 0 | 0 |
 
 * Étape du processus de validation du compte financier non indiquée
 <!-- /tableau -->
@@ -10497,13 +10497,13 @@ Par ailleurs, l’établissement a perçu des subventions complémentaires en pr
 
 ##### DEPENSES PAR DESTINATION
 
-<!-- tableau id=p254-t531 pages=254 unite="(en milliers d'euros)" -->
+<!-- tableau id=p254-t531 pages=254 unite="(en milliers d'euros)" lignes="Budget initial|Compte financier *" -->
 DEPENSES PAR DESTINATION
 
-| Destination Budget initial Compte financier * | Personnel | Fonctionnement | Intervention | Investissement | Total |
-| --- | --- | --- | --- | --- | --- |
-| Total | 0 | 0 | 0 | 0 | 0 |
-|  | 0 | 0 | 0 | 0 | 0 |
+| Destination |  | Personnel | Fonctionnement | Intervention | Investissement | Total |
+| --- | --- | --- | --- | --- | --- | --- |
+| Total | Budget initial | 0 | 0 | 0 | 0 | 0 |
+| + | Compte financier * | 0 | 0 | 0 | 0 | 0 |
 
 * Étape du processus de validation du compte financier non indiquée
 <!-- /tableau -->
@@ -14644,13 +14644,13 @@ COMPTE DE RESULTAT
 
 ##### DEPENSES PAR DESTINATION
 
-<!-- tableau id=p357-t151 pages=357 unite="(en milliers d'euros)" -->
+<!-- tableau id=p357-t151 pages=357 unite="(en milliers d'euros)" lignes="Budget initial|Compte financier *" -->
 DEPENSES PAR DESTINATION
 
-| Destination Budget initial Compte financier * | Personnel | Fonctionnement | Intervention | Investissement | Total |
-| --- | --- | --- | --- | --- | --- |
-| Total | 0 | 0 | 0 | 0 | 0 |
-|  | 0 | 0 | 0 | 0 | 0 |
+| Destination |  | Personnel | Fonctionnement | Intervention | Investissement | Total |
+| --- | --- | --- | --- | --- | --- | --- |
+| Total | Budget initial | 0 | 0 | 0 | 0 | 0 |
+| + | Compte financier * | 0 | 0 | 0 | 0 | 0 |
 
 * Étape du processus de validation du compte financier non indiquée
 <!-- /tableau -->
@@ -15951,15 +15951,15 @@ AUTORISATIONS BUDGETAIRES
 
 ##### DEPENSES PAR DESTINATION
 
-<!-- tableau id=p387-t151 pages=387 unite="(en milliers d'euros)" -->
+<!-- tableau id=p387-t151 pages=387 unite="(en milliers d'euros)" lignes="Budget initial|Compte financier *" -->
 DEPENSES PAR DESTINATION
 
-| Destination Budget initial › Compte financier * | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Total des dépenses par destination | 36 085 | 38 061 | 37 867 | 1 116 | 1 116 | 20 613 | 22 737 | 95 875 | 97 805 |
-|  | 34 538 | 38 377 | 38 550 | 1 594 | 1 614 | 22 762 | 19 122 | 97 271 | 93 824 |
-| Total | 36 085 | 38 061 | 37 867 | 1 116 | 1 116 | 20 613 | 22 737 | 95 875 | 97 805 |
-|  | 34 538 | 38 377 | 38 550 | 1 594 | 1 614 | 22 762 | 19 122 | 97 271 | 93 824 |
+| Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Total des dépenses par destination | Budget initial | 36 085 | 38 061 | 37 867 | 1 116 | 1 116 | 20 613 | 22 737 | 95 875 | 97 805 |
+| + | Compte financier * | 34 538 | 38 377 | 38 550 | 1 594 | 1 614 | 22 762 | 19 122 | 97 271 | 93 824 |
+| Total | Budget initial | 36 085 | 38 061 | 37 867 | 1 116 | 1 116 | 20 613 | 22 737 | 95 875 | 97 805 |
+| + | Compte financier * | 34 538 | 38 377 | 38 550 | 1 594 | 1 614 | 22 762 | 19 122 | 97 271 | 93 824 |
 
 * Étape du processus de validation du compte financier non indiquée
 <!-- /tableau -->
@@ -16225,15 +16225,15 @@ AUTORISATIONS BUDGETAIRES
 
 ##### DEPENSES PAR DESTINATION
 
-<!-- tableau id=p392-t424 pages=392 unite="(en milliers d'euros)" -->
+<!-- tableau id=p392-t424 pages=392 unite="(en milliers d'euros)" lignes="Budget initial|Compte financier *" -->
 DEPENSES PAR DESTINATION
 
-| Destination Budget initial › Compte financier * | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Total des dépenses par destination | 6 929 | 8 325 | 8 526 | 0 | 0 | 2 984 | 3 124 | 18 238 | 18 579 |
-|  | 6 446 | 7 791 | 7 642 | 0 | 0 | 2 724 | 2 757 | 16 961 | 16 845 |
-| Total | 6 929 | 8 325 | 8 526 | 0 | 0 | 2 984 | 3 124 | 18 238 | 18 579 |
-|  | 6 446 | 7 791 | 7 642 | 0 | 0 | 2 724 | 2 757 | 16 961 | 16 845 |
+| Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Total des dépenses par destination | Budget initial | 6 929 | 8 325 | 8 526 | 0 | 0 | 2 984 | 3 124 | 18 238 | 18 579 |
+| + | Compte financier * | 6 446 | 7 791 | 7 642 | 0 | 0 | 2 724 | 2 757 | 16 961 | 16 845 |
+| Total | Budget initial | 6 929 | 8 325 | 8 526 | 0 | 0 | 2 984 | 3 124 | 18 238 | 18 579 |
+| + | Compte financier * | 6 446 | 7 791 | 7 642 | 0 | 0 | 2 724 | 2 757 | 16 961 | 16 845 |
 
 * Étape du processus de validation du compte financier non indiquée
 <!-- /tableau -->
@@ -18726,13 +18726,13 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 *
 
 #### ACTION 06 – Action culturelle internationale
 
-<!-- tableau id=p448-t195 pages=448 -->
+<!-- tableau id=p448-t195 pages=448 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 06 – Action culturelle internationale
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 06 – Action culturelle internationale |  | 9 974 895 | 9 974 895 |  | 9 974 895 | 9 974 895 |
-|  |  | 9 016 494 | 9 016 494 |  | 9 031 312 | 9 031 312 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 06 – Action culturelle internationale | Prévision LFI y.c. FdC et AdP |  | 9 974 895 | 9 974 895 |  | 9 974 895 | 9 974 895 |
+| + | Réalisation |  | 9 016 494 | 9 016 494 |  | 9 031 312 | 9 031 312 |
 <!-- /tableau -->
 
 Afin de continuer à déployer la stratégie renouvelée du ministère de la Culture en matière d’action européenne et internationales, les crédits de l’action 6 ont été renforcés d’1,1 M€ pour atteindre un total de 9 M€ en 2024 (hors transferts ALIPH et « Marque France »).
@@ -18800,13 +18800,13 @@ CONTRIBUTION AU PLAN DE RELANCE
 
 #### ACTION 07 – Fonctions de soutien du ministère
 
-<!-- tableau id=p450-t588 pages=450 -->
+<!-- tableau id=p450-t588 pages=450 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 07 – Fonctions de soutien du ministère
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 07 – Fonctions de soutien du ministère | 733 781 426 | 102 425 493 | 836 206 919 | 733 781 426 | 101 499 044 | 835 280 470 |
-|  | 730 395 354 | 94 797 601 | 825 192 955 | 730 395 354 | 93 798 217 | 824 193 572 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 07 – Fonctions de soutien du ministère | Prévision LFI y.c. FdC et AdP | 733 781 426 | 102 425 493 | 836 206 919 | 733 781 426 | 101 499 044 | 835 280 470 |
+| + | Réalisation | 730 395 354 | 94 797 601 | 825 192 955 | 730 395 354 | 93 798 217 | 824 193 572 |
 <!-- /tableau -->
 
 Les dépenses de fonctionnement de l’action 7 sont principalement des crédits centraux car les moyens de fonctionnement des DRAC et des DAC (sauf action sociale, formations métiers liés aux spécificités des services patrimoniaux ou crédits liés aux spécificités des DRAC et DAC) sont gérés sur le programme 354 « Administration territoriale de l’État » depuis 2017 pour les DRAC et la DAC Martinique, et depuis 2020 pour les autres DAC.

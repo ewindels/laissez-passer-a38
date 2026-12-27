@@ -1108,28 +1108,28 @@ Le ratio ACO/DIF du PVe pour les services de l’État (98,5 % en 2025) est sup�
 
 ##### AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p040-t267 pages=40 -->
+<!-- tableau id=p040-t267 pages=40 lignes="LFI 2026|PLF 2027" -->
 AUTORISATIONS D'ENGAGEMENT
 
-| Action / Sous-action LFI 2026 PLF 2027 | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Total | FdC et AdP attendus |
-| --- | --- | --- | --- | --- |
-| 01 – Déploiement du procès-verbal électronique | 25 180 665 | 1 000 000 | 26 180 665 | 0 |
-|  | 25 180 665 | 1 000 000 | 26 180 665 | 0 |
-| Totaux | 25 180 665 | 1 000 000 | 26 180 665 | 0 |
-|  | 25 180 665 | 1 000 000 | 26 180 665 | 0 |
+| Action / Sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Total | FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- |
+| 01 – Déploiement du procès-verbal électronique | LFI 2026 | 25 180 665 | 1 000 000 | 26 180 665 | 0 |
+| + | PLF 2027 | 25 180 665 | 1 000 000 | 26 180 665 | 0 |
+| Totaux | LFI 2026 | 25 180 665 | 1 000 000 | 26 180 665 | 0 |
+| + | PLF 2027 | 25 180 665 | 1 000 000 | 26 180 665 | 0 |
 <!-- /tableau -->
 
 ##### CRÉDITS DE PAIEMENTS
 
-<!-- tableau id=p040-t398 pages=40 -->
+<!-- tableau id=p040-t398 pages=40 lignes="LFI 2026|PLF 2027" -->
 CRÉDITS DE PAIEMENTS
 
-| Action / Sous-action LFI 2026 PLF 2027 | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Total | FdC et AdP attendus |
-| --- | --- | --- | --- | --- |
-| 01 – Déploiement du procès-verbal électronique | 25 180 665 | 1 000 000 | 26 180 665 | 0 |
-|  | 25 180 665 | 1 000 000 | 26 180 665 | 0 |
-| Totaux | 25 180 665 | 1 000 000 | 26 180 665 | 0 |
-|  | 25 180 665 | 1 000 000 | 26 180 665 | 0 |
+| Action / Sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Total | FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- |
+| 01 – Déploiement du procès-verbal électronique | LFI 2026 | 25 180 665 | 1 000 000 | 26 180 665 | 0 |
+| + | PLF 2027 | 25 180 665 | 1 000 000 | 26 180 665 | 0 |
+| Totaux | LFI 2026 | 25 180 665 | 1 000 000 | 26 180 665 | 0 |
+| + | PLF 2027 | 25 180 665 | 1 000 000 | 26 180 665 | 0 |
 <!-- /tableau -->
 
 <!-- p. 41 -->
@@ -1487,28 +1487,28 @@ La mise en place d’une politique efficiente en matière de sécurité routièr
 
 ##### AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p053-t267 pages=53 -->
+<!-- tableau id=p053-t267 pages=53 lignes="LFI 2026|PLF 2027" -->
 AUTORISATIONS D'ENGAGEMENT
 
-| Action / Sous-action LFI 2026 PLF 2027 | Titre 6 Dépenses d’intervention | FdC et AdP attendus |
-| --- | --- | --- |
-| 01 – Contribution à l'équipement des collectivités territoriales pour l'amélioration des transports en commun, de la sécurité et de la circulation routières | 806 735 047 | 0 |
-|  | 836 914 974 | 0 |
-| Totaux | 806 735 047 | 0 |
-|  | 836 914 974 | 0 |
+| Action / Sous-action |  | Titre 6 Dépenses d’intervention | FdC et AdP attendus |
+| --- | --- | --- | --- |
+| 01 – Contribution à l'équipement des collectivités territoriales pour l'amélioration des transports en commun, de la sécurité et de la circulation routières | LFI 2026 | 806 735 047 | 0 |
+| + | PLF 2027 | 836 914 974 | 0 |
+| Totaux | LFI 2026 | 806 735 047 | 0 |
+| + | PLF 2027 | 836 914 974 | 0 |
 <!-- /tableau -->
 
 ##### CRÉDITS DE PAIEMENTS
 
-<!-- tableau id=p053-t398 pages=53 -->
+<!-- tableau id=p053-t398 pages=53 lignes="LFI 2026|PLF 2027" -->
 CRÉDITS DE PAIEMENTS
 
-| Action / Sous-action LFI 2026 PLF 2027 | Titre 6 Dépenses d’intervention | FdC et AdP attendus |
-| --- | --- | --- |
-| 01 – Contribution à l'équipement des collectivités territoriales pour l'amélioration des transports en commun, de la sécurité et de la circulation routières | 806 735 047 | 0 |
-|  | 836 914 974 | 0 |
-| Totaux | 806 735 047 | 0 |
-|  | 836 914 974 | 0 |
+| Action / Sous-action |  | Titre 6 Dépenses d’intervention | FdC et AdP attendus |
+| --- | --- | --- | --- |
+| 01 – Contribution à l'équipement des collectivités territoriales pour l'amélioration des transports en commun, de la sécurité et de la circulation routières | LFI 2026 | 806 735 047 | 0 |
+| + | PLF 2027 | 836 914 974 | 0 |
+| Totaux | LFI 2026 | 806 735 047 | 0 |
+| + | PLF 2027 | 836 914 974 | 0 |
 <!-- /tableau -->
 
 <!-- p. 54 -->
@@ -1666,28 +1666,28 @@ Le programme 755 « Désendettement de l’État » retrace la part du produit d
 
 ##### AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p061-t267 pages=61 -->
+<!-- tableau id=p061-t267 pages=61 lignes="LFI 2026|PLF 2027" -->
 AUTORISATIONS D'ENGAGEMENT
 
-| Action / Sous-action LFI 2026 PLF 2027 | Titre 3 Dépenses de fonctionnement | FdC et AdP attendus |
-| --- | --- | --- |
-| 01 – Désendettement de l'État | 751 444 288 | 0 |
-|  | 778 207 619 | 0 |
-| Totaux | 751 444 288 | 0 |
-|  | 778 207 619 | 0 |
+| Action / Sous-action |  | Titre 3 Dépenses de fonctionnement | FdC et AdP attendus |
+| --- | --- | --- | --- |
+| 01 – Désendettement de l'État | LFI 2026 | 751 444 288 | 0 |
+| + | PLF 2027 | 778 207 619 | 0 |
+| Totaux | LFI 2026 | 751 444 288 | 0 |
+| + | PLF 2027 | 778 207 619 | 0 |
 <!-- /tableau -->
 
 ##### CRÉDITS DE PAIEMENTS
 
-<!-- tableau id=p061-t398 pages=61 -->
+<!-- tableau id=p061-t398 pages=61 lignes="LFI 2026|PLF 2027" -->
 CRÉDITS DE PAIEMENTS
 
-| Action / Sous-action LFI 2026 PLF 2027 | Titre 3 Dépenses de fonctionnement | FdC et AdP attendus |
-| --- | --- | --- |
-| 01 – Désendettement de l'État | 751 444 288 | 0 |
-|  | 778 207 619 | 0 |
-| Totaux | 751 444 288 | 0 |
-|  | 778 207 619 | 0 |
+| Action / Sous-action |  | Titre 3 Dépenses de fonctionnement | FdC et AdP attendus |
+| --- | --- | --- | --- |
+| 01 – Désendettement de l'État | LFI 2026 | 751 444 288 | 0 |
+| + | PLF 2027 | 778 207 619 | 0 |
+| Totaux | LFI 2026 | 751 444 288 | 0 |
+| + | PLF 2027 | 778 207 619 | 0 |
 <!-- /tableau -->
 
 <!-- p. 62 -->

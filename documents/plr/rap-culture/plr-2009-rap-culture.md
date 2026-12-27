@@ -6780,13 +6780,13 @@ Tableau de financement abrégé (en milliers d’euros)
 
 ### DÉPENSES 2009 DE L’OPÉRATEUR PAR DESTINATION
 
-<!-- tableau id=p181-t737 pages=181 unite="(en milliers d’euros)" -->
+<!-- tableau id=p181-t737 pages=181 unite="(en milliers d’euros)" lignes=Prévision|Consommation -->
 Avertissement : Les dépenses 2009 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actif.
 
-| Destination Prévision Consommation | Personnel | Fonctionnement | Intervention | Investissement | Total |
-| --- | --- | --- | --- | --- | --- |
-|  | 51 398 | 34 335 |  | 3 199 | 88 932 |
-|  | 50 267 | 34 772 |  | 3 681 | 88 720 |
+| Destination |  | Personnel | Fonctionnement | Intervention | Investissement | Total |
+| --- | --- | --- | --- | --- | --- | --- |
+|  | Prévision | 51 398 | 34 335 |  | 3 199 | 88 932 |
+| + | Consommation | 50 267 | 34 772 |  | 3 681 | 88 720 |
 <!-- /tableau -->
 
 <!-- p. 182 -->
@@ -9339,13 +9339,13 @@ Les montants inscrits dans la colonne « comptes financiers 2009 » corresponden
 
 ### DÉPENSES 2009 DE L’OPÉRATEUR PAR DESTINATION
 
-<!-- tableau id=p262-t560 pages=262 unite="(en milliers d’euros)" -->
+<!-- tableau id=p262-t560 pages=262 unite="(en milliers d’euros)" lignes=Prévision|Consommation -->
 Avertissement : Les dépenses 2009 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actif.
 
-| Destination Prévision Consommation | Personnel | Fonctionnement | Intervention | Investissement | Total |
-| --- | --- | --- | --- | --- | --- |
-| Transmission des savoirs | 19 496 | 22 345 |  | 4 406 | 46 247 |
-|  | 23 644 | 30 340 |  | 9 408 | 63 392 |
+| Destination |  | Personnel | Fonctionnement | Intervention | Investissement | Total |
+| --- | --- | --- | --- | --- | --- | --- |
+| Transmission des savoirs | Prévision | 19 496 | 22 345 |  | 4 406 | 46 247 |
+| + | Consommation | 23 644 | 30 340 |  | 9 408 | 63 392 |
 <!-- /tableau -->
 
 ### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR

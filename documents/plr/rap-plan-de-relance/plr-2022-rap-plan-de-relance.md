@@ -1060,13 +1060,13 @@ La présentation du montant maximal des CP nécessaires après 2023 pour couvrir
 
 #### ACTION 01 – Rénovation énergétique
 
-<!-- tableau id=p037-t213 pages=37 -->
+<!-- tableau id=p037-t213 pages=37 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 01 – Rénovation énergétique
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 – Rénovation énergétique |  |  | 0 |  | 1 505 800 000 | 1 505 800 000 |
-|  |  | 639 251 228 | 639 251 228 |  | 2 094 917 308 | 2 094 917 308 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Rénovation énergétique | Prévision LFI y.c. FdC et AdP |  |  | 0 |  | 1 505 800 000 | 1 505 800 000 |
+| + | Réalisation |  | 639 251 228 | 639 251 228 |  | 2 094 917 308 | 2 094 917 308 |
 <!-- /tableau -->
 
 L’action rénovation énergétique regroupe les dépenses du plan de relance en faveur de la rénovation énergétique des bâtiments publics de l’État et des collectivités territoriales, des logements sociaux, des logements privés et des locaux des TPE/PME.
@@ -1437,13 +1437,13 @@ Le tableau ci-dessous récapitule les dépenses effectuées au niveau des budget
 
 #### ACTION 03 – Décarbonation de l'industrie
 
-<!-- tableau id=p049-t180 pages=49 -->
+<!-- tableau id=p049-t180 pages=49 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 03 – Décarbonation de l'industrie
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 03 – Décarbonation de l'industrie |  |  | 0 |  | 288 000 000 | 288 000 000 |
-|  |  | 487 623 145 | 487 623 145 |  | 82 689 279 | 82 689 279 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 03 – Décarbonation de l'industrie | Prévision LFI y.c. FdC et AdP |  |  | 0 |  | 288 000 000 | 288 000 000 |
+| + | Réalisation |  | 487 623 145 | 487 623 145 |  | 82 689 279 | 82 689 279 |
 <!-- /tableau -->
 
 Alors que les activités industrielles représentent près de 20 % des émissions de gaz à effet de serre en France, les mesures portées par cette action visent à faire évoluer les modes de production vers un modèle bas carbone compatible avec l’objectif national et européen de neutralité carbone en 2050. Elles doivent permettre de faire de la transition énergétique un levier de performance de l’industrie française à moyen terme par l’investissement, tout en renforçant la sécurité de l’approvisionnement énergétique de la France.
@@ -1543,13 +1543,13 @@ La dynamique est très bonne sur ce volet, en particulier pour les aides aux gro
 
 #### ACTION 05 – Transition agricole
 
-<!-- tableau id=p051-t470 pages=51 -->
+<!-- tableau id=p051-t470 pages=51 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 05 – Transition agricole
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 05 – Transition agricole |  |  | 0 |  | 730 319 812 | 730 319 812 |
-|  |  | 315 609 090 | 315 609 090 |  | 468 246 341 | 468 246 341 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 05 – Transition agricole | Prévision LFI y.c. FdC et AdP |  |  | 0 |  | 730 319 812 | 730 319 812 |
+| + | Réalisation |  | 315 609 090 | 315 609 090 |  | 468 246 341 | 468 246 341 |
 <!-- /tableau -->
 
 L’action Transition agricole du plan de relance vise à accélérer la transformation industrielle, sanitaire et écologique de l’agriculture et de l’alimentation. Elle se décline en trois axes :
@@ -1782,13 +1782,13 @@ Sur ce volet territorialisé de la mesure « alimentation locale et solidaire 
 
 #### ACTION 06 – Mer
 
-<!-- tableau id=p057-t369 pages=57 -->
+<!-- tableau id=p057-t369 pages=57 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 06 – Mer
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 06 – Mer |  |  | 0 |  | 95 150 000 | 95 150 000 |
-|  |  | 63 566 827 | 63 566 827 |  | 85 626 059 | 85 626 059 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 06 – Mer | Prévision LFI y.c. FdC et AdP |  |  | 0 |  | 95 150 000 | 95 150 000 |
+| + | Réalisation |  | 63 566 827 | 63 566 827 |  | 85 626 059 | 85 626 059 |
 <!-- /tableau -->
 
 L’action Mer vise à soutenir le développement de solutions vertueuses dans l’ensemble des dimensions du développement durable en matière de pêche et culture marine ainsi que d’infrastructures et d’équipements portuaires. Les ports, maillon clé de la logistique et de l’offre touristique et des territoires où ils sont implantés, doivent en effet poursuivre et intensifier leur action résolue et ambitieuse en matière d’exemplarité environnementale. Cette action a également vocation à accompagner la modernisation de la flotte de navires des affaires maritimes. Concernant la pêche et l’aquaculture, la vocation première des crédits mobilisés sera d’apporter des financements à des projets permettant de renforcer la performance environnementale et sociale du secteur, tout en renforçant sa résilience économique.
@@ -1845,13 +1845,13 @@ Il a été transféré à France AgriMer (FAM) 42,5 M€ en AE et 16,89 M€ e
 
 #### ACTION 07 – Infrastructures et mobilité vertes
 
-<!-- tableau id=p058-t633 pages=58 -->
+<!-- tableau id=p058-t633 pages=58 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 07 – Infrastructures et mobilité vertes
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 07 – Infrastructures et mobilité vertes |  | 139 000 000 | 139 000 000 |  | 1 363 845 000 | 1 363 845 000 |
-|  |  | 1 013 310 865 | 1 013 310 865 |  | 1 162 470 667 | 1 162 470 667 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 07 – Infrastructures et mobilité vertes | Prévision LFI y.c. FdC et AdP |  | 139 000 000 | 139 000 000 |  | 1 363 845 000 | 1 363 845 000 |
+| + | Réalisation |  | 1 013 310 865 | 1 013 310 865 |  | 1 162 470 667 | 1 162 470 667 |
 <!-- /tableau -->
 
 L’action Infrastructures et mobilités vertes finance des solutions de mobilité plus respectueuses de l’environnement ; elle s’inscrit dans la logique des propositions portées par la Convention Citoyenne pour le Climat. En cohérence avec les objectifs définis par la loi d’orientation des mobilités (LOM), l’action concerne à la fois les transports individuels et les transports collectifs, afin d’avoir un impact positif pour le plus grand nombre d’utilisateurs. Les mesures portées par cette action permettront de diminuer l’empreinte carbone et environnementale des transports et de développer la part modale des modes de transports non routiers (ferroviaire et vélo notamment) tout en répondant aux problématiques d’accessibilité et de desserte des territoires.
@@ -1960,13 +1960,13 @@ En 2021 et 2022, 128 dossiers ont été financés pour 50 M€ de crédits cons
 
 #### ACTION 08 – Énergies et technologies vertes
 
-<!-- tableau id=p061-t161 pages=61 -->
+<!-- tableau id=p061-t161 pages=61 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 08 – Énergies et technologies vertes
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 08 – Énergies et technologies vertes |  |  | 0 |  | 1 008 294 779 | 1 008 294 779 |
-|  |  | 17 430 000 | 17 430 000 |  | 380 300 459 | 380 300 459 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 08 – Énergies et technologies vertes | Prévision LFI y.c. FdC et AdP |  |  | 0 |  | 1 008 294 779 | 1 008 294 779 |
+| + | Réalisation |  | 17 430 000 | 17 430 000 |  | 380 300 459 | 380 300 459 |
 <!-- /tableau -->
 
 L’action Énergie et technologies vertes vise à positionner la France à la pointe des technologies de production d’hydrogène renouvelable, à soutenir les innovations au service de la transition écologique, à renforcer la compétitivité des entreprises dans la filière nucléaire tout en développant des solutions innovantes pour la gestion des déchets radioactifs et à aider les secteurs aéronautique et automobile.
@@ -2042,13 +2042,13 @@ Sur le volet aéronautique, 41,9 M€ de CP ont été consommés en 2022 au tit
 
 #### ACTION 09 – Dotation régionale d'investissement
 
-<!-- tableau id=p063-t333 pages=63 -->
+<!-- tableau id=p063-t333 pages=63 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 09 – Dotation régionale d'investissement
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 09 – Dotation régionale d'investissement |  |  | 0 |  | 47 450 000 | 47 450 000 |
-|  |  | 29 652 625 | 29 652 625 |  | 152 746 420 | 152 746 420 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 09 – Dotation régionale d'investissement | Prévision LFI y.c. FdC et AdP |  |  | 0 |  | 47 450 000 | 47 450 000 |
+| + | Réalisation |  | 29 652 625 | 29 652 625 |  | 152 746 420 | 152 746 420 |
 <!-- /tableau -->
 
 La loi de finances pour 2022 a ouvert 30 M€ en autorisations d’engagement (AE) et 57,45 M€ en crédits de paiement (CP) au titre de l’action 09 « Dotation régionale d’investissement » (DRI).
@@ -2880,13 +2880,13 @@ La présentation du montant maximal des CP nécessaires après 2023 pour couvrir
 
 #### ACTION 01 – Financement des entreprises
 
-<!-- tableau id=p085-t213 pages=85 -->
+<!-- tableau id=p085-t213 pages=85 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 01 – Financement des entreprises
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 – Financement des entreprises |  |  | 0 |  | 147 000 000 | 147 000 000 |
-|  |  | 125 008 575 | 125 008 575 |  | 185 290 383 | 185 290 383 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Financement des entreprises | Prévision LFI y.c. FdC et AdP |  |  | 0 |  | 147 000 000 | 147 000 000 |
+| + | Réalisation |  | 125 008 575 | 125 008 575 |  | 185 290 383 | 185 290 383 |
 <!-- /tableau -->
 
 Dans le cadre du Plan de relance, le soutien en fonds propres et quasi-fonds propres des entreprises s’est traduit en
@@ -2998,13 +2998,13 @@ En 2022, le dispositif a bénéficié à plus de 1 300 personnels de R&D impliq
 
 #### ACTION 03 – Plan de soutien à l'export
 
-<!-- tableau id=p088-t161 pages=88 -->
+<!-- tableau id=p088-t161 pages=88 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 03 – Plan de soutien à l'export
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 03 – Plan de soutien à l'export |  |  | 0 |  | 14 800 000 | 14 800 000 |
-|  |  | -39 132 | -39 132 |  | 11 211 793 | 11 211 793 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 03 – Plan de soutien à l'export | Prévision LFI y.c. FdC et AdP |  |  | 0 |  | 14 800 000 | 14 800 000 |
+| + | Réalisation |  | -39 132 | -39 132 |  | 11 211 793 | 11 211 793 |
 <!-- /tableau -->
 
 ##### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -3481,13 +3481,13 @@ Ce dispositif vise également à allouer des crédits aux collectivités territo
 
 #### ACTION 05 – Culture
 
-<!-- tableau id=p100-t175 pages=100 -->
+<!-- tableau id=p100-t175 pages=100 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 05 – Culture
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 05 – Culture |  |  | 0 |  | 463 400 000 | 463 400 000 |
-|  |  | 334 869 939 | 334 869 939 |  | 436 038 312 | 436 038 312 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 05 – Culture | Prévision LFI y.c. FdC et AdP |  |  | 0 |  | 463 400 000 | 463 400 000 |
+| + | Réalisation |  | 334 869 939 | 334 869 939 |  | 436 038 312 | 436 038 312 |
 <!-- /tableau -->
 
 ##### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -3587,13 +3587,13 @@ Le dispositif « Rénovation du réseau des écoles d’architecture et de cré
 
 #### ACTION 06 – Commandes militaires
 
-<!-- tableau id=p103-t178 pages=103 -->
+<!-- tableau id=p103-t178 pages=103 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 06 – Commandes militaires
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 06 – Commandes militaires |  |  | 0 |  | 41 600 000 | 41 600 000 |
-|  |  | 2 669 958 | 2 669 958 |  | 106 344 740 | 106 344 740 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 06 – Commandes militaires | Prévision LFI y.c. FdC et AdP |  |  | 0 |  | 41 600 000 | 41 600 000 |
+| + | Réalisation |  | 2 669 958 | 2 669 958 |  | 106 344 740 | 106 344 740 |
 <!-- /tableau -->
 
 ##### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -4565,13 +4565,13 @@ La présentation du montant maximal des CP nécessaires après 2023 pour couvrir
 
 #### ACTION 01 – Sauvegarde de l'emploi
 
-<!-- tableau id=p129-t213 pages=129 -->
+<!-- tableau id=p129-t213 pages=129 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 01 – Sauvegarde de l'emploi
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 – Sauvegarde de l'emploi |  |  | 0 |  | 45 445 700 | 45 445 700 |
-|  |  | 311 495 849 | 311 495 849 |  | 311 495 849 | 311 495 849 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Sauvegarde de l'emploi | Prévision LFI y.c. FdC et AdP |  |  | 0 |  | 45 445 700 | 45 445 700 |
+| + | Réalisation |  | 311 495 849 | 311 495 849 |  | 311 495 849 | 311 495 849 |
 <!-- /tableau -->
 
 ##### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -4612,13 +4612,13 @@ Le recours à l’APLD a nettement reflué en 2022 par rapport à 2021 (-61 %, 
 
 #### ACTION 02 – Jeunes
 
-<!-- tableau id=p130-t512 pages=130 -->
+<!-- tableau id=p130-t512 pages=130 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 02 – Jeunes
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 02 – Jeunes | 45 255 988 | 357 120 201 | 402 376 189 | 45 255 988 | 3 208 920 361 | 3 254 176 349 |
-|  |  | 2 281 597 429 | 2 281 597 429 |  | 3 703 975 859 | 3 703 975 859 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 02 – Jeunes | Prévision LFI y.c. FdC et AdP | 45 255 988 | 357 120 201 | 402 376 189 | 45 255 988 | 3 208 920 361 | 3 254 176 349 |
+| + | Réalisation |  | 2 281 597 429 | 2 281 597 429 |  | 3 703 975 859 | 3 703 975 859 |
 <!-- /tableau -->
 
 ##### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -4809,13 +4809,13 @@ Les conventions déterminent les modalités de versement de ces montants sous la
 
 #### ACTION 03 – Handicap
 
-<!-- tableau id=p136-t339 pages=136 -->
+<!-- tableau id=p136-t339 pages=136 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 03 – Handicap
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 03 – Handicap |  |  | 0 |  | 13 246 563 | 13 246 563 |
-|  |  | 22 558 700 | 22 558 700 |  | 43 183 926 | 43 183 926 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 03 – Handicap | Prévision LFI y.c. FdC et AdP |  |  | 0 |  | 13 246 563 | 13 246 563 |
+| + | Réalisation |  | 22 558 700 | 22 558 700 |  | 43 183 926 | 43 183 926 |
 <!-- /tableau -->
 
 ##### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -4895,13 +4895,13 @@ Les crédits concernés ont fait l’objet de 2 vagues d’arrêtés de versemen
 
 #### ACTION 04 – Formation professionnelle
 
-<!-- tableau id=p138-t559 pages=138 -->
+<!-- tableau id=p138-t559 pages=138 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 04 – Formation professionnelle
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 04 – Formation professionnelle |  | 411 634 016 | 411 634 016 |  | 567 890 272 | 567 890 272 |
-|  |  |  | 0 |  | 33 223 630 | 33 223 630 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 04 – Formation professionnelle | Prévision LFI y.c. FdC et AdP |  | 411 634 016 | 411 634 016 |  | 567 890 272 | 567 890 272 |
+| + | Réalisation |  |  | 0 |  | 33 223 630 | 33 223 630 |
 <!-- /tableau -->
 
 ##### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -4941,13 +4941,13 @@ En nomenclature, cette dépense constitue un transfert aux entreprises.
 
 #### ACTION 05 – Recherche
 
-<!-- tableau id=p139-t561 pages=139 -->
+<!-- tableau id=p139-t561 pages=139 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 05 – Recherche
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 05 – Recherche |  |  | 0 |  | 142 000 000 | 142 000 000 |
-|  |  | 142 000 000 | 142 000 000 |  | 142 000 000 | 142 000 000 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 05 – Recherche | Prévision LFI y.c. FdC et AdP |  |  | 0 |  | 142 000 000 | 142 000 000 |
+| + | Réalisation |  | 142 000 000 | 142 000 000 |  | 142 000 000 | 142 000 000 |
 <!-- /tableau -->
 
 ##### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -4973,24 +4973,24 @@ Avec la relance, les moyens de l’ANR ont été renforcés et les résultats on
 
 #### ACTION 06 – Coopération sanitaire
 
-<!-- tableau id=p140-t307 pages=140 -->
+<!-- tableau id=p140-t307 pages=140 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 06 – Coopération sanitaire
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 06 – Coopération sanitaire |  |  | 0 |  |  | 0 |
-|  |  |  | 0 |  |  | 0 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 06 – Coopération sanitaire | Prévision LFI y.c. FdC et AdP |  |  | 0 |  |  | 0 |
+| + | Réalisation |  |  | 0 |  |  | 0 |
 <!-- /tableau -->
 
 #### ACTION 07 – Cohésion territoriale
 
-<!-- tableau id=p140-t480 pages=140 -->
+<!-- tableau id=p140-t480 pages=140 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 07 – Cohésion territoriale
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 07 – Cohésion territoriale |  | 11 000 000 | 11 000 000 |  | 438 400 000 | 438 400 000 |
-|  |  | 192 231 889 | 192 231 889 |  | 365 926 935 | 365 926 935 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 07 – Cohésion territoriale | Prévision LFI y.c. FdC et AdP |  | 11 000 000 | 11 000 000 |  | 438 400 000 | 438 400 000 |
+| + | Réalisation |  | 192 231 889 | 192 231 889 |  | 365 926 935 | 365 926 935 |
 <!-- /tableau -->
 
 ##### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -5053,13 +5053,13 @@ Lancé en 2022, le soutien aux manufactures de proximité vise à subventionner 
 
 #### ACTION 08 – Soutien aux personnes précaires
 
-<!-- tableau id=p142-t178 pages=142 -->
+<!-- tableau id=p142-t178 pages=142 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 08 – Soutien aux personnes précaires
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 08 – Soutien aux personnes précaires |  |  | 0 |  | 85 197 381 | 85 197 381 |
-|  |  | 415 143 | 415 143 |  | 37 070 601 | 37 070 601 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 08 – Soutien aux personnes précaires | Prévision LFI y.c. FdC et AdP |  |  | 0 |  | 85 197 381 | 85 197 381 |
+| + | Réalisation |  | 415 143 | 415 143 |  | 37 070 601 | 37 070 601 |
 <!-- /tableau -->
 
 ##### ÉLÉMENTS DE LA DÉPENSE PAR NATURE

@@ -1353,28 +1353,28 @@ En tenant compte désormais des recettes disponibles résultant de l’abondeme
 
 ##### AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p043-t263 pages=43 -->
+<!-- tableau id=p043-t263 pages=43 lignes="LFI 2022|PLF 2023" -->
 AUTORISATIONS D'ENGAGEMENT
 
-| Action / Sous-action LFI 2022 PLF 2023 | Titre 7 Dépenses d’opérations financières | FdC et AdP attendus |
-| --- | --- | --- |
-| 01 – Désendettement de l'État ou d'établissements publics de l'État | 1 885 050 000 | 0 |
-|  | 6 586 486 312 | 0 |
-| Totaux | 1 885 050 000 | 0 |
-|  | 6 586 486 312 | 0 |
+| Action / Sous-action |  | Titre 7 Dépenses d’opérations financières | FdC et AdP attendus |
+| --- | --- | --- | --- |
+| 01 – Désendettement de l'État ou d'établissements publics de l'État | LFI 2022 | 1 885 050 000 | 0 |
+| + | PLF 2023 | 6 586 486 312 | 0 |
+| Totaux | LFI 2022 | 1 885 050 000 | 0 |
+| + | PLF 2023 | 6 586 486 312 | 0 |
 <!-- /tableau -->
 
 ##### CRÉDITS DE PAIEMENTS
 
-<!-- tableau id=p043-t398 pages=43 -->
+<!-- tableau id=p043-t398 pages=43 lignes="LFI 2022|PLF 2023" -->
 CRÉDITS DE PAIEMENTS
 
-| Action / Sous-action LFI 2022 PLF 2023 | Titre 7 Dépenses d’opérations financières | FdC et AdP attendus |
-| --- | --- | --- |
-| 01 – Désendettement de l'État ou d'établissements publics de l'État | 1 885 050 000 | 0 |
-|  | 6 586 486 312 | 0 |
-| Totaux | 1 885 050 000 | 0 |
-|  | 6 586 486 312 | 0 |
+| Action / Sous-action |  | Titre 7 Dépenses d’opérations financières | FdC et AdP attendus |
+| --- | --- | --- | --- |
+| 01 – Désendettement de l'État ou d'établissements publics de l'État | LFI 2022 | 1 885 050 000 | 0 |
+| + | PLF 2023 | 6 586 486 312 | 0 |
+| Totaux | LFI 2022 | 1 885 050 000 | 0 |
+| + | PLF 2023 | 6 586 486 312 | 0 |
 <!-- /tableau -->
 
 <!-- p. 44 -->

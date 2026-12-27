@@ -311,34 +311,32 @@ OBJECTIF 1 Améliorer l’efficacité et l’attractivité des services nationau
 
 ### 2011 / AUTORISATIONS D’ENGAGEMENT
 
-<!-- tableau id=p018-t254 pages=18 -->
+<!-- tableau id=p018-t254 pages=18 lignes="Prévision LFI 2011|Consommation 2011" -->
 2011 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI 2011 Consommation 2011 |  | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP prévus en LFI |
-| --- | --- | --- | --- |
-| 01 | Contribution à l’exploitation des | 127 500 000 | 127 500 000 |
-|  | services nationaux de transport conventionnés (nouveau) | 100 000 000 |  |
-| Total des AE prévues en LFI |  | 127 500 000 | 127 500 000 |
-| Ouvertures par voie de FDC et ADP |  |  |  |
-| Ouvertures / annulations (hors FDC et ADP) |  |  |  |
-| Total des AE ouvertes |  | 127 500 000 |  |
-| Total des AE consommées |  | 100 000 000 |  |
+| Numéro et intitulé de l’action / sous-action |  |  | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP prévus en LFI |
+| --- | --- | --- | --- | --- |
+| 01 | Contribution à l’exploitation des services nationaux de transport conventionnés (nouveau) | Prévision LFI 2011 | 127 500 000 | 127 500 000 |
+| + |  | Consommation 2011 | 100 000 000 |  |
+| Total des AE prévues en LFI |  |  | 127 500 000 | 127 500 000 |
+| Ouvertures par voie de FDC et ADP Ouvertures / annulations (hors FDC et ADP) |  |  |  |  |
+| Total des AE ouvertes |  |  | 127 500 000 |  |
+| Total des AE consommées |  |  | 100 000 000 |  |
 <!-- /tableau -->
 
 ### 2011 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p018-t445 pages=18 -->
+<!-- tableau id=p018-t445 pages=18 lignes="Prévision LFI 2011|Consommation 2011" -->
 2011 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI 2011 Consommation 2011 |  | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP prévus en LFI |
-| --- | --- | --- | --- |
-| 01 | Contribution à l’exploitation des | 127 500 000 | 127 500 000 |
-|  | services nationaux de transport conventionnés (nouveau) | 100 000 000 |  |
-| Total des CP prévus en LFI |  | 127 500 000 | 127 500 000 |
-| Ouvertures par voie de FDC et ADP |  |  |  |
-| Ouvertures / annulations (hors FDC et ADP) |  |  |  |
-| Total des CP ouverts |  | 127 500 000 |  |
-| Total des CP consommés |  | 100 000 000 |  |
+| Numéro et intitulé de l’action / sous-action |  |  | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP prévus en LFI |
+| --- | --- | --- | --- | --- |
+| 01 | Contribution à l’exploitation des services nationaux de transport conventionnés (nouveau) | Prévision LFI 2011 | 127 500 000 | 127 500 000 |
+| + |  | Consommation 2011 | 100 000 000 |  |
+| Total des CP prévus en LFI |  |  | 127 500 000 | 127 500 000 |
+| Ouvertures par voie de FDC et ADP Ouvertures / annulations (hors FDC et ADP) |  |  |  |  |
+| Total des CP ouverts |  |  | 127 500 000 |  |
+| Total des CP consommés |  |  | 100 000 000 |  |
 <!-- /tableau -->
 
 <!-- p. 19 -->
@@ -510,18 +508,18 @@ Dans le cadre de la convention est également suivie la régularité des trains 
 
 ### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-<!-- tableau id=p025-t221 pages=25 -->
+<!-- tableau id=p025-t221 pages=25 lignes="Prévision LFI|Consommation" -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI Consommation |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Contribution à l’exploitation des |  | 127 500 000 | 127 500 000 |  | 127 500 000 | 127 500 000 |
-|  | services nationaux de transport conventionnés (nouveau) |  | 100 000 000 | 100 000 000 |  | 100 000 000 | 100 000 000 |
-| Total des crédits prévus en LFI |  |  | 127 500 000 | 127 500 000 |  | 127 500 000 | 127 500 000 |
-| Ouvertures / annulations y.c. FDC et ADP |  |  |  |  |  |  |  |
-| Total des crédits ouverts |  |  | 127 500 000 | 127 500 000 |  | 127 500 000 | 127 500 000 |
-| Total des crédits consommés |  |  | 100 000 000 | 100 000 000 |  | 100 000 000 | 100 000 000 |
-| Crédits consommés - crédits ouverts |  |  | -27 500 000 | -27 500 000 |  | -27 500 000 | -27 500 000 |
+| Numéro et intitulé de l’action / sous-action |  |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 | Contribution à l’exploitation des services nationaux de transport conventionnés (nouveau) | Prévision LFI |  | 127 500 000 | 127 500 000 |  | 127 500 000 | 127 500 000 |
+| + |  | Consommation |  | 100 000 000 | 100 000 000 |  | 100 000 000 | 100 000 000 |
+| Total des crédits prévus en LFI |  |  |  | 127 500 000 | 127 500 000 |  | 127 500 000 | 127 500 000 |
+| Ouvertures / annulations y.c. FDC et ADP |  |  |  |  |  |  |  |  |
+| Total des crédits ouverts |  |  |  | 127 500 000 | 127 500 000 |  | 127 500 000 | 127 500 000 |
+| Total des crédits consommés |  |  |  | 100 000 000 | 100 000 000 |  | 100 000 000 | 100 000 000 |
+| Crédits consommés - crédits ouverts |  |  |  | -27 500 000 | -27 500 000 |  | -27 500 000 | -27 500 000 |
 <!-- /tableau -->
 
 (*) hors FDC et ADP pour les montants de la LFI
@@ -746,34 +744,32 @@ Seuls les automoteurs ont une moyenne d’âge de l’ordre d’une dizaine d’
 
 ### 2011 / AUTORISATIONS D’ENGAGEMENT
 
-<!-- tableau id=p031-t254 pages=31 -->
+<!-- tableau id=p031-t254 pages=31 lignes="Prévision LFI 2011|Consommation 2011" -->
 2011 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI 2011 Consommation 2011 |  | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP prévus en LFI |
-| --- | --- | --- | --- |
-| 01 | Contribution au matériel roulant | 82 500 000 | 82 500 000 |
-|  | des services nationaux de transport conventionnés (nouveau) | 75 000 000 |  |
-| Total des AE prévues en LFI |  | 82 500 000 | 82 500 000 |
-| Ouvertures par voie de FDC et ADP |  |  |  |
-| Ouvertures / annulations (hors FDC et ADP) |  |  |  |
-| Total des AE ouvertes |  | 82 500 000 |  |
-| Total des AE consommées |  | 75 000 000 |  |
+| Numéro et intitulé de l’action / sous-action |  |  | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP prévus en LFI |
+| --- | --- | --- | --- | --- |
+| 01 | Contribution au matériel roulant des services nationaux de transport conventionnés (nouveau) | Prévision LFI 2011 | 82 500 000 | 82 500 000 |
+| + |  | Consommation 2011 | 75 000 000 |  |
+| Total des AE prévues en LFI |  |  | 82 500 000 | 82 500 000 |
+| Ouvertures par voie de FDC et ADP Ouvertures / annulations (hors FDC et ADP) |  |  |  |  |
+| Total des AE ouvertes |  |  | 82 500 000 |  |
+| Total des AE consommées |  |  | 75 000 000 |  |
 <!-- /tableau -->
 
 ### 2011 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p031-t445 pages=31 -->
+<!-- tableau id=p031-t445 pages=31 lignes="Prévision LFI 2011|Consommation 2011" -->
 2011 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI 2011 Consommation 2011 |  | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP prévus en LFI |
-| --- | --- | --- | --- |
-| 01 | Contribution au matériel roulant | 82 500 000 | 82 500 000 |
-|  | des services nationaux de transport conventionnés (nouveau) | 75 000 000 |  |
-| Total des CP prévus en LFI |  | 82 500 000 | 82 500 000 |
-| Ouvertures par voie de FDC et ADP |  |  |  |
-| Ouvertures / annulations (hors FDC et ADP) |  |  |  |
-| Total des CP ouverts |  | 82 500 000 |  |
-| Total des CP consommés |  | 75 000 000 |  |
+| Numéro et intitulé de l’action / sous-action |  |  | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP prévus en LFI |
+| --- | --- | --- | --- | --- |
+| 01 | Contribution au matériel roulant des services nationaux de transport conventionnés (nouveau) | Prévision LFI 2011 | 82 500 000 | 82 500 000 |
+| + |  | Consommation 2011 | 75 000 000 |  |
+| Total des CP prévus en LFI |  |  | 82 500 000 | 82 500 000 |
+| Ouvertures par voie de FDC et ADP Ouvertures / annulations (hors FDC et ADP) |  |  |  |  |
+| Total des CP ouverts |  |  | 82 500 000 |  |
+| Total des CP consommés |  |  | 75 000 000 |  |
 <!-- /tableau -->
 
 <!-- p. 32 -->
@@ -896,19 +892,18 @@ Le projet annuel de performances qui sera établi pour le projet de loi de finan
 
 ### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-<!-- tableau id=p037-t221 pages=37 -->
+<!-- tableau id=p037-t221 pages=37 lignes="Prévision LFI|Consommation" -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI Consommation |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Contribution au matériel roulant |  | 82 500 000 | 82 500 000 |  | 82 500 000 | 82 500 000 |
-|  | des services nationaux de transport conventionnés |  | 75 000 000 | 75 000 000 |  | 75 000 000 | 75 000 000 |
-|  | (nouveau) |  |  |  |  |  |  |
-| Total des crédits prévus en LFI |  |  | 82 500 000 | 82 500 000 |  | 82 500 000 | 82 500 000 |
-| Ouvertures / annulations y.c. FDC et ADP |  |  |  |  |  |  |  |
-| Total des crédits ouverts |  |  | 82 500 000 | 82 500 000 |  | 82 500 000 | 82 500 000 |
-| Total des crédits consommés |  |  | 75 000 000 | 75 000 000 |  | 75 000 000 | 75 000 000 |
-| Crédits consommés - crédits ouverts |  |  | -7 500 000 | -7 500 000 |  | -7 500 000 | -7 500 000 |
+| Numéro et intitulé de l’action / sous-action |  |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 | Contribution au matériel roulant des services nationaux de transport conventionnés (nouveau) | Prévision LFI |  | 82 500 000 | 82 500 000 |  | 82 500 000 | 82 500 000 |
+| + |  | Consommation |  | 75 000 000 | 75 000 000 |  | 75 000 000 | 75 000 000 |
+| Total des crédits prévus en LFI |  |  |  | 82 500 000 | 82 500 000 |  | 82 500 000 | 82 500 000 |
+| Ouvertures / annulations y.c. FDC et ADP |  |  |  |  |  |  |  |  |
+| Total des crédits ouverts |  |  |  | 82 500 000 | 82 500 000 |  | 82 500 000 | 82 500 000 |
+| Total des crédits consommés |  |  |  | 75 000 000 | 75 000 000 |  | 75 000 000 | 75 000 000 |
+| Crédits consommés - crédits ouverts |  |  |  | -7 500 000 | -7 500 000 |  | -7 500 000 | -7 500 000 |
 <!-- /tableau -->
 
 (*) hors FDC et ADP pour les montants de la LFI

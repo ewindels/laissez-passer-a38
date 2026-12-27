@@ -5085,17 +5085,17 @@ La colonne «  compte financier » est basée sur un arrêté provisoire des com
 
 #### DÉPENSES 2009 DE L’OPÉRATEUR PAR DESTINATION
 
-<!-- tableau id=p135-t494 pages=135 unite="(en milliers d’euros)" -->
+<!-- tableau id=p135-t494 pages=135 unite="(en milliers d’euros)" lignes=Prévision|Consommation -->
 Avertissement : Les dépenses 2009 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actif.
 
-| Destination › Prévision › Consommation | Personnel | Fonctionnement | Intervention | Investissement | Total |
-| --- | --- | --- | --- | --- | --- |
-| programme 185 | 2 440 | 1 310 |  | 650 | 4 400 |
-|  | 2 846 | 1 109 |  | 655 | 4 610 |
-| programme 209 | 9 760 | 5 239 |  | 2 602 | 17 601 |
-|  | 11 038 | 4 299 |  | 2 541 | 17 878 |
-| Total des crédits prévus | 12 200 | 6 549 |  | 3 252 | 22 001 |
-| Total des crédits consommés | 13 884 | 5 408 |  | 3 196 | 22 488 |
+| Destination |  | Personnel | Fonctionnement | Intervention | Investissement | Total |
+| --- | --- | --- | --- | --- | --- | --- |
+| programme 185 | Prévision | 2 440 | 1 310 |  | 650 | 4 400 |
+| + | Consommation | 2 846 | 1 109 |  | 655 | 4 610 |
+| programme 209 | Prévision | 9 760 | 5 239 |  | 2 602 | 17 601 |
+| + | Consommation | 11 038 | 4 299 |  | 2 541 | 17 878 |
+| Total des crédits prévus |  | 12 200 | 6 549 |  | 3 252 | 22 001 |
+| Total des crédits consommés |  | 13 884 | 5 408 |  | 3 196 | 22 488 |
 <!-- /tableau -->
 
 Cette répartition tient compte uniquement des charges décaissables, donc hors compte 68 (981 K€ en prévisionnel et 1369 K€ en réalisé). La clé de ventilation par programme des dépenses est de 80 % pour le programme 209 et 20 % pour le programme 185 (sur la base de la répartition des fonds gérés par programme).
@@ -5181,13 +5181,13 @@ Les données des colonnes Budget prévisionnel 2009 font référence à la déci
 
 #### DÉPENSES 2009 DE L’OPÉRATEUR PAR DESTINATION
 
-<!-- tableau id=p137-t383 pages=137 unite="(en milliers d’euros)" -->
+<!-- tableau id=p137-t383 pages=137 unite="(en milliers d’euros)" lignes=Prévision|Consommation -->
 Avertissement : Les dépenses 2009 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actif.
 
-| Destination Prévision Consommation | Personnel | Fonctionnement | Intervention | Investissement | Total |
-| --- | --- | --- | --- | --- | --- |
-| Programmes 209 et 124 | 1 782 | 740 | 8 693 | 82 | 11 297 |
-|  | 1 494 | 706 | 6 806 | 35 | 9 041 |
+| Destination |  | Personnel | Fonctionnement | Intervention | Investissement | Total |
+| --- | --- | --- | --- | --- | --- | --- |
+| Programmes 209 et 124 | Prévision | 1 782 | 740 | 8 693 | 82 | 11 297 |
+| + | Consommation | 1 494 | 706 | 6 806 | 35 | 9 041 |
 <!-- /tableau -->
 
 La répartition a été faite en tenant compte uniquement des charges décaissables, hors compte 68 (60 K€ en prévision 2009 ; 66 K€ en exécution).

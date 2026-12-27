@@ -870,13 +870,13 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 *
 
 #### ACTION 11 – Etudes
 
-<!-- tableau id=p029-t213 pages=29 -->
+<!-- tableau id=p029-t213 pages=29 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 11 – Etudes
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 11 – Etudes |  |  | 0 |  | 48 641 466 | 48 641 466 |
-|  |  | 34 219 937 | 34 219 937 |  | 14 697 519 | 14 697 519 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 11 – Etudes | Prévision LFI y.c. FdC et AdP |  |  | 0 |  | 48 641 466 | 48 641 466 |
+| + | Réalisation |  | 34 219 937 | 34 219 937 |  | 14 697 519 | 14 697 519 |
 <!-- /tableau -->
 
 Les engagements et paiements constatés en études pour 2021 concernent principalement les opérations des cités de Toulouse, d'Orléans, de Mulhouse et de Strasbourg.
@@ -939,13 +939,13 @@ Le programme 348 étant un programme d'investissement, les dépenses de fonction
 
 #### ACTION 13 – Acquisitions, construction
 
-<!-- tableau id=p030-t702 pages=30 -->
+<!-- tableau id=p030-t702 pages=30 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 13 – Acquisitions, construction
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 13 – Acquisitions, construction |  |  | 0 |  | 112 009 700 | 112 009 700 |
-|  |  | 228 633 148 | 228 633 148 |  | 34 727 398 | 34 727 398 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 13 – Acquisitions, construction | Prévision LFI y.c. FdC et AdP |  |  | 0 |  | 112 009 700 | 112 009 700 |
+| + | Réalisation |  | 228 633 148 | 228 633 148 |  | 34 727 398 | 34 727 398 |
 <!-- /tableau -->
 
 <!-- p. 31 -->
@@ -1724,34 +1724,34 @@ En 2021, les porteurs de projet ont indiqué dans le bilan demandé à l’issue
 
 ##### 2021 / AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p058-t263 pages=58 -->
+<!-- tableau id=p058-t263 pages=58 lignes="Prévision LFI 2021|Consommation 2021" -->
 2021 / AUTORISATIONS D'ENGAGEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2021 Consommation 2021 | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Total | Total y.c. FdC et AdP prévus en LFI |
-| --- | --- | --- | --- | --- |
-| 01 – Accompagnement interministériel Ressources humaines | 33 000 000 | 6 336 471 | 39 336 471 | 39 336 471 |
-|  |  |  | 0 |  |
-| Total des AE prévues en LFI | 33 000 000 | 6 336 471 | 39 336 471 | 39 336 471 |
-| Ouvertures / annulations par FdC et AdP |  |  |  |  |
-| Ouvertures / annulations hors FdC et AdP | -27 873 812 | -9 251 414 | -37 125 226 |  |
-| Total des AE ouvertes | 5 126 188 | -2 914 943 | 2 211 245 |  |
-| Total des AE consommées | 0 | 0 | 0 |  |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Total | Total y.c. FdC et AdP prévus en LFI |
+| --- | --- | --- | --- | --- | --- |
+| 01 – Accompagnement interministériel Ressources humaines | Prévision LFI 2021 | 33 000 000 | 6 336 471 | 39 336 471 | 39 336 471 |
+| + | Consommation 2021 |  |  | 0 |  |
+| Total des AE prévues en LFI |  | 33 000 000 | 6 336 471 | 39 336 471 | 39 336 471 |
+| Ouvertures / annulations par FdC et AdP |  |  |  |  |  |
+| Ouvertures / annulations hors FdC et AdP |  | -27 873 812 | -9 251 414 | -37 125 226 |  |
+| Total des AE ouvertes |  | 5 126 188 | -2 914 943 | 2 211 245 |  |
+| Total des AE consommées |  | 0 | 0 | 0 |  |
 <!-- /tableau -->
 
 ##### 2021 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p058-t451 pages=58 -->
+<!-- tableau id=p058-t451 pages=58 lignes="Prévision LFI 2021|Consommation 2021" -->
 2021 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2021 Consommation 2021 | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Total | Total y.c. FdC et AdP prévus en LFI |
-| --- | --- | --- | --- | --- |
-| 01 – Accompagnement interministériel Ressources humaines | 33 000 000 | 8 336 471 | 41 336 471 | 41 336 471 |
-|  |  |  | 0 |  |
-| Total des CP prévus en LFI | 33 000 000 | 8 336 471 | 41 336 471 | 41 336 471 |
-| Ouvertures / annulations par FdC et AdP |  |  |  |  |
-| Ouvertures / annulations hors FdC et AdP | -27 873 812 | -11 251 414 | -39 125 226 |  |
-| Total des CP ouverts | 5 126 188 | -2 914 943 | 2 211 245 |  |
-| Total des CP consommés | 0 | 0 | 0 |  |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Total | Total y.c. FdC et AdP prévus en LFI |
+| --- | --- | --- | --- | --- | --- |
+| 01 – Accompagnement interministériel Ressources humaines | Prévision LFI 2021 | 33 000 000 | 8 336 471 | 41 336 471 | 41 336 471 |
+| + | Consommation 2021 |  |  | 0 |  |
+| Total des CP prévus en LFI |  | 33 000 000 | 8 336 471 | 41 336 471 | 41 336 471 |
+| Ouvertures / annulations par FdC et AdP |  |  |  |  |  |
+| Ouvertures / annulations hors FdC et AdP |  | -27 873 812 | -11 251 414 | -39 125 226 |  |
+| Total des CP ouverts |  | 5 126 188 | -2 914 943 | 2 211 245 |  |
+| Total des CP consommés |  | 0 | 0 | 0 |  |
 <!-- /tableau -->
 
 <!-- p. 59 -->
@@ -1761,28 +1761,28 @@ En 2021, les porteurs de projet ont indiqué dans le bilan demandé à l’issue
 
 ##### 2020 / AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p059-t189 pages=59 -->
+<!-- tableau id=p059-t189 pages=59 lignes="Prévision LFI 2020|Consommation 2020" -->
 2020 / AUTORISATIONS D'ENGAGEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2020 Consommation 2020 | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
-| --- | --- | --- | --- | --- |
-| 01 – Accompagnement interministériel Ressources humaines | 40 000 000 | 10 000 000 | 50 000 000 | 50 000 000 |
-|  |  |  |  | 0 |
-| Total des AE prévues en LFI 40 000 000 10 000 000 |  |  | 50 000 000 | 50 000 000 |
-| Total des AE consommées 0 0 |  |  |  | 0 |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
+| --- | --- | --- | --- | --- | --- |
+| 01 – Accompagnement interministériel Ressources humaines | Prévision LFI 2020 | 40 000 000 | 10 000 000 | 50 000 000 | 50 000 000 |
+| + | Consommation 2020 |  |  |  | 0 |
+| Total des AE prévues en LFI 40 000 000 10 000 000 |  |  |  | 50 000 000 | 50 000 000 |
+| Total des AE consommées 0 0 |  |  |  |  | 0 |
 <!-- /tableau -->
 
 ##### 2020 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p059-t336 pages=59 -->
+<!-- tableau id=p059-t336 pages=59 lignes="Prévision LFI 2020|Consommation 2020" -->
 2020 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2020 Consommation 2020 | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
-| --- | --- | --- | --- | --- |
-| 01 – Accompagnement interministériel Ressources humaines | 40 000 000 | 10 000 000 | 50 000 000 | 50 000 000 |
-|  |  |  |  | 0 |
-| Total des CP prévus en LFI 40 000 000 10 000 000 |  |  | 50 000 000 | 50 000 000 |
-| Total des CP consommés 0 0 |  |  |  | 0 |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
+| --- | --- | --- | --- | --- | --- |
+| 01 – Accompagnement interministériel Ressources humaines | Prévision LFI 2020 | 40 000 000 | 10 000 000 | 50 000 000 | 50 000 000 |
+| + | Consommation 2020 |  |  |  | 0 |
+| Total des CP prévus en LFI 40 000 000 10 000 000 |  |  |  | 50 000 000 | 50 000 000 |
+| Total des CP consommés 0 0 |  |  |  |  | 0 |
 <!-- /tableau -->
 
 ##### PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -2559,30 +2559,30 @@ Par ailleurs, 20 intrapreneurs ont reçu en 2021 une certification permettant de
 
 ##### 2020 / AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p079-t189 pages=79 -->
+<!-- tableau id=p079-t189 pages=79 lignes="Prévision LFI 2020|Consommation 2020" -->
 2020 / AUTORISATIONS D'ENGAGEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2020 Consommation 2020 | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
-| --- | --- | --- | --- | --- |
-| 01 – Fonds pour l'accélération du financement des start-up d'État 1 500 000 7 700 000 55 248 9 594 947 |  |  | 9 200 000 | 13 200 000 9 650 196 |
-| 02 – Soutien au recrutement de profils rares dédiés à l'innovation numérique |  |  | 0 | 0 |
-|  |  |  |  | 0 |
-| Total des AE prévues en LFI 1 500 000 7 700 000 |  |  | 9 200 000 | 13 200 000 |
-| Total des AE consommées 55 248 9 594 947 |  |  |  | 9 650 196 |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
+| --- | --- | --- | --- | --- | --- |
+| 01 – Fonds pour l'accélération du financement des start-up d'État 1 500 000 7 700 000 55 248 9 594 947 |  |  |  | 9 200 000 | 13 200 000 9 650 196 |
+| 02 – Soutien au recrutement de profils rares dédiés à l'innovation numérique | Prévision LFI 2020 |  |  | 0 | 0 |
+| + | Consommation 2020 |  |  |  | 0 |
+| Total des AE prévues en LFI 1 500 000 7 700 000 |  |  |  | 9 200 000 | 13 200 000 |
+| Total des AE consommées 55 248 9 594 947 |  |  |  |  | 9 650 196 |
 <!-- /tableau -->
 
 ##### 2020 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p079-t358 pages=79 -->
+<!-- tableau id=p079-t358 pages=79 lignes="Prévision LFI 2020|Consommation 2020" -->
 2020 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2020 Consommation 2020 | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
-| --- | --- | --- | --- | --- |
-| 01 – Fonds pour l'accélération du financement des start-up d'État 1 500 000 9 700 000 55 248 6 163 506 |  |  | 11 200 000 | 15 200 000 6 218 754 |
-| 02 – Soutien au recrutement de profils rares dédiés à l'innovation numérique |  |  | 0 | 0 |
-|  |  |  |  | 0 |
-| Total des CP prévus en LFI 1 500 000 9 700 000 |  |  | 11 200 000 | 15 200 000 |
-| Total des CP consommés 55 248 6 163 506 |  |  |  | 6 218 754 |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
+| --- | --- | --- | --- | --- | --- |
+| 01 – Fonds pour l'accélération du financement des start-up d'État 1 500 000 9 700 000 55 248 6 163 506 |  |  |  | 11 200 000 | 15 200 000 6 218 754 |
+| 02 – Soutien au recrutement de profils rares dédiés à l'innovation numérique | Prévision LFI 2020 |  |  | 0 | 0 |
+| + | Consommation 2020 |  |  |  | 0 |
+| Total des CP prévus en LFI 1 500 000 9 700 000 |  |  |  | 11 200 000 | 15 200 000 |
+| Total des CP consommés 55 248 6 163 506 |  |  |  |  | 6 218 754 |
 <!-- /tableau -->
 
 ##### PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -3766,13 +3766,13 @@ Les engagements non couverts par des paiements au 31 décembre 2021 sont évalu�
 
 #### ACTION 01 – Formation des fonctionnaires
 
-<!-- tableau id=p111-t213 pages=111 -->
+<!-- tableau id=p111-t213 pages=111 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 01 – Formation des fonctionnaires
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 – Formation des fonctionnaires | 290 000 | 89 532 164 | 89 822 164 | 290 000 | 86 751 164 | 87 041 164 |
-|  | 87 974 | 90 015 269 | 90 103 244 | 87 974 | 85 970 584 | 86 058 558 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Formation des fonctionnaires | Prévision LFI y.c. FdC et AdP | 290 000 | 89 532 164 | 89 822 164 | 290 000 | 86 751 164 | 87 041 164 |
+| + | Réalisation | 87 974 | 90 015 269 | 90 103 244 | 87 974 | 85 970 584 | 86 058 558 |
 <!-- /tableau -->
 
 La direction générale de l’administration et de la fonction publique (DGAFP) pilote les politiques de formation au sein de la fonction publique à travers l’élaboration d’un schéma directeur de la formation professionnelle tout au long de la vie des agents de l’État. Elaboré en lien avec les ministères, ce schéma directeur est un document cadre qui fixe, pour trois ans, les axes stratégiques et actions prioritaires pour les domaines communs à l’ensemble des ministères. L’actuel schéma directeur couvre la période 2021-2023 dont l’une des orientations majeures est de développer les mutualisations, au niveau national (administrations centrales, services déconcentrés, établissements publics et écoles de service public) afin de structurer l’offre de formation dans les domaines transverses, garantir sa qualité, son accessibilité et sa pertinence. Au-delà de l’impact en termes de politique RH de l’amplification de la professionnalisation des filières professionnelles transverses, la mutualisation représente un gain global pour le budget de l’État. Aujourd’hui, 21 dispositifs sont identifiés dont 6 sont déjà notifiés (5 marchés interministériels de formation et une convention pilotée par la DGAFP pour la formation des agents en matière de ressources humaines), 6 sont en cours d’élaboration et 9 sont programmés à partir de 2022.
@@ -3891,13 +3891,13 @@ Enfin, 0,09 M€ ont été consacrés aux subventions à divers organismes dont
 
 #### ACTION 02 – Action sociale interministérielle
 
-<!-- tableau id=p114-t367 pages=114 -->
+<!-- tableau id=p114-t367 pages=114 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 02 – Action sociale interministérielle
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 02 – Action sociale interministérielle |  | 139 681 456 | 139 681 456 |  | 133 341 456 | 133 341 456 |
-|  |  | 129 146 433 | 129 146 433 |  | 123 762 077 | 123 762 077 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 02 – Action sociale interministérielle | Prévision LFI y.c. FdC et AdP |  | 139 681 456 | 139 681 456 |  | 133 341 456 | 133 341 456 |
+| + | Réalisation |  | 129 146 433 | 129 146 433 |  | 123 762 077 | 123 762 077 |
 <!-- /tableau -->
 
 L’action sociale interministérielle finance des prestations visant à améliorer, directement ou indirectement, les conditions de travail et de vie des agents de l’État et de leurs familles. Elle s’intègre dans la politique de gestion des ressources humaines de l’État employeur.

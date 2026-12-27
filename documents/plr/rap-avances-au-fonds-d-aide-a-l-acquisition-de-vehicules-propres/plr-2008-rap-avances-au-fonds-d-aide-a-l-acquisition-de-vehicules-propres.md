@@ -302,34 +302,32 @@ Mode de calcul : Pour les années 2006 et 2007, le ratio correspond à la part d
 
 ### 2008 / AUTORISATIONS D’ENGAGEMENT
 
-<!-- tableau id=p018-t254 pages=18 -->
+<!-- tableau id=p018-t254 pages=18 lignes="Prévision LFI 2008|Consommation 2008" -->
 2008 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI 2008 Consommation 2008 |  | Titre 7 Dépenses d’opérations financières | Total y.c. FDC et ADP |
-| --- | --- | --- | --- |
-| 01 | Avances au titre du paiement de | 455 700 000 | 455 700 000 |
-|  | l’aide à l’acquisition de véhicules propres (nouveau) | 455 700 000 |  |
-| Total des AE prévues en LFI |  | 455 700 000 | 455 700 000 |
-| Ouvertures par voie de FDC et ADP |  |  |  |
-| Ouvertures / annulations (hors FDC et ADP) |  |  |  |
-| Total des AE ouvertes |  | 455 700 000 |  |
-| Total des AE consommées |  | 455 700 000 |  |
+| Numéro et intitulé de l’action / sous-action |  |  | Titre 7 Dépenses d’opérations financières | Total y.c. FDC et ADP |
+| --- | --- | --- | --- | --- |
+| 01 | Avances au titre du paiement de l’aide à l’acquisition de véhicules propres (nouveau) | Prévision LFI 2008 | 455 700 000 | 455 700 000 |
+| + |  | Consommation 2008 | 455 700 000 |  |
+| Total des AE prévues en LFI |  |  | 455 700 000 | 455 700 000 |
+| Ouvertures par voie de FDC et ADP Ouvertures / annulations (hors FDC et ADP) |  |  |  |  |
+| Total des AE ouvertes |  |  | 455 700 000 |  |
+| Total des AE consommées |  |  | 455 700 000 |  |
 <!-- /tableau -->
 
 ### 2008 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p018-t445 pages=18 -->
+<!-- tableau id=p018-t445 pages=18 lignes="Prévision LFI 2008|Consommation 2008" -->
 2008 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI 2008 Consommation 2008 |  | Titre 7 Dépenses d’opérations financières | Total y.c. FDC et ADP |
-| --- | --- | --- | --- |
-| 01 | Avances au titre du paiement de | 455 700 000 | 455 700 000 |
-|  | l’aide à l’acquisition de véhicules propres (nouveau) | 428 190 815 |  |
-| Total des CP prévus en LFI |  | 455 700 000 | 455 700 000 |
-| Ouvertures par voie de FDC et ADP |  |  |  |
-| Ouvertures / annulations (hors FDC et ADP) |  |  |  |
-| Total des CP ouverts |  | 455 700 000 |  |
-| Total des CP consommés |  | 428 190 815 |  |
+| Numéro et intitulé de l’action / sous-action |  |  | Titre 7 Dépenses d’opérations financières | Total y.c. FDC et ADP |
+| --- | --- | --- | --- | --- |
+| 01 | Avances au titre du paiement de l’aide à l’acquisition de véhicules propres (nouveau) | Prévision LFI 2008 | 455 700 000 | 455 700 000 |
+| + |  | Consommation 2008 | 428 190 815 |  |
+| Total des CP prévus en LFI |  |  | 455 700 000 | 455 700 000 |
+| Ouvertures par voie de FDC et ADP Ouvertures / annulations (hors FDC et ADP) |  |  |  |  |
+| Total des CP ouverts |  |  | 455 700 000 |  |
+| Total des CP consommés |  |  | 428 190 815 |  |
 <!-- /tableau -->
 
 <!-- p. 19 -->
@@ -400,18 +398,18 @@ ACTION n° 01 : Avances au titre du paiement de l’aide à l’acquisition de v
 
 ### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-<!-- tableau id=p022-t221 pages=22 -->
+<!-- tableau id=p022-t221 pages=22 lignes="Prévision LFI|Consommation" -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI Consommation |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Avances au titre du paiement de |  | 455 700 000 | 455 700 000 |  | 455 700 000 | 455 700 000 |
-|  | l’aide à l’acquisition de véhicules propres (nouveau) |  | 455 700 000 | 455 700 000 |  | 428 190 815 | 428 190 815 |
-| Total des crédits prévus en LFI |  |  | 455 700 000 | 455 700 000 |  | 455 700 000 | 455 700 000 |
-| Ouvertures / annulations y.c. FDC et ADP |  |  |  |  |  |  |  |
-| Total des crédits ouverts |  |  | 455 700 000 | 455 700 000 |  | 455 700 000 | 455 700 000 |
-| Total des crédits consommés |  |  | 455 700 000 | 455 700 000 |  | 428 190 815 | 428 190 815 |
-| Crédits consommés - crédits ouverts |  |  | 0 | 0 |  | -27 509 185 | -27 509 185 |
+| Numéro et intitulé de l’action / sous-action |  |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 | Avances au titre du paiement de l’aide à l’acquisition de véhicules propres (nouveau) | Prévision LFI |  | 455 700 000 | 455 700 000 |  | 455 700 000 | 455 700 000 |
+| + |  | Consommation |  | 455 700 000 | 455 700 000 |  | 428 190 815 | 428 190 815 |
+| Total des crédits prévus en LFI |  |  |  | 455 700 000 | 455 700 000 |  | 455 700 000 | 455 700 000 |
+| Ouvertures / annulations y.c. FDC et ADP |  |  |  |  |  |  |  |  |
+| Total des crédits ouverts |  |  |  | 455 700 000 | 455 700 000 |  | 455 700 000 | 455 700 000 |
+| Total des crédits consommés |  |  |  | 455 700 000 | 455 700 000 |  | 428 190 815 | 428 190 815 |
+| Crédits consommés - crédits ouverts |  |  |  | 0 | 0 |  | -27 509 185 | -27 509 185 |
 <!-- /tableau -->
 
 (*) hors FDC et ADP pour les montants de la LFI
@@ -559,40 +557,32 @@ INDICATEUR 1.1 : Nombre de véhicules bénéficiaires du super-bonus (du point d
 
 ### 2008 / AUTORISATIONS D’ENGAGEMENT
 
-<!-- tableau id=p030-t254 pages=30 -->
+<!-- tableau id=p030-t254 pages=30 lignes="Prévision LFI 2008|Consommation 2008" -->
 2008 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | + | Titre 7 › Dépenses d’opérations financières | Total y.c. FDC et ADP |
-| --- | --- | --- | --- |
-| Prévision LFI 2008 |  |  |  |
-| Consommation 2008 |  |  |  |
-| 01 | Avances au titre du paiement de la | 27 300 000 | 27 300 000 |
-|  | majoration de l’aide à l’acquisition de véhicules propres en cas de destruction simultanée d’un véhicule de plus de quinze ans | 27 300 000 |  |
-|  | (nouveau) |  |  |
-| Total des AE prévues en LFI |  | 27 300 000 | 27 300 000 |
-| Ouvertures par voie de FDC et ADP |  |  |  |
-| Ouvertures / annulations (hors FDC et ADP) |  |  |  |
-| Total des AE ouvertes |  | 27 300 000 |  |
-| Total des AE consommées |  | 27 300 000 |  |
+| Numéro et intitulé de l’action / sous-action | + |  | Titre 7 › Dépenses d’opérations financières | Total y.c. FDC et ADP |
+| --- | --- | --- | --- | --- |
+| 01 | Avances au titre du paiement de la majoration de l’aide à l’acquisition de véhicules propres en cas de destruction simultanée d’un véhicule de plus de quinze ans (nouveau) | Prévision LFI 2008 | 27 300 000 | 27 300 000 |
+| + |  | Consommation 2008 | 27 300 000 |  |
+| Total des AE prévues en LFI |  |  | 27 300 000 | 27 300 000 |
+| Ouvertures par voie de FDC et ADP Ouvertures / annulations (hors FDC et ADP) |  |  |  |  |
+| Total des AE ouvertes |  |  | 27 300 000 |  |
+| Total des AE consommées |  |  | 27 300 000 |  |
 <!-- /tableau -->
 
 ### 2008 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p030-t469 pages=30 -->
+<!-- tableau id=p030-t469 pages=30 lignes="Prévision LFI 2008|Consommation 2008" -->
 2008 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | + | Titre 7 › Dépenses d’opérations financières | Total y.c. FDC et ADP |
-| --- | --- | --- | --- |
-| Prévision LFI 2008 |  |  |  |
-| Consommation 2008 |  |  |  |
-| 01 | Avances au titre du paiement de la | 27 300 000 | 27 300 000 |
-|  | majoration de l’aide à l’acquisition de véhicules propres en cas de destruction simultanée d’un véhicule de plus de quinze ans | 11 182 054 |  |
-|  | (nouveau) |  |  |
-| Total des CP prévus en LFI |  | 27 300 000 | 27 300 000 |
-| Ouvertures par voie de FDC et ADP |  |  |  |
-| Ouvertures / annulations (hors FDC et ADP) |  |  |  |
-| Total des CP ouverts |  | 27 300 000 |  |
-| Total des CP consommés |  | 11 182 054 |  |
+| Numéro et intitulé de l’action / sous-action | + |  | Titre 7 › Dépenses d’opérations financières | Total y.c. FDC et ADP |
+| --- | --- | --- | --- | --- |
+| 01 | Avances au titre du paiement de la majoration de l’aide à l’acquisition de véhicules propres en cas de destruction simultanée d’un véhicule de plus de quinze ans (nouveau) | Prévision LFI 2008 | 27 300 000 | 27 300 000 |
+| + |  | Consommation 2008 | 11 182 054 |  |
+| Total des CP prévus en LFI |  |  | 27 300 000 | 27 300 000 |
+| Ouvertures par voie de FDC et ADP Ouvertures / annulations (hors FDC et ADP) |  |  |  |  |
+| Total des CP ouverts |  |  | 27 300 000 |  |
+| Total des CP consommés |  |  | 11 182 054 |  |
 <!-- /tableau -->
 
 <!-- p. 31 -->
@@ -663,18 +653,18 @@ ACTION n° 01 : Avances au titre du paiement de la majoration de l’aide à l�
 
 ### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-<!-- tableau id=p034-t221 pages=34 -->
+<!-- tableau id=p034-t221 pages=34 lignes="Prévision LFI|Consommation" -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI Consommation |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Avances au titre du paiement de |  | 27 300 000 | 27 300 000 |  | 27 300 000 | 27 300 000 |
-|  | la majoration de l’aide à l’acquisition de véhicules propres en cas de destruction simultanée d’un véhicule de plus de quinze ans (nouveau) |  | 27 300 000 | 27 300 000 |  | 11 182 054 | 11 182 054 |
-| Total des crédits prévus en LFI |  |  | 27 300 000 | 27 300 000 |  | 27 300 000 | 27 300 000 |
-| Ouvertures / annulations y.c. FDC et ADP |  |  |  |  |  |  |  |
-| Total des crédits ouverts |  |  | 27 300 000 | 27 300 000 |  | 27 300 000 | 27 300 000 |
-| Total des crédits consommés |  |  | 27 300 000 | 27 300 000 |  | 11 182 054 | 11 182 054 |
-| Crédits consommés - crédits ouverts |  |  | 0 | 0 |  | -16 117 946 | -16 117 946 |
+| Numéro et intitulé de l’action / sous-action |  |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 | Avances au titre du paiement de la majoration de l’aide à l’acquisition de véhicules propres en cas de destruction simultanée d’un véhicule de plus de quinze ans (nouveau) | Prévision LFI |  | 27 300 000 | 27 300 000 |  | 27 300 000 | 27 300 000 |
+| + |  | Consommation |  | 27 300 000 | 27 300 000 |  | 11 182 054 | 11 182 054 |
+| Total des crédits prévus en LFI |  |  |  | 27 300 000 | 27 300 000 |  | 27 300 000 | 27 300 000 |
+| Ouvertures / annulations y.c. FDC et ADP |  |  |  |  |  |  |  |  |
+| Total des crédits ouverts |  |  |  | 27 300 000 | 27 300 000 |  | 27 300 000 | 27 300 000 |
+| Total des crédits consommés |  |  |  | 27 300 000 | 27 300 000 |  | 11 182 054 | 11 182 054 |
+| Crédits consommés - crédits ouverts |  |  |  | 0 | 0 |  | -16 117 946 | -16 117 946 |
 <!-- /tableau -->
 
 (*) hors FDC et ADP pour les montants de la LFI

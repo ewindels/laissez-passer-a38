@@ -130,15 +130,15 @@ c) les dépenses relatives aux enquêtes de satisfaction sur la qualité de serv
 
 ### ÉQUILIBRE DU COMPTE
 
-<!-- tableau id=p009-t243 pages=9 -->
-| Programme Prévision LFI Exécution | Recettes | Autorisations d’engagement | Crédits de paiement | Solde |
-| --- | --- | --- | --- | --- |
-| Exploitation des services nationaux de transport conventionnés |  | 217 000 000 | 217 000 000 |  |
-|  |  | 505 995 | 19 418 869 |  |
-| Matériel roulant des services nationaux de transport conventionnés |  | 118 000 000 | 118 000 000 |  |
-| Total | 335 000 000 | 335 000 000 | 335 000 000 | 0 |
-|  | 84 047 031 | 505 995 | 19 418 869 | \+64 628 162 |
-| Solde cumulé du compte depuis sa création |  |  |  | \+89 931 380 |
+<!-- tableau id=p009-t243 pages=9 lignes="Prévision LFI|Exécution" -->
+| Programme |  | Recettes | Autorisations d’engagement | Crédits de paiement | Solde |
+| --- | --- | --- | --- | --- | --- |
+| Exploitation des services nationaux de transport conventionnés | Prévision LFI |  | 217 000 000 | 217 000 000 |  |
+| + | Exécution |  | 505 995 | 19 418 869 |  |
+| Matériel roulant des services nationaux de transport conventionnés |  |  | 118 000 000 | 118 000 000 |  |
+| Total | Prévision LFI | 335 000 000 | 335 000 000 | 335 000 000 | 0 |
+| + | Exécution | 84 047 031 | 505 995 | 19 418 869 | \+64 628 162 |
+| Solde cumulé du compte depuis sa création |  |  |  |  | \+89 931 380 |
 <!-- /tableau -->
 
 (+ : excédent ;   - : charge)

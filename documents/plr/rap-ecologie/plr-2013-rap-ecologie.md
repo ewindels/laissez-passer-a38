@@ -3333,13 +3333,13 @@ Tableau de financement abrégé (en milliers d’euros)
 
 Avertissement
 
-<!-- tableau id=p089-t563 pages=89 unite="(en milliers d’euros)" -->
+<!-- tableau id=p089-t563 pages=89 unite="(en milliers d’euros)" lignes=Prévision|Consommation -->
 Les dépenses 2013 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
 
-| Destination Prévision Consommation | Personnel | Fonctionnement | Intervention | Investissement | Total |
-| --- | --- | --- | --- | --- | --- |
-| EPSF | 9 870 | 5 194 | 0 | 330 | 15 394 |
-|  | 8 207 | 3 773 | 0 | 94 | 12 074 |
+| Destination |  | Personnel | Fonctionnement | Intervention | Investissement | Total |
+| --- | --- | --- | --- | --- | --- | --- |
+| EPSF | Prévision | 9 870 | 5 194 | 0 | 330 | 15 394 |
+| + | Consommation | 8 207 | 3 773 | 0 | 94 | 12 074 |
 <!-- /tableau -->
 
 Concernant la prévision des dépenses de fonctionnement, l’écart entre le montant mentionné ci-dessus (5 194 K€) et le montant indiqué dans le PAP 2014 (5 070 K€) provient d’une erreur matérielle lors de la rédaction du PAP 2014.

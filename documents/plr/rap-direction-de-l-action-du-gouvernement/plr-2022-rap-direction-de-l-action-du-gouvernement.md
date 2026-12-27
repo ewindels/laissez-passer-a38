@@ -2862,13 +2862,13 @@ Les dépenses d’intervention du SGAE correspondent à une subvention de 0,63 
 
 #### ACTION 10 – Soutien
 
-<!-- tableau id=p072-t387 pages=72 -->
+<!-- tableau id=p072-t387 pages=72 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 10 – Soutien
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 10 – Soutien | 47 671 556 | 56 953 837 | 104 625 393 | 47 671 556 | 81 888 227 | 129 559 783 |
-|  | 46 054 363 | 57 397 313 | 103 451 677 | 46 054 363 | 85 351 753 | 131 406 116 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 10 – Soutien | Prévision LFI y.c. FdC et AdP | 47 671 556 | 56 953 837 | 104 625 393 | 47 671 556 | 81 888 227 | 129 559 783 |
+| + | Réalisation | 46 054 363 | 57 397 313 | 103 451 677 | 46 054 363 | 85 351 753 | 131 406 116 |
 <!-- /tableau -->
 
 La direction des services administratifs et financiers de la Première ministre (DSAF) exerce les missions d’administration générale destinées à fournir les moyens de leur fonctionnement à la Première ministre et aux membres du Gouvernement placés auprès d’elle, à leurs cabinets, aux services de la  Première ministre et aux autorités qui lui sont budgétairement rattachées, sous réserve de leurs attributions.
@@ -3046,13 +3046,13 @@ Trois fonds de concours ont porté des dépenses en 2022 :
 
 #### ACTION 11 – Stratégie et prospective
 
-<!-- tableau id=p076-t438 pages=76 -->
+<!-- tableau id=p076-t438 pages=76 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 11 – Stratégie et prospective
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 11 – Stratégie et prospective | 13 986 094 | 9 274 044 | 23 260 138 | 13 986 094 | 9 274 044 | 23 260 138 |
-|  | 12 927 609 | 6 522 901 | 19 450 510 | 12 927 609 | 6 649 160 | 19 576 769 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 11 – Stratégie et prospective | Prévision LFI y.c. FdC et AdP | 13 986 094 | 9 274 044 | 23 260 138 | 13 986 094 | 9 274 044 | 23 260 138 |
+| + | Réalisation | 12 927 609 | 6 522 901 | 19 450 510 | 12 927 609 | 6 649 160 | 19 576 769 |
 <!-- /tableau -->
 
 L’action 11 porte les crédits de France Stratégie, nom d’usage du Commissariat général à la stratégie et à la prospective (CGSP), organisme de d’étude, de prospective et de concertation placé auprès de la Première ministre créé par le décret n° 2013-333 du 22 avril 2013. France Stratégie est à la fois un outil de concertation au service du débat social et citoyen et un outil de pilotage stratégique au service de l’exécutif. France Stratégie est également chargé de coordonner un réseau de sept organismes : le Conseil d’analyse économique (CAE), le Conseil d’orientation des retraites (COR), le Conseil d’orientation pour l’emploi (COE), le Haut Conseil de la famille, de l’enfance et de l’âge (HCFEA), le Haut Conseil pour l’avenir de l’assurance maladie (HCAAM), le Haut Conseil du financement de la protection sociale (HCFiPS) et le Centre d’études prospectives et d’informations internationales (CEPII). Les huit organismes du réseau qu’anime France Stratégie font partie du périmètre budgétaire de l’action  11 « Stratégie et prospective ».
@@ -3154,13 +3154,13 @@ La majeure partie des crédits de fonds de concours hors titre 2 a été engagé
 
 #### ACTION 13 – Ordre de la Légion d'honneur
 
-<!-- tableau id=p078-t666 pages=78 -->
+<!-- tableau id=p078-t666 pages=78 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 13 – Ordre de la Légion d'honneur
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 13 – Ordre de la Légion d'honneur |  | 27 949 089 | 27 949 089 |  | 27 949 089 | 27 949 089 |
-|  |  | 28 463 257 | 28 463 257 |  | 28 463 257 | 28 463 257 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 13 – Ordre de la Légion d'honneur | Prévision LFI y.c. FdC et AdP |  | 27 949 089 | 27 949 089 |  | 27 949 089 | 27 949 089 |
+| + | Réalisation |  | 28 463 257 | 28 463 257 |  | 28 463 257 | 28 463 257 |
 <!-- /tableau -->
 
 L’action de la Grande chancellerie de la Légion d’honneur est détaillée dans la partie « Opérateurs » du présent projet annuel de performance.
@@ -6225,13 +6225,13 @@ Les principaux postes de dépenses en crédits de paiement sont le loyer et les 
 
 #### ACTION 06 – Autres autorités indépendantes
 
-<!-- tableau id=p150-t648 pages=150 -->
+<!-- tableau id=p150-t648 pages=150 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 06 – Autres autorités indépendantes
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 06 – Autres autorités indépendantes | 2 811 010 | 1 146 887 | 3 957 897 | 2 811 010 | 1 146 887 | 3 957 897 |
-|  | 2 742 028 | 1 241 823 | 3 983 851 | 2 742 028 | 1 232 906 | 3 974 934 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 06 – Autres autorités indépendantes | Prévision LFI y.c. FdC et AdP | 2 811 010 | 1 146 887 | 3 957 897 | 2 811 010 | 1 146 887 | 3 957 897 |
+| + | Réalisation | 2 742 028 | 1 241 823 | 3 983 851 | 2 742 028 | 1 232 906 | 3 974 934 |
 <!-- /tableau -->
 
 L’action 06 porte les moyens de trois autorités indépendantes : la Commission d’accès aux documents administratifs, le Comité consultatif national d’éthique pour les sciences de la vie et de la santé et la Commission nationale consultative des droits de l’Homme.
@@ -6315,13 +6315,13 @@ Comme indiqué précédemment, la Commission nationale consultative des droits d
 
 #### ACTION 09 – Défenseur des droits
 
-<!-- tableau id=p152-t698 pages=152 -->
+<!-- tableau id=p152-t698 pages=152 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 09 – Défenseur des droits
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 09 – Défenseur des droits | 17 546 239 | 6 856 295 | 24 402 534 | 17 546 239 | 6 856 295 | 24 402 534 |
-|  | 17 878 601 | 6 460 269 | 24 338 870 | 17 878 601 | 6 365 771 | 24 244 372 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 09 – Défenseur des droits | Prévision LFI y.c. FdC et AdP | 17 546 239 | 6 856 295 | 24 402 534 | 17 546 239 | 6 856 295 | 24 402 534 |
+| + | Réalisation | 17 878 601 | 6 460 269 | 24 338 870 | 17 878 601 | 6 365 771 | 24 244 372 |
 <!-- /tableau -->
 
 <!-- p. 153 -->

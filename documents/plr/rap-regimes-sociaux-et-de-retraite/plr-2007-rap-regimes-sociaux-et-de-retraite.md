@@ -786,38 +786,38 @@ dans le délai de deux mois.
 
 ### 2007 / AUTORISATIONS D’ENGAGEMENT
 
-<!-- tableau id=p032-t254 pages=32 -->
+<!-- tableau id=p032-t254 pages=32 lignes="Prévision LFI 2007|Consommation 2007" -->
 2007 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI 2007 Consommation 2007 | + | Titre 3 Dépenses de fonctionnement | Total y.c. FDC et ADP |
-| --- | --- | --- | --- |
-| 01 | Pensions de retraite des marins | 710 900 000 | 710 900 000 |
-|  |  | 652 670 000 |  |
-| 02 | Prévoyance des marins | 0 | 0 |
-| 03 | Action sanitaire et sociale des marins | 7 700 000 | 7 700 000 |
-| Totaux des AE prévues en LFI |  | 718 600 000 | 718 600 000 |
-| Ouvertures par voie de FDC et ADP |  |  |  |
-| Ouvertures / annulations (hors FDC et ADP) |  | -65 930 000 |  |
-| Totaux des AE ouvertes |  | 652 670 000 |  |
-| Totaux des AE consommées |  | 652 670 000 |  |
+| Numéro et intitulé de l’action / sous-action | + |  | Titre 3 Dépenses de fonctionnement | Total y.c. FDC et ADP |
+| --- | --- | --- | --- | --- |
+| 01 | Pensions de retraite des marins | Prévision LFI 2007 | 710 900 000 | 710 900 000 |
+| + |  | Consommation 2007 | 652 670 000 |  |
+| 02 | Prévoyance des marins |  | 0 | 0 |
+| 03 | Action sanitaire et sociale des marins |  | 7 700 000 | 7 700 000 |
+| Totaux des AE prévues en LFI |  |  | 718 600 000 | 718 600 000 |
+| Ouvertures par voie de FDC et ADP |  |  |  |  |
+| Ouvertures / annulations (hors FDC et ADP) |  |  | -65 930 000 |  |
+| Totaux des AE ouvertes |  |  | 652 670 000 |  |
+| Totaux des AE consommées |  |  | 652 670 000 |  |
 <!-- /tableau -->
 
 ### 2007 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p032-t479 pages=32 -->
+<!-- tableau id=p032-t479 pages=32 lignes="Prévision LFI 2007|Consommation 2007" -->
 2007 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI 2007 Consommation 2007 | + | Titre 3 Dépenses de fonctionnement | Total y.c. FDC et ADP |
-| --- | --- | --- | --- |
-| 01 | Pensions de retraite des marins | 710 900 000 | 710 900 000 |
-|  |  | 652 670 000 |  |
-| 02 | Prévoyance des marins | 0 | 0 |
-| 03 | Action sanitaire et sociale des marins | 7 700 000 | 7 700 000 |
-| Totaux des CP prévus en LFI |  | 718 600 000 | 718 600 000 |
-| Ouvertures par voie de FDC et ADP |  |  |  |
-| Ouvertures / annulations (hors FDC et ADP) |  | -65 930 000 |  |
-| Totaux des CP ouverts |  | 652 670 000 |  |
-| Totaux des CP consommés |  | 652 670 000 |  |
+| Numéro et intitulé de l’action / sous-action | + |  | Titre 3 Dépenses de fonctionnement | Total y.c. FDC et ADP |
+| --- | --- | --- | --- | --- |
+| 01 | Pensions de retraite des marins | Prévision LFI 2007 | 710 900 000 | 710 900 000 |
+| + |  | Consommation 2007 | 652 670 000 |  |
+| 02 | Prévoyance des marins |  | 0 | 0 |
+| 03 | Action sanitaire et sociale des marins |  | 7 700 000 | 7 700 000 |
+| Totaux des CP prévus en LFI |  |  | 718 600 000 | 718 600 000 |
+| Ouvertures par voie de FDC et ADP |  |  |  |  |
+| Ouvertures / annulations (hors FDC et ADP) |  |  | -65 930 000 |  |
+| Totaux des CP ouverts |  |  | 652 670 000 |  |
+| Totaux des CP consommés |  |  | 652 670 000 |  |
 <!-- /tableau -->
 
 <!-- p. 33 -->
@@ -827,32 +827,32 @@ dans le délai de deux mois.
 
 ### 2006 / AUTORISATIONS D’ENGAGEMENT
 
-<!-- tableau id=p033-t255 pages=33 -->
+<!-- tableau id=p033-t255 pages=33 lignes="Prévision LFI 2006|Consommation 2006" -->
 2006 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI 2006 Consommation 2006 | + | Titre 3 Dépenses de fonctionnement | Total y.c. FDC et ADP |
-| --- | --- | --- | --- |
-| 01 | Pensions de retraite des marins | 675 180 000 | 675 180 000 |
-|  |  | 658 000 000 | 658 000 000 |
-| 02 | Prévoyance des marins | 0 | 0 |
-| 03 | Action sanitaire et sociale des marins | 9 000 000 | 9 000 000 |
-| Totaux des AE prévues en LFI |  | 684 180 000 | 684 180 000 |
-| Totaux des AE consommées |  | 658 000 000 | 658 000 000 |
+| Numéro et intitulé de l’action / sous-action | + |  | Titre 3 Dépenses de fonctionnement | Total y.c. FDC et ADP |
+| --- | --- | --- | --- | --- |
+| 01 | Pensions de retraite des marins | Prévision LFI 2006 | 675 180 000 | 675 180 000 |
+| + |  | Consommation 2006 | 658 000 000 | 658 000 000 |
+| 02 | Prévoyance des marins |  | 0 | 0 |
+| 03 | Action sanitaire et sociale des marins |  | 9 000 000 | 9 000 000 |
+| Totaux des AE prévues en LFI |  |  | 684 180 000 | 684 180 000 |
+| Totaux des AE consommées |  |  | 658 000 000 | 658 000 000 |
 <!-- /tableau -->
 
 ### 2006 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p033-t441 pages=33 -->
+<!-- tableau id=p033-t441 pages=33 lignes="Prévision LFI 2006|Consommation 2006" -->
 2006 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI 2006 Consommation 2006 | + | Titre 3 Dépenses de fonctionnement | Total y.c. FDC et ADP |
-| --- | --- | --- | --- |
-| 01 | Pensions de retraite des marins | 675 180 000 | 675 180 000 |
-|  |  | 658 000 000 | 658 000 000 |
-| 02 | Prévoyance des marins | 0 | 0 |
-| 03 | Action sanitaire et sociale des marins | 9 000 000 | 9 000 000 |
-| Totaux des CP prévus en LFI |  | 684 180 000 | 684 180 000 |
-| Totaux des CP consommés |  | 658 000 000 | 658 000 000 |
+| Numéro et intitulé de l’action / sous-action | + |  | Titre 3 Dépenses de fonctionnement | Total y.c. FDC et ADP |
+| --- | --- | --- | --- | --- |
+| 01 | Pensions de retraite des marins | Prévision LFI 2006 | 675 180 000 | 675 180 000 |
+| + |  | Consommation 2006 | 658 000 000 | 658 000 000 |
+| 02 | Prévoyance des marins |  | 0 | 0 |
+| 03 | Action sanitaire et sociale des marins |  | 9 000 000 | 9 000 000 |
+| Totaux des CP prévus en LFI |  |  | 684 180 000 | 684 180 000 |
+| Totaux des CP consommés |  |  | 658 000 000 | 658 000 000 |
 <!-- /tableau -->
 
 <!-- p. 34 -->
@@ -1228,20 +1228,20 @@ L’ancienne méthode de calcul du « coût unitaire d’une primo liquidation d
 
 ### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-<!-- tableau id=p045-t221 pages=45 -->
+<!-- tableau id=p045-t221 pages=45 lignes="Prévision LFI|Consommation" -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI Consommation | + | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Pensions de retraite des marins |  | 710 900 000 | 710 900 000 |  | 710 900 000 | 710 900 000 |
-|  |  |  | 652 670 000 | 652 670 000 |  | 652 670 000 | 652 670 000 |
-| 02 | Prévoyance des marins |  | 0 | 0 |  | 0 | 0 |
-| 03 | Action sanitaire et sociale des marins |  | 7 700 000 | 7 700 000 |  | 7 700 000 | 7 700 000 |
-| Totaux des crédits prévus en LFI |  |  | 718 600 000 | 718 600 000 |  | 718 600 000 | 718 600 000 |
-| Ouvertures / annulations y.c. FDC et ADP |  |  | -65 930 000 | -65 930 000 |  | -65 930 000 | -65 930 000 |
-| Totaux des crédits ouverts |  |  | 652 670 000 | 652 670 000 |  | 652 670 000 | 652 670 000 |
-| Totaux des crédits consommés |  |  | 652 670 000 | 652 670 000 |  | 652 670 000 | 652 670 000 |
-| Crédits consommés - crédits ouverts |  |  | 0 | 0 |  | 0 | 0 |
+| Numéro et intitulé de l’action / sous-action | + |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 | Pensions de retraite des marins | Prévision LFI |  | 710 900 000 | 710 900 000 |  | 710 900 000 | 710 900 000 |
+| + |  | Consommation |  | 652 670 000 | 652 670 000 |  | 652 670 000 | 652 670 000 |
+| 02 | Prévoyance des marins |  |  | 0 | 0 |  | 0 | 0 |
+| 03 | Action sanitaire et sociale des marins |  |  | 7 700 000 | 7 700 000 |  | 7 700 000 | 7 700 000 |
+| Totaux des crédits prévus en LFI |  |  |  | 718 600 000 | 718 600 000 |  | 718 600 000 | 718 600 000 |
+| Ouvertures / annulations y.c. FDC et ADP |  |  |  | -65 930 000 | -65 930 000 |  | -65 930 000 | -65 930 000 |
+| Totaux des crédits ouverts |  |  |  | 652 670 000 | 652 670 000 |  | 652 670 000 | 652 670 000 |
+| Totaux des crédits consommés |  |  |  | 652 670 000 | 652 670 000 |  | 652 670 000 | 652 670 000 |
+| Crédits consommés - crédits ouverts |  |  |  | 0 | 0 |  | 0 | 0 |
 <!-- /tableau -->
 
 (*) hors FDC et ADP pour les montants de la LFI

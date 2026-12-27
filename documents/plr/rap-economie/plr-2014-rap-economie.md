@@ -3618,13 +3618,13 @@ Au tableau de trésorerie : La variation du fonds de roulement est constatée à
 
 Avertissement
 
-<!-- tableau id=p098-t558 pages=98 unite="(en milliers d’euros)" -->
+<!-- tableau id=p098-t558 pages=98 unite="(en milliers d’euros)" lignes=Prévision|Consommation -->
 Les dépenses 2014 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
 
-| Destination Prévision Consommation | Personnel | Fonctionnement | Intervention | Investissement | Total |
-| --- | --- | --- | --- | --- | --- |
-| Gestion des fréquences | 25 168 | 7 238 |  | 2 564 | 34 970 |
-|  | 24 410 | 7 735 |  | 2 587 | 34 732 |
+| Destination |  | Personnel | Fonctionnement | Intervention | Investissement | Total |
+| --- | --- | --- | --- | --- | --- | --- |
+| Gestion des fréquences | Prévision | 25 168 | 7 238 |  | 2 564 | 34 970 |
+| + | Consommation | 24 410 | 7 735 |  | 2 587 | 34 732 |
 <!-- /tableau -->
 
 ### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -3876,13 +3876,13 @@ Les ressources propres ont été sous-exécutées à hauteur de 113 962 k€ pou
 
 Avertissement
 
-<!-- tableau id=p103-t501 pages=103 unite="(en milliers d’euros)" -->
+<!-- tableau id=p103-t501 pages=103 unite="(en milliers d’euros)" lignes=Prévision|Consommation -->
 Les dépenses 2014 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
 
-| Destination Prévision Consommation | Personnel | Fonctionnement | Intervention | Investissement | Total |
-| --- | --- | --- | --- | --- | --- |
-| EPARECA | 3 442 | 1 574 | 115 121 | 3 543 | 123 680 |
-|  | 3 429 | 1 426 | 20 921 | 34 933 | 60 709 |
+| Destination |  | Personnel | Fonctionnement | Intervention | Investissement | Total |
+| --- | --- | --- | --- | --- | --- | --- |
+| EPARECA | Prévision | 3 442 | 1 574 | 115 121 | 3 543 | 123 680 |
+| + | Consommation | 3 429 | 1 426 | 20 921 | 34 933 | 60 709 |
 <!-- /tableau -->
 
 ### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -3975,13 +3975,13 @@ Financement Les comptes du FNPCA présentent en fin d’exercice une insuffisanc
 
 Avertissement
 
-<!-- tableau id=p105-t437 pages=105 unite="(en milliers d’euros)" -->
+<!-- tableau id=p105-t437 pages=105 unite="(en milliers d’euros)" lignes=Prévision|Consommation -->
 Les dépenses 2014 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
 
-| Destination Prévision Consommation | Personnel | Fonctionnement | Intervention | Investissement | Total |
-| --- | --- | --- | --- | --- | --- |
-| FNPCA | 330 | 9 553 |  | 2 | 9 885 |
-|  | 281 | 11 581 |  | 2 | 11 864 |
+| Destination |  | Personnel | Fonctionnement | Intervention | Investissement | Total |
+| --- | --- | --- | --- | --- | --- | --- |
+| FNPCA | Prévision | 330 | 9 553 |  | 2 | 9 885 |
+| + | Consommation | 281 | 11 581 |  | 2 | 11 864 |
 <!-- /tableau -->
 
 ### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -4073,13 +4073,13 @@ L’exécution 2014 conduit à un bénéfice de 7,51 M€ en baisse de 4,35 M€
 
 Avertissement
 
-<!-- tableau id=p107-t334 pages=107 unite="(en milliers d’euros)" -->
+<!-- tableau id=p107-t334 pages=107 unite="(en milliers d’euros)" lignes=Prévision|Consommation -->
 Les dépenses 2014 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
 
-| Destination Prévision Consommation | Personnel | Fonctionnement | Intervention | Investissement | Total |
-| --- | --- | --- | --- | --- | --- |
-| INPI | 47 069 | 164 580 |  | 10 251 | 221 900 |
-|  | 46 674 | 172 001 |  | 10 242 | 228 917 |
+| Destination |  | Personnel | Fonctionnement | Intervention | Investissement | Total |
+| --- | --- | --- | --- | --- | --- | --- |
+| INPI | Prévision | 47 069 | 164 580 |  | 10 251 | 221 900 |
+| + | Consommation | 46 674 | 172 001 |  | 10 242 | 228 917 |
 <!-- /tableau -->
 
 ### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -4171,13 +4171,13 @@ L’écart entre la prévision et la réalisation du poste « ressources de l’
 
 Avertissement
 
-<!-- tableau id=p109-t456 pages=109 unite="(en milliers d’euros)" -->
+<!-- tableau id=p109-t456 pages=109 unite="(en milliers d’euros)" lignes=Prévision|Consommation -->
 Les dépenses 2014 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
 
-| Destination Prévision Consommation | Personnel | Fonctionnement | Intervention | Investissement | Total |
-| --- | --- | --- | --- | --- | --- |
-| LNE | 53 845 | 24 455 | 4 775 | 5 365 | 88 440 |
-|  | 51 473 | 24 741 |  | 4 652 | 80 866 |
+| Destination |  | Personnel | Fonctionnement | Intervention | Investissement | Total |
+| --- | --- | --- | --- | --- | --- | --- |
+| LNE | Prévision | 53 845 | 24 455 | 4 775 | 5 365 | 88 440 |
+| + | Consommation | 51 473 | 24 741 |  | 4 652 | 80 866 |
 <!-- /tableau -->
 
 Les dépenses de fonctionnement n’incluent pas les amortissements et provisions.
@@ -4298,13 +4298,13 @@ Pour les Prévisions 2015, les chiffres concernent Business France, EPIC issu de
 
 Avertissement
 
-<!-- tableau id=p112-t392 pages=112 unite="(en milliers d’euros)" -->
+<!-- tableau id=p112-t392 pages=112 unite="(en milliers d’euros)" lignes=Prévision|Consommation -->
 Les dépenses 2014 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
 
-| Destination Prévision Consommation | Personnel | Fonctionnement | Intervention | Investissement | Total |
-| --- | --- | --- | --- | --- | --- |
-| Budget prévisionnel 2014 | 87 849 | 42 307 | 43 689 | 4 900 | 178 745 |
-|  | 84 188 | 43 782 | 39 347 | 5 133 | 172 450 |
+| Destination |  | Personnel | Fonctionnement | Intervention | Investissement | Total |
+| --- | --- | --- | --- | --- | --- | --- |
+| Budget prévisionnel 2014 | Prévision | 87 849 | 42 307 | 43 689 | 4 900 | 178 745 |
+| + | Consommation | 84 188 | 43 782 | 39 347 | 5 133 | 172 450 |
 <!-- /tableau -->
 
 ### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR

@@ -4117,15 +4117,15 @@ AUTORISATIONS BUDGETAIRES
 
 ##### DEPENSES PAR DESTINATION
 
-<!-- tableau id=p105-t666 pages=105 unite="(en milliers d'euros)" -->
+<!-- tableau id=p105-t666 pages=105 unite="(en milliers d'euros)" lignes="Budget initial|Compte financier *" -->
 DEPENSES PAR DESTINATION
 
-| Destination Budget initial › Compte financier * | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| TOTAL | 5 950 | 23 352 | 23 352 | 0 | 0 | 1 053 | 903 | 30 355 | 30 205 |
-|  | 5 113 | 15 112 | 17 081 | 0 | 0 | 350 | 444 | 20 576 | 22 637 |
-| Total | 5 950 | 23 352 | 23 352 | 0 | 0 | 1 053 | 903 | 30 355 | 30 205 |
-|  | 5 113 | 15 112 | 17 081 | 0 | 0 | 350 | 444 | 20 576 | 22 637 |
+| Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| TOTAL | Budget initial | 5 950 | 23 352 | 23 352 | 0 | 0 | 1 053 | 903 | 30 355 | 30 205 |
+| + | Compte financier * | 5 113 | 15 112 | 17 081 | 0 | 0 | 350 | 444 | 20 576 | 22 637 |
+| Total | Budget initial | 5 950 | 23 352 | 23 352 | 0 | 0 | 1 053 | 903 | 30 355 | 30 205 |
+| + | Compte financier * | 5 113 | 15 112 | 17 081 | 0 | 0 | 350 | 444 | 20 576 | 22 637 |
 
 * Étape du processus de validation du compte financier non indiquée
 <!-- /tableau -->
@@ -12445,13 +12445,13 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 *
 
 #### ACTION 04 – Politique immobilière
 
-<!-- tableau id=p302-t208 pages=302 -->
+<!-- tableau id=p302-t208 pages=302 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 04 – Politique immobilière
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 04 – Politique immobilière |  | 637 439 275 | 637 439 275 |  | 611 538 995 | 611 538 995 |
-|  | 642 | 567 758 533 | 567 759 176 | 642 | 729 267 104 | 729 267 746 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 04 – Politique immobilière | Prévision LFI y.c. FdC et AdP |  | 637 439 275 | 637 439 275 |  | 611 538 995 | 611 538 995 |
+| + | Réalisation | 642 | 567 758 533 | 567 759 176 | 642 | 729 267 104 | 729 267 746 |
 <!-- /tableau -->
 
 ##### CONTENU DE L’ACTION
@@ -13354,13 +13354,13 @@ ECHEANCIER DES PAIEMENTS ASSOCIÉS AUX ENGAGEMENTS PAR OPERATION STRATEGIQUE (EN
 
 #### ACTION 10 – Restructurations
 
-<!-- tableau id=p324-t568 pages=324 -->
+<!-- tableau id=p324-t568 pages=324 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 10 – Restructurations
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 10 – Restructurations |  | 10 888 818 | 10 888 818 |  | 10 797 469 | 10 797 469 |
-|  |  | 11 854 397 | 11 854 397 |  | 12 370 662 | 12 370 662 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 10 – Restructurations | Prévision LFI y.c. FdC et AdP |  | 10 888 818 | 10 888 818 |  | 10 797 469 | 10 797 469 |
+| + | Réalisation |  | 11 854 397 | 11 854 397 |  | 12 370 662 | 12 370 662 |
 <!-- /tableau -->
 
 ##### CONTENU DE L’ACTION
@@ -13546,13 +13546,13 @@ CONTRIBUTION AU PLAN DE RELANCE
 
 #### ACTION 11 – Pilotage, soutien et communication
 
-<!-- tableau id=p329-t443 pages=329 -->
+<!-- tableau id=p329-t443 pages=329 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 11 – Pilotage, soutien et communication
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 11 – Pilotage, soutien et communication |  | 360 525 631 | 360 525 631 |  | 378 785 039 | 378 785 039 |
-|  |  | 344 834 682 | 344 834 682 |  | 363 486 497 | 363 486 497 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 11 – Pilotage, soutien et communication | Prévision LFI y.c. FdC et AdP |  | 360 525 631 | 360 525 631 |  | 378 785 039 | 378 785 039 |
+| + | Réalisation |  | 344 834 682 | 344 834 682 |  | 363 486 497 | 363 486 497 |
 <!-- /tableau -->
 
 ##### CONTENU DE L’ACTION
@@ -28338,17 +28338,17 @@ Note : les subventions d'investissement sont introduites par la LOLF au PAP 2024
 
 ##### EMPLOIS EN FONCTION AU SEIN DES OPERATEURS DE L'ÉTAT
 
-<!-- tableau id=p655-t624 pages=655 -->
+<!-- tableau id=p655-t624 pages=655 lignes="Réalisation 2023|Prévision 2024|Réalisation 2024" -->
 EMPLOIS EN FONCTION AU SEIN DES OPERATEURS DE L'ÉTAT
 
-| Opérateur Réalisation 2023 › Prévision 2024 Réalisation 2024 | ETPT rémunérés par ce programme ou d'autres programmes | sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés par d'autres collectivités |
-| --- | --- | --- | --- | --- | --- | --- |
-|  | 0 | 4 853 | 0 | 0 | 0 | 0 |
-|  | 0 | 4 942 | 0 | 0 | 0 | 0 |
-|  | 0 | 4 976 | 0 | 0 | 0 | 0 |
-| Total | 0 | 4 853 | 0 | 0 | 0 | 0 |
-|  | 0 | 4 942 | 0 | 0 | 0 | 0 |
-|  | 0 | 4 976 | 0 | 0 | 0 | 0 |
+| Opérateur |  | ETPT rémunérés par ce programme ou d'autres programmes | sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés par d'autres collectivités |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+|  | Réalisation 2023 | 0 | 4 853 | 0 | 0 | 0 | 0 |
+| + | Prévision 2024 | 0 | 4 942 | 0 | 0 | 0 | 0 |
+| + | Réalisation 2024 | 0 | 4 976 | 0 | 0 | 0 | 0 |
+| Total | Réalisation 2023 | 0 | 4 853 | 0 | 0 | 0 | 0 |
+| + | Prévision 2024 | 0 | 4 942 | 0 | 0 | 0 | 0 |
+| + | Réalisation 2024 | 0 | 4 976 | 0 | 0 | 0 | 0 |
 
 * Les emplois sous plafond 2024 font référence aux plafonds des autorisations d'emplois votés en loi de finances initiale 2024 ou, le cas échéant, en lois de finances rectificatives 2024
 <!-- /tableau -->

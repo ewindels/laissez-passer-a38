@@ -2293,13 +2293,13 @@ Les ressources de l’agence sont constituées à la fois de subventions versée
 
 ### DÉPENSES 2009 DE L’OPÉRATEUR PAR DESTINATION
 
-<!-- tableau id=p077-t183 pages=77 unite="(en milliers d’euros)" -->
+<!-- tableau id=p077-t183 pages=77 unite="(en milliers d’euros)" lignes=Prévision|Consommation -->
 Avertissement : Les dépenses 2009 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actif.
 
-| Destination Prévision Consommation | Personnel | Fonctionnement | Intervention | Investissement | Total |
-| --- | --- | --- | --- | --- | --- |
-|  | 20 043 | 47 254 | 0 | 2 378 | 69 675 |
-|  | 19 342 | 41 662 | 0 | 1 702 | 62 706 |
+| Destination |  | Personnel | Fonctionnement | Intervention | Investissement | Total |
+| --- | --- | --- | --- | --- | --- | --- |
+|  | Prévision | 20 043 | 47 254 | 0 | 2 378 | 69 675 |
+| + | Consommation | 19 342 | 41 662 | 0 | 1 702 | 62 706 |
 <!-- /tableau -->
 
 ### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -2456,13 +2456,13 @@ Autres subventions : CNASEA, MILDT, Institue speriore sanita (partenariat Italie
 
 ### DÉPENSES 2009 DE L’OPÉRATEUR PAR DESTINATION
 
-<!-- tableau id=p082-t471 pages=82 unite="(en milliers d’euros)" -->
+<!-- tableau id=p082-t471 pages=82 unite="(en milliers d’euros)" lignes=Prévision|Consommation -->
 Avertissement : Les dépenses 2009 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actif.
 
-| Destination Prévision Consommation | Personnel | Fonctionnement | Intervention | Investissement | Total |
-| --- | --- | --- | --- | --- | --- |
-|  | 71 290 | 31 321 | 0 | 12 514 | 115 125 |
-|  | 69 330 | 30 197 | 0 | 9 560 | 109 087 |
+| Destination |  | Personnel | Fonctionnement | Intervention | Investissement | Total |
+| --- | --- | --- | --- | --- | --- | --- |
+|  | Prévision | 71 290 | 31 321 | 0 | 12 514 | 115 125 |
+| + | Consommation | 69 330 | 30 197 | 0 | 9 560 | 109 087 |
 <!-- /tableau -->
 
 ### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -2608,16 +2608,16 @@ Tableau de financement abrégé (en milliers d’euros)
 
 ### DÉPENSES 2009 DE L’OPÉRATEUR PAR DESTINATION
 
-<!-- tableau id=p086-t725 pages=86-87 unite="(en milliers d’euros)" -->
+<!-- tableau id=p086-t725 pages=86-87 unite="(en milliers d’euros)" lignes=Prévision|Consommation -->
 Avertissement : Les dépenses 2009 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actif.
 
-| Destination Prévision Consommation | Personnel | Fonctionnement | Intervention | Investissement | Total |
-| --- | --- | --- | --- | --- | --- |
-|  | 3 109 | 785 |  | 50 | 3 944 |
-|  | 2 981 | 831 |  | 26 | 3 838 |
-| Total des crédits prévus 3 109 785 50 3 944 Total des crédits consommés 2 981 831 26 3 838 CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR Réalisation 2008 Prévision 2009 Réalisation 2009 (RAP) (Budget prévisionnel) (Compte financier) |  |  |  |  |  |
-| › Emplois (ETP) rémunérés par l'opérateur |  | 52 |  | 55 | 53 |
-| ›› - sous plafond (1) |  | 52 |  | 55 | 53 |
+| Destination |  | Personnel | Fonctionnement | Intervention | Investissement | Total |
+| --- | --- | --- | --- | --- | --- | --- |
+|  | Prévision | 3 109 | 785 |  | 50 | 3 944 |
+| + | Consommation | 2 981 | 831 |  | 26 | 3 838 |
+| Total des crédits prévus 3 109 785 50 3 944 Total des crédits consommés 2 981 831 26 3 838 CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR Réalisation 2008 Prévision 2009 Réalisation 2009 (RAP) (Budget prévisionnel) (Compte financier) |  |  |  |  |  |  |
+| › Emplois (ETP) rémunérés par l'opérateur |  |  | 52 |  | 55 | 53 |
+| ›› - sous plafond (1) |  |  | 52 |  | 55 | 53 |
 <!-- /tableau -->
 
 <!-- p. 87 -->
@@ -2678,13 +2678,13 @@ Tableau de financement abrégé (en milliers d’euros)
 
 ### DÉPENSES 2009 DE L’OPÉRATEUR PAR DESTINATION
 
-<!-- tableau id=p088-t750 pages=88 unite="(en milliers d’euros)" -->
+<!-- tableau id=p088-t750 pages=88 unite="(en milliers d’euros)" lignes=Prévision|Consommation -->
 Avertissement : Les dépenses 2009 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actif.
 
-| Destination Prévision Consommation | Personnel | Fonctionnement | Intervention | Investissement | Total |
-| --- | --- | --- | --- | --- | --- |
-|  | 2 800 | 285 773 | 0 | 870 | 289 443 |
-|  | 2 357 | 469 904 | 0 | 375 | 472 636 |
+| Destination |  | Personnel | Fonctionnement | Intervention | Investissement | Total |
+| --- | --- | --- | --- | --- | --- | --- |
+|  | Prévision | 2 800 | 285 773 | 0 | 870 | 289 443 |
+| + | Consommation | 2 357 | 469 904 | 0 | 375 | 472 636 |
 <!-- /tableau -->
 
 <!-- p. 89 -->
@@ -2890,13 +2890,13 @@ Tableau de financement abrégé (en milliers d’euros)
 
 ### DÉPENSES 2009 DE L’OPÉRATEUR PAR DESTINATION
 
-<!-- tableau id=p094-t362 pages=94 unite="(en milliers d’euros)" -->
+<!-- tableau id=p094-t362 pages=94 unite="(en milliers d’euros)" lignes=Prévision|Consommation -->
 Avertissement : Les dépenses 2009 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actif.
 
-| Destination Prévision Consommation | Personnel | Fonctionnement | Intervention | Investissement | Total |
-| --- | --- | --- | --- | --- | --- |
-|  | 10 160 | 4 771 | 97 300 | 900 | 113 131 |
-|  | 9 650 | 3 491 | 89 797 | 481 | 103 419 |
+| Destination |  | Personnel | Fonctionnement | Intervention | Investissement | Total |
+| --- | --- | --- | --- | --- | --- | --- |
+|  | Prévision | 10 160 | 4 771 | 97 300 | 900 | 113 131 |
+| + | Consommation | 9 650 | 3 491 | 89 797 | 481 | 103 419 |
 <!-- /tableau -->
 
 ### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -2985,13 +2985,13 @@ Tableau de financement abrégé (en milliers d’euros)
 
 ### DÉPENSES 2009 DE L’OPÉRATEUR PAR DESTINATION
 
-<!-- tableau id=p096-t731 pages=96 unite="(en milliers d’euros)" -->
+<!-- tableau id=p096-t731 pages=96 unite="(en milliers d’euros)" lignes=Prévision|Consommation -->
 Avertissement : Les dépenses 2009 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actif.
 
-| Destination Prévision Consommation | Personnel | Fonctionnement | Intervention | Investissement | Total |
-| --- | --- | --- | --- | --- | --- |
-|  | 28 482 | 5 954 | 24 944 | 3 685 | 63 065 |
-|  | 28 867 | 5 512 | 27 436 | 3 213 | 65 028 |
+| Destination |  | Personnel | Fonctionnement | Intervention | Investissement | Total |
+| --- | --- | --- | --- | --- | --- | --- |
+|  | Prévision | 28 482 | 5 954 | 24 944 | 3 685 | 63 065 |
+| + | Consommation | 28 867 | 5 512 | 27 436 | 3 213 | 65 028 |
 <!-- /tableau -->
 
 <!-- p. 97 -->
@@ -4300,13 +4300,13 @@ Tableau de financement abrégé (en milliers d’euros)
 
 ### DÉPENSES 2009 DE L’OPÉRATEUR PAR DESTINATION
 
-<!-- tableau id=p135-t183 pages=135 unite="(en milliers d’euros)" -->
+<!-- tableau id=p135-t183 pages=135 unite="(en milliers d’euros)" lignes=Prévision|Consommation -->
 Avertissement : Les dépenses 2009 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actif.
 
-| Destination Prévision Consommation | Personnel | Fonctionnement | Intervention | Investissement | Total |
-| --- | --- | --- | --- | --- | --- |
-|  | 36 483 | 9 647 |  | 334 | 46 464 |
-|  | 20 434 | 7 593 |  | 163 | 28 190 |
+| Destination |  | Personnel | Fonctionnement | Intervention | Investissement | Total |
+| --- | --- | --- | --- | --- | --- | --- |
+|  | Prévision | 36 483 | 9 647 |  | 334 | 46 464 |
+| + | Consommation | 20 434 | 7 593 |  | 163 | 28 190 |
 <!-- /tableau -->
 
 ### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -5352,13 +5352,13 @@ Tableau de financement abrégé (en milliers d’euros)
 
 ### DÉPENSES 2009 DE L’OPÉRATEUR PAR DESTINATION
 
-<!-- tableau id=p168-t183 pages=168 unite="(en milliers d’euros)" -->
+<!-- tableau id=p168-t183 pages=168 unite="(en milliers d’euros)" lignes=Prévision|Consommation -->
 Avertissement : Les dépenses 2009 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actif.
 
-| Destination Prévision Consommation | Personnel | Fonctionnement | Intervention | Investissement | Total |
-| --- | --- | --- | --- | --- | --- |
-|  | 823 | 371 | 1 781 000 | 20 | 1 782 214 |
-|  | 743 | 274 | 1 850 048 | 1 | 1 851 066 |
+| Destination |  | Personnel | Fonctionnement | Intervention | Investissement | Total |
+| --- | --- | --- | --- | --- | --- | --- |
+|  | Prévision | 823 | 371 | 1 781 000 | 20 | 1 782 214 |
+| + | Consommation | 743 | 274 | 1 850 048 | 1 | 1 851 066 |
 <!-- /tableau -->
 
 ### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR

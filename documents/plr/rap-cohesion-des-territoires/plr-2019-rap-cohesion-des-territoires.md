@@ -252,17 +252,15 @@ Enfin, la mission porte le programme des interventions territoriales de l’Éta
 
 ### CONTRIBUTION AU GRAND PLAN D'INVESTISSEMENT
 
-<!-- tableau id=p012-t149 pages=12 unite="(en millions d'euros)" -->
+<!-- tableau id=p012-t149 pages=12 unite="(en millions d'euros)" lignes=AE|CP -->
 CONTRIBUTION AU GRAND PLAN D'INVESTISSEMENT
 
-| Initiative / Action GPI AE CP | Prévision | Exécution |
-| --- | --- | --- |
-| Initiative 1 : Diviser par deux le nombre de passoires thermiques occupées par des ménages modestes propriétaires ou locataires du parc social | 260 | 260 |
-|  | 260 | 260 |
-| Rénovation thermique des logements (ANAH) (transition écologique et énergique) |  |  |
-| (Accélérer la transition écologique) |  |  |
-| Total | 260 | 260 |
-|  | 260 | 260 |
+| Initiative / Action GPI |  | Prévision | Exécution |
+| --- | --- | --- | --- |
+| Initiative 1 : Diviser par deux le nombre de passoires thermiques occupées par des ménages modestes propriétaires ou locataires du parc social Rénovation thermique des logements (ANAH) (transition écologique et énergique) (Accélérer la transition écologique) | AE | 260 | 260 |
+| + | CP | 260 | 260 |
+| Total | AE | 260 | 260 |
+| + | CP | 260 | 260 |
 <!-- /tableau -->
 
 A l’échelle du quinquennat, le grand plan d’investissement (GPI) vise  comme  premier  objectif  à  accélérer  la transition  écologique. L’enjeu  est  de  mobiliser  tous  les  acteurs, citoyens, entreprises, territoires, pour placer l’économie française sur une trajectoire d’investissements permettant d’atteindre l’objectif de neutralité carbone en 2050. À cette fin, le GPI prévoit notamment d’amplifier l’effort de rénovation énergétique des bâtiments.

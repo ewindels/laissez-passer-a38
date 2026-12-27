@@ -1979,13 +1979,13 @@ Pour la gestion 2020, les crédits informatiques relevant des dépenses d’inve
 
 ### 04 – Dotations Outre-Mer
 
-<!-- tableau id=p059-t164 pages=59 -->
+<!-- tableau id=p059-t164 pages=59 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 04 – Dotations Outre-Mer
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 04 – Dotations Outre-Mer |  | 142 932 539 | 142 932 539 |  | 142 932 539 | 142 932 539 |
-|  |  | 142 326 652 | 142 326 652 |  | 142 326 652 | 142 326 652 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 04 – Dotations Outre-Mer | Prévision LFI y.c. FdC et AdP |  | 142 932 539 | 142 932 539 |  | 142 932 539 | 142 932 539 |
+| + | Réalisation |  | 142 326 652 | 142 326 652 |  | 142 326 652 | 142 326 652 |
 <!-- /tableau -->
 
 142 932 539 € en AE = CP ont été inscrits en LFI 2020 sur l’action n° 04 du programme 122 «  dotations outre-mer ». Ces crédits comprennent une ouverture de crédits de 900 000 € en AE=CP, gagée par minoration des crédits du programme 203 « Infrastructures et services de transports » du ministère de la transition écologique, au titre de la compensation du transfert des aérodromes de Bora-Bora, Raiatea et Rangiroa à la collectivité de la Polynésie française initialement prévu au 1er avril 2020. Un rétro-transfert à hauteur de 600 000€ a eu lieu en gestion vers le programme 203 en raison du report de ce transfert au 1er octobre 2020, ramenant ainsi le montant des crédits ouverts pour l’action 04 à 142 332 539 € en AE=CP. Ces crédits ont été consommés à hauteur de 142 326 652 €, soit quasiment l’intégralité des crédits ouverts.

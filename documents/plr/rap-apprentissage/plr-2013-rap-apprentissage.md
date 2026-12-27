@@ -306,32 +306,28 @@ Ce programme a pour objet de compenser les disparités de taxe d’apprentissage
 
 ### 2012 / AUTORISATIONS D’ENGAGEMENT
 
-<!-- tableau id=p018-t255 pages=18 -->
+<!-- tableau id=p018-t255 pages=18 lignes="Prévision LFI 2012|Consommation 2012" -->
 2012 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | + | Titre 6 › Dépenses d’intervention | Total y.c. FDC et ADP |
-| --- | --- | --- | --- |
-| Prévision LFI 2012 |  |  |  |
-| Consommation 2012 |  |  |  |
-| 01 | Péréquation des disparités de la | 200 000 000 | 200 000 000 |
-|  | taxe d’apprentissage | 200 000 000 | 200 000 000 |
-| Total des AE prévues en LFI |  | 200 000 000 | 200 000 000 |
-| Total des AE consommées |  | 200 000 000 | 200 000 000 |
+| Numéro et intitulé de l’action / sous-action | + |  | Titre 6 › Dépenses d’intervention | Total y.c. FDC et ADP |
+| --- | --- | --- | --- | --- |
+| 01 | Péréquation des disparités de la taxe d’apprentissage | Prévision LFI 2012 | 200 000 000 | 200 000 000 |
+| + |  | Consommation 2012 | 200 000 000 | 200 000 000 |
+| Total des AE prévues en LFI |  |  | 200 000 000 | 200 000 000 |
+| Total des AE consommées |  |  | 200 000 000 | 200 000 000 |
 <!-- /tableau -->
 
 ### 2012 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p018-t395 pages=18 -->
+<!-- tableau id=p018-t395 pages=18 lignes="Prévision LFI 2012|Consommation 2012" -->
 2012 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | + | Titre 6 › Dépenses d’intervention | Total y.c. FDC et ADP |
-| --- | --- | --- | --- |
-| Prévision LFI 2012 |  |  |  |
-| Consommation 2012 |  |  |  |
-| 01 | Péréquation des disparités de la | 200 000 000 | 200 000 000 |
-|  | taxe d’apprentissage | 200 000 000 | 200 000 000 |
-| Total des CP prévus en LFI |  | 200 000 000 | 200 000 000 |
-| Total des CP consommés |  | 200 000 000 | 200 000 000 |
+| Numéro et intitulé de l’action / sous-action | + |  | Titre 6 › Dépenses d’intervention | Total y.c. FDC et ADP |
+| --- | --- | --- | --- | --- |
+| 01 | Péréquation des disparités de la taxe d’apprentissage | Prévision LFI 2012 | 200 000 000 | 200 000 000 |
+| + |  | Consommation 2012 | 200 000 000 | 200 000 000 |
+| Total des CP prévus en LFI |  |  | 200 000 000 | 200 000 000 |
+| Total des CP consommés |  |  | 200 000 000 | 200 000 000 |
 <!-- /tableau -->
 
 <!-- p. 19 -->

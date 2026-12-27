@@ -4399,13 +4399,13 @@ Au total, le prélèvement sur fonds de roulement de l’exercice a été arrêt
 
 Avertissement
 
-<!-- tableau id=p148-t490 pages=148 unite="(en milliers d’euros)" -->
+<!-- tableau id=p148-t490 pages=148 unite="(en milliers d’euros)" lignes=Prévision|Consommation -->
 Les dépenses 2014 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
 
-| Destination Prévision Consommation | Personnel | Fonctionnement | Intervention | Investissement | Total |
-| --- | --- | --- | --- | --- | --- |
-|  | 9 563 | 10 111 | 402 663 | 793 | 423 130 |
-|  | 9 514 | 9 110 | 453 338 | 548 | 472 510 |
+| Destination |  | Personnel | Fonctionnement | Intervention | Investissement | Total |
+| --- | --- | --- | --- | --- | --- | --- |
+|  | Prévision | 9 563 | 10 111 | 402 663 | 793 | 423 130 |
+| + | Consommation | 9 514 | 9 110 | 453 338 | 548 | 472 510 |
 <!-- /tableau -->
 
 #### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -4559,13 +4559,13 @@ Par ailleurs, au vu de la faible prévisibilité du rythme de décaissement des 
 
 Avertissement
 
-<!-- tableau id=p152-t731 pages=152 unite="(en milliers d’euros)" -->
+<!-- tableau id=p152-t731 pages=152 unite="(en milliers d’euros)" lignes=Prévision|Consommation -->
 Les dépenses 2014 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
 
-| Destination Prévision Consommation | Personnel | Fonctionnement | Intervention | Investissement | Total |
-| --- | --- | --- | --- | --- | --- |
-|  | 2 444 | 1 518 | 210 603 | 15 370 | 229 935 |
-|  | 2 408 | 1 347 | 229 947 | 7 608 | 241 310 |
+| Destination |  | Personnel | Fonctionnement | Intervention | Investissement | Total |
+| --- | --- | --- | --- | --- | --- | --- |
+|  | Prévision | 2 444 | 1 518 | 210 603 | 15 370 | 229 935 |
+| + | Consommation | 2 408 | 1 347 | 229 947 | 7 608 | 241 310 |
 <!-- /tableau -->
 
 <!-- p. 153 -->
@@ -4702,13 +4702,13 @@ Les recettes fiscales affectées pour l’année 2014 comprennent :
 
 Avertissement
 
-<!-- tableau id=p157-t292 pages=157 unite="(en milliers d’euros)" -->
+<!-- tableau id=p157-t292 pages=157 unite="(en milliers d’euros)" lignes=Prévision|Consommation -->
 Les dépenses 2014 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
 
-| Destination Prévision Consommation | Personnel | Fonctionnement | Intervention | Investissement | Total |
-| --- | --- | --- | --- | --- | --- |
-|  | 18 900 | 284 300 | 0 | 209 000 | 512 200 |
-|  | 16 616 | 48 923 | 46 249 | 180 076 | 291 864 |
+| Destination |  | Personnel | Fonctionnement | Intervention | Investissement | Total |
+| --- | --- | --- | --- | --- | --- | --- |
+|  | Prévision | 18 900 | 284 300 | 0 | 209 000 | 512 200 |
+| + | Consommation | 16 616 | 48 923 | 46 249 | 180 076 | 291 864 |
 <!-- /tableau -->
 
 #### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -6341,13 +6341,13 @@ En matière d’investissements, la prolongation d’un an de l’ACSé explique
 
 Avertissement
 
-<!-- tableau id=p203-t182 pages=203 unite="(en milliers d’euros)" -->
+<!-- tableau id=p203-t182 pages=203 unite="(en milliers d’euros)" lignes=Prévision|Consommation -->
 Les dépenses 2014 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
 
-| Destination Prévision Consommation | Personnel | Fonctionnement | Intervention | Investissement | Total |
-| --- | --- | --- | --- | --- | --- |
-|  | 9 388 | 4 666 | 378 092 | 730 | 392 876 |
-|  | 4 700 | 4 366 | 374 289 | 250 | 383 605 |
+| Destination |  | Personnel | Fonctionnement | Intervention | Investissement | Total |
+| --- | --- | --- | --- | --- | --- | --- |
+|  | Prévision | 9 388 | 4 666 | 378 092 | 730 | 392 876 |
+| + | Consommation | 4 700 | 4 366 | 374 289 | 250 | 383 605 |
 <!-- /tableau -->
 
 Les écarts entre le tableau des dépenses par destination et le compte-financier et le budget initial de l’ACSé s’expliquent par le fait que ne sont pas incluses dans le tableau des dépenses par destination : la dotation aux amortissements (712 958,32 € en exécution 2014) dans la consommation du fonctionnement et la dotation aux provisions (5 256 891,50 € en exécution 2014) dans la consommation des interventions. Ces dotations ne sont pas non plus prises incluses dans les prévisions 2014 et 2015 par destination.

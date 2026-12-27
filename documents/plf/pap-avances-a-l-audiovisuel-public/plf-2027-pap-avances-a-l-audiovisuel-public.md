@@ -835,28 +835,28 @@ L’entreprise s’attachera à maintenir un résultat élevé à l’index éga
 
 ##### AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p027-t266 pages=27 -->
+<!-- tableau id=p027-t266 pages=27 lignes="LFI 2026|PLF 2027" -->
 AUTORISATIONS D'ENGAGEMENT
 
-| Action / Sous-action LFI 2026 PLF 2027 | Titre 7 Dépenses d’opérations financières | FdC et AdP attendus |
-| --- | --- | --- |
-| 01 – France Télévisions | 2 425 577 000 | 0 |
-|  | 2 378 650 000 | 0 |
-| Totaux | 2 425 577 000 | 0 |
-|  | 2 378 650 000 | 0 |
+| Action / Sous-action |  | Titre 7 Dépenses d’opérations financières | FdC et AdP attendus |
+| --- | --- | --- | --- |
+| 01 – France Télévisions | LFI 2026 | 2 425 577 000 | 0 |
+| + | PLF 2027 | 2 378 650 000 | 0 |
+| Totaux | LFI 2026 | 2 425 577 000 | 0 |
+| + | PLF 2027 | 2 378 650 000 | 0 |
 <!-- /tableau -->
 
 ##### CREDITS DE PAIEMENTS
 
-<!-- tableau id=p027-t398 pages=27 -->
+<!-- tableau id=p027-t398 pages=27 lignes="LFI 2026|PLF 2027" -->
 CREDITS DE PAIEMENTS
 
-| Action / Sous-action LFI 2026 PLF 2027 | Titre 7 Dépenses d’opérations financières | FdC et AdP attendus |
-| --- | --- | --- |
-| 01 – France Télévisions | 2 425 577 000 | 0 |
-|  | 2 378 650 000 | 0 |
-| Totaux | 2 425 577 000 | 0 |
-|  | 2 378 650 000 | 0 |
+| Action / Sous-action |  | Titre 7 Dépenses d’opérations financières | FdC et AdP attendus |
+| --- | --- | --- | --- |
+| 01 – France Télévisions | LFI 2026 | 2 425 577 000 | 0 |
+| + | PLF 2027 | 2 378 650 000 | 0 |
+| Totaux | LFI 2026 | 2 425 577 000 | 0 |
+| + | PLF 2027 | 2 378 650 000 | 0 |
 <!-- /tableau -->
 
 <!-- p. 28 -->
@@ -1205,28 +1205,28 @@ Détenant les labels Égalité Professionnelle et Diversité décernés par l’
 
 ##### AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p040-t266 pages=40 -->
+<!-- tableau id=p040-t266 pages=40 lignes="LFI 2026|PLF 2027" -->
 AUTORISATIONS D'ENGAGEMENT
 
-| Action / Sous-action LFI 2026 PLF 2027 | Titre 7 Dépenses d’opérations financières | FdC et AdP attendus |
-| --- | --- | --- |
-| 01 – ARTE France | 298 114 886 | 0 |
-|  | 298 114 886 | 0 |
-| Totaux | 298 114 886 | 0 |
-|  | 298 114 886 | 0 |
+| Action / Sous-action |  | Titre 7 Dépenses d’opérations financières | FdC et AdP attendus |
+| --- | --- | --- | --- |
+| 01 – ARTE France | LFI 2026 | 298 114 886 | 0 |
+| + | PLF 2027 | 298 114 886 | 0 |
+| Totaux | LFI 2026 | 298 114 886 | 0 |
+| + | PLF 2027 | 298 114 886 | 0 |
 <!-- /tableau -->
 
 ##### CREDITS DE PAIEMENTS
 
-<!-- tableau id=p040-t398 pages=40 -->
+<!-- tableau id=p040-t398 pages=40 lignes="LFI 2026|PLF 2027" -->
 CREDITS DE PAIEMENTS
 
-| Action / Sous-action LFI 2026 PLF 2027 | Titre 7 Dépenses d’opérations financières | FdC et AdP attendus |
-| --- | --- | --- |
-| 01 – ARTE France | 298 114 886 | 0 |
-|  | 298 114 886 | 0 |
-| Totaux | 298 114 886 | 0 |
-|  | 298 114 886 | 0 |
+| Action / Sous-action |  | Titre 7 Dépenses d’opérations financières | FdC et AdP attendus |
+| --- | --- | --- | --- |
+| 01 – ARTE France | LFI 2026 | 298 114 886 | 0 |
+| + | PLF 2027 | 298 114 886 | 0 |
+| Totaux | LFI 2026 | 298 114 886 | 0 |
+| + | PLF 2027 | 298 114 886 | 0 |
 <!-- /tableau -->
 
 <!-- p. 41 -->
@@ -1755,28 +1755,28 @@ L’index de l’égalité professionnelle a été instauré par la loi pour la 
 
 ##### AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p058-t266 pages=58 -->
+<!-- tableau id=p058-t266 pages=58 lignes="LFI 2026|PLF 2027" -->
 AUTORISATIONS D'ENGAGEMENT
 
-| Action / Sous-action LFI 2026 PLF 2027 | Titre 7 Dépenses d’opérations financières | FdC et AdP attendus |
-| --- | --- | --- |
-| 01 – Radio France | 648 033 908 | 0 |
-|  | 645 600 000 | 0 |
-| Totaux | 648 033 908 | 0 |
-|  | 645 600 000 | 0 |
+| Action / Sous-action |  | Titre 7 Dépenses d’opérations financières | FdC et AdP attendus |
+| --- | --- | --- | --- |
+| 01 – Radio France | LFI 2026 | 648 033 908 | 0 |
+| + | PLF 2027 | 645 600 000 | 0 |
+| Totaux | LFI 2026 | 648 033 908 | 0 |
+| + | PLF 2027 | 645 600 000 | 0 |
 <!-- /tableau -->
 
 ##### CREDITS DE PAIEMENTS
 
-<!-- tableau id=p058-t398 pages=58 -->
+<!-- tableau id=p058-t398 pages=58 lignes="LFI 2026|PLF 2027" -->
 CREDITS DE PAIEMENTS
 
-| Action / Sous-action LFI 2026 PLF 2027 | Titre 7 Dépenses d’opérations financières | FdC et AdP attendus |
-| --- | --- | --- |
-| 01 – Radio France | 648 033 908 | 0 |
-|  | 645 600 000 | 0 |
-| Totaux | 648 033 908 | 0 |
-|  | 645 600 000 | 0 |
+| Action / Sous-action |  | Titre 7 Dépenses d’opérations financières | FdC et AdP attendus |
+| --- | --- | --- | --- |
+| 01 – Radio France | LFI 2026 | 648 033 908 | 0 |
+| + | PLF 2027 | 645 600 000 | 0 |
+| Totaux | LFI 2026 | 648 033 908 | 0 |
+| + | PLF 2027 | 645 600 000 | 0 |
 <!-- /tableau -->
 
 <!-- p. 59 -->
@@ -2397,28 +2397,28 @@ Pour l’année 2027 et suivantes, FMM poursuivra sa politique volontariste en f
 
 ##### AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p077-t266 pages=77 -->
+<!-- tableau id=p077-t266 pages=77 lignes="LFI 2026|PLF 2027" -->
 AUTORISATIONS D'ENGAGEMENT
 
-| Action / Sous-action LFI 2026 PLF 2027 | Titre 7 Dépenses d’opérations financières | FdC et AdP attendus |
-| --- | --- | --- |
-| 01 – France Médias Monde | 303 883 551 | 0 |
-|  | 306 983 551 | 0 |
-| Totaux | 303 883 551 | 0 |
-|  | 306 983 551 | 0 |
+| Action / Sous-action |  | Titre 7 Dépenses d’opérations financières | FdC et AdP attendus |
+| --- | --- | --- | --- |
+| 01 – France Médias Monde | LFI 2026 | 303 883 551 | 0 |
+| + | PLF 2027 | 306 983 551 | 0 |
+| Totaux | LFI 2026 | 303 883 551 | 0 |
+| + | PLF 2027 | 306 983 551 | 0 |
 <!-- /tableau -->
 
 ##### CREDITS DE PAIEMENTS
 
-<!-- tableau id=p077-t398 pages=77 -->
+<!-- tableau id=p077-t398 pages=77 lignes="LFI 2026|PLF 2027" -->
 CREDITS DE PAIEMENTS
 
-| Action / Sous-action LFI 2026 PLF 2027 | Titre 7 Dépenses d’opérations financières | FdC et AdP attendus |
-| --- | --- | --- |
-| 01 – France Médias Monde | 303 883 551 | 0 |
-|  | 306 983 551 | 0 |
-| Totaux | 303 883 551 | 0 |
-|  | 306 983 551 | 0 |
+| Action / Sous-action |  | Titre 7 Dépenses d’opérations financières | FdC et AdP attendus |
+| --- | --- | --- | --- |
+| 01 – France Médias Monde | LFI 2026 | 303 883 551 | 0 |
+| + | PLF 2027 | 306 983 551 | 0 |
+| Totaux | LFI 2026 | 303 883 551 | 0 |
+| + | PLF 2027 | 306 983 551 | 0 |
 <!-- /tableau -->
 
 <!-- p. 78 -->
@@ -2885,28 +2885,28 @@ Depuis son instauration en 2018, l’index d’égalité professionnelle femmes-
 
 ##### AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p093-t266 pages=93 -->
+<!-- tableau id=p093-t266 pages=93 lignes="LFI 2026|PLF 2027" -->
 AUTORISATIONS D'ENGAGEMENT
 
-| Action / Sous-action LFI 2026 PLF 2027 | Titre 7 Dépenses d’opérations financières | FdC et AdP attendus |
-| --- | --- | --- |
-| 01 – Institut national de l'audiovisuel | 103 461 144 | 0 |
-|  | 102 923 318 | 0 |
-| Totaux | 103 461 144 | 0 |
-|  | 102 923 318 | 0 |
+| Action / Sous-action |  | Titre 7 Dépenses d’opérations financières | FdC et AdP attendus |
+| --- | --- | --- | --- |
+| 01 – Institut national de l'audiovisuel | LFI 2026 | 103 461 144 | 0 |
+| + | PLF 2027 | 102 923 318 | 0 |
+| Totaux | LFI 2026 | 103 461 144 | 0 |
+| + | PLF 2027 | 102 923 318 | 0 |
 <!-- /tableau -->
 
 ##### CREDITS DE PAIEMENTS
 
-<!-- tableau id=p093-t398 pages=93 -->
+<!-- tableau id=p093-t398 pages=93 lignes="LFI 2026|PLF 2027" -->
 CREDITS DE PAIEMENTS
 
-| Action / Sous-action LFI 2026 PLF 2027 | Titre 7 Dépenses d’opérations financières | FdC et AdP attendus |
-| --- | --- | --- |
-| 01 – Institut national de l'audiovisuel | 103 461 144 | 0 |
-|  | 102 923 318 | 0 |
-| Totaux | 103 461 144 | 0 |
-|  | 102 923 318 | 0 |
+| Action / Sous-action |  | Titre 7 Dépenses d’opérations financières | FdC et AdP attendus |
+| --- | --- | --- | --- |
+| 01 – Institut national de l'audiovisuel | LFI 2026 | 103 461 144 | 0 |
+| + | PLF 2027 | 102 923 318 | 0 |
+| Totaux | LFI 2026 | 103 461 144 | 0 |
+| + | PLF 2027 | 102 923 318 | 0 |
 <!-- /tableau -->
 
 <!-- p. 94 -->
@@ -3373,28 +3373,28 @@ TV5 Monde s’emploiera à maintenir ses résultats d’index égalité femmes-h
 
 ##### AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p109-t266 pages=109 -->
+<!-- tableau id=p109-t266 pages=109 lignes="LFI 2026|PLF 2027" -->
 AUTORISATIONS D'ENGAGEMENT
 
-| Action / Sous-action LFI 2026 PLF 2027 | Titre 7 Dépenses d’opérations financières | FdC et AdP attendus |
-| --- | --- | --- |
-| 01 – TV5 Monde | 84 242 456 | 0 |
-|  | 84 242 456 | 0 |
-| Totaux | 84 242 456 | 0 |
-|  | 84 242 456 | 0 |
+| Action / Sous-action |  | Titre 7 Dépenses d’opérations financières | FdC et AdP attendus |
+| --- | --- | --- | --- |
+| 01 – TV5 Monde | LFI 2026 | 84 242 456 | 0 |
+| + | PLF 2027 | 84 242 456 | 0 |
+| Totaux | LFI 2026 | 84 242 456 | 0 |
+| + | PLF 2027 | 84 242 456 | 0 |
 <!-- /tableau -->
 
 ##### CREDITS DE PAIEMENTS
 
-<!-- tableau id=p109-t398 pages=109 -->
+<!-- tableau id=p109-t398 pages=109 lignes="LFI 2026|PLF 2027" -->
 CREDITS DE PAIEMENTS
 
-| Action / Sous-action LFI 2026 PLF 2027 | Titre 7 Dépenses d’opérations financières | FdC et AdP attendus |
-| --- | --- | --- |
-| 01 – TV5 Monde | 84 242 456 | 0 |
-|  | 84 242 456 | 0 |
-| Totaux | 84 242 456 | 0 |
-|  | 84 242 456 | 0 |
+| Action / Sous-action |  | Titre 7 Dépenses d’opérations financières | FdC et AdP attendus |
+| --- | --- | --- | --- |
+| 01 – TV5 Monde | LFI 2026 | 84 242 456 | 0 |
+| + | PLF 2027 | 84 242 456 | 0 |
+| Totaux | LFI 2026 | 84 242 456 | 0 |
+| + | PLF 2027 | 84 242 456 | 0 |
 <!-- /tableau -->
 
 <!-- p. 110 -->

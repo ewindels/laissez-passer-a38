@@ -4021,15 +4021,15 @@ Au total, l'apport au  fonds de roulement de l’exercice a été arrêté à 7,
 
 Avertissement
 
-<!-- tableau id=p141-t272 pages=141 unite="(en milliers d’euros)" -->
+<!-- tableau id=p141-t272 pages=141 unite="(en milliers d’euros)" lignes="Prévision 2015|Consommation 2015" -->
 Les dépenses présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
 
-| Destination Prévision 2015 Consommation 2015 | Personnel | Fonctionnement | Intervention | Investissement | Total |
-| --- | --- | --- | --- | --- | --- |
-|  | 9 331 | 6 940 | 468 295 | 767 | 485 333 |
-|  | 8 737 | 4 926 | 496 362 | 750 | 510 775 |
-| Total des crédits prévus | 9 331 | 6 940 | 468 295 | 767 | 485 333 |
-| Total des crédits consommés | 8 737 | 4 926 | 496 362 | 750 | 510 775 |
+| Destination |  | Personnel | Fonctionnement | Intervention | Investissement | Total |
+| --- | --- | --- | --- | --- | --- | --- |
+|  | Prévision 2015 | 9 331 | 6 940 | 468 295 | 767 | 485 333 |
+| + | Consommation 2015 | 8 737 | 4 926 | 496 362 | 750 | 510 775 |
+| Total des crédits prévus |  | 9 331 | 6 940 | 468 295 | 767 | 485 333 |
+| Total des crédits consommés |  | 8 737 | 4 926 | 496 362 | 750 | 510 775 |
 <!-- /tableau -->
 
 ### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -4216,15 +4216,15 @@ Tableau de financement abrégé (en milliers d’euros)
 
 Avertissement
 
-<!-- tableau id=p146-t206 pages=146 unite="(en milliers d’euros)" -->
+<!-- tableau id=p146-t206 pages=146 unite="(en milliers d’euros)" lignes="Prévision 2015|Consommation 2015" -->
 Les dépenses présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
 
-| Destination Prévision 2015 Consommation 2015 | Personnel | Fonctionnement | Intervention | Investissement | Total |
-| --- | --- | --- | --- | --- | --- |
-|  | 2 685 | 1 498 | 252 469 | 13 430 | 270 082 |
-|  | 2 281 | 1 125 | 233 793 | 10 529 | 247 728 |
-| Total des crédits prévus | 2 685 | 1 498 | 252 469 | 13 430 | 270 082 |
-| Total des crédits consommés | 2 281 | 1 125 | 233 793 | 10 529 | 247 728 |
+| Destination |  | Personnel | Fonctionnement | Intervention | Investissement | Total |
+| --- | --- | --- | --- | --- | --- | --- |
+|  | Prévision 2015 | 2 685 | 1 498 | 252 469 | 13 430 | 270 082 |
+| + | Consommation 2015 | 2 281 | 1 125 | 233 793 | 10 529 | 247 728 |
+| Total des crédits prévus |  | 2 685 | 1 498 | 252 469 | 13 430 | 270 082 |
+| Total des crédits consommés |  | 2 281 | 1 125 | 233 793 | 10 529 | 247 728 |
 <!-- /tableau -->
 
 Les dépenses de personnel et frais de fonctionnement de l’établissement sont intégralement financées par les ressources propres de l’établissement (commissions sur les garanties accordées et intérêts sur prêts). Ces frais représentent 1 % des dépenses de l’établissement. En 2015, la CGLLS a donc maîtrisé ses dépenses de fonctionnement et de personnel, s’inscrivant dans l’objectif de soutenabilité des finances publiques. Les dépenses de personnel, qui doivent être rapportées aux ETPF (26,56 en 2015), demeurent maîtrisées grâce à la mise en place depuis 2012 d’une politique salariale, objectivée et strictement encadrée par des règles de gestion internes ayant reçu un accord des organisations syndicales comme du contrôleur budgétaire de l’établissement. Les dépenses de fonctionnement (hors personnel) sont en baisse de 9 % par rapport à 2014 (-25 % depuis 3 ans). Les économies réalisées ont notamment été obtenues grâce à la renégociation de plusieurs contrats ainsi que par des mesures de mutualisation et de rationalisation internes. La mise en place d’outils de gestion permettant un meilleur pilotage des achats et assurant une bonne visibilité sur le rythme de la dépense a également contribué de façon importante à la réduction de la dépense. En termes qualitatifs, des mesures ont été prises afin de fluidifier davantage la chaîne de la dépense et de renforcer les contrôles internes budgétaire et comptable.
@@ -4331,15 +4331,15 @@ Les dépenses de personnel et frais de fonctionnement de l’établissement ont 
 
 Avertissement
 
-<!-- tableau id=p149-t182 pages=149 unite="(en milliers d’euros)" -->
+<!-- tableau id=p149-t182 pages=149 unite="(en milliers d’euros)" lignes="Prévision 2015|Consommation 2015" -->
 Les dépenses présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
 
-| Destination Prévision 2015 Consommation 2015 | Personnel | Fonctionnement | Intervention | Investissement | Total |
-| --- | --- | --- | --- | --- | --- |
-| Total | 15 732 | 4 119 |  | 500 | 20 351 |
-|  | 14 366 | 3 118 | 0 | 485 | 17 969 |
-| Total des crédits prévus | 15 732 | 4 119 |  | 500 | 20 351 |
-| Total des crédits consommés | 14 366 | 3 118 | 0 | 485 | 17 969 |
+| Destination |  | Personnel | Fonctionnement | Intervention | Investissement | Total |
+| --- | --- | --- | --- | --- | --- | --- |
+| Total | Prévision 2015 | 15 732 | 4 119 |  | 500 | 20 351 |
+| + | Consommation 2015 | 14 366 | 3 118 | 0 | 485 | 17 969 |
+| Total des crédits prévus |  | 15 732 | 4 119 |  | 500 | 20 351 |
+| Total des crédits consommés |  | 14 366 | 3 118 | 0 | 485 | 17 969 |
 <!-- /tableau -->
 
 ### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR

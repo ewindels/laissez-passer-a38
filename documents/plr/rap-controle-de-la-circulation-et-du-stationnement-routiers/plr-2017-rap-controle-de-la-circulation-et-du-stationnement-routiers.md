@@ -2174,34 +2174,32 @@ En 2017, le montant reversé au budget général s’est élevé à 438,8 M€, 
 
 ### 2017 / AUTORISATIONS D’ENGAGEMENT
 
-<!-- tableau id=p071-t255 pages=71 -->
+<!-- tableau id=p071-t255 pages=71 lignes="Prévision LFI 2017|Consommation 2017" -->
 2017 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l'action / sous-action Prévision LFI 2017 Consommation 2017 | Titre 3 Dépenses de fonctionnement | Total y.c. FDC et ADP prévus en LFI |
-| --- | --- | --- |
-| 01 – Désendettement de l'État | 438 776 184 | 438 776 184 |
-|  | 438 776 184 |  |
-| Total des AE prévues en LFI | 438 776 184 | 438 776 184 |
-| Ouvertures par voie de FDC et ADP |  |  |
-| Ouvertures / annulations (hors FDC et ADP) |  |  |
-| Total des AE ouvertes | 438 776 184 |  |
-| Total des AE consommées | 438 776 184 |  |
+| Numéro et intitulé de l'action / sous-action |  | Titre 3 Dépenses de fonctionnement | Total y.c. FDC et ADP prévus en LFI |
+| --- | --- | --- | --- |
+| 01 – Désendettement de l'État | Prévision LFI 2017 | 438 776 184 | 438 776 184 |
+| + | Consommation 2017 | 438 776 184 |  |
+| Total des AE prévues en LFI |  | 438 776 184 | 438 776 184 |
+| Ouvertures par voie de FDC et ADP Ouvertures / annulations (hors FDC et ADP) |  |  |  |
+| Total des AE ouvertes |  | 438 776 184 |  |
+| Total des AE consommées |  | 438 776 184 |  |
 <!-- /tableau -->
 
 ### 2017 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p071-t443 pages=71 -->
+<!-- tableau id=p071-t443 pages=71 lignes="Prévision LFI 2017|Consommation 2017" -->
 2017 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action / sous-action Prévision LFI 2017 Consommation 2017 | Titre 3 Dépenses de fonctionnement | Total y.c. FDC et ADP prévus en LFI |
-| --- | --- | --- |
-| 01 – Désendettement de l'État | 438 776 184 | 438 776 184 |
-|  | 438 776 184 |  |
-| Total des CP prévus en LFI | 438 776 184 | 438 776 184 |
-| Ouvertures par voie de FDC et ADP |  |  |
-| Ouvertures / annulations (hors FDC et ADP) |  |  |
-| Total des CP ouverts | 438 776 184 |  |
-| Total des CP consommés | 438 776 184 |  |
+| Numéro et intitulé de l'action / sous-action |  | Titre 3 Dépenses de fonctionnement | Total y.c. FDC et ADP prévus en LFI |
+| --- | --- | --- | --- |
+| 01 – Désendettement de l'État | Prévision LFI 2017 | 438 776 184 | 438 776 184 |
+| + | Consommation 2017 | 438 776 184 |  |
+| Total des CP prévus en LFI |  | 438 776 184 | 438 776 184 |
+| Ouvertures par voie de FDC et ADP Ouvertures / annulations (hors FDC et ADP) |  |  |  |
+| Total des CP ouverts |  | 438 776 184 |  |
+| Total des CP consommés |  | 438 776 184 |  |
 <!-- /tableau -->
 
 <!-- p. 72 -->
@@ -2211,28 +2209,28 @@ En 2017, le montant reversé au budget général s’est élevé à 438,8 M€, 
 
 ### 2016 / AUTORISATIONS D’ENGAGEMENT
 
-<!-- tableau id=p072-t255 pages=72 -->
+<!-- tableau id=p072-t255 pages=72 lignes="Prévision LFI 2016|Consommation 2016" -->
 2016 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l'action / sous-action Prévision LFI 2016 Consommation 2016 | Titre 3 Dépenses de fonctionnement | Total y.c. FDC et ADP |
-| --- | --- | --- |
-| 01 – Désendettement de l'État | 440 541 249 | 440 541 249 |
-|  | 440 541 249 | 440 541 249 |
-| Total des AE prévues en LFI | 440 541 249 | 440 541 249 |
-| Total des AE consommées | 440 541 249 | 440 541 249 |
+| Numéro et intitulé de l'action / sous-action |  | Titre 3 Dépenses de fonctionnement | Total y.c. FDC et ADP |
+| --- | --- | --- | --- |
+| 01 – Désendettement de l'État | Prévision LFI 2016 | 440 541 249 | 440 541 249 |
+| + | Consommation 2016 | 440 541 249 | 440 541 249 |
+| Total des AE prévues en LFI |  | 440 541 249 | 440 541 249 |
+| Total des AE consommées |  | 440 541 249 | 440 541 249 |
 <!-- /tableau -->
 
 ### 2016 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p072-t398 pages=72 -->
+<!-- tableau id=p072-t398 pages=72 lignes="Prévision LFI 2016|Consommation 2016" -->
 2016 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action / sous-action Prévision LFI 2016 Consommation 2016 | Titre 3 Dépenses de fonctionnement | Total y.c. FDC et ADP |
-| --- | --- | --- |
-| 01 – Désendettement de l'État | 440 541 249 | 440 541 249 |
-|  | 440 541 249 | 440 541 249 |
-| Total des CP prévus en LFI | 440 541 249 | 440 541 249 |
-| Total des CP consommés | 440 541 249 | 440 541 249 |
+| Numéro et intitulé de l'action / sous-action |  | Titre 3 Dépenses de fonctionnement | Total y.c. FDC et ADP |
+| --- | --- | --- | --- |
+| 01 – Désendettement de l'État | Prévision LFI 2016 | 440 541 249 | 440 541 249 |
+| + | Consommation 2016 | 440 541 249 | 440 541 249 |
+| Total des CP prévus en LFI |  | 440 541 249 | 440 541 249 |
+| Total des CP consommés |  | 440 541 249 | 440 541 249 |
 <!-- /tableau -->
 
 <!-- p. 73 -->
@@ -2262,18 +2260,18 @@ PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
 ### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-<!-- tableau id=p074-t224 pages=74 -->
+<!-- tableau id=p074-t224 pages=74 lignes="Prévision LFI|Consommation" -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI Consommation | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 – Désendettement de l'État |  | 438 776 184 | 438 776 184 |  | 438 776 184 | 438 776 184 |
-|  |  | 438 776 184 | 438 776 184 |  | 438 776 184 | 438 776 184 |
-| Total des crédits prévus en LFI |  | 438 776 184 | 438 776 184 |  | 438 776 184 | 438 776 184 |
-| Ouvertures / annulations y.c. FDC et ADP |  |  |  |  |  |  |
-| Total des crédits ouverts |  | 438 776 184 | 438 776 184 |  | 438 776 184 | 438 776 184 |
-| Total des crédits consommés |  | 438 776 184 | 438 776 184 |  | 438 776 184 | 438 776 184 |
-| Crédits ouverts - crédits consommés |  | 0 | 0 |  | 0 | 0 |
+| Numéro et intitulé de l’action / sous-action |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Désendettement de l'État | Prévision LFI |  | 438 776 184 | 438 776 184 |  | 438 776 184 | 438 776 184 |
+| + | Consommation |  | 438 776 184 | 438 776 184 |  | 438 776 184 | 438 776 184 |
+| Total des crédits prévus en LFI |  |  | 438 776 184 | 438 776 184 |  | 438 776 184 | 438 776 184 |
+| Ouvertures / annulations y.c. FDC et ADP |  |  |  |  |  |  |  |
+| Total des crédits ouverts |  |  | 438 776 184 | 438 776 184 |  | 438 776 184 | 438 776 184 |
+| Total des crédits consommés |  |  | 438 776 184 | 438 776 184 |  | 438 776 184 | 438 776 184 |
+| Crédits ouverts - crédits consommés |  |  | 0 | 0 |  | 0 | 0 |
 <!-- /tableau -->
 
 (*) hors FDC et ADP pour les montants de la LFI

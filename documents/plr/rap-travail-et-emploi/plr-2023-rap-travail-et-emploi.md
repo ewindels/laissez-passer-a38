@@ -2460,13 +2460,13 @@ Supplémentaires). La consommation des crédits s’est élevée à 49 000 € e
 
 #### ACTION 04 – Aide exceptionnelle contrat pro
 
-<!-- tableau id=p075-t468 pages=75 -->
+<!-- tableau id=p075-t468 pages=75 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 04 – Aide exceptionnelle contrat pro
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 04 – Aide exceptionnelle contrat pro |  |  | 0 |  |  | 0 |
-|  |  |  | 0 |  |  | 0 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 04 – Aide exceptionnelle contrat pro | Prévision LFI y.c. FdC et AdP |  |  | 0 |  |  | 0 |
+| + | Réalisation |  |  | 0 |  |  | 0 |
 <!-- /tableau -->
 
 <!-- p. 76 -->
@@ -3167,13 +3167,13 @@ Il est à noter que la trésorerie de l’opérateur a décru fin 2023. La trés
 
 ##### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p091-t664 pages=91 unite="(en milliers d'euros)" -->
+<!-- tableau id=p091-t664 pages=91 unite="(en milliers d'euros)" lignes="Budget initial|Compte financier *" -->
 DÉPENSES PAR DESTINATION
 
-| Destination Budget initial Compte financier * | Personnel | Fonctionnement | Intervention | Investissement | Total |
-| --- | --- | --- | --- | --- | --- |
-| Total | 0 | 0 | 0 | 0 | 0 |
-|  | 0 | 0 | 0 | 0 | 0 |
+| Destination |  | Personnel | Fonctionnement | Intervention | Investissement | Total |
+| --- | --- | --- | --- | --- | --- | --- |
+| Total | Budget initial | 0 | 0 | 0 | 0 | 0 |
+| + | Compte financier * | 0 | 0 | 0 | 0 | 0 |
 
 * Étape du processus de validation du compte financier non indiquée
 <!-- /tableau -->
@@ -5881,13 +5881,13 @@ L’exécution totale du dispositif s’élève en 2023 à 31,8 M€ en crédits
 
 #### ACTION 05 – Aide exceptionnelle apprentissage
 
-<!-- tableau id=p171-t586 pages=171 -->
+<!-- tableau id=p171-t586 pages=171 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 05 – Aide exceptionnelle apprentissage
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 05 – Aide exceptionnelle apprentissage |  |  | 0 |  |  | 0 |
-|  |  |  | 0 |  |  | 0 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 05 – Aide exceptionnelle apprentissage | Prévision LFI y.c. FdC et AdP |  |  | 0 |  |  | 0 |
+| + | Réalisation |  |  | 0 |  |  | 0 |
 <!-- /tableau -->
 
 <!-- p. 172 -->
@@ -6154,15 +6154,15 @@ COMPTE DE RÉSULTAT
 
 ##### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p177-t447 pages=177 unite="(en milliers d'euros)" -->
+<!-- tableau id=p177-t447 pages=177 unite="(en milliers d'euros)" lignes="Budget initial|Compte financier *" -->
 DÉPENSES PAR DESTINATION
 
-| Destination Budget initial Compte financier * | Personnel | Fonctionnement | Intervention | Investissement | Total |
-| --- | --- | --- | --- | --- | --- |
-| Total | 447 675 | 292 092 | 0 | 59 895 | 799 662 |
-|  | 451 146 | 322 171 | 0 | 41 181 | 814 499 |
-| Total | 447 675 | 292 092 | 0 | 59 895 | 799 662 |
-|  | 451 146 | 322 171 | 0 | 41 181 | 814 499 |
+| Destination |  | Personnel | Fonctionnement | Intervention | Investissement | Total |
+| --- | --- | --- | --- | --- | --- | --- |
+| Total | Budget initial | 447 675 | 292 092 | 0 | 59 895 | 799 662 |
+| + | Compte financier * | 451 146 | 322 171 | 0 | 41 181 | 814 499 |
+| Total | Budget initial | 447 675 | 292 092 | 0 | 59 895 | 799 662 |
+| + | Compte financier * | 451 146 | 322 171 | 0 | 41 181 | 814 499 |
 
 * Étape du processus de validation du compte financier non indiquée
 <!-- /tableau -->
@@ -6283,15 +6283,15 @@ Le solde de trésorerie s’établit à 3,97 M € au 31/12/2023 soit 152 jours 
 
 ##### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p180-t307 pages=180 unite="(en milliers d'euros)" -->
+<!-- tableau id=p180-t307 pages=180 unite="(en milliers d'euros)" lignes="Budget initial|Compte financier *" -->
 DÉPENSES PAR DESTINATION
 
-| Destination Budget initial Compte financier * | Personnel | Fonctionnement | Intervention | Investissement | Total |
-| --- | --- | --- | --- | --- | --- |
-| Budget initial 2022 | 5 622 | 3 089 | 0 | 416 | 9 127 |
-|  | 0 | 0 | 0 | 0 | 0 |
-| Total | 5 622 | 3 089 | 0 | 416 | 9 127 |
-|  | 0 | 0 | 0 | 0 | 0 |
+| Destination |  | Personnel | Fonctionnement | Intervention | Investissement | Total |
+| --- | --- | --- | --- | --- | --- | --- |
+| Budget initial 2022 | Budget initial | 5 622 | 3 089 | 0 | 416 | 9 127 |
+| + | Compte financier * | 0 | 0 | 0 | 0 | 0 |
+| Total | Budget initial | 5 622 | 3 089 | 0 | 416 | 9 127 |
+| + | Compte financier * | 0 | 0 | 0 | 0 | 0 |
 
 * Étape du processus de validation du compte financier non indiquée
 <!-- /tableau -->
@@ -6429,15 +6429,15 @@ Au regard des engagements passés et nouveaux de France compétences et du dynam
 
 ##### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p183-t708 pages=183 unite="(en milliers d'euros)" -->
+<!-- tableau id=p183-t708 pages=183 unite="(en milliers d'euros)" lignes="Budget initial|Compte financier *" -->
 DÉPENSES PAR DESTINATION
 
-| Destination Budget initial Compte financier * | Personnel | Fonctionnement | Intervention | Investissement | Total |
-| --- | --- | --- | --- | --- | --- |
-| BI 2023 | 9 366 | 66 140 | 14 880 347 | 3 569 | 14 959 421 |
-|  | 9 090 | 19 103 | 15 410 000 | 4 122 | 15 442 315 |
-| Total | 9 366 | 66 140 | 14 880 347 | 3 569 | 14 959 421 |
-|  | 9 090 | 19 103 | 15 410 000 | 4 122 | 15 442 315 |
+| Destination |  | Personnel | Fonctionnement | Intervention | Investissement | Total |
+| --- | --- | --- | --- | --- | --- | --- |
+| BI 2023 | Budget initial | 9 366 | 66 140 | 14 880 347 | 3 569 | 14 959 421 |
+| + | Compte financier * | 9 090 | 19 103 | 15 410 000 | 4 122 | 15 442 315 |
+| Total | Budget initial | 9 366 | 66 140 | 14 880 347 | 3 569 | 14 959 421 |
+| + | Compte financier * | 9 090 | 19 103 | 15 410 000 | 4 122 | 15 442 315 |
 
 * Soumis à certification du commissaire aux comptes
 <!-- /tableau -->
@@ -7370,13 +7370,13 @@ Le montant des restes à payer du programme 111 (Engagements non couverts par de
 
 #### ACTION 01 – Santé et sécurité au travail
 
-<!-- tableau id=p213-t208 pages=213 -->
+<!-- tableau id=p213-t208 pages=213 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 01 – Santé et sécurité au travail
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 – Santé et sécurité au travail |  | 23 730 000 | 23 730 000 |  | 24 030 000 | 24 030 000 |
-|  |  | 23 723 302 | 23 723 302 |  | 24 241 917 | 24 241 917 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Santé et sécurité au travail | Prévision LFI y.c. FdC et AdP |  | 23 730 000 | 23 730 000 |  | 24 030 000 | 24 030 000 |
+| + | Réalisation |  | 23 723 302 | 23 723 302 |  | 24 241 917 | 24 241 917 |
 <!-- /tableau -->
 
 ##### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -7451,13 +7451,13 @@ Les dépenses concernent la recherche et l’exploitation des études :
 
 #### ACTION 02 – Qualité et effectivité du droit
 
-<!-- tableau id=p214-t640 pages=214 -->
+<!-- tableau id=p214-t640 pages=214 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 02 – Qualité et effectivité du droit
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 02 – Qualité et effectivité du droit |  | 18 532 243 | 18 532 243 |  | 18 532 243 | 18 532 243 |
-|  |  | 10 201 215 | 10 201 215 |  | 9 222 483 | 9 222 483 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 02 – Qualité et effectivité du droit | Prévision LFI y.c. FdC et AdP |  | 18 532 243 | 18 532 243 |  | 18 532 243 | 18 532 243 |
+| + | Réalisation |  | 10 201 215 | 10 201 215 |  | 9 222 483 | 9 222 483 |
 <!-- /tableau -->
 
 <!-- p. 215 -->
@@ -7616,13 +7616,13 @@ L’année 2023 a vu le paiement de la deuxième année de la convention trienna
 
 #### ACTION 04 – Lutte contre le travail illégal
 
-<!-- tableau id=p218-t548 pages=218 -->
+<!-- tableau id=p218-t548 pages=218 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 04 – Lutte contre le travail illégal
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 04 – Lutte contre le travail illégal |  |  | 0 |  |  | 0 |
-|  |  |  | 0 |  |  | 0 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 04 – Lutte contre le travail illégal | Prévision LFI y.c. FdC et AdP |  |  | 0 |  |  | 0 |
+| + | Réalisation |  |  | 0 |  |  | 0 |
 <!-- /tableau -->
 
 L’action 04 « Lutte contre le travail illégal » ne porte pas de crédit. C’est cette action qui sous-tend l’action de l’inspection du travail, dont les crédits de rémunération et les moyens de fonctionnement sont portés désormais par le programme 155 « Conception, gestion et évaluation des politiques de l’emploi et du travail » de la mission « travail et emploi ».
@@ -9409,13 +9409,13 @@ Les dépenses de fonctionnement exécutées sur cette action en administration c
 
 #### ACTION 08 – Fonctionnement des services
 
-<!-- tableau id=p264-t425 pages=264 -->
+<!-- tableau id=p264-t425 pages=264 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 08 – Fonctionnement des services
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 08 – Fonctionnement des services |  | 2 588 993 | 2 588 993 |  | 2 806 472 | 2 806 472 |
-|  |  | 3 204 597 | 3 204 597 |  | 3 155 086 | 3 155 086 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 08 – Fonctionnement des services | Prévision LFI y.c. FdC et AdP |  | 2 588 993 | 2 588 993 |  | 2 806 472 | 2 806 472 |
+| + | Réalisation |  | 3 204 597 | 3 204 597 |  | 3 155 086 | 3 155 086 |
 <!-- /tableau -->
 
 En LFI 2023, l’action n° 08 porte, pour le Ministère en charge du travail, les crédits relatifs :
@@ -9483,13 +9483,13 @@ En LFI 2023, un montant de 193 306 € en AE et 193 280 € en CP avait été pr
 
 #### ACTION 09 – Systèmes d'information
 
-<!-- tableau id=p266-t414 pages=266 -->
+<!-- tableau id=p266-t414 pages=266 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 09 – Systèmes d'information
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 09 – Systèmes d'information |  | 43 909 677 | 43 909 677 |  | 39 407 643 | 39 407 643 |
-|  |  | 46 314 134 | 46 314 134 |  | 41 274 334 | 41 274 334 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 09 – Systèmes d'information | Prévision LFI y.c. FdC et AdP |  | 43 909 677 | 43 909 677 |  | 39 407 643 | 39 407 643 |
+| + | Réalisation |  | 46 314 134 | 46 314 134 |  | 41 274 334 | 41 274 334 |
 <!-- /tableau -->
 
 L’action n° 09 porte les dépenses liées aux systèmes d’information dans le champ des projets applicatifs des domaines travail, emploi et formation professionnelle (étude, développement, maintenance) et à l’informatique statistique. Ces dépenses ne concernent que l’administration centrale.
@@ -9569,13 +9569,13 @@ S’agissant des dépenses effectuées par les services déconcentrés, les cré
 
 #### ACTION 11 – Communication
 
-<!-- tableau id=p268-t502 pages=268 -->
+<!-- tableau id=p268-t502 pages=268 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 11 – Communication
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 11 – Communication |  | 9 719 906 | 9 719 906 |  | 9 792 413 | 9 792 413 |
-|  |  | 7 877 111 | 7 877 111 |  | 7 438 023 | 7 438 023 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 11 – Communication | Prévision LFI y.c. FdC et AdP |  | 9 719 906 | 9 719 906 |  | 9 792 413 | 9 792 413 |
+| + | Réalisation |  | 7 877 111 | 7 877 111 |  | 7 438 023 | 7 438 023 |
 <!-- /tableau -->
 
 L’action n° 11 couvre les dépenses de communication se rapportant aux champs du travail, de l’emploi, de la formation professionnelle et du dialogue social.
@@ -9736,13 +9736,13 @@ En 2023, les dépenses d’intervention de l’action 12 se sont élevées à 54
 
 #### ACTION 13 – Politique des ressources humaines
 
-<!-- tableau id=p273-t167 pages=273 -->
+<!-- tableau id=p273-t167 pages=273 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 13 – Politique des ressources humaines
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 13 – Politique des ressources humaines |  | 28 647 124 | 28 647 124 |  | 27 717 882 | 27 717 882 |
-|  |  | 26 638 466 | 26 638 466 |  | 27 094 568 | 27 094 568 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 13 – Politique des ressources humaines | Prévision LFI y.c. FdC et AdP |  | 28 647 124 | 28 647 124 |  | 27 717 882 | 27 717 882 |
+| + | Réalisation |  | 26 638 466 | 26 638 466 |  | 27 094 568 | 27 094 568 |
 <!-- /tableau -->
 
 L’action n° 13 regroupe les dépenses de personnel hors masse salariale suivantes :
@@ -10216,15 +10216,15 @@ AUTORISATIONS BUDGÉTAIRES
 
 ##### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p286-t151 pages=286 unite="(en milliers d'euros)" -->
+<!-- tableau id=p286-t151 pages=286 unite="(en milliers d'euros)" lignes="Budget initial|Compte financier *" -->
 DÉPENSES PAR DESTINATION
 
-| Destination Budget initial › Compte financier * | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| INTEFP | 8 310 | 8 454 | 8 217 | 0 | 0 | 1 652 | 2 247 | 18 415 | 18 774 |
-|  | 7 928 | 7 921 | 7 035 | 0 | 0 | 1 616 | 2 050 | 17 465 | 17 013 |
-| Total | 8 310 | 8 454 | 8 217 | 0 | 0 | 1 652 | 2 247 | 18 415 | 18 774 |
-|  | 7 928 | 7 921 | 7 035 | 0 | 0 | 1 616 | 2 050 | 17 465 | 17 013 |
+| Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| INTEFP | Budget initial | 8 310 | 8 454 | 8 217 | 0 | 0 | 1 652 | 2 247 | 18 415 | 18 774 |
+| + | Compte financier * | 7 928 | 7 921 | 7 035 | 0 | 0 | 1 616 | 2 050 | 17 465 | 17 013 |
+| Total | Budget initial | 8 310 | 8 454 | 8 217 | 0 | 0 | 1 652 | 2 247 | 18 415 | 18 774 |
+| + | Compte financier * | 7 928 | 7 921 | 7 035 | 0 | 0 | 1 616 | 2 050 | 17 465 | 17 013 |
 
 * Voté
 <!-- /tableau -->

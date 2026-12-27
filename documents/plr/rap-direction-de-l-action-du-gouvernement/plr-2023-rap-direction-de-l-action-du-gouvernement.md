@@ -2767,13 +2767,13 @@ Par ailleurs, le MENJS a reversé au budget général 81 022 € correspondant a
 
 #### ACTION 10 – Soutien
 
-<!-- tableau id=p070-t180 pages=70 -->
+<!-- tableau id=p070-t180 pages=70 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 10 – Soutien
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 10 – Soutien | 50 132 602 | 79 052 774 | 129 185 376 | 50 132 602 | 94 228 805 | 144 361 407 |
-|  | 46 292 931 | 68 054 008 | 114 346 939 | 46 292 931 | 91 647 787 | 137 940 718 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 10 – Soutien | Prévision LFI y.c. FdC et AdP | 50 132 602 | 79 052 774 | 129 185 376 | 50 132 602 | 94 228 805 | 144 361 407 |
+| + | Réalisation | 46 292 931 | 68 054 008 | 114 346 939 | 46 292 931 | 91 647 787 | 137 940 718 |
 <!-- /tableau -->
 
 La direction des services administratifs et financiers de la Première ministre (DSAF) exerce les missions d’administration générale destinées à fournir les moyens de leur fonctionnement à la Première ministre et aux membres du Gouvernement placés auprès d’elle, à leurs cabinets, aux services qui relèvent de son autorité et aux entités qui lui sont budgétairement rattachées, sous réserve de leurs attributions.
@@ -2922,13 +2922,13 @@ Trois fonds de concours ont porté des dépenses en 2023 : -1-1-00499 « Contrib
 
 #### ACTION 11 – Stratégie et prospective
 
-<!-- tableau id=p074-t180 pages=74 -->
+<!-- tableau id=p074-t180 pages=74 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 11 – Stratégie et prospective
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 11 – Stratégie et prospective | 14 656 655 | 9 274 044 | 23 930 699 | 14 656 655 | 9 274 044 | 23 930 699 |
-|  | 13 793 577 | 7 215 255 | 21 008 832 | 13 793 577 | 6 584 787 | 20 378 364 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 11 – Stratégie et prospective | Prévision LFI y.c. FdC et AdP | 14 656 655 | 9 274 044 | 23 930 699 | 14 656 655 | 9 274 044 | 23 930 699 |
+| + | Réalisation | 13 793 577 | 7 215 255 | 21 008 832 | 13 793 577 | 6 584 787 | 20 378 364 |
 <!-- /tableau -->
 
 L’action 11 porte les crédits de France Stratégie, nom d’usage du Commissariat général à la stratégie et à la prospective (CGSP), organisme de d’étude, de prospective et de concertation placé auprès de la Première ministre créé par le décret n° 2013-333 du 22 avril 2013. France Stratégie est à la fois un outil de concertation au service du débat social et citoyen et un outil de pilotage stratégique au service de l’exécutif. France Stratégie est également chargé de coordonner un réseau de sept organismes : le Conseil d’analyse économique (CAE), le Conseil d’orientation des retraites (COR), le Conseil d’orientation pour l’emploi (COE), le Haut Conseil de la famille, de l’enfance et de l’âge (HCFEA), le Haut Conseil pour l’avenir de l’assurance maladie (HCAAM), le Haut Conseil du financement de la protection sociale (HCFiPS) et le Centre d’études prospectives et d’informations internationales (CEPII). Les huit organismes du réseau qu’anime France Stratégie font partie du périmètre budgétaire de l’action 11 « Stratégie et prospective ».
@@ -3016,13 +3016,13 @@ S’agissant des fonds de concours, 0,02 M€ ont été versés en 2023 sur le f
 
 #### ACTION 13 – Ordre de la Légion d'honneur
 
-<!-- tableau id=p076-t307 pages=76 -->
+<!-- tableau id=p076-t307 pages=76 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 13 – Ordre de la Légion d'honneur
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 13 – Ordre de la Légion d'honneur |  | 29 640 062 | 29 640 062 |  | 29 640 062 | 29 640 062 |
-|  |  | 29 211 467 | 29 211 467 |  | 29 211 467 | 29 211 467 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 13 – Ordre de la Légion d'honneur | Prévision LFI y.c. FdC et AdP |  | 29 640 062 | 29 640 062 |  | 29 640 062 | 29 640 062 |
+| + | Réalisation |  | 29 211 467 | 29 211 467 |  | 29 211 467 | 29 211 467 |
 <!-- /tableau -->
 
 L’action de la Grande chancellerie de la Légion d’honneur est détaillée dans la partie « Opérateurs » du présent rapport annuel de performance.
@@ -5784,13 +5784,13 @@ Parallèlement à la refonte de son site, l’institution a financé en 2023 :
 
 #### ACTION 06 – Autres autorités indépendantes
 
-<!-- tableau id=p149-t180 pages=149 -->
+<!-- tableau id=p149-t180 pages=149 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 06 – Autres autorités indépendantes
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 06 – Autres autorités indépendantes | 3 883 560 | 1 556 887 | 5 440 447 | 3 883 560 | 1 556 887 | 5 440 447 |
-|  | 2 920 043 | 1 155 186 | 4 075 228 | 2 920 043 | 1 183 484 | 4 103 527 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 06 – Autres autorités indépendantes | Prévision LFI y.c. FdC et AdP | 3 883 560 | 1 556 887 | 5 440 447 | 3 883 560 | 1 556 887 | 5 440 447 |
+| + | Réalisation | 2 920 043 | 1 155 186 | 4 075 228 | 2 920 043 | 1 183 484 | 4 103 527 |
 <!-- /tableau -->
 
 L’action 06 porte les moyens de trois autorités indépendantes : la Commission d’accès aux documents administratifs, le Comité consultatif national d’éthique pour les sciences de la vie et de la santé et la Commission nationale consultative des droits de l’Homme.
@@ -5875,13 +5875,13 @@ Des difficultés d’identification bancaire peuvent conduire à des décalages 
 
 #### ACTION 09 – Défenseur des droits
 
-<!-- tableau id=p151-t344 pages=151 -->
+<!-- tableau id=p151-t344 pages=151 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 09 – Défenseur des droits
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 09 – Défenseur des droits | 19 097 856 | 8 259 906 | 27 357 762 | 19 097 856 | 8 259 906 | 27 357 762 |
-|  | 19 207 779 | 7 660 447 | 26 868 227 | 19 207 779 | 7 797 976 | 27 005 755 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 09 – Défenseur des droits | Prévision LFI y.c. FdC et AdP | 19 097 856 | 8 259 906 | 27 357 762 | 19 097 856 | 8 259 906 | 27 357 762 |
+| + | Réalisation | 19 207 779 | 7 660 447 | 26 868 227 | 19 207 779 | 7 797 976 | 27 005 755 |
 <!-- /tableau -->
 
 L’article 71-1 de la Constitution, issu de la loi constitutionnelle n° 2008-724 du 23 juillet 2008, a institué un Défenseur des droits en vue d’apporter un fondement constitutionnel à la mission de protection des droits et des libertés. Depuis le 1er mai 2011, l’institution regroupe les missions de quatre anciennes autorités, à savoir le Médiateur de la République, la Haute autorité de lutte contre les discriminations et pour l’égalité, le Défenseur des enfants et la Commission nationale de déontologie de la sécurité. L’institution du Défenseur des droits a pour mission la défense des droits des usagers des services publics, la lutte contre toute forme de discrimination prohibée par la loi ou par un engagement international. Elle est, par ailleurs, chargée d’assurer la défense et la promotion des droits de l’enfant. Elle doit également veiller au respect de la déontologie par les personnes exerçant des activités de sécurité sur le territoire de la République. Enfin, elle a l’obligation d’orienter et de protéger les lanceurs d’alerte, mission par ailleurs récemment renforcée par le législateur. Madame Claire Hédon a été nommée Défenseure des droits par décret du 22 juillet 2020. Elle est assistée de quatre adjoints désignés, sur sa proposition, par le Premier ministre. L’un reprend le titre de « Défenseur des enfants », le deuxième est chargé de la déontologie dans le domaine de la sécurité, le troisième de la lutte contre les discriminations, le quatrième, depuis 2022, de l’accompagnement des lanceurs d’alerte. Elle est entourée également d’un délégué général à la médiation. Elle s’appuie aussi sur trois collèges qu’elle préside et sur des directions (métiers et administrative) placées sous son autorité. L’institution dispose parallèlement de près de six cents délégués bénévoles répartis sur l’ensemble du territoire national. Ces derniers assurent des permanences d’accueil du public, examinent la recevabilité des demandes reçues et aident les réclamants à résoudre leurs difficultés en traitant directement leur litige ou en les orientant vers les structures compétentes.

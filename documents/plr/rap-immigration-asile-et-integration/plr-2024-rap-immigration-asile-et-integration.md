@@ -1542,13 +1542,13 @@ Le fonds asile, migration et intégration (FAMI) a permis de contribuer au finan
 
 #### ACTION 03 – Lutte contre l'immigration irrégulière
 
-<!-- tableau id=p045-t510 pages=45 -->
+<!-- tableau id=p045-t510 pages=45 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 03 – Lutte contre l'immigration irrégulière
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 03 – Lutte contre l'immigration irrégulière |  | 326 203 247 | 326 203 247 |  | 286 946 019 | 286 946 019 |
-|  |  | 150 193 030 | 150 193 030 |  | 166 465 687 | 166 465 687 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 03 – Lutte contre l'immigration irrégulière | Prévision LFI y.c. FdC et AdP |  | 326 203 247 | 326 203 247 |  | 286 946 019 | 286 946 019 |
+| + | Réalisation |  | 150 193 030 | 150 193 030 |  | 166 465 687 | 166 465 687 |
 <!-- /tableau -->
 
 ##### CONTRIBUTION AU PLAN DE RELANCE
@@ -1659,13 +1659,13 @@ Par ailleurs, 8,5 M€ en AE et 7 M€ en CP ont été consommés au titre des f
 
 #### ACTION 04 – Soutien
 
-<!-- tableau id=p048-t722 pages=48 -->
+<!-- tableau id=p048-t722 pages=48 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 04 – Soutien
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 04 – Soutien |  | 79 961 960 | 79 961 960 |  | 79 364 647 | 79 364 647 |
-|  |  | 87 991 996 | 87 991 996 |  | 71 733 355 | 71 733 355 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 04 – Soutien | Prévision LFI y.c. FdC et AdP |  | 79 961 960 | 79 961 960 |  | 79 364 647 | 79 364 647 |
+| + | Réalisation |  | 87 991 996 | 87 991 996 |  | 71 733 355 | 71 733 355 |
 <!-- /tableau -->
 
 <!-- p. 49 -->
@@ -3004,13 +3004,13 @@ Les dépenses inscrites en réalisation pour 0,87 M€ en AE et 0,55 M€ en CP 
 
 #### ACTION 14 – Accès à la nationalité française
 
-<!-- tableau id=p085-t167 pages=85 -->
+<!-- tableau id=p085-t167 pages=85 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 14 – Accès à la nationalité française
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 14 – Accès à la nationalité française |  | 1 364 409 | 1 364 409 |  | 1 311 966 | 1 311 966 |
-|  |  | 1 179 640 | 1 179 640 |  | 1 142 882 | 1 142 882 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 14 – Accès à la nationalité française | Prévision LFI y.c. FdC et AdP |  | 1 364 409 | 1 364 409 |  | 1 311 966 | 1 311 966 |
+| + | Réalisation |  | 1 179 640 | 1 179 640 |  | 1 142 882 | 1 142 882 |
 <!-- /tableau -->
 
 Les crédits de cette action sont destinés aux dépenses de fonctionnement de la sous-direction de l’accès à la nationalité française (SDANF). Ils ont été exécutés à hauteur de 1,18 M€ en AE et 1,14 M€ en CP.

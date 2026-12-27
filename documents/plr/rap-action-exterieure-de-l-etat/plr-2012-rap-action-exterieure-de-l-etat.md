@@ -5975,13 +5975,13 @@ Le BP 2012 de l’EPIC Campus France prévoyait des investissements à hauteur d
 
 ### DÉPENSES 2012 DE L’OPÉRATEUR PAR DESTINATION
 
-<!-- tableau id=p184-t179 pages=184 unite="(en milliers d’euros)" -->
+<!-- tableau id=p184-t179 pages=184 unite="(en milliers d’euros)" lignes=Prévision|Consommation -->
 Avertissement : Les dépenses 2012 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
 
-| Destination Prévision Consommation | Personnel | Fonctionnement | Intervention | Investissement | Total |
-| --- | --- | --- | --- | --- | --- |
-| Programmes 185, 209 et 150 | 13 866 | 11 165 |  | 1 469 | 26 500 |
-|  | 13 617 | 11 049 |  | 446 | 25 112 |
+| Destination |  | Personnel | Fonctionnement | Intervention | Investissement | Total |
+| --- | --- | --- | --- | --- | --- | --- |
+| Programmes 185, 209 et 150 | Prévision | 13 866 | 11 165 |  | 1 469 | 26 500 |
+| + | Consommation | 13 617 | 11 049 |  | 446 | 25 112 |
 <!-- /tableau -->
 
 Les charges non décaissables ont été déduites du fonctionnement pour un montant de 1 411 K€ en BP 2012 et de 2 105 K€ en exécution 2012.
@@ -6086,13 +6086,13 @@ Enveloppe investissement L’enveloppe d’investissement est en hausse de 762 K
 
 ### DÉPENSES 2012 DE L’OPÉRATEUR PAR DESTINATION
 
-<!-- tableau id=p187-t649 pages=187 unite="(en milliers d’euros)" -->
+<!-- tableau id=p187-t649 pages=187 unite="(en milliers d’euros)" lignes=Prévision|Consommation -->
 Avertissement : Les dépenses 2012 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
 
-| Destination Prévision Consommation | Personnel | Fonctionnement | Intervention | Investissement | Total |
-| --- | --- | --- | --- | --- | --- |
-| Programmes 185 et 224 | 19 058 | 14 689 | 30 601 | 1 091 | 65 439 |
-|  | 18 188 | 23 303 | 14 167 | 1 853 | 57 511 |
+| Destination |  | Personnel | Fonctionnement | Intervention | Investissement | Total |
+| --- | --- | --- | --- | --- | --- | --- |
+| Programmes 185 et 224 | Prévision | 19 058 | 14 689 | 30 601 | 1 091 | 65 439 |
+| + | Consommation | 18 188 | 23 303 | 14 167 | 1 853 | 57 511 |
 <!-- /tableau -->
 
 Les dotations aux amortissements et provisions ont été déduites du fonctionnement pour un montant de 1,179 M€ en prévision 2012 et 5,274 M€ en exécution.

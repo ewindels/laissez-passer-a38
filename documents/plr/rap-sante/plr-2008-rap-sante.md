@@ -2923,13 +2923,13 @@ Tableau de financement abrégé (en milliers d’euros)
 
 ### DÉPENSES 2008 DE L’OPÉRATEUR PAR DESTINATION
 
-<!-- tableau id=p092-t717 pages=92 unite="(en milliers d’euros)" -->
+<!-- tableau id=p092-t717 pages=92 unite="(en milliers d’euros)" lignes=Prévision|Consommation -->
 Avertissement : Les dépenses 2008 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actif.
 
-| Destination Prévision Consommation | Personnel | Fonctionnement | Intervention | Investissement | Total |
-| --- | --- | --- | --- | --- | --- |
-|  | 5 840 | 2 948 | 0 | 1 205 | 9 993 |
-|  | 5 422 | 3 231 | 0 | 1 074 | 9 727 |
+| Destination |  | Personnel | Fonctionnement | Intervention | Investissement | Total |
+| --- | --- | --- | --- | --- | --- | --- |
+|  | Prévision | 5 840 | 2 948 | 0 | 1 205 | 9 993 |
+| + | Consommation | 5 422 | 3 231 | 0 | 1 074 | 9 727 |
 <!-- /tableau -->
 
 <!-- p. 93 -->
@@ -3003,13 +3003,13 @@ Tableau de financement abrégé (en milliers d’euros)
 
 ### DÉPENSES 2008 DE L’OPÉRATEUR PAR DESTINATION
 
-<!-- tableau id=p094-t717 pages=94 unite="(en milliers d’euros)" -->
+<!-- tableau id=p094-t717 pages=94 unite="(en milliers d’euros)" lignes=Prévision|Consommation -->
 Avertissement : Les dépenses 2008 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actif.
 
-| Destination Prévision Consommation | Personnel | Fonctionnement | Intervention | Investissement | Total |
-| --- | --- | --- | --- | --- | --- |
-|  | 40 386 | 9 531 | 0 | 399 | 50 316 |
-|  | 11 883 | 5 951 | 0 | 54 | 17 888 |
+| Destination |  | Personnel | Fonctionnement | Intervention | Investissement | Total |
+| --- | --- | --- | --- | --- | --- | --- |
+|  | Prévision | 40 386 | 9 531 | 0 | 399 | 50 316 |
+| + | Consommation | 11 883 | 5 951 | 0 | 54 | 17 888 |
 <!-- /tableau -->
 
 <!-- p. 95 -->
@@ -3933,13 +3933,13 @@ Compte de résultat (en milliers d’euros)
 
 ### DÉPENSES 2008 DE L’OPÉRATEUR PAR DESTINATION
 
-<!-- tableau id=p123-t633 pages=123 unite="(en milliers d’euros)" -->
+<!-- tableau id=p123-t633 pages=123 unite="(en milliers d’euros)" lignes=Prévision|Consommation -->
 Avertissement : Les dépenses 2008 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actif.
 
-| Destination Prévision Consommation | Personnel | Fonctionnement | Intervention | Investissement | Total |
-| --- | --- | --- | --- | --- | --- |
-|  |  | 510 |  |  | 510 |
-|  |  | 510 |  |  | 510 |
+| Destination |  | Personnel | Fonctionnement | Intervention | Investissement | Total |
+| --- | --- | --- | --- | --- | --- | --- |
+|  | Prévision |  | 510 |  |  | 510 |
+| + | Consommation |  | 510 |  |  | 510 |
 <!-- /tableau -->
 
 <!-- p. 124 -->

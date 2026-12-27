@@ -3973,19 +3973,19 @@ En investissement, l’écart entre la prévision et l’exécution est principa
 
 Avertissement
 
-<!-- tableau id=p110-t184 pages=110 unite="(en milliers d’euros)" -->
+<!-- tableau id=p110-t184 pages=110 unite="(en milliers d’euros)" lignes="Budget initial 2016|Compte de résultat 2016 (1)" -->
 Les dépenses présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
 
-| Destination › Budget initial 2016 Compte de résultat 2016 (1) | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Bâtiments et domaines | 1 004 |  | 17 368 |  |  |  | 3 488 | 1 004 | 21 860 |
-| Collections et activités scientifiques | 5 743 |  | 2 036 |  |  |  | 1 663 | 5 743 | 9 442 |
-| Fonctions support | 4 933 |  | 4 063 |  |  |  | 611 | 4 933 | 9 607 |
-|  | 16 051 | 22 523 | 34 054 |  |  | 9 453 | 7 355 | 48 027 | 57 460 |
-| Programmation, production culturelle et scientifique | 2 322 |  | 8 096 |  |  |  | 317 | 2 322 | 10 735 |
-| Publics | 2 411 |  | 2 681 |  |  |  | 178 | 2 411 | 5 270 |
-| Budget initial 2016 | 16 413 |  | 34 244 |  |  |  | 6 257 | 16 413 | 56 914 |
-| Compte financier 2016 (1) | 16 051 | 22 523 | 34 054 |  |  | 9 453 | 7 355 | 48 027 | 57 460 |
+| Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Bâtiments et domaines |  | 1 004 |  | 17 368 |  |  |  | 3 488 | 1 004 | 21 860 |
+| Collections et activités scientifiques |  | 5 743 |  | 2 036 |  |  |  | 1 663 | 5 743 | 9 442 |
+| Fonctions support | Budget initial 2016 | 4 933 |  | 4 063 |  |  |  | 611 | 4 933 | 9 607 |
+| + | Compte de résultat 2016 (1) | 16 051 | 22 523 | 34 054 |  |  | 9 453 | 7 355 | 48 027 | 57 460 |
+| Programmation, production culturelle et scientifique |  | 2 322 |  | 8 096 |  |  |  | 317 | 2 322 | 10 735 |
+| Publics |  | 2 411 |  | 2 681 |  |  |  | 178 | 2 411 | 5 270 |
+| Budget initial 2016 |  | 16 413 |  | 34 244 |  |  |  | 6 257 | 16 413 | 56 914 |
+| Compte financier 2016 (1) |  | 16 051 | 22 523 | 34 054 |  |  | 9 453 | 7 355 | 48 027 | 57 460 |
 <!-- /tableau -->
 
 (1) Voté ou soumis à l’approbation du conseil d’administration ou soumis à certification du commissaire aux comptes.
@@ -4783,20 +4783,20 @@ Le taux d’exécution des dépenses d’investissement s’élève à 60,3 % pa
 
 Avertissement
 
-<!-- tableau id=p126-t196 pages=126 unite="(en milliers d’euros)" -->
+<!-- tableau id=p126-t196 pages=126 unite="(en milliers d’euros)" lignes="Budget initial 2016|Compte de résultat 2016 (1)" -->
 Les dépenses présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
 
-| Destination › Budget initial 2016 Compte de résultat 2016 (1) | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Conseil, expertise, formation | 1 018 | 865 | 865 |  |  |  |  | 1 883 | 1 883 |
-| Diagnostics | 22 895 | 15 509 | 15 509 |  |  |  |  | 38 404 | 38 404 |
-| Fonctions support | 24 271 | 23 448 | 23 448 |  |  | 1 469 | 1 469 | 49 188 | 49 188 |
-|  | 97 265 | 51 081 | 60 421 |  |  | 1 691 | 1 389 | 150 037 | 159 075 |
-| Fouilles | 39 528 | 15 892 | 15 892 |  |  |  |  | 55 420 | 55 420 |
-| Recherche | 8 027 | 1 141 | 1 141 |  |  | 120 | 120 | 9 288 | 9 288 |
-| Valorisation, diffusion culturelle | 2 865 | 2 102 | 2 102 |  |  | 6 | 6 | 4 973 | 4 973 |
-| Budget initial 2016 | 98 604 | 58 957 | 58 957 |  |  | 1 595 | 1 595 | 159 156 | 159 156 |
-| Compte financier 2016 (1) | 97 265 | 51 081 | 60 421 |  |  | 1 691 | 1 389 | 150 037 | 159 075 |
+| Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Conseil, expertise, formation |  | 1 018 | 865 | 865 |  |  |  |  | 1 883 | 1 883 |
+| Diagnostics |  | 22 895 | 15 509 | 15 509 |  |  |  |  | 38 404 | 38 404 |
+| Fonctions support | Budget initial 2016 | 24 271 | 23 448 | 23 448 |  |  | 1 469 | 1 469 | 49 188 | 49 188 |
+| + | Compte de résultat 2016 (1) | 97 265 | 51 081 | 60 421 |  |  | 1 691 | 1 389 | 150 037 | 159 075 |
+| Fouilles |  | 39 528 | 15 892 | 15 892 |  |  |  |  | 55 420 | 55 420 |
+| Recherche |  | 8 027 | 1 141 | 1 141 |  |  | 120 | 120 | 9 288 | 9 288 |
+| Valorisation, diffusion culturelle |  | 2 865 | 2 102 | 2 102 |  |  | 6 | 6 | 4 973 | 4 973 |
+| Budget initial 2016 |  | 98 604 | 58 957 | 58 957 |  |  | 1 595 | 1 595 | 159 156 | 159 156 |
+| Compte financier 2016 (1) |  | 97 265 | 51 081 | 60 421 |  |  | 1 691 | 1 389 | 150 037 | 159 075 |
 <!-- /tableau -->
 
 (1) Voté ou soumis à l’approbation du conseil d’administration ou soumis à certification du commissaire aux comptes.
@@ -5568,19 +5568,19 @@ Le prélèvement sur le fonds de roulement comptable de l’établissement à ha
 
 Avertissement
 
-<!-- tableau id=p142-t336 pages=142 unite="(en milliers d’euros)" -->
+<!-- tableau id=p142-t336 pages=142 unite="(en milliers d’euros)" lignes="Budget initial 2016|Compte de résultat 2016 (1)" -->
 Les dépenses présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
 
-| Destination › Budget initial 2016 Compte de résultat 2016 (1) | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Axe 1: Accueillir, transmettre, fidéliser | 18 528 | 6 602 | 6 214 |  |  | 11 952 | 13 551 | 37 082 | 38 293 |
-| Axe 2: Enrichir, conserver, rechercher, diffuser | 13 370 | 4 922 | 4 947 |  |  | 30 | 30 | 18 322 | 18 347 |
-| Axe 3: Rénover, agrandir, sécuriser | 55 583 | 12 647 | 12 105 |  |  | 918 | 1 243 | 69 148 | 68 931 |
-| Axe 4: adapter, moderniser, optimiser | 7 629 | 25 796 | 35 034 |  |  | 45 504 | 46 929 | 78 929 | 89 592 |
-| Fonctions support | 17 669 | 10 537 | 10 008 |  |  | 2 944 | 2 464 | 31 150 | 30 141 |
-|  | 111 296 | 60 612 | 64 115 |  |  | 51 467 | 59 477 | 223 375 | 234 888 |
-| Budget initial 2016 | 112 779 | 60 504 | 68 308 |  |  | 61 348 | 64 217 | 234 631 | 245 304 |
-| Compte financier 2016 (1) | 111 296 | 60 612 | 64 115 |  |  | 51 467 | 59 477 | 223 375 | 234 888 |
+| Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Axe 1: Accueillir, transmettre, fidéliser |  | 18 528 | 6 602 | 6 214 |  |  | 11 952 | 13 551 | 37 082 | 38 293 |
+| Axe 2: Enrichir, conserver, rechercher, diffuser |  | 13 370 | 4 922 | 4 947 |  |  | 30 | 30 | 18 322 | 18 347 |
+| Axe 3: Rénover, agrandir, sécuriser |  | 55 583 | 12 647 | 12 105 |  |  | 918 | 1 243 | 69 148 | 68 931 |
+| Axe 4: adapter, moderniser, optimiser |  | 7 629 | 25 796 | 35 034 |  |  | 45 504 | 46 929 | 78 929 | 89 592 |
+| Fonctions support | Budget initial 2016 | 17 669 | 10 537 | 10 008 |  |  | 2 944 | 2 464 | 31 150 | 30 141 |
+| + | Compte de résultat 2016 (1) | 111 296 | 60 612 | 64 115 |  |  | 51 467 | 59 477 | 223 375 | 234 888 |
+| Budget initial 2016 |  | 112 779 | 60 504 | 68 308 |  |  | 61 348 | 64 217 | 234 631 | 245 304 |
+| Compte financier 2016 (1) |  | 111 296 | 60 612 | 64 115 |  |  | 51 467 | 59 477 | 223 375 | 234 888 |
 <!-- /tableau -->
 
 (1) Voté ou soumis à l’approbation du conseil d’administration ou soumis à certification du commissaire aux comptes.
@@ -8227,20 +8227,20 @@ Pour Pleyel : - 2,7 M€ de recettes liées aux loyers perçus et 0,8 M€ de ch
 
 Avertissement
 
-<!-- tableau id=p210-t184 pages=210 unite="(en milliers d’euros)" -->
+<!-- tableau id=p210-t184 pages=210 unite="(en milliers d’euros)" lignes="Budget initial 2016|Compte de résultat 2016 (1)" -->
 Les dépenses présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
 
-| Destination › Budget initial 2016 Compte de résultat 2016 (1) | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Concerts et spectacles | 7 398 | 15 556 | 14 075 | 0 | 0 | 0 | 0 | 22 954 | 21 473 |
-| Editions, informations et Ressources numériques | 2 589 | 715 | 734 | 0 | 0 | 83 | 83 | 3 387 | 3 406 |
-| Education artistique et culturelle - Médiation | 5 985 | 2 977 | 2 977 | 0 | 0 | 29 | 33 | 8 991 | 8 995 |
-| Fonctions support (TOM) | 9 373 | 14 899 | 24 326 | 0 | 0 | 1 459 | 9 524 | 25 731 | 43 223 |
-|  | 28 956 | 46 580 | 51 813 |  |  | 8 726 | 21 310 | 84 262 | 102 079 |
-| Musées et expositions temporaires | 4 177 | 1 861 | 2 063 | 0 | 0 | 204 | 204 | 6 242 | 6 444 |
-| Valorisation culturelle et commerciale | 822 | 242 | 242 | 0 | 0 | 0 | 0 | 1 064 | 1 064 |
-| Budget initial 2016 | 30 344 | 36 250 | 44 417 | 0 | 0 | 1 775 | 9 844 | 68 369 | 84 605 |
-| Compte financier 2016 (1) | 28 956 | 46 580 | 51 813 |  |  | 8 726 | 21 310 | 84 262 | 102 079 |
+| Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Concerts et spectacles |  | 7 398 | 15 556 | 14 075 | 0 | 0 | 0 | 0 | 22 954 | 21 473 |
+| Editions, informations et Ressources numériques |  | 2 589 | 715 | 734 | 0 | 0 | 83 | 83 | 3 387 | 3 406 |
+| Education artistique et culturelle - Médiation |  | 5 985 | 2 977 | 2 977 | 0 | 0 | 29 | 33 | 8 991 | 8 995 |
+| Fonctions support (TOM) | Budget initial 2016 | 9 373 | 14 899 | 24 326 | 0 | 0 | 1 459 | 9 524 | 25 731 | 43 223 |
+| + | Compte de résultat 2016 (1) | 28 956 | 46 580 | 51 813 |  |  | 8 726 | 21 310 | 84 262 | 102 079 |
+| Musées et expositions temporaires |  | 4 177 | 1 861 | 2 063 | 0 | 0 | 204 | 204 | 6 242 | 6 444 |
+| Valorisation culturelle et commerciale |  | 822 | 242 | 242 | 0 | 0 | 0 | 0 | 1 064 | 1 064 |
+| Budget initial 2016 |  | 30 344 | 36 250 | 44 417 | 0 | 0 | 1 775 | 9 844 | 68 369 | 84 605 |
+| Compte financier 2016 (1) |  | 28 956 | 46 580 | 51 813 |  |  | 8 726 | 21 310 | 84 262 | 102 079 |
 <!-- /tableau -->
 
 (1) Voté ou soumis à l’approbation du conseil d’administration ou soumis à certification du commissaire aux comptes.
@@ -13019,15 +13019,15 @@ Au global, le fonds de roulement des ENSA enregistre un apport de 3,5 M€ en 20
 
 Avertissement
 
-<!-- tableau id=p330-t310 pages=330 unite="(en milliers d’euros)" -->
+<!-- tableau id=p330-t310 pages=330 unite="(en milliers d’euros)" lignes="Budget initial 2016|Compte de résultat 2016 (1)" -->
 Les dépenses présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
 
-| Destination › Budget initial 2016 Compte de résultat 2016 (1) | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Total | 30 775 | 33 394 | 29 147 | 1 034 | 1 034 | 8 936 | 8 919 | 74 139 | 69 875 |
-|  | 30 237 | 34 233 | 31 593 | 1 475 | 2 432 | 10 317 | 7 782 | 76 262 | 72 044 |
-| Budget initial 2016 | 30 775 | 33 394 | 29 147 | 1 034 | 1 034 | 8 936 | 8 919 | 74 139 | 69 875 |
-| Compte financier 2016 (1) | 30 237 | 34 233 | 31 593 | 1 475 | 2 432 | 10 317 | 7 782 | 76 262 | 72 044 |
+| Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Total | Budget initial 2016 | 30 775 | 33 394 | 29 147 | 1 034 | 1 034 | 8 936 | 8 919 | 74 139 | 69 875 |
+| + | Compte de résultat 2016 (1) | 30 237 | 34 233 | 31 593 | 1 475 | 2 432 | 10 317 | 7 782 | 76 262 | 72 044 |
+| Budget initial 2016 |  | 30 775 | 33 394 | 29 147 | 1 034 | 1 034 | 8 936 | 8 919 | 74 139 | 69 875 |
+| Compte financier 2016 (1) |  | 30 237 | 34 233 | 31 593 | 1 475 | 2 432 | 10 317 | 7 782 | 76 262 | 72 044 |
 <!-- /tableau -->
 
 (1) Voté ou soumis à l’approbation du conseil d’administration ou soumis à certification du commissaire aux comptes.
@@ -14116,15 +14116,15 @@ Le compte financier 2016 présente en conséquence une insuffisance d’autofina
 
 Avertissement
 
-<!-- tableau id=p353-t184 pages=353 unite="(en milliers d’euros)" -->
+<!-- tableau id=p353-t184 pages=353 unite="(en milliers d’euros)" lignes="Budget initial 2016|Compte de résultat 2016 (1)" -->
 Les dépenses présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
 
-| Destination › Budget initial 2016 Compte de résultat 2016 (1) | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Total | 8 630 | 1 730 | 3 077 | 0 | 0 | 161 | 161 | 10 521 | 11 868 |
-|  | 8 019 | 1 483 | 2 674 | 0 | 0 | 65 | 69 | 9 567 | 10 762 |
-| Budget initial 2016 | 8 630 | 1 730 | 3 077 | 0 | 0 | 161 | 161 | 10 521 | 11 868 |
-| Compte financier 2016 (1) | 8 019 | 1 483 | 2 674 | 0 | 0 | 65 | 69 | 9 567 | 10 762 |
+| Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Total | Budget initial 2016 | 8 630 | 1 730 | 3 077 | 0 | 0 | 161 | 161 | 10 521 | 11 868 |
+| + | Compte de résultat 2016 (1) | 8 019 | 1 483 | 2 674 | 0 | 0 | 65 | 69 | 9 567 | 10 762 |
+| Budget initial 2016 |  | 8 630 | 1 730 | 3 077 | 0 | 0 | 161 | 161 | 10 521 | 11 868 |
+| Compte financier 2016 (1) |  | 8 019 | 1 483 | 2 674 | 0 | 0 | 65 | 69 | 9 567 | 10 762 |
 <!-- /tableau -->
 
 (1) Voté ou soumis à l’approbation du conseil d’administration ou soumis à certification du commissaire aux comptes.

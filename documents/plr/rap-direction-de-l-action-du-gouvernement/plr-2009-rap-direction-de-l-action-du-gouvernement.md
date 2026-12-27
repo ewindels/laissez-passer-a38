@@ -2405,13 +2405,13 @@ Le montant des ressources 2009 (subvention de 4 200 000 € pour charges de serv
 
 ### DÉPENSES 2009 DE L’OPÉRATEUR PAR DESTINATION
 
-<!-- tableau id=p076-t183 pages=76 unite="(en milliers d’euros)" -->
+<!-- tableau id=p076-t183 pages=76 unite="(en milliers d’euros)" lignes=Prévision|Consommation -->
 Avertissement : Les dépenses 2009 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actif.
 
-| Destination Prévision Consommation | Personnel | Fonctionnement | Intervention | Investissement | Total |
-| --- | --- | --- | --- | --- | --- |
-|  | 19 556 | 4 019 |  | 3 700 | 27 275 |
-|  | 18 945 | 4 182 |  | 5 070 | 28 197 |
+| Destination |  | Personnel | Fonctionnement | Intervention | Investissement | Total |
+| --- | --- | --- | --- | --- | --- | --- |
+|  | Prévision | 19 556 | 4 019 |  | 3 700 | 27 275 |
+| + | Consommation | 18 945 | 4 182 |  | 5 070 | 28 197 |
 <!-- /tableau -->
 
 Pour 2009, la différence entre le montant net de la dépense et le montant prévisionnel représente 922 157 € :

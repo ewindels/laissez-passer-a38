@@ -470,28 +470,28 @@ La prévision actualisée pour 2026 est de 80 %, la quasi-totalité des engageme
 
 ##### AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p022-t267 pages=22 -->
+<!-- tableau id=p022-t267 pages=22 lignes="LFI 2026|PLF 2027" -->
 AUTORISATIONS D'ENGAGEMENT
 
-| Action / Sous-action LFI 2026 PLF 2027 | Titre 7 Dépenses d’opérations financières | FdC et AdP attendus |
-| --- | --- | --- |
-| 01 – Prêts à des États étrangers en vue de faciliter la vente de biens et de services concourant au développement du commerce extérieur de la France | 600 000 000 | 0 |
-|  | 600 000 000 | 0 |
-| Totaux | 600 000 000 | 0 |
-|  | 600 000 000 | 0 |
+| Action / Sous-action |  | Titre 7 Dépenses d’opérations financières | FdC et AdP attendus |
+| --- | --- | --- | --- |
+| 01 – Prêts à des États étrangers en vue de faciliter la vente de biens et de services concourant au développement du commerce extérieur de la France | LFI 2026 | 600 000 000 | 0 |
+| + | PLF 2027 | 600 000 000 | 0 |
+| Totaux | LFI 2026 | 600 000 000 | 0 |
+| + | PLF 2027 | 600 000 000 | 0 |
 <!-- /tableau -->
 
 ##### CRÉDITS DE PAIEMENTS
 
-<!-- tableau id=p022-t398 pages=22 -->
+<!-- tableau id=p022-t398 pages=22 lignes="LFI 2026|PLF 2027" -->
 CRÉDITS DE PAIEMENTS
 
-| Action / Sous-action LFI 2026 PLF 2027 | Titre 7 Dépenses d’opérations financières | FdC et AdP attendus |
-| --- | --- | --- |
-| 01 – Prêts à des États étrangers en vue de faciliter la vente de biens et de services concourant au développement du commerce extérieur de la France | 828 640 452 | 0 |
-|  | 664 899 306 | 0 |
-| Totaux | 828 640 452 | 0 |
-|  | 664 899 306 | 0 |
+| Action / Sous-action |  | Titre 7 Dépenses d’opérations financières | FdC et AdP attendus |
+| --- | --- | --- | --- |
+| 01 – Prêts à des États étrangers en vue de faciliter la vente de biens et de services concourant au développement du commerce extérieur de la France | LFI 2026 | 828 640 452 | 0 |
+| + | PLF 2027 | 664 899 306 | 0 |
+| Totaux | LFI 2026 | 828 640 452 | 0 |
+| + | PLF 2027 | 664 899 306 | 0 |
 <!-- /tableau -->
 
 <!-- p. 23 -->
@@ -744,28 +744,28 @@ Si le risque de crise de la dette de grande ampleur semble contenu, les vulnéra
 
 ##### AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p034-t267 pages=34 -->
+<!-- tableau id=p034-t267 pages=34 lignes="LFI 2026|PLF 2027" -->
 AUTORISATIONS D'ENGAGEMENT
 
-| Action / Sous-action LFI 2026 PLF 2027 | Titre 7 Dépenses d’opérations financières | FdC et AdP attendus |
-| --- | --- | --- |
-| 01 – Prêts résultant de l'exécution d'accords conclus avec les gouvernements étrangers et portant consolidation des dettes de leur pays envers la France | 211 793 211 | 0 |
-|  | 11 018 639 | 0 |
-| Totaux | 211 793 211 | 0 |
-|  | 11 018 639 | 0 |
+| Action / Sous-action |  | Titre 7 Dépenses d’opérations financières | FdC et AdP attendus |
+| --- | --- | --- | --- |
+| 01 – Prêts résultant de l'exécution d'accords conclus avec les gouvernements étrangers et portant consolidation des dettes de leur pays envers la France | LFI 2026 | 211 793 211 | 0 |
+| + | PLF 2027 | 11 018 639 | 0 |
+| Totaux | LFI 2026 | 211 793 211 | 0 |
+| + | PLF 2027 | 11 018 639 | 0 |
 <!-- /tableau -->
 
 ##### CRÉDITS DE PAIEMENTS
 
-<!-- tableau id=p034-t398 pages=34 -->
+<!-- tableau id=p034-t398 pages=34 lignes="LFI 2026|PLF 2027" -->
 CRÉDITS DE PAIEMENTS
 
-| Action / Sous-action LFI 2026 PLF 2027 | Titre 7 Dépenses d’opérations financières | FdC et AdP attendus |
-| --- | --- | --- |
-| 01 – Prêts résultant de l'exécution d'accords conclus avec les gouvernements étrangers et portant consolidation des dettes de leur pays envers la France | 211 793 211 | 0 |
-|  | 11 018 639 | 0 |
-| Totaux | 211 793 211 | 0 |
-|  | 11 018 639 | 0 |
+| Action / Sous-action |  | Titre 7 Dépenses d’opérations financières | FdC et AdP attendus |
+| --- | --- | --- | --- |
+| 01 – Prêts résultant de l'exécution d'accords conclus avec les gouvernements étrangers et portant consolidation des dettes de leur pays envers la France | LFI 2026 | 211 793 211 | 0 |
+| + | PLF 2027 | 11 018 639 | 0 |
+| Totaux | LFI 2026 | 211 793 211 | 0 |
+| + | PLF 2027 | 11 018 639 | 0 |
 <!-- /tableau -->
 
 <!-- p. 35 -->
@@ -921,28 +921,28 @@ Le programme 853 n’est plus doté en AE depuis 2019 en raison du traitement pa
 
 ##### AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p041-t267 pages=41 -->
+<!-- tableau id=p041-t267 pages=41 lignes="LFI 2026|PLF 2027" -->
 AUTORISATIONS D'ENGAGEMENT
 
-| Action / Sous-action LFI 2026 PLF 2027 | Titre 7 Dépenses d’opérations financières | FdC et AdP attendus |
-| --- | --- | --- |
-| 01 – Prêts à l'Agence française de développement en vue de favoriser le développement économique et social dans des États étrangers | 0 | 0 |
-|  | 0 | 0 |
-| Totaux | 0 | 0 |
-|  | 0 | 0 |
+| Action / Sous-action |  | Titre 7 Dépenses d’opérations financières | FdC et AdP attendus |
+| --- | --- | --- | --- |
+| 01 – Prêts à l'Agence française de développement en vue de favoriser le développement économique et social dans des États étrangers | LFI 2026 | 0 | 0 |
+| + | PLF 2027 | 0 | 0 |
+| Totaux | LFI 2026 | 0 | 0 |
+| + | PLF 2027 | 0 | 0 |
 <!-- /tableau -->
 
 ##### CRÉDITS DE PAIEMENTS
 
-<!-- tableau id=p041-t398 pages=41 -->
+<!-- tableau id=p041-t398 pages=41 lignes="LFI 2026|PLF 2027" -->
 CRÉDITS DE PAIEMENTS
 
-| Action / Sous-action LFI 2026 PLF 2027 | Titre 7 Dépenses d’opérations financières | FdC et AdP attendus |
-| --- | --- | --- |
-| 01 – Prêts à l'Agence française de développement en vue de favoriser le développement économique et social dans des États étrangers | 100 000 000 | 0 |
-|  | 115 000 000 | 0 |
-| Totaux | 100 000 000 | 0 |
-|  | 115 000 000 | 0 |
+| Action / Sous-action |  | Titre 7 Dépenses d’opérations financières | FdC et AdP attendus |
+| --- | --- | --- | --- |
+| 01 – Prêts à l'Agence française de développement en vue de favoriser le développement économique et social dans des États étrangers | LFI 2026 | 100 000 000 | 0 |
+| + | PLF 2027 | 115 000 000 | 0 |
+| Totaux | LFI 2026 | 100 000 000 | 0 |
+| + | PLF 2027 | 115 000 000 | 0 |
 <!-- /tableau -->
 
 <!-- p. 42 -->
@@ -1133,13 +1133,13 @@ PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2026, 2027, 2028 ET 2029
 
 ##### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2026 ET 2027
 
-<!-- tableau id=p050-t474 pages=50 -->
+<!-- tableau id=p050-t474 pages=50 lignes="LFI 2026|PLF 2027" -->
 PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2026 ET 2027
 
-| Titre / Catégorie LFI 2026 PLF 2027 | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
-| --- | --- | --- | --- | --- |
-| Totaux | 0 | 0 | 0 | 0 |
-|  | 0 | 0 | 0 | 0 |
+| Titre / Catégorie |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- |
+| Totaux | LFI 2026 | 0 | 0 | 0 | 0 |
+| + | PLF 2027 | 0 | 0 | 0 | 0 |
 <!-- /tableau -->
 
 <!-- p. 51 -->

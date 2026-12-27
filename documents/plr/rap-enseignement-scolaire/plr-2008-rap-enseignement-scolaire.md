@@ -9394,13 +9394,13 @@ Le budget prévisionnel reprend ici les prévisions issues du budget primitif de
 
 ### DÉPENSES 2008 DE L’OPÉRATEUR PAR DESTINATION
 
-<!-- tableau id=p255-t183 pages=255 unite="(en milliers d’euros)" -->
+<!-- tableau id=p255-t183 pages=255 unite="(en milliers d’euros)" lignes=Prévision|Consommation -->
 Avertissement : Les dépenses 2008 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actif.
 
-| Destination Prévision Consommation | Personnel | Fonctionnement | Intervention | Investissement | Total |
-| --- | --- | --- | --- | --- | --- |
-|  | 7 290 | 2 428 |  | 122 | 9 840 |
-|  | 7 040 | 2 250 |  | 19 | 9 309 |
+| Destination |  | Personnel | Fonctionnement | Intervention | Investissement | Total |
+| --- | --- | --- | --- | --- | --- | --- |
+|  | Prévision | 7 290 | 2 428 |  | 122 | 9 840 |
+| + | Consommation | 7 040 | 2 250 |  | 19 | 9 309 |
 <!-- /tableau -->
 
 ### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -9479,13 +9479,13 @@ Le budget prévisionnel reprend ici les prévisions issues du budget primitif de
 
 ### DÉPENSES 2008 DE L’OPÉRATEUR PAR DESTINATION
 
-<!-- tableau id=p257-t183 pages=257 unite="(en milliers d’euros)" -->
+<!-- tableau id=p257-t183 pages=257 unite="(en milliers d’euros)" lignes=Prévision|Consommation -->
 Avertissement : Les dépenses 2008 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actif.
 
-| Destination Prévision Consommation | Personnel | Fonctionnement | Intervention | Investissement | Total |
-| --- | --- | --- | --- | --- | --- |
-|  | 11 461 | 6 742 |  | 196 | 18 399 |
-|  | 11 580 | 10 713 |  | 896 | 23 189 |
+| Destination |  | Personnel | Fonctionnement | Intervention | Investissement | Total |
+| --- | --- | --- | --- | --- | --- | --- |
+|  | Prévision | 11 461 | 6 742 |  | 196 | 18 399 |
+| + | Consommation | 11 580 | 10 713 |  | 896 | 23 189 |
 <!-- /tableau -->
 
 Précisions méthodologiques
@@ -9727,13 +9727,13 @@ Le budget prévisionnel reprend ici les prévisions issues du budget primitif de
 
 ### DÉPENSES 2008 DE L’OPÉRATEUR PAR DESTINATION
 
-<!-- tableau id=p263-t183 pages=263 unite="(en milliers d’euros)" -->
+<!-- tableau id=p263-t183 pages=263 unite="(en milliers d’euros)" lignes=Prévision|Consommation -->
 Avertissement : Les dépenses 2008 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actif.
 
-| Destination Prévision Consommation | Personnel | Fonctionnement | Intervention | Investissement | Total |
-| --- | --- | --- | --- | --- | --- |
-|  | 26 175 | 11 989 |  | 1 479 | 39 643 |
-|  | 26 683 | 12 060 |  | 1 561 | 40 304 |
+| Destination |  | Personnel | Fonctionnement | Intervention | Investissement | Total |
+| --- | --- | --- | --- | --- | --- | --- |
+|  | Prévision | 26 175 | 11 989 |  | 1 479 | 39 643 |
+| + | Consommation | 26 683 | 12 060 |  | 1 561 | 40 304 |
 <!-- /tableau -->
 
 ### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR

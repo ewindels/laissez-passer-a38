@@ -2640,13 +2640,13 @@ Au total, la formation continue des commissaires a représenté 151 stages et 30
 
 ### DÉPENSES 2012 DE L’OPÉRATEUR PAR DESTINATION
 
-<!-- tableau id=p076-t268 pages=76 unite="(en milliers d’euros)" -->
+<!-- tableau id=p076-t268 pages=76 unite="(en milliers d’euros)" lignes=Prévision|Consommation -->
 Avertissement : Les dépenses 2012 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
 
-| Destination Prévision Consommation | Personnel | Fonctionnement | Intervention | Investissement | Total |
-| --- | --- | --- | --- | --- | --- |
-|  | 8 096 | 1 747 | 0 | 518 | 10 361 |
-|  | 7 816 | 2 017 | 0 | 310 | 10 143 |
+| Destination |  | Personnel | Fonctionnement | Intervention | Investissement | Total |
+| --- | --- | --- | --- | --- | --- | --- |
+|  | Prévision | 8 096 | 1 747 | 0 | 518 | 10 361 |
+| + | Consommation | 7 816 | 2 017 | 0 | 310 | 10 143 |
 <!-- /tableau -->
 
 ### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -2787,13 +2787,13 @@ Tableau de financement abrégé (en milliers d’euros)
 
 ### DÉPENSES 2012 DE L’OPÉRATEUR PAR DESTINATION
 
-<!-- tableau id=p081-t179 pages=81 unite="(en milliers d’euros)" -->
+<!-- tableau id=p081-t179 pages=81 unite="(en milliers d’euros)" lignes=Prévision|Consommation -->
 Avertissement : Les dépenses 2012 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
 
-| Destination Prévision Consommation | Personnel | Fonctionnement | Intervention | Investissement | Total |
-| --- | --- | --- | --- | --- | --- |
-|  | 43 | 10 980 |  | 600 | 11 623 |
-|  | 41 | 10 622 |  | 1 213 | 11 876 |
+| Destination |  | Personnel | Fonctionnement | Intervention | Investissement | Total |
+| --- | --- | --- | --- | --- | --- | --- |
+|  | Prévision | 43 | 10 980 |  | 600 | 11 623 |
+| + | Consommation | 41 | 10 622 |  | 1 213 | 11 876 |
 <!-- /tableau -->
 
 Les dépenses de l’INPS sont essentiellement constituées des dépenses de fonctionnement permettant à l’établissement d’effectuer ces travaux d’analyse et d’expertise. Les personnels affectés à l’établissement sont rémunérés par le ministère de l’intérieur, seuls des contractuels recrutés ponctuellement dans le cadre de missions précises sont rémunérés par l’INPS hors plafond. Cela a concerné 1 ETP en 2012.

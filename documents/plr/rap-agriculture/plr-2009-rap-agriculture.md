@@ -2832,13 +2832,13 @@ Les données 2009 du budget prévisionnel sont celles de la décision modificati
 
 ### DÉPENSES 2009 DE L’OPÉRATEUR PAR DESTINATION
 
-<!-- tableau id=p084-t183 pages=84 unite="(en milliers d’euros)" -->
+<!-- tableau id=p084-t183 pages=84 unite="(en milliers d’euros)" lignes=Prévision|Consommation -->
 Avertissement : Les dépenses 2009 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actif.
 
-| Destination Prévision Consommation | Personnel | Fonctionnement | Intervention | Investissement | Total |
-| --- | --- | --- | --- | --- | --- |
-| Action 02 "Politique du cheval" | 44 465 | 22 875 | 10 955 | 16 417 | 94 712 |
-|  | 45 016 | 20 152 | 8 079 | 7 883 | 81 130 |
+| Destination |  | Personnel | Fonctionnement | Intervention | Investissement | Total |
+| --- | --- | --- | --- | --- | --- | --- |
+| Action 02 "Politique du cheval" | Prévision | 44 465 | 22 875 | 10 955 | 16 417 | 94 712 |
+| + | Consommation | 45 016 | 20 152 | 8 079 | 7 883 | 81 130 |
 <!-- /tableau -->
 
 ### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -3287,13 +3287,13 @@ Les données figurant dans les tableaux ci-dessus "Compte de résultat" et "Tabl
 
 ### DÉPENSES 2009 DE L’OPÉRATEUR PAR DESTINATION
 
-<!-- tableau id=p095-t547 pages=95 unite="(en milliers d’euros)" -->
+<!-- tableau id=p095-t547 pages=95 unite="(en milliers d’euros)" lignes=Prévision|Consommation -->
 Avertissement : Les dépenses 2009 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actif.
 
-| Destination › Prévision › Consommation | Personnel | Fonctionnement | Intervention | Investissement | Total |
-| --- | --- | --- | --- | --- | --- |
-| Toutes destinations | 82 552 | 38 134 | 1 316 773 | 8 504 | 1 445 963 |
-|  | 85 218 | 120 008 | 2 133 914 | 5 899 | 2 345 039 |
+| Destination |  | Personnel | Fonctionnement | Intervention | Investissement | Total |
+| --- | --- | --- | --- | --- | --- | --- |
+| Toutes destinations | Prévision | 82 552 | 38 134 | 1 316 773 | 8 504 | 1 445 963 |
+| + | Consommation | 85 218 | 120 008 | 2 133 914 | 5 899 | 2 345 039 |
 <!-- /tableau -->
 
 ### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR

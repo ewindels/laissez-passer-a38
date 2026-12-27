@@ -784,36 +784,36 @@ On peut noter par ailleurs une hausse des incidents dégradant le solde du compt
 
 ### 2015 / AUTORISATIONS D’ENGAGEMENT
 
-<!-- tableau id=p026-t255 pages=26 -->
+<!-- tableau id=p026-t255 pages=26 lignes="Prévision LFI 2015|Consommation 2015" -->
 2015 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l'action / sous-action Prévision LFI 2015 Consommation 2015 | Titre 4 Charges de la dette de l’État | Total y.c. FDC et ADP prévus en LFI |
-| --- | --- | --- |
-| 01 – Dette | 43 401 000 000 | 43 401 000 000 |
-|  | 42 136 369 662 |  |
-| 03 – Trésorerie | 936 000 000 | 936 000 000 |
-| Total des AE prévues en LFI | 44 337 000 000 | 44 337 000 000 |
-| Ouvertures par voie de FDC et ADP |  |  |
-| Ouvertures / annulations (hors FDC et ADP) | -2 045 000 000 |  |
-| Total des AE ouvertes | 42 292 000 000 |  |
-| Total des AE consommées | 42 136 369 662 |  |
+| Numéro et intitulé de l'action / sous-action |  | Titre 4 Charges de la dette de l’État | Total y.c. FDC et ADP prévus en LFI |
+| --- | --- | --- | --- |
+| 01 – Dette | Prévision LFI 2015 | 43 401 000 000 | 43 401 000 000 |
+| + | Consommation 2015 | 42 136 369 662 |  |
+| 03 – Trésorerie |  | 936 000 000 | 936 000 000 |
+| Total des AE prévues en LFI |  | 44 337 000 000 | 44 337 000 000 |
+| Ouvertures par voie de FDC et ADP |  |  |  |
+| Ouvertures / annulations (hors FDC et ADP) |  | -2 045 000 000 |  |
+| Total des AE ouvertes |  | 42 292 000 000 |  |
+| Total des AE consommées |  | 42 136 369 662 |  |
 <!-- /tableau -->
 
 ### 2015 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p026-t466 pages=26 -->
+<!-- tableau id=p026-t466 pages=26 lignes="Prévision LFI 2015|Consommation 2015" -->
 2015 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action / sous-action Prévision LFI 2015 Consommation 2015 | Titre 4 Charges de la dette de l’État | Total y.c. FDC et ADP prévus en LFI |
-| --- | --- | --- |
-| 01 – Dette | 43 401 000 000 | 43 401 000 000 |
-|  | 42 136 369 662 |  |
-| 03 – Trésorerie | 936 000 000 | 936 000 000 |
-| Total des CP prévus en LFI | 44 337 000 000 | 44 337 000 000 |
-| Ouvertures par voie de FDC et ADP |  |  |
-| Ouvertures / annulations (hors FDC et ADP) | -2 045 000 000 |  |
-| Total des CP ouverts | 42 292 000 000 |  |
-| Total des CP consommés | 42 136 369 662 |  |
+| Numéro et intitulé de l'action / sous-action |  | Titre 4 Charges de la dette de l’État | Total y.c. FDC et ADP prévus en LFI |
+| --- | --- | --- | --- |
+| 01 – Dette | Prévision LFI 2015 | 43 401 000 000 | 43 401 000 000 |
+| + | Consommation 2015 | 42 136 369 662 |  |
+| 03 – Trésorerie |  | 936 000 000 | 936 000 000 |
+| Total des CP prévus en LFI |  | 44 337 000 000 | 44 337 000 000 |
+| Ouvertures par voie de FDC et ADP |  |  |  |
+| Ouvertures / annulations (hors FDC et ADP) |  | -2 045 000 000 |  |
+| Total des CP ouverts |  | 42 292 000 000 |  |
+| Total des CP consommés |  | 42 136 369 662 |  |
 <!-- /tableau -->
 
 <!-- p. 27 -->
@@ -823,30 +823,30 @@ On peut noter par ailleurs une hausse des incidents dégradant le solde du compt
 
 ### 2014 / AUTORISATIONS D’ENGAGEMENT
 
-<!-- tableau id=p027-t255 pages=27 -->
+<!-- tableau id=p027-t255 pages=27 lignes="Prévision LFI 2014|Consommation 2014" -->
 2014 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l'action / sous-action Prévision LFI 2014 Consommation 2014 | Titre 4 Charges de la dette de l’État | Total y.c. FDC et ADP |
-| --- | --- | --- |
-| 01 – Dette | 45 740 000 000 | 45 740 000 000 |
-|  | 43 158 881 832 | 43 158 881 832 |
-| 03 – Trésorerie | 914 000 000 | 914 000 000 |
-| Total des AE prévues en LFI | 46 654 000 000 | 46 654 000 000 |
-| Total des AE consommées | 43 158 881 832 | 43 158 881 832 |
+| Numéro et intitulé de l'action / sous-action |  | Titre 4 Charges de la dette de l’État | Total y.c. FDC et ADP |
+| --- | --- | --- | --- |
+| 01 – Dette | Prévision LFI 2014 | 45 740 000 000 | 45 740 000 000 |
+| + | Consommation 2014 | 43 158 881 832 | 43 158 881 832 |
+| 03 – Trésorerie |  | 914 000 000 | 914 000 000 |
+| Total des AE prévues en LFI |  | 46 654 000 000 | 46 654 000 000 |
+| Total des AE consommées |  | 43 158 881 832 | 43 158 881 832 |
 <!-- /tableau -->
 
 ### 2014 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p027-t421 pages=27 -->
+<!-- tableau id=p027-t421 pages=27 lignes="Prévision LFI 2014|Consommation 2014" -->
 2014 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action / sous-action Prévision LFI 2014 Consommation 2014 | Titre 4 Charges de la dette de l’État | Total y.c. FDC et ADP |
-| --- | --- | --- |
-| 01 – Dette | 45 740 000 000 | 45 740 000 000 |
-|  | 43 158 881 832 | 43 158 881 832 |
-| 03 – Trésorerie | 914 000 000 | 914 000 000 |
-| Total des CP prévus en LFI | 46 654 000 000 | 46 654 000 000 |
-| Total des CP consommés | 43 158 881 832 | 43 158 881 832 |
+| Numéro et intitulé de l'action / sous-action |  | Titre 4 Charges de la dette de l’État | Total y.c. FDC et ADP |
+| --- | --- | --- | --- |
+| 01 – Dette | Prévision LFI 2014 | 45 740 000 000 | 45 740 000 000 |
+| + | Consommation 2014 | 43 158 881 832 | 43 158 881 832 |
+| 03 – Trésorerie |  | 914 000 000 | 914 000 000 |
+| Total des CP prévus en LFI |  | 46 654 000 000 | 46 654 000 000 |
+| Total des CP consommés |  | 43 158 881 832 | 43 158 881 832 |
 <!-- /tableau -->
 
 <!-- p. 28 -->
@@ -902,19 +902,19 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 ### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-<!-- tableau id=p030-t224 pages=30 -->
+<!-- tableau id=p030-t224 pages=30 lignes="Prévision LFI|Consommation" -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI Consommation | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 – Dette |  | 43 401 000 000 | 43 401 000 000 |  | 43 401 000 000 | 43 401 000 000 |
-|  |  | 42 136 369 662 | 42 136 369 662 |  | 42 136 369 662 | 42 136 369 662 |
-| 03 – Trésorerie |  | 936 000 000 | 936 000 000 |  | 936 000 000 | 936 000 000 |
-| Total des crédits prévus en LFI |  | 44 337 000 000 | 44 337 000 000 |  | 44 337 000 000 | 44 337 000 000 |
-| Ouvertures / annulations y.c. FDC et ADP |  | -2 045 000 000 | -2 045 000 000 |  | -2 045 000 000 | -2 045 000 000 |
-| Total des crédits ouverts |  | 42 292 000 000 | 42 292 000 000 |  | 42 292 000 000 | 42 292 000 000 |
-| Total des crédits consommés |  | 42 136 369 662 | 42 136 369 662 |  | 42 136 369 662 | 42 136 369 662 |
-| Crédits ouverts - crédits consommés |  | \+155 630 338 | \+155 630 338 |  | \+155 630 338 | \+155 630 338 |
+| Numéro et intitulé de l’action / sous-action |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Dette | Prévision LFI |  | 43 401 000 000 | 43 401 000 000 |  | 43 401 000 000 | 43 401 000 000 |
+| + | Consommation |  | 42 136 369 662 | 42 136 369 662 |  | 42 136 369 662 | 42 136 369 662 |
+| 03 – Trésorerie |  |  | 936 000 000 | 936 000 000 |  | 936 000 000 | 936 000 000 |
+| Total des crédits prévus en LFI |  |  | 44 337 000 000 | 44 337 000 000 |  | 44 337 000 000 | 44 337 000 000 |
+| Ouvertures / annulations y.c. FDC et ADP |  |  | -2 045 000 000 | -2 045 000 000 |  | -2 045 000 000 | -2 045 000 000 |
+| Total des crédits ouverts |  |  | 42 292 000 000 | 42 292 000 000 |  | 42 292 000 000 | 42 292 000 000 |
+| Total des crédits consommés |  |  | 42 136 369 662 | 42 136 369 662 |  | 42 136 369 662 | 42 136 369 662 |
+| Crédits ouverts - crédits consommés |  |  | \+155 630 338 | \+155 630 338 |  | \+155 630 338 | \+155 630 338 |
 <!-- /tableau -->
 
 (*) hors FDC et ADP pour les montants de la LFI

@@ -13177,13 +13177,13 @@ Les investissements réalisés en 2014 ont essentiellement permis d’assurer la
 
 Avertissement
 
-<!-- tableau id=p333-t182 pages=333 unite="(en milliers d’euros)" -->
+<!-- tableau id=p333-t182 pages=333 unite="(en milliers d’euros)" lignes=Prévision|Consommation -->
 Les dépenses 2014 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
 
-| Destination Prévision Consommation | Personnel | Fonctionnement | Intervention | Investissement | Total |
-| --- | --- | --- | --- | --- | --- |
-| Action n°11 : Pilotage, soutien et communication | 16 400 | 3 390 | 0 | 3 550 | 23 340 |
-|  | 16 339 | 3 863 | 0 | 1 912 | 22 114 |
+| Destination |  | Personnel | Fonctionnement | Intervention | Investissement | Total |
+| --- | --- | --- | --- | --- | --- | --- |
+| Action n°11 : Pilotage, soutien et communication | Prévision | 16 400 | 3 390 | 0 | 3 550 | 23 340 |
+| + | Consommation | 16 339 | 3 863 | 0 | 1 912 | 22 114 |
 <!-- /tableau -->
 
 ### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
