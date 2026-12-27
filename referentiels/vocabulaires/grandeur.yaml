@@ -71,6 +71,12 @@ valeurs:
   part-de-la-depense:
     nom: Part de la dépense
     # la part que prend l'une des autres clés (financeur, soin, panier, formation, dispositif, population) dans le total
+  part-de-la-consommation:
+    nom: Part de la consommation
+    # la part d'un bien ou d'un panier dans la consommation du poste : audioprothèses 100 % santé dans toutes les audioprothèses
+  part-des-honoraires:
+    nom: Part des honoraires
+    # la part d'un type d'actes dans les honoraires dentaires
   montant-horaire-moyen:
     nom: Montant horaire moyen
     # par heure de formation
