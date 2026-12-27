@@ -11,8 +11,13 @@ valeurs:
   impot-sur-les-societes:
     nom: Impôt sur les sociétés
     motifs:
-    - ^impot (brut |net )?sur les societes\b(?! et contribution sociale)
+    - ^impot (brut |net )?sur les societes\b(?! et (contribution sociale|csb)\b)
     - ^is\b
+  impot-sur-les-societes-et-csb:
+    nom: Impôt sur les sociétés et contribution sociale sur les bénéfices
+    # les tomes I de 2006 à 2008 les donnent ensemble, et n'ont pas d'IS net seul
+    motifs:
+    - ^impot (brut |net )?sur les societes et (contribution sociale|csb)\b
   taxe-sur-la-valeur-ajoutee:
     nom: Taxe sur la valeur ajoutée
     motifs:
