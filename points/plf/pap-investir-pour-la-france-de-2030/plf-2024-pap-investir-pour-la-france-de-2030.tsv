@@ -1,0 +1,523 @@
+tableau	rangee	colonne	valeur	facteur	tags
+p014-t250	0	5	244000000		budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:investir-pour-la-france-de-2030 programme:p421 unite:euro
+p014-t250	1	5	255000000		budget:budget-general etape:plf exercice:2024 grandeur:cp mission:investir-pour-la-france-de-2030 programme:p421 unite:euro
+p014-t250	2	5	25000000		action:p421-01 budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:investir-pour-la-france-de-2030 programme:p421 unite:euro
+p014-t250	3	5	25000000		action:p421-01 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:investir-pour-la-france-de-2030 programme:p421 unite:euro
+p014-t250	4	5	27000000		action:p421-02 budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:investir-pour-la-france-de-2030 programme:p421 unite:euro
+p014-t250	5	5	40000000		action:p421-02 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:investir-pour-la-france-de-2030 programme:p421 unite:euro
+p014-t250	6	5	67000000		action:p421-03 budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:investir-pour-la-france-de-2030 programme:p421 unite:euro
+p014-t250	7	5	50000000		action:p421-03 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:investir-pour-la-france-de-2030 programme:p421 unite:euro
+p014-t250	8	5	90000000		action:p421-04 budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:investir-pour-la-france-de-2030 programme:p421 unite:euro
+p014-t250	9	5	90000000		action:p421-04 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:investir-pour-la-france-de-2030 programme:p421 unite:euro
+p014-t250	10	5	15000000		action:p421-05 budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:investir-pour-la-france-de-2030 programme:p421 unite:euro
+p014-t250	11	5	30000000		action:p421-05 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:investir-pour-la-france-de-2030 programme:p421 unite:euro
+p014-t250	12	5	20000000		action:p421-07 budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:investir-pour-la-france-de-2030 programme:p421 unite:euro
+p014-t250	13	5	20000000		action:p421-07 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:investir-pour-la-france-de-2030 programme:p421 unite:euro
+p014-t250	14	5	33000000		budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:investir-pour-la-france-de-2030 programme:p422 unite:euro
+p014-t250	15	5	88200000		budget:budget-general etape:plf exercice:2024 grandeur:cp mission:investir-pour-la-france-de-2030 programme:p422 unite:euro
+p014-t250	16	5	20000000		action:p422-03 budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:investir-pour-la-france-de-2030 programme:p422 unite:euro
+p014-t250	17	5	60000000		action:p422-03 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:investir-pour-la-france-de-2030 programme:p422 unite:euro
+p014-t250	18	5	13000000		action:p422-05 budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:investir-pour-la-france-de-2030 programme:p422 unite:euro
+p014-t250	19	5	28200000		action:p422-05 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:investir-pour-la-france-de-2030 programme:p422 unite:euro
+p014-t250	20	5	92500000		budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:investir-pour-la-france-de-2030 programme:p423 unite:euro
+p014-t250	21	5	14260000		budget:budget-general etape:plf exercice:2024 grandeur:cp mission:investir-pour-la-france-de-2030 programme:p423 unite:euro
+p014-t250	22	5	42500000		action:p423-01 budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:investir-pour-la-france-de-2030 programme:p423 unite:euro
+p014-t250	24	5	50000000		action:p423-02 budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:investir-pour-la-france-de-2030 programme:p423 unite:euro
+p014-t250	25	5	9660000		action:p423-02 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:investir-pour-la-france-de-2030 programme:p423 unite:euro
+p014-t250	26	5	4600000		action:p423-04 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:investir-pour-la-france-de-2030 programme:p423 unite:euro
+p014-t250	27	5	3485000000		budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:investir-pour-la-france-de-2030 programme:p424 unite:euro
+p014-t250	28	5	5691750000		budget:budget-general etape:plf exercice:2024 grandeur:cp mission:investir-pour-la-france-de-2030 programme:p424 unite:euro
+p014-t250	29	5	200000000		action:p424-01 budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:investir-pour-la-france-de-2030 programme:p424 unite:euro
+p014-t250	31	5	160000000		action:p424-02 budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:investir-pour-la-france-de-2030 programme:p424 unite:euro
+p014-t250	32	5	640000000		action:p424-02 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:investir-pour-la-france-de-2030 programme:p424 unite:euro
+p014-t250	33	5	650000000		action:p424-03 budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:investir-pour-la-france-de-2030 programme:p424 unite:euro
+p014-t250	34	5	1238750000		action:p424-03 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:investir-pour-la-france-de-2030 programme:p424 unite:euro
+p014-t250	35	5	625000000		action:p424-04 budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:investir-pour-la-france-de-2030 programme:p424 unite:euro
+p014-t250	36	5	1873000000		action:p424-04 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:investir-pour-la-france-de-2030 programme:p424 unite:euro
+p014-t250	37	5	450000000		action:p424-05 budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:investir-pour-la-france-de-2030 programme:p424 unite:euro
+p014-t250	38	5	210000000		action:p424-05 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:investir-pour-la-france-de-2030 programme:p424 unite:euro
+p014-t250	39	5	1400000000		action:p424-06 budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:investir-pour-la-france-de-2030 programme:p424 unite:euro
+p014-t250	40	5	1730000000		action:p424-06 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:investir-pour-la-france-de-2030 programme:p424 unite:euro
+p014-t250	41	2	262500000		budget:budget-general etape:lfi exercice:2023 grandeur:ae mission:investir-pour-la-france-de-2030 programme:p425 unite:euro
+p014-t250	41	5	2233128199		budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:investir-pour-la-france-de-2030 programme:p425 unite:euro
+p014-t250	42	5	1652500000		budget:budget-general etape:plf exercice:2024 grandeur:cp mission:investir-pour-la-france-de-2030 programme:p425 unite:euro
+p014-t250	43	5	205000000		action:p425-01 budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:investir-pour-la-france-de-2030 programme:p425 unite:euro
+p014-t250	44	5	220000000		action:p425-01 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:investir-pour-la-france-de-2030 programme:p425 unite:euro
+p014-t250	45	2	262500000		action:p425-02 budget:budget-general etape:lfi exercice:2023 grandeur:ae mission:investir-pour-la-france-de-2030 programme:p425 unite:euro
+p014-t250	45	5	528128199		action:p425-02 budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:investir-pour-la-france-de-2030 programme:p425 unite:euro
+p014-t250	46	5	727500000		action:p425-02 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:investir-pour-la-france-de-2030 programme:p425 unite:euro
+p014-t250	47	5	1500000000		action:p425-03 budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:investir-pour-la-france-de-2030 programme:p425 unite:euro
+p014-t250	48	5	705000000		action:p425-03 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:investir-pour-la-france-de-2030 programme:p425 unite:euro
+p014-t250	49	2	262500000		budget:budget-general etape:lfi exercice:2023 grandeur:ae mission:investir-pour-la-france-de-2030 unite:euro
+p014-t250	49	5	6087628199		budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:investir-pour-la-france-de-2030 unite:euro
+p014-t250	50	5	7701710000		budget:budget-general etape:plf exercice:2024 grandeur:cp mission:investir-pour-la-france-de-2030 unite:euro
+p026-t265	0	2	0		action:p421-01 budget:budget-general etape:lfi exercice:2023 grandeur:ae mission:investir-pour-la-france-de-2030 programme:p421 titre:t6 unite:euro
+p026-t265	1	2	0		action:p421-01 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:investir-pour-la-france-de-2030 programme:p421 titre:t6 unite:euro
+p026-t265	2	2	0		action:p421-02 budget:budget-general etape:lfi exercice:2023 grandeur:ae mission:investir-pour-la-france-de-2030 programme:p421 titre:t6 unite:euro
+p026-t265	3	2	0		action:p421-02 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:investir-pour-la-france-de-2030 programme:p421 titre:t6 unite:euro
+p026-t265	4	2	0		action:p421-03 budget:budget-general etape:lfi exercice:2023 grandeur:ae mission:investir-pour-la-france-de-2030 programme:p421 titre:t6 unite:euro
+p026-t265	5	2	0		action:p421-03 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:investir-pour-la-france-de-2030 programme:p421 titre:t6 unite:euro
+p026-t265	6	2	0		action:p421-04 budget:budget-general etape:lfi exercice:2023 grandeur:ae mission:investir-pour-la-france-de-2030 programme:p421 titre:t6 unite:euro
+p026-t265	7	2	0		action:p421-04 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:investir-pour-la-france-de-2030 programme:p421 titre:t6 unite:euro
+p026-t265	8	2	0		action:p421-05 budget:budget-general etape:lfi exercice:2023 grandeur:ae mission:investir-pour-la-france-de-2030 programme:p421 titre:t6 unite:euro
+p026-t265	9	2	0		action:p421-05 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:investir-pour-la-france-de-2030 programme:p421 titre:t6 unite:euro
+p026-t265	10	2	0		action:p421-07 budget:budget-general etape:lfi exercice:2023 grandeur:ae mission:investir-pour-la-france-de-2030 programme:p421 titre:t6 unite:euro
+p026-t265	11	2	0		action:p421-07 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:investir-pour-la-france-de-2030 programme:p421 titre:t6 unite:euro
+p026-t265	12	2	0		budget:budget-general etape:lfi exercice:2023 grandeur:ae mission:investir-pour-la-france-de-2030 programme:p421 titre:t6 unite:euro
+p026-t265	13	2	0		budget:budget-general etape:plf exercice:2024 grandeur:ae mission:investir-pour-la-france-de-2030 programme:p421 titre:t6 unite:euro
+p026-t508	0	2	25000000		action:p421-01 budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:investir-pour-la-france-de-2030 programme:p421 titre:t6 unite:euro
+p026-t508	1	2	25000000		action:p421-01 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:investir-pour-la-france-de-2030 programme:p421 titre:t6 unite:euro
+p026-t508	2	2	27000000		action:p421-02 budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:investir-pour-la-france-de-2030 programme:p421 titre:t6 unite:euro
+p026-t508	3	2	40000000		action:p421-02 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:investir-pour-la-france-de-2030 programme:p421 titre:t6 unite:euro
+p026-t508	4	2	67000000		action:p421-03 budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:investir-pour-la-france-de-2030 programme:p421 titre:t6 unite:euro
+p026-t508	5	2	50000000		action:p421-03 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:investir-pour-la-france-de-2030 programme:p421 titre:t6 unite:euro
+p026-t508	6	2	90000000		action:p421-04 budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:investir-pour-la-france-de-2030 programme:p421 titre:t6 unite:euro
+p026-t508	7	2	90000000		action:p421-04 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:investir-pour-la-france-de-2030 programme:p421 titre:t6 unite:euro
+p026-t508	8	2	15000000		action:p421-05 budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:investir-pour-la-france-de-2030 programme:p421 titre:t6 unite:euro
+p026-t508	9	2	30000000		action:p421-05 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:investir-pour-la-france-de-2030 programme:p421 titre:t6 unite:euro
+p026-t508	10	2	20000000		action:p421-07 budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:investir-pour-la-france-de-2030 programme:p421 titre:t6 unite:euro
+p026-t508	11	2	20000000		action:p421-07 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:investir-pour-la-france-de-2030 programme:p421 titre:t6 unite:euro
+p026-t508	12	2	244000000		budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:investir-pour-la-france-de-2030 programme:p421 titre:t6 unite:euro
+p026-t508	13	2	255000000		budget:budget-general etape:plf exercice:2024 grandeur:cp mission:investir-pour-la-france-de-2030 programme:p421 titre:t6 unite:euro
+p028-t261	0	1	0		action:p421-01 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:investir-pour-la-france-de-2030 programme:p421 titre:t2 unite:euro
+p028-t261	0	2	0		action:p421-01 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:investir-pour-la-france-de-2030 programme:p421 titre:hors-t2 unite:euro
+p028-t261	0	3	0		action:p421-01 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:investir-pour-la-france-de-2030 programme:p421 unite:euro
+p028-t261	0	4	0		action:p421-01 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:investir-pour-la-france-de-2030 programme:p421 titre:t2 unite:euro
+p028-t261	0	5	25000000		action:p421-01 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:investir-pour-la-france-de-2030 programme:p421 titre:hors-t2 unite:euro
+p028-t261	0	6	25000000		action:p421-01 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:investir-pour-la-france-de-2030 programme:p421 unite:euro
+p028-t261	1	1	0		action:p421-02 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:investir-pour-la-france-de-2030 programme:p421 titre:t2 unite:euro
+p028-t261	1	2	0		action:p421-02 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:investir-pour-la-france-de-2030 programme:p421 titre:hors-t2 unite:euro
+p028-t261	1	3	0		action:p421-02 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:investir-pour-la-france-de-2030 programme:p421 unite:euro
+p028-t261	1	4	0		action:p421-02 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:investir-pour-la-france-de-2030 programme:p421 titre:t2 unite:euro
+p028-t261	1	5	40000000		action:p421-02 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:investir-pour-la-france-de-2030 programme:p421 titre:hors-t2 unite:euro
+p028-t261	1	6	40000000		action:p421-02 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:investir-pour-la-france-de-2030 programme:p421 unite:euro
+p028-t261	2	1	0		action:p421-03 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:investir-pour-la-france-de-2030 programme:p421 titre:t2 unite:euro
+p028-t261	2	2	0		action:p421-03 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:investir-pour-la-france-de-2030 programme:p421 titre:hors-t2 unite:euro
+p028-t261	2	3	0		action:p421-03 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:investir-pour-la-france-de-2030 programme:p421 unite:euro
+p028-t261	2	4	0		action:p421-03 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:investir-pour-la-france-de-2030 programme:p421 titre:t2 unite:euro
+p028-t261	2	5	50000000		action:p421-03 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:investir-pour-la-france-de-2030 programme:p421 titre:hors-t2 unite:euro
+p028-t261	2	6	50000000		action:p421-03 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:investir-pour-la-france-de-2030 programme:p421 unite:euro
+p028-t261	3	1	0		action:p421-04 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:investir-pour-la-france-de-2030 programme:p421 titre:t2 unite:euro
+p028-t261	3	2	0		action:p421-04 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:investir-pour-la-france-de-2030 programme:p421 titre:hors-t2 unite:euro
+p028-t261	3	3	0		action:p421-04 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:investir-pour-la-france-de-2030 programme:p421 unite:euro
+p028-t261	3	4	0		action:p421-04 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:investir-pour-la-france-de-2030 programme:p421 titre:t2 unite:euro
+p028-t261	3	5	90000000		action:p421-04 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:investir-pour-la-france-de-2030 programme:p421 titre:hors-t2 unite:euro
+p028-t261	3	6	90000000		action:p421-04 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:investir-pour-la-france-de-2030 programme:p421 unite:euro
+p028-t261	4	1	0		action:p421-05 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:investir-pour-la-france-de-2030 programme:p421 titre:t2 unite:euro
+p028-t261	4	2	0		action:p421-05 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:investir-pour-la-france-de-2030 programme:p421 titre:hors-t2 unite:euro
+p028-t261	4	3	0		action:p421-05 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:investir-pour-la-france-de-2030 programme:p421 unite:euro
+p028-t261	4	4	0		action:p421-05 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:investir-pour-la-france-de-2030 programme:p421 titre:t2 unite:euro
+p028-t261	4	5	30000000		action:p421-05 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:investir-pour-la-france-de-2030 programme:p421 titre:hors-t2 unite:euro
+p028-t261	4	6	30000000		action:p421-05 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:investir-pour-la-france-de-2030 programme:p421 unite:euro
+p028-t261	5	1	0		action:p421-06 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:investir-pour-la-france-de-2030 programme:p421 titre:t2 unite:euro
+p028-t261	5	2	0		action:p421-06 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:investir-pour-la-france-de-2030 programme:p421 titre:hors-t2 unite:euro
+p028-t261	5	3	0		action:p421-06 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:investir-pour-la-france-de-2030 programme:p421 unite:euro
+p028-t261	5	4	0		action:p421-06 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:investir-pour-la-france-de-2030 programme:p421 titre:t2 unite:euro
+p028-t261	5	5	0		action:p421-06 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:investir-pour-la-france-de-2030 programme:p421 titre:hors-t2 unite:euro
+p028-t261	5	6	0		action:p421-06 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:investir-pour-la-france-de-2030 programme:p421 unite:euro
+p028-t261	6	1	0		action:p421-07 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:investir-pour-la-france-de-2030 programme:p421 titre:t2 unite:euro
+p028-t261	6	2	0		action:p421-07 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:investir-pour-la-france-de-2030 programme:p421 titre:hors-t2 unite:euro
+p028-t261	6	3	0		action:p421-07 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:investir-pour-la-france-de-2030 programme:p421 unite:euro
+p028-t261	6	4	0		action:p421-07 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:investir-pour-la-france-de-2030 programme:p421 titre:t2 unite:euro
+p028-t261	6	5	20000000		action:p421-07 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:investir-pour-la-france-de-2030 programme:p421 titre:hors-t2 unite:euro
+p028-t261	6	6	20000000		action:p421-07 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:investir-pour-la-france-de-2030 programme:p421 unite:euro
+p028-t261	7	1	0		budget:budget-general etape:plf exercice:2024 grandeur:ae mission:investir-pour-la-france-de-2030 programme:p421 titre:t2 unite:euro
+p028-t261	7	2	0		budget:budget-general etape:plf exercice:2024 grandeur:ae mission:investir-pour-la-france-de-2030 programme:p421 titre:hors-t2 unite:euro
+p028-t261	7	3	0		budget:budget-general etape:plf exercice:2024 grandeur:ae mission:investir-pour-la-france-de-2030 programme:p421 unite:euro
+p028-t261	7	4	0		budget:budget-general etape:plf exercice:2024 grandeur:cp mission:investir-pour-la-france-de-2030 programme:p421 titre:t2 unite:euro
+p028-t261	7	5	255000000		budget:budget-general etape:plf exercice:2024 grandeur:cp mission:investir-pour-la-france-de-2030 programme:p421 titre:hors-t2 unite:euro
+p028-t261	7	6	255000000		budget:budget-general etape:plf exercice:2024 grandeur:cp mission:investir-pour-la-france-de-2030 programme:p421 unite:euro
+p048-t265	0	2	0		action:p422-03 budget:budget-general etape:lfi exercice:2023 grandeur:ae mission:investir-pour-la-france-de-2030 programme:p422 titre:t3 unite:euro
+p048-t265	0	3	0		action:p422-03 budget:budget-general etape:lfi exercice:2023 grandeur:ae mission:investir-pour-la-france-de-2030 programme:p422 titre:t6 unite:euro
+p048-t265	0	4	0		action:p422-03 budget:budget-general etape:lfi exercice:2023 grandeur:ae mission:investir-pour-la-france-de-2030 programme:p422 unite:euro
+p048-t265	1	2	0		action:p422-03 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:investir-pour-la-france-de-2030 programme:p422 titre:t3 unite:euro
+p048-t265	1	3	0		action:p422-03 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:investir-pour-la-france-de-2030 programme:p422 titre:t6 unite:euro
+p048-t265	1	4	0		action:p422-03 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:investir-pour-la-france-de-2030 programme:p422 unite:euro
+p048-t265	2	2	0		action:p422-05 budget:budget-general etape:lfi exercice:2023 grandeur:ae mission:investir-pour-la-france-de-2030 programme:p422 titre:t3 unite:euro
+p048-t265	2	3	0		action:p422-05 budget:budget-general etape:lfi exercice:2023 grandeur:ae mission:investir-pour-la-france-de-2030 programme:p422 titre:t6 unite:euro
+p048-t265	2	4	0		action:p422-05 budget:budget-general etape:lfi exercice:2023 grandeur:ae mission:investir-pour-la-france-de-2030 programme:p422 unite:euro
+p048-t265	3	2	0		action:p422-05 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:investir-pour-la-france-de-2030 programme:p422 titre:t3 unite:euro
+p048-t265	3	3	0		action:p422-05 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:investir-pour-la-france-de-2030 programme:p422 titre:t6 unite:euro
+p048-t265	3	4	0		action:p422-05 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:investir-pour-la-france-de-2030 programme:p422 unite:euro
+p048-t265	4	2	0		budget:budget-general etape:lfi exercice:2023 grandeur:ae mission:investir-pour-la-france-de-2030 programme:p422 titre:t3 unite:euro
+p048-t265	4	3	0		budget:budget-general etape:lfi exercice:2023 grandeur:ae mission:investir-pour-la-france-de-2030 programme:p422 titre:t6 unite:euro
+p048-t265	4	4	0		budget:budget-general etape:lfi exercice:2023 grandeur:ae mission:investir-pour-la-france-de-2030 programme:p422 unite:euro
+p048-t265	5	2	0		budget:budget-general etape:plf exercice:2024 grandeur:ae mission:investir-pour-la-france-de-2030 programme:p422 titre:t3 unite:euro
+p048-t265	5	3	0		budget:budget-general etape:plf exercice:2024 grandeur:ae mission:investir-pour-la-france-de-2030 programme:p422 titre:t6 unite:euro
+p048-t265	5	4	0		budget:budget-general etape:plf exercice:2024 grandeur:ae mission:investir-pour-la-france-de-2030 programme:p422 unite:euro
+p048-t422	0	2	0		action:p422-03 budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:investir-pour-la-france-de-2030 programme:p422 titre:t3 unite:euro
+p048-t422	0	3	20000000		action:p422-03 budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:investir-pour-la-france-de-2030 programme:p422 titre:t6 unite:euro
+p048-t422	0	4	20000000		action:p422-03 budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:investir-pour-la-france-de-2030 programme:p422 unite:euro
+p048-t422	1	2	50000000		action:p422-03 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:investir-pour-la-france-de-2030 programme:p422 titre:t3 unite:euro
+p048-t422	1	3	10000000		action:p422-03 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:investir-pour-la-france-de-2030 programme:p422 titre:t6 unite:euro
+p048-t422	1	4	60000000		action:p422-03 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:investir-pour-la-france-de-2030 programme:p422 unite:euro
+p048-t422	2	2	0		action:p422-05 budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:investir-pour-la-france-de-2030 programme:p422 titre:t3 unite:euro
+p048-t422	2	3	13000000		action:p422-05 budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:investir-pour-la-france-de-2030 programme:p422 titre:t6 unite:euro
+p048-t422	2	4	13000000		action:p422-05 budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:investir-pour-la-france-de-2030 programme:p422 unite:euro
+p048-t422	3	2	0		action:p422-05 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:investir-pour-la-france-de-2030 programme:p422 titre:t3 unite:euro
+p048-t422	3	3	28200000		action:p422-05 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:investir-pour-la-france-de-2030 programme:p422 titre:t6 unite:euro
+p048-t422	3	4	28200000		action:p422-05 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:investir-pour-la-france-de-2030 programme:p422 unite:euro
+p048-t422	4	2	0		budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:investir-pour-la-france-de-2030 programme:p422 titre:t3 unite:euro
+p048-t422	4	3	33000000		budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:investir-pour-la-france-de-2030 programme:p422 titre:t6 unite:euro
+p048-t422	4	4	33000000		budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:investir-pour-la-france-de-2030 programme:p422 unite:euro
+p048-t422	5	2	50000000		budget:budget-general etape:plf exercice:2024 grandeur:cp mission:investir-pour-la-france-de-2030 programme:p422 titre:t3 unite:euro
+p048-t422	5	3	38200000		budget:budget-general etape:plf exercice:2024 grandeur:cp mission:investir-pour-la-france-de-2030 programme:p422 titre:t6 unite:euro
+p048-t422	5	4	88200000		budget:budget-general etape:plf exercice:2024 grandeur:cp mission:investir-pour-la-france-de-2030 programme:p422 unite:euro
+p050-t261	0	1	0		action:p422-01 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:investir-pour-la-france-de-2030 programme:p422 titre:t2 unite:euro
+p050-t261	0	2	0		action:p422-01 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:investir-pour-la-france-de-2030 programme:p422 titre:hors-t2 unite:euro
+p050-t261	0	3	0		action:p422-01 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:investir-pour-la-france-de-2030 programme:p422 unite:euro
+p050-t261	0	4	0		action:p422-01 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:investir-pour-la-france-de-2030 programme:p422 titre:t2 unite:euro
+p050-t261	0	5	0		action:p422-01 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:investir-pour-la-france-de-2030 programme:p422 titre:hors-t2 unite:euro
+p050-t261	0	6	0		action:p422-01 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:investir-pour-la-france-de-2030 programme:p422 unite:euro
+p050-t261	1	1	0		action:p422-02 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:investir-pour-la-france-de-2030 programme:p422 titre:t2 unite:euro
+p050-t261	1	2	0		action:p422-02 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:investir-pour-la-france-de-2030 programme:p422 titre:hors-t2 unite:euro
+p050-t261	1	3	0		action:p422-02 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:investir-pour-la-france-de-2030 programme:p422 unite:euro
+p050-t261	1	4	0		action:p422-02 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:investir-pour-la-france-de-2030 programme:p422 titre:t2 unite:euro
+p050-t261	1	5	0		action:p422-02 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:investir-pour-la-france-de-2030 programme:p422 titre:hors-t2 unite:euro
+p050-t261	1	6	0		action:p422-02 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:investir-pour-la-france-de-2030 programme:p422 unite:euro
+p050-t261	2	1	0		action:p422-03 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:investir-pour-la-france-de-2030 programme:p422 titre:t2 unite:euro
+p050-t261	2	2	0		action:p422-03 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:investir-pour-la-france-de-2030 programme:p422 titre:hors-t2 unite:euro
+p050-t261	2	3	0		action:p422-03 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:investir-pour-la-france-de-2030 programme:p422 unite:euro
+p050-t261	2	4	0		action:p422-03 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:investir-pour-la-france-de-2030 programme:p422 titre:t2 unite:euro
+p050-t261	2	5	60000000		action:p422-03 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:investir-pour-la-france-de-2030 programme:p422 titre:hors-t2 unite:euro
+p050-t261	2	6	60000000		action:p422-03 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:investir-pour-la-france-de-2030 programme:p422 unite:euro
+p050-t261	3	1	0		action:p422-04 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:investir-pour-la-france-de-2030 programme:p422 titre:t2 unite:euro
+p050-t261	3	2	0		action:p422-04 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:investir-pour-la-france-de-2030 programme:p422 titre:hors-t2 unite:euro
+p050-t261	3	3	0		action:p422-04 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:investir-pour-la-france-de-2030 programme:p422 unite:euro
+p050-t261	3	4	0		action:p422-04 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:investir-pour-la-france-de-2030 programme:p422 titre:t2 unite:euro
+p050-t261	3	5	0		action:p422-04 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:investir-pour-la-france-de-2030 programme:p422 titre:hors-t2 unite:euro
+p050-t261	3	6	0		action:p422-04 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:investir-pour-la-france-de-2030 programme:p422 unite:euro
+p050-t261	4	1	0		action:p422-05 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:investir-pour-la-france-de-2030 programme:p422 titre:t2 unite:euro
+p050-t261	4	2	0		action:p422-05 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:investir-pour-la-france-de-2030 programme:p422 titre:hors-t2 unite:euro
+p050-t261	4	3	0		action:p422-05 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:investir-pour-la-france-de-2030 programme:p422 unite:euro
+p050-t261	4	4	0		action:p422-05 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:investir-pour-la-france-de-2030 programme:p422 titre:t2 unite:euro
+p050-t261	4	5	28200000		action:p422-05 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:investir-pour-la-france-de-2030 programme:p422 titre:hors-t2 unite:euro
+p050-t261	4	6	28200000		action:p422-05 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:investir-pour-la-france-de-2030 programme:p422 unite:euro
+p050-t261	5	1	0		budget:budget-general etape:plf exercice:2024 grandeur:ae mission:investir-pour-la-france-de-2030 programme:p422 titre:t2 unite:euro
+p050-t261	5	2	0		budget:budget-general etape:plf exercice:2024 grandeur:ae mission:investir-pour-la-france-de-2030 programme:p422 titre:hors-t2 unite:euro
+p050-t261	5	3	0		budget:budget-general etape:plf exercice:2024 grandeur:ae mission:investir-pour-la-france-de-2030 programme:p422 unite:euro
+p050-t261	5	4	0		budget:budget-general etape:plf exercice:2024 grandeur:cp mission:investir-pour-la-france-de-2030 programme:p422 titre:t2 unite:euro
+p050-t261	5	5	88200000		budget:budget-general etape:plf exercice:2024 grandeur:cp mission:investir-pour-la-france-de-2030 programme:p422 titre:hors-t2 unite:euro
+p050-t261	5	6	88200000		budget:budget-general etape:plf exercice:2024 grandeur:cp mission:investir-pour-la-france-de-2030 programme:p422 unite:euro
+p066-t265	0	2	0		action:p423-01 budget:budget-general etape:lfi exercice:2023 grandeur:ae mission:investir-pour-la-france-de-2030 programme:p423 titre:t3 unite:euro
+p066-t265	0	3	0		action:p423-01 budget:budget-general etape:lfi exercice:2023 grandeur:ae mission:investir-pour-la-france-de-2030 programme:p423 titre:t6 unite:euro
+p066-t265	0	4	0		action:p423-01 budget:budget-general etape:lfi exercice:2023 grandeur:ae mission:investir-pour-la-france-de-2030 programme:p423 titre:t7 unite:euro
+p066-t265	0	5	0		action:p423-01 budget:budget-general etape:lfi exercice:2023 grandeur:ae mission:investir-pour-la-france-de-2030 programme:p423 unite:euro
+p066-t265	1	2	0		action:p423-01 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:investir-pour-la-france-de-2030 programme:p423 titre:t3 unite:euro
+p066-t265	1	3	0		action:p423-01 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:investir-pour-la-france-de-2030 programme:p423 titre:t6 unite:euro
+p066-t265	1	4	0		action:p423-01 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:investir-pour-la-france-de-2030 programme:p423 titre:t7 unite:euro
+p066-t265	1	5	0		action:p423-01 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:investir-pour-la-france-de-2030 programme:p423 unite:euro
+p066-t265	2	2	0		action:p423-02 budget:budget-general etape:lfi exercice:2023 grandeur:ae mission:investir-pour-la-france-de-2030 programme:p423 titre:t3 unite:euro
+p066-t265	2	3	0		action:p423-02 budget:budget-general etape:lfi exercice:2023 grandeur:ae mission:investir-pour-la-france-de-2030 programme:p423 titre:t6 unite:euro
+p066-t265	2	4	0		action:p423-02 budget:budget-general etape:lfi exercice:2023 grandeur:ae mission:investir-pour-la-france-de-2030 programme:p423 titre:t7 unite:euro
+p066-t265	2	5	0		action:p423-02 budget:budget-general etape:lfi exercice:2023 grandeur:ae mission:investir-pour-la-france-de-2030 programme:p423 unite:euro
+p066-t265	3	2	0		action:p423-02 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:investir-pour-la-france-de-2030 programme:p423 titre:t3 unite:euro
+p066-t265	3	3	0		action:p423-02 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:investir-pour-la-france-de-2030 programme:p423 titre:t6 unite:euro
+p066-t265	3	4	0		action:p423-02 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:investir-pour-la-france-de-2030 programme:p423 titre:t7 unite:euro
+p066-t265	3	5	0		action:p423-02 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:investir-pour-la-france-de-2030 programme:p423 unite:euro
+p066-t265	4	2	0		action:p423-04 budget:budget-general etape:lfi exercice:2023 grandeur:ae mission:investir-pour-la-france-de-2030 programme:p423 titre:t3 unite:euro
+p066-t265	4	3	0		action:p423-04 budget:budget-general etape:lfi exercice:2023 grandeur:ae mission:investir-pour-la-france-de-2030 programme:p423 titre:t6 unite:euro
+p066-t265	4	4	0		action:p423-04 budget:budget-general etape:lfi exercice:2023 grandeur:ae mission:investir-pour-la-france-de-2030 programme:p423 titre:t7 unite:euro
+p066-t265	4	5	0		action:p423-04 budget:budget-general etape:lfi exercice:2023 grandeur:ae mission:investir-pour-la-france-de-2030 programme:p423 unite:euro
+p066-t265	5	2	0		action:p423-04 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:investir-pour-la-france-de-2030 programme:p423 titre:t3 unite:euro
+p066-t265	5	3	0		action:p423-04 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:investir-pour-la-france-de-2030 programme:p423 titre:t6 unite:euro
+p066-t265	5	4	0		action:p423-04 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:investir-pour-la-france-de-2030 programme:p423 titre:t7 unite:euro
+p066-t265	5	5	0		action:p423-04 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:investir-pour-la-france-de-2030 programme:p423 unite:euro
+p066-t265	6	2	0		budget:budget-general etape:lfi exercice:2023 grandeur:ae mission:investir-pour-la-france-de-2030 programme:p423 titre:t3 unite:euro
+p066-t265	6	3	0		budget:budget-general etape:lfi exercice:2023 grandeur:ae mission:investir-pour-la-france-de-2030 programme:p423 titre:t6 unite:euro
+p066-t265	6	4	0		budget:budget-general etape:lfi exercice:2023 grandeur:ae mission:investir-pour-la-france-de-2030 programme:p423 titre:t7 unite:euro
+p066-t265	6	5	0		budget:budget-general etape:lfi exercice:2023 grandeur:ae mission:investir-pour-la-france-de-2030 programme:p423 unite:euro
+p066-t265	7	2	0		budget:budget-general etape:plf exercice:2024 grandeur:ae mission:investir-pour-la-france-de-2030 programme:p423 titre:t3 unite:euro
+p066-t265	7	3	0		budget:budget-general etape:plf exercice:2024 grandeur:ae mission:investir-pour-la-france-de-2030 programme:p423 titre:t6 unite:euro
+p066-t265	7	4	0		budget:budget-general etape:plf exercice:2024 grandeur:ae mission:investir-pour-la-france-de-2030 programme:p423 titre:t7 unite:euro
+p066-t265	7	5	0		budget:budget-general etape:plf exercice:2024 grandeur:ae mission:investir-pour-la-france-de-2030 programme:p423 unite:euro
+p066-t444	0	2	0		action:p423-01 budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:investir-pour-la-france-de-2030 programme:p423 titre:t3 unite:euro
+p066-t444	0	3	21250000		action:p423-01 budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:investir-pour-la-france-de-2030 programme:p423 titre:t6 unite:euro
+p066-t444	0	4	21250000		action:p423-01 budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:investir-pour-la-france-de-2030 programme:p423 titre:t7 unite:euro
+p066-t444	0	5	42500000		action:p423-01 budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:investir-pour-la-france-de-2030 programme:p423 unite:euro
+p066-t444	1	2	0		action:p423-01 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:investir-pour-la-france-de-2030 programme:p423 titre:t3 unite:euro
+p066-t444	1	3	0		action:p423-01 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:investir-pour-la-france-de-2030 programme:p423 titre:t6 unite:euro
+p066-t444	1	4	0		action:p423-01 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:investir-pour-la-france-de-2030 programme:p423 titre:t7 unite:euro
+p066-t444	1	5	0		action:p423-01 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:investir-pour-la-france-de-2030 programme:p423 unite:euro
+p066-t444	2	2	50000000		action:p423-02 budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:investir-pour-la-france-de-2030 programme:p423 titre:t3 unite:euro
+p066-t444	2	3	0		action:p423-02 budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:investir-pour-la-france-de-2030 programme:p423 titre:t6 unite:euro
+p066-t444	2	4	0		action:p423-02 budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:investir-pour-la-france-de-2030 programme:p423 titre:t7 unite:euro
+p066-t444	2	5	50000000		action:p423-02 budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:investir-pour-la-france-de-2030 programme:p423 unite:euro
+p066-t444	3	2	0		action:p423-02 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:investir-pour-la-france-de-2030 programme:p423 titre:t3 unite:euro
+p066-t444	3	3	9660000		action:p423-02 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:investir-pour-la-france-de-2030 programme:p423 titre:t6 unite:euro
+p066-t444	3	4	0		action:p423-02 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:investir-pour-la-france-de-2030 programme:p423 titre:t7 unite:euro
+p066-t444	3	5	9660000		action:p423-02 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:investir-pour-la-france-de-2030 programme:p423 unite:euro
+p066-t444	4	2	0		action:p423-04 budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:investir-pour-la-france-de-2030 programme:p423 titre:t3 unite:euro
+p066-t444	4	3	0		action:p423-04 budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:investir-pour-la-france-de-2030 programme:p423 titre:t6 unite:euro
+p066-t444	4	4	0		action:p423-04 budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:investir-pour-la-france-de-2030 programme:p423 titre:t7 unite:euro
+p066-t444	4	5	0		action:p423-04 budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:investir-pour-la-france-de-2030 programme:p423 unite:euro
+p066-t444	5	2	0		action:p423-04 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:investir-pour-la-france-de-2030 programme:p423 titre:t3 unite:euro
+p066-t444	5	3	4600000		action:p423-04 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:investir-pour-la-france-de-2030 programme:p423 titre:t6 unite:euro
+p066-t444	5	4	0		action:p423-04 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:investir-pour-la-france-de-2030 programme:p423 titre:t7 unite:euro
+p066-t444	5	5	4600000		action:p423-04 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:investir-pour-la-france-de-2030 programme:p423 unite:euro
+p066-t444	6	2	50000000		budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:investir-pour-la-france-de-2030 programme:p423 titre:t3 unite:euro
+p066-t444	6	3	21250000		budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:investir-pour-la-france-de-2030 programme:p423 titre:t6 unite:euro
+p066-t444	6	4	21250000		budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:investir-pour-la-france-de-2030 programme:p423 titre:t7 unite:euro
+p066-t444	6	5	92500000		budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:investir-pour-la-france-de-2030 programme:p423 unite:euro
+p066-t444	7	2	0		budget:budget-general etape:plf exercice:2024 grandeur:cp mission:investir-pour-la-france-de-2030 programme:p423 titre:t3 unite:euro
+p066-t444	7	3	14260000		budget:budget-general etape:plf exercice:2024 grandeur:cp mission:investir-pour-la-france-de-2030 programme:p423 titre:t6 unite:euro
+p066-t444	7	4	0		budget:budget-general etape:plf exercice:2024 grandeur:cp mission:investir-pour-la-france-de-2030 programme:p423 titre:t7 unite:euro
+p066-t444	7	5	14260000		budget:budget-general etape:plf exercice:2024 grandeur:cp mission:investir-pour-la-france-de-2030 programme:p423 unite:euro
+p068-t261	0	1	0		action:p423-01 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:investir-pour-la-france-de-2030 programme:p423 titre:t2 unite:euro
+p068-t261	0	2	0		action:p423-01 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:investir-pour-la-france-de-2030 programme:p423 titre:hors-t2 unite:euro
+p068-t261	0	3	0		action:p423-01 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:investir-pour-la-france-de-2030 programme:p423 unite:euro
+p068-t261	0	4	0		action:p423-01 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:investir-pour-la-france-de-2030 programme:p423 titre:t2 unite:euro
+p068-t261	0	5	0		action:p423-01 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:investir-pour-la-france-de-2030 programme:p423 titre:hors-t2 unite:euro
+p068-t261	0	6	0		action:p423-01 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:investir-pour-la-france-de-2030 programme:p423 unite:euro
+p068-t261	1	1	0		action:p423-02 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:investir-pour-la-france-de-2030 programme:p423 titre:t2 unite:euro
+p068-t261	1	2	0		action:p423-02 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:investir-pour-la-france-de-2030 programme:p423 titre:hors-t2 unite:euro
+p068-t261	1	3	0		action:p423-02 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:investir-pour-la-france-de-2030 programme:p423 unite:euro
+p068-t261	1	4	0		action:p423-02 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:investir-pour-la-france-de-2030 programme:p423 titre:t2 unite:euro
+p068-t261	1	5	9660000		action:p423-02 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:investir-pour-la-france-de-2030 programme:p423 titre:hors-t2 unite:euro
+p068-t261	1	6	9660000		action:p423-02 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:investir-pour-la-france-de-2030 programme:p423 unite:euro
+p068-t261	2	1	0		action:p423-03 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:investir-pour-la-france-de-2030 programme:p423 titre:t2 unite:euro
+p068-t261	2	2	0		action:p423-03 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:investir-pour-la-france-de-2030 programme:p423 titre:hors-t2 unite:euro
+p068-t261	2	3	0		action:p423-03 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:investir-pour-la-france-de-2030 programme:p423 unite:euro
+p068-t261	2	4	0		action:p423-03 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:investir-pour-la-france-de-2030 programme:p423 titre:t2 unite:euro
+p068-t261	2	5	0		action:p423-03 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:investir-pour-la-france-de-2030 programme:p423 titre:hors-t2 unite:euro
+p068-t261	2	6	0		action:p423-03 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:investir-pour-la-france-de-2030 programme:p423 unite:euro
+p068-t261	3	1	0		action:p423-04 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:investir-pour-la-france-de-2030 programme:p423 titre:t2 unite:euro
+p068-t261	3	2	0		action:p423-04 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:investir-pour-la-france-de-2030 programme:p423 titre:hors-t2 unite:euro
+p068-t261	3	3	0		action:p423-04 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:investir-pour-la-france-de-2030 programme:p423 unite:euro
+p068-t261	3	4	0		action:p423-04 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:investir-pour-la-france-de-2030 programme:p423 titre:t2 unite:euro
+p068-t261	3	5	4600000		action:p423-04 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:investir-pour-la-france-de-2030 programme:p423 titre:hors-t2 unite:euro
+p068-t261	3	6	4600000		action:p423-04 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:investir-pour-la-france-de-2030 programme:p423 unite:euro
+p068-t261	4	1	0		action:p423-05 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:investir-pour-la-france-de-2030 programme:p423 titre:t2 unite:euro
+p068-t261	4	2	0		action:p423-05 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:investir-pour-la-france-de-2030 programme:p423 titre:hors-t2 unite:euro
+p068-t261	4	3	0		action:p423-05 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:investir-pour-la-france-de-2030 programme:p423 unite:euro
+p068-t261	4	4	0		action:p423-05 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:investir-pour-la-france-de-2030 programme:p423 titre:t2 unite:euro
+p068-t261	4	5	0		action:p423-05 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:investir-pour-la-france-de-2030 programme:p423 titre:hors-t2 unite:euro
+p068-t261	4	6	0		action:p423-05 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:investir-pour-la-france-de-2030 programme:p423 unite:euro
+p068-t261	5	1	0		action:p423-06 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:investir-pour-la-france-de-2030 programme:p423 titre:t2 unite:euro
+p068-t261	5	2	0		action:p423-06 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:investir-pour-la-france-de-2030 programme:p423 titre:hors-t2 unite:euro
+p068-t261	5	3	0		action:p423-06 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:investir-pour-la-france-de-2030 programme:p423 unite:euro
+p068-t261	5	4	0		action:p423-06 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:investir-pour-la-france-de-2030 programme:p423 titre:t2 unite:euro
+p068-t261	5	5	0		action:p423-06 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:investir-pour-la-france-de-2030 programme:p423 titre:hors-t2 unite:euro
+p068-t261	5	6	0		action:p423-06 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:investir-pour-la-france-de-2030 programme:p423 unite:euro
+p068-t261	6	1	0		action:p423-07 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:investir-pour-la-france-de-2030 programme:p423 titre:t2 unite:euro
+p068-t261	6	2	0		action:p423-07 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:investir-pour-la-france-de-2030 programme:p423 titre:hors-t2 unite:euro
+p068-t261	6	3	0		action:p423-07 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:investir-pour-la-france-de-2030 programme:p423 unite:euro
+p068-t261	6	4	0		action:p423-07 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:investir-pour-la-france-de-2030 programme:p423 titre:t2 unite:euro
+p068-t261	6	5	0		action:p423-07 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:investir-pour-la-france-de-2030 programme:p423 titre:hors-t2 unite:euro
+p068-t261	6	6	0		action:p423-07 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:investir-pour-la-france-de-2030 programme:p423 unite:euro
+p068-t261	7	1	0		action:p423-08 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:investir-pour-la-france-de-2030 programme:p423 titre:t2 unite:euro
+p068-t261	7	2	0		action:p423-08 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:investir-pour-la-france-de-2030 programme:p423 titre:hors-t2 unite:euro
+p068-t261	7	3	0		action:p423-08 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:investir-pour-la-france-de-2030 programme:p423 unite:euro
+p068-t261	7	4	0		action:p423-08 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:investir-pour-la-france-de-2030 programme:p423 titre:t2 unite:euro
+p068-t261	7	5	0		action:p423-08 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:investir-pour-la-france-de-2030 programme:p423 titre:hors-t2 unite:euro
+p068-t261	7	6	0		action:p423-08 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:investir-pour-la-france-de-2030 programme:p423 unite:euro
+p068-t261	8	1	0		action:p423-09 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:investir-pour-la-france-de-2030 programme:p423 titre:t2 unite:euro
+p068-t261	8	2	0		action:p423-09 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:investir-pour-la-france-de-2030 programme:p423 titre:hors-t2 unite:euro
+p068-t261	8	3	0		action:p423-09 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:investir-pour-la-france-de-2030 programme:p423 unite:euro
+p068-t261	8	4	0		action:p423-09 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:investir-pour-la-france-de-2030 programme:p423 titre:t2 unite:euro
+p068-t261	8	5	0		action:p423-09 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:investir-pour-la-france-de-2030 programme:p423 titre:hors-t2 unite:euro
+p068-t261	8	6	0		action:p423-09 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:investir-pour-la-france-de-2030 programme:p423 unite:euro
+p068-t261	9	1	0		budget:budget-general etape:plf exercice:2024 grandeur:ae mission:investir-pour-la-france-de-2030 programme:p423 titre:t2 unite:euro
+p068-t261	9	2	0		budget:budget-general etape:plf exercice:2024 grandeur:ae mission:investir-pour-la-france-de-2030 programme:p423 titre:hors-t2 unite:euro
+p068-t261	9	3	0		budget:budget-general etape:plf exercice:2024 grandeur:ae mission:investir-pour-la-france-de-2030 programme:p423 unite:euro
+p068-t261	9	4	0		budget:budget-general etape:plf exercice:2024 grandeur:cp mission:investir-pour-la-france-de-2030 programme:p423 titre:t2 unite:euro
+p068-t261	9	5	14260000		budget:budget-general etape:plf exercice:2024 grandeur:cp mission:investir-pour-la-france-de-2030 programme:p423 titre:hors-t2 unite:euro
+p068-t261	9	6	14260000		budget:budget-general etape:plf exercice:2024 grandeur:cp mission:investir-pour-la-france-de-2030 programme:p423 unite:euro
+p086-t265	0	2	0		action:p424-01 budget:budget-general etape:lfi exercice:2023 grandeur:ae mission:investir-pour-la-france-de-2030 programme:p424 titre:t3 unite:euro
+p086-t265	0	3	0		action:p424-01 budget:budget-general etape:lfi exercice:2023 grandeur:ae mission:investir-pour-la-france-de-2030 programme:p424 titre:t6 unite:euro
+p086-t265	0	4	0		action:p424-01 budget:budget-general etape:lfi exercice:2023 grandeur:ae mission:investir-pour-la-france-de-2030 programme:p424 unite:euro
+p086-t265	1	2	0		action:p424-01 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:investir-pour-la-france-de-2030 programme:p424 titre:t3 unite:euro
+p086-t265	1	3	0		action:p424-01 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:investir-pour-la-france-de-2030 programme:p424 titre:t6 unite:euro
+p086-t265	1	4	0		action:p424-01 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:investir-pour-la-france-de-2030 programme:p424 unite:euro
+p086-t265	2	2	0		action:p424-02 budget:budget-general etape:lfi exercice:2023 grandeur:ae mission:investir-pour-la-france-de-2030 programme:p424 titre:t3 unite:euro
+p086-t265	2	3	0		action:p424-02 budget:budget-general etape:lfi exercice:2023 grandeur:ae mission:investir-pour-la-france-de-2030 programme:p424 titre:t6 unite:euro
+p086-t265	2	4	0		action:p424-02 budget:budget-general etape:lfi exercice:2023 grandeur:ae mission:investir-pour-la-france-de-2030 programme:p424 unite:euro
+p086-t265	3	2	0		action:p424-02 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:investir-pour-la-france-de-2030 programme:p424 titre:t3 unite:euro
+p086-t265	3	3	0		action:p424-02 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:investir-pour-la-france-de-2030 programme:p424 titre:t6 unite:euro
+p086-t265	3	4	0		action:p424-02 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:investir-pour-la-france-de-2030 programme:p424 unite:euro
+p086-t265	4	2	0		action:p424-03 budget:budget-general etape:lfi exercice:2023 grandeur:ae mission:investir-pour-la-france-de-2030 programme:p424 titre:t3 unite:euro
+p086-t265	4	3	0		action:p424-03 budget:budget-general etape:lfi exercice:2023 grandeur:ae mission:investir-pour-la-france-de-2030 programme:p424 titre:t6 unite:euro
+p086-t265	4	4	0		action:p424-03 budget:budget-general etape:lfi exercice:2023 grandeur:ae mission:investir-pour-la-france-de-2030 programme:p424 unite:euro
+p086-t265	5	2	0		action:p424-03 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:investir-pour-la-france-de-2030 programme:p424 titre:t3 unite:euro
+p086-t265	5	3	0		action:p424-03 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:investir-pour-la-france-de-2030 programme:p424 titre:t6 unite:euro
+p086-t265	5	4	0		action:p424-03 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:investir-pour-la-france-de-2030 programme:p424 unite:euro
+p086-t265	6	2	0		action:p424-04 budget:budget-general etape:lfi exercice:2023 grandeur:ae mission:investir-pour-la-france-de-2030 programme:p424 titre:t3 unite:euro
+p086-t265	6	3	0		action:p424-04 budget:budget-general etape:lfi exercice:2023 grandeur:ae mission:investir-pour-la-france-de-2030 programme:p424 titre:t6 unite:euro
+p086-t265	6	4	0		action:p424-04 budget:budget-general etape:lfi exercice:2023 grandeur:ae mission:investir-pour-la-france-de-2030 programme:p424 unite:euro
+p086-t265	7	2	0		action:p424-04 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:investir-pour-la-france-de-2030 programme:p424 titre:t3 unite:euro
+p086-t265	7	3	0		action:p424-04 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:investir-pour-la-france-de-2030 programme:p424 titre:t6 unite:euro
+p086-t265	7	4	0		action:p424-04 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:investir-pour-la-france-de-2030 programme:p424 unite:euro
+p086-t265	8	2	0		action:p424-05 budget:budget-general etape:lfi exercice:2023 grandeur:ae mission:investir-pour-la-france-de-2030 programme:p424 titre:t3 unite:euro
+p086-t265	8	3	0		action:p424-05 budget:budget-general etape:lfi exercice:2023 grandeur:ae mission:investir-pour-la-france-de-2030 programme:p424 titre:t6 unite:euro
+p086-t265	8	4	0		action:p424-05 budget:budget-general etape:lfi exercice:2023 grandeur:ae mission:investir-pour-la-france-de-2030 programme:p424 unite:euro
+p086-t265	9	2	0		action:p424-05 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:investir-pour-la-france-de-2030 programme:p424 titre:t3 unite:euro
+p086-t265	9	3	0		action:p424-05 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:investir-pour-la-france-de-2030 programme:p424 titre:t6 unite:euro
+p086-t265	9	4	0		action:p424-05 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:investir-pour-la-france-de-2030 programme:p424 unite:euro
+p086-t265	10	2	0		action:p424-06 budget:budget-general etape:lfi exercice:2023 grandeur:ae mission:investir-pour-la-france-de-2030 programme:p424 titre:t3 unite:euro
+p086-t265	10	3	0		action:p424-06 budget:budget-general etape:lfi exercice:2023 grandeur:ae mission:investir-pour-la-france-de-2030 programme:p424 titre:t6 unite:euro
+p086-t265	10	4	0		action:p424-06 budget:budget-general etape:lfi exercice:2023 grandeur:ae mission:investir-pour-la-france-de-2030 programme:p424 unite:euro
+p086-t265	11	2	0		action:p424-06 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:investir-pour-la-france-de-2030 programme:p424 titre:t3 unite:euro
+p086-t265	11	3	0		action:p424-06 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:investir-pour-la-france-de-2030 programme:p424 titre:t6 unite:euro
+p086-t265	11	4	0		action:p424-06 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:investir-pour-la-france-de-2030 programme:p424 unite:euro
+p086-t265	12	2	0		budget:budget-general etape:lfi exercice:2023 grandeur:ae mission:investir-pour-la-france-de-2030 programme:p424 titre:t3 unite:euro
+p086-t265	12	3	0		budget:budget-general etape:lfi exercice:2023 grandeur:ae mission:investir-pour-la-france-de-2030 programme:p424 titre:t6 unite:euro
+p086-t265	12	4	0		budget:budget-general etape:lfi exercice:2023 grandeur:ae mission:investir-pour-la-france-de-2030 programme:p424 unite:euro
+p086-t265	13	2	0		budget:budget-general etape:plf exercice:2024 grandeur:ae mission:investir-pour-la-france-de-2030 programme:p424 titre:t3 unite:euro
+p086-t265	13	3	0		budget:budget-general etape:plf exercice:2024 grandeur:ae mission:investir-pour-la-france-de-2030 programme:p424 titre:t6 unite:euro
+p086-t265	13	4	0		budget:budget-general etape:plf exercice:2024 grandeur:ae mission:investir-pour-la-france-de-2030 programme:p424 unite:euro
+p086-t508	0	2	0		action:p424-01 budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:investir-pour-la-france-de-2030 programme:p424 titre:t3 unite:euro
+p086-t508	0	3	200000000		action:p424-01 budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:investir-pour-la-france-de-2030 programme:p424 titre:t6 unite:euro
+p086-t508	0	4	200000000		action:p424-01 budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:investir-pour-la-france-de-2030 programme:p424 unite:euro
+p086-t508	1	2	0		action:p424-01 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:investir-pour-la-france-de-2030 programme:p424 titre:t3 unite:euro
+p086-t508	1	3	0		action:p424-01 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:investir-pour-la-france-de-2030 programme:p424 titre:t6 unite:euro
+p086-t508	1	4	0		action:p424-01 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:investir-pour-la-france-de-2030 programme:p424 unite:euro
+p086-t508	2	2	0		action:p424-02 budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:investir-pour-la-france-de-2030 programme:p424 titre:t3 unite:euro
+p086-t508	2	3	160000000		action:p424-02 budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:investir-pour-la-france-de-2030 programme:p424 titre:t6 unite:euro
+p086-t508	2	4	160000000		action:p424-02 budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:investir-pour-la-france-de-2030 programme:p424 unite:euro
+p086-t508	3	2	0		action:p424-02 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:investir-pour-la-france-de-2030 programme:p424 titre:t3 unite:euro
+p086-t508	3	3	640000000		action:p424-02 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:investir-pour-la-france-de-2030 programme:p424 titre:t6 unite:euro
+p086-t508	3	4	640000000		action:p424-02 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:investir-pour-la-france-de-2030 programme:p424 unite:euro
+p086-t508	4	2	0		action:p424-03 budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:investir-pour-la-france-de-2030 programme:p424 titre:t3 unite:euro
+p086-t508	4	3	650000000		action:p424-03 budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:investir-pour-la-france-de-2030 programme:p424 titre:t6 unite:euro
+p086-t508	4	4	650000000		action:p424-03 budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:investir-pour-la-france-de-2030 programme:p424 unite:euro
+p086-t508	5	2	0		action:p424-03 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:investir-pour-la-france-de-2030 programme:p424 titre:t3 unite:euro
+p086-t508	5	3	1238750000		action:p424-03 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:investir-pour-la-france-de-2030 programme:p424 titre:t6 unite:euro
+p086-t508	5	4	1238750000		action:p424-03 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:investir-pour-la-france-de-2030 programme:p424 unite:euro
+p086-t508	6	2	0		action:p424-04 budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:investir-pour-la-france-de-2030 programme:p424 titre:t3 unite:euro
+p086-t508	6	3	625000000		action:p424-04 budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:investir-pour-la-france-de-2030 programme:p424 titre:t6 unite:euro
+p086-t508	6	4	625000000		action:p424-04 budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:investir-pour-la-france-de-2030 programme:p424 unite:euro
+p086-t508	7	2	0		action:p424-04 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:investir-pour-la-france-de-2030 programme:p424 titre:t3 unite:euro
+p086-t508	7	3	1873000000		action:p424-04 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:investir-pour-la-france-de-2030 programme:p424 titre:t6 unite:euro
+p086-t508	7	4	1873000000		action:p424-04 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:investir-pour-la-france-de-2030 programme:p424 unite:euro
+p086-t508	8	2	450000000		action:p424-05 budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:investir-pour-la-france-de-2030 programme:p424 titre:t3 unite:euro
+p086-t508	8	3	0		action:p424-05 budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:investir-pour-la-france-de-2030 programme:p424 titre:t6 unite:euro
+p086-t508	8	4	450000000		action:p424-05 budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:investir-pour-la-france-de-2030 programme:p424 unite:euro
+p086-t508	9	2	210000000		action:p424-05 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:investir-pour-la-france-de-2030 programme:p424 titre:t3 unite:euro
+p086-t508	9	3	0		action:p424-05 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:investir-pour-la-france-de-2030 programme:p424 titre:t6 unite:euro
+p086-t508	9	4	210000000		action:p424-05 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:investir-pour-la-france-de-2030 programme:p424 unite:euro
+p086-t508	10	2	0		action:p424-06 budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:investir-pour-la-france-de-2030 programme:p424 titre:t3 unite:euro
+p086-t508	10	3	1400000000		action:p424-06 budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:investir-pour-la-france-de-2030 programme:p424 titre:t6 unite:euro
+p086-t508	10	4	1400000000		action:p424-06 budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:investir-pour-la-france-de-2030 programme:p424 unite:euro
+p086-t508	11	2	0		action:p424-06 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:investir-pour-la-france-de-2030 programme:p424 titre:t3 unite:euro
+p086-t508	11	3	1730000000		action:p424-06 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:investir-pour-la-france-de-2030 programme:p424 titre:t6 unite:euro
+p086-t508	11	4	1730000000		action:p424-06 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:investir-pour-la-france-de-2030 programme:p424 unite:euro
+p086-t508	12	2	450000000		budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:investir-pour-la-france-de-2030 programme:p424 titre:t3 unite:euro
+p086-t508	12	3	3035000000		budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:investir-pour-la-france-de-2030 programme:p424 titre:t6 unite:euro
+p086-t508	12	4	3485000000		budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:investir-pour-la-france-de-2030 programme:p424 unite:euro
+p086-t508	13	2	210000000		budget:budget-general etape:plf exercice:2024 grandeur:cp mission:investir-pour-la-france-de-2030 programme:p424 titre:t3 unite:euro
+p086-t508	13	3	5481750000		budget:budget-general etape:plf exercice:2024 grandeur:cp mission:investir-pour-la-france-de-2030 programme:p424 titre:t6 unite:euro
+p086-t508	13	4	5691750000		budget:budget-general etape:plf exercice:2024 grandeur:cp mission:investir-pour-la-france-de-2030 programme:p424 unite:euro
+p088-t261	0	1	0		action:p424-01 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:investir-pour-la-france-de-2030 programme:p424 titre:t2 unite:euro
+p088-t261	0	2	0		action:p424-01 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:investir-pour-la-france-de-2030 programme:p424 titre:hors-t2 unite:euro
+p088-t261	0	3	0		action:p424-01 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:investir-pour-la-france-de-2030 programme:p424 unite:euro
+p088-t261	0	4	0		action:p424-01 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:investir-pour-la-france-de-2030 programme:p424 titre:t2 unite:euro
+p088-t261	0	5	0		action:p424-01 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:investir-pour-la-france-de-2030 programme:p424 titre:hors-t2 unite:euro
+p088-t261	0	6	0		action:p424-01 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:investir-pour-la-france-de-2030 programme:p424 unite:euro
+p088-t261	1	1	0		action:p424-02 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:investir-pour-la-france-de-2030 programme:p424 titre:t2 unite:euro
+p088-t261	1	2	0		action:p424-02 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:investir-pour-la-france-de-2030 programme:p424 titre:hors-t2 unite:euro
+p088-t261	1	3	0		action:p424-02 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:investir-pour-la-france-de-2030 programme:p424 unite:euro
+p088-t261	1	4	0		action:p424-02 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:investir-pour-la-france-de-2030 programme:p424 titre:t2 unite:euro
+p088-t261	1	5	640000000		action:p424-02 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:investir-pour-la-france-de-2030 programme:p424 titre:hors-t2 unite:euro
+p088-t261	1	6	640000000		action:p424-02 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:investir-pour-la-france-de-2030 programme:p424 unite:euro
+p088-t261	2	1	0		action:p424-03 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:investir-pour-la-france-de-2030 programme:p424 titre:t2 unite:euro
+p088-t261	2	2	0		action:p424-03 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:investir-pour-la-france-de-2030 programme:p424 titre:hors-t2 unite:euro
+p088-t261	2	3	0		action:p424-03 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:investir-pour-la-france-de-2030 programme:p424 unite:euro
+p088-t261	2	4	0		action:p424-03 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:investir-pour-la-france-de-2030 programme:p424 titre:t2 unite:euro
+p088-t261	2	5	1238750000		action:p424-03 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:investir-pour-la-france-de-2030 programme:p424 titre:hors-t2 unite:euro
+p088-t261	2	6	1238750000		action:p424-03 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:investir-pour-la-france-de-2030 programme:p424 unite:euro
+p088-t261	3	1	0		action:p424-04 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:investir-pour-la-france-de-2030 programme:p424 titre:t2 unite:euro
+p088-t261	3	2	0		action:p424-04 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:investir-pour-la-france-de-2030 programme:p424 titre:hors-t2 unite:euro
+p088-t261	3	3	0		action:p424-04 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:investir-pour-la-france-de-2030 programme:p424 unite:euro
+p088-t261	3	4	0		action:p424-04 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:investir-pour-la-france-de-2030 programme:p424 titre:t2 unite:euro
+p088-t261	3	5	1873000000		action:p424-04 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:investir-pour-la-france-de-2030 programme:p424 titre:hors-t2 unite:euro
+p088-t261	3	6	1873000000		action:p424-04 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:investir-pour-la-france-de-2030 programme:p424 unite:euro
+p088-t261	4	1	0		action:p424-05 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:investir-pour-la-france-de-2030 programme:p424 titre:t2 unite:euro
+p088-t261	4	2	0		action:p424-05 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:investir-pour-la-france-de-2030 programme:p424 titre:hors-t2 unite:euro
+p088-t261	4	3	0		action:p424-05 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:investir-pour-la-france-de-2030 programme:p424 unite:euro
+p088-t261	4	4	0		action:p424-05 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:investir-pour-la-france-de-2030 programme:p424 titre:t2 unite:euro
+p088-t261	4	5	210000000		action:p424-05 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:investir-pour-la-france-de-2030 programme:p424 titre:hors-t2 unite:euro
+p088-t261	4	6	210000000		action:p424-05 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:investir-pour-la-france-de-2030 programme:p424 unite:euro
+p088-t261	5	1	0		action:p424-06 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:investir-pour-la-france-de-2030 programme:p424 titre:t2 unite:euro
+p088-t261	5	2	0		action:p424-06 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:investir-pour-la-france-de-2030 programme:p424 titre:hors-t2 unite:euro
+p088-t261	5	3	0		action:p424-06 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:investir-pour-la-france-de-2030 programme:p424 unite:euro
+p088-t261	5	4	0		action:p424-06 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:investir-pour-la-france-de-2030 programme:p424 titre:t2 unite:euro
+p088-t261	5	5	1730000000		action:p424-06 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:investir-pour-la-france-de-2030 programme:p424 titre:hors-t2 unite:euro
+p088-t261	5	6	1730000000		action:p424-06 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:investir-pour-la-france-de-2030 programme:p424 unite:euro
+p088-t261	6	1	0		budget:budget-general etape:plf exercice:2024 grandeur:ae mission:investir-pour-la-france-de-2030 programme:p424 titre:t2 unite:euro
+p088-t261	6	2	0		budget:budget-general etape:plf exercice:2024 grandeur:ae mission:investir-pour-la-france-de-2030 programme:p424 titre:hors-t2 unite:euro
+p088-t261	6	3	0		budget:budget-general etape:plf exercice:2024 grandeur:ae mission:investir-pour-la-france-de-2030 programme:p424 unite:euro
+p088-t261	6	4	0		budget:budget-general etape:plf exercice:2024 grandeur:cp mission:investir-pour-la-france-de-2030 programme:p424 titre:t2 unite:euro
+p088-t261	6	5	5691750000		budget:budget-general etape:plf exercice:2024 grandeur:cp mission:investir-pour-la-france-de-2030 programme:p424 titre:hors-t2 unite:euro
+p088-t261	6	6	5691750000		budget:budget-general etape:plf exercice:2024 grandeur:cp mission:investir-pour-la-france-de-2030 programme:p424 unite:euro
+p107-t265	0	2	0		action:p425-01 budget:budget-general etape:lfi exercice:2023 grandeur:ae mission:investir-pour-la-france-de-2030 programme:p425 titre:t3 unite:euro
+p107-t265	0	3	0		action:p425-01 budget:budget-general etape:lfi exercice:2023 grandeur:ae mission:investir-pour-la-france-de-2030 programme:p425 titre:t6 unite:euro
+p107-t265	0	4	0		action:p425-01 budget:budget-general etape:lfi exercice:2023 grandeur:ae mission:investir-pour-la-france-de-2030 programme:p425 unite:euro
+p107-t265	1	2	0		action:p425-01 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:investir-pour-la-france-de-2030 programme:p425 titre:t3 unite:euro
+p107-t265	1	3	0		action:p425-01 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:investir-pour-la-france-de-2030 programme:p425 titre:t6 unite:euro
+p107-t265	1	4	0		action:p425-01 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:investir-pour-la-france-de-2030 programme:p425 unite:euro
+p107-t265	2	2	0		action:p425-02 budget:budget-general etape:lfi exercice:2023 grandeur:ae mission:investir-pour-la-france-de-2030 programme:p425 titre:t3 unite:euro
+p107-t265	2	3	262500000		action:p425-02 budget:budget-general etape:lfi exercice:2023 grandeur:ae mission:investir-pour-la-france-de-2030 programme:p425 titre:t6 unite:euro
+p107-t265	2	4	262500000		action:p425-02 budget:budget-general etape:lfi exercice:2023 grandeur:ae mission:investir-pour-la-france-de-2030 programme:p425 unite:euro
+p107-t265	3	2	0		action:p425-02 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:investir-pour-la-france-de-2030 programme:p425 titre:t3 unite:euro
+p107-t265	3	3	0		action:p425-02 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:investir-pour-la-france-de-2030 programme:p425 titre:t6 unite:euro
+p107-t265	3	4	0		action:p425-02 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:investir-pour-la-france-de-2030 programme:p425 unite:euro
+p107-t265	4	2	0		action:p425-03 budget:budget-general etape:lfi exercice:2023 grandeur:ae mission:investir-pour-la-france-de-2030 programme:p425 titre:t3 unite:euro
+p107-t265	4	3	0		action:p425-03 budget:budget-general etape:lfi exercice:2023 grandeur:ae mission:investir-pour-la-france-de-2030 programme:p425 titre:t6 unite:euro
+p107-t265	4	4	0		action:p425-03 budget:budget-general etape:lfi exercice:2023 grandeur:ae mission:investir-pour-la-france-de-2030 programme:p425 unite:euro
+p107-t265	5	2	0		action:p425-03 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:investir-pour-la-france-de-2030 programme:p425 titre:t3 unite:euro
+p107-t265	5	3	0		action:p425-03 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:investir-pour-la-france-de-2030 programme:p425 titre:t6 unite:euro
+p107-t265	5	4	0		action:p425-03 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:investir-pour-la-france-de-2030 programme:p425 unite:euro
+p107-t265	6	2	0		budget:budget-general etape:lfi exercice:2023 grandeur:ae mission:investir-pour-la-france-de-2030 programme:p425 titre:t3 unite:euro
+p107-t265	6	3	262500000		budget:budget-general etape:lfi exercice:2023 grandeur:ae mission:investir-pour-la-france-de-2030 programme:p425 titre:t6 unite:euro
+p107-t265	6	4	262500000		budget:budget-general etape:lfi exercice:2023 grandeur:ae mission:investir-pour-la-france-de-2030 programme:p425 unite:euro
+p107-t265	7	2	0		budget:budget-general etape:plf exercice:2024 grandeur:ae mission:investir-pour-la-france-de-2030 programme:p425 titre:t3 unite:euro
+p107-t265	7	3	0		budget:budget-general etape:plf exercice:2024 grandeur:ae mission:investir-pour-la-france-de-2030 programme:p425 titre:t6 unite:euro
+p107-t265	7	4	0		budget:budget-general etape:plf exercice:2024 grandeur:ae mission:investir-pour-la-france-de-2030 programme:p425 unite:euro
+p107-t444	0	2	0		action:p425-01 budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:investir-pour-la-france-de-2030 programme:p425 titre:t3 unite:euro
+p107-t444	0	3	205000000		action:p425-01 budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:investir-pour-la-france-de-2030 programme:p425 titre:t6 unite:euro
+p107-t444	0	4	205000000		action:p425-01 budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:investir-pour-la-france-de-2030 programme:p425 unite:euro
+p107-t444	1	2	0		action:p425-01 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:investir-pour-la-france-de-2030 programme:p425 titre:t3 unite:euro
+p107-t444	1	3	220000000		action:p425-01 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:investir-pour-la-france-de-2030 programme:p425 titre:t6 unite:euro
+p107-t444	1	4	220000000		action:p425-01 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:investir-pour-la-france-de-2030 programme:p425 unite:euro
+p107-t444	2	2	0		action:p425-02 budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:investir-pour-la-france-de-2030 programme:p425 titre:t3 unite:euro
+p107-t444	2	3	528128199		action:p425-02 budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:investir-pour-la-france-de-2030 programme:p425 titre:t6 unite:euro
+p107-t444	2	4	528128199		action:p425-02 budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:investir-pour-la-france-de-2030 programme:p425 unite:euro
+p107-t444	3	2	0		action:p425-02 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:investir-pour-la-france-de-2030 programme:p425 titre:t3 unite:euro
+p107-t444	3	3	727500000		action:p425-02 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:investir-pour-la-france-de-2030 programme:p425 titre:t6 unite:euro
+p107-t444	3	4	727500000		action:p425-02 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:investir-pour-la-france-de-2030 programme:p425 unite:euro
+p107-t444	4	2	1500000000		action:p425-03 budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:investir-pour-la-france-de-2030 programme:p425 titre:t3 unite:euro
+p107-t444	4	3	0		action:p425-03 budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:investir-pour-la-france-de-2030 programme:p425 titre:t6 unite:euro
+p107-t444	4	4	1500000000		action:p425-03 budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:investir-pour-la-france-de-2030 programme:p425 unite:euro
+p107-t444	5	2	705000000		action:p425-03 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:investir-pour-la-france-de-2030 programme:p425 titre:t3 unite:euro
+p107-t444	5	3	0		action:p425-03 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:investir-pour-la-france-de-2030 programme:p425 titre:t6 unite:euro
+p107-t444	5	4	705000000		action:p425-03 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:investir-pour-la-france-de-2030 programme:p425 unite:euro
+p107-t444	6	2	1500000000		budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:investir-pour-la-france-de-2030 programme:p425 titre:t3 unite:euro
+p107-t444	6	3	733128199		budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:investir-pour-la-france-de-2030 programme:p425 titre:t6 unite:euro
+p107-t444	6	4	2233128199		budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:investir-pour-la-france-de-2030 programme:p425 unite:euro
+p107-t444	7	2	705000000		budget:budget-general etape:plf exercice:2024 grandeur:cp mission:investir-pour-la-france-de-2030 programme:p425 titre:t3 unite:euro
+p107-t444	7	3	947500000		budget:budget-general etape:plf exercice:2024 grandeur:cp mission:investir-pour-la-france-de-2030 programme:p425 titre:t6 unite:euro
+p107-t444	7	4	1652500000		budget:budget-general etape:plf exercice:2024 grandeur:cp mission:investir-pour-la-france-de-2030 programme:p425 unite:euro
+p109-t261	0	1	0		action:p425-01 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:investir-pour-la-france-de-2030 programme:p425 titre:t2 unite:euro
+p109-t261	0	2	0		action:p425-01 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:investir-pour-la-france-de-2030 programme:p425 titre:hors-t2 unite:euro
+p109-t261	0	3	0		action:p425-01 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:investir-pour-la-france-de-2030 programme:p425 unite:euro
+p109-t261	0	4	0		action:p425-01 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:investir-pour-la-france-de-2030 programme:p425 titre:t2 unite:euro
+p109-t261	0	5	220000000		action:p425-01 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:investir-pour-la-france-de-2030 programme:p425 titre:hors-t2 unite:euro
+p109-t261	0	6	220000000		action:p425-01 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:investir-pour-la-france-de-2030 programme:p425 unite:euro
+p109-t261	1	1	0		action:p425-02 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:investir-pour-la-france-de-2030 programme:p425 titre:t2 unite:euro
+p109-t261	1	2	0		action:p425-02 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:investir-pour-la-france-de-2030 programme:p425 titre:hors-t2 unite:euro
+p109-t261	1	3	0		action:p425-02 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:investir-pour-la-france-de-2030 programme:p425 unite:euro
+p109-t261	1	4	0		action:p425-02 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:investir-pour-la-france-de-2030 programme:p425 titre:t2 unite:euro
+p109-t261	1	5	727500000		action:p425-02 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:investir-pour-la-france-de-2030 programme:p425 titre:hors-t2 unite:euro
+p109-t261	1	6	727500000		action:p425-02 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:investir-pour-la-france-de-2030 programme:p425 unite:euro
+p109-t261	2	1	0		action:p425-03 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:investir-pour-la-france-de-2030 programme:p425 titre:t2 unite:euro
+p109-t261	2	2	0		action:p425-03 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:investir-pour-la-france-de-2030 programme:p425 titre:hors-t2 unite:euro
+p109-t261	2	3	0		action:p425-03 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:investir-pour-la-france-de-2030 programme:p425 unite:euro
+p109-t261	2	4	0		action:p425-03 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:investir-pour-la-france-de-2030 programme:p425 titre:t2 unite:euro
+p109-t261	2	5	705000000		action:p425-03 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:investir-pour-la-france-de-2030 programme:p425 titre:hors-t2 unite:euro
+p109-t261	2	6	705000000		action:p425-03 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:investir-pour-la-france-de-2030 programme:p425 unite:euro
+p109-t261	3	1	0		budget:budget-general etape:plf exercice:2024 grandeur:ae mission:investir-pour-la-france-de-2030 programme:p425 titre:t2 unite:euro
+p109-t261	3	2	0		budget:budget-general etape:plf exercice:2024 grandeur:ae mission:investir-pour-la-france-de-2030 programme:p425 titre:hors-t2 unite:euro
+p109-t261	3	3	0		budget:budget-general etape:plf exercice:2024 grandeur:ae mission:investir-pour-la-france-de-2030 programme:p425 unite:euro
+p109-t261	3	4	0		budget:budget-general etape:plf exercice:2024 grandeur:cp mission:investir-pour-la-france-de-2030 programme:p425 titre:t2 unite:euro
+p109-t261	3	5	1652500000		budget:budget-general etape:plf exercice:2024 grandeur:cp mission:investir-pour-la-france-de-2030 programme:p425 titre:hors-t2 unite:euro
+p109-t261	3	6	1652500000		budget:budget-general etape:plf exercice:2024 grandeur:cp mission:investir-pour-la-france-de-2030 programme:p425 unite:euro

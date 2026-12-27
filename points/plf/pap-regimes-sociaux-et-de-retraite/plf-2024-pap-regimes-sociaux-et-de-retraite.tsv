@@ -1,0 +1,255 @@
+tableau	rangee	colonne	valeur	facteur	tags
+p010-t250	0	2	4278605877		budget:budget-general etape:lfi exercice:2023 grandeur:ae mission:regimes-sociaux-et-de-retraite programme:p198 unite:euro
+p010-t250	0	5	4278605877		budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:regimes-sociaux-et-de-retraite programme:p198 unite:euro
+p010-t250	1	2	4365695818		budget:budget-general etape:plf exercice:2024 grandeur:ae mission:regimes-sociaux-et-de-retraite programme:p198 unite:euro
+p010-t250	1	5	4365695818		budget:budget-general etape:plf exercice:2024 grandeur:cp mission:regimes-sociaux-et-de-retraite programme:p198 unite:euro
+p010-t250	2	2	3450066342		action:p198-03 budget:budget-general etape:lfi exercice:2023 grandeur:ae mission:regimes-sociaux-et-de-retraite programme:p198 unite:euro
+p010-t250	2	5	3450066342		action:p198-03 budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:regimes-sociaux-et-de-retraite programme:p198 unite:euro
+p010-t250	3	2	3464399821		action:p198-03 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:regimes-sociaux-et-de-retraite programme:p198 unite:euro
+p010-t250	3	5	3464399821		action:p198-03 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:regimes-sociaux-et-de-retraite programme:p198 unite:euro
+p010-t250	4	2	810663500		action:p198-04 budget:budget-general etape:lfi exercice:2023 grandeur:ae mission:regimes-sociaux-et-de-retraite programme:p198 unite:euro
+p010-t250	4	5	810663500		action:p198-04 budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:regimes-sociaux-et-de-retraite programme:p198 unite:euro
+p010-t250	5	2	886500000		action:p198-04 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:regimes-sociaux-et-de-retraite programme:p198 unite:euro
+p010-t250	5	5	886500000		action:p198-04 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:regimes-sociaux-et-de-retraite programme:p198 unite:euro
+p010-t250	6	2	17876035		action:p198-05 budget:budget-general etape:lfi exercice:2023 grandeur:ae mission:regimes-sociaux-et-de-retraite programme:p198 unite:euro
+p010-t250	6	5	17876035		action:p198-05 budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:regimes-sociaux-et-de-retraite programme:p198 unite:euro
+p010-t250	7	2	14795997		action:p198-05 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:regimes-sociaux-et-de-retraite programme:p198 unite:euro
+p010-t250	7	5	14795997		action:p198-05 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:regimes-sociaux-et-de-retraite programme:p198 unite:euro
+p010-t250	8	2	802009370		budget:budget-general etape:lfi exercice:2023 grandeur:ae mission:regimes-sociaux-et-de-retraite programme:p197 unite:euro
+p010-t250	8	5	802009370		budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:regimes-sociaux-et-de-retraite programme:p197 unite:euro
+p010-t250	9	2	787337160		budget:budget-general etape:plf exercice:2024 grandeur:ae mission:regimes-sociaux-et-de-retraite programme:p197 unite:euro
+p010-t250	9	5	787337160		budget:budget-general etape:plf exercice:2024 grandeur:cp mission:regimes-sociaux-et-de-retraite programme:p197 unite:euro
+p010-t250	10	2	802009370		action:p197-01 budget:budget-general etape:lfi exercice:2023 grandeur:ae mission:regimes-sociaux-et-de-retraite programme:p197 unite:euro
+p010-t250	10	5	802009370		action:p197-01 budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:regimes-sociaux-et-de-retraite programme:p197 unite:euro
+p010-t250	11	2	787337160		action:p197-01 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:regimes-sociaux-et-de-retraite programme:p197 unite:euro
+p010-t250	11	5	787337160		action:p197-01 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:regimes-sociaux-et-de-retraite programme:p197 unite:euro
+p010-t250	12	2	1056304524		budget:budget-general etape:lfi exercice:2023 grandeur:ae mission:regimes-sociaux-et-de-retraite programme:p195 unite:euro
+p010-t250	12	5	1056304524		budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:regimes-sociaux-et-de-retraite programme:p195 unite:euro
+p010-t250	13	2	1075655467		budget:budget-general etape:plf exercice:2024 grandeur:ae mission:regimes-sociaux-et-de-retraite programme:p195 unite:euro
+p010-t250	13	5	1075655467		budget:budget-general etape:plf exercice:2024 grandeur:cp mission:regimes-sociaux-et-de-retraite programme:p195 unite:euro
+p010-t250	14	2	925032362		action:p195-01 budget:budget-general etape:lfi exercice:2023 grandeur:ae mission:regimes-sociaux-et-de-retraite programme:p195 unite:euro
+p010-t250	14	5	925032362		action:p195-01 budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:regimes-sociaux-et-de-retraite programme:p195 unite:euro
+p010-t250	15	2	920407980		action:p195-01 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:regimes-sociaux-et-de-retraite programme:p195 unite:euro
+p010-t250	15	5	920407980		action:p195-01 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:regimes-sociaux-et-de-retraite programme:p195 unite:euro
+p010-t250	16	2	130421498		action:p195-02 budget:budget-general etape:lfi exercice:2023 grandeur:ae mission:regimes-sociaux-et-de-retraite programme:p195 unite:euro
+p010-t250	16	5	130421498		action:p195-02 budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:regimes-sociaux-et-de-retraite programme:p195 unite:euro
+p010-t250	17	2	129449070		action:p195-02 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:regimes-sociaux-et-de-retraite programme:p195 unite:euro
+p010-t250	17	5	129449070		action:p195-02 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:regimes-sociaux-et-de-retraite programme:p195 unite:euro
+p010-t250	18	2	769784		action:p195-04 budget:budget-general etape:lfi exercice:2023 grandeur:ae mission:regimes-sociaux-et-de-retraite programme:p195 unite:euro
+p010-t250	18	5	769784		action:p195-04 budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:regimes-sociaux-et-de-retraite programme:p195 unite:euro
+p010-t250	19	2	723261		action:p195-04 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:regimes-sociaux-et-de-retraite programme:p195 unite:euro
+p010-t250	19	5	723261		action:p195-04 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:regimes-sociaux-et-de-retraite programme:p195 unite:euro
+p010-t250	20	2	4911774		action:p195-05 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:regimes-sociaux-et-de-retraite programme:p195 unite:euro
+p010-t250	20	5	4911774		action:p195-05 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:regimes-sociaux-et-de-retraite programme:p195 unite:euro
+p010-t250	21	2	20103382		action:p195-06 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:regimes-sociaux-et-de-retraite programme:p195 unite:euro
+p010-t250	21	5	20103382		action:p195-06 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:regimes-sociaux-et-de-retraite programme:p195 unite:euro
+p010-t250	22	2	80880		action:p195-07 budget:budget-general etape:lfi exercice:2023 grandeur:ae mission:regimes-sociaux-et-de-retraite programme:p195 unite:euro
+p010-t250	22	5	80880		action:p195-07 budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:regimes-sociaux-et-de-retraite programme:p195 unite:euro
+p010-t250	23	2	60000		action:p195-07 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:regimes-sociaux-et-de-retraite programme:p195 unite:euro
+p010-t250	23	5	60000		action:p195-07 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:regimes-sociaux-et-de-retraite programme:p195 unite:euro
+p010-t250	24	2	6136919771		budget:budget-general etape:lfi exercice:2023 grandeur:ae mission:regimes-sociaux-et-de-retraite unite:euro
+p010-t250	24	5	6136919771		budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:regimes-sociaux-et-de-retraite unite:euro
+p010-t250	25	2	6228688445		budget:budget-general etape:plf exercice:2024 grandeur:ae mission:regimes-sociaux-et-de-retraite unite:euro
+p010-t250	25	5	6228688445		budget:budget-general etape:plf exercice:2024 grandeur:cp mission:regimes-sociaux-et-de-retraite unite:euro
+p020-t265	0	2	3450066342		action:p198-03 budget:budget-general etape:lfi exercice:2023 grandeur:ae mission:regimes-sociaux-et-de-retraite programme:p198 titre:t6 unite:euro
+p020-t265	1	2	3464399821		action:p198-03 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:regimes-sociaux-et-de-retraite programme:p198 titre:t6 unite:euro
+p020-t265	2	2	810663500		action:p198-04 budget:budget-general etape:lfi exercice:2023 grandeur:ae mission:regimes-sociaux-et-de-retraite programme:p198 titre:t6 unite:euro
+p020-t265	3	2	886500000		action:p198-04 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:regimes-sociaux-et-de-retraite programme:p198 titre:t6 unite:euro
+p020-t265	4	2	17876035		action:p198-05 budget:budget-general etape:lfi exercice:2023 grandeur:ae mission:regimes-sociaux-et-de-retraite programme:p198 titre:t6 unite:euro
+p020-t265	5	2	14795997		action:p198-05 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:regimes-sociaux-et-de-retraite programme:p198 titre:t6 unite:euro
+p020-t265	6	2	4278605877		budget:budget-general etape:lfi exercice:2023 grandeur:ae mission:regimes-sociaux-et-de-retraite programme:p198 titre:t6 unite:euro
+p020-t265	7	2	4365695818		budget:budget-general etape:plf exercice:2024 grandeur:ae mission:regimes-sociaux-et-de-retraite programme:p198 titre:t6 unite:euro
+p020-t444	0	2	3450066342		action:p198-03 budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:regimes-sociaux-et-de-retraite programme:p198 titre:t6 unite:euro
+p020-t444	1	2	3464399821		action:p198-03 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:regimes-sociaux-et-de-retraite programme:p198 titre:t6 unite:euro
+p020-t444	2	2	810663500		action:p198-04 budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:regimes-sociaux-et-de-retraite programme:p198 titre:t6 unite:euro
+p020-t444	3	2	886500000		action:p198-04 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:regimes-sociaux-et-de-retraite programme:p198 titre:t6 unite:euro
+p020-t444	4	2	17876035		action:p198-05 budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:regimes-sociaux-et-de-retraite programme:p198 titre:t6 unite:euro
+p020-t444	5	2	14795997		action:p198-05 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:regimes-sociaux-et-de-retraite programme:p198 titre:t6 unite:euro
+p020-t444	6	2	4278605877		budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:regimes-sociaux-et-de-retraite programme:p198 titre:t6 unite:euro
+p020-t444	7	2	4365695818		budget:budget-general etape:plf exercice:2024 grandeur:cp mission:regimes-sociaux-et-de-retraite programme:p198 titre:t6 unite:euro
+p022-t261	0	1	0		action:p198-03 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:regimes-sociaux-et-de-retraite programme:p198 titre:t2 unite:euro
+p022-t261	0	2	3464399821		action:p198-03 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:regimes-sociaux-et-de-retraite programme:p198 titre:hors-t2 unite:euro
+p022-t261	0	3	3464399821		action:p198-03 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:regimes-sociaux-et-de-retraite programme:p198 unite:euro
+p022-t261	0	4	0		action:p198-03 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:regimes-sociaux-et-de-retraite programme:p198 titre:t2 unite:euro
+p022-t261	0	5	3464399821		action:p198-03 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:regimes-sociaux-et-de-retraite programme:p198 titre:hors-t2 unite:euro
+p022-t261	0	6	3464399821		action:p198-03 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:regimes-sociaux-et-de-retraite programme:p198 unite:euro
+p022-t261	1	1	0		action:p198-04 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:regimes-sociaux-et-de-retraite programme:p198 titre:t2 unite:euro
+p022-t261	1	2	886500000		action:p198-04 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:regimes-sociaux-et-de-retraite programme:p198 titre:hors-t2 unite:euro
+p022-t261	1	3	886500000		action:p198-04 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:regimes-sociaux-et-de-retraite programme:p198 unite:euro
+p022-t261	1	4	0		action:p198-04 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:regimes-sociaux-et-de-retraite programme:p198 titre:t2 unite:euro
+p022-t261	1	5	886500000		action:p198-04 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:regimes-sociaux-et-de-retraite programme:p198 titre:hors-t2 unite:euro
+p022-t261	1	6	886500000		action:p198-04 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:regimes-sociaux-et-de-retraite programme:p198 unite:euro
+p022-t261	2	1	0		action:p198-05 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:regimes-sociaux-et-de-retraite programme:p198 titre:t2 unite:euro
+p022-t261	2	2	14795997		action:p198-05 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:regimes-sociaux-et-de-retraite programme:p198 titre:hors-t2 unite:euro
+p022-t261	2	3	14795997		action:p198-05 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:regimes-sociaux-et-de-retraite programme:p198 unite:euro
+p022-t261	2	4	0		action:p198-05 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:regimes-sociaux-et-de-retraite programme:p198 titre:t2 unite:euro
+p022-t261	2	5	14795997		action:p198-05 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:regimes-sociaux-et-de-retraite programme:p198 titre:hors-t2 unite:euro
+p022-t261	2	6	14795997		action:p198-05 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:regimes-sociaux-et-de-retraite programme:p198 unite:euro
+p022-t261	3	1	0		budget:budget-general etape:plf exercice:2024 grandeur:ae mission:regimes-sociaux-et-de-retraite programme:p198 titre:t2 unite:euro
+p022-t261	3	2	4365695818		budget:budget-general etape:plf exercice:2024 grandeur:ae mission:regimes-sociaux-et-de-retraite programme:p198 titre:hors-t2 unite:euro
+p022-t261	3	3	4365695818		budget:budget-general etape:plf exercice:2024 grandeur:ae mission:regimes-sociaux-et-de-retraite programme:p198 unite:euro
+p022-t261	3	4	0		budget:budget-general etape:plf exercice:2024 grandeur:cp mission:regimes-sociaux-et-de-retraite programme:p198 titre:t2 unite:euro
+p022-t261	3	5	4365695818		budget:budget-general etape:plf exercice:2024 grandeur:cp mission:regimes-sociaux-et-de-retraite programme:p198 titre:hors-t2 unite:euro
+p022-t261	3	6	4365695818		budget:budget-general etape:plf exercice:2024 grandeur:cp mission:regimes-sociaux-et-de-retraite programme:p198 unite:euro
+p035-t265	0	2	10195065		action:p197-01 budget:budget-general etape:lfi exercice:2023 grandeur:ae mission:regimes-sociaux-et-de-retraite programme:p197 titre:t3 unite:euro
+p035-t265	0	3	791814305		action:p197-01 budget:budget-general etape:lfi exercice:2023 grandeur:ae mission:regimes-sociaux-et-de-retraite programme:p197 titre:t6 unite:euro
+p035-t265	0	4	802009370		action:p197-01 budget:budget-general etape:lfi exercice:2023 grandeur:ae mission:regimes-sociaux-et-de-retraite programme:p197 unite:euro
+p035-t265	1	2	12995065		action:p197-01 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:regimes-sociaux-et-de-retraite programme:p197 titre:t3 unite:euro
+p035-t265	1	3	774342095		action:p197-01 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:regimes-sociaux-et-de-retraite programme:p197 titre:t6 unite:euro
+p035-t265	1	4	787337160		action:p197-01 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:regimes-sociaux-et-de-retraite programme:p197 unite:euro
+p035-t265	2	2	10195065		budget:budget-general etape:lfi exercice:2023 grandeur:ae mission:regimes-sociaux-et-de-retraite programme:p197 titre:t3 unite:euro
+p035-t265	2	3	791814305		budget:budget-general etape:lfi exercice:2023 grandeur:ae mission:regimes-sociaux-et-de-retraite programme:p197 titre:t6 unite:euro
+p035-t265	2	4	802009370		budget:budget-general etape:lfi exercice:2023 grandeur:ae mission:regimes-sociaux-et-de-retraite programme:p197 unite:euro
+p035-t265	3	2	12995065		budget:budget-general etape:plf exercice:2024 grandeur:ae mission:regimes-sociaux-et-de-retraite programme:p197 titre:t3 unite:euro
+p035-t265	3	3	774342095		budget:budget-general etape:plf exercice:2024 grandeur:ae mission:regimes-sociaux-et-de-retraite programme:p197 titre:t6 unite:euro
+p035-t265	3	4	787337160		budget:budget-general etape:plf exercice:2024 grandeur:ae mission:regimes-sociaux-et-de-retraite programme:p197 unite:euro
+p035-t401	0	2	10195065		action:p197-01 budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:regimes-sociaux-et-de-retraite programme:p197 titre:t3 unite:euro
+p035-t401	0	3	791814305		action:p197-01 budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:regimes-sociaux-et-de-retraite programme:p197 titre:t6 unite:euro
+p035-t401	0	4	802009370		action:p197-01 budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:regimes-sociaux-et-de-retraite programme:p197 unite:euro
+p035-t401	1	2	12995065		action:p197-01 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:regimes-sociaux-et-de-retraite programme:p197 titre:t3 unite:euro
+p035-t401	1	3	774342095		action:p197-01 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:regimes-sociaux-et-de-retraite programme:p197 titre:t6 unite:euro
+p035-t401	1	4	787337160		action:p197-01 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:regimes-sociaux-et-de-retraite programme:p197 unite:euro
+p035-t401	2	2	10195065		budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:regimes-sociaux-et-de-retraite programme:p197 titre:t3 unite:euro
+p035-t401	2	3	791814305		budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:regimes-sociaux-et-de-retraite programme:p197 titre:t6 unite:euro
+p035-t401	2	4	802009370		budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:regimes-sociaux-et-de-retraite programme:p197 unite:euro
+p035-t401	3	2	12995065		budget:budget-general etape:plf exercice:2024 grandeur:cp mission:regimes-sociaux-et-de-retraite programme:p197 titre:t3 unite:euro
+p035-t401	3	3	774342095		budget:budget-general etape:plf exercice:2024 grandeur:cp mission:regimes-sociaux-et-de-retraite programme:p197 titre:t6 unite:euro
+p035-t401	3	4	787337160		budget:budget-general etape:plf exercice:2024 grandeur:cp mission:regimes-sociaux-et-de-retraite programme:p197 unite:euro
+p037-t261	0	1	0		action:p197-01 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:regimes-sociaux-et-de-retraite programme:p197 titre:t2 unite:euro
+p037-t261	0	2	787337160		action:p197-01 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:regimes-sociaux-et-de-retraite programme:p197 titre:hors-t2 unite:euro
+p037-t261	0	3	787337160		action:p197-01 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:regimes-sociaux-et-de-retraite programme:p197 unite:euro
+p037-t261	0	4	0		action:p197-01 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:regimes-sociaux-et-de-retraite programme:p197 titre:t2 unite:euro
+p037-t261	0	5	787337160		action:p197-01 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:regimes-sociaux-et-de-retraite programme:p197 titre:hors-t2 unite:euro
+p037-t261	0	6	787337160		action:p197-01 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:regimes-sociaux-et-de-retraite programme:p197 unite:euro
+p037-t261	1	1	0		budget:budget-general etape:plf exercice:2024 grandeur:ae mission:regimes-sociaux-et-de-retraite programme:p197 titre:t2 unite:euro
+p037-t261	1	2	787337160		budget:budget-general etape:plf exercice:2024 grandeur:ae mission:regimes-sociaux-et-de-retraite programme:p197 titre:hors-t2 unite:euro
+p037-t261	1	3	787337160		budget:budget-general etape:plf exercice:2024 grandeur:ae mission:regimes-sociaux-et-de-retraite programme:p197 unite:euro
+p037-t261	1	4	0		budget:budget-general etape:plf exercice:2024 grandeur:cp mission:regimes-sociaux-et-de-retraite programme:p197 titre:t2 unite:euro
+p037-t261	1	5	787337160		budget:budget-general etape:plf exercice:2024 grandeur:cp mission:regimes-sociaux-et-de-retraite programme:p197 titre:hors-t2 unite:euro
+p037-t261	1	6	787337160		budget:budget-general etape:plf exercice:2024 grandeur:cp mission:regimes-sociaux-et-de-retraite programme:p197 unite:euro
+p052-t265	0	2	0		action:p195-01 budget:budget-general etape:lfi exercice:2023 grandeur:ae mission:regimes-sociaux-et-de-retraite programme:p195 titre:t3 unite:euro
+p052-t265	0	3	925032362		action:p195-01 budget:budget-general etape:lfi exercice:2023 grandeur:ae mission:regimes-sociaux-et-de-retraite programme:p195 titre:t6 unite:euro
+p052-t265	0	4	925032362		action:p195-01 budget:budget-general etape:lfi exercice:2023 grandeur:ae mission:regimes-sociaux-et-de-retraite programme:p195 unite:euro
+p052-t265	1	2	0		action:p195-01 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:regimes-sociaux-et-de-retraite programme:p195 titre:t3 unite:euro
+p052-t265	1	3	920407980		action:p195-01 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:regimes-sociaux-et-de-retraite programme:p195 titre:t6 unite:euro
+p052-t265	1	4	920407980		action:p195-01 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:regimes-sociaux-et-de-retraite programme:p195 unite:euro
+p052-t265	2	2	0		action:p195-02 budget:budget-general etape:lfi exercice:2023 grandeur:ae mission:regimes-sociaux-et-de-retraite programme:p195 titre:t3 unite:euro
+p052-t265	2	3	130421498		action:p195-02 budget:budget-general etape:lfi exercice:2023 grandeur:ae mission:regimes-sociaux-et-de-retraite programme:p195 titre:t6 unite:euro
+p052-t265	2	4	130421498		action:p195-02 budget:budget-general etape:lfi exercice:2023 grandeur:ae mission:regimes-sociaux-et-de-retraite programme:p195 unite:euro
+p052-t265	3	2	0		action:p195-02 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:regimes-sociaux-et-de-retraite programme:p195 titre:t3 unite:euro
+p052-t265	3	3	129449070		action:p195-02 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:regimes-sociaux-et-de-retraite programme:p195 titre:t6 unite:euro
+p052-t265	3	4	129449070		action:p195-02 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:regimes-sociaux-et-de-retraite programme:p195 unite:euro
+p052-t265	4	2	0		action:p195-04 budget:budget-general etape:lfi exercice:2023 grandeur:ae mission:regimes-sociaux-et-de-retraite programme:p195 titre:t3 unite:euro
+p052-t265	4	3	769784		action:p195-04 budget:budget-general etape:lfi exercice:2023 grandeur:ae mission:regimes-sociaux-et-de-retraite programme:p195 titre:t6 unite:euro
+p052-t265	4	4	769784		action:p195-04 budget:budget-general etape:lfi exercice:2023 grandeur:ae mission:regimes-sociaux-et-de-retraite programme:p195 unite:euro
+p052-t265	5	2	0		action:p195-04 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:regimes-sociaux-et-de-retraite programme:p195 titre:t3 unite:euro
+p052-t265	5	3	723261		action:p195-04 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:regimes-sociaux-et-de-retraite programme:p195 titre:t6 unite:euro
+p052-t265	5	4	723261		action:p195-04 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:regimes-sociaux-et-de-retraite programme:p195 unite:euro
+p052-t265	6	2	0		action:p195-05 budget:budget-general etape:lfi exercice:2023 grandeur:ae mission:regimes-sociaux-et-de-retraite programme:p195 titre:t3 unite:euro
+p052-t265	6	3	0		action:p195-05 budget:budget-general etape:lfi exercice:2023 grandeur:ae mission:regimes-sociaux-et-de-retraite programme:p195 titre:t6 unite:euro
+p052-t265	6	4	0		action:p195-05 budget:budget-general etape:lfi exercice:2023 grandeur:ae mission:regimes-sociaux-et-de-retraite programme:p195 unite:euro
+p052-t265	7	2	4911774		action:p195-05 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:regimes-sociaux-et-de-retraite programme:p195 titre:t3 unite:euro
+p052-t265	7	3	0		action:p195-05 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:regimes-sociaux-et-de-retraite programme:p195 titre:t6 unite:euro
+p052-t265	7	4	4911774		action:p195-05 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:regimes-sociaux-et-de-retraite programme:p195 unite:euro
+p052-t265	8	2	0		action:p195-06 budget:budget-general etape:lfi exercice:2023 grandeur:ae mission:regimes-sociaux-et-de-retraite programme:p195 titre:t3 unite:euro
+p052-t265	8	3	0		action:p195-06 budget:budget-general etape:lfi exercice:2023 grandeur:ae mission:regimes-sociaux-et-de-retraite programme:p195 titre:t6 unite:euro
+p052-t265	8	4	0		action:p195-06 budget:budget-general etape:lfi exercice:2023 grandeur:ae mission:regimes-sociaux-et-de-retraite programme:p195 unite:euro
+p052-t265	9	2	0		action:p195-06 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:regimes-sociaux-et-de-retraite programme:p195 titre:t3 unite:euro
+p052-t265	9	3	20103382		action:p195-06 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:regimes-sociaux-et-de-retraite programme:p195 titre:t6 unite:euro
+p052-t265	9	4	20103382		action:p195-06 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:regimes-sociaux-et-de-retraite programme:p195 unite:euro
+p052-t265	10	2	0		action:p195-07 budget:budget-general etape:lfi exercice:2023 grandeur:ae mission:regimes-sociaux-et-de-retraite programme:p195 titre:t3 unite:euro
+p052-t265	10	3	80880		action:p195-07 budget:budget-general etape:lfi exercice:2023 grandeur:ae mission:regimes-sociaux-et-de-retraite programme:p195 titre:t6 unite:euro
+p052-t265	10	4	80880		action:p195-07 budget:budget-general etape:lfi exercice:2023 grandeur:ae mission:regimes-sociaux-et-de-retraite programme:p195 unite:euro
+p052-t265	11	2	0		action:p195-07 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:regimes-sociaux-et-de-retraite programme:p195 titre:t3 unite:euro
+p052-t265	11	3	60000		action:p195-07 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:regimes-sociaux-et-de-retraite programme:p195 titre:t6 unite:euro
+p052-t265	11	4	60000		action:p195-07 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:regimes-sociaux-et-de-retraite programme:p195 unite:euro
+p052-t265	12	2	0		budget:budget-general etape:lfi exercice:2023 grandeur:ae mission:regimes-sociaux-et-de-retraite programme:p195 titre:t3 unite:euro
+p052-t265	12	3	1056304524		budget:budget-general etape:lfi exercice:2023 grandeur:ae mission:regimes-sociaux-et-de-retraite programme:p195 titre:t6 unite:euro
+p052-t265	12	4	1056304524		budget:budget-general etape:lfi exercice:2023 grandeur:ae mission:regimes-sociaux-et-de-retraite programme:p195 unite:euro
+p052-t265	13	2	4911774		budget:budget-general etape:plf exercice:2024 grandeur:ae mission:regimes-sociaux-et-de-retraite programme:p195 titre:t3 unite:euro
+p052-t265	13	3	1070743693		budget:budget-general etape:plf exercice:2024 grandeur:ae mission:regimes-sociaux-et-de-retraite programme:p195 titre:t6 unite:euro
+p052-t265	13	4	1075655467		budget:budget-general etape:plf exercice:2024 grandeur:ae mission:regimes-sociaux-et-de-retraite programme:p195 unite:euro
+p052-t508	0	2	0		action:p195-01 budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:regimes-sociaux-et-de-retraite programme:p195 titre:t3 unite:euro
+p052-t508	0	3	925032362		action:p195-01 budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:regimes-sociaux-et-de-retraite programme:p195 titre:t6 unite:euro
+p052-t508	0	4	925032362		action:p195-01 budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:regimes-sociaux-et-de-retraite programme:p195 unite:euro
+p052-t508	1	2	0		action:p195-01 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:regimes-sociaux-et-de-retraite programme:p195 titre:t3 unite:euro
+p052-t508	1	3	920407980		action:p195-01 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:regimes-sociaux-et-de-retraite programme:p195 titre:t6 unite:euro
+p052-t508	1	4	920407980		action:p195-01 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:regimes-sociaux-et-de-retraite programme:p195 unite:euro
+p052-t508	2	2	0		action:p195-02 budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:regimes-sociaux-et-de-retraite programme:p195 titre:t3 unite:euro
+p052-t508	2	3	130421498		action:p195-02 budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:regimes-sociaux-et-de-retraite programme:p195 titre:t6 unite:euro
+p052-t508	2	4	130421498		action:p195-02 budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:regimes-sociaux-et-de-retraite programme:p195 unite:euro
+p052-t508	3	2	0		action:p195-02 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:regimes-sociaux-et-de-retraite programme:p195 titre:t3 unite:euro
+p052-t508	3	3	129449070		action:p195-02 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:regimes-sociaux-et-de-retraite programme:p195 titre:t6 unite:euro
+p052-t508	3	4	129449070		action:p195-02 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:regimes-sociaux-et-de-retraite programme:p195 unite:euro
+p052-t508	4	2	0		action:p195-04 budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:regimes-sociaux-et-de-retraite programme:p195 titre:t3 unite:euro
+p052-t508	4	3	769784		action:p195-04 budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:regimes-sociaux-et-de-retraite programme:p195 titre:t6 unite:euro
+p052-t508	4	4	769784		action:p195-04 budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:regimes-sociaux-et-de-retraite programme:p195 unite:euro
+p052-t508	5	2	0		action:p195-04 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:regimes-sociaux-et-de-retraite programme:p195 titre:t3 unite:euro
+p052-t508	5	3	723261		action:p195-04 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:regimes-sociaux-et-de-retraite programme:p195 titre:t6 unite:euro
+p052-t508	5	4	723261		action:p195-04 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:regimes-sociaux-et-de-retraite programme:p195 unite:euro
+p052-t508	6	2	0		action:p195-05 budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:regimes-sociaux-et-de-retraite programme:p195 titre:t3 unite:euro
+p052-t508	6	3	0		action:p195-05 budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:regimes-sociaux-et-de-retraite programme:p195 titre:t6 unite:euro
+p052-t508	6	4	0		action:p195-05 budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:regimes-sociaux-et-de-retraite programme:p195 unite:euro
+p052-t508	7	2	4911774		action:p195-05 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:regimes-sociaux-et-de-retraite programme:p195 titre:t3 unite:euro
+p052-t508	7	3	0		action:p195-05 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:regimes-sociaux-et-de-retraite programme:p195 titre:t6 unite:euro
+p052-t508	7	4	4911774		action:p195-05 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:regimes-sociaux-et-de-retraite programme:p195 unite:euro
+p052-t508	8	2	0		action:p195-06 budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:regimes-sociaux-et-de-retraite programme:p195 titre:t3 unite:euro
+p052-t508	8	3	0		action:p195-06 budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:regimes-sociaux-et-de-retraite programme:p195 titre:t6 unite:euro
+p052-t508	8	4	0		action:p195-06 budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:regimes-sociaux-et-de-retraite programme:p195 unite:euro
+p052-t508	9	2	0		action:p195-06 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:regimes-sociaux-et-de-retraite programme:p195 titre:t3 unite:euro
+p052-t508	9	3	20103382		action:p195-06 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:regimes-sociaux-et-de-retraite programme:p195 titre:t6 unite:euro
+p052-t508	9	4	20103382		action:p195-06 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:regimes-sociaux-et-de-retraite programme:p195 unite:euro
+p052-t508	10	2	0		action:p195-07 budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:regimes-sociaux-et-de-retraite programme:p195 titre:t3 unite:euro
+p052-t508	10	3	80880		action:p195-07 budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:regimes-sociaux-et-de-retraite programme:p195 titre:t6 unite:euro
+p052-t508	10	4	80880		action:p195-07 budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:regimes-sociaux-et-de-retraite programme:p195 unite:euro
+p052-t508	11	2	0		action:p195-07 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:regimes-sociaux-et-de-retraite programme:p195 titre:t3 unite:euro
+p052-t508	11	3	60000		action:p195-07 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:regimes-sociaux-et-de-retraite programme:p195 titre:t6 unite:euro
+p052-t508	11	4	60000		action:p195-07 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:regimes-sociaux-et-de-retraite programme:p195 unite:euro
+p052-t508	12	2	0		budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:regimes-sociaux-et-de-retraite programme:p195 titre:t3 unite:euro
+p052-t508	12	3	1056304524		budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:regimes-sociaux-et-de-retraite programme:p195 titre:t6 unite:euro
+p052-t508	12	4	1056304524		budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:regimes-sociaux-et-de-retraite programme:p195 unite:euro
+p052-t508	13	2	4911774		budget:budget-general etape:plf exercice:2024 grandeur:cp mission:regimes-sociaux-et-de-retraite programme:p195 titre:t3 unite:euro
+p052-t508	13	3	1070743693		budget:budget-general etape:plf exercice:2024 grandeur:cp mission:regimes-sociaux-et-de-retraite programme:p195 titre:t6 unite:euro
+p052-t508	13	4	1075655467		budget:budget-general etape:plf exercice:2024 grandeur:cp mission:regimes-sociaux-et-de-retraite programme:p195 unite:euro
+p054-t261	0	1	0		action:p195-01 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:regimes-sociaux-et-de-retraite programme:p195 titre:t2 unite:euro
+p054-t261	0	2	920407980		action:p195-01 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:regimes-sociaux-et-de-retraite programme:p195 titre:hors-t2 unite:euro
+p054-t261	0	3	920407980		action:p195-01 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:regimes-sociaux-et-de-retraite programme:p195 unite:euro
+p054-t261	0	4	0		action:p195-01 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:regimes-sociaux-et-de-retraite programme:p195 titre:t2 unite:euro
+p054-t261	0	5	920407980		action:p195-01 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:regimes-sociaux-et-de-retraite programme:p195 titre:hors-t2 unite:euro
+p054-t261	0	6	920407980		action:p195-01 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:regimes-sociaux-et-de-retraite programme:p195 unite:euro
+p054-t261	1	1	0		action:p195-02 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:regimes-sociaux-et-de-retraite programme:p195 titre:t2 unite:euro
+p054-t261	1	2	129449070		action:p195-02 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:regimes-sociaux-et-de-retraite programme:p195 titre:hors-t2 unite:euro
+p054-t261	1	3	129449070		action:p195-02 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:regimes-sociaux-et-de-retraite programme:p195 unite:euro
+p054-t261	1	4	0		action:p195-02 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:regimes-sociaux-et-de-retraite programme:p195 titre:t2 unite:euro
+p054-t261	1	5	129449070		action:p195-02 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:regimes-sociaux-et-de-retraite programme:p195 titre:hors-t2 unite:euro
+p054-t261	1	6	129449070		action:p195-02 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:regimes-sociaux-et-de-retraite programme:p195 unite:euro
+p054-t261	2	1	0		action:p195-04 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:regimes-sociaux-et-de-retraite programme:p195 titre:t2 unite:euro
+p054-t261	2	2	723261		action:p195-04 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:regimes-sociaux-et-de-retraite programme:p195 titre:hors-t2 unite:euro
+p054-t261	2	3	723261		action:p195-04 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:regimes-sociaux-et-de-retraite programme:p195 unite:euro
+p054-t261	2	4	0		action:p195-04 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:regimes-sociaux-et-de-retraite programme:p195 titre:t2 unite:euro
+p054-t261	2	5	723261		action:p195-04 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:regimes-sociaux-et-de-retraite programme:p195 titre:hors-t2 unite:euro
+p054-t261	2	6	723261		action:p195-04 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:regimes-sociaux-et-de-retraite programme:p195 unite:euro
+p054-t261	3	1	0		action:p195-05 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:regimes-sociaux-et-de-retraite programme:p195 titre:t2 unite:euro
+p054-t261	3	2	4911774		action:p195-05 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:regimes-sociaux-et-de-retraite programme:p195 titre:hors-t2 unite:euro
+p054-t261	3	3	4911774		action:p195-05 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:regimes-sociaux-et-de-retraite programme:p195 unite:euro
+p054-t261	3	4	0		action:p195-05 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:regimes-sociaux-et-de-retraite programme:p195 titre:t2 unite:euro
+p054-t261	3	5	4911774		action:p195-05 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:regimes-sociaux-et-de-retraite programme:p195 titre:hors-t2 unite:euro
+p054-t261	3	6	4911774		action:p195-05 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:regimes-sociaux-et-de-retraite programme:p195 unite:euro
+p054-t261	4	1	0		action:p195-06 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:regimes-sociaux-et-de-retraite programme:p195 titre:t2 unite:euro
+p054-t261	4	2	20103382		action:p195-06 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:regimes-sociaux-et-de-retraite programme:p195 titre:hors-t2 unite:euro
+p054-t261	4	3	20103382		action:p195-06 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:regimes-sociaux-et-de-retraite programme:p195 unite:euro
+p054-t261	4	4	0		action:p195-06 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:regimes-sociaux-et-de-retraite programme:p195 titre:t2 unite:euro
+p054-t261	4	5	20103382		action:p195-06 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:regimes-sociaux-et-de-retraite programme:p195 titre:hors-t2 unite:euro
+p054-t261	4	6	20103382		action:p195-06 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:regimes-sociaux-et-de-retraite programme:p195 unite:euro
+p054-t261	5	1	0		action:p195-07 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:regimes-sociaux-et-de-retraite programme:p195 titre:t2 unite:euro
+p054-t261	5	2	60000		action:p195-07 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:regimes-sociaux-et-de-retraite programme:p195 titre:hors-t2 unite:euro
+p054-t261	5	3	60000		action:p195-07 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:regimes-sociaux-et-de-retraite programme:p195 unite:euro
+p054-t261	5	4	0		action:p195-07 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:regimes-sociaux-et-de-retraite programme:p195 titre:t2 unite:euro
+p054-t261	5	5	60000		action:p195-07 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:regimes-sociaux-et-de-retraite programme:p195 titre:hors-t2 unite:euro
+p054-t261	5	6	60000		action:p195-07 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:regimes-sociaux-et-de-retraite programme:p195 unite:euro
+p054-t261	6	1	0		budget:budget-general etape:plf exercice:2024 grandeur:ae mission:regimes-sociaux-et-de-retraite programme:p195 titre:t2 unite:euro
+p054-t261	6	2	1075655467		budget:budget-general etape:plf exercice:2024 grandeur:ae mission:regimes-sociaux-et-de-retraite programme:p195 titre:hors-t2 unite:euro
+p054-t261	6	3	1075655467		budget:budget-general etape:plf exercice:2024 grandeur:ae mission:regimes-sociaux-et-de-retraite programme:p195 unite:euro
+p054-t261	6	4	0		budget:budget-general etape:plf exercice:2024 grandeur:cp mission:regimes-sociaux-et-de-retraite programme:p195 titre:t2 unite:euro
+p054-t261	6	5	1075655467		budget:budget-general etape:plf exercice:2024 grandeur:cp mission:regimes-sociaux-et-de-retraite programme:p195 titre:hors-t2 unite:euro
+p054-t261	6	6	1075655467		budget:budget-general etape:plf exercice:2024 grandeur:cp mission:regimes-sociaux-et-de-retraite programme:p195 unite:euro

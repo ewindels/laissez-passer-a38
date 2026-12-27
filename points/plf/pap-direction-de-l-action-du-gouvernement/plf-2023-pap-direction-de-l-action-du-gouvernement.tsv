@@ -1,0 +1,589 @@
+tableau	rangee	colonne	valeur	facteur	tags
+p012-t237	0	2	709190779		budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p129 unite:euro
+p012-t237	0	5	739878067		budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p129 unite:euro
+p012-t237	1	2	810564737		budget:budget-general etape:plf exercice:2023 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p129 unite:euro
+p012-t237	1	5	797928555		budget:budget-general etape:plf exercice:2023 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p129 unite:euro
+p012-t237	2	2	101135930		action:p129-01 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p129 unite:euro
+p012-t237	2	5	101135930		action:p129-01 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p129 unite:euro
+p012-t237	3	2	114920562		action:p129-01 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p129 unite:euro
+p012-t237	3	5	114920562		action:p129-01 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p129 unite:euro
+p012-t237	4	2	375491146		action:p129-02 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p129 unite:euro
+p012-t237	4	5	380820044		action:p129-02 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p129 unite:euro
+p012-t237	5	2	422819465		action:p129-02 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p129 unite:euro
+p012-t237	5	5	400545252		action:p129-02 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p129 unite:euro
+p012-t237	6	2	17218690		action:p129-03 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p129 unite:euro
+p012-t237	6	5	17218690		action:p129-03 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p129 unite:euro
+p012-t237	7	2	17167567		action:p129-03 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p129 unite:euro
+p012-t237	7	5	17167567		action:p129-03 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p129 unite:euro
+p012-t237	8	2	103063924		action:p129-10 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p129 unite:euro
+p012-t237	8	5	127998314		action:p129-10 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p129 unite:euro
+p012-t237	9	2	127216358		action:p129-10 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p129 unite:euro
+p012-t237	9	5	142392389		action:p129-10 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p129 unite:euro
+p012-t237	10	2	23160138		action:p129-11 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p129 unite:euro
+p012-t237	10	5	23160138		action:p129-11 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p129 unite:euro
+p012-t237	11	2	23580699		action:p129-11 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p129 unite:euro
+p012-t237	11	5	23580699		action:p129-11 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p129 unite:euro
+p012-t237	12	2	27949089		action:p129-13 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p129 unite:euro
+p012-t237	12	5	27949089		action:p129-13 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p129 unite:euro
+p012-t237	13	2	29640062		action:p129-13 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p129 unite:euro
+p012-t237	13	5	29640062		action:p129-13 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p129 unite:euro
+p012-t237	14	2	16551450		action:p129-15 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p129 unite:euro
+p012-t237	14	5	16551450		action:p129-15 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p129 unite:euro
+p012-t237	15	2	16888242		action:p129-15 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p129 unite:euro
+p012-t237	15	5	16888242		action:p129-15 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p129 unite:euro
+p012-t237	16	2	44620412		action:p129-16 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p129 unite:euro
+p012-t237	16	5	45044412		action:p129-16 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p129 unite:euro
+p012-t237	17	2	58331782		action:p129-16 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p129 unite:euro
+p012-t237	17	5	52793782		action:p129-16 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p129 unite:euro
+p012-t237	18	2	117054696		budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p308 unite:euro
+p012-t237	18	5	117514506		budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p308 unite:euro
+p012-t237	19	2	127164029		budget:budget-general etape:plf exercice:2023 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p308 unite:euro
+p012-t237	19	5	127586169		budget:budget-general etape:plf exercice:2023 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p308 unite:euro
+p012-t237	20	2	24303403		action:p308-02 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p308 unite:euro
+p012-t237	20	5	24303403		action:p308-02 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p308 unite:euro
+p012-t237	21	2	26443473		action:p308-02 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p308 unite:euro
+p012-t237	21	5	26443473		action:p308-02 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p308 unite:euro
+p012-t237	22	2	46561622		action:p308-03 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p308 unite:euro
+p012-t237	22	5	46561622		action:p308-03 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p308 unite:euro
+p012-t237	23	2	48832709		action:p308-03 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p308 unite:euro
+p012-t237	23	5	48832709		action:p308-03 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p308 unite:euro
+p012-t237	24	2	5040788		action:p308-05 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p308 unite:euro
+p012-t237	24	5	5440788		action:p308-05 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p308 unite:euro
+p012-t237	25	2	5548646		action:p308-05 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p308 unite:euro
+p012-t237	25	5	5970786		action:p308-05 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p308 unite:euro
+p012-t237	26	2	3957897		action:p308-06 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p308 unite:euro
+p012-t237	26	5	3957897		action:p308-06 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p308 unite:euro
+p012-t237	27	2	5440447		action:p308-06 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p308 unite:euro
+p012-t237	27	5	5440447		action:p308-06 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p308 unite:euro
+p012-t237	28	2	24402534		action:p308-09 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p308 unite:euro
+p012-t237	28	5	24402534		action:p308-09 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p308 unite:euro
+p012-t237	29	2	27357762		action:p308-09 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p308 unite:euro
+p012-t237	29	5	27357762		action:p308-09 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p308 unite:euro
+p012-t237	30	2	9149501		action:p308-10 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p308 unite:euro
+p012-t237	30	5	9209311		action:p308-10 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p308 unite:euro
+p012-t237	31	2	9661426		action:p308-10 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p308 unite:euro
+p012-t237	31	5	9661426		action:p308-10 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p308 unite:euro
+p012-t237	32	2	3037159		action:p308-12 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p308 unite:euro
+p012-t237	32	5	3037159		action:p308-12 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p308 unite:euro
+p012-t237	33	2	3110996		action:p308-12 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p308 unite:euro
+p012-t237	33	5	3110996		action:p308-12 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p308 unite:euro
+p012-t237	34	2	601792		action:p308-13 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p308 unite:euro
+p012-t237	34	5	601792		action:p308-13 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p308 unite:euro
+p012-t237	35	2	768570		action:p308-13 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p308 unite:euro
+p012-t237	35	5	768570		action:p308-13 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p308 unite:euro
+p012-t237	36	2	23400951		budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p359 unite:euro
+p012-t237	36	5	102560506		budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p359 unite:euro
+p012-t237	38	2	8761261		action:p359-01 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p359 unite:euro
+p012-t237	38	5	37715189		action:p359-01 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p359 unite:euro
+p012-t237	40	2	10582247		action:p359-02 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p359 unite:euro
+p012-t237	40	5	48479913		action:p359-02 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p359 unite:euro
+p012-t237	42	2	4057443		action:p359-03 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p359 unite:euro
+p012-t237	42	5	16365404		action:p359-03 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p359 unite:euro
+p012-t237	44	2	849646426		budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:direction-de-l-action-du-gouvernement unite:euro
+p012-t237	44	5	959953079		budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:direction-de-l-action-du-gouvernement unite:euro
+p012-t237	45	2	937728766		budget:budget-general etape:plf exercice:2023 grandeur:ae mission:direction-de-l-action-du-gouvernement unite:euro
+p012-t237	45	5	925514724		budget:budget-general etape:plf exercice:2023 grandeur:cp mission:direction-de-l-action-du-gouvernement unite:euro
+p040-t250	0	2	64557496		action:p129-01 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p129 titre:t2 unite:euro
+p040-t250	0	3	16456829		action:p129-01 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p129 titre:t3 unite:euro
+p040-t250	0	4	0		action:p129-01 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p129 titre:t5 unite:euro
+p040-t250	0	5	20121605		action:p129-01 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p129 titre:t6 unite:euro
+p040-t250	0	6	0		action:p129-01 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p129 titre:t7 unite:euro
+p040-t250	0	7	101135930		action:p129-01 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p129 unite:euro
+p040-t250	1	2	77232085		action:p129-01 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p129 titre:t2 unite:euro
+p040-t250	1	3	17516880		action:p129-01 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p129 titre:t3 unite:euro
+p040-t250	1	4	0		action:p129-01 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p129 titre:t5 unite:euro
+p040-t250	1	5	20171597		action:p129-01 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p129 titre:t6 unite:euro
+p040-t250	1	6	0		action:p129-01 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p129 titre:t7 unite:euro
+p040-t250	1	7	114920562		action:p129-01 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p129 unite:euro
+p040-t250	2	2	91636165		action:p129-02 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p129 titre:t2 unite:euro
+p040-t250	2	3	155716468		action:p129-02 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p129 titre:t3 unite:euro
+p040-t250	2	4	125552631		action:p129-02 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p129 titre:t5 unite:euro
+p040-t250	2	5	2585882		action:p129-02 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p129 titre:t6 unite:euro
+p040-t250	2	6	0		action:p129-02 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p129 titre:t7 unite:euro
+p040-t250	2	7	375491146		action:p129-02 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p129 unite:euro
+p040-t250	3	2	101470598		action:p129-02 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p129 titre:t2 unite:euro
+p040-t250	3	3	175478204		action:p129-02 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p129 titre:t3 unite:euro
+p040-t250	3	4	141891539		action:p129-02 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p129 titre:t5 unite:euro
+p040-t250	3	5	3979124		action:p129-02 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p129 titre:t6 unite:euro
+p040-t250	3	6	0		action:p129-02 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p129 titre:t7 unite:euro
+p040-t250	3	7	422819465		action:p129-02 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p129 unite:euro
+p040-t250	4	2	13113612		action:p129-03 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p129 titre:t2 unite:euro
+p040-t250	4	3	3480078		action:p129-03 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p129 titre:t3 unite:euro
+p040-t250	4	4	0		action:p129-03 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p129 titre:t5 unite:euro
+p040-t250	4	5	625000		action:p129-03 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p129 titre:t6 unite:euro
+p040-t250	4	6	0		action:p129-03 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p129 titre:t7 unite:euro
+p040-t250	4	7	17218690		action:p129-03 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p129 unite:euro
+p040-t250	5	2	13540889		action:p129-03 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p129 titre:t2 unite:euro
+p040-t250	5	3	2996678		action:p129-03 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p129 titre:t3 unite:euro
+p040-t250	5	4	0		action:p129-03 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p129 titre:t5 unite:euro
+p040-t250	5	5	630000		action:p129-03 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p129 titre:t6 unite:euro
+p040-t250	5	6	0		action:p129-03 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p129 titre:t7 unite:euro
+p040-t250	5	7	17167567		action:p129-03 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p129 unite:euro
+p040-t250	6	2	47671556		action:p129-10 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p129 titre:t2 unite:euro
+p040-t250	6	3	40019640		action:p129-10 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p129 titre:t3 unite:euro
+p040-t250	6	4	5644360		action:p129-10 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p129 titre:t5 unite:euro
+p040-t250	6	5	9728368		action:p129-10 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p129 titre:t6 unite:euro
+p040-t250	6	6	0		action:p129-10 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p129 titre:t7 unite:euro
+p040-t250	6	7	103063924		action:p129-10 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p129 unite:euro
+p040-t250	7	2	50132602		action:p129-10 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p129 titre:t2 unite:euro
+p040-t250	7	3	58598266		action:p129-10 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p129 titre:t3 unite:euro
+p040-t250	7	4	8057122		action:p129-10 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p129 titre:t5 unite:euro
+p040-t250	7	5	10428368		action:p129-10 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p129 titre:t6 unite:euro
+p040-t250	7	6	0		action:p129-10 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p129 titre:t7 unite:euro
+p040-t250	7	7	127216358		action:p129-10 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p129 unite:euro
+p040-t250	8	2	13986094		action:p129-11 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p129 titre:t2 unite:euro
+p040-t250	8	3	5259825		action:p129-11 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p129 titre:t3 unite:euro
+p040-t250	8	4	700000		action:p129-11 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p129 titre:t5 unite:euro
+p040-t250	8	5	3214219		action:p129-11 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p129 titre:t6 unite:euro
+p040-t250	8	6	0		action:p129-11 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p129 titre:t7 unite:euro
+p040-t250	8	7	23160138		action:p129-11 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p129 unite:euro
+p040-t250	9	2	14406655		action:p129-11 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p129 titre:t2 unite:euro
+p040-t250	9	3	5659825		action:p129-11 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p129 titre:t3 unite:euro
+p040-t250	9	4	0		action:p129-11 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p129 titre:t5 unite:euro
+p040-t250	9	5	3514219		action:p129-11 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p129 titre:t6 unite:euro
+p040-t250	9	6	0		action:p129-11 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p129 titre:t7 unite:euro
+p040-t250	9	7	23580699		action:p129-11 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p129 unite:euro
+p040-t250	10	2	0		action:p129-13 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p129 titre:t2 unite:euro
+p040-t250	10	3	25500000		action:p129-13 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p129 titre:t3 unite:euro
+p040-t250	10	4	0		action:p129-13 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p129 titre:t5 unite:euro
+p040-t250	10	5	0		action:p129-13 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p129 titre:t6 unite:euro
+p040-t250	10	6	2449089		action:p129-13 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p129 titre:t7 unite:euro
+p040-t250	10	7	27949089		action:p129-13 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p129 unite:euro
+p040-t250	11	2	0		action:p129-13 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p129 titre:t2 unite:euro
+p040-t250	11	3	26691062		action:p129-13 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p129 titre:t3 unite:euro
+p040-t250	11	4	2949000		action:p129-13 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p129 titre:t5 unite:euro
+p040-t250	11	5	0		action:p129-13 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p129 titre:t6 unite:euro
+p040-t250	11	6	0		action:p129-13 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p129 titre:t7 unite:euro
+p040-t250	11	7	29640062		action:p129-13 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p129 unite:euro
+p040-t250	12	2	2109162		action:p129-15 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p129 titre:t2 unite:euro
+p040-t250	12	3	2966813		action:p129-15 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p129 titre:t3 unite:euro
+p040-t250	12	4	0		action:p129-15 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p129 titre:t5 unite:euro
+p040-t250	12	5	11475475		action:p129-15 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p129 titre:t6 unite:euro
+p040-t250	12	6	0		action:p129-15 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p129 titre:t7 unite:euro
+p040-t250	12	7	16551450		action:p129-15 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p129 unite:euro
+p040-t250	13	2	2164754		action:p129-15 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p129 titre:t2 unite:euro
+p040-t250	13	3	3348013		action:p129-15 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p129 titre:t3 unite:euro
+p040-t250	13	4	0		action:p129-15 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p129 titre:t5 unite:euro
+p040-t250	13	5	11375475		action:p129-15 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p129 titre:t6 unite:euro
+p040-t250	13	6	0		action:p129-15 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p129 titre:t7 unite:euro
+p040-t250	13	7	16888242		action:p129-15 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p129 unite:euro
+p040-t250	14	2	16733840		action:p129-16 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p129 titre:t2 unite:euro
+p040-t250	14	3	27886572		action:p129-16 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p129 titre:t3 unite:euro
+p040-t250	14	4	0		action:p129-16 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p129 titre:t5 unite:euro
+p040-t250	14	5	0		action:p129-16 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p129 titre:t6 unite:euro
+p040-t250	14	6	0		action:p129-16 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p129 titre:t7 unite:euro
+p040-t250	14	7	44620412		action:p129-16 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p129 unite:euro
+p040-t250	15	2	19322541		action:p129-16 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p129 titre:t2 unite:euro
+p040-t250	15	3	32009241		action:p129-16 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p129 titre:t3 unite:euro
+p040-t250	15	4	7000000		action:p129-16 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p129 titre:t5 unite:euro
+p040-t250	15	5	0		action:p129-16 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p129 titre:t6 unite:euro
+p040-t250	15	6	0		action:p129-16 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p129 titre:t7 unite:euro
+p040-t250	15	7	58331782		action:p129-16 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p129 unite:euro
+p040-t250	16	2	249807925		budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p129 titre:t2 unite:euro
+p040-t250	16	3	277286225		budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p129 titre:t3 unite:euro
+p040-t250	16	4	131896991		budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p129 titre:t5 unite:euro
+p040-t250	16	5	47750549		budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p129 titre:t6 unite:euro
+p040-t250	16	6	2449089		budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p129 titre:t7 unite:euro
+p040-t250	16	7	709190779		budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p129 unite:euro
+p040-t250	17	2	278270124		budget:budget-general etape:plf exercice:2023 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p129 titre:t2 unite:euro
+p040-t250	17	3	322298169		budget:budget-general etape:plf exercice:2023 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p129 titre:t3 unite:euro
+p040-t250	17	4	159897661		budget:budget-general etape:plf exercice:2023 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p129 titre:t5 unite:euro
+p040-t250	17	5	50098783		budget:budget-general etape:plf exercice:2023 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p129 titre:t6 unite:euro
+p040-t250	17	6	0		budget:budget-general etape:plf exercice:2023 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p129 titre:t7 unite:euro
+p040-t250	17	7	810564737		budget:budget-general etape:plf exercice:2023 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p129 unite:euro
+p040-t544	0	2	64557496		action:p129-01 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p129 titre:t2 unite:euro
+p040-t544	0	3	16456829		action:p129-01 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p129 titre:t3 unite:euro
+p040-t544	0	4	0		action:p129-01 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p129 titre:t5 unite:euro
+p040-t544	0	5	20121605		action:p129-01 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p129 titre:t6 unite:euro
+p040-t544	0	6	0		action:p129-01 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p129 titre:t7 unite:euro
+p040-t544	0	7	101135930		action:p129-01 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p129 unite:euro
+p040-t544	1	2	77232085		action:p129-01 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p129 titre:t2 unite:euro
+p040-t544	1	3	17516880		action:p129-01 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p129 titre:t3 unite:euro
+p040-t544	1	4	0		action:p129-01 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p129 titre:t5 unite:euro
+p040-t544	1	5	20171597		action:p129-01 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p129 titre:t6 unite:euro
+p040-t544	1	6	0		action:p129-01 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p129 titre:t7 unite:euro
+p040-t544	1	7	114920562		action:p129-01 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p129 unite:euro
+p040-t544	2	2	91636165		action:p129-02 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p129 titre:t2 unite:euro
+p040-t544	2	3	150712592		action:p129-02 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p129 titre:t3 unite:euro
+p040-t544	2	4	136111512		action:p129-02 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p129 titre:t5 unite:euro
+p040-t544	2	5	2359775		action:p129-02 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p129 titre:t6 unite:euro
+p040-t544	2	6	0		action:p129-02 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p129 titre:t7 unite:euro
+p040-t544	2	7	380820044		action:p129-02 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p129 unite:euro
+p040-t544	3	2	101470598		action:p129-02 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p129 titre:t2 unite:euro
+p040-t544	3	3	174454957		action:p129-02 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p129 titre:t3 unite:euro
+p040-t544	3	4	120619193		action:p129-02 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p129 titre:t5 unite:euro
+p040-t544	3	5	4000504		action:p129-02 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p129 titre:t6 unite:euro
+p040-t544	3	6	0		action:p129-02 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p129 titre:t7 unite:euro
+p040-t544	3	7	400545252		action:p129-02 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p129 unite:euro
+p040-t544	4	2	13113612		action:p129-03 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p129 titre:t2 unite:euro
+p040-t544	4	3	3480078		action:p129-03 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p129 titre:t3 unite:euro
+p040-t544	4	4	0		action:p129-03 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p129 titre:t5 unite:euro
+p040-t544	4	5	625000		action:p129-03 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p129 titre:t6 unite:euro
+p040-t544	4	6	0		action:p129-03 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p129 titre:t7 unite:euro
+p040-t544	4	7	17218690		action:p129-03 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p129 unite:euro
+p040-t544	5	2	13540889		action:p129-03 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p129 titre:t2 unite:euro
+p040-t544	5	3	2996678		action:p129-03 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p129 titre:t3 unite:euro
+p040-t544	5	4	0		action:p129-03 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p129 titre:t5 unite:euro
+p040-t544	5	5	630000		action:p129-03 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p129 titre:t6 unite:euro
+p040-t544	5	6	0		action:p129-03 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p129 titre:t7 unite:euro
+p040-t544	5	7	17167567		action:p129-03 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p129 unite:euro
+p040-t544	6	2	47671556		action:p129-10 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p129 titre:t2 unite:euro
+p040-t544	6	3	66446110		action:p129-10 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p129 titre:t3 unite:euro
+p040-t544	6	4	4152280		action:p129-10 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p129 titre:t5 unite:euro
+p040-t544	6	5	9728368		action:p129-10 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p129 titre:t6 unite:euro
+p040-t544	6	6	0		action:p129-10 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p129 titre:t7 unite:euro
+p040-t544	6	7	127998314		action:p129-10 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p129 unite:euro
+p040-t544	7	2	50132602		action:p129-10 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p129 titre:t2 unite:euro
+p040-t544	7	3	77378015		action:p129-10 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p129 titre:t3 unite:euro
+p040-t544	7	4	4453404		action:p129-10 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p129 titre:t5 unite:euro
+p040-t544	7	5	10428368		action:p129-10 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p129 titre:t6 unite:euro
+p040-t544	7	6	0		action:p129-10 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p129 titre:t7 unite:euro
+p040-t544	7	7	142392389		action:p129-10 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p129 unite:euro
+p040-t544	8	2	13986094		action:p129-11 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p129 titre:t2 unite:euro
+p040-t544	8	3	5259825		action:p129-11 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p129 titre:t3 unite:euro
+p040-t544	8	4	700000		action:p129-11 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p129 titre:t5 unite:euro
+p040-t544	8	5	3214219		action:p129-11 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p129 titre:t6 unite:euro
+p040-t544	8	6	0		action:p129-11 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p129 titre:t7 unite:euro
+p040-t544	8	7	23160138		action:p129-11 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p129 unite:euro
+p040-t544	9	2	14406655		action:p129-11 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p129 titre:t2 unite:euro
+p040-t544	9	3	5659825		action:p129-11 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p129 titre:t3 unite:euro
+p040-t544	9	4	0		action:p129-11 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p129 titre:t5 unite:euro
+p040-t544	9	5	3514219		action:p129-11 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p129 titre:t6 unite:euro
+p040-t544	9	6	0		action:p129-11 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p129 titre:t7 unite:euro
+p040-t544	9	7	23580699		action:p129-11 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p129 unite:euro
+p040-t544	10	2	0		action:p129-13 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p129 titre:t2 unite:euro
+p040-t544	10	3	25500000		action:p129-13 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p129 titre:t3 unite:euro
+p040-t544	10	4	0		action:p129-13 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p129 titre:t5 unite:euro
+p040-t544	10	5	0		action:p129-13 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p129 titre:t6 unite:euro
+p040-t544	10	6	2449089		action:p129-13 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p129 titre:t7 unite:euro
+p040-t544	10	7	27949089		action:p129-13 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p129 unite:euro
+p040-t544	11	2	0		action:p129-13 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p129 titre:t2 unite:euro
+p040-t544	11	3	26691062		action:p129-13 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p129 titre:t3 unite:euro
+p040-t544	11	4	2949000		action:p129-13 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p129 titre:t5 unite:euro
+p040-t544	11	5	0		action:p129-13 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p129 titre:t6 unite:euro
+p040-t544	11	6	0		action:p129-13 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p129 titre:t7 unite:euro
+p040-t544	11	7	29640062		action:p129-13 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p129 unite:euro
+p040-t544	12	2	2109162		action:p129-15 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p129 titre:t2 unite:euro
+p040-t544	12	3	2966813		action:p129-15 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p129 titre:t3 unite:euro
+p040-t544	12	4	0		action:p129-15 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p129 titre:t5 unite:euro
+p040-t544	12	5	11475475		action:p129-15 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p129 titre:t6 unite:euro
+p040-t544	12	6	0		action:p129-15 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p129 titre:t7 unite:euro
+p040-t544	12	7	16551450		action:p129-15 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p129 unite:euro
+p040-t544	13	2	2164754		action:p129-15 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p129 titre:t2 unite:euro
+p040-t544	13	3	3348013		action:p129-15 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p129 titre:t3 unite:euro
+p040-t544	13	4	0		action:p129-15 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p129 titre:t5 unite:euro
+p040-t544	13	5	11375475		action:p129-15 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p129 titre:t6 unite:euro
+p040-t544	13	6	0		action:p129-15 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p129 titre:t7 unite:euro
+p040-t544	13	7	16888242		action:p129-15 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p129 unite:euro
+p040-t544	14	2	16733840		action:p129-16 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p129 titre:t2 unite:euro
+p040-t544	14	3	28310572		action:p129-16 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p129 titre:t3 unite:euro
+p040-t544	14	4	0		action:p129-16 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p129 titre:t5 unite:euro
+p040-t544	14	5	0		action:p129-16 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p129 titre:t6 unite:euro
+p040-t544	14	6	0		action:p129-16 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p129 titre:t7 unite:euro
+p040-t544	14	7	45044412		action:p129-16 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p129 unite:euro
+p040-t544	15	2	19322541		action:p129-16 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p129 titre:t2 unite:euro
+p040-t544	15	3	30221241		action:p129-16 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p129 titre:t3 unite:euro
+p040-t544	15	4	3250000		action:p129-16 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p129 titre:t5 unite:euro
+p040-t544	15	5	0		action:p129-16 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p129 titre:t6 unite:euro
+p040-t544	15	6	0		action:p129-16 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p129 titre:t7 unite:euro
+p040-t544	15	7	52793782		action:p129-16 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p129 unite:euro
+p040-t544	16	2	249807925		budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p129 titre:t2 unite:euro
+p040-t544	16	3	299132819		budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p129 titre:t3 unite:euro
+p040-t544	16	4	140963792		budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p129 titre:t5 unite:euro
+p040-t544	16	5	47524442		budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p129 titre:t6 unite:euro
+p040-t544	16	6	2449089		budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p129 titre:t7 unite:euro
+p040-t544	16	7	739878067		budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p129 unite:euro
+p040-t544	17	2	278270124		budget:budget-general etape:plf exercice:2023 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p129 titre:t2 unite:euro
+p040-t544	17	3	338266671		budget:budget-general etape:plf exercice:2023 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p129 titre:t3 unite:euro
+p040-t544	17	4	131271597		budget:budget-general etape:plf exercice:2023 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p129 titre:t5 unite:euro
+p040-t544	17	5	50120163		budget:budget-general etape:plf exercice:2023 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p129 titre:t6 unite:euro
+p040-t544	17	6	0		budget:budget-general etape:plf exercice:2023 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p129 titre:t7 unite:euro
+p040-t544	17	7	797928555		budget:budget-general etape:plf exercice:2023 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p129 unite:euro
+p044-t258	0	1	77232085		action:p129-01 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p129 titre:t2 unite:euro
+p044-t258	0	2	37688477		action:p129-01 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p129 titre:hors-t2 unite:euro
+p044-t258	0	3	114920562		action:p129-01 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p129 unite:euro
+p044-t258	0	4	77232085		action:p129-01 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p129 titre:t2 unite:euro
+p044-t258	0	5	37688477		action:p129-01 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p129 titre:hors-t2 unite:euro
+p044-t258	0	6	114920562		action:p129-01 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p129 unite:euro
+p044-t258	1	1	101470598		action:p129-02 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p129 titre:t2 unite:euro
+p044-t258	1	2	321348867		action:p129-02 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p129 titre:hors-t2 unite:euro
+p044-t258	1	3	422819465		action:p129-02 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p129 unite:euro
+p044-t258	1	4	101470598		action:p129-02 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p129 titre:t2 unite:euro
+p044-t258	1	5	299074654		action:p129-02 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p129 titre:hors-t2 unite:euro
+p044-t258	1	6	400545252		action:p129-02 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p129 unite:euro
+p044-t258	2	1	13540889		action:p129-03 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p129 titre:t2 unite:euro
+p044-t258	2	2	3626678		action:p129-03 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p129 titre:hors-t2 unite:euro
+p044-t258	2	3	17167567		action:p129-03 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p129 unite:euro
+p044-t258	2	4	13540889		action:p129-03 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p129 titre:t2 unite:euro
+p044-t258	2	5	3626678		action:p129-03 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p129 titre:hors-t2 unite:euro
+p044-t258	2	6	17167567		action:p129-03 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p129 unite:euro
+p044-t258	3	1	50132602		action:p129-10 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p129 titre:t2 unite:euro
+p044-t258	3	2	77083756		action:p129-10 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p129 titre:hors-t2 unite:euro
+p044-t258	3	3	127216358		action:p129-10 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p129 unite:euro
+p044-t258	3	4	50132602		action:p129-10 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p129 titre:t2 unite:euro
+p044-t258	3	5	92259787		action:p129-10 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p129 titre:hors-t2 unite:euro
+p044-t258	3	6	142392389		action:p129-10 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p129 unite:euro
+p044-t258	4	1	14406655		action:p129-11 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p129 titre:t2 unite:euro
+p044-t258	4	2	9174044		action:p129-11 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p129 titre:hors-t2 unite:euro
+p044-t258	4	3	23580699		action:p129-11 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p129 unite:euro
+p044-t258	4	4	14406655		action:p129-11 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p129 titre:t2 unite:euro
+p044-t258	4	5	9174044		action:p129-11 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p129 titre:hors-t2 unite:euro
+p044-t258	4	6	23580699		action:p129-11 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p129 unite:euro
+p044-t258	5	1	0		action:p129-13 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p129 titre:t2 unite:euro
+p044-t258	5	2	29640062		action:p129-13 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p129 titre:hors-t2 unite:euro
+p044-t258	5	3	29640062		action:p129-13 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p129 unite:euro
+p044-t258	5	4	0		action:p129-13 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p129 titre:t2 unite:euro
+p044-t258	5	5	29640062		action:p129-13 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p129 titre:hors-t2 unite:euro
+p044-t258	5	6	29640062		action:p129-13 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p129 unite:euro
+p044-t258	6	1	2164754		action:p129-15 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p129 titre:t2 unite:euro
+p044-t258	6	2	14723488		action:p129-15 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p129 titre:hors-t2 unite:euro
+p044-t258	6	3	16888242		action:p129-15 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p129 unite:euro
+p044-t258	6	4	2164754		action:p129-15 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p129 titre:t2 unite:euro
+p044-t258	6	5	14723488		action:p129-15 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p129 titre:hors-t2 unite:euro
+p044-t258	6	6	16888242		action:p129-15 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p129 unite:euro
+p044-t258	7	1	19322541		action:p129-16 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p129 titre:t2 unite:euro
+p044-t258	7	2	39009241		action:p129-16 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p129 titre:hors-t2 unite:euro
+p044-t258	7	3	58331782		action:p129-16 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p129 unite:euro
+p044-t258	7	4	19322541		action:p129-16 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p129 titre:t2 unite:euro
+p044-t258	7	5	33471241		action:p129-16 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p129 titre:hors-t2 unite:euro
+p044-t258	7	6	52793782		action:p129-16 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p129 unite:euro
+p044-t258	8	1	278270124		budget:budget-general etape:plf exercice:2023 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p129 titre:t2 unite:euro
+p044-t258	8	2	532294613		budget:budget-general etape:plf exercice:2023 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p129 titre:hors-t2 unite:euro
+p044-t258	8	3	810564737		budget:budget-general etape:plf exercice:2023 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p129 unite:euro
+p044-t258	8	4	278270124		budget:budget-general etape:plf exercice:2023 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p129 titre:t2 unite:euro
+p044-t258	8	5	519658431		budget:budget-general etape:plf exercice:2023 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p129 titre:hors-t2 unite:euro
+p044-t258	8	6	797928555		budget:budget-general etape:plf exercice:2023 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p129 unite:euro
+p127-t253	0	2	20101164		action:p308-02 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p308 titre:t2 unite:euro
+p127-t253	0	3	4013239		action:p308-02 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p308 titre:t3 unite:euro
+p127-t253	0	4	180000		action:p308-02 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p308 titre:t5 unite:euro
+p127-t253	0	5	9000		action:p308-02 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p308 titre:t6 unite:euro
+p127-t253	0	6	24303403		action:p308-02 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p308 unite:euro
+p127-t253	1	2	22141234		action:p308-02 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p308 titre:t2 unite:euro
+p127-t253	1	3	4102239		action:p308-02 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p308 titre:t3 unite:euro
+p127-t253	1	4	190000		action:p308-02 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p308 titre:t5 unite:euro
+p127-t253	1	5	10000		action:p308-02 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p308 titre:t6 unite:euro
+p127-t253	1	6	26443473		action:p308-02 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p308 unite:euro
+p127-t253	2	2	0		action:p308-03 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p308 titre:t2 unite:euro
+p127-t253	2	3	0		action:p308-03 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p308 titre:t3 unite:euro
+p127-t253	2	4	0		action:p308-03 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p308 titre:t5 unite:euro
+p127-t253	2	5	46561622		action:p308-03 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p308 titre:t6 unite:euro
+p127-t253	2	6	46561622		action:p308-03 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p308 unite:euro
+p127-t253	3	2	0		action:p308-03 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p308 titre:t2 unite:euro
+p127-t253	3	3	0		action:p308-03 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p308 titre:t3 unite:euro
+p127-t253	3	4	0		action:p308-03 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p308 titre:t5 unite:euro
+p127-t253	3	5	48832709		action:p308-03 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p308 titre:t6 unite:euro
+p127-t253	3	6	48832709		action:p308-03 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p308 unite:euro
+p127-t253	4	2	4220023		action:p308-05 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p308 titre:t2 unite:euro
+p127-t253	4	3	820765		action:p308-05 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p308 titre:t3 unite:euro
+p127-t253	4	4	0		action:p308-05 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p308 titre:t5 unite:euro
+p127-t253	4	5	0		action:p308-05 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p308 titre:t6 unite:euro
+p127-t253	4	6	5040788		action:p308-05 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p308 unite:euro
+p127-t253	5	2	4587881		action:p308-05 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p308 titre:t2 unite:euro
+p127-t253	5	3	960765		action:p308-05 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p308 titre:t3 unite:euro
+p127-t253	5	4	0		action:p308-05 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p308 titre:t5 unite:euro
+p127-t253	5	5	0		action:p308-05 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p308 titre:t6 unite:euro
+p127-t253	5	6	5548646		action:p308-05 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p308 unite:euro
+p127-t253	6	2	2811010		action:p308-06 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p308 titre:t2 unite:euro
+p127-t253	6	3	1076887		action:p308-06 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p308 titre:t3 unite:euro
+p127-t253	6	4	0		action:p308-06 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p308 titre:t5 unite:euro
+p127-t253	6	5	70000		action:p308-06 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p308 titre:t6 unite:euro
+p127-t253	6	6	3957897		action:p308-06 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p308 unite:euro
+p127-t253	7	2	3883560		action:p308-06 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p308 titre:t2 unite:euro
+p127-t253	7	3	1486887		action:p308-06 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p308 titre:t3 unite:euro
+p127-t253	7	4	0		action:p308-06 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p308 titre:t5 unite:euro
+p127-t253	7	5	70000		action:p308-06 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p308 titre:t6 unite:euro
+p127-t253	7	6	5440447		action:p308-06 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p308 unite:euro
+p127-t253	8	2	17546239		action:p308-09 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p308 titre:t2 unite:euro
+p127-t253	8	3	6856295		action:p308-09 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p308 titre:t3 unite:euro
+p127-t253	8	4	0		action:p308-09 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p308 titre:t5 unite:euro
+p127-t253	8	5	0		action:p308-09 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p308 titre:t6 unite:euro
+p127-t253	8	6	24402534		action:p308-09 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p308 unite:euro
+p127-t253	9	2	19097856		action:p308-09 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p308 titre:t2 unite:euro
+p127-t253	9	3	8259906		action:p308-09 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p308 titre:t3 unite:euro
+p127-t253	9	4	0		action:p308-09 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p308 titre:t5 unite:euro
+p127-t253	9	5	0		action:p308-09 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p308 titre:t6 unite:euro
+p127-t253	9	6	27357762		action:p308-09 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p308 unite:euro
+p127-t253	10	2	5918508		action:p308-10 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p308 titre:t2 unite:euro
+p127-t253	10	3	2590993		action:p308-10 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p308 titre:t3 unite:euro
+p127-t253	10	4	640000		action:p308-10 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p308 titre:t5 unite:euro
+p127-t253	10	5	0		action:p308-10 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p308 titre:t6 unite:euro
+p127-t253	10	6	9149501		action:p308-10 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p308 unite:euro
+p127-t253	11	2	6123499		action:p308-10 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p308 titre:t2 unite:euro
+p127-t253	11	3	2687927		action:p308-10 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p308 titre:t3 unite:euro
+p127-t253	11	4	850000		action:p308-10 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p308 titre:t5 unite:euro
+p127-t253	11	5	0		action:p308-10 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p308 titre:t6 unite:euro
+p127-t253	11	6	9661426		action:p308-10 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p308 unite:euro
+p127-t253	12	2	2672572		action:p308-12 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p308 titre:t2 unite:euro
+p127-t253	12	3	364587		action:p308-12 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p308 titre:t3 unite:euro
+p127-t253	12	4	0		action:p308-12 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p308 titre:t5 unite:euro
+p127-t253	12	5	0		action:p308-12 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p308 titre:t6 unite:euro
+p127-t253	12	6	3037159		action:p308-12 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p308 unite:euro
+p127-t253	13	2	2706409		action:p308-12 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p308 titre:t2 unite:euro
+p127-t253	13	3	404587		action:p308-12 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p308 titre:t3 unite:euro
+p127-t253	13	4	0		action:p308-12 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p308 titre:t5 unite:euro
+p127-t253	13	5	0		action:p308-12 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p308 titre:t6 unite:euro
+p127-t253	13	6	3110996		action:p308-12 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p308 unite:euro
+p127-t253	14	2	492128		action:p308-13 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p308 titre:t2 unite:euro
+p127-t253	14	3	109664		action:p308-13 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p308 titre:t3 unite:euro
+p127-t253	14	4	0		action:p308-13 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p308 titre:t5 unite:euro
+p127-t253	14	5	0		action:p308-13 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p308 titre:t6 unite:euro
+p127-t253	14	6	601792		action:p308-13 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p308 unite:euro
+p127-t253	15	2	696876		action:p308-13 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p308 titre:t2 unite:euro
+p127-t253	15	3	71694		action:p308-13 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p308 titre:t3 unite:euro
+p127-t253	15	4	0		action:p308-13 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p308 titre:t5 unite:euro
+p127-t253	15	5	0		action:p308-13 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p308 titre:t6 unite:euro
+p127-t253	15	6	768570		action:p308-13 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p308 unite:euro
+p127-t253	16	2	53761644		budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p308 titre:t2 unite:euro
+p127-t253	16	3	15832430		budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p308 titre:t3 unite:euro
+p127-t253	16	4	820000		budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p308 titre:t5 unite:euro
+p127-t253	16	5	46640622		budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p308 titre:t6 unite:euro
+p127-t253	16	6	117054696		budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p308 unite:euro
+p127-t253	17	2	59237315		budget:budget-general etape:plf exercice:2023 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p308 titre:t2 unite:euro
+p127-t253	17	3	17974005		budget:budget-general etape:plf exercice:2023 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p308 titre:t3 unite:euro
+p127-t253	17	4	1040000		budget:budget-general etape:plf exercice:2023 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p308 titre:t5 unite:euro
+p127-t253	17	5	48912709		budget:budget-general etape:plf exercice:2023 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p308 titre:t6 unite:euro
+p127-t253	17	6	127164029		budget:budget-general etape:plf exercice:2023 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p308 unite:euro
+p127-t547	0	2	20101164		action:p308-02 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p308 titre:t2 unite:euro
+p127-t547	0	3	4013239		action:p308-02 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p308 titre:t3 unite:euro
+p127-t547	0	4	180000		action:p308-02 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p308 titre:t5 unite:euro
+p127-t547	0	5	9000		action:p308-02 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p308 titre:t6 unite:euro
+p127-t547	0	6	24303403		action:p308-02 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p308 unite:euro
+p127-t547	1	2	22141234		action:p308-02 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p308 titre:t2 unite:euro
+p127-t547	1	3	4102239		action:p308-02 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p308 titre:t3 unite:euro
+p127-t547	1	4	190000		action:p308-02 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p308 titre:t5 unite:euro
+p127-t547	1	5	10000		action:p308-02 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p308 titre:t6 unite:euro
+p127-t547	1	6	26443473		action:p308-02 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p308 unite:euro
+p127-t547	2	2	0		action:p308-03 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p308 titre:t2 unite:euro
+p127-t547	2	3	0		action:p308-03 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p308 titre:t3 unite:euro
+p127-t547	2	4	0		action:p308-03 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p308 titre:t5 unite:euro
+p127-t547	2	5	46561622		action:p308-03 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p308 titre:t6 unite:euro
+p127-t547	2	6	46561622		action:p308-03 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p308 unite:euro
+p127-t547	3	2	0		action:p308-03 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p308 titre:t2 unite:euro
+p127-t547	3	3	0		action:p308-03 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p308 titre:t3 unite:euro
+p127-t547	3	4	0		action:p308-03 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p308 titre:t5 unite:euro
+p127-t547	3	5	48832709		action:p308-03 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p308 titre:t6 unite:euro
+p127-t547	3	6	48832709		action:p308-03 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p308 unite:euro
+p127-t547	4	2	4220023		action:p308-05 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p308 titre:t2 unite:euro
+p127-t547	4	3	1220765		action:p308-05 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p308 titre:t3 unite:euro
+p127-t547	4	4	0		action:p308-05 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p308 titre:t5 unite:euro
+p127-t547	4	5	0		action:p308-05 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p308 titre:t6 unite:euro
+p127-t547	4	6	5440788		action:p308-05 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p308 unite:euro
+p127-t547	5	2	4587881		action:p308-05 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p308 titre:t2 unite:euro
+p127-t547	5	3	1382905		action:p308-05 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p308 titre:t3 unite:euro
+p127-t547	5	4	0		action:p308-05 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p308 titre:t5 unite:euro
+p127-t547	5	5	0		action:p308-05 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p308 titre:t6 unite:euro
+p127-t547	5	6	5970786		action:p308-05 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p308 unite:euro
+p127-t547	6	2	2811010		action:p308-06 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p308 titre:t2 unite:euro
+p127-t547	6	3	1076887		action:p308-06 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p308 titre:t3 unite:euro
+p127-t547	6	4	0		action:p308-06 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p308 titre:t5 unite:euro
+p127-t547	6	5	70000		action:p308-06 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p308 titre:t6 unite:euro
+p127-t547	6	6	3957897		action:p308-06 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p308 unite:euro
+p127-t547	7	2	3883560		action:p308-06 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p308 titre:t2 unite:euro
+p127-t547	7	3	1486887		action:p308-06 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p308 titre:t3 unite:euro
+p127-t547	7	4	0		action:p308-06 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p308 titre:t5 unite:euro
+p127-t547	7	5	70000		action:p308-06 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p308 titre:t6 unite:euro
+p127-t547	7	6	5440447		action:p308-06 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p308 unite:euro
+p127-t547	8	2	17546239		action:p308-09 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p308 titre:t2 unite:euro
+p127-t547	8	3	6856295		action:p308-09 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p308 titre:t3 unite:euro
+p127-t547	8	4	0		action:p308-09 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p308 titre:t5 unite:euro
+p127-t547	8	5	0		action:p308-09 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p308 titre:t6 unite:euro
+p127-t547	8	6	24402534		action:p308-09 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p308 unite:euro
+p127-t547	9	2	19097856		action:p308-09 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p308 titre:t2 unite:euro
+p127-t547	9	3	8259906		action:p308-09 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p308 titre:t3 unite:euro
+p127-t547	9	4	0		action:p308-09 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p308 titre:t5 unite:euro
+p127-t547	9	5	0		action:p308-09 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p308 titre:t6 unite:euro
+p127-t547	9	6	27357762		action:p308-09 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p308 unite:euro
+p127-t547	10	2	5918508		action:p308-10 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p308 titre:t2 unite:euro
+p127-t547	10	3	2650803		action:p308-10 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p308 titre:t3 unite:euro
+p127-t547	10	4	640000		action:p308-10 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p308 titre:t5 unite:euro
+p127-t547	10	5	0		action:p308-10 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p308 titre:t6 unite:euro
+p127-t547	10	6	9209311		action:p308-10 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p308 unite:euro
+p127-t547	11	2	6123499		action:p308-10 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p308 titre:t2 unite:euro
+p127-t547	11	3	2687927		action:p308-10 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p308 titre:t3 unite:euro
+p127-t547	11	4	850000		action:p308-10 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p308 titre:t5 unite:euro
+p127-t547	11	5	0		action:p308-10 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p308 titre:t6 unite:euro
+p127-t547	11	6	9661426		action:p308-10 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p308 unite:euro
+p127-t547	12	2	2672572		action:p308-12 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p308 titre:t2 unite:euro
+p127-t547	12	3	364587		action:p308-12 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p308 titre:t3 unite:euro
+p127-t547	12	4	0		action:p308-12 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p308 titre:t5 unite:euro
+p127-t547	12	5	0		action:p308-12 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p308 titre:t6 unite:euro
+p127-t547	12	6	3037159		action:p308-12 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p308 unite:euro
+p127-t547	13	2	2706409		action:p308-12 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p308 titre:t2 unite:euro
+p127-t547	13	3	404587		action:p308-12 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p308 titre:t3 unite:euro
+p127-t547	13	4	0		action:p308-12 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p308 titre:t5 unite:euro
+p127-t547	13	5	0		action:p308-12 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p308 titre:t6 unite:euro
+p127-t547	13	6	3110996		action:p308-12 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p308 unite:euro
+p127-t547	14	2	492128		action:p308-13 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p308 titre:t2 unite:euro
+p127-t547	14	3	109664		action:p308-13 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p308 titre:t3 unite:euro
+p127-t547	14	4	0		action:p308-13 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p308 titre:t5 unite:euro
+p127-t547	14	5	0		action:p308-13 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p308 titre:t6 unite:euro
+p127-t547	14	6	601792		action:p308-13 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p308 unite:euro
+p127-t547	15	2	696876		action:p308-13 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p308 titre:t2 unite:euro
+p127-t547	15	3	71694		action:p308-13 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p308 titre:t3 unite:euro
+p127-t547	15	4	0		action:p308-13 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p308 titre:t5 unite:euro
+p127-t547	15	5	0		action:p308-13 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p308 titre:t6 unite:euro
+p127-t547	15	6	768570		action:p308-13 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p308 unite:euro
+p127-t547	16	2	53761644		budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p308 titre:t2 unite:euro
+p127-t547	16	3	16292240		budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p308 titre:t3 unite:euro
+p127-t547	16	4	820000		budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p308 titre:t5 unite:euro
+p127-t547	16	5	46640622		budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p308 titre:t6 unite:euro
+p127-t547	16	6	117514506		budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p308 unite:euro
+p127-t547	17	2	59237315		budget:budget-general etape:plf exercice:2023 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p308 titre:t2 unite:euro
+p127-t547	17	3	18396145		budget:budget-general etape:plf exercice:2023 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p308 titre:t3 unite:euro
+p127-t547	17	4	1040000		budget:budget-general etape:plf exercice:2023 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p308 titre:t5 unite:euro
+p127-t547	17	5	48912709		budget:budget-general etape:plf exercice:2023 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p308 titre:t6 unite:euro
+p127-t547	17	6	127586169		budget:budget-general etape:plf exercice:2023 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p308 unite:euro
+p130-t258	0	1	22141234		action:p308-02 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p308 titre:t2 unite:euro
+p130-t258	0	2	4302239		action:p308-02 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p308 titre:hors-t2 unite:euro
+p130-t258	0	3	26443473		action:p308-02 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p308 unite:euro
+p130-t258	0	4	22141234		action:p308-02 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p308 titre:t2 unite:euro
+p130-t258	0	5	4302239		action:p308-02 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p308 titre:hors-t2 unite:euro
+p130-t258	0	6	26443473		action:p308-02 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p308 unite:euro
+p130-t258	1	1	0		action:p308-03 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p308 titre:t2 unite:euro
+p130-t258	1	2	48832709		action:p308-03 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p308 titre:hors-t2 unite:euro
+p130-t258	1	3	48832709		action:p308-03 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p308 unite:euro
+p130-t258	1	4	0		action:p308-03 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p308 titre:t2 unite:euro
+p130-t258	1	5	48832709		action:p308-03 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p308 titre:hors-t2 unite:euro
+p130-t258	1	6	48832709		action:p308-03 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p308 unite:euro
+p130-t258	2	1	4587881		action:p308-05 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p308 titre:t2 unite:euro
+p130-t258	2	2	960765		action:p308-05 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p308 titre:hors-t2 unite:euro
+p130-t258	2	3	5548646		action:p308-05 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p308 unite:euro
+p130-t258	2	4	4587881		action:p308-05 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p308 titre:t2 unite:euro
+p130-t258	2	5	1382905		action:p308-05 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p308 titre:hors-t2 unite:euro
+p130-t258	2	6	5970786		action:p308-05 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p308 unite:euro
+p130-t258	3	1	3883560		action:p308-06 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p308 titre:t2 unite:euro
+p130-t258	3	2	1556887		action:p308-06 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p308 titre:hors-t2 unite:euro
+p130-t258	3	3	5440447		action:p308-06 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p308 unite:euro
+p130-t258	3	4	3883560		action:p308-06 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p308 titre:t2 unite:euro
+p130-t258	3	5	1556887		action:p308-06 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p308 titre:hors-t2 unite:euro
+p130-t258	3	6	5440447		action:p308-06 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p308 unite:euro
+p130-t258	4	1	19097856		action:p308-09 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p308 titre:t2 unite:euro
+p130-t258	4	2	8259906		action:p308-09 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p308 titre:hors-t2 unite:euro
+p130-t258	4	3	27357762		action:p308-09 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p308 unite:euro
+p130-t258	4	4	19097856		action:p308-09 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p308 titre:t2 unite:euro
+p130-t258	4	5	8259906		action:p308-09 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p308 titre:hors-t2 unite:euro
+p130-t258	4	6	27357762		action:p308-09 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p308 unite:euro
+p130-t258	5	1	6123499		action:p308-10 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p308 titre:t2 unite:euro
+p130-t258	5	2	3537927		action:p308-10 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p308 titre:hors-t2 unite:euro
+p130-t258	5	3	9661426		action:p308-10 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p308 unite:euro
+p130-t258	5	4	6123499		action:p308-10 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p308 titre:t2 unite:euro
+p130-t258	5	5	3537927		action:p308-10 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p308 titre:hors-t2 unite:euro
+p130-t258	5	6	9661426		action:p308-10 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p308 unite:euro
+p130-t258	6	1	2706409		action:p308-12 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p308 titre:t2 unite:euro
+p130-t258	6	2	404587		action:p308-12 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p308 titre:hors-t2 unite:euro
+p130-t258	6	3	3110996		action:p308-12 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p308 unite:euro
+p130-t258	6	4	2706409		action:p308-12 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p308 titre:t2 unite:euro
+p130-t258	6	5	404587		action:p308-12 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p308 titre:hors-t2 unite:euro
+p130-t258	6	6	3110996		action:p308-12 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p308 unite:euro
+p130-t258	7	1	696876		action:p308-13 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p308 titre:t2 unite:euro
+p130-t258	7	2	71694		action:p308-13 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p308 titre:hors-t2 unite:euro
+p130-t258	7	3	768570		action:p308-13 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p308 unite:euro
+p130-t258	7	4	696876		action:p308-13 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p308 titre:t2 unite:euro
+p130-t258	7	5	71694		action:p308-13 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p308 titre:hors-t2 unite:euro
+p130-t258	7	6	768570		action:p308-13 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p308 unite:euro
+p130-t258	8	1	59237315		budget:budget-general etape:plf exercice:2023 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p308 titre:t2 unite:euro
+p130-t258	8	2	67926714		budget:budget-general etape:plf exercice:2023 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p308 titre:hors-t2 unite:euro
+p130-t258	8	3	127164029		budget:budget-general etape:plf exercice:2023 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p308 unite:euro
+p130-t258	8	4	59237315		budget:budget-general etape:plf exercice:2023 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p308 titre:t2 unite:euro
+p130-t258	8	5	68348854		budget:budget-general etape:plf exercice:2023 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p308 titre:hors-t2 unite:euro
+p130-t258	8	6	127586169		budget:budget-general etape:plf exercice:2023 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p308 unite:euro

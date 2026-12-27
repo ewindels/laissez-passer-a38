@@ -1,0 +1,859 @@
+tableau	rangee	colonne	valeur	facteur	tags
+p036-t263	0	2	1064446848		action:p102-01 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:travail-et-emploi programme:p102 titre:t3 unite:euro
+p036-t263	0	3	2344812312		action:p102-01 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:travail-et-emploi programme:p102 titre:t6 unite:euro
+p036-t263	0	4	0		action:p102-01 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:travail-et-emploi programme:p102 titre:t5 unite:euro
+p036-t263	0	5	0		action:p102-01 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:travail-et-emploi programme:p102 titre:t7 unite:euro
+p036-t263	0	6	3409259160		action:p102-01 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:travail-et-emploi programme:p102 unite:euro
+p036-t263	1	2	1250446848		action:p102-01 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:travail-et-emploi programme:p102 titre:t3 unite:euro
+p036-t263	1	3	1847822200		action:p102-01 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:travail-et-emploi programme:p102 titre:t6 unite:euro
+p036-t263	1	4	0		action:p102-01 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:travail-et-emploi programme:p102 titre:t5 unite:euro
+p036-t263	1	5	0		action:p102-01 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:travail-et-emploi programme:p102 titre:t7 unite:euro
+p036-t263	1	6	3098269048		action:p102-01 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:travail-et-emploi programme:p102 unite:euro
+p036-t263	2	2	0		action:p102-01 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:travail-et-emploi programme:p102 sous-action:p102-01-01 titre:t3 unite:euro
+p036-t263	2	3	2339812312		action:p102-01 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:travail-et-emploi programme:p102 sous-action:p102-01-01 titre:t6 unite:euro
+p036-t263	2	4	0		action:p102-01 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:travail-et-emploi programme:p102 sous-action:p102-01-01 titre:t5 unite:euro
+p036-t263	2	5	0		action:p102-01 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:travail-et-emploi programme:p102 sous-action:p102-01-01 titre:t7 unite:euro
+p036-t263	2	6	2339812312		action:p102-01 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:travail-et-emploi programme:p102 sous-action:p102-01-01 unite:euro
+p036-t263	3	2	0		action:p102-01 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:travail-et-emploi programme:p102 sous-action:p102-01-01 titre:t3 unite:euro
+p036-t263	3	3	1847822200		action:p102-01 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:travail-et-emploi programme:p102 sous-action:p102-01-01 titre:t6 unite:euro
+p036-t263	3	4	0		action:p102-01 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:travail-et-emploi programme:p102 sous-action:p102-01-01 titre:t5 unite:euro
+p036-t263	3	5	0		action:p102-01 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:travail-et-emploi programme:p102 sous-action:p102-01-01 titre:t7 unite:euro
+p036-t263	3	6	1847822200		action:p102-01 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:travail-et-emploi programme:p102 sous-action:p102-01-01 unite:euro
+p036-t263	4	2	1064446848		action:p102-01 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:travail-et-emploi programme:p102 sous-action:p102-01-02 titre:t3 unite:euro
+p036-t263	4	3	5000000		action:p102-01 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:travail-et-emploi programme:p102 sous-action:p102-01-02 titre:t6 unite:euro
+p036-t263	4	4	0		action:p102-01 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:travail-et-emploi programme:p102 sous-action:p102-01-02 titre:t5 unite:euro
+p036-t263	4	5	0		action:p102-01 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:travail-et-emploi programme:p102 sous-action:p102-01-02 titre:t7 unite:euro
+p036-t263	4	6	1069446848		action:p102-01 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:travail-et-emploi programme:p102 sous-action:p102-01-02 unite:euro
+p036-t263	5	2	1250446848		action:p102-01 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:travail-et-emploi programme:p102 sous-action:p102-01-02 titre:t3 unite:euro
+p036-t263	5	3	0		action:p102-01 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:travail-et-emploi programme:p102 sous-action:p102-01-02 titre:t6 unite:euro
+p036-t263	5	4	0		action:p102-01 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:travail-et-emploi programme:p102 sous-action:p102-01-02 titre:t5 unite:euro
+p036-t263	5	5	0		action:p102-01 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:travail-et-emploi programme:p102 sous-action:p102-01-02 titre:t7 unite:euro
+p036-t263	5	6	1250446848		action:p102-01 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:travail-et-emploi programme:p102 sous-action:p102-01-02 unite:euro
+p036-t263	6	2	194840923		action:p102-02 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:travail-et-emploi programme:p102 titre:t3 unite:euro
+p036-t263	6	3	3914413292		action:p102-02 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:travail-et-emploi programme:p102 titre:t6 unite:euro
+p036-t263	6	4	0		action:p102-02 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:travail-et-emploi programme:p102 titre:t5 unite:euro
+p036-t263	6	5	14000000		action:p102-02 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:travail-et-emploi programme:p102 titre:t7 unite:euro
+p036-t263	6	6	4123254215		action:p102-02 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:travail-et-emploi programme:p102 unite:euro
+p036-t263	7	2	149620923		action:p102-02 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:travail-et-emploi programme:p102 titre:t3 unite:euro
+p036-t263	7	3	4363465677		action:p102-02 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:travail-et-emploi programme:p102 titre:t6 unite:euro
+p036-t263	7	4	19051322		action:p102-02 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:travail-et-emploi programme:p102 titre:t5 unite:euro
+p036-t263	7	5	0		action:p102-02 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:travail-et-emploi programme:p102 titre:t7 unite:euro
+p036-t263	7	6	4532137922		action:p102-02 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:travail-et-emploi programme:p102 unite:euro
+p036-t263	9	2	59300000		action:p102-02 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:travail-et-emploi programme:p102 sous-action:p102-02-01 titre:t3 unite:euro
+p036-t263	9	3	752993436		action:p102-02 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:travail-et-emploi programme:p102 sous-action:p102-02-01 titre:t6 unite:euro
+p036-t263	9	4	0		action:p102-02 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:travail-et-emploi programme:p102 sous-action:p102-02-01 titre:t5 unite:euro
+p036-t263	9	5	14000000		action:p102-02 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:travail-et-emploi programme:p102 sous-action:p102-02-01 titre:t7 unite:euro
+p036-t263	9	6	826293436		action:p102-02 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:travail-et-emploi programme:p102 sous-action:p102-02-01 unite:euro
+p036-t263	10	2	63000000		action:p102-02 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:travail-et-emploi programme:p102 sous-action:p102-02-01 titre:t3 unite:euro
+p036-t263	10	3	686374414		action:p102-02 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:travail-et-emploi programme:p102 sous-action:p102-02-01 titre:t6 unite:euro
+p036-t263	10	4	17000000		action:p102-02 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:travail-et-emploi programme:p102 sous-action:p102-02-01 titre:t5 unite:euro
+p036-t263	10	5	0		action:p102-02 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:travail-et-emploi programme:p102 sous-action:p102-02-01 titre:t7 unite:euro
+p036-t263	10	6	766374414		action:p102-02 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:travail-et-emploi programme:p102 sous-action:p102-02-01 unite:euro
+p036-t263	11	2	135540923		action:p102-02 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:travail-et-emploi programme:p102 sous-action:p102-02-02 titre:t3 unite:euro
+p036-t263	11	3	3161419856		action:p102-02 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:travail-et-emploi programme:p102 sous-action:p102-02-02 titre:t6 unite:euro
+p036-t263	11	4	0		action:p102-02 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:travail-et-emploi programme:p102 sous-action:p102-02-02 titre:t5 unite:euro
+p036-t263	11	5	0		action:p102-02 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:travail-et-emploi programme:p102 sous-action:p102-02-02 titre:t7 unite:euro
+p036-t263	11	6	3296960779		action:p102-02 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:travail-et-emploi programme:p102 sous-action:p102-02-02 unite:euro
+p036-t263	12	2	86620923		action:p102-02 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:travail-et-emploi programme:p102 sous-action:p102-02-02 titre:t3 unite:euro
+p036-t263	12	3	3677091263		action:p102-02 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:travail-et-emploi programme:p102 sous-action:p102-02-02 titre:t6 unite:euro
+p036-t263	12	4	2051322		action:p102-02 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:travail-et-emploi programme:p102 sous-action:p102-02-02 titre:t5 unite:euro
+p036-t263	12	5	0		action:p102-02 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:travail-et-emploi programme:p102 sous-action:p102-02-02 titre:t7 unite:euro
+p036-t263	12	6	3765763508		action:p102-02 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:travail-et-emploi programme:p102 sous-action:p102-02-02 unite:euro
+p036-t263	13	2	0		action:p102-03 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:travail-et-emploi programme:p102 titre:t3 unite:euro
+p036-t263	13	3	576856852		action:p102-03 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:travail-et-emploi programme:p102 titre:t6 unite:euro
+p036-t263	13	4	0		action:p102-03 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:travail-et-emploi programme:p102 titre:t5 unite:euro
+p036-t263	13	5	0		action:p102-03 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:travail-et-emploi programme:p102 titre:t7 unite:euro
+p036-t263	13	6	576856852		action:p102-03 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:travail-et-emploi programme:p102 unite:euro
+p036-t263	14	2	0		action:p102-03 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:travail-et-emploi programme:p102 titre:t3 unite:euro
+p036-t263	14	3	0		action:p102-03 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:travail-et-emploi programme:p102 titre:t6 unite:euro
+p036-t263	14	4	0		action:p102-03 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:travail-et-emploi programme:p102 titre:t5 unite:euro
+p036-t263	14	5	0		action:p102-03 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:travail-et-emploi programme:p102 titre:t7 unite:euro
+p036-t263	14	6	0		action:p102-03 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:travail-et-emploi programme:p102 unite:euro
+p036-t263	15	2	1259287771		budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:travail-et-emploi programme:p102 titre:t3 unite:euro
+p036-t263	15	3	6836082456		budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:travail-et-emploi programme:p102 titre:t6 unite:euro
+p036-t263	15	4	0		budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:travail-et-emploi programme:p102 titre:t5 unite:euro
+p036-t263	15	5	14000000		budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:travail-et-emploi programme:p102 titre:t7 unite:euro
+p036-t263	15	6	8109370227		budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:travail-et-emploi programme:p102 unite:euro
+p036-t263	16	2	1400067771		budget:budget-general etape:plf exercice:2023 grandeur:ae mission:travail-et-emploi programme:p102 titre:t3 unite:euro
+p036-t263	16	3	6211287877		budget:budget-general etape:plf exercice:2023 grandeur:ae mission:travail-et-emploi programme:p102 titre:t6 unite:euro
+p036-t263	16	4	19051322		budget:budget-general etape:plf exercice:2023 grandeur:ae mission:travail-et-emploi programme:p102 titre:t5 unite:euro
+p036-t263	16	5	0		budget:budget-general etape:plf exercice:2023 grandeur:ae mission:travail-et-emploi programme:p102 titre:t7 unite:euro
+p036-t263	16	6	7630406970		budget:budget-general etape:plf exercice:2023 grandeur:ae mission:travail-et-emploi programme:p102 unite:euro
+p036-t535	0	2	1064446848		action:p102-01 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:travail-et-emploi programme:p102 titre:t3 unite:euro
+p036-t535	0	3	2344812312		action:p102-01 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:travail-et-emploi programme:p102 titre:t6 unite:euro
+p036-t535	0	4	0		action:p102-01 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:travail-et-emploi programme:p102 titre:t5 unite:euro
+p036-t535	0	5	0		action:p102-01 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:travail-et-emploi programme:p102 titre:t7 unite:euro
+p036-t535	0	6	3409259160		action:p102-01 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:travail-et-emploi programme:p102 unite:euro
+p036-t535	1	2	1250446848		action:p102-01 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:travail-et-emploi programme:p102 titre:t3 unite:euro
+p036-t535	1	3	1847822200		action:p102-01 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:travail-et-emploi programme:p102 titre:t6 unite:euro
+p036-t535	1	4	0		action:p102-01 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:travail-et-emploi programme:p102 titre:t5 unite:euro
+p036-t535	1	5	0		action:p102-01 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:travail-et-emploi programme:p102 titre:t7 unite:euro
+p036-t535	1	6	3098269048		action:p102-01 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:travail-et-emploi programme:p102 unite:euro
+p036-t535	2	2	0		action:p102-01 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:travail-et-emploi programme:p102 sous-action:p102-01-01 titre:t3 unite:euro
+p036-t535	2	3	2339812312		action:p102-01 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:travail-et-emploi programme:p102 sous-action:p102-01-01 titre:t6 unite:euro
+p036-t535	2	4	0		action:p102-01 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:travail-et-emploi programme:p102 sous-action:p102-01-01 titre:t5 unite:euro
+p036-t535	2	5	0		action:p102-01 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:travail-et-emploi programme:p102 sous-action:p102-01-01 titre:t7 unite:euro
+p036-t535	2	6	2339812312		action:p102-01 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:travail-et-emploi programme:p102 sous-action:p102-01-01 unite:euro
+p036-t535	3	2	0		action:p102-01 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:travail-et-emploi programme:p102 sous-action:p102-01-01 titre:t3 unite:euro
+p036-t535	3	3	1847822200		action:p102-01 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:travail-et-emploi programme:p102 sous-action:p102-01-01 titre:t6 unite:euro
+p036-t535	3	4	0		action:p102-01 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:travail-et-emploi programme:p102 sous-action:p102-01-01 titre:t5 unite:euro
+p036-t535	3	5	0		action:p102-01 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:travail-et-emploi programme:p102 sous-action:p102-01-01 titre:t7 unite:euro
+p036-t535	3	6	1847822200		action:p102-01 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:travail-et-emploi programme:p102 sous-action:p102-01-01 unite:euro
+p036-t535	4	2	1064446848		action:p102-01 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:travail-et-emploi programme:p102 sous-action:p102-01-02 titre:t3 unite:euro
+p036-t535	4	3	5000000		action:p102-01 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:travail-et-emploi programme:p102 sous-action:p102-01-02 titre:t6 unite:euro
+p036-t535	4	4	0		action:p102-01 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:travail-et-emploi programme:p102 sous-action:p102-01-02 titre:t5 unite:euro
+p036-t535	4	5	0		action:p102-01 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:travail-et-emploi programme:p102 sous-action:p102-01-02 titre:t7 unite:euro
+p036-t535	4	6	1069446848		action:p102-01 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:travail-et-emploi programme:p102 sous-action:p102-01-02 unite:euro
+p036-t535	5	2	1250446848		action:p102-01 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:travail-et-emploi programme:p102 sous-action:p102-01-02 titre:t3 unite:euro
+p036-t535	5	3	0		action:p102-01 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:travail-et-emploi programme:p102 sous-action:p102-01-02 titre:t6 unite:euro
+p036-t535	5	4	0		action:p102-01 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:travail-et-emploi programme:p102 sous-action:p102-01-02 titre:t5 unite:euro
+p036-t535	5	5	0		action:p102-01 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:travail-et-emploi programme:p102 sous-action:p102-01-02 titre:t7 unite:euro
+p036-t535	5	6	1250446848		action:p102-01 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:travail-et-emploi programme:p102 sous-action:p102-01-02 unite:euro
+p036-t535	6	2	194840923		action:p102-02 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:travail-et-emploi programme:p102 titre:t3 unite:euro
+p036-t535	6	3	3512481067		action:p102-02 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:travail-et-emploi programme:p102 titre:t6 unite:euro
+p036-t535	6	4	0		action:p102-02 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:travail-et-emploi programme:p102 titre:t5 unite:euro
+p036-t535	6	5	14000000		action:p102-02 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:travail-et-emploi programme:p102 titre:t7 unite:euro
+p036-t535	6	6	3721321990		action:p102-02 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:travail-et-emploi programme:p102 unite:euro
+p036-t535	7	2	149620923		action:p102-02 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:travail-et-emploi programme:p102 titre:t3 unite:euro
+p036-t535	7	3	4135364303		action:p102-02 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:travail-et-emploi programme:p102 titre:t6 unite:euro
+p036-t535	7	4	19051322		action:p102-02 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:travail-et-emploi programme:p102 titre:t5 unite:euro
+p036-t535	7	5	0		action:p102-02 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:travail-et-emploi programme:p102 titre:t7 unite:euro
+p036-t535	7	6	4304036548		action:p102-02 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:travail-et-emploi programme:p102 unite:euro
+p036-t535	9	2	59300000		action:p102-02 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:travail-et-emploi programme:p102 sous-action:p102-02-01 titre:t3 unite:euro
+p036-t535	9	3	498347875		action:p102-02 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:travail-et-emploi programme:p102 sous-action:p102-02-01 titre:t6 unite:euro
+p036-t535	9	4	0		action:p102-02 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:travail-et-emploi programme:p102 sous-action:p102-02-01 titre:t5 unite:euro
+p036-t535	9	5	14000000		action:p102-02 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:travail-et-emploi programme:p102 sous-action:p102-02-01 titre:t7 unite:euro
+p036-t535	9	6	571647875		action:p102-02 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:travail-et-emploi programme:p102 sous-action:p102-02-01 unite:euro
+p036-t535	10	2	63000000		action:p102-02 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:travail-et-emploi programme:p102 sous-action:p102-02-01 titre:t3 unite:euro
+p036-t535	10	3	447741384		action:p102-02 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:travail-et-emploi programme:p102 sous-action:p102-02-01 titre:t6 unite:euro
+p036-t535	10	4	17000000		action:p102-02 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:travail-et-emploi programme:p102 sous-action:p102-02-01 titre:t5 unite:euro
+p036-t535	10	5	0		action:p102-02 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:travail-et-emploi programme:p102 sous-action:p102-02-01 titre:t7 unite:euro
+p036-t535	10	6	527741384		action:p102-02 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:travail-et-emploi programme:p102 sous-action:p102-02-01 unite:euro
+p036-t535	11	2	135540923		action:p102-02 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:travail-et-emploi programme:p102 sous-action:p102-02-02 titre:t3 unite:euro
+p036-t535	11	3	3014133192		action:p102-02 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:travail-et-emploi programme:p102 sous-action:p102-02-02 titre:t6 unite:euro
+p036-t535	11	4	0		action:p102-02 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:travail-et-emploi programme:p102 sous-action:p102-02-02 titre:t5 unite:euro
+p036-t535	11	5	0		action:p102-02 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:travail-et-emploi programme:p102 sous-action:p102-02-02 titre:t7 unite:euro
+p036-t535	11	6	3149674115		action:p102-02 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:travail-et-emploi programme:p102 sous-action:p102-02-02 unite:euro
+p036-t535	12	2	86620923		action:p102-02 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:travail-et-emploi programme:p102 sous-action:p102-02-02 titre:t3 unite:euro
+p036-t535	12	3	3687622919		action:p102-02 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:travail-et-emploi programme:p102 sous-action:p102-02-02 titre:t6 unite:euro
+p036-t535	12	4	2051322		action:p102-02 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:travail-et-emploi programme:p102 sous-action:p102-02-02 titre:t5 unite:euro
+p036-t535	12	5	0		action:p102-02 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:travail-et-emploi programme:p102 sous-action:p102-02-02 titre:t7 unite:euro
+p036-t535	12	6	3776295164		action:p102-02 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:travail-et-emploi programme:p102 sous-action:p102-02-02 unite:euro
+p036-t535	13	2	0		action:p102-03 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:travail-et-emploi programme:p102 titre:t3 unite:euro
+p036-t535	13	3	679069261		action:p102-03 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:travail-et-emploi programme:p102 titre:t6 unite:euro
+p036-t535	13	4	0		action:p102-03 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:travail-et-emploi programme:p102 titre:t5 unite:euro
+p036-t535	13	5	0		action:p102-03 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:travail-et-emploi programme:p102 titre:t7 unite:euro
+p036-t535	13	6	679069261		action:p102-03 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:travail-et-emploi programme:p102 unite:euro
+p036-t535	14	2	0		action:p102-03 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:travail-et-emploi programme:p102 titre:t3 unite:euro
+p036-t535	14	3	21032591		action:p102-03 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:travail-et-emploi programme:p102 titre:t6 unite:euro
+p036-t535	14	4	9738000		action:p102-03 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:travail-et-emploi programme:p102 titre:t5 unite:euro
+p036-t535	14	5	0		action:p102-03 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:travail-et-emploi programme:p102 titre:t7 unite:euro
+p036-t535	14	6	30770591		action:p102-03 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:travail-et-emploi programme:p102 unite:euro
+p036-t535	15	2	1259287771		budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:travail-et-emploi programme:p102 titre:t3 unite:euro
+p036-t535	15	3	6536362640		budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:travail-et-emploi programme:p102 titre:t6 unite:euro
+p036-t535	15	4	0		budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:travail-et-emploi programme:p102 titre:t5 unite:euro
+p036-t535	15	5	14000000		budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:travail-et-emploi programme:p102 titre:t7 unite:euro
+p036-t535	15	6	7809650411		budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:travail-et-emploi programme:p102 unite:euro
+p036-t535	16	2	1400067771		budget:budget-general etape:plf exercice:2023 grandeur:cp mission:travail-et-emploi programme:p102 titre:t3 unite:euro
+p036-t535	16	3	6004219094		budget:budget-general etape:plf exercice:2023 grandeur:cp mission:travail-et-emploi programme:p102 titre:t6 unite:euro
+p036-t535	16	4	28789322		budget:budget-general etape:plf exercice:2023 grandeur:cp mission:travail-et-emploi programme:p102 titre:t5 unite:euro
+p036-t535	16	5	0		budget:budget-general etape:plf exercice:2023 grandeur:cp mission:travail-et-emploi programme:p102 titre:t7 unite:euro
+p036-t535	16	6	7433076187		budget:budget-general etape:plf exercice:2023 grandeur:cp mission:travail-et-emploi programme:p102 unite:euro
+p040-t258	0	1	0		action:p102-01 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:travail-et-emploi programme:p102 titre:t2 unite:euro
+p040-t258	0	2	3098269048		action:p102-01 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:travail-et-emploi programme:p102 titre:hors-t2 unite:euro
+p040-t258	0	3	3098269048		action:p102-01 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:travail-et-emploi programme:p102 unite:euro
+p040-t258	0	4	0		action:p102-01 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:travail-et-emploi programme:p102 titre:t2 unite:euro
+p040-t258	0	5	3098269048		action:p102-01 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:travail-et-emploi programme:p102 titre:hors-t2 unite:euro
+p040-t258	0	6	3098269048		action:p102-01 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:travail-et-emploi programme:p102 unite:euro
+p040-t258	1	1	0		action:p102-01 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:travail-et-emploi programme:p102 sous-action:p102-01-01 titre:t2 unite:euro
+p040-t258	1	2	1847822200		action:p102-01 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:travail-et-emploi programme:p102 sous-action:p102-01-01 titre:hors-t2 unite:euro
+p040-t258	1	3	1847822200		action:p102-01 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:travail-et-emploi programme:p102 sous-action:p102-01-01 unite:euro
+p040-t258	1	4	0		action:p102-01 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:travail-et-emploi programme:p102 sous-action:p102-01-01 titre:t2 unite:euro
+p040-t258	1	5	1847822200		action:p102-01 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:travail-et-emploi programme:p102 sous-action:p102-01-01 titre:hors-t2 unite:euro
+p040-t258	1	6	1847822200		action:p102-01 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:travail-et-emploi programme:p102 sous-action:p102-01-01 unite:euro
+p040-t258	2	1	0		action:p102-01 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:travail-et-emploi programme:p102 sous-action:p102-01-02 titre:t2 unite:euro
+p040-t258	2	2	1250446848		action:p102-01 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:travail-et-emploi programme:p102 sous-action:p102-01-02 titre:hors-t2 unite:euro
+p040-t258	2	3	1250446848		action:p102-01 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:travail-et-emploi programme:p102 sous-action:p102-01-02 unite:euro
+p040-t258	2	4	0		action:p102-01 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:travail-et-emploi programme:p102 sous-action:p102-01-02 titre:t2 unite:euro
+p040-t258	2	5	1250446848		action:p102-01 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:travail-et-emploi programme:p102 sous-action:p102-01-02 titre:hors-t2 unite:euro
+p040-t258	2	6	1250446848		action:p102-01 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:travail-et-emploi programme:p102 sous-action:p102-01-02 unite:euro
+p040-t258	3	1	0		action:p102-02 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:travail-et-emploi programme:p102 titre:t2 unite:euro
+p040-t258	3	2	4532137922		action:p102-02 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:travail-et-emploi programme:p102 titre:hors-t2 unite:euro
+p040-t258	3	3	4532137922		action:p102-02 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:travail-et-emploi programme:p102 unite:euro
+p040-t258	3	4	0		action:p102-02 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:travail-et-emploi programme:p102 titre:t2 unite:euro
+p040-t258	3	5	4304036548		action:p102-02 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:travail-et-emploi programme:p102 titre:hors-t2 unite:euro
+p040-t258	3	6	4304036548		action:p102-02 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:travail-et-emploi programme:p102 unite:euro
+p040-t258	4	1	0		action:p102-02 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:travail-et-emploi programme:p102 sous-action:p102-02-01 titre:t2 unite:euro
+p040-t258	4	2	766374414		action:p102-02 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:travail-et-emploi programme:p102 sous-action:p102-02-01 titre:hors-t2 unite:euro
+p040-t258	4	3	766374414		action:p102-02 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:travail-et-emploi programme:p102 sous-action:p102-02-01 unite:euro
+p040-t258	4	4	0		action:p102-02 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:travail-et-emploi programme:p102 sous-action:p102-02-01 titre:t2 unite:euro
+p040-t258	4	5	527741384		action:p102-02 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:travail-et-emploi programme:p102 sous-action:p102-02-01 titre:hors-t2 unite:euro
+p040-t258	4	6	527741384		action:p102-02 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:travail-et-emploi programme:p102 sous-action:p102-02-01 unite:euro
+p040-t258	5	1	0		action:p102-02 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:travail-et-emploi programme:p102 sous-action:p102-02-02 titre:t2 unite:euro
+p040-t258	5	2	3765763508		action:p102-02 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:travail-et-emploi programme:p102 sous-action:p102-02-02 titre:hors-t2 unite:euro
+p040-t258	5	3	3765763508		action:p102-02 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:travail-et-emploi programme:p102 sous-action:p102-02-02 unite:euro
+p040-t258	5	4	0		action:p102-02 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:travail-et-emploi programme:p102 sous-action:p102-02-02 titre:t2 unite:euro
+p040-t258	5	5	3776295164		action:p102-02 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:travail-et-emploi programme:p102 sous-action:p102-02-02 titre:hors-t2 unite:euro
+p040-t258	5	6	3776295164		action:p102-02 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:travail-et-emploi programme:p102 sous-action:p102-02-02 unite:euro
+p040-t258	6	1	0		action:p102-03 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:travail-et-emploi programme:p102 titre:t2 unite:euro
+p040-t258	6	2	0		action:p102-03 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:travail-et-emploi programme:p102 titre:hors-t2 unite:euro
+p040-t258	6	3	0		action:p102-03 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:travail-et-emploi programme:p102 unite:euro
+p040-t258	6	4	0		action:p102-03 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:travail-et-emploi programme:p102 titre:t2 unite:euro
+p040-t258	6	5	30770591		action:p102-03 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:travail-et-emploi programme:p102 titre:hors-t2 unite:euro
+p040-t258	6	6	30770591		action:p102-03 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:travail-et-emploi programme:p102 unite:euro
+p040-t258	7	1	0		action:p102-04 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:travail-et-emploi programme:p102 titre:t2 unite:euro
+p040-t258	7	2	0		action:p102-04 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:travail-et-emploi programme:p102 titre:hors-t2 unite:euro
+p040-t258	7	3	0		action:p102-04 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:travail-et-emploi programme:p102 unite:euro
+p040-t258	7	4	0		action:p102-04 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:travail-et-emploi programme:p102 titre:t2 unite:euro
+p040-t258	7	5	0		action:p102-04 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:travail-et-emploi programme:p102 titre:hors-t2 unite:euro
+p040-t258	7	6	0		action:p102-04 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:travail-et-emploi programme:p102 unite:euro
+p040-t258	8	1	0		budget:budget-general etape:plf exercice:2023 grandeur:ae mission:travail-et-emploi programme:p102 titre:t2 unite:euro
+p040-t258	8	2	7630406970		budget:budget-general etape:plf exercice:2023 grandeur:ae mission:travail-et-emploi programme:p102 titre:hors-t2 unite:euro
+p040-t258	8	3	7630406970		budget:budget-general etape:plf exercice:2023 grandeur:ae mission:travail-et-emploi programme:p102 unite:euro
+p040-t258	8	4	0		budget:budget-general etape:plf exercice:2023 grandeur:cp mission:travail-et-emploi programme:p102 titre:t2 unite:euro
+p040-t258	8	5	7433076187		budget:budget-general etape:plf exercice:2023 grandeur:cp mission:travail-et-emploi programme:p102 titre:hors-t2 unite:euro
+p040-t258	8	6	7433076187		budget:budget-general etape:plf exercice:2023 grandeur:cp mission:travail-et-emploi programme:p102 unite:euro
+p102-t263	0	2	0		action:p103-01 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:travail-et-emploi programme:p103 titre:t3 unite:euro
+p102-t263	0	3	613751657		action:p103-01 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:travail-et-emploi programme:p103 titre:t6 unite:euro
+p102-t263	0	4	613751657		action:p103-01 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:travail-et-emploi programme:p103 unite:euro
+p102-t263	1	2	0		action:p103-01 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:travail-et-emploi programme:p103 titre:t3 unite:euro
+p102-t263	1	3	1121627907		action:p103-01 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:travail-et-emploi programme:p103 titre:t6 unite:euro
+p102-t263	1	4	1121627907		action:p103-01 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:travail-et-emploi programme:p103 unite:euro
+p102-t263	2	2	0		action:p103-01 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:travail-et-emploi programme:p103 sous-action:p103-01-01 titre:t3 unite:euro
+p102-t263	2	3	590138134		action:p103-01 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:travail-et-emploi programme:p103 sous-action:p103-01-01 titre:t6 unite:euro
+p102-t263	2	4	590138134		action:p103-01 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:travail-et-emploi programme:p103 sous-action:p103-01-01 unite:euro
+p102-t263	3	2	0		action:p103-01 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:travail-et-emploi programme:p103 sous-action:p103-01-01 titre:t3 unite:euro
+p102-t263	3	3	707049533		action:p103-01 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:travail-et-emploi programme:p103 sous-action:p103-01-01 titre:t6 unite:euro
+p102-t263	3	4	707049533		action:p103-01 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:travail-et-emploi programme:p103 sous-action:p103-01-01 unite:euro
+p102-t263	4	2	0		action:p103-01 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:travail-et-emploi programme:p103 sous-action:p103-01-02 titre:t3 unite:euro
+p102-t263	4	3	23613523		action:p103-01 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:travail-et-emploi programme:p103 sous-action:p103-01-02 titre:t6 unite:euro
+p102-t263	4	4	23613523		action:p103-01 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:travail-et-emploi programme:p103 sous-action:p103-01-02 unite:euro
+p102-t263	5	2	0		action:p103-01 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:travail-et-emploi programme:p103 sous-action:p103-01-02 titre:t3 unite:euro
+p102-t263	5	3	414578374		action:p103-01 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:travail-et-emploi programme:p103 sous-action:p103-01-02 titre:t6 unite:euro
+p102-t263	5	4	414578374		action:p103-01 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:travail-et-emploi programme:p103 sous-action:p103-01-02 unite:euro
+p102-t263	6	2	113826125		action:p103-02 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:travail-et-emploi programme:p103 titre:t3 unite:euro
+p102-t263	6	3	2112770640		action:p103-02 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:travail-et-emploi programme:p103 titre:t6 unite:euro
+p102-t263	6	4	2226596765		action:p103-02 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:travail-et-emploi programme:p103 unite:euro
+p102-t263	7	2	1793826125		action:p103-02 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:travail-et-emploi programme:p103 titre:t3 unite:euro
+p102-t263	7	3	3754743146		action:p103-02 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:travail-et-emploi programme:p103 titre:t6 unite:euro
+p102-t263	7	4	5548569271		action:p103-02 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:travail-et-emploi programme:p103 unite:euro
+p102-t263	8	2	0		action:p103-02 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:travail-et-emploi programme:p103 sous-action:p103-02-03 titre:t3 unite:euro
+p102-t263	8	3	1000000		action:p103-02 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:travail-et-emploi programme:p103 sous-action:p103-02-03 titre:t6 unite:euro
+p102-t263	8	4	1000000		action:p103-02 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:travail-et-emploi programme:p103 sous-action:p103-02-03 unite:euro
+p102-t263	9	2	0		action:p103-02 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:travail-et-emploi programme:p103 sous-action:p103-02-03 titre:t3 unite:euro
+p102-t263	9	3	1000000		action:p103-02 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:travail-et-emploi programme:p103 sous-action:p103-02-03 titre:t6 unite:euro
+p102-t263	9	4	1000000		action:p103-02 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:travail-et-emploi programme:p103 sous-action:p103-02-03 unite:euro
+p102-t263	10	2	113826125		action:p103-02 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:travail-et-emploi programme:p103 sous-action:p103-02-04 titre:t3 unite:euro
+p102-t263	10	3	2111770640		action:p103-02 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:travail-et-emploi programme:p103 sous-action:p103-02-04 titre:t6 unite:euro
+p102-t263	10	4	2225596765		action:p103-02 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:travail-et-emploi programme:p103 sous-action:p103-02-04 unite:euro
+p102-t263	11	2	1793826125		action:p103-02 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:travail-et-emploi programme:p103 sous-action:p103-02-04 titre:t3 unite:euro
+p102-t263	11	3	3753743146		action:p103-02 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:travail-et-emploi programme:p103 sous-action:p103-02-04 titre:t6 unite:euro
+p102-t263	11	4	5547569271		action:p103-02 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:travail-et-emploi programme:p103 sous-action:p103-02-04 unite:euro
+p102-t263	12	2	0		action:p103-03 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:travail-et-emploi programme:p103 titre:t3 unite:euro
+p102-t263	12	3	3458057563		action:p103-03 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:travail-et-emploi programme:p103 titre:t6 unite:euro
+p102-t263	12	4	3458057563		action:p103-03 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:travail-et-emploi programme:p103 unite:euro
+p102-t263	13	2	4500000		action:p103-03 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:travail-et-emploi programme:p103 titre:t3 unite:euro
+p102-t263	13	3	3634134752		action:p103-03 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:travail-et-emploi programme:p103 titre:t6 unite:euro
+p102-t263	13	4	3638634752		action:p103-03 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:travail-et-emploi programme:p103 unite:euro
+p102-t263	14	2	0		action:p103-03 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:travail-et-emploi programme:p103 sous-action:p103-03-01 titre:t3 unite:euro
+p102-t263	14	3	2937132989		action:p103-03 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:travail-et-emploi programme:p103 sous-action:p103-03-01 titre:t6 unite:euro
+p102-t263	14	4	2937132989		action:p103-03 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:travail-et-emploi programme:p103 sous-action:p103-03-01 unite:euro
+p102-t263	15	2	0		action:p103-03 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:travail-et-emploi programme:p103 sous-action:p103-03-01 titre:t3 unite:euro
+p102-t263	15	3	3121261699		action:p103-03 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:travail-et-emploi programme:p103 sous-action:p103-03-01 titre:t6 unite:euro
+p102-t263	15	4	3121261699		action:p103-03 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:travail-et-emploi programme:p103 sous-action:p103-03-01 unite:euro
+p102-t263	16	2	0		action:p103-03 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:travail-et-emploi programme:p103 sous-action:p103-03-02 titre:t3 unite:euro
+p102-t263	16	3	520924574		action:p103-03 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:travail-et-emploi programme:p103 sous-action:p103-03-02 titre:t6 unite:euro
+p102-t263	16	4	520924574		action:p103-03 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:travail-et-emploi programme:p103 sous-action:p103-03-02 unite:euro
+p102-t263	17	2	4500000		action:p103-03 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:travail-et-emploi programme:p103 sous-action:p103-03-02 titre:t3 unite:euro
+p102-t263	17	3	512873053		action:p103-03 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:travail-et-emploi programme:p103 sous-action:p103-03-02 titre:t6 unite:euro
+p102-t263	17	4	517373053		action:p103-03 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:travail-et-emploi programme:p103 sous-action:p103-03-02 unite:euro
+p102-t263	18	2	0		action:p103-04 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:travail-et-emploi programme:p103 titre:t3 unite:euro
+p102-t263	18	3	666252214		action:p103-04 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:travail-et-emploi programme:p103 titre:t6 unite:euro
+p102-t263	18	4	666252214		action:p103-04 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:travail-et-emploi programme:p103 unite:euro
+p102-t263	19	2	0		action:p103-04 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:travail-et-emploi programme:p103 titre:t3 unite:euro
+p102-t263	19	3	1589360000		action:p103-04 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:travail-et-emploi programme:p103 titre:t6 unite:euro
+p102-t263	19	4	1589360000		action:p103-04 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:travail-et-emploi programme:p103 unite:euro
+p102-t263	20	2	113826125		budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:travail-et-emploi programme:p103 titre:t3 unite:euro
+p102-t263	20	3	6850832074		budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:travail-et-emploi programme:p103 titre:t6 unite:euro
+p102-t263	20	4	6964658199		budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:travail-et-emploi programme:p103 unite:euro
+p102-t263	21	2	1798326125		budget:budget-general etape:plf exercice:2023 grandeur:ae mission:travail-et-emploi programme:p103 titre:t3 unite:euro
+p102-t263	21	3	10099865805		budget:budget-general etape:plf exercice:2023 grandeur:ae mission:travail-et-emploi programme:p103 titre:t6 unite:euro
+p102-t263	21	4	11898191930		budget:budget-general etape:plf exercice:2023 grandeur:ae mission:travail-et-emploi programme:p103 unite:euro
+p102-t592	0	2	0		action:p103-01 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:travail-et-emploi programme:p103 titre:t3 unite:euro
+p102-t592	0	3	624136511		action:p103-01 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:travail-et-emploi programme:p103 titre:t6 unite:euro
+p102-t592	0	4	624136511		action:p103-01 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:travail-et-emploi programme:p103 unite:euro
+p102-t592	1	2	0		action:p103-01 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:travail-et-emploi programme:p103 titre:t3 unite:euro
+p102-t592	1	3	956545179		action:p103-01 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:travail-et-emploi programme:p103 titre:t6 unite:euro
+p102-t592	1	4	956545179		action:p103-01 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:travail-et-emploi programme:p103 unite:euro
+p102-t592	2	2	0		action:p103-01 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:travail-et-emploi programme:p103 sous-action:p103-01-01 titre:t3 unite:euro
+p102-t592	2	3	390522988		action:p103-01 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:travail-et-emploi programme:p103 sous-action:p103-01-01 titre:t6 unite:euro
+p102-t592	2	4	390522988		action:p103-01 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:travail-et-emploi programme:p103 sous-action:p103-01-01 unite:euro
+p102-t592	3	2	0		action:p103-01 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:travail-et-emploi programme:p103 sous-action:p103-01-01 titre:t3 unite:euro
+p102-t592	3	3	537966805		action:p103-01 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:travail-et-emploi programme:p103 sous-action:p103-01-01 titre:t6 unite:euro
+p102-t592	3	4	537966805		action:p103-01 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:travail-et-emploi programme:p103 sous-action:p103-01-01 unite:euro
+p102-t592	4	2	0		action:p103-01 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:travail-et-emploi programme:p103 sous-action:p103-01-02 titre:t3 unite:euro
+p102-t592	4	3	233613523		action:p103-01 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:travail-et-emploi programme:p103 sous-action:p103-01-02 titre:t6 unite:euro
+p102-t592	4	4	233613523		action:p103-01 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:travail-et-emploi programme:p103 sous-action:p103-01-02 unite:euro
+p102-t592	5	2	0		action:p103-01 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:travail-et-emploi programme:p103 sous-action:p103-01-02 titre:t3 unite:euro
+p102-t592	5	3	418578374		action:p103-01 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:travail-et-emploi programme:p103 sous-action:p103-01-02 titre:t6 unite:euro
+p102-t592	5	4	418578374		action:p103-01 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:travail-et-emploi programme:p103 sous-action:p103-01-02 unite:euro
+p102-t592	6	2	113826125		action:p103-02 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:travail-et-emploi programme:p103 titre:t3 unite:euro
+p102-t592	6	3	1476523527		action:p103-02 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:travail-et-emploi programme:p103 titre:t6 unite:euro
+p102-t592	6	4	1590349652		action:p103-02 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:travail-et-emploi programme:p103 unite:euro
+p102-t592	7	2	1793826125		action:p103-02 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:travail-et-emploi programme:p103 titre:t3 unite:euro
+p102-t592	7	3	4952300494		action:p103-02 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:travail-et-emploi programme:p103 titre:t6 unite:euro
+p102-t592	7	4	6746126619		action:p103-02 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:travail-et-emploi programme:p103 unite:euro
+p102-t592	8	2	0		action:p103-02 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:travail-et-emploi programme:p103 sous-action:p103-02-03 titre:t3 unite:euro
+p102-t592	8	3	1000000		action:p103-02 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:travail-et-emploi programme:p103 sous-action:p103-02-03 titre:t6 unite:euro
+p102-t592	8	4	1000000		action:p103-02 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:travail-et-emploi programme:p103 sous-action:p103-02-03 unite:euro
+p102-t592	9	2	0		action:p103-02 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:travail-et-emploi programme:p103 sous-action:p103-02-03 titre:t3 unite:euro
+p102-t592	9	3	1000000		action:p103-02 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:travail-et-emploi programme:p103 sous-action:p103-02-03 titre:t6 unite:euro
+p102-t592	9	4	1000000		action:p103-02 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:travail-et-emploi programme:p103 sous-action:p103-02-03 unite:euro
+p102-t592	10	2	113826125		action:p103-02 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:travail-et-emploi programme:p103 sous-action:p103-02-04 titre:t3 unite:euro
+p102-t592	10	3	1475523527		action:p103-02 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:travail-et-emploi programme:p103 sous-action:p103-02-04 titre:t6 unite:euro
+p102-t592	10	4	1589349652		action:p103-02 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:travail-et-emploi programme:p103 sous-action:p103-02-04 unite:euro
+p102-t592	11	2	1793826125		action:p103-02 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:travail-et-emploi programme:p103 sous-action:p103-02-04 titre:t3 unite:euro
+p102-t592	11	3	4951300494		action:p103-02 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:travail-et-emploi programme:p103 sous-action:p103-02-04 titre:t6 unite:euro
+p102-t592	11	4	6745126619		action:p103-02 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:travail-et-emploi programme:p103 sous-action:p103-02-04 unite:euro
+p102-t592	12	2	0		action:p103-03 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:travail-et-emploi programme:p103 titre:t3 unite:euro
+p102-t592	12	3	3462629170		action:p103-03 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:travail-et-emploi programme:p103 titre:t6 unite:euro
+p102-t592	12	4	3462629170		action:p103-03 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:travail-et-emploi programme:p103 unite:euro
+p102-t592	13	2	4500000		action:p103-03 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:travail-et-emploi programme:p103 titre:t3 unite:euro
+p102-t592	13	3	3637539252		action:p103-03 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:travail-et-emploi programme:p103 titre:t6 unite:euro
+p102-t592	13	4	3642039252		action:p103-03 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:travail-et-emploi programme:p103 unite:euro
+p102-t592	14	2	0		action:p103-03 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:travail-et-emploi programme:p103 sous-action:p103-03-01 titre:t3 unite:euro
+p102-t592	14	3	2937132989		action:p103-03 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:travail-et-emploi programme:p103 sous-action:p103-03-01 titre:t6 unite:euro
+p102-t592	14	4	2937132989		action:p103-03 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:travail-et-emploi programme:p103 sous-action:p103-03-01 unite:euro
+p102-t592	15	2	0		action:p103-03 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:travail-et-emploi programme:p103 sous-action:p103-03-01 titre:t3 unite:euro
+p102-t592	15	3	3121261699		action:p103-03 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:travail-et-emploi programme:p103 sous-action:p103-03-01 titre:t6 unite:euro
+p102-t592	15	4	3121261699		action:p103-03 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:travail-et-emploi programme:p103 sous-action:p103-03-01 unite:euro
+p102-t592	16	2	0		action:p103-03 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:travail-et-emploi programme:p103 sous-action:p103-03-02 titre:t3 unite:euro
+p102-t592	16	3	525496181		action:p103-03 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:travail-et-emploi programme:p103 sous-action:p103-03-02 titre:t6 unite:euro
+p102-t592	16	4	525496181		action:p103-03 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:travail-et-emploi programme:p103 sous-action:p103-03-02 unite:euro
+p102-t592	17	2	4500000		action:p103-03 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:travail-et-emploi programme:p103 sous-action:p103-03-02 titre:t3 unite:euro
+p102-t592	17	3	516277553		action:p103-03 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:travail-et-emploi programme:p103 sous-action:p103-03-02 titre:t6 unite:euro
+p102-t592	17	4	520777553		action:p103-03 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:travail-et-emploi programme:p103 sous-action:p103-03-02 unite:euro
+p102-t592	18	2	0		action:p103-04 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:travail-et-emploi programme:p103 titre:t3 unite:euro
+p102-t592	18	3	407809423		action:p103-04 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:travail-et-emploi programme:p103 titre:t6 unite:euro
+p102-t592	18	4	407809423		action:p103-04 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:travail-et-emploi programme:p103 unite:euro
+p102-t592	19	2	0		action:p103-04 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:travail-et-emploi programme:p103 titre:t3 unite:euro
+p102-t592	19	3	1307649223		action:p103-04 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:travail-et-emploi programme:p103 titre:t6 unite:euro
+p102-t592	19	4	1307649223		action:p103-04 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:travail-et-emploi programme:p103 unite:euro
+p102-t592	20	2	113826125		budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:travail-et-emploi programme:p103 titre:t3 unite:euro
+p102-t592	20	3	5971098631		budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:travail-et-emploi programme:p103 titre:t6 unite:euro
+p102-t592	20	4	6084924756		budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:travail-et-emploi programme:p103 unite:euro
+p102-t592	21	2	1798326125		budget:budget-general etape:plf exercice:2023 grandeur:cp mission:travail-et-emploi programme:p103 titre:t3 unite:euro
+p102-t592	21	3	10854034148		budget:budget-general etape:plf exercice:2023 grandeur:cp mission:travail-et-emploi programme:p103 titre:t6 unite:euro
+p102-t592	21	4	12652360273		budget:budget-general etape:plf exercice:2023 grandeur:cp mission:travail-et-emploi programme:p103 unite:euro
+p107-t258	0	1	0		action:p103-01 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:travail-et-emploi programme:p103 titre:t2 unite:euro
+p107-t258	0	2	1121627907		action:p103-01 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:travail-et-emploi programme:p103 titre:hors-t2 unite:euro
+p107-t258	0	3	1121627907		action:p103-01 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:travail-et-emploi programme:p103 unite:euro
+p107-t258	0	4	0		action:p103-01 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:travail-et-emploi programme:p103 titre:t2 unite:euro
+p107-t258	0	5	956545179		action:p103-01 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:travail-et-emploi programme:p103 titre:hors-t2 unite:euro
+p107-t258	0	6	956545179		action:p103-01 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:travail-et-emploi programme:p103 unite:euro
+p107-t258	1	1	0		action:p103-01 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:travail-et-emploi programme:p103 sous-action:p103-01-01 titre:t2 unite:euro
+p107-t258	1	2	707049533		action:p103-01 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:travail-et-emploi programme:p103 sous-action:p103-01-01 titre:hors-t2 unite:euro
+p107-t258	1	3	707049533		action:p103-01 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:travail-et-emploi programme:p103 sous-action:p103-01-01 unite:euro
+p107-t258	1	4	0		action:p103-01 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:travail-et-emploi programme:p103 sous-action:p103-01-01 titre:t2 unite:euro
+p107-t258	1	5	537966805		action:p103-01 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:travail-et-emploi programme:p103 sous-action:p103-01-01 titre:hors-t2 unite:euro
+p107-t258	1	6	537966805		action:p103-01 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:travail-et-emploi programme:p103 sous-action:p103-01-01 unite:euro
+p107-t258	2	1	0		action:p103-01 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:travail-et-emploi programme:p103 sous-action:p103-01-02 titre:t2 unite:euro
+p107-t258	2	2	414578374		action:p103-01 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:travail-et-emploi programme:p103 sous-action:p103-01-02 titre:hors-t2 unite:euro
+p107-t258	2	3	414578374		action:p103-01 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:travail-et-emploi programme:p103 sous-action:p103-01-02 unite:euro
+p107-t258	2	4	0		action:p103-01 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:travail-et-emploi programme:p103 sous-action:p103-01-02 titre:t2 unite:euro
+p107-t258	2	5	418578374		action:p103-01 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:travail-et-emploi programme:p103 sous-action:p103-01-02 titre:hors-t2 unite:euro
+p107-t258	2	6	418578374		action:p103-01 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:travail-et-emploi programme:p103 sous-action:p103-01-02 unite:euro
+p107-t258	3	1	0		action:p103-02 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:travail-et-emploi programme:p103 titre:t2 unite:euro
+p107-t258	3	2	5548569271		action:p103-02 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:travail-et-emploi programme:p103 titre:hors-t2 unite:euro
+p107-t258	3	3	5548569271		action:p103-02 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:travail-et-emploi programme:p103 unite:euro
+p107-t258	3	4	0		action:p103-02 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:travail-et-emploi programme:p103 titre:t2 unite:euro
+p107-t258	3	5	6746126619		action:p103-02 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:travail-et-emploi programme:p103 titre:hors-t2 unite:euro
+p107-t258	3	6	6746126619		action:p103-02 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:travail-et-emploi programme:p103 unite:euro
+p107-t258	4	1	0		action:p103-02 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:travail-et-emploi programme:p103 sous-action:p103-02-03 titre:t2 unite:euro
+p107-t258	4	2	1000000		action:p103-02 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:travail-et-emploi programme:p103 sous-action:p103-02-03 titre:hors-t2 unite:euro
+p107-t258	4	3	1000000		action:p103-02 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:travail-et-emploi programme:p103 sous-action:p103-02-03 unite:euro
+p107-t258	4	4	0		action:p103-02 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:travail-et-emploi programme:p103 sous-action:p103-02-03 titre:t2 unite:euro
+p107-t258	4	5	1000000		action:p103-02 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:travail-et-emploi programme:p103 sous-action:p103-02-03 titre:hors-t2 unite:euro
+p107-t258	4	6	1000000		action:p103-02 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:travail-et-emploi programme:p103 sous-action:p103-02-03 unite:euro
+p107-t258	5	1	0		action:p103-02 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:travail-et-emploi programme:p103 sous-action:p103-02-04 titre:t2 unite:euro
+p107-t258	5	2	5547569271		action:p103-02 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:travail-et-emploi programme:p103 sous-action:p103-02-04 titre:hors-t2 unite:euro
+p107-t258	5	3	5547569271		action:p103-02 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:travail-et-emploi programme:p103 sous-action:p103-02-04 unite:euro
+p107-t258	5	4	0		action:p103-02 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:travail-et-emploi programme:p103 sous-action:p103-02-04 titre:t2 unite:euro
+p107-t258	5	5	6745126619		action:p103-02 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:travail-et-emploi programme:p103 sous-action:p103-02-04 titre:hors-t2 unite:euro
+p107-t258	5	6	6745126619		action:p103-02 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:travail-et-emploi programme:p103 sous-action:p103-02-04 unite:euro
+p107-t258	6	1	0		action:p103-03 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:travail-et-emploi programme:p103 titre:t2 unite:euro
+p107-t258	6	2	3638634752		action:p103-03 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:travail-et-emploi programme:p103 titre:hors-t2 unite:euro
+p107-t258	6	3	3638634752		action:p103-03 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:travail-et-emploi programme:p103 unite:euro
+p107-t258	6	4	0		action:p103-03 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:travail-et-emploi programme:p103 titre:t2 unite:euro
+p107-t258	6	5	3642039252		action:p103-03 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:travail-et-emploi programme:p103 titre:hors-t2 unite:euro
+p107-t258	6	6	3642039252		action:p103-03 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:travail-et-emploi programme:p103 unite:euro
+p107-t258	7	1	0		action:p103-03 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:travail-et-emploi programme:p103 sous-action:p103-03-01 titre:t2 unite:euro
+p107-t258	7	2	3121261699		action:p103-03 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:travail-et-emploi programme:p103 sous-action:p103-03-01 titre:hors-t2 unite:euro
+p107-t258	7	3	3121261699		action:p103-03 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:travail-et-emploi programme:p103 sous-action:p103-03-01 unite:euro
+p107-t258	7	4	0		action:p103-03 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:travail-et-emploi programme:p103 sous-action:p103-03-01 titre:t2 unite:euro
+p107-t258	7	5	3121261699		action:p103-03 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:travail-et-emploi programme:p103 sous-action:p103-03-01 titre:hors-t2 unite:euro
+p107-t258	7	6	3121261699		action:p103-03 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:travail-et-emploi programme:p103 sous-action:p103-03-01 unite:euro
+p107-t258	8	1	0		action:p103-03 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:travail-et-emploi programme:p103 sous-action:p103-03-02 titre:t2 unite:euro
+p107-t258	8	2	517373053		action:p103-03 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:travail-et-emploi programme:p103 sous-action:p103-03-02 titre:hors-t2 unite:euro
+p107-t258	8	3	517373053		action:p103-03 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:travail-et-emploi programme:p103 sous-action:p103-03-02 unite:euro
+p107-t258	8	4	0		action:p103-03 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:travail-et-emploi programme:p103 sous-action:p103-03-02 titre:t2 unite:euro
+p107-t258	8	5	520777553		action:p103-03 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:travail-et-emploi programme:p103 sous-action:p103-03-02 titre:hors-t2 unite:euro
+p107-t258	8	6	520777553		action:p103-03 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:travail-et-emploi programme:p103 sous-action:p103-03-02 unite:euro
+p107-t258	9	1	0		action:p103-03 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:travail-et-emploi programme:p103 sous-action:p103-03-03 titre:t2 unite:euro
+p107-t258	9	2	0		action:p103-03 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:travail-et-emploi programme:p103 sous-action:p103-03-03 titre:hors-t2 unite:euro
+p107-t258	9	3	0		action:p103-03 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:travail-et-emploi programme:p103 sous-action:p103-03-03 unite:euro
+p107-t258	9	4	0		action:p103-03 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:travail-et-emploi programme:p103 sous-action:p103-03-03 titre:t2 unite:euro
+p107-t258	9	5	0		action:p103-03 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:travail-et-emploi programme:p103 sous-action:p103-03-03 titre:hors-t2 unite:euro
+p107-t258	9	6	0		action:p103-03 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:travail-et-emploi programme:p103 sous-action:p103-03-03 unite:euro
+p107-t258	10	1	0		action:p103-04 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:travail-et-emploi programme:p103 titre:t2 unite:euro
+p107-t258	10	2	1589360000		action:p103-04 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:travail-et-emploi programme:p103 titre:hors-t2 unite:euro
+p107-t258	10	3	1589360000		action:p103-04 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:travail-et-emploi programme:p103 unite:euro
+p107-t258	10	4	0		action:p103-04 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:travail-et-emploi programme:p103 titre:t2 unite:euro
+p107-t258	10	5	1307649223		action:p103-04 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:travail-et-emploi programme:p103 titre:hors-t2 unite:euro
+p107-t258	10	6	1307649223		action:p103-04 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:travail-et-emploi programme:p103 unite:euro
+p107-t258	11	1	0		action:p103-05 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:travail-et-emploi programme:p103 titre:t2 unite:euro
+p107-t258	11	2	0		action:p103-05 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:travail-et-emploi programme:p103 titre:hors-t2 unite:euro
+p107-t258	11	3	0		action:p103-05 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:travail-et-emploi programme:p103 unite:euro
+p107-t258	11	4	0		action:p103-05 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:travail-et-emploi programme:p103 titre:t2 unite:euro
+p107-t258	11	5	0		action:p103-05 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:travail-et-emploi programme:p103 titre:hors-t2 unite:euro
+p107-t258	11	6	0		action:p103-05 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:travail-et-emploi programme:p103 unite:euro
+p107-t258	12	1	0		budget:budget-general etape:plf exercice:2023 grandeur:ae mission:travail-et-emploi programme:p103 titre:t2 unite:euro
+p107-t258	12	2	11898191930		budget:budget-general etape:plf exercice:2023 grandeur:ae mission:travail-et-emploi programme:p103 titre:hors-t2 unite:euro
+p107-t258	12	3	11898191930		budget:budget-general etape:plf exercice:2023 grandeur:ae mission:travail-et-emploi programme:p103 unite:euro
+p107-t258	12	4	0		budget:budget-general etape:plf exercice:2023 grandeur:cp mission:travail-et-emploi programme:p103 titre:t2 unite:euro
+p107-t258	12	5	12652360273		budget:budget-general etape:plf exercice:2023 grandeur:cp mission:travail-et-emploi programme:p103 titre:hors-t2 unite:euro
+p107-t258	12	6	12652360273		budget:budget-general etape:plf exercice:2023 grandeur:cp mission:travail-et-emploi programme:p103 unite:euro
+p161-t263	0	2	17980000		action:p111-01 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:travail-et-emploi programme:p111 titre:t3 unite:euro
+p161-t263	0	3	6350000		action:p111-01 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:travail-et-emploi programme:p111 titre:t6 unite:euro
+p161-t263	0	4	24330000		action:p111-01 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:travail-et-emploi programme:p111 unite:euro
+p161-t263	1	2	17980000		action:p111-01 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:travail-et-emploi programme:p111 titre:t3 unite:euro
+p161-t263	1	3	5750000		action:p111-01 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:travail-et-emploi programme:p111 titre:t6 unite:euro
+p161-t263	1	4	23730000		action:p111-01 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:travail-et-emploi programme:p111 unite:euro
+p161-t263	2	2	726304		action:p111-02 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:travail-et-emploi programme:p111 titre:t3 unite:euro
+p161-t263	2	3	16055142		action:p111-02 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:travail-et-emploi programme:p111 titre:t6 unite:euro
+p161-t263	2	4	16781446		action:p111-02 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:travail-et-emploi programme:p111 unite:euro
+p161-t263	3	2	242101		action:p111-02 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:travail-et-emploi programme:p111 titre:t3 unite:euro
+p161-t263	3	3	18290142		action:p111-02 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:travail-et-emploi programme:p111 titre:t6 unite:euro
+p161-t263	3	4	18532243		action:p111-02 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:travail-et-emploi programme:p111 unite:euro
+p161-t263	4	2	2491547		action:p111-03 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:travail-et-emploi programme:p111 titre:t3 unite:euro
+p161-t263	4	3	2004050		action:p111-03 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:travail-et-emploi programme:p111 titre:t6 unite:euro
+p161-t263	4	4	4495597		action:p111-03 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:travail-et-emploi programme:p111 unite:euro
+p161-t263	5	2	5651547		action:p111-03 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:travail-et-emploi programme:p111 titre:t3 unite:euro
+p161-t263	5	3	2004050		action:p111-03 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:travail-et-emploi programme:p111 titre:t6 unite:euro
+p161-t263	5	4	7655597		action:p111-03 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:travail-et-emploi programme:p111 unite:euro
+p161-t263	6	2	5890000		action:p111-06 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:travail-et-emploi programme:p111 titre:t3 unite:euro
+p161-t263	6	3	5900000		action:p111-06 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:travail-et-emploi programme:p111 titre:t6 unite:euro
+p161-t263	6	4	11790000		action:p111-06 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:travail-et-emploi programme:p111 unite:euro
+p161-t263	7	2	8230000		action:p111-06 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:travail-et-emploi programme:p111 titre:t3 unite:euro
+p161-t263	7	3	15600000		action:p111-06 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:travail-et-emploi programme:p111 titre:t6 unite:euro
+p161-t263	7	4	23830000		action:p111-06 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:travail-et-emploi programme:p111 unite:euro
+p161-t263	8	2	27087851		budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:travail-et-emploi programme:p111 titre:t3 unite:euro
+p161-t263	8	3	30309192		budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:travail-et-emploi programme:p111 titre:t6 unite:euro
+p161-t263	8	4	57397043		budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:travail-et-emploi programme:p111 unite:euro
+p161-t263	9	2	32103648		budget:budget-general etape:plf exercice:2023 grandeur:ae mission:travail-et-emploi programme:p111 titre:t3 unite:euro
+p161-t263	9	3	41644192		budget:budget-general etape:plf exercice:2023 grandeur:ae mission:travail-et-emploi programme:p111 titre:t6 unite:euro
+p161-t263	9	4	73747840		budget:budget-general etape:plf exercice:2023 grandeur:ae mission:travail-et-emploi programme:p111 unite:euro
+p161-t462	0	2	17980000		action:p111-01 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:travail-et-emploi programme:p111 titre:t3 unite:euro
+p161-t462	0	3	6050000		action:p111-01 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:travail-et-emploi programme:p111 titre:t6 unite:euro
+p161-t462	0	4	24030000		action:p111-01 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:travail-et-emploi programme:p111 unite:euro
+p161-t462	1	2	17980000		action:p111-01 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:travail-et-emploi programme:p111 titre:t3 unite:euro
+p161-t462	1	3	6050000		action:p111-01 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:travail-et-emploi programme:p111 titre:t6 unite:euro
+p161-t462	1	4	24030000		action:p111-01 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:travail-et-emploi programme:p111 unite:euro
+p161-t462	2	2	726304		action:p111-02 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:travail-et-emploi programme:p111 titre:t3 unite:euro
+p161-t462	2	3	16055142		action:p111-02 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:travail-et-emploi programme:p111 titre:t6 unite:euro
+p161-t462	2	4	16781446		action:p111-02 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:travail-et-emploi programme:p111 unite:euro
+p161-t462	3	2	242101		action:p111-02 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:travail-et-emploi programme:p111 titre:t3 unite:euro
+p161-t462	3	3	18290142		action:p111-02 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:travail-et-emploi programme:p111 titre:t6 unite:euro
+p161-t462	3	4	18532243		action:p111-02 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:travail-et-emploi programme:p111 unite:euro
+p161-t462	4	2	3820000		action:p111-03 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:travail-et-emploi programme:p111 titre:t3 unite:euro
+p161-t462	4	3	36004050		action:p111-03 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:travail-et-emploi programme:p111 titre:t6 unite:euro
+p161-t462	4	4	39824050		action:p111-03 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:travail-et-emploi programme:p111 unite:euro
+p161-t462	5	2	7910000		action:p111-03 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:travail-et-emploi programme:p111 titre:t3 unite:euro
+p161-t462	5	3	36004050		action:p111-03 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:travail-et-emploi programme:p111 titre:t6 unite:euro
+p161-t462	5	4	43914050		action:p111-03 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:travail-et-emploi programme:p111 unite:euro
+p161-t462	6	2	5890000		action:p111-06 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:travail-et-emploi programme:p111 titre:t3 unite:euro
+p161-t462	6	3	5900000		action:p111-06 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:travail-et-emploi programme:p111 titre:t6 unite:euro
+p161-t462	6	4	11790000		action:p111-06 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:travail-et-emploi programme:p111 unite:euro
+p161-t462	7	2	8230000		action:p111-06 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:travail-et-emploi programme:p111 titre:t3 unite:euro
+p161-t462	7	3	15750000		action:p111-06 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:travail-et-emploi programme:p111 titre:t6 unite:euro
+p161-t462	7	4	23980000		action:p111-06 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:travail-et-emploi programme:p111 unite:euro
+p161-t462	8	2	28416304		budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:travail-et-emploi programme:p111 titre:t3 unite:euro
+p161-t462	8	3	64009192		budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:travail-et-emploi programme:p111 titre:t6 unite:euro
+p161-t462	8	4	92425496		budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:travail-et-emploi programme:p111 unite:euro
+p161-t462	9	2	34362101		budget:budget-general etape:plf exercice:2023 grandeur:cp mission:travail-et-emploi programme:p111 titre:t3 unite:euro
+p161-t462	9	3	76094192		budget:budget-general etape:plf exercice:2023 grandeur:cp mission:travail-et-emploi programme:p111 titre:t6 unite:euro
+p161-t462	9	4	110456293		budget:budget-general etape:plf exercice:2023 grandeur:cp mission:travail-et-emploi programme:p111 unite:euro
+p165-t258	0	1	0		action:p111-01 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:travail-et-emploi programme:p111 titre:t2 unite:euro
+p165-t258	0	2	23730000		action:p111-01 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:travail-et-emploi programme:p111 titre:hors-t2 unite:euro
+p165-t258	0	3	23730000		action:p111-01 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:travail-et-emploi programme:p111 unite:euro
+p165-t258	0	4	0		action:p111-01 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:travail-et-emploi programme:p111 titre:t2 unite:euro
+p165-t258	0	5	24030000		action:p111-01 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:travail-et-emploi programme:p111 titre:hors-t2 unite:euro
+p165-t258	0	6	24030000		action:p111-01 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:travail-et-emploi programme:p111 unite:euro
+p165-t258	1	1	0		action:p111-02 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:travail-et-emploi programme:p111 titre:t2 unite:euro
+p165-t258	1	2	18532243		action:p111-02 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:travail-et-emploi programme:p111 titre:hors-t2 unite:euro
+p165-t258	1	3	18532243		action:p111-02 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:travail-et-emploi programme:p111 unite:euro
+p165-t258	1	4	0		action:p111-02 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:travail-et-emploi programme:p111 titre:t2 unite:euro
+p165-t258	1	5	18532243		action:p111-02 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:travail-et-emploi programme:p111 titre:hors-t2 unite:euro
+p165-t258	1	6	18532243		action:p111-02 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:travail-et-emploi programme:p111 unite:euro
+p165-t258	2	1	0		action:p111-03 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:travail-et-emploi programme:p111 titre:t2 unite:euro
+p165-t258	2	2	7655597		action:p111-03 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:travail-et-emploi programme:p111 titre:hors-t2 unite:euro
+p165-t258	2	3	7655597		action:p111-03 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:travail-et-emploi programme:p111 unite:euro
+p165-t258	2	4	0		action:p111-03 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:travail-et-emploi programme:p111 titre:t2 unite:euro
+p165-t258	2	5	43914050		action:p111-03 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:travail-et-emploi programme:p111 titre:hors-t2 unite:euro
+p165-t258	2	6	43914050		action:p111-03 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:travail-et-emploi programme:p111 unite:euro
+p165-t258	3	1	0		action:p111-04 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:travail-et-emploi programme:p111 titre:t2 unite:euro
+p165-t258	3	2	0		action:p111-04 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:travail-et-emploi programme:p111 titre:hors-t2 unite:euro
+p165-t258	3	3	0		action:p111-04 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:travail-et-emploi programme:p111 unite:euro
+p165-t258	3	4	0		action:p111-04 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:travail-et-emploi programme:p111 titre:t2 unite:euro
+p165-t258	3	5	0		action:p111-04 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:travail-et-emploi programme:p111 titre:hors-t2 unite:euro
+p165-t258	3	6	0		action:p111-04 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:travail-et-emploi programme:p111 unite:euro
+p165-t258	4	1	0		action:p111-06 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:travail-et-emploi programme:p111 titre:t2 unite:euro
+p165-t258	4	2	23830000		action:p111-06 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:travail-et-emploi programme:p111 titre:hors-t2 unite:euro
+p165-t258	4	3	23830000		action:p111-06 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:travail-et-emploi programme:p111 unite:euro
+p165-t258	4	4	0		action:p111-06 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:travail-et-emploi programme:p111 titre:t2 unite:euro
+p165-t258	4	5	23980000		action:p111-06 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:travail-et-emploi programme:p111 titre:hors-t2 unite:euro
+p165-t258	4	6	23980000		action:p111-06 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:travail-et-emploi programme:p111 unite:euro
+p165-t258	5	1	0		budget:budget-general etape:plf exercice:2023 grandeur:ae mission:travail-et-emploi programme:p111 titre:t2 unite:euro
+p165-t258	5	2	73747840		budget:budget-general etape:plf exercice:2023 grandeur:ae mission:travail-et-emploi programme:p111 titre:hors-t2 unite:euro
+p165-t258	5	3	73747840		budget:budget-general etape:plf exercice:2023 grandeur:ae mission:travail-et-emploi programme:p111 unite:euro
+p165-t258	5	4	0		budget:budget-general etape:plf exercice:2023 grandeur:cp mission:travail-et-emploi programme:p111 titre:t2 unite:euro
+p165-t258	5	5	110456293		budget:budget-general etape:plf exercice:2023 grandeur:cp mission:travail-et-emploi programme:p111 titre:hors-t2 unite:euro
+p165-t258	5	6	110456293		budget:budget-general etape:plf exercice:2023 grandeur:cp mission:travail-et-emploi programme:p111 unite:euro
+p192-t263	0	2	10640000		action:p155-01 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:travail-et-emploi programme:p155 titre:t3 unite:euro
+p192-t263	0	3	0		action:p155-01 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:travail-et-emploi programme:p155 titre:t6 unite:euro
+p192-t263	0	4	1155990		action:p155-01 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:travail-et-emploi programme:p155 titre:t2 unite:euro
+p192-t263	0	5	0		action:p155-01 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:travail-et-emploi programme:p155 titre:t5 unite:euro
+p192-t263	0	6	11795990		action:p155-01 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:travail-et-emploi programme:p155 unite:euro
+p192-t263	1	2	10640000		action:p155-01 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:travail-et-emploi programme:p155 titre:t3 unite:euro
+p192-t263	1	3	0		action:p155-01 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:travail-et-emploi programme:p155 titre:t6 unite:euro
+p192-t263	1	4	2059384		action:p155-01 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:travail-et-emploi programme:p155 titre:t2 unite:euro
+p192-t263	1	5	0		action:p155-01 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:travail-et-emploi programme:p155 titre:t5 unite:euro
+p192-t263	1	6	12699384		action:p155-01 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:travail-et-emploi programme:p155 unite:euro
+p192-t263	2	2	0		action:p155-07 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:travail-et-emploi programme:p155 titre:t3 unite:euro
+p192-t263	2	3	0		action:p155-07 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:travail-et-emploi programme:p155 titre:t6 unite:euro
+p192-t263	2	4	0		action:p155-07 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:travail-et-emploi programme:p155 titre:t2 unite:euro
+p192-t263	2	5	0		action:p155-07 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:travail-et-emploi programme:p155 titre:t5 unite:euro
+p192-t263	2	6	0		action:p155-07 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:travail-et-emploi programme:p155 unite:euro
+p192-t263	3	2	0		action:p155-07 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:travail-et-emploi programme:p155 titre:t3 unite:euro
+p192-t263	3	3	0		action:p155-07 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:travail-et-emploi programme:p155 titre:t6 unite:euro
+p192-t263	3	4	0		action:p155-07 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:travail-et-emploi programme:p155 titre:t2 unite:euro
+p192-t263	3	5	0		action:p155-07 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:travail-et-emploi programme:p155 titre:t5 unite:euro
+p192-t263	3	6	0		action:p155-07 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:travail-et-emploi programme:p155 unite:euro
+p192-t263	4	2	2395687		action:p155-08 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:travail-et-emploi programme:p155 titre:t3 unite:euro
+p192-t263	4	3	193306		action:p155-08 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:travail-et-emploi programme:p155 titre:t6 unite:euro
+p192-t263	4	4	0		action:p155-08 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:travail-et-emploi programme:p155 titre:t2 unite:euro
+p192-t263	4	5	0		action:p155-08 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:travail-et-emploi programme:p155 titre:t5 unite:euro
+p192-t263	4	6	2588993		action:p155-08 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:travail-et-emploi programme:p155 unite:euro
+p192-t263	5	2	2395687		action:p155-08 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:travail-et-emploi programme:p155 titre:t3 unite:euro
+p192-t263	5	3	193306		action:p155-08 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:travail-et-emploi programme:p155 titre:t6 unite:euro
+p192-t263	5	4	0		action:p155-08 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:travail-et-emploi programme:p155 titre:t2 unite:euro
+p192-t263	5	5	0		action:p155-08 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:travail-et-emploi programme:p155 titre:t5 unite:euro
+p192-t263	5	6	2588993		action:p155-08 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:travail-et-emploi programme:p155 unite:euro
+p192-t263	6	2	38862887		action:p155-09 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:travail-et-emploi programme:p155 titre:t3 unite:euro
+p192-t263	6	3	0		action:p155-09 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:travail-et-emploi programme:p155 titre:t6 unite:euro
+p192-t263	6	4	0		action:p155-09 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:travail-et-emploi programme:p155 titre:t2 unite:euro
+p192-t263	6	5	0		action:p155-09 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:travail-et-emploi programme:p155 titre:t5 unite:euro
+p192-t263	6	6	38862887		action:p155-09 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:travail-et-emploi programme:p155 unite:euro
+p192-t263	7	2	43909677		action:p155-09 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:travail-et-emploi programme:p155 titre:t3 unite:euro
+p192-t263	7	3	0		action:p155-09 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:travail-et-emploi programme:p155 titre:t6 unite:euro
+p192-t263	7	4	0		action:p155-09 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:travail-et-emploi programme:p155 titre:t2 unite:euro
+p192-t263	7	5	0		action:p155-09 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:travail-et-emploi programme:p155 titre:t5 unite:euro
+p192-t263	7	6	43909677		action:p155-09 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:travail-et-emploi programme:p155 unite:euro
+p192-t263	8	2	3414856		action:p155-11 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:travail-et-emploi programme:p155 titre:t3 unite:euro
+p192-t263	8	3	0		action:p155-11 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:travail-et-emploi programme:p155 titre:t6 unite:euro
+p192-t263	8	4	0		action:p155-11 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:travail-et-emploi programme:p155 titre:t2 unite:euro
+p192-t263	8	5	0		action:p155-11 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:travail-et-emploi programme:p155 titre:t5 unite:euro
+p192-t263	8	6	3414856		action:p155-11 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:travail-et-emploi programme:p155 unite:euro
+p192-t263	9	2	9719906		action:p155-11 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:travail-et-emploi programme:p155 titre:t3 unite:euro
+p192-t263	9	3	0		action:p155-11 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:travail-et-emploi programme:p155 titre:t6 unite:euro
+p192-t263	9	4	0		action:p155-11 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:travail-et-emploi programme:p155 titre:t2 unite:euro
+p192-t263	9	5	0		action:p155-11 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:travail-et-emploi programme:p155 titre:t5 unite:euro
+p192-t263	9	6	9719906		action:p155-11 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:travail-et-emploi programme:p155 unite:euro
+p192-t263	10	2	8146925		action:p155-12 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:travail-et-emploi programme:p155 titre:t3 unite:euro
+p192-t263	10	3	0		action:p155-12 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:travail-et-emploi programme:p155 titre:t6 unite:euro
+p192-t263	10	4	0		action:p155-12 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:travail-et-emploi programme:p155 titre:t2 unite:euro
+p192-t263	10	5	0		action:p155-12 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:travail-et-emploi programme:p155 titre:t5 unite:euro
+p192-t263	10	6	8146925		action:p155-12 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:travail-et-emploi programme:p155 unite:euro
+p192-t263	11	2	8146925		action:p155-12 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:travail-et-emploi programme:p155 titre:t3 unite:euro
+p192-t263	11	3	0		action:p155-12 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:travail-et-emploi programme:p155 titre:t6 unite:euro
+p192-t263	11	4	0		action:p155-12 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:travail-et-emploi programme:p155 titre:t2 unite:euro
+p192-t263	11	5	0		action:p155-12 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:travail-et-emploi programme:p155 titre:t5 unite:euro
+p192-t263	11	6	8146925		action:p155-12 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:travail-et-emploi programme:p155 unite:euro
+p192-t263	12	2	27852596		action:p155-13 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:travail-et-emploi programme:p155 titre:t3 unite:euro
+p192-t263	12	3	0		action:p155-13 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:travail-et-emploi programme:p155 titre:t6 unite:euro
+p192-t263	12	4	0		action:p155-13 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:travail-et-emploi programme:p155 titre:t2 unite:euro
+p192-t263	12	5	0		action:p155-13 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:travail-et-emploi programme:p155 titre:t5 unite:euro
+p192-t263	12	6	27852596		action:p155-13 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:travail-et-emploi programme:p155 unite:euro
+p192-t263	13	2	27397617		action:p155-13 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:travail-et-emploi programme:p155 titre:t3 unite:euro
+p192-t263	13	3	0		action:p155-13 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:travail-et-emploi programme:p155 titre:t6 unite:euro
+p192-t263	13	4	0		action:p155-13 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:travail-et-emploi programme:p155 titre:t2 unite:euro
+p192-t263	13	5	1249507		action:p155-13 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:travail-et-emploi programme:p155 titre:t5 unite:euro
+p192-t263	13	6	28647124		action:p155-13 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:travail-et-emploi programme:p155 unite:euro
+p192-t263	14	2	0		action:p155-14 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:travail-et-emploi programme:p155 titre:t3 unite:euro
+p192-t263	14	3	0		action:p155-14 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:travail-et-emploi programme:p155 titre:t6 unite:euro
+p192-t263	14	4	65687507		action:p155-14 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:travail-et-emploi programme:p155 titre:t2 unite:euro
+p192-t263	14	5	0		action:p155-14 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:travail-et-emploi programme:p155 titre:t5 unite:euro
+p192-t263	14	6	65687507		action:p155-14 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:travail-et-emploi programme:p155 unite:euro
+p192-t263	15	2	0		action:p155-14 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:travail-et-emploi programme:p155 titre:t3 unite:euro
+p192-t263	15	3	0		action:p155-14 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:travail-et-emploi programme:p155 titre:t6 unite:euro
+p192-t263	15	4	70837317		action:p155-14 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:travail-et-emploi programme:p155 titre:t2 unite:euro
+p192-t263	15	5	0		action:p155-14 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:travail-et-emploi programme:p155 titre:t5 unite:euro
+p192-t263	15	6	70837317		action:p155-14 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:travail-et-emploi programme:p155 unite:euro
+p192-t263	16	2	0		action:p155-15 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:travail-et-emploi programme:p155 titre:t3 unite:euro
+p192-t263	16	3	0		action:p155-15 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:travail-et-emploi programme:p155 titre:t6 unite:euro
+p192-t263	16	4	98206751		action:p155-15 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:travail-et-emploi programme:p155 titre:t2 unite:euro
+p192-t263	16	5	0		action:p155-15 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:travail-et-emploi programme:p155 titre:t5 unite:euro
+p192-t263	16	6	98206751		action:p155-15 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:travail-et-emploi programme:p155 unite:euro
+p192-t263	17	2	0		action:p155-15 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:travail-et-emploi programme:p155 titre:t3 unite:euro
+p192-t263	17	3	0		action:p155-15 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:travail-et-emploi programme:p155 titre:t6 unite:euro
+p192-t263	17	4	93853338		action:p155-15 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:travail-et-emploi programme:p155 titre:t2 unite:euro
+p192-t263	17	5	0		action:p155-15 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:travail-et-emploi programme:p155 titre:t5 unite:euro
+p192-t263	17	6	93853338		action:p155-15 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:travail-et-emploi programme:p155 unite:euro
+p192-t263	18	2	0		action:p155-16 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:travail-et-emploi programme:p155 titre:t3 unite:euro
+p192-t263	18	3	0		action:p155-16 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:travail-et-emploi programme:p155 titre:t6 unite:euro
+p192-t263	18	4	317634525		action:p155-16 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:travail-et-emploi programme:p155 titre:t2 unite:euro
+p192-t263	18	5	0		action:p155-16 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:travail-et-emploi programme:p155 titre:t5 unite:euro
+p192-t263	18	6	317634525		action:p155-16 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:travail-et-emploi programme:p155 unite:euro
+p192-t263	19	2	0		action:p155-16 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:travail-et-emploi programme:p155 titre:t3 unite:euro
+p192-t263	19	3	0		action:p155-16 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:travail-et-emploi programme:p155 titre:t6 unite:euro
+p192-t263	19	4	330124554		action:p155-16 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:travail-et-emploi programme:p155 titre:t2 unite:euro
+p192-t263	19	5	0		action:p155-16 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:travail-et-emploi programme:p155 titre:t5 unite:euro
+p192-t263	19	6	330124554		action:p155-16 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:travail-et-emploi programme:p155 unite:euro
+p192-t263	20	2	0		action:p155-17 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:travail-et-emploi programme:p155 titre:t3 unite:euro
+p192-t263	20	3	0		action:p155-17 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:travail-et-emploi programme:p155 titre:t6 unite:euro
+p192-t263	20	4	19948870		action:p155-17 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:travail-et-emploi programme:p155 titre:t2 unite:euro
+p192-t263	20	5	0		action:p155-17 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:travail-et-emploi programme:p155 titre:t5 unite:euro
+p192-t263	20	6	19948870		action:p155-17 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:travail-et-emploi programme:p155 unite:euro
+p192-t263	21	2	0		action:p155-17 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:travail-et-emploi programme:p155 titre:t3 unite:euro
+p192-t263	21	3	0		action:p155-17 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:travail-et-emploi programme:p155 titre:t6 unite:euro
+p192-t263	21	4	20739946		action:p155-17 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:travail-et-emploi programme:p155 titre:t2 unite:euro
+p192-t263	21	5	0		action:p155-17 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:travail-et-emploi programme:p155 titre:t5 unite:euro
+p192-t263	21	6	20739946		action:p155-17 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:travail-et-emploi programme:p155 unite:euro
+p192-t263	22	2	0		action:p155-18 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:travail-et-emploi programme:p155 titre:t3 unite:euro
+p192-t263	22	3	0		action:p155-18 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:travail-et-emploi programme:p155 titre:t6 unite:euro
+p192-t263	22	4	67532668		action:p155-18 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:travail-et-emploi programme:p155 titre:t2 unite:euro
+p192-t263	22	5	0		action:p155-18 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:travail-et-emploi programme:p155 titre:t5 unite:euro
+p192-t263	22	6	67532668		action:p155-18 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:travail-et-emploi programme:p155 unite:euro
+p192-t263	23	2	0		action:p155-18 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:travail-et-emploi programme:p155 titre:t3 unite:euro
+p192-t263	23	3	0		action:p155-18 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:travail-et-emploi programme:p155 titre:t6 unite:euro
+p192-t263	23	4	65343089		action:p155-18 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:travail-et-emploi programme:p155 titre:t2 unite:euro
+p192-t263	23	5	0		action:p155-18 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:travail-et-emploi programme:p155 titre:t5 unite:euro
+p192-t263	23	6	65343089		action:p155-18 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:travail-et-emploi programme:p155 unite:euro
+p192-t263	24	2	91312951		budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:travail-et-emploi programme:p155 titre:t3 unite:euro
+p192-t263	24	3	193306		budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:travail-et-emploi programme:p155 titre:t6 unite:euro
+p192-t263	24	4	570166311		budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:travail-et-emploi programme:p155 titre:t2 unite:euro
+p192-t263	24	5	0		budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:travail-et-emploi programme:p155 titre:t5 unite:euro
+p192-t263	24	6	661672568		budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:travail-et-emploi programme:p155 unite:euro
+p192-t263	25	2	102209812		budget:budget-general etape:plf exercice:2023 grandeur:ae mission:travail-et-emploi programme:p155 titre:t3 unite:euro
+p192-t263	25	3	193306		budget:budget-general etape:plf exercice:2023 grandeur:ae mission:travail-et-emploi programme:p155 titre:t6 unite:euro
+p192-t263	25	4	582957628		budget:budget-general etape:plf exercice:2023 grandeur:ae mission:travail-et-emploi programme:p155 titre:t2 unite:euro
+p192-t263	25	5	1249507		budget:budget-general etape:plf exercice:2023 grandeur:ae mission:travail-et-emploi programme:p155 titre:t5 unite:euro
+p192-t263	25	6	686610253		budget:budget-general etape:plf exercice:2023 grandeur:ae mission:travail-et-emploi programme:p155 unite:euro
+p192-t659	0	2	10640000		action:p155-01 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:travail-et-emploi programme:p155 titre:t3 unite:euro
+p192-t659	0	3	0		action:p155-01 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:travail-et-emploi programme:p155 titre:t6 unite:euro
+p192-t659	0	4	1155990		action:p155-01 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:travail-et-emploi programme:p155 titre:t2 unite:euro
+p192-t659	0	5	0		action:p155-01 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:travail-et-emploi programme:p155 titre:t5 unite:euro
+p192-t659	0	6	11795990		action:p155-01 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:travail-et-emploi programme:p155 unite:euro
+p192-t659	1	2	10640000		action:p155-01 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:travail-et-emploi programme:p155 titre:t3 unite:euro
+p192-t659	1	3	0		action:p155-01 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:travail-et-emploi programme:p155 titre:t6 unite:euro
+p192-t659	1	4	2059384		action:p155-01 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:travail-et-emploi programme:p155 titre:t2 unite:euro
+p192-t659	1	5	0		action:p155-01 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:travail-et-emploi programme:p155 titre:t5 unite:euro
+p192-t659	1	6	12699384		action:p155-01 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:travail-et-emploi programme:p155 unite:euro
+p192-t659	2	2	0		action:p155-07 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:travail-et-emploi programme:p155 titre:t3 unite:euro
+p192-t659	2	3	0		action:p155-07 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:travail-et-emploi programme:p155 titre:t6 unite:euro
+p192-t659	2	4	0		action:p155-07 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:travail-et-emploi programme:p155 titre:t2 unite:euro
+p192-t659	2	5	0		action:p155-07 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:travail-et-emploi programme:p155 titre:t5 unite:euro
+p192-t659	2	6	0		action:p155-07 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:travail-et-emploi programme:p155 unite:euro
+p192-t659	3	2	0		action:p155-07 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:travail-et-emploi programme:p155 titre:t3 unite:euro
+p192-t659	3	3	0		action:p155-07 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:travail-et-emploi programme:p155 titre:t6 unite:euro
+p192-t659	3	4	0		action:p155-07 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:travail-et-emploi programme:p155 titre:t2 unite:euro
+p192-t659	3	5	0		action:p155-07 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:travail-et-emploi programme:p155 titre:t5 unite:euro
+p192-t659	3	6	0		action:p155-07 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:travail-et-emploi programme:p155 unite:euro
+p192-t659	4	2	2613192		action:p155-08 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:travail-et-emploi programme:p155 titre:t3 unite:euro
+p192-t659	4	3	193280		action:p155-08 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:travail-et-emploi programme:p155 titre:t6 unite:euro
+p192-t659	4	4	0		action:p155-08 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:travail-et-emploi programme:p155 titre:t2 unite:euro
+p192-t659	4	5	0		action:p155-08 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:travail-et-emploi programme:p155 titre:t5 unite:euro
+p192-t659	4	6	2806472		action:p155-08 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:travail-et-emploi programme:p155 unite:euro
+p192-t659	5	2	2613192		action:p155-08 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:travail-et-emploi programme:p155 titre:t3 unite:euro
+p192-t659	5	3	193280		action:p155-08 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:travail-et-emploi programme:p155 titre:t6 unite:euro
+p192-t659	5	4	0		action:p155-08 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:travail-et-emploi programme:p155 titre:t2 unite:euro
+p192-t659	5	5	0		action:p155-08 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:travail-et-emploi programme:p155 titre:t5 unite:euro
+p192-t659	5	6	2806472		action:p155-08 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:travail-et-emploi programme:p155 unite:euro
+p192-t659	6	2	34360853		action:p155-09 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:travail-et-emploi programme:p155 titre:t3 unite:euro
+p192-t659	6	3	0		action:p155-09 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:travail-et-emploi programme:p155 titre:t6 unite:euro
+p192-t659	6	4	0		action:p155-09 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:travail-et-emploi programme:p155 titre:t2 unite:euro
+p192-t659	6	5	0		action:p155-09 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:travail-et-emploi programme:p155 titre:t5 unite:euro
+p192-t659	6	6	34360853		action:p155-09 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:travail-et-emploi programme:p155 unite:euro
+p192-t659	7	2	39407643		action:p155-09 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:travail-et-emploi programme:p155 titre:t3 unite:euro
+p192-t659	7	3	0		action:p155-09 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:travail-et-emploi programme:p155 titre:t6 unite:euro
+p192-t659	7	4	0		action:p155-09 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:travail-et-emploi programme:p155 titre:t2 unite:euro
+p192-t659	7	5	0		action:p155-09 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:travail-et-emploi programme:p155 titre:t5 unite:euro
+p192-t659	7	6	39407643		action:p155-09 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:travail-et-emploi programme:p155 unite:euro
+p192-t659	8	2	3487363		action:p155-11 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:travail-et-emploi programme:p155 titre:t3 unite:euro
+p192-t659	8	3	0		action:p155-11 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:travail-et-emploi programme:p155 titre:t6 unite:euro
+p192-t659	8	4	0		action:p155-11 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:travail-et-emploi programme:p155 titre:t2 unite:euro
+p192-t659	8	5	0		action:p155-11 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:travail-et-emploi programme:p155 titre:t5 unite:euro
+p192-t659	8	6	3487363		action:p155-11 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:travail-et-emploi programme:p155 unite:euro
+p192-t659	9	2	9792413		action:p155-11 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:travail-et-emploi programme:p155 titre:t3 unite:euro
+p192-t659	9	3	0		action:p155-11 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:travail-et-emploi programme:p155 titre:t6 unite:euro
+p192-t659	9	4	0		action:p155-11 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:travail-et-emploi programme:p155 titre:t2 unite:euro
+p192-t659	9	5	0		action:p155-11 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:travail-et-emploi programme:p155 titre:t5 unite:euro
+p192-t659	9	6	9792413		action:p155-11 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:travail-et-emploi programme:p155 unite:euro
+p192-t659	10	2	7752003		action:p155-12 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:travail-et-emploi programme:p155 titre:t3 unite:euro
+p192-t659	10	3	0		action:p155-12 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:travail-et-emploi programme:p155 titre:t6 unite:euro
+p192-t659	10	4	0		action:p155-12 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:travail-et-emploi programme:p155 titre:t2 unite:euro
+p192-t659	10	5	0		action:p155-12 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:travail-et-emploi programme:p155 titre:t5 unite:euro
+p192-t659	10	6	7752003		action:p155-12 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:travail-et-emploi programme:p155 unite:euro
+p192-t659	11	2	7752003		action:p155-12 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:travail-et-emploi programme:p155 titre:t3 unite:euro
+p192-t659	11	3	0		action:p155-12 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:travail-et-emploi programme:p155 titre:t6 unite:euro
+p192-t659	11	4	0		action:p155-12 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:travail-et-emploi programme:p155 titre:t2 unite:euro
+p192-t659	11	5	0		action:p155-12 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:travail-et-emploi programme:p155 titre:t5 unite:euro
+p192-t659	11	6	7752003		action:p155-12 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:travail-et-emploi programme:p155 unite:euro
+p192-t659	12	2	26923354		action:p155-13 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:travail-et-emploi programme:p155 titre:t3 unite:euro
+p192-t659	12	3	0		action:p155-13 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:travail-et-emploi programme:p155 titre:t6 unite:euro
+p192-t659	12	4	0		action:p155-13 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:travail-et-emploi programme:p155 titre:t2 unite:euro
+p192-t659	12	5	0		action:p155-13 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:travail-et-emploi programme:p155 titre:t5 unite:euro
+p192-t659	12	6	26923354		action:p155-13 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:travail-et-emploi programme:p155 unite:euro
+p192-t659	13	2	26614442		action:p155-13 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:travail-et-emploi programme:p155 titre:t3 unite:euro
+p192-t659	13	3	0		action:p155-13 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:travail-et-emploi programme:p155 titre:t6 unite:euro
+p192-t659	13	4	0		action:p155-13 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:travail-et-emploi programme:p155 titre:t2 unite:euro
+p192-t659	13	5	1103440		action:p155-13 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:travail-et-emploi programme:p155 titre:t5 unite:euro
+p192-t659	13	6	27717882		action:p155-13 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:travail-et-emploi programme:p155 unite:euro
+p192-t659	14	2	0		action:p155-14 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:travail-et-emploi programme:p155 titre:t3 unite:euro
+p192-t659	14	3	0		action:p155-14 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:travail-et-emploi programme:p155 titre:t6 unite:euro
+p192-t659	14	4	65687507		action:p155-14 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:travail-et-emploi programme:p155 titre:t2 unite:euro
+p192-t659	14	5	0		action:p155-14 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:travail-et-emploi programme:p155 titre:t5 unite:euro
+p192-t659	14	6	65687507		action:p155-14 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:travail-et-emploi programme:p155 unite:euro
+p192-t659	15	2	0		action:p155-14 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:travail-et-emploi programme:p155 titre:t3 unite:euro
+p192-t659	15	3	0		action:p155-14 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:travail-et-emploi programme:p155 titre:t6 unite:euro
+p192-t659	15	4	70837317		action:p155-14 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:travail-et-emploi programme:p155 titre:t2 unite:euro
+p192-t659	15	5	0		action:p155-14 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:travail-et-emploi programme:p155 titre:t5 unite:euro
+p192-t659	15	6	70837317		action:p155-14 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:travail-et-emploi programme:p155 unite:euro
+p192-t659	16	2	0		action:p155-15 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:travail-et-emploi programme:p155 titre:t3 unite:euro
+p192-t659	16	3	0		action:p155-15 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:travail-et-emploi programme:p155 titre:t6 unite:euro
+p192-t659	16	4	98206751		action:p155-15 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:travail-et-emploi programme:p155 titre:t2 unite:euro
+p192-t659	16	5	0		action:p155-15 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:travail-et-emploi programme:p155 titre:t5 unite:euro
+p192-t659	16	6	98206751		action:p155-15 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:travail-et-emploi programme:p155 unite:euro
+p192-t659	17	2	0		action:p155-15 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:travail-et-emploi programme:p155 titre:t3 unite:euro
+p192-t659	17	3	0		action:p155-15 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:travail-et-emploi programme:p155 titre:t6 unite:euro
+p192-t659	17	4	93853338		action:p155-15 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:travail-et-emploi programme:p155 titre:t2 unite:euro
+p192-t659	17	5	0		action:p155-15 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:travail-et-emploi programme:p155 titre:t5 unite:euro
+p192-t659	17	6	93853338		action:p155-15 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:travail-et-emploi programme:p155 unite:euro
+p192-t659	18	2	0		action:p155-16 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:travail-et-emploi programme:p155 titre:t3 unite:euro
+p192-t659	18	3	0		action:p155-16 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:travail-et-emploi programme:p155 titre:t6 unite:euro
+p192-t659	18	4	317634525		action:p155-16 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:travail-et-emploi programme:p155 titre:t2 unite:euro
+p192-t659	18	5	0		action:p155-16 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:travail-et-emploi programme:p155 titre:t5 unite:euro
+p192-t659	18	6	317634525		action:p155-16 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:travail-et-emploi programme:p155 unite:euro
+p192-t659	19	2	0		action:p155-16 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:travail-et-emploi programme:p155 titre:t3 unite:euro
+p192-t659	19	3	0		action:p155-16 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:travail-et-emploi programme:p155 titre:t6 unite:euro
+p192-t659	19	4	330124554		action:p155-16 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:travail-et-emploi programme:p155 titre:t2 unite:euro
+p192-t659	19	5	0		action:p155-16 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:travail-et-emploi programme:p155 titre:t5 unite:euro
+p192-t659	19	6	330124554		action:p155-16 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:travail-et-emploi programme:p155 unite:euro
+p192-t659	20	2	0		action:p155-17 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:travail-et-emploi programme:p155 titre:t3 unite:euro
+p192-t659	20	3	0		action:p155-17 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:travail-et-emploi programme:p155 titre:t6 unite:euro
+p192-t659	20	4	19948870		action:p155-17 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:travail-et-emploi programme:p155 titre:t2 unite:euro
+p192-t659	20	5	0		action:p155-17 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:travail-et-emploi programme:p155 titre:t5 unite:euro
+p192-t659	20	6	19948870		action:p155-17 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:travail-et-emploi programme:p155 unite:euro
+p192-t659	21	2	0		action:p155-17 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:travail-et-emploi programme:p155 titre:t3 unite:euro
+p192-t659	21	3	0		action:p155-17 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:travail-et-emploi programme:p155 titre:t6 unite:euro
+p192-t659	21	4	20739946		action:p155-17 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:travail-et-emploi programme:p155 titre:t2 unite:euro
+p192-t659	21	5	0		action:p155-17 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:travail-et-emploi programme:p155 titre:t5 unite:euro
+p192-t659	21	6	20739946		action:p155-17 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:travail-et-emploi programme:p155 unite:euro
+p192-t659	22	2	0		action:p155-18 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:travail-et-emploi programme:p155 titre:t3 unite:euro
+p192-t659	22	3	0		action:p155-18 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:travail-et-emploi programme:p155 titre:t6 unite:euro
+p192-t659	22	4	67532668		action:p155-18 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:travail-et-emploi programme:p155 titre:t2 unite:euro
+p192-t659	22	5	0		action:p155-18 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:travail-et-emploi programme:p155 titre:t5 unite:euro
+p192-t659	22	6	67532668		action:p155-18 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:travail-et-emploi programme:p155 unite:euro
+p192-t659	23	2	0		action:p155-18 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:travail-et-emploi programme:p155 titre:t3 unite:euro
+p192-t659	23	3	0		action:p155-18 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:travail-et-emploi programme:p155 titre:t6 unite:euro
+p192-t659	23	4	65343089		action:p155-18 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:travail-et-emploi programme:p155 titre:t2 unite:euro
+p192-t659	23	5	0		action:p155-18 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:travail-et-emploi programme:p155 titre:t5 unite:euro
+p192-t659	23	6	65343089		action:p155-18 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:travail-et-emploi programme:p155 unite:euro
+p192-t659	24	2	85776765		budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:travail-et-emploi programme:p155 titre:t3 unite:euro
+p192-t659	24	3	193280		budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:travail-et-emploi programme:p155 titre:t6 unite:euro
+p192-t659	24	4	570166311		budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:travail-et-emploi programme:p155 titre:t2 unite:euro
+p192-t659	24	5	0		budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:travail-et-emploi programme:p155 titre:t5 unite:euro
+p192-t659	24	6	656136356		budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:travail-et-emploi programme:p155 unite:euro
+p192-t659	25	2	96819693		budget:budget-general etape:plf exercice:2023 grandeur:cp mission:travail-et-emploi programme:p155 titre:t3 unite:euro
+p192-t659	25	3	193280		budget:budget-general etape:plf exercice:2023 grandeur:cp mission:travail-et-emploi programme:p155 titre:t6 unite:euro
+p192-t659	25	4	582957628		budget:budget-general etape:plf exercice:2023 grandeur:cp mission:travail-et-emploi programme:p155 titre:t2 unite:euro
+p192-t659	25	5	1103440		budget:budget-general etape:plf exercice:2023 grandeur:cp mission:travail-et-emploi programme:p155 titre:t5 unite:euro
+p192-t659	25	6	681074041		budget:budget-general etape:plf exercice:2023 grandeur:cp mission:travail-et-emploi programme:p155 unite:euro
+p196-t258	0	1	2059384		action:p155-01 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:travail-et-emploi programme:p155 titre:t2 unite:euro
+p196-t258	0	2	10640000		action:p155-01 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:travail-et-emploi programme:p155 titre:hors-t2 unite:euro
+p196-t258	0	3	12699384		action:p155-01 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:travail-et-emploi programme:p155 unite:euro
+p196-t258	0	4	2059384		action:p155-01 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:travail-et-emploi programme:p155 titre:t2 unite:euro
+p196-t258	0	5	10640000		action:p155-01 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:travail-et-emploi programme:p155 titre:hors-t2 unite:euro
+p196-t258	0	6	12699384		action:p155-01 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:travail-et-emploi programme:p155 unite:euro
+p196-t258	1	1	0		action:p155-07 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:travail-et-emploi programme:p155 titre:t2 unite:euro
+p196-t258	1	2	0		action:p155-07 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:travail-et-emploi programme:p155 titre:hors-t2 unite:euro
+p196-t258	1	3	0		action:p155-07 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:travail-et-emploi programme:p155 unite:euro
+p196-t258	1	4	0		action:p155-07 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:travail-et-emploi programme:p155 titre:t2 unite:euro
+p196-t258	1	5	0		action:p155-07 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:travail-et-emploi programme:p155 titre:hors-t2 unite:euro
+p196-t258	1	6	0		action:p155-07 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:travail-et-emploi programme:p155 unite:euro
+p196-t258	2	1	0		action:p155-08 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:travail-et-emploi programme:p155 titre:t2 unite:euro
+p196-t258	2	2	2588993		action:p155-08 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:travail-et-emploi programme:p155 titre:hors-t2 unite:euro
+p196-t258	2	3	2588993		action:p155-08 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:travail-et-emploi programme:p155 unite:euro
+p196-t258	2	4	0		action:p155-08 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:travail-et-emploi programme:p155 titre:t2 unite:euro
+p196-t258	2	5	2806472		action:p155-08 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:travail-et-emploi programme:p155 titre:hors-t2 unite:euro
+p196-t258	2	6	2806472		action:p155-08 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:travail-et-emploi programme:p155 unite:euro
+p196-t258	3	1	0		action:p155-09 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:travail-et-emploi programme:p155 titre:t2 unite:euro
+p196-t258	3	2	43909677		action:p155-09 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:travail-et-emploi programme:p155 titre:hors-t2 unite:euro
+p196-t258	3	3	43909677		action:p155-09 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:travail-et-emploi programme:p155 unite:euro
+p196-t258	3	4	0		action:p155-09 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:travail-et-emploi programme:p155 titre:t2 unite:euro
+p196-t258	3	5	39407643		action:p155-09 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:travail-et-emploi programme:p155 titre:hors-t2 unite:euro
+p196-t258	3	6	39407643		action:p155-09 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:travail-et-emploi programme:p155 unite:euro
+p196-t258	4	1	0		action:p155-11 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:travail-et-emploi programme:p155 titre:t2 unite:euro
+p196-t258	4	2	9719906		action:p155-11 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:travail-et-emploi programme:p155 titre:hors-t2 unite:euro
+p196-t258	4	3	9719906		action:p155-11 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:travail-et-emploi programme:p155 unite:euro
+p196-t258	4	4	0		action:p155-11 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:travail-et-emploi programme:p155 titre:t2 unite:euro
+p196-t258	4	5	9792413		action:p155-11 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:travail-et-emploi programme:p155 titre:hors-t2 unite:euro
+p196-t258	4	6	9792413		action:p155-11 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:travail-et-emploi programme:p155 unite:euro
+p196-t258	5	1	0		action:p155-12 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:travail-et-emploi programme:p155 titre:t2 unite:euro
+p196-t258	5	2	8146925		action:p155-12 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:travail-et-emploi programme:p155 titre:hors-t2 unite:euro
+p196-t258	5	3	8146925		action:p155-12 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:travail-et-emploi programme:p155 unite:euro
+p196-t258	5	4	0		action:p155-12 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:travail-et-emploi programme:p155 titre:t2 unite:euro
+p196-t258	5	5	7752003		action:p155-12 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:travail-et-emploi programme:p155 titre:hors-t2 unite:euro
+p196-t258	5	6	7752003		action:p155-12 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:travail-et-emploi programme:p155 unite:euro
+p196-t258	6	1	0		action:p155-13 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:travail-et-emploi programme:p155 titre:t2 unite:euro
+p196-t258	6	2	28647124		action:p155-13 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:travail-et-emploi programme:p155 titre:hors-t2 unite:euro
+p196-t258	6	3	28647124		action:p155-13 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:travail-et-emploi programme:p155 unite:euro
+p196-t258	6	4	0		action:p155-13 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:travail-et-emploi programme:p155 titre:t2 unite:euro
+p196-t258	6	5	27717882		action:p155-13 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:travail-et-emploi programme:p155 titre:hors-t2 unite:euro
+p196-t258	6	6	27717882		action:p155-13 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:travail-et-emploi programme:p155 unite:euro
+p196-t258	7	1	70837317		action:p155-14 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:travail-et-emploi programme:p155 titre:t2 unite:euro
+p196-t258	7	2	0		action:p155-14 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:travail-et-emploi programme:p155 titre:hors-t2 unite:euro
+p196-t258	7	3	70837317		action:p155-14 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:travail-et-emploi programme:p155 unite:euro
+p196-t258	7	4	70837317		action:p155-14 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:travail-et-emploi programme:p155 titre:t2 unite:euro
+p196-t258	7	5	0		action:p155-14 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:travail-et-emploi programme:p155 titre:hors-t2 unite:euro
+p196-t258	7	6	70837317		action:p155-14 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:travail-et-emploi programme:p155 unite:euro
+p196-t258	8	1	93853338		action:p155-15 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:travail-et-emploi programme:p155 titre:t2 unite:euro
+p196-t258	8	2	0		action:p155-15 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:travail-et-emploi programme:p155 titre:hors-t2 unite:euro
+p196-t258	8	3	93853338		action:p155-15 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:travail-et-emploi programme:p155 unite:euro
+p196-t258	8	4	93853338		action:p155-15 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:travail-et-emploi programme:p155 titre:t2 unite:euro
+p196-t258	8	5	0		action:p155-15 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:travail-et-emploi programme:p155 titre:hors-t2 unite:euro
+p196-t258	8	6	93853338		action:p155-15 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:travail-et-emploi programme:p155 unite:euro
+p196-t258	9	1	330124554		action:p155-16 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:travail-et-emploi programme:p155 titre:t2 unite:euro
+p196-t258	9	2	0		action:p155-16 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:travail-et-emploi programme:p155 titre:hors-t2 unite:euro
+p196-t258	9	3	330124554		action:p155-16 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:travail-et-emploi programme:p155 unite:euro
+p196-t258	9	4	330124554		action:p155-16 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:travail-et-emploi programme:p155 titre:t2 unite:euro
+p196-t258	9	5	0		action:p155-16 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:travail-et-emploi programme:p155 titre:hors-t2 unite:euro
+p196-t258	9	6	330124554		action:p155-16 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:travail-et-emploi programme:p155 unite:euro
+p196-t258	10	1	20739946		action:p155-17 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:travail-et-emploi programme:p155 titre:t2 unite:euro
+p196-t258	10	2	0		action:p155-17 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:travail-et-emploi programme:p155 titre:hors-t2 unite:euro
+p196-t258	10	3	20739946		action:p155-17 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:travail-et-emploi programme:p155 unite:euro
+p196-t258	10	4	20739946		action:p155-17 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:travail-et-emploi programme:p155 titre:t2 unite:euro
+p196-t258	10	5	0		action:p155-17 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:travail-et-emploi programme:p155 titre:hors-t2 unite:euro
+p196-t258	10	6	20739946		action:p155-17 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:travail-et-emploi programme:p155 unite:euro
+p196-t258	11	1	65343089		action:p155-18 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:travail-et-emploi programme:p155 titre:t2 unite:euro
+p196-t258	11	2	0		action:p155-18 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:travail-et-emploi programme:p155 titre:hors-t2 unite:euro
+p196-t258	11	3	65343089		action:p155-18 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:travail-et-emploi programme:p155 unite:euro
+p196-t258	11	4	65343089		action:p155-18 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:travail-et-emploi programme:p155 titre:t2 unite:euro
+p196-t258	11	5	0		action:p155-18 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:travail-et-emploi programme:p155 titre:hors-t2 unite:euro
+p196-t258	11	6	65343089		action:p155-18 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:travail-et-emploi programme:p155 unite:euro
+p196-t258	12	1	582957628		budget:budget-general etape:plf exercice:2023 grandeur:ae mission:travail-et-emploi programme:p155 titre:t2 unite:euro
+p196-t258	12	2	103652625		budget:budget-general etape:plf exercice:2023 grandeur:ae mission:travail-et-emploi programme:p155 titre:hors-t2 unite:euro
+p196-t258	12	3	686610253		budget:budget-general etape:plf exercice:2023 grandeur:ae mission:travail-et-emploi programme:p155 unite:euro
+p196-t258	12	4	582957628		budget:budget-general etape:plf exercice:2023 grandeur:cp mission:travail-et-emploi programme:p155 titre:t2 unite:euro
+p196-t258	12	5	98116413		budget:budget-general etape:plf exercice:2023 grandeur:cp mission:travail-et-emploi programme:p155 titre:hors-t2 unite:euro
+p196-t258	12	6	681074041		budget:budget-general etape:plf exercice:2023 grandeur:cp mission:travail-et-emploi programme:p155 unite:euro
