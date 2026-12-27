@@ -426,6 +426,12 @@ def compiler(doc_id, tsv_texte, md_texte, vocs):
             for k, v in _regles("ligne-recette", tags["ligne-recette"], vocs).items():
                 tags.setdefault(k, v)
         tags = _reciproques(_impliques(tags, vocs), vocs)
+        if "etape" in tags and "edition" in tags:
+            erreurs.append(f"ligne {n} : etape et edition ensemble (un acte ou une estimation, pas les deux)")
+            continue
+        if "etape" not in tags and "edition" not in tags and tags.get("statut") in ("prevision", "objectif"):
+            erreurs.append(f"ligne {n} : une prévision ou un objectif sans etape a une edition")
+            continue
         hors = _rattachement(tags, vocs)
         sens = {a: b for a, b in tags.items() if a not in hors}
         ratt = {a: tags[a] for a in sorted(hors)}
