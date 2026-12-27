@@ -117,27 +117,27 @@ p040-t366	3	3	-61200000000	1000000000	administration:securite-sociale etape:plf 
 p040-t366	4	1	-37400000000	1000000000	administration:collectivites-locales etape:execution exercice:2021 grandeur:recette impot:taxe-sur-la-valeur-ajoutee unite:euro
 p040-t366	4	2	-41000000000	1000000000	administration:collectivites-locales edition:2023 etape:prevision-revisee exercice:2022 grandeur:recette impot:taxe-sur-la-valeur-ajoutee unite:euro
 p040-t366	4	3	-52700000000	1000000000	administration:collectivites-locales etape:plf exercice:2023 grandeur:recette impot:taxe-sur-la-valeur-ajoutee unite:euro
-p040-t366	5	1	0	1000000000	composante:compensation-cap etape:execution exercice:2021 grandeur:recette impot:taxe-sur-la-valeur-ajoutee unite:euro
-p040-t366	5	2	-3600000000	1000000000	composante:compensation-cap edition:2023 etape:prevision-revisee exercice:2022 grandeur:recette impot:taxe-sur-la-valeur-ajoutee unite:euro
-p040-t366	5	3	-3800000000	1000000000	composante:compensation-cap etape:plf exercice:2023 grandeur:recette impot:taxe-sur-la-valeur-ajoutee unite:euro
+p040-t366	5	1	0	1000000000	administration:audiovisuel-public etape:execution exercice:2021 grandeur:recette impot:taxe-sur-la-valeur-ajoutee unite:euro
+p040-t366	5	2	-3600000000	1000000000	administration:audiovisuel-public edition:2023 etape:prevision-revisee exercice:2022 grandeur:recette impot:taxe-sur-la-valeur-ajoutee unite:euro
+p040-t366	5	3	-3800000000	1000000000	administration:audiovisuel-public etape:plf exercice:2023 grandeur:recette impot:taxe-sur-la-valeur-ajoutee unite:euro
 p040-t366	6	1	95500000000	1000000000	budget:budget-general etape:execution exercice:2021 grandeur:recette-nette impot:taxe-sur-la-valeur-ajoutee unite:euro
 p040-t366	6	2	102100000000	1000000000	budget:budget-general edition:2023 etape:prevision-revisee exercice:2022 grandeur:recette-nette impot:taxe-sur-la-valeur-ajoutee unite:euro
 p040-t366	6	3	97400000000	1000000000	budget:budget-general etape:plf exercice:2023 grandeur:recette-nette impot:taxe-sur-la-valeur-ajoutee unite:euro
-p046-t119	0	1	7381000000	1000000	composante:taxe-interieure-sur-la-consommation-finale-d-electricite etape:execution exercice:2021 grandeur:recette unite:euro
-p046-t119	0	2	2573000000	1000000	composante:taxe-interieure-sur-la-consommation-finale-d-electricite edition:2023 etape:prevision-revisee exercice:2022 grandeur:recette unite:euro
-p046-t119	0	3	0	1000000	composante:taxe-interieure-sur-la-consommation-finale-d-electricite etape:plf exercice:2023 grandeur:recette unite:euro
-p046-t119	1	1	2298000000	1000000	composante:taxe-interieure-sur-la-consommation-de-gaz-naturel etape:execution exercice:2021 grandeur:recette unite:euro
-p046-t119	1	2	2370000000	1000000	composante:taxe-interieure-sur-la-consommation-de-gaz-naturel edition:2023 etape:prevision-revisee exercice:2022 grandeur:recette unite:euro
-p046-t119	1	3	2401000000	1000000	composante:taxe-interieure-sur-la-consommation-de-gaz-naturel etape:plf exercice:2023 grandeur:recette unite:euro
-p046-t119	2	1	20000000	1000000	composante:autres-taxes etape:execution exercice:2021 grandeur:recette unite:euro
-p046-t119	2	2	20000000	1000000	composante:autres-taxes edition:2023 etape:prevision-revisee exercice:2022 grandeur:recette unite:euro
-p046-t119	2	3	20000000	1000000	composante:autres-taxes etape:plf exercice:2023 grandeur:recette unite:euro
+p046-t119	0	1	7381000000	1000000	etape:execution exercice:2021 grandeur:recette impot:accise-sur-l-electricite unite:euro
+p046-t119	0	2	2573000000	1000000	edition:2023 etape:prevision-revisee exercice:2022 grandeur:recette impot:accise-sur-l-electricite unite:euro
+p046-t119	0	3	0	1000000	etape:plf exercice:2023 grandeur:recette impot:accise-sur-l-electricite unite:euro
+p046-t119	1	1	2298000000	1000000	etape:execution exercice:2021 grandeur:recette impot:accise-sur-les-gaz-naturels unite:euro
+p046-t119	1	2	2370000000	1000000	edition:2023 etape:prevision-revisee exercice:2022 grandeur:recette impot:accise-sur-les-gaz-naturels unite:euro
+p046-t119	1	3	2401000000	1000000	etape:plf exercice:2023 grandeur:recette impot:accise-sur-les-gaz-naturels unite:euro
+p046-t119	2	1	20000000	1000000	composante:autres-taxes etape:execution exercice:2021 grandeur:recette impot:accise-sur-l-electricite unite:euro
+p046-t119	2	2	20000000	1000000	composante:autres-taxes edition:2023 etape:prevision-revisee exercice:2022 grandeur:recette impot:accise-sur-l-electricite unite:euro
+p046-t119	2	3	20000000	1000000	composante:autres-taxes etape:plf exercice:2023 grandeur:recette impot:accise-sur-l-electricite unite:euro
 p046-t119	3	1	9699000000	1000000	etape:execution exercice:2021 ligne-recette:1753 unite:euro
 p046-t119	3	2	4963000000	1000000	edition:2023 etape:prevision-revisee exercice:2022 ligne-recette:1753 unite:euro
 p046-t119	3	3	2422000000	1000000	etape:plf exercice:2023 ligne-recette:1753 unite:euro
-p046-t119	4	1	-218000000	1000000	etape:execution exercice:2021 grandeur:remboursements-et-degrevements unite:euro
-p046-t119	4	2	-1720000000	1000000	edition:2023 etape:prevision-revisee exercice:2022 grandeur:remboursements-et-degrevements unite:euro
-p046-t119	4	3	-50000000	1000000	etape:plf exercice:2023 grandeur:remboursements-et-degrevements unite:euro
-p046-t119	5	1	9481000000	1000000	etape:execution exercice:2021 grandeur:recette-nette unite:euro
-p046-t119	5	2	3243000000	1000000	edition:2023 etape:prevision-revisee exercice:2022 grandeur:recette-nette unite:euro
-p046-t119	5	3	2372000000	1000000	etape:plf exercice:2023 grandeur:recette-nette unite:euro
+p046-t119	4	1	-218000000	1000000	etape:execution exercice:2021 grandeur:remboursements-et-degrevements impot:accise-sur-l-electricite unite:euro
+p046-t119	4	2	-1720000000	1000000	edition:2023 etape:prevision-revisee exercice:2022 grandeur:remboursements-et-degrevements impot:accise-sur-l-electricite unite:euro
+p046-t119	4	3	-50000000	1000000	etape:plf exercice:2023 grandeur:remboursements-et-degrevements impot:accise-sur-l-electricite unite:euro
+p046-t119	5	1	9481000000	1000000	etape:execution exercice:2021 grandeur:recette-nette impot:accise-sur-l-electricite unite:euro
+p046-t119	5	2	3243000000	1000000	edition:2023 etape:prevision-revisee exercice:2022 grandeur:recette-nette impot:accise-sur-l-electricite unite:euro
+p046-t119	5	3	2372000000	1000000	etape:plf exercice:2023 grandeur:recette-nette impot:accise-sur-l-electricite unite:euro

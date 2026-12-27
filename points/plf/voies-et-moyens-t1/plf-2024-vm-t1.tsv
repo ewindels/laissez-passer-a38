@@ -107,27 +107,27 @@ p034-t456	3	3	-60300000000	1000000000	administration:securite-sociale etape:plf 
 p034-t456	4	1	-40900000000	1000000000	administration:collectivites-locales etape:execution exercice:2022 grandeur:recette impot:taxe-sur-la-valeur-ajoutee unite:euro
 p034-t456	4	2	-52300000000	1000000000	administration:collectivites-locales edition:2024 etape:prevision-revisee exercice:2023 grandeur:recette impot:taxe-sur-la-valeur-ajoutee unite:euro
 p034-t456	4	3	-55000000000	1000000000	administration:collectivites-locales etape:plf exercice:2024 grandeur:recette impot:taxe-sur-la-valeur-ajoutee unite:euro
-p034-t456	5	1	-3600000000	1000000000	composante:compensation-cap etape:execution exercice:2022 grandeur:recette impot:taxe-sur-la-valeur-ajoutee unite:euro
-p034-t456	5	2	-3800000000	1000000000	composante:compensation-cap edition:2024 etape:prevision-revisee exercice:2023 grandeur:recette impot:taxe-sur-la-valeur-ajoutee unite:euro
-p034-t456	5	3	-4000000000	1000000000	composante:compensation-cap etape:plf exercice:2024 grandeur:recette impot:taxe-sur-la-valeur-ajoutee unite:euro
+p034-t456	5	1	-3600000000	1000000000	administration:audiovisuel-public etape:execution exercice:2022 grandeur:recette impot:taxe-sur-la-valeur-ajoutee unite:euro
+p034-t456	5	2	-3800000000	1000000000	administration:audiovisuel-public edition:2024 etape:prevision-revisee exercice:2023 grandeur:recette impot:taxe-sur-la-valeur-ajoutee unite:euro
+p034-t456	5	3	-4000000000	1000000000	administration:audiovisuel-public etape:plf exercice:2024 grandeur:recette impot:taxe-sur-la-valeur-ajoutee unite:euro
 p034-t456	6	1	100800000000	1000000000	budget:budget-general etape:execution exercice:2022 grandeur:recette-nette impot:taxe-sur-la-valeur-ajoutee unite:euro
 p034-t456	6	2	96300000000	1000000000	budget:budget-general edition:2024 etape:prevision-revisee exercice:2023 grandeur:recette-nette impot:taxe-sur-la-valeur-ajoutee unite:euro
 p034-t456	6	3	100400000000	1000000000	budget:budget-general etape:plf exercice:2024 grandeur:recette-nette impot:taxe-sur-la-valeur-ajoutee unite:euro
-p036-t552	0	1	2513000000	1000000	composante:taxe-interieure-sur-la-consommation-finale-d-electricite etape:execution exercice:2022 grandeur:recette unite:euro
-p036-t552	0	2	0	1000000	composante:taxe-interieure-sur-la-consommation-finale-d-electricite edition:2024 etape:prevision-revisee exercice:2023 grandeur:recette unite:euro
-p036-t552	0	3	0	1000000	composante:taxe-interieure-sur-la-consommation-finale-d-electricite etape:plf exercice:2024 grandeur:recette unite:euro
-p036-t552	1	1	2269000000	1000000	composante:taxe-interieure-sur-la-consommation-de-gaz-naturel etape:execution exercice:2022 grandeur:recette unite:euro
-p036-t552	1	2	2100000000	1000000	composante:taxe-interieure-sur-la-consommation-de-gaz-naturel edition:2024 etape:prevision-revisee exercice:2023 grandeur:recette unite:euro
-p036-t552	1	3	2139000000	1000000	composante:taxe-interieure-sur-la-consommation-de-gaz-naturel etape:plf exercice:2024 grandeur:recette unite:euro
-p036-t552	2	1	19000000	1000000	composante:autres-taxes etape:execution exercice:2022 grandeur:recette unite:euro
-p036-t552	2	2	30000000	1000000	composante:autres-taxes edition:2024 etape:prevision-revisee exercice:2023 grandeur:recette unite:euro
-p036-t552	2	3	20000000	1000000	composante:autres-taxes etape:plf exercice:2024 grandeur:recette unite:euro
+p036-t552	0	1	2513000000	1000000	etape:execution exercice:2022 grandeur:recette impot:accise-sur-l-electricite unite:euro
+p036-t552	0	2	0	1000000	edition:2024 etape:prevision-revisee exercice:2023 grandeur:recette impot:accise-sur-l-electricite unite:euro
+p036-t552	0	3	0	1000000	etape:plf exercice:2024 grandeur:recette impot:accise-sur-l-electricite unite:euro
+p036-t552	1	1	2269000000	1000000	etape:execution exercice:2022 grandeur:recette impot:accise-sur-les-gaz-naturels unite:euro
+p036-t552	1	2	2100000000	1000000	edition:2024 etape:prevision-revisee exercice:2023 grandeur:recette impot:accise-sur-les-gaz-naturels unite:euro
+p036-t552	1	3	2139000000	1000000	etape:plf exercice:2024 grandeur:recette impot:accise-sur-les-gaz-naturels unite:euro
+p036-t552	2	1	19000000	1000000	composante:autres-taxes etape:execution exercice:2022 grandeur:recette impot:accise-sur-l-electricite unite:euro
+p036-t552	2	2	30000000	1000000	composante:autres-taxes edition:2024 etape:prevision-revisee exercice:2023 grandeur:recette impot:accise-sur-l-electricite unite:euro
+p036-t552	2	3	20000000	1000000	composante:autres-taxes etape:plf exercice:2024 grandeur:recette impot:accise-sur-l-electricite unite:euro
 p036-t552	3	1	4800000000	1000000	etape:execution exercice:2022 ligne-recette:1753 unite:euro
 p036-t552	3	2	2130000000	1000000	edition:2024 etape:prevision-revisee exercice:2023 ligne-recette:1753 unite:euro
 p036-t552	3	3	2159000000	1000000	etape:plf exercice:2024 ligne-recette:1753 unite:euro
-p036-t552	4	1	261000000	1000000	etape:execution exercice:2022 grandeur:remboursements-et-degrevements unite:euro
-p036-t552	4	2	700000000	1000000	edition:2024 etape:prevision-revisee exercice:2023 grandeur:remboursements-et-degrevements unite:euro
-p036-t552	4	3	100000000	1000000	etape:plf exercice:2024 grandeur:remboursements-et-degrevements unite:euro
-p036-t552	5	1	4538000000	1000000	etape:execution exercice:2022 grandeur:recette-nette unite:euro
-p036-t552	5	2	1430000000	1000000	edition:2024 etape:prevision-revisee exercice:2023 grandeur:recette-nette unite:euro
-p036-t552	5	3	2059000000	1000000	etape:plf exercice:2024 grandeur:recette-nette unite:euro
+p036-t552	4	1	261000000	1000000	etape:execution exercice:2022 grandeur:remboursements-et-degrevements impot:accise-sur-l-electricite unite:euro
+p036-t552	4	2	700000000	1000000	edition:2024 etape:prevision-revisee exercice:2023 grandeur:remboursements-et-degrevements impot:accise-sur-l-electricite unite:euro
+p036-t552	4	3	100000000	1000000	etape:plf exercice:2024 grandeur:remboursements-et-degrevements impot:accise-sur-l-electricite unite:euro
+p036-t552	5	1	4538000000	1000000	etape:execution exercice:2022 grandeur:recette-nette impot:accise-sur-l-electricite unite:euro
+p036-t552	5	2	1430000000	1000000	edition:2024 etape:prevision-revisee exercice:2023 grandeur:recette-nette impot:accise-sur-l-electricite unite:euro
+p036-t552	5	3	2059000000	1000000	etape:plf exercice:2024 grandeur:recette-nette impot:accise-sur-l-electricite unite:euro
