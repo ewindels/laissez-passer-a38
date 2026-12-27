@@ -43,6 +43,8 @@ justes toutes les deux :
 - **Pour suivre une année telle qu'elle a été votée ou exécutée**, prends les points sans `maquette`.
 - **Pour comparer deux années qui se suivent**, prends N dans le document de l'année N et N-1 avec `maquette:N`.
   Vérifie les actions : une action supprimée peut manquer dans la colonne N-1, et le total aussi.
+- Le PAP et le RAP d'une même année n'ont pas toujours la même maquette, si elle a changé entre le projet et
+  l'exécution. Le tag ne les sépare pas : l'écart reste une contradiction dans `etat/`.
 - Le tag vient de l'année du document. Il est là même quand rien n'a changé, et n'explique pas un écart :
   `etat/maquettes.md` liste les programmes dont le total diffère.
 
