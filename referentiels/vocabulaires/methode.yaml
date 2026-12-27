@@ -1,0 +1,10 @@
+cle: methode
+sens: la méthode d'élaboration de la valeur, quand ce n'est pas une observation directe
+absent: observation directe (comptabilité, exécution budgétaire, données déclaratives ou administratives)
+# Clé orthogonale à `statut` (qui reste purement temporel : prevision, realisation, objectif).
+# Permet à un consommateur de savoir sans ouvrir le document qu'un chiffre repose sur un modèle ou un
+# contrefactuel, et que des écarts de périmètre entre sources sont attendus.
+valeurs:
+  microsimulation:
+    nom: Microsimulation
+    # chiffrage contrefactuel obtenu par un modèle de microsimulation (Ines, Leximpact, POTE…)
