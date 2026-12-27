@@ -46,7 +46,7 @@ justes toutes les deux :
 - Le PAP et le RAP d'une même année n'ont pas toujours la même maquette, si elle a changé entre le projet et
   l'exécution. Le tag ne les sépare pas : l'écart reste une contradiction dans `etat/`.
 - Le tag vient de l'année du document. Il est là même quand rien n'a changé, et n'explique pas un écart :
-  `etat/maquettes.md` liste les programmes dont le total diffère.
+  redécoupage, correction ou erreur. Aucun contrôle ne compare deux maquettes.
 
 ## Un fichier par clé
 
