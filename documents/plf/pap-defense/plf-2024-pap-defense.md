@@ -614,7 +614,8 @@ CONTRIBUTION AU PLAN DE RELANCE
 | + | PLF 2024 | 2 104 850 000 |  |  | 35 602 789 | \+62,00 % |  |
 | › 08-45 – Assurer la mobilité - HIL | LFI 2023 | 43 370 000 |  |  | 139 983 009 |  |  |
 | + | PLF 2024 | 39 100 000 | -9,85 % |  | 135 632 471 | -3,11 % |  |
-| › 08-46 – Assurer la mobilité - Rénovation Cougar | LFI 2023 |  |  |  | 263 849 | -100,00 % |  |
+| › 08-46 – Assurer la mobilité - Rénovation Cougar | LFI 2023 |  |  |  | 263 849 |  |  |
+| + | PLF 2024 |  |  |  |  | -100,00 % |  |
 | › 08-47 – Assurer la mobilité - Hélicoptère NH 90 | LFI 2023 | 525 200 000 |  |  | 263 319 895 |  |  |
 | + | PLF 2024 | 435 000 000 | -17,17 % |  | 238 209 401 | -9,54 % | 33 000 000 |
 | › 08-48 – Assurer la mobilité - Autres opérations | LFI 2023 | 188 107 312 |  |  | 107 076 503 |  |  |

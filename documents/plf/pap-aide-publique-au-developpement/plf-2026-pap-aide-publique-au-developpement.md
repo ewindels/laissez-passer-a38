@@ -222,8 +222,10 @@ Cet indicateur rapporte le montant des frais généraux (dépenses de personnel,
 | 10 – Action humanitaire | PLF 2026 | 294 000 000 |  |  | 294 000 000 |  |  |
 | › 10-01 – Action humanitaire bilatérale | PLF 2026 | 244 000 000 |  |  | 244 000 000 |  |  |
 | › 10-02 – Action humanitaire multilatérale | PLF 2026 | 50 000 000 |  |  | 50 000 000 |  |  |
-| 370 – Restitution des « biens mal acquis » | LFI 2025 | 32 000 000 | -100,00 % |  |  |  |  |
-| 01 – BMA_Coopération bilatérale | LFI 2025 | 32 000 000 | -100,00 % |  |  |  |  |
+| 370 – Restitution des « biens mal acquis » | LFI 2025 | 32 000 000 |  |  |  |  |  |
+| + | PLF 2026 |  | -100,00 % |  |  |  |  |
+| 01 – BMA_Coopération bilatérale | LFI 2025 | 32 000 000 |  |  |  |  |  |
+| + | PLF 2026 |  | -100,00 % |  |  |  |  |
 | 384 – Fonds de solidarité pour le développement | LFI 2025 | 738 000 000 |  |  | 738 000 000 |  |  |
 | + | PLF 2026 | 1 843 685 704 | \+149,82 % |  | 738 000 000 |  |  |
 | 01 – Fonds de solidarité pour le développement | LFI 2025 | 738 000 000 |  |  | 738 000 000 |  |  |
@@ -278,7 +280,8 @@ Cet indicateur rapporte le montant des frais généraux (dépenses de personnel,
 | + | Prévision indicative 2028 | 1 006 520 439 | -2,87 % |  | 1 294 686 198 | -7,71 % |  |
 | 370 – Restitution des « biens mal acquis » | LFI 2025 | 32 000 000 |  |  |  |  |  |
 | + | PLF 2026 |  | -100,00 % |  |  |  |  |
-| › Titre 6 – Dépenses d’intervention | LFI 2025 | 32 000 000 | -100,00 % |  |  |  |  |
+| › Titre 6 – Dépenses d’intervention | LFI 2025 | 32 000 000 |  |  |  |  |  |
+| + | PLF 2026 |  | -100,00 % |  |  |  |  |
 | 384 – Fonds de solidarité pour le développement | LFI 2025 | 738 000 000 |  |  | 738 000 000 |  |  |
 | + | PLF 2026 | 1 843 685 704 | \+149,82 % |  | 738 000 000 |  |  |
 | + | Prévision indicative 2027 | 231 648 274 | -87,44 % |  | 738 000 000 |  |  |

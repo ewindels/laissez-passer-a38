@@ -327,8 +327,10 @@ Enfin, le programme 754 contribue à l’équipement des collectivités territor
 | + | PLF 2023 | 74 750 000 | \+6,71 % |  | 74 750 000 | \+6,71 % |  |
 | + | Prévision indicative 2024 | 74 750 000 |  |  | 74 750 000 |  |  |
 | + | Prévision indicative 2025 | 74 750 000 |  |  | 74 750 000 |  |  |
-| › Titre 6 – Dépenses d’intervention | LFI 2022 | 250 000 | -100,00 % |  | 250 000 | -100,00 % |  |
-| › Titre 7 – Dépenses d’opérations financières | LFI 2022 | 15 000 000 | -100,00 % |  | 15 000 000 | -100,00 % |  |
+| › Titre 6 – Dépenses d’intervention | LFI 2022 | 250 000 |  |  | 250 000 |  |  |
+| + | PLF 2023 |  | -100,00 % |  |  | -100,00 % |  |
+| › Titre 7 – Dépenses d’opérations financières | LFI 2022 | 15 000 000 |  |  | 15 000 000 |  |  |
+| + | PLF 2023 |  | -100,00 % |  |  | -100,00 % |  |
 | 753 – Contrôle et modernisation de la politique de la circulation et du stationnement routiers | LFI 2022 | 26 200 000 |  |  | 26 200 000 |  |  |
 | + | PLF 2023 | 26 200 000 |  |  | 26 200 000 |  |  |
 | + | Prévision indicative 2024 | 26 200 000 |  |  | 26 200 000 |  |  |

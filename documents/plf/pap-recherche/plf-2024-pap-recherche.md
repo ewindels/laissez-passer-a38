@@ -1054,7 +1054,8 @@ Les prévisions indiquées dans le tableau ci-dessus ont été établies en tena
 | + | PLF 2024 | 314 403 633 | -4,88 % |  | 324 903 633 | -6,28 % |  |
 | + | Prévision indicative 2025 | 331 948 408 | \+5,58 % |  | 331 948 408 | \+2,17 % |  |
 | + | Prévision indicative 2026 | 349 459 972 | \+5,28 % |  | 349 459 972 | \+5,28 % |  |
-| Titre 7 – Dépenses d’opérations financières | LFI 2023 | 6 476 908 | -100,00 % |  | 2 476 908 | -100,00 % |  |
+| Titre 7 – Dépenses d’opérations financières | LFI 2023 | 6 476 908 |  |  | 2 476 908 |  |  |
+| + | PLF 2024 |  | -100,00 % |  |  | -100,00 % |  |
 | 191 – Recherche duale (civile et militaire) | LFI 2023 | 150 019 167 |  |  | 150 019 167 |  |  |
 | + | PLF 2024 | 150 019 167 |  |  | 150 019 167 |  |  |
 | + | Prévision indicative 2025 | 150 019 167 |  |  | 150 019 167 |  |  |

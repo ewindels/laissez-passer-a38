@@ -498,7 +498,8 @@ Indicateur 2.1 : Nombre total de contrôles des installations classées sur eff
 | + | PLF 2023 |  |  | 45 000 000 |  |  | 45 000 000 |
 | 52 – Transport aérien | LFI 2022 | 61 111 371 |  |  | 91 744 781 |  |  |
 | + | PLF 2023 | 64 108 396 | \+4,90 % |  | 72 315 396 | -21,18 % |  |
-| 53 – Dotation exceptionnelle à l'AFITF | LFI 2022 | 32 000 000 | -100,00 % |  | 32 000 000 | -100,00 % |  |
+| 53 – Dotation exceptionnelle à l'AFITF | LFI 2022 | 32 000 000 |  |  | 32 000 000 |  |  |
+| + | PLF 2023 |  | -100,00 % |  |  | -100,00 % |  |
 | 205 – Affaires maritimes, pêche et aquaculture | LFI 2022 | 239 858 408 |  | 5 091 834 | 240 560 507 |  | 5 091 834 |
 | + | PLF 2023 | 246 868 104 | \+2,92 % | 10 115 300 | 240 870 203 | \+0,13 % | 10 115 300 |
 | 01 – Surveillance et sûreté maritimes | LFI 2022 | 32 727 043 |  | 2 749 300 | 34 415 714 |  | 2 749 300 |
@@ -566,11 +567,16 @@ Indicateur 2.1 : Nombre total de contrôles des installations classées sur eff
 | + | PLF 2023 | 12 000 000 000 | \+42,02 % |  | 12 000 000 000 | \+42,02 % |  |
 | 09 – Soutien aux énergies renouvelables électriques en métropole continentale | LFI 2022 | 4 738 296 249 |  |  | 4 738 296 249 |  |  |
 | + | PLF 2023 |  | -100,00 % |  |  | -100,00 % |  |
-| › 09-01 – Eolien terrestre | LFI 2022 | 1 174 609 053 | -100,00 % |  | 1 174 609 053 | -100,00 % |  |
-| › 09-02 – Eolien en mer | LFI 2022 | 75 678 324 | -100,00 % |  | 75 678 324 | -100,00 % |  |
-| › 09-03 – Solaire photovoltaïque | LFI 2022 | 2 719 412 526 | -100,00 % |  | 2 719 412 526 | -100,00 % |  |
-| › 09-04 – Bio-énergies | LFI 2022 | 574 357 118 | -100,00 % |  | 574 357 118 | -100,00 % |  |
-| › 09-05 – Autres énergies | LFI 2022 | 194 239 228 | -100,00 % |  | 194 239 228 | -100,00 % |  |
+| › 09-01 – Eolien terrestre | LFI 2022 | 1 174 609 053 |  |  | 1 174 609 053 |  |  |
+| + | PLF 2023 |  | -100,00 % |  |  | -100,00 % |  |
+| › 09-02 – Eolien en mer | LFI 2022 | 75 678 324 |  |  | 75 678 324 |  |  |
+| + | PLF 2023 |  | -100,00 % |  |  | -100,00 % |  |
+| › 09-03 – Solaire photovoltaïque | LFI 2022 | 2 719 412 526 |  |  | 2 719 412 526 |  |  |
+| + | PLF 2023 |  | -100,00 % |  |  | -100,00 % |  |
+| › 09-04 – Bio-énergies | LFI 2022 | 574 357 118 |  |  | 574 357 118 |  |  |
+| + | PLF 2023 |  | -100,00 % |  |  | -100,00 % |  |
+| › 09-05 – Autres énergies | LFI 2022 | 194 239 228 |  |  | 194 239 228 |  |  |
+| + | PLF 2023 |  | -100,00 % |  |  | -100,00 % |  |
 | 10 – Soutien à l'injection de biométhane | LFI 2022 | 712 949 736 |  |  | 712 949 736 |  |  |
 | + | PLF 2023 | 34 349 736 | -95,18 % |  | 34 349 736 | -95,18 % |  |
 | › 10-01 – Soutien à l'injection de biométhane | LFI 2022 | 712 949 736 |  |  | 712 949 736 |  |  |
@@ -706,7 +712,8 @@ Indicateur 2.1 : Nombre total de contrôles des installations classées sur eff
 | + | PLF 2023 | 129 749 263 | \+0,05 % |  | 124 763 083 | -4,88 % |  |
 | + | Prévision indicative 2024 | 135 207 174 | \+4,21 % |  | 130 220 994 | \+4,37 % |  |
 | + | Prévision indicative 2025 | 133 751 730 | -1,08 % |  | 128 765 550 | -1,12 % |  |
-| Titre 7 – Dépenses d’opérations financières | LFI 2022 | 4 493 618 | -100,00 % |  | 4 489 527 | -100,00 % |  |
+| Titre 7 – Dépenses d’opérations financières | LFI 2022 | 4 493 618 |  |  | 4 489 527 |  |  |
+| + | PLF 2023 |  | -100,00 % |  |  | -100,00 % |  |
 | 159 – Expertise, information géographique et météorologie | LFI 2022 | 471 047 976 |  | 95 000 | 471 047 976 |  | 95 000 |
 | + | PLF 2023 | 497 754 720 | \+5,67 % | 69 427 | 497 754 720 | \+5,67 % | 69 427 |
 | + | Prévision indicative 2024 | 496 391 383 | -0,27 % | 70 000 | 496 391 383 | -0,27 % | 70 000 |

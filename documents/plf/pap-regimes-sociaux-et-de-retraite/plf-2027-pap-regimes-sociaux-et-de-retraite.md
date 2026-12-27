@@ -249,7 +249,8 @@ Pour 2027, les prévisions de dépenses inscrites dans le présent document budg
 | + | PLF 2027 | 998 980 968 | -6,70 % |  | 998 980 968 | -6,70 % |  |
 | + | Prévision indicative 2028 | 966 751 169 | -3,23 % |  | 966 751 169 | -3,23 % |  |
 | + | Prévision indicative 2029 | 932 633 810 | -3,53 % |  | 932 633 810 | -3,53 % |  |
-| › Titre 3 – Dépenses de fonctionnement | LFI 2026 | 51 064 | -100,00 % |  | 51 064 | -100,00 % |  |
+| › Titre 3 – Dépenses de fonctionnement | LFI 2026 | 51 064 |  |  | 51 064 |  |  |
+| + | PLF 2027 |  | -100,00 % |  |  | -100,00 % |  |
 | › Titre 6 – Dépenses d’intervention | LFI 2026 | 1 070 676 140 |  |  | 1 070 676 140 |  |  |
 | + | PLF 2027 | 998 980 968 | -6,70 % |  | 998 980 968 | -6,70 % |  |
 | + | Prévision indicative 2028 | 966 751 169 | -3,23 % |  | 966 751 169 | -3,23 % |  |

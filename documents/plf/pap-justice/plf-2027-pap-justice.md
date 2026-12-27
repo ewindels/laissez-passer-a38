@@ -374,7 +374,8 @@ L’augmentation des effectifs en maison d’arrêt (MA) / quartier maison d’a
 | + | PLF 2027 | 58 489 704 | \+1,43 % | 18 889 | 58 569 495 | \+1,26 % | 18 889 |
 | 04 – Médiation et espaces de rencontre | LFI 2026 | 15 494 867 |  |  | 15 494 867 |  |  |
 | + | PLF 2027 | 15 376 061 | -0,77 % |  | 15 376 061 | -0,77 % |  |
-| 05 – Indemnisation des avoués | LFI 2026 | 5 700 000 | -100,00 % |  | 5 700 000 | -100,00 % |  |
+| 05 – Indemnisation des avoués | LFI 2026 | 5 700 000 |  |  | 5 700 000 |  |  |
+| + | PLF 2027 |  | -100,00 % |  |  | -100,00 % |  |
 | 06 – Subvention au fonds de financement des dossiers impécunieux | PLF 2027 | 1 000 000 36 400 000 | \+3 540,00 % |  | 1 000 000 36 400 000 | \+3 540,00 % |  |
 | 310 – Conduite et pilotage de la politique de la justice | LFI 2026 | 781 839 515 |  | 2 020 000 | 755 917 817 |  | 2 020 000 |
 | + | PLF 2027 | 886 358 448 | \+13,37 % | 2 295 000 | 815 572 013 | \+7,89 % | 2 295 000 |

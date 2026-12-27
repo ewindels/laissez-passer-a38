@@ -696,7 +696,8 @@ Ce sont des défis majeurs auxquels répondent également le plan de lutte contr
 | + | PLF 2026 | 79 162 313 | \+3,05 % |  | 83 392 713 | -3,95 % |  |
 | 06 – Actions éducatives complémentaires aux enseignements | LFI 2025 | 186 422 514 |  |  | 186 422 514 |  |  |
 | + | PLF 2026 | 159 670 157 | -14,35 % | 50 000 | 159 670 157 | -14,35 % | 50 000 |
-| 07 – Scolarisation à 3 ans | LFI 2025 | 43 964 770 | -100,00 % |  | 43 964 770 | -100,00 % |  |
+| 07 – Scolarisation à 3 ans | LFI 2025 | 43 964 770 |  |  | 43 964 770 |  |  |
+| + | PLF 2026 |  | -100,00 % |  |  | -100,00 % |  |
 | 139 – Enseignement privé du premier et du second degrés | LFI 2025 | 8 918 238 639 |  |  | 8 918 238 639 |  |  |
 | + | PLF 2026 | 8 874 491 322 | -0,49 % | 5 000 | 8 874 491 322 | -0,49 % | 5 000 |
 | 01 – Enseignement pré-élémentaire | LFI 2025 | 606 607 347 |  |  | 606 607 347 |  |  |

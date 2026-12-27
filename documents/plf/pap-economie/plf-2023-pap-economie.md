@@ -443,7 +443,8 @@ L’indicateur de valeur ajoutée (VA) mesure l’impact économique de la garan
 | + | Prévision indicative 2025 | 20 250 000 |  |  | 24 490 000 | \+1,49 % |  |
 | 367 – Financement des opérations patrimoniales en 2023 sur le compte d'affectation spéciale « Participations financières de l'État » | LFI 2022 | 748 000 000 |  |  | 748 000 000 |  |  |
 | + | PLF 2023 |  | -100,00 % |  |  | -100,00 % |  |
-| › Titre 3 – Dépenses de fonctionnement | LFI 2022 | 748 000 000 | -100,00 % |  | 748 000 000 | -100,00 % |  |
+| › Titre 3 – Dépenses de fonctionnement | LFI 2022 | 748 000 000 |  |  | 748 000 000 |  |  |
+| + | PLF 2023 |  | -100,00 % |  |  | -100,00 % |  |
 | Totaux | LFI 2022 | 3 409 389 315 |  | 9 300 000 | 4 017 609 144 |  | 9 300 000 |
 | + | PLF 2023 | 3 521 026 759 | \+3,27 % | 8 377 548 | 3 887 438 562 | -3,24 % | 8 377 548 |
 | + | Prévision indicative 2024 | 3 806 532 730 | \+8,11 % | 8 377 548 | 4 206 624 004 | \+8,21 % | 8 377 548 |

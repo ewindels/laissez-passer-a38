@@ -298,8 +298,8 @@ Enfin, la mission retrace les avances remboursables et des prêts bonifiés dest
 | + | PLF 2025 | 25 000 000 | -66,67 % |  | 25 000 000 | -66,67 % |  |
 | 876 – Prêts octroyés dans le cadre des programmes des investissements d'avenir | LFI 2024 |  |  |  | 11 000 000 |  |  |
 | + | PLF 2025 |  |  |  |  | -100,00 % |  |
-| 01 – Prêts octroyés dans le cadre du plan Nano | PLF 2025 |  |  |  | 11 000 000 |  |  |
-| 2022 | LFI 2024 |  |  |  |  | -100,00 % |  |
+| 01 – Prêts octroyés dans le cadre du plan Nano 2022 | LFI 2024 |  |  |  | 11 000 000 |  |  |
+| + | PLF 2025 |  |  |  |  | -100,00 % |  |
 | 869 – Prêts à la société concessionnaire de la liaison express entre Paris et l'aéroport Paris-Charles de Gaulle | LFI 2024 | 300 000 000 |  |  | 367 200 000 |  |  |
 | + | PLF 2025 |  | -100,00 % |  | 225 500 000 | -38,59 % |  |
 | 01 – Prêts à la société concessionnaire de la liaison express entre Paris et l'aéroport Paris-Charles de Gaulle | LFI 2024 | 300 000 000 |  |  | 367 200 000 |  |  |
@@ -334,7 +334,8 @@ Enfin, la mission retrace les avances remboursables et des prêts bonifiés dest
 | + | Prévision indicative 2027 | 25 000 000 |  |  | 25 000 000 |  |  |
 | 876 – Prêts octroyés dans le cadre des programmes des investissements d'avenir | LFI 2024 |  |  |  | 11 000 000 |  |  |
 | + | PLF 2025 |  |  |  |  | -100,00 % |  |
-| › Titre 7 – Dépenses d’opérations financières | LFI 2024 |  |  |  | 11 000 000 | -100,00 % |  |
+| › Titre 7 – Dépenses d’opérations financières | LFI 2024 |  |  |  | 11 000 000 |  |  |
+| + | PLF 2025 |  |  |  |  | -100,00 % |  |
 | 869 – Prêts à la société concessionnaire de la liaison express entre Paris et l'aéroport Paris-Charles de Gaulle | LFI 2024 | 300 000 000 |  |  | 367 200 000 |  |  |
 | + | PLF 2025 |  | -100,00 % |  | 225 500 000 | -38,59 % |  |
 | + | Prévision indicative 2026 |  |  |  | 150 728 119 | -33,16 % |  |

@@ -347,7 +347,8 @@ Les cibles proposées de 2026 à 2029 correspondent au maintien d’un différen
 | + | PLF 2027 | 1 711 550 354 | -9,23 % |  | 1 461 550 354 | \+5,22 % |  |
 | + | Prévision indicative 2028 | 1 477 967 967 | -13,65 % |  | 1 478 967 967 | \+1,19 % |  |
 | + | Prévision indicative 2029 | 1 639 574 836 | \+10,93 % |  | 1 710 694 836 | \+15,67 % |  |
-| › Titre 7 – Dépenses d’opérations financières | LFI 2026 | 18 000 | -100,00 % |  | 18 000 | -100,00 % |  |
+| › Titre 7 – Dépenses d’opérations financières | LFI 2026 | 18 000 |  |  | 18 000 |  |  |
+| + | PLF 2027 |  | -100,00 % |  |  | -100,00 % |  |
 | 343 – Plan France Très haut débit | LFI 2026 | 15 906 709 |  |  | 282 279 410 |  |  |
 | + | PLF 2027 | 3 135 000 | -80,29 % |  | 192 013 496 | -31,98 % |  |
 | + | Prévision indicative 2028 | 70 000 | -97,77 % |  | 163 871 702 | -14,66 % |  |

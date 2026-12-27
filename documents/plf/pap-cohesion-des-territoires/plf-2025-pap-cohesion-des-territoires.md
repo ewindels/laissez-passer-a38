@@ -744,8 +744,8 @@ Du fait du contexte économique actuel et en se basant sur la dynamique actuelle
 | + | PLF 2025 | 8 233 063 | \+2,91 % |  | 5 516 942 | \+31,19 % |  |
 | 10 – Fonds interministériel pour la transformation de la Guyane | LFI 2024 | 11 608 184 |  |  | 11 539 668 |  |  |
 | + | PLF 2025 | 10 395 001 | -10,45 % | 2 145 000 | 10 400 248 | -9,87 % | 70 081 384 |
-| 11 – Reconquête de la qualité des cours d'eau en | PLF 2025 | 57 002 |  |  | 658 732 |  |  |
-| Pays de la Loire | LFI 2024 |  | -100,00 % |  |  | -100,00 % |  |
+| 11 – Reconquête de la qualité des cours d'eau en Pays de la Loire | LFI 2024 | 57 002 |  |  | 658 732 |  |  |
+| + | PLF 2025 |  | -100,00 % |  |  | -100,00 % |  |
 | 12 – Service d'incendie et de secours à Wallis-et-Futuna | LFI 2024 | 2 067 544 |  |  | 2 049 874 |  |  |
 | + | PLF 2025 | 2 054 183 | -0,65 % |  | 2 049 674 | -0,01 % |  |
 | 13 – Plan Sargasses II | LFI 2024 | 4 857 770 |  |  | 4 816 500 |  |  |

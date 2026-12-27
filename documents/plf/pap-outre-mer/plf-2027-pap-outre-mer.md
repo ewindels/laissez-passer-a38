@@ -207,11 +207,14 @@ Il convient par ailleurs de rappeler que les moyens dédiés à la mission outre
 | + | PLF 2027 | 70 693 019 | -9,01 % |  | 65 199 853 | -12,13 % |  |
 | 162 – Interventions territoriales de l'État | LFI 2026 | 79 825 290 |  | 36 850 000 | 80 097 672 |  | 103 725 500 |
 | + | PLF 2027 | 330 671 803 | \+314,24 % | 74 502 331 | 283 298 781 | \+253,69 % | 72 345 000 |
-| 02 – Eau - Agriculture en Bretagne | LFI 2026 | 1 721 215 | -100,00 % |  | 1 714 336 | -100,00 % |  |
-| 04 – Plans d'investissement pour la Corse | LFI 2026 | 46 633 124 | -100,00 % | 20 000 000 | 49 632 370 | -100,00 % | 20 000 000 |
+| 02 – Eau - Agriculture en Bretagne | LFI 2026 | 1 721 215 |  |  | 1 714 336 |  |  |
+| + | PLF 2027 |  | -100,00 % |  |  | -100,00 % |  |
+| 04 – Plans d'investissement pour la Corse | LFI 2026 | 46 633 124 |  | 20 000 000 | 49 632 370 |  | 20 000 000 |
+| + | PLF 2027 |  | -100,00 % |  |  | -100,00 % |  |
 | 08 – Volet territorialisé du plan national d'action chlordécone | LFI 2026 | 4 178 704 |  |  | 4 084 102 |  |  |
 | + | PLF 2027 | 4 178 704 |  |  | 4 084 102 |  |  |
-| 09 – Plan littoral 21 | LFI 2026 | 7 943 063 | -100,00 % |  | 6 516 943 | -100,00 % |  |
+| 09 – Plan littoral 21 | LFI 2026 | 7 943 063 |  |  | 6 516 943 |  |  |
+| + | PLF 2027 |  | -100,00 % |  |  | -100,00 % |  |
 | 10 – Fonds interministériel pour la transformation de la Guyane | LFI 2026 | 10 495 001 |  | 16 850 000 | 9 400 247 |  | 83 725 500 |
 | + | PLF 2027 | 10 495 001 |  | 74 502 331 | 9 400 247 |  | 72 345 000 |
 | 12 – Service d'incendie et de secours à Wallis-et-Futuna | LFI 2026 | 2 049 674 |  |  | 2 049 674 |  |  |

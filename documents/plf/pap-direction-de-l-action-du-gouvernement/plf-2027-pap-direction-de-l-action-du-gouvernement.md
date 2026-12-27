@@ -349,7 +349,8 @@ Modalités de calcul : Le délai d’application est la différence entre la dat
 | + | PLF 2027 | 2 240 610 | -64,38 % |  | 2 240 610 | -64,38 % |  |
 | › 06-01 – Commission d'accès aux documents administratifs | LFI 2026 | 2 189 558 |  |  | 2 189 558 |  |  |
 | + | PLF 2027 | 2 240 610 | \+2,33 % |  | 2 240 610 | \+2,33 % |  |
-| › 06-02 – Comité consultatif national d'éthique | LFI 2026 | 2 059 322 | -100,00 % |  | 2 059 322 | -100,00 % |  |
+| › 06-02 – Comité consultatif national d'éthique | LFI 2026 | 2 059 322 |  |  | 2 059 322 |  |  |
+| + | PLF 2027 |  | -100,00 % |  |  | -100,00 % |  |
 | › 06-03 – Commission nationale consultative des droits de l'homme | LFI 2026 | 2 040 788 |  |  | 2 040 788 |  |  |
 | + | PLF 2027 |  | -100,00 % |  |  | -100,00 % |  |
 | 09 – Défenseur des droits | LFI 2026 | 30 880 213 |  |  | 30 880 213 |  |  |

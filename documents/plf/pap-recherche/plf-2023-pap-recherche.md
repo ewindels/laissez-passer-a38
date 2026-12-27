@@ -1090,7 +1090,8 @@ Les prévisions indiquées dans le tableau ci-dessus ont été établies en tena
 | + | PLF 2023 | 76 573 811 | \+55,83 % |  | 76 573 811 | \+55,83 % |  |
 | + | Prévision indicative 2024 | 52 605 269 | -31,30 % |  | 52 605 269 | -31,30 % |  |
 | + | Prévision indicative 2025 | 53 336 662 | \+1,39 % |  | 53 336 662 | \+1,39 % |  |
-| Titre 7 – Dépenses d’opérations financières | LFI 2022 | 21 384 305 | -100,00 % |  | 16 864 644 | -100,00 % |  |
+| Titre 7 – Dépenses d’opérations financières | LFI 2022 | 21 384 305 |  |  | 16 864 644 |  |  |
+| + | PLF 2023 |  | -100,00 % |  |  | -100,00 % |  |
 | Totaux | LFI 2022 | 29 247 943 082 |  | 173 810 523 | 29 237 843 107 |  | 193 447 523 |
 | + | PLF 2023 | 31 212 650 565 | \+6,72 % | 11 400 000 | 30 806 185 909 | \+5,36 % | 24 620 941 |
 | + | Prévision indicative 2024 | 31 736 833 616 | \+1,68 % | 12 500 000 | 31 539 160 144 | \+2,38 % | 1 250 000 |

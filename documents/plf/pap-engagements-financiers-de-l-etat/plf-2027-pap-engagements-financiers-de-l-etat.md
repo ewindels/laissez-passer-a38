@@ -241,7 +241,8 @@ Dans le cadre de cette mission, l’État s’engage à assurer son financement 
 | + | PLF 2027 | 65 300 000 | -4,81 % |  | 65 300 000 | -4,81 % |  |
 | › 04-02 – Assurance-prospection | LFI 2026 | 61 600 000 |  |  | 61 600 000 |  |  |
 | + | PLF 2027 | 55 300 000 | -10,23 % |  | 55 300 000 | -10,23 % |  |
-| › 04-03 – Garantie de change | LFI 2026 | 1 000 000 | -100,00 % |  | 1 000 000 | -100,00 % |  |
+| › 04-03 – Garantie de change | LFI 2026 | 1 000 000 |  |  | 1 000 000 |  |  |
+| + | PLF 2027 |  | -100,00 % |  |  | -100,00 % |  |
 | › 04-06 – Garantie du risque exportateur | LFI 2026 | 6 000 000 |  |  | 6 000 000 |  |  |
 | + | PLF 2027 | 10 000 000 | \+66,67 % |  | 10 000 000 | \+66,67 % |  |
 | 05 – Autres garanties | LFI 2026 | 162 352 771 |  |  | 162 352 771 |  |  |

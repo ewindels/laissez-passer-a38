@@ -571,7 +571,8 @@ Les cibles (projections des émissions de gaz à effet de serre par habitant) re
 | + | PLF 2027 | 86 607 236 | -27,65 % |  | 118 946 236 | -6,07 % |  |
 | 02 – Accompagnement transition énergétique | LFI 2026 | 637 119 000 |  |  | 648 597 000 |  |  |
 | + | PLF 2027 | 844 600 000 | \+32,57 % |  | 788 200 000 | \+21,52 % |  |
-| 03 – Aides à l'acquisition de véhicules propres | LFI 2026 | 20 609 660 | -100,00 % |  | 19 809 845 | -100,00 % |  |
+| 03 – Aides à l'acquisition de véhicules propres | LFI 2026 | 20 609 660 |  |  | 19 809 845 |  |  |
+| + | PLF 2027 |  | -100,00 % |  |  | -100,00 % |  |
 | 04 – Gestion économique et sociale de l'après-mines | LFI 2026 | 251 677 973 |  |  | 251 677 973 |  |  |
 | + | PLF 2027 | 239 038 229 | -5,02 % |  | 239 038 229 | -5,02 % |  |
 | 05 – Lutte contre le changement climatique et pour la qualité de l'air | LFI 2026 | 74 139 975 |  |  | 73 847 025 |  |  |
@@ -759,7 +760,8 @@ Les cibles (projections des émissions de gaz à effet de serre par habitant) re
 | + | PLF 2027 | 622 134 448 | -3,90 % |  | 622 134 448 | -3,90 % |  |
 | + | Prévision indicative 2028 | 601 665 720 | -3,29 % |  | 601 665 720 | -3,29 % |  |
 | + | Prévision indicative 2029 | 627 665 720 | \+4,32 % |  | 627 665 720 | \+4,32 % |  |
-| Titre 5 – Dépenses d’investissement | LFI 2026 | 14 766 084 | -100,00 % |  | 14 766 084 | -100,00 % |  |
+| Titre 5 – Dépenses d’investissement | LFI 2026 | 14 766 084 |  |  | 14 766 084 |  |  |
+| + | PLF 2027 |  | -100,00 % |  |  | -100,00 % |  |
 | Titre 6 – Dépenses d’intervention | LFI 2026 | 6 066 646 |  |  | 6 066 646 |  |  |
 | + | PLF 2027 | 5 951 010 | -1,91 % |  | 5 951 010 | -1,91 % |  |
 | + | Prévision indicative 2028 | 5 719 738 | -3,89 % |  | 5 719 738 | -3,89 % |  |

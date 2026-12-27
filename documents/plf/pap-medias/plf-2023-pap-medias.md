@@ -304,7 +304,8 @@ Aboutissement d’une démarche initiée par le président de la République au 
 | + | PLF 2023 | 27 524 690 | \+37,18 % |  | 25 214 690 | \+25,67 % |  |
 | + | Prévision indicative 2024 | 34 424 690 | \+25,07 % |  | 34 014 690 | \+34,90 % |  |
 | + | Prévision indicative 2025 | 28 564 690 | -17,02 % |  | 30 514 690 | -10,29 % |  |
-| Titre 7 – Dépenses d’opérations financières | LFI 2022 | 63 665 595 | -100,00 % |  | 40 640 941 | -100,00 % |  |
+| Titre 7 – Dépenses d’opérations financières | LFI 2022 | 63 665 595 |  |  | 40 640 941 |  |  |
+| + | PLF 2023 |  | -100,00 % |  |  | -100,00 % |  |
 | Totaux | LFI 2022 | 698 172 643 |  |  | 675 147 989 |  |  |
 | + | PLF 2023 | 702 387 108 | \+0,60 % |  | 704 860 321 | \+4,40 % |  |
 | + | Prévision indicative 2024 | 707 402 668 | \+0,71 % |  | 708 853 412 | \+0,57 % |  |

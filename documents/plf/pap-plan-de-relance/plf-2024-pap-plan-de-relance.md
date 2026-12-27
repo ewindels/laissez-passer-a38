@@ -272,8 +272,10 @@ A ce stade de mise en œuvre du plan de relance, l’évaluation ex post de la r
 | + | PLF 2024 |  |  |  | 682 607 086 | -30,53 % |  |
 | 02 – Biodiversité, lutte contre l'artificialisation | LFI 2023 |  |  |  | 523 387 656 |  |  |
 | + | PLF 2024 |  |  |  | 29 332 347 | -94,40 % |  |
-| 03 – Décarbonation de l'industrie | LFI 2023 |  |  |  | 288 000 000 | -100,00 % |  |
-| 04 – Économie circulaire et circuits courts | LFI 2023 |  |  |  | 100 000 000 | -100,00 % |  |
+| 03 – Décarbonation de l'industrie | LFI 2023 |  |  |  | 288 000 000 |  |  |
+| + | PLF 2024 |  |  |  |  | -100,00 % |  |
+| 04 – Économie circulaire et circuits courts | LFI 2023 |  |  |  | 100 000 000 |  |  |
+| + | PLF 2024 |  |  |  |  | -100,00 % |  |
 | 05 – Transition agricole | LFI 2023 |  |  |  | 206 000 000 |  |  |
 | + | PLF 2024 |  |  |  | 42 448 788 | -79,39 % |  |
 | 06 – Mer | LFI 2023 |  |  |  | 76 780 000 |  |  |
@@ -292,12 +294,14 @@ A ce stade de mise en œuvre du plan de relance, l’évaluation ex post de la r
 | + | PLF 2024 |  |  |  | 8 000 000 |  |  |
 | 04 – Mise à niveau numérique de l'État, des territoires et des entreprises – modernisation des administrations régaliennes | LFI 2023 |  |  |  | 30 000 000 |  |  |
 | + | PLF 2024 |  |  |  | 20 585 600 | -31,38 % |  |
-| 05 – Culture | LFI 2023 |  |  |  | 42 000 000 | -100,00 % |  |
+| 05 – Culture | LFI 2023 |  |  |  | 42 000 000 |  |  |
+| + | PLF 2024 |  |  |  |  | -100,00 % |  |
 | 06 – Commandes militaires | LFI 2023 |  |  |  | 36 500 000 |  |  |
 | + | PLF 2024 |  |  |  | 10 000 000 | -72,60 % |  |
 | 364 – Cohésion | LFI 2023 |  |  |  | 460 689 628 |  |  |
 | + | PLF 2024 |  |  |  | 178 900 000 | -61,17 % |  |
-| 02 – Jeunes | LFI 2023 |  |  |  | 155 169 628 | -100,00 % |  |
+| 02 – Jeunes | LFI 2023 |  |  |  | 155 169 628 |  |  |
+| + | PLF 2024 |  |  |  |  | -100,00 % |  |
 | 07 – Cohésion territoriale | LFI 2023 |  |  |  | 305 520 000 |  |  |
 | + | PLF 2024 |  |  |  | 178 900 000 | -41,44 % |  |
 | Totaux | LFI 2023 |  |  |  | 4 397 478 782 |  |  |
@@ -316,7 +320,8 @@ A ce stade de mise en œuvre du plan de relance, l’évaluation ex post de la r
 | + | PLF 2024 |  |  |  | 1 169 075 442 | -67,13 % |  |
 | + | Prévision indicative 2025 |  |  |  | 484 361 860 | -58,57 % |  |
 | + | Prévision indicative 2026 |  |  |  | 562 722 062 | \+16,18 % |  |
-| › Titre 3 – Dépenses de fonctionnement | LFI 2023 |  |  |  | 40 586 444 | -100,00 % |  |
+| › Titre 3 – Dépenses de fonctionnement | LFI 2023 |  |  |  | 40 586 444 |  |  |
+| + | PLF 2024 |  |  |  |  | -100,00 % |  |
 | ›› Titre 5 – Dépenses d’investissement | LFI 2023 |  |  |  | 147 850 612 |  |  |
 | + | PLF 2024 |  |  |  | 271 040 395 | \+83,32 % |  |
 | + | Prévision indicative 2025 |  |  |  |  | -100,00 % |  |

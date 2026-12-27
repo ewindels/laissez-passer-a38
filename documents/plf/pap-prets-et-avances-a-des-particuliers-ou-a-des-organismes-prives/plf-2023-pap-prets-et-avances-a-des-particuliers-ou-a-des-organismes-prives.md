@@ -306,10 +306,10 @@ La quatrième section comporte une unique action : « Avances remboursables et
 | + | PLF 2023 | 75 000 000 |  |  | 75 000 000 |  |  |
 | 01 – Prêts pour le développement économique et social | LFI 2022 | 75 000 000 |  |  | 75 000 000 |  |  |
 | + | PLF 2023 | 75 000 000 |  |  | 75 000 000 |  |  |
-| 878 – Soutien à la filière nickel en Nouvelle | PLF 2023 | 220 000 000 |  |  | 220 000 000 |  |  |
-| Calédonie | LFI 2022 |  | -100,00 % |  |  | -100,00 % |  |
-| 01 – Soutien à la filière nickel en Nouvelle- | PLF 2023 | 220 000 000 |  |  | 220 000 000 |  |  |
-| Calédonie | LFI 2022 |  | -100,00 % |  |  | -100,00 % |  |
+| 878 – Soutien à la filière nickel en Nouvelle Calédonie | LFI 2022 | 220 000 000 |  |  | 220 000 000 |  |  |
+| + | PLF 2023 |  | -100,00 % |  |  | -100,00 % |  |
+| 01 – Soutien à la filière nickel en Nouvelle- Calédonie | LFI 2022 | 220 000 000 |  |  | 220 000 000 |  |  |
+| + | PLF 2023 |  | -100,00 % |  |  | -100,00 % |  |
 | 876 – Prêts octroyés dans le cadre des programmes des investissements d'avenir | LFI 2022 |  |  |  | 32 000 000 |  |  |
 | + | PLF 2023 |  |  |  | 31 000 000 | -3,12 % |  |
 | 01 – Prêts octroyés dans le cadre des programmes des investissements d'avenir | LFI 2022 |  |  |  | 32 000 000 |  |  |
@@ -348,7 +348,8 @@ La quatrième section comporte une unique action : « Avances remboursables et
 | + | Prévision indicative 2025 | 75 000 000 |  |  | 75 000 000 |  |  |
 | 878 – Soutien à la filière nickel en Nouvelle Calédonie | LFI 2022 | 220 000 000 |  |  | 220 000 000 |  |  |
 | + | PLF 2023 |  | -100,00 % |  |  | -100,00 % |  |
-| › Titre 7 – Dépenses d’opérations financières | LFI 2022 | 220 000 000 | -100,00 % |  | 220 000 000 | -100,00 % |  |
+| › Titre 7 – Dépenses d’opérations financières | LFI 2022 | 220 000 000 |  |  | 220 000 000 |  |  |
+| + | PLF 2023 |  | -100,00 % |  |  | -100,00 % |  |
 | 876 – Prêts octroyés dans le cadre des programmes des investissements d'avenir | LFI 2022 |  |  |  | 32 000 000 |  |  |
 | + | PLF 2023 |  |  |  | 31 000 000 | -3,12 % |  |
 | + | Prévision indicative 2024 |  |  |  | 11 000 000 | -64,52 % |  |

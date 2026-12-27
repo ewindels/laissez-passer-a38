@@ -281,7 +281,8 @@ Indicateur 2.2 : Prélèvement effectué par l'État sur le fonds d'épargne (P
 | + | PLF 2024 | 111 500 000 | -8,23 % |  | 111 500 000 | -8,23 % |  |
 | › 04-02 – Assurance-prospection | LFI 2023 | 97 500 000 |  |  | 97 500 000 |  |  |
 | + | PLF 2024 | 89 500 000 | -8,21 % |  | 89 500 000 | -8,21 % |  |
-| › 04-03 – Garantie de change | LFI 2023 | 1 000 000 | -100,00 % |  | 1 000 000 | -100,00 % |  |
+| › 04-03 – Garantie de change | LFI 2023 | 1 000 000 |  |  | 1 000 000 |  |  |
+| + | PLF 2024 |  | -100,00 % |  |  | -100,00 % |  |
 | › 04-06 – Garantie du risque exportateur | LFI 2023 | 23 000 000 |  |  | 23 000 000 |  |  |
 | + | PLF 2024 | 22 000 000 | -4,35 % |  | 22 000 000 | -4,35 % |  |
 | 05 – Autres garanties | LFI 2023 | 415 236 463 |  |  | 415 236 463 |  |  |
@@ -298,7 +299,8 @@ Indicateur 2.2 : Prélèvement effectué par l'État sur le fonds d'épargne (P
 | + | PLF 2024 | 807 000 000 | -10,33 % |  | 807 000 000 | -10,33 % |  |
 | 336 – Dotation du Mécanisme européen de stabilité | LFI 2023 | 50 000 000 |  |  | 50 000 000 |  |  |
 | + | PLF 2024 |  | -100,00 % |  |  | -100,00 % |  |
-| 01 – Dotation du Mécanisme européen de stabilité | LFI 2023 | 50 000 000 | -100,00 % |  | 50 000 000 | -100,00 % |  |
+| 01 – Dotation du Mécanisme européen de stabilité | LFI 2023 | 50 000 000 |  |  | 50 000 000 |  |  |
+| + | PLF 2024 |  | -100,00 % |  |  | -100,00 % |  |
 | 344 – Fonds de soutien relatif aux prêts et contrats financiers structurés à risque | LFI 2023 |  |  | 11 500 000 | 185 850 311 |  | 11 500 000 |
 | + | PLF 2024 |  |  | 11 500 000 | 187 669 310 | \+0,98 % | 11 500 000 |
 | 01 – Fonds de soutien relatif aux prêts et contrats financiers structurés à risque | LFI 2023 |  |  | 11 500 000 | 185 850 311 |  | 11 500 000 |
@@ -360,7 +362,8 @@ Indicateur 2.2 : Prélèvement effectué par l'État sur le fonds d'épargne (P
 | + | Prévision indicative 2026 | 658 000 000 | -4,08 % |  | 658 000 000 | -4,08 % |  |
 | 336 – Dotation du Mécanisme européen de stabilité | LFI 2023 | 50 000 000 |  |  | 50 000 000 |  |  |
 | + | PLF 2024 |  | -100,00 % |  |  | -100,00 % |  |
-| › Titre 6 – Dépenses d’intervention | LFI 2023 | 50 000 000 | -100,00 % |  | 50 000 000 | -100,00 % |  |
+| › Titre 6 – Dépenses d’intervention | LFI 2023 | 50 000 000 |  |  | 50 000 000 |  |  |
+| + | PLF 2024 |  | -100,00 % |  |  | -100,00 % |  |
 | 344 – Fonds de soutien relatif aux prêts et contrats financiers structurés à risque | LFI 2023 |  |  | 11 500 000 | 185 850 311 |  | 11 500 000 |
 | + | PLF 2024 |  |  | 11 500 000 | 187 669 310 | \+0,98 % | 11 500 000 |
 | + | Prévision indicative 2025 |  |  | 11 500 000 | 187 669 310 |  | 11 500 000 |

@@ -310,8 +310,8 @@ Le Défenseur des droits disposera de moyens supplémentaires pour achever la mo
 | + | PLF 2023 | 768 570 | \+27,71 % |  | 768 570 | \+27,71 % |  |
 | 359 – Présidence française du Conseil de l'Union européenne en 2022 | LFI 2022 | 23 400 951 |  | 350 000 | 102 560 506 |  | 350 000 |
 | + | PLF 2023 |  | -100,00 % |  |  | -100,00 % |  |
-| 01 – Activités obligatoires et traditionnelles de la | PLF 2023 | 8 761 261 |  |  | 37 715 189 |  |  |
-| Présidence | LFI 2022 |  | -100,00 % |  |  | -100,00 % |  |
+| 01 – Activités obligatoires et traditionnelles de la Présidence | LFI 2022 | 8 761 261 |  |  | 37 715 189 |  |  |
+| + | PLF 2023 |  | -100,00 % |  |  | -100,00 % |  |
 | 02 – Manifestations correspondant à l'initiative propre de la Présidence | LFI 2022 | 10 582 247 |  | 350 000 | 48 479 913 |  | 350 000 |
 | + | PLF 2023 |  | -100,00 % |  |  | -100,00 % |  |
 | 03 – Fonctionnement du SGPFUE et « biens collectifs » | LFI 2022 | 4 057 443 |  |  | 16 365 404 |  |  |
@@ -348,7 +348,8 @@ Le Défenseur des droits disposera de moyens supplémentaires pour achever la mo
 | + | PLF 2023 | 50 098 783 | \+4,92 % |  | 50 120 163 | \+5,46 % |  |
 | + | Prévision indicative 2024 | 51 356 094 | \+2,51 % |  | 51 212 121 | \+2,18 % |  |
 | + | Prévision indicative 2025 | 51 475 257 | \+0,23 % |  | 51 327 299 | \+0,22 % |  |
-| › Titre 7 – Dépenses d’opérations financières | LFI 2022 | 2 449 089 | -100,00 % |  | 2 449 089 | -100,00 % |  |
+| › Titre 7 – Dépenses d’opérations financières | LFI 2022 | 2 449 089 |  |  | 2 449 089 |  |  |
+| + | PLF 2023 |  | -100,00 % |  |  | -100,00 % |  |
 | 308 – Protection des droits et libertés | LFI 2022 | 117 054 696 |  |  | 117 514 506 |  |  |
 | + | PLF 2023 | 127 164 029 | \+8,64 % |  | 127 586 169 | \+8,57 % |  |
 | + | Prévision indicative 2024 | 135 270 064 | \+6,37 % |  | 132 687 613 | \+4,00 % |  |
@@ -371,8 +372,10 @@ Le Défenseur des droits disposera de moyens supplémentaires pour achever la mo
 | + | Prévision indicative 2025 | 51 416 333 | \+1,77 % |  | 51 416 333 | \+1,77 % |  |
 | 359 – Présidence française du Conseil de l'Union européenne en 2022 | LFI 2022 | 23 400 951 |  | 350 000 | 102 560 506 |  | 350 000 |
 | + | PLF 2023 |  | -100,00 % |  |  | -100,00 % |  |
-| › Titre 2 – Dépenses de personnel | LFI 2022 | 2 294 323 | -100,00 % |  | 2 294 323 | -100,00 % |  |
-| › Titre 3 – Dépenses de fonctionnement | LFI 2022 | 21 106 628 | -100,00 % | 350 000 | 100 266 183 | -100,00 % | 350 000 |
+| › Titre 2 – Dépenses de personnel | LFI 2022 | 2 294 323 |  |  | 2 294 323 |  |  |
+| + | PLF 2023 |  | -100,00 % |  |  | -100,00 % |  |
+| › Titre 3 – Dépenses de fonctionnement | LFI 2022 | 21 106 628 |  | 350 000 | 100 266 183 |  | 350 000 |
+| + | PLF 2023 |  | -100,00 % |  |  | -100,00 % |  |
 | Totaux | LFI 2022 | 849 646 426 |  | 22 311 469 | 959 953 079 |  | 22 311 469 |
 | + | PLF 2023 | 937 728 766 | \+10,37 % | 36 379 018 | 925 514 724 | -3,59 % | 36 379 018 |
 | + | Prévision indicative 2024 | 935 361 171 | -0,25 % | 36 379 018 | 965 730 979 | \+4,35 % | 36 379 018 |

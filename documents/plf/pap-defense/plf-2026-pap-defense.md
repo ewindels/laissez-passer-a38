@@ -334,7 +334,8 @@ La maîtrise des risques du programme 146 passe par un contrôle systématique d
 | + | PLF 2026 | 69 508 557 | -17,96 % |  | 75 157 208 | -1,05 % |  |
 | › 01-14 – Systèmes d'information et de communication | LFI 2025 | 607 821 114 |  |  | 557 361 781 |  |  |
 | + | PLF 2026 |  | -100,00 % |  |  | -100,00 % |  |
-| › 01-21 – Infrastructures SIC | LFI 2025 | 27 300 186 | -100,00 % |  | 27 449 861 | -100,00 % |  |
+| › 01-21 – Infrastructures SIC | LFI 2025 | 27 300 186 |  |  | 27 449 861 |  |  |
+| + | PLF 2026 |  | -100,00 % |  |  | -100,00 % |  |
 | › 01-22 – Numérique opérationnel interarmées | PLF 2026 | 40 149 400 |  |  | 17 003 652 |  |  |
 | 02 – Préparation des forces terrestres | LFI 2025 | 2 757 164 248 |  | 5 997 000 | 2 210 607 675 |  | 5 997 000 |
 | + | PLF 2026 | 3 141 570 292 | \+13,94 % | 5 997 000 | 2 530 252 724 | \+14,46 % | 5 997 000 |
@@ -568,7 +569,8 @@ La maîtrise des risques du programme 146 passe par un contrôle systématique d
 | + | PLF 2026 | 13 380 899 772 | \+350,52 % | 50 499 635 | 4 200 423 111 | \+32,04 % | 50 499 635 |
 | › 07-22 – Commander et conduire - Hébergerment-Cloud | LFI 2025 |  |  |  | 1 876 766 |  |  |
 | + | PLF 2026 | 100 000 000 |  |  | 10 356 890 | \+451,85 % |  |
-| › 07-23 – Commander et conduire - ARTEMIS IA | LFI 2025 | 56 000 000 | -100,00 % |  | 43 228 489 | -100,00 % |  |
+| › 07-23 – Commander et conduire - ARTEMIS IA | LFI 2025 | 56 000 000 |  |  | 43 228 489 |  |  |
+| + | PLF 2026 |  | -100,00 % |  |  | -100,00 % |  |
 | › 07-24 – Commander et conduire - Système de commandement et de conduite des opérations aériennes (SCCOA) | LFI 2025 | 509 720 000 |  |  | 314 417 636 |  |  |
 | + | PLF 2026 | 402 100 000 | -21,11 % |  | 339 251 084 | \+7,90 % |  |
 | › 07-25 – Commander et conduire - Système d'information TERRE | LFI 2025 | 103 040 000 |  |  | 55 577 730 |  |  |
@@ -584,7 +586,8 @@ La maîtrise des risques du programme 146 passe par un contrôle systématique d
 | › 07-35 – Communiquer - Autres opérations | LFI 2025 | 104 920 000 |  |  | 192 064 913 |  |  |
 | + | PLF 2026 | 211 636 800 | \+101,71 % | 250 000 | 227 099 046 | \+18,24 % | 250 000 |
 | › 07-36 – Communiquer - CONTACT | PLF 2026 | 50 000 000 724 000 000 | \+1 348,00 % |  | 276 578 458 268 470 156 | -2,93 % |  |
-| › 07-37 – Communiquer - DESCARTES | LFI 2025 | 210 080 000 | -100,00 % |  | 88 405 286 | -100,00 % |  |
+| › 07-37 – Communiquer - DESCARTES | LFI 2025 | 210 080 000 |  |  | 88 405 286 |  |  |
+| + | PLF 2026 |  | -100,00 % |  |  | -100,00 % |  |
 | › 07-42 – Espace - Renseigner, surveiller, acquérir et reconnaître - ROEM | LFI 2025 | 269 500 000 |  |  | 16 601 518 |  |  |
 | + | PLF 2026 | 235 470 000 | -12,63 % |  | 37 504 018 | \+125,91 % |  |
 | › 07-43 – Espace - Communiquer - Moyens de communication satellitaire | LFI 2025 | 173 340 000 |  |  | 385 960 650 |  | 10 800 000 |
@@ -619,7 +622,8 @@ La maîtrise des risques du programme 146 passe par un contrôle systématique d
 | + | PLF 2026 | 4 332 627 | \+22,74 % |  | 210 473 078 | \+123,71 % |  |
 | › 08-45 – Assurer la mobilité - HIL | LFI 2025 | 76 000 000 |  |  | 168 584 501 |  |  |
 | + | PLF 2026 | 75 809 682 | -0,25 % |  | 333 041 104 | \+97,55 % |  |
-| › 08-46 – Assurer la mobilité - Rénovation Cougar | LFI 2025 |  |  |  | 433 393 | -100,00 % |  |
+| › 08-46 – Assurer la mobilité - Rénovation Cougar | LFI 2025 |  |  |  | 433 393 |  |  |
+| + | PLF 2026 |  |  |  |  | -100,00 % |  |
 | › 08-47 – Assurer la mobilité - Hélicoptère NH 90 | LFI 2025 | 45 000 000 |  |  | 238 920 145 |  | 9 900 000 |
 | + | PLF 2026 | 2 300 000 | -94,89 % |  | 365 106 394 | \+52,82 % |  |
 | › 08-48 – Assurer la mobilité - Autres opérations | LFI 2025 | 254 810 000 |  |  | 116 072 193 |  |  |
@@ -691,7 +695,8 @@ La maîtrise des risques du programme 146 passe par un contrôle systématique d
 | + | PLF 2026 | 1 040 000 000 |  |  | 580 581 865 | \+143,89 % |  |
 | › 10-86 – Assurer la protection des forces et des sites - Autres opérations et assurer la protection de l'homme | LFI 2025 | 521 469 314 |  |  | 404 163 565 |  |  |
 | + | PLF 2026 | 1 822 133 066 | \+249,42 % |  | 532 505 529 | \+31,75 % |  |
-| › 10-87 – Assurer la protection de l'homme - e-SAN | LFI 2025 |  |  |  | 6 596 549 | -100,00 % |  |
+| › 10-87 – Assurer la protection de l'homme - e-SAN | LFI 2025 |  |  |  | 6 596 549 |  |  |
+| + | PLF 2026 |  |  |  |  | -100,00 % |  |
 | › 10-88 – Assurer la sûreté des approches, la sécurité de l'Etat, de la nation et des citoyens - BALLASTIERES | LFI 2025 | 7 200 000 |  |  | 6 689 459 |  |  |
 | + | PLF 2026 | 40 370 000 | \+460,69 % |  | 13 766 848 | \+105,80 % |  |
 | › 10-89 – Assurer la protection des forces et des sites - LAD | LFI 2025 |  |  |  | 89 936 701 |  |  |

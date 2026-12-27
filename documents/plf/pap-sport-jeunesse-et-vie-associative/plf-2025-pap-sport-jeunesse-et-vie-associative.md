@@ -289,7 +289,8 @@ L’appui aux associations est renforcé avec le chantier « Simplifier la vie d
 | + | PLF 2025 | 479 946 290 | -15,03 % | 15 000 | 375 966 423 | -32,97 % | 15 000 |
 | + | Prévision indicative 2026 | 483 728 229 | \+0,79 % |  | 399 629 915 | \+6,29 % |  |
 | + | Prévision indicative 2027 | 378 527 110 | -21,75 % |  | 394 540 474 | -1,27 % |  |
-| › Titre 7 – Dépenses d’opérations financières | LFI 2024 |  |  |  | 652 800 | -100,00 % |  |
+| › Titre 7 – Dépenses d’opérations financières | LFI 2024 |  |  |  | 652 800 |  |  |
+| + | PLF 2025 |  |  |  |  | -100,00 % |  |
 | 163 – Jeunesse et vie associative | LFI 2024 | 901 070 841 |  | 37 500 000 | 901 070 841 |  | 37 500 000 |
 | + | PLF 2025 | 937 301 987 | \+4,02 % | 35 000 000 | 937 301 987 | \+4,02 % | 35 000 000 |
 | + | Prévision indicative 2026 | 910 514 382 | -2,86 % | 35 000 000 | 910 514 382 | -2,86 % | 35 000 000 |

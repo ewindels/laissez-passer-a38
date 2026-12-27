@@ -232,7 +232,8 @@ Cet indicateur se mesure selon la moyenne des frais généraux consolidés au p�
 | + | PLF 2027 | 234 421 635 | -17,36 % |  | 234 421 635 | -17,36 % |  |
 | › 10-01 – Action humanitaire bilatérale | LFI 2026 | 235 421 635 |  |  | 235 421 635 |  |  |
 | + | PLF 2027 | 234 421 635 | -0,42 % |  | 234 421 635 | -0,42 % |  |
-| › 10-02 – Action humanitaire multilatérale | LFI 2026 | 48 242 138 | -100,00 % |  | 48 242 138 | -100,00 % |  |
+| › 10-02 – Action humanitaire multilatérale | LFI 2026 | 48 242 138 |  |  | 48 242 138 |  |  |
+| + | PLF 2027 |  | -100,00 % |  |  | -100,00 % |  |
 | 370 – Restitution des « biens mal acquis » | PLF 2027 | 22 000 000 |  |  |  |  |  |
 | 01 – BMA Coopération bilatérale | PLF 2027 | 22 000 000 |  |  |  |  |  |
 | 384 – Fonds de solidarité pour le développement | LFI 2026 | 1 843 685 704 |  |  | 738 000 000 |  |  |

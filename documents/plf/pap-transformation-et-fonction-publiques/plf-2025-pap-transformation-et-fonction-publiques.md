@@ -226,7 +226,8 @@ En 2025, plusieurs chantiers emblématiques en matière de transformation et de 
 | + | PLF 2025 | 7 000 000 | -80,56 % |  | 24 452 184 | \+13,79 % |  |
 | 12 – Travaux et gros entretien à la charge du propriétaire | LFI 2024 | 368 288 480 |  |  | 227 774 548 |  |  |
 | + | PLF 2025 | 646 456 624 | \+75,53 % |  | 281 100 618 | \+23,41 % |  |
-| 13 – Acquisitions, construction | LFI 2024 | 9 054 905 | -100,00 % |  | 29 003 572 | -100,00 % |  |
+| 13 – Acquisitions, construction | LFI 2024 | 9 054 905 |  |  | 29 003 572 |  |  |
+| + | PLF 2025 |  | -100,00 % |  |  | -100,00 % |  |
 | 14 – Résilience | LFI 2024 | 296 500 000 |  |  | 249 601 498 |  |  |
 | + | PLF 2025 | 21 500 000 | -92,75 % |  | 54 747 303 | -78,07 % |  |
 | 349 – Transformation publique | LFI 2024 | 145 463 360 |  |  | 162 824 233 |  |  |
@@ -237,7 +238,8 @@ En 2025, plusieurs chantiers emblématiques en matière de transformation et de 
 | + | PLF 2025 | 22 450 000 | \+8,72 % |  | 22 450 000 | \+8,72 % |  |
 | 04 – Renouveau démocratique | LFI 2024 | 1 800 000 |  |  | 1 800 000 |  |  |
 | + | PLF 2025 | 1 500 000 | -16,67 % |  | 1 500 000 | -16,67 % |  |
-| 352 – Innovation et transformation numériques | LFI 2024 | 74 100 000 | -100,00 % | 750 000 | 74 100 000 | -100,00 % | 750 000 |
+| 352 – Innovation et transformation numériques | LFI 2024 | 74 100 000 |  | 750 000 | 74 100 000 |  | 750 000 |
+| + | PLF 2025 |  | -100,00 % |  |  | -100,00 % |  |
 | 01 – Fonds pour l'accélération du financement des start-up d'État | LFI 2024 | 70 800 000 |  | 750 000 | 70 800 000 |  | 750 000 |
 | + | PLF 2025 |  | -100,00 % |  |  | -100,00 % |  |
 | 02 – Soutien au recrutement de profils rares dédiés à l'innovation numérique | LFI 2024 | 3 300 000 |  |  | 3 300 000 |  |  |

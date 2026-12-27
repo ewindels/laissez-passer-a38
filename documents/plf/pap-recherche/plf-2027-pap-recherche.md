@@ -993,10 +993,12 @@ En parallèle, le travail de fond sur la mise à disposition à la communauté s
 | + | PLF 2027 | 241 687 687 | 0,00 % |  | 241 687 687 | 0,00 % |  |
 | 03 – Soutien de la recherche industrielle stratégique | LFI 2026 | 39 854 |  |  | 39 854 |  |  |
 | + | PLF 2027 |  | -100,00 % |  |  | -100,00 % |  |
-| 191 – Recherche duale (civile et militaire) | LFI 2026 | 149 413 489 | -100,00 % |  | 149 413 489 | -100,00 % |  |
-| 01 – Recherche duale en lutte contre la menace | PLF 2027 | 11 951 255 |  |  | 11 951 255 |  |  |
-| NRBC-E | LFI 2026 |  | -100,00 % |  |  | -100,00 % |  |
-| 03 – Recherche duale dans le domaine aérospatial | LFI 2026 | 127 186 115 | -100,00 % |  | 127 186 115 | -100,00 % |  |
+| 191 – Recherche duale (civile et militaire) | LFI 2026 | 149 413 489 |  |  | 149 413 489 |  |  |
+| + | PLF 2027 |  | -100,00 % |  |  | -100,00 % |  |
+| 01 – Recherche duale en lutte contre la menace NRBC-E | LFI 2026 | 11 951 255 |  |  | 11 951 255 |  |  |
+| + | PLF 2027 |  | -100,00 % |  |  | -100,00 % |  |
+| 03 – Recherche duale dans le domaine aérospatial | LFI 2026 | 127 186 115 |  |  | 127 186 115 |  |  |
+| + | PLF 2027 |  | -100,00 % |  |  | -100,00 % |  |
 | 04 – Autres recherches et développements technologiques duaux | LFI 2026 | 10 276 119 |  |  | 10 276 119 |  |  |
 | + | PLF 2027 |  | -100,00 % |  |  | -100,00 % |  |
 | 142 – Enseignement supérieur et recherche agricoles | LFI 2026 | 468 009 830 |  |  | 426 640 438 |  |  |

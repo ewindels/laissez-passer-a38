@@ -352,8 +352,10 @@ Champ : personnes de 15 à 64 ans vivant en logement ordinaire.
 | + | PLF 2024 | 7 425 866 323 | -2,81 % | 50 000 000 | 7 432 175 317 | -0,15 % | 50 000 000 |
 | 01 – Indemnisation des demandeurs d'emploi | LFI 2023 | 3 103 269 048 |  |  | 3 103 269 048 |  |  |
 | + | PLF 2024 | 1 725 706 838 | -44,39 % |  | 1 725 706 838 | -44,39 % |  |
-| › 01-01 – Indemnisation des demandeurs d'emploi | LFI 2023 | 1 847 822 200 | -100,00 % |  | 1 847 822 200 | -100,00 % |  |
-| › 01-02 – Coordination du service public de l'emploi | LFI 2023 | 1 255 446 848 | -100,00 % |  | 1 255 446 848 | -100,00 % |  |
+| › 01-01 – Indemnisation des demandeurs d'emploi | LFI 2023 | 1 847 822 200 |  |  | 1 847 822 200 |  |  |
+| + | PLF 2024 |  | -100,00 % |  |  | -100,00 % |  |
+| › 01-02 – Coordination du service public de l'emploi | LFI 2023 | 1 255 446 848 |  |  | 1 255 446 848 |  |  |
+| + | PLF 2024 |  | -100,00 % |  |  | -100,00 % |  |
 | 02 – Structures de mise en oeuvre de la politique de l'emploi | LFI 2023 | 4 537 137 922 |  |  | 4 309 036 548 |  |  |
 | + | PLF 2024 | 2 151 917 737 | -52,57 % |  | 2 157 239 408 | -49,94 % |  |
 | › 02-01 – Financement du service public de l'emploi | LFI 2023 | 766 374 414 |  |  | 527 741 384 |  |  |

@@ -406,7 +406,8 @@ Dans leur conception, les actions du PIA et de France 2030 visent à financer de
 | + | PLF 2026 |  |  |  | 32 161 600 | \+560,41 % |  |
 | + | Prévision indicative 2027 |  |  |  | 34 287 500 | \+6,61 % |  |
 | + | Prévision indicative 2028 |  |  |  | 22 071 000 | -35,63 % |  |
-| › Titre 7 – Dépenses d’opérations financières | LFI 2025 |  |  |  | 2 000 000 | -100,00 % |  |
+| › Titre 7 – Dépenses d’opérations financières | LFI 2025 |  |  |  | 2 000 000 |  |  |
+| + | PLF 2026 |  |  |  |  | -100,00 % |  |
 | 423 – Accélération de la modernisation des entreprises | LFI 2025 |  |  |  | 149 400 459 |  |  |
 | + | PLF 2026 |  |  |  | 136 660 000 | -8,53 % |  |
 | + | Prévision indicative 2027 |  |  |  | 19 320 000 | -85,86 % |  |

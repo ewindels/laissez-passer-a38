@@ -320,14 +320,18 @@ Ce délai est mesuré entre la date de dépôt de la demande auprès du poste di
 | 12 – Présidence française du G7 | PLF 2026 | 20 000 000 |  |  | 20 000 000 |  |  |
 | 185 – Diplomatie culturelle et d'influence | LFI 2025 | 651 744 733 |  | 2 000 000 | 651 744 733 |  | 2 000 000 |
 | + | PLF 2026 | 605 940 405 | -7,03 % | 2 000 000 | 605 940 405 | -7,03 % | 2 000 000 |
-| 01 – Appui au réseau | LFI 2025 | 44 897 874 | -100,00 % | 2 000 000 | 44 897 874 | -100,00 % | 2 000 000 |
+| 01 – Appui au réseau | LFI 2025 | 44 897 874 |  | 2 000 000 | 44 897 874 |  | 2 000 000 |
+| + | PLF 2026 |  | -100,00 % |  |  | -100,00 % |  |
 | 02 – Coopération culturelle et promotion du français | LFI 2025 | 75 569 580 |  |  | 75 569 580 |  |  |
 | + | PLF 2026 |  | -100,00 % |  |  | -100,00 % |  |
-| 03 – Objectifs de développement durable | LFI 2025 | 1 769 355 | -100,00 % |  | 1 769 355 | -100,00 % |  |
-| 04 – Enseignement supérieur et recherche | LFI 2025 | 100 869 959 | -100,00 % |  | 100 869 959 | -100,00 % |  |
+| 03 – Objectifs de développement durable | LFI 2025 | 1 769 355 |  |  | 1 769 355 |  |  |
+| + | PLF 2026 |  | -100,00 % |  |  | -100,00 % |  |
+| 04 – Enseignement supérieur et recherche | LFI 2025 | 100 869 959 |  |  | 100 869 959 |  |  |
+| + | PLF 2026 |  | -100,00 % |  |  | -100,00 % |  |
 | 05 – Agence pour l'enseignement français à l'étranger | LFI 2025 | 423 637 965 |  |  | 423 637 965 |  |  |
 | + | PLF 2026 |  | -100,00 % |  |  | -100,00 % |  |
-| 07 – Diplomatie économique et attractivité | LFI 2025 | 5 000 000 | -100,00 % |  | 5 000 000 | -100,00 % |  |
+| 07 – Diplomatie économique et attractivité | LFI 2025 | 5 000 000 |  |  | 5 000 000 |  |  |
+| + | PLF 2026 |  | -100,00 % |  |  | -100,00 % |  |
 | 08 – Appui au réseau culturel et de coopération | PLF 2026 | 103 445 956 |  | 2 000 000 | 103 445 956 |  | 2 000 000 |
 | 09 – Mobilité étudiante | PLF 2026 | 56 272 657 |  |  | 56 272 657 |  |  |
 | 10 – Opérateurs | PLF 2026 | 420 542 722 |  |  | 420 542 722 |  |  |

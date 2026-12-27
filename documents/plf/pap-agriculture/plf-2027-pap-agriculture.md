@@ -358,7 +358,8 @@ Les cibles annuelles 2026 et 2027 sont calculées suivant une trajectoire linéa
 | + | PLF 2027 | 517 263 702 | \+8,18 % |  | 517 263 702 | \+8,18 % |  |
 | 29 – Planification écologique | LFI 2026 | 132 638 068 |  |  | 182 538 346 |  |  |
 | + | PLF 2027 | 41 236 147 | -68,91 % |  | 68 848 238 | -62,28 % |  |
-| › 29-01 – Plan haies | LFI 2026 | 118 524 887 | -100,00 % |  | 178 337 296 | -100,00 % |  |
+| › 29-01 – Plan haies | LFI 2026 | 118 524 887 |  |  | 178 337 296 |  |  |
+| + | PLF 2027 |  | -100,00 % |  |  | -100,00 % |  |
 | 206 – Sécurité et qualité sanitaires de l'alimentation | LFI 2026 | 833 796 454 |  | 32 699 940 | 832 757 173 |  | 32 699 940 |
 | + | PLF 2027 | 822 700 202 | -1,33 % | 47 998 536 | 819 608 657 | -1,58 % | 47 998 536 |
 | 01 – Santé, qualité et protection des végétaux | LFI 2026 | 33 161 428 |  | 742 968 | 33 006 259 |  | 742 968 |
@@ -387,8 +388,8 @@ Les cibles annuelles 2026 et 2027 sont calculées suivant une trajectoire linéa
 | + | PLF 2027 | 315 561 934 | -1,57 % | 2 112 339 | 315 296 957 | -1,56 % | 2 112 339 |
 | 04 – Moyens communs | LFI 2026 | 83 073 132 |  |  | 94 271 225 |  | 278 078 |
 | + | PLF 2027 | 80 075 572 | -3,61 % | 550 845 | 93 201 458 | -1,13 % | 550 845 |
-| 381 – Allègements du coût du travail en agriculture | PLF 2027 | 449 000 000 |  |  | 449 000 000 |  |  |
-| (TODE-AG) | LFI 2026 |  | -100,00 % |  |  | -100,00 % |  |
+| 381 – Allègements du coût du travail en agriculture (TODE-AG) | LFI 2026 | 449 000 000 |  |  | 449 000 000 |  |  |
+| + | PLF 2027 |  | -100,00 % |  |  | -100,00 % |  |
 | 01 – Allègements de cotisations et contributions sociales | LFI 2026 | 449 000 000 |  |  | 449 000 000 |  |  |
 | + | PLF 2027 |  | -100,00 % |  |  | -100,00 % |  |
 | Totaux | LFI 2026 | 4 088 479 055 |  | 33 659 940 | 4 125 856 189 |  | 40 857 188 |

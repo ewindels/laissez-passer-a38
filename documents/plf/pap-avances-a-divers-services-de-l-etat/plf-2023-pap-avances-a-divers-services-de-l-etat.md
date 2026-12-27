@@ -518,7 +518,8 @@ Un remboursement de 20 M€ par FranceAgrimer est attendu en 2025 au titre d’
 | + | Prévision indicative 2025 | 15 000 000 |  |  | 15 000 000 |  |  |
 | 826 – Prêts aux exploitants d'aéroports touchés par la crise de covid-19 au titre des dépenses de sûreté-sécurité | LFI 2022 | 150 000 000 |  |  | 150 000 000 |  |  |
 | + | PLF 2023 |  | -100,00 % |  |  | -100,00 % |  |
-| › Titre 7 – Dépenses d’opérations financières | LFI 2022 | 150 000 000 | -100,00 % |  | 150 000 000 | -100,00 % |  |
+| › Titre 7 – Dépenses d’opérations financières | LFI 2022 | 150 000 000 |  |  | 150 000 000 |  |  |
+| + | PLF 2023 |  | -100,00 % |  |  | -100,00 % |  |
 | 829 – Prêts destinés au financement des infrastructures de transports collectifs du quotidien de la métropole d'Aix-Marseille-Provence | LFI 2022 | 744 000 000 |  |  | 100 000 000 |  |  |
 | + | PLF 2023 |  | -100,00 % |  | 100 000 000 |  |  |
 | + | Prévision indicative 2024 |  |  |  | 100 000 000 |  |  |

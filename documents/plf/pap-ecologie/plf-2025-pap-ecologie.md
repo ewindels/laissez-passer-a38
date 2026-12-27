@@ -594,8 +594,10 @@ Entre 1990 et 2023, les émissions de gaz à effet de serre brutes en France (ho
 | + | PLF 2025 | 6 075 530 | -48,07 % |  | 6 075 530 | -48,07 % |  |
 | › 14-03 – Autres dispositifs de lutte contre la précarité énergétique | LFI 2024 | 6 500 000 |  |  | 6 500 000 |  |  |
 | + | PLF 2025 | 7 233 029 | \+11,28 % |  | 7 233 029 | \+11,28 % |  |
-| 15 – Frais divers | LFI 2024 | 404 922 | -100,00 % |  | 404 922 | -100,00 % |  |
-| › 15-02 – Frais d'intermédiation | LFI 2024 | 404 922 | -100,00 % |  | 404 922 | -100,00 % |  |
+| 15 – Frais divers | LFI 2024 | 404 922 |  |  | 404 922 |  |  |
+| + | PLF 2025 |  | -100,00 % |  |  | -100,00 % |  |
+| › 15-02 – Frais d'intermédiation | LFI 2024 | 404 922 |  |  | 404 922 |  |  |
+| + | PLF 2025 |  | -100,00 % |  |  | -100,00 % |  |
 | 17 – Mesures exceptionnelles de protection des consommateurs | LFI 2024 | 1 558 258 647 |  |  | 1 558 258 647 |  |  |
 | + | PLF 2025 | 336 582 215 | -78,40 % |  | 336 582 215 | -78,40 % |  |
 | › 17-01 – Mesures à destination des consommateurs d'électricité | LFI 2024 | 1 258 258 647 |  |  | 1 258 258 647 |  |  |
@@ -721,7 +723,8 @@ Entre 1990 et 2023, les émissions de gaz à effet de serre brutes en France (ho
 | + | PLF 2025 | 1 311 727 135 | -3,33 % | 5 599 200 | 1 308 665 346 | -3,67 % | 6 575 800 |
 | + | Prévision indicative 2026 | 1 391 485 112 | \+6,08 % | 5 440 000 | 1 388 423 323 | \+6,09 % | 5 440 000 |
 | + | Prévision indicative 2027 | 1 431 818 171 | \+2,90 % | 5 440 000 | 1 428 756 382 | \+2,90 % | 5 440 000 |
-| › Titre 2 – Dépenses de personnel | LFI 2024 | 57 036 316 | -100,00 % |  | 57 036 316 | -100,00 % |  |
+| › Titre 2 – Dépenses de personnel | LFI 2024 | 57 036 316 |  |  | 57 036 316 |  |  |
+| + | PLF 2025 |  | -100,00 % |  |  | -100,00 % |  |
 | › Titre 3 – Dépenses de fonctionnement | LFI 2024 | 1 052 718 844 |  | 4 379 000 | 1 050 468 844 |  | 4 600 920 |
 | + | PLF 2025 | 1 072 386 805 | \+1,87 % | 5 599 200 | 1 077 786 805 | \+2,60 % | 5 794 520 |
 | + | Prévision indicative 2026 | 1 152 144 782 | \+7,44 % | 5 440 000 | 1 157 544 782 | \+7,40 % | 5 440 000 |

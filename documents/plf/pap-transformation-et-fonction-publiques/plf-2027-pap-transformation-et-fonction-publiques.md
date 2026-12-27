@@ -183,7 +183,8 @@ Le plan « Notre IA » doit passer de l’expérimentation à une diffusion maî
 | 12 – Travaux et gros entretien à la charge du propriétaire | LFI 2026 | 211 292 748 |  |  | 142 705 814 |  |  |
 | + | PLF 2027 | 48 393 756 | -77,10 % |  | 222 712 048 | \+56,06 % |  |
 | 13 – Acquisitions, construction | PLF 2027 | 748 000 |  |  | 5 644 000 |  |  |
-| 14 – Résilience | LFI 2026 |  |  |  | 40 359 999 | -100,00 % |  |
+| 14 – Résilience | LFI 2026 |  |  |  | 40 359 999 |  |  |
+| + | PLF 2027 |  |  |  |  | -100,00 % |  |
 | 349 – Accès, qualité et transformation des services publics | LFI 2026 | 42 552 313 |  |  | 38 552 313 |  |  |
 | + | PLF 2027 | 44 856 031 | \+5,41 % |  | 52 519 031 | \+36,23 % |  |
 | 01 – Fonds pour la transformation de l'action publique | LFI 2026 | 22 602 313 |  |  | 18 602 313 |  |  |
@@ -204,7 +205,8 @@ Le plan « Notre IA » doit passer de l’expérimentation à une diffusion maî
 | + | PLF 2027 |  | -100,00 % |  |  | -100,00 % |  |
 | 01 – Accompagnement des transformations des ressources humaines (DGAFP/CISIRH) | LFI 2026 | 35 778 938 |  |  | 35 778 938 |  |  |
 | + | PLF 2027 |  | -100,00 % |  |  | -100,00 % |  |
-| 02 – Pilotage des actions de modernisation (DITP) | LFI 2026 | 17 078 245 | -100,00 % |  | 17 078 245 | -100,00 % |  |
+| 02 – Pilotage des actions de modernisation (DITP) | LFI 2026 | 17 078 245 |  |  | 17 078 245 |  |  |
+| + | PLF 2027 |  | -100,00 % |  |  | -100,00 % |  |
 | Totaux | LFI 2026 | 537 213 328 |  | 6 000 000 | 518 293 247 |  | 6 000 000 |
 | + | PLF 2027 | 327 144 499 | -39,10 % | 6 326 736 | 516 393 391 | -0,37 % | 6 326 736 |
 <!-- /tableau -->
@@ -271,7 +273,8 @@ Le plan « Notre IA » doit passer de l’expérimentation à une diffusion maî
 | + | Prévision indicative 2029 | 48 705 606 | \+2,10 % |  | 48 705 561 | \+2,10 % |  |
 | 368 – Conduite et pilotage de la transformation et de la fonction publiques | LFI 2026 | 52 857 183 |  |  | 52 857 183 |  |  |
 | + | PLF 2027 |  | -100,00 % |  |  | -100,00 % |  |
-| › Titre 2 – Dépenses de personnel | LFI 2026 | 52 857 183 | -100,00 % |  | 52 857 183 | -100,00 % |  |
+| › Titre 2 – Dépenses de personnel | LFI 2026 | 52 857 183 |  |  | 52 857 183 |  |  |
+| + | PLF 2027 |  | -100,00 % |  |  | -100,00 % |  |
 | Totaux | LFI 2026 | 537 213 328 |  | 6 000 000 | 518 293 247 |  | 6 000 000 |
 | + | PLF 2027 | 327 144 499 | -39,10 % | 6 326 736 | 516 393 391 | -0,37 % | 6 326 736 |
 | + | Prévision indicative 2028 | 300 119 267 | -8,26 % | 6 000 000 | 467 598 616 | -9,45 % | 6 000 000 |

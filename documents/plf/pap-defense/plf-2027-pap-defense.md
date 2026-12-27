@@ -410,7 +410,8 @@ La maîtrise des risques du programme 146 passe par un contrôle systématique d
 | › 06-01 – Surcoûts liés aux opérations extérieures | PLF 2027 | 540 000 000 |  |  | 540 000 000 |  |  |
 | › 06-02 – Surcoûts liés aux opérations intérieures | PLF 2027 | 60 000 000 |  |  | 60 000 000 |  |  |
 | › 06-03 – Surcoûts liés aux missions de réassurance de l'OTAN sur le Flanc-Est | PLF 2027 | 300 000 000 |  |  | 300 000 000 |  |  |
-| 07 – Surcoûts liés aux opérations intérieures | LFI 2026 | 30 000 000 | -100,00 % |  | 30 000 000 | -100,00 % |  |
+| 07 – Surcoûts liés aux opérations intérieures | LFI 2026 | 30 000 000 |  |  | 30 000 000 |  |  |
+| + | PLF 2027 |  | -100,00 % |  |  | -100,00 % |  |
 | 08 – Numérique de défense | LFI 2026 | 1 071 032 359 |  |  | 838 503 228 |  |  |
 | + | PLF 2027 | 951 016 345 | -11,21 % |  | 1 044 814 841 | \+24,60 % |  |
 | › 08-01 – Numérique de défense - socle | LFI 2026 | 1 038 171 919 |  |  | 814 899 985 |  |  |
@@ -721,7 +722,8 @@ La maîtrise des risques du programme 146 passe par un contrôle systématique d
 | + | PLF 2027 | 145 470 655 | -1,71 % | 53 110 581 | 120 711 673 | \+9,49 % | 53 110 581 |
 | › 11-90 – Investissements pour les opérations d'armement | LFI 2026 | 244 921 000 |  |  | 238 082 896 |  |  |
 | + | PLF 2027 | 413 398 854 | \+68,79 % |  | 287 421 834 | \+20,72 % |  |
-| 13 – Soutien à l’effort de défense de pays tiers | LFI 2026 | 31 600 000 | -100,00 % |  | 57 412 347 | -100,00 % |  |
+| 13 – Soutien à l’effort de défense de pays tiers | LFI 2026 | 31 600 000 |  |  | 57 412 347 |  |  |
+| + | PLF 2027 |  | -100,00 % |  |  | -100,00 % |  |
 | 14 – Acquisitions d’équipements militaires par subsidiarité par les armées | PLF 2027 | 105 000 000 |  |  | 105 000 000 |  |  |
 | › 14-01 – Acquisitions d’équipements militaires par subsidiarité – Terre | PLF 2027 | 35 000 000 |  |  | 35 000 000 |  |  |
 | › 14-02 – Acquisitions d’équipements militaires par subsidiarité – Marine | PLF 2027 | 35 000 000 |  |  | 35 000 000 |  |  |

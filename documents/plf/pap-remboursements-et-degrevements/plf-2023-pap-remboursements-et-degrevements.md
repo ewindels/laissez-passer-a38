@@ -175,7 +175,8 @@ En tout état de cause, ces indicateurs font souvent partie de batteries de crit
 | + | PLF 2023 | 2 016 000 000 | \+1,24 % |  | 2 016 000 000 | \+1,24 % |  |
 | › 12-05 – Taxe intérieure de consommation sur le gaz naturel | LFI 2022 | 3 000 000 |  |  | 3 000 000 |  |  |
 | + | PLF 2023 | 3 000 000 |  |  | 3 000 000 |  |  |
-| › 12-06 – Contribution pour l'audiovisuel public | LFI 2022 | 560 800 000 | -100,00 % |  | 560 800 000 | -100,00 % |  |
+| › 12-06 – Contribution pour l'audiovisuel public | LFI 2022 | 560 800 000 |  |  | 560 800 000 |  |  |
+| + | PLF 2023 |  | -100,00 % |  |  | -100,00 % |  |
 | › 12-08 – Acomptes de crédits et de réductions d'impôts sur le revenu | LFI 2022 | 5 597 000 000 |  |  | 5 597 000 000 |  |  |
 | + | PLF 2023 | 5 487 000 000 | -1,97 % |  | 5 487 000 000 | -1,97 % |  |
 | › 12-09 – Taxe intérieure sur la consommation finale d'électricité | LFI 2022 | 205 000 000 |  |  | 205 000 000 |  |  |

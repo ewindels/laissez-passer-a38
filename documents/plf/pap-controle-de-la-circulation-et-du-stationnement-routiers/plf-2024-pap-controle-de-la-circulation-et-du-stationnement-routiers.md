@@ -325,7 +325,8 @@ En conséquence, plus de 60 % des recettes affectées au CAS « Contrôle de l
 | Titre 5 – Dépenses d’investissement | PLF 2024 | 1 000 000 |  |  | 1 000 000 |  |  |
 | + | Prévision indicative 2025 | 1 000 000 |  |  | 1 000 000 |  |  |
 | + | Prévision indicative 2026 | 1 000 000 |  |  | 1 000 000 |  |  |
-| Titre 7 – Dépenses d’opérations financières | LFI 2023 | 1 000 000 | -100,00 % |  | 1 000 000 | -100,00 % |  |
+| Titre 7 – Dépenses d’opérations financières | LFI 2023 | 1 000 000 |  |  | 1 000 000 |  |  |
+| + | PLF 2024 |  | -100,00 % |  |  | -100,00 % |  |
 | 754 – Contribution à l'équipement des collectivités territoriales pour l'amélioration des transports en commun, de la sécurité et de la circulation routières | LFI 2023 | 656 441 463 |  |  | 656 441 463 |  |  |
 | + | PLF 2024 | 666 844 266 | \+1,58 % |  | 666 844 266 | \+1,58 % |  |
 | + | Prévision indicative 2025 | 666 844 266 |  |  | 666 844 266 |  |  |

@@ -601,7 +601,8 @@ Un remboursement de 6 M€ par FranceAgrimer est attendu en 2026 au titre d’u
 | + | Prévision indicative 2026 | 15 000 000 |  |  | 15 000 000 |  |  |
 | 829 – Prêts destinés au financement des infrastructures de transports collectifs du quotidien de la métropole d'Aix-Marseille-Provence | LFI 2023 |  |  |  | 100 000 000 |  |  |
 | + | PLF 2024 |  |  |  |  | -100,00 % |  |
-| › Titre 7 – Dépenses d’opérations financières | LFI 2023 |  |  |  | 100 000 000 | -100,00 % |  |
+| › Titre 7 – Dépenses d’opérations financières | LFI 2023 |  |  |  | 100 000 000 |  |  |
+| + | PLF 2024 |  |  |  |  | -100,00 % |  |
 | 830 – Prêts à FranceAgriMer au titre des préfinancements de fonds européens | LFI 2023 | 100 000 000 |  |  | 100 000 000 |  |  |
 | + | PLF 2024 | 70 000 000 | -30,00 % |  | 70 000 000 | -30,00 % |  |
 | + | Prévision indicative 2025 | 40 000 000 | -42,86 % |  | 40 000 000 | -42,86 % |  |

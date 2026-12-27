@@ -246,7 +246,8 @@ L’activité du réseau consulaire se maintient à un niveau soutenu. La déliv
 | + | PLF 2027 | 222 883 936 | \+4,09 % |  | 222 883 936 | \+4,09 % |  |
 | 10 – Personnel concourant à l'action "Instruction des demandes de visa" | LFI 2026 | 66 526 786 |  |  | 66 526 786 |  |  |
 | + | PLF 2027 | 69 651 231 | \+4,70 % |  | 69 651 231 | \+4,70 % |  |
-| 12 – Présidence française du G7 | LFI 2026 | 20 000 000 | -100,00 % |  | 20 000 000 | -100,00 % |  |
+| 12 – Présidence française du G7 | LFI 2026 | 20 000 000 |  |  | 20 000 000 |  |  |
+| + | PLF 2027 |  | -100,00 % |  |  | -100,00 % |  |
 | 185 – Diplomatie culturelle et d'influence | LFI 2026 | 611 326 220 |  | 2 000 000 | 611 326 220 |  | 2 000 000 |
 | + | PLF 2027 | 606 126 220 | -0,85 % | 2 000 000 | 606 126 220 | -0,85 % | 2 000 000 |
 | 08 – Appui au réseau culturel et de coopération | LFI 2026 | 103 445 956 |  | 2 000 000 | 103 445 956 |  | 2 000 000 |
