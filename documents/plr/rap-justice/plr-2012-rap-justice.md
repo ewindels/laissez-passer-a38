@@ -600,9 +600,9 @@ Cette réforme se traduit par un très fort surcoût comparé à une stricte app
 
 ### INDICATEUR 1.1 : Délai moyen de traitement des procédures, par type de juridiction
 
+<!-- tableau id=p022-t265 pages=22 -->
 (du point de vue de l’usager)
 
-<!-- tableau id=p022-t265 pages=22 -->
 indicateur de la mission
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision mi 2012 | 2012 Réalisation | 2013 Cible PAP 2012 |
@@ -1065,9 +1065,9 @@ Le ratio tend à la hausse, du fait, principalement, d’un recours plus importa
 
 ### INDICATEUR 3.1 : Taux de réponse pénale (TGI)
 
+<!-- tableau id=p031-t529 pages=31 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p031-t529 pages=31 -->
 indicateur de la mission
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision mi 2012 | 2012 Réalisation | 2013 Cible PAP 2012 |
@@ -4236,9 +4236,9 @@ Il convient de noter que ce taux ne correspond pas au taux d’occupation des é
 
 ### INDICATEUR 3.1 : Pourcentage de personnes placées sous écrou et condamnées bénéficiant d’un aménagement de peine
 
+<!-- tableau id=p112-t340 pages=112 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p112-t340 pages=112 -->
 indicateur de la mission
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision mi 2012 | 2012 Réalisation | 2013 Cible PAP 2012 |
@@ -6442,9 +6442,9 @@ La PJJ a pour objectif que les actions d’éducation qu’elle conduit permette
 
 ### INDICATEUR 1.3 : Part des jeunes âgés de moins de 17 ans à la clôture d’une mesure pénale qui n’ont ni récidivé, ni réitéré dans l’année qui a suivi
 
+<!-- tableau id=p163-t169 pages=163 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p163-t169 pages=163 -->
 indicateur de la mission
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision mi 2012 | 2012 Réalisation | 2013 Cible PAP 2012 |
@@ -9672,9 +9672,9 @@ Ce taux est constitué du rapport entre le nombre pondéré des sites déployés
 
 ### INDICATEUR 4.2 : Ratio d’efficience bureautique
 
+<!-- tableau id=p251-t157 pages=251 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p251-t157 pages=251 -->
 indicateur transversal
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision mi 2012 | 2012 Réalisation | 2013 Cible PAP 2012 |
@@ -9734,9 +9734,9 @@ La durée moyenne d’indisponibilité est de 1 heure et 20 minutes en moyenne p
 
 ### INDICATEUR 5.1 : Ratio d’efficience de la gestion des ressources humaines
 
+<!-- tableau id=p252-t600 pages=252 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p252-t600 pages=252 -->
 indicateur transversal
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision mi 2012 | 2012 Réalisation | 2013 Cible PAP 2012 |
@@ -9757,9 +9757,9 @@ L’indicateur d’efficience de la gestion des ressources humaines traduit les 
 
 ### INDICATEUR 5.2 : Part des bénéficiaires de l’obligation d’emploi prévue par la loi n°87-517 du 10 juillet 1987
 
+<!-- tableau id=p253-t169 pages=253 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p253-t169 pages=253 -->
 indicateur transversal
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision mi 2012 | 2012 Réalisation | 2013 Cible PAP 2012 |

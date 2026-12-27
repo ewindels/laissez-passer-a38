@@ -635,9 +635,9 @@ Afin de renforcer la présence de Pôle emploi dans les territoires et auprès d
 
 ### INDICATEUR 3.1 : Taux d’insertion dans l’emploi 6 mois après la sortie d’un contrat unique d’insertion
 
+<!-- tableau id=p023-t328 pages=23 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p023-t328 pages=23 -->
 indicateur de la mission
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision mi 2012 | 2012 Réalisation | 2013 Cible PAP 2012 |
@@ -3204,9 +3204,9 @@ Le contrat de sécurisation professionnelle (CSP) résulte de la fusion de deux 
 
 ### INDICATEUR 4.1 : Taux d’insertion dans l’emploi à l’issue du contrat d’apprentissage
 
+<!-- tableau id=p089-t446 pages=89 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p089-t446 pages=89 -->
 indicateur de la mission
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision mi 2012 | 2012 Réalisation | 2013 Cible PAP 2012 |
@@ -5774,9 +5774,9 @@ Comme pour l’indicateur 1.1, le résultat de l’indicateur ne peut donner lie
 
 ### INDICATEUR 4.1 : Part des entreprises et des salariés concernés par une négociation collective
 
+<!-- tableau id=p153-t212 pages=153 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p153-t212 pages=153 -->
 indicateur de la mission
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision mi 2012 | 2012 Réalisation | 2013 Cible PAP 2012 |
@@ -7031,9 +7031,9 @@ Si le taux de satisfaction des usagers des DIRECCTE en 2012 correspond à la pr�
 
 ### INDICATEUR 2.1 : Ratio d’efficience bureautique
 
+<!-- tableau id=p186-t684 pages=186 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p186-t684 pages=186 -->
 indicateur transversal
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision mi 2012 | 2012 Réalisation | 2013 Cible PAP 2012 |
@@ -7063,9 +7063,9 @@ Un nouveau changement de périmètre a été décidé pour 2013 afin d’intégr
 
 ### INDICATEUR 2.2 : Ratio d’efficience de la gestion des ressources humaines
 
+<!-- tableau id=p187-t297 pages=187 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p187-t297 pages=187 -->
 indicateur transversal
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision mi 2012 | 2012 Réalisation | 2013 Cible PAP 2012 |
@@ -7098,9 +7098,9 @@ Les objectifs de mutualisation et de régionalisation des fonctions support au s
 
 ### INDICATEUR 2.3 : Efficience de la gestion immobilière
 
+<!-- tableau id=p187-t650 pages=187 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p187-t650 pages=187 -->
 indicateur transversal
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision mi 2012 | 2012 Réalisation | 2013 Cible PAP 2012 |
@@ -7177,9 +7177,9 @@ Le périmètre des effectifs de référence est le suivant :
 
 ### INDICATEUR 3.3 : Part des bénéficiaires de l’obligation d’emploi prévue par la loi n°87-517 du 10 juillet 1987
 
+<!-- tableau id=p189-t538 pages=189 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p189-t538 pages=189 -->
 indicateur transversal
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision mi 2012 | 2012 Réalisation | 2013 Cible PAP 2012 |

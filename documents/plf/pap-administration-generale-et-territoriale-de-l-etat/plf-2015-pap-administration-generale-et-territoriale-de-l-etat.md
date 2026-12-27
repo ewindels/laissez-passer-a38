@@ -404,9 +404,9 @@ La valeur cible 2015 fixée à 98 % prend en compte l’objectif de qualité des
 
 ### INDICATEUR 1.3 : Niveau de préparation aux crises
 
+<!-- tableau id=p018-t525 pages=18 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p018-t525 pages=18 -->
 indicateur de la mission
 
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée | 2015 Prévision | 2017 Cible |
@@ -495,9 +495,9 @@ La valeur cible fixée à un taux de 0,5 ‰ pour 2015 se justifie par la poursu
 
 ### INDICATEUR 2.2 : Délais moyens de délivrance des titres
 
+<!-- tableau id=p020-t443 pages=20 -->
 (du point de vue de l’usager)
 
-<!-- tableau id=p020-t443 pages=20 -->
 indicateur de la mission
 
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée | 2015 Prévision | 2017 Cible |
@@ -2649,9 +2649,9 @@ Le second objectif vise à mesurer l’efficacité des moyens employés dans le 
 
 ### INDICATEUR 2.1 : Efficience de la gestion des ressources humaines
 
+<!-- tableau id=p081-t274 pages=81 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p081-t274 pages=81 -->
 indicateur transversal
 
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée | 2015 Prévision | 2017 Cible |
@@ -2700,9 +2700,9 @@ L’objectif de 6 % sera atteint pour la 2ème fois en 2014. Les évolutions con
 
 ### INDICATEUR 2.2 : Efficience informatique et bureautique
 
+<!-- tableau id=p082-t170 pages=82 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p082-t170 pages=82 -->
 indicateur transversal
 
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée | 2015 Prévision | 2017 Cible |
@@ -2762,9 +2762,9 @@ Le ministère a continué l’effort de rationalisation notamment par la mise en
 
 ### INDICATEUR 2.3 : Efficience immobilière
 
+<!-- tableau id=p083-t208 pages=83 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p083-t208 pages=83 -->
 indicateur transversal
 
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée | 2015 Prévision | 2017 Cible |
@@ -2890,9 +2890,9 @@ La prévision actualisée 2014 est en légère diminution du fait de la réorien
 
 ### INDICATEUR 2.4 : Efficience de la fonction achat
 
+<!-- tableau id=p085-t512 pages=85 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p085-t512 pages=85 -->
 indicateur transversal
 
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée | 2015 Prévision | 2017 Cible |

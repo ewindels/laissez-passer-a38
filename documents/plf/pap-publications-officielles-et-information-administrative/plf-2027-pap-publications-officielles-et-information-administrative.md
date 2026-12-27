@@ -1374,9 +1374,9 @@ Un des axes stratégiques de la DILA porte sur la recherche de l’excellence, d
 
 #### 1.1 – Efficience de la gestion immobilière
 
+<!-- tableau id=p061-t593 pages=61 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p061-t593 pages=61 -->
 * "Efficience de la gestion immobilière"
 
 |  | Unité | 2024 | 2025 | 2026 (Cible PAP 2026) | 2027 (Cible) | 2028 (Cible) | 2029 (Cible) |

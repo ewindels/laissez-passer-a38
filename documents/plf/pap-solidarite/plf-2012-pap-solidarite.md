@@ -705,9 +705,9 @@ La mise en œuvre du RSA vise à refaire du travail le levier majeur qu’il n�
 
 #### INDICATEUR 1.1 : Part des foyers allocataires du RSA sans emploi dont au moins un des membres reprend une activité au cours de l’année
 
+<!-- tableau id=p032-t624 pages=32 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p032-t624 pages=32 -->
 indicateur de la mission
 
 |  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision actualisée | 2012 Prévision | 2013 Cible |
@@ -1568,9 +1568,9 @@ La sortie des mesures de protection juridique doit être facilitée par les disp
 
 #### INDICATEUR 3.2 : Coût moyen par département des mesures de protection exercées par les services tutélaires
 
+<!-- tableau id=p061-t336 pages=61 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p061-t336 pages=61 -->
 indicateur de la mission
 
 |  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision actualisée | 2012 Prévision | 2013 Cible |
@@ -2696,9 +2696,9 @@ Le calcul effectif des indicateurs est ainsi affecté par ces délais de mise en
 
 #### INDICATEUR 1.1 : Qualité des processus de décision des maisons départementales des personnes handicapées (MDPH)
 
+<!-- tableau id=p099-t621 pages=99 -->
 (du point de vue de l’usager)
 
-<!-- tableau id=p099-t621 pages=99 -->
 indicateur de la mission
 
 |  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision actualisée | 2012 Prévision | 2013 Cible |
@@ -4680,9 +4680,9 @@ Le contexte général de la réforme des politiques publiques et en particulier 
 
 #### INDICATEUR 1.1 : Ratio d’efficience de la gestion des ressources humaines
 
+<!-- tableau id=p165-t734 pages=165 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p165-t734 pages=165 -->
 indicateur transversal
 
 |  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision actualisée | 2012 Prévision | 2013 Cible |
@@ -4701,9 +4701,9 @@ Le ratio d’efficience de la gestion des ressources humaines correspond au rati
 
 #### INDICATEUR 1.2 : Part des bénéficiaires de l’obligation d’emploi prévue par la loi n°87-517 du 10 juillet 1987
 
+<!-- tableau id=p166-t355 pages=166 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p166-t355 pages=166 -->
 indicateur transversal
 
 |  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision actualisée | 2012 Prévision | 2013 Cible |
@@ -4748,9 +4748,9 @@ L’impact de la réforme de l’administration territoriale, qui s’est préci
 
 #### INDICATEUR 2.1 : Ratio d’efficience bureautique
 
+<!-- tableau id=p167-t718 pages=167 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p167-t718 pages=167 -->
 indicateur transversal
 
 |  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision actualisée | 2012 Prévision | 2013 Cible |
@@ -4788,9 +4788,9 @@ Les dépenses de fonctionnement courant prises en compte pour le calcul de l’i
 
 #### INDICATEUR 2.3 : Efficience de la gestion immobilière
 
+<!-- tableau id=p168-t608 pages=168 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p168-t608 pages=168 -->
 indicateur transversal
 
 |  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision actualisée | 2012 Prévision | 2013 Cible |
@@ -4811,9 +4811,9 @@ Source des données : DAFIIS / SDSGI
 
 #### INDICATEUR 2.4 : Taux d’occupation des locaux
 
+<!-- tableau id=p169-t218 pages=169 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p169-t218 pages=169 -->
 indicateur transversal
 
 |  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision actualisée | 2012 Prévision | 2013 Cible |
@@ -4843,9 +4843,9 @@ La publication de la loi du 21 juillet 2009 portant réforme de l’hôpital et 
 
 #### INDICATEUR 3.1 : Délai d’application des textes
 
+<!-- tableau id=p170-t366 pages=170 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p170-t366 pages=170 -->
 indicateur transversal
 
 |  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision actualisée | 2012 Prévision | 2013 Cible |

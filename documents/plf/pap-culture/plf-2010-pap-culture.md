@@ -1142,9 +1142,9 @@ La valeur de l’indicateur est (N1xN2) / (N3xN4) avec : N1 = nombre total de m�
 
 ### INDICATEUR 2.2 : Fréquentation des institutions patrimoniales et architecturales
 
+<!-- tableau id=p047-t302 pages=47 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p047-t302 pages=47 -->
 indicateur de la mission
 
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision actualisée | 2010 Prévision | 2012 Cible |
@@ -4206,9 +4206,9 @@ Le ministère de la culture et de la communication favorise la création et la p
 
 ### INDICATEUR 1.1 : Renouvellement des bénéficiaires des dispositifs de soutien à la création
 
+<!-- tableau id=p133-t692 pages=133 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p133-t692 pages=133 -->
 indicateur de la mission
 
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision actualisée | 2010 Prévision | 2011 Cible |
@@ -6735,9 +6735,9 @@ L’obtention de la reconnaissance aux grades de Licence et de Master pour certa
 
 ### INDICATEUR 1.1 : Taux d’insertion professionnelle des diplômés de l’enseignement supérieur Culture
 
+<!-- tableau id=p215-t379 pages=215 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p215-t379 pages=215 -->
 indicateur de la mission
 
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision actualisée | 2010 Prévision | 2011 Cible |
@@ -6773,9 +6773,9 @@ Il sera souhaitable, afin d’avoir une vision plus générale des actions liée
 
 ### INDICATEUR 2.1 : Part des enfants et adolescents ayant bénéficié d’une action d’éducation artistique et culturelle
 
+<!-- tableau id=p218-t603 pages=218 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p218-t603 pages=218 -->
 indicateur de la mission
 
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision actualisée | 2010 Prévision | 2011 Cible |

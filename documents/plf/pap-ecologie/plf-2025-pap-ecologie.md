@@ -12639,9 +12639,9 @@ L’atteinte des objectifs du plan ministériel dépend fortement de la pleine m
 
 #### 1.1 – Efficience de la gestion immobilière
 
+<!-- tableau id=p389-t203 pages=389 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p389-t203 pages=389 -->
 * "Efficience de la gestion immobilière"
 
 |  | Unité | 2022 | 2023 | 2024 (Cible PAP 2024) | 2025 (Cible) | 2026 (Cible) | 2027 (Cible) |
@@ -12687,9 +12687,9 @@ Sous-indicateur 1.1.2 : ratio d’occupation (m² SUN/poste de travail) en admin
 
 #### 1.2 – Efficience de la fonction achat
 
+<!-- tableau id=p390-t190 pages=390 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p390-t190 pages=390 -->
 * "Efficience de la fonction achat"
 
 |  | Unité | 2022 | 2023 | 2024 (Cible PAP 2024) | 2025 (Cible) | 2026 (Cible) | 2027 (Cible) |

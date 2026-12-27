@@ -787,9 +787,9 @@ ACTION n° 07 : Cour nationale du droit d’asile
 
 ### INDICATEUR 1.1 : Délai prévisible moyen de jugement des affaires en stock
 
+<!-- tableau id=p030-t265 pages=30 -->
 (du point de vue de l’usager)
 
-<!-- tableau id=p030-t265 pages=30 -->
 indicateur de la mission
 
 |  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision mi 2010 | 2010 Réalisation | 2011 Cible PAP 2010 |
@@ -2310,9 +2310,9 @@ Le nombre de réunions de sections et de plénières est déduit de l’indicate
 
 ### INDICATEUR 1.3 : Relations avec le Parlement
 
+<!-- tableau id=p068-t668 pages=68 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p068-t668 pages=68 -->
 indicateur de la mission
 
 |  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision mi 2010 | 2010 Réalisation | 2011 Cible PAP 2010 |
@@ -3226,9 +3226,9 @@ Pour les CRTC le taux est constitué par le rapport : nombre de premières commu
 
 ### INDICATEUR 2.2 : Suivi par les juridictions financières des effets des travaux insérés dans leurs rapports publics
 
+<!-- tableau id=p093-t443 pages=93 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p093-t443 pages=93 -->
 indicateur de la mission
 
 |  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision mi 2010 | 2010 Réalisation | 2011 Cible PAP 2010 |

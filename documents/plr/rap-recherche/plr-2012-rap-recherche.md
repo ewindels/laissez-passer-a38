@@ -808,9 +808,9 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
 ### INDICATEUR 1.1 : Pourcentage d’une classe d’âge titulaire d’un diplôme de l’enseignement supérieur
 
+<!-- tableau id=p025-t265 pages=25 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p025-t265 pages=25 -->
 indicateur de la mission
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision mi 2012 | 2012 Réalisation | 2013 Cible PAP 2012 |
@@ -841,9 +841,9 @@ Le champ observé est plus large que celui de l’indicateur 1.3 dont il ne peut
 
 ### INDICATEUR 1.2 : Insertion professionnelle des jeunes diplômés (L/M/D) trois ans après leur sortie de formation initiale
 
+<!-- tableau id=p026-t169 pages=26 -->
 (du point de vue de l’usager)
 
-<!-- tableau id=p026-t169 pages=26 -->
 indicateur de la mission
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision mi 2012 | 2012 Réalisation | 2013 Cible PAP 2012 |
@@ -1860,9 +1860,9 @@ Une amélioration de l’occupation des locaux est attendue dans les prochaines 
 
 ### INDICATEUR 7.1 : Production scientifique des opérateurs du programme
 
+<!-- tableau id=p046-t632 pages=46 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p046-t632 pages=46 -->
 indicateur de la mission
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision mi 2012 | 2012 Réalisation | 2013 Cible PAP 2012 |
@@ -2221,9 +2221,9 @@ L’évolution des deux indicateurs 8-1 et 8-2 reste à observer attentivement d
 
 ### INDICATEUR 9.1 : Taux de présence des opérateurs du programme dans les projets financés par le PCRD de l’Union Européenne
 
+<!-- tableau id=p054-t224 pages=54 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p054-t224 pages=54 -->
 indicateur de la mission
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision mi 2012 | 2012 Réalisation | 2013 Cible PAP 2012 |
@@ -12097,9 +12097,9 @@ Enfin, il convient de mentionner que le développement de la recherche français
 
 ### INDICATEUR 1.1 : Production scientifique des opérateurs du programme
 
+<!-- tableau id=p250-t265 pages=250 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p250-t265 pages=250 -->
 indicateur de la mission
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision mi 2012 | 2012 Réalisation | 2013 Cible PAP 2012 |
@@ -12320,9 +12320,9 @@ Au cours de l’année 2012, le montant des ressources apportées aux opérateur
 
 ### INDICATEUR 4.1 : Taux de présence des opérateurs du programme dans les projets financés par le PCRD de l’Union européenne
 
+<!-- tableau id=p257-t662 pages=257 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p257-t662 pages=257 -->
 indicateur de la mission
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision mi 2012 | 2012 Réalisation | 2013 Cible PAP 2012 |
@@ -16196,9 +16196,9 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
 ### INDICATEUR 1.1 : Production scientifique des opérateurs du programme
 
+<!-- tableau id=p359-t265 pages=359 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p359-t265 pages=359 -->
 indicateur de la mission
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision mi 2012 | 2012 Réalisation | 2013 Cible PAP 2012 |
@@ -16329,9 +16329,9 @@ La part des co-publications réalisées avec des partenaires des pays du Sud con
 
 ### INDICATEUR 5.1 : Taux de présence des opérateurs du programme dans les projets financés par le PCRD de l’Union Européenne
 
+<!-- tableau id=p364-t327 pages=364 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p364-t327 pages=364 -->
 indicateur de la mission
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision mi 2012 | 2012 Réalisation | 2013 Cible PAP 2012 |
@@ -18554,9 +18554,9 @@ Dans le domaine des systèmes satellitaires, l’ESA a décidé le développemen
 
 ### INDICATEUR 1.1 : Production scientifique des opérateurs du programme
 
+<!-- tableau id=p425-t277 pages=425 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p425-t277 pages=425 -->
 indicateur de la mission
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision mi 2012 | 2012 Réalisation | 2013 Cible PAP 2012 |
@@ -20024,9 +20024,9 @@ L’INERIS participe au LABEX (laboratoire d’excellence) SERENADE, piloté par
 
 ### INDICATEUR 1.1 : Production scientifique des instituts de recherche du programme
 
+<!-- tableau id=p464-t277 pages=464 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p464-t277 pages=464 -->
 indicateur de la mission
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision mi 2012 | 2012 Réalisation | 2013 Cible PAP 2012 |
@@ -22907,9 +22907,9 @@ L’indicateur est obtenu en divisant le coût en euros par étudiant de l’ann
 
 ### INDICATEUR 5.2 : Taux d’insertion des élèves diplômés des écoles après leur sortie de formation
 
+<!-- tableau id=p543-t157 pages=543 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p543-t157 pages=543 -->
 indicateur de la mission
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision mi 2012 | 2012 Réalisation | 2013 Cible PAP 2012 |
@@ -26800,9 +26800,9 @@ Le programme « Enseignement supérieur et recherche agricoles » regroupe les m
 
 ### INDICATEUR 1.1 : Taux d’insertion des diplômés
 
+<!-- tableau id=p648-t277 pages=648 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p648-t277 pages=648 -->
 indicateur de la mission
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision mi 2012 | 2012 Réalisation | 2013 Cible PAP 2012 |

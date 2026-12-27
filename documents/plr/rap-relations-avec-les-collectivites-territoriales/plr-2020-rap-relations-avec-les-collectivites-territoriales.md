@@ -451,10 +451,10 @@ Source des données : préfectures
 
 Explications sur la construction de l’indicateur : Les informations du premier indicateur sont établies à partir d’une comptabilisation du nombre d'opérations subventionnées se situant dans une fourchette de taux de subvention compris entre 25 % et 35 % du montant total du projet. L’objectif fixé est adressé aux préfectures.
 
-### INDICATEUR
+### INDICATEUR 1.2 – Pourcentage de projets financés par la DETR et la DSIL concourant à la transition écologique
 
 <!-- tableau id=p017-t520 pages=17 -->
-1.2 – Pourcentage de projets financés par la DETR et la DSIL concourant à la transition écologique (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -470,10 +470,10 @@ Explications sur la construction de l’indicateur  : il s'agit du pourcentage q
 <!-- p. 18 -->
 <!-- entete-page: 18 Concours financiers aux collectivités territoriales et à leurs groupements Programme n° 119 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2020 -->
 
-### INDICATEUR
+### INDICATEUR 1.3 – Délai séparant la décision de subvention de la fin de réalisation du projet
 
 <!-- tableau id=p018-t163 pages=18 -->
-1.3 – Délai séparant la décision de subvention de la fin de réalisation du projet (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -490,10 +490,10 @@ L’indicateur représente le délai moyen écoulé entre la date d’attributio
 
 Les articles R. 2334-28 et R. 2334-29 du code général des collectivités territoriales prévoient que le bénéficiaire d’une subvention dispose d’un délai de deux ans pour commencer l’opération à compter de la notification de la subvention (pour des opérations pouvant être réalisées à brève échéance, le préfet peut cependant fixer un délai inférieur) et d’un délai de quatre ans à compter de la déclaration de commencement des travaux pour réaliser l’opération (exceptionnellement, ce délai peut être prorogé de deux ans par décision du préfet).
 
-### INDICATEUR
+### INDICATEUR 1.4 – Effet de levier de la DSIL
 
 <!-- tableau id=p018-t441 pages=18 -->
-1.4 – Effet de levier de la DSIL (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -506,10 +506,10 @@ Source des données  : préfectures
 
 Explications sur la construction de l’indicateur : Les données de l’indicateur sont établies à partir d’une comptabilisation du montant annuel de l’investissement total des projets subventionnés au titre de la DSIL, par l’ensemble des préfets de région, et du montant annuel total des subventions accordés par ceux-ci. Le premier chiffre est divisé par le second pour obtenir l’effet de levier annuel de la dotation.
 
-### INDICATEUR
+### INDICATEUR 1.5 – Effet de levier de la DPV
 
 <!-- tableau id=p018-t636 pages=18 -->
-1.5 – Effet de levier de la DPV (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |

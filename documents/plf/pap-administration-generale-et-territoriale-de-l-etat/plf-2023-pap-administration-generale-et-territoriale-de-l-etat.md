@@ -1239,9 +1239,9 @@ Les trois indicateurs mis en place pour mesurer les effets de ces réformes budg
 
 #### 4.1 – Optimisation de l'occupation de l'immobilier de bureau
 
+<!-- tableau id=p035-t206 pages=35 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p035-t206 pages=35 -->
 * "Efficience de la gestion immobilière"
 
 |  | Unité | 2020 | 2021 | 2022 (Cible PAP 2022) | 2023 (Cible) | 2024 (Cible) | 2025 (Cible) |
@@ -3947,9 +3947,9 @@ Les différents indicateurs transversaux présentés permettent de veiller à la
 
 #### 2.1 – Efficience de la gestion des ressources humaines
 
+<!-- tableau id=p101-t647 pages=101 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p101-t647 pages=101 -->
 * "Efficience de la gestion des ressources humaines"
 
 |  | Unité | 2020 | 2021 | 2022 (Cible PAP 2022) | 2023 (Cible) | 2024 (Cible) | 2025 (Cible) |
@@ -4003,9 +4003,9 @@ Les principaux leviers d’action que la SDRF met en œuvre pour atteindre la pr
 
 #### 2.2 – Efficience immobilière
 
+<!-- tableau id=p103-t187 pages=103 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p103-t187 pages=103 -->
 * "Efficience de la gestion immobilière"
 
 |  | Unité | 2020 | 2021 | 2022 (Cible PAP 2022) | 2023 (Cible) | 2024 (Cible) | 2025 (Cible) |
@@ -4101,9 +4101,9 @@ Il en découle une très forte augmentation du ratio d’entretien lourd. Cette 
 
 #### 2.3 – Efficience de la fonction achat
 
+<!-- tableau id=p105-t187 pages=105 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p105-t187 pages=105 -->
 * "Efficience de la fonction achat"
 
 |  | Unité | 2020 | 2021 | 2022 (Cible PAP 2022) | 2023 (Cible) | 2024 (Cible) | 2025 (Cible) |

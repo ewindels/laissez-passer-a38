@@ -918,9 +918,9 @@ ACTION n° 40 : Présidence française du G8/G20
 
 ### INDICATEUR 1.1 : Présence des Français et usage du français dans l’Union européenne
 
+<!-- tableau id=p035-t265 pages=35 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p035-t265 pages=35 -->
 indicateur de la mission
 
 |  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision mi 2010 | 2010 Réalisation | 2011 Cible PAP 2010 |
@@ -1550,9 +1550,9 @@ Finalité : approfondir le dialogue avec les grands partenaires pour renforcer l
 
 ### INDICATEUR 4.1 : Taux de dématérialisation des procédures
 
+<!-- tableau id=p058-t212 pages=58 -->
 (du point de vue de l’usager)
 
-<!-- tableau id=p058-t212 pages=58 -->
 indicateur de la mission
 
 |  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision mi 2010 | 2010 Réalisation | 2011 Cible PAP 2010 |
@@ -4132,9 +4132,9 @@ Sur la lutte contre le changement climatique, nos efforts ont porté sur la fixa
 
 ### INDICATEUR 2.1 : Nombre d’inscrits dans les cursus francophones
 
+<!-- tableau id=p117-t626 pages=117 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p117-t626 pages=117 -->
 indicateur de la mission
 
 |  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision mi 2010 | 2010 Réalisation | 2011 Cible PAP 2010 |
@@ -4218,9 +4218,9 @@ Pour mieux répondre aux besoins, de nouvelles certifications sont lancées. Le 
 
 ### INDICATEUR 2.2 : Augmentation de l’attractivité de la France en direction des élites étrangères.
 
+<!-- tableau id=p119-t377 pages=119 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p119-t377 pages=119 -->
 indicateur de la mission
 
 |  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision mi 2010 | 2010 Réalisation | 2011 Cible PAP 2010 |

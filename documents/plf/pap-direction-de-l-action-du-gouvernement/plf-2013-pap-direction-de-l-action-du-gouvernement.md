@@ -440,9 +440,9 @@ Dans l’exercice de sa mission de coordination interministérielle, le secréta
 
 ### INDICATEUR 1.1 : Taux d’exécution des lois
 
+<!-- tableau id=p018-t535 pages=18 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p018-t535 pages=18 -->
 indicateur de la mission
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |
@@ -554,9 +554,9 @@ Concernant l’emploi des personnes handicapées, l'État s’est engagé depuis
 
 ### INDICATEUR 3.1 : Ratio d’efficience bureautique
 
+<!-- tableau id=p021-t382 pages=21 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p021-t382 pages=21 -->
 indicateur transversal
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |
@@ -592,9 +592,9 @@ L’actualisation de la prévision pour 2012 comme les prévisions pour 2013 et 
 
 ### INDICATEUR 3.2 : Efficience de la gestion immobilière
 
+<!-- tableau id=p022-t157 pages=22 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p022-t157 pages=22 -->
 indicateur transversal
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |
@@ -617,9 +617,9 @@ Sources des données : Les données sont fournies par la division du patrimoine 
 
 ### INDICATEUR 3.3 : Ratio d’efficience de la gestion des ressources humaines
 
+<!-- tableau id=p023-t167 pages=23 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p023-t167 pages=23 -->
 indicateur transversal
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |
@@ -678,9 +678,9 @@ Projets immobiliers prévus livrés en 2013 d’un montant supérieur à 1M€ :
 
 ### INDICATEUR 3.5 : Part des bénéficiaires de l’obligation d’emploi prévue par la loi n°87-517 du 10 juillet 1987
 
+<!-- tableau id=p024-t263 pages=24 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p024-t263 pages=24 -->
 indicateur transversal
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |
@@ -698,9 +698,9 @@ Sources des données Les données sont fournies par la sous-direction des ressou
 
 ### INDICATEUR 3.6 : Efficience de la fonction achat
 
+<!-- tableau id=p024-t539 pages=24 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p024-t539 pages=24 -->
 indicateur transversal
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |
@@ -914,9 +914,9 @@ En France, si le secrétariat général des affaires européennes (SGAE) a bien 
 
 ### INDICATEUR 7.1 : Taux de déficit de transposition des directives européennes
 
+<!-- tableau id=p030-t157 pages=30 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p030-t157 pages=30 -->
 indicateur de la mission
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |
@@ -4182,9 +4182,9 @@ Enfin, la CNIL poursuivra dans les prochaines années les efforts entrepris pour
 
 ### INDICATEUR 5.1 : Ratio d’efficience bureautique
 
+<!-- tableau id=p109-t157 pages=109 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p109-t157 pages=109 -->
 indicateur transversal
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |
@@ -4221,9 +4221,9 @@ Explication des prévisions : La prévision concernant l’indicateur de 2012 es
 
 ### INDICATEUR 5.2 : Efficience de la gestion immobilière
 
+<!-- tableau id=p110-t214 pages=110 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p110-t214 pages=110 -->
 indicateur transversal
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |
@@ -4267,9 +4267,9 @@ Défenseur des droits Sous-indicateur 1 : « ratio d’entretien courant / SUB d
 
 ### INDICATEUR 5.3 : Ratio d’efficience de la gestion des ressources humaines
 
+<!-- tableau id=p111-t654 pages=111 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p111-t654 pages=111 -->
 indicateur transversal
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |
@@ -4300,9 +4300,9 @@ Défenseur des droits Sources des données : Les données sont fournies par la d
 
 ### INDICATEUR 5.4 : Part des bénéficiaires de l’obligation d’emploi prévue par la loi n°87-517 du 10 juillet 1987
 
+<!-- tableau id=p112-t624 pages=112 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p112-t624 pages=112 -->
 indicateur transversal
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |

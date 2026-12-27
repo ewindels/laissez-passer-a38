@@ -703,9 +703,9 @@ L’évolution des taux de licences féminines, en Zones urbaines sensibles (ZUS
 
 #### INDICATEUR 1.1 : Licences délivrées par les fédérations sportives : nombre et taux par publics prioritaires
 
+<!-- tableau id=p031-t536 pages=31 -->
 (du point de vue de l’usager)
 
-<!-- tableau id=p031-t536 pages=31 -->
 indicateur de la mission
 
 |  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision actualisée | 2011 Prévision | 2013 Cible |
@@ -916,9 +916,9 @@ Afin d’assurer la compétitivité sportive de la France, le ministère chargé
 
 #### INDICATEUR 4.1 : Rang sportif de la France
 
+<!-- tableau id=p037-t501 pages=37 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p037-t501 pages=37 -->
 indicateur de la mission
 
 |  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision actualisée | 2011 Prévision | 2012 Cible |
@@ -3176,9 +3176,9 @@ La sélection des projets correspond à la date de réunion du Conseil de gestio
 
 #### INDICATEUR 4.2 : Part des expérimentations contrôlées dans l’ensemble des expérimentations
 
+<!-- tableau id=p102-t635 pages=102 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p102-t635 pages=102 -->
 indicateur de la mission
 
 |  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision actualisée | 2011 Prévision | 2012 Cible |

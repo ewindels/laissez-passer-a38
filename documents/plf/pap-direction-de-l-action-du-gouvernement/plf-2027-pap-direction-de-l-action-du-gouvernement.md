@@ -1046,9 +1046,9 @@ Une augmentation de la qualité des données est attendue grâce à l’amélior
 
 #### 9.1 – Efficience de la gestion immobilière
 
+<!-- tableau id=p036-t689 pages=36 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p036-t689 pages=36 -->
 * "Efficience de la gestion immobilière"
 
 |  | Unité | 2024 | 2025 | 2026 (Cible PAP 2026) | 2027 (Cible) | 2028 (Cible) | 2029 (Cible) |
@@ -1089,9 +1089,9 @@ Cette augmentation est néanmoins atténuée par
 
 #### 9.2 – Respect des coûts et délais des grands projets d'investissement
 
+<!-- tableau id=p037-t483 pages=37 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p037-t483 pages=37 -->
 * "Respect des coûts et délais des grands projets"
 
 |  | Unité | 2024 | 2025 | 2026 (Cible PAP 2026) | 2027 (Cible) | 2028 (Cible) | 2029 (Cible) |
@@ -1126,9 +1126,9 @@ Le taux global de glissement calendaire et budgétaire de 18 % en 2026 risque d�
 
 #### 9.3 – Efficience de la fonction achat
 
+<!-- tableau id=p038-t290 pages=38 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p038-t290 pages=38 -->
 * "Efficience de la fonction achat"
 
 |  | Unité | 2024 | 2025 | 2026 (Cible PAP 2026) | 2027 (Cible) | 2028 (Cible) | 2029 (Cible) |

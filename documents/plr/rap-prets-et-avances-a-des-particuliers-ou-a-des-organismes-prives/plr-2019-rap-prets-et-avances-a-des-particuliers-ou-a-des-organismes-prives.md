@@ -597,10 +597,10 @@ Source des données  : CODEFI (Comité départemental d'examen des difficultés
 
 Mode de calcul  : l’indicateur retenu est la moyenne pondérée des effets de levier, sur les capitaux privés, d’apport de fonds publics. Cet effet de levier est, pour les nouveaux financements mis en place pour les entreprises ayant bénéficié d’un prêt pour le développement économique et social, le montant des apports privés rapporté au montant des apports publics. Les apports comprennent les prêts et (quasi-)fonds propres. Lorsqu’un fonds public-privé intervient, son apport est réparti au prorata des souscriptions respectives du public et du privé.
 
-### INDICATEUR 1.2
+### INDICATEUR 1.2 Pérennité des entreprises soutenues, à n+3, mesurée par le taux de remboursement des prêts pour le développement économique et social accordés en n-3
 
 <!-- tableau id=p025-t503 pages=25 -->
-Pérennité des entreprises soutenues, à n+3, mesurée par le taux de remboursement des prêts pour le développement économique et social accordés en n-3 (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |

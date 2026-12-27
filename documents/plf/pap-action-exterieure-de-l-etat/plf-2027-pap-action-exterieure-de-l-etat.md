@@ -764,9 +764,9 @@ Dans ce cadre, l’efficience de la fonction achat constitue un levier central e
 
 #### 3.1 – Efficience de la gestion immobilière
 
+<!-- tableau id=p028-t636 pages=28 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p028-t636 pages=28 -->
 * "Efficience de la gestion immobilière"
 
 |  | Unité | 2024 | 2025 | 2026 (Cible PAP 2026) | 2027 (Cible) | 2028 (Cible) | 2029 (Cible) |
@@ -803,9 +803,9 @@ Dans le cadre d’un rééquilibrage budgétaire progressif entre la dotation du
 
 #### 3.2 – Respect des coûts et délais des grands projets d'investissement
 
+<!-- tableau id=p029-t636 pages=29 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p029-t636 pages=29 -->
 * "Respect des coûts et délais des grands projets"
 
 |  | Unité | 2024 | 2025 | 2026 (Cible PAP 2026) | 2027 (Cible) | 2028 (Cible) | 2029 (Cible) |
@@ -877,9 +877,9 @@ Grands projets immobiliers
 
 #### 3.3 – Efficience de la fonction achat
 
+<!-- tableau id=p031-t216 pages=31 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p031-t216 pages=31 -->
 * "Efficience de la fonction achat"
 
 |  | Unité | 2024 | 2025 | 2026 (Cible PAP 2026) | 2027 (Cible) | 2028 (Cible) | 2029 (Cible) |

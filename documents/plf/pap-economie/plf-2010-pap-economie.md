@@ -1494,9 +1494,9 @@ Mode de calcul : moyenne de la variation de la valeur ajoutée des entreprises a
 
 ### INDICATEUR 1.2 : Taux de pérennité à 3 ans des entreprises aidées
 
+<!-- tableau id=p056-t157 pages=56 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p056-t157 pages=56 -->
 indicateur de la mission
 
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision actualisée | 2010 Prévision | 2012 Cible |
@@ -5203,9 +5203,9 @@ Le recensement de la population a deux principaux objectifs : la détermination 
 
 ### INDICATEUR 2.1 : Pourcentage de communes pour lesquelles l’enquête de recensement a été traitée dans les délais prescrits
 
+<!-- tableau id=p176-t471 pages=176 -->
 (du point de vue de l’usager)
 
-<!-- tableau id=p176-t471 pages=176 -->
 indicateur de la mission
 
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision actualisée | 2010 Prévision | 2011 Cible |

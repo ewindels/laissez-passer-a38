@@ -465,9 +465,9 @@ L'objectif, consistant à sensibiliser chaque classe d'âge par une JAPD de qual
 
 ### INDICATEUR 1.1 : Taux de satisfaction de l’"usager" de la JAPD
 
+<!-- tableau id=p024-t621 pages=24 -->
 (du point de vue de l’usager)
 
-<!-- tableau id=p024-t621 pages=24 -->
 indicateur de la mission
 
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision actualisée | 2010 Prévision | 2011 Cible |
@@ -1964,9 +1964,9 @@ L'objectif fixé porte sur l'instruction des dossiers de pension militaire d'inv
 
 ### INDICATEUR 1.1 : Délai moyen de traitement d’un dossier de pension militaire d’invalidité
 
+<!-- tableau id=p068-t390 pages=68 -->
 (du point de vue de l’usager)
 
-<!-- tableau id=p068-t390 pages=68 -->
 indicateur de la mission
 
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision actualisée | 2010 Prévision | 2011 Cible |

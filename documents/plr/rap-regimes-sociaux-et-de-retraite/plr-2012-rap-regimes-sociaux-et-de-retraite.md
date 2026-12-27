@@ -339,9 +339,9 @@ Source des données : CPRPSNCF Mode de calcul : rapport entre l’ensemble des c
 
 ### INDICATEUR 2.2 : Coût unitaire d’une primo liquidation de pensions retraite
 
+<!-- tableau id=p017-t408 pages=17 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p017-t408 pages=17 -->
 indicateur de la mission
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision mi 2012 | 2012 Réalisation | 2013 Cible PAP 2012 |
@@ -406,9 +406,9 @@ Mode de calcul : rapport entre les frais de personnel, d'exploitation, d'informa
 
 ### INDICATEUR 3.2 : Coût unitaire d’une primo liquidation de pensions retraite
 
+<!-- tableau id=p018-t658 pages=18 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p018-t658 pages=18 -->
 indicateur de la mission
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision mi 2012 | 2012 Réalisation | 2013 Cible PAP 2012 |
@@ -900,9 +900,9 @@ Il en va de même pour les résultats de l’indicateur de recouvrement « globa
 
 ### INDICATEUR 1.1 : Coût unitaire d’une primo liquidation de pension retraite
 
+<!-- tableau id=p033-t265 pages=33 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p033-t265 pages=33 -->
 indicateur de la mission
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision mi 2012 | 2012 Réalisation | 2013 Cible PAP 2012 |
@@ -1658,9 +1658,9 @@ Les régimes spéciaux de retraite concernés par ce programme ont pour caracté
 
 ### INDICATEUR 1.1 : Coût unitaire d’une primo liquidation de pensions (tous droits)
 
+<!-- tableau id=p056-t265 pages=56 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p056-t265 pages=56 -->
 indicateur de la mission
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision mi 2012 | 2012 Réalisation | 2013 Cible PAP 2012 |

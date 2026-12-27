@@ -572,9 +572,9 @@ impulsion française, en faveur d’un pacte pour la croissance et l’emploi, q
 
 ### INDICATEUR 1.1 : Présence des Français et usage du français dans l’Union européenne
 
+<!-- tableau id=p023-t265 pages=23 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p023-t265 pages=23 -->
 indicateur de la mission
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision mi 2012 | 2012 Réalisation | 2013 Cible PAP 2012 |
@@ -1245,9 +1245,9 @@ Concernant le réseau culturel et de coopération, 4 postes ont sollicités dès
 
 ### INDICATEUR 4.2 : Part des bénéficiaires de l’obligation d’emploi prévue par la loi n° 87-517 du 10 juillet 1987
 
+<!-- tableau id=p053-t568 pages=53 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p053-t568 pages=53 -->
 indicateur transversal
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision mi 2012 | 2012 Réalisation | 2013 Cible PAP 2012 |
@@ -1272,9 +1272,9 @@ Le dénominateur est l’effectif total d’assujettissement qui est constitué 
 
 ### INDICATEUR 4.3 : Efficience de la fonction support
 
+<!-- tableau id=p054-t157 pages=54 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p054-t157 pages=54 -->
 indicateur transversal
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision mi 2012 | 2012 Réalisation | 2013 Cible PAP 2012 |
@@ -1307,9 +1307,9 @@ Le sous indicateur 4.3.2. « Ratio d’efficience bureautique » donne le coût 
 
 ### INDICATEUR 4.4 : Efficience de la gestion immobilière
 
+<!-- tableau id=p054-t539 pages=54 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p054-t539 pages=54 -->
 indicateur transversal
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision mi 2012 | 2012 Réalisation | 2013 Cible PAP 2012 |
@@ -3705,9 +3705,9 @@ Les valeurs des RAP 2010 et 2011 ont été constituées en partie de données pr
 
 ### INDICATEUR 1.3 : Augmentation de l’attractivité de la France en direction des élites étrangères
 
+<!-- tableau id=p120-t157 pages=120 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p120-t157 pages=120 -->
 indicateur de la mission
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision mi 2012 | 2012 Réalisation | 2013 Cible PAP 2012 |
@@ -6396,9 +6396,9 @@ En matière d’aide sociale, le programme 151 est chargé de l’aide aux plus 
 
 ### INDICATEUR 1.1 : Délais de traitement des documents administratifs et des demandes de titres
 
+<!-- tableau id=p199-t265 pages=199 -->
 (du point de vue de l’usager)
 
-<!-- tableau id=p199-t265 pages=199 -->
 indicateur de la mission
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision mi 2012 | 2012 Réalisation | 2013 Cible PAP 2012 |

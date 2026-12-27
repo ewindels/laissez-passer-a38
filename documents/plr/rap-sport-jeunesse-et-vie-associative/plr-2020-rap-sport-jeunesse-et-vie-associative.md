@@ -933,11 +933,11 @@ Mode de calcul :
 
 Depuis 2019 le décompte du nombre de clubs sportifs garantissant l’accueil de personnes en affection de longue durée (ALD) est effectué à partir d’un questionnaire croisé à l’attention des DRJSCS et des fédérations sportives dont les critères ont été élaborés en 2019. Ces structures sont notamment identifiées sur des sites Internet de référencement régionaux placés géré ou cogérés par les DRJSCS et les ARS. Ces sites contribuent à l’information des médecins traitants dans l’orientation des patients vers des structures garantissant une offre d’activité physique adaptée de qualité.. Le référencement d’une structure sportive par les services de l’État se fait en conformité au cahier des charges régional Sport Santé Bien-Etre. L’identification et la généralisation des critères définis par le ministère des sports en lien avec le ministère de la santé permettront une harmonisation du recensement et du référencement des structures concernées. Ce travail engagé fin 2020 et favorisera et encouragera l’identification des associations déclarant être en capacité d’accueillir des personnes en ALD, et d’autre part ceux accueillant réellement des personnes en ALD. C’est ce dernier chiffre qui permet de mesurer la réalité de la pratique sportive des personnes en ALD qui est ici retenu.
 
-### INDICATEUR
-
-1.2 – Proportion des crédits déconcentrés de l'agence nationale du sport (instruits au plan local et dans le cadre des projets sportifs fédéraux) affectée aux publics, territoires ou thématiques prioritaires (du point de vue de l'usager)
+### INDICATEUR 1.2 – Proportion des crédits déconcentrés de l'agence nationale du sport (instruits au plan local et dans le cadre des projets sportifs fédéraux) affectée aux publics, territoires ou thématiques prioritaires
 
 <!-- tableau id=p034-t327 pages=34 -->
+(du point de vue de l'usager)
+
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Moyens financiers consacrés à des actions en direction des personnes handicapées / total des moyens mobilisés | % | 10,3 | 9,3 | 8,8 | 9,3 | 8,6 | 8,8 |
@@ -1009,10 +1009,10 @@ Pour l'ensemble des sous-indicateurs, le ratio rapporte les crédits consacrés 
 
 ### 2 – Promouvoir la rigueur financière et l'efficacité des fédérations sportives
 
-### INDICATEUR
+### INDICATEUR 2.1 – Nombre de fédérations sportives présentant une situation financière fragile ou dégradée
 
 <!-- tableau id=p036-t404 pages=36 -->
-2.1 – Nombre de fédérations sportives présentant une situation financière fragile ou dégradée (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1045,10 +1045,10 @@ La réalisation 2020 porte sur le même périmètre que celle de 2019.
 <!-- p. 37 -->
 <!-- entete-page: PLR 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 219 Sport 37 -->
 
-### INDICATEUR
+### INDICATEUR 2.2 – Indépendance financière des fédérations sportives
 
 <!-- tableau id=p037-t163 pages=37 -->
-2.2 – Indépendance financière des fédérations sportives (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1091,10 +1091,10 @@ Il convient toutefois de rappeler que le fragile équilibre économique d’une 
 
 ### 3 – Conforter le rang de la France parmi les grandes nations sportives et favoriser l'insertion professionnelle des sportifs de haut niveau
 
-### INDICATEUR mission
+### INDICATEUR mission 3.1 – Rang sportif de la France
 
 <!-- tableau id=p038-t226 pages=38 -->
-3.1 – Rang sportif de la France (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1140,10 +1140,10 @@ Le report des JOP de Tokyo 2020 suite à la crise sanitaire liée à la Covid-19
 <!-- p. 39 -->
 <!-- entete-page: PLR 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 219 Sport 39 -->
 
-### INDICATEUR
+### INDICATEUR 3.2 – Taux d'insertion professionnelle des sportif(ve)s de haut niveau
 
 <!-- tableau id=p039-t158 pages=39 -->
-3.2 – Taux d'insertion professionnelle des sportif(ve)s de haut niveau (du point de vue de l'usager)
+(du point de vue de l'usager)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1426,10 +1426,10 @@ Cet indicateur a été calculé en ne prenant pas en compte les deux fédératio
 
 ### 4 – Renforcer le respect de l'éthique dans le sport et préserver la santé des sportifs
 
-### INDICATEUR
+### INDICATEUR 4.1 – Proportion de sportifs de haut niveau, des collectifs nationaux et espoirs ayant satisfait aux obligations de suivi médical complet
 
 <!-- tableau id=p044-t396 pages=44 -->
-4.1 – Proportion de sportifs de haut niveau, des collectifs nationaux et espoirs ayant satisfait aux obligations de suivi médical complet (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1453,10 +1453,10 @@ Enfin, il est important de noter que 2 biais ne peuvent pas être évacués : le
 <!-- p. 45 -->
 <!-- entete-page: PLR 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 219 Sport 45 -->
 
-### INDICATEUR
+### INDICATEUR 4.2 – Répartition des prélèvements recueillis dans le cadre du programme annuel de contrôles de l'AFLD par type de sportifs
 
 <!-- tableau id=p045-t175 pages=45 -->
-4.2 – Répartition des prélèvements recueillis dans le cadre du programme annuel de contrôles de l'AFLD par type de sportifs (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1503,10 +1503,10 @@ Sur le plan quantitatif, 8 000 prélèvements, soit environ 7 000 contrôles, é
 
 ### 5 – Adapter la formation aux évolutions des métiers
 
-### INDICATEUR
+### INDICATEUR 5.1 – Proportion de diplômés qui occupent un emploi en rapport avec la qualification obtenue après la délivrance du diplôme
 
 <!-- tableau id=p046-t412 pages=46 -->
-5.1 – Proportion de diplômés qui occupent un emploi en rapport avec la qualification obtenue après la délivrance du diplôme (du point de vue de l'usager)
+(du point de vue de l'usager)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3842,11 +3842,11 @@ Les Quartiers Prioritaires de la Ville (PV) sont définis par la loi du 21 fév
 <!-- p. 103 -->
 <!-- entete-page: PLR 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Jeunesse et vie associative Programme n° 163 103 -->
 
-### INDICATEUR
-
-1.2 – Part des jeunes ayant moins d'opportunité (JAMO) parmi les jeunes bénéficiaires d'un soutien de l'Office franco-allemand pour la jeunesse (OFAJ), de l'Office franco-québécois pour la jeunesse (OFQJ) et de l'Agence ERASMUS +France Jeunesse & Sport (AEFJS) (du point de vue du citoyen)
+### INDICATEUR 1.2 – Part des jeunes ayant moins d'opportunité (JAMO) parmi les jeunes bénéficiaires d'un soutien de l'Office franco-allemand pour la jeunesse (OFAJ), de l'Office franco-québécois pour la jeunesse (OFQJ) et de l'Agence ERASMUS +France Jeunesse & Sport (AEFJS)
 
 <!-- tableau id=p103-t187 pages=103 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Part des jeunes ayant moins d’opportunité (JAMO) parmi les jeunes bénéficiaires d'un soutien de l'Office franco-allemand pour la jeunesse (OFAJ), de l'Office franco-québécois pour la jeunesse (OFQJ) et de l'Agence ERASMUS +France Jeunesse & Sport (AEFJS) | % | 28,3 | 29 | 28 | 29 | 27,6 | 26 |
@@ -3906,11 +3906,11 @@ L’indicateur montre pour 2020, une légère baisse par rapport à 2019 liée a
 
 ### 2 – Soutenir le développement de la vie associative
 
-### INDICATEUR
-
-2.1 – Proportion d'associations faiblement dotées en personnel salarié parmi celles ayant bénéficié d'une subvention versée par l'intermédiaire du FONJEP ou au titre du FDVA (du point de vue du citoyen)
+### INDICATEUR 2.1 – Proportion d'associations faiblement dotées en personnel salarié parmi celles ayant bénéficié d'une subvention versée par l'intermédiaire du FONJEP ou au titre du FDVA
 
 <!-- tableau id=p105-t226 pages=105 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Proportion d’associations faiblement dotées en personnel salarié parmi celles ayant bénéficié d’une subvention versée par l’intermédiaire du Fonds de coopération de la jeunesse et de l’éducation populaire (FONJEP) | % | 25 | 25 | 25 | 25 | 25 | 25 |
@@ -3975,10 +3975,10 @@ Les associations, et prioritairement celles de petites tailles, de tous les terr
 
 ### 3 – Renforcer le contrôle et le suivi des risques au sein des accueils collectifs de mineurs (ACM)
 
-### INDICATEUR
+### INDICATEUR 3.1 – Rapport entre le nombre de contrôles effectués et le nombre d'accueils
 
 <!-- tableau id=p106-t718 pages=106 -->
-3.1 – Rapport entre le nombre de contrôles effectués et le nombre d'accueils (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |

@@ -486,9 +486,9 @@ Les résultats enregistrés en 2011 et 2012 matérialisent les réalisations et 
 
 ### INDICATEUR 2.1 : Audience des chaînes
 
+<!-- tableau id=p020-t268 pages=20 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p020-t268 pages=20 -->
 indicateur de la mission
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |

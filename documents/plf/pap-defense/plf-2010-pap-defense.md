@@ -3808,9 +3808,9 @@ Indicateur PLF 2009 conservé au PLF 2010. Les indicateurs et les commentaires a
 
 ### INDICATEUR 1.3 : Capacité des armées à intervenir dans une situation mettant en jeu la sécurité de la France
 
+<!-- tableau id=p117-t218 pages=117 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p117-t218 pages=117 -->
 indicateur de la mission
 
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision actualisée | 2010 Prévision | 2012 Cible |
@@ -8878,9 +8878,9 @@ L’objectif de la politique immobilière du ministère consiste à mettre à la
 
 ### INDICATEUR 1.1 : Taux d’évolution des opérations d’infrastructure programmées
 
+<!-- tableau id=p242-t525 pages=242 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p242-t525 pages=242 -->
 indicateur de la mission
 
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision actualisée | 2010 Prévision | 2011 Cible |
@@ -13514,9 +13514,9 @@ Remarque sur l’objectif 1 : pour les indicateurs 1.2 à 1.5 le rappel des pré
 
 ### INDICATEUR 1.1 : Taux de réalisation des équipements
 
+<!-- tableau id=p372-t328 pages=372 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p372-t328 pages=372 -->
 indicateur de la mission
 
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision actualisée | 2010 Prévision | 2011 Cible |
@@ -13614,9 +13614,9 @@ Sous-indicateur 2.1.1 : Montants des intérêts moratoires versés. Explications
 
 ### INDICATEUR 2.2 : Evolution annuelle moyenne des devis à terminaison des opérations d’armement principales
 
+<!-- tableau id=p374-t585 pages=374 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p374-t585 pages=374 -->
 indicateur de la mission
 
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision actualisée | 2010 Prévision | 2011 Cible |

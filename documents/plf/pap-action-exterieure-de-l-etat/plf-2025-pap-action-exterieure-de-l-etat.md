@@ -836,9 +836,9 @@ La recherche de performance au MEAE s’inscrit dans un double contexte de compl
 
 #### 3.1 – Efficience de la gestion immobilière
 
+<!-- tableau id=p028-t435 pages=28 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p028-t435 pages=28 -->
 * "Efficience de la gestion immobilière"
 
 |  | Unité | 2022 | 2023 | 2024 (Cible PAP 2024) | 2025 (Cible) | 2026 (Cible) | 2027 (Cible) |
@@ -871,9 +871,9 @@ Pour les ratios entretien courant/SUB et entretien lourd/SUB, l’échantillon u
 
 #### 3.2 – Respect des coûts et délais des grands projets d'investissement
 
+<!-- tableau id=p029-t190 pages=29 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p029-t190 pages=29 -->
 * "Respect des coûts et délais des grands projets"
 
 |  | Unité | 2022 | 2023 | 2024 (Cible PAP 2024) | 2025 (Cible) | 2026 (Cible) | 2027 (Cible) |
@@ -906,9 +906,9 @@ L’application SAPHIR est entrée en production au printemps 2023. En conséque
 
 #### 3.3 – Efficience de la fonction achat
 
+<!-- tableau id=p029-t643 pages=29 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p029-t643 pages=29 -->
 * "Efficience de la fonction achat"
 
 |  | Unité | 2022 | 2023 | 2024 (Cible PAP 2024) | 2025 (Cible) | 2026 (Cible) | 2027 (Cible) |

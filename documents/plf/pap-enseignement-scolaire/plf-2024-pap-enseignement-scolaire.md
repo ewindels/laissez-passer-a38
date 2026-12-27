@@ -11045,9 +11045,9 @@ Le remplacement : le ministère s’est engagé à améliorer le remplacement d
 
 #### 2.1 – Efficience de la gestion des ressources humaines
 
+<!-- tableau id=p299-t286 pages=299 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p299-t286 pages=299 -->
 * "Efficience de la gestion des ressources humaines"
 
 |  | Unité | 2021 | 2022 | 2023 (Cible PAP 2023) | 2024 (Cible) | 2025 (Cible) | 2026 (Cible) |
@@ -11260,9 +11260,9 @@ La cible de coût moyen de fonctionnement immobilier par agent est estimée à m
 
 #### 3.2 – Ratio d'efficience bureautique
 
+<!-- tableau id=p304-t342 pages=304 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p304-t342 pages=304 -->
 * "Ratio d'efficience bureautique"
 
 |  | Unité | 2021 | 2022 | 2023 (Cible PAP 2023) | 2024 (Cible) | 2025 (Cible) | 2026 (Cible) |
@@ -11316,9 +11316,9 @@ Ces cibles incluent le renouvellement du marché d’impression numérique SOLI
 
 #### 3.3 – Efficience de la gestion immobilière
 
+<!-- tableau id=p305-t448 pages=305 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p305-t448 pages=305 -->
 * "Efficience de la gestion immobilière"
 
 |  | Unité | 2021 | 2022 | 2023 (Cible PAP 2023) | 2024 (Cible) | 2025 (Cible) | 2026 (Cible) |
@@ -11426,9 +11426,9 @@ En ce qui concerne les services déconcentrés, le ratio prévisionnel 2024 rela
 
 #### 3.4 – Respect des coûts et délais des grands projets
 
+<!-- tableau id=p307-t618 pages=307 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p307-t618 pages=307 -->
 * "Respect des coûts et délais des grands projets"
 
 |  | Unité | 2021 | 2022 | 2023 (Cible PAP 2023) | 2024 (Cible) | 2025 (Cible) | 2026 (Cible) |
@@ -11537,9 +11537,9 @@ Outre le projet Campus Lesseps et la réhabilitation du site « Descartes », 
 
 #### 3.5 – Efficience de la fonction achat
 
+<!-- tableau id=p310-t288 pages=310 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p310-t288 pages=310 -->
 * "Efficience de la fonction achat"
 
 |  | Unité | 2021 | 2022 | 2023 (Cible PAP 2023) | 2024 (Cible) | 2025 (Cible) | 2026 (Cible) |

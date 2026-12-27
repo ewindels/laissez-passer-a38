@@ -318,11 +318,11 @@ Le volet performance du programme n'évolue pas en 2021 : l’objectif « orie
 
 L’objectif principal du programme consiste à fournir aux agriculteurs les éléments à caractère scientifique, organisationnel et technique permettant de faire évoluer leur activité vers une agriculture performante, du point de vue économique, environnemental et sanitaire. Pour répondre à cet objectif, l’implication des organismes chargés du conseil aux agriculteurs est évaluée au travers des moyens humains qu’ils lui consacrent. L’indicateur mesure ainsi la part des effectifs en équivalents temps-plein (ETP) consacrée, par les organismes bénéficiaires du programme 775, aux deux thématiques prioritaires principales du Programme national de développement agricole et rural (PNDAR).
 
-### INDICATEUR
-
-1.1 – Pourcentage d'ETP consacrés aux thématiques "Conception et conduite de systèmes de production basés sur les principes de l'agro-écologie", "Anticipation et adaptation aux dynamiques globales de changement" du Programme national de développement agricole et rural, par les organismes bénéficiaires du programme 775 (du point de vue du citoyen)
+### INDICATEUR 1.1 – Pourcentage d'ETP consacrés aux thématiques "Conception et conduite de systèmes de production basés sur les principes de l'agro-écologie", "Anticipation et adaptation aux dynamiques globales de changement" du Programme national de développement agricole et rural, par les organismes bénéficiaires du programme 775
 
 <!-- tableau id=p019-t601 pages=19 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Pourcentage d'ETP consacrés aux thématiques prioritaires du PNDAR par les organismes bénéficiaires du programme 775 | % | 68,8 | non disponible | 72 | 72 | >70 | >75 |
@@ -721,10 +721,10 @@ A partir de l’année 2021, l’accent sera mis sur le renforcement du continuu
 
 Ces indicateurs sont en cohérence avec les actions 3.4 et 4.5 et du Plan de transformation ministériel, . mobiliser le budget européen de la recherche (Horizon Europe) sur les sujets agricoles, alimentaires, forestiers et de la bioéconomie, et resserrer les liens entre les acteurs de la recherche, de l'innovation et du transfert agricole -INRAE, ACTA et APCA- pour renforcer leur impact.
 
-### INDICATEUR
+### INDICATEUR 1.1 – Capacité des instituts techniques agricoles à développer des partenariats multi-acteurs au niveau européen
 
 <!-- tableau id=p034-t676 pages=34 -->
-1.1 – Capacité des instituts techniques agricoles à développer des partenariats multi-acteurs au niveau européen (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -747,11 +747,11 @@ La subvention prévisionnelle indique la valeur absolue de la somme des subventi
 
 Ces nouveaux indicateurs du programme 776 reflètent la capacité des ITA à se mobiliser pour obtenir des financements et être présents au niveau européen. Les valeurs 2020 de 28% et 3 millions d'euros correspondent à la moyenne des résultats obtenus par l'ACTA et les ITA sur les six dernières années. Le taux de succès de 28% est à comparer avec le taux moyen de réussite des organismes français aux appels à projets du programme Horizon 2020 qui s'établit à environ 16%.
 
-### INDICATEUR
-
-1.2 – Capacité des ITA à diffuser leurs résultats auprès de différents publics (professionnel, grand public, français et international) via les médias traditionnels et numériques (du point de vue du citoyen)
+### INDICATEUR 1.2 – Capacité des ITA à diffuser leurs résultats auprès de différents publics (professionnel, grand public, français et international) via les médias traditionnels et numériques
 
 <!-- tableau id=p035-t358 pages=35 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Nombre total d’articles publiés par le réseau des ITA et l’ACTA | Nb |  |  |  | 10 500 | 11 000 | 13 000 |
@@ -767,10 +767,10 @@ L'indicateur somme le nombre d'articles publiés chaque année dans la presse na
 
 Ce nouvel indicateur du programme 776 reflète la capacité des instituts techniques agricoles (ITA) à diffuser largement les résultats obtenus via les médias traditionnels et numériques. La valeur 2020 de 10 500 articles correspond aux résultats obtenus par l'ACTA et les ITA  ces dernières années. Une progression régulière est attendue d'ici à 2023.
 
-### INDICATEUR
+### INDICATEUR 1.3 – Audience des actions de diffusion et formation organisées par le réseau des instituts techniques agricoles
 
 <!-- tableau id=p035-t632 pages=35 -->
-1.3 – Audience des actions de diffusion et formation organisées par le réseau des instituts techniques agricoles (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |

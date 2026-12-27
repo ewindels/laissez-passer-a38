@@ -1144,9 +1144,9 @@ Les spécificités du ministère, notamment sa forte présence à l’étranger,
 
 #### 3.1 – Efficience de la gestion immobilière
 
+<!-- tableau id=p036-t399 pages=36 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p036-t399 pages=36 -->
 * "Efficience de la gestion immobilière"
 
 |  | Unité | 2020 | 2021 | 2022 (Cible PAP 2022) | 2023 (Cible) | 2024 (Cible) | 2025 (Cible) |
@@ -1205,9 +1205,9 @@ Globalement, le ratio entretien lourd/SUB continuera d’augmenter au cours du t
 
 #### 3.2 – Respect des coûts et délais des grands projets d'investissement
 
+<!-- tableau id=p037-t686 pages=37 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p037-t686 pages=37 -->
 * "Respect des coûts et délais des grands projets"
 
 |  | Unité | 2020 | 2021 | 2022 (Cible PAP 2022) | 2023 (Cible) | 2024 (Cible) | 2025 (Cible) |
@@ -1267,9 +1267,9 @@ A New Dehli, la réfection de l’enveloppe du campus diplomatique est en phase 
 
 #### 3.3 – Efficience de la fonction achat
 
+<!-- tableau id=p039-t187 pages=39 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p039-t187 pages=39 -->
 * "Efficience de la fonction achat"
 
 |  | Unité | 2020 | 2021 | 2022 (Cible PAP 2022) | 2023 (Cible) | 2024 (Cible) | 2025 (Cible) |

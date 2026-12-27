@@ -7074,9 +7074,9 @@ Par ailleurs, en raison d’évolutions programmatiques et calendaires significa
 
 #### 1.3 – Efficience de la fonction achat
 
+<!-- tableau id=p206-t592 pages=206 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p206-t592 pages=206 -->
 * "Efficience de la fonction achat"
 
 |  | Unité | 2024 | 2025 | 2026 (Cible PAP 2026) | 2027 (Cible) | 2028 (Cible) | 2029 (Cible) |
@@ -7119,9 +7119,9 @@ Les résultats enregistrés en 2025, avec 25,7 M€ de gains achats contre 11,4 
 
 #### 1.4 – Respect des coûts et des délais des grands projets informatiques
 
+<!-- tableau id=p207-t525 pages=207 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p207-t525 pages=207 -->
 * "Respect des coûts et délais des grands projets"
 
 |  | Unité | 2024 | 2025 | 2026 (Cible PAP 2026) | 2027 (Cible) | 2028 (Cible) | 2029 (Cible) |
@@ -7181,9 +7181,9 @@ En cohérence avec le panorama des grands projets informatiques de l’État (TO
 
 #### 1.5 – Performance des SIC
 
+<!-- tableau id=p209-t190 pages=209 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p209-t190 pages=209 -->
 * "Ratio d'efficience bureautique"
 
 |  | Unité | 2024 | 2025 | 2026 (Cible PAP 2026) | 2027 (Cible) | 2028 (Cible) | 2029 (Cible) |

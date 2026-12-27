@@ -720,10 +720,10 @@ Les personnes socialement défavorisées pratiquent nettement moins d’activit�
 
 Les crédits déconcentrés alloués par l'Agence nationale du Sport (indicateur 1.2) constituent un soutien à des associations locales dont l’action met en œuvre les priorités ministérielles pour la réduction des inégalités territoriales, sociales, économiques et physiques, le soutien à l’emploi sportif et la promotion du sport comme facteur de santé.
 
-### INDICATEUR mission
+### INDICATEUR mission Pratique sportive des publics prioritaires
 
 <!-- tableau id=p034-t596 pages=34 -->
-Pratique sportive des publics prioritaires (du point de vue de l'usager)
+(du point de vue de l'usager)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -777,11 +777,11 @@ Le nombre de clubs garantissant l’accueil de personnes en situation de handica
 
 Le nombre de clubs garantissant l’accueil de personnes en affection de longue durée est attendu à 3 500 en 2019. Cette prévision résulte d'une consolidation, effectuée mi 2019, sur la base des données transmises par les DR(D)JSCS  qui ont été considérées plus fiables que des données très sensiblement supérieures issues des fédérations sportives. Le manque de base méthodologique harmonisée pour le recueil de cet indicateur explique ce décalage entre les sources de données. La mise en place de critères nationaux s’inscrit dans les objectifs de la Stratégie nationale sport santé présentée le 25 mars 2019 lors du Comité interministériel de la santé et validée le 20 mai. Une campagne de sensibilisation continue auprès des fédérations sportives devrait permettre de stabiliser et d’assurer un juste recueil des données et faire progresser sensiblement l’indicateur en 2020.
 
-### INDICATEUR
-
-Proportion des crédits déconcentrés de l’agence nationale du sport (instruits au plan local et dans le cadre des projets sportifs fédéraux) affectée aux publics, territoires ou thématiques prioritaires (du point de vue de l'usager)
+### INDICATEUR Proportion des crédits déconcentrés de l’agence nationale du sport (instruits au plan local et dans le cadre des projets sportifs fédéraux) affectée aux publics, territoires ou thématiques prioritaires
 
 <!-- tableau id=p036-t349 pages=36 -->
+(du point de vue de l'usager)
+
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Moyens financiers consacrés à des actions en direction des personnes handicapées / total des moyens mobilisés | % | 8,9 | 10,3 | 8,7 | 8,7 | 8,8 | 8,8 |
@@ -861,10 +861,10 @@ Afin de renforcer son influence sur la rigueur financière et l’efficacité de
 
 L’Agence Nationale du Sport qui a été créée le 24 avril 2019, assurera le volet du financement dès l’année 2020.
 
-### INDICATEUR
+### INDICATEUR Nombre de fédérations sportives présentant une situation financière fragile ou dégradée
 
 <!-- tableau id=p038-t255 pages=38 -->
-Nombre de fédérations sportives présentant une situation financière fragile ou dégradée (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -915,10 +915,10 @@ La tendance à la multiplication des grands événements sportifs internationaux
 
 Les prévisions prennent en compte non seulement les tendances observées mais aussi les premières consolidations des documents comptables prévisionnels fournis par les fédérations sportives.
 
-### INDICATEUR
+### INDICATEUR Indépendance financière des fédérations sportives
 
 <!-- tableau id=p039-t236 pages=39 -->
-Indépendance financière des fédérations sportives (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -955,10 +955,10 @@ Un indicateur de résultat mesure l’évolution du rang sportif de la France (i
 
 Le double projet des sportifs de haut niveau fait l'objet d'un suivi par les directions techniques nationales et les établissements afin de faciliter leur insertion professionnelle à l’issue de leur carrière sportive (indicateur 3.2).
 
-### INDICATEUR mission
+### INDICATEUR mission Rang sportif de la France
 
 <!-- tableau id=p040-t279 pages=40 -->
-Rang sportif de la France (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1178,10 +1178,10 @@ Au cours des trois dernières années, et sur un périmètre de sports olympique
 
 La France ambitionne une 5ème place mondiale en 2019 et 2020.
 
-### INDICATEUR
+### INDICATEUR Taux d'insertion professionnelle des sportif(ve)s de haut niveau
 
 <!-- tableau id=p044-t456 pages=44 -->
-Taux d'insertion professionnelle des sportif(ve)s de haut niveau (du point de vue de l'usager)
+(du point de vue de l'usager)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1227,10 +1227,10 @@ Le premier indicateur retrace l’évolution du nombre de sportifs de haut nivea
 
 Le second évalue la répartition des prélèvements recueillis dans le cadre du programme annuel de contrôles de l'AFLD par type de sportifs : sportifs de niveau national ou international d'une part, autres sportifs d'autre part.
 
-### INDICATEUR
+### INDICATEUR Proportion de sportifs de haut niveau, des collectifs nationaux et espoirs ayant satisfait aux obligations de suivi médical complet
 
 <!-- tableau id=p045-t660 pages=45 -->
-Proportion de sportifs de haut niveau, des collectifs nationaux et espoirs ayant satisfait aux obligations de suivi médical complet (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1262,10 +1262,10 @@ Les difficultés que peuvent rencontrer certaines fédérations sportives dans l
 
 Les prévisions pour 2019 et 2020 se basent néanmoins sur une progression régulière du nombre de sportifs de haut niveau, des collectifs nationaux ou espoirs ayant satisfait aux obligations de suivi médical complet. La cible 2020 prévoyant d’obtenir une mise en œuvre complète des obligations de suivi médical pour les différentes catégories de sportifs ne sera pas atteinte.
 
-### INDICATEUR
+### INDICATEUR Répartition des prélèvements recueillis dans le cadre du programme annuel de contrôles de l’AFLD par type de sportifs
 
 <!-- tableau id=p046-t647 pages=46 -->
-Répartition des prélèvements recueillis dans le cadre du programme annuel de contrôles de l’AFLD par type de sportifs (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1300,10 +1300,10 @@ A l’avenir, la définition de ces catégories de sportifs permettra une prése
 
 Une des principales finalités des formations professionnelles dans le champ du sport (Brevet Professionnel de la jeunesse, de l’Éducation Populaire et du Sport - BPJEPS, Diplôme d’État de la jeunesse, de l’Éducation Populaire et du sport - DEJEPS, Diplôme d’État supérieur de la Jeunesse, de l’Éducation Populaire et du Sport - DESJEPS…) est de conduire à une insertion professionnelle réussie. L’évaluation doit donc reposer sur une observation des débuts de carrière afin d’identifier toutes les situations traversées par les diplômés entre leur sortie du système éducatif et la date de l’enquête : emploi, chômage, inactivité, formation ou études (indicateur 5.1).
 
-### INDICATEUR
+### INDICATEUR Proportion de diplômés qui occupent un emploi en rapport avec la qualification obtenue après la délivrance du diplôme
 
 <!-- tableau id=p047-t633 pages=47 -->
-Proportion de diplômés qui occupent un emploi en rapport avec la qualification obtenue après la délivrance du diplôme (du point de vue de l'usager)
+(du point de vue de l'usager)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3197,10 +3197,10 @@ L’indicateur 1.2 vise à déterminer la part de jeunes ayant moins d’opportu
 <!-- p. 104 -->
 <!-- entete-page: 104 Jeunesse et vie associative Programme n° 163 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2020 -->
 
-### INDICATEUR mission
+### INDICATEUR mission Part des jeunes considérés comme éloignés parmi les jeunes engagés dans une mission de service civique
 
 <!-- tableau id=p104-t189 pages=104 -->
-Part des jeunes considérés comme éloignés parmi les jeunes engagés dans une mission de service civique (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3254,11 +3254,11 @@ La prévision 2019 est actualisée à 14 % pour prendre en compte la stagnation 
 
 La prévision 2020 est conforme à la cible, fixée à 15 %.
 
-### INDICATEUR
-
-Part des jeunes ayant moins d'opportunité (JAMO) parmi les jeunes bénéficiaires d'un soutien de l'Office franco-allemand pour la jeunesse (OFAJ), de l'Office franco-québécois pour la jeunesse (OFQJ) et de l'Agence ERASMUS + France Jeunesse & Sport (AEFJS) (du point de vue du citoyen)
+### INDICATEUR Part des jeunes ayant moins d'opportunité (JAMO) parmi les jeunes bénéficiaires d'un soutien de l'Office franco-allemand pour la jeunesse (OFAJ), de l'Office franco-québécois pour la jeunesse (OFQJ) et de l'Agence ERASMUS + France Jeunesse & Sport (AEFJS)
 
 <!-- tableau id=p105-t215 pages=105 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Part des jeunes ayant moins d’opportunité (JAMO) parmi les jeunes bénéficiaires d'un soutien de l'Office franco-allemand pour la jeunesse (OFAJ), de l'Office franco-québécois pour la jeunesse (OFQJ) et de l'Agence ERASMUS + France Jeunesse & Sport (AEFJS) | % | 26,6 | 28,3 | 27 | 28 | 28 | 26 |
@@ -3289,10 +3289,10 @@ Par ailleurs, il est indispensable d’assurer la formation des bénévoles afin
 
 Un nouveau volet du FDVA a été mis en place, depuis 2018, visant à permettre le financement global du fonctionnement d’une association ou la mise en œuvre de projets ou d’activités qu’elle a créés dans le cadre du développement de nouveaux services à la population (25 M€). Du fait de l'objectif de soutien au tissu associatif local, le même indicateur de ciblage des subventions vers des associations faiblement dotées en personnel salarié est donc privilégié (sous indicateur 2.1.3).
 
-### INDICATEUR
+### INDICATEUR Proportion d'associations faiblement dotées en personnel salarié parmi celles ayant bénéficié d'une subvention versée par l'intermédiaire du FONJEP ou au titre du FDVA
 
 <!-- tableau id=p106-t251 pages=106 -->
-Proportion d'associations faiblement dotées en personnel salarié parmi celles ayant bénéficié d'une subvention versée par l'intermédiaire du FONJEP ou au titre du FDVA (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3350,10 +3350,10 @@ Les accueils collectifs de mineurs doivent offrir des vacances ou des temps de l
 
 Le sous-indicateur 3.1.1. mesure le rapport entre le nombre de contrôles effectués et le nombre d’accueils avec hébergement, c'est-à-dire les séjours de vacances et les accueils de scoutisme tels que définis par l’article R.227-1 du code de l’action sociale et des familles.
 
-### INDICATEUR
+### INDICATEUR Rapport entre le nombre de contrôles effectués et le nombre d'accueils
 
 <!-- tableau id=p107-t439 pages=107 -->
-Rapport entre le nombre de contrôles effectués et le nombre d'accueils (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4144,10 +4144,10 @@ Pour 2020 et 2021, années qui marquent le lancement des chantiers de travaux, d
 
 - le lancement des travaux.
 
-### INDICATEUR
+### INDICATEUR Taux d’opérations ayant atteint un jalon essentiel dans le processus de livraison des ouvrages olympiques
 
 <!-- tableau id=p135-t614 pages=135 -->
-Taux d’opérations ayant atteint un jalon essentiel dans le processus de livraison des ouvrages olympiques (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |

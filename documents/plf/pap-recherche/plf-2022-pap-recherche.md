@@ -1175,10 +1175,10 @@ La formation diplômante correspond au savoir-faire traditionnel des établissem
 
 La formation diplômante est un sous-ensemble de ce qu’on peut définir de manière plus générique comme formation qualifiante. La demande des entreprises pour leurs salariés ou du service public de l’emploi pour les demandeurs d’emploi est plus orientée vers des formations courtes, d’adaptation au poste de formation ou à l’évolution des métiers. Le nombre total d'heures dispensées aux stagiaires mesure donc l’intensité de la réponse des établissements d’enseignement à une demande du marché qui évolue de plus en plus vers des formations de courte durée non sanctionnées par la délivrance d’un diplôme. La crise sanitaire liée à la covid-19 a fortement impacté l’activité des services de formation continue des établissements, mais elle ouvre aussi, grâce au développement de ressources numériques des perspectives nouvelles de toucher plus de public pour les années futures.
 
-### INDICATEUR mission
+### INDICATEUR mission 1.1 – Pourcentage d'une classe d'âge obtenant un diplôme de l'enseignement supérieur en formation initiale
 
 <!-- tableau id=p038-t425 pages=38 -->
-1.1 – Pourcentage d'une classe d'âge obtenant un diplôme de l'enseignement supérieur en formation initiale (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1226,10 +1226,10 @@ Afin de favoriser l’obtention d’un diplôme de l’enseignement supérieur e
 
 C’est sur la base de ces éléments, complétés par la volonté d’amélioration des réorientations, que les prévisions 2020 et 2021 et la cible 2023 ont été fixées.
 
-### INDICATEUR
+### INDICATEUR 1.2 – Insertion professionnelle des diplômés en formation initiale
 
 <!-- tableau id=p039-t542 pages=39 -->
-1.2 – Insertion professionnelle des diplômés en formation initiale (du point de vue de l'usager)
+(du point de vue de l'usager)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1298,10 +1298,10 @@ Le cadre national des nomenclatures des formations donne une lisibilité renforc
 
 En s’appuyant sur le supplément au diplôme dont le rôle est réaffirmé et sur la mise en place progressive de la description en blocs de compétences, les employeurs disposeront des informations nécessaires pour analyser les compétences d’un candidat. A cet égard, la description des acquis des formations en blocs de compétences se généralise et permet de mieux informer les employeurs. Conformément aux dispositions des lois sur la formation professionnelle du 5 mars 2014 puis du 5 septembre 2018, le ministère chargé de l’enseignement supérieur pour les diplômes nationaux et les établissements pour les diplômes propres sont incités à établir les fiches des formations présentant notamment les compétences acquises et certifiées des diplômés en vue d’une inscription au répertoire national des certifications professionnelles (RNCP) voire au répertoire spécifique des certifications et habilitations (CSCH) tenus par la Commission de la certification professionnelle (CNCP) au sein de France compétences. S’ajoutent à cela le développement de l’alternance dans l’enseignement supérieur et la mise en place d’un comité stratégique éducation économie pour associer le monde professionnel aux stratégies de formations.
 
-### INDICATEUR
+### INDICATEUR 1.3 – Formation continue
 
 <!-- tableau id=p041-t475 pages=41 -->
-1.3 – Formation continue (du point de vue de l'usager)
+(du point de vue de l'usager)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1384,10 +1384,10 @@ L’organisation du cycle licence continue de relever de la stratégie et de l�
 
 L’amélioration des conditions d’accès des bacheliers technologiques et professionnels, respectivement dans les instituts universitaires de technologie et en sections de technicien supérieur, participe de la même volonté de favoriser la réussite de tous dans l’enseignement supérieur.
 
-### INDICATEUR
+### INDICATEUR 2.1 – Jeunes sortant de l'enseignement supérieur sans diplôme post-bac
 
 <!-- tableau id=p043-t761 pages=43-44 -->
-2.1 – Jeunes sortant de l'enseignement supérieur sans diplôme post-bac (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1423,10 +1423,10 @@ Les dispositions prévues par la loi ORE du 8 mars 2018 puis définies réglemen
 
 Il s’agit en particulier d’obtenir des effets positifs de l’accompagnement et de l’orientation active effectuée dans les établissements sur l’amélioration des taux de réussite, en particulier pour les bacheliers professionnels en STS, dont le flux entrant dans l’enseignement supérieur va croissant. Le dispositif du continuum « bac-3/bac+3 » doit conduire à une meilleure information et orientation des étudiants, complétée par une offre de formation plus lisible à la suite de l’adoption du cadre national des formations, du renforcement de l’encadrement pédagogique, de la spécialisation progressive dans les études avec la possibilité de réorientation, de la professionnalisation ainsi que l’évaluation de la qualité des enseignements.
 
-### INDICATEUR
+### INDICATEUR 2.2 – Mesures de la réussite étudiante
 
 <!-- tableau id=p044-t667 pages=44-45 -->
-2.2 – Mesures de la réussite étudiante (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1503,10 +1503,10 @@ Au niveau du master, confirmant l’évolution tendancielle observée sur les an
 
 Quant au doctorat, il s’agit de traduire l’ambition d’une amélioration des délais de soutenance des étudiants en doctorat et au regard de la tendance calculée sur les années précédentes.
 
-### INDICATEUR
+### INDICATEUR 2.3 – Assiduité
 
 <!-- tableau id=p046-t585 pages=46 -->
-2.3 – Assiduité (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1573,10 +1573,10 @@ Dans un contexte concurrentiel à l’échelle européenne et compte tenu de la 
 
 Le dernier sous indicateur « reconnaissance scientifique des opérateurs du programme », mesuré par un indice de citation, permet d’apprécier la visibilité à l’international de ces publications. Il mesure en effet l’influence de la production scientifique d’un opérateur sur l’élaboration des connaissances nouvelles par la communauté internationale des chercheurs. Depuis deux ans, une légère érosion de l’impact global de la France est observée.
 
-### INDICATEUR
+### INDICATEUR 3.1 – Production scientifique des opérateurs du programme
 
 <!-- tableau id=p048-t542 pages=48 -->
-3.1 – Production scientifique des opérateurs du programme (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1649,10 +1649,10 @@ Dans le cadre des contrats passés entre les établissements et le ministère, l
 
 Deux indicateurs permettent de mesurer cet objectif. Le premier indicateur mesure le développement de cette culture de la valorisation chez les opérateurs du programme : il permet une appréciation de la pertinence des brevets déposés en fonction des redevances qu’ils génèrent. Le second complète cette approche en mesurant financièrement l’intensité du transfert des laboratoires de recherche vers les entreprises.
 
-### INDICATEUR
+### INDICATEUR 4.1 – Montant des redevances sur titre de propriété intellectuelle dans les ressources des opérateurs
 
 <!-- tableau id=p050-t638 pages=50 -->
-4.1 – Montant des redevances sur titre de propriété intellectuelle dans les ressources des opérateurs (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1696,10 +1696,10 @@ Les principaux leviers d’action mis en œuvre sont :
 
 - le programme d’investissements PIA 4, en cours d’élaboration.
 
-### INDICATEUR
+### INDICATEUR 4.2 – Montant des contrats de recherche passés avec les entreprises dans les ressources des opérateurs
 
 <!-- tableau id=p051-t555 pages=51 -->
-4.2 – Montant des contrats de recherche passés avec les entreprises dans les ressources des opérateurs (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1760,10 +1760,10 @@ Le nouveau programme de recherche et d'innovation de l'UE dispose, sur la pério
 
 - élargir la participation et renforcer l'espace européen de la recherche. Un indicateur permet de mesurer l’intensité de l’engagement dans la coopération internationale par l’intermédiaire de deux sous-indicateurs. Au niveau doctoral, les partenariats institutionnels doivent être encouragés à travers les diplômes conjoints entre établissements français et étrangers. Quant aux publications écrites en collaboration avec des pays membres de l’UE, elles traduisent notre capacité à construire des synergies scientifiques de qualité au niveau européen. L’engagement des laboratoires français dans la construction de l’espace européen de la recherche est mesuré, d’une part, par la participation aux projets sélectionnés par le programme-cadre européen pour la recherche et le développement, qui traduit simplement l’existence de collaborations européennes pour la réalisation de projets de recherche de qualité, et, d’autre part, par la coordination de ces projets sélectionnés qui marque une implication des équipes dans la conception et la conduite du projet.
 
-### INDICATEUR
+### INDICATEUR 5.1 – Part des étudiants étrangers en mobilité internationale inscrits en Licence, en Master et en Doctorat sur l'ensemble des inscrits de ces mêmes formations
 
 <!-- tableau id=p053-t442 pages=53 -->
-5.1 – Part des étudiants étrangers en mobilité internationale inscrits en Licence, en Master et en Doctorat sur l'ensemble des inscrits de ces mêmes formations (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1797,10 +1797,10 @@ De nombreuses dispositions législatives et réglementaires ont contribué au re
 
 Depuis mars 2020, la crise sanitaire liée au COVID-19 a freiné la mobilité entrante des étudiants partout dans le monde. La France fait partie des pays qui ont choisi de maintenir les frontières ouvertes pour les étudiants et les chercheurs, dans le respect des protocoles sanitaires en vigueur. La baisse du ratio d’étudiants étrangers entre 2019 et 2020 reste donc très modeste par rapport aux grands pays partenaires de la France dans le monde, et presque nulle pour le niveau Master et Doctorat. Une légère hausse peut être escomptée à partir de 2021, le maintien de la situation sanitaire actuelle demeurant une inconnue.
 
-### INDICATEUR
+### INDICATEUR 5.2 – Proportion d'étrangers dans les recrutements d'enseignants-chercheurs
 
 <!-- tableau id=p054-t337 pages=54 -->
-5.2 – Proportion d'étrangers dans les recrutements d'enseignants-chercheurs (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1836,10 +1836,10 @@ Des mesures en faveur de l'attractivité sont inscrites dans la loi n°2016-274 
 
 Les frontières étant demeurées ouvertes, la crise sanitaire liée au COVID-19 a eu un effet très limité sur le recrutement des enseignants-chercheurs étrangers, dont le pourcentage a légèrement augmenté entre 2019 et 2020. Malgré l’incertitude sur les conditions sanitaires de la rentrée universitaire à venir, une poursuite de cette trajectoire peut être escomptée pour 2021.
 
-### INDICATEUR
+### INDICATEUR 5.3 – Coopération internationale
 
 <!-- tableau id=p055-t237 pages=55 -->
-5.3 – Coopération internationale (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1902,10 +1902,10 @@ Les recherches collaboratives sont favorisées par le déploiement des programme
 
 Grâce au déploiement de nouveaux moyens numériques et l’adaptation des méthodes de travail, la baisse a été quasi nulle entre 2019 et 2020. Les incertitudes sur la situation sanitaire à venir et le niveau d’ores et déjà élevé des copublications internationales permettent d’envisager une trajectoire stable à partir de 2021.
 
-### INDICATEUR
+### INDICATEUR 5.4 – Présence des opérateurs du programme dans les projets financés par le PCRD de l'Union Européenne
 
 <!-- tableau id=p056-t576 pages=56 -->
-5.4 – Présence des opérateurs du programme dans les projets financés par le PCRD de l'Union Européenne (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1978,10 +1978,10 @@ L’optimisation de la gestion des établissements constitue le corollaire de l�
 <!-- p. 59 -->
 <!-- entete-page: PLF 2022 OBJECTIFS ET INDICATEURS DE PERFORMANCE Formations supérieures et recherche universitaire Programme n° 150 59 -->
 
-### INDICATEUR
+### INDICATEUR 6.1 – Part des mentions à faibles effectifs (L et M)
 
 <!-- tableau id=p059-t177 pages=59 -->
-6.1 – Part des mentions à faibles effectifs (L et M) (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2028,10 +2028,10 @@ Au regard de ces leviers, la cible 2021 du sous-indicateur « Part des mentions 
 
 Pour ce qui concerne la « part des mentions à faibles effectifs en master », la cible fixée (22% à atteindre en 2020) procédait également d’une forte volonté de diminuer les mentions de master à faibles effectifs dont la part était de 32.9 % en 2006. Après avoir régulièrement diminué de 2006 à 2013, les valeurs de ce sous-indicateur ont cependant augmenté annuellement de façon quasi automatique avec l’accroissement du nombre global de mentions de master, de 2014 à 2019 (avec la suppression progressive des spécialités de master et l’adoption de la nouvelle nomenclature nationale). Tous les établissements ayant désormais adopté la nouvelle nomenclature, la diminution des formations de master à très petits effectifs peut à nouveau être observée depuis 2020 (38,1% contre 43,4% en 2019) et ce, malgré l’augmentation de la création de mentions spécifiques, plus susceptibles d’accueillir de faibles effectifs que les mentions génériques.  La prévision de ce sous-indicateur a été réexaminée au vu de cette inversion de tendance. La prévision 2021 est fixée à 36% et la prévision 2023 devrait être de 32%.  Cependant, il conviendra de mesurer l’effet de la création des mentions spécifiques et sa dynamique pour corriger éventuellement ces objectifs.
 
-### INDICATEUR
+### INDICATEUR 6.2 – Accès aux services et ressources documentaires de l'ESR
 
 <!-- tableau id=p060-t385 pages=60 -->
-6.2 – Accès aux services et ressources documentaires de l'ESR (du point de vue de l'usager)
+(du point de vue de l'usager)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2089,10 +2089,10 @@ Pour l’indicateur d’usage des ressources numériques, compte tenu des prévi
 <!-- p. 62 -->
 <!-- entete-page: 62 Formations supérieures et recherche universitaire Programme n° 150 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2022 -->
 
-### INDICATEUR
+### INDICATEUR 6.3 – Qualité de la gestion immobilière
 
 <!-- tableau id=p062-t163 pages=62 -->
-6.3 – Qualité de la gestion immobilière (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5059,10 +5059,10 @@ L’objectif national consistant à diplômer, à l’horizon 2025, 60 % d’un
 
 L’ouverture sociale des grandes écoles passe notamment par l’augmentation du nombre de boursiers sur critères sociaux dans les classes préparatoires aux grandes écoles (CPGE). L’indicateur 1.4 mesure la présence des étudiants boursiers en CPGE.
 
-### INDICATEUR
+### INDICATEUR 1.1 – Accès à l'enseignement supérieur des jeunes de 20/21 ans selon leur origine sociale
 
 <!-- tableau id=p142-t545 pages=142 -->
-1.1 – Accès à l'enseignement supérieur des jeunes de 20/21 ans selon leur origine sociale (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5092,10 +5092,10 @@ Dans le cadre des mesures pour la jeunesse prises en application de la loi pour 
 
 La loi ORE a également encouragé la mobilité étudiante concernant les licences pour lesquelles la sectorisation d’APB avait des effets de renforcement des freins à cette mobilité. Les recteurs fixent des taux « maximum » de candidats non-résidents dans le secteur de chaque formation non sélective en tension. L’objectif donné aux recteurs est d’encourager la mobilité en évitant les distorsions trop fortes entre académies. Dès 2018, des résultats tangibles étaient relevés qui ont été accrus en 2019, puis en 2020, à la suite des directives nationales données aux recteurs et de la régionalisation en Ile-de-France.
 
-### INDICATEUR
+### INDICATEUR 1.2 – Evolution de la représentation des origines socio-professionnelles des étudiants selon le niveau de formation
 
 <!-- tableau id=p143-t473 pages=143 -->
-1.2 – Evolution de la représentation des origines socio-professionnelles des étudiants selon le niveau de formation (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5160,10 +5160,10 @@ Afin de valoriser le parcours de ces élèves qui participent au dispositif Cord
 
 Les aides directes permettent également de réduire la proportion d’étudiants dont les chances de réussite sont restreintes par la nécessité de travailler concurremment à leur formation dans des conditions défavorables.
 
-### INDICATEUR
+### INDICATEUR 1.3 – Ratio de réussite comparé des étudiants boursiers par rapport aux étudiants non boursiers
 
 <!-- tableau id=p145-t360 pages=145 -->
-1.3 – Ratio de réussite comparé des étudiants boursiers par rapport aux étudiants non boursiers (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5193,10 +5193,10 @@ Plusieurs facteurs d’explication sont possibles : la proportion de sorties du
 <!-- p. 146 -->
 <!-- entete-page: 146 Vie étudiante Programme n° 231 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2022 -->
 
-### INDICATEUR
+### INDICATEUR 1.4 – Pourcentage d'étudiants boursiers en Classes Préparatoires aux Grandes Ecoles
 
 <!-- tableau id=p146-t158 pages=146 -->
-1.4 – Pourcentage d'étudiants boursiers en Classes Préparatoires aux Grandes Ecoles (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5263,10 +5263,10 @@ L’objectif de la contribution de vie étudiante et de campus (CVEC) est d’as
 
 En juillet 2021, au titre de l’année universitaire 2020-2021, 142,6 millions d’euros ont été collectés. 121,2 millions sont affectés aux établissements d’enseignement supérieur prévus dans la loi (universités ; établissements publics d’enseignement supérieur, établissements d’enseignement supérieur privés d’intérêt général) pour qu’ils mettent en place des actions en matière de vie étudiante. Par ailleurs, 21,4 millions d’euros sont alloués au réseau des œuvres universitaires, pour qu’il finance des actions au profit des étudiants inscrits dans des établissements ne recevant pas la ressource CVEC.
 
-### INDICATEUR
+### INDICATEUR 2.1 – Couverture des besoins en logements pour les étudiants boursiers
 
 <!-- tableau id=p148-t251 pages=148 -->
-2.1 – Couverture des besoins en logements pour les étudiants boursiers (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5291,10 +5291,10 @@ Le développement du logement étudiant est une priorité en matière de vie ét
 
 Toutefois, compte tenu de la démographie étudiante et des difficultés à mobiliser rapidement du foncier pour construire de nouvelles résidences dans les zones tendues, l’augmentation du nombre de places est structurellement moins forte que celle du nombre d’étudiants boursiers. L’année universitaire 2020-2021 a ainsi enregistré une forte hausse du nombre de boursiers (+4%), supérieure à celle de la croissance des étudiants, du fait des effets de la crise sanitaire. Parallèlement, la croissance du parc de logements gérés par le réseau des oeuvres, qui a subi des arrêts de chantiers et des décalages dans la livraison des résidences, sera plus faible que prévue.
 
-### INDICATEUR
+### INDICATEUR 2.2 – Bilan des enquêtes de satisfaction sur le logement et la restauration relevant du réseau des oeuvres
 
 <!-- tableau id=p148-t716 pages=148 -->
-2.2 – Bilan des enquêtes de satisfaction sur le logement et la restauration relevant du réseau des oeuvres (du point de vue de l'usager)
+(du point de vue de l'usager)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5319,10 +5319,10 @@ Compte tenu des mesures sanitaires mises en œuvre dans le contexte de la Covid-
 
 En raison de l'épidémie de Covid-19, l'enquête 2020 portant sur la restauration et l’enquête 2019 portant sur l'hébergement n'ont pas été réalisées.
 
-### INDICATEUR
+### INDICATEUR 2.3 – Taux de couverture des dépenses d'hébergement et de restauration par des ressources propres
 
 <!-- tableau id=p149-t420 pages=149 -->
-2.3 – Taux de couverture des dépenses d'hébergement et de restauration par des ressources propres (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5426,10 +5426,10 @@ Ces services qui offrent des prestations alliant le volet préventif au volet cu
 
 Installée le 21 mai 2019, elle a rassemblé les ministères certificateurs, les services de santé universitaires, les associations intervenant sur le champ de la prévention, les étudiants, les conférences d’établissements, recteurs, mutuelles, des chercheurs et des personnalités qualifiées. Par les échanges d’expériences et de pratiques, elle réunit et favorise les collaborations entre les acteurs, les territoires, les bénéficiaires. Par sa spécificité, elle contribue à la définition et à l‘évolution des politiques publiques propres aux étudiants en matière de prévention, au regard des besoins et de l’évolution de leurs pratiques.
 
-### INDICATEUR
+### INDICATEUR 3.1 – Nombre moyen de consultation en SUMPPS par étudiant inscrit à l'université
 
 <!-- tableau id=p151-t644 pages=151 -->
-3.1 – Nombre moyen de consultation en SUMPPS par étudiant inscrit à l'université (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6570,10 +6570,10 @@ Les trois premiers sous-indicateurs sont quantitatifs : ils mesurent la part des
 
 Le dernier sous-indicateur bibliométrique est qualitatif : il exprime l’influence de la production scientifique des organismes de recherche du programme 172 sur l’élaboration des connaissances nouvelles par la communauté internationale des chercheurs.
 
-### INDICATEUR
+### INDICATEUR 1.1 – Production scientifique des opérateurs du programme
 
 <!-- tableau id=p184-t631 pages=184 -->
-1.1 – Production scientifique des opérateurs du programme (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6660,10 +6660,10 @@ L’indicateur 2.1 mesure :
 
 Les entreprises sont quant à elles symétriquement incitées à accroître leurs dépenses de R&D au profit de l’innovation. Le principal instrument d’incitation à la R&D des entreprises reste le crédit d’impôt recherche (CIR), dispositif fiscal rattaché au programme 172 : l’indicateur 2.2 vise à rendre compte de ses effets.
 
-### INDICATEUR
+### INDICATEUR 2.1 – Part des redevances et des contrats de recherche dans les ressources des opérateurs
 
 <!-- tableau id=p187-t215 pages=187 -->
-2.1 – Part des redevances et des contrats de recherche dans les ressources des opérateurs (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6736,10 +6736,10 @@ Compte tenu de l’incertitude économique liée aux effets de la crise sanitair
 <!-- p. 189 -->
 <!-- entete-page: PLF 2022 Recherches scientifiques et technologiques pluridisciplinaires OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 172 189 -->
 
-### INDICATEUR
+### INDICATEUR 2.2 – Mesures de l'impact du crédit d'impôt recherche (CIR)
 
 <!-- tableau id=p189-t187 pages=189 -->
-2.2 – Mesures de l'impact du crédit d'impôt recherche (CIR) (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6866,10 +6866,10 @@ Les publications écrites en collaboration (indicateur 3.3) marquent la capacit�
 <!-- p. 192 -->
 <!-- entete-page: 192 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2022 -->
 
-### INDICATEUR
+### INDICATEUR 3.1 – Présence des opérateurs du programme dans les projets financés par le PCRD de l'Union européenne
 
 <!-- tableau id=p192-t189 pages=192 -->
-3.1 – Présence des opérateurs du programme dans les projets financés par le PCRD de l'Union européenne (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6941,10 +6941,10 @@ Le sous-indicateur montre des taux supérieurs à la moyenne communautaire, tém
 <!-- p. 194 -->
 <!-- entete-page: 194 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2022 -->
 
-### INDICATEUR
+### INDICATEUR 3.2 – Part du PCRD attribuée à des équipes françaises
 
 <!-- tableau id=p194-t158 pages=194 -->
-3.2 – Part du PCRD attribuée à des équipes françaises (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6981,10 +6981,10 @@ Dans le cadre du plan d’action national de renforcement de la participation fr
 <!-- p. 195 -->
 <!-- entete-page: PLF 2022 Recherches scientifiques et technologiques pluridisciplinaires OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 172 195 -->
 
-### INDICATEUR
+### INDICATEUR 3.3 – Part des articles co-publiés avec un pays membre de l'Union européenne (UE 27) dans les articles des opérateurs du programme
 
 <!-- tableau id=p195-t175 pages=195 -->
-3.3 – Part des articles co-publiés avec un pays membre de l'Union européenne (UE 27) dans les articles des opérateurs du programme (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7028,10 +7028,10 @@ La recherche française est une des recherches les plus internationalisées au m
 
 Par ailleurs le changement climatique, les risques naturels et les pressions anthropiques affectent fortement les populations, les écosystèmes et la biodiversité, non seulement dans les zones tropicales et les pays du Sud où ils se situent en grande partie, mais également dans les pays du Nord. Ces évolutions sont directement liées aux objectifs du développement durable définis par l’ONU pour l’horizon 2030 et auxquels la France souhaite prendre toute sa part. Afin de répondre aux défis majeurs que ces changements posent en matière de développement, les opérateurs de recherche s’attachent à construire des partenariats scientifiques dans les pays du Sud. L’indicateur 4.2 met l’accent sur la volonté de construire des partenariats équilibrés et respectueux avec les pays du Sud.
 
-### INDICATEUR
+### INDICATEUR 4.1 – Chercheurs étrangers recrutés ou accueillis temporairement dans les laboratoires
 
 <!-- tableau id=p196-t458 pages=196 -->
-4.1 – Chercheurs étrangers recrutés ou accueillis temporairement dans les laboratoires (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7065,10 +7065,10 @@ Si le financement mensuel (bourse + complément éventuel de l'établissement d'
 
 Ce sous-indicateur étant la résultante de l’attractivité internationale, du filtre des jurys indépendants et de l’évolution de la part des étrangers parmi les docteurs nouvellement diplômés en France (stable depuis 2010), il est proposé une tendance « stable ».
 
-### INDICATEUR
+### INDICATEUR 4.2 – Part des co-publications réalisées avec des partenaires de pays du Sud parmi les publications des opérateurs du programme
 
 <!-- tableau id=p197-t329 pages=197 -->
-4.2 – Part des co-publications réalisées avec des partenaires de pays du Sud parmi les publications des opérateurs du programme (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -10485,10 +10485,10 @@ Aucune évolution de la maquette de performance du programme entre le PAP 2021 e
 
 Les techniques spatiales contribuent de manière essentielle aux progrès de la science, les données obtenues par les grands observatoires spatiaux ne pouvant la plupart du temps pas être acquises autrement. Pour la compréhension du changement climatique par exemple, la majorité des variables climatiques essentielles, soit 26 des 50 variables, ont besoin du spatial pour être pertinentes. L’utilisation scientifique de l’accès à l’espace a constitué une véritable révolution en ce qui concerne l’étude et l’exploration de notre univers. Les communautés scientifiques françaises jouent un rôle de premier plan au niveau mondial et plus particulièrement en Europe, dans le choix des programmes et leur exploitation scientifique.
 
-### INDICATEUR
+### INDICATEUR 1.1 – Production scientifique des opérateurs du programme
 
 <!-- tableau id=p293-t451 pages=293 -->
-1.1 – Production scientifique des opérateurs du programme (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -10548,10 +10548,10 @@ Etant donnée la sensibilité d’un petit corpus à des valeurs extrêmes, une 
 <!-- p. 295 -->
 <!-- entete-page: PLF 2022 OBJECTIFS ET INDICATEURS DE PERFORMANCE Recherche spatiale Programme n° 193 295 -->
 
-### INDICATEUR
+### INDICATEUR 1.2 – Chiffre d'affaires à l'export de l'industrie spatiale française rapporté aux investissements des cinq dernières années
 
 <!-- tableau id=p295-t175 pages=295 -->
-1.2 – Chiffre d'affaires à l'export de l'industrie spatiale française rapporté aux investissements des cinq dernières années (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -10591,10 +10591,10 @@ L’accès à l’espace est un élément essentiel à toute politique spatiale.
 
 Les indicateurs choisis s’appliquent, en conséquence, aux lanceurs mis en œuvre depuis le Centre spatial guyanais par l’opérateur européen Arianespace, à savoir Ariane 5, Vega et Soyouz. Ils reflètent la compétitivité et la complémentarité des systèmes de lancement européens.
 
-### INDICATEUR
+### INDICATEUR 2.1 – Part du marché « ouvert » des lancements de satellites prise par Arianespace
 
 <!-- tableau id=p296-t466 pages=296 -->
-2.1 – Part du marché « ouvert » des lancements de satellites prise par Arianespace (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -10620,10 +10620,10 @@ Le marché connaît des évolutions potentiellement majeures, avec la propulsion
 
 Les conséquences économiques de la pandémie combinées aux retards d’Ariane 6 et de VEGA-C (lancement inaugural au premier trimestre 2022) pourraient perturber les perspectives de marché au-delà de 2021 et impacter directement la montée en puissance de l’exploitation des nouveaux lanceurs Ariane 6 et Vega C. Pour ces raisons, la cible de 50% doit être considérée comme un objectif moyen terme à l’horizon de 2026, dans une phase stabilisée d’exploitation de ces nouveaux lanceurs.
 
-### INDICATEUR
+### INDICATEUR 2.2 – Coût moyen du lancement de satellites par le lanceur Ariane 5
 
 <!-- tableau id=p297-t263 pages=297 -->
-2.2 – Coût moyen du lancement de satellites par le lanceur Ariane 5 (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -10661,10 +10661,10 @@ La programmation des projets est un élément de la maîtrise de la qualité et 
 <!-- p. 298 -->
 <!-- entete-page: 298 Recherche spatiale Programme n° 193 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2022 -->
 
-### INDICATEUR
+### INDICATEUR 3.1 – Tenue des coûts, des délais et des performances pour les 10 projets phares du CNES
 
 <!-- tableau id=p298-t177 pages=298 -->
-3.1 – Tenue des coûts, des délais et des performances pour les 10 projets phares du CNES (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -10720,10 +10720,10 @@ Concernant le dernier sous-indicateur, les dispositions mises en place (contrôl
 
 La mise en place de systèmes spatiaux permettant de développer des applications et services représente un intérêt sociétal et un outil de valorisation économique de la recherche spatiale.
 
-### INDICATEUR
+### INDICATEUR 4.1 – Nombre d'instruments spatiaux développés ou co-développés par la France utilisés à des fins applicatives
 
 <!-- tableau id=p299-t374 pages=299 -->
-4.1 – Nombre d'instruments spatiaux développés ou co-développés par la France utilisés à des fins applicatives (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -10760,10 +10760,10 @@ La demande institutionnelle européenne continue de rester un moteur indéniable
 
 Un programme spatial sous pilotage français ou européen est souvent conçu en association avec nos partenaires européens, en particulier l’ESA, l’Union européenne et leurs États membres. L’indicateur retenu permet de mesurer le degré d’intégration de ce principe dans les activités du CNES.
 
-### INDICATEUR
+### INDICATEUR 5.1 – Taux de présence des projets européens dans les projets financés par le CNES
 
 <!-- tableau id=p300-t422 pages=300 -->
-5.1 – Taux de présence des projets européens dans les projets financés par le CNES (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -11537,10 +11537,10 @@ L’indicateur 1.1 mesure la production scientifique des principaux instituts de
 
 L’indicateur 1.2 mesure la part des financements européens dans les recettes totales de recherche des principaux établissements (CSTB, INERIS, IRSN, IFSTTAR et IFPEN).
 
-### INDICATEUR
+### INDICATEUR 1.1 – Production scientifique des instituts de recherche du programme
 
 <!-- tableau id=p326-t567 pages=326 -->
-1.1 – Production scientifique des instituts de recherche du programme (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -11635,10 +11635,10 @@ L’Université Gustave Eiffel avait maintenu pour 2020 l’objectif de 1,40 pub
 
 - En 2020, le CSTB a atteint son objectif de nombre de publications, c’està-dire à 75. Pour 2021, il est prévu le même niveau de publication. A partir de 2022, la refonte de la R&D, mise en place fin 2020, avec une politique de partenariats S&T volontariste, devraient permettre une augmentation du niveau de publication de 5 par an jusqu’en 2023. Le nombre de publications par chercheur devrait ainsi passer de 0.38 en 2021 à 0.43 en 2023.
 
-### INDICATEUR
+### INDICATEUR 1.2 – Part des financements européens dans les ressources totales de recherche des instituts de recherche
 
 <!-- tableau id=p328-t558 pages=328 -->
-1.2 – Part des financements européens dans les ressources totales de recherche des instituts de recherche (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -11701,10 +11701,10 @@ Pour le CSTB, l’année 2020 se traduit par une baisse du ratio, les contrats d
 
 L’unique indicateur de cet objectif mesure le niveau de prise en compte par les organismes scientifiques des besoins de recherche des industriels et leur capacité à répondre à ces besoins par des travaux scientifiques de qualité.
 
-### INDICATEUR
+### INDICATEUR 2.1 – Part des contrats passés avec les industriels et les partenaires dans les ressources des instituts de recherche
 
 <!-- tableau id=p330-t338 pages=330 -->
-2.1 – Part des contrats passés avec les industriels et les partenaires dans les ressources des instituts de recherche (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -11848,10 +11848,10 @@ Pour ce qui est du CEA, un nouveau contrat d’objectifs et de performance (COP)
 
 Concernant l’IFPEN, cet indicateur est en hausse dans le budget pour 2021 par rapport à la clôture 2020 en raison de la montée en puissance des soutiens publics relatifs aux nouvelles technologies environnementales (NTE) sur le « centre de résultats ressources énergétiques » (labellisation Carnot). En 2022 cet indicateur est stable par rapport à 2021.
 
-### INDICATEUR
+### INDICATEUR 2.2 – Part des ressources apportées aux opérateurs par les redevances sur titre de propriété intellectuelle
 
 <!-- tableau id=p333-t527 pages=333 -->
-2.2 – Part des ressources apportées aux opérateurs par les redevances sur titre de propriété intellectuelle (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -11885,10 +11885,10 @@ L’objectif n° 3 correspond à la première des priorités du CEA : améliorer
 
 L’indicateur porte sur la maîtrise du déroulement de certains grands projets du CEA.
 
-### INDICATEUR
+### INDICATEUR 3.1 – Maîtrise du déroulement de certains grands projets du CEA
 
 <!-- tableau id=p334-t306 pages=334 -->
-3.1 – Maîtrise du déroulement de certains grands projets du CEA (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -11941,10 +11941,10 @@ Le développement de nouvelles énergies et l’amélioration de l’efficacité
 
 Le degré d’atteinte de cet objectif est mesuré par un indicateur portant sur la valeur et la pertinence, du point de vue des industriels, de la recherche conduite dans le domaine des NTE. La part des brevets déposés dans le domaine des NTE par le CEA et l’IFPEN constitue un élément d’appréciation de l’impulsion donnée par l’État et les crédits publics à l’industrie dans ce secteur.
 
-### INDICATEUR
+### INDICATEUR 4.1 – Mesure des transferts des technologies NTE auprès des industriels à partir des travaux du CEA et de l'IFP EN
 
 <!-- tableau id=p335-t570 pages=335 -->
-4.1 – Mesure des transferts des technologies NTE auprès des industriels à partir des travaux du CEA et de l'IFP EN (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -11987,10 +11987,10 @@ Un nouveau contrat d’objectifs et de performance (COP) pour la période 2021-2
 
 Il convient de s’assurer que l’IRSN maintienne un haut niveau d’expertise technique grâce à ses activités de recherche afin de développer les connaissances et les outils nécessaires au progrès de la maîtrise des risques. Ses résultats doivent permettre de disposer d’une capacité d’expertise de référence en appui aux autorités de sûreté et de sécurité ainsi qu’aux services de l’État dans le domaine de l’évaluation des risques nucléaires et radiologiques. En cohérence avec le COP pour la période 2019-2023, l’indicateur porte sur le taux de satisfaction des autorités et des pouvoirs publics (supérieur à 90 %) sur les livrables qui leur sont adressés par l’Institut dans le cadre de l’appui technique qu’il leur apporte.
 
-### INDICATEUR
+### INDICATEUR 5.1 – Taux de satisfaction des bénéficiaires de l'expertise de l'IRSN (services de l'État et autorités de sûreté)
 
 <!-- tableau id=p336-t618 pages=336 -->
-5.1 – Taux de satisfaction des bénéficiaires de l'expertise de l'IRSN (services de l'État et autorités de sûreté) (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -12028,10 +12028,10 @@ L’indicateur 6.2 comptabilise les brevets déposés dans le cadre des travaux 
 
 L’indicateur 6.3 porte sur le montant d’autofinancement par la filière de ses dépenses de recherche et technologie (R&T), dans le but de mesurer l’effet de levier de l’action sur l’investissement privé des industriels dans la R&T. L’évolution de cet indicateur doit permettre de démontrer l’effet incitatif du financement public vis-à-vis du financement privé ou, autrement dit, l’absence d’effet de substitution.
 
-### INDICATEUR
+### INDICATEUR 6.1 – Part des crédits dédiés à la préparation technologique et au développement des avions de transport zéro émission ou ultra sobres
 
 <!-- tableau id=p337-t684 pages=337 -->
-6.1 – Part des crédits dédiés à la préparation technologique et au développement des avions de transport zéro émission ou ultra sobres (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -12055,10 +12055,10 @@ Montant annuel des soutiens octroyés à des projets de R&D ciblant prioritairem
 
 Le principe d’un effort orienté à 75% vers les avions de transport a été validé par le ministre en charge des Transports lors de la réunion ministérielle du Conseil pour la recherche aéronautique civile (CORAC) du 8 février 2021. Cet objectif, défini sur la période 2020-2022, est confirmé pour les années 2021 et 2022.
 
-### INDICATEUR
+### INDICATEUR 6.2 – Nombre de brevets déposés dans le cadre des projets de R&D soutenus
 
 <!-- tableau id=p338-t311 pages=338 -->
-6.2 – Nombre de brevets déposés dans le cadre des projets de R&D soutenus (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -12079,10 +12079,10 @@ Les valeurs déclarées au titre de l’année N par les partenaires des projets
 
 La prévision de 75 brevets déposés sur l’année 2021 a été définie au vu des performances constatées sur les précédentes années et en tenant compte du délai, généralement supérieur à un an, entre le démarrage d’un projet de R&D et les premiers dépôts de brevets. La progression de l’indicateur attendue en 2022, avec une valeur de 100 brevets déposés sur l’année, résulte, avec un an de retard, de l’augmentation du volume de travaux de R&D soutenus et engagés de 2020 à 2021.
 
-### INDICATEUR
+### INDICATEUR 6.3 – Montant d’autofinancement des dépenses de R&T de la filière aéronautique civile
 
 <!-- tableau id=p338-t646 pages=338 -->
-6.3 – Montant d’autofinancement des dépenses de R&T de la filière aéronautique civile (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -13365,10 +13365,10 @@ Il est souligné que la crise sanitaire et la crise économique associée vienne
 <!-- p. 382 -->
 <!-- entete-page: 382 Recherche et enseignement supérieur en matière économique et industrielle Programme n° 192 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2022 -->
 
-### INDICATEUR
+### INDICATEUR 1.1 – Part du montant des contrats de recherche et des partenariats rapporté à l'ensemble des ressources consacrées à la recherche
 
 <!-- tableau id=p382-t189 pages=382 -->
-1.1 – Part du montant des contrats de recherche et des partenariats rapporté à l'ensemble des ressources consacrées à la recherche (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -13389,10 +13389,10 @@ Les ressources propres en recherche comprennent les ressources sur financement p
 
 Un taux de ressources propres en recherche légèrement inférieur à 50% est souhaité à terme afin d'assurer une complémentarité entre recherche fondamentale ou exploratoire et recherche partenariale. Néanmoins, la crise sanitaire et économique entraîne un ralentissement des interactions avec les partenaires de recherche et le freinage des dépenses de R&D de certains acteurs économiques, d’où la baisse temporaire de l’objectif prévue sur 2021 et 2022.
 
-### INDICATEUR
+### INDICATEUR 1.2 – Bibliométrie des écoles
 
 <!-- tableau id=p382-t543 pages=382 -->
-1.2 – Bibliométrie des écoles (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -13412,10 +13412,10 @@ Le nombre de publications par équivalent-chercheur reste de très bon niveau. L
 <!-- p. 383 -->
 <!-- entete-page: PLF 2022 Recherche et enseignement supérieur en matière économique et industrielle OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 192 383 -->
 
-### INDICATEUR
+### INDICATEUR 1.3 – Coût unitaire de formation par étudiant
 
 <!-- tableau id=p383-t158 pages=383 -->
-1.3 – Coût unitaire de formation par étudiant (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -13434,10 +13434,10 @@ L’indicateur est obtenu en multipliant l’indicateur de l’année n-1 par le
 
 La croissance des effectifs en formation dans le cadre des contrats d’objectifs et de performance a permis une baisse sensible de cet indicateur. Néanmoins, la crise sanitaire ayant notamment perturbé les formations et les recrutements, une certaine volatilité de l'indicateur devrait encore être observé en 2021 et 2022 avec une légère hausse par rapport à 2020.
 
-### INDICATEUR
+### INDICATEUR 1.4 – Taux d'insertion des diplômés dans les 6 mois suivant l'obtention du diplôme
 
 <!-- tableau id=p383-t464 pages=383 -->
-1.4 – Taux d'insertion des diplômés dans les 6 mois suivant l'obtention du diplôme (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -13463,11 +13463,11 @@ Jusqu’en 2019 le taux d’emploi des jeunes ingénieurs formés en France et t
 
 L’innovation et l’intégration de nouvelles technologies dans les produits et les services délivrés par les entreprises constituent des garants de leur compétitivité dans un monde fortement concurrentiel. Le premier indicateur valorise l'impact du régime d'exonération sociale des Jeunes Entreprises Innovantes sur la dynamique d'emploi de recherche et développement (R&D) dans les jeunes pousses. La R&D étant un volet majeur du déploiement industriel, le second indicateur "nombre de brevets déposés par les chefs de file bénéficiaires du Plan Nano 2022" souligne les résultats de recherche et d'une politique de protection de la propriété intellectuelle française en vue de la mise sur le marché de technologies innovantes.
 
-### INDICATEUR
-
-2.1 – Impact des exonérations sociales octroyées aux JEI sur leur développement : écart entre la dynamique d’emploi des JEI sur les 4 premières années d’existence et celle d’entreprises similaires (du point de vue du contribuable)
+### INDICATEUR 2.1 – Impact des exonérations sociales octroyées aux JEI sur leur développement : écart entre la dynamique d’emploi des JEI sur les 4 premières années d’existence et celle d’entreprises similaires
 
 <!-- tableau id=p384-t338 pages=384 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Écart entre la dynamique d’emploi des JEI sur les 4 premières années d’existence et celle d’entreprises similaires | % | \+ 93% | Non connu | \+ 50% | \+ 50% | \+ 50% | \+ 50% |
@@ -13508,10 +13508,10 @@ Les valeurs les plus récentes de l’indicateur sont les suivantes :
 <!-- p. 385 -->
 <!-- entete-page: PLF 2022 Recherche et enseignement supérieur en matière économique et industrielle OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 192 385 -->
 
-### INDICATEUR
+### INDICATEUR 2.2 – Nombre de brevets déposés par an par les chefs de file bénéficiaires du Plan Nano2022
 
 <!-- tableau id=p385-t163 pages=385 -->
-2.2 – Nombre de brevets déposés par an par les chefs de file bénéficiaires du Plan Nano2022 (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -14413,10 +14413,10 @@ Pour l'année 2022, les crédits liés à la recherche duale sont inscrits sur l
 
 Il s’agit, dans le cadre d’une concertation et d’une coopération du ministère des armées avec les acteurs du monde de la recherche, et avec les deux opérateurs bénéficiaires du programme (CNES et CEA), d’élaborer des projets de recherche duale et d’intérêt pour la défense bien identifiés, notamment par des orientations données à des programmes civils ou par l’adaptation de technologies civiles pour répondre à des besoins de la défense, à court et moyen terme.
 
-### INDICATEUR
+### INDICATEUR 1.1 – Proportion du montant de projets dont des retombées potentielles pour la défense ont été précisément identifiées
 
 <!-- tableau id=p413-t394 pages=413 -->
-1.1 – Proportion du montant de projets dont des retombées potentielles pour la défense ont été précisément identifiées (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -14804,10 +14804,10 @@ Le niveau d’atteinte de cet objectif est mesuré au travers du coût unitaire 
 
 Les évaluations des différents temps d’activité étant recueillies auprès de chaque école, les données sont fiabilisées grâce à des approches, cadres et outils communs. Le réseau des secrétaires généraux des écoles est mobilisé afin de développer le contrôle interne et la comptabilité analytique avec pour objectif de mutualiser les méthodes et d'accroître la pratique de calcul des coût internes (pour les autres formations, la recherche, les plateaux techniques, etc).
 
-### INDICATEUR
+### INDICATEUR 2.1 – Coût unitaire de formation par étudiant pour l'Etat (cursus de référence)
 
 <!-- tableau id=p428-t334 pages=428 -->
-2.1 – Coût unitaire de formation par étudiant pour l'Etat (cursus de référence) (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -14847,10 +14847,10 @@ L’objectif stratégique du programme concernant la recherche est de soutenir l
 
 Cet objectif est mesuré par l'indicateur « Nombre d’opérations collectives portées par INRAE mobilisant une expertise scientifique en appui aux politiques publiques ». Il traduit le rôle d’entraînement que doit jouer INRAE pour mobiliser la communauté scientifique, de façon structurée, sur des thèmes majeurs pour les politiques publiques et notamment celles portées par le MAA. Ce rôle est assumé par INRAE qui a créé une direction générale déléguée à l’expertise et à l’appui aux politiques publiques. Il est complémentaire d’une mobilisation d'INRAE pour l’innovation en partenariat avec les acteurs socio-économiques.
 
-### INDICATEUR
+### INDICATEUR 3.1 – Nombre d’opérations collectives portées par INRAE mobilisant une expertise scientifique en appui aux politiques publiques par an
 
 <!-- tableau id=p429-t376 pages=429 -->
-3.1 – Nombre d’opérations collectives portées par INRAE mobilisant une expertise scientifique en appui aux politiques publiques par an (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |

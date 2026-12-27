@@ -543,10 +543,10 @@ Cet indicateur vise à mesurer la perception de la qualité de deux types de pro
 
 - en matière de fiction, la société, qui porte plus de la moitié des apports des chaînes de télévision à la fiction française, en est le premier financeur.
 
-### INDICATEUR
+### INDICATEUR 1.1 – Part des dépenses de programmes dans les dépenses totales
 
 <!-- tableau id=p021-t647 pages=21 -->
-1.1 – Part des dépenses de programmes dans les dépenses totales (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -584,10 +584,10 @@ La priorité restera donc accordée aux dépenses de programmes avec une cible s
 
 Les prévisions sur cet indicateur seront précisées lors de la construction du budget pour 2022.
 
-### INDICATEUR
+### INDICATEUR 1.2 – Qualité des programmes de fiction et d'information
 
 <!-- tableau id=p022-t696 pages=22 -->
-1.2 – Qualité des programmes de fiction et d'information (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -787,10 +787,10 @@ Elle est mesurée à travers trois indicateurs de performance :
 
 - le nombre d’utilisateurs mensuels des offres numériques de France Télévisions (hors information) ; ce nouvel indicateur est issu du COM 2020-2022 et constitue un autre indicateur de référence sur le marché. Il permet de rendre compte du nombre d’utilisateurs qui consultent les pages de France Télévisions, sans pour autant consommer de programmes audiovisuels à proprement parler.
 
-### INDICATEUR mission
+### INDICATEUR mission 2.1 – Audiences de France Télévisions
 
 <!-- tableau id=p026-t731 pages=26-27 -->
-2.1 – Audiences de France Télévisions (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -973,10 +973,10 @@ Le résultat d’exploitation hors éléments non récurrents est un indicateur 
 
 Vecteur de représentation et d’identification puissant, France Télévisions est pleinement mobilisée, à travers ses offres, pour faire progresser la conscience individuelle et collective des citoyens dans l’ensemble des champs de la responsabilité sociale et environnementale. En miroir de ses offres, son organisation interne, son fonctionnement et ses politiques de ressources humaines reflètent le même souci d’exemplarité, notamment en faveur de l’égalité entre les femmes et les hommes.
 
-### INDICATEUR
+### INDICATEUR 3.1 – Maîtrise des charges
 
 <!-- tableau id=p030-t347 pages=30 -->
-3.1 – Maîtrise des charges (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1038,10 +1038,10 @@ La maîtrise rigoureuse de la masse salariale reste un axe prioritaire en 2022, 
 
 Les prévisions 2022 seront précisées lors de l’élaboration du budget 2022.
 
-### INDICATEUR
+### INDICATEUR 3.2 – Ressources propres
 
 <!-- tableau id=p031-t573 pages=31 -->
-3.2 – Ressources propres (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1085,10 +1085,10 @@ Les recettes commerciales devraient s’établir à 22,2 M€ en 2021, à un niv
 
 Les prévisions 2022, dans un contexte de reprise économique et de marché publicitaire incertains à ce stade, seront précisées lors de l’élaboration du budget 2022.
 
-### INDICATEUR
+### INDICATEUR 3.3 – Résultat d'exploitation
 
 <!-- tableau id=p032-t471 pages=32 -->
-3.3 – Résultat d'exploitation (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1116,10 +1116,10 @@ Malgré un cadre économique marqué par des contraintes fortes et grâce à un 
 
 Concernant l’exercice 2022, la prévision d’atterrissage à l’équilibre d’exploitation, prévue initialement dans le COM 2020-2022, sera réexaminée au regard de l’évolution des missions de l’entreprise intervenue postérieurement à sa rédaction (maintien de France 4 ) ainsi qu’à l’impact au long court de la crise sanitaire (notamment ralentissement de la mise en œuvre des projets de transformation et dégradation du résultat des filiales dans le contexte de conjoncture économique dégradée).
 
-### INDICATEUR
+### INDICATEUR 3.4 – Index égalité femmes-hommes
 
 <!-- tableau id=p033-t365 pages=33 -->
-3.4 – Index égalité femmes-hommes (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1419,10 +1419,10 @@ A la suite de la signature du contrat d’objectifs et de moyens (COM) 2020-2022
 
 ARTE est un acteur important de la création audiovisuelle et multimédia européenne, grâce à sa stratégie dynamique de production d’œuvres originales.
 
-### INDICATEUR
+### INDICATEUR 1.1 – Part des investissements dans les programmes dans les dépenses totales
 
 <!-- tableau id=p045-t431 pages=45 -->
-1.1 – Part des investissements dans les programmes dans les dépenses totales (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1456,10 +1456,10 @@ L’ambition européenne d’ARTE se traduira notamment par la diffusion de plus
 
 ARTE demeure ainsi la vitrine des œuvres audiovisuelles et des films produits en Europe.
 
-### INDICATEUR
+### INDICATEUR 1.2 – Volume horaire de programmes inédits engagés par ARTE France
 
 <!-- tableau id=p046-t300 pages=46 -->
-1.2 – Volume horaire de programmes inédits engagés par ARTE France (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1482,10 +1482,10 @@ Le maintien d’une part importante de programmes inédits, notamment en journé
 
 La programmation singulière et inédite d’ARTE enregistre des succès remarquables en Europe, confirmant ainsi l’attrait du public pour ses offres, ainsi que l’importance prise par les usages délinéarisés de la télévision.
 
-### INDICATEUR
+### INDICATEUR 2.1 – Audiences linéaire et non linéaire
 
 <!-- tableau id=p046-t693 pages=46 -->
-2.1 – Audiences linéaire et non linéaire (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1519,10 +1519,10 @@ En vue d’atteindre ses objectifs, ARTE mise sur l’adaptation de ses offres a
 
 Les équipes d’ARTE France contribuent à la mise en œuvre de la stratégie d’investissements dans les programmes et du développement numérique et européen de la chaîne, avec un attachement commun à une gestion économe, responsable et innovante.
 
-### INDICATEUR
+### INDICATEUR 3.1 – Maîtrise des charges
 
 <!-- tableau id=p047-t536 pages=47 -->
-3.1 – Maîtrise des charges (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1563,10 +1563,10 @@ Les prévisions de charges de personnel et de frais généraux évoluent conform
 
 En 2021 et 2022, les frais généraux de l’entreprise sont attendus en hausse de 1,2 M€ et de 0,9 M€ respectivement par rapport à 2020, année marquée par le contexte particulier de la crise sanitaire qui avait occasionné le report d’opérations de maintenance et d’achats de matériels techniques ainsi que l’annulation ou la reconfiguration d’événements.
 
-### INDICATEUR
+### INDICATEUR 3.2 – Index égalité femmes-hommes
 
 <!-- tableau id=p048-t391 pages=48 -->
-3.2 – Index égalité femmes-hommes (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1883,10 +1883,10 @@ Radio France souhaite s’affirmer comme un lieu unique de création et d’acc�
 <!-- p. 61 -->
 <!-- entete-page: PLF 2022 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 843 Radio France 61 -->
 
-### INDICATEUR
+### INDICATEUR 1.1 – Proposer une offre radiophonique et culturelle de service public
 
 <!-- tableau id=p061-t177 pages=61 -->
-1.1 – Proposer une offre radiophonique et culturelle de service public (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1905,10 +1905,10 @@ Source des données : Yacast
 
 S’agissant de France Inter et France Bleu, les prévisions 2022 reprennent les cibles fixées dans le COM 2020-2022 et constituent pour la société des cibles-planchers. Pour l’indicateur relatif à Mouv’, qui ne figure pas dans le COM, la prévision 2022 correspond à la cible-plancher qui avait été définie pour l’année 2021.
 
-### INDICATEUR
+### INDICATEUR 1.2 – Nombre de concerts donnés par les formations musicales
 
 <!-- tableau id=p061-t493 pages=61 -->
-1.2 – Nombre de concerts donnés par les formations musicales (du point de vue de l'usager)
+(du point de vue de l'usager)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1956,10 +1956,10 @@ De manière à diversifier ses audiences et à tenir compte des nouveaux usages,
 
 L’indicateur de fréquentation des concerts produits à la Maison de la Radio, soit le taux de places occupées par rapport aux places proposées, le cas échéant dans le respect des jauges sanitaires, pour l’ensemble des concerts donnés par les formations musicales du groupe au sein de la Maison de la Radio, mesure la performance de Radio France en matière d’action musicale, culturelle et pédagogique. Il permet d’apprécier la mise en œuvre de la stratégie de la direction de la musique.
 
-### INDICATEUR mission
+### INDICATEUR mission 2.1 – Audience des antennes de Radio France
 
 <!-- tableau id=p062-t633 pages=62-63 -->
-2.1 – Audience des antennes de Radio France (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1987,10 +1987,10 @@ Les prévisions 2022 tiennent compte de l’évolution de l’audience du média
 
 La poursuite du travail sur la stratégie éditoriale doit permettre leur stabilisation voire leur progression.
 
-### INDICATEUR
+### INDICATEUR 2.2 – Audience des offres numériques
 
 <!-- tableau id=p063-t405 pages=63 -->
-2.2 – Audience des offres numériques (du point de vue de l'usager)
+(du point de vue de l'usager)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2015,10 +2015,10 @@ Les prévisions 2022 fixent un objectif de progression illustrant la stratégie 
 <!-- p. 64 -->
 <!-- entete-page: 64 Radio France Programme n° 843 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2022 -->
 
-### INDICATEUR
+### INDICATEUR 2.3 – Fréquentation des évènements produits à la Maison de la radio
 
 <!-- tableau id=p064-t158 pages=64 -->
-2.3 – Fréquentation des évènements produits à la Maison de la radio (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2062,10 +2062,10 @@ L’évolution du résultat d’exploitation permet de suivre l’objectif de l�
 
 En tant qu’entreprise de service public qui touche chaque jour plus de 15 millions de Français, Radio France est particulièrement attentive au respect de l’égalité entre les femmes et les hommes Elle est engagée dans une démarche d’amélioration continue dans ce domaine. En 2020, pour son troisième index de l’égalité femmes-hommes, Radio France a atteint un résultat de 93/100, stable par rapport à 2019.
 
-### INDICATEUR
+### INDICATEUR 3.1 – Charges de personnel
 
 <!-- tableau id=p065-t295 pages=65 -->
-3.1 – Charges de personnel (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2113,10 +2113,10 @@ La cible 2022 est tirée du plan d’affaires annexé au COM de Radio France cou
 <!-- p. 66 -->
 <!-- entete-page: 66 Radio France Programme n° 843 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2022 -->
 
-### INDICATEUR
+### INDICATEUR 3.2 – Ressources propres
 
 <!-- tableau id=p066-t158 pages=66 -->
-3.2 – Ressources propres (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2135,10 +2135,10 @@ La prévision actualisée 2021 correspond au budget 2021. La reprévision 2021 n
 
 La cible 2022 est tirée du plan d’affaires annexé au COM de Radio France couvrant la période 2020-2022. Elle sera affinée dans le cadre de la construction du budget 2022 qui interviendra à l’automne.
 
-### INDICATEUR
+### INDICATEUR 3.3 – Résultat d'exploitation
 
 <!-- tableau id=p066-t452 pages=66 -->
-3.3 – Résultat d'exploitation (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2155,10 +2155,10 @@ La prévision actualisée 2021 correspond au budget 2021. La reprévision 2021 n
 
 La cible 2022 est tirée du plan d’affaires annexé au COM de Radio France couvrant la période 2020-2022. Elle sera affinée dans le cadre de la construction du budget 2022 qui interviendra à l’automne.
 
-### INDICATEUR
+### INDICATEUR 3.4 – Index égalité femmes-hommes
 
 <!-- tableau id=p066-t711 pages=66 -->
-3.4 – Index égalité femmes-hommes (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2447,10 +2447,10 @@ A la suite de la signature du contrat d’objectifs et de moyens (COM) 2020-2022
 
 Les ressources publiques affectées à France Médias Monde (FMM) doivent être prioritairement dédiées aux dépenses de programmes.
 
-### INDICATEUR
+### INDICATEUR 1.1 – Part des dépenses de programmes dans les charges d'exploitation
 
 <!-- tableau id=p080-t416 pages=80 -->
-1.1 – Part des dépenses de programmes dans les charges d'exploitation (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2465,10 +2465,10 @@ Mode de calcul  : les dépenses de programmes correspondent au coût des offres
 
 En 2022, la société estime la part de ses dépenses de programmes au sein de ses charges d’exploitation à 67,5%, en hausse de 1,2 point par rapport à 2020 et de 0,3 points par rapport à la reprévision 2021. La hausse prévue sur 2021 et 2022 par rapport à 2020 s’explique par le retour à une activité quasiment normale des antennes de FMM dès 2021 après une forte baisse d’activité induite en 2020 par la crise sanitaire.
 
-### INDICATEUR
+### INDICATEUR 1.2 – Opinions favorables évaluant les valeurs d'expertise, d'objectivité et de référence
 
 <!-- tableau id=p080-t675 pages=80 -->
-1.2 – Opinions favorables évaluant les valeurs d'expertise, d'objectivité et de référence (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2562,10 +2562,10 @@ Dans un contexte de mutations technologiques et d’évolution des modes de cons
 
 En complément de l’indicateur de performance numérique ci-dessus, un indicateur de suivi permet de mesurer plus particulièrement l’audience numérique des environnements propres de FMM au travers du volume moyen mensuel du nombre de visites sur les environnements en question.
 
-### INDICATEUR
+### INDICATEUR 2.1 – Volume de contacts pour France Médias Monde (audience linéaire et numérique)
 
 <!-- tableau id=p082-t747 pages=82 -->
-2.1 – Volume de contacts pour France Médias Monde (audience linéaire et numérique) (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2644,10 +2644,10 @@ Les volumes de contacts anticipés par la société en 2021 (235 millions de con
 
 En 2020, les résultats de notoriété de France 24 et de RFI, mesurés sur les populations leaders d’opinion et le grand public, ont été globalement stables par rapport à 2019. La notoriété de France 24 était remontée au Maghreb auprès du grand public (+8 points) et progressait en Europe auprès des leaders d’opinion (+4 points). FMM anticipe une stabilité de ces mesures en 2021 et en 2022.
 
-### INDICATEUR
+### INDICATEUR 2.2 – Audience linéaire
 
 <!-- tableau id=p084-t472 pages=84 -->
-2.2 – Audience linéaire (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2746,10 +2746,10 @@ En 2020, l’audience hebdomadaire de MCD, mesurée dans quatorze pays, s’est 
 
 FMM anticipe une stabilité des résultats d’audience de la chaîne en 2021 et 2022.
 
-### INDICATEUR
+### INDICATEUR 2.3 – Audience des offres numériques
 
 <!-- tableau id=p087-t333 pages=87 -->
-2.3 – Audience des offres numériques (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2821,10 +2821,10 @@ Ce nouvel indicateur s’inscrit dans le cadre de la Loi n°2018-771 du 5 septem
 <!-- p. 89 -->
 <!-- entete-page: PLF 2022 OBJECTIFS ET INDICATEURS DE PERFORMANCE France Médias Monde Programme n° 844 89 -->
 
-### INDICATEUR
+### INDICATEUR 3.1 – Maîtrise des charges
 
 <!-- tableau id=p089-t177 pages=89 -->
-3.1 – Maîtrise des charges (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2882,10 +2882,10 @@ Ces évolutions sont en grande partie compensées par la mise en œuvre du plan 
 
 S’agissant des effectifs, l’entreprise anticipe un niveau prévisionnel de 1750 ETP en 2021 et de 1745 ETP en 2022, après une diminution conjoncturelle en 2020 (1723 ETP) liée à la baisse d’activité induite par la crise sanitaire. Cette évolution, conforme à la trajectoire prévue dans le COM 2020-2022, s’inscrit dans le cadre de l’évolution de la masse salariale explicitée ci-dessus.
 
-### INDICATEUR
+### INDICATEUR 3.2 – Ressources propres
 
 <!-- tableau id=p090-t251 pages=90 -->
-3.2 – Ressources propres (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2908,10 +2908,10 @@ FMM anticipe un niveau de ressources propres de 13,3 M€ en 2021, supérieur de
 
 En 2022, l’entreprise anticipe un niveau de ressources propres de 13,7 M€, conforme à la trajectoire prévue dans le COM 2020-2022. Cette prévision repose sur l’hypothèse d’une poursuite de la reprise des marchés publicitaires.
 
-### INDICATEUR
+### INDICATEUR 3.3 – Résultat opérationnel récurrent
 
 <!-- tableau id=p090-t642 pages=90 -->
-3.3 – Résultat opérationnel récurrent (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2931,10 +2931,10 @@ En 2021, FMM anticipe un résultat opérationnel récurrent de -0,9 M€ lié au
 
 En 2022, FMM anticipe un résultat opérationnel de -0,7 M€ prenant en compte le report de 2021 à 2022 de la Coupe d’Afrique des Nations. Hors ce report, le résultat opérationnel de FMM serait à l’équilibre en 2022.
 
-### INDICATEUR
+### INDICATEUR 3.4 – Index égalité femmes-hommes
 
 <!-- tableau id=p091-t302 pages=91 -->
-3.4 – Index égalité femmes-hommes (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3266,10 +3266,10 @@ Cette stratégie a permis à l’INA de toucher de nouveaux publics et de se pos
 
 L’indicateur retenu pour apprécier la performance de la valorisation des archives auprès du grand public mesure le nombre de vidéos vues sur l’ensemble des plateformes consultées.
 
-### INDICATEUR
+### INDICATEUR 1.1 – Part des fonds menacés de dégradation sauvegardée en numérique
 
 <!-- tableau id=p105-t379 pages=105 -->
-1.1 – Part des fonds menacés de dégradation sauvegardée en numérique (du point de vue de l'usager)
+(du point de vue de l'usager)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3295,10 +3295,10 @@ De nouvelles difficultés ont été mises en évidence, notamment pour la numér
 <!-- p. 106 -->
 <!-- entete-page: 106 Institut national de l'audiovisuel Programme n° 845 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2022 -->
 
-### INDICATEUR
+### INDICATEUR 1.2 – Nombre de vidéos vues en ligne par le grand public
 
 <!-- tableau id=p106-t158 pages=106 -->
-1.2 – Nombre de vidéos vues en ligne par le grand public (du point de vue de l'usager)
+(du point de vue de l'usager)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3344,10 +3344,10 @@ Toutes ces activités de formation reposent sur deux centres de formation compl�
 
 L’indicateur de performance retenu pour suivre la mise en œuvre de cet objectif est le taux d’insertion professionnelle des diplômés, l’Institut devant garantir l’adéquation de ses formations professionnelles avec les besoins des entreprises du secteur. Ce taux d’insertion professionnelle des diplômés d'Ina SUP permet d’apprécier l’efficacité de la formation délivrée par l’école.
 
-### INDICATEUR
+### INDICATEUR 2.1 – Taux d'insertion professionnelle des diplômés
 
 <!-- tableau id=p107-t434 pages=107 -->
-2.1 – Taux d'insertion professionnelle des diplômés (du point de vue de l'usager)
+(du point de vue de l'usager)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3409,10 +3409,10 @@ Cet indicateur est complété par le suivi du chiffre d’affaires des activité
 
 Comme l’ensemble des entreprises de l’audiovisuel public, l’INA est pleinement mobilisé pour faire progresser la conscience individuelle et collective des citoyens dans l’ensemble des champs de responsabilité sociale et environnementale. Son organisation interne, son fonctionnement et ses politiques de ressources humaines reflètent le même souci d’exemplarité, notamment en faveur de l’égalité entre les femmes et les hommes. L’index égalité femme-homme, indicateur repris du COM5, doit permettre de mesurer la pleine efficacité des mesures prises au sein de l’Institut en la matière.
 
-### INDICATEUR
+### INDICATEUR 3.1 – Maîtrise des charges
 
 <!-- tableau id=p108-t748 pages=108 -->
-3.1 – Maîtrise des charges (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3475,10 +3475,10 @@ Elle sera poursuivie en 2022 conformément aux engagements pris dans le COM5.
 <!-- p. 110 -->
 <!-- entete-page: 110 Institut national de l'audiovisuel Programme n° 845 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2022 -->
 
-### INDICATEUR
+### INDICATEUR 3.2 – Ressources propres
 
 <!-- tableau id=p110-t158 pages=110 -->
-3.2 – Ressources propres (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3519,10 +3519,10 @@ S’agissant de l’exercice 2022, le plan d’affaires 2020-2022 annexé au COM
 <!-- p. 111 -->
 <!-- entete-page: PLF 2022 OBJECTIFS ET INDICATEURS DE PERFORMANCE Institut national de l'audiovisuel Programme n° 845 111 -->
 
-### INDICATEUR
+### INDICATEUR 3.3 – Index égalité femmes-hommes
 
 <!-- tableau id=p111-t158 pages=111 -->
-3.3 – Index égalité femmes-hommes (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3786,10 +3786,10 @@ Dans le cadre des travaux relatifs à un budget sensible au genre, il a été d�
 
 Les ressources publiques affectées à TV5 Monde doivent être prioritairement dédiées aux dépenses de programmes.
 
-### INDICATEUR
+### INDICATEUR 1.1 – Part des dépenses de programmes dans les charges d'exploitation totales
 
 <!-- tableau id=p121-t395 pages=121 -->
-1.1 – Part des dépenses de programmes dans les charges d'exploitation totales (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3839,10 +3839,10 @@ Dans un contexte de mutations technologiques et d’évolution des modes de cons
 
 Cet indicateur mesure le nombre de vidéos de TV5 Monde vues sur les sites de TV5 Monde, tous environnements confondus (incluant les sites de partage vidéo), afin de mesurer la consommation effective de l’offre proposée de façon non linéaire. Depuis janvier 2016, il intègre les mesures réalisées sur Facebook et Twitter, devenus des supports de diffusion des contenus vidéo de la chaîne. Depuis 2021 il intègre également les audiences de la plateforme AVOD TV5MONDEplus.
 
-### INDICATEUR
+### INDICATEUR 2.1 – Audience réelle
 
 <!-- tableau id=p122-t735 pages=122-123 -->
-2.1 – Audience réelle (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3906,10 +3906,10 @@ En Asie, l’audience hebdomadaire de TV5 Monde s’est établie à 2,7 millions
 
 En 2021 et 2022, TV5 Monde anticipe des résultats stables de son indicateur de notoriété auprès du public 15 ans et plus en Afrique subsaharienne et de son indicateur de notoriété auprès des cadres et dirigeants au Maghreb.
 
-### INDICATEUR
+### INDICATEUR 2.2 – Audience des offres numériques
 
 <!-- tableau id=p124-t402 pages=124 -->
-2.2 – Audience des offres numériques (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3964,10 +3964,10 @@ Cet indicateur permet de suivre l’évolution des effectifs.
 
 L’objectif est de maîtriser l’évolution des frais généraux, afin de permettre une allocation maximale du budget à des dépenses concernant le cœur de métier de TV5 Monde (programmes, diffusion, développements).
 
-### INDICATEUR
+### INDICATEUR 3.1 – Evolution des ressources propres
 
 <!-- tableau id=p125-t637 pages=125 -->
-3.1 – Evolution des ressources propres (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4003,10 +4003,10 @@ En 2021, la société anticipe un niveau de ressources propres de 8,6 M€, en r
 
 En 2022, la société anticipe une progression de ses recettes publicitaires et de distribution hors États-Unis.
 
-### INDICATEUR
+### INDICATEUR 3.2 – Maîtrise des charges
 
 <!-- tableau id=p126-t438 pages=126 -->
-3.2 – Maîtrise des charges (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4047,10 +4047,10 @@ TV5 Monde prévoit une stabilité de ses charges de personnel et de ses effectif
 
 En 2021 et 2022, TV5 Monde poursuivra la modernisation de ses outils de gestion (finances et RH), démarche impliquant une  hausse ponctuelle de ses frais généraux liée au renforcement des équipes nécessaire à l’aboutissement de ces projets.
 
-### INDICATEUR
+### INDICATEUR 3.3 – Index égalité femmes-hommes
 
 <!-- tableau id=p127-t340 pages=127 -->
-3.3 – Index égalité femmes-hommes (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |

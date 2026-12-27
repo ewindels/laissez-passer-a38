@@ -1017,9 +1017,9 @@ La valeur de l'indicateur est en baisse par rapport à 2011. Etant donné que le
 
 ### INDICATEUR 4.1 : Part modale des transports non routiers
 
+<!-- tableau id=p035-t500 pages=35 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p035-t500 pages=35 -->
 indicateur de la mission
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée PAP 2014 | 2013 Réalisation | 2015 Cible PAP 2013 |
@@ -10526,9 +10526,9 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
 ### INDICATEUR 1.1 : Nombre total pondéré de contrôles des installations classées sur effectif de l’inspection (en ETPT)
 
+<!-- tableau id=p294-t289 pages=294 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p294-t289 pages=294 -->
 indicateur de la mission
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée PAP 2014 | 2013 Réalisation | 2015 Cible PAP 2013 |
@@ -10594,9 +10594,9 @@ En 2013, le nombre total pondéré de contrôles des installations classées sur
 
 ### INDICATEUR 2.1 : Collecte sélective et recyclage des déchets ménagers
 
+<!-- tableau id=p296-t336 pages=296 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p296-t336 pages=296 -->
 indicateur de la mission
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée PAP 2014 | 2013 Réalisation | 2015 Cible PAP 2013 |
@@ -15628,9 +15628,9 @@ D’autres indicateurs présentent des résultats plus variables d’une année 
 
 ### INDICATEUR 1.1 : Mise en oeuvre de la stratégie nationale de développement durable
 
+<!-- tableau id=p432-t265 pages=432 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p432-t265 pages=432 -->
 indicateur de la mission
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée PAP 2014 | 2013 Réalisation | 2015 Cible PAP 2013 |
@@ -15659,9 +15659,9 @@ Ce sous-indicateur comptabilise le nombre de projets territoriaux de développem
 
 ### INDICATEUR 1.2 : Réaliser dans des délais raisonnables la publication des textes d’application des lois et des textes transposant les directives européennes
 
+<!-- tableau id=p432-t618 pages=432 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p432-t618 pages=432 -->
 indicateur transversal
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée PAP 2014 | 2013 Réalisation | 2015 Cible PAP 2013 |
@@ -15702,9 +15702,9 @@ Indicateur 1.1 : mise en œuvre de la stratégie nationale de développement dur
 
 ### INDICATEUR 2.1 : Ratio d’efficience bureautique
 
+<!-- tableau id=p434-t224 pages=434 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p434-t224 pages=434 -->
 indicateur transversal
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée PAP 2014 | 2013 Réalisation | 2015 Cible PAP 2013 |
@@ -15772,9 +15772,9 @@ Sous-indicateur 2.1.2 : « nombre de postes bureautiques » cf. supra
 
 ### INDICATEUR 2.2 : Efficience de la gestion immobilière
 
+<!-- tableau id=p435-t157 pages=435 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p435-t157 pages=435 -->
 indicateur transversal
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée PAP 2014 | 2013 Réalisation | 2015 Cible PAP 2013 |
@@ -15847,9 +15847,9 @@ Sous-indicateur 2.3.2 : « taux moyen des émissions de CO2 (en g/km) des voitur
 
 ### INDICATEUR 2.4 : Efficience de la fonction achat
 
+<!-- tableau id=p436-t216 pages=436 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p436-t216 pages=436 -->
 indicateur transversal
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée PAP 2014 | 2013 Réalisation | 2015 Cible PAP 2013 |
@@ -15966,9 +15966,9 @@ Sont pris en compte, les effectifs du METL et du MEDDE en fonction au 31 décemb
 
 ### INDICATEUR 3.2 : Ratio d’efficience de la gestion des ressources humaines
 
+<!-- tableau id=p439-t189 pages=439 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p439-t189 pages=439 -->
 indicateur transversal
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée PAP 2014 | 2013 Réalisation | 2015 Cible PAP 2013 |
@@ -15996,9 +15996,9 @@ Cette notion recouvre la globalité des effectifs gérés, totalement ou partiel
 
 ### INDICATEUR 3.3 : Taux d’emploi des travailleurs handicapés au sein du MEDDTL
 
+<!-- tableau id=p439-t515 pages=439 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p439-t515 pages=439 -->
 indicateur transversal
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée PAP 2014 | 2013 Réalisation | 2015 Cible PAP 2013 |

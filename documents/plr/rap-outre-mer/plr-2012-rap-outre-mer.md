@@ -355,9 +355,9 @@ En 2012, en raison de la dégradation de la situation de l’emploi, LADOM a mai
 
 ### INDICATEUR 1.1 : Impact des exonérations de cotisations patronales de sécurité sociale sur l’évolution des effectifs salariés dans les DOM
 
+<!-- tableau id=p016-t277 pages=16 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p016-t277 pages=16 -->
 indicateur de la mission
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision mi 2012 | 2012 Réalisation | 2013 Cible PAP 2012 |
@@ -397,9 +397,9 @@ Ainsi, au regard de la situation en métropole, les mesures d’exonérations de
 
 ### INDICATEUR 2.1 : Taux d’insertion des volontaires du SMA en fin de contrat
 
+<!-- tableau id=p017-t632 pages=17 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p017-t632 pages=17 -->
 indicateur de la mission
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision mi 2012 | 2012 Réalisation | 2013 Cible PAP 2012 |
@@ -2164,9 +2164,9 @@ OBJECTIF 2 Accompagner les collectivités d’outre-mer dans leur action en fave
 
 ### INDICATEUR 1.1 : Pourcentage des crédits de l’action n°01 "Logement" engagés dans le cadre d’une convention d’action foncière
 
+<!-- tableau id=p066-t277 pages=66 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p066-t277 pages=66 -->
 indicateur de la mission
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision mi 2012 | 2012 Réalisation | 2013 Cible PAP 2012 |

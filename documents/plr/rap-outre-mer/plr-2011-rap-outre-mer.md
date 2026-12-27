@@ -732,9 +732,9 @@ ACTION n° 02 : Aide à l’insertion et à la qualification professionnelle
 
 ### INDICATEUR 1.1 : Impact des exonérations de cotisations patronales de sécurité sociale sur l’évolution des effectifs salariés dans les DOM
 
+<!-- tableau id=p028-t277 pages=28 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p028-t277 pages=28 -->
 indicateur de la mission
 
 |  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision mi 2011 | 2011 Réalisation | 2013 Cible PAP 2011 |
@@ -771,9 +771,9 @@ L’indicateur 1.1, « impact des exonérations de cotisations patronales de sé
 
 ### INDICATEUR 2.1 : Taux d’insertion des volontaires du SMA en fin de contrat
 
+<!-- tableau id=p030-t224 pages=30 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p030-t224 pages=30 -->
 indicateur de la mission
 
 |  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision mi 2011 | 2011 Réalisation | 2013 Cible PAP 2011 |
@@ -2665,9 +2665,9 @@ ACTION n° 09 : Appui à l’accès aux financements bancaires
 
 ### INDICATEUR 1.1 : Pourcentage des crédits de l’action n°01 "Logement" engagés dans le cadre d’une convention d’action foncière
 
+<!-- tableau id=p084-t277 pages=84 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p084-t277 pages=84 -->
 indicateur de la mission
 
 |  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision mi 2011 | 2011 Réalisation | 2013 Cible PAP 2011 |

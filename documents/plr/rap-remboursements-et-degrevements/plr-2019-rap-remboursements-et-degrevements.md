@@ -316,21 +316,21 @@ INDICATEUR 1.1 Part des demandes de remboursement de crédit de TVA et des resti
 | TVA+IS | % | 89,93 | 88,34 | 80 | 80 | 88,12 | 80 |
 <!-- /tableau -->
 
-### INDICATEUR 1.2
-
-Ancienneté des demandes de remboursement de crédit de TVA non imputable qui ont fait l'objet d'un remboursement (partiel ou total) dans un délai strictement supérieur à 30 jours (du point de vue du contribuable)
+### INDICATEUR 1.2 Ancienneté des demandes de remboursement de crédit de TVA non imputable qui ont fait l'objet d'un remboursement (partiel ou total) dans un délai strictement supérieur à 30 jours
 
 <!-- tableau id=p015-t438 pages=15 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Ancienneté des demandes de remboursement de crédit de TVA | jours | 62 | 61,3 | 60 | 60 | 63,9 | 60 |
 <!-- /tableau -->
 
-### INDICATEUR 1.3
-
-Taux net de réclamations contentieuses en matière d'IR et de contribution à l'audiovisuel public des particuliers traitées dans un délai de 30 jours par les services locaux (du point de vue de l'usager)
+### INDICATEUR 1.3 Taux net de réclamations contentieuses en matière d'IR et de contribution à l'audiovisuel public des particuliers traitées dans un délai de 30 jours par les services locaux
 
 <!-- tableau id=p015-t589 pages=15 -->
+(du point de vue de l'usager)
+
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux net de réclamations contentieuses en matière d'IR et de contribution à l'audiovisuel public des particuliers traitées dans un délai de 30 jours par les services locaux | % | 97,25 | 96,3 | 94,6 | 94,6 | 95,6 | 94,6 |

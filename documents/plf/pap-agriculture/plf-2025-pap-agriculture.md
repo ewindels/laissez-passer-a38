@@ -5138,9 +5138,9 @@ La politique achat et les fonctions immobilière et informatique répondent à u
 
 #### 2.1 – Efficience de la fonction immobilière
 
+<!-- tableau id=p160-t618 pages=160 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p160-t618 pages=160 -->
 * "Efficience de la gestion immobilière"
 
 |  | Unité | 2022 | 2023 | 2024 (Cible PAP 2024) | 2025 (Cible) | 2026 (Cible) | 2027 (Cible) |
@@ -5202,9 +5202,9 @@ La durée actualisée peut concerner la phase études et/ou la phase de travaux.
 
 #### 2.2 – Efficience de la fonction achat
 
+<!-- tableau id=p162-t243 pages=162 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p162-t243 pages=162 -->
 * "Efficience de la fonction achat"
 
 |  | Unité | 2022 | 2023 | 2024 (Cible PAP 2024) | 2025 (Cible) | 2026 (Cible) | 2027 (Cible) |
@@ -5270,9 +5270,9 @@ Pour 2023-2027, la visibilité sur les procédures de marché à notifier est en
 
 #### 2.3 – Efficience de la fonction informatique
 
+<!-- tableau id=p163-t358 pages=163 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p163-t358 pages=163 -->
 * "Ratio d'efficience bureautique"
 
 |  | Unité | 2022 | 2023 | 2024 (Cible PAP 2024) | 2025 (Cible) | 2026 (Cible) | 2027 (Cible) |

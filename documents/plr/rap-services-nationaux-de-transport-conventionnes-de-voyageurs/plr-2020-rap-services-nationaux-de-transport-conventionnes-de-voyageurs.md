@@ -376,10 +376,10 @@ Les contributions à l’exploitation prises en compte pour le calcul des indica
 
 - pour les années 2019 et 2020, aux montants de la compensation conventionnelle prévisionnelle, estimée par SNCF Voyageurs et l’État et inscrits dans la convention TET 2016-2020. Le montant définitif de ces compensations ne sera connu que dans le courant de l’année 2021, après contrôle par l’autorité organisatrice des justificatifs relatifs à l’exécution réelle du service.
 
-### INDICATEUR
+### INDICATEUR 1.2 – Taux de remplissage
 
 <!-- tableau id=p016-t699 pages=16 -->
-1.2 – Taux de remplissage (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -434,10 +434,10 @@ La valeur de cet indicateur reste ainsi à confirmer sur la base des éléments 
 
 ### 2 – Améliorer la qualité et la régularité des services nationaux de transport conventionnés
 
-### INDICATEUR
+### INDICATEUR 2.1 – Régularité des services nationaux de transport conventionnés à 5 minutes
 
 <!-- tableau id=p018-t238 pages=18 -->
-2.1 – Régularité des services nationaux de transport conventionnés à 5 minutes (du point de vue de l'usager)
+(du point de vue de l'usager)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |

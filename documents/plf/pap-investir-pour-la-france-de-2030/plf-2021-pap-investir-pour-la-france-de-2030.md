@@ -505,10 +505,10 @@ La maquette de performance du programme 421 n'a pas été modifiée par rapport 
 
 ### 1 – Développer l'innovation pédagogique
 
-### INDICATEUR
+### INDICATEUR 1.1 – Part des établissements scolaires/écoles impliqués dans des projets collaboratifs
 
 <!-- tableau id=p020-t357 pages=20 -->
-1.1 – Part des établissements scolaires/écoles impliqués dans des projets collaboratifs (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -537,10 +537,10 @@ Par ailleurs, il faut noter que la part des établissements augmente progressive
 
 ### 2 – Intégrer et soutenir l'excellence de la recherche et enseignement supérieur
 
-### INDICATEUR
+### INDICATEUR 2.1 – Evolution des établissements d'enseignement supérieur français les mieux classés dans le classement de l'Université de Leiden
 
 <!-- tableau id=p021-t240 pages=21 -->
-2.1 – Evolution des établissements d'enseignement supérieur français les mieux classés dans le classement de l'Université de Leiden (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -573,10 +573,10 @@ L'indicateur 2.1.2 en net recul est le résultat de l’évolution de 2 universi
 
 *L’édition 2020 du classement de Leiden présente semble-t-il une erreur sur la position de l’Université Grenoble Alpes. L’analyse présentée ci-dessus a donc repris la position de cette université dans l’édition 2019.
 
-### INDICATEUR
+### INDICATEUR 2.2 – Evolution de la part de la production scientifique issue des IDEX et ISITE
 
 <!-- tableau id=p022-t289 pages=22 -->
-2.2 – Evolution de la part de la production scientifique issue des IDEX et ISITE (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -599,10 +599,10 @@ Cette évolution traduit deux tendances : (i) la montée en puissance de la rec
 
 ### 3 – Ouvrir les établissements à de nouveaux modes de gestion
 
-### INDICATEUR
+### INDICATEUR 3.1 – Part des cofinancements dans la gestion des équipements structurants soutenus par le PIA
 
 <!-- tableau id=p022-t716 pages=22 -->
-3.1 – Part des cofinancements dans la gestion des équipements structurants soutenus par le PIA (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1230,10 +1230,10 @@ Ces modifications ont pour objectif de recentrer l'information sur le périmètr
 
 ### 1 – Faciliter l'appropriation de l'innovation
 
-### INDICATEUR
+### INDICATEUR 1.1 – Capacité des Sociétés d'accélération du transfert de technologies (SATT) à générer leurs ressources propres et de la propriété intellectuelle
 
 <!-- tableau id=p042-t509 pages=42 -->
-1.1 – Capacité des Sociétés d'accélération du transfert de technologies (SATT) à générer leurs ressources propres et de la propriété intellectuelle (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1270,10 +1270,10 @@ Le nombre total de concessions de licences signées depuis la création des SATT
 
 Le montant des recettes issues du transfert est en augmentation d’un peu moins de 3M€ ce qui montre une certaine dynamique de négociation des contrats. Au total depuis la création, 2249 projets de maturation ont été décidés, dont 40 % environ sont en cours d’exécution. Les recettes issues du transfert s’élèvent à plus de 58  M€. La dynamique d'amélioration du taux de couverture par les recettes se confirme pour les prochaines années avec l'objectif d'atteindre un taux de couverture de 55 % en 2023. Cette estimation est réaliste au vu des évaluations économiques et financières indépendantes réalisées en 2020. Par exemple, on peut mentionner la levée des périodes probatoires des SATT Ouest Valorisation, Erganeo et Nord en 2020.
 
-### INDICATEUR
+### INDICATEUR 1.2 – Capacité à faire travailler les acteurs de l'innovation territoriale ensemble
 
 <!-- tableau id=p043-t498 pages=43 -->
-1.2 – Capacité à faire travailler les acteurs de l'innovation territoriale ensemble (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1297,10 +1297,10 @@ Lors de l'appel à candidatures au titre de l'action "Territoires d'innovation d
 
 ### 2 – Soutenir les investissements dans le parc industriel concourant au renforcement de la performance environnementale
 
-### INDICATEUR
+### INDICATEUR 2.1 – Taux de réussite commerciale des actions concourant à la performance environnementale
 
 <!-- tableau id=p044-t240 pages=44 -->
-2.1 – Taux de réussite commerciale des actions concourant à la performance environnementale (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1870,10 +1870,10 @@ Il convient de signaler une évolution dans la maquette du programme 423 avec la
 
 ### 1 – Accélérer la croissance des PME et des ETI
 
-### INDICATEUR
+### INDICATEUR 1.1 – Qualité du soutien à l'innovation
 
 <!-- tableau id=p064-t405 pages=64 -->
-1.1 – Qualité du soutien à l'innovation (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1899,10 +1899,10 @@ Dans ce cadre, il apparaît pertinent d'établir un lien entre le nombre d'entre
 <!-- p. 65 -->
 <!-- entete-page: PLF 2021 OBJECTIFS ET INDICATEURS DE PERFORMANCE Accélération de la modernisation des entreprises Programme n° 423 65 -->
 
-### INDICATEUR
+### INDICATEUR 1.2 – Investissements en capital innovation en proportion du PIB
 
 <!-- tableau id=p065-t158 pages=65 -->
-1.2 – Investissements en capital innovation en proportion du PIB (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1927,10 +1927,10 @@ Les dernières données disponibles publiées par France Invest en juin 2020 s'a
 
 ### 2 – Soutenir la modernisation des entreprises françaises
 
-### INDICATEUR
+### INDICATEUR 2.1 – Evolution du nombre de partenaires privés impliqués dans des projets d'innovation collaborative (PSPC)
 
 <!-- tableau id=p065-t675 pages=65 -->
-2.1 – Evolution du nombre de partenaires privés impliqués dans des projets d'innovation collaborative (PSPC) (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2610,10 +2610,10 @@ Le PIA 4 étant lancé en 2021, les indicateurs ne peuvent pas encore être rens
 
 ### 2 – Capacité à fédérer les acteurs de l’innovation
 
-### INDICATEUR
+### INDICATEUR 2.1 – Effet de levier du PIA 4 sur des cofinancements publics et privés
 
 <!-- tableau id=p086-t718 pages=86 -->
-2.1 – Effet de levier du PIA 4 sur des cofinancements publics et privés (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |

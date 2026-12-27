@@ -1095,9 +1095,9 @@ L’objectif de mieux répondre aux besoins d’informations sur les bases de fi
 
 #### INDICATEUR 1.1 : Déploiement du guichet fiscal unifié
 
+<!-- tableau id=p046-t735 pages=46 -->
 (du point de vue de l’usager)
 
-<!-- tableau id=p046-t735 pages=46 -->
 indicateur de la mission
 
 |  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision actualisée | 2011 Prévision | 2013 Cible |
@@ -3635,9 +3635,9 @@ Cet objectif vise à rendre visible pour le citoyen les actions qu’entreprend 
 
 #### INDICATEUR 1.1 : Taux de mesures RGPP sur leur trajectoire nominale
 
+<!-- tableau id=p118-t449 pages=118 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p118-t449 pages=118 -->
 indicateur de la mission
 
 |  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision actualisée | 2011 Prévision | 2013 Cible |
@@ -7353,9 +7353,9 @@ La diminution globale du temps d’acheminement des marchandises constitue un en
 
 #### INDICATEUR 2.1 : Délai moyen d’immobilisation des marchandises dédouanées dans la journée
 
+<!-- tableau id=p224-t640 pages=224 -->
 (du point de vue de l’usager)
 
-<!-- tableau id=p224-t640 pages=224 -->
 indicateur de la mission
 
 |  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision actualisée | 2011 Prévision | 2013 Cible |
@@ -9785,9 +9785,9 @@ L’indicateur global est calculé à partir de quatre ratios « engagements ré
 
 #### INDICATEUR 1.2 : Part des agents des filières administrative, sociale et technique concernée par le dispositif de rémunération à la performance
 
+<!-- tableau id=p297-t584 pages=297 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p297-t584 pages=297 -->
 indicateur de la mission
 
 |  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision actualisée | 2011 Prévision | 2013 Cible |

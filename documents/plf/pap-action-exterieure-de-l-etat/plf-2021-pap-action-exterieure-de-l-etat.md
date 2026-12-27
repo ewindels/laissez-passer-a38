@@ -712,10 +712,10 @@ Dans le cadre des feuilles de route française et européenne visant à accompag
 
 Dans le registre de défense des intérêts français, la DCSD contribue à la défense de la souveraineté de la France dans l’Océan indien. En cohérence avec la stratégie Indopacifique de la France elle s’appuie sur le plan émergence défense malgache et la coopération naissante avec le Mozambique, pour poursuivre le développement des capacités d’action de l’État en mer et sécurité maritime (AEM) de ces pays, dont pour Madagascar la poursuite de la chaîne sémaphorique (surveillance maritime).
 
-### INDICATEUR
+### INDICATEUR 1.1 – Accroître la sécurité de la France au travers de celle de nos partenaires
 
 <!-- tableau id=p027-t253 pages=27 -->
-1.1 – Accroître la sécurité de la France au travers de celle de nos partenaires (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -748,10 +748,10 @@ En 2021, apparaît un nouveau sous-indicateur évaluant le taux de réalisation 
 <!-- p. 28 -->
 <!-- entete-page: 28 Action de la France en Europe et dans le monde Programme n° 105 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2021 -->
 
-### INDICATEUR
+### INDICATEUR 1.2 – Veiller à la sécurité des Français à l'étranger
 
 <!-- tableau id=p028-t158 pages=28 -->
-1.2 – Veiller à la sécurité des Français à l'étranger (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -868,10 +868,10 @@ L’Union européenne (UE) constitue notre premier cercle d’influence et une p
 
 - Ces derniers mois ont été marqués par les négociations du fonds de relance et du CFP avec les pays « frugaux » (Pays-Bas, Suède, Danemark), les questions frontalières avec le Benelux (notamment dans le cadre de la crise sanitaire) et les négociations concernant la relation future avec le Royaume-Uni. Ces dernières vont s’intensifier dans les prochains mois, tandis qu’un sommet franco-britannique initialement prévu en novembre 2020 a été reporté début 2021. A noter également que l’Irlande et la Norvège ont été élues au CSNU pour le biennium 2021-2022, ce qui conduira au renforcement de la coopération avec ces deux pays sur les sujets internationaux.
 
-### INDICATEUR
+### INDICATEUR 2.1 – Optimiser l'effort français en faveur du maintien de la paix
 
 <!-- tableau id=p032-t477 pages=32 -->
-2.1 – Optimiser l'effort français en faveur du maintien de la paix (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -910,10 +910,10 @@ Au 31 mars 2020 (date des dernières données disponibles fournies par les Natio
 
 Comptant pour 5,6% des effectifs du Secrétariat, la France perd 5 postes mais demeure la 3 ème nationalité derrière les États-Unis et la Chine (5,8%). Elle est cependant moins affectée que les Britanniques, qui perdent 8,4% de leurs effectifs, les Espagnols ou les Japonais. La montée en puissance de la Chine se confirme puisqu’elle maintient sa deuxième place sur la période considérée, alors qu’à l’automne et à l’hiver 2019-2020, la France avait regagné ce deuxième rang.
 
-### INDICATEUR
+### INDICATEUR 2.2 – Dossiers préparés dans le cadre des échéances européennes et des échanges bilatéraux
 
 <!-- tableau id=p033-t419 pages=33 -->
-2.2 – Dossiers préparés dans le cadre des échéances européennes et des échanges bilatéraux (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -944,10 +944,10 @@ Sur le volet bilatéral, l’activité est restée très soutenue y compris dura
 <!-- p. 34 -->
 <!-- entete-page: 34 Action de la France en Europe et dans le monde Programme n° 105 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2021 -->
 
-### INDICATEUR
+### INDICATEUR 2.3 – Promouvoir les objectifs environnementaux à l'international
 
 <!-- tableau id=p034-t158 pages=34 -->
-2.3 – Promouvoir les objectifs environnementaux à l'international (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3148,10 +3148,10 @@ Le réseau d'enseignement français à l'étranger joue un rôle essentiel pour 
 <!-- p. 93 -->
 <!-- entete-page: PLF 2021 OBJECTIFS ET INDICATEURS DE PERFORMANCE Diplomatie culturelle et d'influence Programme n° 185 93 -->
 
-### INDICATEUR
+### INDICATEUR 1.1 – Présence de la culture et des idées françaises à l'étranger
 
 <!-- tableau id=p093-t177 pages=93 -->
-1.1 – Présence de la culture et des idées françaises à l'étranger (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3207,10 +3207,10 @@ La croissance du nombre d’abonnés aux réseaux sociaux gérés par nos postes
 
 La crise sanitaire a poussé les postes a communiquer plus largement sur leurs réseaux sociaux en proposant des contenus variés qui leur ont permis de toucher un plus large public. A titre d’exemple, pendant la crise sanitaire le poste en Irak a publié quotidiennement pendant 21 jours consécutifs une série de pastilles vidéo sur les réseaux sociaux, produites par des personnalités publiques françaises ou irakiennes reconnues autour du sujet : « Le jour d’après : le monde à l’issue du coronavirus ». L’opération a été un succès en termes d’impact sur les réseaux sociaux, et a permis d’entretenir l’image de dynamisme créatif de l’Institut français d’Irak et de développer sa visibilité en dépit de sa fermeture pendant la période de confinement.
 
-### INDICATEUR
+### INDICATEUR 1.2 – Diffusion de la langue française
 
 <!-- tableau id=p094-t543 pages=94 -->
-1.2 – Diffusion de la langue française (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3283,10 +3283,10 @@ Le calcul de la cible reste prudent même s'il est attendu que le nombre d'inscr
 
 Une réflexion va être menée sur une possible dématérialisation des certifications qui poursuit deux objectifs  : enrichir l'offre existante et attirer ou toucher de nouveaux publics mais aussi répondre à des situations de crise.
 
-### INDICATEUR
+### INDICATEUR 1.3 – Enseignement français et coopération éducative
 
 <!-- tableau id=p096-t553 pages=96 -->
-1.3 – Enseignement français et coopération éducative (du point de vue de l'usager)
+(du point de vue de l'usager)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3423,10 +3423,10 @@ Sur le plan des investissements étrangers, la France poursuit sa dynamique posi
 
 Le sommet Choose France de Versailles a été réitéré avec succès tout comme les nombreuses initiatives des ambassades françaises telles que les journées de l'investissement. ll s'agit aujourd'hui de consolider cette dynamique dans le nouveau contexte né de la crise de la covid-19.
 
-### INDICATEUR mission
+### INDICATEUR mission 2.1 – Attractivité de l'enseignement supérieur et de la recherche
 
 <!-- tableau id=p100-t279 pages=100 -->
-2.1 – Attractivité de l'enseignement supérieur et de la recherche (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3563,10 +3563,10 @@ Compte tenu de la crise sanitaire restreignant les mobilités en 2020, certains 
 <!-- p. 104 -->
 <!-- entete-page: 104 Diplomatie culturelle et d'influence Programme n° 185 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2021 -->
 
-### INDICATEUR mission
+### INDICATEUR mission 2.2 – Attractivité touristique de la France
 
 <!-- tableau id=p104-t158 pages=104 -->
-2.2 – Attractivité touristique de la France (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3606,10 +3606,10 @@ Atout France a travaillé sur plusieurs scenarii : « fort impact de la crise 
 
 Comme pour le nombre de touristes étrangers, les données sur les recettes issues du tourisme international affichées pour 2020 et 2021 résultent d'une projection d'Atout France (scénario avec impact fort de la crise sanitaire). Selon un scenario avec un « impact plus modéré », les estimations d'Atout France sont de 26 Md€ de recettes touristiques internationales en 2020 et de 47 Md€ en 2021.
 
-### INDICATEUR mission
+### INDICATEUR mission 2.3 – Attractivité de la France en termes d'investissements
 
 <!-- tableau id=p104-t738 pages=104 -->
-2.3 – Attractivité de la France en termes d'investissements (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3643,10 +3643,10 @@ L'anticipation revue très à la baisse pour 2020 est fondée sur l'impact atten
 
 Le MEAE en lien avec le ministère de l'économie, des finances et de la relance est compétent pour définir et mettre en œuvre la politique du développement international de la France en faveur du commerce extérieur, de l'attractivité et du tourisme. Après la consolidation de la réforme du dispositif de soutien à l'export, initiée en 2018, qui permet de rendre plus lisible et plus efficace le dispositif d'accompagnement des PME-ETI à l'export, la priorité est à présent la mise en œuvre du plan de relance de l'export, en réponse à la crise de la covid-19, dans le cadre du plan de relance économique de la France.
 
-### INDICATEUR
+### INDICATEUR 3.1 – Accompagnement des acteurs économiques
 
 <!-- tableau id=p105-t692 pages=105 -->
-3.1 – Accompagnement des acteurs économiques (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3708,10 +3708,10 @@ L’activité du réseau et notamment de ses EAF pluridisciplinaires, autofinanc
 
 Il est donc indispensable d’accompagner la modernisation de ce réseau, qui a prouvé son agilité au cours des derniers mois, en accélérant notamment la transition entamée pour développer l’offre numérique de cours et de produits culturels en ligne, en complément des ressources offertes sur place au public par nos instituts.
 
-### INDICATEUR
+### INDICATEUR 4.1 – Autofinancement et partenariats
 
 <!-- tableau id=p107-t395 pages=107 -->
-4.1 – Autofinancement et partenariats (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5538,10 +5538,10 @@ Les prévisions actualisées pour 2020, ainsi que les cibles pour 2021 et 2023, 
 
 Le déconfinement, la reprise progressive des activités consulaires et la réouverture partielle des frontières extérieures de l’Union européenne devraient permettre un retour aux objectifs en 2021 et une stabilisation en 2023.
 
-### INDICATEUR mission
+### INDICATEUR mission 1.1 – Nombre de documents délivrés par ETPT
 
 <!-- tableau id=p160-t591 pages=160 -->
-1.1 – Nombre de documents délivrés par ETPT (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5595,10 +5595,10 @@ Après une importante baisse de la demande de visas en raison des restrictions d
 <!-- p. 162 -->
 <!-- entete-page: 162 Français à l'étranger et affaires consulaires Programme n° 151 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2021 -->
 
-### INDICATEUR mission
+### INDICATEUR mission 1.2 – Délais de traitement des documents administratifs et des demandes de titres
 
 <!-- tableau id=p162-t163 pages=162 -->
-1.2 – Délais de traitement des documents administratifs et des demandes de titres (du point de vue de l'usager)
+(du point de vue de l'usager)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5670,10 +5670,10 @@ En 2020, le délai de traitement des demandes de visas court séjour s'établit 
 
 La simplification des démarches administratives se poursuit positivement, en particulier la dématérialisation des inscriptions au Registre des Français établis hors de France.
 
-### INDICATEUR
+### INDICATEUR 2.1 – Dématérialisation des services consulaires
 
 <!-- tableau id=p163-t584 pages=163 -->
-2.1 – Dématérialisation des services consulaires (du point de vue de l'usager)
+(du point de vue de l'usager)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |

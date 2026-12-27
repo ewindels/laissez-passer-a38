@@ -492,10 +492,10 @@ Les indicateurs retenus pour cet objectif participent de cette dynamique avec no
 
 En effet, le tabagisme est l’un des déterminants majeurs des maladies chroniques non transmissibles. Il est ainsi responsable de 75 000 décès par an dont 46 000 décès par cancers mais également 17 000 décès par maladie cardiovasculaire et 12 000 par maladie respiratoire. Le plan national de lutte contre le tabac (PNLT) 2018-2022 répond ainsi à l’enjeu de lutter contre ce fléau de santé publique et les risques qui lui sont associés.
 
-### INDICATEUR
+### INDICATEUR 1.1 – Taux de couverture vaccinale contre la grippe chez les personnes de 65 ans et plus
 
 <!-- tableau id=p022-t555 pages=22 -->
-1.1 – Taux de couverture vaccinale contre la grippe chez les personnes de 65 ans et plus (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -529,10 +529,10 @@ Afin de renforcer le réflexe de vaccination, il convient également d’amélio
 
 - simplifier le parcours vaccinal : généralisation de la vaccination par les pharmaciens volontaires.
 
-### INDICATEUR
+### INDICATEUR 1.2 – Taux de participation au dépistage organisé du cancer colorectal pour les personnes de 50 ans à 74 ans
 
 <!-- tableau id=p023-t464 pages=23 -->
-1.2 – Taux de participation au dépistage organisé du cancer colorectal pour les personnes de 50 ans à 74 ans (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -570,10 +570,10 @@ La stratégie décennale de lutte contre le cancer a également inscrit une moda
 
 Le contexte sanitaire actuel incite à la prudence pour les prévisions 2021 ; une amélioration du taux de participation au dépistage organisé du cancer colorectal (DOCCR) pourrait être envisagée sur 2022 (proposition d’une prévision à 46%) grâce à la mise en place de la commande en ligne.
 
-### INDICATEUR
+### INDICATEUR 1.3 – Prévalence du tabagisme quotidien en population de 18 ans à 75 ans
 
 <!-- tableau id=p024-t506 pages=24 -->
-1.3 – Prévalence du tabagisme quotidien en population de 18 ans à 75 ans (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -634,10 +634,10 @@ Le déploiement de la politique de sécurité sanitaire vise à réduire au maxi
 
 La mesure du délai de prise en compte des signalements s’inscrit dans le cadre de la démarche de certification ISO 9001 engagée par le ministère.
 
-### INDICATEUR
+### INDICATEUR 2.1 – Pourcentage d'unités de distribution d'eau potable présentant des dépassements des limites de qualité microbiologique
 
 <!-- tableau id=p026-t282 pages=26 -->
-2.1 – Pourcentage d'unités de distribution d'eau potable présentant des dépassements des limites de qualité microbiologique (du point de vue de l'usager)
+(du point de vue de l'usager)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -671,10 +671,10 @@ Les leviers d’action permettant d’obtenir cette amélioration reposent princ
 <!-- p. 27 -->
 <!-- entete-page: PLF 2022 OBJECTIFS ET INDICATEURS DE PERFORMANCE Prévention sécurité sanitaire et offre de soins Programme n° 204 27 -->
 
-### INDICATEUR
+### INDICATEUR 2.2 – Pourcentage de signalements traités en 1h
 
 <!-- tableau id=p027-t182 pages=27 -->
-2.2 – Pourcentage de signalements traités en 1h (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1940,10 +1940,10 @@ A compter de 2021, le délai d’instruction se réduit mais de façon progressi
 
 S’agissant de l’instruction des demandes en Outre-Mer, pour la CGSS de Guyane, dont le territoire concentre 90 % des bénéficiaires de l’AME en Outre-mer, le délai de traitement des dossiers s’établit à 51 jours au second trimestre 2021 alors qu’il était de 36 jours au second trimestre 2020. Cet allongement du délai d’instruction des dossiers AME témoigne des difficultés liées à la gestion de la crise sanitaire, qui a été particulièrement marquée dans la région.
 
-### INDICATEUR
+### INDICATEUR 1.2 – Pourcentage des dossiers d'aide médicale de l'État contrôlés
 
 <!-- tableau id=p065-t757 pages=65 -->
-1.2 – Pourcentage des dossiers d'aide médicale de l'État contrôlés (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1978,10 +1978,10 @@ Cet objectif vise à assurer et garantir le traitement des demandes d’indemnis
 <!-- p. 67 -->
 <!-- entete-page: PLF 2022 OBJECTIFS ET INDICATEURS DE PERFORMANCE Protection maladie Programme n° 183 67 -->
 
-### INDICATEUR
+### INDICATEUR 2.1 – Pourcentage des décisions présentées aux victimes de pathologies graves dans le délai légal de six mois
 
 <!-- tableau id=p067-t189 pages=67 -->
-2.1 – Pourcentage des décisions présentées aux victimes de pathologies graves dans le délai légal de six mois (du point de vue de l'usager)
+(du point de vue de l'usager)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2013,10 +2013,10 @@ Toutefois, plusieurs facteurs exogènes contribuent à limiter l’amélioration
 <!-- p. 68 -->
 <!-- entete-page: 68 Protection maladie Programme n° 183 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2022 -->
 
-### INDICATEUR
+### INDICATEUR 2.2 – Pourcentage des offres payées dans le délai réglementaire de deux mois
 
 <!-- tableau id=p068-t158 pages=68 -->
-2.2 – Pourcentage des offres payées dans le délai réglementaire de deux mois (du point de vue de l'usager)
+(du point de vue de l'usager)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |

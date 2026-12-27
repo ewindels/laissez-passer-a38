@@ -807,9 +807,9 @@ Le taux de participation est en légère baisse au niveau national : on constate
 
 ### INDICATEUR 2.1 : Proportion de découvertes de séropositivité diagnostiquées à un stade de SIDA
 
+<!-- tableau id=p032-t224 pages=32 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p032-t224 pages=32 -->
 indicateur de la mission
 
 |  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision mi 2011 | 2011 Réalisation | 2013 Cible PAP 2011 |
@@ -824,9 +824,9 @@ La déclaration obligatoire (DO) de l’infection par le VIH comporte une inform
 
 ### INDICATEUR 2.2 : Taux de participation au dépistage organisé du cancer du sein dans la population cible
 
+<!-- tableau id=p032-t492 pages=32 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p032-t492 pages=32 -->
 indicateur de la mission
 
 |  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision mi 2011 | 2011 Réalisation | 2013 Cible PAP 2011 |
@@ -844,9 +844,9 @@ Taux de participation au dépistage organisé du cancer du sein pour les femmes 
 
 ### INDICATEUR 2.3 : Consommation annuelle d’alcool par habitant de plus de 15 ans
 
+<!-- tableau id=p033-t157 pages=33 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p033-t157 pages=33 -->
 indicateur de la mission
 
 |  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision mi 2011 | 2011 Réalisation | 2013 Cible PAP 2011 |
@@ -860,9 +860,9 @@ Précisions méthodologiques et fiabilité de l’évaluation de la réalisation
 
 ### INDICATEUR 2.4 : Prévalence du tabagisme quotidien chez les jeunes
 
+<!-- tableau id=p033-t405 pages=33 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p033-t405 pages=33 -->
 indicateur de la mission
 
 |  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision mi 2011 | 2011 Réalisation | 2013 Cible PAP 2011 |

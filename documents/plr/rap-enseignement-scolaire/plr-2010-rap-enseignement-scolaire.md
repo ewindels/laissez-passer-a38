@@ -977,9 +977,9 @@ ACTION n° 07 : Personnels en situations diverses
 
 ### INDICATEUR 1.1 : Proportion d’élèves maîtrisant, en fin d’école primaire, les compétences de base en français et en mathématiques
 
+<!-- tableau id=p037-t289 pages=37 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p037-t289 pages=37 -->
 indicateur de la mission
 
 |  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision mi 2010 | 2010 Réalisation | 2011 Cible PAP 2010 |
@@ -7067,9 +7067,9 @@ Source : MEN-DEPP Champ : Enseignement public + privé sous contrat, France mét
 
 ### INDICATEUR 1.3 : Proportion d’élèves maîtrisant, en fin d’école primaire, les compétences de base en français et en mathématiques
 
+<!-- tableau id=p205-t260 pages=205 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p205-t260 pages=205 -->
 indicateur de la mission
 
 |  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision mi 2010 | 2010 Réalisation | 2011 Cible PAP 2010 |

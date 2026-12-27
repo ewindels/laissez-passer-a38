@@ -1103,9 +1103,9 @@ Le premier objectif de la DGFiP est d’améliorer significativement le service 
 
 ### INDICATEUR 1.1 : Déploiement du guichet fiscal unifié
 
+<!-- tableau id=p049-t589 pages=49 -->
 (du point de vue de l’usager)
 
-<!-- tableau id=p049-t589 pages=49 -->
 indicateur de la mission
 
 |  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision actualisée | 2012 Prévision | 2013 Cible |
@@ -3862,9 +3862,9 @@ La cible retenue pour 2012 (>=85%) signifie qu’au moins 85% des mesures RGPP (
 
 ### INDICATEUR 1.1 : Taux de mesures RGPP sur leur trajectoire nominale
 
+<!-- tableau id=p121-t421 pages=121 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p121-t421 pages=121 -->
 indicateur de la mission
 
 |  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision actualisée | 2012 Prévision | 2013 Cible |
@@ -5807,9 +5807,9 @@ Cet indicateur doit permettre de mesurer les efforts des ministères économique
 
 ### INDICATEUR 3.3 : Part des bénéficiaires de l’obligation d’emploi prévue par la loi n° 87-517 du 10 juillet 1987
 
+<!-- tableau id=p180-t179 pages=180 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p180-t179 pages=180 -->
 indicateur transversal
 
 |  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision actualisée | 2012 Prévision | 2013 Cible |
@@ -5945,9 +5945,9 @@ Suite à la création du SAE en 2009, la méthodologie de calcul de l’indicate
 
 ### INDICATEUR 5.2 : Ratio d’efficience de la gestion des ressources humaines
 
+<!-- tableau id=p184-t435 pages=184 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p184-t435 pages=184 -->
 indicateur transversal
 
 |  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision actualisée | 2012 Prévision | 2013 Cible |
@@ -5967,9 +5967,9 @@ Le ratio d’efficience de la gestion des ressources humaines, indicateur interm
 
 ### INDICATEUR 5.3 : Ratio d’efficience bureautique
 
+<!-- tableau id=p184-t722 pages=184 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p184-t722 pages=184 -->
 indicateur transversal
 
 |  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision actualisée | 2012 Prévision | 2013 Cible |
@@ -5999,9 +5999,9 @@ Le ratio d’efficience bureautique mesure le coût direct annuel moyen du poste
 
 ### INDICATEUR 5.4 : Efficience de la gestion immobilière
 
+<!-- tableau id=p185-t482 pages=185 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p185-t482 pages=185 -->
 indicateur transversal
 
 |  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision actualisée | 2012 Prévision | 2013 Cible |
@@ -7819,9 +7819,9 @@ La DGDDI s’efforce depuis plusieurs années de diminuer le temps de passage en
 
 ### INDICATEUR 2.1 : Délai moyen d’immobilisation des marchandises dédouanées dans la journée
 
+<!-- tableau id=p238-t616 pages=238 -->
 (du point de vue de l’usager)
 
-<!-- tableau id=p238-t616 pages=238 -->
 indicateur de la mission
 
 |  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision actualisée | 2012 Prévision | 2013 Cible |
@@ -10295,9 +10295,9 @@ L’indicateur global est calculé à partir de trois ratios « engagements réa
 
 ### INDICATEUR 1.2 : Part des agents des filières administrative, sociale et technique bénéficiant d’une procédure de rémunération à la performance
 
+<!-- tableau id=p313-t548 pages=313 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p313-t548 pages=313 -->
 indicateur de la mission
 
 |  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision actualisée | 2012 Prévision | 2013 Cible |

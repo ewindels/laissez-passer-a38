@@ -4711,9 +4711,9 @@ S’agissant de l’indicateur 4.2 qui mesure le délai d’extension par l’ad
 
 ### INDICATEUR 4.1 : Part des entreprises et des salariés concernés par une négociation collective
 
+<!-- tableau id=p146-t624 pages=146 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p146-t624 pages=146 -->
 indicateur de la mission
 
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée | 2015 Prévision | 2017 Cible |
@@ -5700,9 +5700,9 @@ La part des bénéficiaires de l’obligation d’emploi prévue par la loi n°8
 
 ### INDICATEUR 1.1 : Ratio d’efficience de la gestion des ressources humaines
 
+<!-- tableau id=p177-t219 pages=177 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p177-t219 pages=177 -->
 indicateur transversal
 
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée | 2015 Prévision | 2017 Cible |
@@ -5724,9 +5724,9 @@ Le ratio présenté est un ratio calculé sur la base de la nouvelle organisatio
 
 ### INDICATEUR 1.2 : Part des bénéficiaires de l’obligation d’emploi prévue par la loi n°87-517 du 10 juillet 1987
 
+<!-- tableau id=p178-t169 pages=178 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p178-t169 pages=178 -->
 indicateur transversal
 
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée | 2015 Prévision | 2017 Cible |
@@ -5765,9 +5765,9 @@ Cet indicateur interministériel permet la déclinaison au niveau des ministère
 
 ### INDICATEUR 2.1 : Ratio d’efficience bureautique
 
+<!-- tableau id=p179-t457 pages=179 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p179-t457 pages=179 -->
 indicateur transversal
 
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée | 2015 Prévision | 2017 Cible |
@@ -5808,9 +5808,9 @@ Cet indicateur interministériel permet la déclinaison au niveau des ministère
 
 ### INDICATEUR 2.2 : Efficience de la gestion immobilière
 
+<!-- tableau id=p181-t157 pages=181 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p181-t157 pages=181 -->
 indicateur transversal
 
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée | 2015 Prévision | 2017 Cible |

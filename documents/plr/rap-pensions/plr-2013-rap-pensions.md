@@ -690,9 +690,9 @@ L'action de la DGFiP en termes de contrôle des versements au CAS Pensions a ét
 
 ### INDICATEUR 1.1 : Coût unitaire d’une primo-liquidation
 
+<!-- tableau id=p027-t265 pages=27 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p027-t265 pages=27 -->
 indicateur de la mission
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée PAP 2014 | 2013 Réalisation | 2015 Cible PAP 2013 |
@@ -721,9 +721,9 @@ Les coûts complets de gestion propres au service des retraites de l’État (SR
 
 ### INDICATEUR 2.1 : Âge moyen à la date de radiation des cadres
 
+<!-- tableau id=p027-t712 pages=27 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p027-t712 pages=27 -->
 indicateur de la mission
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée PAP 2014 | 2013 Réalisation | 2015 Cible PAP 2013 |
@@ -743,9 +743,9 @@ Source des données : DGFiP, Service des retraites de l’État, base de flux an
 
 ### INDICATEUR 2.2 : Durée moyenne de cotisation
 
+<!-- tableau id=p028-t250 pages=28 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p028-t250 pages=28 -->
 indicateur de la mission
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée PAP 2014 | 2013 Réalisation | 2015 Cible PAP 2013 |
@@ -1466,9 +1466,9 @@ Parmi les éléments notables, la progression continue de l’âge moyen à la r
 
 ### INDICATEUR 1.1 : Âge moyen à la radiation des cadres
 
+<!-- tableau id=p048-t265 pages=48 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p048-t265 pages=48 -->
 indicateur de la mission
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée PAP 2014 | 2013 Réalisation | 2015 Cible PAP 2013 |
@@ -1491,9 +1491,9 @@ Comme pour le programme 741, dans le PAP 2014, cet indicateur est transformé en
 
 ### INDICATEUR 1.2 : Durée moyenne de cotisation
 
+<!-- tableau id=p048-t545 pages=48 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p048-t545 pages=48 -->
 indicateur de la mission
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée PAP 2014 | 2013 Réalisation | 2015 Cible PAP 2013 |

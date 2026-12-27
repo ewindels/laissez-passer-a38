@@ -888,9 +888,9 @@ L’indicateur sera revu à partir du PAP 2012. La légère croissance de l’in
 
 ### INDICATEUR 1.1 : Coût unitaire d’une primo-liquidation
 
+<!-- tableau id=p035-t655 pages=35 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p035-t655 pages=35 -->
 indicateur de la mission
 
 |  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision actualisée | 2011 Prévision | 2011 Cible |
@@ -932,9 +932,9 @@ L’évolution de l’indicateur évaluant la part des nouveaux retraités conce
 
 ### INDICATEUR 2.1 : Âge moyen à la date de radiation des cadres
 
+<!-- tableau id=p037-t157 pages=37 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p037-t157 pages=37 -->
 indicateur de la mission
 
 |  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision actualisée | 2011 Prévision | 2011 Cible |
@@ -951,9 +951,9 @@ Source des données : Service des retraites de l’État.
 
 ### INDICATEUR 2.2 : Durée moyenne de cotisation
 
+<!-- tableau id=p037-t357 pages=37 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p037-t357 pages=37 -->
 indicateur de la mission
 
 |  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision actualisée | 2011 Prévision | 2011 Cible |

@@ -725,10 +725,10 @@ Source des données  : CODEFI (Comité départemental d'examen des difficultés
 
 Mode de calcul  : l’indicateur retenu est la moyenne pondérée des effets de levier, sur les capitaux privés, d’apport de fonds publics. Cet effet de levier est, pour les nouveaux financements mis en place pour les entreprises ayant bénéficié d’un prêt pour le développement économique et social, le montant des apports privés rapporté au montant des apports publics. Les apports comprennent les prêts et (quasi-)fonds propres. Lorsqu’un fonds public-privé intervient, son apport est réparti au prorata des souscriptions respectives du public et du privé.
 
-### INDICATEUR
+### INDICATEUR 1.2 – Pérennité des entreprises soutenues, à n+3, mesurée par le taux de remboursement des prêts pour le développement économique et social accordés en n-3
 
 <!-- tableau id=p028-t500 pages=28 -->
-1.2 – Pérennité des entreprises soutenues, à n+3, mesurée par le taux de remboursement des prêts pour le développement économique et social accordés en n-3 (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1958,10 +1958,10 @@ Source des données : Reporting interne de la Mission de restructuration des ent
 
 Mode de calcul : Nombre d’entreprises ayant bénéficié du dispositif et ayant déposé le bilan / nombre total d’entreprises ayant bénéficié du dispositif
 
-### INDICATEUR
+### INDICATEUR 1.2 – Effet de levier sur l’apport d’autres financements
 
 <!-- tableau id=p068-t477 pages=68 -->
-1.2 – Effet de levier sur l’apport d’autres financements (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2023 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1976,10 +1976,10 @@ Source des données : Reporting interne de la Mission de restructuration des ent
 
 Mode de calcul : Montant de financements autres apportés en sus de l’aide accordée / Montant total d’aides levé
 
-### INDICATEUR
+### INDICATEUR 1.3 – Taux de recouvrement
 
 <!-- tableau id=p068-t655 pages=68 -->
-1.3 – Taux de recouvrement (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2023 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1997,10 +1997,10 @@ Mode de calcul : Montant annuel des sommes dues et échues impayées / Total du 
 <!-- p. 69 -->
 <!-- entete-page: PLR 2020 Avances remboursables et prêts bonifiés aux entreprises touchées par la OBJECTIFS ET INDICATEURS DE PERFORMANCE crise de la covid-19 Programme n° 877 69 -->
 
-### INDICATEUR
+### INDICATEUR 1.4 – Part des entreprises industrielles de 50 à 250 salariés dans le volume d’avances distribué
 
 <!-- tableau id=p069-t158 pages=69 -->
-1.4 – Part des entreprises industrielles de 50 à 250 salariés dans le volume d’avances distribué (du point de vue de l'usager)
+(du point de vue de l'usager)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2023 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2048,10 +2048,10 @@ Cet indicateur pourrait néanmoins être en hausse pour la suite, car d’autres
 
 ### 2 – Contribuer à la pérennité des entreprises les plus affectées par la crise sanitaire
 
-### INDICATEUR
+### INDICATEUR 2.1 – Montant moyen des avances ou prêts par emploi concerné
 
 <!-- tableau id=p070-t488 pages=70 -->
-2.1 – Montant moyen des avances ou prêts par emploi concerné (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2023 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2066,10 +2066,10 @@ Source des données : Reporting interne de la mission de restructuration des ent
 
 Mode de calcul : Montant total accordé en € / Nombre d’emplois concernés
 
-### INDICATEUR
+### INDICATEUR 2.2 – Nombre d’entreprises soutenues
 
 <!-- tableau id=p070-t674 pages=70 -->
-2.2 – Nombre d’entreprises soutenues (du point de vue de l'usager)
+(du point de vue de l'usager)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2023 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2087,10 +2087,10 @@ Mode de calcul : Nombre d’entreprises soutenues
 <!-- p. 71 -->
 <!-- entete-page: PLR 2020 Avances remboursables et prêts bonifiés aux entreprises touchées par la OBJECTIFS ET INDICATEURS DE PERFORMANCE crise de la covid-19 Programme n° 877 71 -->
 
-### INDICATEUR
+### INDICATEUR 2.3 – Nombre d’emplois soutenus
 
 <!-- tableau id=p071-t158 pages=71 -->
-2.3 – Nombre d’emplois soutenus (du point de vue de l'usager)
+(du point de vue de l'usager)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2023 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |

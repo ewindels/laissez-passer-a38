@@ -503,10 +503,10 @@ L’organisation du suivi de la transposition des directives au plan interne ré
 <!-- p. 22 -->
 <!-- entete-page: 22 Coordination du travail gouvernemental Programme n° 129 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2020 -->
 
-### INDICATEUR mission
+### INDICATEUR mission Taux d'application des lois
 
 <!-- tableau id=p022-t177 pages=22 -->
-Taux d'application des lois (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -598,10 +598,10 @@ Le secrétariat général du Gouvernement ne peut fournir que des données à po
 
 La définition de l’objectif du « Taux d’application des lois » apporte également des éléments sur ce constat.
 
-### INDICATEUR mission
+### INDICATEUR mission Taux de déficit de transposition des directives européennes
 
 <!-- tableau id=p023-t658 pages=23 -->
-Taux de déficit de transposition des directives européennes (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -689,10 +689,10 @@ Concernant l’objectif d'amélioration de l'information des citoyens, la perfor
 
 Le sondage grand public réalisé sur la période du précédent plan gouvernemental 2013-2017, doit évoluer afin d’être mis en cohérence avec les priorités du nouveau plan national de mobilisation contre les addictions 2018-2022, en particulier la première d’entre elles : « Eclairer pour responsabiliser ». En effet, les différentes études menées auprès de la population française mettent en évidence une méconnaissance partielle de la réalité des risques liés à la consommation des produits psychoactifs. C’est pourquoi le plan vise particulièrement l’adoption d’un discours public, clair et partagé, sur les risques et les dommages liés aux consommations, notamment d’alcool et de cannabis. Ce discours, fondé sur les dernières données scientifiques nationales et internationales, devra être largement relayé pour que les connaissances des français évoluent et que les niveaux de consommation diminuent.
 
-### INDICATEUR
+### INDICATEUR Niveau d'information sur l'action du gouvernement
 
 <!-- tableau id=p025-t675 pages=25 -->
-Niveau d'information sur l'action du gouvernement (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -751,10 +751,10 @@ Pour 2020, de nombreux éléments sont à prendre en compte :
 
 C'est pourquoi, à ce stade, la prévision 2020 est établie à 50 millions de visiteurs uniques.
 
-### INDICATEUR
+### INDICATEUR Niveau de connaissance des citoyens sur le danger des drogues
 
 <!-- tableau id=p026-t752 pages=26 -->
-Niveau de connaissance des citoyens sur le danger des drogues (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -801,10 +801,10 @@ L'indicateur retenu au titre de cet objectif stratégique permet de mesurer la p
 <!-- p. 28 -->
 <!-- entete-page: 28 Coordination du travail gouvernemental Programme n° 129 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2020 -->
 
-### INDICATEUR
+### INDICATEUR Niveau de mobilisation des partenaires locaux dans la lutte contre les drogues
 
 <!-- tableau id=p028-t158 pages=28 -->
-Niveau de mobilisation des partenaires locaux dans la lutte contre les drogues (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -848,10 +848,10 @@ France Stratégie est également chargé de coordonner un réseau de huit organi
 <!-- p. 29 -->
 <!-- entete-page: PLF 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Coordination du travail gouvernemental Programme n° 129 29 -->
 
-### INDICATEUR
+### INDICATEUR Apport des travaux stratégiques et prospectifs pour éclairer l'action des pouvoirs publics et préparer les réformes
 
 <!-- tableau id=p029-t189 pages=29 -->
-Apport des travaux stratégiques et prospectifs pour éclairer l'action des pouvoirs publics et préparer les réformes (du point de vue de l'usager)
+(du point de vue de l'usager)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -910,10 +910,10 @@ La DINSIC est chargée d’animer et de coordonner les actions des administratio
 
 Au titre des mutualisations, la DINSIC construit d’une part, via le SCN RIE, le réseau interministériel de  l’État qui remplace progressivement l’ensemble des réseaux ministériels existants, et d’autre part le cœur de l’État   plateforme.
 
-### INDICATEUR mission
+### INDICATEUR mission Niveau de sécurité des systèmes d'information de l'État
 
 <!-- tableau id=p030-t716 pages=30 -->
-Niveau de sécurité des systèmes d'information de l'État (du point de vue de l'usager)
+(du point de vue de l'usager)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -975,10 +975,10 @@ En 2019, plusieurs éléments contribueront à la hausse de cet indicateur :
 
 Malgré la faible croissance de l’indicateur de conformité en 2018, la trajectoire actuelle est en cohérence avec la cible définie pour 2020.
 
-### INDICATEUR
+### INDICATEUR Niveau de maturité des systèmes d'information ministériels
 
 <!-- tableau id=p032-t238 pages=32 -->
-Niveau de maturité des systèmes d'information ministériels (du point de vue de l'usager)
+(du point de vue de l'usager)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1064,10 +1064,10 @@ Cette mission appelle une grande variété de métiers et de formats d’action 
 
 L’objectif fixé à la DINSIC vise à apprécier son action d’accompagnement des administrations dans la mise en œuvre de la modernisation de l’action publique, notamment au travers du déploiement d’une nouvelle  gouvernance  des données. L’évaluation de cette action est réalisée à partir de l’indicateur suivant : ouverture et diffusion des données publiques (site « data.gouv.fr »).
 
-### INDICATEUR
+### INDICATEUR Ouverture et diffusion des données publiques
 
 <!-- tableau id=p033-t715 pages=33 -->
-Ouverture et diffusion des données publiques (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1124,10 +1124,10 @@ L’évolution significative du nombre de producteurs de données ainsi que la m
 
 ### Optimiser le coût et la gestion des fonctions support
 
-### INDICATEUR
+### INDICATEUR Ratio d'efficience bureautique
 
 <!-- tableau id=p035-t243 pages=35 -->
-Ratio d'efficience bureautique (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1178,10 +1178,10 @@ Le nombre important de postes de travail reflète le haut degré d’informatisa
 
 Les ratios d'efficience bureautique 2019 (1 495€) et 2020 (1 492€) tiennent compte de la tendance à la hausse des effectifs du SGDSN mais restent en phase avec l'exécution 2018.
 
-### INDICATEUR
+### INDICATEUR Efficience de la gestion immobilière
 
 <!-- tableau id=p036-t282 pages=36 -->
-Efficience de la gestion immobilière (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1245,10 +1245,10 @@ La prévision 2020 est d'ailleurs revue à la hausse par rapport à la cible 202
 
 Le schéma directeur immobilier des SPM établi sur cinq ans prévoit par ailleurs d'importantes opérations de rénovation des sites conservés.
 
-### INDICATEUR
+### INDICATEUR Ratio d'efficience de la gestion des ressources humaines
 
 <!-- tableau id=p037-t377 pages=37 -->
-Ratio d'efficience de la gestion des ressources humaines (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1330,10 +1330,10 @@ Pour la prévision 2020, le ratio reste le même à ce stade pour tenir notammen
 <!-- p. 39 -->
 <!-- entete-page: PLF 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Coordination du travail gouvernemental Programme n° 129 39 -->
 
-### INDICATEUR
+### INDICATEUR Respect des coûts et délais des grands projets d'investissement
 
 <!-- tableau id=p039-t163 pages=39 -->
-Respect des coûts et délais des grands projets d'investissement (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1359,10 +1359,10 @@ Le taux d’écart calendaire (%) est la moyenne pondérée des écarts entre du
 
 Il n’y a pas actuellement de projet immobilier, informatique ou téléphonique supérieur au seuil de 5 M€ réalisé en 2019, ni  programmé entre 2019 et 2020.
 
-### INDICATEUR
+### INDICATEUR Efficience de la fonction achat
 
 <!-- tableau id=p039-t534 pages=39 -->
-Efficience de la fonction achat (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1395,10 +1395,10 @@ En l'absence de fixation des objectifs de gains par la DAE pour 2020 et les ann�
 
 Néanmoins, la programmation interne des achats consolidée au niveau du RMA a permis d’identifier un objectif prévisionnel d’économie achat fixé à 5M€ pour 2019.
 
-### INDICATEUR
+### INDICATEUR Part des bénéficiaires de l'obligation d'emploi prévue par la loi n° 87-517 du 10 juillet 1987
 
 <!-- tableau id=p040-t343 pages=40 -->
-Part des bénéficiaires de l'obligation d'emploi prévue par la loi n° 87-517 du 10 juillet 1987 (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4029,10 +4029,10 @@ Lorsqu’un responsable de traitement de données à caractère personnel ne res
 
 Le sous-indicateur CNIL 1.4 précise le niveau de suivi, par les responsables de traitements de données à caractère personnel, des mises en demeure qui leur sont adressées, sous le contrôle du service des sanctions de la Commission.
 
-### INDICATEUR
+### INDICATEUR Nombre de dossiers et de réclamations traités par an et par un ETP d'agent traitant
 
 <!-- tableau id=p108-t415 pages=108 -->
-Nombre de dossiers et de réclamations traités par an et par un ETP d'agent traitant (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4128,10 +4128,10 @@ Dans ce contexte, la prévision 2019 est maintenue à 1 800 demandes électroniq
 
 L’ambition de la CNIL en termes de performance se traduit par une cible 2020 fixée à 1 900 demandes électroniques gérées par agent traitant.
 
-### INDICATEUR
+### INDICATEUR Délai moyen d'instruction des dossiers
 
 <!-- tableau id=p110-t619 pages=110 -->
-Délai moyen d'instruction des dossiers (du point de vue de l'usager)
+(du point de vue de l'usager)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4276,10 +4276,10 @@ Les nouvelles missions confiées à la Commission, du fait notamment de la compl
 <!-- p. 114 -->
 <!-- entete-page: 114 Protection des droits et libertés Programme n° 308 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2020 -->
 
-### INDICATEUR
+### INDICATEUR Nombre de contrôles réalisés
 
 <!-- tableau id=p114-t215 pages=114 -->
-Nombre de contrôles réalisés (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4341,10 +4341,10 @@ Si la politique de restriction n’est pas encore définitivement arrêtée par 
 
 Dans ce contexte et au regard des chiffres observés au début de l’année 2019, qui confirment une nette baisse des demandes reçues et donc des vérifications conduites (qui ne représentent plus que 40 % des vérifications conduites sur la même période de 2018), la prévision 2019 est revue à 3000 vérifications conduites. La cible 2020, qui reste difficilement évaluable dans ce contexte non stabilisé, est revue à 4000 vérifications.
 
-### INDICATEUR
+### INDICATEUR Taux d'effectivité du suivi des prises de position des AAI
 
 <!-- tableau id=p115-t601 pages=115 -->
-Taux d'effectivité du suivi des prises de position des AAI (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4428,10 +4428,10 @@ Créé par la loi du 17 janvier 1989, le Conseil supérieur de l’audiovisuel (
 <!-- p. 118 -->
 <!-- entete-page: 118 Protection des droits et libertés Programme n° 308 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2020 -->
 
-### INDICATEUR
+### INDICATEUR Développer et offrir une expertise reconnue permettant d'éclairer avec réactivité la décision politique ou le débat public
 
 <!-- tableau id=p118-t189 pages=118 -->
-Développer et offrir une expertise reconnue permettant d'éclairer avec réactivité la décision politique ou le débat public (du point de vue de l'usager)
+(du point de vue de l'usager)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4615,10 +4615,10 @@ Concernant la fonction « ressources humaines », le faible nombre de personnes 
 
 Enfin, la CNIL poursuit les efforts entrepris pour se conformer à la loi du 10 juillet 1987 sur le taux d’emploi des personnes handicapées.
 
-### INDICATEUR
+### INDICATEUR Ratio d'efficience bureautique
 
 <!-- tableau id=p122-t363 pages=122 -->
-Ratio d'efficience bureautique (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4696,10 +4696,10 @@ C’est ainsi que l’exécution 2019 se concentre essentiellement sur les dépe
 
 Malgré l’évolution des volumes de dossiers d’instructions (+32,5% de plaintes en 2018) et la nécessité de faire évoluer constamment les systèmes et les outils informatiques, la commission a réussi à contenir les coûts bureautiques en 2019, et prévoit d’atteindre la valeur cible du ratio d’efficience bureautique en 2020, fixé à 1 100€.
 
-### INDICATEUR
+### INDICATEUR Efficience de la gestion immobilière
 
 <!-- tableau id=p123-t737 pages=123 -->
-Efficience de la gestion immobilière (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4746,10 +4746,10 @@ La prise en compte des nouvelles surfaces pour la prévision 2020, conjuguée à
 
 Le sous indicateur n° 2 est en augmentation en raison de la diminution du dénominateur correspondant aux postes de travail mis à disposition des agents. Cette baisse répond à la politique de modernisation du parc informatique. Par ailleurs, l’évolution du SUN (numérateur) entraîne mécaniquement une augmentation du ratio pour 2020.
 
-### INDICATEUR
+### INDICATEUR Ratio d'efficience de la gestion des ressources humaines
 
 <!-- tableau id=p124-t616 pages=124 -->
-Ratio d'efficience de la gestion des ressources humaines (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4840,10 +4840,10 @@ En 2019, le renforcement du service des ressources humaines par le recrutement d
 
 En 2020, la prévision du ratio d’efficience de la gestion des ressources humaines s’établit à 2,3% compte tenu des fins de contrat des agents non permanents actuellement en poste.
 
-### INDICATEUR
+### INDICATEUR Part des bénéficiaires de l'obligation d'emploi prévue par la loi n°87-517 du 10 juillet 1987
 
 <!-- tableau id=p126-t368 pages=126 -->
-Part des bénéficiaires de l'obligation d'emploi prévue par la loi n°87-517 du 10 juillet 1987 (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |

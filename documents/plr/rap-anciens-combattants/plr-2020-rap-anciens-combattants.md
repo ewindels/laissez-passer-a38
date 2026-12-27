@@ -429,10 +429,10 @@ Source des données : les données sont issues des réponses des jeunes França
 
 Explications sur la construction de l’indicateur  : en fin de JDC, il est demandé aux jeunes de réagir à l’affirmation : « La JDC m’a donné une meilleure image de la défense et des armées » : les réponses « d’accord » ou « plutôt d’accord » sont prises en compte au numérateur de l’indicateur. Le dénominateur prend en compte le nombre de réponses enregistrées dans MOPATE pour cette question.
 
-### INDICATEUR
+### INDICATEUR 1.2 – Coût moyen par participant
 
 <!-- tableau id=p016-t648 pages=16 -->
-1.2 – Coût moyen par participant (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -497,10 +497,10 @@ Ainsi, la baisse de 20 % du nombre de jeunes reçus en JDC par rapport à la ci
 
 ### 2 – Favoriser l'insertion professionnelle des jeunes éloignés de l'emploi
 
-### INDICATEUR
+### INDICATEUR 2.1 – Taux d'insertion professionnelle des volontaires du SMV (service militaire volontaire)
 
 <!-- tableau id=p018-t338 pages=18 -->
-2.1 – Taux d'insertion professionnelle des volontaires du SMV (service militaire volontaire) (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1379,10 +1379,10 @@ Cependant, le déploiement du portail PMI s’est poursuivi en 2020, contribuant
 
 ### 2 – Régler les prestations de soins médicaux gratuits avec la meilleure efficacité possible
 
-### INDICATEUR
+### INDICATEUR 2.1 – Nombre moyen de dossiers de soins médicaux gratuits traités par agent
 
 <!-- tableau id=p043-t209 pages=43 -->
-2.1 – Nombre moyen de dossiers de soins médicaux gratuits traités par agent (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1422,10 +1422,10 @@ Les résultats enregistrés sont donc à mettre en perspective avec le contexte 
 
 ### 3 – Fournir les prestations de l'ONAC-VG avec la meilleure efficacité possible
 
-### INDICATEUR
+### INDICATEUR 3.1 – Nombre moyen de dossiers de cartes et titres traités par agent
 
 <!-- tableau id=p044-t209 pages=44 -->
-3.1 – Nombre moyen de dossiers de cartes et titres traités par agent (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1442,10 +1442,10 @@ Mode de calcul :
 
 Sources des données : services départementaux, d’outre-mer et d’Afrique du Nord de l'ONAC-VG
 
-### INDICATEUR
+### INDICATEUR 3.2 – Nombre de titres/cartes anciens combattants traités et délai moyen des dossiers
 
 <!-- tableau id=p044-t466 pages=44 -->
-3.2 – Nombre de titres/cartes anciens combattants traités et délai moyen des dossiers (du point de vue de l'usager)
+(du point de vue de l'usager)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1490,10 +1490,10 @@ La crise sanitaire a influé sur le délai de traitement des titres et cartes d�
 
 ### 4 – Fournir les prestations médicales, paramédicales et hôtelières aux pensionnaires de l'Institution nationale des Invalides au meilleur rapport qualité-coût
 
-### INDICATEUR
+### INDICATEUR 4.1 – Coût de la journée d'un pensionnaire de l'INI
 
 <!-- tableau id=p045-t482 pages=45 -->
-4.1 – Coût de la journée d'un pensionnaire de l'INI (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |

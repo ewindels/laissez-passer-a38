@@ -501,10 +501,10 @@ Le programme 348 contribue en totalité aux objectifs du Grand Plan d’Investis
 
 La rénovation ou la reconstruction des 39 cités administratives lauréates permettront de réduire la consommation énergétique de ces bâtiments, emblématiques de la présence de l’État sur le territoire, en luttant contre leur obsolescence, le tout en adéquation avec les orientations de la politique immobilière de l’État, et les schémas directeurs immobiliers régionaux. En outre, la densification des locaux des cités lauréates, par l’intégration de nouveaux services, permettra de réduire les dépenses énergétiques de l’État dès lors que des biens locatifs ou domaniaux actuellement occupés par ces services seront libérés.
 
-### INDICATEUR
+### INDICATEUR 1.1 – Économie d'énergie attendue
 
 <!-- tableau id=p021-t519 pages=21 -->
-1.1 – Économie d'énergie attendue (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -532,10 +532,10 @@ Le suivi par la DIE de la mise en œuvre des projets au niveau local, compte ten
 
 En conséquence, la prévision actualisée 2021 pour les 39 cités lauréates est maintenue à 139 000 000 kWh d’énergie primaire (Kwhep) économisés chaque année, à l’issue des travaux.
 
-### INDICATEUR
+### INDICATEUR 1.2 – Optimisation de la surface occupée
 
 <!-- tableau id=p022-t355 pages=22 -->
-1.2 – Optimisation de la surface occupée (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -575,10 +575,10 @@ Comme l’indicateur précédent, le suivi des projets mis en place par la DIE v
 
 Les dépenses du programme 348 s’inscrivent également dans le cadre d’un objectif de rationalisation des dépenses énergétiques de l’État. En ce sens, l'indicateur d’efficience permet de mesurer l’optimisation de l’utilisation des crédits par rapport aux gains énergétiques qu’ils permettent de réaliser.
 
-### INDICATEUR
+### INDICATEUR 2.1 – Efficience énergétique - Coût du kwhep économisé
 
 <!-- tableau id=p023-t442 pages=23 -->
-2.1 – Efficience énergétique - Coût du kwhep économisé (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -970,10 +970,10 @@ Pour l’année 2021, une attention renforcée sera accordée au délai de contr
 
 ### 2 – S'assurer de l'efficacité des projets financés
 
-### INDICATEUR
+### INDICATEUR 2.1 – Part des projets ayant un impact direct sur la qualité de service aux usagers ou sur la qualité de travail des agents
 
 <!-- tableau id=p037-t470 pages=37 -->
-2.1 – Part des projets ayant un impact direct sur la qualité de service aux usagers ou sur la qualité de travail des agents (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1012,10 +1012,10 @@ Pour la première session de l’année 2020, la tendance se confirme : la part 
 
 Pour l’année 2021, le cahier des charges insistera sur l’orientation usagers pour viser une cible de plus des deux tiers des lauréats avec un impact usagers, tout en continuant à fournir un soutien aux projets améliorant le quotidien des agents.
 
-### INDICATEUR
+### INDICATEUR 2.2 – Retour sur investissement attendu des projets financés
 
 <!-- tableau id=p038-t536 pages=38 -->
-2.2 – Retour sur investissement attendu des projets financés (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1326,10 +1326,10 @@ La maquette de performance connaît deux évolutions :
 
 Le fonds d’accompagnement interministériel des ressources humaines fonctionne sur la base d’un processus de sélection en continu adapté aux calendriers propres à chaque projet de transformation de services. Le fonctionnement efficient du fonds doit permettre au porteur de projet de connaître dans un délai raisonnable les plafonds de co-financement par le fonds qui lui sont alloués par le comité de sélection.
 
-### INDICATEUR
+### INDICATEUR 1.1 – Efficience du fonds d'accompagnement interministériel « Ressources Humaines »
 
 <!-- tableau id=p051-t547 pages=51 -->
-1.1 – Efficience du fonds d'accompagnement interministériel « Ressources Humaines » (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1362,10 +1362,10 @@ Ce nouvel objectif sera renseigné par un indicateur fondé sur le nombre d’ag
 
 Suivre le nombre d’agents accompagnés demande d’assurer le suivi des projets co-financés, de collecter l’ensemble des données relatives aux actions d’accompagnement effectivement mises en œuvre et donc de mesurer l’efficience du FAIRH,  programme spécifique d’accompagnement RH dans les projets de réorganisation ou de restructuration.
 
-### INDICATEUR
+### INDICATEUR 2.1 – S'assurer de l'efficience des projets co-financés
 
 <!-- tableau id=p052-t358 pages=52 -->
-2.1 – S'assurer de l'efficience des projets co-financés (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1662,10 +1662,10 @@ Prévision 2021 : l’incubateur des services numériques de la DINUM lancera un
 
 Cible 2023 : Prévision de lancement d'un ou deux nouveaux incubateurs ministériels par an d’ici 2023 permettant d’augmenter le nombre d’appels à intrapreneurs et à investigations au sein du réseau des incubateurs de Startups d’État et de Territoires.
 
-### INDICATEUR
+### INDICATEUR 1.2 – Nombre de produits lancés par an
 
 <!-- tableau id=p062-t682 pages=62 -->
-1.2 – Nombre de produits lancés par an (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1685,10 +1685,10 @@ Mode de calcul :    Nombre cumulé des produits lancés entre le 1er janvier et 
 
 Le ralentissement sur les investigations dû à la crise sanitaire a mécaniquement réduit le nombre de produits lancés en 2020 dans le réseau beta.gouv.fr, ce que la prévision actualisée prend en compte. Une part de la croissance attendue en 2021 et jusqu’en 2023 proviendra des travaux menés conjointement avec l’incubateur de l’Agence Nationale de la Cohésion des Territoires que nous accompagnons depuis le début de l’année 2020. Par ailleurs, la création des incubateurs du ministère de la Culture et du ministère de l’Économie et des Finances en 2020 permet l’accélération du lancement de nouveaux services numériques développés selon l’approche Startups d'État.
 
-### INDICATEUR
+### INDICATEUR 1.3 – Nombre de produits abandonnés par an
 
 <!-- tableau id=p063-t284 pages=63 -->
-1.3 – Nombre de produits abandonnés par an (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1705,10 +1705,10 @@ Mode de calcul :  Nombre cumulé des produits abandonnés  entre le 1er janvier
 
 En limitant le nombre de produits lancés grâce à la phase d’investigation qui agit comme un filtre,   un taux d'abandon proche de 30% par rapport au nombre de produits lancés est désormais attendu pour les années à venir.  En effet, Seuls les cas où le problème est assez universel  pour justifier un investissement dans un service numérique passent en phase de construction.
 
-### INDICATEUR
+### INDICATEUR 1.4 – Nombre de produits devenus des services public à impact national majeur au cours de l'année
 
 <!-- tableau id=p063-t564 pages=63 -->
-1.4 – Nombre de produits devenus des services public à impact national majeur au cours de l'année (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1736,10 +1736,10 @@ Par ailleurs, le fond d’accélération du financement des Startups d'État vis
 
 ### 2 – Développer des méthodes de recrutement innovantes pour résoudre des défis publics
 
-### INDICATEUR
+### INDICATEUR 2.1 – Nombre d'entrepreneurs d'intérêt général sélectionnés dans l'année
 
 <!-- tableau id=p064-t326 pages=64 -->
-2.1 – Nombre d'entrepreneurs d'intérêt général sélectionnés dans l'année (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1769,10 +1769,10 @@ La cible des entrepreneurs d’intérêt général et commandos UX à recruter e
 <!-- p. 65 -->
 <!-- entete-page: PLF 2021 OBJECTIFS ET INDICATEURS DE PERFORMANCE Innovation et transformation numériques Programme n° 352 65 -->
 
-### INDICATEUR
+### INDICATEUR 2.2 – Nombre d'entrepreneurs d'intérêt général recrutés dans l'administration à la suite de leur défi
 
 <!-- tableau id=p065-t172 pages=65 -->
-2.2 – Nombre d'entrepreneurs d'intérêt général recrutés dans l'administration à la suite de leur défi (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1793,10 +1793,10 @@ Les 10 mois du programme EIG permettent d’identifier les profils les plus pert
 
 En raison des contraintes et difficultés pour l’administration pour pérenniser ce type de profils, il paraît réaliste d’estimer que le nombre de recrutements pérennes en 2021(entrepreneurs d’intérêt général et commandos UX) conservera la même proportion.
 
-### INDICATEUR
+### INDICATEUR 2.3 – Nombre d'intrapreneurs formés à la méthode Startup d'État
 
 <!-- tableau id=p065-t559 pages=65 -->
-2.3 – Nombre d'intrapreneurs formés à la méthode Startup d'État (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2139,11 +2139,11 @@ En PLF 2021, la maquette de performance du programme 148 a connu deux évolution
 
 L'indicateur rattaché à cet objectif  vise à rendre compte de la performance de la DGAFP dans les fusions et suppressions de corps.
 
-### INDICATEUR
-
-1.1 – Nombre de corps de fonctionnaires relevant de l'État ou des établissements publics administratifs après des mesures de fusion ou de mise en extinction - ou par un alignement sur des dispositions statutaires communes (du point de vue de l'usager)
+### INDICATEUR 1.1 – Nombre de corps de fonctionnaires relevant de l'État ou des établissements publics administratifs après des mesures de fusion ou de mise en extinction - ou par un alignement sur des dispositions statutaires communes
 
 <!-- tableau id=p077-t615 pages=77 -->
+(du point de vue de l'usager)
+
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Nombre total de corps actifs au 31 décembre de l'année | Nombre de corps | 299 | 297 | 288 | 288 | 284 | 284 |
@@ -2174,10 +2174,10 @@ La DGAFP alloue une subvention pour charges de service public à l’ENA et aux 
 
 La dimension «recrutement» inclut depuis 2009 les classes préparatoires intégrées (CPI), mises en place dans le cadre de la promotion de l’égalité des chances. L’indicateur 2.1 retrace l’évolution du coût complet du recrutement et de la formation d’un élève à l’ENA et dans les IRA.
 
-### INDICATEUR
+### INDICATEUR 2.1 – Dépenses consacrées à la formation initiale dans les IRA et à l'ENA
 
 <!-- tableau id=p078-t491 pages=78 -->
-2.1 – Dépenses consacrées à la formation initiale dans les IRA et à l'ENA (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2234,10 +2234,10 @@ La Direction générale de l'administration et de la fonction publique fait appe
 
 Les prestations d’action sociale interministérielle contribuent en particulier à faciliter la conciliation entre la vie professionnelle et la vie privée des agents. À cet égard, le coût annuel moyen de réservation d’un berceau de crèche est retenu comme indicateur de l’efficience de l’emploi des crédits d’action sociale interministérielle. Il convient de s’assurer que ce coût moyen est maîtrisé sur la durée voire en diminution en fonction des conditions de réservation obtenues par l’administration auprès de prestataires extérieurs.
 
-### INDICATEUR
+### INDICATEUR 3.1 – Coût de gestion des prestataires extérieurs chargés de la gestion de certaines prestations d'action sociale
 
 <!-- tableau id=p079-t710 pages=79 -->
-3.1 – Coût de gestion des prestataires extérieurs chargés de la gestion de certaines prestations d'action sociale (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2269,10 +2269,10 @@ Le renouvellement des marchés publics en 2021 pourrait être l'occasion de rév
 
 De manière générale, la baisse globale des frais de gestion escomptée pourrait permettre de porter le résultat de l'indicateur en deçà de 5% à l'horizon 2023.
 
-### INDICATEUR
+### INDICATEUR 3.2 – Coût moyen annuel de réservation d'une place en crèche
 
 <!-- tableau id=p080-t474 pages=80 -->
-3.2 – Coût moyen annuel de réservation d'une place en crèche (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |

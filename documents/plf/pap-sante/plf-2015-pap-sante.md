@@ -343,9 +343,9 @@ L’information et l’éducation du public sur les pratiques à risques conduis
 
 ### INDICATEUR 1.1 : Proportion de découvertes de séropositivité diagnostiquées à un stade de SIDA
 
+<!-- tableau id=p019-t393 pages=19 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p019-t393 pages=19 -->
 indicateur de la mission
 
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée | 2015 Prévision | 2017 Cible |
@@ -367,9 +367,9 @@ Proportion de découvertes de séropositivité diagnostiquées à un stade SIDA 
 
 ### INDICATEUR 1.2 : Taux de participation au dépistage organisé du cancer du sein pour les femmes de 50 à 74 ans
 
+<!-- tableau id=p020-t547 pages=20 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p020-t547 pages=20 -->
 indicateur de la mission
 
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée | 2015 Prévision | 2017 Cible |
@@ -403,9 +403,9 @@ L’augmentation de l’écart-type depuis 2012 témoigne de disparités région
 
 ### INDICATEUR 1.3 : Consommation annuelle d’alcool par habitant de plus de 15 ans
 
+<!-- tableau id=p021-t387 pages=21 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p021-t387 pages=21 -->
 indicateur de la mission
 
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée | 2015 Prévision | 2017 Cible |

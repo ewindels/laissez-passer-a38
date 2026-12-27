@@ -845,9 +845,9 @@ L'indicateur est établi comme suit : [Coût Service des retraites de l'État lu
 
 ### INDICATEUR 1.1 : Coût unitaire d’une primo-liquidation
 
+<!-- tableau id=p032-t540 pages=32 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p032-t540 pages=32 -->
 indicateur de la mission
 
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision actualisée | 2010 Prévision | 2011 Cible |
@@ -880,9 +880,9 @@ Trois indicateurs sont proposés, afin de mesurer les effets de la réforme des 
 
 ### INDICATEUR 2.1 : Âge moyen à la date de radiation des cadres
 
+<!-- tableau id=p033-t453 pages=33 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p033-t453 pages=33 -->
 indicateur de la mission
 
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision actualisée | 2010 Prévision | 2011 Cible |
@@ -899,9 +899,9 @@ Source des données : Service des retraites de l’État.
 
 ### INDICATEUR 2.2 : Durée moyenne de cotisation
 
+<!-- tableau id=p033-t641 pages=33 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p033-t641 pages=33 -->
 indicateur de la mission
 
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision actualisée | 2010 Prévision | 2011 Cible |

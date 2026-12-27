@@ -751,9 +751,9 @@ La plupart des futurs réseaux REP et REP+ de la rentrée 2015 sont déjà dans 
 
 ### INDICATEUR 1.2 : Proportion d’élèves maîtrisant, en fin de CM2, les compétences 1 et 3 du socle commun (palier 2)
 
+<!-- tableau id=p035-t449 pages=35 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p035-t449 pages=35 -->
 indicateur de la mission
 
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée | 2015 Prévision | 2017 Cible |
@@ -6572,9 +6572,9 @@ Les cibles pour 2017 restent prudentes et visent une progression comparable à c
 
 ### INDICATEUR 1.2 : Proportion d’élèves maîtrisant, en fin de CM2, les compétences 1 et 3 du socle commun (palier 2)
 
+<!-- tableau id=p200-t708 pages=200 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p200-t708 pages=200 -->
 indicateur de la mission
 
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée | 2015 Prévision | 2017 Cible |
@@ -8583,9 +8583,9 @@ Le recrutement : l’objectif est de garantir un recrutement adapté quantitativ
 
 ### INDICATEUR 2.1 : Part des bénéficiaires de l’obligation d’emploi en faveur des personnes handicapées prévue par la loi n°87-517 du 10 juillet 1987
 
+<!-- tableau id=p256-t623 pages=256 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p256-t623 pages=256 -->
 indicateur transversal
 
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée | 2015 Prévision | 2017 Cible |
@@ -8651,9 +8651,9 @@ La politique de l’éducation prioritaire a fait l’objet en 2014 d’une prof
 
 ### INDICATEUR 2.3 : Ratio d’efficience de la gestion des ressources humaines
 
+<!-- tableau id=p258-t597 pages=258 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p258-t597 pages=258 -->
 indicateur transversal
 
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée | 2015 Prévision | 2017 Cible |
@@ -8850,9 +8850,9 @@ Compte tenu de l’objectif de redressement des comptes publics et des économie
 
 ### INDICATEUR 3.2 : Ratio d’efficience bureautique
 
+<!-- tableau id=p262-t666 pages=262 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p262-t666 pages=262 -->
 indicateur transversal
 
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée | 2015 Prévision | 2017 Cible |
@@ -8890,9 +8890,9 @@ En administration centrale, le ratio 2014 estimé initialement à 1 050 € est 
 
 ### INDICATEUR 3.3 : Efficience de la gestion immobilière
 
+<!-- tableau id=p263-t615 pages=263 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p263-t615 pages=263 -->
 indicateur transversal
 
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée | 2015 Prévision | 2017 Cible |
@@ -9004,9 +9004,9 @@ S’agissant de la réhabilitation du site « Descartes » de l’administration
 
 ### INDICATEUR 3.5 : Efficience de la fonction achat
 
+<!-- tableau id=p268-t455 pages=268 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p268-t455 pages=268 -->
 indicateur transversal
 
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée | 2015 Prévision | 2017 Cible |

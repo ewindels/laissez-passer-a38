@@ -678,10 +678,10 @@ Malgré les périodes de confinement sanitaire, cet indicateur a été maintenu 
 
 ### 2 – Mettre les avances de TICPE et de frais de gestion à disposition des départements et des régions à une date certaine
 
-### INDICATEUR
+### INDICATEUR 2.1 – Taux de versement des avances de TICPE (taxe intérieure de consommation des produits énergétiques) et de frais de gestion aux départements et aux régions
 
 <!-- tableau id=p025-t685 pages=25 -->
-2.1 – Taux de versement des avances de TICPE (taxe intérieure de consommation des produits énergétiques) et de frais de gestion aux départements et aux régions (du point de vue de l'usager)
+(du point de vue de l'usager)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1127,10 +1127,10 @@ Cet objectif vise à mettre à disposition les avances remboursables de DMTO (Dr
 
 Il indique le taux de consommation de crédits accordés en 2020 (s’élevant à 394 M€) au regard de ceux alloués et ajustés par les LFR 3 et 4 de 2020 (s’élevant in fine à 500 M€).
 
-### INDICATEUR
+### INDICATEUR 1.2 – Taux de remboursement des crédits par les collectivités bénéficiaires au 31/12/2021 et au 31/12/2022
 
 <!-- tableau id=p039-t487 pages=39 -->
-1.2 – Taux de remboursement des crédits par les collectivités bénéficiaires au 31/12/2021 et au 31/12/2022 (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2023 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |

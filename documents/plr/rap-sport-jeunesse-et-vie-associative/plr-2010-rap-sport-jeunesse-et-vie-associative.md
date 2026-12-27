@@ -818,9 +818,9 @@ ACTION n° 04 : Promotion des métiers du sport
 
 ### INDICATEUR 1.1 : Licences délivrées par les fédérations sportives : nombre et taux par publics prioritaires
 
+<!-- tableau id=p031-t277 pages=31 -->
 (du point de vue de l’usager)
 
-<!-- tableau id=p031-t277 pages=31 -->
 indicateur de la mission
 
 |  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision mi 2010 | 2010 Réalisation | 2012 Cible PAP 2010 |
@@ -1001,9 +1001,9 @@ Par rapport à 2009, les résultats constatés en 2010 montrent une stabilité d
 
 ### INDICATEUR 4.1 : Rang sportif de la France
 
+<!-- tableau id=p038-t212 pages=38 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p038-t212 pages=38 -->
 indicateur de la mission
 
 |  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision mi 2010 | 2010 Réalisation | 2012 Cible PAP 2010 |
@@ -3349,9 +3349,9 @@ Source des données : Fonds d’expérimentations pour la jeunesse.
 
 ### INDICATEUR 4.2 : Part des expérimentations contrôlées dans l’ensemble des expérimentations
 
+<!-- tableau id=p102-t394 pages=102 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p102-t394 pages=102 -->
 indicateur de la mission
 
 |  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision mi 2010 | 2010 Réalisation | 2011 Cible PAP 2010 |

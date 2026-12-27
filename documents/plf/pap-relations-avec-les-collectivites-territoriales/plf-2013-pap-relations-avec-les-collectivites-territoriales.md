@@ -270,9 +270,9 @@ Pour illustrer cet objectif, deux indicateurs ont été retenus :
 
 ### INDICATEUR 1.1 : Pourcentage de projets bénéficiant d’un taux de subvention compris entre 25% et 35%
 
+<!-- tableau id=p015-t696 pages=15 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p015-t696 pages=15 -->
 indicateur de la mission
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |
@@ -1829,9 +1829,9 @@ L’objectif de péréquation des ressources financières des collectivités loc
 
 ### INDICATEUR 2.1 : Volumes financiers relatifs consacrés à la péréquation verticale
 
+<!-- tableau id=p072-t410 pages=72 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p072-t410 pages=72 -->
 indicateur de la mission
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |
@@ -1856,9 +1856,9 @@ L’indicateur traduit l’effort spécifique fourni en faveur de la redistribut
 
 ### INDICATEUR 2.2 : Volumes financiers relatifs consacrés à la péréquation horizontale
 
+<!-- tableau id=p073-t157 pages=73 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p073-t157 pages=73 -->
 indicateur de la mission
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |

@@ -897,10 +897,10 @@ Source des données  : les données synthétisées pour la production de l’in
 <!-- p. 31 -->
 <!-- entete-page: PLR 2020 Hébergement parcours vers le logement et insertion des personnes OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 177 vulnérables 31 -->
 
-### INDICATEUR
+### INDICATEUR 1.2 – Part des personnes sortant de CHRS qui accèdent à un logement
 
 <!-- tableau id=p031-t163 pages=31 -->
-1.2 – Part des personnes sortant de CHRS qui accèdent à un logement (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -928,10 +928,10 @@ Dénominateur : nombre total de personnes sorties de CHRS dans l'année de réf
 
 Source des données  : Les données sont issues de l'enquête AHI-DGCS.
 
-### INDICATEUR
+### INDICATEUR 1.3 – Proportion de places en logement accompagné par rapport au nombre de places d'hébergement (HI + HS + HU)
 
 <!-- tableau id=p031-t547 pages=31 -->
-1.3 – Proportion de places en logement accompagné par rapport au nombre de places d'hébergement (HI + HS + HU) (du point de vue de l'usager)
+(du point de vue de l'usager)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1017,10 +1017,10 @@ Plus précisément, l’évolution des deux parcs est similaire en valeur absolu
 
 ### 2 – Améliorer l'efficience de l'offre de services pour les personnes les plus vulnérables
 
-### INDICATEUR
+### INDICATEUR 2.1 – Suivi de la contractualisation pluriannuelle entre les opérateurs locaux et l'État
 
 <!-- tableau id=p034-t209 pages=34 -->
-2.1 – Suivi de la contractualisation pluriannuelle entre les opérateurs locaux et l'État (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2727,10 +2727,10 @@ A noter que la mise à jour du zonage peut influer sur l’amélioration ou la d
 <!-- p. 87 -->
 <!-- entete-page: PLR 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Urbanisme territoires et amélioration de l'habitat Programme n° 135 87 -->
 
-### INDICATEUR
+### INDICATEUR 1.2 – Pourcentage de logements locatifs sociaux agréés (PLAI, PLUS, PLS) par zone
 
 <!-- tableau id=p087-t163 pages=87 -->
-1.2 – Pourcentage de logements locatifs sociaux agréés (PLAI, PLUS, PLS) par zone (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2756,10 +2756,10 @@ Les zones A, B1, B2 et C auxquelles l’indicateur fait référence corresponden
 
 A noter que la mise à jour du zonage peut influer sur l’amélioration ou la dégradation des indicateurs de financement du logement social.
 
-### INDICATEUR
+### INDICATEUR 1.3 – Nombre de personnes reconnues DALO logées ou n'étant plus à reloger pour 100 décisions favorables prises par les commissions DALO sur la même année civile
 
 <!-- tableau id=p087-t517 pages=87 -->
-1.3 – Nombre de personnes reconnues DALO logées ou n'étant plus à reloger pour 100 décisions favorables prises par les commissions DALO sur la même année civile (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2787,11 +2787,11 @@ Le mode de calcul retenu pour ce sous-indicateur mesure un « flux » et non une
 <!-- p. 88 -->
 <!-- entete-page: 88 Urbanisme territoires et amélioration de l'habitat Programme n° 135 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2020 -->
 
-### INDICATEUR
-
-1.4 – Part des attributions de logements sociaux hors QPV dédiées aux demandeurs de logements sociaux du premier quartile de ressources ou à des personnes relogées dans le cadre d'une opération de renouvellement urbain (du point de vue du citoyen)
+### INDICATEUR 1.4 – Part des attributions de logements sociaux hors QPV dédiées aux demandeurs de logements sociaux du premier quartile de ressources ou à des personnes relogées dans le cadre d'une opération de renouvellement urbain
 
 <!-- tableau id=p088-t187 pages=88 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Part des attributions de logements sociaux hors QPV dédiées aux demandeurs de logements sociaux du premier quartile de ressources ou à des personnes relogées dans le cadre d’une opération de renouvellement urbain | % | 14 | 15,9 | 20 | 17 | Non déterminé | 22 |
@@ -2871,11 +2871,11 @@ Certaines réformes des attributions sont encore en cours de déploiement. La g�
 
 ### 2 – Promouvoir la mixité sociale au sein des agglomérations au travers de la mixité de l'offre
 
-### INDICATEUR
-
-2.1 – Atteinte des objectifs annuels de financement de logements locatifs sociaux (LLS) dans les communes soumises à l'article 55 de la loi du 13 décembre 2000 relative à la solidarité et au renouvellement urbains (SRU) (du point de vue du citoyen)
+### INDICATEUR 2.1 – Atteinte des objectifs annuels de financement de logements locatifs sociaux (LLS) dans les communes soumises à l'article 55 de la loi du 13 décembre 2000 relative à la solidarité et au renouvellement urbains (SRU)
 
 <!-- tableau id=p090-t238 pages=90 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux de logements locatifs sociaux dans les communes soumises au taux de 20 % | % | 14,06 | 14,2 | 15,76 | 15,17 | 14,2 | 15,74 |
@@ -2913,10 +2913,10 @@ A noter, que fin 2020, le bilan du triennal 2017/2019 a été réalisé et montr
 
 ### 3 – Améliorer et adapter la qualité du parc privé
 
-### INDICATEUR
+### INDICATEUR 3.1 – Performance des dispositifs de l'ANAH traitant des principaux enjeux de l'habitat privé
 
 <!-- tableau id=p091-t364 pages=91 -->
-3.1 – Performance des dispositifs de l'ANAH traitant des principaux enjeux de l'habitat privé (du point de vue de l'usager)
+(du point de vue de l'usager)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2979,10 +2979,10 @@ En matière d’habitat indigne, le taux d’intervention relatif à l’ensembl
 
 ### 4 – Promouvoir le développement durable dans le logement et, plus généralement, dans la construction
 
-### INDICATEUR
+### INDICATEUR 4.1 – Part des dépenses énergétiques relatives au chauffage dans la consommation énergétique globale des logements
 
 <!-- tableau id=p093-t238 pages=93 -->
-4.1 – Part des dépenses énergétiques relatives au chauffage dans la consommation énergétique globale des logements (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3031,10 +3031,10 @@ Au total, ces dispositifs doivent contribuer à l’objectif de 500 000 rénova
 
 ### 5 – Promouvoir la planification, la connaissance et le développement des territoires
 
-### INDICATEUR
+### INDICATEUR 5.1 – Taux de pénétration de la planification urbaine intercommunale
 
 <!-- tableau id=p094-t342 pages=94 -->
-5.1 – Taux de pénétration de la planification urbaine intercommunale (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3081,10 +3081,10 @@ A noter que suite aux évolutions territoriales, notamment depuis la loi NOTRe q
 <!-- p. 95 -->
 <!-- entete-page: PLR 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Urbanisme territoires et amélioration de l'habitat Programme n° 135 95 -->
 
-### INDICATEUR
+### INDICATEUR 5.2 – Développement des pôles urbains d'intérêt national
 
 <!-- tableau id=p095-t163 pages=95 -->
-5.2 – Développement des pôles urbains d'intérêt national (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5432,10 +5432,10 @@ Explications sur la construction : Écart entre le taux de création de nouvelle
 
 Lecture et pertinence :  L’indicateur est ciblé exclusivement sur deux zonages permettant des exonérations fiscales au titre de l’aménagement du territoire. Les DOM ont été exclus du périmètre car ils sont zonés en totalité pour les AFR. Depuis 2009, l’INSEE fournit ces mêmes statistiques en y incluant tant les reprises et les réactivations d’entreprises, que des nouveaux secteurs économiques comme la construction et le secteur financier.
 
-### INDICATEUR
+### INDICATEUR 1.2 – Efficience des financements attribués aux entreprises bénéficiaires de la prime d'aménagement du territoire
 
 <!-- tableau id=p160-t614 pages=160 -->
-1.2 – Efficience des financements attribués aux entreprises bénéficiaires de la prime d'aménagement du territoire (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5479,10 +5479,10 @@ Les dossiers correspondant aux engagements de PAT sont hétérogènes d’une an
 
 ### 2 – Accompagner les mutations économiques et renforcer la cohésion sociale et territoriale
 
-### INDICATEUR
+### INDICATEUR 2.1 – Réduction du temps d'accès des usagers à une maison de services au public (MSAP) ou à une maison « France Services »
 
 <!-- tableau id=p162-t237 pages=162 -->
-2.1 – Réduction du temps d'accès des usagers à une maison de services au public (MSAP) ou à une maison « France Services » (du point de vue de l'usager)
+(du point de vue de l'usager)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7163,10 +7163,10 @@ La mise en service du boulevard urbain sud Porto Vecchio (5 minutes de gain) a f
 
 ### 3 – Réduire l'exposition des populations de Martinique et de Guadeloupe à la chlordécone
 
-### INDICATEUR
+### INDICATEUR 3.1 – Exposition des populations de Martinique et de Guadeloupe à la chlordécone via les denrées alimentaires consommées ou mises sur le marché
 
 <!-- tableau id=p211-t368 pages=211 -->
-3.1 – Exposition des populations de Martinique et de Guadeloupe à la chlordécone via les denrées alimentaires consommées ou mises sur le marché (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8484,10 +8484,10 @@ L’année 2020 présente une baisse de l’écart toutes catégories confondues
 
 ### 2 – Améliorer l'encadrement éducatif et les chances de réussite scolaire des élèves les plus en difficulté
 
-### INDICATEUR
+### INDICATEUR 2.1 – Évolution des chances de réussite scolaire des élèves scolarisés en collège REP+ dans un quartier prioritaire de la politique de la ville (QPV)
 
 <!-- tableau id=p246-t238 pages=246 -->
-2.1 – Évolution des chances de réussite scolaire des élèves scolarisés en collège REP+ dans un quartier prioritaire de la politique de la ville (QPV) (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8531,10 +8531,10 @@ A la date de rédaction de ce rapport, les données de 2020 relatives à cet ind
 
 ### 3 – Lutter contre les concentrations de pauvreté et favoriser l'accès et le retour à l'emploi des habitants des QPV
 
-### INDICATEUR mission
+### INDICATEUR mission 3.1 – Écart de revenu et d'emploi entre les QPV et celui des agglomérations environnantes
 
 <!-- tableau id=p247-t221 pages=247 -->
-3.1 – Écart de revenu et d'emploi entre les QPV et celui des agglomérations environnantes (du point de vue de l'usager)
+(du point de vue de l'usager)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |

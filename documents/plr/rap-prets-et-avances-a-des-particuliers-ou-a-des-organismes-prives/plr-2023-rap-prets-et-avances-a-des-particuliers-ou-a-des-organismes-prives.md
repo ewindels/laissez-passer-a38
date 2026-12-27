@@ -694,10 +694,10 @@ Sur l’exercice 2023, l’effet de levier s’établit à 1,22, en légère am�
 <!-- p. 27 -->
 <!-- entete-page: PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers 27 -->
 
-##### INDICATEUR
+##### INDICATEUR 1.2 – Pérennité des entreprises soutenues, à n+3, mesurée par le taux de remboursement des prêts pour le développement économique et social accordés en n-3
 
 <!-- tableau id=p027-t177 pages=27 -->
-1.2 – Pérennité des entreprises soutenues, à n+3, mesurée par le taux de remboursement des prêts pour le développement économique et social accordés en n-3 (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | Indicateur de contexte | 2021 Réalisation | 2022 Réalisation | 2023 Cible | 2023 Réalisation | Atteinte de la cible | 2024 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |

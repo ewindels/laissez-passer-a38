@@ -428,10 +428,10 @@ Source des données : les données sont issues des réponses des jeunes França
 
 Explications sur la construction de l’indicateur  : en fin de JDC, il est demandé aux jeunes de réagir à l’affirmation : « La JDC m’a donné une meilleure image de la défense et des armées » : les réponses « d’accord » ou « plutôt d’accord » sont prises en compte au numérateur de l’indicateur. Le dénominateur prend en compte le nombre de réponses enregistrées dans MOPATE pour cette question.
 
-### INDICATEUR 1.2
+### INDICATEUR 1.2 Coût moyen par participant
 
 <!-- tableau id=p018-t651 pages=18 -->
-Coût moyen par participant (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1280,10 +1280,10 @@ Le recrutement de médecins en cours d’année (2 au 01/06/2019, 2 au 01/09/201
 
 ### Régler les prestations de soins médicaux gratuits avec la meilleure efficacité possible
 
-### INDICATEUR 2.1
+### INDICATEUR 2.1 Nombre moyen de dossiers de soins médicaux gratuits traités par agent
 
 <!-- tableau id=p043-t208 pages=43 -->
-Nombre moyen de dossiers de soins médicaux gratuits traités par agent (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1361,10 +1361,10 @@ L’ONAC-VG a mis en place un dispositif exceptionnel et mobilisé tous les nive
 
 ### Fournir les prestations médicales, paramédicales et hôtelières aux pensionnaires de l'Institution nationale des Invalides au meilleur rapport qualité-coût
 
-### INDICATEUR 4.1
+### INDICATEUR 4.1 Coût de la journée d'un pensionnaire de l'INI
 
 <!-- tableau id=p044-t682 pages=44 -->
-Coût de la journée d'un pensionnaire de l'INI (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |

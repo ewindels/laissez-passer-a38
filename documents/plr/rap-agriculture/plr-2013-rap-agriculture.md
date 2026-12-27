@@ -527,9 +527,9 @@ La réalisation 2013 de l’indicateur ne sera disponible qu’à compter de dé
 
 ### INDICATEUR 4.1 : Taux de renouvellement des chefs d’exploitation
 
+<!-- tableau id=p022-t628 pages=22 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p022-t628 pages=22 -->
 indicateur de la mission
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée PAP 2014 | 2013 Réalisation | 2015 Cible PAP 2013 |
@@ -4776,9 +4776,9 @@ Les contrôles réalisés sont ceux effectués chez les utilisateurs de produits
 
 ### INDICATEUR 1.2 : Nombre de doses unités de pesticides (indicateur Ecophyto)
 
+<!-- tableau id=p131-t524 pages=131 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p131-t524 pages=131 -->
 indicateur de la mission
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée PAP 2014 | 2013 Réalisation | 2015 Cible PAP 2013 |
@@ -7089,9 +7089,9 @@ Le développement de l'administration numérique constitue l'un des axes princip
 
 ### INDICATEUR 2.1 : Ratio d’efficience de la gestion des ressources humaines
 
+<!-- tableau id=p191-t224 pages=191 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p191-t224 pages=191 -->
 indicateur transversal
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée PAP 2014 | 2013 Réalisation | 2015 Cible PAP 2013 |
@@ -7110,9 +7110,9 @@ Le ratio global est en amélioration par rapport à 2012 et conforme à la prév
 
 ### INDICATEUR 3.1 : Coût immobilier et d’entretien du poste de travail en administration centrale
 
+<!-- tableau id=p191-t625 pages=191 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p191-t625 pages=191 -->
 indicateur transversal
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée PAP 2014 | 2013 Réalisation | 2015 Cible PAP 2013 |
@@ -7136,9 +7136,9 @@ Mode de calcul : l’indicateur rapporte les dépenses d’exploitation des imme
 
 ### INDICATEUR 3.2 : Dépense moyenne de fonctionnement courant par agent (hors loyers et charges immobilières)
 
+<!-- tableau id=p192-t253 pages=192 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p192-t253 pages=192 -->
 indicateur transversal
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée PAP 2014 | 2013 Réalisation | 2015 Cible PAP 2013 |
@@ -7167,9 +7167,9 @@ Sources des données : les données sont issues du suivi comptable et budgétair
 
 ### INDICATEUR 3.3 : Ratio d’efficience bureautique
 
+<!-- tableau id=p192-t631 pages=192 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p192-t631 pages=192 -->
 indicateur transversal
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée PAP 2014 | 2013 Réalisation | 2015 Cible PAP 2013 |
@@ -7228,9 +7228,9 @@ Mode de calcul de l'indicateur : d'une part, l'indicateur mesure en pourcentage 
 
 ### INDICATEUR 3.5 : Part des bénéficiaires de l’obligation d’emploi prévue par la loi n° 87-517 du 10 juillet 1987
 
+<!-- tableau id=p193-t632 pages=193 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p193-t632 pages=193 -->
 indicateur transversal
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée PAP 2014 | 2013 Réalisation | 2015 Cible PAP 2013 |
@@ -7247,9 +7247,9 @@ Source des données : bureau de l’action sanitaire et sociale – secrétariat
 
 ### INDICATEUR 3.6 : Délais de publication des textes d’application des lois
 
+<!-- tableau id=p194-t157 pages=194 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p194-t157 pages=194 -->
 indicateur transversal
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée PAP 2014 | 2013 Réalisation | 2015 Cible PAP 2013 |

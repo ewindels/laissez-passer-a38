@@ -747,9 +747,9 @@ Nombre d’élèves qui ont de bons acquis (groupe 3) et des acquis très solide
 
 ### INDICATEUR 1.2 : Proportion d’élèves maîtrisant en fin de CM2 les compétences du socle commun (palier 2)
 
+<!-- tableau id=p029-t675 pages=29 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p029-t675 pages=29 -->
 indicateur de la mission
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée PAP 2014 | 2013 Réalisation | 2015 Cible PAP 2013 |
@@ -2545,9 +2545,9 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
 ### INDICATEUR 1.1 : Taux d’accès au baccalauréat
 
+<!-- tableau id=p079-t277 pages=79 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p079-t277 pages=79 -->
 indicateur de la mission
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée PAP 2014 | 2013 Réalisation | 2015 Cible PAP 2013 |
@@ -2574,9 +2574,9 @@ Tous les sous-indicateurs sont calculés selon le même procédé.
 
 ### INDICATEUR 1.2 : Proportion de jeunes âgés de 18 à 24 ans ne possédant ni CAP, ni BEP, ni diplôme plus élevé et qui ne poursuivent ni études, ni formation
 
+<!-- tableau id=p079-t671 pages=79-80 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p079-t671 pages=79-80 -->
 indicateur de la mission
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée PAP 2014 | 2013 Réalisation | 2015 Cible PAP 2013 |
@@ -2606,9 +2606,9 @@ Cet indicateur a été créé au PAP 2012, afin de rendre compte des sorties pr�
 
 ### INDICATEUR 1.3 : Taux d’accès au brevet
 
+<!-- tableau id=p080-t342 pages=80 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p080-t342 pages=80 -->
 indicateur de la mission
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée PAP 2014 | 2013 Réalisation | 2015 Cible PAP 2013 |
@@ -7119,9 +7119,9 @@ Les prochaines valeurs de réalisation pour le palier 1 seront donc renseignées
 
 ### INDICATEUR 1.2 : Proportion d’élèves maîtrisant, en fin de CM2, les compétences du socle commun (palier 2)
 
+<!-- tableau id=p200-t619 pages=200 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p200-t619 pages=200 -->
 indicateur de la mission
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée PAP 2014 | 2013 Réalisation | 2015 Cible PAP 2013 |
@@ -7290,9 +7290,9 @@ Mode de calcul : La France participe à l’opération PISA (Programme internati
 
 ### INDICATEUR 2.3 : Taux d’accès au brevet
 
+<!-- tableau id=p204-t560 pages=204 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p204-t560 pages=204 -->
 indicateur de la mission
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée PAP 2014 | 2013 Réalisation | 2015 Cible PAP 2013 |
@@ -7351,9 +7351,9 @@ Les prévisions du PAP 2014 ont tenu compte de cette évolution et l’indicateu
 
 ### INDICATEUR 2.5 : Proportion des jeunes âgés de 18 à 24 ans ne possédant ni CAP, ni BEP, ni diplôme plus élevé et qui ne poursuivent ni études, ni formation
 
+<!-- tableau id=p205-t594 pages=205 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p205-t594 pages=205 -->
 indicateur de la mission
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée PAP 2014 | 2013 Réalisation | 2015 Cible PAP 2013 |
@@ -7387,9 +7387,9 @@ Cet indicateur a été créé au PAP 2012 afin de rendre compte des sorties pré
 
 ### INDICATEUR 2.6 : Taux d’accès au baccalauréat
 
+<!-- tableau id=p206-t255 pages=206 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p206-t255 pages=206 -->
 indicateur de la mission
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée PAP 2014 | 2013 Réalisation | 2015 Cible PAP 2013 |
@@ -9525,9 +9525,9 @@ Pour les concours de recrutement des personnels enseignants, les coûts par cand
 
 ### INDICATEUR 2.1 : Part des bénéficiaires de l’obligation d’emploi en faveur des personnes handicapées prévue par la loi n°87-517 du 10 juillet 1987
 
+<!-- tableau id=p261-t513 pages=261 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p261-t513 pages=261 -->
 indicateur transversal
 
 | Enseignants › Non enseignants | Unité › % | 2011 Réalisation n.d | 2012 Réalisation n.d | 2013 Prévision PAP 2013 | 2013 Prévision actualisée PAP 2014 n.d | 2013 Réalisation n.d | 2015 Cible PAP 2013 |
@@ -9564,9 +9564,9 @@ Source des données : SG-DGRH (Annuaire EPP) Champ : France métropolitaine + DO
 
 ### INDICATEUR 2.3 : Ratio d’efficience de la gestion des ressources humaines
 
+<!-- tableau id=p262-t502 pages=262 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p262-t502 pages=262 -->
 indicateur transversal
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée PAP 2014 | 2013 Réalisation | 2015 Cible PAP 2013 |
@@ -9658,9 +9658,9 @@ Source des données : SG-SAAM (données financières : source INDIA et CHORUS–
 
 ### INDICATEUR 3.2 : Ratio d’efficience bureautique
 
+<!-- tableau id=p266-t646 pages=266 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p266-t646 pages=266 -->
 indicateur transversal
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée PAP 2014 | 2013 Réalisation | 2015 Cible PAP 2013 |
@@ -9682,9 +9682,9 @@ Champ : France métropolitaine + DOM Mode de calcul : Cet indicateur interminist
 
 ### INDICATEUR 3.3 : Efficience de la gestion immobilière
 
+<!-- tableau id=p267-t262 pages=267 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p267-t262 pages=267 -->
 indicateur transversal
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée PAP 2014 | 2013 Réalisation | 2015 Cible PAP 2013 |
@@ -9749,9 +9749,9 @@ Projets informatiques : Le projet SIRHEN (SI des ressources humaines de l’édu
 
 ### INDICATEUR 3.5 : Efficience de la fonction achat
 
+<!-- tableau id=p269-t157 pages=269 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p269-t157 pages=269 -->
 indicateur transversal
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée PAP 2014 | 2013 Réalisation | 2015 Cible PAP 2013 |
@@ -12487,9 +12487,9 @@ Source des données : base nationale de données des examens (DéciEA en juin et
 
 ### INDICATEUR 1.2 : Taux d’insertion professionnelle
 
+<!-- tableau id=p342-t558 pages=342 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p342-t558 pages=342 -->
 indicateur de la mission
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée PAP 2014 | 2013 Réalisation | 2015 Cible PAP 2013 |

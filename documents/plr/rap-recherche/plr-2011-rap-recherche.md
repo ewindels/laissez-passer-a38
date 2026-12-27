@@ -1393,9 +1393,9 @@ ACTION n° 15 : Pilotage et support du programme
 
 ##### INDICATEUR 1.1 : Pourcentage d’une classe d’âge titulaire d’un diplôme de l’enseignement supérieur
 
+<!-- tableau id=p043-t265 pages=43 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p043-t265 pages=43 -->
 indicateur de la mission
 
 |  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision mi 2011 | 2011 Réalisation | 2013 Cible PAP 2011 |
@@ -1438,9 +1438,9 @@ Historique des valeurs en %
 
 ##### INDICATEUR 1.2 : Insertion professionnelle des jeunes diplômés (L/M/D) trois ans après leur sortie de formation initiale
 
+<!-- tableau id=p044-t169 pages=44 -->
 (du point de vue de l’usager)
 
-<!-- tableau id=p044-t169 pages=44 -->
 indicateur de la mission
 
 |  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision mi 2011 | 2011 Réalisation | 2010 Cible PAP 2011 |
@@ -2644,9 +2644,9 @@ Une amélioration de l’occupation des locaux est attendue dans les prochaines 
 
 ##### INDICATEUR 7.1 : Production scientifique des opérateurs du programme
 
+<!-- tableau id=p065-t339 pages=65 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p065-t339 pages=65 -->
 indicateur de la mission
 
 |  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision mi 2011 | 2011 Réalisation | 2013 Cible PAP 2011 |
@@ -2969,9 +2969,9 @@ Le montant des contrats de recherche poursuit sa progression en valeur absolue (
 
 ##### INDICATEUR 9.1 : Taux de présence des opérateurs du programme dans les projets financés par le PCRD de l’Union Européenne
 
+<!-- tableau id=p072-t329 pages=72 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p072-t329 pages=72 -->
 indicateur de la mission
 
 |  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision mi 2011 | 2011 Réalisation | 2013 Cible PAP 2011 |
@@ -13130,9 +13130,9 @@ ACTION n° 14 : Moyens généraux et d’appui à la recherche
 
 ##### INDICATEUR 1.1 : Production scientifique des opérateurs du programme
 
+<!-- tableau id=p275-t265 pages=275 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p275-t265 pages=275 -->
 indicateur de la mission
 
 |  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision mi 2011 | 2011 Réalisation | 2013 Cible PAP 2011 |
@@ -13317,9 +13317,9 @@ Au cours de l’année 2011, le montant des ressources apportées aux opérateur
 
 ##### INDICATEUR 4.1 : Taux de présence des opérateurs du programme dans les projets financés par le PCRD de l’Union Européenne
 
+<!-- tableau id=p283-t224 pages=283 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p283-t224 pages=283 -->
 indicateur de la mission
 
 |  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision mi 2011 | 2011 Réalisation | 2013 Cible PAP 2011 |
@@ -17381,9 +17381,9 @@ ACTION n° 08 : Moyens généraux et d’appui à la recherche
 
 ##### INDICATEUR 1.1 : Production scientifique des opérateurs du programme
 
+<!-- tableau id=p382-t265 pages=382 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p382-t265 pages=382 -->
 indicateur de la mission
 
 |  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision mi 2011 | 2011 Réalisation | 2013 Cible PAP 2011 |
@@ -17511,9 +17511,9 @@ La part des co-publications des opérateurs réalisées avec des partenaires des
 
 ##### INDICATEUR 5.1 : Taux de présence des opérateurs du programme dans les projets financés par le PCRD de l’Union Européenne
 
+<!-- tableau id=p386-t683 pages=386 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p386-t683 pages=386 -->
 indicateur de la mission
 
 |  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision mi 2011 | 2011 Réalisation | 2013 Cible PAP 2011 |
@@ -19774,9 +19774,9 @@ ACTION n° 07 : Développement des satellites de météorologie
 
 ##### INDICATEUR 1.1 : Production scientifique des opérateurs du programme
 
+<!-- tableau id=p442-t277 pages=442 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p442-t277 pages=442 -->
 indicateur de la mission
 
 |  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision mi 2011 | 2011 Réalisation | 2013 Cible PAP 2011 |
@@ -21566,9 +21566,9 @@ ACTION n° 15 : Charges nucléaires de long terme des installations du CEA
 
 ##### INDICATEUR 1.1 : Production scientifique des instituts de recherche du programme
 
+<!-- tableau id=p492-t277 pages=492 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p492-t277 pages=492 -->
 indicateur de la mission
 
 |  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision mi 2011 | 2011 Réalisation | 2013 Cible PAP 2011 |
@@ -24291,9 +24291,9 @@ L’indicateur est estimé au moment de la rédaction du RAP, de fait les donné
 
 ##### INDICATEUR 5.2 : Taux d’insertion des élèves diplômés des écoles après leur sortie de formation
 
+<!-- tableau id=p567-t186 pages=567 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p567-t186 pages=567 -->
 indicateur de la mission
 
 |  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision mi 2011 | 2011 Réalisation | 2013 Cible PAP 2011 |
@@ -28345,9 +28345,9 @@ ACTION n° 02 : Recherche, développement et transfert de technologie
 
 ##### INDICATEUR 1.1 : Taux d’insertion des diplômés
 
+<!-- tableau id=p678-t277 pages=678 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p678-t277 pages=678 -->
 indicateur de la mission
 
 |  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision mi 2011 | 2011 Réalisation | 2013 Cible PAP 2011 |

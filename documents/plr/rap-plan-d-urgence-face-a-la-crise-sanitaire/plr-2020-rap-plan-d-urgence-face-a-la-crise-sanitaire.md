@@ -380,10 +380,10 @@ Le délai moyen est donc passé de 13 jours à 72h au plus fort de la crise de l
 
 ### 2 – Contribuer à la pérennité de l'emploi dans les secteurs affectés
 
-### INDICATEUR
+### INDICATEUR 2.1 – Nombre d’entreprises bénéficiaires d’une allocation d’activité partielle
 
 <!-- tableau id=p016-t663 pages=16 -->
-2.1 – Nombre d’entreprises bénéficiaires d’une allocation d’activité partielle (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2023 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -399,10 +399,10 @@ La donnée est produite par la DGEFP.
 <!-- p. 17 -->
 <!-- entete-page: PLR 2020 Prise en charge du dispositif exceptionnel de chômage partiel à la suite de OBJECTIFS ET INDICATEURS DE PERFORMANCE la crise sanitaire Programme n° 356 17 -->
 
-### INDICATEUR
+### INDICATEUR 2.2 – Nombre de salariés concernés par l’activité partielle
 
 <!-- tableau id=p017-t169 pages=17 -->
-2.2 – Nombre de salariés concernés par l’activité partielle (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2023 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -417,10 +417,10 @@ La période retenue correspond à celle du confinement (mars-mai).
 
 La donnée est produite par l'ASP.
 
-### INDICATEUR
+### INDICATEUR 2.3 – Nombre d’heures chômées financées par l’activité partielle
 
 <!-- tableau id=p017-t359 pages=17 -->
-2.3 – Nombre d’heures chômées financées par l’activité partielle (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2023 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -855,10 +855,10 @@ Périmètre : l’indicateur porte sur l’ensemble du périmètre du fonds de s
 
 Modalités de calcul : les taux de consommation en AE et en CP est calculé comme suit : consommation au 30 du mois concerné divisé par les crédits ouverts au 30 du mois concerné, multiplié par 100. Les crédits ouverts comprennent les crédits État, mais également l’ensemble des contributions versées par voie de fonds de concours par les collectivités territoriales et les autres contributeurs (fédération française de l’assurance et autres entreprises).
 
-### INDICATEUR
+### INDICATEUR 1.2 – Délai entre l’ouverture des crédits en loi de finances et l’adoption des textes réglementaires
 
 <!-- tableau id=p032-t516 pages=32 -->
-1.2 – Délai entre l’ouverture des crédits en loi de finances et l’adoption des textes réglementaires (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2021 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -873,10 +873,10 @@ Périmètre : l’indicateur mesure le délai entre la date de publication de la
 
 Modalités de calcul : Nombre de jours séparant les deux dates mentionnées supra.
 
-### INDICATEUR
+### INDICATEUR 1.3 – Délai entre l’adoption des textes réglementaires et le premier versement effectué à une entreprise
 
 <!-- tableau id=p032-t727 pages=32 -->
-1.3 – Délai entre l’adoption des textes réglementaires et le premier versement effectué à une entreprise (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2021 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -912,10 +912,10 @@ Le premier texte réglementaire publié pour la mise en œuvre du fonds de solid
 
 ### 2 – Contribuer à la pérennité des entreprises les plus affectées par la crise sanitaire
 
-### INDICATEUR
+### INDICATEUR 2.1 – Nombre d’entreprises bénéficiaires d’une aide du fonds de solidarité
 
 <!-- tableau id=p033-t632 pages=33 -->
-2.1 – Nombre d’entreprises bénéficiaires d’une aide du fonds de solidarité (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2021 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -933,10 +933,10 @@ Modalités de calcul : Nombre d’entreprises ayant bénéficié d’une ou plus
 <!-- p. 34 -->
 <!-- entete-page: 34 Fonds de solidarité pour les entreprises à la suite de la crise sanitaire Programme n° 357 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2020 -->
 
-### INDICATEUR
+### INDICATEUR 2.2 – Nombre d’entreprises ayant bénéficié à tort d’une aide du fonds de solidarité
 
 <!-- tableau id=p034-t169 pages=34 -->
-2.2 – Nombre d’entreprises ayant bénéficié à tort d’une aide du fonds de solidarité (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2021 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -959,10 +959,10 @@ Au 31 décembre 2020, 501 titres de perception ont été émis pour un montant 1
 
 Plus de 30 000 demandes d'émission de titres de perception sont recensées au 31 janvier 2021, représentant environ 40 M€.
 
-### INDICATEUR
+### INDICATEUR 2.3 – Durée du soutien apporté par le fonds de solidarité
 
 <!-- tableau id=p034-t454 pages=34 -->
-2.3 – Durée du soutien apporté par le fonds de solidarité (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2021 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1433,10 +1433,10 @@ Précision concernant la construction du sous-indicateur n°2 :
 
 Ratio de Plus-values de cession = (prix de revente ou cession des titres – investissement initial) / investissement initial.
 
-### INDICATEUR
+### INDICATEUR 1.2 – Durée en mois entre la date effective de l'opération financière de prise de participation et l'opération de cession des titres acquis.
 
 <!-- tableau id=p049-t690 pages=49 -->
-1.2 – Durée en mois entre la date effective de l'opération financière de prise de participation et l'opération de cession des titres acquis. (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2023 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1481,10 +1481,10 @@ Concernant ces deux dernières opérations, les obligations ou titres ainsi acqu
 
 ### 2 – Contribuer au redressement économique et financier des entreprises stratégiques les plus affectées par la crise sanitaire
 
-### INDICATEUR
+### INDICATEUR 2.1 – Nombre d'entreprises bénéficiaires d'une opération de renforcement exceptionnel des participations financières de l'État.
 
 <!-- tableau id=p051-t238 pages=51 -->
-2.1 – Nombre d'entreprises bénéficiaires d'une opération de renforcement exceptionnel des participations financières de l'État. (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2023 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1505,11 +1505,11 @@ Au-delà de l’indicateur lui-même, pourront être précisés :
 
 - les engagements éventuels pris par l’entreprise bénéficiaire.
 
-### INDICATEUR
-
-2.2 – Maitrise de l'endettement des entreprises bénéficiaires d'une opération de renforcement exceptionnel des participations financières de l'État mesurée par le poids de la dette (dette nette/capitaux propres) (du point de vue du contribuable)
+### INDICATEUR 2.2 – Maitrise de l'endettement des entreprises bénéficiaires d'une opération de renforcement exceptionnel des participations financières de l'État mesurée par le poids de la dette (dette nette/capitaux propres)
 
 <!-- tableau id=p051-t503 pages=51 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2023 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Poids de la dette (dette nette/capitaux propres) avant l'opération d'intervention de l'État | ratio |  |  |  | Sans objet | Sans objet |  |
@@ -1978,10 +1978,10 @@ La majorité des employeurs éligibles le sont au titre des périodes d’emploi
 
 ### 2 – Contribuer à la pérennité de l'activité et de l'emploi dans les secteurs affectés
 
-### INDICATEUR
+### INDICATEUR 2.1 – Nombre d'établissements et de travailleurs indépendants ayant bénéficié de l'exonération de cotisations et contributions sociales
 
 <!-- tableau id=p066-t312 pages=66 -->
-2.1 – Nombre d'établissements et de travailleurs indépendants ayant bénéficié de l'exonération de cotisations et contributions sociales (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2021 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2017,10 +2017,10 @@ En l’absence de données sur l’ensemble de l’année 2020, l’indicateur n
 <!-- p. 67 -->
 <!-- entete-page: PLR 2020 Compensation à la sécurité sociale des allègements de prélèvements pour les entreprises les plus touchées par la crise sanitaire OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 360 67 -->
 
-### INDICATEUR
+### INDICATEUR 2.3 – Nombre d'établissements ayant bénéficié de l'aide au paiement de cotisations et contributions sociales
 
 <!-- tableau id=p067-t175 pages=67 -->
-2.3 – Nombre d'établissements ayant bénéficié de l'aide au paiement de cotisations et contributions sociales (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2021 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2033,10 +2033,10 @@ Source des données  : Agence centrale des organismes de sécurité sociale (Ac
 
 Mode de calcul :  Les données issues des remontées de l’Acoss correspondent au nombre d’établissements ayant déclaré en DSN l’exonération et/ou l’aide au paiement et non au nombre d’entreprises éligibles. La réduction pour les travailleurs indépendants étant appliquée en 2021 suite à la déclaration des revenus 2020 permettant de calculer leurs cotisations et contributions définitives dues pour l’année 2020, les données pour les travailleurs indépendants ne seront connues qu’en cours d’année 2021
 
-### INDICATEUR
+### INDICATEUR 2.4 – Niveau moyen de l'aide au paiement de cotisations et contributions sociales
 
 <!-- tableau id=p067-t393 pages=67 -->
-2.4 – Niveau moyen de l'aide au paiement de cotisations et contributions sociales (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2021 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |

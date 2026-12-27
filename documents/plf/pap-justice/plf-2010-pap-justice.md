@@ -722,9 +722,9 @@ La maîtrise des délais de jugement constitue la préoccupation majeure des jur
 
 #### INDICATEUR 1.1 : Délai moyen de traitement des procédures, par type de juridiction
 
+<!-- tableau id=p031-t352 pages=31 -->
 (du point de vue de l’usager)
 
-<!-- tableau id=p031-t352 pages=31 -->
 indicateur de la mission
 
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision actualisée | 2010 Prévision | 2011 Cible |
@@ -936,9 +936,9 @@ Pour assurer une meilleure lisibilité de la politique publique menée par les s
 
 #### INDICATEUR 3.1 : Taux de réponse pénale (TGI)
 
+<!-- tableau id=p036-t546 pages=36 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p036-t546 pages=36 -->
 indicateur de la mission
 
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision actualisée | 2010 Prévision | 2011 Cible |
@@ -2852,9 +2852,9 @@ Le développement des aménagements de peine est une des actions majeures menée
 
 #### INDICATEUR 3.1 : Pourcentage de personnes placées sous écrou et condamnées bénéficiant d’un aménagement de peine
 
+<!-- tableau id=p094-t573 pages=94 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p094-t573 pages=94 -->
 indicateur de la mission
 
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision actualisée | 2010 Prévision | 2011 Cible |
@@ -4477,9 +4477,9 @@ La PJJ a pour objectif que chaque jeune qui lui est confié soit accompagné sur
 
 #### INDICATEUR 1.4 : Part des jeunes pris en charge au pénal qui n’ont ni récidivé ou réitéré, ni fait l’objet de nouvelles poursuites dans l’année qui suit la clôture de la mesure
 
+<!-- tableau id=p149-t169 pages=149 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p149-t169 pages=149 -->
 indicateur de la mission
 
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision actualisée | 2010 Prévision | 2011 Cible |

@@ -692,10 +692,10 @@ Par ailleurs, dans le courant de 2022, une liaison automatique entre les applica
 
 ### 2 – Mettre les avances de TICPE et de frais de gestion à disposition des départements et des régions à une date certaine
 
-### INDICATEUR
+### INDICATEUR 2.1 – Taux de versement des avances de TICPE (taxe intérieure de consommation des produits énergétiques) et de frais de gestion aux départements et aux régions
 
 <!-- tableau id=p030-t252 pages=30 -->
-2.1 – Taux de versement des avances de TICPE (taxe intérieure de consommation des produits énergétiques) et de frais de gestion aux départements et aux régions (du point de vue de l'usager)
+(du point de vue de l'usager)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1112,10 +1112,10 @@ La faible prévision 2021 s'explique par le fait qu'en raison de la baisse très
 
 Ce dispositif ayant fait l'objet d'un versement en 2020 et d'un ajustement en 2021, aucune dépense n'est prévue pour 2022 et au-delà.
 
-### INDICATEUR
+### INDICATEUR 1.2 – Taux de remboursement des crédits par les collectivités bénéficiaires au 31/12/2021 et au 31/12/2022
 
 <!-- tableau id=p043-t597 pages=43 -->
-1.2 – Taux de remboursement des crédits par les collectivités bénéficiaires au 31/12/2021 et au 31/12/2022 (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |

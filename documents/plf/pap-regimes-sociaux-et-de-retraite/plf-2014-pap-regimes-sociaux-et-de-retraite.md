@@ -351,9 +351,9 @@ Depuis sa création, le ratio des dépenses de gestion pour 1 € de prestations
 
 ### INDICATEUR 2.2 : Coût unitaire d’une primo liquidation de pensions retraite
 
+<!-- tableau id=p018-t157 pages=18 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p018-t157 pages=18 -->
 indicateur de la mission
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée | 2014 Prévision | 2015 Cible |
@@ -427,9 +427,9 @@ L’augmentation des coûts de gestion à partir de 2013 correspond aux investis
 
 ### INDICATEUR 3.2 : Coût unitaire d’une primo liquidation de pensions retraite
 
+<!-- tableau id=p019-t417 pages=19 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p019-t417 pages=19 -->
 indicateur de la mission
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée | 2014 Prévision | 2015 Cible |
@@ -1083,9 +1083,9 @@ L’efficacité du recouvrement (hors départements d’outre-mer) est mesurée 
 
 ### INDICATEUR 1.1 : Coût unitaire d’une primo liquidation de pension retraite
 
+<!-- tableau id=p038-t660 pages=38 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p038-t660 pages=38 -->
 indicateur de la mission
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée | 2014 Prévision | 2015 Cible |
@@ -1704,9 +1704,9 @@ La nature « fermée » du régime des mines et de la SEITA conduit à une dimin
 
 ### INDICATEUR 1.1 : Coût unitaire d’une primo liquidation de pensions (tous droits)
 
+<!-- tableau id=p057-t381 pages=57 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p057-t381 pages=57 -->
 indicateur de la mission
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée | 2014 Prévision | 2015 Cible |

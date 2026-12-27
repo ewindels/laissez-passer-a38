@@ -3848,9 +3848,9 @@ SSA : le résultat est légèrement inférieur à la prévision initiale du PAP 
 
 ### INDICATEUR 5.1 : Capacité des armées à intervenir dans une situation mettant en jeu la sécurité de la France
 
+<!-- tableau id=p106-t351 pages=106 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p106-t351 pages=106 -->
 indicateur de la mission
 
 | Armée de terre › Marine › Armée de l’air | Unité › % | 2011 Réalisation › 98,5/100/82,6 › 67/100/33/50 › 81/53/69/80 | 2012 Réalisation › 98/100/80 › 59/63/30/48 › 61/50/58/53 | 2013 Prévision PAP 2013 › 98,5/100/80 › 25/65/50/50 › 60/45/65/65 | 2013 Prévision actualisée PAP 2014 › 98/100/80 › 47/90/39/49 › 60/45/65/65 | 2013 Réalisation › 98/100/80 › 42/78/17/48 › 70/68/64/83 | 2015 Cible PAP 2013 › 100/100/100 › 100/100/100/ 100 |
@@ -9265,9 +9265,9 @@ La direction des affaires financières pilote notamment le projet ARAMIS destin�
 
 ### INDICATEUR 1.1 : Taux d’évolution des opérations d’infrastructure programmées
 
+<!-- tableau id=p220-t277 pages=220 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p220-t277 pages=220 -->
 indicateur de la mission
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée PAP 2014 | 2013 Réalisation | 2015 Cible PAP 2013 |
@@ -9434,9 +9434,9 @@ Sources des données : le nombre de reclassés ainsi que les coûts de la reconv
 
 ### INDICATEUR 5.3 : Part des bénéficiaires de l’obligation d’emploi prévue par la loi n°87-517 du 10 juillet 1987
 
+<!-- tableau id=p225-t169 pages=225 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p225-t169 pages=225 -->
 indicateur transversal
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée PAP 2014 | 2013 Réalisation | 2015 Cible PAP 2013 |
@@ -9521,9 +9521,9 @@ PMEA en raison d’une spécificité : les effectifs militaires continuent à ê
 
 ### INDICATEUR 7.2 : Efficience immobilière
 
+<!-- tableau id=p228-t189 pages=228 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p228-t189 pages=228 -->
 indicateur transversal
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée PAP 2014 | 2013 Réalisation | 2015 Cible PAP 2013 |
@@ -9539,9 +9539,9 @@ Indicateur PLF 2013 conservé au PLF 2014 Périmètre : le périmètre de l'indi
 
 ### INDICATEUR 7.3 : Efficience de la fonction achat
 
+<!-- tableau id=p228-t543 pages=228 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p228-t543 pages=228 -->
 indicateur transversal
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée PAP 2014 | 2013 Réalisation | 2015 Cible PAP 2013 |
@@ -15174,9 +15174,9 @@ En gestion, l’exécution de l’année 2013, réalisée en étroite liaison av
 
 ### INDICATEUR 1.1 : Taux de réalisation des équipements
 
+<!-- tableau id=p359-t277 pages=359 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p359-t277 pages=359 -->
 indicateur de la mission
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée PAP 2014 | 2013 Réalisation | 2015 Cible PAP 2013 |
@@ -15392,9 +15392,9 @@ Indicateur PLF 2013 conservé au PLF 2014 Sous-indicateur 2.1.1 : Montants des i
 
 ### INDICATEUR 2.2 : Evolution annuelle moyenne des devis à terminaison des opérations d’armement principales
 
+<!-- tableau id=p365-t169 pages=365 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p365-t169 pages=365 -->
 indicateur de la mission
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée PAP 2014 | 2013 Réalisation | 2015 Cible PAP 2013 |

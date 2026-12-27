@@ -289,11 +289,11 @@ Cet objectif qui doit concilier les intérêts des entreprises et des particulie
 
 La réalisation de cet objectif s’appuie sur la bonne orientation des demandes, dès réception, grâce à un dispositif d’analyse-risque, sur le traitement efficace des demandes et sur la généralisation des restitutions par virement.
 
-### INDICATEUR
-
-Part des demandes de remboursement de crédit de TVA et des restitutions de trop versé d'IS, ayant reçu une suite favorable ou partiellement favorable, traitées dans un délai égal ou inférieur à 30 jours (du point de vue de l'usager)
+### INDICATEUR Part des demandes de remboursement de crédit de TVA et des restitutions de trop versé d'IS, ayant reçu une suite favorable ou partiellement favorable, traitées dans un délai égal ou inférieur à 30 jours
 
 <!-- tableau id=p014-t533 pages=14 -->
+(du point de vue de l'usager)
+
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | TVA+IS | % | 89,93 | 88,34 | 80 | 80 | 80 | 80 |
@@ -332,11 +332,11 @@ En tout état de cause, un objectif de 100% de l'indicateur ne traduirait pas n�
 
 Dans ce contexte, la cible de l’indicateur des exercices 2019 à 2020 demeure raisonnablement fixée à 80%.
 
-### INDICATEUR
-
-Ancienneté des demandes de remboursement de crédit de TVA non imputable qui ont fait l'objet d'un remboursement (partiel ou total) dans un délai strictement supérieur à 30 jours (du point de vue du contribuable)
+### INDICATEUR Ancienneté des demandes de remboursement de crédit de TVA non imputable qui ont fait l'objet d'un remboursement (partiel ou total) dans un délai strictement supérieur à 30 jours
 
 <!-- tableau id=p015-t655 pages=15 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Ancienneté des demandes de remboursement de crédit de TVA | jours | 62 | 61,3 | 60 | 60 | 60 | 60 |
@@ -363,11 +363,11 @@ L’action concertée des services de contrôle et de gestion a permis le mainti
 
 Dans ce contexte, la cible de l’indicateur des exercices 2019 à 2020 demeure raisonnablement fixée à 60%.
 
-### INDICATEUR
-
-Taux net de réclamations contentieuses en matière d'IR et de contribution à l'audiovisuel public des particuliers traitées dans un délai de 30 jours par les services locaux (du point de vue de l'usager)
+### INDICATEUR Taux net de réclamations contentieuses en matière d'IR et de contribution à l'audiovisuel public des particuliers traitées dans un délai de 30 jours par les services locaux
 
 <!-- tableau id=p016-t422 pages=16 -->
+(du point de vue de l'usager)
+
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux net de réclamations contentieuses en matière d'IR et de contribution à l'audiovisuel public des particuliers traitées dans un délai de 30 jours par les services locaux | % | 97,25 | 96,3 | 94,6 | 94,6 | 94,6 | 94,6 |
@@ -1241,10 +1241,10 @@ Cet objectif s’inscrit de manière corrélative à l’ensemble des travaux d�
 
 La réalisation de cet objectif s’appuie sur le traitement efficace des déclarations, demandes ou réclamations et sur un développement des modalités de restitution par virement.
 
-### INDICATEUR
+### INDICATEUR Taux net de réclamations contentieuses relatives à la taxe d'habitation traitées dans le délai de 30 jours par les services locaux
 
 <!-- tableau id=p043-t417 pages=43 -->
-Taux net de réclamations contentieuses relatives à la taxe d'habitation traitées dans le délai de 30 jours par les services locaux (du point de vue de l'usager)
+(du point de vue de l'usager)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |

@@ -318,11 +318,11 @@ Exprimé en taux, cet indicateur mesure le pourcentage d’entreprises ayant obt
 
 Sources des données : Les résultats de l’indicateur sont collectés à partir des applications informatiques de la DGFiP.
 
-### INDICATEUR
-
-1.2 – Ancienneté des demandes de remboursement de crédit de TVA non imputable qui ont fait l'objet d'un remboursement (partiel ou total) dans un délai strictement supérieur à 30 jours (du point de vue du contribuable)
+### INDICATEUR 1.2 – Ancienneté des demandes de remboursement de crédit de TVA non imputable qui ont fait l'objet d'un remboursement (partiel ou total) dans un délai strictement supérieur à 30 jours
 
 <!-- tableau id=p015-t532 pages=15 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Ancienneté des demandes de remboursement de crédit de TVA | jours | 61,3 | 63,9 | 60 | 60 | 65,6 | 60 |
@@ -337,11 +337,11 @@ Sources des données : Les résultats de l’indicateur sont collectés à parti
 <!-- p. 16 -->
 <!-- entete-page: 16 Remboursements et dégrèvements d'impôts d'État (crédits évaluatifs) Programme n° 200 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2020 -->
 
-### INDICATEUR
-
-1.3 – Taux net de réclamations contentieuses en matière d'IR et de contribution à l'audiovisuel public des particuliers traitées dans un délai de 30 jours par les services locaux (du point de vue de l'usager)
+### INDICATEUR 1.3 – Taux net de réclamations contentieuses en matière d'IR et de contribution à l'audiovisuel public des particuliers traitées dans un délai de 30 jours par les services locaux
 
 <!-- tableau id=p016-t170 pages=16 -->
+(du point de vue de l'usager)
+
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux net de réclamations contentieuses en matière d'IR et de contribution à l'audiovisuel public des particuliers traitées dans un délai de 30 jours par les services locaux | % | 96,3 | 95,6 | 94,6 | 94,6 | 94,4 | 94,6 |

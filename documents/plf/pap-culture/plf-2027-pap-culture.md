@@ -8374,9 +8374,9 @@ L’atteinte de l’objectif est actuellement mesurée par trois indicateurs :
 
 #### 1.1 – Taux de féminisation dans les nominations sur les emplois dits supérieurs
 
+<!-- tableau id=p259-t459 pages=259 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p259-t459 pages=259 -->
 * "Efficience de la gestion des ressources humaines"
 
 |  | Unité | 2024 | 2025 | 2026 (Cible PAP 2026) | 2027 (Cible) | 2028 (Cible) | 2029 (Cible) |
@@ -8407,9 +8407,9 @@ La loi du 19 juillet 2023 visant à renforcer l’accès des femmes aux responsa
 
 #### 1.2 – Taux de dématérialisation des démarches de subvention et taux de satisfaction usager sur les démarches en ligne
 
+<!-- tableau id=p260-t204 pages=260 -->
 (du point de vue de l'usager)
 
-<!-- tableau id=p260-t204 pages=260 -->
 * "Ratio d'efficience bureautique"
 
 |  | Unité | 2024 | 2025 | 2026 (Cible PAP 2026) | 2027 (Cible) | 2028 (Cible) | 2029 (Cible) |
@@ -8436,9 +8436,9 @@ Le ministère souhaite poursuivre l’effort de dématérialisation de ses déma
 
 #### 1.3 – Index égalité professionnelle
 
+<!-- tableau id=p260-t583 pages=260 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p260-t583 pages=260 -->
 * "Efficience de la gestion des ressources humaines"
 
 |  | Unité | 2024 | 2025 | 2026 (Cible PAP 2026) | 2027 (Cible) | 2028 (Cible) | 2029 (Cible) |

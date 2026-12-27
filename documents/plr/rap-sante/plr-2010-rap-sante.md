@@ -901,9 +901,9 @@ La participation des usagers s’exerce à différents niveaux (national, régio
 
 #### INDICATEUR 2.1 : Proportion de découvertes de séropositivité diagnostiquées à un stade de SIDA
 
+<!-- tableau id=p037-t496 pages=37 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p037-t496 pages=37 -->
 indicateur de la mission
 
 |  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision mi 2010 | 2010 Réalisation | 2011 Cible PAP 2010 |
@@ -925,9 +925,9 @@ Source des données : Institut de veille sanitaire (InVS).
 
 #### INDICATEUR 2.2 : Taux de participation au dépistage organisé du cancer du sein dans la population cible
 
+<!-- tableau id=p038-t157 pages=38 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p038-t157 pages=38 -->
 indicateur de la mission
 
 |  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision mi 2010 | 2010 Réalisation | 2011 Cible PAP 2010 |
@@ -944,9 +944,9 @@ Source des données : Institut de veille sanitaire (InVS)
 
 #### INDICATEUR 2.3 : Consommation annuelle d’alcool par habitant de plus de 15 ans
 
+<!-- tableau id=p038-t500 pages=38 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p038-t500 pages=38 -->
 indicateur de la mission
 
 |  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision mi 2010 | 2010 Réalisation | 2011 Cible PAP 2010 |
@@ -965,9 +965,9 @@ Les volumes d’alcool sont calculés à partir des recettes fiscales sur les bo
 
 #### INDICATEUR 2.4 : Prévalence du tabagisme quotidien chez les jeunes
 
+<!-- tableau id=p039-t157 pages=39 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p039-t157 pages=39 -->
 indicateur de la mission
 
 |  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision mi 2010 | 2010 Réalisation | 2011 Cible PAP 2010 |

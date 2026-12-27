@@ -414,10 +414,10 @@ Il est à noter que la programmation pluriannuelle de l’énergie pour la métr
 
 ### Contribuer à l'injection annuelle de 8 TWh de bio-méthane à l'horizon 2023
 
-### INDICATEUR
+### INDICATEUR Volume de bio-méthane injecté
 
 <!-- tableau id=p021-t222 pages=21 -->
-Volume de bio-méthane injecté (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |

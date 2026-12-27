@@ -577,10 +577,10 @@ Enfin, le ministère s’engage à améliorer la qualité de la maîtrise d’ou
 
 L’indicateur 1.3 mesure la qualité de la maîtrise d’ouvrage déléguée à l’OPPIC sous convention de mandat.
 
-### INDICATEUR
+### INDICATEUR Part des crédits de conservation préventive par rapport aux crédits de restauration des monuments historiques
 
 <!-- tableau id=p024-t198 pages=24 -->
-Part des crédits de conservation préventive par rapport aux crédits de restauration des monuments historiques (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -603,11 +603,11 @@ N2 = Somme des CP exécutés sur les titres 5 et 6 (investissement) pour la rest
 
 Conformément aux recommandations du rapport de la mission d’audit de modernisation sur « la modernisation et la rationalisation de la maîtrise d’ouvrage et de la maîtrise d’œuvre sur les monuments historiques  » (avril 2006), le ministère s’engage à continuer à maintenir a minima à 15 % la part des crédits des monuments historiques allouée à la conservation en amont par rapport aux crédits alloués à la restauration. Le maintien de cet objectif dans le temps est la garantie d’une utilisation optimale des crédits ouverts en loi de finances. Les prévisions et la cible ont donc été fixées en conséquence.
 
-### INDICATEUR
-
-Archéologie préventive : Proportion des dossiers d'aménagement reçus faisant l'objet d'un arrêté de prescription de diagnostic et/ou d'un arrêté de prescription de fouilles préventives (du point de vue du citoyen)
+### INDICATEUR Archéologie préventive : Proportion des dossiers d'aménagement reçus faisant l'objet d'un arrêté de prescription de diagnostic et/ou d'un arrêté de prescription de fouilles préventives
 
 <!-- tableau id=p024-t591 pages=24 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Archéologie préventive : Proportion des dossiers d'aménagement reçus faisant l'objet d'un arrêté de prescription de diagnostic | % | 8,6 | 9,54 | entre 6 et 8 | entre 6 et 8 | entre 6 et 8 | entre 6 et 8 |
@@ -639,10 +639,10 @@ N2 = nombre de dossiers d’aménagement reçus dans les DRAC pour instruction a
 
 Le ministère s’engage à maintenir un taux de prescription de diagnostics (entre 6 et 8%) et un taux de prescription de fouilles préventives (entre 1,5 et 2%) adéquats pour prévenir le risque de découvertes fortuites des aménageurs et des retards de livraison qui s’ensuivraient, une préservation du patrimoine archéologique et, le cas échéant, une meilleure connaissance de ce dernier, tout en veillant à limiter les prescriptions inutiles. Les prévisions et cibles définies pour ces deux sous-indicateurs correspondent à une norme historique souhaitée qu’il convient de maintenir.
 
-### INDICATEUR
+### INDICATEUR Qualité de la maîtrise d'ouvrage Etat
 
 <!-- tableau id=p025-t316 pages=25 -->
-Qualité de la maîtrise d'ouvrage Etat (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -693,10 +693,10 @@ Tout en veillant à maintenir une fréquentation élevée de ses institutions, l
 <!-- p. 27 -->
 <!-- entete-page: PLF 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 175 Patrimoines 27 -->
 
-### INDICATEUR mission
+### INDICATEUR mission Fréquentation des institutions patrimoniales et architecturales
 
 <!-- tableau id=p027-t177 pages=27 -->
-Fréquentation des institutions patrimoniales et architecturales (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -744,10 +744,10 @@ Le ministère entend consolider le niveau de fréquentation de ses institutions 
 
 2018, et, d’autre part, à maintenir à plus de 10% la fréquentation des 18-25  ans, résidents de l’Union européenne, dans les collections permanentes des institutions patrimoniales et architecturales grâce aux mesures de gratuité en faveur de ce public et grâce aux actions de communication et de programmation ciblées des établissements à destination des jeunes publics, dans le cadre de la politique globale du ministère en faveur de l’éducation artistique et culturelle.
 
-### INDICATEUR
+### INDICATEUR Accessibilité des collections au public
 
 <!-- tableau id=p028-t239 pages=28 -->
-Accessibilité des collections au public (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -796,10 +796,10 @@ Parallèlement à l’accessibilité physique des collections, le ministère vei
 <!-- p. 29 -->
 <!-- entete-page: PLF 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 175 Patrimoines 29 -->
 
-### INDICATEUR
+### INDICATEUR Taux de satisfaction du public des institutions et des sites patrimoniaux
 
 <!-- tableau id=p029-t158 pages=29 -->
-Taux de satisfaction du public des institutions et des sites patrimoniaux (du point de vue de l'usager)
+(du point de vue de l'usager)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -841,10 +841,10 @@ L’enjeu de l’augmentation de l’effet de levier de la participation financi
 
 Le ministère s’engage également à encourager le développement du taux de ressources propres dans le financement de ses institutions patrimoniales et architecturales (droits d’entrée, mécénat, recettes domaniales, valorisation de la marque, etc.). Les leviers d’action pour y parvenir sont la politique tarifaire dans le respect de l’objectif essentiel de démocratisation de l’accès à la culture, une promotion active des actions culturelles entreprises, la recherche de mécénat, le développement de la fréquentation (voir ci-dessus) et des activités connexes (concessions, location d’espaces, éditions, diffusions, travail approfondi sur la protection des marques et définition d’éléments de négociation pour le droit et la tarification d’utilisation de celles-ci, etc.)
 
-### INDICATEUR
+### INDICATEUR Effet de levier de la participation financière de l'Etat dans les travaux de restauration des monuments historiques qui ne lui appartiennent pas
 
 <!-- tableau id=p030-t310 pages=30 -->
-Effet de levier de la participation financière de l'Etat dans les travaux de restauration des monuments historiques qui ne lui appartiennent pas (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -869,10 +869,10 @@ N2 = montant total des participations financières apportées par le ministère 
 
 L’objectif visé consiste à ce que les partenaires engagent plus de 2 euros pour chaque euro versé par l’État. Les services déconcentrés du ministère devront poursuivre en 2019 la stratégie d’intervention régionale engagée en 2016 avec les collectivités territoriales. Elle se décline en un schéma pluriannuel d’intervention, visant en particulier à pérenniser l’efficacité des synergies constatées entre l’action de l’État et celle de ses partenaires territoriaux.
 
-### INDICATEUR
+### INDICATEUR Taux de ressources propres des institutions patrimoniales et architecturales
 
 <!-- tableau id=p030-t638 pages=30 -->
-Taux de ressources propres des institutions patrimoniales et architecturales (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3798,10 +3798,10 @@ En PLF 2020, la rationalisation et l’amélioration de la maquette du volet per
 
 Le ministère de la Culture favorise la création et la production d’œuvres et de spectacles, avec pour objectif d’en garantir la diversité et le renouvellement, par le biais des aides directes aux artistes, compagnies et ensembles. L’indicateur retenu mesure le renouvellement de l’offre de création dans le champ du spectacle vivant.
 
-### INDICATEUR
+### INDICATEUR Place de la création dans la programmation des structures de production subventionnées
 
 <!-- tableau id=p114-t430 pages=114 -->
-Place de la création dans la programmation des structures de production subventionnées (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3839,10 +3839,10 @@ La prévision 2020 est fixée à plus de 42% de créations dans la programmation
 
 Les indicateurs présentés mesurent l’équilibre financier des principaux opérateurs du programme et la part de la rémunération des artistes dans les budgets des institutions subventionnées.
 
-### INDICATEUR
+### INDICATEUR Équilibre financier des opérateurs
 
 <!-- tableau id=p115-t274 pages=115 -->
-Équilibre financier des opérateurs (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3887,10 +3887,10 @@ Par ailleurs, les structures sont encouragées à développer la part de l’aut
 
 La prévision supérieure à 42% fixée au PAP 2019 est légèrement révisée à la hausse au regard du résultat observé en 2018 (plus de 43%). L’indicateur est porté à +50% par l’Opéra national de Paris et des leviers ont été identifiés pour atteindre la prévision 2020 : effort supplémentaire en matière de mécénat et révision de la politique tarifaire, sous réserve à ce stade des orientations qui pourront être prises par la nouvelle direction de l’établissement.
 
-### INDICATEUR
+### INDICATEUR Promotion de l'emploi artistique
 
 <!-- tableau id=p116-t279 pages=116 -->
-Promotion de l'emploi artistique (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3937,10 +3937,10 @@ La prévision 2020 est revue à la baisse par rapport à celle initialement fix�
 
 Le ministère de la Culture entend développer la fréquentation des lieux culturels subventionnés et notamment celle de la jeunesse. Les indicateurs retenus mesurent le niveau de fréquentation de ces institutions et la proportion du public scolaire et jeune au sein du public total.
 
-### INDICATEUR
+### INDICATEUR Fréquentation des lieux subventionnés
 
 <!-- tableau id=p117-t384 pages=117 -->
-Fréquentation des lieux subventionnés (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4015,10 +4015,10 @@ La France est aujourd’hui bien équipée en lieux de diffusion. En partenariat
 <!-- p. 119 -->
 <!-- entete-page: PLF 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 131 Création 119 -->
 
-### INDICATEUR
+### INDICATEUR Effort de diffusion territoriale
 
 <!-- tableau id=p119-t203 pages=119 -->
-Effort de diffusion territoriale (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4058,10 +4058,10 @@ Le premier sous-indicateur vise à garantir qu’un tiers de l’activité des s
 
 Le second sous-indicateur mesure et évalue la capacité des FRAC à remplir deux de leurs missions principales, à savoir : donner à voir l'art contemporain et en faire la pédagogie sur l'ensemble du territoire national et à l'étranger. Cet équilibre respecte à la fois le souci de circulation des œuvres et le nécessaire maintien d’un travail local, notamment au regard des collectivités territoriales lorsqu’elles cofinancent ces établissements. La prévision actualisée et la prévision 2020 sont portées au niveau de la cible, supérieure à 80%. L’enjeu est ici de maintenir les manifestations hors les murs à ce niveau, sachant que le développement de galeries d’exposition au sein des nouveaux locaux des FRAC pourrait réduire la proportion des manifestations hors les murs.
 
-### INDICATEUR
+### INDICATEUR Intensité de représentation et de diffusion des spectacles
 
 <!-- tableau id=p119-t757 pages=119 -->
-Intensité de représentation et de diffusion des spectacles (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6429,10 +6429,10 @@ L’insertion professionnelle des diplômés continue de bénéficier des effort
 
 Selon l’enquête 2018 sur l’insertion des diplômés 2015 de l’ESC, l'insertion professionnelle est en régression par rapport à 2017 ; soit 80 % de diplômés 2015 insérés dans un emploi en rapport avec la formation reçue contre 82,34 % d’insertion pour les diplômés 2014. Le taux d'activité professionnelle (dans le champ et hors du champ du diplôme) diminue également passant de 87,66 % à 84,36 %.
 
-### INDICATEUR mission
+### INDICATEUR mission Taux d'insertion professionnelle des diplômés de l'enseignement supérieur Culture
 
 <!-- tableau id=p186-t579 pages=186 -->
-Taux d'insertion professionnelle des diplômés de l'enseignement supérieur Culture (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6500,10 +6500,10 @@ La politique du ministère en faveur de l'éducation artistique et culturelle (E
 
 Les actions d'EAC soutenues par le ministère bénéficient à un nombre croissant de jeunes, dépassant ainsi les objectifs fixés. Ces résultats satisfaisants sont notamment dus au renforcement de pratiques et d'actions partenariales qui peuvent prendre la forme de résidences d'artistes assorties de projets communs avec les étudiants, de jumelages, de conventions locales d'éducation artistique (CLEA), de contrats éducatifs locaux, des parcours, etc. Le ministère s’attache à promouvoir une politique éducative et culturelle globale et partagée.
 
-### INDICATEUR mission
+### INDICATEUR mission Part des enfants et adolescents ayant bénéficié d'une action d'éducation artistique et culturelle
 
 <!-- tableau id=p188-t465 pages=188 -->
-Part des enfants et adolescents ayant bénéficié d'une action d'éducation artistique et culturelle (du point de vue de l'usager)
+(du point de vue de l'usager)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6543,10 +6543,10 @@ Source des données :
 
 Eu égard des moyens consacrés à cette politique, la prévision est de 88 % en 2020 et la cible 2022 a été fixée à 100 %.
 
-### INDICATEUR
+### INDICATEUR Effort de développement de l'éducation artistique et culturelle dans les territoires prioritaires
 
 <!-- tableau id=p189-t221 pages=189 -->
-Effort de développement de l'éducation artistique et culturelle dans les territoires prioritaires (du point de vue de l'usager)
+(du point de vue de l'usager)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6604,10 +6604,10 @@ Le choix de cet objectif se justifie par la volonté du ministère de la Culture
 
 L'atteinte de l'objectif est actuellement mesurée par six indicateurs soit 67 % des indicateurs du programme pour 14 % du budget du programme hors dépenses de personnel en titre 2 : coût des fonctions de soutien par agent (ETP), ratio d'efficience de la fonction des ressources humaines, ratio d'efficience bureautique, ratio d'efficience de la gestion immobilière, taux d'emploi légal des travailleurs handicapés et efficience de la fonction achats (introduit au PLF 2013). Mis à part le premier indicateur, propre à quelques ministères, l'ensemble de ces indicateurs est transversal et relève de recommandations interministérielles applicables à tous les ministères.
 
-### INDICATEUR
+### INDICATEUR Coût des fonctions soutien par ETP (hors charges immobilières)
 
 <!-- tableau id=p190-t362 pages=190 -->
-Coût des fonctions soutien par ETP (hors charges immobilières) (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6628,10 +6628,10 @@ Le coût moyen des fonctions de soutien par ETPT varie en fonction de l’exécu
 
 Le ministère de la Culture poursuit ses efforts de rationalisation des dépenses de fonctionnement, à travers, notamment l’optimisation de l’organisation de son administration centrale et la mise en œuvre de son schéma pluriannuel de stratégie immobilière. Le PAP 2019 donnait la réalisation en 2017 de 8 200 € et la cible en 2018 de 8 000 €. Les prévisions pour 2019 et cibles pour 2020 sont fixées à 8 000 € par ETPT.
 
-### INDICATEUR
+### INDICATEUR Ratio d'efficience de la gestion des ressources humaines
 
 <!-- tableau id=p190-t714 pages=190 -->
-Ratio d'efficience de la gestion des ressources humaines (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6662,10 +6662,10 @@ Il convient de préciser que la carrière de l'ensemble des titulaires du minist
 
 L’actualisation de la prévision 2019 conduit à une légère augmentation du ratio gérants/gérés qui passe de 1,91 % à 1,93 %. Cette actualisation est justifiée par une diminution d’agents gérés supérieure à l’évolution des agents gérants constatée en 2018. Il est prévu que ce ratio reste stable en 2020. En effet, la poursuite du déploiement de RenoiRH est à mettre en regard des coûts temporaires de « démutualisation » induits par le renforcement de l’autonomie des opérateurs, dont la première étape de mise en œuvre en 2019 concerne le transfert sur titre 3 des agents du Centre de monuments nationaux.
 
-### INDICATEUR
+### INDICATEUR Ratio d'efficience bureautique
 
 <!-- tableau id=p191-t495 pages=191 -->
-Ratio d'efficience bureautique (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6696,10 +6696,10 @@ Conformément aux nouvelles lignes directrices de la DINSIC, l'objectif d'équip
 
 L’augmentation prévue entre 2019 et 2020 est liée à la nouvelle convention Adobe, à la licence W10 entreprise pour le ministère de la Culture et aux achats d’ordinateurs portables en vue de développer le travail en mobilité.
 
-### INDICATEUR
+### INDICATEUR Efficience de la gestion immobilière
 
 <!-- tableau id=p192-t217 pages=192 -->
-Efficience de la gestion immobilière (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6722,10 +6722,10 @@ Les différents ratios utilisés reprennent les définitions établies par Franc
 
 Le schéma pluriannuel de stratégie immobilière (SPSI) 2015-2019 pour l’administration centrale du ministère (projet CAMUS) a été finalisé fin 2015. Sa mise en œuvre opérationnelle se déroulera de 2019 à 2021. A ce stade, les ratios d'occupation sont réputés constants.
 
-### INDICATEUR
+### INDICATEUR Part des bénéficiaires de l'obligation d'emploi prévue par la loi n° 87-517 du 10 juillet 1987
 
 <!-- tableau id=p192-t518 pages=192 -->
-Part des bénéficiaires de l'obligation d'emploi prévue par la loi n° 87-517 du 10 juillet 1987 (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6749,10 +6749,10 @@ En 2018, le ministère de la Culture a atteint son obligation d’emploi de 6 % 
 <!-- p. 193 -->
 <!-- entete-page: PLF 2020 Transmission des savoirs et démocratisation de la culture OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 224 193 -->
 
-### INDICATEUR
+### INDICATEUR Indicateur transversal d'efficience de la fonction achats
 
 <!-- tableau id=p193-t163 pages=193 -->
-Indicateur transversal d'efficience de la fonction achats (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |

@@ -837,9 +837,9 @@ Dans l’exercice de sa mission de coordination interministérielle, le secréta
 
 ### INDICATEUR 1.1 : Taux d’exécution des lois
 
+<!-- tableau id=p035-t662 pages=35 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p035-t662 pages=35 -->
 indicateur de la mission
 
 |  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision actualisée | 2012 Prévision | 2013 Cible |
@@ -953,9 +953,9 @@ L’objectif porté par la direction des services administratifs et financiers (
 
 ### INDICATEUR 3.1 : Ratio d’efficience bureautique
 
+<!-- tableau id=p039-t157 pages=39 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p039-t157 pages=39 -->
 indicateur transversal
 
 |  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision actualisée | 2012 Prévision | 2013 Cible |
@@ -985,9 +985,9 @@ La hausse significative du résultat entre 2009 et 2010 s’explique par la pris
 
 ### INDICATEUR 3.2 : Efficience de la gestion immobilière
 
+<!-- tableau id=p040-t157 pages=40 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p040-t157 pages=40 -->
 indicateur transversal
 
 |  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision actualisée | 2012 Prévision | 2013 Cible |
@@ -1008,9 +1008,9 @@ Sources des données : Les données sont fournies par la division du patrimoine 
 
 ### INDICATEUR 3.3 : Ratio d’efficience de la gestion des ressources humaines
 
+<!-- tableau id=p041-t157 pages=41 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p041-t157 pages=41 -->
 indicateur transversal
 
 |  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision actualisée | 2012 Prévision | 2013 Cible |
@@ -1051,9 +1051,9 @@ Sources des données : Les données sont fournies par la division du patrimoine 
 
 ### INDICATEUR 3.5 : Part des bénéficiaires de l’obligation d’emploi prévue par la loi n°87-517 du 10 juillet 1987
 
+<!-- tableau id=p042-t267 pages=42 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p042-t267 pages=42 -->
 indicateur transversal
 
 |  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision actualisée | 2012 Prévision | 2013 Cible |
@@ -1191,9 +1191,9 @@ Depuis 1997, la Commission européenne présente tous les six mois un état de l
 
 ### INDICATEUR 7.1 : Taux de déficit de transposition des directives européennes
 
+<!-- tableau id=p047-t157 pages=47 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p047-t157 pages=47 -->
 indicateur de la mission
 
 |  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision actualisée | 2012 Prévision | 2013 Cible |
@@ -4101,9 +4101,9 @@ Enfin, la CNIL poursuivra dans les prochaines années les efforts entrepris pour
 
 ### INDICATEUR 5.1 : Ratio d’efficience bureautique
 
+<!-- tableau id=p125-t487 pages=125 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p125-t487 pages=125 -->
 indicateur transversal
 
 |  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision actualisée | 2012 Prévision | 2013 Cible |
@@ -4132,9 +4132,9 @@ Le Conseil supérieur de l’audiovisuel (CSA) Modalités de calcul : Les résul
 
 ### INDICATEUR 5.2 : Efficience de la gestion immobilière
 
+<!-- tableau id=p126-t514 pages=126 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p126-t514 pages=126 -->
 indicateur transversal
 
 |  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision actualisée | 2012 Prévision | 2013 Cible |
@@ -4163,9 +4163,9 @@ Le Conseil supérieur de l’audiovisuel (CSA) Modalités de calcul :
 
 ### INDICATEUR 5.3 : Ratio d’efficience de la gestion des ressources humaines
 
+<!-- tableau id=p127-t465 pages=127 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p127-t465 pages=127 -->
 indicateur transversal
 
 |  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision actualisée | 2012 Prévision | 2013 Cible |
@@ -4194,9 +4194,9 @@ Le Conseil supérieur de l’audiovisuel (CSA) Modalités de calcul : Les résul
 
 ### INDICATEUR 5.4 : Part des bénéficiaires de l’obligation d’emploi prévue par la loi n°87-517 du 10 juillet 1987
 
+<!-- tableau id=p128-t406 pages=128 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p128-t406 pages=128 -->
 indicateur transversal
 
 |  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision actualisée | 2012 Prévision | 2013 Cible |

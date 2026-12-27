@@ -437,10 +437,10 @@ Les données définitives en 2019, principalement sur le dispositif e-FRAN, ont 
 
 ### Intégrer et soutenir l'excellence de la recherche et enseignement supérieur
 
-### INDICATEUR 2.1
+### INDICATEUR 2.1 Evolution des établissements d'enseignement supérieur français les mieux classés dans le classement de l'Université de Leiden
 
 <!-- tableau id=p019-t224 pages=19 -->
-Evolution des établissements d'enseignement supérieur français les mieux classés dans le classement de l'Université de Leiden (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -458,10 +458,10 @@ Le premier indicateur correspond au classement moyen des 10 meilleurs établisse
 
 Le second indicateur pour l’année n donne la part des diplômes de licence, de master et de doctorat attribués l’année n-2 par un établissement français d’enseignement supérieur figurant dans les 200 premiers du classement mondial de l’université de Leiden cette année n-2. Ce classement repose sur le nombre de publications parmi les 10 % les plus citées au monde. Pour l’année de classement n, sont pris en compte les classements publiés l’année n et basés sur les publications des années n-5 à n-2 et sur les citations comptées jusqu’à la fin de l’année n-1 (à l’exception du premier classement 2012 qui repose sur les publications des années 2005 à 2009 et sur les citations comptées jusqu’à la fin 2010). Le nombre d’étudiants diplômés correspond au chiffre de l’année universitaire n-3/n-2 par l’une des 200 premières universités ou écoles françaises identifiées dans le classement de l’année n.
 
-### INDICATEUR 2.2
+### INDICATEUR 2.2 Evolution de la part de la production scientifique issue des IDEX et ISITE
 
 <!-- tableau id=p019-t620 pages=19 -->
-Evolution de la part de la production scientifique issue des IDEX et ISITE (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -518,10 +518,10 @@ S'agissant du deuxième indicateur, les évolutions sont conformes à deux phén
 
 ### Ouvrir les établissements à de nouveaux modes de gestion
 
-### INDICATEUR 3.1
+### INDICATEUR 3.1 Part des cofinancements dans la gestion des équipements structurants soutenus par le PIA
 
 <!-- tableau id=p021-t208 pages=21 -->
-Part des cofinancements dans la gestion des équipements structurants soutenus par le PIA (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1239,10 +1239,10 @@ Source des données : ANR, et INPI.
 
 Mode de calcul : Nombre de brevets déposés par les SATT, les ITE et les IRT rapporté au nombre de brevets déposés en France.
 
-### INDICATEUR 1.2
+### INDICATEUR 1.2 Capacité des Sociétés d'accélération du transfert de technologies (SATT) à générer leurs ressources propres
 
 <!-- tableau id=p042-t471 pages=42 -->
-Capacité des Sociétés d'accélération du transfert de technologies (SATT) à générer leurs ressources propres (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1280,10 +1280,10 @@ Au regard de ces résultats, l'amélioration de la tendance pour 2020 se confirm
 
 ### Soutenir les investissements dans le parc industriel concourant au renforcement de la performance environnementale
 
-### INDICATEUR 2.1
+### INDICATEUR 2.1 Taux de réussite commerciale des démonstrateurs
 
 <!-- tableau id=p043-t458 pages=43 -->
-Taux de réussite commerciale des démonstrateurs (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1995,10 +1995,10 @@ Définition de la survie depuis 2012 une entreprise est considérée pérenne à
 
 Source des données :    Bpifrance / INSEE
 
-### INDICATEUR 1.2
+### INDICATEUR 1.2 investissements en capital innovation en proportion du PIB
 
 <!-- tableau id=p064-t626 pages=64 -->
-investissements en capital innovation en proportion du PIB (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2028,10 +2028,10 @@ D'après les dernières données disponibles (S1 2019), un montant de 996 M€ e
 
 ### Soutenir la modernisation des entreprises françaises
 
-### INDICATEUR 2.1
+### INDICATEUR 2.1 Evolution du nombre de partenaires privés impliqués dans des projets d'innovation collaborative (PSPC)
 
 <!-- tableau id=p065-t518 pages=65 -->
-Evolution du nombre de partenaires privés impliqués dans des projets d'innovation collaborative (PSPC) (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |

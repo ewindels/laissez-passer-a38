@@ -9117,9 +9117,9 @@ La sortie du périmètre des 3 opérations dont la livraison est prévue en 2022
 
 #### 1.3 – Efficience de la fonction achat
 
+<!-- tableau id=p237-t498 pages=237 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p237-t498 pages=237 -->
 * "Efficience de la fonction achat"
 
 |  | Unité | 2020 | 2021 | 2022 (Cible PAP 2022) | 2023 (Cible) | 2024 (Cible) | 2025 (Cible) |
@@ -9154,9 +9154,9 @@ La mise en place des travaux du plan achat de l’État a débuté en juin, les 
 
 #### 1.4 – Respect des coûts et des délais des grands projets informatiques
 
+<!-- tableau id=p238-t206 pages=238 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p238-t206 pages=238 -->
 * "Respect des coûts et délais des grands projets"
 
 |  | Unité | 2020 | 2021 | 2022 (Cible PAP 2022) | 2023 (Cible) | 2024 (Cible) | 2025 (Cible) |
@@ -9287,9 +9287,9 @@ Globalement, le taux d’écart budgétaire agrégé est à la hausse en 2023, c
 
 #### 1.5 – Performance des SIC
 
+<!-- tableau id=p240-t659 pages=240 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p240-t659 pages=240 -->
 * "Ratio d'efficience bureautique"
 
 |  | Unité | 2020 | 2021 | 2022 (Cible PAP 2022) | 2023 (Cible) | 2024 (Cible) | 2025 (Cible) |

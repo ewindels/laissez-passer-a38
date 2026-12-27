@@ -399,9 +399,9 @@ Source des données : DG Trésor / Oséo Mode de calcul : Périmètre des entrep
 
 ### INDICATEUR 1.2 : Taux de pérennité à 3 ans des entreprises aidées
 
+<!-- tableau id=p022-t157 pages=22 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p022-t157 pages=22 -->
 indicateur de la mission
 
 | a) Ecart entre le taux de pérennité à 3 ans des entreprises nouvelles aidées par OSEO l’année de leur création et le taux de pérennité à 3 ans des entreprises créées en France | Unité points | 2010 Réalisation › 14,0 (génération 2005) | 2011 Réalisation › 8,7 (génération 2006) | 2012 Prévision PAP 2012 › >=10 | 2012 Prévision actualisée › >=5 (génération 2007) | 2013 Prévision › >=10 (génération 2008) | 2015 Cible › >=10 (génération 2010) |
@@ -3923,9 +3923,9 @@ Le recensement de la population a deux principaux objectifs : la détermination 
 
 ### INDICATEUR 2.1 : Pourcentage de communes pour lesquelles l’enquête de recensement a été traitée dans les délais prescrits
 
+<!-- tableau id=p118-t385 pages=118 -->
 (du point de vue de l’usager)
 
-<!-- tableau id=p118-t385 pages=118 -->
 indicateur de la mission
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |

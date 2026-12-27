@@ -2178,10 +2178,10 @@ Précisions méthodologiques
 
 Source des données : Cet indicateur est renseigné annuellement par la DGCL. Mode de calcul : Cet indicateur prend en compte les rectifications relatives à toutes les composantes de la DGF et des fonds de péréquation horizontale au cours d’un exercice donné, qu’elles se rattachent ou non à cet exercice. Elles émanent essentiellement de la prise en compte de données erronées (voirie, logements sociaux…) fournies par les services déconcentrés de l’État concernés. Les rectifications sans incidence financière ne sont pas comptabilisées.
 
-### INDICATEUR 1.2
+### INDICATEUR 1.2 Dates de communication des dotations
 
 <!-- tableau id=p069-t583 pages=69 -->
-Dates de communication des dotations (du point de vue de l’usager)
+(du point de vue de l’usager)
 
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Réalisation | 2016 Prévision | 2017 Réalisation | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2245,11 +2245,11 @@ Des dispositifs de péréquation horizontale, comme le fonds de péréquation de
 
 Enfin, au sein de la DGF des régions, la péréquation verticale a été assurée par la dotation de péréquation des régions, dont le montant a atteint 193 M€ en 2016 et en 2017. Le fonds national de péréquation des ressources perçues par les régions (87 M€ en 2017) poursuit un objectif de péréquation horizontale.
 
-### INDICATEUR 2.1
-
-Volumes financiers relatifs consacrés à la péréquation verticale (du point de vue du citoyen)
+### INDICATEUR 2.1 Volumes financiers relatifs consacrés à la péréquation verticale
 
 <!-- tableau id=p071-t400 pages=71 -->
+(du point de vue du citoyen)
+
 indicateur de la mission
 
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Réalisation | 2017 Prévision | 2017 Réalisation | 2017 Cible |
@@ -2269,11 +2269,11 @@ Source des données : Cet indicateur est renseigné annuellement par la DGCL. Mo
 
 - pour le sous-indicateur relatif à la péréquation verticale régionale, sont comptabilisés, au numérateur, le montant des dotations de péréquation et au dénominateur le montant total de la DGF notifiée aux régions.
 
-### INDICATEUR 2.2
-
-Volumes financiers relatifs consacrés à la péréquation horizontale (du point de vue du citoyen)
+### INDICATEUR 2.2 Volumes financiers relatifs consacrés à la péréquation horizontale
 
 <!-- tableau id=p071-t679 pages=71 -->
+(du point de vue du citoyen)
+
 indicateur de la mission
 
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Réalisation | 2017 Prévision | 2017 Réalisation | 2017 Cible |

@@ -595,9 +595,9 @@ La mise en œuvre du RSA vise à refaire du travail le levier majeur qu’il n�
 
 ##### INDICATEUR 1.1 : Part des bénéficiaires du RSA sans emploi qui reprennent une activité
 
+<!-- tableau id=p033-t637 pages=33 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p033-t637 pages=33 -->
 indicateur de la mission
 
 |  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision actualisée | 2011 Prévision | 2011 Cible |
@@ -1427,9 +1427,9 @@ La sortie des mesures de protection juridique doit être facilitée par les disp
 
 ##### INDICATEUR 3.2 : Coût moyen par département des mesures de protection exercées par les services tutélaires
 
+<!-- tableau id=p065-t325 pages=65 -->
 (du point de vue de l’usager)
 
-<!-- tableau id=p065-t325 pages=65 -->
 indicateur de la mission
 
 |  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision actualisée | 2011 Prévision | 2013 Cible |
@@ -2364,9 +2364,9 @@ Outre qu’ils sont déterminants pour la satisfaction de l’attente des usager
 
 ##### INDICATEUR 1.1 : Qualité des processus de décision des maisons départementales des personnes handicapées (MDPH)
 
+<!-- tableau id=p099-t612 pages=99 -->
 (du point de vue de l’usager)
 
-<!-- tableau id=p099-t612 pages=99 -->
 indicateur de la mission
 
 |  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision actualisée | 2011 Prévision | 2013 Cible |

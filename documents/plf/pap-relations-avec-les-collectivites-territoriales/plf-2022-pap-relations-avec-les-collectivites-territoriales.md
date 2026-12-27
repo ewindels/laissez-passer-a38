@@ -468,10 +468,10 @@ Pour illustrer cet objectif, sept indicateurs ont été retenus pour 2022 :
 
 - l’effet levier de la DSIL, de la DPV, de la DETR et de la DSID qui est mesuré, pour chacune de ces dotations, en rapportant le montant total des subventions accordées au montant total des investissements engagés par les bénéficiaires. Dans l’objectif d’étendre et d’harmoniser la démarche de performance pour l’ensemble des dotations d’investissement, les premiers résultats pour la DETR et la DSID seront présentés dans le RAP 2022.
 
-### INDICATEUR mission
+### INDICATEUR mission 1.1 – Pourcentage de projets bénéficiant d'un effet de levier optimisé
 
 <!-- tableau id=p019-t730 pages=19 -->
-1.1 – Pourcentage de projets bénéficiant d'un effet de levier optimisé (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -495,10 +495,10 @@ Depuis 2018, la proportion de projets subventionnés par la DETR ayant bénéfic
 
 Dès lors, la fourchette de la cible de la DETR pour 2022 a été élargie afin de prendre en compte ces évolutions. La nouvelle fourchette prend en compte les projets financés par la DETR dont le taux de subvention est compris entre 20 % et 50 %, afin de permettre de mieux appréhender la proportion de projets  financés à de très faibles taux ou à des taux très élevés. L’analyse des années précédentes montre que les montants de subventions sont concentrés dans cette fourchette : en 2018, 84 % des projets étaient dans cette fourchette, en 2019, 85 % et en 2020, 86 %. La cible pour 2023 a été fixée à 85 %.
 
-### INDICATEUR
+### INDICATEUR 1.2 – Pourcentage de projets financés par la DETR et la DSIL concourant à la transition écologique
 
 <!-- tableau id=p020-t525 pages=20 -->
-1.2 – Pourcentage de projets financés par la DETR et la DSIL concourant à la transition écologique (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -524,10 +524,10 @@ Les projets ciblés concernent notamment les domaines d’intervention suivants 
 
 A noter que le plan de relance peut influer sur la cible de cet indicateur en 2020 et 2021. En effet, 950 M€ ont été ouverts pour la DSIL exceptionnelle (dont la transition écologique est une des trois priorités) par la troisième loi de finances rectificative pour 2020 et la loi de finances pour 2021 a ouvert, sur le programme 362, 950 M€ d’AE au titre de la rénovation thermique des bâtiments dont 650 M€ pour le bloc communal. Des projets concourant à la transition écologique, dont une partie aurait probablement été financée au travers des dotations « classiques » (DETR et DSIL), sont ainsi financés via des dotations du plan de relance. La cible est donc abaissée en 2021 à 27,5 % afin de prendre en compte cet effet d’éviction temporaire.
 
-### INDICATEUR
+### INDICATEUR 1.3 – Délai séparant la décision de subvention de la fin de réalisation du projet
 
 <!-- tableau id=p021-t384 pages=21 -->
-1.3 – Délai séparant la décision de subvention de la fin de réalisation du projet (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -555,10 +555,10 @@ En 2020, il était de 16,94 mois et de 18,24 mois en 2019, soit une amélioratio
 <!-- p. 22 -->
 <!-- entete-page: 22 Concours financiers aux collectivités territoriales et à leurs groupements Programme n° 119 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2022 -->
 
-### INDICATEUR
+### INDICATEUR 1.4 – Effet de levier de la DSIL
 
 <!-- tableau id=p022-t163 pages=22 -->
-1.4 – Effet de levier de la DSIL (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -577,10 +577,10 @@ La fixation de la cible à 4,5 correspond à la réalisation constatée lors des
 
 Il s’agit d’atteindre l’objectif suivant : pour 1 € de subvention accordée par les préfets de région au titre de la DSIL sur le budget de l’État, des projets d’un montant 4,5 fois plus élevé sont réalisés.
 
-### INDICATEUR
+### INDICATEUR 1.5 – Effet de levier de la DPV
 
 <!-- tableau id=p022-t474 pages=22 -->
-1.5 – Effet de levier de la DPV (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -602,10 +602,10 @@ Il s’agit d’atteindre l’objectif suivant : pour 1 € de subvention accord
 <!-- p. 23 -->
 <!-- entete-page: PLF 2022 Concours financiers aux collectivités territoriales et à leurs groupements OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 119 23 -->
 
-### INDICATEUR
+### INDICATEUR 1.6 – Effet de levier de la DETR
 
 <!-- tableau id=p023-t158 pages=23 -->
-1.6 – Effet de levier de la DETR (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -626,10 +626,10 @@ En raison des élections municipales s’étant tenues en 2020, la fixation de l
 
 Il s’agit d’atteindre l’objectif suivant : pour 1 € de subvention accordée par les préfets de région au titre de la DSID sur le budget de l’État, des projets d’un montant 3,5 fois plus élevé sont financés.
 
-### INDICATEUR
+### INDICATEUR 1.7 – Effet de levier de la DSID
 
 <!-- tableau id=p023-t502 pages=23 -->
-1.7 – Effet de levier de la DSID (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1334,11 +1334,11 @@ Au 1er janvier 2016, le fonds de solidarité en faveur des collectivités terri
 
 Cette fusion a permis de créer une dotation unique, la dotation de solidarité en faveur de l’équipement des collectivités territoriales et de leurs groupements touchés par des événements climatiques ou géologiques. Elle est destinée à simplifier la mise en œuvre de la solidarité nationale auprès des collectivités territoriales et à améliorer l’efficacité et la lisibilité des procédures pour les services déconcentrés de l’État et les missions d’évaluation.
 
-### INDICATEUR
-
-1.1 – Délai moyen de versement de l'aide aux collectivités locales pour leurs biens non assurables dans le cadre de la procédure d'indemnisation pour les dommages causés par les intempéries (du point de vue de l'usager)
+### INDICATEUR 1.1 – Délai moyen de versement de l'aide aux collectivités locales pour leurs biens non assurables dans le cadre de la procédure d'indemnisation pour les dommages causés par les intempéries
 
 <!-- tableau id=p043-t414 pages=43 -->
+(du point de vue de l'usager)
+
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Délai moyen de versement de l'aide aux collectivités locales pour leurs biens non assurables dans le cadre de la procédure d'indemnisation pour les dommages causés par les intempéries | mois | 9,73 | 9,55 | 8 | 13,18 | 10 | 6 |

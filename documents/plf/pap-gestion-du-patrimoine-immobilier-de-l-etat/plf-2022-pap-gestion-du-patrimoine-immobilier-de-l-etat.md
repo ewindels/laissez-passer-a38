@@ -634,10 +634,10 @@ Un plan d’action a été mis en œuvre courant 2021 afin de réaliser une fiab
 
 Ce nettoyage des bases de travail doit favoriser à terme l’optimisation de la qualité des données sources qui participent au calcul de l’indicateur.
 
-### INDICATEUR
+### INDICATEUR 1.1 – Surfaces de bureaux remis au Domaine, inoccupées depuis 36 mois ou plus
 
 <!-- tableau id=p030-t634 pages=30 -->
-1.1 – Surfaces de bureaux remis au Domaine, inoccupées depuis 36 mois ou plus (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |

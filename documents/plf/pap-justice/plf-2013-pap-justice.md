@@ -422,9 +422,9 @@ Sans être réductible à un indicateur strictement qualitatif, le taux de cassa
 
 ### INDICATEUR 1.1 : Délai moyen de traitement des procédures, par type de juridiction
 
+<!-- tableau id=p019-t369 pages=19 -->
 (du point de vue de l’usager)
 
-<!-- tableau id=p019-t369 pages=19 -->
 indicateur de la mission
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |
@@ -703,9 +703,9 @@ La réponse pénale doit être diversifiée afin de s’adapter aux caractérist
 
 ### INDICATEUR 3.1 : Taux de réponse pénale (TGI)
 
+<!-- tableau id=p028-t345 pages=28 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p028-t345 pages=28 -->
 indicateur de la mission
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |
@@ -2799,9 +2799,9 @@ En 2013, l’évolution proposée (+13 points par rapport à 2007) s’appuie su
 
 ### INDICATEUR 3.1 : Pourcentage de personnes placées sous écrou et condamnées bénéficiant d’un aménagement de peine
 
+<!-- tableau id=p088-t683 pages=88-89 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p088-t683 pages=88-89 -->
 indicateur de la mission
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |
@@ -4278,9 +4278,9 @@ La PJJ a pour objectif que chaque jeune qui lui est confié soit accompagné sur
 
 ### INDICATEUR 1.3 : Part des jeunes âgés de moins de 17 ans à la clôture d’une mesure pénale qui n’ont ni récidivé, ni réitéré dans l’année qui a suivi
 
+<!-- tableau id=p136-t472 pages=136 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p136-t472 pages=136 -->
 indicateur de la mission
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |
@@ -6593,9 +6593,9 @@ Pour la base de calcul de l’indicateur sont prises en compte les dépenses li�
 
 ### INDICATEUR 3.2 : Efficience de la fonction achat
 
+<!-- tableau id=p206-t319 pages=206 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p206-t319 pages=206 -->
 indicateur transversal
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |
@@ -6669,9 +6669,9 @@ Les projets informatiques concernés par cet indicateur s'échelonnent au moins 
 
 ### INDICATEUR 4.2 : Ratio d’efficience bureautique
 
+<!-- tableau id=p207-t591 pages=207 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p207-t591 pages=207 -->
 indicateur transversal
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |
@@ -6715,9 +6715,9 @@ L’objectif est double. Il s’agit, d’une part, de mieux maîtriser le coût
 
 ### INDICATEUR 5.1 : Ratio d’efficience de la gestion des ressources humaines
 
+<!-- tableau id=p208-t635 pages=208 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p208-t635 pages=208 -->
 indicateur transversal
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |
@@ -6738,9 +6738,9 @@ Source des données : logiciel de gestion des ressources humaines (Winpaie et In
 
 ### INDICATEUR 5.2 : Part des bénéficiaires de l’obligation d’emploi prévue par la loi n°87-517 du 10 juillet 1987
 
+<!-- tableau id=p209-t181 pages=209 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p209-t181 pages=209 -->
 indicateur transversal
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |

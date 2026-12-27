@@ -950,9 +950,9 @@ ACTION n° 16 : Gestion durable des pêches et de l’aquaculture
 
 ### INDICATEUR 1.1 : Part des superficies cultivées en agriculture biologique dans la superficie agricole utilisée (S.A.U)
 
+<!-- tableau id=p036-t277 pages=36 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p036-t277 pages=36 -->
 indicateur de la mission
 
 |  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision mi 2011 | 2011 Réalisation | 2013 Cible PAP 2011 |
@@ -1086,9 +1086,9 @@ L’indicateur "part des surfaces contractualisées en zone NATURA 2000 dans la 
 
 ### INDICATEUR 4.1 : Taux de renouvellement des chefs d’exploitation
 
+<!-- tableau id=p040-t212 pages=40 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p040-t212 pages=40 -->
 indicateur de la mission
 
 |  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision mi 2011 | 2011 Réalisation | 2013 Cible PAP 2011 |
@@ -6175,9 +6175,9 @@ Les non conformités recensées correspondent à une sélection de points de con
 
 ### INDICATEUR 1.2 : Nombre de doses unités de pesticides (indicateur Ecophyto 2018)
 
+<!-- tableau id=p173-t540 pages=173 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p173-t540 pages=173 -->
 indicateur de la mission
 
 |  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision mi 2011 | 2011 Réalisation | 2013 Cible PAP 2011 |

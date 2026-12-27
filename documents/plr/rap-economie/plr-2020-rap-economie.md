@@ -710,10 +710,10 @@ L’implémentation de la nouvelle méthodologie permet de constater un écart p
 
 Le résultat 2020 est estimatif. L’objectif a été fixé en 2018 de rendre cet indicateur plus robuste en augmentant la comparabilité entre les entreprises bénéficiaires des garanties et des entreprises comparables, certaines ayant recours à d’autres types de crédits. Des consolidations sont toujours en cours pour permettre à l’indicateur de prendre en compte l’ensemble des prêts garantis par les fonds nationaux. L’exemple de l’étude des prêts garantis par le fonds « développement », qui permettent une croissance du chiffre d’affaires à 3 ans de 9 points supérieure par rapport à des entreprises comparables, doit donc être complété par une étude fine sur les autres types de crédits garantis.
 
-### INDICATEUR
+### INDICATEUR 1.2 – Écart de taux de pérennité à 3 ans des entreprises aidées
 
 <!-- tableau id=p025-t643 pages=25 -->
-1.2 – Écart de taux de pérennité à 3 ans des entreprises aidées (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -755,10 +755,10 @@ Le résultat provisoire 2020 de l'indicateur 1.2 indique que le taux de survie �
 
 ### 2 – Améliorer l'efficacité du soutien public à l'internationalisation des entreprises
 
-### INDICATEUR
+### INDICATEUR 2.1 – Efficience du soutien public de Business France en matière d'internationalisation des entreprises
 
 <!-- tableau id=p026-t624 pages=26 -->
-2.1 – Efficience du soutien public de Business France en matière d'internationalisation des entreprises (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -794,10 +794,10 @@ Au titre de 2020, l’indicateur est très dégradé et s’élève à 26 168 �
 
 ### 3 – Assurer le fonctionnement loyal et sécurisé des marchés
 
-### INDICATEUR
+### INDICATEUR 3.1 – Taux de suite opérationnelle des enquêtes en matière de pratiques anticoncurrentielles
 
 <!-- tableau id=p027-t460 pages=27 -->
-3.1 – Taux de suite opérationnelle des enquêtes en matière de pratiques anticoncurrentielles (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -810,10 +810,10 @@ L’objectif de cet indicateur est de mesurer l’impact de l’action de la DGC
 
 Source des données  : système d’information de la DGCCRF
 
-### INDICATEUR
+### INDICATEUR 3.2 – Taux de mise en conformité des opérateurs suite à une demande de l'administration
 
 <!-- tableau id=p027-t665 pages=27 -->
-3.2 – Taux de mise en conformité des opérateurs suite à une demande de l'administration (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4340,10 +4340,10 @@ En dépit de la crise sanitaire sans précédent et des périodes de confinement
 
 ### 2 – Développer la dématérialisation des enquêtes, dans le but d'alléger la charge de réponse des enquêtés, de gagner en qualité et de réduire les coûts
 
-### INDICATEUR
+### INDICATEUR 2.1 – Dématérialisation des enquêtes
 
 <!-- tableau id=p122-t221 pages=122 -->
-2.1 – Dématérialisation des enquêtes (du point de vue de l'usager)
+(du point de vue de l'usager)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4381,10 +4381,10 @@ Pourcentage des enquêtes auprès des ménages intégrant le mode de collecte in
 
 ### 3 – Faire parler les chiffres de l'Insee et aller au-devant de tous les publics
 
-### INDICATEUR
+### INDICATEUR 3.1 – Pertinence de l'Insee du point de vue des utilisateurs du site Insee.fr
 
 <!-- tableau id=p123-t209 pages=123 -->
-3.1 – Pertinence de l'Insee du point de vue des utilisateurs du site Insee.fr (du point de vue de l'usager)
+(du point de vue de l'usager)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5711,10 +5711,10 @@ Mode de calcul : le tableau fait apparaître les écarts (en points de pourcenta
 <!-- p. 156 -->
 <!-- entete-page: 156 Stratégie économique et fiscale Programme n° 305 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2020 -->
 
-### INDICATEUR
+### INDICATEUR 1.2 – Fiabilité des prévisions de recettes fiscales nettes
 
 <!-- tableau id=p156-t158 pages=156 -->
-1.2 – Fiabilité des prévisions de recettes fiscales nettes (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5728,10 +5728,10 @@ Source des données : DG Trésor.
 
 Mode de calcul : il s’agit des recettes fiscales nettes (des remboursements et dégrèvements) affectées au budget général. L’écart entre la prévision de recettes fiscales nettes et la réalisation est calculée à partir des prévisions révisées.
 
-### INDICATEUR
+### INDICATEUR 1.3 – Fiabilité des prévisions de dépenses fiscales
 
 <!-- tableau id=p156-t375 pages=156 -->
-1.3 – Fiabilité des prévisions de dépenses fiscales (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5792,10 +5792,10 @@ Le montant des dépenses fiscales réalisé en 2020 n’est pas disponible. Tout
 
 ### 2 – Contribuer à l'accessibilité et à la clarté de la norme fiscale
 
-### INDICATEUR
+### INDICATEUR 2.1 – Délais de production de la doctrine fiscale opposable à l'administration
 
 <!-- tableau id=p157-t732 pages=157 -->
-2.1 – Délais de production de la doctrine fiscale opposable à l'administration (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5829,10 +5829,10 @@ Enfin, un nombre substantiel de dispositions fiscales modifiées en loi de finan
 
 ### 3 – Assurer l'efficacité du réseau international de la Direction générale du Trésor
 
-### INDICATEUR
+### INDICATEUR 3.1 – Mise à disposition par les services économiques d'une information économique ciblée, pertinente et actualisée
 
 <!-- tableau id=p158-t587 pages=158 -->
-3.1 – Mise à disposition par les services économiques d'une information économique ciblée, pertinente et actualisée (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5860,10 +5860,10 @@ L’indicateur est stabilisé après plusieurs années de progression, traduisan
 
 ### 4 – Assurer un traitement efficace du surendettement
 
-### INDICATEUR
+### INDICATEUR 4.1 – Capacité de la Banque de France à traiter dans les meilleurs délais un dossier de surendettement
 
 <!-- tableau id=p159-t361 pages=159 -->
-4.1 – Capacité de la Banque de France à traiter dans les meilleurs délais un dossier de surendettement (du point de vue de l'usager)
+(du point de vue de l'usager)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5878,10 +5878,10 @@ Le délai moyen de traitement sur l’ensemble de la procédure mesure le temps 
 
 Mode de calcul : la valeur indiquée correspond au rapport entre, d’une part, la moyenne des stocks de dossiers en cours de traitement en fin de mois calculée sur les douze derniers mois et, d’autre part, la moyenne calculée sur les douze derniers mois du nombre de dossiers entièrement traités chaque mois.
 
-### INDICATEUR
+### INDICATEUR 4.2 – Proportion des mesures permettant l'apurement total et définitif de la situation de surendettement
 
 <!-- tableau id=p159-t612 pages=159 -->
-4.2 – Proportion des mesures permettant l'apurement total et définitif de la situation de surendettement (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5897,10 +5897,10 @@ Mode de calcul : le nombre de dossiers ayant fait l’objet d’une décision p
 <!-- p. 160 -->
 <!-- entete-page: 160 Stratégie économique et fiscale Programme n° 305 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2020 -->
 
-### INDICATEUR
+### INDICATEUR 4.3 – Efficience du traitement des dossiers de surendettement
 
 <!-- tableau id=p160-t158 pages=160 -->
-4.3 – Efficience du traitement des dossiers de surendettement (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |

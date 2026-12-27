@@ -789,10 +789,10 @@ Remarque : dans le PAP 2020, la cible 2020 a été portée à 97 %.
 <!-- p. 27 -->
 <!-- entete-page: PLR 2019 Gestion fiscale et financière de l'État et du secteur public local OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 156 27 -->
 
-### INDICATEUR 1.2
+### INDICATEUR 1.2 Efficacité de la lutte contre la fraude fiscale
 
 <!-- tableau id=p027-t163 pages=27 -->
-Efficacité de la lutte contre la fraude fiscale (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -843,10 +843,10 @@ Calculé sur une période bisannuelle, il s’inscrit dans la chaîne de qualit�
 <!-- p. 28 -->
 <!-- entete-page: 28 Gestion fiscale et financière de l'État et du secteur public local Programme n° 156 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2019 -->
 
-### INDICATEUR 1.3
+### INDICATEUR 1.3 Traitement des dépenses publiques par les services facturiers
 
 <!-- tableau id=p028-t158 pages=28 -->
-Traitement des dépenses publiques par les services facturiers (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -958,10 +958,10 @@ Pour autant, l'indicateur demeure tributaire de la volonté des Ministères de p
 
 ### Renforcer la qualité de service au profit des usagers et des partenaires
 
-### INDICATEUR 2.1
+### INDICATEUR 2.1 Qualité des comptes publics
 
 <!-- tableau id=p031-t578 pages=31 -->
-Qualité des comptes publics (du point de vue de l'usager)
+(du point de vue de l'usager)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -992,10 +992,10 @@ L’indicateur de qualité des comptes locaux du PLF N porte sur les comptes de 
 
 Les données permettant le calcul de l'indicateur de qualité des comptes locaux sont issues de l’application Hélios.
 
-### INDICATEUR 2.2
+### INDICATEUR 2.2 Délai de paiement des dépenses publiques
 
 <!-- tableau id=p032-t218 pages=32 -->
-Délai de paiement des dépenses publiques (du point de vue de l'usager)
+(du point de vue de l'usager)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1021,10 +1021,10 @@ Exprimé en jours, ce sous-indicateur mesure le temps utilisé par le comptable 
 
 Il est calculé, de manière automatisée et exhaustive par l’application Delphes (outil de valorisation des données comptables et financières tenues par les comptables via l'application Hélios), sur l’ensemble des budgets locaux gérés, sur l’ensemble de leurs mandats et sur l’ensemble de l’année.
 
-### INDICATEUR 2.3
+### INDICATEUR 2.3 Dématérialisation de l'offre de service aux usagers
 
 <!-- tableau id=p032-t541 pages=32 -->
-Dématérialisation de l'offre de service aux usagers (du point de vue de l'usager)
+(du point de vue de l'usager)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1059,10 +1059,10 @@ Remarques :
 
 - les résultats 2017 et 2018 ont été rétrocalculés selon le nouveau périmètre.
 
-### INDICATEUR 2.4
+### INDICATEUR 2.4 Rapidité et qualité de la transmission des informations aux usagers
 
 <!-- tableau id=p033-t227 pages=33 -->
-Rapidité et qualité de la transmission des informations aux usagers (du point de vue de l'usager)
+(du point de vue de l'usager)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1203,10 +1203,10 @@ Le relèvement fin 2019 du seuil de consultation des services du Domaine pour le
 
 ### Maîtriser les coûts de gestion de la DGFiP au profit d'une efficience accrue
 
-### INDICATEUR 3.1
+### INDICATEUR 3.1 Taux d'intervention et d'évolution de la productivité
 
 <!-- tableau id=p036-t500 pages=36 -->
-Taux d'intervention et d'évolution de la productivité (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3728,10 +3728,10 @@ Source des données  : Direction du budget (enquête annuelle de satisfaction)
 
 Mode de calcul  : La mesure porte sur la satisfaction à l’égard de l’ensemble des PAP et des RAP produits l’année considérée et sur la perception de l’évolution de la qualité des documents budgétaires. Cet indicateur synthétique permet ainsi d’évaluer la satisfaction des utilisateurs principaux, que sont notamment les administrateurs, les rapporteurs spéciaux et les rapporteurs pour avis des commissions des finances de l’Assemblée nationale et du Sénat, sur les documents budgétaires. Depuis 2011, cette enquête menée par la direction du budget est dématérialisée. Elle est réalisée grâce au logiciel Galileo.
 
-### INDICATEUR 1.2
+### INDICATEUR 1.2 Taux de satisfaction des commanditaires/clients
 
 <!-- tableau id=p093-t490 pages=93 -->
-Taux de satisfaction des commanditaires/clients (du point de vue de l'usager)
+(du point de vue de l'usager)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3750,10 +3750,10 @@ Mode de calcul : la satisfaction des commanditaires des deux prestations est mes
 <!-- p. 94 -->
 <!-- entete-page: 94 Conduite et pilotage des politiques économiques et financières Programme n° 218 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2019 -->
 
-### INDICATEUR 1.3
+### INDICATEUR 1.3 Indice de satisfaction des bénéficiaires des prestations de l'AIFE
 
 <!-- tableau id=p094-t158 pages=94 -->
-Indice de satisfaction des bénéficiaires des prestations de l'AIFE (du point de vue de l'usager)
+(du point de vue de l'usager)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3807,11 +3807,11 @@ Si, dans l’ensemble, sont soulignés comme points forts, la disponibilité, le
 
 ### Améliorer les conditions d'emploi des personnels
 
-### INDICATEUR 2.1
-
-Part des agents bénéficiant de prestations d'action sociale dans les secteurs de la restauration, de l'aide au logement et des séjours vacances pour enfants et adolescents (du point de vue de l'usager)
+### INDICATEUR 2.1 Part des agents bénéficiant de prestations d'action sociale dans les secteurs de la restauration, de l'aide au logement et des séjours vacances pour enfants et adolescents
 
 <!-- tableau id=p095-t492 pages=95 -->
+(du point de vue de l'usager)
+
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Part des agents ayant accès à une solution de restauration collective (1) | % | 77,93 | 77,67 | 77 | 77 | 76,83 | 77 |
@@ -3846,10 +3846,10 @@ Enfin, le troisième sous-indicateur concerne l’accès des catégories de pers
 
 ### Maîtriser le coût des fonctions support
 
-### INDICATEUR 3.1
+### INDICATEUR 3.1 Gains relatifs aux actions achat interministérielles animées par la DAE
 
 <!-- tableau id=p096-t614 pages=96 -->
-Gains relatifs aux actions achat interministérielles animées par la DAE (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3877,10 +3877,10 @@ Concernant les économies prises en compte à partir de 2017, la méthode a ét�
 
 Afin d’évaluer la performance achat globale nette sur la totalité des projets traités par les acheteurs, le principe de la prise en compte des modifications (ex-avenants) conclues pendant la vie des marchés et de leur impact sur la performance achat est acté pour les marchés notifiés à compter de 2017.
 
-### INDICATEUR 3.2
+### INDICATEUR 3.2 Indicateur d'efficience de la fonction achat
 
 <!-- tableau id=p097-t361 pages=97 -->
-Indicateur d'efficience de la fonction achat (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3895,10 +3895,10 @@ Mode de calcul : L’indicateur 3.2 complète l’indicateur 3.1 en déclinant l
 
 La méthodologie de calcul est la même que celle définie sur le plan interministériel. L’impact des économies est mesuré une seule fois, l’année de la réalisation du projet, sur une période de 12 mois, quelle que soit la durée effective de l’action. La méthode de calcul des économies est fondée sur la comparaison entre des prix ou situations « de référence » et des prix ou situations « nouveaux ». L’écart de prix ou de coût est multiplié par le volume prévisionnel annuel.
 
-### INDICATEUR 3.3
+### INDICATEUR 3.3 Ratio d'efficience de la gestion des ressources humaines
 
 <!-- tableau id=p097-t584 pages=97 -->
-Ratio d'efficience de la gestion des ressources humaines (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3919,10 +3919,10 @@ Mode de calcul de l’indicateur : le ratio d’efficience de la gestion des res
 <!-- p. 98 -->
 <!-- entete-page: 98 Conduite et pilotage des politiques économiques et financières Programme n° 218 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2019 -->
 
-### INDICATEUR 3.4
+### INDICATEUR 3.4 Ratio d'efficience bureautique
 
 <!-- tableau id=p098-t174 pages=98 -->
-Ratio d'efficience bureautique (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3954,10 +3954,10 @@ L'indicateur est calculé par la mise en rapport :
 
 - au dénominateur : du nombre de postes bureautiques "plafonné" gérés par le ministère (PC fixes, PC portables). Ce nombre est le minimum des ETPT et des postes physiques : nombre de postes bureautiques = Min (ETPT ; postes physiques). Le nombre de postes de travail est "plafonné", c'est à dire limité à un nombre de postes correspondant à un taux d'équipement moyen de 1,1 poste par agent lorsque le nombre de postes de la direction excède ce plafond.
 
-### INDICATEUR 3.5
+### INDICATEUR 3.5 Efficience de la gestion immobilière
 
 <!-- tableau id=p098-t560 pages=98 -->
-Efficience de la gestion immobilière (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5994,10 +5994,10 @@ Dispositif fiabilisé de collecte interne au service d’enquêtes judiciaires d
 
 Ce sous-indicateur totalise le nombre de dossiers relevant du champ de compétence du SEJF (article 28-1 du code de procédure pénale), traités et clôturés au cours de la période de référence et répondant à la définition fixée au niveau communautaire par la décision-cadre 2008/841/JAI du Conseil du 24 octobre 2008 relative à la lutte contre la criminalité organisée. Selon cette définition, une « organisation criminelle » est une association structurée établie dans le temps, de plus de deux personnes agissant de façon concertée en vue de commettre des infractions punissables d’une peine privative de liberté d’au moins quatre ans, pour en tirer, directement ou indirectement, un avantage financier et/ou un avantage matériel. L’indicateur s’appuie sur l’adaptation d’une méthode élaborée par EUROPOL (SOCTA) et un dispositif fiabilisé de collecte des données au sein du SEJF.
 
-### INDICATEUR 1.2
+### INDICATEUR 1.2 Protection des entreprises et des consommateurs
 
 <!-- tableau id=p145-t699 pages=145 -->
-Protection des entreprises et des consommateurs (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6083,10 +6083,10 @@ Système d’information de la DGDDI
 
 Cet indicateur est un ratio entre, d’une part, le nombre de déclarations de dédouanement à l’importation et à l'exportation en fret traditionnel (hors fret postal et fret express) dans le cadre d’une opération de dédouanement réalisée par un opérateur bénéficiant du statut d'Opérateur Économique Agréé et, d’autre part, le nombre total de déclarations de dédouanement à l'importation et à l'exportation en fret traditionnel par l'ensemble des importateurs et exportateurs.
 
-### INDICATEUR 2.2
+### INDICATEUR 2.2 Taux de dématérialisation du dédouanement
 
 <!-- tableau id=p147-t618 pages=147 -->
-Taux de dématérialisation du dédouanement (du point de vue de l'usager)
+(du point de vue de l'usager)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6106,10 +6106,10 @@ L'indicateur est un ratio entre, d’une part, le nombre de déclarations en dou
 <!-- p. 148 -->
 <!-- entete-page: 148 Facilitation et sécurisation des échanges Programme n° 302 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2019 -->
 
-### INDICATEUR 2.3
+### INDICATEUR 2.3 Taux de satisfaction des opérateurs du commerce international
 
 <!-- tableau id=p148-t158 pages=148 -->
-Taux de satisfaction des opérateurs du commerce international (du point de vue de l'usager)
+(du point de vue de l'usager)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6169,10 +6169,10 @@ Cet excellent résultat trouve sa source dans plusieurs facteurs :
 
 ### Améliorer l'efficacité de la collecte et des contrôles en matière douanière et fiscale
 
-### INDICATEUR 3.1
+### INDICATEUR 3.1 Efficacité de la collecte des recettes douanières
 
 <!-- tableau id=p149-t600 pages=149 -->
-Efficacité de la collecte des recettes douanières (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6213,10 +6213,10 @@ Système d’information de la DGDDI
 
 Le sous-indicateur est un ratio entre le montant des créances payées à la date d’échéance et le montant total des créances dues. Il reprend l’ensemble des taxes dues, qu’elles soient cautionnées ou non. Il reprend trois natures de créances distinctes  : les sommes à recouvrer (SAR), les restes à recouvrer (RAR) et les bordereaux de paiement. Il est disponible trimestriellement et annuellement, au niveau central et déconcentré.
 
-### INDICATEUR 3.2
+### INDICATEUR 3.2 Efficacité des contrôles douaniers et fiscaux
 
 <!-- tableau id=p150-t324 pages=150 -->
-Efficacité des contrôles douaniers et fiscaux (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8009,11 +8009,11 @@ Source des données  : DGAFP, bureau de la politique salariale et des rémunér
 
 Mode de calcul  : L’indicateur est le résultat du ratio entre les effectifs des agents ayant perçu effectivement le RIFSEEP (IFSE et CIA) dans l’année et les effectifs des corps devant adhérer au RIFSEEP (dénominateur).
 
-### INDICATEUR 1.2
-
-Nombre de corps de fonctionnaires relevant de l'Etat ou des établissements publics administratifs après des mesures de fusion ou de mise en extinction - ou par un alignement sur des dispositions statutaires communes (du point de vue de l'usager)
+### INDICATEUR 1.2 Nombre de corps de fonctionnaires relevant de l'Etat ou des établissements publics administratifs après des mesures de fusion ou de mise en extinction - ou par un alignement sur des dispositions statutaires communes
 
 <!-- tableau id=p194-t516 pages=194 -->
+(du point de vue de l'usager)
+
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Nombre total de corps actifs au 31 décembre de l'année | Nombre de corps | 299 | 299 | <=293 | 299 | 297 | <=299 |
@@ -8072,10 +8072,10 @@ Aussi, l’indicateur relatif à la part des corps régis par des dispositions s
 
 ### Optimiser la formation initiale des fonctionnaires
 
-### INDICATEUR 2.1
+### INDICATEUR 2.1 Dépenses consacrées à la formation initiale dans les IRA et à l'ENA
 
 <!-- tableau id=p196-t479 pages=196 -->
-Dépenses consacrées à la formation initiale dans les IRA et à l'ENA (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8118,10 +8118,10 @@ Néanmoins, cet indicateur est à manipuler avec prudence : il est difficilement
 
 ### Optimiser la réponse aux besoins des agents en matière d'action sociale
 
-### INDICATEUR 3.1
+### INDICATEUR 3.1 Coût de gestion des prestataires extérieurs chargés de la gestion de certaines prestations d'action sociale
 
 <!-- tableau id=p197-t536 pages=197 -->
-Coût de gestion des prestataires extérieurs chargés de la gestion de certaines prestations d'action sociale (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8139,10 +8139,10 @@ Les prestations d’action sociale concernées sont les chèques-vacances, le ch
 <!-- p. 198 -->
 <!-- entete-page: 198 Fonction publique Programme n° 148 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2019 -->
 
-### INDICATEUR 3.2
+### INDICATEUR 3.2 Coût moyen annuel de réservation d'une place en crèche
 
 <!-- tableau id=p198-t158 pages=198 -->
-Coût moyen annuel de réservation d'une place en crèche (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |

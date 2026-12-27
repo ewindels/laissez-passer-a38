@@ -745,9 +745,9 @@ Le taux de satisfaction des employeurs clients sur l’adaptation de l’offre d
 
 ### INDICATEUR 3.1 : Taux d’insertion dans l’emploi 6 mois après la sortie d’un contrat unique d’insertion
 
+<!-- tableau id=p025-t587 pages=25 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p025-t587 pages=25 -->
 indicateur de la mission
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée PAP 2014 | 2013 Réalisation | 2015 Cible PAP 2013 |
@@ -3262,9 +3262,9 @@ Les actions soutenues par les conventions de revitalisation sont des aides direc
 
 ### INDICATEUR 4.1 : Taux d’insertion dans l’emploi à l’issue du contrat d’apprentissage
 
+<!-- tableau id=p092-t512 pages=92 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p092-t512 pages=92 -->
 indicateur de la mission
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée PAP 2014 | 2013 Réalisation | 2015 Cible PAP 2013 |
@@ -5361,9 +5361,9 @@ A l’instar de l’indicateur 1.1, l’analyse de ces données est rendue diffi
 
 ### INDICATEUR 4.1 : Part des entreprises et des salariés concernés par une négociation collective
 
+<!-- tableau id=p151-t212 pages=151 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p151-t212 pages=151 -->
 indicateur de la mission
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée PAP 2014 | 2013 Réalisation | 2015 Cible PAP 2013 |
@@ -6495,9 +6495,9 @@ A la question "Pour chacun des organismes que vous avez contactés ou consultés
 
 ### INDICATEUR 2.1 : Ratio d’efficience bureautique
 
+<!-- tableau id=p187-t715 pages=187 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p187-t715 pages=187 -->
 indicateur transversal
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée PAP 2014 | 2013 Réalisation | 2015 Cible PAP 2013 |
@@ -6519,9 +6519,9 @@ En 2013, un nouveau changement de périmètre intègre dans le parc informatique
 
 ### INDICATEUR 2.2 : Ratio d’efficience de la gestion des ressources humaines
 
+<!-- tableau id=p188-t262 pages=188 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p188-t262 pages=188 -->
 indicateur transversal
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée PAP 2014 | 2013 Réalisation | 2015 Cible PAP 2013 |
@@ -6540,9 +6540,9 @@ Les effectifs intégralement gérés inclus dans le plafond d’emploi sont cons
 
 ### INDICATEUR 2.3 : Efficience de la gestion immobilière
 
+<!-- tableau id=p188-t518 pages=188 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p188-t518 pages=188 -->
 indicateur transversal
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée PAP 2014 | 2013 Réalisation | 2015 Cible PAP 2013 |
@@ -6619,9 +6619,9 @@ Le périmètre des effectifs de référence est le suivant :
 
 ### INDICATEUR 3.2 : Part des bénéficiaires de l’obligation d’emploi prévue par la loi n°87-517 du 10 juillet 1987
 
+<!-- tableau id=p190-t169 pages=190 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p190-t169 pages=190 -->
 indicateur transversal
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée PAP 2014 | 2013 Réalisation | 2015 Cible PAP 2013 |

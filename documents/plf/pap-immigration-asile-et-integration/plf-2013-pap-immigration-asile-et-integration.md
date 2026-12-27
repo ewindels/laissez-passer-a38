@@ -430,9 +430,9 @@ Le ministère a signé le 9 décembre 2008, avec l'OFPRA, un contrat d'objectifs
 
 ### INDICATEUR 2.1 : Délai de l’examen d’une demande d’asile par l’OFPRA
 
+<!-- tableau id=p021-t501 pages=21 -->
 (du point de vue de l’usager)
 
-<!-- tableau id=p021-t501 pages=21 -->
 indicateur de la mission
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |
@@ -1564,9 +1564,9 @@ La très grande majorité des migrants primo-arrivants signataires du contrat d'
 
 ### INDICATEUR 1.1 : Taux d’étrangers (non francophones) bénéficiaires d’une prescription linguistique dans le cadre du contrat d’accueil et d’intégration qui obtiennent un titre attestant de leur niveau en langue française
 
+<!-- tableau id=p057-t169 pages=57 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p057-t169 pages=57 -->
 indicateur de la mission
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |

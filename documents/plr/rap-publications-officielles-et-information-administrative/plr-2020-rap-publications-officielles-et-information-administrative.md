@@ -511,10 +511,10 @@ Commentaires : cet indicateur répond à la recommandation de développer et de
 
 Cet indicateur composite permet d’avoir une meilleure mesure du trafic sur le site et de ses services.
 
-### INDICATEUR
+### INDICATEUR 1.2 – Optimiser et sécuriser la production du Journal officiel (JO)
 
 <!-- tableau id=p022-t516 pages=22 -->
-1.2 – Optimiser et sécuriser la production du Journal officiel (JO) (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -529,10 +529,10 @@ Mode de calcul  : le nombre de rectificatifs publiés au Journal officiel imput
 
 Commentaires : les rectificatifs imputables à la DILA sont à mettre en relation avec le nombre total de textes publiés et au regard de l’urgence avec laquelle il faut les publier (du jour au lendemain, ce qui correspond au délai de rigueur). À noter qu’un rectificatif peut être «  mixte », c’est-à-dire correspondre à plusieurs erreurs imputables à la DILA et aux ministères ; dans ce cas, ces erreurs sont également prises en compte. STILA est la plateforme de production du système de l’information légale et administrative. Cet outil vise à améliorer l’accès au droit, notamment par la production sécurisée et la diffusion du JO Lois et décrets sur le site legifrance.gouv.fr dans les délais impartis.
 
-### INDICATEUR
+### INDICATEUR 1.3 – Développer l'édition numérique
 
 <!-- tableau id=p022-t759 pages=22 -->
-1.3 – Développer l'édition numérique (du point de vue de l'usager)
+(du point de vue de l'usager)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1204,10 +1204,10 @@ Au dénominateur : nombre total de postes de travail (fixes et portables) gér�
 
 Commentaires : Depuis le 1er janvier 2016, l’assistance bureautique est sous-traitée auprès d’un prestataire extérieur. La DILA a gardé la charge de l’achat de ses postes informatiques.
 
-### INDICATEUR
+### INDICATEUR 1.2 – Ratio d'efficience de la gestion des ressources humaines
 
 <!-- tableau id=p042-t498 pages=42 -->
-1.2 – Ratio d'efficience de la gestion des ressources humaines (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1222,10 +1222,10 @@ Mode de calcul : au numérateur, les effectifs gérants et au dénominateur les
 
 Commentaires : Le ratio interministériel d’efficience de la gestion des ressources humaines rapporte les effectifs gérants (en ETPT), consacrant la majeure partie de leur temps à la gestion des RH (pilotage, recrutements, administration, formation, paye, conditions de travail…), aux effectifs gérés, soit la moyenne du nombre de fiches de paie établies, y compris les personnels temporaires.
 
-### INDICATEUR
+### INDICATEUR 1.3 – Part des bénéficiaires de l'obligation d'emploi prévue par la loi n° 87-517 du 10 juillet 1987
 
 <!-- tableau id=p042-t717 pages=42 -->
-1.3 – Part des bénéficiaires de l'obligation d'emploi prévue par la loi n° 87-517 du 10 juillet 1987 (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1293,10 +1293,10 @@ Outre sa participation au « duoday » et des actions de sensibilisation des p
 
 ### 2 – Rationaliser l'occupation du parc immobilier
 
-### INDICATEUR
+### INDICATEUR 2.1 – Efficience de la gestion immobilière
 
 <!-- tableau id=p045-t209 pages=45 -->
-2.1 – Efficience de la gestion immobilière (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |

@@ -1051,9 +1051,9 @@ Sur les thématiques liées au dépistage du cancer du sein et au diagnostic du 
 
 ### INDICATEUR 2.1 : Proportion de découvertes de séropositivité diagnostiquées à un stade de SIDA
 
+<!-- tableau id=p046-t504 pages=46 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p046-t504 pages=46 -->
 indicateur de la mission
 
 |  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision actualisée | 2012 Prévision | 2013 Cible |
@@ -1099,9 +1099,9 @@ Enfin, les données collectées s’arrêtent au 30 septembre 2010. Il manque do
 
 ### INDICATEUR 2.2 : Taux de participation au dépistage organisé du cancer du sein pour les femmes de 50 à 74 ans
 
+<!-- tableau id=p047-t481 pages=47 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p047-t481 pages=47 -->
 indicateur de la mission
 
 |  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision actualisée | 2012 Prévision | 2013 Cible |
@@ -1147,9 +1147,9 @@ Source des données : Institut national de la statistique et des études économ
 
 ### INDICATEUR 2.3 : Consommation annuelle d’alcool par habitant de plus de 15 ans
 
+<!-- tableau id=p048-t387 pages=48 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p048-t387 pages=48 -->
 indicateur de la mission
 
 |  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision actualisée | 2012 Prévision | 2013 Cible |

@@ -492,9 +492,9 @@ Les autres lignes du chiffre d’affaires de l’AFP connaissent un tassement d�
 
 ### INDICATEUR 2.1 : Diffusion des titres aidés
 
+<!-- tableau id=p022-t478 pages=22 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p022-t478 pages=22 -->
 indicateur de la mission
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée PAP 2014 | 2013 Réalisation | 2015 Cible PAP 2013 |
@@ -512,9 +512,9 @@ Le premier sous indicateur présente la diffusion payée annuelle (France + étr
 
 ### INDICATEUR 2.2 : Développement du portage de la presse
 
+<!-- tableau id=p023-t157 pages=23 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p023-t157 pages=23 -->
 indicateur de la mission
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée PAP 2014 | 2013 Réalisation | 2015 Cible PAP 2013 |
@@ -3818,9 +3818,9 @@ La légère baisse de cet indicateur en 2013 par rapport à la prévision s’ex
 
 ### INDICATEUR 2.1 : Audience réelle
 
+<!-- tableau id=p119-t386 pages=119 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p119-t386 pages=119 -->
 indicateur de la mission
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée PAP 2014 | 2013 Réalisation | 2015 Cible PAP 2013 |

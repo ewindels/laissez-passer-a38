@@ -413,9 +413,9 @@ Le projet agro-écologique pour la France place la double performance économiqu
 
 ### INDICATEUR 1.1 : Part des superficies cultivées en agriculture biologique dans la superficie agricole utilisée (S.A.U)
 
+<!-- tableau id=p020-t566 pages=20 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p020-t566 pages=20 -->
 indicateur de la mission
 
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée | 2015 Prévision | 2017 Cible |
@@ -490,9 +490,9 @@ Cet objectif correspond à la mise en œuvre de la politique en faveur des terri
 
 ### INDICATEUR 2.1 : Taux de renouvellement des chefs d’exploitation
 
+<!-- tableau id=p022-t613 pages=22 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p022-t613 pages=22 -->
 indicateur de la mission
 
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée | 2015 Prévision | 2017 Cible |
@@ -3547,9 +3547,9 @@ Ces indicateurs mettent en lumière la capacité du ministère à jouer un rôle
 
 ### INDICATEUR 1.1 : Maîtrise de l’utilisation des pesticides et des antibiotiques
 
+<!-- tableau id=p113-t528 pages=113 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p113-t528 pages=113 -->
 indicateur de la mission
 
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée | 2015 Prévision | 2017 Cible |
@@ -5238,9 +5238,9 @@ Le ministère soutient des missions essentielles pour l’action portée par l�
 
 ### INDICATEUR 2.1 : Efficience de la gestion des ressources humaines
 
+<!-- tableau id=p161-t559 pages=161 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p161-t559 pages=161 -->
 indicateur transversal
 
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée | 2015 Prévision | 2017 Cible |
@@ -5290,9 +5290,9 @@ Les effectifs relevant du programme 215 (services déconcentrés) sont répartis
 
 ### INDICATEUR 2.3 : Part des bénéficiaires de l’obligation d’emploi prévue par la loi n° 87-517 du 10 juillet 1987
 
+<!-- tableau id=p162-t564 pages=162 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p162-t564 pages=162 -->
 indicateur transversal
 
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée | 2015 Prévision | 2017 Cible |
@@ -5319,9 +5319,9 @@ Les modes de gouvernance des fonctions immobilières, informatiques et achats on
 
 ### INDICATEUR 3.1 : Efficience de la fonction immobilière
 
+<!-- tableau id=p163-t318 pages=163 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p163-t318 pages=163 -->
 indicateur transversal
 
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée | 2015 Prévision | 2017 Cible |
@@ -5348,9 +5348,9 @@ Suite à la décision d’abandon du projet Picpus en début d’année 2013, un
 
 ### INDICATEUR 3.2 : Efficience de la fonction achat
 
+<!-- tableau id=p163-t607 pages=163 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p163-t607 pages=163 -->
 indicateur transversal
 
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée | 2015 Prévision | 2017 Cible |
@@ -5376,9 +5376,9 @@ D’importants enjeux s’attachent à la modernisation de la politique des acha
 
 ### INDICATEUR 3.3 : Ratio d’efficience bureautique
 
+<!-- tableau id=p164-t329 pages=164 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p164-t329 pages=164 -->
 indicateur transversal
 
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée | 2015 Prévision | 2017 Cible |

@@ -688,9 +688,9 @@ Dans le but d’améliorer l’accès à l’emploi durable, la diversité des o
 
 #### INDICATEUR 3.1 : Taux d’insertion dans l’emploi 6 mois après la sortie d’un contrat unique d’insertion
 
+<!-- tableau id=p026-t157 pages=26 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p026-t157 pages=26 -->
 indicateur de la mission
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée | 2014 Prévision | 2015 Cible |
@@ -2962,9 +2962,9 @@ Le développement de liens entre le système de formation initiale ou continue, 
 
 #### INDICATEUR 4.1 : Taux d’insertion dans l’emploi à l’issue du contrat d’apprentissage
 
+<!-- tableau id=p090-t157 pages=90 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p090-t157 pages=90 -->
 indicateur de la mission
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée | 2014 Prévision | 2015 Cible |
@@ -4705,9 +4705,9 @@ Le droit conventionnel est appelé à prendre une part accrue dans l’élaborat
 
 #### INDICATEUR 4.1 : Part des entreprises et des salariés concernés par une négociation collective
 
+<!-- tableau id=p141-t157 pages=141 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p141-t157 pages=141 -->
 indicateur de la mission
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée | 2014 Prévision | 2015 Cible |
@@ -5697,9 +5697,9 @@ Une démarche pluriannuelle d’optimisation des moyens alloués et de rationali
 
 #### INDICATEUR 1.1 : Ratio d’efficience bureautique
 
+<!-- tableau id=p170-t392 pages=170 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p170-t392 pages=170 -->
 indicateur transversal
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée | 2014 Prévision | 2015 Cible |
@@ -5725,9 +5725,9 @@ La prévision 2014 et la cible 2015 pourront être amenées à évoluer afin de 
 
 #### INDICATEUR 1.2 : Ratio d’efficience de la gestion des ressources humaines
 
+<!-- tableau id=p171-t157 pages=171 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p171-t157 pages=171 -->
 indicateur transversal
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée | 2014 Prévision | 2015 Cible |
@@ -5748,9 +5748,9 @@ L’amélioration du ratio s’appuie sur les processus de mutualisation des fon
 
 #### INDICATEUR 1.3 : Efficience de la gestion immobilière
 
+<!-- tableau id=p171-t436 pages=171 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p171-t436 pages=171 -->
 indicateur transversal
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée | 2014 Prévision | 2015 Cible |
@@ -5807,9 +5807,9 @@ La valeur de cet indicateur en 2012 (16 régions concernées) confirme l’amél
 
 #### INDICATEUR 2.2 : Part des bénéficiaires de l’obligation d’emploi prévue par la loi n°87-517 du 10 juillet 1987
 
+<!-- tableau id=p173-t169 pages=173 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p173-t169 pages=173 -->
 indicateur transversal
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée | 2014 Prévision | 2015 Cible |

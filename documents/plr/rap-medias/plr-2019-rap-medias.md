@@ -460,10 +460,10 @@ Le chiffre d’affaires des régions hors Europe exclut la France, l’Europe, e
 
 Sources des données  : AFP.
 
-### INDICATEUR 1.2
+### INDICATEUR 1.2 Croissance des charges
 
 <!-- tableau id=p021-t593 pages=21 -->
-Croissance des charges (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -542,10 +542,10 @@ Le sous-indicateur 2.1.2 quantifie l’évolution du nombre de visites des sites
 
 ### Améliorer le ciblage et l'efficacité des dispositifs d'aide
 
-### INDICATEUR 3.1
+### INDICATEUR 3.1 Effet de levier des aides directes d'investissement à la presse
 
 <!-- tableau id=p024-t208 pages=24 -->
-Effet de levier des aides directes d'investissement à la presse (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -558,10 +558,10 @@ L’effet de levier de l’aide à l’investissement du fonds stratégique pour
 
 Source des données : DGMIC
 
-### INDICATEUR 3.2
+### INDICATEUR 3.2 Part de l'aide publique globale accordée à la presse d'information politique et générale
 
 <!-- tableau id=p024-t414 pages=24 -->
-Part de l'aide publique globale accordée à la presse d'information politique et générale (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -589,10 +589,10 @@ En 2019, 99 % des aides directes ont profité aux titres d’information politi
 
 ### Soutenir les efforts des radios associatives dans leurs missions sociales de proximité
 
-### INDICATEUR 4.1
+### INDICATEUR 4.1 Part des subventions sélectives au sein du Fonds de soutien à l'expression radiophonique
 
 <!-- tableau id=p025-t296 pages=25 -->
-Part des subventions sélectives au sein du Fonds de soutien à l'expression radiophonique (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1887,10 +1887,10 @@ Sources des données :
 
 3e ligne : Rapports annuels des bibliothèques municipales traités dans la base de données du Service du livre et de la lecture.
 
-### INDICATEUR 1.2
+### INDICATEUR 1.2 Amélioration de l'accès au document écrit
 
 <!-- tableau id=p062-t582 pages=62 -->
-Amélioration de l'accès au document écrit (du point de vue de l'usager)
+(du point de vue de l'usager)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1931,10 +1931,10 @@ De manière générale, la tendance de fond en matière de fréquentation des bi
 
 ### Soutenir la création et la diffusion du livre
 
-### INDICATEUR 2.1
+### INDICATEUR 2.1 Renouvellement de la création éditoriale
 
 <!-- tableau id=p064-t219 pages=64 -->
-Renouvellement de la création éditoriale (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1952,10 +1952,10 @@ Sources des données :
 
 2e ligne : base bibliographique Electre. La classification Dewey, utilisée par la base bibliographique Electre, qui recense tous les ouvrages commercialisés en France, permet de cerner finement les secteurs considérés comme relevant de la vente lente : art et bibliophilie, littérature classique, littérature étrangère, littérature scientifique et technique, philosophie, sciences humaines et sociales, poésie et théâtre.
 
-### INDICATEUR 2.2
+### INDICATEUR 2.2 Part de marché des librairies indépendantes
 
 <!-- tableau id=p064-t497 pages=64 -->
-Part de marché des librairies indépendantes (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |

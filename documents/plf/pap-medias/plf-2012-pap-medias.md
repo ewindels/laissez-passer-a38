@@ -712,9 +712,9 @@ La cible 2013 et les prévisions 2012 laissent présager la poursuite du dévelo
 
 ### INDICATEUR 2.1 : Diffusion des titres aidés
 
+<!-- tableau id=p033-t157 pages=33 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p033-t157 pages=33 -->
 indicateur de la mission
 
 |  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision actualisée | 2012 Prévision | 2013 Cible |
@@ -731,9 +731,9 @@ Sources des données : Tableaux de suivi des éditeurs - validation par l’OJD 
 
 ### INDICATEUR 2.2 : Développement du portage de la presse
 
+<!-- tableau id=p033-t386 pages=33 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p033-t386 pages=33 -->
 indicateur de la mission
 
 |  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision actualisée | 2012 Prévision | 2013 Cible |
@@ -3844,9 +3844,9 @@ Ce nouvel indicateur mesure le nombre de vidéos vues sur les sites de France 24
 
 ### INDICATEUR 2.1 : Audience réelle
 
+<!-- tableau id=p134-t431 pages=134 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p134-t431 pages=134 -->
 indicateur de la mission
 
 | Audience réelle | Unité › % audience | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision actualisée | 2012 Prévision | 2013 Cible |

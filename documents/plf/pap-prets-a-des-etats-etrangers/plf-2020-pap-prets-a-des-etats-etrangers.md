@@ -335,10 +335,10 @@ Compte tenu de la multiplicité des secteurs d’intervention, de la grande vari
 
 Chaque engagement de financement pour un projet donne lieu à la signature d’un protocole de prêt entre la France et le pays bénéficiaire. Dans une étape ultérieure, « l’imputation » du contrat qui déclenche les décaissements matérialise l’accord intervenu entre les deux États parties prenantes afin d’utiliser les financements prévus pour la réalisation du projet. L’indicateur rend compte de la mobilisation effective des fonds correspondant aux engagements de financement signés. Outre les critères relevant du projet, différents facteurs exogènes (évolution de la conjoncture économique dans les pays concernés, forte concurrence internationale, déroulement des procédures d’approbation locales, délais de passation des marchés, etc.) conditionnent pour une large part la concrétisation de ces décisions, notamment en termes de délais. Ces circonstances expliquent également la variabilité annuelle du nombre de projets imputés. Le levier d’action du responsable de programme réside dans l’instruction, la sélection et le suivi des projets.
 
-### INDICATEUR
+### INDICATEUR Pourcentage de protocoles de prêt signés au cours de l'année n-2 ayant donné lieu à l'imputation d'un contrat dans les deux ans après la signature.
 
 <!-- tableau id=p017-t533 pages=17 -->
-Pourcentage de protocoles de prêt signés au cours de l'année n-2 ayant donné lieu à l'imputation d'un contrat dans les deux ans après la signature. (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -622,10 +622,10 @@ En effet, après le point d’achèvement, plusieurs facteurs sont susceptibles 
 
 Le périmètre de l’indicateur comprend 28 pays.
 
-### INDICATEUR
+### INDICATEUR Pourcentage de pays dont la soutenabilité de la dette a été rétablie par l'initiative en faveur des pays pauvres très endettés
 
 <!-- tableau id=p029-t547 pages=29 -->
-Pourcentage de pays dont la soutenabilité de la dette a été rétablie par l'initiative en faveur des pays pauvres très endettés (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |

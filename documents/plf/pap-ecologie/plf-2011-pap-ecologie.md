@@ -10349,9 +10349,9 @@ Afin de limiter l’exposition des personnes, des biens et de l’environnement 
 
 ##### INDICATEUR 1.1 : Nombre total pondéré de contrôles des installations classées sur effectif de l’inspection (en ETPT)
 
+<!-- tableau id=p352-t512 pages=352 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p352-t512 pages=352 -->
 indicateur de la mission
 
 |  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision actualisée | 2011 Prévision | 2013 Cible |
@@ -10439,9 +10439,9 @@ Le MEEDDM évalue en amont la dangerosité et l’impact des substances et produ
 
 ##### INDICATEUR 2.1 : Collecte sélective et recyclage des déchets ménagers
 
+<!-- tableau id=p354-t567 pages=354 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p354-t567 pages=354 -->
 indicateur de la mission
 
 |  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision actualisée | 2011 Prévision | 2013 Cible |
@@ -15182,9 +15182,9 @@ La politique de sensibilisation, de mobilisation et d’accompagnement des pouvo
 
 ##### INDICATEUR 1.1 : Mise en oeuvre de la stratégie nationale de développement durable
 
+<!-- tableau id=p500-t411 pages=500 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p500-t411 pages=500 -->
 indicateur de la mission
 
 |  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision actualisée | 2011 Prévision | 2013 Cible |

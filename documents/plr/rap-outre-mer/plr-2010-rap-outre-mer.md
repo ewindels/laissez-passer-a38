@@ -692,9 +692,9 @@ ACTION n° 02 : Aide à l’insertion et à la qualification professionnelle
 
 ### INDICATEUR 1.1 : Impact des exonérations de cotisations patronales de sécurité sociale sur l’évolution des effectifs salariés dans les DOM
 
+<!-- tableau id=p028-t277 pages=28 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p028-t277 pages=28 -->
 indicateur de la mission
 
 |  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision mi 2010 | 2010 Réalisation | 2011 Cible PAP 2010 |
@@ -731,9 +731,9 @@ L’année 2010 est marquée par l’entrée en vigueur progressive de la loi po
 
 ### INDICATEUR 2.1 : Taux d’insertion des volontaires du SMA en fin de contrat
 
+<!-- tableau id=p030-t224 pages=30 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p030-t224 pages=30 -->
 indicateur de la mission
 
 |  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision mi 2010 | 2010 Réalisation | 2013 Cible PAP 2010 |

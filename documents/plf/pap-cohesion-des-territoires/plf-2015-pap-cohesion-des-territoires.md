@@ -393,9 +393,9 @@ La prévision de réalisation 2014 est actualisée sur la base d’une meilleure
 
 #### INDICATEUR 1.2 : Proportion des personnes hébergées ou logées suite à une demande adressée au SIAO (service intégré d’accueil et d’orientation)
 
+<!-- tableau id=p020-t688 pages=20 -->
 (du point de vue de l’usager)
 
-<!-- tableau id=p020-t688 pages=20 -->
 indicateur de la mission
 
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée | 2015 Prévision | 2017 Cible |
@@ -1200,9 +1200,9 @@ Les aides personnelles au logement visent à diminuer les dépenses de logement 
 
 #### INDICATEUR 1.1 : Taux d’effort net médian des ménages en locatif ordinaire ou en accession selon la configuration familiale et le type de parc
 
+<!-- tableau id=p049-t433 pages=49 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p049-t433 pages=49 -->
 indicateur de la mission
 
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée | 2015 Prévision | 2017 Cible |
@@ -1995,9 +1995,9 @@ Les aides accordées par l’État, qu'elles soient ciblées en direction de pop
 
 #### INDICATEUR 1.1 : Fluidité du parc de logements sociaux
 
+<!-- tableau id=p072-t652 pages=72-73 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p072-t652 pages=72-73 -->
 indicateur de la mission
 
 | 1.1.1 - Pression de la demande sur le logement social | Unité | 2012 Réalisation s. o. | 2013 Réalisation s. o. | 2014 Prévision PAP 2014 s. o. | 2014 Prévision actualisée s. o. | 2015 Prévision s. o. | 2017 Cible s. o. |

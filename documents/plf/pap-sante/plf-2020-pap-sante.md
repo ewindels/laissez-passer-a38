@@ -476,10 +476,10 @@ Les indicateurs retenus pour cet objectif participent de cette dynamique avec no
 
 En effet, le tabagisme est l’un des déterminants majeurs des maladies chroniques non transmissibles. Il est ainsi responsable de 75 000 décès par an dont 46 000 décès par cancers mais également 17 000 décès par maladie cardiovasculaire et 12 000 par maladie respiratoire. Le plan national de lutte, contre le tabac 2018-2022 répond ainsi à l’enjeu de lutter contre ce fléau de santé publique et les risques qui lui sont associés.
 
-### INDICATEUR
+### INDICATEUR Taux de couverture vaccinale contre la grippe chez les personnes de 65 ans et plus
 
 <!-- tableau id=p019-t581 pages=19 -->
-Taux de couverture vaccinale contre la grippe chez les personnes de 65 ans et plus (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -513,10 +513,10 @@ Afin de renforcer le réflexe de vaccination, il convient de poursuivre les acti
 
 - La simplification du parcours vaccinal dont la généralisation de la vaccination par les pharmaciens dès la saison 2019/2020.
 
-### INDICATEUR
+### INDICATEUR Taux de participation au dépistage organisé du cancer colorectal pour les personnes de 50 ans à 74 ans
 
 <!-- tableau id=p020-t406 pages=20 -->
-Taux de participation au dépistage organisé du cancer colorectal pour les personnes de 50 ans à 74 ans (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -554,10 +554,10 @@ Afin d'atteindre la cible, plusieurs opérations de communication/sensibilisatio
 
 Une réflexion visant l’augmentation de la participation est en cours, en s’appuyant sur une évolution des stratégies ou des modalités de ce dépistage.
 
-### INDICATEUR
+### INDICATEUR Prévalence du tabagisme quotidien en population de 18 ans à 75 ans
 
 <!-- tableau id=p021-t345 pages=21 -->
-Prévalence du tabagisme quotidien en population de 18 ans à 75 ans (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -601,10 +601,10 @@ Le déploiement de la politique de sécurité sanitaire vise à réduire au maxi
 
 La mesure du délai de prise en compte des signalements s’inscrit dans le cadre de la démarche de certification ISO 9001 engagée par le ministère.
 
-### INDICATEUR
+### INDICATEUR Pourcentage d'unités de distribution d'eau potable présentant des dépassements des limites de qualité microbiologique
 
 <!-- tableau id=p022-t414 pages=22 -->
-Pourcentage d'unités de distribution d'eau potable présentant des dépassements des limites de qualité microbiologique (du point de vue de l'usager)
+(du point de vue de l'usager)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -642,10 +642,10 @@ L’amélioration continue de la qualité microbiologique de l’eau distribuée
 
 Les leviers d’action permettant d’obtenir cette amélioration reposent en outre sur la mobilisation des collectivités locales et des distributeurs d’eau, par la mise en œuvre de mesures de prévention et de plans de gestion de la sécurité sanitaire des eaux et le renforcement du contrôle sanitaire (programme d’analyses, inspections et injonctions). Ils s’inscrivent notamment dans le cadre du plan national santé-environnement et des plans régionaux en santé-environnement.
 
-### INDICATEUR
+### INDICATEUR Pourcentage de signalements traités en 1h
 
 <!-- tableau id=p023-t395 pages=23 -->
-Pourcentage de signalements traités en 1h (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -679,10 +679,10 @@ Ce maintien de la cible respecte le cadre de la politique de qualité mise en œ
 <!-- p. 24 -->
 <!-- entete-page: 24 Prévention sécurité sanitaire et offre de soins Programme n° 204 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2020 -->
 
-### INDICATEUR
+### INDICATEUR Délai de traitement des autorisations de mise sur le marché (AMM)
 
 <!-- tableau id=p024-t158 pages=24 -->
-Délai de traitement des autorisations de mise sur le marché (AMM) (du point de vue de l'usager)
+(du point de vue de l'usager)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1921,10 +1921,10 @@ La centralisation de l’instruction des demandes d’AME en métropole dans les
 
 S’agissant de l’instruction des demandes en Outre-Mer, la CGSS de Guyane, dont le territoire concentre 90 % des bénéficiaires de l’AME en Outre-Mer, poursuit en 2019 ses efforts de réduction des délais de traitement des dossiers, qui s’établissent en moyenne à 44 jours au premier trimestre, par rapport à 59 jours au trimestre précédent soit une baisse de 25 %.
 
-### INDICATEUR
+### INDICATEUR Pourcentage des dossiers d'aide médicale de l'Etat contrôlés
 
 <!-- tableau id=p061-t714 pages=61 -->
-Pourcentage des dossiers d'aide médicale de l'Etat contrôlés (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1960,10 +1960,10 @@ Une éventuelle progression du taux de dossiers contrôlés sur les prochaines a
 
 ### Réduire les délais de présentation et de paiement des offres d'indemnisation du FIVA
 
-### INDICATEUR
+### INDICATEUR Pourcentage des décisions présentées aux victimes de pathologies graves dans le délai légal de six mois
 
 <!-- tableau id=p062-t638 pages=62 -->
-Pourcentage des décisions présentées aux victimes de pathologies graves dans le délai légal de six mois (du point de vue de l'usager)
+(du point de vue de l'usager)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1995,10 +1995,10 @@ La prévision de réalisation de cet indicateur, soit 80 %, est légèrement inf
 
 - ceux inhérents à la reconnaissance en maladie professionnelle (MP) des victimes par les organismes de sécurité sociale (OSS) sur lesquels le FIVA n’a que peu de prise. En effet, lorsqu’une procédure de reconnaissance en maladie professionnelle est en cours ou lorsque la rente servie à ce titre n’a pas encore été notifiée par l’OSS, le FIVA réalise une offre partielle pour les préjudices extrapatrimoniaux[1] autres que l’incapacité fonctionnelle qui, quant à elle, sera indemnisée dans un second temps par une offre complémentaire après réception de la notification de rente de l’OSS. Hors offres complémentaires, la proportion des décisions présentées dans le délai légal a atteint 87 % en 2018. Ainsi, sans ce facteur exogène qui dégrade l’indicateur de 9 points, la cible retenue pour 2018 aurait quasiment été atteinte.
 
-### INDICATEUR
+### INDICATEUR Pourcentage des offres payées dans le délai réglementaire de deux mois
 
 <!-- tableau id=p063-t547 pages=63 -->
-Pourcentage des offres payées dans le délai réglementaire de deux mois (du point de vue de l'usager)
+(du point de vue de l'usager)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |

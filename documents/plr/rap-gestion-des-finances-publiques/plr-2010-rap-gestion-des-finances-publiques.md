@@ -1293,9 +1293,9 @@ ACTION n° 09 : Soutien
 
 ###### INDICATEUR 1.1 : Déploiement du guichet fiscal unifié
 
+<!-- tableau id=p044-t265 pages=44 -->
 (du point de vue de l’usager)
 
-<!-- tableau id=p044-t265 pages=44 -->
 indicateur de la mission
 
 |  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision mi 2010 | 2010 Réalisation | 2011 Cible PAP 2010 |
@@ -4876,9 +4876,9 @@ ACTION n° 08 : Régulation des jeux en ligne
 
 ###### INDICATEUR 1.1 : Taux de mesures RGPP sur leur trajectoire nominale
 
+<!-- tableau id=p141-t265 pages=141 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p141-t265 pages=141 -->
 indicateur de la mission
 
 |  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision mi 2010 | 2010 Réalisation | 2012 Cible PAP 2010 |
@@ -10235,9 +10235,9 @@ Les saisies de contrefaçons restent à un niveau élevé (6,2 millions d’arti
 
 ###### INDICATEUR 2.1 : Délai moyen d’immobilisation des marchandises dédouanées dans la journée
 
+<!-- tableau id=p283-t501 pages=283 -->
 (du point de vue de l’usager)
 
-<!-- tableau id=p283-t501 pages=283 -->
 indicateur de la mission
 
 |  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision mi 2010 | 2010 Réalisation | 2011 Cible PAP 2010 |
@@ -12284,9 +12284,9 @@ Le degré d’avancement est apprécié sur trois points :
 
 ###### INDICATEUR 1.2 : Part de l’encadrement concernée par le dispositif de rémunération à la performance
 
+<!-- tableau id=p338-t529 pages=338 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p338-t529 pages=338 -->
 indicateur de la mission
 
 |  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision mi 2010 | 2010 Réalisation | 2012 Cible PAP 2010 |

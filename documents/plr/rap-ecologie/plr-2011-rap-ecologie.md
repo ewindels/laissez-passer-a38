@@ -13127,9 +13127,9 @@ ACTION n° 11 : Gestion de l’après-mine et travaux de mise en sécurité, ind
 
 #### INDICATEUR 1.1 : Nombre total pondéré de contrôles des installations classées sur effectif de l’inspection (en ETPT)
 
+<!-- tableau id=p384-t289 pages=384 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p384-t289 pages=384 -->
 indicateur de la mission
 
 |  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision mi 2011 | 2011 Réalisation | 2013 Cible PAP 2011 |
@@ -13237,9 +13237,9 @@ Un nombre significatif de PPRT a pu être approuvé en 2011. Bien que l’object
 
 #### INDICATEUR 2.1 : Collecte sélective et recyclage des déchets ménagers
 
+<!-- tableau id=p386-t686 pages=386 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p386-t686 pages=386 -->
 indicateur de la mission
 
 |  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision mi 2011 | 2011 Réalisation | 2013 Cible PAP 2011 |
@@ -18701,9 +18701,9 @@ ACTION n° 26 : Autorité de contrôle des nuisances aéroportuaires (ACNUSA)
 
 #### INDICATEUR 1.1 : Mise en oeuvre de la stratégie nationale de développement durable
 
+<!-- tableau id=p534-t265 pages=534 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p534-t265 pages=534 -->
 indicateur de la mission
 
 |  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision mi 2011 | 2011 Réalisation | 2013 Cible PAP 2011 |

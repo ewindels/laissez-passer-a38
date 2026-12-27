@@ -441,9 +441,9 @@ Choix de l’indicateur n° 1.3 : l’indicateur doit permettre de quantifier le
 
 ### INDICATEUR 1.1 : Part des foyers allocataires du RSA sans emploi dont au moins un des membres reprend une activité
 
+<!-- tableau id=p021-t571 pages=21 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p021-t571 pages=21 -->
 indicateur de la mission
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée | 2014 Prévision | 2015 Cible |
@@ -1452,9 +1452,9 @@ Les prévisions relatives aux résultats des taux de sorties ainsi que les cible
 
 ### INDICATEUR 3.2 : Coût moyen par département des mesures de protection exercées par les services tutélaires
 
+<!-- tableau id=p052-t169 pages=52 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p052-t169 pages=52 -->
 indicateur de la mission
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée | 2014 Prévision | 2015 Cible |
@@ -2321,9 +2321,9 @@ Outre qu’ils sont déterminants pour la satisfaction des usagers, le suivi de 
 
 ### INDICATEUR 1.1 : Qualité des processus de décision des maisons départementales des personnes handicapées (MDPH)
 
+<!-- tableau id=p079-t587 pages=79 -->
 (du point de vue de l’usager)
 
-<!-- tableau id=p079-t587 pages=79 -->
 indicateur de la mission
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée | 2014 Prévision | 2015 Cible |
@@ -4389,9 +4389,9 @@ Le contexte général de la modernisation de l’action publique, et en particul
 
 ### INDICATEUR 1.1 : Ratio d’efficience de la gestion des ressources humaines
 
+<!-- tableau id=p146-t698 pages=146 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p146-t698 pages=146 -->
 indicateur transversal
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée | 2014 Prévision | 2015 Cible |
@@ -4417,9 +4417,9 @@ Les services des ressources humaines des ministères sociaux se préparent à un
 
 ### INDICATEUR 1.2 : Part des bénéficiaires de l’obligation d’emploi prévue par la loi n°87-517 du 10 juillet 1987
 
+<!-- tableau id=p147-t471 pages=147 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p147-t471 pages=147 -->
 indicateur transversal
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée | 2014 Prévision | 2015 Cible |
@@ -4477,9 +4477,9 @@ Cet indicateur interministériel permet la déclinaison au niveau des ministère
 
 ### INDICATEUR 2.1 : Ratio d’efficience bureautique
 
+<!-- tableau id=p149-t498 pages=149 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p149-t498 pages=149 -->
 indicateur transversal
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée | 2014 Prévision | 2015 Cible |
@@ -4531,9 +4531,9 @@ Les principaux axes poursuivis sont :
 
 ### INDICATEUR 2.3 : Efficience de la gestion immobilière
 
+<!-- tableau id=p150-t750 pages=150 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p150-t750 pages=150 -->
 indicateur transversal
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée | 2014 Prévision | 2015 Cible |
@@ -4554,9 +4554,9 @@ En 2014, le périmètre immobilier sera reconcentré sur le site Duquesne avec u
 
 ### INDICATEUR 2.4 : Taux d’occupation des locaux
 
+<!-- tableau id=p151-t414 pages=151 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p151-t414 pages=151 -->
 indicateur transversal
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée | 2014 Prévision | 2015 Cible |
@@ -4584,9 +4584,9 @@ Pour les agences régionales de santé (ARS) La cible fixée à 13,8 m² pour 20
 
 ### INDICATEUR 2.5 : Indicateur d’efficience de la fonction achat
 
+<!-- tableau id=p152-t232 pages=152 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p152-t232 pages=152 -->
 indicateur transversal
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée | 2014 Prévision | 2015 Cible |
@@ -4611,9 +4611,9 @@ Concernant le domaine des statistiques (géré au sein du ministère par la DREE
 
 ### INDICATEUR 3.1 : Délai d’application des textes
 
+<!-- tableau id=p153-t269 pages=153 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p153-t269 pages=153 -->
 indicateur transversal
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée | 2014 Prévision | 2015 Cible |

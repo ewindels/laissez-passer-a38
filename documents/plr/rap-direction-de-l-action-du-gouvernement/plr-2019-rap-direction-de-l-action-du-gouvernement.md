@@ -648,10 +648,10 @@ Plusieurs facteurs peuvent concourir aux retards de transposition qui peuvent �
 
 ### Améliorer l'information du citoyen sur les actions du Gouvernement
 
-### INDICATEUR 2.1
+### INDICATEUR 2.1 Niveau d'information sur l'action du gouvernement
 
 <!-- tableau id=p021-t441 pages=21 -->
-Niveau d'information sur l'action du gouvernement (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -694,10 +694,10 @@ Suite à la mise en ligne de nouveaux sites gouvernementaux, la toile gouverneme
 
 - 542 sites de services déconcentrés (ambassades, académies, préfectures départementales et régionales, etc.).
 
-### INDICATEUR 2.2
+### INDICATEUR 2.2 Niveau de connaissance des citoyens sur le danger des drogues
 
 <!-- tableau id=p022-t216 pages=22 -->
-Niveau de connaissance des citoyens sur le danger des drogues (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -757,10 +757,10 @@ Pour relayer un discours public sans ambiguïté, la MILDECA souhaite mobiliser 
 
 ### Améliorer la coordination des actions interministérielles de lutte contre les drogues et les toxicomanies
 
-### INDICATEUR 3.1
+### INDICATEUR 3.1 Niveau de mobilisation des partenaires locaux dans la lutte contre les drogues
 
 <!-- tableau id=p023-t307 pages=23 -->
-Niveau de mobilisation des partenaires locaux dans la lutte contre les drogues (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -798,10 +798,10 @@ Les feuilles de route régionales conclues en 2019 favorisent cette mobilisation
 
 ### Eclairer la décision politique en offrant une expertise reconnue
 
-### INDICATEUR 4.1
+### INDICATEUR 4.1 Apport des travaux stratégiques et prospectifs pour éclairer l'action des pouvoirs publics et préparer les réformes
 
 <!-- tableau id=p024-t224 pages=24 -->
-Apport des travaux stratégiques et prospectifs pour éclairer l'action des pouvoirs publics et préparer les réformes (du point de vue de l'usager)
+(du point de vue de l'usager)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -910,10 +910,10 @@ La valeur de ce sous-indicateur de politique transversale SSI est obtenue par mo
 <!-- p. 26 -->
 <!-- entete-page: 26 Coordination du travail gouvernemental Programme n° 129 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2019 -->
 
-### INDICATEUR 5.2
+### INDICATEUR 5.2 Niveau de maturité des systèmes d'information ministériels
 
 <!-- tableau id=p026-t163 pages=26 -->
-Niveau de maturité des systèmes d'information ministériels (du point de vue de l'usager)
+(du point de vue de l'usager)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1019,10 +1019,10 @@ Depuis début 2019, la création de la DINUM et du programme TECH.GOUV contribue
 
 ### Accompagner les administrations dans leur transformation et la simplification de leurs relations avec les usagers
 
-### INDICATEUR 6.1
+### INDICATEUR 6.1 Ouverture et diffusion des données publiques
 
 <!-- tableau id=p027-t553 pages=27 -->
-Ouverture et diffusion des données publiques (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1084,10 +1084,10 @@ Ces actions ont pour résultat d’orienter l’utilisateur vers les jeux de don
 
 ### Optimiser le coût et la gestion des fonctions support
 
-### INDICATEUR 7.1
+### INDICATEUR 7.1 Ratio d'efficience bureautique
 
 <!-- tableau id=p028-t665 pages=28 -->
-Ratio d'efficience bureautique (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1128,10 +1128,10 @@ Modalités de calcu l :
 
 Il s'agit de la moyenne du nombre de postes fonctionnels de l’année N-1 et de l’année N gérés par la DSI de la DSAF et le SGDSN.
 
-### INDICATEUR 7.2
+### INDICATEUR 7.2 Efficience de la gestion immobilière
 
 <!-- tableau id=p029-t399 pages=29 -->
-Efficience de la gestion immobilière (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1175,10 +1175,10 @@ Le périmètre correspond aux bâtiments relevant de l’attribution directe de 
 <!-- p. 30 -->
 <!-- entete-page: 30 Coordination du travail gouvernemental Programme n° 129 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2019 -->
 
-### INDICATEUR 7.3
+### INDICATEUR 7.3 Ratio d'efficience de la gestion des ressources humaines
 
 <!-- tableau id=p030-t163 pages=30 -->
-Ratio d'efficience de la gestion des ressources humaines (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1218,10 +1218,10 @@ Ils se montent à 2 264 en réalisation 2019.
 
 A noter : les effectifs « gérés » du programme 333 ont été retirés du calcul, pour la prévision actualisée 2019 et la prévisions 2020, suite au transfert de la gestion de ce programme budgétaire au ministère de l’intérieur en mai 2019.
 
-### INDICATEUR 7.4
+### INDICATEUR 7.4 Respect des coûts et délais des grands projets d'investissement
 
 <!-- tableau id=p030-t666 pages=30 -->
-Respect des coûts et délais des grands projets d'investissement (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1246,10 +1246,10 @@ Le taux d’écart budgétaire (%) est la moyenne pondérée des écarts entre b
 
 Le taux d’écart calendaire (%) est la moyenne pondérée des écarts entre durées réactualisées et durées prévues initialement.
 
-### INDICATEUR 7.5
+### INDICATEUR 7.5 Efficience de la fonction achat
 
 <!-- tableau id=p031-t270 pages=31 -->
-Efficience de la fonction achat (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1275,10 +1275,10 @@ Les économies achat ainsi calculées sont ramenées à une base annuelle « 12 
 
 Cet indicateur couvre les programmes budgétaires suivants : 126, 129, 137, 157, 158, 162, 164, 165, 308, 340 et 421, 422, 423, 623, 624.
 
-### INDICATEUR 7.6
+### INDICATEUR 7.6 Part des bénéficiaires de l'obligation d'emploi prévue par la loi n° 87-517 du 10 juillet 1987
 
 <!-- tableau id=p031-t574 pages=31 -->
-Part des bénéficiaires de l'obligation d'emploi prévue par la loi n° 87-517 du 10 juillet 1987 (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4865,10 +4865,10 @@ Les résultats sont obtenus à partir du quotient suivant :
 
 - dénominateur : ETP d’agents traitant affectés au SRP sur l’année considérée.
 
-### INDICATEUR 1.2
+### INDICATEUR 1.2 Délai moyen d'instruction des dossiers
 
 <!-- tableau id=p115-t482 pages=115 -->
-Délai moyen d'instruction des dossiers (du point de vue de l'usager)
+(du point de vue de l'usager)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4961,10 +4961,10 @@ Les données s’appuient sur l’utilisation d’un système automatisé de ges
 <!-- p. 117 -->
 <!-- entete-page: PLR 2019 OBJECTIFS ET INDICATEURS DE PERFORMANCE Protection des droits et libertés Programme n° 308 117 -->
 
-### INDICATEUR 1.3
+### INDICATEUR 1.3 Nombre de contrôles réalisés
 
 <!-- tableau id=p117-t182 pages=117 -->
-Nombre de contrôles réalisés (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5005,10 +5005,10 @@ Modalités de calcul :
 
 La somme des vérifications conduites sur l’année considérée.
 
-### INDICATEUR 1.4
+### INDICATEUR 1.4 Taux d'effectivité du suivi des prises de position des AAI
 
 <!-- tableau id=p117-t688 pages=117 -->
-Taux d'effectivité du suivi des prises de position des AAI (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5232,10 +5232,10 @@ Cette effectivité doit être considérée au regard, d’une part, de la qualit
 
 ### Éclairer la décision politique en offrant une expertise reconnue
 
-### INDICATEUR 2.1
+### INDICATEUR 2.1 Développer et offrir une expertise reconnue permettant d'éclairer avec réactivité la décision politique ou le débat public
 
 <!-- tableau id=p124-t310 pages=124 -->
-Développer et offrir une expertise reconnue permettant d'éclairer avec réactivité la décision politique ou le débat public (du point de vue de l'usager)
+(du point de vue de l'usager)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5406,10 +5406,10 @@ La réalisation 2019 (68) est supérieure de la prévision actualisée 2019 (64)
 
 ### Optimiser la gestion des fonctions support
 
-### INDICATEUR 3.1
+### INDICATEUR 3.1 Ratio d'efficience bureautique
 
 <!-- tableau id=p128-t223 pages=128 -->
-Ratio d'efficience bureautique (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5477,10 +5477,10 @@ Les résultats sont obtenus à partir du quotient suivant :
 
 - dénominateur : nombre de postes de travail bureautique.
 
-### INDICATEUR 3.2
+### INDICATEUR 3.2 Efficience de la gestion immobilière
 
 <!-- tableau id=p129-t220 pages=129 -->
-Efficience de la gestion immobilière (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5514,10 +5514,10 @@ Modalités de calcul :
 
 - dénominateur : postes de travail.
 
-### INDICATEUR 3.3
+### INDICATEUR 3.3 Ratio d'efficience de la gestion des ressources humaines
 
 <!-- tableau id=p129-t597 pages=129 -->
-Ratio d'efficience de la gestion des ressources humaines (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5575,10 +5575,10 @@ Les résultats sont obtenus à partir du quotient suivant :
 
 - dénominateur : effectif géré (personnes physiques).
 
-### INDICATEUR 3.4
+### INDICATEUR 3.4 Part des bénéficiaires de l'obligation d'emploi prévue par la loi n°87-517 du 10 juillet 1987
 
 <!-- tableau id=p130-t482 pages=130 -->
-Part des bénéficiaires de l'obligation d'emploi prévue par la loi n°87-517 du 10 juillet 1987 (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7054,10 +7054,10 @@ Ces dépenses correspondent à l’axe « service bureautique » du référentie
 
 - dénominateur : estimation du nombre de postes de travail bureautique (PC fixes et portables) des services du périmètre considéré d'après le nombre de licences informatiques en DDI.
 
-### INDICATEUR 1.2
+### INDICATEUR 1.2 Dépenses de fonctionnement par agent
 
 <!-- tableau id=p170-t699 pages=170 -->
-Dépenses de fonctionnement par agent (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7078,10 +7078,10 @@ Modalités de calcul :
 
 - dénominateur : nombre d’ETPT (équivalent temps plein travaillé) de l'ensemble des services relevant du périmètre de l'action 01 du programme 333 au 31 décembre 2019 (DDI, directions et délégations régionales et SGAR).
 
-### INDICATEUR 1.3
+### INDICATEUR 1.3 Optimisation de l'occupation de l'immobilier de bureau
 
 <!-- tableau id=p171-t317 pages=171 -->
-Optimisation de l'occupation de l'immobilier de bureau (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7150,10 +7150,10 @@ Parallèlement, le ratio d'entretien courant/m² diminue en-deçà de la prévis
 
 ### Favoriser et encourager les mutualisations en région via un support budgétaire unique
 
-### INDICATEUR 2.1
+### INDICATEUR 2.1 Taux de sites en multi-occupation sur le périmètre du programme 333
 
 <!-- tableau id=p172-t719 pages=172 -->
-Taux de sites en multi-occupation sur le périmètre du programme 333 (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7171,10 +7171,10 @@ Sources des données : Données fournies par la direction de la modernisation et
 
 - Dénominateur : Nombre total de points de l'ensemble des sites pondérés suivant grille de pondération définie.
 
-### INDICATEUR 2.2
+### INDICATEUR 2.2 Taux de véhicules mutualisés entre au moins deux services de l'État sur le périmètre du programme 333
 
 <!-- tableau id=p173-t284 pages=173 -->
-Taux de véhicules mutualisés entre au moins deux services de l'État sur le périmètre du programme 333 (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7214,10 +7214,10 @@ Le taux de véhicules mutualisés, constaté au niveau national sur l'exercice 2
 
 ### Assurer la parité des emplois de direction départementale interministérielle et de secrétaires généraux aux affaires régionales
 
-### INDICATEUR 3.1
+### INDICATEUR 3.1 Taux de féminisation des postes de direction
 
 <!-- tableau id=p174-t220 pages=174 -->
-Taux de féminisation des postes de direction (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |

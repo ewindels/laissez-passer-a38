@@ -829,9 +829,9 @@ Dans l’exercice de sa mission de coordination interministérielle, le secréta
 
 ### INDICATEUR 1.1 : Taux d’exécution des lois
 
+<!-- tableau id=p033-t649 pages=33 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p033-t649 pages=33 -->
 indicateur de la mission
 
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision actualisée | 2010 Prévision | 2011 Cible |
@@ -3656,9 +3656,9 @@ Le Conseil supérieur de l’audiovisuel (CSA) définit le rythme et les modalit
 
 ### INDICATEUR 3.1 : Déploiement de la télévision numérique terrestre (TNT) sur le territoire métropolitain
 
+<!-- tableau id=p111-t703 pages=111 -->
 (du point de vue de l’usager)
 
-<!-- tableau id=p111-t703 pages=111 -->
 indicateur de la mission
 
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision actualisée | 2010 Prévision | 2011 Cible |

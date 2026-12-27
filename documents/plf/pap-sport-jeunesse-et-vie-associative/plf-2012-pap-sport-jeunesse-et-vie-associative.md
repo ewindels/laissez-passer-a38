@@ -692,9 +692,9 @@ Par ailleurs, le ministère soutient activement les politiques menées en faveur
 
 ### INDICATEUR 1.1 : Licences délivrées par les fédérations sportives : nombre et taux par publics prioritaires
 
+<!-- tableau id=p032-t593 pages=32 -->
 (du point de vue de l’usager)
 
-<!-- tableau id=p032-t593 pages=32 -->
 indicateur de la mission
 
 |  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision actualisée | 2012 Prévision | 2013 Cible |
@@ -955,9 +955,9 @@ Afin d’assurer la compétitivité sportive de la France, le ministère des spo
 
 ### INDICATEUR 4.1 : Rang sportif de la France
 
+<!-- tableau id=p038-t544 pages=38 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p038-t544 pages=38 -->
 indicateur de la mission
 
 |  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision actualisée | 2012 Prévision | 2012 Cible |
@@ -3314,9 +3314,9 @@ La sélection des projets correspond à la date de réunion du Conseil de gestio
 
 ### INDICATEUR 4.2 : Part des expérimentations contrôlées dans l’ensemble des expérimentations
 
+<!-- tableau id=p107-t433 pages=107 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p107-t433 pages=107 -->
 indicateur de la mission
 
 |  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision actualisée | 2012 Prévision | 2012 Cible |

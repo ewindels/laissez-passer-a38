@@ -1412,9 +1412,9 @@ Initialement fixé à 7 par an, l’indicateur de performance « nombre de produ
 
 #### 9.1 – Efficience de la gestion immobilière
 
+<!-- tableau id=p041-t418 pages=41 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p041-t418 pages=41 -->
 * "Efficience de la gestion immobilière"
 
 |  | Unité | 2022 | 2023 | 2024 (Cible PAP 2024) | 2025 (Cible) | 2026 (Cible) | 2027 (Cible) |
@@ -1447,9 +1447,9 @@ La cible 2025 (23,38 m² SUB/résident) est plus élevée car les travaux de l�
 
 #### 9.2 – Respect des coûts et délais des grands projets d'investissement
 
+<!-- tableau id=p042-t190 pages=42 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p042-t190 pages=42 -->
 * "Respect des coûts et délais des grands projets"
 
 |  | Unité | 2022 | 2023 | 2024 (Cible PAP 2024) | 2025 (Cible) | 2026 (Cible) | 2027 (Cible) |
@@ -1483,9 +1483,9 @@ Un taux global de glissement, calendaire ou budgétaire, de 20 %, est la norme a
 
 #### 9.3 – Efficience de la fonction achat
 
+<!-- tableau id=p042-t682 pages=42 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p042-t682 pages=42 -->
 * "Efficience de la fonction achat"
 
 |  | Unité | 2022 | 2023 | 2024 (Cible PAP 2024) | 2025 (Cible) | 2026 (Cible) | 2027 (Cible) |

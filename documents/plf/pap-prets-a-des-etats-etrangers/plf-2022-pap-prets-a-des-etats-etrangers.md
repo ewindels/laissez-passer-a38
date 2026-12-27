@@ -360,10 +360,10 @@ Chaque engagement de financement pour un projet donne lieu à la signature d’u
 
 L’indicateur rend compte de la mobilisation effective des fonds correspondant aux engagements de financement signés. Outre les critères relevant du projet, différents facteurs exogènes (évolution de la conjoncture économique dans les pays concernés, forte concurrence internationale, déroulement des procédures d’approbation locales, délais de passation des marchés, etc.) conditionnent pour une large part la concrétisation de ces décisions, notamment en termes de délais. Ces circonstances expliquent également la variabilité annuelle du nombre de projets imputés. Le levier d’action du responsable de programme réside dans l’instruction, la sélection et le suivi des projets.
 
-### INDICATEUR
+### INDICATEUR 1.1 – Pourcentage de protocoles de prêt signés au cours de l'année n-2 ayant donné lieu à l'imputation d'un contrat dans les deux ans après la signature.
 
 <!-- tableau id=p017-t613 pages=17 -->
-1.1 – Pourcentage de protocoles de prêt signés au cours de l'année n-2 ayant donné lieu à l'imputation d'un contrat dans les deux ans après la signature. (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -401,11 +401,11 @@ La prévision 2022 est fixée à 75 % compte tenu de l’avancée des négociat
 
 ### 2 – Engager au moins 55 % de financements climat chaque année
 
-### INDICATEUR
-
-2.1 – Pourcentage de projets engagés qui répondent à un objectif climatique (atténuation et/ou adaptation au changement climatique) au sens des marqueurs de Rio (en % des engagements totaux hors projets militaires) (du point de vue du citoyen)
+### INDICATEUR 2.1 – Pourcentage de projets engagés qui répondent à un objectif climatique (atténuation et/ou adaptation au changement climatique) au sens des marqueurs de Rio (en % des engagements totaux hors projets militaires)
 
 <!-- tableau id=p018-t456 pages=18 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Pourcentage de projets engagés qui répondent à un objectif climatique (atténuation et/ou adaptation au changement climatique) au sens des marqueurs de Rio (en % des engagements totaux hors projets militaires) | % | Sans objet | Sans objet | Sans objet | 55 | 55 | 55 |
@@ -666,10 +666,10 @@ En effet, après le point d’achèvement, plusieurs facteurs sont susceptibles 
 
 Le périmètre de l’indicateur comprend 28 pays.
 
-### INDICATEUR
+### INDICATEUR 1.1 – Pourcentage de pays dont la soutenabilité de la dette a été rétablie par l'initiative en faveur des pays pauvres très endettés
 
 <!-- tableau id=p029-t586 pages=29 -->
-1.1 – Pourcentage de pays dont la soutenabilité de la dette a été rétablie par l'initiative en faveur des pays pauvres très endettés (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |

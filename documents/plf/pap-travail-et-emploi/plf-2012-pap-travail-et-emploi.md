@@ -1022,9 +1022,9 @@ Dans le but d’améliorer l’accès à l’emploi durable, la diversité des o
 
 ### INDICATEUR 3.1 : Taux d’insertion dans l’emploi 6 mois après la sortie d’un contrat unique d’insertion
 
+<!-- tableau id=p037-t679 pages=37 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p037-t679 pages=37 -->
 indicateur de la mission
 
 |  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision actualisée | 2012 Prévision | 2013 Cible |
@@ -3338,9 +3338,9 @@ Le développement de la VAE (validation des acquis de l’expérience), autre vo
 
 ### INDICATEUR 4.1 : Taux d’insertion dans l’emploi à l’issue du contrat d’apprentissage
 
+<!-- tableau id=p105-t597 pages=105 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p105-t597 pages=105 -->
 indicateur de la mission
 
 |  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision actualisée | 2012 Prévision | 2013 Cible |
@@ -5286,9 +5286,9 @@ Le droit conventionnel est appelé à prendre une part accrue dans l’élaborat
 
 ### INDICATEUR 4.1 : Part des entreprises et des salariés concernés par une négociation collective
 
+<!-- tableau id=p160-t448 pages=160 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p160-t448 pages=160 -->
 indicateur de la mission
 
 |  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision actualisée | 2012 Prévision | 2013 Cible |
@@ -6327,9 +6327,9 @@ Une démarche pluriannuelle d’optimisation des moyens alloués et de rationali
 
 ### INDICATEUR 2.1 : Ratio d’efficience bureautique
 
+<!-- tableau id=p192-t706 pages=192 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p192-t706 pages=192 -->
 indicateur transversal
 
 |  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision actualisée | 2012 Prévision | 2013 Cible |
@@ -6351,9 +6351,9 @@ Le changement de périmètre dans la base du calcul du ratio d’efficience bure
 
 ### INDICATEUR 2.2 : Ratio d’efficience de la gestion des ressources humaines
 
+<!-- tableau id=p193-t259 pages=193 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p193-t259 pages=193 -->
 indicateur transversal
 
 |  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision actualisée | 2012 Prévision | 2013 Cible |
@@ -6382,9 +6382,9 @@ Les cibles prévisionnelles sont délicates à établir pour 2011 et 2012 en rai
 
 ### INDICATEUR 2.3 : Efficience de la gestion immobilière
 
+<!-- tableau id=p193-t575 pages=193 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p193-t575 pages=193 -->
 indicateur transversal
 
 | Ratio SUB / SHON | Unité › % | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision actualisée | 2012 Prévision | 2013 Cible |
@@ -6484,9 +6484,9 @@ Sources des données : DAGEMO / SDAF (suivi annuel des effectifs via le SIRH et 
 
 ### INDICATEUR 3.3 : Part des bénéficiaires de l’obligation d’emploi prévue par la loi n°87-517 du 10 juillet 1987
 
+<!-- tableau id=p195-t414 pages=195 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p195-t414 pages=195 -->
 indicateur transversal
 
 |  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision actualisée | 2012 Prévision | 2013 Cible |

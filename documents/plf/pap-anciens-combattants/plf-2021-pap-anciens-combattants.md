@@ -413,10 +413,10 @@ L’objectif qui consiste à sensibiliser chaque classe d’âge par une journé
 
 - le « coût moyen par participant », dont le but est d’apprécier l’efficience de l’activité JDC.
 
-### INDICATEUR mission
+### INDICATEUR mission 1.1 – Taux de satisfaction du jeune au regard de la JDC
 
 <!-- tableau id=p018-t412 pages=18 -->
-1.1 – Taux de satisfaction du jeune au regard de la JDC (du point de vue de l'usager)
+(du point de vue de l'usager)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -459,10 +459,10 @@ Les cibles proposées pour les exercices 2019 et 2020 se sont basées sur les r�
 
 Les prévisions pour 2021 restent identiques à celles du PAP 2020 avec une cible en 2023 en progression d’un point pour chaque sous-indicateur, compte tenu de la modernisation de la JDC qui intégrera des modules plus dynamiques et interactifs, laissant davantage de place aux échanges entre les usagers et les animateurs.
 
-### INDICATEUR mission
+### INDICATEUR mission 1.2 – Coût moyen par participant
 
 <!-- tableau id=p019-t374 pages=19 -->
-1.2 – Coût moyen par participant (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -498,10 +498,10 @@ Le BOP DSNJ du programme 167 n’étant constitué que de dépenses de fonctionn
 
 L’objectif porté par le service militaire volontaire (SMV), service à compétence nationale mis en place fin 2015 et pérennisé à compter du 1er janvier 2019 (LPM 2019-2025) consiste à permettre une insertion socio-professionnelle à la jeunesse française métropolitaine éloignée de l’emploi. Les six centres et régiments désormais opérationnels interagissent étroitement au niveau local, en lien avec les partenaires de la formation professionnelle, afin de recruter et former les jeunes volontaires, en adéquation avec les bassins d’emplois.
 
-### INDICATEUR
+### INDICATEUR 2.1 – Taux d'insertion professionnelle des volontaires du SMV (service militaire volontaire)
 
 <!-- tableau id=p020-t290 pages=20 -->
-2.1 – Taux d'insertion professionnelle des volontaires du SMV (service militaire volontaire) (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1169,10 +1169,10 @@ Pour 2023, en revanche, plusieurs chantiers de modernisation d'ores et déjà la
 
 Cet objectif de performance montre les gains de productivité obtenus dans la gestion des soins médicaux gratuits, déléguée par convention à la caisse nationale militaire de sécurité sociale (CNMSS).
 
-### INDICATEUR
+### INDICATEUR 2.1 – Nombre moyen de dossiers de soins médicaux gratuits traités par agent
 
 <!-- tableau id=p039-t348 pages=39 -->
-2.1 – Nombre moyen de dossiers de soins médicaux gratuits traités par agent (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1210,10 +1210,10 @@ L’objectif de performance de l’office national des anciens combattants et de
 <!-- p. 40 -->
 <!-- entete-page: 40 Reconnaissance et réparation en faveur du monde combattant Programme n° 169 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2021 -->
 
-### INDICATEUR
+### INDICATEUR 3.1 – Nombre moyen de dossiers de cartes et titres traités par agent
 
 <!-- tableau id=p040-t171 pages=40 -->
-3.1 – Nombre moyen de dossiers de cartes et titres traités par agent (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1242,10 +1242,10 @@ Par ailleurs, l’année 2021 s’inscrit dans cette double tendance de diminuti
 
 En 2023, la situation de 2021 devrait être stabilisée, tant pour le volume d’activité que les effectifs.
 
-### INDICATEUR
+### INDICATEUR 3.2 – Nombre de titres/cartes anciens combattants traités et délai moyen des dossiers
 
 <!-- tableau id=p040-t675 pages=40 -->
-3.2 – Nombre de titres/cartes anciens combattants traités et délai moyen des dossiers (du point de vue de l'usager)
+(du point de vue de l'usager)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1282,10 +1282,10 @@ L’objectif de performance fixé à l’Institution nationale des Invalides (IN
 
 La population étant relativement stable, l’évolution de cet indicateur a pour origine, d’une part, la variation du nombre de journées de traitement des pensionnaires au titre de leur affectation, d’autre part, l’évolution de la prise en charge rendue nécessaire en fonction du degré de handicap des nouveaux entrants (effectif dédié au patient) qui a pesé sur la masse salariale.
 
-### INDICATEUR
+### INDICATEUR 4.1 – Coût de la journée d'un pensionnaire de l'INI
 
 <!-- tableau id=p041-t608 pages=41 -->
-4.1 – Coût de la journée d'un pensionnaire de l'INI (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2840,10 +2840,10 @@ L’Office national des anciens combattants et victimes de guerre (ONAC-VG) est 
 
 Calculé entre la date d’émission de la recommandation favorable par la commission et la date de règlement au bénéficiaire final, le délai moyen de paiement des recommandations est de 4,5 mois pour les résidents français et de 5,5 mois pour les non-résidents.
 
-### INDICATEUR
+### INDICATEUR 1.1 – Délai moyen de paiement des dossiers d'indemnisation des victimes de spoliations (résidents français et non résidents) après émission de la recommandation
 
 <!-- tableau id=p083-t537 pages=83 -->
-1.1 – Délai moyen de paiement des dossiers d'indemnisation des victimes de spoliations (résidents français et non résidents) après émission de la recommandation (du point de vue de l'usager)
+(du point de vue de l'usager)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |

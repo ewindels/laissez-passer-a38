@@ -1542,10 +1542,10 @@ La loi n° 2005-102 du 11 février 2005 pour l’égalité des droits et des cha
 
 L’indicateur 1.3 (« scolarisation des élèves du premier degré en situation de handicap ») est un indicateur au service de la construction d’une école inclusive qui mesure l’écart entre les besoins exprimés et les inclusions scolaires dans les dispositifs collectifs ULIS écoles.
 
-### INDICATEUR
+### INDICATEUR 1.1 – Proportion d'élèves maîtrisant, en fin de CE2, les principales composantes du domaine 1 "les langages pour penser et communiquer" du socle commun
 
 <!-- tableau id=p052-t691 pages=52-53 -->
-1.1 – Proportion d'élèves maîtrisant, en fin de CE2, les principales composantes du domaine 1 "les langages pour penser et communiquer" du socle commun (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1595,10 +1595,10 @@ Ces résultats restent toutefois insatisfaisants et justifient pleinement les ef
 
 La prochaine évaluation de fin de CE2 aura lieu en 2023, ce qui rend sans objet la prévision actualisée 2021 et la prévision 2022.
 
-### INDICATEUR
+### INDICATEUR 1.2 – Proportion d'élèves entrant en sixième avec au moins un an de retard
 
 <!-- tableau id=p054-t349 pages=54 -->
-1.2 – Proportion d'élèves entrant en sixième avec au moins un an de retard (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1643,10 +1643,10 @@ Compte tenu de l’évolution particulièrement favorable observée en REP+, la 
 
 En ce qui concerne les autres sous-indicateurs, les prévisions initiales pour 2021 sont confirmées (4,5  % au « total », 7 % « en REP » et 4 % « hors REP+/REP »), les prévisions pour 2022 étant pour leur part fixées respectivement à 4 %, 6 % et 3,5 %.
 
-### INDICATEUR
+### INDICATEUR 1.3 – Scolarisation des élèves du 1er degré en situation de handicap
 
 <!-- tableau id=p055-t305 pages=55 -->
-1.3 – Scolarisation des élèves du 1er degré en situation de handicap (du point de vue de l'usager)
+(du point de vue de l'usager)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1767,10 +1767,10 @@ En 2020, le « nombre d’académies bénéficiant d’une dotation globale éq
 
 Dans ce contexte, la prévision initiale pour 2021 est maintenue à 23 et la prévision 2022 fixée à 24.
 
-### INDICATEUR
+### INDICATEUR 2.2 – Écarts de taux d'encadrement à l'école primaire entre éducation prioritaire (EP) et hors EP et proportion d'enseignants avec 5 ans et plus d'ancienneté en EP
 
 <!-- tableau id=p058-t571 pages=58 -->
-2.2 – Écarts de taux d'encadrement à l'école primaire entre éducation prioritaire (EP) et hors EP et proportion d'enseignants avec 5 ans et plus d'ancienneté en EP (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3757,10 +3757,10 @@ L’École compte parmi ses missions fondamentales celle de garantir l'égalité
 
 La loi n° 2005-102 du 11 février 2005 pour l’égalité des droits et des chances, la participation et la citoyenneté des personnes handicapées a consacré le droit à l’éducation pour tous les enfants, quel que soit leur handicap. La « scolarisation des élèves du second degré en situation de handicap » (indicateur 1.7) doit ainsi répondre à l’exigence d’une école inclusive.
 
-### INDICATEUR
+### INDICATEUR 1.1 – Proportion d'élèves maîtrisant, en fin de sixième, les principales composantes du domaine 1 "les langages pour penser et communiquer" du socle commun
 
 <!-- tableau id=p108-t317 pages=108 -->
-1.1 – Proportion d'élèves maîtrisant, en fin de sixième, les principales composantes du domaine 1 "les langages pour penser et communiquer" du socle commun (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3820,10 +3820,10 @@ La deuxième réalisation de l'évaluation de fin de 6ème a eu lieu en 2021. Le
 <!-- p. 110 -->
 <!-- entete-page: 110 Enseignement scolaire public du second degré Programme n° 141 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2022 -->
 
-### INDICATEUR
+### INDICATEUR 1.2 – Proportion d'élèves maîtrisant, en fin de troisième, les principales composantes du domaine 1 "les langages pour penser et communiquer" du socle commun
 
 <!-- tableau id=p110-t175 pages=110 -->
-1.2 – Proportion d'élèves maîtrisant, en fin de troisième, les principales composantes du domaine 1 "les langages pour penser et communiquer" du socle commun (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3876,10 +3876,10 @@ Comme pour les évaluations de fin de cycle 3, les évaluations de fin de cycle 
 
 La prochaine évaluation standardisée de fin de cycle 4 aura lieu en 2022 ; ses résultats seront publiés au RAP de cette même année. Elle concernera les élèves entrés dans ce cycle à la rentrée 2019, qui auront travaillé sur toute la durée du cycle sur les programmes clarifiés à la rentrée 2018. Dès leur entrée au collège en 2018, ils auront pu bénéficier de l’accent qui a pu être mis par les équipes éducatives sur l’accompagnement personnalisé pour les élèves dont les besoins le justifient, ainsi que du dispositif « Devoirs faits », mis en place à l’automne 2017 et amplifié progressivement. Ces éléments sont de nature à anticiper une réduction des écarts entre les élèves scolarisés hors éducation prioritaire et ceux scolarisés en éducation prioritaire par rapport aux résultats de 2019.
 
-### INDICATEUR
+### INDICATEUR 1.3 – Écart de taux de réussite au diplôme national du brevet (DNB) entre éducation prioritaire (EP) et hors EP
 
 <!-- tableau id=p111-t454 pages=111 -->
-1.3 – Écart de taux de réussite au diplôme national du brevet (DNB) entre éducation prioritaire (EP) et hors EP (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3928,10 +3928,10 @@ Les résultats de la session 2020 sont marqués par une réduction sensible de l
 
 Une partie de cette évolution est probablement due à la modification de la nature des épreuves engendrée par la crise sanitaire. Cependant, son ampleur permet tout de même d'actualiser la prévision 2021 d'écart de taux de réussite entre REP+ et hors EP en la faisant passer de -9 points (prévision initiale) à -8,5 points, et de dessiner une trajectoire qui atteindrait la cible 2023 (8 points d'écart) dès 2022. S'agissant de l'écart entre REP et hors EP, l'ambitieuse prévision initiale 2021 (-5 points) est maintenue et la trajectoire poursuivie en prévision 2022 (-4,5 points), aboutissant à l'atteinte de la cible déjà fixée pour 2023 (-4 points).
 
-### INDICATEUR
+### INDICATEUR 1.4 – Mixité des filles et des garçons en terminale
 
 <!-- tableau id=p112-t584 pages=112 -->
-1.4 – Mixité des filles et des garçons en terminale (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3985,10 +3985,10 @@ Les sous indicateurs relatifs à la voie technologique sont inchangés. Dans la 
 
 Les sous-indicateurs relatifs à la voie professionnelle sont également restés identiques par rapport au PAP 2021. Les résultats publiés au RAP 2020 témoignent d'une stagnation de la proportion de filles en terminale professionnelle des spécialités de la production (12,3 % en 2020 versus 12,4 % en 2019) qui ne remet cependant pas en cause les prévisions et cibles initialement fixées (14 % pour 2021 pour une cible 2023 de 16 %). La prévision 2022 a été dans ce contexte fixée à 15 %. S'agissant de la proportion de garçons en terminale professionnelle des spécialités plurivalentes sanitaires et sociales, son augmentation mesurée (9,3 % en 2020 versus 8,9 % en 2019) s'inscrit dans en cohérence avec la prévision initiale pour 2021, qui est donc inchangée (11 %) et la cible 2023 (13 %). La prévision 2022 a donc été fixée à hauteur de 12 %.
 
-### INDICATEUR
+### INDICATEUR 1.5 – Taux d'accès au diplôme correspondant des élèves ou apprentis inscrits en première année d'un cycle de formation
 
 <!-- tableau id=p114-t337 pages=114 -->
-1.5 – Taux d'accès au diplôme correspondant des élèves ou apprentis inscrits en première année d'un cycle de formation (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4038,10 +4038,10 @@ Le taux d’accès à un bac général ou technologique des élèves de 2nde GT 
 
 S’agissant du taux d’accès au CAP des élèves inscrits en première année de CAP par la voie scolaire, la conjonction d'une réalisation 2020 en net progrès par rapport à 2019 (81,4 % versus 72,9 %) et du renforcement de la lutte contre le décrochage scolaire, auquel les élèves de la voie professionnelle sont plus exposés que ceux des voies générale et technologique, ainsi que la possibilité d’ajuster la durée du CAP (en l’allongeant ou en la raccourcissant d’un an, en fonction des situations individuelles des élèves), plaident pour l'actualisation de la prévision 2021 à hauteur de 77 % (au lieu de 75 % initialement envisagés), c'est-à-dire au niveau de la cible qui avait été fixée pour 2023. L'indisponibilité du taux d'accès par la voie de l'apprentissage incite par contre à maintenir la prévision initiale pour 2021 (64 %) et à envisager, avec une prévision de 65 % pour 2022, une trajectoire rectiligne jusqu'à la cible 2023 (66 %). Le taux d’accès des élèves de 1ère année de BTS au diplôme par la voie scolaire a nettement augmenté entre 2019 (71 %) et 2020 (77,6 %). La prévision initiale pour 2021 a donc été revue à la hausse et fixée au niveau de la cible prévue pour 2023 (76 %), qui est donc atteinte en avance de phase. L'absence de données de réalisation 2020 concernant ce taux d'accès décliné pour les apprentis conduit à ne pas modifier la trajectoire initialement envisagée (prévision 2021 : 72 % et cible 2023 : 74 %).
 
-### INDICATEUR
+### INDICATEUR 1.6 – Proportion d'élèves entrant en 3ème avec au moins un an de retard
 
 <!-- tableau id=p115-t545 pages=115 -->
-1.6 – Proportion d'élèves entrant en 3ème avec au moins un an de retard (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4080,10 +4080,10 @@ L'enjeu pour 2022 et les années ultérieures consistera prioritairement à réd
 
 L'atteinte des prévisions 2022 et des cibles 2023, orientées à la baisse pour l'ensemble des secteurs, est rendue possible par le diagnostic précis des besoins des élèves à travers les tests de positionnement proposés aux professeurs pour tous les niveaux de la scolarité obligatoire, et la possibilité donnée aux établissements de renforcer l'accompagnement   personnalisé pour répondre aux besoins de leurs élèves ainsi diagnostiqués.
 
-### INDICATEUR
+### INDICATEUR 1.7 – Scolarisation des élèves du second degré en situation de handicap
 
 <!-- tableau id=p116-t427 pages=116 -->
-1.7 – Scolarisation des élèves du second degré en situation de handicap (du point de vue de l'usager)
+(du point de vue de l'usager)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4163,10 +4163,10 @@ Les jeunes sont davantage confrontés au chômage que le reste de la population.
 
 C’est dans cet objectif que les relations entre l’école, l’entreprise et le monde de la recherche se développent, et que la voie professionnelle et l’apprentissage bénéficient de mesures de nature à faciliter l’intégration sur le marché du travail : conventions de jumelage entre les collèges, les lycées professionnels et les CFA pour améliorer la transition entre le collège et le lycée, valorisation de la dynamique des campus des métiers et des qualifications en synergie avec les pôles de compétitivités régionaux, création de campus professionnels, réorganisation des réseaux de lycées professionnels, préparation des élèves de la voie professionnelle à l’insertion en milieu professionnel. C’est aussi dans cet esprit que l’appareil de formation en alternance est développé tant par la voie de l’apprentissage que par la voie scolaire, et que l’adaptation du contenu des formations aux besoins du tissu économique et social est engagée avec les régions. Le "taux d'emploi 6 mois après la sortie de formation selon le diplôme préparé" (indicateur 2.2) permet d’apprécier l’impact global de ces mesures sur l’insertion professionnelle des jeunes sortant du lycée.
 
-### INDICATEUR
+### INDICATEUR 2.1 – Poursuite d'études des nouveaux bacheliers
 
 <!-- tableau id=p118-t563 pages=118 -->
-2.1 – Poursuite d'études des nouveaux bacheliers (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4292,10 +4292,10 @@ La prévision pour 2022 du "taux de poursuite dans les quatre filières de l'en
 <!-- p. 121 -->
 <!-- entete-page: PLF 2022 OBJECTIFS ET INDICATEURS DE PERFORMANCE Enseignement scolaire public du second degré Programme n° 141 121 -->
 
-### INDICATEUR
+### INDICATEUR 2.2 – Taux d’emploi 6 mois après la sortie de formation selon le diplôme préparé
 
 <!-- tableau id=p121-t158 pages=121 -->
-2.2 – Taux d’emploi 6 mois après la sortie de formation selon le diplôme préparé (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4355,10 +4355,10 @@ Les périodes d’examens (épreuves écrites et orales des DNB, Baccalauréats 
 <!-- p. 123 -->
 <!-- entete-page: PLF 2022 OBJECTIFS ET INDICATEURS DE PERFORMANCE Enseignement scolaire public du second degré Programme n° 141 123 -->
 
-### INDICATEUR
+### INDICATEUR 3.1 – Nombre d'académies bénéficiant d'une dotation équilibrée parmi les 30 académies
 
 <!-- tableau id=p123-t172 pages=123 -->
-3.1 – Nombre d'académies bénéficiant d'une dotation équilibrée parmi les 30 académies (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4404,10 +4404,10 @@ Les dotations académiques permettent de financer le surcoût de l’éducation 
 <!-- p. 124 -->
 <!-- entete-page: 124 Enseignement scolaire public du second degré Programme n° 141 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2022 -->
 
-### INDICATEUR
+### INDICATEUR 3.2 – Écart de taux d'encadrement au collège entre éducation prioritaire (EP) et hors EP et proportion des enseignants avec 5 ans d'ancienneté et plus en EP
 
 <!-- tableau id=p124-t175 pages=124 -->
-3.2 – Écart de taux d'encadrement au collège entre éducation prioritaire (EP) et hors EP et proportion des enseignants avec 5 ans d'ancienneté et plus en EP (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4452,10 +4452,10 @@ Aux niveaux national et académique, des actions ont été engagées depuis la r
 <!-- p. 125 -->
 <!-- entete-page: PLF 2022 OBJECTIFS ET INDICATEURS DE PERFORMANCE Enseignement scolaire public du second degré Programme n° 141 125 -->
 
-### INDICATEUR
+### INDICATEUR 3.3 – Pourcentage d'heures d'enseignement non assurées (pour indisponibilité des locaux, absence d'enseignants non remplacés)
 
 <!-- tableau id=p125-t249 pages=125 -->
-3.3 – Pourcentage d'heures d'enseignement non assurées (pour indisponibilité des locaux, absence d'enseignants non remplacés) (du point de vue de l'usager)
+(du point de vue de l'usager)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4502,10 +4502,10 @@ La circulaire n° 2017-050 du 15 mars 2017 sur l'amélioration du remplacement p
 
 L'enquête sur les heures d'enseignement non assurées qui constitue la source de cet indicateur n'a pas été conduite en 2020 du fait de la crise sanitaire. Ce sont également les conséquences de cette crise qui conduisent à actualiser les prévisions 2021 dans le sens d'une réduction moindre qu'initialement prévue du pourcentage d'heures d'enseignement non assurées, notamment pour non remplacement d'enseignants absents (4,5 % contre 3 % initialement envisagés).
 
-### INDICATEUR
+### INDICATEUR 3.4 – Pourcentage d'heures d'enseignement délivrées devant des groupes de dix élèves ou moins
 
 <!-- tableau id=p126-t237 pages=126 -->
-3.4 – Pourcentage d'heures d'enseignement délivrées devant des groupes de dix élèves ou moins (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6864,10 +6864,10 @@ L’indicateur relatif à la participation des lycéens aux élections des conse
 
 Les instances de représentation et d’expression, tels les délégués de classe, les éco-délégués, les conseils de vie collégienne, ainsi que les instances lycéennes, favorisent l’acquisition de valeurs civiques et la culture de l'engagement pour permettre aux élèves de devenir des acteurs responsables de notre démocratie, au service de l'intérêt général. Ces instances contribuent à l’amélioration du climat scolaire.
 
-### INDICATEUR
+### INDICATEUR 1.1 – Taux d'absentéisme des élèves
 
 <!-- tableau id=p187-t694 pages=187 -->
-1.1 – Taux d'absentéisme des élèves (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6916,10 +6916,10 @@ L’ensemble de ces dispositifs est mobilisé pour contribuer à résorber les d
 <!-- p. 189 -->
 <!-- entete-page: PLF 2022 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 230 Vie de l'élève 189 -->
 
-### INDICATEUR
+### INDICATEUR 1.2 – Proportion d'actes de violence grave signalés
 
 <!-- tableau id=p189-t158 pages=189 -->
-1.2 – Proportion d'actes de violence grave signalés (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6963,10 +6963,10 @@ Les équipes d’établissement qui s’engagent dans une démarche globale d’
 
 Les équipes mobiles de sécurité (EMS) interviennent dans la prévention et la gestion des situations de crise, en appui aux établissements concernés, principalement ceux qui concentrent une part importante des actes de violence grave et dans lesquels sont affectés 500 assistants de prévention et de sécurité (APS). Les chefs d’établissement sont formés à la prévention et à la gestion des crises. Ils peuvent s'appuyer, depuis la rentrée 2019, sur une équipe dédiée dans chaque département (DSDEN), mise en place dans le cadre du plan de lutte contre les violences scolaires.
 
-### INDICATEUR
+### INDICATEUR 1.3 – Taux de participation des lycéens aux élections des "Conseils des délégués pour la vie lycéenne" (CVL)
 
 <!-- tableau id=p190-t397 pages=190 -->
-1.3 – Taux de participation des lycéens aux élections des "Conseils des délégués pour la vie lycéenne" (CVL) (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7041,10 +7041,10 @@ Le deuxième indicateur mesure la qualité de vie perçue des élèves de classe
 
 Le troisième indicateur permet d’apprécier les conditions de prise en charge des élèves en situation de handicap scolarisés, en matière d’aide humaine (individuelle ou mutualisée) et de mise à disposition de matériels pédagogiques adaptés. Il concerne les élèves pour lesquels les commissions des droits et de l’autonomie des personnes handicapées (CDAPH) se sont prononcées en faveur d’un tel accompagnement. Les sous-indicateurs mesurent les taux de couverture des notifications reçues des CDAPH dans ces deux domaines. Les nombres de notifications reçues à la date de calcul des taux sont précisés pour information, afin d’apprécier l’effort de l’institution scolaire pour améliorer la couverture des notifications dont la progression reste soutenue.
 
-### INDICATEUR
+### INDICATEUR 2.1 – Proportion d'élèves des écoles en éducation prioritaire ayant bénéficié d'une visite médicale dans leur 6ème année
 
 <!-- tableau id=p192-t669 pages=192 -->
-2.1 – Proportion d'élèves des écoles en éducation prioritaire ayant bénéficié d'une visite médicale dans leur 6ème année (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7083,10 +7083,10 @@ Les prévisions de 2021 sont fixées à 50 %, un niveau inférieur aux réalisa
 
 La gouvernance de la politique éducative sociale et de santé, à tous les échelons du système éducatif, les missions et les moyens des personnels de santé alloués aux académies, le travail partagé à construire avec les personnels de la protection maternelle et infantile et les professionnels de santé (secteur libéral et hospitalier), dans le cadre de la mise en place du parcours « santé-accueil-éducation », contribuent à améliorer le repérage et la prise en charge précoces des troubles et maladies de l’enfant.
 
-### INDICATEUR
+### INDICATEUR 2.2 – Qualité de vie perçue des élèves de troisième
 
 <!-- tableau id=p193-t584 pages=193 -->
-2.2 – Qualité de vie perçue des élèves de troisième (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7144,11 +7144,11 @@ Le ministère promeut la démarche globale d’amélioration du climat scolaire 
 
 La priorité ministérielle de la lutte contre le harcèlement et le renforcement de ses leviers d'action (droit à une scolarité sans subir de harcèlement entre élèves inscrit dans le code de l’éducation : plan de prévention dans chaque école, collège ou lycée ; formation d'élèves « ambassadeurs » au collège, pour mieux repérer les situations de harcèlement et porter des projets de prévention par les pairs ; réseau départemental d’intervention ; déploiement du programme « pHARe » en vue d’une labellisation des établissements) doivent permettre d’amplifier les résultats mesurés lors de l’enquête de 2018, en tenant compte des évolutions méthodologiques de l’enquête. Les prévisions initiales pour 2021 des deux sous-indicateurs sont maintenues, à 12 % pour les élèves ne se déclarant pas porteurs de handicap et 30 % pour les élèves se déclarant handicapés. La mise en place d’une école pleinement inclusive devant contribuer à réduire l’écart observé en ce domaine, les cibles de 2023 sont respectivement maintenues à 10 % et 25 %, les prévisions pour 2022 étant, de fait, fixées au même niveau.
 
-### INDICATEUR
-
-2.3 – Taux de couverture des prescriptions des commissions des droits et de l'autonomie des personnes handicapées pour la scolarisation des élèves en situation de handicap (du point de vue de l'usager)
+### INDICATEUR 2.3 – Taux de couverture des prescriptions des commissions des droits et de l'autonomie des personnes handicapées pour la scolarisation des élèves en situation de handicap
 
 <!-- tableau id=p195-t452 pages=195 -->
+(du point de vue de l'usager)
+
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 2.3.1 - Taux de couverture des prescriptions d'aide humaine | % | 93,8 | 93,8 | 100 | 100 | 100 | 100 |
@@ -8986,10 +8986,10 @@ L’indicateur 1.3, qui mesure la proportion d’élèves en retard à l’entr�
 <!-- p. 245 -->
 <!-- entete-page: PLF 2022 OBJECTIFS ET INDICATEURS DE PERFORMANCE Enseignement privé du premier et du second degrés Programme n° 139 245 -->
 
-### INDICATEUR
+### INDICATEUR 1.1 – Proportion d'élèves maîtrisant, en fin de CE2, les principales composantes du domaine 1 "les langages pour penser et communiquer" du socle commun
 
 <!-- tableau id=p245-t184 pages=245 -->
-1.1 – Proportion d'élèves maîtrisant, en fin de CE2, les principales composantes du domaine 1 "les langages pour penser et communiquer" du socle commun (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -9042,10 +9042,10 @@ L’ensemble de ces actions déployées depuis 2017 poursuivent les mêmes objec
 
 La dernière évaluation ayant eu lieu en 2020, la prochaine est programmée en 2023. La prévision actualisée pour 2021 et la prévision 2022 sont donc sans objet. La cible 2023 apparaît ambitieuse au regard des réalisations constatées en 2017 et en 2020 mais se veut volontariste au vu des dispositifs déployés et des priorités définies.
 
-### INDICATEUR
+### INDICATEUR 1.2 – Proportion d'élèves maîtrisant, en fin de sixième, les principales composantes du domaine 1 "les langages pour penser et communiquer" du socle commun
 
 <!-- tableau id=p246-t581 pages=246 -->
-1.2 – Proportion d'élèves maîtrisant, en fin de sixième, les principales composantes du domaine 1 "les langages pour penser et communiquer" du socle commun (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -9097,10 +9097,10 @@ La prévision 2022 et la cible 2023 sont quant à elles sans objet.
 <!-- p. 248 -->
 <!-- entete-page: 248 Enseignement privé du premier et du second degrés Programme n° 139 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2022 -->
 
-### INDICATEUR
+### INDICATEUR 1.3 – Proportion d'élèves venant du privé et entrant en sixième avec au moins un an de retard
 
 <!-- tableau id=p248-t158 pages=248 -->
-1.3 – Proportion d'élèves venant du privé et entrant en sixième avec au moins un an de retard (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -9154,10 +9154,10 @@ L'accès au diplôme d'un cycle de formation, a minima de niveau III, conditionn
 
 Destinés à faciliter la prise en compte des besoins et capacités de chaque élève pour lui permettre de mieux progresser dans ses apprentissages, les dispositifs d’accompagnement pédagogique et d’accompagnement personnalisé doivent ainsi contribuer à réduire la « Proportion d’élèves entrant en troisième avec au moins un an de retard » (indicateur 2.4).
 
-### INDICATEUR
+### INDICATEUR 2.1 – Proportion d'élèves maîtrisant, en fin de troisième, les principales composantes du domaine 1 "les langages pour penser et communiquer" du socle commun
 
 <!-- tableau id=p249-t615 pages=249 -->
-2.1 – Proportion d'élèves maîtrisant, en fin de troisième, les principales composantes du domaine 1 "les langages pour penser et communiquer" du socle commun (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -9211,10 +9211,10 @@ La mise en œuvre combinée de ces actions notamment devraient contribuer à acc
 
 La prévision actualisée 2021 ainsi que la cible 2023 sont sans objet.
 
-### INDICATEUR
+### INDICATEUR 2.2 – Mixité des filles et des garçons en terminale
 
 <!-- tableau id=p251-t253 pages=251 -->
-2.2 – Mixité des filles et des garçons en terminale (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -9265,10 +9265,10 @@ S’agissant du premier sous-indicateur, au regard de la réalisation constatée
 
 Concernant le second sous-indicateur, en se basant sur la réalisation 2020, les prévisions se fondent également sur l’hypothèse d’une progression continue de la proportion de garçons avec l’instauration d’une prévision 2021 à 24  % et d’une prévision 2022 ainsi qu’une cible 2023 à 25 %.
 
-### INDICATEUR
+### INDICATEUR 2.3 – Taux d'accès au diplôme correspondant des élèves ou apprentis inscrits en première année d'un cycle de formation
 
 <!-- tableau id=p252-t681 pages=252-253 -->
-2.3 – Taux d'accès au diplôme correspondant des élèves ou apprentis inscrits en première année d'un cycle de formation (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -9327,10 +9327,10 @@ S’agissant du taux d’accès au CAP des élèves inscrits en première année
 
 Le taux d’accès des élèves de 1re année de BTS au diplôme par la voie scolaire a nettement augmenté entre 2019 (71 %) et 2020 (77,6 %). La prévision initiale pour 2021 a donc été revue à la hausse et fixée au niveau de la cible prévue pour 2023 (76 %), qui est donc atteinte en avance de phase. L'absence de données de réalisation 2020 concernant ce taux d'accès décliné pour les apprentis conduit à ne pas modifier la trajectoire initialement envisagée (prévision 2021 : 72 % et cible 2023 : 74 %).
 
-### INDICATEUR
+### INDICATEUR 2.4 – Proportion d'élèves entrant en 3ème avec au moins un an de retard
 
 <!-- tableau id=p254-t275 pages=254 -->
-2.4 – Proportion d'élèves entrant en 3ème avec au moins un an de retard (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -9380,10 +9380,10 @@ L’indicateur 3.1 « Poursuite d’études des nouveaux bacheliers » contrib
 
 Le système scolaire doit non seulement permettre à chacun de réussir dans le second degré mais également, au terme de ses études, de s’insérer dans la vie professionnelle dans de bonnes conditions. Le nouvel indicateur 3.2 «  Taux d’emploi 6 mois après la sortie de formation selon le diplôme préparé » permet d’apprécier l’impact global des mesures prises sur l’insertion professionnelle des jeunes sortants du lycée. Cet indicateur se substitue à celui qui figurait au PAP 2021 « Écarts de pourcentages entre les jeunes en situation d’emploi 6 mois après leur sortie du lycée (hors ceux qui poursuivent des études), selon le dernier diplôme obtenu, et les 25-49 ans en situation d’emploi ».
 
-### INDICATEUR
+### INDICATEUR 3.1 – Poursuite d'études des nouveaux bacheliers
 
 <!-- tableau id=p255-t501 pages=255 -->
-3.1 – Poursuite d'études des nouveaux bacheliers (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -9500,10 +9500,10 @@ Cet indicateur est identique à l’indicateur 2.1 du programme 141 « Enseigne
 
 Concernant ce sous-indicateur, la réalisation 2020 met en évidence une diminution de 0,8 point par rapport à la réalisation constatée en 2019 laissant apparaître une tendance de diminution progressive de la proportion d’élèves de familles appartenant aux PCS défavorisées parmi les élèves de CPGE. Ce constat nous conduit à une actualisation à la baisse de la prévision 2021 (10 % contre une prévision initiale à 13 % au PAP 2021) et à la fixation d’une prévision 2022 à 12 % nous rapprochant ainsi de la cible 2023 (14 %).
 
-### INDICATEUR
+### INDICATEUR 3.2 – Taux d’emploi 6 mois après la sortie de formation selon le diplôme préparé
 
 <!-- tableau id=p257-t378 pages=257 -->
-3.2 – Taux d’emploi 6 mois après la sortie de formation selon le diplôme préparé (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -9573,10 +9573,10 @@ L’indicateur 4.1 « Scolarisation des élèves en situation de handicap dans 
 
 Toujours pour atteindre l’objectif général d’équité, l’institution veille à ce que les élèves aient effectivement en face d’eux les enseignants dont ils ont besoin. Cela suppose d’assurer aux élèves des conditions d’enseignement comparables sur l’ensemble du territoire en garantissant une répartition équilibrée des moyens alloués aux académies et destinés au financement des maîtres de l’enseignement privé sous contrat (indicateur 4.2 – ancien indicateur 4.3 au PAP 2021).
 
-### INDICATEUR
+### INDICATEUR 4.1 – Scolarisation des élèves en situation de handicap dans l'enseignement primaire et secondaire
 
 <!-- tableau id=p259-t355 pages=259 -->
-4.1 – Scolarisation des élèves en situation de handicap dans l'enseignement primaire et secondaire (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -9630,10 +9630,10 @@ Le décret n° 2017-169 du 10 février 2017 relatif au certificat d'aptitude pro
 <!-- p. 261 -->
 <!-- entete-page: PLF 2022 OBJECTIFS ET INDICATEURS DE PERFORMANCE Enseignement privé du premier et du second degrés Programme n° 139 261 -->
 
-### INDICATEUR
+### INDICATEUR 4.2 – Nombre d'académies bénéficiant d'une dotation en personnels équilibrée
 
 <!-- tableau id=p261-t174 pages=261 -->
-4.2 – Nombre d'académies bénéficiant d'une dotation en personnels équilibrée (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -11536,10 +11536,10 @@ Par ailleurs, dans un souci d’efficience, un objectif de maîtrise du coût de
 
 S’agissant de l’organisation des examens des élèves, les prévisions 2021 et 2022 de coûts moyens (sessions 2020 et 2021) intègrent les effets de la crise sanitaire, qui a modifié les conditions d’obtention des différents diplômes, et de la réforme du baccalauréat général et technologique 2021 visant à mieux attester des acquis du lycée et de favoriser la réussite dans l’enseignement supérieur et l’insertion dans l’emploi grâce à une nouvelle organisation. Les prévisions tiennent également compte d’évolutions réglementaires (diplôme national du brevet à partir de la session 2017, revalorisation des frais de déplacement) et organisationnelles avec la mutualisation entre académies de certaines activités d’élaboration des sujets et de la logistique des examens.
 
-### INDICATEUR
+### INDICATEUR 1.1 – Nombre de postes d'enseignants non pourvus à la rentrée scolaire et durée moyenne des vacances de postes (enseignement public)
 
 <!-- tableau id=p308-t568 pages=308 -->
-1.1 – Nombre de postes d'enseignants non pourvus à la rentrée scolaire et durée moyenne des vacances de postes (enseignement public) (du point de vue de l'usager)
+(du point de vue de l'usager)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -11575,10 +11575,10 @@ Il convient toutefois de noter que les postes non pourvus le jour de la rentrée
 
 La durée moyenne de vacance de poste, en hausse à la rentrée 2020 (22,5 jours de vacance contre 20,8 en 2019) est revue à la baisse en prévision actualisée 2021 et en prévision 2022 (durée inférieure à 16 jours).
 
-### INDICATEUR
+### INDICATEUR 1.2 – Coût des examens des élèves et des concours de personnels enseignants par candidat présent
 
 <!-- tableau id=p309-t447 pages=309 -->
-1.2 – Coût des examens des élèves et des concours de personnels enseignants par candidat présent (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -11776,10 +11776,10 @@ Cette performance résulte notamment d’une organisation mutualisée des servic
 
 Il convient de noter que ce ratio ne tient pas compte de la charge de gestion des carrières des personnels de bibliothèque relevant de la fonction publique de l’État.
 
-### INDICATEUR
+### INDICATEUR 2.3 – Part des surnombres disciplinaires
 
 <!-- tableau id=p315-t227 pages=315 -->
-2.3 – Part des surnombres disciplinaires (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -11804,10 +11804,10 @@ Compte tenu de la complexité de la répartition disciplinaire des enseignements
 
 Toutefois, l’amélioration continue du calibrage des ressources par rapport aux besoins dans le cadre des travaux de répartition de la population enseignante permet de confirmer la prévision actualisée 2021 à moins de 600 surnombres, compte tenu de l’indicateur observé en cours d’année (482 ETP en avril 2021, soit 0,13 % du nombre total d’enseignants du second degré). De plus, compte tenu de la maîtrise accrue des surnombres disciplinaires acquise ces dernières années et du travail continu mené en lien avec les académies pour améliorer l’adéquation entre prévision de recrutement, répartition géographique des ressources et besoins d’enseignement, la prévision 2022 est maintenue à moins de 600 surnombres. Les effets des réformes de la voie professionnelle et du baccalauréat général et technologique, qui accordent une plus grande liberté de choix disciplinaire aux lycéens, seront affinés dans les années à venir.
 
-### INDICATEUR
+### INDICATEUR 2.4 – Efficacité et efficience du remplacement des personnels enseignants des premier et second degrés public
 
 <!-- tableau id=p315-t721 pages=315-316 -->
-2.4 – Efficacité et efficience du remplacement des personnels enseignants des premier et second degrés public (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -11894,10 +11894,10 @@ Les impacts du contexte particulier lié à la pandémie de Covid-19 et aux pér
 
 Enfin, les prévisions 2021 actualisée et 2022 intègrent les charges et les personnels des services de la jeunesse et des sports, rattachés au MENJS au 1er janvier 2021. La cible 2023, définie en PAP 2021, a été réévaluée du fait de ce changement de périmètre.
 
-### INDICATEUR
+### INDICATEUR 3.1 – Dépense de fonctionnement par agent
 
 <!-- tableau id=p318-t215 pages=318 -->
-3.1 – Dépense de fonctionnement par agent (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -15159,10 +15159,10 @@ Par ailleurs, l'indicateur relatif à l’insertion professionnelle permet de su
 
 Dans le cadre du « budget intégrant l'égalité », ces indicateurs sont enrichis de sous-indicateurs permettant de mesurer l'efficacité de l'enseignement agricole en matière d'égalité femmes-hommes.
 
-### INDICATEUR
+### INDICATEUR 1.1 – Taux de réussite aux examens
 
 <!-- tableau id=p397-t536 pages=397 -->
-1.1 – Taux de réussite aux examens (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -15206,10 +15206,10 @@ Pour déconstruire les stéréotypes, l’enseignement technique agricole dével
 
 Dans une optique d’amélioration du contexte sanitaire, une légère augmentation du taux de succès aux examens est anticipée pour 2022 par rapport à 2019, au regard de l’accompagnement renforcé mis en place dans les diplômes rénovés par l’enseignement agricole. Ces diplômes sont par ailleurs plus encore centrés sur l’approche par capacités professionnelles (et non pas disciplinaires), source de progrès et d’ancrochage pour les jeunes.
 
-### INDICATEUR
+### INDICATEUR 1.2 – Taux d'insertion professionnelle
 
 <!-- tableau id=p398-t537 pages=398 -->
-1.2 – Taux d'insertion professionnelle (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -15280,10 +15280,10 @@ Un impact négatif de la crise sanitaire sur l’insertion professionnelle des �
 
 ### 2 – Optimiser la gestion de la formation initiale scolaire
 
-### INDICATEUR
+### INDICATEUR 2.1 – Coût unitaire de formation par élève pour l'État (enseignement agricole public)
 
 <!-- tableau id=p399-t650 pages=399 -->
-2.1 – Coût unitaire de formation par élève pour l'État (enseignement agricole public) (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |

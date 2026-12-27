@@ -483,9 +483,9 @@ La maîtrise des délais de jugement constitue la préoccupation majeure des jur
 
 ### INDICATEUR 1.1 : Délai moyen de traitement des procédures, par type de juridiction
 
+<!-- tableau id=p019-t378 pages=19 -->
 (du point de vue de l’usager)
 
-<!-- tableau id=p019-t378 pages=19 -->
 indicateur de la mission
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée | 2014 Prévision | 2015 Cible |
@@ -783,9 +783,9 @@ La réponse pénale doit être diversifiée afin de s’adapter aux caractérist
 
 ### INDICATEUR 3.1 : Taux de réponse pénale (TGI)
 
+<!-- tableau id=p031-t348 pages=31 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p031-t348 pages=31 -->
 indicateur de la mission
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée | 2014 Prévision | 2015 Cible |
@@ -2694,9 +2694,9 @@ Le développement des aménagements de peine est une des actions majeures menée
 
 ### INDICATEUR 3.1 : Pourcentage de personnes placées sous écrou et condamnées bénéficiant d’un aménagement de peine
 
+<!-- tableau id=p087-t411 pages=87 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p087-t411 pages=87 -->
 indicateur de la mission
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée | 2014 Prévision | 2015 Cible |
@@ -4091,9 +4091,9 @@ La PJJ a pour objectif que les actions d’éducation qu’elle conduit permette
 
 ### INDICATEUR 1.3 : Part des jeunes âgés de moins de 17 ans à la clôture d’une mesure pénale qui n’ont ni récidivé, ni réitéré dans l’année qui a suivi
 
+<!-- tableau id=p134-t500 pages=134 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p134-t500 pages=134 -->
 indicateur de la mission
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée | 2014 Prévision | 2015 Cible |
@@ -6204,9 +6204,9 @@ La prévision pour 2014 prend en compte les mesures de transfert des crédits T2
 
 ### INDICATEUR 3.2 : Efficience de la fonction achat
 
+<!-- tableau id=p200-t586 pages=200 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p200-t586 pages=200 -->
 indicateur transversal
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée | 2014 Prévision | 2015 Cible |
@@ -6261,9 +6261,9 @@ Le dépassement budgétaire figurant dans la cible estimée pour 2015 tient comp
 
 ### INDICATEUR 4.2 : Ratio d’efficience bureautique
 
+<!-- tableau id=p202-t365 pages=202 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p202-t365 pages=202 -->
 indicateur transversal
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée | 2014 Prévision | 2015 Cible |
@@ -6305,9 +6305,9 @@ L’objectif est double. Il s’agit, d’une part, de mieux maîtriser le coût
 
 ### INDICATEUR 5.1 : Ratio d’efficience de la gestion des ressources humaines
 
+<!-- tableau id=p203-t642 pages=203 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p203-t642 pages=203 -->
 indicateur transversal
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée | 2014 Prévision | 2015 Cible |
@@ -6328,9 +6328,9 @@ L’indicateur d’efficience de la gestion des ressources humaines traduit les 
 
 ### INDICATEUR 5.2 : Part des bénéficiaires de l’obligation d’emploi prévue par la loi n°87-517 du 10 juillet 1987
 
+<!-- tableau id=p204-t279 pages=204 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p204-t279 pages=204 -->
 indicateur transversal
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée | 2014 Prévision | 2015 Cible |

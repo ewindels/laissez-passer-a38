@@ -476,9 +476,9 @@ La baisse de l’insécurité est la première mission de la police nationale. L
 
 ### INDICATEUR 1.1 : Évolution du nombre de crimes et délits en matière d’atteintes aux biens constatés en zone police
 
+<!-- tableau id=p020-t636 pages=20 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p020-t636 pages=20 -->
 indicateur de la mission
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |
@@ -505,9 +505,9 @@ Mode de calcul :
 
 ### INDICATEUR 1.2 : Évolution du nombre de crimes et délits en matière d’atteintes volontaires à l’intégrité physique des personnes constatés en zone police
 
+<!-- tableau id=p021-t408 pages=21 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p021-t408 pages=21 -->
 indicateur de la mission
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |
@@ -652,9 +652,9 @@ La police et la gendarmerie nationales sont donc attachées à étendre leur con
 
 ### INDICATEUR 3.1 : Nombre d’accidents, des tués et des blessés (ATB) en zone Police
 
+<!-- tableau id=p025-t516 pages=25 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p025-t516 pages=25 -->
 indicateur de la mission
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |
@@ -744,9 +744,9 @@ sur un résultat opérationnel ayant un réel impact sur l’élucidation des cr
 
 ### INDICATEUR 4.1 : Taux détaillé d’élucidation (principaux indicateurs de la délinquance)
 
+<!-- tableau id=p027-t578 pages=27 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p027-t578 pages=27 -->
 indicateur de la mission
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |
@@ -2464,9 +2464,9 @@ L’indicateur 1.6 traduit la qualité du service rendu au citoyen en termes de 
 
 ### INDICATEUR 1.1 : Evolution du nombre de crimes et délits en matière d’atteintes aux biens constatés en zone gendarmerie
 
+<!-- tableau id=p078-t555 pages=78 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p078-t555 pages=78 -->
 indicateur de la mission
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |
@@ -2487,9 +2487,9 @@ Modes de calcul : Sous-indicateur 1 : (somme des index de l’état statistique 
 
 ### INDICATEUR 1.2 : Evolution du nombre de crimes et délits en matière d’atteintes volontaires à l’intégrité physique des personnes constatés en zone gendarmerie
 
+<!-- tableau id=p079-t340 pages=79 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p079-t340 pages=79 -->
 indicateur de la mission
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |
@@ -2671,9 +2671,9 @@ L’indicateur 3.4 « Indice d’efficacité des opérations de contrôle de vit
 
 ### INDICATEUR 3.1 : Nombre des accidents, des tués et des blessés (ATB) en zone Gendarmerie
 
+<!-- tableau id=p085-t212 pages=85 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p085-t212 pages=85 -->
 indicateur de la mission
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |
@@ -2778,9 +2778,9 @@ L’indicateur 4.3 « taux de signalisation des individus mis en cause » rensei
 
 ### INDICATEUR 4.1 : Taux détaillé d’élucidation (principaux indicateurs de la délinquance)
 
+<!-- tableau id=p088-t416 pages=88 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p088-t416 pages=88 -->
 indicateur de la mission
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |

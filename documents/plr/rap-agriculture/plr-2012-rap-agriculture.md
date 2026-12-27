@@ -431,9 +431,9 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
 ### INDICATEUR 1.1 : Part des superficies cultivées en agriculture biologique dans la superficie agricole utilisée (S.A.U)
 
+<!-- tableau id=p020-t277 pages=20 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p020-t277 pages=20 -->
 indicateur de la mission
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision mi 2012 | 2012 Réalisation | 2013 Cible PAP 2012 |
@@ -567,9 +567,9 @@ S’agissant de l’indicateur "Quotas de captures rapportés à la capacité de
 
 ### INDICATEUR 4.1 : Taux de renouvellement des chefs d’exploitation
 
+<!-- tableau id=p024-t274 pages=24 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p024-t274 pages=24 -->
 indicateur de la mission
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision mi 2012 | 2012 Réalisation | 2013 Cible PAP 2012 |
@@ -5450,9 +5450,9 @@ Les non conformités recensées correspondent à une sélection de points de con
 
 ### INDICATEUR 1.2 : Nombre de doses unités de pesticides (indicateur Ecophyto 2018)
 
+<!-- tableau id=p146-t566 pages=146 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p146-t566 pages=146 -->
 indicateur de la mission
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision mi 2012 | 2012 Réalisation | 2013 Cible PAP 2012 |
@@ -7818,9 +7818,9 @@ Axe structurant de la politique informatique du ministère de l'agriculture, de 
 
 ### INDICATEUR 2.1 : Ratio d’efficience de la gestion des ressources humaines
 
+<!-- tableau id=p217-t224 pages=217 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p217-t224 pages=217 -->
 indicateur transversal
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision mi 2012 | 2012 Réalisation | 2013 Cible PAP 2012 |
@@ -7845,9 +7845,9 @@ L’efficience 2012 est en légère dégradation par rapport à celle de 2011 ; 
 
 ### INDICATEUR 3.1 : Coût immobilier et d’entretien du poste de travail en administration centrale
 
+<!-- tableau id=p217-t651 pages=217 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p217-t651 pages=217 -->
 indicateur transversal
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision mi 2012 | 2012 Réalisation | 2013 Cible PAP 2012 |
@@ -7922,9 +7922,9 @@ Pour information, ces deux indicateurs, suivis par ailleurs dans le cadre du pla
 
 ### INDICATEUR 3.3 : Ratio d’efficience bureautique
 
+<!-- tableau id=p219-t157 pages=219 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p219-t157 pages=219 -->
 indicateur transversal
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision mi 2012 | 2012 Réalisation | 2013 Cible PAP 2012 |
@@ -7979,9 +7979,9 @@ Mode de calcul de l'indicateur : d'une part, l'indicateur mesure en pourcentage 
 
 ### INDICATEUR 3.5 : Part des bénéficiaires de l’obligation d’emploi prévue par la loi n° 87-517 du 10 juillet 1987
 
+<!-- tableau id=p220-t169 pages=220 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p220-t169 pages=220 -->
 indicateur transversal
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision mi 2012 | 2012 Réalisation | 2013 Cible PAP 2012 |
@@ -7999,9 +7999,9 @@ Taux d’emploi légal = ((Bénéficiaires de l’obligation d’emploi au 1er j
 
 ### INDICATEUR 3.6 : Délais de publication des textes d’application des lois
 
+<!-- tableau id=p220-t375 pages=220 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p220-t375 pages=220 -->
 indicateur transversal
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision mi 2012 | 2012 Réalisation | 2013 Cible PAP 2012 |

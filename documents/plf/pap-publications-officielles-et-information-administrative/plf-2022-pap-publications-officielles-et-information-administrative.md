@@ -670,10 +670,10 @@ Au niveau de la réduction de l’impact environnemental, l’objectif de la DIL
 
 Dans le cadre de son implication pour un Etat éco-responsable, la DILA a déjà pris de nombreuses mesures pour réduire son impact environnemental. L’imprimerie est ainsi labellisée Imprim’vert et recycle ses déchets.
 
-### INDICATEUR
+### INDICATEUR 1.1 – Contribution au développement de l'accès à la commande publique
 
 <!-- tableau id=p026-t397 pages=26 -->
-1.1 – Contribution au développement de l'accès à la commande publique (du point de vue de l'usager)
+(du point de vue de l'usager)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -718,10 +718,10 @@ En parallèle du nombre de visites, on note une augmentation depuis plusieurs an
 
 A noter que le sous-indicateur « Abonnements aux alertes des marchés publics » a été supprimé car le sous-indicateur relatif aux comptes ouverts sur le site BOAMP.fr contient le même enjeu. En effet, un compte permet de créer des alertes et d’enregistrer les requêtes.
 
-### INDICATEUR
+### INDICATEUR 1.2 – Optimiser et sécuriser la production du Journal officiel (JO)
 
 <!-- tableau id=p027-t423 pages=27 -->
-1.2 – Optimiser et sécuriser la production du Journal officiel (JO) (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -753,10 +753,10 @@ Par ailleurs, une attention particulière restera portée au niveau de l’équi
 
 Pour favoriser l’appropriation de ces actions qualité par les agents, les indicateurs internes de suivi de traitement (informations sur les intervenants, indicateurs sur la « sensibilité » des textes…) et le bilan qualité leur sont présentés au cours de réunions semestrielles.
 
-### INDICATEUR
+### INDICATEUR 1.3 – Améliorer la productivité et réduire l'impact environnemental
 
 <!-- tableau id=p028-t408 pages=28 -->
-1.3 – Améliorer la productivité et réduire l'impact environnemental (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |

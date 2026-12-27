@@ -414,9 +414,9 @@ Source des données : Agence France Trésor Cet indicateur est construit à part
 
 ### INDICATEUR 1.2 : Taux de couverture moyen des adjudications
 
+<!-- tableau id=p016-t413 pages=16 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p016-t413 pages=16 -->
 indicateur de la mission
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée PAP 2014 | 2013 Réalisation | 2015 Cible PAP 2013 |
@@ -2728,9 +2728,9 @@ France accordés avant 1977, prêts consentis aux fonctionnaires, primes versée
 
 ### INDICATEUR 1.1 : Part des ressources du fonds d’épargne employée au financement du logement social et de la politique de la ville
 
+<!-- tableau id=p082-t277 pages=82 -->
 (du point de vue de l’usager)
 
-<!-- tableau id=p082-t277 pages=82 -->
 indicateur de la mission
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée PAP 2014 | 2013 Réalisation | 2015 Cible PAP 2013 |

@@ -398,10 +398,10 @@ Concernant l’électricité renouvelable, la production de la filière hydrauli
 
 ### Contribuer à l'injection annuelle de 8 TWh de bio-méthane à l'horizon 2023
 
-### INDICATEUR 2.1
+### INDICATEUR 2.1 Volume de bio-méthane injecté
 
 <!-- tableau id=p018-t624 pages=18 -->
-Volume de bio-méthane injecté (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |

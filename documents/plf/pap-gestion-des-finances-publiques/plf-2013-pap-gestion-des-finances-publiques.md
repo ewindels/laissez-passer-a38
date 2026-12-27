@@ -523,9 +523,9 @@ Dans un contexte économique qui demeure difficile, la cible reste de maintenir 
 
 ### INDICATEUR 1.1 : Taux de déclaration et de paiement des impôts
 
+<!-- tableau id=p024-t379 pages=24 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p024-t379 pages=24 -->
 indicateur de la mission
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |
@@ -5020,9 +5020,9 @@ Source des données : Secrétariat général. Mode de calcul de l’indicateur :
 
 ### INDICATEUR 3.3 : Part des bénéficiaires de l’obligation d’emploi prévue par la loi n° 87-517 du 10 juillet 1987
 
+<!-- tableau id=p136-t626 pages=136 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p136-t626 pages=136 -->
 indicateur transversal
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |
@@ -5120,9 +5120,9 @@ L’indicateur relatif à l’efficience immobilière répond aux exigences fix�
 
 ### INDICATEUR 5.1 : Gains relatifs aux actions achat interministérielles animées par le SAE
 
+<!-- tableau id=p140-t726 pages=140 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p140-t726 pages=140 -->
 indicateur transversal
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |
@@ -5140,9 +5140,9 @@ Source des données : SAE Mode de calcul des deux sous-indicateurs : la méthodo
 
 ### INDICATEUR 5.2 : Indicateur d’efficience de la fonction achat
 
+<!-- tableau id=p141-t244 pages=141 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p141-t244 pages=141 -->
 indicateur transversal
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |
@@ -5156,9 +5156,9 @@ Source des données : SAE Mode de calcul de l’indicateur : l’indicateur 5.2 
 
 ### INDICATEUR 5.3 : Ratio d’efficience de la gestion des ressources humaines
 
+<!-- tableau id=p141-t431 pages=141 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p141-t431 pages=141 -->
 indicateur transversal
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |
@@ -5178,9 +5178,9 @@ Source des données : Secrétariat général Mode de calcul de l’indicateur : 
 
 ### INDICATEUR 5.4 : Ratio d’efficience bureautique
 
+<!-- tableau id=p141-t708 pages=141 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p141-t708 pages=141 -->
 indicateur transversal
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |
@@ -5210,9 +5210,9 @@ Source des données : Secrétariat général. Le ratio d’efficience bureautiqu
 
 ### INDICATEUR 5.5 : Efficience de la gestion immobilière
 
+<!-- tableau id=p142-t483 pages=142 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p142-t483 pages=142 -->
 indicateur transversal
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |
@@ -6786,9 +6786,9 @@ L’indice global de dématérialisation du dédouanement (indicateur 2.2) mesur
 
 ### INDICATEUR 2.1 : Délai moyen d’immobilisation des marchandises dédouanées dans la journée
 
+<!-- tableau id=p186-t464 pages=186 -->
 (du point de vue de l’usager)
 
-<!-- tableau id=p186-t464 pages=186 -->
 indicateur de la mission
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |
@@ -9293,9 +9293,9 @@ L’indicateur global est calculé à partir de trois ratios « engagements réa
 
 ### INDICATEUR 1.2 : Part des agents des filières administrative, sociale et technique bénéficiant d’une procédure de rémunération à la performance
 
+<!-- tableau id=p258-t423 pages=258 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p258-t423 pages=258 -->
 indicateur de la mission
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |

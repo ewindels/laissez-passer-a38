@@ -425,10 +425,10 @@ Source des données  : DG Trésor / Institutions multilatérales de développem
 
 Le calcul de l’indicateur intègre les dons et comptabilise l’élément de concessionalité des prêts accordés de manière à pouvoir obtenir un indicateur global de répartition géographique. Afin d’obtenir un indicateur agrégé, l’indicateur est ensuite pondéré en fonction de la contribution française à chacun de ces fonds (part en % à la dernière reconstitution du fonds).
 
-### INDICATEUR
+### INDICATEUR 1.2 – Part, dans le coût pour l'État des prêts mis en œuvre par l'AFD, des coûts des prêts à destination des priorités géographiques du CICID
 
 <!-- tableau id=p019-t527 pages=19 -->
-1.2 – Part, dans le coût pour l'État des prêts mis en œuvre par l'AFD, des coûts des prêts à destination des priorités géographiques du CICID (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -460,11 +460,11 @@ Les prêts, qu’ils soient souverains ou non souverains, sont adossés de mani�
 
 Aussi le coût-État calculé pour une année donnée (à partir des montants de crédits budgétaires des programmes 110 et 853) pourra varier en fonction de l’évolution des taux des marchés financiers influant à la fois sur le taux d’intérêt à 10 ans (TEC 10) servant à mesurer l’avantage financier de la RCS pour l’AFD, et sur l’actualisation des taux futurs.
 
-### INDICATEUR
-
-1.3 – Part des ressources subventionnées des banques multilatérales et de développement et des fonds multilatéraux qui sont affectées aux priorités thématiques du CICID (du point de vue du contribuable)
+### INDICATEUR 1.3 – Part des ressources subventionnées des banques multilatérales et de développement et des fonds multilatéraux qui sont affectées aux priorités thématiques du CICID
 
 <!-- tableau id=p020-t286 pages=20 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Climat | % | 29 | 30 | 32 | 44 | 37 | 32 |
@@ -478,10 +478,10 @@ Périmètre : Programme 110 (contributions multilatérales) et taxes affectées
 
 L’indicateur « Climat » est ciblé sur la priorité thématique pour laquelle une méthodologie a été définie au niveau international, permettant la comparaison et l’agrégation des résultats. Les banques multilatérales de développement ont en effet défini une méthodologie commune pour définir la contribution d’un projet à la protection du climat (projet financé par la Banque ou par le Fonds correspondant). La contribution d’un projet à la priorité du climat repose essentiellement sur deux aspects principaux qui sont l’adaptation l'atténuation [1]. Cet indicateur rapporte le montant   des ressources subventionnées des fonds multilatéraux affectés au secteur du climat  au montant total des ressources subventionnées des fonds multilatéraux.
 
-### INDICATEUR
+### INDICATEUR 1.4 – Part des prêts de l'AFD qui sont affectés aux priorités thématiques du CICID
 
 <!-- tableau id=p020-t514 pages=20 -->
-1.4 – Part des prêts de l'AFD qui sont affectés aux priorités thématiques du CICID (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -577,10 +577,10 @@ En 2020, cette cible a été atteinte et même dépassée, et ce malgré la réo
 
 ### 2 – Assurer une gestion efficace et rigoureuse des crédits octroyés à l'aide au développement
 
-### INDICATEUR
+### INDICATEUR 2.1 – Effet de levier de l'activité de prêts de l'AFD
 
 <!-- tableau id=p022-t595 pages=22 -->
-2.1 – Effet de levier de l'activité de prêts de l'AFD (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -614,11 +614,11 @@ Aussi le coût-État calculé pour une année donnée (à partir des montants de
 
 A partir de 2020, cet indicateur est modifié. Il mesure l'impact en APD des bonifications apportées à l’AFD pour prêter aux pays en développement. L’OCDE a fait évoluer sa méthodologie de calcul de l’APD générée par des prêts pour mieux prendre en compte les différences de situations financières entre contreparties bénéficiaires et diminuer l’incitation à octroyer d’importants montants à des pays émergents plutôt que des montants plus faibles et plus bonifiés à des contreparties plus fragiles. L’ancien indicateur d’effet de levier correspondait à l’ancienne comptabilisation de l’APD uniquement basée sur le volume. Ce nouvel indicateur est plus vulnérable à des facteurs exogènes comme les taux d’intérêts.
 
-### INDICATEUR
-
-2.2 – Capacité des banques multilatérales et de développement et des fonds multilatéraux à mener avec succès des projets compatibles avec la réalisation de leurs objectifs de développement (du point de vue du contribuable)
+### INDICATEUR 2.2 – Capacité des banques multilatérales et de développement et des fonds multilatéraux à mener avec succès des projets compatibles avec la réalisation de leurs objectifs de développement
 
 <!-- tableau id=p023-t378 pages=23 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Part des projets des banques multilatérales et de développement et des fonds multilatéraux qui sont jugés au moins satisfaisants dans la réalisation de leurs objectifs de développement | % | 71 | 72,4 | 73 | 73 | 56 | 73 |
@@ -636,10 +636,10 @@ L’appréciation des sous-indicateurs de suivi par institution doit être faite
 
 Les variations à la hausse ou la baisse de ces sous-indicateurs doivent être interprétées de façon très prudente à plusieurs titres. D’une part, les sous-indicateurs sont les résultats de moyennes pluriannuelles glissantes dont les tendances ne peuvent être appréciées qu’au long terme. D’autre part, les unités d’évaluation indépendantes des groupes des banques multilatérales de développement utilisent des indicateurs multiples pour établir la performance d’un projet qui ne sont pas toujours parfaitement identiques. La comparaison entre fonds doit donc être réalisée en tenant compte de ces différences méthodologiques.
 
-### INDICATEUR
+### INDICATEUR 2.3 – Frais de gestion
 
 <!-- tableau id=p023-t710 pages=23 -->
-2.3 – Frais de gestion (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2315,10 +2315,10 @@ Périmètre : P209.
 <!-- p. 68 -->
 <!-- entete-page: 68 Solidarité à l'égard des pays en développement Programme n° 209 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2020 -->
 
-### INDICATEUR
+### INDICATEUR 1.2 – Part des crédits multilatéraux du programme et des taxes dédiés aux priorités sectorielles du CICID
 
 <!-- tableau id=p068-t175 pages=68 -->
-1.2 – Part des crédits multilatéraux du programme et des taxes dédiés aux priorités sectorielles du CICID (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2359,10 +2359,10 @@ http://www.oecd.org/fr/cad/financementpourledeveloppementdurable/normes-financem
 
 Périmètre : contributions multilatérales sur le P209 (hors FED) et FSD.
 
-### INDICATEUR
+### INDICATEUR 1.3 – Part des crédits du programme et des taxes destinés à des pays prioritaires
 
 <!-- tableau id=p068-t588 pages=68 -->
-1.3 – Part des crédits du programme et des taxes destinés à des pays prioritaires (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2514,10 +2514,10 @@ Pour précision méthodologique, la part des crédits multilatéraux dirigée ve
 
 ### 2 – Renforcer les partenariats
 
-### INDICATEUR
+### INDICATEUR 2.1 – Part de l'APD bilatérale française transitant par la société civile dans l'APD bilatérale française totale
 
 <!-- tableau id=p073-t534 pages=73 -->
-2.1 – Part de l'APD bilatérale française transitant par la société civile dans l'APD bilatérale française totale (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2543,10 +2543,10 @@ Cet indicateur est calculé en année N sur la base des décaissements de l'ann�
 <!-- p. 74 -->
 <!-- entete-page: 74 Solidarité à l'égard des pays en développement Programme n° 209 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2020 -->
 
-### INDICATEUR
+### INDICATEUR 2.2 – Evolution de l'APD support transitant par les collectivités territoriales françaises
 
 <!-- tableau id=p074-t172 pages=74 -->
-2.2 – Evolution de l'APD support transitant par les collectivités territoriales françaises (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2571,10 +2571,10 @@ Les délégations de la DAECT aux postes diplomatiques pour organiser des assise
 
 L'APD transitant par les collectivités territoriales françaises via la Facilité de financement des collectivités territoriales françaises (Ficol) gérée par
 
-### INDICATEUR
+### INDICATEUR 2.3 – Volume de l'activité des opérateurs AFD et Expertise France en gestion déléguée par l'Union européenne
 
 <!-- tableau id=p074-t528 pages=74 -->
-2.3 – Volume de l'activité des opérateurs AFD et Expertise France en gestion déléguée par l'Union européenne (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2651,10 +2651,10 @@ Dans le cadre de l’opérationnalisation du Plan d’investissement extérieur 
 
 ### 3 – Faire valoir les priorités stratégiques françaises dans l'aide publique acheminée par les canaux européens
 
-### INDICATEUR
+### INDICATEUR 3.1 – Part des versements du FED sur les priorités stratégiques françaises
 
 <!-- tableau id=p076-t454 pages=76 -->
-3.1 – Part des versements du FED sur les priorités stratégiques françaises (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2732,10 +2732,10 @@ Parmi les versements réalisés en 2020* dans le secteur de la santé, on peut n
 
 ### 4 – Améliorer la redevabilité et l'efficacité de l'aide
 
-### INDICATEUR
+### INDICATEUR 4.1 – Coût moyen de l'instruction d'un projet de l'AFD
 
 <!-- tableau id=p078-t630 pages=78 -->
-4.1 – Coût moyen de l'instruction d'un projet de l'AFD (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2749,10 +2749,10 @@ Sous-indicateur 1. : « Coût moyen de l'instruction d'un projet de l'AFD » Sou
 <!-- p. 79 -->
 <!-- entete-page: PLR 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Solidarité à l'égard des pays en développement Programme n° 209 79 -->
 
-### INDICATEUR
+### INDICATEUR 4.2 – Part de la rémunération sur les projets gérés par l'AFD
 
 <!-- tableau id=p079-t163 pages=79 -->
-4.2 – Part de la rémunération sur les projets gérés par l'AFD (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2767,10 +2767,10 @@ Calcul du ratio : rémunération totale AFD sur le montant total versé à l'AF
 
 Périmètre: P209 et taxes affectées
 
-### INDICATEUR
+### INDICATEUR 4.3 – Frais de gestion
 
 <!-- tableau id=p079-t370 pages=79 -->
-4.3 – Frais de gestion (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |

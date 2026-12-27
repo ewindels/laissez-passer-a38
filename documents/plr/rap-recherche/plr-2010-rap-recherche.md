@@ -1576,9 +1576,9 @@ ACTION n° 15 : Pilotage et support du programme
 
 ##### INDICATEUR 1.1 : Pourcentage d’une classe d’âge titulaire d’un diplôme de l’enseignement supérieur
 
+<!-- tableau id=p049-t265 pages=49 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p049-t265 pages=49 -->
 indicateur de la mission
 
 |  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision mi 2010 | 2010 Réalisation | 2012 Cible PAP 2010 |
@@ -1619,9 +1619,9 @@ Historique des valeurs :
 
 ##### INDICATEUR 1.2 : Taux d’insertion professionnelle des jeunes diplômés trois ans après leur sortie de formation initiale
 
+<!-- tableau id=p050-t169 pages=50 -->
 (du point de vue de l’usager)
 
-<!-- tableau id=p050-t169 pages=50 -->
 indicateur de la mission
 
 |  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision mi 2010 | 2010 Réalisation | 2010 Cible PAP 2010 |

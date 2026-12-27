@@ -657,9 +657,9 @@ ACTION n° 03 : Traitement de la dette des pays pauvres
 
 #### INDICATEUR 1.1 : Part des ressources subventionnées des banques multilatérales de développement et des fonds multilatéraux qui sont affectées aux zones géographiques prioritaires
 
+<!-- tableau id=p028-t289 pages=28 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p028-t289 pages=28 -->
 indicateur de la mission
 
 |  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision mi 2010 | 2010 Réalisation | 2011 Cible PAP 2010 |
@@ -2361,9 +2361,9 @@ ACTION n° 06 : Aide humanitaire et alimentaire
 
 #### INDICATEUR 1.1 : Lutte contre la pauvreté
 
+<!-- tableau id=p073-t265 pages=73 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p073-t265 pages=73 -->
 indicateur de la mission
 
 |  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision mi 2010 | 2010 Réalisation | 2011 Cible PAP 2010 |
@@ -6183,9 +6183,9 @@ ACTION n° 03 : Autres actions bilatérales de développement solidaire
 
 #### INDICATEUR 1.1 : Nombre de conclusions d’accords de gestion concertée des flux migratoires et de développement solidaire
 
+<!-- tableau id=p165-t289 pages=165 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p165-t289 pages=165 -->
 indicateur de la mission
 
 |  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision mi 2010 | 2010 Réalisation | 2011 Cible PAP 2010 |

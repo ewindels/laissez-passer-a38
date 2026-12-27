@@ -893,9 +893,9 @@ ACTION n° 03 : Allocations temporaires d’invalidité
 
 ### INDICATEUR 1.1 : Coût unitaire d’une primo-liquidation
 
+<!-- tableau id=p033-t265 pages=33 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p033-t265 pages=33 -->
 indicateur de la mission
 
 |  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision mi 2010 | 2010 Réalisation | 2011 Cible PAP 2010 |
@@ -926,9 +926,9 @@ La différence entre la valeur affichée dans le PAP 2010 (730 €) et le réali
 
 ### INDICATEUR 2.1 : Âge moyen à la date de radiation des cadres
 
+<!-- tableau id=p034-t230 pages=34 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p034-t230 pages=34 -->
 indicateur de la mission
 
 |  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision mi 2010 | 2010 Réalisation | 2011 Cible PAP 2010 |
@@ -949,9 +949,9 @@ Source des données : Service des retraites de l'État : base provisoire pour 20
 
 ### INDICATEUR 2.2 : Durée moyenne de cotisation
 
+<!-- tableau id=p034-t434 pages=34 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p034-t434 pages=34 -->
 indicateur de la mission
 
 |  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision mi 2010 | 2010 Réalisation | 2011 Cible PAP 2010 |

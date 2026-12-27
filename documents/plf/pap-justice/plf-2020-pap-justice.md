@@ -720,10 +720,10 @@ Enfin il faut également prendre en compte les apports futurs de la transformati
 
 ### Rendre une justice de qualité
 
-### INDICATEUR mission
+### INDICATEUR mission Délai moyen de traitement des procédures civiles, hors procédures courtes
 
 <!-- tableau id=p028-t592 pages=28 -->
-Délai moyen de traitement des procédures civiles, hors procédures courtes (du point de vue de l'usager)
+(du point de vue de l'usager)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -902,10 +902,10 @@ Concernant les procédures d’ouverture de procédures collectives, ces deux de
 
 Suivant la tendance de la baisse régulière des affaires nouvelles, avec les marges de manœuvre que cela peut apporter, la trajectoire 2019-2020 parait de nature à favoriser une diminution du délai moyen de traitement.
 
-### INDICATEUR
+### INDICATEUR Pourcentage des juridictions dépassant de 15% le délai moyen de traitement (cible) des procédures civiles
 
 <!-- tableau id=p034-t241 pages=34 -->
-Pourcentage des juridictions dépassant de 15% le délai moyen de traitement (cible) des procédures civiles (du point de vue de l'usager)
+(du point de vue de l'usager)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -954,10 +954,10 @@ Pour les tribunaux judiciaire cet indicateur ne peut pas encore être renseigné
 
 L'indicateur devrait être opérationnel et renseigné pour le PAP 2021.
 
-### INDICATEUR
+### INDICATEUR Délai moyen de traitement des procédures pénales
 
 <!-- tableau id=p035-t191 pages=35 -->
-Délai moyen de traitement des procédures pénales (du point de vue de l'usager)
+(du point de vue de l'usager)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1048,10 +1048,10 @@ Cependant au vu de la dynamique favorable de réduction du délai, résultat de 
 
 Il faut rappeler que la hausse régulière des affaires nouvelles et du nombre de mineurs suivis, au pénal comme au civil, alourdit la charge de travail pesant sur les juges des enfants (augmentation des stocks).
 
-### INDICATEUR
+### INDICATEUR Délai théorique d’écoulement du stock  des procédures
 
 <!-- tableau id=p037-t427 pages=37 -->
-Délai théorique d’écoulement du stock  des procédures (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1125,10 +1125,10 @@ L’expérimentation, à compter de mai 2019, dans 7 départements, des cours cr
 
 En revanche, les années à venir vont également voir les cours d’assises connaître des affaires de terrorisme   qui étaient jusqu’alors au niveau de l’instruction. Ces procès « hors norme » sont susceptibles de conduire à un ralentissement  des arrêts.
 
-### INDICATEUR
+### INDICATEUR Nombre d'affaires civiles traitées par magistrat du siège
 
 <!-- tableau id=p038-t601 pages=38 -->
-Nombre d'affaires civiles traitées par magistrat du siège (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1214,10 +1214,10 @@ Concernant la trajectoire sur la base du ratio des TGI :
 
 Forte baisse du traitement en 2018, notamment sur l’activité des chambres de la famille du fait d’une baisse importante des ruptures d’union (-30 000), alors que les ETPT affectés au traitement des affaires civiles ont augmenté, ce qui se traduit par un ratio en baisse, qui devrait repartir à la hausse avec la prise en charge en 2019 des affaires des anciens TASS, dont l’activité n’est pas incluse en 2018 mais qui a mobilisé plus d’ETPT face à l’objectif de réduction des stocks avant la prise en charge de ce contentieux par les TGI.
 
-### INDICATEUR
+### INDICATEUR Nombre d'affaires pénales traitées par magistrat du siège et du parquet
 
 <!-- tableau id=p040-t587 pages=40 -->
-Nombre d'affaires pénales traitées par magistrat du siège et du parquet (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1302,10 +1302,10 @@ Magistrats du siège : hausse du traitement de 2 % en 2018, mais les ETPT affe
 
 Magistrats du parquet : ratio stable (le ratio 2017 a été revu légèrement à la baisse sur la base de l’activité pénale de référence qui a légèrement diminué) malgré une augmentation des affaires pénales traitées par le parquet. La hausse des affaires poursuivables peut se poursuivre. Si le siège gagne en capacité de traitement, en utilisant de façon accrue les procédures de poursuites simplifiées, notamment l’ordonnance pénale dont le périmètre s’élargit, le parquet pourra amplifier les afafires auxquelles il va donner une réponse pénale.
 
-### INDICATEUR
+### INDICATEUR Nombre d'affaires civiles et pénales traitées par fonctionnaire
 
 <!-- tableau id=p042-t393 pages=42 -->
-Nombre d'affaires civiles et pénales traitées par fonctionnaire (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1374,10 +1374,10 @@ Fonctionnaires (pénal) : Baisse de 1,5% du ratio.
 
 Une hausse est envisageable pour les raisons déjà évoquées pour les magistrats du siège (sous-indicateur 1.6.4).
 
-### INDICATEUR
+### INDICATEUR Taux de cassation (affaires civiles et pénales)
 
 <!-- tableau id=p043-t655 pages=43 -->
-Taux de cassation (affaires civiles et pénales) (du point de vue de l'usager)
+(du point de vue de l'usager)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1406,10 +1406,10 @@ Les données 2018 n’étant pas disponibles, la trajectoire 2019-2020 est maint
 
 ### Renforcer l’efficacité de la réponse pénale, le sens et l’efficacité de la peine
 
-### INDICATEUR
+### INDICATEUR Alternatives aux poursuites (TJ)
 
 <!-- tableau id=p044-t346 pages=44 -->
-Alternatives aux poursuites (TJ) (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1474,10 +1474,10 @@ Toutefois, parmi ces procédures, il convient de valoriser plus particulièremen
 
 Leur progression récente permet d’estimer un recours accru à cette mesure, qui a cependant un coût non négligeable en termes de frais de justice, avec l’indemnisation des délégués du procureur. La cible 2020 est donc fixée à 40 %.
 
-### INDICATEUR
+### INDICATEUR Taux de peines alternatives à l'emprisonnement ferme
 
 <!-- tableau id=p045-t690 pages=45 -->
-Taux de peines alternatives à l'emprisonnement ferme (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1505,10 +1505,10 @@ Outre la volonté d’élargir le recours aux mesures existantes (travail d’in
 
 Dans un premier temps toutefois, au vu de la date d’entrée en vigueur de la loi, il est privilégié une trajectoire 2019-2020 prudente.
 
-### INDICATEUR
+### INDICATEUR Taux de mise à exécution des peines d'emprisonnement ferme ou en partie ferme
 
 <!-- tableau id=p046-t429 pages=46 -->
-Taux de mise à exécution des peines d'emprisonnement ferme ou en partie ferme (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1561,10 +1561,10 @@ On rappellera qu’en matière de peines d’emprisonnement ferme prononcées en
 
 La trajectoire 2019-2020 poursuit l’amélioration des taux de mise à exécution des peines.
 
-### INDICATEUR
+### INDICATEUR Délai de mise à exécution des peines d'emprisonnement ferme ou en partie ferme
 
 <!-- tableau id=p047-t633 pages=47 -->
-Délai de mise à exécution des peines d'emprisonnement ferme ou en partie ferme (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1612,10 +1612,10 @@ Le délai 2018 étant de 5,5 mois, la cible à 2020 est fixée à 5 mois.
 
 ### Adapter et moderniser la justice
 
-### INDICATEUR
+### INDICATEUR Dépense moyenne de frais de justice par affaire faisant l'objet d'une réponse pénale
 
 <!-- tableau id=p049-t222 pages=49 -->
-Dépense moyenne de frais de justice par affaire faisant l'objet d'une réponse pénale (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1675,10 +1675,10 @@ Cependant, l'effet de ces actions est susceptible d'être freiné par des tendan
 
 La mise en œuvre de ces leviers d’action permet d’établir une prévision de dépense par affaire de l’ordre de 300 € à l’horizon 2020. La maîtrise des frais de justice demeure un enjeu stratégique du ministère, et s’inscrit dans une responsabilisation collective, par l’intégration d’une culture économique au profit de chaque magistrat ou fonctionnaire concerné par ces dépenses.
 
-### INDICATEUR
+### INDICATEUR Transformation numérique de la justice
 
 <!-- tableau id=p050-t545 pages=50 -->
-Transformation numérique de la justice (du point de vue de l'usager)
+(du point de vue de l'usager)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1717,10 +1717,10 @@ L’indicateur évoluera en fonction des expérimentations mises en place, les p
 
 L’intérêt de cet indicateur est d’illustrer la part des justiciables d’ores et déjà prêts à initier, quand cela sera possible, leur affaire devant la juridiction par le biais d’un échange dématérialisé. Ceci va dans le sens d’un meilleur service au justiciable, en permettant d’utiliser tous les supports informatiques désormais disponibles. Les premiers résultats sur une année pleine, permettant d’entrevoir une cible, seront donc disponibles début 2021.
 
-### INDICATEUR
+### INDICATEUR Part des conciliations réussies
 
 <!-- tableau id=p051-t499 pages=51 -->
-Part des conciliations réussies (du point de vue de l'usager)
+(du point de vue de l'usager)
 
 | Taux de conciliations réussies | Unité › % | 2017 Réalisation null | 2018 Réalisation null | 2019 Prévision PAP 2019 null | 2019 Prévision actualisée null | 2020 Prévision null | Cible null |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1742,10 +1742,10 @@ Il est cependant intéressant de vérifier si ce mode de résolution des litiges
 <!-- p. 52 -->
 <!-- entete-page: 52 Justice judiciaire Programme n° 166 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2020 -->
 
-### INDICATEUR
+### INDICATEUR Satisfaction sur la qualité de l'accueil dans les tribunaux
 
 <!-- tableau id=p052-t163 pages=52 -->
-Satisfaction sur la qualité de l'accueil dans les tribunaux (du point de vue de l'usager)
+(du point de vue de l'usager)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3381,10 +3381,10 @@ La prise en compte de ces problématiques s’appuie sur l’analyse des difficu
 
 Enfin, l’action de l’administration pénitentiaire s’inscrit désormais dans le cadre fixé par la loi de programmation 2018-2022 et de réforme pour la justice (LPJ), qui vise notamment à redonner du sens et de l’efficacité à la peine. Ainsi, la part des prévenus et des courtes peines au sein de la population détenue (indicateurs 1.6 et 1.7) devra s’orienter à la baisse pour éviter tout effet dé-socialisant sur ce type de public.
 
-### INDICATEUR mission
+### INDICATEUR mission Pourcentage de personnes placées sous écrou et condamnées bénéficiant d’une mesure sous écrou de DDSE, PE ou SL
 
 <!-- tableau id=p094-t239 pages=94 -->
-Pourcentage de personnes placées sous écrou et condamnées bénéficiant d’une mesure sous écrou de DDSE, PE ou SL (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3444,10 +3444,10 @@ Outre l’augmentation du nombre de personnes bénéficiant d’un aménagement 
 
 L’indicateur découlant de la LPJ relatif au pourcentage de peines de type DDSE, PE, SL prononcées à l’audience ne peut faire l’objet d’une cible pertinente en 2020, compte tenu de de la date d’entrée en vigueur de la réforme des peines (24 mars 2020 pour la possibilité de prononcer des DDSE peines autonomes).
 
-### INDICATEUR
+### INDICATEUR Evolution du TIG
 
 <!-- tableau id=p095-t497 pages=95 -->
-Evolution du TIG (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3476,10 +3476,10 @@ Le nombre de mesures prises en charge par le milieu ouvert au titre de la mesure
 
 La montée en charge de l‘Agence du TIG, avec le développement de la plate-forme de géolocalisation de l’offre de postes et la structuration du réseau déconcentré, notamment grâce à la nomination sur deux ans d’une soixantaine de référents territoriaux dédiés, doit permettre d’augmenter significativement le nombre de postes TIG sur les prochaines années.
 
-### INDICATEUR
+### INDICATEUR Mesure de l'activité des services pénitentiaires d'insertion et de probation
 
 <!-- tableau id=p096-t241 pages=96 -->
-Mesure de l'activité des services pénitentiaires d'insertion et de probation (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3532,10 +3532,10 @@ Dans le premier référentiel des pratiques opérationnelles en SPIP (RPO1), les
 
 Les prises en charge collectives présentent de nombreux intérêts. Elles permettent notamment de renforcer les habilités sociales dans un cadre collectif, de travailler autour de l’écoute et du respect de la parole de l’autre et de la confrontation à d’autres points de vue, ou de faciliter le dépistage des situations à risques et des stratégies d’évitement, notamment grâce à l’identification aux pairs.
 
-### INDICATEUR
+### INDICATEUR Pourcentage de détenus bénéficiant d'une formation générale ou professionnelle
 
 <!-- tableau id=p097-t506 pages=97 -->
-Pourcentage de détenus bénéficiant d'une formation générale ou professionnelle (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3586,10 +3586,10 @@ Enfin, pendant l’année scolaire 2017-2018, l’encadrement a été assuré pa
 <!-- p. 99 -->
 <!-- entete-page: PLF 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Administration pénitentiaire Programme n° 107 99 -->
 
-### INDICATEUR
+### INDICATEUR Pourcentage de personnes détenues travaillant à l'intérieur des établissements pénitentiaires
 
 <!-- tableau id=p099-t158 pages=99 -->
-Pourcentage de personnes détenues travaillant à l'intérieur des établissements pénitentiaires (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3618,10 +3618,10 @@ La direction de l’administration pénitentiaire a mis en place, en 2018, une m
 
 L’indicateur de contexte relatif à la masse salariale du service général fait référence aux tâches collectives confiées aux personnes détenues au sein de l’ensemble des établissements. L’évolution des prévisions et de la cible s’expliquent par la mise en œuvre de la rémunération horaire au sein du service général à compter de 2018.
 
-### INDICATEUR
+### INDICATEUR Part des prévenus en attente de jugement sur l’ensemble de la population pénale
 
 <!-- tableau id=p099-t740 pages=99-100 -->
-Part des prévenus en attente de jugement sur l’ensemble de la population pénale (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3654,10 +3654,10 @@ Face à l’augmentation de la détention provisoire ces dernières années et �
 
 Par ailleurs, concernant les indicateurs relatifs aux personnes prévenues, la cible 2020 a été fixée de manière prudente, en tenant compte des impacts à venir de la LPJ.
 
-### INDICATEUR
+### INDICATEUR Impact sur la population carcérale du développement des peines courtes alternatives à l’incarcération
 
 <!-- tableau id=p100-t642 pages=100 -->
-Impact sur la population carcérale du développement des peines courtes alternatives à l’incarcération (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3693,10 +3693,10 @@ La démarche de labellisation des établissements pénitentiaires participe éga
 
 Enfin, le maintien des liens sociaux et familiaux des personnes détenues est essentiel pendant la détention et participe à la préparation à la sortie. Ce lien se concrétise notamment lors des temps de parloirs, qu’ils se déroulent en parloirs classiques, familiaux (PF) ou en unités de vie familiale (UVF). La mesure des taux d’occupation des unités de vie familiale (UVF) et des parloirs familiaux (indicateur 2.4) renseigne non seulement sur le nombre de ces entités mais aussi sur l’appropriation ou non par les personnes détenues de ces dispositifs, très inégale selon les structures.
 
-### INDICATEUR mission
+### INDICATEUR mission Taux d'occupation des établissements pénitentiaires
 
 <!-- tableau id=p101-t648 pages=101 -->
-Taux d'occupation des établissements pénitentiaires (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3727,10 +3727,10 @@ Les maisons d’arrêt (MA) et quartiers maison d’arrêt (QMA) connaissent un 
 
 Par ailleurs, l’administration pénitentiaire poursuit son effort de réorientation des personnes détenues vers les centres de détention (CD) et quartiers centre de détention (QCD), lorsqu’elles remplissent les critères d’affectation dans ce type d’établissement. Elle s’appuie désormais sur le dossier d’orientation et transfert (DOT), déployé en 2018, qui permet notamment de dématérialiser les procédures d’affectation et de réaffectation des personnes détenues, optimisant ainsi les circuits de transmission des dossiers entre juridictions et établissements pénitentiaires. La gestion des droits de tirage sera optimisée à compter de septembre 2019 grâce à l’organisation de réunions de coordination régulières entre l’administration centrale et les services déconcentrés.
 
-### INDICATEUR
+### INDICATEUR Taux de personnes détenues benéficiant d'une cellule individuelle
 
 <!-- tableau id=p102-t499 pages=102 -->
-Taux de personnes détenues benéficiant d'une cellule individuelle (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3758,10 +3758,10 @@ Pour la projection 2019-2020, la population des personnes écrouées détenues e
 
 Futuna). Ainsi, une approche prudente des variations de la population pénale à moyen terme amène à fixer une prévision 2020 à 41,5 %.
 
-### INDICATEUR
+### INDICATEUR Taux d'établissements pénitentiaires labellisés dans le processus de "prise en charge et accompagnement des personnes détenues"
 
 <!-- tableau id=p103-t215 pages=103 -->
-Taux d'établissements pénitentiaires labellisés dans le processus de "prise en charge et accompagnement des personnes détenues" (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3786,10 +3786,10 @@ Depuis 2015, le périmètre de la labellisation des établissements pénitentiai
 
 Aujourd’hui, les 214 audits réalisés ont permis de labelliser, au-delà des processus d’accueil,  52 processus sortants, 64 processus de prise en charge au quartier d’isolement et 114 processus de prise en charge au quartier disciplinaire. Le renouvellement du marché dédié a conduit à un décalage des audits planifiés sur 2019 et la prévision actualisée a été revue en conséquence. En revanche, l’objectif prévu pour 2020, qui démontre la politique volontaire de l’administration sur cette thématique, a été maintenue, les audits non réalisés sur 2019 étant à nouveau programmés sur 2020.
 
-### INDICATEUR
+### INDICATEUR Taux d'occupation des structures dédiées au maintien des liens familiaux
 
 <!-- tableau id=p103-t668 pages=103 -->
-Taux d'occupation des structures dédiées au maintien des liens familiaux (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3822,10 +3822,10 @@ Alors que le taux d’occupation des UVF avait connu une diminution depuis 4 ann
 
 Le taux d’occupation constaté dans les PF était relativement faible ces dernières années. Les cibles 2020 et 2021 tiennent compte d’une part des ouvertures courant 2018 de plusieurs PF (Draguignan, Neuvic, Aiton et Aix-Luynes), dont la montée en charge progressive doit permettre d’améliorer le taux d’occupation, et d’autre part de la hausse du taux d’accessibilité (nombre de créneaux de réservation possible) qui peut conduire à une diminution du taux d’occupation si elle n’est pas accompagnée d’un afflux de demandes de visites.
 
-### INDICATEUR
+### INDICATEUR Taux de recours à la visioconférence dans le cadre des extractions judiciaires
 
 <!-- tableau id=p104-t442 pages=104 -->
-Taux de recours à la visioconférence dans le cadre des extractions judiciaires (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3857,10 +3857,10 @@ L’administration pénitentiaire met en place et améliore, notamment dans les 
 
 Il est donc essentiel de mesurer l’efficacité des dispositifs nouvellement mis en place pour adapter la sécurité au niveau de dangerosité de la population détenue. En ce sens, un nouvel indicateur portant sur le taux de détenus radicalisés ayant suivi un programme de prévention de la radicalisation violente (3.3) a été mis en œuvre à compter de 2019.
 
-### INDICATEUR
+### INDICATEUR Nombre d'évasions pour 10 000 détenus (sous garde pénitentiaire directe/hors de l'établissement)
 
 <!-- tableau id=p105-t274 pages=105 -->
-Nombre d'évasions pour 10 000 détenus (sous garde pénitentiaire directe/hors de l'établissement) (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3883,10 +3883,10 @@ La structuration des équipes de sécurité pénitentiaire s’est traduite en j
 
 Les cibles ont été fixées au regard de la professionnalisation accrue induite par la spécificité de ces missions et pour tenir compte des efforts conduits en termes de sécurisation (sécurisation périmétrique, vidéoprotection, neutralisation des téléphones portables,…) et du développement du renseignement pénitentiaire.
 
-### INDICATEUR
+### INDICATEUR Nombre d'actes de violence pour 1000 personnes détenues
 
 <!-- tableau id=p105-t755 pages=105-106 -->
-Nombre d'actes de violence pour 1000 personnes détenues (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3911,10 +3911,10 @@ Fréquence : Annuelle.
 
 La lutte contre les violences est une préoccupation majeure de la direction de l’administration pénitentiaire. Pour les deux sous-indicateurs, le contexte de surpopulation pénale reste propice au développement de conflits et d’agressions au sein des établissements, ce qui a conduit l’administration pénitentiaire à élaborer un plan de lutte contre les violences. En outre, la mise en place de quartiers adaptés pour accueillir les profils les plus violents devrait permettre de réduire les violences de façon globale. Pour 2020, les prévisions tiennent compte de la dynamique à la baisse engagée depuis plusieurs années, tout en conservant une cible prudente.
 
-### INDICATEUR
+### INDICATEUR Taux de détenus radicalisés ayant suivi un programme de prévention de la radicalisation violente
 
 <!-- tableau id=p106-t465 pages=106 -->
-Taux de détenus radicalisés ayant suivi un programme de prévention de la radicalisation violente (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5608,10 +5608,10 @@ Cette loi prévoit également la création d’une nouvelle mesure éducative, l
 <!-- p. 150 -->
 <!-- entete-page: 150 Protection judiciaire de la jeunesse Programme n° 182 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2020 -->
 
-### INDICATEUR
+### INDICATEUR Délais moyens de prise en charge (imputables aux services du secteur public et du secteur associatif habilité)
 
 <!-- tableau id=p150-t189 pages=150 -->
-Délais moyens de prise en charge (imputables aux services du secteur public et du secteur associatif habilité) (du point de vue de l'usager)
+(du point de vue de l'usager)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5650,10 +5650,10 @@ Compte tenu des délais moyens observés au premier semestre 2019, les prévisio
 
 C’est à ce titre que les services déconcentrés veilleront à garantir la complémentarité entre le secteur public et le SAH pour une mise en œuvre plus rapide des MJIE.
 
-### INDICATEUR
+### INDICATEUR Taux d'inscription des jeunes pris en charge dans un dispositif d'insertion sociale et professionnelle ou de formation
 
 <!-- tableau id=p151-t215 pages=151 -->
-Taux d'inscription des jeunes pris en charge dans un dispositif d'insertion sociale et professionnelle ou de formation (du point de vue de l'usager)
+(du point de vue de l'usager)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5702,10 +5702,10 @@ La perspective de PARCOURS conduit à afficher une cible de 90 % pour l’indica
 <!-- p. 153 -->
 <!-- entete-page: PLF 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Protection judiciaire de la jeunesse Programme n° 182 153 -->
 
-### INDICATEUR
+### INDICATEUR Durée de placement
 
 <!-- tableau id=p153-t163 pages=153 -->
-Durée de placement (du point de vue de l'usager)
+(du point de vue de l'usager)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5760,10 +5760,10 @@ La DPJJ s’est engagée depuis plusieurs années dans l’amélioration des pro
 
 Il s’agit d’une part, d’optimiser l’utilisation des ressources financières, matérielles et immobilières, et d’autre part, de les adapter de manière constante aux besoins repérés aux niveaux local et national.
 
-### INDICATEUR
+### INDICATEUR Taux d'occupation et de prescription des établissements
 
 <!-- tableau id=p154-t667 pages=154-155 -->
-Taux d'occupation et de prescription des établissements (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7119,10 +7119,10 @@ Actuellement, 1 632 points et relais d'accès au droit, 32 antennes de justice,
 
 Un indicateur est créé pour mesurer la proximité des lieux d'accès au droit.
 
-### INDICATEUR
+### INDICATEUR Délai de traitement des demandes d’aide juridictionnelle
 
 <!-- tableau id=p191-t309 pages=191 -->
-Délai de traitement des demandes d’aide juridictionnelle (du point de vue de l'usager)
+(du point de vue de l'usager)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7155,10 +7155,10 @@ Afin que les BAJ prennent en compte cet objectif dans leur démarche de performa
 <!-- p. 192 -->
 <!-- entete-page: 192 Accès au droit et à la justice Programme n° 101 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2020 -->
 
-### INDICATEUR
+### INDICATEUR Part des demandes d’aide juridictionnelle déposées et traitées par voie dématérialisée
 
 <!-- tableau id=p192-t158 pages=192 -->
-Part des demandes d’aide juridictionnelle déposées et traitées par voie dématérialisée (du point de vue de l'usager)
+(du point de vue de l'usager)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7169,10 +7169,10 @@ Part des demandes d’aide juridictionnelle déposées et traitées par voie dé
 
 Cet indicateur figure pour mémoire. À la fin de l'année 2020, un premier déploiement de SIAJ devrait être réalisé sur plusieurs sites expérimentaux mais il ne permettra pas d’avoir une part de demandes d’aide juridictionnelle déposées et traitées par voie dématérialisée significative en 2020. Une fois l’outil fiabilisé et déployé courant 2021, l’utilisation de la voie dématérialisée devrait devenir rapidement le principal mode de dépôt des demandes d’aide juridictionnelle.
 
-### INDICATEUR
+### INDICATEUR Part de la population à moins de 30 minutes d’un lieu d’accès au droit (LAD) par voie routière
 
 <!-- tableau id=p192-t378 pages=192 -->
-Part de la population à moins de 30 minutes d’un lieu d’accès au droit (LAD) par voie routière (du point de vue de l'usager)
+(du point de vue de l'usager)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7210,10 +7210,10 @@ Le premier indicateur concerne le coût de traitement d’un dossier d’aide ju
 
 Le second indicateur porte sur le recouvrement des sommes avancées par l’État au titre de l’aide juridictionnelle. Il répond au souci d’une bonne gestion des deniers de l’État. Il répond également à un souci de traitement équitable des justiciables.
 
-### INDICATEUR
+### INDICATEUR Coût de traitement d'une décision d'aide juridictionnelle
 
 <!-- tableau id=p193-t250 pages=193 -->
-Coût de traitement d'une décision d'aide juridictionnelle (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7236,10 +7236,10 @@ Rapport de la masse salariale annuelle des BAJ au nombre annuel de décisions re
 
 La prévision pour 2020 correspond aux effectifs strictement suffisants pour éviter des dépenses indues faute d’un examen suffisamment approfondi des critères d’admission à l’aide juridictionnelle, tout en préservant l’objectif de délai moyen de traitement. La réorganisation induite par le projet SIAJ tendra à réduire le coût de traitement.
 
-### INDICATEUR
+### INDICATEUR Taux de mise en recouvrement des frais avancés par l'Etat au titre de l'aide juridictionnelle
 
 <!-- tableau id=p193-t546 pages=193 -->
-Taux de mise en recouvrement des frais avancés par l'Etat au titre de l'aide juridictionnelle (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7287,10 +7287,10 @@ Interviennent dans les BAV une ou plusieurs associations d’aide aux victimes, 
 
 Afin de s'assurer que les BAV jouent effectivement leur rôle central, le ministère de la justice suit leur fréquentation par les victimes d’infractions pénales grâce à deux sous-indicateurs.
 
-### INDICATEUR
+### INDICATEUR Taux de fréquentation des bureaux d'aide aux victimes (BAV) par les victimes d'infractions pénales
 
 <!-- tableau id=p194-t694 pages=194 -->
-Taux de fréquentation des bureaux d'aide aux victimes (BAV) par les victimes d'infractions pénales (du point de vue de l'usager)
+(du point de vue de l'usager)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8144,10 +8144,10 @@ La progression de la dématérialisation au ministère issue du plan de transfor
 
 ### Optimiser la qualité et l'efficience des fonctions de soutien
 
-### INDICATEUR
+### INDICATEUR Respect des coûts et des délais des grands projets immobiliers
 
 <!-- tableau id=p221-t496 pages=221 -->
-Respect des coûts et des délais des grands projets immobiliers (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8402,10 +8402,10 @@ La prévision 2020 est de 9.24%.
 
 La prévision est légèrement en baisse par rapport à 2019, car l’opération de Nanterre qui sort du périmètre de calcul accusait un retard dans le précédent calcul.
 
-### INDICATEUR
+### INDICATEUR Efficience de la fonction achat
 
 <!-- tableau id=p224-t660 pages=224 -->
-Efficience de la fonction achat (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8441,10 +8441,10 @@ En 2019, afin de mieux mesurer la performance achat imputable à chaque ministè
 
 Les prévisions 2019, 2020 et la cible 2020 sont par conséquent celles retenues par le ministère de la justice dans son plan d’action achats 2019 - 2020 validé par le comité ministériel des achats du mois de mars 2019.
 
-### INDICATEUR
+### INDICATEUR Respect des coûts et des délais des grands projets informatiques
 
 <!-- tableau id=p225-t390 pages=225 -->
-Respect des coûts et des délais des grands projets informatiques (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8477,10 +8477,10 @@ Entrent dorénavant dans le périmètre de l'indicateur, les projets applicatifs
 
 Enfin, le périmètre de PORTALIS est modifié pour prendre en compte plus globalement les évolutions visant à aboutir à une procédure civile numérique (PCN) (PORTALIS-PCN), tels que les impacts des réformes de procédure civile inscrites dans la loi de programmation et de réforme pour la justice (hors juridiction unique des injonction de payer et saisie sur rémunération) le décret à venir réformant la procédure civile.
 
-### INDICATEUR
+### INDICATEUR Performance des SIC
 
 <!-- tableau id=p226-t227 pages=226 -->
-Performance des SIC (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8558,10 +8558,10 @@ De même, la généralisation de technologie de type conteneur/Openshift devrait
 <!-- p. 228 -->
 <!-- entete-page: 228 Conduite et pilotage de la politique de la justice Programme n° 310 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2020 -->
 
-### INDICATEUR
+### INDICATEUR Ratio d'efficience de la gestion des ressources humaines
 
 <!-- tableau id=p228-t163 pages=228 -->
-Ratio d'efficience de la gestion des ressources humaines (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8578,10 +8578,10 @@ La réforme du secrétariat général mise en œuvre depuis mai 2017 a notamment
 
 L’objectif de 2 % d’efficience de la gestion des ressources humaines pour 2020 devrait être atteint.
 
-### INDICATEUR
+### INDICATEUR Part des bénéficiaires de l'obligation d'emploi prévue par la loi n° 87-517 du 10 juillet 1987
 
 <!-- tableau id=p228-t484 pages=228 -->
-Part des bénéficiaires de l'obligation d'emploi prévue par la loi n° 87-517 du 10 juillet 1987 (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -10731,10 +10731,10 @@ L’indicateur le plus pertinent pour juger de l’efficience de cette action de
 
 Des contraintes demeurent cependant, tenant à la gestion du calendrier des nominations, dont le Conseil supérieur de la magistrature n’a pas la maîtrise, ainsi qu’aux moyens dont il dispose pour l’examen des propositions soumises à son appréciation.
 
-### INDICATEUR
+### INDICATEUR Délai utile d'examen des propositions de nomination du garde des Sceaux
 
 <!-- tableau id=p280-t611 pages=280 -->
-Délai utile d'examen des propositions de nomination du garde des Sceaux (du point de vue de l'usager)
+(du point de vue de l'usager)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |

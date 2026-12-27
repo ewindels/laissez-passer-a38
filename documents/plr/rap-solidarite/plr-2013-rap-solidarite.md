@@ -542,9 +542,9 @@ Rattachées depuis 2013 au programme 304, ces actions poursuivent plusieurs obje
 
 ### INDICATEUR 1.1 : Part des foyers allocataires du RSA sans emploi dont au moins un des membres reprend une activité
 
+<!-- tableau id=p022-t277 pages=22 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p022-t277 pages=22 -->
 indicateur de la mission
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée PAP 2014 | 2013 Réalisation | 2015 Cible PAP 2013 |
@@ -2040,9 +2040,9 @@ Second sous-indicateur : (Nombre de sorties en N-1 en cumul annuel / flux de mes
 
 ### INDICATEUR 3.2 : Coût moyen par département des mesures de protection exercées par les services tutélaires
 
+<!-- tableau id=p063-t261 pages=63 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p063-t261 pages=63 -->
 indicateur de la mission
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée PAP 2014 | 2013 Réalisation | 2015 Cible PAP 2013 |
@@ -3124,9 +3124,9 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
 ### INDICATEUR 1.1 : Qualité des processus de décision des maisons départementales des personnes handicapées (MDPH)
 
+<!-- tableau id=p098-t277 pages=98 -->
 (du point de vue de l’usager)
 
-<!-- tableau id=p098-t277 pages=98 -->
 indicateur de la mission
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée PAP 2014 | 2013 Réalisation | 2015 Cible PAP 2013 |
@@ -5767,9 +5767,9 @@ Le programme 124 porte l’ensemble des moyens de fonctionnement des administrat
 
 ### INDICATEUR 1.1 : Ratio d’efficience de la gestion des ressources humaines
 
+<!-- tableau id=p176-t265 pages=176 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p176-t265 pages=176 -->
 indicateur transversal
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée PAP 2014 | 2013 Réalisation | 2015 Cible PAP 2013 |
@@ -5792,9 +5792,9 @@ L'effectif géré comprend l'effectif du plafond d'emplois intégralement géré
 
 ### INDICATEUR 1.2 : Part des bénéficiaires de l’obligation d’emploi prévue par la loi n°87-517 du 10 juillet 1987
 
+<!-- tableau id=p176-t550 pages=176 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p176-t550 pages=176 -->
 indicateur transversal
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée PAP 2014 | 2013 Réalisation | 2015 Cible PAP 2013 |
@@ -5817,9 +5817,9 @@ Le niveau de réalisation de l’indicateur 1.1 relatif au ratio du nombre d’E
 
 ### INDICATEUR 2.1 : Ratio d’efficience bureautique
 
+<!-- tableau id=p177-t369 pages=177 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p177-t369 pages=177 -->
 indicateur transversal
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée PAP 2014 | 2013 Réalisation | 2015 Cible PAP 2013 |
@@ -5875,9 +5875,9 @@ Ces dépenses sont suivies par le système d’information CHORUS et les tableau
 
 ### INDICATEUR 2.3 : Efficience de la gestion immobilière
 
+<!-- tableau id=p178-t404 pages=178 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p178-t404 pages=178 -->
 indicateur transversal
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée PAP 2014 | 2013 Réalisation | 2015 Cible PAP 2013 |
@@ -5895,9 +5895,9 @@ Les surfaces prises en compte sont les surfaces utiles brutes (SUB), conforméme
 
 ### INDICATEUR 2.4 : Taux d’occupation des locaux
 
+<!-- tableau id=p178-t652 pages=178 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p178-t652 pages=178 -->
 indicateur transversal
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée PAP 2014 | 2013 Réalisation | 2015 Cible PAP 2013 |
@@ -5931,9 +5931,9 @@ Pour les agences régionales de santé (ARS)
 
 ### INDICATEUR 2.5 : Indicateur d’efficience de la fonction achat
 
+<!-- tableau id=p179-t270 pages=179 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p179-t270 pages=179 -->
 indicateur transversal
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée PAP 2014 | 2013 Réalisation | 2015 Cible PAP 2013 |
@@ -5977,9 +5977,9 @@ Cet indicateur interministériel constitue la déclinaison au niveau des minist�
 
 ### INDICATEUR 3.1 : Délai d’application des textes
 
+<!-- tableau id=p181-t238 pages=181 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p181-t238 pages=181 -->
 indicateur transversal
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée PAP 2014 | 2013 Réalisation | 2015 Cible PAP 2013 |

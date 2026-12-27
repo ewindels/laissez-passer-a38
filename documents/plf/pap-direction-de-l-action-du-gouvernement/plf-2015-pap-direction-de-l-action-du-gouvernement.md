@@ -400,9 +400,9 @@ Depuis 1997, la Commission européenne présente tous les six mois un état de l
 
 ### INDICATEUR 1.1 : Taux d’application des lois
 
+<!-- tableau id=p017-t449 pages=17 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p017-t449 pages=17 -->
 indicateur de la mission
 
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée | 2015 Prévision | 2017 Cible |
@@ -428,9 +428,9 @@ Dans le projet annuel de performances, l’objectif de diligence dans l’applic
 
 ### INDICATEUR 1.2 : Taux de déficit de transposition des directives européennes
 
+<!-- tableau id=p018-t325 pages=18 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p018-t325 pages=18 -->
 indicateur de la mission
 
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée | 2015 Prévision | 2017 Cible |
@@ -532,9 +532,9 @@ L’objectif porté par la direction des services administratifs et financiers (
 
 ### INDICATEUR 3.1 : Ratio d’efficience bureautique
 
+<!-- tableau id=p021-t547 pages=21 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p021-t547 pages=21 -->
 indicateur transversal
 
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée | 2015 Prévision | 2017 Cible |
@@ -558,9 +558,9 @@ L’offre de postes bureautiques ne cesse de s’élargir (ordinateurs de bureau
 
 ### INDICATEUR 3.2 : Efficience de la gestion immobilière
 
+<!-- tableau id=p022-t443 pages=22 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p022-t443 pages=22 -->
 indicateur transversal
 
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée | 2015 Prévision | 2017 Cible |
@@ -616,9 +616,9 @@ La prévision 2014 inclut le règlement de trois chantiers terminés au 1er seme
 
 ### INDICATEUR 3.3 : Ratio d’efficience de la gestion des ressources humaines
 
+<!-- tableau id=p024-t256 pages=24 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p024-t256 pages=24 -->
 indicateur transversal
 
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée | 2015 Prévision | 2017 Cible |
@@ -695,9 +695,9 @@ Pour 2014, le projet concerné est le réaménagement des combles et la restaura
 
 ### INDICATEUR 3.5 : Part des bénéficiaires de l’obligation d’emploi prévue par la loi n°87-517 du 10 juillet 1987
 
+<!-- tableau id=p025-t672 pages=25 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p025-t672 pages=25 -->
 indicateur transversal
 
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée | 2015 Prévision | 2017 Cible |
@@ -724,9 +724,9 @@ La prise en gestion de 838 nouveaux emplois de l’administration déconcentrée
 
 ### INDICATEUR 3.6 : Efficience de la fonction achat
 
+<!-- tableau id=p026-t460 pages=26 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p026-t460 pages=26 -->
 indicateur transversal
 
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée | 2015 Prévision | 2017 Cible |
@@ -888,9 +888,9 @@ Le SGMAP regroupe l’ensemble des services en charge de la politique pour la mo
 
 ### INDICATEUR 6.1 : Niveau de sécurité des systèmes d’information de l’Etat
 
+<!-- tableau id=p031-t492 pages=31 -->
 (du point de vue de l’usager)
 
-<!-- tableau id=p031-t492 pages=31 -->
 indicateur de la mission
 
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée | 2015 Prévision | 2017 Cible |
@@ -3925,9 +3925,9 @@ L’optimisation de la gestion des fonctions support est une préoccupation maje
 
 ### INDICATEUR 5.1 : Ratio d’efficience bureautique
 
+<!-- tableau id=p121-t220 pages=121 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p121-t220 pages=121 -->
 indicateur transversal
 
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée | 2015 Prévision | 2017 Cible |
@@ -3976,9 +3976,9 @@ La CNIL maintient son ratio bureautique et s’est engagée, notamment en adhér
 
 ### INDICATEUR 5.2 : Efficience de la gestion immobilière
 
+<!-- tableau id=p122-t443 pages=122 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p122-t443 pages=122 -->
 indicateur transversal
 
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée | 2015 Prévision | 2017 Cible |
@@ -4047,9 +4047,9 @@ Les baux de la CNIL ont été renégociés en partenariat avec France Domaine et
 
 ### INDICATEUR 5.3 : Ratio d’efficience de la gestion des ressources humaines
 
+<!-- tableau id=p124-t557 pages=124 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p124-t557 pages=124 -->
 indicateur transversal
 
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée | 2015 Prévision | 2017 Cible |
@@ -4096,9 +4096,9 @@ Concernant les prévisions pour 2015 et 2017, les effectifs gérants sont mainte
 
 ### INDICATEUR 5.4 : Part des bénéficiaires de l’obligation d’emploi prévue par la loi n°87-517 du 10 juillet 1987
 
+<!-- tableau id=p125-t617 pages=125 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p125-t617 pages=125 -->
 indicateur transversal
 
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée | 2015 Prévision | 2017 Cible |

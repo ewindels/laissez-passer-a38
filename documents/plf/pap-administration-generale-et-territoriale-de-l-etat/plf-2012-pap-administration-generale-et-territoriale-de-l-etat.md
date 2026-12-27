@@ -675,9 +675,9 @@ Explication des valeurs cibles : la valeur cible fixée à 98% prend en compte l
 
 #### INDICATEUR 1.3 : Niveau de préparation aux crises
 
+<!-- tableau id=p028-t209 pages=28 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p028-t209 pages=28 -->
 indicateur de la mission
 
 |  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision actualisée | 2012 Prévision | 2013 Cible |
@@ -719,9 +719,9 @@ Sources des données : Préfectures Cet indicateur mesure l’efficacité des co
 
 #### INDICATEUR 2.2 : Délais moyens de délivrance des titres
 
+<!-- tableau id=p029-t590 pages=29 -->
 (du point de vue de l’usager)
 
-<!-- tableau id=p029-t590 pages=29 -->
 indicateur de la mission
 
 |  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision actualisée | 2012 Prévision | 2013 Cible |
@@ -3283,9 +3283,9 @@ Cet objectif est rattaché à l’action n°1 « État-major ». L’indicateur 
 
 #### INDICATEUR 1.1 : Délai moyen de publication des textes d’application des lois
 
+<!-- tableau id=p101-t303 pages=101 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p101-t303 pages=101 -->
 indicateur transversal
 
 |  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision actualisée | 2012 Prévision | 2013 Cible |
@@ -3301,9 +3301,9 @@ Cet objectif vise à mesurer l’efficacité des moyens employés dans le cadre 
 
 #### INDICATEUR 2.1 : Efficience de la gestion des ressources humaines
 
+<!-- tableau id=p101-t621 pages=101 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p101-t621 pages=101 -->
 indicateur transversal
 
 |  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision actualisée | 2012 Prévision | 2013 Cible |
@@ -3326,9 +3326,9 @@ Commentaire : L’exercice a été réalisé pour 2010 (79,2%) sur le périmètr
 
 #### INDICATEUR 2.2 : Efficience informatique et bureautique
 
+<!-- tableau id=p102-t442 pages=102 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p102-t442 pages=102 -->
 indicateur transversal
 
 | Nombre d’heures d’indisponibilité du réseau général de transport › Nombre d’heures d’indisponibilité des applications | Unité heure | 2009 Réalisation › 12h51 › 25h58 | 2010 Réalisation › 14h17 › 24h04 | 2011 Prévision PAP 2011 › 12h › 44h | 2011 Prévision actualisée › 13h30 › 36h | 2012 Prévision › 13h › 28h | 2013 Cible › 13h › 26h |
@@ -3350,9 +3350,9 @@ Source des données : MIOMCTI / DSIC / SDES / BCPG Mode de calcul : Une extracti
 
 #### INDICATEUR 2.3 : Efficience immobilière
 
+<!-- tableau id=p103-t299 pages=103 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p103-t299 pages=103 -->
 indicateur transversal
 
 | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision actualisée | 2012 Prévision |

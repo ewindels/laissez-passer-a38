@@ -577,9 +577,9 @@ La mise en œuvre du RSA vise à refaire du travail le levier majeur qu’il n�
 
 ##### INDICATEUR 1.1 : Part des bénéficiaires du RSA sans emploi qui reprennent une activité
 
+<!-- tableau id=p031-t625 pages=31 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p031-t625 pages=31 -->
 indicateur de la mission
 
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision actualisée | 2010 Prévision | 2011 Cible |
@@ -629,9 +629,9 @@ Le Gouvernement a pris l’engagement de réduire d’un tiers la pauvreté en F
 
 ##### INDICATEUR 2.1 : Taux de pauvreté monétaire ancré dans le temps
 
+<!-- tableau id=p033-t157 pages=33 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p033-t157 pages=33 -->
 indicateur de la mission
 
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision actualisée | 2010 Prévision | 2012 Cible |
@@ -1400,9 +1400,9 @@ Cet objectif vise, d’une part, à freiner la progression des mesures de protec
 
 ##### INDICATEUR 3.1 : Taux de sortie des mesures de protection judiciaire
 
+<!-- tableau id=p059-t578 pages=59 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p059-t578 pages=59 -->
 indicateur de la mission
 
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision actualisée | 2010 Prévision | 2011 Cible |
@@ -2380,9 +2380,9 @@ Outre qu’ils sont déterminants pour la satisfaction de l’attente des usager
 
 ##### INDICATEUR 1.1 : Qualité des processus de décision des maisons départementales des personnes handicapées (MDPH)
 
+<!-- tableau id=p093-t588 pages=93 -->
 (du point de vue de l’usager)
 
-<!-- tableau id=p093-t588 pages=93 -->
 indicateur de la mission
 
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision actualisée | 2010 Prévision | 2011 Cible |

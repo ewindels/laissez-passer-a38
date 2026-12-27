@@ -1094,9 +1094,9 @@ Dans sa doctrine de septembre 2025, la DAE ré affirme le principe de la mutuali
 
 #### 5.2 – Taux d'évolution de la surface de l'immobilier de bureaux
 
+<!-- tableau id=p035-t190 pages=35 -->
 (du point de vue de l'usager)
 
-<!-- tableau id=p035-t190 pages=35 -->
 * "Efficience de la gestion immobilière"
 
 |  | Unité | 2024 | 2025 | 2026 (Cible PAP 2026) | 2027 (Cible) | 2028 (Cible) | 2029 (Cible) |
@@ -3257,9 +3257,9 @@ Les différents indicateurs transversaux présentés permettent de veiller à la
 
 #### 2.1 – Efficience de la gestion des ressources humaines
 
+<!-- tableau id=p095-t733 pages=95-96 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p095-t733 pages=95-96 -->
 * "Efficience de la gestion des ressources humaines"
 
 |  | Unité | 2024 | 2025 | 2026 (Cible PAP 2026) | 2027 (Cible) | 2028 (Cible) | 2029 (Cible) |
@@ -3326,9 +3326,9 @@ La prévision actualisée du taux de couverture des besoins de formation à la p
 
 #### 2.2 – Efficience immobilière
 
+<!-- tableau id=p097-t190 pages=97 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p097-t190 pages=97 -->
 * "Efficience de la gestion immobilière"
 
 |  | Unité | 2024 | 2025 | 2026 (Cible PAP 2026) | 2027 (Cible) | 2028 (Cible) | 2029 (Cible) |
@@ -3401,9 +3401,9 @@ Ces deux indicateurs s’inscrivent toujours dans l’évolution dynamique concr
 
 #### 2.3 – Efficience de la fonction achat
 
+<!-- tableau id=p098-t461 pages=98 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p098-t461 pages=98 -->
 * "Efficience de la fonction achat"
 
 |  | Unité | 2024 | 2025 | 2026 (Cible PAP 2026) | 2027 (Cible) | 2028 (Cible) | 2029 (Cible) |

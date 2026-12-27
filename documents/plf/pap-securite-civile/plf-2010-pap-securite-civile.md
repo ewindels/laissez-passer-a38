@@ -638,9 +638,9 @@ Cet objectif répond à l’action 3 du programme, relative aux secours à perso
 
 ### INDICATEUR 3.1 : Taux de disponibilité de la flotte du groupement d’hélicoptères
 
+<!-- tableau id=p029-t522 pages=29 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p029-t522 pages=29 -->
 indicateur de la mission
 
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision actualisée | 2010 Prévision | 2011 Cible |
@@ -704,9 +704,9 @@ Sources des données : comptages manuels effectués par les antennes et les cent
 
 ### INDICATEUR 4.2 : Délai moyen d’intervention sur colis piégé
 
+<!-- tableau id=p031-t186 pages=31 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p031-t186 pages=31 -->
 indicateur de la mission
 
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision actualisée | 2010 Prévision | 2012 Cible |
@@ -1911,9 +1911,9 @@ Numérateur : cumul des jours d’engagement des colonnes de renforts ; Dénomin
 
 ### INDICATEUR 1.2 : Efficacité du dispositif de protection des forêts pendant la campagne "saison feux"
 
+<!-- tableau id=p067-t157 pages=67 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p067-t157 pages=67 -->
 indicateur de la mission
 
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision actualisée | 2010 Prévision | 2011 Cible |
@@ -1965,9 +1965,9 @@ Cet objectif, qui répond également à l’action 2 “ Coordination des acteur
 
 ### INDICATEUR 3.1 : Taux d’adhésion des SDIS à l’infrastructure complémentaire Acropol - Antares
 
+<!-- tableau id=p068-t664 pages=68 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p068-t664 pages=68 -->
 indicateur de la mission
 
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision actualisée | 2010 Prévision | 2011 Cible |

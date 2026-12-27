@@ -1064,9 +1064,9 @@ La cible, inscrite dans la loi d’orientation et de programme pour l’avenir d
 
 #### INDICATEUR 1.1 : Pourcentage d’une classe d’âge titulaire d’un diplôme de l’enseignement supérieur
 
+<!-- tableau id=p046-t183 pages=46 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p046-t183 pages=46 -->
 indicateur de la mission
 
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision actualisée | 2010 Prévision | 2012 Cible |
@@ -1080,9 +1080,9 @@ C’est un indicateur conjoncturel qui mesure le taux d’accès d’une populat
 
 #### INDICATEUR 1.2 : Taux d’insertion professionnelle des jeunes diplômés trois ans après leur sortie de formation initiale
 
+<!-- tableau id=p046-t432 pages=46 -->
 (du point de vue de l’usager)
 
-<!-- tableau id=p046-t432 pages=46 -->
 indicateur de la mission
 
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision actualisée | 2010 Prévision | 2010 Cible |

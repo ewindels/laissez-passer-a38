@@ -635,10 +635,10 @@ Des visites de la commission de sécurité sont périodiquement organisées dans
 
 La prévention des risques est évaluée par le suivi du « taux de respect de la périodicité des visites de contrôle obligatoires par la commission de sécurité des ERP et des IGH ».
 
-### INDICATEUR mission
+### INDICATEUR mission 1.1 – Taux d'exercices de sécurité civile réalisés dans les délais réglementaires sur les sites soumis à PPI
 
 <!-- tableau id=p021-t412 pages=21 -->
-1.1 – Taux d'exercices de sécurité civile réalisés dans les délais réglementaires sur les sites soumis à PPI (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -666,11 +666,11 @@ Au regard de la relative stabilité du résultat de cet indicateur ces dernière
 <!-- p. 22 -->
 <!-- entete-page: 22 Administration territoriale de l'État Programme n° 354 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2021 -->
 
-### INDICATEUR mission
-
-1.2 – Taux de respect de la périodicité des visites de contrôle obligatoires par la commission de sécurité des établissements recevant du public et d'immeubles de grande hauteur (du point de vue du citoyen)
+### INDICATEUR mission 1.2 – Taux de respect de la périodicité des visites de contrôle obligatoires par la commission de sécurité des établissements recevant du public et d'immeubles de grande hauteur
 
 <!-- tableau id=p022-t175 pages=22 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux de respect de la périodicité des visites de contrôle obligatoires par la commission de sécurité des établissements recevant du public et d'immeubles de grande hauteur | % | 91,9 | 94,3 | 95,5 | 80 | 85 | 90 |
@@ -727,10 +727,10 @@ Deux indicateurs ont été retenus pour mesurer l’atteinte des objectifs :
 
 - le second, relatif à la lutte contre les fraudes, mesure les résultats dégagés par les services de la préfecture pour sécuriser les titres délivrés, l’enjeu étant d’accroître la vigilance des préfectures, et donc le nombre de dossiers frauduleux détectés. Le critère de comptabilisation est ajusté, de façon à ce que les seules fraudes avérées soient décomptées et non plus l’ensemble des vérifications approfondies et des signalements.
 
-### INDICATEUR mission
+### INDICATEUR mission 2.1 – Délais moyens d'instruction des titres
 
 <!-- tableau id=p023-t692 pages=23 -->
-2.1 – Délais moyens d'instruction des titres (du point de vue de l'usager)
+(du point de vue de l'usager)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -766,11 +766,11 @@ Pour les permis de conduire, les cibles ne sont pas révisées (maintien d’une
 
 Pour ces trois titres, l’enquête annuelle nationale conduite par l’ANTS concernant les télé-procédures relatives aux permis de conduire (hors auto-école), les CNI et les passeports fait état à fin 2019 d’un taux global de satisfaction des usagers de 84 % (+7 points par rapport à 2018) : 87 % concernant les pré-demandes de CNI/passeports et de 82 % pour le permis de conduire.
 
-### INDICATEUR mission
-
-2.2 – Taux de dossiers de fraude documentaire détectés par les centres d'expertise et de ressources titres (CERT) pour la CNI, le passeport, le permis de conduire et le certificat d'immatriculation d'une part et les préfectures pour les titres de séjour d'autre part (du point de vue de l'usager)
+### INDICATEUR mission 2.2 – Taux de dossiers de fraude documentaire détectés par les centres d'expertise et de ressources titres (CERT) pour la CNI, le passeport, le permis de conduire et le certificat d'immatriculation d'une part et les préfectures pour les titres de séjour d'autre part
 
 <!-- tableau id=p024-t596 pages=24 -->
+(du point de vue de l'usager)
+
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux de dossiers de fraude documentaire détectés par les centres d’expertise et de ressources titres (CERT) pour la CNI, le passeport, le permis de conduire et le certificat d’immatriculation d’une part et les préfectures pour les titres de séjour d’autre part | ‰ | 0,9 | 1,1 | 1,1 | 1,1 | 1,1 | 1,3 |
@@ -836,10 +836,10 @@ Le travail de sensibilisation des collectivités, EPCI et établissements public
 <!-- p. 26 -->
 <!-- entete-page: 26 Administration territoriale de l'État Programme n° 354 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2021 -->
 
-### INDICATEUR
+### INDICATEUR 3.1 – Taux de contrôle des actes des collectivités locales et établissements publics
 
 <!-- tableau id=p026-t172 pages=26 -->
-3.1 – Taux de contrôle des actes des collectivités locales et établissements publics (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -884,10 +884,10 @@ La poursuite de la rationalisation des stratégies de contrôle en appui avec le
 
 Par ailleurs, des marges d’améliorations significatives du contrôle budgétaire ont été rendues possibles avec le déploiement en cours de l’outil "Actes budgétaires". Les collectivités territoriales de plus de 50  000 habitants sont en effet soumises depuis le 1er janvier 2020 à l’obligation de télétransmettre leurs actes budgétaires et cette intégration fait désormais partie des stratégies de contrôle. Des gains d’efficacité supplémentaires sur le long terme pourront ainsi être réalisés afin d’atteindre les objectifs fixés.
 
-### INDICATEUR
+### INDICATEUR 3.2 – Taux d'actes transmis via le système d'information @CTES
 
 <!-- tableau id=p027-t406 pages=27 -->
-3.2 – Taux d'actes transmis via le système d'information @CTES (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -929,10 +929,10 @@ Les actions de modernisation sont une des priorités des services déconcentrés
 
 Le précédent référentiel qualité Qualipref 2.0 étant devenu obsolète, sa mise en œuvre a été suspendue en 2017. De ce fait, cet objectif n’a pas pu être mesuré en 2017 et 2018. Un nouveau référentiel qualité, Qual-e-pref, prenant en compte les nouvelles modalités de délivrance des titres et la relation à l'usager qui en découle, est progressivement déployé depuis 2019. L’indicateur « taux de préfectures labellisées sur le nouveau référentiel » permet de suivre son appropriation par le réseau préfectoral.
 
-### INDICATEUR mission
+### INDICATEUR mission 4.1 – Taux de préfectures certifiées ou labellisées sur le nouveau référentiel
 
 <!-- tableau id=p028-t610 pages=28 -->
-4.1 – Taux de préfectures certifiées ou labellisées sur le nouveau référentiel (du point de vue de l'usager)
+(du point de vue de l'usager)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1004,10 +1004,10 @@ Pour l’exercice 2021 (à périmètre constant), le montant prévisionnel de ce
 
 Remarque : le coût moyen des dépenses de fonctionnement et le ratio d'efficience bureautique comporte des sous-jacents communs. L'addition de ces deux coût moyens (euros/ETPT ou euros/PT) comptabilise donc deux fois ces mêmes sous-jacents.
 
-### INDICATEUR mission
+### INDICATEUR mission 4.3 – Dépenses de fonctionnement par agent
 
 <!-- tableau id=p030-t289 pages=30 -->
-4.3 – Dépenses de fonctionnement par agent (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1139,10 +1139,10 @@ En 2021 et au-delà, le ratio reste stable. Il est en effet projeté de minorer
 <!-- p. 33 -->
 <!-- entete-page: PLF 2021 OBJECTIFS ET INDICATEURS DE PERFORMANCE Administration territoriale de l'État Programme n° 354 33 -->
 
-### INDICATEUR mission
+### INDICATEUR mission 4.6 – Taux de sites en multi-occupation sur le périmètre de l'ATE
 
 <!-- tableau id=p033-t158 pages=33 -->
-4.6 – Taux de sites en multi-occupation sur le périmètre de l'ATE (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1171,10 +1171,10 @@ En 2020, cette tendance s'explique par une augmentation notable du nombre de sit
 
 Les cibles intègrent ainsi les effets de regroupements régionaux entre DIRECCTE et DR-D-JSCS, entre DRIEE et DRIEA (Île-de-France), ainsi que les regroupements départementaux entre UD DIRECCTE et DDCS, UD DREAL avec certaines DDT et/ou opérateurs, ou la fusion entre UD DRIEE et UD DRIEA en Île-de-France. De plus, les opérations de rénovation des cités administratives labellisées au titre du programme 348 seront majoritairement mises en œuvre à compter de 2022. Or, ces opérations comportent un volet de densification concernant majoritairement les services de l'ATE. Enfin, les régions anticipent également la mise en œuvre de projets significatifs de mutualisation, susceptibles de bénéficier d'un financement dédié.
 
-### INDICATEUR mission
+### INDICATEUR mission 4.7 – Taux de véhicules mutualisés entre au moins deux services de l'État sur le périmètre de l'ATE
 
 <!-- tableau id=p033-t690 pages=33 -->
-4.7 – Taux de véhicules mutualisés entre au moins deux services de l'État sur le périmètre de l'ATE (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1208,10 +1208,10 @@ L'objectif pour 2020 est actualisé en baisse de 4 points (9 % contre 13 % pr�
 
 ### 5 – Assurer la parité des emplois de la filière préfectorale et territoriale de l'État
 
-### INDICATEUR mission
+### INDICATEUR mission 5.1 – Taux de féminisation dans les primo-nominations
 
 <!-- tableau id=p034-t543 pages=34 -->
-5.1 – Taux de féminisation dans les primo-nominations (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2995,10 +2995,10 @@ L’organisation des élections au meilleur coût suppose, d’une part, une ma�
 
 L’indicateur retenu est le coût moyen de l’élection par électeur inscrit sur les listes électorales.
 
-### INDICATEUR
+### INDICATEUR 1.1 – Coût moyen de l'élection par électeur inscrit sur les listes électorales
 
 <!-- tableau id=p077-t430 pages=77 -->
-1.1 – Coût moyen de l'élection par électeur inscrit sur les listes électorales (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3806,10 +3806,10 @@ Au niveau de l’administration centrale, le schéma pluriannuel de stratège im
 
 Les indicateurs « Taux de réussite de l’État pour les autres contentieux (hors contentieux des étrangers) devant les juridictions administratives et judiciaires » et « coût moyen de la fonction juridique du ministère de l’intérieur » visent à mesurer l’efficacité du plan d’actions élaboré par la direction des libertés publiques et des affaires juridiques (DLPAJ) du ministère de l’intérieur, pour améliorer la gestion du contentieux et ainsi répondre à l’objectif n° 1 «  Optimiser la fonction juridique du ministère ».
 
-### INDICATEUR mission
+### INDICATEUR mission 1.1 – Taux de réussite de l'État (SGAMI et préfectures) devant les juridictions administratives et judiciaires
 
 <!-- tableau id=p100-t380 pages=100 -->
-1.1 – Taux de réussite de l'État (SGAMI et préfectures) devant les juridictions administratives et judiciaires (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3835,10 +3835,10 @@ Concernant les prévisions de ce taux de réussite, il est maintenu à 80 % pou
 <!-- p. 101 -->
 <!-- entete-page: PLF 2021 OBJECTIFS ET INDICATEURS DE PERFORMANCE Conduite et pilotage des politiques de l'intérieur Programme n° 216 101 -->
 
-### INDICATEUR mission
+### INDICATEUR mission 1.2 – Coût moyen de la fonction juridique du ministère de l'Intérieur
 
 <!-- tableau id=p101-t163 pages=101 -->
-1.2 – Coût moyen de la fonction juridique du ministère de l'Intérieur (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |

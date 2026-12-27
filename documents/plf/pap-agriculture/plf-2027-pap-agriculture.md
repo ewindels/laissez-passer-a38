@@ -4396,9 +4396,9 @@ La politique achat et la fonction immobilière répondent à une triple exigence
 
 #### 2.1 – Efficience de la fonction immobilière
 
+<!-- tableau id=p137-t567 pages=137 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p137-t567 pages=137 -->
 * "Efficience de la gestion immobilière"
 
 |  | Unité | 2024 | 2025 | 2026 (Cible PAP 2026) | 2027 (Cible) | 2028 (Cible) | 2029 (Cible) |
@@ -4460,9 +4460,9 @@ L’augmentation du taux d’écart budgétaire s’explique quant à lui d’un
 
 #### 2.2 – Efficience de la fonction achat
 
+<!-- tableau id=p139-t190 pages=139 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p139-t190 pages=139 -->
 * "Efficience de la fonction achat"
 
 |  | Unité | 2024 | 2025 | 2026 (Cible PAP 2026) | 2027 (Cible) | 2028 (Cible) | 2029 (Cible) |

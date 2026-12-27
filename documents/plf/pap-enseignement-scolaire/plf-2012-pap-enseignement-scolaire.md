@@ -1064,9 +1064,9 @@ S'agissant de la maîtrise des technologies de l’information et de la communic
 
 ### INDICATEUR 1.1 : Proportion d’élèves maîtrisant, en fin d’école primaire, les compétences de base en français et en mathématiques
 
+<!-- tableau id=p043-t648 pages=43 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p043-t648 pages=43 -->
 indicateur de la mission
 
 |  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision actualisée | 2012 Prévision | 2013 Cible |
@@ -3684,9 +3684,9 @@ Cet objectif majeur du programme 141 traduit l’ambition de la nation d’élev
 
 ### INDICATEUR 1.1 : Taux d’accès au baccalauréat
 
+<!-- tableau id=p121-t450 pages=121 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p121-t450 pages=121 -->
 indicateur de la mission
 
 |  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision actualisée | 2012 Prévision | 2013 Cible |
@@ -3745,9 +3745,9 @@ Mode de calcul : il s’agit du rapport entre le nombre d’enfants bacheliers d
 
 ### INDICATEUR 1.3 : Proportion des jeunes âgés de 20 à 24 ans possédant au moins un diplôme de fin de second cycle de l’enseignement secondaire
 
+<!-- tableau id=p123-t198 pages=123 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p123-t198 pages=123 -->
 indicateur de la mission
 
 |  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision actualisée | 2012 Prévision | 2013 Cible |
@@ -3792,9 +3792,9 @@ Explication des valeurs cibles : Pour la France, l’indicateur s’élevait à 
 
 ### INDICATEUR 1.5 : Taux d’accès au brevet
 
+<!-- tableau id=p123-t736 pages=123 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p123-t736 pages=123 -->
 indicateur de la mission
 
 |  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision actualisée | 2012 Prévision | 2013 Cible |
@@ -8394,9 +8394,9 @@ Source : MENJVA - DEPP Champ : Enseignements public + privé sous contrat, Franc
 
 ### INDICATEUR 1.3 : Proportion d’élèves maîtrisant, en fin d’école primaire, les compétences de base en français et en mathématiques
 
+<!-- tableau id=p264-t648 pages=264 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p264-t648 pages=264 -->
 indicateur de la mission
 
 |  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision actualisée | 2012 Prévision | 2013 Cible |
@@ -8552,9 +8552,9 @@ L’enquête PISA ayant lieu tous les 3 ans, par convention, les résultats de l
 
 ### INDICATEUR 2.4 : Taux d’accès au brevet
 
+<!-- tableau id=p269-t157 pages=269 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p269-t157 pages=269 -->
 indicateur de la mission
 
 |  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision actualisée | 2012 Prévision | 2013 Cible |
@@ -8605,9 +8605,9 @@ STL * 100 et les effectifs totaux de ces classes terminales.
 
 ### INDICATEUR 2.6 : Proportion des jeunes de 20-24 ans possédant au moins un diplôme de fin de second cycle de l’enseignement secondaire
 
+<!-- tableau id=p270-t169 pages=270 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p270-t169 pages=270 -->
 indicateur de la mission
 
 |  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision actualisée | 2012 Prévision | 2013 Cible |
@@ -8646,9 +8646,9 @@ Explication des valeurs cibles : Pour la France, l’indicateur s’élevait à 
 
 ### INDICATEUR 2.8 : Taux d’accès au baccalauréat
 
+<!-- tableau id=p270-t690 pages=270 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p270-t690 pages=270 -->
 indicateur de la mission
 
 | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision actualisée | 2012 Prévision |
@@ -10505,9 +10505,9 @@ Le MENJVA est le premier employeur public avec plus d’un million d’agents po
 
 ### INDICATEUR 2.1 : Part des bénéficiaires de l’obligation d’emploi en faveur des personnes handicapées prévue par la loi n°87-517 du 10 juillet 1987
 
+<!-- tableau id=p320-t316 pages=320 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p320-t316 pages=320 -->
 indicateur transversal
 
 | Enseignants | Unité › % | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision actualisée | 2012 Prévision | 2013 Cible |
@@ -10539,9 +10539,9 @@ Sources : SG-DGRH (Annuaire EPP et bases mouvements) Champ : France métropolita
 
 ### INDICATEUR 2.3 : Ratio d’efficience de la gestion des ressources humaines
 
+<!-- tableau id=p321-t450 pages=321 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p321-t450 pages=321 -->
 indicateur transversal
 
 |  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision actualisée | 2012 Prévision | 2013 Cible |
@@ -10612,9 +10612,9 @@ La prévision 2011 du coût en administration centrale est modifiée, le constat
 
 ### INDICATEUR 3.2 : Ratio d’efficience bureautique
 
+<!-- tableau id=p323-t280 pages=323 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p323-t280 pages=323 -->
 indicateur transversal
 
 |  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision actualisée | 2012 Prévision | 2013 Cible |
@@ -10635,9 +10635,9 @@ Les prévisions sur la période 2011-2013 reposent sur une baisse du coût par p
 
 ### INDICATEUR 3.3 : Efficience de la gestion immobilière
 
+<!-- tableau id=p323-t639 pages=323 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p323-t639 pages=323 -->
 indicateur transversal
 
 |  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision actualisée | 2012 Prévision | 2013 Cible |
@@ -13271,9 +13271,9 @@ Mode de calcul : le taux de réussite aux examens est le rapport entre le nombre
 
 ### INDICATEUR 1.2 : Taux d’insertion professionnelle
 
+<!-- tableau id=p386-t263 pages=386 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p386-t263 pages=386 -->
 indicateur de la mission
 
 |  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision actualisée | 2012 Prévision | 2013 Cible |

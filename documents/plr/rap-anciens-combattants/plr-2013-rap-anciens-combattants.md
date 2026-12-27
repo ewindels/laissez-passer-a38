@@ -345,9 +345,9 @@ Réussir la rénovation de la JDC est un défi à relever en commun avec les arm
 
 ### INDICATEUR 1.1 : Taux de satisfaction de l’"usager" de la JDC
 
+<!-- tableau id=p016-t277 pages=16 -->
 (du point de vue de l’usager)
 
-<!-- tableau id=p016-t277 pages=16 -->
 indicateur de la mission
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée PAP 2014 | 2013 Réalisation | 2015 Cible PAP 2013 |
@@ -1765,9 +1765,9 @@ Le programme 169 « Reconnaissance et réparation en faveur du monde combattant 
 
 ### INDICATEUR 1.1 : Délai moyen de traitement d’un dossier de pension militaire d’invalidité
 
+<!-- tableau id=p052-t265 pages=52 -->
 (du point de vue de l’usager)
 
-<!-- tableau id=p052-t265 pages=52 -->
 indicateur de la mission
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée PAP 2014 | 2013 Réalisation | 2015 Cible PAP 2013 |

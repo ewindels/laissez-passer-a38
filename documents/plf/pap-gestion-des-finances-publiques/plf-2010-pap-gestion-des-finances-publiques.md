@@ -1112,9 +1112,9 @@ La création de la DGFiP permet de mieux exercer les missions de l’ex-DGI et d
 
 ##### INDICATEUR 1.1 : Déploiement du guichet fiscal unifié
 
+<!-- tableau id=p049-t157 pages=49 -->
 (du point de vue de l’usager)
 
-<!-- tableau id=p049-t157 pages=49 -->
 indicateur de la mission
 
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision actualisée | 2010 Prévision | 2011 Cible |
@@ -4283,9 +4283,9 @@ Cet objectif vise à rendre visible pour le citoyen les actions qu’entreprend 
 
 ##### INDICATEUR 1.1 : Taux de mesures RGPP sur leur trajectoire nominale
 
+<!-- tableau id=p138-t439 pages=138 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p138-t439 pages=138 -->
 indicateur de la mission
 
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision actualisée | 2010 Prévision | 2012 Cible |
@@ -8406,9 +8406,9 @@ La diminution globale du temps d’acheminement des marchandises constitue un en
 
 ##### INDICATEUR 2.1 : Délai moyen d’immobilisation des marchandises dédouanées dans la journée
 
+<!-- tableau id=p267-t329 pages=267 -->
 (du point de vue de l’usager)
 
-<!-- tableau id=p267-t329 pages=267 -->
 indicateur de la mission
 
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision actualisée | 2010 Prévision | 2011 Cible |
@@ -9910,9 +9910,9 @@ Le degré d’avancement est apprécié sur trois points :
 
 ##### INDICATEUR 1.2 : Part de l’encadrement concernée par le dispositif de rémunération à la performance
 
+<!-- tableau id=p312-t157 pages=312 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p312-t157 pages=312 -->
 indicateur de la mission
 
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision actualisée | 2010 Prévision | 2012 Cible |

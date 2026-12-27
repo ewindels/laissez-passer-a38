@@ -827,10 +827,10 @@ La lutte contre la fraude fiscale vise à appréhender l’ensemble des manqueme
 
 Le traitement des dépenses publiques s'appuie sur l'optimisation des circuits de la dépense liée à la commande publique. La DGFiP poursuit la réorganisation des structures en charge de cette mission, en achevant la mise en place des services facturiers dans la sphère de l'État et en y expérimentant les premiers rapprochements entre ces derniers et les centres de services partagés. Les centres de gestion financière nés de ces rapprochements s’inscrivent dans une démarche plus large que le seul cycle de la dépense. Ils permettront d'apporter une meilleure qualité de service à la fois aux services prescripteurs et aux fournisseurs de l’État, de fluidifier la chaîne de la dépense et d'accroître son efficacité. L'indicateur « Traitement des dépenses publiques » (1.2) permet de mesurer le déploiement de ces nouveaux services à travers le sous-indicateur « Nombre de centres de gestion financière » (1.2.1).
 
-### INDICATEUR
+### INDICATEUR Efficacité de la lutte contre la fraude fiscale
 
 <!-- tableau id=p028-t275 pages=28 -->
-Efficacité de la lutte contre la fraude fiscale (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -899,10 +899,10 @@ La prévision 2020 est maintenue au niveau fixé dans le PAP 2018 (67 %).
 
 La loi ESSOC qui a étendu le dispositif de régularisation prévu à l’article L. 62 du LPF à l’ensemble des procédures de contrôle favorise l’atteinte de cette cible et devrait favorablement impacter le recouvrement des créances, tant au niveau des montants que des délais d'encaissements.
 
-### INDICATEUR
+### INDICATEUR Traitement des dépenses publiques
 
 <!-- tableau id=p029-t497 pages=29 -->
-Traitement des dépenses publiques (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -961,10 +961,10 @@ Pour la sphère locale, la DGFiP intervient des deux côtés de la chaîne de la
 
 Au service de ses usagers, la DGFiP veille à l’amélioration constante de son offre de service dématérialisée afin de la rendre à la fois complète et accessible à tous. Ce développement passe aussi bien par des évolutions fonctionnelles qui rendent chaque année ces procédures plus simples et plus attractives pour les usagers, ce dont témoigne le portail rénové impots.gouv.fr, que par la mise en œuvre d'obligations. A cet égard, le sous-indicateur « Part des budgets de collectivités mettant en œuvre la dématérialisation totale » (2.4.1) permet de mesurer l'adoption d'un mode d'échanges totalement dématérialisé par les collectivités et le respect des échéances légales s'y rapportant (loi n° 2014-58 de Modernisation de l'Action Publique Territoriale et d'Affirmation des Métropoles et loi n° 2015-991 portant Nouvelle Organisation Territoriale de la République). En matière de paiements dématérialisés, les entreprises et les particuliers peuvent déjà payer par voie dématérialisée leurs impôts. La DGFiP a, par ailleurs, complété en 2018 son offre d’encaissement des produits locaux par carte bancaire par une offre de prélèvement sécurisée, PayFiP. Sa généralisation est en cours. La part des paiements dématérialisés encaissée par la DGFiP est mesurée par le sous-indicateur « Taux de paiements dématérialisés ». (2.4.2).
 
-### INDICATEUR
+### INDICATEUR Proximité de l'administration, relation de confiance, rapidité et qualité de la transmission des informations aux usagers
 
 <!-- tableau id=p031-t646 pages=31-32 -->
-Proximité de l'administration, relation de confiance, rapidité et qualité de la transmission des informations aux usagers (du point de vue de l'usager)
+(du point de vue de l'usager)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1092,10 +1092,10 @@ Dans le contexte d'un accroissement de la complexité des dossiers d'évaluation
 <!-- p. 34 -->
 <!-- entete-page: 34 Gestion fiscale et financière de l'État et du secteur public local Programme n° 156 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2020 -->
 
-### INDICATEUR
+### INDICATEUR Qualité des comptes publics
 
 <!-- tableau id=p034-t158 pages=34 -->
-Qualité des comptes publics (du point de vue de l'usager)
+(du point de vue de l'usager)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1118,10 +1118,10 @@ Source des données : DGFiP
 
 La prévision 2020 est stabilisée à un niveau exigeant (16,8/20), dans le prolongement des efforts d'amélioration de la qualité comptable (en particulier, la certification des comptes des établissements publics de santé, les travaux du Comité de fiabilité des comptes publics locaux et la préparation de l'expérimentation de la certification des comptes des collectivités locales). En outre, l'amélioration des items les plus en retrait nécessite des travaux conséquents avec les ordonnateurs et dépend de l'engagement de ces derniers sur le moyen / long terme (cas de l'inventaire).
 
-### INDICATEUR
+### INDICATEUR Délai de paiement des dépenses publiques
 
 <!-- tableau id=p034-t487 pages=34 -->
-Délai de paiement des dépenses publiques (du point de vue de l'usager)
+(du point de vue de l'usager)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1164,10 +1164,10 @@ Par ailleurs, la maîtrise du délai de paiement repose sur un partenariat étro
 
 Enfin, l'expérimentation de services facturiers locaux et le déploiement progressif de la facturation électronique pour tenir compte de la capacité des entreprises à remplir cette obligation, doivent permettre de consolider la maîtrise du délai de paiement par les comptables des dépenses du secteur local.
 
-### INDICATEUR
+### INDICATEUR Dématérialisation de l'offre de service aux usagers
 
 <!-- tableau id=p035-t498 pages=35 -->
-Dématérialisation de l'offre de service aux usagers (du point de vue de l'usager)
+(du point de vue de l'usager)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1218,10 +1218,10 @@ La DGFiP s’engage à améliorer les conditions dans lesquelles elle exerce ses
 
 Une politique ambitieuse de recherche de gains d’efficacité est conduite par la DGFiP depuis plusieurs années. Elle se matérialise par son engagement en matière de dématérialisation tant au profit des usagers particuliers que des professionnels ainsi que des collectivités locales, par la poursuite d'une vaste démarche de simplification des processus et la mise en place de son nouveau réseau de proximité.
 
-### INDICATEUR
+### INDICATEUR Taux d’intervention et d’évolution de la productivité
 
 <!-- tableau id=p036-t614 pages=36 -->
-Taux d’intervention et d’évolution de la productivité (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3517,10 +3517,10 @@ Cet objectif regroupe les taux de satisfaction des bénéficiaires de prestation
 
 Mesurant la qualité des prestations rendues tant à destination d’usagers internes qu’externes, les différents indicateurs présentés traduisent la volonté de ces directions et services d’être à l’écoute de leurs commanditaires et de délivrer des prestations de grande qualité.
 
-### INDICATEUR
+### INDICATEUR Qualité des objectifs, des indicateurs et de la JPE des programmes du budget de l'Etat
 
 <!-- tableau id=p093-t446 pages=93 -->
-Qualité des objectifs, des indicateurs et de la JPE des programmes du budget de l'Etat (du point de vue de l'usager)
+(du point de vue de l'usager)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3546,10 +3546,10 @@ C’est pourquoi il est maintenu un niveau ambitieux du taux de satisfaction du 
 <!-- p. 94 -->
 <!-- entete-page: 94 Conduite et pilotage des politiques économiques et financières Programme n° 218 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2020 -->
 
-### INDICATEUR
+### INDICATEUR Taux de satisfaction des commanditaires/clients
 
 <!-- tableau id=p094-t158 pages=94 -->
-Taux de satisfaction des commanditaires/clients (du point de vue de l'usager)
+(du point de vue de l'usager)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3571,10 +3571,10 @@ Le premier sous indicateur mesure le taux de satisfaction des directions partena
 
 La cible du second sous indicateur, qui mesure la satisfaction des commanditaires de consultations juridiques (ensemble des administrations de l’Etat et de leurs établissements publics) adressées à la DAJ, a été ajustée au changement de l’échelle de notation. La cible ayant été atteinte en 2017 et 2018, celle-ci est progressivement relevée pour atteindre un taux de satisfaction de 92 % en 2020. Cette évolution s’inscrit dans une logique d’amélioration continue.
 
-### INDICATEUR
+### INDICATEUR Indice de satisfaction des bénéficiaires des prestations de l'AIFE
 
 <!-- tableau id=p094-t569 pages=94 -->
-Indice de satisfaction des bénéficiaires des prestations de l'AIFE (du point de vue de l'usager)
+(du point de vue de l'usager)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3608,11 +3608,11 @@ L’action sociale ministérielle participe à la politique de gestion des resso
 
 La mesure de la réalisation de cet objectif se traduit par le suivi d’un indicateur composé de trois sous-indicateurs qui illustrent les trois principaux domaines d’intervention de l’action sociale des ministères économiques et financiers : la restauration collective, l’aide au logement et les vacances-enfants.
 
-### INDICATEUR
-
-Part des agents bénéficiant de prestations d'action sociale dans les secteurs de la restauration, de l'aide au logement et des séjours vacances pour enfants et adolescents (du point de vue de l'usager)
+### INDICATEUR Part des agents bénéficiant de prestations d'action sociale dans les secteurs de la restauration, de l'aide au logement et des séjours vacances pour enfants et adolescents
 
 <!-- tableau id=p095-t446 pages=95 -->
+(du point de vue de l'usager)
+
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Part des agents ayant accès à une solution de restauration collective (1) | % | 77,93 | 77,67 | 77 | 77 | 77 | 77 |
@@ -3678,10 +3678,10 @@ L’indicateur d’efficience bureautique vise à mesurer l’une des dimensions
 
 L’indicateur relatif à l’efficience immobilière répond aux exigences fixées en matière immobilière par le Premier ministre. À cet égard, la politique ministérielle consiste à assurer aux agents de l’État un cadre de travail de qualité et fonctionnel, à faire bénéficier les usagers de bonnes conditions d’accueil et à utiliser le patrimoine public dans des conditions qui garantissent la performance immobilière et la préservation de sa valeur.
 
-### INDICATEUR
+### INDICATEUR Gains relatifs aux actions achat interministérielles animées par la DAE
 
 <!-- tableau id=p097-t250 pages=97 -->
-Gains relatifs aux actions achat interministérielles animées par la DAE (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3719,10 +3719,10 @@ Le déploiement d’une filière d’acheteurs professionnels commune à l’Ét
 <!-- p. 98 -->
 <!-- entete-page: 98 Conduite et pilotage des politiques économiques et financières Programme n° 218 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2020 -->
 
-### INDICATEUR
+### INDICATEUR Indicateur d'efficience de la fonction achat
 
 <!-- tableau id=p098-t158 pages=98 -->
-Indicateur d'efficience de la fonction achat (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3743,10 +3743,10 @@ Les ministères économiques et financiers identifient et conduisent des projets
 
 L’indicateur rend compte de la totalité des économies réalisées par les ministères économiques et financiers. Il correspond à la quote-part du ministère dans l’objectif global de l’État. La valeur de l’indicateur d’efficience de la fonction achat s'élève à 51,69 M€ pour 2018.
 
-### INDICATEUR
+### INDICATEUR Ratio d'efficience de la gestion des ressources humaines
 
 <!-- tableau id=p098-t525 pages=98 -->
-Ratio d'efficience de la gestion des ressources humaines (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3775,10 +3775,10 @@ Plusieurs facteurs sont susceptibles d’atténuer l’amélioration du taux d�
 
 - en outre, si l’allègement des fonctions de gestion administrative doit permettre un redéploiement de personnels sur des fonctions à plus grande valeur ajoutée, la mise en œuvre des réformes d’organisation et le développement d’une gestion plus qualitative conduisent à limiter les gains globaux au niveau de la fonction RH. Ainsi, la mise en place de dispositifs d’accompagnement de la mobilité et l’élaboration de nouveaux outils de professionnalisation de la fonction RH mobilisent actuellement des moyens importants au sein des structures qui ont en charge son pilotage.
 
-### INDICATEUR
+### INDICATEUR Ratio d'efficience bureautique
 
 <!-- tableau id=p099-t234 pages=99 -->
-Ratio d'efficience bureautique (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3819,10 +3819,10 @@ Il se traduit par des investissements réalisés, au cours des prochaines année
 <!-- p. 100 -->
 <!-- entete-page: 100 Conduite et pilotage des politiques économiques et financières Programme n° 218 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2020 -->
 
-### INDICATEUR
+### INDICATEUR Efficience de la gestion immobilière
 
 <!-- tableau id=p100-t163 pages=100 -->
-Efficience de la gestion immobilière (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5629,10 +5629,10 @@ La mission de la DGDDI en matière de lutte contre la fraude consiste à protég
 
 L’indicateur illustre la forte mobilisation des services de la DGDDI tant en matière de protection de la propriété intellectuelle (sous-indicateur.a relatif aux saisies de contrefaçon) que de sécurité des produits importés (sous-indicateur relatif aux contentieux portant sur le non-respect des normes sanitaires, phytosanitaires, techniques ou de santé).
 
-### INDICATEUR
+### INDICATEUR Lutte contre la fraude douanière et la criminalité organisée
 
 <!-- tableau id=p144-t733 pages=144-145 -->
-Lutte contre la fraude douanière et la criminalité organisée (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5682,10 +5682,10 @@ Le sous-indicateur « Nombre d’organisations criminelles entravées par les s
 
 Cet indicateur d’impact a été introduit en 2018 pour la seule douane judiciaire avant d’être élargi aux différents services d’enquête douaniers. Le déploiement de l'indicateur sur un temps plus long permettra, le cas échéant, d'ajuster les cibles.
 
-### INDICATEUR
+### INDICATEUR Protection des entreprises et des consommateurs
 
 <!-- tableau id=p146-t272 pages=146 -->
-Protection des entreprises et des consommateurs (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5730,10 +5730,10 @@ Les travaux de la DGDDI visent également à dématérialiser l’ensemble des f
 
 A titre général, ces différentes mesures s’inscrivent pleinement dans une démarche stratégique de confiance et de conseil mise en œuvre depuis plusieurs années par le réseau douanier dédié à l’action économique. L’ensemble de ces mesures doit concourir à l’amélioration de la satisfaction des usagers et des opérateurs du commerce international.
 
-### INDICATEUR
+### INDICATEUR Taux de réponse aux demandes de rescrit dans les délais réglementaires
 
 <!-- tableau id=p147-t334 pages=147 -->
-Taux de réponse aux demandes de rescrit dans les délais réglementaires (du point de vue de l'usager)
+(du point de vue de l'usager)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5758,10 +5758,10 @@ Par ailleurs, elle délivre des rescrits fondés sur les dispositions de loi pou
 
 La cible a été fixée afin de mieux respecter les exigences réglementaires et de s’inscrire dans une logique de qualité de service vis-à-vis des opérateurs, dans la logique promue par la loi pour un État au service d’une société de confiance.
 
-### INDICATEUR
+### INDICATEUR Taux de dématérialisation des formalités déclaratives
 
 <!-- tableau id=p147-t725 pages=147 -->
-Taux de dématérialisation des formalités déclaratives (du point de vue de l'usager)
+(du point de vue de l'usager)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5787,10 +5787,10 @@ Engagée aux côtés des entreprises afin de faciliter leurs opérations nationa
 
 La cible de 97 % en 2020 est ambitieuse. Elle tient compte du poids dans l’indicateur des déclarations en douane dématérialisées représentant plus de 19 millions de déclarations (fret traditionnel et fret express) ainsi que du poids des bordereaux de vente à l’export (5 millions) également dématérialisés dans leur grande majorité. La dématérialisation des déclarations des contributions indirectes, dont l’obligation est fixée par le décret du 26 mars 2018 à compter du 31 décembre 2019, devrait permettre d’améliorer les résultats de l’indicateur.
 
-### INDICATEUR
+### INDICATEUR Taux de satisfaction des opérateurs du commerce international
 
 <!-- tableau id=p148-t429 pages=148 -->
-Taux de satisfaction des opérateurs du commerce international (du point de vue de l'usager)
+(du point de vue de l'usager)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5818,10 +5818,10 @@ Dans le cadre de la mise en œuvre des dispositions de la loi ESSOC, cette dimen
 
 La DGDDI développe un service fiscal performant en modernisant sa gestion des droits et taxes selon plusieurs axes  : la dématérialisation des procédures, la simplification de la réglementation, la rationalisation de l'organisation et la professionnalisation des agents. La perception des recettes fiscales à moindre coût et leur sécurisation constituent des enjeux majeurs pour la DGDDI. Dans le même temps, elle s’attache, à développer une politique de contrôle intégré permettant de détecter les différents types de fraude dans les flux de dédouanement tout en préservant la fluidité des mouvements de marchandises.
 
-### INDICATEUR
+### INDICATEUR Efficacité de la collecte des recettes douanières
 
 <!-- tableau id=p149-t251 pages=149 -->
-Efficacité de la collecte des recettes douanières (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5866,10 +5866,10 @@ Le sous-indicateur « Taux de recouvrement dans l’année des créances non co
 <!-- p. 150 -->
 <!-- entete-page: 150 Facilitation et sécurisation des échanges Programme n° 302 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2020 -->
 
-### INDICATEUR
+### INDICATEUR Efficacité des contrôles douaniers et fiscaux
 
 <!-- tableau id=p150-t217 pages=150 -->
-Efficacité des contrôles douaniers et fiscaux (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7338,10 +7338,10 @@ Le sous-indicateur "part des corps de fonctionnaires de l'État régis par des d
 
 Deux indicateurs rattachés à des actions essentielles du programme « Fonction publique », visent à rendre compte de sa performance dans le domaine de la rénovation de la rémunération et les fusions et suppressions de corps.
 
-### INDICATEUR
+### INDICATEUR Part des agents ayant basculé dans le dispositif RIFSEEP
 
 <!-- tableau id=p186-t461 pages=186 -->
-Part des agents ayant basculé dans le dispositif RIFSEEP (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7387,11 +7387,11 @@ La situation des corps et emplois dont l’adhésion n’est aujourd’hui pas p
 
 Par ailleurs, un bilan du RIFSEEP a été réalisé en 2018 et des travaux relatifs à l’évolution du dispositif existant réunissant les ministères employeurs et les organisations syndicales seront engagés au cours du second semestre 2019.
 
-### INDICATEUR
-
-Nombre de corps de fonctionnaires relevant de l'Etat ou des établissements publics administratifs après des mesures de fusion ou de mise en extinction - ou par un alignement sur des dispositions statutaires communes (du point de vue de l'usager)
+### INDICATEUR Nombre de corps de fonctionnaires relevant de l'Etat ou des établissements publics administratifs après des mesures de fusion ou de mise en extinction - ou par un alignement sur des dispositions statutaires communes
 
 <!-- tableau id=p187-t546 pages=187 -->
+(du point de vue de l'usager)
+
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Nombre total de corps actifs au 31 décembre de l'année | Nombre de corps | 299 | 299 | <=293 | 299 | 288 | <=299 |
@@ -7445,10 +7445,10 @@ La dimension «recrutement» inclut depuis 2009 les classes préparatoires inté
 <!-- p. 189 -->
 <!-- entete-page: PLF 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Fonction publique Programme n° 148 189 -->
 
-### INDICATEUR
+### INDICATEUR Dépenses consacrées à la formation initiale dans les IRA et à l'ENA
 
 <!-- tableau id=p189-t172 pages=189 -->
-Dépenses consacrées à la formation initiale dans les IRA et à l'ENA (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7501,10 +7501,10 @@ La Direction générale de l'administration et de la fonction publique fait appe
 
 Les prestations d’action sociale interministérielle contribuent en particulier à faciliter la conciliation entre la vie professionnelle et la vie privée des agents. À cet égard, le coût annuel moyen de réservation d’un berceau de crèche est retenu comme indicateur de l’efficience de l’emploi des crédits d’action sociale interministérielle. Il convient de s’assurer que ce coût moyen est maîtrisé sur la durée voire en diminution en fonction des conditions de réservation obtenues par l’administration auprès de prestataires extérieurs.
 
-### INDICATEUR
+### INDICATEUR Coût de gestion des prestataires extérieurs chargés de la gestion de certaines prestations d'action sociale
 
 <!-- tableau id=p190-t496 pages=190 -->
-Coût de gestion des prestataires extérieurs chargés de la gestion de certaines prestations d'action sociale (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7532,10 +7532,10 @@ La modification de la circulaire relative au CESU, applicable en 2020 devrait pr
 
 Les frais de gestion pourront être révisés lors de la passation des marchés. Le marché actuel du CESU, d’une durée de quatre ans, prendra fin le 31 décembre 2020. Le marché actuel du chèque-vacances, d’une durée de trois, prendra fin le 31 mars 2021. Le marché actuel de l’AIP a pris effet le 1 er avril 2018 pour une durée d’un an renouvelable deux fois.
 
-### INDICATEUR
+### INDICATEUR Coût moyen annuel de réservation d'une place en crèche
 
 <!-- tableau id=p191-t222 pages=191 -->
-Coût moyen annuel de réservation d'une place en crèche (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |

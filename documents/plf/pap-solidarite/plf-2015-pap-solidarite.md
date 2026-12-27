@@ -413,9 +413,9 @@ Choix de l’indicateur n° 1.3 : l’indicateur doit permettre de quantifier le
 
 ### INDICATEUR 1.1 : Part des foyers allocataires du RSA sans emploi dont au moins un des membres reprend une activité
 
+<!-- tableau id=p025-t169 pages=25 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p025-t169 pages=25 -->
 indicateur de la mission
 
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée | 2015 Prévision | 2017 Cible |
@@ -580,9 +580,9 @@ Les évolutions constatées ainsi que les cibles proposées s’inscrivent plein
 
 ### INDICATEUR 5.1 : Coût moyen des mesures de protection exercées par les services tutélaires
 
+<!-- tableau id=p030-t157 pages=30 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p030-t157 pages=30 -->
 indicateur de la mission
 
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée | 2015 Prévision | 2017 Cible |
@@ -1709,9 +1709,9 @@ Enfin, le projet expérimental « IMPACT » qui a été lancé en 2014, a pour o
 
 ### INDICATEUR 1.1 : Qualité des processus de décision des maisons départementales des personnes handicapées (MDPH)
 
+<!-- tableau id=p066-t711 pages=66 -->
 (du point de vue de l’usager)
 
-<!-- tableau id=p066-t711 pages=66 -->
 indicateur de la mission
 
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée | 2015 Prévision | 2017 Cible |
@@ -3569,9 +3569,9 @@ La part des bénéficiaires de l’obligation d’emploi prévue par la loi n°8
 
 ### INDICATEUR 1.1 : Ratio d’efficience de la gestion des ressources humaines
 
+<!-- tableau id=p133-t218 pages=133 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p133-t218 pages=133 -->
 indicateur transversal
 
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée | 2015 Prévision | 2017 Cible |
@@ -3602,9 +3602,9 @@ L'impact du PESE en termes de gain de productivité devrait être perceptible av
 
 ### INDICATEUR 1.2 : Part des bénéficiaires de l’obligation d’emploi prévue par la loi n°87-517 du 10 juillet 1987
 
+<!-- tableau id=p133-t596 pages=133 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p133-t596 pages=133 -->
 indicateur transversal
 
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée | 2015 Prévision | 2017 Cible |
@@ -3650,9 +3650,9 @@ La méthode de calcul est fondée sur la comparaison entre des prix ou situation
 
 ### INDICATEUR 2.1 : Ratio d’efficience bureautique
 
+<!-- tableau id=p135-t157 pages=135 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p135-t157 pages=135 -->
 indicateur transversal
 
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée | 2015 Prévision | 2017 Cible |
@@ -3675,9 +3675,9 @@ La prévision 2014 actualisée, de même que la prévision 2015 et la cible 2017
 
 ### INDICATEUR 2.2 : Efficience de la gestion immobilière
 
+<!-- tableau id=p135-t551 pages=135 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p135-t551 pages=135 -->
 indicateur transversal
 
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée | 2015 Prévision | 2017 Cible |
@@ -3716,9 +3716,9 @@ Les opérations récentes ont eu un impact essentiellement sur les sièges des A
 
 ### INDICATEUR 2.3 : Efficience de la fonction achat
 
+<!-- tableau id=p136-t506 pages=136 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p136-t506 pages=136 -->
 indicateur transversal
 
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée | 2015 Prévision | 2017 Cible |

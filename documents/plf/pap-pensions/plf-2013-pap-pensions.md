@@ -986,9 +986,9 @@ D'autre part à la date de rédaction du projet de performance, les données bud
 
 ### INDICATEUR 1.1 : Coût unitaire d’une primo-liquidation
 
+<!-- tableau id=p031-t175 pages=31 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p031-t175 pages=31 -->
 indicateur de la mission
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |
@@ -1032,9 +1032,9 @@ Les anticipations de moindre recours à la décote en 2012 par rapport à la pr�
 
 ### INDICATEUR 2.1 : Âge moyen à la date de radiation des cadres
 
+<!-- tableau id=p032-t439 pages=32 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p032-t439 pages=32 -->
 indicateur de la mission
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |
@@ -1051,9 +1051,9 @@ Source des données : DGFiP - Service des retraites de l’État.
 
 ### INDICATEUR 2.2 : Durée moyenne de cotisation
 
+<!-- tableau id=p032-t657 pages=32 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p032-t657 pages=32 -->
 indicateur de la mission
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |
@@ -1549,9 +1549,9 @@ Les dépenses de pensions sont ainsi appelées à croître plus rapidement que l
 
 ### INDICATEUR 1.1 : Âge moyen à la radiation des cadres
 
+<!-- tableau id=p046-t463 pages=46 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p046-t463 pages=46 -->
 indicateur de la mission
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |
@@ -1571,9 +1571,9 @@ Source des données : Caisse des dépôts et consignations (FSPOEIE).
 
 ### INDICATEUR 1.2 : Durée moyenne de cotisation
 
+<!-- tableau id=p047-t167 pages=47 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p047-t167 pages=47 -->
 indicateur de la mission
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |

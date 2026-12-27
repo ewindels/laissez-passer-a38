@@ -356,9 +356,9 @@ Les demandes d’asile doivent faire l’objet d’un traitement plus rapide pou
 
 ### INDICATEUR 2.1 : Délai de l’examen d’une demande d’asile par l’OFPRA
 
+<!-- tableau id=p019-t383 pages=19 -->
 (du point de vue de l’usager)
 
-<!-- tableau id=p019-t383 pages=19 -->
 indicateur de la mission
 
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée | 2015 Prévision | 2017 Cible |
@@ -1352,9 +1352,9 @@ Près de 22 % des migrants sont orientés aujourd’hui vers une formation lingu
 
 ### INDICATEUR 1.1 : Taux d’étrangers (non francophones) bénéficiaires d’une prescription linguistique dans le cadre du contrat d’accueil et d’intégration qui obtiennent un titre attestant de leur niveau en langue française
 
+<!-- tableau id=p054-t559 pages=54 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p054-t559 pages=54 -->
 indicateur de la mission
 
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée | 2015 Prévision | 2017 Cible |

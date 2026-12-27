@@ -1294,9 +1294,9 @@ D’importants travaux de rénovation sur le site « Desaix » commencés fin 20
 
 #### 1.1 – Efficience de la gestion immobilière
 
+<!-- tableau id=p050-t621 pages=50 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p050-t621 pages=50 -->
 * "Efficience de la gestion immobilière"
 
 |  | Unité | 2023 | 2024 | 2025 (Cible PAP 2025) | 2026 (Cible) | 2027 (Cible) | 2028 (Cible) |

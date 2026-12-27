@@ -564,9 +564,9 @@ Cet objectif d’efficacité socio-économique, rattaché à l’action n°01 «
 
 ### INDICATEUR 1.1 : Impact des exonérations de cotisations patronales de sécurité sociale sur l’évolution des effectifs salariés dans les DOM
 
+<!-- tableau id=p028-t537 pages=28 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p028-t537 pages=28 -->
 indicateur de la mission
 
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision actualisée | 2010 Prévision | 2011 Cible |
@@ -600,9 +600,9 @@ L’insertion professionnelle des jeunes représente un enjeu essentiel des poli
 
 ### INDICATEUR 2.1 : Taux d’insertion des volontaires du SMA en fin de contrat
 
+<!-- tableau id=p029-t697 pages=29 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p029-t697 pages=29 -->
 indicateur de la mission
 
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision actualisée | 2010 Prévision | 2013 Cible |
@@ -1824,9 +1824,9 @@ Avec pour finalité de mieux répondre au besoin de logement social, la politiqu
 
 ### INDICATEUR 1.1 : Pourcentage des crédits de l’action n°1 "logement" engagés dans le cadre d’une convention d’action foncière
 
+<!-- tableau id=p069-t498 pages=69 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p069-t498 pages=69 -->
 indicateur de la mission
 
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision actualisée | 2010 Prévision | 2011 Cible |

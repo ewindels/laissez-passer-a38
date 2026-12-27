@@ -652,10 +652,10 @@ Service de la statistique et de la prospective (SSP), ministère de l’agricult
 <!-- p. 23 -->
 <!-- entete-page: PLR 2020 Compétitivité et durabilité de l'agriculture de l'agroalimentaire de la forêt de OBJECTIFS ET INDICATEURS DE PERFORMANCE la pêche et de l'aquaculture Programme n° 149 23 -->
 
-### INDICATEUR mission
+### INDICATEUR mission 1.2 – Part des superficies cultivées en agriculture biologique dans la superficie agricole utilisée (S.A.U.)
 
 <!-- tableau id=p023-t175 pages=23 -->
-1.2 – Part des superficies cultivées en agriculture biologique dans la superficie agricole utilisée (S.A.U.) (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -670,10 +670,10 @@ Compte tenu du calendrier de disponibilité des données statistiques, la valeur
 
 Source des données  : les données du numérateur sont élaborées par l’Agence bio sur la base des notifications de surfaces transmises par les agriculteurs en application de la réglementation européenne. Les données du dénominateur sont issues des statistiques produites par le service de statistique et de la prospective (SSP) du MAA.
 
-### INDICATEUR
+### INDICATEUR 1.3 – Evolution des parts de marché françaises à l'international pour les produits agricoles et agro-alimentaires, forêt-bois, bio-sources et le machinisme agricole
 
 <!-- tableau id=p023-t422 pages=23 -->
-1.3 – Evolution des parts de marché françaises à l'international pour les produits agricoles et agro-alimentaires, forêt-bois, bio-sources et le machinisme agricole (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -691,10 +691,10 @@ Construction de l’indicateur : L’indicateur traduit l'évolution des parts d
 
 Source des donnée s : Les données sont issues de la DGDDI (direction générale des douanes et droits indirects) et du MAA
 
-### INDICATEUR
+### INDICATEUR 1.4 – Récolte de bois rapportée à la production naturelle
 
 <!-- tableau id=p023-t727 pages=23 -->
-1.4 – Récolte de bois rapportée à la production naturelle (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -775,10 +775,10 @@ Les politiques publiques en faveur de la gestion forestière et les aides publi
 
 ### 2 – Investir dans les territoires ruraux et les filières d'avenir
 
-### INDICATEUR
+### INDICATEUR 2.1 – Poids de l'installation aidée
 
 <!-- tableau id=p026-t286 pages=26 -->
-2.1 – Poids de l'installation aidée (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -831,10 +831,10 @@ données MSA correspondant
 <!-- p. 27 -->
 <!-- entete-page: PLR 2020 Compétitivité et durabilité de l'agriculture de l'agroalimentaire de la forêt de OBJECTIFS ET INDICATEURS DE PERFORMANCE la pêche et de l'aquaculture Programme n° 149 27 -->
 
-### INDICATEUR
+### INDICATEUR 2.2 – Part des bénéficiaires d'ICHN dans l'ensemble des demandeurs des aides PAC
 
 <!-- tableau id=p027-t163 pages=27 -->
-2.2 – Part des bénéficiaires d'ICHN dans l'ensemble des demandeurs des aides PAC (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -849,10 +849,10 @@ Construction de l’indicateur  : les zones défavorisées considérées corres
 
 Sources des données : ASP
 
-### INDICATEUR
+### INDICATEUR 2.3 – Part des bénéficiaires du PCAE dans l'ensemble des demandeurs des aides PAC
 
 <!-- tableau id=p027-t392 pages=27 -->
-2.3 – Part des bénéficiaires du PCAE dans l'ensemble des demandeurs des aides PAC (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -871,10 +871,10 @@ Mode de calcul : l’indicateur rapporte au numérateur le nombre de bénéfici
 
 Sources des données : ASP
 
-### INDICATEUR
+### INDICATEUR 2.4 – Part des surfaces forestières gérées de façon durable
 
 <!-- tableau id=p027-t662 pages=27 -->
-2.4 – Part des surfaces forestières gérées de façon durable (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -909,10 +909,10 @@ Mode de calcul :    nombre de visites intermédiaires relatives aux DGD programm
 
 Sources :  Rapport d’activités du CNPF.
 
-### INDICATEUR
+### INDICATEUR 2.5 – Taux de bois façonnés en forêt domaniale
 
 <!-- tableau id=p028-t463 pages=28 -->
-2.5 – Taux de bois façonnés en forêt domaniale (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -971,10 +971,10 @@ Le « taux de bois façonnés » 2020 atteint 54 % en 2020 contre 51 % en 20
 
 ### 3 – Renforcer la qualité du service et maîtriser les coûts de gestion des politiques publiques
 
-### INDICATEUR
+### INDICATEUR 3.1 – Coût de gestion des aides PAC
 
 <!-- tableau id=p030-t425 pages=30 -->
-3.1 – Coût de gestion des aides PAC (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -993,10 +993,10 @@ Sources des données : MAA (secrétariat général et direction générale de la
 <!-- p. 31 -->
 <!-- entete-page: PLR 2020 Compétitivité et durabilité de l'agriculture de l'agroalimentaire de la forêt de OBJECTIFS ET INDICATEURS DE PERFORMANCE la pêche et de l'aquaculture Programme n° 149 31 -->
 
-### INDICATEUR
+### INDICATEUR 3.2 – Taux de dossiers (1er pilier, ICHN, MAEC-BIO) payés dans les délais prévus
 
 <!-- tableau id=p031-t158 pages=31 -->
-3.2 – Taux de dossiers (1er pilier, ICHN, MAEC-BIO) payés dans les délais prévus (du point de vue de l'usager)
+(du point de vue de l'usager)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1019,10 +1019,10 @@ Le rétablissement du calendrier de paiement pour les MAEC et l’aide à l’ag
 
 ### 4 – Mieux contrôler les activités de pêche
 
-### INDICATEUR
+### INDICATEUR 4.1 – Ratio du nombre d'inspections en mer pilotées par le Centre National de Surveillance des Pêches (CNSP) au regard des inspections déclarées dans la base SATI
 
 <!-- tableau id=p031-t691 pages=31 -->
-4.1 – Ratio du nombre d'inspections en mer pilotées par le Centre National de Surveillance des Pêches (CNSP) au regard des inspections déclarées dans la base SATI (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1040,10 +1040,10 @@ Construction de l’indicateur :  Les inspections sont réalisées par les servi
 
 Source des données  : Les inspections sont réalisées par les services du ministère de la transition écologique et solidaire, du ministère des armées, du ministère de l’action et des comptes publics et du ministère de l’intérieur. Le mode de collecte est automatique. Le numérateur est enregistré dans la base Poséidon et le dénominateur dans la base SATI
 
-### INDICATEUR
+### INDICATEUR 4.2 – Contrôles menés dans le cadre de la politique commune des pêches
 
 <!-- tableau id=p032-t293 pages=32 -->
-4.2 – Contrôles menés dans le cadre de la politique commune des pêches (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1059,10 +1059,10 @@ Construction de l’indicateur :  Dans le cadre de la politique commune de la p�
 
 Source des données :  pour le nombre d’inspections effectuées, la source des données ici utilisée est celle du Centre national de surveillance des pêches. La base de données dans laquelle les rapports d’inspection sont enregistrés par les unités de contrôle de toutes les administrations concourant au contrôle des pêches, est SATI (système automatique de traitement des rapports d’inspection). Elle est disponible depuis septembre 2006.
 
-### INDICATEUR
+### INDICATEUR 4.3 – Réalisation des inspections sur les besoins identifiés dans le cadre des plans interrégionaux et régionaux de contrôle (PIRC/PRC)
 
 <!-- tableau id=p032-t634 pages=32 -->
-4.3 – Réalisation des inspections sur les besoins identifiés dans le cadre des plans interrégionaux et régionaux de contrôle (PIRC/PRC) (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5142,10 +5142,10 @@ Mode de calcul de l’indicateur  :
 
 Remarque : le numérateur est multiplié par 100 pour faciliter la lecture des résultats de l'indicateur.
 
-### INDICATEUR
+### INDICATEUR 1.2 – Promotion de l'ancrage territorial de l'alimentation
 
 <!-- tableau id=p125-t226 pages=125 -->
-1.2 – Promotion de l'ancrage territorial de l'alimentation (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5222,10 +5222,10 @@ Pour mémoire, la troisième édition du programme national pour l'alimentation 
 
 ### 2 – Evaluer, prévenir et réduire les risques sanitaires à tous les stades de la production
 
-### INDICATEUR
+### INDICATEUR 2.1 – Suivi de l'activité de l'ANSES
 
 <!-- tableau id=p127-t298 pages=127 -->
-2.1 – Suivi de l'activité de l'ANSES (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5257,10 +5257,10 @@ Mode de calcul de l’indicateur  :
 
 Une saisine est dite « urgente » si le délai de réponse proposé par la tutelle et accepté à l'Anses est inférieur ou égal à deux mois.
 
-### INDICATEUR
+### INDICATEUR 2.2 – Suivi des non-conformités constatées lors des inspections
 
 <!-- tableau id=p127-t670 pages=127 -->
-2.2 – Suivi des non-conformités constatées lors des inspections (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5344,10 +5344,10 @@ Le résultat de 16,6 % est éloigné de la cible fixée pour 2020 mais correspo
 
 ### 3 – S'assurer de la réactivité et de l'efficience du système de contrôle sanitaire
 
-### INDICATEUR
+### INDICATEUR 3.1 – Préparation à la gestion de risques sanitaires
 
 <!-- tableau id=p129-t638 pages=129 -->
-3.1 – Préparation à la gestion de risques sanitaires (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5369,10 +5369,10 @@ Mode de calcul de l’indicateur  :
 <!-- p. 130 -->
 <!-- entete-page: 130 Sécurité et qualité sanitaires de l'alimentation Programme n° 206 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2020 -->
 
-### INDICATEUR
+### INDICATEUR 3.2 – Efficacité des services de contrôle sanitaire
 
 <!-- tableau id=p130-t177 pages=130 -->
-3.2 – Efficacité des services de contrôle sanitaire (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7886,10 +7886,10 @@ Ce premier indicateur est composite puisqu’il mesure l’utilisation des diff�
 
 La moyenne des taux individuels d’utilisation des procédures est utilisée pour éviter l’effet induit par l’hétérogénéité des volumes correspondant aux différentes procédures.
 
-### INDICATEUR
+### INDICATEUR 1.2 – Taux de dématérialisation des enquêtes statistiques régulières
 
 <!-- tableau id=p192-t625 pages=192 -->
-1.2 – Taux de dématérialisation des enquêtes statistiques régulières (du point de vue de l'usager)
+(du point de vue de l'usager)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7957,10 +7957,10 @@ Pour ce qui est des industriels enquêtés (IAA), la dématérialisation des enq
 
 ### 2 – Optimiser l'efficience de la gestion des ressources humaines
 
-### INDICATEUR
+### INDICATEUR 2.1 – Efficience de la gestion des ressources humaines
 
 <!-- tableau id=p194-t628 pages=194 -->
-2.1 – Efficience de la gestion des ressources humaines (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7977,10 +7977,10 @@ Mode de calcul  : l’indicateur mesure en pourcentage le nombre d’agents rem
 <!-- p. 195 -->
 <!-- entete-page: PLR 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Conduite et pilotage des politiques de l'agriculture Programme n° 215 195 -->
 
-### INDICATEUR
+### INDICATEUR 2.2 – Part des bénéficiaires de l'obligation d'emploi prévue par la loi n° 87-517 du 10 juillet 1987
 
 <!-- tableau id=p195-t163 pages=195 -->
-2.2 – Part des bénéficiaires de l'obligation d'emploi prévue par la loi n° 87-517 du 10 juillet 1987 (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8013,10 +8013,10 @@ A ce stade, les éléments ne peuvent donc être intégrés. Ils seront complét
 
 ### 3 – Mettre en œuvre les actions ministérielles dans des conditions optimales de coût et de qualité de service
 
-### INDICATEUR
+### INDICATEUR 3.1 – Efficience de la fonction immobilière
 
 <!-- tableau id=p195-t673 pages=195 -->
-3.1 – Efficience de la fonction immobilière (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8064,10 +8064,10 @@ Le budget réactualisé inclut le coût de réalisation, les travaux supplément
 
 La durée réactualisée peut concerner la phase études et/ou la phase de travaux.
 
-### INDICATEUR
+### INDICATEUR 3.2 – Efficience de la fonction achat
 
 <!-- tableau id=p196-t571 pages=196 -->
-3.2 – Efficience de la fonction achat (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8104,10 +8104,10 @@ Source des données  : les données sont extraites du logiciel interministérie
 
 Mode de calcul  : Il met en perspective les gains « achats » au regard du périmètre de dépenses prévues pour l’ensemble des marchés ayant fait l’objet d’un calcul d’économies d’achat.
 
-### INDICATEUR
+### INDICATEUR 3.3 – Efficience de la fonction informatique
 
 <!-- tableau id=p197-t251 pages=197 -->
-3.3 – Efficience de la fonction informatique (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |

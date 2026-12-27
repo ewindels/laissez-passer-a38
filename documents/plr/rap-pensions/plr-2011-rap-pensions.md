@@ -964,9 +964,9 @@ ACTION n° 03 : Allocations temporaires d’invalidité
 
 ### INDICATEUR 1.1 : Coût unitaire d’une primo-liquidation
 
+<!-- tableau id=p033-t265 pages=33 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p033-t265 pages=33 -->
 indicateur de la mission
 
 |  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision mi 2011 | 2011 Réalisation | 2011 Cible PAP 2011 |
@@ -997,9 +997,9 @@ Les coûts complets de gestion propres au Service des retraites de l’État son
 
 ### INDICATEUR 2.1 : Âge moyen à la date de radiation des cadres
 
+<!-- tableau id=p034-t224 pages=34 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p034-t224 pages=34 -->
 indicateur de la mission
 
 |  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision mi 2011 | 2011 Réalisation | 2011 Cible PAP 2011 |
@@ -1016,9 +1016,9 @@ Source des données : DGFiP, Service des retraites de l’État, base de flux an
 
 ### INDICATEUR 2.2 : Durée moyenne de cotisation
 
+<!-- tableau id=p034-t422 pages=34 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p034-t422 pages=34 -->
 indicateur de la mission
 
 |  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision mi 2011 | 2011 Réalisation | 2011 Cible PAP 2011 |

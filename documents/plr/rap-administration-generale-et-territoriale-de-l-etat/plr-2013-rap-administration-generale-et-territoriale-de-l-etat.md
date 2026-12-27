@@ -473,9 +473,9 @@ Explication des valeurs cibles : la valeur cible 2013 fixée à 98% prend en com
 
 ### INDICATEUR 1.3 : Niveau de préparation aux crises
 
+<!-- tableau id=p019-t157 pages=19 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p019-t157 pages=19 -->
 indicateur de la mission
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée PAP 2014 | 2013 Réalisation | 2015 Cible PAP 2013 |
@@ -517,9 +517,9 @@ Explication des valeurs cibles : la valeur cible fixée à un taux de 0,45‰ do
 
 ### INDICATEUR 2.2 : Délais moyens de délivrance des titres
 
+<!-- tableau id=p020-t681 pages=20 -->
 (du point de vue de l’usager)
 
-<!-- tableau id=p020-t681 pages=20 -->
 indicateur de la mission
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée PAP 2014 | 2013 Réalisation | 2015 Cible PAP 2013 |
@@ -3158,9 +3158,9 @@ Dans le cadre de la politique d’optimisation de la fonction achat et de maîtr
 
 ### INDICATEUR 1.1 : Délai moyen de publication des textes d’application des lois
 
+<!-- tableau id=p097-t265 pages=97 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p097-t265 pages=97 -->
 indicateur transversal
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée PAP 2014 | 2013 Réalisation | 2015 Cible PAP 2013 |
@@ -3207,9 +3207,9 @@ Sources des données : MI/ services gestionnaires de RH du ministère/ exploitat
 
 ### INDICATEUR 2.2 : Efficience informatique et bureautique
 
+<!-- tableau id=p098-t352 pages=98 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p098-t352 pages=98 -->
 indicateur transversal
 
 | Nombre d’heures d’indisponibilité du réseau général de transport › Nombre d’heures d’indisponibilité des applications | Unité heure | 2011 Réalisation › 12h51 › 30h46 | 2012 Réalisation › 9h08 › 38h56 | 2013 Prévision PAP 2013 › 12h30 › 26h | 2013 Prévision actualisée PAP 2014 › 13h › 35h | 2013 Réalisation › 8h56 › 25h34 | 2015 Cible PAP 2013 › 11h › 24h |
@@ -3229,9 +3229,9 @@ Source des données : MI / DSIC / BACGOM Mode de calcul : Une extraction automat
 
 ### INDICATEUR 2.3 : Efficience immobilière
 
+<!-- tableau id=p099-t157 pages=99 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p099-t157 pages=99 -->
 indicateur transversal
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée PAP 2014 | 2013 Réalisation | 2015 Cible PAP 2013 |
@@ -3262,9 +3262,9 @@ Source des données : MI / DEPAFI / SDAI Mode de calcul : ratio (en %): somme de
 
 ### INDICATEUR 2.4 : Efficience de la fonction achat
 
+<!-- tableau id=p100-t622 pages=100 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p100-t622 pages=100 -->
 indicateur transversal
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée PAP 2014 | 2013 Réalisation | 2015 Cible PAP 2013 |

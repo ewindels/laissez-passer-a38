@@ -794,10 +794,10 @@ L’animation nationale et territoriale de l’objectif a été intensifiée fin
 <!-- p. 31 -->
 <!-- entete-page: PLF 2022 Hébergement parcours vers le logement et insertion des personnes OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 177 vulnérables 31 -->
 
-### INDICATEUR mission
+### INDICATEUR mission 1.2 – Taux de réponse positive du SIAO (service intégré d'accueil et d'orientation) aux demandeurs d'hébergement
 
 <!-- tableau id=p031-t175 pages=31 -->
-1.2 – Taux de réponse positive du SIAO (service intégré d'accueil et d'orientation) aux demandeurs d'hébergement (du point de vue de l'usager)
+(du point de vue de l'usager)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -834,10 +834,10 @@ Le volume du parc d’hébergement étant globalement stable en 2022 par rapport
 
 ### 2 – Améliorer l'efficience de l'offre de services pour les personnes les plus vulnérables
 
-### INDICATEUR
+### INDICATEUR 2.1 – Suivi de la contractualisation pluriannuelle entre les opérateurs locaux et l'État
 
 <!-- tableau id=p031-t682 pages=31 -->
-2.1 – Suivi de la contractualisation pluriannuelle entre les opérateurs locaux et l'État (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1501,10 +1501,10 @@ L’État apporte également son soutien au fonctionnement des associations qui,
 
 Les aides personnelles au logement visent à diminuer les dépenses de logement (loyers, charges locatives ou mensualités d’emprunt) des ménages aux revenus modestes afin de permettre à ces ménages d’accéder à un logement et s’y maintenir. Le calcul du « taux d’effort net médian » permet ainsi, selon la composition familiale, de mesurer la charge réellement supportée par les bénéficiaires après versement des aides. Les barèmes des aides personnelles au logement sont conçus pour garantir la distribution la plus équitable, en tenant compte des revenus et de la situation particulière de chaque catégorie de bénéficiaires.
 
-### INDICATEUR mission
+### INDICATEUR mission 1.1 – Taux d'effort net médian des ménages en locatif ordinaire ou en accession selon la configuration familiale et le type de parc
 
 <!-- tableau id=p055-t388 pages=55 -->
-1.1 – Taux d'effort net médian des ménages en locatif ordinaire ou en accession selon la configuration familiale et le type de parc (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2219,10 +2219,10 @@ Par ailleurs, tout particulièrement dans les zones tendues, il convient égalem
 
 Enfin, les résultats positifs obtenus par l’accroissement de l’offre de logements accessibles aux ménages disposant de ressources modestes se mesurent également à travers les effets de la mise en œuvre par l’État du droit au logement opposable (DALO).
 
-### INDICATEUR mission
+### INDICATEUR mission 1.1 – Fluidité du parc de logements sociaux
 
 <!-- tableau id=p077-t584 pages=77 -->
-1.1 – Fluidité du parc de logements sociaux (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 | 1.1.1 - Pression de la demande sur le logement social | Unité | 2019 Réalisation › Sans objet | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2274,10 +2274,10 @@ Ces indicateurs sont fortement dépendants du comportement des ménages les plus
 
 Le recentrage des dernières années des aides directes sur les zones les plus tendues, et le maintien d’un haut niveau de production de logements sociaux ont pour objectif de permettre, dans les prochaines années, de réduire progressivement la différence de fluidité (pression et mobilité) entre les zones tendues et les zones détendues. Les mesures d’encouragement à la mobilité dans le parc social prises dans la loi Elan pourraient également contribuer à améliorer l’indicateur 1.1.2.
 
-### INDICATEUR
+### INDICATEUR 1.2 – Pourcentage de logements locatifs sociaux agréés (PLAI, PLUS et PLS) en zone tendue (A et B1)
 
 <!-- tableau id=p078-t562 pages=78 -->
-1.2 – Pourcentage de logements locatifs sociaux agréés (PLAI, PLUS et PLS) en zone tendue (A et B1) (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2311,10 +2311,10 @@ Cependant, compte tenu de la nécessité de poursuivre l’effort de production 
 
 Cette orientation, mise en évidence par l’indicateur qui rend compte de l’évolution de la part de logements sociaux en zone tendue, se traduit dans la programmation des aides à la pierre avec la notification des objectifs de logements locatifs sociaux à financer. Ces objectifs, désormais approuvés par le conseil d’administration du FNAP, sont fixés dans chaque région au regard des consultations locales avec les partenaires (élus, bailleurs sociaux et associations) en tenant en compte des obligations de mixité sociale en application de l’article 55 de la loi SRU.
 
-### INDICATEUR
+### INDICATEUR 1.3 – Nombre de personnes reconnues DALO logées ou n'étant plus à reloger pour 100 décisions favorables prises par les commissions DALO sur la même année civile
 
 <!-- tableau id=p079-t407 pages=79 -->
-1.3 – Nombre de personnes reconnues DALO logées ou n'étant plus à reloger pour 100 décisions favorables prises par les commissions DALO sur la même année civile (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2350,11 +2350,11 @@ La poursuite de la mobilisation des contingents réservés de l’État et des a
 <!-- p. 80 -->
 <!-- entete-page: 80 Urbanisme territoires et amélioration de l'habitat Programme n° 135 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2022 -->
 
-### INDICATEUR
-
-1.4 – Part des attributions de logements sociaux hors QPV dédiées aux demandeurs de logements sociaux du premier quartile de ressources ou à des personnes relogées dans le cadre d'une opération de renouvellement urbain (du point de vue du citoyen)
+### INDICATEUR 1.4 – Part des attributions de logements sociaux hors QPV dédiées aux demandeurs de logements sociaux du premier quartile de ressources ou à des personnes relogées dans le cadre d'une opération de renouvellement urbain
 
 <!-- tableau id=p080-t211 pages=80 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Part des attributions de logements sociaux hors QPV dédiées aux demandeurs de logements sociaux du premier quartile de ressources ou à des personnes relogées dans le cadre d’une opération de renouvellement urbain | % | 15,9 | Non déterminé | 20 | 17 | 20 | 25 |
@@ -2432,11 +2432,11 @@ Face à ce constat, le Gouvernement propose, au travers du projet de loi 3DS (di
 
 - renforcer la fermeté vis à vis des territoires insuffisamment mobilisés.
 
-### INDICATEUR
-
-2.1 – Atteinte des objectifs annuels de financement de logements locatifs sociaux (LLS) dans les communes soumises à l'article 55 de la loi du 13 décembre 2000 relative à la solidarité et au renouvellement urbains (SRU) (du point de vue du citoyen)
+### INDICATEUR 2.1 – Atteinte des objectifs annuels de financement de logements locatifs sociaux (LLS) dans les communes soumises à l'article 55 de la loi du 13 décembre 2000 relative à la solidarité et au renouvellement urbains (SRU)
 
 <!-- tableau id=p082-t255 pages=82 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux de logements locatifs sociaux dans les communes soumises au taux de 20 % | % | 14,2 | 14,2 | 16.13 | 15,27 | 16,46 | 17.1 |
@@ -2485,10 +2485,10 @@ Le montant de l’aide est majoritairement forfaitaire et continue de s’adapte
 <!-- p. 84 -->
 <!-- entete-page: 84 Urbanisme territoires et amélioration de l'habitat Programme n° 135 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2022 -->
 
-### INDICATEUR
+### INDICATEUR 3.1 – Performance des dispositifs de l'ANAH traitant des principaux enjeux de l'habitat privé
 
 <!-- tableau id=p084-t177 pages=84 -->
-3.1 – Performance des dispositifs de l'ANAH traitant des principaux enjeux de l'habitat privé (du point de vue de l'usager)
+(du point de vue de l'usager)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2587,10 +2587,10 @@ Dans le parc social, bénéficiant des financements programmés dans le cadre du
 
 Le Plan de Relance a par ailleurs mobilisé des moyens très conséquents pour la réhabilitation lourde et la rénovation énergétique des logements du parc social, y compris à destination de l’Outre-mer, via un dispositif spécifique.
 
-### INDICATEUR
+### INDICATEUR 4.1 – Consommation énergétique globale des logements
 
 <!-- tableau id=p086-t655 pages=86 -->
-4.1 – Consommation énergétique globale des logements (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2647,10 +2647,10 @@ Cette maîtrise du développement urbain repose également sur la planification 
 
 De même, la constitution (ou la reconstitution) de pôles de développement urbain sur des sites stratégiques est un enjeu économique et social pour le rayonnement national et européen ou pour la constitution des grandes métropoles. Grâce à la mobilisation d’établissements publics d’aménagement, l’intervention de l’État, dans un cadre partenarial établi avec les collectivités territoriales concernées, constitue un levier important sur les investissements immobiliers privés. En particulier, cet effet de levier doit se traduire par la création d’emplois et la production significative de logements, facteurs clefs de développement des territoires concernés. Les critères d’évaluation de la performance de la dépense publique sont déclinés, en termes d’objectifs, sur chacun des sites, en les modulant selon les enjeux qui s’y attachent.
 
-### INDICATEUR
+### INDICATEUR 5.1 – Taux de couverture de la planification urbaine intercommunale
 
 <!-- tableau id=p088-t389 pages=88 -->
-5.1 – Taux de couverture de la planification urbaine intercommunale (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2713,10 +2713,10 @@ Enfin, la baisse du taux en 2019 est uniquement due au nouveau mode de comptabil
 
 L'intégration des objectifs de réduction de la consommation d'espaces naturels, agricoles et forestiers et de lutte contre l'artificialisation des sols prévus par la loi climat et résilience pourra également entraîner une série d'élaboration et de révision de PLUI pour les prochaines années (après que les documents régionaux et les SCoT aient intégré eux-mêmes ces objectifs).
 
-### INDICATEUR
+### INDICATEUR 5.2 – Intervention des Etablissements Publics Fonciers (EPF) d’État et locaux en recyclage de friches.
 
 <!-- tableau id=p089-t626 pages=89 -->
-5.2 – Intervention des Etablissements Publics Fonciers (EPF) d’État et locaux en recyclage de friches. (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2752,10 +2752,10 @@ Aussi, il est proposé une prévision de 12 %, de deux points supérieurs aux a
 
 La cible est fixée à 13 %, sur la base d’une augmentation de 1 % par an, et pourrait être réévaluée lorsque l’indicateur aura fait l'objet de premières années de retour d'expérience.
 
-### INDICATEUR
+### INDICATEUR 5.3 – Développement des pôles urbains d'intérêt national
 
 <!-- tableau id=p090-t442 pages=90 -->
-5.3 – Développement des pôles urbains d'intérêt national (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4442,10 +4442,10 @@ La prorogation des différents encadrements européens en matière d’aides d�
 
 ### 2 – Renforcer la cohésion sociale et territoriale
 
-### INDICATEUR
+### INDICATEUR 2.1 – Réduction du temps d'accès des usagers à une maison "France Services" et amélioration du service rendu
 
 <!-- tableau id=p143-t478 pages=143 -->
-2.1 – Réduction du temps d'accès des usagers à une maison "France Services" et amélioration du service rendu (du point de vue de l'usager)
+(du point de vue de l'usager)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4482,10 +4482,10 @@ De plus, la qualité de service est un critère central dans la promesse qu’in
 
 Ainsi, le deuxième sous-indicateur relatif à l’offre de services permet de mesurer le taux de démarches que les agents France Services sont en capacité de réaliser intégralement sans que l’usager n’ait à revenir dans un espace France Services ou à prendre un rendez-vous avec un opérateur.
 
-### INDICATEUR
+### INDICATEUR 2.2 – Impact des crédits FNADT dans les dispositifs contractuels entre l’État et les collectivités locales
 
 <!-- tableau id=p144-t455 pages=144 -->
-2.2 – Impact des crédits FNADT dans les dispositifs contractuels entre l’État et les collectivités locales (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4526,10 +4526,10 @@ Pour tenir compte des disparités régionales et des aléas exogènes, la cible 
 
 ### 3 – Renforcer les capacités stratégiques et techniques des collectivités territoriales et des acteurs dans les territoires
 
-### INDICATEUR
+### INDICATEUR 3.1 – Soutenir efficacement les collectivités en demande d’ingénierie pour accélérer leurs projets spécifiques
 
 <!-- tableau id=p145-t492 pages=145 -->
-3.1 – Soutenir efficacement les collectivités en demande d’ingénierie pour accélérer leurs projets spécifiques (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5559,10 +5559,10 @@ La cible retenue pour 2023 consiste en une réduction de l'écart de la densité
 
 ### 2 – Améliorer l'encadrement éducatif et les chances de réussite scolaire des élèves les plus en difficulté
 
-### INDICATEUR
+### INDICATEUR 2.1 – Évolution des chances de réussite scolaire des élèves scolarisés dans un quartier prioritaire de la politique de la ville (QPV)
 
 <!-- tableau id=p178-t350 pages=178 -->
-2.1 – Évolution des chances de réussite scolaire des élèves scolarisés dans un quartier prioritaire de la politique de la ville (QPV) (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5604,10 +5604,10 @@ Un des objectifs de la loi Refondation pour l’école est de réduire à moins 
 
 ### 3 – Lutter contre les concentrations de pauvreté et favoriser l'accès et le retour à l'emploi des habitants des QPV
 
-### INDICATEUR mission
+### INDICATEUR mission 3.1 – Écart de revenu et d'emploi entre les QPV et celui des agglomérations environnantes
 
 <!-- tableau id=p179-t364 pages=179 -->
-3.1 – Écart de revenu et d'emploi entre les QPV et celui des agglomérations environnantes (du point de vue de l'usager)
+(du point de vue de l'usager)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5650,10 +5650,10 @@ En raison de la poursuite de la crise sanitaire, la cibles ajustée en 2021 est 
 
 ### 4 – Améliorer la qualité de l'habitat pour les habitants des quartiers concernés dans le cadre des programmes de rénovation urbaine
 
-### INDICATEUR
+### INDICATEUR 4.1 – Suivi de la reconstitution de l'offre de logements locatifs sociaux NPNRU
 
 <!-- tableau id=p180-t464 pages=180 -->
-4.1 – Suivi de la reconstitution de l'offre de logements locatifs sociaux NPNRU (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5686,10 +5686,10 @@ Le décalage entre la réalisation 2020 et la cible 2021 s’explique notamment 
 
 Pour le taux de reconstitution du logement social, sur les agglomérations tendues, les projets et les opérations des agglomérations tendues s'engagent plus tardivement. Or, le risque d’avoir une part plus élevée de reconstitutions en QPV est plus important dans ces territoires, du fait de la rareté du foncier notamment et de certaines opportunités offertes par des opérations d’aménagement importantes, comme les gares du Grand Paris en Île-de-France. L’impact de ces projets sur le taux de reconstitution hors QPV (qui évoluera donc à la baisse) se fera donc sentir plus tardivement.
 
-### INDICATEUR
+### INDICATEUR 4.2 – Suivi de l’amélioration de la qualité des logements locatifs sociaux dans le cadre du NPNRU
 
 <!-- tableau id=p181-t376 pages=181 -->
-4.2 – Suivi de l’amélioration de la qualité des logements locatifs sociaux dans le cadre du NPNRU (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6612,10 +6612,10 @@ Celui-ci s’attache spécifiquement à rendre compte de la mise en œuvre du «
 
 L’indicateur mesure l’évolution de la concentration moyenne en nitrates des cours d’eau du plan algues vertes (en mg/L) pour tendre vers l’objectif de 33,1 mg/L issu des trajectoires différenciées, fixées par les projets de territoire adoptés pour chacune des baies « algues vertes ».
 
-### INDICATEUR
+### INDICATEUR 1.1 – Concentration moyenne en nitrates des cours d'eau des baies du plan algues vertes
 
 <!-- tableau id=p210-t430 pages=210 -->
-1.1 – Concentration moyenne en nitrates des cours d'eau des baies du plan algues vertes (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6653,10 +6653,10 @@ La remise à niveau des équipements structurants de la Corse a été illustrée
 
 Un projet ambitieux de raccordement à la fibre optique permettra à l’ensemble des habitants de l’île de bénéficier des opportunités et des services apportés par l’accès au très haut débit. La remise à niveau des équipements structurants est dorénavant appréciée au regard du nombre de prises raccordées à la fibre optique dans le cadre du volet FttH (Fiber to the Home) de la délégation de service public relative à l’établissement et l’exploitation d’un réseau de communications électroniques à très haut débit.
 
-### INDICATEUR
+### INDICATEUR 2.1 – Qualité des équipements structurants de la Corse
 
 <!-- tableau id=p211-t502 pages=211 -->
-2.1 – Qualité des équipements structurants de la Corse (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6684,10 +6684,10 @@ Les travaux ont été ralentis par la crise sanitaire entraînant l’arrêt des
 
 L’objectif principal de l’action 08 du PITE consiste à réduire l’exposition des populations de Martinique et de Guadeloupe à la chlordécone. L’atteinte de cet objectif est appréciée par la mesure des taux de non-conformité des analyses réalisées dans le cadre des plans de surveillance des denrées d’origine végétale, animale, et issues de la production halieutique, consommées ou mises sur le marché. Bien que l’ensemble des actions du plan chlordécone concourent à réduire l’exposition des populations, les leviers mobilisés concernent plus directement les mesures de soutien, de structuration et d’encadrement des filières de production locale pour parer à la contamination des denrées produites et mises sur le marché.
 
-### INDICATEUR
+### INDICATEUR 3.1 – Exposition des populations de Martinique et de Guadeloupe à la chlordécone via les denrées alimentaires consommées ou mises sur le marché
 
 <!-- tableau id=p212-t326 pages=212 -->
-3.1 – Exposition des populations de Martinique et de Guadeloupe à la chlordécone via les denrées alimentaires consommées ou mises sur le marché (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6741,10 +6741,10 @@ Celui-ci s’attache à rendre compte de la mise en œuvre du contrat de converg
 
 L’indicateur mesure le nombre de personnes bénéficiant de l’amélioration du niveau d’équipement, d’une part, au sein des établissements scolaires du second degré bénéficiant d’une réhabilitation ou d’une extension de leurs équipements et, d’autre part, au regard de la fréquentation des équipements culturels tels que les micro-folies (dispositif de musée numérique).
 
-### INDICATEUR
+### INDICATEUR 4.1 – Nombre de personnes bénéficiant de l'amélioration du niveau d'équipement
 
 <!-- tableau id=p213-t606 pages=213 -->
-4.1 – Nombre de personnes bénéficiant de l'amélioration du niveau d'équipement (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |

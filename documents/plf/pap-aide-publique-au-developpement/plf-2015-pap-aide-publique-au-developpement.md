@@ -1259,9 +1259,9 @@ La France défend l’idée que parvenir à une réduction durable de la pauvret
 
 ### INDICATEUR 3.1 : Concentration des subventions
 
+<!-- tableau id=p055-t558 pages=55 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p055-t558 pages=55 -->
 indicateur de la mission
 
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée | 2015 Prévision | 2017 Cible |

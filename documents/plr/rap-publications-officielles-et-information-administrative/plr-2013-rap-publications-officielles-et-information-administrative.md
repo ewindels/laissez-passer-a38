@@ -1640,9 +1640,9 @@ En 2014, la DILA concentrera ses efforts sur la poursuite de la modernisation de
 
 ### INDICATEUR 1.1 : Ratio d’efficience bureautique
 
+<!-- tableau id=p052-t265 pages=52 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p052-t265 pages=52 -->
 indicateur transversal
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée PAP 2014 | 2013 Réalisation | 2015 Cible PAP 2013 |
@@ -1660,9 +1660,9 @@ Commentaires : L’acquisition de nouveaux postes informatiques s’inscrit depu
 
 ### INDICATEUR 1.2 : Ratio d’efficience de la gestion des ressources humaines
 
+<!-- tableau id=p052-t464 pages=52 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p052-t464 pages=52 -->
 indicateur transversal
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée PAP 2014 | 2013 Réalisation | 2015 Cible PAP 2013 |
@@ -1680,9 +1680,9 @@ Commentaires : Il est tenu compte du nombre de fiches de paie établies chaque m
 
 ### INDICATEUR 1.3 : Part des bénéficiaires de l’obligation d’emploi prévue par la loi n°87-5217 du 10 juillet 1987
 
+<!-- tableau id=p052-t657 pages=52 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p052-t657 pages=52 -->
 indicateur transversal
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée PAP 2014 | 2013 Réalisation | 2015 Cible PAP 2013 |
@@ -1707,9 +1707,9 @@ Le premier objectif de performance du programme 624 consiste à « optimiser les
 
 ### INDICATEUR 2.1 : Efficience de la gestion immobilière
 
+<!-- tableau id=p053-t578 pages=53 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p053-t578 pages=53 -->
 indicateur transversal
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée PAP 2014 | 2013 Réalisation | 2015 Cible PAP 2013 |

@@ -754,10 +754,10 @@ Portées par la Direction des Affaires Stratégiques, de Sécurité et du Désar
 
 - Dans la continuité de la stratégie française pour les Balkans d’avril 2019, portée par le président de la République, l’année 2022 verra une réorientation des actions de la DCSD dans la zone : la finalisation d’un projet emblématique en matière de lutte contre les trafics illicites d’armes à feu de petit calibre (EVOFINDER) d’une part, et la création d’une école régionale de cybercriminalité d’autre part. Les deux projets s’inscrivent dans la perspective d’une intégration future de ces pays dans l’UE et d’un retour rapide en sécurité intérieure.
 
-### INDICATEUR
+### INDICATEUR 1.1 – Accroître la sécurité de la France au travers de celle de nos partenaires
 
 <!-- tableau id=p025-t480 pages=25 -->
-1.1 – Accroître la sécurité de la France au travers de celle de nos partenaires (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -808,10 +808,10 @@ La prévision pour 2022 est de 2,16 % et la cible 2023 de 2,50 %, la DCSD cherch
 <!-- p. 27 -->
 <!-- entete-page: PLF 2022 OBJECTIFS ET INDICATEURS DE PERFORMANCE Action de la France en Europe et dans le monde Programme n° 105 27 -->
 
-### INDICATEUR
+### INDICATEUR 1.2 – Veiller à la sécurité des Français à l'étranger
 
 <!-- tableau id=p027-t158 pages=27 -->
-1.2 – Veiller à la sécurité des Français à l'étranger (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -937,10 +937,10 @@ La solidarité européenne, dans les domaines suivants :
 
 Les principales échéances bilatérales en 2022 seront : la saison croisée France-Portugal qui devrait débuter en février 2022, les sommets France-Espagne et France-Italie (normalement annuels) et le sommet France-Royaume-Uni (si celui-ci n'a pas lieu en 2021). A la faveur de la PFUE, la DUE assurera le suivi et la mise en œuvre, d’une part, du Plan d’action conjoint avec l’Irlande signé par les ministres des Affaires étrangères des deux pays à l’occasion du déplacement du président de la République à Dublin le 26 août dernier, qui ouvre de nouvelles perspectives de développement de la coopération bilatérale, dans le prolongement du rapprochement qui a suivi la sortie britannique de l’UE ; de l’autre, de la Déclaration conjointe franco-néerlandaise adoptée lors de la visite du Premier ministre des Pays-Bas à Paris le 31 août 2021 qui acte le renforcement des relations bilatérales et pose un nouveau cadre pour le dialogue entre les deux pays.
 
-### INDICATEUR
+### INDICATEUR 2.1 – Optimiser l'effort français en faveur du maintien de la paix
 
 <!-- tableau id=p030-t431 pages=30 -->
-2.1 – Optimiser l'effort français en faveur du maintien de la paix (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -975,10 +975,10 @@ En volume total de nationaux au sein des effectifs du Secrétariat des Nations U
 
 La proportion de femmes sur les postes de direction (D1 et plus) au Secrétariat des Nations Unies représente fin 2020 36% des effectifs (14 sur 39). Au 30 avril 2021, la proportion de femmes atteignait 38% sur les postes de direction (16 sur 42). Il semble envisageable d’atteindre 40% d’ici la fin 2022.
 
-### INDICATEUR
+### INDICATEUR 2.2 – Dossiers préparés dans le cadre des échéances européennes et des échanges bilatéraux
 
 <!-- tableau id=p031-t320 pages=31 -->
-2.2 – Dossiers préparés dans le cadre des échéances européennes et des échanges bilatéraux (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1018,10 +1018,10 @@ Dans le cadre des différentes enceintes de travail (7 commissions intergouverne
 
 Son activité concrète inclut des analyses juridiques (par exemple, droit du travail applicable dans le secteur suisse de l’aéroport de Bâle-Mulhouse, ratification d’accords sur les bureaux nationaux à contrôles juxtaposés), la rédaction de textes prescriptifs (rédaction d’un chapitre frontalier pour le futur traité de coopération franco-italien et d’une stratégie frontalière franco-espagnole, en collaboration interministérielle), le portage interministériel de certains enjeux (notamment l’inscription de liaisons ferroviaires transfrontalières sur la carte des réseaux trans-européens, le désamorçage de tensions franco-genevoises sur deux projets d’investissements à la frontière) et une coopération étroite avec les parlementaires sur tous sujets transfrontaliers (notamment, pour l’assouplissement des contrôles aux frontières et des projets d’infrastructures).
 
-### INDICATEUR
+### INDICATEUR 2.3 – Promouvoir les objectifs environnementaux à l'international
 
 <!-- tableau id=p032-t332 pages=32 -->
-2.3 – Promouvoir les objectifs environnementaux à l'international (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3186,10 +3186,10 @@ Afin de créer les conditions de l’adaptation et de la relance du réseau, le 
 <!-- p. 91 -->
 <!-- entete-page: PLF 2022 OBJECTIFS ET INDICATEURS DE PERFORMANCE Diplomatie culturelle et d'influence Programme n° 185 91 -->
 
-### INDICATEUR
+### INDICATEUR 1.1 – Présence de la culture et des idées françaises à l'étranger
 
 <!-- tableau id=p091-t177 pages=91 -->
-1.1 – Présence de la culture et des idées françaises à l'étranger (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3250,10 +3250,10 @@ La croissance du nombre d’abonnés aux réseaux sociaux gérés par nos postes
 <!-- p. 93 -->
 <!-- entete-page: PLF 2022 OBJECTIFS ET INDICATEURS DE PERFORMANCE Diplomatie culturelle et d'influence Programme n° 185 93 -->
 
-### INDICATEUR
+### INDICATEUR 1.2 – Diffusion de la langue française
 
 <!-- tableau id=p093-t158 pages=93 -->
-1.2 – Diffusion de la langue française (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3349,10 +3349,10 @@ France Éducation international, qui conçoit et gère administrativement les ce
 <!-- p. 96 -->
 <!-- entete-page: 96 Diplomatie culturelle et d'influence Programme n° 185 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2022 -->
 
-### INDICATEUR
+### INDICATEUR 1.3 – Enseignement français et coopération éducative
 
 <!-- tableau id=p096-t163 pages=96 -->
-1.3 – Enseignement français et coopération éducative (du point de vue de l'usager)
+(du point de vue de l'usager)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3485,10 +3485,10 @@ Le sommet Choose France, organisé tous les ans au Château de Versailles, s'est
 
 Pour 2022, l'objectif est de consolider cette dynamique en s'appuyant notamment sur les nouvelles opportunités de transformation de l'Économie française, soutenues par le plan France Relance, vers un modèle économique plus compétitif et plus durable.
 
-### INDICATEUR
+### INDICATEUR 2.1 – Attractivité de l'enseignement supérieur et de la recherche
 
 <!-- tableau id=p100-t393 pages=100 -->
-2.1 – Attractivité de l'enseignement supérieur et de la recherche (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3649,10 +3649,10 @@ Cet indicateur sera utilisé dans les actions de pilotage de la politique de pro
 
 Cette année encore, une quasi parité est maintenue dans les bourses du gouvernement français. Alors que le pilotage du dispositif des bourses incite les postes à prendre en compte le marqueur genre, celui-ci est intégré dans l’ensemble des processus de sélection des programmes centraux. Les actions qui, dans le cadre du COM, seront menées en faveur de la mobilité des étudiantes appuieront ce pilotage spécifique sur les bourses en favorisant la constitution d’un vivier féminin de candidates plus important, y compris en Afrique et dans les filières scientifiques où elles sont structurellement moins nombreuses. Sur la base de ces actions, l’objectif poursuivi est celui de la parité complète (50 %).
 
-### INDICATEUR mission
+### INDICATEUR mission 2.2 – Attractivité touristique de la France
 
 <!-- tableau id=p104-t719 pages=104 -->
-2.2 – Attractivité touristique de la France (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3704,10 +3704,10 @@ Comme pour le nombre de touristes internationaux accueillis en France, le niveau
 
 Il est à noter qu'Atout France travaille à la consolidation des données communiquées par les différents acteurs du tourisme au sein d’un observatoire destiné à permettre une meilleure analyse du secteur (remarque également valable concernant le sous-indicateur 1). Le développement de cette plateforme « France Tourisme Observation », qui permettra de remédier aux difficultés de chiffrage propres au secteur touristique, est par ailleurs inscrit dans les objectifs du contrat d’objectifs et de performance de l’opérateur Atout France. Cette plateforme sera opérationnelle d’ici fin 2021.
 
-### INDICATEUR
+### INDICATEUR 2.3 – Attractivité de la France en termes d'investissements
 
 <!-- tableau id=p106-t339 pages=106 -->
-2.3 – Attractivité de la France en termes d'investissements (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3741,10 +3741,10 @@ Pour répondre à l’exercice, une cible de 25 est fixée pour les années 2021
 
 Le MEAE en lien avec le ministère de l'Économie, des finances et de la relance est compétent pour définir et mettre en œuvre la politique du développement international de la France en faveur du commerce extérieur, de l'attractivité et du tourisme. Après la consolidation de la réforme du dispositif de soutien à l'export, initiée en 2018, qui permet de rendre plus lisible et plus efficace le dispositif d'accompagnement des PME-ETI à l'export, la priorité est à présent la mise en œuvre du plan de relance de l'export, en réponse à la crise de la covid-19, dans le cadre du plan de relance économique de la France.
 
-### INDICATEUR
+### INDICATEUR 3.1 – Accompagnement des acteurs économiques
 
 <!-- tableau id=p107-t302 pages=107 -->
-3.1 – Accompagnement des acteurs économiques (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3812,10 +3812,10 @@ Il est donc indispensable d’accompagner la modernisation de ce réseau, qui a 
 <!-- p. 109 -->
 <!-- entete-page: PLF 2022 OBJECTIFS ET INDICATEURS DE PERFORMANCE Diplomatie culturelle et d'influence Programme n° 185 109 -->
 
-### INDICATEUR
+### INDICATEUR 4.1 – Autofinancement et partenariats
 
 <!-- tableau id=p109-t177 pages=109 -->
-4.1 – Autofinancement et partenariats (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5679,10 +5679,10 @@ Alors que les campagnes de vaccinations annoncées fin 2020 permettaient d’esp
 
 Ce contexte impacte les objectifs de performance de la direction des Français à l'étranger et de l'administration consulaire, responsable du programme 151, qui par le biais du réseau consulaire et des services centraux, assure une mission de service public. Ainsi les cibles de l'objectif 1 "Renforcer la qualité et l'efficience du service consulaire" inscrits au PAP 2021 ne sont en majorité pas atteintes. En effet, les retours sur l’activité des postes au premier semestre 2021 confirment que les demandes des usagers restent inférieures aux années précédentes. La demande de visas, pour sa part, reste très réduite. Seule la stabilisation de la situation sanitaire pourra permettre de revenir, progressivement, aux réalisations des années pré-covid.
 
-### INDICATEUR
+### INDICATEUR 1.1 – Nombre de documents délivrés par ETPT
 
 <!-- tableau id=p166-t588 pages=166 -->
-1.1 – Nombre de documents délivrés par ETPT (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5736,10 +5736,10 @@ En 2020, l'activité visa a connu une baisse sans précédent, conséquence de l
 <!-- p. 168 -->
 <!-- entete-page: 168 Français à l'étranger et affaires consulaires Programme n° 151 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2022 -->
 
-### INDICATEUR mission
+### INDICATEUR mission 1.2 – Délais de traitement des documents administratifs et des demandes de titres
 
 <!-- tableau id=p168-t163 pages=168 -->
-1.2 – Délais de traitement des documents administratifs et des demandes de titres (du point de vue de l'usager)
+(du point de vue de l'usager)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5802,10 +5802,10 @@ Comme en 2020, le délai moyen de délivrance des demandes de visas de court sé
 
 La crise sanitaire de la covid-19 a révélé le rôle primordial du numérique en termes de simplification des procédures et a engendré une augmentation des démarches dématérialisées en 2020. Cette progression est en légère baisse en 2021 mais devrait repartir à la hausse en 2022.
 
-### INDICATEUR
+### INDICATEUR 2.1 – Dématérialisation des services consulaires
 
 <!-- tableau id=p169-t442 pages=169 -->
-2.1 – Dématérialisation des services consulaires (du point de vue de l'usager)
+(du point de vue de l'usager)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |

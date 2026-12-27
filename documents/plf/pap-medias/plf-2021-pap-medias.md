@@ -424,10 +424,10 @@ Le premier indicateur rend compte de l’accomplissement par l’Agence de ses m
 
 Le deuxième indicateur est un indicateur de gestion mesurant la croissance des charges d’exploitation du groupe AFP, afin de s’assurer de leur correcte maîtrise.
 
-### INDICATEUR
+### INDICATEUR 1.1 – Développement de produits et de marchés à fort potentiel de croissance
 
 <!-- tableau id=p019-t408 pages=19 -->
-1.1 – Développement de produits et de marchés à fort potentiel de croissance (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -464,10 +464,10 @@ L’Asie, premier continent touché, subit également, pour des raisons politiqu
 
 La crise sanitaire a également fortement perturbé l’activité d’AFP Services qui devrait voir son chiffre d’affaires diminuer de 15,9 % sous l’effet de l’annulation ou du report des événements sportifs, entreprises, et institutionnels. Ces difficultés sur le plan commercial doivent tout de même être nuancées sur le plan financier puisque les charges d’AFP Services sont également en diminution de 20,2 %.
 
-### INDICATEUR
+### INDICATEUR 1.2 – Croissance des charges
 
 <!-- tableau id=p020-t385 pages=20 -->
-1.2 – Croissance des charges (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -495,10 +495,10 @@ Le budget comportait également 2 M€ de charges liées aux événements spéc
 
 Cet objectif est décliné à travers un indicateur qui vise à mesurer l’impact des aides sur les titres de presse d’information politique et générale à travers l’évolution de leur diffusion et à comparer cette évolution avec le développement de la consultation des sites d’actualité et d’information généraliste.
 
-### INDICATEUR mission
+### INDICATEUR mission 2.1 – Diffusion de la presse
 
 <!-- tableau id=p021-t261 pages=21 -->
-2.1 – Diffusion de la presse (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -535,10 +535,10 @@ L’indicateur 3.1 mesure l’effet de levier des aides à la mutation et à la 
 
 L’indicateur 3.2 mesure la part des aides attribuées chaque année aux titres d’information politique et générale, rapportée à l’ensemble des aides directes.
 
-### INDICATEUR
+### INDICATEUR 3.1 – Effet de levier des aides directes d'investissement à la presse
 
 <!-- tableau id=p022-t377 pages=22 -->
-3.1 – Effet de levier des aides directes d'investissement à la presse (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -553,10 +553,10 @@ L’effet de levier des aides à l’investissement attribuées dans le cadre du
 
 L’année 2019 a marqué, à droit constant, une hausse significative de l’effet de levier après la baisse continue et accélérée observée depuis 2014. Cette augmentation, anticipée en partie, peut s’expliquer par l’afflux de dossiers émanant de nouveaux éditeurs qui, connaissant moins bien les mécanismes d’attribution du fonds, circonscrivent moins précisément leurs demandes en y incluant des dépenses qui ne pourront in fine bénéficier d’un soutien. Une augmentation plus importante de l’effet de levier n’est cependant pas prévue en 2020 et 2021 du fait des taux d’aide qui pourraient être augmentés sur certains types de projets jusqu’en 2021, dans le cadre de la réforme en cours des règles du fonds, et des aides exceptionnelles accordées au secteur pour faire face à la crise. En effet, l’augmentation des taux d’aide induit mécaniquement une diminution de l’effet de levier. De plus, compte tenu de la situation financière de la plupart des entreprises de presse, les marges pour développer des projets d’investissement ambitieux sont réduites.
 
-### INDICATEUR
+### INDICATEUR 3.2 – Part de l'aide publique globale accordée à la presse d'information politique et générale
 
 <!-- tableau id=p022-t730 pages=22 -->
-3.2 – Part de l'aide publique globale accordée à la presse d'information politique et générale (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -611,10 +611,10 @@ Cet indicateur traduit la volonté d’inciter les radios bénéficiaires de l�
 
 Depuis plusieurs années, la part moyenne des ressources propres des radios associatives tend à se stabiliser autour de 60 %. Les documents budgétaires fournis par les radios traduisent en effet leurs difficultés à diversifier davantage leurs sources de financement et reflètent en outre une tendance à la diminution de certaines ressources, notamment les subventions publiques autres que celles provenant du FSER.
 
-### INDICATEUR
+### INDICATEUR 4.1 – Part des subventions sélectives au sein du Fonds de soutien à l'expression radiophonique
 
 <!-- tableau id=p024-t525 pages=24 -->
-4.1 – Part des subventions sélectives au sein du Fonds de soutien à l'expression radiophonique (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1482,10 +1482,10 @@ Cet objectif peut se mesurer à travers deux indicateurs :
 
 - le second évalue les conditions de l’accès en ligne au patrimoine culturel la bibliothèque numérique Gallica de la BnF.
 
-### INDICATEUR mission
+### INDICATEUR mission 1.1 – Fréquentation des bibliothèques
 
 <!-- tableau id=p051-t488 pages=51 -->
-1.1 – Fréquentation des bibliothèques (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1523,10 +1523,10 @@ La multiplication des formes de loisir culturel et les nombreuses possibilités 
 
 Afin de renforcer cette dynamique, le Plan Bibliothèques porté par le ministère de la Culture favorise l’extension des horaires d’ouverture et soutient l’effort entamé en 2018 par l’État pour aider les collectivités territoriales à «  ouvrir plus » leurs bibliothèques en « offrant plus » de services. Il est donc fait l’hypothèse que 2021 marquera une reprise de la progression de la fréquentation physique des bibliothèques (12,5 millions de personnes). La crise sanitaire a entraîné la fermeture des bibliothèques territoriales pendant près de deux mois et la reprise d’activité qui s’en est suivie a été très progressive, permise notamment par la mise en place de services de commande et de retrait de documents. Dans ce contexte, il est fait l’hypothèse d’une fréquentation des bibliothèques territoriales abaissée à 10,5  millions d’usagers en 2020. il convient néanmoins de noter que de nombreuses bibliothèques ont proposé une offre de ressources numériques accrue durant le confinement.
 
-### INDICATEUR mission
+### INDICATEUR mission 1.2 – Amélioration de l'accès au document écrit
 
 <!-- tableau id=p052-t756 pages=52 -->
-1.2 – Amélioration de l'accès au document écrit (du point de vue de l'usager)
+(du point de vue de l'usager)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1567,10 +1567,10 @@ La diversité, la vitalité, l’exigence et la plus large diffusion possible de
 <!-- p. 54 -->
 <!-- entete-page: 54 Livre et industries culturelles Programme n° 334 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2021 -->
 
-### INDICATEUR
+### INDICATEUR 2.1 – Renouvellement de la création éditoriale
 
 <!-- tableau id=p054-t172 pages=54 -->
-2.1 – Renouvellement de la création éditoriale (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1592,10 +1592,10 @@ Sources des données :
 
 - S’agissant du nombre de nouveautés dans les secteurs dits de « vente lente », la crise sanitaire et économique a conduit les éditeurs à fortement modifier leur programme de parution de nouveautés dans tous les segments éditoriaux, à travers des reports de parution en 2020-2021, voire au-delà, et des projets annulés. Confrontées à des difficultés de trésorerie, et dans la perspective de charges financières croissantes liées aux emprunts souscrits dans le contexte de la crise (prêts garantis par l’État, etc.), il est probable que les maisons d’édition privilégient en 2020, dans une certaine mesure, la publication de titres à rotation plus rapide. C’est pourquoi la prévision actualisée pour 2020 est en repli, avant un retour progressif à une situation ordinaire.
 
-### INDICATEUR
+### INDICATEUR 2.2 – Part de marché des librairies indépendantes
 
 <!-- tableau id=p054-t733 pages=54 -->
-2.2 – Part de marché des librairies indépendantes (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |

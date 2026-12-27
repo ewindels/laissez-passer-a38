@@ -676,10 +676,10 @@ Le dernier taux observé était supérieur à 94% pour 2019, l'objectif pour 202
 
 ### 2 – Mettre les avances de TICPE et de frais de gestion à disposition des départements et des régions à une date certaine
 
-### INDICATEUR
+### INDICATEUR 2.1 – Taux de versement des avances de TICPE (taxe intérieure de consommation des produits énergétiques) et de frais de gestion aux départements et aux régions
 
 <!-- tableau id=p029-t720 pages=29 -->
-2.1 – Taux de versement des avances de TICPE (taxe intérieure de consommation des produits énergétiques) et de frais de gestion aux départements et aux régions (du point de vue de l'usager)
+(du point de vue de l'usager)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1105,10 +1105,10 @@ Au vu de ces éléments, le taux de remboursement est estimé à 33 % par an, su
 
 Permettre aux départements et collectivités concernées de faire face à la baisse momentanée de leurs recettes de DMTO
 
-### INDICATEUR
+### INDICATEUR 1.1 – Taux de consommation des crédits au 31/12/2020 et au 30/06/2021
 
 <!-- tableau id=p043-t601 pages=43 -->
-1.1 – Taux de consommation des crédits au 31/12/2020 et au 30/06/2021 (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1126,10 +1126,10 @@ Cet objectif vise à mettre à disposition des départements les fonds des avanc
 <!-- p. 44 -->
 <!-- entete-page: 44 Avances remboursables de droits de mutation à titre onéreux destinées à soutenir les départements et d’autres collectivités affectés par les conséquences économiques de l’épidémie de covid-19 Programme n° 834 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2021 -->
 
-### INDICATEUR
+### INDICATEUR 1.2 – Taux de remboursement des crédits par les collectivités bénéficiaires au 31/12/2021 et au 31/12/2022
 
 <!-- tableau id=p044-t175 pages=44 -->
-1.2 – Taux de remboursement des crédits par les collectivités bénéficiaires au 31/12/2021 et au 31/12/2022 (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |

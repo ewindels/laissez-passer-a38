@@ -508,9 +508,9 @@ Le programme est décliné en un seul budget opérationnel de programme (BOP) na
 
 #### INDICATEUR 1.1 : Part des foyers allocataires du RSA sans emploi dont au moins un des membres reprend une activité au cours de l’année
 
+<!-- tableau id=p021-t277 pages=21 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p021-t277 pages=21 -->
 indicateur de la mission
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision mi 2012 | 2012 Réalisation | 2013 Cible PAP 2012 |
@@ -1679,9 +1679,9 @@ La sortie des mesures de protection juridique doit être facilitée par les disp
 
 #### INDICATEUR 3.2 : Coût moyen par département des mesures de protection exercées par les services tutélaires
 
+<!-- tableau id=p055-t367 pages=55 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p055-t367 pages=55 -->
 indicateur de la mission
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision mi 2012 | 2012 Réalisation | 2013 Cible PAP 2012 |
@@ -2724,9 +2724,9 @@ INDICATEUR 4.1 Taux d’appels téléphoniques traités par le dispositif d’ac
 
 #### INDICATEUR 1.1 : Qualité des processus de décision des maisons départementales des personnes handicapées (MDPH)
 
+<!-- tableau id=p088-t277 pages=88 -->
 (du point de vue de l’usager)
 
-<!-- tableau id=p088-t277 pages=88 -->
 indicateur de la mission
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision mi 2012 | 2012 Réalisation | 2013 Cible PAP 2012 |
@@ -5360,9 +5360,9 @@ Le taux de consommation des crédits de personnel (titre 2) s’est élevé à 9
 
 #### INDICATEUR 1.1 : Ratio d’efficience de la gestion des ressources humaines
 
+<!-- tableau id=p162-t265 pages=162 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p162-t265 pages=162 -->
 indicateur transversal
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision mi 2012 | 2012 Réalisation | 2013 Cible PAP 2012 |
@@ -5378,9 +5378,9 @@ Le ratio d’efficience de la gestion des ressources humaines correspond au rati
 
 #### INDICATEUR 1.2 : Part des bénéficiaires de l’obligation d’emploi prévue par la loi n°87-517 du 10 juillet 1987
 
+<!-- tableau id=p162-t540 pages=162 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p162-t540 pages=162 -->
 indicateur transversal
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision mi 2012 | 2012 Réalisation | 2013 Cible PAP 2012 |
@@ -5409,9 +5409,9 @@ La part des bénéficiaires de l’obligation d’emploi prévue par la loi n°8
 
 #### INDICATEUR 2.1 : Ratio d’efficience bureautique
 
+<!-- tableau id=p163-t388 pages=163 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p163-t388 pages=163 -->
 indicateur transversal
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision mi 2012 | 2012 Réalisation | 2013 Cible PAP 2012 |
@@ -5451,9 +5451,9 @@ Source des données : direction des affaires financières, informatiques, immobi
 
 #### INDICATEUR 2.3 : Efficience de la gestion immobilière
 
+<!-- tableau id=p164-t409 pages=164 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p164-t409 pages=164 -->
 indicateur transversal
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision mi 2012 | 2012 Réalisation | 2013 Cible PAP 2012 |
@@ -5469,9 +5469,9 @@ Mode de calcul : ce ratio retient les coûts d’entretien courant. Ceux-ci comp
 
 #### INDICATEUR 2.4 : Taux d’occupation des locaux
 
+<!-- tableau id=p164-t663 pages=164 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p164-t663 pages=164 -->
 indicateur transversal
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision mi 2012 | 2012 Réalisation | 2013 Cible PAP 2012 |
@@ -5510,9 +5510,9 @@ Le résultat propre au ratio d’entretien courant, légèrement supérieur à c
 
 #### INDICATEUR 3.1 : Délai d’application des textes
 
+<!-- tableau id=p166-t212 pages=166 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p166-t212 pages=166 -->
 indicateur transversal
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision mi 2012 | 2012 Réalisation | 2013 Cible PAP 2012 |

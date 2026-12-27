@@ -592,9 +592,9 @@ La détermination de cibles pour cet indicateur est rendue délicate par le fait
 
 ### INDICATEUR 1.1 : Part des ressources subventionnées des banques multilatérales de développement et des fonds multilatéraux qui sont affectées aux zones géographiques prioritaires
 
+<!-- tableau id=p026-t422 pages=26 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p026-t422 pages=26 -->
 indicateur de la mission
 
 |  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision actualisée | 2012 Prévision | 2013 Cible |
@@ -1711,9 +1711,9 @@ La mondialisation bouleverse l’équation du développement et la coopération 
 
 ### INDICATEUR 1.1 : Lutte contre la pauvreté
 
+<!-- tableau id=p064-t528 pages=64 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p064-t528 pages=64 -->
 indicateur de la mission
 
 |  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision actualisée | 2012 Prévision | 2013 Cible |
@@ -3783,9 +3783,9 @@ Cet objectif consiste à s’assurer que 20 accords relatifs à la gestion conce
 
 ### INDICATEUR 1.1 : Nombre de conclusions d’accords de gestion concertée des flux migratoires et de développement solidaire
 
+<!-- tableau id=p121-t339 pages=121 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p121-t339 pages=121 -->
 indicateur de la mission
 
 |  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision actualisée | 2012 Prévision | 2013 Cible |

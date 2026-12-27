@@ -513,10 +513,10 @@ L'allocation pour demandeurs d'asile, qui n'a pas d'impact sur les résultats de
 <!-- p. 23 -->
 <!-- entete-page: PLF 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Immigration et asile Programme n° 303 23 -->
 
-### INDICATEUR
+### INDICATEUR Part des demandeurs d'asile hébergés
 
 <!-- tableau id=p023-t177 pages=23 -->
-Part des demandeurs d'asile hébergés (du point de vue de l'usager)
+(du point de vue de l'usager)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -566,10 +566,10 @@ Par rapport à la cible initiale, la cible actualisée prend en compte la hausse
 
 Comme la prévision 2019, celle actualisée pour 2020 s’appuie, outre sur cette stabilisation des flux, sur une amélioration de la fluidité du parc d’hébergement vis-à-vis des déboutés du droit d’asile et des réfugiés en présence indue. Si ces hypothèses se confirmaient en 2021, le taux d’hébergement dépasserait 80% à partir de 2021.
 
-### INDICATEUR
+### INDICATEUR Part des places occupées par des demandeurs d'asile et autres personnes autorisées
 
 <!-- tableau id=p024-t311 pages=24 -->
-Part des places occupées par des demandeurs d'asile et autres personnes autorisées (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -629,10 +629,10 @@ Les dispositions de la loi du 10 septembre 2018 concernant la fin du droit au ma
 
 Les demandes d’asile doivent faire l’objet d’un traitement plus rapide pour des raisons de respect des droits des personnes, et d'efficacité et d’efficience administrative. La réduction du délai de traitement de la demande d’asile, que ce soit par l’OFPRA ou la CNDA, doit permettre de mieux maîtriser les coûts d’accueil et d’hébergement des demandeurs d’asile en réduisant la durée de prise en charge des demandeurs d’asile au titre des conditions matérielles d’accueil. L'objectif global (OFPRA et CNDA) est de six mois.
 
-### INDICATEUR mission
+### INDICATEUR mission Délai de l'examen d'une demande d'asile par l'OFPRA
 
 <!-- tableau id=p025-t640 pages=25 -->
-Délai de l'examen d'une demande d'asile par l'OFPRA (du point de vue de l'usager)
+(du point de vue de l'usager)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -699,10 +699,10 @@ Deux indicateurs relatifs aux retours permettent d’appréhender l’activité 
 
 La directive 2008/115/CE dite directive « Retour » fixe comme principe, pour les ressortissants de pays tiers, le retour hors de l’Union européenne et de l’espace Schengen. Pour cette raison, il est défini depuis 2018 un sous-indicateur « Part des retours forcés de ressortissants de pays tiers (RPT) vers pays tiers (PT)  ». Ce sous-indicateur est le plus représentatif de l’efficacité de l’action des services contre l’immigration irrégulière de ressortissants non européens. En effet, l’accomplissement de ces retours comporte plus d’aléas (notamment lorsque doit être obtenu un laissez-passer auprès des consulats), et ils présentent un caractère plus durable que les renvois au sein de l’UE, espace de libre circulation. C’est la raison pour laquelle sont seulement pris en compte les obligations de quitter le territoire (OQTF) visant des ressortissants de pays tiers exécutées à destination de pays tiers.
 
-### INDICATEUR mission
+### INDICATEUR mission Nombre de retours forcés exécutés
 
 <!-- tableau id=p027-t506 pages=27 -->
-Nombre de retours forcés exécutés (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -739,10 +739,10 @@ Les sous-indicateurs « nombre de retours forcés de RPT vers PT » et  « t
 <!-- p. 29 -->
 <!-- entete-page: PLF 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Immigration et asile Programme n° 303 29 -->
 
-### INDICATEUR
+### INDICATEUR Nombre d'éloignements et de départs aidés exécutés
 
 <!-- tableau id=p029-t158 pages=29 -->
-Nombre d'éloignements et de départs aidés exécutés (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1734,10 +1734,10 @@ La mesure du coût moyen de gestion des formations linguistiques a été supprim
 
 Suite à la mise en place d’un conseil et d’une orientation professionnels dans le cadre du CIR, un nouvel indicateur, mesurant l’efficacité de l’orientation vers le secteur public de l’emploi, a été créé.
 
-### INDICATEUR mission
+### INDICATEUR mission Efficience de la formation linguistique dans le cadre du CAI/CIR (contrat d'accueil et d'intégration/contrat d'intégration républicaine)
 
 <!-- tableau id=p057-t726 pages=57 -->
-Efficience de la formation linguistique dans le cadre du CAI/CIR (contrat d'accueil et d'intégration/contrat d'intégration républicaine) (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1776,10 +1776,10 @@ Le premier sous-indicateur mesure l’atteinte de ce niveau par les signataires 
 
 Le second sous-indicateur mesure le taux de conformité des prestations linguistiques par rapport aux critères retenus dans le marché de formations linguistiques. Il est attendu que le taux de respect des critères par les organismes audités soit de 80%. Des mesures correctives suite aux audits sont prévues.
 
-### INDICATEUR
+### INDICATEUR Part des personnes ayant bénéficié d'une orientation vers le service public de l'emploi qui s'y sont inscrites pendant la durée du CIR
 
 <!-- tableau id=p058-t592 pages=58 -->
-Part des personnes ayant bénéficié d'une orientation vers le service public de l'emploi qui s'y sont inscrites pendant la durée du CIR (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1827,10 +1827,10 @@ Dès lors que les décisions défavorables sont traitées au niveau local, tandi
 
 Les décisions négatives et positives empruntant des circuits différents, il est donc apparu nécessaire, pour mesurer l’objectif d’amélioration du traitement des dossiers de naturalisations, de distinguer les délais selon le sens de la décision.
 
-### INDICATEUR
+### INDICATEUR Efficacité de la procédure d'instruction d'un dossier de naturalisation
 
 <!-- tableau id=p059-t736 pages=59 -->
-Efficacité de la procédure d'instruction d'un dossier de naturalisation (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |

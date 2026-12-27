@@ -1414,9 +1414,9 @@ Périmètre des entreprises analysées : Ensemble des entreprises soutenues en g
 
 ### INDICATEUR 1.2 : Taux de pérennité à 3 ans des entreprises aidées
 
+<!-- tableau id=p046-t568 pages=46 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p046-t568 pages=46 -->
 indicateur de la mission
 
 | a) Écart entre le taux de pérennité à 3 ans des entreprises nouvelles aidées par OSEO-GARANTIE l’année de leur création et le taux de pérennité à 3 ans des entreprises créées en France | Unité points | 2009 Réalisation › 9 (génération 2004) | 2010 Réalisation › 14,0 (génération 2005) | 2011 Prévision PAP 2011 › >10 (génération 2006) | 2011 Prévision mi 2011 › >= 10 | 2011 Réalisation › 8,7 (génération 2006) | 2013 Cible PAP 2011 › >= 10 |
@@ -6186,9 +6186,9 @@ L’indicateur rend compte des objectifs de qualité et de rapidité dans la pro
 
 ### INDICATEUR 2.1 : Pourcentage de communes pour lesquelles l’enquête de recensement a été traitée dans les délais prescrits
 
+<!-- tableau id=p181-t224 pages=181 -->
 (du point de vue de l’usager)
 
-<!-- tableau id=p181-t224 pages=181 -->
 indicateur de la mission
 
 |  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision mi 2011 | 2011 Réalisation | 2013 Cible PAP 2011 |

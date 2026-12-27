@@ -445,9 +445,9 @@ Le recouvrement des recettes publiques s’appuie sur :
 
 ### INDICATEUR 1.1 : Taux de déclaration et de recouvrement spontanés (civisme)
 
+<!-- tableau id=p021-t705 pages=21 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p021-t705 pages=21 -->
 indicateur de la mission
 
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée | 2015 Prévision | 2017 Cible |
@@ -2949,9 +2949,9 @@ L’indicateur 3.1 s’intéresse plus particulièrement à la formation continu
 
 ### INDICATEUR 3.2 : Part des bénéficiaires de l’obligation d’emploi prévue par la loi n° 87-517 du 10 juillet 1987
 
+<!-- tableau id=p089-t169 pages=89 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p089-t169 pages=89 -->
 indicateur transversal
 
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée | 2015 Prévision | 2017 Cible |
@@ -3041,9 +3041,9 @@ L’indicateur relatif à l’efficience immobilière répond aux exigences fix�
 
 ### INDICATEUR 5.1 : Gains relatifs aux actions achat interministérielles animées par le SAE
 
+<!-- tableau id=p091-t694 pages=91 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p091-t694 pages=91 -->
 indicateur transversal
 
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée | 2015 Prévision | 2017 Cible |
@@ -3068,9 +3068,9 @@ L’objectif à trois ans (2013-2015) pour le périmètre strict des ministères
 
 ### INDICATEUR 5.2 : Indicateur d’efficience de la fonction achat
 
+<!-- tableau id=p092-t457 pages=92 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p092-t457 pages=92 -->
 indicateur transversal
 
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée | 2015 Prévision | 2017 Cible |
@@ -3095,9 +3095,9 @@ Les ministères économiques et financiers à l’instar de tous les autres mini
 
 ### INDICATEUR 5.3 : Ratio d’efficience de la gestion des ressources humaines
 
+<!-- tableau id=p093-t157 pages=93 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p093-t157 pages=93 -->
 indicateur transversal
 
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée | 2015 Prévision | 2017 Cible |
@@ -3132,9 +3132,9 @@ Plusieurs facteurs sont susceptibles d’atténuer, dans un premier temps, l’a
 
 ### INDICATEUR 5.4 : Ratio d’efficience bureautique
 
+<!-- tableau id=p093-t652 pages=93 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p093-t652 pages=93 -->
 indicateur transversal
 
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée | 2015 Prévision | 2017 Cible |
@@ -3178,9 +3178,9 @@ L’ajustement à la baisse des prévisions du ratio vient instituer la prise en
 
 ### INDICATEUR 5.5 : Efficience de la gestion immobilière
 
+<!-- tableau id=p094-t620 pages=94 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p094-t620 pages=94 -->
 indicateur transversal
 
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée | 2015 Prévision | 2017 Cible |
@@ -4946,9 +4946,9 @@ La douane française a fait de l’accompagnement des entreprises à l’interna
 
 ### INDICATEUR 2.1 : Part du commerce extérieur bénéficiant de la certification douanière européenne d’opérateur économique agréé (simplification, fluidité, sûreté/sécurité des opérations de dédouanement)
 
+<!-- tableau id=p146-t169 pages=146 -->
 (du point de vue de l’usager)
 
-<!-- tableau id=p146-t169 pages=146 -->
 indicateur de la mission
 
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée | 2015 Prévision | 2017 Cible |

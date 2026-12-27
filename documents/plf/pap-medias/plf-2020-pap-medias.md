@@ -408,10 +408,10 @@ Le premier indicateur rend compte de l’accomplissement par l’Agence de ses m
 
 Le deuxième indicateur est un indicateur de gestion mesurant la croissance des charges d’exploitation du groupe AFP, afin de s’assurer de leur correcte maîtrise.
 
-### INDICATEUR
+### INDICATEUR Développement de produits et de marchés à fort potentiel de croissance
 
 <!-- tableau id=p022-t407 pages=22 -->
-Développement de produits et de marchés à fort potentiel de croissance (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -442,10 +442,10 @@ Concernant le sous-indicateur 1.1.1, retraité des effets de change, la croissan
 
 Les performances sont très diverses selon les régions. Certaines afficheraient des résultats en progression comme l’Amérique latine (+6,1 %), l’Asie (+1,4 %) et l'Afrique (+6,9 %). La filiale AFP-Services connaîtrait également une croissance de +7 % entre 2018 et 2019. En revanche le Moyen-Orient connaîtrait une diminution significative de ses produits (-2,4 %) sur la même période, la situation géopolitique et économique de la zone rendant tout développement commercial extrêmement difficile. L'Amérique du Nord verrait également une diminution de ses produits (-2,9  %). Ces résultats sont l’effet de l’ensemble des efforts accomplis ces dernières années pour améliorer la production et les services proposés aux clients de l’Agence, notamment en termes de développement de la vidéo et de renforcement du réseau.
 
-### INDICATEUR
+### INDICATEUR Croissance des charges
 
 <!-- tableau id=p023-t327 pages=23 -->
-Croissance des charges (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -475,10 +475,10 @@ Cet objectif est décliné à travers un indicateur qui vise à mesurer l’impa
 <!-- p. 24 -->
 <!-- entete-page: 24 Presse et médias Programme n° 180 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2020 -->
 
-### INDICATEUR mission
+### INDICATEUR mission Diffusion de la presse
 
 <!-- tableau id=p024-t172 pages=24 -->
-Diffusion de la presse (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -513,10 +513,10 @@ L’indicateur 3.1 mesure l’effet de levier des aides à la mutation et à la 
 
 L’indicateur 3.2 mesure la part des aides attribuées chaque année aux titres d’information politique et générale, rapportée à l’ensemble des aides directes.
 
-### INDICATEUR
+### INDICATEUR Effet de levier des aides directes d'investissement à la presse
 
 <!-- tableau id=p025-t290 pages=25 -->
-Effet de levier des aides directes d'investissement à la presse (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -531,10 +531,10 @@ L’effet de levier des aides à l’investissement attribuées dans le cadre du
 
 Les prévisions 2019 et 2020 anticipent, à droit constant, une reprise à la hausse, bien que plus faible en 2020, de l’effet de levier après la baisse continue et accélérée observée depuis 2014. Cette augmentation peut s’expliquer par l’afflux de dossiers émanant de nouveaux éditeurs qui, connaissant moins bien les mécanismes d’attribution du fonds, circonscrivent moins précisément leurs demandes en y incluant des dépenses qui ne pourront in fine bénéficier d’un soutien. Une augmentation plus importante de l’effet de levier n’est cependant pas prévue pour les années suivantes, notamment car les taux d’aide ont été augmentés en 2016. En effet, l’augmentation des taux d’aides induit mécaniquement une diminution de l’effet de levier. De plus, compte tenu de la situation financière de la plupart des entreprises de presse, les marges pour développer des projets d’investissement ambitieux sont réduites. Enfin, conformément au protocole de conciliation avec la messagerie et les coopératives d’éditeurs qui prévoit que les éditeurs associés de la Coopérative de Distribution des Magazines et de la Coopérative de Distribution des Quotidiens renoncent à présenter des dossiers de demande d’aide au FSDP en 2018, 2019, 2020 et 2021, en contrepartie des 9 M€ par an transférés du FSDP vers l'aide à la distribution de la presse quotidienne nationale, la part de dossiers de petites structures qui bénéficient de taux d’aide majorés devrait rester majoritaire jusqu’en 2021.
 
-### INDICATEUR
+### INDICATEUR Part de l'aide publique globale accordée à la presse d'information politique et générale
 
 <!-- tableau id=p025-t668 pages=25 -->
-Part de l'aide publique globale accordée à la presse d'information politique et générale (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -589,10 +589,10 @@ Cet indicateur traduit la volonté d’inciter les radios bénéficiaires de l�
 
 Depuis plusieurs années, la part moyenne des ressources propres des radios associatives tend à se stabiliser autour de 60 % : les documents budgétaires fournis par les radios traduisent en effet leurs difficultés à diversifier davantage leurs sources de financement et reflètent en outre une tendance à la diminution de certaines ressources, notamment les subventions publiques autres que celles provenant du FSER.
 
-### INDICATEUR
+### INDICATEUR Part des subventions sélectives au sein du Fonds de soutien à l'expression radiophonique
 
 <!-- tableau id=p027-t494 pages=27 -->
-Part des subventions sélectives au sein du Fonds de soutien à l'expression radiophonique (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1433,10 +1433,10 @@ Cet objectif peut se mesurer à travers deux indicateurs :
 
 - le second évalue les conditions de l’accès en ligne au patrimoine culturel la bibliothèque numérique Gallica de la BnF.
 
-### INDICATEUR mission
+### INDICATEUR mission Fréquentation des bibliothèques
 
 <!-- tableau id=p055-t487 pages=55 -->
-Fréquentation des bibliothèques (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1474,10 +1474,10 @@ Alors que la multiplication des formes de loisir culturel et les nombreuses poss
 
 Afin de renforcer cette dynamique, le Plan Bibliothèques porté par le ministère de la culture favorise l’extension des horaires d’ouverture et soutient l’effort entamé en 2018 par l’Etat pour aider les collectivités territoriales à «  ouvrir plus » leurs bibliothèques en « offrant plus » de services. Ainsi l’augmentation de la prévision actualisée pour 2019 (+700 000 visiteurs par rapport à la prévision initiale du PAP 2019) tient à la dynamique qui conjugue cette extension des horaires d’ouverture des bibliothèques et  la diversification de leurs services. Cette tendance haussière est maintenue dans la prévision pour 2020 avec +200 000 personnes attendues par rapport à la prévision actualisée pour 2019.
 
-### INDICATEUR
+### INDICATEUR Amélioration de l'accès au document écrit
 
 <!-- tableau id=p056-t631 pages=56 -->
-Amélioration de l'accès au document écrit (du point de vue de l'usager)
+(du point de vue de l'usager)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1517,10 +1517,10 @@ La diversité, la vitalité, l’exigence et la plus large diffusion possible de
 
 - d’autre part, compte tenu du rôle largement reconnu de la librairie indépendante dans la viabilité économique des projets éditoriaux les plus novateurs, une surveillance étroite de sa part de marché est nécessaire au pilotage des politiques publiques du secteur.
 
-### INDICATEUR
+### INDICATEUR Renouvellement de la création éditoriale
 
 <!-- tableau id=p057-t694 pages=57 -->
-Renouvellement de la création éditoriale (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1545,10 +1545,10 @@ Sources des données :
 
 - S’agissant du nombre de nouveaux titres publiés dans les secteurs dits « de vente lente », la prévision 2019 comme la cible 2020 s’inscrivent dans la tendance baissière observée depuis 2015. Pour mémoire, cette tendance est en partie imputable (en particulier pour les sciences humaines, qui expliquent 50 % de la baisse) à un déport d’une partie de la production des ouvrages de savoir et de référence vers un format électronique non recensé à ce stade. Elle traduit par ailleurs, pour ce qui est de la littérature, la propension nouvelle des éditeurs à juguler la croissance du nombre de nouveautés après une période où la croissance en nombre de titres a largement dépassé celle du chiffre d’affaires du secteur.
 
-### INDICATEUR
+### INDICATEUR Part de marché des librairies indépendantes
 
 <!-- tableau id=p058-t524 pages=58 -->
-Part de marché des librairies indépendantes (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |

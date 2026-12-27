@@ -484,9 +484,9 @@ L’efficacité des dotations d’équipement de l’État aux collectivités lo
 
 ### INDICATEUR 1.1 : Pourcentage de projets bénéficiant d’un taux de subvention compris entre 25% et 35%
 
+<!-- tableau id=p026-t442 pages=26 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p026-t442 pages=26 -->
 indicateur de la mission
 
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision actualisée | 2010 Prévision | 2011 Cible |
@@ -2184,9 +2184,9 @@ La péréquation communale est plus particulièrement organisée autour de trois
 
 ### INDICATEUR 3.1 : Volumes financiers relatifs consacrés à la péréquation
 
+<!-- tableau id=p097-t341 pages=97 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p097-t341 pages=97 -->
 indicateur de la mission
 
 |  | 2005 Réalisation | 2006 Réalisation | 2007 Réalisation | 2008 Réalisation | 2009 Prévision | 2009 Réalisation | 2010 Cible |
@@ -2232,9 +2232,9 @@ L’objectif de péréquation des ressources financières des collectivités loc
 
 ### INDICATEUR 1.1 : Volumes financiers relatifs consacrés à la péréquation
 
+<!-- tableau id=p099-t459 pages=99 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p099-t459 pages=99 -->
 indicateur de la mission
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Réalisation | 2010 Cible |
@@ -2282,9 +2282,9 @@ L’objectif de péréquation des ressources financières des collectivités loc
 
 ### INDICATEUR 1.1 : Volumes financiers relatifs consacrés à la péréquation
 
+<!-- tableau id=p101-t464 pages=101 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p101-t464 pages=101 -->
 indicateur de la mission
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Réalisation | 2010 Cible |

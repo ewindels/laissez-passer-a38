@@ -494,10 +494,10 @@ Précisions méthodologiques :
 
 - Pour les représentants de l’État, il s'agit de la part des administratrices féminines dans l'ensemble des administrateurs nommés et proposés par l'État.
 
-### INDICATEUR
+### INDICATEUR Rentabilité opérationnelle des capitaux employés (ROCE)
 
 <!-- tableau id=p019-t407 pages=19 -->
-Rentabilité opérationnelle des capitaux employés (ROCE) (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -529,10 +529,10 @@ La prévision 2019, portant sur les comptes combinés 2019, comporte encore de n
 <!-- p. 20 -->
 <!-- entete-page: 20 Opérations en capital intéressant les participations financières de l'État Programme n° 731 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2020 -->
 
-### INDICATEUR
+### INDICATEUR Suivi et maîtrise de l'endettement
 
 <!-- tableau id=p020-t163 pages=20 -->
-Suivi et maîtrise de l'endettement (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -561,10 +561,10 @@ Les évolutions des 3 facteurs s’expliquent ainsi sur la période 2017-2018 :
 
 La prévision 2019, portant sur les comptes combinés 2019, comporte encore de nombreuses incertitudes à la date d'élaboration du PAP 2020. Il est par ailleurs difficile de fixer une cible deux années à l'avance, s'agissant d'un portefeuille très divers composé de sociétés soumises de manière très hétérogène aux conditions économiques futures.
 
-### INDICATEUR
+### INDICATEUR Taux de rendement de l'actionnaire
 
 <!-- tableau id=p020-t582 pages=20 -->
-Taux de rendement de l'actionnaire (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -633,10 +633,10 @@ La recherche du meilleur coût repose sur une sélection, après une mise en con
 
 Le succès des opérations de cessions résulte également de l’intérêt qu’elles suscitent auprès des investisseurs et notamment chez les particuliers. Les opérations de cessions des participations de l’État constituent un vecteur très important d’animation et d’attractivité du marché d'actions ; elles sont par ailleurs susceptibles d’influencer l’orientation de l’épargne des ménages sur ce marché.
 
-### INDICATEUR
+### INDICATEUR Écart entre les recettes de cessions et la valeur boursière des participations cédées
 
 <!-- tableau id=p022-t355 pages=22 -->
-Écart entre les recettes de cessions et la valeur boursière des participations cédées (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -684,10 +684,10 @@ Concernant l’indicateur relatif à l'écart entre les recettes de cessions et 
 <!-- p. 24 -->
 <!-- entete-page: 24 Opérations en capital intéressant les participations financières de l'État Programme n° 731 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2020 -->
 
-### INDICATEUR
+### INDICATEUR Taux des commissions versées par l'État à ses conseils
 
 <!-- tableau id=p024-t163 pages=24 -->
-Taux des commissions versées par l'État à ses conseils (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1179,10 +1179,10 @@ Certaines entités qui entrent dans le périmètre des participations financièr
 
 Les deux indicateurs permettent de mesurer la contribution des dotations du programme à la diminution de la dette nette et de la charge d’intérêt nette des APU, qu’il s’agisse directement de l’État ou d’autres participations du périmètre APU.
 
-### INDICATEUR
+### INDICATEUR Réduction de la dette des entités entrant dans le périmètre des administrations publiques
 
 <!-- tableau id=p039-t443 pages=39 -->
-Réduction de la dette des entités entrant dans le périmètre des administrations publiques (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1201,10 +1201,10 @@ La dette est établie en données nettes, afin d’éliminer l’impact du déca
 
 Le volume de cessions stricto sensu prévu dans le cadre du PLF 2020 s’établit à près de 11 Md€ (Ligne 01, hors abondement du CAS PFE à hauteur de 1 180 M€ via les programmes du budget général - Ligne 06). Le montant consacré au désendettement de l’État devrait être de 2 Md€, sous réserve des conditions de marché dans lesquelles seront réalisées les cessions.
 
-### INDICATEUR
+### INDICATEUR Part des ressources consacrées au désendettement de l'État et d'administrations publiques
 
 <!-- tableau id=p039-t738 pages=39 -->
-Part des ressources consacrées au désendettement de l'État et d'administrations publiques (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |

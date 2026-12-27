@@ -1216,9 +1216,9 @@ On appelle fonds accessibles les fonds classés. Les fonds sont dits classés lo
 
 ### INDICATEUR 2.2 : Fréquentation des institutions patrimoniales et architecturales
 
+<!-- tableau id=p042-t327 pages=42 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p042-t327 pages=42 -->
 indicateur de la mission
 
 |  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision mi 2011 | 2011 Réalisation | 2013 Cible PAP 2011 |
@@ -5072,9 +5072,9 @@ ACTION n° 02 : Soutien à la création, à la production et à la diffusion des
 
 ### INDICATEUR 1.1 : Renouvellement des bénéficiaires des dispositifs de soutien à la création
 
+<!-- tableau id=p143-t265 pages=143 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p143-t265 pages=143 -->
 indicateur de la mission
 
 |  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision mi 2011 | 2011 Réalisation | 2013 Cible PAP 2011 |
@@ -7894,9 +7894,9 @@ ACTION n° 07 : Fonctions de soutien du ministère
 
 ### INDICATEUR 1.1 : Taux d’insertion professionnelle des diplômés de l’enseignement supérieur Culture
 
+<!-- tableau id=p229-t265 pages=229 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p229-t265 pages=229 -->
 indicateur de la mission
 
 |  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision mi 2011 | 2011 Réalisation | 2013 Cible PAP 2011 |
@@ -7924,9 +7924,9 @@ L’objectif porte sur l’amélioration de l’adéquation entre formation et e
 
 ### INDICATEUR 2.1 : Part des enfants et adolescents ayant bénéficié d’une action d’éducation artistique et culturelle
 
+<!-- tableau id=p230-t580 pages=230 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p230-t580 pages=230 -->
 indicateur de la mission
 
 |  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision mi 2011 | 2011 Réalisation | 2013 Cible PAP 2011 |

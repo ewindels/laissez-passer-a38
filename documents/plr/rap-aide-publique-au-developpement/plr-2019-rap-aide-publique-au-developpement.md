@@ -448,10 +448,10 @@ La part des ressources subventionnées consacrées aux pays les moins avancés (
 
 ### Assurer une gestion efficace et rigoureuse des crédits octroyés à l'aide au développement
 
-### INDICATEUR 2.1
+### INDICATEUR 2.1 Montant d'aide au développement apportée par l'AFD sous forme de prêt par euro de subvention de l'État
 
 <!-- tableau id=p019-t238 pages=19 -->
-Montant d'aide au développement apportée par l'AFD sous forme de prêt par euro de subvention de l'État (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -482,10 +482,10 @@ Aussi le coût-État calculé pour une année donnée (à partir des montants de
 
 A partir de 2020, cet indicateur est modifié. Il mesurera l'impact en APD des bonifications apportées à l’AFD pour prêter aux pays en développement. L’OCDE a fait évoluer sa méthodologie de calcul de l’APD générée par des prêts pour mieux prendre en compte les différences de situations financières entre contreparties bénéficiaires et diminuer l’incitation à octroyer d’importants montants à des pays émergents plutôt que des montants plus faibles et plus bonifiés à des contreparties plus fragiles. L’ancien indicateur d’effet de levier correspondait à l’ancienne comptabilisation de l’APD uniquement basée sur le volume. Ce nouvel indicateur sera plus vulnérable à des facteurs exogènes comme les taux d’intérêts.
 
-### INDICATEUR 2.2
+### INDICATEUR 2.2 Capacité de l'AFD et de la Banque mondiale à mener avec succès des projets compatibles avec la réalisation de leurs objectifs de développement
 
 <!-- tableau id=p019-t713 pages=19 -->
-Capacité de l'AFD et de la Banque mondiale à mener avec succès des projets compatibles avec la réalisation de leurs objectifs de développement (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1884,10 +1884,10 @@ Périmètre : P209. En 2019, contrairement aux années précédentes, le FSD ne 
 <!-- p. 55 -->
 <!-- entete-page: PLR 2019 OBJECTIFS ET INDICATEURS DE PERFORMANCE Solidarité à l'égard des pays en développement Programme n° 209 55 -->
 
-### INDICATEUR 1.2
+### INDICATEUR 1.2 Part des crédits multilatéraux du programme et des taxes dédiés aux priorités sectorielles du CICID
 
 <!-- tableau id=p055-t175 pages=55 -->
-Part des crédits multilatéraux du programme et des taxes dédiés aux priorités sectorielles du CICID (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1924,10 +1924,10 @@ Secteurs CAD correspondant aux indicateurs 1.2.1, 1.2.2 et 1.2 :
 
 Périmètre : contributions multilatérales sur le P209 (hors FED) et FSD.
 
-### INDICATEUR 1.3
+### INDICATEUR 1.3 Part des crédits du programme et des taxes destinés à des pays prioritaires
 
 <!-- tableau id=p055-t598 pages=55 -->
-Part des crédits du programme et des taxes destinés à des pays prioritaires (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2023,10 +2023,10 @@ Points d’attention d’ordre méthodologique : la part des crédits multilat�
 
 ### Renforcer les partenariats
 
-### INDICATEUR 2.1
+### INDICATEUR 2.1 Part de l'APD bilatérale française transitant par la société civile dans l'APD bilatérale française totale
 
 <!-- tableau id=p058-t682 pages=58 -->
-Part de l'APD bilatérale française transitant par la société civile dans l'APD bilatérale française totale (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2054,10 +2054,10 @@ Les chiffres de ce RAP 2019 sont extraits de l’étude menée au sein de la dé
 
 Périmètre :  Les organisations de la société civile (OSC) sont définies par le CAD de l'OCDE comme suit: ONG (dont les réseaux et plate-formes), fondations, sociétés coopératives, syndicats et toute entité ad hoc établie afin de collecter des fonds pour un but spécifique ; en incluant les organisations françaises, locales et internationales.
 
-### INDICATEUR 2.2
+### INDICATEUR 2.2 Evolution de l'APD support transitant par les collectivités territoriales françaises
 
 <!-- tableau id=p059-t374 pages=59 -->
-Evolution de l'APD support transitant par les collectivités territoriales françaises (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2080,10 +2080,10 @@ Sont exclues du périmètre :
 
 - L'APD transitant par les collectivités territoriales françaises via la Facilité de financement des collectivités territoriales françaises (Ficol) gérée par l'AFD sur du budget « taxe sur les transactions financières » et non sur le P209. A titre d'information, ce montant s'élevait à 4,8M€ en 2018.
 
-### INDICATEUR 2.3
+### INDICATEUR 2.3 Volume de l'activité des opérateurs AFD et Expertise France en gestion déléguée par l'Union européenne
 
 <!-- tableau id=p059-t710 pages=59 -->
-Volume de l'activité des opérateurs AFD et Expertise France en gestion déléguée par l'Union européenne (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2146,10 +2146,10 @@ Ces financements ont notamment permis à Expertise France de soutenir les réfug
 
 ### Faire valoir les priorités stratégiques françaises dans l'aide publique acheminée par les canaux européens
 
-### INDICATEUR 3.1
+### INDICATEUR 3.1 Part des engagements du FED sur les priorités stratégiques françaises
 
 <!-- tableau id=p061-t589 pages=61 -->
-Part des engagements du FED sur les priorités stratégiques françaises (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2206,10 +2206,10 @@ D'importants programmes ont été adoptés en 2019 sur cet enjeu prioritaire. A 
 
 ### Contrôler l'amélioration de l'efficacité et l'efficience de l'aide
 
-### INDICATEUR 4.1
+### INDICATEUR 4.1 Coût moyen de l'instruction d'un projet de l'AFD
 
 <!-- tableau id=p063-t458 pages=63 -->
-Coût moyen de l'instruction d'un projet de l'AFD (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2224,10 +2224,10 @@ Sources des données: Données extraites de la comptabilité analytique de l'AFD
 
 Périmètre : don projet et guichet ONG
 
-### INDICATEUR 4.2
+### INDICATEUR 4.2 Part de la rémunération sur les projets gérés par l'AFD
 
 <!-- tableau id=p063-t647 pages=63 -->
-Part de la rémunération sur les projets gérés par l'AFD (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2247,10 +2247,10 @@ Périmètre : P209 et taxes affectées.
 <!-- p. 64 -->
 <!-- entete-page: 64 Solidarité à l'égard des pays en développement Programme n° 209 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2019 -->
 
-### INDICATEUR 4.3
+### INDICATEUR 4.3 Frais de gestion
 
 <!-- tableau id=p064-t158 pages=64 -->
-Frais de gestion (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |

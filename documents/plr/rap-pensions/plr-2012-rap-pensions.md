@@ -708,9 +708,9 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
 ### INDICATEUR 1.1 : Coût unitaire d’une primo-liquidation
 
+<!-- tableau id=p027-t265 pages=27 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p027-t265 pages=27 -->
 indicateur de la mission
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision mi 2012 | 2012 Réalisation | 2012 Cible PAP 2012 |
@@ -742,9 +742,9 @@ Les coûts complets de gestion propres au Service des retraites de l’Etat (SRE
 
 ### INDICATEUR 2.1 : Âge moyen à la date de radiation des cadres
 
+<!-- tableau id=p028-t225 pages=28 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p028-t225 pages=28 -->
 indicateur de la mission
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision mi 2012 | 2012 Réalisation | 2012 Cible PAP 2012 |
@@ -763,9 +763,9 @@ Source des données : DGFiP, Service des retraites de l’État, base de flux an
 
 ### INDICATEUR 2.2 : Durée moyenne de cotisation
 
+<!-- tableau id=p028-t439 pages=28 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p028-t439 pages=28 -->
 indicateur de la mission
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision mi 2012 | 2012 Réalisation | 2012 Cible PAP 2012 |
@@ -1456,9 +1456,9 @@ Le programme « Ouvriers des établissements industriels de l’État » retrace
 
 ### INDICATEUR 1.1 : Âge moyen à la radiation des cadres
 
+<!-- tableau id=p048-t265 pages=48 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p048-t265 pages=48 -->
 indicateur de la mission
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision mi 2012 | 2012 Réalisation | 2012 Cible PAP 2012 |
@@ -1476,9 +1476,9 @@ Le choix d’intégrer les pensions payées sous avances dans le périmètre de 
 
 ### INDICATEUR 1.2 : Durée moyenne de cotisation
 
+<!-- tableau id=p048-t467 pages=48 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p048-t467 pages=48 -->
 indicateur de la mission
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision mi 2012 | 2012 Réalisation | 2012 Cible PAP 2012 |

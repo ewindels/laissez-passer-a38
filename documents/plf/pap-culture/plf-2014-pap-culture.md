@@ -691,9 +691,9 @@ Le programme s'engage à suivre l'évolution de la part des services d'archives 
 
 ### INDICATEUR 2.2 : Fréquentation des institutions patrimoniales et architecturales
 
+<!-- tableau id=p027-t194 pages=27 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p027-t194 pages=27 -->
 indicateur de la mission
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée | 2014 Prévision | 2015 Cible |
@@ -4101,9 +4101,9 @@ Le ministère de la culture et de la communication favorise la création et la p
 
 ### INDICATEUR 1.1 : Renouvellement des bénéficiaires des dispositifs de soutien à la création
 
+<!-- tableau id=p122-t314 pages=122 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p122-t314 pages=122 -->
 indicateur de la mission
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée | 2014 Prévision | 2015 Cible |
@@ -6731,9 +6731,9 @@ L’enquête sur l’insertion des diplômés 2009 affiche un résultat supérie
 
 ### INDICATEUR 1.1 : Taux d’insertion professionnelle des diplômés de l’enseignement supérieur Culture
 
+<!-- tableau id=p204-t619 pages=204 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p204-t619 pages=204 -->
 indicateur de la mission
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée | 2014 Prévision | 2015 Cible |
@@ -6768,9 +6768,9 @@ En termes d’accessibilité, le ministère poursuit ses efforts et les oriente,
 
 ### INDICATEUR 2.1 : Part des enfants et adolescents ayant bénéficié d’une action d’éducation artistique et culturelle
 
+<!-- tableau id=p206-t327 pages=206 -->
 (du point de vue de l’usager)
 
-<!-- tableau id=p206-t327 pages=206 -->
 indicateur de la mission
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée | 2014 Prévision | 2015 Cible |
@@ -6896,9 +6896,9 @@ La légère augmentation constatée entre 2011 et 2012 d’une part relève des 
 
 ### INDICATEUR 3.2 : Ratio d’efficience de la gestion des ressources humaines
 
+<!-- tableau id=p209-t544 pages=209 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p209-t544 pages=209 -->
 indicateur transversal
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée | 2014 Prévision | 2015 Cible |
@@ -6920,9 +6920,9 @@ Efficience de la fonction ressources humaines : le résultat de 2012 est conform
 
 ### INDICATEUR 3.3 : Ratio d’efficience bureautique
 
+<!-- tableau id=p210-t206 pages=210 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p210-t206 pages=210 -->
 indicateur transversal
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée | 2014 Prévision | 2015 Cible |
@@ -6955,9 +6955,9 @@ L’indicateur relatif à l’efficience bureautique prend en compte la masse sa
 
 ### INDICATEUR 3.4 : Efficience de la gestion immobilière
 
+<!-- tableau id=p210-t628 pages=210 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p210-t628 pages=210 -->
 indicateur transversal
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée | 2014 Prévision | 2015 Cible |
@@ -6985,9 +6985,9 @@ Concernant l'efficience immobilière, les résultats en légère détérioration
 
 ### INDICATEUR 3.5 : Part des bénéficiaires de l’obligation d’emploi de personnes handicapées (loi N° 87-517 du 10 juillet 1987)
 
+<!-- tableau id=p211-t493 pages=211 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p211-t493 pages=211 -->
 indicateur transversal
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée | 2014 Prévision | 2015 Cible |
@@ -7008,9 +7008,9 @@ Les objectifs du ministère concernant le plan pluriannuel de recrutement de per
 
 ### INDICATEUR 3.6 : Indicateur transversal d’efficience de la fonction achats
 
+<!-- tableau id=p212-t157 pages=212 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p212-t157 pages=212 -->
 indicateur transversal
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée | 2014 Prévision | 2015 Cible |

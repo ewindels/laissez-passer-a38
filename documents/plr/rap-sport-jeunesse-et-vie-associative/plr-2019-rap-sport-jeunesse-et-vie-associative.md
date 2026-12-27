@@ -865,10 +865,10 @@ Jusqu’en 2019, le décompte du nombre de clubs sportifs garantissant l’accue
 <!-- p. 33 -->
 <!-- entete-page: PLR 2019 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 219 Sport 33 -->
 
-### INDICATEUR 1.2
+### INDICATEUR 1.2 Proportion des crédits de la part territoriale du CNDS affectée aux publics, territoires ou thématiques prioritaires
 
 <!-- tableau id=p033-t175 pages=33 -->
-Proportion des crédits de la part territoriale du CNDS affectée aux publics, territoires ou thématiques prioritaires (du point de vue de l'usager)
+(du point de vue de l'usager)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -936,10 +936,10 @@ Il est à noter que la part territoriale 2020 sera gérée via 2 dispositifs :
 
 ### Promouvoir la rigueur financière et l'efficacité des fédérations sportives
 
-### INDICATEUR 2.1
+### INDICATEUR 2.1 Nombre de fédérations sportives présentant une situation financière fragile ou dégradée
 
 <!-- tableau id=p034-t713 pages=34 -->
-Nombre de fédérations sportives présentant une situation financière fragile ou dégradée (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -968,10 +968,10 @@ Le champ de l’indicateur est limité aux fédérations bénéficiant d’un so
 
 Les données financières des fédérations agréées bénéficiant d’un soutien financier du ministère des sports sont communiquées au ministère dans les 6 mois suivant la clôture de leur exercice comptable. Les données de synthèse ne sont pas disponibles avant la fin du mois de septembre n+1. Les données présentées en réalisation d’une année n sont élaborées à partir des comptes financiers de l’année n-1. La situation financière des fédérations s’améliorant habituellement selon un processus continu, elles passent d’une situation dégradée à une situation fragile avant de se trouver dans une situation financière satisfaisante.
 
-### INDICATEUR 2.2
+### INDICATEUR 2.2 Indépendance financière des fédérations sportives
 
 <!-- tableau id=p035-t342 pages=35 -->
-Indépendance financière des fédérations sportives (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1055,10 +1055,10 @@ Le mode de calcul est basé sur la méthode universelle du tableau des médaille
 
 Cette méthode permet de disposer d’un indicateur annuel fondé sur un périmètre quasi constant. Le classement des nations dans chaque discipline du panel est calculé à partir du nombre de médailles obtenues avec un départage des ex-æquo en fonction du nombre de médailles d’or, puis d’argent et enfin de bronze.
 
-### INDICATEUR 3.2
+### INDICATEUR 3.2 Taux d'insertion professionnelle des sportif(ve)s de haut niveau
 
 <!-- tableau id=p037-t222 pages=37 -->
-Taux d'insertion professionnelle des sportif(ve)s de haut niveau (du point de vue de l'usager)
+(du point de vue de l'usager)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1311,10 +1311,10 @@ Au total les sortants de liste au 31/10/2017 représentent 1318 sportifs de haut
 
 ### Renforcer le respect de l'éthique dans le sport et préserver la santé des sportifs
 
-### INDICATEUR 4.1
+### INDICATEUR 4.1 Proportion de sportifs de haut niveau, des collectifs nationaux et espoirs ayant satisfait aux obligations de suivi médical complet
 
 <!-- tableau id=p042-t248 pages=42 -->
-Proportion de sportifs de haut niveau, des collectifs nationaux et espoirs ayant satisfait aux obligations de suivi médical complet (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1332,10 +1332,10 @@ Le recensement du nombre de sportif(ive)s de haut niveau, de sportif(ive)s des c
 
 Enfin, il est important de noter que 2 biais ne peuvent pas être évacués : le premier biais porte sur les sportifs mettant un terme à leur carrière en cours de saison et sur lesquels la fédération n’a aucun levier (cela peut représenter entre 1 et 15 personnes par an et par fédération). Le second biais est lié au nombre de sportifs qui sont inscrits en cours d’année au titre de l’additif du 1er  avril 2019 (représente une centaine de sportifs par an toutes fédérations confondues).
 
-### INDICATEUR 4.2
+### INDICATEUR 4.2 Nombre de contrôles hors compétition / nombre total de contrôles
 
 <!-- tableau id=p042-t564 pages=42 -->
-Nombre de contrôles hors compétition / nombre total de contrôles (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1373,10 +1373,10 @@ Pour les contrôles réalisés sur les sportifs de catégorie 2, pratiquant gén
 
 ### Adapter la formation aux évolutions des métiers
 
-### INDICATEUR 5.1
+### INDICATEUR 5.1 Proportion de diplômés qui occupent un emploi en rapport avec la qualification obtenue après la délivrance du diplôme
 
 <!-- tableau id=p043-t683 pages=43 -->
-Proportion de diplômés qui occupent un emploi en rapport avec la qualification obtenue après la délivrance du diplôme (du point de vue de l'usager)
+(du point de vue de l'usager)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3552,11 +3552,11 @@ Mode de calcul : nombre de missions démarrant en année n et issus des QPV /nom
 
 Les Quartiers Prioritaires de la Ville (PV) sont définis par la loi du 21 février 2014 de programmation pour la Ville et pour la cohésion urbaine.
 
-### INDICATEUR 1.2
-
-Part des jeunes ayant moins d'opportunité (JAMO) parmi les jeunes bénéficiaires d'un soutien de l'Office franco-allemand pour la jeunesse (OFAJ), de l'Office franco-québécois pour la jeunesse (OFQJ) et de l'Agence ERASMUS + France Jeunesse & Sport (AEFJS) (du point de vue du citoyen)
+### INDICATEUR 1.2 Part des jeunes ayant moins d'opportunité (JAMO) parmi les jeunes bénéficiaires d'un soutien de l'Office franco-allemand pour la jeunesse (OFAJ), de l'Office franco-québécois pour la jeunesse (OFQJ) et de l'Agence ERASMUS + France Jeunesse & Sport (AEFJS)
 
 <!-- tableau id=p094-t724 pages=94 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Part des jeunes ayant moins d’opportunité (JAMO) parmi les jeunes bénéficiaires d'un soutien de l'Office franco-allemand pour la jeunesse (OFAJ), de l'Office franco-québécois pour la jeunesse (OFQJ) et de l'Agence ERASMUS + France Jeunesse & Sport (AEFJS) | % | 26,6 | 28,3 | 27 | 28 | 29 | 26 |
@@ -3618,10 +3618,10 @@ L'incidence du corps européen de solidarité, dont la mise en œuvre a début
 
 ### Soutenir le développement de la vie associative
 
-### INDICATEUR 2.1
+### INDICATEUR 2.1 Proportion d'associations faiblement dotées en personnel salarié parmi celles ayant bénéficié d'une subvention versée par l'intermédiaire du FONJEP ou au titre du FDVA
 
 <!-- tableau id=p096-t533 pages=96 -->
-Proportion d'associations faiblement dotées en personnel salarié parmi celles ayant bénéficié d'une subvention versée par l'intermédiaire du FONJEP ou au titre du FDVA (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3677,10 +3677,10 @@ On constate en 2019 une réalisation à hauteur de 48 %, soit deux points au-de
 
 ### Renforcer le contrôle et le suivi des risques au sein des accueils collectifs de mineurs (ACM)
 
-### INDICATEUR 3.1
+### INDICATEUR 3.1 Rapport entre le nombre de contrôles effectués et le nombre d'accueils
 
 <!-- tableau id=p098-t208 pages=98 -->
-Rapport entre le nombre de contrôles effectués et le nombre d'accueils (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |

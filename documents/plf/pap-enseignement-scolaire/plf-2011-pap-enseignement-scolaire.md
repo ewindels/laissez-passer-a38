@@ -1023,9 +1023,9 @@ Cet objectif majeur de l’ensemble du programme traduit l’ambition de la comm
 
 ### INDICATEUR 1.1 : Proportion d’élèves maîtrisant, en fin d’école primaire, les compétences de base en français et en mathématiques
 
+<!-- tableau id=p042-t578 pages=42 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p042-t578 pages=42 -->
 indicateur de la mission
 
 |  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision actualisée | 2011 Prévision | 2013 Cible |
@@ -3373,9 +3373,9 @@ Cet objectif majeur du programme traduit l’ambition de la communauté national
 
 ### INDICATEUR 1.1 : Taux d’accès au baccalauréat
 
+<!-- tableau id=p120-t181 pages=120 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p120-t181 pages=120 -->
 indicateur de la mission
 
 |  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision actualisée | 2011 Prévision | 2013 Cible |
@@ -3417,9 +3417,9 @@ Précisions méthodologiques
 
 ### INDICATEUR 1.3 : Proportion des jeunes âgés de 20 à 24 ans possédant au moins un diplôme de fin de second cycle de l’enseignement secondaire
 
+<!-- tableau id=p121-t743 pages=121 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p121-t743 pages=121 -->
 indicateur de la mission
 
 |  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision actualisée | 2011 Prévision | 2013 Cible |
@@ -3466,9 +3466,9 @@ Source: estimations DEPP à partir des enquêtes Emploi de l'INSEE (moyennes ann
 
 ### INDICATEUR 1.4 : Taux d’accès au brevet
 
+<!-- tableau id=p122-t381 pages=122 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p122-t381 pages=122 -->
 indicateur de la mission
 
 |  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision actualisée | 2011 Prévision | 2013 Cible |
@@ -7746,9 +7746,9 @@ Source : MEN - DEPP Champ : Enseignements public + privé sous contrat, France m
 
 ### INDICATEUR 1.3 : Proportion d’élèves maîtrisant, en fin d’école primaire, les compétences de base en français et en mathématiques
 
+<!-- tableau id=p255-t469 pages=255 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p255-t469 pages=255 -->
 indicateur de la mission
 
 |  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision actualisée | 2011 Prévision | 2013 Cible |
@@ -7887,9 +7887,9 @@ La mise en œuvre de l’enquête est basée sur des procédures standardisées 
 
 ### INDICATEUR 2.4 : Taux d’accès au brevet
 
+<!-- tableau id=p259-t271 pages=259 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p259-t271 pages=259 -->
 indicateur de la mission
 
 |  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision actualisée | 2011 Prévision | 2013 Cible |
@@ -7930,9 +7930,9 @@ Mode de calcul 1. Il s’agit du rapport entre le nombre d’élèves inscrits d
 
 ### INDICATEUR 2.6 : Proportion des jeunes de 20-24 ans possédant au moins un diplôme de fin de second cycle de l’enseignement secondaire
 
+<!-- tableau id=p260-t313 pages=260 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p260-t313 pages=260 -->
 indicateur de la mission
 
 |  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision actualisée | 2011 Prévision | 2013 Cible |
@@ -7955,9 +7955,9 @@ Source : MEN - estimations DEPP à partir des enquêtes Emploi de l'INSEE (moyen
 
 ### INDICATEUR 2.7 : Taux d’accès au baccalauréat
 
+<!-- tableau id=p260-t606 pages=260 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p260-t606 pages=260 -->
 indicateur de la mission
 
 |  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision actualisée | 2011 Prévision | 2013 Cible |
@@ -12280,9 +12280,9 @@ Mode de calcul : le taux de réussite aux examens est le rapport entre le nombre
 
 ### INDICATEUR 1.2 : Taux d’insertion professionnelle
 
+<!-- tableau id=p372-t252 pages=372 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p372-t252 pages=372 -->
 indicateur de la mission
 
 |  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision actualisée | 2011 Prévision | 2013 Cible |

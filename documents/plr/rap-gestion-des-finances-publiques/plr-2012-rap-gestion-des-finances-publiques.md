@@ -717,9 +717,9 @@ DGFiP et ses partenaires (associations nationales d’élus locaux et Cour des c
 
 #### INDICATEUR 1.1 : Déploiement du guichet fiscal unifié
 
+<!-- tableau id=p027-t265 pages=27 -->
 (du point de vue de l’usager)
 
-<!-- tableau id=p027-t265 pages=27 -->
 indicateur de la mission
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision mi 2012 | 2012 Réalisation | 2013 Cible PAP 2012 |
@@ -3603,9 +3603,9 @@ La mise en place par la ministre chargée de la fonction publique de l'agenda so
 
 #### INDICATEUR 1.1 : Taux de mesures RGPP sur leur trajectoire nominale
 
+<!-- tableau id=p100-t265 pages=100 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p100-t265 pages=100 -->
 indicateur de la mission
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision mi 2012 | 2012 Réalisation | 2013 Cible PAP 2012 |
@@ -5625,9 +5625,9 @@ Source des données : Secrétariat général et directions concernées au sein d
 
 #### INDICATEUR 3.3 : Part des bénéficiaires de l’obligation d’emploi prévue par la loi n° 87-517 du 10 juillet 1987
 
+<!-- tableau id=p154-t169 pages=154 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p154-t169 pages=154 -->
 indicateur transversal
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision mi 2012 | 2012 Réalisation | 2013 Cible PAP 2012 |
@@ -5699,9 +5699,9 @@ Le suivi des projets et des montants des gains associés s'effectue grâce à l'
 
 #### INDICATEUR 5.2 : Ratio d’efficience de la gestion des ressources humaines
 
+<!-- tableau id=p156-t520 pages=156 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p156-t520 pages=156 -->
 indicateur transversal
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision mi 2012 | 2012 Réalisation | 2013 Cible PAP 2012 |
@@ -5726,9 +5726,9 @@ dans les domaines suivants : gestion administrative, formation, suivi des condit
 
 #### INDICATEUR 5.3 : Ratio d’efficience bureautique
 
+<!-- tableau id=p157-t157 pages=157 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p157-t157 pages=157 -->
 indicateur transversal
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision mi 2012 | 2012 Réalisation | 2013 Cible PAP 2012 |
@@ -5755,9 +5755,9 @@ Source des données : Secrétariat général après collecte des informations au
 
 #### INDICATEUR 5.4 : Efficience de la gestion immobilière
 
+<!-- tableau id=p157-t601 pages=157 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p157-t601 pages=157 -->
 indicateur transversal
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision mi 2012 | 2012 Réalisation | 2013 Cible PAP 2012 |
@@ -7820,9 +7820,9 @@ Le résultat de l’indicateur est en retrait, avec 4,6 millions d’articles sa
 
 #### INDICATEUR 2.1 : Délai moyen d’immobilisation des marchandises dédouanées dans la journée
 
+<!-- tableau id=p212-t411 pages=212 -->
 (du point de vue de l’usager)
 
-<!-- tableau id=p212-t411 pages=212 -->
 indicateur de la mission
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision mi 2012 | 2012 Réalisation | 2013 Cible PAP 2012 |
@@ -12853,9 +12853,9 @@ L’indicateur global est calculé à partir de trois ratios « engagements réa
 
 #### INDICATEUR 1.2 : Part des agents des filières administrative, sociale et technique bénéficiant d’une procédure de rémunération à la performance
 
+<!-- tableau id=p305-t527 pages=305 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p305-t527 pages=305 -->
 indicateur de la mission
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision mi 2012 | 2012 Réalisation | 2013 Cible PAP 2012 |

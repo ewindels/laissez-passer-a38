@@ -9243,9 +9243,9 @@ Le remplacement : le ministère s’est engagé à améliorer le remplacement de
 
 #### 2.1 – Efficience de la gestion des ressources humaines
 
+<!-- tableau id=p274-t184 pages=274 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p274-t184 pages=274 -->
 * "Efficience de la gestion des ressources humaines"
 
 |  | Unité | 2022 | 2023 | 2024 (Cible PAP 2024) | 2025 (Cible) | 2026 (Cible) | 2027 (Cible) |
@@ -9454,9 +9454,9 @@ Sous-indicateur « fonctionnement immobilier » La cible de coût moyen de fonct
 
 #### 3.2 – Ratio d'efficience bureautique
 
+<!-- tableau id=p279-t190 pages=279 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p279-t190 pages=279 -->
 * "Ratio d'efficience bureautique"
 
 |  | Unité | 2022 | 2023 | 2024 (Cible PAP 2024) | 2025 (Cible) | 2026 (Cible) | 2027 (Cible) |
@@ -9504,9 +9504,9 @@ Les cibles de coût par poste de travail 2025-2027 s’élèvent ainsi à 992 �
 
 #### 3.3 – Efficience de la gestion immobilière
 
+<!-- tableau id=p280-t190 pages=280 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p280-t190 pages=280 -->
 * "Efficience de la gestion immobilière"
 
 |  | Unité | 2022 | 2023 | 2024 (Cible PAP 2024) | 2025 (Cible) | 2026 (Cible) | 2027 (Cible) |
@@ -9589,9 +9589,9 @@ La cible 2025 du ratio de coût « entretien lourd/SUB » est estimée à 38,1 �
 
 #### 3.4 – Respect des coûts et délais des grands projets
 
+<!-- tableau id=p281-t650 pages=281 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p281-t650 pages=281 -->
 * "Respect des coûts et délais des grands projets"
 
 |  | Unité | 2022 | 2023 | 2024 (Cible PAP 2024) | 2025 (Cible) | 2026 (Cible) | 2027 (Cible) |
@@ -9648,9 +9648,9 @@ Le projet porte sur la rationalisation du parc immobilier de l’administration 
 
 #### 3.5 – Efficience de la fonction achat
 
+<!-- tableau id=p283-t190 pages=283 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p283-t190 pages=283 -->
 * "Efficience de la fonction achat"
 
 |  | Unité | 2022 | 2023 | 2024 (Cible PAP 2024) | 2025 (Cible) | 2026 (Cible) | 2027 (Cible) |

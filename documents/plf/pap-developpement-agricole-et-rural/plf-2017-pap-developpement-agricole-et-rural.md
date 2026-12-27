@@ -243,11 +243,11 @@ INDICATEUR 1.1 Pourcentage d'ETP consacrés aux thématiques "Conception et cond
 
 L’objectif principal du programme consiste à fournir aux agriculteurs les éléments à caractère scientifique, organisationnel et technique permettant de faire évoluer leur activité vers une agriculture performante, du point de vue économique, environnemental et sanitaire. Pour répondre à cet objectif, l’implication des organismes chargés du conseil aux agriculteurs est évaluée au travers des moyens humains qu’ils lui consacrent. L’indicateur mesure ainsi la part des effectifs en équivalents temps-plein (ETP) consacrée, par les organismes bénéficiaires du programme 775, aux deux thématiques prioritaires principales du Programme national de développement agricole et rural (PNDAR).
 
-### INDICATEUR 1.1
-
-Pourcentage d'ETP consacrés aux thématiques "Conception et conduite de systèmes de production basés sur les principes de l'agro-écologie", "Anticipation et adaptation aux dynamiques globales de changement" du Programme national de développement agricole et rural, par les organismes bénéficiaires du programme 775 (du point de vue du citoyen)
+### INDICATEUR 1.1 Pourcentage d'ETP consacrés aux thématiques "Conception et conduite de systèmes de production basés sur les principes de l'agro-écologie", "Anticipation et adaptation aux dynamiques globales de changement" du Programme national de développement agricole et rural, par les organismes bénéficiaires du programme 775
 
 <!-- tableau id=p016-t423 pages=16 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée | 2017 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Pourcentage d'ETP consacrés aux thématiques prioritaires du PNDAR par les organismes bénéficiaires du programme 775 | % | NC | 67,4 | NC | 66,3 | 66,4 | 55 |

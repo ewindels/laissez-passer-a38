@@ -944,9 +944,9 @@ Cet objectif majeur de l’ensemble du programme traduit l’ambition de la comm
 
 ### INDICATEUR 1.1 : Proportion d’élèves maîtrisant, en fin d’école primaire, les compétences de base en français et en mathématiques
 
+<!-- tableau id=p040-t590 pages=40 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p040-t590 pages=40 -->
 indicateur de la mission
 
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision actualisée | 2010 Prévision | 2011 Cible |
@@ -7116,9 +7116,9 @@ Source : MEN - DEPP Champ : Public + Privé sous contrat, France métropolitaine
 
 ### INDICATEUR 1.3 : Proportion d’élèves maîtrisant, en fin d’école primaire, les compétences de base en français et en mathématiques
 
+<!-- tableau id=p233-t530 pages=233 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p233-t530 pages=233 -->
 indicateur de la mission
 
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision actualisée | 2010 Prévision | 2011 Cible |

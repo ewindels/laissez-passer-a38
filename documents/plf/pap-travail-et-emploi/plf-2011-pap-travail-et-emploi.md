@@ -1036,9 +1036,9 @@ Dans le but d’améliorer l’accès à l’emploi durable, la diversité des o
 
 ### INDICATEUR 3.1 : Taux d’insertion dans l’emploi 6 mois après la sortie d’un contrat unique d’insertion
 
+<!-- tableau id=p037-t398 pages=37 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p037-t398 pages=37 -->
 indicateur de la mission
 
 |  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision actualisée | 2011 Prévision | 2013 Cible |
@@ -3585,9 +3585,9 @@ Numérateur : nombre de créations d’emplois (CDD – CDI – interim – cré
 
 ### INDICATEUR 3.2 : Taux de reclassement des salariés bénéficiaires d’une cellule de reclassement
 
+<!-- tableau id=p105-t719 pages=105 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p105-t719 pages=105 -->
 indicateur de la mission
 
 |  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision actualisée | 2011 Prévision | 2013 Cible |
@@ -3606,9 +3606,9 @@ Numérateur : nombre de salariés reclassés au bout de 12 mois (reclassement = 
 
 ### INDICATEUR 3.3 : Taux de reclassement à l’issue de la convention de reclassement personnalisé (CRP) et du contrat de transition professionnelle (CTP)
 
+<!-- tableau id=p106-t251 pages=106 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p106-t251 pages=106 -->
 indicateur de la mission
 
 |  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision actualisée | 2011 Prévision | 2013 Cible |
@@ -5661,9 +5661,9 @@ Le droit conventionnel est appelé à prendre une part accrue dans l’élaborat
 
 ### INDICATEUR 4.1 : Part des entreprises et des salariés concernés par une négociation collective
 
+<!-- tableau id=p164-t513 pages=164 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p164-t513 pages=164 -->
 indicateur de la mission
 
 |  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision actualisée | 2011 Prévision | 2013 Cible |

@@ -602,9 +602,9 @@ La maîtrise des délais de jugement constitue la préoccupation majeure de la j
 
 ### INDICATEUR 1.1 : Délai prévisible moyen de jugement des affaires en stock
 
+<!-- tableau id=p028-t316 pages=28 -->
 (du point de vue de l’usager)
 
-<!-- tableau id=p028-t316 pages=28 -->
 indicateur de la mission
 
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision actualisée | 2010 Prévision | 2011 Cible |
@@ -1998,9 +1998,9 @@ Sources des données : CESE
 
 ### INDICATEUR 1.3 : Relations avec le Parlement
 
+<!-- tableau id=p066-t701 pages=66 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p066-t701 pages=66 -->
 indicateur de la mission
 
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision actualisée | 2010 Prévision | 2011 Cible |
@@ -2728,9 +2728,9 @@ Pour la Cour : Le taux est constitué du rapport entre le nombre d'entités fais
 
 ### INDICATEUR 2.2 : Suivi par les juridictions financières des effets des travaux insérés dans leurs rapports publics
 
+<!-- tableau id=p089-t532 pages=89 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p089-t532 pages=89 -->
 indicateur de la mission
 
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision actualisée | 2010 Prévision | 2011 Cible |

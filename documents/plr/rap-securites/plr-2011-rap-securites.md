@@ -942,9 +942,9 @@ ACTION n° 06 : Commandement, ressources humaines et logistique
 
 ### INDICATEUR 1.1 : Évolution du nombre de crimes et délits en matière d’atteintes aux biens constatés en zone police
 
+<!-- tableau id=p032-t277 pages=32 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p032-t277 pages=32 -->
 indicateur de la mission
 
 |  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision mi 2011 | 2011 Réalisation | 2013 Cible PAP 2011 |
@@ -981,9 +981,9 @@ Les données relatives à la population métropolitaine en zone police sont obte
 
 ### INDICATEUR 1.2 : Évolution du nombre de crimes et délits en matière d’atteintes volontaires à l’intégrité physique des personnes constatés en zone police
 
+<!-- tableau id=p033-t169 pages=33 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p033-t169 pages=33 -->
 indicateur de la mission
 
 |  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision mi 2011 | 2011 Réalisation | 2013 Cible PAP 2011 |
@@ -1208,9 +1208,9 @@ Le recours aux compagnies républicaines de sécurité diminue mais reste import
 
 ### INDICATEUR 3.1 : Nombre d’accidents, des tués et des blessés (ATB) en zone Police
 
+<!-- tableau id=p038-t558 pages=38 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p038-t558 pages=38 -->
 indicateur de la mission
 
 |  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision mi 2011 | 2011 Réalisation | 2013 Cible PAP 2011 |
@@ -3766,9 +3766,9 @@ ACTION n° 05 : Exercice des missions militaires
 
 ### INDICATEUR 1.1 : Évolution du nombre de crimes et délits en matière d’atteintes aux biens constatés en zone gendarmerie
 
+<!-- tableau id=p109-t277 pages=109 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p109-t277 pages=109 -->
 indicateur de la mission
 
 |  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision mi 2011 | 2011 Réalisation | 2013 Cible PAP 2011 |
@@ -3784,9 +3784,9 @@ Le premier sous-indicateur permet de mesurer l’évolution annuelle du volume d
 
 ### INDICATEUR 1.2 : Évolution du nombre de crimes et délits en matière d’atteintes volontaires à l’intégrité physique des personnes constatés en zone gendarmerie
 
+<!-- tableau id=p109-t728 pages=109-110 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p109-t728 pages=109-110 -->
 indicateur de la mission
 
 |  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision mi 2011 | 2011 Réalisation | 2013 Cible PAP 2011 |
@@ -3979,9 +3979,9 @@ Le resserrement du volume des EGM, associé à un rythme d’emploi soutenu, ren
 
 ### INDICATEUR 3.1 : Nombre des accidents, des tués et des blessés (ATB) en zone Gendarmerie
 
+<!-- tableau id=p117-t497 pages=117 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p117-t497 pages=117 -->
 indicateur de la mission
 
 |  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision mi 2011 | 2011 Réalisation | 2013 Cible PAP 2011 |
@@ -4056,9 +4056,9 @@ L’objectif de renforcement de l’efficacité dans la lutte contre l’insécu
 
 ### INDICATEUR 4.1 : Taux détaillé d’élucidation (principaux indicateurs de la délinquance)
 
+<!-- tableau id=p121-t212 pages=121 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p121-t212 pages=121 -->
 indicateur de la mission
 
 |  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision mi 2011 | 2011 Réalisation | 2013 Cible PAP 2011 |

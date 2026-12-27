@@ -831,9 +831,9 @@ Ces nouveaux indicateurs permettront également de faire apparaître les domaine
 
 ### INDICATEUR 3.1 : Taux de disponibilité de la flotte du groupement d’hélicoptères
 
+<!-- tableau id=p030-t304 pages=30 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p030-t304 pages=30 -->
 indicateur de la mission
 
 |  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision mi 2011 | 2011 Réalisation | 2013 Cible PAP 2011 |
@@ -925,9 +925,9 @@ En 2011 : 12 260, dont 569 interventions à caractère urgent.
 
 ### INDICATEUR 4.2 : Délai moyen d’intervention sur colis piégé
 
+<!-- tableau id=p032-t157 pages=32 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p032-t157 pages=32 -->
 indicateur de la mission
 
 |  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision mi 2011 | 2011 Réalisation | 2013 Cible PAP 2011 |
@@ -2557,9 +2557,9 @@ La valeur prise par l’indicateur relatif à l’accidentologie des sapeurs-pom
 
 ### INDICATEUR 3.1 : Taux d’adhésion des SDIS à l’infrastructure complémentaire Acropol - Antares
 
+<!-- tableau id=p076-t237 pages=76 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p076-t237 pages=76 -->
 indicateur de la mission
 
 |  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision mi 2011 | 2011 Réalisation | 2013 Cible PAP 2011 |

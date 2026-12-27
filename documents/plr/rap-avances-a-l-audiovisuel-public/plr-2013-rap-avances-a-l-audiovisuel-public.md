@@ -415,9 +415,9 @@ L’exercice 2013 voit les recettes nettes disponibles de France Télévisions s
 
 ### INDICATEUR 2.1 : Audience des chaînes
 
+<!-- tableau id=p021-t237 pages=21 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p021-t237 pages=21 -->
 indicateur de la mission
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée PAP 2014 | 2013 Réalisation | 2015 Cible PAP 2013 |

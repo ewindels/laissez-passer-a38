@@ -784,9 +784,9 @@ Perspectives : poursuivre, et si possible, faire aboutir les négociations comme
 
 ### INDICATEUR 1.1 : Présence des Français et usage du français dans l’Union européenne
 
+<!-- tableau id=p032-t525 pages=32 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p032-t525 pages=32 -->
 indicateur de la mission
 
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision actualisée | 2010 Prévision | 2011 Cible |
@@ -1237,9 +1237,9 @@ L’amélioration de la qualité et de l’efficacité de l’outil diplomatique
 
 ### INDICATEUR 4.1 : Taux de dématérialisation des procédures
 
+<!-- tableau id=p042-t400 pages=42 -->
 (du point de vue de l’usager)
 
-<!-- tableau id=p042-t400 pages=42 -->
 indicateur de la mission
 
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision actualisée | 2010 Prévision | 2011 Cible |
@@ -3519,9 +3519,9 @@ Le développement d’une politique d’attractivité de la France en direction 
 
 ### INDICATEUR 2.1 : Nombre d’inscrits dans les cursus francophones
 
+<!-- tableau id=p103-t157 pages=103 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p103-t157 pages=103 -->
 indicateur de la mission
 
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision actualisée | 2010 Prévision | 2011 Cible |
@@ -3582,9 +3582,9 @@ Pour 2009, la suppression des anciens diplômes propres au réseau « Alliance f
 
 ### INDICATEUR 2.2 : Augmentation de l’attractivité de la France en direction des élites étrangères.
 
+<!-- tableau id=p104-t380 pages=104 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p104-t380 pages=104 -->
 indicateur de la mission
 
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision actualisée | 2010 Prévision | 2011 Cible |

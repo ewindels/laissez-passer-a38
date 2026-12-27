@@ -3962,9 +3962,9 @@ Les grandes unités de production s’engagent contractuellement auprès du mini
 
 ### INDICATEUR 1.1 : Renouvellement des bénéficiaires des dispositifs de soutien à la création
 
+<!-- tableau id=p122-t621 pages=122 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p122-t621 pages=122 -->
 indicateur de la mission
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |
@@ -6509,9 +6509,9 @@ Le ministère a donc mis en place en 2008 une première enquête, renouvelée an
 
 ### INDICATEUR 1.1 : Taux d’insertion professionnelle des diplômés de l’enseignement supérieur Culture
 
+<!-- tableau id=p196-t157 pages=196 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p196-t157 pages=196 -->
 indicateur de la mission
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |
@@ -6561,9 +6561,9 @@ Parallèlement aux diagnostics, des schémas directeurs dont la mise en œuvre d
 
 ### INDICATEUR 2.1 : Part des enfants et adolescents ayant bénéficié d’une action d’éducation artistique et culturelle
 
+<!-- tableau id=p198-t436 pages=198 -->
 (du point de vue de l’usager)
 
-<!-- tableau id=p198-t436 pages=198 -->
 indicateur de la mission
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |
@@ -6662,9 +6662,9 @@ Ont été comptabilisées les dépenses de fonctionnement courant sur l'action 2
 
 ### INDICATEUR 3.2 : Ratio d’efficience de la gestion des ressources humaines
 
+<!-- tableau id=p202-t157 pages=202 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p202-t157 pages=202 -->
 indicateur transversal
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |
@@ -6681,9 +6681,9 @@ Sources des données : service des ressources humaines
 
 ### INDICATEUR 3.3 : Ratio d’efficience bureautique
 
+<!-- tableau id=p202-t381 pages=202 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p202-t381 pages=202 -->
 indicateur transversal
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |
@@ -6714,9 +6714,9 @@ Source des données : Sous-direction des systèmes d’information
 
 ### INDICATEUR 3.4 : Efficience de la gestion immobilière
 
+<!-- tableau id=p202-t655 pages=202 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p202-t655 pages=202 -->
 indicateur transversal
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |
@@ -6738,9 +6738,9 @@ Les différents ratios utilisés reprennent les définitions établies par Franc
 
 ### INDICATEUR 3.5 : Part des bénéficiaires de l’obligation d’emploi de personnes handicapées (loi N° 87-517 du 10 juillet 1987)
 
+<!-- tableau id=p203-t259 pages=203 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p203-t259 pages=203 -->
 indicateur transversal
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |
@@ -6754,9 +6754,9 @@ NB : indicateur introduit au volet performances à l'occasion du PLF 2011 Périm
 
 ### INDICATEUR 3.6 : Indicateur transversal d’efficience de la fonction achats
 
+<!-- tableau id=p203-t447 pages=203 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p203-t447 pages=203 -->
 indicateur transversal
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |

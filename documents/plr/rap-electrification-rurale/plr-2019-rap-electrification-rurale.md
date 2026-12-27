@@ -382,10 +382,10 @@ Jusque dans le cadre du PAP 2016, la méthodologie de calcul proposée était fo
 
 Les deux indicateurs sont aujourd'hui calculés à partir des données issues des états d’achèvement des travaux renseignés par les AODE lors de la clôture des dossiers de renforcement. Ils correspondent à la moyenne des coûts effectivement constatés sur les opérations soldées durant l’année considérée.
 
-### INDICATEUR 1.2
+### INDICATEUR 1.2 Nombre de départs mal alimentés
 
 <!-- tableau id=p017-t492 pages=17 -->
-Nombre de départs mal alimentés (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -413,10 +413,10 @@ Le nombre de départs mal alimentés diminue régulièrement au fil des inventai
 
 ### Sécurisation des réseaux basse tension en fils nus
 
-### INDICATEUR 2.1
+### INDICATEUR 2.1 Nombre de km de fil nu
 
 <!-- tableau id=p018-t212 pages=18 -->
-Nombre de km de fil nu (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -430,10 +430,10 @@ Les chiffres 2017 et 2018 basés sur les stocks de l’inventaire 2017 (valeur d
 
 NB : l’inventaire des besoins en matière d’électrification rurale est effectué tous les deux ans conformément à l’article L.2224-31 du code général des collectivités territoriales. L’inventaire 2019 a été finalisé fin 2019.
 
-### INDICATEUR 2.2
+### INDICATEUR 2.2 Coût moyen du km de fil nu pris en charge par les aides du CAS FACE
 
 <!-- tableau id=p018-t410 pages=18 -->
-Coût moyen du km de fil nu pris en charge par les aides du CAS FACE (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1088,10 +1088,10 @@ Commentaires techniques
 
 L’examen des dossiers s’effectue au cas par cas en comité restreint, sur la base de l’instruction technico-économique des différentes solutions de raccordement. L’aide accordée est fixée dans la limite de 80 % au regard des autres sources de contribution.
 
-### INDICATEUR 1.2
+### INDICATEUR 1.2 Sites isolés ayant bénéficié d'une desserte en électricité en outre-mer
 
 <!-- tableau id=p035-t495 pages=35 -->
-Sites isolés ayant bénéficié d'une desserte en électricité en outre-mer (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |

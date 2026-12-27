@@ -859,9 +859,9 @@ ACTION n° 07 : Personnels en situations diverses
 
 #### INDICATEUR 1.1 : Proportion d’élèves maîtrisant, en fin d’école primaire, les compétences de base en français et en mathématiques
 
+<!-- tableau id=p035-t294 pages=35 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p035-t294 pages=35 -->
 indicateur de la mission
 
 |  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision mi 2011 | 2011 Réalisation | 2013 Cible PAP 2011 |
@@ -2970,9 +2970,9 @@ ACTION n° 13 : Personnels en situations diverses
 
 #### INDICATEUR 1.1 : Taux d’accès au baccalauréat
 
+<!-- tableau id=p089-t277 pages=89 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p089-t277 pages=89 -->
 indicateur de la mission
 
 |  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision mi 2011 | 2011 Réalisation | 2013 Cible PAP 2011 |
@@ -3031,9 +3031,9 @@ Cet indicateur est destiné à vérifier, dans une optique de démocratisation d
 
 #### INDICATEUR 1.3 : Proportion des jeunes âgés de 20 à 24 ans possédant au moins un diplôme de fin de second cycle de l’enseignement secondaire
 
+<!-- tableau id=p091-t169 pages=91 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p091-t169 pages=91 -->
 indicateur de la mission
 
 |  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision mi 2011 | 2011 Réalisation | 2013 Cible PAP 2011 |
@@ -3064,9 +3064,9 @@ Cet indicateur n’a pas été retenu par l’Union européenne dans le cadre de
 
 #### INDICATEUR 1.4 : Taux d’accès au brevet
 
+<!-- tableau id=p091-t513 pages=91 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p091-t513 pages=91 -->
 indicateur de la mission
 
 |  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision mi 2011 | 2011 Réalisation | 2013 Cible PAP 2011 |
@@ -7789,9 +7789,9 @@ Mode de calcul :
 
 #### INDICATEUR 1.3 : Proportion d’élèves maîtrisant, en fin d’école primaire, les compétences de base en français et en mathématiques
 
+<!-- tableau id=p211-t283 pages=211 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p211-t283 pages=211 -->
 indicateur de la mission
 
 |  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision mi 2011 | 2011 Réalisation | 2013 Cible PAP 2011 |
@@ -7955,9 +7955,9 @@ L’enquête PISA ayant lieu tous les 3 ans, par convention, les résultats de l
 
 #### INDICATEUR 2.4 : Taux d’accès au brevet
 
+<!-- tableau id=p214-t724 pages=214 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p214-t724 pages=214 -->
 indicateur de la mission
 
 |  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision mi 2011 | 2011 Réalisation | 2013 Cible PAP 2011 |
@@ -7998,9 +7998,9 @@ Source : MENJVA - DEPP Champ : enseignement privé sous contrat, France métropo
 
 #### INDICATEUR 2.6 : Proportion des jeunes de 20-24 ans possédant au moins un diplôme de fin de second cycle de l’enseignement secondaire
 
+<!-- tableau id=p215-t728 pages=215-216 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p215-t728 pages=215-216 -->
 indicateur de la mission
 
 |  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision mi 2011 | 2011 Réalisation | 2013 Cible PAP 2011 |
@@ -8028,9 +8028,9 @@ Cet indicateur n’a pas été retenu par l’Union européenne dans le cadre de
 
 #### INDICATEUR 2.7 : Taux d’accès au baccalauréat
 
+<!-- tableau id=p216-t406 pages=216 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p216-t406 pages=216 -->
 indicateur de la mission
 
 |  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision mi 2011 | 2011 Réalisation | 2013 Cible PAP 2011 |
@@ -13521,9 +13521,9 @@ L'ensemble des sous-indicateurs ne peut être détaillé en prévision. Hormis l
 
 #### INDICATEUR 1.2 : Taux d’insertion professionnelle
 
+<!-- tableau id=p350-t566 pages=350 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p350-t566 pages=350 -->
 indicateur de la mission
 
 |  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision mi 2011 | 2011 Réalisation | 2013 Cible PAP 2011 |

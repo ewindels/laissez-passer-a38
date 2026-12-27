@@ -2908,9 +2908,9 @@ Ainsi :
 
 #### INDICATEUR 1.1 : Pourcentage des ressources du Fonds d’Epargne employé au financement du logement social
 
+<!-- tableau id=p111-t169 pages=111 -->
 (du point de vue de l’usager)
 
-<!-- tableau id=p111-t169 pages=111 -->
 indicateur de la mission
 
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision actualisée | 2010 Prévision | 2011 Cible |

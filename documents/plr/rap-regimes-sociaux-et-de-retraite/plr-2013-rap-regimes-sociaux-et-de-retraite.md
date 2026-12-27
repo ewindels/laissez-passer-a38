@@ -351,9 +351,9 @@ Source des données : CPRP SNCF. Mode de calcul : rapport entre l’ensemble des
 
 ### INDICATEUR 2.2 : Coût unitaire d’une primo liquidation de pensions retraite
 
+<!-- tableau id=p016-t157 pages=16 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p016-t157 pages=16 -->
 indicateur de la mission
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée PAP 2014 | 2013 Réalisation | 2015 Cible PAP 2013 |
@@ -421,9 +421,9 @@ Source des données : CRP RATP. Mode de calcul : rapport entre les frais de pers
 
 ### INDICATEUR 3.2 : Coût unitaire d’une primo liquidation de pensions retraite
 
+<!-- tableau id=p017-t416 pages=17 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p017-t416 pages=17 -->
 indicateur de la mission
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée PAP 2014 | 2013 Réalisation | 2015 Cible PAP 2013 |
@@ -984,9 +984,9 @@ Dans le cadre de l’optimisation de la gestion, les résultats obtenus en mati�
 
 ### INDICATEUR 1.1 : Coût unitaire d’une primo liquidation de pension retraite
 
+<!-- tableau id=p031-t265 pages=31 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p031-t265 pages=31 -->
 indicateur de la mission
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée PAP 2014 | 2013 Réalisation | 2015 Cible PAP 2013 |
@@ -1702,9 +1702,9 @@ Les régimes spéciaux de retraite concernés par ce programme ont pour caracté
 
 ### INDICATEUR 1.1 : Coût unitaire d’une primo liquidation de pensions (tous droits)
 
+<!-- tableau id=p051-t265 pages=51 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p051-t265 pages=51 -->
 indicateur de la mission
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée PAP 2014 | 2013 Réalisation | 2015 Cible PAP 2013 |

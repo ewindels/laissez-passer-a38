@@ -665,10 +665,10 @@ Les objectifs stratégiques de Pôle emploi sont définis dans le cadre de la co
 <!-- p. 25 -->
 <!-- entete-page: PLR 2019 OBJECTIFS ET INDICATEURS DE PERFORMANCE Accès et retour à l'emploi Programme n° 102 25 -->
 
-### INDICATEUR 1.2
+### INDICATEUR 1.2 Taux de retour à l'emploi de tous les publics
 
 <!-- tableau id=p025-t163 pages=25 -->
-Taux de retour à l'emploi de tous les publics (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -737,10 +737,10 @@ Les données issues de l'enquête sont disponibles à partir d'avril de l'année
 
 ### Améliorer l'efficacité du service rendu à l'usager par Pôle emploi
 
-### INDICATEUR 2.1
+### INDICATEUR 2.1 Taux d'accès à l'emploi durable 6 mois après la fin d'une formation prescrite par Pôle emploi
 
 <!-- tableau id=p026-t569 pages=26 -->
-Taux d'accès à l'emploi durable 6 mois après la fin d'une formation prescrite par Pôle emploi (du point de vue de l'usager)
+(du point de vue de l'usager)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -784,10 +784,10 @@ Pour information, les cibles annuelles sont fixées par le comité de suivi de l
 
 Les objectifs stratégiques de Pôle emploi sont définis dans le cadre de la convention tripartite État-Unédic-Pôle emploi 2019-2022. Cette convention liste des indicateurs stratégiques et les cibles associés pour la période (avec soit des cibles annuelles, soit des cibles à horizon 2022). Or, la négociation de cette convention a été finalisée après la rédaction du PAP 2019 et du PAP 2020, qui fixaient respectivement les cibles 2019 et 2020. En conséquence, la cible 2018 a été reprise à l'identique dans le cadre des travaux du PAP 2019 et, à ce jour, aucune cible 2020 n'a été définie. Les indicateurs, leurs modalités de calcul et les cibles associées seront révisés en lien avec le nouveau tableau d'indicateurs de la convention tripartite 2019-2022 à l'occasion du PAP 2021.
 
-### INDICATEUR 2.2
+### INDICATEUR 2.2 Taux de satisfaction des services rendus par Pôle Emploi aux usagers
 
 <!-- tableau id=p027-t436 pages=27 -->
-Taux de satisfaction des services rendus par Pôle Emploi aux usagers (du point de vue de l'usager)
+(du point de vue de l'usager)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -861,10 +861,10 @@ Les deux cibles associées à cet indicateur sont largement dépassées.
 
 ### Mobiliser au mieux les outils d'insertion professionnelle au bénéfice des personnes les plus éloignées du marché du travail
 
-### INDICATEUR 3.1
+### INDICATEUR 3.1 Taux d'insertion dans l'emploi 6 mois après la sortie d'un contrat aidé
 
 <!-- tableau id=p029-t224 pages=29 -->
-Taux d'insertion dans l'emploi 6 mois après la sortie d'un contrat aidé (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -902,10 +902,10 @@ Pour les travailleurs handicapés, le Cerfa permet d’identifier les personnes 
 <!-- p. 30 -->
 <!-- entete-page: 30 Accès et retour à l'emploi Programme n° 102 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2019 -->
 
-### INDICATEUR 3.2
+### INDICATEUR 3.2 Taux d'insertion dans l'emploi à la sortie des structures d'insertion par l'activité économique
 
 <!-- tableau id=p030-t163 pages=30 -->
-Taux d'insertion dans l'emploi à la sortie des structures d'insertion par l'activité économique (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -954,10 +954,10 @@ Précision sur les choix méthodologiques de décompte des salariés sortants :
 <!-- p. 31 -->
 <!-- entete-page: PLR 2019 OBJECTIFS ET INDICATEURS DE PERFORMANCE Accès et retour à l'emploi Programme n° 102 31 -->
 
-### INDICATEUR 3.3
+### INDICATEUR 3.3 Taux de retour à l'emploi durable des travailleurs handicapés suivis par le service public de l'emploi
 
 <!-- tableau id=p031-t175 pages=31 -->
-Taux de retour à l'emploi durable des travailleurs handicapés suivis par le service public de l'emploi (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -997,10 +997,10 @@ Points d'attention :
 
 - Les deux ratios Pôle emploi et Cap emploi ne sont pas comparables. D'une part, ils sont issus de sources différentes (données d'enquête pour l'un, données extraites d'un système d'information de suivi pour l'autre). D'autre part, ils rapportent le nombre de retours à l'emploi durable à deux données différentes : le nombre de bénéficiaires de l'obligation d'emploi des travailleurs handicapés (BOETH) inscrits sur les listes de Pôle emploi (leur repérage est imparfait car le statut est déclaratif) et le nombre de BOETH accompagnés par les Cap emploi durant l'année. Un biais important consiste dans le fait que tous les demandeurs d'emploi BOETH ne font pas systématiquement l'objet d'un accompagnement par Pôle emploi et peuvent bénéficier d'un accompagnement par les Cap emploi dans le cadre de la cotraitance.
 
-### INDICATEUR 3.4
+### INDICATEUR 3.4 Taux de sortie positive vers l'emploi et l'autonomie des jeunes ayant bénéficié de la Garantie jeunes
 
 <!-- tableau id=p031-t668 pages=31 -->
-Taux de sortie positive vers l'emploi et l'autonomie des jeunes ayant bénéficié de la Garantie jeunes (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3229,10 +3229,10 @@ L'objectif cible pour 2020 est maintenu car cet objectif semble à ce stade atte
 
 ### Sécuriser l'emploi par l'anticipation des mutations économiques
 
-### INDICATEUR 2.1
+### INDICATEUR 2.1 Taux de satisfaction des entreprises bénéficiaires d'actions mises en oeuvre dans le cadre d'un accord ADEC
 
 <!-- tableau id=p087-t629 pages=87 -->
-Taux de satisfaction des entreprises bénéficiaires d'actions mises en oeuvre dans le cadre d'un accord ADEC (du point de vue de l'usager)
+(du point de vue de l'usager)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3252,10 +3252,10 @@ Dénominateur: nombre total d'entreprises ayant répondu.
 <!-- p. 88 -->
 <!-- entete-page: 88 Accompagnement des mutations économiques et développement de l'emploi Programme n° 103 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2019 -->
 
-### INDICATEUR 2.2
+### INDICATEUR 2.2 Part des entreprises de moins de 50 salariés parmi celles ayant eu recours à l'activité partielle
 
 <!-- tableau id=p088-t169 pages=88 -->
-Part des entreprises de moins de 50 salariés parmi celles ayant eu recours à l'activité partielle (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3299,10 +3299,10 @@ D'une manière plus générale, on constate une baisse des demandes d'activité 
 
 ### Contribuer à la revitalisation des territoires et au reclassement des salariés licenciés pour motif économique
 
-### INDICATEUR 3.1
+### INDICATEUR 3.1 Taux d'appropriation de la revitalisation par les entreprises
 
 <!-- tableau id=p089-t284 pages=89 -->
-Taux d'appropriation de la revitalisation par les entreprises (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3322,10 +3322,10 @@ Indicateurs taux de recouvrement par le Trésor Public: nombre de titres de perc
 
 Indicateur taux de recours: seuls sont comptabilisées les recours juridictionnels, par les recours hiérarchiques.
 
-### INDICATEUR 3.2
+### INDICATEUR 3.2 Taux de reclassement à l'issue des dispositifs d'accompagnement des licenciés économiques
 
 <!-- tableau id=p089-t548 pages=89 -->
-Taux de reclassement à l'issue des dispositifs d'accompagnement des licenciés économiques (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3369,10 +3369,10 @@ La réalisation 2019 (31,75 %) est en légère augmentation par rapport à 2018
 
 ### Faciliter l'insertion dans l'emploi par le développement de l'alternance et des titres professionnels
 
-### INDICATEUR 4.1
+### INDICATEUR 4.1 Taux d'insertion dans l'emploi des salariés ayant bénéficié d'un contrat d'apprentissage
 
 <!-- tableau id=p090-t581 pages=90 -->
-Taux d'insertion dans l'emploi des salariés ayant bénéficié d'un contrat d'apprentissage (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3409,10 +3409,10 @@ Source des données : Système d’information sur la formation des apprentis (S
 
 Mode de calcul : répartition des effectifs d’apprentis selon le niveau de formation suivie. Ont été pris en compte dans le calcul de ce sous-indicateur les apprentis préparant un diplôme ou un titre à finalité professionnelle équivalent au plus au baccalauréat professionnel, enregistré au répertoire national des certifications professionnelles mentionné à l’article L.335-6 du code de l’éducation.
 
-### INDICATEUR 4.2
+### INDICATEUR 4.2 Taux d'insertion dans l'emploi des salariés ayant bénéficié d'un contrat de professionnalisation
 
 <!-- tableau id=p091-t389 pages=91 -->
-Taux d'insertion dans l'emploi des salariés ayant bénéficié d'un contrat de professionnalisation (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3435,10 +3435,10 @@ L’indicateur relatif à l’année n concerne les sortants de l’année n.
 
 Point d'attention:  les données ne sont exceptionnellement pas produites dans le même calendrier par la Dares. Par conséquent, la donnée 2019 n'est pas encore disponible.
 
-### INDICATEUR 4.3
+### INDICATEUR 4.3 Taux de satisfaction des entreprises ayant embauché au moins un salarié titulaire d'un titre professionnel du Ministère en charge de l'Emploi
 
 <!-- tableau id=p091-t716 pages=91 -->
-Taux de satisfaction des entreprises ayant embauché au moins un salarié titulaire d'un titre professionnel du Ministère en charge de l'Emploi (du point de vue de l'usager)
+(du point de vue de l'usager)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3491,10 +3491,10 @@ Cet indicateur s’évalue grâce à une enquête annuelle réalisée par l’AF
 
 ### Edifier une société de compétences : contribution du Programme d'investissements dans les compétences (PIC)
 
-### INDICATEUR 5.1
+### INDICATEUR 5.1 Part des personnes en recherche d'emploi bénéficiaires de la formation professionnelle
 
 <!-- tableau id=p093-t383 pages=93 -->
-Part des personnes en recherche d'emploi bénéficiaires de la formation professionnelle (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3517,11 +3517,11 @@ Point de vigilance :
 
 - Ce n’est pas le nombre de personnes qui est pris en compte mais le nombre de formations. Une personne peut en effet suivre plusieurs formations la même année.
 
-### INDICATEUR 5.2
-
-Part des personnes en recherche d'emploi peu ou faiblement qualifiés (sans diplôme ou titulaire d'un diplôme de niveau IV et inférieur) bénéficiaires d'au moins une action de formation professionnelle (du point de vue du citoyen)
+### INDICATEUR 5.2 Part des personnes en recherche d'emploi peu ou faiblement qualifiés (sans diplôme ou titulaire d'un diplôme de niveau IV et inférieur) bénéficiaires d'au moins une action de formation professionnelle
 
 <!-- tableau id=p093-t671 pages=93 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Par rapport à l'ensemble des bénéficiaires de la formation professionnelle | % | 54,2 | 55 | 58 | 57 | 54 | 62 |
@@ -6016,10 +6016,10 @@ Cette progression depuis 2016 se traduit aujourd'hui par des résultats désorma
 
 ### Contribuer à la prévention et à la réduction des risques professionnels
 
-### INDICATEUR 2.1
+### INDICATEUR 2.1 Part du temps opérationnel de l'ANACT consacré au plan santé au travail
 
 <!-- tableau id=p157-t368 pages=157 -->
-Part du temps opérationnel de l'ANACT consacré au plan santé au travail (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6034,10 +6034,10 @@ Mode de calcul de l’indicateur 2019  : Il s’agit de la proportion de temps 
 
 Les données sont extraites de l’outil de gestion analytique du temps Saraweb commun à l’ANACT et aux ARACT.
 
-### INDICATEUR 2.2
+### INDICATEUR 2.2 Part des interventions "amiante" des services de l'inspection du travail sur l'ensemble des interventions
 
 <!-- tableau id=p157-t609 pages=157 -->
-Part des interventions "amiante" des services de l'inspection du travail sur l'ensemble des interventions (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6119,10 +6119,10 @@ L’enquête ACEMO est réalisée dans le courant de l’année N et porte sur l
 
 En raison du délai de traitement des informations sur ce champ d’investigation, au RAP de l'année N, les résultats ne peuvent être communiqués que pour l’année N-1.
 
-### INDICATEUR 3.2
+### INDICATEUR 3.2 Délai d'extension par l'administration du travail des accords de branche
 
 <!-- tableau id=p159-t532 pages=159 -->
-Délai d'extension par l'administration du travail des accords de branche (du point de vue de l'usager)
+(du point de vue de l'usager)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6160,10 +6160,10 @@ Bien qu’inférieure aux prévisions actualisées, la part des accords de branc
 
 ### Lutter efficacement contre le travail illégal et la fraude au détachement
 
-### INDICATEUR 4.1
+### INDICATEUR 4.1 Part des interventions des services de l'inspection du travail en matière de lutte contre le travail illégal
 
 <!-- tableau id=p160-t646 pages=160 -->
-Part des interventions des services de l'inspection du travail en matière de lutte contre le travail illégal (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6184,10 +6184,10 @@ Mode de calcul : sous-indicateur 1 : Nombre total d’interventions sur la LTI
 
 Sous-indicateur 2 : Nombre d’interventions sur la LTI ayant conduit à PV par rapport au nombre total d’interventions en LTI
 
-### INDICATEUR 4.2
+### INDICATEUR 4.2 Part des interventions des services de l'inspection du travail en matière de lutte contre les fraudes au détachement
 
 <!-- tableau id=p161-t221 pages=161 -->
-Part des interventions des services de l'inspection du travail en matière de lutte contre les fraudes au détachement (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7335,10 +7335,10 @@ L’effectif géré est l’effectif sous plafond d’emplois intégralement gé
 
 A noter que la méthodologie interministérielle exclut de l’assiette des effectifs gérés les agents mis à disposition d’autres administrations ou affectés auprès d’opérateurs, notamment auprès des agences régionales de santé (ARS) alors même que les services gestionnaires RH gèrent une partie des effectifs de ces dernières. Les données n’intègrent pas non plus la population des ATSS (personnels administratifs, techniques de service social et de santé présents dans le secteur jeunesse et sport) qui relèvent pour leur gestion du ministère de l’éducation nationale. Du fait de cette méthodologie, seuls 64,3 % des agents effectivement gérés sont pris en compte dans le ratio en 2019. Par conséquent, comme le prévoient les instructions ministérielles, l’effectif gérant est minoré par application d’un coefficient de 64,3 % à l’ensemble de l’effectif.
 
-### INDICATEUR 1.2
+### INDICATEUR 1.2 Part des bénéficiaires de l'obligation d'emploi prévue par la loi n° 87-517 du 10 juillet 1987
 
 <!-- tableau id=p192-t630 pages=192 -->
-Part des bénéficiaires de l'obligation d'emploi prévue par la loi n° 87-517 du 10 juillet 1987 (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7399,10 +7399,10 @@ Dans le cadre plus global de la politique interne de promotion de la diversité 
 
 ### Accroître l'efficience de la gestion des moyens
 
-### INDICATEUR 2.1
+### INDICATEUR 2.1 Ratio d'efficience bureautique
 
 <!-- tableau id=p194-t464 pages=194 -->
-Ratio d'efficience bureautique (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7429,10 +7429,10 @@ Le numérateur couvre également les coûts internes (titre 2) de support et de 
 <!-- p. 195 -->
 <!-- entete-page: PLR 2019 Conception gestion et évaluation des politiques de l'emploi et du travail OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 155 195 -->
 
-### INDICATEUR 2.2
+### INDICATEUR 2.2 Efficience de la gestion immobilière
 
 <!-- tableau id=p195-t163 pages=195 -->
-Efficience de la gestion immobilière (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7448,10 +7448,10 @@ Mode de calcul : Les coûts d’entretien courant recouvrent les interventions r
 
 Les données relatives aux surfaces sont établies conformément aux règles fixées dans le cadre de l’élaboration des schémas pluriannuels de stratégie immobilière.
 
-### INDICATEUR 2.3
+### INDICATEUR 2.3 Efficience de la fonction achat
 
 <!-- tableau id=p195-t439 pages=195 -->
-Efficience de la fonction achat (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7469,10 +7469,10 @@ Pour 2019, la conférence des achats de l’État du 19 novembre 2018 a validé 
 <!-- p. 196 -->
 <!-- entete-page: 196 Conception gestion et évaluation des politiques de l'emploi et du travail Programme n° 155 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2019 -->
 
-### INDICATEUR 2.4
+### INDICATEUR 2.4 Respect des coûts et délais des grands projets
 
 <!-- tableau id=p196-t158 pages=196 -->
-Respect des coûts et délais des grands projets (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 | Taux d'écart calendaire agrégé (projets immobiliers) › Taux d'écart budgétaire agrégé (projets immobiliers) | Unité › % | 2017 Réalisation › Sans objet | 2018 Réalisation › Sans objet | 2019 Prévision PAP 2019 › Sans objet | 2019 Prévision actualisée › Sans objet | 2019 Réalisation › Sans objet | 2020 Cible PAP 2019 › Sans objet |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7548,10 +7548,10 @@ En outre, aucun nouveau projet n’a été retenu par la DNUM pour 2020.
 
 ### Améliorer la qualité du service rendu dans les autres fonctions transversales
 
-### INDICATEUR 3.1
+### INDICATEUR 3.1 Part des publications programmées diffusées au plus tard le mois suivant la date indiquée
 
 <!-- tableau id=p198-t296 pages=198 -->
-Part des publications programmées diffusées au plus tard le mois suivant la date indiquée (du point de vue de l'usager)
+(du point de vue de l'usager)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7564,10 +7564,10 @@ Sources des données : Direction de l’animation de la recherche, des études 
 
 Mode de calcul  : L’indicateur mesure, pour les publications faisant l’objet d’une programmation, le respect du calendrier mis en ligne en début d’année. Sa valeur correspond à la part des publications diffusées au plus tard le mois suivant la date programmée par rapport au total des publications programmées. La publication est donc considérée comme ayant respecté la programmation initiale si elle a été publiée, à un mois près, le mois annoncé dans le calendrier.
 
-### INDICATEUR 3.2
+### INDICATEUR 3.2 Notoriété des travaux d'études, statistiques, recherche et évaluation
 
 <!-- tableau id=p198-t512 pages=198 -->
-Notoriété des travaux d'études, statistiques, recherche et évaluation (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |

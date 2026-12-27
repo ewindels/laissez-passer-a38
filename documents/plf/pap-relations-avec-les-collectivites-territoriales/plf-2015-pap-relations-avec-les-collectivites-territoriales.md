@@ -298,9 +298,9 @@ L’efficacité des dotations d’équipement de l’État aux collectivités te
 
 ### INDICATEUR 1.1 : Pourcentage de projets bénéficiant d’un taux de subvention compris entre 25% et 35%
 
+<!-- tableau id=p017-t392 pages=17 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p017-t392 pages=17 -->
 indicateur de la mission
 
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée | 2015 Prévision | 2017 Cible |
@@ -1314,9 +1314,9 @@ L’objectif de péréquation des ressources financières des collectivités loc
 
 ### INDICATEUR 2.1 : Volumes financiers relatifs consacrés à la péréquation verticale
 
+<!-- tableau id=p054-t448 pages=54 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p054-t448 pages=54 -->
 indicateur de la mission
 
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée | 2015 Prévision | 2017 Cible |
@@ -1345,9 +1345,9 @@ La progression des valeurs cibles de la prévision 2015 et de la cible 2017 trad
 
 ### INDICATEUR 2.2 : Volumes financiers relatifs consacrés à la péréquation horizontale
 
+<!-- tableau id=p055-t217 pages=55 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p055-t217 pages=55 -->
 indicateur de la mission
 
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée | 2015 Prévision | 2017 Cible |

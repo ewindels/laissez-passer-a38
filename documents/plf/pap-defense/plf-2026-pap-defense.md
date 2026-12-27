@@ -8146,9 +8146,9 @@ L’objectif est de suivre le respect des engagements en termes de coûts et de 
 
 #### 2.1 – Respect des délais et des coûts des grands projets d'infrastructure
 
+<!-- tableau id=p202-t320 pages=202 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p202-t320 pages=202 -->
 * "Respect des coûts et délais des grands projets"
 
 |  | Unité | 2023 | 2024 | 2025 (Cible PAP 2025) | 2026 (Cible) | 2027 (Cible) | 2028 (Cible) |
@@ -8188,9 +8188,9 @@ L’objectif est de maîtriser le développement des nouveaux projets par un pil
 
 #### 3.1 – Respect des délais et des coûts des projets informatiques
 
+<!-- tableau id=p203-t270 pages=203 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p203-t270 pages=203 -->
 * "Respect des coûts et délais des grands projets"
 
 |  | Unité | 2023 | 2024 | 2025 (Cible PAP 2025) | 2026 (Cible) | 2027 (Cible) | 2028 (Cible) |
@@ -8232,9 +8232,9 @@ Cet objectif décline autour de deux axes l’efficience des fonctions transvers
 
 #### 4.1 – Efficience immobilière du site de Balard
 
+<!-- tableau id=p204-t203 pages=204 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p204-t203 pages=204 -->
 * "Efficience de la gestion immobilière"
 
 |  | Unité | 2023 | 2024 | 2025 (Cible PAP 2025) | 2026 (Cible) | 2027 (Cible) | 2028 (Cible) |
@@ -8260,9 +8260,9 @@ L’évolution des cibles traduit principalement l’échéancier de paiement de
 
 #### 4.2 – Efficience de la fonction achat
 
+<!-- tableau id=p204-t615 pages=204 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p204-t615 pages=204 -->
 * "Efficience de la fonction achat"
 
 |  | Unité | 2023 | 2024 | 2025 (Cible PAP 2025) | 2026 (Cible) | 2027 (Cible) | 2028 (Cible) |

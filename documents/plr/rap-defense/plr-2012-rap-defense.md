@@ -4062,9 +4062,9 @@ La tenue du contrat protection a été satisfaisante en 2012, les prévisions an
 
 ### INDICATEUR 5.1 : Capacité des armées à intervenir dans une situation mettant en jeu la sécurité de la France
 
+<!-- tableau id=p107-t224 pages=107 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p107-t224 pages=107 -->
 indicateur de la mission
 
 | Armée de terre › Marine › Armée de l’air | Unité › % | 2010 Réalisation › 98,6/100/95 › 53/79/32 › 69/77/60/57 | 2011 Réalisation › 98,5/100/82,6 › 67/100/33/50 › 81/53/69/80 | 2012 Prévision PAP 2012 › 98,5/100/82,5 › 70/66/64/50 › 65/65/65/60 | 2012 Prévision mi 2012 › 98,5/100/80 › 66/68/25/45 › 60/49/68/59 | 2012 Réalisation › 98/100/80 › 59/63/30/48 › 61/50/58/53 | 2013 Cible PAP 2012 › 100/100/82,5 › 75/75/50/50 › 65/65/65/65 |
@@ -8637,9 +8637,9 @@ La maîtrise des coûts. Les principaux postes de dépenses liés aux opération
 
 ### INDICATEUR 1.1 : Taux d’évolution des opérations d’infrastructure programmées
 
+<!-- tableau id=p229-t277 pages=229 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p229-t277 pages=229 -->
 indicateur de la mission
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision mi 2012 | 2012 Réalisation | 2013 Cible PAP 2012 |
@@ -8842,9 +8842,9 @@ Sources des données : le nombre de reclassés ainsi que les coûts de la reconv
 
 ### INDICATEUR 5.3 : Part des bénéficiaires de l’obligation d’emploi prévue par la loi n°87-517 du 10 juillet 1987
 
+<!-- tableau id=p234-t431 pages=234 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p234-t431 pages=234 -->
 indicateur transversal
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision mi 2012 | 2012 Réalisation | 2013 Cible PAP 2012 |
@@ -8974,9 +8974,9 @@ Le « Géré » correspond à l’effectif moyen réalisé de l’année « N »
 
 ### INDICATEUR 7.2 : Efficience immobilière
 
+<!-- tableau id=p238-t717 pages=238 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p238-t717 pages=238 -->
 indicateur transversal
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision mi 2012 | 2012 Réalisation | 2013 Cible PAP 2012 |
@@ -15153,9 +15153,9 @@ La déclinaison, dans la prochaine loi de programmation militaire, des orientati
 
 ### INDICATEUR 1.1 : Taux de réalisation des équipements
 
+<!-- tableau id=p385-t277 pages=385 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p385-t277 pages=385 -->
 indicateur de la mission
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision mi 2012 | 2012 Réalisation | 2013 Cible PAP 2012 |
@@ -15420,9 +15420,9 @@ Sous-indicateur 2.1.1 : Montants des intérêts moratoires versés. Explications
 
 ### INDICATEUR 2.2 : Evolution annuelle moyenne des devis à terminaison des opérations d’armement principales
 
+<!-- tableau id=p390-t169 pages=390 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p390-t169 pages=390 -->
 indicateur de la mission
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision mi 2012 | 2012 Réalisation | 2013 Cible PAP 2012 |

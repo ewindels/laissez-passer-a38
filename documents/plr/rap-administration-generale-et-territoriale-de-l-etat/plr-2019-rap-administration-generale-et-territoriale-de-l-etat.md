@@ -506,10 +506,10 @@ Sont comptabilisés au dénominateur : le nombre de départements.
 
 Cet indicateur est calculé au niveau de l’administration centrale (par la SDAT).
 
-### INDICATEUR 1.2
+### INDICATEUR 1.2 Taux d'établissements recevant du public soumis à obligation de contrôle visités par la commission de sécurité
 
 <!-- tableau id=p019-t652 pages=19 -->
-Taux d'établissements recevant du public soumis à obligation de contrôle visités par la commission de sécurité (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -590,11 +590,11 @@ Mode de calcul  : cet indicateur permet de mesurer l’efficacité des CERT ain
 
 - le troisième sous-indicateur mesure le pourcentage de permis de conduire délivrés dans un délai de 19 jours.
 
-### INDICATEUR 2.2
-
-Taux de dossiers de fraude documentaire détectés par les centres d'expertise et de ressources titres (CERT) pour la CNI, le passeport, le permis de conduire et le certificat d'immatriculation d'une part et les préfectures pour les titres de séjour d'autre part (du point de vue de l'usager)
+### INDICATEUR 2.2 Taux de dossiers de fraude documentaire détectés par les centres d'expertise et de ressources titres (CERT) pour la CNI, le passeport, le permis de conduire et le certificat d'immatriculation d'une part et les préfectures pour les titres de séjour d'autre part
 
 <!-- tableau id=p021-t541 pages=21 -->
+(du point de vue de l'usager)
+
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux de dossiers de fraude documentaire détectés par les centres d’expertise et de ressources titres (CERT) pour la CNI, le passeport, le permis de conduire et le certificat d’immatriculation d’une part et les préfectures pour les titres de séjour d’autre part | ‰ | 0,72 | 0,9 | 0,9 | 0,95 | 1,1 | 1 |
@@ -668,10 +668,10 @@ Il convient de noter que le résultat enregistré est plus élevé que la prévi
 
 ### Moderniser et rationaliser le contrôle de légalité et le contrôle budgétaire
 
-### INDICATEUR 3.1
+### INDICATEUR 3.1 Taux de contrôle des actes des collectivités locales et établissements publics
 
 <!-- tableau id=p023-t648 pages=23 -->
-Taux de contrôle des actes des collectivités locales et établissements publics (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -698,10 +698,10 @@ Les résultats nationaux de ces deux sous-indicateurs correspondent à la moyenn
 
 Ces 2 sous-indicateurs sont renseignés trimestriellement.
 
-### INDICATEUR 3.2
+### INDICATEUR 3.2 Taux d'actes transmis via le système d'information @CTES
 
 <!-- tableau id=p024-t307 pages=24 -->
-Taux d'actes transmis via le système d'information @CTES (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -762,10 +762,10 @@ L’importance de la progression enregistrée peut aussi s’expliquer par une s
 
 ### Développer les actions de modernisation et de qualité
 
-### INDICATEUR 4.1
+### INDICATEUR 4.1 Taux de préfectures certifiées ou labellisées sur le nouveau référentiel
 
 <!-- tableau id=p026-t208 pages=26 -->
-Taux de préfectures certifiées ou labellisées sur le nouveau référentiel (du point de vue de l'usager)
+(du point de vue de l'usager)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3636,10 +3636,10 @@ Source des données : Données performance DLPAJ
 
 Mode de calcul : (nombre de décisions gagnées / nombre de décisions notifiées) * 100
 
-### INDICATEUR 1.2
+### INDICATEUR 1.2 Coût moyen de la fonction juridique du ministère de l'Intérieur
 
 <!-- tableau id=p094-t690 pages=94 -->
-Coût moyen de la fonction juridique du ministère de l'Intérieur (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3754,10 +3754,10 @@ Néanmoins, la DLPAJ continue de maîtriser la dépense, par la mise en place de
 
 ### Améliorer la performance des fonctions supports
 
-### INDICATEUR 2.1
+### INDICATEUR 2.1 Efficience de la gestion des ressources humaines
 
 <!-- tableau id=p097-t480 pages=97 -->
-Efficience de la gestion des ressources humaines (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3789,10 +3789,10 @@ Mode de calcul : total des bénéficiaires de l'obligation d'emploi de 6 %rémun
 <!-- p. 98 -->
 <!-- entete-page: 98 Conduite et pilotage des politiques de l'intérieur Programme n° 216 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2019 -->
 
-### INDICATEUR 2.2
+### INDICATEUR 2.2 Efficience informatique et bureautique
 
 <!-- tableau id=p098-t198 pages=98 -->
-Efficience informatique et bureautique (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3813,10 +3813,10 @@ L’indicateur « indisponibilité des applications DNUM » est, depuis janvier 
 
 Le taux est calculé à partir des faits marquants (recensement des événements majeurs) qui touchent le système d’information hébergé et exploité à la DNUM. Cet indicateur reflète un état du temps d’indisponibilité subi par tout ou partie des utilisateurs des applications du TOP DNUM.
 
-### INDICATEUR 2.3
+### INDICATEUR 2.3 Efficience immobilière
 
 <!-- tableau id=p098-t496 pages=98 -->
-Efficience immobilière (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3876,10 +3876,10 @@ Mode de calcul :  ratio (en €/ m²) : somme des montants des travaux imputés
 
 Les surfaces dévolues aux services centraux des programmes de la direction générale des étrangers en France (P104 et 303) et de la délégation à la sécurité et à la circulation routières (P207), non prises en compte antérieurement, sont intégrées dans les données du programme 216 à la suite de leur emménagement dans l’immeuble Garance financé par ce programme.
 
-### INDICATEUR 2.4
+### INDICATEUR 2.4 Efficience de la fonction achat
 
 <!-- tableau id=p099-t433 pages=99 -->
-Efficience de la fonction achat (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |

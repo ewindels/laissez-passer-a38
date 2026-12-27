@@ -468,9 +468,9 @@ Le déploiement d'une stratégie numérique complète constitue un axe central d
 
 ### INDICATEUR 2.1 : Audience des chaînes
 
+<!-- tableau id=p022-t230 pages=22 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p022-t230 pages=22 -->
 indicateur de la mission
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée | 2014 Prévision | 2015 Cible |

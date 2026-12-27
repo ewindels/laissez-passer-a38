@@ -649,9 +649,9 @@ Mode de calcul : Cet indicateur était jusqu‘en 2011 renseigné grâce aux év
 
 #### INDICATEUR 1.2 : Proportion d’élèves maîtrisant en fin de CM2 les compétences du socle commun (palier 2)
 
+<!-- tableau id=p026-t274 pages=26 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p026-t274 pages=26 -->
 indicateur de la mission
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |
@@ -2363,9 +2363,9 @@ il vise à préparer et accompagner l’orientation, à développer la compéten
 
 #### INDICATEUR 1.1 : Taux d’accès au baccalauréat
 
+<!-- tableau id=p072-t673 pages=72 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p072-t673 pages=72 -->
 indicateur de la mission
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |
@@ -2395,9 +2395,9 @@ Explication des valeurs cibles : la prévision actualisée 2012, la prévision 2
 
 #### INDICATEUR 1.2 : Proportion de jeunes âgés de 18 à 24 ans ne possédant ni CAP, ni BEP, ni diplôme plus élevé et qui ne poursuivent ni études, ni formation
 
+<!-- tableau id=p073-t473 pages=73 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p073-t473 pages=73 -->
 indicateur de la mission
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |
@@ -2423,9 +2423,9 @@ Ce nouvel indicateur a été créé au PAP 2012 afin de rendre compte des sortie
 
 #### INDICATEUR 1.3 : Taux d’accès au brevet
 
+<!-- tableau id=p074-t157 pages=74 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p074-t157 pages=74 -->
 indicateur de la mission
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |
@@ -6556,9 +6556,9 @@ Mode de calcul : Cet indicateur était jusqu‘en 2011 renseigné grâce aux év
 
 #### INDICATEUR 1.2 : Proportion d’élèves maîtrisant, en fin de CM2, les compétences du socle commun (palier 2)
 
+<!-- tableau id=p181-t253 pages=181 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p181-t253 pages=181 -->
 indicateur de la mission
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |
@@ -6736,9 +6736,9 @@ Source : MEN – DEPP Champ : enseignements public + privé, France métropolita
 
 #### INDICATEUR 2.3 : Taux d’accès au brevet
 
+<!-- tableau id=p186-t157 pages=186 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p186-t157 pages=186 -->
 indicateur de la mission
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |
@@ -6791,9 +6791,9 @@ Explication des valeurs cibles : les cibles ont été fixées en tablant notamme
 
 #### INDICATEUR 2.5 : Proportion des jeunes âgés de 18 à 24 ans ne possédant ni CAP, ni BEP, ni diplôme plus élevé et qui ne poursuivent ni études, ni formation
 
+<!-- tableau id=p187-t197 pages=187 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p187-t197 pages=187 -->
 indicateur de la mission
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |
@@ -6822,9 +6822,9 @@ Explication des valeurs cibles : pour contribuer à l’atteinte par l’Union e
 
 #### INDICATEUR 2.6 : Taux d’accès au baccalauréat
 
+<!-- tableau id=p187-t505 pages=187 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p187-t505 pages=187 -->
 indicateur de la mission
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |
@@ -8783,9 +8783,9 @@ Le MEN est le premier employeur public avec plus d’un million d’agents pour 
 
 #### INDICATEUR 2.1 : Part des bénéficiaires de l’obligation d’emploi en faveur des personnes handicapées prévue par la loi n°87-517 du 10 juillet 1987
 
+<!-- tableau id=p239-t301 pages=239 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p239-t301 pages=239 -->
 indicateur transversal
 
 | Enseignants › Non enseignants | Unité › % | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 s.o | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |
@@ -8826,9 +8826,9 @@ Source : SG-DGRH (Annuaire EPP) Champ : France métropolitaine +DOM (enseignemen
 
 #### INDICATEUR 2.3 : Ratio d’efficience de la gestion des ressources humaines
 
+<!-- tableau id=p240-t688 pages=240 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p240-t688 pages=240 -->
 indicateur transversal
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |
@@ -8918,9 +8918,9 @@ Sources : SG-SAAM (données financières : source INDIA et CHORUS– données GR
 
 #### INDICATEUR 3.2 : Ratio d’efficience bureautique
 
+<!-- tableau id=p243-t242 pages=243 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p243-t242 pages=243 -->
 indicateur transversal
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |
@@ -8953,9 +8953,9 @@ Le poids des charges fixes ou d’investissement est plus élevé sur le ratio p
 
 #### INDICATEUR 3.3 : Efficience de la gestion immobilière
 
+<!-- tableau id=p243-t693 pages=243 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p243-t693 pages=243 -->
 indicateur transversal
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |
@@ -9033,9 +9033,9 @@ Le projet « Refonte GFC » résulte de la refonte du cadre budgétaire et compt
 
 #### INDICATEUR 3.5 : Efficience de la fonction achat
 
+<!-- tableau id=p246-t482 pages=246 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p246-t482 pages=246 -->
 indicateur transversal
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |
@@ -11460,9 +11460,9 @@ Sources des données : base nationale de données des examens (DéciEA en juin e
 
 #### INDICATEUR 1.2 : Taux d’insertion professionnelle
 
+<!-- tableau id=p305-t313 pages=305 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p305-t313 pages=305 -->
 indicateur de la mission
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |

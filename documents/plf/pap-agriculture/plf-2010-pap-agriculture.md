@@ -992,9 +992,9 @@ La promotion d’une politique de la qualité et de l’identification des produ
 
 ### INDICATEUR 1.1 : Part des superficies cultivées en agriculture biologique dans la superficie agricole utilisée (S.A.U)
 
+<!-- tableau id=p041-t664 pages=41 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p041-t664 pages=41 -->
 indicateur de la mission
 
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision actualisée | 2010 Prévision | 2012 Cible |
@@ -1118,9 +1118,9 @@ Cet objectif répond au souci d’une politique forte et lisible en faveur du mo
 
 ### INDICATEUR 4.1 : Taux de renouvellement des chefs d’exploitation
 
+<!-- tableau id=p044-t742 pages=44 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p044-t742 pages=44 -->
 indicateur de la mission
 
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision actualisée | 2010 Prévision | 2011 Cible |
@@ -4574,9 +4574,9 @@ Les non-conformités recensées sont très diverses : conformité du local de st
 
 ### INDICATEUR 1.2 : Nombre de doses unités de pesticides (indicateur Ecophyto 2018)
 
+<!-- tableau id=p156-t336 pages=156 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p156-t336 pages=156 -->
 indicateur de la mission
 
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision actualisée | 2010 Prévision | 2018 Cible |

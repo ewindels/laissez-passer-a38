@@ -10444,9 +10444,9 @@ L’atteinte de l’objectif est actuellement mesurée par trois indicateurs :
 
 #### 1.1 – Taux de féminisation dans les nominations
 
+<!-- tableau id=p287-t433 pages=287 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p287-t433 pages=287 -->
 * "Efficience de la gestion des ressources humaines"
 
 |  | Unité | 2021 | 2022 | 2023 (Cible PAP 2023) | 2024 (Cible) | 2025 (Cible) | 2026 (Cible) |
@@ -10485,9 +10485,9 @@ Avec cette extension de périmètre, le ministère de la Culture peut déployer 
 
 #### 1.2 – Taux de dématérialisation des démarches de subvention et taux de satisfaction usager sur les démarches en ligne
 
+<!-- tableau id=p288-t262 pages=288 -->
 (du point de vue de l'usager)
 
-<!-- tableau id=p288-t262 pages=288 -->
 * "Ratio d'efficience bureautique"
 
 |  | Unité | 2021 | 2022 | 2023 (Cible PAP 2023) | 2024 (Cible) | 2025 (Cible) | 2026 (Cible) |
@@ -10510,9 +10510,9 @@ Avec cette extension de périmètre, le ministère de la Culture peut déployer 
 
 #### 1.3 – Délais de paiement
 
+<!-- tableau id=p288-t709 pages=288 -->
 (du point de vue de l'usager)
 
-<!-- tableau id=p288-t709 pages=288 -->
 * "Efficience de la fonction achat"
 
 |  | Unité | 2021 | 2022 | 2023 (Cible PAP 2023) | 2024 (Cible) | 2025 (Cible) | 2026 (Cible) |

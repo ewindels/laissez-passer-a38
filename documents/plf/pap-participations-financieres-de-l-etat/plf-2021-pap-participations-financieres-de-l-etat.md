@@ -495,10 +495,10 @@ Précisions méthodologiques :
 
 - Pour les représentants de l’État, il s'agit de la part des administratrices féminines dans l'ensemble des administrateurs nommés et proposés par l'État.
 
-### INDICATEUR
+### INDICATEUR 1.1 – Rentabilité opérationnelle des capitaux employés (ROCE)
 
 <!-- tableau id=p021-t463 pages=21 -->
-1.1 – Rentabilité opérationnelle des capitaux employés (ROCE) (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -532,10 +532,10 @@ La prévision 2020, portant sur les comptes combinés 2020, comporte encore de n
 <!-- p. 22 -->
 <!-- entete-page: 22 Opérations en capital intéressant les participations financières de l'État Programme n° 731 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2021 -->
 
-### INDICATEUR
+### INDICATEUR 1.2 – Suivi et maîtrise de l'endettement
 
 <!-- tableau id=p022-t187 pages=22 -->
-1.2 – Suivi et maîtrise de l'endettement (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -577,10 +577,10 @@ La prévision 2020, portant sur les comptes combinés 2020, comporte encore de n
 <!-- p. 23 -->
 <!-- entete-page: PLF 2021 Opérations en capital intéressant les participations financières de l'État OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 731 23 -->
 
-### INDICATEUR
+### INDICATEUR 1.3 – Taux de rendement de l'actionnaire
 
 <!-- tableau id=p023-t163 pages=23 -->
-1.3 – Taux de rendement de l'actionnaire (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -658,10 +658,10 @@ Le succès des opérations de cessions résulte également de l’intérêt qu�
 <!-- p. 25 -->
 <!-- entete-page: PLF 2021 Opérations en capital intéressant les participations financières de l'État OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 731 25 -->
 
-### INDICATEUR
+### INDICATEUR 2.1 – Écart entre les recettes de cessions et la valeur boursière des participations cédées
 
 <!-- tableau id=p025-t177 pages=25 -->
-2.1 – Écart entre les recettes de cessions et la valeur boursière des participations cédées (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -722,10 +722,10 @@ Concernant l’indicateur 2.1, l’écart entre les recettes de cessions et la v
 <!-- p. 26 -->
 <!-- entete-page: 26 Opérations en capital intéressant les participations financières de l'État Programme n° 731 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2021 -->
 
-### INDICATEUR
+### INDICATEUR 2.2 – Taux des commissions versées par l'État à ses conseils
 
 <!-- tableau id=p026-t174 pages=26 -->
-2.2 – Taux des commissions versées par l'État à ses conseils (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1218,10 +1218,10 @@ Certaines entités qui entrent dans le périmètre des participations financièr
 
 Les deux indicateurs permettent de mesurer la contribution des dotations du programme à la diminution de la dette nette et de la charge d’intérêt nette des APU, qu’il s’agisse directement de l’État ou d’autres participations du périmètre APU.
 
-### INDICATEUR
+### INDICATEUR 1.1 – Réduction de la dette des entités entrant dans le périmètre des administrations publiques
 
 <!-- tableau id=p041-t440 pages=41 -->
-1.1 – Réduction de la dette des entités entrant dans le périmètre des administrations publiques (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1245,10 +1245,10 @@ Au titre de 2021, le montant prévisionnel consacré au désendettement de l’�
 <!-- p. 42 -->
 <!-- entete-page: 42 Désendettement de l'État et d'établissements publics de l'État Programme n° 732 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2021 -->
 
-### INDICATEUR
+### INDICATEUR 1.2 – Part des ressources consacrées au désendettement de l'État et d'administrations publiques
 
 <!-- tableau id=p042-t158 pages=42 -->
-1.2 – Part des ressources consacrées au désendettement de l'État et d'administrations publiques (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |

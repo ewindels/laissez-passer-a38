@@ -423,9 +423,9 @@ La sortie vers un logement autonome dépend fortement de l’offre disponible, q
 
 #### INDICATEUR 1.2 : Proportion des demandes adressées aux SIAO qui débouchent sur un hébergement ou un logement
 
+<!-- tableau id=p019-t387 pages=19 -->
 (du point de vue de l’usager)
 
-<!-- tableau id=p019-t387 pages=19 -->
 indicateur de la mission
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |

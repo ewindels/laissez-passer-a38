@@ -443,9 +443,9 @@ Source des données : la remontée d’informations est effectuée au moyen d’
 
 #### INDICATEUR 1.2 : Proportion des demandes adressées aux SIAO qui débouchent sur un hébergement ou un logement
 
+<!-- tableau id=p021-t180 pages=21 -->
 (du point de vue de l’usager)
 
-<!-- tableau id=p021-t180 pages=21 -->
 indicateur de la mission
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée PAP 2014 | 2013 Réalisation | 2015 Cible PAP 2013 |

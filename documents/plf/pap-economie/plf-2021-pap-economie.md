@@ -610,10 +610,10 @@ Cet objectif permet de mesurer l'efficacité des dispositifs de soutien aux entr
 
 Ces interventions ont vocation à combler les défaillances du marché qui peuvent exister dans certains cas, notamment pour le financement des TPE, PME ou ETI, sans pour autant se substituer à l’intervention des acteurs privés. Les indicateurs de performance doivent permettre d’apprécier si les soutiens financiers apportés par Bpifrance sont ciblés sur les entreprises dont la croissance est limitée par leur capacité de financement. Ils illustrent la capacité de Bpifrance à être un facteur de croissance pour les entreprises financées et de succès pour leurs projets.
 
-### INDICATEUR mission
+### INDICATEUR mission 1.1 – Écart entre le taux de croissance des entreprises aidées par Bpifrance financement et celui des entreprises comparables
 
 <!-- tableau id=p024-t452 pages=24 -->
-1.1 – Écart entre le taux de croissance des entreprises aidées par Bpifrance financement et celui des entreprises comparables (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -641,10 +641,10 @@ En ce qui concerne les prévisions 2020 et 2021 et en cible 2023, un écart de p
 <!-- p. 25 -->
 <!-- entete-page: PLF 2021 OBJECTIFS ET INDICATEURS DE PERFORMANCE Développement des entreprises et régulations Programme n° 134 25 -->
 
-### INDICATEUR mission
+### INDICATEUR mission 1.2 – Écart de taux de pérennité à 3 ans des entreprises aidées
 
 <!-- tableau id=p025-t187 pages=25 -->
-1.2 – Écart de taux de pérennité à 3 ans des entreprises aidées (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -684,10 +684,10 @@ L’objectif est d’améliorer l’efficacité du dispositif public d’accompa
 <!-- p. 26 -->
 <!-- entete-page: 26 Développement des entreprises et régulations Programme n° 134 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2021 -->
 
-### INDICATEUR
+### INDICATEUR 2.1 – Efficience du soutien public de Business France en matière d'internationalisation des entreprises
 
 <!-- tableau id=p026-t189 pages=26 -->
-2.1 – Efficience du soutien public de Business France en matière d'internationalisation des entreprises (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -735,10 +735,10 @@ Les mesures correctives visent à responsabiliser les professionnels et permette
 
 L'indicateur 3.2 permet de mesurer l'impact de l'action de la DGCCRF sur un opérateur lorsqu’elle contrôle la mise en œuvre de la mesure de police administrative par le professionnel et plus généralement sur un marché qu'elle aura particulièrement ciblé dans le cadre de ses enquêtes programmées.
 
-### INDICATEUR
+### INDICATEUR 3.1 – Taux de suite opérationnelle des enquêtes en matière de pratiques anticoncurrentielles
 
 <!-- tableau id=p027-t345 pages=27 -->
-3.1 – Taux de suite opérationnelle des enquêtes en matière de pratiques anticoncurrentielles (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -755,10 +755,10 @@ Source des données  : système d'information de la DGCCRF
 
 Le taux de suite opérationnelle témoigne de la qualité des indices détectés par les enquêteurs, du travail d’enrichissement puis de la qualité des enquêtes réalisées par les services spécialisés en charge de les traiter. Le taux de 42 % fixé pour 2021 témoigne d’un équilibre entre l’exigence attendue d’un niveau de caractérisation de pratiques anticoncurrentielles relativement élevé et la nécessité de conserver une capacité d'initiative pour investiguer sur des pratiques plus complexes à mettre en évidence.
 
-### INDICATEUR
+### INDICATEUR 3.2 – Taux de mise en conformité des opérateurs suite à une demande de l'administration
 
 <!-- tableau id=p027-t648 pages=27 -->
-3.2 – Taux de mise en conformité des opérateurs suite à une demande de l'administration (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2599,10 +2599,10 @@ Les opérateurs privés couvriront 55 % des logements (habitations principales 
 
 Les projets des collectivités territoriales permettront de compléter la couverture en très haut débit du reste du territoire. En soutenant ces projets, le plan « France très haut débit » contribuera ainsi à l’amélioration de la part des logements et locaux professionnels éligibles au très haut débit.
 
-### INDICATEUR
+### INDICATEUR 1.1 – Part des logements et locaux professionnels de la zone d'intervention des collectivités territoriales qui seront éligibles au très haut débit d'ici 2022
 
 <!-- tableau id=p082-t436 pages=82 -->
-1.1 – Part des logements et locaux professionnels de la zone d'intervention des collectivités territoriales qui seront éligibles au très haut débit d'ici 2022 (du point de vue de l'usager)
+(du point de vue de l'usager)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2953,10 +2953,10 @@ Les délais de diffusion de ces données font l’objet d’un suivi à travers 
 
 - Indices économiques conjoncturels. Le règlement de la Commission européenne sur les statistiques de court terme (STS) vise à harmoniser la production de ces indicateurs et à réduire leur délai de mise à disposition. Il définit le calendrier de livraison des indicateurs à Eurostat.
 
-### INDICATEUR
+### INDICATEUR 1.1 – Nombre de jours de retard cumulés entre les dates de diffusion et les dates prévues dans les engagements européens
 
 <!-- tableau id=p093-t689 pages=93 -->
-1.1 – Nombre de jours de retard cumulés entre les dates de diffusion et les dates prévues dans les engagements européens (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3002,10 +3002,10 @@ Dans le domaine des enquêtes auprès des entreprises, le projet Coltrane a mis 
 
 Les enquêtes auprès des ménages sont actuellement réalisées principalement par des enquêteurs, en face-à face ou par téléphone. L’objectif de l’Insee est, à moyen terme, de développer largement le mode internet dans la collecte des données, non pas nécessairement comme mode de collecte exclusif, mais en lien avec les autres modes de collecte pour une même enquête.
 
-### INDICATEUR
+### INDICATEUR 2.1 – Dématérialisation des enquêtes
 
 <!-- tableau id=p095-t267 pages=95 -->
-2.1 – Dématérialisation des enquêtes (du point de vue de l'usager)
+(du point de vue de l'usager)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3047,10 +3047,10 @@ Pour mesurer l’atteinte de cet objectif, l’Insee s’appuie sur les résulta
 
 L’indicateur retenu vise à mesurer le service rendu par l'Insee à ses utilisateurs par la notion de pertinence de sa diffusion numérique. L'option d'un indicateur de dépassement ou non d'un seuil donné a été retenue pour s’affranchir de la variabilité d’une année sur l’autre des résultats de l’enquête.
 
-### INDICATEUR
+### INDICATEUR 3.1 – Pertinence de l'Insee du point de vue des utilisateurs du site Insee.fr
 
 <!-- tableau id=p096-t394 pages=96 -->
-3.1 – Pertinence de l'Insee du point de vue des utilisateurs du site Insee.fr (du point de vue de l'usager)
+(du point de vue de l'usager)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3924,10 +3924,10 @@ Cet objectif est évalué à l’aide de deux indicateurs :
 <!-- p. 119 -->
 <!-- entete-page: PLF 2021 OBJECTIFS ET INDICATEURS DE PERFORMANCE Stratégies économiques Programme n° 305 119 -->
 
-### INDICATEUR
+### INDICATEUR 1.1 – Fiabilité comparée, au vu des réalisations, des prévisions du Gouvernement présentées dans le RESF et de celles des instituts de conjoncture
 
 <!-- tableau id=p119-t189 pages=119 -->
-1.1 – Fiabilité comparée, au vu des réalisations, des prévisions du Gouvernement présentées dans le RESF et de celles des instituts de conjoncture (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3964,10 +3964,10 @@ La présentation de l’indicateur renvoie explicitement aux prévisions de croi
 <!-- p. 120 -->
 <!-- entete-page: 120 Stratégies économiques Programme n° 305 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2021 -->
 
-### INDICATEUR
+### INDICATEUR 1.2 – Fiabilité des prévisions de recettes fiscales nettes
 
 <!-- tableau id=p120-t158 pages=120 -->
-1.2 – Fiabilité des prévisions de recettes fiscales nettes (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4002,11 +4002,11 @@ Le second, relatif à l’animation par les services économiques des communaut�
 <!-- p. 121 -->
 <!-- entete-page: PLF 2021 OBJECTIFS ET INDICATEURS DE PERFORMANCE Stratégies économiques Programme n° 305 121 -->
 
-### INDICATEUR
-
-2.1 – Taux de réponse de la DG Trésor aux demandes d'avis adressées aux services économiques par la représentation permanente de la France auprès de l'Organisation de coopération et de développement économiques (OCDE) et par le bureau de l'administrateur pour la France au Fonds monétaire international (FMI) (du point de vue du citoyen)
+### INDICATEUR 2.1 – Taux de réponse de la DG Trésor aux demandes d'avis adressées aux services économiques par la représentation permanente de la France auprès de l'Organisation de coopération et de développement économiques (OCDE) et par le bureau de l'administrateur pour la France au Fonds monétaire international (FMI)
 
 <!-- tableau id=p121-t208 pages=121 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux de réponse de la DG Trésor aux demandes d'avis adressées aux services économiques par la représentation permanente de la France auprès de l'OCDE et par le bureau de l'administrateur pour la France au FMI | % |  |  |  | 91 | 93 | 100 |
@@ -4032,10 +4032,10 @@ Le résultat est exprimé en pourcentage.
 
 Cet indicateur étant mis en place pour la première fois dans le PLF 2021, un taux de réponse des services économiques (SE) aux demandes des administrateurs des institutions financières internationales égal à 93 % est attendu. Les SE seront sensibilisés à ce nouvel indicateur de performance afin d’améliorer progressivement ce taux dans les années à venir.
 
-### INDICATEUR
+### INDICATEUR 2.2 – Taux de satisfaction des acteurs économiques locaux sur l'action des services économiques
 
 <!-- tableau id=p121-t595 pages=121 -->
-2.2 – Taux de satisfaction des acteurs économiques locaux sur l'action des services économiques (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4075,10 +4075,10 @@ Conformément aux articles L.712-4 et R.712-2 du code de la consommation, la Ban
 
 La loi n° 2010-737 du 1er juillet 2010 portant réforme du crédit à la consommation a modifié en profondeur les dispositions du code de la consommation relatives à la procédure de traitement des situations de surendettement. L’objectif de la réforme était, en particulier, de renforcer la protection des débiteurs en accélérant la procédure de traitement des dossiers et en privilégiant l’adoption de solutions pérennes.Cette volonté a été perpétuée par les mesures des lois n° 2016-1691 du 9 décembre 2016 relative à la transparence, à la lutte contre la corruption et à la modernisation de la vie économique, et n° 2016-1547 du 18 novembre 2016 de modernisation de la justice du XXI e siècle. La Banque de France s’est par ailleurs engagé à réduire ses coûts notamment dans le cadre d’une réorganisation et modernisation de son réseau, d’une baisse de ses effectifs et du nombre de dossiers de surendettement.
 
-### INDICATEUR
+### INDICATEUR 3.1 – Capacité de la Banque de France à traiter dans les meilleurs délais un dossier de surendettement
 
 <!-- tableau id=p122-t498 pages=122 -->
-3.1 – Capacité de la Banque de France à traiter dans les meilleurs délais un dossier de surendettement (du point de vue de l'usager)
+(du point de vue de l'usager)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4100,10 +4100,10 @@ La fin de l’homologation judiciaire des décisions des commissions de surendet
 <!-- p. 123 -->
 <!-- entete-page: PLF 2021 OBJECTIFS ET INDICATEURS DE PERFORMANCE Stratégies économiques Programme n° 305 123 -->
 
-### INDICATEUR
+### INDICATEUR 3.2 – Efficience du traitement des dossiers de surendettement
 
 <!-- tableau id=p123-t174 pages=123 -->
-3.2 – Efficience du traitement des dossiers de surendettement (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |

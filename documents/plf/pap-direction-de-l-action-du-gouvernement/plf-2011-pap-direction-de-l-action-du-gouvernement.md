@@ -860,9 +860,9 @@ La marge d’action du secrétariat général du Gouvernement n’est toutefois 
 
 ### INDICATEUR 1.1 : Taux d’exécution des lois
 
+<!-- tableau id=p035-t642 pages=35 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p035-t642 pages=35 -->
 indicateur de la mission
 
 |  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision actualisée | 2011 Prévision | 2013 Cible |
@@ -1252,9 +1252,9 @@ Pour l’année 2009, le taux français de déficit de transposition des directi
 
 ### INDICATEUR 7.1 : Taux de déficit de transposition des directives européennes
 
+<!-- tableau id=p046-t582 pages=46 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p046-t582 pages=46 -->
 indicateur de la mission
 
 |  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision actualisée | 2011 Prévision | 2013 Cible |
@@ -4067,9 +4067,9 @@ Le Conseil supérieur de l’audiovisuel (CSA) donne le rythme du déploiement d
 
 ### INDICATEUR 3.1 : Déploiement de la télévision numérique terrestre (TNT) sur le territoire français
 
+<!-- tableau id=p120-t207 pages=120 -->
 (du point de vue de l’usager)
 
-<!-- tableau id=p120-t207 pages=120 -->
 indicateur de la mission
 
 |  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision actualisée | 2011 Prévision | 2013 Cible |

@@ -482,10 +482,10 @@ Source des données : Dossiers de labellisation des cités sélectionnées aprè
 
 Mode de calcul : Cet indicateur, répondant pleinement à l'objectif de transition énergétique dans le cadre de la politique immobilière de l’État et du GPI, est la somme des économies d’énergie primaire (gains exprimés en kWh d'énergie primaire ) identifiées dans les dossiers de labellisation des cités lauréates. Il ne se prête pas à une mesure annuelle, mais à une estimation en début de programme (objectif retenu), actualisée en fonction de l’évolution des projets.
 
-### INDICATEUR
+### INDICATEUR 1.2 – Optimisation de la surface occupée
 
 <!-- tableau id=p020-t491 pages=20 -->
-1.2 – Optimisation de la surface occupée (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -532,10 +532,10 @@ Le suivi des projets mis en place par la DIE vise a minima au maintien de l'obje
 
 ### 2 – S'assurer de l'efficience des projets financés
 
-### INDICATEUR
+### INDICATEUR 2.1 – Efficience énergétique - Coût du kwhep économisé
 
 <!-- tableau id=p022-t209 pages=22 -->
-2.1 – Efficience énergétique - Coût du kwhep économisé (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1162,10 +1162,10 @@ En tendance, le délai d’instruction des projets semble donc se situer autour 
 
 ### 2 – S'assurer de l'efficacité des projets financés
 
-### INDICATEUR
+### INDICATEUR 2.1 – Part des projets ayant un impact direct sur la qualité de service aux usagers ou sur la qualité de travail des agents
 
 <!-- tableau id=p040-t500 pages=40 -->
-2.1 – Part des projets ayant un impact direct sur la qualité de service aux usagers ou sur la qualité de travail des agents (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1180,10 +1180,10 @@ Mode de calcul : nombre de projets ayant un impact direct sur la qualité de ser
 
 L'évaluation de l'impact direct se fait sur la base du caractère immédiat et réel du lien entre le projet et le service aux usagers ou la qualité de travail des agents. Exemples : un projet de dématérialisation de formulaire ou de procédure a un impact direct ; un projet de création d'outils innovants comme un lac de données ou un nouveau système d'information n'a pas d'impact direct.
 
-### INDICATEUR
+### INDICATEUR 2.2 – Retour sur investissement attendu des projets financés
 
 <!-- tableau id=p040-t734 pages=40 -->
-2.2 – Retour sur investissement attendu des projets financés (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2200,10 +2200,10 @@ Mode de calcul : Nombre cumulé des problèmes investigués entre le 1er janvier
 
 Les problèmes investigués sont comptabilisés à la fin de la phase d’investigation et non au lancement. A titre d’exemple, une investigation lancée le 1er décembre dont les résultats seront connus au 1er février N+1, ne sera comptabilisé qu’en N+1.
 
-### INDICATEUR
+### INDICATEUR 1.2 – Nombre de produits lancés par an
 
 <!-- tableau id=p071-t488 pages=71 -->
-1.2 – Nombre de produits lancés par an (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2216,10 +2216,10 @@ Source des données :    Tableau de suivi de l’incubateur des services numéri
 
 Mode de calcul :    Nombre cumulé des produits lancés entre le 1er janvier et le 31 décembre de l’année N. Un “produit lancé” est compté lorsqu’une phase d’investigation aboutit sur un passage en phase de construction du produit, selon le fonctionnement décrit à https://beta.gouv.fr/approche/
 
-### INDICATEUR
+### INDICATEUR 1.3 – Nombre de produits abandonnés par an
 
 <!-- tableau id=p071-t685 pages=71 -->
-1.3 – Nombre de produits abandonnés par an (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2235,10 +2235,10 @@ Mode de calcul :  Nombre cumulé des produits abandonnés  entre le 1er janvier
 <!-- p. 72 -->
 <!-- entete-page: 72 Fonds pour l'accélération du financement des start-up d'État Programme n° 352 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2020 -->
 
-### INDICATEUR
+### INDICATEUR 1.4 – Nombre de produits devenus des services public à impact national majeur au cours de l'année
 
 <!-- tableau id=p072-t194 pages=72 -->
-1.4 – Nombre de produits devenus des services public à impact national majeur au cours de l'année (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2341,10 +2341,10 @@ Afin d’en multiplier le nombre, un programme d’accélération “Gamma” a 
 
 ### 2 – Développer des méthodes de recrutement innovantes pour résoudre des défis publics
 
-### INDICATEUR
+### INDICATEUR 2.1 – Nombre d'entrepreneurs d'intérêt général sélectionnés dans l'année
 
 <!-- tableau id=p074-t296 pages=74 -->
-2.1 – Nombre d'entrepreneurs d'intérêt général sélectionnés dans l'année (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2357,10 +2357,10 @@ Source des données : Tableau de suivi de l’équipe de pilotage du programme E
 
 Mode de calcul : Comptage manuel effectué chaque année suite à l’appel à candidatures (EIG).
 
-### INDICATEUR
+### INDICATEUR 2.2 – Nombre d'entrepreneurs d'intérêt général recrutés dans l'administration à la suite de leur défi
 
 <!-- tableau id=p074-t490 pages=74 -->
-2.2 – Nombre d'entrepreneurs d'intérêt général recrutés dans l'administration à la suite de leur défi (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2373,10 +2373,10 @@ Source des données  : tableau de suivi des équipes de pilotage du programme à
 
 Mode de calcul : Comptage manuel réalisé auprès de tous les EIG à la fin de la promotion (à N+1).
 
-### INDICATEUR
+### INDICATEUR 2.3 – Nombre d'intrapreneurs formés à la méthode Startup d'État
 
 <!-- tableau id=p074-t687 pages=74 -->
-2.3 – Nombre d'intrapreneurs formés à la méthode Startup d'État (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |

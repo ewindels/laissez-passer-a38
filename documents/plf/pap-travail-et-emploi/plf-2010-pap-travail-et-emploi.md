@@ -903,9 +903,9 @@ Dans le but d’améliorer l’accès à l’emploi durable, la diversité des o
 
 ### INDICATEUR 3.1 : Taux d’insertion dans l’emploi 6 mois après la sortie d’un contrat unique d’insertion.
 
+<!-- tableau id=p035-t286 pages=35 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p035-t286 pages=35 -->
 indicateur de la mission
 
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision actualisée | 2010 Prévision | 2011 Cible |
@@ -3464,9 +3464,9 @@ Numérateur : nombre de conventions de cellule de reclassement entreprises (conv
 
 ### INDICATEUR 3.3 : Taux de reclassement des salariés bénéficiaires d’une cellule de reclassement
 
+<!-- tableau id=p106-t681 pages=106 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p106-t681 pages=106 -->
 indicateur de la mission
 
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision actualisée | 2010 Prévision | 2011 Cible |
@@ -3485,9 +3485,9 @@ Sources des données : Le SI PSE est opérationnel depuis le second semestre 200
 
 ### INDICATEUR 3.4 : Taux de reclassement à l’issue de la convention de reclassement personnalisé (CRP) et du contrat de transition professionnelle (CTP)
 
+<!-- tableau id=p107-t207 pages=107 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p107-t207 pages=107 -->
 indicateur de la mission
 
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision actualisée | 2010 Prévision | 2011 Cible |
@@ -5398,9 +5398,9 @@ Le droit conventionnel est appelé à prendre une part accrue dans l’élaborat
 
 ### INDICATEUR 4.1 : Part des entreprises et des salariés concernés par une négociation collective
 
+<!-- tableau id=p160-t642 pages=160 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p160-t642 pages=160 -->
 indicateur de la mission
 
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision actualisée | 2010 Prévision | 2011 Cible |

@@ -653,9 +653,9 @@ Seules les visites périodiques de la commission de sécurité définies à l’
 
 ### INDICATEUR 1.3 : Taux d’exercices de sécurité civile réalisés dans les délais réglementaires sur les sites soumis à PPI
 
+<!-- tableau id=p027-t624 pages=27 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p027-t624 pages=27 -->
 indicateur de la mission
 
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision actualisée | 2010 Prévision | 2012 Cible |
@@ -698,9 +698,9 @@ Sources des données : Préfectures Ce nouvel indicateur mesure l’efficacité 
 
 ### INDICATEUR 2.2 : Délais moyens de délivrance des titres
 
+<!-- tableau id=p028-t619 pages=28 -->
 (du point de vue de l’usager)
 
-<!-- tableau id=p028-t619 pages=28 -->
 indicateur de la mission
 
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision actualisée | 2010 Prévision | 2011 Cible |

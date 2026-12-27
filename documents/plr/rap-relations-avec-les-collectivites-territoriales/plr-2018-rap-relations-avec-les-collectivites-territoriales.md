@@ -1981,10 +1981,10 @@ La loi organique relative aux lois de finances ne prévoit pas l’obligation de
 
 ### OBJECTIF N° 1 Garantir une gestion des dotations adaptée aux contraintes des collectivités locales
 
-### INDICATEUR 1.1
+### INDICATEUR 1.1 Nombre, montant moyen et volume des rectifications du montant des dotations opérées en cours d’année
 
 <!-- tableau id=p067-t333 pages=67 -->
-Nombre, montant moyen et volume des rectifications du montant des dotations opérées en cours d’année (du point de vue de l’usager)
+(du point de vue de l’usager)
 
 |  | Unité | 2015 Réalisation | 2016 Réalisation | 2017 Réalisation | 2018 Prévision | 2018 Réalisation | 2018 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1997,10 +1997,10 @@ Précisions méthodologiques
 
 Source des données : Cet indicateur est renseigné annuellement par la DGCL. Mode de calcul : Cet indicateur prend en compte les rectifications relatives à toutes les composantes de la DGF et des fonds de péréquation horizontale au cours d’un exercice donné, qu’elles se rattachent ou non à cet exercice. Elles émanent essentiellement de la prise en compte de données erronées (voirie, logements sociaux…) fournies par les services déconcentrés de l’État concernés. Les rectifications sans incidence financière ne sont pas comptabilisées. Le montant des rectifications prend en compte une rectification de 17 millions d'euros sur le FPIC, au profit de la commune de Neuilly-sur-Seine, à la suite d'une annulation contentieuse. Sans cette rectification, le montant moyen rectifié aurait été d'environ 0,264 M€ et leur volume par rapport à la DGF, au FPIC et au FSRIF de 0,02%.
 
-### INDICATEUR 1.2
+### INDICATEUR 1.2 Dates de communication des dotations
 
 <!-- tableau id=p067-t584 pages=67 -->
-Dates de communication des dotations (du point de vue de l’usager)
+(du point de vue de l’usager)
 
 |  | Unité | 2015 Réalisation | 2016 Réalisation | 2017 Réalisation | 2018 Prévision | 2018 Réalisation | 2018 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2121,10 +2121,10 @@ Il s’agit de veiller à ce que les groupements à fiscalité propre soient eff
 
 - le rapport entre la population regroupée dans des EPCI à fiscalité professionnelle unique (FPU) et la population totale regroupée en EPCI. Les groupements à FPU constituent la forme la plus intégrée de groupements. En effet, à la mutualisation des dépenses s’ajoute une mutualisation de la fiscalité professionnelle, qui constitue la principale ressource des communes. Cette mutualisation est le signe d’une solidarité renforcée et se traduit par la disparition de la concurrence fiscale entre communes au titre de la fiscalité professionnelle. L’indicateur proposé vise à mesurer le rôle incitatif des mécanismes et règles de répartition de la dotation globale de fonctionnement des EPCI sur l’intégration des groupements.
 
-### INDICATEUR 3.1
+### INDICATEUR 3.1 Niveau du CIF (communautés d’agglomération, communautés de communes à fiscalité professionnelle unique et à fiscalité additionnelle)
 
 <!-- tableau id=p070-t722 pages=70 -->
-Niveau du CIF (communautés d’agglomération, communautés de communes à fiscalité professionnelle unique et à fiscalité additionnelle) (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2016 Réalisation | 2017 Prévision PAP | 2017 Prévision actualisée | 2018 Prévision | 2018 Prévision | 2018 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2142,10 +2142,10 @@ Le coefficient d’intégration fiscale (CIF) permet de mesurer l’intégration
 
 Source des données : cet indicateur est renseigné annuellement par la DGCL.
 
-### INDICATEUR 3.2
+### INDICATEUR 3.2 Rapport entre la population regroupée dans des EPCI à fiscalité professionnelle unique (FPU) et la population totale regroupée en EPCI
 
 <!-- tableau id=p071-t284 pages=71 -->
-Rapport entre la population regroupée dans des EPCI à fiscalité professionnelle unique (FPU) et la population totale regroupée en EPCI (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2016 Réalisation | 2017 Prévision actualisée | 2018 Prévision | 2018 Réalisation | 2018 Cible |
 | --- | --- | --- | --- | --- | --- | --- |

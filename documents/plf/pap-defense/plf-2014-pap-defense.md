@@ -3461,9 +3461,9 @@ L’objectif porte sur la fonction stratégique intervention. Les armées doiven
 
 ### INDICATEUR 4.1 : Capacité des armées à intervenir dans une situation mettant en jeu la sécurité de la France
 
+<!-- tableau id=p094-t668 pages=94 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p094-t668 pages=94 -->
 indicateur de la mission
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée | 2014 Prévision | 2015 Cible |
@@ -9209,9 +9209,9 @@ Le périmètre de la reconversion s’est accru en 2013 et il est fort probable 
 
 ### INDICATEUR 5.3 : Part des bénéficiaires de l’obligation d’emploi prévue par la loi n°87-517 du 10 juillet 1987
 
+<!-- tableau id=p231-t169 pages=231 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p231-t169 pages=231 -->
 indicateur transversal
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée | 2014 Prévision | 2015 Cible |
@@ -9313,9 +9313,9 @@ Dans le domaine de l’efficience de la gestion des ressources humaines, le mini
 
 ### INDICATEUR 7.2 : Efficience immobilière
 
+<!-- tableau id=p233-t415 pages=233 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p233-t415 pages=233 -->
 indicateur transversal
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée | 2014 Prévision | 2015 Cible |
@@ -9358,9 +9358,9 @@ Pour l'année 2014, la prévision tient compte de l'intégration de huit nouvell
 
 ### INDICATEUR 7.3 : Efficience de la fonction achat
 
+<!-- tableau id=p234-t244 pages=234 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p234-t244 pages=234 -->
 indicateur transversal
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée | 2014 Prévision | 2015 Cible |
@@ -14799,9 +14799,9 @@ Pour atteindre cet objectif, le ministère de la défense fait porter ses effort
 
 ### INDICATEUR 1.1 : Taux de réalisation des équipements
 
+<!-- tableau id=p372-t366 pages=372 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p372-t366 pages=372 -->
 indicateur de la mission
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée | 2014 Prévision | 2015 Cible |
@@ -15020,9 +15020,9 @@ Pour le P146, le montant des intérêts moratoires versés dépend principalemen
 
 ### INDICATEUR 2.2 : Evolution annuelle moyenne des devis à terminaison des opérations d’armement principales
 
+<!-- tableau id=p375-t672 pages=375 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p375-t672 pages=375 -->
 indicateur de la mission
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée | 2014 Prévision | 2015 Cible |

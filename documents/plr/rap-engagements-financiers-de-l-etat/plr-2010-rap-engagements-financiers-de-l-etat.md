@@ -2988,9 +2988,9 @@ ACTION n° 02 : Instruments de financement du logement
 
 #### INDICATEUR 1.1 : Pourcentage des ressources du Fonds d’Epargne employé au financement du logement social
 
+<!-- tableau id=p098-t277 pages=98 -->
 (du point de vue de l’usager)
 
-<!-- tableau id=p098-t277 pages=98 -->
 indicateur de la mission
 
 |  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision mi 2010 | 2010 Réalisation | 2011 Cible PAP 2010 |

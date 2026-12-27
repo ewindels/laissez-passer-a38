@@ -455,10 +455,10 @@ Le programme 348 contribue en totalité aux objectifs du Grand Plan d’Investis
 
 La rénovation ou la reconstruction des 39 cités administratives lauréates permettront de conséquemment réduire la consommation énergétique de ces bâtiments, emblématiques de la présence de l’État sur le territoire, en luttant contre leur obsolescence, le tout en adéquation avec les orientations de la politique immobilière de l’État, et les schémas directeurs immobiliers régionaux. En outre, la densification des locaux des cités lauréates, par l’intégration de nouveaux services, permettra de réduire les dépenses énergétiques de l’État dès lors que des biens locatifs ou domaniaux actuellement occupés par ces services seront libérés.
 
-### INDICATEUR
+### INDICATEUR Économie d’énergie attendue
 
 <!-- tableau id=p019-t766 pages=19 -->
-Économie d’énergie attendue (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -486,10 +486,10 @@ Sur cette base, la prévision actualisée 2019 est, pour les 39 cités lauréate
 
 Pour les années suivantes, le suivi par la DIE de la mise en œuvre des projets au niveau local, compte tenu des évolutions inhérentes à tout projet immobilier et dans un contexte d’adaptation des services aux réformes de l’organisation de l’Etat (ex : évolution de l’organisation des services pouvant conduire à des évolutions d’implantations immobilières, évolution des technologies permettant des gains d’énergie supplémentaires, etc.) vise a minima à s’assurer du maintien de cet objectif par les lauréats.
 
-### INDICATEUR
+### INDICATEUR Optimisation de la surface occupée
 
 <!-- tableau id=p020-t594 pages=20 -->
-Optimisation de la surface occupée (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -529,10 +529,10 @@ La prévision de base actualisée pour 2019 est une réduction de 239 000 m² de
 
 Les dépenses du programme 348 s’inscrivent également dans le cadre d’un objectif de rationalisation des dépenses énergétiques de l’Etat. En ce sens, la création d'un indicateur d'efficience permet de mesurer l'optimisation de l’utilisation des crédits par rapport aux gains énergétiques qu’ils permettent de réaliser.
 
-### INDICATEUR
+### INDICATEUR Efficience énergétique - Coût du kwhep économisé
 
 <!-- tableau id=p021-t668 pages=21 -->
-Efficience énergétique - Coût du kwhep économisé (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -966,10 +966,10 @@ Au-delà du délai d'instruction des projets, on semble pour l'instant constater
 
 ### S'assurer de l'efficacité des projets financés
 
-### INDICATEUR
+### INDICATEUR Part des projets ayant un impact direct sur la qualité de service aux usagers ou sur la qualité de travail des agents
 
 <!-- tableau id=p037-t323 pages=37 -->
-Part des projets ayant un impact direct sur la qualité de service aux usagers ou sur la qualité de travail des agents (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -995,10 +995,10 @@ Cette prévision est maintenue pour 2020 et au-delà en cible.
 <!-- p. 38 -->
 <!-- entete-page: 38 Fonds pour la transformation de l'action publique Programme n° 349 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2020 -->
 
-### INDICATEUR
+### INDICATEUR Retour sur investissement attendu des projets financés
 
 <!-- tableau id=p038-t158 pages=38 -->
-Retour sur investissement attendu des projets financés (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2022 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1624,10 +1624,10 @@ Cet indicateur représente le nombre de Startups d’État qui sont passées par
 
 Les administrations souhaitent mettre à profit l'approche Startup d'État dans le développement de leurs services publics numériques. A cette fin, la hausse des ressources du programme 352 va permettre la montée en puissance de cette action, d'où une augmentation significative de cet indicateur en 2020.
 
-### INDICATEUR
+### INDICATEUR Nombre de produits lancés par an
 
 <!-- tableau id=p060-t578 pages=60 -->
-Nombre de produits lancés par an (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1647,10 +1647,10 @@ A cette fin, la hausse des ressources du programme 352 va permettre la montée e
 <!-- p. 61 -->
 <!-- entete-page: PLF 2020 Fonds pour l'accélération du financement des start-up d'État OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 352 61 -->
 
-### INDICATEUR
+### INDICATEUR Nombre de produits abandonnés par an
 
 <!-- tableau id=p061-t158 pages=61 -->
-Nombre de produits abandonnés par an (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1665,10 +1665,10 @@ Cet indicateur représente la quantité de produits abandonnés au cours de leur
 
 Un taux d'abandon proche de 30% par rapport au nombre de produits lancés est attendu en 2020.
 
-### INDICATEUR
+### INDICATEUR Nombre de produits devenus des services public à impact national majeur au cours de l’année
 
 <!-- tableau id=p061-t367 pages=61 -->
-Nombre de produits devenus des services public à impact national majeur au cours de l’année (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1693,10 +1693,10 @@ Les produits numériques développés selon l'approche Startup d'État prennent 
 
 ### Développer des méthodes de recrutement innovantes pour résoudre des défis publics
 
-### INDICATEUR
+### INDICATEUR Nombre d’entrepreneurs d’intérêt général sélectionnés dans l’année
 
 <!-- tableau id=p061-t754 pages=61 -->
-Nombre d’entrepreneurs d’intérêt général sélectionnés dans l’année (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1722,10 +1722,10 @@ Après une première hausse des recrutements en 2018 et 2019, la cible est donc 
 
 Il convient donc de maintenir une cible ambitieuse, mais réaliste à 50 personnes sélectionnées par an.
 
-### INDICATEUR
+### INDICATEUR Nombre d’entrepreneurs d’intérêt général recrutés dans l’administration à la suite de leur défi
 
 <!-- tableau id=p062-t508 pages=62 -->
-Nombre d’entrepreneurs d’intérêt général recrutés dans l’administration à la suite de leur défi (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1749,10 +1749,10 @@ Les 10 mois du programme EIG permettent d'identifier les profils les pertinents 
 
 A l'issue de chaque promotion, nous observons qu'un peu moins d'un tiers des entrepreneurs d'intérêt général sont recrutés à la suite de leur défi, pour des durées variables. En raison des contraintes et difficultés pour l'administration de pérenniser ce type de profils, il paraît réaliste d'estimer que le nombre de recrutements pour la promotion 2020 sera proportionnel aux précédentes.
 
-### INDICATEUR
+### INDICATEUR Nombre d'intrapreneurs formés à la méthode Startup d'État
 
 <!-- tableau id=p063-t236 pages=63 -->
-Nombre d'intrapreneurs formés à la méthode Startup d'État (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |

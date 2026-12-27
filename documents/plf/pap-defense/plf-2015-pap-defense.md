@@ -2625,9 +2625,9 @@ L’objectif porte sur la fonction stratégique intervention. Les armées doiven
 
 ###### INDICATEUR 4.1 : Capacité des armées à intervenir dans une situation mettant en jeu la sécurité de la France
 
+<!-- tableau id=p083-t682 pages=83-84 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p083-t682 pages=83-84 -->
 indicateur de la mission
 
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée | 2015 Prévision | 2017 Cible |
@@ -7226,9 +7226,9 @@ Sur la période 2014-2019, la prévision de déflation des gérants est estimée
 
 ###### INDICATEUR 5.2 : Efficience immobilière
 
+<!-- tableau id=p203-t572 pages=203 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p203-t572 pages=203 -->
 indicateur transversal
 
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée | 2015 Prévision | 2017 Cible |
@@ -7267,9 +7267,9 @@ La prévision 2014 a été révisée (13,19 contre 13,64 m2 / agent) pour intég
 
 ###### INDICATEUR 5.3 : Efficience de la fonction achat
 
+<!-- tableau id=p204-t571 pages=204 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p204-t571 pages=204 -->
 indicateur transversal
 
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée | 2015 Prévision | 2017 Cible |
@@ -11841,9 +11841,9 @@ Pour atteindre cet objectif, le ministère de la défense fait porter ses effort
 
 ###### INDICATEUR 1.1 : Taux de réalisation des équipements
 
+<!-- tableau id=p320-t513 pages=320 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p320-t513 pages=320 -->
 indicateur de la mission
 
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée | 2015 Prévision | 2017 Cible |
@@ -11938,9 +11938,9 @@ Pour le P146, le montant des intérêts moratoires versés dépend principalemen
 
 ###### INDICATEUR 2.2 : Evolution annuelle moyenne des devis à terminaison des opérations d’armement principales
 
+<!-- tableau id=p322-t549 pages=322 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p322-t549 pages=322 -->
 indicateur de la mission
 
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée | 2015 Prévision | 2017 Cible |

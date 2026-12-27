@@ -694,9 +694,9 @@ Sur l’offre multimédia, l’écart de 2,1 M€ par rapport à 2009 se décomp
 
 #### INDICATEUR 2.1 : Diffusion des titres aidés
 
+<!-- tableau id=p030-t380 pages=30 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p030-t380 pages=30 -->
 indicateur de la mission
 
 |  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision mi 2010 | 2010 Réalisation | 2011 Cible PAP 2010 |
@@ -713,9 +713,9 @@ Sources des données : données OJD retraitées par le service statistique DGMIC
 
 #### INDICATEUR 2.2 : Développement du portage de la presse
 
+<!-- tableau id=p030-t664 pages=30 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p030-t664 pages=30 -->
 indicateur de la mission
 
 |  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision mi 2010 | 2010 Réalisation | 2011 Cible PAP 2010 |
@@ -2684,9 +2684,9 @@ ACTION n° 01 : Action audiovisuelle extérieure
 
 #### INDICATEUR 1.1 : Audience réelle
 
+<!-- tableau id=p099-t265 pages=99 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p099-t265 pages=99 -->
 indicateur de la mission
 
 | Audience réelle | Unité › % audience | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision mi 2010 | 2010 Réalisation | 2010 Cible PAP 2010 |

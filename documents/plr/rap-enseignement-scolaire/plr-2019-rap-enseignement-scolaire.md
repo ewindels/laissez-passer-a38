@@ -1058,10 +1058,10 @@ Les quatre premiers sous-indicateurs indiquent le pourcentage d’élèves maît
 <!-- p. 36 -->
 <!-- entete-page: 36 Enseignement scolaire public du premier degré Programme n° 140 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2019 -->
 
-### INDICATEUR 1.2
+### INDICATEUR 1.2 Proportion d'élèves entrant en sixième avec au moins un an de retard
 
 <!-- tableau id=p036-t174 pages=36 -->
-Proportion d'élèves entrant en sixième avec au moins un an de retard (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1089,10 +1089,10 @@ Cet indicateur se décline sur quatre secteurs : ensemble des élèves (total),
 
 *REP+ et REP : réseaux de l’éducation prioritaire renforcés / réseaux de l’éducation prioritaire.
 
-### INDICATEUR 1.3
+### INDICATEUR 1.3 Scolarisation des élèves du 1er degré en situation de handicap
 
 <!-- tableau id=p036-t481 pages=36 -->
-Scolarisation des élèves du 1er degré en situation de handicap (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1146,10 +1146,10 @@ Le sous-indicateur « pourcentage de postes spécialisés en ULIS écoles occup
 
 ### Promouvoir un aménagement équilibré du territoire éducatif en optimisant les moyens alloués
 
-### INDICATEUR 2.1
+### INDICATEUR 2.1 Nombre d'académies bénéficiant d'une dotation globale équilibrée parmi les 30 académies
 
 <!-- tableau id=p038-t456 pages=38 -->
-Nombre d'académies bénéficiant d'une dotation globale équilibrée parmi les 30 académies (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1183,10 +1183,10 @@ Une dotation globale non équilibrée ne témoigne pas nécessairement d'un manq
 <!-- p. 39 -->
 <!-- entete-page: PLR 2019 OBJECTIFS ET INDICATEURS DE PERFORMANCE Enseignement scolaire public du premier degré Programme n° 140 39 -->
 
-### INDICATEUR 2.2
+### INDICATEUR 2.2 Écarts de taux d'encadrement à l'école primaire entre éducation prioritaire (EP) et hors EP et proportion d'enseignants avec 5 ans et plus d'ancienneté en EP
 
 <!-- tableau id=p039-t189 pages=39 -->
-Écarts de taux d'encadrement à l'école primaire entre éducation prioritaire (EP) et hors EP et proportion d'enseignants avec 5 ans et plus d'ancienneté en EP (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2578,10 +2578,10 @@ Les indicateurs sont présentés avec leur intervalle de confiance à 95 %, indi
 
 *REP+ et REP : réseaux de l’éducation prioritaire renforcés et réseaux de l’éducation prioritaire.
 
-### INDICATEUR 1.2
+### INDICATEUR 1.2 Proportion d'élèves maîtrisant, en fin de troisième, les principales composantes du domaine 1 "les langages pour penser et communiquer" du socle commun
 
 <!-- tableau id=p077-t292 pages=77 -->
-Proportion d'élèves maîtrisant, en fin de troisième, les principales composantes du domaine 1 "les langages pour penser et communiquer" du socle commun (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2019 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2622,10 +2622,10 @@ Les indicateurs sont présentés avec leur intervalle de confiance à 95 %, indi
 
 *REP+ et REP : réseaux de l’éducation prioritaire renforcés et réseaux de l’éducation prioritaire.
 
-### INDICATEUR 1.3
+### INDICATEUR 1.3 Écart de taux de réussite au diplôme national du brevet (DNB) entre éducation prioritaire (EP) et hors EP
 
 <!-- tableau id=p078-t292 pages=78 -->
-Écart de taux de réussite au diplôme national du brevet (DNB) entre éducation prioritaire (EP) et hors EP (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2660,10 +2660,10 @@ c : (Nombre d’admis au DNB dans les établissements hors EP) / (nombre de pr�
 <!-- p. 79 -->
 <!-- entete-page: PLR 2019 OBJECTIFS ET INDICATEURS DE PERFORMANCE Enseignement scolaire public du second degré Programme n° 141 79 -->
 
-### INDICATEUR 1.4
+### INDICATEUR 1.4 Mixité des filles et des garçons dans les formations technologiques et professionnelles
 
 <!-- tableau id=p079-t163 pages=79 -->
-Mixité des filles et des garçons dans les formations technologiques et professionnelles (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2691,10 +2691,10 @@ STI2D : sciences et technologies de l’industrie et du développement durable.
 
 ST2S : sciences et technologies de la santé et du social.
 
-### INDICATEUR 1.5
+### INDICATEUR 1.5 Taux d'accès au diplôme correspondant des élèves ou apprentis inscrits en première année d'un cycle de formation
 
 <!-- tableau id=p079-t559 pages=79 -->
-Taux d'accès au diplôme correspondant des élèves ou apprentis inscrits en première année d'un cycle de formation (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2737,10 +2737,10 @@ Ainsi, pour le CAP, l’indicateur se fonde sur les taux d’accès de 1ère ann
 
 En ce qui concerne l’apprentissage, les réalisations de l’année N ne sont connues qu’au 4ème trimestre de l’année N+1 (4ème trimestre 2020 pour les taux d’accès 2019).
 
-### INDICATEUR 1.6
+### INDICATEUR 1.6 Proportion d'élèves entrant en 3ème avec au moins un an de retard
 
 <!-- tableau id=p080-t483 pages=80 -->
-Proportion d'élèves entrant en 3ème avec au moins un an de retard (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2771,10 +2771,10 @@ Il est décliné par réseau REP+, REP, hors REP+/REP.
 <!-- p. 81 -->
 <!-- entete-page: PLR 2019 OBJECTIFS ET INDICATEURS DE PERFORMANCE Enseignement scolaire public du second degré Programme n° 141 81 -->
 
-### INDICATEUR 1.7
+### INDICATEUR 1.7 Scolarisation des élèves du second degré en situation de handicap
 
 <!-- tableau id=p081-t163 pages=81 -->
-Scolarisation des élèves du second degré en situation de handicap (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2871,10 +2871,10 @@ Le « pourcentage de postes spécialisés en ULIS occupés par des enseignants 
 
 ### Favoriser la poursuite d'études ou l'insertion professionnelle des jeunes à l'issue de leur scolarité secondaire
 
-### INDICATEUR 2.1
+### INDICATEUR 2.1 Poursuite d'études des nouveaux bacheliers
 
 <!-- tableau id=p084-t570 pages=84 -->
-Poursuite d'études des nouveaux bacheliers (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2987,11 +2987,11 @@ SI du ministère chargé de l’agriculture – SAFRAN – les élèves du 2nd 
 
 SI SIFA – les apprentis + SI OCEAN – examens et concours
 
-### INDICATEUR 2.2
-
-Écarts de pourcentages entre les jeunes en situation d'emploi 7 mois après leur sortie du lycée (hors ceux qui poursuivent des études), selon le diplôme, et les 25-49 ans en situation d'emploi (du point de vue du citoyen)
+### INDICATEUR 2.2 Écarts de pourcentages entre les jeunes en situation d'emploi 7 mois après leur sortie du lycée (hors ceux qui poursuivent des études), selon le diplôme, et les 25-49 ans en situation d'emploi
 
 <!-- tableau id=p086-t336 pages=86 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | a. Non diplômés | écart | -57 | -57,3 | -57 | -56 | -55,4 | -60 |
@@ -3075,10 +3075,10 @@ Enfin, le niveau de formation et de diplôme demeure déterminant dans l’inser
 
 ### Promouvoir un aménagement équilibré du territoire éducatif en optimisant les moyens alloués
 
-### INDICATEUR 3.1
+### INDICATEUR 3.1 Nombre d'académies bénéficiant d'une dotation équilibrée parmi les 30 académies
 
 <!-- tableau id=p088-t642 pages=88 -->
-Nombre d'académies bénéficiant d'une dotation équilibrée parmi les 30 académies (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3120,10 +3120,10 @@ Pour une plus grande équité entre les académies, l’objectif prioritaire est
 
 Une dotation globale non équilibrée ne témoigne pas nécessairement d'un manque de moyens. L'absence d'équilibre peut en effet aussi bien résulter d'une sur-dotation que d'une sous-dotation par rapport au P/E théorique de l'académie.
 
-### INDICATEUR 3.2
+### INDICATEUR 3.2 Écart de taux d'encadrement au collège entre éducation prioritaire (EP) et hors EP et proportion des enseignants de 5 ans d'ancienneté et plus en EP
 
 <!-- tableau id=p089-t410 pages=89 -->
-Écart de taux d'encadrement au collège entre éducation prioritaire (EP) et hors EP et proportion des enseignants de 5 ans d'ancienneté et plus en EP (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3167,10 +3167,10 @@ Cette modification introduit une rupture de série. Ainsi, les réalisations pou
 
 - 2019 : 42,1 %
 
-### INDICATEUR 3.3
+### INDICATEUR 3.3 Pourcentage d'heures d'enseignement non assurées (pour indisponibilité des locaux, absence d'enseignants non remplacés)
 
 <!-- tableau id=p090-t252 pages=90 -->
-Pourcentage d'heures d'enseignement non assurées (pour indisponibilité des locaux, absence d'enseignants non remplacés) (du point de vue de l'usager)
+(du point de vue de l'usager)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3210,10 +3210,10 @@ Ces deux dernières catégories de raisons sont regroupées dans le deuxième so
 
 La structure des répondants respecte la structure de l’échantillon.
 
-### INDICATEUR 3.4
+### INDICATEUR 3.4 Pourcentage d'heures d'enseignement délivrées devant des groupes de dix élèves ou moins
 
 <!-- tableau id=p090-t682 pages=90 -->
-Pourcentage d'heures d'enseignement délivrées devant des groupes de dix élèves ou moins (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5000,10 +5000,10 @@ Les deux autres sous-indicateurs sont calculés de façon analogue pour les lyc�
 
 Il s’agit de moyennes dont le niveau et l’évolution doivent être interprétés en tenant compte du fait que les établissements sont très inégalement touchés par l’absentéisme.
 
-### INDICATEUR 1.2
+### INDICATEUR 1.2 Proportion d'actes de violence grave signalés
 
 <!-- tableau id=p132-t600 pages=132 -->
-Proportion d'actes de violence grave signalés (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5035,10 +5035,10 @@ LEGT : lycées d’enseignement général et technologique.
 
 LP : lycées professionnels.
 
-### INDICATEUR 1.3
+### INDICATEUR 1.3 Taux de participation des lycéens aux élections des "Conseils des délégués pour la vie lycéenne" (CVL)
 
 <!-- tableau id=p133-t281 pages=133 -->
-Taux de participation des lycéens aux élections des "Conseils des délégués pour la vie lycéenne" (CVL) (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5117,10 +5117,10 @@ Les représentants des élèves au conseil d’administration sont élus, depuis
 
 ### Promouvoir la santé des élèves et contribuer à améliorer leur qualité de vie
 
-### INDICATEUR 2.1
+### INDICATEUR 2.1 Proportion d'élèves des écoles en éducation prioritaire ayant bénéficié d'une visite médicale dans leur 6ème année
 
 <!-- tableau id=p135-t514 pages=135 -->
-Proportion d'élèves des écoles en éducation prioritaire ayant bénéficié d'une visite médicale dans leur 6ème année (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5145,10 +5145,10 @@ L’indicateur est issu d’une enquête spécifique auprès des académies. L�
 <!-- p. 136 -->
 <!-- entete-page: 136 Vie de l'élève Programme n° 230 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2019 -->
 
-### INDICATEUR 2.2
+### INDICATEUR 2.2 Qualité de vie perçue des élèves de troisième
 
 <!-- tableau id=p136-t158 pages=136 -->
-Qualité de vie perçue des élèves de troisième (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5189,10 +5189,10 @@ Les valeurs de réalisation de 2019 correspondent aux données de l'enquête qua
 <!-- p. 137 -->
 <!-- entete-page: PLR 2019 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 230 Vie de l'élève 137 -->
 
-### INDICATEUR 2.3
+### INDICATEUR 2.3 Taux de couverture des prescriptions des commissions des droits et de l'autonomie des personnes handicapées pour la scolarisation des élèves en situation de handicap
 
 <!-- tableau id=p137-t175 pages=137 -->
-Taux de couverture des prescriptions des commissions des droits et de l'autonomie des personnes handicapées pour la scolarisation des élèves en situation de handicap (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6901,10 +6901,10 @@ Cette évaluation limitée au domaine 1 porte sur deux composantes de ce domaine
 
 L’échantillon national constitué de 15 000 élèves permet de rendre les intervalles de confiance négligeables.
 
-### INDICATEUR 1.2
+### INDICATEUR 1.2 Proportion d'élèves maîtrisant, en fin de sixième, les principales composantes du domaine 1 "les langages pour penser et communiquer" du socle commun
 
 <!-- tableau id=p177-t661 pages=177 -->
-Proportion d'élèves maîtrisant, en fin de sixième, les principales composantes du domaine 1 "les langages pour penser et communiquer" du socle commun (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6929,10 +6929,10 @@ Cette évaluation également limitée au domaine 1 porte sur deux composantes du
 
 La taille de l’échantillon permet de rendre les intervalles de confiance négligeables.
 
-### INDICATEUR 1.3
+### INDICATEUR 1.3 Proportion d'élèves venant du privé et entrant en sixième avec au moins un an de retard
 
 <!-- tableau id=p178-t316 pages=178 -->
-Proportion d'élèves venant du privé et entrant en sixième avec au moins un an de retard (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6970,10 +6970,10 @@ L’indicateur 1.3 (proportion d’élèves venant du privé et entrant en sixi�
 
 ### Conduire le maximum de jeunes aux niveaux de compétences attendues en fin de formation initiale et à l'obtention des diplômes correspondants
 
-### INDICATEUR 2.1
+### INDICATEUR 2.1 Proportion d'élèves maîtrisant, en fin de troisième, les principales composantes du domaine 1 "les langages pour penser et communiquer" du socle commun
 
 <!-- tableau id=p179-t236 pages=179 -->
-Proportion d'élèves maîtrisant, en fin de troisième, les principales composantes du domaine 1 "les langages pour penser et communiquer" du socle commun (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2019 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6997,10 +6997,10 @@ La taille de l’échantillon consitutué de 15 000 élèves permet de rendre le
 
 Les indicateurs sont présentés avec leur intervalle de confiance à 95 %, indiquant la marge d’incertitude liée à l’échantillonnage.
 
-### INDICATEUR 2.2
+### INDICATEUR 2.2 Mixité des filles et des garçons dans les formations technologiques et professionnelles
 
 <!-- tableau id=p179-t611 pages=179 -->
-Mixité des filles et des garçons dans les formations technologiques et professionnelles (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7033,10 +7033,10 @@ STI2D : sciences et technologies de l’industrie et du développement durable.
 
 ST2S : sciences et technologies de la santé et du social.
 
-### INDICATEUR 2.3
+### INDICATEUR 2.3 Taux d'accès au diplôme correspondant des élèves ou apprentis inscrits en première année d'un cycle de formation
 
 <!-- tableau id=p180-t369 pages=180 -->
-Taux d'accès au diplôme correspondant des élèves ou apprentis inscrits en première année d'un cycle de formation (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7079,10 +7079,10 @@ Ainsi, pour le CAP, l’indicateur se fonde sur les taux d’accès de 1ère ann
 
 En ce qui concerne l’apprentissage, les réalisations de l’année N ne sont connues qu’au 4ème trimestre de l’année N+1 (4ème trimestre 2020 pour les taux d’accès 2019).
 
-### INDICATEUR 2.4
+### INDICATEUR 2.4 Proportion d'élèves entrant en 3ème avec au moins un an de retard
 
 <!-- tableau id=p181-t306 pages=181 -->
-Proportion d'élèves entrant en 3ème avec au moins un an de retard (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7147,10 +7147,10 @@ Dans les établissements d’enseignement privés sous contrat, la fluidité des
 
 ### Favoriser la poursuite d'études ou l'insertion professionnelle des jeunes à l'issue de leur scolarité secondaire
 
-### INDICATEUR 3.1
+### INDICATEUR 3.1 Poursuite d'études des nouveaux bacheliers
 
 <!-- tableau id=p183-t468 pages=183 -->
-Poursuite d'études des nouveaux bacheliers (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7259,11 +7259,11 @@ SI du ministère chargé de l’agriculture – SAFRAN – les élèves du 2nd d
 
 SI SIFA – les apprentis + SI OCEAN – examens et concours.
 
-### INDICATEUR 3.2
-
-Ecarts de pourcentages entre les jeunes en situation d'emploi 7 mois après leur sortie du lycée (hors ceux qui poursuivent des études) - selon le diplôme - et les 25-49 ans en situation d'emploi (du point de vue du citoyen)
+### INDICATEUR 3.2 Ecarts de pourcentages entre les jeunes en situation d'emploi 7 mois après leur sortie du lycée (hors ceux qui poursuivent des études) - selon le diplôme - et les 25-49 ans en situation d'emploi
 
 <!-- tableau id=p185-t254 pages=185 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | a- non diplômés | écart | -57 | -57,3 | -57 | -56 | -55,4 | -60 |
@@ -7329,10 +7329,10 @@ Enfin, le niveau de formation et de diplôme demeure déterminant dans l’inser
 
 ### Répondre aux besoins éducatifs de tous les élèves sur l'ensemble du territoire
 
-### INDICATEUR 4.1
+### INDICATEUR 4.1 Scolarisation des élèves en situation de handicap dans l'enseignement primaire et secondaire
 
 <!-- tableau id=p187-t208 pages=187 -->
-Scolarisation des élèves en situation de handicap dans l'enseignement primaire et secondaire (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7362,10 +7362,10 @@ Sous-indicateurs 2 et 5 : le nombre de notifications d’affectation en ULIS é
 
 Sous-indicateurs 3, 6, 7 et 8 : les proportions d’élèves en situation de handicap parmi les élèves sont calculées ainsi  : 100 X nombre d’élèves en situation de handicap / nombre total d’élèves. Ces proportions connaissent un plafond mécanique, lié à la part de ces élèves dans la population globale ; elles sont donc données pour information et ne sauraient être assorties d’un ciblage.
 
-### INDICATEUR 4.2
+### INDICATEUR 4.2 Taux de remplacement (des congés maladie ou maternité)
 
 <!-- tableau id=p187-t754 pages=187 -->
-Taux de remplacement (des congés maladie ou maternité) (du point de vue de l'usager)
+(du point de vue de l'usager)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7383,10 +7383,10 @@ Mode de calcul :
 
 Cet indicateur recense le nombre de journées d’absence effectivement remplacées par rapport au nombre total de journées d’absence liées aux congés de maladie et de maternité ayant fait l’objet d’une demande de remplacement supérieure ou égale à 15 jours.
 
-### INDICATEUR 4.3
+### INDICATEUR 4.3 Nombre d'académies bénéficiant d'une dotation en personnels équilibrée
 
 <!-- tableau id=p188-t249 pages=188 -->
-Nombre d'académies bénéficiant d'une dotation en personnels équilibrée (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8844,10 +8844,10 @@ Le nombre de postes vacants est obtenu par la différence entre le nombre de sup
 
 Pour le second degré : le nombre de postes non pourvus le jour de la rentrée scolaire est fourni début septembre, par exploitation nationale des bases de gestion académiques du SIRH EPP. La durée moyenne de vacance de postes, exprimée en jour, est le temps moyen nécessaire pour affecter un enseignant sur un poste non pourvu à la rentrée.
 
-### INDICATEUR 1.2
+### INDICATEUR 1.2 Coût des examens des élèves et des concours de personnels enseignants par candidat présent
 
 <!-- tableau id=p222-t578 pages=222 -->
-Coût des examens des élèves et des concours de personnels enseignants par candidat présent (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8948,10 +8948,10 @@ Pour le second degré, le coût des concours 2019 par rapport à la session 2018
 
 ### Améliorer la qualité de la gestion des ressources humaines
 
-### INDICATEUR 2.1
+### INDICATEUR 2.1 Part des bénéficiaires de l'obligation d'emploi en faveur des personnes handicapées prévue par la loi n°87-517 du 10 juillet 1987
 
 <!-- tableau id=p225-t458 pages=225 -->
-Part des bénéficiaires de l'obligation d'emploi en faveur des personnes handicapées prévue par la loi n°87-517 du 10 juillet 1987 (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8975,10 +8975,10 @@ Dans un souci d’harmonisation entre l’ensemble des ministères, les taux por
 <!-- p. 226 -->
 <!-- entete-page: 226 Soutien de la politique de l'éducation nationale Programme n° 214 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2019 -->
 
-### INDICATEUR 2.2
+### INDICATEUR 2.2 Efficience de la gestion des ressources humaines
 
 <!-- tableau id=p226-t158 pages=226 -->
-Efficience de la gestion des ressources humaines (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -9001,10 +9001,10 @@ Cet indicateur interministériel répond à la définition de la circulaire budg
 
 - Les agents considérés comme gérés comprennent l’ensemble des personnels émargeant sur le plafond d’emplois des programmes 139, 140, 141, 230 et 214 relevant de la mission interministérielle « enseignement scolaire » (MIES).
 
-### INDICATEUR 2.3
+### INDICATEUR 2.3 Part des surnombres disciplinaires
 
 <!-- tableau id=p226-t441 pages=226 -->
-Part des surnombres disciplinaires (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -9026,10 +9026,10 @@ La date d’observation de cet indicateur est fixée en juin de l’année n pou
 <!-- p. 227 -->
 <!-- entete-page: PLR 2019 OBJECTIFS ET INDICATEURS DE PERFORMANCE Soutien de la politique de l'éducation nationale Programme n° 214 227 -->
 
-### INDICATEUR 2.4
+### INDICATEUR 2.4 Efficacité et efficience du remplacement des personnels enseignants des premier et second degrés public
 
 <!-- tableau id=p227-t175 pages=227 -->
-Efficacité et efficience du remplacement des personnels enseignants des premier et second degrés public (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -9142,10 +9142,10 @@ Par ailleurs, des mesures réglementaires ont été adoptées afin de contribuer
 
 ### Optimiser les moyens des fonctions support
 
-### INDICATEUR 3.1
+### INDICATEUR 3.1 Dépense de fonctionnement par agent
 
 <!-- tableau id=p230-t208 pages=230 -->
-Dépense de fonctionnement par agent (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -9171,10 +9171,10 @@ Il est à noter que les dépenses de téléphonie et d’informatique (deux des 
 
 Les prévisions actualisées 2018 et prévisions 2019 sont élaborées suite à une évolution méthodologique appliquées aux dépenses de téléphonie et d’informatique (deux des trois composantes du sous indicateur « fonctionnement courant »). Ces dépenses sont réparties au prorata de l’ensemble des effectifs des services centraux et déconcentrés afin de gommer le biais constaté pour l’administration centrale en charge de dépenses transversales pour l’ensemble du système éducatif. Les réalisations 2016 et 2017 ont été recalculées suite à cette modification de périmètre.
 
-### INDICATEUR 3.2
+### INDICATEUR 3.2 Ratio d'efficience bureautique
 
 <!-- tableau id=p230-t620 pages=230 -->
-Ratio d'efficience bureautique (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -9213,10 +9213,10 @@ Ainsi, l’indicateur comprend :
 
 - au dénominateur : le nombre de postes bureautiques correspondant au nombre d’agents utilisateurs en services déconcentrés (dont CIO d’État, circonscriptions du premier degré) et en administration centrale, augmenté du nombre des personnes non agents de l’État bénéficiant d’un équipement bureautique (chargés de missions temporaires, consultants, stagiaires,…) en administration centrale.
 
-### INDICATEUR 3.3
+### INDICATEUR 3.3 Efficience de la gestion immobilière
 
 <!-- tableau id=p231-t387 pages=231 -->
-Efficience de la gestion immobilière (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -9272,10 +9272,10 @@ Ratio Entretien lourd / SUB (uniquement immobilier de bureaux en domanial)
 
 Dépenses (en CP) d’entretien lourd des services déconcentrés et de l’administration centrale sur le programme 214 auquel s’ajoute pour l’administration centrale, le programme 723 « Opérations immobilières et entretien des bâtiments de l’État ».
 
-### INDICATEUR 3.4
+### INDICATEUR 3.4 Respect des coûts et délais des grands projets
 
 <!-- tableau id=p232-t269 pages=232 -->
-Respect des coûts et délais des grands projets (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -9338,10 +9338,10 @@ L’opération initiale de regroupement des services du rectorat de la Martiniqu
 
 L’opération de construction dans la ZAC de l’Échat à Créteil d’un bâtiment domanial permettra le regroupement des services du rectorat de Créteil, de la direction des services départementaux de l’éducation nationale (DSDEN) du Val-de-Marne, du groupement d’intérêt public pour la formation continue et l’insertion professionnelle (GIP FCIP) et du centre régional des œuvres universitaires et scolaires (CROUS) de Créteil.
 
-### INDICATEUR 3.5
+### INDICATEUR 3.5 Efficience de la fonction achat
 
 <!-- tableau id=p233-t558 pages=233 -->
-Efficience de la fonction achat (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -13975,10 +13975,10 @@ Les taux de réussite sont calculés par type de diplôme. Le taux de réussite 
 
 Indicateur  : Seul le taux de réussite global fait l'objet de prévision et est doté d'une cible, soit 84 %.
 
-### INDICATEUR 1.2
+### INDICATEUR 1.2 Taux d'insertion professionnelle
 
 <!-- tableau id=p335-t636 pages=335 -->
-Taux d'insertion professionnelle (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -14042,10 +14042,10 @@ S'agissant de l'indicateur 1.2, l'année de réalisation 2020 marquera une rup
 
 ### Optimiser la gestion de la formation initiale scolaire
 
-### INDICATEUR 2.1
+### INDICATEUR 2.1 Coût unitaire de formation par élève pour l'État (enseignement agricole public)
 
 <!-- tableau id=p337-t418 pages=337 -->
-Coût unitaire de formation par élève pour l'État (enseignement agricole public) (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -14058,10 +14058,10 @@ Source des données  : crédits des BOP centraux et déconcentrés, systèmes d
 
 Mode de calcul  : l’indicateur est calculé en totalisant les crédits du BOP déconcentré et les ETP valorisés au coût moyen de la catégorie NNE, le tout divisé par le nombre d'élève (hors Dispositif d'initiation aux métiers en alternance). Pour certaines de ces dépenses, des clés sont appliquées pour retenir la quote-part dédiée à la formation au sens strict. Les emplois au titre de la vie scolaire par exemple, ne sont pris en compte que partiellement pour exclure l’activité liée à l’hébergement et à la restauration des élèves internes et demi-pensionnaires. Le coût unitaire de formation par élève (CUFE) de l’année civile N est constitué de 2/3 du CUFE de l’année scolaire (N-1 : N) et de 1/3 du CUFE de l’année scolaire (N : N+1).
 
-### INDICATEUR 2.2
+### INDICATEUR 2.2 Taux d'heures d'enseignement devant des groupes de 10 élèves ou moins (classes, sections, groupes de TP/TD)
 
 <!-- tableau id=p337-t655 pages=337 -->
-Taux d'heures d'enseignement devant des groupes de 10 élèves ou moins (classes, sections, groupes de TP/TD) (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |

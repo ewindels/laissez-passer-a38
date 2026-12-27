@@ -543,9 +543,9 @@ Perspectives : d’une part, contribuer à la relance des négociations commerci
 
 ### INDICATEUR 1.1 : Présence des Français et usage du français dans l’Union européenne
 
+<!-- tableau id=p023-t516 pages=23 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p023-t516 pages=23 -->
 indicateur de la mission
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée | 2014 Prévision | 2015 Cible |
@@ -1020,9 +1020,9 @@ La performance de l’outil diplomatique conditionne en grande partie la capacit
 
 ### INDICATEUR 4.1 : Part des bénéficiaires de l’obligation d’emploi prévue par la loi n° 87-517 du 10 juillet 1987
 
+<!-- tableau id=p039-t609 pages=39 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p039-t609 pages=39 -->
 indicateur transversal
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée | 2014 Prévision | 2015 Cible |
@@ -1045,9 +1045,9 @@ L’écart entre la prévision initiale de 5,5 % et la prévision actualisée de
 
 ### INDICATEUR 4.2 : Efficience de la fonction support
 
+<!-- tableau id=p040-t266 pages=40 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p040-t266 pages=40 -->
 indicateur transversal
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée | 2014 Prévision | 2015 Cible |
@@ -1087,9 +1087,9 @@ Le numérateur de ce ratio a été fiabilisé dans le PAP 2013 conformément à 
 
 ### INDICATEUR 4.3 : Efficience de la gestion immobilière
 
+<!-- tableau id=p041-t170 pages=41 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p041-t170 pages=41 -->
 indicateur transversal
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée | 2014 Prévision | 2015 Cible |
@@ -1186,9 +1186,9 @@ Pour rappel, les travaux lourds de nouvelles opérations immobilières ne peuven
 
 ### INDICATEUR 4.5 : Efficience de la fonction achat
 
+<!-- tableau id=p043-t630 pages=43 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p043-t630 pages=43 -->
 indicateur transversal
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée | 2014 Prévision | 2015 Cible |
@@ -3255,9 +3255,9 @@ Il est retenu une augmentation de 5 % en 2013 puis de 3 % par an. Cette prévisi
 
 ### INDICATEUR 1.3 : Augmentation de l’attractivité de la France en direction des élites étrangères
 
+<!-- tableau id=p098-t157 pages=98 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p098-t157 pages=98 -->
 indicateur de la mission
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée | 2014 Prévision | 2015 Cible |
@@ -5517,9 +5517,9 @@ Les services consulaires accueillent les Français établis hors de France ou de
 
 ### INDICATEUR 1.1 : Délais de traitement des documents administratifs et des demandes de titres
 
+<!-- tableau id=p158-t390 pages=158 -->
 (du point de vue de l’usager)
 
-<!-- tableau id=p158-t390 pages=158 -->
 indicateur de la mission
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée | 2014 Prévision | 2015 Cible |

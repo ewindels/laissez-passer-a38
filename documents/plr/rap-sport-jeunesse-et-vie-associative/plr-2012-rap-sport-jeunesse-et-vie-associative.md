@@ -400,9 +400,9 @@ INDICATEUR 5.1 Nombre de sportifs de haut niveau ou « espoirs » ayant satisfai
 
 ### INDICATEUR 1.1 : Licences délivrées par les fédérations sportives : nombre et taux par publics prioritaires
 
+<!-- tableau id=p019-t277 pages=19 -->
 (du point de vue de l’usager)
 
-<!-- tableau id=p019-t277 pages=19 -->
 indicateur de la mission
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision mi 2012 | 2012 Réalisation | 2013 Cible PAP 2012 |
@@ -702,9 +702,9 @@ Pour chacune des familles considérées dans l’indicateur, ce ratio moyen s’
 
 ### INDICATEUR 4.1 : Rang sportif de la France
 
+<!-- tableau id=p026-t659 pages=26 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p026-t659 pages=26 -->
 indicateur de la mission
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision mi 2012 | 2012 Réalisation | 2012 Cible PAP 2012 |
@@ -3110,9 +3110,9 @@ Source des données : Fonds d’expérimentation pour la jeunesse.
 
 ### INDICATEUR 4.2 : Part des expérimentations contrôlées dans l’ensemble des expérimentations
 
+<!-- tableau id=p089-t157 pages=89 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p089-t157 pages=89 -->
 indicateur de la mission
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision mi 2012 | 2012 Réalisation | 2012 Cible PAP 2012 |

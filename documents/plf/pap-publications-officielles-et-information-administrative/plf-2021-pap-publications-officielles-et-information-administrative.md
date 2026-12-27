@@ -580,10 +580,10 @@ Le site modernisé fournit des contenus dans des formats variés (fiches, infogr
 <!-- p. 23 -->
 <!-- entete-page: PLF 2021 OBJECTIFS ET INDICATEURS DE PERFORMANCE Édition et diffusion Programme n° 623 23 -->
 
-### INDICATEUR
+### INDICATEUR 1.1 – Contribution au développement de l'accès à la commande publique
 
 <!-- tableau id=p023-t177 pages=23 -->
-1.1 – Contribution au développement de l'accès à la commande publique (du point de vue de l'usager)
+(du point de vue de l'usager)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -619,10 +619,10 @@ Par ailleurs, une étude de dématérialisation des avis de marché dans le cadr
 <!-- p. 24 -->
 <!-- entete-page: 24 Édition et diffusion Programme n° 623 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2021 -->
 
-### INDICATEUR
+### INDICATEUR 1.2 – Optimiser et sécuriser la production du Journal officiel (JO)
 
 <!-- tableau id=p024-t182 pages=24 -->
-1.2 – Optimiser et sécuriser la production du Journal officiel (JO) (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -654,10 +654,10 @@ Par ailleurs, une attention particulière restera portée au niveau de l’équi
 
 Pour favoriser l’appropriation de ces actions qualité par les agents, les indicateurs internes de suivi de traitement (informations sur les intervenants, indicateurs sur la « sensibilité » des textes…) et le bilan qualité leur sont présentés au cours de réunions semestrielles.
 
-### INDICATEUR
+### INDICATEUR 1.3 – Développer l'édition numérique
 
 <!-- tableau id=p025-t220 pages=25 -->
-1.3 – Développer l'édition numérique (du point de vue de l'usager)
+(du point de vue de l'usager)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |

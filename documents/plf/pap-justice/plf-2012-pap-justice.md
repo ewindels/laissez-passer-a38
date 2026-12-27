@@ -713,9 +713,9 @@ Sans être réductible à un indicateur strictement qualitatif, le taux de cassa
 
 ### INDICATEUR 1.1 : Délai moyen de traitement des procédures, par type de juridiction
 
+<!-- tableau id=p032-t369 pages=32 -->
 (du point de vue de l’usager)
 
-<!-- tableau id=p032-t369 pages=32 -->
 indicateur de la mission
 
 |  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision actualisée | 2012 Prévision | 2013 Cible |
@@ -940,9 +940,9 @@ La réponse pénale doit être diversifiée afin de s’adapter aux caractérist
 
 ### INDICATEUR 3.1 : Taux de réponse pénale (TGI)
 
+<!-- tableau id=p039-t291 pages=39 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p039-t291 pages=39 -->
 indicateur de la mission
 
 |  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision actualisée | 2012 Prévision | 2013 Cible |
@@ -3210,9 +3210,9 @@ En 2012, l’évolution proposée (+12 points par rapport à 2007) s’appuie su
 
 ### INDICATEUR 3.1 : Pourcentage de personnes placées sous écrou et condamnées bénéficiant d’un aménagement de peine
 
+<!-- tableau id=p099-t691 pages=99 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p099-t691 pages=99 -->
 indicateur de la mission
 
 |  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision actualisée | 2012 Prévision | 2013 Cible |
@@ -5164,9 +5164,9 @@ La PJJ a pour objectif que chaque jeune qui lui est confié soit accompagné sur
 
 ### INDICATEUR 1.3 : Part des jeunes âgés de moins de 17 ans à la clôture d’une mesure pénale qui n’ont ni récidivé, ni réitéré dans l’année qui a suivi
 
+<!-- tableau id=p155-t445 pages=155 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p155-t445 pages=155 -->
 indicateur de la mission
 
 |  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision actualisée | 2012 Prévision | 2013 Cible |
@@ -8021,9 +8021,9 @@ Ce taux est constitué du rapport entre le nombre pondéré des sites déployés
 
 ### INDICATEUR 4.2 : Ratio d’efficience bureautique
 
+<!-- tableau id=p242-t650 pages=242 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p242-t650 pages=242 -->
 indicateur transversal
 
 |  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision actualisée | 2012 Prévision | 2013 Cible |
@@ -8065,9 +8065,9 @@ L’objectif est double. Il s’agit, d’une part, de mieux maîtriser le coût
 
 ### INDICATEUR 5.1 : Ratio d’efficience de la gestion des ressources humaines
 
+<!-- tableau id=p243-t720 pages=243 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p243-t720 pages=243 -->
 indicateur transversal
 
 |  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision actualisée | 2012 Prévision | 2013 Cible |
@@ -8088,9 +8088,9 @@ Commentaires : L’indicateur d’efficience de la gestion des ressources humain
 
 ### INDICATEUR 5.2 : Part des bénéficiaires de l’obligation d’emploi prévue par la loi n°87-517 du 10 juillet 1987
 
+<!-- tableau id=p244-t312 pages=244 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p244-t312 pages=244 -->
 indicateur transversal
 
 |  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision actualisée | 2012 Prévision | 2013 Cible |

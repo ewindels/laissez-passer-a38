@@ -827,9 +827,9 @@ Ce nouvel indicateur permettrait également de faire apparaître les domaines d�
 
 ### INDICATEUR 3.1 : Taux de disponibilité de la flotte du groupement d’hélicoptères
 
+<!-- tableau id=p031-t224 pages=31 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p031-t224 pages=31 -->
 indicateur de la mission
 
 |  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision mi 2010 | 2010 Réalisation | 2011 Cible PAP 2010 |
@@ -912,9 +912,9 @@ Nombre d’interventions du service de déminage sur engins de guerre :
 
 ### INDICATEUR 4.2 : Délai moyen d’intervention sur colis piégé
 
+<!-- tableau id=p032-t588 pages=32 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p032-t588 pages=32 -->
 indicateur de la mission
 
 |  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision mi 2010 | 2010 Réalisation | 2012 Cible PAP 2010 |
@@ -2475,9 +2475,9 @@ Si les colonnes curatives sont à la hausse, cela peut signifier une erreur d’
 
 ### INDICATEUR 1.2 : Efficacité du dispositif de protection des forêts pendant la campagne "saison feux"
 
+<!-- tableau id=p072-t577 pages=72 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p072-t577 pages=72 -->
 indicateur de la mission
 
 |  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision mi 2010 | 2010 Réalisation | 2011 Cible PAP 2010 |
@@ -2555,9 +2555,9 @@ L’indicateur portant sur l’attrait des formations proposées par l’ENSOSP 
 
 ### INDICATEUR 3.1 : Taux d’adhésion des SDIS à l’infrastructure complémentaire Acropol - Antares
 
+<!-- tableau id=p075-t212 pages=75 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p075-t212 pages=75 -->
 indicateur de la mission
 
 |  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision mi 2010 | 2010 Réalisation | 2011 Cible PAP 2010 |

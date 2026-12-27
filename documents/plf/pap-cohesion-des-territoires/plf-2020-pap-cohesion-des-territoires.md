@@ -695,10 +695,10 @@ Les taux 2018 étant plus fiables que ceux enregistrés en 2017, les prévisions
 
 Les prévisions 2019 et 2020 ont été calculées à partir d’un taux d’évolution appliqué sur le réalisé 2018. Le taux d’évolution est calculé à partir de l’évolution attendue des parcs d’hébergement et de logement adapté. Ainsi, les pérennisations augmentant le parc total de 4,8 % par rapport à 2018, une augmentation similaire concernant l’indicateur est attendue pour 2019.
 
-### INDICATEUR
+### INDICATEUR Part des personnes sortant de CHRS qui accèdent à un logement
 
 <!-- tableau id=p027-t354 pages=27 -->
-Part des personnes sortant de CHRS qui accèdent à un logement (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -739,10 +739,10 @@ L’insertion dans le logement devrait évoluer et s’accélérer notamment par
 
 Cependant, ces facteurs positifs supposent un niveau soutenu de production de logements sociaux et le maintien d’un niveau important d’accompagnement social en CHRS en faveur des sorties vers le logement ordinaire ou adapté.
 
-### INDICATEUR
+### INDICATEUR Proportion de places en logement accompagné par rapport au nombre de places d'hébergement (HI + HS + HU)
 
 <!-- tableau id=p028-t326 pages=28 -->
-Proportion de places en logement accompagné par rapport au nombre de places d'hébergement (HI + HS + HU) (du point de vue de l'usager)
+(du point de vue de l'usager)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -778,10 +778,10 @@ La stratégie du logement d’abord mise en œuvre à partir de 2018 a pour obje
 
 ### Améliorer l'efficience de l'offre de services pour les personnes les plus vulnérables
 
-### INDICATEUR
+### INDICATEUR Suivi de la contractualisation pluriannuelle entre les opérateurs locaux et l'État
 
 <!-- tableau id=p029-t254 pages=29 -->
-Suivi de la contractualisation pluriannuelle entre les opérateurs locaux et l'État (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1500,10 +1500,10 @@ La mise en œuvre des actions spécifiques au programme est assurée par :
 
 Les aides personnelles au logement visent à diminuer les dépenses de logement (loyers, charges locatives ou mensualités d’emprunt) des ménages aux revenus modestes afin de permettre à ces ménages d’accéder à un logement et s’y maintenir. Le calcul du « taux d’effort net médian » permet ainsi, selon la composition familiale, de mesurer la charge réellement supportée par les bénéficiaires après versement des aides. Les barèmes des aides personnelles au logement sont conçus pour garantir la distribution la plus équitable, en tenant compte des revenus et de la situation particulière de chaque catégorie de bénéficiaires.
 
-### INDICATEUR mission
+### INDICATEUR mission Taux d'effort net médian des ménages en locatif ordinaire ou en accession selon la configuration familiale et le type de parc
 
 <!-- tableau id=p054-t401 pages=54 -->
-Taux d'effort net médian des ménages en locatif ordinaire ou en accession selon la configuration familiale et le type de parc (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2305,10 +2305,10 @@ Par ailleurs, tout particulièrement dans les zones tendues, il convient égalem
 
 Enfin, les résultats positifs obtenus par l’accroissement de l’offre de logements accessibles aux ménages disposant de ressources modestes se mesurent également à travers les effets de la mise en œuvre par l’État du droit au logement opposable (DALO).
 
-### INDICATEUR mission
+### INDICATEUR mission Fluidité du parc de logements sociaux
 
 <!-- tableau id=p077-t592 pages=77 -->
-Fluidité du parc de logements sociaux (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 | 1.1.1 - Pression de la demande sur le logement social | Unité | 2017 Réalisation › SO | 2018 Réalisation › SO | 2019 Prévision PAP 2019 › SO | 2019 Prévision actualisée › SO | 2020 Prévision › SO | 2020 Cible › SO |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2360,10 +2360,10 @@ Ces indicateurs sont fortement dépendants du comportement des ménages les plus
 
 Le recentrage des dernières années des aides directes sur les zones les plus tendues, et le maintien d’un haut niveau de production de logements sociaux ont pour objectif de permettre, dans les prochaines années, de réduire progressivement la différence de fluidité (pression et mobilité) entre les zones tendues et les zones détendues. Les mesures d’encouragement à la mobilité dans le parc social prises dans la loi Elan pourraient également contribuer à améliorer l’indicateur "Taux de mobilité dans le parc social".
 
-### INDICATEUR
+### INDICATEUR Pourcentage de logements locatifs sociaux agréés (PLAI, PLUS, PLS) par zone
 
 <!-- tableau id=p078-t565 pages=78 -->
-Pourcentage de logements locatifs sociaux agréés (PLAI, PLUS, PLS) par zone (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2398,10 +2398,10 @@ Compte tenu de la nécessité de poursuivre l’effort de production avec un obj
 
 Cette orientation qui répond à un enjeu d’égalité des territoires se traduit depuis 2014 dans la programmation des aides à la pierre avec la notification des objectifs de logements locatifs sociaux à financer. Ces objectifs, désormais approuvés par le conseil d’administration du FNAP, sont fixés dans chaque région au regard des consultations locales avec les partenaires (élus, bailleurs sociaux et associations) en tenant en compte des obligations de mixité sociale en application de l’article 55 de la loi SRU.
 
-### INDICATEUR
+### INDICATEUR Nombre de personnes reconnues DALO logées ou n’étant plus à reloger pour 100 décisions favorables prises par les commissions DALO sur la même année civile
 
 <!-- tableau id=p079-t350 pages=79 -->
-Nombre de personnes reconnues DALO logées ou n’étant plus à reloger pour 100 décisions favorables prises par les commissions DALO sur la même année civile (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2514,11 +2514,11 @@ Si l’effort des communes, à l’échelle nationale, pour construire plus de l
 
 Enfin, la loi relative à l’égalité et à la citoyenneté du 27 janvier 2017 vise à favoriser une application homogène du dispositif SRU, à mieux articuler l’action de l’État vis-à-vis des communes en retard de développement de l’offre de logements sociaux et à préciser les conditions de mobilisation des outils devant permettre leur production effective. En outre, ces dispositions auront pour effet de recentrer l’application du dispositif SRU sur les territoires où la pression sur la demande de logement social le justifie réellement et d’éviter qu’il ne trouve à s’appliquer dans des communes éloignées des bassins de vie et d’emploi par une desserte insuffisante en transport en commun. Ainsi, en améliorant l’opérationnalité des dispositifs existants, la mise en œuvre de ces dispositions favorisera une meilleure répartition de l’effort national, dans le cadre d’un dispositif SRU cohérent avec les contextes locaux.
 
-### INDICATEUR
-
-Atteinte des objectifs annuels de financement de logements locatifs sociaux (LLS) dans les communes soumises à l'article 55 de la loi du 13 décembre 2000 relative à la solidarité et au renouvellement urbains (SRU) (du point de vue du citoyen)
+### INDICATEUR Atteinte des objectifs annuels de financement de logements locatifs sociaux (LLS) dans les communes soumises à l'article 55 de la loi du 13 décembre 2000 relative à la solidarité et au renouvellement urbains (SRU)
 
 <!-- tableau id=p081-t615 pages=81 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux de logements locatifs sociaux dans les communes soumises au taux de 20% | % | 13,19 | 14,06 | 14,89 | 14,91 | 15,76 | 15,74 |
@@ -2567,10 +2567,10 @@ Afin de contribuer durablement à l'éradication des « passoires énergétique
 
 Le programme « Habiter Mieux » permet également, pour un gain énergétique de 35 % minimum, de financer les syndicats de copropriétaires, afin d’accompagner la rénovation énergétique des copropriétés fragiles ou en difficulté (avec un objectif fixé à 15 000 logements en 2019) et les propriétaires bailleurs sous réserve d’un conventionnement sous plafond de ressources et de maîtrise de loyers pendant 9 ans.
 
-### INDICATEUR
+### INDICATEUR Performance des dispositifs de l'ANAH traitant des principaux enjeux de l'habitat privé
 
 <!-- tableau id=p083-t450 pages=83 -->
-Performance des dispositifs de l'ANAH traitant des principaux enjeux de l'habitat privé (du point de vue de l'usager)
+(du point de vue de l'usager)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2651,10 +2651,10 @@ Afin d’atteindre cet objectif, il continuera de s’appuyer sur les réseaux e
 
 Dans le parc social, la Caisse des dépôts et consignations proposera aux organismes de logements sociaux des prêts à taux concessionnels destinés à accélérer la rénovation de ces logements pour un montant total de 4 milliards d’euros supplémentaires sur la durée du quinquennat. Ce dispositif permettrait de rénover une moyenne de 125 000 logements par an, soit plus de 600 000 logements sur la durée du quinquennat.
 
-### INDICATEUR
+### INDICATEUR Part des dépenses énergétiques relatives au chauffage dans la consommation énergétique globale des logements
 
 <!-- tableau id=p085-t473 pages=85 -->
-Part des dépenses énergétiques relatives au chauffage dans la consommation énergétique globale des logements (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2695,10 +2695,10 @@ La maîtrise du développement urbain repose en premier lieu sur les documents d
 
 De même, la constitution (ou la reconstitution) de pôles de développement urbain sur des sites stratégiques est un enjeu économique et social pour le rayonnement national et européen ou pour la constitution des grandes métropoles. Grâce à la mobilisation d’établissements publics d’aménagement, l’intervention de l’État, dans un cadre partenarial établi avec les collectivités territoriales concernées, constitue un levier important sur les investissements immobiliers privés. En particulier, cet effet de levier doit se traduire par la création d’emplois et la production significative de logements, facteurs clefs de développement des territoires concernés. Les critères d’évaluation de la performance de la dépense publique sont déclinés, en termes d’objectifs, sur chacun des sites, en les modulant selon les enjeux qui s’y attachent.
 
-### INDICATEUR
+### INDICATEUR Taux de pénétration de la planification urbaine intercommunale
 
 <!-- tableau id=p086-t709 pages=86 -->
-Taux de pénétration de la planification urbaine intercommunale (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2749,10 +2749,10 @@ Concernant les prévisions pour les PLUi : en 2017, la prise de compétence par
 
 A noter que la baisse du taux en 2019 est uniquement due au nouveau mode de comptabilisation des PLUI partiels, lesquels sont désormais exclus du calcul, car appelés à disparaître au profit des PLUi couvrant la totalité du territoire des EPCI.
 
-### INDICATEUR
+### INDICATEUR Développement des pôles urbains d'intérêt national
 
 <!-- tableau id=p087-t637 pages=87 -->
-Développement des pôles urbains d'intérêt national (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4355,10 +4355,10 @@ Par ailleurs, le dispositif ZRR a été modifié par la loi de finances rectific
 
 En raison de ces éléments, l’écart du taux de création d’entreprises en zones AFR ou ZRR par rapport à la moyenne nationale devrait être stabilisé à -1,9 en 2020.
 
-### INDICATEUR
+### INDICATEUR Efficience des financements attribués aux entreprises bénéficiaires de la prime d'aménagement du territoire
 
 <!-- tableau id=p139-t369 pages=139 -->
-Efficience des financements attribués aux entreprises bénéficiaires de la prime d'aménagement du territoire (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4409,10 +4409,10 @@ La cible 2019, prévue au PAP 2018, bâtie à partir du montant des investisseme
 
 ### Accompagner les mutations économiques et renforcer la cohésion sociale et territoriale
 
-### INDICATEUR
+### INDICATEUR Réduction du temps d'accès des usagers à une maison de services au public (MSAP) ou à une maison « France Services »
 
 <!-- tableau id=p140-t639 pages=140 -->
-Réduction du temps d'accès des usagers à une maison de services au public (MSAP) ou à une maison « France Services » (du point de vue de l'usager)
+(du point de vue de l'usager)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5467,10 +5467,10 @@ Celui-ci s’attache spécifiquement à rendre compte de la mise en œuvre du «
 
 L’indicateur mesure l’évolution de la concentration moyenne en nitrates des cours d’eau du plan algues vertes (en mg/ L) pour tendre vers l’objectif de 33,82 mg/L issu des trajectoires différenciées, fixées par les projets de territoire adoptés pour chacune des baies « algues vertes » dans le cadre du second plan (2017-2021).
 
-### INDICATEUR
+### INDICATEUR Concentration moyenne en nitrates des cours d'eau des baies du plan algues vertes
 
 <!-- tableau id=p172-t489 pages=172 -->
-Concentration moyenne en nitrates des cours d'eau des baies du plan algues vertes (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5516,10 +5516,10 @@ Le suivi de la performance de ce programme rend compte de l'évolution de la qua
 
 Cet indicateur s’attache à rendre compte du gain de temps de parcours pour l’usager sur les grands axes routiers de Corse.
 
-### INDICATEUR
+### INDICATEUR Qualité des équipements structurants de la Corse
 
 <!-- tableau id=p173-t542 pages=173 -->
-Qualité des équipements structurants de la Corse (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5551,10 +5551,10 @@ L’objectif principal de l’action 08 du PITE consiste à réduire l’exposit
 
 Bien que l’ensemble des actions du plan chlordécone concourent à réduire l’exposition des populations, les leviers mobilisés concernent plus directement les mesures de soutien, de structuration et d’encadrement des filières de production locale pour parer à la contamination des denrées produites et mises sur le marché.
 
-### INDICATEUR
+### INDICATEUR Exposition des populations de Martinique et de Guadeloupe au chlordécone via les denrées alimentaires consommées ou mises sur le marché
 
 <!-- tableau id=p174-t340 pages=174 -->
-Exposition des populations de Martinique et de Guadeloupe au chlordécone via les denrées alimentaires consommées ou mises sur le marché (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6764,10 +6764,10 @@ La prévision pour 2020 est de -27 toutes catégories confondues et de -2,9 pour
 
 ### Améliorer l'encadrement éducatif et les chances de réussite scolaire des élèves les plus en difficulté
 
-### INDICATEUR
+### INDICATEUR Évolution des chances de réussite scolaire des élèves scolarisés en collège REP+ dans un quartier prioritaire de la politique de la ville (QPV)
 
 <!-- tableau id=p207-t463 pages=207 -->
-Évolution des chances de réussite scolaire des élèves scolarisés en collège REP+ dans un quartier prioritaire de la politique de la ville (QPV) (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6813,10 +6813,10 @@ A l'horizon 2020, la cible fixée est ambitieuse puisqu'elle vise une réduction
 
 ### Lutter contre les concentrations de pauvreté et favoriser l'accès et le retour à l'emploi des habitants des QPV
 
-### INDICATEUR mission
+### INDICATEUR mission Écart de revenu et d'emploi entre les QPV et celui des agglomérations environnantes
 
 <!-- tableau id=p208-t593 pages=208 -->
-Écart de revenu et d'emploi entre les QPV et celui des agglomérations environnantes (du point de vue de l'usager)
+(du point de vue de l'usager)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |

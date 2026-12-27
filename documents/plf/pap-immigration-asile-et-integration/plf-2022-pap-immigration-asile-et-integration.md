@@ -579,10 +579,10 @@ Dans le cadre de la loi du 10 septembre 2018 et du plan d’action pour garantir
 
 - le renforcement de l’orientation directive dans le dispositif national d’accueil.
 
-### INDICATEUR
+### INDICATEUR 1.1 – Part des demandeurs d'asile hébergés
 
 <!-- tableau id=p022-t596 pages=22 -->
-1.1 – Part des demandeurs d'asile hébergés (du point de vue de l'usager)
+(du point de vue de l'usager)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -655,10 +655,10 @@ La prévision 2023 est attendue à 68 %, en deçà de la cible 2023 fixée en P
 
 Ces prévisions du taux d’hébergement ne prennent pas en compte les 4 900 places d’hébergement qui pourraient être créées en cours d’année en mobilisant la provision de 20 M€ qui est constituée en cas de dépassement de l’allocation pour demandeurs d’asile (ADA). Si ces places étaient créées, les prévisions s’en trouveraient améliorées.
 
-### INDICATEUR
+### INDICATEUR 1.2 – Part des places occupées par des demandeurs d'asile et autres personnes autorisées
 
 <!-- tableau id=p024-t367 pages=24 -->
-1.2 – Part des places occupées par des demandeurs d'asile et autres personnes autorisées (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -702,10 +702,10 @@ La cible 2023 est maintenue à 89 %. La présence indue poursuivrait sa baisse 
 
 L’asile est un droit imprescriptible. Pour garantir sa mise en œuvre dans de bonnes conditions sans amoindrir le niveau de la protection, le délai de traitement des demandes d’asile doit être réduit. La réduction des délais est également un levier important pour maîtriser les dépenses d’accueil et d’hébergement des demandeurs d’asile. L'objectif de délai global de la procédure devant l’OFPRA et la CNDA a été fixé à six mois.
 
-### INDICATEUR mission
+### INDICATEUR mission 2.1 – Délai de l'examen d'une demande d'asile par l'OFPRA
 
 <!-- tableau id=p025-t338 pages=25 -->
-2.1 – Délai de l'examen d'une demande d'asile par l'OFPRA (du point de vue de l'usager)
+(du point de vue de l'usager)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -763,10 +763,10 @@ La prévision du délai moyen de traitement est fixée à 75 jours en 2022. Pour
 
 A compter de 2023, une fois cette opération terminée et dans un contexte de stabilisation des flux de demandes d’asile à leur niveau de 2022 (145 700 demandes), l’OFPRA pourrait gérer les demandes d’asile en flux, c'est-à-dire délivrer autant de décisions que de demandes entrantes. L’OFPRA devrait maintenir un haut niveau de capacité décisionnelle à plus de 160 000 décisions et le délai de 60 jours serait atteint.
 
-### INDICATEUR
+### INDICATEUR 2.2 – Taux de transfert des demandeurs d'asile placés sous procédure Dublin
 
 <!-- tableau id=p026-t734 pages=26 -->
-2.2 – Taux de transfert des demandeurs d'asile placés sous procédure Dublin (du point de vue de l'usager)
+(du point de vue de l'usager)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -823,10 +823,10 @@ Deux indicateurs relatifs aux retours permettent d’appréhender l’activité 
 
 La directive 2008/115/CE dite directive « Retour » fixe comme principe, pour les ressortissants de pays tiers, le retour hors de l’Union européenne et de l’espace Schengen. Pour cette raison, un sous-indicateur existe depuis 2018: « Nombre de retours forcés de ressortissants de pays tiers (RPT) vers pays tiers (PT) ». Ce sous-indicateur est le plus représentatif de l’efficacité de l’action des services contre l’immigration irrégulière de ressortissants non européens. En effet, l’accomplissement de ces retours comporte plus d’aléas (notamment lorsque doit être obtenu un laissez-passer auprès des consulats) et ils présentent un caractère plus durable que les renvois au sein de l’UE, espace de libre circulation. C’est la raison pour laquelle sont seulement prises en compte les obligations de quitter le territoire (OQTF) visant des ressortissants de pays tiers exécutées à destination de pays tiers.
 
-### INDICATEUR mission
+### INDICATEUR mission 3.1 – Nombre de retours forcés exécutés
 
 <!-- tableau id=p028-t355 pages=28 -->
-3.1 – Nombre de retours forcés exécutés (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -864,10 +864,10 @@ En 2021, contrairement aux prévisions initiales, les conséquences de la crise 
 
 Pour 2022, il est anticipé un retour à une situation ante crise sanitaire. C’est la raison pour laquelle la prévision relative au taux d’éloignement à partir des CRA est revue à la hausse, à 55 %, légèrement supérieur au taux constaté en 2019 (52 %).
 
-### INDICATEUR
+### INDICATEUR 3.2 – Nombre d'éloignements et de départs aidés exécutés
 
 <!-- tableau id=p029-t305 pages=29 -->
-3.2 – Nombre d'éloignements et de départs aidés exécutés (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1841,10 +1841,10 @@ Suite à la mise en place d’un conseil et d’une orientation professionnels d
 <!-- p. 58 -->
 <!-- entete-page: 58 Intégration et accès à la nationalité française Programme n° 104 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2022 -->
 
-### INDICATEUR mission
+### INDICATEUR mission 1.1 – Efficience de la formation linguistique dans le cadre du CIR (contrat d'intégration républicaine)
 
 <!-- tableau id=p058-t189 pages=58 -->
-1.1 – Efficience de la formation linguistique dans le cadre du CIR (contrat d'intégration républicaine) (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1883,10 +1883,10 @@ Sous-indicateur 2 : En 2021, il était attendu que le taux de conformité des or
 <!-- p. 59 -->
 <!-- entete-page: PLF 2022 OBJECTIFS ET INDICATEURS DE PERFORMANCE Intégration et accès à la nationalité française Programme n° 104 59 -->
 
-### INDICATEUR
+### INDICATEUR 1.2 – Part des personnes ayant bénéficié d'une orientation vers le service public de l'emploi qui s'y sont inscrites pendant la durée du CIR
 
 <!-- tableau id=p059-t175 pages=59 -->
-1.2 – Part des personnes ayant bénéficié d'une orientation vers le service public de l'emploi qui s'y sont inscrites pendant la durée du CIR (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1917,10 +1917,10 @@ En 2021, la part des personnes ayant bénéficié d’une orientation vers le SP
 
 L’indicateur repose en partie sur des facteurs externes à l’OFII, L’inscription effective du signataire du CIR au service public de l’emploi local durant la durée du CIR relève à ce jour d’une démarche à l’initiative de l’intéressé. A la suite de l’accord-cadre renouvelé en 2021 entre l’État, l’OFII et le SPE, des mesures visant à faciliter la réalisation de cette démarche au moment de l’accueil à l’OFII sont prévues pour 2022, Pour 2022, l’objectif est donc le même que celui programmé pour 2021.
 
-### INDICATEUR
+### INDICATEUR 1.3 – Taux de sortie positive en emploi ou en formation des bénéficiaires de la protection internationale
 
 <!-- tableau id=p059-t658 pages=59 -->
-1.3 – Taux de sortie positive en emploi ou en formation des bénéficiaires de la protection internationale (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1975,10 +1975,10 @@ Dès lors que les décisions défavorables sont traitées au niveau local, tandi
 <!-- p. 61 -->
 <!-- entete-page: PLF 2022 OBJECTIFS ET INDICATEURS DE PERFORMANCE Intégration et accès à la nationalité française Programme n° 104 61 -->
 
-### INDICATEUR
+### INDICATEUR 2.1 – Efficacité de la procédure d'instruction d'un dossier de naturalisation
 
 <!-- tableau id=p061-t177 pages=61 -->
-2.1 – Efficacité de la procédure d'instruction d'un dossier de naturalisation (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |

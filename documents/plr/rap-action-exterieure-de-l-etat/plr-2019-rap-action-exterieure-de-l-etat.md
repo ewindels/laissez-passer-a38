@@ -568,10 +568,10 @@ Mode de calcul :
 
 Part des actions concourant à la priorité politique assignée l’année « n » à la direction de la coopération de sécurité et de défense = rapport entre la valeur des actions menées dans les thématiques et zones prioritaires et le montant des crédits accordés en LFI (HT2) à la DCSD.
 
-### INDICATEUR 1.2
+### INDICATEUR 1.2 Veiller à la sécurité des Français à l'étranger
 
 <!-- tableau id=p022-t490 pages=22 -->
-Veiller à la sécurité des Français à l'étranger (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -748,10 +748,10 @@ En 2019, les efforts de la DCSD ont porté sur :
 
 ### Promouvoir le multilatéralisme et construire l'Europe
 
-### INDICATEUR 2.1
+### INDICATEUR 2.1 Optimiser l'effort français en faveur du maintien de la paix
 
 <!-- tableau id=p027-t212 pages=27 -->
-Optimiser l'effort français en faveur du maintien de la paix (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -840,10 +840,10 @@ En 2019, la DUE a porté une attention particulière aux évènements suivants 
 
 ### Assurer un service diplomatique efficient et de qualité
 
-### INDICATEUR 3.1
+### INDICATEUR 3.1 Part des bénéficiaires de l'obligation d'emploi prévue par la loi n° 87-517 du 10 juillet 1987
 
 <!-- tableau id=p030-t208 pages=30 -->
-Part des bénéficiaires de l'obligation d'emploi prévue par la loi n° 87-517 du 10 juillet 1987 (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -860,10 +860,10 @@ Le taux inscrit est le taux d’emploi direct déclaré au FIPHFP (Fonds pour l�
 
 La déclaration au FIPHFP étant établie en N+1 sur la base des effectifs au 1 er janvier N, la réalisation affichée pour 2019 correspond à ce que le ministère déclarera auprès du FIPHFP en 2020, au titre de l’année 2019.
 
-### INDICATEUR 3.2
+### INDICATEUR 3.2 Efficience de la fonction support
 
 <!-- tableau id=p030-t464 pages=30 -->
-Efficience de la fonction support (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -894,10 +894,10 @@ Le sous-indicateur 2 « Ratio d’efficience bureautique » représente le coût
 
 - un dénominateur correspondant aux effectifs physiques, suivant la règle du plus petit dénominateur commun entre les effectifs physiques et la moyenne des postes bureautiques.
 
-### INDICATEUR 3.3
+### INDICATEUR 3.3 Efficience de la gestion immobilière
 
 <!-- tableau id=p031-t218 pages=31 -->
-Efficience de la gestion immobilière (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -924,10 +924,10 @@ Les postes de travail comprennent uniquement les postes de travail des programme
 
 Pour les ratios entretien courant/SUB et entretien lourd/SUB, la SUB couvre l’ensemble des bâtiments du MEAE en France et à l’étranger (données CHORUS). Les surfaces peuvent changer à la marge d’une année à l’autre compte tenu de la fiabilisation des données dans Chorus, réalisée de façon périodique.
 
-### INDICATEUR 3.4
+### INDICATEUR 3.4 Respect des coûts et délais des grands projets d'investissement
 
 <!-- tableau id=p031-t572 pages=31 -->
-Respect des coûts et délais des grands projets d'investissement (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -954,10 +954,10 @@ La formule de calcul a été revue pour le RAP 2019 et les ratios précédents m
 
 En ce qui concerne les projets immobiliers, la date d’initialisation d’un projet (c’est-à-dire l’acte déclencheur du calcul des indicateurs sur l’opération, et la date à laquelle sont évaluées le délai et le coût initial d’une opération) est la date de finalisation des études de programmation. Ce choix de date d’initialisation n’est pas neutre en termes de délais pour une opération immobilière dans la mesure où il peut exister, entre la finalisation de la programmation et le lancement des études de conception, des délais de validation (essentiellement budgétaires et politiques). Seuls les projets dont le montant initial est supérieur ou égal à 5 M€ sont considérés.
 
-### INDICATEUR 3.5
+### INDICATEUR 3.5 Efficience de la fonction achat
 
 <!-- tableau id=p032-t234 pages=32 -->
-Efficience de la fonction achat (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3778,10 +3778,10 @@ Le sous-indicateur fait référence à l'évolution d'une année sur l'autre du 
 
 Périmètre : SCAC de l'ambassade, établissements à autonomie financière pluridisciplinaires (EAF) et Alliances françaises « conventionnées » (AF) dans le pays disposant d'un service de coopération et d'action culturelle (hors poste de présence diplomatique)
 
-### INDICATEUR 1.2
+### INDICATEUR 1.2 Diffusion de la langue française
 
 <!-- tableau id=p097-t632 pages=97 -->
-Diffusion de la langue française (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3896,10 +3896,10 @@ Les certifications et diplômes de langue française répondent  pleinement à 
 
 ### Développer l'attractivité de la France
 
-### INDICATEUR 2.1
+### INDICATEUR 2.1 Attractivité de l'enseignement supérieur et de la recherche
 
 <!-- tableau id=p100-t628 pages=100 -->
-Attractivité de l'enseignement supérieur et de la recherche (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3961,10 +3961,10 @@ Sources des données :le nombre de touristes étrangers ayant visité la France 
 
 Autres sources : données de l’Organisation mondiale du tourisme (OMT). Les données issues des visas ne sont pas exploitées.
 
-### INDICATEUR 2.3
+### INDICATEUR 2.3 Attractivité de la France en termes d'investissements
 
 <!-- tableau id=p101-t722 pages=101 -->
-Attractivité de la France en termes d'investissements (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4042,10 +4042,10 @@ Les résultats sont obtenus lors d'une enquête annuelle auprès des ambassades 
 
 ### Accroître la performance du dispositif d'aide à l'export
 
-### INDICATEUR 3.1
+### INDICATEUR 3.1 Accompagnement des acteurs économiques
 
 <!-- tableau id=p104-t342 pages=104 -->
-Accompagnement des acteurs économiques (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4088,10 +4088,10 @@ Les résultats sont obtenus lors d'une enquête annuelle auprès des ambassades 
 
 ### Dynamiser les ressources externes
 
-### INDICATEUR 4.1
+### INDICATEUR 4.1 Autofinancement et partenariats
 
 <!-- tableau id=p105-t208 pages=105 -->
-Autofinancement et partenariats (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6995,10 +6995,10 @@ Le délai moyen de délivrance des visas de court séjour correspond à la moyen
 <!-- p. 173 -->
 <!-- entete-page: PLR 2019 OBJECTIFS ET INDICATEURS DE PERFORMANCE Français à l'étranger et affaires consulaires Programme n° 151 173 -->
 
-### INDICATEUR 1.2
+### INDICATEUR 1.2 Nombre de documents délivrés par ETPT
 
 <!-- tableau id=p173-t163 pages=173 -->
-Nombre de documents délivrés par ETPT (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7028,10 +7028,10 @@ L’indicateur 1.2 permet la mesure d’une productivité moyenne mensuelle.
 
 - L’indicateur « visas (réseau) », la productivité mensuelle en matière de visas.
 
-### INDICATEUR 1.3
+### INDICATEUR 1.3 Dématérialisation des services consulaires
 
 <!-- tableau id=p173-t537 pages=173 -->
-Dématérialisation des services consulaires (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |

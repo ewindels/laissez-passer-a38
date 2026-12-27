@@ -500,9 +500,9 @@ Finalité : promouvoir et défendre les intérêts commerciaux de la France et d
 
 ### INDICATEUR 1.1 : Présence des Français et usage du français dans l’Union européenne
 
+<!-- tableau id=p023-t505 pages=23 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p023-t505 pages=23 -->
 indicateur de la mission
 
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée | 2015 Prévision | 2017 Cible |
@@ -826,9 +826,9 @@ La performance de l’outil diplomatique conditionne en grande partie la capacit
 
 ### INDICATEUR 4.1 : Part des bénéficiaires de l’obligation d’emploi prévue par la loi n° 87-517 du 10 juillet 1987
 
+<!-- tableau id=p034-t455 pages=34 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p034-t455 pages=34 -->
 indicateur transversal
 
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée | 2015 Prévision | 2017 Cible |
@@ -853,9 +853,9 @@ La prévision 2014 a été revue à la baisse suite à l’inclusion des experts
 
 ### INDICATEUR 4.2 : Efficience de la fonction support
 
+<!-- tableau id=p035-t217 pages=35 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p035-t217 pages=35 -->
 indicateur transversal
 
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée | 2015 Prévision | 2017 Cible |
@@ -909,9 +909,9 @@ Le dénominateur pris en compte pour le calcul du ratio est le nombre d’ETPT. 
 
 ### INDICATEUR 4.3 : Efficience de la gestion immobilière
 
+<!-- tableau id=p036-t487 pages=36 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p036-t487 pages=36 -->
 indicateur transversal
 
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée | 2015 Prévision | 2017 Cible |
@@ -1037,9 +1037,9 @@ Tableau : Liste indicative des grands projets d’investissement
 
 ### INDICATEUR 4.5 : Efficience de la fonction achat
 
+<!-- tableau id=p039-t647 pages=39 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p039-t647 pages=39 -->
 indicateur transversal
 
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée | 2015 Prévision | 2017 Cible |
@@ -2694,9 +2694,9 @@ Les sous-indicateurs retenus au titre de l’appui au commerce extérieur corres
 
 ### INDICATEUR 2.2 : Promotion de l’attractivité de la France
 
+<!-- tableau id=p091-t391 pages=91 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p091-t391 pages=91 -->
 indicateur de la mission
 
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée | 2015 Prévision | 2017 Cible |
@@ -4777,9 +4777,9 @@ Les services consulaires accueillent les Français établis hors de France ou de
 
 ### INDICATEUR 1.1 : Délais de traitement des documents administratifs et des demandes de titres
 
+<!-- tableau id=p153-t449 pages=153 -->
 (du point de vue de l’usager)
 
-<!-- tableau id=p153-t449 pages=153 -->
 indicateur de la mission
 
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée | 2015 Prévision | 2017 Cible |

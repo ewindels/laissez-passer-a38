@@ -637,10 +637,10 @@ Le dernier taux observé étant supérieur à 99 % pour 2018, l'objectif pour 20
 
 ### Mettre les avances de TICPE et de frais de gestion à disposition des départements et des régions à une date certaine
 
-### INDICATEUR
+### INDICATEUR Taux de versement des avances de TICPE (taxe intérieure de consommation des produits énergétiques) et de frais de gestion aux départements et aux régions
 
 <!-- tableau id=p029-t728 pages=29 -->
-Taux de versement des avances de TICPE (taxe intérieure de consommation des produits énergétiques) et de frais de gestion aux départements et aux régions (du point de vue de l'usager)
+(du point de vue de l'usager)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |

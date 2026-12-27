@@ -12373,9 +12373,9 @@ S'agissant de l'indicateur de suivi des plans de prévention des risques technol
 
 #### INDICATEUR 2.1 : Collecte sélective et recyclage des déchets ménagers
 
+<!-- tableau id=p348-t224 pages=348 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p348-t224 pages=348 -->
 indicateur de la mission
 
 |  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision mi 2010 | 2010 Réalisation | 2012 Cible PAP 2010 |
@@ -17738,9 +17738,9 @@ ACTION n° 26 : Autorité de contrôle des nuisances sonores aéroportuaires (AC
 
 #### INDICATEUR 1.1 : Mise en oeuvre de la stratégie nationale de développement durable
 
+<!-- tableau id=p494-t265 pages=494 -->
 (du point de vue de l’usager)
 
-<!-- tableau id=p494-t265 pages=494 -->
 indicateur de la mission
 
 |  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision mi 2010 | 2010 Réalisation | 2012 Cible PAP 2010 |

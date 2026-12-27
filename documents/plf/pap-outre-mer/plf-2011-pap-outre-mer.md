@@ -597,9 +597,9 @@ Les prévisions 2011 sont également inférieures aux cibles initiales inscrites
 
 ### INDICATEUR 1.1 : Impact des exonérations de cotisations patronales de sécurité sociale sur l’évolution des effectifs salariés dans les DOM
 
+<!-- tableau id=p028-t555 pages=28 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p028-t555 pages=28 -->
 indicateur de la mission
 
 |  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision actualisée | 2011 Prévision | 2013 Cible |
@@ -631,9 +631,9 @@ L’indicateur 2.2 mesure, en référence à cette convention, l’insertion pro
 
 ### INDICATEUR 2.1 : Taux d’insertion des volontaires du SMA en fin de contrat
 
+<!-- tableau id=p029-t643 pages=29 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p029-t643 pages=29 -->
 indicateur de la mission
 
 |  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision actualisée | 2011 Prévision | 2013 Cible |
@@ -2012,9 +2012,9 @@ La politique conduite par le ministère en charge de l’outre-mer au travers de
 
 ### INDICATEUR 1.1 : Pourcentage des crédits de l’action n°01 "Logement" engagés dans le cadre d’une convention d’action foncière
 
+<!-- tableau id=p074-t546 pages=74 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p074-t546 pages=74 -->
 indicateur de la mission
 
 |  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision actualisée | 2011 Prévision | 2013 Cible |

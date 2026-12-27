@@ -772,9 +772,9 @@ Avec une hausse des premières demandes de 20 % en 2009 et de 13,5 % en 2010, la
 
 ### INDICATEUR 3.1 : Délai de l’examen d’une demande d’asile par l’OFPRA
 
+<!-- tableau id=p029-t373 pages=29 -->
 (du point de vue de l’usager)
 
-<!-- tableau id=p029-t373 pages=29 -->
 indicateur de la mission
 
 |  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision mi 2010 | 2010 Réalisation | 2011 Cible PAP 2010 |
@@ -2547,9 +2547,9 @@ ACTION n° 14 : Naturalisation et accès à la nationalité
 
 ### INDICATEUR 1.1 : Taux d’étrangers (non francophones) bénéficiaires d’une formation linguistique dans le cadre du contrat d’accueil et d’intégration qui obtiennent le DILF
 
+<!-- tableau id=p075-t277 pages=75 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p075-t277 pages=75 -->
 indicateur de la mission
 
 |  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision mi 2010 | 2010 Réalisation | 2011 Cible PAP 2010 |

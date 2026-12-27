@@ -16239,9 +16239,9 @@ Concernant le fonctionnement des services, les actions de long cours déjà enta
 
 #### 1.1 – Efficience de la gestion immobilière
 
+<!-- tableau id=p461-t386 pages=461 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p461-t386 pages=461 -->
 * "Efficience de la gestion immobilière"
 
 |  | Unité | 2021 | 2022 | 2023 (Cible PAP 2023) | 2024 (Cible) | 2025 (Cible) | 2026 (Cible) |
@@ -16291,9 +16291,9 @@ Les récentes réflexions sur la rationalisation des sites occupés pourrait per
 
 #### 1.2 – Efficience de la fonction achat
 
+<!-- tableau id=p462-t330 pages=462 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p462-t330 pages=462 -->
 * "Efficience de la fonction achat"
 
 |  | Unité | 2021 | 2022 | 2023 (Cible PAP 2023) | 2024 (Cible) | 2025 (Cible) | 2026 (Cible) |

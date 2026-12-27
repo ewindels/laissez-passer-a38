@@ -1210,9 +1210,9 @@ On appelle fonds accessibles les fonds classés. Les fonds sont dits classés lo
 
 #### INDICATEUR 2.2 : Fréquentation des institutions patrimoniales et architecturales
 
+<!-- tableau id=p046-t584 pages=46 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p046-t584 pages=46 -->
 indicateur de la mission
 
 |  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision actualisée | 2011 Prévision | 2013 Cible |
@@ -4786,9 +4786,9 @@ Le ministère de la culture et de la communication favorise la création et la p
 
 #### INDICATEUR 1.1 : Renouvellement des bénéficiaires des dispositifs de soutien à la création
 
+<!-- tableau id=p139-t643 pages=139 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p139-t643 pages=139 -->
 indicateur de la mission
 
 |  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision actualisée | 2011 Prévision | 2013 Cible |
@@ -7681,9 +7681,9 @@ Le passage au LMD qui permet une diversification des diplômes et, de ce fait, u
 
 #### INDICATEUR 1.1 : Taux d’insertion professionnelle des diplômés de l’enseignement supérieur Culture
 
+<!-- tableau id=p226-t219 pages=226 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p226-t219 pages=226 -->
 indicateur de la mission
 
 |  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision actualisée | 2011 Prévision | 2013 Cible |
@@ -7709,9 +7709,9 @@ Il doit également être noté que la labellisation n’est pas le seul témoin 
 
 #### INDICATEUR 2.1 : Part des enfants et adolescents ayant bénéficié d’une action d’éducation artistique et culturelle
 
+<!-- tableau id=p228-t475 pages=228 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p228-t475 pages=228 -->
 indicateur de la mission
 
 |  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision actualisée | 2011 Prévision | 2013 Cible |

@@ -366,10 +366,10 @@ L’objectif principal du programme consiste à fournir aux agriculteurs les él
 
 Pour mesurer l'atteinte de cet objectif, deux indicateurs de résultats sont proposés :
 
-### INDICATEUR
+### INDICATEUR 1.1 – Nombre de documents de diffusion de connaissances inscrits dans la base de données RD-Agri par le réseau des chambres d’agriculture, le réseau des ONVAR et les GIEE
 
 <!-- tableau id=p019-t617 pages=19 -->
-1.1 – Nombre de documents de diffusion de connaissances inscrits dans la base de données RD-Agri par le réseau des chambres d’agriculture, le réseau des ONVAR et les GIEE (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -391,10 +391,10 @@ L'état initial (valeur de l'indicateur fin 2020) est connu : 8 000 documents p
 
 Une estimation provisoire de la valeur de l’indicateur pour 2021 et 2022 (+200/an) laisse à penser qu’il pourrait atteindre voir dépasser 4 400 documents fin 2022.
 
-### INDICATEUR
+### INDICATEUR 1.2 – Nombre d'agriculteurs impliqués dans des groupes en transition agro-écologique (GIEE- 30 000)
 
 <!-- tableau id=p020-t288 pages=20 -->
-1.2 – Nombre d'agriculteurs impliqués dans des groupes en transition agro-écologique (GIEE- 30 000) (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -822,11 +822,11 @@ Ces indicateurs reflètent la capacité des instituts techniques agricoles à se
 
 L'année 2021 constitue une année charnière de la programmation européenne de la recherche. Le réseau ACTA-ITA a anticipé ce changement de programmation européenne en renforçant ses capacités d'appui et de coordination pour le montage de projets, avec un objectif de croissance en particulier du volume de subventions mobilisé. Compte tenu du caractère hautement compétitif des appels à projets européens, des fluctuations pluriannuelles sont possibles. L’objectif de croissance progressive des sous-indicateurs est maintenu pour 2022 et 2023.
 
-### INDICATEUR
-
-1.2 – Capacité des ITA à diffuser leurs résultats auprès de différents publics (professionnel, grand public, français et international) via les médias traditionnels et numériques (du point de vue du citoyen)
+### INDICATEUR 1.2 – Capacité des ITA à diffuser leurs résultats auprès de différents publics (professionnel, grand public, français et international) via les médias traditionnels et numériques
 
 <!-- tableau id=p035-t324 pages=35 -->
+(du point de vue du citoyen)
+
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Nombre total d’articles publiés par le réseau des ITA et l’ACTA | Nb | Non connu | Non connu | 11 000 | 11 000 | 12 000 | 13 000 |
@@ -842,10 +842,10 @@ L'indicateur somme le nombre d'articles publiés chaque année dans la presse na
 
 Cet indicateur reflète la capacité du réseau ACTA-ITA à diffuser largement les résultats obtenus via les médias traditionnels et numériques. En cohérence avec les objectifs du PNDAR 2022-2027, une progression régulière est attendue.
 
-### INDICATEUR
+### INDICATEUR 1.3 – Audience des actions de diffusion et formation organisées par le réseau des instituts techniques agricoles
 
 <!-- tableau id=p035-t598 pages=35 -->
-1.3 – Audience des actions de diffusion et formation organisées par le réseau des instituts techniques agricoles (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |

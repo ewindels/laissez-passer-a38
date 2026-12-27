@@ -456,9 +456,9 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
 ### INDICATEUR 1.1 : Evolution du nombre de crimes et délits en matière d’atteintes aux biens constatés en zone police
 
+<!-- tableau id=p020-t277 pages=20 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p020-t277 pages=20 -->
 indicateur de la mission
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision mi 2012 | 2012 Réalisation | 2013 Cible PAP 2012 |
@@ -497,9 +497,9 @@ Mode de calcul :
 
 ### INDICATEUR 1.2 : Evolution du nombre de crimes et délits en matière d’atteintes volontaires à l’intégrité physique des personnes constatés en zone police
 
+<!-- tableau id=p021-t169 pages=21 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p021-t169 pages=21 -->
 indicateur de la mission
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision mi 2012 | 2012 Réalisation | 2013 Cible PAP 2012 |
@@ -797,9 +797,9 @@ En 2012, les forces de la police nationale ont contribué à la lutte contre l�
 
 ### INDICATEUR 4.1 : Taux détaillé d’élucidation (principaux indicateurs de la délinquance)
 
+<!-- tableau id=p027-t633 pages=27 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p027-t633 pages=27 -->
 indicateur de la mission
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision mi 2012 | 2012 Réalisation | 2013 Cible PAP 2012 |
@@ -3152,9 +3152,9 @@ Le premier sous-indicateur permet de mesurer l’évolution annuelle du volume d
 
 ### INDICATEUR 1.2 : Evolution du nombre de crimes et délits en matière d’atteintes volontaires à l’intégrité physique des personnes constatés en zone gendarmerie
 
+<!-- tableau id=p092-t169 pages=92 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p092-t169 pages=92 -->
 indicateur de la mission
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision mi 2012 | 2012 Réalisation | 2013 Cible PAP 2012 |
@@ -3350,9 +3350,9 @@ En 2012, le taux de capacité opérationnelle des EGM en ordre public s’élèv
 
 ### INDICATEUR 3.1 : Nombre des accidents, des tués et des blessés (ATB) en zone Gendarmerie
 
+<!-- tableau id=p099-t212 pages=99 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p099-t212 pages=99 -->
 indicateur de la mission
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision mi 2012 | 2012 Réalisation | 2013 Cible PAP 2012 |
@@ -3458,9 +3458,9 @@ L’indice d’efficacité des opérations de contrôle de vitesse enregistre de
 
 ### INDICATEUR 4.1 : Taux détaillé d’élucidation (principaux indicateurs de la délinquance)
 
+<!-- tableau id=p103-t212 pages=103 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p103-t212 pages=103 -->
 indicateur de la mission
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision mi 2012 | 2012 Réalisation | 2013 Cible PAP 2012 |

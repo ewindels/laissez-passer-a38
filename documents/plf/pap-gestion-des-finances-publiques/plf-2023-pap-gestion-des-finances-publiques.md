@@ -3899,9 +3899,9 @@ L’indicateur relatif à l’efficience immobilière répond aux exigences fix�
 
 #### 3.1 – Gains relatifs aux actions achat interministérielles animées par la DAE
 
+<!-- tableau id=p099-t270 pages=99 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p099-t270 pages=99 -->
 * "Efficience de la fonction achat"
 
 |  | Unité | 2020 | 2021 | 2022 (Cible PAP 2022) | 2023 (Cible) | 2024 (Cible) | 2025 (Cible) |
@@ -3940,9 +3940,9 @@ En 2021, un ralentissement de la dynamique des économies pour les ministères e
 
 #### 3.2 – Indicateur d'efficience de la fonction achat
 
+<!-- tableau id=p100-t187 pages=100 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p100-t187 pages=100 -->
 * "Efficience de la fonction achat"
 
 |  | Unité | 2020 | 2021 | 2022 (Cible PAP 2022) | 2023 (Cible) | 2024 (Cible) | 2025 (Cible) |
@@ -3970,9 +3970,9 @@ Compte tenu de la crise sanitaire et des incertitudes quant à l’évolution de
 
 #### 3.3 – Efficience de la gestion immobilière
 
+<!-- tableau id=p100-t660 pages=100 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p100-t660 pages=100 -->
 * "Efficience de la gestion immobilière"
 
 |  | Unité | 2020 | 2021 | 2022 (Cible PAP 2022) | 2023 (Cible) | 2024 (Cible) | 2025 (Cible) |

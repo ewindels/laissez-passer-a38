@@ -503,10 +503,10 @@ Risque lié à la fiabilité de l’indicateur  :
 
 Cet indicateur est sensible à l’évolution des flux de la demande d’asile qui est une donnée exogène et aux délais de traitement par l’OFPRA et la CNDA. Les prévisions et cibles de cet indicateur sont calculées à partir d’une hypothèse d’évolution des flux de demandes d’asile introduites à l’OFPRA et des personnes placées sous procédure Dublin, assortie d’une prévision de leur durée de prise en charge.
 
-### INDICATEUR
+### INDICATEUR 1.2 – Part des places occupées par des demandeurs d'asile et autres personnes autorisées
 
 <!-- tableau id=p021-t653 pages=21 -->
-1.2 – Part des places occupées par des demandeurs d'asile et autres personnes autorisées (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -550,10 +550,10 @@ Le taux d’occupation s’établit à 84 %. Il se maintient à un niveau élev
 
 ### 2 – Réduire les délais de traitement de la demande d'asile
 
-### INDICATEUR mission
+### INDICATEUR mission 2.1 – Délai de l'examen d'une demande d'asile par l'OFPRA
 
 <!-- tableau id=p022-t612 pages=22 -->
-2.1 – Délai de l'examen d'une demande d'asile par l'OFPRA (du point de vue de l'usager)
+(du point de vue de l'usager)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -610,10 +610,10 @@ La productivité moyenne des agents instructeurs en 2020 (259 décisions par age
 
 ### 3 – Améliorer l'efficacité de la lutte contre l'immigration irrégulière
 
-### INDICATEUR mission
+### INDICATEUR mission 3.1 – Nombre de retours forcés exécutés
 
 <!-- tableau id=p024-t214 pages=24 -->
-3.1 – Nombre de retours forcés exécutés (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -632,10 +632,10 @@ Ministère de l’Intérieur – Direction centrale de la police aux frontières
 
 Mode de calcul : L’indicateur 3.1 comptabilise les retours forcés exécutés et exclut les retours spontanés. Les retours forcés comptabilisent, parmi les éloignements non aidés, les étrangers effectivement éloignés du territoire national (hors outre-mer) en application d’une mesure d’éloignement administrative (arrêté préfectoral de reconduite à la frontière, obligation de quitter le territoire français, expulsion, réadmission), ou judiciaire (interdiction temporaire ou définitive du territoire) hors toute forme de retours aidés, qui sont financés par l’OFII, et hors retours spontanés. Les éloignements forcés comprennent les renvois des ressortissants de pays de l’Union européenne et les renvois des ressortissants des pays tiers hors Union Européenne, ainsi que les remises Schengen et Dublin. La part des retours forcés de ressortissants de pays tiers correspond au pourcentage des retours forcés en dehors de l’Union Européenne des ressortissants des pays tiers dans les éloignements non aidés, hors retours spontanés et renvois volontaires.
 
-### INDICATEUR
+### INDICATEUR 3.2 – Nombre d'éloignements et de départs aidés exécutés
 
 <!-- tableau id=p024-t543 pages=24 -->
-3.2 – Nombre d'éloignements et de départs aidés exécutés (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2041,10 +2041,10 @@ L’indicateur « taux d’atteinte du niveau A1 » rend compte du pourcentage
 
 L’indicateur « taux de conformité » pourrait évoluer en fonction du nombre de prestataires audités.
 
-### INDICATEUR
+### INDICATEUR 1.2 – Part des personnes ayant bénéficié d'une orientation vers le service public de l'emploi qui s'y sont inscrites pendant la durée du CIR
 
 <!-- tableau id=p059-t643 pages=59 -->
-1.2 – Part des personnes ayant bénéficié d'une orientation vers le service public de l'emploi qui s'y sont inscrites pendant la durée du CIR (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2078,10 +2078,10 @@ L’indicateur relatif à l’efficacité de l’orientation vers le service pub
 
 ### 2 – Améliorer l'efficacité du traitement des dossiers de naturalisation
 
-### INDICATEUR
+### INDICATEUR 2.1 – Efficacité de la procédure d'instruction d'un dossier de naturalisation
 
 <!-- tableau id=p060-t572 pages=60 -->
-2.1 – Efficacité de la procédure d'instruction d'un dossier de naturalisation (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |

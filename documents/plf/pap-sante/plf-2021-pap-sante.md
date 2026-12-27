@@ -472,10 +472,10 @@ Les indicateurs retenus pour cet objectif participent de cette dynamique avec no
 
 En effet, le tabagisme est l’un des déterminants majeurs des maladies chroniques non transmissibles. Il est ainsi responsable de 75 000 décès par an dont 46 000 décès par cancers mais également 17 000 décès par maladie cardiovasculaire et 12 000 par maladie respiratoire. Le plan national de lutte, contre le tabac 2018-2022 répond ainsi à l’enjeu de lutter contre ce fléau de santé publique et les risques qui lui sont associés.
 
-### INDICATEUR
+### INDICATEUR 1.1 – Taux de couverture vaccinale contre la grippe chez les personnes de 65 ans et plus
 
 <!-- tableau id=p019-t595 pages=19 -->
-1.1 – Taux de couverture vaccinale contre la grippe chez les personnes de 65 ans et plus (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -513,10 +513,10 @@ Afin de renforcer le réflexe de vaccination, il convient d’améliorer l’inf
 
 - simplifier le parcours vaccinal : généralisation de la vaccination par les pharmaciens volontaires.
 
-### INDICATEUR
+### INDICATEUR 1.2 – Taux de participation au dépistage organisé du cancer colorectal pour les personnes de 50 ans à 74 ans
 
 <!-- tableau id=p020-t508 pages=20 -->
-1.2 – Taux de participation au dépistage organisé du cancer colorectal pour les personnes de 50 ans à 74 ans (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -554,10 +554,10 @@ Afin d'atteindre la cible, plusieurs opérations de communication/sensibilisatio
 
 L’INCa a mené une étude médico-économique sur ce dépistage organisé en 2019. Une réflexion de la DGS visant l’augmentation de la participation est en cours, en lien avec l’INCa, la CNAM et la DSS, en s’appuyant sur une évolution des stratégies ou des modalités de ce dépistage.
 
-### INDICATEUR
+### INDICATEUR 1.3 – Prévalence du tabagisme quotidien en population de 18 ans à 75 ans
 
 <!-- tableau id=p021-t494 pages=21 -->
-1.3 – Prévalence du tabagisme quotidien en population de 18 ans à 75 ans (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -601,10 +601,10 @@ Le déploiement de la politique de sécurité sanitaire vise à réduire au maxi
 
 La mesure du délai de prise en compte des signalements s’inscrit dans le cadre de la démarche de certification ISO 9001 engagée par le ministère.
 
-### INDICATEUR
+### INDICATEUR 2.1 – Pourcentage d'unités de distribution d'eau potable présentant des dépassements des limites de qualité microbiologique
 
 <!-- tableau id=p022-t513 pages=22 -->
-2.1 – Pourcentage d'unités de distribution d'eau potable présentant des dépassements des limites de qualité microbiologique (du point de vue de l'usager)
+(du point de vue de l'usager)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -638,10 +638,10 @@ La poursuite de la diminution de l'indicateur constitue un objectif ambitieux au
 
 Les leviers d’action permettant d’obtenir cette amélioration reposent principalement sur la mobilisation des collectivités et des distributeurs d’eau par les agences régionales de santé. Cette mobilisation doit se traduire par la mise en œuvre de mesures de prévention (plan de gestion de la sécurité sanitaire de l’eau par exemple pour les responsables de production/distribution de l’eau) et de mesures de gestion de type renforcement du contrôle de la qualité de l’eau et injonction en cas de non-conformités.
 
-### INDICATEUR
+### INDICATEUR 2.2 – Pourcentage de signalements traités en 1h
 
 <!-- tableau id=p023-t412 pages=23 -->
-2.2 – Pourcentage de signalements traités en 1h (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1856,10 +1856,10 @@ S’agissant de l’instruction des demandes en Outre-Mer, pour la CGSS de Guyan
 <!-- p. 60 -->
 <!-- entete-page: 60 Protection maladie Programme n° 183 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2021 -->
 
-### INDICATEUR
+### INDICATEUR 1.2 – Pourcentage des dossiers d'aide médicale de l'État contrôlés
 
 <!-- tableau id=p060-t163 pages=60 -->
-1.2 – Pourcentage des dossiers d'aide médicale de l'État contrôlés (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1892,10 +1892,10 @@ Toutefois, l’activité de contrôle ayant été suspendue durant le confinemen
 
 ### 2 – Réduire les délais de présentation et de paiement des offres d'indemnisation du FIVA
 
-### INDICATEUR
+### INDICATEUR 2.1 – Pourcentage des décisions présentées aux victimes de pathologies graves dans le délai légal de six mois
 
 <!-- tableau id=p060-t722 pages=60 -->
-2.1 – Pourcentage des décisions présentées aux victimes de pathologies graves dans le délai légal de six mois (du point de vue de l'usager)
+(du point de vue de l'usager)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1927,10 +1927,10 @@ Toutefois, plusieurs facteurs exogènes contribuent à limiter l’amélioration
 
 - ceux inhérents à la reconnaissance en maladie professionnelle (MP) des victimes par les organismes de sécurité sociale (OSS) sur lesquels le FIVA n’a que peu de prise. En effet, lorsqu’une procédure de reconnaissance en maladie professionnelle est en cours ou lorsque la rente servie à ce titre n’a pas encore été notifiée par l’OSS, le FIVA réalise une offre partielle pour les préjudices extra-patrimoniaux [1] autres que l’incapacité fonctionnelle qui, quant à elle, sera indemnisée dans un second temps par une offre complémentaire après réception de la notification de rente de l’OSS.
 
-### INDICATEUR
+### INDICATEUR 2.2 – Pourcentage des offres payées dans le délai réglementaire de deux mois
 
 <!-- tableau id=p061-t693 pages=61 -->
-2.2 – Pourcentage des offres payées dans le délai réglementaire de deux mois (du point de vue de l'usager)
+(du point de vue de l'usager)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |

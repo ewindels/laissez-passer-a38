@@ -507,10 +507,10 @@ Les observations des vitesses pratiquées en 2019 indiquent une légère baisse 
 
 Sur les routes limitées à 80 km/h depuis mi-2018, la vitesse moyenne pratiquée sur l’année baisse de - 2,5 km/h. Par rapport à l’année 2017, dernière année complète avec une vitesse maximale autorisée (VMA) à 90  km/h, la baisse est de l’ordre de -4 km/h. Les taux de dépassement de la VMA restent élevés sur les axes urbains (39 % en traversée de petites agglomérations et 38 % en entrée-sortie d’agglomérations moyennes). Il est de 34% sur les routes limitées à 80km/h ; mais désormais seuls 11 % des véhicules roulent au-delà de 90 km/h contre 20 % en 2017 quand la VMA était de 90 km/h.
 
-### INDICATEUR
+### INDICATEUR 1.2 – Taux de transformation des messages d'infraction émis par les dispositifs de contrôle automatisé des vitesses en avis de contravention
 
 <!-- tableau id=p023-t351 pages=23 -->
-1.2 – Taux de transformation des messages d'infraction émis par les dispositifs de contrôle automatisé des vitesses en avis de contravention (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -632,10 +632,10 @@ Accord bilatéral
 
 Suisse : accord de Genève entré en vigueur en 2009 (décret n° 2009-836 du 7 juillet 2009)
 
-### INDICATEUR
+### INDICATEUR 1.3 – Disponibilité des radars
 
 <!-- tableau id=p025-t255 pages=25 -->
-1.3 – Disponibilité des radars (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -656,10 +656,10 @@ Pour 2021, la cible de disponibilité des radars reste fixée à 93 %.
 
 ### 2 – Assurer la gestion des droits à conduire et l'information des titulaires de permis de conduire quant à leur solde de points
 
-### INDICATEUR
+### INDICATEUR 2.1 – Nombre total de lettres de restitution et de retrait de points
 
 <!-- tableau id=p025-t621 pages=25 -->
-2.1 – Nombre total de lettres de restitution et de retrait de points (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1305,10 +1305,10 @@ L’objectif « assurer le déploiement de la généralisation du procès-verba
 
 Cet indicateur permet de mesurer la performance de traitement de la chaîne automatisée des dossiers d’infraction (DIF) issus de la verbalisation électronique opérée par les services de l’État (police et gendarmerie nationales).
 
-### INDICATEUR
+### INDICATEUR 1.1 – Taux de transformation des infractions relevées par les dispositifs de verbalisation électronique de l’Etat en avis de contravention
 
 <!-- tableau id=p044-t457 pages=44 -->
-1.1 – Taux de transformation des infractions relevées par les dispositifs de verbalisation électronique de l’Etat en avis de contravention (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |

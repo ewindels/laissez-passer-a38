@@ -283,11 +283,11 @@ Cet objectif qui doit concilier les intérêts des entreprises et des particulie
 
 La réalisation de cet objectif s’appuie sur la bonne orientation des demandes, dès réception, grâce à un dispositif d’analyse-risque, sur le traitement efficace des demandes et sur la généralisation des restitutions par virement.
 
-### INDICATEUR
-
-1.1 – Part des demandes de remboursement de crédit de TVA et des restitutions de trop versé d'IS, ayant reçu une suite favorable ou partiellement favorable, traitées dans un délai égal ou inférieur à 30 jours (du point de vue de l'usager)
+### INDICATEUR 1.1 – Part des demandes de remboursement de crédit de TVA et des restitutions de trop versé d'IS, ayant reçu une suite favorable ou partiellement favorable, traitées dans un délai égal ou inférieur à 30 jours
 
 <!-- tableau id=p016-t488 pages=16 -->
+(du point de vue de l'usager)
+
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | TVA+IS | % | 88,1 | 92,5 | 80,0 | 80,0 | 80,0 | 80,0 |
@@ -320,11 +320,11 @@ En tout État de cause, un objectif de 100 % de l'indicateur 1.1 ne traduirait 
 
 Dans ce contexte, la cible de l’indicateur 1.1 des exercices 2021 à 2022 demeure raisonnablement fixée à 80,0 %.
 
-### INDICATEUR
-
-1.2 – Ancienneté des demandes de remboursement de crédit de TVA non imputable qui ont fait l'objet d'un remboursement (partiel ou total) dans un délai strictement supérieur à 30 jours (du point de vue du contribuable)
+### INDICATEUR 1.2 – Ancienneté des demandes de remboursement de crédit de TVA non imputable qui ont fait l'objet d'un remboursement (partiel ou total) dans un délai strictement supérieur à 30 jours
 
 <!-- tableau id=p017-t441 pages=17 -->
+(du point de vue du contribuable)
+
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Ancienneté des demandes de remboursement de crédit de TVA | jours | 63,9 | 65,6 | 60 | 60,0 | 60,0 | 60 |
@@ -349,11 +349,11 @@ En dépit de ce très léger accroissement du délai par rapport à 2019, l’an
 
 Dans ce contexte, la cible de l’indicateur 1.2 des exercices 2021 à 2022 demeure raisonnablement fixée à 60 jours. Cette cible ambitieuse vise à inciter les services à revenir aux résultats antérieurs à 2017 sans dégrader les investigations nécessaires à la vérification des demandes de remboursement.
 
-### INDICATEUR
-
-1.3 – Taux net de réclamations contentieuses en matière d'IR, de prélèvement à la source (PAS) et de contribution à l'audiovisuel public des particuliers traitées dans un délai de 30 jours par les services locaux (du point de vue de l'usager)
+### INDICATEUR 1.3 – Taux net de réclamations contentieuses en matière d'IR, de prélèvement à la source (PAS) et de contribution à l'audiovisuel public des particuliers traitées dans un délai de 30 jours par les services locaux
 
 <!-- tableau id=p018-t263 pages=18 -->
+(du point de vue de l'usager)
+
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux net de réclamations contentieuses en matière d'IR, de prélèvement à la source (PAS) et de contribution à l'audiovisuel public des particuliers traitées dans un délai de 30 jours par les services locaux | % | 95,6 | 94,4 | 94,6 | 94,6 | 94,6 | 94,6 |
@@ -1164,10 +1164,10 @@ Cet objectif s’inscrit de manière corrélative à l’ensemble des travaux d�
 
 La réalisation de cet objectif s’appuie sur le traitement efficace des déclarations, demandes ou réclamations et sur un développement des modalités de restitution par virement.
 
-### INDICATEUR
+### INDICATEUR 1.1 – Taux net de réclamations contentieuses relatives à la taxe d'habitation traitées dans le délai de 30 jours par les services locaux
 
 <!-- tableau id=p041-t408 pages=41 -->
-1.1 – Taux net de réclamations contentieuses relatives à la taxe d'habitation traitées dans le délai de 30 jours par les services locaux (du point de vue de l'usager)
+(du point de vue de l'usager)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |

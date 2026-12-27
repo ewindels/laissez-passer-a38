@@ -856,9 +856,9 @@ Perspectives : poursuivre et si possible faire aboutir les négociations commerc
 
 ### INDICATEUR 1.1 : Présence des Français et usage du français dans l’Union européenne
 
+<!-- tableau id=p033-t570 pages=33 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p033-t570 pages=33 -->
 indicateur de la mission
 
 |  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision actualisée | 2012 Prévision | 2013 Cible |
@@ -1328,9 +1328,9 @@ Le vaste chantier de modernisation et de refonte de l’ensemble des indicateurs
 
 ### INDICATEUR 4.2 : Part des bénéficiaires de l’obligation d’emploi prévue par la loi n° 87-517 du 10 juillet 1987
 
+<!-- tableau id=p047-t226 pages=47 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p047-t226 pages=47 -->
 indicateur transversal
 
 |  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision actualisée | 2012 Prévision | 2013 Cible |
@@ -1350,9 +1350,9 @@ Explication des valeurs cibles : Le MAEE poursuit sa politique de recrutement de
 
 ### INDICATEUR 4.3 : Efficience de la fonction support
 
+<!-- tableau id=p047-t447 pages=47 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p047-t447 pages=47 -->
 indicateur transversal
 
 |  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision actualisée | 2012 Prévision | 2013 Cible |
@@ -1386,9 +1386,9 @@ Le sous indicateur 4.3.2. « Ratio d’efficience bureautique » donne le coût 
 
 ### INDICATEUR 4.4 : Efficience de la gestion immobilière
 
+<!-- tableau id=p048-t157 pages=48 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p048-t157 pages=48 -->
 indicateur transversal
 
 |  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision actualisée | 2012 Prévision | 2013 Cible |
@@ -3666,9 +3666,9 @@ Géographiquement, l’évolution du sous indicateur peut être précisée comme
 
 ### INDICATEUR 1.3 : Augmentation de l’attractivité de la France en direction des élites étrangères
 
+<!-- tableau id=p109-t342 pages=109 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p109-t342 pages=109 -->
 indicateur de la mission
 
 |  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision actualisée | 2012 Prévision | 2013 Cible |

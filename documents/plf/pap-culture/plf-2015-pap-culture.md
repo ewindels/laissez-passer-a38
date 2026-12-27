@@ -683,9 +683,9 @@ L'objectif est d’aboutir à ce que plus de 95 % des surfaces de présentation 
 
 ### INDICATEUR 2.2 : Fréquentation des institutions patrimoniales et architecturales
 
+<!-- tableau id=p028-t157 pages=28 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p028-t157 pages=28 -->
 indicateur de la mission
 
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée | 2015 Prévision | 2017 Cible |
@@ -4057,9 +4057,9 @@ Le ministère de la culture et de la communication favorise la création et la p
 
 ### INDICATEUR 1.1 : Renouvellement des bénéficiaires des dispositifs de soutien à la création
 
+<!-- tableau id=p117-t610 pages=117 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p117-t610 pages=117 -->
 indicateur de la mission
 
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée | 2015 Prévision | 2017 Cible |
@@ -6714,9 +6714,9 @@ L’objectif porte sur l’amélioration de l’adéquation entre formation et e
 
 ### INDICATEUR 1.1 : Taux d’insertion professionnelle des diplômés de l’enseignement supérieur Culture
 
+<!-- tableau id=p194-t157 pages=194 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p194-t157 pages=194 -->
 indicateur de la mission
 
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée | 2015 Prévision | 2017 Cible |
@@ -6751,9 +6751,9 @@ Cet objectif traduit la volonté de veiller à maintenir l'égalité de traiteme
 
 ### INDICATEUR 2.1 : Part des enfants et adolescents ayant bénéficié d’une action d’éducation artistique et culturelle
 
+<!-- tableau id=p196-t169 pages=196 -->
 (du point de vue de l’usager)
 
-<!-- tableau id=p196-t169 pages=196 -->
 indicateur de la mission
 
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée | 2015 Prévision | 2017 Cible |
@@ -6865,9 +6865,9 @@ Cela s’explique à la fois par les efforts d’optimisation réalisés par le 
 
 ### INDICATEUR 3.2 : Ratio d’efficience de la gestion des ressources humaines
 
+<!-- tableau id=p199-t353 pages=199 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p199-t353 pages=199 -->
 indicateur transversal
 
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée | 2015 Prévision | 2017 Cible |
@@ -6886,9 +6886,9 @@ Le résultat de 2013 est légèrement supérieur à la prévision. Cependant les
 
 ### INDICATEUR 3.3 : Ratio d’efficience bureautique
 
+<!-- tableau id=p199-t664 pages=199 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p199-t664 pages=199 -->
 indicateur transversal
 
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée | 2015 Prévision | 2017 Cible |
@@ -6930,9 +6930,9 @@ En 2013, le ratio réalisé est artificiellement élevé. En effet, les achats d
 
 ### INDICATEUR 3.4 : Efficience de la gestion immobilière
 
+<!-- tableau id=p200-t424 pages=200 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p200-t424 pages=200 -->
 indicateur transversal
 
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée | 2015 Prévision | 2017 Cible |
@@ -6960,9 +6960,9 @@ Concernant l'efficience immobilière : les ratios de performance immobilière po
 
 ### INDICATEUR 3.5 : Part des bénéficiaires de l’obligation d’emploi de personnes handicapées (loi N° 87-517 du 10 juillet 1987)
 
+<!-- tableau id=p201-t243 pages=201 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p201-t243 pages=201 -->
 indicateur transversal
 
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée | 2015 Prévision | 2017 Cible |
@@ -6990,9 +6990,9 @@ Les objectifs du ministère concernant le plan pluriannuel de recrutement de per
 
 ### INDICATEUR 3.6 : Indicateur transversal d’efficience de la fonction achats
 
+<!-- tableau id=p201-t586 pages=201 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p201-t586 pages=201 -->
 indicateur transversal
 
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée | 2015 Prévision | 2017 Cible |

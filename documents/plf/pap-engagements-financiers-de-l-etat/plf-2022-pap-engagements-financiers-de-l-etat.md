@@ -503,10 +503,10 @@ L’objectif principal de l’AFT est d’assurer, grâce aux adjudications, la 
 
 - le coefficient de sécurité des adjudications obtenu en comparant le volume des soumissions au montant adjugé, en distinguant le taux de couverture des bons du Trésor à taux fixe et à intérêt précompté (BTF) de celui des obligations assimilables du Trésor (OAT).
 
-### INDICATEUR
+### INDICATEUR 1.1 – Adjudications non couvertes
 
 <!-- tableau id=p020-t448 pages=20 -->
-1.1 – Adjudications non couvertes (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -523,10 +523,10 @@ Source des données : Agence France Trésor
 
 L’AFT a toujours couvert ses adjudications. Les prévisions et cibles sont donc fixées à zéro.
 
-### INDICATEUR mission
+### INDICATEUR mission 1.2 – Taux de couverture moyen des adjudications
 
 <!-- tableau id=p020-t670 pages=20 -->
-1.2 – Taux de couverture moyen des adjudications (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -555,10 +555,10 @@ En application de l’article 123 du traité sur le fonctionnement de l’Union 
 
 Deux indicateurs mesurent l’atteinte de cet objectif. Le premier a trait au solde, en fin de journée, du compte du  Trésor à la Banque de France : il permet de mesurer si la cible optimale fixée en début de journée a bien été atteinte. Le second indicateur a trait aux conditions de rémunération des placements de trésorerie : il mesure l’écart entre la rémunération effective et celle qui aurait été obtenue si les placements avaient été réalisés aux conditions moyennes du marché.
 
-### INDICATEUR
+### INDICATEUR 2.1 – Solde du compte de l'État à la Banque de France en fin de journée
 
 <!-- tableau id=p021-t498 pages=21 -->
-2.1 – Solde du compte de l'État à la Banque de France en fin de journée (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -580,10 +580,10 @@ L’objectif de solde en fin de journée est fixé d’après l’encours rémun
 <!-- p. 22 -->
 <!-- entete-page: 22 Charge de la dette et trésorerie de l'État (crédits évaluatifs) Programme n° 117 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2022 -->
 
-### INDICATEUR
+### INDICATEUR 2.2 – Rémunération des placements de trésorerie
 
 <!-- tableau id=p022-t232 pages=22 -->
-2.2 – Rémunération des placements de trésorerie (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 | Rémunération des prêts de liquidité, des | Unité › % | 2019 Réalisation › EONIA + | 2020 Réalisation › EONIA + | 2021 Prévision PAP 2021 › €STR | 2021 Prévision actualisée › €STR | 2022 Prévision › €STR | 2023 Cible › €STR |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -613,10 +613,10 @@ Historiquement, la qualité des annonces faites à l’AFT a bénéficié (i) de
 
 La qualité des annonces est mesurée en rapportant, pour les collectivités locales et les établissements publics et pour les seules opérations supérieures à un million d’euros, le volume des annonces de la veille au volume des opérations effectivement passées.
 
-### INDICATEUR
+### INDICATEUR 3.1 – Taux d'annonce des correspondants du Trésor
 
 <!-- tableau id=p023-t210 pages=23 -->
-3.1 – Taux d'annonce des correspondants du Trésor (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -641,10 +641,10 @@ Le contrôle des risques est un élément essentiel de sécurisation des opérat
 
 Deux indicateurs sont ainsi définis (qualité du système de contrôle ; suivi des incidents d’exécution), eux-mêmes décomposés en sous-indicateurs.
 
-### INDICATEUR
+### INDICATEUR 4.1 – Qualité du système de contrôle
 
 <!-- tableau id=p023-t709 pages=23-24 -->
-4.1 – Qualité du système de contrôle (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -708,10 +708,10 @@ Source des données : Audit externe ; Agence France Trésor
 
 Les prévisions et cible sont fixées conventionnellement à la note maximale (1) pour l’audit des dispositifs de contrôle interne et à 0 pour le nombre d’incidents ou infractions au cadre général d’activité.
 
-### INDICATEUR
+### INDICATEUR 4.2 – Incidents d'exécution des opérations de dette et de trésorerie
 
 <!-- tableau id=p024-t671 pages=24 -->
-4.2 – Incidents d'exécution des opérations de dette et de trésorerie (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1333,10 +1333,10 @@ Pour maîtriser le risque pris par l’État à moyen terme dans le cadre de l�
 
 Afin d’évaluer le risque pris par l’État au titre des garanties octroyées dans le cadre de la procédure d’assurance-crédit, deux indices moyens pondérés de risque-pays du portefeuille garanti sont calculés, l’un sur le stock de garanties accordées et l’autre sur les flux de prise en garantie de l’année. Ces indices portent uniquement sur le risque-pays et ne mesurent pas les risques de nature commerciale qui s’y ajoutent pour les acheteurs non souverains.
 
-### INDICATEUR
+### INDICATEUR 1.1 – Indice moyen pondéré du portefeuille des risques de l'assurance-crédit (risque pays)
 
 <!-- tableau id=p048-t456 pages=48 -->
-1.1 – Indice moyen pondéré du portefeuille des risques de l'assurance-crédit (risque pays) (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1373,10 +1373,10 @@ L’indicateur « position nette réévaluée » (PNR) permet de s’assurer du 
 
 L’indicateur « nombre de petites et moyennes entreprises (PME) bénéficiant d’une garantie de change » a pour but de refléter l’attrait de ce produit pour les exportateurs. Les PME ayant eu recours à l’assurance change constituent une cible privilégiée de ce produit. Il convient toutefois de noter que l’attractivité de la garantie de change dépend directement de l’évolution du cours des principales devises.
 
-### INDICATEUR
+### INDICATEUR 2.1 – Position nette réévaluée (valeur du portefeuille risque/couverture au 31/12 de l'année)
 
 <!-- tableau id=p049-t514 pages=49 -->
-2.1 – Position nette réévaluée (valeur du portefeuille risque/couverture au 31/12 de l'année) (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1400,10 +1400,10 @@ La prévision de PNR pour 2021 et 2022 s’établit à 7.
 <!-- p. 50 -->
 <!-- entete-page: 50 Appels en garantie de l'État (crédits évaluatifs) Programme n° 114 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2022 -->
 
-### INDICATEUR
+### INDICATEUR 2.2 – Nombre de PME ayant bénéficié d'une garantie de change
 
 <!-- tableau id=p050-t177 pages=50 -->
-2.2 – Nombre de PME ayant bénéficié d'une garantie de change (du point de vue de l'usager)
+(du point de vue de l'usager)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1432,10 +1432,10 @@ En 2018, l’assurance prospection a été simplifiée afin d’être plus attra
 
 L’indicateur choisi est le taux de retour global. Cet indicateur permet de mesurer le résultat des actions de prospection conduites par les bénéficiaires au cours de la période pendant laquelle l’entreprise bénéficie des versements. Il est calculé une fois le dossier couvert terminé (période d’indemnisation puis d’amortissement). L’objectif de moyen terme est de maintenir cet indicateur aux alentours de 50 %.
 
-### INDICATEUR
+### INDICATEUR 3.1 – Taux de retour en fin de période de garantie
 
 <!-- tableau id=p050-t740 pages=50 -->
-3.1 – Taux de retour en fin de période de garantie (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1469,10 +1469,10 @@ Le « pourcentage des bons risques » n’est exprimé qu’en montants d’en
 
 Afin de faciliter la lecture de l’indicateur, les sous-indicateurs ne distinguent plus la garantie des cautions de celle des préfinancements.
 
-### INDICATEUR
+### INDICATEUR 4.1 – Pourcentage des bons risques et des moins bons risques parmi les entreprises bénéficiaires des garanties du risque exportateur
 
 <!-- tableau id=p051-t698 pages=51 -->
-4.1 – Pourcentage des bons risques et des moins bons risques parmi les entreprises bénéficiaires des garanties du risque exportateur (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2226,10 +2226,10 @@ Par ailleurs, cet objectif comprend également un indicateur relatif aux disposi
 
 [1] D’autres prêts en faveur du logement social, pour un volume sensiblement plus faible (environ 5 Md€), sont adossés à des ressources de la BEI, de la CEB (Banque de développement du Conseil de l'Europe)  ou encore de la Section générale de la CDC.
 
-### INDICATEUR mission
+### INDICATEUR mission 1.1 – Efficience du fléchage de l'épargne réglementée vers le financement du logement social
 
 <!-- tableau id=p074-t661 pages=74 -->
-1.1 – Efficience du fléchage de l'épargne réglementée vers le financement du logement social (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2251,10 +2251,10 @@ Cet indicateur étant créé pour 2022, les données pour 2019 et 2020 font l�
 
 Le financement du logement social et de la politique de la ville est la mission prioritaire du Fonds d’épargne de la CDC, confiée par la loi (article L. 221-7 du code monétaire et financier). Ainsi, le volume de prêts du Fonds d’épargne destiné au logement social et à la politique de la ville permet d’apprécier l’utilisation de la ressource épargne réglementée centralisée au sein du Fonds d’épargne. L’évolution de cet indicateur dépend du dynamisme du marché de la construction de logements sociaux et de la disponibilité de ressources de marché concurrentes pour financer le secteur du logement social. La Caisse des dépôts et consignations constate qu’en 2020 les opérations de production de logements sociaux familiaux étaient financées à hauteur de 72 % par des prêts du Fonds d’épargne, le reste étant financé à 14 % par des fonds propres, 7,5 % par des subventions et seulement 6,4 % par des prêts en provenance d’autres financeurs. Ainsi, plus de 90 % de la dette des logements sociaux était pourvue par le Fonds d’épargne.
 
-### INDICATEUR mission
+### INDICATEUR mission 1.2 – Prélèvement effectué par l'État sur le fonds d'épargne
 
 <!-- tableau id=p075-t315 pages=75 -->
-1.2 – Prélèvement effectué par l'État sur le fonds d'épargne (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2271,10 +2271,10 @@ Mode de calcul : Il s’agit du rapport entre le prélèvement effectué par l
 
 La loi dispose que les livrets centralisés pour partie au Fonds d'épargne (livret A, LDDS et LEP) bénéficient de la garantie de l’État qui donne lieu chaque année, conformément à l'article R. 221-11 du code monétaire et financier, à une rémunération prélevée sur le Fonds d'épargne. Cette rémunération est assise sur les excédents de fonds propres prudentiels du Fonds d’épargne. Par ailleurs, l’augmentation de la collecte d’épargne réglementée exerce également une pression à la baisse sur ce ratio, lorsque cette augmentation ne s’accompagne pas d’une hausse proportionnelle du résultat du Fonds d’épargne. Le prélèvement au titre de 2019 (versé en 2020) a été annulé, afin de consolider les fonds propres du Fonds d’épargne pour faire face à la crise.
 
-### INDICATEUR
+### INDICATEUR 1.3 – Taux de clôtures de PEL donnant lieu à un prêt d'épargne logement
 
 <!-- tableau id=p075-t663 pages=75 -->
-1.3 – Taux de clôtures de PEL donnant lieu à un prêt d'épargne logement (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2304,10 +2304,10 @@ L’objectif visé par la fiscalité de l’assurance-vie est de stimuler le dé
 
 L’indicateur choisi permet d’apprécier la part des actifs des entreprises d’assurance portant le risque vie, consacrés au financement des entreprises. Jusqu’en 2015, l’indicateur recouvrait un champ étendu, prenant en compte l’ensemble des actifs (actions, dettes et immobilier) investis dans les entreprises financières et non financières. La construction de l’indicateur a été revue depuis 2016 afin de mieux appréhender la contribution des entreprises d’assurance au titre des contrats d’assurance sur la vie au financement de l’économie réelle et productive. L’indicateur cible ainsi plus précisément la part des placements des assureurs vie et mixte investie en actions et titres de dette des sociétés non financières. Cette précision été rendue possible par l’exploitation des données et travaux fournis par la Banque de France, portant sur la mise en transparence des titres d’organismes de placement collectif (OPC) résidents détenus par les assureurs.
 
-### INDICATEUR
+### INDICATEUR 2.1 – Rapport des placements finançant les entreprises sur le total des placements des compagnies d'assurance dans le cadre des contrats d'assurance vie gérés
 
 <!-- tableau id=p076-t631 pages=76 -->
-2.1 – Rapport des placements finançant les entreprises sur le total des placements des compagnies d'assurance dans le cadre des contrats d'assurance vie gérés (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3333,10 +3333,10 @@ Dès lors, étant à l’initiative du processus de virement final, l’ASP a é
 
 L’indicateur associé à l’objectif n° 1 doit ainsi permettre d’évaluer chaque année la qualité du service rendu aux entités bénéficiaires de l’aide ainsi que l’efficience de la gestion.
 
-### INDICATEUR
+### INDICATEUR 1.1 – Part (en nombre) des rejets de virement
 
 <!-- tableau id=p120-t522 pages=120 -->
-1.1 – Part (en nombre) des rejets de virement (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |

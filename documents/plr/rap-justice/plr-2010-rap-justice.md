@@ -1031,9 +1031,9 @@ ACTION n° 08 : Support à l’accès au droit et à la justice
 
 ##### INDICATEUR 1.1 : Délai moyen de traitement des procédures, par type de juridiction
 
+<!-- tableau id=p038-t265 pages=38 -->
 (du point de vue de l’usager)
 
-<!-- tableau id=p038-t265 pages=38 -->
 indicateur de la mission
 
 |  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision mi 2010 | 2010 Réalisation | 2011 Cible PAP 2010 |
@@ -1356,9 +1356,9 @@ Les perturbations liées à l’implantation de Cassiopée dans un certain nombr
 
 ##### INDICATEUR 3.1 : Taux de réponse pénale (TGI)
 
+<!-- tableau id=p046-t212 pages=46 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p046-t212 pages=46 -->
 indicateur de la mission
 
 |  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision mi 2010 | 2010 Réalisation | 2011 Cible PAP 2010 |
@@ -4188,9 +4188,9 @@ Fréquence : annuelle.
 
 ##### INDICATEUR 3.1 : Pourcentage de personnes placées sous écrou et condamnées bénéficiant d’un aménagement de peine
 
+<!-- tableau id=p126-t633 pages=126 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p126-t633 pages=126 -->
 indicateur de la mission
 
 |  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision mi 2010 | 2010 Réalisation | 2011 Cible PAP 2010 |
@@ -6224,9 +6224,9 @@ Le renseignement de cet indicateur devrait être rendu possible, à partir de 20
 
 ##### INDICATEUR 1.4 : Part des jeunes pris en charge au pénal qui n’ont ni récidivé ou réitéré, ni fait l’objet de nouvelles poursuites dans l’année qui suit la clôture de la mesure
 
+<!-- tableau id=p178-t419 pages=178 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p178-t419 pages=178 -->
 indicateur de la mission
 
 |  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision mi 2010 | 2010 Réalisation | 2011 Cible PAP 2010 |

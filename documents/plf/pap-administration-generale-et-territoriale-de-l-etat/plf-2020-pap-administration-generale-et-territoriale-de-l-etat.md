@@ -533,10 +533,10 @@ Les actions de modernisation sont une des priorités des services déconcentrés
 
 Le précédent référentiel qualité Qualipref 2.0 étant devenu obsolète, sa mise en œuvre a été suspendue en 2017. De ce fait, cet objectif n’a pas pu être mesuré en 2017 et 2018. Un nouveau référentiel qualité, Qual-e-pref, prenant en compte les nouvelles modalités de délivrance des titres et la relation à l'usager qui en découle, est progressivement déployé depuis 2019. L’indicateur « taux de préfectures labellisées sur le nouveau référentiel » permet de suivre son appropriation par le réseau préfectoral.
 
-### INDICATEUR mission
+### INDICATEUR mission Taux de préfectures certifiées ou labellisées sur le nouveau référentiel
 
 <!-- tableau id=p021-t239 pages=21 -->
-Taux de préfectures certifiées ou labellisées sur le nouveau référentiel (du point de vue de l'usager)
+(du point de vue de l'usager)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -557,10 +557,10 @@ Cet indicateur est calculé au niveau de l’administration centrale (par la DMA
 
 Les valeurs cibles fixées pour le « Taux de préfectures labellisées sur le nouveau référentiel » s'échelonnent sur 3 ans, avec un objectif à 100% en 2021. La relance de la démarche qualité en première année, à compter du second semestre, s'effectue sur la base du volontariat. La valeur prévisionnelle a donc été revue avec prudence pour 2019 (20%). Les déclarations d'intention des préfectures permettent d'envisager une cible de 60% en 2020.
 
-### INDICATEUR mission
+### INDICATEUR mission Ratio d'efficience bureautique
 
 <!-- tableau id=p021-t534 pages=21 -->
-Ratio d'efficience bureautique (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -591,10 +591,10 @@ En 2019, le ratio d'efficience bureautique se dégrade par rapport à la prévis
 
 L'effort de renouvellement se poursuivra en 2020 sur un périmètre élargi aux préfectures (dont les SGAR), et à l'outre-mer. Le ratio diminue cependant par rapport à la prévision de réalisation 2019 suite aux transferts en 2020 des crédits relatifs à la gestion du RIE et aux offres de services SI sur le programme 216.
 
-### INDICATEUR mission
+### INDICATEUR mission Dépenses de fonctionnement par agent
 
 <!-- tableau id=p022-t321 pages=22 -->
-Dépenses de fonctionnement par agent (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -631,10 +631,10 @@ Dans ce cadre, la montée en charge du dispositif d'harmonisation de la restaura
 <!-- p. 23 -->
 <!-- entete-page: PLF 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Administration territoriale de l'État Programme n° 354 23 -->
 
-### INDICATEUR mission
+### INDICATEUR mission Optimisation de l'occupation de l'immobilier de bureau
 
 <!-- tableau id=p023-t163 pages=23 -->
-Optimisation de l'occupation de l'immobilier de bureau (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -683,10 +683,10 @@ Concernant le ratio entretien courant/SUN, le prévisionnel 2020, augmente d' 1,
 <!-- p. 24 -->
 <!-- entete-page: 24 Administration territoriale de l'État Programme n° 354 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2020 -->
 
-### INDICATEUR mission
+### INDICATEUR mission Taux de sites en multi-occupation sur le périmètre du programme 333
 
 <!-- tableau id=p024-t158 pages=24 -->
-Taux de sites en multi-occupation sur le périmètre du programme 333 (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -721,10 +721,10 @@ Afin de procéder à ces regroupements, les régions sont en effet contraintes p
 
 De plus, certaines décisions de regroupement de services ne sont pas encore connues, les préfets devant par exemple formuler leurs propositions d'implantation des nouveaux secrétariats généraux communs entre préfectures et DDI d'ici le mois d'octobre 2019.
 
-### INDICATEUR mission
+### INDICATEUR mission Taux de véhicules mutualisés entre au moins deux services de l'État sur le périmètre du programme 333
 
 <!-- tableau id=p024-t718 pages=24 -->
-Taux de véhicules mutualisés entre au moins deux services de l'État sur le périmètre du programme 333 (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -781,10 +781,10 @@ Des visites de la commission départementale de sécurité sont périodiquement 
 
 L’indicateur retenu est le « taux d’établissements recevant du public et d’immeubles de grande hauteur soumis à obligation de contrôle visités par la commission de sécurité ». Il permet d’apprécier la vigilance dans le suivi du contrôle effectué par l’administration.
 
-### INDICATEUR mission
+### INDICATEUR mission Taux d'exercices de sécurité civile réalisés dans les délais réglementaires sur les sites soumis à PPI
 
 <!-- tableau id=p026-t419 pages=26 -->
-Taux d'exercices de sécurité civile réalisés dans les délais réglementaires sur les sites soumis à PPI (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -814,10 +814,10 @@ Au regard de la relative stabilité du résultat de cet indicateur ces dernière
 <!-- p. 27 -->
 <!-- entete-page: PLF 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Administration territoriale de l'État Programme n° 354 27 -->
 
-### INDICATEUR
+### INDICATEUR Taux d'établissements recevant du public et d'immeubles de grande hauteur soumis à obligation de contrôle visités par la commission de sécurité
 
 <!-- tableau id=p027-t170 pages=27 -->
-Taux d'établissements recevant du public et d'immeubles de grande hauteur soumis à obligation de contrôle visités par la commission de sécurité (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -873,10 +873,10 @@ Deux indicateurs ont été retenus pour mesurer l’atteinte des objectifs :
 
 - le second, relatif à la lutte contre les fraudes, mesure les efforts engagés par les services de la préfecture pour sécuriser les titres délivrés, l’enjeu étant d’accroître la vigilance des préfectures, et donc le nombre de dossiers frauduleux détectés. Le critère de comptabilisation est ajusté, de façon à ce que les seules fraudes avérées soient décomptées et non plus l’ensemble des vérifications approfondies et des signalements.
 
-### INDICATEUR mission
+### INDICATEUR mission Délais moyens de délivrance des titres
 
 <!-- tableau id=p028-t519 pages=28 -->
-Délais moyens de délivrance des titres (du point de vue de l'usager)
+(du point de vue de l'usager)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -917,11 +917,11 @@ La prévision actualisée reste également prudente pour les permis de conduire 
 <!-- p. 30 -->
 <!-- entete-page: 30 Administration territoriale de l'État Programme n° 354 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2020 -->
 
-### INDICATEUR
-
-Taux de dossiers de fraude documentaire détectés par les centres d'expertise et de ressources titres (CERT) pour la CNI, le passeport, le permis de conduire et le certificat d'immatriculation d'une part et les préfectures pour les titres de séjour d'autre part (du point de vue de l'usager)
+### INDICATEUR Taux de dossiers de fraude documentaire détectés par les centres d'expertise et de ressources titres (CERT) pour la CNI, le passeport, le permis de conduire et le certificat d'immatriculation d'une part et les préfectures pour les titres de séjour d'autre part
 
 <!-- tableau id=p030-t187 pages=30 -->
+(du point de vue de l'usager)
+
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux de dossiers de fraude documentaire détectés par les centres d’expertise et de ressources titres (CERT) pour la CNI, le passeport, le permis de conduire et le certificat d’immatriculation d’une part et les préfectures pour les titres de séjour d’autre part | ‰ | 0,72 | 1,3 | 0,9 | 0,95 | 1,1 | 1 |
@@ -979,10 +979,10 @@ Le travail de sensibilisation des collectivités, EPCI et établissements public
 <!-- p. 32 -->
 <!-- entete-page: 32 Administration territoriale de l'État Programme n° 354 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2020 -->
 
-### INDICATEUR
+### INDICATEUR Taux de contrôle des actes des collectivités locales et établissements publics
 
 <!-- tableau id=p032-t177 pages=32 -->
-Taux de contrôle des actes des collectivités locales et établissements publics (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1021,10 +1021,10 @@ La prévision 2020 est fixée de façon prudente au regard de la cible initiale 
 <!-- p. 33 -->
 <!-- entete-page: PLF 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Administration territoriale de l'État Programme n° 354 33 -->
 
-### INDICATEUR
+### INDICATEUR Taux d'actes transmis via le système d'information @CTES
 
 <!-- tableau id=p033-t177 pages=33 -->
-Taux d'actes transmis via le système d'information @CTES (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2780,10 +2780,10 @@ L’organisation des élections au meilleur coût suppose, d’une part, une ma�
 
 L’indicateur retenu est le coût moyen de l’élection par électeur inscrit sur les listes électorales.
 
-### INDICATEUR
+### INDICATEUR Coût moyen de l'élection par électeur inscrit sur les listes électorales
 
 <!-- tableau id=p074-t433 pages=74 -->
-Coût moyen de l'élection par électeur inscrit sur les listes électorales (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3632,10 +3632,10 @@ Au niveau de l’administration centrale, le schéma pluriannuel de stratège im
 
 Les indicateurs « Taux de réussite de l’Etat pour les autres contentieux (hors contentieux des étrangers) devant les juridictions administratives et judiciaires » et « coût moyen de la fonction juridique du ministère de l’intérieur » visent a mesurer l’efficacité du plan d’action élaboré par la direction des libertés publiques et des affaires juridiques (DLPAJ) du ministère de l’intérieur, pour améliorer la gestion du contentieux et ainsi répondre a l’objectif n° 1 «  Optimiser la fonction juridique du ministère ».
 
-### INDICATEUR mission
+### INDICATEUR mission Taux de réussite de l'État (SGAMI et préfectures) devant les juridictions administratives et judiciaires
 
 <!-- tableau id=p098-t374 pages=98 -->
-Taux de réussite de l'État (SGAMI et préfectures) devant les juridictions administratives et judiciaires (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3659,10 +3659,10 @@ Concernant les prévisions de ce taux de réussite pour l’année 2019, l'objec
 <!-- p. 99 -->
 <!-- entete-page: PLF 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Conduite et pilotage des politiques de l'intérieur Programme n° 216 99 -->
 
-### INDICATEUR
+### INDICATEUR Coût moyen de la fonction juridique du ministère de l'Intérieur
 
 <!-- tableau id=p099-t163 pages=99 -->
-Coût moyen de la fonction juridique du ministère de l'Intérieur (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3743,10 +3743,10 @@ Enfin, l'activité des deux pôles d'appui juridique compétents en matière de 
 
 Les différents indicateurs transversaux présentés permettent de veiller à la modernisation et à l’amélioration de l’efficience de la gestion des fonctions supports.
 
-### INDICATEUR
+### INDICATEUR Efficience de la gestion des ressources humaines
 
 <!-- tableau id=p100-t700 pages=100 -->
-Efficience de la gestion des ressources humaines (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3821,10 +3821,10 @@ Depuis sept ans, le taux d’emploi des 6 % est atteint. L'augmentation du taux 
 
 Parallèlement à son plan de recrutement, le ministère poursuit ses actions visant à insérer et maintenir dans l’emploi les agents en situation de handicap (financement d’aides à la vie quotidienne, d’aménagements de poste de travail, d’accompagnement des travailleurs handicapés,...). De plus, le ministère s’est orienté vers des actions plus qualitatives visant à favoriser l’insertion professionnelle de ses agents en situation de handicap, comme l’élaboration d’un livret de parcours professionnel destiné aux agents en situation de handicap, qui a été généralisé au second semestre 2018, conformément aux conclusions du comité interministériel du handicap (CIH) du 20 septembre 2017. Ces actions plus qualitatives sont inscrites dans la convention que le ministère a renouvelée avec le FIPHFP pour 2017-2019. Une nouvelle convention va être négociée avec le FIPHFP au 2ème semestre 2019.
 
-### INDICATEUR
+### INDICATEUR Efficience informatique et bureautique
 
 <!-- tableau id=p102-t629 pages=102 -->
-Efficience informatique et bureautique (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3876,10 +3876,10 @@ Nombre de postes bureautiques
 
 Le nombre de postes fonctionnels est stable voire en baisse sur 2020 et donc conforme à la cible fixée pour 2020.
 
-### INDICATEUR
+### INDICATEUR Efficience immobilière
 
 <!-- tableau id=p103-t589 pages=103 -->
-Efficience immobilière (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3964,10 +3964,10 @@ Ratio entretien courant / SUB
 
 Comme celui de l’entretien lourd, cet indicateur affiche une nette progression par rapport aux prévisions dans le cadre du PAP 2019. La stratégie ministérielle vise à stabiliser le niveau d’entretien courant à un niveau adéquat. Ce dernier avait connu une diminution drastique depuis le début des années 2010.
 
-### INDICATEUR
+### INDICATEUR Efficience de la fonction achat
 
 <!-- tableau id=p105-t300 pages=105 -->
-Efficience de la fonction achat (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |

@@ -4312,9 +4312,9 @@ Ces contrats opérationnels sont mis à jour annuellement. Leur évaluation rég
 
 ### INDICATEUR 5.1 : Capacité des armées à intervenir dans une situation mettant en jeu la sécurité de la France
 
+<!-- tableau id=p133-t401 pages=133 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p133-t401 pages=133 -->
 indicateur de la mission
 
 | Armée de terre › Marine › Armée de l’air | Unité › % | 2009 Réalisation › 98/100/100 › 17/70/41 › 71/40/73/81 | 2010 Réalisation › 98,6/100/95 › 53/79/32 › 69/77/60/57 | 2011 Prévision PAP 2011 › 100/100/95 › 75/75/52/50 › 65/75/67/54 | 2011 Prévision actualisée › 98,5/100/82,5 › 75/75/50/50 › 70/50/65/70 | 2012 Prévision › 98,5/100/82,5 › 70/66/64/50 › 65/65/65/60 | 2013 Cible › 100/100/82,5 › 75/75/50/50 › 65/65/65/65 |
@@ -9794,9 +9794,9 @@ L'objectif de la politique immobilière du ministère consiste à mettre à la d
 
 ### INDICATEUR 1.1 : Taux d’évolution des opérations d’infrastructure programmées
 
+<!-- tableau id=p270-t684 pages=270 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p270-t684 pages=270 -->
 indicateur de la mission
 
 |  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision actualisée | 2012 Prévision | 2013 Cible |
@@ -9979,9 +9979,9 @@ Sources des données : le nombre de reclassés ainsi que les coûts de la reconv
 
 ### INDICATEUR 5.3 : Part des bénéficiaires de l’obligation d’emploi prévue par la loi n°87-517 du 10 juillet 1987
 
+<!-- tableau id=p277-t169 pages=277 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p277-t169 pages=277 -->
 indicateur transversal
 
 |  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision actualisée | 2012 Prévision | 2013 Cible |
@@ -10125,9 +10125,9 @@ Le « Géré » correspond à l’effectif moyen réalisé de l’année « N »
 
 ### INDICATEUR 7.2 : Efficience immobilière
 
+<!-- tableau id=p281-t157 pages=281 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p281-t157 pages=281 -->
 indicateur transversal
 
 |  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision actualisée | 2012 Prévision | 2013 Cible |
@@ -16054,9 +16054,9 @@ Pour atteindre cet objectif, le ministère de la défense fait porter ses effort
 
 ### INDICATEUR 1.1 : Taux de réalisation des équipements
 
+<!-- tableau id=p432-t379 pages=432 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p432-t379 pages=432 -->
 indicateur de la mission
 
 |  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision actualisée | 2012 Prévision | 2013 Cible |
@@ -16161,9 +16161,9 @@ Sous-indicateur 2.1.1 : Montants des intérêts moratoires versés. Explications
 
 ### INDICATEUR 2.2 : Evolution annuelle moyenne des devis à terminaison des opérations d’armement principales
 
+<!-- tableau id=p435-t169 pages=435 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p435-t169 pages=435 -->
 indicateur de la mission
 
 |  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision actualisée | 2012 Prévision | 2013 Cible |

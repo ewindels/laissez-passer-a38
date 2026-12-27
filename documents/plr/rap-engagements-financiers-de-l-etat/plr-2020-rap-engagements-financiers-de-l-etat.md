@@ -477,10 +477,10 @@ Source des données  : Agence France Trésor
 
 Mode de calcul : cet indicateur est construit à partir des données de chaque adjudication.
 
-### INDICATEUR mission
+### INDICATEUR mission 1.2 – Taux de couverture moyen des adjudications
 
 <!-- tableau id=p016-t444 pages=16 -->
-1.2 – Taux de couverture moyen des adjudications (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -511,10 +511,10 @@ Sur 34 adjudications d’OAT en 2020, le taux de couverture moyen s'établit à 
 
 ### 2 – Optimiser la gestion de la trésorerie en fonction des conditions de marché
 
-### INDICATEUR
+### INDICATEUR 2.1 – Solde du compte de l'État à la Banque de France en fin de journée
 
 <!-- tableau id=p017-t220 pages=17 -->
-2.1 – Solde du compte de l'État à la Banque de France en fin de journée (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -529,10 +529,10 @@ Mode de calcul : sont retenues dans le calcul les journées où l’AFT vise un
 
 Cet indicateur n’est pas significatif (mention n.s.) lorsque le nombre de journées où une cible a pu être définie est faible.
 
-### INDICATEUR
+### INDICATEUR 2.2 – Rémunération des placements de trésorerie
 
 <!-- tableau id=p017-t446 pages=17 -->
-2.2 – Rémunération des placements de trésorerie (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 | Rémunération des prêts de liquidité, des | Unité › % | 2018 Réalisation › EONIA - | 2019 Réalisation › EONIA + | 2020 Prévision PAP 2020 › EONIA - | 2020 Prévision actualisée › EONIA - | 2020 Réalisation › EONIA + | 2020 Cible PAP 2020 › EONIA - |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -558,10 +558,10 @@ Concernant la rémunération des placements, la faible quantité d’offres rece
 
 ### 3 – Améliorer l'information préalable par les correspondants du Trésor de leurs opérations financières affectant le compte du Trésor
 
-### INDICATEUR
+### INDICATEUR 3.1 – Taux d'annonce des correspondants du Trésor
 
 <!-- tableau id=p018-t226 pages=18 -->
-3.1 – Taux d'annonce des correspondants du Trésor (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -591,10 +591,10 @@ Historiquement, la qualité des annonces faites à l’AFT a bénéficié :
 
 ### 4 – Obtenir un niveau de contrôle des risques de qualité constante et qui minimise la survenance d'incidents
 
-### INDICATEUR
+### INDICATEUR 4.1 – Qualité du système de contrôle
 
 <!-- tableau id=p019-t221 pages=19 -->
-4.1 – Qualité du système de contrôle (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -656,10 +656,10 @@ Cette évaluation est retranscrite par une note allant de 1 à 4 :
 <!-- p. 20 -->
 <!-- entete-page: 20 Charge de la dette et trésorerie de l'État (crédits évaluatifs) Programme n° 117 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2020 -->
 
-### INDICATEUR
+### INDICATEUR 4.2 – Incidents d'exécution des opérations de dette et de trésorerie
 
 <!-- tableau id=p020-t158 pages=20 -->
-4.2 – Incidents d'exécution des opérations de dette et de trésorerie (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1473,10 +1473,10 @@ La crise de la Covid-19 pourrait engendrer à court terme une baisse de l’indi
 
 ### 2 – Satisfaire la demande des entreprises en couverture de risque de change, sous la contrainte de la gestion à l'équilibre de la procédure
 
-### INDICATEUR
+### INDICATEUR 2.1 – Position nette réévaluée (valeur du portefeuille risque/couverture au 31/12 de l'année)
 
 <!-- tableau id=p045-t378 pages=45 -->
-2.1 – Position nette réévaluée (valeur du portefeuille risque/couverture au 31/12 de l'année) (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1489,10 +1489,10 @@ Source des données  : Bpifrance Assurance Export.
 
 Mode de calcul  : La position nette réévaluée correspond à la valeur de marché du portefeuille de risques, c'est-à-dire à la valeur des couvertures mises en place diminuée des indemnités futures évaluées à partir des données du marché des changes.
 
-### INDICATEUR
+### INDICATEUR 2.2 – Nombre de PME ayant bénéficié d'une garantie de change
 
 <!-- tableau id=p045-t566 pages=45 -->
-2.2 – Nombre de PME ayant bénéficié d'une garantie de change (du point de vue de l'usager)
+(du point de vue de l'usager)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1526,10 +1526,10 @@ L’objectif de satisfaction de la demande des entreprises en couverture de chan
 
 ### 3 – Encourager les PME à prospecter les marchés extérieurs
 
-### INDICATEUR
+### INDICATEUR 3.1 – Taux de retour en fin de période de garantie
 
 <!-- tableau id=p046-t508 pages=46 -->
-3.1 – Taux de retour en fin de période de garantie (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1561,10 +1561,10 @@ La baisse du taux en 2020 s’explique principalement par la crise sanitaire et 
 
 ### 4 – Répondre aux besoins des entreprises en garanties du risque exportateur, tout en respectant le principe de subsidiarité et en limitant l'exposition de l'État sur les moins bons risques
 
-### INDICATEUR
+### INDICATEUR 4.1 – Pourcentage des bons risques et des moins bons risques parmi les entreprises bénéficiaires des garanties du risque exportateur
 
 <!-- tableau id=p047-t366 pages=47 -->
-4.1 – Pourcentage des bons risques et des moins bons risques parmi les entreprises bénéficiaires des garanties du risque exportateur (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2316,10 +2316,10 @@ Sources des données : les données sont issues du rapport annuel du Fonds d’�
 
 Mode de calcul : l’indicateur correspond au montant de l’avantage de taux consenti au secteur du logement social et de la politique de la ville par le Fonds d’épargne : la méthode consiste à rapporter l’écart entre le taux des emprunts contractés par le secteur du logement social auprès du Fonds d’épargne et le taux de marché (hypothèse de TMO – taux du marché obligataire) au stock d’emprunts du secteur pour chaque année.
 
-### INDICATEUR mission
+### INDICATEUR mission 1.2 – Prélèvement effectué par l'État sur le fonds d'épargne
 
 <!-- tableau id=p069-t638 pages=69 -->
-1.2 – Prélèvement effectué par l'État sur le fonds d'épargne (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2335,10 +2335,10 @@ Mode de calcul : il s’agit du rapport entre le prélèvement effectué par l�
 <!-- p. 70 -->
 <!-- entete-page: 70 Épargne Programme n° 145 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2020 -->
 
-### INDICATEUR
+### INDICATEUR 1.3 – Taux de clôtures de PEL donnant lieu à un prêt d'épargne logement
 
 <!-- tableau id=p070-t158 pages=70 -->
-1.3 – Taux de clôtures de PEL donnant lieu à un prêt d'épargne logement (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2382,10 +2382,10 @@ Le taux de transformation de l’épargne-logement en prêt d’épargne-logemen
 
 ### 2 – Encourager le développement de l'épargne individuelle à long terme afin de contribuer au financement de l'économie
 
-### INDICATEUR
+### INDICATEUR 2.1 – Rapport des placements finançant les entreprises sur le total des placements des compagnies d'assurance dans le cadre des contrats d'assurance vie gérés
 
 <!-- tableau id=p071-t298 pages=71 -->
-2.1 – Rapport des placements finançant les entreprises sur le total des placements des compagnies d'assurance dans le cadre des contrats d'assurance vie gérés (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |

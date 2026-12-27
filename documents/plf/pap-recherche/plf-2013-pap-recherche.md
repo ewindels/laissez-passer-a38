@@ -582,9 +582,9 @@ Dans la société de la connaissance, l'élévation du niveau de qualification d
 
 ### INDICATEUR 1.1 : Pourcentage d’une classe d’âge titulaire d’un diplôme de l’enseignement supérieur en formation initiale
 
+<!-- tableau id=p022-t729 pages=22 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p022-t729 pages=22 -->
 indicateur de la mission
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |
@@ -607,9 +607,9 @@ L’indicateur 1.1 « Pourcentage d’une classe d’âge titulaire d’un dipl�
 
 ### INDICATEUR 1.2 : Insertion professionnelle des jeunes diplômés
 
+<!-- tableau id=p023-t508 pages=23 -->
 (du point de vue de l’usager)
 
-<!-- tableau id=p023-t508 pages=23 -->
 indicateur de la mission
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |
@@ -920,9 +920,9 @@ La prime d’excellence scientifique (PES) créée en juillet 2009 contribue à 
 
 ### INDICATEUR 3.1 : Production scientifique des opérateurs du programme
 
+<!-- tableau id=p030-t331 pages=30 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p030-t331 pages=30 -->
 indicateur de la mission
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |
@@ -1331,9 +1331,9 @@ Effectif total EC recrutés
 
 ### INDICATEUR 5.4 : Taux de présence des opérateurs du programme dans les projets financés par le PCRD de l’Union Européenne
 
+<!-- tableau id=p039-t368 pages=39 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p039-t368 pages=39 -->
 indicateur de la mission
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |
@@ -9001,9 +9001,9 @@ Les deux indicateurs bibliométriques sont complétés par un indicateur d’eff
 
 ### INDICATEUR 1.1 : Production scientifique des opérateurs du programme
 
+<!-- tableau id=p211-t681 pages=211-212 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p211-t681 pages=211-212 -->
 indicateur de la mission
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |
@@ -9188,9 +9188,9 @@ L'Espace européen de la recherche (EER), conçu au sens large, regroupe des pol
 
 ### INDICATEUR 4.1 : Taux de présence des opérateurs du programme dans les projets financés par le PCRD de l’Union européenne
 
+<!-- tableau id=p218-t600 pages=218 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p218-t600 pages=218 -->
 indicateur de la mission
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |
@@ -12696,9 +12696,9 @@ Le second indicateur bibliométrique (1.2) est qualitatif : il mesure l’influe
 
 ### INDICATEUR 1.1 : Production scientifique des opérateurs du programme
 
+<!-- tableau id=p309-t609 pages=309 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p309-t609 pages=309 -->
 indicateur de la mission
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |
@@ -12845,9 +12845,9 @@ C’est également l’espace dans lequel se construit une grande part de la pol
 
 ### INDICATEUR 5.1 : Taux de présence des opérateurs du programme dans les projets financés par le PCRD de l’Union Européenne
 
+<!-- tableau id=p314-t536 pages=314 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p314-t536 pages=314 -->
 indicateur de la mission
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |
@@ -14751,9 +14751,9 @@ L’indicateur 1.1 (qui est repris au niveau de la mission) offre une triple mes
 
 ### INDICATEUR 1.1 : Production scientifique des opérateurs du programme
 
+<!-- tableau id=p368-t393 pages=368 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p368-t393 pages=368 -->
 indicateur de la mission
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |
@@ -16133,9 +16133,9 @@ L’indicateur 1.4 mesure la part des financements européens dans les recettes 
 
 ### INDICATEUR 1.1 : Production scientifique des instituts de recherche du programme
 
+<!-- tableau id=p404-t502 pages=404 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p404-t502 pages=404 -->
 indicateur de la mission
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |
@@ -18373,9 +18373,9 @@ Mode de calcul : Le coût unitaire en euros par étudiant est établi en divisan
 
 ### INDICATEUR 5.2 : Taux d’insertion des élèves diplômés des écoles après leur sortie de formation
 
+<!-- tableau id=p473-t645 pages=473 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p473-t645 pages=473 -->
 indicateur de la mission
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |
@@ -21574,9 +21574,9 @@ Après avoir bien résisté à la déprise constatée par ailleurs sur le march�
 
 ### INDICATEUR 1.1 : Taux d’insertion des diplômés
 
+<!-- tableau id=p564-t343 pages=564 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p564-t343 pages=564 -->
 indicateur de la mission
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |

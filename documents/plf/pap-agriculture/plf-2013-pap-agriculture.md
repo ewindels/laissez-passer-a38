@@ -426,9 +426,9 @@ Ces dispositifs permettent également d’offrir une meilleure lisibilité au co
 
 ### INDICATEUR 1.1 : Part des superficies cultivées en agriculture biologique dans la superficie agricole utilisée (S.A.U)
 
+<!-- tableau id=p020-t565 pages=20 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p020-t565 pages=20 -->
 indicateur de la mission
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |
@@ -549,9 +549,9 @@ Cet objectif correspond à la mise en œuvre de la politique en faveur des terri
 
 ### INDICATEUR 4.1 : Taux de renouvellement des chefs d’exploitation
 
+<!-- tableau id=p023-t578 pages=23 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p023-t578 pages=23 -->
 indicateur de la mission
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |
@@ -3949,9 +3949,9 @@ Source des données : données relatives aux contrôles de l’utilisation des p
 
 ### INDICATEUR 1.2 : Nombre de doses unités de pesticides (indicateur Ecophyto 2018)
 
+<!-- tableau id=p120-t477 pages=120 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p120-t477 pages=120 -->
 indicateur de la mission
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |
@@ -5627,9 +5627,9 @@ La mise en place de l'opérateur national de paye (ONP) et plus spécifiquement 
 
 ### INDICATEUR 2.1 : Ratio d’efficience de la gestion des ressources humaines
 
+<!-- tableau id=p167-t157 pages=167 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p167-t157 pages=167 -->
 indicateur transversal
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |
@@ -5665,9 +5665,9 @@ Plusieurs opérations exemplaires sont conduites par le ministère :
 
 ### INDICATEUR 3.1 : Coût immobilier et d’entretien du poste de travail en administration centrale
 
+<!-- tableau id=p168-t170 pages=168 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p168-t170 pages=168 -->
 indicateur transversal
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |
@@ -5686,9 +5686,9 @@ Source de données : bureau du patrimoine immobilier du ministère. Mode de calc
 
 ### INDICATEUR 3.2 : Dépense moyenne de fonctionnement courant par agent (hors loyers et charges immobilières)
 
+<!-- tableau id=p168-t533 pages=168 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p168-t533 pages=168 -->
 indicateur transversal
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |
@@ -5726,9 +5726,9 @@ Explication des prévisions : l'actualisation sur 2012-2013 intègre les marché
 
 ### INDICATEUR 3.3 : Ratio d’efficience bureautique
 
+<!-- tableau id=p169-t466 pages=169 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p169-t466 pages=169 -->
 indicateur transversal
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |
@@ -5835,9 +5835,9 @@ Toutefois, pour compenser la détérioration structurelle de son taux d'emploi, 
 
 ### INDICATEUR 3.6 : Délais de publication des textes d’application des lois
 
+<!-- tableau id=p171-t290 pages=171 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p171-t290 pages=171 -->
 indicateur transversal
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |

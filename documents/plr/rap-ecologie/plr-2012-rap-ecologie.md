@@ -1041,9 +1041,9 @@ La tendance à la baisse de la valeur de l’indicateur, malgré l’augmentatio
 
 ### INDICATEUR 4.1 : Part modale des transports non routiers
 
+<!-- tableau id=p036-t334 pages=36 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p036-t334 pages=36 -->
 indicateur de la mission
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision mi 2012 | 2012 Réalisation | 2013 Cible PAP 2012 |
@@ -12352,9 +12352,9 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
 ### INDICATEUR 1.1 : Nombre total pondéré de contrôles des installations classées sur effectif de l’inspection (en ETPT)
 
+<!-- tableau id=p330-t289 pages=330 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p330-t289 pages=330 -->
 indicateur de la mission
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision mi 2012 | 2012 Réalisation | 2013 Cible PAP 2012 |
@@ -12442,9 +12442,9 @@ En matière de PPRT, l’année 2012 a confirmé l’avancée significative de l
 
 ### INDICATEUR 2.1 : Collecte sélective et recyclage des déchets ménagers
 
+<!-- tableau id=p332-t274 pages=332 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p332-t274 pages=332 -->
 indicateur de la mission
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision mi 2012 | 2012 Réalisation | 2013 Cible PAP 2012 |
@@ -17800,9 +17800,9 @@ Les indicateurs illustrant la politique immobilière du ministère révèlent un
 
 ### INDICATEUR 1.1 : Mise en oeuvre de la stratégie nationale de développement durable
 
+<!-- tableau id=p465-t265 pages=465 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p465-t265 pages=465 -->
 indicateur de la mission
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision mi 2012 | 2012 Réalisation | 2013 Cible PAP 2012 |
@@ -17835,9 +17835,9 @@ Résultats d’une enquête menée auprès des services déconcentrés des deux 
 
 ### INDICATEUR 1.2 : Réaliser dans des délais raisonnables la publication des textes d’application des lois et des textes transposant les directives européennes
 
+<!-- tableau id=p465-t656 pages=465 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p465-t656 pages=465 -->
 indicateur transversal
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision mi 2012 | 2012 Réalisation | 2013 Cible PAP 2012 |
@@ -17884,9 +17884,9 @@ Sous-indicateur 1.1.2 : nombre total de projets territoriaux de développement d
 
 ### INDICATEUR 2.1 : Ratio d’efficience bureautique
 
+<!-- tableau id=p467-t683 pages=467 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p467-t683 pages=467 -->
 indicateur transversal
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision mi 2012 | 2012 Réalisation | 2013 Cible PAP 2012 |
@@ -17954,9 +17954,9 @@ Chaque année, le secrétariat général des deux ministères mène une enquête
 
 ### INDICATEUR 2.2 : Efficience de la gestion immobilière
 
+<!-- tableau id=p468-t616 pages=468 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p468-t616 pages=468 -->
 indicateur transversal
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision mi 2012 | 2012 Réalisation | 2013 Cible PAP 2012 |
@@ -18059,9 +18059,9 @@ Source de données
 
 ### INDICATEUR 3.2 : Ratio d’efficience de la gestion des ressources humaines
 
+<!-- tableau id=p471-t620 pages=471 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p471-t620 pages=471 -->
 indicateur transversal
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision mi 2012 | 2012 Réalisation | 2013 Cible PAP 2012 |
@@ -18092,9 +18092,9 @@ Source des données
 
 ### INDICATEUR 3.3 : Taux d’emploi des travailleurs handicapés au sein du MEDDTL
 
+<!-- tableau id=p472-t244 pages=472 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p472-t244 pages=472 -->
 indicateur transversal
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision mi 2012 | 2012 Réalisation | 2013 Cible PAP 2012 |

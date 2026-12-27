@@ -971,10 +971,10 @@ Les données relatives au nombre de ressortissants portent sur les affiliés au 
 
 Source des données : Direction du budget / DGFiP - Service des retraites de l’État.
 
-### INDICATEUR
+### INDICATEUR 1.2 – Coût de gestion des pensions civiles et militaires de retraite pour 100€ de pensions versés
 
 <!-- tableau id=p032-t684 pages=32 -->
-1.2 – Coût de gestion des pensions civiles et militaires de retraite pour 100€ de pensions versés (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1007,10 +1007,10 @@ La réalisation de l’année 2020 sera communiquée au titre du PAP 2022.
 
 ### 2 – Optimiser la prévision de dépenses et recettes des pensions
 
-### INDICATEUR
+### INDICATEUR 2.1 – Dépenses de pensions civiles et militaires de retraites et allocations temporaires d'invalidité : écart entre la prévision et l'exécution
 
 <!-- tableau id=p033-t520 pages=33 -->
-2.1 – Dépenses de pensions civiles et militaires de retraites et allocations temporaires d'invalidité : écart entre la prévision et l'exécution (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1566,10 +1566,10 @@ Aussi, il s’agit plutôt ici d’apprécier le coût du processus de contrôle
 
 L’indicateur est établi en droit constaté.
 
-### INDICATEUR
+### INDICATEUR 1.2 – Dépenses de gestion pour 100€ de pension
 
 <!-- tableau id=p048-t561 pages=48 -->
-1.2 – Dépenses de gestion pour 100€ de pension (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1618,10 +1618,10 @@ La mise en œuvre du contrôle de liquidation dépend structurellement des dossi
 
 ### 2 – Optimiser le taux de recouvrement
 
-### INDICATEUR
+### INDICATEUR 2.1 – Taux de récupération des indus et trop-versés
 
 <!-- tableau id=p050-t705 pages=50 -->
-2.1 – Taux de récupération des indus et trop-versés (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1649,10 +1649,10 @@ En 2020, neuf créances ont été abandonnées pour un montant de 23,3 K€ (co
 
 ### 3 – Optimiser la prévision de dépenses et recettes des pensions
 
-### INDICATEUR
+### INDICATEUR 3.1 – Dépenses de pensions des ouvriers des établissements industriels de l'État : écart entre la prévision et l'exécution
 
 <!-- tableau id=p051-t435 pages=51 -->
-3.1 – Dépenses de pensions des ouvriers des établissements industriels de l'État : écart entre la prévision et l'exécution (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |

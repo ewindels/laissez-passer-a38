@@ -530,10 +530,10 @@ Dans le cadre de la loi du 10 septembre 2018 et du plan d’action pour garantir
 
 - le renforcement de la logique d’orientation dans le dispositif national d’accueil.
 
-### INDICATEUR
+### INDICATEUR 1.1 – Part des demandeurs d'asile hébergés
 
 <!-- tableau id=p022-t586 pages=22 -->
-1.1 – Part des demandeurs d'asile hébergés (du point de vue de l'usager)
+(du point de vue de l'usager)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -579,10 +579,10 @@ La prévision 2021 s’élève à 65 %. Son amélioration par rapport à la pré
 
 La cible 2023 s’élève à 90%. Son amélioration est due à la baisse substantielle des demandeurs d’asile à prendre en charge grâce aux capacités de traitement importantes de l’OFPRA et de la CNDA, qui permettent d’accroître les sorties du dispositif. Cette cible est conditionnée à une stabilisation de la demande d’asile, pendant toute la période, au niveau de 2019 (environ 132 000 demandes) ainsi qu’à une stabilisation des procédures « Dublin » au niveau de 2022 (après une diminution des procédures « Dublin » de 10% en 2022 par rapport à 2021). Dans cette hypothèse, l’OFPRA achèvera son déstockage dans le courant de l’année 2022. Quant à la CNDA, dont le niveau d’activité devrait se situer entre 80 000 et 90 000 décisions en 2021, son stock augmentera en 2021 en raison d’une hausse conjoncturelle des recours en lien avec le déstockage de l’Office, pour se rapprocher ensuite de son stock incompressible, dès lors que l’OFPRA traitera ses demandes en flux.
 
-### INDICATEUR
+### INDICATEUR 1.2 – Part des places occupées par des demandeurs d'asile et autres personnes autorisées
 
 <!-- tableau id=p023-t751 pages=23 -->
-1.2 – Part des places occupées par des demandeurs d'asile et autres personnes autorisées (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -626,10 +626,10 @@ La cible pour 2023 est fixée à 89 %. Elle correspond à un taux de présence i
 
 L’asile est – et doit demeurer – un droit imprescriptible. Pour garantir sa mise en œuvre dans de bonnes conditions sans amoindrir le niveau de la protection, le délai de traitement des demandes d’asile doit être réduit. La réduction des délais est également un levier important pour maîtriser les dépenses d’accueil et d’hébergement des demandeurs d’asile. L'objectif de délai global de la procédure devant l’OFPRA et la CNDA a été fixé à six mois.
 
-### INDICATEUR mission
+### INDICATEUR mission 2.1 – Délai de l'examen d'une demande d'asile par l'OFPRA
 
 <!-- tableau id=p024-t712 pages=24 -->
-2.1 – Délai de l'examen d'une demande d'asile par l'OFPRA (du point de vue de l'usager)
+(du point de vue de l'usager)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -688,10 +688,10 @@ En 2021, l’ensemble des officiers de protection, y compris ceux recrutés dans
 
 A compter de 2023, une fois le déstockage terminé et dans ce contexte de stabilité, l’OFPRA pourrait gérer les demandes d’asile en flux et ainsi rendre autant de décisions que de demandes entrantes. Le nombre de décisions s’élèverait ainsi à 132 800 et le délai de 60 jours serait atteint.
 
-### INDICATEUR mission
+### INDICATEUR mission 2.2 – Taux de transfert des demandeurs d'asile placés sous procédure Dublin
 
 <!-- tableau id=p026-t405 pages=26 -->
-2.2 – Taux de transfert des demandeurs d'asile placés sous procédure Dublin (du point de vue de l'usager)
+(du point de vue de l'usager)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -743,10 +743,10 @@ Deux indicateurs relatifs aux retours permettent d’appréhender l’activité 
 
 La directive 2008/115/CE dite directive « Retour » fixe comme principe, pour les ressortissants de pays tiers, le retour hors de l’Union européenne et de l’espace Schengen. Pour cette raison, il est défini depuis 2018 un sous-indicateur « Part des retours forcés de ressortissants de pays tiers (RPT) vers pays tiers (PT)  ». Ce sous-indicateur est le plus représentatif de l’efficacité de l’action des services contre l’immigration irrégulière de ressortissants non européens. En effet, l’accomplissement de ces retours comporte plus d’aléas (notamment lorsque doit être obtenu un laissez-passer auprès des consulats) et ils présentent un caractère plus durable que les renvois au sein de l’UE, espace de libre circulation. C’est la raison pour laquelle sont seulement prises en compte les obligations de quitter le territoire (OQTF) visant des ressortissants de pays tiers exécutées à destination de pays tiers.
 
-### INDICATEUR mission
+### INDICATEUR mission 3.1 – Nombre de retours forcés exécutés
 
 <!-- tableau id=p027-t710 pages=27 -->
-3.1 – Nombre de retours forcés exécutés (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -786,10 +786,10 @@ Pour 2020, la crise sanitaire rend incertaines les prévisions de l’indicateur
 
 La prévision 2021 est identique à la réalisation 2019. L'année 2020 n'étant pas une année de référence compte tenu de la crise sanitaire, la prévision 2021 prévoit une reprise optimale des placements en rétention et des éloignements. La cible 2023, fixée à 70%, est atteignable et réaliste au regard des années précédentes.
 
-### INDICATEUR mission
+### INDICATEUR mission 3.2 – Nombre d'éloignements et de départs aidés exécutés
 
 <!-- tableau id=p028-t662 pages=28 -->
-3.2 – Nombre d'éloignements et de départs aidés exécutés (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1774,10 +1774,10 @@ La mesure du coût moyen de gestion des formations linguistiques a été supprim
 
 Suite à la mise en place d’un conseil et d’une orientation professionnels dans le cadre du CIR, un nouvel indicateur, visant  à  rendre compte de l’efficacité des dispositions prévues pour favoriser l’insertion professionnelle des étrangers primo-arrivants dans le cadre de leur parcours d’intégration républicaine, a été créé en 2020.
 
-### INDICATEUR mission
+### INDICATEUR mission 1.1 – Efficience de la formation linguistique dans le cadre du CIR (contrat d'intégration républicaine)
 
 <!-- tableau id=p057-t734 pages=57 -->
-1.1 – Efficience de la formation linguistique dans le cadre du CIR (contrat d'intégration républicaine) (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1831,10 +1831,10 @@ Sous-indicateur 2  : Pour 2021, il est attendu que le taux de conformité des o
 <!-- p. 59 -->
 <!-- entete-page: PLF 2021 OBJECTIFS ET INDICATEURS DE PERFORMANCE Intégration et accès à la nationalité française Programme n° 104 59 -->
 
-### INDICATEUR mission
+### INDICATEUR mission 1.2 – Part des personnes ayant bénéficié d'une orientation vers le service public de l'emploi qui s'y sont inscrites pendant la durée du CIR
 
 <!-- tableau id=p059-t175 pages=59 -->
-1.2 – Part des personnes ayant bénéficié d'une orientation vers le service public de l'emploi qui s'y sont inscrites pendant la durée du CIR (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1886,10 +1886,10 @@ Dès lors que les décisions défavorables sont traitées au niveau local, tandi
 
 Les décisions négatives et positives empruntant des circuits différents, il est donc apparu nécessaire, pour mesurer l’objectif d’amélioration du traitement des dossiers de naturalisations, de distinguer les délais selon le sens de la décision.
 
-### INDICATEUR
+### INDICATEUR 2.1 – Efficacité de la procédure d'instruction d'un dossier de naturalisation
 
 <!-- tableau id=p060-t401 pages=60 -->
-2.1 – Efficacité de la procédure d'instruction d'un dossier de naturalisation (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |

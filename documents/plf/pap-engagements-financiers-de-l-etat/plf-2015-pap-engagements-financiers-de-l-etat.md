@@ -373,9 +373,9 @@ L’AFT a toujours couvert ses adjudications. Les prévisions et cibles sont don
 
 ### INDICATEUR 1.2 : Taux de couverture moyen des adjudications
 
+<!-- tableau id=p017-t157 pages=17 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p017-t157 pages=17 -->
 indicateur de la mission
 
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée | 2015 Prévision | 2017 Cible |
@@ -2328,9 +2328,9 @@ D’autres dispositifs d’épargne décrits dans le programme, comme les produi
 
 ### INDICATEUR 1.1 : Efficience du fléchage de l’épargne réglementée vers le financement du logement social
 
+<!-- tableau id=p078-t632 pages=78 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p078-t632 pages=78 -->
 indicateur de la mission
 
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée | 2015 Prévision | 2017 Cible |
@@ -2366,9 +2366,9 @@ Le financement du logement social correspond à la mission prioritaire du fonds 
 
 ### INDICATEUR 1.2 : Prélèvement effectué par l’Etat sur le fonds d’épargne
 
+<!-- tableau id=p079-t504 pages=79 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p079-t504 pages=79 -->
 indicateur de la mission
 
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée | 2015 Prévision | 2017 Cible |

@@ -777,9 +777,9 @@ Avec une hausse de 8,2 % en 2011 (soit 57 113 demandes), la demande d'asile a co
 
 ### INDICATEUR 3.1 : Délai de l’examen d’une demande d’asile par l’OFPRA
 
+<!-- tableau id=p028-t403 pages=28 -->
 (du point de vue de l’usager)
 
-<!-- tableau id=p028-t403 pages=28 -->
 indicateur de la mission
 
 |  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision mi 2011 | 2011 Réalisation | 2013 Cible PAP 2011 |
@@ -2630,9 +2630,9 @@ ACTION n° 15 : Actions d’intégration des réfugiés
 
 ### INDICATEUR 1.1 : Taux d’étrangers (non francophones) bénéficiaires d’une prescription linguistique dans le cadre du contrat d’accueil et d’intégration qui obtiennent le DILF
 
+<!-- tableau id=p076-t277 pages=76 -->
 (du point de vue du contribuable)
 
-<!-- tableau id=p076-t277 pages=76 -->
 indicateur de la mission
 
 |  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision mi 2011 | 2011 Réalisation | 2013 Cible PAP 2011 |

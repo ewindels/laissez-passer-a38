@@ -411,10 +411,10 @@ Dans le contexte de la hausse des moyens consacrés à l’aide publique au dév
 
 S'assurer que les crédits affectés aux fonds multilatéraux de développement, ainsi qu’à l’Agence française de développement (AFD) sont utilisés pour répondre aux priorités géographiques et stratégiques françaises est un objectif central pour la mise en œuvre du programme 110 et de l’aide au développement française. Cette priorisation géographique a été confirmée et renforcée par le Comité interministériel de la coopération internationale et du développement (CICID) du 8 février 2018. Les indicateurs retenus permettent d’apprécier la sélectivité géographique et sectorielle de l'aide multilatérale et bilatérale sur les périmètres qui ont une importance particulière pour la France : Afrique subsaharienne (ASS), pays les moins avancés (PMA), Proche-Orient et Moyen-Orient d’une part, financements dédiés à l'adaptation au changement climatique et à son atténuation ainsi qu’à la santé d’autre part.
 
-### INDICATEUR
+### INDICATEUR 1.1 – Part des ressources subventionnées des fonds multilatéraux qui sont affectées aux zones géographiques prioritaires
 
 <!-- tableau id=p019-t428 pages=19 -->
-1.1 – Part des ressources subventionnées des fonds multilatéraux qui sont affectées aux zones géographiques prioritaires (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -457,10 +457,10 @@ La répartition géographique de chaque institution s’établit comme suit :
 
 La détermination de cible pour cet indicateur doit tenir compte du fait que son évolution est déterminée par les décisions stratégiques des différentes institutions auxquelles la France contribue en tant que l’un des principaux actionnaires mais qu’elle n’est pas seule à prendre. Malgré cette contrainte, un objectif de ciblage géographique de l’aide a été fixé à 65 % sur l’Afrique subsaharienne et à 70 % sur les PMA pour 2022, permis notamment par la concentration croissante des actions de l’Association internationale de développement et du Fonds africain de développement en Afrique subsaharienne et dans les pays les plus pauvres, reflet des efforts déployés par la France pour faire valoir ses priorités lors des dernières négociations. A noter que la cible est revue à la baisse par rapport au PLF 2020 (ASS : 72 % et PMA : 75 %) du fait de l’intégration du Fonds vert pour le climat et du Fonds pour l’environnement mondial dont l’action est du fait de leur spécificité moins concentrée sur l’Afrique et les PMA dans le calcul de cet indicateur.
 
-### INDICATEUR
+### INDICATEUR 1.2 – Part, dans le coût pour l'État des prêts mis en œuvre par l'AFD, des coûts des prêts à destination des priorités géographiques du CICID
 
 <!-- tableau id=p020-t344 pages=20 -->
-1.2 – Part, dans le coût pour l'État des prêts mis en œuvre par l'AFD, des coûts des prêts à destination des priorités géographiques du CICID (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -492,10 +492,10 @@ Le contrat d’objectifs et de moyens (COM) 2020-2022 entre l’AFD et l’État
 <!-- p. 21 -->
 <!-- entete-page: PLF 2022 OBJECTIFS ET INDICATEURS DE PERFORMANCE Aide économique et financière au développement Programme n° 110 21 -->
 
-### INDICATEUR
+### INDICATEUR 1.3 – Part des ressources subventionnées des fonds multilatéraux qui sont affectées aux priorités thématiques du CICID
 
 <!-- tableau id=p021-t175 pages=21 -->
-1.3 – Part des ressources subventionnées des fonds multilatéraux qui sont affectées aux priorités thématiques du CICID (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -562,10 +562,10 @@ Sous l’impulsion de la France notamment en amont de la COP 21, la lutte contre
 
 L’action de la France en matière de santé se fait principalement par le canal multilatéral. La détermination de la cible pour cet indicateur tient compte du fait que son évolution est déterminée par les décisions stratégiques des différentes institutions auxquelles la France contribue en tant que l’un des principaux actionnaires mais qu’elle n’est pas seule à prendre, comme l’Association Internationale de développement (AID) en réponse à la crise sanitaire de la Covid-19. La prévision pour cet indicateur a été revu à la hausse à 25 % pour la cible 2023 (LF 2021 à 19 %) avec principalement la Facilité internationale de financement pour la vaccination (IFFiM), mécanisme de financement de l’Alliance du vaccin (GAVI). Cette hausse s’explique par les décisions intervenues lors des dernières reconstitutions de l’Association internationale de développement (AID-19) et du Fonds africain de développement (FAD-15) pour lesquelles l’accent a été mis sur la santé suite à la crise sanitaire.
 
-### INDICATEUR
+### INDICATEUR 1.4 – Part des prêts de l'AFD qui sont affectés aux priorités thématiques du CICID
 
 <!-- tableau id=p022-t448 pages=22 -->
-1.4 – Part des prêts de l'AFD qui sont affectés aux priorités thématiques du CICID (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -601,10 +601,10 @@ Trois indicateurs ont été retenus pour cet objectif :
 
 - le troisième vise à quantifier les frais de gestion de l’aide multilatérale.
 
-### INDICATEUR
+### INDICATEUR 2.1 – Effet de levier de l'activité de prêts de l'AFD
 
 <!-- tableau id=p023-t367 pages=23 -->
-2.1 – Effet de levier de l'activité de prêts de l'AFD (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -630,10 +630,10 @@ La prévision 2022 et 2023 de baisse de cet indicateur prend donc en compte l’
 <!-- p. 24 -->
 <!-- entete-page: 24 Aide économique et financière au développement Programme n° 110 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2022 -->
 
-### INDICATEUR
+### INDICATEUR 2.2 – Capacité des fonds multilatéraux à mener avec succès des projets compatibles avec la réalisation de leurs objectifs de développement
 
 <!-- tableau id=p024-t170 pages=24 -->
-2.2 – Capacité des fonds multilatéraux à mener avec succès des projets compatibles avec la réalisation de leurs objectifs de développement (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -677,10 +677,10 @@ L’objectif pour 2022 et 2023 a été revu à la hausse à 80 % par rapport au
 <!-- p. 25 -->
 <!-- entete-page: PLF 2022 OBJECTIFS ET INDICATEURS DE PERFORMANCE Aide économique et financière au développement Programme n° 110 25 -->
 
-### INDICATEUR
+### INDICATEUR 2.3 – Frais de gestion du programme 110
 
 <!-- tableau id=p025-t163 pages=25 -->
-2.3 – Frais de gestion du programme 110 (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2028,10 +2028,10 @@ La maquette de performance du programme 209 n'a pas évolué par rapport au PAP 
 
 La loi de programmation n° 2021-1031 du 4 août 2021, relative au développement solidaire et à la lutte contre les inégalités mondiales, définit des priorités géographiques et thématiques claires pour la politique de développement de la France, en accord avec les orientations du Comité interministériel de la coopération internationale et du développement (CICID) de février 2018. Sur le plan géographique, la France concentre ainsi sa politique de développement sur 19 pays prioritaires, appartenant tous à la catégorie des pays les moins avancés (PMA) et situés sur le continent africain, à l’exception d’Haïti. Sur le plan thématique, la politique de développement s’articule autour de 5 priorités : climat/biodiversité, santé, éducation, lutte contre les fragilités et égalité femmes-hommes. Les indicateurs suivants visent à donner une image de la manière dont ces priorités sont mises en œuvre.
 
-### INDICATEUR
+### INDICATEUR 1.1 – Part des crédits bilatéraux du programme et des taxes dédiés aux priorités du CICID
 
 <!-- tableau id=p072-t467 pages=72 -->
-1.1 – Part des crédits bilatéraux du programme et des taxes dédiés aux priorités du CICID (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2123,10 +2123,10 @@ Pour apporter un appui supplémentaire aux pays les plus démunis face à cette 
 <!-- p. 75 -->
 <!-- entete-page: PLF 2022 OBJECTIFS ET INDICATEURS DE PERFORMANCE Solidarité à l'égard des pays en développement Programme n° 209 75 -->
 
-### INDICATEUR
+### INDICATEUR 1.2 – Part des crédits multilatéraux du programme et des taxes dédiés aux priorités sectorielles du CICID
 
 <!-- tableau id=p075-t251 pages=75 -->
-1.2 – Part des crédits multilatéraux du programme et des taxes dédiés aux priorités sectorielles du CICID (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2186,10 +2186,10 @@ En 2021, 110 millions d’euros d’APD multilatérale devraient être alloués 
 
 En 2021, l’APD multilatérale de la France dans le secteur de la santé devrait s’élever à 443 millions d’euros, soit près de 56,5 % de l’aide multilatérale financée via le P209, le FSD et les taxes affectées, en hausse par rapport à la prévision initiale et à la réalisation 2020. En effet, la France a fortement mobilisé ses leviers d’actions en faveur de l’aide publique au développement allouée au secteur de la santé, et notamment plus récemment afin d’endiguer la pandémie de la Covid-19. La conférence de reconstitution du Fonds mondial d’octobre 2019 a été l’occasion pour la France, deuxième contributeur historique au FMSTP, d’annoncer une contribution de 1,296 Md  € sur trois ans, soit une augmentation totale de 20 % par rapport au triennum précédent. En réponse à la crise de la Covid-19, le président de la République a décidé d’augmenter la contribution française à l’OMS de 50 millions d’euros sur la période 2020-2021, de consacrer 350 millions d’euros de crédits budgétaires à notre contribution à GAVI sur la période 2021-2026 (dont 100 millions d’euros conditionnés à la découverte d’un vaccin contre la Covid-19) et de verser un soutien additionnel de 10 millions d’euros à l’organisation internationale Unitaid, dont la France est le premier contributeur traditionnel. L’ensemble de ces engagements nous permet d’estimer la part de l’APD multilatérale de la France au secteur de la santé à 71,8 % des engagements multilatéraux en 2022, soit près de 906 millions d’euros, illustrant l’ensemble des efforts français mis en œuvre en soutien aux systèmes de santé.
 
-### INDICATEUR
+### INDICATEUR 1.3 – Part des crédits du programme et des taxes destinés à des pays prioritaires
 
 <!-- tableau id=p076-t665 pages=76 -->
-1.3 – Part des crédits du programme et des taxes destinés à des pays prioritaires (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2250,10 +2250,10 @@ Le partenariat avec les organisations de la société civile, dont l'expertise e
 
 La loi de programmation relative au développement solidaire et à la lutte contre les inégalités mondiales, votée le 13 juillet 2021, consacre dans son article 1er «le rôle des sociétés civiles dans toute leur diversité» ainsi que l’allocation de montants alloués à des projets de développement mis en œuvre par la société civile «en vue d’atteindre, en 2022, le double du montant constaté en 2017». Elle consacre également, en son titre VIII, le droit d’initiative des organisations de la société civile et réaffirme leur rôle comme acteur de mise en œuvre de l’APD.
 
-### INDICATEUR
+### INDICATEUR 2.1 – Part de l'APD bilatérale française transitant par la société civile dans l'APD bilatérale française totale
 
 <!-- tableau id=p078-t420 pages=78 -->
-2.1 – Part de l'APD bilatérale française transitant par la société civile dans l'APD bilatérale française totale (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2279,10 +2279,10 @@ Paradoxalement, l’évolution rapide de la trajectoire conduit néanmoins l’i
 
 La trajectoire 2017-2022 devait permettre à cette aide bilatérale d’atteindre 560 M€ en 2021, la trajectoire déjà observée depuis laissant penser que l’aide transitant par les OSC pourrait atteindre 575 M€ cette année. La réponse française à la crise sanitaire et à ses conséquences s’est en effet en partie appuyée sur les OSC. A titre d’exemple, 20 millions d’euros ont ainsi été dégagés de manière additionnelle dans le cadre de la lutte contre la Covid-19 au profit des OSC, et de manière plus large, l’initiative «Santé en Commun» mise en œuvre par l’AFD, consacre également le rôle des organisations de la société civile comme acteurs de mise en œuvre de l’aide publique au développement.
 
-### INDICATEUR
+### INDICATEUR 2.2 – Evolution de l'APD support transitant par les collectivités territoriales françaises
 
 <!-- tableau id=p079-t286 pages=79 -->
-2.2 – Evolution de l'APD support transitant par les collectivités territoriales françaises (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2348,10 +2348,10 @@ A fin juillet 2021, la DAECT aura engagé 10 545 730 € pour le cofinancemen
 
 L’impact des nouveaux outils, la politique de mutualisation et de promotion de l’expertise territoriale française et les engagements pluriannuels pris dans le cadre des appels à projets permettront d’atteindre les objectifs fixés pour 2022.
 
-### INDICATEUR
+### INDICATEUR 2.3 – Volume de l'activité des opérateurs AFD et Expertise France en gestion déléguée par l'Union européenne
 
 <!-- tableau id=p080-t533 pages=80 -->
-2.3 – Volume de l'activité des opérateurs AFD et Expertise France en gestion déléguée par l'Union européenne (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2405,10 +2405,10 @@ Les prévisions 2021 (100 M€) et 2022 (134 M€) correspondent aux objectifs
 
 Le Fonds européen de développement (FED) représente environ la moitié des crédits de paiement du programme 209. Cet objectif vise à refléter la capacité d’entraînement de la France sur la politique européenne de développement.
 
-### INDICATEUR
+### INDICATEUR 3.1 – Part des versements du FED sur les priorités stratégiques françaises
 
 <!-- tableau id=p082-t266 pages=82 -->
-3.1 – Part des versements du FED sur les priorités stratégiques françaises (du point de vue du citoyen)
+(du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2486,10 +2486,10 @@ Parmi les versements réalisés en 2021 à ce stade6, on peut noter le soutien a
 
 Le CICID de février 2018 appelle à un meilleur contrôle des coûts de l'aide, à travers la création d'un observatoire des coûts. Des travaux ont été engagés dès 2018 par les ministères concernés en vue de mieux mesurer les frais de gestion de l'aide en fonction des canaux utilisés par l'APD et d'en maîtriser l'évolution.
 
-### INDICATEUR
+### INDICATEUR 4.1 – Part de la rémunération sur les projets gérés par l'AFD
 
 <!-- tableau id=p084-t440 pages=84 -->
-4.1 – Part de la rémunération sur les projets gérés par l'AFD (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2515,10 +2515,10 @@ En ce qui concerne la prévision en 2022, le chiffre de 7,13 % met en relief un
 <!-- p. 85 -->
 <!-- entete-page: PLF 2022 OBJECTIFS ET INDICATEURS DE PERFORMANCE Solidarité à l'égard des pays en développement Programme n° 209 85 -->
 
-### INDICATEUR
+### INDICATEUR 4.2 – Frais de gestion du programme 209
 
 <!-- tableau id=p085-t163 pages=85 -->
-4.2 – Frais de gestion du programme 209 (du point de vue du contribuable)
+(du point de vue du contribuable)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |

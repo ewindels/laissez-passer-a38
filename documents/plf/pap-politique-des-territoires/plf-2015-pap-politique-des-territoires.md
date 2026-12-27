@@ -2337,9 +2337,9 @@ Le revenu par unité de consommation est un indicateur qui permet mesurer la pr�
 
 ### INDICATEUR 3.1 : Rapport entre le revenu fiscal moyen par unité de consommation des QPV et celui de leurs agglomérations
 
+<!-- tableau id=p091-t392 pages=91 -->
 (du point de vue de l’usager)
 
-<!-- tableau id=p091-t392 pages=91 -->
 indicateur de la mission
 
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée | 2015 Prévision | 2017 Cible |

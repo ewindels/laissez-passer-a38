@@ -392,9 +392,9 @@ OBJECTIF 3 Apporter une attention particulière à une répartition équilibrée
 
 ### INDICATEUR 1.1 : Licences délivrées par les fédérations sportives : nombre et taux par publics prioritaires
 
+<!-- tableau id=p020-t277 pages=20 -->
 (du point de vue de l’usager)
 
-<!-- tableau id=p020-t277 pages=20 -->
 indicateur de la mission
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée PAP 2014 | 2013 Réalisation | 2015 Cible PAP 2013 |
@@ -683,9 +683,9 @@ Si l’indicateur basé sur l’agrégation du nombre d’équipements du panel 
 
 ### INDICATEUR 4.1 : Rang sportif de la France
 
+<!-- tableau id=p027-t461 pages=27 -->
 (du point de vue du citoyen)
 
-<!-- tableau id=p027-t461 pages=27 -->
 indicateur de la mission
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée PAP 2014 | 2013 Réalisation | 2016 Cible PAP 2013 |
@@ -2900,9 +2900,9 @@ Mission agréée : mission (poste) qui a reçu l’agrément de l’Agence du se
 
 ### INDICATEUR 1.2 : Part des jeunes engagés dans le service civique et peu ou pas diplômés
 
+<!-- tableau id=p089-t475 pages=89 -->
 (du point de vue de l’usager)
 
-<!-- tableau id=p089-t475 pages=89 -->
 indicateur de la mission
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée PAP 2014 | 2013 Réalisation | 2015 Cible PAP 2013 |
