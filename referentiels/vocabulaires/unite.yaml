@@ -51,3 +51,19 @@ valeurs:
     nom: Véhicule
   gramme-de-co2-par-kilometre:
     nom: Gramme de CO2 par kilomètre
+  allocataire:
+    nom: Allocataire
+    # un foyer compte pour un
+  adulte:
+    nom: Adulte
+    # l'allocataire et son conjoint
+  personne:
+    nom: Personne
+  salarie:
+    nom: Salarié
+  retraite:
+    nom: Retraité
+  tonne:
+    nom: Tonne
+  litre-d-alcool-pur-par-habitant:
+    nom: Litre d'alcool pur par habitant de 15 ans et plus

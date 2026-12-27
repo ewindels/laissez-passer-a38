@@ -1,0 +1,20 @@
+cle: produit
+sens: le produit consommé ou vendu
+absent: la valeur ne porte pas sur un produit
+valeurs:
+  boissons-alcoolisees:
+    nom: Ensemble des boissons alcoolisées
+  vins:
+    nom: Vins
+  bieres:
+    nom: Bières
+  spiritueux:
+    nom: Spiritueux
+  tabacs:
+    nom: Ensemble des produits du tabac
+  cigarettes:
+    nom: Cigarettes
+  tabac-a-rouler:
+    nom: Tabac à rouler
+  autres-tabacs:
+    nom: Autres tabacs

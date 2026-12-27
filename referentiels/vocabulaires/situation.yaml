@@ -1,0 +1,22 @@
+cle: situation
+sens: la part des allocataires d'une prestation que compte la valeur
+absent: tous les allocataires
+valeurs:
+  majore:
+    nom: Avec majoration pour isolement
+  jeune:
+    nom: RSA « jeune actif »
+  sans-prime-d-activite:
+    nom: RSA sans prime d'activité (« RSA seul »)
+  avec-prime-d-activite:
+    nom: RSA avec prime d'activité
+  sans-rsa:
+    nom: Prime d'activité sans RSA (« prime d'activité seule »)
+  socle-seul:
+    nom: RSA socle sans RSA activité (avant 2016)
+  socle-et-activite:
+    nom: RSA socle et RSA activité (avant 2016)
+  sans-rsa-socle:
+    nom: RSA activité sans RSA socle (« RSA activité seul »)
+  non-majore:
+    nom: Sans majoration pour isolement

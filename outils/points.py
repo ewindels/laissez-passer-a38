@@ -24,6 +24,7 @@ NUM_DOT = re.compile(r"^[−–\-+]? ?\d+\.\d+$")
 NUM_POINTS = re.compile(r"^[−–\-+]?\d{1,3}(?:\.\d{3}){2,}$")
 NUM_POINT = re.compile(r"^[−–\-+]?\d{1,3}\.\d{3}$")
 NOTE_FIN = re.compile(r"(?:\s*\([^)]*\)|\s*\*+)+$")
+EUROS_FIN = re.compile(r"(?<=\d)\s*(?:Md|M|k)?€$")  # « 6,4 Md€ » : l'échelle est dans le facteur du point
 COMPARATEURS = (
     (re.compile(r"^(?:>=|≥|⩾)\s*"), "superieur-ou-egal"),
     (re.compile(r"^(?:<=|≤|⩽)\s*"), "inferieur-ou-egal"),
@@ -70,7 +71,7 @@ def extraire_valeur_debut(texte, points=False):
 
 
 def extraire_valeur(cellule, points=False):
-    """`(nombre, comparateur)` lus dans une cellule (« >1 », « 19.7 », « \\+4% », « 1 (provisoire) »), ou `(None, None)`."""
+    """`(nombre, comparateur)` lus dans une cellule (« >1 », « 19.7 », « \\+4% », « 1 (provisoire) », « 6,4 Md€ »), ou `(None, None)`."""
     c = (cellule or "").strip()
     comp = None
     for motif, nom in COMPARATEURS:
@@ -79,7 +80,7 @@ def extraire_valeur(cellule, points=False):
             comp = nom
             c = c[m.end():].strip()
             break
-    c = NOTE_FIN.sub("", c).strip()
+    c = EUROS_FIN.sub("", NOTE_FIN.sub("", c).strip())
     if c.endswith("%"):
         c = c[:-1].strip()
     if c.startswith((r"\+", r"\-")):
@@ -460,7 +461,7 @@ def _rattachement(tags, voc):
 
 def tolerance(brut, k):
     """La moitié du dernier chiffre imprimé, dans l'unité canonique."""
-    c = NOTE_FIN.sub("", (brut or "").strip()).strip()
+    c = EUROS_FIN.sub("", NOTE_FIN.sub("", (brut or "").strip()).strip())
     m = re.search(r"[.,](\d+)\s*%?\s*$", c)
     return 0.5 * 10 ** -(len(m.group(1)) if m else 0) * k
 

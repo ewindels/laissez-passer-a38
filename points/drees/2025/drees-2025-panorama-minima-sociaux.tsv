@@ -1,0 +1,134 @@
+tableau	rangee	colonne	valeur	facteur	tags
+p013-t079	*	*			statut:realisation
+p013-t079	*	1			exercice:2023 grandeur:beneficiaires unite:allocataire
+p013-t079	*	2			exercice:2024 grandeur:beneficiaires unite:allocataire
+p013-t079	*	6			exercice:2023 grandeur:depense unite:euro
+p013-t079	*	8			exercice:2023 grandeur:montant-mensuel-moyen unite:euro
+p013-t079	0	*			prestation:rsa
+p013-t079	1	*			prestation:allocation-adultes-handicapes
+p013-t079	2	*			prestation:minimum-vieillesse
+p013-t079	3	*			prestation:allocation-de-solidarite-specifique
+p013-t079	4	*			prestation:allocation-pour-demandeur-d-asile
+p013-t079	5	*			prestation:allocation-supplementaire-d-invalidite
+p013-t079	6	*			prestation:revenu-de-solidarite
+p013-t079	8	*			prestation:allocation-des-travailleurs-independants
+p013-t079	9	*			prestation:allocation-temporaire-d-attente
+p013-t079	10	*			prestation:aide-a-la-vie-familiale-et-sociale
+p013-t079	11	*			prestation:allocation-equivalent-retraite
+p013-t079	13	*			prestation:minima-sociaux
+p013-t079	17	*			prestation:prime-d-activite
+p013-t079	0	1	1849700	1000	
+p013-t079	0	2	1840200	1000	
+p013-t079	0	6	12218000000	1000000	
+p013-t079	0	8	549		
+p013-t079	1	1	1352800	1000	
+p013-t079	1	2	1397800	1000	
+p013-t079	1	6	12717000000	1000000	
+p013-t079	1	8	811		
+p013-t079	2	1	723000	1000	
+p013-t079	2	2	752800	1000	
+p013-t079	2	6	4109000000	1000000	
+p013-t079	2	8	484		
+p013-t079	3	1	253100	1000	
+p013-t079	3	2	265000	1000	
+p013-t079	3	6	1727000000	1000000	
+p013-t079	3	8	552		
+p013-t079	4	1	107000	1000	
+p013-t079	4	2	86700	1000	
+p013-t079	4	6	448000000	1000000	
+p013-t079	4	8	335		
+p013-t079	5	1	66100	1000	
+p013-t079	5	2	66900	1000	
+p013-t079	5	6	301000000	1000000	
+p013-t079	5	8	373		
+p013-t079	6	1	6700	1000	
+p013-t079	6	2	6300	1000	
+p013-t079	6	6	47000000	1000000	
+p013-t079	6	8	568		
+p013-t079	7	6	51000000	1000000	prestation:allocation-veuvage
+p013-t079	8	1	600	1000	
+p013-t079	8	2	700	1000	
+p013-t079	8	6	5000000	1000000	
+p013-t079	8	8	794		
+p013-t079	9	1	200	1000	
+p013-t079	9	2	100	1000	
+p013-t079	9	6	1000000	1000000	
+p013-t079	10	1	100	1000	
+p013-t079	10	2	200	1000	
+p013-t079	11	1	0	1000	
+p013-t079	11	2	0	1000	
+p013-t079	11	6	0	1000000	
+p013-t079	12	1	4359200	1000	prestation:minima-sociaux-allocations
+p013-t079	12	2	4416800	1000	prestation:minima-sociaux-allocations
+p013-t079	12	6	31625000000	1000000	prestation:minima-sociaux
+p013-t079	13	1	4196600	1000	
+p013-t079	13	2	4252000	1000	
+p013-t079	13	8	629		
+p013-t079	17	1	4683700	1000	
+p013-t079	17	2	4812900	1000	
+p013-t079	17	6	10545000000	1000000	
+p013-t079	17	8	186		
+p072-t078	*	*			exercice:2023 grandeur:beneficiaires statut:realisation unite:allocataire
+p072-t078	0	1	1849700		prestation:rsa
+p072-t078	1	1	1352800		prestation:allocation-adultes-handicapes
+p072-t078	3	1	723000		prestation:minimum-vieillesse
+p072-t078	4	1	253100		prestation:allocation-de-solidarite-specifique
+p072-t078	5	1	107000		prestation:allocation-pour-demandeur-d-asile
+p072-t078	6	1	66100		prestation:allocation-supplementaire-d-invalidite
+p072-t078	7	1	6700		prestation:revenu-de-solidarite
+p072-t078	9	1	600		prestation:allocation-des-travailleurs-independants
+p072-t078	10	1	200		prestation:allocation-temporaire-d-attente
+p072-t078	11	1	100		prestation:aide-a-la-vie-familiale-et-sociale
+p072-t078	12	1	10		prestation:allocation-equivalent-retraite
+p072-t078	13	1	4359200		prestation:minima-sociaux-allocations
+p072-t078	14	1	4196600		prestation:minima-sociaux
+p080-t189	*	*			exercice:2023 statut:realisation
+p080-t189	*	1			grandeur:beneficiaires unite:allocataire
+p080-t189	*	3			grandeur:depense unite:euro
+p080-t189	*	6			grandeur:montant-mensuel-moyen unite:euro
+p080-t189	0	*			prestation:rsa
+p080-t189	1	*			prestation:allocation-adultes-handicapes
+p080-t189	2	*			prestation:minimum-vieillesse
+p080-t189	3	*			prestation:allocation-de-solidarite-specifique
+p080-t189	4	*			prestation:allocation-pour-demandeur-d-asile
+p080-t189	5	*			prestation:allocation-supplementaire-d-invalidite
+p080-t189	6	*			prestation:revenu-de-solidarite
+p080-t189	8	*			prestation:allocation-des-travailleurs-independants
+p080-t189	9	*			prestation:allocation-temporaire-d-attente
+p080-t189	10	*			prestation:allocation-equivalent-retraite
+p080-t189	0	1	1849700		
+p080-t189	0	3	12218000000	1000000	
+p080-t189	0	6	549		
+p080-t189	1	1	1352800		
+p080-t189	1	3	12717000000	1000000	
+p080-t189	1	6	811		
+p080-t189	2	1	723000		
+p080-t189	2	3	4109000000	1000000	
+p080-t189	2	6	484		
+p080-t189	3	1	253100		
+p080-t189	3	3	1727000000	1000000	
+p080-t189	3	6	552		
+p080-t189	4	1	107000		
+p080-t189	4	3	448000000	1000000	
+p080-t189	4	6	335		
+p080-t189	5	1	66100		
+p080-t189	5	3	301000000	1000000	
+p080-t189	5	6	373		
+p080-t189	6	1	6700		
+p080-t189	6	3	47000000	1000000	
+p080-t189	6	6	568		
+p080-t189	7	3	51000000	1000000	prestation:allocation-veuvage
+p080-t189	8	1	600		
+p080-t189	8	3	5000000	1000000	
+p080-t189	8	6	794		
+p080-t189	9	1	200		
+p080-t189	9	3	1000000	1000000	
+p080-t189	10	1	10		
+p080-t189	10	3	0	1000000	
+p080-t189	11	3	31625000000	1000000	prestation:minima-sociaux
+p185-t245	*	*			exercice:2023 grandeur:taux-de-sortie statut:realisation unite:pourcentage
+p185-t245	8	2	26.6		prestation:rsa situation:non-majore
+p185-t245	8	3	22.6		prestation:rsa situation:majore
+p185-t245	8	4	26.1		prestation:rsa
+p185-t245	8	5	29.8		prestation:allocation-de-solidarite-specifique
+p185-t245	8	6	4.5		prestation:allocation-adultes-handicapes

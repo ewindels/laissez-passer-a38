@@ -1,0 +1,28 @@
+tableau	rangee	colonne	valeur	facteur	tags
+p103-t286	*	*			administration:robss grandeur:cout statut:realisation unite:euro
+p103-t286	*	1			exercice:2005
+p103-t286	*	2			exercice:2009
+p103-t286	0	*			dispositif:reduction-generale
+p103-t286	1	*			dispositif:exoneration-allocations-familiales-regimes-speciaux
+p103-t286	2	*			dispositif:exoneration-heures-supplementaires-tepa
+p103-t286	3	*			dispositif:aide-rtt-aubry-i
+p103-t286	4	*			dispositif:reduction-temps-de-travail-robien
+p103-t286	5	*			dispositif:reduction-bas-salaires
+p103-t286	6	*			dispositif:allegement-rtt-aubry-ii
+p103-t286	7	*			categorie-exoneration:exonerations-a-vocation-generale
+p103-t286	0	1	17147000000	1000000	
+p103-t286	0	2	22357000000	1000000	
+p103-t286	1	1	30000000	1000000	
+p103-t286	1	2	26000000	1000000	
+p103-t286	2	1	0	1000000	
+p103-t286	2	2	2953000000	1000000	
+p103-t286	3	1	175000000	1000000	
+p103-t286	3	2	0	1000000	
+p103-t286	4	1	87000000	1000000	
+p103-t286	4	2	0	1000000	
+p103-t286	5	1	-11000000	1000000	
+p103-t286	5	2	0	1000000	
+p103-t286	6	1	11000000	1000000	
+p103-t286	6	2	0	1000000	
+p103-t286	7	1	17439000000	1000000	
+p103-t286	7	2	25336000000	1000000	

@@ -1,0 +1,32 @@
+tableau	rangee	colonne	valeur	facteur	tags
+p070-t126	*	*			administration:securite-sociale grandeur:cout unite:euro
+p070-t126	*	1			exercice:2019 statut:realisation
+p070-t126	*	2			exercice:2022 statut:realisation
+p070-t126	*	3			edition:2024 exercice:2023 publication:plfss statut:prevision
+p070-t126	*	4			edition:2024 exercice:2024 publication:plfss statut:prevision
+p070-t126	0	*			categorie-exoneration:allegements-generaux
+p070-t126	1	*			dispositif:reduction-generale
+p070-t126	2	*			dispositif:baisse-taux-maladie-6-points
+p070-t126	3	*			dispositif:baisse-taux-allocations-familiales
+p070-t126	0	1	57740000000	1000000000	
+p070-t126	0	2	68290000000.00001	1000000000	
+p070-t126	0	3	74900000000	1000000000	
+p070-t126	0	4	78390000000	1000000000	
+p070-t126	1	1	27850000000	1000000000	
+p070-t126	1	2	35880000000	1000000000	
+p070-t126	1	3	40210000000	1000000000	
+p070-t126	1	4	42080000000	1000000000	
+p070-t126	2	1	22160000000	1000000000	
+p070-t126	2	2	23640000000	1000000000	
+p070-t126	2	3	25360000000	1000000000	
+p070-t126	2	4	26620000000	1000000000	
+p070-t126	3	1	7730000000	1000000000	
+p070-t126	3	2	8770000000	1000000000	
+p070-t126	3	3	9320000000	1000000000	
+p070-t126	3	4	9690000000	1000000000	
+p075-t140	*	*			administration:securite-sociale categorie-exoneration:exonerations exercice:2022 grandeur:cout statut:realisation unite:euro
+p075-t140	0	1	16030000000	1000000	taille-d-entreprise:0-a-9-salaries
+p075-t140	1	1	18183000000	1000000	taille-d-entreprise:10-a-49-salaries
+p075-t140	2	1	14435000000	1000000	taille-d-entreprise:50-a-249-salaries
+p075-t140	3	1	24049000000	1000000	taille-d-entreprise:250-salaries-ou-plus
+p075-t140	4	1	72697000000	1000000	

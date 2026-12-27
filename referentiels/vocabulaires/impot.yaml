@@ -101,3 +101,31 @@ valeurs:
     motifs:
     - ^contribution exceptionnelle sur les hauts revenus\b
     - ^cehr\b
+  taxes-sur-les-tabacs:
+    nom: Taxes sur les tabacs (droit de consommation et droit de licence)
+  droit-de-consommation-sur-les-tabacs:
+    nom: Droit de consommation sur les tabacs (accise)
+  droit-de-licence-des-debitants-de-tabac:
+    nom: Droit de licence sur la rémunération des débitants de tabac
+  taxes-sur-les-boissons-alcooliques:
+    nom: Prélèvements sur les boissons alcooliques, bières et boissons non alcoolisées comprises
+  taxes-sur-les-alcools-et-les-boissons:
+    nom: Taxes sur les alcools et sur les boissons non alcoolisées, sucrées et édulcorées
+  cotisation-de-securite-sociale-sur-les-alcools:
+    nom: Cotisation de solidarité sur les boissons alcooliques (cotisation de sécurité sociale)
+  droit-sur-les-vins:
+    nom: Droit de circulation sur les vins, cidres, poirés et hydromels
+  droit-sur-les-produits-intermediaires:
+    nom: Droit sur les produits intermédiaires
+  droit-sur-les-bieres-et-boissons-non-alcoolisees:
+    nom: Droit sur les bières et les boissons non alcoolisées
+  droit-de-consommation-sur-les-alcools:
+    nom: Droit de consommation sur les alcools
+  taxe-soda:
+    nom: Contributions sur les boissons sucrées et édulcorées (« taxe soda »)
+  contribution-sur-les-boissons-sucrees:
+    nom: Contribution sur les boissons avec sucres ajoutés
+  contribution-sur-les-boissons-edulcorees:
+    nom: Contribution sur les boissons avec édulcorants
+  taxes-comportementales:
+    nom: Taxes sur le tabac, l'alcool et les boissons sucrées et édulcorées

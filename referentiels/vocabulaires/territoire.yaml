@@ -1,0 +1,8 @@
+cle: territoire
+sens: le territoire que couvre la valeur
+absent: la France entière, au sens de la source
+valeurs:
+  france-metropolitaine:
+    nom: France métropolitaine
+  france-continentale:
+    nom: France continentale (métropole sans la Corse)
