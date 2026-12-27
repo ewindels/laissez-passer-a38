@@ -1,0 +1,57 @@
+tableau	rangee	colonne	valeur	facteur	tags
+p050-t254	*	*			budget:budget-general exercice:2023 mission:investir-pour-la-france-de-2030 programme:p422 unite:euro
+p050-t254	*	2			grandeur:ae titre:t2
+p050-t254	*	3			grandeur:ae titre:hors-t2
+p050-t254	*	4			grandeur:ae
+p050-t254	*	5			grandeur:cp titre:t2
+p050-t254	*	6			grandeur:cp titre:hors-t2
+p050-t254	*	7			grandeur:cp
+p050-t254	0	*			action:p422-01 etape:lfi fonds-de-concours:inclus
+p050-t254	1	*			action:p422-01 etape:execution
+p050-t254	2	*			action:p422-02 etape:lfi fonds-de-concours:inclus
+p050-t254	3	*			action:p422-02 etape:execution
+p050-t254	4	*			action:p422-03 etape:lfi
+p050-t254	5	*			action:p422-03 etape:execution
+p050-t254	6	*			action:p422-04 etape:lfi fonds-de-concours:inclus
+p050-t254	7	*			action:p422-04 etape:execution
+p050-t254	8	*			action:p422-05 etape:lfi
+p050-t254	9	*			action:p422-05 etape:execution
+p050-t254	10	*			etape:lfi
+p050-t254	13	*			etape:execution
+p050-t254	0	4	0		
+p050-t254	0	7	0		
+p050-t254	1	4	0		
+p050-t254	1	7	0		
+p050-t254	2	4	0		
+p050-t254	2	7	0		
+p050-t254	3	4	0		
+p050-t254	3	7	0		
+p050-t254	4	4	0		fonds-de-concours:inclus
+p050-t254	4	6	20000000		
+p050-t254	4	7	20000000		fonds-de-concours:inclus
+p050-t254	5	3	9100000		
+p050-t254	5	4	9100000		
+p050-t254	5	6	29100000		
+p050-t254	5	7	29100000		
+p050-t254	6	4	0		
+p050-t254	6	7	0		
+p050-t254	7	4	0		
+p050-t254	7	7	0		
+p050-t254	8	4	0		fonds-de-concours:inclus
+p050-t254	8	6	13000000		
+p050-t254	8	7	13000000		fonds-de-concours:inclus
+p050-t254	9	4	0		
+p050-t254	9	6	13000000		
+p050-t254	9	7	13000000		
+p050-t254	10	2	0		
+p050-t254	10	3	0		
+p050-t254	10	4	0		
+p050-t254	10	5	0		
+p050-t254	10	6	33000000		
+p050-t254	10	7	33000000		
+p050-t254	13	2	0		
+p050-t254	13	3	9100000		
+p050-t254	13	4	9100000		
+p050-t254	13	5	0		
+p050-t254	13	6	42100000		
+p050-t254	13	7	42100000		

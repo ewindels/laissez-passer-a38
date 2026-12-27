@@ -1,0 +1,210 @@
+tableau	rangee	colonne	valeur	facteur	tags
+p030-t254	*	*			budget:budget-general exercice:2023 mission:conseil-et-controle-de-l-etat programme:p165 unite:euro
+p030-t254	*	2			grandeur:ae titre:t2
+p030-t254	*	3			grandeur:ae titre:hors-t2
+p030-t254	*	4			grandeur:ae
+p030-t254	*	5			grandeur:cp titre:t2
+p030-t254	*	6			grandeur:cp titre:hors-t2
+p030-t254	*	7			grandeur:cp
+p030-t254	0	*			action:p165-01 etape:lfi
+p030-t254	1	*			action:p165-01 etape:execution
+p030-t254	2	*			action:p165-02 etape:lfi
+p030-t254	3	*			action:p165-02 etape:execution
+p030-t254	4	*			action:p165-03 etape:lfi
+p030-t254	5	*			action:p165-03 etape:execution
+p030-t254	6	*			action:p165-04 etape:lfi
+p030-t254	7	*			action:p165-04 etape:execution
+p030-t254	8	*			action:p165-05 etape:lfi
+p030-t254	9	*			action:p165-05 etape:execution
+p030-t254	10	*			action:p165-06 etape:lfi
+p030-t254	11	*			action:p165-06 etape:execution
+p030-t254	12	*			action:p165-07 etape:lfi
+p030-t254	13	*			action:p165-07 etape:execution
+p030-t254	14	*			etape:lfi
+p030-t254	17	*			etape:execution
+p030-t254	0	2	31843245		
+p030-t254	0	4	31866112		fonds-de-concours:inclus
+p030-t254	0	5	31843245		
+p030-t254	0	7	31866112		fonds-de-concours:inclus
+p030-t254	1	2	32471841		
+p030-t254	1	3	810		
+p030-t254	1	4	32472651		
+p030-t254	1	5	32471841		
+p030-t254	1	6	810		
+p030-t254	1	7	32472651		
+p030-t254	2	2	59606950		
+p030-t254	2	4	59606950		fonds-de-concours:inclus
+p030-t254	2	5	59606950		
+p030-t254	2	7	59606950		fonds-de-concours:inclus
+p030-t254	3	2	55675098		
+p030-t254	3	3	18		
+p030-t254	3	4	55675116		
+p030-t254	3	5	55675098		
+p030-t254	3	6	18		
+p030-t254	3	7	55675116		
+p030-t254	4	2	189628980		
+p030-t254	4	4	189628980		fonds-de-concours:inclus
+p030-t254	4	5	189628980		
+p030-t254	4	7	189628980		fonds-de-concours:inclus
+p030-t254	5	2	195093309		
+p030-t254	5	3	0		
+p030-t254	5	4	195093309		
+p030-t254	5	5	195093309		
+p030-t254	5	7	195093309		
+p030-t254	6	2	16760013		
+p030-t254	6	4	16760013		fonds-de-concours:inclus
+p030-t254	6	5	16760013		
+p030-t254	6	7	16760013		fonds-de-concours:inclus
+p030-t254	7	2	15616965		
+p030-t254	7	4	15616965		
+p030-t254	7	5	15616965		
+p030-t254	7	7	15616965		
+p030-t254	8	2	12708723		
+p030-t254	8	4	12708723		fonds-de-concours:inclus
+p030-t254	8	5	12708723		
+p030-t254	8	7	12708723		fonds-de-concours:inclus
+p030-t254	9	2	12592601		
+p030-t254	9	4	12592601		
+p030-t254	9	5	12592601		
+p030-t254	9	7	12592601		
+p030-t254	10	2	48123806		
+p030-t254	10	3	205229695		
+p030-t254	10	4	253530634		fonds-de-concours:inclus
+p030-t254	10	5	48123806		
+p030-t254	10	6	118362235		
+p030-t254	10	7	166663174		fonds-de-concours:inclus
+p030-t254	11	2	46864849		
+p030-t254	11	3	115369480		
+p030-t254	11	4	162234330		
+p030-t254	11	5	46864849		
+p030-t254	11	6	100490282		
+p030-t254	11	7	147355131		
+p030-t254	12	2	47987866		
+p030-t254	12	4	47987866		fonds-de-concours:inclus
+p030-t254	12	5	47987866		
+p030-t254	12	7	47987866		fonds-de-concours:inclus
+p030-t254	13	2	42486781		
+p030-t254	13	4	42486781		
+p030-t254	13	5	42486781		
+p030-t254	13	7	42486781		
+p030-t254	14	2	406659583		
+p030-t254	14	3	205229695		
+p030-t254	14	4	611889278		
+p030-t254	14	5	406659583		
+p030-t254	14	6	118362235		
+p030-t254	14	7	525021818		
+p030-t254	17	2	400801444		
+p030-t254	17	3	115370308		
+p030-t254	17	4	516171753		
+p030-t254	17	5	400801444		
+p030-t254	17	6	100491110		
+p030-t254	17	7	501292554		
+p089-t254	*	*			budget:budget-general exercice:2023 mission:conseil-et-controle-de-l-etat programme:p164 unite:euro
+p089-t254	*	2			grandeur:ae titre:t2
+p089-t254	*	3			grandeur:ae titre:hors-t2
+p089-t254	*	4			grandeur:ae
+p089-t254	*	5			grandeur:cp titre:t2
+p089-t254	*	6			grandeur:cp titre:hors-t2
+p089-t254	*	7			grandeur:cp
+p089-t254	0	*			action:p164-21 etape:lfi
+p089-t254	1	*			action:p164-21 etape:execution
+p089-t254	2	*			action:p164-22 etape:lfi
+p089-t254	3	*			action:p164-22 etape:execution
+p089-t254	4	*			action:p164-23 etape:lfi
+p089-t254	5	*			action:p164-23 etape:execution
+p089-t254	6	*			action:p164-24 etape:lfi
+p089-t254	7	*			action:p164-24 etape:execution
+p089-t254	8	*			action:p164-25 etape:lfi
+p089-t254	9	*			action:p164-25 etape:execution
+p089-t254	10	*			action:p164-26 etape:lfi
+p089-t254	11	*			action:p164-26 etape:execution
+p089-t254	12	*			action:p164-27 etape:lfi
+p089-t254	13	*			action:p164-27 etape:execution
+p089-t254	14	*			action:p164-28 etape:lfi
+p089-t254	15	*			action:p164-28 etape:execution
+p089-t254	16	*			etape:lfi
+p089-t254	19	*			etape:execution
+p089-t254	0	2	48793718		
+p089-t254	0	3	430000		
+p089-t254	0	4	53686718		fonds-de-concours:inclus
+p089-t254	0	5	48793718		
+p089-t254	0	6	430000		
+p089-t254	0	7	53686718		fonds-de-concours:inclus
+p089-t254	1	2	43567451		
+p089-t254	1	3	2607704		
+p089-t254	1	4	46175155		
+p089-t254	1	5	43567451		
+p089-t254	1	6	2521253		
+p089-t254	1	7	46088704		
+p089-t254	2	2	18013299		
+p089-t254	2	4	18013299		fonds-de-concours:inclus
+p089-t254	2	5	18013299		
+p089-t254	2	7	18013299		fonds-de-concours:inclus
+p089-t254	3	2	17184939		
+p089-t254	3	4	17184939		
+p089-t254	3	5	17184939		
+p089-t254	3	7	17184939		
+p089-t254	4	2	68085012		
+p089-t254	4	4	68085012		fonds-de-concours:inclus
+p089-t254	4	5	68085012		
+p089-t254	4	7	68085012		fonds-de-concours:inclus
+p089-t254	5	2	64746073		
+p089-t254	5	4	64746073		
+p089-t254	5	5	64746073		
+p089-t254	5	7	64746073		
+p089-t254	6	2	39392213		
+p089-t254	6	4	39392213		fonds-de-concours:inclus
+p089-t254	6	5	39392213		
+p089-t254	6	7	39392213		fonds-de-concours:inclus
+p089-t254	7	2	37516416		
+p089-t254	7	4	37516416		
+p089-t254	7	5	37516416		
+p089-t254	7	7	37516416		
+p089-t254	8	2	8169233		
+p089-t254	8	4	8169233		fonds-de-concours:inclus
+p089-t254	8	5	8169233		
+p089-t254	8	7	8169233		fonds-de-concours:inclus
+p089-t254	9	2	7503283		
+p089-t254	9	4	7503283		
+p089-t254	9	5	7503283		
+p089-t254	9	7	7503283		
+p089-t254	10	2	5270958		
+p089-t254	10	4	5270958		fonds-de-concours:inclus
+p089-t254	10	5	5270958		
+p089-t254	10	7	5270958		fonds-de-concours:inclus
+p089-t254	11	2	4840828		
+p089-t254	11	4	4840828		
+p089-t254	11	5	4840828		
+p089-t254	11	7	4840828		
+p089-t254	12	2	30240801		
+p089-t254	12	3	27729926		
+p089-t254	12	4	58086727		fonds-de-concours:inclus
+p089-t254	12	5	30240801		
+p089-t254	12	6	27700436		
+p089-t254	12	7	58057237		fonds-de-concours:inclus
+p089-t254	13	2	37879478		
+p089-t254	13	3	26547431		
+p089-t254	13	4	64426909		
+p089-t254	13	5	37879478		
+p089-t254	13	6	28941113		
+p089-t254	13	7	66820592		
+p089-t254	14	2	1320333		
+p089-t254	14	4	1320333		fonds-de-concours:inclus
+p089-t254	14	5	1320333		
+p089-t254	14	7	1320333		fonds-de-concours:inclus
+p089-t254	15	2	1272333		
+p089-t254	15	4	1272333		
+p089-t254	15	5	1272333		
+p089-t254	15	7	1272333		
+p089-t254	16	2	219285567		
+p089-t254	16	3	28159926		
+p089-t254	16	4	247445493		
+p089-t254	16	5	219285567		
+p089-t254	16	6	28130436		
+p089-t254	16	7	247416003		
+p089-t254	19	2	214510802		
+p089-t254	19	3	29155135		
+p089-t254	19	4	243665937		
+p089-t254	19	5	214510802		
+p089-t254	19	6	31462366		
+p089-t254	19	7	245973169		
