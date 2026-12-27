@@ -24,7 +24,7 @@ NUM_DOT = re.compile(r"^[−–\-+]? ?\d+\.\d+$")
 NUM_POINTS = re.compile(r"^[−–\-+]?\d{1,3}(?:\.\d{3}){2,}$")
 NUM_POINT = re.compile(r"^[−–\-+]?\d{1,3}\.\d{3}$")
 NOTE_FIN = re.compile(r"(?:\s*\([^)]*\)|\s*\*+)+$")
-EUROS_FIN = re.compile(r"(?<=\d)\s*(?:Md|M|k)?€$")  # « 6,4 Md€ » : l'échelle est dans le facteur du point
+EUROS_FIN = re.compile(r"(?<=\d)\s*(?:Md|M|k)?\s?€$")  # « 6,4 Md€ », « 46 M € » : l'échelle est dans le facteur du point
 COMPARATEURS = (
     (re.compile(r"^(?:>=|≥|⩾)\s*"), "superieur-ou-egal"),
     (re.compile(r"^(?:<=|≤|⩽)\s*"), "inferieur-ou-egal"),

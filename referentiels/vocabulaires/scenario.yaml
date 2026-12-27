@@ -1,6 +1,15 @@
 cle: scenario
-sens: l'hypothèse d'une prévision, quand la source en donne une autre que la prévision retenue
+sens: l'hypothèse d'une prévision ou d'une reconstitution, quand la source en donne une autre que la valeur retenue
 absent: la prévision retenue par le texte, ou une valeur qui n'est pas une prévision
 valeurs:
   tendanciel:
     nom: Tendanciel (évolution spontanée, avant les mesures du texte)
+  sans-les-35-heures:
+    nom: Sans les 35 heures
+  avec-les-35-heures:
+    nom: Avec les 35 heures
+    # la reconstitution du coût des seuls dispositifs du rapport, à comparer à « sans les 35 heures »
+  estimation-avant-la-reforme:
+    nom: Estimation avant la réforme
+  sans-la-reforme:
+    nom: Sans la réforme

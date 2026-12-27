@@ -58,10 +58,70 @@ valeurs:
   taux-de-sortie:
     nom: Taux de sortie
     # la part des allocataires d'une fin d'année qui n'ont plus de minimum social d'insertion un an après
+    # ou, pour des médecins, la part de ceux qui ont cessé d'exercer sur la période
   quantite:
     nom: Quantité
   part-de-marche:
     nom: Part de marché
+  economie:
+    nom: Économie
+    # ce qu'une mesure évite de dépenser
+  dossiers:
+    nom: Dossiers
+  part-de-la-depense:
+    nom: Part de la dépense
+    # la part que prend l'une des autres clés (financeur, soin, panier, formation, dispositif, population) dans le total
+  montant-horaire-moyen:
+    nom: Montant horaire moyen
+    # par heure de formation
+  cout-pedagogique:
+    nom: Coût pédagogique
+    # le prix des formations, quel que soit le payeur
+  taux-de-recours:
+    nom: Taux de recours
+  part-des-entrees-en-formation:
+    nom: Part des entrées en formation
+  evolution-annuelle-des-entrees-en-formation:
+    nom: Évolution annuelle des entrées en formation
+  evolution-annuelle-des-beneficiaires:
+    nom: Évolution annuelle des bénéficiaires
+  duree-annuelle-du-travail:
+    nom: Durée annuelle du travail
+  emplois-crees:
+    nom: Emplois créés
+    # en cumul depuis le début de la mesure
+  evolution-annuelle-de-la-depense:
+    nom: Évolution annuelle de la dépense
+    # en valeur, d'une année sur l'autre
+  evolution-annuelle-moyenne-de-la-depense:
+    nom: Évolution annuelle moyenne de la dépense
+    # sur la période
+  evolution-annuelle-du-volume:
+    nom: Évolution annuelle du volume
+  evolution-annuelle-des-prix:
+    nom: Évolution annuelle des prix
+  evolution-du-reste-a-charge-moyen:
+    nom: Évolution du reste à charge moyen
+    # par personne, après l'assurance maladie obligatoire, sur la période
+  part-des-volumes:
+    nom: Part des volumes
+    # en nombre d'actes ou d'équipements
+  taux-de-tiers-payant-integral:
+    nom: Taux de tiers payant intégral
+  variation-de-la-depense:
+    nom: Variation de la dépense
+    # en euros, d'une année sur l'autre ou sur la période
+  personnes-exemptees:
+    nom: Personnes exemptées
+  part-ayant-modifie-ses-achats-de-medicaments:
+    nom: Part ayant modifié ses achats de médicaments
+  taux-de-maintien:
+    nom: Taux de maintien
+    # la part des médecins présents au début de la période qui exercent encore à la fin
+  taux-d-entree:
+    nom: Taux d'entrée
+  taux-de-sortie-hors-retraite:
+    nom: Taux de sortie hors retraite
   # Pour ne pas bloquer les autres familles (à créer quand elles sont taggées) :
   # solde, emplois (ETPT), schema-d-emplois,
   # entrees, sorties, plafond, valeur-d-indicateur.

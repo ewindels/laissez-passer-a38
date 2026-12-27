@@ -1,0 +1,8 @@
+cle: portee
+sens: si l'effet d'une mesure vaut pour sa première année ou une année pleine
+absent: l'année de la clé exercice
+valeurs:
+  premiere-annee:
+    nom: Première année
+  annee-pleine:
+    nom: Année pleine

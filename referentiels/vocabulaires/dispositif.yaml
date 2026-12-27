@@ -609,3 +609,104 @@ valeurs:
     motifs:
     - ^quotient conjugal\b
     - ^qc\b
+  compte-personnel-de-formation:
+    nom: Compte personnel de formation
+  regulation-du-cpf:
+    nom: Régulation du CPF
+    # l'ensemble des mesures prises depuis 2024
+  participation-forfaitaire-au-cpf:
+    nom: Participation forfaitaire au CPF
+  plafonnement-des-droits-au-cpf:
+    nom: Plafonnement des droits au CPF
+  plafonnement-des-droits-au-cpf-repertoire-specifique:
+    nom: Plafonnement des droits au CPF, répertoire spécifique
+  plafonnement-des-droits-au-cpf-bilans-de-competences:
+    nom: Plafonnement des droits au CPF, bilans de compétences
+  ineligibilite-de-l-acre-au-cpf:
+    nom: Inéligibilité de l'Acre au CPF
+  restriction-des-permis-de-conduire-au-cpf:
+    nom: Restriction des permis de conduire au CPF
+  subvention-a-france-competences:
+    nom: Subvention à France compétences
+  allegements-generaux:
+    nom: Allègements généraux de cotisations
+  passage-aux-35-heures:
+    nom: Passage aux 35 heures
+  passage-aux-35-heures-avec-aide:
+    nom: Passage aux 35 heures, avec aide
+    # les dispositifs incitatifs : Robien, Aubry I
+  passage-aux-35-heures-sans-aide:
+    nom: Passage aux 35 heures, sans aide
+  reforme-du-100-pour-cent-sante:
+    nom: Réforme du 100 % santé
+  reforme-du-100-pour-cent-sante-bases-de-remboursement:
+    nom: Réforme du 100 % santé, bases de remboursement
+  reforme-du-100-pour-cent-sante-solde-du-prix-plafonne:
+    nom: Réforme du 100 % santé, solde du prix plafonné
+    # la différence entre le prix plafonné et la part de l'assurance maladie obligatoire
+  reforme-du-100-pour-cent-sante-hausse-du-recours:
+    nom: Réforme du 100 % santé, hausse du recours
+  franchises-medicales:
+    nom: Franchises médicales
+  participations-forfaitaires:
+    nom: Participations forfaitaires
+  franchises-et-participations-forfaitaires:
+    nom: Franchises et participations forfaitaires
+  contrat-d-aide-a-l-installation-des-medecins:
+    nom: Contrat d'aide à l'installation des médecins (Caim)
+  contrat-de-stabilisation-et-de-coordination-des-medecins:
+    nom: Contrat de stabilisation et de coordination des médecins (Coscom)
+  contrat-de-transition-pour-les-medecins:
+    nom: Contrat de transition pour les médecins (Cotram)
+  contrat-de-solidarite-territoriale-pour-les-medecins:
+    nom: Contrat de solidarité territoriale pour les médecins (CSTM)
+  aides-demographiques-de-l-assurance-maladie:
+    nom: Aides démographiques de l'assurance maladie
+    # la somme des quatre contrats Caim, Coscom, Cotram et CSTM
+  contrat-d-engagement-de-service-public:
+    nom: Contrat d'engagement de service public (CESP)
+  contrat-d-engagement-de-service-public-medecins-installes:
+    nom: Contrat d'engagement de service public, médecins installés dans l'année
+  contrat-de-debut-d-exercice:
+    nom: Contrat de début d'exercice (CDE)
+  praticien-territorial-de-medecine-generale:
+    nom: Praticien territorial de médecine générale (PTMG)
+  quatre-cents-medecins:
+    nom: Dispositif « 400 médecins »
+  exoneration-de-cotisations-des-medecins-en-zone-sous-dense:
+    nom: Exonération de cotisations des médecins en zone sous-dense
+  aides-de-l-etat-a-l-installation:
+    nom: Aides de l'État à l'installation des médecins
+  exoneration-fiscale-pdsa:
+    nom: Exonération fiscale de la permanence des soins ambulatoires (PDSA)
+  exoneration-de-benefices-zrr:
+    nom: Exonération de bénéfices en zone de revitalisation rurale (ZRR, puis FRR)
+  exoneration-de-benefices-zfu:
+    nom: Exonération de bénéfices en zone franche urbaine (ZFU-TE)
+  exoneration-de-benefices-afr:
+    nom: Exonération de bénéfices en zone d'aide à finalité régionale (AFR)
+  exoneration-de-benefices-ber:
+    nom: Exonération de bénéfices en bassin d'emploi à redynamiser (BER)
+  exoneration-de-benefices-afr-et-ber:
+    nom: Exonération de bénéfices en zone AFR et BER
+  exoneration-de-benefices-zrr-et-zfu:
+    nom: Exonération de bénéfices en ZRR et ZFU-TE
+  exonerations-de-benefices-zonees:
+    nom: Exonérations de bénéfices zonées
+    # la somme ZRR, ZFU-TE, AFR et BER
+  exonerations-zonees-et-pdsa:
+    nom: Exonérations de bénéfices zonées et permanence des soins
+  exoneration-de-cotisation-fonciere-des-entreprises:
+    nom: Exonération de cotisation foncière des entreprises
+  aides-des-zones-sanitaires:
+    nom: Aides des zones sanitaires
+  aides-des-zones-sanitaires-aux-medecins-installes:
+    nom: Aides des zones sanitaires aux médecins installés
+    # sans le CESP versé aux étudiants
+  aides-des-zones-economiques:
+    nom: Aides des zones économiques
+    # les exonérations de bénéfices zonées et celle de cotisation foncière
+  reductions-d-impot-des-medecins:
+    nom: Réductions d'impôt des médecins
+  aides-demographiques-et-reductions-d-impot:
+    nom: Aides démographiques et réductions d'impôt

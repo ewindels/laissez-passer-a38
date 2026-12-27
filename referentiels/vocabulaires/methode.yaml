@@ -8,3 +8,10 @@ valeurs:
   microsimulation:
     nom: Microsimulation
     # chiffrage contrefactuel obtenu par un modèle de microsimulation (Ines, Leximpact, POTE…)
+  estimation-contrefactuelle:
+    nom: Estimation contrefactuelle
+    # l'écart entre ce qui est constaté et une situation reconstituée sans la mesure
+  comptabilite-nationale:
+    nom: Comptabilité nationale
+  enquete-sur-les-forces-de-travail:
+    nom: Enquête sur les forces de travail

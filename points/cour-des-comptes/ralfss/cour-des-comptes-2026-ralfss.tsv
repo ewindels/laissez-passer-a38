@@ -1,4 +1,59 @@
 tableau	rangee	colonne	valeur	facteur	tags
+p180-t197	*	*			dispositif:franchises-et-participations-forfaitaires statut:realisation unite:personne
+p180-t197	1	1	627000		grandeur:personnes-exemptees population:femmes-enceintes
+p180-t197	2	1	466000		grandeur:personnes-exemptees population:beneficiaires-de-l-aide-medicale-d-etat
+p180-t197	4	1	14007000		grandeur:personnes-exemptees population:enfants
+p180-t197	5	1	7440000		grandeur:personnes-exemptees population:beneficiaires-de-la-c2s
+p180-t197	6	1	217000		grandeur:personnes-exemptees population:assures-de-mayotte
+p180-t197	7	1	70000		grandeur:personnes-exemptees population:assures-du-regime-minier
+p180-t197	8	1	1400		grandeur:personnes-exemptees population:titulaires-d-une-pension-militaire-d-invalidite
+p180-t197	11	1	48000000		grandeur:redevables
+p180-t408	*	*			grandeur:depense statut:realisation unite:euro
+p180-t408	1	1	25100000000	1000000	soin:medicaments
+p180-t408	2	1	21800000000	1000000	soin:consultations-medicales
+p180-t408	3	1	16300000000	1000000	soin:actes-d-auxiliaires-medicaux
+p180-t408	4	1	6300000000	1000000	soin:transports-sanitaires
+p180-t408	5	1	3500000000	1000000	soin:analyses-biologiques
+p180-t408	6	1	73000000000	1000000	soin:soins-soumis-aux-franchises
+p180-t408	8	1	105460000000	1000000	soin:sejours-a-l-hopital
+p180-t408	9	1	31240000000	1000000	soin:medico-social
+p180-t408	10	1	8980000000	1000000	soin:dispositifs-medicaux
+p180-t408	11	1	4470000000	1000000	soin:dentistes
+p180-t408	12	1	570000000	1000000	soin:sages-femmes
+p180-t408	13	1	160000000	1000000	soin:pharmaciens-d-officine
+p180-t408	15	1	150880000000	1000000	soin:soins-exemptes-de-franchises
+p181-t380	*	*			administration:assurance-maladie-du-regime-general grandeur:economie unite:euro
+p181-t380	*	1			exercice:2019 statut:realisation
+p181-t380	*	2			exercice:2020 statut:realisation
+p181-t380	*	3			exercice:2021 statut:realisation
+p181-t380	*	4			exercice:2022 statut:realisation
+p181-t380	*	5			exercice:2023 statut:realisation
+p181-t380	*	6			exercice:2024 statut:realisation
+p181-t380	*	7			edition:2026 exercice:2025 publication:rapport statut:prevision
+p181-t380	0	*			dispositif:participations-forfaitaires
+p181-t380	1	*			dispositif:franchises-medicales
+p181-t380	2	*			dispositif:franchises-et-participations-forfaitaires
+p181-t380	0	1	589000000	1000000	
+p181-t380	0	2	599000000	1000000	
+p181-t380	0	3	691000000	1000000	
+p181-t380	0	4	664000000	1000000	
+p181-t380	0	5	637000000	1000000	
+p181-t380	0	6	927000000	1000000	
+p181-t380	0	7	1107000000	1000000	
+p181-t380	1	1	798000000	1000000	
+p181-t380	1	2	775000000	1000000	
+p181-t380	1	3	810000000	1000000	
+p181-t380	1	4	832000000	1000000	
+p181-t380	1	5	833000000	1000000	
+p181-t380	1	6	1127000000	1000000	
+p181-t380	1	7	1183000000	1000000	
+p181-t380	2	1	1387000000	1000000	
+p181-t380	2	2	1374000000	1000000	
+p181-t380	2	3	1501000000	1000000	
+p181-t380	2	4	1496000000	1000000	
+p181-t380	2	5	1470000000	1000000	
+p181-t380	2	6	2054000000	1000000	
+p181-t380	2	7	2290000000	1000000	
 p301-t208	*	*			exercice:2023 statut:realisation
 p301-t208	*	1			grandeur:beneficiaires unite:retraite
 p301-t208	*	2			grandeur:montant-mensuel-moyen unite:euro

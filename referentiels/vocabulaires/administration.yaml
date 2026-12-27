@@ -34,3 +34,7 @@ valeurs:
     motifs:
     - \baudiovisuel public\b
     - \bcompensation cap\b
+  france-competences:
+    nom: France compétences
+  assurance-maladie-du-regime-general:
+    nom: Assurance maladie du régime général

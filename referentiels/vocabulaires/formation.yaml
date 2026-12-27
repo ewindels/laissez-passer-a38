@@ -1,0 +1,107 @@
+cle: formation
+sens: la formation, son domaine ou sa catégorie
+absent: toutes les formations
+valeurs:
+  rncp:
+    nom: RNCP
+    # formations inscrites au répertoire national des certifications professionnelles
+  repertoire-specifique:
+    nom: Répertoire spécifique
+  autres-actions:
+    nom: Autres actions éligibles
+  non-certifiantes:
+    nom: Formations non certifiantes
+  permis-b:
+    nom: Permis B
+  permis-be:
+    nom: Permis BE
+  permis-c:
+    nom: Permis C
+  permis-ce:
+    nom: Permis CE
+  permis-moto:
+    nom: Permis A1 et A2
+  permis-poids-lourds:
+    nom: Permis C, CE, C1 et C1E
+  caces:
+    nom: Caces
+  caces-489-categorie-1b:
+    nom: Caces 489, catégorie 1B
+  caces-489-categorie-3:
+    nom: Caces 489, catégorie 3
+  caces-489-categorie-5:
+    nom: Caces 489, catégorie 5
+  bilans-de-competences:
+    nom: Bilans de compétences
+  vae:
+    nom: VAE
+  creation-d-entreprise:
+    nom: Création d'entreprise
+  creation-d-entreprise-non-certifiantes:
+    nom: Création d'entreprise, formations non certifiantes
+  bureautique:
+    nom: Bureautique
+  bureautique-excel:
+    nom: Certification bureautique Excel
+  english-360:
+    nom: English 360
+  toeic:
+    nom: TOEIC
+  cloe-anglais:
+    nom: CLOE anglais
+  lilate:
+    nom: LILATE
+  francais-du-social-et-du-medico-social:
+    nom: Français du social et du médico-social (niveau B1)
+  habilitation-transport-de-marchandises:
+    nom: Habilitation à la conduite de véhicules de transport de marchandises
+  habilitation-vtc:
+    nom: Habilitation VTC
+  ssiap-1:
+    nom: SSIAP 1
+  cap-esthetique-cosmetique-parfumerie:
+    nom: CAP Esthétique cosmétique parfumerie
+  animaux-de-compagnie:
+    nom: Activités liées aux animaux de compagnie
+  transports-manutention-magasinage:
+    nom: Transports, manutention, magasinage
+  langues-vivantes:
+    nom: Langues vivantes, civilisations étrangères et régionales
+  orientation-et-insertion:
+    nom: Capacités d'orientation, d'insertion ou de réinsertion sociales et professionnelles
+  informatique:
+    nom: Informatique, traitement de l'information, réseaux de transmission
+  coiffure-esthetique:
+    nom: Coiffure, esthétique et autres spécialités de services aux personnes
+  securite-police-surveillance:
+    nom: Sécurité des biens et des personnes, police, surveillance
+  echanges-et-gestion:
+    nom: Spécialités plurivalentes des échanges et de la gestion
+  communication-et-information:
+    nom: Spécialités plurivalentes de la communication et de l'information
+  enseignement-formation:
+    nom: Enseignement, formation
+  genie-civil-construction-bois:
+    nom: Spécialités pluritechnologiques, génie civil, construction, bois
+  comptabilite-gestion:
+    nom: Comptabilité, gestion
+  ressources-humaines:
+    nom: Ressources humaines, gestion du personnel, gestion de l'emploi
+  secretariat-bureautique:
+    nom: Secrétariat, bureautique
+  commerce-vente:
+    nom: Commerce, vente
+  sante:
+    nom: Santé
+  productions-animales:
+    nom: Productions animales, élevage spécialisé, aquaculture, soins aux animaux
+  finances-banque-assurances:
+    nom: Finances, banque, assurances, immobilier
+  agro-alimentaire-cuisine:
+    nom: Agro-alimentaire, alimentation, cuisine
+  travail-social:
+    nom: Travail social
+  animation-sportive-culturelle-et-de-loisirs:
+    nom: Animation sportive, culturelle et de loisirs
+  autres-domaines:
+    nom: Autres domaines
