@@ -1,0 +1,8 @@
+tableau	rangee	colonne	valeur	facteur	tags
+p281-t535	*	*			edition:2011 indicateur:depenses-de-rd-privee-supplementaires-par-euro-de-cir mission:recherche-et-enseignement-superieur point-de-vue:contribuable programme:p172 unite:ratio
+p281-t535	0	2	0.56		exercice:2009 publication:plr statut:realisation
+p281-t535	0	3	0.59		exercice:2010 publication:plr statut:realisation
+p281-t535	0	4	1		exercice:2011 publication:plf statut:prevision
+p281-t535	0	5	1.06		exercice:2011 publication:plr statut:prevision
+p281-t535	0	6	1.06		exercice:2011 publication:plr statut:realisation
+p281-t535	0	7	1		comparateur:superieur exercice:2013 publication:plf statut:objectif

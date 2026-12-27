@@ -2,7 +2,7 @@ tableau	rangee	colonne	valeur	facteur	tags
 p008-t419	*	*			budget:budget-general unite:euro
 p008-t419	*	1			etape:execution exercice:2025
 p008-t419	*	2			etape:lfi exercice:2026
-p008-t419	*	3			edition:2027 exercice:2026 statut:prevision
+p008-t419	*	3			edition:2027 exercice:2026 publication:plf statut:prevision
 p008-t419	*	5			etape:plf exercice:2027
 p008-t419	0	*			categorie-recette:recettes-fiscales grandeur:recette-nette
 p008-t419	1	*			grandeur:recette-nette impot:impot-sur-le-revenu
@@ -46,7 +46,7 @@ p008-t419	7	3	391300000000	1000000000
 p008-t419	7	5	392400000000	1000000000	
 p018-t113	*	*			impot:impot-sur-le-revenu unite:euro
 p018-t113	*	1			etape:execution exercice:2025
-p018-t113	*	2			edition:2027 exercice:2026 statut:prevision
+p018-t113	*	2			edition:2027 exercice:2026 publication:plf statut:prevision
 p018-t113	*	3			etape:plf exercice:2027
 p018-t113	0	*			grandeur:recette-brute
 p018-t113	1	*			grandeur:recette poste:prelevement-a-la-source
@@ -102,7 +102,7 @@ p018-t113	12	2	96800000000	1000000000
 p018-t113	12	3	102500000000	1000000000	
 p035-t113	*	*			unite:euro
 p035-t113	*	1			etape:execution exercice:2025
-p035-t113	*	2			edition:2027 exercice:2026 statut:prevision
+p035-t113	*	2			edition:2027 exercice:2026 publication:plf statut:prevision
 p035-t113	*	3			etape:plf exercice:2027
 p035-t113	0	*			grandeur:recette-brute impot:accise-sur-les-produits-energetiques
 p035-t113	1	*			administration:collectivites-locales grandeur:recette impot:accise-sur-les-produits-energetiques
@@ -134,7 +134,7 @@ p035-t113	6	2	15100000000	1000000000
 p035-t113	6	3	16300000000	1000000000	
 p036-t258	*	*			unite:euro
 p036-t258	*	1			etape:execution exercice:2025
-p036-t258	*	2			edition:2027 exercice:2026 statut:prevision
+p036-t258	*	2			edition:2027 exercice:2026 publication:plf statut:prevision
 p036-t258	*	3			etape:plf exercice:2027
 p036-t258	0	*			grandeur:recette-brute impot:accise-sur-les-gaz-naturels
 p036-t258	1	*			composante:transferts-zni-et-cea grandeur:recette impot:accise-sur-les-gaz-naturels
@@ -158,7 +158,7 @@ p036-t258	4	2	2100000000	1000000000
 p036-t258	4	3	2000000000	1000000000	
 p037-t338	*	*			unite:euro
 p037-t338	*	1			etape:execution exercice:2025
-p037-t338	*	2			edition:2027 exercice:2026 statut:prevision
+p037-t338	*	2			edition:2027 exercice:2026 publication:plf statut:prevision
 p037-t338	*	3			etape:plf exercice:2027
 p037-t338	0	*			grandeur:recette-brute impot:accise-sur-l-electricite
 p037-t338	1	*			administration:collectivites-locales grandeur:recette impot:accise-sur-l-electricite
@@ -186,7 +186,7 @@ p037-t338	5	2	4400000000	1000000000
 p037-t338	5	3	5100000000	1000000000	
 p041-t129	*	*			impot:taxe-sur-la-valeur-ajoutee unite:euro
 p041-t129	*	1			etape:execution exercice:2025
-p041-t129	*	2			edition:2027 exercice:2026 statut:prevision
+p041-t129	*	2			edition:2027 exercice:2026 publication:plf statut:prevision
 p041-t129	*	3			etape:plf exercice:2027
 p041-t129	0	*			grandeur:recette-brute
 p041-t129	1	*			grandeur:remboursements-et-degrevements

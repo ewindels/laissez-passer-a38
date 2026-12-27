@@ -1,0 +1,8 @@
+tableau	rangee	colonne	valeur	facteur	tags
+p256-t148	*	*			edition:2012 indicateur:depenses-de-rd-privee-supplementaires-par-euro-de-cir mission:recherche-et-enseignement-superieur point-de-vue:contribuable programme:p172 unite:ratio
+p256-t148	0	2	0.59		exercice:2010 publication:plr statut:realisation
+p256-t148	0	3	1.06		exercice:2011 publication:plr statut:realisation
+p256-t148	0	4	1.31		exercice:2012 publication:plf statut:prevision
+p256-t148	0	5	1.31		exercice:2012 publication:plr statut:prevision
+p256-t148	0	6	1.31		exercice:2012 publication:plr statut:realisation
+p256-t148	0	7	1		comparateur:superieur exercice:2013 publication:plf statut:objectif

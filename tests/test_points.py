@@ -130,6 +130,42 @@ class TestPoints(unittest.TestCase):
         )
         self.assertIn("ordre strict", self.verifier_tmp(mal_placee))
 
+    def test_indicateurs_comparateur_publication_et_formats(self):
+        md_ind = MD.replace(
+            "| Libellé | LFI 2025 | PLF 2026 |\n| --- | ---: | ---: |\n| Action 01 | 1 000 | 999 |",
+            "| Libellé | 2024 | 2025 | 2026 Cible | 2027 Cible |\n"
+            "| --- | ---: | ---: | ---: | ---: |\n"
+            "| R&D | 1 (provisoire) | 19.7 | >1 | \\+4% |",
+        )
+        tsv_ind = (
+            points.ENTETE
+            + "\np001-t001\t0\t1\t1\t\tedition:2025 exercice:2024 indicateur:depenses-de-rd-privee-supplementaires-par-euro-de-cir point-de-vue:contribuable programme:p172 publication:plr statut:realisation unite:ratio\n"
+            + "p001-t001\t0\t2\t19.7\t\tedition:2025 exercice:2025 indicateur:depenses-de-rd-privee-supplementaires-par-euro-de-cir point-de-vue:contribuable programme:p172 publication:plr statut:realisation unite:pourcentage\n"
+            + "p001-t001\t0\t3\t1\t\tcomparateur:superieur edition:2025 exercice:2026 indicateur:depenses-de-rd-privee-supplementaires-par-euro-de-cir point-de-vue:contribuable programme:p172 publication:plr statut:objectif unite:ratio\n"
+            + "p001-t001\t0\t4\t4\t\tedition:2025 exercice:2027 indicateur:depenses-de-rd-privee-supplementaires-par-euro-de-cir point-de-vue:contribuable programme:p172 publication:plr statut:objectif unite:pourcentage\n"
+        )
+        self.assertEqual(self.verifier_tmp(tsv_ind, md=md_ind), "")
+        vocs = points.charger_vocabulaires()
+        pts, es = points.compiler("plf-2026-pap-test", tsv_ind, md_ind, vocs)
+        self.assertEqual(es, [])
+        # programme et point-de-vue passent en rattachement quand indicateur est présent
+        self.assertIn("programme", pts[0]["rattachement"])
+        self.assertIn("point-de-vue", pts[0]["rattachement"])
+        self.assertNotIn("programme", pts[0]["sens"])
+        self.assertNotIn("point-de-vue", pts[0]["sens"])
+        # comparateur manquant ou en trop refusé
+        sans_comp = tsv_ind.replace("comparateur:superieur ", "")
+        self.assertIn("comparateur", self.verifier_tmp(sans_comp, md=md_ind))
+        # edition sans publication refusée
+        sans_pub = tsv_ind.replace(" publication:plr", "")
+        self.assertIn("edition et publication", self.verifier_tmp(sans_pub, md=md_ind))
+        # etape avec publication refusée
+        avec_etape = (
+            points.ENTETE
+            + "\np001-t001\t0\t1\t1\t\tetape:lfi exercice:2024 publication:plf unite:ratio\n"
+        )
+        self.assertIn("etape et edition/publication", self.verifier_tmp(avec_etape, md=md_ind))
+
 
 if __name__ == "__main__":
     unittest.main()

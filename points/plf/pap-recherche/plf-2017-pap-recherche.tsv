@@ -1,0 +1,22 @@
+tableau	rangee	colonne	valeur	facteur	tags
+p199-t414	*	*			comparateur:superieur-ou-egal mission:recherche-et-enseignement-superieur point-de-vue:contribuable programme:p172 publication:plf
+p199-t414	*	2			edition:2017 exercice:2014 statut:realisation
+p199-t414	*	3			edition:2017 exercice:2015 statut:realisation
+p199-t414	*	4			edition:2016 exercice:2016 statut:prevision
+p199-t414	*	5			edition:2017 exercice:2016 statut:prevision
+p199-t414	*	6			edition:2017 exercice:2017 statut:prevision
+p199-t414	*	7			edition:2017 exercice:2017 statut:objectif
+p199-t414	0	*			indicateur:depenses-de-rd-privee-supplementaires-par-euro-de-cir unite:ratio
+p199-t414	1	*			indicateur:taux-de-croissance-de-l-intensite-en-rd-des-secteurs-marchands unite:pourcentage
+p199-t414	0	2	1		
+p199-t414	0	3	1		
+p199-t414	0	4	1		
+p199-t414	0	5	1		
+p199-t414	0	6	1		
+p199-t414	0	7	1		
+p199-t414	1	2	0		
+p199-t414	1	3	0		
+p199-t414	1	4	0		
+p199-t414	1	5	0		
+p199-t414	1	6	0		
+p199-t414	1	7	0		

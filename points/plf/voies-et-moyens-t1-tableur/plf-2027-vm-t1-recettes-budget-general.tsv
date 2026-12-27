@@ -2,7 +2,7 @@ tableau	rangee	colonne	valeur	facteur	tags
 p006-t002	*	*			unite:euro
 p006-t002	*	2			etape:execution exercice:2025
 p006-t002	*	3			etape:lfi exercice:2026
-p006-t002	*	4			edition:2027 exercice:2026 statut:prevision
+p006-t002	*	4			edition:2027 exercice:2026 publication:plf statut:prevision
 p006-t002	*	9			etape:plf exercice:2027
 p006-t002	0	*			budget:budget-general categorie-recette:recettes-fiscales grandeur:recette-nette
 p006-t002	1	*			budget:budget-general grandeur:recette-nette impot:impot-sur-le-revenu
@@ -479,7 +479,7 @@ p006-t002	103	9	50000000	1000000
 p008-t002	*	*			budget:budget-general grandeur:remboursements-et-degrevements programme:p200 unite:euro
 p008-t002	*	2			etape:execution exercice:2025
 p008-t002	*	3			etape:lfi exercice:2026
-p008-t002	*	4			edition:2027 exercice:2026 statut:prevision
+p008-t002	*	4			edition:2027 exercice:2026 publication:plf statut:prevision
 p008-t002	*	9			etape:plf exercice:2027
 p008-t002	1	*			action:p200-11
 p008-t002	2	*			action:p200-11 sous-action:p200-11-01

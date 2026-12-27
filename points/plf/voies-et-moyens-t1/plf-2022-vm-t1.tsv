@@ -3,7 +3,7 @@ p008-t464	*	*			budget:budget-general unite:euro
 p008-t464	*	1			etape:execution exercice:2020
 p008-t464	*	2			etape:lfi exercice:2021
 p008-t464	*	3			exercice:2021
-p008-t464	*	4			edition:2022 exercice:2021 statut:prevision
+p008-t464	*	4			edition:2022 exercice:2021 publication:plf statut:prevision
 p008-t464	*	7			etape:plf exercice:2022
 p008-t464	0	*			categorie-recette:recettes-fiscales grandeur:recette-nette
 p008-t464	1	*			grandeur:recette-nette impot:impot-sur-le-revenu
@@ -56,7 +56,7 @@ p008-t464	7	7	310900000000	1000000000
 p014-t198	*	*			unite:euro
 p014-t198	*	1			etape:execution exercice:2020
 p014-t198	*	2			exercice:2021
-p014-t198	*	3			edition:2022 exercice:2021 statut:prevision
+p014-t198	*	3			edition:2022 exercice:2021 publication:plf statut:prevision
 p014-t198	*	8			etape:plf exercice:2022
 p014-t198	1	*			budget:budget-general categorie-recette:recettes-fiscales grandeur:recette-brute
 p014-t198	4	*			ligne-recette:1101
@@ -227,7 +227,7 @@ p014-t198	67	2	221263000000	1000000	budget:budget-general etape:lfi-lfr grandeur
 p016-t201	*	*			unite:euro
 p016-t201	*	1			etape:execution exercice:2020
 p016-t201	*	2			exercice:2021
-p016-t201	*	3			edition:2022 exercice:2021 statut:prevision
+p016-t201	*	3			edition:2022 exercice:2021 publication:plf statut:prevision
 p016-t201	*	8			etape:plf exercice:2022
 p016-t201	0	*			budget:budget-general grandeur:recette-nette impot:impot-sur-le-revenu
 p016-t201	2	*			ligne-recette:1101
@@ -249,7 +249,7 @@ p016-t201	5	3	19855000000	1000
 p016-t201	5	8	20498000000	1000	
 p020-t141	*	*			impot:impot-sur-le-revenu unite:euro
 p020-t141	*	1			etape:execution exercice:2020
-p020-t141	*	2			edition:2022 exercice:2021 statut:prevision
+p020-t141	*	2			edition:2022 exercice:2021 publication:plf statut:prevision
 p020-t141	*	3			etape:plf exercice:2022
 p020-t141	0	*			grandeur:recette-brute
 p020-t141	1	*			grandeur:recette poste:prelevement-a-la-source
@@ -306,7 +306,7 @@ p020-t141	12	3	82400000000	1000000000
 p024-t215	*	*			unite:euro
 p024-t215	*	1			etape:execution exercice:2020
 p024-t215	*	2			exercice:2021
-p024-t215	*	3			edition:2022 exercice:2021 statut:prevision
+p024-t215	*	3			edition:2022 exercice:2021 publication:plf statut:prevision
 p024-t215	*	8			etape:plf exercice:2022
 p024-t215	0	*			budget:budget-general categorie-recette:autres-impots-directs-par-voie-de-roles grandeur:recette-brute
 p024-t215	2	*			ligne-recette:1201
@@ -323,7 +323,7 @@ p024-t215	3	2	2294500000	1000	etape:lfi-lfr ligne-recette:1201
 p025-t201	*	*			unite:euro
 p025-t201	*	1			etape:execution exercice:2020
 p025-t201	*	2			exercice:2021
-p025-t201	*	3			edition:2022 exercice:2021 statut:prevision
+p025-t201	*	3			edition:2022 exercice:2021 publication:plf statut:prevision
 p025-t201	*	8			etape:plf exercice:2022
 p025-t201	0	*			budget:budget-general grandeur:recette-nette impot:impot-sur-les-societes
 p025-t201	2	*			ligne-recette:1301
@@ -345,7 +345,7 @@ p025-t201	4	8	26292579000	1000
 p033-t215	*	*			unite:euro
 p033-t215	*	1			etape:execution exercice:2020
 p033-t215	*	2			exercice:2021
-p033-t215	*	3			edition:2022 exercice:2021 statut:prevision
+p033-t215	*	3			edition:2022 exercice:2021 publication:plf statut:prevision
 p033-t215	*	8			etape:plf exercice:2022
 p033-t215	0	*			budget:budget-general grandeur:recette-nette impot:contribution-sociale-sur-les-benefices
 p033-t215	2	*			ligne-recette:1302
@@ -366,7 +366,7 @@ p033-t215	4	3	232947000	1000
 p033-t215	4	8	171066000	1000	
 p034-t215	*	*			unite:euro
 p034-t215	*	2			exercice:2021
-p034-t215	*	3			edition:2022 exercice:2021 statut:prevision
+p034-t215	*	3			edition:2022 exercice:2021 publication:plf statut:prevision
 p034-t215	*	8			etape:plf exercice:2022
 p034-t215	0	*			budget:budget-general grandeur:recette-brute impot:contribution-de-la-caisse-des-depots-et-consignations
 p034-t215	2	*			ligne-recette:1303
@@ -381,7 +381,7 @@ p034-t215	3	2	142000000	1000	etape:lfi-lfr ligne-recette:1303
 p035-t201	*	*			unite:euro
 p035-t201	*	1			etape:execution exercice:2020
 p035-t201	*	2			exercice:2021
-p035-t201	*	3			edition:2022 exercice:2021 statut:prevision
+p035-t201	*	3			edition:2022 exercice:2021 publication:plf statut:prevision
 p035-t201	*	8			etape:plf exercice:2022
 p035-t201	0	*			budget:budget-general categorie-recette:autres-impots-directs-et-taxes-assimilees grandeur:recette-brute
 p035-t201	2	*			ligne-recette:1401
@@ -489,7 +489,7 @@ p035-t201	41	2	893288000	1000	etape:lfi-lfr ligne-recette:1499
 p044-t654	*	*			unite:euro
 p044-t654	*	1			etape:execution exercice:2019
 p044-t654	*	2			etape:execution exercice:2020
-p044-t654	*	3			edition:2022 exercice:2021 statut:prevision
+p044-t654	*	3			edition:2022 exercice:2021 publication:plf statut:prevision
 p044-t654	*	4			etape:plf exercice:2022
 p044-t654	0	*			composante:rebudgetisation-cas-tet grandeur:recette impot:taxe-sur-les-operateurs-de-communications-electroniques
 p044-t654	1	*			grandeur:recette impot:taxe-sur-les-operateurs-de-communications-electroniques
@@ -529,7 +529,7 @@ p044-t654	6	4	885000000	1000000
 p046-t215	*	*			unite:euro
 p046-t215	*	1			etape:execution exercice:2020
 p046-t215	*	2			exercice:2021
-p046-t215	*	3			edition:2022 exercice:2021 statut:prevision
+p046-t215	*	3			edition:2022 exercice:2021 publication:plf statut:prevision
 p046-t215	*	8			etape:plf exercice:2022
 p046-t215	0	*			budget:budget-general grandeur:recette-nette impot:accise-sur-les-produits-energetiques
 p046-t215	2	*			ligne-recette:1501
@@ -550,7 +550,7 @@ p046-t215	4	3	1923662000	1000
 p046-t215	4	8	1991374000	1000	
 p048-t302	*	*			unite:euro
 p048-t302	*	1			etape:execution exercice:2020
-p048-t302	*	2			edition:2022 exercice:2021 statut:prevision
+p048-t302	*	2			edition:2022 exercice:2021 publication:plf statut:prevision
 p048-t302	*	3			etape:plf exercice:2022
 p048-t302	0	*			grandeur:recette-brute impot:accise-sur-les-produits-energetiques
 p048-t302	1	*			administration:collectivites-locales grandeur:recette impot:accise-sur-les-produits-energetiques
@@ -591,7 +591,7 @@ p048-t302	8	3	18400000000	1000000000
 p050-t201	*	*			unite:euro
 p050-t201	*	1			etape:execution exercice:2020
 p050-t201	*	2			exercice:2021
-p050-t201	*	3			edition:2022 exercice:2021 statut:prevision
+p050-t201	*	3			edition:2022 exercice:2021 publication:plf statut:prevision
 p050-t201	*	8			etape:plf exercice:2022
 p050-t201	0	*			budget:budget-general grandeur:recette-nette impot:taxe-sur-la-valeur-ajoutee
 p050-t201	2	*			ligne-recette:1601
@@ -613,7 +613,7 @@ p050-t201	4	8	66316123000	1000
 p054-t215	*	*			unite:euro
 p054-t215	*	1			etape:execution exercice:2020
 p054-t215	*	2			exercice:2021
-p054-t215	*	3			edition:2022 exercice:2021 statut:prevision
+p054-t215	*	3			edition:2022 exercice:2021 publication:plf statut:prevision
 p054-t215	*	8			etape:plf exercice:2022
 p054-t215	0	*			budget:budget-general categorie-recette:enregistrement-timbre-et-taxes-indirectes grandeur:recette-brute
 p054-t215	2	*			ligne-recette:1701
@@ -809,7 +809,7 @@ p054-t215	71	8	979000000	1000
 p054-t215	72	2	708511000	1000	etape:lfi-lfr ligne-recette:1799
 p061-t135	*	*			grandeur:recette unite:euro
 p061-t135	*	1			etape:execution exercice:2020
-p061-t135	*	2			edition:2022 exercice:2021 statut:prevision
+p061-t135	*	2			edition:2022 exercice:2021 publication:plf statut:prevision
 p061-t135	*	3			etape:plf exercice:2022
 p061-t135	0	*			impot:accise-sur-l-electricite
 p061-t135	1	*			impot:accise-sur-les-gaz-naturels

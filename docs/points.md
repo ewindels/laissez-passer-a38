@@ -90,9 +90,12 @@ Pour chaque fichier de `points/` :
 2. **Forme :** UTF-8, en-tête exact, six colonnes, types numériques, ordre strict des tableaux, portées `*` et
    cellules, tags triés et uniques, clés disjointes entre portées, aucune portée orpheline.
 3. **Accord avec le Markdown :** la cellule `(tableau, rangee, colonne)` existe dans le document Markdown (après
-   application des `errata`), porte un nombre, et `arrondi(nombre_imprimé × facteur, 6) == arrondi(valeur, 6)`.
-4. **Acte ou estimation :** une fois les tags déduits, un point n'a pas à la fois `etape` et `edition`, et une
-   prévision ou un objectif sans `etape` a une `edition` (`referentiels/vocabulaires/README.md`).
+   application des `errata`), porte un nombre (éventuellement précédé d'un comparateur `>`, `>=`, `<`, `<=` et
+   suivi d'un renvoi ou d'une précision entre parenthèses), `arrondi(nombre_imprimé × facteur, 6) == arrondi(valeur, 6)`,
+   et le tag `comparateur` correspond exactement au comparateur imprimé.
+4. **Acte ou estimation :** une fois les tags déduits, un point n'a pas à la fois `etape` et `edition` (ou
+   `publication`), `edition` et `publication` vont toujours ensemble, et une prévision ou un objectif sans `etape`
+   a une `edition` et une `publication` (`referentiels/vocabulaires/README.md`).
 
 Les anomalies de fond (`hors-vocabulaire`, `cellules-indiscernables`, `contradiction`, `somme-des-actions`)
 continuent d'être suivies dans `etat/`.

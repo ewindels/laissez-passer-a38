@@ -4,6 +4,7 @@ sens: mission budgétaire
 # l'identité du point, car 402 programmes ont changé de mission d'une édition à l'autre.
 rattachement-avec:
 - programme
+- indicateur
 # Une valeur par nom de mission imprimé dans les PAP : un renommage est une autre valeur, car le périmètre
 # peut changer avec le nom.
 valeurs:

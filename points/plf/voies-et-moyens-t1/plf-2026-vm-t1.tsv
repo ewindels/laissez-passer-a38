@@ -2,7 +2,7 @@ tableau	rangee	colonne	valeur	facteur	tags
 p006-t454	*	*			budget:budget-general unite:euro
 p006-t454	*	1			etape:execution exercice:2024
 p006-t454	*	2			etape:lfi exercice:2025
-p006-t454	*	3			edition:2026 exercice:2025 statut:prevision
+p006-t454	*	3			edition:2026 exercice:2025 publication:plf statut:prevision
 p006-t454	*	5			etape:plf exercice:2026
 p006-t454	0	*			categorie-recette:recettes-fiscales grandeur:recette-nette
 p006-t454	1	*			grandeur:recette-nette impot:impot-sur-le-revenu
@@ -46,7 +46,7 @@ p006-t454	7	3	377000000000	1000000000
 p006-t454	7	5	401600000000	1000000000	
 p016-t113	*	*			impot:impot-sur-le-revenu unite:euro
 p016-t113	*	1			etape:execution exercice:2024
-p016-t113	*	2			edition:2026 exercice:2025 statut:prevision
+p016-t113	*	2			edition:2026 exercice:2025 publication:plf statut:prevision
 p016-t113	*	3			etape:plf exercice:2026
 p016-t113	0	*			grandeur:recette-brute
 p016-t113	1	*			grandeur:recette poste:prelevement-a-la-source
@@ -102,7 +102,7 @@ p016-t113	12	2	94900000000	1000000000
 p016-t113	12	3	104000000000	1000000000	
 p028-t129	*	*			unite:euro
 p028-t129	*	1			etape:execution exercice:2024
-p028-t129	*	2			edition:2026 exercice:2025 statut:prevision
+p028-t129	*	2			edition:2026 exercice:2025 publication:plf statut:prevision
 p028-t129	*	3			etape:plf exercice:2026
 p028-t129	0	*			grandeur:recette-brute impot:accise-sur-les-produits-energetiques
 p028-t129	1	*			administration:collectivites-locales grandeur:recette impot:accise-sur-les-produits-energetiques
@@ -140,7 +140,7 @@ p028-t129	8	2	16500000000	1000000000
 p028-t129	8	3	15300000000	1000000000	
 p029-t317	*	*			impot:accise-sur-les-gaz-naturels unite:euro
 p029-t317	*	1			etape:execution exercice:2024
-p029-t317	*	2			edition:2026 exercice:2025 statut:prevision
+p029-t317	*	2			edition:2026 exercice:2025 publication:plf statut:prevision
 p029-t317	*	3			etape:plf exercice:2026
 p029-t317	0	*			grandeur:recette-brute
 p029-t317	1	*			grandeur:remboursements-et-degrevements
@@ -156,7 +156,7 @@ p029-t317	2	2	3450000000	1000000
 p029-t317	2	3	2174000000	1000000	
 p030-t365	*	*			impot:accise-sur-l-electricite unite:euro
 p030-t365	*	1			etape:execution exercice:2024
-p030-t365	*	2			edition:2026 exercice:2025 statut:prevision
+p030-t365	*	2			edition:2026 exercice:2025 publication:plf statut:prevision
 p030-t365	*	3			etape:plf exercice:2026
 p030-t365	0	*			grandeur:recette-brute
 p030-t365	1	*			grandeur:remboursements-et-degrevements
@@ -172,7 +172,7 @@ p030-t365	2	2	5630000000	1000000
 p030-t365	2	3	5346000000	1000000	
 p033-t388	*	*			impot:taxe-sur-la-valeur-ajoutee unite:euro
 p033-t388	*	1			etape:execution exercice:2024
-p033-t388	*	2			edition:2026 exercice:2025 statut:prevision
+p033-t388	*	2			edition:2026 exercice:2025 publication:plf statut:prevision
 p033-t388	*	3			etape:plf exercice:2026
 p033-t388	0	*			grandeur:recette-brute
 p033-t388	1	*			grandeur:remboursements-et-degrevements

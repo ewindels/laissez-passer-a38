@@ -1,0 +1,20 @@
+tableau	rangee	colonne	valeur	facteur	tags
+p196-t437	*	*			mission:recherche-et-enseignement-superieur point-de-vue:contribuable programme:p172 publication:plf
+p196-t437	*	2			edition:2014 exercice:2011 statut:realisation
+p196-t437	*	3			edition:2014 exercice:2012 statut:realisation
+p196-t437	*	5			edition:2014 exercice:2013 statut:prevision
+p196-t437	*	6			edition:2014 exercice:2014 statut:prevision
+p196-t437	*	7			comparateur:superieur-ou-egal edition:2014 exercice:2015 statut:objectif
+p196-t437	0	*			indicateur:depenses-de-rd-privee-supplementaires-par-euro-de-cir unite:ratio
+p196-t437	1	*			indicateur:taux-de-croissance-de-l-intensite-en-rd-des-secteurs-marchands unite:pourcentage
+p196-t437	0	2	1.06		
+p196-t437	0	3	1.31		
+p196-t437	0	4	1.31		edition:2013 exercice:2013 statut:prevision
+p196-t437	0	5	1.31		
+p196-t437	0	6	1.31		
+p196-t437	0	7	1		
+p196-t437	1	2	1.39		
+p196-t437	1	3	0		comparateur:superieur-ou-egal
+p196-t437	1	5	0		comparateur:superieur-ou-egal
+p196-t437	1	6	0		comparateur:superieur-ou-egal
+p196-t437	1	7	0		

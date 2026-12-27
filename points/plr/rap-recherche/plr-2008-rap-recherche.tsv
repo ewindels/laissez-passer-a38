@@ -1,0 +1,6 @@
+tableau	rangee	colonne	valeur	facteur	tags
+p219-t606	*	*			edition:2008 indicateur:depenses-de-rd-privee-supplementaires-par-euro-de-cir mission:recherche-et-enseignement-superieur point-de-vue:contribuable programme:p172 unite:ratio
+p219-t606	0	2	1.01		exercice:2006 publication:plr statut:realisation
+p219-t606	0	3	1.01		exercice:2007 publication:plr statut:realisation
+p219-t606	0	5	1		exercice:2008 publication:plr statut:prevision
+p219-t606	0	7	1		comparateur:superieur exercice:2010 publication:plf statut:objectif

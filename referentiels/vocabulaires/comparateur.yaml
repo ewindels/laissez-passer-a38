@@ -1,0 +1,12 @@
+cle: comparateur
+sens: le sens d'une borne ou d'un seuil imprimé devant la valeur
+absent: valeur exacte (sans comparateur)
+valeurs:
+  superieur:
+    nom: Strictement supérieur
+  superieur-ou-egal:
+    nom: Supérieur ou égal
+  inferieur:
+    nom: Strictement inférieur
+  inferieur-ou-egal:
+    nom: Inférieur ou égal

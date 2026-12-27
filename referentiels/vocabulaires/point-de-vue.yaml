@@ -1,0 +1,18 @@
+cle: point-de-vue
+sens: le point de vue LOLF sous lequel est classé un indicateur de performance
+absent: valeur qui n'est pas un indicateur de performance, ou point de vue non précisé dans la source
+rattachement-avec:
+- indicateur
+valeurs:
+  citoyen:
+    nom: Citoyen (efficacité socio-économique)
+    motifs:
+    - \bcitoyen\b
+  contribuable:
+    nom: Contribuable (efficience de la gestion)
+    motifs:
+    - \bcontribuable\b
+  usager:
+    nom: Usager (qualité de service)
+    motifs:
+    - \busager\b

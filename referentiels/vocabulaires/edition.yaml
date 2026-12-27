@@ -2,8 +2,11 @@ cle: edition
 sens: l'édition dans laquelle une estimation est faite (son millésime)
 absent: valeur arrêtée par un acte (elle a alors une etape), ou qui n'est pas révisée (une statistique)
 # Une estimation se refait d'une édition à l'autre : la prévision de l'année en cours, le chiffrage d'une dépense
-# fiscale, une cible. Deux éditions donnent deux valeurs, pas une contradiction ; deux documents de la même édition
-# qui l'impriment se confirment. L'année est le millésime du document : l'édition 2027 est celle du PLF 2027,
-# publié à l'automne 2026. Jamais avec etape ; une prévision ou un objectif sans etape a toujours une edition.
+# fiscale, une cible, une réalisation d'indicateur. Deux éditions (ou deux publications d'un même millésime,
+# PLF et PLR) donnent deux valeurs, pas une contradiction ; deux documents de la même édition et de la même
+# publication qui l'impriment se confirment. L'année est le millésime du document : l'édition 2027 (publication:plf)
+# est celle du PLF 2027, publié à l'automne 2026 ; l'édition 2025 (publication:plr) est celle du PLR / RAP 2025,
+# publié au printemps 2026. Jamais avec etape, toujours avec publication ; une prévision ou un objectif sans etape
+# a toujours une edition et une publication.
 ouvert: true
 forme: \d{4}
