@@ -1,3 +1,6 @@
+{"controle": "contradiction", "tableaux": ["drees-2025-panorama-minima-sociaux#p013-t079", "drees-2026-minima-sociaux-effectifs#p003-t003"]}
+{"controle": "contradiction", "tableaux": ["drees-2026-minima-sociaux-effectifs#p002-t003", "drees-2026-rsa-prime-activite-effectifs#p002-t005"]}
+{"controle": "contradiction", "tableaux": ["drees-2026-minima-sociaux-effectifs#p004-t003", "drees-2026-rsa-prime-activite-effectifs#p004-t035"]}
 {"controle": "en-tete-repete", "tableau": "p002-t003"}
 {"controle": "en-tete-repete", "tableau": "p003-t003"}
 {"controle": "en-tete-repete", "tableau": "p004-t003"}
