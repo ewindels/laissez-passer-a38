@@ -18,7 +18,12 @@ source:
 reutilisation:
   regime: information-publique
   licence: etalab-2.0
-errata: []
+errata:
+  - page: 14
+    tableau: p014-t198
+    imprime: "4 Taxe intériere de consommation sur les produits énergétiques"
+    correct: "4 Taxe intérieure de consommation sur les produits énergétiques"
+    motif: coquille
 ---
 
 <!-- p. 1 -->
