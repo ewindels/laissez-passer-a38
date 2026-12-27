@@ -18,7 +18,8 @@ RACINE = pathlib.Path(__file__).resolve().parent.parent
 ENTETE = "tableau\trangee\tcolonne\tvaleur\tfacteur\ttags"
 CLES_ENTIERES = {"exercice", "edition"}
 CLE = re.compile(r"[a-z0-9]+(-[a-z0-9]+)*")
-NUM_FR = re.compile(r"^[−–\-+]?\d{1,3}(?:[\s\u00a0\u202f]\d{3})*(?:,\d+)?$|^[−–\-+]?\d+(?:,\d+)?$")
+# Le signe peut être suivi d'une espace (« - 0,1 ») : l'imprimé l'espace souvent, l'atelier le lit déjà ainsi.
+NUM_FR = re.compile(r"^[−–\-+]? ?\d{1,3}(?:[\s\u00a0\u202f]\d{3})*(?:,\d+)?$|^[−–\-+]? ?\d+(?:,\d+)?$")
 NUM_POINTS = re.compile(r"^[−–\-+]?\d{1,3}(?:\.\d{3}){2,}$")
 NUM_POINT = re.compile(r"^[−–\-+]?\d{1,3}\.\d{3}$")
 
