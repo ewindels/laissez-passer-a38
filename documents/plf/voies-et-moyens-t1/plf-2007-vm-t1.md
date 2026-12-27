@@ -1063,7 +1063,8 @@ Mesures de la loi de finances pour 2000
 
 | Numéro de ligne | Désignation des recettes | Evaluations initiales pour 2006 | Evaluations révisées pour 2006 | Ecarts entre les évaluations révisées pour 2006 et proposées pour 2007 Effet de Autres facteurs Aménagements l'évolution de variation des droits spontanée | Ecarts entre les évaluations révisées pour 2006 et proposées pour 2007 Effet de Autres facteurs Aménagements l'évolution de variation des droits spontanée | Evaluations proposées pour 2007 |
 | --- | --- | --- | --- | --- | --- | --- |
-| 1601 | Taxe sur la valeur ajoutée Taxe sur la valeur ajoutée | 162 664 305 162 664 305 | 166 100 000 166 100 000 | 8 970 000 8 970 000 | -15 000 -267 800 -15 000 -267 800 | 174 787 200 174 787 200 |
+|  | Taxe sur la valeur ajoutée | 162 664 305 | 166 100 000 | 8 970 000 | -15 000 -267 800 | 174 787 200 |
+| 1601 | Taxe sur la valeur ajoutée | 162 664 305 | 166 100 000 | 8 970 000 | -15 000 -267 800 | 174 787 200 |
 <!-- /tableau -->
 
 <!-- p. 43 -->
