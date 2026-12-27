@@ -23,6 +23,8 @@
 {"controle": "hors-vocabulaire", "tableau": "p072-t591", "tag": "composante:steria"}
 {"controle": "hors-vocabulaire", "tableau": "p072-t591", "tag": "composante:total"}
 {"controle": "montant-en-double", "tableau": "p129-t178"}
+{"controle": "montant-illisible", "tableau": "p140-t151"}
+{"controle": "montant-illisible", "tableau": "p143-t155"}
 {"controle": "plusieurs-montants", "tableau": "p140-t151"}
 {"controle": "plusieurs-montants", "tableau": "p143-t155"}
 {"controle": "plusieurs-montants", "tableau": "p201-t232"}

@@ -19,6 +19,7 @@
 {"controle": "en-tete-repete", "tableau": "p095-t488"}
 {"controle": "montant-en-double", "tableau": "p049-t262"}
 {"controle": "montant-en-double", "tableau": "p050-t164"}
+{"controle": "montant-illisible", "tableau": "p028-t514"}
 {"controle": "plusieurs-montants", "tableau": "p049-t262"}
 {"controle": "plusieurs-montants", "tableau": "p050-t164"}
 {"controle": "plusieurs-montants", "tableau": "p060-t242"}

@@ -10,6 +10,7 @@
 {"controle": "en-tete-repete", "tableau": "p209-t205"}
 {"controle": "montant-en-double", "tableau": "p052-t200"}
 {"controle": "montant-en-double", "tableau": "p201-t198"}
+{"controle": "montant-illisible", "tableau": "p201-t198"}
 {"controle": "nombres-isoles", "page": 49}
 {"controle": "nombres-isoles", "page": 97}
 {"controle": "plusieurs-montants", "tableau": "p049-t548"}
