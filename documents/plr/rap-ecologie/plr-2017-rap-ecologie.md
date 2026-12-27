@@ -9988,34 +9988,34 @@ Cet indicateur reste particulièrement complexe à interpréter et très dépend
 
 ### 2016 / AUTORISATIONS D’ENGAGEMENT
 
-<!-- tableau id=p260-t255 pages=260 -->
+<!-- tableau id=p260-t255 pages=260 lignes="Prévision LFI 2016|Consommation 2016" -->
 2016 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l'action / sous-action Prévision LFI 2016 Consommation 2016 | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
-| --- | --- | --- | --- | --- |
-| 01 – Production de l'information géographique | 77 526 340 |  |  | 77 526 340 |
-| 02 – Recherche dans le domaine de l'information géographique | 13 681 119 | 754 000 |  | 14 435 119 |
-| 03 – Pilotage de la politique d'information géographique | 371 728 | 79 000 |  | 450 728 |
-| 12 – Information géographique et cartographique | 95 089 775 | 16 000 | 95 105 775 | 95 105 775 |
-| 13 – Météorologie | 198 241 019 |  | 198 241 019 | 198 241 019 |
-| Total des AE prévues en LFI | 293 330 794 | 16 000 | 293 346 794 | 293 346 794 |
-| Total des AE consommées | 91 579 187 | 833 000 |  | 92 412 187 |
+| Numéro et intitulé de l'action / sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- |
+| 01 – Production de l'information géographique | Consommation 2016 | 77 526 340 |  |  | 77 526 340 |
+| 02 – Recherche dans le domaine de l'information géographique | Consommation 2016 | 13 681 119 | 754 000 |  | 14 435 119 |
+| 03 – Pilotage de la politique d'information géographique | Consommation 2016 | 371 728 | 79 000 |  | 450 728 |
+| 12 – Information géographique et cartographique | Prévision LFI 2016 | 95 089 775 | 16 000 | 95 105 775 | 95 105 775 |
+| 13 – Météorologie | Prévision LFI 2016 | 198 241 019 |  | 198 241 019 | 198 241 019 |
+| Total des AE prévues en LFI |  | 293 330 794 | 16 000 | 293 346 794 | 293 346 794 |
+| Total des AE consommées |  | 91 579 187 | 833 000 |  | 92 412 187 |
 <!-- /tableau -->
 
 ### 2016 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p260-t490 pages=260 -->
+<!-- tableau id=p260-t490 pages=260 lignes="Prévision LFI 2016|Consommation 2016" -->
 2016 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action / sous-action Prévision LFI 2016 Consommation 2016 | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
-| --- | --- | --- | --- | --- |
-| 01 – Production de l'information géographique | 77 526 340 |  |  | 77 526 340 |
-| 02 – Recherche dans le domaine de l'information géographique | 13 681 119 | 754 000 |  | 14 435 119 |
-| 03 – Pilotage de la politique d'information géographique | 340 560 | 29 000 |  | 369 560 |
-| 12 – Information géographique et cartographique | 95 089 775 | 16 000 | 95 105 775 | 95 105 775 |
-| 13 – Météorologie | 198 241 019 |  | 198 241 019 | 198 241 019 |
-| Total des CP prévus en LFI | 293 330 794 | 16 000 | 293 346 794 | 293 346 794 |
-| Total des CP consommés | 91 548 019 | 783 000 |  | 92 331 019 |
+| Numéro et intitulé de l'action / sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- |
+| 01 – Production de l'information géographique | Consommation 2016 | 77 526 340 |  |  | 77 526 340 |
+| 02 – Recherche dans le domaine de l'information géographique | Consommation 2016 | 13 681 119 | 754 000 |  | 14 435 119 |
+| 03 – Pilotage de la politique d'information géographique | Consommation 2016 | 340 560 | 29 000 |  | 369 560 |
+| 12 – Information géographique et cartographique | Prévision LFI 2016 | 95 089 775 | 16 000 | 95 105 775 | 95 105 775 |
+| 13 – Météorologie | Prévision LFI 2016 | 198 241 019 |  | 198 241 019 | 198 241 019 |
+| Total des CP prévus en LFI |  | 293 330 794 | 16 000 | 293 346 794 | 293 346 794 |
+| Total des CP consommés |  | 91 548 019 | 783 000 |  | 92 331 019 |
 <!-- /tableau -->
 
 <!-- p. 261 -->

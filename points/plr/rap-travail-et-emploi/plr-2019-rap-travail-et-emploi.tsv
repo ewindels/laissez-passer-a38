@@ -1,156 +1,353 @@
 tableau	rangee	colonne	valeur	facteur	tags
-p014-t325	*	*			budget:budget-general etape:execution exercice:2019 mission:travail-et-emploi unite:euro
-p014-t325	22	1	14664363017		grandeur:ae
-p014-t325	22	2	14192771668		grandeur:cp
-p015-t249	*	*			budget:budget-general etape:execution exercice:2019 mission:travail-et-emploi unite:euro
-p015-t249	*	3			grandeur:ae
-p015-t249	*	5			grandeur:cp
-p015-t249	1	*			programme:p102
-p015-t249	3	*			action:p102-01 programme:p102
-p015-t249	5	*			action:p102-02 programme:p102
-p015-t249	7	*			action:p102-03 programme:p102
-p015-t249	9	*			programme:p103
-p015-t249	11	*			action:p103-01 programme:p103
-p015-t249	13	*			action:p103-02 programme:p103
-p015-t249	15	*			action:p103-03 programme:p103
-p015-t249	17	*			action:p103-04 programme:p103
-p015-t249	19	*			programme:p111
-p015-t249	21	*			action:p111-01 programme:p111
-p015-t249	23	*			action:p111-02 programme:p111
-p015-t249	25	*			action:p111-03 programme:p111
-p015-t249	27	*			programme:p155
-p015-t249	29	*			action:p155-07 programme:p155
-p015-t249	31	*			action:p155-08 programme:p155
-p015-t249	33	*			action:p155-09 programme:p155
-p015-t249	35	*			action:p155-10 programme:p155
-p015-t249	37	*			action:p155-11 programme:p155
-p015-t249	39	*			action:p155-12 programme:p155
-p015-t249	41	*			action:p155-13 programme:p155
-p015-t249	43	*			action:p155-14 programme:p155
-p015-t249	45	*			action:p155-15 programme:p155
-p015-t249	47	*			action:p155-16 programme:p155
-p015-t249	49	*			action:p155-17 programme:p155
-p015-t249	51	*			action:p155-18 programme:p155
+p014-t325	*	*			budget:budget-general exercice:2019 mission:travail-et-emploi unite:euro
+p014-t325	*	1			grandeur:ae
+p014-t325	*	2			grandeur:cp
+p014-t325	22	*			etape:execution
+p014-t325	21	1	15331046389		
+p014-t325	21	2	14606687789		
+p014-t325	22	1	14664363017		
+p014-t325	22	2	14192771668		
+p015-t249	*	*			budget:budget-general mission:travail-et-emploi unite:euro
+p015-t249	*	2			exercice:2018 grandeur:ae
+p015-t249	*	3			exercice:2019 grandeur:ae
+p015-t249	*	4			exercice:2018 grandeur:cp
+p015-t249	*	5			exercice:2019 grandeur:cp
+p015-t249	0	*			etape:lfi fonds-de-concours:inclus programme:p102
+p015-t249	1	*			etape:execution programme:p102
+p015-t249	2	*			action:p102-01 etape:lfi fonds-de-concours:inclus programme:p102
+p015-t249	3	*			action:p102-01 etape:execution programme:p102
+p015-t249	4	*			action:p102-02 etape:lfi fonds-de-concours:inclus programme:p102
+p015-t249	5	*			action:p102-02 etape:execution programme:p102
+p015-t249	6	*			action:p102-03 etape:lfi fonds-de-concours:inclus programme:p102
+p015-t249	7	*			action:p102-03 etape:execution programme:p102
+p015-t249	8	*			etape:lfi fonds-de-concours:inclus programme:p103
+p015-t249	9	*			etape:execution programme:p103
+p015-t249	10	*			action:p103-01 etape:lfi fonds-de-concours:inclus programme:p103
+p015-t249	11	*			action:p103-01 etape:execution programme:p103
+p015-t249	12	*			action:p103-02 etape:lfi fonds-de-concours:inclus programme:p103
+p015-t249	13	*			action:p103-02 etape:execution programme:p103
+p015-t249	14	*			action:p103-03 etape:lfi fonds-de-concours:inclus programme:p103
+p015-t249	15	*			action:p103-03 etape:execution programme:p103
+p015-t249	16	*			action:p103-04 etape:lfi fonds-de-concours:inclus programme:p103
+p015-t249	17	*			action:p103-04 etape:execution programme:p103
+p015-t249	18	*			etape:lfi fonds-de-concours:inclus programme:p111
+p015-t249	19	*			etape:execution programme:p111
+p015-t249	20	*			action:p111-01 etape:lfi fonds-de-concours:inclus programme:p111
+p015-t249	21	*			action:p111-01 etape:execution programme:p111
+p015-t249	22	*			action:p111-02 etape:lfi fonds-de-concours:inclus programme:p111
+p015-t249	23	*			action:p111-02 etape:execution programme:p111
+p015-t249	24	*			action:p111-03 etape:lfi fonds-de-concours:inclus programme:p111
+p015-t249	25	*			action:p111-03 etape:execution programme:p111
+p015-t249	26	*			etape:lfi fonds-de-concours:inclus programme:p155
+p015-t249	27	*			etape:execution programme:p155
+p015-t249	28	*			action:p155-07 etape:lfi fonds-de-concours:inclus programme:p155
+p015-t249	29	*			action:p155-07 etape:execution programme:p155
+p015-t249	30	*			action:p155-08 etape:lfi fonds-de-concours:inclus programme:p155
+p015-t249	31	*			action:p155-08 etape:execution programme:p155
+p015-t249	32	*			action:p155-09 etape:lfi fonds-de-concours:inclus programme:p155
+p015-t249	33	*			action:p155-09 etape:execution programme:p155
+p015-t249	34	*			action:p155-10 etape:lfi fonds-de-concours:inclus programme:p155
+p015-t249	35	*			action:p155-10 etape:execution programme:p155
+p015-t249	36	*			action:p155-11 etape:lfi fonds-de-concours:inclus programme:p155
+p015-t249	37	*			action:p155-11 etape:execution programme:p155
+p015-t249	38	*			action:p155-12 etape:lfi fonds-de-concours:inclus programme:p155
+p015-t249	39	*			action:p155-12 etape:execution programme:p155
+p015-t249	40	*			action:p155-13 etape:lfi fonds-de-concours:inclus programme:p155
+p015-t249	41	*			action:p155-13 etape:execution programme:p155
+p015-t249	42	*			action:p155-14 etape:lfi fonds-de-concours:inclus programme:p155
+p015-t249	43	*			action:p155-14 etape:execution programme:p155
+p015-t249	44	*			action:p155-15 etape:lfi fonds-de-concours:inclus programme:p155
+p015-t249	45	*			action:p155-15 etape:execution programme:p155
+p015-t249	46	*			action:p155-16 etape:lfi fonds-de-concours:inclus programme:p155
+p015-t249	47	*			action:p155-16 etape:execution programme:p155
+p015-t249	48	*			action:p155-17 etape:lfi fonds-de-concours:inclus programme:p155
+p015-t249	49	*			action:p155-17 etape:execution programme:p155
+p015-t249	50	*			action:p155-18 etape:lfi fonds-de-concours:inclus programme:p155
+p015-t249	51	*			action:p155-18 etape:execution programme:p155
+p015-t249	0	2	7190084549		
+p015-t249	0	3	6276522643		
+p015-t249	0	4	7869290277		
+p015-t249	0	5	6440154518		
+p015-t249	1	2	4862103298		
 p015-t249	1	3	5788845119		
+p015-t249	1	4	7476738013		
 p015-t249	1	5	6408889825		
+p015-t249	2	2	4065989130		
+p015-t249	2	3	3587788367		
+p015-t249	2	4	4065989130		
+p015-t249	2	5	3587788367		
+p015-t249	3	2	3925338767		
 p015-t249	3	3	3551424231		
+p015-t249	3	4	3926851618		
 p015-t249	3	5	3551292452		
+p015-t249	4	2	2609500321		
+p015-t249	4	3	2102490329		
+p015-t249	4	4	3300030849		
+p015-t249	4	5	2273040884		
+p015-t249	5	2	455008887		
 p015-t249	5	3	1582178408		
+p015-t249	5	4	3086015559		
 p015-t249	5	5	2177045882		
+p015-t249	6	2	514595098		
+p015-t249	6	3	586243947		
+p015-t249	6	4	503270298		
+p015-t249	6	5	579325267		
+p015-t249	7	2	481755644		
 p015-t249	7	3	655242479		
+p015-t249	7	4	463870836		
 p015-t249	7	5	680551491		
+p015-t249	8	2	6126321638		
+p015-t249	8	3	7918793007		
+p015-t249	8	4	7008374918		
+p015-t249	8	5	6766229090		
+p015-t249	9	2	6025984163		
 p015-t249	9	3	8142966426		
+p015-t249	9	4	6724355016		
 p015-t249	9	5	7031943584		
+p015-t249	10	2	447384112		
+p015-t249	10	3	440088059		
+p015-t249	10	4	1459563838		
+p015-t249	10	5	399169371		
+p015-t249	11	2	131471375		
 p015-t249	11	3	208399919		
+p015-t249	11	4	1051955105		
 p015-t249	11	5	380377343		
+p015-t249	12	2	1654914707		
+p015-t249	12	3	1653854111		
+p015-t249	12	4	1847734511		
+p015-t249	12	5	1023462602		
+p015-t249	13	2	1768322698		
 p015-t249	13	3	1901323678		
+p015-t249	13	4	2067136047		
 p015-t249	13	5	1258086021		
+p015-t249	14	2	3022372537		
+p015-t249	14	3	3444081658		
+p015-t249	14	4	3022872537		
+p015-t249	14	5	3423789258		
+p015-t249	15	2	3211523031		
 p015-t249	15	3	3760858108		
+p015-t249	15	4	3215194029		
 p015-t249	15	5	3761568920		
+p015-t249	16	2	1001650282		
+p015-t249	16	3	2380769179		
+p015-t249	16	4	678204032		
+p015-t249	16	5	1919807859		
+p015-t249	17	2	914667059		
 p015-t249	17	3	2272384721		
+p015-t249	17	4	390069835		
 p015-t249	17	5	1631911300		
+p015-t249	18	2	154928388		
+p015-t249	18	3	56969516		
+p015-t249	18	4	86524713		
+p015-t249	18	5	87988820		
+p015-t249	19	2	139985067		
 p015-t249	19	3	46010197		
+p015-t249	19	4	71576663		
 p015-t249	19	5	74127159		
+p015-t249	20	2	24408599		
+p015-t249	20	3	24125000		
+p015-t249	20	4	24108599		
+p015-t249	20	5	24425000		
+p015-t249	21	2	23988017		
 p015-t249	21	3	23983808		
+p015-t249	21	4	23675571		
 p015-t249	21	5	24343325		
+p015-t249	22	2	24026130		
+p015-t249	22	3	21102000		
+p015-t249	22	4	24026130		
+p015-t249	22	5	21102000		
+p015-t249	23	2	10447837		
 p015-t249	23	3	12067205		
+p015-t249	23	4	9853525		
 p015-t249	23	5	9887830		
+p015-t249	24	2	106493659		
+p015-t249	24	3	11742516		
+p015-t249	24	4	38389984		
+p015-t249	24	5	42461820		
+p015-t249	25	2	105549213		
 p015-t249	25	3	9959184		
+p015-t249	25	4	38047567		
 p015-t249	25	5	39896004		
+p015-t249	26	2	695846008		
+p015-t249	26	3	699547903		
+p015-t249	26	4	692533105		
+p015-t249	26	5	697946455		
+p015-t249	27	2	680493893		
 p015-t249	27	3	686541276		
+p015-t249	27	4	676066798		
 p015-t249	27	5	677811101		
+p015-t249	28	2	9200000		
+p015-t249	28	3	9300000		
+p015-t249	28	4	9200000		
+p015-t249	28	5	9300000		
+p015-t249	29	2	10592903		
 p015-t249	29	3	10370569		
+p015-t249	29	4	8077507		
 p015-t249	29	5	12653825		
+p015-t249	30	2	5780449		
+p015-t249	30	3	5598704		
+p015-t249	30	4	3629379		
+p015-t249	30	5	3549711		
+p015-t249	31	2	3371379		
 p015-t249	31	3	21205776		
+p015-t249	31	4	3419168		
 p015-t249	31	5	10796331		
+p015-t249	32	2	13194735		
+p015-t249	32	3	16948951		
+p015-t249	32	4	13194735		
+p015-t249	32	5	16948951		
+p015-t249	33	2	14686032		
 p015-t249	33	3	16626172		
+p015-t249	33	4	14865655		
 p015-t249	33	5	14988501		
+p015-t249	34	2	3668426		
+p015-t249	34	3	2338591		
+p015-t249	34	4	3761874		
+p015-t249	34	5	4041419		
+p015-t249	35	2	3429587		
 p015-t249	35	3	701064		
+p015-t249	35	4	1973084		
 p015-t249	35	5	1467853		
+p015-t249	36	2	3473380		
+p015-t249	36	3	7436380		
+p015-t249	36	4	3546758		
+p015-t249	36	5	7509758		
+p015-t249	37	2	3838057		
 p015-t249	37	3	3603476		
+p015-t249	37	4	3691886		
 p015-t249	37	5	3415552		
+p015-t249	38	2	8626721		
+p015-t249	38	3	14653722		
+p015-t249	38	4	8230508		
+p015-t249	38	5	14257508		
+p015-t249	39	2	7018903		
 p015-t249	39	3	6282658		
+p015-t249	39	4	6205403		
 p015-t249	39	5	6417115		
+p015-t249	40	2	29456466		
+p015-t249	40	3	28814585		
+p015-t249	40	4	28524020		
+p015-t249	40	5	27882138		
+p015-t249	41	2	28232489		
 p015-t249	41	3	27121908		
+p015-t249	41	4	28509552		
 p015-t249	41	5	27442272		
+p015-t249	42	2	73828330		
+p015-t249	42	3	72085906		
+p015-t249	42	4	73828330		
+p015-t249	42	5	72085906		
+p015-t249	43	2	71826142		
 p015-t249	43	3	69827030		
+p015-t249	43	4	71826142		
 p015-t249	43	5	69827030		
+p015-t249	44	2	82474545		
+p015-t249	44	3	85833693		
+p015-t249	44	4	82474545		
+p015-t249	44	5	85833693		
+p015-t249	45	2	84908504		
 p015-t249	45	3	85205024		
+p015-t249	45	4	84908504		
 p015-t249	45	5	85205024		
+p015-t249	46	2	344075450		
+p015-t249	46	3	333271905		
+p015-t249	46	4	344075450		
+p015-t249	46	5	333271905		
+p015-t249	47	2	328529039		
 p015-t249	47	3	328843538		
+p015-t249	47	4	328529039		
 p015-t249	47	5	328843538		
+p015-t249	48	2	22329745		
+p015-t249	48	3	21752975		
+p015-t249	48	4	22329745		
+p015-t249	48	5	21752975		
+p015-t249	49	2	20392280		
 p015-t249	49	3	20494570		
+p015-t249	49	4	20392280		
 p015-t249	49	5	20494570		
+p015-t249	50	2	99737761		
+p015-t249	50	3	101512491		
+p015-t249	50	4	99737761		
+p015-t249	50	5	101512491		
+p015-t249	51	2	103668578		
 p015-t249	51	3	96259491		
+p015-t249	51	4	103668578		
 p015-t249	51	5	96259491		
 p034-t262	*	*			budget:budget-general exercice:2019 grandeur:ae mission:travail-et-emploi programme:p102 unite:euro
 p034-t262	*	2			titre:t3
 p034-t262	*	3			titre:t6
 p034-t262	*	4			titre:t7
-p034-t262	0	*			action:p102-01 etape:lfi
+p034-t262	*	6			etape:lfi fonds-de-concours:inclus
+p034-t262	0	*			action:p102-01
 p034-t262	1	*			action:p102-01 etape:execution
-p034-t262	2	*			action:p102-01 etape:lfi sous-action:p102-01-01
+p034-t262	2	*			action:p102-01 sous-action:p102-01-01
 p034-t262	3	*			action:p102-01 etape:execution sous-action:p102-01-01
-p034-t262	4	*			action:p102-01 etape:lfi sous-action:p102-01-02
+p034-t262	4	*			action:p102-01 sous-action:p102-01-02
 p034-t262	5	*			action:p102-01 etape:execution sous-action:p102-01-02
-p034-t262	6	*			action:p102-02 etape:lfi
+p034-t262	6	*			action:p102-02
 p034-t262	7	*			action:p102-02 etape:execution
-p034-t262	8	*			action:p102-02 etape:lfi sous-action:p102-02-01
+p034-t262	8	*			action:p102-02 sous-action:p102-02-01
 p034-t262	9	*			action:p102-02 etape:execution sous-action:p102-02-01
-p034-t262	10	*			action:p102-02 etape:lfi sous-action:p102-02-02
+p034-t262	10	*			action:p102-02 sous-action:p102-02-02
 p034-t262	11	*			action:p102-02 etape:execution sous-action:p102-02-02
-p034-t262	12	*			action:p102-03 etape:lfi
+p034-t262	12	*			action:p102-03
 p034-t262	13	*			action:p102-03 etape:execution
-p034-t262	14	*			etape:lfi
 p034-t262	18	*			etape:execution
-p034-t262	0	2	1372705500		
-p034-t262	0	3	2215082867		
-p034-t262	0	5	3587788367		
+p034-t262	0	2	1372705500		etape:lfi
+p034-t262	0	3	2215082867		etape:lfi
+p034-t262	0	5	3587788367		etape:lfi
+p034-t262	0	6	3587788367		
 p034-t262	1	2	1361753429		
 p034-t262	1	3	2189670802		
 p034-t262	1	5	3551424231		
-p034-t262	2	2	8000		
-p034-t262	2	3	2210082867		
-p034-t262	2	5	2210090867		
+p034-t262	2	2	8000		etape:lfi
+p034-t262	2	3	2210082867		etape:lfi
+p034-t262	2	5	2210090867		etape:lfi
+p034-t262	2	6	2210090867		
 p034-t262	3	2	55929		
 p034-t262	3	3	2184934144		
 p034-t262	3	5	2184990073		
-p034-t262	4	2	1372697500		
-p034-t262	4	3	5000000		
-p034-t262	4	5	1377697500		
+p034-t262	4	2	1372697500		etape:lfi
+p034-t262	4	3	5000000		etape:lfi
+p034-t262	4	5	1377697500		etape:lfi
+p034-t262	4	6	1377697500		
 p034-t262	5	2	1361697500		
 p034-t262	5	3	4736657		
 p034-t262	5	5	1366434157		
-p034-t262	6	2	99493851		
-p034-t262	6	3	1999996478		
-p034-t262	6	4	3000000		
-p034-t262	6	5	2102490329		
+p034-t262	6	2	99493851		etape:lfi
+p034-t262	6	3	1999996478		etape:lfi
+p034-t262	6	4	3000000		etape:lfi
+p034-t262	6	5	2102490329		etape:lfi
+p034-t262	6	6	2102490329		
 p034-t262	7	2	95905488		
 p034-t262	7	3	1483062920		
 p034-t262	7	4	3210000		
 p034-t262	7	5	1582178408		
-p034-t262	8	2	45052928		
-p034-t262	8	3	429905891		
-p034-t262	8	4	3000000		
-p034-t262	8	5	477958819		
+p034-t262	8	2	45052928		etape:lfi
+p034-t262	8	3	429905891		etape:lfi
+p034-t262	8	4	3000000		etape:lfi
+p034-t262	8	5	477958819		etape:lfi
+p034-t262	8	6	477958819		
 p034-t262	9	2	43426567		
 p034-t262	9	3	-93607994		
 p034-t262	9	4	3210000		
 p034-t262	9	5	-46971428		
-p034-t262	10	2	54440923		
-p034-t262	10	3	1570090587		
-p034-t262	10	5	1624531510		
+p034-t262	10	2	54440923		etape:lfi
+p034-t262	10	3	1570090587		etape:lfi
+p034-t262	10	5	1624531510		etape:lfi
+p034-t262	10	6	1624531510		
 p034-t262	11	2	52478922		
 p034-t262	11	3	1576670915		
 p034-t262	11	5	1629149836		
-p034-t262	12	3	586243947		
-p034-t262	12	5	586243947		
+p034-t262	12	3	586243947		etape:lfi
+p034-t262	12	5	586243947		etape:lfi
+p034-t262	12	6	586243947		
 p034-t262	13	3	655242479		
 p034-t262	13	5	655242479		
-p034-t262	14	2	1472199351		
-p034-t262	14	3	4801323292		
-p034-t262	14	4	3000000		
-p034-t262	14	5	6276522643		
+p034-t262	14	2	1472199351		etape:lfi
+p034-t262	14	3	4801323292		etape:lfi
+p034-t262	14	4	3000000		etape:lfi
+p034-t262	14	5	6276522643		etape:lfi
+p034-t262	14	6	6276522643		
 p034-t262	18	2	1457658917		
 p034-t262	18	3	4327976201		
 p034-t262	18	4	3210000		
@@ -159,74 +356,242 @@ p035-t164	*	*			budget:budget-general exercice:2019 grandeur:cp mission:travail-
 p035-t164	*	2			titre:t3
 p035-t164	*	3			titre:t6
 p035-t164	*	4			titre:t7
-p035-t164	0	*			action:p102-01 etape:lfi
+p035-t164	*	6			etape:lfi fonds-de-concours:inclus
+p035-t164	0	*			action:p102-01
 p035-t164	1	*			action:p102-01 etape:execution
-p035-t164	2	*			action:p102-01 etape:lfi sous-action:p102-01-01
+p035-t164	2	*			action:p102-01 sous-action:p102-01-01
 p035-t164	3	*			action:p102-01 etape:execution sous-action:p102-01-01
-p035-t164	4	*			action:p102-01 etape:lfi sous-action:p102-01-02
+p035-t164	4	*			action:p102-01 sous-action:p102-01-02
 p035-t164	5	*			action:p102-01 etape:execution sous-action:p102-01-02
-p035-t164	6	*			action:p102-02 etape:lfi
+p035-t164	6	*			action:p102-02
 p035-t164	7	*			action:p102-02 etape:execution
-p035-t164	8	*			action:p102-02 etape:lfi sous-action:p102-02-01
+p035-t164	8	*			action:p102-02 sous-action:p102-02-01
 p035-t164	9	*			action:p102-02 etape:execution sous-action:p102-02-01
-p035-t164	10	*			action:p102-02 etape:lfi sous-action:p102-02-02
+p035-t164	10	*			action:p102-02 sous-action:p102-02-02
 p035-t164	11	*			action:p102-02 etape:execution sous-action:p102-02-02
-p035-t164	12	*			action:p102-03 etape:lfi
+p035-t164	12	*			action:p102-03
 p035-t164	13	*			action:p102-03 etape:execution
-p035-t164	14	*			etape:lfi
 p035-t164	18	*			etape:execution
-p035-t164	0	2	1372705500		
-p035-t164	0	3	2215082867		
-p035-t164	0	5	3587788367		
+p035-t164	0	2	1372705500		etape:lfi
+p035-t164	0	3	2215082867		etape:lfi
+p035-t164	0	5	3587788367		etape:lfi
+p035-t164	0	6	3587788367		
 p035-t164	1	2	1361706159		
 p035-t164	1	3	2189586293		
 p035-t164	1	5	3551292452		
-p035-t164	2	2	8000		
-p035-t164	2	3	2210082867		
-p035-t164	2	5	2210090867		
+p035-t164	2	2	8000		etape:lfi
+p035-t164	2	3	2210082867		etape:lfi
+p035-t164	2	5	2210090867		etape:lfi
+p035-t164	2	6	2210090867		
 p035-t164	3	2	8659		
 p035-t164	3	3	2184849636		
 p035-t164	3	5	2184858294		
-p035-t164	4	2	1372697500		
-p035-t164	4	3	5000000		
-p035-t164	4	5	1377697500		
+p035-t164	4	2	1372697500		etape:lfi
+p035-t164	4	3	5000000		etape:lfi
+p035-t164	4	5	1377697500		etape:lfi
+p035-t164	4	6	1377697500		
 p035-t164	5	2	1361697500		
 p035-t164	5	3	4736657		
 p035-t164	5	5	1366434157		
-p035-t164	6	2	99493851		
-p035-t164	6	3	2170547033		
-p035-t164	6	4	3000000		
-p035-t164	6	5	2273040884		
+p035-t164	6	2	99493851		etape:lfi
+p035-t164	6	3	2170547033		etape:lfi
+p035-t164	6	4	3000000		etape:lfi
+p035-t164	6	5	2273040884		etape:lfi
+p035-t164	6	6	2273040884		
 p035-t164	7	2	97471242		
 p035-t164	7	3	2076364640		
 p035-t164	7	4	3210000		
 p035-t164	7	5	2177045882		
-p035-t164	8	2	45052928		
-p035-t164	8	3	600456446		
-p035-t164	8	4	3000000		
-p035-t164	8	5	648509374		
+p035-t164	8	2	45052928		etape:lfi
+p035-t164	8	3	600456446		etape:lfi
+p035-t164	8	4	3000000		etape:lfi
+p035-t164	8	5	648509374		etape:lfi
+p035-t164	8	6	648509374		
 p035-t164	9	2	43426567		
 p035-t164	9	3	525382405		
 p035-t164	9	4	3210000		
 p035-t164	9	5	572018972		
-p035-t164	10	2	54440923		
-p035-t164	10	3	1570090587		
-p035-t164	10	5	1624531510		
+p035-t164	10	2	54440923		etape:lfi
+p035-t164	10	3	1570090587		etape:lfi
+p035-t164	10	5	1624531510		etape:lfi
+p035-t164	10	6	1624531510		
 p035-t164	11	2	54044675		
 p035-t164	11	3	1550982235		
 p035-t164	11	5	1605026910		
-p035-t164	12	3	579325267		
-p035-t164	12	5	579325267		
+p035-t164	12	3	579325267		etape:lfi
+p035-t164	12	5	579325267		etape:lfi
+p035-t164	12	6	579325267		
 p035-t164	13	3	680551491		
 p035-t164	13	5	680551491		
-p035-t164	14	2	1472199351		
-p035-t164	14	3	4964955167		
-p035-t164	14	4	3000000		
-p035-t164	14	5	6440154518		
+p035-t164	14	2	1472199351		etape:lfi
+p035-t164	14	3	4964955167		etape:lfi
+p035-t164	14	4	3000000		etape:lfi
+p035-t164	14	5	6440154518		etape:lfi
+p035-t164	14	6	6440154518		
 p035-t164	18	2	1459177401		
 p035-t164	18	3	4946502424		
 p035-t164	18	4	3210000		
 p035-t164	18	5	6408889825		
+p036-t259	*	*			budget:budget-general exercice:2018 grandeur:ae mission:travail-et-emploi programme:p102 unite:euro
+p036-t259	*	2			titre:t3
+p036-t259	*	3			titre:t6
+p036-t259	*	4			titre:t7
+p036-t259	*	5			etape:lfi
+p036-t259	0	*			action:p102-01
+p036-t259	1	*			action:p102-01 etape:execution
+p036-t259	2	*			action:p102-01 sous-action:p102-01-01
+p036-t259	3	*			action:p102-01 etape:execution sous-action:p102-01-01
+p036-t259	4	*			action:p102-01 sous-action:p102-01-02
+p036-t259	5	*			action:p102-01 etape:execution sous-action:p102-01-02
+p036-t259	6	*			action:p102-02
+p036-t259	7	*			action:p102-02 etape:execution
+p036-t259	8	*			action:p102-02 sous-action:p102-02-01
+p036-t259	9	*			action:p102-02 etape:execution sous-action:p102-02-01
+p036-t259	10	*			action:p102-02 sous-action:p102-02-02
+p036-t259	11	*			action:p102-02 etape:execution sous-action:p102-02-02
+p036-t259	12	*			action:p102-03
+p036-t259	13	*			action:p102-03 etape:execution
+p036-t259	15	*			etape:execution
+p036-t259	0	2	1458972557		etape:lfi
+p036-t259	0	3	2607016573		etape:lfi
+p036-t259	0	5	4065989130		
+p036-t259	0	6	4065989130		etape:lfi fonds-de-concours:inclus
+p036-t259	1	2	1458290830		
+p036-t259	1	3	2467047937		
+p036-t259	1	6	3925338767		
+p036-t259	2	2	1581751		etape:lfi
+p036-t259	2	3	2595016573		etape:lfi
+p036-t259	2	5	2596598324		
+p036-t259	2	6	2596598324		etape:lfi fonds-de-concours:inclus
+p036-t259	3	2	319134		
+p036-t259	3	3	2458222937		
+p036-t259	3	6	2458542071		
+p036-t259	4	2	1457390806		etape:lfi
+p036-t259	4	3	12000000		etape:lfi
+p036-t259	4	5	1469390806		
+p036-t259	4	6	1469390806		etape:lfi fonds-de-concours:inclus
+p036-t259	5	2	1457971696		
+p036-t259	5	3	8825000		
+p036-t259	5	6	1466796696		
+p036-t259	6	2	105813310		etape:lfi
+p036-t259	6	3	2464722727		etape:lfi
+p036-t259	6	4	3000000		etape:lfi
+p036-t259	6	5	2573536037		
+p036-t259	6	6	2609500321		etape:lfi fonds-de-concours:inclus
+p036-t259	7	2	65145127		
+p036-t259	7	3	385863760		
+p036-t259	7	4	4000000		
+p036-t259	7	6	455008887		
+p036-t259	8	2	50952928		etape:lfi
+p036-t259	8	3	765263404		etape:lfi
+p036-t259	8	4	3000000		etape:lfi
+p036-t259	8	5	819216332		
+p036-t259	8	6	819216332		etape:lfi fonds-de-concours:inclus
+p036-t259	9	2	54139411		
+p036-t259	9	3	-1402990414		
+p036-t259	9	4	4000000		
+p036-t259	9	6	-1344851003		
+p036-t259	10	2	54860382		etape:lfi
+p036-t259	10	3	1699459323		etape:lfi
+p036-t259	10	5	1754319705		
+p036-t259	10	6	1790283989		etape:lfi fonds-de-concours:inclus
+p036-t259	11	2	11005716		
+p036-t259	11	3	1788854174		
+p036-t259	11	6	1799859890		
+p036-t259	12	3	514595098		etape:lfi
+p036-t259	12	5	514595098		
+p036-t259	12	6	514595098		etape:lfi fonds-de-concours:inclus
+p036-t259	13	3	481755644		
+p036-t259	13	6	481755644		
+p036-t259	14	2	1564785867		etape:lfi
+p036-t259	14	3	5586334398		etape:lfi
+p036-t259	14	4	3000000		etape:lfi
+p036-t259	14	5	7154120265		
+p036-t259	14	6	7190084549		etape:lfi fonds-de-concours:inclus
+p036-t259	15	2	1523435957		
+p036-t259	15	3	3334667341		
+p036-t259	15	4	4000000		
+p036-t259	15	6	4862103298		
+p036-t542	*	*			budget:budget-general exercice:2018 grandeur:cp mission:travail-et-emploi programme:p102 unite:euro
+p036-t542	*	2			titre:t3
+p036-t542	*	3			titre:t6
+p036-t542	*	4			titre:t7
+p036-t542	*	5			etape:lfi
+p036-t542	0	*			action:p102-01
+p036-t542	1	*			action:p102-01 etape:execution
+p036-t542	2	*			action:p102-01 sous-action:p102-01-01
+p036-t542	3	*			action:p102-01 etape:execution sous-action:p102-01-01
+p036-t542	4	*			action:p102-01 sous-action:p102-01-02
+p036-t542	5	*			action:p102-01 etape:execution sous-action:p102-01-02
+p036-t542	6	*			action:p102-02
+p036-t542	7	*			action:p102-02 etape:execution
+p036-t542	8	*			action:p102-02 sous-action:p102-02-01
+p036-t542	9	*			action:p102-02 etape:execution sous-action:p102-02-01
+p036-t542	10	*			action:p102-02 sous-action:p102-02-02
+p036-t542	11	*			action:p102-02 etape:execution sous-action:p102-02-02
+p036-t542	12	*			action:p102-03
+p036-t542	13	*			action:p102-03 etape:execution
+p036-t542	15	*			etape:execution
+p036-t542	0	2	1458972557		etape:lfi
+p036-t542	0	3	2607016573		etape:lfi
+p036-t542	0	5	4065989130		
+p036-t542	0	6	4065989130		etape:lfi fonds-de-concours:inclus
+p036-t542	1	2	1458290830		
+p036-t542	1	3	2468560788		
+p036-t542	1	6	3926851618		
+p036-t542	2	2	1581751		etape:lfi
+p036-t542	2	3	2595016573		etape:lfi
+p036-t542	2	5	2596598324		
+p036-t542	2	6	2596598324		etape:lfi fonds-de-concours:inclus
+p036-t542	3	2	319134		
+p036-t542	3	3	2458222937		
+p036-t542	3	6	2458542071		
+p036-t542	4	2	1457390806		etape:lfi
+p036-t542	4	3	12000000		etape:lfi
+p036-t542	4	5	1469390806		
+p036-t542	4	6	1469390806		etape:lfi fonds-de-concours:inclus
+p036-t542	5	2	1457971696		
+p036-t542	5	3	10337851		
+p036-t542	5	6	1468309547		
+p036-t542	6	2	105813310		etape:lfi
+p036-t542	6	3	3155253255		etape:lfi
+p036-t542	6	4	3000000		etape:lfi
+p036-t542	6	5	3264066565		
+p036-t542	6	6	3300030849		etape:lfi fonds-de-concours:inclus
+p036-t542	7	2	107596265		
+p036-t542	7	3	2974419294		
+p036-t542	7	4	4000000		
+p036-t542	7	6	3086015559		
+p036-t542	8	2	50952928		etape:lfi
+p036-t542	8	3	1454293932		etape:lfi
+p036-t542	8	4	3000000		etape:lfi
+p036-t542	8	5	1508246860		
+p036-t542	8	6	1508246860		etape:lfi fonds-de-concours:inclus
+p036-t542	9	2	54139411		
+p036-t542	9	3	1191963176		
+p036-t542	9	4	4000000		
+p036-t542	9	6	1250102587		
+p036-t542	10	2	54860382		etape:lfi
+p036-t542	10	3	1700959323		etape:lfi
+p036-t542	10	5	1755819705		
+p036-t542	10	6	1791783989		etape:lfi fonds-de-concours:inclus
+p036-t542	11	2	53456854		
+p036-t542	11	3	1782456118		
+p036-t542	11	6	1835912972		
+p036-t542	12	3	503270298		etape:lfi
+p036-t542	12	5	503270298		
+p036-t542	12	6	503270298		etape:lfi fonds-de-concours:inclus
+p036-t542	13	3	463870836		
+p036-t542	13	6	463870836		
+p036-t542	14	2	1564785867		etape:lfi
+p036-t542	14	3	6265540126		etape:lfi
+p036-t542	14	4	3000000		etape:lfi
+p036-t542	14	5	7833325993		
+p036-t542	14	6	7869290277		etape:lfi fonds-de-concours:inclus
+p036-t542	15	2	1565887095		
+p036-t542	15	3	5906850918		
+p036-t542	15	4	4000000		
+p036-t542	15	6	7476738013		
 p040-t264	*	*			budget:budget-general exercice:2019 mission:travail-et-emploi programme:p102 unite:euro
 p040-t264	*	3			grandeur:ae titre:hors-t2
 p040-t264	*	4			grandeur:ae
@@ -249,43 +614,57 @@ p040-t264	14	*			action:p102-03 etape:execution
 p040-t264	15	*			etape:lfi
 p040-t264	18	*			etape:execution
 p040-t264	0	3	3587788367		
+p040-t264	0	4	3587788367		fonds-de-concours:inclus
 p040-t264	0	6	3587788367		
+p040-t264	0	7	3587788367		fonds-de-concours:inclus
 p040-t264	1	3	3551424231		
 p040-t264	1	4	3551424231		
 p040-t264	1	6	3551292452		
 p040-t264	1	7	3551292452		
 p040-t264	2	3	2210090867		
+p040-t264	2	4	2210090867		fonds-de-concours:inclus
 p040-t264	2	6	2210090867		
+p040-t264	2	7	2210090867		fonds-de-concours:inclus
 p040-t264	3	3	2184990073		
 p040-t264	3	4	2184990073		
 p040-t264	3	6	2184858294		
 p040-t264	3	7	2184858294		
 p040-t264	4	3	1377697500		
+p040-t264	4	4	1377697500		fonds-de-concours:inclus
 p040-t264	4	6	1377697500		
+p040-t264	4	7	1377697500		fonds-de-concours:inclus
 p040-t264	5	3	1366434157		
 p040-t264	5	4	1366434157		
 p040-t264	5	6	1366434157		
 p040-t264	5	7	1366434157		
 p040-t264	6	3	2102490329		
+p040-t264	6	4	2102490329		fonds-de-concours:inclus
 p040-t264	6	6	2273040884		
+p040-t264	6	7	2273040884		fonds-de-concours:inclus
 p040-t264	7	3	1582178408		
 p040-t264	7	4	1582178408		
 p040-t264	7	6	2177045882		
 p040-t264	7	7	2177045882		
 p040-t264	9	3	477958819		
+p040-t264	9	4	477958819		fonds-de-concours:inclus
 p040-t264	9	6	648509374		
+p040-t264	9	7	648509374		fonds-de-concours:inclus
 p040-t264	10	3	-46971428		
 p040-t264	10	4	-46971428		
 p040-t264	10	6	572018972		
 p040-t264	10	7	572018972		
 p040-t264	11	3	1624531510		
+p040-t264	11	4	1624531510		fonds-de-concours:inclus
 p040-t264	11	6	1624531510		
+p040-t264	11	7	1624531510		fonds-de-concours:inclus
 p040-t264	12	3	1629149836		
 p040-t264	12	4	1629149836		
 p040-t264	12	6	1605026910		
 p040-t264	12	7	1605026910		
 p040-t264	13	3	586243947		
+p040-t264	13	4	586243947		fonds-de-concours:inclus
 p040-t264	13	6	579325267		
+p040-t264	13	7	579325267		fonds-de-concours:inclus
 p040-t264	14	3	655242479		
 p040-t264	14	4	655242479		
 p040-t264	14	6	680551491		
@@ -308,171 +687,379 @@ p090-t581	1	7	71		exercice:2020 publication:plf statut:objectif
 p095-t262	*	*			budget:budget-general exercice:2019 grandeur:ae mission:travail-et-emploi programme:p103 unite:euro
 p095-t262	*	2			titre:t3
 p095-t262	*	3			titre:t6
-p095-t262	0	*			action:p103-01 etape:lfi
+p095-t262	*	5			etape:lfi fonds-de-concours:inclus
+p095-t262	0	*			action:p103-01
 p095-t262	1	*			action:p103-01 etape:execution
-p095-t262	2	*			action:p103-01 etape:lfi sous-action:p103-01-01
+p095-t262	2	*			action:p103-01 sous-action:p103-01-01
 p095-t262	3	*			action:p103-01 etape:execution sous-action:p103-01-01
-p095-t262	4	*			action:p103-01 etape:lfi sous-action:p103-01-02
+p095-t262	4	*			action:p103-01 sous-action:p103-01-02
 p095-t262	5	*			action:p103-01 etape:execution sous-action:p103-01-02
-p095-t262	6	*			action:p103-02 etape:lfi
+p095-t262	6	*			action:p103-02
 p095-t262	7	*			action:p103-02 etape:execution
-p095-t262	8	*			action:p103-02 etape:lfi sous-action:p103-02-03
+p095-t262	8	*			action:p103-02 sous-action:p103-02-03
 p095-t262	9	*			action:p103-02 etape:execution sous-action:p103-02-03
-p095-t262	10	*			action:p103-02 etape:lfi sous-action:p103-02-04
+p095-t262	10	*			action:p103-02 sous-action:p103-02-04
 p095-t262	11	*			action:p103-02 etape:execution sous-action:p103-02-04
-p095-t262	12	*			action:p103-03 etape:lfi
+p095-t262	12	*			action:p103-03
 p095-t262	13	*			action:p103-03 etape:execution
-p095-t262	14	*			action:p103-03 etape:lfi sous-action:p103-03-01
+p095-t262	14	*			action:p103-03 sous-action:p103-03-01
 p095-t262	15	*			action:p103-03 etape:execution sous-action:p103-03-01
-p095-t262	16	*			action:p103-03 etape:lfi sous-action:p103-03-02
+p095-t262	16	*			action:p103-03 sous-action:p103-03-02
 p095-t262	17	*			action:p103-03 etape:execution sous-action:p103-03-02
-p095-t262	18	*			action:p103-04 etape:lfi
+p095-t262	18	*			action:p103-04
 p095-t262	19	*			action:p103-04 etape:execution
-p095-t262	20	*			etape:lfi
 p095-t262	24	*			etape:execution
-p095-t262	0	2	18000		
-p095-t262	0	3	440070059		
-p095-t262	0	4	440088059		
+p095-t262	0	2	18000		etape:lfi
+p095-t262	0	3	440070059		etape:lfi
+p095-t262	0	4	440088059		etape:lfi
+p095-t262	0	5	440088059		
 p095-t262	1	2	1989267		
 p095-t262	1	3	206410652		
 p095-t262	1	4	208399919		
-p095-t262	2	3	268438389		
-p095-t262	2	4	268438389		
+p095-t262	2	3	268438389		etape:lfi
+p095-t262	2	4	268438389		etape:lfi
+p095-t262	2	5	268438389		
 p095-t262	3	2	1970944		
 p095-t262	3	3	64447236		
 p095-t262	3	4	66418180		
-p095-t262	4	2	18000		
-p095-t262	4	3	171631670		
-p095-t262	4	4	171649670		
+p095-t262	4	2	18000		etape:lfi
+p095-t262	4	3	171631670		etape:lfi
+p095-t262	4	4	171649670		etape:lfi
+p095-t262	4	5	171649670		
 p095-t262	5	2	18323		
 p095-t262	5	3	141963416		
 p095-t262	5	4	141981739		
-p095-t262	6	2	7103650		
-p095-t262	6	3	1646750461		
-p095-t262	6	4	1653854111		
+p095-t262	6	2	7103650		etape:lfi
+p095-t262	6	3	1646750461		etape:lfi
+p095-t262	6	4	1653854111		etape:lfi
+p095-t262	6	5	1653854111		
 p095-t262	7	2	247274302		
 p095-t262	7	3	1654049377		
 p095-t262	7	4	1901323678		
-p095-t262	8	3	1000000		
-p095-t262	8	4	1000000		
+p095-t262	8	3	1000000		etape:lfi
+p095-t262	8	4	1000000		etape:lfi
+p095-t262	8	5	1000000		
 p095-t262	9	2	38187		
 p095-t262	9	3	379949		
 p095-t262	9	4	418136		
-p095-t262	10	2	7103650		
-p095-t262	10	3	1645750461		
-p095-t262	10	4	1652854111		
+p095-t262	10	2	7103650		etape:lfi
+p095-t262	10	3	1645750461		etape:lfi
+p095-t262	10	4	1652854111		etape:lfi
+p095-t262	10	5	1652854111		
 p095-t262	11	2	247236114		
 p095-t262	11	3	1653669428		
 p095-t262	11	4	1900905542		
-p095-t262	12	3	3444081658		
-p095-t262	12	4	3444081658		
+p095-t262	12	3	3444081658		etape:lfi
+p095-t262	12	4	3444081658		etape:lfi
+p095-t262	12	5	3444081658		
 p095-t262	13	2	1728891		
 p095-t262	13	3	3759129217		
 p095-t262	13	4	3760858108		
-p095-t262	14	3	2866613855		
-p095-t262	14	4	2866613855		
+p095-t262	14	3	2866613855		etape:lfi
+p095-t262	14	4	2866613855		etape:lfi
+p095-t262	14	5	2866613855		
 p095-t262	15	3	3086904852		
 p095-t262	15	4	3086904852		
-p095-t262	16	3	577467803		
-p095-t262	16	4	577467803		
+p095-t262	16	3	577467803		etape:lfi
+p095-t262	16	4	577467803		etape:lfi
+p095-t262	16	5	577467803		
 p095-t262	17	2	1728891		
 p095-t262	17	3	672224365		
 p095-t262	17	4	673953256		
-p095-t262	18	3	848669179		
-p095-t262	18	4	848669179		
+p095-t262	18	3	848669179		etape:lfi
+p095-t262	18	4	848669179		etape:lfi
+p095-t262	18	5	2380769179		
 p095-t262	19	2	76405149		
 p095-t262	19	3	2195979571		
 p095-t262	19	4	2272384721		
-p095-t262	20	2	7121650		
-p095-t262	20	3	6379571357		
-p095-t262	20	4	6386693007		
+p095-t262	20	2	7121650		etape:lfi
+p095-t262	20	3	6379571357		etape:lfi
+p095-t262	20	4	6386693007		etape:lfi
+p095-t262	20	5	7918793007		
 p095-t262	24	2	327397609		
 p095-t262	24	3	7815568816		
 p095-t262	24	4	8142966426		
 p096-t164	*	*			budget:budget-general exercice:2019 grandeur:cp mission:travail-et-emploi programme:p103 unite:euro
 p096-t164	*	2			titre:t3
 p096-t164	*	3			titre:t6
-p096-t164	0	*			action:p103-01 etape:lfi
+p096-t164	*	5			etape:lfi fonds-de-concours:inclus
+p096-t164	0	*			action:p103-01
 p096-t164	1	*			action:p103-01 etape:execution
-p096-t164	2	*			action:p103-01 etape:lfi sous-action:p103-01-01
+p096-t164	2	*			action:p103-01 sous-action:p103-01-01
 p096-t164	3	*			action:p103-01 etape:execution sous-action:p103-01-01
-p096-t164	4	*			action:p103-01 etape:lfi sous-action:p103-01-02
+p096-t164	4	*			action:p103-01 sous-action:p103-01-02
 p096-t164	5	*			action:p103-01 etape:execution sous-action:p103-01-02
-p096-t164	6	*			action:p103-02 etape:lfi
+p096-t164	6	*			action:p103-02
 p096-t164	7	*			action:p103-02 etape:execution
-p096-t164	8	*			action:p103-02 etape:lfi sous-action:p103-02-03
+p096-t164	8	*			action:p103-02 sous-action:p103-02-03
 p096-t164	9	*			action:p103-02 etape:execution sous-action:p103-02-03
-p096-t164	10	*			action:p103-02 etape:lfi sous-action:p103-02-04
+p096-t164	10	*			action:p103-02 sous-action:p103-02-04
 p096-t164	11	*			action:p103-02 etape:execution sous-action:p103-02-04
-p096-t164	12	*			action:p103-03 etape:lfi
+p096-t164	12	*			action:p103-03
 p096-t164	13	*			action:p103-03 etape:execution
-p096-t164	14	*			action:p103-03 etape:lfi sous-action:p103-03-01
+p096-t164	14	*			action:p103-03 sous-action:p103-03-01
 p096-t164	15	*			action:p103-03 etape:execution sous-action:p103-03-01
-p096-t164	16	*			action:p103-03 etape:lfi sous-action:p103-03-02
+p096-t164	16	*			action:p103-03 sous-action:p103-03-02
 p096-t164	17	*			action:p103-03 etape:execution sous-action:p103-03-02
-p096-t164	18	*			action:p103-04 etape:lfi
+p096-t164	18	*			action:p103-04
 p096-t164	19	*			action:p103-04 etape:execution
-p096-t164	20	*			etape:lfi
 p096-t164	24	*			etape:execution
-p096-t164	0	2	18000		
-p096-t164	0	3	399151371		
-p096-t164	0	4	399169371		
+p096-t164	0	2	18000		etape:lfi
+p096-t164	0	3	399151371		etape:lfi
+p096-t164	0	4	399169371		etape:lfi
+p096-t164	0	5	399169371		
 p096-t164	1	2	2586576		
 p096-t164	1	3	377790767		
 p096-t164	1	4	380377343		
-p096-t164	2	3	199892150		
-p096-t164	2	4	199892150		
+p096-t164	2	3	199892150		etape:lfi
+p096-t164	2	4	199892150		etape:lfi
+p096-t164	2	5	199892150		
 p096-t164	3	2	2461748		
 p096-t164	3	3	211674613		
 p096-t164	3	4	214136361		
-p096-t164	4	2	18000		
-p096-t164	4	3	199259221		
-p096-t164	4	4	199277221		
+p096-t164	4	2	18000		etape:lfi
+p096-t164	4	3	199259221		etape:lfi
+p096-t164	4	4	199277221		etape:lfi
+p096-t164	4	5	199277221		
 p096-t164	5	2	124828		
 p096-t164	5	3	166116153		
 p096-t164	5	4	166240981		
-p096-t164	6	2	7103650		
-p096-t164	6	3	1016358952		
-p096-t164	6	4	1023462602		
+p096-t164	6	2	7103650		etape:lfi
+p096-t164	6	3	1016358952		etape:lfi
+p096-t164	6	4	1023462602		etape:lfi
+p096-t164	6	5	1023462602		
 p096-t164	7	2	247704521		
 p096-t164	7	3	1010381500		
 p096-t164	7	4	1258086021		
-p096-t164	8	3	1000000		
-p096-t164	8	4	1000000		
+p096-t164	8	3	1000000		etape:lfi
+p096-t164	8	4	1000000		etape:lfi
+p096-t164	8	5	1000000		
 p096-t164	9	2	14749		
 p096-t164	9	3	490773		
 p096-t164	9	4	505523		
-p096-t164	10	2	7103650		
-p096-t164	10	3	1015358952		
-p096-t164	10	4	1022462602		
+p096-t164	10	2	7103650		etape:lfi
+p096-t164	10	3	1015358952		etape:lfi
+p096-t164	10	4	1022462602		etape:lfi
+p096-t164	10	5	1022462602		
 p096-t164	11	2	247689772		
 p096-t164	11	3	1009890727		
 p096-t164	11	4	1257580499		
-p096-t164	12	3	3423789258		
-p096-t164	12	4	3423789258		
+p096-t164	12	3	3423789258		etape:lfi
+p096-t164	12	4	3423789258		etape:lfi
+p096-t164	12	5	3423789258		
 p096-t164	13	2	3024003		
 p096-t164	13	3	3758544916		
 p096-t164	13	4	3761568920		
-p096-t164	14	3	2866613855		
-p096-t164	14	4	2866613855		
+p096-t164	14	3	2866613855		etape:lfi
+p096-t164	14	4	2866613855		etape:lfi
+p096-t164	14	5	2866613855		
 p096-t164	15	3	3086904852		
 p096-t164	15	4	3086904852		
-p096-t164	16	3	557175403		
-p096-t164	16	4	557175403		
+p096-t164	16	3	557175403		etape:lfi
+p096-t164	16	4	557175403		etape:lfi
+p096-t164	16	5	557175403		
 p096-t164	17	2	3024003		
 p096-t164	17	3	671640064		
 p096-t164	17	4	674664068		
-p096-t164	18	3	387707859		
-p096-t164	18	4	387707859		
+p096-t164	18	3	387707859		etape:lfi
+p096-t164	18	4	387707859		etape:lfi
+p096-t164	18	5	1919807859		
 p096-t164	19	2	59844787		
 p096-t164	19	3	1572066513		
 p096-t164	19	4	1631911300		
-p096-t164	20	2	7121650		
-p096-t164	20	3	5227007440		
-p096-t164	20	4	5234129090		
+p096-t164	20	2	7121650		etape:lfi
+p096-t164	20	3	5227007440		etape:lfi
+p096-t164	20	4	5234129090		etape:lfi
+p096-t164	20	5	6766229090		
 p096-t164	24	2	313159888		
 p096-t164	24	3	6718783696		
 p096-t164	24	4	7031943584		
+p097-t259	*	*			budget:budget-general exercice:2018 grandeur:ae mission:travail-et-emploi programme:p103 unite:euro
+p097-t259	*	2			titre:t3
+p097-t259	*	3			titre:t6
+p097-t259	*	4			etape:lfi
+p097-t259	0	*			action:p103-01
+p097-t259	1	*			action:p103-01 etape:execution
+p097-t259	2	*			action:p103-01 sous-action:p103-01-01
+p097-t259	3	*			action:p103-01 etape:execution sous-action:p103-01-01
+p097-t259	4	*			action:p103-01 sous-action:p103-01-02
+p097-t259	5	*			action:p103-01 etape:execution sous-action:p103-01-02
+p097-t259	6	*			action:p103-02
+p097-t259	7	*			action:p103-02 etape:execution
+p097-t259	8	*			action:p103-02 sous-action:p103-02-03
+p097-t259	9	*			action:p103-02 etape:execution sous-action:p103-02-03
+p097-t259	10	*			action:p103-02 sous-action:p103-02-04
+p097-t259	11	*			action:p103-02 etape:execution sous-action:p103-02-04
+p097-t259	12	*			action:p103-03
+p097-t259	13	*			action:p103-03 etape:execution
+p097-t259	14	*			action:p103-03 sous-action:p103-03-01
+p097-t259	15	*			action:p103-03 etape:execution sous-action:p103-03-01
+p097-t259	16	*			action:p103-03 sous-action:p103-03-02
+p097-t259	17	*			action:p103-03 etape:execution sous-action:p103-03-02
+p097-t259	18	*			action:p103-04
+p097-t259	19	*			action:p103-04 etape:execution
+p097-t259	21	*			etape:execution
+p097-t259	0	3	447384112		etape:lfi
+p097-t259	0	4	447384112		
+p097-t259	0	5	447384112		etape:lfi fonds-de-concours:inclus
+p097-t259	1	2	-444135		
+p097-t259	1	3	131915510		
+p097-t259	1	5	131471375		
+p097-t259	2	3	237528036		etape:lfi
+p097-t259	2	4	237528036		
+p097-t259	2	5	237528036		etape:lfi fonds-de-concours:inclus
+p097-t259	3	2	2030725		
+p097-t259	3	3	47695544		
+p097-t259	3	5	49726269		
+p097-t259	4	3	209856076		etape:lfi
+p097-t259	4	4	209856076		
+p097-t259	4	5	209856076		etape:lfi fonds-de-concours:inclus
+p097-t259	5	2	-2474860		
+p097-t259	5	3	84219966		
+p097-t259	5	5	81745106		
+p097-t259	6	2	12386722		etape:lfi
+p097-t259	6	3	1642527985		etape:lfi
+p097-t259	6	4	1654914707		
+p097-t259	6	5	1654914707		etape:lfi fonds-de-concours:inclus
+p097-t259	7	2	254386504		
+p097-t259	7	3	1513936194		
+p097-t259	7	5	1768322698		
+p097-t259	8	3	1000000		etape:lfi
+p097-t259	8	4	1000000		
+p097-t259	8	5	1000000		etape:lfi fonds-de-concours:inclus
+p097-t259	9	2	32175		
+p097-t259	9	3	771196		
+p097-t259	9	5	803371		
+p097-t259	10	2	12386722		etape:lfi
+p097-t259	10	3	1641527985		etape:lfi
+p097-t259	10	4	1653914707		
+p097-t259	10	5	1653914707		etape:lfi fonds-de-concours:inclus
+p097-t259	11	2	254354329		
+p097-t259	11	3	1513164998		
+p097-t259	11	5	1767519327		
+p097-t259	12	3	3022372537		etape:lfi
+p097-t259	12	4	3022372537		
+p097-t259	12	5	3022372537		etape:lfi fonds-de-concours:inclus
+p097-t259	13	2	3249183		
+p097-t259	13	3	3208273848		
+p097-t259	13	5	3211523031		
+p097-t259	14	3	2784580211		etape:lfi
+p097-t259	14	4	2784580211		
+p097-t259	14	5	2784580211		etape:lfi fonds-de-concours:inclus
+p097-t259	15	3	2892801405		
+p097-t259	15	5	2892801405		
+p097-t259	16	3	237792326		etape:lfi
+p097-t259	16	4	237792326		
+p097-t259	16	5	237792326		etape:lfi fonds-de-concours:inclus
+p097-t259	17	2	3249183		
+p097-t259	17	3	315472443		
+p097-t259	17	5	318721626		
+p097-t259	18	3	751650282		etape:lfi
+p097-t259	18	4	751650282		
+p097-t259	18	5	1001650282		etape:lfi fonds-de-concours:inclus
+p097-t259	19	2	54150410		
+p097-t259	19	3	860516649		
+p097-t259	19	5	914667059		
+p097-t259	20	2	12386722		etape:lfi
+p097-t259	20	3	5863934916		etape:lfi
+p097-t259	20	4	5876321638		
+p097-t259	20	5	6126321638		etape:lfi fonds-de-concours:inclus
+p097-t259	21	2	311341962		
+p097-t259	21	3	5714642201		
+p097-t259	21	5	6025984163		
+p098-t164	*	*			budget:budget-general exercice:2018 grandeur:cp mission:travail-et-emploi programme:p103 unite:euro
+p098-t164	*	2			titre:t3
+p098-t164	*	3			titre:t6
+p098-t164	*	4			etape:lfi
+p098-t164	0	*			action:p103-01
+p098-t164	1	*			action:p103-01 etape:execution
+p098-t164	2	*			action:p103-01 sous-action:p103-01-01
+p098-t164	3	*			action:p103-01 etape:execution sous-action:p103-01-01
+p098-t164	4	*			action:p103-01 sous-action:p103-01-02
+p098-t164	5	*			action:p103-01 etape:execution sous-action:p103-01-02
+p098-t164	6	*			action:p103-02
+p098-t164	7	*			action:p103-02 etape:execution
+p098-t164	8	*			action:p103-02 sous-action:p103-02-03
+p098-t164	9	*			action:p103-02 etape:execution sous-action:p103-02-03
+p098-t164	10	*			action:p103-02 sous-action:p103-02-04
+p098-t164	11	*			action:p103-02 etape:execution sous-action:p103-02-04
+p098-t164	12	*			action:p103-03
+p098-t164	13	*			action:p103-03 etape:execution
+p098-t164	14	*			action:p103-03 sous-action:p103-03-01
+p098-t164	15	*			action:p103-03 etape:execution sous-action:p103-03-01
+p098-t164	16	*			action:p103-03 sous-action:p103-03-02
+p098-t164	17	*			action:p103-03 etape:execution sous-action:p103-03-02
+p098-t164	18	*			action:p103-04
+p098-t164	19	*			action:p103-04 etape:execution
+p098-t164	21	*			etape:execution
+p098-t164	0	3	1459563838		etape:lfi
+p098-t164	0	4	1459563838		
+p098-t164	0	5	1459563838		etape:lfi fonds-de-concours:inclus
+p098-t164	1	2	2657266		
+p098-t164	1	3	1049297839		
+p098-t164	1	5	1051955105		
+p098-t164	2	3	1182030472		etape:lfi
+p098-t164	2	4	1182030472		
+p098-t164	2	5	1182030472		etape:lfi fonds-de-concours:inclus
+p098-t164	3	2	2380430		
+p098-t164	3	3	812116935		
+p098-t164	3	5	814497365		
+p098-t164	4	3	277533366		etape:lfi
+p098-t164	4	4	277533366		
+p098-t164	4	5	277533366		etape:lfi fonds-de-concours:inclus
+p098-t164	5	2	276836		
+p098-t164	5	3	237180904		
+p098-t164	5	5	237457740		
+p098-t164	6	2	12386722		etape:lfi
+p098-t164	6	3	1835347789		etape:lfi
+p098-t164	6	4	1847734511		
+p098-t164	6	5	1847734511		etape:lfi fonds-de-concours:inclus
+p098-t164	7	2	254655118		
+p098-t164	7	3	1812480929		
+p098-t164	7	5	2067136047		
+p098-t164	8	3	1000000		etape:lfi
+p098-t164	8	4	1000000		
+p098-t164	8	5	1000000		etape:lfi fonds-de-concours:inclus
+p098-t164	9	2	12435		
+p098-t164	9	3	810086		
+p098-t164	9	5	822521		
+p098-t164	10	2	12386722		etape:lfi
+p098-t164	10	3	1834347789		etape:lfi
+p098-t164	10	4	1846734511		
+p098-t164	10	5	1846734511		etape:lfi fonds-de-concours:inclus
+p098-t164	11	2	254642683		
+p098-t164	11	3	1811670843		
+p098-t164	11	5	2066313526		
+p098-t164	12	3	3022872537		etape:lfi
+p098-t164	12	4	3022872537		
+p098-t164	12	5	3022872537		etape:lfi fonds-de-concours:inclus
+p098-t164	13	2	1933969		
+p098-t164	13	3	3213260060		
+p098-t164	13	5	3215194029		
+p098-t164	14	3	2784580211		etape:lfi
+p098-t164	14	4	2784580211		
+p098-t164	14	5	2784580211		etape:lfi fonds-de-concours:inclus
+p098-t164	15	3	2892801405		
+p098-t164	15	5	2892801405		
+p098-t164	16	3	238292326		etape:lfi
+p098-t164	16	4	238292326		
+p098-t164	16	5	238292326		etape:lfi fonds-de-concours:inclus
+p098-t164	17	2	1933969		
+p098-t164	17	3	320458655		
+p098-t164	17	5	322392624		
+p098-t164	18	3	428204032		etape:lfi
+p098-t164	18	4	428204032		
+p098-t164	18	5	678204032		etape:lfi fonds-de-concours:inclus
+p098-t164	19	2	17533461		
+p098-t164	19	3	372536374		
+p098-t164	19	5	390069835		
+p098-t164	20	2	12386722		etape:lfi
+p098-t164	20	3	6745988196		etape:lfi
+p098-t164	20	4	6758374918		
+p098-t164	20	5	7008374918		etape:lfi fonds-de-concours:inclus
+p098-t164	21	2	276779814		
+p098-t164	21	3	6447575202		
+p098-t164	21	5	6724355016		
 p105-t264	*	*			budget:budget-general exercice:2019 mission:travail-et-emploi programme:p103 unite:euro
 p105-t264	*	3			grandeur:ae titre:hors-t2
 p105-t264	*	4			grandeur:ae
@@ -501,61 +1088,81 @@ p105-t264	19	*			action:p103-04 etape:execution
 p105-t264	20	*			etape:lfi
 p105-t264	23	*			etape:execution
 p105-t264	0	3	440088059		
+p105-t264	0	4	440088059		fonds-de-concours:inclus
 p105-t264	0	6	399169371		
+p105-t264	0	7	399169371		fonds-de-concours:inclus
 p105-t264	1	3	208399919		
 p105-t264	1	4	208399919		
 p105-t264	1	6	380377343		
 p105-t264	1	7	380377343		
 p105-t264	2	3	268438389		
+p105-t264	2	4	268438389		fonds-de-concours:inclus
 p105-t264	2	6	199892150		
+p105-t264	2	7	199892150		fonds-de-concours:inclus
 p105-t264	3	3	66418180		
 p105-t264	3	4	66418180		
 p105-t264	3	6	214136361		
 p105-t264	3	7	214136361		
 p105-t264	4	3	171649670		
+p105-t264	4	4	171649670		fonds-de-concours:inclus
 p105-t264	4	6	199277221		
+p105-t264	4	7	199277221		fonds-de-concours:inclus
 p105-t264	5	3	141981739		
 p105-t264	5	4	141981739		
 p105-t264	5	6	166240981		
 p105-t264	5	7	166240981		
 p105-t264	6	3	1653854111		
+p105-t264	6	4	1653854111		fonds-de-concours:inclus
 p105-t264	6	6	1023462602		
+p105-t264	6	7	1023462602		fonds-de-concours:inclus
 p105-t264	7	3	1901323678		
 p105-t264	7	4	1901323678		
 p105-t264	7	6	1258086021		
 p105-t264	7	7	1258086021		
 p105-t264	8	3	1000000		
+p105-t264	8	4	1000000		fonds-de-concours:inclus
 p105-t264	8	6	1000000		
+p105-t264	8	7	1000000		fonds-de-concours:inclus
 p105-t264	9	3	418136		
 p105-t264	9	4	418136		
 p105-t264	9	6	505523		
 p105-t264	9	7	505523		
 p105-t264	10	3	1652854111		
+p105-t264	10	4	1652854111		fonds-de-concours:inclus
 p105-t264	10	6	1022462602		
+p105-t264	10	7	1022462602		fonds-de-concours:inclus
 p105-t264	11	3	1900905542		
 p105-t264	11	4	1900905542		
 p105-t264	11	6	1257580499		
 p105-t264	11	7	1257580499		
 p105-t264	12	3	3444081658		
+p105-t264	12	4	3444081658		fonds-de-concours:inclus
 p105-t264	12	6	3423789258		
+p105-t264	12	7	3423789258		fonds-de-concours:inclus
 p105-t264	13	3	3760858108		
 p105-t264	13	4	3760858108		
 p105-t264	13	6	3761568920		
 p105-t264	13	7	3761568920		
 p105-t264	14	3	2866613855		
+p105-t264	14	4	2866613855		fonds-de-concours:inclus
 p105-t264	14	6	2866613855		
+p105-t264	14	7	2866613855		fonds-de-concours:inclus
 p105-t264	15	3	3086904852		
 p105-t264	15	4	3086904852		
 p105-t264	15	6	3086904852		
 p105-t264	15	7	3086904852		
 p105-t264	16	3	577467803		
+p105-t264	16	4	577467803		fonds-de-concours:inclus
 p105-t264	16	6	557175403		
+p105-t264	16	7	557175403		fonds-de-concours:inclus
 p105-t264	17	3	673953256		
 p105-t264	17	4	673953256		
 p105-t264	17	6	674664068		
 p105-t264	17	7	674664068		
 p105-t264	18	3	848669179		
+p105-t264	18	4	2380769179		fonds-de-concours:inclus
 p105-t264	18	6	387707859		
+p105-t264	18	7	1919807859		fonds-de-concours:inclus
 p105-t264	19	3	2272384721		
 p105-t264	19	4	2272384721		
 p105-t264	19	6	1631911300		
@@ -571,73 +1178,161 @@ p105-t264	23	7	7031943584
 p163-t262	*	*			budget:budget-general exercice:2019 grandeur:ae mission:travail-et-emploi programme:p111 unite:euro
 p163-t262	*	2			titre:t3
 p163-t262	*	3			titre:t6
-p163-t262	0	*			action:p111-01 etape:lfi
+p163-t262	*	5			etape:lfi fonds-de-concours:inclus
+p163-t262	0	*			action:p111-01
 p163-t262	1	*			action:p111-01 etape:execution
-p163-t262	2	*			action:p111-02 etape:lfi
+p163-t262	2	*			action:p111-02
 p163-t262	3	*			action:p111-02 etape:execution
-p163-t262	4	*			action:p111-03 etape:lfi
+p163-t262	4	*			action:p111-03
 p163-t262	5	*			action:p111-03 etape:execution
-p163-t262	7	*			etape:lfi
 p163-t262	11	*			etape:execution
-p163-t262	0	2	18375000		
-p163-t262	0	3	5750000		
-p163-t262	0	4	24125000		
+p163-t262	0	2	18375000		etape:lfi
+p163-t262	0	3	5750000		etape:lfi
+p163-t262	0	4	24125000		etape:lfi
+p163-t262	0	5	24125000		
 p163-t262	1	2	19947682		
 p163-t262	1	3	4036126		
 p163-t262	1	4	23983808		
-p163-t262	2	2	210000		
-p163-t262	2	3	20892000		
-p163-t262	2	4	21102000		
+p163-t262	2	2	210000		etape:lfi
+p163-t262	2	3	20892000		etape:lfi
+p163-t262	2	4	21102000		etape:lfi
+p163-t262	2	5	21102000		
 p163-t262	3	2	594245		
 p163-t262	3	3	11472960		
 p163-t262	3	4	12067205		
-p163-t262	4	2	9842516		
-p163-t262	4	3	1900000		
-p163-t262	4	4	11742516		
+p163-t262	4	2	9842516		etape:lfi
+p163-t262	4	3	1900000		etape:lfi
+p163-t262	4	4	11742516		etape:lfi
+p163-t262	4	5	11742516		
 p163-t262	5	2	8820532		
 p163-t262	5	3	1138651		
 p163-t262	5	4	9959184		
-p163-t262	7	2	28427516		
-p163-t262	7	3	28542000		
-p163-t262	7	4	56969516		
+p163-t262	7	2	28427516		etape:lfi
+p163-t262	7	3	28542000		etape:lfi
+p163-t262	7	4	56969516		etape:lfi
+p163-t262	7	5	56969516		
 p163-t262	11	2	29362459		
 p163-t262	11	3	16647738		
 p163-t262	11	4	46010197		
 p163-t515	*	*			budget:budget-general exercice:2019 grandeur:cp mission:travail-et-emploi programme:p111 unite:euro
 p163-t515	*	2			titre:t3
 p163-t515	*	3			titre:t6
-p163-t515	0	*			action:p111-01 etape:lfi
+p163-t515	*	5			etape:lfi fonds-de-concours:inclus
+p163-t515	0	*			action:p111-01
 p163-t515	1	*			action:p111-01 etape:execution
-p163-t515	2	*			action:p111-02 etape:lfi
+p163-t515	2	*			action:p111-02
 p163-t515	3	*			action:p111-02 etape:execution
-p163-t515	4	*			action:p111-03 etape:lfi
+p163-t515	4	*			action:p111-03
 p163-t515	5	*			action:p111-03 etape:execution
-p163-t515	7	*			etape:lfi
 p163-t515	11	*			etape:execution
-p163-t515	0	2	18375000		
-p163-t515	0	3	6050000		
-p163-t515	0	4	24425000		
+p163-t515	0	2	18375000		etape:lfi
+p163-t515	0	3	6050000		etape:lfi
+p163-t515	0	4	24425000		etape:lfi
+p163-t515	0	5	24425000		
 p163-t515	1	2	19939274		
 p163-t515	1	3	4404051		
 p163-t515	1	4	24343325		
-p163-t515	2	2	210000		
-p163-t515	2	3	20892000		
-p163-t515	2	4	21102000		
+p163-t515	2	2	210000		etape:lfi
+p163-t515	2	3	20892000		etape:lfi
+p163-t515	2	4	21102000		etape:lfi
+p163-t515	2	5	21102000		
 p163-t515	3	2	510072		
 p163-t515	3	3	9377758		
 p163-t515	3	4	9887830		
-p163-t515	4	2	6561820		
-p163-t515	4	3	35900000		
-p163-t515	4	4	42461820		
+p163-t515	4	2	6561820		etape:lfi
+p163-t515	4	3	35900000		etape:lfi
+p163-t515	4	4	42461820		etape:lfi
+p163-t515	4	5	42461820		
 p163-t515	5	2	5877842		
 p163-t515	5	3	34018162		
 p163-t515	5	4	39896004		
-p163-t515	7	2	25146820		
-p163-t515	7	3	62842000		
-p163-t515	7	4	87988820		
+p163-t515	7	2	25146820		etape:lfi
+p163-t515	7	3	62842000		etape:lfi
+p163-t515	7	4	87988820		etape:lfi
+p163-t515	7	5	87988820		
 p163-t515	11	2	26327188		
 p163-t515	11	3	47799971		
 p163-t515	11	4	74127159		
+p164-t189	*	*			budget:budget-general exercice:2018 grandeur:ae mission:travail-et-emploi programme:p111 unite:euro
+p164-t189	*	2			titre:t3
+p164-t189	*	3			etape:execution titre:t5
+p164-t189	*	4			titre:t6
+p164-t189	*	5			etape:lfi
+p164-t189	0	*			action:p111-01
+p164-t189	1	*			action:p111-01 etape:execution
+p164-t189	2	*			action:p111-02
+p164-t189	3	*			action:p111-02 etape:execution
+p164-t189	4	*			action:p111-03
+p164-t189	5	*			action:p111-03
+p164-t189	0	2	18339199		etape:lfi
+p164-t189	0	4	6069400		etape:lfi
+p164-t189	0	5	24408599		
+p164-t189	0	6	24408599		etape:lfi fonds-de-concours:inclus
+p164-t189	1	2	20142324		
+p164-t189	1	4	3845693		
+p164-t189	1	6	23988017		
+p164-t189	2	2	1202391		etape:lfi
+p164-t189	2	4	22823739		etape:lfi
+p164-t189	2	5	24026130		
+p164-t189	2	6	24026130		etape:lfi fonds-de-concours:inclus
+p164-t189	3	2	824344		
+p164-t189	3	4	9623493		
+p164-t189	3	6	10447837		
+p164-t189	4	2	2488209		etape:lfi
+p164-t189	4	4	104005450		etape:lfi
+p164-t189	4	5	106493659		
+p164-t189	4	6	106493659		etape:lfi fonds-de-concours:inclus
+p164-t189	5	2	5971428		etape:execution
+p164-t189	5	3	-24074		
+p164-t189	5	4	99601859		etape:execution
+p164-t189	5	6	105549213		etape:execution
+p164-t189	7	2	22029799		etape:lfi
+p164-t189	7	4	132898589		etape:lfi
+p164-t189	7	5	154928388		
+p164-t189	7	6	154928388		etape:lfi fonds-de-concours:inclus
+p164-t189	8	2	26938096		etape:execution
+p164-t189	8	3	-24074		
+p164-t189	8	4	113071045		etape:execution
+p164-t189	8	6	139985067		etape:execution
+p164-t401	*	*			budget:budget-general exercice:2018 grandeur:cp mission:travail-et-emploi programme:p111 unite:euro
+p164-t401	*	2			titre:t3
+p164-t401	*	4			titre:t6
+p164-t401	*	5			etape:lfi
+p164-t401	0	*			action:p111-01
+p164-t401	1	*			action:p111-01 etape:execution
+p164-t401	2	*			action:p111-02
+p164-t401	3	*			action:p111-02 etape:execution
+p164-t401	4	*			action:p111-03
+p164-t401	5	*			action:p111-03 etape:execution
+p164-t401	8	*			etape:execution
+p164-t401	0	2	18339199		etape:lfi
+p164-t401	0	4	5769400		etape:lfi
+p164-t401	0	5	24108599		
+p164-t401	0	6	24108599		etape:lfi fonds-de-concours:inclus
+p164-t401	1	2	19793963		
+p164-t401	1	4	3881608		
+p164-t401	1	6	23675571		
+p164-t401	2	2	1202391		etape:lfi
+p164-t401	2	4	22823739		etape:lfi
+p164-t401	2	5	24026130		
+p164-t401	2	6	24026130		etape:lfi fonds-de-concours:inclus
+p164-t401	3	2	1252625		
+p164-t401	3	4	8600900		
+p164-t401	3	6	9853525		
+p164-t401	4	2	2384534		etape:lfi
+p164-t401	4	4	36005450		etape:lfi
+p164-t401	4	5	38389984		
+p164-t401	4	6	38389984		etape:lfi fonds-de-concours:inclus
+p164-t401	5	2	3765348		
+p164-t401	5	4	34282219		
+p164-t401	5	6	38047567		
+p164-t401	7	2	21926124		etape:lfi
+p164-t401	7	4	64598589		etape:lfi
+p164-t401	7	5	86524713		
+p164-t401	7	6	86524713		etape:lfi fonds-de-concours:inclus
+p164-t401	8	2	24811936		
+p164-t401	8	4	46764727		
+p164-t401	8	6	71576663		
 p169-t264	*	*			budget:budget-general exercice:2019 mission:travail-et-emploi programme:p111 unite:euro
 p169-t264	*	3			grandeur:ae titre:hors-t2
 p169-t264	*	4			grandeur:ae
@@ -652,19 +1347,25 @@ p169-t264	5	*			action:p111-03 etape:execution
 p169-t264	7	*			etape:lfi
 p169-t264	10	*			etape:execution
 p169-t264	0	3	24125000		
+p169-t264	0	4	24125000		fonds-de-concours:inclus
 p169-t264	0	6	24425000		
+p169-t264	0	7	24425000		fonds-de-concours:inclus
 p169-t264	1	3	23983808		
 p169-t264	1	4	23983808		
 p169-t264	1	6	24343325		
 p169-t264	1	7	24343325		
 p169-t264	2	3	21102000		
+p169-t264	2	4	21102000		fonds-de-concours:inclus
 p169-t264	2	6	21102000		
+p169-t264	2	7	21102000		fonds-de-concours:inclus
 p169-t264	3	3	12067205		
 p169-t264	3	4	12067205		
 p169-t264	3	6	9887830		
 p169-t264	3	7	9887830		
 p169-t264	4	3	11742516		
+p169-t264	4	4	11742516		fonds-de-concours:inclus
 p169-t264	4	6	42461820		
+p169-t264	4	7	42461820		fonds-de-concours:inclus
 p169-t264	5	3	9959184		
 p169-t264	5	4	9959184		
 p169-t264	5	6	39896004		
@@ -683,91 +1384,104 @@ p200-t262	*	3			titre:t3
 p200-t262	*	4			etape:execution titre:t5
 p200-t262	*	5			titre:t6
 p200-t262	*	6			etape:execution titre:t7
+p200-t262	*	8			etape:lfi fonds-de-concours:inclus
 p200-t262	1	*			action:p155-07
-p200-t262	2	*			action:p155-08 etape:lfi
+p200-t262	2	*			action:p155-08
 p200-t262	3	*			action:p155-08
-p200-t262	4	*			action:p155-09 etape:lfi
+p200-t262	4	*			action:p155-09
 p200-t262	5	*			action:p155-09
-p200-t262	6	*			action:p155-10 etape:lfi
+p200-t262	6	*			action:p155-10
 p200-t262	7	*			action:p155-10 etape:execution
-p200-t262	8	*			action:p155-11 etape:lfi
+p200-t262	8	*			action:p155-11
 p200-t262	9	*			action:p155-11 etape:execution
-p200-t262	10	*			action:p155-12 etape:lfi
+p200-t262	10	*			action:p155-12
 p200-t262	11	*			action:p155-12 etape:execution
-p200-t262	12	*			action:p155-13 etape:lfi
+p200-t262	12	*			action:p155-13
 p200-t262	13	*			action:p155-13 etape:execution
-p200-t262	14	*			action:p155-14 etape:lfi
+p200-t262	14	*			action:p155-14
 p200-t262	15	*			action:p155-14 etape:execution
-p200-t262	16	*			action:p155-15 etape:lfi
+p200-t262	16	*			action:p155-15
 p200-t262	17	*			action:p155-15 etape:execution
-p200-t262	18	*			action:p155-16 etape:lfi
+p200-t262	18	*			action:p155-16
 p200-t262	19	*			action:p155-16 etape:execution
-p200-t262	20	*			action:p155-17 etape:lfi
+p200-t262	20	*			action:p155-17
 p200-t262	21	*			action:p155-17 etape:execution
-p200-t262	22	*			action:p155-18 etape:lfi
+p200-t262	22	*			action:p155-18
 p200-t262	23	*			action:p155-18 etape:execution
-p200-t262	24	*			etape:lfi
+p200-t262	0	8	9300000		action:p155-07
 p200-t262	1	2	2175932		etape:execution
 p200-t262	1	3	8058566		etape:execution
 p200-t262	1	4	136071		
 p200-t262	1	7	10370569		etape:execution
-p200-t262	2	3	5404315		
-p200-t262	2	5	194389		
-p200-t262	2	7	5598704		
+p200-t262	2	3	5404315		etape:lfi
+p200-t262	2	5	194389		etape:lfi
+p200-t262	2	7	5598704		etape:lfi
+p200-t262	2	8	5598704		
 p200-t262	3	3	17354312		etape:execution
 p200-t262	3	4	91321		
 p200-t262	3	6	3760143		
 p200-t262	3	7	21205776		etape:execution
-p200-t262	4	3	16948951		
-p200-t262	4	7	16948951		
+p200-t262	4	3	16948951		etape:lfi
+p200-t262	4	7	16948951		etape:lfi
+p200-t262	4	8	16948951		
 p200-t262	5	2	2072		etape:execution
 p200-t262	5	3	16519694		etape:execution
 p200-t262	5	4	104406		
 p200-t262	5	7	16626172		etape:execution
-p200-t262	6	3	2338591		
-p200-t262	6	7	2338591		
+p200-t262	6	3	2338591		etape:lfi
+p200-t262	6	7	2338591		etape:lfi
+p200-t262	6	8	2338591		
 p200-t262	7	3	701064		
 p200-t262	7	7	701064		
-p200-t262	8	3	7436380		
-p200-t262	8	7	7436380		
+p200-t262	8	3	7436380		etape:lfi
+p200-t262	8	7	7436380		etape:lfi
+p200-t262	8	8	7436380		
 p200-t262	9	3	3544001		
 p200-t262	9	5	59475		
 p200-t262	9	7	3603476		
-p200-t262	10	3	14653722		
-p200-t262	10	7	14653722		
+p200-t262	10	3	14653722		etape:lfi
+p200-t262	10	7	14653722		etape:lfi
+p200-t262	10	8	14653722		
 p200-t262	11	3	5713594		
 p200-t262	11	5	569064		
 p200-t262	11	7	6282658		
-p200-t262	12	3	28814585		
-p200-t262	12	7	28814585		
+p200-t262	12	3	28814585		etape:lfi
+p200-t262	12	7	28814585		etape:lfi
+p200-t262	12	8	28814585		
 p200-t262	13	2	3352		
 p200-t262	13	3	26748556		
 p200-t262	13	5	370000		
 p200-t262	13	7	27121908		
-p200-t262	14	2	72085906		
-p200-t262	14	7	72085906		
+p200-t262	14	2	72085906		etape:lfi
+p200-t262	14	7	72085906		etape:lfi
+p200-t262	14	8	72085906		
 p200-t262	15	2	69827030		
 p200-t262	15	7	69827030		
-p200-t262	16	2	85833693		
-p200-t262	16	7	85833693		
+p200-t262	16	2	85833693		etape:lfi
+p200-t262	16	7	85833693		etape:lfi
+p200-t262	16	8	85833693		
 p200-t262	17	2	85205024		
 p200-t262	17	7	85205024		
-p200-t262	18	2	333271905		
-p200-t262	18	7	333271905		
+p200-t262	18	2	333271905		etape:lfi
+p200-t262	18	7	333271905		etape:lfi
+p200-t262	18	8	333271905		
 p200-t262	19	2	328843538		
 p200-t262	19	7	328843538		
-p200-t262	20	2	21752975		
-p200-t262	20	7	21752975		
+p200-t262	20	2	21752975		etape:lfi
+p200-t262	20	7	21752975		etape:lfi
+p200-t262	20	8	21752975		
 p200-t262	21	2	20494570		
 p200-t262	21	7	20494570		
-p200-t262	22	2	101512491		
-p200-t262	22	7	101512491		
+p200-t262	22	2	101512491		etape:lfi
+p200-t262	22	7	101512491		etape:lfi
+p200-t262	22	8	101512491		
 p200-t262	23	2	96259491		
 p200-t262	23	7	96259491		
-p200-t262	24	2	614456970		
-p200-t262	24	3	75596544		
-p200-t262	24	5	194389		
-p200-t262	24	7	690247903		
+p200-t262	24	2	614456970		etape:lfi
+p200-t262	24	3	75596544		etape:lfi
+p200-t262	24	5	194389		etape:lfi
+p200-t262	24	7	690247903		etape:lfi
+p200-t262	24	8	699547903		
 p200-t262	28	2	602811008		etape:execution
 p200-t262	28	3	78639787		etape:execution
 p200-t262	28	4	331798		
@@ -780,98 +1494,333 @@ p201-t178	*	3			titre:t3
 p201-t178	*	4			etape:execution titre:t5
 p201-t178	*	5			titre:t6
 p201-t178	*	6			etape:execution titre:t7
+p201-t178	*	8			etape:lfi fonds-de-concours:inclus
 p201-t178	1	*			action:p155-07
-p201-t178	2	*			action:p155-08 etape:lfi
+p201-t178	2	*			action:p155-08
 p201-t178	3	*			action:p155-08
-p201-t178	4	*			action:p155-09 etape:lfi
+p201-t178	4	*			action:p155-09
 p201-t178	5	*			action:p155-09
-p201-t178	6	*			action:p155-10 etape:lfi
+p201-t178	6	*			action:p155-10
 p201-t178	7	*			action:p155-10 etape:execution
-p201-t178	8	*			action:p155-11 etape:lfi
+p201-t178	8	*			action:p155-11
 p201-t178	9	*			action:p155-11 etape:execution
-p201-t178	10	*			action:p155-12 etape:lfi
+p201-t178	10	*			action:p155-12
 p201-t178	11	*			action:p155-12 etape:execution
-p201-t178	12	*			action:p155-13 etape:lfi
+p201-t178	12	*			action:p155-13
 p201-t178	13	*			action:p155-13 etape:execution
-p201-t178	14	*			action:p155-14 etape:lfi
+p201-t178	14	*			action:p155-14
 p201-t178	15	*			action:p155-14 etape:execution
-p201-t178	16	*			action:p155-15 etape:lfi
+p201-t178	16	*			action:p155-15
 p201-t178	17	*			action:p155-15 etape:execution
-p201-t178	18	*			action:p155-16 etape:lfi
+p201-t178	18	*			action:p155-16
 p201-t178	19	*			action:p155-16 etape:execution
-p201-t178	20	*			action:p155-17 etape:lfi
+p201-t178	20	*			action:p155-17
 p201-t178	21	*			action:p155-17 etape:execution
-p201-t178	22	*			action:p155-18 etape:lfi
+p201-t178	22	*			action:p155-18
 p201-t178	23	*			action:p155-18 etape:execution
-p201-t178	24	*			etape:lfi
+p201-t178	0	8	9300000		action:p155-07
 p201-t178	1	2	2175932		etape:execution
 p201-t178	1	3	10363836		etape:execution
 p201-t178	1	4	114057		
 p201-t178	1	7	12653825		etape:execution
-p201-t178	2	3	3355322		
-p201-t178	2	5	194389		
-p201-t178	2	7	3549711		
+p201-t178	2	3	3355322		etape:lfi
+p201-t178	2	5	194389		etape:lfi
+p201-t178	2	7	3549711		etape:lfi
+p201-t178	2	8	3549711		
 p201-t178	3	3	9586075		etape:execution
 p201-t178	3	4	82213		
 p201-t178	3	6	1128043		
 p201-t178	3	7	10796331		etape:execution
-p201-t178	4	3	16948951		
-p201-t178	4	7	16948951		
+p201-t178	4	3	16948951		etape:lfi
+p201-t178	4	7	16948951		etape:lfi
+p201-t178	4	8	16948951		
 p201-t178	5	2	2072		etape:execution
 p201-t178	5	3	14772503		etape:execution
 p201-t178	5	4	61927		
 p201-t178	5	5	152000		etape:execution
 p201-t178	5	7	14988501		etape:execution
-p201-t178	6	3	4041419		
-p201-t178	6	7	4041419		
+p201-t178	6	3	4041419		etape:lfi
+p201-t178	6	7	4041419		etape:lfi
+p201-t178	6	8	4041419		
 p201-t178	7	3	1467853		
 p201-t178	7	7	1467853		
-p201-t178	8	3	7509758		
-p201-t178	8	7	7509758		
+p201-t178	8	3	7509758		etape:lfi
+p201-t178	8	7	7509758		etape:lfi
+p201-t178	8	8	7509758		
 p201-t178	9	3	3356077		
 p201-t178	9	5	59475		
 p201-t178	9	7	3415552		
-p201-t178	10	3	14257508		
-p201-t178	10	7	14257508		
+p201-t178	10	3	14257508		etape:lfi
+p201-t178	10	7	14257508		etape:lfi
+p201-t178	10	8	14257508		
 p201-t178	11	3	5893891		
 p201-t178	11	5	523223		
 p201-t178	11	7	6417115		
-p201-t178	12	3	27882138		
-p201-t178	12	7	27882138		
+p201-t178	12	3	27882138		etape:lfi
+p201-t178	12	7	27882138		etape:lfi
+p201-t178	12	8	27882138		
 p201-t178	13	2	3352		
 p201-t178	13	3	27068919		
 p201-t178	13	5	370000		
 p201-t178	13	7	27442272		
-p201-t178	14	2	72085906		
-p201-t178	14	7	72085906		
+p201-t178	14	2	72085906		etape:lfi
+p201-t178	14	7	72085906		etape:lfi
+p201-t178	14	8	72085906		
 p201-t178	15	2	69827030		
 p201-t178	15	7	69827030		
-p201-t178	16	2	85833693		
-p201-t178	16	7	85833693		
+p201-t178	16	2	85833693		etape:lfi
+p201-t178	16	7	85833693		etape:lfi
+p201-t178	16	8	85833693		
 p201-t178	17	2	85205024		
 p201-t178	17	7	85205024		
-p201-t178	18	2	333271905		
-p201-t178	18	7	333271905		
+p201-t178	18	2	333271905		etape:lfi
+p201-t178	18	7	333271905		etape:lfi
+p201-t178	18	8	333271905		
 p201-t178	19	2	328843538		
 p201-t178	19	7	328843538		
-p201-t178	20	2	21752975		
-p201-t178	20	7	21752975		
+p201-t178	20	2	21752975		etape:lfi
+p201-t178	20	7	21752975		etape:lfi
+p201-t178	20	8	21752975		
 p201-t178	21	2	20494570		
 p201-t178	21	7	20494570		
-p201-t178	22	2	101512491		
-p201-t178	22	7	101512491		
+p201-t178	22	2	101512491		etape:lfi
+p201-t178	22	7	101512491		etape:lfi
+p201-t178	22	8	101512491		
 p201-t178	23	2	96259491		
 p201-t178	23	7	96259491		
-p201-t178	24	2	614456970		
-p201-t178	24	3	73995096		
-p201-t178	24	5	194389		
-p201-t178	24	7	688646455		
+p201-t178	24	2	614456970		etape:lfi
+p201-t178	24	3	73995096		etape:lfi
+p201-t178	24	5	194389		etape:lfi
+p201-t178	24	7	688646455		etape:lfi
+p201-t178	24	8	697946455		
 p201-t178	28	2	602811008		etape:execution
 p201-t178	28	3	72509154		etape:execution
 p201-t178	28	4	258197		
 p201-t178	28	5	1104698		etape:execution
 p201-t178	28	6	1128043		
 p201-t178	28	7	677811101		etape:execution
+p202-t259	*	*			budget:budget-general exercice:2018 grandeur:ae mission:travail-et-emploi programme:p155 unite:euro
+p202-t259	*	2			titre:t2
+p202-t259	*	3			titre:t3
+p202-t259	*	4			etape:execution titre:t5
+p202-t259	*	5			titre:t6
+p202-t259	*	6			etape:lfi
+p202-t259	1	*			action:p155-07
+p202-t259	2	*			action:p155-08
+p202-t259	3	*			action:p155-08
+p202-t259	4	*			action:p155-09
+p202-t259	5	*			action:p155-09
+p202-t259	6	*			action:p155-10
+p202-t259	7	*			action:p155-10 etape:execution
+p202-t259	8	*			action:p155-11
+p202-t259	9	*			action:p155-11 etape:execution
+p202-t259	10	*			action:p155-12
+p202-t259	11	*			action:p155-12 etape:execution
+p202-t259	12	*			action:p155-13
+p202-t259	13	*			action:p155-13 etape:execution
+p202-t259	14	*			action:p155-14
+p202-t259	15	*			action:p155-14 etape:execution
+p202-t259	16	*			action:p155-15
+p202-t259	17	*			action:p155-15 etape:execution
+p202-t259	18	*			action:p155-16
+p202-t259	19	*			action:p155-16 etape:execution
+p202-t259	20	*			action:p155-17
+p202-t259	21	*			action:p155-17 etape:execution
+p202-t259	22	*			action:p155-18
+p202-t259	23	*			action:p155-18 etape:execution
+p202-t259	0	7	9200000		action:p155-07 etape:lfi fonds-de-concours:inclus
+p202-t259	1	2	1745978		etape:execution
+p202-t259	1	3	8740221		etape:execution
+p202-t259	1	4	106704		
+p202-t259	1	7	10592903		etape:execution
+p202-t259	2	3	5573198		etape:lfi
+p202-t259	2	5	207251		etape:lfi
+p202-t259	2	6	5780449		
+p202-t259	2	7	5780449		etape:lfi fonds-de-concours:inclus
+p202-t259	3	3	3075481		etape:execution
+p202-t259	3	4	94864		
+p202-t259	3	5	201034		etape:execution
+p202-t259	3	7	3371379		etape:execution
+p202-t259	4	3	13194735		etape:lfi
+p202-t259	4	6	13194735		
+p202-t259	4	7	13194735		etape:lfi fonds-de-concours:inclus
+p202-t259	5	2	4452		etape:execution
+p202-t259	5	3	14298243		etape:execution
+p202-t259	5	4	79337		
+p202-t259	5	5	304000		etape:execution
+p202-t259	5	7	14686032		etape:execution
+p202-t259	6	3	3668426		etape:lfi
+p202-t259	6	6	3668426		
+p202-t259	6	7	3668426		etape:lfi fonds-de-concours:inclus
+p202-t259	7	3	3429587		
+p202-t259	7	7	3429587		
+p202-t259	8	3	3473380		etape:lfi
+p202-t259	8	6	3473380		
+p202-t259	8	7	3473380		etape:lfi fonds-de-concours:inclus
+p202-t259	9	3	3821299		
+p202-t259	9	5	16758		
+p202-t259	9	7	3838057		
+p202-t259	10	3	8626721		etape:lfi
+p202-t259	10	6	8626721		
+p202-t259	10	7	8626721		etape:lfi fonds-de-concours:inclus
+p202-t259	11	3	6301697		
+p202-t259	11	5	717206		
+p202-t259	11	7	7018903		
+p202-t259	12	3	29456466		etape:lfi
+p202-t259	12	6	29456466		
+p202-t259	12	7	29456466		etape:lfi fonds-de-concours:inclus
+p202-t259	13	2	2234		
+p202-t259	13	3	27458730		
+p202-t259	13	5	771525		
+p202-t259	13	7	28232489		
+p202-t259	14	2	73828330		etape:lfi
+p202-t259	14	6	73828330		
+p202-t259	14	7	73828330		etape:lfi fonds-de-concours:inclus
+p202-t259	15	2	71826142		
+p202-t259	15	7	71826142		
+p202-t259	16	2	82474545		etape:lfi
+p202-t259	16	6	82474545		
+p202-t259	16	7	82474545		etape:lfi fonds-de-concours:inclus
+p202-t259	17	2	84908504		
+p202-t259	17	7	84908504		
+p202-t259	18	2	344075450		etape:lfi
+p202-t259	18	6	344075450		
+p202-t259	18	7	344075450		etape:lfi fonds-de-concours:inclus
+p202-t259	19	2	328524039		
+p202-t259	19	3	5000		
+p202-t259	19	7	328529039		
+p202-t259	20	2	22329745		etape:lfi
+p202-t259	20	6	22329745		
+p202-t259	20	7	22329745		etape:lfi fonds-de-concours:inclus
+p202-t259	21	2	20392280		
+p202-t259	21	7	20392280		
+p202-t259	22	2	99737761		etape:lfi
+p202-t259	22	6	99737761		
+p202-t259	22	7	99737761		etape:lfi fonds-de-concours:inclus
+p202-t259	23	2	103667984		
+p202-t259	23	3	594		
+p202-t259	23	7	103668578		
+p202-t259	24	2	622445831		etape:lfi
+p202-t259	24	3	63992926		etape:lfi
+p202-t259	24	5	207251		etape:lfi
+p202-t259	24	6	686646008		
+p202-t259	24	7	695846008		etape:lfi fonds-de-concours:inclus
+p202-t259	25	2	611071613		etape:execution
+p202-t259	25	3	67130852		etape:execution
+p202-t259	25	4	280905		
+p202-t259	25	5	2010523		etape:execution
+p202-t259	25	7	680493893		etape:execution
+p203-t164	*	*			budget:budget-general exercice:2018 grandeur:cp mission:travail-et-emploi programme:p155 unite:euro
+p203-t164	*	2			titre:t2
+p203-t164	*	3			titre:t3
+p203-t164	*	4			etape:execution titre:t5
+p203-t164	*	5			titre:t6
+p203-t164	*	6			etape:lfi
+p203-t164	1	*			action:p155-07
+p203-t164	2	*			action:p155-08
+p203-t164	3	*			action:p155-08
+p203-t164	4	*			action:p155-09
+p203-t164	5	*			action:p155-09
+p203-t164	6	*			action:p155-10
+p203-t164	7	*			action:p155-10 etape:execution
+p203-t164	8	*			action:p155-11
+p203-t164	9	*			action:p155-11 etape:execution
+p203-t164	10	*			action:p155-12
+p203-t164	11	*			action:p155-12 etape:execution
+p203-t164	12	*			action:p155-13
+p203-t164	13	*			action:p155-13 etape:execution
+p203-t164	14	*			action:p155-14
+p203-t164	15	*			action:p155-14 etape:execution
+p203-t164	16	*			action:p155-15
+p203-t164	17	*			action:p155-15 etape:execution
+p203-t164	18	*			action:p155-16
+p203-t164	19	*			action:p155-16 etape:execution
+p203-t164	20	*			action:p155-17
+p203-t164	21	*			action:p155-17 etape:execution
+p203-t164	22	*			action:p155-18
+p203-t164	23	*			action:p155-18 etape:execution
+p203-t164	0	7	9200000		action:p155-07 etape:lfi fonds-de-concours:inclus
+p203-t164	1	2	1745978		etape:execution
+p203-t164	1	3	6224825		etape:execution
+p203-t164	1	4	106704		
+p203-t164	1	7	8077507		etape:execution
+p203-t164	2	3	3422128		etape:lfi
+p203-t164	2	5	207251		etape:lfi
+p203-t164	2	6	3629379		
+p203-t164	2	7	3629379		etape:lfi fonds-de-concours:inclus
+p203-t164	3	3	3079524		etape:execution
+p203-t164	3	4	138610		
+p203-t164	3	5	201034		etape:execution
+p203-t164	3	7	3419168		etape:execution
+p203-t164	4	3	13194735		etape:lfi
+p203-t164	4	6	13194735		
+p203-t164	4	7	13194735		etape:lfi fonds-de-concours:inclus
+p203-t164	5	2	4452		etape:execution
+p203-t164	5	3	14496437		etape:execution
+p203-t164	5	4	82766		
+p203-t164	5	5	282000		etape:execution
+p203-t164	5	7	14865655		etape:execution
+p203-t164	6	3	3761874		etape:lfi
+p203-t164	6	6	3761874		
+p203-t164	6	7	3761874		etape:lfi fonds-de-concours:inclus
+p203-t164	7	3	1973084		
+p203-t164	7	7	1973084		
+p203-t164	8	3	3546758		etape:lfi
+p203-t164	8	6	3546758		
+p203-t164	8	7	3546758		etape:lfi fonds-de-concours:inclus
+p203-t164	9	3	3675128		
+p203-t164	9	5	16758		
+p203-t164	9	7	3691886		
+p203-t164	10	3	8230508		etape:lfi
+p203-t164	10	6	8230508		
+p203-t164	10	7	8230508		etape:lfi fonds-de-concours:inclus
+p203-t164	11	3	5708891		
+p203-t164	11	5	496512		
+p203-t164	11	7	6205403		
+p203-t164	12	3	28524020		etape:lfi
+p203-t164	12	6	28524020		
+p203-t164	12	7	28524020		etape:lfi fonds-de-concours:inclus
+p203-t164	13	2	2234		
+p203-t164	13	3	27735793		
+p203-t164	13	5	771525		
+p203-t164	13	7	28509552		
+p203-t164	14	2	73828330		etape:lfi
+p203-t164	14	6	73828330		
+p203-t164	14	7	73828330		etape:lfi fonds-de-concours:inclus
+p203-t164	15	2	71826142		
+p203-t164	15	7	71826142		
+p203-t164	16	2	82474545		etape:lfi
+p203-t164	16	6	82474545		
+p203-t164	16	7	82474545		etape:lfi fonds-de-concours:inclus
+p203-t164	17	2	84908504		
+p203-t164	17	7	84908504		
+p203-t164	18	2	344075450		etape:lfi
+p203-t164	18	6	344075450		
+p203-t164	18	7	344075450		etape:lfi fonds-de-concours:inclus
+p203-t164	19	2	328524039		
+p203-t164	19	3	5000		
+p203-t164	19	7	328529039		
+p203-t164	20	2	22329745		etape:lfi
+p203-t164	20	6	22329745		
+p203-t164	20	7	22329745		etape:lfi fonds-de-concours:inclus
+p203-t164	21	2	20392280		
+p203-t164	21	7	20392280		
+p203-t164	22	2	99737761		etape:lfi
+p203-t164	22	6	99737761		
+p203-t164	22	7	99737761		etape:lfi fonds-de-concours:inclus
+p203-t164	23	2	103667984		
+p203-t164	23	3	594		
+p203-t164	23	7	103668578		
+p203-t164	24	2	622445831		etape:lfi
+p203-t164	24	3	60680023		etape:lfi
+p203-t164	24	5	207251		etape:lfi
+p203-t164	24	6	683333105		
+p203-t164	24	7	692533105		etape:lfi fonds-de-concours:inclus
+p203-t164	25	2	611071613		etape:execution
+p203-t164	25	3	62899276		etape:execution
+p203-t164	25	4	328080		
+p203-t164	25	5	1767829		etape:execution
+p203-t164	25	7	676066798		etape:execution
 p207-t264	*	*			budget:budget-general exercice:2019 mission:travail-et-emploi programme:p155 unite:euro
 p207-t264	*	2			grandeur:ae titre:t2
 p207-t264	*	3			grandeur:ae titre:hors-t2
@@ -879,6 +1828,7 @@ p207-t264	*	4			grandeur:ae
 p207-t264	*	5			grandeur:cp titre:t2
 p207-t264	*	6			grandeur:cp titre:hors-t2
 p207-t264	*	7			grandeur:cp
+p207-t264	0	*			action:p155-07 etape:lfi fonds-de-concours:inclus
 p207-t264	1	*			action:p155-07 etape:execution
 p207-t264	2	*			action:p155-08 etape:lfi
 p207-t264	3	*			action:p155-08 etape:execution
@@ -904,6 +1854,8 @@ p207-t264	22	*			action:p155-18 etape:lfi
 p207-t264	23	*			action:p155-18 etape:execution
 p207-t264	24	*			etape:lfi
 p207-t264	27	*			etape:execution
+p207-t264	0	4	9300000		
+p207-t264	0	7	9300000		
 p207-t264	1	2	2175932		
 p207-t264	1	3	8194637		
 p207-t264	1	4	10370569		
@@ -911,13 +1863,17 @@ p207-t264	1	5	2175932
 p207-t264	1	6	10477892		
 p207-t264	1	7	12653825		
 p207-t264	2	3	5598704		
+p207-t264	2	4	5598704		fonds-de-concours:inclus
 p207-t264	2	6	3549711		
+p207-t264	2	7	3549711		fonds-de-concours:inclus
 p207-t264	3	3	21205776		
 p207-t264	3	4	21205776		
 p207-t264	3	6	10796331		
 p207-t264	3	7	10796331		
 p207-t264	4	3	16948951		
+p207-t264	4	4	16948951		fonds-de-concours:inclus
 p207-t264	4	6	16948951		
+p207-t264	4	7	16948951		fonds-de-concours:inclus
 p207-t264	5	2	2072		
 p207-t264	5	3	16624100		
 p207-t264	5	4	16626172		
@@ -925,25 +1881,33 @@ p207-t264	5	5	2072
 p207-t264	5	6	14986430		
 p207-t264	5	7	14988501		
 p207-t264	6	3	2338591		
+p207-t264	6	4	2338591		fonds-de-concours:inclus
 p207-t264	6	6	4041419		
+p207-t264	6	7	4041419		fonds-de-concours:inclus
 p207-t264	7	3	701064		
 p207-t264	7	4	701064		
 p207-t264	7	6	1467853		
 p207-t264	7	7	1467853		
 p207-t264	8	3	7436380		
+p207-t264	8	4	7436380		fonds-de-concours:inclus
 p207-t264	8	6	7509758		
+p207-t264	8	7	7509758		fonds-de-concours:inclus
 p207-t264	9	3	3603476		
 p207-t264	9	4	3603476		
 p207-t264	9	6	3415552		
 p207-t264	9	7	3415552		
 p207-t264	10	3	14653722		
+p207-t264	10	4	14653722		fonds-de-concours:inclus
 p207-t264	10	6	14257508		
+p207-t264	10	7	14257508		fonds-de-concours:inclus
 p207-t264	11	3	6282658		
 p207-t264	11	4	6282658		
 p207-t264	11	6	6417115		
 p207-t264	11	7	6417115		
 p207-t264	12	3	28814585		
+p207-t264	12	4	28814585		fonds-de-concours:inclus
 p207-t264	12	6	27882138		
+p207-t264	12	7	27882138		fonds-de-concours:inclus
 p207-t264	13	2	3352		
 p207-t264	13	3	27118556		
 p207-t264	13	4	27121908		
@@ -951,31 +1915,41 @@ p207-t264	13	5	3352
 p207-t264	13	6	27438919		
 p207-t264	13	7	27442272		
 p207-t264	14	2	72085906		
+p207-t264	14	4	72085906		fonds-de-concours:inclus
 p207-t264	14	5	72085906		
+p207-t264	14	7	72085906		fonds-de-concours:inclus
 p207-t264	15	2	69827030		
 p207-t264	15	4	69827030		
 p207-t264	15	5	69827030		
 p207-t264	15	7	69827030		
 p207-t264	16	2	85833693		
+p207-t264	16	4	85833693		fonds-de-concours:inclus
 p207-t264	16	5	85833693		
+p207-t264	16	7	85833693		fonds-de-concours:inclus
 p207-t264	17	2	85205024		
 p207-t264	17	4	85205024		
 p207-t264	17	5	85205024		
 p207-t264	17	7	85205024		
 p207-t264	18	2	333271905		
+p207-t264	18	4	333271905		fonds-de-concours:inclus
 p207-t264	18	5	333271905		
+p207-t264	18	7	333271905		fonds-de-concours:inclus
 p207-t264	19	2	328843538		
 p207-t264	19	4	328843538		
 p207-t264	19	5	328843538		
 p207-t264	19	7	328843538		
 p207-t264	20	2	21752975		
+p207-t264	20	4	21752975		fonds-de-concours:inclus
 p207-t264	20	5	21752975		
+p207-t264	20	7	21752975		fonds-de-concours:inclus
 p207-t264	21	2	20494570		
 p207-t264	21	4	20494570		
 p207-t264	21	5	20494570		
 p207-t264	21	7	20494570		
 p207-t264	22	2	101512491		
+p207-t264	22	4	101512491		fonds-de-concours:inclus
 p207-t264	22	5	101512491		
+p207-t264	22	7	101512491		fonds-de-concours:inclus
 p207-t264	23	2	96259491		
 p207-t264	23	4	96259491		
 p207-t264	23	5	96259491		

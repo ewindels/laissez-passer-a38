@@ -20,6 +20,11 @@ valeurs:
     nom: Loi de finances initiale modifiée par les lois de finances rectificatives (LFI+LFR)
     implique:
       statut: prevision
+  lfr:
+    nom: Loi de finances rectificative
+    # sans dire laquelle : une année qui en a deux donne une contradiction tant qu'aucun tag ne les distingue
+    implique:
+      statut: prevision
   plfss:
     nom: Projet de loi de financement de la sécurité sociale
     implique:
@@ -28,4 +33,4 @@ valeurs:
     nom: Exécution
     implique:
       statut: realisation
-  # Pour ne pas bloquer les autres familles : plfr, lfr, lfss.
+  # Pour ne pas bloquer les autres familles : plfr, lfss.

@@ -87,8 +87,20 @@ p015-t239	86	*			action:p111-02 etape:lfi exercice:2024 programme:p111
 p015-t239	87	*			action:p111-02 etape:plf exercice:2025 programme:p111
 p015-t239	88	*			action:p111-03 etape:lfi exercice:2024 programme:p111
 p015-t239	89	*			action:p111-03 etape:plf exercice:2025 programme:p111
+p015-t239	90	*			etape:lfi exercice:2024 programme:p155
 p015-t239	91	*			etape:plf exercice:2025 programme:p155
+p015-t239	92	*			action:p155-01 etape:lfi exercice:2024 programme:p155
 p015-t239	93	*			action:p155-01 etape:plf exercice:2025 programme:p155
+p015-t239	96	*			action:p155-08 etape:lfi exercice:2024 programme:p155
+p015-t239	98	*			action:p155-09 etape:lfi exercice:2024 programme:p155
+p015-t239	100	*			action:p155-11 etape:lfi exercice:2024 programme:p155
+p015-t239	102	*			action:p155-12 etape:lfi exercice:2024 programme:p155
+p015-t239	104	*			action:p155-13 etape:lfi exercice:2024 programme:p155
+p015-t239	106	*			action:p155-14 etape:lfi exercice:2024 programme:p155
+p015-t239	108	*			action:p155-15 etape:lfi exercice:2024 programme:p155
+p015-t239	110	*			action:p155-16 etape:lfi exercice:2024 programme:p155
+p015-t239	112	*			action:p155-17 etape:lfi exercice:2024 programme:p155
+p015-t239	114	*			action:p155-18 etape:lfi exercice:2024 programme:p155
 p015-t239	116	*			action:p155-20 etape:plf exercice:2025 programme:p155
 p015-t239	117	*			action:p155-21 etape:plf exercice:2025 programme:p155
 p015-t239	118	*			action:p155-22 etape:plf exercice:2025 programme:p155
@@ -275,10 +287,34 @@ p015-t239	88	2	140995597
 p015-t239	88	5	66714050		
 p015-t239	89	2	6143428		
 p015-t239	89	5	45191981		
+p015-t239	90	2	688551116		
+p015-t239	90	5	687278451		
 p015-t239	91	2	1940257495		
 p015-t239	91	5	2022029266		
+p015-t239	92	2	12716335		
+p015-t239	92	5	12716335		
 p015-t239	93	2	10200000		
 p015-t239	93	5	10200000		
+p015-t239	96	2	2588993		
+p015-t239	96	5	2806472		
+p015-t239	98	2	41946730		
+p015-t239	98	5	41708243		
+p015-t239	100	2	10269906		
+p015-t239	100	5	10342413		
+p015-t239	102	2	8646925		
+p015-t239	102	5	8252003		
+p015-t239	104	2	16824572		
+p015-t239	104	5	15895330		
+p015-t239	106	2	68055815		
+p015-t239	106	5	68055815		
+p015-t239	108	2	102878915		
+p015-t239	108	5	102878915		
+p015-t239	110	2	333290038		
+p015-t239	110	5	333290038		
+p015-t239	112	2	20338706		
+p015-t239	112	5	20338706		
+p015-t239	114	2	70994181		
+p015-t239	114	5	70994181		
 p015-t239	116	2	201214756		
 p015-t239	116	5	201214756		
 p015-t239	117	2	322244477		
@@ -1454,533 +1490,1053 @@ p155-t254	5	3	44232043
 p155-t254	5	4	0		
 p155-t254	5	5	83580596		
 p155-t254	5	6	83580596		
-p181-t266	*	*			budget:budget-general etape:plf exercice:2025 grandeur:ae mission:travail-emploi-et-administration-des-ministeres-sociaux programme:p155 unite:euro
+p181-t266	*	*			budget:budget-general grandeur:ae mission:travail-emploi-et-administration-des-ministeres-sociaux programme:p155 unite:euro
 p181-t266	*	2			titre:t3
 p181-t266	*	3			titre:t6
 p181-t266	*	4			titre:t2
 p181-t266	*	5			titre:t5
-p181-t266	1	*			action:p155-01
-p181-t266	3	*			action:p155-07
-p181-t266	5	*			action:p155-08
-p181-t266	7	*			action:p155-09
-p181-t266	9	*			action:p155-11
-p181-t266	11	*			action:p155-12
-p181-t266	13	*			action:p155-13
-p181-t266	15	*			action:p155-14
-p181-t266	17	*			action:p155-15
-p181-t266	19	*			action:p155-16
-p181-t266	21	*			action:p155-17
-p181-t266	23	*			action:p155-18
-p181-t266	25	*			action:p155-20
-p181-t266	27	*			action:p155-21
-p181-t266	29	*			action:p155-22
-p181-t266	31	*			action:p155-23
-p181-t266	33	*			action:p155-24
-p181-t266	35	*			action:p155-31
-p181-t266	37	*			action:p155-32
-p181-t266	39	*			action:p155-33
-p181-t266	41	*			action:p155-34
-p181-t266	43	*			action:p155-35
-p181-t266	45	*			action:p155-36
-p181-t266	47	*			action:p155-37
-p181-t266	49	*			action:p155-38
+p181-t266	0	*			action:p155-01 etape:lfi exercice:2024
+p181-t266	1	*			action:p155-01 etape:plf exercice:2025
+p181-t266	2	*			action:p155-07 etape:lfi exercice:2024
+p181-t266	3	*			action:p155-07 etape:plf exercice:2025
+p181-t266	4	*			action:p155-08 etape:lfi exercice:2024
+p181-t266	5	*			action:p155-08 etape:plf exercice:2025
+p181-t266	6	*			action:p155-09 etape:lfi exercice:2024
+p181-t266	7	*			action:p155-09 etape:plf exercice:2025
+p181-t266	8	*			action:p155-11 etape:lfi exercice:2024
+p181-t266	9	*			action:p155-11 etape:plf exercice:2025
+p181-t266	10	*			action:p155-12 etape:lfi exercice:2024
+p181-t266	11	*			action:p155-12 etape:plf exercice:2025
+p181-t266	12	*			action:p155-13 etape:lfi exercice:2024
+p181-t266	13	*			action:p155-13 etape:plf exercice:2025
+p181-t266	14	*			action:p155-14 etape:lfi exercice:2024
+p181-t266	15	*			action:p155-14 etape:plf exercice:2025
+p181-t266	16	*			action:p155-15 etape:lfi exercice:2024
+p181-t266	17	*			action:p155-15 etape:plf exercice:2025
+p181-t266	18	*			action:p155-16 etape:lfi exercice:2024
+p181-t266	19	*			action:p155-16 etape:plf exercice:2025
+p181-t266	20	*			action:p155-17 etape:lfi exercice:2024
+p181-t266	21	*			action:p155-17 etape:plf exercice:2025
+p181-t266	22	*			action:p155-18 etape:lfi exercice:2024
+p181-t266	23	*			action:p155-18 etape:plf exercice:2025
+p181-t266	24	*			action:p155-20 etape:lfi exercice:2024
+p181-t266	25	*			action:p155-20 etape:plf exercice:2025
+p181-t266	26	*			action:p155-21 etape:lfi exercice:2024
+p181-t266	27	*			action:p155-21 etape:plf exercice:2025
+p181-t266	28	*			action:p155-22 etape:lfi exercice:2024
+p181-t266	29	*			action:p155-22 etape:plf exercice:2025
+p181-t266	30	*			action:p155-23 etape:lfi exercice:2024
+p181-t266	31	*			action:p155-23 etape:plf exercice:2025
+p181-t266	32	*			action:p155-24 etape:lfi exercice:2024
+p181-t266	33	*			action:p155-24 etape:plf exercice:2025
+p181-t266	34	*			action:p155-31 etape:lfi exercice:2024
+p181-t266	35	*			action:p155-31 etape:plf exercice:2025
+p181-t266	36	*			action:p155-32 etape:lfi exercice:2024
+p181-t266	37	*			action:p155-32 etape:plf exercice:2025
+p181-t266	38	*			action:p155-33 etape:lfi exercice:2024
+p181-t266	39	*			action:p155-33 etape:plf exercice:2025
+p181-t266	40	*			action:p155-34 etape:lfi exercice:2024
+p181-t266	41	*			action:p155-34 etape:plf exercice:2025
+p181-t266	42	*			action:p155-35 etape:lfi exercice:2024
+p181-t266	43	*			action:p155-35 etape:plf exercice:2025
+p181-t266	44	*			action:p155-36 etape:lfi exercice:2024
+p181-t266	45	*			action:p155-36 etape:plf exercice:2025
+p181-t266	46	*			action:p155-37 etape:lfi exercice:2024
+p181-t266	47	*			action:p155-37 etape:plf exercice:2025
+p181-t266	48	*			action:p155-38 etape:lfi exercice:2024
+p181-t266	49	*			action:p155-38 etape:plf exercice:2025
+p181-t266	50	*			etape:lfi exercice:2024
+p181-t266	51	*			etape:plf exercice:2025
+p181-t266	0	2	10640000		
+p181-t266	0	3	0		
+p181-t266	0	4	2076335		
+p181-t266	0	5	0		
+p181-t266	0	6	12716335		
 p181-t266	1	2	10200000		
 p181-t266	1	3	0		
 p181-t266	1	4	0		
 p181-t266	1	5	0		
 p181-t266	1	6	10200000		
+p181-t266	2	2	0		
+p181-t266	2	3	0		
+p181-t266	2	4	0		
+p181-t266	2	5	0		
+p181-t266	2	6	0		
 p181-t266	3	2	0		
 p181-t266	3	3	0		
 p181-t266	3	4	0		
 p181-t266	3	5	0		
 p181-t266	3	6	0		
+p181-t266	4	2	2395687		
+p181-t266	4	3	193306		
+p181-t266	4	4	0		
+p181-t266	4	5	0		
+p181-t266	4	6	2588993		
 p181-t266	5	2	0		
 p181-t266	5	3	0		
 p181-t266	5	4	0		
 p181-t266	5	5	0		
 p181-t266	5	6	0		
+p181-t266	6	2	41946730		
+p181-t266	6	3	0		
+p181-t266	6	4	0		
+p181-t266	6	5	0		
+p181-t266	6	6	41946730		
 p181-t266	7	2	0		
 p181-t266	7	3	0		
 p181-t266	7	4	0		
 p181-t266	7	5	0		
 p181-t266	7	6	0		
+p181-t266	8	2	10269906		
+p181-t266	8	3	0		
+p181-t266	8	4	0		
+p181-t266	8	5	0		
+p181-t266	8	6	10269906		
 p181-t266	9	2	0		
 p181-t266	9	3	0		
 p181-t266	9	4	0		
 p181-t266	9	5	0		
 p181-t266	9	6	0		
+p181-t266	10	2	8646925		
+p181-t266	10	3	0		
+p181-t266	10	4	0		
+p181-t266	10	5	0		
+p181-t266	10	6	8646925		
 p181-t266	11	2	0		
 p181-t266	11	3	0		
 p181-t266	11	4	0		
 p181-t266	11	5	0		
 p181-t266	11	6	0		
+p181-t266	12	2	15213665		
+p181-t266	12	3	0		
+p181-t266	12	4	0		
+p181-t266	12	5	1610907		
+p181-t266	12	6	16824572		
 p181-t266	13	2	0		
 p181-t266	13	3	0		
 p181-t266	13	4	0		
 p181-t266	13	5	0		
 p181-t266	13	6	0		
+p181-t266	14	2	0		
+p181-t266	14	3	0		
+p181-t266	14	4	68055815		
+p181-t266	14	5	0		
+p181-t266	14	6	68055815		
 p181-t266	15	2	0		
 p181-t266	15	3	0		
 p181-t266	15	4	0		
 p181-t266	15	5	0		
 p181-t266	15	6	0		
+p181-t266	16	2	0		
+p181-t266	16	3	0		
+p181-t266	16	4	102878915		
+p181-t266	16	5	0		
+p181-t266	16	6	102878915		
 p181-t266	17	2	0		
 p181-t266	17	3	0		
 p181-t266	17	4	0		
 p181-t266	17	5	0		
 p181-t266	17	6	0		
+p181-t266	18	2	0		
+p181-t266	18	3	0		
+p181-t266	18	4	333290038		
+p181-t266	18	5	0		
+p181-t266	18	6	333290038		
 p181-t266	19	2	0		
 p181-t266	19	3	0		
 p181-t266	19	4	0		
 p181-t266	19	5	0		
 p181-t266	19	6	0		
+p181-t266	20	2	0		
+p181-t266	20	3	0		
+p181-t266	20	4	20338706		
+p181-t266	20	5	0		
+p181-t266	20	6	20338706		
 p181-t266	21	2	0		
 p181-t266	21	3	0		
 p181-t266	21	4	0		
 p181-t266	21	5	0		
 p181-t266	21	6	0		
+p181-t266	22	2	0		
+p181-t266	22	3	0		
+p181-t266	22	4	70994181		
+p181-t266	22	5	0		
+p181-t266	22	6	70994181		
 p181-t266	23	2	0		
 p181-t266	23	3	0		
 p181-t266	23	4	0		
 p181-t266	23	5	0		
 p181-t266	23	6	0		
+p181-t266	24	2	0		
+p181-t266	24	3	0		
+p181-t266	24	4	0		
+p181-t266	24	5	0		
+p181-t266	24	6	0		
 p181-t266	25	2	0		
 p181-t266	25	3	0		
 p181-t266	25	4	201214756		
 p181-t266	25	5	0		
 p181-t266	25	6	201214756		
+p181-t266	26	2	0		
+p181-t266	26	3	0		
+p181-t266	26	4	0		
+p181-t266	26	5	0		
+p181-t266	26	6	0		
 p181-t266	27	2	0		
 p181-t266	27	3	0		
 p181-t266	27	4	322244477		
 p181-t266	27	5	0		
 p181-t266	27	6	322244477		
+p181-t266	28	2	0		
+p181-t266	28	3	0		
+p181-t266	28	4	0		
+p181-t266	28	5	0		
+p181-t266	28	6	0		
 p181-t266	29	2	0		
 p181-t266	29	3	0		
 p181-t266	29	4	370534972		
 p181-t266	29	5	0		
 p181-t266	29	6	370534972		
+p181-t266	30	2	0		
+p181-t266	30	3	0		
+p181-t266	30	4	0		
+p181-t266	30	5	0		
+p181-t266	30	6	0		
 p181-t266	31	2	0		
 p181-t266	31	3	0		
 p181-t266	31	4	16086344		
 p181-t266	31	5	0		
 p181-t266	31	6	16086344		
+p181-t266	32	2	0		
+p181-t266	32	3	0		
+p181-t266	32	4	0		
+p181-t266	32	5	0		
+p181-t266	32	6	0		
 p181-t266	33	2	0		
 p181-t266	33	3	0		
 p181-t266	33	4	161989385		
 p181-t266	33	5	0		
 p181-t266	33	6	161989385		
+p181-t266	34	2	0		
+p181-t266	34	3	0		
+p181-t266	34	4	0		
+p181-t266	34	5	0		
+p181-t266	34	6	0		
 p181-t266	35	2	28605075		
 p181-t266	35	3	0		
 p181-t266	35	4	0		
 p181-t266	35	5	6194925		
 p181-t266	35	6	34800000		
+p181-t266	36	2	0		
+p181-t266	36	3	0		
+p181-t266	36	4	0		
+p181-t266	36	5	0		
+p181-t266	36	6	0		
 p181-t266	37	2	230000		
 p181-t266	37	3	3250000		
 p181-t266	37	4	0		
 p181-t266	37	5	0		
 p181-t266	37	6	3480000		
+p181-t266	38	2	0		
+p181-t266	38	3	0		
+p181-t266	38	4	0		
+p181-t266	38	5	0		
+p181-t266	38	6	0		
 p181-t266	39	2	623000000		
 p181-t266	39	3	0		
 p181-t266	39	4	0		
 p181-t266	39	5	0		
 p181-t266	39	6	623000000		
+p181-t266	40	2	0		
+p181-t266	40	3	0		
+p181-t266	40	4	0		
+p181-t266	40	5	0		
+p181-t266	40	6	0		
 p181-t266	41	2	49412794		
 p181-t266	41	3	0		
 p181-t266	41	4	0		
 p181-t266	41	5	0		
 p181-t266	41	6	49412794		
+p181-t266	42	2	0		
+p181-t266	42	3	0		
+p181-t266	42	4	0		
+p181-t266	42	5	0		
+p181-t266	42	6	0		
 p181-t266	43	2	16042526		
 p181-t266	43	3	0		
 p181-t266	43	4	0		
 p181-t266	43	5	0		
 p181-t266	43	6	16042526		
+p181-t266	44	2	0		
+p181-t266	44	3	0		
+p181-t266	44	4	0		
+p181-t266	44	5	0		
+p181-t266	44	6	0		
 p181-t266	45	2	92387043		
 p181-t266	45	3	0		
 p181-t266	45	4	0		
 p181-t266	45	5	0		
 p181-t266	45	6	92387043		
+p181-t266	46	2	0		
+p181-t266	46	3	0		
+p181-t266	46	4	0		
+p181-t266	46	5	0		
+p181-t266	46	6	0		
 p181-t266	47	2	18730000		
 p181-t266	47	3	0		
 p181-t266	47	4	0		
 p181-t266	47	5	0		
 p181-t266	47	6	18730000		
+p181-t266	48	2	0		
+p181-t266	48	3	0		
+p181-t266	48	4	0		
+p181-t266	48	5	0		
+p181-t266	48	6	0		
 p181-t266	49	2	20135198		
 p181-t266	49	3	0		
 p181-t266	49	4	0		
 p181-t266	49	5	0		
 p181-t266	49	6	20135198		
+p181-t266	50	2	89112913		
+p181-t266	50	3	193306		
+p181-t266	50	4	597633990		
+p181-t266	50	5	1610907		
+p181-t266	50	6	688551116		
 p181-t266	51	2	858742636		
 p181-t266	51	3	3250000		
 p181-t266	51	4	1072069934		
 p181-t266	51	5	6194925		
 p181-t266	51	6	1940257495		
-p182-t310	*	*			budget:budget-general etape:plf exercice:2025 grandeur:cp mission:travail-emploi-et-administration-des-ministeres-sociaux programme:p155 unite:euro
+p182-t310	*	*			budget:budget-general grandeur:cp mission:travail-emploi-et-administration-des-ministeres-sociaux programme:p155 unite:euro
 p182-t310	*	2			titre:t3
 p182-t310	*	3			titre:t6
 p182-t310	*	4			titre:t2
 p182-t310	*	5			titre:t5
-p182-t310	1	*			action:p155-01
-p182-t310	3	*			action:p155-07
-p182-t310	5	*			action:p155-08
-p182-t310	7	*			action:p155-09
-p182-t310	9	*			action:p155-11
-p182-t310	11	*			action:p155-12
-p182-t310	13	*			action:p155-13
-p182-t310	15	*			action:p155-14
-p182-t310	17	*			action:p155-15
-p182-t310	19	*			action:p155-16
-p182-t310	21	*			action:p155-17
-p182-t310	23	*			action:p155-18
-p182-t310	25	*			action:p155-20
-p182-t310	27	*			action:p155-21
-p182-t310	29	*			action:p155-22
-p182-t310	31	*			action:p155-23
-p182-t310	33	*			action:p155-24
-p182-t310	35	*			action:p155-31
-p182-t310	37	*			action:p155-32
-p182-t310	39	*			action:p155-33
-p182-t310	41	*			action:p155-34
-p182-t310	43	*			action:p155-35
-p182-t310	45	*			action:p155-36
-p182-t310	47	*			action:p155-37
-p182-t310	49	*			action:p155-38
+p182-t310	0	*			action:p155-01 etape:lfi exercice:2024
+p182-t310	1	*			action:p155-01 etape:plf exercice:2025
+p182-t310	2	*			action:p155-07 etape:lfi exercice:2024
+p182-t310	3	*			action:p155-07 etape:plf exercice:2025
+p182-t310	4	*			action:p155-08 etape:lfi exercice:2024
+p182-t310	5	*			action:p155-08 etape:plf exercice:2025
+p182-t310	6	*			action:p155-09 etape:lfi exercice:2024
+p182-t310	7	*			action:p155-09 etape:plf exercice:2025
+p182-t310	8	*			action:p155-11 etape:lfi exercice:2024
+p182-t310	9	*			action:p155-11 etape:plf exercice:2025
+p182-t310	10	*			action:p155-12 etape:lfi exercice:2024
+p182-t310	11	*			action:p155-12 etape:plf exercice:2025
+p182-t310	12	*			action:p155-13 etape:lfi exercice:2024
+p182-t310	13	*			action:p155-13 etape:plf exercice:2025
+p182-t310	14	*			action:p155-14 etape:lfi exercice:2024
+p182-t310	15	*			action:p155-14 etape:plf exercice:2025
+p182-t310	16	*			action:p155-15 etape:lfi exercice:2024
+p182-t310	17	*			action:p155-15 etape:plf exercice:2025
+p182-t310	18	*			action:p155-16 etape:lfi exercice:2024
+p182-t310	19	*			action:p155-16 etape:plf exercice:2025
+p182-t310	20	*			action:p155-17 etape:lfi exercice:2024
+p182-t310	21	*			action:p155-17 etape:plf exercice:2025
+p182-t310	22	*			action:p155-18 etape:lfi exercice:2024
+p182-t310	23	*			action:p155-18 etape:plf exercice:2025
+p182-t310	24	*			action:p155-20 etape:lfi exercice:2024
+p182-t310	25	*			action:p155-20 etape:plf exercice:2025
+p182-t310	26	*			action:p155-21 etape:lfi exercice:2024
+p182-t310	27	*			action:p155-21 etape:plf exercice:2025
+p182-t310	28	*			action:p155-22 etape:lfi exercice:2024
+p182-t310	29	*			action:p155-22 etape:plf exercice:2025
+p182-t310	30	*			action:p155-23 etape:lfi exercice:2024
+p182-t310	31	*			action:p155-23 etape:plf exercice:2025
+p182-t310	32	*			action:p155-24 etape:lfi exercice:2024
+p182-t310	33	*			action:p155-24 etape:plf exercice:2025
+p182-t310	34	*			action:p155-31 etape:lfi exercice:2024
+p182-t310	35	*			action:p155-31 etape:plf exercice:2025
+p182-t310	36	*			action:p155-32 etape:lfi exercice:2024
+p182-t310	37	*			action:p155-32 etape:plf exercice:2025
+p182-t310	38	*			action:p155-33 etape:lfi exercice:2024
+p182-t310	39	*			action:p155-33 etape:plf exercice:2025
+p182-t310	40	*			action:p155-34 etape:lfi exercice:2024
+p182-t310	41	*			action:p155-34 etape:plf exercice:2025
+p182-t310	42	*			action:p155-35 etape:lfi exercice:2024
+p182-t310	43	*			action:p155-35 etape:plf exercice:2025
+p182-t310	44	*			action:p155-36 etape:lfi exercice:2024
+p182-t310	45	*			action:p155-36 etape:plf exercice:2025
+p182-t310	46	*			action:p155-37 etape:lfi exercice:2024
+p182-t310	47	*			action:p155-37 etape:plf exercice:2025
+p182-t310	48	*			action:p155-38 etape:lfi exercice:2024
+p182-t310	49	*			action:p155-38 etape:plf exercice:2025
+p182-t310	50	*			etape:lfi exercice:2024
+p182-t310	51	*			etape:plf exercice:2025
+p182-t310	0	2	10640000		
+p182-t310	0	3	0		
+p182-t310	0	4	2076335		
+p182-t310	0	5	0		
+p182-t310	0	6	12716335		
 p182-t310	1	2	10200000		
 p182-t310	1	3	0		
 p182-t310	1	4	0		
 p182-t310	1	5	0		
 p182-t310	1	6	10200000		
+p182-t310	2	2	0		
+p182-t310	2	3	0		
+p182-t310	2	4	0		
+p182-t310	2	5	0		
+p182-t310	2	6	0		
 p182-t310	3	2	0		
 p182-t310	3	3	0		
 p182-t310	3	4	0		
 p182-t310	3	5	0		
 p182-t310	3	6	0		
+p182-t310	4	2	2613192		
+p182-t310	4	3	193280		
+p182-t310	4	4	0		
+p182-t310	4	5	0		
+p182-t310	4	6	2806472		
 p182-t310	5	2	0		
 p182-t310	5	3	0		
 p182-t310	5	4	0		
 p182-t310	5	5	0		
 p182-t310	5	6	0		
+p182-t310	6	2	41708243		
+p182-t310	6	3	0		
+p182-t310	6	4	0		
+p182-t310	6	5	0		
+p182-t310	6	6	41708243		
 p182-t310	7	2	0		
 p182-t310	7	3	0		
 p182-t310	7	4	0		
 p182-t310	7	5	0		
 p182-t310	7	6	0		
+p182-t310	8	2	10342413		
+p182-t310	8	3	0		
+p182-t310	8	4	0		
+p182-t310	8	5	0		
+p182-t310	8	6	10342413		
 p182-t310	9	2	0		
 p182-t310	9	3	0		
 p182-t310	9	4	0		
 p182-t310	9	5	0		
 p182-t310	9	6	0		
+p182-t310	10	2	8252003		
+p182-t310	10	3	0		
+p182-t310	10	4	0		
+p182-t310	10	5	0		
+p182-t310	10	6	8252003		
 p182-t310	11	2	0		
 p182-t310	11	3	0		
 p182-t310	11	4	0		
 p182-t310	11	5	0		
 p182-t310	11	6	0		
+p182-t310	12	2	14284423		
+p182-t310	12	3	0		
+p182-t310	12	4	0		
+p182-t310	12	5	1610907		
+p182-t310	12	6	15895330		
 p182-t310	13	2	0		
 p182-t310	13	3	0		
 p182-t310	13	4	0		
 p182-t310	13	5	0		
 p182-t310	13	6	0		
+p182-t310	14	2	0		
+p182-t310	14	3	0		
+p182-t310	14	4	68055815		
+p182-t310	14	5	0		
+p182-t310	14	6	68055815		
 p182-t310	15	2	0		
 p182-t310	15	3	0		
 p182-t310	15	4	0		
 p182-t310	15	5	0		
 p182-t310	15	6	0		
+p182-t310	16	2	0		
+p182-t310	16	3	0		
+p182-t310	16	4	102878915		
+p182-t310	16	5	0		
+p182-t310	16	6	102878915		
 p182-t310	17	2	0		
 p182-t310	17	3	0		
 p182-t310	17	4	0		
 p182-t310	17	5	0		
 p182-t310	17	6	0		
+p182-t310	18	2	0		
+p182-t310	18	3	0		
+p182-t310	18	4	333290038		
+p182-t310	18	5	0		
+p182-t310	18	6	333290038		
 p182-t310	19	2	0		
 p182-t310	19	3	0		
 p182-t310	19	4	0		
 p182-t310	19	5	0		
 p182-t310	19	6	0		
+p182-t310	20	2	0		
+p182-t310	20	3	0		
+p182-t310	20	4	20338706		
+p182-t310	20	5	0		
+p182-t310	20	6	20338706		
 p182-t310	21	2	0		
 p182-t310	21	3	0		
 p182-t310	21	4	0		
 p182-t310	21	5	0		
 p182-t310	21	6	0		
+p182-t310	22	2	0		
+p182-t310	22	3	0		
+p182-t310	22	4	70994181		
+p182-t310	22	5	0		
+p182-t310	22	6	70994181		
 p182-t310	23	2	0		
 p182-t310	23	3	0		
 p182-t310	23	4	0		
 p182-t310	23	5	0		
 p182-t310	23	6	0		
+p182-t310	24	2	0		
+p182-t310	24	3	0		
+p182-t310	24	4	0		
+p182-t310	24	5	0		
+p182-t310	24	6	0		
 p182-t310	25	2	0		
 p182-t310	25	3	0		
 p182-t310	25	4	201214756		
 p182-t310	25	5	0		
 p182-t310	25	6	201214756		
+p182-t310	26	2	0		
+p182-t310	26	3	0		
+p182-t310	26	4	0		
+p182-t310	26	5	0		
+p182-t310	26	6	0		
 p182-t310	27	2	0		
 p182-t310	27	3	0		
 p182-t310	27	4	322244477		
 p182-t310	27	5	0		
 p182-t310	27	6	322244477		
+p182-t310	28	2	0		
+p182-t310	28	3	0		
+p182-t310	28	4	0		
+p182-t310	28	5	0		
+p182-t310	28	6	0		
 p182-t310	29	2	0		
 p182-t310	29	3	0		
 p182-t310	29	4	370534972		
 p182-t310	29	5	0		
 p182-t310	29	6	370534972		
+p182-t310	30	2	0		
+p182-t310	30	3	0		
+p182-t310	30	4	0		
+p182-t310	30	5	0		
+p182-t310	30	6	0		
 p182-t310	31	2	0		
 p182-t310	31	3	0		
 p182-t310	31	4	16086344		
 p182-t310	31	5	0		
 p182-t310	31	6	16086344		
+p182-t310	32	2	0		
+p182-t310	32	3	0		
+p182-t310	32	4	0		
+p182-t310	32	5	0		
+p182-t310	32	6	0		
 p182-t310	33	2	0		
 p182-t310	33	3	0		
 p182-t310	33	4	161989385		
 p182-t310	33	5	0		
 p182-t310	33	6	161989385		
+p182-t310	34	2	0		
+p182-t310	34	3	0		
+p182-t310	34	4	0		
+p182-t310	34	5	0		
+p182-t310	34	6	0		
 p182-t310	35	2	50976985		
 p182-t310	35	3	0		
 p182-t310	35	4	0		
 p182-t310	35	5	66023015		
 p182-t310	35	6	117000000		
+p182-t310	36	2	0		
+p182-t310	36	3	0		
+p182-t310	36	4	0		
+p182-t310	36	5	0		
+p182-t310	36	6	0		
 p182-t310	37	2	230000		
 p182-t310	37	3	3250000		
 p182-t310	37	4	0		
 p182-t310	37	5	0		
 p182-t310	37	6	3480000		
+p182-t310	38	2	0		
+p182-t310	38	3	0		
+p182-t310	38	4	0		
+p182-t310	38	5	0		
+p182-t310	38	6	0		
 p182-t310	39	2	623000000		
 p182-t310	39	3	0		
 p182-t310	39	4	0		
 p182-t310	39	5	0		
 p182-t310	39	6	623000000		
+p182-t310	40	2	0		
+p182-t310	40	3	0		
+p182-t310	40	4	0		
+p182-t310	40	5	0		
+p182-t310	40	6	0		
 p182-t310	41	2	49339213		
 p182-t310	41	3	0		
 p182-t310	41	4	0		
 p182-t310	41	5	0		
 p182-t310	41	6	49339213		
+p182-t310	42	2	0		
+p182-t310	42	3	0		
+p182-t310	42	4	0		
+p182-t310	42	5	0		
+p182-t310	42	6	0		
 p182-t310	43	2	16193281		
 p182-t310	43	3	0		
 p182-t310	43	4	0		
 p182-t310	43	5	0		
 p182-t310	43	6	16193281		
+p182-t310	44	2	0		
+p182-t310	44	3	0		
+p182-t310	44	4	0		
+p182-t310	44	5	0		
+p182-t310	44	6	0		
 p182-t310	45	2	91958814		
 p182-t310	45	3	0		
 p182-t310	45	4	0		
 p182-t310	45	5	0		
 p182-t310	45	6	91958814		
+p182-t310	46	2	0		
+p182-t310	46	3	0		
+p182-t310	46	4	0		
+p182-t310	46	5	0		
+p182-t310	46	6	0		
 p182-t310	47	2	18730000		
 p182-t310	47	3	0		
 p182-t310	47	4	0		
 p182-t310	47	5	0		
 p182-t310	47	6	18730000		
+p182-t310	48	2	0		
+p182-t310	48	3	0		
+p182-t310	48	4	0		
+p182-t310	48	5	0		
+p182-t310	48	6	0		
 p182-t310	49	2	20058024		
 p182-t310	49	3	0		
 p182-t310	49	4	0		
 p182-t310	49	5	0		
 p182-t310	49	6	20058024		
+p182-t310	50	2	87840274		
+p182-t310	50	3	193280		
+p182-t310	50	4	597633990		
+p182-t310	50	5	1610907		
+p182-t310	50	6	687278451		
 p182-t310	51	2	880686317		
 p182-t310	51	3	3250000		
 p182-t310	51	4	1072069934		
 p182-t310	51	5	66023015		
 p182-t310	51	6	2022029266		
-p184-t148	*	*			budget:budget-general etape:plf exercice:2025 grandeur:ae mission:travail-emploi-et-administration-des-ministeres-sociaux programme:p155 unite:euro
+p184-t148	*	*			budget:budget-general grandeur:ae mission:travail-emploi-et-administration-des-ministeres-sociaux programme:p155 unite:euro
 p184-t148	*	1			titre:t2
 p184-t148	*	2			titre:t3
 p184-t148	*	3			titre:t5
 p184-t148	*	4			titre:t6
-p184-t148	2	*			action:p155-01
-p184-t148	4	*			action:p155-07
-p184-t148	6	*			action:p155-20
-p184-t148	9	*			action:p155-21
-p184-t148	11	*			action:p155-22
-p184-t148	14	*			action:p155-23
-p184-t148	17	*			action:p155-24
-p184-t148	19	*			action:p155-31
-p184-t148	21	*			action:p155-32
-p184-t148	23	*			action:p155-33
-p184-t148	25	*			action:p155-34
-p184-t148	27	*			action:p155-35
-p184-t148	29	*			action:p155-36
-p184-t148	31	*			action:p155-37
-p184-t148	33	*			action:p155-38
-p184-t148	35	*			action:p155-39
+p184-t148	1	*			action:p155-01 etape:lfi exercice:2024
+p184-t148	2	*			action:p155-01 etape:plf exercice:2025
+p184-t148	3	*			action:p155-07 etape:lfi exercice:2024
+p184-t148	4	*			action:p155-07 etape:plf exercice:2025
+p184-t148	5	*			action:p155-20 etape:lfi exercice:2024
+p184-t148	6	*			action:p155-20 etape:plf exercice:2025
+p184-t148	8	*			action:p155-21 etape:lfi exercice:2024
+p184-t148	9	*			action:p155-21 etape:plf exercice:2025
+p184-t148	10	*			action:p155-22 etape:lfi exercice:2024
+p184-t148	11	*			action:p155-22 etape:plf exercice:2025
+p184-t148	13	*			action:p155-23 etape:lfi exercice:2024
+p184-t148	14	*			action:p155-23 etape:plf exercice:2025
+p184-t148	16	*			action:p155-24 etape:lfi exercice:2024
+p184-t148	17	*			action:p155-24 etape:plf exercice:2025
+p184-t148	18	*			action:p155-31 etape:lfi exercice:2024
+p184-t148	19	*			action:p155-31 etape:plf exercice:2025
+p184-t148	20	*			action:p155-32 etape:lfi exercice:2024
+p184-t148	21	*			action:p155-32 etape:plf exercice:2025
+p184-t148	22	*			action:p155-33 etape:lfi exercice:2024
+p184-t148	23	*			action:p155-33 etape:plf exercice:2025
+p184-t148	24	*			action:p155-34 etape:lfi exercice:2024
+p184-t148	25	*			action:p155-34 etape:plf exercice:2025
+p184-t148	26	*			action:p155-35 etape:lfi exercice:2024
+p184-t148	27	*			action:p155-35 etape:plf exercice:2025
+p184-t148	28	*			action:p155-36 etape:lfi exercice:2024
+p184-t148	29	*			action:p155-36 etape:plf exercice:2025
+p184-t148	30	*			action:p155-37 etape:lfi exercice:2024
+p184-t148	31	*			action:p155-37 etape:plf exercice:2025
+p184-t148	32	*			action:p155-38 etape:lfi exercice:2024
+p184-t148	33	*			action:p155-38 etape:plf exercice:2025
+p184-t148	34	*			action:p155-39 etape:lfi exercice:2024
+p184-t148	35	*			action:p155-39 etape:plf exercice:2025
+p184-t148	36	*			etape:lfi exercice:2024
+p184-t148	37	*			etape:plf exercice:2025
+p184-t148	1	1	0		
+p184-t148	1	2	10640000		
+p184-t148	1	3	0		
+p184-t148	1	4	0		
+p184-t148	1	5	10640000		
 p184-t148	2	1	0		
 p184-t148	2	2	10200000		
 p184-t148	2	3	0		
 p184-t148	2	4	0		
 p184-t148	2	5	10200000		
+p184-t148	3	1	0		
+p184-t148	3	2	0		
+p184-t148	3	3	0		
+p184-t148	3	4	0		
+p184-t148	3	5	0		
 p184-t148	4	1	0		
 p184-t148	4	2	0		
 p184-t148	4	3	0		
 p184-t148	4	4	0		
 p184-t148	4	5	0		
+p184-t148	5	1	198560617		
+p184-t148	5	2	0		
+p184-t148	5	3	0		
+p184-t148	5	4	0		
+p184-t148	5	5	198560617		
 p184-t148	6	1	201214756		
 p184-t148	6	2	0		
 p184-t148	6	3	0		
 p184-t148	6	4	0		
 p184-t148	6	5	201214756		
+p184-t148	8	1	311763291		
+p184-t148	8	2	0		
+p184-t148	8	3	0		
+p184-t148	8	4	0		
+p184-t148	8	5	311763291		
 p184-t148	9	1	322244477		
 p184-t148	9	2	0		
 p184-t148	9	3	0		
 p184-t148	9	4	0		
 p184-t148	9	5	322244477		
+p184-t148	10	1	362623077		
+p184-t148	10	2	0		
+p184-t148	10	3	0		
+p184-t148	10	4	0		
+p184-t148	10	5	362623077		
 p184-t148	11	1	370534972		
 p184-t148	11	2	0		
 p184-t148	11	3	0		
 p184-t148	11	4	0		
 p184-t148	11	5	370534972		
+p184-t148	13	1	15080870		
+p184-t148	13	2	0		
+p184-t148	13	3	0		
+p184-t148	13	4	0		
+p184-t148	13	5	15080870		
 p184-t148	14	1	16086344		
 p184-t148	14	2	0		
 p184-t148	14	3	0		
 p184-t148	14	4	0		
 p184-t148	14	5	16086344		
+p184-t148	16	1	160229332		
+p184-t148	16	2	0		
+p184-t148	16	3	0		
+p184-t148	16	4	0		
+p184-t148	16	5	160229332		
 p184-t148	17	1	161989385		
 p184-t148	17	2	0		
 p184-t148	17	3	0		
 p184-t148	17	4	0		
 p184-t148	17	5	161989385		
+p184-t148	18	1	0		
+p184-t148	18	2	38329610		
+p184-t148	18	3	3568421		
+p184-t148	18	4	0		
+p184-t148	18	5	41898031		
 p184-t148	19	1	0		
 p184-t148	19	2	28605075		
 p184-t148	19	3	6194925		
 p184-t148	19	4	0		
 p184-t148	19	5	34800000		
+p184-t148	20	1	0		
+p184-t148	20	2	290793		
+p184-t148	20	3	0		
+p184-t148	20	4	3793306		
+p184-t148	20	5	4084099		
 p184-t148	21	1	0		
 p184-t148	21	2	230000		
 p184-t148	21	3	0		
 p184-t148	21	4	3250000		
 p184-t148	21	5	3480000		
+p184-t148	22	1	0		
+p184-t148	22	2	630220316		
+p184-t148	22	3	0		
+p184-t148	22	4	0		
+p184-t148	22	5	630220316		
 p184-t148	23	1	0		
 p184-t148	23	2	623000000		
 p184-t148	23	3	0		
 p184-t148	23	4	0		
 p184-t148	23	5	623000000		
+p184-t148	24	1	0		
+p184-t148	24	2	55428875		
+p184-t148	24	3	0		
+p184-t148	24	4	0		
+p184-t148	24	5	55428875		
 p184-t148	25	1	0		
 p184-t148	25	2	49412794		
 p184-t148	25	3	0		
 p184-t148	25	4	0		
 p184-t148	25	5	49412794		
+p184-t148	26	1	0		
+p184-t148	26	2	17012423		
+p184-t148	26	3	0		
+p184-t148	26	4	0		
+p184-t148	26	5	17012423		
 p184-t148	27	1	0		
 p184-t148	27	2	16042526		
 p184-t148	27	3	0		
 p184-t148	27	4	0		
 p184-t148	27	5	16042526		
+p184-t148	28	1	0		
+p184-t148	28	2	107220021		
+p184-t148	28	3	0		
+p184-t148	28	4	0		
+p184-t148	28	5	107220021		
 p184-t148	29	1	0		
 p184-t148	29	2	92387043		
 p184-t148	29	3	0		
 p184-t148	29	4	0		
 p184-t148	29	5	92387043		
+p184-t148	30	1	0		
+p184-t148	30	2	22855350		
+p184-t148	30	3	0		
+p184-t148	30	4	0		
+p184-t148	30	5	22855350		
 p184-t148	31	1	0		
 p184-t148	31	2	18730000		
 p184-t148	31	3	0		
 p184-t148	31	4	0		
 p184-t148	31	5	18730000		
+p184-t148	32	1	0		
+p184-t148	32	2	20620076		
+p184-t148	32	3	0		
+p184-t148	32	4	0		
+p184-t148	32	5	20620076		
 p184-t148	33	1	0		
 p184-t148	33	2	20135198		
 p184-t148	33	3	0		
 p184-t148	33	4	0		
 p184-t148	33	5	20135198		
+p184-t148	34	1	0		
+p184-t148	34	2	0		
+p184-t148	34	3	0		
+p184-t148	34	4	0		
+p184-t148	34	5	0		
 p184-t148	35	1	0		
 p184-t148	35	2	0		
 p184-t148	35	3	0		
 p184-t148	35	4	0		
 p184-t148	35	5	0		
+p184-t148	36	1	1048257187		
+p184-t148	36	2	902617464		
+p184-t148	36	3	3568421		
+p184-t148	36	4	3793306		
+p184-t148	36	5	1957796378		
 p184-t148	37	1	1072069934		
 p184-t148	37	2	858742636		
 p184-t148	37	3	6194925		
 p184-t148	37	4	3250000		
 p184-t148	37	5	1940257495		
-p185-t136	*	*			budget:budget-general etape:plf exercice:2025 grandeur:cp mission:travail-emploi-et-administration-des-ministeres-sociaux programme:p155 unite:euro
+p185-t136	*	*			budget:budget-general grandeur:cp mission:travail-emploi-et-administration-des-ministeres-sociaux programme:p155 unite:euro
 p185-t136	*	2			titre:t2
 p185-t136	*	3			titre:t3
 p185-t136	*	4			titre:t5
 p185-t136	*	5			titre:t6
-p185-t136	1	*			action:p155-01
-p185-t136	3	*			action:p155-07
-p185-t136	5	*			action:p155-20
-p185-t136	7	*			action:p155-21
-p185-t136	9	*			action:p155-22
-p185-t136	11	*			action:p155-23
-p185-t136	13	*			action:p155-24
-p185-t136	15	*			action:p155-31
-p185-t136	17	*			action:p155-32
-p185-t136	19	*			action:p155-33
-p185-t136	21	*			action:p155-34
-p185-t136	23	*			action:p155-35
-p185-t136	25	*			action:p155-36
-p185-t136	27	*			action:p155-37
-p185-t136	29	*			action:p155-38
-p185-t136	31	*			action:p155-39
+p185-t136	0	*			action:p155-01 etape:lfi exercice:2024
+p185-t136	1	*			action:p155-01 etape:plf exercice:2025
+p185-t136	2	*			action:p155-07 etape:lfi exercice:2024
+p185-t136	3	*			action:p155-07 etape:plf exercice:2025
+p185-t136	4	*			action:p155-20 etape:lfi exercice:2024
+p185-t136	5	*			action:p155-20 etape:plf exercice:2025
+p185-t136	6	*			action:p155-21 etape:lfi exercice:2024
+p185-t136	7	*			action:p155-21 etape:plf exercice:2025
+p185-t136	8	*			action:p155-22 etape:lfi exercice:2024
+p185-t136	9	*			action:p155-22 etape:plf exercice:2025
+p185-t136	10	*			action:p155-23 etape:lfi exercice:2024
+p185-t136	11	*			action:p155-23 etape:plf exercice:2025
+p185-t136	12	*			action:p155-24 etape:lfi exercice:2024
+p185-t136	13	*			action:p155-24 etape:plf exercice:2025
+p185-t136	14	*			action:p155-31 etape:lfi exercice:2024
+p185-t136	15	*			action:p155-31 etape:plf exercice:2025
+p185-t136	16	*			action:p155-32 etape:lfi exercice:2024
+p185-t136	17	*			action:p155-32 etape:plf exercice:2025
+p185-t136	18	*			action:p155-33 etape:lfi exercice:2024
+p185-t136	19	*			action:p155-33 etape:plf exercice:2025
+p185-t136	20	*			action:p155-34 etape:lfi exercice:2024
+p185-t136	21	*			action:p155-34 etape:plf exercice:2025
+p185-t136	22	*			action:p155-35 etape:lfi exercice:2024
+p185-t136	23	*			action:p155-35 etape:plf exercice:2025
+p185-t136	24	*			action:p155-36 etape:lfi exercice:2024
+p185-t136	25	*			action:p155-36 etape:plf exercice:2025
+p185-t136	26	*			action:p155-37 etape:lfi exercice:2024
+p185-t136	27	*			action:p155-37 etape:plf exercice:2025
+p185-t136	28	*			action:p155-38 etape:lfi exercice:2024
+p185-t136	29	*			action:p155-38 etape:plf exercice:2025
+p185-t136	30	*			action:p155-39 etape:lfi exercice:2024
+p185-t136	31	*			action:p155-39 etape:plf exercice:2025
+p185-t136	32	*			etape:lfi exercice:2024
+p185-t136	33	*			etape:plf exercice:2025
+p185-t136	0	2	0		
+p185-t136	0	3	10640000		
+p185-t136	0	4	0		
+p185-t136	0	5	0		
+p185-t136	0	6	10640000		
 p185-t136	1	2	0		
 p185-t136	1	3	10200000		
 p185-t136	1	4	0		
 p185-t136	1	5	0		
 p185-t136	1	6	10200000		
+p185-t136	2	2	0		
+p185-t136	2	3	0		
+p185-t136	2	4	0		
+p185-t136	2	5	0		
+p185-t136	2	6	0		
 p185-t136	3	2	0		
 p185-t136	3	3	0		
 p185-t136	3	4	0		
 p185-t136	3	5	0		
 p185-t136	3	6	0		
+p185-t136	4	2	198560617		
+p185-t136	4	3	0		
+p185-t136	4	4	0		
+p185-t136	4	5	0		
+p185-t136	4	6	198560617		
 p185-t136	5	2	201214756		
 p185-t136	5	3	0		
 p185-t136	5	4	0		
 p185-t136	5	5	0		
 p185-t136	5	6	201214756		
+p185-t136	6	2	311763291		
+p185-t136	6	3	0		
+p185-t136	6	4	0		
+p185-t136	6	5	0		
+p185-t136	6	6	311763291		
 p185-t136	7	2	322244477		
 p185-t136	7	3	0		
 p185-t136	7	4	0		
 p185-t136	7	5	0		
 p185-t136	7	6	322244477		
+p185-t136	8	2	362623077		
+p185-t136	8	3	0		
+p185-t136	8	4	0		
+p185-t136	8	5	0		
+p185-t136	8	6	362623077		
 p185-t136	9	2	370534972		
 p185-t136	9	3	0		
 p185-t136	9	4	0		
 p185-t136	9	5	0		
 p185-t136	9	6	370534972		
+p185-t136	10	2	15080870		
+p185-t136	10	3	0		
+p185-t136	10	4	0		
+p185-t136	10	5	0		
+p185-t136	10	6	15080870		
 p185-t136	11	2	16086344		
 p185-t136	11	3	0		
 p185-t136	11	4	0		
 p185-t136	11	5	0		
 p185-t136	11	6	16086344		
+p185-t136	12	2	160229332		
+p185-t136	12	3	0		
+p185-t136	12	4	0		
+p185-t136	12	5	0		
+p185-t136	12	6	160229332		
 p185-t136	13	2	161989385		
 p185-t136	13	3	0		
 p185-t136	13	4	0		
 p185-t136	13	5	0		
 p185-t136	13	6	161989385		
+p185-t136	14	2	0		
+p185-t136	14	3	65545789		
+p185-t136	14	4	35694737		
+p185-t136	14	5	0		
+p185-t136	14	6	101240526		
 p185-t136	15	2	0		
 p185-t136	15	3	50976985		
 p185-t136	15	4	66023015		
 p185-t136	15	5	0		
 p185-t136	15	6	117000000		
+p185-t136	16	2	0		
+p185-t136	16	3	289956		
+p185-t136	16	4	0		
+p185-t136	16	5	3793280		
+p185-t136	16	6	4083236		
 p185-t136	17	2	0		
 p185-t136	17	3	230000		
 p185-t136	17	4	0		
 p185-t136	17	5	3250000		
 p185-t136	17	6	3480000		
+p185-t136	18	2	0		
+p185-t136	18	3	630220316		
+p185-t136	18	4	0		
+p185-t136	18	5	0		
+p185-t136	18	6	630220316		
 p185-t136	19	2	0		
 p185-t136	19	3	623000000		
 p185-t136	19	4	0		
 p185-t136	19	5	0		
 p185-t136	19	6	623000000		
+p185-t136	20	2	0		
+p185-t136	20	3	54541175		
+p185-t136	20	4	0		
+p185-t136	20	5	0		
+p185-t136	20	6	54541175		
 p185-t136	21	2	0		
 p185-t136	21	3	49339213		
 p185-t136	21	4	0		
 p185-t136	21	5	0		
 p185-t136	21	6	49339213		
+p185-t136	22	2	0		
+p185-t136	22	3	17429252		
+p185-t136	22	4	0		
+p185-t136	22	5	0		
+p185-t136	22	6	17429252		
 p185-t136	23	2	0		
 p185-t136	23	3	16193281		
 p185-t136	23	4	0		
 p185-t136	23	5	0		
 p185-t136	23	6	16193281		
+p185-t136	24	2	0		
+p185-t136	24	3	105896478		
+p185-t136	24	4	0		
+p185-t136	24	5	0		
+p185-t136	24	6	105896478		
 p185-t136	25	2	0		
 p185-t136	25	3	91958814		
 p185-t136	25	4	0		
 p185-t136	25	5	0		
 p185-t136	25	6	91958814		
+p185-t136	26	2	0		
+p185-t136	26	3	22927857		
+p185-t136	26	4	0		
+p185-t136	26	5	0		
+p185-t136	26	6	22927857		
 p185-t136	27	2	0		
 p185-t136	27	3	18730000		
 p185-t136	27	4	0		
 p185-t136	27	5	0		
 p185-t136	27	6	18730000		
+p185-t136	28	2	0		
+p185-t136	28	3	19493483		
+p185-t136	28	4	0		
+p185-t136	28	5	0		
+p185-t136	28	6	19493483		
 p185-t136	29	2	0		
 p185-t136	29	3	20058024		
 p185-t136	29	4	0		
 p185-t136	29	5	0		
 p185-t136	29	6	20058024		
+p185-t136	30	2	0		
+p185-t136	30	3	38963000		
+p185-t136	30	4	0		
+p185-t136	30	5	0		
+p185-t136	30	6	38963000		
 p185-t136	31	2	0		
 p185-t136	31	3	0		
 p185-t136	31	4	0		
 p185-t136	31	5	0		
 p185-t136	31	6	0		
+p185-t136	32	2	1048257187		
+p185-t136	32	3	965947306		
+p185-t136	32	4	35694737		
+p185-t136	32	5	3793280		
+p185-t136	32	6	2053692510		
 p185-t136	33	2	1072069934		
 p185-t136	33	3	880686317		
 p185-t136	33	4	66023015		

@@ -1,3 +1,27 @@
+{"controle": "contradiction", "tableaux": ["plf-2019-pap-culture#p011-t243", "plf-2019-pap-culture#p031-t255", "plr-2018-rap-culture#p036-t255", "plr-2019-rap-culture#p037-t262"]}
+{"controle": "contradiction", "tableaux": ["plf-2019-pap-culture#p011-t243", "plf-2019-pap-culture#p031-t481", "plr-2018-rap-culture#p037-t256", "plr-2019-rap-culture#p037-t517"]}
+{"controle": "contradiction", "tableaux": ["plf-2019-pap-culture#p031-t255", "plr-2018-rap-culture#p036-t255", "plr-2019-rap-culture#p037-t262"]}
+{"controle": "contradiction", "tableaux": ["plf-2019-pap-culture#p031-t481", "plr-2018-rap-culture#p037-t256", "plr-2019-rap-culture#p037-t517"]}
+{"controle": "contradiction", "tableaux": ["plf-2020-pap-culture#p012-t249", "plf-2020-pap-culture#p033-t263", "plr-2019-rap-culture#p036-t262", "plr-2020-rap-culture#p030-t262"]}
+{"controle": "contradiction", "tableaux": ["plf-2020-pap-culture#p012-t249", "plf-2020-pap-culture#p033-t471", "plr-2019-rap-culture#p036-t558", "plr-2020-rap-culture#p030-t518"]}
+{"controle": "contradiction", "tableaux": ["plf-2020-pap-culture#p012-t249", "plf-2020-pap-culture#p195-t263", "plr-2019-rap-culture#p276-t262", "plr-2019-rap-culture#p283-t264", "plr-2020-rap-culture#p283-t347"]}
+{"controle": "contradiction", "tableaux": ["plf-2020-pap-culture#p012-t249", "plf-2020-pap-culture#p195-t495", "plr-2019-rap-culture#p277-t164", "plr-2019-rap-culture#p283-t264", "plr-2020-rap-culture#p283-t598"]}
+{"controle": "contradiction", "tableaux": ["plf-2020-pap-culture#p033-t263", "plr-2019-rap-culture#p036-t262", "plr-2020-rap-culture#p030-t262"]}
+{"controle": "contradiction", "tableaux": ["plf-2020-pap-culture#p033-t471", "plr-2019-rap-culture#p036-t558", "plr-2020-rap-culture#p030-t518"]}
+{"controle": "contradiction", "tableaux": ["plf-2020-pap-culture#p195-t263", "plr-2019-rap-culture#p276-t262", "plr-2020-rap-culture#p283-t347"]}
+{"controle": "contradiction", "tableaux": ["plf-2020-pap-culture#p195-t495", "plr-2019-rap-culture#p277-t164", "plr-2020-rap-culture#p283-t598"]}
+{"controle": "contradiction", "tableaux": ["plr-2018-rap-culture#p015-t243", "plr-2018-rap-culture#p036-t255", "plr-2018-rap-culture#p045-t224", "plr-2019-rap-culture#p016-t249", "plr-2019-rap-culture#p037-t262"]}
+{"controle": "contradiction", "tableaux": ["plr-2018-rap-culture#p015-t243", "plr-2018-rap-culture#p037-t256", "plr-2018-rap-culture#p045-t224", "plr-2019-rap-culture#p016-t249", "plr-2019-rap-culture#p037-t517"]}
+{"controle": "contradiction", "tableaux": ["plr-2018-rap-culture#p036-t255", "plr-2019-rap-culture#p037-t262"]}
+{"controle": "contradiction", "tableaux": ["plr-2018-rap-culture#p037-t256", "plr-2019-rap-culture#p037-t517"]}
+{"controle": "contradiction", "tableaux": ["plr-2019-rap-culture#p016-t249", "plr-2019-rap-culture#p036-t262", "plr-2019-rap-culture#p045-t264", "plr-2020-rap-culture#p013-t249", "plr-2020-rap-culture#p030-t262"]}
+{"controle": "contradiction", "tableaux": ["plr-2019-rap-culture#p016-t249", "plr-2019-rap-culture#p036-t558", "plr-2019-rap-culture#p045-t264", "plr-2020-rap-culture#p013-t249", "plr-2020-rap-culture#p030-t518"]}
+{"controle": "contradiction", "tableaux": ["plr-2019-rap-culture#p016-t249", "plr-2019-rap-culture#p276-t262", "plr-2019-rap-culture#p283-t264", "plr-2020-rap-culture#p013-t249", "plr-2020-rap-culture#p283-t347"]}
+{"controle": "contradiction", "tableaux": ["plr-2019-rap-culture#p016-t249", "plr-2019-rap-culture#p276-t262", "plr-2020-rap-culture#p013-t249", "plr-2020-rap-culture#p283-t347"]}
+{"controle": "contradiction", "tableaux": ["plr-2019-rap-culture#p016-t249", "plr-2019-rap-culture#p277-t164", "plr-2019-rap-culture#p283-t264", "plr-2020-rap-culture#p013-t249", "plr-2020-rap-culture#p283-t598"]}
+{"controle": "contradiction", "tableaux": ["plr-2019-rap-culture#p016-t249", "plr-2019-rap-culture#p277-t164", "plr-2020-rap-culture#p013-t249", "plr-2020-rap-culture#p283-t598"]}
+{"controle": "contradiction", "tableaux": ["plr-2019-rap-culture#p276-t262", "plr-2020-rap-culture#p283-t347"]}
+{"controle": "contradiction", "tableaux": ["plr-2019-rap-culture#p277-t164", "plr-2020-rap-culture#p283-t598"]}
 {"controle": "en-tete-repete", "tableau": "p007-t327"}
 {"controle": "en-tete-repete", "tableau": "p081-t323"}
 {"controle": "en-tete-repete", "tableau": "p081-t616"}

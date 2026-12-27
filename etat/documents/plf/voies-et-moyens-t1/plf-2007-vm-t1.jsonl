@@ -1,3 +1,5 @@
+{"controle": "cellules-indiscernables", "tableau": "p009-t114"}
+{"controle": "cellules-indiscernables", "tableau": "p042-t122"}
 {"controle": "chevron-seul", "tableau": "p010-t114"}
 {"controle": "en-tete-repete", "tableau": "p016-t122"}
 {"controle": "en-tete-repete", "tableau": "p036-t122"}
@@ -11,6 +13,10 @@
 {"controle": "en-tete-repete", "tableau": "p090-t122"}
 {"controle": "en-tete-repete", "tableau": "p098-t121"}
 {"controle": "en-tete-repete", "tableau": "p117-t084"}
+{"controle": "hors-vocabulaire", "tableau": "p009-t114", "tag": "composante:prelevements-sur-les-recettes-de-l-etat-au-profit-des-communautes-europeennes"}
+{"controle": "hors-vocabulaire", "tableau": "p009-t114", "tag": "composante:remboursements-de-tva"}
+{"controle": "hors-vocabulaire", "tableau": "p009-t114", "tag": "composante:restitutions-d-impot-sur-les-societes"}
+{"controle": "hors-vocabulaire", "tableau": "p009-t114", "tag": "composante:taxe-interieure-sur-les-produits-petroliers"}
 {"controle": "montant-en-double", "tableau": "p016-t122"}
 {"controle": "montant-en-double", "tableau": "p026-t122"}
 {"controle": "montant-en-double", "tableau": "p040-t122"}

@@ -8,13 +8,23 @@ p009-t114	1	*			ligne-recette:1101
 p009-t114	2	*			budget:budget-general categorie-recette:autres-impots-directs-par-voie-de-roles grandeur:recette-brute
 p009-t114	3	*			budget:budget-general grandeur:recette-brute impot:impot-sur-les-societes-et-csb
 p009-t114	4	*			budget:budget-general grandeur:recette-nette impot:impot-sur-les-societes
+p009-t114	5	*			budget:budget-general categorie-recette:autres-impots-directs-et-taxes-assimilees grandeur:recette-brute
+p009-t114	6	*			budget:budget-general composante:taxe-interieure-sur-les-produits-petroliers grandeur:recette-brute
 p009-t114	7	*			ligne-recette:1601
 p009-t114	8	*			budget:budget-general grandeur:recette-nette impot:taxe-sur-la-valeur-ajoutee
+p009-t114	9	*			budget:budget-general categorie-recette:enregistrement-timbre-et-taxes-indirectes grandeur:recette-brute
+p009-t114	10	*			budget:budget-general grandeur:remboursements-et-degrevements
+p009-t114	11	*			budget:budget-general composante:restitutions-d-impot-sur-les-societes grandeur:remboursements-et-degrevements
+p009-t114	12	*			budget:budget-general composante:remboursements-de-tva grandeur:remboursements-et-degrevements
+p009-t114	13	*			budget:budget-general grandeur:remboursements-et-degrevements
 p009-t114	14	*			budget:budget-general categorie-recette:recettes-fiscales grandeur:recette-nette
 p009-t114	15	*			budget:budget-general categorie-recette:recettes-non-fiscales grandeur:recette
+p009-t114	16	*			budget:budget-general composante:recettes-d-ordre grandeur:recette
 p009-t114	17	*			budget:budget-general categorie-recette:recettes-non-fiscales grandeur:recette-nette
 p009-t114	18	*			budget:budget-general categorie-recette:prelevements-sur-recettes grandeur:recette
 p009-t114	19	*			budget:budget-general categorie-recette:prelevements-sur-recettes-collectivites grandeur:recette
+p009-t114	20	*			budget:budget-general composante:prelevements-sur-les-recettes-de-l-etat-au-profit-des-communautes-europeennes grandeur:recette
+p009-t114	21	*			budget:budget-general grandeur:recette-nette
 p009-t114	0	1	340289000000	1000000	
 p009-t114	0	2	337839000000	1000000	
 p009-t114	0	6	326119000000	1000000	
@@ -30,20 +40,41 @@ p009-t114	3	6	49439000000	1000000
 p009-t114	4	1	42594000000	1000000	
 p009-t114	4	2	39275000000	1000000	
 p009-t114	4	6	41471000000	1000000	
-p009-t114	5	2	18955000000	1000000	budget:budget-general categorie-recette:autres-impots-directs-et-taxes-assimilees grandeur:recette-brute
+p009-t114	5	1	16829000000	1000000	
+p009-t114	5	2	18955000000	1000000	
+p009-t114	5	6	8991000000	1000000	
+p009-t114	6	1	20189000000	1000000	
+p009-t114	6	2	19600000000	1000000	
+p009-t114	6	6	19374000000	1000000	
 p009-t114	7	1	163927000000	1000000	
 p009-t114	7	2	161800000000	1000000	
 p009-t114	7	6	162720000000	1000000	
 p009-t114	8	1	127227000000	1000000	
 p009-t114	8	2	126400000000	1000000	
 p009-t114	8	6	125785000000	1000000	
-p009-t114	9	2	25454000000	1000000	budget:budget-general categorie-recette:enregistrement-timbre-et-taxes-indirectes grandeur:recette-brute
+p009-t114	9	1	24850000000	1000000	
+p009-t114	9	2	25454000000	1000000	
+p009-t114	9	6	20873000000	1000000	
+p009-t114	10	1	68515000000	1000000	
+p009-t114	10	2	68091000000	1000000	
+p009-t114	10	6	68378000000	1000000	
+p009-t114	11	1	7655000000	1000000	
+p009-t114	11	2	8305000000	1000000	
+p009-t114	11	6	7038000000	1000000	
+p009-t114	12	1	36700000000	1000000	
+p009-t114	12	2	35400000000	1000000	
+p009-t114	12	6	36935000000	1000000	
+p009-t114	13	1	24160000000	1000000	
+p009-t114	13	2	24386000000	1000000	
+p009-t114	13	6	24405000000	1000000	
 p009-t114	14	1	271774000000	1000000	
 p009-t114	14	2	269748000000	1000000	
 p009-t114	14	6	257741000000	1000000	
 p009-t114	15	1	35750000000	1000000	
 p009-t114	15	2	37143000000	1000000	
 p009-t114	15	6	24839000000	1000000	
+p009-t114	16	1	2805000000	1000000	
+p009-t114	16	2	2705000000	1000000	
 p009-t114	17	1	33242000000	1000000	
 p009-t114	17	2	34438000000	1000000	
 p009-t114	17	6	24839000000	1000000	
@@ -53,7 +84,14 @@ p009-t114	18	6	65252000000	1000000
 p009-t114	19	1	45728000000	1000000	
 p009-t114	19	2	45790000000	1000000	
 p009-t114	19	6	47257000000	1000000	
+p009-t114	20	1	16570000000	1000000	
+p009-t114	20	2	17340000000	1000000	
+p009-t114	20	6	17995000000	1000000	
+p009-t114	21	1	242718000000	1000000	
+p009-t114	21	2	241056000000	1000000	
+p009-t114	21	6	217328000000	1000000	
 p009-t114	22	6	4024000000	1000000	budget:budget-general categorie-recette:fonds-de-concours grandeur:recette
+p009-t114	23	6	221352000000	1000000	budget:budget-general grandeur:recette-nette
 p028-t122	*	*			unite:euro
 p028-t122	*	2			etape:lfi exercice:2005
 p028-t122	*	3			edition:2006 exercice:2005 publication:plf statut:prevision

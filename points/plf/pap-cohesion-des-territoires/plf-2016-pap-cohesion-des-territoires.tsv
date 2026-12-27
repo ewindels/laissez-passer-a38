@@ -22,13 +22,21 @@ p012-t243	14	*			action:p135-07 programme:p135
 p012-t243	16	*			programme:p337
 p012-t243	17	*			action:p337-01 programme:p337
 p012-t243	18	*			action:p337-02 programme:p337
+p012-t243	0	1	1365960333		
 p012-t243	0	2	1440378647		
+p012-t243	0	4	1365960333		
 p012-t243	0	5	1440378647		
+p012-t243	1	1	59984838		
 p012-t243	1	2	60520000		
+p012-t243	1	4	59984838		
 p012-t243	1	5	60520000		
+p012-t243	2	1	1289916653		
 p012-t243	2	2	1369700000		
+p012-t243	2	4	1289916653		
 p012-t243	2	5	1369700000		
+p012-t243	3	1	16058842		
 p012-t243	3	2	10158647		
+p012-t243	3	4	16058842		
 p012-t243	3	5	10158647		
 p012-t243	4	1	10984317723		
 p012-t243	4	2	15401985265		
@@ -123,6 +131,38 @@ p029-t416	2	3	10158647
 p029-t416	3	1	188647		
 p029-t416	3	2	1440190000		
 p029-t416	3	3	1440378647		
+p030-t255	*	*			budget:budget-general etape:lfi exercice:2015 grandeur:ae mission:egalite-des-territoires-et-logement programme:p177 unite:euro
+p030-t255	*	1			titre:t3
+p030-t255	*	2			titre:t6
+p030-t255	0	*			action:p177-11
+p030-t255	1	*			action:p177-12
+p030-t255	2	*			action:p177-14
+p030-t255	0	2	59984838		
+p030-t255	0	3	59984838		
+p030-t255	1	2	1289916653		
+p030-t255	1	3	1289916653		
+p030-t255	2	1	200000		
+p030-t255	2	2	15858842		
+p030-t255	2	3	16058842		
+p030-t255	3	1	200000		
+p030-t255	3	2	1365760333		
+p030-t255	3	3	1365960333		
+p030-t416	*	*			budget:budget-general etape:lfi exercice:2015 grandeur:cp mission:egalite-des-territoires-et-logement programme:p177 unite:euro
+p030-t416	*	1			titre:t3
+p030-t416	*	2			titre:t6
+p030-t416	0	*			action:p177-11
+p030-t416	1	*			action:p177-12
+p030-t416	2	*			action:p177-14
+p030-t416	0	2	59984838		
+p030-t416	0	3	59984838		
+p030-t416	1	2	1289916653		
+p030-t416	1	3	1289916653		
+p030-t416	2	1	200000		
+p030-t416	2	2	15858842		
+p030-t416	2	3	16058842		
+p030-t416	3	1	200000		
+p030-t416	3	2	1365760333		
+p030-t416	3	3	1365960333		
 p034-t224	*	*			budget:budget-general etape:plf exercice:2016 mission:egalite-des-territoires-et-logement programme:p177 unite:euro
 p034-t224	*	2			grandeur:ae titre:hors-t2
 p034-t224	*	3			grandeur:ae

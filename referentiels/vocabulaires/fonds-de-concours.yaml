@@ -1,0 +1,6 @@
+cle: fonds-de-concours
+sens: si un crédit compte aussi les fonds de concours et attributions de produits attendus
+absent: crédits hors fonds de concours, ou source qui ne le dit pas
+valeurs:
+  inclus:
+    nom: Y compris fonds de concours et attributions de produits

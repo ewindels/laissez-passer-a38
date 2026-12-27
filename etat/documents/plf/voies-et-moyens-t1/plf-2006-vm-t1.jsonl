@@ -1,6 +1,9 @@
+{"controle": "cellules-indiscernables", "tableau": "p009-t114"}
 {"controle": "chevron-seul", "tableau": "p010-t124"}
 {"controle": "chevron-seul", "tableau": "p011-t080"}
 {"controle": "chevron-seul", "tableau": "p012-t090"}
+{"controle": "contradiction", "tableaux": ["plf-2006-vm-t1#p009-t114", "plf-2006-vm-t1#p036-t122"]}
+{"controle": "contradiction", "tableaux": ["plf-2006-vm-t1#p009-t114", "plf-2006-vm-t1#p048-t104"]}
 {"controle": "en-tete-repete", "tableau": "p018-t122"}
 {"controle": "en-tete-repete", "tableau": "p026-t122"}
 {"controle": "en-tete-repete", "tableau": "p036-t122"}
@@ -18,6 +21,11 @@
 {"controle": "en-tete-repete", "tableau": "p094-t129"}
 {"controle": "en-tete-repete", "tableau": "p100-t107"}
 {"controle": "en-tete-repete", "tableau": "p104-t115"}
+{"controle": "hors-vocabulaire", "tableau": "p009-t114", "tag": "composante:prelevements-sur-les-recettes-de-l-etat-au-profit-des-communautes-europeennes"}
+{"controle": "hors-vocabulaire", "tableau": "p009-t114", "tag": "composante:recettes-d-ordre"}
+{"controle": "hors-vocabulaire", "tableau": "p009-t114", "tag": "composante:remboursements-de-tva"}
+{"controle": "hors-vocabulaire", "tableau": "p009-t114", "tag": "composante:restitutions-d-impot-sur-les-societes"}
+{"controle": "hors-vocabulaire", "tableau": "p009-t114", "tag": "composante:taxe-interieure-sur-les-produits-petroliers"}
 {"controle": "montant-en-double", "tableau": "p018-t122"}
 {"controle": "montant-en-double", "tableau": "p026-t122"}
 {"controle": "montant-en-double", "tableau": "p040-t122"}

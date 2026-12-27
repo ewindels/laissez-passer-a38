@@ -9,10 +9,12 @@ p017-t198	1	*			ligne-recette:1101
 p017-t198	2	*			budget:budget-general categorie-recette:autres-impots-directs-par-voie-de-roles grandeur:recette-brute
 p017-t198	3	*			ligne-recette:1301
 p017-t198	4	*			budget:budget-general grandeur:recette-brute impot:contribution-sociale-sur-les-benefices
+p017-t198	5	*			budget:budget-general grandeur:recette-brute
 p017-t198	6	*			budget:budget-general categorie-recette:autres-impots-directs-et-taxes-assimilees grandeur:recette-brute
 p017-t198	7	*			ligne-recette:1501
 p017-t198	8	*			ligne-recette:1601
 p017-t198	9	*			budget:budget-general categorie-recette:enregistrement-timbre-et-taxes-indirectes grandeur:recette-brute
+p017-t198	10	*			budget:budget-general grandeur:remboursements-et-degrevements
 p017-t198	11	*			budget:budget-general grandeur:remboursements-et-degrevements impot:impot-sur-le-revenu
 p017-t198	12	*			budget:budget-general grandeur:remboursements-et-degrevements impot:impot-sur-les-societes
 p017-t198	13	*			budget:budget-general grandeur:remboursements-et-degrevements impot:taxe-sur-la-valeur-ajoutee
@@ -23,11 +25,14 @@ p017-t198	17	*			budget:budget-general grandeur:recette-nette impot:impot-sur-le
 p017-t198	18	*			budget:budget-general grandeur:recette-nette impot:impot-sur-les-societes
 p017-t198	19	*			budget:budget-general grandeur:recette-nette impot:accise-sur-les-produits-energetiques
 p017-t198	20	*			budget:budget-general grandeur:recette-nette impot:taxe-sur-la-valeur-ajoutee
+p017-t198	21	*			budget:budget-general categorie-recette:autres-recettes-fiscales grandeur:recette-nette
 p017-t198	22	*			budget:budget-general categorie-recette:recettes-non-fiscales grandeur:recette
 p017-t198	23	*			budget:budget-general categorie-recette:prelevements-sur-recettes grandeur:recette
 p017-t198	24	*			budget:budget-general categorie-recette:prelevements-sur-recettes-collectivites grandeur:recette
 p017-t198	25	*			budget:budget-general categorie-recette:prelevement-sur-recettes-union-europeenne grandeur:recette
+p017-t198	26	*			budget:budget-general grandeur:recette-nette
 p017-t198	27	*			budget:budget-general categorie-recette:fonds-de-concours grandeur:recette
+p017-t198	28	*			budget:budget-general grandeur:recette-nette
 p017-t198	0	1	358997000000	1000000	
 p017-t198	0	2	394780000000	1000000	
 p017-t198	0	3	375577000000	1000000	
@@ -48,6 +53,10 @@ p017-t198	4	1	188000000	1000000
 p017-t198	4	2	1132000000	1000000	
 p017-t198	4	3	1248000000	1000000	
 p017-t198	4	8	1255000000	1000000	
+p017-t198	5	1	0	1000000	
+p017-t198	5	2	0	1000000	
+p017-t198	5	3	0	1000000	
+p017-t198	5	8	2480000000	1000000	
 p017-t198	6	1	15075000000	1000000	
 p017-t198	6	2	12884000000	1000000	
 p017-t198	6	3	14104000000	1000000	
@@ -64,6 +73,10 @@ p017-t198	9	1	17110000000	1000000
 p017-t198	9	2	20703000000	1000000	
 p017-t198	9	3	18890000000	1000000	
 p017-t198	9	8	20334000000	1000000	
+p017-t198	10	1	90559000000	1000000	
+p017-t198	10	2	96163000000	1000000	
+p017-t198	10	3	87726000000	1000000	
+p017-t198	10	8	101940000000	1000000	
 p017-t198	11	1	6030000000	1000000	
 p017-t198	11	2	5396000000	1000000	
 p017-t198	11	3	5620000000	1000000	
@@ -104,6 +117,10 @@ p017-t198	20	1	133403000000	1000000
 p017-t198	20	2	141245000000	1000000	
 p017-t198	20	3	135624000000	1000000	
 p017-t198	20	8	139318000000	1000000	
+p017-t198	21	1	21224000000	1000000	
+p017-t198	21	2	18259000000	1000000	
+p017-t198	21	3	19554000000	1000000	
+p017-t198	21	8	20401000000	1000000	
 p017-t198	22	1	14110000000	1000000	
 p017-t198	22	2	14209000000	1000000	
 p017-t198	22	3	13883000000	1000000	
@@ -120,8 +137,14 @@ p017-t198	25	1	19052000000	1000000
 p017-t198	25	2	20435000000	1000000	
 p017-t198	25	3	22213000000	1000000	
 p017-t198	25	8	20144000000	1000000	
+p017-t198	26	1	207912000000	1000000	
+p017-t198	26	2	236698000000	1000000	
+p017-t198	26	3	223631000000	1000000	
+p017-t198	26	8	224000000000	1000000	
 p017-t198	27	2	3320000000	1000000	
 p017-t198	27	8	3906000000	1000000	
+p017-t198	28	2	240018000000	1000000	
+p017-t198	28	8	227906000000	1000000	
 p021-t198	*	*			unite:euro
 p021-t198	*	1			etape:execution exercice:2012
 p021-t198	*	2			etape:lfi exercice:2013
@@ -171,10 +194,18 @@ p042-t212	*	*			ligne-recette:1303 unite:euro
 p042-t212	0	3	0	1000	edition:2014 exercice:2013 publication:plf statut:prevision
 p042-t212	0	8	2480000000	1000	etape:plf exercice:2014
 p043-t212	*	*			ligne-recette:1501 unite:euro
-p043-t212	1	1	13498183000	1000	etape:execution exercice:2012
-p043-t212	1	2	13680388000	1000	etape:lfi exercice:2013
-p043-t212	1	3	13680388000	1000	edition:2014 exercice:2013 publication:plf statut:prevision
-p043-t212	1	8	13434986000	1000	etape:plf exercice:2014
+p043-t212	*	1			etape:execution exercice:2012
+p043-t212	*	2			etape:lfi exercice:2013
+p043-t212	*	3			edition:2014 exercice:2013 publication:plf statut:prevision
+p043-t212	*	8			etape:plf exercice:2014
+p043-t212	0	1	13498183000	1000	
+p043-t212	0	2	13680388000	1000	
+p043-t212	0	3	13680388000	1000	
+p043-t212	0	8	13434986000	1000	
+p043-t212	1	1	13498183000	1000	
+p043-t212	1	2	13680388000	1000	
+p043-t212	1	3	13680388000	1000	
+p043-t212	1	8	13434986000	1000	
 p046-t198	*	*			unite:euro
 p046-t198	*	1			etape:execution exercice:2012
 p046-t198	*	2			etape:lfi exercice:2013

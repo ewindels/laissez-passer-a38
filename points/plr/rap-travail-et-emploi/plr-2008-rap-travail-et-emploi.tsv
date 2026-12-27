@@ -1,322 +1,639 @@
 tableau	rangee	colonne	valeur	facteur	tags
-p007-t391	*	*			budget:budget-general etape:execution exercice:2008 mission:travail-et-emploi unite:euro
-p007-t391	20	3	12862430069		grandeur:ae
-p007-t391	20	4	12841315882		grandeur:cp
-p008-t226	*	*			budget:budget-general etape:execution exercice:2008 mission:travail-et-emploi unite:euro
-p008-t226	*	3			grandeur:ae
-p008-t226	*	5			grandeur:cp
-p008-t226	1	*			programme:p102
-p008-t226	3	*			action:p102-01 programme:p102
-p008-t226	5	*			action:p102-02 programme:p102
-p008-t226	7	*			programme:p103
-p008-t226	9	*			action:p103-01 programme:p103
-p008-t226	11	*			action:p103-02 programme:p103
-p008-t226	13	*			action:p103-03 programme:p103
-p008-t226	15	*			programme:p111
-p008-t226	17	*			action:p111-01 programme:p111
-p008-t226	19	*			action:p111-02 programme:p111
-p008-t226	21	*			action:p111-03 programme:p111
-p008-t226	24	*			programme:p155
-p008-t226	27	*			action:p155-02 programme:p155
-p008-t226	29	*			action:p155-03 programme:p155
-p008-t226	31	*			action:p155-04 programme:p155
-p008-t226	33	*			action:p155-05 programme:p155
-p008-t226	35	*			action:p155-06 programme:p155
-p008-t226	37	*			action:p155-07 programme:p155
+p007-t391	*	*			budget:budget-general exercice:2008 mission:travail-et-emploi unite:euro
+p007-t391	*	3			grandeur:ae
+p007-t391	*	4			grandeur:cp
+p007-t391	20	*			etape:execution
+p007-t391	20	3	12862430069		
+p007-t391	20	4	12841315882		
+p007-t391	21	3	13009633847		
+p007-t391	21	4	12952167875		
+p008-t226	*	*			budget:budget-general mission:travail-et-emploi unite:euro
+p008-t226	*	2			exercice:2007 grandeur:ae
+p008-t226	*	3			exercice:2008 grandeur:ae
+p008-t226	*	4			exercice:2007 grandeur:cp
+p008-t226	*	5			exercice:2008 grandeur:cp
+p008-t226	0	*			etape:lfi fonds-de-concours:inclus programme:p102
+p008-t226	1	*			etape:execution programme:p102
+p008-t226	2	*			action:p102-01 etape:lfi fonds-de-concours:inclus programme:p102
+p008-t226	3	*			action:p102-01 etape:execution programme:p102
+p008-t226	4	*			action:p102-02 etape:lfi fonds-de-concours:inclus programme:p102
+p008-t226	5	*			action:p102-02 etape:execution programme:p102
+p008-t226	6	*			etape:lfi fonds-de-concours:inclus programme:p103
+p008-t226	7	*			etape:execution programme:p103
+p008-t226	8	*			action:p103-01 etape:lfi fonds-de-concours:inclus programme:p103
+p008-t226	9	*			action:p103-01 etape:execution programme:p103
+p008-t226	10	*			action:p103-02 etape:lfi fonds-de-concours:inclus programme:p103
+p008-t226	11	*			action:p103-02 etape:execution programme:p103
+p008-t226	12	*			action:p103-03 etape:lfi fonds-de-concours:inclus programme:p103
+p008-t226	13	*			action:p103-03 etape:execution programme:p103
+p008-t226	14	*			etape:lfi fonds-de-concours:inclus programme:p111
+p008-t226	15	*			etape:execution programme:p111
+p008-t226	16	*			action:p111-01 etape:lfi fonds-de-concours:inclus programme:p111
+p008-t226	17	*			action:p111-01 etape:execution programme:p111
+p008-t226	18	*			action:p111-02 etape:lfi fonds-de-concours:inclus programme:p111
+p008-t226	19	*			action:p111-02 etape:execution programme:p111
+p008-t226	20	*			action:p111-03 etape:lfi fonds-de-concours:inclus programme:p111
+p008-t226	21	*			action:p111-03 etape:execution programme:p111
+p008-t226	23	*			etape:lfi fonds-de-concours:inclus programme:p155
+p008-t226	24	*			etape:execution programme:p155
+p008-t226	25	*			action:p155-01 etape:lfi fonds-de-concours:inclus programme:p155
+p008-t226	26	*			action:p155-02 etape:lfi fonds-de-concours:inclus programme:p155
+p008-t226	27	*			action:p155-02 etape:execution programme:p155
+p008-t226	28	*			action:p155-03 etape:lfi fonds-de-concours:inclus programme:p155
+p008-t226	29	*			action:p155-03 etape:execution programme:p155
+p008-t226	30	*			action:p155-04 etape:lfi fonds-de-concours:inclus programme:p155
+p008-t226	31	*			action:p155-04 etape:execution programme:p155
+p008-t226	32	*			action:p155-05 etape:lfi fonds-de-concours:inclus programme:p155
+p008-t226	33	*			action:p155-05 etape:execution programme:p155
+p008-t226	34	*			action:p155-06 etape:lfi fonds-de-concours:inclus programme:p155
+p008-t226	35	*			action:p155-06 etape:execution programme:p155
+p008-t226	36	*			action:p155-07 etape:lfi fonds-de-concours:inclus programme:p155
+p008-t226	37	*			action:p155-07 etape:execution programme:p155
+p008-t226	38	*			etape:execution programme:p133
+p008-t226	39	*			action:p133-01 etape:execution programme:p133
+p008-t226	40	*			action:p133-02 etape:execution programme:p133
+p008-t226	0	2	6174383028		
+p008-t226	0	3	6335109300		
+p008-t226	0	4	6380353028		
+p008-t226	0	5	6345349300		
+p008-t226	1	2	6931799345		
 p008-t226	1	3	6631163935		
+p008-t226	1	4	6894414799		
 p008-t226	1	5	6646238229		
+p008-t226	2	2	2729434000		
+p008-t226	2	3	3459077053		
+p008-t226	2	4	2707934000		
+p008-t226	2	5	3459077053		
+p008-t226	3	2	3287221954		
 p008-t226	3	3	3517038207		
+p008-t226	3	4	3242323826		
 p008-t226	3	5	3472413415		
+p008-t226	4	2	3444949028		
+p008-t226	4	3	2876032247		
+p008-t226	4	4	3672419028		
+p008-t226	4	5	2886272247		
+p008-t226	5	2	3644577391		
 p008-t226	5	3	3114125728		
+p008-t226	5	4	3652090973		
 p008-t226	5	5	3173824814		
+p008-t226	6	2	5043942392		
+p008-t226	6	3	5302734187		
+p008-t226	6	4	5031942392		
+p008-t226	6	5	5323734187		
+p008-t226	7	2	4142561864		
 p008-t226	7	3	5337269957		
+p008-t226	7	4	4120927490		
 p008-t226	7	5	5348479662		
+p008-t226	8	2	601323211		
+p008-t226	8	3	549051018		
+p008-t226	8	4	601323211		
+p008-t226	8	5	557801018		
+p008-t226	9	2	727493552		
 p008-t226	9	3	542144466		
+p008-t226	9	4	711238384		
 p008-t226	9	5	545241511		
+p008-t226	10	2	3418729708		
+p008-t226	10	3	3413682354		
+p008-t226	10	4	3406729708		
+p008-t226	10	5	3425682354		
+p008-t226	11	2	3415068312		
 p008-t226	11	3	3396446044		
+p008-t226	11	4	3409689106		
 p008-t226	11	5	3403795910		
+p008-t226	12	2	1023889473		
+p008-t226	12	3	1340000815		
+p008-t226	12	4	1023889473		
+p008-t226	12	5	1340250815		
 p008-t226	13	3	1398679447		
 p008-t226	13	5	1399442241		
+p008-t226	14	2	62456663		
+p008-t226	14	3	167256666		
+p008-t226	14	4	82876663		
+p008-t226	14	5	126976666		
+p008-t226	15	2	51531744		
 p008-t226	15	3	158468186		
+p008-t226	15	4	71989091		
 p008-t226	15	5	117293865		
+p008-t226	16	2	33288221		
+p008-t226	16	3	30127604		
+p008-t226	16	4	30468221		
+p008-t226	16	5	28297604		
+p008-t226	17	2	28084306		
 p008-t226	17	3	28388330		
+p008-t226	17	4	28986061		
 p008-t226	17	5	28479218		
+p008-t226	18	2	24740221		
+p008-t226	18	3	53970390		
+p008-t226	18	4	22370221		
+p008-t226	18	5	68820390		
+p008-t226	19	2	20330004		
 p008-t226	19	3	47651332		
+p008-t226	19	4	14540429		
 p008-t226	19	5	59495888		
+p008-t226	20	2	4428221		
+p008-t226	20	3	83158672		
+p008-t226	20	4	30038221		
+p008-t226	20	5	29858672		
+p008-t226	21	2	3117434		
 p008-t226	21	3	82428524		
+p008-t226	21	4	28462601		
 p008-t226	21	5	29318759		
+p008-t226	23	2	821453505		
+p008-t226	23	3	769848215		
+p008-t226	23	4	793391505		
+p008-t226	23	5	742086215		
+p008-t226	24	2	710089905		
 p008-t226	24	3	735527991		
+p008-t226	24	4	706243257		
 p008-t226	24	5	729304126		
+p008-t226	25	2	25309982		
+p008-t226	25	4	25309982		
+p008-t226	26	2	110744521		
+p008-t226	26	3	108129847		
+p008-t226	26	4	110744521		
+p008-t226	26	5	108129847		
+p008-t226	27	2	100060153		
 p008-t226	27	3	99904073		
+p008-t226	27	4	100060153		
 p008-t226	27	5	99904073		
+p008-t226	28	2	68240838		
+p008-t226	28	3	81667775		
+p008-t226	28	4	68240838		
+p008-t226	28	5	81667775		
+p008-t226	29	2	77617287		
 p008-t226	29	3	73880549		
+p008-t226	29	4	77617287		
 p008-t226	29	5	73880549		
+p008-t226	30	2	181524391		
+p008-t226	30	3	191798942		
+p008-t226	30	4	181524391		
+p008-t226	30	5	191798942		
+p008-t226	31	2	178083423		
 p008-t226	31	3	196969631		
+p008-t226	31	4	178083423		
 p008-t226	31	5	196969631		
+p008-t226	32	2	345843971		
+p008-t226	32	3	340980705		
+p008-t226	32	4	318081971		
+p008-t226	32	5	313018705		
+p008-t226	33	2	311479235		
 p008-t226	33	3	318101635		
+p008-t226	33	4	310035726		
 p008-t226	33	5	313479838		
+p008-t226	34	2	36789802		
+p008-t226	34	3	37070946		
+p008-t226	34	4	36489802		
+p008-t226	34	5	37270946		
+p008-t226	35	2	36317450		
 p008-t226	35	3	37678513		
+p008-t226	35	4	35853154		
 p008-t226	35	5	37898356		
+p008-t226	36	2	53000000		
+p008-t226	36	3	10200000		
+p008-t226	36	4	53000000		
+p008-t226	36	5	10200000		
+p008-t226	37	2	6532357		
 p008-t226	37	3	8993590		
+p008-t226	37	4	4593514		
 p008-t226	37	5	7171679		
+p008-t226	38	2	1239243960		
+p008-t226	38	4	1236519550		
+p008-t226	39	2	941009500		
+p008-t226	39	4	941009500		
+p008-t226	40	2	298234460		
+p008-t226	40	4	295510050		
 p016-t254	*	*			budget:budget-general exercice:2008 grandeur:ae mission:travail-et-emploi programme:p102 unite:euro
 p016-t254	*	3			titre:t3
 p016-t254	*	4			titre:t6
-p016-t254	0	*			action:p102-01 etape:lfi
+p016-t254	*	6			etape:lfi fonds-de-concours:inclus
+p016-t254	0	*			action:p102-01
 p016-t254	1	*			action:p102-01 etape:execution
-p016-t254	2	*			action:p102-01 etape:lfi sous-action:p102-01-01
+p016-t254	2	*			action:p102-01 sous-action:p102-01-01
 p016-t254	3	*			action:p102-01 etape:execution sous-action:p102-01-01
-p016-t254	4	*			action:p102-01 etape:lfi sous-action:p102-01-02
+p016-t254	4	*			action:p102-01 sous-action:p102-01-02
 p016-t254	5	*			action:p102-01 etape:execution sous-action:p102-01-02
-p016-t254	6	*			action:p102-02 etape:lfi
+p016-t254	6	*			action:p102-02
 p016-t254	7	*			action:p102-02 etape:execution
-p016-t254	8	*			action:p102-02 etape:lfi sous-action:p102-02-01
+p016-t254	8	*			action:p102-02 sous-action:p102-02-01
 p016-t254	9	*			action:p102-02 etape:execution sous-action:p102-02-01
-p016-t254	10	*			action:p102-02 etape:lfi sous-action:p102-02-02
+p016-t254	10	*			action:p102-02 sous-action:p102-02-02
 p016-t254	11	*			action:p102-02 etape:execution sous-action:p102-02-02
-p016-t254	12	*			etape:lfi
 p016-t254	16	*			etape:execution
-p016-t254	0	3	1507862750		
-p016-t254	0	4	1951214303		
-p016-t254	0	5	3459077053		
+p016-t254	0	3	1507862750		etape:lfi
+p016-t254	0	4	1951214303		etape:lfi
+p016-t254	0	5	3459077053		etape:lfi
+p016-t254	0	6	3459077053		
 p016-t254	1	3	1465070731		
 p016-t254	1	4	2051967476		
 p016-t254	1	5	3517038207		
-p016-t254	2	3	88672750		
-p016-t254	2	4	1939214303		
-p016-t254	2	5	2027887053		
+p016-t254	2	3	88672750		etape:lfi
+p016-t254	2	4	1939214303		etape:lfi
+p016-t254	2	5	2027887053		etape:lfi
+p016-t254	2	6	2027887053		
 p016-t254	3	3	362328		
 p016-t254	3	4	2065278715		
 p016-t254	3	5	2065641043		
-p016-t254	4	3	1419190000		
-p016-t254	4	4	12000000		
-p016-t254	4	5	1431190000		
+p016-t254	4	3	1419190000		etape:lfi
+p016-t254	4	4	12000000		etape:lfi
+p016-t254	4	5	1431190000		etape:lfi
+p016-t254	4	6	1431190000		
 p016-t254	5	3	1464708403		
 p016-t254	5	4	-13311239		
 p016-t254	5	5	1451397164		
-p016-t254	6	3	165923000		
-p016-t254	6	4	2710109247		
-p016-t254	6	5	2876032247		
+p016-t254	6	3	165923000		etape:lfi
+p016-t254	6	4	2710109247		etape:lfi
+p016-t254	6	5	2876032247		etape:lfi
+p016-t254	6	6	2876032247		
 p016-t254	7	3	161781362		
 p016-t254	7	4	2952344366		
 p016-t254	7	5	3114125728		
-p016-t254	8	3	40970000		
-p016-t254	8	4	1938268874		
-p016-t254	8	5	1979238874		
+p016-t254	8	3	40970000		etape:lfi
+p016-t254	8	4	1938268874		etape:lfi
+p016-t254	8	5	1979238874		etape:lfi
+p016-t254	8	6	1979238874		
 p016-t254	9	3	45154507		
 p016-t254	9	4	2204449918		
 p016-t254	9	5	2249604425		
-p016-t254	10	3	124953000		
-p016-t254	10	4	771840373		
-p016-t254	10	5	896793373		
+p016-t254	10	3	124953000		etape:lfi
+p016-t254	10	4	771840373		etape:lfi
+p016-t254	10	5	896793373		etape:lfi
+p016-t254	10	6	896793373		
 p016-t254	11	3	116626855		
 p016-t254	11	4	747894448		
 p016-t254	11	5	864521303		
-p016-t254	12	3	1673785750		
-p016-t254	12	4	4661323550		
-p016-t254	12	5	6335109300		
+p016-t254	12	3	1673785750		etape:lfi
+p016-t254	12	4	4661323550		etape:lfi
+p016-t254	12	5	6335109300		etape:lfi
+p016-t254	12	6	6335109300		
 p016-t254	16	3	1626852093		
 p016-t254	16	4	5004311842		
 p016-t254	16	5	6631163935		
 p017-t254	*	*			budget:budget-general exercice:2008 grandeur:cp mission:travail-et-emploi programme:p102 unite:euro
 p017-t254	*	3			titre:t3
 p017-t254	*	4			titre:t6
-p017-t254	0	*			action:p102-01 etape:lfi
+p017-t254	*	6			etape:lfi fonds-de-concours:inclus
+p017-t254	0	*			action:p102-01
 p017-t254	1	*			action:p102-01 etape:execution
-p017-t254	2	*			action:p102-01 etape:lfi sous-action:p102-01-01
+p017-t254	2	*			action:p102-01 sous-action:p102-01-01
 p017-t254	3	*			action:p102-01 etape:execution sous-action:p102-01-01
-p017-t254	4	*			action:p102-01 etape:lfi sous-action:p102-01-02
+p017-t254	4	*			action:p102-01 sous-action:p102-01-02
 p017-t254	5	*			action:p102-01 etape:execution sous-action:p102-01-02
-p017-t254	6	*			action:p102-02 etape:lfi
+p017-t254	6	*			action:p102-02
 p017-t254	7	*			action:p102-02 etape:execution
-p017-t254	8	*			action:p102-02 etape:lfi sous-action:p102-02-01
+p017-t254	8	*			action:p102-02 sous-action:p102-02-01
 p017-t254	9	*			action:p102-02 etape:execution sous-action:p102-02-01
-p017-t254	10	*			action:p102-02 etape:lfi sous-action:p102-02-02
+p017-t254	10	*			action:p102-02 sous-action:p102-02-02
 p017-t254	11	*			action:p102-02 etape:execution sous-action:p102-02-02
-p017-t254	12	*			etape:lfi
 p017-t254	16	*			etape:execution
-p017-t254	0	3	1507862750		
-p017-t254	0	4	1951214303		
-p017-t254	0	5	3459077053		
+p017-t254	0	3	1507862750		etape:lfi
+p017-t254	0	4	1951214303		etape:lfi
+p017-t254	0	5	3459077053		etape:lfi
+p017-t254	0	6	3459077053		
 p017-t254	1	3	1417120192		
 p017-t254	1	4	2055293223		
 p017-t254	1	5	3472413415		
-p017-t254	2	3	88672750		
-p017-t254	2	4	1939214303		
-p017-t254	2	5	2027887053		
+p017-t254	2	3	88672750		etape:lfi
+p017-t254	2	4	1939214303		etape:lfi
+p017-t254	2	5	2027887053		etape:lfi
+p017-t254	2	6	2027887053		
 p017-t254	3	3	362328		
 p017-t254	3	4	2052922715		
 p017-t254	3	5	2053285043		
-p017-t254	4	3	1419190000		
-p017-t254	4	4	12000000		
-p017-t254	4	5	1431190000		
+p017-t254	4	3	1419190000		etape:lfi
+p017-t254	4	4	12000000		etape:lfi
+p017-t254	4	5	1431190000		etape:lfi
+p017-t254	4	6	1431190000		
 p017-t254	5	3	1416757864		
 p017-t254	5	4	2370508		
 p017-t254	5	5	1419128372		
-p017-t254	6	3	165923000		
-p017-t254	6	4	2720349247		
-p017-t254	6	5	2886272247		
+p017-t254	6	3	165923000		etape:lfi
+p017-t254	6	4	2720349247		etape:lfi
+p017-t254	6	5	2886272247		etape:lfi
+p017-t254	6	6	2886272247		
 p017-t254	7	3	161051480		
 p017-t254	7	4	3012773334		
 p017-t254	7	5	3173824814		
-p017-t254	8	3	40970000		
-p017-t254	8	4	1948508874		
-p017-t254	8	5	1989478874		
+p017-t254	8	3	40970000		etape:lfi
+p017-t254	8	4	1948508874		etape:lfi
+p017-t254	8	5	1989478874		etape:lfi
+p017-t254	8	6	1989478874		
 p017-t254	9	3	46839238		
 p017-t254	9	4	2258567629		
 p017-t254	9	5	2305406867		
-p017-t254	10	3	124953000		
-p017-t254	10	4	771840373		
-p017-t254	10	5	896793373		
+p017-t254	10	3	124953000		etape:lfi
+p017-t254	10	4	771840373		etape:lfi
+p017-t254	10	5	896793373		etape:lfi
+p017-t254	10	6	896793373		
 p017-t254	11	3	114212242		
 p017-t254	11	4	754205705		
 p017-t254	11	5	868417947		
-p017-t254	12	3	1673785750		
-p017-t254	12	4	4671563550		
-p017-t254	12	5	6345349300		
+p017-t254	12	3	1673785750		etape:lfi
+p017-t254	12	4	4671563550		etape:lfi
+p017-t254	12	5	6345349300		etape:lfi
+p017-t254	12	6	6345349300		
 p017-t254	16	3	1578171672		
 p017-t254	16	4	5068066557		
 p017-t254	16	5	6646238229		
+p018-t255	*	*			budget:budget-general exercice:2007 grandeur:ae mission:travail-et-emploi programme:p102 unite:euro
+p018-t255	*	3			titre:t3
+p018-t255	*	4			etape:execution titre:t5
+p018-t255	*	5			titre:t6
+p018-t255	*	6			etape:lfi
+p018-t255	0	*			action:p102-01
+p018-t255	1	*			action:p102-01 etape:execution
+p018-t255	2	*			action:p102-01 sous-action:p102-01-01
+p018-t255	3	*			action:p102-01 etape:execution sous-action:p102-01-01
+p018-t255	4	*			action:p102-01 sous-action:p102-01-02
+p018-t255	5	*			action:p102-01 etape:execution sous-action:p102-01-02
+p018-t255	6	*			action:p102-02
+p018-t255	7	*			action:p102-02
+p018-t255	8	*			action:p102-02 sous-action:p102-02-01
+p018-t255	9	*			action:p102-02 etape:execution sous-action:p102-02-01
+p018-t255	10	*			action:p102-02 sous-action:p102-02-02
+p018-t255	11	*			action:p102-02 sous-action:p102-02-02
+p018-t255	0	3	1451525000		etape:lfi
+p018-t255	0	5	1277909000		etape:lfi
+p018-t255	0	6	2729434000		
+p018-t255	0	7	2729434000		etape:lfi fonds-de-concours:inclus
+p018-t255	1	3	1233288130		
+p018-t255	1	5	2053933824		
+p018-t255	1	7	3287221954		
+p018-t255	2	3	91525000		etape:lfi
+p018-t255	2	5	1120895000		etape:lfi
+p018-t255	2	6	1212420000		
+p018-t255	2	7	1212420000		etape:lfi fonds-de-concours:inclus
+p018-t255	3	3	3388134		
+p018-t255	3	5	1957446622		
+p018-t255	3	7	1960834756		
+p018-t255	4	3	1360000000		etape:lfi
+p018-t255	4	5	157014000		etape:lfi
+p018-t255	4	6	1517014000		
+p018-t255	4	7	1517014000		etape:lfi fonds-de-concours:inclus
+p018-t255	5	3	1229899996		
+p018-t255	5	5	96487202		
+p018-t255	5	7	1326387198		
+p018-t255	6	3	145022000		etape:lfi
+p018-t255	6	5	3299927028		etape:lfi
+p018-t255	6	6	3444949028		
+p018-t255	6	7	3444949028		etape:lfi fonds-de-concours:inclus
+p018-t255	7	3	170430627		etape:execution
+p018-t255	7	4	1321910		
+p018-t255	7	5	3472824854		etape:execution
+p018-t255	7	7	3644577391		etape:execution
+p018-t255	8	3	42982000		etape:lfi
+p018-t255	8	5	2498807000		etape:lfi
+p018-t255	8	6	2541789000		
+p018-t255	8	7	2541789000		etape:lfi fonds-de-concours:inclus
+p018-t255	9	3	57721588		
+p018-t255	9	5	2996225882		
+p018-t255	9	7	3053947470		
+p018-t255	10	3	102040000		etape:lfi
+p018-t255	10	5	801120028		etape:lfi
+p018-t255	10	6	903160028		
+p018-t255	10	7	903160028		etape:lfi fonds-de-concours:inclus
+p018-t255	11	3	112709039		etape:execution
+p018-t255	11	4	1321910		
+p018-t255	11	5	476598972		etape:execution
+p018-t255	11	7	590629921		etape:execution
+p018-t255	12	3	1596547000		etape:lfi
+p018-t255	12	5	4577836028		etape:lfi
+p018-t255	12	6	6174383028		
+p018-t255	12	7	6174383028		etape:lfi fonds-de-concours:inclus
+p018-t255	13	3	1403718757		etape:execution
+p018-t255	13	4	1321910		
+p018-t255	13	5	5526758678		etape:execution
+p018-t255	13	7	6931799345		etape:execution
+p018-t532	*	*			budget:budget-general exercice:2007 grandeur:cp mission:travail-et-emploi programme:p102 unite:euro
+p018-t532	*	3			titre:t3
+p018-t532	*	5			titre:t6
+p018-t532	*	6			etape:lfi
+p018-t532	0	*			action:p102-01
+p018-t532	1	*			action:p102-01 etape:execution
+p018-t532	2	*			action:p102-01 sous-action:p102-01-01
+p018-t532	3	*			action:p102-01 etape:execution sous-action:p102-01-01
+p018-t532	4	*			action:p102-01 sous-action:p102-01-02
+p018-t532	5	*			action:p102-01 etape:execution sous-action:p102-01-02
+p018-t532	6	*			action:p102-02
+p018-t532	7	*			action:p102-02 etape:execution
+p018-t532	8	*			action:p102-02 sous-action:p102-02-01
+p018-t532	9	*			action:p102-02 etape:execution sous-action:p102-02-01
+p018-t532	10	*			action:p102-02 sous-action:p102-02-02
+p018-t532	11	*			action:p102-02 etape:execution sous-action:p102-02-02
+p018-t532	13	*			etape:execution
+p018-t532	0	3	1451525000		etape:lfi
+p018-t532	0	5	1256409000		etape:lfi
+p018-t532	0	6	2707934000		
+p018-t532	0	7	2707934000		etape:lfi fonds-de-concours:inclus
+p018-t532	1	3	1233297446		
+p018-t532	1	5	2009026380		
+p018-t532	1	7	3242323826		
+p018-t532	2	3	91525000		etape:lfi
+p018-t532	2	5	1120895000		etape:lfi
+p018-t532	2	6	1212420000		
+p018-t532	2	7	1212420000		etape:lfi fonds-de-concours:inclus
+p018-t532	3	3	3388134		
+p018-t532	3	5	1957428356		
+p018-t532	3	7	1960816490		
+p018-t532	4	3	1360000000		etape:lfi
+p018-t532	4	5	135514000		etape:lfi
+p018-t532	4	6	1495514000		
+p018-t532	4	7	1495514000		etape:lfi fonds-de-concours:inclus
+p018-t532	5	3	1229909312		
+p018-t532	5	5	51598024		
+p018-t532	5	7	1281507336		
+p018-t532	6	3	145022000		etape:lfi
+p018-t532	6	5	3527397028		etape:lfi
+p018-t532	6	6	3672419028		
+p018-t532	6	7	3672419028		etape:lfi fonds-de-concours:inclus
+p018-t532	7	3	166923657		
+p018-t532	7	5	3485167316		
+p018-t532	7	7	3652090973		
+p018-t532	8	3	42982000		etape:lfi
+p018-t532	8	5	2726277000		etape:lfi
+p018-t532	8	6	2769259000		
+p018-t532	8	7	2769259000		etape:lfi fonds-de-concours:inclus
+p018-t532	9	3	57721588		
+p018-t532	9	5	2996225882		
+p018-t532	9	7	3053947470		
+p018-t532	10	3	102040000		etape:lfi
+p018-t532	10	5	801120028		etape:lfi
+p018-t532	10	6	903160028		
+p018-t532	10	7	903160028		etape:lfi fonds-de-concours:inclus
+p018-t532	11	3	109202069		
+p018-t532	11	5	488941434		
+p018-t532	11	7	598143503		
+p018-t532	12	3	1596547000		etape:lfi
+p018-t532	12	5	4783806028		etape:lfi
+p018-t532	12	6	6380353028		
+p018-t532	12	7	6380353028		etape:lfi fonds-de-concours:inclus
+p018-t532	13	3	1400221103		
+p018-t532	13	5	5494193696		
+p018-t532	13	7	6894414799		
 p042-t221	*	*			budget:budget-general exercice:2008 mission:travail-et-emploi programme:p102 unite:euro
 p042-t221	*	4			grandeur:ae titre:hors-t2
-p042-t221	*	5			etape:execution grandeur:ae
+p042-t221	*	5			grandeur:ae
 p042-t221	*	7			grandeur:cp titre:hors-t2
-p042-t221	*	8			etape:execution grandeur:cp
+p042-t221	*	8			grandeur:cp
 p042-t221	0	*			action:p102-01 etape:lfi
-p042-t221	1	*			action:p102-01
+p042-t221	1	*			action:p102-01 etape:execution
 p042-t221	2	*			action:p102-01 etape:lfi sous-action:p102-01-01
-p042-t221	3	*			action:p102-01 sous-action:p102-01-01
+p042-t221	3	*			action:p102-01 etape:execution sous-action:p102-01-01
 p042-t221	4	*			action:p102-01 etape:lfi sous-action:p102-01-02
-p042-t221	5	*			action:p102-01 sous-action:p102-01-02
+p042-t221	5	*			action:p102-01 etape:execution sous-action:p102-01-02
 p042-t221	6	*			action:p102-02 etape:lfi
-p042-t221	7	*			action:p102-02
+p042-t221	7	*			action:p102-02 etape:execution
 p042-t221	8	*			action:p102-02 etape:lfi sous-action:p102-02-01
-p042-t221	9	*			action:p102-02 sous-action:p102-02-01
+p042-t221	9	*			action:p102-02 etape:execution sous-action:p102-02-01
 p042-t221	10	*			action:p102-02 etape:lfi sous-action:p102-02-02
-p042-t221	11	*			action:p102-02 sous-action:p102-02-02
+p042-t221	11	*			action:p102-02 etape:execution sous-action:p102-02-02
 p042-t221	12	*			etape:lfi
+p042-t221	15	*			etape:execution
 p042-t221	0	4	3459077053		
+p042-t221	0	5	3459077053		fonds-de-concours:inclus
 p042-t221	0	7	3459077053		
-p042-t221	1	4	3517038207		etape:execution
+p042-t221	0	8	3459077053		fonds-de-concours:inclus
+p042-t221	1	4	3517038207		
 p042-t221	1	5	3517038207		
-p042-t221	1	7	3472413415		etape:execution
+p042-t221	1	7	3472413415		
 p042-t221	1	8	3472413415		
 p042-t221	2	4	2027887053		
+p042-t221	2	5	2027887053		fonds-de-concours:inclus
 p042-t221	2	7	2027887053		
-p042-t221	3	4	2065641043		etape:execution
+p042-t221	2	8	2027887053		fonds-de-concours:inclus
+p042-t221	3	4	2065641043		
 p042-t221	3	5	2065641043		
-p042-t221	3	7	2053285043		etape:execution
+p042-t221	3	7	2053285043		
 p042-t221	3	8	2053285043		
 p042-t221	4	4	1431190000		
+p042-t221	4	5	1431190000		fonds-de-concours:inclus
 p042-t221	4	7	1431190000		
-p042-t221	5	4	1451397164		etape:execution
+p042-t221	4	8	1431190000		fonds-de-concours:inclus
+p042-t221	5	4	1451397164		
 p042-t221	5	5	1451397164		
-p042-t221	5	7	1419128372		etape:execution
+p042-t221	5	7	1419128372		
 p042-t221	5	8	1419128372		
 p042-t221	6	4	2876032247		
+p042-t221	6	5	2876032247		fonds-de-concours:inclus
 p042-t221	6	7	2886272247		
-p042-t221	7	4	3114125728		etape:execution
+p042-t221	6	8	2886272247		fonds-de-concours:inclus
+p042-t221	7	4	3114125728		
 p042-t221	7	5	3114125728		
-p042-t221	7	7	3173824814		etape:execution
+p042-t221	7	7	3173824814		
 p042-t221	7	8	3173824814		
 p042-t221	8	4	1979238874		
+p042-t221	8	5	1979238874		fonds-de-concours:inclus
 p042-t221	8	7	1989478874		
-p042-t221	9	4	2249604425		etape:execution
+p042-t221	8	8	1989478874		fonds-de-concours:inclus
+p042-t221	9	4	2249604425		
 p042-t221	9	5	2249604425		
-p042-t221	9	7	2305406867		etape:execution
+p042-t221	9	7	2305406867		
 p042-t221	9	8	2305406867		
 p042-t221	10	4	896793373		
+p042-t221	10	5	896793373		fonds-de-concours:inclus
 p042-t221	10	7	896793373		
-p042-t221	11	4	864521303		etape:execution
+p042-t221	10	8	896793373		fonds-de-concours:inclus
+p042-t221	11	4	864521303		
 p042-t221	11	5	864521303		
-p042-t221	11	7	868417947		etape:execution
+p042-t221	11	7	868417947		
 p042-t221	11	8	868417947		
 p042-t221	12	4	6335109300		
+p042-t221	12	5	6335109300		fonds-de-concours:inclus
 p042-t221	12	7	6345349300		
-p042-t221	15	4	6631163935		etape:execution
+p042-t221	12	8	6345349300		fonds-de-concours:inclus
+p042-t221	15	4	6631163935		
 p042-t221	15	5	6631163935		
-p042-t221	15	7	6646238229		etape:execution
+p042-t221	15	7	6646238229		
 p042-t221	15	8	6646238229		
 p090-t254	*	*			budget:budget-general exercice:2008 grandeur:ae mission:travail-et-emploi programme:p103 unite:euro
 p090-t254	*	3			titre:t3
 p090-t254	*	4			etape:execution titre:t5
 p090-t254	*	5			titre:t6
-p090-t254	0	*			action:p103-01 etape:lfi
+p090-t254	*	7			etape:lfi fonds-de-concours:inclus
+p090-t254	0	*			action:p103-01
 p090-t254	1	*			action:p103-01 etape:execution
-p090-t254	2	*			action:p103-01 etape:lfi sous-action:p103-01-01
+p090-t254	2	*			action:p103-01 sous-action:p103-01-01
 p090-t254	3	*			action:p103-01 etape:execution sous-action:p103-01-01
-p090-t254	4	*			action:p103-01 etape:lfi sous-action:p103-01-02
+p090-t254	4	*			action:p103-01 sous-action:p103-01-02
 p090-t254	5	*			action:p103-01 etape:execution sous-action:p103-01-02
-p090-t254	6	*			action:p103-02 etape:lfi
+p090-t254	6	*			action:p103-02
 p090-t254	7	*			action:p103-02
-p090-t254	8	*			action:p103-02 etape:lfi sous-action:p103-02-03
+p090-t254	8	*			action:p103-02 sous-action:p103-02-03
 p090-t254	9	*			action:p103-02 etape:execution sous-action:p103-02-03
-p090-t254	10	*			action:p103-02 etape:lfi sous-action:p103-02-04
+p090-t254	10	*			action:p103-02 sous-action:p103-02-04
 p090-t254	11	*			action:p103-02 sous-action:p103-02-04
-p090-t254	12	*			action:p103-03 etape:lfi
+p090-t254	12	*			action:p103-03
 p090-t254	13	*			action:p103-03 etape:execution
-p090-t254	14	*			action:p103-03 etape:lfi sous-action:p103-03-01
+p090-t254	14	*			action:p103-03 sous-action:p103-03-01
 p090-t254	15	*			action:p103-03 etape:execution sous-action:p103-03-01
-p090-t254	16	*			action:p103-03 etape:lfi sous-action:p103-03-02
+p090-t254	16	*			action:p103-03 sous-action:p103-03-02
 p090-t254	17	*			action:p103-03 etape:execution sous-action:p103-03-02
-p090-t254	18	*			etape:lfi
-p090-t254	0	3	3000000		
-p090-t254	0	5	498511018		
-p090-t254	0	6	501511018		
+p090-t254	0	3	3000000		etape:lfi
+p090-t254	0	5	498511018		etape:lfi
+p090-t254	0	6	501511018		etape:lfi
+p090-t254	0	7	549051018		
 p090-t254	1	3	2995254		
 p090-t254	1	5	539149212		
 p090-t254	1	6	542144466		
-p090-t254	2	5	66481018		
-p090-t254	2	6	66481018		
+p090-t254	2	5	66481018		etape:lfi
+p090-t254	2	6	66481018		etape:lfi
+p090-t254	2	7	66481018		
 p090-t254	3	5	55761653		
 p090-t254	3	6	55761653		
-p090-t254	4	3	3000000		
-p090-t254	4	5	432030000		
-p090-t254	4	6	435030000		
+p090-t254	4	3	3000000		etape:lfi
+p090-t254	4	5	432030000		etape:lfi
+p090-t254	4	6	435030000		etape:lfi
+p090-t254	4	7	482570000		
 p090-t254	5	3	2995254		
 p090-t254	5	5	483387559		
 p090-t254	5	6	486382813		
-p090-t254	6	3	165160191		
-p090-t254	6	5	3248522163		
-p090-t254	6	6	3413682354		
+p090-t254	6	3	165160191		etape:lfi
+p090-t254	6	5	3248522163		etape:lfi
+p090-t254	6	6	3413682354		etape:lfi
+p090-t254	6	7	3413682354		
 p090-t254	7	3	159537973		etape:execution
 p090-t254	7	4	-4208		
 p090-t254	7	5	3236912279		etape:execution
 p090-t254	7	6	3396446044		etape:execution
-p090-t254	8	3	65000000		
-p090-t254	8	5	18072800		
-p090-t254	8	6	83072800		
+p090-t254	8	3	65000000		etape:lfi
+p090-t254	8	5	18072800		etape:lfi
+p090-t254	8	6	83072800		etape:lfi
+p090-t254	8	7	83072800		
 p090-t254	9	3	67030754		
 p090-t254	9	5	8206594		
 p090-t254	9	6	75237348		
-p090-t254	10	3	100160191		
-p090-t254	10	5	3230449363		
-p090-t254	10	6	3330609554		
+p090-t254	10	3	100160191		etape:lfi
+p090-t254	10	5	3230449363		etape:lfi
+p090-t254	10	6	3330609554		etape:lfi
+p090-t254	10	7	3330609554		
 p090-t254	11	3	92507219		etape:execution
 p090-t254	11	4	-4208		
 p090-t254	11	5	3228705685		etape:execution
 p090-t254	11	6	3321208696		etape:execution
-p090-t254	12	3	34615498		
-p090-t254	12	5	1305385317		
-p090-t254	12	6	1340000815		
+p090-t254	12	3	34615498		etape:lfi
+p090-t254	12	5	1305385317		etape:lfi
+p090-t254	12	6	1340000815		etape:lfi
+p090-t254	12	7	1340000815		
 p090-t254	13	3	34449087		
 p090-t254	13	5	1364230360		
 p090-t254	13	6	1398679447		
-p090-t254	14	3	10615498		
-p090-t254	14	5	1185096712		
-p090-t254	14	6	1195712210		
+p090-t254	14	3	10615498		etape:lfi
+p090-t254	14	5	1185096712		etape:lfi
+p090-t254	14	6	1195712210		etape:lfi
+p090-t254	14	7	1195712210		
 p090-t254	15	3	12132183		
 p090-t254	15	5	1256714497		
 p090-t254	15	6	1268846680		
-p090-t254	16	3	24000000		
-p090-t254	16	5	120288605		
-p090-t254	16	6	144288605		
+p090-t254	16	3	24000000		etape:lfi
+p090-t254	16	5	120288605		etape:lfi
+p090-t254	16	6	144288605		etape:lfi
+p090-t254	16	7	144288605		
 p090-t254	17	3	22316904		
 p090-t254	17	5	107515863		
 p090-t254	17	6	129832767		
-p090-t254	18	3	202775689		
-p090-t254	18	5	5052418498		
-p090-t254	18	6	5255194187		
+p090-t254	18	3	202775689		etape:lfi
+p090-t254	18	5	5052418498		etape:lfi
+p090-t254	18	6	5255194187		etape:lfi
+p090-t254	18	7	5302734187		
 p090-t254	22	3	196982314		etape:execution
 p090-t254	22	4	-4208		
 p090-t254	22	5	5140291851		etape:execution
@@ -325,205 +642,411 @@ p091-t254	*	*			budget:budget-general exercice:2008 grandeur:cp mission:travail-
 p091-t254	*	3			titre:t3
 p091-t254	*	4			etape:execution titre:t5
 p091-t254	*	5			titre:t6
-p091-t254	0	*			action:p103-01 etape:lfi
+p091-t254	*	7			etape:lfi fonds-de-concours:inclus
+p091-t254	0	*			action:p103-01
 p091-t254	1	*			action:p103-01 etape:execution
-p091-t254	2	*			action:p103-01 etape:lfi sous-action:p103-01-01
+p091-t254	2	*			action:p103-01 sous-action:p103-01-01
 p091-t254	3	*			action:p103-01 etape:execution sous-action:p103-01-01
-p091-t254	4	*			action:p103-01 etape:lfi sous-action:p103-01-02
+p091-t254	4	*			action:p103-01 sous-action:p103-01-02
 p091-t254	5	*			action:p103-01 etape:execution sous-action:p103-01-02
-p091-t254	6	*			action:p103-02 etape:lfi
+p091-t254	6	*			action:p103-02
 p091-t254	7	*			action:p103-02
-p091-t254	8	*			action:p103-02 etape:lfi sous-action:p103-02-03
+p091-t254	8	*			action:p103-02 sous-action:p103-02-03
 p091-t254	9	*			action:p103-02 etape:execution sous-action:p103-02-03
-p091-t254	10	*			action:p103-02 etape:lfi sous-action:p103-02-04
+p091-t254	10	*			action:p103-02 sous-action:p103-02-04
 p091-t254	11	*			action:p103-02 sous-action:p103-02-04
-p091-t254	12	*			action:p103-03 etape:lfi
+p091-t254	12	*			action:p103-03
 p091-t254	13	*			action:p103-03 etape:execution
-p091-t254	14	*			action:p103-03 etape:lfi sous-action:p103-03-01
+p091-t254	14	*			action:p103-03 sous-action:p103-03-01
 p091-t254	15	*			action:p103-03 etape:execution sous-action:p103-03-01
-p091-t254	16	*			action:p103-03 etape:lfi sous-action:p103-03-02
+p091-t254	16	*			action:p103-03 sous-action:p103-03-02
 p091-t254	17	*			action:p103-03 etape:execution sous-action:p103-03-02
-p091-t254	18	*			etape:lfi
-p091-t254	0	3	3000000		
-p091-t254	0	5	507261018		
-p091-t254	0	6	510261018		
+p091-t254	0	3	3000000		etape:lfi
+p091-t254	0	5	507261018		etape:lfi
+p091-t254	0	6	510261018		etape:lfi
+p091-t254	0	7	557801018		
 p091-t254	1	3	2993264		
 p091-t254	1	5	542248247		
 p091-t254	1	6	545241511		
-p091-t254	2	5	66731018		
-p091-t254	2	6	66731018		
+p091-t254	2	5	66731018		etape:lfi
+p091-t254	2	6	66731018		etape:lfi
+p091-t254	2	7	66731018		
 p091-t254	3	5	53418909		
 p091-t254	3	6	53418909		
-p091-t254	4	3	3000000		
-p091-t254	4	5	440530000		
-p091-t254	4	6	443530000		
+p091-t254	4	3	3000000		etape:lfi
+p091-t254	4	5	440530000		etape:lfi
+p091-t254	4	6	443530000		etape:lfi
+p091-t254	4	7	491070000		
 p091-t254	5	3	2993264		
 p091-t254	5	5	488829338		
 p091-t254	5	6	491822602		
-p091-t254	6	3	177160191		
-p091-t254	6	5	3248522163		
-p091-t254	6	6	3425682354		
+p091-t254	6	3	177160191		etape:lfi
+p091-t254	6	5	3248522163		etape:lfi
+p091-t254	6	6	3425682354		etape:lfi
+p091-t254	6	7	3425682354		
 p091-t254	7	3	168941810		etape:execution
 p091-t254	7	4	360		
 p091-t254	7	5	3234853740		etape:execution
 p091-t254	7	6	3403795910		etape:execution
-p091-t254	8	3	65000000		
-p091-t254	8	5	18072800		
-p091-t254	8	6	83072800		
+p091-t254	8	3	65000000		etape:lfi
+p091-t254	8	5	18072800		etape:lfi
+p091-t254	8	6	83072800		etape:lfi
+p091-t254	8	7	83072800		
 p091-t254	9	3	67030754		
 p091-t254	9	5	7938399		
 p091-t254	9	6	74969153		
-p091-t254	10	3	112160191		
-p091-t254	10	5	3230449363		
-p091-t254	10	6	3342609554		
+p091-t254	10	3	112160191		etape:lfi
+p091-t254	10	5	3230449363		etape:lfi
+p091-t254	10	6	3342609554		etape:lfi
+p091-t254	10	7	3342609554		
 p091-t254	11	3	101911056		etape:execution
 p091-t254	11	4	360		
 p091-t254	11	5	3226915341		etape:execution
 p091-t254	11	6	3328826757		etape:execution
-p091-t254	12	3	34615498		
-p091-t254	12	5	1305635317		
-p091-t254	12	6	1340250815		
+p091-t254	12	3	34615498		etape:lfi
+p091-t254	12	5	1305635317		etape:lfi
+p091-t254	12	6	1340250815		etape:lfi
+p091-t254	12	7	1340250815		
 p091-t254	13	3	35576648		
 p091-t254	13	5	1363865593		
 p091-t254	13	6	1399442241		
-p091-t254	14	3	10615498		
-p091-t254	14	5	1185096712		
-p091-t254	14	6	1195712210		
+p091-t254	14	3	10615498		etape:lfi
+p091-t254	14	5	1185096712		etape:lfi
+p091-t254	14	6	1195712210		etape:lfi
+p091-t254	14	7	1195712210		
 p091-t254	15	3	12047183		
 p091-t254	15	5	1256714497		
 p091-t254	15	6	1268761680		
-p091-t254	16	3	24000000		
-p091-t254	16	5	120538605		
-p091-t254	16	6	144538605		
+p091-t254	16	3	24000000		etape:lfi
+p091-t254	16	5	120538605		etape:lfi
+p091-t254	16	6	144538605		etape:lfi
+p091-t254	16	7	144538605		
 p091-t254	17	3	23529465		
 p091-t254	17	5	107151096		
 p091-t254	17	6	130680561		
-p091-t254	18	3	214775689		
-p091-t254	18	5	5061418498		
-p091-t254	18	6	5276194187		
+p091-t254	18	3	214775689		etape:lfi
+p091-t254	18	5	5061418498		etape:lfi
+p091-t254	18	6	5276194187		etape:lfi
+p091-t254	18	7	5323734187		
 p091-t254	22	3	207511722		etape:execution
 p091-t254	22	4	360		
 p091-t254	22	5	5140967580		etape:execution
 p091-t254	22	6	5348479662		etape:execution
+p092-t255	*	*			budget:budget-general exercice:2007 grandeur:ae mission:travail-et-emploi programme:p103 unite:euro
+p092-t255	*	3			titre:t3
+p092-t255	*	4			titre:t6
+p092-t255	*	5			etape:lfi
+p092-t255	0	*			action:p103-01
+p092-t255	1	*			action:p103-01 etape:execution
+p092-t255	2	*			action:p103-01 sous-action:p103-01-01
+p092-t255	3	*			action:p103-01 etape:execution sous-action:p103-01-01
+p092-t255	4	*			action:p103-01 sous-action:p103-01-02
+p092-t255	5	*			action:p103-01 etape:execution sous-action:p103-01-02
+p092-t255	6	*			action:p103-02
+p092-t255	7	*			action:p103-02 etape:execution
+p092-t255	8	*			action:p103-02 sous-action:p103-02-01
+p092-t255	9	*			action:p103-02 etape:execution sous-action:p103-02-01
+p092-t255	10	*			action:p103-02 sous-action:p103-02-02
+p092-t255	11	*			action:p103-02 etape:execution sous-action:p103-02-02
+p092-t255	12	*			action:p103-02 sous-action:p103-02-03
+p092-t255	13	*			action:p103-02 etape:execution sous-action:p103-02-03
+p092-t255	14	*			action:p103-03
+p092-t255	15	*			action:p103-03 sous-action:p103-03-01
+p092-t255	16	*			action:p103-03 sous-action:p103-03-02
+p092-t255	18	*			etape:execution
+p092-t255	0	3	4860210		etape:lfi
+p092-t255	0	4	507493001		etape:lfi
+p092-t255	0	5	512353211		
+p092-t255	0	6	601323211		etape:lfi fonds-de-concours:inclus
+p092-t255	1	3	4249218		
+p092-t255	1	4	723244334		
+p092-t255	1	6	727493552		
+p092-t255	2	4	72045201		etape:lfi
+p092-t255	2	5	72045201		
+p092-t255	2	6	72045201		etape:lfi fonds-de-concours:inclus
+p092-t255	3	4	55917176		
+p092-t255	3	6	55917176		
+p092-t255	4	3	4860210		etape:lfi
+p092-t255	4	4	435447800		etape:lfi
+p092-t255	4	5	440308010		
+p092-t255	4	6	529278010		etape:lfi fonds-de-concours:inclus
+p092-t255	5	3	4249218		
+p092-t255	5	4	667327158		
+p092-t255	5	6	671576376		
+p092-t255	6	3	170824191		etape:lfi
+p092-t255	6	4	3247905517		etape:lfi
+p092-t255	6	5	3418729708		
+p092-t255	6	6	3418729708		etape:lfi fonds-de-concours:inclus
+p092-t255	7	3	149765757		
+p092-t255	7	4	3265302555		
+p092-t255	7	6	3415068312		
+p092-t255	8	4	2114019126		etape:lfi
+p092-t255	8	5	2114019126		
+p092-t255	8	6	2114019126		etape:lfi fonds-de-concours:inclus
+p092-t255	9	3	1525		
+p092-t255	9	4	2056515906		
+p092-t255	9	6	2056517431		
+p092-t255	10	3	170824191		etape:lfi
+p092-t255	10	4	1108559081		etape:lfi
+p092-t255	10	5	1279383272		
+p092-t255	10	6	1279383272		etape:lfi fonds-de-concours:inclus
+p092-t255	11	3	147749041		
+p092-t255	11	4	1200127227		
+p092-t255	11	6	1347876268		
+p092-t255	12	4	25327310		etape:lfi
+p092-t255	12	5	25327310		
+p092-t255	12	6	25327310		etape:lfi fonds-de-concours:inclus
+p092-t255	13	3	2015191		
+p092-t255	13	4	8659422		
+p092-t255	13	6	10674613		
+p092-t255	14	3	35860145		etape:lfi
+p092-t255	14	4	988029328		etape:lfi
+p092-t255	14	5	1023889473		
+p092-t255	14	6	1023889473		etape:lfi fonds-de-concours:inclus
+p092-t255	15	3	10450000		etape:lfi
+p092-t255	15	4	882640000		etape:lfi
+p092-t255	15	5	893090000		
+p092-t255	15	6	893090000		etape:lfi fonds-de-concours:inclus
+p092-t255	16	3	25410145		etape:lfi
+p092-t255	16	4	105389328		etape:lfi
+p092-t255	16	5	130799473		
+p092-t255	16	6	130799473		etape:lfi fonds-de-concours:inclus
+p092-t255	17	3	211544546		etape:lfi
+p092-t255	17	4	4743427846		etape:lfi
+p092-t255	17	5	4954972392		
+p092-t255	17	6	5043942392		etape:lfi fonds-de-concours:inclus
+p092-t255	18	3	154014975		
+p092-t255	18	4	3988546889		
+p092-t255	18	6	4142561864		
+p093-t254	*	*			budget:budget-general exercice:2007 grandeur:cp mission:travail-et-emploi programme:p103 unite:euro
+p093-t254	*	3			titre:t3
+p093-t254	*	4			titre:t6
+p093-t254	*	5			etape:lfi
+p093-t254	0	*			action:p103-01
+p093-t254	1	*			action:p103-01 etape:execution
+p093-t254	2	*			action:p103-01 sous-action:p103-01-01
+p093-t254	3	*			action:p103-01 etape:execution sous-action:p103-01-01
+p093-t254	4	*			action:p103-01 sous-action:p103-01-02
+p093-t254	5	*			action:p103-01 etape:execution sous-action:p103-01-02
+p093-t254	6	*			action:p103-02
+p093-t254	7	*			action:p103-02 etape:execution
+p093-t254	8	*			action:p103-02 sous-action:p103-02-01
+p093-t254	9	*			action:p103-02 etape:execution sous-action:p103-02-01
+p093-t254	10	*			action:p103-02 sous-action:p103-02-02
+p093-t254	11	*			action:p103-02 etape:execution sous-action:p103-02-02
+p093-t254	12	*			action:p103-02 sous-action:p103-02-03
+p093-t254	13	*			action:p103-02 etape:execution sous-action:p103-02-03
+p093-t254	14	*			action:p103-03
+p093-t254	15	*			action:p103-03 sous-action:p103-03-01
+p093-t254	16	*			action:p103-03 sous-action:p103-03-02
+p093-t254	18	*			etape:execution
+p093-t254	0	3	4860210		etape:lfi
+p093-t254	0	4	507493001		etape:lfi
+p093-t254	0	5	512353211		
+p093-t254	0	6	601323211		etape:lfi fonds-de-concours:inclus
+p093-t254	1	3	4251349		
+p093-t254	1	4	706987035		
+p093-t254	1	6	711238384		
+p093-t254	2	4	72045201		etape:lfi
+p093-t254	2	5	72045201		
+p093-t254	2	6	72045201		etape:lfi fonds-de-concours:inclus
+p093-t254	3	4	49889963		
+p093-t254	3	6	49889963		
+p093-t254	4	3	4860210		etape:lfi
+p093-t254	4	4	435447800		etape:lfi
+p093-t254	4	5	440308010		
+p093-t254	4	6	529278010		etape:lfi fonds-de-concours:inclus
+p093-t254	5	3	4251349		
+p093-t254	5	4	657097072		
+p093-t254	5	6	661348421		
+p093-t254	6	3	158824191		etape:lfi
+p093-t254	6	4	3247905517		etape:lfi
+p093-t254	6	5	3406729708		
+p093-t254	6	6	3406729708		etape:lfi fonds-de-concours:inclus
+p093-t254	7	3	137472040		
+p093-t254	7	4	3272217066		
+p093-t254	7	6	3409689106		
+p093-t254	8	4	2114019126		etape:lfi
+p093-t254	8	5	2114019126		
+p093-t254	8	6	2114019126		etape:lfi fonds-de-concours:inclus
+p093-t254	9	4	2057045251		
+p093-t254	9	6	2057045251		
+p093-t254	10	3	158824191		etape:lfi
+p093-t254	10	4	1108559081		etape:lfi
+p093-t254	10	5	1267383272		
+p093-t254	10	6	1267383272		etape:lfi fonds-de-concours:inclus
+p093-t254	11	3	135440649		
+p093-t254	11	4	1206859946		
+p093-t254	11	6	1342300595		
+p093-t254	12	4	25327310		etape:lfi
+p093-t254	12	5	25327310		
+p093-t254	12	6	25327310		etape:lfi fonds-de-concours:inclus
+p093-t254	13	3	2031391		
+p093-t254	13	4	8311869		
+p093-t254	13	6	10343260		
+p093-t254	14	3	35860145		etape:lfi
+p093-t254	14	4	988029328		etape:lfi
+p093-t254	14	5	1023889473		
+p093-t254	14	6	1023889473		etape:lfi fonds-de-concours:inclus
+p093-t254	15	3	10450000		etape:lfi
+p093-t254	15	4	882640000		etape:lfi
+p093-t254	15	5	893090000		
+p093-t254	15	6	893090000		etape:lfi fonds-de-concours:inclus
+p093-t254	16	3	25410145		etape:lfi
+p093-t254	16	4	105389328		etape:lfi
+p093-t254	16	5	130799473		
+p093-t254	16	6	130799473		etape:lfi fonds-de-concours:inclus
+p093-t254	17	3	199544546		etape:lfi
+p093-t254	17	4	4743427846		etape:lfi
+p093-t254	17	5	4942972392		
+p093-t254	17	6	5031942392		etape:lfi fonds-de-concours:inclus
+p093-t254	18	3	141723389		
+p093-t254	18	4	3979204101		
+p093-t254	18	6	4120927490		
 p123-t221	*	*			budget:budget-general exercice:2008 mission:travail-et-emploi programme:p103 unite:euro
 p123-t221	*	4			grandeur:ae titre:hors-t2
-p123-t221	*	5			etape:execution grandeur:ae
+p123-t221	*	5			grandeur:ae
 p123-t221	*	7			grandeur:cp titre:hors-t2
-p123-t221	*	8			etape:execution grandeur:cp
+p123-t221	*	8			grandeur:cp
 p123-t221	0	*			action:p103-01 etape:lfi
-p123-t221	1	*			action:p103-01
+p123-t221	1	*			action:p103-01 etape:execution
 p123-t221	2	*			action:p103-01 etape:lfi sous-action:p103-01-01
-p123-t221	3	*			action:p103-01 sous-action:p103-01-01
+p123-t221	3	*			action:p103-01 etape:execution sous-action:p103-01-01
 p123-t221	4	*			action:p103-01 etape:lfi sous-action:p103-01-02
-p123-t221	5	*			action:p103-01 sous-action:p103-01-02
+p123-t221	5	*			action:p103-01 etape:execution sous-action:p103-01-02
 p123-t221	6	*			action:p103-02 etape:lfi
-p123-t221	7	*			action:p103-02
+p123-t221	7	*			action:p103-02 etape:execution
 p123-t221	8	*			action:p103-02 etape:lfi sous-action:p103-02-03
-p123-t221	9	*			action:p103-02 sous-action:p103-02-03
+p123-t221	9	*			action:p103-02 etape:execution sous-action:p103-02-03
 p123-t221	10	*			action:p103-02 etape:lfi sous-action:p103-02-04
-p123-t221	11	*			action:p103-02 sous-action:p103-02-04
+p123-t221	11	*			action:p103-02 etape:execution sous-action:p103-02-04
 p123-t221	12	*			action:p103-03 etape:lfi
-p123-t221	13	*			action:p103-03
+p123-t221	13	*			action:p103-03 etape:execution
 p123-t221	14	*			action:p103-03 etape:lfi sous-action:p103-03-01
-p123-t221	15	*			action:p103-03 sous-action:p103-03-01
+p123-t221	15	*			action:p103-03 etape:execution sous-action:p103-03-01
 p123-t221	16	*			action:p103-03 etape:lfi sous-action:p103-03-02
-p123-t221	17	*			action:p103-03 sous-action:p103-03-02
+p123-t221	17	*			action:p103-03 etape:execution sous-action:p103-03-02
 p123-t221	18	*			etape:lfi
+p123-t221	21	*			etape:execution
 p123-t221	0	4	501511018		
+p123-t221	0	5	549051018		fonds-de-concours:inclus
 p123-t221	0	7	510261018		
-p123-t221	1	4	542144466		etape:execution
+p123-t221	0	8	557801018		fonds-de-concours:inclus
+p123-t221	1	4	542144466		
 p123-t221	1	5	542144466		
-p123-t221	1	7	545241511		etape:execution
+p123-t221	1	7	545241511		
 p123-t221	1	8	545241511		
 p123-t221	2	4	66481018		
+p123-t221	2	5	66481018		fonds-de-concours:inclus
 p123-t221	2	7	66731018		
-p123-t221	3	4	55761653		etape:execution
+p123-t221	2	8	66731018		fonds-de-concours:inclus
+p123-t221	3	4	55761653		
 p123-t221	3	5	55761653		
-p123-t221	3	7	53418909		etape:execution
+p123-t221	3	7	53418909		
 p123-t221	3	8	53418909		
 p123-t221	4	4	435030000		
+p123-t221	4	5	482570000		fonds-de-concours:inclus
 p123-t221	4	7	443530000		
-p123-t221	5	4	486382813		etape:execution
+p123-t221	4	8	491070000		fonds-de-concours:inclus
+p123-t221	5	4	486382813		
 p123-t221	5	5	486382813		
-p123-t221	5	7	491822602		etape:execution
+p123-t221	5	7	491822602		
 p123-t221	5	8	491822602		
 p123-t221	6	4	3413682354		
+p123-t221	6	5	3413682354		fonds-de-concours:inclus
 p123-t221	6	7	3425682354		
-p123-t221	7	4	3396446044		etape:execution
+p123-t221	6	8	3425682354		fonds-de-concours:inclus
+p123-t221	7	4	3396446044		
 p123-t221	7	5	3396446044		
-p123-t221	7	7	3403795910		etape:execution
+p123-t221	7	7	3403795910		
 p123-t221	7	8	3403795910		
 p123-t221	8	4	83072800		
+p123-t221	8	5	83072800		fonds-de-concours:inclus
 p123-t221	8	7	83072800		
-p123-t221	9	4	75237348		etape:execution
+p123-t221	8	8	83072800		fonds-de-concours:inclus
+p123-t221	9	4	75237348		
 p123-t221	9	5	75237348		
-p123-t221	9	7	74969153		etape:execution
+p123-t221	9	7	74969153		
 p123-t221	9	8	74969153		
 p123-t221	10	4	3330609554		
+p123-t221	10	5	3330609554		fonds-de-concours:inclus
 p123-t221	10	7	3342609554		
-p123-t221	11	4	3321208696		etape:execution
+p123-t221	10	8	3342609554		fonds-de-concours:inclus
+p123-t221	11	4	3321208696		
 p123-t221	11	5	3321208696		
-p123-t221	11	7	3328826757		etape:execution
+p123-t221	11	7	3328826757		
 p123-t221	11	8	3328826757		
 p123-t221	12	4	1340000815		
+p123-t221	12	5	1340000815		fonds-de-concours:inclus
 p123-t221	12	7	1340250815		
-p123-t221	13	4	1398679447		etape:execution
+p123-t221	12	8	1340250815		fonds-de-concours:inclus
+p123-t221	13	4	1398679447		
 p123-t221	13	5	1398679447		
-p123-t221	13	7	1399442241		etape:execution
+p123-t221	13	7	1399442241		
 p123-t221	13	8	1399442241		
 p123-t221	14	4	1195712210		
+p123-t221	14	5	1195712210		fonds-de-concours:inclus
 p123-t221	14	7	1195712210		
-p123-t221	15	4	1268846680		etape:execution
+p123-t221	14	8	1195712210		fonds-de-concours:inclus
+p123-t221	15	4	1268846680		
 p123-t221	15	5	1268846680		
-p123-t221	15	7	1268761680		etape:execution
+p123-t221	15	7	1268761680		
 p123-t221	15	8	1268761680		
 p123-t221	16	4	144288605		
+p123-t221	16	5	144288605		fonds-de-concours:inclus
 p123-t221	16	7	144538605		
-p123-t221	17	4	129832767		etape:execution
+p123-t221	16	8	144538605		fonds-de-concours:inclus
+p123-t221	17	4	129832767		
 p123-t221	17	5	129832767		
-p123-t221	17	7	130680561		etape:execution
+p123-t221	17	7	130680561		
 p123-t221	17	8	130680561		
 p123-t221	18	4	5255194187		
+p123-t221	18	5	5302734187		fonds-de-concours:inclus
 p123-t221	18	7	5276194187		
-p123-t221	21	4	5337269957		etape:execution
+p123-t221	18	8	5323734187		fonds-de-concours:inclus
+p123-t221	21	4	5337269957		
 p123-t221	21	5	5337269957		
-p123-t221	21	7	5348479662		etape:execution
+p123-t221	21	7	5348479662		
 p123-t221	21	8	5348479662		
 p166-t254	*	*			budget:budget-general exercice:2008 grandeur:ae mission:travail-et-emploi programme:p111 unite:euro
 p166-t254	*	3			titre:t2
 p166-t254	*	4			titre:t3
 p166-t254	*	5			titre:t6
-p166-t254	0	*			action:p111-01 etape:lfi
+p166-t254	*	7			etape:lfi fonds-de-concours:inclus
+p166-t254	0	*			action:p111-01
 p166-t254	1	*			action:p111-01 etape:execution
-p166-t254	2	*			action:p111-02 etape:lfi
+p166-t254	2	*			action:p111-02
 p166-t254	3	*			action:p111-02 etape:execution
-p166-t254	4	*			action:p111-03 etape:lfi
+p166-t254	4	*			action:p111-03
 p166-t254	5	*			action:p111-03 etape:execution
-p166-t254	7	*			etape:lfi
 p166-t254	11	*			etape:execution
-p166-t254	0	4	21727604		
-p166-t254	0	5	8400000		
-p166-t254	0	6	30127604		
+p166-t254	0	4	21727604		etape:lfi
+p166-t254	0	5	8400000		etape:lfi
+p166-t254	0	6	30127604		etape:lfi
+p166-t254	0	7	30127604		
 p166-t254	1	4	22422169		
 p166-t254	1	5	5966161		
 p166-t254	1	6	28388330		
-p166-t254	2	3	4000000		
-p166-t254	2	4	36320390		
-p166-t254	2	5	13650000		
-p166-t254	2	6	53970390		
+p166-t254	2	3	4000000		etape:lfi
+p166-t254	2	4	36320390		etape:lfi
+p166-t254	2	5	13650000		etape:lfi
+p166-t254	2	6	53970390		etape:lfi
+p166-t254	2	7	53970390		
 p166-t254	3	3	3579551		
 p166-t254	3	4	28880756		
 p166-t254	3	5	15191025		
 p166-t254	3	6	47651332		
-p166-t254	4	5	83158672		
-p166-t254	4	6	83158672		
+p166-t254	4	5	83158672		etape:lfi
+p166-t254	4	6	83158672		etape:lfi
+p166-t254	4	7	83158672		
 p166-t254	5	4	188475		
 p166-t254	5	5	82240049		
 p166-t254	5	6	82428524		
-p166-t254	7	3	4000000		
-p166-t254	7	4	58047994		
-p166-t254	7	5	105208672		
-p166-t254	7	6	167256666		
+p166-t254	7	3	4000000		etape:lfi
+p166-t254	7	4	58047994		etape:lfi
+p166-t254	7	5	105208672		etape:lfi
+p166-t254	7	6	167256666		etape:lfi
+p166-t254	7	7	167256666		
 p166-t254	11	3	3579551		
 p166-t254	11	4	51491400		
 p166-t254	11	5	103397235		
@@ -532,144 +1055,240 @@ p166-t502	*	*			budget:budget-general exercice:2008 grandeur:cp mission:travail-
 p166-t502	*	3			titre:t2
 p166-t502	*	4			titre:t3
 p166-t502	*	5			titre:t6
-p166-t502	0	*			action:p111-01 etape:lfi
+p166-t502	*	7			etape:lfi fonds-de-concours:inclus
+p166-t502	0	*			action:p111-01
 p166-t502	1	*			action:p111-01 etape:execution
-p166-t502	2	*			action:p111-02 etape:lfi
+p166-t502	2	*			action:p111-02
 p166-t502	3	*			action:p111-02 etape:execution
-p166-t502	4	*			action:p111-03 etape:lfi
+p166-t502	4	*			action:p111-03
 p166-t502	5	*			action:p111-03 etape:execution
-p166-t502	7	*			etape:lfi
 p166-t502	11	*			etape:execution
-p166-t502	0	4	21727604		
-p166-t502	0	5	6570000		
-p166-t502	0	6	28297604		
+p166-t502	0	4	21727604		etape:lfi
+p166-t502	0	5	6570000		etape:lfi
+p166-t502	0	6	28297604		etape:lfi
+p166-t502	0	7	28297604		
 p166-t502	1	4	22506607		
 p166-t502	1	5	5972611		
 p166-t502	1	6	28479218		
-p166-t502	2	3	4000000		
-p166-t502	2	4	51220390		
-p166-t502	2	5	13600000		
-p166-t502	2	6	68820390		
+p166-t502	2	3	4000000		etape:lfi
+p166-t502	2	4	51220390		etape:lfi
+p166-t502	2	5	13600000		etape:lfi
+p166-t502	2	6	68820390		etape:lfi
+p166-t502	2	7	68820390		
 p166-t502	3	3	3579551		
 p166-t502	3	4	39522553		
 p166-t502	3	5	16393784		
 p166-t502	3	6	59495888		
-p166-t502	4	5	29858672		
-p166-t502	4	6	29858672		
+p166-t502	4	5	29858672		etape:lfi
+p166-t502	4	6	29858672		etape:lfi
+p166-t502	4	7	29858672		
 p166-t502	5	4	228864		
 p166-t502	5	5	29089895		
 p166-t502	5	6	29318759		
-p166-t502	7	3	4000000		
-p166-t502	7	4	72947994		
-p166-t502	7	5	50028672		
-p166-t502	7	6	126976666		
+p166-t502	7	3	4000000		etape:lfi
+p166-t502	7	4	72947994		etape:lfi
+p166-t502	7	5	50028672		etape:lfi
+p166-t502	7	6	126976666		etape:lfi
+p166-t502	7	7	126976666		
 p166-t502	11	3	3579551		
 p166-t502	11	4	62258024		
 p166-t502	11	5	51456290		
 p166-t502	11	6	117293865		
+p167-t255	*	*			budget:budget-general exercice:2007 grandeur:ae mission:travail-et-emploi programme:p111 unite:euro
+p167-t255	*	3			titre:t3
+p167-t255	*	4			titre:t6
+p167-t255	*	5			etape:lfi
+p167-t255	0	*			action:p111-01
+p167-t255	1	*			action:p111-01 etape:execution
+p167-t255	2	*			action:p111-02
+p167-t255	3	*			action:p111-02 etape:execution
+p167-t255	4	*			action:p111-03
+p167-t255	5	*			action:p111-03 etape:execution
+p167-t255	8	*			etape:execution
+p167-t255	0	3	22350000		etape:lfi
+p167-t255	0	4	10888221		etape:lfi
+p167-t255	0	5	33238221		
+p167-t255	0	6	33288221		etape:lfi fonds-de-concours:inclus
+p167-t255	1	3	21559839		
+p167-t255	1	4	6524467		
+p167-t255	1	6	28084306		
+p167-t255	2	3	15120000		etape:lfi
+p167-t255	2	4	9620221		etape:lfi
+p167-t255	2	5	24740221		
+p167-t255	2	6	24740221		etape:lfi fonds-de-concours:inclus
+p167-t255	3	3	12135255		
+p167-t255	3	4	8194749		
+p167-t255	3	6	20330004		
+p167-t255	4	4	4428221		etape:lfi
+p167-t255	4	5	4428221		
+p167-t255	4	6	4428221		etape:lfi fonds-de-concours:inclus
+p167-t255	5	3	333135		
+p167-t255	5	4	2784299		
+p167-t255	5	6	3117434		
+p167-t255	7	3	37470000		etape:lfi
+p167-t255	7	4	24936663		etape:lfi
+p167-t255	7	5	62406663		
+p167-t255	7	6	62456663		etape:lfi fonds-de-concours:inclus
+p167-t255	8	3	34028229		
+p167-t255	8	4	17503515		
+p167-t255	8	6	51531744		
+p167-t464	*	*			budget:budget-general exercice:2007 grandeur:cp mission:travail-et-emploi programme:p111 unite:euro
+p167-t464	*	3			titre:t3
+p167-t464	*	4			titre:t6
+p167-t464	*	5			etape:lfi
+p167-t464	0	*			action:p111-01
+p167-t464	1	*			action:p111-01 etape:execution
+p167-t464	2	*			action:p111-02
+p167-t464	3	*			action:p111-02 etape:execution
+p167-t464	4	*			action:p111-03
+p167-t464	5	*			action:p111-03 etape:execution
+p167-t464	8	*			etape:execution
+p167-t464	0	3	22350000		etape:lfi
+p167-t464	0	4	8068221		etape:lfi
+p167-t464	0	5	30418221		
+p167-t464	0	6	30468221		etape:lfi fonds-de-concours:inclus
+p167-t464	1	3	21698298		
+p167-t464	1	4	7287763		
+p167-t464	1	6	28986061		
+p167-t464	2	3	13000000		etape:lfi
+p167-t464	2	4	9370221		etape:lfi
+p167-t464	2	5	22370221		
+p167-t464	2	6	22370221		etape:lfi fonds-de-concours:inclus
+p167-t464	3	3	7411277		
+p167-t464	3	4	7129152		
+p167-t464	3	6	14540429		
+p167-t464	4	4	30038221		etape:lfi
+p167-t464	4	5	30038221		
+p167-t464	4	6	30038221		etape:lfi fonds-de-concours:inclus
+p167-t464	5	3	399339		
+p167-t464	5	4	28063262		
+p167-t464	5	6	28462601		
+p167-t464	7	3	35350000		etape:lfi
+p167-t464	7	4	47476663		etape:lfi
+p167-t464	7	5	82826663		
+p167-t464	7	6	82876663		etape:lfi fonds-de-concours:inclus
+p167-t464	8	3	29508914		
+p167-t464	8	4	42480177		
+p167-t464	8	6	71989091		
 p184-t221	*	*			budget:budget-general exercice:2008 mission:travail-et-emploi programme:p111 unite:euro
 p184-t221	*	3			grandeur:ae titre:t2
 p184-t221	*	4			grandeur:ae titre:hors-t2
-p184-t221	*	5			etape:execution grandeur:ae
+p184-t221	*	5			grandeur:ae
 p184-t221	*	6			grandeur:cp titre:t2
 p184-t221	*	7			grandeur:cp titre:hors-t2
-p184-t221	*	8			etape:execution grandeur:cp
+p184-t221	*	8			grandeur:cp
 p184-t221	0	*			action:p111-01 etape:lfi
-p184-t221	1	*			action:p111-01
+p184-t221	1	*			action:p111-01 etape:execution
 p184-t221	2	*			action:p111-02 etape:lfi
-p184-t221	3	*			action:p111-02
+p184-t221	3	*			action:p111-02 etape:execution
 p184-t221	4	*			action:p111-03 etape:lfi
-p184-t221	5	*			action:p111-03
+p184-t221	5	*			action:p111-03 etape:execution
 p184-t221	7	*			etape:lfi
+p184-t221	10	*			etape:execution
 p184-t221	0	4	30127604		
+p184-t221	0	5	30127604		fonds-de-concours:inclus
 p184-t221	0	7	28297604		
-p184-t221	1	4	28388330		etape:execution
+p184-t221	0	8	28297604		fonds-de-concours:inclus
+p184-t221	1	4	28388330		
 p184-t221	1	5	28388330		
-p184-t221	1	7	28479218		etape:execution
+p184-t221	1	7	28479218		
 p184-t221	1	8	28479218		
 p184-t221	2	3	4000000		
 p184-t221	2	4	49970390		
+p184-t221	2	5	53970390		fonds-de-concours:inclus
 p184-t221	2	6	4000000		
 p184-t221	2	7	64820390		
-p184-t221	3	3	3579551		etape:execution
-p184-t221	3	4	44071781		etape:execution
+p184-t221	2	8	68820390		fonds-de-concours:inclus
+p184-t221	3	3	3579551		
+p184-t221	3	4	44071781		
 p184-t221	3	5	47651332		
-p184-t221	3	6	3579551		etape:execution
-p184-t221	3	7	55916337		etape:execution
+p184-t221	3	6	3579551		
+p184-t221	3	7	55916337		
 p184-t221	3	8	59495888		
 p184-t221	4	4	83158672		
+p184-t221	4	5	83158672		fonds-de-concours:inclus
 p184-t221	4	7	29858672		
-p184-t221	5	4	82428524		etape:execution
+p184-t221	4	8	29858672		fonds-de-concours:inclus
+p184-t221	5	4	82428524		
 p184-t221	5	5	82428524		
-p184-t221	5	7	29318759		etape:execution
+p184-t221	5	7	29318759		
 p184-t221	5	8	29318759		
 p184-t221	7	3	4000000		
 p184-t221	7	4	163256666		
+p184-t221	7	5	167256666		fonds-de-concours:inclus
 p184-t221	7	6	4000000		
 p184-t221	7	7	122976666		
-p184-t221	10	3	3579551		etape:execution
-p184-t221	10	4	154888635		etape:execution
+p184-t221	7	8	126976666		fonds-de-concours:inclus
+p184-t221	10	3	3579551		
+p184-t221	10	4	154888635		
 p184-t221	10	5	158468186		
-p184-t221	10	6	3579551		etape:execution
-p184-t221	10	7	113714314		etape:execution
+p184-t221	10	6	3579551		
+p184-t221	10	7	113714314		
 p184-t221	10	8	117293865		
 p206-t254	*	*			budget:budget-general exercice:2008 grandeur:ae mission:travail-et-emploi programme:p155 unite:euro
 p206-t254	*	3			titre:t2
 p206-t254	*	4			titre:t3
 p206-t254	*	5			titre:t5
 p206-t254	*	6			titre:t6
-p206-t254	0	*			action:p155-02 etape:lfi
+p206-t254	*	8			etape:lfi fonds-de-concours:inclus
+p206-t254	0	*			action:p155-02
 p206-t254	1	*			action:p155-02 etape:execution
-p206-t254	2	*			action:p155-03 etape:lfi
+p206-t254	2	*			action:p155-03
 p206-t254	3	*			action:p155-03 etape:execution
-p206-t254	4	*			action:p155-04 etape:lfi
+p206-t254	4	*			action:p155-04
 p206-t254	5	*			action:p155-04 etape:execution
-p206-t254	6	*			action:p155-05 etape:lfi
+p206-t254	6	*			action:p155-05
 p206-t254	7	*			action:p155-05 etape:execution
-p206-t254	8	*			action:p155-06 etape:lfi
+p206-t254	8	*			action:p155-06
 p206-t254	9	*			action:p155-06 etape:execution
-p206-t254	10	*			action:p155-07 etape:lfi
+p206-t254	10	*			action:p155-07
 p206-t254	11	*			action:p155-07 etape:execution
-p206-t254	12	*			etape:lfi
 p206-t254	16	*			etape:execution
-p206-t254	0	3	108129847		
-p206-t254	0	7	108129847		
+p206-t254	0	3	108129847		etape:lfi
+p206-t254	0	7	108129847		etape:lfi
+p206-t254	0	8	108129847		
 p206-t254	1	3	99904073		
 p206-t254	1	7	99904073		
-p206-t254	2	3	81667775		
-p206-t254	2	7	81667775		
+p206-t254	2	3	81667775		etape:lfi
+p206-t254	2	7	81667775		etape:lfi
+p206-t254	2	8	81667775		
 p206-t254	3	3	73880549		
 p206-t254	3	7	73880549		
-p206-t254	4	3	191798942		
-p206-t254	4	7	191798942		
+p206-t254	4	3	191798942		etape:lfi
+p206-t254	4	7	191798942		etape:lfi
+p206-t254	4	8	191798942		
 p206-t254	5	3	196969631		
 p206-t254	5	7	196969631		
-p206-t254	6	3	128236797		
-p206-t254	6	4	190326733		
-p206-t254	6	5	18108902		
-p206-t254	6	6	4008273		
-p206-t254	6	7	340680705		
+p206-t254	6	3	128236797		etape:lfi
+p206-t254	6	4	190326733		etape:lfi
+p206-t254	6	5	18108902		etape:lfi
+p206-t254	6	6	4008273		etape:lfi
+p206-t254	6	7	340680705		etape:lfi
+p206-t254	6	8	340980705		
 p206-t254	7	3	135938033		
 p206-t254	7	4	161576388		
 p206-t254	7	5	12425052		
 p206-t254	7	6	8162162		
 p206-t254	7	7	318101635		
-p206-t254	8	3	19392946		
-p206-t254	8	4	17678000		
-p206-t254	8	7	37070946		
+p206-t254	8	3	19392946		etape:lfi
+p206-t254	8	4	17678000		etape:lfi
+p206-t254	8	7	37070946		etape:lfi
+p206-t254	8	8	37070946		
 p206-t254	9	3	21070170		
 p206-t254	9	4	16608343		
 p206-t254	9	7	37678513		
-p206-t254	10	3	0		
-p206-t254	10	7	0		
+p206-t254	10	3	0		etape:lfi
+p206-t254	10	7	0		etape:lfi
+p206-t254	10	8	10200000		
 p206-t254	11	4	8991700		
 p206-t254	11	6	1890		
 p206-t254	11	7	8993590		
-p206-t254	12	3	529226307		
-p206-t254	12	4	208004733		
-p206-t254	12	5	18108902		
-p206-t254	12	6	4008273		
-p206-t254	12	7	759348215		
+p206-t254	12	3	529226307		etape:lfi
+p206-t254	12	4	208004733		etape:lfi
+p206-t254	12	5	18108902		etape:lfi
+p206-t254	12	6	4008273		etape:lfi
+p206-t254	12	7	759348215		etape:lfi
+p206-t254	12	8	769848215		
 p206-t254	16	3	527762456		
 p206-t254	16	4	187176431		
 p206-t254	16	5	12425052		
@@ -680,148 +1299,310 @@ p207-t254	*	3			titre:t2
 p207-t254	*	4			titre:t3
 p207-t254	*	5			titre:t5
 p207-t254	*	6			titre:t6
-p207-t254	0	*			action:p155-02 etape:lfi
+p207-t254	*	8			etape:lfi fonds-de-concours:inclus
+p207-t254	0	*			action:p155-02
 p207-t254	1	*			action:p155-02 etape:execution
-p207-t254	2	*			action:p155-03 etape:lfi
+p207-t254	2	*			action:p155-03
 p207-t254	3	*			action:p155-03 etape:execution
-p207-t254	4	*			action:p155-04 etape:lfi
+p207-t254	4	*			action:p155-04
 p207-t254	5	*			action:p155-04 etape:execution
-p207-t254	6	*			action:p155-05 etape:lfi
+p207-t254	6	*			action:p155-05
 p207-t254	7	*			action:p155-05 etape:execution
-p207-t254	8	*			action:p155-06 etape:lfi
+p207-t254	8	*			action:p155-06
 p207-t254	9	*			action:p155-06 etape:execution
-p207-t254	10	*			action:p155-07 etape:lfi
+p207-t254	10	*			action:p155-07
 p207-t254	11	*			action:p155-07 etape:execution
-p207-t254	12	*			etape:lfi
 p207-t254	16	*			etape:execution
-p207-t254	0	3	108129847		
-p207-t254	0	7	108129847		
+p207-t254	0	3	108129847		etape:lfi
+p207-t254	0	7	108129847		etape:lfi
+p207-t254	0	8	108129847		
 p207-t254	1	3	99904073		
 p207-t254	1	7	99904073		
-p207-t254	2	3	81667775		
-p207-t254	2	7	81667775		
+p207-t254	2	3	81667775		etape:lfi
+p207-t254	2	7	81667775		etape:lfi
+p207-t254	2	8	81667775		
 p207-t254	3	3	73880549		
 p207-t254	3	7	73880549		
-p207-t254	4	3	191798942		
-p207-t254	4	7	191798942		
+p207-t254	4	3	191798942		etape:lfi
+p207-t254	4	7	191798942		etape:lfi
+p207-t254	4	8	191798942		
 p207-t254	5	3	196969631		
 p207-t254	5	7	196969631		
-p207-t254	6	3	128236797		
-p207-t254	6	4	165411037		
-p207-t254	6	5	15062598		
-p207-t254	6	6	4008273		
-p207-t254	6	7	312718705		
+p207-t254	6	3	128236797		etape:lfi
+p207-t254	6	4	165411037		etape:lfi
+p207-t254	6	5	15062598		etape:lfi
+p207-t254	6	6	4008273		etape:lfi
+p207-t254	6	7	312718705		etape:lfi
+p207-t254	6	8	313018705		
 p207-t254	7	3	135938033		
 p207-t254	7	4	157974610		
 p207-t254	7	5	10064213		
 p207-t254	7	6	9502982		
 p207-t254	7	7	313479838		
-p207-t254	8	3	19392946		
-p207-t254	8	4	17878000		
-p207-t254	8	7	37270946		
+p207-t254	8	3	19392946		etape:lfi
+p207-t254	8	4	17878000		etape:lfi
+p207-t254	8	7	37270946		etape:lfi
+p207-t254	8	8	37270946		
 p207-t254	9	3	21070170		
 p207-t254	9	4	16828186		
 p207-t254	9	7	37898356		
-p207-t254	10	3	0		
-p207-t254	10	7	0		
+p207-t254	10	3	0		etape:lfi
+p207-t254	10	7	0		etape:lfi
+p207-t254	10	8	10200000		
 p207-t254	11	4	7171679		
 p207-t254	11	6	0		
 p207-t254	11	7	7171679		
-p207-t254	12	3	529226307		
-p207-t254	12	4	183289037		
-p207-t254	12	5	15062598		
-p207-t254	12	6	4008273		
-p207-t254	12	7	731586215		
+p207-t254	12	3	529226307		etape:lfi
+p207-t254	12	4	183289037		etape:lfi
+p207-t254	12	5	15062598		etape:lfi
+p207-t254	12	6	4008273		etape:lfi
+p207-t254	12	7	731586215		etape:lfi
+p207-t254	12	8	742086215		
 p207-t254	16	3	527762456		
 p207-t254	16	4	181974475		
 p207-t254	16	5	10064213		
 p207-t254	16	6	9502982		
 p207-t254	16	7	729304126		
+p208-t255	*	*			budget:budget-general exercice:2007 grandeur:ae mission:travail-et-emploi programme:p155 unite:euro
+p208-t255	*	3			titre:t2
+p208-t255	*	4			titre:t3
+p208-t255	*	5			titre:t5
+p208-t255	*	6			titre:t6
+p208-t255	*	7			etape:lfi
+p208-t255	0	*			action:p155-01
+p208-t255	1	*			action:p155-02
+p208-t255	2	*			action:p155-02 etape:execution
+p208-t255	3	*			action:p155-03
+p208-t255	4	*			action:p155-03 etape:execution
+p208-t255	5	*			action:p155-04
+p208-t255	6	*			action:p155-04 etape:execution
+p208-t255	7	*			action:p155-05
+p208-t255	8	*			action:p155-05 etape:execution
+p208-t255	9	*			action:p155-06
+p208-t255	10	*			action:p155-06 etape:execution
+p208-t255	12	*			action:p155-07 etape:execution
+p208-t255	14	*			etape:execution
+p208-t255	0	3	25309982		etape:lfi
+p208-t255	0	7	25309982		
+p208-t255	0	8	25309982		etape:lfi fonds-de-concours:inclus
+p208-t255	1	3	110744521		etape:lfi
+p208-t255	1	7	110744521		
+p208-t255	1	8	110744521		etape:lfi fonds-de-concours:inclus
+p208-t255	2	3	100060153		
+p208-t255	2	8	100060153		
+p208-t255	3	3	68240838		etape:lfi
+p208-t255	3	7	68240838		
+p208-t255	3	8	68240838		etape:lfi fonds-de-concours:inclus
+p208-t255	4	3	77617287		
+p208-t255	4	8	77617287		
+p208-t255	5	3	181524391		etape:lfi
+p208-t255	5	7	181524391		
+p208-t255	5	8	181524391		etape:lfi fonds-de-concours:inclus
+p208-t255	6	3	178083423		
+p208-t255	6	8	178083423		
+p208-t255	7	3	129487961		etape:lfi
+p208-t255	7	4	200388971		etape:lfi
+p208-t255	7	5	14908470		etape:lfi
+p208-t255	7	6	1058569		etape:lfi
+p208-t255	7	7	345843971		
+p208-t255	7	8	345843971		etape:lfi fonds-de-concours:inclus
+p208-t255	8	3	133705627		
+p208-t255	8	4	160865987		
+p208-t255	8	5	11209130		
+p208-t255	8	6	5698491		
+p208-t255	8	8	311479235		
+p208-t255	9	3	19108609		etape:lfi
+p208-t255	9	4	17681193		etape:lfi
+p208-t255	9	7	36789802		
+p208-t255	9	8	36789802		etape:lfi fonds-de-concours:inclus
+p208-t255	10	3	20440857		
+p208-t255	10	4	15873507		
+p208-t255	10	6	3086		
+p208-t255	10	8	36317450		
+p208-t255	11	8	53000000		action:p155-07 etape:lfi fonds-de-concours:inclus
+p208-t255	12	4	5809597		
+p208-t255	12	6	722760		
+p208-t255	12	8	6532357		
+p208-t255	13	3	534416302		etape:lfi
+p208-t255	13	4	218070164		etape:lfi
+p208-t255	13	5	14908470		etape:lfi
+p208-t255	13	6	1058569		etape:lfi
+p208-t255	13	7	768453505		
+p208-t255	13	8	821453505		etape:lfi fonds-de-concours:inclus
+p208-t255	14	3	509907347		
+p208-t255	14	4	182549091		
+p208-t255	14	5	11209130		
+p208-t255	14	6	6424337		
+p208-t255	14	8	710089905		
+p209-t254	*	*			budget:budget-general exercice:2007 grandeur:cp mission:travail-et-emploi programme:p155 unite:euro
+p209-t254	*	3			titre:t2
+p209-t254	*	4			titre:t3
+p209-t254	*	5			titre:t5
+p209-t254	*	6			titre:t6
+p209-t254	*	7			etape:lfi
+p209-t254	0	*			action:p155-01
+p209-t254	1	*			action:p155-02
+p209-t254	2	*			action:p155-02 etape:execution
+p209-t254	3	*			action:p155-03
+p209-t254	4	*			action:p155-03 etape:execution
+p209-t254	5	*			action:p155-04
+p209-t254	6	*			action:p155-04 etape:execution
+p209-t254	7	*			action:p155-05
+p209-t254	8	*			action:p155-05 etape:execution
+p209-t254	9	*			action:p155-06
+p209-t254	10	*			action:p155-06 etape:execution
+p209-t254	12	*			action:p155-07 etape:execution
+p209-t254	14	*			etape:execution
+p209-t254	0	3	25309982		etape:lfi
+p209-t254	0	7	25309982		
+p209-t254	0	8	25309982		etape:lfi fonds-de-concours:inclus
+p209-t254	1	3	110744521		etape:lfi
+p209-t254	1	7	110744521		
+p209-t254	1	8	110744521		etape:lfi fonds-de-concours:inclus
+p209-t254	2	3	100060153		
+p209-t254	2	8	100060153		
+p209-t254	3	3	68240838		etape:lfi
+p209-t254	3	7	68240838		
+p209-t254	3	8	68240838		etape:lfi fonds-de-concours:inclus
+p209-t254	4	3	77617287		
+p209-t254	4	8	77617287		
+p209-t254	5	3	181524391		etape:lfi
+p209-t254	5	7	181524391		
+p209-t254	5	8	181524391		etape:lfi fonds-de-concours:inclus
+p209-t254	6	3	178083423		
+p209-t254	6	8	178083423		
+p209-t254	7	3	129487961		etape:lfi
+p209-t254	7	4	169819167		etape:lfi
+p209-t254	7	5	17716274		etape:lfi
+p209-t254	7	6	1058569		etape:lfi
+p209-t254	7	7	318081971		
+p209-t254	7	8	318081971		etape:lfi fonds-de-concours:inclus
+p209-t254	8	3	133705627		
+p209-t254	8	4	154416638		
+p209-t254	8	5	15076666		
+p209-t254	8	6	6836795		
+p209-t254	8	8	310035726		
+p209-t254	9	3	19108609		etape:lfi
+p209-t254	9	4	17381193		etape:lfi
+p209-t254	9	7	36489802		
+p209-t254	9	8	36489802		etape:lfi fonds-de-concours:inclus
+p209-t254	10	3	20440857		
+p209-t254	10	4	15412297		
+p209-t254	10	8	35853154		
+p209-t254	11	8	53000000		action:p155-07 etape:lfi fonds-de-concours:inclus
+p209-t254	12	4	4593514		
+p209-t254	12	8	4593514		
+p209-t254	13	3	534416302		etape:lfi
+p209-t254	13	4	187200360		etape:lfi
+p209-t254	13	5	17716274		etape:lfi
+p209-t254	13	6	1058569		etape:lfi
+p209-t254	13	7	740391505		
+p209-t254	13	8	793391505		etape:lfi fonds-de-concours:inclus
+p209-t254	14	3	509907347		
+p209-t254	14	4	174422449		
+p209-t254	14	5	15076666		
+p209-t254	14	6	6836795		
+p209-t254	14	8	706243257		
 p223-t221	*	*			budget:budget-general exercice:2008 mission:travail-et-emploi programme:p155 unite:euro
 p223-t221	*	3			grandeur:ae titre:t2
 p223-t221	*	4			grandeur:ae titre:hors-t2
-p223-t221	*	5			etape:execution grandeur:ae
+p223-t221	*	5			grandeur:ae
 p223-t221	*	6			grandeur:cp titre:t2
 p223-t221	*	7			grandeur:cp titre:hors-t2
-p223-t221	*	8			etape:execution grandeur:cp
+p223-t221	*	8			grandeur:cp
 p223-t221	0	*			action:p155-02 etape:lfi
-p223-t221	1	*			action:p155-02
+p223-t221	1	*			action:p155-02 etape:execution
 p223-t221	2	*			action:p155-03 etape:lfi
-p223-t221	3	*			action:p155-03
+p223-t221	3	*			action:p155-03 etape:execution
 p223-t221	4	*			action:p155-04 etape:lfi
-p223-t221	5	*			action:p155-04
+p223-t221	5	*			action:p155-04 etape:execution
 p223-t221	6	*			action:p155-05 etape:lfi
-p223-t221	7	*			action:p155-05
+p223-t221	7	*			action:p155-05 etape:execution
 p223-t221	8	*			action:p155-06 etape:lfi
-p223-t221	9	*			action:p155-06
+p223-t221	9	*			action:p155-06 etape:execution
 p223-t221	10	*			action:p155-07 etape:lfi
-p223-t221	11	*			action:p155-07
+p223-t221	11	*			action:p155-07 etape:execution
 p223-t221	12	*			etape:lfi
+p223-t221	15	*			etape:execution
 p223-t221	0	3	108129847		
 p223-t221	0	4	0		
+p223-t221	0	5	108129847		fonds-de-concours:inclus
 p223-t221	0	6	108129847		
 p223-t221	0	7	0		
-p223-t221	1	3	99904073		etape:execution
-p223-t221	1	4	0		etape:execution
+p223-t221	0	8	108129847		fonds-de-concours:inclus
+p223-t221	1	3	99904073		
+p223-t221	1	4	0		
 p223-t221	1	5	99904073		
-p223-t221	1	6	99904073		etape:execution
-p223-t221	1	7	0		etape:execution
+p223-t221	1	6	99904073		
+p223-t221	1	7	0		
 p223-t221	1	8	99904073		
 p223-t221	2	3	81667775		
 p223-t221	2	4	0		
+p223-t221	2	5	81667775		fonds-de-concours:inclus
 p223-t221	2	6	81667775		
 p223-t221	2	7	0		
-p223-t221	3	3	73880549		etape:execution
-p223-t221	3	4	0		etape:execution
+p223-t221	2	8	81667775		fonds-de-concours:inclus
+p223-t221	3	3	73880549		
+p223-t221	3	4	0		
 p223-t221	3	5	73880549		
-p223-t221	3	6	73880549		etape:execution
-p223-t221	3	7	0		etape:execution
+p223-t221	3	6	73880549		
+p223-t221	3	7	0		
 p223-t221	3	8	73880549		
 p223-t221	4	3	191798942		
 p223-t221	4	4	0		
+p223-t221	4	5	191798942		fonds-de-concours:inclus
 p223-t221	4	6	191798942		
 p223-t221	4	7	0		
-p223-t221	5	3	196969631		etape:execution
-p223-t221	5	4	0		etape:execution
+p223-t221	4	8	191798942		fonds-de-concours:inclus
+p223-t221	5	3	196969631		
+p223-t221	5	4	0		
 p223-t221	5	5	196969631		
-p223-t221	5	6	196969631		etape:execution
-p223-t221	5	7	0		etape:execution
+p223-t221	5	6	196969631		
+p223-t221	5	7	0		
 p223-t221	5	8	196969631		
 p223-t221	6	3	128236797		
 p223-t221	6	4	212443908		
+p223-t221	6	5	340980705		fonds-de-concours:inclus
 p223-t221	6	6	128236797		
 p223-t221	6	7	184481908		
-p223-t221	7	3	135938033		etape:execution
-p223-t221	7	4	182163602		etape:execution
+p223-t221	6	8	313018705		fonds-de-concours:inclus
+p223-t221	7	3	135938033		
+p223-t221	7	4	182163602		
 p223-t221	7	5	318101635		
-p223-t221	7	6	135938033		etape:execution
-p223-t221	7	7	177541805		etape:execution
+p223-t221	7	6	135938033		
+p223-t221	7	7	177541805		
 p223-t221	7	8	313479838		
 p223-t221	8	3	19392946		
 p223-t221	8	4	17678000		
+p223-t221	8	5	37070946		fonds-de-concours:inclus
 p223-t221	8	6	19392946		
 p223-t221	8	7	17878000		
-p223-t221	9	3	21070170		etape:execution
-p223-t221	9	4	16608343		etape:execution
+p223-t221	8	8	37270946		fonds-de-concours:inclus
+p223-t221	9	3	21070170		
+p223-t221	9	4	16608343		
 p223-t221	9	5	37678513		
-p223-t221	9	6	21070170		etape:execution
-p223-t221	9	7	16828186		etape:execution
+p223-t221	9	6	21070170		
+p223-t221	9	7	16828186		
 p223-t221	9	8	37898356		
 p223-t221	10	3	0		
 p223-t221	10	4	0		
+p223-t221	10	5	10200000		fonds-de-concours:inclus
 p223-t221	10	6	0		
 p223-t221	10	7	0		
-p223-t221	11	4	8993590		etape:execution
+p223-t221	10	8	10200000		fonds-de-concours:inclus
+p223-t221	11	4	8993590		
 p223-t221	11	5	8993590		
-p223-t221	11	7	7171679		etape:execution
+p223-t221	11	7	7171679		
 p223-t221	11	8	7171679		
 p223-t221	12	3	529226307		
 p223-t221	12	4	230121908		
+p223-t221	12	5	769848215		fonds-de-concours:inclus
 p223-t221	12	6	529226307		
 p223-t221	12	7	202359908		
-p223-t221	15	3	527762456		etape:execution
-p223-t221	15	4	207765535		etape:execution
+p223-t221	12	8	742086215		fonds-de-concours:inclus
+p223-t221	15	3	527762456		
+p223-t221	15	4	207765535		
 p223-t221	15	5	735527991		
-p223-t221	15	6	527762456		etape:execution
-p223-t221	15	7	201541670		etape:execution
+p223-t221	15	6	527762456		
+p223-t221	15	7	201541670		
 p223-t221	15	8	729304126		
