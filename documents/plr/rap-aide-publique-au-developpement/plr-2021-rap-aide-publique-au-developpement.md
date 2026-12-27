@@ -3471,13 +3471,13 @@ Compte-tenu des engagements pluriannuels portés par le P209 — principalement 
 
 #### ACTION 02 – Coopération bilatérale
 
-<!-- tableau id=p113-t213 pages=113 -->
+<!-- tableau id=p113-t213 pages=113 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 02 – Coopération bilatérale
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 02 – Coopération bilatérale |  | 1 527 463 575 | 1 527 463 575 |  | 1 227 076 991 | 1 227 076 991 |
-|  |  | 1 420 091 969 | 1 420 091 969 |  | 1 165 731 319 | 1 165 731 319 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 02 – Coopération bilatérale | Prévision LFI y.c. FdC et AdP |  | 1 527 463 575 | 1 527 463 575 |  | 1 227 076 991 | 1 227 076 991 |
+| + | Réalisation |  | 1 420 091 969 | 1 420 091 969 |  | 1 165 731 319 | 1 165 731 319 |
 <!-- /tableau -->
 
 ##### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -4294,13 +4294,13 @@ Les autres projets retenus ont porté principalement sur le soutien à la Franco
 
 #### ACTION 05 – Coopération multilatérale
 
-<!-- tableau id=p133-t571 pages=133 -->
+<!-- tableau id=p133-t571 pages=133 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 05 – Coopération multilatérale
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 05 – Coopération multilatérale |  | 367 846 002 | 367 846 002 |  | 373 228 885 | 373 228 885 |
-|  |  | 753 318 955 | 753 318 955 |  | 719 691 777 | 719 691 777 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 05 – Coopération multilatérale | Prévision LFI y.c. FdC et AdP |  | 367 846 002 | 367 846 002 |  | 373 228 885 | 373 228 885 |
+| + | Réalisation |  | 753 318 955 | 753 318 955 |  | 719 691 777 | 719 691 777 |
 <!-- /tableau -->
 
 ##### CONTRIBUTION AU PLAN DE RELANCE
@@ -4827,13 +4827,13 @@ En outre, le MEAE finance des postes de Volontaires des Nations unies (VNU), sp�
 
 #### ACTION 07 – Coopération communautaire
 
-<!-- tableau id=p149-t178 pages=149 -->
+<!-- tableau id=p149-t178 pages=149 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 07 – Coopération communautaire
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 07 – Coopération communautaire |  | 713 723 717 | 713 723 717 |  | 713 723 717 | 713 723 717 |
-|  |  | 659 534 717 | 659 534 717 |  | 659 534 717 | 659 534 717 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 07 – Coopération communautaire | Prévision LFI y.c. FdC et AdP |  | 713 723 717 | 713 723 717 |  | 713 723 717 | 713 723 717 |
+| + | Réalisation |  | 659 534 717 | 659 534 717 |  | 659 534 717 | 659 534 717 |
 <!-- /tableau -->
 
 Pour mémoire, le Fonds européen de développement (FED), créé en 1957, était jusqu’en 2021 le principal instrument de l'aide européenne au développement entre l'Union européenne (UE) à destination des 79 pays d'Afrique, des Caraïbes et du Pacifique (ACP). Son objectif principal est l'éradication de la pauvreté, le développement durable et l'intégration des pays ACP dans l'économie mondiale. Le FED, instrument hors budget de l’UE, est alimenté par des contributions volontaires des États Membres de l’UE. Son montant total s’élève à 30,5 Md€ pour la période 2014-2020 (11e FED). Avec une clé de contribution de 17,81 % (soit 5,43 Md€), la France est le deuxième contributeur au 11e
@@ -4901,13 +4901,13 @@ Les dépenses de personnel du P209 font l'objet d'une analyse supra, dans la par
 
 #### ACTION 09 – Actions de co-développement
 
-<!-- tableau id=p151-t161 pages=151 -->
+<!-- tableau id=p151-t161 pages=151 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 09 – Actions de co-développement
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 09 – Actions de co-développement |  |  | 0 |  |  | 0 |
-|  | 100 196 | 1 931 916 | 2 032 112 | 100 196 | 1 931 916 | 2 032 112 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 09 – Actions de co-développement | Prévision LFI y.c. FdC et AdP |  |  | 0 |  |  | 0 |
+| + | Réalisation | 100 196 | 1 931 916 | 2 032 112 | 100 196 | 1 931 916 | 2 032 112 |
 <!-- /tableau -->
 
 Les crédits mentionnés sur cette ligne correspondent à des erreurs d’imputation de dépenses qui ont été retraitées dans les rubriques correspondantes. Cette ligne ne fait plus l’objet d’une programmation de crédits et servait uniquement à finaliser d’anciens projets ; elle est supprimée.

@@ -2206,13 +2206,13 @@ Les recettes du compte financier 2012 sont arrêtées à hauteur d’un montant 
 
 ### DÉPENSES 2012 DE L’OPÉRATEUR PAR DESTINATION
 
-<!-- tableau id=p060-t455 pages=60 unite="(en milliers d’euros)" -->
+<!-- tableau id=p060-t455 pages=60 unite="(en milliers d’euros)" lignes=Prévision|Consommation -->
 Avertissement : Les dépenses 2012 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
 
-| Destination Prévision Consommation | Personnel | Fonctionnement | Intervention | Investissement | Total |
-| --- | --- | --- | --- | --- | --- |
-|  | 6 370 | 215 110 | 0 | 49 640 | 271 120 |
-|  | 5 992 | 213 711 | 0 | 31 740 | 251 443 |
+| Destination |  | Personnel | Fonctionnement | Intervention | Investissement | Total |
+| --- | --- | --- | --- | --- | --- | --- |
+|  | Prévision | 6 370 | 215 110 | 0 | 49 640 | 271 120 |
+| + | Consommation | 5 992 | 213 711 | 0 | 31 740 | 251 443 |
 <!-- /tableau -->
 
 ### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR

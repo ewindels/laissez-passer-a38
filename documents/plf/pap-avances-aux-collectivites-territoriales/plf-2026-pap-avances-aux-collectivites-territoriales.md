@@ -994,28 +994,24 @@ Le taux de remboursement projeté pour 2025 dépendra de l’évolution effectiv
 
 ##### AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p042-t266 pages=42 -->
+<!-- tableau id=p042-t266 pages=42 lignes="LFI 2025|PLF 2026" -->
 AUTORISATIONS D'ENGAGEMENT
 
-| Action / Sous-action | FdC et AdP attendus |
-| --- | --- |
-| LFI 2025 |  |
-| PLF 2026 |  |
-| Totaux | 0 |
-|  | 0 |
+| Action / Sous-action |  | FdC et AdP attendus |
+| --- | --- | --- |
+| Totaux | LFI 2025 | 0 |
+| + | PLF 2026 | 0 |
 <!-- /tableau -->
 
 ##### CREDITS DE PAIEMENTS
 
-<!-- tableau id=p042-t376 pages=42 -->
+<!-- tableau id=p042-t376 pages=42 lignes="LFI 2025|PLF 2026" -->
 CREDITS DE PAIEMENTS
 
-| Action / Sous-action | FdC et AdP attendus |
-| --- | --- |
-| LFI 2025 |  |
-| PLF 2026 |  |
-| Totaux | 0 |
-|  | 0 |
+| Action / Sous-action |  | FdC et AdP attendus |
+| --- | --- | --- |
+| Totaux | LFI 2025 | 0 |
+| + | PLF 2026 | 0 |
 <!-- /tableau -->
 
 <!-- p. 43 -->
@@ -1039,13 +1035,13 @@ PRESENTATION DES CREDITS PAR TITRE POUR 2025, 2026, 2027 ET 2028
 
 ##### PRESENTATION DES CREDITS PAR TITRE ET CATEGORIE POUR 2025 ET 2026
 
-<!-- tableau id=p043-t474 pages=43 -->
+<!-- tableau id=p043-t474 pages=43 lignes="LFI 2025|PLF 2026" -->
 PRESENTATION DES CREDITS PAR TITRE ET CATEGORIE POUR 2025 ET 2026
 
-| Titre / Catégorie LFI 2025 PLF 2026 | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
-| --- | --- | --- | --- | --- |
-| Totaux | 0 | 0 | 0 | 0 |
-|  | 0 | 0 | 0 | 0 |
+| Titre / Catégorie |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- |
+| Totaux | LFI 2025 | 0 | 0 | 0 | 0 |
+| + | PLF 2026 | 0 | 0 | 0 | 0 |
 <!-- /tableau -->
 
 <!-- p. 44 -->

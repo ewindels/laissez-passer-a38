@@ -2931,28 +2931,28 @@ Présentation des crédits et des dépenses fiscales Programme n° 379
 
 ##### AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p093-t263 pages=93 -->
+<!-- tableau id=p093-t263 pages=93 lignes="LFI 2022|PLF 2023" -->
 AUTORISATIONS D'ENGAGEMENT
 
-| Action / Sous-action LFI 2022 PLF 2023 | Titre 3 Dépenses de fonctionnement | FdC et AdP attendus |
-| --- | --- | --- |
-| 02 – Ségur investissement du PNRR | 0 | 0 |
-|  | 1 930 400 000 | 0 |
-| Totaux | 0 | 0 |
-|  | 1 930 400 000 | 0 |
+| Action / Sous-action |  | Titre 3 Dépenses de fonctionnement | FdC et AdP attendus |
+| --- | --- | --- | --- |
+| 02 – Ségur investissement du PNRR | LFI 2022 | 0 | 0 |
+| + | PLF 2023 | 1 930 400 000 | 0 |
+| Totaux | LFI 2022 | 0 | 0 |
+| + | PLF 2023 | 1 930 400 000 | 0 |
 <!-- /tableau -->
 
 ##### CRÉDITS DE PAIEMENTS
 
-<!-- tableau id=p093-t398 pages=93 -->
+<!-- tableau id=p093-t398 pages=93 lignes="LFI 2022|PLF 2023" -->
 CRÉDITS DE PAIEMENTS
 
-| Action / Sous-action LFI 2022 PLF 2023 | Titre 3 Dépenses de fonctionnement | FdC et AdP attendus |
-| --- | --- | --- |
-| 02 – Ségur investissement du PNRR | 0 | 0 |
-|  | 1 930 400 000 | 0 |
-| Totaux | 0 | 0 |
-|  | 1 930 400 000 | 0 |
+| Action / Sous-action |  | Titre 3 Dépenses de fonctionnement | FdC et AdP attendus |
+| --- | --- | --- | --- |
+| 02 – Ségur investissement du PNRR | LFI 2022 | 0 | 0 |
+| + | PLF 2023 | 1 930 400 000 | 0 |
+| Totaux | LFI 2022 | 0 | 0 |
+| + | PLF 2023 | 1 930 400 000 | 0 |
 <!-- /tableau -->
 
 <!-- p. 94 -->

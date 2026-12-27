@@ -24171,13 +24171,13 @@ Tableau de financement abrégé (en milliers d’euros)
 
 ### DÉPENSES 2012 DE L’OPÉRATEUR PAR DESTINATION
 
-<!-- tableau id=p574-t427 pages=574 unite="(en milliers d’euros)" -->
+<!-- tableau id=p574-t427 pages=574 unite="(en milliers d’euros)" lignes=Prévision|Consommation -->
 Avertissement : Les dépenses 2012 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
 
-| Destination Prévision Consommation | Personnel | Fonctionnement | Intervention | Investissement | Total |
-| --- | --- | --- | --- | --- | --- |
-| BP 2012 / CF 2012 | 55 278 | 43 012 | 2 697 | 28 072 | 129 059 |
-|  | 53 965 | 43 112 | 2 697 | 26 292 | 126 066 |
+| Destination |  | Personnel | Fonctionnement | Intervention | Investissement | Total |
+| --- | --- | --- | --- | --- | --- | --- |
+| BP 2012 / CF 2012 | Prévision | 55 278 | 43 012 | 2 697 | 28 072 | 129 059 |
+| + | Consommation | 53 965 | 43 112 | 2 697 | 26 292 | 126 066 |
 <!-- /tableau -->
 
 ### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -24337,13 +24337,13 @@ Pour l’Institut Mines-Télécom, les comptes financiers 2012 sont soumis pour 
 
 ### DÉPENSES 2012 DE L’OPÉRATEUR PAR DESTINATION
 
-<!-- tableau id=p578-t230 pages=578 unite="(en milliers d’euros)" -->
+<!-- tableau id=p578-t230 pages=578 unite="(en milliers d’euros)" lignes=Prévision|Consommation -->
 Avertissement : Les dépenses 2012 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
 
-| Destination Prévision Consommation | Personnel | Fonctionnement | Intervention | Investissement | Total |
-| --- | --- | --- | --- | --- | --- |
-| BP 2012 / CF 2012 | 109 141 | 38 725 | 1 171 | 11 975 | 161 012 |
-|  | 105 753 | 41 811 | 1 660 | 10 785 | 160 009 |
+| Destination |  | Personnel | Fonctionnement | Intervention | Investissement | Total |
+| --- | --- | --- | --- | --- | --- | --- |
+| BP 2012 / CF 2012 | Prévision | 109 141 | 38 725 | 1 171 | 11 975 | 161 012 |
+| + | Consommation | 105 753 | 41 811 | 1 660 | 10 785 | 160 009 |
 <!-- /tableau -->
 
 ### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -24418,13 +24418,13 @@ Tableau de financement abrégé (en milliers d’euros)
 
 ### DÉPENSES 2012 DE L’OPÉRATEUR PAR DESTINATION
 
-<!-- tableau id=p579-t634 pages=579 unite="(en milliers d’euros)" -->
+<!-- tableau id=p579-t634 pages=579 unite="(en milliers d’euros)" lignes=Prévision|Consommation -->
 Avertissement : Les dépenses 2012 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
 
-| Destination Prévision Consommation | Personnel | Fonctionnement | Intervention | Investissement | Total |
-| --- | --- | --- | --- | --- | --- |
-| BP 2012 / CF 2012 | 29 948 | 8 150 |  | 3 500 | 41 598 |
-|  | 29 234 | 8 169 | 0 | 1 914 | 39 317 |
+| Destination |  | Personnel | Fonctionnement | Intervention | Investissement | Total |
+| --- | --- | --- | --- | --- | --- | --- |
+| BP 2012 / CF 2012 | Prévision | 29 948 | 8 150 |  | 3 500 | 41 598 |
+| + | Consommation | 29 234 | 8 169 | 0 | 1 914 | 39 317 |
 <!-- /tableau -->
 
 <!-- p. 580 -->
@@ -27983,13 +27983,13 @@ L’écart des montants entre la prévision au budget de l’opérateur et le ta
 
 ### DÉPENSES 2012 DE L’OPÉRATEUR PAR DESTINATION
 
-<!-- tableau id=p676-t328 pages=676 unite="(en milliers d’euros)" -->
+<!-- tableau id=p676-t328 pages=676 unite="(en milliers d’euros)" lignes=Prévision|Consommation -->
 Avertissement : Les dépenses 2012 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
 
-| Destination Prévision Consommation | Personnel | Fonctionnement | Intervention | Investissement | Total |
-| --- | --- | --- | --- | --- | --- |
-| TOTAL | 3 108 | 3 360 | 3 223 | 100 | 9 791 |
-|  | 3 126 | 3 532 | 3 223 | 109 | 9 990 |
+| Destination |  | Personnel | Fonctionnement | Intervention | Investissement | Total |
+| --- | --- | --- | --- | --- | --- | --- |
+| TOTAL | Prévision | 3 108 | 3 360 | 3 223 | 100 | 9 791 |
+| + | Consommation | 3 126 | 3 532 | 3 223 | 109 | 9 990 |
 <!-- /tableau -->
 
 ### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -28129,13 +28129,13 @@ Tableau de financement abrégé (en milliers d’euros)
 
 ### DÉPENSES 2012 DE L’OPÉRATEUR PAR DESTINATION
 
-<!-- tableau id=p679-t345 pages=679 unite="(en milliers d’euros)" -->
+<!-- tableau id=p679-t345 pages=679 unite="(en milliers d’euros)" lignes=Prévision|Consommation -->
 Avertissement : Les dépenses 2012 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
 
-| Destination Prévision Consommation | Personnel | Fonctionnement | Intervention | Investissement | Total |
-| --- | --- | --- | --- | --- | --- |
-| TOTAL | 55 461 | 91 674 | 8 028 | 36 296 | 191 459 |
-|  | 57 414 | 93 980 | 7 932 | 27 886 | 187 212 |
+| Destination |  | Personnel | Fonctionnement | Intervention | Investissement | Total |
+| --- | --- | --- | --- | --- | --- | --- |
+| TOTAL | Prévision | 55 461 | 91 674 | 8 028 | 36 296 | 191 459 |
+| + | Consommation | 57 414 | 93 980 | 7 932 | 27 886 | 187 212 |
 <!-- /tableau -->
 
 ### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR

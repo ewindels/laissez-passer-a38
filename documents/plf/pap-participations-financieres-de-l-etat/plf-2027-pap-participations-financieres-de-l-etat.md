@@ -1349,28 +1349,28 @@ Au titre de 2027, le CAS « Participations financières de l’État » (CAS PFE
 
 ##### AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p061-t267 pages=61 -->
+<!-- tableau id=p061-t267 pages=61 lignes="LFI 2026|PLF 2027" -->
 AUTORISATIONS D'ENGAGEMENT
 
-| Action / Sous-action LFI 2026 PLF 2027 | Titre 7 Dépenses d’opérations financières | FdC et AdP attendus |
-| --- | --- | --- |
-| 01 – Désendettement de l'État ou d'établissements publics de l'État | 0 | 0 |
-|  | 95 813 812 | 0 |
-| Totaux | 0 | 0 |
-|  | 95 813 812 | 0 |
+| Action / Sous-action |  | Titre 7 Dépenses d’opérations financières | FdC et AdP attendus |
+| --- | --- | --- | --- |
+| 01 – Désendettement de l'État ou d'établissements publics de l'État | LFI 2026 | 0 | 0 |
+| + | PLF 2027 | 95 813 812 | 0 |
+| Totaux | LFI 2026 | 0 | 0 |
+| + | PLF 2027 | 95 813 812 | 0 |
 <!-- /tableau -->
 
 ##### CRÉDITS DE PAIEMENTS
 
-<!-- tableau id=p061-t398 pages=61 -->
+<!-- tableau id=p061-t398 pages=61 lignes="LFI 2026|PLF 2027" -->
 CRÉDITS DE PAIEMENTS
 
-| Action / Sous-action LFI 2026 PLF 2027 | Titre 7 Dépenses d’opérations financières | FdC et AdP attendus |
-| --- | --- | --- |
-| 01 – Désendettement de l'État ou d'établissements publics de l'État | 0 | 0 |
-|  | 95 813 812 | 0 |
-| Totaux | 0 | 0 |
-|  | 95 813 812 | 0 |
+| Action / Sous-action |  | Titre 7 Dépenses d’opérations financières | FdC et AdP attendus |
+| --- | --- | --- | --- |
+| 01 – Désendettement de l'État ou d'établissements publics de l'État | LFI 2026 | 0 | 0 |
+| + | PLF 2027 | 95 813 812 | 0 |
+| Totaux | LFI 2026 | 0 | 0 |
+| + | PLF 2027 | 95 813 812 | 0 |
 <!-- /tableau -->
 
 <!-- p. 62 -->

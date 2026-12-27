@@ -1136,28 +1136,28 @@ Eu égard au volume modeste des cotisations COM (entre 5 et 6M € par an), une
 
 ##### AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p035-t265 pages=35 -->
+<!-- tableau id=p035-t265 pages=35 lignes="LFI 2023|PLF 2024" -->
 AUTORISATIONS D'ENGAGEMENT
 
-| Action / Sous-action LFI 2023 PLF 2024 | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | FdC et AdP attendus |
-| --- | --- | --- | --- | --- |
-| 01 – Régimes de retraite et de sécurité sociale des marins | 10 195 065 | 791 814 305 | 802 009 370 | 0 |
-|  | 12 995 065 | 774 342 095 | 787 337 160 | 0 |
-| Totaux | 10 195 065 | 791 814 305 | 802 009 370 | 0 |
-|  | 12 995 065 | 774 342 095 | 787 337 160 | 0 |
+| Action / Sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- |
+| 01 – Régimes de retraite et de sécurité sociale des marins | LFI 2023 | 10 195 065 | 791 814 305 | 802 009 370 | 0 |
+| + | PLF 2024 | 12 995 065 | 774 342 095 | 787 337 160 | 0 |
+| Totaux | LFI 2023 | 10 195 065 | 791 814 305 | 802 009 370 | 0 |
+| + | PLF 2024 | 12 995 065 | 774 342 095 | 787 337 160 | 0 |
 <!-- /tableau -->
 
 ##### CRÉDITS DE PAIEMENTS
 
-<!-- tableau id=p035-t401 pages=35 -->
+<!-- tableau id=p035-t401 pages=35 lignes="LFI 2023|PLF 2024" -->
 CRÉDITS DE PAIEMENTS
 
-| Action / Sous-action LFI 2023 PLF 2024 | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | FdC et AdP attendus |
-| --- | --- | --- | --- | --- |
-| 01 – Régimes de retraite et de sécurité sociale des marins | 10 195 065 | 791 814 305 | 802 009 370 | 0 |
-|  | 12 995 065 | 774 342 095 | 787 337 160 | 0 |
-| Totaux | 10 195 065 | 791 814 305 | 802 009 370 | 0 |
-|  | 12 995 065 | 774 342 095 | 787 337 160 | 0 |
+| Action / Sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- |
+| 01 – Régimes de retraite et de sécurité sociale des marins | LFI 2023 | 10 195 065 | 791 814 305 | 802 009 370 | 0 |
+| + | PLF 2024 | 12 995 065 | 774 342 095 | 787 337 160 | 0 |
+| Totaux | LFI 2023 | 10 195 065 | 791 814 305 | 802 009 370 | 0 |
+| + | PLF 2024 | 12 995 065 | 774 342 095 | 787 337 160 | 0 |
 <!-- /tableau -->
 
 <!-- p. 36 -->

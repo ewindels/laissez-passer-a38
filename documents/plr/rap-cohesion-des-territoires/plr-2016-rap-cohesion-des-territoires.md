@@ -4479,15 +4479,15 @@ La révision à la baisse du niveau des dotations aux provisions (et des charges
 
 Avertissement
 
-<!-- tableau id=p145-t184 pages=145 unite="(en milliers d’euros)" -->
+<!-- tableau id=p145-t184 pages=145 unite="(en milliers d’euros)" lignes="Budget initial 2016|Compte de résultat 2016 (1)" -->
 Les dépenses présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
 
-| Destination › Budget initial 2016 Compte de résultat 2016 (1) | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-|  | 2 616 | 1 464 | 1 466 | 384 725 | 390 411 | 555 | 556 | 389 360 | 395 049 |
-|  | 2 322 | 825 | 1 175 | 357 709 | 384 015 | 201 | 63 | 361 057 | 387 575 |
-| Budget initial 2016 | 2 616 | 1 464 | 1 466 | 384 725 | 390 411 | 555 | 556 | 389 360 | 395 049 |
-| Compte financier 2016 (1) | 2 322 | 825 | 1 175 | 357 709 | 384 015 | 201 | 63 | 361 057 | 387 575 |
+| Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  | Budget initial 2016 | 2 616 | 1 464 | 1 466 | 384 725 | 390 411 | 555 | 556 | 389 360 | 395 049 |
+| + | Compte de résultat 2016 (1) | 2 322 | 825 | 1 175 | 357 709 | 384 015 | 201 | 63 | 361 057 | 387 575 |
+| Budget initial 2016 |  | 2 616 | 1 464 | 1 466 | 384 725 | 390 411 | 555 | 556 | 389 360 | 395 049 |
+| Compte financier 2016 (1) |  | 2 322 | 825 | 1 175 | 357 709 | 384 015 | 201 | 63 | 361 057 | 387 575 |
 <!-- /tableau -->
 
 (1) Voté ou soumis à l’approbation du conseil d’administration ou soumis à certification du commissaire aux comptes.
@@ -4665,15 +4665,15 @@ S’agissant des autres produits, l’amélioration constatée (+1,3 M€) s’e
 
 Avertissement
 
-<!-- tableau id=p149-t196 pages=149 unite="(en milliers d’euros)" -->
+<!-- tableau id=p149-t196 pages=149 unite="(en milliers d’euros)" lignes="Budget initial 2016|Compte de résultat 2016 (1)" -->
 Les dépenses présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
 
-| Destination › Budget initial 2016 Compte de résultat 2016 (1) | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-|  | 15 434 | 3 344 | 4 207 | 0 | 0 | 750 | 650 | 19 528 | 20 291 |
-|  | 15 058 | 2 556 | 3 392 | 0 | 0 | 912 | 943 | 18 526 | 19 393 |
-| Budget initial 2016 | 15 434 | 3 344 | 4 207 | 0 | 0 | 750 | 650 | 19 528 | 20 291 |
-| Compte financier 2016 (1) | 15 058 | 2 556 | 3 392 | 0 | 0 | 912 | 943 | 18 526 | 19 393 |
+| Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  | Budget initial 2016 | 15 434 | 3 344 | 4 207 | 0 | 0 | 750 | 650 | 19 528 | 20 291 |
+| + | Compte de résultat 2016 (1) | 15 058 | 2 556 | 3 392 | 0 | 0 | 912 | 943 | 18 526 | 19 393 |
+| Budget initial 2016 |  | 15 434 | 3 344 | 4 207 | 0 | 0 | 750 | 650 | 19 528 | 20 291 |
+| Compte financier 2016 (1) |  | 15 058 | 2 556 | 3 392 | 0 | 0 | 912 | 943 | 18 526 | 19 393 |
 <!-- /tableau -->
 
 (1) Voté ou soumis à l’approbation du conseil d’administration ou soumis à certification du commissaire aux comptes.

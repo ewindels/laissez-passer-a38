@@ -641,34 +641,34 @@ Dans un contexte économique dégradé, les prêts du FDES octroyés en 2012 gé
 
 ### 2013 / AUTORISATIONS D’ENGAGEMENT
 
-<!-- tableau id=p030-t254 pages=30 -->
+<!-- tableau id=p030-t254 pages=30 lignes="Prévision LFI 2013|Consommation 2013" -->
 2013 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI 2013 Consommation 2013 |  | Titre 7 Dépenses d’opérations financières | Total y.c. FDC et ADP prévus en LFI |
-| --- | --- | --- | --- |
-| 01 | Prêts pour le développement | 10 000 000 | 10 000 000 |
-|  | économique et social | 13 960 900 |  |
-| Total des AE prévues en LFI |  | 10 000 000 | 10 000 000 |
-| Ouvertures par voie de FDC et ADP |  |  |  |
-| Ouvertures / annulations (hors FDC et ADP) |  | \+145 862 150 |  |
-| Total des AE ouvertes |  | 155 862 150 |  |
-| Total des AE consommées |  | 13 960 900 |  |
+| Numéro et intitulé de l’action / sous-action |  |  | Titre 7 Dépenses d’opérations financières | Total y.c. FDC et ADP prévus en LFI |
+| --- | --- | --- | --- | --- |
+| 01 | Prêts pour le développement économique et social | Prévision LFI 2013 | 10 000 000 | 10 000 000 |
+| + |  | Consommation 2013 | 13 960 900 |  |
+| Total des AE prévues en LFI |  |  | 10 000 000 | 10 000 000 |
+| Ouvertures par voie de FDC et ADP |  |  |  |  |
+| Ouvertures / annulations (hors FDC et ADP) |  |  | \+145 862 150 |  |
+| Total des AE ouvertes |  |  | 155 862 150 |  |
+| Total des AE consommées |  |  | 13 960 900 |  |
 <!-- /tableau -->
 
 ### 2013 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p030-t439 pages=30 -->
+<!-- tableau id=p030-t439 pages=30 lignes="Prévision LFI 2013|Consommation 2013" -->
 2013 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI 2013 Consommation 2013 |  | Titre 7 Dépenses d’opérations financières | Total y.c. FDC et ADP prévus en LFI |
-| --- | --- | --- | --- |
-| 01 | Prêts pour le développement | 10 000 000 | 10 000 000 |
-|  | économique et social | 32 933 000 |  |
-| Total des CP prévus en LFI |  | 10 000 000 | 10 000 000 |
-| Ouvertures par voie de FDC et ADP |  |  |  |
-| Ouvertures / annulations (hors FDC et ADP) |  | \+98 134 249 |  |
-| Total des CP ouverts |  | 108 134 249 |  |
-| Total des CP consommés |  | 32 933 000 |  |
+| Numéro et intitulé de l’action / sous-action |  |  | Titre 7 Dépenses d’opérations financières | Total y.c. FDC et ADP prévus en LFI |
+| --- | --- | --- | --- | --- |
+| 01 | Prêts pour le développement économique et social | Prévision LFI 2013 | 10 000 000 | 10 000 000 |
+| + |  | Consommation 2013 | 32 933 000 |  |
+| Total des CP prévus en LFI |  |  | 10 000 000 | 10 000 000 |
+| Ouvertures par voie de FDC et ADP |  |  |  |  |
+| Ouvertures / annulations (hors FDC et ADP) |  |  | \+98 134 249 |  |
+| Total des CP ouverts |  |  | 108 134 249 |  |
+| Total des CP consommés |  |  | 32 933 000 |  |
 <!-- /tableau -->
 
 <!-- p. 31 -->
@@ -678,32 +678,28 @@ Dans un contexte économique dégradé, les prêts du FDES octroyés en 2012 gé
 
 ### 2012 / AUTORISATIONS D’ENGAGEMENT
 
-<!-- tableau id=p031-t255 pages=31 -->
+<!-- tableau id=p031-t255 pages=31 lignes="Prévision LFI 2012|Consommation 2012" -->
 2012 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | + | Titre 7 › Dépenses d’opérations financières | Total y.c. FDC et ADP |
-| --- | --- | --- | --- |
-| Prévision LFI 2012 |  |  |  |
-| Consommation 2012 |  |  |  |
-| 01 | Prêts pour le développement | 10 000 000 | 10 000 000 |
-|  | économique et social | 21 933 333 | 21 933 333 |
-| Total des AE prévues en LFI |  | 10 000 000 | 10 000 000 |
-| Total des AE consommées |  | 21 933 333 | 21 933 333 |
+| Numéro et intitulé de l’action / sous-action | + |  | Titre 7 › Dépenses d’opérations financières | Total y.c. FDC et ADP |
+| --- | --- | --- | --- | --- |
+| 01 | Prêts pour le développement économique et social | Prévision LFI 2012 | 10 000 000 | 10 000 000 |
+| + |  | Consommation 2012 | 21 933 333 | 21 933 333 |
+| Total des AE prévues en LFI |  |  | 10 000 000 | 10 000 000 |
+| Total des AE consommées |  |  | 21 933 333 | 21 933 333 |
 <!-- /tableau -->
 
 ### 2012 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p031-t402 pages=31 -->
+<!-- tableau id=p031-t402 pages=31 lignes="Prévision LFI 2012|Consommation 2012" -->
 2012 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | + | Titre 7 › Dépenses d’opérations financières | Total y.c. FDC et ADP |
-| --- | --- | --- | --- |
-| Prévision LFI 2012 |  |  |  |
-| Consommation 2012 |  |  |  |
-| 01 | Prêts pour le développement | 10 000 000 | 10 000 000 |
-|  | économique et social | 11 933 333 | 11 933 333 |
-| Total des CP prévus en LFI |  | 10 000 000 | 10 000 000 |
-| Total des CP consommés |  | 11 933 333 | 11 933 333 |
+| Numéro et intitulé de l’action / sous-action | + |  | Titre 7 › Dépenses d’opérations financières | Total y.c. FDC et ADP |
+| --- | --- | --- | --- | --- |
+| 01 | Prêts pour le développement économique et social | Prévision LFI 2012 | 10 000 000 | 10 000 000 |
+| + |  | Consommation 2012 | 11 933 333 | 11 933 333 |
+| Total des CP prévus en LFI |  |  | 10 000 000 | 10 000 000 |
+| Total des CP consommés |  |  | 11 933 333 | 11 933 333 |
 <!-- /tableau -->
 
 <!-- p. 32 -->
@@ -767,18 +763,18 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 ### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-<!-- tableau id=p034-t221 pages=34 -->
+<!-- tableau id=p034-t221 pages=34 lignes="Prévision LFI|Consommation" -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI Consommation |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Prêts pour le développement |  | 10 000 000 | 10 000 000 |  | 10 000 000 | 10 000 000 |
-|  | économique et social |  | 13 960 900 | 13 960 900 |  | 32 933 000 | 32 933 000 |
-| Total des crédits prévus en LFI |  |  | 10 000 000 | 10 000 000 |  | 10 000 000 | 10 000 000 |
-| Ouvertures / annulations y.c. FDC et ADP |  | 0 | \+145 862 150 | \+145 862 150 | 0 | \+98 134 249 | \+98 134 249 |
-| Total des crédits ouverts |  | 0 | 155 862 150 | 155 862 150 | 0 | 108 134 249 | 108 134 249 |
-| Total des crédits consommés |  |  | 13 960 900 | 13 960 900 |  | 32 933 000 | 32 933 000 |
-| Crédits ouverts - crédits consommés |  | 0 | \+141 901 250 | \+141 901 250 | 0 | \+75 201 249 | \+75 201 249 |
+| Numéro et intitulé de l’action / sous-action |  |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 | Prêts pour le développement économique et social | Prévision LFI |  | 10 000 000 | 10 000 000 |  | 10 000 000 | 10 000 000 |
+| + |  | Consommation |  | 13 960 900 | 13 960 900 |  | 32 933 000 | 32 933 000 |
+| Total des crédits prévus en LFI |  |  |  | 10 000 000 | 10 000 000 |  | 10 000 000 | 10 000 000 |
+| Ouvertures / annulations y.c. FDC et ADP |  |  | 0 | \+145 862 150 | \+145 862 150 | 0 | \+98 134 249 | \+98 134 249 |
+| Total des crédits ouverts |  |  | 0 | 155 862 150 | 155 862 150 | 0 | 108 134 249 | 108 134 249 |
+| Total des crédits consommés |  |  |  | 13 960 900 | 13 960 900 |  | 32 933 000 | 32 933 000 |
+| Crédits ouverts - crédits consommés |  |  | 0 | \+141 901 250 | \+141 901 250 | 0 | \+75 201 249 | \+75 201 249 |
 <!-- /tableau -->
 
 (*) hors FDC et ADP pour les montants de la LFI Le programme a bénéficié de reports issus d’engagements antérieurs à 2013.
@@ -970,32 +966,28 @@ L’appel à projets a été clos le 31 décembre 2011. Aucun nouveau prêt n’
 
 ### 2012 / AUTORISATIONS D’ENGAGEMENT
 
-<!-- tableau id=p043-t255 pages=43 -->
+<!-- tableau id=p043-t255 pages=43 lignes="Prévision LFI 2012|Consommation 2012" -->
 2012 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | + | Titre 7 › Dépenses d’opérations financières | Total y.c. FDC et ADP |
-| --- | --- | --- | --- |
-| Prévision LFI 2012 |  |  |  |
-| Consommation 2012 |  |  |  |
-| 02 | Prêts pour le soutien à l’innovation | 0 | 0 |
-|  | de la filière automobile | 300 000 | 300 000 |
-| Total des AE prévues en LFI |  | 0 | 0 |
-| Total des AE consommées |  | 300 000 | 300 000 |
+| Numéro et intitulé de l’action / sous-action | + |  | Titre 7 › Dépenses d’opérations financières | Total y.c. FDC et ADP |
+| --- | --- | --- | --- | --- |
+| 02 | Prêts pour le soutien à l’innovation de la filière automobile | Prévision LFI 2012 | 0 | 0 |
+| + |  | Consommation 2012 | 300 000 | 300 000 |
+| Total des AE prévues en LFI |  |  | 0 | 0 |
+| Total des AE consommées |  |  | 300 000 | 300 000 |
 <!-- /tableau -->
 
 ### 2012 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p043-t402 pages=43 -->
+<!-- tableau id=p043-t402 pages=43 lignes="Prévision LFI 2012|Consommation 2012" -->
 2012 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | + | Titre 7 › Dépenses d’opérations financières | Total y.c. FDC et ADP |
-| --- | --- | --- | --- |
-| Prévision LFI 2012 |  |  |  |
-| Consommation 2012 |  |  |  |
-| 02 | Prêts pour le soutien à l’innovation | 0 | 0 |
-|  | de la filière automobile | 9 800 000 | 9 800 000 |
-| Total des CP prévus en LFI |  | 0 | 0 |
-| Total des CP consommés |  | 9 800 000 | 9 800 000 |
+| Numéro et intitulé de l’action / sous-action | + |  | Titre 7 › Dépenses d’opérations financières | Total y.c. FDC et ADP |
+| --- | --- | --- | --- | --- |
+| 02 | Prêts pour le soutien à l’innovation de la filière automobile | Prévision LFI 2012 | 0 | 0 |
+| + |  | Consommation 2012 | 9 800 000 | 9 800 000 |
+| Total des CP prévus en LFI |  |  | 0 | 0 |
+| Total des CP consommés |  |  | 9 800 000 | 9 800 000 |
 <!-- /tableau -->
 
 <!-- p. 44 -->

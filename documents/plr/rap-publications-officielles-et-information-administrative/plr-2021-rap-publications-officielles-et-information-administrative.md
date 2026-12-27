@@ -457,14 +457,14 @@ Enfin les encaissements des autres produits, estimés en LFI à 0,5 M€, ont g
 
 ##### RÉCAPITULATION DES EMPLOIS
 
-<!-- tableau id=p018-t250 pages=18 -->
-| Programme › Prévision LFI Consommation | Emplois rémunérés par l'État › ETPT | Emplois rémunérés par l'État › dont affectés dans un opérateur | Emplois rémunérés par les opérateurs rattachés au programme › Emplois sous plafond | Emplois rémunérés par les opérateurs rattachés au programme › Emplois hors plafond | Emplois rémunérés par les opérateurs rattachés au programme › Total |
-| --- | --- | --- | --- | --- | --- |
-| P623 – Édition et diffusion |  |  |  |  |  |
-| P624 – Pilotage et ressources humaines | 564 |  |  |  |  |
-|  | 483 |  |  |  |  |
-| Total | 564 |  |  |  |  |
-|  | 483 |  |  |  |  |
+<!-- tableau id=p018-t250 pages=18 lignes="Prévision LFI|Consommation" -->
+| Programme |  | Emplois rémunérés par l'État › ETPT | Emplois rémunérés par l'État › dont affectés dans un opérateur | Emplois rémunérés par les opérateurs rattachés au programme › Emplois sous plafond | Emplois rémunérés par les opérateurs rattachés au programme › Emplois hors plafond | Emplois rémunérés par les opérateurs rattachés au programme › Total |
+| --- | --- | --- | --- | --- | --- | --- |
+| P623 – Édition et diffusion |  |  |  |  |  |  |
+| P624 – Pilotage et ressources humaines | Prévision LFI | 564 |  |  |  |  |
+| + | Consommation | 483 |  |  |  |  |
+| Total | Prévision LFI | 564 |  |  |  |  |
+| + | Consommation | 483 |  |  |  |  |
 <!-- /tableau -->
 
 <!-- p. 19 -->

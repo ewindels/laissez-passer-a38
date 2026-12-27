@@ -2196,13 +2196,13 @@ La sous-consommation observée en 2020 s’explique principalement par la sous-c
 
 ### 25 – Protection sociale
 
-<!-- tableau id=p061-t226 pages=61 -->
+<!-- tableau id=p061-t226 pages=61 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 25 – Protection sociale
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 25 – Protection sociale |  | 117 387 865 | 117 387 865 |  | 117 387 865 | 117 387 865 |
-|  |  | 125 341 384 | 125 341 384 |  | 125 339 583 | 125 339 583 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 25 – Protection sociale | Prévision LFI y.c. FdC et AdP |  | 117 387 865 | 117 387 865 |  | 117 387 865 | 117 387 865 |
+| + | Réalisation |  | 125 341 384 | 125 341 384 |  | 125 339 583 | 125 339 583 |
 <!-- /tableau -->
 
 Les montants programmés en LFI 2020, 117 387 865 € en AE et en CP, font État d’une sur-consommation de 7 953 519 € en AE et en CP exclusivement liée au dispositif d'exonérations TO-DE, pour s’établir à 125 341 384 € en AE et  en CP.
@@ -2633,13 +2633,13 @@ Une dotation en fonds propres a été octroyée à l'établissement à hauteur d
 
 ### 28 – Pêche et aquaculture
 
-<!-- tableau id=p070-t437 pages=70 -->
+<!-- tableau id=p070-t437 pages=70 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 28 – Pêche et aquaculture
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 28 – Pêche et aquaculture |  | 50 563 822 | 50 563 822 |  | 50 573 391 | 50 573 391 |
-|  |  | 40 907 776 | 40 907 776 |  | 34 523 784 | 34 523 784 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 28 – Pêche et aquaculture | Prévision LFI y.c. FdC et AdP |  | 50 563 822 | 50 563 822 |  | 50 573 391 | 50 573 391 |
+| + | Réalisation |  | 40 907 776 | 40 907 776 |  | 34 523 784 | 34 523 784 |
 <!-- /tableau -->
 
 Cette action fait l’objet d’une sous-exécution de 10 M€ en AE et 6 M€ en CP, malgré le redéploiement de 6,87 M€ en AE et CP pour financer le dispositif d’arrêts temporaires déployé dans le cadre du soutien apporté à la filière pêche pendant la crise sanitaire.
@@ -6826,13 +6826,13 @@ L’écart entre la LFI et l’exécution 2020 s’explique par la révision du 
 
 ### 04 – Actions transversales
 
-<!-- tableau id=p167-t175 pages=167 -->
+<!-- tableau id=p167-t175 pages=167 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 04 – Actions transversales
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 04 – Actions transversales |  | 80 513 974 | 80 513 974 |  | 80 565 474 | 80 565 474 |
-|  |  | 75 745 816 | 75 745 816 |  | 75 821 138 | 75 821 138 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 04 – Actions transversales | Prévision LFI y.c. FdC et AdP |  | 80 513 974 | 80 513 974 |  | 80 565 474 | 80 565 474 |
+| + | Réalisation |  | 75 745 816 | 75 745 816 |  | 75 821 138 | 75 821 138 |
 <!-- /tableau -->
 
 Les écarts entre les prévisions et la consommation s'expliquent ainsi :
@@ -9557,13 +9557,13 @@ Ces dépenses représentent 3,2 % du total de l’exécution de la sous action 
 
 ### 04 – Moyens communs
 
-<!-- tableau id=p228-t175 pages=228 -->
+<!-- tableau id=p228-t175 pages=228 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 04 – Moyens communs
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 04 – Moyens communs | 36 428 509 | 31 140 876 | 67 569 385 | 36 428 509 | 30 755 899 | 67 184 408 |
-|  | 40 061 113 | 33 116 941 | 73 178 054 | 40 061 113 | 32 029 918 | 72 091 031 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 04 – Moyens communs | Prévision LFI y.c. FdC et AdP | 36 428 509 | 31 140 876 | 67 569 385 | 36 428 509 | 30 755 899 | 67 184 408 |
+| + | Réalisation | 40 061 113 | 33 116 941 | 73 178 054 | 40 061 113 | 32 029 918 | 72 091 031 |
 <!-- /tableau -->
 
 L'action 4 « moyen communs » correspond aux moyens mis à disposition de l'ensemble de la communauté de travail du ministère de l'agriculture et de l'alimentation.

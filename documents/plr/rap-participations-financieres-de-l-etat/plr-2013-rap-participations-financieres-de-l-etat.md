@@ -124,16 +124,14 @@ a) les dotations à la Caisse de la dette publique et celles contribuant au dés
 
 ### ÉQUILIBRE DU COMPTE
 
-<!-- tableau id=p009-t242 pages=9 -->
-| Programme | Recettes | Autorisations d’engagement | Crédits de paiement | Solde |
-| --- | --- | --- | --- | --- |
-| Prévision LFI |  |  |  |  |
-| › Exécution |  |  |  |  |
-| › Opérations en capital intéressant les participations financières de l’État |  | 9 140 491 000 | 9 140 491 000 |  |
-| › |  | 9 871 822 759 | 9 871 822 759 |  |
-| › Désendettement de l’État et d’établissements publics de l’État |  | 4 000 000 000 | 4 000 000 000 |  |
-| Total | 13 140 491 000 11 091 661 451 | 13 140 491 000 | 13 140 491 000 9 871 822 759 | 0 +1 219 838 692 |
-|  |  | 9 871 822 759 |  |  |
+<!-- tableau id=p009-t242 pages=9 lignes="Prévision LFI|Exécution" -->
+| Programme |  | Recettes | Autorisations d’engagement | Crédits de paiement | Solde |
+| --- | --- | --- | --- | --- | --- |
+| Opérations en capital intéressant les participations financières de l’État | Prévision LFI |  | 9 140 491 000 | 9 140 491 000 |  |
+| + | Exécution |  | 9 871 822 759 | 9 871 822 759 |  |
+| › Désendettement de l’État et d’établissements publics de l’État |  |  | 4 000 000 000 | 4 000 000 000 |  |
+| Total | Prévision LFI | 13 140 491 000 11 091 661 451 | 13 140 491 000 | 13 140 491 000 9 871 822 759 | 0 +1 219 838 692 |
+| + | Exécution |  | 9 871 822 759 |  |  |
 <!-- /tableau -->
 
 (+ : excédent ;   - : charge)

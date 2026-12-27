@@ -3588,13 +3588,13 @@ En exécution, l'exercice 2011 a été bénéficiaire de 0,107 M€, permettant 
 
 ### DÉPENSES 2011 DE L’OPÉRATEUR PAR DESTINATION
 
-<!-- tableau id=p097-t369 pages=97 unite="(en milliers d’euros)" -->
+<!-- tableau id=p097-t369 pages=97 unite="(en milliers d’euros)" lignes=Prévision|Consommation -->
 Avertissement : Les dépenses 2011 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
 
-| Destination Prévision Consommation | Personnel | Fonctionnement | Intervention | Investissement | Total |
-| --- | --- | --- | --- | --- | --- |
-|  | 704 | 1 106 | 2 700 | 8 | 4 518 |
-|  | 702 | 1 097 | 2 700 | 8 | 4 507 |
+| Destination |  | Personnel | Fonctionnement | Intervention | Investissement | Total |
+| --- | --- | --- | --- | --- | --- | --- |
+|  | Prévision | 704 | 1 106 | 2 700 | 8 | 4 518 |
+| + | Consommation | 702 | 1 097 | 2 700 | 8 | 4 507 |
 <!-- /tableau -->
 
 ### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -3857,13 +3857,13 @@ Tableau de financement abrégé (en milliers d’euros)
 
 ### DÉPENSES 2011 DE L’OPÉRATEUR PAR DESTINATION
 
-<!-- tableau id=p103-t354 pages=103 unite="(en milliers d’euros)" -->
+<!-- tableau id=p103-t354 pages=103 unite="(en milliers d’euros)" lignes=Prévision|Consommation -->
 Avertissement : Les dépenses 2011 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
 
-| Destination Prévision Consommation | Personnel | Fonctionnement | Intervention | Investissement | Total |
-| --- | --- | --- | --- | --- | --- |
-|  | 51 140 | 23 584 | 4 722 | 5 703 | 85 149 |
-|  | 50 535 | 24 267 | 6 272 | 13 271 | 94 345 |
+| Destination |  | Personnel | Fonctionnement | Intervention | Investissement | Total |
+| --- | --- | --- | --- | --- | --- | --- |
+|  | Prévision | 51 140 | 23 584 | 4 722 | 5 703 | 85 149 |
+| + | Consommation | 50 535 | 24 267 | 6 272 | 13 271 | 94 345 |
 <!-- /tableau -->
 
 ### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -5571,13 +5571,13 @@ Tableau de financement abrégé (en milliers d’euros)
 
 ### DÉPENSES 2011 DE L’OPÉRATEUR PAR DESTINATION
 
-<!-- tableau id=p152-t179 pages=152 unite="(en milliers d’euros)" -->
+<!-- tableau id=p152-t179 pages=152 unite="(en milliers d’euros)" lignes=Prévision|Consommation -->
 Avertissement : Les dépenses 2011 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
 
-| Destination Prévision Consommation | Personnel | Fonctionnement | Intervention | Investissement | Total |
-| --- | --- | --- | --- | --- | --- |
-|  | 10 240 | 3 053 |  | 411 | 13 704 |
-|  | 10 000 | 3 324 |  | 433 | 13 757 |
+| Destination |  | Personnel | Fonctionnement | Intervention | Investissement | Total |
+| --- | --- | --- | --- | --- | --- | --- |
+|  | Prévision | 10 240 | 3 053 |  | 411 | 13 704 |
+| + | Consommation | 10 000 | 3 324 |  | 433 | 13 757 |
 <!-- /tableau -->
 
 ### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -8042,13 +8042,13 @@ Résultat de fonctionnement : - 3,9 ; Capacité d’autofinancement : + 1,8 ; Va
 
 ### DÉPENSES 2011 DE L’OPÉRATEUR PAR DESTINATION
 
-<!-- tableau id=p223-t179 pages=223 unite="(en milliers d’euros)" -->
+<!-- tableau id=p223-t179 pages=223 unite="(en milliers d’euros)" lignes=Prévision|Consommation -->
 Avertissement : Les dépenses 2011 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
 
-| Destination Prévision Consommation | Personnel | Fonctionnement | Intervention | Investissement | Total |
-| --- | --- | --- | --- | --- | --- |
-|  | 83 819 | 42 981 |  | 10 099 | 136 899 |
-|  | 82 824 | 41 225 |  | 9 079 | 133 128 |
+| Destination |  | Personnel | Fonctionnement | Intervention | Investissement | Total |
+| --- | --- | --- | --- | --- | --- | --- |
+|  | Prévision | 83 819 | 42 981 |  | 10 099 | 136 899 |
+| + | Consommation | 82 824 | 41 225 |  | 9 079 | 133 128 |
 <!-- /tableau -->
 
 ### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR

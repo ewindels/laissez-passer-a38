@@ -1593,15 +1593,15 @@ Ce montant correspond au montant inscrit en justification au premier euro, retra
 
 ### EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS POUR LE PROGRAMME CHEF DE FILE
 
-<!-- tableau id=p045-t555 pages=45 -->
+<!-- tableau id=p045-t555 pages=45 lignes=ETP|ETPT -->
 EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS POUR LE PROGRAMME CHEF DE FILE
 
-| Intitulé de l’opérateur › ETP ETPT | Réalisation 2013 (1) › ETPT rémunérés par ce programme (2) | Réalisation 2013 (1) › ETP / ETPT rémunérés par les opérateurs › sous plafond | Réalisation 2013 (1) › ETP / ETPT rémunérés par les opérateurs › hors plafond | Réalisation 2013 (1) › ETP / ETPT rémunérés par les opérateurs › dont contrats aidés | Prévision 2014 (3) › ETPT rémunérés par ce programme (2) | Prévision 2014 (3) › ETP / ETPT rémunérés par les opérateurs › sous plafond | Prévision 2014 (3) › ETP / ETPT rémunérés par les opérateurs › hors plafond | Prévision 2014 (3) › ETP / ETPT rémunérés par les opérateurs › dont contrats aidés | Réalisation 2014 › ETPT rémunérés par ce programme (2) | Réalisation 2014 › ETP / ETPT rémunérés par les opérateurs › sous plafond | Réalisation 2014 › ETP / ETPT rémunérés par les opérateurs › hors plafond | Réalisation 2014 › ETP / ETPT rémunérés par les opérateurs › dont contrats aidés |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| OFPRA - Office français de protection des réfugiés et apatrides |  | 458 458 |  | 0 |  | 475 470 |  | 0 |  | 468 463 |  |  |
-|  | 0 |  |  |  | 0 |  |  |  |  |  |  |  |
-| Total ETP Total ETPT |  | 458 458 |  | 0 |  | 475 470 |  | 0 |  | 468 463 |  |  |
-|  | 0 |  |  |  | 0 |  |  |  |  |  |  |  |
+| Intitulé de l’opérateur |  | Réalisation 2013 (1) › ETPT rémunérés par ce programme (2) | Réalisation 2013 (1) › ETP / ETPT rémunérés par les opérateurs › sous plafond | Réalisation 2013 (1) › ETP / ETPT rémunérés par les opérateurs › hors plafond | Réalisation 2013 (1) › ETP / ETPT rémunérés par les opérateurs › dont contrats aidés | Prévision 2014 (3) › ETPT rémunérés par ce programme (2) | Prévision 2014 (3) › ETP / ETPT rémunérés par les opérateurs › sous plafond | Prévision 2014 (3) › ETP / ETPT rémunérés par les opérateurs › hors plafond | Prévision 2014 (3) › ETP / ETPT rémunérés par les opérateurs › dont contrats aidés | Réalisation 2014 › ETPT rémunérés par ce programme (2) | Réalisation 2014 › ETP / ETPT rémunérés par les opérateurs › sous plafond | Réalisation 2014 › ETP / ETPT rémunérés par les opérateurs › hors plafond | Réalisation 2014 › ETP / ETPT rémunérés par les opérateurs › dont contrats aidés |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| OFPRA - Office français de protection des réfugiés et apatrides | ETP |  | 458 458 |  | 0 |  | 475 470 |  | 0 |  | 468 463 |  |  |
+| + | ETPT | 0 |  |  |  | 0 |  |  |  |  |  |  |  |
+| Total ETP Total ETPT | ETP |  | 458 458 |  | 0 |  | 475 470 |  | 0 |  | 468 463 |  |  |
+| + | ETPT | 0 |  |  |  | 0 |  |  |  |  |  |  |  |
 <!-- /tableau -->
 
 (1) La réalisation 2013 reprend la présentation du RAP 2013. (2) Emplois des opérateurs inclus dans le plafond d'emplois du ministère. (3) La prévision 2014 fait référence aux plafonds votés en Loi de finances initiale 2014 ou, le cas échéant, en Loi de finances rectificative 2014.
@@ -1731,13 +1731,13 @@ Tableau de financement abrégé (en milliers d’euros)
 
 Avertissement
 
-<!-- tableau id=p049-t182 pages=49 unite="(en milliers d’euros)" -->
+<!-- tableau id=p049-t182 pages=49 unite="(en milliers d’euros)" lignes=Prévision|Consommation -->
 Les dépenses 2014 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
 
-| Destination Prévision Consommation | Personnel | Fonctionnement | Intervention | Investissement | Total |
-| --- | --- | --- | --- | --- | --- |
-|  | 27 810 | 12 136 |  | 416 | 40 362 |
-|  | 27 802 | 12 071 |  | 549 | 40 422 |
+| Destination |  | Personnel | Fonctionnement | Intervention | Investissement | Total |
+| --- | --- | --- | --- | --- | --- | --- |
+|  | Prévision | 27 810 | 12 136 |  | 416 | 40 362 |
+| + | Consommation | 27 802 | 12 071 |  | 549 | 40 422 |
 <!-- /tableau -->
 
 ### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -2855,15 +2855,15 @@ FISCALITÉ AFFECTÉE AUX OPÉRATEURS DU PROGRAMME
 
 ### EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS POUR LE PROGRAMME CHEF DE FILE
 
-<!-- tableau id=p080-t202 pages=80 -->
+<!-- tableau id=p080-t202 pages=80 lignes=ETP|ETPT -->
 EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS POUR LE PROGRAMME CHEF DE FILE
 
-| Intitulé de l’opérateur › ETP ETPT | Réalisation 2013 (1) › ETPT rémunérés par ce programme (2) | Réalisation 2013 (1) › ETP / ETPT rémunérés par les opérateurs › sous plafond | Réalisation 2013 (1) › ETP / ETPT rémunérés par les opérateurs › hors plafond | Réalisation 2013 (1) › ETP / ETPT rémunérés par les opérateurs › dont contrats aidés | Prévision 2014 (3) › ETPT rémunérés par ce programme (2) | Prévision 2014 (3) › ETP / ETPT rémunérés par les opérateurs › sous plafond | Prévision 2014 (3) › ETP / ETPT rémunérés par les opérateurs › hors plafond | Prévision 2014 (3) › ETP / ETPT rémunérés par les opérateurs › dont contrats aidés | Réalisation 2014 › ETPT rémunérés par ce programme (2) | Réalisation 2014 › ETP / ETPT rémunérés par les opérateurs › sous plafond | Réalisation 2014 › ETP / ETPT rémunérés par les opérateurs › hors plafond | Réalisation 2014 › ETP / ETPT rémunérés par les opérateurs › dont contrats aidés |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| OFII - Office français de l'immigration et de l'intégration |  | 797 807 | 0 0 | 0 0 |  | 790 801 | 0 0 | 0 0 |  | 785 801 |  |  |
-|  | 0 |  |  |  | 0 |  |  |  |  |  |  |  |
-| Total ETP Total ETPT |  | 797 807 | 0 0 | 0 0 |  | 790 801 | 0 0 | 0 0 |  | 785 801 |  |  |
-|  | 0 |  |  |  | 0 |  |  |  |  |  |  |  |
+| Intitulé de l’opérateur |  | Réalisation 2013 (1) › ETPT rémunérés par ce programme (2) | Réalisation 2013 (1) › ETP / ETPT rémunérés par les opérateurs › sous plafond | Réalisation 2013 (1) › ETP / ETPT rémunérés par les opérateurs › hors plafond | Réalisation 2013 (1) › ETP / ETPT rémunérés par les opérateurs › dont contrats aidés | Prévision 2014 (3) › ETPT rémunérés par ce programme (2) | Prévision 2014 (3) › ETP / ETPT rémunérés par les opérateurs › sous plafond | Prévision 2014 (3) › ETP / ETPT rémunérés par les opérateurs › hors plafond | Prévision 2014 (3) › ETP / ETPT rémunérés par les opérateurs › dont contrats aidés | Réalisation 2014 › ETPT rémunérés par ce programme (2) | Réalisation 2014 › ETP / ETPT rémunérés par les opérateurs › sous plafond | Réalisation 2014 › ETP / ETPT rémunérés par les opérateurs › hors plafond | Réalisation 2014 › ETP / ETPT rémunérés par les opérateurs › dont contrats aidés |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| OFII - Office français de l'immigration et de l'intégration | ETP |  | 797 807 | 0 0 | 0 0 |  | 790 801 | 0 0 | 0 0 |  | 785 801 |  |  |
+| + | ETPT | 0 |  |  |  | 0 |  |  |  |  |  |  |  |
+| Total ETP Total ETPT | ETP |  | 797 807 | 0 0 | 0 0 |  | 790 801 | 0 0 | 0 0 |  | 785 801 |  |  |
+| + | ETPT | 0 |  |  |  | 0 |  |  |  |  |  |  |  |
 <!-- /tableau -->
 
 (1) La réalisation 2013 reprend la présentation du RAP 2013. (2) Emplois des opérateurs inclus dans le plafond d'emplois du ministère. (3) La prévision 2014 fait référence aux plafonds votés en Loi de finances initiale 2014 ou, le cas échéant, en Loi de finances rectificative 2014.

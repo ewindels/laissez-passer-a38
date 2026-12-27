@@ -2353,19 +2353,19 @@ RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L’ÉTAT
 
 ### DE FILE
 
-<!-- tableau id=p070-t392 pages=70 -->
+<!-- tableau id=p070-t392 pages=70 lignes=ETP|ETPT -->
 DE FILE
 
-| Intitulé de l’opérateur › ETP ETPT | Réalisation 2014 (1) › ETPT rémunérés par ce programme (2) | Réalisation 2014 (1) › ETP / ETPT rémunérés par les opérateurs › sous plafond | Réalisation 2014 (1) › ETP / ETPT rémunérés par les opérateurs › hors plafond | Réalisation 2014 (1) › ETP / ETPT rémunérés par les opérateurs › dont contrats aidés | LFI 2015 › ETPT rémunérés par ce programme (2) | LFI 2015 › ETPT rémunérés par les opérateurs › sous plafond | LFI 2015 › ETPT rémunérés par les opérateurs › hors plafond | LFI 2015 › ETPT rémunérés par les opérateurs › dont contrats aidés | PLF 2016 › ETPT rémunérés par ce programme (2) | PLF 2016 › ETPT rémunérés par les opérateurs › sous plafond | PLF 2016 › ETPT rémunérés par les opérateurs › hors plafond | PLF 2016 › ETPT rémunérés par les opérateurs › dont contrats aidés |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| EPIDe - Etablissement public d'insertion de la défense |  | 926 917 |  |  |  |  |  |  |  |  |  |  |
-|  |  |  |  |  |  | 924 |  |  |  | 1 076 |  |  |
-| Fonds de solidarité |  | 13 13 |  |  |  |  |  |  |  |  |  |  |
-|  |  |  |  |  |  | 15 |  |  |  | 15 |  |  |
-| Pôle emploi |  | 46 634 46 634 | 3 486 3 486 | 1 372 1 372 |  |  |  |  |  |  |  |  |
-|  |  |  |  |  |  | 46 742 | 2 680 |  |  | 46 742 | 3 486 | 1 370 |
-| Total ETP |  | 47 573 | 3 486 | 1 372 |  |  |  |  |  |  |  |  |
-| Total ETPT |  | 47 564 | 3 486 | 1 372 |  | 47 681 | 2 680 |  |  | 47 833 | 3 486 | 1 370 |
+| Intitulé de l’opérateur |  | Réalisation 2014 (1) › ETPT rémunérés par ce programme (2) | Réalisation 2014 (1) › ETP / ETPT rémunérés par les opérateurs › sous plafond | Réalisation 2014 (1) › ETP / ETPT rémunérés par les opérateurs › hors plafond | Réalisation 2014 (1) › ETP / ETPT rémunérés par les opérateurs › dont contrats aidés | LFI 2015 › ETPT rémunérés par ce programme (2) | LFI 2015 › ETPT rémunérés par les opérateurs › sous plafond | LFI 2015 › ETPT rémunérés par les opérateurs › hors plafond | LFI 2015 › ETPT rémunérés par les opérateurs › dont contrats aidés | PLF 2016 › ETPT rémunérés par ce programme (2) | PLF 2016 › ETPT rémunérés par les opérateurs › sous plafond | PLF 2016 › ETPT rémunérés par les opérateurs › hors plafond | PLF 2016 › ETPT rémunérés par les opérateurs › dont contrats aidés |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| EPIDe - Etablissement public d'insertion de la défense | ETP |  | 926 917 |  |  |  |  |  |  |  |  |  |  |
+| + | ETPT |  |  |  |  |  | 924 |  |  |  | 1 076 |  |  |
+| Fonds de solidarité | ETP |  | 13 13 |  |  |  |  |  |  |  |  |  |  |
+| + | ETPT |  |  |  |  |  | 15 |  |  |  | 15 |  |  |
+| Pôle emploi | ETP |  | 46 634 46 634 | 3 486 3 486 | 1 372 1 372 |  |  |  |  |  |  |  |  |
+| + | ETPT |  |  |  |  |  | 46 742 | 2 680 |  |  | 46 742 | 3 486 | 1 370 |
+| Total ETP |  |  | 47 573 | 3 486 | 1 372 |  |  |  |  |  |  |  |  |
+| Total ETPT |  |  | 47 564 | 3 486 | 1 372 |  | 47 681 | 2 680 |  |  | 47 833 | 3 486 | 1 370 |
 <!-- /tableau -->
 
 (1)  La réalisation 2014 reprend la présentation du RAP 2014. (2)  Emplois des opérateurs inclus dans le plafond d'emplois du ministère.

@@ -638,28 +638,28 @@ Chaque décision détermine le bénéficiaire, le taux du prêt, sa durée maxim
 
 ##### AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p023-t267 pages=23 -->
+<!-- tableau id=p023-t267 pages=23 lignes="LFI 2026|PLF 2027" -->
 AUTORISATIONS D'ENGAGEMENT
 
-| Action / Sous-action LFI 2026 PLF 2027 | Titre 7 Dépenses d’opérations financières | FdC et AdP attendus |
-| --- | --- | --- |
-| 01 – Avances au titre du préfinancement des aides communautaires de la politique agricole commune | 9 000 000 000 | 0 |
-|  | 9 000 000 000 | 0 |
-| Totaux | 9 000 000 000 | 0 |
-|  | 9 000 000 000 | 0 |
+| Action / Sous-action |  | Titre 7 Dépenses d’opérations financières | FdC et AdP attendus |
+| --- | --- | --- | --- |
+| 01 – Avances au titre du préfinancement des aides communautaires de la politique agricole commune | LFI 2026 | 9 000 000 000 | 0 |
+| + | PLF 2027 | 9 000 000 000 | 0 |
+| Totaux | LFI 2026 | 9 000 000 000 | 0 |
+| + | PLF 2027 | 9 000 000 000 | 0 |
 <!-- /tableau -->
 
 ##### CRÉDITS DE PAIEMENTS
 
-<!-- tableau id=p023-t398 pages=23 -->
+<!-- tableau id=p023-t398 pages=23 lignes="LFI 2026|PLF 2027" -->
 CRÉDITS DE PAIEMENTS
 
-| Action / Sous-action LFI 2026 PLF 2027 | Titre 7 Dépenses d’opérations financières | FdC et AdP attendus |
-| --- | --- | --- |
-| 01 – Avances au titre du préfinancement des aides communautaires de la politique agricole commune | 9 000 000 000 | 0 |
-|  | 9 000 000 000 | 0 |
-| Totaux | 9 000 000 000 | 0 |
-|  | 9 000 000 000 | 0 |
+| Action / Sous-action |  | Titre 7 Dépenses d’opérations financières | FdC et AdP attendus |
+| --- | --- | --- | --- |
+| 01 – Avances au titre du préfinancement des aides communautaires de la politique agricole commune | LFI 2026 | 9 000 000 000 | 0 |
+| + | PLF 2027 | 9 000 000 000 | 0 |
+| Totaux | LFI 2026 | 9 000 000 000 | 0 |
+| + | PLF 2027 | 9 000 000 000 | 0 |
 <!-- /tableau -->
 
 <!-- p. 24 -->
@@ -815,28 +815,28 @@ L’Agence France Trésor est chargée de mettre en œuvre les avances ayant fai
 
 ##### AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p031-t267 pages=31 -->
+<!-- tableau id=p031-t267 pages=31 lignes="LFI 2026|PLF 2027" -->
 AUTORISATIONS D'ENGAGEMENT
 
-| Action / Sous-action LFI 2026 PLF 2027 | Titre 7 Dépenses d’opérations financières | FdC et AdP attendus |
-| --- | --- | --- |
-| 01 – Avances à des organismes distincts de l'État et gérant des services publics | 210 000 000 | 0 |
-|  | 360 000 000 | 0 |
-| Totaux | 210 000 000 | 0 |
-|  | 360 000 000 | 0 |
+| Action / Sous-action |  | Titre 7 Dépenses d’opérations financières | FdC et AdP attendus |
+| --- | --- | --- | --- |
+| 01 – Avances à des organismes distincts de l'État et gérant des services publics | LFI 2026 | 210 000 000 | 0 |
+| + | PLF 2027 | 360 000 000 | 0 |
+| Totaux | LFI 2026 | 210 000 000 | 0 |
+| + | PLF 2027 | 360 000 000 | 0 |
 <!-- /tableau -->
 
 ##### CRÉDITS DE PAIEMENTS
 
-<!-- tableau id=p031-t398 pages=31 -->
+<!-- tableau id=p031-t398 pages=31 lignes="LFI 2026|PLF 2027" -->
 CRÉDITS DE PAIEMENTS
 
-| Action / Sous-action LFI 2026 PLF 2027 | Titre 7 Dépenses d’opérations financières | FdC et AdP attendus |
-| --- | --- | --- |
-| 01 – Avances à des organismes distincts de l'État et gérant des services publics | 210 000 000 | 0 |
-|  | 360 000 000 | 0 |
-| Totaux | 210 000 000 | 0 |
-|  | 360 000 000 | 0 |
+| Action / Sous-action |  | Titre 7 Dépenses d’opérations financières | FdC et AdP attendus |
+| --- | --- | --- | --- |
+| 01 – Avances à des organismes distincts de l'État et gérant des services publics | LFI 2026 | 210 000 000 | 0 |
+| + | PLF 2027 | 360 000 000 | 0 |
+| Totaux | LFI 2026 | 210 000 000 | 0 |
+| + | PLF 2027 | 360 000 000 | 0 |
 <!-- /tableau -->
 
 <!-- p. 32 -->
@@ -1008,28 +1008,28 @@ Chaque décision détermine le bénéficiaire, le taux de l’avance ou du prêt
 
 ##### AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p039-t267 pages=39 -->
+<!-- tableau id=p039-t267 pages=39 lignes="LFI 2026|PLF 2027" -->
 AUTORISATIONS D'ENGAGEMENT
 
-| Action / Sous-action LFI 2026 PLF 2027 | Titre 7 Dépenses d’opérations financières | FdC et AdP attendus |
-| --- | --- | --- |
-| 01 – Prêts et avances au budget annexe « Contrôle et exploitation aériens » | 30 000 000 | 0 |
-|  | 30 000 000 | 0 |
-| Totaux | 30 000 000 | 0 |
-|  | 30 000 000 | 0 |
+| Action / Sous-action |  | Titre 7 Dépenses d’opérations financières | FdC et AdP attendus |
+| --- | --- | --- | --- |
+| 01 – Prêts et avances au budget annexe « Contrôle et exploitation aériens » | LFI 2026 | 30 000 000 | 0 |
+| + | PLF 2027 | 30 000 000 | 0 |
+| Totaux | LFI 2026 | 30 000 000 | 0 |
+| + | PLF 2027 | 30 000 000 | 0 |
 <!-- /tableau -->
 
 ##### CRÉDITS DE PAIEMENTS
 
-<!-- tableau id=p039-t398 pages=39 -->
+<!-- tableau id=p039-t398 pages=39 lignes="LFI 2026|PLF 2027" -->
 CRÉDITS DE PAIEMENTS
 
-| Action / Sous-action LFI 2026 PLF 2027 | Titre 7 Dépenses d’opérations financières | FdC et AdP attendus |
-| --- | --- | --- |
-| 01 – Prêts et avances au budget annexe « Contrôle et exploitation aériens » | 30 000 000 | 0 |
-|  | 30 000 000 | 0 |
-| Totaux | 30 000 000 | 0 |
-|  | 30 000 000 | 0 |
+| Action / Sous-action |  | Titre 7 Dépenses d’opérations financières | FdC et AdP attendus |
+| --- | --- | --- | --- |
+| 01 – Prêts et avances au budget annexe « Contrôle et exploitation aériens » | LFI 2026 | 30 000 000 | 0 |
+| + | PLF 2027 | 30 000 000 | 0 |
+| Totaux | LFI 2026 | 30 000 000 | 0 |
+| + | PLF 2027 | 30 000 000 | 0 |
 <!-- /tableau -->
 
 <!-- p. 40 -->
@@ -1195,28 +1195,28 @@ Chaque décision détermine la durée maximale et le montant des sommes avancée
 
 ##### AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p047-t267 pages=47 -->
+<!-- tableau id=p047-t267 pages=47 lignes="LFI 2026|PLF 2027" -->
 AUTORISATIONS D'ENGAGEMENT
 
-| Action / Sous-action LFI 2026 PLF 2027 | Titre 7 Dépenses d’opérations financières | FdC et AdP attendus |
-| --- | --- | --- |
-| 01 – Avances à l'ONIAM au titre de l'indemnisation des victimes du Benfluorex | 15 000 000 | 0 |
-|  | 15 000 000 | 0 |
-| Totaux | 15 000 000 | 0 |
-|  | 15 000 000 | 0 |
+| Action / Sous-action |  | Titre 7 Dépenses d’opérations financières | FdC et AdP attendus |
+| --- | --- | --- | --- |
+| 01 – Avances à l'ONIAM au titre de l'indemnisation des victimes du Benfluorex | LFI 2026 | 15 000 000 | 0 |
+| + | PLF 2027 | 15 000 000 | 0 |
+| Totaux | LFI 2026 | 15 000 000 | 0 |
+| + | PLF 2027 | 15 000 000 | 0 |
 <!-- /tableau -->
 
 ##### CRÉDITS DE PAIEMENTS
 
-<!-- tableau id=p047-t398 pages=47 -->
+<!-- tableau id=p047-t398 pages=47 lignes="LFI 2026|PLF 2027" -->
 CRÉDITS DE PAIEMENTS
 
-| Action / Sous-action LFI 2026 PLF 2027 | Titre 7 Dépenses d’opérations financières | FdC et AdP attendus |
-| --- | --- | --- |
-| 01 – Avances à l'ONIAM au titre de l'indemnisation des victimes du Benfluorex | 15 000 000 | 0 |
-|  | 15 000 000 | 0 |
-| Totaux | 15 000 000 | 0 |
-|  | 15 000 000 | 0 |
+| Action / Sous-action |  | Titre 7 Dépenses d’opérations financières | FdC et AdP attendus |
+| --- | --- | --- | --- |
+| 01 – Avances à l'ONIAM au titre de l'indemnisation des victimes du Benfluorex | LFI 2026 | 15 000 000 | 0 |
+| + | PLF 2027 | 15 000 000 | 0 |
+| Totaux | LFI 2026 | 15 000 000 | 0 |
+| + | PLF 2027 | 15 000 000 | 0 |
 <!-- /tableau -->
 
 <!-- p. 48 -->
@@ -1409,13 +1409,13 @@ PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2026, 2027, 2028 ET 2029
 
 ##### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2026 ET 2027
 
-<!-- tableau id=p057-t474 pages=57 -->
+<!-- tableau id=p057-t474 pages=57 lignes="LFI 2026|PLF 2027" -->
 PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2026 ET 2027
 
-| Titre / Catégorie LFI 2026 PLF 2027 | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
-| --- | --- | --- | --- | --- |
-| Totaux | 0 | 0 | 0 | 0 |
-|  | 0 | 0 | 0 | 0 |
+| Titre / Catégorie |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- |
+| Totaux | LFI 2026 | 0 | 0 | 0 | 0 |
+| + | PLF 2027 | 0 | 0 | 0 | 0 |
 <!-- /tableau -->
 
 <!-- p. 58 -->
@@ -1583,13 +1583,13 @@ PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2026, 2027, 2028 ET 2029
 
 ##### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2026 ET 2027
 
-<!-- tableau id=p065-t474 pages=65 -->
+<!-- tableau id=p065-t474 pages=65 lignes="LFI 2026|PLF 2027" -->
 PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2026 ET 2027
 
-| Titre / Catégorie LFI 2026 PLF 2027 | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
-| --- | --- | --- | --- | --- |
-| Totaux | 0 | 0 | 0 | 0 |
-|  | 0 | 0 | 0 | 0 |
+| Titre / Catégorie |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- |
+| Totaux | LFI 2026 | 0 | 0 | 0 | 0 |
+| + | PLF 2027 | 0 | 0 | 0 | 0 |
 <!-- /tableau -->
 
 <!-- p. 66 -->
@@ -1777,13 +1777,13 @@ PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2026, 2027, 2028 ET 2029
 
 ##### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2026 ET 2027
 
-<!-- tableau id=p074-t474 pages=74 -->
+<!-- tableau id=p074-t474 pages=74 lignes="LFI 2026|PLF 2027" -->
 PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2026 ET 2027
 
-| Titre / Catégorie LFI 2026 PLF 2027 | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
-| --- | --- | --- | --- | --- |
-| Totaux | 0 | 0 | 0 | 0 |
-|  | 0 | 0 | 0 | 0 |
+| Titre / Catégorie |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- |
+| Totaux | LFI 2026 | 0 | 0 | 0 | 0 |
+| + | PLF 2027 | 0 | 0 | 0 | 0 |
 <!-- /tableau -->
 
 <!-- p. 75 -->
@@ -1908,28 +1908,28 @@ Chaque décision détermine le bénéficiaire, le taux du prêt, sa durée maxim
 
 ##### AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p082-t267 pages=82 -->
+<!-- tableau id=p082-t267 pages=82 lignes="LFI 2026|PLF 2027" -->
 AUTORISATIONS D'ENGAGEMENT
 
-| Action / Sous-action LFI 2026 PLF 2027 | Titre 7 Dépenses d’opérations financières | FdC et AdP attendus |
-| --- | --- | --- |
-| 01 – Prêts au titre du financement des aides européennes versées à FranceAgriMer | 40 000 000 | 0 |
-|  | 10 000 000 | 0 |
-| Totaux | 40 000 000 | 0 |
-|  | 10 000 000 | 0 |
+| Action / Sous-action |  | Titre 7 Dépenses d’opérations financières | FdC et AdP attendus |
+| --- | --- | --- | --- |
+| 01 – Prêts au titre du financement des aides européennes versées à FranceAgriMer | LFI 2026 | 40 000 000 | 0 |
+| + | PLF 2027 | 10 000 000 | 0 |
+| Totaux | LFI 2026 | 40 000 000 | 0 |
+| + | PLF 2027 | 10 000 000 | 0 |
 <!-- /tableau -->
 
 ##### CRÉDITS DE PAIEMENTS
 
-<!-- tableau id=p082-t398 pages=82 -->
+<!-- tableau id=p082-t398 pages=82 lignes="LFI 2026|PLF 2027" -->
 CRÉDITS DE PAIEMENTS
 
-| Action / Sous-action LFI 2026 PLF 2027 | Titre 7 Dépenses d’opérations financières | FdC et AdP attendus |
-| --- | --- | --- |
-| 01 – Prêts au titre du financement des aides européennes versées à FranceAgriMer | 40 000 000 | 0 |
-|  | 10 000 000 | 0 |
-| Totaux | 40 000 000 | 0 |
-|  | 10 000 000 | 0 |
+| Action / Sous-action |  | Titre 7 Dépenses d’opérations financières | FdC et AdP attendus |
+| --- | --- | --- | --- |
+| 01 – Prêts au titre du financement des aides européennes versées à FranceAgriMer | LFI 2026 | 40 000 000 | 0 |
+| + | PLF 2027 | 10 000 000 | 0 |
+| Totaux | LFI 2026 | 40 000 000 | 0 |
+| + | PLF 2027 | 10 000 000 | 0 |
 <!-- /tableau -->
 
 <!-- p. 83 -->

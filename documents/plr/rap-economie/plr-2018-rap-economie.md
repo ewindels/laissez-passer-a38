@@ -3794,18 +3794,18 @@ Il convient de noter que l’objectif d’une couverture intégrale du territoir
 
 ### 2018 / AUTORISATIONS D’ENGAGEMENT
 
-<!-- tableau id=p106-t255 pages=106 -->
+<!-- tableau id=p106-t255 pages=106 lignes="Prévision LFI 2018|Consommation 2018" -->
 2018 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l'action / sous-action Prévision LFI 2018 Consommation 2018 | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP prévus en LFI |
-| --- | --- | --- |
-| 01 – Réseaux d'initiative publique | 208 000 000 | 208 000 000 |
-|  | 158 518 734 |  |
-| Total des AE prévues en LFI | 208 000 000 | 208 000 000 |
-| Ouvertures par voie de FDC et ADP |  |  |
-| Ouvertures / annulations (hors FDC et ADP) | \+40 816 909 |  |
-| Total des AE ouvertes | 248 816 909 |  |
-| Total des AE consommées | 158 518 734 |  |
+| Numéro et intitulé de l'action / sous-action |  | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP prévus en LFI |
+| --- | --- | --- | --- |
+| 01 – Réseaux d'initiative publique | Prévision LFI 2018 | 208 000 000 | 208 000 000 |
+| + | Consommation 2018 | 158 518 734 |  |
+| Total des AE prévues en LFI |  | 208 000 000 | 208 000 000 |
+| Ouvertures par voie de FDC et ADP |  |  |  |
+| Ouvertures / annulations (hors FDC et ADP) |  | \+40 816 909 |  |
+| Total des AE ouvertes |  | 248 816 909 |  |
+| Total des AE consommées |  | 158 518 734 |  |
 <!-- /tableau -->
 
 ### 2018 / CRÉDITS DE PAIEMENT
@@ -3830,28 +3830,28 @@ Il convient de noter que l’objectif d’une couverture intégrale du territoir
 
 ### 2017 / AUTORISATIONS D’ENGAGEMENT
 
-<!-- tableau id=p107-t255 pages=107 -->
+<!-- tableau id=p107-t255 pages=107 lignes="Prévision LFI 2017|Consommation 2017" -->
 2017 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l'action / sous-action Prévision LFI 2017 Consommation 2017 | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP |
-| --- | --- | --- |
-| 01 – Réseaux d'initiative publique | 409 500 000 | 409 500 000 |
-|  | 394 336 590 | 394 336 590 |
-| Total des AE prévues en LFI | 409 500 000 | 409 500 000 |
-| Total des AE consommées | 394 336 590 | 394 336 590 |
+| Numéro et intitulé de l'action / sous-action |  | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP |
+| --- | --- | --- | --- |
+| 01 – Réseaux d'initiative publique | Prévision LFI 2017 | 409 500 000 | 409 500 000 |
+| + | Consommation 2017 | 394 336 590 | 394 336 590 |
+| Total des AE prévues en LFI |  | 409 500 000 | 409 500 000 |
+| Total des AE consommées |  | 394 336 590 | 394 336 590 |
 <!-- /tableau -->
 
 ### 2017 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p107-t398 pages=107 -->
+<!-- tableau id=p107-t398 pages=107 lignes="Prévision LFI 2017|Consommation 2017" -->
 2017 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action / sous-action Prévision LFI 2017 Consommation 2017 | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP |
-| --- | --- | --- |
-| 01 – Réseaux d'initiative publique | 0 | 0 |
-|  | 8 100 043 | 8 100 043 |
-| Total des CP prévus en LFI | 0 | 0 |
-| Total des CP consommés | 8 100 043 | 8 100 043 |
+| Numéro et intitulé de l'action / sous-action |  | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP |
+| --- | --- | --- | --- |
+| 01 – Réseaux d'initiative publique | Prévision LFI 2017 | 0 | 0 |
+| + | Consommation 2017 | 8 100 043 | 8 100 043 |
+| Total des CP prévus en LFI |  | 0 | 0 |
+| Total des CP consommés |  | 8 100 043 | 8 100 043 |
 <!-- /tableau -->
 
 <!-- p. 108 -->
@@ -3916,18 +3916,18 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 ### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-<!-- tableau id=p110-t224 pages=110 -->
+<!-- tableau id=p110-t224 pages=110 lignes="Prévision LFI|Consommation" -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI Consommation | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 – Réseaux d'initiative publique |  | 208 000 000 | 208 000 000 |  |  |  |
-|  |  | 158 518 734 | 158 518 734 |  | -10 900 000 | -10 900 000 |
-| Total des crédits prévus en LFI |  | 208 000 000 | 208 000 000 |  |  |  |
-| Ouvertures / annulations y.c. FDC et ADP | 0 | \+40 816 909 | \+40 816 909 | 0 | -10 900 000 | -10 900 000 |
-| Total des crédits ouverts | 0 | 248 816 909 | 248 816 909 | 0 | -10 900 000 | -10 900 000 |
-| Total des crédits consommés |  | 158 518 734 | 158 518 734 |  | -10 900 000 | -10 900 000 |
-| Crédits ouverts - crédits consommés | 0 | \+90 298 175 | \+90 298 175 | 0 | 0 | 0 |
+| Numéro et intitulé de l’action / sous-action |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Réseaux d'initiative publique | Prévision LFI |  | 208 000 000 | 208 000 000 |  |  |  |
+| + | Consommation |  | 158 518 734 | 158 518 734 |  | -10 900 000 | -10 900 000 |
+| Total des crédits prévus en LFI |  |  | 208 000 000 | 208 000 000 |  |  |  |
+| Ouvertures / annulations y.c. FDC et ADP |  | 0 | \+40 816 909 | \+40 816 909 | 0 | -10 900 000 | -10 900 000 |
+| Total des crédits ouverts |  | 0 | 248 816 909 | 248 816 909 | 0 | -10 900 000 | -10 900 000 |
+| Total des crédits consommés |  |  | 158 518 734 | 158 518 734 |  | -10 900 000 | -10 900 000 |
+| Crédits ouverts - crédits consommés |  | 0 | \+90 298 175 | \+90 298 175 | 0 | 0 | 0 |
 <!-- /tableau -->
 
 (*) hors FDC et ADP pour les montants de la LFI

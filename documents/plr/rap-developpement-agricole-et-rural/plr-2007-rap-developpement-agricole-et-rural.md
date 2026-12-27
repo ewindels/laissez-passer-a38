@@ -328,34 +328,34 @@ Afin d’accompagner l’évolution des exploitations agricoles vers le dévelop
 
 ### 2006 / AUTORISATIONS D’ENGAGEMENT
 
-<!-- tableau id=p019-t255 pages=19 -->
+<!-- tableau id=p019-t255 pages=19 lignes="Prévision LFI 2006|Consommation 2006" -->
 2006 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI 2006 Consommation 2006 | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- |
-| 01 | Développement agricole et rural |  | 134 960 000 | 134 960 000 | 134 960 000 |
-|  | pluriannuel (libellé modifié) | 95 922 | 124 658 988 |  | 124 754 910 |
-| › 01-01 | Développement agricole et rural pluriannuel, hors engagements de l’Agence de développement agricole et rural |  | 95 500 000 | 95 500 000 | 95 500 000 |
-| › 01-02 | Développement agricole et rural pluriannuel : reprise des engagements de l’Agence de développement agricole et rural |  | 39 460 000 | 39 460 000 | 39 460 000 |
-| 02 | Fonction support | 500 000 |  | 500 000 | 500 000 |
-| Totaux des AE prévues en LFI |  | 500 000 | 134 960 000 | 135 460 000 | 135 460 000 |
-| Totaux des AE consommées |  | 95 922 | 124 658 988 |  | 124 754 910 |
+| Numéro et intitulé de l’action / sous-action | + |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- |
+| 01 | Développement agricole et rural pluriannuel (libellé modifié) | Prévision LFI 2006 |  | 134 960 000 | 134 960 000 | 134 960 000 |
+| + |  | Consommation 2006 | 95 922 | 124 658 988 |  | 124 754 910 |
+| › 01-01 | Développement agricole et rural pluriannuel, hors engagements de l’Agence de développement agricole et rural |  |  | 95 500 000 | 95 500 000 | 95 500 000 |
+| › 01-02 | Développement agricole et rural pluriannuel : reprise des engagements de l’Agence de développement agricole et rural |  |  | 39 460 000 | 39 460 000 | 39 460 000 |
+| 02 | Fonction support |  | 500 000 |  | 500 000 | 500 000 |
+| Totaux des AE prévues en LFI |  |  | 500 000 | 134 960 000 | 135 460 000 | 135 460 000 |
+| Totaux des AE consommées |  |  | 95 922 | 124 658 988 |  | 124 754 910 |
 <!-- /tableau -->
 
 ### 2006 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p019-t492 pages=19 -->
+<!-- tableau id=p019-t492 pages=19 lignes="Prévision LFI 2006|Consommation 2006" -->
 2006 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI 2006 Consommation 2006 | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- |
-| 01 | Développement agricole et rural |  | 110 400 000 | 110 400 000 | 110 400 000 |
-|  | pluriannuel (libellé modifié) | 95 922 | 99 595 102 |  | 99 691 024 |
-| › 01-01 | Développement agricole et rural pluriannuel, hors engagements de l’Agence de développement agricole et rural |  | 76 400 000 | 76 400 000 | 76 400 000 |
-| › 01-02 | Développement agricole et rural pluriannuel : reprise des engagements de l’Agence de développement agricole et rural |  | 34 000 000 | 34 000 000 | 34 000 000 |
-| 02 | Fonction support | 500 000 |  | 500 000 | 500 000 |
-| Totaux des CP prévus en LFI |  | 500 000 | 110 400 000 | 110 900 000 | 110 900 000 |
-| Totaux des CP consommés |  | 95 922 | 99 595 102 |  | 99 691 024 |
+| Numéro et intitulé de l’action / sous-action | + |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- |
+| 01 | Développement agricole et rural pluriannuel (libellé modifié) | Prévision LFI 2006 |  | 110 400 000 | 110 400 000 | 110 400 000 |
+| + |  | Consommation 2006 | 95 922 | 99 595 102 |  | 99 691 024 |
+| › 01-01 | Développement agricole et rural pluriannuel, hors engagements de l’Agence de développement agricole et rural |  |  | 76 400 000 | 76 400 000 | 76 400 000 |
+| › 01-02 | Développement agricole et rural pluriannuel : reprise des engagements de l’Agence de développement agricole et rural |  |  | 34 000 000 | 34 000 000 | 34 000 000 |
+| 02 | Fonction support |  | 500 000 |  | 500 000 | 500 000 |
+| Totaux des CP prévus en LFI |  |  | 500 000 | 110 400 000 | 110 900 000 | 110 900 000 |
+| Totaux des CP consommés |  |  | 95 922 | 99 595 102 |  | 99 691 024 |
 <!-- /tableau -->
 
 <!-- p. 20 -->

@@ -3303,13 +3303,13 @@ Tableau de financement abrégé (en milliers d’euros)
 
 ### DÉPENSES 2012 DE L’OPÉRATEUR PAR DESTINATION
 
-<!-- tableau id=p087-t634 pages=87 unite="(en milliers d’euros)" -->
+<!-- tableau id=p087-t634 pages=87 unite="(en milliers d’euros)" lignes=Prévision|Consommation -->
 Avertissement : Les dépenses 2012 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
 
-| Destination Prévision Consommation | Personnel | Fonctionnement | Intervention | Investissement | Total |
-| --- | --- | --- | --- | --- | --- |
-| EPSF | 10 197 | 3 721 | 0 | 253 | 14 171 |
-|  | 8 735 | 2 936 |  | 170 | 11 841 |
+| Destination |  | Personnel | Fonctionnement | Intervention | Investissement | Total |
+| --- | --- | --- | --- | --- | --- | --- |
+| EPSF | Prévision | 10 197 | 3 721 | 0 | 253 | 14 171 |
+| + | Consommation | 8 735 | 2 936 |  | 170 | 11 841 |
 <!-- /tableau -->
 
 <!-- p. 88 -->

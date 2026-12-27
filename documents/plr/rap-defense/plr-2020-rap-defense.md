@@ -12650,13 +12650,13 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 *
 
 ### 04 – Politique immobilière
 
-<!-- tableau id=p293-t242 pages=293 -->
+<!-- tableau id=p293-t242 pages=293 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 04 – Politique immobilière
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 04 – Politique immobilière |  | 593 278 372 | 593 278 372 |  | 498 560 104 | 498 560 104 |
-|  | -4 308 | 555 854 447 | 555 850 139 | -4 308 | 410 202 949 | 410 198 641 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 04 – Politique immobilière | Prévision LFI y.c. FdC et AdP |  | 593 278 372 | 593 278 372 |  | 498 560 104 | 498 560 104 |
+| + | Réalisation | -4 308 | 555 854 447 | 555 850 139 | -4 308 | 410 202 949 | 410 198 641 |
 <!-- /tableau -->
 
 L’action n°04 « Politique immobilière » comprend deux opérations stratégiques (OS), une qui recouvre des dépenses de fonctionnement – l’OS « Fonctionnement et activités spécifiques » - et une qui finance des infrastructures de défense hors forces (OS « Infrastructures de défense »).
@@ -13725,13 +13725,13 @@ AUTORISATIONS D’ENGAGEMENTS ET CRÉDITS DE PAIEMENT ANNÉE 2020 (EN €)
 
 ### 10 – Restructurations
 
-<!-- tableau id=p315-t178 pages=315 -->
+<!-- tableau id=p315-t178 pages=315 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 10 – Restructurations
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 10 – Restructurations |  | 22 071 669 | 22 071 669 |  | 22 865 254 | 22 865 254 |
-|  |  | 36 291 364 | 36 291 364 |  | 30 800 278 | 30 800 278 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 10 – Restructurations | Prévision LFI y.c. FdC et AdP |  | 22 071 669 | 22 071 669 |  | 22 865 254 | 22 865 254 |
+| + | Réalisation |  | 36 291 364 | 36 291 364 |  | 30 800 278 | 30 800 278 |
 <!-- /tableau -->
 
 L’action 10 concerne la mise en œuvre des restructurations qui ont été décidées dans le cadre de la réforme du ministère des armées.
@@ -13950,13 +13950,13 @@ Au sein des JPE des différentes sous actions, les éléments présentés intèg
 
 ### 11 – Pilotage, soutien et communication
 
-<!-- tableau id=p320-t164 pages=320 -->
+<!-- tableau id=p320-t164 pages=320 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 11 – Pilotage, soutien et communication
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 11 – Pilotage, soutien et communication |  | 371 873 362 | 371 873 362 |  | 411 372 012 | 411 372 012 |
-|  | 1 116 | 339 256 367 | 339 257 483 | 1 116 | 379 264 385 | 379 265 501 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 11 – Pilotage, soutien et communication | Prévision LFI y.c. FdC et AdP |  | 371 873 362 | 371 873 362 |  | 411 372 012 | 411 372 012 |
+| + | Réalisation | 1 116 | 339 256 367 | 339 257 483 | 1 116 | 379 264 385 | 379 265 501 |
 <!-- /tableau -->
 
 Les crédits de cette action permettent principalement au ministère des armées :

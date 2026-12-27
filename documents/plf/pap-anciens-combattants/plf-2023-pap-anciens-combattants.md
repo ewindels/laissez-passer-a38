@@ -274,7 +274,8 @@ La politique de mémoire sera financée à hauteur de 20,9 M€ pour l’année
 | + | PLF 2023 | 1 721 288 380 | -8,38 % | 213 809 | 1 721 288 380 | -8,38 % | 213 809 |
 | + | Prévision indicative 2024 | 1 702 245 307 | -1,11 % | 220 828 | 1 702 245 307 | -1,11 % | 220 828 |
 | + | Prévision indicative 2025 | 1 597 755 591 | -6,14 % | 228 619 | 1 597 755 591 | -6,14 % | 228 619 |
-| Titre 7 – Dépenses d’opérations financières | LFI 2022 | 7 800 000 | -100,00 % |  | 7 460 000 | -100,00 % |  |
+| Titre 7 – Dépenses d’opérations financières | LFI 2022 | 7 800 000 |  |  | 7 460 000 |  |  |
+| + | PLF 2023 |  | -100,00 % |  |  | -100,00 % |  |
 | 158 – Indemnisation des victimes des persécutions antisémites et des actes de barbarie pendant la seconde guerre mondiale | LFI 2022 | 92 764 636 |  |  | 92 764 636 |  |  |
 | + | PLF 2023 | 91 551 101 | -1,31 % |  | 91 551 101 | -1,31 % |  |
 | + | Prévision indicative 2024 | 89 866 642 | -1,84 % |  | 89 866 642 | -1,84 % |  |

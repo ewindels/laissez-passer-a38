@@ -837,22 +837,22 @@ La gestion de l’épidémie de covid-19 n’a pas eu d’impact sur la gestion 
 
 ##### 2020 / AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p028-t499 pages=28 -->
+<!-- tableau id=p028-t499 pages=28 lignes="Prévision LFI 2020|Consommation 2020" -->
 2020 / AUTORISATIONS D'ENGAGEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2020 Consommation 2020 | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
-| --- | --- | --- | --- | --- | --- | --- |
-| 11 – Pilotage de la politique de santé 13 538 397 50 183 290 publique 13 018 926 33 822 164 |  |  |  |  | 63 721 687 | 63 721 687 46 841 090 |
-| 12 – Santé des populations 1 010 000 157 563 1 032 900 |  |  |  |  | 1 010 000 | 1 010 000 1 190 463 |
-| 14 – Prévention des maladies chroniques 42 013 644 9 611 000 et qualité de vie des malades 40 267 211 10 035 237 |  |  |  |  | 51 624 644 | 51 624 644 50 302 448 |
-| 15 – Prévention des risques liés à 24 060 038 1 425 000 l'environnement et à l'alimentation 23 303 015 2 319 790 |  |  |  |  | 25 485 038 | 25 485 038 25 622 805 |
-| 16 – Veille et sécurité sanitaire 1 210 000 400 000 514 401 568 2 011 200 133 217 722 |  |  |  |  | 1 610 000 | 1 610 000 649 630 490 |
-| 17 – Politique des produits de santé et de 4 179 000 la qualité des pratiques et des soins -11 326 4 179 000 |  |  |  |  | 4 179 000 | 4 179 000 4 167 675 |
-| 18 – Projets régionaux de santé |  |  |  |  | 0 | 0 |
-|  |  |  |  |  |  | 0 |
-| 19 – Modernisation de l'offre de soins 1 442 239 5 551 565 43 000 000 451 518 2 897 245 48 845 798 |  |  |  |  | 49 993 804 | 49 993 804 52 194 562 |
-| Total des AE prévues en LFI 1 442 239 86 373 644 0 109 808 290 |  |  |  |  | 197 624 173 | 197 624 173 |
-| Total des AE consommées 451 518 594 034 203 2 011 200 233 452 611 |  |  |  |  |  | 829 949 532 |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 11 – Pilotage de la politique de santé 13 538 397 50 183 290 publique 13 018 926 33 822 164 |  |  |  |  |  | 63 721 687 | 63 721 687 46 841 090 |
+| 12 – Santé des populations 1 010 000 157 563 1 032 900 |  |  |  |  |  | 1 010 000 | 1 010 000 1 190 463 |
+| 14 – Prévention des maladies chroniques 42 013 644 9 611 000 et qualité de vie des malades 40 267 211 10 035 237 |  |  |  |  |  | 51 624 644 | 51 624 644 50 302 448 |
+| 15 – Prévention des risques liés à 24 060 038 1 425 000 l'environnement et à l'alimentation 23 303 015 2 319 790 |  |  |  |  |  | 25 485 038 | 25 485 038 25 622 805 |
+| 16 – Veille et sécurité sanitaire 1 210 000 400 000 514 401 568 2 011 200 133 217 722 |  |  |  |  |  | 1 610 000 | 1 610 000 649 630 490 |
+| 17 – Politique des produits de santé et de 4 179 000 la qualité des pratiques et des soins -11 326 4 179 000 |  |  |  |  |  | 4 179 000 | 4 179 000 4 167 675 |
+| 18 – Projets régionaux de santé | Prévision LFI 2020 |  |  |  |  | 0 | 0 |
+| + | Consommation 2020 |  |  |  |  |  | 0 |
+| 19 – Modernisation de l'offre de soins 1 442 239 5 551 565 43 000 000 451 518 2 897 245 48 845 798 |  |  |  |  |  | 49 993 804 | 49 993 804 52 194 562 |
+| Total des AE prévues en LFI 1 442 239 86 373 644 0 109 808 290 |  |  |  |  |  | 197 624 173 | 197 624 173 |
+| Total des AE consommées 451 518 594 034 203 2 011 200 233 452 611 |  |  |  |  |  |  | 829 949 532 |
 <!-- /tableau -->
 
 <!-- p. 29 -->
@@ -860,22 +860,22 @@ La gestion de l’épidémie de covid-19 n’a pas eu d’impact sur la gestion 
 
 ##### 2020 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p029-t136 pages=29 -->
+<!-- tableau id=p029-t136 pages=29 lignes="Prévision LFI 2020|Consommation 2020" -->
 2020 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2020 Consommation 2020 | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
-| --- | --- | --- | --- | --- | --- | --- |
-| 11 – Pilotage de la politique de santé 13 538 397 50 183 290 publique 13 270 781 25 821 618 |  |  |  |  | 63 721 687 | 63 721 687 39 092 399 |
-| 12 – Santé des populations 1 010 000 190 000 1 032 900 |  |  |  |  | 1 010 000 | 1 010 000 1 222 900 |
-| 14 – Prévention des maladies chroniques 42 013 644 11 611 000 et qualité de vie des malades 40 281 461 12 099 818 |  |  |  |  | 53 624 644 | 53 624 644 52 381 279 |
-| 15 – Prévention des risques liés à 24 060 038 1 425 000 l'environnement et à l'alimentation 23 404 865 2 113 690 |  |  |  |  | 25 485 038 | 25 485 038 25 518 555 |
-| 16 – Veille et sécurité sanitaire 1 210 000 400 000 480 001 298 133 217 722 |  |  |  |  | 1 610 000 | 1 610 000 613 219 020 |
-| 17 – Politique des produits de santé et de 4 179 000 la qualité des pratiques et des soins 4 149 000 |  |  |  |  | 4 179 000 | 4 179 000 4 149 000 |
-| 18 – Projets régionaux de santé |  |  |  |  | 0 | 0 |
-|  |  |  |  |  |  | 0 |
-| 19 – Modernisation de l'offre de soins 1 442 239 5 551 565 44 300 000 451 518 1 921 457 50 029 071 |  |  |  |  | 51 293 804 | 51 293 804 52 402 046 |
-| Total des CP prévus en LFI 1 442 239 86 373 644 0 113 108 290 |  |  |  |  | 200 924 173 | 200 924 173 |
-| Total des CP consommés 451 518 559 069 862 0 228 463 819 |  |  |  |  |  | 787 985 199 |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 11 – Pilotage de la politique de santé 13 538 397 50 183 290 publique 13 270 781 25 821 618 |  |  |  |  |  | 63 721 687 | 63 721 687 39 092 399 |
+| 12 – Santé des populations 1 010 000 190 000 1 032 900 |  |  |  |  |  | 1 010 000 | 1 010 000 1 222 900 |
+| 14 – Prévention des maladies chroniques 42 013 644 11 611 000 et qualité de vie des malades 40 281 461 12 099 818 |  |  |  |  |  | 53 624 644 | 53 624 644 52 381 279 |
+| 15 – Prévention des risques liés à 24 060 038 1 425 000 l'environnement et à l'alimentation 23 404 865 2 113 690 |  |  |  |  |  | 25 485 038 | 25 485 038 25 518 555 |
+| 16 – Veille et sécurité sanitaire 1 210 000 400 000 480 001 298 133 217 722 |  |  |  |  |  | 1 610 000 | 1 610 000 613 219 020 |
+| 17 – Politique des produits de santé et de 4 179 000 la qualité des pratiques et des soins 4 149 000 |  |  |  |  |  | 4 179 000 | 4 179 000 4 149 000 |
+| 18 – Projets régionaux de santé | Prévision LFI 2020 |  |  |  |  | 0 | 0 |
+| + | Consommation 2020 |  |  |  |  |  | 0 |
+| 19 – Modernisation de l'offre de soins 1 442 239 5 551 565 44 300 000 451 518 1 921 457 50 029 071 |  |  |  |  |  | 51 293 804 | 51 293 804 52 402 046 |
+| Total des CP prévus en LFI 1 442 239 86 373 644 0 113 108 290 |  |  |  |  |  | 200 924 173 | 200 924 173 |
+| Total des CP consommés 451 518 559 069 862 0 228 463 819 |  |  |  |  |  |  | 787 985 199 |
 <!-- /tableau -->
 
 ##### PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -1452,13 +1452,13 @@ En 2021, les sommes suivantes ont été versées :
 
 #### ACTION 12 – Santé des populations
 
-<!-- tableau id=p044-t180 pages=44 -->
+<!-- tableau id=p044-t180 pages=44 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 12 – Santé des populations
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 12 – Santé des populations |  | 1 230 000 | 1 230 000 |  | 1 230 000 | 1 230 000 |
-|  |  | 1 061 758 | 1 061 758 |  | 1 061 758 | 1 061 758 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 12 – Santé des populations | Prévision LFI y.c. FdC et AdP |  | 1 230 000 | 1 230 000 |  | 1 230 000 | 1 230 000 |
+| + | Réalisation |  | 1 061 758 | 1 061 758 |  | 1 061 758 | 1 061 758 |
 <!-- /tableau -->
 
 Corriger les inégalités et garantir pour tous les meilleures chances face à la maladie sont des enjeux essentiels pour la politique de santé publique qui vise à apporter au grand public et particulièrement aux plus fragiles l’information et l’éducation en santé dont ils ont besoin.
@@ -1739,13 +1739,13 @@ l convient de noter que l’Anses a bénéficié en 2020 d’une augmentation de
 
 #### ACTION 16 – Veille et sécurité sanitaire
 
-<!-- tableau id=p051-t367 pages=51 -->
+<!-- tableau id=p051-t367 pages=51 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 16 – Veille et sécurité sanitaire
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 16 – Veille et sécurité sanitaire |  | 1 610 000 | 1 610 000 |  | 1 610 000 | 1 610 000 |
-|  |  | 212 341 478 | 212 341 478 |  | 229 675 306 | 229 675 306 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 16 – Veille et sécurité sanitaire | Prévision LFI y.c. FdC et AdP |  | 1 610 000 | 1 610 000 |  | 1 610 000 | 1 610 000 |
+| + | Réalisation |  | 212 341 478 | 212 341 478 |  | 229 675 306 | 229 675 306 |
 <!-- /tableau -->
 
 Les crédits alloués à l’action 16 « Veille et sécurité sanitaire » permettent de poursuivre quatre objectifs principaux, à savoir l’organisation de la veille et des vigilances sanitaires, l’élaboration et la mise en application d’actions de prévention des risques infectieux émergents, la conduite d’une politique de préparation des crises sanitaires  et, enfin, lors de situations sanitaires exceptionnelles, la gestion des alertes et des crises sanitaires.
@@ -1884,13 +1884,13 @@ Objectif : réaliser une « boîte à outils » sur le bon usage des antibiotiq
 
 #### ACTION 18 – Projets régionaux de santé
 
-<!-- tableau id=p054-t659 pages=54 -->
+<!-- tableau id=p054-t659 pages=54 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 18 – Projets régionaux de santé
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 18 – Projets régionaux de santé |  |  | 0 |  |  | 0 |
-|  |  | 14 650 000 | 14 650 000 |  | 10 000 000 | 10 000 000 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 18 – Projets régionaux de santé | Prévision LFI y.c. FdC et AdP |  |  | 0 |  |  | 0 |
+| + | Réalisation |  | 14 650 000 | 14 650 000 |  | 10 000 000 | 10 000 000 |
 <!-- /tableau -->
 
 <!-- p. 55 -->
@@ -1910,13 +1910,13 @@ ACTION 18 – Projets régionaux de santé
 
 #### ACTION 19 – Modernisation de l'offre de soins
 
-<!-- tableau id=p055-t332 pages=55 -->
+<!-- tableau id=p055-t332 pages=55 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 19 – Modernisation de l'offre de soins
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 19 – Modernisation de l'offre de soins | 1 442 239 | 97 551 565 | 98 993 804 | 1 442 239 | 98 851 565 | 100 293 804 |
-|  | 212 905 | 65 257 569 | 65 470 474 | 212 905 | 63 920 707 | 64 133 612 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 19 – Modernisation de l'offre de soins | Prévision LFI y.c. FdC et AdP | 1 442 239 | 97 551 565 | 98 993 804 | 1 442 239 | 98 851 565 | 100 293 804 |
+| + | Réalisation | 212 905 | 65 257 569 | 65 470 474 | 212 905 | 63 920 707 | 64 133 612 |
 <!-- /tableau -->
 
 La présente action concourt à l’adéquation de l’offre de soins aux besoins de la population à travers la recherche d’une plus grande efficience et d’une qualité sans cesse améliorée des prestations proposées.
@@ -2890,13 +2890,13 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 *
 
 #### ACTION 02 – Aide médicale de l'État
 
-<!-- tableau id=p082-t213 pages=82 -->
+<!-- tableau id=p082-t213 pages=82 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 02 – Aide médicale de l'État
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 02 – Aide médicale de l'État |  | 1 056 890 000 | 1 056 890 000 |  | 1 056 890 000 | 1 056 890 000 |
-|  |  | 994 354 300 | 994 354 300 |  | 994 354 300 | 994 354 300 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 02 – Aide médicale de l'État | Prévision LFI y.c. FdC et AdP |  | 1 056 890 000 | 1 056 890 000 |  | 1 056 890 000 | 1 056 890 000 |
+| + | Réalisation |  | 994 354 300 | 994 354 300 |  | 994 354 300 | 994 354 300 |
 <!-- /tableau -->
 
 ##### ÉLÉMENTS DE LA DÉPENSE PAR NATURE

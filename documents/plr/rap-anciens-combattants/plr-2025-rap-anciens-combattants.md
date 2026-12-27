@@ -2278,13 +2278,13 @@ AUTORISATIONS D’ENGAGEMENTS ET CRÉDITS DE PAIEMENT ANNEE 2024 (EN €)
 
 #### ACTION 07 – Actions en faveur des rapatriés
 
-<!-- tableau id=p059-t634 pages=59 -->
+<!-- tableau id=p059-t634 pages=59 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 07 – Actions en faveur des rapatriés
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 07 – Actions en faveur des rapatriés |  | 123 532 530 | 123 532 530 |  | 123 532 530 | 123 532 530 |
-|  |  | 135 019 669 | 135 019 669 |  | 135 019 669 | 135 019 669 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 07 – Actions en faveur des rapatriés | Prévision LFI y.c. FdC et AdP |  | 123 532 530 | 123 532 530 |  | 123 532 530 | 123 532 530 |
+| + | Réalisation |  | 135 019 669 | 135 019 669 |  | 135 019 669 | 135 019 669 |
 <!-- /tableau -->
 
 <!-- p. 60 -->
@@ -2386,13 +2386,13 @@ AUTORISATIONS D’ENGAGEMENTS ET CREDITS DE PAIEMENT ANNEE 2025 (EN €)
 
 #### ACTION 08 – Liens armées-jeunesse
 
-<!-- tableau id=p062-t470 pages=62 -->
+<!-- tableau id=p062-t470 pages=62 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 08 – Liens armées-jeunesse
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 08 – Liens armées-jeunesse |  | 54 806 893 | 54 806 893 |  | 54 806 893 | 54 806 893 |
-|  |  | 43 544 347 | 43 544 347 |  | 43 847 519 | 43 847 519 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 08 – Liens armées-jeunesse | Prévision LFI y.c. FdC et AdP |  | 54 806 893 | 54 806 893 |  | 54 806 893 | 54 806 893 |
+| + | Réalisation |  | 43 544 347 | 43 544 347 |  | 43 847 519 | 43 847 519 |
 <!-- /tableau -->
 
 ##### ÉLEMENTS DE LA DEPENSE PAR NATURE

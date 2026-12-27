@@ -1783,13 +1783,13 @@ La consommation de 0,23 M€ correspond à une subvention versée à l’associa
 
 #### ACTION 04 – Promotion des métiers du sport
 
-<!-- tableau id=p054-t245 pages=54 -->
+<!-- tableau id=p054-t245 pages=54 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 04 – Promotion des métiers du sport
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 04 – Promotion des métiers du sport | 23 048 891 | 25 235 351 | 48 284 242 | 23 048 891 | 25 235 351 | 48 284 242 |
-|  |  | 24 925 935 | 24 925 935 |  | 24 719 459 | 24 719 459 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 04 – Promotion des métiers du sport | Prévision LFI y.c. FdC et AdP | 23 048 891 | 25 235 351 | 48 284 242 | 23 048 891 | 25 235 351 | 48 284 242 |
+| + | Réalisation |  | 24 925 935 | 24 925 935 |  | 24 719 459 | 24 719 459 |
 <!-- /tableau -->
 
 La consommation est légèrement inférieure à la LFI en raison principalement du report du marché de réingénierie et d’écriture en blocs de compétences des diplômes de 2023 à 2024.
@@ -2400,15 +2400,15 @@ AUTORISATIONS BUDGÉTAIRES
 
 ##### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p067-t686 pages=67 unite="(en milliers d'euros)" -->
+<!-- tableau id=p067-t686 pages=67 unite="(en milliers d'euros)" lignes="Budget initial|Compte financier *" -->
 DÉPENSES PAR DESTINATION
 
-| Destination Budget initial › Compte financier * | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Budget initial 2021 | 12 389 | 9 596 | 9 754 | 0 | 0 | 6 164 | 5 384 | 28 149 | 27 527 |
-|  | 12 432 | 10 158 | 9 464 | 0 | 0 | 5 636 | 5 365 | 28 227 | 27 262 |
-| Total | 12 389 | 9 596 | 9 754 | 0 | 0 | 6 164 | 5 384 | 28 149 | 27 527 |
-|  | 12 432 | 10 158 | 9 464 | 0 | 0 | 5 636 | 5 365 | 28 227 | 27 262 |
+| Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Budget initial 2021 | Budget initial | 12 389 | 9 596 | 9 754 | 0 | 0 | 6 164 | 5 384 | 28 149 | 27 527 |
+| + | Compte financier * | 12 432 | 10 158 | 9 464 | 0 | 0 | 5 636 | 5 365 | 28 227 | 27 262 |
+| Total | Budget initial | 12 389 | 9 596 | 9 754 | 0 | 0 | 6 164 | 5 384 | 28 149 | 27 527 |
+| + | Compte financier * | 12 432 | 10 158 | 9 464 | 0 | 0 | 5 636 | 5 365 | 28 227 | 27 262 |
 
 * Étape du processus de validation du compte financier non indiquée
 <!-- /tableau -->
@@ -4067,13 +4067,13 @@ Le ministère a financé l’organisation des examens et des certifications (log
 
 #### ACTION 04 – Développement du service civique
 
-<!-- tableau id=p112-t167 pages=112 -->
+<!-- tableau id=p112-t167 pages=112 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 04 – Développement du service civique
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 04 – Développement du service civique |  | 518 796 356 | 518 796 356 |  | 518 796 356 | 518 796 356 |
-|  |  | 468 401 667 | 468 401 667 |  | 468 450 169 | 468 450 169 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 04 – Développement du service civique | Prévision LFI y.c. FdC et AdP |  | 518 796 356 | 518 796 356 |  | 518 796 356 | 518 796 356 |
+| + | Réalisation |  | 468 401 667 | 468 401 667 |  | 468 450 169 | 468 450 169 |
 <!-- /tableau -->
 
 Le service civique s’inscrit dans un objectif de développement des politiques de jeunesse favorisant l’insertion des jeunes à travers leur engagement, tout en leur permettant de développer des compétences dans un continuum éducatif. Il a vocation à faire émerger une génération de personnes engagées souhaitant consacrer du temps au service de la collectivité à travers une expérience reconnue et valorisée dans leur parcours. S’il favorise le développement de savoir-faire et savoir-être chez les volontaires, le service civique n’est pas un dispositif d’insertion professionnelle.
@@ -4118,13 +4118,13 @@ Sur les 4,8 M€ prévues sur l’action 4 pour dépenses d’animation et de d�
 
 #### ACTION 06 – Service National Universel
 
-<!-- tableau id=p113-t506 pages=113 -->
+<!-- tableau id=p113-t506 pages=113 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 06 – Service National Universel
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 06 – Service National Universel | 35 952 981 | 104 094 207 | 140 047 188 | 35 952 981 | 104 094 207 | 140 047 188 |
-|  | 9 815 009 | 88 271 429 | 98 086 438 | 9 815 009 | 86 464 444 | 96 279 453 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 06 – Service National Universel | Prévision LFI y.c. FdC et AdP | 35 952 981 | 104 094 207 | 140 047 188 | 35 952 981 | 104 094 207 | 140 047 188 |
+| + | Réalisation | 9 815 009 | 88 271 429 | 98 086 438 | 9 815 009 | 86 464 444 | 96 279 453 |
 <!-- /tableau -->
 
 Le Service national Universel (SNU) a été conçu comme un projet d’émancipation de la jeunesse, complémentaire de l’instruction obligatoire. Il s’adresse aux jeunes âgés de 15 à 17 ans.

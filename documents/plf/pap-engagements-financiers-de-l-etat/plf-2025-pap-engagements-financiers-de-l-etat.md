@@ -2465,32 +2465,28 @@ La réforme du système ferroviaire décidée en 2018 s’était accompagnée de
 
 ##### AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p087-t266 pages=87 -->
+<!-- tableau id=p087-t266 pages=87 lignes="LFI 2024|PLF 2025" -->
 AUTORISATIONS D'ENGAGEMENT
 
-| Action / Sous-action | Titre 4 › Charges de la dette de l’État | FdC et AdP attendus |
-| --- | --- | --- |
-| LFI 2024 |  |  |
-| PLF 2025 |  |  |
-| 01 – Charge de la dette de SNCF Réseau reprise par l'État | 807 000 000 | 0 |
-|  | 692 000 000 | 0 |
-| Totaux | 807 000 000 | 0 |
-|  | 692 000 000 | 0 |
+| Action / Sous-action |  | Titre 4 › Charges de la dette de l’État | FdC et AdP attendus |
+| --- | --- | --- | --- |
+| 01 – Charge de la dette de SNCF Réseau reprise par l'État | LFI 2024 | 807 000 000 | 0 |
+| + | PLF 2025 | 692 000 000 | 0 |
+| Totaux | LFI 2024 | 807 000 000 | 0 |
+| + | PLF 2025 | 692 000 000 | 0 |
 <!-- /tableau -->
 
 ##### CREDITS DE PAIEMENTS
 
-<!-- tableau id=p087-t398 pages=87 -->
+<!-- tableau id=p087-t398 pages=87 lignes="LFI 2024|PLF 2025" -->
 CREDITS DE PAIEMENTS
 
-| Action / Sous-action | Titre 4 › Charges de la dette de l’État | FdC et AdP attendus |
-| --- | --- | --- |
-| LFI 2024 |  |  |
-| PLF 2025 |  |  |
-| 01 – Charge de la dette de SNCF Réseau reprise par l'État | 807 000 000 | 0 |
-|  | 692 000 000 | 0 |
-| Totaux | 807 000 000 | 0 |
-|  | 692 000 000 | 0 |
+| Action / Sous-action |  | Titre 4 › Charges de la dette de l’État | FdC et AdP attendus |
+| --- | --- | --- | --- |
+| 01 – Charge de la dette de SNCF Réseau reprise par l'État | LFI 2024 | 807 000 000 | 0 |
+| + | PLF 2025 | 692 000 000 | 0 |
+| Totaux | LFI 2024 | 807 000 000 | 0 |
+| + | PLF 2025 | 692 000 000 | 0 |
 <!-- /tableau -->
 
 ##### PRESENTATION DES CREDITS PAR TITRE POUR 2024, 2025, 2026 ET 2027
@@ -2742,28 +2738,24 @@ Le MES demeure engagé dans le financement de trois programmes d’assistance fi
 
 ##### AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p097-t266 pages=97 -->
+<!-- tableau id=p097-t266 pages=97 lignes="LFI 2024|PLF 2025" -->
 AUTORISATIONS D'ENGAGEMENT
 
-| Action / Sous-action | FdC et AdP attendus |
-| --- | --- |
-| LFI 2024 |  |
-| PLF 2025 |  |
-| Totaux | 0 |
-|  | 0 |
+| Action / Sous-action |  | FdC et AdP attendus |
+| --- | --- | --- |
+| Totaux | LFI 2024 | 0 |
+| + | PLF 2025 | 0 |
 <!-- /tableau -->
 
 ##### CREDITS DE PAIEMENTS
 
-<!-- tableau id=p097-t376 pages=97 -->
+<!-- tableau id=p097-t376 pages=97 lignes="LFI 2024|PLF 2025" -->
 CREDITS DE PAIEMENTS
 
-| Action / Sous-action | FdC et AdP attendus |
-| --- | --- |
-| LFI 2024 |  |
-| PLF 2025 |  |
-| Totaux | 0 |
-|  | 0 |
+| Action / Sous-action |  | FdC et AdP attendus |
+| --- | --- | --- |
+| Totaux | LFI 2024 | 0 |
+| + | PLF 2025 | 0 |
 <!-- /tableau -->
 
 ##### PRESENTATION DES CREDITS PAR TITRE POUR 2024, 2025, 2026 ET 2027
@@ -2904,28 +2896,24 @@ Cependant, dans ses conclusions du 21 juillet 2020, le Conseil européen a appel
 
 ##### AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p106-t266 pages=106 -->
+<!-- tableau id=p106-t266 pages=106 lignes="LFI 2024|PLF 2025" -->
 AUTORISATIONS D'ENGAGEMENT
 
-| Action / Sous-action | FdC et AdP attendus |
-| --- | --- |
-| LFI 2024 |  |
-| PLF 2025 |  |
-| Totaux | 0 |
-|  | 0 |
+| Action / Sous-action |  | FdC et AdP attendus |
+| --- | --- | --- |
+| Totaux | LFI 2024 | 0 |
+| + | PLF 2025 | 0 |
 <!-- /tableau -->
 
 ##### CREDITS DE PAIEMENTS
 
-<!-- tableau id=p106-t376 pages=106 -->
+<!-- tableau id=p106-t376 pages=106 lignes="LFI 2024|PLF 2025" -->
 CREDITS DE PAIEMENTS
 
-| Action / Sous-action | FdC et AdP attendus |
-| --- | --- |
-| LFI 2024 |  |
-| PLF 2025 |  |
-| Totaux | 0 |
-|  | 0 |
+| Action / Sous-action |  | FdC et AdP attendus |
+| --- | --- | --- |
+| Totaux | LFI 2024 | 0 |
+| + | PLF 2025 | 0 |
 <!-- /tableau -->
 
 ##### PRESENTATION DES CREDITS PAR TITRE POUR 2024, 2025, 2026 ET 2027
@@ -3146,30 +3134,28 @@ Quelles que soient les prévisions concernant le nombre de virements à compter 
 
 ##### AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p116-t266 pages=116 -->
+<!-- tableau id=p116-t266 pages=116 lignes="LFI 2024|PLF 2025" -->
 AUTORISATIONS D'ENGAGEMENT
 
-| Action / Sous-action › LFI 2024 | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total | FdC et AdP attendus |
-| --- | --- | --- | --- | --- |
-| PLF 2025 |  |  |  |  |
-| 01 – Fonds de soutien relatif aux prêts et contrats financiers structurés à risque | 0 | 0 | 0 | 11 500 000 |
-|  | 0 | 0 | 0 | 11 500 000 |
-| Totaux | 0 | 0 | 0 | 11 500 000 |
-|  | 0 | 0 | 0 | 11 500 000 |
+| Action / Sous-action |  | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total | FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- |
+| 01 – Fonds de soutien relatif aux prêts et contrats financiers structurés à risque | LFI 2024 | 0 | 0 | 0 | 11 500 000 |
+| + | PLF 2025 | 0 | 0 | 0 | 11 500 000 |
+| Totaux | LFI 2024 | 0 | 0 | 0 | 11 500 000 |
+| + | PLF 2025 | 0 | 0 | 0 | 11 500 000 |
 <!-- /tableau -->
 
 ##### CREDITS DE PAIEMENTS
 
-<!-- tableau id=p116-t398 pages=116 -->
+<!-- tableau id=p116-t398 pages=116 lignes="LFI 2024|PLF 2025" -->
 CREDITS DE PAIEMENTS
 
-| Action / Sous-action › LFI 2024 | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total | FdC et AdP attendus |
-| --- | --- | --- | --- | --- |
-| PLF 2025 |  |  |  |  |
-| 01 – Fonds de soutien relatif aux prêts et contrats financiers structurés à risque | 90 000 | 187 579 310 | 187 669 310 | 11 500 000 |
-|  | 90 000 | 180 946 599 | 181 036 599 | 11 500 000 |
-| Totaux | 90 000 | 187 579 310 | 187 669 310 | 11 500 000 |
-|  | 90 000 | 180 946 599 | 181 036 599 | 11 500 000 |
+| Action / Sous-action |  | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total | FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- |
+| 01 – Fonds de soutien relatif aux prêts et contrats financiers structurés à risque | LFI 2024 | 90 000 | 187 579 310 | 187 669 310 | 11 500 000 |
+| + | PLF 2025 | 90 000 | 180 946 599 | 181 036 599 | 11 500 000 |
+| Totaux | LFI 2024 | 90 000 | 187 579 310 | 187 669 310 | 11 500 000 |
+| + | PLF 2025 | 90 000 | 180 946 599 | 181 036 599 | 11 500 000 |
 <!-- /tableau -->
 
 ##### PRESENTATION DES CREDITS PAR TITRE POUR 2024, 2025, 2026 ET 2027
@@ -3442,30 +3428,28 @@ Les échéances prévues pour 2022, 2023 et 2024 ont été versées à la CDP qu
 
 ##### AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p128-t266 pages=128 -->
+<!-- tableau id=p128-t266 pages=128 lignes="LFI 2024|PLF 2025" -->
 AUTORISATIONS D'ENGAGEMENT
 
-| Action / Sous-action › LFI 2024 | Titre 7 › Dépenses d’opérations financières | FdC et AdP attendus |
-| --- | --- | --- |
-| PLF 2025 |  |  |
-| 01 – Amortissement de la dette de l’État liée à la covid-19 | 0 | 0 |
-|  | 0 | 0 |
-| Totaux | 0 | 0 |
-|  | 0 | 0 |
+| Action / Sous-action |  | Titre 7 › Dépenses d’opérations financières | FdC et AdP attendus |
+| --- | --- | --- | --- |
+| 01 – Amortissement de la dette de l’État liée à la covid-19 | LFI 2024 | 0 | 0 |
+| + | PLF 2025 | 0 | 0 |
+| Totaux | LFI 2024 | 0 | 0 |
+| + | PLF 2025 | 0 | 0 |
 <!-- /tableau -->
 
 ##### CREDITS DE PAIEMENTS
 
-<!-- tableau id=p128-t398 pages=128 -->
+<!-- tableau id=p128-t398 pages=128 lignes="LFI 2024|PLF 2025" -->
 CREDITS DE PAIEMENTS
 
-| Action / Sous-action › LFI 2024 | Titre 7 › Dépenses d’opérations financières | FdC et AdP attendus |
-| --- | --- | --- |
-| PLF 2025 |  |  |
-| 01 – Amortissement de la dette de l’État liée à la covid-19 | 6 474 951 599 | 0 |
-|  | 5 153 480 084 | 0 |
-| Totaux | 6 474 951 599 | 0 |
-|  | 5 153 480 084 | 0 |
+| Action / Sous-action |  | Titre 7 › Dépenses d’opérations financières | FdC et AdP attendus |
+| --- | --- | --- | --- |
+| 01 – Amortissement de la dette de l’État liée à la covid-19 | LFI 2024 | 6 474 951 599 | 0 |
+| + | PLF 2025 | 5 153 480 084 | 0 |
+| Totaux | LFI 2024 | 6 474 951 599 | 0 |
+| + | PLF 2025 | 5 153 480 084 | 0 |
 <!-- /tableau -->
 
 ##### PRESENTATION DES CREDITS PAR TITRE POUR 2024, 2025, 2026 ET 2027

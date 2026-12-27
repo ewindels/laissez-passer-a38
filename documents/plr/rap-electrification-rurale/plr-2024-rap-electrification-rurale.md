@@ -709,13 +709,13 @@ Le montant estimé de 287,05 M€ de CP 2025 qui serviront à couvrir des engage
 
 #### ACTION 03 – Renforcement des réseaux
 
-<!-- tableau id=p028-t208 pages=28 -->
+<!-- tableau id=p028-t208 pages=28 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 03 – Renforcement des réseaux
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 03 – Renforcement des réseaux |  | 181 000 000 | 181 000 000 |  | 181 000 000 | 181 000 000 |
-|  |  | 167 004 232 | 167 004 232 |  | 176 213 306 | 176 213 306 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 03 – Renforcement des réseaux | Prévision LFI y.c. FdC et AdP |  | 181 000 000 | 181 000 000 |  | 181 000 000 | 181 000 000 |
+| + | Réalisation |  | 167 004 232 | 167 004 232 |  | 176 213 306 | 176 213 306 |
 <!-- /tableau -->
 
 La consommation réelle en AE après traitement des retraits d’engagement s’est élevée à 167 M€. Un peu plus de 13 M€ de dossiers n’ont pu être engagés avant la clôture de l’exercice. Ces demandes de subvention seront couvertes au redémarrage de la gestion 2025. En CP, la consommation s’élève à 176 M€ en 2024, proche de la programmation initiale Les travaux relatifs à la résorption des départs mal alimentés concernent les départs de réseau présentant des valeurs de tension hors de la plage des valeurs admissibles mentionnée à l’article 3 de l’arrêté du 24 décembre 2007 pris en application du décret n° 2007-1826 du 24 décembre 2007 relatif aux niveaux de qualité et aux prescriptions techniques en matière de qualité des réseaux publics de distribution et de transport d’électricité.
@@ -751,13 +751,13 @@ CONTRIBUTION AU PLAN DE RELANCE
 
 #### ACTION 04 – Extension des réseaux
 
-<!-- tableau id=p029-t344 pages=29 -->
+<!-- tableau id=p029-t344 pages=29 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 04 – Extension des réseaux
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 04 – Extension des réseaux |  | 30 000 000 | 30 000 000 |  | 30 000 000 | 30 000 000 |
-|  |  | 20 544 360 | 20 544 360 |  | 25 016 842 | 25 016 842 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 04 – Extension des réseaux | Prévision LFI y.c. FdC et AdP |  | 30 000 000 | 30 000 000 |  | 30 000 000 | 30 000 000 |
+| + | Réalisation |  | 20 544 360 | 20 544 360 |  | 25 016 842 | 25 016 842 |
 <!-- /tableau -->
 
 Les aides relevant de cette action ont pour objet d’aider à l’extension des réseaux, hormis le cas où ceux-ci ne sont pas à la charge du maître d’ouvrage.
@@ -795,13 +795,13 @@ En CP, la consommation est proche de la programmation.
 
 #### ACTION 05 – Enfouissement et pose en façade
 
-<!-- tableau id=p030-t272 pages=30 -->
+<!-- tableau id=p030-t272 pages=30 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 05 – Enfouissement et pose en façade
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 05 – Enfouissement et pose en façade |  | 45 000 000 | 45 000 000 |  | 45 000 000 | 45 000 000 |
-|  |  | 40 598 900 | 40 598 900 |  | 46 192 358 | 46 192 358 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 05 – Enfouissement et pose en façade | Prévision LFI y.c. FdC et AdP |  | 45 000 000 | 45 000 000 |  | 45 000 000 | 45 000 000 |
+| + | Réalisation |  | 40 598 900 | 40 598 900 |  | 46 192 358 | 46 192 358 |
 <!-- /tableau -->
 
 Cette action a pour objet d’aider les travaux réalisés pour des raisons esthétiques (enfouissement ou pose en façade), en complément des autres travaux en nature de renforcement ou d’extension.
@@ -923,13 +923,13 @@ CONTRIBUTION AU PLAN DE RELANCE
 
 #### ACTION 08 – Fonctionnement
 
-<!-- tableau id=p033-t167 pages=33 -->
+<!-- tableau id=p033-t167 pages=33 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 08 – Fonctionnement
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 08 – Fonctionnement |  | 800 000 | 800 000 |  | 800 000 | 800 000 |
-|  |  | 567 384 | 567 384 |  | 610 053 | 610 053 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 08 – Fonctionnement | Prévision LFI y.c. FdC et AdP |  | 800 000 | 800 000 |  | 800 000 | 800 000 |
+| + | Réalisation |  | 567 384 | 567 384 |  | 610 053 | 610 053 |
 <!-- /tableau -->
 
 Les frais de fonctionnement du CAS sont principalement constitués par les dépenses issues du développement du système d’information du Facé qui se poursuit depuis 2021, et par l’assistance à ce système. Ils comprennent également les frais de mission liés aux actions de contrôle de terrain de la bonne utilisation des aides du Facé.
@@ -1007,13 +1007,13 @@ CONTRIBUTION AU PLAN DE RELANCE
 
 #### ACTION 10 – Intempéries
 
-<!-- tableau id=p035-t167 pages=35 -->
+<!-- tableau id=p035-t167 pages=35 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 10 – Intempéries
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 10 – Intempéries |  | 5 000 000 | 5 000 000 |  | 5 000 000 | 5 000 000 |
-|  |  | 35 538 786 | 35 538 786 |  | 12 501 800 | 12 501 800 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 10 – Intempéries | Prévision LFI y.c. FdC et AdP |  | 5 000 000 | 5 000 000 |  | 5 000 000 | 5 000 000 |
+| + | Réalisation |  | 35 538 786 | 35 538 786 |  | 12 501 800 | 12 501 800 |
 <!-- /tableau -->
 
 L’action est utilisée pour réparer les dégâts occasionnés sur les réseaux de distribution ou pour prévenir leur fragilité. L’avis du gestionnaire du réseau public de distribution est requis.
@@ -1049,13 +1049,13 @@ En AE, l’action a dû être abondée à partir des autres sous-programmes en r
 
 #### ACTION 11 – Sécurisation de fils nus
 
-<!-- tableau id=p036-t167 pages=36 -->
+<!-- tableau id=p036-t167 pages=36 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 11 – Sécurisation de fils nus
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 11 – Sécurisation de fils nus |  | 95 000 000 | 95 000 000 |  | 95 000 000 | 95 000 000 |
-|  |  | 86 310 704 | 86 310 704 |  | 81 558 963 | 81 558 963 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 11 – Sécurisation de fils nus | Prévision LFI y.c. FdC et AdP |  | 95 000 000 | 95 000 000 |  | 95 000 000 | 95 000 000 |
+| + | Réalisation |  | 86 310 704 | 86 310 704 |  | 81 558 963 | 81 558 963 |
 <!-- /tableau -->
 
 L’action permet la résorption des réseaux à fils nus, fragiles et donc néfastes à la bonne qualité de la distribution publique d’électricité.
@@ -1358,13 +1358,13 @@ Le montant estimé de 3,41 M€ de CP 2025 qui serviront à couvrir des engageme
 
 #### ACTION 02 – Sites isolés
 
-<!-- tableau id=p045-t208 pages=45 -->
+<!-- tableau id=p045-t208 pages=45 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 02 – Sites isolés
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 02 – Sites isolés |  | 500 000 | 500 000 |  | 500 000 | 500 000 |
-|  |  | 290 863 | 290 863 |  | 271 433 | 271 433 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 02 – Sites isolés | Prévision LFI y.c. FdC et AdP |  | 500 000 | 500 000 |  | 500 000 | 500 000 |
+| + | Réalisation |  | 290 863 | 290 863 |  | 271 433 | 271 433 |
 <!-- /tableau -->
 
 L’action « Sites isolés » a pour objet d’aider la réalisation d’opérations de production décentralisée d’électricité à partir d’énergies renouvelables lorsque ces opérations sont justifiées économiquement, en évitant ou en différant des solutions classiques d’extension qui se révéleraient plus coûteuses. L’aide est attribuée après une comparaison technico-économique entre une solution de raccordement classique et une solution autonome de production d’énergie. L’aide porte sur le coût de l’investissement initial, comprenant les équipements nécessaires à son fonctionnement. Dans le cas où le fonctionnement correct de l’installation rendrait nécessaire une adaptation des équipements électriques du bénéficiaire, l’aide peut porter à la fois sur le coût de l’installation et sur le surcoût engendré par les modifications de ces équipements.
@@ -1448,13 +1448,13 @@ En CP, le sous-programme progresse à un rythme également modéré.
 
 #### ACTION 04 – Maîtrise de la demande d'énergie
 
-<!-- tableau id=p047-t422 pages=47 -->
+<!-- tableau id=p047-t422 pages=47 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 04 – Maîtrise de la demande d'énergie
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 04 – Maîtrise de la demande d'énergie |  | 500 000 | 500 000 |  | 500 000 | 500 000 |
-|  |  | 53 421 | 53 421 |  | 39 414 | 39 414 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 04 – Maîtrise de la demande d'énergie | Prévision LFI y.c. FdC et AdP |  | 500 000 | 500 000 |  | 500 000 | 500 000 |
+| + | Réalisation |  | 53 421 | 53 421 |  | 39 414 | 39 414 |
 <!-- /tableau -->
 
 Cette action finance principalement des opérations qui visent à reporter le renforcement d’un réseau existant.
@@ -1492,13 +1492,13 @@ CONTRIBUTION AU PLAN DE RELANCE
 
 #### ACTION 07 – Transition énergétique
 
-<!-- tableau id=p048-t522 pages=48 -->
+<!-- tableau id=p048-t522 pages=48 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 07 – Transition énergétique
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 07 – Transition énergétique |  | 1 000 000 | 1 000 000 |  | 1 000 000 | 1 000 000 |
-|  |  | 4 229 997 | 4 229 997 |  | 4 780 915 | 4 780 915 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 07 – Transition énergétique | Prévision LFI y.c. FdC et AdP |  | 1 000 000 | 1 000 000 |  | 1 000 000 | 1 000 000 |
+| + | Réalisation |  | 4 229 997 | 4 229 997 |  | 4 780 915 | 4 780 915 |
 <!-- /tableau -->
 
 Le sous-programme a été créé en 2021. Il est abondé par des crédits de report en 2024.
@@ -1534,13 +1534,13 @@ En AE, l’intégralité des crédits disponibles a été attribuée, essentiell
 
 #### ACTION 08 – Appel à projets innovants
 
-<!-- tableau id=p049-t409 pages=49 -->
+<!-- tableau id=p049-t409 pages=49 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 08 – Appel à projets innovants
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 08 – Appel à projets innovants |  | 500 000 | 500 000 |  | 500 000 | 500 000 |
-|  |  |  | 0 |  |  | 0 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 08 – Appel à projets innovants | Prévision LFI y.c. FdC et AdP |  | 500 000 | 500 000 |  | 500 000 | 500 000 |
+| + | Réalisation |  |  | 0 |  |  | 0 |
 <!-- /tableau -->
 
 Le sous-programme a été créé en 2021.

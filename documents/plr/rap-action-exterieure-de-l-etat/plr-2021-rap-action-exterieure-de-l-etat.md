@@ -2463,13 +2463,13 @@ Quatre subventions ont été octroyées pour un montant total de 0,03 M€, lé
 
 #### ACTION 02 – Action européenne
 
-<!-- tableau id=p070-t602 pages=70 -->
+<!-- tableau id=p070-t602 pages=70 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 02 – Action européenne
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 02 – Action européenne | 11 306 150 | 45 656 925 | 56 963 075 | 11 306 150 | 45 656 925 | 56 963 075 |
-|  | 8 720 841 | 80 808 546 | 89 529 387 | 8 720 841 | 80 811 626 | 89 532 467 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 02 – Action européenne | Prévision LFI y.c. FdC et AdP | 11 306 150 | 45 656 925 | 56 963 075 | 11 306 150 | 45 656 925 | 56 963 075 |
+| + | Réalisation | 8 720 841 | 80 808 546 | 89 529 387 | 8 720 841 | 80 811 626 | 89 532 467 |
 <!-- /tableau -->
 
 Les montants de l'exécution 2021 reportés infra sont corrigés des principales erreurs d'imputation budgétaire conformément au référentiel de programmation.
@@ -2558,13 +2558,13 @@ Par ailleurs, une contribution volontaire a été versée au profit du Fonds eur
 
 #### ACTION 04 – Contributions internationales
 
-<!-- tableau id=p073-t161 pages=73 -->
+<!-- tableau id=p073-t161 pages=73 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 04 – Contributions internationales
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 04 – Contributions internationales |  | 666 225 535 | 666 225 535 |  | 668 225 535 | 668 225 535 |
-|  |  | 661 600 312 | 661 600 312 |  | 663 600 312 | 663 600 312 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 04 – Contributions internationales | Prévision LFI y.c. FdC et AdP |  | 666 225 535 | 666 225 535 |  | 668 225 535 | 668 225 535 |
+| + | Réalisation |  | 661 600 312 | 661 600 312 |  | 663 600 312 | 663 600 312 |
 <!-- /tableau -->
 
 Le mécanisme de couverture des risques de change pour 2021 a été mis en place par le ministère avec l’Agence France Trésor à hauteur de 460 millions de dollars et de 35 millions de francs suisses, soit une couverture de 82% de l’exécution des contributions en devises achetées au taux moyen de 1,187 dollars et 1,07 francs suisses pour un euro.
@@ -2805,13 +2805,13 @@ Les montants engagés dans ce domaine ont atteint 13,85 M€, soit 74% de plus 
 
 #### ACTION 06 – Soutien
 
-<!-- tableau id=p078-t577 pages=78 -->
+<!-- tableau id=p078-t577 pages=78 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 06 – Soutien
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 06 – Soutien | 125 622 364 | 120 836 693 | 246 459 057 | 125 622 364 | 119 457 057 | 245 079 421 |
-|  | 127 630 954 | 111 099 456 | 238 730 409 | 127 630 954 | 107 189 448 | 234 820 401 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 06 – Soutien | Prévision LFI y.c. FdC et AdP | 125 622 364 | 120 836 693 | 246 459 057 | 125 622 364 | 119 457 057 | 245 079 421 |
+| + | Réalisation | 127 630 954 | 111 099 456 | 238 730 409 | 127 630 954 | 107 189 448 | 234 820 401 |
 <!-- /tableau -->
 
 Les montants de l'exécution 2021 reportés infra sont corrigés des principales erreurs d'imputation budgétaire conformément au référentiel de programmation.
@@ -3133,13 +3133,13 @@ La sous-consommation constatée sur cette activité s’explique par le transfer
 
 #### ACTION 07 – Réseau diplomatique
 
-<!-- tableau id=p087-t175 pages=87 -->
+<!-- tableau id=p087-t175 pages=87 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 07 – Réseau diplomatique
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 07 – Réseau diplomatique | 416 075 615 | 256 027 636 | 672 103 251 | 416 075 615 | 256 922 004 | 672 997 619 |
-|  | 408 686 751 | 209 610 693 | 618 297 443 | 408 686 751 | 223 720 625 | 632 407 375 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 07 – Réseau diplomatique | Prévision LFI y.c. FdC et AdP | 416 075 615 | 256 027 636 | 672 103 251 | 416 075 615 | 256 922 004 | 672 997 619 |
+| + | Réalisation | 408 686 751 | 209 610 693 | 618 297 443 | 408 686 751 | 223 720 625 | 632 407 375 |
 <!-- /tableau -->
 
 Les montants de l'exécution 2021 reportés infra sont corrigés des principales erreurs d'imputation budgétaire conformément au référentiel de programmation.
@@ -5233,13 +5233,13 @@ Hors charges à payer, le montant total des restes à payer s’élève à 7 200
 
 #### ACTION 01 – Appui au réseau
 
-<!-- tableau id=p144-t213 pages=144 -->
+<!-- tableau id=p144-t213 pages=144 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 01 – Appui au réseau
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 – Appui au réseau |  | 39 516 940 | 39 516 940 |  | 39 516 940 | 39 516 940 |
-|  | 28 625 | 41 030 357 | 41 058 982 | 28 625 | 40 858 784 | 40 887 410 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Appui au réseau | Prévision LFI y.c. FdC et AdP |  | 39 516 940 | 39 516 940 |  | 39 516 940 | 39 516 940 |
+| + | Réalisation | 28 625 | 41 030 357 | 41 058 982 | 28 625 | 40 858 784 | 40 887 410 |
 <!-- /tableau -->
 
 <!-- tableau id=p144-t334 pages=144 -->
@@ -8925,13 +8925,13 @@ Enfin, le dispositif d’aide à la scolarisation des enfants en situation de ha
 
 #### ACTION 03 – Instruction des demandes de visa
 
-<!-- tableau id=p232-t545 pages=232 -->
+<!-- tableau id=p232-t545 pages=232 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 03 – Instruction des demandes de visa
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 03 – Instruction des demandes de visa | 55 535 035 | 393 896 | 55 928 931 | 55 535 035 | 393 896 | 55 928 931 |
-|  | 56 072 400 | 142 333 | 56 214 733 | 56 072 400 | 173 024 | 56 245 424 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 03 – Instruction des demandes de visa | Prévision LFI y.c. FdC et AdP | 55 535 035 | 393 896 | 55 928 931 | 55 535 035 | 393 896 | 55 928 931 |
+| + | Réalisation | 56 072 400 | 142 333 | 56 214 733 | 56 072 400 | 173 024 | 56 245 424 |
 <!-- /tableau -->
 
 ##### ÉLÉMENTS DE LA DÉPENSE PAR NATURE

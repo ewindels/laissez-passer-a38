@@ -204,16 +204,15 @@ Les objectifs du CAS visent à rendre compte d'une partie de la performance de l
 
 ### CONTRIBUTION AU GRAND PLAN D'INVESTISSEMENT
 
-<!-- tableau id=p010-t686 pages=10 unite="(en millions d'euros)" -->
+<!-- tableau id=p010-t686 pages=10 unite="(en millions d'euros)" lignes=AE|CP -->
 CONTRIBUTION AU GRAND PLAN D'INVESTISSEMENT
 
-| Initiative / Action GPI | Prévision | Exécution |
-| --- | --- | --- |
-| AE CP |  |  |
-| Initiative 2 : Réduire l’empreinte énergétique des bâtiments publics : Amélioration de la performance énergétique du parc immobilier de l’État (Accélérer la transition écologique) | 121 | 134 |
-|  | 162 | 97 |
-| Total | 121 | 134 |
-|  | 162 | 97 |
+| Initiative / Action GPI |  | Prévision | Exécution |
+| --- | --- | --- | --- |
+| Initiative 2 : Réduire l’empreinte énergétique des bâtiments publics : Amélioration de la performance énergétique du parc immobilier de l’État (Accélérer la transition écologique) | AE | 121 | 134 |
+| + | CP | 162 | 97 |
+| Total | AE | 121 | 134 |
+| + | CP | 162 | 97 |
 <!-- /tableau -->
 
 <!-- p. 11 -->

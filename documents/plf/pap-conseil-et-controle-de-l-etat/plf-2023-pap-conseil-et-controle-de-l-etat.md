@@ -278,8 +278,10 @@ L’évolution de cet indicateur reflète l’évolution de la performance de la
 | + | PLF 2023 | 45 137 172 | \+1,25 % | 1 700 000 | 45 137 172 | \+1,25 % | 1 700 000 |
 | 01 – Représentation des activités économiques et sociales | LFI 2022 | 30 225 812 |  |  | 30 225 812 |  |  |
 | + | PLF 2023 |  | -100,00 % |  |  | -100,00 % |  |
-| 02 – Fonctionnement de l'institution | LFI 2022 | 12 504 364 | -100,00 % |  | 12 504 364 | -100,00 % |  |
-| 03 – Communication et international | LFI 2022 | 1 848 536 | -100,00 % |  | 1 848 536 | -100,00 % |  |
+| 02 – Fonctionnement de l'institution | LFI 2022 | 12 504 364 |  |  | 12 504 364 |  |  |
+| + | PLF 2023 |  | -100,00 % |  |  | -100,00 % |  |
+| 03 – Communication et international | LFI 2022 | 1 848 536 |  |  | 1 848 536 |  |  |
+| + | PLF 2023 |  | -100,00 % |  |  | -100,00 % |  |
 | 04 – Travaux consultatifs | PLF 2023 | 32 227 941 |  |  | 32 227 941 |  |  |
 | 05 – Fonctions supports à l'institution | PLF 2023 | 12 909 231 |  | 1 700 000 | 12 909 231 |  | 1 700 000 |
 | 164 – Cour des comptes et autres juridictions financières | LFI 2022 | 225 678 472 |  | 2 050 000 | 226 587 764 |  | 2 050 000 |
@@ -299,8 +301,10 @@ L’évolution de cet indicateur reflète l’évolution de la performance de la
 | 27 – Pilotage et soutien des juridictions financières | LFI 2022 | 52 155 316 |  | 50 000 | 53 054 313 |  | 50 000 |
 | + | PLF 2023 | 57 970 727 | \+11,15 % | 116 000 | 57 941 237 | \+9,21 % | 116 000 |
 | 28 – Gouvernance des Finances publiques | PLF 2023 | 1 320 333 |  |  | 1 320 333 |  |  |
-| 340 – Haut Conseil des finances publiques | LFI 2022 | 1 352 354 | -100,00 % |  | 1 352 354 | -100,00 % |  |
-| 01 – Haut Conseil des finances publiques | LFI 2022 | 1 352 354 | -100,00 % |  | 1 352 354 | -100,00 % |  |
+| 340 – Haut Conseil des finances publiques | LFI 2022 | 1 352 354 |  |  | 1 352 354 |  |  |
+| + | PLF 2023 |  | -100,00 % |  |  | -100,00 % |  |
+| 01 – Haut Conseil des finances publiques | LFI 2022 | 1 352 354 |  |  | 1 352 354 |  |  |
+| + | PLF 2023 |  | -100,00 % |  |  | -100,00 % |  |
 | Totaux | LFI 2022 | 713 408 266 |  | 2 250 000 | 753 651 216 |  | 2 250 000 |
 | + | PLF 2023 | 904 471 943 | \+26,78 % | 6 479 000 | 817 574 993 | \+8,48 % | 6 479 000 |
 <!-- /tableau -->

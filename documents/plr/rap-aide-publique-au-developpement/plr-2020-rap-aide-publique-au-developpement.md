@@ -3436,13 +3436,13 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 *
 
 ### 02 – Coopération bilatérale
 
-<!-- tableau id=p094-t242 pages=94 -->
+<!-- tableau id=p094-t242 pages=94 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 02 – Coopération bilatérale
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 02 – Coopération bilatérale |  | 1 464 761 164 | 1 464 761 164 |  | 839 011 164 | 839 011 164 |
-|  | 25 433 | 1 406 618 545 | 1 406 643 978 | 25 433 | 900 574 784 | 900 600 217 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 02 – Coopération bilatérale | Prévision LFI y.c. FdC et AdP |  | 1 464 761 164 | 1 464 761 164 |  | 839 011 164 | 839 011 164 |
+| + | Réalisation | 25 433 | 1 406 618 545 | 1 406 643 978 | 25 433 | 900 574 784 | 900 600 217 |
 <!-- /tableau -->
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -4206,13 +4206,13 @@ Les projets sélectionnés se sont répartis entre les trois dominantes principa
 
 ### 05 – Coopération multilatérale
 
-<!-- tableau id=p113-t175 pages=113 -->
+<!-- tableau id=p113-t175 pages=113 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 05 – Coopération multilatérale
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 05 – Coopération multilatérale |  | 366 253 061 | 366 253 061 |  | 288 644 903 | 288 644 903 |
-|  |  | 356 024 423 | 356 024 423 |  | 302 775 025 | 302 775 025 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 05 – Coopération multilatérale | Prévision LFI y.c. FdC et AdP |  | 366 253 061 | 366 253 061 |  | 288 644 903 | 288 644 903 |
+| + | Réalisation |  | 356 024 423 | 356 024 423 |  | 302 775 025 | 302 775 025 |
 <!-- /tableau -->
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -4648,13 +4648,13 @@ Dans l’ensemble de ces institutions clés, au regard de ses priorités, le MEA
 
 ### 07 – Coopération communautaire
 
-<!-- tableau id=p125-t400 pages=125 -->
+<!-- tableau id=p125-t400 pages=125 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 07 – Coopération communautaire
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 07 – Coopération communautaire |  | 842 408 360 | 842 408 360 |  | 842 408 360 | 842 408 360 |
-|  |  | 842 408 360 | 842 408 360 |  | 842 408 360 | 842 408 360 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 07 – Coopération communautaire | Prévision LFI y.c. FdC et AdP |  | 842 408 360 | 842 408 360 |  | 842 408 360 | 842 408 360 |
+| + | Réalisation |  | 842 408 360 | 842 408 360 |  | 842 408 360 | 842 408 360 |
 <!-- /tableau -->
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -4730,13 +4730,13 @@ Les conséquences pour le P209 sont importantes. A compter de 2021, le NDICI est
 
 ### 09 – Actions de co-développement
 
-<!-- tableau id=p127-t578 pages=127 -->
+<!-- tableau id=p127-t578 pages=127 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 09 – Actions de co-développement
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 09 – Actions de co-développement |  |  | 0 |  |  | 0 |
-|  | 220 864 | 1 421 691 | 1 642 555 | 220 864 | 1 421 691 | 1 642 555 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 09 – Actions de co-développement | Prévision LFI y.c. FdC et AdP |  |  | 0 |  |  | 0 |
+| + | Réalisation | 220 864 | 1 421 691 | 1 642 555 | 220 864 | 1 421 691 | 1 642 555 |
 <!-- /tableau -->
 
 Les crédits mentionnés sur cette ligne correspondent à des erreurs d’imputation de dépenses qui ont été retraitées dans les rubriques correspondantes. Cette ligne ne fait plus l’objet d’une programmation de crédits et servait uniquement à finaliser d’anciens projets ; elle a donc vocation à être supprimée

@@ -1013,13 +1013,13 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 *
 
 #### ACTION 01 – Accès au droit et diffusion légale
 
-<!-- tableau id=p036-t208 pages=36 -->
+<!-- tableau id=p036-t208 pages=36 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 01 – Accès au droit et diffusion légale
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 – Accès au droit et diffusion légale |  | 29 879 441 | 29 879 441 |  | 30 612 835 | 30 612 835 |
-|  |  | 29 759 218 | 29 759 218 |  | 30 348 996 | 30 348 996 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Accès au droit et diffusion légale | Prévision LFI y.c. FdC et AdP |  | 29 879 441 | 29 879 441 |  | 30 612 835 | 30 612 835 |
+| + | Réalisation |  | 29 759 218 | 29 759 218 |  | 30 348 996 | 30 348 996 |
 <!-- /tableau -->
 
 L’action 1 « Accès au droit et diffusion légale » du programme 623 recouvre les crédits dédiés aux missions d’accès au droit et de transparence économique et financière. À compter de 2022, elle est scindée en deux sous-actions, l’une relative à la diffusion légale et l’autre portant sur l’infrastructure et la sécurité. Conformément à l’article 18-II de la loi organique relative aux lois de finances (LOLF), les crédits sont justifiés en distinguant les opérations courantes des opérations en capital.
@@ -1966,13 +1966,13 @@ ACTION 02 – Promotion et distribution des publications
 
 #### ACTION 03 – Dépenses de personnel
 
-<!-- tableau id=p065-t344 pages=65 -->
+<!-- tableau id=p065-t344 pages=65 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 03 – Dépenses de personnel
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 03 – Dépenses de personnel | 65 315 475 |  | 65 315 475 | 65 315 475 |  | 65 315 475 |
-|  | 63 507 851 |  | 63 507 851 | 63 507 851 |  | 63 507 851 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 03 – Dépenses de personnel | Prévision LFI y.c. FdC et AdP | 65 315 475 |  | 65 315 475 | 65 315 475 |  | 65 315 475 |
+| + | Réalisation | 63 507 851 |  | 63 507 851 | 63 507 851 |  | 63 507 851 |
 <!-- /tableau -->
 
 ##### ÉLÉMENTS DE LA DÉPENSE PAR NATURE

@@ -11901,28 +11901,28 @@ Le Conseil devra proposer la nomination d’un poste de premier président de co
 
 ##### AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p312-t265 pages=312 -->
+<!-- tableau id=p312-t265 pages=312 lignes="LFI 2023|PLF 2024" -->
 AUTORISATIONS D'ENGAGEMENT
 
-| Action / Sous-action LFI 2023 PLF 2024 | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Total | FdC et AdP attendus |
-| --- | --- | --- | --- | --- |
-| 01 – Conseil supérieur de la magistrature | 3 106 298 | 975 999 | 4 082 297 | 0 |
-|  | 3 275 506 | 1 362 523 | 4 638 029 | 0 |
-| Totaux | 3 106 298 | 975 999 | 4 082 297 | 0 |
-|  | 3 275 506 | 1 362 523 | 4 638 029 | 0 |
+| Action / Sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Total | FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- |
+| 01 – Conseil supérieur de la magistrature | LFI 2023 | 3 106 298 | 975 999 | 4 082 297 | 0 |
+| + | PLF 2024 | 3 275 506 | 1 362 523 | 4 638 029 | 0 |
+| Totaux | LFI 2023 | 3 106 298 | 975 999 | 4 082 297 | 0 |
+| + | PLF 2024 | 3 275 506 | 1 362 523 | 4 638 029 | 0 |
 <!-- /tableau -->
 
 ##### CRÉDITS DE PAIEMENTS
 
-<!-- tableau id=p312-t401 pages=312 -->
+<!-- tableau id=p312-t401 pages=312 lignes="LFI 2023|PLF 2024" -->
 CRÉDITS DE PAIEMENTS
 
-| Action / Sous-action LFI 2023 PLF 2024 | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Total | FdC et AdP attendus |
-| --- | --- | --- | --- | --- |
-| 01 – Conseil supérieur de la magistrature | 3 106 298 | 1 867 940 | 4 974 238 | 0 |
-|  | 3 275 506 | 2 445 316 | 5 720 822 | 0 |
-| Totaux | 3 106 298 | 1 867 940 | 4 974 238 | 0 |
-|  | 3 275 506 | 2 445 316 | 5 720 822 | 0 |
+| Action / Sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Total | FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- |
+| 01 – Conseil supérieur de la magistrature | LFI 2023 | 3 106 298 | 1 867 940 | 4 974 238 | 0 |
+| + | PLF 2024 | 3 275 506 | 2 445 316 | 5 720 822 | 0 |
+| Totaux | LFI 2023 | 3 106 298 | 1 867 940 | 4 974 238 | 0 |
+| + | PLF 2024 | 3 275 506 | 2 445 316 | 5 720 822 | 0 |
 <!-- /tableau -->
 
 <!-- p. 313 -->

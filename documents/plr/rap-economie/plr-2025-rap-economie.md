@@ -2028,13 +2028,13 @@ Le programme 134 a contribué en 2025 à hauteur de 1,94 M€ aux dépenses lié
 
 #### ACTION 08 – Expertise, conseil et inspection
 
-<!-- tableau id=p061-t564 pages=61 -->
+<!-- tableau id=p061-t564 pages=61 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 08 – Expertise, conseil et inspection
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 08 – Expertise, conseil et inspection | 16 245 051 | 89 409 | 16 334 460 | 16 245 051 | 89 409 | 16 334 460 |
-|  | 16 470 273 | 1 754 | 16 472 027 | 16 470 273 | 1 880 | 16 472 154 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 08 – Expertise, conseil et inspection | Prévision LFI y.c. FdC et AdP | 16 245 051 | 89 409 | 16 334 460 | 16 245 051 | 89 409 | 16 334 460 |
+| + | Réalisation | 16 470 273 | 1 754 | 16 472 027 | 16 470 273 | 1 880 | 16 472 154 |
 <!-- /tableau -->
 
 Les crédits ouverts en LFI 2025 au titre du fonctionnement courant s’élevaient à 89 409 €. Ces ressources ont été diminuées de 40 000 €, en raison du transfert à l’Autorité de régulation des communications électroniques, des postes et de la distribution de la presse (ARCEP) de la contribution du Conseil général de l’économie (CGE) au financement de l’étude « baromètre du numérique ».
@@ -2177,13 +2177,13 @@ L’exécution des dépenses d’investissement (0,33 M€ en AE et 0,33 M€ en
 
 #### ACTION 23 – Industrie et services
 
-<!-- tableau id=p065-t541 pages=65 -->
+<!-- tableau id=p065-t541 pages=65 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 23 – Industrie et services
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 23 – Industrie et services | 117 117 157 | 2 566 313 321 | 2 683 430 478 | 117 117 157 | 966 327 322 | 1 083 444 479 |
-|  | 116 866 110 | 2 343 289 648 | 2 460 155 758 | 116 866 110 | 1 012 684 205 | 1 129 550 315 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 23 – Industrie et services | Prévision LFI y.c. FdC et AdP | 117 117 157 | 2 566 313 321 | 2 683 430 478 | 117 117 157 | 966 327 322 | 1 083 444 479 |
+| + | Réalisation | 116 866 110 | 2 343 289 648 | 2 460 155 758 | 116 866 110 | 1 012 684 205 | 1 129 550 315 |
 <!-- /tableau -->
 
 <!-- p. 66 -->
@@ -3895,13 +3895,13 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 *
 
 #### ACTION 01 – Réseaux d'initiative publique
 
-<!-- tableau id=p108-t208 pages=108 -->
+<!-- tableau id=p108-t208 pages=108 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 01 – Réseaux d'initiative publique
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 – Réseaux d'initiative publique |  | 15 930 158 | 15 930 158 |  | 165 649 125 | 165 649 125 |
-|  |  | 14 831 636 | 14 831 636 |  | 159 482 275 | 159 482 275 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Réseaux d'initiative publique | Prévision LFI y.c. FdC et AdP |  | 15 930 158 | 15 930 158 |  | 165 649 125 | 165 649 125 |
+| + | Réalisation |  | 14 831 636 | 14 831 636 |  | 159 482 275 | 159 482 275 |
 <!-- /tableau -->
 
 L’intégralité des autorisations d’engagement disponibles sur l’action 1 en 2025 (14 831 636 € en AE) était destinée au déploiement d’un réseau d’initiative publique à Mayotte, en cohérence avec la poursuite de l’objectif de généralisation de la fibre optique sur tout le territoire. Une décision d’engagement du directeur général des entreprises de décembre 2025 a intégré la nouvelle dotation ouverte en LFI 2025 en AE à l’échéancier des versements prévus par la convention de mandat confiant la gestion administrative et financière des crédits du Plan France très haut débit à l’ANCT (dernier avenant signé le 23 décembre 2024). La totalité de l’enveloppe disponible en 2025 a été engagée en décembre 2025. En CP, la consommation totale en 2025 s’élève à 159 482 275 €, dont :
@@ -3964,13 +3964,13 @@ La trésorerie de l’ANCT sur l’action 2 s’élève à 7 446 805 € au 31 d
 
 #### ACTION 03 – Inclusion numérique
 
-<!-- tableau id=p110-t167 pages=110 -->
+<!-- tableau id=p110-t167 pages=110 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 03 – Inclusion numérique
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 03 – Inclusion numérique |  | 41 800 000 | 41 800 000 |  | 41 800 000 | 41 800 000 |
-|  |  | 39 854 073 | 39 854 073 |  | 39 851 458 | 39 851 458 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 03 – Inclusion numérique | Prévision LFI y.c. FdC et AdP |  | 41 800 000 | 41 800 000 |  | 41 800 000 | 41 800 000 |
+| + | Réalisation |  | 39 854 073 | 39 854 073 |  | 39 851 458 | 39 851 458 |
 <!-- /tableau -->
 
 L’action 3 du programme 343 a financé en 2025 :
@@ -5037,13 +5037,13 @@ Les transferts aux collectivités territoriales correspondent pour l’essentiel
 
 #### ACTION 06 – Action régionale
 
-<!-- tableau id=p139-t284 pages=139 -->
+<!-- tableau id=p139-t284 pages=139 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 06 – Action régionale
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 06 – Action régionale | 43 095 712 | 840 751 | 43 936 463 | 43 095 712 | 875 664 | 43 971 376 |
-|  | 48 783 191 | 1 275 148 | 50 058 339 | 48 783 191 | 1 377 309 | 50 160 499 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 06 – Action régionale | Prévision LFI y.c. FdC et AdP | 43 095 712 | 840 751 | 43 936 463 | 43 095 712 | 875 664 | 43 971 376 |
+| + | Réalisation | 48 783 191 | 1 275 148 | 50 058 339 | 48 783 191 | 1 377 309 | 50 160 499 |
 <!-- /tableau -->
 
 L’action n° 06 « Action régionale » comprend deux types d’activités, dont le bon exercice nécessite une proximité géographique avec les bénéficiaires que sont les décideurs régionaux et locaux dans les régions, départements et territoires :

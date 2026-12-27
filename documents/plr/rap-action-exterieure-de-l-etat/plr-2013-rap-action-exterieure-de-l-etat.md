@@ -5444,13 +5444,13 @@ Le budget initial 2013 de l’EPIC Campus France prévoyait des investissements 
 
 Avertissement
 
-<!-- tableau id=p183-t694 pages=183 unite="(en milliers d’euros)" -->
+<!-- tableau id=p183-t694 pages=183 unite="(en milliers d’euros)" lignes=Prévision|Consommation -->
 Les dépenses 2013 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
 
-| Destination Prévision Consommation | Personnel | Fonctionnement | Intervention | Investissement | Total |
-| --- | --- | --- | --- | --- | --- |
-| Programmes 185, 209, 150 et 301 | 16 564 | 11 781 | 0 | 2 704 | 31 049 |
-|  | 15 729 | 11 579 | 0 | 459 | 27 767 |
+| Destination |  | Personnel | Fonctionnement | Intervention | Investissement | Total |
+| --- | --- | --- | --- | --- | --- | --- |
+| Programmes 185, 209, 150 et 301 | Prévision | 16 564 | 11 781 | 0 | 2 704 | 31 049 |
+| + | Consommation | 15 729 | 11 579 | 0 | 459 | 27 767 |
 <!-- /tableau -->
 
 Les charges non décaissables (comptes 68 et 675) ont été déduites du fonctionnement pour un montant de 2 107 K€ en budget initial 2013 et de 2 311 K€ en exécution 2013.
@@ -5556,13 +5556,13 @@ Variation du fonds de roulement L’apport au fonds de roulement s’élève à 
 
 Avertissement
 
-<!-- tableau id=p187-t417 pages=187 unite="(en milliers d’euros)" -->
+<!-- tableau id=p187-t417 pages=187 unite="(en milliers d’euros)" lignes=Prévision|Consommation -->
 Les dépenses 2013 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
 
-| Destination Prévision Consommation | Personnel | Fonctionnement | Intervention | Investissement | Total |
-| --- | --- | --- | --- | --- | --- |
-| Programmes 185 et 224 | 19 096 | 21 170 | 17 899 | 1 267 | 59 432 |
-|  | 18 649 | 19 886 | 13 502 | 1 033 | 53 070 |
+| Destination |  | Personnel | Fonctionnement | Intervention | Investissement | Total |
+| --- | --- | --- | --- | --- | --- | --- |
+| Programmes 185 et 224 | Prévision | 19 096 | 21 170 | 17 899 | 1 267 | 59 432 |
+| + | Consommation | 18 649 | 19 886 | 13 502 | 1 033 | 53 070 |
 <!-- /tableau -->
 
 Les dotations aux amortissements et provisions ont été déduites pour un montant de 781 K€ en prévision 2013 et pour 8,1 M€ en exécution 2013.

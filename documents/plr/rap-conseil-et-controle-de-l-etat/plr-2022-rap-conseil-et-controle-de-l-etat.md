@@ -1837,13 +1837,13 @@ Les dépenses de fonctionnement constatées sur cette action résultent d’une 
 
 #### ACTION 04 – Fonction consultative
 
-<!-- tableau id=p050-t668 pages=50 -->
+<!-- tableau id=p050-t668 pages=50 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 04 – Fonction consultative
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 04 – Fonction consultative | 16 801 070 |  | 16 801 070 | 16 801 070 |  | 16 801 070 |
-|  | 14 741 934 |  | 14 741 934 | 14 741 934 |  | 14 741 934 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 04 – Fonction consultative | Prévision LFI y.c. FdC et AdP | 16 801 070 |  | 16 801 070 | 16 801 070 |  | 16 801 070 |
+| + | Réalisation | 14 741 934 |  | 14 741 934 | 14 741 934 |  | 14 741 934 |
 <!-- /tableau -->
 
 L’action 4 recouvre l’ensemble de l’activité consultative du Conseil d’État, des cours administratives d’appel et des tribunaux administratifs.
@@ -1932,13 +1932,13 @@ La réalisation est supérieure à la prévision en raison notamment d’un nomb
 
 #### ACTION 06 – Soutien
 
-<!-- tableau id=p053-t267 pages=53 -->
+<!-- tableau id=p053-t267 pages=53 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 06 – Soutien
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 06 – Soutien | 42 623 881 | 64 124 174 | 106 748 055 | 42 623 881 | 103 457 832 | 146 081 713 |
-|  | 45 052 969 | 172 684 729 | 217 737 698 | 45 052 969 | 95 749 500 | 140 802 469 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 06 – Soutien | Prévision LFI y.c. FdC et AdP | 42 623 881 | 64 124 174 | 106 748 055 | 42 623 881 | 103 457 832 | 146 081 713 |
+| + | Réalisation | 45 052 969 | 172 684 729 | 217 737 698 | 45 052 969 | 95 749 500 | 140 802 469 |
 <!-- /tableau -->
 
 L’action 6 comprend les dépenses de personnel non affectées directement à une autre action, ainsi que l’ensemble des dépenses hors titre 2 exposées pour le programme au titre des fonctions support (fonctionnement courant, immobilier, informatique, formation, etc.). Elle comprend les 2 sous actions suivantes : 06-01 « frais de justice » et 06-02 « soutien (hors frais de justice) ».
@@ -2028,13 +2028,13 @@ La consommation en CP (4,1 M€) est supérieure à la prévision (2,96 M€ e
 
 #### ACTION 07 – Cour nationale du droit d'asile
 
-<!-- tableau id=p055-t634 pages=55 -->
+<!-- tableau id=p055-t634 pages=55 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 07 – Cour nationale du droit d'asile
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 07 – Cour nationale du droit d'asile | 46 149 515 |  | 46 149 515 | 46 149 515 |  | 46 149 515 |
-|  | 41 968 977 |  | 41 968 977 | 41 968 977 |  | 41 968 977 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 07 – Cour nationale du droit d'asile | Prévision LFI y.c. FdC et AdP | 46 149 515 |  | 46 149 515 | 46 149 515 |  | 46 149 515 |
+| + | Réalisation | 41 968 977 |  | 41 968 977 | 41 968 977 |  | 41 968 977 |
 <!-- /tableau -->
 
 L’action 7 retrace l’activité de la Cour nationale du droit d’asile (CNDA). Elle regroupe l’ensemble des crédits de rémunération des personnels affectés à la Cour, les crédits hors dépenses de personnel étant imputés sur l’action 6.
@@ -2908,13 +2908,13 @@ L’exécution 2022 de l’action 1 « Représentation des activités économiq
 
 #### ACTION 02 – Fonctionnement de l'institution
 
-<!-- tableau id=p077-t528 pages=77 -->
+<!-- tableau id=p077-t528 pages=77 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 02 – Fonctionnement de l'institution
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 02 – Fonctionnement de l'institution | 9 302 863 | 3 201 501 | 12 504 364 | 9 302 863 | 3 201 501 | 12 504 364 |
-|  | 11 772 244 | 7 591 402 | 19 363 646 | 11 772 244 | 6 198 627 | 17 970 871 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 02 – Fonctionnement de l'institution | Prévision LFI y.c. FdC et AdP | 9 302 863 | 3 201 501 | 12 504 364 | 9 302 863 | 3 201 501 | 12 504 364 |
+| + | Réalisation | 11 772 244 | 7 591 402 | 19 363 646 | 11 772 244 | 6 198 627 | 17 970 871 |
 <!-- /tableau -->
 
 En son sein, les dépenses de personnel (titre 2) se situent en retrait par rapport à la LFI. Le pourvoi de nouveaux postes a pu se faire avec des mois de retard entraînant un phénomène de « vacance frictionnelle ».
@@ -2961,13 +2961,13 @@ L’exécution 2022 de l’action 2 « Fonctionnement de l’institution » s�
 
 #### ACTION 03 – Communication et international
 
-<!-- tableau id=p079-t178 pages=79 -->
+<!-- tableau id=p079-t178 pages=79 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 03 – Communication et international
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 03 – Communication et international | 1 067 892 | 780 644 | 1 848 536 | 1 067 892 | 780 644 | 1 848 536 |
-|  | 1 198 846 | 15 115 | 1 213 961 | 1 198 846 | 15 115 | 1 213 961 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 03 – Communication et international | Prévision LFI y.c. FdC et AdP | 1 067 892 | 780 644 | 1 848 536 | 1 067 892 | 780 644 | 1 848 536 |
+| + | Réalisation | 1 198 846 | 15 115 | 1 213 961 | 1 198 846 | 15 115 | 1 213 961 |
 <!-- /tableau -->
 
 Les dépenses de communication représentent 90 % de cette action. Les 10 % restants se composent des rencontres physiques et des déplacements professionnels hors de France. Le Conseil participe, en effet, activement à la structuration et aux travaux des autres institutions similaires dans le monde dans le cadre d’association de coopération, telle que l’association internationale des Conseils économiques et sociaux et Institutions similaires (AICESIS) ou encore l’Union des Conseils Économiques et Sociaux et Institutions Similaires Francophones (UCESIF dont le secrétariat est tenu par le CESE français). La création d’un poste de directeur des relations européennes et internationales marque une volonté forte du CESE d’avoir un rayonnement hors hexagone et faciliter les échanges bilatéraux ou multilatéraux.
@@ -4276,13 +4276,13 @@ La couverture des engagements des années 2022 et antérieures nécessitera en 
 
 #### ACTION 21 – Examen des comptes publics
 
-<!-- tableau id=p112-t213 pages=112 -->
+<!-- tableau id=p112-t213 pages=112 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 21 – Examen des comptes publics
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 21 – Examen des comptes publics | 43 661 119 | 2 530 000 | 46 191 119 | 43 661 119 | 2 540 295 | 46 201 414 |
-|  | 44 299 825 | 2 282 675 | 46 582 500 | 44 299 825 | 2 208 902 | 46 508 727 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 21 – Examen des comptes publics | Prévision LFI y.c. FdC et AdP | 43 661 119 | 2 530 000 | 46 191 119 | 43 661 119 | 2 540 295 | 46 201 414 |
+| + | Réalisation | 44 299 825 | 2 282 675 | 46 582 500 | 44 299 825 | 2 208 902 | 46 508 727 |
 <!-- /tableau -->
 
 L’action n° 21 « Examen des comptes publics » a mobilisé 350 ETPT en 2022.
@@ -4326,13 +4326,13 @@ Il convient de noter que les autres dépenses de fonctionnement du programme son
 
 #### ACTION 22 – Contrôle des finances publiques
 
-<!-- tableau id=p113-t241 pages=113 -->
+<!-- tableau id=p113-t241 pages=113 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 22 – Contrôle des finances publiques
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 22 – Contrôle des finances publiques | 16 921 308 |  | 16 921 308 | 16 921 308 |  | 16 921 308 |
-|  | 17 215 295 |  | 17 215 295 | 17 215 295 |  | 17 215 295 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 22 – Contrôle des finances publiques | Prévision LFI y.c. FdC et AdP | 16 921 308 |  | 16 921 308 | 16 921 308 |  | 16 921 308 |
+| + | Réalisation | 17 215 295 |  | 17 215 295 | 17 215 295 |  | 17 215 295 |
 <!-- /tableau -->
 
 L’action n° 22 « Contrôle des finances publiques » a mobilisé 144 ETPT en 2022.
@@ -4368,13 +4368,13 @@ Cette action a impliqué la consommation de crédits de masse salariale uniqueme
 
 #### ACTION 23 – Contrôle des gestions publiques
 
-<!-- tableau id=p114-t161 pages=114 -->
+<!-- tableau id=p114-t161 pages=114 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 23 – Contrôle des gestions publiques
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 23 – Contrôle des gestions publiques | 63 924 231 |  | 63 924 231 | 63 924 231 |  | 63 924 231 |
-|  | 65 034 845 |  | 65 034 845 | 65 034 845 |  | 65 034 845 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 23 – Contrôle des gestions publiques | Prévision LFI y.c. FdC et AdP | 63 924 231 |  | 63 924 231 | 63 924 231 |  | 63 924 231 |
+| + | Réalisation | 65 034 845 |  | 65 034 845 | 65 034 845 |  | 65 034 845 |
 <!-- /tableau -->
 
 L’action n° 23 « Contrôle des gestions publiques » a mobilisé 543 ETPT en 2022.
@@ -4407,13 +4407,13 @@ Cette action a impliqué la consommation de crédits de masse salariale uniqueme
 
 #### ACTION 24 – Evaluation des politiques publiques
 
-<!-- tableau id=p114-t690 pages=114 -->
+<!-- tableau id=p114-t690 pages=114 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 24 – Evaluation des politiques publiques
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 24 – Evaluation des politiques publiques | 35 884 817 |  | 35 884 817 | 35 884 817 |  | 35 884 817 |
-|  | 36 521 467 | 55 | 36 521 522 | 36 521 467 | 55 | 36 521 522 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 24 – Evaluation des politiques publiques | Prévision LFI y.c. FdC et AdP | 35 884 817 |  | 35 884 817 | 35 884 817 |  | 35 884 817 |
+| + | Réalisation | 36 521 467 | 55 | 36 521 522 | 36 521 467 | 55 | 36 521 522 |
 <!-- /tableau -->
 
 L’action n° 24 « Évaluation des politiques publiques » a mobilisé 307 ETPT en 2022.
@@ -4451,13 +4451,13 @@ Cette action a impliqué la consommation de crédits de masse salariale uniqueme
 
 #### ACTION 25 – Information des citoyens
 
-<!-- tableau id=p115-t604 pages=115 -->
+<!-- tableau id=p115-t604 pages=115 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 25 – Information des citoyens
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 25 – Information des citoyens | 7 543 330 |  | 7 543 330 | 7 543 330 |  | 7 543 330 |
-|  | 7 659 711 |  | 7 659 711 | 7 659 711 |  | 7 659 711 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 25 – Information des citoyens | Prévision LFI y.c. FdC et AdP | 7 543 330 |  | 7 543 330 | 7 543 330 |  | 7 543 330 |
+| + | Réalisation | 7 659 711 |  | 7 659 711 | 7 659 711 |  | 7 659 711 |
 <!-- /tableau -->
 
 L’action n° 25 « Information des citoyens » a mobilisé 61 ETPT en 2021.
@@ -4882,34 +4882,34 @@ Ces avis ont été transmis au secrétariat général du Gouvernement et au Cons
 
 ##### 2022 / AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p126-t263 pages=126 -->
+<!-- tableau id=p126-t263 pages=126 lignes="Prévision LFI 2022|Consommation 2022" -->
 2022 / AUTORISATIONS D'ENGAGEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2022 Consommation 2022 | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FdC et AdP prévus en LFI |
-| --- | --- | --- | --- | --- | --- |
-| 01 – Haut Conseil des finances publiques | 1 302 215 | 45 139 | 5 000 | 1 352 354 | 1 352 354 |
-|  | 808 174 | 15 760 | 5 000 | 828 934 |  |
-| Total des AE prévues en LFI | 1 302 215 | 45 139 | 5 000 | 1 352 354 | 1 352 354 |
-| Ouvertures / annulations par FdC et AdP |  |  |  |  |  |
-| Ouvertures / annulations hors FdC et AdP -19 959 (hors titre 2) |  |  |  | -19 959 |  |
-| Total des AE ouvertes 1 302 215 30 180 (hors titre 2) |  |  |  | 1 332 395 |  |
-| Total des AE consommées | 808 174 | 15 760 | 5 000 | 828 934 |  |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FdC et AdP prévus en LFI |
+| --- | --- | --- | --- | --- | --- | --- |
+| 01 – Haut Conseil des finances publiques | Prévision LFI 2022 | 1 302 215 | 45 139 | 5 000 | 1 352 354 | 1 352 354 |
+| + | Consommation 2022 | 808 174 | 15 760 | 5 000 | 828 934 |  |
+| Total des AE prévues en LFI |  | 1 302 215 | 45 139 | 5 000 | 1 352 354 | 1 352 354 |
+| Ouvertures / annulations par FdC et AdP |  |  |  |  |  |  |
+| Ouvertures / annulations hors FdC et AdP -19 959 (hors titre 2) |  |  |  |  | -19 959 |  |
+| Total des AE ouvertes 1 302 215 30 180 (hors titre 2) |  |  |  |  | 1 332 395 |  |
+| Total des AE consommées |  | 808 174 | 15 760 | 5 000 | 828 934 |  |
 <!-- /tableau -->
 
 ##### 2022 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p126-t451 pages=126 -->
+<!-- tableau id=p126-t451 pages=126 lignes="Prévision LFI 2022|Consommation 2022" -->
 2022 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2022 Consommation 2022 | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FdC et AdP prévus en LFI |
-| --- | --- | --- | --- | --- | --- |
-| 01 – Haut Conseil des finances publiques | 1 302 215 | 45 139 | 5 000 | 1 352 354 | 1 352 354 |
-|  | 808 174 | 36 070 | 5 000 | 849 243 |  |
-| Total des CP prévus en LFI | 1 302 215 | 45 139 | 5 000 | 1 352 354 | 1 352 354 |
-| Ouvertures / annulations par FdC et AdP |  |  |  |  |  |
-| Ouvertures / annulations hors FdC et AdP -826 (hors titre 2) |  |  |  | -826 |  |
-| Total des CP ouverts 1 302 215 49 313 (hors titre 2) |  |  |  | 1 351 528 |  |
-| Total des CP consommés | 808 174 | 36 070 | 5 000 | 849 243 |  |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FdC et AdP prévus en LFI |
+| --- | --- | --- | --- | --- | --- | --- |
+| 01 – Haut Conseil des finances publiques | Prévision LFI 2022 | 1 302 215 | 45 139 | 5 000 | 1 352 354 | 1 352 354 |
+| + | Consommation 2022 | 808 174 | 36 070 | 5 000 | 849 243 |  |
+| Total des CP prévus en LFI |  | 1 302 215 | 45 139 | 5 000 | 1 352 354 | 1 352 354 |
+| Ouvertures / annulations par FdC et AdP |  |  |  |  |  |  |
+| Ouvertures / annulations hors FdC et AdP -826 (hors titre 2) |  |  |  |  | -826 |  |
+| Total des CP ouverts 1 302 215 49 313 (hors titre 2) |  |  |  |  | 1 351 528 |  |
+| Total des CP consommés |  | 808 174 | 36 070 | 5 000 | 849 243 |  |
 <!-- /tableau -->
 
 <!-- p. 127 -->
@@ -4919,28 +4919,28 @@ Ces avis ont été transmis au secrétariat général du Gouvernement et au Cons
 
 ##### 2021 / AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p127-t189 pages=127 -->
+<!-- tableau id=p127-t189 pages=127 lignes="Prévision LFI 2021|Consommation 2021" -->
 2021 / AUTORISATIONS D'ENGAGEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2021 Consommation 2021 | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
-| --- | --- | --- | --- | --- | --- |
-| 01 – Haut Conseil des finances publiques | 1 052 939 | 50 139 |  | 1 103 078 | 1 103 078 |
-|  | 512 324 | 36 963 | 5 000 |  | 554 287 |
-| Total des AE prévues en LFI 1 052 939 50 139 0 |  |  |  | 1 103 078 | 1 103 078 |
-| Total des AE consommées 512 324 36 963 5 000 |  |  |  |  | 554 287 |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
+| --- | --- | --- | --- | --- | --- | --- |
+| 01 – Haut Conseil des finances publiques | Prévision LFI 2021 | 1 052 939 | 50 139 |  | 1 103 078 | 1 103 078 |
+| + | Consommation 2021 | 512 324 | 36 963 | 5 000 |  | 554 287 |
+| Total des AE prévues en LFI 1 052 939 50 139 0 |  |  |  |  | 1 103 078 | 1 103 078 |
+| Total des AE consommées 512 324 36 963 5 000 |  |  |  |  |  | 554 287 |
 <!-- /tableau -->
 
 ##### 2021 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p127-t336 pages=127 -->
+<!-- tableau id=p127-t336 pages=127 lignes="Prévision LFI 2021|Consommation 2021" -->
 2021 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2021 Consommation 2021 | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
-| --- | --- | --- | --- | --- | --- |
-| 01 – Haut Conseil des finances publiques | 1 052 939 | 50 139 |  | 1 103 078 | 1 103 078 |
-|  | 512 324 | 17 830 | 5 000 |  | 535 153 |
-| Total des CP prévus en LFI 1 052 939 50 139 0 |  |  |  | 1 103 078 | 1 103 078 |
-| Total des CP consommés 512 324 17 830 5 000 |  |  |  |  | 535 153 |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
+| --- | --- | --- | --- | --- | --- | --- |
+| 01 – Haut Conseil des finances publiques | Prévision LFI 2021 | 1 052 939 | 50 139 |  | 1 103 078 | 1 103 078 |
+| + | Consommation 2021 | 512 324 | 17 830 | 5 000 |  | 535 153 |
+| Total des CP prévus en LFI 1 052 939 50 139 0 |  |  |  |  | 1 103 078 | 1 103 078 |
+| Total des CP consommés 512 324 17 830 5 000 |  |  |  |  |  | 535 153 |
 <!-- /tableau -->
 
 ##### PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -5012,18 +5012,18 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 ##### ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
 
-<!-- tableau id=p129-t258 pages=129 -->
+<!-- tableau id=p129-t258 pages=129 lignes="Prévision LFI|Consommation" -->
 ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI Consommation | Autorisations d'engagement › Titre 2 * Dépenses de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total y.c. FdC et AdP | Crédits de paiement › Titre 2 * Dépenses de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total y.c. FdC et AdP |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 – Haut Conseil des finances publiques | 1 302 215 | 50 139 | 1 352 354 | 1 302 215 | 50 139 | 1 352 354 |
-|  | 808 174 | 20 760 | 828 934 | 808 174 | 41 070 | 849 243 |
-| Total des crédits prévus en LFI * | 1 302 215 | 50 139 | 1 352 354 | 1 302 215 | 50 139 | 1 352 354 |
-| Ouvertures / annulations y.c. FdC et AdP |  | -19 959 | -19 959 |  | -826 | -826 |
-| Total des crédits ouverts | 1 302 215 | 30 180 | 1 332 395 | 1 302 215 | 49 313 | 1 351 528 |
-| Total des crédits consommés | 808 174 | 20 760 | 828 934 | 808 174 | 41 070 | 849 243 |
-| Crédits ouverts - crédits consommés | \+494 041 | \+9 420 | \+503 461 | \+494 041 | \+8 243 | \+502 285 |
+| Numéro et intitulé de l'action ou de la sous-action |  | Autorisations d'engagement › Titre 2 * Dépenses de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total y.c. FdC et AdP | Crédits de paiement › Titre 2 * Dépenses de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total y.c. FdC et AdP |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Haut Conseil des finances publiques | Prévision LFI | 1 302 215 | 50 139 | 1 352 354 | 1 302 215 | 50 139 | 1 352 354 |
+| + | Consommation | 808 174 | 20 760 | 828 934 | 808 174 | 41 070 | 849 243 |
+| Total des crédits prévus en LFI * |  | 1 302 215 | 50 139 | 1 352 354 | 1 302 215 | 50 139 | 1 352 354 |
+| Ouvertures / annulations y.c. FdC et AdP |  |  | -19 959 | -19 959 |  | -826 | -826 |
+| Total des crédits ouverts |  | 1 302 215 | 30 180 | 1 332 395 | 1 302 215 | 49 313 | 1 351 528 |
+| Total des crédits consommés |  | 808 174 | 20 760 | 828 934 | 808 174 | 41 070 | 849 243 |
+| Crédits ouverts - crédits consommés |  | \+494 041 | \+9 420 | \+503 461 | \+494 041 | \+8 243 | \+502 285 |
 
 * hors FdC et AdP pour les montants de la LFI
 <!-- /tableau -->

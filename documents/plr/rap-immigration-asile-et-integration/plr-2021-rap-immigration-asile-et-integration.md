@@ -1303,13 +1303,13 @@ L’exécution 2021 correspond à :
 
 #### ACTION 03 – Lutte contre l'immigration irrégulière
 
-<!-- tableau id=p042-t651 pages=42 -->
+<!-- tableau id=p042-t651 pages=42 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 03 – Lutte contre l'immigration irrégulière
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 03 – Lutte contre l'immigration irrégulière |  | 137 015 420 | 137 015 420 |  | 133 682 046 | 133 682 046 |
-|  |  | 127 148 982 | 127 148 982 |  | 118 409 735 | 118 409 735 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 03 – Lutte contre l'immigration irrégulière | Prévision LFI y.c. FdC et AdP |  | 137 015 420 | 137 015 420 |  | 133 682 046 | 133 682 046 |
+| + | Réalisation |  | 127 148 982 | 127 148 982 |  | 118 409 735 | 118 409 735 |
 <!-- /tableau -->
 
 <!-- p. 43 -->
@@ -1417,13 +1417,13 @@ Enfin, 6 M€ en AE et en CP ont été consommés dans le cadre de l’activit�
 
 #### ACTION 04 – Soutien
 
-<!-- tableau id=p045-t431 pages=45 -->
+<!-- tableau id=p045-t431 pages=45 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 04 – Soutien
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 04 – Soutien |  | 7 804 375 | 7 804 375 |  | 7 804 375 | 7 804 375 |
-|  |  | 15 830 288 | 15 830 288 |  | 11 954 516 | 11 954 516 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 04 – Soutien | Prévision LFI y.c. FdC et AdP |  | 7 804 375 | 7 804 375 |  | 7 804 375 | 7 804 375 |
+| + | Réalisation |  | 15 830 288 | 15 830 288 |  | 11 954 516 | 11 954 516 |
 <!-- /tableau -->
 
 Cette action regroupe les dépenses relevant du fonctionnement courant des services et des systèmes d’information.
@@ -2619,13 +2619,13 @@ Les dépenses d’intervention au titre du fonds Asile, migrations et intégrati
 
 #### ACTION 14 – Accès à la nationalité française
 
-<!-- tableau id=p079-t178 pages=79 -->
+<!-- tableau id=p079-t178 pages=79 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 14 – Accès à la nationalité française
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 14 – Accès à la nationalité française |  | 992 022 | 992 022 |  | 1 053 353 | 1 053 353 |
-|  |  | 1 518 333 | 1 518 333 |  | 1 344 989 | 1 344 989 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 14 – Accès à la nationalité française | Prévision LFI y.c. FdC et AdP |  | 992 022 | 992 022 |  | 1 053 353 | 1 053 353 |
+| + | Réalisation |  | 1 518 333 | 1 518 333 |  | 1 344 989 | 1 344 989 |
 <!-- /tableau -->
 
 ##### LFI 2021 : 1 M€ en AE et 1,05 M€ en CP
@@ -2665,13 +2665,13 @@ Les dépenses d’investissement concernent principalement des travaux de sécur
 
 #### ACTION 15 – Accompagnement des réfugiés
 
-<!-- tableau id=p080-t161 pages=80 -->
+<!-- tableau id=p080-t161 pages=80 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 15 – Accompagnement des réfugiés
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 15 – Accompagnement des réfugiés |  | 142 766 003 | 142 766 003 |  | 142 766 003 | 142 766 003 |
-|  |  | 140 054 321 | 140 054 321 |  | 139 949 476 | 139 949 476 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 15 – Accompagnement des réfugiés | Prévision LFI y.c. FdC et AdP |  | 142 766 003 | 142 766 003 |  | 142 766 003 | 142 766 003 |
+| + | Réalisation |  | 140 054 321 | 140 054 321 |  | 139 949 476 | 139 949 476 |
 <!-- /tableau -->
 
 L’exécution (hors fonds de concours) au 31 décembre 2021 s’élève à 110,7 M€ en AE et à 110,6 M€ en CP, soit 99,9% des crédits ouverts en AE et 99,8% en CP.

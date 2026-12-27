@@ -215,15 +215,15 @@ Créé en 2012, le résultat de l'indicateur doit se rapprocher de la norme fix�
 
 ### ÉQUILIBRE DU COMPTE
 
-<!-- tableau id=p012-t243 pages=12 -->
-| Programme Prévision LFI Exécution | Recettes | Autorisations d’engagement | Crédits de paiement | Solde |
-| --- | --- | --- | --- | --- |
-| Contribution des cessions immobilières au désendettement de l'État |  | 0 | 0 |  |
-| Opérations immobilières et entretien des bâtiments de l'État |  | 524 630 641 | 581 700 000 |  |
-|  |  | 362 550 704 | 480 626 959 |  |
-| Total | 581 700 000 | 524 630 641 | 581 700 000 | 0 |
-|  | 370 493 775 | 362 550 704 | 480 626 959 | -110 133 184 |
-| Solde cumulé du compte depuis sa création |  |  |  | \+702 282 849 |
+<!-- tableau id=p012-t243 pages=12 lignes="Prévision LFI|Exécution" -->
+| Programme |  | Recettes | Autorisations d’engagement | Crédits de paiement | Solde |
+| --- | --- | --- | --- | --- | --- |
+| Contribution des cessions immobilières au désendettement de l'État |  |  | 0 | 0 |  |
+| Opérations immobilières et entretien des bâtiments de l'État | Prévision LFI |  | 524 630 641 | 581 700 000 |  |
+| + | Exécution |  | 362 550 704 | 480 626 959 |  |
+| Total | Prévision LFI | 581 700 000 | 524 630 641 | 581 700 000 | 0 |
+| + | Exécution | 370 493 775 | 362 550 704 | 480 626 959 | -110 133 184 |
+| Solde cumulé du compte depuis sa création |  |  |  |  | \+702 282 849 |
 <!-- /tableau -->
 
 (+ : excédent ;   - : charge)

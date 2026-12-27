@@ -1417,13 +1417,13 @@ L’exécution 2023 correspond ainsi à :
 
 #### ACTION 03 – Lutte contre l'immigration irrégulière
 
-<!-- tableau id=p045-t167 pages=45 -->
+<!-- tableau id=p045-t167 pages=45 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 03 – Lutte contre l'immigration irrégulière
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 03 – Lutte contre l'immigration irrégulière |  | 250 210 462 | 250 210 462 |  | 214 215 605 | 214 215 605 |
-|  |  | 254 641 149 | 254 641 149 |  | 178 192 982 | 178 192 982 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 03 – Lutte contre l'immigration irrégulière | Prévision LFI y.c. FdC et AdP |  | 250 210 462 | 250 210 462 |  | 214 215 605 | 214 215 605 |
+| + | Réalisation |  | 254 641 149 | 254 641 149 |  | 178 192 982 | 178 192 982 |
 <!-- /tableau -->
 
 En 2023, les fonds de concours rattachés à l’action 3 atteignent 44,7 M€.
@@ -1519,13 +1519,13 @@ Des fonds versés par le Royaume-Uni, dans le cadre du traité de Sandhurst, rel
 
 #### ACTION 04 – Soutien
 
-<!-- tableau id=p048-t167 pages=48 -->
+<!-- tableau id=p048-t167 pages=48 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 04 – Soutien
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 04 – Soutien |  | 31 825 476 | 31 825 476 |  | 31 825 477 | 31 825 477 |
-|  |  | 36 056 365 | 36 056 365 |  | 35 169 505 | 35 169 505 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 04 – Soutien | Prévision LFI y.c. FdC et AdP |  | 31 825 476 | 31 825 476 |  | 31 825 477 | 31 825 477 |
+| + | Réalisation |  | 36 056 365 | 36 056 365 |  | 35 169 505 | 35 169 505 |
 <!-- /tableau -->
 
 L’action 04 du programme 303 regroupe les dépenses relevant du fonctionnement courant des services et des systèmes d’information de la direction générale des étrangers en France (DGEF).
@@ -2753,13 +2753,13 @@ Les dépenses d’intervention au titre du Fonds Asile, Migrations et Intégrati
 
 #### ACTION 14 – Accès à la nationalité française
 
-<!-- tableau id=p082-t686 pages=82 -->
+<!-- tableau id=p082-t686 pages=82 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 14 – Accès à la nationalité française
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 14 – Accès à la nationalité française |  | 1 069 981 | 1 069 981 |  | 1 123 413 | 1 123 413 |
-|  |  | 1 918 669 | 1 918 669 |  | 1 267 703 | 1 267 703 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 14 – Accès à la nationalité française | Prévision LFI y.c. FdC et AdP |  | 1 069 981 | 1 069 981 |  | 1 123 413 | 1 123 413 |
+| + | Réalisation |  | 1 918 669 | 1 918 669 |  | 1 267 703 | 1 267 703 |
 <!-- /tableau -->
 
 Les crédits de cette action sont destinés aux dépenses de fonctionnement de la sous-direction de l’accès à la nationalité française (SDANF). Ils ont été exécutés à hauteur de 1,92 M€ en AE et 1,27 M€ en CP.
@@ -2793,13 +2793,13 @@ Ces dépenses ont été couvertes par un abondement en cours de gestion de créd
 
 #### ACTION 15 – Accompagnement des réfugiés
 
-<!-- tableau id=p083-t543 pages=83 -->
+<!-- tableau id=p083-t543 pages=83 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 15 – Accompagnement des réfugiés
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 15 – Accompagnement des réfugiés |  | 170 257 284 | 170 257 284 |  | 170 257 284 | 170 257 284 |
-|  |  | 148 138 384 | 148 138 384 |  | 148 049 474 | 148 049 474 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 15 – Accompagnement des réfugiés | Prévision LFI y.c. FdC et AdP |  | 170 257 284 | 170 257 284 |  | 170 257 284 | 170 257 284 |
+| + | Réalisation |  | 148 138 384 | 148 138 384 |  | 148 049 474 | 148 049 474 |
 <!-- /tableau -->
 
 Les crédits de la LFI 2023 s’élevaient à 122 M€ en AE et en CP (hors fonds européens). Après application d’une réserve de précaution (5 M€ en AE et CP), les crédits disponibles représentaient 117 M€ en AE et en CP en début d’année. Ces crédits ont ensuite été impactés par les mouvements suivants :

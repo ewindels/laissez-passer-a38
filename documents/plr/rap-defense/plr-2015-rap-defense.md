@@ -12949,15 +12949,15 @@ L’évolution du résultat net comptable par rapport au budget initial 2015 ré
 
 Avertissement
 
-<!-- tableau id=p313-t519 pages=313 unite="(en milliers d’euros)" -->
+<!-- tableau id=p313-t519 pages=313 unite="(en milliers d’euros)" lignes="Prévision 2015|Consommation 2015" -->
 Les dépenses présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
 
-| Destination Prévision 2015 Consommation 2015 | Personnel | Fonctionnement | Intervention | Investissement | Total |
-| --- | --- | --- | --- | --- | --- |
-| Action n°11 : Pilotage, soutien et communication | 16 730 | 3 246 | 0 | 2 224 | 22 200 |
-|  | 15 849 | 3 241 | 0 | 4 565 | 23 655 |
-| Total des crédits prévus | 16 730 | 3 246 | 0 | 2 224 | 22 200 |
-| Total des crédits consommés | 15 849 | 3 241 | 0 | 4 565 | 23 655 |
+| Destination |  | Personnel | Fonctionnement | Intervention | Investissement | Total |
+| --- | --- | --- | --- | --- | --- | --- |
+| Action n°11 : Pilotage, soutien et communication | Prévision 2015 | 16 730 | 3 246 | 0 | 2 224 | 22 200 |
+| + | Consommation 2015 | 15 849 | 3 241 | 0 | 4 565 | 23 655 |
+| Total des crédits prévus |  | 16 730 | 3 246 | 0 | 2 224 | 22 200 |
+| Total des crédits consommés |  | 15 849 | 3 241 | 0 | 4 565 | 23 655 |
 <!-- /tableau -->
 
 ### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -13083,15 +13083,15 @@ L’écart entre la prévision et l’exécution d’investissement résulte des
 
 Avertissement
 
-<!-- tableau id=p316-t332 pages=316 unite="(en milliers d’euros)" -->
+<!-- tableau id=p316-t332 pages=316 unite="(en milliers d’euros)" lignes="Prévision 2015|Consommation 2015" -->
 Les dépenses présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
 
-| Destination Prévision 2015 Consommation 2015 | Personnel | Fonctionnement | Intervention | Investissement | Total |
-| --- | --- | --- | --- | --- | --- |
-| Action n° 08 : Promotion et valorisation du patrimoine culturel | 5 538 | 3 046 |  | 2 163 | 10 747 |
-|  | 4 966 | 2 726 |  | 10 146 | 17 838 |
-| Total des crédits prévus | 5 538 | 3 046 |  | 2 163 | 10 747 |
-| Total des crédits consommés | 4 966 | 2 726 |  | 10 146 | 17 838 |
+| Destination |  | Personnel | Fonctionnement | Intervention | Investissement | Total |
+| --- | --- | --- | --- | --- | --- | --- |
+| Action n° 08 : Promotion et valorisation du patrimoine culturel | Prévision 2015 | 5 538 | 3 046 |  | 2 163 | 10 747 |
+| + | Consommation 2015 | 4 966 | 2 726 |  | 10 146 | 17 838 |
+| Total des crédits prévus |  | 5 538 | 3 046 |  | 2 163 | 10 747 |
+| Total des crédits consommés |  | 4 966 | 2 726 |  | 10 146 | 17 838 |
 <!-- /tableau -->
 
 ### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -13191,15 +13191,15 @@ Les ressources propres et autres augmentent en raison de la progression des rece
 
 Avertissement
 
-<!-- tableau id=p318-t502 pages=318 unite="(en milliers d’euros)" -->
+<!-- tableau id=p318-t502 pages=318 unite="(en milliers d’euros)" lignes="Prévision 2015|Consommation 2015" -->
 Les dépenses présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
 
-| Destination Prévision 2015 Consommation 2015 | Personnel | Fonctionnement | Intervention | Investissement | Total |
-| --- | --- | --- | --- | --- | --- |
-| Action n° 08 : Promotion et valorisation du patrimoine culturel | 8 925 | 6 856 | 0 | 2 003 | 17 784 |
-|  | 8 925 | 8 116 |  | 4 321 | 21 362 |
-| Total des crédits prévus | 8 925 | 6 856 | 0 | 2 003 | 17 784 |
-| Total des crédits consommés | 8 925 | 8 116 |  | 4 321 | 21 362 |
+| Destination |  | Personnel | Fonctionnement | Intervention | Investissement | Total |
+| --- | --- | --- | --- | --- | --- | --- |
+| Action n° 08 : Promotion et valorisation du patrimoine culturel | Prévision 2015 | 8 925 | 6 856 | 0 | 2 003 | 17 784 |
+| + | Consommation 2015 | 8 925 | 8 116 |  | 4 321 | 21 362 |
+| Total des crédits prévus |  | 8 925 | 6 856 | 0 | 2 003 | 17 784 |
+| Total des crédits consommés |  | 8 925 | 8 116 |  | 4 321 | 21 362 |
 <!-- /tableau -->
 
 ### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -13301,15 +13301,15 @@ L’écart entre les prévisions et les investissements réalisés en 2015 est n
 
 Avertissement
 
-<!-- tableau id=p320-t502 pages=320 unite="(en milliers d’euros)" -->
+<!-- tableau id=p320-t502 pages=320 unite="(en milliers d’euros)" lignes="Prévision 2015|Consommation 2015" -->
 Les dépenses présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
 
-| Destination Prévision 2015 Consommation 2015 | Personnel | Fonctionnement | Intervention | Investissement | Total |
-| --- | --- | --- | --- | --- | --- |
-| Action n° 08 : Promotion et valorisation du patrimoine culturel | 5 010 | 4 620 | 0 | 7 885 | 17 515 |
-|  | 4 939 | 3 326 |  | 5 779 | 14 044 |
-| Total des crédits prévus | 5 010 | 4 620 | 0 | 7 885 | 17 515 |
-| Total des crédits consommés | 4 939 | 3 326 |  | 5 779 | 14 044 |
+| Destination |  | Personnel | Fonctionnement | Intervention | Investissement | Total |
+| --- | --- | --- | --- | --- | --- | --- |
+| Action n° 08 : Promotion et valorisation du patrimoine culturel | Prévision 2015 | 5 010 | 4 620 | 0 | 7 885 | 17 515 |
+| + | Consommation 2015 | 4 939 | 3 326 |  | 5 779 | 14 044 |
+| Total des crédits prévus |  | 5 010 | 4 620 | 0 | 7 885 | 17 515 |
+| Total des crédits consommés |  | 4 939 | 3 326 |  | 5 779 | 14 044 |
 <!-- /tableau -->
 
 ### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR

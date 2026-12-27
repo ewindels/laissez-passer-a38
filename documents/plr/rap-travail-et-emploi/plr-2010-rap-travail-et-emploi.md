@@ -8898,13 +8898,13 @@ Tableau de financement abrégé (en milliers d’euros)
 
 ### DÉPENSES 2010 DE L’OPÉRATEUR PAR DESTINATION
 
-<!-- tableau id=p265-t179 pages=265 unite="(en milliers d’euros)" -->
+<!-- tableau id=p265-t179 pages=265 unite="(en milliers d’euros)" lignes=Prévision|Consommation -->
 Avertissement : Les dépenses 2010 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
 
-| Destination Prévision Consommation | Personnel | Fonctionnement | Intervention | Investissement | Total |
-| --- | --- | --- | --- | --- | --- |
-| Dépense de l’opérateur | 5 606 | 1 762 |  | 300 | 7 668 |
-|  | 4 999 | 2 275 |  | 86 | 7 360 |
+| Destination |  | Personnel | Fonctionnement | Intervention | Investissement | Total |
+| --- | --- | --- | --- | --- | --- | --- |
+| Dépense de l’opérateur | Prévision | 5 606 | 1 762 |  | 300 | 7 668 |
+| + | Consommation | 4 999 | 2 275 |  | 86 | 7 360 |
 <!-- /tableau -->
 
 ### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -9027,13 +9027,13 @@ Tableau de financement abrégé (en milliers d’euros)
 
 ### DÉPENSES 2010 DE L’OPÉRATEUR PAR DESTINATION
 
-<!-- tableau id=p267-t560 pages=267 unite="(en milliers d’euros)" -->
+<!-- tableau id=p267-t560 pages=267 unite="(en milliers d’euros)" lignes=Prévision|Consommation -->
 Avertissement : Les dépenses 2010 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
 
-| Destination Prévision Consommation | Personnel | Fonctionnement | Intervention | Investissement | Total |
-| --- | --- | --- | --- | --- | --- |
-| Dépenses de l’opérateur | 5 800 | 9 897 |  | 1 432 | 17 129 |
-|  | 5 638 | 9 355 |  | 1 039 | 16 032 |
+| Destination |  | Personnel | Fonctionnement | Intervention | Investissement | Total |
+| --- | --- | --- | --- | --- | --- | --- |
+| Dépenses de l’opérateur | Prévision | 5 800 | 9 897 |  | 1 432 | 17 129 |
+| + | Consommation | 5 638 | 9 355 |  | 1 039 | 16 032 |
 <!-- /tableau -->
 
 ### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR

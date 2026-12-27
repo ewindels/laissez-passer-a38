@@ -4561,13 +4561,13 @@ Le prélèvement sur le fonds de roulement s’établit à 99 K€ en exécution
 
 #### DÉPENSES 2012 DE L’OPÉRATEUR PAR DESTINATION
 
-<!-- tableau id=p118-t179 pages=118 unite="(en milliers d’euros)" -->
+<!-- tableau id=p118-t179 pages=118 unite="(en milliers d’euros)" lignes=Prévision|Consommation -->
 Avertissement : Les dépenses 2012 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
 
-| Destination Prévision Consommation | Personnel | Fonctionnement | Intervention | Investissement | Total |
-| --- | --- | --- | --- | --- | --- |
-| Programmes 209 et 124 | 2 018 | 831 | 13 557 | 57 | 16 463 |
-|  | 1 992 | 822 | 8 661 | 65 | 11 540 |
+| Destination |  | Personnel | Fonctionnement | Intervention | Investissement | Total |
+| --- | --- | --- | --- | --- | --- | --- |
+| Programmes 209 et 124 | Prévision | 2 018 | 831 | 13 557 | 57 | 16 463 |
+| + | Consommation | 1 992 | 822 | 8 661 | 65 | 11 540 |
 <!-- /tableau -->
 
 Les charges non décaissables (compte 6811) ont été déduites du fonctionnement pour un montant de 55 K€ en prévision et 54 K€ en exécution. Ces charges non décaissables n’incluent pas les provisions sur intervention et fonctionnement des comptes 6815. Seuls les amortissements ont été déduits.
@@ -4668,13 +4668,13 @@ Les données des colonnes «budget prévisionnel » font référence au budget i
 
 #### DÉPENSES 2012 DE L’OPÉRATEUR PAR DESTINATION
 
-<!-- tableau id=p120-t622 pages=120 unite="(en milliers d’euros)" -->
+<!-- tableau id=p120-t622 pages=120 unite="(en milliers d’euros)" lignes=Prévision|Consommation -->
 Avertissement : Les dépenses 2012 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
 
-| Destination Prévision Consommation | Personnel | Fonctionnement | Intervention | Investissement | Total |
-| --- | --- | --- | --- | --- | --- |
-| programme 209 | 560 | 281 | 950 | 1 357 | 3 148 |
-|  | 563 | 113 | 614 | 1 247 | 2 537 |
+| Destination |  | Personnel | Fonctionnement | Intervention | Investissement | Total |
+| --- | --- | --- | --- | --- | --- | --- |
+| programme 209 | Prévision | 560 | 281 | 950 | 1 357 | 3 148 |
+| + | Consommation | 563 | 113 | 614 | 1 247 | 2 537 |
 <!-- /tableau -->
 
 En BP 2012, le montant des charges non décaissables s’élevait à 595 K€. En réalisation 2012, ce montant s’élève à 737 K€. Il correspond aux dotations aux amortissements.

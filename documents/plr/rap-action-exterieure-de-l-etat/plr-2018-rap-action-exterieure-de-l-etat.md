@@ -5684,15 +5684,15 @@ S'agissant des produits, le taux d’exécution est de 99,4 % avec une moins-val
 
 Avertissement
 
-<!-- tableau id=p155-t504 pages=155 unite="(en milliers d’euros)" -->
+<!-- tableau id=p155-t504 pages=155 unite="(en milliers d’euros)" lignes="Budget initial 2018|Compte de résultat 2018 (1)" -->
 Les dépenses présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
 
-| Destination › Budget initial 2018 Compte de résultat 2018 (1) | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| EGD et services centraux | 786 779 | 141 355 | 135 826 | 110 000 | 110 000 | 48 722 | 60 626 | 1 086 856 | 1 093 231 |
-|  | 774 637 | 296 757 | 289 308 | 98 920 | 100 188 | 35 670 | 48 162 | 1 205 984 | 1 212 295 |
-| Budget initial 2018 | 786 779 | 141 355 | 135 826 | 110 000 | 110 000 | 48 722 | 60 626 | 1 086 856 | 1 093 231 |
-| Compte financier 2018 (1) | 774 637 | 296 757 | 289 308 | 98 920 | 100 188 | 35 670 | 48 162 | 1 205 984 | 1 212 295 |
+| Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| EGD et services centraux | Budget initial 2018 | 786 779 | 141 355 | 135 826 | 110 000 | 110 000 | 48 722 | 60 626 | 1 086 856 | 1 093 231 |
+| + | Compte de résultat 2018 (1) | 774 637 | 296 757 | 289 308 | 98 920 | 100 188 | 35 670 | 48 162 | 1 205 984 | 1 212 295 |
+| Budget initial 2018 |  | 786 779 | 141 355 | 135 826 | 110 000 | 110 000 | 48 722 | 60 626 | 1 086 856 | 1 093 231 |
+| Compte financier 2018 (1) |  | 774 637 | 296 757 | 289 308 | 98 920 | 100 188 | 35 670 | 48 162 | 1 205 984 | 1 212 295 |
 <!-- /tableau -->
 
 (1) Voté ou soumis à l’approbation du conseil d’administration ou soumis à certification du commissaire aux comptes.

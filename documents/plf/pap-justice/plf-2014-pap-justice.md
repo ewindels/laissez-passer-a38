@@ -1472,16 +1472,13 @@ La construction du futur palais de justice de Paris répond, d’une part, à l�
 
 ### CONTRAT DE PARTENARIAT / CONSTRUCTION DU FUTUR PALAIS DE JUSTICE DE CAEN
 
-<!-- tableau id=p049-t461 pages=49 unite="(en millions d’euros)" -->
+<!-- tableau id=p049-t461 pages=49 unite="(en millions d’euros)" lignes="Autorisations d’engagement|Crédits de paiement" -->
 CONTRAT DE PARTENARIAT / CONSTRUCTION DU FUTUR PALAIS DE JUSTICE DE CAEN
 
-| Autorisations d’engagement | 2013 et avant | 2014 | 2015 et après | Total |
-| --- | --- | --- | --- | --- |
-| Crédits de paiement |  |  |  |  |
-| › Investissement | 43 |  |  | 43 |
-| ›› |  |  | 43 | 43 |
-| Fonctionnement |  |  |  |  |
-| Financement |  |  |  |  |
+|  |  | 2013 et avant | 2014 | 2015 et après | Total |
+| --- | --- | --- | --- | --- | --- |
+| Investissement Fonctionnement Financement | Autorisations d’engagement | 43 |  |  | 43 |
+| + | Crédits de paiement |  |  | 43 | 43 |
 <!-- /tableau -->
 
 Le projet de construction du futur palais de justice de Caen consiste à reloger le tribunal de grande instance et le tribunal d’instance dans un bâtiment à construire sur le site de la presqu’île à Caen, compte tenu de la situation d’urgence due à l’importante dégradation du palais Fontette, bâtiment du 18ème siècle, qui abrite actuellement le tribunal d’instance de Caen. A la signature du contrat de partenariat public privé intervenue le 18 décembre 2012, la somme de 43 076 711 € d’autorisations d’engagement a été engagée. Les premiers versements de crédits de paiement interviendront fin 2016, lors de la prise de possession du bâtiment.

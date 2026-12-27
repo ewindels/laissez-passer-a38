@@ -2816,13 +2816,13 @@ La subvention au GIE « Toute l’Europe » en 2024 s’élève à 0,6 M€, soi
 
 #### ACTION 10 – Soutien
 
-<!-- tableau id=p078-t385 pages=78 -->
+<!-- tableau id=p078-t385 pages=78 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 10 – Soutien
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 10 – Soutien | 49 705 451 | 75 802 014 | 125 507 465 | 49 705 451 | 106 656 285 | 156 361 736 |
-|  | 48 989 601 | 64 332 254 | 113 321 856 | 48 989 601 | 104 686 191 | 153 675 793 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 10 – Soutien | Prévision LFI y.c. FdC et AdP | 49 705 451 | 75 802 014 | 125 507 465 | 49 705 451 | 106 656 285 | 156 361 736 |
+| + | Réalisation | 48 989 601 | 64 332 254 | 113 321 856 | 48 989 601 | 104 686 191 | 153 675 793 |
 <!-- /tableau -->
 
 La direction des services administratifs et financiers du Premier ministre (DSAF) exerce les missions d’administration générale destinées à fournir les moyens de leur fonctionnement au Premier ministre et aux membres du Gouvernement placés auprès de lui, à leurs cabinets, aux services qui relèvent de son autorité et aux entités qui lui sont budgétairement rattachées, sous réserve de leurs attributions.
@@ -2999,13 +2999,13 @@ Il est à noter enfin que 1 000 € en AE et en CP ont été imputés à tort su
 
 #### ACTION 11 – Stratégie et prospective
 
-<!-- tableau id=p082-t347 pages=82 -->
+<!-- tableau id=p082-t347 pages=82 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 11 – Stratégie et prospective
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 11 – Stratégie et prospective | 14 622 694 | 8 809 441 | 23 432 135 | 14 622 694 | 8 809 441 | 23 432 135 |
-|  | 14 332 884 | 7 639 691 | 21 972 575 | 14 332 884 | 7 643 778 | 21 976 662 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 11 – Stratégie et prospective | Prévision LFI y.c. FdC et AdP | 14 622 694 | 8 809 441 | 23 432 135 | 14 622 694 | 8 809 441 | 23 432 135 |
+| + | Réalisation | 14 332 884 | 7 639 691 | 21 972 575 | 14 332 884 | 7 643 778 | 21 976 662 |
 <!-- /tableau -->
 
 L’action 11 porte les crédits de France Stratégie, nom d’usage du Commissariat général à la stratégie et à la prospective (CGSP), organisme de d’étude, de prospective et de concertation placé auprès du Premier ministre et créé par le décret n° 2013-333 du 22 avril 2013. France Stratégie est à la fois un outil de concertation au service du débat social et citoyen et un outil de pilotage stratégique au service de l’exécutif. France Stratégie est également chargé de coordonner un réseau de sept organismes : le Conseil d’analyse économique (CAE), le Conseil d’orientation des retraites (COR), le Conseil d’orientation pour l’emploi (COE), le Haut Conseil de la famille, de l’enfance et de l’âge (HCFEA), le Haut Conseil pour l’avenir de l’assurance maladie (HCAAM), le Haut Conseil du financement de la protection sociale (HCFiPS) et le Centre d’études prospectives et d’informations internationales (CEPII). Les huit organismes du réseau qu’anime France Stratégie font partie du périmètre budgétaire de l’action 11 « Stratégie et prospective ».
@@ -3081,13 +3081,13 @@ S’agissant des fonds de concours, 0,2 M€ ont été versés en 2024 sur le fo
 
 #### ACTION 13 – Ordre de la Légion d'honneur
 
-<!-- tableau id=p084-t319 pages=84 -->
+<!-- tableau id=p084-t319 pages=84 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 13 – Ordre de la Légion d'honneur
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 13 – Ordre de la Légion d'honneur |  | 31 037 854 | 31 037 854 |  | 31 037 854 | 31 037 854 |
-|  |  | 30 984 854 | 30 984 854 |  | 30 984 854 | 30 984 854 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 13 – Ordre de la Légion d'honneur | Prévision LFI y.c. FdC et AdP |  | 31 037 854 | 31 037 854 |  | 31 037 854 | 31 037 854 |
+| + | Réalisation |  | 30 984 854 | 30 984 854 |  | 30 984 854 | 30 984 854 |
 <!-- /tableau -->
 
 ##### ÉLEMENTS DE LA DEPENSE PAR NATURE
@@ -6763,13 +6763,13 @@ Les crédits de titre 6 disponibles étaient de 70 k€ en AE et CP, les dépens
 
 #### ACTION 09 – Défenseur des droits
 
-<!-- tableau id=p180-t167 pages=180 -->
+<!-- tableau id=p180-t167 pages=180 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 09 – Défenseur des droits
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 09 – Défenseur des droits | 20 772 177 | 9 335 222 | 30 107 399 | 20 772 177 | 9 335 222 | 30 107 399 |
-|  | 20 370 617 | 8 922 855 | 29 293 472 | 20 370 617 | 8 484 600 | 28 855 217 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 09 – Défenseur des droits | Prévision LFI y.c. FdC et AdP | 20 772 177 | 9 335 222 | 30 107 399 | 20 772 177 | 9 335 222 | 30 107 399 |
+| + | Réalisation | 20 370 617 | 8 922 855 | 29 293 472 | 20 370 617 | 8 484 600 | 28 855 217 |
 <!-- /tableau -->
 
 L’article 71-1 de la Constitution, issu de la loi constitutionnelle n° 2008-724 du 23 juillet 2008, a institué un Défenseur des droits en vue d’apporter un fondement constitutionnel à la mission de protection des droits et des libertés.

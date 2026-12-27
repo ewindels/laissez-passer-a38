@@ -923,13 +923,13 @@ Dans le détail, et conformément au calendrier de versement prévu par le code 
 
 ### 04 – Fonds d'interconnexion
 
-<!-- tableau id=p031-t390 pages=31 -->
+<!-- tableau id=p031-t390 pages=31 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 04 – Fonds d'interconnexion
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 04 – Fonds d'interconnexion |  | 20 300 000 | 20 300 000 |  | 20 300 000 | 20 300 000 |
-|  |  |  | 0 |  |  | 0 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 04 – Fonds d'interconnexion | Prévision LFI y.c. FdC et AdP |  | 20 300 000 | 20 300 000 |  | 20 300 000 | 20 300 000 |
+| + | Réalisation |  |  | 0 |  |  | 0 |
 <!-- /tableau -->
 
 Cette dotation matérialise l’engagement de la France, pris auprès de la Commission européenne par la note des autorités françaises du 23 novembre 2016, de compenser pour l’année 2016 un mécanisme de soutien aux énergies renouvelables considéré par la Commission comme incompatible avec les articles 30 et 110 du traité sur le fonctionnement de l’Union européenne (interdiction des droits de douane ou autres impositions intérieures favorisant les produits nationaux). Le montant des garanties d’origines d’électricité renouvelable importée au titre de l’année 2016 doit être compensé par une subvention à l’opérateur Réseau de transport d’électricité (RTE) pour un projet d’interconnexion pour lequel la rentabilité est faible ou non avérée. À ce titre, la France s’est engagée à verser sur plusieurs années une somme totale de 42,7 M€. Cette subvention va bénéficier au projet d’interconnexion entre la France et l’Irlande (projet « Celtic ») de ligne en courant continu de 700 MW entre le Finistère et le sud de l’Irlande. Ce projet a été déclaré d’intérêt commun européen mais n’est pas encore en phase de travaux, le choix final du tracé ne faisant actuellement pas encore l’objet d'une décision.

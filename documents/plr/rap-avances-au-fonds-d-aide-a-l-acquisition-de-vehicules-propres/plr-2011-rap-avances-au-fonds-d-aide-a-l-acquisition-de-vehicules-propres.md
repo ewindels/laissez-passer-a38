@@ -261,34 +261,34 @@ En 2011, sur 2,17 millions de véhicules immatriculés, 31,9 % émettent moins d
 
 ### 2011 / AUTORISATIONS D’ENGAGEMENT
 
-<!-- tableau id=p017-t254 pages=17 -->
+<!-- tableau id=p017-t254 pages=17 lignes="Prévision LFI 2011|Consommation 2011" -->
 2011 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI 2011 Consommation 2011 |  | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FDC et ADP prévus en LFI |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 | Avances au titre du paiement de |  |  | 360 000 000 | 360 000 000 | 360 000 000 |
-|  | l’aide à l’acquisition de véhicules propres | -1 104 535 | 41 985 280 | 353 014 720 | 393 895 465 |  |
-| Total des AE prévues en LFI |  |  |  | 360 000 000 | 360 000 000 | 360 000 000 |
-| Ouvertures par voie de FDC et ADP |  |  |  |  |  |  |
-| Ouvertures / annulations (hors FDC et ADP) |  | \+35 000 000 |  |  | \+35 000 000 |  |
-| Total des AE ouvertes |  | 395 000 000 |  |  | 395 000 000 |  |
-| Total des AE consommées |  | -1 104 535 | 41 985 280 | 353 014 720 | 393 895 465 |  |
+| Numéro et intitulé de l’action / sous-action |  |  | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FDC et ADP prévus en LFI |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 | Avances au titre du paiement de l’aide à l’acquisition de véhicules propres | Prévision LFI 2011 |  |  | 360 000 000 | 360 000 000 | 360 000 000 |
+| + |  | Consommation 2011 | -1 104 535 | 41 985 280 | 353 014 720 | 393 895 465 |  |
+| Total des AE prévues en LFI |  |  |  |  | 360 000 000 | 360 000 000 | 360 000 000 |
+| Ouvertures par voie de FDC et ADP |  |  |  |  |  |  |  |
+| Ouvertures / annulations (hors FDC et ADP) |  |  | \+35 000 000 |  |  | \+35 000 000 |  |
+| Total des AE ouvertes |  |  | 395 000 000 |  |  | 395 000 000 |  |
+| Total des AE consommées |  |  | -1 104 535 | 41 985 280 | 353 014 720 | 393 895 465 |  |
 <!-- /tableau -->
 
 ### 2011 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p017-t445 pages=17 -->
+<!-- tableau id=p017-t445 pages=17 lignes="Prévision LFI 2011|Consommation 2011" -->
 2011 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI 2011 Consommation 2011 |  | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FDC et ADP prévus en LFI |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 | Avances au titre du paiement de |  |  | 360 000 000 | 360 000 000 | 360 000 000 |
-|  | l’aide à l’acquisition de véhicules propres | 0 | 0 | 395 000 000 | 395 000 000 |  |
-| Total des CP prévus en LFI |  |  |  | 360 000 000 | 360 000 000 | 360 000 000 |
-| Ouvertures par voie de FDC et ADP |  |  |  |  |  |  |
-| Ouvertures / annulations (hors FDC et ADP) |  | \+35 000 000 |  |  | \+35 000 000 |  |
-| Total des CP ouverts |  | 395 000 000 |  |  | 395 000 000 |  |
-| Total des CP consommés |  | 0 | 0 | 395 000 000 | 395 000 000 |  |
+| Numéro et intitulé de l’action / sous-action |  |  | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FDC et ADP prévus en LFI |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 | Avances au titre du paiement de l’aide à l’acquisition de véhicules propres | Prévision LFI 2011 |  |  | 360 000 000 | 360 000 000 | 360 000 000 |
+| + |  | Consommation 2011 | 0 | 0 | 395 000 000 | 395 000 000 |  |
+| Total des CP prévus en LFI |  |  |  |  | 360 000 000 | 360 000 000 | 360 000 000 |
+| Ouvertures par voie de FDC et ADP |  |  |  |  |  |  |  |
+| Ouvertures / annulations (hors FDC et ADP) |  |  | \+35 000 000 |  |  | \+35 000 000 |  |
+| Total des CP ouverts |  |  | 395 000 000 |  |  | 395 000 000 |  |
+| Total des CP consommés |  |  | 0 | 0 | 395 000 000 | 395 000 000 |  |
 <!-- /tableau -->
 
 <!-- p. 18 -->
@@ -298,32 +298,28 @@ En 2011, sur 2,17 millions de véhicules immatriculés, 31,9 % émettent moins d
 
 ### 2010 / AUTORISATIONS D’ENGAGEMENT
 
-<!-- tableau id=p018-t255 pages=18 -->
+<!-- tableau id=p018-t255 pages=18 lignes="Prévision LFI 2010|Consommation 2010" -->
 2010 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | + | Titre 7 › Dépenses d’opérations financières | Total y.c. FDC et ADP |
-| --- | --- | --- | --- |
-| Prévision LFI 2010 |  |  |  |
-| Consommation 2010 |  |  |  |
-| 01 | Avances au titre du paiement de | 339 600 000 | 339 600 000 |
-|  | l’aide à l’acquisition de véhicules propres | 708 329 209 | 708 329 209 |
-| Total des AE prévues en LFI |  | 339 600 000 | 339 600 000 |
-| Total des AE consommées |  | 708 329 209 | 708 329 209 |
+| Numéro et intitulé de l’action / sous-action | + |  | Titre 7 › Dépenses d’opérations financières | Total y.c. FDC et ADP |
+| --- | --- | --- | --- | --- |
+| 01 | Avances au titre du paiement de l’aide à l’acquisition de véhicules propres | Prévision LFI 2010 | 339 600 000 | 339 600 000 |
+| + |  | Consommation 2010 | 708 329 209 | 708 329 209 |
+| Total des AE prévues en LFI |  |  | 339 600 000 | 339 600 000 |
+| Total des AE consommées |  |  | 708 329 209 | 708 329 209 |
 <!-- /tableau -->
 
 ### 2010 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p018-t408 pages=18 -->
+<!-- tableau id=p018-t408 pages=18 lignes="Prévision LFI 2010|Consommation 2010" -->
 2010 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | + | Titre 7 › Dépenses d’opérations financières | Total y.c. FDC et ADP |
-| --- | --- | --- | --- |
-| Prévision LFI 2010 |  |  |  |
-| Consommation 2010 |  |  |  |
-| 01 | Avances au titre du paiement de | 339 600 000 | 339 600 000 |
-|  | l’aide à l’acquisition de véhicules propres | 707 224 675 | 707 224 675 |
-| Total des CP prévus en LFI |  | 339 600 000 | 339 600 000 |
-| Total des CP consommés |  | 707 224 675 | 707 224 675 |
+| Numéro et intitulé de l’action / sous-action | + |  | Titre 7 › Dépenses d’opérations financières | Total y.c. FDC et ADP |
+| --- | --- | --- | --- | --- |
+| 01 | Avances au titre du paiement de l’aide à l’acquisition de véhicules propres | Prévision LFI 2010 | 339 600 000 | 339 600 000 |
+| + |  | Consommation 2010 | 707 224 675 | 707 224 675 |
+| Total des CP prévus en LFI |  |  | 339 600 000 | 339 600 000 |
+| Total des CP consommés |  |  | 707 224 675 | 707 224 675 |
 <!-- /tableau -->
 
 <!-- p. 19 -->
@@ -478,18 +474,18 @@ Le marché des véhicules hybrides (carboné+électricité) voit ses immatricula
 
 ### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-<!-- tableau id=p025-t221 pages=25 -->
+<!-- tableau id=p025-t221 pages=25 lignes="Prévision LFI|Consommation" -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI Consommation |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Avances au titre du paiement de |  | 360 000 000 | 360 000 000 |  | 360 000 000 | 360 000 000 |
-|  | l’aide à l’acquisition de véhicules propres |  | 393 895 465 | 393 895 465 |  | 395 000 000 | 395 000 000 |
-| Total des crédits prévus en LFI |  |  | 360 000 000 | 360 000 000 |  | 360 000 000 | 360 000 000 |
-| Ouvertures / annulations y.c. FDC et ADP |  |  | \+35 000 000 | \+35 000 000 |  | \+35 000 000 | \+35 000 000 |
-| Total des crédits ouverts |  |  | 395 000 000 | 395 000 000 |  | 395 000 000 | 395 000 000 |
-| Total des crédits consommés |  |  | 393 895 465 | 393 895 465 |  | 395 000 000 | 395 000 000 |
-| Crédits consommés - crédits ouverts |  |  | -1 104 535 | -1 104 535 |  | 0 | 0 |
+| Numéro et intitulé de l’action / sous-action |  |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 | Avances au titre du paiement de l’aide à l’acquisition de véhicules propres | Prévision LFI |  | 360 000 000 | 360 000 000 |  | 360 000 000 | 360 000 000 |
+| + |  | Consommation |  | 393 895 465 | 393 895 465 |  | 395 000 000 | 395 000 000 |
+| Total des crédits prévus en LFI |  |  |  | 360 000 000 | 360 000 000 |  | 360 000 000 | 360 000 000 |
+| Ouvertures / annulations y.c. FDC et ADP |  |  |  | \+35 000 000 | \+35 000 000 |  | \+35 000 000 | \+35 000 000 |
+| Total des crédits ouverts |  |  |  | 395 000 000 | 395 000 000 |  | 395 000 000 | 395 000 000 |
+| Total des crédits consommés |  |  |  | 393 895 465 | 393 895 465 |  | 395 000 000 | 395 000 000 |
+| Crédits consommés - crédits ouverts |  |  |  | -1 104 535 | -1 104 535 |  | 0 | 0 |
 <!-- /tableau -->
 
 (*) hors FDC et ADP pour les montants de la LFI
@@ -741,38 +737,32 @@ La fin de la prime à la casse entraîne la réactivation du « superbonus » à
 
 ### 2011 / AUTORISATIONS D’ENGAGEMENT
 
-<!-- tableau id=p033-t254 pages=33 -->
+<!-- tableau id=p033-t254 pages=33 lignes="Prévision LFI 2011|Consommation 2011" -->
 2011 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | + | Titre 7 › Dépenses d’opérations financières | Total y.c. FDC et ADP prévus en LFI |
-| --- | --- | --- | --- |
-| Prévision LFI 2011 |  |  |  |
-| Consommation 2011 |  |  |  |
-| 01 | Avances au titre du paiement de la | 12 000 000 | 12 000 000 |
-|  | majoration de l’aide à l’acquisition de véhicules propres en cas de destruction simultanée d’un véhicule de plus de quinze ans | 1 321 234 |  |
-| Total des AE prévues en LFI |  | 12 000 000 | 12 000 000 |
-| Ouvertures par voie de FDC et ADP |  |  |  |
-| Ouvertures / annulations (hors FDC et ADP) |  |  |  |
-| Total des AE ouvertes |  | 12 000 000 |  |
-| Total des AE consommées |  | 1 321 234 |  |
+| Numéro et intitulé de l’action / sous-action | + |  | Titre 7 › Dépenses d’opérations financières | Total y.c. FDC et ADP prévus en LFI |
+| --- | --- | --- | --- | --- |
+| 01 | Avances au titre du paiement de la majoration de l’aide à l’acquisition de véhicules propres en cas de destruction simultanée d’un véhicule de plus de quinze ans | Prévision LFI 2011 | 12 000 000 | 12 000 000 |
+| + |  | Consommation 2011 | 1 321 234 |  |
+| Total des AE prévues en LFI |  |  | 12 000 000 | 12 000 000 |
+| Ouvertures par voie de FDC et ADP Ouvertures / annulations (hors FDC et ADP) |  |  |  |  |
+| Total des AE ouvertes |  |  | 12 000 000 |  |
+| Total des AE consommées |  |  | 1 321 234 |  |
 <!-- /tableau -->
 
 ### 2011 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p033-t461 pages=33 -->
+<!-- tableau id=p033-t461 pages=33 lignes="Prévision LFI 2011|Consommation 2011" -->
 2011 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | + | Titre 7 › Dépenses d’opérations financières | Total y.c. FDC et ADP prévus en LFI |
-| --- | --- | --- | --- |
-| Prévision LFI 2011 |  |  |  |
-| Consommation 2011 |  |  |  |
-| 01 | Avances au titre du paiement de la | 12 000 000 | 12 000 000 |
-|  | majoration de l’aide à l’acquisition de véhicules propres en cas de destruction simultanée d’un véhicule de plus de quinze ans | 1 321 234 |  |
-| Total des CP prévus en LFI |  | 12 000 000 | 12 000 000 |
-| Ouvertures par voie de FDC et ADP |  |  |  |
-| Ouvertures / annulations (hors FDC et ADP) |  |  |  |
-| Total des CP ouverts |  | 12 000 000 |  |
-| Total des CP consommés |  | 1 321 234 |  |
+| Numéro et intitulé de l’action / sous-action | + |  | Titre 7 › Dépenses d’opérations financières | Total y.c. FDC et ADP prévus en LFI |
+| --- | --- | --- | --- | --- |
+| 01 | Avances au titre du paiement de la majoration de l’aide à l’acquisition de véhicules propres en cas de destruction simultanée d’un véhicule de plus de quinze ans | Prévision LFI 2011 | 12 000 000 | 12 000 000 |
+| + |  | Consommation 2011 | 1 321 234 |  |
+| Total des CP prévus en LFI |  |  | 12 000 000 | 12 000 000 |
+| Ouvertures par voie de FDC et ADP Ouvertures / annulations (hors FDC et ADP) |  |  |  |  |
+| Total des CP ouverts |  |  | 12 000 000 |  |
+| Total des CP consommés |  |  | 1 321 234 |  |
 <!-- /tableau -->
 
 <!-- p. 34 -->
@@ -906,18 +896,18 @@ En 2011, le nombre de véhicules bénéficiaires du « superbonus » s’est av�
 
 ### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-<!-- tableau id=p040-t221 pages=40 -->
+<!-- tableau id=p040-t221 pages=40 lignes="Prévision LFI|Consommation" -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI Consommation |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Avances au titre du paiement de |  | 12 000 000 | 12 000 000 |  | 12 000 000 | 12 000 000 |
-|  | la majoration de l’aide à l’acquisition de véhicules propres en cas de destruction simultanée d’un véhicule de plus de quinze ans |  | 1 321 234 | 1 321 234 |  | 1 321 234 | 1 321 234 |
-| Total des crédits prévus en LFI |  |  | 12 000 000 | 12 000 000 |  | 12 000 000 | 12 000 000 |
-| Ouvertures / annulations y.c. FDC et ADP |  |  |  |  |  |  |  |
-| Total des crédits ouverts |  |  | 12 000 000 | 12 000 000 |  | 12 000 000 | 12 000 000 |
-| Total des crédits consommés |  |  | 1 321 234 | 1 321 234 |  | 1 321 234 | 1 321 234 |
-| Crédits consommés - crédits ouverts |  |  | -10 678 766 | -10 678 766 |  | -10 678 766 | -10 678 766 |
+| Numéro et intitulé de l’action / sous-action |  |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 | Avances au titre du paiement de la majoration de l’aide à l’acquisition de véhicules propres en cas de destruction simultanée d’un véhicule de plus de quinze ans | Prévision LFI |  | 12 000 000 | 12 000 000 |  | 12 000 000 | 12 000 000 |
+| + |  | Consommation |  | 1 321 234 | 1 321 234 |  | 1 321 234 | 1 321 234 |
+| Total des crédits prévus en LFI |  |  |  | 12 000 000 | 12 000 000 |  | 12 000 000 | 12 000 000 |
+| Ouvertures / annulations y.c. FDC et ADP |  |  |  |  |  |  |  |  |
+| Total des crédits ouverts |  |  |  | 12 000 000 | 12 000 000 |  | 12 000 000 | 12 000 000 |
+| Total des crédits consommés |  |  |  | 1 321 234 | 1 321 234 |  | 1 321 234 | 1 321 234 |
+| Crédits consommés - crédits ouverts |  |  |  | -10 678 766 | -10 678 766 |  | -10 678 766 | -10 678 766 |
 <!-- /tableau -->
 
 (*) hors FDC et ADP pour les montants de la LFI

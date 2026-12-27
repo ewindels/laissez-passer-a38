@@ -2143,13 +2143,13 @@ DÉPENSES D’INVESTISSEMENT 6 370 657 € en AE et 6 263 498 € en CP ont rée
 
 #### ACTION 04 – Dotations Outre-Mer
 
-<!-- tableau id=p066-t633 pages=66 -->
+<!-- tableau id=p066-t633 pages=66 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 04 – Dotations Outre-Mer
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 04 – Dotations Outre-Mer |  | 149 940 939 | 149 940 939 |  | 149 940 939 | 149 940 939 |
-|  |  | 149 928 051 | 149 928 051 |  | 149 928 051 | 149 928 051 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 04 – Dotations Outre-Mer | Prévision LFI y.c. FdC et AdP |  | 149 940 939 | 149 940 939 |  | 149 940 939 | 149 940 939 |
+| + | Réalisation |  | 149 928 051 | 149 928 051 |  | 149 928 051 | 149 928 051 |
 <!-- /tableau -->
 
 149 940 939 € en AE = CP ont été inscrits en LFI 2024 sur l’action n° 04 du programme 122 « dotations outre-mer ». Ces crédits ont été consommés à hauteur de 149 928 051 € en AE=CP, soit quasiment l’intégralité des crédits ouverts.

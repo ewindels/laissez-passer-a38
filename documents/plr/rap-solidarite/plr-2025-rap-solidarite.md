@@ -1305,13 +1305,13 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 *
 
 #### ACTION 11 – Prime d'activité et autres dispositifs
 
-<!-- tableau id=p040-t208 pages=40 -->
+<!-- tableau id=p040-t208 pages=40 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 11 – Prime d'activité et autres dispositifs
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 11 – Prime d'activité et autres dispositifs |  | 12 373 677 903 | 12 373 677 903 |  | 12 374 839 237 | 12 374 839 237 |
-|  |  | 12 846 779 084 | 12 846 779 084 |  | 12 846 779 084 | 12 846 779 084 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 11 – Prime d'activité et autres dispositifs | Prévision LFI y.c. FdC et AdP |  | 12 373 677 903 | 12 373 677 903 |  | 12 374 839 237 | 12 374 839 237 |
+| + | Réalisation |  | 12 846 779 084 | 12 846 779 084 |  | 12 846 779 084 | 12 846 779 084 |
 <!-- /tableau -->
 
 L’action 11 est principalement consacrée au financement de la prime d’activité. Elle porte également plusieurs dispositifs de soutien aux revenus modestes, dont la prime exceptionnelle de fin d’année et des dispositifs spécifiques liés au RSA.
@@ -1546,13 +1546,13 @@ Le transfert entrant de crédits du P177 intervenu en LFI 2023 permet de finance
 
 #### ACTION 14 – Aide alimentaire
 
-<!-- tableau id=p046-t350 pages=46 -->
+<!-- tableau id=p046-t350 pages=46 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 14 – Aide alimentaire
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 14 – Aide alimentaire |  | 149 350 604 | 149 350 604 |  | 149 350 604 | 149 350 604 |
-|  |  | 156 867 785 | 156 867 785 |  | 157 716 148 | 157 716 148 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 14 – Aide alimentaire | Prévision LFI y.c. FdC et AdP |  | 149 350 604 | 149 350 604 |  | 149 350 604 | 149 350 604 |
+| + | Réalisation |  | 156 867 785 | 156 867 785 |  | 157 716 148 | 157 716 148 |
 <!-- /tableau -->
 
 Le Ministère du Travail et des Solidarités pilote la politique interministérielle de lutte contre la précarité alimentaire. Cette dernière a pour objectif de sécuriser quantitativement et qualitativement l’accès aux denrées des personnes en situation de vulnérabilité économique ou sociale, par divers moyens :
@@ -1712,13 +1712,13 @@ En gestion 2025, un redéploiement de 10 M€ depuis l’action 23 a pu être op
 
 #### ACTION 15 – Qualification en travail social
 
-<!-- tableau id=p051-t167 pages=51 -->
+<!-- tableau id=p051-t167 pages=51 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 15 – Qualification en travail social
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 15 – Qualification en travail social | 3 400 000 | 3 778 513 | 7 178 513 | 3 400 000 | 3 778 513 | 7 178 513 |
-|  | 2 159 678 | 3 384 280 | 5 543 958 | 2 159 678 | 3 454 503 | 5 614 181 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 15 – Qualification en travail social | Prévision LFI y.c. FdC et AdP | 3 400 000 | 3 778 513 | 7 178 513 | 3 400 000 | 3 778 513 | 7 178 513 |
+| + | Réalisation | 2 159 678 | 3 384 280 | 5 543 958 | 2 159 678 | 3 454 503 | 5 614 181 |
 <!-- /tableau -->
 
 La qualification en travail social recouvre des actions de développement des ressources pédagogiques nationales et d’appui au développement de l’emploi social, qui se déclinent au niveau national d’une part et au niveau régional et/ou départemental d’autre part, par l’intermédiaire des services déconcentrés (D(R)(I)EETS et D(D)EETS(PP).
@@ -1815,13 +1815,13 @@ Les dépenses exécutées par les services déconcentrés s’élèvent à 0,64 
 
 #### ACTION 16 – Protection juridique des majeurs
 
-<!-- tableau id=p053-t469 pages=53 -->
+<!-- tableau id=p053-t469 pages=53 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 16 – Protection juridique des majeurs
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 16 – Protection juridique des majeurs |  | 893 155 262 | 893 155 262 |  | 893 155 262 | 893 155 262 |
-|  |  | 901 632 328 | 901 632 328 |  | 900 585 474 | 900 585 474 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 16 – Protection juridique des majeurs | Prévision LFI y.c. FdC et AdP |  | 893 155 262 | 893 155 262 |  | 893 155 262 | 893 155 262 |
+| + | Réalisation |  | 901 632 328 | 901 632 328 |  | 900 585 474 | 900 585 474 |
 <!-- /tableau -->
 
 Les crédits de l’action 16 concourent au financement des mesures de protection juridique des majeurs (PJM) et du dispositif d’information et de soutien aux tuteurs familiaux (ISTF).
@@ -2309,13 +2309,13 @@ Les allocations individuelles simples et différentielles représentent 2,5 M€
 
 #### ACTION 22 – Aide exceptionnelle de solidarité 3
 
-<!-- tableau id=p066-t167 pages=66 -->
+<!-- tableau id=p066-t167 pages=66 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 22 – Aide exceptionnelle de solidarité 3
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 22 – Aide exceptionnelle de solidarité 3 |  |  | 0 |  |  | 0 |
-|  |  |  | 0 |  |  | 0 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 22 – Aide exceptionnelle de solidarité 3 | Prévision LFI y.c. FdC et AdP |  |  | 0 |  |  | 0 |
+| + | Réalisation |  |  | 0 |  |  | 0 |
 <!-- /tableau -->
 
 SANS OBJET
@@ -2334,13 +2334,13 @@ CONTRIBUTION AU PLAN DE RELANCE
 
 #### ACTION 23 – Pacte des Solidarités
 
-<!-- tableau id=p066-t536 pages=66 -->
+<!-- tableau id=p066-t536 pages=66 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 23 – Pacte des Solidarités
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 23 – Pacte des Solidarités |  | 253 857 138 | 253 857 138 |  | 253 857 138 | 253 857 138 |
-|  |  | 218 968 781 | 218 968 781 |  | 217 195 387 | 217 195 387 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 23 – Pacte des Solidarités | Prévision LFI y.c. FdC et AdP |  | 253 857 138 | 253 857 138 |  | 253 857 138 | 253 857 138 |
+| + | Réalisation |  | 218 968 781 | 218 968 781 |  | 217 195 387 | 217 195 387 |
 <!-- /tableau -->
 
 Le Pacte des Solidarités est entré en vigueur au 1er janvier 2024, succédant à la stratégie nationale de prévention et de lutte contre la pauvreté. Il vise à approfondir la dynamique de prévention des inégalités et de lutte contre la pauvreté sur la période 2024-2027 et complète les grands chantiers de transformation portés par le Gouvernement (France travail, service public de la petite enfance, etc.). Il regroupe 25 mesures pilotées en interministériel, regroupés autour de 4 grands axes prioritaires :

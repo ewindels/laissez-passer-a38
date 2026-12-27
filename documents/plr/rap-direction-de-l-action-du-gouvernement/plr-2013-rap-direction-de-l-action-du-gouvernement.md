@@ -3392,13 +3392,13 @@ La dotation aux amortissements et provisions s’élève à 0,1 M€ et le résu
 
 Avertissement
 
-<!-- tableau id=p096-t717 pages=96 unite="(en milliers d’euros)" -->
+<!-- tableau id=p096-t717 pages=96 unite="(en milliers d’euros)" lignes=Prévision|Consommation -->
 Les dépenses 2013 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
 
-| Destination Prévision Consommation | Personnel | Fonctionnement | Intervention | Investissement | Total |
-| --- | --- | --- | --- | --- | --- |
-| Action: coordination de la sécurité et de la défense | 7 533 | 2 687 |  | 300 | 10 520 |
-|  | 7 233 | 2 371 |  | 153 | 9 757 |
+| Destination |  | Personnel | Fonctionnement | Intervention | Investissement | Total |
+| --- | --- | --- | --- | --- | --- | --- |
+| Action: coordination de la sécurité et de la défense | Prévision | 7 533 | 2 687 |  | 300 | 10 520 |
+| + | Consommation | 7 233 | 2 371 |  | 153 | 9 757 |
 <!-- /tableau -->
 
 <!-- p. 97 -->

@@ -352,7 +352,8 @@ Cet indicateur ne sera plus représentatif dans les années à venir du mode de 
 | + | PLF 2023 |  |  |  |  | -100,00 % |  |
 | 03 – Démonstrateurs et territoires d'innovation de grande ambition | LFI 2022 |  |  |  | 309 000 000 |  |  |
 | + | PLF 2023 |  |  |  | 20 000 000 | -93,53 % |  |
-| 04 – Nouveaux écosystèmes d'innovation | LFI 2022 |  |  |  | 6 800 000 | -100,00 % |  |
+| 04 – Nouveaux écosystèmes d'innovation | LFI 2022 |  |  |  | 6 800 000 |  |  |
+| + | PLF 2023 |  |  |  |  | -100,00 % |  |
 | 05 – Accélération du développement des écosystèmes d'innovation performants | LFI 2022 |  |  |  | 330 200 000 |  |  |
 | + | PLF 2023 |  |  |  | 13 000 000 | -96,06 % |  |
 | 423 – Accélération de la modernisation des entreprises | LFI 2022 |  |  |  | 418 500 000 |  |  |
@@ -363,8 +364,10 @@ Cet indicateur ne sera plus représentatif dans les années à venir du mode de 
 | + | PLF 2023 |  |  |  | 50 000 000 | -28,57 % |  |
 | 04 – Adaptation et qualification de la main d'oeuvre | LFI 2022 |  |  |  | 7 500 000 |  |  |
 | + | PLF 2023 |  |  |  |  | -100,00 % |  |
-| 06 – Fonds national d'amorçage n° 2 | LFI 2022 |  |  |  | 150 000 000 | -100,00 % |  |
-| 09 – Grands défis | LFI 2022 |  |  |  | 100 000 000 | -100,00 % |  |
+| 06 – Fonds national d'amorçage n° 2 | LFI 2022 |  |  |  | 150 000 000 |  |  |
+| + | PLF 2023 |  |  |  |  | -100,00 % |  |
+| 09 – Grands défis | LFI 2022 |  |  |  | 100 000 000 |  |  |
+| + | PLF 2023 |  |  |  |  | -100,00 % |  |
 | 424 – Financement des investissements stratégiques | LFI 2022 | 27 998 300 000 |  |  | 4 078 300 000 |  |  |
 | + | PLF 2023 |  | -100,00 % |  | 3 485 000 000 | -14,55 % |  |
 | 01 – Programmes et équipements prioritaires de recherche | LFI 2022 |  |  |  | 300 000 000 |  |  |

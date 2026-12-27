@@ -3393,13 +3393,13 @@ S'agissant de l'investissement, l'année 2014 a vu la finalisation de plusieurs 
 
 Avertissement
 
-<!-- tableau id=p093-t409 pages=93 unite="(en milliers d’euros)" -->
+<!-- tableau id=p093-t409 pages=93 unite="(en milliers d’euros)" lignes=Prévision|Consommation -->
 Les dépenses 2014 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
 
-| Destination Prévision Consommation | Personnel | Fonctionnement | Intervention | Investissement | Total |
-| --- | --- | --- | --- | --- | --- |
-| Total | 16 200 | 33 408 |  | 6 524 | 56 132 |
-|  | 15 787 | 34 545 |  | 7 026 | 57 358 |
+| Destination |  | Personnel | Fonctionnement | Intervention | Investissement | Total |
+| --- | --- | --- | --- | --- | --- | --- |
+| Total | Prévision | 16 200 | 33 408 |  | 6 524 | 56 132 |
+| + | Consommation | 15 787 | 34 545 |  | 7 026 | 57 358 |
 <!-- /tableau -->
 
 #### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -3546,13 +3546,13 @@ L’enrichissement des collections par le biais de dons est valorisé en 2014 à
 
 Avertissement
 
-<!-- tableau id=p097-t182 pages=97 unite="(en milliers d’euros)" -->
+<!-- tableau id=p097-t182 pages=97 unite="(en milliers d’euros)" lignes=Prévision|Consommation -->
 Les dépenses 2014 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
 
-| Destination Prévision Consommation | Personnel | Fonctionnement | Intervention | Investissement | Total |
-| --- | --- | --- | --- | --- | --- |
-| Total | 17 754 | 33 800 |  | 50 242 | 101 796 |
-|  | 17 576 | 65 741 |  | 83 780 | 167 097 |
+| Destination |  | Personnel | Fonctionnement | Intervention | Investissement | Total |
+| --- | --- | --- | --- | --- | --- | --- |
+| Total | Prévision | 17 754 | 33 800 |  | 50 242 | 101 796 |
+| + | Consommation | 17 576 | 65 741 |  | 83 780 | 167 097 |
 <!-- /tableau -->
 
 #### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -3853,13 +3853,13 @@ En dépenses de fonctionnement, l'écart de -5,6 M€ s'explique majoritairement
 
 Avertissement
 
-<!-- tableau id=p103-t382 pages=103 unite="(en milliers d’euros)" -->
+<!-- tableau id=p103-t382 pages=103 unite="(en milliers d’euros)" lignes=Prévision|Consommation -->
 Les dépenses 2014 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
 
-| Destination Prévision Consommation | Personnel | Fonctionnement | Intervention | Investissement | Total |
-| --- | --- | --- | --- | --- | --- |
-|  | 93 620 | 69 242 |  | 1 965 | 164 827 |
-|  | 91 393 | 63 612 |  | 1 473 | 156 478 |
+| Destination |  | Personnel | Fonctionnement | Intervention | Investissement | Total |
+| --- | --- | --- | --- | --- | --- | --- |
+|  | Prévision | 93 620 | 69 242 |  | 1 965 | 164 827 |
+| + | Consommation | 91 393 | 63 612 |  | 1 473 | 156 478 |
 <!-- /tableau -->
 
 #### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -4679,13 +4679,13 @@ L’écart des ressources de l’État entre le tableau de financement et le com
 
 Avertissement
 
-<!-- tableau id=p120-t704 pages=120 unite="(en milliers d’euros)" -->
+<!-- tableau id=p120-t704 pages=120 unite="(en milliers d’euros)" lignes=Prévision|Consommation -->
 Les dépenses 2014 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
 
-| Destination Prévision Consommation | Personnel | Fonctionnement | Intervention | Investissement | Total |
-| --- | --- | --- | --- | --- | --- |
-| Patrimoine des musées | 57 343 | 85 690 |  | 14 209 | 157 242 |
-|  | 58 179 | 93 748 |  | 11 949 | 163 876 |
+| Destination |  | Personnel | Fonctionnement | Intervention | Investissement | Total |
+| --- | --- | --- | --- | --- | --- | --- |
+| Patrimoine des musées | Prévision | 57 343 | 85 690 |  | 14 209 | 157 242 |
+| + | Consommation | 58 179 | 93 748 |  | 11 949 | 163 876 |
 <!-- /tableau -->
 
 <!-- p. 121 -->
@@ -7037,13 +7037,13 @@ Le détail des autres subventions pour l’année 2014 se décompose ainsi :
 
 Avertissement
 
-<!-- tableau id=p180-t521 pages=180 unite="(en milliers d’euros)" -->
+<!-- tableau id=p180-t521 pages=180 unite="(en milliers d’euros)" lignes=Prévision|Consommation -->
 Les dépenses 2014 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
 
-| Destination Prévision Consommation | Personnel | Fonctionnement | Intervention | Investissement | Total |
-| --- | --- | --- | --- | --- | --- |
-| Total | 17 068 | 19 548 |  | 2 790 | 39 406 |
-|  | 16 752 | 19 181 |  | 3 923 | 39 856 |
+| Destination |  | Personnel | Fonctionnement | Intervention | Investissement | Total |
+| --- | --- | --- | --- | --- | --- | --- |
+| Total | Prévision | 17 068 | 19 548 |  | 2 790 | 39 406 |
+| + | Consommation | 16 752 | 19 181 |  | 3 923 | 39 856 |
 <!-- /tableau -->
 
 #### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -7313,13 +7313,13 @@ Les autres subventions reçues en 2014 sont composées de mécénat (100 k€ po
 
 Avertissement
 
-<!-- tableau id=p186-t716 pages=186 unite="(en milliers d’euros)" -->
+<!-- tableau id=p186-t716 pages=186 unite="(en milliers d’euros)" lignes=Prévision|Consommation -->
 Les dépenses 2014 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
 
-| Destination Prévision Consommation | Personnel | Fonctionnement | Intervention | Investissement | Total |
-| --- | --- | --- | --- | --- | --- |
-| Total | 27 264 | 5 819 |  | 2 328 | 35 411 |
-|  | 27 044 | 7 018 |  | 1 452 | 35 514 |
+| Destination |  | Personnel | Fonctionnement | Intervention | Investissement | Total |
+| --- | --- | --- | --- | --- | --- | --- |
+| Total | Prévision | 27 264 | 5 819 |  | 2 328 | 35 411 |
+| + | Consommation | 27 044 | 7 018 |  | 1 452 | 35 514 |
 <!-- /tableau -->
 
 <!-- p. 187 -->
@@ -7667,13 +7667,13 @@ Les principales ressources propres de l'établissement se décomposent principal
 
 Avertissement
 
-<!-- tableau id=p194-t182 pages=194 unite="(en milliers d’euros)" -->
+<!-- tableau id=p194-t182 pages=194 unite="(en milliers d’euros)" lignes=Prévision|Consommation -->
 Les dépenses 2014 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
 
-| Destination Prévision Consommation | Personnel | Fonctionnement | Intervention | Investissement | Total |
-| --- | --- | --- | --- | --- | --- |
-| Total | 2 475 | 3 139 |  | 358 | 5 972 |
-|  | 2 344 | 3 640 |  | 524 | 6 508 |
+| Destination |  | Personnel | Fonctionnement | Intervention | Investissement | Total |
+| --- | --- | --- | --- | --- | --- | --- |
+| Total | Prévision | 2 475 | 3 139 |  | 358 | 5 972 |
+| + | Consommation | 2 344 | 3 640 |  | 524 | 6 508 |
 <!-- /tableau -->
 
 #### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -7824,13 +7824,13 @@ La variation du niveau d’investissement résulte :
 
 Avertissement
 
-<!-- tableau id=p197-t605 pages=197 unite="(en milliers d’euros)" -->
+<!-- tableau id=p197-t605 pages=197 unite="(en milliers d’euros)" lignes=Prévision|Consommation -->
 Les dépenses 2014 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
 
-| Destination Prévision Consommation | Personnel | Fonctionnement | Intervention | Investissement | Total |
-| --- | --- | --- | --- | --- | --- |
-| Total | 6 468 | 9 445 |  | 257 | 16 170 |
-|  | 6 370 | 10 004 |  | 2 628 | 19 002 |
+| Destination |  | Personnel | Fonctionnement | Intervention | Investissement | Total |
+| --- | --- | --- | --- | --- | --- | --- |
+| Total | Prévision | 6 468 | 9 445 |  | 257 | 16 170 |
+| + | Consommation | 6 370 | 10 004 |  | 2 628 | 19 002 |
 <!-- /tableau -->
 
 Il est à noter que les charges de personnel par destination en prévision et en consommation 2014 intègrent les charges artistiques et les charges de saison. À ce titre, leur ventilation diffère de celle indiquée dans le compte de résultat.
@@ -7982,13 +7982,13 @@ Le prélèvement sur fonds de roulement de 973 k€ s’explique principalement 
 
 Avertissement
 
-<!-- tableau id=p201-t182 pages=201 unite="(en milliers d’euros)" -->
+<!-- tableau id=p201-t182 pages=201 unite="(en milliers d’euros)" lignes=Prévision|Consommation -->
 Les dépenses 2014 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
 
-| Destination Prévision Consommation | Personnel | Fonctionnement | Intervention | Investissement | Total |
-| --- | --- | --- | --- | --- | --- |
-| Total | 113 960 | 74 930 |  | 11 540 | 200 430 |
-|  | 115 280 | 74 780 |  | 11 718 | 201 778 |
+| Destination |  | Personnel | Fonctionnement | Intervention | Investissement | Total |
+| --- | --- | --- | --- | --- | --- | --- |
+| Total | Prévision | 113 960 | 74 930 |  | 11 540 | 200 430 |
+| + | Consommation | 115 280 | 74 780 |  | 11 718 | 201 778 |
 <!-- /tableau -->
 
 #### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -11465,13 +11465,13 @@ Les autres subventions sont constituées essentiellement des recettes fléchées
 
 Avertissement
 
-<!-- tableau id=p288-t182 pages=288 unite="(en milliers d’euros)" -->
+<!-- tableau id=p288-t182 pages=288 unite="(en milliers d’euros)" lignes=Prévision|Consommation -->
 Les dépenses 2014 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
 
-| Destination Prévision Consommation | Personnel | Fonctionnement | Intervention | Investissement | Total |
-| --- | --- | --- | --- | --- | --- |
-| Total | 11 067 | 2 195 |  | 1 028 | 14 290 |
-|  | 10 628 | 2 948 |  | 798 | 14 374 |
+| Destination |  | Personnel | Fonctionnement | Intervention | Investissement | Total |
+| --- | --- | --- | --- | --- | --- | --- |
+| Total | Prévision | 11 067 | 2 195 |  | 1 028 | 14 290 |
+| + | Consommation | 10 628 | 2 948 |  | 798 | 14 374 |
 <!-- /tableau -->
 
 #### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -11608,13 +11608,13 @@ Au final, le résultat bénéficiaire, en augmentant la capacité d’autofinanc
 
 Avertissement
 
-<!-- tableau id=p291-t182 pages=291 unite="(en milliers d’euros)" -->
+<!-- tableau id=p291-t182 pages=291 unite="(en milliers d’euros)" lignes=Prévision|Consommation -->
 Les dépenses 2014 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
 
-| Destination Prévision Consommation | Personnel | Fonctionnement | Intervention | Investissement | Total |
-| --- | --- | --- | --- | --- | --- |
-| Total | 18 393 | 7 348 |  | 5 500 | 31 241 |
-|  | 18 133 | 9 254 |  | 3 014 | 30 401 |
+| Destination |  | Personnel | Fonctionnement | Intervention | Investissement | Total |
+| --- | --- | --- | --- | --- | --- | --- |
+| Total | Prévision | 18 393 | 7 348 |  | 5 500 | 31 241 |
+| + | Consommation | 18 133 | 9 254 |  | 3 014 | 30 401 |
 <!-- /tableau -->
 
 #### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -11827,13 +11827,13 @@ Les ressources propres des ENSA sont notamment constituées par les droits d'ins
 
 Avertissement
 
-<!-- tableau id=p296-t242 pages=296 unite="(en milliers d’euros)" -->
+<!-- tableau id=p296-t242 pages=296 unite="(en milliers d’euros)" lignes=Prévision|Consommation -->
 Les dépenses 2014 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
 
-| Destination Prévision Consommation | Personnel | Fonctionnement | Intervention | Investissement | Total |
-| --- | --- | --- | --- | --- | --- |
-| Total | 30 429 | 36 357 | 767 | 5 477 | 73 030 |
-|  | 29 988 | 36 251 | 1 821 | 8 594 | 76 654 |
+| Destination |  | Personnel | Fonctionnement | Intervention | Investissement | Total |
+| --- | --- | --- | --- | --- | --- | --- |
+| Total | Prévision | 30 429 | 36 357 | 767 | 5 477 | 73 030 |
+| + | Consommation | 29 988 | 36 251 | 1 821 | 8 594 | 76 654 |
 <!-- /tableau -->
 
 #### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -12471,13 +12471,13 @@ Les ressources propres de fonctionnement 2014 se décomposent comme suit : 807 k
 
 Avertissement
 
-<!-- tableau id=p309-t627 pages=309 unite="(en milliers d’euros)" -->
+<!-- tableau id=p309-t627 pages=309 unite="(en milliers d’euros)" lignes=Prévision|Consommation -->
 Les dépenses 2014 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
 
-| Destination Prévision Consommation | Personnel | Fonctionnement | Intervention | Investissement | Total |
-| --- | --- | --- | --- | --- | --- |
-| Total | 3 821 | 3 301 |  | 500 | 7 622 |
-|  | 3 820 | 3 301 |  | 690 | 7 811 |
+| Destination |  | Personnel | Fonctionnement | Intervention | Investissement | Total |
+| --- | --- | --- | --- | --- | --- | --- |
+| Total | Prévision | 3 821 | 3 301 |  | 500 | 7 622 |
+| + | Consommation | 3 820 | 3 301 |  | 690 | 7 811 |
 <!-- /tableau -->
 
 <!-- p. 310 -->
@@ -12692,13 +12692,13 @@ A noter que sont intégrés dans l’insuffisance d’autofinancement 14 820 €
 
 Avertissement
 
-<!-- tableau id=p314-t691 pages=314 unite="(en milliers d’euros)" -->
+<!-- tableau id=p314-t691 pages=314 unite="(en milliers d’euros)" lignes=Prévision|Consommation -->
 Les dépenses 2014 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
 
-| Destination Prévision Consommation | Personnel | Fonctionnement | Intervention | Investissement | Total |
-| --- | --- | --- | --- | --- | --- |
-| Total | 8 442 | 2 881 |  | 411 | 11 734 |
-|  | 8 590 | 2 496 |  | 272 | 11 358 |
+| Destination |  | Personnel | Fonctionnement | Intervention | Investissement | Total |
+| --- | --- | --- | --- | --- | --- | --- |
+| Total | Prévision | 8 442 | 2 881 |  | 411 | 11 734 |
+| + | Consommation | 8 590 | 2 496 |  | 272 | 11 358 |
 <!-- /tableau -->
 
 <!-- p. 315 -->

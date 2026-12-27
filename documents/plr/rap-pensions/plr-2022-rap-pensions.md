@@ -1436,13 +1436,13 @@ Les autres dépenses de l’action 2 s’élèvent à 9 k€ et correspondent �
 
 #### ACTION 03 – Allocations temporaires d'invalidité
 
-<!-- tableau id=p046-t161 pages=46 -->
+<!-- tableau id=p046-t161 pages=46 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 03 – Allocations temporaires d'invalidité
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 03 – Allocations temporaires d'invalidité | 135 068 639 | 50 000 | 135 118 639 | 135 068 639 | 50 000 | 135 118 639 |
-|  | 136 361 153 | 283 | 136 361 436 | 136 361 153 | 283 | 136 361 436 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 03 – Allocations temporaires d'invalidité | Prévision LFI y.c. FdC et AdP | 135 068 639 | 50 000 | 135 118 639 | 135 068 639 | 50 000 | 135 118 639 |
+| + | Réalisation | 136 361 153 | 283 | 136 361 436 | 136 361 153 | 283 | 136 361 436 |
 <!-- /tableau -->
 
 Les dépenses d’allocation temporaire d’invalidité pour 2022 s’élèvent à 136  M€ et ont été correctement anticipées en LFI, avec une légère sur-exécution de 1,2 M€.
@@ -1949,13 +1949,13 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 *
 
 #### ACTION 01 – Prestations vieillesse et invalidité
 
-<!-- tableau id=p062-t213 pages=62 -->
+<!-- tableau id=p062-t213 pages=62 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 01 – Prestations vieillesse et invalidité
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 – Prestations vieillesse et invalidité | 1 874 491 483 |  | 1 874 491 483 | 1 874 491 483 |  | 1 874 491 483 |
-|  | 1 905 043 114 |  | 1 905 043 114 | 1 905 043 114 |  | 1 905 043 114 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Prestations vieillesse et invalidité | Prévision LFI y.c. FdC et AdP | 1 874 491 483 |  | 1 874 491 483 | 1 874 491 483 |  | 1 874 491 483 |
+| + | Réalisation | 1 905 043 114 |  | 1 905 043 114 | 1 905 043 114 |  | 1 905 043 114 |
 <!-- /tableau -->
 
 ##### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -1978,13 +1978,13 @@ La revalorisation anticipée de 4 % des pensions au 1er juillet 2022 explique e
 
 #### ACTION 03 – Autres dépenses spécifiques
 
-<!-- tableau id=p062-t720 pages=62 -->
+<!-- tableau id=p062-t720 pages=62 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 03 – Autres dépenses spécifiques
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 03 – Autres dépenses spécifiques | 1 541 590 |  | 1 541 590 | 1 541 590 |  | 1 541 590 |
-|  | 2 143 677 | 16 953 | 2 160 630 | 2 143 677 | 16 953 | 2 160 630 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 03 – Autres dépenses spécifiques | Prévision LFI y.c. FdC et AdP | 1 541 590 |  | 1 541 590 | 1 541 590 |  | 1 541 590 |
+| + | Réalisation | 2 143 677 | 16 953 | 2 160 630 | 2 143 677 | 16 953 | 2 160 630 |
 <!-- /tableau -->
 
 <!-- p. 63 -->
@@ -2011,13 +2011,13 @@ Les dépenses de fonctionnement de cette action regroupent en 2022 les frais d�
 
 #### ACTION 04 – Gestion du régime
 
-<!-- tableau id=p063-t550 pages=63 -->
+<!-- tableau id=p063-t550 pages=63 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 04 – Gestion du régime
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 04 – Gestion du régime |  | 6 108 323 | 6 108 323 |  | 6 108 323 | 6 108 323 |
-|  |  | 7 016 445 | 7 016 445 |  | 7 016 445 | 7 016 445 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 04 – Gestion du régime | Prévision LFI y.c. FdC et AdP |  | 6 108 323 | 6 108 323 |  | 6 108 323 | 6 108 323 |
+| + | Réalisation |  | 7 016 445 | 7 016 445 |  | 7 016 445 | 7 016 445 |
 <!-- /tableau -->
 
 ##### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -2403,13 +2403,13 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 *
 
 #### ACTION 01 – Reconnaissance de la Nation
 
-<!-- tableau id=p075-t213 pages=75 -->
+<!-- tableau id=p075-t213 pages=75 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 01 – Reconnaissance de la Nation
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 – Reconnaissance de la Nation |  | 604 858 370 | 604 858 370 |  | 604 858 370 | 604 858 370 |
-|  |  | 602 692 114 | 602 692 114 |  | 602 692 114 | 602 692 114 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Reconnaissance de la Nation | Prévision LFI y.c. FdC et AdP |  | 604 858 370 | 604 858 370 |  | 604 858 370 | 604 858 370 |
+| + | Réalisation |  | 602 692 114 | 602 692 114 |  | 602 692 114 | 602 692 114 |
 <!-- /tableau -->
 
 ##### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -2441,13 +2441,13 @@ La justification des crédits consommés afférents à cette action est dévelop
 
 #### ACTION 02 – Réparation
 
-<!-- tableau id=p076-t161 pages=76 -->
+<!-- tableau id=p076-t161 pages=76 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 02 – Réparation
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 02 – Réparation |  | 808 549 719 | 808 549 719 |  | 808 549 719 | 808 549 719 |
-|  |  | 803 270 859 | 803 270 859 |  | 803 270 859 | 803 270 859 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 02 – Réparation | Prévision LFI y.c. FdC et AdP |  | 808 549 719 | 808 549 719 |  | 808 549 719 | 808 549 719 |
+| + | Réalisation |  | 803 270 859 | 803 270 859 |  | 803 270 859 | 803 270 859 |
 <!-- /tableau -->
 
 ##### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -2476,13 +2476,13 @@ Des données statistiques détaillées sur les effectifs et les pensions versée
 
 #### ACTION 03 – Pensions d'Alsace-Moselle
 
-<!-- tableau id=p076-t713 pages=76 -->
+<!-- tableau id=p076-t713 pages=76 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 03 – Pensions d'Alsace-Moselle
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 03 – Pensions d'Alsace-Moselle | 16 000 000 |  | 16 000 000 | 16 000 000 |  | 16 000 000 |
-|  | 16 077 332 |  | 16 077 332 | 16 077 332 |  | 16 077 332 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 03 – Pensions d'Alsace-Moselle | Prévision LFI y.c. FdC et AdP | 16 000 000 |  | 16 000 000 | 16 000 000 |  | 16 000 000 |
+| + | Réalisation | 16 077 332 |  | 16 077 332 | 16 077 332 |  | 16 077 332 |
 <!-- /tableau -->
 
 <!-- p. 77 -->
@@ -2609,13 +2609,13 @@ La justification des crédits consommés relatifs à la présente action est dé
 
 #### ACTION 07 – Pensions de l'ORTF
 
-<!-- tableau id=p079-t656 pages=79 -->
+<!-- tableau id=p079-t656 pages=79 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 07 – Pensions de l'ORTF
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 07 – Pensions de l'ORTF |  | 90 000 | 90 000 |  | 90 000 | 90 000 |
-|  |  | 86 761 | 86 761 |  | 86 761 | 86 761 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 07 – Pensions de l'ORTF | Prévision LFI y.c. FdC et AdP |  | 90 000 | 90 000 |  | 90 000 | 90 000 |
+| + | Réalisation |  | 86 761 | 86 761 |  | 86 761 | 86 761 |
 <!-- /tableau -->
 
 <!-- p. 80 -->

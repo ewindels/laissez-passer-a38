@@ -3495,13 +3495,13 @@ Tableau de financement abrégé (en milliers d’euros)
 
 ### DÉPENSES 2012 DE L’OPÉRATEUR PAR DESTINATION
 
-<!-- tableau id=p097-t564 pages=97 unite="(en milliers d’euros)" -->
+<!-- tableau id=p097-t564 pages=97 unite="(en milliers d’euros)" lignes=Prévision|Consommation -->
 Avertissement : Les dépenses 2012 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
 
-| Destination Prévision Consommation | Personnel | Fonctionnement | Intervention | Investissement | Total |
-| --- | --- | --- | --- | --- | --- |
-| Gestion des fréquences | 25 600 | 8 325 |  | 3 095 | 37 020 |
-|  | 25 429 | 7 780 |  | 3 427 | 36 636 |
+| Destination |  | Personnel | Fonctionnement | Intervention | Investissement | Total |
+| --- | --- | --- | --- | --- | --- | --- |
+| Gestion des fréquences | Prévision | 25 600 | 8 325 |  | 3 095 | 37 020 |
+| + | Consommation | 25 429 | 7 780 |  | 3 427 | 36 636 |
 <!-- /tableau -->
 
 Note :
@@ -3712,13 +3712,13 @@ Tableau de financement abrégé (en milliers d’euros)
 
 ### DÉPENSES 2012 DE L’OPÉRATEUR PAR DESTINATION
 
-<!-- tableau id=p102-t560 pages=102 unite="(en milliers d’euros)" -->
+<!-- tableau id=p102-t560 pages=102 unite="(en milliers d’euros)" lignes=Prévision|Consommation -->
 Avertissement : Les dépenses 2012 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
 
-| Destination Prévision Consommation | Personnel | Fonctionnement | Intervention | Investissement | Total |
-| --- | --- | --- | --- | --- | --- |
-| APCE | 4 526 | 3 051 |  |  | 7 577 |
-|  | 4 366 | 2 680 |  |  | 7 046 |
+| Destination |  | Personnel | Fonctionnement | Intervention | Investissement | Total |
+| --- | --- | --- | --- | --- | --- | --- |
+| APCE | Prévision | 4 526 | 3 051 |  |  | 7 577 |
+| + | Consommation | 4 366 | 2 680 |  |  | 7 046 |
 <!-- /tableau -->
 
 ### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -3805,13 +3805,13 @@ Tableau de financement abrégé (en milliers d’euros)
 
 ### DÉPENSES 2012 DE L’OPÉRATEUR PAR DESTINATION
 
-<!-- tableau id=p104-t383 pages=104 unite="(en milliers d’euros)" -->
+<!-- tableau id=p104-t383 pages=104 unite="(en milliers d’euros)" lignes=Prévision|Consommation -->
 Avertissement : Les dépenses 2012 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
 
-| Destination Prévision Consommation | Personnel | Fonctionnement | Intervention | Investissement | Total |
-| --- | --- | --- | --- | --- | --- |
-| EPARECA | 3 388 | 1 721 | 29 055 | 22 003 | 56 167 |
-|  | 3 492 | 1 710 | 16 198 | 13 970 | 35 370 |
+| Destination |  | Personnel | Fonctionnement | Intervention | Investissement | Total |
+| --- | --- | --- | --- | --- | --- | --- |
+| EPARECA | Prévision | 3 388 | 1 721 | 29 055 | 22 003 | 56 167 |
+| + | Consommation | 3 492 | 1 710 | 16 198 | 13 970 | 35 370 |
 <!-- /tableau -->
 
 ### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -3970,13 +3970,13 @@ Tableau de financement abrégé (en milliers d’euros)
 
 ### DÉPENSES 2012 DE L’OPÉRATEUR PAR DESTINATION
 
-<!-- tableau id=p107-t710 pages=107 unite="(en milliers d’euros)" -->
+<!-- tableau id=p107-t710 pages=107 unite="(en milliers d’euros)" lignes=Prévision|Consommation -->
 Avertissement : Les dépenses 2012 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
 
-| Destination Prévision Consommation | Personnel | Fonctionnement | Intervention | Investissement | Total |
-| --- | --- | --- | --- | --- | --- |
-| INPI | 44 338 | 154 978 |  | 51 529 | 250 845 |
-|  | 42 787 | 154 376 |  | 51 063 | 248 226 |
+| Destination |  | Personnel | Fonctionnement | Intervention | Investissement | Total |
+| --- | --- | --- | --- | --- | --- | --- |
+| INPI | Prévision | 44 338 | 154 978 |  | 51 529 | 250 845 |
+| + | Consommation | 42 787 | 154 376 |  | 51 063 | 248 226 |
 <!-- /tableau -->
 
 <!-- p. 108 -->
@@ -4056,13 +4056,13 @@ Tableau de financement abrégé (en milliers d’euros)
 
 ### DÉPENSES 2012 DE L’OPÉRATEUR PAR DESTINATION
 
-<!-- tableau id=p110-t179 pages=110 unite="(en milliers d’euros)" -->
+<!-- tableau id=p110-t179 pages=110 unite="(en milliers d’euros)" lignes=Prévision|Consommation -->
 Avertissement : Les dépenses 2012 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
 
-| Destination Prévision Consommation | Personnel | Fonctionnement | Intervention | Investissement | Total |
-| --- | --- | --- | --- | --- | --- |
-| LNE | 51 224 | 22 807 | 5 106 | 6 200 | 85 337 |
-|  | 50 468 | 24 733 | 5 106 | 12 131 | 92 438 |
+| Destination |  | Personnel | Fonctionnement | Intervention | Investissement | Total |
+| --- | --- | --- | --- | --- | --- | --- |
+| LNE | Prévision | 51 224 | 22 807 | 5 106 | 6 200 | 85 337 |
+| + | Consommation | 50 468 | 24 733 | 5 106 | 12 131 | 92 438 |
 <!-- /tableau -->
 
 Les dépenses d’intervention recouvrent les montants des subventions destinées aux autres Laboratoires Nationaux de Métrologie.
@@ -4157,13 +4157,13 @@ Tableau de financement abrégé (en milliers d’euros)
 
 ### DÉPENSES 2012 DE L’OPÉRATEUR PAR DESTINATION
 
-<!-- tableau id=p112-t598 pages=112 unite="(en milliers d’euros)" -->
+<!-- tableau id=p112-t598 pages=112 unite="(en milliers d’euros)" lignes=Prévision|Consommation -->
 Avertissement : Les dépenses 2012 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
 
-| Destination Prévision Consommation | Personnel | Fonctionnement | Intervention | Investissement | Total |
-| --- | --- | --- | --- | --- | --- |
-|  | 83 528 | 24 164 | 47 783 | 4 224 | 159 699 |
-|  | 84 855 | 30 940 | 43 861 | 4 103 | 163 759 |
+| Destination |  | Personnel | Fonctionnement | Intervention | Investissement | Total |
+| --- | --- | --- | --- | --- | --- | --- |
+|  | Prévision | 83 528 | 24 164 | 47 783 | 4 224 | 159 699 |
+| + | Consommation | 84 855 | 30 940 | 43 861 | 4 103 | 163 759 |
 <!-- /tableau -->
 
 Les amortissements et provisions représentent 10 338 k€ pour la prévision de 2012 et 10 929 k€ pour le budget ajusté de 2012.

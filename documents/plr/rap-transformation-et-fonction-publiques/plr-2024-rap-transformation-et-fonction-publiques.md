@@ -894,13 +894,13 @@ Le programme de rénovation des cités administratives et les mesures « Résili
 
 #### ACTION 11 – Etudes
 
-<!-- tableau id=p031-t208 pages=31 -->
+<!-- tableau id=p031-t208 pages=31 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 11 – Etudes
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 11 – Etudes |  | 36 000 000 | 36 000 000 |  | 21 488 087 | 21 488 087 |
-|  |  | 24 030 669 | 24 030 669 |  | 16 623 159 | 16 623 159 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 11 – Etudes | Prévision LFI y.c. FdC et AdP |  | 36 000 000 | 36 000 000 |  | 21 488 087 | 21 488 087 |
+| + | Réalisation |  | 24 030 669 | 24 030 669 |  | 16 623 159 | 16 623 159 |
 <!-- /tableau -->
 
 Cette action a été créée concomitamment à la mise en place de la mesure de rénovation des cités administratives pour recueillir des dépenses immobilières pouvant intervenir tout au long de la mise en œuvre d’un projet immobilier, ceci de la phase de démarrage du projet - qui peut impliquer la réalisation d’un ensemble de diagnostics/études (études de structure, diagnostics amiante, études géotechniques…) ou bien nécessiter l’engagement de prestations de maîtrise d’œuvre (architectes, bureaux d’études) - à la phase de finalisation du projet au cours de laquelle le porteur de projet peut faire appel, même à ce degré d’avancement de l’opération immobilière, à une assistance à maîtrise d’ouvrage (ex : assistance à réception de travaux). La nature de ces dépenses, qui peuvent s’avérer utiles tout au long de la durée de vie d’un projet immobilier, explique que des engagements soient toujours, en 2024, imputés sur cette action « Études » bien que le plan de rénovation des cités administratives touche désormais à sa fin.
@@ -987,13 +987,13 @@ CONTRIBUTION AU PLAN DE RELANCE
 
 #### ACTION 13 – Acquisitions, construction
 
-<!-- tableau id=p033-t356 pages=33 -->
+<!-- tableau id=p033-t356 pages=33 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 13 – Acquisitions, construction
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 13 – Acquisitions, construction |  | 9 054 905 | 9 054 905 |  | 29 003 572 | 29 003 572 |
-|  |  | 21 836 940 | 21 836 940 |  | 47 440 159 | 47 440 159 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 13 – Acquisitions, construction | Prévision LFI y.c. FdC et AdP |  | 9 054 905 | 9 054 905 |  | 29 003 572 | 29 003 572 |
+| + | Réalisation |  | 21 836 940 | 21 836 940 |  | 47 440 159 | 47 440 159 |
 <!-- /tableau -->
 
 Cette action 13, également étroitement liée au programme pluriannuel de rénovation des cités administratives, devait permettre l’exécution de dépenses immobilières liées à l’acquisitions de parcelles ainsi qu’à la construction en tant que telle de nouvelles cités administratives qui signifiait par ailleurs l’abandon et la cession des anciennes cités que les constructions neuves étaient destinées à remplacer. L’état d’avancement de ce programme de rénovation explique les faibles montants désormais consommés en 2024 (soit 21 836 940 € en AE et 47 440 159 € en CP) à partir de cette action « Acquisitions, construction ». La finalisation des derniers engagements relatifs à la nouvelle cité administrative de Lille représente environ 50 % (soit 10 109 762 €) des montants engagés en 2024 à partir de cette action.
@@ -1029,13 +1029,13 @@ CONTRIBUTION AU PLAN DE RELANCE
 
 #### ACTION 14 – Résilience
 
-<!-- tableau id=p034-t386 pages=34 -->
+<!-- tableau id=p034-t386 pages=34 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 14 – Résilience
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 14 – Résilience |  | 296 500 000 | 296 500 000 |  | 249 601 498 | 249 601 498 |
-|  |  | 164 236 473 | 164 236 473 |  | 128 988 742 | 128 988 742 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 14 – Résilience | Prévision LFI y.c. FdC et AdP |  | 296 500 000 | 296 500 000 |  | 249 601 498 | 249 601 498 |
+| + | Réalisation |  | 164 236 473 | 164 236 473 |  | 128 988 742 | 128 988 742 |
 <!-- /tableau -->
 
 Cette action 14 « Résilience » avait initialement été créée dans le cadre de la mise en œuvre de l’appel à projets « Résilience II » et de l’appel à projets « Nouveaux Espaces de Travail ». Elle porte aujourd’hui également des opérations à gains énergétiques rapides sélectionnées à l’issue de l’appel à projets « Transition Écologique ». Ainsi cette action rassemble, en détail, les opérations suivantes :
@@ -2411,13 +2411,13 @@ Les dépenses d’intervention sont réalisées par la DITP ou des services déc
 
 #### ACTION 04 – Renouveau démocratique
 
-<!-- tableau id=p074-t259 pages=74 -->
+<!-- tableau id=p074-t259 pages=74 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 04 – Renouveau démocratique
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 04 – Renouveau démocratique |  | 1 800 000 | 1 800 000 |  | 1 800 000 | 1 800 000 |
-|  |  | 719 735 | 719 735 |  | 1 083 118 | 1 083 118 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 04 – Renouveau démocratique | Prévision LFI y.c. FdC et AdP |  | 1 800 000 | 1 800 000 |  | 1 800 000 | 1 800 000 |
+| + | Réalisation |  | 719 735 | 719 735 |  | 1 083 118 | 1 083 118 |
 <!-- /tableau -->
 
 ##### CONTRIBUTION AU PLAN DE RELANCE
@@ -4244,13 +4244,13 @@ Les engagements non couverts par des paiements au 31 décembre 2024 sont évalu�
 
 #### ACTION 01 – Formation des fonctionnaires
 
-<!-- tableau id=p125-t208 pages=125 -->
+<!-- tableau id=p125-t208 pages=125 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 01 – Formation des fonctionnaires
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 – Formation des fonctionnaires | 290 000 | 88 493 650 | 88 783 650 | 290 000 | 88 492 248 | 88 782 248 |
-|  | 126 098 | 79 693 567 | 79 819 664 | 126 098 | 94 096 279 | 94 222 377 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Formation des fonctionnaires | Prévision LFI y.c. FdC et AdP | 290 000 | 88 493 650 | 88 783 650 | 290 000 | 88 492 248 | 88 782 248 |
+| + | Réalisation | 126 098 | 79 693 567 | 79 819 664 | 126 098 | 94 096 279 | 94 222 377 |
 <!-- /tableau -->
 
 La direction générale de l’administration et de la fonction publique (DGAFP) pilote les politiques de formation au sein de la fonction publique à travers la mise en place d’un schéma directeur de la politique de formation professionnelle tout au long de la vie des agents de l’État. Élaboré en lien avec les ministères, ce schéma directeur est un document cadre qui fixe, pour trois ans depuis 2018, les axes stratégiques et actions prioritaires pour les domaines communs à l’ensemble des ministères. Le schéma directeur défini pour la période 2024-2027 reprend les objectifs de coordination portés par le précédent notamment les mutualisations, au niveau national (administrations centrales, services déconcentrés, établissements publics et écoles de service public) afin de structurer l’offre de formation dans les domaines transverses, garantir sa qualité, son accessibilité et sa pertinence. Les actions engagées dans le cadre ce schéma 2024-2027 portent sur quatre principes :
@@ -4400,13 +4400,13 @@ Dans le cadre de la convention d’objectifs et de moyens 2023-2025 en matière 
 
 #### ACTION 02 – Action sociale interministérielle
 
-<!-- tableau id=p130-t167 pages=130 -->
+<!-- tableau id=p130-t167 pages=130 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 02 – Action sociale interministérielle
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 02 – Action sociale interministérielle |  | 164 134 548 | 164 134 548 |  | 170 802 245 | 170 802 245 |
-|  |  | 136 507 104 | 136 507 104 |  | 141 542 107 | 141 542 107 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 02 – Action sociale interministérielle | Prévision LFI y.c. FdC et AdP |  | 164 134 548 | 164 134 548 |  | 170 802 245 | 170 802 245 |
+| + | Réalisation |  | 136 507 104 | 136 507 104 |  | 141 542 107 | 141 542 107 |
 <!-- /tableau -->
 
 L’action sociale interministérielle finance des prestations visant à améliorer, directement ou indirectement, les conditions de vie des agents de l’État et de leurs familles, notamment dans le domaine de la restauration, du logement, de l’enfance et des loisirs ainsi qu’à les aider à faire face à des situations difficiles. Elle s’intègre dans la politique de gestion des ressources humaines de l’État employeur.
@@ -5745,13 +5745,13 @@ CONTRIBUTION AU PLAN DE RELANCE
 
 #### ACTION 03 – Renouveau démocratique
 
-<!-- tableau id=p168-t167 pages=168 -->
+<!-- tableau id=p168-t167 pages=168 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 03 – Renouveau démocratique
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 03 – Renouveau démocratique |  |  | 0 |  |  | 0 |
-|  |  |  | 0 |  |  | 0 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 03 – Renouveau démocratique | Prévision LFI y.c. FdC et AdP |  |  | 0 |  |  | 0 |
+| + | Réalisation |  |  | 0 |  |  | 0 |
 <!-- /tableau -->
 
 L’absence d’exécution sur l’action 3 s’explique par la faible volumétrie en emplois et en masse salariale de cette action. En exécution, les dépenses de l’action 3 ont été rattachées à l’action 2.

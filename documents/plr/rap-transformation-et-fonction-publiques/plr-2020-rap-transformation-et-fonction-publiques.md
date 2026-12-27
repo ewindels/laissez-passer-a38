@@ -873,13 +873,13 @@ Les restes à payer concernent essentiellement :
 
 ### 11 – Etudes
 
-<!-- tableau id=p031-t242 pages=31 -->
+<!-- tableau id=p031-t242 pages=31 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 11 – Etudes
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 11 – Etudes |  | 19 000 000 | 19 000 000 |  | 57 000 000 | 57 000 000 |
-|  |  | 10 209 800 | 10 209 800 |  | 7 139 463 | 7 139 463 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 11 – Etudes | Prévision LFI y.c. FdC et AdP |  | 19 000 000 | 19 000 000 |  | 57 000 000 | 57 000 000 |
+| + | Réalisation |  | 10 209 800 | 10 209 800 |  | 7 139 463 | 7 139 463 |
 <!-- /tableau -->
 
 Les montants inscrits en AE en loi de finances initiale 2020 devaient servir à couvrir les aléas. Le retard pris dans l'avancement des projets a eu pour conséquence que l'enveloppe d'aléas n'a été que marginalement mobilisée en 2020.
@@ -981,13 +981,13 @@ L'ensemble des dépenses de cette action contribue au Grand plan d'investissemen
 
 ### 13 – Acquisitions, construction
 
-<!-- tableau id=p033-t324 pages=33 -->
+<!-- tableau id=p033-t324 pages=33 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 13 – Acquisitions, construction
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 13 – Acquisitions, construction |  | 24 000 000 | 24 000 000 |  | 39 000 000 | 39 000 000 |
-|  |  | 97 635 817 | 97 635 817 |  | 13 385 399 | 13 385 399 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 13 – Acquisitions, construction | Prévision LFI y.c. FdC et AdP |  | 24 000 000 | 24 000 000 |  | 39 000 000 | 39 000 000 |
+| + | Réalisation |  | 97 635 817 | 97 635 817 |  | 13 385 399 | 13 385 399 |
 <!-- /tableau -->
 
 Le montant des AE consommées sur l'action 13 est supérieur au montant ouvert en LFI. Comme pour l'action 12, la comparaison de ces chiffres n'est pas significative car les montants consommés concernent surtout des AEANE et les montants inscrits en AE en loi de finances initiale 2020 devaient servir à couvrir les aléas mais ces derniers n'ont été que marginalement mobilisés compte tenu du retard pris dans l'avancement des projets.
@@ -1749,34 +1749,34 @@ Le délai moyen entre la réception du dossier initial et sa présentation en co
 
 ### 2020 / AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p058-t262 pages=58 -->
+<!-- tableau id=p058-t262 pages=58 lignes="Prévision LFI 2020|Consommation 2020" -->
 2020 / AUTORISATIONS D'ENGAGEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2020 Consommation 2020 | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Total | Total y.c. FdC et AdP prévus en LFI |
-| --- | --- | --- | --- | --- |
-| 01 – Accompagnement interministériel Ressources humaines | 40 000 000 | 10 000 000 | 50 000 000 | 50 000 000 |
-|  |  |  | 0 |  |
-| Total des AE prévues en LFI | 40 000 000 | 10 000 000 | 50 000 000 | 50 000 000 |
-| Ouvertures / annulations par FdC et AdP |  |  |  |  |
-| Ouvertures / annulations hors FdC et AdP | -29 287 549 | -7 203 063 | -36 490 612 |  |
-| Total des AE ouvertes | 10 712 451 | 2 796 937 | 13 509 388 |  |
-| Total des AE consommées | 0 | 0 | 0 |  |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Total | Total y.c. FdC et AdP prévus en LFI |
+| --- | --- | --- | --- | --- | --- |
+| 01 – Accompagnement interministériel Ressources humaines | Prévision LFI 2020 | 40 000 000 | 10 000 000 | 50 000 000 | 50 000 000 |
+| + | Consommation 2020 |  |  | 0 |  |
+| Total des AE prévues en LFI |  | 40 000 000 | 10 000 000 | 50 000 000 | 50 000 000 |
+| Ouvertures / annulations par FdC et AdP |  |  |  |  |  |
+| Ouvertures / annulations hors FdC et AdP |  | -29 287 549 | -7 203 063 | -36 490 612 |  |
+| Total des AE ouvertes |  | 10 712 451 | 2 796 937 | 13 509 388 |  |
+| Total des AE consommées |  | 0 | 0 | 0 |  |
 <!-- /tableau -->
 
 ### 2020 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p058-t451 pages=58 -->
+<!-- tableau id=p058-t451 pages=58 lignes="Prévision LFI 2020|Consommation 2020" -->
 2020 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2020 Consommation 2020 | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Total | Total y.c. FdC et AdP prévus en LFI |
-| --- | --- | --- | --- | --- |
-| 01 – Accompagnement interministériel Ressources humaines | 40 000 000 | 10 000 000 | 50 000 000 | 50 000 000 |
-|  |  |  | 0 |  |
-| Total des CP prévus en LFI | 40 000 000 | 10 000 000 | 50 000 000 | 50 000 000 |
-| Ouvertures / annulations par FdC et AdP |  |  |  |  |
-| Ouvertures / annulations hors FdC et AdP | -29 287 549 | -7 203 063 | -36 490 612 |  |
-| Total des CP ouverts | 10 712 451 | 2 796 937 | 13 509 388 |  |
-| Total des CP consommés | 0 | 0 | 0 |  |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Total | Total y.c. FdC et AdP prévus en LFI |
+| --- | --- | --- | --- | --- | --- |
+| 01 – Accompagnement interministériel Ressources humaines | Prévision LFI 2020 | 40 000 000 | 10 000 000 | 50 000 000 | 50 000 000 |
+| + | Consommation 2020 |  |  | 0 |  |
+| Total des CP prévus en LFI |  | 40 000 000 | 10 000 000 | 50 000 000 | 50 000 000 |
+| Ouvertures / annulations par FdC et AdP |  |  |  |  |  |
+| Ouvertures / annulations hors FdC et AdP |  | -29 287 549 | -7 203 063 | -36 490 612 |  |
+| Total des CP ouverts |  | 10 712 451 | 2 796 937 | 13 509 388 |  |
+| Total des CP consommés |  | 0 | 0 | 0 |  |
 <!-- /tableau -->
 
 <!-- p. 59 -->
@@ -1786,28 +1786,28 @@ Le délai moyen entre la réception du dossier initial et sa présentation en co
 
 ### 2019 / AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p059-t263 pages=59 -->
+<!-- tableau id=p059-t263 pages=59 lignes="Prévision LFI 2019|Consommation 2019" -->
 2019 / AUTORISATIONS D'ENGAGEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2019 Consommation 2019 | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
-| --- | --- | --- | --- | --- |
-| 01 – Accompagnement interministériel Ressources humaines | 40 000 000 | 10 000 000 | 50 000 000 | 50 000 000 |
-|  |  |  |  | 0 |
-| Total des AE prévues en LFI 40 000 000 10 000 000 |  |  | 50 000 000 | 50 000 000 |
-| Total des AE consommées 0 0 |  |  |  | 0 |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
+| --- | --- | --- | --- | --- | --- |
+| 01 – Accompagnement interministériel Ressources humaines | Prévision LFI 2019 | 40 000 000 | 10 000 000 | 50 000 000 | 50 000 000 |
+| + | Consommation 2019 |  |  |  | 0 |
+| Total des AE prévues en LFI 40 000 000 10 000 000 |  |  |  | 50 000 000 | 50 000 000 |
+| Total des AE consommées 0 0 |  |  |  |  | 0 |
 <!-- /tableau -->
 
 ### 2019 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p059-t411 pages=59 -->
+<!-- tableau id=p059-t411 pages=59 lignes="Prévision LFI 2019|Consommation 2019" -->
 2019 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2019 Consommation 2019 | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
-| --- | --- | --- | --- | --- |
-| 01 – Accompagnement interministériel Ressources humaines | 40 000 000 | 10 000 000 | 50 000 000 | 50 000 000 |
-|  |  |  |  | 0 |
-| Total des CP prévus en LFI 40 000 000 10 000 000 |  |  | 50 000 000 | 50 000 000 |
-| Total des CP consommés 0 0 |  |  |  | 0 |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
+| --- | --- | --- | --- | --- | --- |
+| 01 – Accompagnement interministériel Ressources humaines | Prévision LFI 2019 | 40 000 000 | 10 000 000 | 50 000 000 | 50 000 000 |
+| + | Consommation 2019 |  |  |  | 0 |
+| Total des CP prévus en LFI 40 000 000 10 000 000 |  |  |  | 50 000 000 | 50 000 000 |
+| Total des CP consommés 0 0 |  |  |  |  | 0 |
 <!-- /tableau -->
 
 ### PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -2460,34 +2460,34 @@ La création de 4 nouveaux incubateurs partenaires dans le réseau beta.gouv.fr,
 
 ### 2020 / AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p077-t262 pages=77 -->
+<!-- tableau id=p077-t262 pages=77 lignes="Prévision LFI 2020|Consommation 2020" -->
 2020 / AUTORISATIONS D'ENGAGEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2020 Consommation 2020 | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Total | Total y.c. FdC et AdP prévus en LFI |
-| --- | --- | --- | --- | --- |
-| 01 – Fonds pour l'accélération du financement des start-up d'État | 1 500 000 | 7 700 000 | 9 200 000 | 13 200 000 |
-|  | 55 248 | 9 594 947 | 9 650 196 |  |
-| Total des AE prévues en LFI | 1 500 000 | 7 700 000 | 9 200 000 | 13 200 000 |
-| Ouvertures / annulations par FdC et AdP |  | \+3 828 138 | \+3 828 138 |  |
-| Ouvertures / annulations hors FdC et AdP | -1 440 466 | -887 032 | -2 327 498 |  |
-| Total des AE ouvertes | 59 534 | 10 641 106 | 10 700 640 |  |
-| Total des AE consommées | 55 248 | 9 594 947 | 9 650 196 |  |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Total | Total y.c. FdC et AdP prévus en LFI |
+| --- | --- | --- | --- | --- | --- |
+| 01 – Fonds pour l'accélération du financement des start-up d'État | Prévision LFI 2020 | 1 500 000 | 7 700 000 | 9 200 000 | 13 200 000 |
+| + | Consommation 2020 | 55 248 | 9 594 947 | 9 650 196 |  |
+| Total des AE prévues en LFI |  | 1 500 000 | 7 700 000 | 9 200 000 | 13 200 000 |
+| Ouvertures / annulations par FdC et AdP |  |  | \+3 828 138 | \+3 828 138 |  |
+| Ouvertures / annulations hors FdC et AdP |  | -1 440 466 | -887 032 | -2 327 498 |  |
+| Total des AE ouvertes |  | 59 534 | 10 641 106 | 10 700 640 |  |
+| Total des AE consommées |  | 55 248 | 9 594 947 | 9 650 196 |  |
 <!-- /tableau -->
 
 ### 2020 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p077-t451 pages=77 -->
+<!-- tableau id=p077-t451 pages=77 lignes="Prévision LFI 2020|Consommation 2020" -->
 2020 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2020 Consommation 2020 | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Total | Total y.c. FdC et AdP prévus en LFI |
-| --- | --- | --- | --- | --- |
-| 01 – Fonds pour l'accélération du financement des start-up d'État | 1 500 000 | 9 700 000 | 11 200 000 | 15 200 000 |
-|  | 55 248 | 6 163 506 | 6 218 754 |  |
-| Total des CP prévus en LFI | 1 500 000 | 9 700 000 | 11 200 000 | 15 200 000 |
-| Ouvertures / annulations par FdC et AdP |  | \+3 828 138 | \+3 828 138 |  |
-| Ouvertures / annulations hors FdC et AdP | -1 440 466 | -628 517 | -2 068 983 |  |
-| Total des CP ouverts | 59 534 | 12 899 621 | 12 959 155 |  |
-| Total des CP consommés | 55 248 | 6 163 506 | 6 218 754 |  |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Total | Total y.c. FdC et AdP prévus en LFI |
+| --- | --- | --- | --- | --- | --- |
+| 01 – Fonds pour l'accélération du financement des start-up d'État | Prévision LFI 2020 | 1 500 000 | 9 700 000 | 11 200 000 | 15 200 000 |
+| + | Consommation 2020 | 55 248 | 6 163 506 | 6 218 754 |  |
+| Total des CP prévus en LFI |  | 1 500 000 | 9 700 000 | 11 200 000 | 15 200 000 |
+| Ouvertures / annulations par FdC et AdP |  |  | \+3 828 138 | \+3 828 138 |  |
+| Ouvertures / annulations hors FdC et AdP |  | -1 440 466 | -628 517 | -2 068 983 |  |
+| Total des CP ouverts |  | 59 534 | 12 899 621 | 12 959 155 |  |
+| Total des CP consommés |  | 55 248 | 6 163 506 | 6 218 754 |  |
 <!-- /tableau -->
 
 <!-- p. 78 -->
@@ -2497,28 +2497,28 @@ La création de 4 nouveaux incubateurs partenaires dans le réseau beta.gouv.fr,
 
 ### 2019 / AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p078-t263 pages=78 -->
+<!-- tableau id=p078-t263 pages=78 lignes="Prévision LFI 2019|Consommation 2019" -->
 2019 / AUTORISATIONS D'ENGAGEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2019 Consommation 2019 | Titre 3 Dépenses de fonctionnement | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
-| --- | --- | --- | --- |
-| 01 – Fonds pour l'accélération du financement des start-up d'État | 7 200 000 | 7 200 000 | 7 200 000 |
-|  | 7 356 524 |  | 7 356 524 |
-| Total des AE prévues en LFI 7 200 000 |  | 7 200 000 | 7 200 000 |
-| Total des AE consommées 7 356 524 |  |  | 7 356 524 |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 3 Dépenses de fonctionnement | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
+| --- | --- | --- | --- | --- |
+| 01 – Fonds pour l'accélération du financement des start-up d'État | Prévision LFI 2019 | 7 200 000 | 7 200 000 | 7 200 000 |
+| + | Consommation 2019 | 7 356 524 |  | 7 356 524 |
+| Total des AE prévues en LFI 7 200 000 |  |  | 7 200 000 | 7 200 000 |
+| Total des AE consommées 7 356 524 |  |  |  | 7 356 524 |
 <!-- /tableau -->
 
 ### 2019 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p078-t411 pages=78 -->
+<!-- tableau id=p078-t411 pages=78 lignes="Prévision LFI 2019|Consommation 2019" -->
 2019 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2019 Consommation 2019 | Titre 3 Dépenses de fonctionnement | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
-| --- | --- | --- | --- |
-| 01 – Fonds pour l'accélération du financement des start-up d'État | 2 100 000 | 2 100 000 | 2 100 000 |
-|  | 5 971 406 |  | 5 971 406 |
-| Total des CP prévus en LFI 2 100 000 |  | 2 100 000 | 2 100 000 |
-| Total des CP consommés 5 971 406 |  |  | 5 971 406 |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 3 Dépenses de fonctionnement | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
+| --- | --- | --- | --- | --- |
+| 01 – Fonds pour l'accélération du financement des start-up d'État | Prévision LFI 2019 | 2 100 000 | 2 100 000 | 2 100 000 |
+| + | Consommation 2019 | 5 971 406 |  | 5 971 406 |
+| Total des CP prévus en LFI 2 100 000 |  |  | 2 100 000 | 2 100 000 |
+| Total des CP consommés 5 971 406 |  |  |  | 5 971 406 |
 <!-- /tableau -->
 
 <!-- p. 79 -->

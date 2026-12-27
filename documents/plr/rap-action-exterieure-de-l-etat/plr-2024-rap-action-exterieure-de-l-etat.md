@@ -2231,13 +2231,13 @@ Une nouvelle convention a été négociée et signée cette année. Conformémen
 
 #### ACTION 02 – Action européenne
 
-<!-- tableau id=p062-t167 pages=62 -->
+<!-- tableau id=p062-t167 pages=62 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 02 – Action européenne
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 02 – Action européenne | 11 891 587 | 199 552 612 | 211 444 199 | 11 891 587 | 199 552 612 | 211 444 199 |
-|  | 12 537 082 | 152 018 100 | 164 555 182 | 12 537 082 | 152 025 100 | 164 562 182 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 02 – Action européenne | Prévision LFI y.c. FdC et AdP | 11 891 587 | 199 552 612 | 211 444 199 | 11 891 587 | 199 552 612 | 211 444 199 |
+| + | Réalisation | 12 537 082 | 152 018 100 | 164 555 182 | 12 537 082 | 152 025 100 | 164 562 182 |
 <!-- /tableau -->
 
 ##### CONTRIBUTION AU PLAN DE RELANCE
@@ -2316,13 +2316,13 @@ L’exécution des autres dépenses est conforme à la programmation initiale. L
 
 #### ACTION 04 – Contributions internationales
 
-<!-- tableau id=p064-t167 pages=64 -->
+<!-- tableau id=p064-t167 pages=64 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 04 – Contributions internationales
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 04 – Contributions internationales |  | 728 878 952 | 728 878 952 |  | 728 878 952 | 728 878 952 |
-|  |  | 671 144 975 | 671 144 975 |  | 670 894 975 | 670 894 975 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 04 – Contributions internationales | Prévision LFI y.c. FdC et AdP |  | 728 878 952 | 728 878 952 |  | 728 878 952 | 728 878 952 |
+| + | Réalisation |  | 671 144 975 | 671 144 975 |  | 670 894 975 | 670 894 975 |
 <!-- /tableau -->
 
 ##### CONTRIBUTION AU PLAN DE RELANCE
@@ -2628,13 +2628,13 @@ Les projets de dépenses sont discutés avec les différents bailleurs au moment
 
 #### ACTION 06 – Soutien
 
-<!-- tableau id=p072-t167 pages=72 -->
+<!-- tableau id=p072-t167 pages=72 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 06 – Soutien
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 06 – Soutien | 148 769 562 | 142 493 140 | 291 262 702 | 148 769 562 | 152 225 189 | 300 994 751 |
-|  | 164 915 112 | 136 057 674 | 300 972 786 | 164 915 112 | 140 238 315 | 305 153 428 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 06 – Soutien | Prévision LFI y.c. FdC et AdP | 148 769 562 | 142 493 140 | 291 262 702 | 148 769 562 | 152 225 189 | 300 994 751 |
+| + | Réalisation | 164 915 112 | 136 057 674 | 300 972 786 | 164 915 112 | 140 238 315 | 305 153 428 |
 <!-- /tableau -->
 
 Les montants de l’exécution 2024 reportés infra sont corrigés des principales erreurs d’imputation budgétaire conformément au référentiel de programmation.
@@ -3022,13 +3022,13 @@ En 2024, des investissements pour la mise à jour des serveurs (0,3 M€) et pou
 
 #### ACTION 07 – Réseau diplomatique
 
-<!-- tableau id=p083-t579 pages=83 -->
+<!-- tableau id=p083-t579 pages=83 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 07 – Réseau diplomatique
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 07 – Réseau diplomatique | 467 959 453 | 327 982 491 | 795 941 944 | 467 959 453 | 316 444 655 | 784 404 108 |
-|  | 462 735 419 | 304 556 311 | 767 291 730 | 462 735 419 | 297 196 951 | 759 932 370 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 07 – Réseau diplomatique | Prévision LFI y.c. FdC et AdP | 467 959 453 | 327 982 491 | 795 941 944 | 467 959 453 | 316 444 655 | 784 404 108 |
+| + | Réalisation | 462 735 419 | 304 556 311 | 767 291 730 | 462 735 419 | 297 196 951 | 759 932 370 |
 <!-- /tableau -->
 
 Les montants de l’exécution 2024 reportés infra sont corrigés des principales erreurs d’imputation budgétaire conformément au référentiel de programmation.
@@ -5296,13 +5296,13 @@ Les restes à payer au 31/12/2024 comportent notamment les restes à payer des m
 
 #### ACTION 01 – Appui au réseau
 
-<!-- tableau id=p148-t208 pages=148 -->
+<!-- tableau id=p148-t208 pages=148 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 01 – Appui au réseau
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 – Appui au réseau |  | 46 095 662 | 46 095 662 |  | 46 095 662 | 46 095 662 |
-|  |  | 50 253 322 | 50 253 322 |  | 49 815 133 | 49 815 133 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Appui au réseau | Prévision LFI y.c. FdC et AdP |  | 46 095 662 | 46 095 662 |  | 46 095 662 | 46 095 662 |
+| + | Réalisation |  | 50 253 322 | 50 253 322 |  | 49 815 133 | 49 815 133 |
 <!-- /tableau -->
 
 <!-- tableau id=p148-t344 pages=148 -->
@@ -8685,13 +8685,13 @@ Afin de répondre au nombre plus élevé de demandes d’accompagnement d’él�
 
 #### ACTION 03 – Instruction des demandes de visa
 
-<!-- tableau id=p238-t693 pages=238 -->
+<!-- tableau id=p238-t693 pages=238 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 03 – Instruction des demandes de visa
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 03 – Instruction des demandes de visa | 64 280 913 | 2 580 000 | 66 860 913 | 64 280 913 | 2 580 000 | 66 860 913 |
-|  | 65 270 940 | 2 424 656 | 67 695 595 | 65 270 940 | 2 426 885 | 67 697 825 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 03 – Instruction des demandes de visa | Prévision LFI y.c. FdC et AdP | 64 280 913 | 2 580 000 | 66 860 913 | 64 280 913 | 2 580 000 | 66 860 913 |
+| + | Réalisation | 65 270 940 | 2 424 656 | 67 695 595 | 65 270 940 | 2 426 885 | 67 697 825 |
 <!-- /tableau -->
 
 <!-- p. 239 -->

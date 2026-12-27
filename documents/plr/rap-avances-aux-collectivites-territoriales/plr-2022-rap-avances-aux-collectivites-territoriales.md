@@ -1061,9 +1061,7 @@ Le montant de ces ressources fiscales dynamiques (frais de gestion de CFE et de 
 
 # PGM 834
 
-PROGRAMME 834 : Avances remboursables de droits de mutation à titre onéreux destinées à soutenir les départements et d'autres collectivités affectés par les conséquences
-
-# économiques de l'épidémie de covid-19
+# PROGRAMME 834 : Avances remboursables de droits de mutation à titre onéreux destinées à soutenir les départements et d'autres collectivités affectés par les conséquences économiques de l'épidémie de covid-19
 
 <!-- p. 40 -->
 <!-- entete-page: 40 Avances remboursables de droits de mutation à titre onéreux destinées à soutenir les départements et d'autres collectivités affectés par les conséquences économiques de l'épidémie de covid-19 Programme n° 834 Bilan stratégique PLR 2022 -->

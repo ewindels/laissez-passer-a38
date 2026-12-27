@@ -4873,34 +4873,34 @@ L’identification des coûts complets par action a été réalisée sur la base
 
 #### 2008 / AUTORISATIONS D’ENGAGEMENT
 
-<!-- tableau id=p141-t254 pages=141 -->
+<!-- tableau id=p141-t254 pages=141 lignes="Prévision LFI 2008|Consommation 2008" -->
 2008 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI 2008 Consommation 2008 |  | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP |
-| --- | --- | --- | --- |
-| 01 | Désendettement de RFF | 730 000 000 | 730 000 000 |
-|  |  | 686 200 000 |  |
-| Total des AE prévues en LFI |  | 730 000 000 | 730 000 000 |
-| Ouvertures par voie de FDC et ADP |  |  |  |
-| Ouvertures / annulations (hors FDC et ADP) |  | -43 800 000 |  |
-| Total des AE ouvertes |  | 686 200 000 |  |
-| Total des AE consommées |  | 686 200 000 |  |
+| Numéro et intitulé de l’action / sous-action |  |  | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP |
+| --- | --- | --- | --- | --- |
+| 01 | Désendettement de RFF | Prévision LFI 2008 | 730 000 000 | 730 000 000 |
+| + |  | Consommation 2008 | 686 200 000 |  |
+| Total des AE prévues en LFI |  |  | 730 000 000 | 730 000 000 |
+| Ouvertures par voie de FDC et ADP |  |  |  |  |
+| Ouvertures / annulations (hors FDC et ADP) |  |  | -43 800 000 |  |
+| Total des AE ouvertes |  |  | 686 200 000 |  |
+| Total des AE consommées |  |  | 686 200 000 |  |
 <!-- /tableau -->
 
 #### 2008 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p141-t432 pages=141 -->
+<!-- tableau id=p141-t432 pages=141 lignes="Prévision LFI 2008|Consommation 2008" -->
 2008 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI 2008 Consommation 2008 |  | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP |
-| --- | --- | --- | --- |
-| 01 | Désendettement de RFF | 730 000 000 | 730 000 000 |
-|  |  | 686 200 000 |  |
-| Total des CP prévus en LFI |  | 730 000 000 | 730 000 000 |
-| Ouvertures par voie de FDC et ADP |  |  |  |
-| Ouvertures / annulations (hors FDC et ADP) |  | -43 800 000 |  |
-| Total des CP ouverts |  | 686 200 000 |  |
-| Total des CP consommés |  | 686 200 000 |  |
+| Numéro et intitulé de l’action / sous-action |  |  | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP |
+| --- | --- | --- | --- | --- |
+| 01 | Désendettement de RFF | Prévision LFI 2008 | 730 000 000 | 730 000 000 |
+| + |  | Consommation 2008 | 686 200 000 |  |
+| Total des CP prévus en LFI |  |  | 730 000 000 | 730 000 000 |
+| Ouvertures par voie de FDC et ADP |  |  |  |  |
+| Ouvertures / annulations (hors FDC et ADP) |  |  | -43 800 000 |  |
+| Total des CP ouverts |  |  | 686 200 000 |  |
+| Total des CP consommés |  |  | 686 200 000 |  |
 <!-- /tableau -->
 
 <!-- p. 142 -->
@@ -5072,18 +5072,18 @@ Il est rappelé que deux indicateurs permettent de s’assurer du respect des ob
 
 #### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-<!-- tableau id=p149-t221 pages=149 -->
+<!-- tableau id=p149-t221 pages=149 lignes="Prévision LFI|Consommation" -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI Consommation |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Désendettement de RFF |  | 730 000 000 | 730 000 000 |  | 730 000 000 | 730 000 000 |
-|  |  |  | 686 200 000 | 686 200 000 |  | 686 200 000 | 686 200 000 |
-| Total des crédits prévus en LFI |  |  | 730 000 000 | 730 000 000 |  | 730 000 000 | 730 000 000 |
-| Ouvertures / annulations y.c. FDC et ADP |  | 0 | -43 800 000 | -43 800 000 | 0 | -43 800 000 | -43 800 000 |
-| Total des crédits ouverts |  | 0 | 686 200 000 | 686 200 000 | 0 | 686 200 000 | 686 200 000 |
-| Total des crédits consommés |  |  | 686 200 000 | 686 200 000 |  | 686 200 000 | 686 200 000 |
-| Crédits consommés - crédits ouverts |  | 0 | 0 | 0 | 0 | 0 | 0 |
+| Numéro et intitulé de l’action / sous-action |  |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 | Désendettement de RFF | Prévision LFI |  | 730 000 000 | 730 000 000 |  | 730 000 000 | 730 000 000 |
+| + |  | Consommation |  | 686 200 000 | 686 200 000 |  | 686 200 000 | 686 200 000 |
+| Total des crédits prévus en LFI |  |  |  | 730 000 000 | 730 000 000 |  | 730 000 000 | 730 000 000 |
+| Ouvertures / annulations y.c. FDC et ADP |  |  | 0 | -43 800 000 | -43 800 000 | 0 | -43 800 000 | -43 800 000 |
+| Total des crédits ouverts |  |  | 0 | 686 200 000 | 686 200 000 | 0 | 686 200 000 | 686 200 000 |
+| Total des crédits consommés |  |  |  | 686 200 000 | 686 200 000 |  | 686 200 000 | 686 200 000 |
+| Crédits consommés - crédits ouverts |  |  | 0 | 0 | 0 | 0 | 0 | 0 |
 <!-- /tableau -->
 
 (*) hors FDC et ADP pour les montants de la LFI DÉPENSES DE PERSONNEL
@@ -13696,13 +13696,13 @@ Tableau de financement abrégé (en milliers d’euros)
 
 #### DÉPENSES 2008 DE L’OPÉRATEUR PAR DESTINATION
 
-<!-- tableau id=p413-t528 pages=413 unite="(en milliers d’euros)" -->
+<!-- tableau id=p413-t528 pages=413 unite="(en milliers d’euros)" lignes=Prévision|Consommation -->
 Avertissement : Les dépenses 2008 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actif.
 
-| Destination › Prévision › Consommation | Personnel | F | onctionnement | Intervention | Investissement | Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| Programmes 181, 188 et 189 | 38 138 |  | 24 366 |  | 10 121 | 72 625 |
-|  | 36 707 |  | 25 004 |  | 4 442 | 66 153 |
+| Destination |  | Personnel | F | onctionnement | Intervention | Investissement | Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Programmes 181, 188 et 189 | Prévision | 38 138 |  | 24 366 |  | 10 121 | 72 625 |
+| + | Consommation | 36 707 |  | 25 004 |  | 4 442 | 66 153 |
 <!-- /tableau -->
 
 Précisions méthodologiques
@@ -14068,13 +14068,13 @@ Les données des budgets prévisionnels 2008 ont fait l’objet de corrections t
 
 #### DÉPENSES 2008 DE L’OPÉRATEUR PAR DESTINATION
 
-<!-- tableau id=p423-t183 pages=423 unite="(en milliers d’euros)" -->
+<!-- tableau id=p423-t183 pages=423 unite="(en milliers d’euros)" lignes=Prévision|Consommation -->
 Avertissement : Les dépenses 2008 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actif.
 
-| Destination Prévision Consommation | Personnel | Fonctionnement | Intervention | Investissement | Total |
-| --- | --- | --- | --- | --- | --- |
-| Toutes destinations | 39 276 | 15 577 |  | 8 802 | 63 655 |
-|  | 33 448 | 16 960 |  | 6 642 | 57 050 |
+| Destination |  | Personnel | Fonctionnement | Intervention | Investissement | Total |
+| --- | --- | --- | --- | --- | --- | --- |
+| Toutes destinations | Prévision | 39 276 | 15 577 |  | 8 802 | 63 655 |
+| + | Consommation | 33 448 | 16 960 |  | 6 642 | 57 050 |
 <!-- /tableau -->
 
 Précisions méthodologiques

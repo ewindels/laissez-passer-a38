@@ -358,7 +358,8 @@ Les engagements au titre du PIA 3 ont vocation à diminuer progressivement jusqu
 | + | PLF 2024 |  |  |  | 28 200 000 | \+116,92 % |  |
 | 423 – Accélération de la modernisation des entreprises | LFI 2023 |  |  |  | 92 500 000 |  |  |
 | + | PLF 2024 |  |  |  | 14 260 000 | -84,58 % |  |
-| 01 – Soutien à l'innovation collaborative | LFI 2023 |  |  |  | 42 500 000 | -100,00 % |  |
+| 01 – Soutien à l'innovation collaborative | LFI 2023 |  |  |  | 42 500 000 |  |  |
+| + | PLF 2024 |  |  |  |  | -100,00 % |  |
 | 02 – Accompagnement et transformation des filières | LFI 2023 |  |  |  | 50 000 000 |  |  |
 | + | PLF 2024 |  |  |  | 9 660 000 | -80,68 % |  |
 | 04 – Adaptation et qualification de la main d'oeuvre | PLF 2024 |  |  |  | 4 600 000 |  |  |

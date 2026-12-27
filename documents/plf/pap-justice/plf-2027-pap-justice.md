@@ -374,8 +374,10 @@ L’augmentation des effectifs en maison d’arrêt (MA) / quartier maison d’a
 | + | PLF 2027 | 58 489 704 | \+1,43 % | 18 889 | 58 569 495 | \+1,26 % | 18 889 |
 | 04 – Médiation et espaces de rencontre | LFI 2026 | 15 494 867 |  |  | 15 494 867 |  |  |
 | + | PLF 2027 | 15 376 061 | -0,77 % |  | 15 376 061 | -0,77 % |  |
-| 05 – Indemnisation des avoués | LFI 2026 | 5 700 000 | -100,00 % |  | 5 700 000 | -100,00 % |  |
-| 06 – Subvention au fonds de financement des dossiers impécunieux | PLF 2027 | 1 000 000 36 400 000 | \+3 540,00 % |  | 1 000 000 36 400 000 | \+3 540,00 % |  |
+| 05 – Indemnisation des avoués | LFI 2026 | 5 700 000 |  |  | 5 700 000 |  |  |
+| + | PLF 2027 |  | -100,00 % |  |  | -100,00 % |  |
+| 06 – Subvention au fonds de financement des dossiers impécunieux | LFI 2026 | 1 000 000 |  |  | 1 000 000 |  |  |
+| + | PLF 2027 | 36 400 000 | \+3 540,00 % |  | 36 400 000 | \+3 540,00 % |  |
 | 310 – Conduite et pilotage de la politique de la justice | LFI 2026 | 781 839 515 |  | 2 020 000 | 755 917 817 |  | 2 020 000 |
 | + | PLF 2027 | 886 358 448 | \+13,37 % | 2 295 000 | 815 572 013 | \+7,89 % | 2 295 000 |
 | 01 – État-major | LFI 2026 | 12 644 373 |  |  | 12 644 373 |  |  |
@@ -9954,30 +9956,28 @@ Le Conseil devra proposer au minimum la nomination de 2 postes de premiers prés
 
 ##### AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p285-t267 pages=285 -->
+<!-- tableau id=p285-t267 pages=285 lignes="LFI 2026|PLF 2027" -->
 AUTORISATIONS D'ENGAGEMENT
 
-| Action / Sous-action › LFI 2026 | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Total | FdC et AdP attendus |
-| --- | --- | --- | --- | --- |
-| PLF 2027 |  |  |  |  |
-| 01 – Conseil supérieur de la magistrature | 3 978 491 | 1 483 551 | 5 462 042 | 0 |
-|  | 3 860 818 | 1 580 390 | 5 441 208 | 0 |
-| Totaux | 3 978 491 | 1 483 551 | 5 462 042 | 0 |
-|  | 3 860 818 | 1 580 390 | 5 441 208 | 0 |
+| Action / Sous-action |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Total | FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- |
+| 01 – Conseil supérieur de la magistrature | LFI 2026 | 3 978 491 | 1 483 551 | 5 462 042 | 0 |
+| + | PLF 2027 | 3 860 818 | 1 580 390 | 5 441 208 | 0 |
+| Totaux | LFI 2026 | 3 978 491 | 1 483 551 | 5 462 042 | 0 |
+| + | PLF 2027 | 3 860 818 | 1 580 390 | 5 441 208 | 0 |
 <!-- /tableau -->
 
 ##### CRÉDITS DE PAIEMENTS
 
-<!-- tableau id=p285-t398 pages=285 -->
+<!-- tableau id=p285-t398 pages=285 lignes="LFI 2026|PLF 2027" -->
 CRÉDITS DE PAIEMENTS
 
-| Action / Sous-action › LFI 2026 | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Total | FdC et AdP attendus |
-| --- | --- | --- | --- | --- |
-| PLF 2027 |  |  |  |  |
-| 01 – Conseil supérieur de la magistrature | 3 978 491 | 2 455 357 | 6 433 848 | 0 |
-|  | 3 860 818 | 2 521 958 | 6 382 776 | 0 |
-| Totaux | 3 978 491 | 2 455 357 | 6 433 848 | 0 |
-|  | 3 860 818 | 2 521 958 | 6 382 776 | 0 |
+| Action / Sous-action |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Total | FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- |
+| 01 – Conseil supérieur de la magistrature | LFI 2026 | 3 978 491 | 2 455 357 | 6 433 848 | 0 |
+| + | PLF 2027 | 3 860 818 | 2 521 958 | 6 382 776 | 0 |
+| Totaux | LFI 2026 | 3 978 491 | 2 455 357 | 6 433 848 | 0 |
+| + | PLF 2027 | 3 860 818 | 2 521 958 | 6 382 776 | 0 |
 <!-- /tableau -->
 
 <!-- p. 286 -->

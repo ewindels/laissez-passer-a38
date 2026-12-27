@@ -2323,13 +2323,13 @@ Les crédits informatiques relevant des dépenses d’investissement et non de f
 
 #### ACTION 04 – Dotations Outre-Mer
 
-<!-- tableau id=p071-t180 pages=71 -->
+<!-- tableau id=p071-t180 pages=71 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 04 – Dotations Outre-Mer
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 04 – Dotations Outre-Mer |  | 151 186 761 | 151 186 761 |  | 151 186 761 | 151 186 761 |
-|  |  | 151 241 749 | 151 241 749 |  | 151 241 749 | 151 241 749 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 04 – Dotations Outre-Mer | Prévision LFI y.c. FdC et AdP |  | 151 186 761 | 151 186 761 |  | 151 186 761 | 151 186 761 |
+| + | Réalisation |  | 151 241 749 | 151 241 749 |  | 151 241 749 | 151 241 749 |
 <!-- /tableau -->
 
 151 186 761 € en AE = CP ont été inscrits en LFI 2025 sur l’action n° 04 du programme 122 « dotations outre-mer ».

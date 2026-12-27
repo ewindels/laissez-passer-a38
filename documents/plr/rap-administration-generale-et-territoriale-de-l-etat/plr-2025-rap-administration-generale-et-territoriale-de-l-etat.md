@@ -4473,13 +4473,13 @@ En outre, dans le contexte des élections municipales au mois de mars 2026, une 
 
 #### ACTION 01 – Financement des partis
 
-<!-- tableau id=p115-t208 pages=115 -->
+<!-- tableau id=p115-t208 pages=115 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 01 – Financement des partis
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 – Financement des partis |  | 68 670 672 | 68 670 672 |  | 68 670 672 | 68 670 672 |
-|  |  | 64 210 439 | 64 210 439 |  | 64 203 439 | 64 203 439 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Financement des partis | Prévision LFI y.c. FdC et AdP |  | 68 670 672 | 68 670 672 |  | 68 670 672 | 68 670 672 |
+| + | Réalisation |  | 64 210 439 | 64 210 439 |  | 64 203 439 | 64 203 439 |
 <!-- /tableau -->
 
 ##### CONTRIBUTION AU PLAN DE RELANCE
@@ -4515,13 +4515,13 @@ Le montant de l’aide publique attribuée en 2025 s’élève à 64 146 631 €
 
 #### ACTION 02 – Organisation des élections
 
-<!-- tableau id=p116-t167 pages=116 -->
+<!-- tableau id=p116-t167 pages=116 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 02 – Organisation des élections
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 02 – Organisation des élections | 223 172 | 22 087 586 | 22 310 758 | 223 172 | 22 831 958 | 23 055 130 |
-|  | 1 820 457 | 39 203 293 | 41 023 750 | 1 820 457 | 34 782 426 | 36 602 883 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 02 – Organisation des élections | Prévision LFI y.c. FdC et AdP | 223 172 | 22 087 586 | 22 310 758 | 223 172 | 22 831 958 | 23 055 130 |
+| + | Réalisation | 1 820 457 | 39 203 293 | 41 023 750 | 1 820 457 | 34 782 426 | 36 602 883 |
 <!-- /tableau -->
 
 ##### CONTRIBUTION AU PLAN DE RELANCE
@@ -6341,13 +6341,13 @@ Ils portent pour l’essentiel sur l’activité numérique pour 166,4 M€ et s
 
 #### ACTION 01 – État-major et services centraux
 
-<!-- tableau id=p162-t208 pages=162 -->
+<!-- tableau id=p162-t208 pages=162 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 01 – État-major et services centraux
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 – État-major et services centraux | 701 657 678 | 58 588 909 | 760 246 587 | 701 657 678 | 57 628 390 | 759 286 068 |
-|  | 681 641 708 | 57 036 378 | 738 678 086 | 681 641 708 | 56 695 382 | 738 337 090 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – État-major et services centraux | Prévision LFI y.c. FdC et AdP | 701 657 678 | 58 588 909 | 760 246 587 | 701 657 678 | 57 628 390 | 759 286 068 |
+| + | Réalisation | 681 641 708 | 57 036 378 | 738 678 086 | 681 641 708 | 56 695 382 | 738 337 090 |
 <!-- /tableau -->
 
 Les dépenses de titre 2 sur l’action 01 « État-major et services centraux » regroupent l’ensemble des dépenses de personnels portés par le programme 216, à l’exception des effectifs de la direction générale des étrangers en France (DGEF), imputés sur l’action 08 et ceux de la délégation à la sécurité routière (DSR), sur l’action 09.
@@ -6419,13 +6419,13 @@ Les dépenses de l’action 1 sont inférieures de 1,86 M€ en AE et 3,25 M€ 
 
 #### ACTION 03 – Numérique
 
-<!-- tableau id=p163-t680 pages=163 -->
+<!-- tableau id=p163-t680 pages=163 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 03 – Numérique
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 03 – Numérique |  | 478 934 037 | 478 934 037 |  | 367 499 723 | 367 499 723 |
-|  |  | 308 537 480 | 308 537 480 |  | 267 071 080 | 267 071 080 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 03 – Numérique | Prévision LFI y.c. FdC et AdP |  | 478 934 037 | 478 934 037 |  | 367 499 723 | 367 499 723 |
+| + | Réalisation |  | 308 537 480 | 308 537 480 |  | 267 071 080 | 267 071 080 |
 <!-- /tableau -->
 
 Les crédits inscrits à l’action 03 du programme « Conduite et pilotage des politiques de l’intérieur » ont couvert les dépenses de maintenance et d’investissement réalisées par la direction de la transformation numérique (DTNUM), au profit de l’ensemble des directions et services du ministère. Ils concernent les infrastructures de communication (réseau informatique, téléphonique, messagerie…), les moyens d’hébergement et de sauvegarde des applications nationales utilisées par les services centraux et déconcentrés dans le cadre de leurs missions opérationnelles, et le développement de nouveaux systèmes d’information. Ils sont destinés également à couvrir les dépenses de postes de travail et de licences pour le parc informatique, ainsi que celles relatives aux activités de soutien et de pilotage suivies par la DTNUM. Le montant total des crédits consommés s’établit à 308 537 480 € en AE et 267 071 080 € en CP.
@@ -6489,13 +6489,13 @@ Les autres postes de dépenses significatives ont été les suivants :
 
 #### ACTION 04 – Action sociale et formation
 
-<!-- tableau id=p165-t643 pages=165 -->
+<!-- tableau id=p165-t643 pages=165 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 04 – Action sociale et formation
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 04 – Action sociale et formation |  | 81 722 720 | 81 722 720 |  | 82 499 247 | 82 499 247 |
-|  | 44 131 | 94 878 179 | 94 922 310 | 44 131 | 94 261 904 | 94 306 034 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 04 – Action sociale et formation | Prévision LFI y.c. FdC et AdP |  | 81 722 720 | 81 722 720 |  | 82 499 247 | 82 499 247 |
+| + | Réalisation | 44 131 | 94 878 179 | 94 922 310 | 44 131 | 94 261 904 | 94 306 034 |
 <!-- /tableau -->
 
 <!-- p. 166 -->
@@ -6626,13 +6626,13 @@ En ce qui concerne les missions transversales, notamment la communication et les
 
 #### ACTION 05 – Affaires immobilières
 
-<!-- tableau id=p170-t167 pages=170 -->
+<!-- tableau id=p170-t167 pages=170 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 05 – Affaires immobilières
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 05 – Affaires immobilières |  | 209 729 621 | 209 729 621 |  | 651 650 770 | 651 650 770 |
-|  |  | 167 933 158 | 167 933 158 |  | 548 373 850 | 548 373 850 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 05 – Affaires immobilières | Prévision LFI y.c. FdC et AdP |  | 209 729 621 | 209 729 621 |  | 651 650 770 | 651 650 770 |
+| + | Réalisation |  | 167 933 158 | 167 933 158 |  | 548 373 850 | 548 373 850 |
 <!-- /tableau -->
 
 ##### CONTRIBUTION AU PLAN DE RELANCE
@@ -6694,13 +6694,13 @@ L’écart entre la LFI 2025 et les crédits exécutés s’explique principalem
 
 #### ACTION 06 – Affaires juridiques et contentieuses
 
-<!-- tableau id=p171-t611 pages=171 -->
+<!-- tableau id=p171-t611 pages=171 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 06 – Affaires juridiques et contentieuses
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 06 – Affaires juridiques et contentieuses |  | 73 549 186 | 73 549 186 |  | 73 588 189 | 73 588 189 |
-|  | 8 967 | 125 976 502 | 125 985 469 | 8 967 | 126 324 851 | 126 333 818 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 06 – Affaires juridiques et contentieuses | Prévision LFI y.c. FdC et AdP |  | 73 549 186 | 73 549 186 |  | 73 588 189 | 73 588 189 |
+| + | Réalisation | 8 967 | 125 976 502 | 125 985 469 | 8 967 | 126 324 851 | 126 333 818 |
 <!-- /tableau -->
 
 <!-- p. 172 -->
@@ -6785,13 +6785,13 @@ Depuis le 1er janvier 2025, la compétence d’attribution de la protection fonc
 
 #### ACTION 07 – Cultes et laïcité
 
-<!-- tableau id=p174-t530 pages=174 -->
+<!-- tableau id=p174-t530 pages=174 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 07 – Cultes et laïcité
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 07 – Cultes et laïcité |  | 2 109 848 | 2 109 848 |  | 2 109 848 | 2 109 848 |
-|  |  | 1 916 218 | 1 916 218 |  | 1 937 659 | 1 937 659 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 07 – Cultes et laïcité | Prévision LFI y.c. FdC et AdP |  | 2 109 848 | 2 109 848 |  | 2 109 848 | 2 109 848 |
+| + | Réalisation |  | 1 916 218 | 1 916 218 |  | 1 937 659 | 1 937 659 |
 <!-- /tableau -->
 
 ##### CONTRIBUTION AU PLAN DE RELANCE
@@ -6835,13 +6835,13 @@ S’agissant des actions en faveur de la laïcité, 427,1 k€ ont été consomm
 
 #### ACTION 08 – Immigration, asile et intégration
 
-<!-- tableau id=p175-t712 pages=175 -->
+<!-- tableau id=p175-t712 pages=175 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 08 – Immigration, asile et intégration
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 08 – Immigration, asile et intégration | 45 104 411 |  | 45 104 411 | 45 104 411 |  | 45 104 411 |
-|  | 40 866 832 |  | 40 866 832 | 40 866 832 |  | 40 866 832 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 08 – Immigration, asile et intégration | Prévision LFI y.c. FdC et AdP | 45 104 411 |  | 45 104 411 | 45 104 411 |  | 45 104 411 |
+| + | Réalisation | 40 866 832 |  | 40 866 832 | 40 866 832 |  | 40 866 832 |
 <!-- /tableau -->
 
 <!-- p. 176 -->
@@ -6877,13 +6877,13 @@ CONTRIBUTION AU PLAN DE RELANCE
 
 #### ACTION 09 – Sécurité et éducation routières
 
-<!-- tableau id=p176-t602 pages=176 -->
+<!-- tableau id=p176-t602 pages=176 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 09 – Sécurité et éducation routières
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 09 – Sécurité et éducation routières | 131 987 750 |  | 131 987 750 | 131 987 750 |  | 131 987 750 |
-|  | 138 029 513 |  | 138 029 513 | 138 029 513 |  | 138 029 513 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 09 – Sécurité et éducation routières | Prévision LFI y.c. FdC et AdP | 131 987 750 |  | 131 987 750 | 131 987 750 |  | 131 987 750 |
+| + | Réalisation | 138 029 513 |  | 138 029 513 | 138 029 513 |  | 138 029 513 |
 <!-- /tableau -->
 
 L’action 09 « Sécurité et éducation routières » regroupe notamment les effectifs et la masse salariale de la délégation à la sécurité routière (DSR).

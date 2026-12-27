@@ -684,7 +684,8 @@ L’objectif de 85 % pour le taux de réalisation des livraisons valorisées es
 | + | PLF 2023 | 11 085 633 518 | \+94,66 % | 85 973 254 | 5 197 790 449 | \+4,84 % | 85 973 254 |
 | › 09-56 – Frapper à distance - Missile de croisière naval (MDCN) | LFI 2022 |  |  |  | 44 336 019 |  |  |
 | + | PLF 2023 |  |  |  | 20 140 529 | -54,57 % |  |
-| › 09-59 – Frapper à distance - RAFALE | PLF 2023 | 74 583 014 6 068 770 644 | \+8 036,93 % | 92 530 000 85 573 254 | 574 285 255 1 204 485 229 | \+109,74 % | 92 530 000 85 573 254 |
+| › 09-59 – Frapper à distance - RAFALE | LFI 2022 | 74 583 014 |  | 92 530 000 | 574 285 255 |  | 92 530 000 |
+| + | PLF 2023 | 6 068 770 644 | \+8 036,93 % | 85 573 254 | 1 204 485 229 | \+109,74 % | 85 573 254 |
 | › 09-61 – Frapper à distance - Autres opérations | LFI 2022 | 127 099 072 |  |  | 183 214 961 |  |  |
 | + | PLF 2023 | 129 933 853 | \+2,23 % |  | 213 501 375 | \+16,53 % |  |
 | › 09-62 – Frapper à distance - SCAF | LFI 2022 |  |  |  | 157 203 890 |  |  |
@@ -713,7 +714,8 @@ L’objectif de 85 % pour le taux de réalisation des livraisons valorisées es
 | + | PLF 2023 | 227 280 332 | \+11,47 % | 400 000 | 147 856 132 | -11,49 % | 400 000 |
 | › 09-84 – Opérer en milieu hostile - MAST-F | LFI 2022 | 240 000 000 |  |  | 39 123 880 |  |  |
 | + | PLF 2023 |  | -100,00 % |  | 63 297 549 | \+61,79 % |  |
-| › 09-85 – Opérer en milieu hostile - SLAMF | PLF 2023 | 4 200 000 1 201 280 000 | \+28 501,90 % |  | 130 774 214 80 304 733 | -38,59 % |  |
+| › 09-85 – Opérer en milieu hostile - SLAMF | LFI 2022 | 4 200 000 |  |  | 130 774 214 |  |  |
+| + | PLF 2023 | 1 201 280 000 | \+28 501,90 % |  | 80 304 733 | -38,59 % |  |
 | › 09-86 – Opérer en milieu hostile - ATL2 | LFI 2022 | 13 000 000 |  |  | 63 366 379 |  |  |
 | + | PLF 2023 | 25 000 000 | \+92,31 % |  | 37 419 800 | -40,95 % |  |
 | › 09-88 – Opérer en milieu hostile - missile moyenne portée MMP | LFI 2022 |  |  |  | 44 142 587 |  |  |

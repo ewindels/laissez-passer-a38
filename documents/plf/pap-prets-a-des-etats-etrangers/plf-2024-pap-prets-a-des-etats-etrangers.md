@@ -347,9 +347,7 @@ Le montant des recettes attendu est conforme à l’échéancier complet de remb
 
 # PGM 851
 
-PROGRAMME 851 : Prêts du Trésor à des États étrangers en vue de faciliter la vente de biens et de services concourant au développement du commerce extérieur
-
-# de la France
+# PROGRAMME 851 : Prêts du Trésor à des États étrangers en vue de faciliter la vente de biens et de services concourant au développement du commerce extérieur de la France
 
 ##### MINISTRE CONCERNÉ : BRUNO LE MAIRE, MINISTRE DE L'ÉCONOMIE, DES FINANCES ET DE LA SOUVERAINETÉ INDUSTRIELLE ET NUMÉRIQUE
 
@@ -484,28 +482,28 @@ La prévision actualisée pour 2023 est de 55 %. La prévision 2024 est égal
 
 ##### AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p020-t265 pages=20 -->
+<!-- tableau id=p020-t265 pages=20 lignes="LFI 2023|PLF 2024" -->
 AUTORISATIONS D'ENGAGEMENT
 
-| Action / Sous-action LFI 2023 PLF 2024 | Titre 7 Dépenses d’opérations financières | FdC et AdP attendus |
-| --- | --- | --- |
-| 01 – Prêts à des États étrangers en vue de faciliter la vente de biens et de services concourant au développement du commerce extérieur de la France | 1 000 000 000 | 0 |
-|  | 1 000 000 000 | 0 |
-| Totaux | 1 000 000 000 | 0 |
-|  | 1 000 000 000 | 0 |
+| Action / Sous-action |  | Titre 7 Dépenses d’opérations financières | FdC et AdP attendus |
+| --- | --- | --- | --- |
+| 01 – Prêts à des États étrangers en vue de faciliter la vente de biens et de services concourant au développement du commerce extérieur de la France | LFI 2023 | 1 000 000 000 | 0 |
+| + | PLF 2024 | 1 000 000 000 | 0 |
+| Totaux | LFI 2023 | 1 000 000 000 | 0 |
+| + | PLF 2024 | 1 000 000 000 | 0 |
 <!-- /tableau -->
 
 ##### CRÉDITS DE PAIEMENTS
 
-<!-- tableau id=p020-t401 pages=20 -->
+<!-- tableau id=p020-t401 pages=20 lignes="LFI 2023|PLF 2024" -->
 CRÉDITS DE PAIEMENTS
 
-| Action / Sous-action LFI 2023 PLF 2024 | Titre 7 Dépenses d’opérations financières | FdC et AdP attendus |
-| --- | --- | --- |
-| 01 – Prêts à des États étrangers en vue de faciliter la vente de biens et de services concourant au développement du commerce extérieur de la France | 647 512 269 | 0 |
-|  | 762 002 804 | 0 |
-| Totaux | 647 512 269 | 0 |
-|  | 762 002 804 | 0 |
+| Action / Sous-action |  | Titre 7 Dépenses d’opérations financières | FdC et AdP attendus |
+| --- | --- | --- | --- |
+| 01 – Prêts à des États étrangers en vue de faciliter la vente de biens et de services concourant au développement du commerce extérieur de la France | LFI 2023 | 647 512 269 | 0 |
+| + | PLF 2024 | 762 002 804 | 0 |
+| Totaux | LFI 2023 | 647 512 269 | 0 |
+| + | PLF 2024 | 762 002 804 | 0 |
 <!-- /tableau -->
 
 <!-- p. 21 -->
@@ -764,28 +762,28 @@ D’un point de vue général, parmi la trentaine de pays ayant bénéficié de 
 
 ##### AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p032-t265 pages=32 -->
+<!-- tableau id=p032-t265 pages=32 lignes="LFI 2023|PLF 2024" -->
 AUTORISATIONS D'ENGAGEMENT
 
-| Action / Sous-action LFI 2023 PLF 2024 | Titre 7 Dépenses d’opérations financières | FdC et AdP attendus |
-| --- | --- | --- |
-| 01 – Prêts résultant de l'exécution d'accords conclus avec les gouvernements étrangers et portant consolidation des dettes de leur pays envers la France | 217 111 952 | 0 |
-|  | 287 122 390 | 0 |
-| Totaux | 217 111 952 | 0 |
-|  | 287 122 390 | 0 |
+| Action / Sous-action |  | Titre 7 Dépenses d’opérations financières | FdC et AdP attendus |
+| --- | --- | --- | --- |
+| 01 – Prêts résultant de l'exécution d'accords conclus avec les gouvernements étrangers et portant consolidation des dettes de leur pays envers la France | LFI 2023 | 217 111 952 | 0 |
+| + | PLF 2024 | 287 122 390 | 0 |
+| Totaux | LFI 2023 | 217 111 952 | 0 |
+| + | PLF 2024 | 287 122 390 | 0 |
 <!-- /tableau -->
 
 ##### CRÉDITS DE PAIEMENTS
 
-<!-- tableau id=p032-t401 pages=32 -->
+<!-- tableau id=p032-t401 pages=32 lignes="LFI 2023|PLF 2024" -->
 CRÉDITS DE PAIEMENTS
 
-| Action / Sous-action LFI 2023 PLF 2024 | Titre 7 Dépenses d’opérations financières | FdC et AdP attendus |
-| --- | --- | --- |
-| 01 – Prêts résultant de l'exécution d'accords conclus avec les gouvernements étrangers et portant consolidation des dettes de leur pays envers la France | 217 111 952 | 0 |
-|  | 287 122 390 | 0 |
-| Totaux | 217 111 952 | 0 |
-|  | 287 122 390 | 0 |
+| Action / Sous-action |  | Titre 7 Dépenses d’opérations financières | FdC et AdP attendus |
+| --- | --- | --- | --- |
+| 01 – Prêts résultant de l'exécution d'accords conclus avec les gouvernements étrangers et portant consolidation des dettes de leur pays envers la France | LFI 2023 | 217 111 952 | 0 |
+| + | PLF 2024 | 287 122 390 | 0 |
+| Totaux | LFI 2023 | 217 111 952 | 0 |
+| + | PLF 2024 | 287 122 390 | 0 |
 <!-- /tableau -->
 
 <!-- p. 33 -->
@@ -971,28 +969,28 @@ Dans la mesure où les crédits du présent programme complètent les crédits d
 
 ##### AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p039-t265 pages=39 -->
+<!-- tableau id=p039-t265 pages=39 lignes="LFI 2023|PLF 2024" -->
 AUTORISATIONS D'ENGAGEMENT
 
-| Action / Sous-action LFI 2023 PLF 2024 | Titre 7 Dépenses d’opérations financières | FdC et AdP attendus |
-| --- | --- | --- |
-| 01 – Prêts à l'Agence française de développement en vue de favoriser le développement économique et social dans des États étrangers | 0 | 0 |
-|  | 0 | 0 |
-| Totaux | 0 | 0 |
-|  | 0 | 0 |
+| Action / Sous-action |  | Titre 7 Dépenses d’opérations financières | FdC et AdP attendus |
+| --- | --- | --- | --- |
+| 01 – Prêts à l'Agence française de développement en vue de favoriser le développement économique et social dans des États étrangers | LFI 2023 | 0 | 0 |
+| + | PLF 2024 | 0 | 0 |
+| Totaux | LFI 2023 | 0 | 0 |
+| + | PLF 2024 | 0 | 0 |
 <!-- /tableau -->
 
 ##### CRÉDITS DE PAIEMENTS
 
-<!-- tableau id=p039-t401 pages=39 -->
+<!-- tableau id=p039-t401 pages=39 lignes="LFI 2023|PLF 2024" -->
 CRÉDITS DE PAIEMENTS
 
-| Action / Sous-action LFI 2023 PLF 2024 | Titre 7 Dépenses d’opérations financières | FdC et AdP attendus |
-| --- | --- | --- |
-| 01 – Prêts à l'Agence française de développement en vue de favoriser le développement économique et social dans des États étrangers | 150 000 000 | 0 |
-|  | 150 000 000 | 0 |
-| Totaux | 150 000 000 | 0 |
-|  | 150 000 000 | 0 |
+| Action / Sous-action |  | Titre 7 Dépenses d’opérations financières | FdC et AdP attendus |
+| --- | --- | --- | --- |
+| 01 – Prêts à l'Agence française de développement en vue de favoriser le développement économique et social dans des États étrangers | LFI 2023 | 150 000 000 | 0 |
+| + | PLF 2024 | 150 000 000 | 0 |
+| Totaux | LFI 2023 | 150 000 000 | 0 |
+| + | PLF 2024 | 150 000 000 | 0 |
 <!-- /tableau -->
 
 <!-- p. 40 -->
@@ -1164,24 +1162,24 @@ Conformément à l’accord instituant le « Greek Loan Facility » signé le 
 
 ##### AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p047-t265 pages=47 -->
+<!-- tableau id=p047-t265 pages=47 lignes="LFI 2023|PLF 2024" -->
 AUTORISATIONS D'ENGAGEMENT
 
-| Action / Sous-action LFI 2023 PLF 2024 | FdC et AdP attendus |
-| --- | --- |
-| Totaux | 0 |
-|  | 0 |
+| Action / Sous-action |  | FdC et AdP attendus |
+| --- | --- | --- |
+| Totaux | LFI 2023 | 0 |
+| + | PLF 2024 | 0 |
 <!-- /tableau -->
 
 ##### CRÉDITS DE PAIEMENTS
 
-<!-- tableau id=p047-t379 pages=47 -->
+<!-- tableau id=p047-t379 pages=47 lignes="LFI 2023|PLF 2024" -->
 CRÉDITS DE PAIEMENTS
 
-| Action / Sous-action LFI 2023 PLF 2024 | FdC et AdP attendus |
-| --- | --- |
-| Totaux | 0 |
-|  | 0 |
+| Action / Sous-action |  | FdC et AdP attendus |
+| --- | --- | --- |
+| Totaux | LFI 2023 | 0 |
+| + | PLF 2024 | 0 |
 <!-- /tableau -->
 
 ##### PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2023, 2024, 2025 ET 2026

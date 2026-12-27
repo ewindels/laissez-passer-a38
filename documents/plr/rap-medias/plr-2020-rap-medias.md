@@ -1129,13 +1129,13 @@ Le montant estimé des CP 2021 sur engagements non couverts par des paiements a
 
 ### 01 – Relations financières avec l'AFP
 
-<!-- tableau id=p040-t242 pages=40 -->
+<!-- tableau id=p040-t242 pages=40 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 01 – Relations financières avec l'AFP
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 – Relations financières avec l'AFP |  | 135 476 239 | 135 476 239 |  | 135 476 239 | 135 476 239 |
-|  |  | 135 476 239 | 135 476 239 |  | 135 476 239 | 135 476 239 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Relations financières avec l'AFP | Prévision LFI y.c. FdC et AdP |  | 135 476 239 | 135 476 239 |  | 135 476 239 | 135 476 239 |
+| + | Réalisation |  | 135 476 239 | 135 476 239 |  | 135 476 239 | 135 476 239 |
 <!-- /tableau -->
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -1185,13 +1185,13 @@ Un nouveau COM a été signé pour 2019-2023 dans lequel a été acté le rehaus
 
 ### 02 – Aides à la presse
 
-<!-- tableau id=p041-t493 pages=41 -->
+<!-- tableau id=p041-t493 pages=41 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 02 – Aides à la presse
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 02 – Aides à la presse |  | 110 924 325 | 110 924 325 |  | 110 924 325 | 110 924 325 |
-|  |  | 249 643 789 | 249 643 789 |  | 241 877 895 | 241 877 895 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 02 – Aides à la presse | Prévision LFI y.c. FdC et AdP |  | 110 924 325 | 110 924 325 |  | 110 924 325 | 110 924 325 |
+| + | Réalisation |  | 249 643 789 | 249 643 789 |  | 241 877 895 | 241 877 895 |
 <!-- /tableau -->
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -1632,13 +1632,13 @@ En exécution 2020, les crédits consommés au titre du FSEIP se sont élevés r
 
 ### 05 – Soutien aux médias de proximité
 
-<!-- tableau id=p053-t500 pages=53 -->
+<!-- tableau id=p053-t500 pages=53 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 05 – Soutien aux médias de proximité
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 05 – Soutien aux médias de proximité |  | 1 581 660 | 1 581 660 |  | 1 581 660 | 1 581 660 |
-|  |  | 1 526 702 | 1 526 702 |  | 1 511 702 | 1 511 702 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 05 – Soutien aux médias de proximité | Prévision LFI y.c. FdC et AdP |  | 1 581 660 | 1 581 660 |  | 1 581 660 | 1 581 660 |
+| + | Réalisation |  | 1 526 702 | 1 526 702 |  | 1 511 702 | 1 511 702 |
 <!-- /tableau -->
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -2495,13 +2495,13 @@ Le montant prévisionnel des CP 2021 sur engagements non couverts au 31/12/2020,
 
 ### 01 – Livre et lecture
 
-<!-- tableau id=p079-t242 pages=79 -->
+<!-- tableau id=p079-t242 pages=79 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 01 – Livre et lecture
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 – Livre et lecture |  | 273 414 033 | 273 414 033 |  | 286 304 250 | 286 304 250 |
-|  |  | 322 274 490 | 322 274 490 |  | 328 304 505 | 328 304 505 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Livre et lecture | Prévision LFI y.c. FdC et AdP |  | 273 414 033 | 273 414 033 |  | 286 304 250 | 286 304 250 |
+| + | Réalisation |  | 322 274 490 | 322 274 490 |  | 328 304 505 | 328 304 505 |
 <!-- /tableau -->
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -2723,13 +2723,13 @@ Ces crédits correspondent aux subventions d’investissement respectivement ver
 
 ### 02 – Industries culturelles
 
-<!-- tableau id=p085-t175 pages=85 -->
+<!-- tableau id=p085-t175 pages=85 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 02 – Industries culturelles
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 02 – Industries culturelles |  | 23 048 415 | 23 048 415 |  | 23 048 415 | 23 048 415 |
-|  |  | 405 799 147 | 405 799 147 |  | 406 753 576 | 406 753 576 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 02 – Industries culturelles | Prévision LFI y.c. FdC et AdP |  | 23 048 415 | 23 048 415 |  | 23 048 415 | 23 048 415 |
+| + | Réalisation |  | 405 799 147 | 405 799 147 |  | 406 753 576 | 406 753 576 |
 <!-- /tableau -->
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE

@@ -5278,28 +5278,24 @@ Les versements pourront être réalisés progressivement, au fur et à mesure de
 
 ##### AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p161-t266 pages=161 -->
+<!-- tableau id=p161-t266 pages=161 lignes="LFI 2024|PLF 2025" -->
 AUTORISATIONS D'ENGAGEMENT
 
-| Action / Sous-action | FdC et AdP attendus |
-| --- | --- |
-| LFI 2024 |  |
-| PLF 2025 |  |
-| Totaux | 0 |
-|  | 0 |
+| Action / Sous-action |  | FdC et AdP attendus |
+| --- | --- | --- |
+| Totaux | LFI 2024 | 0 |
+| + | PLF 2025 | 0 |
 <!-- /tableau -->
 
 ##### CREDITS DE PAIEMENTS
 
-<!-- tableau id=p161-t376 pages=161 -->
+<!-- tableau id=p161-t376 pages=161 lignes="LFI 2024|PLF 2025" -->
 CREDITS DE PAIEMENTS
 
-| Action / Sous-action | FdC et AdP attendus |
-| --- | --- |
-| LFI 2024 |  |
-| PLF 2025 |  |
-| Totaux | 0 |
-|  | 0 |
+| Action / Sous-action |  | FdC et AdP attendus |
+| --- | --- | --- |
+| Totaux | LFI 2024 | 0 |
+| + | PLF 2025 | 0 |
 <!-- /tableau -->
 
 ##### PRESENTATION DES CREDITS PAR TITRE POUR 2024, 2025, 2026 ET 2027

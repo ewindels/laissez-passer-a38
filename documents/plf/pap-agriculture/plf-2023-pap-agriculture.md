@@ -387,7 +387,8 @@ Indicateur 1.1 : Concours publics à l'agriculture / Excédent brut d'exploitat
 | + | PLF 2023 | 1 427 591 492 | \+41,63 % |  | 1 418 801 448 | \+42,39 % |  |
 | + | Prévision indicative 2024 | 1 330 575 040 | -6,80 % |  | 1 391 829 871 | -1,90 % |  |
 | + | Prévision indicative 2025 | 1 351 399 477 | \+1,57 % |  | 1 391 165 580 | -0,05 % |  |
-| › Titre 7 – Dépenses d’opérations financières | LFI 2022 | 40 035 077 | -100,00 % |  | 40 035 077 | -100,00 % |  |
+| › Titre 7 – Dépenses d’opérations financières | LFI 2022 | 40 035 077 |  |  | 40 035 077 |  |  |
+| + | PLF 2023 |  | -100,00 % |  |  | -100,00 % |  |
 | 206 – Sécurité et qualité sanitaires de l'alimentation | LFI 2022 | 614 173 282 |  | 6 030 600 | 611 297 332 |  | 6 030 600 |
 | + | PLF 2023 | 657 543 796 | \+7,06 % | 8 243 188 | 654 616 346 | \+7,09 % | 8 243 188 |
 | + | Prévision indicative 2024 | 673 377 198 | \+2,41 % | 8 000 000 | 669 449 748 | \+2,27 % | 8 000 000 |
@@ -7436,28 +7437,28 @@ Le taux de 31 % correspond à la moyenne constatée de ce ratio sur les années
 
 ##### AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p201-t263 pages=201 -->
+<!-- tableau id=p201-t263 pages=201 lignes="LFI 2022|PLF 2023" -->
 AUTORISATIONS D'ENGAGEMENT
 
-| Action / Sous-action LFI 2022 PLF 2023 | Titre 6 Dépenses d’intervention | FdC et AdP attendus |
-| --- | --- | --- |
-| 01 – Allègements de cotisations et contributions sociales | 0 | 0 |
-|  | 427 000 000 | 0 |
-| Totaux | 0 | 0 |
-|  | 427 000 000 | 0 |
+| Action / Sous-action |  | Titre 6 Dépenses d’intervention | FdC et AdP attendus |
+| --- | --- | --- | --- |
+| 01 – Allègements de cotisations et contributions sociales | LFI 2022 | 0 | 0 |
+| + | PLF 2023 | 427 000 000 | 0 |
+| Totaux | LFI 2022 | 0 | 0 |
+| + | PLF 2023 | 427 000 000 | 0 |
 <!-- /tableau -->
 
 ##### CRÉDITS DE PAIEMENTS
 
-<!-- tableau id=p201-t398 pages=201 -->
+<!-- tableau id=p201-t398 pages=201 lignes="LFI 2022|PLF 2023" -->
 CRÉDITS DE PAIEMENTS
 
-| Action / Sous-action LFI 2022 PLF 2023 | Titre 6 Dépenses d’intervention | FdC et AdP attendus |
-| --- | --- | --- |
-| 01 – Allègements de cotisations et contributions sociales | 0 | 0 |
-|  | 427 000 000 | 0 |
-| Totaux | 0 | 0 |
-|  | 427 000 000 | 0 |
+| Action / Sous-action |  | Titre 6 Dépenses d’intervention | FdC et AdP attendus |
+| --- | --- | --- | --- |
+| 01 – Allègements de cotisations et contributions sociales | LFI 2022 | 0 | 0 |
+| + | PLF 2023 | 427 000 000 | 0 |
+| Totaux | LFI 2022 | 0 | 0 |
+| + | PLF 2023 | 427 000 000 | 0 |
 <!-- /tableau -->
 
 <!-- p. 202 -->

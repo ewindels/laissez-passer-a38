@@ -2731,13 +2731,13 @@ Ressources propres : au titre de 2010, l’écart entre les produits constatés 
 
 ### DÉPENSES 2010 DE L’OPÉRATEUR PAR DESTINATION
 
-<!-- tableau id=p084-t410 pages=84 unite="(en milliers d’euros)" -->
+<!-- tableau id=p084-t410 pages=84 unite="(en milliers d’euros)" lignes=Prévision|Consommation -->
 Avertissement : Les dépenses 2010 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
 
-| Destination Prévision Consommation | Personnel | Fonctionnement | Intervention | Investissement | Total |
-| --- | --- | --- | --- | --- | --- |
-|  | 20 268 | 3 866 |  | 7 200 | 31 334 |
-|  | 19 264 | 4 358 |  | 3 507 | 27 129 |
+| Destination |  | Personnel | Fonctionnement | Intervention | Investissement | Total |
+| --- | --- | --- | --- | --- | --- | --- |
+|  | Prévision | 20 268 | 3 866 |  | 7 200 | 31 334 |
+| + | Consommation | 19 264 | 4 358 |  | 3 507 | 27 129 |
 <!-- /tableau -->
 
 La différence entre le montant net de la dépense et le montant prévisionnel représente 4 205 K€ et concerne pour l’essentiel le titre 5, et plus précisément l’extension des maisons d’éducation. En effet, suite à deux appels d’offre infructueux et des renégociations avec les candidats, la totalité des crédits n’a pu être engagée en 2010 (les travaux étant de fait décalés de plusieurs mois).
@@ -2812,13 +2812,13 @@ Tableau de financement abrégé (en milliers d’euros)
 
 ### DÉPENSES 2010 DE L’OPÉRATEUR PAR DESTINATION
 
-<!-- tableau id=p086-t179 pages=86 unite="(en milliers d’euros)" -->
+<!-- tableau id=p086-t179 pages=86 unite="(en milliers d’euros)" lignes=Prévision|Consommation -->
 Avertissement : Les dépenses 2010 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
 
-| Destination Prévision Consommation | Personnel | Fonctionnement | Intervention | Investissement | Total |
-| --- | --- | --- | --- | --- | --- |
-|  | 696 | 366 | 0 | 0 | 1 062 |
-|  | 626 | 419 | 0 | 54 | 1 099 |
+| Destination |  | Personnel | Fonctionnement | Intervention | Investissement | Total |
+| --- | --- | --- | --- | --- | --- | --- |
+|  | Prévision | 696 | 366 | 0 | 0 | 1 062 |
+| + | Consommation | 626 | 419 | 0 | 54 | 1 099 |
 <!-- /tableau -->
 
 Comme indiqué dans l’avertissement ci-dessus, le montant des dépenses de fonctionnement est inférieur de 14 000 € à celui indiqué dans le tableau du compte financier 2010 (charges non décaissables : amortissements 2010).

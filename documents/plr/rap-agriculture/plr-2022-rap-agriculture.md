@@ -2239,13 +2239,13 @@ MODEF : 250 762 €
 
 #### ACTION 25 – Protection sociale
 
-<!-- tableau id=p060-t630 pages=60 -->
+<!-- tableau id=p060-t630 pages=60 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 25 – Protection sociale
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 25 – Protection sociale |  | 130 367 110 | 130 367 110 |  | 130 367 110 | 130 367 110 |
-|  |  | 421 624 536 | 421 624 536 |  | 421 576 308 | 421 576 308 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 25 – Protection sociale | Prévision LFI y.c. FdC et AdP |  | 130 367 110 | 130 367 110 |  | 130 367 110 | 130 367 110 |
+| + | Réalisation |  | 421 624 536 | 421 624 536 |  | 421 576 308 | 421 576 308 |
 <!-- /tableau -->
 
 Cette action vise à soutenir les entreprises et exploitations agricoles par la mise en œuvre de mesures d’exonération de charges sociales, en particulier l’exonération des cotisations sociales pour l’emploi de salariés saisonniers.
@@ -2738,13 +2738,13 @@ Une dotation en fonds propres a été octroyée à l’établissement. Se réfé
 
 #### ACTION 28 – Pêche et aquaculture
 
-<!-- tableau id=p071-t161 pages=71 -->
+<!-- tableau id=p071-t161 pages=71 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 28 – Pêche et aquaculture
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 28 – Pêche et aquaculture |  | 47 897 188 | 47 897 188 |  | 47 906 757 | 47 906 757 |
-|  |  | 99 099 245 | 99 099 245 |  | 101 886 827 | 101 886 827 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 28 – Pêche et aquaculture | Prévision LFI y.c. FdC et AdP |  | 47 897 188 | 47 897 188 |  | 47 906 757 | 47 906 757 |
+| + | Réalisation |  | 99 099 245 | 99 099 245 |  | 101 886 827 | 101 886 827 |
 <!-- /tableau -->
 
 Avec une consommation de 99 099 245 € en AE et 101 886 827 € en CP, l’action 28 affiche une surconsommation de 51 202 057 € en AE et 53 980 070 € en CP par rapport aux montants des crédits LFI 2022.
@@ -5258,13 +5258,13 @@ Les dépenses de personnel s’inscrivent en hausse de 7,6 M€ par rapport à 
 
 ##### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p124-t327 pages=124 unite="(en milliers d'euros)" -->
+<!-- tableau id=p124-t327 pages=124 unite="(en milliers d'euros)" lignes="Budget initial|Compte financier *" -->
 DÉPENSES PAR DESTINATION
 
-| Destination Budget initial Compte financier * | Personnel | Fonctionnement | Intervention | Investissement | Total |
-| --- | --- | --- | --- | --- | --- |
-| Total | 0 | 0 | 0 | 0 | 0 |
-|  | 0 | 0 | 0 | 0 | 0 |
+| Destination |  | Personnel | Fonctionnement | Intervention | Investissement | Total |
+| --- | --- | --- | --- | --- | --- | --- |
+| Total | Budget initial | 0 | 0 | 0 | 0 | 0 |
+| + | Compte financier * | 0 | 0 | 0 | 0 | 0 |
 
 * Soumis à l'approbation du conseil d'administration
 <!-- /tableau -->
@@ -6570,13 +6570,13 @@ Enfin, ce sont des conventions relatives à la réalisation de diverses études 
 
 #### ACTION 02 – Santé et protection des animaux
 
-<!-- tableau id=p159-t161 pages=159 -->
+<!-- tableau id=p159-t161 pages=159 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 02 – Santé et protection des animaux
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 02 – Santé et protection des animaux |  | 117 871 370 | 117 871 370 |  | 115 728 952 | 115 728 952 |
-|  |  | 333 803 479 | 333 803 479 |  | 325 890 007 | 325 890 007 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 02 – Santé et protection des animaux | Prévision LFI y.c. FdC et AdP |  | 117 871 370 | 117 871 370 |  | 115 728 952 | 115 728 952 |
+| + | Réalisation |  | 333 803 479 | 333 803 479 |  | 325 890 007 | 325 890 007 |
 <!-- /tableau -->
 
 L’action 2 du programme 206 fait état d’une surconsommation par rapport à la LFI sur l’ensemble des activités. Cette surconsommation s’explique notamment par les deux épisodes successifs d’influenza aviaire hautement pathogène (IAHP) de 2021-2022 et 2022-2023.
@@ -6890,13 +6890,13 @@ Aucune dépense d’opérations financières exécutée en 2022 sur l’action 2
 
 #### ACTION 03 – Sécurité sanitaire de l'alimentation
 
-<!-- tableau id=p167-t298 pages=167 -->
+<!-- tableau id=p167-t298 pages=167 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 03 – Sécurité sanitaire de l'alimentation
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 03 – Sécurité sanitaire de l'alimentation |  | 24 722 635 | 24 722 635 |  | 24 171 463 | 24 171 463 |
-|  |  | 24 903 135 | 24 903 135 |  | 25 848 153 | 25 848 153 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 03 – Sécurité sanitaire de l'alimentation | Prévision LFI y.c. FdC et AdP |  | 24 722 635 | 24 722 635 |  | 24 171 463 | 24 171 463 |
+| + | Réalisation |  | 24 903 135 | 24 903 135 |  | 25 848 153 | 25 848 153 |
 <!-- /tableau -->
 
 ##### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -7016,13 +7016,13 @@ Les conventions de subvention ont eu pour objet de soutenir :
 
 #### ACTION 04 – Actions transversales
 
-<!-- tableau id=p170-t535 pages=170 -->
+<!-- tableau id=p170-t535 pages=170 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 04 – Actions transversales
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 04 – Actions transversales |  | 86 651 748 | 86 651 748 |  | 86 703 248 | 86 703 248 |
-|  |  | 76 098 883 | 76 098 883 |  | 76 857 219 | 76 857 219 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 04 – Actions transversales | Prévision LFI y.c. FdC et AdP |  | 86 651 748 | 86 651 748 |  | 86 703 248 | 86 703 248 |
+| + | Réalisation |  | 76 098 883 | 76 098 883 |  | 76 857 219 | 76 857 219 |
 <!-- /tableau -->
 
 La consommation totale sur cette action s’élève à 76 098 883 € en AE et 76 857 219 € en CP, contre 86,65 M€ en AE et 86,70 M€ en CP budgétés en LFI. On observe donc une sous-consommation qui s’explique principalement par :
@@ -9226,13 +9226,13 @@ Les principaux postes concernés sont :
 
 #### ACTION 01 – Moyens de l'administration centrale
 
-<!-- tableau id=p223-t213 pages=223 -->
+<!-- tableau id=p223-t213 pages=223 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 01 – Moyens de l'administration centrale
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 – Moyens de l'administration centrale | 192 324 577 | 30 108 159 | 222 432 736 | 192 324 577 | 25 603 817 | 217 928 394 |
-|  | 177 402 795 | 32 455 736 | 209 858 531 | 177 402 795 | 29 055 957 | 206 458 752 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Moyens de l'administration centrale | Prévision LFI y.c. FdC et AdP | 192 324 577 | 30 108 159 | 222 432 736 | 192 324 577 | 25 603 817 | 217 928 394 |
+| + | Réalisation | 177 402 795 | 32 455 736 | 209 858 531 | 177 402 795 | 29 055 957 | 206 458 752 |
 <!-- /tableau -->
 
 L’action 1 « Moyens de l’administration centrale » regroupe les postes de dépenses relatifs à l’action sanitaire et sociale de l’ensemble des personnels du ministère, au programme national de formation et, pour ce qui relève des services centraux, à la formation continue, aux loyers et charges de l’administration centrale et aux dépenses de fonctionnement courant des services.
@@ -9577,13 +9577,13 @@ Ces dépenses représentent 2 % du total de l’exécution de la sous-action «
 
 #### ACTION 04 – Moyens communs
 
-<!-- tableau id=p230-t431 pages=230 -->
+<!-- tableau id=p230-t431 pages=230 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 04 – Moyens communs
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 04 – Moyens communs | 36 461 111 | 46 423 467 | 82 884 578 | 36 461 111 | 39 921 027 | 76 382 138 |
-|  | 37 705 037 | 33 917 875 | 71 622 912 | 37 705 037 | 29 516 688 | 67 221 726 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 04 – Moyens communs | Prévision LFI y.c. FdC et AdP | 36 461 111 | 46 423 467 | 82 884 578 | 36 461 111 | 39 921 027 | 76 382 138 |
+| + | Réalisation | 37 705 037 | 33 917 875 | 71 622 912 | 37 705 037 | 29 516 688 | 67 221 726 |
 <!-- /tableau -->
 
 L’action 4 « Moyen communs » correspond aux moyens mis à disposition de l’ensemble de la communauté de travail du ministère de l’agriculture et de la souveraineté alimentaire.

@@ -1429,13 +1429,13 @@ Le travail d’apurement entrepris ces dernières années, notamment sur certain
 
 ### 01 – Soutien aux entreprises
 
-<!-- tableau id=p041-t242 pages=41 -->
+<!-- tableau id=p041-t242 pages=41 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 01 – Soutien aux entreprises
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 – Soutien aux entreprises |  | 1 468 057 887 | 1 468 057 887 |  | 1 468 057 887 | 1 468 057 887 |
-|  |  | 1 435 001 629 | 1 435 001 629 |  | 1 435 115 668 | 1 435 115 668 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Soutien aux entreprises | Prévision LFI y.c. FdC et AdP |  | 1 468 057 887 | 1 468 057 887 |  | 1 468 057 887 | 1 468 057 887 |
+| + | Réalisation |  | 1 435 001 629 | 1 435 001 629 |  | 1 435 115 668 | 1 435 115 668 |
 <!-- /tableau -->
 
 Cette action porte l’ensemble des dispositifs d’exonérations de cotisations sociales patronales (y compris sur les périmètres de l’assurance chômage et de la retraire complémentaire) en outre-mer compensés par des crédits budgétaires. Le financement est identique en AE et CP.
@@ -1974,13 +1974,13 @@ Par ailleurs, 34 968 € en AE et 23 874 € en CP ont été consommés au t
 
 ### 04 – Financement de l'économie
 
-<!-- tableau id=p053-t636 pages=53 -->
+<!-- tableau id=p053-t636 pages=53 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 04 – Financement de l'économie
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 04 – Financement de l'économie |  | 24 302 576 | 24 302 576 |  | 23 014 576 | 23 014 576 |
-|  |  | 32 052 975 | 32 052 975 |  | 32 646 781 | 32 646 781 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 04 – Financement de l'économie | Prévision LFI y.c. FdC et AdP |  | 24 302 576 | 24 302 576 |  | 23 014 576 | 23 014 576 |
+| + | Réalisation |  | 32 052 975 | 32 052 975 |  | 32 646 781 | 32 646 781 |
 <!-- /tableau -->
 
 Après retraitement des données et rectification des erreurs d'imputation, le montant des engagements et paiements de l'année 2020 sur l'action 4 s'établit à 32 823 688 € en AE et 32 760 820 € en CP.
@@ -3346,13 +3346,13 @@ Les restes à payer progressent par rapport à l’exercice précédent de 3 %.
 
 ### 01 – Logement
 
-<!-- tableau id=p092-t242 pages=92 -->
+<!-- tableau id=p092-t242 pages=92 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 01 – Logement
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 – Logement |  | 206 620 100 | 206 620 100 |  | 181 903 765 | 181 903 765 |
-|  |  | 182 517 084 | 182 517 084 |  | 179 334 531 | 179 334 531 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Logement | Prévision LFI y.c. FdC et AdP |  | 206 620 100 | 206 620 100 |  | 181 903 765 | 181 903 765 |
+| + | Réalisation |  | 182 517 084 | 182 517 084 |  | 179 334 531 | 179 334 531 |
 <!-- /tableau -->
 
 L'exécution 2020 de l’action n°01 comprend des opérations nouvelles sur AE de l'année qui se sont élevées à 217,9 M€ d'AE et des nettoyages d'opérations anciennes à hauteur de 35 M€ qui réduisent donc d’autant l'exécution issue de Chorus. Ces nettoyages ont été mis en œuvre en vue d’une meilleure maîtrise des restes à payer.
@@ -3606,13 +3606,13 @@ Dans la continuité de l’exercice 2019, et conformément au projet annuel de p
 
 ### 02 – Aménagement du territoire
 
-<!-- tableau id=p099-t164 pages=99 -->
+<!-- tableau id=p099-t164 pages=99 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 02 – Aménagement du territoire
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 02 – Aménagement du territoire |  | 197 128 770 | 197 128 770 |  | 162 121 267 | 162 121 267 |
-|  |  | 181 762 316 | 181 762 316 |  | 137 100 008 | 137 100 008 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 02 – Aménagement du territoire | Prévision LFI y.c. FdC et AdP |  | 197 128 770 | 197 128 770 |  | 162 121 267 | 162 121 267 |
+| + | Réalisation |  | 181 762 316 | 181 762 316 |  | 137 100 008 | 137 100 008 |
 <!-- /tableau -->
 
 L’exécution 2020 en AE de l’action 2 comprend des opérations nouvelles sur AE de l’année qui se sont élevées à 211,3 M€ d’AE et des nettoyages d’anciennes opérations à hauteur de 29,5 M€ qui réduisent donc l’exécution issue de Chorus. Ces nettoyages ont été mis en œuvre dans l’objectif de disposer d’une vision plus réaliste du stock d’engagement de l’État et ainsi réduire les restes à payer. Ces nettoyages correspondent à la clôture d’opérations anciennes des précédents CPER qui ont connu une exécution en deçà de la prévision.
@@ -4022,13 +4022,13 @@ Par ailleurs, du fait de l’échouage massif d’algues sargasses dans les Anti
 
 ### 03 – Continuité territoriale
 
-<!-- tableau id=p107-t557 pages=107 -->
+<!-- tableau id=p107-t557 pages=107 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 03 – Continuité territoriale
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 03 – Continuité territoriale |  | 43 487 485 | 43 487 485 |  | 43 787 485 | 43 787 485 |
-|  |  | 33 541 527 | 33 541 527 |  | 31 478 553 | 31 478 553 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 03 – Continuité territoriale | Prévision LFI y.c. FdC et AdP |  | 43 487 485 | 43 487 485 |  | 43 787 485 | 43 787 485 |
+| + | Réalisation |  | 33 541 527 | 33 541 527 |  | 31 478 553 | 31 478 553 |
 <!-- /tableau -->
 
 Après retraitement des AE antérieures clôturées et correction des erreurs d’imputation, le montant total de la consommation sur l’action 3 s’élève à 33 590 782 € en AE et 31 384 003 € en CP
@@ -4434,13 +4434,13 @@ Autres actions jeunesses et sports financées en 2019 : 0,32 M€ pour le terr
 
 ### 06 – Collectivités territoriales
 
-<!-- tableau id=p117-t164 pages=117 -->
+<!-- tableau id=p117-t164 pages=117 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 06 – Collectivités territoriales
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 06 – Collectivités territoriales |  | 171 616 048 | 171 616 048 |  | 144 201 122 | 144 201 122 |
-|  |  | 154 908 674 | 154 908 674 |  | 149 447 575 | 149 447 575 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 06 – Collectivités territoriales | Prévision LFI y.c. FdC et AdP |  | 171 616 048 | 171 616 048 |  | 144 201 122 | 144 201 122 |
+| + | Réalisation |  | 154 908 674 | 154 908 674 |  | 149 447 575 | 149 447 575 |
 <!-- /tableau -->
 
 L’exécution 2020 en AE de l’action 6 comprend les engagements réalisés sur l’année à hauteur de 170 371 404 € et des retraits d’engagements à hauteur de 15 088 991 € qui réduisent d’autant l’exécution issue de Chorus.

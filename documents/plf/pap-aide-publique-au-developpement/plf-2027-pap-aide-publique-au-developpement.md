@@ -232,7 +232,8 @@ Cet indicateur se mesure selon la moyenne des frais généraux consolidés au p�
 | + | PLF 2027 | 234 421 635 | -17,36 % |  | 234 421 635 | -17,36 % |  |
 | › 10-01 – Action humanitaire bilatérale | LFI 2026 | 235 421 635 |  |  | 235 421 635 |  |  |
 | + | PLF 2027 | 234 421 635 | -0,42 % |  | 234 421 635 | -0,42 % |  |
-| › 10-02 – Action humanitaire multilatérale | LFI 2026 | 48 242 138 | -100,00 % |  | 48 242 138 | -100,00 % |  |
+| › 10-02 – Action humanitaire multilatérale | LFI 2026 | 48 242 138 |  |  | 48 242 138 |  |  |
+| + | PLF 2027 |  | -100,00 % |  |  | -100,00 % |  |
 | 370 – Restitution des « biens mal acquis » | PLF 2027 | 22 000 000 |  |  |  |  |  |
 | 01 – BMA Coopération bilatérale | PLF 2027 | 22 000 000 |  |  |  |  |  |
 | 384 – Fonds de solidarité pour le développement | LFI 2026 | 1 843 685 704 |  |  | 738 000 000 |  |  |
@@ -1352,28 +1353,28 @@ La dotation de l’Agence transitera par le compte d’affectation spéciale « 
 
 ##### AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p059-t267 pages=59 -->
+<!-- tableau id=p059-t267 pages=59 lignes="LFI 2026|PLF 2027" -->
 AUTORISATIONS D'ENGAGEMENT
 
-| Action / Sous-action › LFI 2026 › PLF 2027 | Titre 3 › Dépenses de fonctionnement | Titre 7 › Dépenses d’opérations financières | Total | FdC et AdP attendus |
-| --- | --- | --- | --- | --- |
-| 01 – Renforcement des fonds propres de l'Agence française de développement | 0 | 100 000 000 | 100 000 000 | 0 |
-|  | 0 | 115 000 000 | 115 000 000 | 0 |
-| Totaux | 0 | 100 000 000 | 100 000 000 | 0 |
-|  | 0 | 115 000 000 | 115 000 000 | 0 |
+| Action / Sous-action |  | Titre 3 › Dépenses de fonctionnement | Titre 7 › Dépenses d’opérations financières | Total | FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- |
+| 01 – Renforcement des fonds propres de l'Agence française de développement | LFI 2026 | 0 | 100 000 000 | 100 000 000 | 0 |
+| + | PLF 2027 | 0 | 115 000 000 | 115 000 000 | 0 |
+| Totaux | LFI 2026 | 0 | 100 000 000 | 100 000 000 | 0 |
+| + | PLF 2027 | 0 | 115 000 000 | 115 000 000 | 0 |
 <!-- /tableau -->
 
 ##### CRÉDITS DE PAIEMENTS
 
-<!-- tableau id=p059-t400 pages=59 -->
+<!-- tableau id=p059-t400 pages=59 lignes="LFI 2026|PLF 2027" -->
 CRÉDITS DE PAIEMENTS
 
-| Action / Sous-action › LFI 2026 › PLF 2027 | Titre 3 › Dépenses de fonctionnement | Titre 7 › Dépenses d’opérations financières | Total | FdC et AdP attendus |
-| --- | --- | --- | --- | --- |
-| 01 – Renforcement des fonds propres de l'Agence française de développement | 0 | 100 000 000 | 100 000 000 | 0 |
-|  | 0 | 115 000 000 | 115 000 000 | 0 |
-| Totaux | 0 | 100 000 000 | 100 000 000 | 0 |
-|  | 0 | 115 000 000 | 115 000 000 | 0 |
+| Action / Sous-action |  | Titre 3 › Dépenses de fonctionnement | Titre 7 › Dépenses d’opérations financières | Total | FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- |
+| 01 – Renforcement des fonds propres de l'Agence française de développement | LFI 2026 | 0 | 100 000 000 | 100 000 000 | 0 |
+| + | PLF 2027 | 0 | 115 000 000 | 115 000 000 | 0 |
+| Totaux | LFI 2026 | 0 | 100 000 000 | 100 000 000 | 0 |
+| + | PLF 2027 | 0 | 115 000 000 | 115 000 000 | 0 |
 <!-- /tableau -->
 
 <!-- p. 60 -->
@@ -2862,32 +2863,28 @@ Une lettre d’intention, à cet égard, a été signée lors du déplacement du
 
 ##### AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p114-t267 pages=114 -->
+<!-- tableau id=p114-t267 pages=114 lignes="LFI 2026|PLF 2027" -->
 AUTORISATIONS D'ENGAGEMENT
 
-| Action / Sous-action | Titre 6 › Dépenses d’intervention | FdC et AdP attendus |
-| --- | --- | --- |
-| LFI 2026 |  |  |
-| PLF 2027 |  |  |
-| 01 – BMA Cooperation bilatérale | 0 | 0 |
-|  | 22 000 000 | 0 |
-| Totaux | 0 | 0 |
-|  | 22 000 000 | 0 |
+| Action / Sous-action |  | Titre 6 › Dépenses d’intervention | FdC et AdP attendus |
+| --- | --- | --- | --- |
+| 01 – BMA Cooperation bilatérale | LFI 2026 | 0 | 0 |
+| + | PLF 2027 | 22 000 000 | 0 |
+| Totaux | LFI 2026 | 0 | 0 |
+| + | PLF 2027 | 22 000 000 | 0 |
 <!-- /tableau -->
 
 ##### CRÉDITS DE PAIEMENTS
 
-<!-- tableau id=p114-t398 pages=114 -->
+<!-- tableau id=p114-t398 pages=114 lignes="LFI 2026|PLF 2027" -->
 CRÉDITS DE PAIEMENTS
 
-| Action / Sous-action | Titre 6 › Dépenses d’intervention | FdC et AdP attendus |
-| --- | --- | --- |
-| LFI 2026 |  |  |
-| PLF 2027 |  |  |
-| 01 – BMA Cooperation bilatérale | 0 | 0 |
-|  | 0 | 0 |
-| Totaux | 0 | 0 |
-|  | 0 | 0 |
+| Action / Sous-action |  | Titre 6 › Dépenses d’intervention | FdC et AdP attendus |
+| --- | --- | --- | --- |
+| 01 – BMA Cooperation bilatérale | LFI 2026 | 0 | 0 |
+| + | PLF 2027 | 0 | 0 |
+| Totaux | LFI 2026 | 0 | 0 |
+| + | PLF 2027 | 0 | 0 |
 <!-- /tableau -->
 
 <!-- p. 115 -->
@@ -3074,32 +3071,28 @@ Eu égard aux conséquences environnementales majeures associées, ce programme 
 
 ##### AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p124-t267 pages=124 -->
+<!-- tableau id=p124-t267 pages=124 lignes="LFI 2026|PLF 2027" -->
 AUTORISATIONS D'ENGAGEMENT
 
-| Action / Sous-action | Titre 6 › Dépenses d’intervention | FdC et AdP attendus |
-| --- | --- | --- |
-| LFI 2026 |  |  |
-| PLF 2027 |  |  |
-| 01 – Fonds de solidarité pour le développement | 1 843 685 704 | 0 |
-|  | 887 151 885 | 0 |
-| Totaux | 1 843 685 704 | 0 |
-|  | 887 151 885 | 0 |
+| Action / Sous-action |  | Titre 6 › Dépenses d’intervention | FdC et AdP attendus |
+| --- | --- | --- | --- |
+| 01 – Fonds de solidarité pour le développement | LFI 2026 | 1 843 685 704 | 0 |
+| + | PLF 2027 | 887 151 885 | 0 |
+| Totaux | LFI 2026 | 1 843 685 704 | 0 |
+| + | PLF 2027 | 887 151 885 | 0 |
 <!-- /tableau -->
 
 ##### CRÉDITS DE PAIEMENTS
 
-<!-- tableau id=p124-t398 pages=124 -->
+<!-- tableau id=p124-t398 pages=124 lignes="LFI 2026|PLF 2027" -->
 CRÉDITS DE PAIEMENTS
 
-| Action / Sous-action | Titre 6 › Dépenses d’intervention | FdC et AdP attendus |
-| --- | --- | --- |
-| LFI 2026 |  |  |
-| PLF 2027 |  |  |
-| 01 – Fonds de solidarité pour le développement | 738 000 000 | 0 |
-|  | 738 000 000 | 0 |
-| Totaux | 738 000 000 | 0 |
-|  | 738 000 000 | 0 |
+| Action / Sous-action |  | Titre 6 › Dépenses d’intervention | FdC et AdP attendus |
+| --- | --- | --- | --- |
+| 01 – Fonds de solidarité pour le développement | LFI 2026 | 738 000 000 | 0 |
+| + | PLF 2027 | 738 000 000 | 0 |
+| Totaux | LFI 2026 | 738 000 000 | 0 |
+| + | PLF 2027 | 738 000 000 | 0 |
 <!-- /tableau -->
 
 <!-- p. 125 -->

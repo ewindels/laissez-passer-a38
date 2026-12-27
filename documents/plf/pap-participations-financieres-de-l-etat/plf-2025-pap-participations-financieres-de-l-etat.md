@@ -1274,28 +1274,28 @@ En tenant compte désormais des recettes disponibles résultant de l’abondemen
 
 ##### AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p053-t266 pages=53 -->
+<!-- tableau id=p053-t266 pages=53 lignes="LFI 2024|PLF 2025" -->
 AUTORISATIONS D'ENGAGEMENT
 
-| Action / Sous-action LFI 2024 PLF 2025 | Titre 7 Dépenses d’opérations financières | FdC et AdP attendus |
-| --- | --- | --- |
-| 01 – Désendettement de l'État ou d'établissements publics de l'État | 6 474 951 599 | 0 |
-|  | 5 153 480 084 | 0 |
-| Totaux | 6 474 951 599 | 0 |
-|  | 5 153 480 084 | 0 |
+| Action / Sous-action |  | Titre 7 Dépenses d’opérations financières | FdC et AdP attendus |
+| --- | --- | --- | --- |
+| 01 – Désendettement de l'État ou d'établissements publics de l'État | LFI 2024 | 6 474 951 599 | 0 |
+| + | PLF 2025 | 5 153 480 084 | 0 |
+| Totaux | LFI 2024 | 6 474 951 599 | 0 |
+| + | PLF 2025 | 5 153 480 084 | 0 |
 <!-- /tableau -->
 
 ##### CREDITS DE PAIEMENTS
 
-<!-- tableau id=p053-t398 pages=53 -->
+<!-- tableau id=p053-t398 pages=53 lignes="LFI 2024|PLF 2025" -->
 CREDITS DE PAIEMENTS
 
-| Action / Sous-action LFI 2024 PLF 2025 | Titre 7 Dépenses d’opérations financières | FdC et AdP attendus |
-| --- | --- | --- |
-| 01 – Désendettement de l'État ou d'établissements publics de l'État | 6 474 951 599 | 0 |
-|  | 5 153 480 084 | 0 |
-| Totaux | 6 474 951 599 | 0 |
-|  | 5 153 480 084 | 0 |
+| Action / Sous-action |  | Titre 7 Dépenses d’opérations financières | FdC et AdP attendus |
+| --- | --- | --- | --- |
+| 01 – Désendettement de l'État ou d'établissements publics de l'État | LFI 2024 | 6 474 951 599 | 0 |
+| + | PLF 2025 | 5 153 480 084 | 0 |
+| Totaux | LFI 2024 | 6 474 951 599 | 0 |
+| + | PLF 2025 | 5 153 480 084 | 0 |
 <!-- /tableau -->
 
 <!-- p. 54 -->

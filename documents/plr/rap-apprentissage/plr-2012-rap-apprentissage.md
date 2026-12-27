@@ -275,34 +275,32 @@ Ce programme a pour objet de compenser les disparités de taxe d’apprentissage
 
 ### 2012 / AUTORISATIONS D’ENGAGEMENT
 
-<!-- tableau id=p017-t254 pages=17 -->
+<!-- tableau id=p017-t254 pages=17 lignes="Prévision LFI 2012|Consommation 2012" -->
 2012 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI 2012 Consommation 2012 |  | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP prévus en LFI |
-| --- | --- | --- | --- |
-| 01 | Péréquation des disparités de la | 200 000 000 | 200 000 000 |
-|  | taxe d’apprentissage | 200 000 000 |  |
-| Total des AE prévues en LFI |  | 200 000 000 | 200 000 000 |
-| Ouvertures par voie de FDC et ADP |  |  |  |
-| Ouvertures / annulations (hors FDC et ADP) |  |  |  |
-| Total des AE ouvertes |  | 200 000 000 |  |
-| Total des AE consommées |  | 200 000 000 |  |
+| Numéro et intitulé de l’action / sous-action |  |  | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP prévus en LFI |
+| --- | --- | --- | --- | --- |
+| 01 | Péréquation des disparités de la taxe d’apprentissage | Prévision LFI 2012 | 200 000 000 | 200 000 000 |
+| + |  | Consommation 2012 | 200 000 000 |  |
+| Total des AE prévues en LFI |  |  | 200 000 000 | 200 000 000 |
+| Ouvertures par voie de FDC et ADP Ouvertures / annulations (hors FDC et ADP) |  |  |  |  |
+| Total des AE ouvertes |  |  | 200 000 000 |  |
+| Total des AE consommées |  |  | 200 000 000 |  |
 <!-- /tableau -->
 
 ### 2012 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p017-t439 pages=17 -->
+<!-- tableau id=p017-t439 pages=17 lignes="Prévision LFI 2012|Consommation 2012" -->
 2012 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI 2012 Consommation 2012 |  | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP prévus en LFI |
-| --- | --- | --- | --- |
-| 01 | Péréquation des disparités de la | 200 000 000 | 200 000 000 |
-|  | taxe d’apprentissage | 200 000 000 |  |
-| Total des CP prévus en LFI |  | 200 000 000 | 200 000 000 |
-| Ouvertures par voie de FDC et ADP |  |  |  |
-| Ouvertures / annulations (hors FDC et ADP) |  |  |  |
-| Total des CP ouverts |  | 200 000 000 |  |
-| Total des CP consommés |  | 200 000 000 |  |
+| Numéro et intitulé de l’action / sous-action |  |  | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP prévus en LFI |
+| --- | --- | --- | --- | --- |
+| 01 | Péréquation des disparités de la taxe d’apprentissage | Prévision LFI 2012 | 200 000 000 | 200 000 000 |
+| + |  | Consommation 2012 | 200 000 000 |  |
+| Total des CP prévus en LFI |  |  | 200 000 000 | 200 000 000 |
+| Ouvertures par voie de FDC et ADP Ouvertures / annulations (hors FDC et ADP) |  |  |  |  |
+| Total des CP ouverts |  |  | 200 000 000 |  |
+| Total des CP consommés |  |  | 200 000 000 |  |
 <!-- /tableau -->
 
 <!-- p. 18 -->
@@ -367,18 +365,18 @@ PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
 ### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-<!-- tableau id=p020-t221 pages=20 -->
+<!-- tableau id=p020-t221 pages=20 lignes="Prévision LFI|Consommation" -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI Consommation |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Péréquation des disparités de la |  | 200 000 000 | 200 000 000 |  | 200 000 000 | 200 000 000 |
-|  | taxe d’apprentissage |  | 200 000 000 | 200 000 000 |  | 200 000 000 | 200 000 000 |
-| Total des crédits prévus en LFI |  |  | 200 000 000 | 200 000 000 |  | 200 000 000 | 200 000 000 |
-| Ouvertures / annulations y.c. FDC et ADP |  |  |  |  |  |  |  |
-| Total des crédits ouverts |  |  | 200 000 000 | 200 000 000 |  | 200 000 000 | 200 000 000 |
-| Total des crédits consommés |  |  | 200 000 000 | 200 000 000 |  | 200 000 000 | 200 000 000 |
-| Crédits ouverts - crédits consommés |  |  | 0 | 0 |  | 0 | 0 |
+| Numéro et intitulé de l’action / sous-action |  |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 | Péréquation des disparités de la taxe d’apprentissage | Prévision LFI |  | 200 000 000 | 200 000 000 |  | 200 000 000 | 200 000 000 |
+| + |  | Consommation |  | 200 000 000 | 200 000 000 |  | 200 000 000 | 200 000 000 |
+| Total des crédits prévus en LFI |  |  |  | 200 000 000 | 200 000 000 |  | 200 000 000 | 200 000 000 |
+| Ouvertures / annulations y.c. FDC et ADP |  |  |  |  |  |  |  |  |
+| Total des crédits ouverts |  |  |  | 200 000 000 | 200 000 000 |  | 200 000 000 | 200 000 000 |
+| Total des crédits consommés |  |  |  | 200 000 000 | 200 000 000 |  | 200 000 000 | 200 000 000 |
+| Crédits ouverts - crédits consommés |  |  |  | 0 | 0 |  | 0 | 0 |
 <!-- /tableau -->
 
 (*) hors FDC et ADP pour les montants de la LFI

@@ -609,34 +609,34 @@ Les recettes de publicité et de parrainage s’établissaient en reprévision d
 
 ### 2013 / AUTORISATIONS D’ENGAGEMENT
 
-<!-- tableau id=p027-t254 pages=27 -->
+<!-- tableau id=p027-t254 pages=27 lignes="Prévision LFI 2013|Consommation 2013" -->
 2013 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI 2013 Consommation 2013 |  | Titre 7 Dépenses d’opérations financières | Total y.c. FDC et ADP prévus en LFI |
-| --- | --- | --- | --- |
-| 01 | France Télévisions | 2 293 114 973 | 2 293 114 973 |
-|  |  | 2 300 364 073 |  |
-| Total des AE prévues en LFI |  | 2 293 114 973 | 2 293 114 973 |
-| Ouvertures par voie de FDC et ADP |  |  |  |
-| Ouvertures / annulations (hors FDC et ADP) |  | \+7 249 100 |  |
-| Total des AE ouvertes |  | 2 300 364 073 |  |
-| Total des AE consommées |  | 2 300 364 073 |  |
+| Numéro et intitulé de l’action / sous-action |  |  | Titre 7 Dépenses d’opérations financières | Total y.c. FDC et ADP prévus en LFI |
+| --- | --- | --- | --- | --- |
+| 01 | France Télévisions | Prévision LFI 2013 | 2 293 114 973 | 2 293 114 973 |
+| + |  | Consommation 2013 | 2 300 364 073 |  |
+| Total des AE prévues en LFI |  |  | 2 293 114 973 | 2 293 114 973 |
+| Ouvertures par voie de FDC et ADP |  |  |  |  |
+| Ouvertures / annulations (hors FDC et ADP) |  |  | \+7 249 100 |  |
+| Total des AE ouvertes |  |  | 2 300 364 073 |  |
+| Total des AE consommées |  |  | 2 300 364 073 |  |
 <!-- /tableau -->
 
 ### 2013 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p027-t439 pages=27 -->
+<!-- tableau id=p027-t439 pages=27 lignes="Prévision LFI 2013|Consommation 2013" -->
 2013 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI 2013 Consommation 2013 |  | Titre 7 Dépenses d’opérations financières | Total y.c. FDC et ADP prévus en LFI |
-| --- | --- | --- | --- |
-| 01 | France Télévisions | 2 293 114 973 | 2 293 114 973 |
-|  |  | 2 300 364 073 |  |
-| Total des CP prévus en LFI |  | 2 293 114 973 | 2 293 114 973 |
-| Ouvertures par voie de FDC et ADP |  |  |  |
-| Ouvertures / annulations (hors FDC et ADP) |  | \+7 249 100 |  |
-| Total des CP ouverts |  | 2 300 364 073 |  |
-| Total des CP consommés |  | 2 300 364 073 |  |
+| Numéro et intitulé de l’action / sous-action |  |  | Titre 7 Dépenses d’opérations financières | Total y.c. FDC et ADP prévus en LFI |
+| --- | --- | --- | --- | --- |
+| 01 | France Télévisions | Prévision LFI 2013 | 2 293 114 973 | 2 293 114 973 |
+| + |  | Consommation 2013 | 2 300 364 073 |  |
+| Total des CP prévus en LFI |  |  | 2 293 114 973 | 2 293 114 973 |
+| Ouvertures par voie de FDC et ADP |  |  |  |  |
+| Ouvertures / annulations (hors FDC et ADP) |  |  | \+7 249 100 |  |
+| Total des CP ouverts |  |  | 2 300 364 073 |  |
+| Total des CP consommés |  |  | 2 300 364 073 |  |
 <!-- /tableau -->
 
 <!-- p. 28 -->
@@ -646,32 +646,28 @@ Les recettes de publicité et de parrainage s’établissaient en reprévision d
 
 ### 2012 / AUTORISATIONS D’ENGAGEMENT
 
-<!-- tableau id=p028-t255 pages=28 -->
+<!-- tableau id=p028-t255 pages=28 lignes="Prévision LFI 2012|Consommation 2012" -->
 2012 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | + | Titre 7 › Dépenses d’opérations financières | Total y.c. FDC et ADP |
-| --- | --- | --- | --- |
-| Prévision LFI 2012 |  |  |  |
-| Consommation 2012 |  |  |  |
-| 01 | France Télévisions | 2 131 399 421 | 2 131 399 421 |
-|  |  | 2 135 483 421 | 2 135 483 421 |
-| Total des AE prévues en LFI |  | 2 131 399 421 | 2 131 399 421 |
-| Total des AE consommées |  | 2 135 483 421 | 2 135 483 421 |
+| Numéro et intitulé de l’action / sous-action | + |  | Titre 7 › Dépenses d’opérations financières | Total y.c. FDC et ADP |
+| --- | --- | --- | --- | --- |
+| 01 | France Télévisions | Prévision LFI 2012 | 2 131 399 421 | 2 131 399 421 |
+| + |  | Consommation 2012 | 2 135 483 421 | 2 135 483 421 |
+| Total des AE prévues en LFI |  |  | 2 131 399 421 | 2 131 399 421 |
+| Total des AE consommées |  |  | 2 135 483 421 | 2 135 483 421 |
 <!-- /tableau -->
 
 ### 2012 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p028-t402 pages=28 -->
+<!-- tableau id=p028-t402 pages=28 lignes="Prévision LFI 2012|Consommation 2012" -->
 2012 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | + | Titre 7 › Dépenses d’opérations financières | Total y.c. FDC et ADP |
-| --- | --- | --- | --- |
-| Prévision LFI 2012 |  |  |  |
-| Consommation 2012 |  |  |  |
-| 01 | France Télévisions | 2 131 399 421 | 2 131 399 421 |
-|  |  | 2 135 483 421 | 2 135 483 421 |
-| Total des CP prévus en LFI |  | 2 131 399 421 | 2 131 399 421 |
-| Total des CP consommés |  | 2 135 483 421 | 2 135 483 421 |
+| Numéro et intitulé de l’action / sous-action | + |  | Titre 7 › Dépenses d’opérations financières | Total y.c. FDC et ADP |
+| --- | --- | --- | --- | --- |
+| 01 | France Télévisions | Prévision LFI 2012 | 2 131 399 421 | 2 131 399 421 |
+| + |  | Consommation 2012 | 2 135 483 421 | 2 135 483 421 |
+| Total des CP prévus en LFI |  |  | 2 131 399 421 | 2 131 399 421 |
+| Total des CP consommés |  |  | 2 135 483 421 | 2 135 483 421 |
 <!-- /tableau -->
 
 <!-- p. 29 -->
@@ -763,18 +759,18 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (3)
 
 ### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-<!-- tableau id=p032-t221 pages=32 -->
+<!-- tableau id=p032-t221 pages=32 lignes="Prévision LFI|Consommation" -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI Consommation |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | France Télévisions |  | 2 293 114 973 | 2 293 114 973 |  | 2 293 114 973 | 2 293 114 973 |
-|  |  |  | 2 300 364 073 | 2 300 364 073 |  | 2 300 364 073 | 2 300 364 073 |
-| Total des crédits prévus en LFI |  |  | 2 293 114 973 | 2 293 114 973 |  | 2 293 114 973 | 2 293 114 973 |
-| Ouvertures / annulations y.c. FDC et ADP |  |  | \+7 249 100 | \+7 249 100 |  | \+7 249 100 | \+7 249 100 |
-| Total des crédits ouverts |  |  | 2 300 364 073 | 2 300 364 073 |  | 2 300 364 073 | 2 300 364 073 |
-| Total des crédits consommés |  |  | 2 300 364 073 | 2 300 364 073 |  | 2 300 364 073 | 2 300 364 073 |
-| Crédits ouverts - crédits consommés |  |  | 0 | 0 |  | 0 | 0 |
+| Numéro et intitulé de l’action / sous-action |  |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 | France Télévisions | Prévision LFI |  | 2 293 114 973 | 2 293 114 973 |  | 2 293 114 973 | 2 293 114 973 |
+| + |  | Consommation |  | 2 300 364 073 | 2 300 364 073 |  | 2 300 364 073 | 2 300 364 073 |
+| Total des crédits prévus en LFI |  |  |  | 2 293 114 973 | 2 293 114 973 |  | 2 293 114 973 | 2 293 114 973 |
+| Ouvertures / annulations y.c. FDC et ADP |  |  |  | \+7 249 100 | \+7 249 100 |  | \+7 249 100 | \+7 249 100 |
+| Total des crédits ouverts |  |  |  | 2 300 364 073 | 2 300 364 073 |  | 2 300 364 073 | 2 300 364 073 |
+| Total des crédits consommés |  |  |  | 2 300 364 073 | 2 300 364 073 |  | 2 300 364 073 | 2 300 364 073 |
+| Crédits ouverts - crédits consommés |  |  |  | 0 | 0 |  | 0 | 0 |
 <!-- /tableau -->
 
 (*) hors FDC et ADP pour les montants de la LFI
@@ -1219,34 +1215,34 @@ Les charges d’exploitation d’ARTE France sont maîtrisées grâce à une ges
 
 ### 2013 / AUTORISATIONS D’ENGAGEMENT
 
-<!-- tableau id=p052-t254 pages=52 -->
+<!-- tableau id=p052-t254 pages=52 lignes="Prévision LFI 2013|Consommation 2013" -->
 2013 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI 2013 Consommation 2013 |  | Titre 7 Dépenses d’opérations financières | Total y.c. FDC et ADP prévus en LFI |
-| --- | --- | --- | --- |
-| 01 | ARTE France | 268 358 731 | 268 358 731 |
-|  |  | 268 123 901 |  |
-| Total des AE prévues en LFI |  | 268 358 731 | 268 358 731 |
-| Ouvertures par voie de FDC et ADP |  |  |  |
-| Ouvertures / annulations (hors FDC et ADP) |  | -234 830 |  |
-| Total des AE ouvertes |  | 268 123 901 |  |
-| Total des AE consommées |  | 268 123 901 |  |
+| Numéro et intitulé de l’action / sous-action |  |  | Titre 7 Dépenses d’opérations financières | Total y.c. FDC et ADP prévus en LFI |
+| --- | --- | --- | --- | --- |
+| 01 | ARTE France | Prévision LFI 2013 | 268 358 731 | 268 358 731 |
+| + |  | Consommation 2013 | 268 123 901 |  |
+| Total des AE prévues en LFI |  |  | 268 358 731 | 268 358 731 |
+| Ouvertures par voie de FDC et ADP |  |  |  |  |
+| Ouvertures / annulations (hors FDC et ADP) |  |  | -234 830 |  |
+| Total des AE ouvertes |  |  | 268 123 901 |  |
+| Total des AE consommées |  |  | 268 123 901 |  |
 <!-- /tableau -->
 
 ### 2013 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p052-t439 pages=52 -->
+<!-- tableau id=p052-t439 pages=52 lignes="Prévision LFI 2013|Consommation 2013" -->
 2013 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI 2013 Consommation 2013 |  | Titre 7 Dépenses d’opérations financières | Total y.c. FDC et ADP prévus en LFI |
-| --- | --- | --- | --- |
-| 01 | ARTE France | 268 358 731 | 268 358 731 |
-|  |  | 268 123 901 |  |
-| Total des CP prévus en LFI |  | 268 358 731 | 268 358 731 |
-| Ouvertures par voie de FDC et ADP |  |  |  |
-| Ouvertures / annulations (hors FDC et ADP) |  | -234 830 |  |
-| Total des CP ouverts |  | 268 123 901 |  |
-| Total des CP consommés |  | 268 123 901 |  |
+| Numéro et intitulé de l’action / sous-action |  |  | Titre 7 Dépenses d’opérations financières | Total y.c. FDC et ADP prévus en LFI |
+| --- | --- | --- | --- | --- |
+| 01 | ARTE France | Prévision LFI 2013 | 268 358 731 | 268 358 731 |
+| + |  | Consommation 2013 | 268 123 901 |  |
+| Total des CP prévus en LFI |  |  | 268 358 731 | 268 358 731 |
+| Ouvertures par voie de FDC et ADP |  |  |  |  |
+| Ouvertures / annulations (hors FDC et ADP) |  |  | -234 830 |  |
+| Total des CP ouverts |  |  | 268 123 901 |  |
+| Total des CP consommés |  |  | 268 123 901 |  |
 <!-- /tableau -->
 
 <!-- p. 53 -->
@@ -1256,32 +1252,28 @@ Les charges d’exploitation d’ARTE France sont maîtrisées grâce à une ges
 
 ### 2012 / AUTORISATIONS D’ENGAGEMENT
 
-<!-- tableau id=p053-t255 pages=53 -->
+<!-- tableau id=p053-t255 pages=53 lignes="Prévision LFI 2012|Consommation 2012" -->
 2012 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | + | Titre 7 › Dépenses d’opérations financières | Total y.c. FDC et ADP |
-| --- | --- | --- | --- |
-| Prévision LFI 2012 |  |  |  |
-| Consommation 2012 |  |  |  |
-| 01 | ARTE France | 269 166 230 | 269 166 230 |
-|  |  | 268 145 230 | 268 145 230 |
-| Total des AE prévues en LFI |  | 269 166 230 | 269 166 230 |
-| Total des AE consommées |  | 268 145 230 | 268 145 230 |
+| Numéro et intitulé de l’action / sous-action | + |  | Titre 7 › Dépenses d’opérations financières | Total y.c. FDC et ADP |
+| --- | --- | --- | --- | --- |
+| 01 | ARTE France | Prévision LFI 2012 | 269 166 230 | 269 166 230 |
+| + |  | Consommation 2012 | 268 145 230 | 268 145 230 |
+| Total des AE prévues en LFI |  |  | 269 166 230 | 269 166 230 |
+| Total des AE consommées |  |  | 268 145 230 | 268 145 230 |
 <!-- /tableau -->
 
 ### 2012 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p053-t402 pages=53 -->
+<!-- tableau id=p053-t402 pages=53 lignes="Prévision LFI 2012|Consommation 2012" -->
 2012 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | + | Titre 7 › Dépenses d’opérations financières | Total y.c. FDC et ADP |
-| --- | --- | --- | --- |
-| Prévision LFI 2012 |  |  |  |
-| Consommation 2012 |  |  |  |
-| 01 | ARTE France | 269 166 230 | 269 166 230 |
-|  |  | 268 145 230 | 268 145 230 |
-| Total des CP prévus en LFI |  | 269 166 230 | 269 166 230 |
-| Total des CP consommés |  | 268 145 230 | 268 145 230 |
+| Numéro et intitulé de l’action / sous-action | + |  | Titre 7 › Dépenses d’opérations financières | Total y.c. FDC et ADP |
+| --- | --- | --- | --- | --- |
+| 01 | ARTE France | Prévision LFI 2012 | 269 166 230 | 269 166 230 |
+| + |  | Consommation 2012 | 268 145 230 | 268 145 230 |
+| Total des CP prévus en LFI |  |  | 269 166 230 | 269 166 230 |
+| Total des CP consommés |  |  | 268 145 230 | 268 145 230 |
 <!-- /tableau -->
 
 <!-- p. 54 -->
@@ -1336,18 +1328,18 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 ### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-<!-- tableau id=p056-t221 pages=56 -->
+<!-- tableau id=p056-t221 pages=56 lignes="Prévision LFI|Consommation" -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI Consommation |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | ARTE France |  | 268 358 731 | 268 358 731 |  | 268 358 731 | 268 358 731 |
-|  |  |  | 268 123 901 | 268 123 901 |  | 268 123 901 | 268 123 901 |
-| Total des crédits prévus en LFI |  |  | 268 358 731 | 268 358 731 |  | 268 358 731 | 268 358 731 |
-| Ouvertures / annulations y.c. FDC et ADP |  |  | -234 830 | -234 830 |  | -234 830 | -234 830 |
-| Total des crédits ouverts |  |  | 268 123 901 | 268 123 901 |  | 268 123 901 | 268 123 901 |
-| Total des crédits consommés |  |  | 268 123 901 | 268 123 901 |  | 268 123 901 | 268 123 901 |
-| Crédits ouverts - crédits consommés |  |  | 0 | 0 |  | 0 | 0 |
+| Numéro et intitulé de l’action / sous-action |  |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 | ARTE France | Prévision LFI |  | 268 358 731 | 268 358 731 |  | 268 358 731 | 268 358 731 |
+| + |  | Consommation |  | 268 123 901 | 268 123 901 |  | 268 123 901 | 268 123 901 |
+| Total des crédits prévus en LFI |  |  |  | 268 358 731 | 268 358 731 |  | 268 358 731 | 268 358 731 |
+| Ouvertures / annulations y.c. FDC et ADP |  |  |  | -234 830 | -234 830 |  | -234 830 | -234 830 |
+| Total des crédits ouverts |  |  |  | 268 123 901 | 268 123 901 |  | 268 123 901 | 268 123 901 |
+| Total des crédits consommés |  |  |  | 268 123 901 | 268 123 901 |  | 268 123 901 | 268 123 901 |
+| Crédits ouverts - crédits consommés |  |  |  | 0 | 0 |  | 0 | 0 |
 <!-- /tableau -->
 
 (*) hors FDC et ADP pour les montants de la LFI
@@ -1794,34 +1786,34 @@ La situation financière de Radio France demeure saine et bien maîtrisée en 20
 
 ### 2013 / AUTORISATIONS D’ENGAGEMENT
 
-<!-- tableau id=p077-t254 pages=77 -->
+<!-- tableau id=p077-t254 pages=77 lignes="Prévision LFI 2013|Consommation 2013" -->
 2013 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI 2013 Consommation 2013 |  | Titre 7 Dépenses d’opérations financières | Total y.c. FDC et ADP prévus en LFI |
-| --- | --- | --- | --- |
-| 01 | Radio France | 624 555 910 | 624 555 910 |
-|  |  | 618 174 660 |  |
-| Total des AE prévues en LFI |  | 624 555 910 | 624 555 910 |
-| Ouvertures par voie de FDC et ADP |  |  |  |
-| Ouvertures / annulations (hors FDC et ADP) |  | -6 381 250 |  |
-| Total des AE ouvertes |  | 618 174 660 |  |
-| Total des AE consommées |  | 618 174 660 |  |
+| Numéro et intitulé de l’action / sous-action |  |  | Titre 7 Dépenses d’opérations financières | Total y.c. FDC et ADP prévus en LFI |
+| --- | --- | --- | --- | --- |
+| 01 | Radio France | Prévision LFI 2013 | 624 555 910 | 624 555 910 |
+| + |  | Consommation 2013 | 618 174 660 |  |
+| Total des AE prévues en LFI |  |  | 624 555 910 | 624 555 910 |
+| Ouvertures par voie de FDC et ADP |  |  |  |  |
+| Ouvertures / annulations (hors FDC et ADP) |  |  | -6 381 250 |  |
+| Total des AE ouvertes |  |  | 618 174 660 |  |
+| Total des AE consommées |  |  | 618 174 660 |  |
 <!-- /tableau -->
 
 ### 2013 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p077-t439 pages=77 -->
+<!-- tableau id=p077-t439 pages=77 lignes="Prévision LFI 2013|Consommation 2013" -->
 2013 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI 2013 Consommation 2013 |  | Titre 7 Dépenses d’opérations financières | Total y.c. FDC et ADP prévus en LFI |
-| --- | --- | --- | --- |
-| 01 | Radio France | 624 555 910 | 624 555 910 |
-|  |  | 618 174 660 |  |
-| Total des CP prévus en LFI |  | 624 555 910 | 624 555 910 |
-| Ouvertures par voie de FDC et ADP |  |  |  |
-| Ouvertures / annulations (hors FDC et ADP) |  | -6 381 250 |  |
-| Total des CP ouverts |  | 618 174 660 |  |
-| Total des CP consommés |  | 618 174 660 |  |
+| Numéro et intitulé de l’action / sous-action |  |  | Titre 7 Dépenses d’opérations financières | Total y.c. FDC et ADP prévus en LFI |
+| --- | --- | --- | --- | --- |
+| 01 | Radio France | Prévision LFI 2013 | 624 555 910 | 624 555 910 |
+| + |  | Consommation 2013 | 618 174 660 |  |
+| Total des CP prévus en LFI |  |  | 624 555 910 | 624 555 910 |
+| Ouvertures par voie de FDC et ADP |  |  |  |  |
+| Ouvertures / annulations (hors FDC et ADP) |  |  | -6 381 250 |  |
+| Total des CP ouverts |  |  | 618 174 660 |  |
+| Total des CP consommés |  |  | 618 174 660 |  |
 <!-- /tableau -->
 
 <!-- p. 78 -->
@@ -1831,32 +1823,28 @@ La situation financière de Radio France demeure saine et bien maîtrisée en 20
 
 ### 2012 / AUTORISATIONS D’ENGAGEMENT
 
-<!-- tableau id=p078-t255 pages=78 -->
+<!-- tableau id=p078-t255 pages=78 lignes="Prévision LFI 2012|Consommation 2012" -->
 2012 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | + | Titre 7 › Dépenses d’opérations financières | Total y.c. FDC et ADP |
-| --- | --- | --- | --- |
-| Prévision LFI 2012 |  |  |  |
-| Consommation 2012 |  |  |  |
-| 01 | Radio France | 627 721 010 | 627 721 010 |
-|  |  | 622 973 360 | 622 973 360 |
-| Total des AE prévues en LFI |  | 627 721 010 | 627 721 010 |
-| Total des AE consommées |  | 622 973 360 | 622 973 360 |
+| Numéro et intitulé de l’action / sous-action | + |  | Titre 7 › Dépenses d’opérations financières | Total y.c. FDC et ADP |
+| --- | --- | --- | --- | --- |
+| 01 | Radio France | Prévision LFI 2012 | 627 721 010 | 627 721 010 |
+| + |  | Consommation 2012 | 622 973 360 | 622 973 360 |
+| Total des AE prévues en LFI |  |  | 627 721 010 | 627 721 010 |
+| Total des AE consommées |  |  | 622 973 360 | 622 973 360 |
 <!-- /tableau -->
 
 ### 2012 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p078-t402 pages=78 -->
+<!-- tableau id=p078-t402 pages=78 lignes="Prévision LFI 2012|Consommation 2012" -->
 2012 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | + | Titre 7 › Dépenses d’opérations financières | Total y.c. FDC et ADP |
-| --- | --- | --- | --- |
-| Prévision LFI 2012 |  |  |  |
-| Consommation 2012 |  |  |  |
-| 01 | Radio France | 627 721 010 | 627 721 010 |
-|  |  | 622 973 360 | 622 973 360 |
-| Total des CP prévus en LFI |  | 627 721 010 | 627 721 010 |
-| Total des CP consommés |  | 622 973 360 | 622 973 360 |
+| Numéro et intitulé de l’action / sous-action | + |  | Titre 7 › Dépenses d’opérations financières | Total y.c. FDC et ADP |
+| --- | --- | --- | --- | --- |
+| 01 | Radio France | Prévision LFI 2012 | 627 721 010 | 627 721 010 |
+| + |  | Consommation 2012 | 622 973 360 | 622 973 360 |
+| Total des CP prévus en LFI |  |  | 627 721 010 | 627 721 010 |
+| Total des CP consommés |  |  | 622 973 360 | 622 973 360 |
 <!-- /tableau -->
 
 <!-- p. 79 -->
@@ -1938,18 +1926,18 @@ DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT  (1)
 
 ### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-<!-- tableau id=p082-t221 pages=82 -->
+<!-- tableau id=p082-t221 pages=82 lignes="Prévision LFI|Consommation" -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI Consommation |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Radio France |  | 624 555 910 | 624 555 910 |  | 624 555 910 | 624 555 910 |
-|  |  |  | 618 174 660 | 618 174 660 |  | 618 174 660 | 618 174 660 |
-| Total des crédits prévus en LFI |  |  | 624 555 910 | 624 555 910 |  | 624 555 910 | 624 555 910 |
-| Ouvertures / annulations y.c. FDC et ADP |  |  | -6 381 250 | -6 381 250 |  | -6 381 250 | -6 381 250 |
-| Total des crédits ouverts |  |  | 618 174 660 | 618 174 660 |  | 618 174 660 | 618 174 660 |
-| Total des crédits consommés |  |  | 618 174 660 | 618 174 660 |  | 618 174 660 | 618 174 660 |
-| Crédits ouverts - crédits consommés |  |  | 0 | 0 |  | 0 | 0 |
+| Numéro et intitulé de l’action / sous-action |  |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 | Radio France | Prévision LFI |  | 624 555 910 | 624 555 910 |  | 624 555 910 | 624 555 910 |
+| + |  | Consommation |  | 618 174 660 | 618 174 660 |  | 618 174 660 | 618 174 660 |
+| Total des crédits prévus en LFI |  |  |  | 624 555 910 | 624 555 910 |  | 624 555 910 | 624 555 910 |
+| Ouvertures / annulations y.c. FDC et ADP |  |  |  | -6 381 250 | -6 381 250 |  | -6 381 250 | -6 381 250 |
+| Total des crédits ouverts |  |  |  | 618 174 660 | 618 174 660 |  | 618 174 660 | 618 174 660 |
+| Total des crédits consommés |  |  |  | 618 174 660 | 618 174 660 |  | 618 174 660 | 618 174 660 |
+| Crédits ouverts - crédits consommés |  |  |  | 0 | 0 |  | 0 | 0 |
 <!-- /tableau -->
 
 (*) hors FDC et ADP pour les montants de la LFI
@@ -2211,34 +2199,32 @@ Par ailleurs, en 2013, FMM a élaboré son premier contrat d’objectifs et de m
 
 ### 2013 / AUTORISATIONS D’ENGAGEMENT
 
-<!-- tableau id=p094-t254 pages=94 -->
+<!-- tableau id=p094-t254 pages=94 lignes="Prévision LFI 2013|Consommation 2013" -->
 2013 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI 2013 Consommation 2013 |  | Titre 7 Dépenses d’opérations financières | Total y.c. FDC et ADP prévus en LFI |
-| --- | --- | --- | --- |
-| 01 | Contribution au financement | 169 243 179 | 169 243 179 |
-|  | d’action audiovisuelle extérieure | 169 243 179 |  |
-| Total des AE prévues en LFI |  | 169 243 179 | 169 243 179 |
-| Ouvertures par voie de FDC et ADP |  |  |  |
-| Ouvertures / annulations (hors FDC et ADP) |  |  |  |
-| Total des AE ouvertes |  | 169 243 179 |  |
-| Total des AE consommées |  | 169 243 179 |  |
+| Numéro et intitulé de l’action / sous-action |  |  | Titre 7 Dépenses d’opérations financières | Total y.c. FDC et ADP prévus en LFI |
+| --- | --- | --- | --- | --- |
+| 01 | Contribution au financement d’action audiovisuelle extérieure | Prévision LFI 2013 | 169 243 179 | 169 243 179 |
+| + |  | Consommation 2013 | 169 243 179 |  |
+| Total des AE prévues en LFI |  |  | 169 243 179 | 169 243 179 |
+| Ouvertures par voie de FDC et ADP Ouvertures / annulations (hors FDC et ADP) |  |  |  |  |
+| Total des AE ouvertes |  |  | 169 243 179 |  |
+| Total des AE consommées |  |  | 169 243 179 |  |
 <!-- /tableau -->
 
 ### 2013 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p094-t439 pages=94 -->
+<!-- tableau id=p094-t439 pages=94 lignes="Prévision LFI 2013|Consommation 2013" -->
 2013 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI 2013 Consommation 2013 |  | Titre 7 Dépenses d’opérations financières | Total y.c. FDC et ADP prévus en LFI |
-| --- | --- | --- | --- |
-| 01 | Contribution au financement | 169 243 179 | 169 243 179 |
-|  | d’action audiovisuelle extérieure | 169 243 179 |  |
-| Total des CP prévus en LFI |  | 169 243 179 | 169 243 179 |
-| Ouvertures par voie de FDC et ADP |  |  |  |
-| Ouvertures / annulations (hors FDC et ADP) |  |  |  |
-| Total des CP ouverts |  | 169 243 179 |  |
-| Total des CP consommés |  | 169 243 179 |  |
+| Numéro et intitulé de l’action / sous-action |  |  | Titre 7 Dépenses d’opérations financières | Total y.c. FDC et ADP prévus en LFI |
+| --- | --- | --- | --- | --- |
+| 01 | Contribution au financement d’action audiovisuelle extérieure | Prévision LFI 2013 | 169 243 179 | 169 243 179 |
+| + |  | Consommation 2013 | 169 243 179 |  |
+| Total des CP prévus en LFI |  |  | 169 243 179 | 169 243 179 |
+| Ouvertures par voie de FDC et ADP Ouvertures / annulations (hors FDC et ADP) |  |  |  |  |
+| Total des CP ouverts |  |  | 169 243 179 |  |
+| Total des CP consommés |  |  | 169 243 179 |  |
 <!-- /tableau -->
 
 <!-- p. 95 -->
@@ -2248,32 +2234,28 @@ Par ailleurs, en 2013, FMM a élaboré son premier contrat d’objectifs et de m
 
 ### 2012 / AUTORISATIONS D’ENGAGEMENT
 
-<!-- tableau id=p095-t255 pages=95 -->
+<!-- tableau id=p095-t255 pages=95 lignes="Prévision LFI 2012|Consommation 2012" -->
 2012 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | + | Titre 7 › Dépenses d’opérations financières | Total y.c. FDC et ADP |
-| --- | --- | --- | --- |
-| Prévision LFI 2012 |  |  |  |
-| Consommation 2012 |  |  |  |
-| 01 | Contribution au financement | 169 243 179 | 169 243 179 |
-|  | d’action audiovisuelle extérieure | 171 438 329 | 171 438 329 |
-| Total des AE prévues en LFI |  | 169 243 179 | 169 243 179 |
-| Total des AE consommées |  | 171 438 329 | 171 438 329 |
+| Numéro et intitulé de l’action / sous-action | + |  | Titre 7 › Dépenses d’opérations financières | Total y.c. FDC et ADP |
+| --- | --- | --- | --- | --- |
+| 01 | Contribution au financement d’action audiovisuelle extérieure | Prévision LFI 2012 | 169 243 179 | 169 243 179 |
+| + |  | Consommation 2012 | 171 438 329 | 171 438 329 |
+| Total des AE prévues en LFI |  |  | 169 243 179 | 169 243 179 |
+| Total des AE consommées |  |  | 171 438 329 | 171 438 329 |
 <!-- /tableau -->
 
 ### 2012 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p095-t402 pages=95 -->
+<!-- tableau id=p095-t402 pages=95 lignes="Prévision LFI 2012|Consommation 2012" -->
 2012 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | + | Titre 7 › Dépenses d’opérations financières | Total y.c. FDC et ADP |
-| --- | --- | --- | --- |
-| Prévision LFI 2012 |  |  |  |
-| Consommation 2012 |  |  |  |
-| 01 | Contribution au financement | 169 243 179 | 169 243 179 |
-|  | d’action audiovisuelle extérieure | 171 438 329 | 171 438 329 |
-| Total des CP prévus en LFI |  | 169 243 179 | 169 243 179 |
-| Total des CP consommés |  | 171 438 329 | 171 438 329 |
+| Numéro et intitulé de l’action / sous-action | + |  | Titre 7 › Dépenses d’opérations financières | Total y.c. FDC et ADP |
+| --- | --- | --- | --- | --- |
+| 01 | Contribution au financement d’action audiovisuelle extérieure | Prévision LFI 2012 | 169 243 179 | 169 243 179 |
+| + |  | Consommation 2012 | 171 438 329 | 171 438 329 |
+| Total des CP prévus en LFI |  |  | 169 243 179 | 169 243 179 |
+| Total des CP consommés |  |  | 171 438 329 | 171 438 329 |
 <!-- /tableau -->
 
 <!-- p. 96 -->
@@ -2320,18 +2302,18 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 ### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-<!-- tableau id=p098-t221 pages=98 -->
+<!-- tableau id=p098-t221 pages=98 lignes="Prévision LFI|Consommation" -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI Consommation |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Contribution au financement |  | 169 243 179 | 169 243 179 |  | 169 243 179 | 169 243 179 |
-|  | d’action audiovisuelle extérieure |  | 169 243 179 | 169 243 179 |  | 169 243 179 | 169 243 179 |
-| Total des crédits prévus en LFI |  |  | 169 243 179 | 169 243 179 |  | 169 243 179 | 169 243 179 |
-| Ouvertures / annulations y.c. FDC et ADP |  |  |  |  |  |  |  |
-| Total des crédits ouverts |  |  | 169 243 179 | 169 243 179 |  | 169 243 179 | 169 243 179 |
-| Total des crédits consommés |  |  | 169 243 179 | 169 243 179 |  | 169 243 179 | 169 243 179 |
-| Crédits ouverts - crédits consommés |  |  | 0 | 0 |  | 0 | 0 |
+| Numéro et intitulé de l’action / sous-action |  |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 | Contribution au financement d’action audiovisuelle extérieure | Prévision LFI |  | 169 243 179 | 169 243 179 |  | 169 243 179 | 169 243 179 |
+| + |  | Consommation |  | 169 243 179 | 169 243 179 |  | 169 243 179 | 169 243 179 |
+| Total des crédits prévus en LFI |  |  |  | 169 243 179 | 169 243 179 |  | 169 243 179 | 169 243 179 |
+| Ouvertures / annulations y.c. FDC et ADP |  |  |  |  |  |  |  |  |
+| Total des crédits ouverts |  |  |  | 169 243 179 | 169 243 179 |  | 169 243 179 | 169 243 179 |
+| Total des crédits consommés |  |  |  | 169 243 179 | 169 243 179 |  | 169 243 179 | 169 243 179 |
+| Crédits ouverts - crédits consommés |  |  |  | 0 | 0 |  | 0 | 0 |
 <!-- /tableau -->
 
 (*) hors FDC et ADP pour les montants de la LFI
@@ -2637,34 +2619,34 @@ Le rapport des frais généraux sur le total des charges d'exploitation est de 3
 
 ### 2013 / AUTORISATIONS D’ENGAGEMENT
 
-<!-- tableau id=p112-t254 pages=112 -->
+<!-- tableau id=p112-t254 pages=112 lignes="Prévision LFI 2013|Consommation 2013" -->
 2013 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI 2013 Consommation 2013 |  | Titre 7 Dépenses d’opérations financières | Total y.c. FDC et ADP prévus en LFI |
-| --- | --- | --- | --- |
-| 01 | Institut national de l’audiovisuel | 92 405 809 | 92 405 809 |
-|  |  | 91 772 789 |  |
-| Total des AE prévues en LFI |  | 92 405 809 | 92 405 809 |
-| Ouvertures par voie de FDC et ADP |  |  |  |
-| Ouvertures / annulations (hors FDC et ADP) |  | -633 020 |  |
-| Total des AE ouvertes |  | 91 772 789 |  |
-| Total des AE consommées |  | 91 772 789 |  |
+| Numéro et intitulé de l’action / sous-action |  |  | Titre 7 Dépenses d’opérations financières | Total y.c. FDC et ADP prévus en LFI |
+| --- | --- | --- | --- | --- |
+| 01 | Institut national de l’audiovisuel | Prévision LFI 2013 | 92 405 809 | 92 405 809 |
+| + |  | Consommation 2013 | 91 772 789 |  |
+| Total des AE prévues en LFI |  |  | 92 405 809 | 92 405 809 |
+| Ouvertures par voie de FDC et ADP |  |  |  |  |
+| Ouvertures / annulations (hors FDC et ADP) |  |  | -633 020 |  |
+| Total des AE ouvertes |  |  | 91 772 789 |  |
+| Total des AE consommées |  |  | 91 772 789 |  |
 <!-- /tableau -->
 
 ### 2013 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p112-t439 pages=112 -->
+<!-- tableau id=p112-t439 pages=112 lignes="Prévision LFI 2013|Consommation 2013" -->
 2013 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI 2013 Consommation 2013 |  | Titre 7 Dépenses d’opérations financières | Total y.c. FDC et ADP prévus en LFI |
-| --- | --- | --- | --- |
-| 01 | Institut national de l’audiovisuel | 92 405 809 | 92 405 809 |
-|  |  | 91 772 789 |  |
-| Total des CP prévus en LFI |  | 92 405 809 | 92 405 809 |
-| Ouvertures par voie de FDC et ADP |  |  |  |
-| Ouvertures / annulations (hors FDC et ADP) |  | -633 020 |  |
-| Total des CP ouverts |  | 91 772 789 |  |
-| Total des CP consommés |  | 91 772 789 |  |
+| Numéro et intitulé de l’action / sous-action |  |  | Titre 7 Dépenses d’opérations financières | Total y.c. FDC et ADP prévus en LFI |
+| --- | --- | --- | --- | --- |
+| 01 | Institut national de l’audiovisuel | Prévision LFI 2013 | 92 405 809 | 92 405 809 |
+| + |  | Consommation 2013 | 91 772 789 |  |
+| Total des CP prévus en LFI |  |  | 92 405 809 | 92 405 809 |
+| Ouvertures par voie de FDC et ADP |  |  |  |  |
+| Ouvertures / annulations (hors FDC et ADP) |  |  | -633 020 |  |
+| Total des CP ouverts |  |  | 91 772 789 |  |
+| Total des CP consommés |  |  | 91 772 789 |  |
 <!-- /tableau -->
 
 <!-- p. 113 -->
@@ -2674,32 +2656,28 @@ Le rapport des frais généraux sur le total des charges d'exploitation est de 3
 
 ### 2012 / AUTORISATIONS D’ENGAGEMENT
 
-<!-- tableau id=p113-t255 pages=113 -->
+<!-- tableau id=p113-t255 pages=113 lignes="Prévision LFI 2012|Consommation 2012" -->
 2012 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | + | Titre 7 › Dépenses d’opérations financières | Total y.c. FDC et ADP |
-| --- | --- | --- | --- |
-| Prévision LFI 2012 |  |  |  |
-| Consommation 2012 |  |  |  |
-| 01 | Institut national de l’audiovisuel | 92 870 160 | 92 870 160 |
-|  |  | 92 359 660 | 92 359 660 |
-| Total des AE prévues en LFI |  | 92 870 160 | 92 870 160 |
-| Total des AE consommées |  | 92 359 660 | 92 359 660 |
+| Numéro et intitulé de l’action / sous-action | + |  | Titre 7 › Dépenses d’opérations financières | Total y.c. FDC et ADP |
+| --- | --- | --- | --- | --- |
+| 01 | Institut national de l’audiovisuel | Prévision LFI 2012 | 92 870 160 | 92 870 160 |
+| + |  | Consommation 2012 | 92 359 660 | 92 359 660 |
+| Total des AE prévues en LFI |  |  | 92 870 160 | 92 870 160 |
+| Total des AE consommées |  |  | 92 359 660 | 92 359 660 |
 <!-- /tableau -->
 
 ### 2012 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p113-t402 pages=113 -->
+<!-- tableau id=p113-t402 pages=113 lignes="Prévision LFI 2012|Consommation 2012" -->
 2012 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | + | Titre 7 › Dépenses d’opérations financières | Total y.c. FDC et ADP |
-| --- | --- | --- | --- |
-| Prévision LFI 2012 |  |  |  |
-| Consommation 2012 |  |  |  |
-| 01 | Institut national de l’audiovisuel | 92 870 160 | 92 870 160 |
-|  |  | 92 359 660 | 92 359 660 |
-| Total des CP prévus en LFI |  | 92 870 160 | 92 870 160 |
-| Total des CP consommés |  | 92 359 660 | 92 359 660 |
+| Numéro et intitulé de l’action / sous-action | + |  | Titre 7 › Dépenses d’opérations financières | Total y.c. FDC et ADP |
+| --- | --- | --- | --- | --- |
+| 01 | Institut national de l’audiovisuel | Prévision LFI 2012 | 92 870 160 | 92 870 160 |
+| + |  | Consommation 2012 | 92 359 660 | 92 359 660 |
+| Total des CP prévus en LFI |  |  | 92 870 160 | 92 870 160 |
+| Total des CP consommés |  |  | 92 359 660 | 92 359 660 |
 <!-- /tableau -->
 
 <!-- p. 114 -->
@@ -2781,18 +2759,18 @@ DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT  (1)
 
 ### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-<!-- tableau id=p117-t221 pages=117 -->
+<!-- tableau id=p117-t221 pages=117 lignes="Prévision LFI|Consommation" -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI Consommation |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Institut national de l’audiovisuel |  | 92 405 809 | 92 405 809 |  | 92 405 809 | 92 405 809 |
-|  |  |  | 91 772 789 | 91 772 789 |  | 91 772 789 | 91 772 789 |
-| Total des crédits prévus en LFI |  |  | 92 405 809 | 92 405 809 |  | 92 405 809 | 92 405 809 |
-| Ouvertures / annulations y.c. FDC et ADP |  |  | -633 020 | -633 020 |  | -633 020 | -633 020 |
-| Total des crédits ouverts |  |  | 91 772 789 | 91 772 789 |  | 91 772 789 | 91 772 789 |
-| Total des crédits consommés |  |  | 91 772 789 | 91 772 789 |  | 91 772 789 | 91 772 789 |
-| Crédits ouverts - crédits consommés |  |  | 0 | 0 |  | 0 | 0 |
+| Numéro et intitulé de l’action / sous-action |  |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 | Institut national de l’audiovisuel | Prévision LFI |  | 92 405 809 | 92 405 809 |  | 92 405 809 | 92 405 809 |
+| + |  | Consommation |  | 91 772 789 | 91 772 789 |  | 91 772 789 | 91 772 789 |
+| Total des crédits prévus en LFI |  |  |  | 92 405 809 | 92 405 809 |  | 92 405 809 | 92 405 809 |
+| Ouvertures / annulations y.c. FDC et ADP |  |  |  | -633 020 | -633 020 |  | -633 020 | -633 020 |
+| Total des crédits ouverts |  |  |  | 91 772 789 | 91 772 789 |  | 91 772 789 | 91 772 789 |
+| Total des crédits consommés |  |  |  | 91 772 789 | 91 772 789 |  | 91 772 789 | 91 772 789 |
+| Crédits ouverts - crédits consommés |  |  |  | 0 | 0 |  | 0 | 0 |
 <!-- /tableau -->
 
 (*) hors FDC et ADP pour les montants de la LFI

@@ -13259,13 +13259,13 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 *
 
 #### ACTION 04 – Politique immobilière
 
-<!-- tableau id=p303-t213 pages=303 -->
+<!-- tableau id=p303-t213 pages=303 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 04 – Politique immobilière
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 04 – Politique immobilière |  | 605 175 119 | 605 175 119 |  | 529 665 076 | 529 665 076 |
-|  | -7 596 | 559 699 025 | 559 691 429 | -7 596 | 496 906 800 | 496 899 204 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 04 – Politique immobilière | Prévision LFI y.c. FdC et AdP |  | 605 175 119 | 605 175 119 |  | 529 665 076 | 529 665 076 |
+| + | Réalisation | -7 596 | 559 699 025 | 559 691 429 | -7 596 | 496 906 800 | 496 899 204 |
 <!-- /tableau -->
 
 ##### CONTENU DE L’ACTION
@@ -14080,13 +14080,13 @@ La sous-consommation de crédits en AE de - 0,02 M€ (soit - 23 %) et en CP 
 
 #### ACTION 10 – Restructurations
 
-<!-- tableau id=p321-t396 pages=321 -->
+<!-- tableau id=p321-t396 pages=321 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 10 – Restructurations
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 10 – Restructurations |  | 34 599 988 | 34 599 988 |  | 42 188 713 | 42 188 713 |
-|  | -13 274 | 18 306 729 | 18 293 455 | -13 274 | 34 291 975 | 34 278 701 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 10 – Restructurations | Prévision LFI y.c. FdC et AdP |  | 34 599 988 | 34 599 988 |  | 42 188 713 | 42 188 713 |
+| + | Réalisation | -13 274 | 18 306 729 | 18 293 455 | -13 274 | 34 291 975 | 34 278 701 |
 <!-- /tableau -->
 
 ##### CONTENU DE L’ACTION
@@ -14262,13 +14262,13 @@ TABLEAU DES AUTORISATIONS D’ENGAGEMENTS SUR TRANCHES FONCTIONNELLES (EN €)
 
 #### ACTION 11 – Pilotage, soutien et communication
 
-<!-- tableau id=p325-t491 pages=325 -->
+<!-- tableau id=p325-t491 pages=325 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 11 – Pilotage, soutien et communication
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 11 – Pilotage, soutien et communication |  | 359 937 553 | 359 937 553 |  | 374 307 972 | 374 307 972 |
-|  | -9 443 | 346 670 874 | 346 661 430 | -9 443 | 361 428 859 | 361 419 416 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 11 – Pilotage, soutien et communication | Prévision LFI y.c. FdC et AdP |  | 359 937 553 | 359 937 553 |  | 374 307 972 | 374 307 972 |
+| + | Réalisation | -9 443 | 346 670 874 | 346 661 430 | -9 443 | 361 428 859 | 361 419 416 |
 <!-- /tableau -->
 
 ##### CONTENU DE L'ACTION

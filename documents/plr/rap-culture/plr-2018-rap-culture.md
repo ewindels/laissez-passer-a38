@@ -11999,15 +11999,15 @@ Il en résulte un apport au fonds de roulement de 7 M€, ce qui porte le niveau
 
 Avertissement
 
-<!-- tableau id=p310-t322 pages=310 unite="(en milliers d’euros)" -->
+<!-- tableau id=p310-t322 pages=310 unite="(en milliers d’euros)" lignes="Budget initial 2018|Compte de résultat 2018 (1)" -->
 Les dépenses présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
 
-| Destination › Budget initial 2018 Compte de résultat 2018 (1) | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Total | 32 958 | 33 362 | 33 072 | 825 | 825 | 10 396 | 11 943 | 77 541 | 78 798 |
-|  | 33 676 | 36 730 | 34 799 | 1 035 | 1 036 | 11 429 | 11 716 | 82 870 | 81 227 |
-| Budget initial 2018 | 32 958 | 33 362 | 33 072 | 825 | 825 | 10 396 | 11 943 | 77 541 | 78 798 |
-| Compte financier 2018 (1) | 33 676 | 36 730 | 34 799 | 1 035 | 1 036 | 11 429 | 11 716 | 82 870 | 81 227 |
+| Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Total | Budget initial 2018 | 32 958 | 33 362 | 33 072 | 825 | 825 | 10 396 | 11 943 | 77 541 | 78 798 |
+| + | Compte de résultat 2018 (1) | 33 676 | 36 730 | 34 799 | 1 035 | 1 036 | 11 429 | 11 716 | 82 870 | 81 227 |
+| Budget initial 2018 |  | 32 958 | 33 362 | 33 072 | 825 | 825 | 10 396 | 11 943 | 77 541 | 78 798 |
+| Compte financier 2018 (1) |  | 33 676 | 36 730 | 34 799 | 1 035 | 1 036 | 11 429 | 11 716 | 82 870 | 81 227 |
 <!-- /tableau -->
 
 (1) Voté ou soumis à l’approbation du conseil d’administration ou soumis à certification du commissaire aux comptes.
@@ -12740,15 +12740,15 @@ Grâce à ce résultat excédentaire, l’exercice 2018 permet de dégager, pour
 
 Avertissement
 
-<!-- tableau id=p326-t197 pages=326 unite="(en milliers d’euros)" -->
+<!-- tableau id=p326-t197 pages=326 unite="(en milliers d’euros)" lignes="Budget initial 2018|Compte de résultat 2018 (1)" -->
 Les dépenses présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
 
-| Destination › Budget initial 2018 Compte de résultat 2018 (1) | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Total | 8 843 | 5 885 | 3 239 | 0 | 0 | 64 | 64 | 14 792 | 12 146 |
-|  | 8 589 | 5 046 | 2 530 | 0 | 0 | 12 | 37 | 13 647 | 11 156 |
-| Budget initial 2018 | 8 843 | 5 885 | 3 239 | 0 | 0 | 64 | 64 | 14 792 | 12 146 |
-| Compte financier 2018 (1) | 8 589 | 5 046 | 2 530 | 0 | 0 | 12 | 37 | 13 647 | 11 156 |
+| Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Total | Budget initial 2018 | 8 843 | 5 885 | 3 239 | 0 | 0 | 64 | 64 | 14 792 | 12 146 |
+| + | Compte de résultat 2018 (1) | 8 589 | 5 046 | 2 530 | 0 | 0 | 12 | 37 | 13 647 | 11 156 |
+| Budget initial 2018 |  | 8 843 | 5 885 | 3 239 | 0 | 0 | 64 | 64 | 14 792 | 12 146 |
+| Compte financier 2018 (1) |  | 8 589 | 5 046 | 2 530 | 0 | 0 | 12 | 37 | 13 647 | 11 156 |
 <!-- /tableau -->
 
 (1) Voté ou soumis à l’approbation du conseil d’administration ou soumis à certification du commissaire aux comptes.

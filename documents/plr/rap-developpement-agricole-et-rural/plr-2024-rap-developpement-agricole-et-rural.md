@@ -610,13 +610,13 @@ Le montant du reste à payer du programme 775 au 31 décembre 2024 est de 24 592
 
 #### ACTION 01 – Développement et transfert
 
-<!-- tableau id=p028-t208 pages=28 -->
+<!-- tableau id=p028-t208 pages=28 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 01 – Développement et transfert
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 – Développement et transfert |  | 67 855 600 | 67 855 600 |  | 67 855 600 | 67 855 600 |
-|  |  | 66 382 527 | 66 382 527 |  | 65 114 229 | 65 114 229 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Développement et transfert | Prévision LFI y.c. FdC et AdP |  | 67 855 600 | 67 855 600 |  | 67 855 600 | 67 855 600 |
+| + | Réalisation |  | 66 382 527 | 66 382 527 |  | 65 114 229 | 65 114 229 |
 <!-- /tableau -->
 
 En 2024, 66 382 527 € en AE et 65 114 229 € en CP ont été exécutés sur le programme 775 Ces crédits ont financé les mesures suivantes :
@@ -655,13 +655,13 @@ Il existe une erreur d’imputation sur les transferts aux autres collectivités
 
 #### ACTION 02 – Fonction support
 
-<!-- tableau id=p029-t409 pages=29 -->
+<!-- tableau id=p029-t409 pages=29 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 02 – Fonction support
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 02 – Fonction support |  | 74 400 | 74 400 |  | 74 400 | 74 400 |
-|  |  |  | 0 |  | 3 360 | 3 360 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 02 – Fonction support | Prévision LFI y.c. FdC et AdP |  | 74 400 | 74 400 |  | 74 400 | 74 400 |
+| + | Réalisation |  |  | 0 |  | 3 360 | 3 360 |
 <!-- /tableau -->
 
 Les crédits de cette sous-action financent habituellement les actions support du programme 775 telles que les dépenses de fonctionnement du programme. Il s’agit principalement des frais de logistique afférents à la gestion et à la mise en œuvre des programmes et projets (organisation de réunions techniques, frais de déplacements d’experts et des membres de commissions et jurys, stages, formations...) ainsi que les frais engagés pour des travaux d’évaluation des programmes et des projets (comités scientifiques, évaluations externes...) ou de contrôle de l’utilisation des crédits par les corps de contrôle de l’État. En 2024 cette fonction support a été mobilisée à hauteur de :
@@ -1095,13 +1095,13 @@ La part des soldes des programmes annuels dont les programmes Inter instituts de
 
 #### ACTION 01 – Recherche appliquée et innovation
 
-<!-- tableau id=p045-t208 pages=45 -->
+<!-- tableau id=p045-t208 pages=45 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 01 – Recherche appliquée et innovation
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 – Recherche appliquée et innovation |  | 77 570 000 | 77 570 000 |  | 77 570 000 | 77 570 000 |
-|  |  | 89 746 487 | 89 746 487 |  | 78 443 755 | 78 443 755 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Recherche appliquée et innovation | Prévision LFI y.c. FdC et AdP |  | 77 570 000 | 77 570 000 |  | 77 570 000 | 77 570 000 |
+| + | Réalisation |  | 89 746 487 | 89 746 487 |  | 78 443 755 | 78 443 755 |
 <!-- /tableau -->
 
 Le montant indiqué en AE de 89 746 487 € indiqué dans le tableau ci-dessus est minoré de 930 226 € correspondant aux retraits d’engagements sur années antérieures effectués lors de l’instruction de soldes des programmes et des projets. En application de l’article 160 du décret n° 2012-1246 du 7 novembre 2012 relatif à la gestion budgétaire et comptable publique (GBCP) et de la partie 8 du recueil des règles de comptabilité budgétaire de l’État, le montant de ces retraits a été rendu indisponible. La consommation effective en AE est de 90 676 714 € et de 78 443 755 € en CP.
@@ -1176,13 +1176,13 @@ Au titre des dispositifs engagés les années antérieures à 2024, il a été p
 
 #### ACTION 02 – Fonction support
 
-<!-- tableau id=p047-t233 pages=47 -->
+<!-- tableau id=p047-t233 pages=47 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 02 – Fonction support
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 02 – Fonction support |  | 500 000 | 500 000 |  | 500 000 | 500 000 |
-|  |  | 100 135 | 100 135 |  | 72 430 | 72 430 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 02 – Fonction support | Prévision LFI y.c. FdC et AdP |  | 500 000 | 500 000 |  | 500 000 | 500 000 |
+| + | Réalisation |  | 100 135 | 100 135 |  | 72 430 | 72 430 |
 <!-- /tableau -->
 
 Le montant indiqué en AE de 100 135 € indiqué dans le tableau ci-dessus est minoré de 254,30 € correspondant aux retraits d’engagements sur années antérieures effectués lors de l’instruction de soldes des projets financés. En application de l’article 160 du décret n° 2012-1246 du 7 novembre 2012 relatif à la gestion budgétaire et comptable publique (GBCP) et de la partie 8 du recueil des règles de comptabilité budgétaire de l’État, le montant de ces retraits a été rendu indisponible.

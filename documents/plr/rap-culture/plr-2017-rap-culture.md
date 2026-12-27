@@ -12634,15 +12634,15 @@ Les écarts entre les montants inscrits dans le tableau de financement et le com
 
 Avertissement
 
-<!-- tableau id=p327-t410 pages=327 unite="(en milliers d’euros)" -->
+<!-- tableau id=p327-t410 pages=327 unite="(en milliers d’euros)" lignes="Budget initial 2017|Compte de résultat 2017 (1)" -->
 Les dépenses présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
 
-| Destination › Budget initial 2017 Compte de résultat 2017 (1) | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Total | 32 222 | 33 333 | 32 081 | 452 | 452 | 10 491 | 10 811 | 76 498 | 75 566 |
-|  | 31 670 | 34 740 | 32 548 | 657 | 666 | 10 963 | 9 189 | 78 030 | 74 073 |
-| Budget initial 2017 | 32 222 | 33 333 | 32 081 | 452 | 452 | 10 491 | 10 811 | 76 498 | 75 566 |
-| Compte financier 2017 (1) | 31 670 | 34 740 | 32 548 | 657 | 666 | 10 963 | 9 189 | 78 030 | 74 073 |
+| Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Total | Budget initial 2017 | 32 222 | 33 333 | 32 081 | 452 | 452 | 10 491 | 10 811 | 76 498 | 75 566 |
+| + | Compte de résultat 2017 (1) | 31 670 | 34 740 | 32 548 | 657 | 666 | 10 963 | 9 189 | 78 030 | 74 073 |
+| Budget initial 2017 |  | 32 222 | 33 333 | 32 081 | 452 | 452 | 10 491 | 10 811 | 76 498 | 75 566 |
+| Compte financier 2017 (1) |  | 31 670 | 34 740 | 32 548 | 657 | 666 | 10 963 | 9 189 | 78 030 | 74 073 |
 <!-- /tableau -->
 
 (1) Voté ou soumis à l’approbation du conseil d’administration ou soumis à certification du commissaire aux comptes.
@@ -13464,15 +13464,15 @@ Le niveau de la trésorerie s’explique en grande partie par la hausse des somm
 
 Avertissement
 
-<!-- tableau id=p346-t462 pages=346 unite="(en milliers d’euros)" -->
+<!-- tableau id=p346-t462 pages=346 unite="(en milliers d’euros)" lignes="Budget initial 2017|Compte de résultat 2017 (1)" -->
 Les dépenses présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
 
-| Destination › Budget initial 2017 Compte de résultat 2017 (1) | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Total | 8 821 | 1 753 | 2 994 | 0 | 0 | 202 | 197 | 10 776 | 12 012 |
-|  | 8 457 | 1 276 | 2 517 | 0 | 0 | 61 | 46 | 9 794 | 11 020 |
-| Budget initial 2017 | 8 821 | 1 753 | 2 994 | 0 | 0 | 202 | 197 | 10 776 | 12 012 |
-| Compte financier 2017 (1) | 8 457 | 1 276 | 2 517 | 0 | 0 | 61 | 46 | 9 794 | 11 020 |
+| Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Total | Budget initial 2017 | 8 821 | 1 753 | 2 994 | 0 | 0 | 202 | 197 | 10 776 | 12 012 |
+| + | Compte de résultat 2017 (1) | 8 457 | 1 276 | 2 517 | 0 | 0 | 61 | 46 | 9 794 | 11 020 |
+| Budget initial 2017 |  | 8 821 | 1 753 | 2 994 | 0 | 0 | 202 | 197 | 10 776 | 12 012 |
+| Compte financier 2017 (1) |  | 8 457 | 1 276 | 2 517 | 0 | 0 | 61 | 46 | 9 794 | 11 020 |
 <!-- /tableau -->
 
 (1) Voté ou soumis à l’approbation du conseil d’administration ou soumis à certification du commissaire aux comptes.

@@ -14641,15 +14641,15 @@ Tableau de financement abrégé (en milliers d’euros)
 
 Avertissement
 
-<!-- tableau id=p371-t623 pages=371 unite="(en milliers d’euros)" -->
+<!-- tableau id=p371-t623 pages=371 unite="(en milliers d’euros)" lignes="Budget initial 2017|Compte de résultat 2017 (1)" -->
 Les dépenses présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
 
-| Destination › Budget initial 2017 Compte de résultat 2017 (1) | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Expertises scientifiques |  |  | 5 483 |  |  |  | 35 |  | 5 518 |
-|  |  |  | 4 968 |  |  |  | 17 |  | 4 985 |
-| Budget initial 2017 |  |  | 5 483 |  |  |  | 35 |  | 5 518 |
-| Compte financier 2017 (1) |  |  | 4 968 |  |  |  | 17 |  | 4 985 |
+| Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Expertises scientifiques | Budget initial 2017 |  |  | 5 483 |  |  |  | 35 |  | 5 518 |
+| + | Compte de résultat 2017 (1) |  |  | 4 968 |  |  |  | 17 |  | 4 985 |
+| Budget initial 2017 |  |  |  | 5 483 |  |  |  | 35 |  | 5 518 |
+| Compte financier 2017 (1) |  |  |  | 4 968 |  |  |  | 17 |  | 4 985 |
 <!-- /tableau -->
 
 (1) Voté ou soumis à l’approbation du conseil d’administration ou soumis à certification du commissaire aux comptes.

@@ -3671,15 +3671,15 @@ La subvention pour charges de service public (SCSP) du CIFAD en 2018 s’est él
 
 Avertissement
 
-<!-- tableau id=p096-t460 pages=96 unite="(en milliers d’euros)" -->
+<!-- tableau id=p096-t460 pages=96 unite="(en milliers d’euros)" lignes="Budget initial 2018|Compte de résultat 2018 (1)" -->
 Les dépenses présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
 
-| Destination Budget initial 2018 Compte de résultat 2018 (1) | Personnel | Fonctionnement | Intervention | Investissement | Total |
-| --- | --- | --- | --- | --- | --- |
-|  | 4 | 322 |  | 8 | 334 |
-|  | 3 | 325 |  | 6 | 334 |
-| Budget initial 2018 | 4 | 322 |  | 8 | 334 |
-| Compte financier 2018 (1) | 3 | 325 |  | 6 | 334 |
+| Destination |  | Personnel | Fonctionnement | Intervention | Investissement | Total |
+| --- | --- | --- | --- | --- | --- | --- |
+|  | Budget initial 2018 | 4 | 322 |  | 8 | 334 |
+| + | Compte de résultat 2018 (1) | 3 | 325 |  | 6 | 334 |
+| Budget initial 2018 |  | 4 | 322 |  | 8 | 334 |
+| Compte financier 2018 (1) |  | 3 | 325 |  | 6 | 334 |
 <!-- /tableau -->
 
 (1) Voté ou soumis à l’approbation du conseil d’administration ou soumis à certification du commissaire aux comptes.
@@ -3798,15 +3798,15 @@ La grande chancellerie participe au financement des travaux de restauration de l
 
 Avertissement
 
-<!-- tableau id=p099-t648 pages=99 unite="(en milliers d’euros)" -->
+<!-- tableau id=p099-t648 pages=99 unite="(en milliers d’euros)" lignes="Budget initial 2018|Compte de résultat 2018 (1)" -->
 Les dépenses présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
 
-| Destination Budget initial 2018 Compte de résultat 2018 (1) | Personnel | Fonctionnement | Intervention | Investissement | Total |
-| --- | --- | --- | --- | --- | --- |
-|  | 21 930 | 5 014 |  | 2 501 | 29 445 |
-|  | 21 398 | 5 738 |  | 2 832 | 29 968 |
-| Budget initial 2018 | 21 930 | 5 014 |  | 2 501 | 29 445 |
-| Compte financier 2018 (1) | 21 398 | 5 738 |  | 2 832 | 29 968 |
+| Destination |  | Personnel | Fonctionnement | Intervention | Investissement | Total |
+| --- | --- | --- | --- | --- | --- | --- |
+|  | Budget initial 2018 | 21 930 | 5 014 |  | 2 501 | 29 445 |
+| + | Compte de résultat 2018 (1) | 21 398 | 5 738 |  | 2 832 | 29 968 |
+| Budget initial 2018 |  | 21 930 | 5 014 |  | 2 501 | 29 445 |
+| Compte financier 2018 (1) |  | 21 398 | 5 738 |  | 2 832 | 29 968 |
 <!-- /tableau -->
 
 (1) Voté ou soumis à l’approbation du conseil d’administration ou soumis à certification du commissaire aux comptes.

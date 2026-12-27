@@ -267,18 +267,24 @@ Indicateur 1.1 : Concours publics à l'agriculture / Excédent brut d'exploitati
 | + | PLF 2025 | 372 608 847 | -63,86 % |  | 296 910 505 | -50,02 % |  |
 | › 29-01 – Plan haies | LFI 2024 | 110 000 000 |  |  | 45 000 000 |  |  |
 | + | PLF 2025 | 30 000 000 | -72,73 % |  | 30 000 000 | -33,33 % |  |
-| › 29-02 – Plan protéines | LFI 2024 | 100 000 000 | -100,00 % |  | 65 000 000 | -100,00 % |  |
-| › 29-03 – Diagnostic carbone | LFI 2024 | 32 000 000 | -100,00 % |  | 20 000 000 | -100,00 % |  |
+| › 29-02 – Plan protéines | LFI 2024 | 100 000 000 |  |  | 65 000 000 |  |  |
+| + | PLF 2025 |  | -100,00 % |  |  | -100,00 % |  |
+| › 29-03 – Diagnostic carbone | LFI 2024 | 32 000 000 |  |  | 20 000 000 |  |  |
+| + | PLF 2025 |  | -100,00 % |  |  | -100,00 % |  |
 | › 29-04 – Fonds en faveur de la souveraineté alimentaire et des transitions | LFI 2024 | 200 000 000 |  |  | 25 000 000 |  |  |
 | + | PLF 2025 | 114 608 847 | -42,70 % |  | 71 608 847 | \+186,44 % |  |
-| › 29-05 – Décarbonation en agriculture | LFI 2024 | 80 000 000 | -100,00 % |  | 80 000 000 | -100,00 % |  |
+| › 29-05 – Décarbonation en agriculture | LFI 2024 | 80 000 000 |  |  | 80 000 000 |  |  |
+| + | PLF 2025 |  | -100,00 % |  |  | -100,00 % |  |
 | › 29-06 – Soutien au renouvellement forestier | LFI 2024 | 250 000 000 |  |  | 100 000 000 |  |  |
 | + | PLF 2025 | 228 000 000 | -8,80 % |  | 195 301 658 | \+95,30 % |  |
-| › 29-07 – Dynamisation de l'aval bois-matériaux | LFI 2024 | 200 000 000 | -100,00 % |  | 200 000 000 | -100,00 % |  |
-| › 29-08 – Défense des forêts contre les incendies | PLF 2025 | 34 000 000 |  |  | 34 000 000 |  |  |
-| › (DFCI) | LFI 2024 |  | -100,00 % |  |  | -100,00 % |  |
-| › 29-09 – Graines et plants, et travaux forestiers | LFI 2024 | 10 000 000 | -100,00 % |  | 10 000 000 | -100,00 % |  |
-| › 29-10 – Forêt en Outre mer | LFI 2024 | 15 000 000 | -100,00 % |  | 15 000 000 | -100,00 % |  |
+| › 29-07 – Dynamisation de l'aval bois-matériaux | LFI 2024 | 200 000 000 |  |  | 200 000 000 |  |  |
+| + | PLF 2025 |  | -100,00 % |  |  | -100,00 % |  |
+| › 29-08 – Défense des forêts contre les incendies (DFCI) | LFI 2024 | 34 000 000 |  |  | 34 000 000 |  |  |
+| + | PLF 2025 |  | -100,00 % |  |  | -100,00 % |  |
+| › 29-09 – Graines et plants, et travaux forestiers | LFI 2024 | 10 000 000 |  |  | 10 000 000 |  |  |
+| + | PLF 2025 |  | -100,00 % |  |  | -100,00 % |  |
+| › 29-10 – Forêt en Outre mer | LFI 2024 | 15 000 000 |  |  | 15 000 000 |  |  |
+| + | PLF 2025 |  | -100,00 % |  |  | -100,00 % |  |
 | 206 – Sécurité et qualité sanitaires de l'alimentation | LFI 2024 | 1 036 116 696 |  | 8 243 188 | 905 703 711 |  | 8 243 188 |
 | + | PLF 2025 | 926 923 512 | -10,54 % | 6 568 267 | 860 481 527 | -4,99 % | 6 568 267 |
 | 01 – Santé, qualité et protection des végétaux | LFI 2024 | 41 181 243 |  | 2 824 000 | 39 947 383 |  | 2 824 000 |
@@ -6624,32 +6630,28 @@ Le principal déterminant du dispositif TO-DE est l’évolution du SMIC. Ainsi,
 
 ##### AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p201-t266 pages=201 -->
+<!-- tableau id=p201-t266 pages=201 lignes="LFI 2024|PLF 2025" -->
 AUTORISATIONS D'ENGAGEMENT
 
-| Action / Sous-action | Titre 6 › Dépenses d’intervention | FdC et AdP attendus |
-| --- | --- | --- |
-| LFI 2024 |  |  |
-| PLF 2025 |  |  |
-| 01 – Allègements de cotisations et contributions sociales | 423 000 000 | 0 |
-|  | 448 500 000 | 0 |
-| Totaux | 423 000 000 | 0 |
-|  | 448 500 000 | 0 |
+| Action / Sous-action |  | Titre 6 › Dépenses d’intervention | FdC et AdP attendus |
+| --- | --- | --- | --- |
+| 01 – Allègements de cotisations et contributions sociales | LFI 2024 | 423 000 000 | 0 |
+| + | PLF 2025 | 448 500 000 | 0 |
+| Totaux | LFI 2024 | 423 000 000 | 0 |
+| + | PLF 2025 | 448 500 000 | 0 |
 <!-- /tableau -->
 
 ##### CREDITS DE PAIEMENTS
 
-<!-- tableau id=p201-t398 pages=201 -->
+<!-- tableau id=p201-t398 pages=201 lignes="LFI 2024|PLF 2025" -->
 CREDITS DE PAIEMENTS
 
-| Action / Sous-action | Titre 6 › Dépenses d’intervention | FdC et AdP attendus |
-| --- | --- | --- |
-| LFI 2024 |  |  |
-| PLF 2025 |  |  |
-| 01 – Allègements de cotisations et contributions sociales | 423 000 000 | 0 |
-|  | 448 500 000 | 0 |
-| Totaux | 423 000 000 | 0 |
-|  | 448 500 000 | 0 |
+| Action / Sous-action |  | Titre 6 › Dépenses d’intervention | FdC et AdP attendus |
+| --- | --- | --- | --- |
+| 01 – Allègements de cotisations et contributions sociales | LFI 2024 | 423 000 000 | 0 |
+| + | PLF 2025 | 448 500 000 | 0 |
+| Totaux | LFI 2024 | 423 000 000 | 0 |
+| + | PLF 2025 | 448 500 000 | 0 |
 <!-- /tableau -->
 
 <!-- p. 202 -->

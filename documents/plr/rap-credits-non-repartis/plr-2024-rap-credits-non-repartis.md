@@ -152,49 +152,49 @@ La dotation pour mesures générales en matière de rémunération, ouverte sur 
 
 #### 2024 / AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p013-t244 pages=13 -->
+<!-- tableau id=p013-t244 pages=13 lignes="Prévision LFI 2024|Consommation 2024" -->
 2024 / AUTORISATIONS D'ENGAGEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2024 Consommation 2024 | Titre 2 Dépenses de personnel | Total | Total y.c. FdC et AdP prévus en LFI |
-| --- | --- | --- | --- |
-| 01 – Provision relative aux rémunérations publiques | 285 526 298 | 285 526 298 | 285 526 298 |
-|  |  | 0 |  |
-| Total des AE prévues en LFI 285 526 298 |  | 285 526 298 | 285 526 298 |
-| Ouvertures / annulations par FdC et AdP |  |  |  |
-| Ouvertures / annulations hors FdC et AdP -75 975 617 |  | -75 975 617 |  |
-| Total des AE ouvertes 209 550 681 |  | 209 550 681 |  |
-| Total des AE consommées 0 |  | 0 |  |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 2 Dépenses de personnel | Total | Total y.c. FdC et AdP prévus en LFI |
+| --- | --- | --- | --- | --- |
+| 01 – Provision relative aux rémunérations publiques | Prévision LFI 2024 | 285 526 298 | 285 526 298 | 285 526 298 |
+| + | Consommation 2024 |  | 0 |  |
+| Total des AE prévues en LFI 285 526 298 |  |  | 285 526 298 | 285 526 298 |
+| Ouvertures / annulations par FdC et AdP |  |  |  |  |
+| Ouvertures / annulations hors FdC et AdP -75 975 617 |  |  | -75 975 617 |  |
+| Total des AE ouvertes 209 550 681 |  |  | 209 550 681 |  |
+| Total des AE consommées 0 |  |  | 0 |  |
 <!-- /tableau -->
 
 #### 2024 / CREDITS DE PAIEMENT
 
-<!-- tableau id=p013-t430 pages=13 -->
+<!-- tableau id=p013-t430 pages=13 lignes="Prévision LFI 2024|Consommation 2024" -->
 2024 / CREDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2024 Consommation 2024 | Titre 2 Dépenses de personnel | Total | Total y.c. FdC et AdP prévus en LFI |
-| --- | --- | --- | --- |
-| 01 – Provision relative aux rémunérations publiques | 285 526 298 | 285 526 298 | 285 526 298 |
-|  |  | 0 |  |
-| Total des CP prévus en LFI 285 526 298 |  | 285 526 298 | 285 526 298 |
-| Ouvertures / annulations par FdC et AdP |  |  |  |
-| Ouvertures / annulations hors FdC et AdP -75 975 617 |  | -75 975 617 |  |
-| Total des CP ouverts 209 550 681 |  | 209 550 681 |  |
-| Total des CP consommés 0 |  | 0 |  |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 2 Dépenses de personnel | Total | Total y.c. FdC et AdP prévus en LFI |
+| --- | --- | --- | --- | --- |
+| 01 – Provision relative aux rémunérations publiques | Prévision LFI 2024 | 285 526 298 | 285 526 298 | 285 526 298 |
+| + | Consommation 2024 |  | 0 |  |
+| Total des CP prévus en LFI 285 526 298 |  |  | 285 526 298 | 285 526 298 |
+| Ouvertures / annulations par FdC et AdP |  |  |  |  |
+| Ouvertures / annulations hors FdC et AdP -75 975 617 |  |  | -75 975 617 |  |
+| Total des CP ouverts 209 550 681 |  |  | 209 550 681 |  |
+| Total des CP consommés 0 |  |  | 0 |  |
 <!-- /tableau -->
 
 #### 2023 / PRESENTATION PAR ACTION ET TITRE DES CREDITS VOTES (LFI) ET DES CREDITS CONSOMMES
 
 #### 2023 / AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p013-t710 pages=13 -->
+<!-- tableau id=p013-t710 pages=13 lignes="Prévision LFI 2023|Consommation 2023" -->
 2023 / AUTORISATIONS D'ENGAGEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2023 Consommation 2023 | Titre 2 Dépenses de personnel | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
-| --- | --- | --- | --- |
-| 01 – Provision relative aux rémunérations publiques | 80 000 000 | 80 000 000 | 80 000 000 |
-|  |  |  | 0 |
-| Total des AE prévues en LFI 80 000 000 |  | 80 000 000 | 80 000 000 |
-| Total des AE consommées 0 |  |  | 0 |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 2 Dépenses de personnel | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
+| --- | --- | --- | --- | --- |
+| 01 – Provision relative aux rémunérations publiques | Prévision LFI 2023 | 80 000 000 | 80 000 000 | 80 000 000 |
+| + | Consommation 2023 |  |  | 0 |
+| Total des AE prévues en LFI 80 000 000 |  |  | 80 000 000 | 80 000 000 |
+| Total des AE consommées 0 |  |  |  | 0 |
 <!-- /tableau -->
 
 <!-- p. 14 -->
@@ -202,15 +202,15 @@ La dotation pour mesures générales en matière de rémunération, ouverte sur 
 
 #### 2023 / CREDITS DE PAIEMENT
 
-<!-- tableau id=p014-t164 pages=14 -->
+<!-- tableau id=p014-t164 pages=14 lignes="Prévision LFI 2023|Consommation 2023" -->
 2023 / CREDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2023 Consommation 2023 | Titre 2 Dépenses de personnel | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
-| --- | --- | --- | --- |
-| 01 – Provision relative aux rémunérations publiques | 80 000 000 | 80 000 000 | 80 000 000 |
-|  |  |  | 0 |
-| Total des CP prévus en LFI 80 000 000 |  | 80 000 000 | 80 000 000 |
-| Total des CP consommés 0 |  |  | 0 |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 2 Dépenses de personnel | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
+| --- | --- | --- | --- | --- |
+| 01 – Provision relative aux rémunérations publiques | Prévision LFI 2023 | 80 000 000 | 80 000 000 | 80 000 000 |
+| + | Consommation 2023 |  |  | 0 |
+| Total des CP prévus en LFI 80 000 000 |  |  | 80 000 000 | 80 000 000 |
+| Total des CP consommés 0 |  |  |  | 0 |
 <!-- /tableau -->
 
 #### PRESENTATION PAR TITRE ET CATEGORIE DES CREDITS CONSOMMES
@@ -321,49 +321,49 @@ En 2024, deux arrêtés de répartition ont annulé un montant de 76,0 M€ :
 
 #### 2024 / AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p020-t244 pages=20 -->
+<!-- tableau id=p020-t244 pages=20 lignes="Prévision LFI 2024|Consommation 2024" -->
 2024 / AUTORISATIONS D'ENGAGEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2024 Consommation 2024 | Titre 3 Dépenses de fonctionnement | Total | Total y.c. FdC et AdP prévus en LFI |
-| --- | --- | --- | --- |
-| 01 – Dépenses accidentelles et imprévisibles | 525 000 000 | 525 000 000 | 525 000 000 |
-|  |  | 0 |  |
-| Total des AE prévues en LFI 525 000 000 |  | 525 000 000 | 525 000 000 |
-| Ouvertures / annulations par FdC et AdP |  |  |  |
-| Ouvertures / annulations hors FdC et AdP -340 326 344 |  | -340 326 344 |  |
-| Total des AE ouvertes 184 673 656 |  | 184 673 656 |  |
-| Total des AE consommées 0 |  | 0 |  |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 3 Dépenses de fonctionnement | Total | Total y.c. FdC et AdP prévus en LFI |
+| --- | --- | --- | --- | --- |
+| 01 – Dépenses accidentelles et imprévisibles | Prévision LFI 2024 | 525 000 000 | 525 000 000 | 525 000 000 |
+| + | Consommation 2024 |  | 0 |  |
+| Total des AE prévues en LFI 525 000 000 |  |  | 525 000 000 | 525 000 000 |
+| Ouvertures / annulations par FdC et AdP |  |  |  |  |
+| Ouvertures / annulations hors FdC et AdP -340 326 344 |  |  | -340 326 344 |  |
+| Total des AE ouvertes 184 673 656 |  |  | 184 673 656 |  |
+| Total des AE consommées 0 |  |  | 0 |  |
 <!-- /tableau -->
 
 #### 2024 / CREDITS DE PAIEMENT
 
-<!-- tableau id=p020-t430 pages=20 -->
+<!-- tableau id=p020-t430 pages=20 lignes="Prévision LFI 2024|Consommation 2024" -->
 2024 / CREDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2024 Consommation 2024 | Titre 3 Dépenses de fonctionnement | Total | Total y.c. FdC et AdP prévus en LFI |
-| --- | --- | --- | --- |
-| 01 – Dépenses accidentelles et imprévisibles | 225 000 000 | 225 000 000 | 225 000 000 |
-|  |  | 0 |  |
-| Total des CP prévus en LFI 225 000 000 |  | 225 000 000 | 225 000 000 |
-| Ouvertures / annulations par FdC et AdP |  |  |  |
-| Ouvertures / annulations hors FdC et AdP -169 900 000 |  | -169 900 000 |  |
-| Total des CP ouverts 55 100 000 |  | 55 100 000 |  |
-| Total des CP consommés 0 |  | 0 |  |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 3 Dépenses de fonctionnement | Total | Total y.c. FdC et AdP prévus en LFI |
+| --- | --- | --- | --- | --- |
+| 01 – Dépenses accidentelles et imprévisibles | Prévision LFI 2024 | 225 000 000 | 225 000 000 | 225 000 000 |
+| + | Consommation 2024 |  | 0 |  |
+| Total des CP prévus en LFI 225 000 000 |  |  | 225 000 000 | 225 000 000 |
+| Ouvertures / annulations par FdC et AdP |  |  |  |  |
+| Ouvertures / annulations hors FdC et AdP -169 900 000 |  |  | -169 900 000 |  |
+| Total des CP ouverts 55 100 000 |  |  | 55 100 000 |  |
+| Total des CP consommés 0 |  |  | 0 |  |
 <!-- /tableau -->
 
 #### 2023 / PRESENTATION PAR ACTION ET TITRE DES CREDITS VOTES (LFI) ET DES CREDITS CONSOMMES
 
 #### 2023 / AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p020-t709 pages=20 -->
+<!-- tableau id=p020-t709 pages=20 lignes="Prévision LFI 2023|Consommation 2023" -->
 2023 / AUTORISATIONS D'ENGAGEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2023 Consommation 2023 | Titre 3 Dépenses de fonctionnement | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
-| --- | --- | --- | --- |
-| 01 – Dépenses accidentelles et imprévisibles | 1 374 000 000 | 1 374 000 000 | 1 374 000 000 |
-|  |  |  | 0 |
-| Total des AE prévues en LFI 1 374 000 000 |  | 1 374 000 000 | 1 374 000 000 |
-| Total des AE consommées 0 |  |  | 0 |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 3 Dépenses de fonctionnement | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
+| --- | --- | --- | --- | --- |
+| 01 – Dépenses accidentelles et imprévisibles | Prévision LFI 2023 | 1 374 000 000 | 1 374 000 000 | 1 374 000 000 |
+| + | Consommation 2023 |  |  | 0 |
+| Total des AE prévues en LFI 1 374 000 000 |  |  | 1 374 000 000 | 1 374 000 000 |
+| Total des AE consommées 0 |  |  |  | 0 |
 <!-- /tableau -->
 
 <!-- p. 21 -->
@@ -371,15 +371,15 @@ En 2024, deux arrêtés de répartition ont annulé un montant de 76,0 M€ :
 
 #### 2023 / CREDITS DE PAIEMENT
 
-<!-- tableau id=p021-t164 pages=21 -->
+<!-- tableau id=p021-t164 pages=21 lignes="Prévision LFI 2023|Consommation 2023" -->
 2023 / CREDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2023 Consommation 2023 | Titre 3 Dépenses de fonctionnement | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
-| --- | --- | --- | --- |
-| 01 – Dépenses accidentelles et imprévisibles | 1 074 000 000 | 1 074 000 000 | 1 074 000 000 |
-|  |  |  | 0 |
-| Total des CP prévus en LFI 1 074 000 000 |  | 1 074 000 000 | 1 074 000 000 |
-| Total des CP consommés 0 |  |  | 0 |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 3 Dépenses de fonctionnement | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
+| --- | --- | --- | --- | --- |
+| 01 – Dépenses accidentelles et imprévisibles | Prévision LFI 2023 | 1 074 000 000 | 1 074 000 000 | 1 074 000 000 |
+| + | Consommation 2023 |  |  | 0 |
+| Total des CP prévus en LFI 1 074 000 000 |  |  | 1 074 000 000 | 1 074 000 000 |
+| Total des CP consommés 0 |  |  |  | 0 |
 <!-- /tableau -->
 
 #### PRESENTATION PAR TITRE ET CATEGORIE DES CREDITS CONSOMMES

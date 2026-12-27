@@ -16,3 +16,16 @@ valeurs:
     nom: Sécurité sociale
     motifs:
     - \btransferts? a la securite sociale\b
+  afitf:
+    nom: Agence de financement des infrastructures de transport de France (AFITF)
+    motifs:
+    - \bafitf\b
+  ile-de-france-mobilites:
+    nom: Île-de-France Mobilités
+    motifs:
+    - \bile de france mobilites\b
+    - \bstif\b
+  audiovisuel-public:
+    nom: Audiovisuel public
+    motifs:
+    - \baudiovisuel public\b

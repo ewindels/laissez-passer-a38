@@ -2143,13 +2143,13 @@ Comme chaque année, un versement a été effectué au profit de la mission opé
 
 #### ACTION 04 – Dotations Outre-Mer
 
-<!-- tableau id=p064-t361 pages=64 -->
+<!-- tableau id=p064-t361 pages=64 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 04 – Dotations Outre-Mer
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 04 – Dotations Outre-Mer |  | 145 386 134 | 145 386 134 |  | 145 386 134 | 145 386 134 |
-|  |  | 145 080 015 | 145 080 015 |  | 145 080 015 | 145 080 015 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 04 – Dotations Outre-Mer | Prévision LFI y.c. FdC et AdP |  | 145 386 134 | 145 386 134 |  | 145 386 134 | 145 386 134 |
+| + | Réalisation |  | 145 080 015 | 145 080 015 |  | 145 080 015 | 145 080 015 |
 <!-- /tableau -->
 
 145 386 134 € en AE = CP ont été inscrits en LFI 2022 sur l’action n° 04 du programme 122 « dotations outre-mer ». Ces crédits ont été consommés à hauteur 145 080 015 € en AE=CP, soit quasiment l’intégralité des crédits ouverts. L’écart entre le montant prévu en LFI et le montant effectivement consommé s’explique par un abondement de la DGC Polynésie française ayant fait l’objet d’une double comptabilisation en LFI pour 2021, lors du dernier ajustement de la compensation due à la Polynésie française (soit +300 k€ au titre de l’extension en année pleine des charges résultant du transfert de trois aérodromes). Cette anomalie a été régularisée en LFI 2023.

@@ -1108,22 +1108,22 @@ retraite
 
 Bilan des engagements du régime Le montant des engagements déjà pris par L’ENIM au 31 décembre 2007, c’est-à-dire le montant des pensions (en euros constants) à payer dans l’hypothèse où cesserait toute cotisation et donc tout droit nouveau à cette date, a pu être estimé à 27,5 milliards d’euros. Rapport entre la durée moyenne d’activité et la durée moyenne de service de la pension
 
-<!-- tableau id=p047-t188 pages=47 -->
-| Année de liquidation de la retraite 1995 1996 1997 1998 1999 2000 2001 2002 2003 2004 2005 2006 2007 | Durée moyenne (en années) retenue à la liquidation de la pension (1) | Durée moyenne (en années) de service de la pension (2) | Ratio (1)/(2) |
-| --- | --- | --- | --- |
-|  | 25,73 | 18,42 | 1,40 |
-|  | 25,9 | 18,58 | 1,39 |
-|  | 24,97 | 18,88 | 1,32 |
-|  | 24,86 | 18,86 | 1,32 |
-|  | 24,24 | 18,98 | 1,28 |
-|  | 23,77 | 18,99 | 1,25 |
-|  | 23,75 | 18,87 | 1,26 |
-|  | 23,83 | 19,39 | 1,23 |
-|  | 23,22 | 19,57 | 1,19 |
-|  | 23,07 | 19,70 | 1,17 |
-|  | 22,19 | 19,85 | 1,12 |
-|  | 21,97 | 19,96 | 1,10 |
-|  | 21,29 | 19,86 | 1,07 |
+<!-- tableau id=p047-t188 pages=47 lignes=1995|1996|1997|1998|1999|2000|2001|2002|2003|2004|2005|2006|2007 -->
+| Année de liquidation de la retraite |  | Durée moyenne (en années) retenue à la liquidation de la pension (1) | Durée moyenne (en années) de service de la pension (2) | Ratio (1)/(2) |
+| --- | --- | --- | --- | --- |
+|  | 1995 | 25,73 | 18,42 | 1,40 |
+| + | 1996 | 25,9 | 18,58 | 1,39 |
+| + | 1997 | 24,97 | 18,88 | 1,32 |
+| + | 1998 | 24,86 | 18,86 | 1,32 |
+| + | 1999 | 24,24 | 18,98 | 1,28 |
+| + | 2000 | 23,77 | 18,99 | 1,25 |
+| + | 2001 | 23,75 | 18,87 | 1,26 |
+| + | 2002 | 23,83 | 19,39 | 1,23 |
+| + | 2003 | 23,22 | 19,57 | 1,19 |
+| + | 2004 | 23,07 | 19,70 | 1,17 |
+| + | 2005 | 22,19 | 19,85 | 1,12 |
+| + | 2006 | 21,97 | 19,96 | 1,10 |
+| + | 2007 | 21,29 | 19,86 | 1,07 |
 <!-- /tableau -->
 
 Le rapport entre la durée moyenne d’activité et la durée moyenne de service de la pension peut être appréhendé à partir des décès de l’année. Sa baisse résulte de deux phénomènes allant dans le même sens :

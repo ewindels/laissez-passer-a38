@@ -3217,13 +3217,13 @@ Tableau de financement abrégé (en milliers d’euros)
 
 ### DÉPENSES 2010 DE L’OPÉRATEUR PAR DESTINATION
 
-<!-- tableau id=p091-t192 pages=91 unite="(en milliers d’euros)" -->
+<!-- tableau id=p091-t192 pages=91 unite="(en milliers d’euros)" lignes=Prévision|Consommation -->
 Avertissement : Les dépenses 2010 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
 
-| Destination Prévision Consommation | Personnel | Fonctionnement | Intervention | Investissement | Total |
-| --- | --- | --- | --- | --- | --- |
-|  | 11 941 | 13 172 |  | 6 704 | 31 817 |
-|  | 11 835 | 12 154 |  | 6 244 | 30 233 |
+| Destination |  | Personnel | Fonctionnement | Intervention | Investissement | Total |
+| --- | --- | --- | --- | --- | --- | --- |
+|  | Prévision | 11 941 | 13 172 |  | 6 704 | 31 817 |
+| + | Consommation | 11 835 | 12 154 |  | 6 244 | 30 233 |
 <!-- /tableau -->
 
 ### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR

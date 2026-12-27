@@ -860,13 +860,13 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 *
 
 #### ACTION 01 – Liens armées-jeunesse
 
-<!-- tableau id=p028-t213 pages=28 -->
+<!-- tableau id=p028-t213 pages=28 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 01 – Liens armées-jeunesse
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 – Liens armées-jeunesse |  | 21 633 726 | 21 633 726 |  | 21 512 756 | 21 512 756 |
-|  |  | 17 572 280 | 17 572 280 |  | 17 364 684 | 17 364 684 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Liens armées-jeunesse | Prévision LFI y.c. FdC et AdP |  | 21 633 726 | 21 633 726 |  | 21 512 756 | 21 512 756 |
+| + | Réalisation |  | 17 572 280 | 17 572 280 |  | 17 364 684 | 17 364 684 |
 <!-- /tableau -->
 
 ##### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -1046,13 +1046,13 @@ Enfin, le SMV a bénéficié d’une première avance de 20 % de la subvention 
 
 #### ACTION 02 – Politique de mémoire
 
-<!-- tableau id=p032-t349 pages=32 -->
+<!-- tableau id=p032-t349 pages=32 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 02 – Politique de mémoire
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 02 – Politique de mémoire |  | 17 606 131 | 17 606 131 |  | 17 606 131 | 17 606 131 |
-|  |  | 21 381 298 | 21 381 298 |  | 21 458 385 | 21 458 385 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 02 – Politique de mémoire | Prévision LFI y.c. FdC et AdP |  | 17 606 131 | 17 606 131 |  | 17 606 131 | 17 606 131 |
+| + | Réalisation |  | 21 381 298 | 21 381 298 |  | 21 458 385 | 21 458 385 |
 <!-- /tableau -->
 
 ##### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -2853,13 +2853,13 @@ SYNTHÈSE ACTION 03
 
 #### ACTION 07 – Actions en faveur des rapatriés
 
-<!-- tableau id=p075-t161 pages=75 -->
+<!-- tableau id=p075-t161 pages=75 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 07 – Actions en faveur des rapatriés
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 07 – Actions en faveur des rapatriés |  | 24 780 968 | 24 780 968 |  | 24 780 968 | 24 780 968 |
-|  |  | 24 780 968 | 24 780 968 |  | 24 780 968 | 24 780 968 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 07 – Actions en faveur des rapatriés | Prévision LFI y.c. FdC et AdP |  | 24 780 968 | 24 780 968 |  | 24 780 968 | 24 780 968 |
+| + | Réalisation |  | 24 780 968 | 24 780 968 |  | 24 780 968 | 24 780 968 |
 <!-- /tableau -->
 
 ##### ÉLÉMENTS DE LA DÉPENSE PAR NATURE

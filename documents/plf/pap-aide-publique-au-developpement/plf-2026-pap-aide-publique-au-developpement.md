@@ -222,8 +222,10 @@ Cet indicateur rapporte le montant des frais généraux (dépenses de personnel,
 | 10 – Action humanitaire | PLF 2026 | 294 000 000 |  |  | 294 000 000 |  |  |
 | › 10-01 – Action humanitaire bilatérale | PLF 2026 | 244 000 000 |  |  | 244 000 000 |  |  |
 | › 10-02 – Action humanitaire multilatérale | PLF 2026 | 50 000 000 |  |  | 50 000 000 |  |  |
-| 370 – Restitution des « biens mal acquis » | LFI 2025 | 32 000 000 | -100,00 % |  |  |  |  |
-| 01 – BMA_Coopération bilatérale | LFI 2025 | 32 000 000 | -100,00 % |  |  |  |  |
+| 370 – Restitution des « biens mal acquis » | LFI 2025 | 32 000 000 |  |  |  |  |  |
+| + | PLF 2026 |  | -100,00 % |  |  |  |  |
+| 01 – BMA_Coopération bilatérale | LFI 2025 | 32 000 000 |  |  |  |  |  |
+| + | PLF 2026 |  | -100,00 % |  |  |  |  |
 | 384 – Fonds de solidarité pour le développement | LFI 2025 | 738 000 000 |  |  | 738 000 000 |  |  |
 | + | PLF 2026 | 1 843 685 704 | \+149,82 % |  | 738 000 000 |  |  |
 | 01 – Fonds de solidarité pour le développement | LFI 2025 | 738 000 000 |  |  | 738 000 000 |  |  |
@@ -278,7 +280,8 @@ Cet indicateur rapporte le montant des frais généraux (dépenses de personnel,
 | + | Prévision indicative 2028 | 1 006 520 439 | -2,87 % |  | 1 294 686 198 | -7,71 % |  |
 | 370 – Restitution des « biens mal acquis » | LFI 2025 | 32 000 000 |  |  |  |  |  |
 | + | PLF 2026 |  | -100,00 % |  |  |  |  |
-| › Titre 6 – Dépenses d’intervention | LFI 2025 | 32 000 000 | -100,00 % |  |  |  |  |
+| › Titre 6 – Dépenses d’intervention | LFI 2025 | 32 000 000 |  |  |  |  |  |
+| + | PLF 2026 |  | -100,00 % |  |  |  |  |
 | 384 – Fonds de solidarité pour le développement | LFI 2025 | 738 000 000 |  |  | 738 000 000 |  |  |
 | + | PLF 2026 | 1 843 685 704 | \+149,82 % |  | 738 000 000 |  |  |
 | + | Prévision indicative 2027 | 231 648 274 | -87,44 % |  | 738 000 000 |  |  |
@@ -1395,30 +1398,28 @@ La dotation de l’Agence transitera par le compte d’affectation spéciale « 
 
 ##### AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p055-t267 pages=55 -->
+<!-- tableau id=p055-t267 pages=55 lignes="LFI 2025|PLF 2026" -->
 AUTORISATIONS D'ENGAGEMENT
 
-| Action / Sous-action › LFI 2025 | Titre 7 › Dépenses d’opérations financières | FdC et AdP attendus |
-| --- | --- | --- |
-| PLF 2026 |  |  |
-| 01 – Renforcement des fonds propres de l'Agence française de développement | 145 000 000 | 0 |
-|  | 100 000 000 | 0 |
-| Totaux | 145 000 000 | 0 |
-|  | 100 000 000 | 0 |
+| Action / Sous-action |  | Titre 7 › Dépenses d’opérations financières | FdC et AdP attendus |
+| --- | --- | --- | --- |
+| 01 – Renforcement des fonds propres de l'Agence française de développement | LFI 2025 | 145 000 000 | 0 |
+| + | PLF 2026 | 100 000 000 | 0 |
+| Totaux | LFI 2025 | 145 000 000 | 0 |
+| + | PLF 2026 | 100 000 000 | 0 |
 <!-- /tableau -->
 
 ##### CREDITS DE PAIEMENTS
 
-<!-- tableau id=p055-t398 pages=55 -->
+<!-- tableau id=p055-t398 pages=55 lignes="LFI 2025|PLF 2026" -->
 CREDITS DE PAIEMENTS
 
-| Action / Sous-action › LFI 2025 | Titre 7 › Dépenses d’opérations financières | FdC et AdP attendus |
-| --- | --- | --- |
-| PLF 2026 |  |  |
-| 01 – Renforcement des fonds propres de l'Agence française de développement | 145 000 000 | 0 |
-|  | 100 000 000 | 0 |
-| Totaux | 145 000 000 | 0 |
-|  | 100 000 000 | 0 |
+| Action / Sous-action |  | Titre 7 › Dépenses d’opérations financières | FdC et AdP attendus |
+| --- | --- | --- | --- |
+| 01 – Renforcement des fonds propres de l'Agence française de développement | LFI 2025 | 145 000 000 | 0 |
+| + | PLF 2026 | 100 000 000 | 0 |
+| Totaux | LFI 2025 | 145 000 000 | 0 |
+| + | PLF 2026 | 100 000 000 | 0 |
 <!-- /tableau -->
 
 ##### PRESENTATION DES CREDITS PAR TITRE POUR 2025, 2026, 2027 ET 2028
@@ -2976,32 +2977,28 @@ Pour la première fois, le programme a été doté en loi de finances initiale (
 
 ##### AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p108-t267 pages=108 -->
+<!-- tableau id=p108-t267 pages=108 lignes="LFI 2025|PLF 2026" -->
 AUTORISATIONS D'ENGAGEMENT
 
-| Action / Sous-action | Titre 6 › Dépenses d’intervention | FdC et AdP attendus |
-| --- | --- | --- |
-| LFI 2025 |  |  |
-| PLF 2026 |  |  |
-| 01 – BMA_Coopération bilatérale | 32 000 000 | 0 |
-|  | 0 | 0 |
-| Totaux | 32 000 000 | 0 |
-|  | 0 | 0 |
+| Action / Sous-action |  | Titre 6 › Dépenses d’intervention | FdC et AdP attendus |
+| --- | --- | --- | --- |
+| 01 – BMA_Coopération bilatérale | LFI 2025 | 32 000 000 | 0 |
+| + | PLF 2026 | 0 | 0 |
+| Totaux | LFI 2025 | 32 000 000 | 0 |
+| + | PLF 2026 | 0 | 0 |
 <!-- /tableau -->
 
 ##### CREDITS DE PAIEMENTS
 
-<!-- tableau id=p108-t398 pages=108 -->
+<!-- tableau id=p108-t398 pages=108 lignes="LFI 2025|PLF 2026" -->
 CREDITS DE PAIEMENTS
 
-| Action / Sous-action | Titre 6 › Dépenses d’intervention | FdC et AdP attendus |
-| --- | --- | --- |
-| LFI 2025 |  |  |
-| PLF 2026 |  |  |
-| 01 – BMA_Coopération bilatérale | 0 | 0 |
-|  | 0 | 0 |
-| Totaux | 0 | 0 |
-|  | 0 | 0 |
+| Action / Sous-action |  | Titre 6 › Dépenses d’intervention | FdC et AdP attendus |
+| --- | --- | --- | --- |
+| 01 – BMA_Coopération bilatérale | LFI 2025 | 0 | 0 |
+| + | PLF 2026 | 0 | 0 |
+| Totaux | LFI 2025 | 0 | 0 |
+| + | PLF 2026 | 0 | 0 |
 <!-- /tableau -->
 
 ##### PRESENTATION DES CREDITS PAR TITRE POUR 2025, 2026, 2027 ET 2028
@@ -3170,32 +3167,28 @@ Afin d’améliorer le pilotage et la lisibilité de notre action en matière de
 
 ##### AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p117-t267 pages=117 -->
+<!-- tableau id=p117-t267 pages=117 lignes="LFI 2025|PLF 2026" -->
 AUTORISATIONS D'ENGAGEMENT
 
-| Action / Sous-action | Titre 6 › Dépenses d’intervention | FdC et AdP attendus |
-| --- | --- | --- |
-| LFI 2025 |  |  |
-| PLF 2026 |  |  |
-| 01 – Fonds de solidarité pour le développement | 738 000 000 | 0 |
-|  | 1 843 685 704 | 0 |
-| Totaux | 738 000 000 | 0 |
-|  | 1 843 685 704 | 0 |
+| Action / Sous-action |  | Titre 6 › Dépenses d’intervention | FdC et AdP attendus |
+| --- | --- | --- | --- |
+| 01 – Fonds de solidarité pour le développement | LFI 2025 | 738 000 000 | 0 |
+| + | PLF 2026 | 1 843 685 704 | 0 |
+| Totaux | LFI 2025 | 738 000 000 | 0 |
+| + | PLF 2026 | 1 843 685 704 | 0 |
 <!-- /tableau -->
 
 ##### CREDITS DE PAIEMENTS
 
-<!-- tableau id=p117-t398 pages=117 -->
+<!-- tableau id=p117-t398 pages=117 lignes="LFI 2025|PLF 2026" -->
 CREDITS DE PAIEMENTS
 
-| Action / Sous-action | Titre 6 › Dépenses d’intervention | FdC et AdP attendus |
-| --- | --- | --- |
-| LFI 2025 |  |  |
-| PLF 2026 |  |  |
-| 01 – Fonds de solidarité pour le développement | 738 000 000 | 0 |
-|  | 738 000 000 | 0 |
-| Totaux | 738 000 000 | 0 |
-|  | 738 000 000 | 0 |
+| Action / Sous-action |  | Titre 6 › Dépenses d’intervention | FdC et AdP attendus |
+| --- | --- | --- | --- |
+| 01 – Fonds de solidarité pour le développement | LFI 2025 | 738 000 000 | 0 |
+| + | PLF 2026 | 738 000 000 | 0 |
+| Totaux | LFI 2025 | 738 000 000 | 0 |
+| + | PLF 2026 | 738 000 000 | 0 |
 <!-- /tableau -->
 
 ##### PRESENTATION DES CREDITS PAR TITRE POUR 2025, 2026, 2027 ET 2028

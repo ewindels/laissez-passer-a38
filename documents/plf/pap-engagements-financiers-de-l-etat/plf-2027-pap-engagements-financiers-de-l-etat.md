@@ -241,7 +241,8 @@ Dans le cadre de cette mission, l’État s’engage à assurer son financement 
 | + | PLF 2027 | 65 300 000 | -4,81 % |  | 65 300 000 | -4,81 % |  |
 | › 04-02 – Assurance-prospection | LFI 2026 | 61 600 000 |  |  | 61 600 000 |  |  |
 | + | PLF 2027 | 55 300 000 | -10,23 % |  | 55 300 000 | -10,23 % |  |
-| › 04-03 – Garantie de change | LFI 2026 | 1 000 000 | -100,00 % |  | 1 000 000 | -100,00 % |  |
+| › 04-03 – Garantie de change | LFI 2026 | 1 000 000 |  |  | 1 000 000 |  |  |
+| + | PLF 2027 |  | -100,00 % |  |  | -100,00 % |  |
 | › 04-06 – Garantie du risque exportateur | LFI 2026 | 6 000 000 |  |  | 6 000 000 |  |  |
 | + | PLF 2027 | 10 000 000 | \+66,67 % |  | 10 000 000 | \+66,67 % |  |
 | 05 – Autres garanties | LFI 2026 | 162 352 771 |  |  | 162 352 771 |  |  |
@@ -1085,32 +1086,28 @@ La réforme du système ferroviaire décidée en 2018 s’était accompagnée de
 
 ##### AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p047-t267 pages=47 -->
+<!-- tableau id=p047-t267 pages=47 lignes="LFI 2026|PLF 2027" -->
 AUTORISATIONS D'ENGAGEMENT
 
-| Action / Sous-action | Titre 4 › Charges de la dette de l’État | FdC et AdP attendus |
-| --- | --- | --- |
-| LFI 2026 |  |  |
-| PLF 2027 |  |  |
-| 01 – Charge de la dette de SNCF Réseau reprise par l'État | 661 000 000 | 0 |
-|  | 561 000 000 | 0 |
-| Totaux | 661 000 000 | 0 |
-|  | 561 000 000 | 0 |
+| Action / Sous-action |  | Titre 4 › Charges de la dette de l’État | FdC et AdP attendus |
+| --- | --- | --- | --- |
+| 01 – Charge de la dette de SNCF Réseau reprise par l'État | LFI 2026 | 661 000 000 | 0 |
+| + | PLF 2027 | 561 000 000 | 0 |
+| Totaux | LFI 2026 | 661 000 000 | 0 |
+| + | PLF 2027 | 561 000 000 | 0 |
 <!-- /tableau -->
 
 ##### CRÉDITS DE PAIEMENTS
 
-<!-- tableau id=p047-t398 pages=47 -->
+<!-- tableau id=p047-t398 pages=47 lignes="LFI 2026|PLF 2027" -->
 CRÉDITS DE PAIEMENTS
 
-| Action / Sous-action | Titre 4 › Charges de la dette de l’État | FdC et AdP attendus |
-| --- | --- | --- |
-| LFI 2026 |  |  |
-| PLF 2027 |  |  |
-| 01 – Charge de la dette de SNCF Réseau reprise par l'État | 661 000 000 | 0 |
-|  | 561 000 000 | 0 |
-| Totaux | 661 000 000 | 0 |
-|  | 561 000 000 | 0 |
+| Action / Sous-action |  | Titre 4 › Charges de la dette de l’État | FdC et AdP attendus |
+| --- | --- | --- | --- |
+| 01 – Charge de la dette de SNCF Réseau reprise par l'État | LFI 2026 | 661 000 000 | 0 |
+| + | PLF 2027 | 561 000 000 | 0 |
+| Totaux | LFI 2026 | 661 000 000 | 0 |
+| + | PLF 2027 | 561 000 000 | 0 |
 <!-- /tableau -->
 
 <!-- p. 48 -->
@@ -2771,30 +2768,28 @@ Quelles que soient les prévisions concernant le nombre de virements, l’object
 
 ##### AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p106-t267 pages=106 -->
+<!-- tableau id=p106-t267 pages=106 lignes="LFI 2026|PLF 2027" -->
 AUTORISATIONS D'ENGAGEMENT
 
-| Action / Sous-action › LFI 2026 | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total | FdC et AdP attendus |
-| --- | --- | --- | --- | --- |
-| PLF 2027 |  |  |  |  |
-| 01 – Fonds de soutien relatif aux prêts et contrats financiers structurés à risque | 0 | 0 | 0 | 11 500 000 |
-|  | 0 | 0 | 0 | 11 500 000 |
-| Totaux | 0 | 0 | 0 | 11 500 000 |
-|  | 0 | 0 | 0 | 11 500 000 |
+| Action / Sous-action |  | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total | FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- |
+| 01 – Fonds de soutien relatif aux prêts et contrats financiers structurés à risque | LFI 2026 | 0 | 0 | 0 | 11 500 000 |
+| + | PLF 2027 | 0 | 0 | 0 | 11 500 000 |
+| Totaux | LFI 2026 | 0 | 0 | 0 | 11 500 000 |
+| + | PLF 2027 | 0 | 0 | 0 | 11 500 000 |
 <!-- /tableau -->
 
 ##### CRÉDITS DE PAIEMENTS
 
-<!-- tableau id=p106-t398 pages=106 -->
+<!-- tableau id=p106-t398 pages=106 lignes="LFI 2026|PLF 2027" -->
 CRÉDITS DE PAIEMENTS
 
-| Action / Sous-action › LFI 2026 | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total | FdC et AdP attendus |
-| --- | --- | --- | --- | --- |
-| PLF 2027 |  |  |  |  |
-| 01 – Fonds de soutien relatif aux prêts et contrats financiers structurés à risque | 90 000 | 178 589 630 | 178 679 630 | 11 500 000 |
-|  | 90 000 | 175 400 116 | 175 490 116 | 11 500 000 |
-| Totaux | 90 000 | 178 589 630 | 178 679 630 | 11 500 000 |
-|  | 90 000 | 175 400 116 | 175 490 116 | 11 500 000 |
+| Action / Sous-action |  | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total | FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- |
+| 01 – Fonds de soutien relatif aux prêts et contrats financiers structurés à risque | LFI 2026 | 90 000 | 178 589 630 | 178 679 630 | 11 500 000 |
+| + | PLF 2027 | 90 000 | 175 400 116 | 175 490 116 | 11 500 000 |
+| Totaux | LFI 2026 | 90 000 | 178 589 630 | 178 679 630 | 11 500 000 |
+| + | PLF 2027 | 90 000 | 175 400 116 | 175 490 116 | 11 500 000 |
 <!-- /tableau -->
 
 <!-- p. 107 -->
@@ -3042,32 +3037,28 @@ Le dispositif d’aide envisagé comprend également un mécanisme de préventio
 
 ##### AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p120-t267 pages=120 -->
+<!-- tableau id=p120-t267 pages=120 lignes="LFI 2026|PLF 2027" -->
 AUTORISATIONS D'ENGAGEMENT
 
-| Action / Sous-action | Titre 6 › Dépenses d’intervention | FdC et AdP attendus |
-| --- | --- | --- |
-| LFI 2026 |  |  |
-| PLF 2027 |  |  |
-| 01 – Financement du programme Nouveau Nucléaire Français | 0 | 0 |
-|  | 137 820 000 | 0 |
-| Totaux | 0 | 0 |
-|  | 137 820 000 | 0 |
+| Action / Sous-action |  | Titre 6 › Dépenses d’intervention | FdC et AdP attendus |
+| --- | --- | --- | --- |
+| 01 – Financement du programme Nouveau Nucléaire Français | LFI 2026 | 0 | 0 |
+| + | PLF 2027 | 137 820 000 | 0 |
+| Totaux | LFI 2026 | 0 | 0 |
+| + | PLF 2027 | 137 820 000 | 0 |
 <!-- /tableau -->
 
 ##### CRÉDITS DE PAIEMENTS
 
-<!-- tableau id=p120-t398 pages=120 -->
+<!-- tableau id=p120-t398 pages=120 lignes="LFI 2026|PLF 2027" -->
 CRÉDITS DE PAIEMENTS
 
-| Action / Sous-action | Titre 6 › Dépenses d’intervention | FdC et AdP attendus |
-| --- | --- | --- |
-| LFI 2026 |  |  |
-| PLF 2027 |  |  |
-| 01 – Financement du programme Nouveau Nucléaire Français | 0 | 0 |
-|  | 137 820 000 | 0 |
-| Totaux | 0 | 0 |
-|  | 137 820 000 | 0 |
+| Action / Sous-action |  | Titre 6 › Dépenses d’intervention | FdC et AdP attendus |
+| --- | --- | --- | --- |
+| 01 – Financement du programme Nouveau Nucléaire Français | LFI 2026 | 0 | 0 |
+| + | PLF 2027 | 137 820 000 | 0 |
+| Totaux | LFI 2026 | 0 | 0 |
+| + | PLF 2027 | 137 820 000 | 0 |
 <!-- /tableau -->
 
 <!-- p. 121 -->
@@ -3483,15 +3474,13 @@ PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2026, 2027, 2028 ET 2029
 
 ##### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2026 ET 2027
 
-<!-- tableau id=p139-t474 pages=139 -->
+<!-- tableau id=p139-t474 pages=139 lignes="LFI 2026|PLF 2027" -->
 PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2026 ET 2027
 
-| Titre / Catégorie | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
-| --- | --- | --- | --- | --- |
-| LFI 2026 |  |  |  |  |
-| PLF 2027 |  |  |  |  |
-| Totaux | 0 | 0 | 0 | 0 |
-|  | 0 | 0 | 0 | 0 |
+| Titre / Catégorie |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- |
+| Totaux | LFI 2026 | 0 | 0 | 0 | 0 |
+| + | PLF 2027 | 0 | 0 | 0 | 0 |
 <!-- /tableau -->
 
 <!-- p. 140 -->

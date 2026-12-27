@@ -1615,32 +1615,28 @@ Le Conseil économique, social et environnemental a connu une année complexe à
 
 ### 2007 / AUTORISATIONS D’ENGAGEMENT
 
-<!-- tableau id=p053-t255 pages=53 -->
+<!-- tableau id=p053-t255 pages=53 lignes="Prévision LFI 2007|Consommation 2007" -->
 2007 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- | --- |
-| Prévision LFI 2007 |  |  |  |  |  |  |
-| Consommation 2007 |  |  |  |  |  |  |
-| 01 | Représentation des activités | 31 130 881 | 3 794 256 | 1 000 000 | 35 925 137 | 35 925 137 |
-|  | économiques et sociales (libellé modifié) | 31 130 881 | 3 815 708 | 950 000 |  | 35 896 589 |
-| Total des AE prévues en LFI |  | 31 130 881 | 3 794 256 | 1 000 000 | 35 925 137 | 35 925 137 |
-| Total des AE consommées |  | 31 130 881 | 3 815 708 | 950 000 |  | 35 896 589 |
+| Numéro et intitulé de l’action / sous-action | + |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 | Représentation des activités économiques et sociales (libellé modifié) | Prévision LFI 2007 | 31 130 881 | 3 794 256 | 1 000 000 | 35 925 137 | 35 925 137 |
+| + |  | Consommation 2007 | 31 130 881 | 3 815 708 | 950 000 |  | 35 896 589 |
+| Total des AE prévues en LFI |  |  | 31 130 881 | 3 794 256 | 1 000 000 | 35 925 137 | 35 925 137 |
+| Total des AE consommées |  |  | 31 130 881 | 3 815 708 | 950 000 |  | 35 896 589 |
 <!-- /tableau -->
 
 ### 2007 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p053-t401 pages=53 -->
+<!-- tableau id=p053-t401 pages=53 lignes="Prévision LFI 2007|Consommation 2007" -->
 2007 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- | --- |
-| Prévision LFI 2007 |  |  |  |  |  |  |
-| Consommation 2007 |  |  |  |  |  |  |
-| 01 | Représentation des activités | 31 130 881 | 3 794 256 | 1 000 000 | 35 925 137 | 35 925 137 |
-|  | économiques et sociales (libellé modifié) | 31 130 881 | 3 815 708 | 950 000 |  | 35 896 589 |
-| Total des CP prévus en LFI |  | 31 130 881 | 3 794 256 | 1 000 000 | 35 925 137 | 35 925 137 |
-| Total des CP consommés |  | 31 130 881 | 3 815 708 | 950 000 |  | 35 896 589 |
+| Numéro et intitulé de l’action / sous-action | + |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 | Représentation des activités économiques et sociales (libellé modifié) | Prévision LFI 2007 | 31 130 881 | 3 794 256 | 1 000 000 | 35 925 137 | 35 925 137 |
+| + |  | Consommation 2007 | 31 130 881 | 3 815 708 | 950 000 |  | 35 896 589 |
+| Total des CP prévus en LFI |  |  | 31 130 881 | 3 794 256 | 1 000 000 | 35 925 137 | 35 925 137 |
+| Total des CP consommés |  |  | 31 130 881 | 3 815 708 | 950 000 |  | 35 896 589 |
 <!-- /tableau -->
 
 <!-- p. 54 -->

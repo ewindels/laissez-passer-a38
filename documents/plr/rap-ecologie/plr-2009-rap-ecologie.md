@@ -3351,13 +3351,13 @@ Avertissement : Les dépenses 2009 présentées par destination n’incluent pas
 <!-- p. 98 -->
 <!-- entete-page: 98 Infrastructures et services de transports Programme n° 203 OPÉRATEURS PLR 2009 -->
 
-<!-- tableau id=p098-t127 pages=98 unite="(en milliers d’euros)" -->
-| Destination Prévision Consommation | Personnel | Fonctionnement | Intervention | Investissement | Total |
-| --- | --- | --- | --- | --- | --- |
-| Seine-nord Europe | 4 426 | 2 134 |  | 61 550 | 68 110 |
-|  | 2 382 | 2 382 |  | 36 410 | 41 174 |
-| Total des crédits prévus | 22 783 | 103 295 |  | 272 846 | 398 924 |
-| Total des crédits consommés | 21 068 | 101 812 |  | 230 442 | 353 322 |
+<!-- tableau id=p098-t127 pages=98 unite="(en milliers d’euros)" lignes=Prévision|Consommation -->
+| Destination |  | Personnel | Fonctionnement | Intervention | Investissement | Total |
+| --- | --- | --- | --- | --- | --- | --- |
+| Seine-nord Europe | Prévision | 4 426 | 2 134 |  | 61 550 | 68 110 |
+| + | Consommation | 2 382 | 2 382 |  | 36 410 | 41 174 |
+| Total des crédits prévus |  | 22 783 | 103 295 |  | 272 846 | 398 924 |
+| Total des crédits consommés |  | 21 068 | 101 812 |  | 230 442 | 353 322 |
 <!-- /tableau -->
 
 Les lignes « prévision » correspondent à l’EPRD 2009 de VNF après décisions modificatives.

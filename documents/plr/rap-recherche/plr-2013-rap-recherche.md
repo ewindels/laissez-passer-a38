@@ -2900,13 +2900,11 @@ Après avoir reçu les accords ministériels prévus, le contrat de partenariat 
 <!-- p. 76 -->
 <!-- entete-page: 76 Formations supérieures et recherche universitaire Programme n° 150 JUSTIFICATION AU PREMIER EURO PLR 2013 -->
 
-<!-- tableau id=p076-t120 pages=76 unite="(en millions d’euros)" -->
-| Autorisations d’engagement Crédits de paiement | Années antérieures › Prévision | Années antérieures › Consommation | 2012 › Prévision | 2012 › Consommation | 2013 › Prévision | 2013 › Consommation |
-| --- | --- | --- | --- | --- | --- | --- |
-| Investissement |  | 0,5 |  |  | 24,1 | 24,1 |
-|  |  |  |  |  | 0,6 | 0,5 |
-| Fonctionnement |  |  |  |  |  |  |
-| Financement |  |  |  |  |  |  |
+<!-- tableau id=p076-t120 pages=76 unite="(en millions d’euros)" lignes="Autorisations d’engagement|Crédits de paiement" -->
+|  |  | Années antérieures › Prévision | Années antérieures › Consommation | 2012 › Prévision | 2012 › Consommation | 2013 › Prévision | 2013 › Consommation |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement Fonctionnement Financement | Autorisations d’engagement |  | 0,5 |  |  | 24,1 | 24,1 |
+| + | Crédits de paiement |  |  |  |  | 0,6 | 0,5 |
 <!-- /tableau -->
 
 #### CONTRAT DE PARTENARIAT / CAMPUS PROMETTEUR CLERMONT-FERRAND (LMV)
@@ -7626,13 +7624,13 @@ Subventions Etat
 
 Avertissement
 
-<!-- tableau id=p163-t718 pages=163 unite="(en milliers d’euros)" -->
+<!-- tableau id=p163-t718 pages=163 unite="(en milliers d’euros)" lignes=Prévision|Consommation -->
 Les dépenses 2013 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
 
-| Destination Prévision Consommation | Personnel | Fonctionnement | Intervention | Investissement | Total |
-| --- | --- | --- | --- | --- | --- |
-| 114 - Immobilier | 5 104 | 26 886 |  | 141 019 | 173 009 |
-|  | 4 877 | 21 148 |  | 137 323 | 163 348 |
+| Destination |  | Personnel | Fonctionnement | Intervention | Investissement | Total |
+| --- | --- | --- | --- | --- | --- | --- |
+| 114 - Immobilier | Prévision | 5 104 | 26 886 |  | 141 019 | 173 009 |
+| + | Consommation | 4 877 | 21 148 |  | 137 323 | 163 348 |
 <!-- /tableau -->
 
 <!-- p. 164 -->
@@ -21679,13 +21677,13 @@ Tableau de financement abrégé (en milliers d’euros)
 
 Avertissement
 
-<!-- tableau id=p544-t472 pages=544 unite="(en milliers d’euros)" -->
+<!-- tableau id=p544-t472 pages=544 unite="(en milliers d’euros)" lignes=Prévision|Consommation -->
 Les dépenses 2013 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
 
-| Destination Prévision Consommation | Personnel | Fonctionnement | Intervention | Investissement | Total |
-| --- | --- | --- | --- | --- | --- |
-|  | 56 828 | 40 567 | 2 720 | 16 931 | 117 046 |
-|  | 55 636 | 40 666 | 2 801 | 19 151 | 118 254 |
+| Destination |  | Personnel | Fonctionnement | Intervention | Investissement | Total |
+| --- | --- | --- | --- | --- | --- | --- |
+|  | Prévision | 56 828 | 40 567 | 2 720 | 16 931 | 117 046 |
+| + | Consommation | 55 636 | 40 666 | 2 801 | 19 151 | 118 254 |
 <!-- /tableau -->
 
 #### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -21787,13 +21785,13 @@ Quant au budget prévisionnel 2013, il prévoyait la notification des marchés d
 
 Avertissement
 
-<!-- tableau id=p547-t244 pages=547 unite="(en milliers d’euros)" -->
+<!-- tableau id=p547-t244 pages=547 unite="(en milliers d’euros)" lignes=Prévision|Consommation -->
 Les dépenses 2013 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
 
-| Destination Prévision Consommation | Personnel | Fonctionnement | Intervention | Investissement | Total |
-| --- | --- | --- | --- | --- | --- |
-|  | 5 071 | 5 169 | 578 | 5 451 | 16 269 |
-|  | 4 995 | 5 025 | 734 | 3 039 | 13 793 |
+| Destination |  | Personnel | Fonctionnement | Intervention | Investissement | Total |
+| --- | --- | --- | --- | --- | --- | --- |
+|  | Prévision | 5 071 | 5 169 | 578 | 5 451 | 16 269 |
+| + | Consommation | 4 995 | 5 025 | 734 | 3 039 | 13 793 |
 <!-- /tableau -->
 
 L’augmentation continue depuis plusieurs années du nombre de demande de bourses et donc de boursiers s’est poursuivie en 2013. À cela s’est ajoutée la création de deux échelons supplémentaires pour les bourses sur critères sociaux (arrêté du 6 août 2013 portant sur les taux de bourses d’enseignement supérieur pour le ministère de l’enseignement supérieur et de la recherche pour l’année universitaire 2013-2014) et qui ont été mis en application par les écoles du GENES pour la rentrée de septembre 2013. Ces deux facteurs justifient l’écart entre prévision et réalisation s’agissant des dépenses d’intervention. L’évolution des dépenses d’investissement est fortement impactée par le déroulement de l’opération pour la future installation sur le plateau de Saclay, comme évoqué ci-avant. Hors cette opération, les dépenses d’investissement, en hausse de 22 % par rapport à 2012, sont constituées pour l’essentiel d’achat de matériel informatique notamment à destination du CASD. Une opération d’installation de la fibre optique sur le campus de Ker Lann où est situé l’ENSAI, initialement inscrite au budget prévisionnel 2013, a été reportée sur l’année 2014.
@@ -21894,13 +21892,13 @@ Tableau de financement abrégé (en milliers d’euros)
 
 Avertissement
 
-<!-- tableau id=p549-t600 pages=549 unite="(en milliers d’euros)" -->
+<!-- tableau id=p549-t600 pages=549 unite="(en milliers d’euros)" lignes=Prévision|Consommation -->
 Les dépenses 2013 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
 
-| Destination Prévision Consommation | Personnel | Fonctionnement | Intervention | Investissement | Total |
-| --- | --- | --- | --- | --- | --- |
-|  | 111 213 | 40 066 | 1 267 | 10 923 | 163 469 |
-|  | 109 382 | 40 693 | 1 462 | 9 972 | 161 509 |
+| Destination |  | Personnel | Fonctionnement | Intervention | Investissement | Total |
+| --- | --- | --- | --- | --- | --- | --- |
+|  | Prévision | 111 213 | 40 066 | 1 267 | 10 923 | 163 469 |
+| + | Consommation | 109 382 | 40 693 | 1 462 | 9 972 | 161 509 |
 <!-- /tableau -->
 
 <!-- p. 550 -->
@@ -21993,13 +21991,13 @@ Tableau de financement abrégé (en milliers d’euros)
 
 Avertissement
 
-<!-- tableau id=p551-t639 pages=551 unite="(en milliers d’euros)" -->
+<!-- tableau id=p551-t639 pages=551 unite="(en milliers d’euros)" lignes=Prévision|Consommation -->
 Les dépenses 2013 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
 
-| Destination Prévision Consommation | Personnel | Fonctionnement | Intervention | Investissement | Total |
-| --- | --- | --- | --- | --- | --- |
-|  | 30 290 | 7 700 | 200 | 3 500 | 41 690 |
-|  | 29 460 | 8 402 | 200 | 1 476 | 39 538 |
+| Destination |  | Personnel | Fonctionnement | Intervention | Investissement | Total |
+| --- | --- | --- | --- | --- | --- | --- |
+|  | Prévision | 30 290 | 7 700 | 200 | 3 500 | 41 690 |
+| + | Consommation | 29 460 | 8 402 | 200 | 1 476 | 39 538 |
 <!-- /tableau -->
 
 <!-- p. 552 -->
@@ -25600,13 +25598,13 @@ Tableau de financement abrégé (en milliers d’euros)
 
 Avertissement
 
-<!-- tableau id=p650-t712 pages=650 unite="(en milliers d’euros)" -->
+<!-- tableau id=p650-t712 pages=650 unite="(en milliers d’euros)" lignes=Prévision|Consommation -->
 Les dépenses 2013 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
 
-| Destination Prévision Consommation | Personnel | Fonctionnement | Intervention | Investissement | Total |
-| --- | --- | --- | --- | --- | --- |
-| TOTAL | 3 146 | 3 380 | 3 170 | 100 | 9 796 |
-|  | 3 158 | 3 550 | 3 147 | 116 | 9 971 |
+| Destination |  | Personnel | Fonctionnement | Intervention | Investissement | Total |
+| --- | --- | --- | --- | --- | --- | --- |
+| TOTAL | Prévision | 3 146 | 3 380 | 3 170 | 100 | 9 796 |
+| + | Consommation | 3 158 | 3 550 | 3 147 | 116 | 9 971 |
 <!-- /tableau -->
 
 <!-- p. 651 -->
@@ -25746,18 +25744,18 @@ Tableau de financement abrégé (en milliers d’euros)
 
 Avertissement
 
-<!-- tableau id=p653-t449 pages=653 unite="(en milliers d’euros)" -->
+<!-- tableau id=p653-t449 pages=653 unite="(en milliers d’euros)" lignes=Prévision|Consommation -->
 Les dépenses 2013 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
 
-| Destination Prévision Consommation | Personnel | Fonctionnement | Intervention | Investissement | Total |
-| --- | --- | --- | --- | --- | --- |
-|  | 55 913 | 90 723 | 9 191 | 28 967 | 184 794 |
-|  | 57 711 | 97 019 | 3 111 | 25 770 | 183 611 |
-| TOTAL |  |  |  |  |  |
-| Total des crédits prévus 55 913 90 723 9 191 Total des crédits consommés 57 711 97 019 3 111 CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR Réalisation 2012 (1) Prévision 2013 (2) |  |  |  | 28 967 184 794 25 770 183 611 Réalisation 2013 |  |
-| ETP |  | ETPT | ETP ETPT | ETP ETPT |  |
-| Emplois rémunérés par l'opérateur : - sous plafond - hors plafond | 1 463 929 534 |  | 1 255 929 326 | 1 463 929 534 |  |
-| Autres emplois en fonction dans l’opérateur : - rémunérés par l'État par ce programme |  | 2 652 2 652 | 2 652 2 652 |  | 2 655 2 655 |
+| Destination |  | Personnel | Fonctionnement | Intervention | Investissement | Total |
+| --- | --- | --- | --- | --- | --- | --- |
+|  | Prévision | 55 913 | 90 723 | 9 191 | 28 967 | 184 794 |
+| + | Consommation | 57 711 | 97 019 | 3 111 | 25 770 | 183 611 |
+| TOTAL |  |  |  |  |  |  |
+| Total des crédits prévus 55 913 90 723 9 191 Total des crédits consommés 57 711 97 019 3 111 CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR Réalisation 2012 (1) Prévision 2013 (2) |  |  |  |  | 28 967 184 794 25 770 183 611 Réalisation 2013 |  |
+| ETP |  |  | ETPT | ETP ETPT | ETP ETPT |  |
+| Emplois rémunérés par l'opérateur : - sous plafond - hors plafond |  | 1 463 929 534 |  | 1 255 929 326 | 1 463 929 534 |  |
+| Autres emplois en fonction dans l’opérateur : - rémunérés par l'État par ce programme |  |  | 2 652 2 652 | 2 652 2 652 |  | 2 655 2 655 |
 <!-- /tableau -->
 
 (1) La réalisation 2012 reprend la présentation du RAP 2012. (2) La prévision 2013 fait référence aux plafonds des autorisations d'emplois votés en Loi de finances initiale 2013 ou, le cas échéant, en Loi de finances rectificatives 2013.

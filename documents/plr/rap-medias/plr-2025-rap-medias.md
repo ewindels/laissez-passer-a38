@@ -1057,13 +1057,13 @@ L’estimation du montant des CP nécessaires après 2026 pour couvrir les engag
 
 #### ACTION 01 – Relations financières avec l'AFP
 
-<!-- tableau id=p039-t208 pages=39 -->
+<!-- tableau id=p039-t208 pages=39 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 01 – Relations financières avec l'AFP
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 – Relations financières avec l'AFP |  | 142 974 143 | 142 974 143 |  | 142 974 143 | 142 974 143 |
-|  |  | 142 974 143 | 142 974 143 |  | 142 974 143 | 142 974 143 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Relations financières avec l'AFP | Prévision LFI y.c. FdC et AdP |  | 142 974 143 | 142 974 143 |  | 142 974 143 | 142 974 143 |
+| + | Réalisation |  | 142 974 143 | 142 974 143 |  | 142 974 143 | 142 974 143 |
 <!-- /tableau -->
 
 ##### ÉLEMENTS DE LA DEPENSE PAR NATURE
@@ -1099,13 +1099,13 @@ En 2025, la dotation MIG a été versée à hauteur de 120 008 612 €, comme pr
 
 #### ACTION 02 – Aides à la presse
 
-<!-- tableau id=p040-t400 pages=40 -->
+<!-- tableau id=p040-t400 pages=40 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 02 – Aides à la presse
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 02 – Aides à la presse |  | 188 331 697 | 188 331 697 |  | 187 348 785 | 187 348 785 |
-|  |  | 166 684 243 | 166 684 243 |  | 166 710 414 | 166 710 414 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 02 – Aides à la presse | Prévision LFI y.c. FdC et AdP |  | 188 331 697 | 188 331 697 |  | 187 348 785 | 187 348 785 |
+| + | Réalisation |  | 166 684 243 | 166 684 243 |  | 166 710 414 | 166 710 414 |
 <!-- /tableau -->
 
 ##### CONTRIBUTION AU PLAN DE RELANCE
@@ -1263,13 +1263,13 @@ En 2025, sur 51 dossiers examinés, 23 dossiers ont été attribués, dont 17 au
 
 #### ACTION 05 – Soutien aux médias de proximité
 
-<!-- tableau id=p045-t167 pages=45 -->
+<!-- tableau id=p045-t167 pages=45 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 05 – Soutien aux médias de proximité
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 05 – Soutien aux médias de proximité |  | 1 831 660 | 1 831 660 |  | 1 831 660 | 1 831 660 |
-|  |  | 1 831 583 | 1 831 583 |  | 1 831 583 | 1 831 583 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 05 – Soutien aux médias de proximité | Prévision LFI y.c. FdC et AdP |  | 1 831 660 | 1 831 660 |  | 1 831 660 | 1 831 660 |
+| + | Réalisation |  | 1 831 583 | 1 831 583 |  | 1 831 583 | 1 831 583 |
 <!-- /tableau -->
 
 ##### ÉLEMENTS DE LA DEPENSE PAR NATURE
@@ -2006,13 +2006,13 @@ Le montant des engagements non couverts par des paiements au 31/12/2025, soit 52
 
 #### ACTION 01 – Livre et lecture
 
-<!-- tableau id=p069-t208 pages=69 -->
+<!-- tableau id=p069-t208 pages=69 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 01 – Livre et lecture
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 – Livre et lecture |  | 327 543 072 | 327 543 072 |  | 320 395 864 | 320 395 864 |
-|  |  | 317 446 850 | 317 446 850 |  | 311 130 789 | 311 130 789 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Livre et lecture | Prévision LFI y.c. FdC et AdP |  | 327 543 072 | 327 543 072 |  | 320 395 864 | 320 395 864 |
+| + | Réalisation |  | 317 446 850 | 317 446 850 |  | 311 130 789 | 311 130 789 |
 <!-- /tableau -->
 
 ##### ÉLEMENTS DE LA DEPENSE PAR NATURE
@@ -2279,13 +2279,13 @@ Crédits de l’État pour la politique du livre et de la lecture – 2025
 
 #### ACTION 02 – Industries culturelles
 
-<!-- tableau id=p076-t167 pages=76 -->
+<!-- tableau id=p076-t167 pages=76 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 02 – Industries culturelles
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 02 – Industries culturelles |  | 30 441 687 | 30 441 687 |  | 30 441 687 | 30 441 687 |
-|  |  | 31 698 372 | 31 698 372 |  | 31 776 672 | 31 776 672 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 02 – Industries culturelles | Prévision LFI y.c. FdC et AdP |  | 30 441 687 | 30 441 687 |  | 30 441 687 | 30 441 687 |
+| + | Réalisation |  | 31 698 372 | 31 698 372 |  | 31 776 672 | 31 776 672 |
 <!-- /tableau -->
 
 ##### CONTRIBUTION AU PLAN DE RELANCE

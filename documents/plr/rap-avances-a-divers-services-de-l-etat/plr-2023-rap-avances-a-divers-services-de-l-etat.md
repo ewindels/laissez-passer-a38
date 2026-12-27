@@ -908,34 +908,34 @@ L’Agence France Trésor (AFT) est chargée de la mise en œuvre des avances. E
 
 ##### 2023 / AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p033-t244 pages=33 -->
+<!-- tableau id=p033-t244 pages=33 lignes="Prévision LFI 2023|Consommation 2023" -->
 2023 / AUTORISATIONS D'ENGAGEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2023 Consommation 2023 | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FdC et AdP prévus en LFI |
-| --- | --- | --- | --- |
-| 01 – Avances à des organismes distincts de l'État et gérant des services publics | 228 800 000 | 228 800 000 | 228 800 000 |
-|  | 42 400 000 | 42 400 000 |  |
-| Total des AE prévues en LFI 228 800 000 |  | 228 800 000 | 228 800 000 |
-| Ouvertures / annulations par FdC et AdP |  |  |  |
-| Ouvertures / annulations hors FdC et AdP +10 482 000 |  | \+10 482 000 |  |
-| Total des AE ouvertes 239 282 000 |  | 239 282 000 |  |
-| Total des AE consommées 42 400 000 |  | 42 400 000 |  |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FdC et AdP prévus en LFI |
+| --- | --- | --- | --- | --- |
+| 01 – Avances à des organismes distincts de l'État et gérant des services publics | Prévision LFI 2023 | 228 800 000 | 228 800 000 | 228 800 000 |
+| + | Consommation 2023 | 42 400 000 | 42 400 000 |  |
+| Total des AE prévues en LFI 228 800 000 |  |  | 228 800 000 | 228 800 000 |
+| Ouvertures / annulations par FdC et AdP |  |  |  |  |
+| Ouvertures / annulations hors FdC et AdP +10 482 000 |  |  | \+10 482 000 |  |
+| Total des AE ouvertes 239 282 000 |  |  | 239 282 000 |  |
+| Total des AE consommées 42 400 000 |  |  | 42 400 000 |  |
 <!-- /tableau -->
 
 ##### 2023 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p033-t430 pages=33 -->
+<!-- tableau id=p033-t430 pages=33 lignes="Prévision LFI 2023|Consommation 2023" -->
 2023 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2023 Consommation 2023 | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FdC et AdP prévus en LFI |
-| --- | --- | --- | --- |
-| 01 – Avances à des organismes distincts de l'État et gérant des services publics | 228 800 000 | 228 800 000 | 228 800 000 |
-|  | 42 400 000 | 42 400 000 |  |
-| Total des CP prévus en LFI 228 800 000 |  | 228 800 000 | 228 800 000 |
-| Ouvertures / annulations par FdC et AdP |  |  |  |
-| Ouvertures / annulations hors FdC et AdP +10 482 000 |  | \+10 482 000 |  |
-| Total des CP ouverts 239 282 000 |  | 239 282 000 |  |
-| Total des CP consommés 42 400 000 |  | 42 400 000 |  |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FdC et AdP prévus en LFI |
+| --- | --- | --- | --- | --- |
+| 01 – Avances à des organismes distincts de l'État et gérant des services publics | Prévision LFI 2023 | 228 800 000 | 228 800 000 | 228 800 000 |
+| + | Consommation 2023 | 42 400 000 | 42 400 000 |  |
+| Total des CP prévus en LFI 228 800 000 |  |  | 228 800 000 | 228 800 000 |
+| Ouvertures / annulations par FdC et AdP |  |  |  |  |
+| Ouvertures / annulations hors FdC et AdP +10 482 000 |  |  | \+10 482 000 |  |
+| Total des CP ouverts 239 282 000 |  |  | 239 282 000 |  |
+| Total des CP consommés 42 400 000 |  |  | 42 400 000 |  |
 <!-- /tableau -->
 
 <!-- p. 34 -->
@@ -945,28 +945,28 @@ L’Agence France Trésor (AFT) est chargée de la mise en œuvre des avances. E
 
 ##### 2022 / AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p034-t244 pages=34 -->
+<!-- tableau id=p034-t244 pages=34 lignes="Prévision LFI 2022|Consommation 2022" -->
 2022 / AUTORISATIONS D'ENGAGEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2022 Consommation 2022 | Titre 7 Dépenses d’opérations financières | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
-| --- | --- | --- | --- |
-| 01 – Avances à des organismes distincts de l'État et gérant des services publics | 332 400 000 | 332 400 000 | 332 400 000 |
-|  | 38 202 654 |  | 38 202 654 |
-| Total des AE prévues en LFI 332 400 000 |  | 332 400 000 | 332 400 000 |
-| Total des AE consommées 38 202 654 |  |  | 38 202 654 |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 7 Dépenses d’opérations financières | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
+| --- | --- | --- | --- | --- |
+| 01 – Avances à des organismes distincts de l'État et gérant des services publics | Prévision LFI 2022 | 332 400 000 | 332 400 000 | 332 400 000 |
+| + | Consommation 2022 | 38 202 654 |  | 38 202 654 |
+| Total des AE prévues en LFI 332 400 000 |  |  | 332 400 000 | 332 400 000 |
+| Total des AE consommées 38 202 654 |  |  |  | 38 202 654 |
 <!-- /tableau -->
 
 ##### 2022 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p034-t388 pages=34 -->
+<!-- tableau id=p034-t388 pages=34 lignes="Prévision LFI 2022|Consommation 2022" -->
 2022 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2022 Consommation 2022 | Titre 7 Dépenses d’opérations financières | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
-| --- | --- | --- | --- |
-| 01 – Avances à des organismes distincts de l'État et gérant des services publics | 349 400 000 | 349 400 000 | 349 400 000 |
-|  | 94 970 654 |  | 94 970 654 |
-| Total des CP prévus en LFI 349 400 000 |  | 349 400 000 | 349 400 000 |
-| Total des CP consommés 94 970 654 |  |  | 94 970 654 |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 7 Dépenses d’opérations financières | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
+| --- | --- | --- | --- | --- |
+| 01 – Avances à des organismes distincts de l'État et gérant des services publics | Prévision LFI 2022 | 349 400 000 | 349 400 000 | 349 400 000 |
+| + | Consommation 2022 | 94 970 654 |  | 94 970 654 |
+| Total des CP prévus en LFI 349 400 000 |  |  | 349 400 000 | 349 400 000 |
+| Total des CP consommés 94 970 654 |  |  |  | 94 970 654 |
 <!-- /tableau -->
 
 ##### PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -1173,34 +1173,32 @@ Les modalités de remboursement sont encadrées par une convention de prêt, fix
 
 ##### 2023 / AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p043-t244 pages=43 -->
+<!-- tableau id=p043-t244 pages=43 lignes="Prévision LFI 2023|Consommation 2023" -->
 2023 / AUTORISATIONS D'ENGAGEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2023 Consommation 2023 | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FdC et AdP prévus en LFI |
-| --- | --- | --- | --- |
-| 01 – Prêts et avances au budget annexe « Contrôle et exploitation aériens » | 256 619 989 | 256 619 989 | 256 619 989 |
-|  | 50 000 000 | 50 000 000 |  |
-| Total des AE prévues en LFI 256 619 989 |  | 256 619 989 | 256 619 989 |
-| Ouvertures / annulations par FdC et AdP |  |  |  |
-| Ouvertures / annulations hors FdC et AdP |  |  |  |
-| Total des AE ouvertes 256 619 989 |  | 256 619 989 |  |
-| Total des AE consommées 50 000 000 |  | 50 000 000 |  |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FdC et AdP prévus en LFI |
+| --- | --- | --- | --- | --- |
+| 01 – Prêts et avances au budget annexe « Contrôle et exploitation aériens » | Prévision LFI 2023 | 256 619 989 | 256 619 989 | 256 619 989 |
+| + | Consommation 2023 | 50 000 000 | 50 000 000 |  |
+| Total des AE prévues en LFI 256 619 989 |  |  | 256 619 989 | 256 619 989 |
+| Ouvertures / annulations par FdC et AdP Ouvertures / annulations hors FdC et AdP |  |  |  |  |
+| Total des AE ouvertes 256 619 989 |  |  | 256 619 989 |  |
+| Total des AE consommées 50 000 000 |  |  | 50 000 000 |  |
 <!-- /tableau -->
 
 ##### 2023 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p043-t430 pages=43 -->
+<!-- tableau id=p043-t430 pages=43 lignes="Prévision LFI 2023|Consommation 2023" -->
 2023 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2023 Consommation 2023 | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FdC et AdP prévus en LFI |
-| --- | --- | --- | --- |
-| 01 – Prêts et avances au budget annexe « Contrôle et exploitation aériens » | 256 619 989 | 256 619 989 | 256 619 989 |
-|  | 50 000 000 | 50 000 000 |  |
-| Total des CP prévus en LFI 256 619 989 |  | 256 619 989 | 256 619 989 |
-| Ouvertures / annulations par FdC et AdP |  |  |  |
-| Ouvertures / annulations hors FdC et AdP |  |  |  |
-| Total des CP ouverts 256 619 989 |  | 256 619 989 |  |
-| Total des CP consommés 50 000 000 |  | 50 000 000 |  |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FdC et AdP prévus en LFI |
+| --- | --- | --- | --- | --- |
+| 01 – Prêts et avances au budget annexe « Contrôle et exploitation aériens » | Prévision LFI 2023 | 256 619 989 | 256 619 989 | 256 619 989 |
+| + | Consommation 2023 | 50 000 000 | 50 000 000 |  |
+| Total des CP prévus en LFI 256 619 989 |  |  | 256 619 989 | 256 619 989 |
+| Ouvertures / annulations par FdC et AdP Ouvertures / annulations hors FdC et AdP |  |  |  |  |
+| Total des CP ouverts 256 619 989 |  |  | 256 619 989 |  |
+| Total des CP consommés 50 000 000 |  |  | 50 000 000 |  |
 <!-- /tableau -->
 
 <!-- p. 44 -->
@@ -1210,28 +1208,28 @@ Les modalités de remboursement sont encadrées par une convention de prêt, fix
 
 ##### 2022 / AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p044-t244 pages=44 -->
+<!-- tableau id=p044-t244 pages=44 lignes="Prévision LFI 2022|Consommation 2022" -->
 2022 / AUTORISATIONS D'ENGAGEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2022 Consommation 2022 | Titre 7 Dépenses d’opérations financières | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
-| --- | --- | --- | --- |
-| 01 – Prêts et avances au budget annexe « Contrôle et exploitation aériens » | 707 000 000 | 707 000 000 | 707 000 000 |
-|  | 352 000 000 |  | 352 000 000 |
-| Total des AE prévues en LFI 707 000 000 |  | 707 000 000 | 707 000 000 |
-| Total des AE consommées 352 000 000 |  |  | 352 000 000 |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 7 Dépenses d’opérations financières | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
+| --- | --- | --- | --- | --- |
+| 01 – Prêts et avances au budget annexe « Contrôle et exploitation aériens » | Prévision LFI 2022 | 707 000 000 | 707 000 000 | 707 000 000 |
+| + | Consommation 2022 | 352 000 000 |  | 352 000 000 |
+| Total des AE prévues en LFI 707 000 000 |  |  | 707 000 000 | 707 000 000 |
+| Total des AE consommées 352 000 000 |  |  |  | 352 000 000 |
 <!-- /tableau -->
 
 ##### 2022 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p044-t388 pages=44 -->
+<!-- tableau id=p044-t388 pages=44 lignes="Prévision LFI 2022|Consommation 2022" -->
 2022 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2022 Consommation 2022 | Titre 7 Dépenses d’opérations financières | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
-| --- | --- | --- | --- |
-| 01 – Prêts et avances au budget annexe « Contrôle et exploitation aériens » | 707 000 000 | 707 000 000 | 707 000 000 |
-|  | 352 000 000 |  | 352 000 000 |
-| Total des CP prévus en LFI 707 000 000 |  | 707 000 000 | 707 000 000 |
-| Total des CP consommés 352 000 000 |  |  | 352 000 000 |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 7 Dépenses d’opérations financières | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
+| --- | --- | --- | --- | --- |
+| 01 – Prêts et avances au budget annexe « Contrôle et exploitation aériens » | Prévision LFI 2022 | 707 000 000 | 707 000 000 | 707 000 000 |
+| + | Consommation 2022 | 352 000 000 |  | 352 000 000 |
+| Total des CP prévus en LFI 707 000 000 |  |  | 707 000 000 | 707 000 000 |
+| Total des CP consommés 352 000 000 |  |  |  | 352 000 000 |
 <!-- /tableau -->
 
 ##### PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -1397,34 +1395,32 @@ En outre, comme le permet l’article 24 de la loi organique relative aux lois d
 
 ##### 2023 / AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p051-t244 pages=51 -->
+<!-- tableau id=p051-t244 pages=51 lignes="Prévision LFI 2023|Consommation 2023" -->
 2023 / AUTORISATIONS D'ENGAGEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2023 Consommation 2023 | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FdC et AdP prévus en LFI |
-| --- | --- | --- | --- |
-| 01 – Avances à l'ONIAM au titre de l'indemnisation des victimes du Benfluorex | 15 000 000 | 15 000 000 | 15 000 000 |
-|  |  | 0 |  |
-| Total des AE prévues en LFI 15 000 000 |  | 15 000 000 | 15 000 000 |
-| Ouvertures / annulations par FdC et AdP |  |  |  |
-| Ouvertures / annulations hors FdC et AdP |  |  |  |
-| Total des AE ouvertes 15 000 000 |  | 15 000 000 |  |
-| Total des AE consommées 0 |  | 0 |  |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FdC et AdP prévus en LFI |
+| --- | --- | --- | --- | --- |
+| 01 – Avances à l'ONIAM au titre de l'indemnisation des victimes du Benfluorex | Prévision LFI 2023 | 15 000 000 | 15 000 000 | 15 000 000 |
+| + | Consommation 2023 |  | 0 |  |
+| Total des AE prévues en LFI 15 000 000 |  |  | 15 000 000 | 15 000 000 |
+| Ouvertures / annulations par FdC et AdP Ouvertures / annulations hors FdC et AdP |  |  |  |  |
+| Total des AE ouvertes 15 000 000 |  |  | 15 000 000 |  |
+| Total des AE consommées 0 |  |  | 0 |  |
 <!-- /tableau -->
 
 ##### 2023 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p051-t430 pages=51 -->
+<!-- tableau id=p051-t430 pages=51 lignes="Prévision LFI 2023|Consommation 2023" -->
 2023 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2023 Consommation 2023 | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FdC et AdP prévus en LFI |
-| --- | --- | --- | --- |
-| 01 – Avances à l'ONIAM au titre de l'indemnisation des victimes du Benfluorex | 15 000 000 | 15 000 000 | 15 000 000 |
-|  |  | 0 |  |
-| Total des CP prévus en LFI 15 000 000 |  | 15 000 000 | 15 000 000 |
-| Ouvertures / annulations par FdC et AdP |  |  |  |
-| Ouvertures / annulations hors FdC et AdP |  |  |  |
-| Total des CP ouverts 15 000 000 |  | 15 000 000 |  |
-| Total des CP consommés 0 |  | 0 |  |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FdC et AdP prévus en LFI |
+| --- | --- | --- | --- | --- |
+| 01 – Avances à l'ONIAM au titre de l'indemnisation des victimes du Benfluorex | Prévision LFI 2023 | 15 000 000 | 15 000 000 | 15 000 000 |
+| + | Consommation 2023 |  | 0 |  |
+| Total des CP prévus en LFI 15 000 000 |  |  | 15 000 000 | 15 000 000 |
+| Ouvertures / annulations par FdC et AdP Ouvertures / annulations hors FdC et AdP |  |  |  |  |
+| Total des CP ouverts 15 000 000 |  |  | 15 000 000 |  |
+| Total des CP consommés 0 |  |  | 0 |  |
 <!-- /tableau -->
 
 <!-- p. 52 -->
@@ -1434,28 +1430,28 @@ En outre, comme le permet l’article 24 de la loi organique relative aux lois d
 
 ##### 2022 / AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p052-t244 pages=52 -->
+<!-- tableau id=p052-t244 pages=52 lignes="Prévision LFI 2022|Consommation 2022" -->
 2022 / AUTORISATIONS D'ENGAGEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2022 Consommation 2022 | Titre 7 Dépenses d’opérations financières | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
-| --- | --- | --- | --- |
-| 01 – Avances à l'ONIAM au titre de l'indemnisation des victimes du Benfluorex | 15 000 000 | 15 000 000 | 15 000 000 |
-|  |  |  | 0 |
-| Total des AE prévues en LFI 15 000 000 |  | 15 000 000 | 15 000 000 |
-| Total des AE consommées 0 |  |  | 0 |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 7 Dépenses d’opérations financières | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
+| --- | --- | --- | --- | --- |
+| 01 – Avances à l'ONIAM au titre de l'indemnisation des victimes du Benfluorex | Prévision LFI 2022 | 15 000 000 | 15 000 000 | 15 000 000 |
+| + | Consommation 2022 |  |  | 0 |
+| Total des AE prévues en LFI 15 000 000 |  |  | 15 000 000 | 15 000 000 |
+| Total des AE consommées 0 |  |  |  | 0 |
 <!-- /tableau -->
 
 ##### 2022 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p052-t388 pages=52 -->
+<!-- tableau id=p052-t388 pages=52 lignes="Prévision LFI 2022|Consommation 2022" -->
 2022 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2022 Consommation 2022 | Titre 7 Dépenses d’opérations financières | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
-| --- | --- | --- | --- |
-| 01 – Avances à l'ONIAM au titre de l'indemnisation des victimes du Benfluorex | 15 000 000 | 15 000 000 | 15 000 000 |
-|  |  |  | 0 |
-| Total des CP prévus en LFI 15 000 000 |  | 15 000 000 | 15 000 000 |
-| Total des CP consommés 0 |  |  | 0 |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 7 Dépenses d’opérations financières | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
+| --- | --- | --- | --- | --- |
+| 01 – Avances à l'ONIAM au titre de l'indemnisation des victimes du Benfluorex | Prévision LFI 2022 | 15 000 000 | 15 000 000 | 15 000 000 |
+| + | Consommation 2022 |  |  | 0 |
+| Total des CP prévus en LFI 15 000 000 |  |  | 15 000 000 | 15 000 000 |
+| Total des CP consommés 0 |  |  |  | 0 |
 <!-- /tableau -->
 
 ##### PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -2482,34 +2478,32 @@ Les conditions de recours à un prêt du Trésor tiennent :
 
 ##### 2023 / AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p093-t244 pages=93 -->
+<!-- tableau id=p093-t244 pages=93 lignes="Prévision LFI 2023|Consommation 2023" -->
 2023 / AUTORISATIONS D'ENGAGEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2023 Consommation 2023 | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FdC et AdP prévus en LFI |
-| --- | --- | --- | --- |
-| 01 – Prêts au titre du financement des aides européennes versées à FranceAgriMer | 100 000 000 | 100 000 000 | 100 000 000 |
-|  | 100 000 000 | 100 000 000 |  |
-| Total des AE prévues en LFI 100 000 000 |  | 100 000 000 | 100 000 000 |
-| Ouvertures / annulations par FdC et AdP |  |  |  |
-| Ouvertures / annulations hors FdC et AdP |  |  |  |
-| Total des AE ouvertes 100 000 000 |  | 100 000 000 |  |
-| Total des AE consommées 100 000 000 |  | 100 000 000 |  |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FdC et AdP prévus en LFI |
+| --- | --- | --- | --- | --- |
+| 01 – Prêts au titre du financement des aides européennes versées à FranceAgriMer | Prévision LFI 2023 | 100 000 000 | 100 000 000 | 100 000 000 |
+| + | Consommation 2023 | 100 000 000 | 100 000 000 |  |
+| Total des AE prévues en LFI 100 000 000 |  |  | 100 000 000 | 100 000 000 |
+| Ouvertures / annulations par FdC et AdP Ouvertures / annulations hors FdC et AdP |  |  |  |  |
+| Total des AE ouvertes 100 000 000 |  |  | 100 000 000 |  |
+| Total des AE consommées 100 000 000 |  |  | 100 000 000 |  |
 <!-- /tableau -->
 
 ##### 2023 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p093-t430 pages=93 -->
+<!-- tableau id=p093-t430 pages=93 lignes="Prévision LFI 2023|Consommation 2023" -->
 2023 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2023 Consommation 2023 | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FdC et AdP prévus en LFI |
-| --- | --- | --- | --- |
-| 01 – Prêts au titre du financement des aides européennes versées à FranceAgriMer | 100 000 000 | 100 000 000 | 100 000 000 |
-|  | 100 000 000 | 100 000 000 |  |
-| Total des CP prévus en LFI 100 000 000 |  | 100 000 000 | 100 000 000 |
-| Ouvertures / annulations par FdC et AdP |  |  |  |
-| Ouvertures / annulations hors FdC et AdP |  |  |  |
-| Total des CP ouverts 100 000 000 |  | 100 000 000 |  |
-| Total des CP consommés 100 000 000 |  | 100 000 000 |  |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FdC et AdP prévus en LFI |
+| --- | --- | --- | --- | --- |
+| 01 – Prêts au titre du financement des aides européennes versées à FranceAgriMer | Prévision LFI 2023 | 100 000 000 | 100 000 000 | 100 000 000 |
+| + | Consommation 2023 | 100 000 000 | 100 000 000 |  |
+| Total des CP prévus en LFI 100 000 000 |  |  | 100 000 000 | 100 000 000 |
+| Ouvertures / annulations par FdC et AdP Ouvertures / annulations hors FdC et AdP |  |  |  |  |
+| Total des CP ouverts 100 000 000 |  |  | 100 000 000 |  |
+| Total des CP consommés 100 000 000 |  |  | 100 000 000 |  |
 <!-- /tableau -->
 
 <!-- p. 94 -->
@@ -2519,28 +2513,28 @@ Les conditions de recours à un prêt du Trésor tiennent :
 
 ##### 2022 / AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p094-t244 pages=94 -->
+<!-- tableau id=p094-t244 pages=94 lignes="Prévision LFI 2022|Consommation 2022" -->
 2022 / AUTORISATIONS D'ENGAGEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2022 Consommation 2022 | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
-| --- | --- | --- |
-| 01 – Prêts au titre du financement des aides européennes versées à FranceAgriMer | 0 | 0 |
-|  |  | 0 |
-| Total des AE prévues en LFI | 0 | 0 |
-| Total des AE consommées |  | 0 |
+| Numéro et intitulé de l'action ou de la sous-action |  | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
+| --- | --- | --- | --- |
+| 01 – Prêts au titre du financement des aides européennes versées à FranceAgriMer | Prévision LFI 2022 | 0 | 0 |
+| + | Consommation 2022 |  | 0 |
+| Total des AE prévues en LFI |  | 0 | 0 |
+| Total des AE consommées |  |  | 0 |
 <!-- /tableau -->
 
 ##### 2022 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p094-t388 pages=94 -->
+<!-- tableau id=p094-t388 pages=94 lignes="Prévision LFI 2022|Consommation 2022" -->
 2022 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2022 Consommation 2022 | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
-| --- | --- | --- |
-| 01 – Prêts au titre du financement des aides européennes versées à FranceAgriMer | 0 | 0 |
-|  |  | 0 |
-| Total des CP prévus en LFI | 0 | 0 |
-| Total des CP consommés |  | 0 |
+| Numéro et intitulé de l'action ou de la sous-action |  | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
+| --- | --- | --- | --- |
+| 01 – Prêts au titre du financement des aides européennes versées à FranceAgriMer | Prévision LFI 2022 | 0 | 0 |
+| + | Consommation 2022 |  | 0 |
+| Total des CP prévus en LFI |  | 0 | 0 |
+| Total des CP consommés |  |  | 0 |
 <!-- /tableau -->
 
 ##### PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS

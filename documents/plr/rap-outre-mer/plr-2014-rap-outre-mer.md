@@ -1892,15 +1892,15 @@ LADOM dispose par ailleurs d’autres crédits d’intervention imputés sur le 
 
 #### EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS POUR LE PROGRAMME CHEF DE FILE
 
-<!-- tableau id=p059-t202 pages=59 -->
+<!-- tableau id=p059-t202 pages=59 lignes=ETP|ETPT -->
 EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS POUR LE PROGRAMME CHEF DE FILE
 
-| Intitulé de l’opérateur › ETP ETPT | Réalisation 2013 (1) › ETPT rémunérés par ce programme (2) | Réalisation 2013 (1) › ETP / ETPT rémunérés par les opérateurs › sous plafond | Réalisation 2013 (1) › ETP / ETPT rémunérés par les opérateurs › hors plafond | Réalisation 2013 (1) › ETP / ETPT rémunérés par les opérateurs › dont contrats aidés | Prévision 2014 (3) › ETPT rémunérés par ce programme (2) | Prévision 2014 (3) › ETP / ETPT rémunérés par les opérateurs › sous plafond | Prévision 2014 (3) › ETP / ETPT rémunérés par les opérateurs › hors plafond | Prévision 2014 (3) › ETP / ETPT rémunérés par les opérateurs › dont contrats aidés | Réalisation 2014 › ETPT rémunérés par ce programme (2) | Réalisation 2014 › ETP / ETPT rémunérés par les opérateurs › sous plafond | Réalisation 2014 › ETP / ETPT rémunérés par les opérateurs › hors plafond | Réalisation 2014 › ETP / ETPT rémunérés par les opérateurs › dont contrats aidés |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| LADOM - L'agence de l'Outre-mer pour la mobilité (ex-ANT) |  | 135 134 | 21 20 | 0 0 |  | 131 131 | 30 35 | 10 15 |  | 123 131 | 28 25 | 13 7 |
-|  | 0 |  |  |  | 0 |  |  |  | 0 |  |  |  |
-| Total ETP Total ETPT |  | 135 134 | 21 20 | 0 0 |  | 131 131 | 30 35 | 10 15 |  | 123 131 | 28 25 | 13 7 |
-|  | 0 |  |  |  | 0 |  |  |  | 0 |  |  |  |
+| Intitulé de l’opérateur |  | Réalisation 2013 (1) › ETPT rémunérés par ce programme (2) | Réalisation 2013 (1) › ETP / ETPT rémunérés par les opérateurs › sous plafond | Réalisation 2013 (1) › ETP / ETPT rémunérés par les opérateurs › hors plafond | Réalisation 2013 (1) › ETP / ETPT rémunérés par les opérateurs › dont contrats aidés | Prévision 2014 (3) › ETPT rémunérés par ce programme (2) | Prévision 2014 (3) › ETP / ETPT rémunérés par les opérateurs › sous plafond | Prévision 2014 (3) › ETP / ETPT rémunérés par les opérateurs › hors plafond | Prévision 2014 (3) › ETP / ETPT rémunérés par les opérateurs › dont contrats aidés | Réalisation 2014 › ETPT rémunérés par ce programme (2) | Réalisation 2014 › ETP / ETPT rémunérés par les opérateurs › sous plafond | Réalisation 2014 › ETP / ETPT rémunérés par les opérateurs › hors plafond | Réalisation 2014 › ETP / ETPT rémunérés par les opérateurs › dont contrats aidés |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| LADOM - L'agence de l'Outre-mer pour la mobilité (ex-ANT) | ETP |  | 135 134 | 21 20 | 0 0 |  | 131 131 | 30 35 | 10 15 |  | 123 131 | 28 25 | 13 7 |
+| + | ETPT | 0 |  |  |  | 0 |  |  |  | 0 |  |  |  |
+| Total ETP Total ETPT | ETP |  | 135 134 | 21 20 | 0 0 |  | 131 131 | 30 35 | 10 15 |  | 123 131 | 28 25 | 13 7 |
+| + | ETPT | 0 |  |  |  | 0 |  |  |  | 0 |  |  |  |
 <!-- /tableau -->
 
 (1) La réalisation 2013 reprend la présentation du RAP 2013. (2) Emplois des opérateurs inclus dans le plafond d'emplois du ministère. (3) La prévision 2014 fait référence aux plafonds votés en Loi de finances initiale 2014 ou, le cas échéant, en Loi de finances rectificative 2014 ainsi que, pour les ETP/ETPT hors plafond, au document prévisionnel de gestion (DPG) 2014 de LADOM.

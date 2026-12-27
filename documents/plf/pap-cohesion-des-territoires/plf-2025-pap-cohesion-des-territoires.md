@@ -737,15 +737,16 @@ Du fait du contexte économique actuel et en se basant sur la dynamique actuelle
 | + | PLF 2025 | 77 325 290 | -4,12 % | 22 645 000 | 77 597 672 | \+134,07 % | 95 081 384 |
 | 02 – Eau - Agriculture en Bretagne | LFI 2024 | 1 885 122 |  |  | 1 866 265 |  |  |
 | + | PLF 2025 | 1 721 215 | -8,69 % |  | 1 714 336 | -8,14 % |  |
-| 04 – Plans d'investissement pour la Corse | PLF 2025 | 47 907 005 46 633 124 | -2,66 % | 20 000 000 20 500 000 | 3 787 563 49 632 370 | \+1 210,40 % | 20 000 000 25 000 000 |
+| 04 – Plans d'investissement pour la Corse | LFI 2024 | 47 907 005 |  | 20 000 000 | 3 787 563 |  | 20 000 000 |
+| + | PLF 2025 | 46 633 124 | -2,66 % | 20 500 000 | 49 632 370 | \+1 210,40 % | 25 000 000 |
 | 08 – Volet territorialisé du plan national d'action chlordécone | LFI 2024 | 4 263 723 |  |  | 4 227 500 |  |  |
 | + | PLF 2025 | 4 088 704 | -4,10 % |  | 4 084 102 | -3,39 % |  |
 | 09 – Plan littoral 21 | LFI 2024 | 8 000 000 |  |  | 4 205 454 |  |  |
 | + | PLF 2025 | 8 233 063 | \+2,91 % |  | 5 516 942 | \+31,19 % |  |
 | 10 – Fonds interministériel pour la transformation de la Guyane | LFI 2024 | 11 608 184 |  |  | 11 539 668 |  |  |
 | + | PLF 2025 | 10 395 001 | -10,45 % | 2 145 000 | 10 400 248 | -9,87 % | 70 081 384 |
-| 11 – Reconquête de la qualité des cours d'eau en | PLF 2025 | 57 002 |  |  | 658 732 |  |  |
-| Pays de la Loire | LFI 2024 |  | -100,00 % |  |  | -100,00 % |  |
+| 11 – Reconquête de la qualité des cours d'eau en Pays de la Loire | LFI 2024 | 57 002 |  |  | 658 732 |  |  |
+| + | PLF 2025 |  | -100,00 % |  |  | -100,00 % |  |
 | 12 – Service d'incendie et de secours à Wallis-et-Futuna | LFI 2024 | 2 067 544 |  |  | 2 049 874 |  |  |
 | + | PLF 2025 | 2 054 183 | -0,65 % |  | 2 049 674 | -0,01 % |  |
 | 13 – Plan Sargasses II | LFI 2024 | 4 857 770 |  |  | 4 816 500 |  |  |

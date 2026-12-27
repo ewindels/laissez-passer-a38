@@ -2143,15 +2143,15 @@ Les prévisions pour les dépenses ont été réalisées à hauteur de 89 % en r
 
 Avertissement
 
-<!-- tableau id=p074-t703 pages=74 unite="(en milliers d’euros)" -->
+<!-- tableau id=p074-t703 pages=74 unite="(en milliers d’euros)" lignes="Prévision 2015|Consommation 2015" -->
 Les dépenses présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
 
-| Destination Prévision 2015 Consommation 2015 | Personnel | Fonctionnement | Intervention | Investissement | Total |
-| --- | --- | --- | --- | --- | --- |
-|  | 1 900 | 2 604 |  | 60 | 4 564 |
-|  | 1 800 | 2 263 |  | 10 | 4 073 |
-| Total des crédits prévus | 1 900 | 2 604 |  | 60 | 4 564 |
-| Total des crédits consommés | 1 800 | 2 263 |  | 10 | 4 073 |
+| Destination |  | Personnel | Fonctionnement | Intervention | Investissement | Total |
+| --- | --- | --- | --- | --- | --- | --- |
+|  | Prévision 2015 | 1 900 | 2 604 |  | 60 | 4 564 |
+| + | Consommation 2015 | 1 800 | 2 263 |  | 10 | 4 073 |
+| Total des crédits prévus |  | 1 900 | 2 604 |  | 60 | 4 564 |
+| Total des crédits consommés |  | 1 800 | 2 263 |  | 10 | 4 073 |
 <!-- /tableau -->
 
 <!-- p. 75 -->
@@ -6724,15 +6724,15 @@ La réalisation 2015 des subventions pour charges de service public se décompos
 
 ### EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS POUR LE PROGRAMME CHEF DE FILE
 
-<!-- tableau id=p202-t511 pages=202 -->
+<!-- tableau id=p202-t511 pages=202 lignes=ETP|ETPT -->
 EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS POUR LE PROGRAMME CHEF DE FILE
 
-| Intitulé de l’opérateur › ETP ETPT | Réalisation 2014 (1) › ETPT rémunérés par ce programme (2) | Réalisation 2014 (1) › ETP / ETPT rémunérés par les opérateurs › sous plafond | Réalisation 2014 (1) › ETP / ETPT rémunérés par les opérateurs › hors plafond | Réalisation 2014 (1) › ETP / ETPT rémunérés par les opérateurs › dont contrats aidés | Prévision 2015 (3) › ETPT rémunérés par ce programme (2) | Prévision 2015 (3) › ETP / ETPT rémunérés par les opérateurs › sous plafond | Prévision 2015 (3) › ETP / ETPT rémunérés par les opérateurs › hors plafond | Prévision 2015 (3) › ETP / ETPT rémunérés par les opérateurs › dont contrats aidés | Réalisation 2015 › ETPT rémunérés par ce programme (2) | Réalisation 2015 › ETP / ETPT rémunérés par les opérateurs › sous plafond | Réalisation 2015 › ETP / ETPT rémunérés par les opérateurs › hors plafond | Réalisation 2015 › ETP / ETPT rémunérés par les opérateurs › dont contrats aidés |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Agences régionales de santé |  | 8 671 | 46 | 36 |  |  |  |  |  |  |  |  |
-|  |  |  |  |  |  | 8 788 |  |  |  | 8 592 | 200 | 60 |
-| Total ETP Total ETPT |  | 8 671 | 46 | 36 |  |  |  |  |  |  |  |  |
-|  |  |  |  |  |  | 8 788 |  |  |  | 8 592 | 200 | 60 |
+| Intitulé de l’opérateur |  | Réalisation 2014 (1) › ETPT rémunérés par ce programme (2) | Réalisation 2014 (1) › ETP / ETPT rémunérés par les opérateurs › sous plafond | Réalisation 2014 (1) › ETP / ETPT rémunérés par les opérateurs › hors plafond | Réalisation 2014 (1) › ETP / ETPT rémunérés par les opérateurs › dont contrats aidés | Prévision 2015 (3) › ETPT rémunérés par ce programme (2) | Prévision 2015 (3) › ETP / ETPT rémunérés par les opérateurs › sous plafond | Prévision 2015 (3) › ETP / ETPT rémunérés par les opérateurs › hors plafond | Prévision 2015 (3) › ETP / ETPT rémunérés par les opérateurs › dont contrats aidés | Réalisation 2015 › ETPT rémunérés par ce programme (2) | Réalisation 2015 › ETP / ETPT rémunérés par les opérateurs › sous plafond | Réalisation 2015 › ETP / ETPT rémunérés par les opérateurs › hors plafond | Réalisation 2015 › ETP / ETPT rémunérés par les opérateurs › dont contrats aidés |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Agences régionales de santé | ETP |  | 8 671 | 46 | 36 |  |  |  |  |  |  |  |  |
+| + | ETPT |  |  |  |  |  | 8 788 |  |  |  | 8 592 | 200 | 60 |
+| Total ETP Total ETPT | ETP |  | 8 671 | 46 | 36 |  |  |  |  |  |  |  |  |
+| + | ETPT |  |  |  |  |  | 8 788 |  |  |  | 8 592 | 200 | 60 |
 <!-- /tableau -->
 
 (1) La réalisation 2014 reprend la présentation du RAP 2014. (2) Emplois des opérateurs inclus dans le plafond d'emplois du ministère. (3) La prévision 2015 fait référence aux plafonds votés en Loi de finances initiale 2015 ou, le cas échéant, en Loi de finances rectificative 2015.

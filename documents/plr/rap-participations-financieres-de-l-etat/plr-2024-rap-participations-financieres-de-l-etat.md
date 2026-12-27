@@ -1605,49 +1605,49 @@ Lors de l’établissement de la cible à hauteur de 191,17 %, le niveau de réi
 
 ##### 2024 / AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p056-t244 pages=56 -->
+<!-- tableau id=p056-t244 pages=56 lignes="Prévision LFI 2024|Consommation 2024" -->
 2024 / AUTORISATIONS D'ENGAGEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2024 Consommation 2024 | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FdC et AdP prévus en LFI |
-| --- | --- | --- | --- |
-| 01 – Désendettement de l'État ou d'établissements publics de l'État | 6 474 951 599 | 6 474 951 599 | 6 474 951 599 |
-|  | 6 474 951 599 | 6 474 951 599 |  |
-| Total des AE prévues en LFI 6 474 951 599 |  | 6 474 951 599 | 6 474 951 599 |
-| Ouvertures / annulations par FdC et AdP |  |  |  |
-| Ouvertures / annulations hors FdC et AdP +3 004 185 |  | \+3 004 185 |  |
-| Total des AE ouvertes 6 477 955 784 |  | 6 477 955 784 |  |
-| Total des AE consommées 6 474 951 599 |  | 6 474 951 599 |  |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FdC et AdP prévus en LFI |
+| --- | --- | --- | --- | --- |
+| 01 – Désendettement de l'État ou d'établissements publics de l'État | Prévision LFI 2024 | 6 474 951 599 | 6 474 951 599 | 6 474 951 599 |
+| + | Consommation 2024 | 6 474 951 599 | 6 474 951 599 |  |
+| Total des AE prévues en LFI 6 474 951 599 |  |  | 6 474 951 599 | 6 474 951 599 |
+| Ouvertures / annulations par FdC et AdP |  |  |  |  |
+| Ouvertures / annulations hors FdC et AdP +3 004 185 |  |  | \+3 004 185 |  |
+| Total des AE ouvertes 6 477 955 784 |  |  | 6 477 955 784 |  |
+| Total des AE consommées 6 474 951 599 |  |  | 6 474 951 599 |  |
 <!-- /tableau -->
 
 ##### 2024 / CREDITS DE PAIEMENT
 
-<!-- tableau id=p056-t430 pages=56 -->
+<!-- tableau id=p056-t430 pages=56 lignes="Prévision LFI 2024|Consommation 2024" -->
 2024 / CREDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2024 Consommation 2024 | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FdC et AdP prévus en LFI |
-| --- | --- | --- | --- |
-| 01 – Désendettement de l'État ou d'établissements publics de l'État | 6 474 951 599 | 6 474 951 599 | 6 474 951 599 |
-|  | 6 474 951 599 | 6 474 951 599 |  |
-| Total des CP prévus en LFI 6 474 951 599 |  | 6 474 951 599 | 6 474 951 599 |
-| Ouvertures / annulations par FdC et AdP |  |  |  |
-| Ouvertures / annulations hors FdC et AdP +3 004 185 |  | \+3 004 185 |  |
-| Total des CP ouverts 6 477 955 784 |  | 6 477 955 784 |  |
-| Total des CP consommés 6 474 951 599 |  | 6 474 951 599 |  |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FdC et AdP prévus en LFI |
+| --- | --- | --- | --- | --- |
+| 01 – Désendettement de l'État ou d'établissements publics de l'État | Prévision LFI 2024 | 6 474 951 599 | 6 474 951 599 | 6 474 951 599 |
+| + | Consommation 2024 | 6 474 951 599 | 6 474 951 599 |  |
+| Total des CP prévus en LFI 6 474 951 599 |  |  | 6 474 951 599 | 6 474 951 599 |
+| Ouvertures / annulations par FdC et AdP |  |  |  |  |
+| Ouvertures / annulations hors FdC et AdP +3 004 185 |  |  | \+3 004 185 |  |
+| Total des CP ouverts 6 477 955 784 |  |  | 6 477 955 784 |  |
+| Total des CP consommés 6 474 951 599 |  |  | 6 474 951 599 |  |
 <!-- /tableau -->
 
 ##### 2023 / PRESENTATION PAR ACTION ET TITRE DES CREDITS VOTES (LFI) ET DES CREDITS CONSOMMES
 
 ##### 2023 / AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p056-t709 pages=56 -->
+<!-- tableau id=p056-t709 pages=56 lignes="Prévision LFI 2023|Consommation 2023" -->
 2023 / AUTORISATIONS D'ENGAGEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2023 Consommation 2023 | Titre 7 Dépenses d’opérations financières | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
-| --- | --- | --- | --- |
-| 01 – Désendettement de l'État ou d'établissements publics de l'État | 6 586 486 312 | 6 586 486 312 | 6 586 486 312 |
-|  | 6 588 325 177 |  | 6 588 325 177 |
-| Total des AE prévues en LFI 6 586 486 312 |  | 6 586 486 312 | 6 586 486 312 |
-| Total des AE consommées 6 588 325 177 |  |  | 6 588 325 177 |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 7 Dépenses d’opérations financières | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
+| --- | --- | --- | --- | --- |
+| 01 – Désendettement de l'État ou d'établissements publics de l'État | Prévision LFI 2023 | 6 586 486 312 | 6 586 486 312 | 6 586 486 312 |
+| + | Consommation 2023 | 6 588 325 177 |  | 6 588 325 177 |
+| Total des AE prévues en LFI 6 586 486 312 |  |  | 6 586 486 312 | 6 586 486 312 |
+| Total des AE consommées 6 588 325 177 |  |  |  | 6 588 325 177 |
 <!-- /tableau -->
 
 <!-- p. 57 -->
@@ -1655,15 +1655,15 @@ Lors de l’établissement de la cible à hauteur de 191,17 %, le niveau de réi
 
 ##### 2023 / CREDITS DE PAIEMENT
 
-<!-- tableau id=p057-t136 pages=57 -->
+<!-- tableau id=p057-t136 pages=57 lignes="Prévision LFI 2023|Consommation 2023" -->
 2023 / CREDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2023 Consommation 2023 | Titre 7 Dépenses d’opérations financières | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
-| --- | --- | --- | --- |
-| 01 – Désendettement de l'État ou d'établissements publics de l'État | 6 586 486 312 | 6 586 486 312 | 6 586 486 312 |
-|  | 6 588 325 177 |  | 6 588 325 177 |
-| Total des CP prévus en LFI 6 586 486 312 |  | 6 586 486 312 | 6 586 486 312 |
-| Total des CP consommés 6 588 325 177 |  |  | 6 588 325 177 |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 7 Dépenses d’opérations financières | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
+| --- | --- | --- | --- | --- |
+| 01 – Désendettement de l'État ou d'établissements publics de l'État | Prévision LFI 2023 | 6 586 486 312 | 6 586 486 312 | 6 586 486 312 |
+| + | Consommation 2023 | 6 588 325 177 |  | 6 588 325 177 |
+| Total des CP prévus en LFI 6 586 486 312 |  |  | 6 586 486 312 | 6 586 486 312 |
+| Total des CP consommés 6 588 325 177 |  |  |  | 6 588 325 177 |
 <!-- /tableau -->
 
 ##### PRESENTATION PAR TITRE ET CATEGORIE DES CREDITS CONSOMMES

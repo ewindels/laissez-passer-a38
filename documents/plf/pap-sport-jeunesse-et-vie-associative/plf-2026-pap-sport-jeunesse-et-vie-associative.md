@@ -282,8 +282,10 @@ Les cibles pour les exercices 2026 et suivants sont maintenues.
 | + | PLF 2026 | 113 380 069 | -23,01 % |  | 113 380 069 | -23,01 % |  |
 | 04 – Développement du service civique | LFI 2025 | 579 359 187 |  |  | 579 359 187 |  |  |
 | + | PLF 2026 | 465 000 000 | -19,74 % |  | 465 000 000 | -19,74 % |  |
-| 06 – Service National Universel | LFI 2025 | 65 887 188 | -100,00 % |  | 65 887 188 | -100,00 % |  |
-| 350 – Jeux olympiques et paralympiques 2024 | LFI 2025 | 3 253 000 | -100,00 % |  | 48 205 300 | -100,00 % |  |
+| 06 – Service National Universel | LFI 2025 | 65 887 188 |  |  | 65 887 188 |  |  |
+| + | PLF 2026 |  | -100,00 % |  |  | -100,00 % |  |
+| 350 – Jeux olympiques et paralympiques 2024 | LFI 2025 | 3 253 000 |  |  | 48 205 300 |  |  |
+| + | PLF 2026 |  | -100,00 % |  |  | -100,00 % |  |
 | 01 – Société de livraison des ouvrages olympiques et paralympiques | LFI 2025 | 3 253 000 |  |  | 48 205 300 |  |  |
 | + | PLF 2026 |  | -100,00 % |  |  | -100,00 % |  |
 | 385 – Jeux olympiques et paralympiques d'hiver 2030 | PLF 2026 | 20 000 000 400 707 649 | \+1 903,54 % |  | 9 200 000 54 805 758 | \+495,71 % |  |
@@ -326,7 +328,8 @@ Les cibles pour les exercices 2026 et suivants sont maintenues.
 | + | PLF 2026 | 626 640 612 | -26,11 % | 35 000 000 | 626 640 612 | -26,11 % | 35 000 000 |
 | + | Prévision indicative 2027 | 626 640 612 |  | 35 000 000 | 626 640 612 |  | 35 000 000 |
 | + | Prévision indicative 2028 | 626 640 612 |  | 35 000 000 | 626 640 612 |  | 35 000 000 |
-| › Titre 2 – Dépenses de personnel | LFI 2025 | 27 324 000 | -100,00 % |  | 27 324 000 | -100,00 % |  |
+| › Titre 2 – Dépenses de personnel | LFI 2025 | 27 324 000 |  |  | 27 324 000 |  |  |
+| + | PLF 2026 |  | -100,00 % |  |  | -100,00 % |  |
 | › Titre 3 – Dépenses de fonctionnement | LFI 2025 | 623 601 369 |  |  | 623 601 369 |  |  |
 | + | PLF 2026 | 470 763 994 | -24,51 % |  | 470 763 994 | -24,51 % |  |
 | + | Prévision indicative 2027 | 470 763 994 |  |  | 470 763 994 |  |  |
@@ -335,10 +338,14 @@ Les cibles pour les exercices 2026 et suivants sont maintenues.
 | + | PLF 2026 | 155 876 618 | -20,95 % | 35 000 000 | 155 876 618 | -20,95 % | 35 000 000 |
 | + | Prévision indicative 2027 | 155 876 618 |  | 35 000 000 | 155 876 618 |  | 35 000 000 |
 | + | Prévision indicative 2028 | 155 876 618 |  | 35 000 000 | 155 876 618 |  | 35 000 000 |
-| 350 – Jeux olympiques et paralympiques 2024 | LFI 2025 | 3 253 000 | -100,00 % |  | 48 205 300 | -100,00 % |  |
-| › Titre 3 – Dépenses de fonctionnement | LFI 2025 | 3 253 000 | -100,00 % |  | 3 253 000 | -100,00 % |  |
-| › Titre 5 – Dépenses d’investissement | LFI 2025 |  |  |  | 9 000 000 | -100,00 % |  |
-| › Titre 6 – Dépenses d’intervention | LFI 2025 |  |  |  | 35 952 300 | -100,00 % |  |
+| 350 – Jeux olympiques et paralympiques 2024 | LFI 2025 | 3 253 000 |  |  | 48 205 300 |  |  |
+| + | PLF 2026 |  | -100,00 % |  |  | -100,00 % |  |
+| › Titre 3 – Dépenses de fonctionnement | LFI 2025 | 3 253 000 |  |  | 3 253 000 |  |  |
+| + | PLF 2026 |  | -100,00 % |  |  | -100,00 % |  |
+| › Titre 5 – Dépenses d’investissement | LFI 2025 |  |  |  | 9 000 000 |  |  |
+| + | PLF 2026 |  |  |  |  | -100,00 % |  |
+| › Titre 6 – Dépenses d’intervention | LFI 2025 |  |  |  | 35 952 300 |  |  |
+| + | PLF 2026 |  |  |  |  | -100,00 % |  |
 | 385 – Jeux olympiques et paralympiques d'hiver 2030 | LFI 2025 | 20 000 000 |  |  | 9 200 000 |  |  |
 | + | PLF 2026 | 400 707 649 | \+1 903,54 % |  | 54 805 758 | \+495,71 % |  |
 | + | Prévision indicative 2027 | 140 905 148 | -64,84 % |  | 101 352 935 | \+84,93 % |  |

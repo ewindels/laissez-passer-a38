@@ -3917,15 +3917,15 @@ L’augmentation de 12 k€ de la subvention pour charge de service public fait 
 
 Avertissement
 
-<!-- tableau id=p099-t184 pages=99 unite="(en milliers d’euros)" -->
+<!-- tableau id=p099-t184 pages=99 unite="(en milliers d’euros)" lignes="Budget initial 2016|Compte de résultat 2016 (1)" -->
 Les dépenses présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
 
-| Destination › Budget initial 2016 Compte de résultat 2016 (1) | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-|  | 0 |  | 349 |  |  |  | 2 | 0 | 351 |
-|  | 4 |  | 304 |  |  |  | 16 | 4 | 324 |
-| Budget initial 2016 | 0 |  | 349 |  |  |  | 2 | 0 | 351 |
-| Compte financier 2016 (1) | 4 |  | 304 |  |  |  | 16 | 4 | 324 |
+| Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  | Budget initial 2016 | 0 |  | 349 |  |  |  | 2 | 0 | 351 |
+| + | Compte de résultat 2016 (1) | 4 |  | 304 |  |  |  | 16 | 4 | 324 |
+| Budget initial 2016 |  | 0 |  | 349 |  |  |  | 2 | 0 | 351 |
+| Compte financier 2016 (1) |  | 4 |  | 304 |  |  |  | 16 | 4 | 324 |
 <!-- /tableau -->
 
 (1) Voté ou soumis à l’approbation du conseil d’administration ou soumis à certification du commissaire aux comptes.

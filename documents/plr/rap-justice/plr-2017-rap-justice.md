@@ -10118,15 +10118,14 @@ Le coût total d'acquisition du bâtiment est de 241,5 M€ et se décompose com
 
 - 5 M€ correspondant à un complément d'avance preneur suite à la vente du bâtiment « Halévy » du ministère de la justice.
 
-<!-- tableau id=p262-t662 pages=262 -->
+<!-- tableau id=p262-t662 pages=262 lignes=AE|CP -->
 Un engagement complémentaire de 7,6 M€ va compléter l'engagement initial permettant de couvrir l'échéancier des remboursements.
 
-| AE CP | 2015 et avant › Prévision | 2015 et avant › Consommation | 2016 › Prévision | 2016 › Consommation | 2017 › Prévision | 2017 › Consommation | 2018 › Prévision | 2019 › Prévision | 2020 et après › Prévision |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Investissement |  |  |  |  |  |  |  |  |  |
-| Fonctionnement |  |  |  |  |  |  |  |  |  |
-| Financement | 207 962 208 | 207 962 208 |  |  |  |  | 7 569 700 |  |  |
-|  |  |  | 8 121 037 | 8 121 037 | 12 251 808 | 12 251 808 | 12 460 596 | 12 672 954 | 170 025 513 |
+|  |  | 2015 et avant › Prévision | 2015 et avant › Consommation | 2016 › Prévision | 2016 › Consommation | 2017 › Prévision | 2017 › Consommation | 2018 › Prévision | 2019 › Prévision | 2020 et après › Prévision |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement Fonctionnement |  |  |  |  |  |  |  |  |  |  |
+| Financement | AE | 207 962 208 | 207 962 208 |  |  |  |  | 7 569 700 |  |  |
+| + | CP |  |  | 8 121 037 | 8 121 037 | 12 251 808 | 12 251 808 | 12 460 596 | 12 672 954 | 170 025 513 |
 <!-- /tableau -->
 
 <!-- p. 263 -->
@@ -11021,15 +11020,15 @@ Tableau de financement abrégé (en milliers d’euros)
 
 Avertissement
 
-<!-- tableau id=p286-t184 pages=286 unite="(en milliers d’euros)" -->
+<!-- tableau id=p286-t184 pages=286 unite="(en milliers d’euros)" lignes="Budget initial 2017|Compte de résultat 2017 (1)" -->
 Les dépenses présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
 
-| Destination › Budget initial 2017 Compte de résultat 2017 (1) | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Opération judiciaire | 0 | 1 852 | 1 852 | 0 | 0 | 1 200 | 1 600 | 3 052 | 3 452 |
-|  | 0 | 1 818 | 1 818 |  |  | 409 | 1 312 | 2 227 | 3 130 |
-| Budget initial 2017 | 0 | 1 852 | 1 852 | 0 | 0 | 1 200 | 1 600 | 3 052 | 3 452 |
-| Compte financier 2017 (1) | 0 | 1 818 | 1 818 |  |  | 409 | 1 312 | 2 227 | 3 130 |
+| Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Opération judiciaire | Budget initial 2017 | 0 | 1 852 | 1 852 | 0 | 0 | 1 200 | 1 600 | 3 052 | 3 452 |
+| + | Compte de résultat 2017 (1) | 0 | 1 818 | 1 818 |  |  | 409 | 1 312 | 2 227 | 3 130 |
+| Budget initial 2017 |  | 0 | 1 852 | 1 852 | 0 | 0 | 1 200 | 1 600 | 3 052 | 3 452 |
+| Compte financier 2017 (1) |  | 0 | 1 818 | 1 818 |  |  | 409 | 1 312 | 2 227 | 3 130 |
 <!-- /tableau -->
 
 (1) Voté ou soumis à l’approbation du conseil d’administration ou soumis à certification du commissaire aux comptes.
@@ -11362,34 +11361,34 @@ Ces résultats trouvent leur explication dans la forte mobilisation des membres 
 
 ### 2017 / AUTORISATIONS D’ENGAGEMENT
 
-<!-- tableau id=p297-t255 pages=297 -->
+<!-- tableau id=p297-t255 pages=297 lignes="Prévision LFI 2017|Consommation 2017" -->
 2017 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l'action / sous-action Prévision LFI 2017 Consommation 2017 | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Total | Total y.c. FDC et ADP prévus en LFI |
-| --- | --- | --- | --- | --- | --- |
-| 01 – Conseil supérieur de la magistrature | 2 651 126 | 1 122 448 |  | 3 773 574 | 3 773 574 |
-|  | 2 442 197 | 814 952 | 0 | 3 257 149 |  |
-| Total des AE prévues en LFI | 2 651 126 | 1 122 448 |  | 3 773 574 | 3 773 574 |
-| Ouvertures par voie de FDC et ADP |  |  |  |  |  |
-| Ouvertures / annulations (hors FDC et ADP) | -173 301 | \+561 592 |  | \+388 291 |  |
-| Total des AE ouvertes | 2 477 825 | 1 684 040 |  | 4 161 865 |  |
-| Total des AE consommées | 2 442 197 | 814 952 | 0 | 3 257 149 |  |
+| Numéro et intitulé de l'action / sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Total | Total y.c. FDC et ADP prévus en LFI |
+| --- | --- | --- | --- | --- | --- | --- |
+| 01 – Conseil supérieur de la magistrature | Prévision LFI 2017 | 2 651 126 | 1 122 448 |  | 3 773 574 | 3 773 574 |
+| + | Consommation 2017 | 2 442 197 | 814 952 | 0 | 3 257 149 |  |
+| Total des AE prévues en LFI |  | 2 651 126 | 1 122 448 |  | 3 773 574 | 3 773 574 |
+| Ouvertures par voie de FDC et ADP |  |  |  |  |  |  |
+| Ouvertures / annulations (hors FDC et ADP) |  | -173 301 | \+561 592 |  | \+388 291 |  |
+| Total des AE ouvertes |  | 2 477 825 | 1 684 040 |  | 4 161 865 |  |
+| Total des AE consommées |  | 2 442 197 | 814 952 | 0 | 3 257 149 |  |
 <!-- /tableau -->
 
 ### 2017 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p297-t436 pages=297 -->
+<!-- tableau id=p297-t436 pages=297 lignes="Prévision LFI 2017|Consommation 2017" -->
 2017 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action / sous-action Prévision LFI 2017 Consommation 2017 | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Total | Total y.c. FDC et ADP prévus en LFI |
-| --- | --- | --- | --- | --- | --- |
-| 01 – Conseil supérieur de la magistrature | 2 651 126 | 1 893 972 |  | 4 545 098 | 4 545 098 |
-|  | 2 442 197 | 1 701 788 | 23 054 | 4 167 039 |  |
-| Total des CP prévus en LFI | 2 651 126 | 1 893 972 |  | 4 545 098 | 4 545 098 |
-| Ouvertures par voie de FDC et ADP |  |  |  |  |  |
-| Ouvertures / annulations (hors FDC et ADP) | -173 301 | \+673 404 |  | \+500 103 |  |
-| Total des CP ouverts | 2 477 825 | 2 567 376 |  | 5 045 201 |  |
-| Total des CP consommés | 2 442 197 | 1 701 788 | 23 054 | 4 167 039 |  |
+| Numéro et intitulé de l'action / sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Total | Total y.c. FDC et ADP prévus en LFI |
+| --- | --- | --- | --- | --- | --- | --- |
+| 01 – Conseil supérieur de la magistrature | Prévision LFI 2017 | 2 651 126 | 1 893 972 |  | 4 545 098 | 4 545 098 |
+| + | Consommation 2017 | 2 442 197 | 1 701 788 | 23 054 | 4 167 039 |  |
+| Total des CP prévus en LFI |  | 2 651 126 | 1 893 972 |  | 4 545 098 | 4 545 098 |
+| Ouvertures par voie de FDC et ADP |  |  |  |  |  |  |
+| Ouvertures / annulations (hors FDC et ADP) |  | -173 301 | \+673 404 |  | \+500 103 |  |
+| Total des CP ouverts |  | 2 477 825 | 2 567 376 |  | 5 045 201 |  |
+| Total des CP consommés |  | 2 442 197 | 1 701 788 | 23 054 | 4 167 039 |  |
 <!-- /tableau -->
 
 <!-- p. 298 -->
@@ -11399,28 +11398,28 @@ Ces résultats trouvent leur explication dans la forte mobilisation des membres 
 
 ### 2016 / AUTORISATIONS D’ENGAGEMENT
 
-<!-- tableau id=p298-t255 pages=298 -->
+<!-- tableau id=p298-t255 pages=298 lignes="Prévision LFI 2016|Consommation 2016" -->
 2016 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l'action / sous-action Prévision LFI 2016 Consommation 2016 | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 7 Dépenses d’opérations financières | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 – Conseil supérieur de la magistrature | 2 629 003 | 822 829 |  |  | 3 451 832 | 3 451 832 |
-|  | 2 370 268 | 945 624 | 232 699 | 616 |  | 3 549 207 |
-| Total des AE prévues en LFI | 2 629 003 | 822 829 |  |  | 3 451 832 | 3 451 832 |
-| Total des AE consommées | 2 370 268 | 945 624 | 232 699 | 616 |  | 3 549 207 |
+| Numéro et intitulé de l'action / sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 7 Dépenses d’opérations financières | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Conseil supérieur de la magistrature | Prévision LFI 2016 | 2 629 003 | 822 829 |  |  | 3 451 832 | 3 451 832 |
+| + | Consommation 2016 | 2 370 268 | 945 624 | 232 699 | 616 |  | 3 549 207 |
+| Total des AE prévues en LFI |  | 2 629 003 | 822 829 |  |  | 3 451 832 | 3 451 832 |
+| Total des AE consommées |  | 2 370 268 | 945 624 | 232 699 | 616 |  | 3 549 207 |
 <!-- /tableau -->
 
 ### 2016 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p298-t405 pages=298 -->
+<!-- tableau id=p298-t405 pages=298 lignes="Prévision LFI 2016|Consommation 2016" -->
 2016 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action / sous-action Prévision LFI 2016 Consommation 2016 | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 7 Dépenses d’opérations financières | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 – Conseil supérieur de la magistrature | 2 629 003 | 1 785 189 |  |  | 4 414 192 | 4 414 192 |
-|  | 2 370 268 | 1 793 530 | 224 412 | 616 |  | 4 388 826 |
-| Total des CP prévus en LFI | 2 629 003 | 1 785 189 |  |  | 4 414 192 | 4 414 192 |
-| Total des CP consommés | 2 370 268 | 1 793 530 | 224 412 | 616 |  | 4 388 826 |
+| Numéro et intitulé de l'action / sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 7 Dépenses d’opérations financières | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Conseil supérieur de la magistrature | Prévision LFI 2016 | 2 629 003 | 1 785 189 |  |  | 4 414 192 | 4 414 192 |
+| + | Consommation 2016 | 2 370 268 | 1 793 530 | 224 412 | 616 |  | 4 388 826 |
+| Total des CP prévus en LFI |  | 2 629 003 | 1 785 189 |  |  | 4 414 192 | 4 414 192 |
+| Total des CP consommés |  | 2 370 268 | 1 793 530 | 224 412 | 616 |  | 4 388 826 |
 <!-- /tableau -->
 
 <!-- p. 299 -->

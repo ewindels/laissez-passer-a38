@@ -2333,13 +2333,13 @@ Tableau de financement abrégé (en milliers d’euros)
 
 ### DÉPENSES 2008 DE L’OPÉRATEUR PAR DESTINATION
 
-<!-- tableau id=p077-t183 pages=77 unite="(en milliers d’euros)" -->
+<!-- tableau id=p077-t183 pages=77 unite="(en milliers d’euros)" lignes=Prévision|Consommation -->
 Avertissement : Les dépenses 2008 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actif.
 
-| Destination Prévision Consommation | Personnel | Fonctionnement | Intervention | Investissement | Total |
-| --- | --- | --- | --- | --- | --- |
-|  | 644 | 212 |  | 55 | 911 |
-|  | 548 | 201 |  | 19 | 768 |
+| Destination |  | Personnel | Fonctionnement | Intervention | Investissement | Total |
+| --- | --- | --- | --- | --- | --- | --- |
+|  | Prévision | 644 | 212 |  | 55 | 911 |
+| + | Consommation | 548 | 201 |  | 19 | 768 |
 <!-- /tableau -->
 
 Précisions méthodologiques
@@ -2447,13 +2447,13 @@ Tableau de financement abrégé (en milliers d’euros)
 
 ### DÉPENSES 2008 DE L’OPÉRATEUR PAR DESTINATION
 
-<!-- tableau id=p080-t183 pages=80 unite="(en milliers d’euros)" -->
+<!-- tableau id=p080-t183 pages=80 unite="(en milliers d’euros)" lignes=Prévision|Consommation -->
 Avertissement : Les dépenses 2008 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actif.
 
-| Destination Prévision Consommation | Personnel | Fonctionnement | Intervention | Investissement | Total |
-| --- | --- | --- | --- | --- | --- |
-|  | 18 060 | 4 510 |  | 1 468 | 24 038 |
-|  | 18 108 | 4 360 |  | 2 600 | 25 068 |
+| Destination |  | Personnel | Fonctionnement | Intervention | Investissement | Total |
+| --- | --- | --- | --- | --- | --- | --- |
+|  | Prévision | 18 060 | 4 510 |  | 1 468 | 24 038 |
+| + | Consommation | 18 108 | 4 360 |  | 2 600 | 25 068 |
 <!-- /tableau -->
 
 Précisions méthodologiques

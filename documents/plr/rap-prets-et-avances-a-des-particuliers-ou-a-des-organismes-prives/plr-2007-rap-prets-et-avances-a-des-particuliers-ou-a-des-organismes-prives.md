@@ -663,34 +663,32 @@ DÉPENSES D’OPÉRATIONS FINANCIÈRES
 
 ### 2007 / AUTORISATIONS D’ENGAGEMENT
 
-<!-- tableau id=p031-t254 pages=31 -->
+<!-- tableau id=p031-t254 pages=31 lignes="Prévision LFI 2007|Consommation 2007" -->
 2007 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI 2007 Consommation 2007 |  | Titre 7 Dépenses d’opérations financières | Total y.c. FDC et ADP |
-| --- | --- | --- | --- |
-| 01 | Prêts pour le développement | 10 000 000 | 10 000 000 |
-|  | économique et social (nouveau) | 9 100 000 |  |
-| Totaux des AE prévues en LFI |  | 10 000 000 | 10 000 000 |
-| Ouvertures par voie de FDC et ADP |  |  |  |
-| Ouvertures / annulations (hors FDC et ADP) |  |  |  |
-| Totaux des AE ouvertes |  | 10 000 000 |  |
-| Totaux des AE consommées |  | 9 100 000 |  |
+| Numéro et intitulé de l’action / sous-action |  |  | Titre 7 Dépenses d’opérations financières | Total y.c. FDC et ADP |
+| --- | --- | --- | --- | --- |
+| 01 | Prêts pour le développement économique et social (nouveau) | Prévision LFI 2007 | 10 000 000 | 10 000 000 |
+| + |  | Consommation 2007 | 9 100 000 |  |
+| Totaux des AE prévues en LFI |  |  | 10 000 000 | 10 000 000 |
+| Ouvertures par voie de FDC et ADP Ouvertures / annulations (hors FDC et ADP) |  |  |  |  |
+| Totaux des AE ouvertes |  |  | 10 000 000 |  |
+| Totaux des AE consommées |  |  | 9 100 000 |  |
 <!-- /tableau -->
 
 ### 2007 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p031-t439 pages=31 -->
+<!-- tableau id=p031-t439 pages=31 lignes="Prévision LFI 2007|Consommation 2007" -->
 2007 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI 2007 Consommation 2007 |  | Titre 7 Dépenses d’opérations financières | Total y.c. FDC et ADP |
-| --- | --- | --- | --- |
-| 01 | Prêts pour le développement | 10 000 000 | 10 000 000 |
-|  | économique et social (nouveau) | 9 100 000 |  |
-| Totaux des CP prévus en LFI |  | 10 000 000 | 10 000 000 |
-| Ouvertures par voie de FDC et ADP |  |  |  |
-| Ouvertures / annulations (hors FDC et ADP) |  |  |  |
-| Totaux des CP ouverts |  | 10 000 000 |  |
-| Totaux des CP consommés |  | 9 100 000 |  |
+| Numéro et intitulé de l’action / sous-action |  |  | Titre 7 Dépenses d’opérations financières | Total y.c. FDC et ADP |
+| --- | --- | --- | --- | --- |
+| 01 | Prêts pour le développement économique et social (nouveau) | Prévision LFI 2007 | 10 000 000 | 10 000 000 |
+| + |  | Consommation 2007 | 9 100 000 |  |
+| Totaux des CP prévus en LFI |  |  | 10 000 000 | 10 000 000 |
+| Ouvertures par voie de FDC et ADP Ouvertures / annulations (hors FDC et ADP) |  |  |  |  |
+| Totaux des CP ouverts |  |  | 10 000 000 |  |
+| Totaux des CP consommés |  |  | 9 100 000 |  |
 <!-- /tableau -->
 
 <!-- p. 32 -->
@@ -790,18 +788,18 @@ L’indicateur mesurant la pérennité des entreprises soutenues s’établit à
 
 ### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-<!-- tableau id=p036-t221 pages=36 -->
+<!-- tableau id=p036-t221 pages=36 lignes="Prévision LFI|Consommation" -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI Consommation |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Prêts pour le développement |  | 10 000 000 | 10 000 000 |  | 10 000 000 | 10 000 000 |
-|  | économique et social (nouveau) |  | 9 100 000 | 9 100 000 |  | 9 100 000 | 9 100 000 |
-| Totaux des crédits prévus en LFI |  |  | 10 000 000 | 10 000 000 |  | 10 000 000 | 10 000 000 |
-| Ouvertures / annulations y.c. FDC et ADP |  |  |  |  |  |  |  |
-| Totaux des crédits ouverts |  |  | 10 000 000 | 10 000 000 |  | 10 000 000 | 10 000 000 |
-| Totaux des crédits consommés |  |  | 9 100 000 | 9 100 000 |  | 9 100 000 | 9 100 000 |
-| Crédits consommés - crédits ouverts |  |  | -900 000 | -900 000 |  | -900 000 | -900 000 |
+| Numéro et intitulé de l’action / sous-action |  |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 | Prêts pour le développement économique et social (nouveau) | Prévision LFI |  | 10 000 000 | 10 000 000 |  | 10 000 000 | 10 000 000 |
+| + |  | Consommation |  | 9 100 000 | 9 100 000 |  | 9 100 000 | 9 100 000 |
+| Totaux des crédits prévus en LFI |  |  |  | 10 000 000 | 10 000 000 |  | 10 000 000 | 10 000 000 |
+| Ouvertures / annulations y.c. FDC et ADP |  |  |  |  |  |  |  |  |
+| Totaux des crédits ouverts |  |  |  | 10 000 000 | 10 000 000 |  | 10 000 000 | 10 000 000 |
+| Totaux des crédits consommés |  |  |  | 9 100 000 | 9 100 000 |  | 9 100 000 | 9 100 000 |
+| Crédits consommés - crédits ouverts |  |  |  | -900 000 | -900 000 |  | -900 000 | -900 000 |
 <!-- /tableau -->
 
 (*) hors FDC et ADP pour les montants de la LFI

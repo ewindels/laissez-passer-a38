@@ -3048,13 +3048,13 @@ Les travaux de rénovation de l’Ordre de la Libération, qui devaient débuter
 
 ### DÉPENSES 2011 DE L’OPÉRATEUR PAR DESTINATION
 
-<!-- tableau id=p090-t587 pages=90 unite="(en milliers d’euros)" -->
+<!-- tableau id=p090-t587 pages=90 unite="(en milliers d’euros)" lignes=Prévision|Consommation -->
 Avertissement : Les dépenses 2011 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
 
-| Destination Prévision Consommation | Personnel | Fonctionnement | Intervention | Investissement | Total |
-| --- | --- | --- | --- | --- | --- |
-|  | 678 | 403 |  | 600 | 1 681 |
-|  | 686 | 393 |  | 20 | 1 099 |
+| Destination |  | Personnel | Fonctionnement | Intervention | Investissement | Total |
+| --- | --- | --- | --- | --- | --- | --- |
+|  | Prévision | 678 | 403 |  | 600 | 1 681 |
+| + | Consommation | 686 | 393 |  | 20 | 1 099 |
 <!-- /tableau -->
 
 La différence, au niveau de la catégorie « Fonctionnement », entre le tableau ci-dessus et le compte de résultat, est liée aux amortissements, d’un montant de 19 k€, non comptabilisés dans le tableau des dépenses par destination.
@@ -3249,13 +3249,13 @@ Le responsable du programme 129 a alloué également en fin d’année 2011, un 
 
 ### DÉPENSES 2011 DE L’OPÉRATEUR PAR DESTINATION
 
-<!-- tableau id=p095-t291 pages=95 unite="(en milliers d’euros)" -->
+<!-- tableau id=p095-t291 pages=95 unite="(en milliers d’euros)" lignes=Prévision|Consommation -->
 Avertissement : Les dépenses 2011 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
 
-| Destination Prévision Consommation | Personnel | Fonctionnement | Intervention | Investissement | Total |
-| --- | --- | --- | --- | --- | --- |
-|  | 20 000 | 4 626 | 0 | 4 800 | 29 426 |
-|  | 19 825 | 4 545 | 0 | 4 377 | 28 747 |
+| Destination |  | Personnel | Fonctionnement | Intervention | Investissement | Total |
+| --- | --- | --- | --- | --- | --- | --- |
+|  | Prévision | 20 000 | 4 626 | 0 | 4 800 | 29 426 |
+| + | Consommation | 19 825 | 4 545 | 0 | 4 377 | 28 747 |
 <!-- /tableau -->
 
 ### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -3553,13 +3553,13 @@ Tableau de financement abrégé (en milliers d’euros)
 
 ### DÉPENSES 2011 DE L’OPÉRATEUR PAR DESTINATION
 
-<!-- tableau id=p102-t462 pages=102 unite="(en milliers d’euros)" -->
+<!-- tableau id=p102-t462 pages=102 unite="(en milliers d’euros)" lignes=Prévision|Consommation -->
 Avertissement : Les dépenses 2011 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
 
-| Destination Prévision Consommation | Personnel | Fonctionnement | Intervention | Investissement | Total |
-| --- | --- | --- | --- | --- | --- |
-|  | 2 050 | 1 694 |  | 130 | 3 874 |
-|  | 2 054 | 1 799 |  | 25 | 3 878 |
+| Destination |  | Personnel | Fonctionnement | Intervention | Investissement | Total |
+| --- | --- | --- | --- | --- | --- | --- |
+|  | Prévision | 2 050 | 1 694 |  | 130 | 3 874 |
+| + | Consommation | 2 054 | 1 799 |  | 25 | 3 878 |
 <!-- /tableau -->
 
 ### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR

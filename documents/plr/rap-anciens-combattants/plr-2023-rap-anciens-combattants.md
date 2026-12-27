@@ -2072,13 +2072,13 @@ La subvention pour charge de service public a été versé à l’Ordre de la Li
 
 #### ACTION 07 – Actions en faveur des rapatriés
 
-<!-- tableau id=p054-t167 pages=54 -->
+<!-- tableau id=p054-t167 pages=54 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 07 – Actions en faveur des rapatriés
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 07 – Actions en faveur des rapatriés |  | 100 917 866 | 100 917 866 |  | 100 917 866 | 100 917 866 |
-|  |  | 100 173 741 | 100 173 741 |  | 100 173 741 | 100 173 741 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 07 – Actions en faveur des rapatriés | Prévision LFI y.c. FdC et AdP |  | 100 917 866 | 100 917 866 |  | 100 917 866 | 100 917 866 |
+| + | Réalisation |  | 100 173 741 | 100 173 741 |  | 100 173 741 | 100 173 741 |
 <!-- /tableau -->
 
 ##### PRINCIPALES MESURES DE L’ANNÉE
@@ -2159,13 +2159,13 @@ SYNTHÈSE ACTION 07
 
 #### ACTION 08 – Liens armées-jeunesse
 
-<!-- tableau id=p056-t486 pages=56 -->
+<!-- tableau id=p056-t486 pages=56 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 08 – Liens armées-jeunesse
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 08 – Liens armées-jeunesse |  | 54 794 635 | 54 794 635 |  | 54 761 778 | 54 761 778 |
-|  |  | 35 891 713 | 35 891 713 |  | 35 361 244 | 35 361 244 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 08 – Liens armées-jeunesse | Prévision LFI y.c. FdC et AdP |  | 54 794 635 | 54 794 635 |  | 54 761 778 | 54 761 778 |
+| + | Réalisation |  | 35 891 713 | 35 891 713 |  | 35 361 244 | 35 361 244 |
 <!-- /tableau -->
 
 ##### PRINCIPALES MESURES DE L’ANNÉE
@@ -2370,13 +2370,13 @@ SUIVI DES FONDS DE CONCOURS
 
 #### ACTION 09 – Politique de mémoire
 
-<!-- tableau id=p062-t180 pages=62 -->
+<!-- tableau id=p062-t180 pages=62 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 09 – Politique de mémoire
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 09 – Politique de mémoire |  | 20 985 498 | 20 985 498 |  | 20 985 498 | 20 985 498 |
-|  |  | 19 261 156 | 19 261 156 |  | 19 790 321 | 19 790 321 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 09 – Politique de mémoire | Prévision LFI y.c. FdC et AdP |  | 20 985 498 | 20 985 498 |  | 20 985 498 | 20 985 498 |
+| + | Réalisation |  | 19 261 156 | 19 261 156 |  | 19 790 321 | 19 790 321 |
 <!-- /tableau -->
 
 ##### OPÉRATION STRATÉGIQUE : MÉMOIRE

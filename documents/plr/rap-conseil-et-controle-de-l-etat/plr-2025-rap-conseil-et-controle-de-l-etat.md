@@ -1717,13 +1717,13 @@ La consommation des ETPT est légèrement supérieure à la prévision et s’ex
 
 #### ACTION 04 – Fonction consultative
 
-<!-- tableau id=p048-t475 pages=48 -->
+<!-- tableau id=p048-t475 pages=48 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 04 – Fonction consultative
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 04 – Fonction consultative | 18 008 168 |  | 18 008 168 | 18 008 168 |  | 18 008 168 |
-|  | 17 709 721 |  | 17 709 721 | 17 709 721 |  | 17 709 721 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 04 – Fonction consultative | Prévision LFI y.c. FdC et AdP | 18 008 168 |  | 18 008 168 | 18 008 168 |  | 18 008 168 |
+| + | Réalisation | 17 709 721 |  | 17 709 721 | 17 709 721 |  | 17 709 721 |
 <!-- /tableau -->
 
 L’action 4 recouvre l’ensemble de l’activité consultative du Conseil d’État, des cours administratives d’appel et des tribunaux administratifs.
@@ -1828,13 +1828,13 @@ La consommation des crédits est supérieure à la prévision en raison des coû
 
 #### ACTION 06 – Soutien
 
-<!-- tableau id=p051-t246 pages=51 -->
+<!-- tableau id=p051-t246 pages=51 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 06 – Soutien
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 06 – Soutien | 51 535 956 | 54 410 492 | 105 946 448 | 51 535 956 | 142 150 503 | 193 686 459 |
-|  | 48 920 645 | 56 658 405 | 105 579 050 | 48 920 645 | 130 705 640 | 179 626 285 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 06 – Soutien | Prévision LFI y.c. FdC et AdP | 51 535 956 | 54 410 492 | 105 946 448 | 51 535 956 | 142 150 503 | 193 686 459 |
+| + | Réalisation | 48 920 645 | 56 658 405 | 105 579 050 | 48 920 645 | 130 705 640 | 179 626 285 |
 <!-- /tableau -->
 
 L’action 6 comprend les dépenses de personnel non affectées directement à une autre action, ainsi que l’ensemble des dépenses hors titre 2 exposées pour le programme au titre des fonctions support (fonctionnement courant, immobilier, informatique, formation, etc.). Elle comprend les 2 sous-actions suivantes : 06-01 « frais de justice » et 06-02 « soutien (hors frais de justice) ».
@@ -1941,13 +1941,13 @@ S’agissant des dépenses pour immobilisations incorporelles, le niveau de cons
 
 #### ACTION 07 – Cour nationale du droit d'asile
 
-<!-- tableau id=p054-t269 pages=54 -->
+<!-- tableau id=p054-t269 pages=54 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 07 – Cour nationale du droit d'asile
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 07 – Cour nationale du droit d'asile | 51 994 748 |  | 51 994 748 | 51 994 748 |  | 51 994 748 |
-|  | 44 768 165 | 150 | 44 768 315 | 44 768 165 | 150 | 44 768 315 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 07 – Cour nationale du droit d'asile | Prévision LFI y.c. FdC et AdP | 51 994 748 |  | 51 994 748 | 51 994 748 |  | 51 994 748 |
+| + | Réalisation | 44 768 165 | 150 | 44 768 315 | 44 768 165 | 150 | 44 768 315 |
 <!-- /tableau -->
 
 L’action 7 retrace l’activité de la Cour nationale du droit d’asile (CNDA). La CNDA est une juridiction administrative unique, à caractère national, qui juge en premier et dernier ressort les décisions d’une seule autorité administrative : l’Office français de protection des réfugiés et apatrides (OFPRA). La CNDA a compétence exclusive – c’est aussi son activité exclusive – pour juger les actes de cette administration, sous le contrôle de cassation du Conseil d’État.
@@ -1995,13 +1995,13 @@ Les dépenses de fonctionnement constatées sur cette action résultent d’une 
 
 #### ACTION 08 – Tribunal du stationnement payant
 
-<!-- tableau id=p055-t531 pages=55 -->
+<!-- tableau id=p055-t531 pages=55 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 08 – Tribunal du stationnement payant
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 08 – Tribunal du stationnement payant | 9 226 516 |  | 9 226 516 | 9 226 516 |  | 9 226 516 |
-|  | 10 347 219 |  | 10 347 219 | 10 347 219 |  | 10 347 219 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 08 – Tribunal du stationnement payant | Prévision LFI y.c. FdC et AdP | 9 226 516 |  | 9 226 516 | 9 226 516 |  | 9 226 516 |
+| + | Réalisation | 10 347 219 |  | 10 347 219 | 10 347 219 |  | 10 347 219 |
 <!-- /tableau -->
 
 L’action 8 retrace l’activité du tribunal du stationnement payant (TSP), qui a remplacé au 1er janvier 2025 la commission du contentieux du stationnement payant.
@@ -2799,13 +2799,13 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 *
 
 #### ACTION 04 – Travaux consultatifs
 
-<!-- tableau id=p077-t208 pages=77 -->
+<!-- tableau id=p077-t208 pages=77 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 04 – Travaux consultatifs
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 04 – Travaux consultatifs | 14 165 898 | 2 936 778 | 17 102 676 | 14 165 898 | 2 936 778 | 17 102 676 |
-|  | 10 237 690 | 3 414 115 | 13 651 805 | 10 237 690 | 3 414 115 | 13 651 805 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 04 – Travaux consultatifs | Prévision LFI y.c. FdC et AdP | 14 165 898 | 2 936 778 | 17 102 676 | 14 165 898 | 2 936 778 | 17 102 676 |
+| + | Réalisation | 10 237 690 | 3 414 115 | 13 651 805 | 10 237 690 | 3 414 115 | 13 651 805 |
 <!-- /tableau -->
 
 Le CESE peut être saisi par le Gouvernement et le Parlement de toute question à caractère économique, social et environnemental ; il donne son avis sur les projets de loi, d’ordonnance ou de décret, ainsi que sur les propositions de loi qui lui sont soumises. Le Gouvernement doit, en outre, consulter le CESE sur les projets de loi de programmation à caractère économique, social et environnemental et peut le consulter sur ceux définissant les orientations pluriannuelles des finances publiques.
@@ -2889,13 +2889,13 @@ Au-delà de la CCTE, quatre avis du CESE ont été élaborés en intégrant une 
 
 #### ACTION 05 – Fonctions supports à l'institution
 
-<!-- tableau id=p080-t167 pages=80 -->
+<!-- tableau id=p080-t167 pages=80 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 05 – Fonctions supports à l'institution
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 05 – Fonctions supports à l'institution | 13 686 899 | 5 341 615 | 19 028 514 | 13 686 899 | 5 341 615 | 19 028 514 |
-|  | 17 445 107 | 2 963 116 | 20 408 223 | 17 445 107 | 2 963 116 | 20 408 223 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 05 – Fonctions supports à l'institution | Prévision LFI y.c. FdC et AdP | 13 686 899 | 5 341 615 | 19 028 514 | 13 686 899 | 5 341 615 | 19 028 514 |
+| + | Réalisation | 17 445 107 | 2 963 116 | 20 408 223 | 17 445 107 | 2 963 116 | 20 408 223 |
 <!-- /tableau -->
 
 L’action 05 « Fonctions supports à l’institution » recouvre les dépenses indispensables au fonctionnement de l’institution. Il s’agit notamment des dépenses liées à la maintenance et à la gestion du bâtiment, aux ressources humaines, à l’informatique, à la communication, aux moyens généraux ainsi qu’au personnel administratif des fonctions supports du CESE. Ces dépenses intègrent également les dépenses liées à la valorisation du Palais d’Iéna, qui sont en partie refacturées aux organisateurs d’évènements.
@@ -3978,13 +3978,13 @@ La couverture des engagements des années 2025 et antérieures nécessitera en 2
 
 #### ACTION 21 – Examen des comptes publics
 
-<!-- tableau id=p109-t208 pages=109 -->
+<!-- tableau id=p109-t208 pages=109 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 21 – Examen des comptes publics
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 21 – Examen des comptes publics | 52 740 761 | 4 700 000 | 57 440 761 | 52 740 761 | 4 700 000 | 57 440 761 |
-|  | 52 071 895 | 2 006 587 | 54 078 482 | 52 071 895 | 2 067 929 | 54 139 825 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 21 – Examen des comptes publics | Prévision LFI y.c. FdC et AdP | 52 740 761 | 4 700 000 | 57 440 761 | 52 740 761 | 4 700 000 | 57 440 761 |
+| + | Réalisation | 52 071 895 | 2 006 587 | 54 078 482 | 52 071 895 | 2 067 929 | 54 139 825 |
 <!-- /tableau -->
 
 L’action n° 21 « Examen des comptes publics » a mobilisé 367,2 ETPT en 2025 soit 20 % de l’activité. La répartition des emplois en charge de la réalisation de cette action est la suivante : -217,4 ETPT en catégorie A+ ; -111,7 ETPT en catégorie A ;
@@ -4026,13 +4026,13 @@ Les crédits de fonctionnement exécutés sur cette action regroupent les dépen
 
 #### ACTION 22 – Contrôle des finances publiques
 
-<!-- tableau id=p110-t295 pages=110 -->
+<!-- tableau id=p110-t295 pages=110 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 22 – Contrôle des finances publiques
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 22 – Contrôle des finances publiques | 20 073 967 |  | 20 073 967 | 20 073 967 |  | 20 073 967 |
-|  | 19 797 032 |  | 19 797 032 | 19 797 032 |  | 19 797 032 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 22 – Contrôle des finances publiques | Prévision LFI y.c. FdC et AdP | 20 073 967 |  | 20 073 967 | 20 073 967 |  | 20 073 967 |
+| + | Réalisation | 19 797 032 |  | 19 797 032 | 19 797 032 |  | 19 797 032 |
 <!-- /tableau -->
 
 L’action n° 22 « Contrôle des finances publiques » a mobilisé 150,2 ETPT en 2025 soit 8 % de l’activité. La répartition des emplois en charge de la réalisation de cette action est la suivante : -75,2 ETPT de catégorie A+ ;
@@ -4072,13 +4072,13 @@ CONTRIBUTION AU PLAN DE RELANCE
 
 #### ACTION 23 – Contrôle des gestions publiques
 
-<!-- tableau id=p111-t384 pages=111 -->
+<!-- tableau id=p111-t384 pages=111 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 23 – Contrôle des gestions publiques
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 23 – Contrôle des gestions publiques | 74 333 068 |  | 74 333 068 | 74 333 068 |  | 74 333 068 |
-|  | 73 842 190 |  | 73 842 190 | 73 842 190 |  | 73 842 190 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 23 – Contrôle des gestions publiques | Prévision LFI y.c. FdC et AdP | 74 333 068 |  | 74 333 068 | 74 333 068 |  | 74 333 068 |
+| + | Réalisation | 73 842 190 |  | 73 842 190 | 73 842 190 |  | 73 842 190 |
 <!-- /tableau -->
 
 L’action n° 23 « Contrôle des gestions publiques » a mobilisé 560,3 ETPT en 2025 soit 31 % de l’activité. La répartition des emplois en charge de la réalisation de cette action est la suivante :
@@ -4118,13 +4118,13 @@ CONTRIBUTION AU PLAN DE RELANCE
 
 #### ACTION 24 – Evaluation des politiques publiques
 
-<!-- tableau id=p112-t384 pages=112 -->
+<!-- tableau id=p112-t384 pages=112 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 24 – Evaluation des politiques publiques
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 24 – Evaluation des politiques publiques | 42 468 141 |  | 42 468 141 | 42 468 141 |  | 42 468 141 |
-|  | 41 738 881 | 1 619 | 41 740 500 | 41 738 881 | 1 619 | 41 740 500 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 24 – Evaluation des politiques publiques | Prévision LFI y.c. FdC et AdP | 42 468 141 |  | 42 468 141 | 42 468 141 |  | 42 468 141 |
+| + | Réalisation | 41 738 881 | 1 619 | 41 740 500 | 41 738 881 | 1 619 | 41 740 500 |
 <!-- /tableau -->
 
 L’action n° 24 « Évaluation des politiques publiques » a mobilisé 319,6 ETPT en 2025 soit 18 % de l’activité. La répartition des emplois en charge de la réalisation de cette action est la suivante :
@@ -4166,13 +4166,13 @@ CONTRIBUTION AU PLAN DE RELANCE
 
 #### ACTION 25 – Information des citoyens
 
-<!-- tableau id=p113-t414 pages=113 -->
+<!-- tableau id=p113-t414 pages=113 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 25 – Information des citoyens
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 25 – Information des citoyens | 9 062 731 |  | 9 062 731 | 9 062 731 |  | 9 062 731 |
-|  | 8 824 588 |  | 8 824 588 | 8 824 588 |  | 8 824 588 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 25 – Information des citoyens | Prévision LFI y.c. FdC et AdP | 9 062 731 |  | 9 062 731 | 9 062 731 |  | 9 062 731 |
+| + | Réalisation | 8 824 588 |  | 8 824 588 | 8 824 588 |  | 8 824 588 |
 <!-- /tableau -->
 
 L’action n° 25 « Information des citoyens » a mobilisé 64,5 ETPT en 2025 soit 4 % de l’activité. La répartition des emplois en charge de la réalisation de cette action est la suivante :

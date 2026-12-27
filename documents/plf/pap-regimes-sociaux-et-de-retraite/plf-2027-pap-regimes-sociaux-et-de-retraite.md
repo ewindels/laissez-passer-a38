@@ -249,7 +249,8 @@ Pour 2027, les prévisions de dépenses inscrites dans le présent document budg
 | + | PLF 2027 | 998 980 968 | -6,70 % |  | 998 980 968 | -6,70 % |  |
 | + | Prévision indicative 2028 | 966 751 169 | -3,23 % |  | 966 751 169 | -3,23 % |  |
 | + | Prévision indicative 2029 | 932 633 810 | -3,53 % |  | 932 633 810 | -3,53 % |  |
-| › Titre 3 – Dépenses de fonctionnement | LFI 2026 | 51 064 | -100,00 % |  | 51 064 | -100,00 % |  |
+| › Titre 3 – Dépenses de fonctionnement | LFI 2026 | 51 064 |  |  | 51 064 |  |  |
+| + | PLF 2027 |  | -100,00 % |  |  | -100,00 % |  |
 | › Titre 6 – Dépenses d’intervention | LFI 2026 | 1 070 676 140 |  |  | 1 070 676 140 |  |  |
 | + | PLF 2027 | 998 980 968 | -6,70 % |  | 998 980 968 | -6,70 % |  |
 | + | Prévision indicative 2028 | 966 751 169 | -3,23 % |  | 966 751 169 | -3,23 % |  |
@@ -1018,30 +1019,28 @@ Les cibles ont été déterminées sur la base de la moyenne constatée de recou
 
 ##### AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p039-t266 pages=39 -->
+<!-- tableau id=p039-t266 pages=39 lignes="LFI 2026|PLF 2027" -->
 AUTORISATIONS D'ENGAGEMENT
 
-| Action / Sous-action › LFI 2026 | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total | FdC et AdP attendus |
-| --- | --- | --- | --- | --- |
-| PLF 2027 |  |  |  |  |
-| 01 – Régimes de retraite et de sécurité sociale des marins | 11 394 716 | 799 873 275 | 811 267 991 | 0 |
-|  | 11 166 850 | 775 745 120 | 786 911 970 | 0 |
-| Totaux | 11 394 716 | 799 873 275 | 811 267 991 | 0 |
-|  | 11 166 850 | 775 745 120 | 786 911 970 | 0 |
+| Action / Sous-action |  | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total | FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- |
+| 01 – Régimes de retraite et de sécurité sociale des marins | LFI 2026 | 11 394 716 | 799 873 275 | 811 267 991 | 0 |
+| + | PLF 2027 | 11 166 850 | 775 745 120 | 786 911 970 | 0 |
+| Totaux | LFI 2026 | 11 394 716 | 799 873 275 | 811 267 991 | 0 |
+| + | PLF 2027 | 11 166 850 | 775 745 120 | 786 911 970 | 0 |
 <!-- /tableau -->
 
 ##### CREDITS DE PAIEMENTS
 
-<!-- tableau id=p039-t398 pages=39 -->
+<!-- tableau id=p039-t398 pages=39 lignes="LFI 2026|PLF 2027" -->
 CREDITS DE PAIEMENTS
 
-| Action / Sous-action › LFI 2026 | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total | FdC et AdP attendus |
-| --- | --- | --- | --- | --- |
-| PLF 2027 |  |  |  |  |
-| 01 – Régimes de retraite et de sécurité sociale des marins | 11 394 716 | 799 873 275 | 811 267 991 | 0 |
-|  | 11 166 850 | 775 745 120 | 786 911 970 | 0 |
-| Totaux | 11 394 716 | 799 873 275 | 811 267 991 | 0 |
-|  | 11 166 850 | 775 745 120 | 786 911 970 | 0 |
+| Action / Sous-action |  | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total | FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- |
+| 01 – Régimes de retraite et de sécurité sociale des marins | LFI 2026 | 11 394 716 | 799 873 275 | 811 267 991 | 0 |
+| + | PLF 2027 | 11 166 850 | 775 745 120 | 786 911 970 | 0 |
+| Totaux | LFI 2026 | 11 394 716 | 799 873 275 | 811 267 991 | 0 |
+| + | PLF 2027 | 11 166 850 | 775 745 120 | 786 911 970 | 0 |
 <!-- /tableau -->
 
 <!-- p. 40 -->

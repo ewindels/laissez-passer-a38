@@ -3586,13 +3586,13 @@ Tableau de financement abrégé (en milliers d’euros)
 
 ### DÉPENSES 2010 DE L’OPÉRATEUR PAR DESTINATION
 
-<!-- tableau id=p102-t306 pages=102 unite="(en milliers d’euros)" -->
+<!-- tableau id=p102-t306 pages=102 unite="(en milliers d’euros)" lignes=Prévision|Consommation -->
 Avertissement : Les dépenses 2010 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
 
-| Destination Prévision Consommation | Personnel | Fonctionnement | Intervention | Investissement | Total |
-| --- | --- | --- | --- | --- | --- |
-|  | 24 600 | 8 512 |  | 4 102 | 37 214 |
-|  | 24 597 | 7 195 |  | 4 956 | 36 748 |
+| Destination |  | Personnel | Fonctionnement | Intervention | Investissement | Total |
+| --- | --- | --- | --- | --- | --- | --- |
+|  | Prévision | 24 600 | 8 512 |  | 4 102 | 37 214 |
+| + | Consommation | 24 597 | 7 195 |  | 4 956 | 36 748 |
 <!-- /tableau -->
 
 La destination Fonctionnement ne comprend pas les dépenses en ressources affectées, sans effet sur le résultat.
@@ -3769,13 +3769,13 @@ Les autres subventions proviennent des conseils régionaux pour 147 k€, des pa
 
 ### DÉPENSES 2010 DE L’OPÉRATEUR PAR DESTINATION
 
-<!-- tableau id=p106-t254 pages=106 unite="(en milliers d’euros)" -->
+<!-- tableau id=p106-t254 pages=106 unite="(en milliers d’euros)" lignes=Prévision|Consommation -->
 Avertissement : Les dépenses 2010 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
 
-| Destination Prévision Consommation | Personnel | Fonctionnement | Intervention | Investissement | Total |
-| --- | --- | --- | --- | --- | --- |
-|  | 47 522 | 115 407 |  | 47 333 | 210 262 |
-|  | 41 732 | 106 941 |  | 26 509 | 175 182 |
+| Destination |  | Personnel | Fonctionnement | Intervention | Investissement | Total |
+| --- | --- | --- | --- | --- | --- | --- |
+|  | Prévision | 47 522 | 115 407 |  | 47 333 | 210 262 |
+| + | Consommation | 41 732 | 106 941 |  | 26 509 | 175 182 |
 <!-- /tableau -->
 
 Les dépenses relatives à l'immeuble de Courbevoie ont été réalisées en 2010 à hauteur de 21,7 M€ sur les 101,6 M€ du budget prévisionnel global de l'opération.
@@ -3873,13 +3873,13 @@ Les dépenses 2010 sont grevées par des régularisations de TVA pour un montant
 
 ### DÉPENSES 2010 DE L’OPÉRATEUR PAR DESTINATION
 
-<!-- tableau id=p108-t371 pages=108 unite="(en milliers d’euros)" -->
+<!-- tableau id=p108-t371 pages=108 unite="(en milliers d’euros)" lignes=Prévision|Consommation -->
 Avertissement : Les dépenses 2010 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
 
-| Destination Prévision Consommation | Personnel | Fonctionnement | Intervention | Investissement | Total |
-| --- | --- | --- | --- | --- | --- |
-|  | 48 130 | 24 619 | 7 800 | 6 390 | 86 939 |
-|  | 47 035 | 31 277 | 7 993 | 6 495 | 92 800 |
+| Destination |  | Personnel | Fonctionnement | Intervention | Investissement | Total |
+| --- | --- | --- | --- | --- | --- | --- |
+|  | Prévision | 48 130 | 24 619 | 7 800 | 6 390 | 86 939 |
+| + | Consommation | 47 035 | 31 277 | 7 993 | 6 495 | 92 800 |
 <!-- /tableau -->
 
 Les dépenses d’intervention recouvrent les montants des subventions destinées aux autres laboratoires nationaux de métrologie, ainsi que les dépenses pour la modernisation de la métrologie française. Les dépenses 2010 n’incluent pas les charges non décaissables comme les amortissements. En revanche elles comprennent les opérations de régularisations de TVA précédemment mentionnées.
@@ -3970,13 +3970,13 @@ Tableau de financement abrégé (en milliers d’euros)
 
 ### DÉPENSES 2010 DE L’OPÉRATEUR PAR DESTINATION
 
-<!-- tableau id=p110-t602 pages=110 unite="(en milliers d’euros)" -->
+<!-- tableau id=p110-t602 pages=110 unite="(en milliers d’euros)" lignes=Prévision|Consommation -->
 Avertissement : Les dépenses 2010 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
 
-| Destination Prévision Consommation | Personnel | Fonctionnement | Intervention | Investissement | Total |
-| --- | --- | --- | --- | --- | --- |
-|  | 66 100 | 34 313 | 51 662 | 7 499 | 159 574 |
-|  | 68 931 | 33 788 | 60 052 | 8 790 | 171 561 |
+| Destination |  | Personnel | Fonctionnement | Intervention | Investissement | Total |
+| --- | --- | --- | --- | --- | --- | --- |
+|  | Prévision | 66 100 | 34 313 | 51 662 | 7 499 | 159 574 |
+| + | Consommation | 68 931 | 33 788 | 60 052 | 8 790 | 171 561 |
 <!-- /tableau -->
 
 ### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR

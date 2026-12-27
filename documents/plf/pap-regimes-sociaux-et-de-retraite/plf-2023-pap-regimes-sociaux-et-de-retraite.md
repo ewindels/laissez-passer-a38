@@ -1412,28 +1412,28 @@ Pour ce qui concerne le reste des cotisants ENIM (métropole et DOM), l’URSSAF
 
 ##### AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p043-t263 pages=43 -->
+<!-- tableau id=p043-t263 pages=43 lignes="LFI 2022|PLF 2023" -->
 AUTORISATIONS D'ENGAGEMENT
 
-| Action / Sous-action LFI 2022 PLF 2023 | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | FdC et AdP attendus |
-| --- | --- | --- | --- | --- |
-| 01 – Régimes de retraite et de sécurité sociale des marins | 10 195 065 | 791 814 305 | 802 009 370 | 0 |
-|  | 10 195 065 | 791 814 305 | 802 009 370 | 0 |
-| Totaux | 10 195 065 | 791 814 305 | 802 009 370 | 0 |
-|  | 10 195 065 | 791 814 305 | 802 009 370 | 0 |
+| Action / Sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- |
+| 01 – Régimes de retraite et de sécurité sociale des marins | LFI 2022 | 10 195 065 | 791 814 305 | 802 009 370 | 0 |
+| + | PLF 2023 | 10 195 065 | 791 814 305 | 802 009 370 | 0 |
+| Totaux | LFI 2022 | 10 195 065 | 791 814 305 | 802 009 370 | 0 |
+| + | PLF 2023 | 10 195 065 | 791 814 305 | 802 009 370 | 0 |
 <!-- /tableau -->
 
 ##### CRÉDITS DE PAIEMENTS
 
-<!-- tableau id=p043-t398 pages=43 -->
+<!-- tableau id=p043-t398 pages=43 lignes="LFI 2022|PLF 2023" -->
 CRÉDITS DE PAIEMENTS
 
-| Action / Sous-action LFI 2022 PLF 2023 | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | FdC et AdP attendus |
-| --- | --- | --- | --- | --- |
-| 01 – Régimes de retraite et de sécurité sociale des marins | 10 195 065 | 791 814 305 | 802 009 370 | 0 |
-|  | 10 195 065 | 791 814 305 | 802 009 370 | 0 |
-| Totaux | 10 195 065 | 791 814 305 | 802 009 370 | 0 |
-|  | 10 195 065 | 791 814 305 | 802 009 370 | 0 |
+| Action / Sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- |
+| 01 – Régimes de retraite et de sécurité sociale des marins | LFI 2022 | 10 195 065 | 791 814 305 | 802 009 370 | 0 |
+| + | PLF 2023 | 10 195 065 | 791 814 305 | 802 009 370 | 0 |
+| Totaux | LFI 2022 | 10 195 065 | 791 814 305 | 802 009 370 | 0 |
+| + | PLF 2023 | 10 195 065 | 791 814 305 | 802 009 370 | 0 |
 <!-- /tableau -->
 
 <!-- p. 44 -->

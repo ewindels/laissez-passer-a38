@@ -614,7 +614,8 @@ CONTRIBUTION AU PLAN DE RELANCE
 | + | PLF 2024 | 2 104 850 000 |  |  | 35 602 789 | \+62,00 % |  |
 | › 08-45 – Assurer la mobilité - HIL | LFI 2023 | 43 370 000 |  |  | 139 983 009 |  |  |
 | + | PLF 2024 | 39 100 000 | -9,85 % |  | 135 632 471 | -3,11 % |  |
-| › 08-46 – Assurer la mobilité - Rénovation Cougar | LFI 2023 |  |  |  | 263 849 | -100,00 % |  |
+| › 08-46 – Assurer la mobilité - Rénovation Cougar | LFI 2023 |  |  |  | 263 849 |  |  |
+| + | PLF 2024 |  |  |  |  | -100,00 % |  |
 | › 08-47 – Assurer la mobilité - Hélicoptère NH 90 | LFI 2023 | 525 200 000 |  |  | 263 319 895 |  |  |
 | + | PLF 2024 | 435 000 000 | -17,17 % |  | 238 209 401 | -9,54 % | 33 000 000 |
 | › 08-48 – Assurer la mobilité - Autres opérations | LFI 2023 | 188 107 312 |  |  | 107 076 503 |  |  |
@@ -686,7 +687,8 @@ CONTRIBUTION AU PLAN DE RELANCE
 | + | PLF 2024 | 674 300 000 | -27,53 % |  | 133 471 943 | -23,39 % |  |
 | › 10-86 – Assurer la protection des forces et des sites - Autres opérations et assurer la protection de l'homme | LFI 2023 | 354 345 000 |  |  | 166 876 395 |  |  |
 | + | PLF 2024 | 1 091 816 521 | \+208,12 % |  | 255 511 473 | \+53,11 % |  |
-| › 10-87 – Assurer la protection de l'homme - e-SAN | PLF 2024 | 500 000 17 000 000 | \+3 300,00 % |  | 2 594 160 6 878 021 | \+165,13 % |  |
+| › 10-87 – Assurer la protection de l'homme - e-SAN | LFI 2023 | 500 000 |  |  | 2 594 160 |  |  |
+| + | PLF 2024 | 17 000 000 | \+3 300,00 % |  | 6 878 021 | \+165,13 % |  |
 | › 10-88 – Assurer la sûreté des approches, la sécurité de l'Etat, de la nation et des citoyens - BALLASTIERES | LFI 2023 | 5 000 000 |  |  | 1 758 997 |  |  |
 | + | PLF 2024 | 2 000 000 | -60,00 % |  | 1 640 298 | -6,75 % |  |
 | › 10-89 – Assurer la protection des forces et des sites - LAD | LFI 2023 |  |  |  | 25 062 909 |  |  |

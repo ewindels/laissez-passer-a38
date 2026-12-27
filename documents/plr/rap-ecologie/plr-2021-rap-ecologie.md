@@ -2702,13 +2702,13 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 *
 
 #### ACTION 01 – Routes - Développement
 
-<!-- tableau id=p073-t213 pages=73 -->
+<!-- tableau id=p073-t213 pages=73 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 01 – Routes - Développement
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 – Routes - Développement |  | 708 200 000 | 708 200 000 |  | 721 270 000 | 721 270 000 |
-|  |  | 745 531 353 | 745 531 353 |  | 791 527 048 | 791 527 048 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Routes - Développement | Prévision LFI y.c. FdC et AdP |  | 708 200 000 | 708 200 000 |  | 721 270 000 | 721 270 000 |
+| + | Réalisation |  | 745 531 353 | 745 531 353 |  | 791 527 048 | 791 527 048 |
 <!-- /tableau -->
 
 Les dépenses relatives à cette action qui a pour objet la modernisation du réseau routier national concédé et non concédé et son développement sont intégralement financées par voie de fonds de concours versés par :
@@ -2835,13 +2835,13 @@ Les dix consommations de CP les plus élevées en investissement de l’année 2
 
 #### ACTION 04 – Routes - Entretien
 
-<!-- tableau id=p076-t178 pages=76 -->
+<!-- tableau id=p076-t178 pages=76 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 04 – Routes - Entretien
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 04 – Routes - Entretien |  | 834 816 398 | 834 816 398 |  | 856 005 480 | 856 005 480 |
-|  |  | 916 236 728 | 916 236 728 |  | 871 532 453 | 871 532 453 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 04 – Routes - Entretien | Prévision LFI y.c. FdC et AdP |  | 834 816 398 | 834 816 398 |  | 856 005 480 | 856 005 480 |
+| + | Réalisation |  | 916 236 728 | 916 236 728 |  | 871 532 453 | 871 532 453 |
 <!-- /tableau -->
 
 L’action « Routes-entretien » comprend les dépenses relatives à l’entretien courant et préventif du réseau routier national non concédé, à l’exploitation, aux opérations de réhabilitation ou de rénovation et de réparation du patrimoine routier, à l’ingénierie sur les projets de développement, aux aménagements de sécurité (notamment relatifs aux tunnels routiers), ainsi qu’à la gestion du trafic et à l’information routière des usagers. Onze directions interdépartementales des routes (DIR) et trois services d’outre-mer (DGTM Guyane, DEAL Mayotte et DTAM Saint-Pierre-et-Miquelon) assurent chacun en moyenne l’entretien de 11 600 kilomètres d’axes structurants définis selon une logique d’itinéraire. Les dépenses relatives à cette action 04 sont issues des crédits votés en loi de finances et des rattachements de fonds de concours versés par l’AFITF et les collectivités territoriales. Elles se déclinent en deux sous-actions :
@@ -3082,13 +3082,13 @@ Les travaux sur les aires suivantes se sont poursuivis en 2021 :
 
 #### ACTION 41 – Ferroviaire
 
-<!-- tableau id=p079-t495 pages=79 -->
+<!-- tableau id=p079-t495 pages=79 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 41 – Ferroviaire
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 41 – Ferroviaire |  | 2 903 951 905 | 2 903 951 905 |  | 2 915 021 905 | 2 915 021 905 |
-|  |  | 4 629 061 062 | 4 629 061 062 |  | 4 587 426 562 | 4 587 426 562 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 41 – Ferroviaire | Prévision LFI y.c. FdC et AdP |  | 2 903 951 905 | 2 903 951 905 |  | 2 915 021 905 | 2 915 021 905 |
+| + | Réalisation |  | 4 629 061 062 | 4 629 061 062 |  | 4 587 426 562 | 4 587 426 562 |
 <!-- /tableau -->
 
 Les dépenses relatives à cette action qui a pour objet le financement du réseau ferroviaire sont :
@@ -3205,13 +3205,13 @@ Selon ces mêmes conditions (comparaisons réalisées aux conditions économique
 
 #### ACTION 42 – Voies navigables
 
-<!-- tableau id=p082-t439 pages=82 -->
+<!-- tableau id=p082-t439 pages=82 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 42 – Voies navigables
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 42 – Voies navigables |  | 251 034 633 | 251 034 633 |  | 251 034 633 | 251 034 633 |
-|  |  | 247 748 304 | 247 748 304 |  | 249 634 168 | 249 634 168 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 42 – Voies navigables | Prévision LFI y.c. FdC et AdP |  | 251 034 633 | 251 034 633 |  | 251 034 633 | 251 034 633 |
+| + | Réalisation |  | 247 748 304 | 247 748 304 |  | 249 634 168 | 249 634 168 |
 <!-- /tableau -->
 
 Les dépenses relatives à cette action qui a pour objet le financement des voies navigables concernent :
@@ -3264,13 +3264,13 @@ Les dépenses d’intervention en 2021 portent notamment sur le transfert du pon
 
 #### ACTION 43 – Ports
 
-<!-- tableau id=p084-t178 pages=84 -->
+<!-- tableau id=p084-t178 pages=84 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 43 – Ports
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 43 – Ports |  | 143 609 204 | 143 609 204 |  | 142 609 204 | 142 609 204 |
-|  |  | 220 247 272 | 220 247 272 |  | 177 074 115 | 177 074 115 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 43 – Ports | Prévision LFI y.c. FdC et AdP |  | 143 609 204 | 143 609 204 |  | 142 609 204 | 142 609 204 |
+| + | Réalisation |  | 220 247 272 | 220 247 272 |  | 177 074 115 | 177 074 115 |
 <!-- /tableau -->
 
 Les dépenses relatives à cette action qui a pour objet le financement des ports concernent :
@@ -3348,13 +3348,13 @@ Ce protocole d’accord, pris en application de la convention collective nationa
 
 #### ACTION 44 – Transports collectifs
 
-<!-- tableau id=p086-t180 pages=86 -->
+<!-- tableau id=p086-t180 pages=86 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 44 – Transports collectifs
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 44 – Transports collectifs |  | 824 400 000 | 824 400 000 |  | 628 630 000 | 628 630 000 |
-|  |  | 911 866 496 | 911 866 496 |  | 697 009 828 | 697 009 828 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 44 – Transports collectifs | Prévision LFI y.c. FdC et AdP |  | 824 400 000 | 824 400 000 |  | 628 630 000 | 628 630 000 |
+| + | Réalisation |  | 911 866 496 | 911 866 496 |  | 697 009 828 | 697 009 828 |
 <!-- /tableau -->
 
 Les dépenses relatives à cette action qui concerne les transports collectifs et les modes actifs permettent de soutenir :
@@ -3443,13 +3443,13 @@ Le reliquat (1,3 M€ d’AE et 1,1 M€ de CP) concerne des études sur les f
 
 #### ACTION 45 – Transports combinés
 
-<!-- tableau id=p088-t178 pages=88 -->
+<!-- tableau id=p088-t178 pages=88 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 45 – Transports combinés
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 45 – Transports combinés |  | 202 714 472 | 202 714 472 |  | 197 714 472 | 197 714 472 |
-|  |  | 190 313 609 | 190 313 609 |  | 133 873 145 | 133 873 145 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 45 – Transports combinés | Prévision LFI y.c. FdC et AdP |  | 202 714 472 | 202 714 472 |  | 197 714 472 | 197 714 472 |
+| + | Réalisation |  | 190 313 609 | 190 313 609 |  | 133 873 145 | 133 873 145 |
 <!-- /tableau -->
 
 L’action 45 recouvre le soutien de l’État au développement de modes et de services de transports alternatifs à la route dans le cadre du fret ferroviaire et du transport combiné. Cette action en faveur du report modal a vocation à répondre à l’objectif d’une politique de développement durable de l’économie dans le cadre de la transition énergétique et environnementale de la France et accompagner la mise en œuvre de la Stratégie Nationale de Développement du Fret Ferroviaire publiée en septembre 2021. Elle est constituée des trois sous-actions suivantes :
@@ -3501,13 +3501,13 @@ Le contrat de concession du nouveau service d’autoroute alpine n’a pas pu ê
 
 #### ACTION 47 – Fonctions support
 
-<!-- tableau id=p089-t402 pages=89 -->
+<!-- tableau id=p089-t402 pages=89 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 47 – Fonctions support
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 47 – Fonctions support |  | 42 947 167 | 42 947 167 |  | 42 947 167 | 42 947 167 |
-|  |  | 41 071 506 | 41 071 506 |  | 40 658 639 | 40 658 639 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 47 – Fonctions support | Prévision LFI y.c. FdC et AdP |  | 42 947 167 | 42 947 167 |  | 42 947 167 | 42 947 167 |
+| + | Réalisation |  | 41 071 506 | 41 071 506 |  | 40 658 639 | 40 658 639 |
 <!-- /tableau -->
 
 L’action 47 regroupe les dépenses transversales au programme 203 de la direction générale des infrastructures, des transports et des mobilités (DGITM) : les dépenses d’études générales et de prospective (sous-action 47-01), les dépenses de fonctionnement des services, les dépenses de systèmes d’information et les subventions ART - EPSF (sous-actions 47-02, 47-03 et 47-04).
@@ -3585,13 +3585,13 @@ Les dépenses de cette sous action se répartissent entre la subvention de l’A
 
 #### ACTION 50 – Transport routier
 
-<!-- tableau id=p091-t178 pages=91 -->
+<!-- tableau id=p091-t178 pages=91 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 50 – Transport routier
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 50 – Transport routier |  | 6 241 831 | 6 241 831 |  | 6 541 831 | 6 541 831 |
-|  |  | 5 676 848 | 5 676 848 |  | 5 034 674 | 5 034 674 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 50 – Transport routier | Prévision LFI y.c. FdC et AdP |  | 6 241 831 | 6 241 831 |  | 6 541 831 | 6 541 831 |
+| + | Réalisation |  | 5 676 848 | 5 676 848 |  | 5 034 674 | 5 034 674 |
 <!-- /tableau -->
 
 Les dépenses de l’action 50 « Transport routier » sont issues des crédits votés en loi de finances pour les sous-actions 02 et 03 et, pour la sous-action 01, des crédits du fonds de concours AFITF.
@@ -3658,13 +3658,13 @@ Malgré l’impact de la crise sanitaire sur la réalisation globale des dépens
 
 #### ACTION 51 – Sécurité ferroviaire
 
-<!-- tableau id=p092-t454 pages=92 -->
+<!-- tableau id=p092-t454 pages=92 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 51 – Sécurité ferroviaire
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 51 – Sécurité ferroviaire |  | 45 000 000 | 45 000 000 |  | 45 000 000 | 45 000 000 |
-|  |  | 29 501 454 | 29 501 454 |  | 56 064 835 | 56 064 835 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 51 – Sécurité ferroviaire | Prévision LFI y.c. FdC et AdP |  | 45 000 000 | 45 000 000 |  | 45 000 000 | 45 000 000 |
+| + | Réalisation |  | 29 501 454 | 29 501 454 |  | 56 064 835 | 56 064 835 |
 <!-- /tableau -->
 
 L’action 51 correspond à la définition et au suivi des mesures de prévention contre les accidents pouvant être à l’origine de dommages pour les usagers et les salariés, mais aussi pour l’environnement, ainsi que la lutte contre les actes de malveillance. Elle se traduit par la réalisation de travaux de mise en sécurité ferroviaire financés par fonds de concours versés par l’AFITF (sous-action 51-01) sur le programme 203 et par des crédits votés en loi de finances pour les moyens d’exploitation de sécurité ferroviaire (sous-action 51-02).
@@ -3705,13 +3705,13 @@ De plus, 2 M€ d’AE ont permis le financement d’un surcoût des travaux du
 
 #### ACTION 52 – Transport aérien
 
-<!-- tableau id=p093-t469 pages=93 -->
+<!-- tableau id=p093-t469 pages=93 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 52 – Transport aérien
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 52 – Transport aérien |  | 62 902 463 | 62 902 463 |  | 40 872 915 | 40 872 915 |
-|  |  | 32 317 751 | 32 317 751 |  | 40 012 928 | 40 012 928 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 52 – Transport aérien | Prévision LFI y.c. FdC et AdP |  | 62 902 463 | 62 902 463 |  | 40 872 915 | 40 872 915 |
+| + | Réalisation |  | 32 317 751 | 32 317 751 |  | 40 012 928 | 40 012 928 |
 <!-- /tableau -->
 
 L’action 52 permet de financer, sur crédits votés en loi de finances, l’entretien et le développement des infrastructures aéroportuaires (sous-action 52-01) ainsi que le soutien aux lignes d’aménagement du territoire (sous-action 52-02). Le fonds de compensation pour l’aéroport Nantes–Atlantique émarge sur la sous-action 52-03.
@@ -3839,13 +3839,13 @@ Les dépenses en faveur du fonds de compensation des nuisances sonores à Nantes
 
 #### ACTION 53 – Dotation exceptionnelle à l'AFITF
 
-<!-- tableau id=p096-t161 pages=96 -->
+<!-- tableau id=p096-t161 pages=96 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 53 – Dotation exceptionnelle à l'AFITF
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 53 – Dotation exceptionnelle à l'AFITF |  |  | 0 |  |  | 0 |
-|  |  | 100 000 000 | 100 000 000 |  | 100 000 000 | 100 000 000 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 53 – Dotation exceptionnelle à l'AFITF | Prévision LFI y.c. FdC et AdP |  |  | 0 |  |  | 0 |
+| + | Réalisation |  | 100 000 000 | 100 000 000 |  | 100 000 000 | 100 000 000 |
 <!-- /tableau -->
 
 Cette action correspond à la compensation exceptionnelle des pertes de recettes de l’Agence de Financement des Infrastructures de Transport de France (AFITF) à hauteur de 100 M€.
@@ -4318,15 +4318,15 @@ AUTORISATIONS BUDGÉTAIRES
 
 ##### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p105-t682 pages=105 unite="(en milliers d'euros)" -->
+<!-- tableau id=p105-t682 pages=105 unite="(en milliers d'euros)" lignes="Budget initial|Compte financier *" -->
 DÉPENSES PAR DESTINATION
 
-| Destination › Budget initial Compte financier * | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Total | 70 | 585 | 585 | 4 352 790 | 3 386 249 | 0 | 0 | 4 353 445 | 3 386 904 |
-|  | 49 | 545 | 545 | 4 426 384 | 3 050 816 | 0 | 0 | 4 426 978 | 3 051 410 |
-| Total | 70 | 585 | 585 | 4 352 790 | 3 386 249 | 0 | 0 | 4 353 445 | 3 386 904 |
-|  | 49 | 545 | 545 | 4 426 384 | 3 050 816 | 0 | 0 | 4 426 978 | 3 051 410 |
+| Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Total | Budget initial | 70 | 585 | 585 | 4 352 790 | 3 386 249 | 0 | 0 | 4 353 445 | 3 386 904 |
+| + | Compte financier * | 49 | 545 | 545 | 4 426 384 | 3 050 816 | 0 | 0 | 4 426 978 | 3 051 410 |
+| Total | Budget initial | 70 | 585 | 585 | 4 352 790 | 3 386 249 | 0 | 0 | 4 353 445 | 3 386 904 |
+| + | Compte financier * | 49 | 545 | 545 | 4 426 384 | 3 050 816 | 0 | 0 | 4 426 978 | 3 051 410 |
 
 * Étape du processus de validation du compte financier non indiquée
 <!-- /tableau -->
@@ -5680,13 +5680,13 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 *
 
 #### ACTION 01 – Sécurité et sûreté maritimes
 
-<!-- tableau id=p136-t213 pages=136 -->
+<!-- tableau id=p136-t213 pages=136 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 01 – Sécurité et sûreté maritimes
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 – Sécurité et sûreté maritimes |  | 35 001 313 | 35 001 313 |  | 35 571 582 | 35 571 582 |
-|  |  | 43 392 707 | 43 392 707 |  | 41 151 447 | 41 151 447 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Sécurité et sûreté maritimes | Prévision LFI y.c. FdC et AdP |  | 35 001 313 | 35 001 313 |  | 35 571 582 | 35 571 582 |
+| + | Réalisation |  | 43 392 707 | 43 392 707 |  | 41 151 447 | 41 151 447 |
 <!-- /tableau -->
 
 L'action 1 enregistre une consommation supérieure de 8 391 394 € en AE et de 5 579 865 € en CP pour l'année 2021 par rapport à la LFI.
@@ -5829,13 +5829,13 @@ Il s'agit de subventions versées pour le fonctionnement des centres privés de 
 
 #### ACTION 03 – Flotte de commerce
 
-<!-- tableau id=p139-t375 pages=139 -->
+<!-- tableau id=p139-t375 pages=139 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 03 – Flotte de commerce
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 03 – Flotte de commerce |  | 79 506 372 | 79 506 372 |  | 79 506 372 | 79 506 372 |
-|  |  | 76 219 296 | 76 219 296 |  | 76 096 504 | 76 096 504 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 03 – Flotte de commerce | Prévision LFI y.c. FdC et AdP |  | 79 506 372 | 79 506 372 |  | 79 506 372 | 79 506 372 |
+| + | Réalisation |  | 76 219 296 | 76 219 296 |  | 76 096 504 | 76 096 504 |
 <!-- /tableau -->
 
 Une moindre réalisation à hauteur de 3 287 076 € en AE et de 3 409 868 € en CP est identifiée sur l'action 3 pour l'année 2021 par rapport à la LFI.
@@ -5880,13 +5880,13 @@ Ces crédits ont permis de compenser les surcharges supportées au titre des ret
 
 #### ACTION 04 – Action interministérielle de la mer
 
-<!-- tableau id=p140-t459 pages=140 -->
+<!-- tableau id=p140-t459 pages=140 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 04 – Action interministérielle de la mer
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 04 – Action interministérielle de la mer |  | 14 673 105 | 14 673 105 |  | 18 503 516 | 18 503 516 |
-|  |  | 11 946 753 | 11 946 753 |  | 13 743 615 | 13 743 615 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 04 – Action interministérielle de la mer | Prévision LFI y.c. FdC et AdP |  | 14 673 105 | 14 673 105 |  | 18 503 516 | 18 503 516 |
+| + | Réalisation |  | 11 946 753 | 11 946 753 |  | 13 743 615 | 13 743 615 |
 <!-- /tableau -->
 
 Au titre de l'année 2021 l'action 4 enregistre une sous-consommation à hauteur de 2 726 352 € en AE et de 4 759 901 € en CP par rapport à la LFI.
@@ -5965,13 +5965,13 @@ Le reste des crédits (0,15 M€) sont délégués aux services déconcentrés 
 
 #### ACTION 05 – Soutien au programme
 
-<!-- tableau id=p142-t401 pages=142 -->
+<!-- tableau id=p142-t401 pages=142 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 05 – Soutien au programme
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 05 – Soutien au programme |  | 7 366 544 | 7 366 544 |  | 7 460 176 | 7 460 176 |
-|  |  | 10 450 800 | 10 450 800 |  | 9 651 263 | 9 651 263 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 05 – Soutien au programme | Prévision LFI y.c. FdC et AdP |  | 7 366 544 | 7 366 544 |  | 7 460 176 | 7 460 176 |
+| + | Réalisation |  | 10 450 800 | 10 450 800 |  | 9 651 263 | 9 651 263 |
 <!-- /tableau -->
 
 L'action 5 enregistre une consommation plus importante de 3 084 256 € en AE et de 2 191 087 € en CP pour l'année 2021 par rapport à la LFI.
@@ -6271,15 +6271,15 @@ AUTORISATIONS BUDGÉTAIRES
 
 ##### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p149-t141 pages=149 unite="(en milliers d'euros)" -->
+<!-- tableau id=p149-t141 pages=149 unite="(en milliers d'euros)" lignes="Budget initial|Compte financier *" -->
 DÉPENSES PAR DESTINATION
 
-| Destination › Budget initial Compte financier * | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Enseignement/ international/Support | 17 211 | 4 790 | 4 704 | 0 | 0 | 1 967 | 3 368 | 23 968 | 25 283 |
-|  | 17 717 | 4 424 | 4 305 | 0 | 0 | 1 946 | 1 882 | 24 087 | 23 903 |
-| Total | 17 211 | 4 790 | 4 704 | 0 | 0 | 1 967 | 3 368 | 23 968 | 25 283 |
-|  | 17 717 | 4 424 | 4 305 | 0 | 0 | 1 946 | 1 882 | 24 087 | 23 903 |
+| Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Enseignement/ international/Support | Budget initial | 17 211 | 4 790 | 4 704 | 0 | 0 | 1 967 | 3 368 | 23 968 | 25 283 |
+| + | Compte financier * | 17 717 | 4 424 | 4 305 | 0 | 0 | 1 946 | 1 882 | 24 087 | 23 903 |
+| Total | Budget initial | 17 211 | 4 790 | 4 704 | 0 | 0 | 1 967 | 3 368 | 23 968 | 25 283 |
+| + | Compte financier * | 17 717 | 4 424 | 4 305 | 0 | 0 | 1 946 | 1 882 | 24 087 | 23 903 |
 
 * Étape du processus de validation du compte financier non indiquée
 <!-- /tableau -->
@@ -7182,13 +7182,13 @@ Les engagements antérieurs non couverts par des paiements au 31 décembre 2021 
 
 #### ACTION 01 – Sites, paysages, publicité
 
-<!-- tableau id=p174-t213 pages=174 -->
+<!-- tableau id=p174-t213 pages=174 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 01 – Sites, paysages, publicité
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 – Sites, paysages, publicité |  | 6 535 963 | 6 535 963 |  | 6 533 223 | 6 533 223 |
-|  |  | 5 270 523 | 5 270 523 |  | 4 603 601 | 4 603 601 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Sites, paysages, publicité | Prévision LFI y.c. FdC et AdP |  | 6 535 963 | 6 535 963 |  | 6 533 223 | 6 533 223 |
+| + | Réalisation |  | 5 270 523 | 5 270 523 |  | 4 603 601 | 4 603 601 |
 <!-- /tableau -->
 
 ##### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -7285,13 +7285,13 @@ La prévision en LFI était de 0,18 M€ en AE/CP pour une exécution de 0,14 
 
 #### ACTION 02 – logistique, formation et contentieux
 
-<!-- tableau id=p177-t161 pages=177 -->
+<!-- tableau id=p177-t161 pages=177 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 02 – logistique, formation et contentieux
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 02 – logistique, formation et contentieux |  | 5 664 206 | 5 664 206 |  | 5 648 090 | 5 648 090 |
-|  |  | 6 157 072 | 6 157 072 |  | 5 087 990 | 5 087 990 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 02 – logistique, formation et contentieux | Prévision LFI y.c. FdC et AdP |  | 5 664 206 | 5 664 206 |  | 5 648 090 | 5 648 090 |
+| + | Réalisation |  | 6 157 072 | 6 157 072 |  | 5 087 990 | 5 087 990 |
 <!-- /tableau -->
 
 ##### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -7325,13 +7325,13 @@ La gestion 2021 a été marquée par le paiement d’un protocole transactionnel
 
 #### ACTION 07 – Gestion des milieux et biodiversité
 
-<!-- tableau id=p178-t161 pages=178 -->
+<!-- tableau id=p178-t161 pages=178 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 07 – Gestion des milieux et biodiversité
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 07 – Gestion des milieux et biodiversité |  | 227 963 931 | 227 963 931 |  | 228 000 555 | 228 000 555 |
-|  |  | 217 745 519 | 217 745 519 |  | 231 087 719 | 231 087 719 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 07 – Gestion des milieux et biodiversité | Prévision LFI y.c. FdC et AdP |  | 227 963 931 | 227 963 931 |  | 228 000 555 | 228 000 555 |
+| + | Réalisation |  | 217 745 519 | 217 745 519 |  | 231 087 719 | 231 087 719 |
 <!-- /tableau -->
 
 ##### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -11433,13 +11433,13 @@ L’ENSG-Géomatique a organisé en 2021 deux larges séminaires de travail dans
 
 #### ACTION 13 – Météorologie
 
-<!-- tableau id=p285-t625 pages=285 -->
+<!-- tableau id=p285-t625 pages=285 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 13 – Météorologie
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 13 – Météorologie |  | 185 055 482 | 185 055 482 |  | 185 055 482 | 185 055 482 |
-|  |  | 184 741 498 | 184 741 498 |  | 184 741 498 | 184 741 498 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 13 – Météorologie | Prévision LFI y.c. FdC et AdP |  | 185 055 482 | 185 055 482 |  | 185 055 482 | 185 055 482 |
+| + | Réalisation |  | 184 741 498 | 184 741 498 |  | 184 741 498 | 184 741 498 |
 <!-- /tableau -->
 
 L'action 13 représente le financement des attributions de l’État en matière de prévision et de recherche météorologiques et climatiques, confiées à l’établissement public administratif Météo-France.
@@ -15529,15 +15529,15 @@ TRÉSORERIE
 
 ##### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p387-t256 pages=387 unite="(en milliers d'euros)" -->
+<!-- tableau id=p387-t256 pages=387 unite="(en milliers d'euros)" lignes="Budget initial|Compte financier *" -->
 DÉPENSES PAR DESTINATION
 
-| Destination Budget initial Compte financier * | Personnel | Fonctionnement | Intervention | Investissement | Total |
-| --- | --- | --- | --- | --- | --- |
-| Total | 0 | 2 336 | 2 757 | 45 | 5 138 |
-|  | 0 | 2 345 | 2 285 | 21 | 4 651 |
-| Total | 0 | 2 336 | 2 757 | 45 | 5 138 |
-|  | 0 | 2 345 | 2 285 | 21 | 4 651 |
+| Destination |  | Personnel | Fonctionnement | Intervention | Investissement | Total |
+| --- | --- | --- | --- | --- | --- | --- |
+| Total | Budget initial | 0 | 2 336 | 2 757 | 45 | 5 138 |
+| + | Compte financier * | 0 | 2 345 | 2 285 | 21 | 4 651 |
+| Total | Budget initial | 0 | 2 336 | 2 757 | 45 | 5 138 |
+| + | Compte financier * | 0 | 2 345 | 2 285 | 21 | 4 651 |
 
 * Étape du processus de validation du compte financier non indiquée
 <!-- /tableau -->
@@ -16578,13 +16578,13 @@ Le montant total estimé de 275 291 371 € de CP 2022 qui serviront à couvr
 
 #### ACTION 01 – Politique de l'énergie
 
-<!-- tableau id=p418-t213 pages=418 -->
+<!-- tableau id=p418-t213 pages=418 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 01 – Politique de l'énergie
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 – Politique de l'énergie |  | 79 468 500 | 79 468 500 |  | 89 468 500 | 89 468 500 |
-|  |  | 8 560 783 | 8 560 783 |  | 30 311 736 | 30 311 736 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Politique de l'énergie | Prévision LFI y.c. FdC et AdP |  | 79 468 500 | 79 468 500 |  | 89 468 500 | 89 468 500 |
+| + | Réalisation |  | 8 560 783 | 8 560 783 |  | 30 311 736 | 30 311 736 |
 <!-- /tableau -->
 
 ##### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -17271,13 +17271,13 @@ Des dépenses d’investissement ont été réalisées par le LCSQA qui s’est 
 
 #### ACTION 06 – Soutien
 
-<!-- tableau id=p436-t266 pages=436 -->
+<!-- tableau id=p436-t266 pages=436 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 06 – Soutien
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 06 – Soutien |  | 1 452 124 | 1 452 124 |  | 1 452 124 | 1 452 124 |
-|  |  | 14 087 600 | 14 087 600 |  | 13 115 660 | 13 115 660 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 06 – Soutien | Prévision LFI y.c. FdC et AdP |  | 1 452 124 | 1 452 124 |  | 1 452 124 | 1 452 124 |
+| + | Réalisation |  | 14 087 600 | 14 087 600 |  | 13 115 660 | 13 115 660 |
 <!-- /tableau -->
 
 ##### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -22358,34 +22358,34 @@ Le responsable du programme est le directeur général du Trésor, auquel est ra
 
 ##### 2021 / AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p557-t263 pages=557 -->
+<!-- tableau id=p557-t263 pages=557 lignes="Prévision LFI 2021|Consommation 2021" -->
 2021 / AUTORISATIONS D'ENGAGEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2021 Consommation 2021 | Titre 4 Charges de la dette de l’État | Total | Total y.c. FdC et AdP prévus en LFI |
-| --- | --- | --- | --- |
-| 01 – Charge de la dette de SNCF Réseau reprise par l'État | 692 000 000 | 692 000 000 | 692 000 000 |
-|  | 688 788 739 | 688 788 739 |  |
-| Total des AE prévues en LFI | 692 000 000 | 692 000 000 | 692 000 000 |
-| Ouvertures / annulations par FdC et AdP |  |  |  |
-| Ouvertures / annulations hors FdC et AdP | -2 900 000 | -2 900 000 |  |
-| Total des AE ouvertes | 689 100 000 | 689 100 000 |  |
-| Total des AE consommées | 688 788 739 | 688 788 739 |  |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 4 Charges de la dette de l’État | Total | Total y.c. FdC et AdP prévus en LFI |
+| --- | --- | --- | --- | --- |
+| 01 – Charge de la dette de SNCF Réseau reprise par l'État | Prévision LFI 2021 | 692 000 000 | 692 000 000 | 692 000 000 |
+| + | Consommation 2021 | 688 788 739 | 688 788 739 |  |
+| Total des AE prévues en LFI |  | 692 000 000 | 692 000 000 | 692 000 000 |
+| Ouvertures / annulations par FdC et AdP |  |  |  |  |
+| Ouvertures / annulations hors FdC et AdP |  | -2 900 000 | -2 900 000 |  |
+| Total des AE ouvertes |  | 689 100 000 | 689 100 000 |  |
+| Total des AE consommées |  | 688 788 739 | 688 788 739 |  |
 <!-- /tableau -->
 
 ##### 2021 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p557-t451 pages=557 -->
+<!-- tableau id=p557-t451 pages=557 lignes="Prévision LFI 2021|Consommation 2021" -->
 2021 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2021 Consommation 2021 | Titre 4 Charges de la dette de l’État | Total | Total y.c. FdC et AdP prévus en LFI |
-| --- | --- | --- | --- |
-| 01 – Charge de la dette de SNCF Réseau reprise par l'État | 692 000 000 | 692 000 000 | 692 000 000 |
-|  | 688 788 739 | 688 788 739 |  |
-| Total des CP prévus en LFI | 692 000 000 | 692 000 000 | 692 000 000 |
-| Ouvertures / annulations par FdC et AdP |  |  |  |
-| Ouvertures / annulations hors FdC et AdP | -2 900 000 | -2 900 000 |  |
-| Total des CP ouverts | 689 100 000 | 689 100 000 |  |
-| Total des CP consommés | 688 788 739 | 688 788 739 |  |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 4 Charges de la dette de l’État | Total | Total y.c. FdC et AdP prévus en LFI |
+| --- | --- | --- | --- | --- |
+| 01 – Charge de la dette de SNCF Réseau reprise par l'État | Prévision LFI 2021 | 692 000 000 | 692 000 000 | 692 000 000 |
+| + | Consommation 2021 | 688 788 739 | 688 788 739 |  |
+| Total des CP prévus en LFI |  | 692 000 000 | 692 000 000 | 692 000 000 |
+| Ouvertures / annulations par FdC et AdP |  |  |  |  |
+| Ouvertures / annulations hors FdC et AdP |  | -2 900 000 | -2 900 000 |  |
+| Total des CP ouverts |  | 689 100 000 | 689 100 000 |  |
+| Total des CP consommés |  | 688 788 739 | 688 788 739 |  |
 <!-- /tableau -->
 
 <!-- p. 558 -->
@@ -22395,28 +22395,28 @@ Le responsable du programme est le directeur général du Trésor, auquel est ra
 
 ##### 2020 / AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p558-t259 pages=558 -->
+<!-- tableau id=p558-t259 pages=558 lignes="Prévision LFI 2020|Consommation 2020" -->
 2020 / AUTORISATIONS D'ENGAGEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2020 Consommation 2020 | Titre 4 Charges de la dette de l’État | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
-| --- | --- | --- | --- |
-| 01 – Charge de la dette de SNCF Réseau reprise par l'État | 408 800 000 | 408 800 000 | 408 800 000 |
-|  | 399 967 320 |  | 399 967 320 |
-| Total des AE prévues en LFI 408 800 000 |  | 408 800 000 | 408 800 000 |
-| Total des AE consommées 399 967 320 |  |  | 399 967 320 |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 4 Charges de la dette de l’État | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
+| --- | --- | --- | --- | --- |
+| 01 – Charge de la dette de SNCF Réseau reprise par l'État | Prévision LFI 2020 | 408 800 000 | 408 800 000 | 408 800 000 |
+| + | Consommation 2020 | 399 967 320 |  | 399 967 320 |
+| Total des AE prévues en LFI 408 800 000 |  |  | 408 800 000 | 408 800 000 |
+| Total des AE consommées 399 967 320 |  |  |  | 399 967 320 |
 <!-- /tableau -->
 
 ##### 2020 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p558-t407 pages=558 -->
+<!-- tableau id=p558-t407 pages=558 lignes="Prévision LFI 2020|Consommation 2020" -->
 2020 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2020 Consommation 2020 | Titre 4 Charges de la dette de l’État | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
-| --- | --- | --- | --- |
-| 01 – Charge de la dette de SNCF Réseau reprise par l'État | 408 800 000 | 408 800 000 | 408 800 000 |
-|  | 399 967 320 |  | 399 967 320 |
-| Total des CP prévus en LFI 408 800 000 |  | 408 800 000 | 408 800 000 |
-| Total des CP consommés 399 967 320 |  |  | 399 967 320 |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 4 Charges de la dette de l’État | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
+| --- | --- | --- | --- | --- |
+| 01 – Charge de la dette de SNCF Réseau reprise par l'État | Prévision LFI 2020 | 408 800 000 | 408 800 000 | 408 800 000 |
+| + | Consommation 2020 | 399 967 320 |  | 399 967 320 |
+| Total des CP prévus en LFI 408 800 000 |  |  | 408 800 000 | 408 800 000 |
+| Total des CP consommés 399 967 320 |  |  |  | 399 967 320 |
 <!-- /tableau -->
 
 ##### PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS

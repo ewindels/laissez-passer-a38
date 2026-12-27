@@ -1476,34 +1476,34 @@ L’année 2007 a illustré la capacité du Conseil économique et social à par
 
 #### 2007 / AUTORISATIONS D’ENGAGEMENT
 
-<!-- tableau id=p053-t254 pages=53 -->
+<!-- tableau id=p053-t254 pages=53 lignes="Prévision LFI 2007|Consommation 2007" -->
 2007 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI 2007 Consommation 2007 |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Total | Total y.c. FDC et ADP prévus en LFI |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 | Conseil économique et social | 31 130 881 | 3 794 256 | 1 000 000 | 35 925 137 | 35 925 137 |
-|  |  | 31 130 881 | 3 815 708 | 950 000 | 35 896 589 |  |
-| Totaux des AE prévues en LFI |  | 31 130 881 | 3 794 256 | 1 000 000 | 35 925 137 | 35 925 137 |
-| Ouvertures par voie de FDC et ADP |  |  |  |  |  |  |
-| Ouvertures / annulations (hors FDC et ADP) |  |  | -28 548 |  | -28 548 |  |
-| Totaux des AE ouvertes |  | 31 130 881 | 4 765 708 |  | 35 896 589 |  |
-| Totaux des AE consommées |  | 31 130 881 | 3 815 708 | 950 000 | 35 896 589 |  |
+| Numéro et intitulé de l’action / sous-action |  |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Total | Total y.c. FDC et ADP prévus en LFI |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 | Conseil économique et social | Prévision LFI 2007 | 31 130 881 | 3 794 256 | 1 000 000 | 35 925 137 | 35 925 137 |
+| + |  | Consommation 2007 | 31 130 881 | 3 815 708 | 950 000 | 35 896 589 |  |
+| Totaux des AE prévues en LFI |  |  | 31 130 881 | 3 794 256 | 1 000 000 | 35 925 137 | 35 925 137 |
+| Ouvertures par voie de FDC et ADP |  |  |  |  |  |  |  |
+| Ouvertures / annulations (hors FDC et ADP) |  |  |  | -28 548 |  | -28 548 |  |
+| Totaux des AE ouvertes |  |  | 31 130 881 | 4 765 708 |  | 35 896 589 |  |
+| Totaux des AE consommées |  |  | 31 130 881 | 3 815 708 | 950 000 | 35 896 589 |  |
 <!-- /tableau -->
 
 #### 2007 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p053-t432 pages=53 -->
+<!-- tableau id=p053-t432 pages=53 lignes="Prévision LFI 2007|Consommation 2007" -->
 2007 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI 2007 Consommation 2007 |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Total | Total y.c. FDC et ADP prévus en LFI |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 | Conseil économique et social | 31 130 881 | 3 794 256 | 1 000 000 | 35 925 137 | 35 925 137 |
-|  |  | 31 130 881 | 3 815 708 | 950 000 | 35 896 589 |  |
-| Totaux des CP prévus en LFI |  | 31 130 881 | 3 794 256 | 1 000 000 | 35 925 137 | 35 925 137 |
-| Ouvertures par voie de FDC et ADP |  |  |  |  |  |  |
-| Ouvertures / annulations (hors FDC et ADP) |  |  | -18 333 |  | -18 333 |  |
-| Totaux des CP ouverts |  | 31 130 881 | 4 775 923 |  | 35 906 804 |  |
-| Totaux des CP consommés |  | 31 130 881 | 3 815 708 | 950 000 | 35 896 589 |  |
+| Numéro et intitulé de l’action / sous-action |  |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Total | Total y.c. FDC et ADP prévus en LFI |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 | Conseil économique et social | Prévision LFI 2007 | 31 130 881 | 3 794 256 | 1 000 000 | 35 925 137 | 35 925 137 |
+| + |  | Consommation 2007 | 31 130 881 | 3 815 708 | 950 000 | 35 896 589 |  |
+| Totaux des CP prévus en LFI |  |  | 31 130 881 | 3 794 256 | 1 000 000 | 35 925 137 | 35 925 137 |
+| Ouvertures par voie de FDC et ADP |  |  |  |  |  |  |  |
+| Ouvertures / annulations (hors FDC et ADP) |  |  |  | -18 333 |  | -18 333 |  |
+| Totaux des CP ouverts |  |  | 31 130 881 | 4 775 923 |  | 35 906 804 |  |
+| Totaux des CP consommés |  |  | 31 130 881 | 3 815 708 | 950 000 | 35 896 589 |  |
 <!-- /tableau -->
 
 <!-- p. 54 -->
@@ -1513,32 +1513,28 @@ L’année 2007 a illustré la capacité du Conseil économique et social à par
 
 #### 2006 / AUTORISATIONS D’ENGAGEMENT
 
-<!-- tableau id=p054-t255 pages=54 -->
+<!-- tableau id=p054-t255 pages=54 lignes="Prévision LFI 2006|Consommation 2006" -->
 2006 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- | --- |
-| Prévision LFI 2006 |  |  |  |  |  |  |
-| Consommation 2006 |  |  |  |  |  |  |
-| 01 | Conseil économique et social | 30 775 699 | 3 850 058 | 1 000 000 | 35 625 757 | 35 625 757 |
-|  |  | 30 775 699 | 3 816 847 | 999 681 |  | 35 592 227 |
-| Totaux des AE prévues en LFI |  | 30 775 699 | 3 850 058 | 1 000 000 | 35 625 757 | 35 625 757 |
-| Totaux des AE consommées |  | 30 775 699 | 3 816 847 | 999 681 |  | 35 592 227 |
+| Numéro et intitulé de l’action / sous-action | + |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 | Conseil économique et social | Prévision LFI 2006 | 30 775 699 | 3 850 058 | 1 000 000 | 35 625 757 | 35 625 757 |
+| + |  | Consommation 2006 | 30 775 699 | 3 816 847 | 999 681 |  | 35 592 227 |
+| Totaux des AE prévues en LFI |  |  | 30 775 699 | 3 850 058 | 1 000 000 | 35 625 757 | 35 625 757 |
+| Totaux des AE consommées |  |  | 30 775 699 | 3 816 847 | 999 681 |  | 35 592 227 |
 <!-- /tableau -->
 
 #### 2006 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p054-t395 pages=54 -->
+<!-- tableau id=p054-t395 pages=54 lignes="Prévision LFI 2006|Consommation 2006" -->
 2006 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- | --- |
-| Prévision LFI 2006 |  |  |  |  |  |  |
-| Consommation 2006 |  |  |  |  |  |  |
-| 01 | Conseil économique et social | 30 775 699 | 3 850 058 | 1 000 000 | 35 625 757 | 35 625 757 |
-|  |  | 30 775 699 | 3 816 847 | 999 681 |  | 35 592 227 |
-| Totaux des CP prévus en LFI |  | 30 775 699 | 3 850 058 | 1 000 000 | 35 625 757 | 35 625 757 |
-| Totaux des CP consommés |  | 30 775 699 | 3 816 847 | 999 681 |  | 35 592 227 |
+| Numéro et intitulé de l’action / sous-action | + |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 | Conseil économique et social | Prévision LFI 2006 | 30 775 699 | 3 850 058 | 1 000 000 | 35 625 757 | 35 625 757 |
+| + |  | Consommation 2006 | 30 775 699 | 3 816 847 | 999 681 |  | 35 592 227 |
+| Totaux des CP prévus en LFI |  |  | 30 775 699 | 3 850 058 | 1 000 000 | 35 625 757 | 35 625 757 |
+| Totaux des CP consommés |  |  | 30 775 699 | 3 816 847 | 999 681 |  | 35 592 227 |
 <!-- /tableau -->
 
 <!-- p. 55 -->
@@ -1737,18 +1733,18 @@ Sources des données :  CES
 
 #### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-<!-- tableau id=p061-t221 pages=61 -->
+<!-- tableau id=p061-t221 pages=61 lignes="Prévision LFI|Consommation" -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI Consommation |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Conseil économique et social | 31 130 881 | 4 794 256 | 35 925 137 | 31 130 881 | 4 794 256 | 35 925 137 |
-|  |  | 31 130 881 | 4 765 708 | 35 896 589 | 31 130 881 | 4 765 708 | 35 896 589 |
-| Totaux des crédits prévus en LFI |  | 31 130 881 | 4 794 256 | 35 925 137 | 31 130 881 | 4 794 256 | 35 925 137 |
-| Ouvertures / annulations y.c. FDC et ADP |  |  | -28 548 | -28 548 |  | -18 333 | -18 333 |
-| Totaux des crédits ouverts |  | 31 130 881 | 4 765 708 | 35 896 589 | 31 130 881 | 4 775 923 | 35 906 804 |
-| Totaux des crédits consommés |  | 31 130 881 | 4 765 708 | 35 896 589 | 31 130 881 | 4 765 708 | 35 896 589 |
-| Crédits consommés - crédits ouverts |  | 0 | 0 | 0 | 0 | -10 215 | -10 215 |
+| Numéro et intitulé de l’action / sous-action |  |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 | Conseil économique et social | Prévision LFI | 31 130 881 | 4 794 256 | 35 925 137 | 31 130 881 | 4 794 256 | 35 925 137 |
+| + |  | Consommation | 31 130 881 | 4 765 708 | 35 896 589 | 31 130 881 | 4 765 708 | 35 896 589 |
+| Totaux des crédits prévus en LFI |  |  | 31 130 881 | 4 794 256 | 35 925 137 | 31 130 881 | 4 794 256 | 35 925 137 |
+| Ouvertures / annulations y.c. FDC et ADP |  |  |  | -28 548 | -28 548 |  | -18 333 | -18 333 |
+| Totaux des crédits ouverts |  |  | 31 130 881 | 4 765 708 | 35 896 589 | 31 130 881 | 4 775 923 | 35 906 804 |
+| Totaux des crédits consommés |  |  | 31 130 881 | 4 765 708 | 35 896 589 | 31 130 881 | 4 765 708 | 35 896 589 |
+| Crédits consommés - crédits ouverts |  |  | 0 | 0 | 0 | 0 | -10 215 | -10 215 |
 <!-- /tableau -->
 
 <!-- tableau id=p061-t439 pages=61 -->

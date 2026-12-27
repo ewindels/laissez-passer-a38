@@ -904,13 +904,13 @@ En 2022, le rythme des paiements est multiplié par trois par rapport à l’ann
 
 #### ACTION 11 – Etudes
 
-<!-- tableau id=p031-t213 pages=31 -->
+<!-- tableau id=p031-t213 pages=31 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 11 – Etudes
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 11 – Etudes |  |  | 0 |  | 9 842 145 | 9 842 145 |
-|  |  | 6 321 657 | 6 321 657 |  | 12 288 393 | 12 288 393 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 11 – Etudes | Prévision LFI y.c. FdC et AdP |  |  | 0 |  | 9 842 145 | 9 842 145 |
+| + | Réalisation |  | 6 321 657 | 6 321 657 |  | 12 288 393 | 12 288 393 |
 <!-- /tableau -->
 
 L’action 11 suit les prestations intellectuelles au sens large, ce qui inclut la partie conception des marchés globaux de performance (près de 2 millions d’euros engagés pour Lille en 2022) et toutes les prestations d’assistance à maîtrise d’ouvrage. Les paiements sur cette action concernent l’ensemble des cités et sont intervenus légèrement plus tôt qu’anticipé initialement ce qui explique le décalage par rapport à la prévision réalisée en LFI.
@@ -967,13 +967,13 @@ Le versement en décembre 2022 au compte d’affectation spéciale (CAS) immobil
 
 #### ACTION 13 – Acquisitions, construction
 
-<!-- tableau id=p032-t509 pages=32 -->
+<!-- tableau id=p032-t509 pages=32 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 13 – Acquisitions, construction
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 13 – Acquisitions, construction |  |  | 0 |  | 116 855 696 | 116 855 696 |
-|  |  | 14 422 418 | 14 422 418 |  | 121 943 492 | 121 943 492 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 13 – Acquisitions, construction | Prévision LFI y.c. FdC et AdP |  |  | 0 |  | 116 855 696 | 116 855 696 |
+| + | Réalisation |  | 14 422 418 | 14 422 418 |  | 121 943 492 | 121 943 492 |
 <!-- /tableau -->
 
 L’action 13 suit les dépenses de constructions neuves et d’acquisitions de site.
@@ -3775,13 +3775,13 @@ Enfin, un volume de restes à payer pour un montant de 22 M€ correspond à de
 
 #### ACTION 01 – Formation des fonctionnaires
 
-<!-- tableau id=p105-t213 pages=105 -->
+<!-- tableau id=p105-t213 pages=105 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 01 – Formation des fonctionnaires
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 – Formation des fonctionnaires | 290 000 | 102 222 246 | 102 512 246 | 290 000 | 99 446 188 | 99 736 188 |
-|  | 75 421 | 111 546 192 | 111 621 613 | 75 421 | 104 361 172 | 104 436 593 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Formation des fonctionnaires | Prévision LFI y.c. FdC et AdP | 290 000 | 102 222 246 | 102 512 246 | 290 000 | 99 446 188 | 99 736 188 |
+| + | Réalisation | 75 421 | 111 546 192 | 111 621 613 | 75 421 | 104 361 172 | 104 436 593 |
 <!-- /tableau -->
 
 La direction générale de l’administration et de la fonction publique (DGAFP) pilote les politiques de formation au sein de la fonction publique à travers la mise en place d’un schéma directeur de la formation professionnelle tout au long de la vie des agents de l’État. Élaboré en lien avec les ministères, ce schéma directeur est un document cadre qui fixe, pour trois ans, les axes stratégiques et actions prioritaires pour les domaines communs à l’ensemble des ministères.
@@ -3933,13 +3933,13 @@ Dans le cadre de la convention d’objectifs et de moyens du 23 février 2022 si
 
 #### ACTION 02 – Action sociale interministérielle
 
-<!-- tableau id=p109-t536 pages=109 -->
+<!-- tableau id=p109-t536 pages=109 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 02 – Action sociale interministérielle
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 02 – Action sociale interministérielle |  | 159 165 481 | 159 165 481 |  | 152 470 847 | 152 470 847 |
-|  |  | 143 613 801 | 143 613 801 |  | 129 932 151 | 129 932 151 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 02 – Action sociale interministérielle | Prévision LFI y.c. FdC et AdP |  | 159 165 481 | 159 165 481 |  | 152 470 847 | 152 470 847 |
+| + | Réalisation |  | 143 613 801 | 143 613 801 |  | 129 932 151 | 129 932 151 |
 <!-- /tableau -->
 
 L’action sociale interministérielle finance des prestations visant à améliorer, directement ou indirectement, les conditions de travail et de vie des agents de l’État et de leurs familles. Elle s’intègre dans la politique de gestion des ressources humaines de l’État employeur.

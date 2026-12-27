@@ -2493,13 +2493,13 @@ Les restes à payer du P156 sont en augmentation par rapport à ceux enregistré
 
 ### 01 – Fiscalité des grandes entreprises
 
-<!-- tableau id=p066-t242 pages=66 -->
+<!-- tableau id=p066-t242 pages=66 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 01 – Fiscalité des grandes entreprises
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 – Fiscalité des grandes entreprises | 109 245 336 | 6 350 000 | 115 595 336 | 109 245 336 | 10 710 000 | 119 955 336 |
-|  | 114 163 747 | 4 160 931 | 118 324 678 | 114 163 747 | 8 078 735 | 122 242 481 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Fiscalité des grandes entreprises | Prévision LFI y.c. FdC et AdP | 109 245 336 | 6 350 000 | 115 595 336 | 109 245 336 | 10 710 000 | 119 955 336 |
+| + | Réalisation | 114 163 747 | 4 160 931 | 118 324 678 | 114 163 747 | 8 078 735 | 122 242 481 |
 <!-- /tableau -->
 
 ### EFFECTIFS
@@ -2611,13 +2611,13 @@ Le ratio se base sur un nombre établissements ce qui permet une meilleure compa
 
 ### 02 – Fiscalité des PME
 
-<!-- tableau id=p068-t454 pages=68 -->
+<!-- tableau id=p068-t454 pages=68 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 02 – Fiscalité des PME
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 02 – Fiscalité des PME | 1 503 036 401 | 58 230 000 | 1 561 266 401 | 1 503 036 401 | 64 574 000 | 1 567 610 401 |
-|  | 1 350 923 097 | 54 329 765 | 1 405 252 861 | 1 350 923 097 | 55 901 557 | 1 406 824 654 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 02 – Fiscalité des PME | Prévision LFI y.c. FdC et AdP | 1 503 036 401 | 58 230 000 | 1 561 266 401 | 1 503 036 401 | 64 574 000 | 1 567 610 401 |
+| + | Réalisation | 1 350 923 097 | 54 329 765 | 1 405 252 861 | 1 350 923 097 | 55 901 557 | 1 406 824 654 |
 <!-- /tableau -->
 
 ### EFFECTIFS
@@ -3133,13 +3133,13 @@ Ce coût est en hausse de 14 % par rapport à 2019. Cette hausse résulte de la
 
 ### 06 – Gestion des pensions
 
-<!-- tableau id=p078-t350 pages=78 -->
+<!-- tableau id=p078-t350 pages=78 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 06 – Gestion des pensions
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 06 – Gestion des pensions | 64 103 813 | 8 530 000 | 72 633 813 | 64 103 813 | 8 530 000 | 72 633 813 |
-|  | 69 331 226 | 9 887 530 | 79 218 755 | 69 331 226 | 9 301 812 | 78 633 038 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 06 – Gestion des pensions | Prévision LFI y.c. FdC et AdP | 64 103 813 | 8 530 000 | 72 633 813 | 64 103 813 | 8 530 000 | 72 633 813 |
+| + | Réalisation | 69 331 226 | 9 887 530 | 79 218 755 | 69 331 226 | 9 301 812 | 78 633 038 |
 <!-- /tableau -->
 
 ### EFFECTIFS
@@ -3403,13 +3403,13 @@ Ce coût augmente de 10 % entre 2019 et 2020, du fait d’une forte baisse du n
 
 ### 08 – Gestion des fonds déposés
 
-<!-- tableau id=p083-t664 pages=83 -->
+<!-- tableau id=p083-t664 pages=83 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 08 – Gestion des fonds déposés
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 08 – Gestion des fonds déposés | 57 550 565 | 8 610 000 | 66 160 565 | 57 550 565 | 13 000 000 | 70 550 565 |
-|  | 51 982 576 | 1 298 674 | 53 281 250 | 51 982 576 | 1 299 154 | 53 281 730 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 08 – Gestion des fonds déposés | Prévision LFI y.c. FdC et AdP | 57 550 565 | 8 610 000 | 66 160 565 | 57 550 565 | 13 000 000 | 70 550 565 |
+| + | Réalisation | 51 982 576 | 1 298 674 | 53 281 250 | 51 982 576 | 1 299 154 | 53 281 730 |
 <!-- /tableau -->
 
 <!-- p. 84 -->
@@ -3496,13 +3496,13 @@ Le nombre de comptes DFT est en augmentation de 4,30 %. Cette tendance devrait 
 
 ### 09 – Soutien
 
-<!-- tableau id=p085-t438 pages=85 -->
+<!-- tableau id=p085-t438 pages=85 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 09 – Soutien
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 09 – Soutien | 1 038 791 842 | 746 197 800 | 1 784 989 642 | 1 038 791 842 | 662 324 723 | 1 701 116 565 |
-|  | 1 103 288 083 | 715 207 988 | 1 818 496 071 | 1 103 288 083 | 647 084 052 | 1 750 372 134 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 09 – Soutien | Prévision LFI y.c. FdC et AdP | 1 038 791 842 | 746 197 800 | 1 784 989 642 | 1 038 791 842 | 662 324 723 | 1 701 116 565 |
+| + | Réalisation | 1 103 288 083 | 715 207 988 | 1 818 496 071 | 1 103 288 083 | 647 084 052 | 1 750 372 134 |
 <!-- /tableau -->
 
 ### EFFECTIFS
@@ -5422,13 +5422,13 @@ Les dépenses diverses de fonctionnement de l’action 02 concernent essentielle
 
 ### 05 – Prestations d'appui et support
 
-<!-- tableau id=p132-t164 pages=132 -->
+<!-- tableau id=p132-t164 pages=132 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 05 – Prestations d'appui et support
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 05 – Prestations d'appui et support | 203 546 824 | 124 673 191 | 328 220 015 | 203 546 824 | 144 582 779 | 348 129 603 |
-|  | 197 622 687 | 115 711 823 | 313 334 509 | 197 622 687 | 138 620 885 | 336 243 572 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 05 – Prestations d'appui et support | Prévision LFI y.c. FdC et AdP | 203 546 824 | 124 673 191 | 328 220 015 | 203 546 824 | 144 582 779 | 348 129 603 |
+| + | Réalisation | 197 622 687 | 115 711 823 | 313 334 509 | 197 622 687 | 138 620 885 | 336 243 572 |
 <!-- /tableau -->
 
 ### Effectifs
@@ -5968,13 +5968,13 @@ CONTRIBUTION AU GRAND PLAN D'INVESTISSEMENT
 
 ### 09 – Action sociale ministérielle
 
-<!-- tableau id=p143-t224 pages=143 -->
+<!-- tableau id=p143-t224 pages=143 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 09 – Action sociale ministérielle
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 09 – Action sociale ministérielle | 59 596 554 | 128 348 901 | 187 945 455 | 59 596 554 | 128 348 901 | 187 945 455 |
-|  | 53 568 913 | 113 246 817 | 166 815 730 | 53 568 913 | 111 321 152 | 164 890 066 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 09 – Action sociale ministérielle | Prévision LFI y.c. FdC et AdP | 59 596 554 | 128 348 901 | 187 945 455 | 59 596 554 | 128 348 901 | 187 945 455 |
+| + | Réalisation | 53 568 913 | 113 246 817 | 166 815 730 | 53 568 913 | 111 321 152 | 164 890 066 |
 <!-- /tableau -->
 
 ### Effectifs
@@ -7805,13 +7805,13 @@ Elles concernent les aides versées aux ménages via le dispositif des secours f
 
 ### 06 – Soutien des services opérationnels
 
-<!-- tableau id=p185-t340 pages=185 -->
+<!-- tableau id=p185-t340 pages=185 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 06 – Soutien des services opérationnels
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 06 – Soutien des services opérationnels | 241 526 136 | 145 638 972 | 387 165 108 | 241 526 136 | 147 737 601 | 389 263 737 |
-|  | 265 427 762 | 169 495 119 | 434 922 881 | 265 427 762 | 160 316 314 | 425 744 076 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 06 – Soutien des services opérationnels | Prévision LFI y.c. FdC et AdP | 241 526 136 | 145 638 972 | 387 165 108 | 241 526 136 | 147 737 601 | 389 263 737 |
+| + | Réalisation | 265 427 762 | 169 495 119 | 434 922 881 | 265 427 762 | 160 316 314 | 425 744 076 |
 <!-- /tableau -->
 
 Cette action vient en support des actions "métier" du programme et regroupe les services dont les activités de soutien permettent l'exercice des missions opérationnelles. Le périmètre de l'action correspond aux fonctions d'État-major et de pilotage des services (commandement et secrétariat général des directions territoriales, services de l'administration centrale), à la gestion des ressources humaines (y compris la formation professionnelle) et des moyens budgétaires, informatiques et immobiliers.
@@ -8673,13 +8673,13 @@ Les engagements non couverts par des paiements au 31 décembre 2020 sont évalu�
 
 ### 01 – Formation des fonctionnaires
 
-<!-- tableau id=p208-t242 pages=208 -->
+<!-- tableau id=p208-t242 pages=208 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 01 – Formation des fonctionnaires
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 – Formation des fonctionnaires | 290 000 | 78 982 164 | 79 272 164 | 290 000 | 78 982 164 | 79 272 164 |
-|  | 91 929 | 77 689 435 | 77 781 364 | 91 929 | 77 299 786 | 77 391 715 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Formation des fonctionnaires | Prévision LFI y.c. FdC et AdP | 290 000 | 78 982 164 | 79 272 164 | 290 000 | 78 982 164 | 79 272 164 |
+| + | Réalisation | 91 929 | 77 689 435 | 77 781 364 | 91 929 | 77 299 786 | 77 391 715 |
 <!-- /tableau -->
 
 La direction générale de l’administration et de la fonction publique (DGAFP) assure l’animation, la coordination et le pilotage de la politique de formation pour les agents de l’État. Dans ce cadre elle est chargée de piloter l’élaboration, en lien avec les ministères, d’un schéma directeur de la formation professionnelle tout au long de la vie des agents de l’État, document cadre qui fixe, pour trois ans, les axes stratégiques et actions prioritaires pour les domaines communs à l’ensemble des ministères. L’actuel schéma directeur couvre la période 2018-2020.
@@ -8800,13 +8800,13 @@ Aucune subvention n’a été versée au cours de l’année 2020, Les subventio
 
 ### 02 – Action sociale interministérielle
 
-<!-- tableau id=p211-t164 pages=211 -->
+<!-- tableau id=p211-t164 pages=211 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 02 – Action sociale interministérielle
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 02 – Action sociale interministérielle |  | 128 037 150 | 128 037 150 |  | 128 037 150 | 128 037 150 |
-|  |  | 117 210 441 | 117 210 441 |  | 117 425 459 | 117 425 459 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 02 – Action sociale interministérielle | Prévision LFI y.c. FdC et AdP |  | 128 037 150 | 128 037 150 |  | 128 037 150 | 128 037 150 |
+| + | Réalisation |  | 117 210 441 | 117 210 441 |  | 117 425 459 | 117 425 459 |
 <!-- /tableau -->
 
 L’action sociale interministérielle finance des prestations visant à améliorer, directement ou indirectement, les conditions de travail et de vie des agents de l’État et de leurs familles. Elle s’intègre dans la politique de gestion des ressources humaines de l’État employeur.

@@ -9044,13 +9044,13 @@ Tableau de financement abrégé (en milliers d’euros)
 
 ### DÉPENSES 2011 DE L’OPÉRATEUR PAR DESTINATION
 
-<!-- tableau id=p266-t742 pages=266 unite="(en milliers d’euros)" -->
+<!-- tableau id=p266-t742 pages=266 unite="(en milliers d’euros)" lignes=Prévision|Consommation -->
 Avertissement : Les dépenses 2011 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
 
-| Destination Prévision Consommation | Personnel | Fonctionnement | Intervention | Investissement | Total |
-| --- | --- | --- | --- | --- | --- |
-| Dépense de l’opérateur | 5 485 | 1 584 |  | 200 | 7 269 |
-|  | 4 928 | 1 644 |  | 106 | 6 678 |
+| Destination |  | Personnel | Fonctionnement | Intervention | Investissement | Total |
+| --- | --- | --- | --- | --- | --- | --- |
+| Dépense de l’opérateur | Prévision | 5 485 | 1 584 |  | 200 | 7 269 |
+| + | Consommation | 4 928 | 1 644 |  | 106 | 6 678 |
 <!-- /tableau -->
 
 <!-- p. 267 -->
@@ -9176,13 +9176,13 @@ Tableau de financement abrégé (en milliers d’euros)
 
 ### DÉPENSES 2011 DE L’OPÉRATEUR PAR DESTINATION
 
-<!-- tableau id=p269-t345 pages=269 unite="(en milliers d’euros)" -->
+<!-- tableau id=p269-t345 pages=269 unite="(en milliers d’euros)" lignes=Prévision|Consommation -->
 Avertissement : Les dépenses 2011 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
 
-| Destination Prévision Consommation | Personnel | Fonctionnement | Intervention | Investissement | Total |
-| --- | --- | --- | --- | --- | --- |
-| Dépenses de l’opérateur | 6 319 | 8 318 |  | 1 765 | 16 402 |
-|  | 6 150 | 8 523 |  | 1 851 | 16 524 |
+| Destination |  | Personnel | Fonctionnement | Intervention | Investissement | Total |
+| --- | --- | --- | --- | --- | --- | --- |
+| Dépenses de l’opérateur | Prévision | 6 319 | 8 318 |  | 1 765 | 16 402 |
+| + | Consommation | 6 150 | 8 523 |  | 1 851 | 16 524 |
 <!-- /tableau -->
 
 ### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR

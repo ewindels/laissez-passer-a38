@@ -1040,13 +1040,13 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 *
 
 #### ACTION 01 – Accès au droit et diffusion légale
 
-<!-- tableau id=p037-t208 pages=37 -->
+<!-- tableau id=p037-t208 pages=37 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 01 – Accès au droit et diffusion légale
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 – Accès au droit et diffusion légale |  | 26 453 530 | 26 453 530 |  | 29 682 000 | 29 682 000 |
-|  |  | 28 517 188 | 28 517 188 |  | 29 631 985 | 29 631 985 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Accès au droit et diffusion légale | Prévision LFI y.c. FdC et AdP |  | 26 453 530 | 26 453 530 |  | 29 682 000 | 29 682 000 |
+| + | Réalisation |  | 28 517 188 | 28 517 188 |  | 29 631 985 | 29 631 985 |
 <!-- /tableau -->
 
 ##### CONTRIBUTION AU PLAN DE RELANCE
@@ -2158,13 +2158,13 @@ Les dépenses portent sur des écritures comptables relatives aux arrondis gén�
 
 #### ACTION 03 – Dépenses de personnel
 
-<!-- tableau id=p072-t584 pages=72 -->
+<!-- tableau id=p072-t584 pages=72 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 03 – Dépenses de personnel
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 03 – Dépenses de personnel | 66 537 821 |  | 66 537 821 | 66 537 821 |  | 66 537 821 |
-|  | 62 996 769 |  | 62 996 769 | 62 996 769 |  | 62 996 769 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 03 – Dépenses de personnel | Prévision LFI y.c. FdC et AdP | 66 537 821 |  | 66 537 821 | 66 537 821 |  | 66 537 821 |
+| + | Réalisation | 62 996 769 |  | 62 996 769 | 62 996 769 |  | 62 996 769 |
 <!-- /tableau -->
 
 <!-- p. 73 -->

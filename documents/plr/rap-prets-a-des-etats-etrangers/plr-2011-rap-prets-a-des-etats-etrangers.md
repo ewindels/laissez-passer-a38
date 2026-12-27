@@ -377,38 +377,32 @@ INDICATEUR 1.1 Pourcentage de protocoles de prêt signés au cours de l’année
 
 ### 2011 / AUTORISATIONS D’ENGAGEMENT
 
-<!-- tableau id=p019-t254 pages=19 -->
+<!-- tableau id=p019-t254 pages=19 lignes="Prévision LFI 2011|Consommation 2011" -->
 2011 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | + | Titre 7 › Dépenses d’opérations financières | Total y.c. FDC et ADP prévus en LFI |
-| --- | --- | --- | --- |
-| Prévision LFI 2011 |  |  |  |
-| Consommation 2011 |  |  |  |
-| 01 | Prêts à des États étrangers, de la | 400 000 000 | 400 000 000 |
-|  | Réserve pays émergents, en vue de faciliter la réalisation de projets d’infrastructure | 169 850 000 |  |
-| Total des AE prévues en LFI |  | 400 000 000 | 400 000 000 |
-| Ouvertures par voie de FDC et ADP |  |  |  |
-| Ouvertures / annulations (hors FDC et ADP) |  |  |  |
-| Total des AE ouvertes |  | 400 000 000 |  |
-| Total des AE consommées |  | 169 850 000 |  |
+| Numéro et intitulé de l’action / sous-action | + |  | Titre 7 › Dépenses d’opérations financières | Total y.c. FDC et ADP prévus en LFI |
+| --- | --- | --- | --- | --- |
+| 01 | Prêts à des États étrangers, de la Réserve pays émergents, en vue de faciliter la réalisation de projets d’infrastructure | Prévision LFI 2011 | 400 000 000 | 400 000 000 |
+| + |  | Consommation 2011 | 169 850 000 |  |
+| Total des AE prévues en LFI |  |  | 400 000 000 | 400 000 000 |
+| Ouvertures par voie de FDC et ADP Ouvertures / annulations (hors FDC et ADP) |  |  |  |  |
+| Total des AE ouvertes |  |  | 400 000 000 |  |
+| Total des AE consommées |  |  | 169 850 000 |  |
 <!-- /tableau -->
 
 ### 2011 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p019-t453 pages=19 -->
+<!-- tableau id=p019-t453 pages=19 lignes="Prévision LFI 2011|Consommation 2011" -->
 2011 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | + | Titre 7 › Dépenses d’opérations financières | Total y.c. FDC et ADP prévus en LFI |
-| --- | --- | --- | --- |
-| Prévision LFI 2011 |  |  |  |
-| Consommation 2011 |  |  |  |
-| 01 | Prêts à des États étrangers, de la | 350 000 000 | 350 000 000 |
-|  | Réserve pays émergents, en vue de faciliter la réalisation de projets d’infrastructure | 287 990 502 |  |
-| Total des CP prévus en LFI |  | 350 000 000 | 350 000 000 |
-| Ouvertures par voie de FDC et ADP |  |  |  |
-| Ouvertures / annulations (hors FDC et ADP) |  |  |  |
-| Total des CP ouverts |  | 350 000 000 |  |
-| Total des CP consommés |  | 287 990 502 |  |
+| Numéro et intitulé de l’action / sous-action | + |  | Titre 7 › Dépenses d’opérations financières | Total y.c. FDC et ADP prévus en LFI |
+| --- | --- | --- | --- | --- |
+| 01 | Prêts à des États étrangers, de la Réserve pays émergents, en vue de faciliter la réalisation de projets d’infrastructure | Prévision LFI 2011 | 350 000 000 | 350 000 000 |
+| + |  | Consommation 2011 | 287 990 502 |  |
+| Total des CP prévus en LFI |  |  | 350 000 000 | 350 000 000 |
+| Ouvertures par voie de FDC et ADP Ouvertures / annulations (hors FDC et ADP) |  |  |  |  |
+| Total des CP ouverts |  |  | 350 000 000 |  |
+| Total des CP consommés |  |  | 287 990 502 |  |
 <!-- /tableau -->
 
 <!-- p. 20 -->
@@ -418,32 +412,28 @@ INDICATEUR 1.1 Pourcentage de protocoles de prêt signés au cours de l’année
 
 ### 2010 / AUTORISATIONS D’ENGAGEMENT
 
-<!-- tableau id=p020-t255 pages=20 -->
+<!-- tableau id=p020-t255 pages=20 lignes="Prévision LFI 2010|Consommation 2010" -->
 2010 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | + | Titre 7 › Dépenses d’opérations financières | Total y.c. FDC et ADP |
-| --- | --- | --- | --- |
-| Prévision LFI 2010 |  |  |  |
-| Consommation 2010 |  |  |  |
-| 01 | Prêts à des États étrangers, de la | 400 000 000 | 400 000 000 |
-|  | Réserve pays émergents, en vue de faciliter la réalisation de projets d’infrastructure | 142 673 353 | 142 673 353 |
-| Total des AE prévues en LFI |  | 400 000 000 | 400 000 000 |
-| Total des AE consommées |  | 142 673 353 | 142 673 353 |
+| Numéro et intitulé de l’action / sous-action | + |  | Titre 7 › Dépenses d’opérations financières | Total y.c. FDC et ADP |
+| --- | --- | --- | --- | --- |
+| 01 | Prêts à des États étrangers, de la Réserve pays émergents, en vue de faciliter la réalisation de projets d’infrastructure | Prévision LFI 2010 | 400 000 000 | 400 000 000 |
+| + |  | Consommation 2010 | 142 673 353 | 142 673 353 |
+| Total des AE prévues en LFI |  |  | 400 000 000 | 400 000 000 |
+| Total des AE consommées |  |  | 142 673 353 | 142 673 353 |
 <!-- /tableau -->
 
 ### 2010 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p020-t416 pages=20 -->
+<!-- tableau id=p020-t416 pages=20 lignes="Prévision LFI 2010|Consommation 2010" -->
 2010 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | + | Titre 7 › Dépenses d’opérations financières | Total y.c. FDC et ADP |
-| --- | --- | --- | --- |
-| Prévision LFI 2010 |  |  |  |
-| Consommation 2010 |  |  |  |
-| 01 | Prêts à des États étrangers, de la | 300 000 000 | 300 000 000 |
-|  | Réserve pays émergents, en vue de faciliter la réalisation de projets d’infrastructure | 105 887 780 | 105 887 780 |
-| Total des CP prévus en LFI |  | 300 000 000 | 300 000 000 |
-| Total des CP consommés |  | 105 887 780 | 105 887 780 |
+| Numéro et intitulé de l’action / sous-action | + |  | Titre 7 › Dépenses d’opérations financières | Total y.c. FDC et ADP |
+| --- | --- | --- | --- | --- |
+| 01 | Prêts à des États étrangers, de la Réserve pays émergents, en vue de faciliter la réalisation de projets d’infrastructure | Prévision LFI 2010 | 300 000 000 | 300 000 000 |
+| + |  | Consommation 2010 | 105 887 780 | 105 887 780 |
+| Total des CP prévus en LFI |  |  | 300 000 000 | 300 000 000 |
+| Total des CP consommés |  |  | 105 887 780 | 105 887 780 |
 <!-- /tableau -->
 
 <!-- p. 21 -->
@@ -555,18 +545,18 @@ Différents facteurs exogènes, indépendants de l’activité du programme (év
 
 ### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-<!-- tableau id=p026-t221 pages=26 -->
+<!-- tableau id=p026-t221 pages=26 lignes="Prévision LFI|Consommation" -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI Consommation |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Prêts à des États étrangers, de |  | 400 000 000 | 400 000 000 |  | 350 000 000 | 350 000 000 |
-|  | la Réserve pays émergents, en vue de faciliter la réalisation de projets d’infrastructure |  | 169 850 000 | 169 850 000 |  | 287 990 502 | 287 990 502 |
-| Total des crédits prévus en LFI |  |  | 400 000 000 | 400 000 000 |  | 350 000 000 | 350 000 000 |
-| Ouvertures / annulations y.c. FDC et ADP |  |  |  |  |  |  |  |
-| Total des crédits ouverts |  |  | 400 000 000 | 400 000 000 |  | 350 000 000 | 350 000 000 |
-| Total des crédits consommés |  |  | 169 850 000 | 169 850 000 |  | 287 990 502 | 287 990 502 |
-| Crédits consommés - crédits ouverts |  |  | -230 150 000 | -230 150 000 |  | -62 009 498 | -62 009 498 |
+| Numéro et intitulé de l’action / sous-action |  |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 | Prêts à des États étrangers, de la Réserve pays émergents, en vue de faciliter la réalisation de projets d’infrastructure | Prévision LFI |  | 400 000 000 | 400 000 000 |  | 350 000 000 | 350 000 000 |
+| + |  | Consommation |  | 169 850 000 | 169 850 000 |  | 287 990 502 | 287 990 502 |
+| Total des crédits prévus en LFI |  |  |  | 400 000 000 | 400 000 000 |  | 350 000 000 | 350 000 000 |
+| Ouvertures / annulations y.c. FDC et ADP |  |  |  |  |  |  |  |  |
+| Total des crédits ouverts |  |  |  | 400 000 000 | 400 000 000 |  | 350 000 000 | 350 000 000 |
+| Total des crédits consommés |  |  |  | 169 850 000 | 169 850 000 |  | 287 990 502 | 287 990 502 |
+| Crédits consommés - crédits ouverts |  |  |  | -230 150 000 | -230 150 000 |  | -62 009 498 | -62 009 498 |
 <!-- /tableau -->
 
 (*) hors FDC et ADP pour les montants de la LFI
@@ -720,38 +710,34 @@ INDICATEUR 1.1 Pourcentage des pays qui ont bénéficié, avec succès, de l’i
 
 ### 2011 / AUTORISATIONS D’ENGAGEMENT
 
-<!-- tableau id=p035-t254 pages=35 -->
+<!-- tableau id=p035-t254 pages=35 lignes="Prévision LFI 2011|Consommation 2011" -->
 2011 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | + | Titre 7 › Dépenses d’opérations financières | Total y.c. FDC et ADP prévus en LFI |
-| --- | --- | --- | --- |
-| Prévision LFI 2011 |  |  |  |
-| Consommation 2011 |  |  |  |
-| 01 | Prêts résultant de l’exécution | 156 000 000 | 156 000 000 |
-|  | d’accords conclus avec les gouvernements étrangers et portant consolidation des dettes de leur pays envers la France | 211 980 520 |  |
-| Total des AE prévues en LFI |  | 156 000 000 | 156 000 000 |
-| Ouvertures par voie de FDC et ADP |  |  |  |
-| Ouvertures / annulations (hors FDC et ADP) |  | \+55 805 958 |  |
-| Total des AE ouvertes |  | 211 805 958 |  |
-| Total des AE consommées |  | 211 980 520 |  |
+| Numéro et intitulé de l’action / sous-action | + |  | Titre 7 › Dépenses d’opérations financières | Total y.c. FDC et ADP prévus en LFI |
+| --- | --- | --- | --- | --- |
+| 01 | Prêts résultant de l’exécution d’accords conclus avec les gouvernements étrangers et portant consolidation des dettes de leur pays envers la France | Prévision LFI 2011 | 156 000 000 | 156 000 000 |
+| + |  | Consommation 2011 | 211 980 520 |  |
+| Total des AE prévues en LFI |  |  | 156 000 000 | 156 000 000 |
+| Ouvertures par voie de FDC et ADP |  |  |  |  |
+| Ouvertures / annulations (hors FDC et ADP) |  |  | \+55 805 958 |  |
+| Total des AE ouvertes |  |  | 211 805 958 |  |
+| Total des AE consommées |  |  | 211 980 520 |  |
 <!-- /tableau -->
 
 ### 2011 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p035-t461 pages=35 -->
+<!-- tableau id=p035-t461 pages=35 lignes="Prévision LFI 2011|Consommation 2011" -->
 2011 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | + | Titre 7 › Dépenses d’opérations financières | Total y.c. FDC et ADP prévus en LFI |
-| --- | --- | --- | --- |
-| Prévision LFI 2011 |  |  |  |
-| Consommation 2011 |  |  |  |
-| 01 | Prêts résultant de l’exécution | 156 000 000 | 156 000 000 |
-|  | d’accords conclus avec les gouvernements étrangers et portant consolidation des dettes de leur pays envers la France | 216 831 708 |  |
-| Total des CP prévus en LFI |  | 156 000 000 | 156 000 000 |
-| Ouvertures par voie de FDC et ADP |  |  |  |
-| Ouvertures / annulations (hors FDC et ADP) |  | \+60 757 958 |  |
-| Total des CP ouverts |  | 216 757 958 |  |
-| Total des CP consommés |  | 216 831 708 |  |
+| Numéro et intitulé de l’action / sous-action | + |  | Titre 7 › Dépenses d’opérations financières | Total y.c. FDC et ADP prévus en LFI |
+| --- | --- | --- | --- | --- |
+| 01 | Prêts résultant de l’exécution d’accords conclus avec les gouvernements étrangers et portant consolidation des dettes de leur pays envers la France | Prévision LFI 2011 | 156 000 000 | 156 000 000 |
+| + |  | Consommation 2011 | 216 831 708 |  |
+| Total des CP prévus en LFI |  |  | 156 000 000 | 156 000 000 |
+| Ouvertures par voie de FDC et ADP |  |  |  |  |
+| Ouvertures / annulations (hors FDC et ADP) |  |  | \+60 757 958 |  |
+| Total des CP ouverts |  |  | 216 757 958 |  |
+| Total des CP consommés |  |  | 216 831 708 |  |
 <!-- /tableau -->
 
 <!-- p. 36 -->
@@ -761,32 +747,28 @@ INDICATEUR 1.1 Pourcentage des pays qui ont bénéficié, avec succès, de l’i
 
 ### 2010 / AUTORISATIONS D’ENGAGEMENT
 
-<!-- tableau id=p036-t255 pages=36 -->
+<!-- tableau id=p036-t255 pages=36 lignes="Prévision LFI 2010|Consommation 2010" -->
 2010 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | + | Titre 7 › Dépenses d’opérations financières | Total y.c. FDC et ADP |
-| --- | --- | --- | --- |
-| Prévision LFI 2010 |  |  |  |
-| Consommation 2010 |  |  |  |
-| 01 | Prêts résultant de l’exécution | 229 000 000 | 229 000 000 |
-|  | d’accords conclus avec les gouvernements étrangers et portant consolidation des dettes de leur pays envers la France | 113 681 383 | 113 681 383 |
-| Total des AE prévues en LFI |  | 229 000 000 | 229 000 000 |
-| Total des AE consommées |  | 113 681 383 | 113 681 383 |
+| Numéro et intitulé de l’action / sous-action | + |  | Titre 7 › Dépenses d’opérations financières | Total y.c. FDC et ADP |
+| --- | --- | --- | --- | --- |
+| 01 | Prêts résultant de l’exécution d’accords conclus avec les gouvernements étrangers et portant consolidation des dettes de leur pays envers la France | Prévision LFI 2010 | 229 000 000 | 229 000 000 |
+| + |  | Consommation 2010 | 113 681 383 | 113 681 383 |
+| Total des AE prévues en LFI |  |  | 229 000 000 | 229 000 000 |
+| Total des AE consommées |  |  | 113 681 383 | 113 681 383 |
 <!-- /tableau -->
 
 ### 2010 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p036-t424 pages=36 -->
+<!-- tableau id=p036-t424 pages=36 lignes="Prévision LFI 2010|Consommation 2010" -->
 2010 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | + | Titre 7 › Dépenses d’opérations financières | Total y.c. FDC et ADP |
-| --- | --- | --- | --- |
-| Prévision LFI 2010 |  |  |  |
-| Consommation 2010 |  |  |  |
-| 01 | Prêts résultant de l’exécution | 229 000 000 | 229 000 000 |
-|  | d’accords conclus avec les gouvernements étrangers et portant consolidation des dettes de leur pays envers la France | 119 432 239 | 119 432 239 |
-| Total des CP prévus en LFI |  | 229 000 000 | 229 000 000 |
-| Total des CP consommés |  | 119 432 239 | 119 432 239 |
+| Numéro et intitulé de l’action / sous-action | + |  | Titre 7 › Dépenses d’opérations financières | Total y.c. FDC et ADP |
+| --- | --- | --- | --- | --- |
+| 01 | Prêts résultant de l’exécution d’accords conclus avec les gouvernements étrangers et portant consolidation des dettes de leur pays envers la France | Prévision LFI 2010 | 229 000 000 | 229 000 000 |
+| + |  | Consommation 2010 | 119 432 239 | 119 432 239 |
+| Total des CP prévus en LFI |  |  | 229 000 000 | 229 000 000 |
+| Total des CP consommés |  |  | 119 432 239 | 119 432 239 |
 <!-- /tableau -->
 
 <!-- p. 37 -->
@@ -918,18 +900,18 @@ Plus globalement, alors que l’objectif de tous les pays ayant passé le point 
 
 ### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-<!-- tableau id=p043-t221 pages=43 -->
+<!-- tableau id=p043-t221 pages=43 lignes="Prévision LFI|Consommation" -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI Consommation |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Prêts résultant de l’exécution |  | 156 000 000 | 156 000 000 |  | 156 000 000 | 156 000 000 |
-|  | d’accords conclus avec les gouvernements étrangers et portant consolidation des dettes de leur pays envers la France |  | 211 980 520 | 211 980 520 |  | 216 831 708 | 216 831 708 |
-| Total des crédits prévus en LFI |  |  | 156 000 000 | 156 000 000 |  | 156 000 000 | 156 000 000 |
-| Ouvertures / annulations y.c. FDC et ADP |  |  | \+55 805 958 | \+55 805 958 |  | \+60 757 958 | \+60 757 958 |
-| Total des crédits ouverts |  |  | 211 805 958 | 211 805 958 |  | 216 757 958 | 216 757 958 |
-| Total des crédits consommés |  |  | 211 980 520 | 211 980 520 |  | 216 831 708 | 216 831 708 |
-| Crédits consommés - crédits ouverts |  |  | \+174 562 | \+174 562 |  | \+73 750 | \+73 750 |
+| Numéro et intitulé de l’action / sous-action |  |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 | Prêts résultant de l’exécution d’accords conclus avec les gouvernements étrangers et portant consolidation des dettes de leur pays envers la France | Prévision LFI |  | 156 000 000 | 156 000 000 |  | 156 000 000 | 156 000 000 |
+| + |  | Consommation |  | 211 980 520 | 211 980 520 |  | 216 831 708 | 216 831 708 |
+| Total des crédits prévus en LFI |  |  |  | 156 000 000 | 156 000 000 |  | 156 000 000 | 156 000 000 |
+| Ouvertures / annulations y.c. FDC et ADP |  |  |  | \+55 805 958 | \+55 805 958 |  | \+60 757 958 | \+60 757 958 |
+| Total des crédits ouverts |  |  |  | 211 805 958 | 211 805 958 |  | 216 757 958 | 216 757 958 |
+| Total des crédits consommés |  |  |  | 211 980 520 | 211 980 520 |  | 216 831 708 | 216 831 708 |
+| Crédits consommés - crédits ouverts |  |  |  | \+174 562 | \+174 562 |  | \+73 750 | \+73 750 |
 <!-- /tableau -->
 
 (*) hors FDC et ADP pour les montants de la LFI
@@ -1146,38 +1128,32 @@ Le présent programme de la mission « Prêts à des États étrangers » partic
 
 ### 2011 / AUTORISATIONS D’ENGAGEMENT
 
-<!-- tableau id=p051-t254 pages=51 -->
+<!-- tableau id=p051-t254 pages=51 lignes="Prévision LFI 2011|Consommation 2011" -->
 2011 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | + | Titre 7 › Dépenses d’opérations financières | Total y.c. FDC et ADP prévus en LFI |
-| --- | --- | --- | --- |
-| Prévision LFI 2011 |  |  |  |
-| Consommation 2011 |  |  |  |
-| 01 | Prêts à l’Agence française de | 380 000 000 | 380 000 000 |
-|  | développement en vue de favoriser le développement économique et social dans des États étrangers | 379 712 375 |  |
-| Total des AE prévues en LFI |  | 380 000 000 | 380 000 000 |
-| Ouvertures par voie de FDC et ADP |  |  |  |
-| Ouvertures / annulations (hors FDC et ADP) |  |  |  |
-| Total des AE ouvertes |  | 380 000 000 |  |
-| Total des AE consommées |  | 379 712 375 |  |
+| Numéro et intitulé de l’action / sous-action | + |  | Titre 7 › Dépenses d’opérations financières | Total y.c. FDC et ADP prévus en LFI |
+| --- | --- | --- | --- | --- |
+| 01 | Prêts à l’Agence française de développement en vue de favoriser le développement économique et social dans des États étrangers | Prévision LFI 2011 | 380 000 000 | 380 000 000 |
+| + |  | Consommation 2011 | 379 712 375 |  |
+| Total des AE prévues en LFI |  |  | 380 000 000 | 380 000 000 |
+| Ouvertures par voie de FDC et ADP Ouvertures / annulations (hors FDC et ADP) |  |  |  |  |
+| Total des AE ouvertes |  |  | 380 000 000 |  |
+| Total des AE consommées |  |  | 379 712 375 |  |
 <!-- /tableau -->
 
 ### 2011 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p051-t453 pages=51 -->
+<!-- tableau id=p051-t453 pages=51 lignes="Prévision LFI 2011|Consommation 2011" -->
 2011 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | + | Titre 7 › Dépenses d’opérations financières | Total y.c. FDC et ADP prévus en LFI |
-| --- | --- | --- | --- |
-| Prévision LFI 2011 |  |  |  |
-| Consommation 2011 |  |  |  |
-| 01 | Prêts à l’Agence française de | 232 000 000 | 232 000 000 |
-|  | développement en vue de favoriser le développement économique et social dans des États étrangers | 162 400 000 |  |
-| Total des CP prévus en LFI |  | 232 000 000 | 232 000 000 |
-| Ouvertures par voie de FDC et ADP |  |  |  |
-| Ouvertures / annulations (hors FDC et ADP) |  |  |  |
-| Total des CP ouverts |  | 232 000 000 |  |
-| Total des CP consommés |  | 162 400 000 |  |
+| Numéro et intitulé de l’action / sous-action | + |  | Titre 7 › Dépenses d’opérations financières | Total y.c. FDC et ADP prévus en LFI |
+| --- | --- | --- | --- | --- |
+| 01 | Prêts à l’Agence française de développement en vue de favoriser le développement économique et social dans des États étrangers | Prévision LFI 2011 | 232 000 000 | 232 000 000 |
+| + |  | Consommation 2011 | 162 400 000 |  |
+| Total des CP prévus en LFI |  |  | 232 000 000 | 232 000 000 |
+| Ouvertures par voie de FDC et ADP Ouvertures / annulations (hors FDC et ADP) |  |  |  |  |
+| Total des CP ouverts |  |  | 232 000 000 |  |
+| Total des CP consommés |  |  | 162 400 000 |  |
 <!-- /tableau -->
 
 <!-- p. 52 -->
@@ -1187,32 +1163,28 @@ Le présent programme de la mission « Prêts à des États étrangers » partic
 
 ### 2010 / AUTORISATIONS D’ENGAGEMENT
 
-<!-- tableau id=p052-t255 pages=52 -->
+<!-- tableau id=p052-t255 pages=52 lignes="Prévision LFI 2010|Consommation 2010" -->
 2010 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | + | Titre 7 › Dépenses d’opérations financières | Total y.c. FDC et ADP |
-| --- | --- | --- | --- |
-| Prévision LFI 2010 |  |  |  |
-| Consommation 2010 |  |  |  |
-| 01 | Prêts à l’Agence française de | 375 000 000 | 375 000 000 |
-|  | développement en vue de favoriser le développement économique et social dans des États étrangers | 375 000 000 | 375 000 000 |
-| Total des AE prévues en LFI |  | 375 000 000 | 375 000 000 |
-| Total des AE consommées |  | 375 000 000 | 375 000 000 |
+| Numéro et intitulé de l’action / sous-action | + |  | Titre 7 › Dépenses d’opérations financières | Total y.c. FDC et ADP |
+| --- | --- | --- | --- | --- |
+| 01 | Prêts à l’Agence française de développement en vue de favoriser le développement économique et social dans des États étrangers | Prévision LFI 2010 | 375 000 000 | 375 000 000 |
+| + |  | Consommation 2010 | 375 000 000 | 375 000 000 |
+| Total des AE prévues en LFI |  |  | 375 000 000 | 375 000 000 |
+| Total des AE consommées |  |  | 375 000 000 | 375 000 000 |
 <!-- /tableau -->
 
 ### 2010 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p052-t416 pages=52 -->
+<!-- tableau id=p052-t416 pages=52 lignes="Prévision LFI 2010|Consommation 2010" -->
 2010 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | + | Titre 7 › Dépenses d’opérations financières | Total y.c. FDC et ADP |
-| --- | --- | --- | --- |
-| Prévision LFI 2010 |  |  |  |
-| Consommation 2010 |  |  |  |
-| 01 | Prêts à l’Agence française de | 208 000 000 | 208 000 000 |
-|  | développement en vue de favoriser le développement économique et social dans des États étrangers | 187 200 000 | 187 200 000 |
-| Total des CP prévus en LFI |  | 208 000 000 | 208 000 000 |
-| Total des CP consommés |  | 187 200 000 | 187 200 000 |
+| Numéro et intitulé de l’action / sous-action | + |  | Titre 7 › Dépenses d’opérations financières | Total y.c. FDC et ADP |
+| --- | --- | --- | --- | --- |
+| 01 | Prêts à l’Agence française de développement en vue de favoriser le développement économique et social dans des États étrangers | Prévision LFI 2010 | 208 000 000 | 208 000 000 |
+| + |  | Consommation 2010 | 187 200 000 | 187 200 000 |
+| Total des CP prévus en LFI |  |  | 208 000 000 | 208 000 000 |
+| Total des CP consommés |  |  | 187 200 000 | 187 200 000 |
 <!-- /tableau -->
 
 <!-- p. 53 -->
@@ -1308,19 +1280,18 @@ ACTION n° 01 : Prêts à l’Agence française de développement en vue de favo
 
 ### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-<!-- tableau id=p057-t221 pages=57 -->
+<!-- tableau id=p057-t221 pages=57 lignes="Prévision LFI|Consommation" -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI Consommation |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Prêts à l’Agence française de |  | 380 000 000 | 380 000 000 |  | 232 000 000 | 232 000 000 |
-|  | développement en vue de favoriser le développement économique et social dans des |  | 379 712 375 | 379 712 375 |  | 162 400 000 | 162 400 000 |
-|  | États étrangers |  |  |  |  |  |  |
-| Total des crédits prévus en LFI |  |  | 380 000 000 | 380 000 000 |  | 232 000 000 | 232 000 000 |
-| Ouvertures / annulations y.c. FDC et ADP |  |  |  |  |  |  |  |
-| Total des crédits ouverts |  |  | 380 000 000 | 380 000 000 |  | 232 000 000 | 232 000 000 |
-| Total des crédits consommés |  |  | 379 712 375 | 379 712 375 |  | 162 400 000 | 162 400 000 |
-| Crédits consommés - crédits ouverts |  |  | -287 625 | -287 625 |  | -69 600 000 | -69 600 000 |
+| Numéro et intitulé de l’action / sous-action |  |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 | Prêts à l’Agence française de développement en vue de favoriser le développement économique et social dans des États étrangers | Prévision LFI |  | 380 000 000 | 380 000 000 |  | 232 000 000 | 232 000 000 |
+| + |  | Consommation |  | 379 712 375 | 379 712 375 |  | 162 400 000 | 162 400 000 |
+| Total des crédits prévus en LFI |  |  |  | 380 000 000 | 380 000 000 |  | 232 000 000 | 232 000 000 |
+| Ouvertures / annulations y.c. FDC et ADP |  |  |  |  |  |  |  |  |
+| Total des crédits ouverts |  |  |  | 380 000 000 | 380 000 000 |  | 232 000 000 | 232 000 000 |
+| Total des crédits consommés |  |  |  | 379 712 375 | 379 712 375 |  | 162 400 000 | 162 400 000 |
+| Crédits consommés - crédits ouverts |  |  |  | -287 625 | -287 625 |  | -69 600 000 | -69 600 000 |
 <!-- /tableau -->
 
 (*) hors FDC et ADP pour les montants de la LFI
@@ -1554,36 +1525,35 @@ Ces versements ont été réalisés concomitamment à ceux de nos partenaires de
 
 ### 2011 / AUTORISATIONS D’ENGAGEMENT
 
-<!-- tableau id=p065-t254 pages=65 -->
+<!-- tableau id=p065-t254 pages=65 lignes="Prévision LFI 2011|Consommation 2011" -->
 2011 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI 2011 Consommation 2011 |  | Titre 7 Dépenses d’opérations financières | Total y.c. FDC et ADP prévus en LFI |
-| --- | --- | --- | --- |
-| 01 | Soutien financier aux États | 0 | 0 |
-|  | membres de l’Union européenne | 0 |  |
-|  | dont la monnaie est l’euro |  |  |
-| Total des AE prévues en LFI |  | 0 | 0 |
-| Ouvertures par voie de FDC et ADP |  |  |  |
-| Ouvertures / annulations (hors FDC et ADP) |  |  |  |
-| Total des AE ouvertes |  | 0 |  |
-| Total des AE consommées |  | 0 |  |
+| Numéro et intitulé de l’action / sous-action |  |  | Titre 7 Dépenses d’opérations financières | Total y.c. FDC et ADP prévus en LFI |
+| --- | --- | --- | --- | --- |
+| 01 | Soutien financier aux États membres de l’Union européenne | Prévision LFI 2011 | 0 | 0 |
+| + |  | Consommation 2011 | 0 |  |
+|  | dont la monnaie est l’euro |  |  |  |
+| Total des AE prévues en LFI |  |  | 0 | 0 |
+| Ouvertures par voie de FDC et ADP Ouvertures / annulations (hors FDC et ADP) |  |  |  |  |
+| Total des AE ouvertes |  |  | 0 |  |
+| Total des AE consommées |  |  | 0 |  |
 <!-- /tableau -->
 
 ### 2011 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p065-t445 pages=65 -->
+<!-- tableau id=p065-t445 pages=65 lignes="Prévision LFI 2011|Consommation 2011" -->
 2011 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI 2011 Consommation 2011 |  | Titre 7 Dépenses d’opérations financières | Total y.c. FDC et ADP prévus en LFI |
-| --- | --- | --- | --- |
-| 01 | Soutien financier aux États | 6 143 000 000 | 6 143 000 000 |
-|  | membres de l’Union européenne | 6 940 006 781 |  |
-|  | dont la monnaie est l’euro |  |  |
-| Total des CP prévus en LFI |  | 6 143 000 000 | 6 143 000 000 |
-| Ouvertures par voie de FDC et ADP |  |  |  |
-| Ouvertures / annulations (hors FDC et ADP) |  | \+1 511 743 337 |  |
-| Total des CP ouverts |  | 7 654 743 337 |  |
-| Total des CP consommés |  | 6 940 006 781 |  |
+| Numéro et intitulé de l’action / sous-action |  |  | Titre 7 Dépenses d’opérations financières | Total y.c. FDC et ADP prévus en LFI |
+| --- | --- | --- | --- | --- |
+| 01 | Soutien financier aux États membres de l’Union européenne | Prévision LFI 2011 | 6 143 000 000 | 6 143 000 000 |
+| + |  | Consommation 2011 | 6 940 006 781 |  |
+|  | dont la monnaie est l’euro |  |  |  |
+| Total des CP prévus en LFI |  |  | 6 143 000 000 | 6 143 000 000 |
+| Ouvertures par voie de FDC et ADP |  |  |  |  |
+| Ouvertures / annulations (hors FDC et ADP) |  |  | \+1 511 743 337 |  |
+| Total des CP ouverts |  |  | 7 654 743 337 |  |
+| Total des CP consommés |  |  | 6 940 006 781 |  |
 <!-- /tableau -->
 
 <!-- p. 66 -->
@@ -1748,19 +1718,19 @@ Le taux de participation de la France, dans le cadre d’une action coordonnée,
 
 ### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-<!-- tableau id=p072-t221 pages=72 -->
+<!-- tableau id=p072-t221 pages=72 lignes="Prévision LFI|Consommation" -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI Consommation |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Soutien financier aux États |  | 0 | 0 |  | 6 143 000 000 | 6 143 000 000 |
-|  | membres de l’Union européenne |  | 0 | 0 |  | 6 940 006 781 | 6 940 006 781 |
-|  | dont la monnaie est l’euro |  |  |  |  |  |  |
-| Total des crédits prévus en LFI |  |  | 0 | 0 |  | 6 143 000 000 | 6 143 000 000 |
-| Ouvertures / annulations y.c. FDC et ADP |  |  |  |  |  | \+1 511 743 337 | \+1 511 743 337 |
-| Total des crédits ouverts |  |  | 0 | 0 |  | 7 654 743 337 | 7 654 743 337 |
-| Total des crédits consommés |  |  | 0 | 0 |  | 6 940 006 781 | 6 940 006 781 |
-| Crédits consommés - crédits ouverts |  |  | 0 | 0 |  | -714 736 556 | -714 736 556 |
+| Numéro et intitulé de l’action / sous-action |  |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 | Soutien financier aux États membres de l’Union européenne | Prévision LFI |  | 0 | 0 |  | 6 143 000 000 | 6 143 000 000 |
+| + |  | Consommation |  | 0 | 0 |  | 6 940 006 781 | 6 940 006 781 |
+|  | dont la monnaie est l’euro |  |  |  |  |  |  |  |
+| Total des crédits prévus en LFI |  |  |  | 0 | 0 |  | 6 143 000 000 | 6 143 000 000 |
+| Ouvertures / annulations y.c. FDC et ADP |  |  |  |  |  |  | \+1 511 743 337 | \+1 511 743 337 |
+| Total des crédits ouverts |  |  |  | 0 | 0 |  | 7 654 743 337 | 7 654 743 337 |
+| Total des crédits consommés |  |  |  | 0 | 0 |  | 6 940 006 781 | 6 940 006 781 |
+| Crédits consommés - crédits ouverts |  |  |  | 0 | 0 |  | -714 736 556 | -714 736 556 |
 <!-- /tableau -->
 
 (*) hors FDC et ADP pour les montants de la LFI

@@ -409,11 +409,16 @@ Champ : personnes de 15 à 64 ans vivant en logement ordinaire.
 | + | PLF 2025 | 10 200 000 | -19,79 % |  | 10 200 000 | -19,79 % |  |
 | 07 – Fonds social européen - Assistance technique | LFI 2024 |  |  | 11 992 000 |  |  | 11 992 000 |
 | + | PLF 2025 |  |  | 12 200 000 |  |  | 12 200 000 |
-| 08 – Fonctionnement des services | LFI 2024 | 2 588 993 | -100,00 % |  | 2 806 472 | -100,00 % |  |
-| 09 – Systèmes d'information | LFI 2024 | 41 946 730 | -100,00 % |  | 41 708 243 | -100,00 % |  |
-| 11 – Communication | LFI 2024 | 10 269 906 | -100,00 % |  | 10 342 413 | -100,00 % |  |
-| 12 – Etudes, statistiques évaluation et recherche | LFI 2024 | 8 646 925 | -100,00 % |  | 8 252 003 | -100,00 % |  |
-| 13 – Politique des ressources humaines | LFI 2024 | 16 824 572 | -100,00 % |  | 15 895 330 | -100,00 % |  |
+| 08 – Fonctionnement des services | LFI 2024 | 2 588 993 |  |  | 2 806 472 |  |  |
+| + | PLF 2025 |  | -100,00 % |  |  | -100,00 % |  |
+| 09 – Systèmes d'information | LFI 2024 | 41 946 730 |  |  | 41 708 243 |  |  |
+| + | PLF 2025 |  | -100,00 % |  |  | -100,00 % |  |
+| 11 – Communication | LFI 2024 | 10 269 906 |  |  | 10 342 413 |  |  |
+| + | PLF 2025 |  | -100,00 % |  |  | -100,00 % |  |
+| 12 – Etudes, statistiques évaluation et recherche | LFI 2024 | 8 646 925 |  |  | 8 252 003 |  |  |
+| + | PLF 2025 |  | -100,00 % |  |  | -100,00 % |  |
+| 13 – Politique des ressources humaines | LFI 2024 | 16 824 572 |  |  | 15 895 330 |  |  |
+| + | PLF 2025 |  | -100,00 % |  |  | -100,00 % |  |
 | 14 – Personnels mettant en œuvre les politiques d'accès et retour à l'emploi | LFI 2024 | 68 055 815 |  |  | 68 055 815 |  |  |
 | + | PLF 2025 |  | -100,00 % |  |  | -100,00 % |  |
 | 15 – Personnels mettant en œuvre les politiques d'accompagnement des mutations économiques et développement de l'emploi | LFI 2024 | 102 878 915 |  |  | 102 878 915 |  |  |
@@ -422,7 +427,8 @@ Champ : personnes de 15 à 64 ans vivant en logement ordinaire.
 | + | PLF 2025 |  | -100,00 % |  |  | -100,00 % |  |
 | 17 – Personnels de statistiques, études et recherche | LFI 2024 | 20 338 706 |  |  | 20 338 706 |  |  |
 | + | PLF 2025 |  | -100,00 % |  |  | -100,00 % |  |
-| 18 – Personnels transversaux et de soutien | LFI 2024 | 70 994 181 | -100,00 % |  | 70 994 181 | -100,00 % |  |
+| 18 – Personnels transversaux et de soutien | LFI 2024 | 70 994 181 |  |  | 70 994 181 |  |  |
+| + | PLF 2025 |  | -100,00 % |  |  | -100,00 % |  |
 | 20 – Personnels mettant en œuvre les politiques de l'emploi et de la formation professionnelle | PLF 2025 | 201 214 756 |  |  | 201 214 756 |  |  |
 | 21 – Personnels mettant en œuvre les politiques sociales et de la santé | PLF 2025 | 322 244 477 |  |  | 322 244 477 |  |  |
 | 22 – Personnels mettant en œuvre les politiques d'amélioration de la qualité de l'emploi et des relations du travail | PLF 2025 | 370 534 972 |  |  | 370 534 972 |  |  |

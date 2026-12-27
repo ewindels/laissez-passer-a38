@@ -2397,13 +2397,13 @@ Tableau de financement abrégé (en milliers d’euros)
 
 ### DÉPENSES 2012 DE L’OPÉRATEUR PAR DESTINATION
 
-<!-- tableau id=p074-t179 pages=74 unite="(en milliers d’euros)" -->
+<!-- tableau id=p074-t179 pages=74 unite="(en milliers d’euros)" lignes=Prévision|Consommation -->
 Avertissement : Les dépenses 2012 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
 
-| Destination Prévision Consommation | Personnel | Fonctionnement | Intervention | Investissement | Total |
-| --- | --- | --- | --- | --- | --- |
-|  | 21 486 | 65 420 | 0 | 2 376 | 89 282 |
-|  | 21 072 | 60 080 | 0 | 2 191 | 83 343 |
+| Destination |  | Personnel | Fonctionnement | Intervention | Investissement | Total |
+| --- | --- | --- | --- | --- | --- | --- |
+|  | Prévision | 21 486 | 65 420 | 0 | 2 376 | 89 282 |
+| + | Consommation | 21 072 | 60 080 | 0 | 2 191 | 83 343 |
 <!-- /tableau -->
 
 ### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -2741,13 +2741,13 @@ Parallèlement, l’accroissement des dépenses de personnel résulte des recrut
 
 ### DÉPENSES 2012 DE L’OPÉRATEUR PAR DESTINATION
 
-<!-- tableau id=p083-t693 pages=83 unite="(en milliers d’euros)" -->
+<!-- tableau id=p083-t693 pages=83 unite="(en milliers d’euros)" lignes=Prévision|Consommation -->
 Avertissement : Les dépenses 2012 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
 
-| Destination Prévision Consommation | Personnel | Fonctionnement | Intervention | Investissement | Total |
-| --- | --- | --- | --- | --- | --- |
-|  | 8 067 | 9 910 |  | 555 | 18 532 |
-|  | 8 270 | 4 267 |  | 554 | 13 091 |
+| Destination |  | Personnel | Fonctionnement | Intervention | Investissement | Total |
+| --- | --- | --- | --- | --- | --- | --- |
+|  | Prévision | 8 067 | 9 910 |  | 555 | 18 532 |
+| + | Consommation | 8 270 | 4 267 |  | 554 | 13 091 |
 <!-- /tableau -->
 
 <!-- p. 84 -->
@@ -2859,13 +2859,13 @@ Le taux d’exécution constaté est de 69,8 % en dépenses et de 66,22 % en rec
 
 ### DÉPENSES 2012 DE L’OPÉRATEUR PAR DESTINATION
 
-<!-- tableau id=p086-t678 pages=86 unite="(en milliers d’euros)" -->
+<!-- tableau id=p086-t678 pages=86 unite="(en milliers d’euros)" lignes=Prévision|Consommation -->
 Avertissement : Les dépenses 2012 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
 
-| Destination Prévision Consommation | Personnel | Fonctionnement | Intervention | Investissement | Total |
-| --- | --- | --- | --- | --- | --- |
-|  | 31 686 | 24 080 |  | 1 067 | 56 833 |
-|  | 21 575 | 16 846 |  | 321 | 38 742 |
+| Destination |  | Personnel | Fonctionnement | Intervention | Investissement | Total |
+| --- | --- | --- | --- | --- | --- | --- |
+|  | Prévision | 31 686 | 24 080 |  | 1 067 | 56 833 |
+| + | Consommation | 21 575 | 16 846 |  | 321 | 38 742 |
 <!-- /tableau -->
 
 <!-- p. 87 -->
@@ -3452,13 +3452,13 @@ Les recettes autres que celles de l’État s’élèvent à 4,3 M€, dont 2,8 
 
 ### DÉPENSES 2012 DE L’OPÉRATEUR PAR DESTINATION
 
-<!-- tableau id=p102-t650 pages=102 unite="(en milliers d’euros)" -->
+<!-- tableau id=p102-t650 pages=102 unite="(en milliers d’euros)" lignes=Prévision|Consommation -->
 Avertissement : Les dépenses 2012 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
 
-| Destination Prévision Consommation | Personnel | Fonctionnement | Intervention | Investissement | Total |
-| --- | --- | --- | --- | --- | --- |
-|  | 31 524 | 5 342 | 28 369 | 2 575 | 67 810 |
-|  | 31 288 | 2 799 | 24 122 | 3 245 | 61 454 |
+| Destination |  | Personnel | Fonctionnement | Intervention | Investissement | Total |
+| --- | --- | --- | --- | --- | --- | --- |
+|  | Prévision | 31 524 | 5 342 | 28 369 | 2 575 | 67 810 |
+| + | Consommation | 31 288 | 2 799 | 24 122 | 3 245 | 61 454 |
 <!-- /tableau -->
 
 <!-- p. 103 -->

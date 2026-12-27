@@ -660,7 +660,8 @@ complémentaire avec le taux de réalisation, d’où la cohérence de maintenir
 | + | PLF 2025 | 69 000 000 | \+11,29 % |  | 120 365 014 | \+51,88 % |  |
 | › 09-79 – Opérer en milieu hostile - Plateformes | LFI 2024 | 305 805 601 |  |  | 185 745 359 |  |  |
 | + | PLF 2025 | 95 608 281 | -68,74 % |  | 216 131 606 | \+16,36 % |  |
-| › 09-80 – Opérer en milieu hostile - MGCS Système de combat terrestre principal | PLF 2025 | 33 120 000 97 578 235 | \+194,62 % |  | 98 418 15 211 347 | \+15 355,86 % |  |
+| › 09-80 – Opérer en milieu hostile - MGCS Système de combat terrestre principal | LFI 2024 | 33 120 000 |  |  | 98 418 |  |  |
+| + | PLF 2025 | 97 578 235 | \+194,62 % |  | 15 211 347 | \+15 355,86 % |  |
 | › 09-84 – Opérer en milieu hostile - MAST-F | LFI 2024 |  |  |  | 107 915 180 |  |  |
 | + | PLF 2025 |  |  |  | 3 697 785 | -96,57 % |  |
 | › 09-85 – Opérer en milieu hostile - SLAMF | LFI 2024 | 1 033 500 000 |  |  | 38 437 854 |  |  |

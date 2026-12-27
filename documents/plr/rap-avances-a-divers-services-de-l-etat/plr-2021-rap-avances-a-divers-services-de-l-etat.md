@@ -929,34 +929,34 @@ L'Agence France Trésor (AFT) est chargée de la mise en œuvre des avances. Ell
 
 ##### 2021 / AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p033-t263 pages=33 -->
+<!-- tableau id=p033-t263 pages=33 lignes="Prévision LFI 2021|Consommation 2021" -->
 2021 / AUTORISATIONS D'ENGAGEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2021 Consommation 2021 | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FdC et AdP prévus en LFI |
-| --- | --- | --- | --- |
-| 01 – Avances à des organismes distincts de l'État et gérant des services publics | 375 000 000 | 375 000 000 | 375 000 000 |
-|  | 162 363 458 | 162 363 458 |  |
-| Total des AE prévues en LFI | 375 000 000 | 375 000 000 | 375 000 000 |
-| Ouvertures / annulations par FdC et AdP |  |  |  |
-| Ouvertures / annulations hors FdC et AdP | \+325 000 000 | \+325 000 000 |  |
-| Total des AE ouvertes | 700 000 000 | 700 000 000 |  |
-| Total des AE consommées | 162 363 458 | 162 363 458 |  |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FdC et AdP prévus en LFI |
+| --- | --- | --- | --- | --- |
+| 01 – Avances à des organismes distincts de l'État et gérant des services publics | Prévision LFI 2021 | 375 000 000 | 375 000 000 | 375 000 000 |
+| + | Consommation 2021 | 162 363 458 | 162 363 458 |  |
+| Total des AE prévues en LFI |  | 375 000 000 | 375 000 000 | 375 000 000 |
+| Ouvertures / annulations par FdC et AdP |  |  |  |  |
+| Ouvertures / annulations hors FdC et AdP |  | \+325 000 000 | \+325 000 000 |  |
+| Total des AE ouvertes |  | 700 000 000 | 700 000 000 |  |
+| Total des AE consommées |  | 162 363 458 | 162 363 458 |  |
 <!-- /tableau -->
 
 ##### 2021 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p033-t451 pages=33 -->
+<!-- tableau id=p033-t451 pages=33 lignes="Prévision LFI 2021|Consommation 2021" -->
 2021 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2021 Consommation 2021 | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FdC et AdP prévus en LFI |
-| --- | --- | --- | --- |
-| 01 – Avances à des organismes distincts de l'État et gérant des services publics | 358 000 000 | 358 000 000 | 358 000 000 |
-|  | 105 595 458 | 105 595 458 |  |
-| Total des CP prévus en LFI | 358 000 000 | 358 000 000 | 358 000 000 |
-| Ouvertures / annulations par FdC et AdP |  |  |  |
-| Ouvertures / annulations hors FdC et AdP | \+325 000 000 | \+325 000 000 |  |
-| Total des CP ouverts | 683 000 000 | 683 000 000 |  |
-| Total des CP consommés | 105 595 458 | 105 595 458 |  |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FdC et AdP prévus en LFI |
+| --- | --- | --- | --- | --- |
+| 01 – Avances à des organismes distincts de l'État et gérant des services publics | Prévision LFI 2021 | 358 000 000 | 358 000 000 | 358 000 000 |
+| + | Consommation 2021 | 105 595 458 | 105 595 458 |  |
+| Total des CP prévus en LFI |  | 358 000 000 | 358 000 000 | 358 000 000 |
+| Ouvertures / annulations par FdC et AdP |  |  |  |  |
+| Ouvertures / annulations hors FdC et AdP |  | \+325 000 000 | \+325 000 000 |  |
+| Total des CP ouverts |  | 683 000 000 | 683 000 000 |  |
+| Total des CP consommés |  | 105 595 458 | 105 595 458 |  |
 <!-- /tableau -->
 
 <!-- p. 34 -->
@@ -966,28 +966,28 @@ L'Agence France Trésor (AFT) est chargée de la mise en œuvre des avances. Ell
 
 ##### 2020 / AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p034-t259 pages=34 -->
+<!-- tableau id=p034-t259 pages=34 lignes="Prévision LFI 2020|Consommation 2020" -->
 2020 / AUTORISATIONS D'ENGAGEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2020 Consommation 2020 | Titre 7 Dépenses d’opérations financières | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
-| --- | --- | --- | --- |
-| 01 – Avances à des organismes distincts de l'État et gérant des services publics | 320 000 000 | 320 000 000 | 320 000 000 |
-|  | 90 000 000 |  | 90 000 000 |
-| Total des AE prévues en LFI 320 000 000 |  | 320 000 000 | 320 000 000 |
-| Total des AE consommées 90 000 000 |  |  | 90 000 000 |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 7 Dépenses d’opérations financières | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
+| --- | --- | --- | --- | --- |
+| 01 – Avances à des organismes distincts de l'État et gérant des services publics | Prévision LFI 2020 | 320 000 000 | 320 000 000 | 320 000 000 |
+| + | Consommation 2020 | 90 000 000 |  | 90 000 000 |
+| Total des AE prévues en LFI 320 000 000 |  |  | 320 000 000 | 320 000 000 |
+| Total des AE consommées 90 000 000 |  |  |  | 90 000 000 |
 <!-- /tableau -->
 
 ##### 2020 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p034-t407 pages=34 -->
+<!-- tableau id=p034-t407 pages=34 lignes="Prévision LFI 2020|Consommation 2020" -->
 2020 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2020 Consommation 2020 | Titre 7 Dépenses d’opérations financières | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
-| --- | --- | --- | --- |
-| 01 – Avances à des organismes distincts de l'État et gérant des services publics | 320 000 000 | 320 000 000 | 320 000 000 |
-|  | 90 000 000 |  | 90 000 000 |
-| Total des CP prévus en LFI 320 000 000 |  | 320 000 000 | 320 000 000 |
-| Total des CP consommés 90 000 000 |  |  | 90 000 000 |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 7 Dépenses d’opérations financières | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
+| --- | --- | --- | --- | --- |
+| 01 – Avances à des organismes distincts de l'État et gérant des services publics | Prévision LFI 2020 | 320 000 000 | 320 000 000 | 320 000 000 |
+| + | Consommation 2020 | 90 000 000 |  | 90 000 000 |
+| Total des CP prévus en LFI 320 000 000 |  |  | 320 000 000 | 320 000 000 |
+| Total des CP consommés 90 000 000 |  |  |  | 90 000 000 |
 <!-- /tableau -->
 
 ##### PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -1204,34 +1204,34 @@ Les modalités de remboursement sont encadrées par deux conventions d’avances
 
 ##### 2021 / AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p043-t263 pages=43 -->
+<!-- tableau id=p043-t263 pages=43 lignes="Prévision LFI 2021|Consommation 2021" -->
 2021 / AUTORISATIONS D'ENGAGEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2021 Consommation 2021 | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FdC et AdP prévus en LFI |
-| --- | --- | --- | --- |
-| 01 – Avances au budget annexe « Contrôle et exploitation aériens » | 1 060 575 233 | 1 060 575 233 | 1 060 575 233 |
-|  | 1 100 575 233 | 1 100 575 233 |  |
-| Total des AE prévues en LFI | 1 060 575 233 | 1 060 575 233 | 1 060 575 233 |
-| Ouvertures / annulations par FdC et AdP |  |  |  |
-| Ouvertures / annulations hors FdC et AdP | \+200 000 000 | \+200 000 000 |  |
-| Total des AE ouvertes | 1 260 575 233 | 1 260 575 233 |  |
-| Total des AE consommées | 1 100 575 233 | 1 100 575 233 |  |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FdC et AdP prévus en LFI |
+| --- | --- | --- | --- | --- |
+| 01 – Avances au budget annexe « Contrôle et exploitation aériens » | Prévision LFI 2021 | 1 060 575 233 | 1 060 575 233 | 1 060 575 233 |
+| + | Consommation 2021 | 1 100 575 233 | 1 100 575 233 |  |
+| Total des AE prévues en LFI |  | 1 060 575 233 | 1 060 575 233 | 1 060 575 233 |
+| Ouvertures / annulations par FdC et AdP |  |  |  |  |
+| Ouvertures / annulations hors FdC et AdP |  | \+200 000 000 | \+200 000 000 |  |
+| Total des AE ouvertes |  | 1 260 575 233 | 1 260 575 233 |  |
+| Total des AE consommées |  | 1 100 575 233 | 1 100 575 233 |  |
 <!-- /tableau -->
 
 ##### 2021 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p043-t451 pages=43 -->
+<!-- tableau id=p043-t451 pages=43 lignes="Prévision LFI 2021|Consommation 2021" -->
 2021 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2021 Consommation 2021 | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FdC et AdP prévus en LFI |
-| --- | --- | --- | --- |
-| 01 – Avances au budget annexe « Contrôle et exploitation aériens » | 1 060 575 233 | 1 060 575 233 | 1 060 575 233 |
-|  | 1 100 575 233 | 1 100 575 233 |  |
-| Total des CP prévus en LFI | 1 060 575 233 | 1 060 575 233 | 1 060 575 233 |
-| Ouvertures / annulations par FdC et AdP |  |  |  |
-| Ouvertures / annulations hors FdC et AdP | \+200 000 000 | \+200 000 000 |  |
-| Total des CP ouverts | 1 260 575 233 | 1 260 575 233 |  |
-| Total des CP consommés | 1 100 575 233 | 1 100 575 233 |  |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FdC et AdP prévus en LFI |
+| --- | --- | --- | --- | --- |
+| 01 – Avances au budget annexe « Contrôle et exploitation aériens » | Prévision LFI 2021 | 1 060 575 233 | 1 060 575 233 | 1 060 575 233 |
+| + | Consommation 2021 | 1 100 575 233 | 1 100 575 233 |  |
+| Total des CP prévus en LFI |  | 1 060 575 233 | 1 060 575 233 | 1 060 575 233 |
+| Ouvertures / annulations par FdC et AdP |  |  |  |  |
+| Ouvertures / annulations hors FdC et AdP |  | \+200 000 000 | \+200 000 000 |  |
+| Total des CP ouverts |  | 1 260 575 233 | 1 260 575 233 |  |
+| Total des CP consommés |  | 1 100 575 233 | 1 100 575 233 |  |
 <!-- /tableau -->
 
 <!-- p. 44 -->
@@ -1241,28 +1241,28 @@ Les modalités de remboursement sont encadrées par deux conventions d’avances
 
 ##### 2020 / AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p044-t259 pages=44 -->
+<!-- tableau id=p044-t259 pages=44 lignes="Prévision LFI 2020|Consommation 2020" -->
 2020 / AUTORISATIONS D'ENGAGEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2020 Consommation 2020 | Titre 7 Dépenses d’opérations financières | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
-| --- | --- | --- | --- |
-| 01 – Avances au budget annexe « Contrôle et exploitation aériens » | 50 000 000 | 50 000 000 | 50 000 000 |
-|  | 1 250 000 000 |  | 1 250 000 000 |
-| Total des AE prévues en LFI 50 000 000 |  | 50 000 000 | 50 000 000 |
-| Total des AE consommées 1 250 000 000 |  |  | 1 250 000 000 |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 7 Dépenses d’opérations financières | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
+| --- | --- | --- | --- | --- |
+| 01 – Avances au budget annexe « Contrôle et exploitation aériens » | Prévision LFI 2020 | 50 000 000 | 50 000 000 | 50 000 000 |
+| + | Consommation 2020 | 1 250 000 000 |  | 1 250 000 000 |
+| Total des AE prévues en LFI 50 000 000 |  |  | 50 000 000 | 50 000 000 |
+| Total des AE consommées 1 250 000 000 |  |  |  | 1 250 000 000 |
 <!-- /tableau -->
 
 ##### 2020 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p044-t407 pages=44 -->
+<!-- tableau id=p044-t407 pages=44 lignes="Prévision LFI 2020|Consommation 2020" -->
 2020 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2020 Consommation 2020 | Titre 7 Dépenses d’opérations financières | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
-| --- | --- | --- | --- |
-| 01 – Avances au budget annexe « Contrôle et exploitation aériens » | 50 000 000 | 50 000 000 | 50 000 000 |
-|  | 1 250 000 000 |  | 1 250 000 000 |
-| Total des CP prévus en LFI 50 000 000 |  | 50 000 000 | 50 000 000 |
-| Total des CP consommés 1 250 000 000 |  |  | 1 250 000 000 |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 7 Dépenses d’opérations financières | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
+| --- | --- | --- | --- | --- |
+| 01 – Avances au budget annexe « Contrôle et exploitation aériens » | Prévision LFI 2020 | 50 000 000 | 50 000 000 | 50 000 000 |
+| + | Consommation 2020 | 1 250 000 000 |  | 1 250 000 000 |
+| Total des CP prévus en LFI 50 000 000 |  |  | 50 000 000 | 50 000 000 |
+| Total des CP consommés 1 250 000 000 |  |  |  | 1 250 000 000 |
 <!-- /tableau -->
 
 ##### PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -1474,34 +1474,34 @@ En outre, comme le permet l’article 24 de la loi organique relative aux lois d
 
 ##### 2021 / AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p053-t263 pages=53 -->
+<!-- tableau id=p053-t263 pages=53 lignes="Prévision LFI 2021|Consommation 2021" -->
 2021 / AUTORISATIONS D'ENGAGEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2021 Consommation 2021 | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FdC et AdP prévus en LFI |
-| --- | --- | --- | --- |
-| 01 – Avances à l'ONIAM au titre de l'indemnisation des victimes du Benfluorex | 15 000 000 | 15 000 000 | 15 000 000 |
-|  |  | 0 |  |
-| Total des AE prévues en LFI | 15 000 000 | 15 000 000 | 15 000 000 |
-| Ouvertures / annulations par FdC et AdP |  |  |  |
-| Ouvertures / annulations hors FdC et AdP | -15 000 000 | -15 000 000 |  |
-| Total des AE ouvertes | 0 | 0 |  |
-| Total des AE consommées | 0 | 0 |  |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FdC et AdP prévus en LFI |
+| --- | --- | --- | --- | --- |
+| 01 – Avances à l'ONIAM au titre de l'indemnisation des victimes du Benfluorex | Prévision LFI 2021 | 15 000 000 | 15 000 000 | 15 000 000 |
+| + | Consommation 2021 |  | 0 |  |
+| Total des AE prévues en LFI |  | 15 000 000 | 15 000 000 | 15 000 000 |
+| Ouvertures / annulations par FdC et AdP |  |  |  |  |
+| Ouvertures / annulations hors FdC et AdP |  | -15 000 000 | -15 000 000 |  |
+| Total des AE ouvertes |  | 0 | 0 |  |
+| Total des AE consommées |  | 0 | 0 |  |
 <!-- /tableau -->
 
 ##### 2021 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p053-t451 pages=53 -->
+<!-- tableau id=p053-t451 pages=53 lignes="Prévision LFI 2021|Consommation 2021" -->
 2021 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2021 Consommation 2021 | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FdC et AdP prévus en LFI |
-| --- | --- | --- | --- |
-| 01 – Avances à l'ONIAM au titre de l'indemnisation des victimes du Benfluorex | 15 000 000 | 15 000 000 | 15 000 000 |
-|  |  | 0 |  |
-| Total des CP prévus en LFI | 15 000 000 | 15 000 000 | 15 000 000 |
-| Ouvertures / annulations par FdC et AdP |  |  |  |
-| Ouvertures / annulations hors FdC et AdP | -15 000 000 | -15 000 000 |  |
-| Total des CP ouverts | 0 | 0 |  |
-| Total des CP consommés | 0 | 0 |  |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FdC et AdP prévus en LFI |
+| --- | --- | --- | --- | --- |
+| 01 – Avances à l'ONIAM au titre de l'indemnisation des victimes du Benfluorex | Prévision LFI 2021 | 15 000 000 | 15 000 000 | 15 000 000 |
+| + | Consommation 2021 |  | 0 |  |
+| Total des CP prévus en LFI |  | 15 000 000 | 15 000 000 | 15 000 000 |
+| Ouvertures / annulations par FdC et AdP |  |  |  |  |
+| Ouvertures / annulations hors FdC et AdP |  | -15 000 000 | -15 000 000 |  |
+| Total des CP ouverts |  | 0 | 0 |  |
+| Total des CP consommés |  | 0 | 0 |  |
 <!-- /tableau -->
 
 <!-- p. 54 -->
@@ -1511,28 +1511,28 @@ En outre, comme le permet l’article 24 de la loi organique relative aux lois d
 
 ##### 2020 / AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p054-t259 pages=54 -->
+<!-- tableau id=p054-t259 pages=54 lignes="Prévision LFI 2020|Consommation 2020" -->
 2020 / AUTORISATIONS D'ENGAGEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2020 Consommation 2020 | Titre 7 Dépenses d’opérations financières | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
-| --- | --- | --- | --- |
-| 01 – Avances à l'ONIAM au titre de l'indemnisation des victimes du Benfluorex | 15 000 000 | 15 000 000 | 15 000 000 |
-|  |  |  | 0 |
-| Total des AE prévues en LFI 15 000 000 |  | 15 000 000 | 15 000 000 |
-| Total des AE consommées 0 |  |  | 0 |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 7 Dépenses d’opérations financières | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
+| --- | --- | --- | --- | --- |
+| 01 – Avances à l'ONIAM au titre de l'indemnisation des victimes du Benfluorex | Prévision LFI 2020 | 15 000 000 | 15 000 000 | 15 000 000 |
+| + | Consommation 2020 |  |  | 0 |
+| Total des AE prévues en LFI 15 000 000 |  |  | 15 000 000 | 15 000 000 |
+| Total des AE consommées 0 |  |  |  | 0 |
 <!-- /tableau -->
 
 ##### 2020 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p054-t407 pages=54 -->
+<!-- tableau id=p054-t407 pages=54 lignes="Prévision LFI 2020|Consommation 2020" -->
 2020 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2020 Consommation 2020 | Titre 7 Dépenses d’opérations financières | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
-| --- | --- | --- | --- |
-| 01 – Avances à l'ONIAM au titre de l'indemnisation des victimes du Benfluorex | 15 000 000 | 15 000 000 | 15 000 000 |
-|  |  |  | 0 |
-| Total des CP prévus en LFI 15 000 000 |  | 15 000 000 | 15 000 000 |
-| Total des CP consommés 0 |  |  | 0 |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 7 Dépenses d’opérations financières | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
+| --- | --- | --- | --- | --- |
+| 01 – Avances à l'ONIAM au titre de l'indemnisation des victimes du Benfluorex | Prévision LFI 2020 | 15 000 000 | 15 000 000 | 15 000 000 |
+| + | Consommation 2020 |  |  | 0 |
+| Total des CP prévus en LFI 15 000 000 |  |  | 15 000 000 | 15 000 000 |
+| Total des CP consommés 0 |  |  |  | 0 |
 <!-- /tableau -->
 
 ##### PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS

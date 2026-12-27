@@ -4482,15 +4482,15 @@ L’année 2017 se termine avec une capacité d’autofinancement de 10,5 M€, 
 
 Avertissement
 
-<!-- tableau id=p116-t634 pages=116 unite="(en milliers d’euros)" -->
+<!-- tableau id=p116-t634 pages=116 unite="(en milliers d’euros)" lignes="Budget initial 2017|Compte de résultat 2017 (1)" -->
 Les dépenses présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
 
-| Destination › Budget initial 2017 Compte de résultat 2017 (1) | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-|  | 474 022 |  | 309 940 |  |  |  | 102 100 | 474 022 | 886 062 |
-|  | 478 569 |  | 308 553 |  |  |  | 107 755 | 478 569 | 894 877 |
-| Budget initial 2017 | 474 022 |  | 309 940 |  |  |  | 102 100 | 474 022 | 886 062 |
-| Compte financier 2017 (1) | 478 569 |  | 308 553 |  |  |  | 107 755 | 478 569 | 894 877 |
+| Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  | Budget initial 2017 | 474 022 |  | 309 940 |  |  |  | 102 100 | 474 022 | 886 062 |
+| + | Compte de résultat 2017 (1) | 478 569 |  | 308 553 |  |  |  | 107 755 | 478 569 | 894 877 |
+| Budget initial 2017 |  | 474 022 |  | 309 940 |  |  |  | 102 100 | 474 022 | 886 062 |
+| Compte financier 2017 (1) |  | 478 569 |  | 308 553 |  |  |  | 107 755 | 478 569 | 894 877 |
 <!-- /tableau -->
 
 (1) Voté ou soumis à l’approbation du conseil d’administration ou soumis à certification du commissaire aux comptes.

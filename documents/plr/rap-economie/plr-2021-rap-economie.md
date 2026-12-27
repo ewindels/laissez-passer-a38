@@ -1974,13 +1974,13 @@ Un montant de 1,76 M€ en AE et CP a été versé en 2021 à la COFREX. Ce m
 
 #### ACTION 08 – Expertise, conseil et inspection
 
-<!-- tableau id=p060-t280 pages=60 -->
+<!-- tableau id=p060-t280 pages=60 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 08 – Expertise, conseil et inspection
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 08 – Expertise, conseil et inspection | 17 681 221 | 89 409 | 17 770 630 | 17 681 221 | 89 409 | 17 770 630 |
-|  | 15 723 372 |  | 15 723 372 | 15 723 372 |  | 15 723 372 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 08 – Expertise, conseil et inspection | Prévision LFI y.c. FdC et AdP | 17 681 221 | 89 409 | 17 770 630 | 17 681 221 | 89 409 | 17 770 630 |
+| + | Réalisation | 15 723 372 |  | 15 723 372 | 15 723 372 |  | 15 723 372 |
 <!-- /tableau -->
 
 Les crédits ouverts en LFI 2021 au titre du fonctionnement courant s’élevaient à 89 409 €. Ces ressources ont été diminuées de 40 000 €, en raison du transfert à l’Autorité de régulation des communications électroniques, des postes et de la distribution de la presse (ARCEP) de la contribution du Conseil général de l’économie (CGE) au financement de l’étude « baromètre du numérique ».
@@ -2177,24 +2177,24 @@ D’autres dépenses sont à mentionner :
 
 #### ACTION 22 – Contrats à impact social
 
-<!-- tableau id=p064-t384 pages=64 -->
+<!-- tableau id=p064-t384 pages=64 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 22 – Contrats à impact social
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 22 – Contrats à impact social |  |  | 0 |  |  | 0 |
-|  |  |  | 0 |  |  | 0 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 22 – Contrats à impact social | Prévision LFI y.c. FdC et AdP |  |  | 0 |  |  | 0 |
+| + | Réalisation |  |  | 0 |  |  | 0 |
 <!-- /tableau -->
 
 #### ACTION 23 – Industrie et services
 
-<!-- tableau id=p064-t540 pages=64 -->
+<!-- tableau id=p064-t540 pages=64 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 23 – Industrie et services
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 23 – Industrie et services | 116 522 902 | 436 953 839 | 553 476 741 | 116 522 902 | 442 073 839 | 558 596 741 |
-|  | 108 022 404 | 426 282 931 | 534 305 335 | 108 022 404 | 432 648 971 | 540 671 375 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 23 – Industrie et services | Prévision LFI y.c. FdC et AdP | 116 522 902 | 436 953 839 | 553 476 741 | 116 522 902 | 442 073 839 | 558 596 741 |
+| + | Réalisation | 108 022 404 | 426 282 931 | 534 305 335 | 108 022 404 | 432 648 971 | 540 671 375 |
 <!-- /tableau -->
 
 Les écarts entre la LFI (436 953 839 € en AE et 442 073 839 € en CP) et l’exécution 2021 hors titre 2 (426 282 931 € en AE et 432 648 971 € en CP) s’expliquent essentiellement par l’évolution des ressources allouées à cette action :
@@ -3648,34 +3648,34 @@ Le nouvel indicateur « Nombre cumulé de locaux (foyers et entreprises) éligi
 
 ##### 2021 / AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p100-t263 pages=100 -->
+<!-- tableau id=p100-t263 pages=100 lignes="Prévision LFI 2021|Consommation 2021" -->
 2021 / AUTORISATIONS D'ENGAGEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2021 Consommation 2021 | Titre 6 Dépenses d’intervention | Total | Total y.c. FdC et AdP prévus en LFI |
-| --- | --- | --- | --- |
-| 01 – Réseaux d'initiative publique | 250 000 | 250 000 | 250 000 |
-|  |  | 0 |  |
-| Total des AE prévues en LFI | 250 000 | 250 000 | 250 000 |
-| Ouvertures / annulations par FdC et AdP |  |  |  |
-| Ouvertures / annulations hors FdC et AdP | \+109 891 977 | \+109 891 977 |  |
-| Total des AE ouvertes | 110 141 977 | 110 141 977 |  |
-| Total des AE consommées | 0 | 0 |  |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 6 Dépenses d’intervention | Total | Total y.c. FdC et AdP prévus en LFI |
+| --- | --- | --- | --- | --- |
+| 01 – Réseaux d'initiative publique | Prévision LFI 2021 | 250 000 | 250 000 | 250 000 |
+| + | Consommation 2021 |  | 0 |  |
+| Total des AE prévues en LFI |  | 250 000 | 250 000 | 250 000 |
+| Ouvertures / annulations par FdC et AdP |  |  |  |  |
+| Ouvertures / annulations hors FdC et AdP |  | \+109 891 977 | \+109 891 977 |  |
+| Total des AE ouvertes |  | 110 141 977 | 110 141 977 |  |
+| Total des AE consommées |  | 0 | 0 |  |
 <!-- /tableau -->
 
 ##### 2021 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p100-t451 pages=100 -->
+<!-- tableau id=p100-t451 pages=100 lignes="Prévision LFI 2021|Consommation 2021" -->
 2021 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2021 Consommation 2021 | Titre 6 Dépenses d’intervention | Total | Total y.c. FdC et AdP prévus en LFI |
-| --- | --- | --- | --- |
-| 01 – Réseaux d'initiative publique | 609 334 823 | 609 334 823 | 609 334 823 |
-|  | 435 500 000 | 435 500 000 |  |
-| Total des CP prévus en LFI | 609 334 823 | 609 334 823 | 609 334 823 |
-| Ouvertures / annulations par FdC et AdP |  |  |  |
-| Ouvertures / annulations hors FdC et AdP | -32 325 357 | -32 325 357 |  |
-| Total des CP ouverts | 577 009 466 | 577 009 466 |  |
-| Total des CP consommés | 435 500 000 | 435 500 000 |  |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 6 Dépenses d’intervention | Total | Total y.c. FdC et AdP prévus en LFI |
+| --- | --- | --- | --- | --- |
+| 01 – Réseaux d'initiative publique | Prévision LFI 2021 | 609 334 823 | 609 334 823 | 609 334 823 |
+| + | Consommation 2021 | 435 500 000 | 435 500 000 |  |
+| Total des CP prévus en LFI |  | 609 334 823 | 609 334 823 | 609 334 823 |
+| Ouvertures / annulations par FdC et AdP |  |  |  |  |
+| Ouvertures / annulations hors FdC et AdP |  | -32 325 357 | -32 325 357 |  |
+| Total des CP ouverts |  | 577 009 466 | 577 009 466 |  |
+| Total des CP consommés |  | 435 500 000 | 435 500 000 |  |
 <!-- /tableau -->
 
 <!-- p. 101 -->
@@ -3685,28 +3685,28 @@ Le nouvel indicateur « Nombre cumulé de locaux (foyers et entreprises) éligi
 
 ##### 2020 / AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p101-t189 pages=101 -->
+<!-- tableau id=p101-t189 pages=101 lignes="Prévision LFI 2020|Consommation 2020" -->
 2020 / AUTORISATIONS D'ENGAGEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2020 Consommation 2020 | Titre 6 Dépenses d’intervention | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
-| --- | --- | --- | --- |
-| 01 – Réseaux d'initiative publique | 3 300 000 | 3 300 000 | 3 300 000 |
-|  |  |  | 0 |
-| Total des AE prévues en LFI 3 300 000 |  | 3 300 000 | 3 300 000 |
-| Total des AE consommées 0 |  |  | 0 |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 6 Dépenses d’intervention | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
+| --- | --- | --- | --- | --- |
+| 01 – Réseaux d'initiative publique | Prévision LFI 2020 | 3 300 000 | 3 300 000 | 3 300 000 |
+| + | Consommation 2020 |  |  | 0 |
+| Total des AE prévues en LFI 3 300 000 |  |  | 3 300 000 | 3 300 000 |
+| Total des AE consommées 0 |  |  |  | 0 |
 <!-- /tableau -->
 
 ##### 2020 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p101-t336 pages=101 -->
+<!-- tableau id=p101-t336 pages=101 lignes="Prévision LFI 2020|Consommation 2020" -->
 2020 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2020 Consommation 2020 | Titre 6 Dépenses d’intervention | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
-| --- | --- | --- | --- |
-| 01 – Réseaux d'initiative publique | 440 000 000 | 440 000 000 | 440 000 000 |
-|  | 225 000 000 |  | 225 000 000 |
-| Total des CP prévus en LFI 440 000 000 |  | 440 000 000 | 440 000 000 |
-| Total des CP consommés 225 000 000 |  |  | 225 000 000 |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 6 Dépenses d’intervention | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
+| --- | --- | --- | --- | --- |
+| 01 – Réseaux d'initiative publique | Prévision LFI 2020 | 440 000 000 | 440 000 000 | 440 000 000 |
+| + | Consommation 2020 | 225 000 000 |  | 225 000 000 |
+| Total des CP prévus en LFI 440 000 000 |  |  | 440 000 000 | 440 000 000 |
+| Total des CP consommés 225 000 000 |  |  |  | 225 000 000 |
 <!-- /tableau -->
 
 ##### PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -3800,18 +3800,18 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (1)
 
 ##### ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
 
-<!-- tableau id=p104-t258 pages=104 -->
+<!-- tableau id=p104-t258 pages=104 lignes="Prévision LFI|Consommation" -->
 ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI Consommation | Autorisations d'engagement › Titre 2 * Dépenses de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total y.c. FdC et AdP | Crédits de paiement › Titre 2 * Dépenses de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total y.c. FdC et AdP |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 – Réseaux d'initiative publique |  | 250 000 | 250 000 |  | 609 334 823 | 609 334 823 |
-|  |  |  | 0 |  | 435 500 000 | 435 500 000 |
-| Total des crédits prévus en LFI * | 0 | 250 000 | 250 000 | 0 | 609 334 823 | 609 334 823 |
-| Ouvertures / annulations y.c. FdC et AdP |  | \+109 891 977 | \+109 891 977 |  | -32 325 357 | -32 325 357 |
-| Total des crédits ouverts | 0 | 110 141 977 | 110 141 977 | 0 | 577 009 466 | 577 009 466 |
-| Total des crédits consommés | 0 | 0 | 0 | 0 | 435 500 000 | 435 500 000 |
-| Crédits ouverts - crédits consommés |  | \+110 141 977 | \+110 141 977 |  | \+141 509 466 | \+141 509 466 |
+| Numéro et intitulé de l'action ou de la sous-action |  | Autorisations d'engagement › Titre 2 * Dépenses de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total y.c. FdC et AdP | Crédits de paiement › Titre 2 * Dépenses de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total y.c. FdC et AdP |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Réseaux d'initiative publique | Prévision LFI |  | 250 000 | 250 000 |  | 609 334 823 | 609 334 823 |
+| + | Consommation |  |  | 0 |  | 435 500 000 | 435 500 000 |
+| Total des crédits prévus en LFI * |  | 0 | 250 000 | 250 000 | 0 | 609 334 823 | 609 334 823 |
+| Ouvertures / annulations y.c. FdC et AdP |  |  | \+109 891 977 | \+109 891 977 |  | -32 325 357 | -32 325 357 |
+| Total des crédits ouverts |  | 0 | 110 141 977 | 110 141 977 | 0 | 577 009 466 | 577 009 466 |
+| Total des crédits consommés |  | 0 | 0 | 0 | 0 | 435 500 000 | 435 500 000 |
+| Crédits ouverts - crédits consommés |  |  | \+110 141 977 | \+110 141 977 |  | \+141 509 466 | \+141 509 466 |
 
 * hors FdC et AdP pour les montants de la LFI
 <!-- /tableau -->
@@ -3901,13 +3901,13 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 *
 
 #### ACTION 01 – Réseaux d'initiative publique
 
-<!-- tableau id=p107-t213 pages=107 -->
+<!-- tableau id=p107-t213 pages=107 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 01 – Réseaux d'initiative publique
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 – Réseaux d'initiative publique |  | 250 000 | 250 000 |  | 609 334 823 | 609 334 823 |
-|  |  |  | 0 |  | 435 500 000 | 435 500 000 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Réseaux d'initiative publique | Prévision LFI y.c. FdC et AdP |  | 250 000 | 250 000 |  | 609 334 823 | 609 334 823 |
+| + | Réalisation |  |  | 0 |  | 435 500 000 | 435 500 000 |
 <!-- /tableau -->
 
 Les crédits ouverts en LFI pour 2021 s’élèvent à 0,25 M€ en AE et 609 M€ en CP. Ces crédits ont été minorés de la réserve de précautions et majorés des reports de 2020 sur 2021. Au total 110,1 M€ d’AE et 577 M€ de CP ont été ouverts en faveur du Plan France très haut débit.
@@ -5041,13 +5041,13 @@ Les transferts aux autres collectivités concernent des subventions à des organ
 
 #### ACTION 06 – Action régionale
 
-<!-- tableau id=p137-t180 pages=137 -->
+<!-- tableau id=p137-t180 pages=137 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 06 – Action régionale
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 06 – Action régionale | 48 421 077 | 731 237 | 49 152 314 | 48 421 077 | 690 345 | 49 111 422 |
-|  | 44 435 562 | 1 605 717 | 46 041 279 | 44 435 562 | 1 257 314 | 45 692 876 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 06 – Action régionale | Prévision LFI y.c. FdC et AdP | 48 421 077 | 731 237 | 49 152 314 | 48 421 077 | 690 345 | 49 111 422 |
+| + | Réalisation | 44 435 562 | 1 605 717 | 46 041 279 | 44 435 562 | 1 257 314 | 45 692 876 |
 <!-- /tableau -->
 
 Cette action comprend deux types d’activités, dont le bon exercice nécessite une proximité géographique avec les bénéficiaires que sont les décideurs régionaux et locaux dans les régions, départements et territoires :
@@ -5622,32 +5622,32 @@ La productivité a fortement progressé entre 2020 et 2021 (de 195 dossiers par 
 
 ##### 2020 / AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p153-t189 pages=153 -->
+<!-- tableau id=p153-t189 pages=153 lignes="Prévision LFI 2020|Consommation 2020" -->
 2020 / AUTORISATIONS D'ENGAGEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2020 Consommation 2020 | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
-| --- | --- | --- | --- | --- | --- |
-| 01 – Définition et mise en œuvre de la politique économique 67 722 559 246 658 684 1 100 000 et financière de la France dans le cadre national, 84 517 228 239 482 377 2 165 742 international et européen |  |  |  | 315 481 243 | 316 981 243 326 165 347 |
-| 02 – Développement international de l'économie française 62 126 976 5 567 000 62 281 808 4 823 331 277 |  |  |  | 67 693 976 | 67 693 976 67 105 415 |
-| 04 – Économie sociale, solidaire et responsable |  |  |  | 0 | 0 |
-|  |  |  |  |  | 0 |
-| Total des AE prévues en LFI 129 849 535 252 225 684 1 100 000 |  |  |  | 383 175 219 | 384 675 219 |
-| Total des AE consommées 146 799 036 244 305 708 2 166 019 |  |  |  |  | 393 270 762 |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
+| --- | --- | --- | --- | --- | --- | --- |
+| 01 – Définition et mise en œuvre de la politique économique 67 722 559 246 658 684 1 100 000 et financière de la France dans le cadre national, 84 517 228 239 482 377 2 165 742 international et européen |  |  |  |  | 315 481 243 | 316 981 243 326 165 347 |
+| 02 – Développement international de l'économie française 62 126 976 5 567 000 62 281 808 4 823 331 277 |  |  |  |  | 67 693 976 | 67 693 976 67 105 415 |
+| 04 – Économie sociale, solidaire et responsable | Prévision LFI 2020 |  |  |  | 0 | 0 |
+| + | Consommation 2020 |  |  |  |  | 0 |
+| Total des AE prévues en LFI 129 849 535 252 225 684 1 100 000 |  |  |  |  | 383 175 219 | 384 675 219 |
+| Total des AE consommées 146 799 036 244 305 708 2 166 019 |  |  |  |  |  | 393 270 762 |
 <!-- /tableau -->
 
 ##### 2020 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p153-t388 pages=153 -->
+<!-- tableau id=p153-t388 pages=153 lignes="Prévision LFI 2020|Consommation 2020" -->
 2020 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2020 Consommation 2020 | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
-| --- | --- | --- | --- | --- | --- |
-| 01 – Définition et mise en œuvre de la politique économique 67 722 559 246 658 684 3 500 000 et financière de la France dans le cadre national, 84 517 228 242 379 419 2 565 742 international et européen |  |  |  | 317 881 243 | 319 381 243 329 462 389 |
-| 02 – Développement international de l'économie française 62 126 976 5 567 000 62 281 808 5 202 515 277 |  |  |  | 67 693 976 | 67 693 976 67 484 599 |
-| 04 – Économie sociale, solidaire et responsable |  |  |  | 0 | 0 |
-|  |  |  |  |  | 0 |
-| Total des CP prévus en LFI 129 849 535 252 225 684 3 500 000 |  |  |  | 385 575 219 | 387 075 219 |
-| Total des CP consommés 146 799 036 247 581 934 2 566 019 |  |  |  |  | 396 946 988 |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
+| --- | --- | --- | --- | --- | --- | --- |
+| 01 – Définition et mise en œuvre de la politique économique 67 722 559 246 658 684 3 500 000 et financière de la France dans le cadre national, 84 517 228 242 379 419 2 565 742 international et européen |  |  |  |  | 317 881 243 | 319 381 243 329 462 389 |
+| 02 – Développement international de l'économie française 62 126 976 5 567 000 62 281 808 5 202 515 277 |  |  |  |  | 67 693 976 | 67 693 976 67 484 599 |
+| 04 – Économie sociale, solidaire et responsable | Prévision LFI 2020 |  |  |  | 0 | 0 |
+| + | Consommation 2020 |  |  |  |  | 0 |
+| Total des CP prévus en LFI 129 849 535 252 225 684 3 500 000 |  |  |  |  | 385 575 219 | 387 075 219 |
+| Total des CP consommés 146 799 036 247 581 934 2 566 019 |  |  |  |  |  | 396 946 988 |
 <!-- /tableau -->
 
 ##### PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS

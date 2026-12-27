@@ -2587,15 +2587,15 @@ L’écart entre le budget initial et la compte financier sur la ligne crédits 
 
 Avertissement
 
-<!-- tableau id=p080-t701 pages=80 unite="(en milliers d’euros)" -->
+<!-- tableau id=p080-t701 pages=80 unite="(en milliers d’euros)" lignes="Budget initial 2018|Compte financier 2018 (1)" -->
 Les dépenses présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
 
-| Destination Budget initial 2018 Compte financier 2018 (1) | Personnel | Fonctionnement | Intervention | Investissement | Total |
-| --- | --- | --- | --- | --- | --- |
-|  | 3 248 711 | 921 623 | 885 725 | 135 932 | 5 191 991 |
-|  | 3 225 679 | 910 324 | 1 151 798 | 142 312 | 5 430 113 |
-| Budget initial 2018 | 3 248 711 | 921 623 | 885 725 | 135 932 | 5 191 991 |
-| Compte financier 2018 (1) | 3 225 679 | 910 324 | 1 151 798 | 142 312 | 5 430 113 |
+| Destination |  | Personnel | Fonctionnement | Intervention | Investissement | Total |
+| --- | --- | --- | --- | --- | --- | --- |
+|  | Budget initial 2018 | 3 248 711 | 921 623 | 885 725 | 135 932 | 5 191 991 |
+| + | Compte financier 2018 (1) | 3 225 679 | 910 324 | 1 151 798 | 142 312 | 5 430 113 |
+| Budget initial 2018 |  | 3 248 711 | 921 623 | 885 725 | 135 932 | 5 191 991 |
+| Compte financier 2018 (1) |  | 3 225 679 | 910 324 | 1 151 798 | 142 312 | 5 430 113 |
 <!-- /tableau -->
 
 (1) Voté ou soumis à l’approbation du conseil d’administration ou soumis à certification du commissaire aux comptes.
@@ -8169,15 +8169,15 @@ Tableau de financement abrégé (en milliers d’euros)
 
 Avertissement
 
-<!-- tableau id=p231-t673 pages=231 unite="(en milliers d’euros)" -->
+<!-- tableau id=p231-t673 pages=231 unite="(en milliers d’euros)" lignes="Budget initial 2018|Compte de résultat 2018 (1)" -->
 Les dépenses présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
 
-| Destination › Budget initial 2018 Compte de résultat 2018 (1) | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Dépenses de l'opérateur | 8 011 | 8 005 | 8 069 |  |  | 757 | 757 | 16 773 | 16 837 |
-|  | 7 911 | 7 829 | 7 468 |  |  | 380 | 656 | 16 120 | 16 035 |
-| Budget initial 2018 | 8 011 | 8 005 | 8 069 |  |  | 757 | 757 | 16 773 | 16 837 |
-| Compte financier 2018 (1) | 7 911 | 7 829 | 7 468 |  |  | 380 | 656 | 16 120 | 16 035 |
+| Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Dépenses de l'opérateur | Budget initial 2018 | 8 011 | 8 005 | 8 069 |  |  | 757 | 757 | 16 773 | 16 837 |
+| + | Compte de résultat 2018 (1) | 7 911 | 7 829 | 7 468 |  |  | 380 | 656 | 16 120 | 16 035 |
+| Budget initial 2018 |  | 8 011 | 8 005 | 8 069 |  |  | 757 | 757 | 16 773 | 16 837 |
+| Compte financier 2018 (1) |  | 7 911 | 7 829 | 7 468 |  |  | 380 | 656 | 16 120 | 16 035 |
 <!-- /tableau -->
 
 (1) Voté ou soumis à l’approbation du conseil d’administration ou soumis à certification du commissaire aux comptes.

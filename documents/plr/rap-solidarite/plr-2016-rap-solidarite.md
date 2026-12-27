@@ -2142,15 +2142,15 @@ Tableau de financement abrégé (en milliers d’euros)
 
 Avertissement
 
-<!-- tableau id=p069-t610 pages=69 unite="(en milliers d’euros)" -->
+<!-- tableau id=p069-t610 pages=69 unite="(en milliers d’euros)" lignes="Budget initial 2016|Compte de résultat 2016 (1)" -->
 Les dépenses présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
 
-| Destination › Budget initial 2016 Compte de résultat 2016 (1) | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-|  | 1 800 | 727 | 1 006 |  |  | 60 | 60 | 2 587 | 2 866 |
-|  | 1 744 | 553 | 774 |  |  | 25 | 25 | 2 322 | 2 543 |
-| Budget initial 2016 | 1 800 | 727 | 1 006 |  |  | 60 | 60 | 2 587 | 2 866 |
-| Compte financier 2016 (1) | 1 744 | 553 | 774 |  |  | 25 | 25 | 2 322 | 2 543 |
+| Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  | Budget initial 2016 | 1 800 | 727 | 1 006 |  |  | 60 | 60 | 2 587 | 2 866 |
+| + | Compte de résultat 2016 (1) | 1 744 | 553 | 774 |  |  | 25 | 25 | 2 322 | 2 543 |
+| Budget initial 2016 |  | 1 800 | 727 | 1 006 |  |  | 60 | 60 | 2 587 | 2 866 |
+| Compte financier 2016 (1) |  | 1 744 | 553 | 774 |  |  | 25 | 25 | 2 322 | 2 543 |
 <!-- /tableau -->
 
 (1) Voté ou soumis à l’approbation du conseil d’administration ou soumis à certification du commissaire aux comptes.

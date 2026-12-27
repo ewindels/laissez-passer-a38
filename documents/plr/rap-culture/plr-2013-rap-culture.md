@@ -2966,13 +2966,13 @@ Tableau de financement abrégé (en milliers d’euros)
 
 Avertissement
 
-<!-- tableau id=p089-t208 pages=89 unite="(en milliers d’euros)" -->
+<!-- tableau id=p089-t208 pages=89 unite="(en milliers d’euros)" lignes=Prévision|Consommation -->
 Les dépenses 2013 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
 
-| Destination Prévision Consommation | Personnel | Fonctionnement | Intervention | Investissement | Total |
-| --- | --- | --- | --- | --- | --- |
-| Total | 16 200 | 35 692 |  | 7 107 | 58 999 |
-|  | 15 281 | 34 837 |  | 6 709 | 56 827 |
+| Destination |  | Personnel | Fonctionnement | Intervention | Investissement | Total |
+| --- | --- | --- | --- | --- | --- | --- |
+| Total | Prévision | 16 200 | 35 692 |  | 7 107 | 58 999 |
+| + | Consommation | 15 281 | 34 837 |  | 6 709 | 56 827 |
 <!-- /tableau -->
 
 #### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -3355,13 +3355,13 @@ Tableau de financement abrégé (en milliers d’euros)
 
 Avertissement
 
-<!-- tableau id=p099-t551 pages=99 unite="(en milliers d’euros)" -->
+<!-- tableau id=p099-t551 pages=99 unite="(en milliers d’euros)" lignes=Prévision|Consommation -->
 Les dépenses 2013 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
 
-| Destination Prévision Consommation | Personnel | Fonctionnement | Intervention | Investissement | Total |
-| --- | --- | --- | --- | --- | --- |
-|  | 94 689 | 69 110 |  | 2 000 | 165 799 |
-|  | 92 577 | 71 757 |  | 1 361 | 165 695 |
+| Destination |  | Personnel | Fonctionnement | Intervention | Investissement | Total |
+| --- | --- | --- | --- | --- | --- | --- |
+|  | Prévision | 94 689 | 69 110 |  | 2 000 | 165 799 |
+| + | Consommation | 92 577 | 71 757 |  | 1 361 | 165 695 |
 <!-- /tableau -->
 
 #### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -3451,13 +3451,13 @@ Par ailleurs, sur le programme 224 « Transmission des savoirs et démocratisati
 
 Avertissement
 
-<!-- tableau id=p101-t609 pages=101 unite="(en milliers d’euros)" -->
+<!-- tableau id=p101-t609 pages=101 unite="(en milliers d’euros)" lignes=Prévision|Consommation -->
 Les dépenses 2013 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
 
-| Destination Prévision Consommation | Personnel | Fonctionnement | Intervention | Investissement | Total |
-| --- | --- | --- | --- | --- | --- |
-|  | 16 884 | 10 095 |  | 806 | 27 785 |
-|  | 17 527 | 10 479 |  | 1 133 | 29 139 |
+| Destination |  | Personnel | Fonctionnement | Intervention | Investissement | Total |
+| --- | --- | --- | --- | --- | --- | --- |
+|  | Prévision | 16 884 | 10 095 |  | 806 | 27 785 |
+| + | Consommation | 17 527 | 10 479 |  | 1 133 | 29 139 |
 <!-- /tableau -->
 
 Hors charges non décaissables (dotations aux amortissements et provisions, dépréciation d'actif)
@@ -3622,13 +3622,13 @@ Tableau de financement abrégé (en milliers d’euros)
 
 Avertissement
 
-<!-- tableau id=p105-t743 pages=105 unite="(en milliers d’euros)" -->
+<!-- tableau id=p105-t743 pages=105 unite="(en milliers d’euros)" lignes=Prévision|Consommation -->
 Les dépenses 2013 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
 
-| Destination Prévision Consommation | Personnel | Fonctionnement | Intervention | Investissement | Total |
-| --- | --- | --- | --- | --- | --- |
-|  | 11 220 | 25 435 |  | 11 549 | 48 204 |
-|  | 10 873 | 24 616 |  | 10 589 | 46 078 |
+| Destination |  | Personnel | Fonctionnement | Intervention | Investissement | Total |
+| --- | --- | --- | --- | --- | --- | --- |
+|  | Prévision | 11 220 | 25 435 |  | 11 549 | 48 204 |
+| + | Consommation | 10 873 | 24 616 |  | 10 589 | 46 078 |
 <!-- /tableau -->
 
 <!-- p. 106 -->
@@ -4136,13 +4136,13 @@ Tableau de financement abrégé (en milliers d’euros)
 
 Avertissement
 
-<!-- tableau id=p117-t625 pages=117 unite="(en milliers d’euros)" -->
+<!-- tableau id=p117-t625 pages=117 unite="(en milliers d’euros)" lignes=Prévision|Consommation -->
 Les dépenses 2013 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
 
-| Destination Prévision Consommation | Personnel | Fonctionnement | Intervention | Investissement | Total |
-| --- | --- | --- | --- | --- | --- |
-| Patrimoine des musées | 55 949 | 84 926 |  | 19 641 | 160 516 |
-|  | 57 000 | 95 449 |  | 30 870 | 183 319 |
+| Destination |  | Personnel | Fonctionnement | Intervention | Investissement | Total |
+| --- | --- | --- | --- | --- | --- | --- |
+| Patrimoine des musées | Prévision | 55 949 | 84 926 |  | 19 641 | 160 516 |
+| + | Consommation | 57 000 | 95 449 |  | 30 870 | 183 319 |
 <!-- /tableau -->
 
 <!-- p. 118 -->
@@ -6075,13 +6075,13 @@ Le montant de 49 k€ inscrit dans les autres ressources du tableau de financeme
 
 Avertissement
 
-<!-- tableau id=p182-t233 pages=182 unite="(en milliers d’euros)" -->
+<!-- tableau id=p182-t233 pages=182 unite="(en milliers d’euros)" lignes=Prévision|Consommation -->
 Les dépenses 2013 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
 
-| Destination Prévision Consommation | Personnel | Fonctionnement | Intervention | Investissement | Total |
-| --- | --- | --- | --- | --- | --- |
-| Total | 27 496 | 7 395 |  | 1 216 | 36 107 |
-|  | 28 641 | 11 385 |  | 3 971 | 43 997 |
+| Destination |  | Personnel | Fonctionnement | Intervention | Investissement | Total |
+| --- | --- | --- | --- | --- | --- | --- |
+| Total | Prévision | 27 496 | 7 395 |  | 1 216 | 36 107 |
+| + | Consommation | 28 641 | 11 385 |  | 3 971 | 43 997 |
 <!-- /tableau -->
 
 #### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -6434,13 +6434,13 @@ Les principales ressources propres décaissables de l’établissement se décom
 
 Avertissement
 
-<!-- tableau id=p191-t232 pages=191 unite="(en milliers d’euros)" -->
+<!-- tableau id=p191-t232 pages=191 unite="(en milliers d’euros)" lignes=Prévision|Consommation -->
 Les dépenses 2013 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
 
-| Destination Prévision Consommation | Personnel | Fonctionnement | Intervention | Investissement | Total |
-| --- | --- | --- | --- | --- | --- |
-| Total | 6 322 | 10 607 |  | 366 | 17 295 |
-|  | 5 724 | 9 127 |  | 719 | 15 570 |
+| Destination |  | Personnel | Fonctionnement | Intervention | Investissement | Total |
+| --- | --- | --- | --- | --- | --- | --- |
+| Total | Prévision | 6 322 | 10 607 |  | 366 | 17 295 |
+| + | Consommation | 5 724 | 9 127 |  | 719 | 15 570 |
 <!-- /tableau -->
 
 Il est à noter que les charges de personnel par destination intègrent les charges artistiques et les charges de saison. Par conséquent, leur ventilation diffère de celle indiquée dans le budget prévisionnel.
@@ -6532,13 +6532,13 @@ Tableau de financement abrégé (en milliers d’euros)
 
 Avertissement
 
-<!-- tableau id=p193-t620 pages=193 unite="(en milliers d’euros)" -->
+<!-- tableau id=p193-t620 pages=193 unite="(en milliers d’euros)" lignes=Prévision|Consommation -->
 Les dépenses 2013 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
 
-| Destination Prévision Consommation | Personnel | Fonctionnement | Intervention | Investissement | Total |
-| --- | --- | --- | --- | --- | --- |
-| Total | 113 200 | 73 620 |  | 11 520 | 198 340 |
-|  | 112 740 | 71 660 |  | 9 730 | 194 130 |
+| Destination |  | Personnel | Fonctionnement | Intervention | Investissement | Total |
+| --- | --- | --- | --- | --- | --- | --- |
+| Total | Prévision | 113 200 | 73 620 |  | 11 520 | 198 340 |
+| + | Consommation | 112 740 | 71 660 |  | 9 730 | 194 130 |
 <!-- /tableau -->
 
 <!-- p. 194 -->
@@ -9321,13 +9321,13 @@ Tableau de financement abrégé (en milliers d’euros)
 
 Avertissement
 
-<!-- tableau id=p279-t182 pages=279 unite="(en milliers d’euros)" -->
+<!-- tableau id=p279-t182 pages=279 unite="(en milliers d’euros)" lignes=Prévision|Consommation -->
 Les dépenses 2013 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
 
-| Destination Prévision Consommation | Personnel | Fonctionnement | Intervention | Investissement | Total |
-| --- | --- | --- | --- | --- | --- |
-| Total | 10 981 | 2 148 |  | 1 420 | 14 549 |
-|  | 10 811 | 2 231 |  | 1 003 | 14 045 |
+| Destination |  | Personnel | Fonctionnement | Intervention | Investissement | Total |
+| --- | --- | --- | --- | --- | --- | --- |
+| Total | Prévision | 10 981 | 2 148 |  | 1 420 | 14 549 |
+| + | Consommation | 10 811 | 2 231 |  | 1 003 | 14 045 |
 <!-- /tableau -->
 
 #### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -9427,13 +9427,13 @@ Le montant des autres subventions intègre la subvention versée par le CROUS po
 
 Avertissement
 
-<!-- tableau id=p281-t452 pages=281 unite="(en milliers d’euros)" -->
+<!-- tableau id=p281-t452 pages=281 unite="(en milliers d’euros)" lignes=Prévision|Consommation -->
 Les dépenses 2013 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
 
-| Destination Prévision Consommation | Personnel | Fonctionnement | Intervention | Investissement | Total |
-| --- | --- | --- | --- | --- | --- |
-| Total | 18 616 | 7 229 |  | 5 133 | 30 978 |
-|  | 17 873 | 7 076 |  | 4 217 | 29 166 |
+| Destination |  | Personnel | Fonctionnement | Intervention | Investissement | Total |
+| --- | --- | --- | --- | --- | --- | --- |
+| Total | Prévision | 18 616 | 7 229 |  | 5 133 | 30 978 |
+| + | Consommation | 17 873 | 7 076 |  | 4 217 | 29 166 |
 <!-- /tableau -->
 
 #### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -9631,13 +9631,13 @@ Tableau de financement abrégé (en milliers d’euros)
 
 Avertissement
 
-<!-- tableau id=p286-t399 pages=286 unite="(en milliers d’euros)" -->
+<!-- tableau id=p286-t399 pages=286 unite="(en milliers d’euros)" lignes=Prévision|Consommation -->
 Les dépenses 2013 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
 
-| Destination Prévision Consommation | Personnel | Fonctionnement | Intervention | Investissement | Total |
-| --- | --- | --- | --- | --- | --- |
-| Total | 26 667 | 28 062 | 45 | 6 087 | 60 861 |
-|  | 26 719 | 31 909 | 2 460 | 7 598 | 68 686 |
+| Destination |  | Personnel | Fonctionnement | Intervention | Investissement | Total |
+| --- | --- | --- | --- | --- | --- | --- |
+| Total | Prévision | 26 667 | 28 062 | 45 | 6 087 | 60 861 |
+| + | Consommation | 26 719 | 31 909 | 2 460 | 7 598 | 68 686 |
 <!-- /tableau -->
 
 Les dépenses d’intervention correspondent notamment aux aides à mobilité des élèves (1,3 M€) et à l’allocation études spécialisées (AES) (248 k€).
@@ -10228,13 +10228,13 @@ Tableau de financement abrégé (en milliers d’euros)
 
 Avertissement
 
-<!-- tableau id=p300-t690 pages=300 unite="(en milliers d’euros)" -->
+<!-- tableau id=p300-t690 pages=300 unite="(en milliers d’euros)" lignes=Prévision|Consommation -->
 Les dépenses 2013 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
 
-| Destination Prévision Consommation | Personnel | Fonctionnement | Intervention | Investissement | Total |
-| --- | --- | --- | --- | --- | --- |
-| Total | 8 191 | 2 767 |  | 453 | 11 411 |
-|  | 7 797 | 2 357 |  | -81 | 10 073 |
+| Destination |  | Personnel | Fonctionnement | Intervention | Investissement | Total |
+| --- | --- | --- | --- | --- | --- | --- |
+| Total | Prévision | 8 191 | 2 767 |  | 453 | 11 411 |
+| + | Consommation | 7 797 | 2 357 |  | -81 | 10 073 |
 <!-- /tableau -->
 
 <!-- p. 301 -->

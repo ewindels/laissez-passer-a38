@@ -1570,28 +1570,28 @@ Les crédits du présent programme permettent d’honorer les engagements du pro
 
 ##### AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p055-t263 pages=55 -->
+<!-- tableau id=p055-t263 pages=55 lignes="LFI 2022|PLF 2023" -->
 AUTORISATIONS D'ENGAGEMENT
 
-| Action / Sous-action LFI 2022 PLF 2023 | Titre 7 Dépenses d’opérations financières | FdC et AdP attendus |
-| --- | --- | --- |
-| 01 – Renforcement des fonds propres de l'Agence française de développement | 190 000 000 | 0 |
-|  | 150 000 000 | 0 |
-| Totaux | 190 000 000 | 0 |
-|  | 150 000 000 | 0 |
+| Action / Sous-action |  | Titre 7 Dépenses d’opérations financières | FdC et AdP attendus |
+| --- | --- | --- | --- |
+| 01 – Renforcement des fonds propres de l'Agence française de développement | LFI 2022 | 190 000 000 | 0 |
+| + | PLF 2023 | 150 000 000 | 0 |
+| Totaux | LFI 2022 | 190 000 000 | 0 |
+| + | PLF 2023 | 150 000 000 | 0 |
 <!-- /tableau -->
 
 ##### CRÉDITS DE PAIEMENTS
 
-<!-- tableau id=p055-t398 pages=55 -->
+<!-- tableau id=p055-t398 pages=55 lignes="LFI 2022|PLF 2023" -->
 CRÉDITS DE PAIEMENTS
 
-| Action / Sous-action LFI 2022 PLF 2023 | Titre 7 Dépenses d’opérations financières | FdC et AdP attendus |
-| --- | --- | --- |
-| 01 – Renforcement des fonds propres de l'Agence française de développement | 190 000 000 | 0 |
-|  | 150 000 000 | 0 |
-| Totaux | 190 000 000 | 0 |
-|  | 150 000 000 | 0 |
+| Action / Sous-action |  | Titre 7 Dépenses d’opérations financières | FdC et AdP attendus |
+| --- | --- | --- | --- |
+| 01 – Renforcement des fonds propres de l'Agence française de développement | LFI 2022 | 190 000 000 | 0 |
+| + | PLF 2023 | 150 000 000 | 0 |
+| Totaux | LFI 2022 | 190 000 000 | 0 |
+| + | PLF 2023 | 150 000 000 | 0 |
 <!-- /tableau -->
 
 <!-- p. 56 -->
@@ -4350,24 +4350,24 @@ Ces actions de coopération et de développement ne seront pas comptabilisées e
 
 ##### AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p141-t263 pages=141 -->
+<!-- tableau id=p141-t263 pages=141 lignes="LFI 2022|PLF 2023" -->
 AUTORISATIONS D'ENGAGEMENT
 
-| Action / Sous-action LFI 2022 PLF 2023 | FdC et AdP attendus |
-| --- | --- |
-| Totaux | 0 |
-|  | 0 |
+| Action / Sous-action |  | FdC et AdP attendus |
+| --- | --- | --- |
+| Totaux | LFI 2022 | 0 |
+| + | PLF 2023 | 0 |
 <!-- /tableau -->
 
 ##### CRÉDITS DE PAIEMENTS
 
-<!-- tableau id=p141-t376 pages=141 -->
+<!-- tableau id=p141-t376 pages=141 lignes="LFI 2022|PLF 2023" -->
 CRÉDITS DE PAIEMENTS
 
-| Action / Sous-action LFI 2022 PLF 2023 | FdC et AdP attendus |
-| --- | --- |
-| Totaux | 0 |
-|  | 0 |
+| Action / Sous-action |  | FdC et AdP attendus |
+| --- | --- | --- |
+| Totaux | LFI 2022 | 0 |
+| + | PLF 2023 | 0 |
 <!-- /tableau -->
 
 <!-- p. 142 -->

@@ -437,7 +437,8 @@ S’agissant de l’action de l’inspection du travail, le PNA 2020-2022 arrive
 | + | PLF 2023 | 6 211 287 877 | -9,14 % |  | 6 004 219 094 | -8,14 % |  |
 | + | Prévision indicative 2024 | 6 414 549 494 | \+3,27 % |  | 6 296 756 054 | \+4,87 % |  |
 | + | Prévision indicative 2025 | 6 527 229 887 | \+1,76 % |  | 6 441 837 995 | \+2,30 % |  |
-| Titre 7 – Dépenses d’opérations financières | LFI 2022 | 14 000 000 | -100,00 % |  | 14 000 000 | -100,00 % |  |
+| Titre 7 – Dépenses d’opérations financières | LFI 2022 | 14 000 000 |  |  | 14 000 000 |  |  |
+| + | PLF 2023 |  | -100,00 % |  |  | -100,00 % |  |
 | 103 – Accompagnement des mutations économiques et développement de l'emploi | LFI 2022 | 6 964 658 199 |  | 1 684 000 000 | 6 084 924 756 |  | 1 684 000 000 |
 | + | PLF 2023 | 11 898 191 930 | \+70,84 % | 800 000 000 | 12 652 360 273 | \+107,93 % | 400 000 000 |
 | + | Prévision indicative 2024 | 8 458 405 924 | -28,91 % |  | 8 674 126 932 | -31,44 % |  |

@@ -397,7 +397,8 @@ Le « taux d’éloignement à l’issue d’un placement en CRA » comptabili
 | + | PLF 2024 | 174 553 376 | \+28,87 % | 10 675 893 | 174 553 376 | \+28,87 % | 10 675 893 |
 | 14 – Accès à la nationalité française | LFI 2023 | 1 069 981 |  |  | 1 123 413 |  |  |
 | + | PLF 2024 | 1 364 409 | \+27,52 % |  | 1 311 966 | \+16,78 % |  |
-| 15 – Accompagnement des réfugiés | LFI 2023 | 121 950 396 | -100,00 % | 48 306 888 | 121 950 396 | -100,00 % | 48 306 888 |
+| 15 – Accompagnement des réfugiés | LFI 2023 | 121 950 396 |  | 48 306 888 | 121 950 396 |  | 48 306 888 |
+| + | PLF 2024 |  | -100,00 % |  |  | -100,00 % |  |
 | 16 – Accompagnement des foyers de travailleurs migrants | LFI 2023 | 11 321 919 |  |  | 11 321 919 |  |  |
 | + | PLF 2024 | 9 300 000 | -17,86 % |  | 9 300 000 | -17,86 % |  |
 | Totaux | LFI 2023 | 2 674 824 290 |  | 201 623 569 | 2 009 102 104 |  | 201 623 569 |

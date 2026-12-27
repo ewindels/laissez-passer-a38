@@ -1177,28 +1177,28 @@ Le ratio ACO/DIF du PVe pour les services de l’État (98,2 %) est supérieur �
 
 ##### AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p044-t267 pages=44 -->
+<!-- tableau id=p044-t267 pages=44 lignes="LFI 2025|PLF 2026" -->
 AUTORISATIONS D'ENGAGEMENT
 
-| Action / Sous-action LFI 2025 PLF 2026 | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Total | FdC et AdP attendus |
-| --- | --- | --- | --- | --- |
-| 01 – Déploiement du procès-verbal électronique | 25 180 665 | 1 000 000 | 26 180 665 | 0 |
-|  | 25 180 665 | 1 000 000 | 26 180 665 | 0 |
-| Totaux | 25 180 665 | 1 000 000 | 26 180 665 | 0 |
-|  | 25 180 665 | 1 000 000 | 26 180 665 | 0 |
+| Action / Sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Total | FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- |
+| 01 – Déploiement du procès-verbal électronique | LFI 2025 | 25 180 665 | 1 000 000 | 26 180 665 | 0 |
+| + | PLF 2026 | 25 180 665 | 1 000 000 | 26 180 665 | 0 |
+| Totaux | LFI 2025 | 25 180 665 | 1 000 000 | 26 180 665 | 0 |
+| + | PLF 2026 | 25 180 665 | 1 000 000 | 26 180 665 | 0 |
 <!-- /tableau -->
 
 ##### CREDITS DE PAIEMENTS
 
-<!-- tableau id=p044-t398 pages=44 -->
+<!-- tableau id=p044-t398 pages=44 lignes="LFI 2025|PLF 2026" -->
 CREDITS DE PAIEMENTS
 
-| Action / Sous-action LFI 2025 PLF 2026 | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Total | FdC et AdP attendus |
-| --- | --- | --- | --- | --- |
-| 01 – Déploiement du procès-verbal électronique | 25 180 665 | 1 000 000 | 26 180 665 | 0 |
-|  | 25 180 665 | 1 000 000 | 26 180 665 | 0 |
-| Totaux | 25 180 665 | 1 000 000 | 26 180 665 | 0 |
-|  | 25 180 665 | 1 000 000 | 26 180 665 | 0 |
+| Action / Sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Total | FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- |
+| 01 – Déploiement du procès-verbal électronique | LFI 2025 | 25 180 665 | 1 000 000 | 26 180 665 | 0 |
+| + | PLF 2026 | 25 180 665 | 1 000 000 | 26 180 665 | 0 |
+| Totaux | LFI 2025 | 25 180 665 | 1 000 000 | 26 180 665 | 0 |
+| + | PLF 2026 | 25 180 665 | 1 000 000 | 26 180 665 | 0 |
 <!-- /tableau -->
 
 <!-- p. 45 -->
@@ -1552,7 +1552,7 @@ Les emplois hors plafond financés sur recettes propres s’élèvent à 15 ETPT
 
 <!-- p. 57 -->
 
-PROGRAMME 754 : Contribution à l'équipement des collectivités territoriales pour l'amélioration des transports en commun, de la sécurité et de la circulation routières
+# PROGRAMME 754 : Contribution à l'équipement des collectivités territoriales pour l'amélioration des transports en commun, de la sécurité et de la circulation routières
 
 <!-- p. 58 -->
 <!-- entete-page: 58 PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers -->
@@ -1584,28 +1584,28 @@ La mise en place d’une politique efficiente en matière de sécurité routièr
 
 ##### AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p059-t267 pages=59 -->
+<!-- tableau id=p059-t267 pages=59 lignes="LFI 2025|PLF 2026" -->
 AUTORISATIONS D'ENGAGEMENT
 
-| Action / Sous-action LFI 2025 PLF 2026 | Titre 6 Dépenses d’intervention | FdC et AdP attendus |
-| --- | --- | --- |
-| 01 – Contribution à l'équipement des collectivités territoriales pour l'amélioration des transports en commun, de la sécurité et de la circulation routières | 776 777 533 | 0 |
-|  | 806 735 047 | 0 |
-| Totaux | 776 777 533 | 0 |
-|  | 806 735 047 | 0 |
+| Action / Sous-action |  | Titre 6 Dépenses d’intervention | FdC et AdP attendus |
+| --- | --- | --- | --- |
+| 01 – Contribution à l'équipement des collectivités territoriales pour l'amélioration des transports en commun, de la sécurité et de la circulation routières | LFI 2025 | 776 777 533 | 0 |
+| + | PLF 2026 | 806 735 047 | 0 |
+| Totaux | LFI 2025 | 776 777 533 | 0 |
+| + | PLF 2026 | 806 735 047 | 0 |
 <!-- /tableau -->
 
 ##### CREDITS DE PAIEMENTS
 
-<!-- tableau id=p059-t398 pages=59 -->
+<!-- tableau id=p059-t398 pages=59 lignes="LFI 2025|PLF 2026" -->
 CREDITS DE PAIEMENTS
 
-| Action / Sous-action LFI 2025 PLF 2026 | Titre 6 Dépenses d’intervention | FdC et AdP attendus |
-| --- | --- | --- |
-| 01 – Contribution à l'équipement des collectivités territoriales pour l'amélioration des transports en commun, de la sécurité et de la circulation routières | 776 777 533 | 0 |
-|  | 806 735 047 | 0 |
-| Totaux | 776 777 533 | 0 |
-|  | 806 735 047 | 0 |
+| Action / Sous-action |  | Titre 6 Dépenses d’intervention | FdC et AdP attendus |
+| --- | --- | --- | --- |
+| 01 – Contribution à l'équipement des collectivités territoriales pour l'amélioration des transports en commun, de la sécurité et de la circulation routières | LFI 2025 | 776 777 533 | 0 |
+| + | PLF 2026 | 806 735 047 | 0 |
+| Totaux | LFI 2025 | 776 777 533 | 0 |
+| + | PLF 2026 | 806 735 047 | 0 |
 <!-- /tableau -->
 
 <!-- p. 60 -->
@@ -1755,28 +1755,28 @@ Le programme 755 « Désendettement de l’État » retrace la part du produit d
 
 ##### AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p067-t267 pages=67 -->
+<!-- tableau id=p067-t267 pages=67 lignes="LFI 2025|PLF 2026" -->
 AUTORISATIONS D'ENGAGEMENT
 
-| Action / Sous-action LFI 2025 PLF 2026 | Titre 3 Dépenses de fonctionnement | FdC et AdP attendus |
-| --- | --- | --- |
-| 01 – Désendettement de l'État | 724 878 191 | 0 |
-|  | 751 444 288 | 0 |
-| Totaux | 724 878 191 | 0 |
-|  | 751 444 288 | 0 |
+| Action / Sous-action |  | Titre 3 Dépenses de fonctionnement | FdC et AdP attendus |
+| --- | --- | --- | --- |
+| 01 – Désendettement de l'État | LFI 2025 | 724 878 191 | 0 |
+| + | PLF 2026 | 751 444 288 | 0 |
+| Totaux | LFI 2025 | 724 878 191 | 0 |
+| + | PLF 2026 | 751 444 288 | 0 |
 <!-- /tableau -->
 
 ##### CREDITS DE PAIEMENTS
 
-<!-- tableau id=p067-t398 pages=67 -->
+<!-- tableau id=p067-t398 pages=67 lignes="LFI 2025|PLF 2026" -->
 CREDITS DE PAIEMENTS
 
-| Action / Sous-action LFI 2025 PLF 2026 | Titre 3 Dépenses de fonctionnement | FdC et AdP attendus |
-| --- | --- | --- |
-| 01 – Désendettement de l'État | 724 878 191 | 0 |
-|  | 751 444 288 | 0 |
-| Totaux | 724 878 191 | 0 |
-|  | 751 444 288 | 0 |
+| Action / Sous-action |  | Titre 3 Dépenses de fonctionnement | FdC et AdP attendus |
+| --- | --- | --- | --- |
+| 01 – Désendettement de l'État | LFI 2025 | 724 878 191 | 0 |
+| + | PLF 2026 | 751 444 288 | 0 |
+| Totaux | LFI 2025 | 724 878 191 | 0 |
+| + | PLF 2026 | 751 444 288 | 0 |
 <!-- /tableau -->
 
 <!-- p. 68 -->

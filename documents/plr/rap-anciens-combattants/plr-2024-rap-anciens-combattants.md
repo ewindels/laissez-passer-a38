@@ -2400,13 +2400,13 @@ SYNTHESE ACTION 03
 
 #### ACTION 07 – Actions en faveur des rapatriés
 
-<!-- tableau id=p062-t307 pages=62 -->
+<!-- tableau id=p062-t307 pages=62 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 07 – Actions en faveur des rapatriés
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 07 – Actions en faveur des rapatriés |  | 112 202 301 | 112 202 301 |  | 112 202 301 | 112 202 301 |
-|  |  | 109 694 301 | 109 694 301 |  | 109 694 301 | 109 694 301 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 07 – Actions en faveur des rapatriés | Prévision LFI y.c. FdC et AdP |  | 112 202 301 | 112 202 301 |  | 112 202 301 | 112 202 301 |
+| + | Réalisation |  | 109 694 301 | 109 694 301 |  | 109 694 301 | 109 694 301 |
 <!-- /tableau -->
 
 ##### PRINCIPALES MESURES DE L’ANNEE
@@ -2512,13 +2512,13 @@ CONTRIBUTION AU PLAN DE RELANCE
 
 #### ACTION 08 – Liens armées-jeunesse
 
-<!-- tableau id=p065-t167 pages=65 -->
+<!-- tableau id=p065-t167 pages=65 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 08 – Liens armées-jeunesse
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 08 – Liens armées-jeunesse |  | 47 734 874 | 47 734 874 |  | 47 734 874 | 47 734 874 |
-|  |  | 36 949 900 | 36 949 900 |  | 34 848 622 | 34 848 622 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 08 – Liens armées-jeunesse | Prévision LFI y.c. FdC et AdP |  | 47 734 874 | 47 734 874 |  | 47 734 874 | 47 734 874 |
+| + | Réalisation |  | 36 949 900 | 36 949 900 |  | 34 848 622 | 34 848 622 |
 <!-- /tableau -->
 
 ##### PRINCIPALES MESURES DE L’ANNEE

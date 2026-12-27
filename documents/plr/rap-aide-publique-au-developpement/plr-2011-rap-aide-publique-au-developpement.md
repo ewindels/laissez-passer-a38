@@ -4804,13 +4804,13 @@ Le prélèvement sur le fonds de roulement s’établit à 85 K€ en exécution
 
 ##### DÉPENSES 2011 DE L’OPÉRATEUR PAR DESTINATION
 
-<!-- tableau id=p131-t179 pages=131 unite="(en milliers d’euros)" -->
+<!-- tableau id=p131-t179 pages=131 unite="(en milliers d’euros)" lignes=Prévision|Consommation -->
 Avertissement : Les dépenses 2011 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
 
-| Destination Prévision Consommation | Personnel | Fonctionnement | Intervention | Investissement | Total |
-| --- | --- | --- | --- | --- | --- |
-| Programmes 209 et 124 | 1 926 | 991 | 10 766 | 51 | 13 734 |
-|  | 1 789 | 857 | 7 651 | 84 | 10 381 |
+| Destination |  | Personnel | Fonctionnement | Intervention | Investissement | Total |
+| --- | --- | --- | --- | --- | --- | --- |
+| Programmes 209 et 124 | Prévision | 1 926 | 991 | 10 766 | 51 | 13 734 |
+| + | Consommation | 1 789 | 857 | 7 651 | 84 | 10 381 |
 <!-- /tableau -->
 
 Les charges non décaissables (compte 68) ont été déduites du fonctionnement pour un montant de 60 K€ en prévision et 55 K€ en exécution (compte 6811) et de l’intervention pour un montant de 1 274 k€ en exécution (0 k€ en prévision).
@@ -4918,13 +4918,13 @@ Les données indiquées dans le PAP 2012 présentaient une erreur matérielle en
 
 ##### DÉPENSES 2011 DE L’OPÉRATEUR PAR DESTINATION
 
-<!-- tableau id=p134-t204 pages=134 unite="(en milliers d’euros)" -->
+<!-- tableau id=p134-t204 pages=134 unite="(en milliers d’euros)" lignes=Prévision|Consommation -->
 Avertissement : Les dépenses 2011 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
 
-| Destination Prévision Consommation | Personnel | Fonctionnement | Intervention | Investissement | Total |
-| --- | --- | --- | --- | --- | --- |
-| programme 209 | 525 | 220 | 14 094 | 50 | 14 889 |
-|  | 424 | 232 | 9 370 | 946 | 10 972 |
+| Destination |  | Personnel | Fonctionnement | Intervention | Investissement | Total |
+| --- | --- | --- | --- | --- | --- | --- |
+| programme 209 | Prévision | 525 | 220 | 14 094 | 50 | 14 889 |
+| + | Consommation | 424 | 232 | 9 370 | 946 | 10 972 |
 <!-- /tableau -->
 
 En BP 2011, le montant des charges non décaissables s’élevait à 10 k€. En réalisation 2011, ce montant s’élève à 430k€ pour les dotations aux amortissements et 1 327k€ de provisions, soit 1 757k€.

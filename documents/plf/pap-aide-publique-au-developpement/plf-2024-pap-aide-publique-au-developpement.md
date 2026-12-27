@@ -1622,28 +1622,28 @@ Les crédits du présent programme permettent d’honorer les engagements du pro
 
 ##### AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p057-t265 pages=57 -->
+<!-- tableau id=p057-t265 pages=57 lignes="LFI 2023|PLF 2024" -->
 AUTORISATIONS D'ENGAGEMENT
 
-| Action / Sous-action LFI 2023 PLF 2024 | Titre 7 Dépenses d’opérations financières | FdC et AdP attendus |
-| --- | --- | --- |
-| 01 – Renforcement des fonds propres de l'Agence française de développement | 150 000 000 | 0 |
-|  | 150 000 000 | 0 |
-| Totaux | 150 000 000 | 0 |
-|  | 150 000 000 | 0 |
+| Action / Sous-action |  | Titre 7 Dépenses d’opérations financières | FdC et AdP attendus |
+| --- | --- | --- | --- |
+| 01 – Renforcement des fonds propres de l'Agence française de développement | LFI 2023 | 150 000 000 | 0 |
+| + | PLF 2024 | 150 000 000 | 0 |
+| Totaux | LFI 2023 | 150 000 000 | 0 |
+| + | PLF 2024 | 150 000 000 | 0 |
 <!-- /tableau -->
 
 ##### CRÉDITS DE PAIEMENTS
 
-<!-- tableau id=p057-t401 pages=57 -->
+<!-- tableau id=p057-t401 pages=57 lignes="LFI 2023|PLF 2024" -->
 CRÉDITS DE PAIEMENTS
 
-| Action / Sous-action LFI 2023 PLF 2024 | Titre 7 Dépenses d’opérations financières | FdC et AdP attendus |
-| --- | --- | --- |
-| 01 – Renforcement des fonds propres de l'Agence française de développement | 150 000 000 | 0 |
-|  | 150 000 000 | 0 |
-| Totaux | 150 000 000 | 0 |
-|  | 150 000 000 | 0 |
+| Action / Sous-action |  | Titre 7 Dépenses d’opérations financières | FdC et AdP attendus |
+| --- | --- | --- | --- |
+| 01 – Renforcement des fonds propres de l'Agence française de développement | LFI 2023 | 150 000 000 | 0 |
+| + | PLF 2024 | 150 000 000 | 0 |
+| Totaux | LFI 2023 | 150 000 000 | 0 |
+| + | PLF 2024 | 150 000 000 | 0 |
 <!-- /tableau -->
 
 <!-- p. 58 -->
@@ -4507,28 +4507,28 @@ Elle précise que les produits correspondants « financent des actions de coop�
 
 ##### AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p150-t265 pages=150 -->
+<!-- tableau id=p150-t265 pages=150 lignes="LFI 2023|PLF 2024" -->
 AUTORISATIONS D'ENGAGEMENT
 
-| Action / Sous-action LFI 2023 PLF 2024 | Titre 6 Dépenses d’intervention | FdC et AdP attendus |
-| --- | --- | --- |
-| 01 – BMA_Coopération bilatérale | 0 | 0 |
-|  | 6 100 806 | 0 |
-| Totaux | 0 | 0 |
-|  | 6 100 806 | 0 |
+| Action / Sous-action |  | Titre 6 Dépenses d’intervention | FdC et AdP attendus |
+| --- | --- | --- | --- |
+| 01 – BMA_Coopération bilatérale | LFI 2023 | 0 | 0 |
+| + | PLF 2024 | 6 100 806 | 0 |
+| Totaux | LFI 2023 | 0 | 0 |
+| + | PLF 2024 | 6 100 806 | 0 |
 <!-- /tableau -->
 
 ##### CRÉDITS DE PAIEMENTS
 
-<!-- tableau id=p150-t401 pages=150 -->
+<!-- tableau id=p150-t401 pages=150 lignes="LFI 2023|PLF 2024" -->
 CRÉDITS DE PAIEMENTS
 
-| Action / Sous-action LFI 2023 PLF 2024 | Titre 6 Dépenses d’intervention | FdC et AdP attendus |
-| --- | --- | --- |
-| 01 – BMA_Coopération bilatérale | 0 | 0 |
-|  | 6 100 806 | 0 |
-| Totaux | 0 | 0 |
-|  | 6 100 806 | 0 |
+| Action / Sous-action |  | Titre 6 Dépenses d’intervention | FdC et AdP attendus |
+| --- | --- | --- | --- |
+| 01 – BMA_Coopération bilatérale | LFI 2023 | 0 | 0 |
+| + | PLF 2024 | 6 100 806 | 0 |
+| Totaux | LFI 2023 | 0 | 0 |
+| + | PLF 2024 | 6 100 806 | 0 |
 <!-- /tableau -->
 
 <!-- p. 151 -->

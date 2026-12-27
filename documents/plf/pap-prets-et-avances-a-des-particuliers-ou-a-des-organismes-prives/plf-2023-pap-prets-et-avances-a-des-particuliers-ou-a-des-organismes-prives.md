@@ -306,10 +306,10 @@ La quatrième section comporte une unique action : « Avances remboursables et
 | + | PLF 2023 | 75 000 000 |  |  | 75 000 000 |  |  |
 | 01 – Prêts pour le développement économique et social | LFI 2022 | 75 000 000 |  |  | 75 000 000 |  |  |
 | + | PLF 2023 | 75 000 000 |  |  | 75 000 000 |  |  |
-| 878 – Soutien à la filière nickel en Nouvelle | PLF 2023 | 220 000 000 |  |  | 220 000 000 |  |  |
-| Calédonie | LFI 2022 |  | -100,00 % |  |  | -100,00 % |  |
-| 01 – Soutien à la filière nickel en Nouvelle- | PLF 2023 | 220 000 000 |  |  | 220 000 000 |  |  |
-| Calédonie | LFI 2022 |  | -100,00 % |  |  | -100,00 % |  |
+| 878 – Soutien à la filière nickel en Nouvelle Calédonie | LFI 2022 | 220 000 000 |  |  | 220 000 000 |  |  |
+| + | PLF 2023 |  | -100,00 % |  |  | -100,00 % |  |
+| 01 – Soutien à la filière nickel en Nouvelle- Calédonie | LFI 2022 | 220 000 000 |  |  | 220 000 000 |  |  |
+| + | PLF 2023 |  | -100,00 % |  |  | -100,00 % |  |
 | 876 – Prêts octroyés dans le cadre des programmes des investissements d'avenir | LFI 2022 |  |  |  | 32 000 000 |  |  |
 | + | PLF 2023 |  |  |  | 31 000 000 | -3,12 % |  |
 | 01 – Prêts octroyés dans le cadre des programmes des investissements d'avenir | LFI 2022 |  |  |  | 32 000 000 |  |  |
@@ -348,7 +348,8 @@ La quatrième section comporte une unique action : « Avances remboursables et
 | + | Prévision indicative 2025 | 75 000 000 |  |  | 75 000 000 |  |  |
 | 878 – Soutien à la filière nickel en Nouvelle Calédonie | LFI 2022 | 220 000 000 |  |  | 220 000 000 |  |  |
 | + | PLF 2023 |  | -100,00 % |  |  | -100,00 % |  |
-| › Titre 7 – Dépenses d’opérations financières | LFI 2022 | 220 000 000 | -100,00 % |  | 220 000 000 | -100,00 % |  |
+| › Titre 7 – Dépenses d’opérations financières | LFI 2022 | 220 000 000 |  |  | 220 000 000 |  |  |
+| + | PLF 2023 |  | -100,00 % |  |  | -100,00 % |  |
 | 876 – Prêts octroyés dans le cadre des programmes des investissements d'avenir | LFI 2022 |  |  |  | 32 000 000 |  |  |
 | + | PLF 2023 |  |  |  | 31 000 000 | -3,12 % |  |
 | + | Prévision indicative 2024 |  |  |  | 11 000 000 | -64,52 % |  |
@@ -429,28 +430,28 @@ Afin de faciliter la prise de fonctions des agents de l’État servant à l’�
 
 ##### AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p017-t263 pages=17 -->
+<!-- tableau id=p017-t263 pages=17 lignes="LFI 2022|PLF 2023" -->
 AUTORISATIONS D'ENGAGEMENT
 
-| Action / Sous-action LFI 2022 PLF 2023 | Titre 7 Dépenses d’opérations financières | FdC et AdP attendus |
-| --- | --- | --- |
-| 04 – Avances aux agents de l'État à l'étranger pour la prise en location d'un logement | 50 000 | 0 |
-|  | 50 000 | 0 |
-| Totaux | 50 000 | 0 |
-|  | 50 000 | 0 |
+| Action / Sous-action |  | Titre 7 Dépenses d’opérations financières | FdC et AdP attendus |
+| --- | --- | --- | --- |
+| 04 – Avances aux agents de l'État à l'étranger pour la prise en location d'un logement | LFI 2022 | 50 000 | 0 |
+| + | PLF 2023 | 50 000 | 0 |
+| Totaux | LFI 2022 | 50 000 | 0 |
+| + | PLF 2023 | 50 000 | 0 |
 <!-- /tableau -->
 
 ##### CRÉDITS DE PAIEMENTS
 
-<!-- tableau id=p017-t398 pages=17 -->
+<!-- tableau id=p017-t398 pages=17 lignes="LFI 2022|PLF 2023" -->
 CRÉDITS DE PAIEMENTS
 
-| Action / Sous-action LFI 2022 PLF 2023 | Titre 7 Dépenses d’opérations financières | FdC et AdP attendus |
-| --- | --- | --- |
-| 04 – Avances aux agents de l'État à l'étranger pour la prise en location d'un logement | 50 000 | 0 |
-|  | 50 000 | 0 |
-| Totaux | 50 000 | 0 |
-|  | 50 000 | 0 |
+| Action / Sous-action |  | Titre 7 Dépenses d’opérations financières | FdC et AdP attendus |
+| --- | --- | --- | --- |
+| 04 – Avances aux agents de l'État à l'étranger pour la prise en location d'un logement | LFI 2022 | 50 000 | 0 |
+| + | PLF 2023 | 50 000 | 0 |
+| Totaux | LFI 2022 | 50 000 | 0 |
+| + | PLF 2023 | 50 000 | 0 |
 <!-- /tableau -->
 
 <!-- p. 18 -->
@@ -736,28 +737,28 @@ L’objectif fixé à 70 % traduit à la fois la volonté de renforcer la séle
 
 ##### AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p028-t263 pages=28 -->
+<!-- tableau id=p028-t263 pages=28 lignes="LFI 2022|PLF 2023" -->
 AUTORISATIONS D'ENGAGEMENT
 
-| Action / Sous-action LFI 2022 PLF 2023 | Titre 7 Dépenses d’opérations financières | FdC et AdP attendus |
-| --- | --- | --- |
-| 01 – Prêts pour le développement économique et social | 75 000 000 | 0 |
-|  | 75 000 000 | 0 |
-| Totaux | 75 000 000 | 0 |
-|  | 75 000 000 | 0 |
+| Action / Sous-action |  | Titre 7 Dépenses d’opérations financières | FdC et AdP attendus |
+| --- | --- | --- | --- |
+| 01 – Prêts pour le développement économique et social | LFI 2022 | 75 000 000 | 0 |
+| + | PLF 2023 | 75 000 000 | 0 |
+| Totaux | LFI 2022 | 75 000 000 | 0 |
+| + | PLF 2023 | 75 000 000 | 0 |
 <!-- /tableau -->
 
 ##### CRÉDITS DE PAIEMENTS
 
-<!-- tableau id=p028-t398 pages=28 -->
+<!-- tableau id=p028-t398 pages=28 lignes="LFI 2022|PLF 2023" -->
 CRÉDITS DE PAIEMENTS
 
-| Action / Sous-action LFI 2022 PLF 2023 | Titre 7 Dépenses d’opérations financières | FdC et AdP attendus |
-| --- | --- | --- |
-| 01 – Prêts pour le développement économique et social | 75 000 000 | 0 |
-|  | 75 000 000 | 0 |
-| Totaux | 75 000 000 | 0 |
-|  | 75 000 000 | 0 |
+| Action / Sous-action |  | Titre 7 Dépenses d’opérations financières | FdC et AdP attendus |
+| --- | --- | --- | --- |
+| 01 – Prêts pour le développement économique et social | LFI 2022 | 75 000 000 | 0 |
+| + | PLF 2023 | 75 000 000 | 0 |
+| Totaux | LFI 2022 | 75 000 000 | 0 |
+| + | PLF 2023 | 75 000 000 | 0 |
 <!-- /tableau -->
 
 <!-- p. 29 -->
@@ -948,24 +949,24 @@ Ce programme a pour objectif de fournir les crédits nécessaires à l’amorça
 
 ##### AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p037-t263 pages=37 -->
+<!-- tableau id=p037-t263 pages=37 lignes="LFI 2022|PLF 2023" -->
 AUTORISATIONS D'ENGAGEMENT
 
-| Action / Sous-action LFI 2022 PLF 2023 | FdC et AdP attendus |
-| --- | --- |
-| Totaux | 0 |
-|  | 0 |
+| Action / Sous-action |  | FdC et AdP attendus |
+| --- | --- | --- |
+| Totaux | LFI 2022 | 0 |
+| + | PLF 2023 | 0 |
 <!-- /tableau -->
 
 ##### CRÉDITS DE PAIEMENTS
 
-<!-- tableau id=p037-t376 pages=37 -->
+<!-- tableau id=p037-t376 pages=37 lignes="LFI 2022|PLF 2023" -->
 CRÉDITS DE PAIEMENTS
 
-| Action / Sous-action LFI 2022 PLF 2023 | FdC et AdP attendus |
-| --- | --- |
-| Totaux | 0 |
-|  | 0 |
+| Action / Sous-action |  | FdC et AdP attendus |
+| --- | --- | --- |
+| Totaux | LFI 2022 | 0 |
+| + | PLF 2023 | 0 |
 <!-- /tableau -->
 
 <!-- p. 38 -->
@@ -1101,28 +1102,28 @@ Le programme 878 contribue à soutenir les activités de la filière nickel en N
 
 ##### AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p045-t263 pages=45 -->
+<!-- tableau id=p045-t263 pages=45 lignes="LFI 2022|PLF 2023" -->
 AUTORISATIONS D'ENGAGEMENT
 
-| Action / Sous-action LFI 2022 PLF 2023 | Titre 7 Dépenses d’opérations financières | FdC et AdP attendus |
-| --- | --- | --- |
-| 01 – Soutien à la filière nickel en Nouvelle-Calédonie | 220 000 000 | 0 |
-|  | 0 | 0 |
-| Totaux | 220 000 000 | 0 |
-|  | 0 | 0 |
+| Action / Sous-action |  | Titre 7 Dépenses d’opérations financières | FdC et AdP attendus |
+| --- | --- | --- | --- |
+| 01 – Soutien à la filière nickel en Nouvelle-Calédonie | LFI 2022 | 220 000 000 | 0 |
+| + | PLF 2023 | 0 | 0 |
+| Totaux | LFI 2022 | 220 000 000 | 0 |
+| + | PLF 2023 | 0 | 0 |
 <!-- /tableau -->
 
 ##### CRÉDITS DE PAIEMENTS
 
-<!-- tableau id=p045-t398 pages=45 -->
+<!-- tableau id=p045-t398 pages=45 lignes="LFI 2022|PLF 2023" -->
 CRÉDITS DE PAIEMENTS
 
-| Action / Sous-action LFI 2022 PLF 2023 | Titre 7 Dépenses d’opérations financières | FdC et AdP attendus |
-| --- | --- | --- |
-| 01 – Soutien à la filière nickel en Nouvelle-Calédonie | 220 000 000 | 0 |
-|  | 0 | 0 |
-| Totaux | 220 000 000 | 0 |
-|  | 0 | 0 |
+| Action / Sous-action |  | Titre 7 Dépenses d’opérations financières | FdC et AdP attendus |
+| --- | --- | --- | --- |
+| 01 – Soutien à la filière nickel en Nouvelle-Calédonie | LFI 2022 | 220 000 000 | 0 |
+| + | PLF 2023 | 0 | 0 |
+| Totaux | LFI 2022 | 220 000 000 | 0 |
+| + | PLF 2023 | 0 | 0 |
 <!-- /tableau -->
 
 <!-- p. 46 -->
@@ -1277,28 +1278,28 @@ Le soutien public à ce plan entraînera de nombreux effets positifs pour les é
 
 ##### AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p053-t263 pages=53 -->
+<!-- tableau id=p053-t263 pages=53 lignes="LFI 2022|PLF 2023" -->
 AUTORISATIONS D'ENGAGEMENT
 
-| Action / Sous-action LFI 2022 PLF 2023 | Titre 7 Dépenses d’opérations financières | FdC et AdP attendus |
-| --- | --- | --- |
-| 01 – Prêts octroyés dans le cadre des programmes des investissements d'avenir | 0 | 0 |
-|  | 0 | 0 |
-| Totaux | 0 | 0 |
-|  | 0 | 0 |
+| Action / Sous-action |  | Titre 7 Dépenses d’opérations financières | FdC et AdP attendus |
+| --- | --- | --- | --- |
+| 01 – Prêts octroyés dans le cadre des programmes des investissements d'avenir | LFI 2022 | 0 | 0 |
+| + | PLF 2023 | 0 | 0 |
+| Totaux | LFI 2022 | 0 | 0 |
+| + | PLF 2023 | 0 | 0 |
 <!-- /tableau -->
 
 ##### CRÉDITS DE PAIEMENTS
 
-<!-- tableau id=p053-t398 pages=53 -->
+<!-- tableau id=p053-t398 pages=53 lignes="LFI 2022|PLF 2023" -->
 CRÉDITS DE PAIEMENTS
 
-| Action / Sous-action LFI 2022 PLF 2023 | Titre 7 Dépenses d’opérations financières | FdC et AdP attendus |
-| --- | --- | --- |
-| 01 – Prêts octroyés dans le cadre des programmes des investissements d'avenir | 32 000 000 | 0 |
-|  | 31 000 000 | 0 |
-| Totaux | 32 000 000 | 0 |
-|  | 31 000 000 | 0 |
+| Action / Sous-action |  | Titre 7 Dépenses d’opérations financières | FdC et AdP attendus |
+| --- | --- | --- | --- |
+| 01 – Prêts octroyés dans le cadre des programmes des investissements d'avenir | LFI 2022 | 32 000 000 | 0 |
+| + | PLF 2023 | 31 000 000 | 0 |
+| Totaux | LFI 2022 | 32 000 000 | 0 |
+| + | PLF 2023 | 31 000 000 | 0 |
 <!-- /tableau -->
 
 <!-- p. 54 -->
@@ -1495,28 +1496,28 @@ Les implications financières de cette décision sont en cours d’instruction d
 
 ##### AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p062-t263 pages=62 -->
+<!-- tableau id=p062-t263 pages=62 lignes="LFI 2022|PLF 2023" -->
 AUTORISATIONS D'ENGAGEMENT
 
-| Action / Sous-action LFI 2022 PLF 2023 | Titre 7 Dépenses d’opérations financières | FdC et AdP attendus |
-| --- | --- | --- |
-| 01 – Prêts à la société concessionnaire de la liaison express entre Paris et l'aéroport Paris-Charles de | 0 | 0 |
-| › Gaulle | 200 000 000 | 0 |
-| Totaux | 0 | 0 |
-|  | 200 000 000 | 0 |
+| Action / Sous-action |  | Titre 7 Dépenses d’opérations financières | FdC et AdP attendus |
+| --- | --- | --- | --- |
+| 01 – Prêts à la société concessionnaire de la liaison express entre Paris et l'aéroport Paris-Charles de | PLF 2023 | 0 | 0 |
+| › Gaulle | PLF 2023 | 200 000 000 | 0 |
+| Totaux | LFI 2022 | 0 | 0 |
+| + | PLF 2023 | 200 000 000 | 0 |
 <!-- /tableau -->
 
 ##### CRÉDITS DE PAIEMENTS
 
-<!-- tableau id=p062-t398 pages=62 -->
+<!-- tableau id=p062-t398 pages=62 lignes="LFI 2022|PLF 2023" -->
 CRÉDITS DE PAIEMENTS
 
-| Action / Sous-action LFI 2022 PLF 2023 | Titre 7 Dépenses d’opérations financières | FdC et AdP attendus |
-| --- | --- | --- |
-| 01 – Prêts à la société concessionnaire de la liaison express entre Paris et l'aéroport Paris-Charles de | 383 000 000 | 0 |
-| › Gaulle | 388 400 000 | 0 |
-| Totaux | 383 000 000 | 0 |
-|  | 388 400 000 | 0 |
+| Action / Sous-action |  | Titre 7 Dépenses d’opérations financières | FdC et AdP attendus |
+| --- | --- | --- | --- |
+| 01 – Prêts à la société concessionnaire de la liaison express entre Paris et l'aéroport Paris-Charles de | PLF 2023 | 383 000 000 | 0 |
+| › Gaulle | PLF 2023 | 388 400 000 | 0 |
+| Totaux | LFI 2022 | 383 000 000 | 0 |
+| + | PLF 2023 | 388 400 000 | 0 |
 <!-- /tableau -->
 
 <!-- p. 63 -->
@@ -1933,24 +1934,24 @@ Pour l’exercice 2021, le nombre d’emplois soutenus (11 711) est inférieur 
 
 ##### AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p075-t263 pages=75 -->
+<!-- tableau id=p075-t263 pages=75 lignes="LFI 2022|PLF 2023" -->
 AUTORISATIONS D'ENGAGEMENT
 
-| Action / Sous-action LFI 2022 PLF 2023 | FdC et AdP attendus |
-| --- | --- |
-| Totaux | 0 |
-|  | 0 |
+| Action / Sous-action |  | FdC et AdP attendus |
+| --- | --- | --- |
+| Totaux | LFI 2022 | 0 |
+| + | PLF 2023 | 0 |
 <!-- /tableau -->
 
 ##### CRÉDITS DE PAIEMENTS
 
-<!-- tableau id=p075-t376 pages=75 -->
+<!-- tableau id=p075-t376 pages=75 lignes="LFI 2022|PLF 2023" -->
 CRÉDITS DE PAIEMENTS
 
-| Action / Sous-action LFI 2022 PLF 2023 | FdC et AdP attendus |
-| --- | --- |
-| Totaux | 0 |
-|  | 0 |
+| Action / Sous-action |  | FdC et AdP attendus |
+| --- | --- | --- |
+| Totaux | LFI 2022 | 0 |
+| + | PLF 2023 | 0 |
 <!-- /tableau -->
 
 <!-- p. 76 -->

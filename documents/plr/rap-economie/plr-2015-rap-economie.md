@@ -3383,15 +3383,15 @@ Tableau de financement abrégé (en milliers d’euros)
 
 Avertissement
 
-<!-- tableau id=p093-t182 pages=93 unite="(en milliers d’euros)" -->
+<!-- tableau id=p093-t182 pages=93 unite="(en milliers d’euros)" lignes="Prévision 2015|Consommation 2015" -->
 Les dépenses présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
 
-| Destination Prévision 2015 Consommation 2015 | Personnel | Fonctionnement | Intervention | Investissement | Total |
-| --- | --- | --- | --- | --- | --- |
-| Gestion des fréquences | 24 700 | 8 236 |  | 2 400 | 35 336 |
-|  | 24 324 | 9 260 |  | 2 743 | 36 327 |
-| Total des crédits prévus | 24 700 | 8 236 |  | 2 400 | 35 336 |
-| Total des crédits consommés | 24 324 | 9 260 |  | 2 743 | 36 327 |
+| Destination |  | Personnel | Fonctionnement | Intervention | Investissement | Total |
+| --- | --- | --- | --- | --- | --- | --- |
+| Gestion des fréquences | Prévision 2015 | 24 700 | 8 236 |  | 2 400 | 35 336 |
+| + | Consommation 2015 | 24 324 | 9 260 |  | 2 743 | 36 327 |
+| Total des crédits prévus |  | 24 700 | 8 236 |  | 2 400 | 35 336 |
+| Total des crédits consommés |  | 24 324 | 9 260 |  | 2 743 | 36 327 |
 <!-- /tableau -->
 
 Hors amortissement et ressources affectées de 2 287 k€ en fonctionnement.
@@ -3500,15 +3500,15 @@ Les produits s’élèvent à 16 151 k€, en baisse par rapport aux prévisions
 
 Avertissement
 
-<!-- tableau id=p095-t372 pages=95 unite="(en milliers d’euros)" -->
+<!-- tableau id=p095-t372 pages=95 unite="(en milliers d’euros)" lignes="Prévision 2015|Consommation 2015" -->
 Les dépenses présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
 
-| Destination Prévision 2015 Consommation 2015 | Personnel | Fonctionnement | Intervention | Investissement | Total |
-| --- | --- | --- | --- | --- | --- |
-| EPARECA | 3 800 | 1 659 | 36 380 | 30 366 | 72 205 |
-|  | 3 634 | 1 489 | 2 649 | 13 291 | 21 063 |
-| Total des crédits prévus | 3 800 | 1 659 | 36 380 | 30 366 | 72 205 |
-| Total des crédits consommés | 3 634 | 1 489 | 2 649 | 13 291 | 21 063 |
+| Destination |  | Personnel | Fonctionnement | Intervention | Investissement | Total |
+| --- | --- | --- | --- | --- | --- | --- |
+| EPARECA | Prévision 2015 | 3 800 | 1 659 | 36 380 | 30 366 | 72 205 |
+| + | Consommation 2015 | 3 634 | 1 489 | 2 649 | 13 291 | 21 063 |
+| Total des crédits prévus |  | 3 800 | 1 659 | 36 380 | 30 366 | 72 205 |
+| Total des crédits consommés |  | 3 634 | 1 489 | 2 649 | 13 291 | 21 063 |
 <!-- /tableau -->
 
 ### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -3590,15 +3590,15 @@ Le taux de consommation des crédits s’élève à 92 % en raison des élément
 
 Avertissement
 
-<!-- tableau id=p097-t370 pages=97 unite="(en milliers d’euros)" -->
+<!-- tableau id=p097-t370 pages=97 unite="(en milliers d’euros)" lignes="Prévision 2015|Consommation 2015" -->
 Les dépenses présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
 
-| Destination Prévision 2015 Consommation 2015 | Personnel | Fonctionnement | Intervention | Investissement | Total |
-| --- | --- | --- | --- | --- | --- |
-| FNPCA | 330 | 9 570 |  | 10 | 9 910 |
-|  | 293 | 8 773 |  | 5 | 9 071 |
-| Total des crédits prévus | 330 | 9 570 |  | 10 | 9 910 |
-| Total des crédits consommés | 293 | 8 773 |  | 5 | 9 071 |
+| Destination |  | Personnel | Fonctionnement | Intervention | Investissement | Total |
+| --- | --- | --- | --- | --- | --- | --- |
+| FNPCA | Prévision 2015 | 330 | 9 570 |  | 10 | 9 910 |
+| + | Consommation 2015 | 293 | 8 773 |  | 5 | 9 071 |
+| Total des crédits prévus |  | 330 | 9 570 |  | 10 | 9 910 |
+| Total des crédits consommés |  | 293 | 8 773 |  | 5 | 9 071 |
 <!-- /tableau -->
 
 ### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -3682,15 +3682,15 @@ La variation du fonds de roulement telle qu’elle ressort de l’exécution bud
 
 Avertissement
 
-<!-- tableau id=p099-t208 pages=99 unite="(en milliers d’euros)" -->
+<!-- tableau id=p099-t208 pages=99 unite="(en milliers d’euros)" lignes="Prévision 2015|Consommation 2015" -->
 Les dépenses présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
 
-| Destination Prévision 2015 Consommation 2015 | Personnel | Fonctionnement | Intervention | Investissement | Total |
-| --- | --- | --- | --- | --- | --- |
-| INPI | 48 144 | 139 425 |  | 21 963 | 209 532 |
-|  | 46 745 | 129 444 |  | 9 976 | 186 165 |
-| Total des crédits prévus | 48 144 | 139 425 |  | 21 963 | 209 532 |
-| Total des crédits consommés | 46 745 | 129 444 |  | 9 976 | 186 165 |
+| Destination |  | Personnel | Fonctionnement | Intervention | Investissement | Total |
+| --- | --- | --- | --- | --- | --- | --- |
+| INPI | Prévision 2015 | 48 144 | 139 425 |  | 21 963 | 209 532 |
+| + | Consommation 2015 | 46 745 | 129 444 |  | 9 976 | 186 165 |
+| Total des crédits prévus |  | 48 144 | 139 425 |  | 21 963 | 209 532 |
+| Total des crédits consommés |  | 46 745 | 129 444 |  | 9 976 | 186 165 |
 <!-- /tableau -->
 
 ### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -3956,18 +3956,17 @@ L’indicateur 1.1 a vocation à mesurer l’impact de l’intervention de l’�
 
 ### 2015 / AUTORISATIONS D’ENGAGEMENT
 
-<!-- tableau id=p107-t255 pages=107 -->
+<!-- tableau id=p107-t255 pages=107 lignes="Prévision LFI 2015|Consommation 2015" -->
 2015 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l'action / sous-action Prévision LFI 2015 Consommation 2015 | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FDC et ADP prévus en LFI |
-| --- | --- | --- | --- | --- | --- |
-| 01 – Réseaux d'initiative publique(nouveau) |  | 1 412 000 000 |  | 1 412 000 000 | 1 412 000 000 |
-|  | 800 000 000 | 1 104 160 000 | -800 000 000 | 1 104 160 000 |  |
-| Total des AE prévues en LFI |  | 1 412 000 000 |  | 1 412 000 000 | 1 412 000 000 |
-| Ouvertures par voie de FDC et ADP |  |  |  |  |  |
-| Ouvertures / annulations (hors FDC et ADP) |  |  |  |  |  |
-| Total des AE ouvertes | 1 412 000 000 |  |  | 1 412 000 000 |  |
-| Total des AE consommées | 800 000 000 | 1 104 160 000 | -800 000 000 | 1 104 160 000 |  |
+| Numéro et intitulé de l'action / sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FDC et ADP prévus en LFI |
+| --- | --- | --- | --- | --- | --- | --- |
+| 01 – Réseaux d'initiative publique(nouveau) | Prévision LFI 2015 |  | 1 412 000 000 |  | 1 412 000 000 | 1 412 000 000 |
+| + | Consommation 2015 | 800 000 000 | 1 104 160 000 | -800 000 000 | 1 104 160 000 |  |
+| Total des AE prévues en LFI |  |  | 1 412 000 000 |  | 1 412 000 000 | 1 412 000 000 |
+| Ouvertures par voie de FDC et ADP Ouvertures / annulations (hors FDC et ADP) |  |  |  |  |  |  |
+| Total des AE ouvertes |  | 1 412 000 000 |  |  | 1 412 000 000 |  |
+| Total des AE consommées |  | 800 000 000 | 1 104 160 000 | -800 000 000 | 1 104 160 000 |  |
 <!-- /tableau -->
 
 ### 2015 / CRÉDITS DE PAIEMENT

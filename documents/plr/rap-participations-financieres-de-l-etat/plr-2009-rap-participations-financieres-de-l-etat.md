@@ -999,32 +999,28 @@ Les dépenses prévues au compte d’affectation spéciale se répartissent, à 
 
 ### 2008 / AUTORISATIONS D’ENGAGEMENT
 
-<!-- tableau id=p040-t255 pages=40 -->
+<!-- tableau id=p040-t255 pages=40 lignes="Prévision LFI 2008|Consommation 2008" -->
 2008 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | + | Titre 7 › Dépenses d’opérations financières | Total y.c. FDC et ADP |
-| --- | --- | --- | --- |
-| Prévision LFI 2008 |  |  |  |
-| Consommation 2008 |  |  |  |
-| 01 | Désendettement de l’État ou | 4 200 000 000 | 4 200 000 000 |
-|  | d’établissements publics de l’État | 141 000 000 | 141 000 000 |
-| Total des AE prévues en LFI |  | 4 200 000 000 | 4 200 000 000 |
-| Total des AE consommées |  | 141 000 000 | 141 000 000 |
+| Numéro et intitulé de l’action / sous-action | + |  | Titre 7 › Dépenses d’opérations financières | Total y.c. FDC et ADP |
+| --- | --- | --- | --- | --- |
+| 01 | Désendettement de l’État ou d’établissements publics de l’État | Prévision LFI 2008 | 4 200 000 000 | 4 200 000 000 |
+| + |  | Consommation 2008 | 141 000 000 | 141 000 000 |
+| Total des AE prévues en LFI |  |  | 4 200 000 000 | 4 200 000 000 |
+| Total des AE consommées |  |  | 141 000 000 | 141 000 000 |
 <!-- /tableau -->
 
 ### 2008 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p040-t402 pages=40 -->
+<!-- tableau id=p040-t402 pages=40 lignes="Prévision LFI 2008|Consommation 2008" -->
 2008 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | + | Titre 7 › Dépenses d’opérations financières | Total y.c. FDC et ADP |
-| --- | --- | --- | --- |
-| Prévision LFI 2008 |  |  |  |
-| Consommation 2008 |  |  |  |
-| 01 | Désendettement de l’État ou | 4 200 000 000 | 4 200 000 000 |
-|  | d’établissements publics de l’État | 141 000 000 | 141 000 000 |
-| Total des CP prévus en LFI |  | 4 200 000 000 | 4 200 000 000 |
-| Total des CP consommés |  | 141 000 000 | 141 000 000 |
+| Numéro et intitulé de l’action / sous-action | + |  | Titre 7 › Dépenses d’opérations financières | Total y.c. FDC et ADP |
+| --- | --- | --- | --- | --- |
+| 01 | Désendettement de l’État ou d’établissements publics de l’État | Prévision LFI 2008 | 4 200 000 000 | 4 200 000 000 |
+| + |  | Consommation 2008 | 141 000 000 | 141 000 000 |
+| Total des CP prévus en LFI |  |  | 4 200 000 000 | 4 200 000 000 |
+| Total des CP consommés |  |  | 141 000 000 | 141 000 000 |
 <!-- /tableau -->
 
 <!-- p. 41 -->

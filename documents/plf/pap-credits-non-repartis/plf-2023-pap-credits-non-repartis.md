@@ -89,8 +89,10 @@ L’ensemble des documents budgétaires ainsi qu’une synthèse chiffrée sont 
 | + | PLF 2023 | 80 000 000 | -81,12 % |  | 80 000 000 | -81,12 % |  |
 | 01 – Provision relative aux rémunérations publiques | LFI 2022 | 423 667 000 |  |  | 423 667 000 |  |  |
 | + | PLF 2023 | 80 000 000 | -81,12 % |  | 80 000 000 | -81,12 % |  |
-| 552 – Dépenses accidentelles et imprévisibles | PLF 2023 | 424 000 000 2 074 000 000 | \+389,15 % |  | 124 000 000 1 774 000 000 | \+1 330,65 % |  |
-| 01 – Dépenses accidentelles et imprévisibles | PLF 2023 | 424 000 000 2 074 000 000 | \+389,15 % |  | 124 000 000 1 774 000 000 | \+1 330,65 % |  |
+| 552 – Dépenses accidentelles et imprévisibles | LFI 2022 | 424 000 000 |  |  | 124 000 000 |  |  |
+| + | PLF 2023 | 2 074 000 000 | \+389,15 % |  | 1 774 000 000 | \+1 330,65 % |  |
+| 01 – Dépenses accidentelles et imprévisibles | LFI 2022 | 424 000 000 |  |  | 124 000 000 |  |  |
+| + | PLF 2023 | 2 074 000 000 | \+389,15 % |  | 1 774 000 000 | \+1 330,65 % |  |
 | Totaux | LFI 2022 | 847 667 000 |  |  | 547 667 000 |  |  |
 | + | PLF 2023 | 2 154 000 000 | \+154,11 % |  | 1 854 000 000 | \+238,53 % |  |
 <!-- /tableau -->
@@ -151,28 +153,28 @@ L’ensemble des documents budgétaires ainsi qu’une synthèse chiffrée sont 
 
 ##### AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p012-t263 pages=12 -->
+<!-- tableau id=p012-t263 pages=12 lignes="LFI 2022|PLF 2023" -->
 AUTORISATIONS D'ENGAGEMENT
 
-| Action / Sous-action LFI 2022 PLF 2023 | Titre 2 Dépenses de personnel | FdC et AdP attendus |
-| --- | --- | --- |
-| 01 – Provision relative aux rémunérations publiques | 423 667 000 | 0 |
-|  | 80 000 000 | 0 |
-| Totaux | 423 667 000 | 0 |
-|  | 80 000 000 | 0 |
+| Action / Sous-action |  | Titre 2 Dépenses de personnel | FdC et AdP attendus |
+| --- | --- | --- | --- |
+| 01 – Provision relative aux rémunérations publiques | LFI 2022 | 423 667 000 | 0 |
+| + | PLF 2023 | 80 000 000 | 0 |
+| Totaux | LFI 2022 | 423 667 000 | 0 |
+| + | PLF 2023 | 80 000 000 | 0 |
 <!-- /tableau -->
 
 ##### CRÉDITS DE PAIEMENTS
 
-<!-- tableau id=p012-t398 pages=12 -->
+<!-- tableau id=p012-t398 pages=12 lignes="LFI 2022|PLF 2023" -->
 CRÉDITS DE PAIEMENTS
 
-| Action / Sous-action LFI 2022 PLF 2023 | Titre 2 Dépenses de personnel | FdC et AdP attendus |
-| --- | --- | --- |
-| 01 – Provision relative aux rémunérations publiques | 423 667 000 | 0 |
-|  | 80 000 000 | 0 |
-| Totaux | 423 667 000 | 0 |
-|  | 80 000 000 | 0 |
+| Action / Sous-action |  | Titre 2 Dépenses de personnel | FdC et AdP attendus |
+| --- | --- | --- | --- |
+| 01 – Provision relative aux rémunérations publiques | LFI 2022 | 423 667 000 | 0 |
+| + | PLF 2023 | 80 000 000 | 0 |
+| Totaux | LFI 2022 | 423 667 000 | 0 |
+| + | PLF 2023 | 80 000 000 | 0 |
 <!-- /tableau -->
 
 <!-- p. 13 -->
@@ -287,28 +289,28 @@ S’agissant de la réforme de la haute fonction publique, celle-ci touche envir
 
 ##### AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p018-t263 pages=18 -->
+<!-- tableau id=p018-t263 pages=18 lignes="LFI 2022|PLF 2023" -->
 AUTORISATIONS D'ENGAGEMENT
 
-| Action / Sous-action LFI 2022 PLF 2023 | Titre 3 Dépenses de fonctionnement | FdC et AdP attendus |
-| --- | --- | --- |
-| 01 – Dépenses accidentelles et imprévisibles | 424 000 000 | 0 |
-|  | 2 074 000 000 | 0 |
-| Totaux | 424 000 000 | 0 |
-|  | 2 074 000 000 | 0 |
+| Action / Sous-action |  | Titre 3 Dépenses de fonctionnement | FdC et AdP attendus |
+| --- | --- | --- | --- |
+| 01 – Dépenses accidentelles et imprévisibles | LFI 2022 | 424 000 000 | 0 |
+| + | PLF 2023 | 2 074 000 000 | 0 |
+| Totaux | LFI 2022 | 424 000 000 | 0 |
+| + | PLF 2023 | 2 074 000 000 | 0 |
 <!-- /tableau -->
 
 ##### CRÉDITS DE PAIEMENTS
 
-<!-- tableau id=p018-t398 pages=18 -->
+<!-- tableau id=p018-t398 pages=18 lignes="LFI 2022|PLF 2023" -->
 CRÉDITS DE PAIEMENTS
 
-| Action / Sous-action LFI 2022 PLF 2023 | Titre 3 Dépenses de fonctionnement | FdC et AdP attendus |
-| --- | --- | --- |
-| 01 – Dépenses accidentelles et imprévisibles | 124 000 000 | 0 |
-|  | 1 774 000 000 | 0 |
-| Totaux | 124 000 000 | 0 |
-|  | 1 774 000 000 | 0 |
+| Action / Sous-action |  | Titre 3 Dépenses de fonctionnement | FdC et AdP attendus |
+| --- | --- | --- | --- |
+| 01 – Dépenses accidentelles et imprévisibles | LFI 2022 | 124 000 000 | 0 |
+| + | PLF 2023 | 1 774 000 000 | 0 |
+| Totaux | LFI 2022 | 124 000 000 | 0 |
+| + | PLF 2023 | 1 774 000 000 | 0 |
 <!-- /tableau -->
 
 <!-- p. 19 -->

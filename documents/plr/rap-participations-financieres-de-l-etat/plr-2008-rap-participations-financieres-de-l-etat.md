@@ -1029,34 +1029,34 @@ En 2008, le compte d’affectation spéciale a enregistré 2,080 Md€ de recett
 
 ### 2008 / AUTORISATIONS D’ENGAGEMENT
 
-<!-- tableau id=p035-t254 pages=35 -->
+<!-- tableau id=p035-t254 pages=35 lignes="Prévision LFI 2008|Consommation 2008" -->
 2008 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI 2008 Consommation 2008 |  | Titre 7 Dépenses d’opérations financières | Total y.c. FDC et ADP |
-| --- | --- | --- | --- |
-| 01 | Désendettement de l’État ou | 4 200 000 000 | 4 200 000 000 |
-|  | d’établissements publics de l’État | 141 000 000 |  |
-| Total des AE prévues en LFI |  | 4 200 000 000 | 4 200 000 000 |
-| Ouvertures par voie de FDC et ADP |  |  |  |
-| Ouvertures / annulations (hors FDC et ADP) |  | -976 333 725 |  |
-| Total des AE ouvertes |  | 3 223 666 275 |  |
-| Total des AE consommées |  | 141 000 000 |  |
+| Numéro et intitulé de l’action / sous-action |  |  | Titre 7 Dépenses d’opérations financières | Total y.c. FDC et ADP |
+| --- | --- | --- | --- | --- |
+| 01 | Désendettement de l’État ou d’établissements publics de l’État | Prévision LFI 2008 | 4 200 000 000 | 4 200 000 000 |
+| + |  | Consommation 2008 | 141 000 000 |  |
+| Total des AE prévues en LFI |  |  | 4 200 000 000 | 4 200 000 000 |
+| Ouvertures par voie de FDC et ADP |  |  |  |  |
+| Ouvertures / annulations (hors FDC et ADP) |  |  | -976 333 725 |  |
+| Total des AE ouvertes |  |  | 3 223 666 275 |  |
+| Total des AE consommées |  |  | 141 000 000 |  |
 <!-- /tableau -->
 
 ### 2008 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p035-t439 pages=35 -->
+<!-- tableau id=p035-t439 pages=35 lignes="Prévision LFI 2008|Consommation 2008" -->
 2008 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI 2008 Consommation 2008 |  | Titre 7 Dépenses d’opérations financières | Total y.c. FDC et ADP |
-| --- | --- | --- | --- |
-| 01 | Désendettement de l’État ou | 4 200 000 000 | 4 200 000 000 |
-|  | d’établissements publics de l’État | 141 000 000 |  |
-| Total des CP prévus en LFI |  | 4 200 000 000 | 4 200 000 000 |
-| Ouvertures par voie de FDC et ADP |  |  |  |
-| Ouvertures / annulations (hors FDC et ADP) |  | -976 333 725 |  |
-| Total des CP ouverts |  | 3 223 666 275 |  |
-| Total des CP consommés |  | 141 000 000 |  |
+| Numéro et intitulé de l’action / sous-action |  |  | Titre 7 Dépenses d’opérations financières | Total y.c. FDC et ADP |
+| --- | --- | --- | --- | --- |
+| 01 | Désendettement de l’État ou d’établissements publics de l’État | Prévision LFI 2008 | 4 200 000 000 | 4 200 000 000 |
+| + |  | Consommation 2008 | 141 000 000 |  |
+| Total des CP prévus en LFI |  |  | 4 200 000 000 | 4 200 000 000 |
+| Ouvertures par voie de FDC et ADP |  |  |  |  |
+| Ouvertures / annulations (hors FDC et ADP) |  |  | -976 333 725 |  |
+| Total des CP ouverts |  |  | 3 223 666 275 |  |
+| Total des CP consommés |  |  | 141 000 000 |  |
 <!-- /tableau -->
 
 <!-- p. 36 -->
@@ -1066,32 +1066,28 @@ En 2008, le compte d’affectation spéciale a enregistré 2,080 Md€ de recett
 
 ### 2007 / AUTORISATIONS D’ENGAGEMENT
 
-<!-- tableau id=p036-t255 pages=36 -->
+<!-- tableau id=p036-t255 pages=36 lignes="Prévision LFI 2007|Consommation 2007" -->
 2007 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | + | Titre 7 › Dépenses d’opérations financières | Total y.c. FDC et ADP |
-| --- | --- | --- | --- |
-| Prévision LFI 2007 |  |  |  |
-| Consommation 2007 |  |  |  |
-| 01 | Désendettement de l’État ou | 3 600 000 000 | 3 600 000 000 |
-|  | d’établissements publics de l’État | 3 526 333 725 | 3 526 333 725 |
-| Total des AE prévues en LFI |  | 3 600 000 000 | 3 600 000 000 |
-| Total des AE consommées |  | 3 526 333 725 | 3 526 333 725 |
+| Numéro et intitulé de l’action / sous-action | + |  | Titre 7 › Dépenses d’opérations financières | Total y.c. FDC et ADP |
+| --- | --- | --- | --- | --- |
+| 01 | Désendettement de l’État ou d’établissements publics de l’État | Prévision LFI 2007 | 3 600 000 000 | 3 600 000 000 |
+| + |  | Consommation 2007 | 3 526 333 725 | 3 526 333 725 |
+| Total des AE prévues en LFI |  |  | 3 600 000 000 | 3 600 000 000 |
+| Total des AE consommées |  |  | 3 526 333 725 | 3 526 333 725 |
 <!-- /tableau -->
 
 ### 2007 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p036-t402 pages=36 -->
+<!-- tableau id=p036-t402 pages=36 lignes="Prévision LFI 2007|Consommation 2007" -->
 2007 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | + | Titre 7 › Dépenses d’opérations financières | Total y.c. FDC et ADP |
-| --- | --- | --- | --- |
-| Prévision LFI 2007 |  |  |  |
-| Consommation 2007 |  |  |  |
-| 01 | Désendettement de l’État ou | 3 600 000 000 | 3 600 000 000 |
-|  | d’établissements publics de l’État | 3 526 333 725 | 3 526 333 725 |
-| Total des CP prévus en LFI |  | 3 600 000 000 | 3 600 000 000 |
-| Total des CP consommés |  | 3 526 333 725 | 3 526 333 725 |
+| Numéro et intitulé de l’action / sous-action | + |  | Titre 7 › Dépenses d’opérations financières | Total y.c. FDC et ADP |
+| --- | --- | --- | --- | --- |
+| 01 | Désendettement de l’État ou d’établissements publics de l’État | Prévision LFI 2007 | 3 600 000 000 | 3 600 000 000 |
+| + |  | Consommation 2007 | 3 526 333 725 | 3 526 333 725 |
+| Total des CP prévus en LFI |  |  | 3 600 000 000 | 3 600 000 000 |
+| Total des CP consommés |  |  | 3 526 333 725 | 3 526 333 725 |
 <!-- /tableau -->
 
 <!-- p. 37 -->
@@ -1244,18 +1240,18 @@ Source des données : Bloomberg, Consensus Forecast et AFT.
 
 ### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-<!-- tableau id=p042-t221 pages=42 -->
+<!-- tableau id=p042-t221 pages=42 lignes="Prévision LFI|Consommation" -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI Consommation |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Désendettement de l’État ou |  | 4 200 000 000 | 4 200 000 000 |  | 4 200 000 000 | 4 200 000 000 |
-|  | d’établissements publics de l’État |  | 141 000 000 | 141 000 000 |  | 141 000 000 | 141 000 000 |
-| Total des crédits prévus en LFI |  |  | 4 200 000 000 | 4 200 000 000 |  | 4 200 000 000 | 4 200 000 000 |
-| Ouvertures / annulations y.c. FDC et ADP |  | 0 | -976 333 725 | -976 333 725 | 0 | -976 333 725 | -976 333 725 |
-| Total des crédits ouverts |  | 0 | 3 223 666 275 | 3 223 666 275 | 0 | 3 223 666 275 | 3 223 666 275 |
-| Total des crédits consommés |  |  | 141 000 000 | 141 000 000 |  | 141 000 000 | 141 000 000 |
-| Crédits consommés - crédits ouverts |  | 0 | -3 082 666 275 | -3 082 666 275 | 0 | -3 082 666 275 | -3 082 666 275 |
+| Numéro et intitulé de l’action / sous-action |  |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 | Désendettement de l’État ou d’établissements publics de l’État | Prévision LFI |  | 4 200 000 000 | 4 200 000 000 |  | 4 200 000 000 | 4 200 000 000 |
+| + |  | Consommation |  | 141 000 000 | 141 000 000 |  | 141 000 000 | 141 000 000 |
+| Total des crédits prévus en LFI |  |  |  | 4 200 000 000 | 4 200 000 000 |  | 4 200 000 000 | 4 200 000 000 |
+| Ouvertures / annulations y.c. FDC et ADP |  |  | 0 | -976 333 725 | -976 333 725 | 0 | -976 333 725 | -976 333 725 |
+| Total des crédits ouverts |  |  | 0 | 3 223 666 275 | 3 223 666 275 | 0 | 3 223 666 275 | 3 223 666 275 |
+| Total des crédits consommés |  |  |  | 141 000 000 | 141 000 000 |  | 141 000 000 | 141 000 000 |
+| Crédits consommés - crédits ouverts |  |  | 0 | -3 082 666 275 | -3 082 666 275 | 0 | -3 082 666 275 | -3 082 666 275 |
 <!-- /tableau -->
 
 (*) hors FDC et ADP pour les montants de la LFI

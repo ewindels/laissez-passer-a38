@@ -5915,13 +5915,13 @@ Tableau de financement abrégé (en milliers d’euros)
 
 #### DÉPENSES 2011 DE L’OPÉRATEUR PAR DESTINATION
 
-<!-- tableau id=p168-t560 pages=168 unite="(en milliers d’euros)" -->
+<!-- tableau id=p168-t560 pages=168 unite="(en milliers d’euros)" lignes=Prévision|Consommation -->
 Avertissement : Les dépenses 2011 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
 
-| Destination Prévision Consommation | Personnel | Fonctionnement | Intervention | Investissement | Total |
-| --- | --- | --- | --- | --- | --- |
-| Action 4: "Soutien et formation" | 14 574 | 12 616 |  | 1 356 | 28 546 |
-|  | 13 633 | 13 045 |  | 898 | 27 576 |
+| Destination |  | Personnel | Fonctionnement | Intervention | Investissement | Total |
+| --- | --- | --- | --- | --- | --- | --- |
+| Action 4: "Soutien et formation" | Prévision | 14 574 | 12 616 |  | 1 356 | 28 546 |
+| + | Consommation | 13 633 | 13 045 |  | 898 | 27 576 |
 <!-- /tableau -->
 
 #### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR

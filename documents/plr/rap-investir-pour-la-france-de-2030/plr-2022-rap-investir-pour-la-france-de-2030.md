@@ -732,24 +732,23 @@ Les montants présentés correspondent au cofinancement des EQUIPEX des 3 PIA ra
 
 ##### 2022 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p024-t136 pages=24 -->
+<!-- tableau id=p024-t136 pages=24 lignes="Prévision LFI 2022|Consommation 2022" -->
 2022 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2022 Consommation 2022 | Titre 6 Dépenses d’intervention | Total | Total y.c. FdC et AdP prévus en LFI |
-| --- | --- | --- | --- |
-| 01 – Nouveaux cursus à l'université 25 000 000 25 000 000 |  | 25 000 000 25 000 000 | 25 000 000 |
-| 02 – Programmes prioritaires de recherche 45 000 000 25 000 000 |  | 45 000 000 25 000 000 | 45 000 000 |
-| 03 – Équipements structurants de recherche 45 000 000 65 000 000 |  | 45 000 000 65 000 000 | 45 000 000 |
-| 04 – Soutien des grandes universités de recherche 70 000 000 70 000 000 |  | 70 000 000 70 000 000 | 70 000 000 |
-| 05 – Constitution d'écoles universitaires de recherche 30 000 000 30 000 000 |  | 30 000 000 30 000 000 | 30 000 000 |
-| 06 – Créations expérimentales de sociétés universitaires et scientifiques |  | 0 | 0 |
-|  |  | 0 |  |
-| 07 – Territoires d'innovation pédagogique 30 000 000 30 000 000 |  | 30 000 000 30 000 000 | 30 000 000 |
-| Total des CP prévus en LFI 245 000 000 |  | 245 000 000 | 245 000 000 |
-| Ouvertures / annulations par FdC et AdP |  |  |  |
-| Ouvertures / annulations hors FdC et AdP |  |  |  |
-| Total des CP ouverts 245 000 000 |  | 245 000 000 |  |
-| Total des CP consommés 245 000 000 |  | 245 000 000 |  |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 6 Dépenses d’intervention | Total | Total y.c. FdC et AdP prévus en LFI |
+| --- | --- | --- | --- | --- |
+| 01 – Nouveaux cursus à l'université 25 000 000 25 000 000 |  |  | 25 000 000 25 000 000 | 25 000 000 |
+| 02 – Programmes prioritaires de recherche 45 000 000 25 000 000 |  |  | 45 000 000 25 000 000 | 45 000 000 |
+| 03 – Équipements structurants de recherche 45 000 000 65 000 000 |  |  | 45 000 000 65 000 000 | 45 000 000 |
+| 04 – Soutien des grandes universités de recherche 70 000 000 70 000 000 |  |  | 70 000 000 70 000 000 | 70 000 000 |
+| 05 – Constitution d'écoles universitaires de recherche 30 000 000 30 000 000 |  |  | 30 000 000 30 000 000 | 30 000 000 |
+| 06 – Créations expérimentales de sociétés universitaires et scientifiques | Prévision LFI 2022 |  | 0 | 0 |
+| + | Consommation 2022 |  | 0 |  |
+| 07 – Territoires d'innovation pédagogique 30 000 000 30 000 000 |  |  | 30 000 000 30 000 000 | 30 000 000 |
+| Total des CP prévus en LFI 245 000 000 |  |  | 245 000 000 | 245 000 000 |
+| Ouvertures / annulations par FdC et AdP Ouvertures / annulations hors FdC et AdP |  |  |  |  |
+| Total des CP ouverts 245 000 000 |  |  | 245 000 000 |  |
+| Total des CP consommés 245 000 000 |  |  | 245 000 000 |  |
 <!-- /tableau -->
 
 ##### 2021 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
@@ -779,21 +778,21 @@ Les montants présentés correspondent au cofinancement des EQUIPEX des 3 PIA ra
 
 ##### 2021 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p025-t136 pages=25 -->
+<!-- tableau id=p025-t136 pages=25 lignes="Prévision LFI 2021|Consommation 2021" -->
 2021 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2021 Consommation 2021 | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
-| --- | --- | --- | --- | --- |
-| 01 – Nouveaux cursus à l'université 25 000 000 35 000 000 |  |  | 25 000 000 | 25 000 000 35 000 000 |
-| 02 – Programmes prioritaires de recherche 45 000 000 -5 000 000 |  |  | 45 000 000 | 45 000 000 -5 000 000 |
-| 03 – Équipements structurants de recherche 120 000 000 54 000 000 |  |  | 120 000 000 | 120 000 000 54 000 000 |
-| 04 – Soutien des grandes universités de recherche 70 000 000 |  |  | 70 000 000 | 70 000 000 0 |
-| 05 – Constitution d'écoles universitaires de recherche 30 000 000 30 000 000 |  |  | 30 000 000 | 30 000 000 30 000 000 |
-| 06 – Créations expérimentales de sociétés universitaires et scientifiques |  |  | 0 | 0 |
-|  |  |  |  | 0 |
-| 07 – Territoires d'innovation pédagogique 90 000 000 68 000 000 |  |  | 90 000 000 | 90 000 000 68 000 000 |
-| Total des CP prévus en LFI 0 380 000 000 |  |  | 380 000 000 | 380 000 000 |
-| Total des CP consommés 0 182 000 000 |  |  |  | 182 000 000 |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
+| --- | --- | --- | --- | --- | --- |
+| 01 – Nouveaux cursus à l'université 25 000 000 35 000 000 |  |  |  | 25 000 000 | 25 000 000 35 000 000 |
+| 02 – Programmes prioritaires de recherche 45 000 000 -5 000 000 |  |  |  | 45 000 000 | 45 000 000 -5 000 000 |
+| 03 – Équipements structurants de recherche 120 000 000 54 000 000 |  |  |  | 120 000 000 | 120 000 000 54 000 000 |
+| 04 – Soutien des grandes universités de recherche 70 000 000 |  |  |  | 70 000 000 | 70 000 000 0 |
+| 05 – Constitution d'écoles universitaires de recherche 30 000 000 30 000 000 |  |  |  | 30 000 000 | 30 000 000 30 000 000 |
+| 06 – Créations expérimentales de sociétés universitaires et scientifiques | Prévision LFI 2021 |  |  | 0 | 0 |
+| + | Consommation 2021 |  |  |  | 0 |
+| 07 – Territoires d'innovation pédagogique 90 000 000 68 000 000 |  |  |  | 90 000 000 | 90 000 000 68 000 000 |
+| Total des CP prévus en LFI 0 380 000 000 |  |  |  | 380 000 000 | 380 000 000 |
+| Total des CP consommés 0 182 000 000 |  |  |  |  | 182 000 000 |
 <!-- /tableau -->
 
 ##### PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -912,13 +911,13 @@ Les autorisations d’engagement correspondant à l’intégralité du PIA 3 ont
 
 #### ACTION 01 – Nouveaux cursus à l'université
 
-<!-- tableau id=p029-t213 pages=29 -->
+<!-- tableau id=p029-t213 pages=29 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 01 – Nouveaux cursus à l'université
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 – Nouveaux cursus à l'université |  |  | 0 |  | 25 000 000 | 25 000 000 |
-|  |  |  | 0 |  | 25 000 000 | 25 000 000 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Nouveaux cursus à l'université | Prévision LFI y.c. FdC et AdP |  |  | 0 |  | 25 000 000 | 25 000 000 |
+| + | Réalisation |  |  | 0 |  | 25 000 000 | 25 000 000 |
 <!-- /tableau -->
 
 L’action « Nouveaux cursus à l’université » est encadrée par la convention du 14 février 2017 entre l’État et l’Agence nationale de la recherche. Elle a pour objectif de soutenir les universités, les écoles et les regroupements d’établissements qui souhaitent diversifier leur offre de formation en licence afin de répondre aux enjeux auxquels est confronté le système français d’enseignement supérieur. Elle est dotée de 250 M€ de dotations décennales et 30 M€ de subventions. L’action « Grandes universités de recherche » peut également y contribuer (cf. action correspondante).
@@ -1505,19 +1504,19 @@ Un retour cumulé de 137 M€ a été déclaré à fin 2022 pour les actions «
 
 ##### 2021 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p048-t423 pages=48 -->
+<!-- tableau id=p048-t423 pages=48 lignes="Prévision LFI 2021|Consommation 2021" -->
 2021 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2021 Consommation 2021 | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
-| --- | --- | --- | --- | --- | --- |
-| 01 – Intégration des SATT, incubateurs et accélérateurs 20 000 000 20 000 000 |  |  |  | 20 000 000 | 20 000 000 20 000 000 |
-| 02 – Fonds national post-maturation "Frontier venture" |  |  |  | 0 | 0 |
-|  |  |  |  |  | 0 |
-| 03 – Démonstrateurs et territoires d'innovation de grande 150 000 000 89 000 000 56 000 000 ambition 150 000 000 89 000 000 6 000 000 |  |  |  | 295 000 000 | 295 000 000 245 000 000 |
-| 04 – Nouveaux écosystèmes d'innovation 45 000 000 45 000 000 |  |  |  | 45 000 000 | 45 000 000 45 000 000 |
-| 05 – Accélération du développement des écosystèmes 282 000 000 18 000 000 d'innovation performants 282 000 000 18 000 000 |  |  |  | 300 000 000 | 300 000 000 300 000 000 |
-| Total des CP prévus en LFI 170 000 000 416 000 000 74 000 000 |  |  |  | 660 000 000 | 660 000 000 |
-| Total des CP consommés 170 000 000 416 000 000 24 000 000 |  |  |  |  | 610 000 000 |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
+| --- | --- | --- | --- | --- | --- | --- |
+| 01 – Intégration des SATT, incubateurs et accélérateurs 20 000 000 20 000 000 |  |  |  |  | 20 000 000 | 20 000 000 20 000 000 |
+| 02 – Fonds national post-maturation "Frontier venture" | Prévision LFI 2021 |  |  |  | 0 | 0 |
+| + | Consommation 2021 |  |  |  |  | 0 |
+| 03 – Démonstrateurs et territoires d'innovation de grande 150 000 000 89 000 000 56 000 000 ambition 150 000 000 89 000 000 6 000 000 |  |  |  |  | 295 000 000 | 295 000 000 245 000 000 |
+| 04 – Nouveaux écosystèmes d'innovation 45 000 000 45 000 000 |  |  |  |  | 45 000 000 | 45 000 000 45 000 000 |
+| 05 – Accélération du développement des écosystèmes 282 000 000 18 000 000 d'innovation performants 282 000 000 18 000 000 |  |  |  |  | 300 000 000 | 300 000 000 300 000 000 |
+| Total des CP prévus en LFI 170 000 000 416 000 000 74 000 000 |  |  |  |  | 660 000 000 | 660 000 000 |
+| Total des CP consommés 170 000 000 416 000 000 24 000 000 |  |  |  |  |  | 610 000 000 |
 <!-- /tableau -->
 
 <!-- p. 49 -->
@@ -2319,13 +2318,13 @@ Les autorisations d’engagement correspondant à l’intégralité du PIA 3 ont
 
 #### ACTION 01 – Soutien à l'innovation collaborative
 
-<!-- tableau id=p075-t213 pages=75 -->
+<!-- tableau id=p075-t213 pages=75 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 01 – Soutien à l'innovation collaborative
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 – Soutien à l'innovation collaborative |  |  | 0 |  | 91 000 000 | 91 000 000 |
-|  |  |  | 0 |  | 91 000 000 | 91 000 000 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Soutien à l'innovation collaborative | Prévision LFI y.c. FdC et AdP |  |  | 0 |  | 91 000 000 | 91 000 000 |
+| + | Réalisation |  |  | 0 |  | 91 000 000 | 91 000 000 |
 <!-- /tableau -->
 
 L’innovation collaborative, facteur déterminant de croissance et compétitivité, a un rôle important dans l’action du PIA dans le domaine de l’industrie, élargi aux services.
@@ -2409,13 +2408,13 @@ L’exécution du volet subventionnel s’explique par une partie de dépenses v
 
 #### ACTION 03 – Industrie du futur
 
-<!-- tableau id=p077-t622 pages=77 -->
+<!-- tableau id=p077-t622 pages=77 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 03 – Industrie du futur
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 03 – Industrie du futur |  |  | 0 |  |  | 0 |
-|  |  |  | 0 |  |  | 0 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 03 – Industrie du futur | Prévision LFI y.c. FdC et AdP |  |  | 0 |  |  | 0 |
+| + | Réalisation |  |  | 0 |  |  | 0 |
 <!-- /tableau -->
 
 L’action « Industrie du futur », encadrée par la convention du 29 décembre 2017 entre l’État et Bpifrance relative au volet « Développement de l’offre », était initialement dotée de 150 M€ (75 M€ en subventions et 75 M€ en avances remboursables). Dans le cadre de la LFR 2019, ces crédits ont été redéployés vers l’action « Concours d’innovation », opérée par Bpifrance, dont la logique d’intervention en soutien du développement de l’offre est proche. En outre, les crédits du volet « Industrie du futur », initialement doté de 200 M€, avaient été intégralement redéployés en faveur du plan « Nano 2022 » du programme 422 en 2018.
@@ -2475,13 +2474,13 @@ Par rapport à la prévision initiale, l’exécution 2022 résulte de l’ouver
 
 #### ACTION 05 – Concours d'innovation
 
-<!-- tableau id=p079-t532 pages=79 -->
+<!-- tableau id=p079-t532 pages=79 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 05 – Concours d'innovation
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 05 – Concours d'innovation |  |  | 0 |  |  | 0 |
-|  |  | -35 000 000 | -35 000 000 |  |  | 0 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 05 – Concours d'innovation | Prévision LFI y.c. FdC et AdP |  |  | 0 |  |  | 0 |
+| + | Réalisation |  | -35 000 000 | -35 000 000 |  |  | 0 |
 <!-- /tableau -->
 
 L’action « Concours d’innovation » est dotée de 403 M€ à la suite des redéploiements opérés en 2021. Elle est encadrée par la convention du 7 avril 2017 entre l’État et Bpifrance et par la convention du 4 mai 2017 entre l’État et l’ADEME.
@@ -2513,13 +2512,13 @@ L’exécution 2022 résulte de la régularisation d’une erreur d’imputation
 
 #### ACTION 06 – Fonds national d'amorçage n° 2
 
-<!-- tableau id=p080-t566 pages=80 -->
+<!-- tableau id=p080-t566 pages=80 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 06 – Fonds national d'amorçage n° 2
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 06 – Fonds national d'amorçage n° 2 |  |  | 0 |  | 150 000 000 | 150 000 000 |
-|  |  |  | 0 |  | 150 000 000 | 150 000 000 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 06 – Fonds national d'amorçage n° 2 | Prévision LFI y.c. FdC et AdP |  |  | 0 |  | 150 000 000 | 150 000 000 |
+| + | Réalisation |  |  | 0 |  | 150 000 000 | 150 000 000 |
 <!-- /tableau -->
 
 L’action « Fonds national d’amorçage n° 2 » (FNA 2) est dotée de 500 M€ en crédits de fonctionnement ; ces derniers transitent par le compte d’affectation spéciale « Participations financières de l’État ». L’action est encadrée par la convention du 28 décembre 2017 entre l’État et Bpifrance. Créé le 29 juin 2018, le FNA2 est doté à ce jour de 350  M€ de CP. Un montant de150 M€ a été versé en 2022 afin de permettre la souscription de la dernière tranche.
@@ -2584,13 +2583,13 @@ Au 31 décembre 2022, le MC3 a souscrit 566 M€ dans 21 fonds. Il est totaleme
 
 #### ACTION 09 – Grands défis
 
-<!-- tableau id=p082-t654 pages=82 -->
+<!-- tableau id=p082-t654 pages=82 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 09 – Grands défis
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 09 – Grands défis |  |  | 0 |  | 100 000 000 | 100 000 000 |
-|  |  |  | 0 |  |  | 0 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 09 – Grands défis | Prévision LFI y.c. FdC et AdP |  |  | 0 |  | 100 000 000 | 100 000 000 |
+| + | Réalisation |  |  | 0 |  |  | 0 |
 <!-- /tableau -->
 
 L’action « Grands défis » est à présent dotée de deux volets :
@@ -2788,38 +2787,38 @@ La maquette de performance du programme 424 a été revue en 2022 pour (i) élar
 
 ##### 2021 / AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p091-t189 pages=91 -->
+<!-- tableau id=p091-t189 pages=91 lignes="Prévision LFI 2021|Consommation 2021" -->
 2021 / AUTORISATIONS D'ENGAGEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2021 Consommation 2021 | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
-| --- | --- | --- | --- | --- |
-| 01 – Programmes et équipements prioritaires de recherche 3 000 000 000 3 000 000 000 |  |  | 3 000 000 000 | 3 000 000 000 3 000 000 000 |
-| 02 – Maturation de technologies, R&D, valorisation de la recherche 1 500 000 000 1 500 000 000 |  |  | 1 500 000 000 | 1 500 000 000 1 500 000 000 |
-| 03 – Démonstration en conditions réelles, amorçage et premières 2 500 000 000 commerciales 2 500 000 000 |  |  | 2 500 000 000 | 2 500 000 000 2 500 000 000 |
-| 04 – Soutien au déploiement 3 000 000 000 3 000 000 000 |  |  | 3 000 000 000 | 3 000 000 000 3 000 000 000 |
-| 05 – Accélération de la croissance (fonds propres) 2 500 000 000 500 000 000 |  |  | 2 500 000 000 | 2 500 000 000 500 000 000 |
-| 06 – Industrialisation et déploiement |  |  | 0 | 0 |
-|  |  |  |  | 0 |
-| Total des AE prévues en LFI 2 500 000 000 10 000 000 000 |  |  | 12 500 000 000 | 12 500 000 000 |
-| Total des AE consommées 500 000 000 10 000 000 000 |  |  |  | 10 500 000 000 |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
+| --- | --- | --- | --- | --- | --- |
+| 01 – Programmes et équipements prioritaires de recherche 3 000 000 000 3 000 000 000 |  |  |  | 3 000 000 000 | 3 000 000 000 3 000 000 000 |
+| 02 – Maturation de technologies, R&D, valorisation de la recherche 1 500 000 000 1 500 000 000 |  |  |  | 1 500 000 000 | 1 500 000 000 1 500 000 000 |
+| 03 – Démonstration en conditions réelles, amorçage et premières 2 500 000 000 commerciales 2 500 000 000 |  |  |  | 2 500 000 000 | 2 500 000 000 2 500 000 000 |
+| 04 – Soutien au déploiement 3 000 000 000 3 000 000 000 |  |  |  | 3 000 000 000 | 3 000 000 000 3 000 000 000 |
+| 05 – Accélération de la croissance (fonds propres) 2 500 000 000 500 000 000 |  |  |  | 2 500 000 000 | 2 500 000 000 500 000 000 |
+| 06 – Industrialisation et déploiement | Prévision LFI 2021 |  |  | 0 | 0 |
+| + | Consommation 2021 |  |  |  | 0 |
+| Total des AE prévues en LFI 2 500 000 000 10 000 000 000 |  |  |  | 12 500 000 000 | 12 500 000 000 |
+| Total des AE consommées 500 000 000 10 000 000 000 |  |  |  |  | 10 500 000 000 |
 <!-- /tableau -->
 
 ##### 2021 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p091-t444 pages=91 -->
+<!-- tableau id=p091-t444 pages=91 lignes="Prévision LFI 2021|Consommation 2021" -->
 2021 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2021 Consommation 2021 | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
-| --- | --- | --- | --- | --- |
-| 01 – Programmes et équipements prioritaires de recherche 300 000 000 300 000 000 |  |  | 300 000 000 | 300 000 000 300 000 000 |
-| 02 – Maturation de technologies, R&D, valorisation de la recherche 150 000 000 105 000 000 |  |  | 150 000 000 | 150 000 000 105 000 000 |
-| 03 – Démonstration en conditions réelles, amorçage et premières 250 000 000 commerciales 300 000 000 |  |  | 250 000 000 | 250 000 000 300 000 000 |
-| 04 – Soutien au déploiement 300 000 000 295 000 000 |  |  | 300 000 000 | 300 000 000 295 000 000 |
-| 05 – Accélération de la croissance (fonds propres) 500 000 000 500 000 000 |  |  | 500 000 000 | 500 000 000 500 000 000 |
-| 06 – Industrialisation et déploiement |  |  | 0 | 0 |
-|  |  |  |  | 0 |
-| Total des CP prévus en LFI 500 000 000 1 000 000 000 |  |  | 1 500 000 000 | 1 500 000 000 |
-| Total des CP consommés 500 000 000 1 000 000 000 |  |  |  | 1 500 000 000 |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
+| --- | --- | --- | --- | --- | --- |
+| 01 – Programmes et équipements prioritaires de recherche 300 000 000 300 000 000 |  |  |  | 300 000 000 | 300 000 000 300 000 000 |
+| 02 – Maturation de technologies, R&D, valorisation de la recherche 150 000 000 105 000 000 |  |  |  | 150 000 000 | 150 000 000 105 000 000 |
+| 03 – Démonstration en conditions réelles, amorçage et premières 250 000 000 commerciales 300 000 000 |  |  |  | 250 000 000 | 250 000 000 300 000 000 |
+| 04 – Soutien au déploiement 300 000 000 295 000 000 |  |  |  | 300 000 000 | 300 000 000 295 000 000 |
+| 05 – Accélération de la croissance (fonds propres) 500 000 000 500 000 000 |  |  |  | 500 000 000 | 500 000 000 500 000 000 |
+| 06 – Industrialisation et déploiement | Prévision LFI 2021 |  |  | 0 | 0 |
+| + | Consommation 2021 |  |  |  | 0 |
+| Total des CP prévus en LFI 500 000 000 1 000 000 000 |  |  |  | 1 500 000 000 | 1 500 000 000 |
+| Total des CP consommés 500 000 000 1 000 000 000 |  |  |  |  | 1 500 000 000 |
 <!-- /tableau -->
 
 <!-- p. 92 -->
@@ -3250,13 +3249,13 @@ L’exécution 2022 laisse apparaître des restes à réaliser en AE d’un mon
 
 #### ACTION 04 – Soutien au déploiement
 
-<!-- tableau id=p104-t400 pages=104 -->
+<!-- tableau id=p104-t400 pages=104 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 04 – Soutien au déploiement
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 04 – Soutien au déploiement |  | 7 500 000 000 | 7 500 000 000 |  | 1 260 000 000 | 1 260 000 000 |
-|  |  | 5 710 000 000 | 5 710 000 000 |  | 1 180 000 000 | 1 180 000 000 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 04 – Soutien au déploiement | Prévision LFI y.c. FdC et AdP |  | 7 500 000 000 | 7 500 000 000 |  | 1 260 000 000 | 1 260 000 000 |
+| + | Réalisation |  | 5 710 000 000 | 5 710 000 000 |  | 1 180 000 000 | 1 180 000 000 |
 <!-- /tableau -->
 
 Cette action, initialement dotée de 3 Md€ sur 5 ans, a été portée à hauteur de 10,5 Md€ avec le lancement de France 2020. Elle est encadrée par la Convention du 4 juin 2021 entre l’État, l’ADEME, l’Agence nationale de la recherche, la Caisse des dépôts et consignations, l’EPIC Bpifrance et la société anonyme Bpifrance relative au programme d’investissements d’avenir (action « Soutien au déploiement »). Elle a vocation à garantir l’effectivité des conditions de diffusion et d’adoption des innovations, permettant leur déploiement à grande échelle et l’atteinte des impacts socio-économiques attendus, ainsi qu’à renforcer la souveraineté et la résilience de nos modèles sur certaines chaînes de valeur stratégiques.
@@ -3352,13 +3351,13 @@ Des AE restent encore à consommer sur l’action avec les nouveaux instruments 
 
 #### ACTION 06 – Industrialisation et déploiement
 
-<!-- tableau id=p107-t372 pages=107 -->
+<!-- tableau id=p107-t372 pages=107 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 06 – Industrialisation et déploiement
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 06 – Industrialisation et déploiement |  | 12 998 300 000 | 12 998 300 000 |  | 998 300 000 | 998 300 000 |
-|  |  | 11 300 000 000 | 11 300 000 000 |  | 947 545 000 | 947 545 000 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 06 – Industrialisation et déploiement | Prévision LFI y.c. FdC et AdP |  | 12 998 300 000 | 12 998 300 000 |  | 998 300 000 | 998 300 000 |
+| + | Réalisation |  | 11 300 000 000 | 11 300 000 000 |  | 947 545 000 | 947 545 000 |
 <!-- /tableau -->
 
 L’action 6 « Industrialisation et déploiement », créée avec le lancement de France 2030 a été dotée, après transferts, de 12,948 Md€. Elle est encadrée par la Convention du 16 mars 2022 entre l’État, l’ADEME, l’Agence nationale de la recherche, la Caisse des dépôts et consignations, l’EPIC Bpifrance et la société anonyme Bpifrance relative au programme d’investissements d’avenir (action « Industrialisation et déploiement »).
@@ -3589,32 +3588,32 @@ Pour 2022, le nombre d’entreprises innovantes financées par l’action 2 « 
 
 ##### 2021 / AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p117-t189 pages=117 -->
+<!-- tableau id=p117-t189 pages=117 lignes="Prévision LFI 2021|Consommation 2021" -->
 2021 / AUTORISATIONS D'ENGAGEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2021 Consommation 2021 | Titre 6 Dépenses d’intervention | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
-| --- | --- | --- | --- |
-| 01 – Financements de l'écosystème ESRI et valorisation 1 250 000 000 1 250 000 000 |  | 1 250 000 000 | 1 250 000 000 1 250 000 000 |
-| 02 – Aides à l'innovation « bottom-up » (subventions et prêts) 2 812 500 000 2 500 000 000 |  | 2 812 500 000 | 2 812 500 000 2 500 000 000 |
-| 03 – Aides à l’innovation « bottom-up » (fonds propres) |  | 0 | 0 |
-|  |  |  | 0 |
-| Total des AE prévues en LFI 4 062 500 000 |  | 4 062 500 000 | 4 062 500 000 |
-| Total des AE consommées 3 750 000 000 |  |  | 3 750 000 000 |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 6 Dépenses d’intervention | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
+| --- | --- | --- | --- | --- |
+| 01 – Financements de l'écosystème ESRI et valorisation 1 250 000 000 1 250 000 000 |  |  | 1 250 000 000 | 1 250 000 000 1 250 000 000 |
+| 02 – Aides à l'innovation « bottom-up » (subventions et prêts) 2 812 500 000 2 500 000 000 |  |  | 2 812 500 000 | 2 812 500 000 2 500 000 000 |
+| 03 – Aides à l’innovation « bottom-up » (fonds propres) | Prévision LFI 2021 |  | 0 | 0 |
+| + | Consommation 2021 |  |  | 0 |
+| Total des AE prévues en LFI 4 062 500 000 |  |  | 4 062 500 000 | 4 062 500 000 |
+| Total des AE consommées 3 750 000 000 |  |  |  | 3 750 000 000 |
 <!-- /tableau -->
 
 ##### 2021 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p117-t380 pages=117 -->
+<!-- tableau id=p117-t380 pages=117 lignes="Prévision LFI 2021|Consommation 2021" -->
 2021 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2021 Consommation 2021 | Titre 6 Dépenses d’intervention | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
-| --- | --- | --- | --- |
-| 01 – Financements de l'écosystème ESRI et valorisation 125 000 000 125 000 000 |  | 125 000 000 | 125 000 000 125 000 000 |
-| 02 – Aides à l'innovation « bottom-up » (subventions et prêts) 437 500 000 439 757 421 |  | 437 500 000 | 437 500 000 439 757 421 |
-| 03 – Aides à l’innovation « bottom-up » (fonds propres) |  | 0 | 0 |
-|  |  |  | 0 |
-| Total des CP prévus en LFI 562 500 000 |  | 562 500 000 | 562 500 000 |
-| Total des CP consommés 564 757 421 |  |  | 564 757 421 |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 6 Dépenses d’intervention | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
+| --- | --- | --- | --- | --- |
+| 01 – Financements de l'écosystème ESRI et valorisation 125 000 000 125 000 000 |  |  | 125 000 000 | 125 000 000 125 000 000 |
+| 02 – Aides à l'innovation « bottom-up » (subventions et prêts) 437 500 000 439 757 421 |  |  | 437 500 000 | 437 500 000 439 757 421 |
+| 03 – Aides à l’innovation « bottom-up » (fonds propres) | Prévision LFI 2021 |  | 0 | 0 |
+| + | Consommation 2021 |  |  | 0 |
+| Total des CP prévus en LFI 562 500 000 |  |  | 562 500 000 | 562 500 000 |
+| Total des CP consommés 564 757 421 |  |  |  | 564 757 421 |
 <!-- /tableau -->
 
 ##### PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS

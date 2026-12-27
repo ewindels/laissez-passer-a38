@@ -881,12 +881,30 @@ p225-t254	7	3	640492354		budget:budget-general etape:plf exercice:2025 grandeur:
 p225-t254	7	4	247631536		budget:budget-general etape:plf exercice:2025 grandeur:cp mission:justice programme:p310 titre:t2 unite:euro
 p225-t254	7	5	456935402		budget:budget-general etape:plf exercice:2025 grandeur:cp mission:justice programme:p310 titre:hors-t2 unite:euro
 p225-t254	7	6	704566938		budget:budget-general etape:plf exercice:2025 grandeur:cp mission:justice programme:p310 unite:euro
-p285-t254	3	1	3275506		budget:budget-general etape:plf exercice:2025 grandeur:ae mission:justice programme:p335 titre:t2 unite:euro
-p285-t254	3	2	1362523		budget:budget-general etape:plf exercice:2025 grandeur:ae mission:justice programme:p335 titre:t3 unite:euro
-p285-t254	3	3	4638029		budget:budget-general etape:plf exercice:2025 grandeur:ae mission:justice programme:p335 unite:euro
-p285-t385	3	1	3275506		budget:budget-general etape:plf exercice:2025 grandeur:cp mission:justice programme:p335 titre:t2 unite:euro
-p285-t385	3	2	2445316		budget:budget-general etape:plf exercice:2025 grandeur:cp mission:justice programme:p335 titre:t3 unite:euro
-p285-t385	3	3	5720822		budget:budget-general etape:plf exercice:2025 grandeur:cp mission:justice programme:p335 unite:euro
+p285-t254	0	2	3275506		action:p335-01 budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:justice programme:p335 titre:t2 unite:euro
+p285-t254	0	3	1362523		action:p335-01 budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:justice programme:p335 titre:t3 unite:euro
+p285-t254	0	4	4638029		action:p335-01 budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:justice programme:p335 unite:euro
+p285-t254	1	2	3469933		action:p335-01 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:justice programme:p335 titre:t2 unite:euro
+p285-t254	1	3	1362523		action:p335-01 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:justice programme:p335 titre:t3 unite:euro
+p285-t254	1	4	4832456		action:p335-01 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:justice programme:p335 unite:euro
+p285-t254	2	2	3275506		budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:justice programme:p335 titre:t2 unite:euro
+p285-t254	2	3	1362523		budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:justice programme:p335 titre:t3 unite:euro
+p285-t254	2	4	4638029		budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:justice programme:p335 unite:euro
+p285-t254	3	2	3469933		budget:budget-general etape:plf exercice:2025 grandeur:ae mission:justice programme:p335 titre:t2 unite:euro
+p285-t254	3	3	1362523		budget:budget-general etape:plf exercice:2025 grandeur:ae mission:justice programme:p335 titre:t3 unite:euro
+p285-t254	3	4	4832456		budget:budget-general etape:plf exercice:2025 grandeur:ae mission:justice programme:p335 unite:euro
+p285-t385	0	2	3275506		action:p335-01 budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:justice programme:p335 titre:t2 unite:euro
+p285-t385	0	3	2445316		action:p335-01 budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:justice programme:p335 titre:t3 unite:euro
+p285-t385	0	4	5720822		action:p335-01 budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:justice programme:p335 unite:euro
+p285-t385	1	2	3469933		action:p335-01 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:justice programme:p335 titre:t2 unite:euro
+p285-t385	1	3	2445316		action:p335-01 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:justice programme:p335 titre:t3 unite:euro
+p285-t385	1	4	5915249		action:p335-01 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:justice programme:p335 unite:euro
+p285-t385	2	2	3275506		budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:justice programme:p335 titre:t2 unite:euro
+p285-t385	2	3	2445316		budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:justice programme:p335 titre:t3 unite:euro
+p285-t385	2	4	5720822		budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:justice programme:p335 unite:euro
+p285-t385	3	2	3469933		budget:budget-general etape:plf exercice:2025 grandeur:cp mission:justice programme:p335 titre:t2 unite:euro
+p285-t385	3	3	2445316		budget:budget-general etape:plf exercice:2025 grandeur:cp mission:justice programme:p335 titre:t3 unite:euro
+p285-t385	3	4	5915249		budget:budget-general etape:plf exercice:2025 grandeur:cp mission:justice programme:p335 unite:euro
 p287-t254	0	1	3469933		action:p335-01 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:justice programme:p335 titre:t2 unite:euro
 p287-t254	0	2	1362523		action:p335-01 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:justice programme:p335 titre:hors-t2 unite:euro
 p287-t254	0	3	4832456		action:p335-01 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:justice programme:p335 unite:euro

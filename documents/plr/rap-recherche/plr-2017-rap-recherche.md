@@ -5842,15 +5842,15 @@ Tableau de financement abrégé (en milliers d’euros)
 
 Avertissement
 
-<!-- tableau id=p150-t184 pages=150 unite="(en milliers d’euros)" -->
+<!-- tableau id=p150-t184 pages=150 unite="(en milliers d’euros)" lignes="Budget initial 2017|Compte de résultat 2017 (1)" -->
 Les dépenses présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
 
-| Destination › Budget initial 2017 Compte de résultat 2017 (1) | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 114 - Immobilier | 5 643 | 2 243 | 2 344 |  |  | 15 | 45 | 7 901 | 8 032 |
-|  | 5 438 | 2 072 | 2 212 | 0 | 0 | 9 | 27 | 7 519 | 7 677 |
-| Budget initial 2017 | 5 643 | 2 243 | 2 344 |  |  | 15 | 45 | 7 901 | 8 032 |
-| Compte financier 2017 (1) | 5 438 | 2 072 | 2 212 | 0 | 0 | 9 | 27 | 7 519 | 7 677 |
+| Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 114 - Immobilier | Budget initial 2017 | 5 643 | 2 243 | 2 344 |  |  | 15 | 45 | 7 901 | 8 032 |
+| + | Compte de résultat 2017 (1) | 5 438 | 2 072 | 2 212 | 0 | 0 | 9 | 27 | 7 519 | 7 677 |
+| Budget initial 2017 |  | 5 643 | 2 243 | 2 344 |  |  | 15 | 45 | 7 901 | 8 032 |
+| Compte financier 2017 (1) |  | 5 438 | 2 072 | 2 212 | 0 | 0 | 9 | 27 | 7 519 | 7 677 |
 <!-- /tableau -->
 
 (1) Voté ou soumis à l’approbation du conseil d’administration ou soumis à certification du commissaire aux comptes.
@@ -11890,15 +11890,15 @@ En termes de produits et d'écarts constatées entre prévision et exécution : 
 
 Avertissement
 
-<!-- tableau id=p292-t470 pages=292 unite="(en milliers d’euros)" -->
+<!-- tableau id=p292-t470 pages=292 unite="(en milliers d’euros)" lignes="Budget initial 2017|Compte de résultat 2017 (1)" -->
 Les dépenses présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
 
-| Destination › Budget initial 2017 Compte de résultat 2017 (1) | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Destinations | 110 980 | 75 984 | 72 585 |  |  | 36 723 | 31 765 | 223 687 | 215 330 |
-|  | 107 968 | 73 200 | 58 657 | 0 | 0 | 27 122 | 26 537 | 208 290 | 193 162 |
-| Budget initial 2017 | 110 980 | 75 984 | 72 585 |  |  | 36 723 | 31 765 | 223 687 | 215 330 |
-| Compte financier 2017 (1) | 107 968 | 73 200 | 58 657 | 0 | 0 | 27 122 | 26 537 | 208 290 | 193 162 |
+| Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Destinations | Budget initial 2017 | 110 980 | 75 984 | 72 585 |  |  | 36 723 | 31 765 | 223 687 | 215 330 |
+| + | Compte de résultat 2017 (1) | 107 968 | 73 200 | 58 657 | 0 | 0 | 27 122 | 26 537 | 208 290 | 193 162 |
+| Budget initial 2017 |  | 110 980 | 75 984 | 72 585 |  |  | 36 723 | 31 765 | 223 687 | 215 330 |
+| Compte financier 2017 (1) |  | 107 968 | 73 200 | 58 657 | 0 | 0 | 27 122 | 26 537 | 208 290 | 193 162 |
 <!-- /tableau -->
 
 (1) Voté ou soumis à l’approbation du conseil d’administration ou soumis à certification du commissaire aux comptes.
@@ -20073,15 +20073,15 @@ Les autres ressources proviennent de cessions d’immobilisations.
 
 Avertissement
 
-<!-- tableau id=p493-t321 pages=493 unite="(en milliers d’euros)" -->
+<!-- tableau id=p493-t321 pages=493 unite="(en milliers d’euros)" lignes="Budget initial 2017|Compte de résultat 2017 (1)" -->
 Les dépenses présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
 
-| Destination › Budget initial 2017 Compte de résultat 2017 (1) | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| LNE | 51 925 |  | 24 275 |  |  |  | 3 065 | 51 925 | 79 265 |
-|  | 50 704 |  | 23 901 |  |  |  | 3 179 | 50 704 | 77 784 |
-| Budget initial 2017 | 51 925 |  | 24 275 |  |  |  | 3 065 | 51 925 | 79 265 |
-| Compte financier 2017 (1) | 50 704 |  | 23 901 |  |  |  | 3 179 | 50 704 | 77 784 |
+| Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| LNE | Budget initial 2017 | 51 925 |  | 24 275 |  |  |  | 3 065 | 51 925 | 79 265 |
+| + | Compte de résultat 2017 (1) | 50 704 |  | 23 901 |  |  |  | 3 179 | 50 704 | 77 784 |
+| Budget initial 2017 |  | 51 925 |  | 24 275 |  |  |  | 3 065 | 51 925 | 79 265 |
+| Compte financier 2017 (1) |  | 50 704 |  | 23 901 |  |  |  | 3 179 | 50 704 | 77 784 |
 <!-- /tableau -->
 
 (1) Voté ou soumis à l’approbation du conseil d’administration ou soumis à certification du commissaire aux comptes.
@@ -23012,15 +23012,15 @@ Tableau de financement abrégé (en milliers d’euros)
 
 Avertissement
 
-<!-- tableau id=p573-t372 pages=573 unite="(en milliers d’euros)" -->
+<!-- tableau id=p573-t372 pages=573 unite="(en milliers d’euros)" lignes="Budget initial 2017|Compte de résultat 2017 (1)" -->
 Les dépenses présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
 
-| Destination › Budget initial 2017 Compte de résultat 2017 (1) | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| TOTAL | 3 921 |  | 2 636 |  | 3 034 |  | 78 | 3 921 | 9 669 |
-|  | 3 628 |  | 2 914 |  | 3 246 |  | 48 | 3 628 | 9 836 |
-| Budget initial 2017 | 3 921 |  | 2 636 |  | 3 034 |  | 78 | 3 921 | 9 669 |
-| Compte financier 2017 (1) | 3 628 |  | 2 914 |  | 3 246 |  | 48 | 3 628 | 9 836 |
+| Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| TOTAL | Budget initial 2017 | 3 921 |  | 2 636 |  | 3 034 |  | 78 | 3 921 | 9 669 |
+| + | Compte de résultat 2017 (1) | 3 628 |  | 2 914 |  | 3 246 |  | 48 | 3 628 | 9 836 |
+| Budget initial 2017 |  | 3 921 |  | 2 636 |  | 3 034 |  | 78 | 3 921 | 9 669 |
+| Compte financier 2017 (1) |  | 3 628 |  | 2 914 |  | 3 246 |  | 48 | 3 628 | 9 836 |
 <!-- /tableau -->
 
 (1) Voté ou soumis à l’approbation du conseil d’administration ou soumis à certification du commissaire aux comptes.

@@ -468,7 +468,8 @@ Indicateur 7.1 : Taux de féminisation dans les primo-nominations (P354)
 | + | PLF 2025 | 23 858 884 | -84,77 % |  | 25 778 576 | -83,52 % |  |
 | + | Prévision indicative 2026 | 64 351 204 | \+169,72 % |  | 74 326 907 | \+188,33 % |  |
 | + | Prévision indicative 2027 | 122 218 570 | \+89,92 % |  | 140 599 672 | \+89,16 % |  |
-| › Titre 5 – Dépenses d’investissement | LFI 2024 | 191 268 | -100,00 % |  | 311 177 | -100,00 % |  |
+| › Titre 5 – Dépenses d’investissement | LFI 2024 | 191 268 |  |  | 311 177 |  |  |
+| + | PLF 2025 |  | -100,00 % |  |  | -100,00 % |  |
 | › Titre 6 – Dépenses d’intervention | LFI 2024 | 77 055 672 |  |  | 77 055 672 |  |  |
 | + | PLF 2025 | 69 120 672 | -10,30 % |  | 69 120 672 | -10,30 % |  |
 | + | Prévision indicative 2026 | 186 429 444 | \+169,72 % |  | 178 519 108 | \+158,27 % |  |

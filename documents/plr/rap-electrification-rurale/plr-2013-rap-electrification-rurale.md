@@ -927,32 +927,28 @@ La mesure de cet indicateur est basée sur l’enveloppe prévisionnelle qui est
 
 ### 2012 / AUTORISATIONS D’ENGAGEMENT
 
-<!-- tableau id=p037-t255 pages=37 -->
+<!-- tableau id=p037-t255 pages=37 lignes="Prévision LFI 2012|Consommation 2012" -->
 2012 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | + | Titre 6 › Dépenses d’intervention | Total y.c. FDC et ADP |
-| --- | --- | --- | --- |
-| Prévision LFI 2012 |  |  |  |
-| Consommation 2012 |  |  |  |
-| 01 | Aides pour les opérations de | 8 000 000 | 8 000 000 |
-|  | maîtrise de la demande d’électricité, de production d’électricité par des énergies renouvelables ou de production de proximité dans les zones non interconnectées, déclarations d’utilité publique et intempéries | 14 398 953 | 14 398 953 |
-| Total des AE prévues en LFI |  | 8 000 000 | 8 000 000 |
-| Total des AE consommées |  | 14 398 953 | 14 398 953 |
+| Numéro et intitulé de l’action / sous-action | + |  | Titre 6 › Dépenses d’intervention | Total y.c. FDC et ADP |
+| --- | --- | --- | --- | --- |
+| 01 | Aides pour les opérations de maîtrise de la demande d’électricité, de production d’électricité par des énergies renouvelables ou de production de proximité dans les zones non interconnectées, déclarations d’utilité publique et intempéries | Prévision LFI 2012 | 8 000 000 | 8 000 000 |
+| + |  | Consommation 2012 | 14 398 953 | 14 398 953 |
+| Total des AE prévues en LFI |  |  | 8 000 000 | 8 000 000 |
+| Total des AE consommées |  |  | 14 398 953 | 14 398 953 |
 <!-- /tableau -->
 
 ### 2012 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p037-t441 pages=37 -->
+<!-- tableau id=p037-t441 pages=37 lignes="Prévision LFI 2012|Consommation 2012" -->
 2012 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | + | Titre 6 › Dépenses d’intervention | Total y.c. FDC et ADP |
-| --- | --- | --- | --- |
-| Prévision LFI 2012 |  |  |  |
-| Consommation 2012 |  |  |  |
-| 01 | Aides pour les opérations de | 8 000 000 | 8 000 000 |
-|  | maîtrise de la demande d’électricité, de production d’électricité par des énergies renouvelables ou de production de proximité dans les zones non interconnectées, déclarations d’utilité publique et intempéries | 2 500 478 | 2 500 478 |
-| Total des CP prévus en LFI |  | 8 000 000 | 8 000 000 |
-| Total des CP consommés |  | 2 500 478 | 2 500 478 |
+| Numéro et intitulé de l’action / sous-action | + |  | Titre 6 › Dépenses d’intervention | Total y.c. FDC et ADP |
+| --- | --- | --- | --- | --- |
+| 01 | Aides pour les opérations de maîtrise de la demande d’électricité, de production d’électricité par des énergies renouvelables ou de production de proximité dans les zones non interconnectées, déclarations d’utilité publique et intempéries | Prévision LFI 2012 | 8 000 000 | 8 000 000 |
+| + |  | Consommation 2012 | 2 500 478 | 2 500 478 |
+| Total des CP prévus en LFI |  |  | 8 000 000 | 8 000 000 |
+| Total des CP consommés |  |  | 2 500 478 | 2 500 478 |
 <!-- /tableau -->
 
 <!-- p. 38 -->

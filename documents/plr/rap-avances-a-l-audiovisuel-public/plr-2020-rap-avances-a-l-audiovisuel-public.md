@@ -873,34 +873,32 @@ Ainsi, en 2020, en dépit de la perte de chiffre d’affaires publicitaire, du r
 
 ### 2020 / AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p028-t262 pages=28 -->
+<!-- tableau id=p028-t262 pages=28 lignes="Prévision LFI 2020|Consommation 2020" -->
 2020 / AUTORISATIONS D'ENGAGEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2020 Consommation 2020 | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FdC et AdP prévus en LFI |
-| --- | --- | --- | --- |
-| 01 – France Télévisions | 2 481 865 294 | 2 481 865 294 | 2 481 865 294 |
-|  | 2 481 865 294 | 2 481 865 294 |  |
-| Total des AE prévues en LFI | 2 481 865 294 | 2 481 865 294 | 2 481 865 294 |
-| Ouvertures / annulations par FdC et AdP |  |  |  |
-| Ouvertures / annulations hors FdC et AdP |  |  |  |
-| Total des AE ouvertes | 2 481 865 294 | 2 481 865 294 |  |
-| Total des AE consommées | 2 481 865 294 | 2 481 865 294 |  |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FdC et AdP prévus en LFI |
+| --- | --- | --- | --- | --- |
+| 01 – France Télévisions | Prévision LFI 2020 | 2 481 865 294 | 2 481 865 294 | 2 481 865 294 |
+| + | Consommation 2020 | 2 481 865 294 | 2 481 865 294 |  |
+| Total des AE prévues en LFI |  | 2 481 865 294 | 2 481 865 294 | 2 481 865 294 |
+| Ouvertures / annulations par FdC et AdP Ouvertures / annulations hors FdC et AdP |  |  |  |  |
+| Total des AE ouvertes |  | 2 481 865 294 | 2 481 865 294 |  |
+| Total des AE consommées |  | 2 481 865 294 | 2 481 865 294 |  |
 <!-- /tableau -->
 
 ### 2020 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p028-t451 pages=28 -->
+<!-- tableau id=p028-t451 pages=28 lignes="Prévision LFI 2020|Consommation 2020" -->
 2020 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2020 Consommation 2020 | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FdC et AdP prévus en LFI |
-| --- | --- | --- | --- |
-| 01 – France Télévisions | 2 481 865 294 | 2 481 865 294 | 2 481 865 294 |
-|  | 2 481 865 294 | 2 481 865 294 |  |
-| Total des CP prévus en LFI | 2 481 865 294 | 2 481 865 294 | 2 481 865 294 |
-| Ouvertures / annulations par FdC et AdP |  |  |  |
-| Ouvertures / annulations hors FdC et AdP |  |  |  |
-| Total des CP ouverts | 2 481 865 294 | 2 481 865 294 |  |
-| Total des CP consommés | 2 481 865 294 | 2 481 865 294 |  |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FdC et AdP prévus en LFI |
+| --- | --- | --- | --- | --- |
+| 01 – France Télévisions | Prévision LFI 2020 | 2 481 865 294 | 2 481 865 294 | 2 481 865 294 |
+| + | Consommation 2020 | 2 481 865 294 | 2 481 865 294 |  |
+| Total des CP prévus en LFI |  | 2 481 865 294 | 2 481 865 294 | 2 481 865 294 |
+| Ouvertures / annulations par FdC et AdP Ouvertures / annulations hors FdC et AdP |  |  |  |  |
+| Total des CP ouverts |  | 2 481 865 294 | 2 481 865 294 |  |
+| Total des CP consommés |  | 2 481 865 294 | 2 481 865 294 |  |
 <!-- /tableau -->
 
 <!-- p. 29 -->
@@ -910,28 +908,28 @@ Ainsi, en 2020, en dépit de la perte de chiffre d’affaires publicitaire, du r
 
 ### 2019 / AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p029-t262 pages=29 -->
+<!-- tableau id=p029-t262 pages=29 lignes="Prévision LFI 2019|Consommation 2019" -->
 2019 / AUTORISATIONS D'ENGAGEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2019 Consommation 2019 | Titre 7 Dépenses d’opérations financières | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
-| --- | --- | --- | --- |
-| 01 – France Télévisions | 2 543 117 594 | 2 543 117 594 | 2 543 117 594 |
-|  | 2 543 117 594 |  | 2 543 117 594 |
-| Total des AE prévues en LFI 2 543 117 594 |  | 2 543 117 594 | 2 543 117 594 |
-| Total des AE consommées 2 543 117 594 |  |  | 2 543 117 594 |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 7 Dépenses d’opérations financières | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
+| --- | --- | --- | --- | --- |
+| 01 – France Télévisions | Prévision LFI 2019 | 2 543 117 594 | 2 543 117 594 | 2 543 117 594 |
+| + | Consommation 2019 | 2 543 117 594 |  | 2 543 117 594 |
+| Total des AE prévues en LFI 2 543 117 594 |  |  | 2 543 117 594 | 2 543 117 594 |
+| Total des AE consommées 2 543 117 594 |  |  |  | 2 543 117 594 |
 <!-- /tableau -->
 
 ### 2019 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p029-t410 pages=29 -->
+<!-- tableau id=p029-t410 pages=29 lignes="Prévision LFI 2019|Consommation 2019" -->
 2019 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2019 Consommation 2019 | Titre 7 Dépenses d’opérations financières | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
-| --- | --- | --- | --- |
-| 01 – France Télévisions | 2 543 117 594 | 2 543 117 594 | 2 543 117 594 |
-|  | 2 543 117 594 |  | 2 543 117 594 |
-| Total des CP prévus en LFI 2 543 117 594 |  | 2 543 117 594 | 2 543 117 594 |
-| Total des CP consommés 2 543 117 594 |  |  | 2 543 117 594 |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 7 Dépenses d’opérations financières | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
+| --- | --- | --- | --- | --- |
+| 01 – France Télévisions | Prévision LFI 2019 | 2 543 117 594 | 2 543 117 594 | 2 543 117 594 |
+| + | Consommation 2019 | 2 543 117 594 |  | 2 543 117 594 |
+| Total des CP prévus en LFI 2 543 117 594 |  |  | 2 543 117 594 | 2 543 117 594 |
+| Total des CP consommés 2 543 117 594 |  |  |  | 2 543 117 594 |
 <!-- /tableau -->
 
 ### PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -987,18 +985,18 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (2)
 
 ### ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
 
-<!-- tableau id=p031-t272 pages=31 -->
+<!-- tableau id=p031-t272 pages=31 lignes="Prévision LFI|Consommation" -->
 ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI Consommation | Autorisations d'engagement › Titre 2 * Dépenses de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total y.c. FdC et AdP | Crédits de paiement › Titre 2 * Dépenses de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total y.c. FdC et AdP |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 – France Télévisions |  | 2 481 865 294 | 2 481 865 294 |  | 2 481 865 294 | 2 481 865 294 |
-|  |  | 2 481 865 294 | 2 481 865 294 |  | 2 481 865 294 | 2 481 865 294 |
-| Total des crédits prévus en LFI * | 0 | 2 481 865 294 | 2 481 865 294 | 0 | 2 481 865 294 | 2 481 865 294 |
-| Ouvertures / annulations y.c. FdC et AdP |  |  |  |  |  |  |
-| Total des crédits ouverts | 0 | 2 481 865 294 | 2 481 865 294 | 0 | 2 481 865 294 | 2 481 865 294 |
-| Total des crédits consommés | 0 | 2 481 865 294 | 2 481 865 294 | 0 | 2 481 865 294 | 2 481 865 294 |
-| Crédits ouverts - crédits consommés |  |  |  |  |  |  |
+| Numéro et intitulé de l'action ou de la sous-action |  | Autorisations d'engagement › Titre 2 * Dépenses de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total y.c. FdC et AdP | Crédits de paiement › Titre 2 * Dépenses de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total y.c. FdC et AdP |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – France Télévisions | Prévision LFI |  | 2 481 865 294 | 2 481 865 294 |  | 2 481 865 294 | 2 481 865 294 |
+| + | Consommation |  | 2 481 865 294 | 2 481 865 294 |  | 2 481 865 294 | 2 481 865 294 |
+| Total des crédits prévus en LFI * |  | 0 | 2 481 865 294 | 2 481 865 294 | 0 | 2 481 865 294 | 2 481 865 294 |
+| Ouvertures / annulations y.c. FdC et AdP |  |  |  |  |  |  |  |
+| Total des crédits ouverts |  | 0 | 2 481 865 294 | 2 481 865 294 | 0 | 2 481 865 294 | 2 481 865 294 |
+| Total des crédits consommés |  | 0 | 2 481 865 294 | 2 481 865 294 | 0 | 2 481 865 294 | 2 481 865 294 |
+| Crédits ouverts - crédits consommés |  |  |  |  |  |  |  |
 
 * hors FdC et AdP pour les montants de la LFI
 <!-- /tableau -->
@@ -1116,13 +1114,13 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 *
 
 ### 01 – France Télévisions
 
-<!-- tableau id=p036-t242 pages=36 -->
+<!-- tableau id=p036-t242 pages=36 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 01 – France Télévisions
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 – France Télévisions |  | 2 481 865 294 | 2 481 865 294 |  | 2 481 865 294 | 2 481 865 294 |
-|  |  | 2 481 865 294 | 2 481 865 294 |  | 2 481 865 294 | 2 481 865 294 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – France Télévisions | Prévision LFI y.c. FdC et AdP |  | 2 481 865 294 | 2 481 865 294 |  | 2 481 865 294 | 2 481 865 294 |
+| + | Réalisation |  | 2 481 865 294 | 2 481 865 294 |  | 2 481 865 294 | 2 481 865 294 |
 <!-- /tableau -->
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -1375,34 +1373,32 @@ L’entreprise continue, en outre, la mise en œuvre d’une démarche de modér
 
 ### 2020 / AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p044-t262 pages=44 -->
+<!-- tableau id=p044-t262 pages=44 lignes="Prévision LFI 2020|Consommation 2020" -->
 2020 / AUTORISATIONS D'ENGAGEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2020 Consommation 2020 | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FdC et AdP prévus en LFI |
-| --- | --- | --- | --- |
-| 01 – ARTE France | 281 109 563 | 281 109 563 | 281 109 563 |
-|  | 281 109 563 | 281 109 563 |  |
-| Total des AE prévues en LFI | 281 109 563 | 281 109 563 | 281 109 563 |
-| Ouvertures / annulations par FdC et AdP |  |  |  |
-| Ouvertures / annulations hors FdC et AdP |  |  |  |
-| Total des AE ouvertes | 281 109 563 | 281 109 563 |  |
-| Total des AE consommées | 281 109 563 | 281 109 563 |  |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FdC et AdP prévus en LFI |
+| --- | --- | --- | --- | --- |
+| 01 – ARTE France | Prévision LFI 2020 | 281 109 563 | 281 109 563 | 281 109 563 |
+| + | Consommation 2020 | 281 109 563 | 281 109 563 |  |
+| Total des AE prévues en LFI |  | 281 109 563 | 281 109 563 | 281 109 563 |
+| Ouvertures / annulations par FdC et AdP Ouvertures / annulations hors FdC et AdP |  |  |  |  |
+| Total des AE ouvertes |  | 281 109 563 | 281 109 563 |  |
+| Total des AE consommées |  | 281 109 563 | 281 109 563 |  |
 <!-- /tableau -->
 
 ### 2020 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p044-t451 pages=44 -->
+<!-- tableau id=p044-t451 pages=44 lignes="Prévision LFI 2020|Consommation 2020" -->
 2020 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2020 Consommation 2020 | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FdC et AdP prévus en LFI |
-| --- | --- | --- | --- |
-| 01 – ARTE France | 281 109 563 | 281 109 563 | 281 109 563 |
-|  | 281 109 563 | 281 109 563 |  |
-| Total des CP prévus en LFI | 281 109 563 | 281 109 563 | 281 109 563 |
-| Ouvertures / annulations par FdC et AdP |  |  |  |
-| Ouvertures / annulations hors FdC et AdP |  |  |  |
-| Total des CP ouverts | 281 109 563 | 281 109 563 |  |
-| Total des CP consommés | 281 109 563 | 281 109 563 |  |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FdC et AdP prévus en LFI |
+| --- | --- | --- | --- | --- |
+| 01 – ARTE France | Prévision LFI 2020 | 281 109 563 | 281 109 563 | 281 109 563 |
+| + | Consommation 2020 | 281 109 563 | 281 109 563 |  |
+| Total des CP prévus en LFI |  | 281 109 563 | 281 109 563 | 281 109 563 |
+| Ouvertures / annulations par FdC et AdP Ouvertures / annulations hors FdC et AdP |  |  |  |  |
+| Total des CP ouverts |  | 281 109 563 | 281 109 563 |  |
+| Total des CP consommés |  | 281 109 563 | 281 109 563 |  |
 <!-- /tableau -->
 
 <!-- p. 45 -->
@@ -1412,28 +1408,28 @@ L’entreprise continue, en outre, la mise en œuvre d’une démarche de modér
 
 ### 2019 / AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p045-t263 pages=45 -->
+<!-- tableau id=p045-t263 pages=45 lignes="Prévision LFI 2019|Consommation 2019" -->
 2019 / AUTORISATIONS D'ENGAGEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2019 Consommation 2019 | Titre 7 Dépenses d’opérations financières | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
-| --- | --- | --- | --- |
-| 01 – ARTE France | 283 330 563 | 283 330 563 | 283 330 563 |
-|  | 283 330 563 |  | 283 330 563 |
-| Total des AE prévues en LFI 283 330 563 |  | 283 330 563 | 283 330 563 |
-| Total des AE consommées 283 330 563 |  |  | 283 330 563 |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 7 Dépenses d’opérations financières | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
+| --- | --- | --- | --- | --- |
+| 01 – ARTE France | Prévision LFI 2019 | 283 330 563 | 283 330 563 | 283 330 563 |
+| + | Consommation 2019 | 283 330 563 |  | 283 330 563 |
+| Total des AE prévues en LFI 283 330 563 |  |  | 283 330 563 | 283 330 563 |
+| Total des AE consommées 283 330 563 |  |  |  | 283 330 563 |
 <!-- /tableau -->
 
 ### 2019 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p045-t411 pages=45 -->
+<!-- tableau id=p045-t411 pages=45 lignes="Prévision LFI 2019|Consommation 2019" -->
 2019 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2019 Consommation 2019 | Titre 7 Dépenses d’opérations financières | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
-| --- | --- | --- | --- |
-| 01 – ARTE France | 283 330 563 | 283 330 563 | 283 330 563 |
-|  | 283 330 563 |  | 283 330 563 |
-| Total des CP prévus en LFI 283 330 563 |  | 283 330 563 | 283 330 563 |
-| Total des CP consommés 283 330 563 |  |  | 283 330 563 |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 7 Dépenses d’opérations financières | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
+| --- | --- | --- | --- | --- |
+| 01 – ARTE France | Prévision LFI 2019 | 283 330 563 | 283 330 563 | 283 330 563 |
+| + | Consommation 2019 | 283 330 563 |  | 283 330 563 |
+| Total des CP prévus en LFI 283 330 563 |  |  | 283 330 563 | 283 330 563 |
+| Total des CP consommés 283 330 563 |  |  |  | 283 330 563 |
 <!-- /tableau -->
 
 ### PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -1460,18 +1456,18 @@ PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
 ### ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
 
-<!-- tableau id=p046-t272 pages=46 -->
+<!-- tableau id=p046-t272 pages=46 lignes="Prévision LFI|Consommation" -->
 ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI Consommation | Autorisations d'engagement › Titre 2 * Dépenses de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total y.c. FdC et AdP | Crédits de paiement › Titre 2 * Dépenses de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total y.c. FdC et AdP |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 – ARTE France |  | 281 109 563 | 281 109 563 |  | 281 109 563 | 281 109 563 |
-|  |  | 281 109 563 | 281 109 563 |  | 281 109 563 | 281 109 563 |
-| Total des crédits prévus en LFI * | 0 | 281 109 563 | 281 109 563 | 0 | 281 109 563 | 281 109 563 |
-| Ouvertures / annulations y.c. FdC et AdP |  |  |  |  |  |  |
-| Total des crédits ouverts | 0 | 281 109 563 | 281 109 563 | 0 | 281 109 563 | 281 109 563 |
-| Total des crédits consommés | 0 | 281 109 563 | 281 109 563 | 0 | 281 109 563 | 281 109 563 |
-| Crédits ouverts - crédits consommés |  |  |  |  |  |  |
+| Numéro et intitulé de l'action ou de la sous-action |  | Autorisations d'engagement › Titre 2 * Dépenses de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total y.c. FdC et AdP | Crédits de paiement › Titre 2 * Dépenses de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total y.c. FdC et AdP |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – ARTE France | Prévision LFI |  | 281 109 563 | 281 109 563 |  | 281 109 563 | 281 109 563 |
+| + | Consommation |  | 281 109 563 | 281 109 563 |  | 281 109 563 | 281 109 563 |
+| Total des crédits prévus en LFI * |  | 0 | 281 109 563 | 281 109 563 | 0 | 281 109 563 | 281 109 563 |
+| Ouvertures / annulations y.c. FdC et AdP |  |  |  |  |  |  |  |
+| Total des crédits ouverts |  | 0 | 281 109 563 | 281 109 563 | 0 | 281 109 563 | 281 109 563 |
+| Total des crédits consommés |  | 0 | 281 109 563 | 281 109 563 | 0 | 281 109 563 | 281 109 563 |
+| Crédits ouverts - crédits consommés |  |  |  |  |  |  |  |
 
 * hors FdC et AdP pour les montants de la LFI
 <!-- /tableau -->
@@ -1574,13 +1570,13 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 *
 
 ### 01 – ARTE France
 
-<!-- tableau id=p053-t242 pages=53 -->
+<!-- tableau id=p053-t242 pages=53 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 01 – ARTE France
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 – ARTE France |  | 281 109 563 | 281 109 563 |  | 281 109 563 | 281 109 563 |
-|  |  | 281 109 563 | 281 109 563 |  | 281 109 563 | 281 109 563 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – ARTE France | Prévision LFI y.c. FdC et AdP |  | 281 109 563 | 281 109 563 |  | 281 109 563 | 281 109 563 |
+| + | Réalisation |  | 281 109 563 | 281 109 563 |  | 281 109 563 | 281 109 563 |
 <!-- /tableau -->
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -1980,34 +1976,32 @@ Ce résultat d’exploitation déficitaire s’entend néanmoins avant prise en 
 
 ### 2020 / AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p065-t262 pages=65 -->
+<!-- tableau id=p065-t262 pages=65 lignes="Prévision LFI 2020|Consommation 2020" -->
 2020 / AUTORISATIONS D'ENGAGEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2020 Consommation 2020 | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FdC et AdP prévus en LFI |
-| --- | --- | --- | --- |
-| 01 – Radio France | 599 602 670 | 599 602 670 | 599 602 670 |
-|  | 599 602 670 | 599 602 670 |  |
-| Total des AE prévues en LFI | 599 602 670 | 599 602 670 | 599 602 670 |
-| Ouvertures / annulations par FdC et AdP |  |  |  |
-| Ouvertures / annulations hors FdC et AdP |  |  |  |
-| Total des AE ouvertes | 599 602 670 | 599 602 670 |  |
-| Total des AE consommées | 599 602 670 | 599 602 670 |  |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FdC et AdP prévus en LFI |
+| --- | --- | --- | --- | --- |
+| 01 – Radio France | Prévision LFI 2020 | 599 602 670 | 599 602 670 | 599 602 670 |
+| + | Consommation 2020 | 599 602 670 | 599 602 670 |  |
+| Total des AE prévues en LFI |  | 599 602 670 | 599 602 670 | 599 602 670 |
+| Ouvertures / annulations par FdC et AdP Ouvertures / annulations hors FdC et AdP |  |  |  |  |
+| Total des AE ouvertes |  | 599 602 670 | 599 602 670 |  |
+| Total des AE consommées |  | 599 602 670 | 599 602 670 |  |
 <!-- /tableau -->
 
 ### 2020 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p065-t451 pages=65 -->
+<!-- tableau id=p065-t451 pages=65 lignes="Prévision LFI 2020|Consommation 2020" -->
 2020 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2020 Consommation 2020 | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FdC et AdP prévus en LFI |
-| --- | --- | --- | --- |
-| 01 – Radio France | 599 602 670 | 599 602 670 | 599 602 670 |
-|  | 599 602 670 | 599 602 670 |  |
-| Total des CP prévus en LFI | 599 602 670 | 599 602 670 | 599 602 670 |
-| Ouvertures / annulations par FdC et AdP |  |  |  |
-| Ouvertures / annulations hors FdC et AdP |  |  |  |
-| Total des CP ouverts | 599 602 670 | 599 602 670 |  |
-| Total des CP consommés | 599 602 670 | 599 602 670 |  |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FdC et AdP prévus en LFI |
+| --- | --- | --- | --- | --- |
+| 01 – Radio France | Prévision LFI 2020 | 599 602 670 | 599 602 670 | 599 602 670 |
+| + | Consommation 2020 | 599 602 670 | 599 602 670 |  |
+| Total des CP prévus en LFI |  | 599 602 670 | 599 602 670 | 599 602 670 |
+| Ouvertures / annulations par FdC et AdP Ouvertures / annulations hors FdC et AdP |  |  |  |  |
+| Total des CP ouverts |  | 599 602 670 | 599 602 670 |  |
+| Total des CP consommés |  | 599 602 670 | 599 602 670 |  |
 <!-- /tableau -->
 
 <!-- p. 66 -->
@@ -2017,28 +2011,28 @@ Ce résultat d’exploitation déficitaire s’entend néanmoins avant prise en 
 
 ### 2019 / AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p066-t262 pages=66 -->
+<!-- tableau id=p066-t262 pages=66 lignes="Prévision LFI 2019|Consommation 2019" -->
 2019 / AUTORISATIONS D'ENGAGEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2019 Consommation 2019 | Titre 7 Dépenses d’opérations financières | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
-| --- | --- | --- | --- |
-| 01 – Radio France | 604 707 670 | 604 707 670 | 604 707 670 |
-|  | 604 707 670 |  | 604 707 670 |
-| Total des AE prévues en LFI 604 707 670 |  | 604 707 670 | 604 707 670 |
-| Total des AE consommées 604 707 670 |  |  | 604 707 670 |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 7 Dépenses d’opérations financières | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
+| --- | --- | --- | --- | --- |
+| 01 – Radio France | Prévision LFI 2019 | 604 707 670 | 604 707 670 | 604 707 670 |
+| + | Consommation 2019 | 604 707 670 |  | 604 707 670 |
+| Total des AE prévues en LFI 604 707 670 |  |  | 604 707 670 | 604 707 670 |
+| Total des AE consommées 604 707 670 |  |  |  | 604 707 670 |
 <!-- /tableau -->
 
 ### 2019 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p066-t410 pages=66 -->
+<!-- tableau id=p066-t410 pages=66 lignes="Prévision LFI 2019|Consommation 2019" -->
 2019 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2019 Consommation 2019 | Titre 7 Dépenses d’opérations financières | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
-| --- | --- | --- | --- |
-| 01 – Radio France | 604 707 670 | 604 707 670 | 604 707 670 |
-|  | 604 707 670 |  | 604 707 670 |
-| Total des CP prévus en LFI 604 707 670 |  | 604 707 670 | 604 707 670 |
-| Total des CP consommés 604 707 670 |  |  | 604 707 670 |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 7 Dépenses d’opérations financières | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
+| --- | --- | --- | --- | --- |
+| 01 – Radio France | Prévision LFI 2019 | 604 707 670 | 604 707 670 | 604 707 670 |
+| + | Consommation 2019 | 604 707 670 |  | 604 707 670 |
+| Total des CP prévus en LFI 604 707 670 |  |  | 604 707 670 | 604 707 670 |
+| Total des CP consommés 604 707 670 |  |  |  | 604 707 670 |
 <!-- /tableau -->
 
 ### PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -2065,18 +2059,18 @@ PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
 ### ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
 
-<!-- tableau id=p067-t272 pages=67 -->
+<!-- tableau id=p067-t272 pages=67 lignes="Prévision LFI|Consommation" -->
 ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI Consommation | Autorisations d'engagement › Titre 2 * Dépenses de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total y.c. FdC et AdP | Crédits de paiement › Titre 2 * Dépenses de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total y.c. FdC et AdP |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 – Radio France |  | 599 602 670 | 599 602 670 |  | 599 602 670 | 599 602 670 |
-|  |  | 599 602 670 | 599 602 670 |  | 599 602 670 | 599 602 670 |
-| Total des crédits prévus en LFI * | 0 | 599 602 670 | 599 602 670 | 0 | 599 602 670 | 599 602 670 |
-| Ouvertures / annulations y.c. FdC et AdP |  |  |  |  |  |  |
-| Total des crédits ouverts | 0 | 599 602 670 | 599 602 670 | 0 | 599 602 670 | 599 602 670 |
-| Total des crédits consommés | 0 | 599 602 670 | 599 602 670 | 0 | 599 602 670 | 599 602 670 |
-| Crédits ouverts - crédits consommés |  |  |  |  |  |  |
+| Numéro et intitulé de l'action ou de la sous-action |  | Autorisations d'engagement › Titre 2 * Dépenses de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total y.c. FdC et AdP | Crédits de paiement › Titre 2 * Dépenses de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total y.c. FdC et AdP |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Radio France | Prévision LFI |  | 599 602 670 | 599 602 670 |  | 599 602 670 | 599 602 670 |
+| + | Consommation |  | 599 602 670 | 599 602 670 |  | 599 602 670 | 599 602 670 |
+| Total des crédits prévus en LFI * |  | 0 | 599 602 670 | 599 602 670 | 0 | 599 602 670 | 599 602 670 |
+| Ouvertures / annulations y.c. FdC et AdP |  |  |  |  |  |  |  |
+| Total des crédits ouverts |  | 0 | 599 602 670 | 599 602 670 | 0 | 599 602 670 | 599 602 670 |
+| Total des crédits consommés |  | 0 | 599 602 670 | 599 602 670 | 0 | 599 602 670 | 599 602 670 |
+| Crédits ouverts - crédits consommés |  |  |  |  |  |  |  |
 
 * hors FdC et AdP pour les montants de la LFI
 <!-- /tableau -->
@@ -2212,13 +2206,13 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 *
 
 ### 01 – Radio France
 
-<!-- tableau id=p072-t242 pages=72 -->
+<!-- tableau id=p072-t242 pages=72 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 01 – Radio France
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 – Radio France |  | 599 602 670 | 599 602 670 |  | 599 602 670 | 599 602 670 |
-|  |  | 599 602 670 | 599 602 670 |  | 599 602 670 | 599 602 670 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Radio France | Prévision LFI y.c. FdC et AdP |  | 599 602 670 | 599 602 670 |  | 599 602 670 | 599 602 670 |
+| + | Réalisation |  | 599 602 670 | 599 602 670 |  | 599 602 670 | 599 602 670 |
 <!-- /tableau -->
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -2852,34 +2846,32 @@ Le résultat net anticipé en 2020 pourrait s’établir in fine à un niveau en
 
 ### 2020 / AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p087-t262 pages=87 -->
+<!-- tableau id=p087-t262 pages=87 lignes="Prévision LFI 2020|Consommation 2020" -->
 2020 / AUTORISATIONS D'ENGAGEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2020 Consommation 2020 | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FdC et AdP prévus en LFI |
-| --- | --- | --- | --- |
-| 01 – France Médias Monde | 260 508 150 | 260 508 150 | 260 508 150 |
-|  | 260 508 150 | 260 508 150 |  |
-| Total des AE prévues en LFI | 260 508 150 | 260 508 150 | 260 508 150 |
-| Ouvertures / annulations par FdC et AdP |  |  |  |
-| Ouvertures / annulations hors FdC et AdP |  |  |  |
-| Total des AE ouvertes | 260 508 150 | 260 508 150 |  |
-| Total des AE consommées | 260 508 150 | 260 508 150 |  |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FdC et AdP prévus en LFI |
+| --- | --- | --- | --- | --- |
+| 01 – France Médias Monde | Prévision LFI 2020 | 260 508 150 | 260 508 150 | 260 508 150 |
+| + | Consommation 2020 | 260 508 150 | 260 508 150 |  |
+| Total des AE prévues en LFI |  | 260 508 150 | 260 508 150 | 260 508 150 |
+| Ouvertures / annulations par FdC et AdP Ouvertures / annulations hors FdC et AdP |  |  |  |  |
+| Total des AE ouvertes |  | 260 508 150 | 260 508 150 |  |
+| Total des AE consommées |  | 260 508 150 | 260 508 150 |  |
 <!-- /tableau -->
 
 ### 2020 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p087-t451 pages=87 -->
+<!-- tableau id=p087-t451 pages=87 lignes="Prévision LFI 2020|Consommation 2020" -->
 2020 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2020 Consommation 2020 | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FdC et AdP prévus en LFI |
-| --- | --- | --- | --- |
-| 01 – France Médias Monde | 260 508 150 | 260 508 150 | 260 508 150 |
-|  | 260 508 150 | 260 508 150 |  |
-| Total des CP prévus en LFI | 260 508 150 | 260 508 150 | 260 508 150 |
-| Ouvertures / annulations par FdC et AdP |  |  |  |
-| Ouvertures / annulations hors FdC et AdP |  |  |  |
-| Total des CP ouverts | 260 508 150 | 260 508 150 |  |
-| Total des CP consommés | 260 508 150 | 260 508 150 |  |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FdC et AdP prévus en LFI |
+| --- | --- | --- | --- | --- |
+| 01 – France Médias Monde | Prévision LFI 2020 | 260 508 150 | 260 508 150 | 260 508 150 |
+| + | Consommation 2020 | 260 508 150 | 260 508 150 |  |
+| Total des CP prévus en LFI |  | 260 508 150 | 260 508 150 | 260 508 150 |
+| Ouvertures / annulations par FdC et AdP Ouvertures / annulations hors FdC et AdP |  |  |  |  |
+| Total des CP ouverts |  | 260 508 150 | 260 508 150 |  |
+| Total des CP consommés |  | 260 508 150 | 260 508 150 |  |
 <!-- /tableau -->
 
 <!-- p. 88 -->
@@ -2889,28 +2881,28 @@ Le résultat net anticipé en 2020 pourrait s’établir in fine à un niveau en
 
 ### 2019 / AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p088-t262 pages=88 -->
+<!-- tableau id=p088-t262 pages=88 lignes="Prévision LFI 2019|Consommation 2019" -->
 2019 / AUTORISATIONS D'ENGAGEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2019 Consommation 2019 | Titre 7 Dépenses d’opérations financières | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
-| --- | --- | --- | --- |
-| 01 – France Médias Monde | 261 529 150 | 261 529 150 | 261 529 150 |
-|  | 261 529 150 |  | 261 529 150 |
-| Total des AE prévues en LFI 261 529 150 |  | 261 529 150 | 261 529 150 |
-| Total des AE consommées 261 529 150 |  |  | 261 529 150 |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 7 Dépenses d’opérations financières | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
+| --- | --- | --- | --- | --- |
+| 01 – France Médias Monde | Prévision LFI 2019 | 261 529 150 | 261 529 150 | 261 529 150 |
+| + | Consommation 2019 | 261 529 150 |  | 261 529 150 |
+| Total des AE prévues en LFI 261 529 150 |  |  | 261 529 150 | 261 529 150 |
+| Total des AE consommées 261 529 150 |  |  |  | 261 529 150 |
 <!-- /tableau -->
 
 ### 2019 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p088-t410 pages=88 -->
+<!-- tableau id=p088-t410 pages=88 lignes="Prévision LFI 2019|Consommation 2019" -->
 2019 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2019 Consommation 2019 | Titre 7 Dépenses d’opérations financières | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
-| --- | --- | --- | --- |
-| 01 – France Médias Monde | 261 529 150 | 261 529 150 | 261 529 150 |
-|  | 261 529 150 |  | 261 529 150 |
-| Total des CP prévus en LFI 261 529 150 |  | 261 529 150 | 261 529 150 |
-| Total des CP consommés 261 529 150 |  |  | 261 529 150 |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 7 Dépenses d’opérations financières | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
+| --- | --- | --- | --- | --- |
+| 01 – France Médias Monde | Prévision LFI 2019 | 261 529 150 | 261 529 150 | 261 529 150 |
+| + | Consommation 2019 | 261 529 150 |  | 261 529 150 |
+| Total des CP prévus en LFI 261 529 150 |  |  | 261 529 150 | 261 529 150 |
+| Total des CP consommés 261 529 150 |  |  |  | 261 529 150 |
 <!-- /tableau -->
 
 ### PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -2937,18 +2929,18 @@ PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
 ### ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
 
-<!-- tableau id=p089-t272 pages=89 -->
+<!-- tableau id=p089-t272 pages=89 lignes="Prévision LFI|Consommation" -->
 ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI Consommation | Autorisations d'engagement › Titre 2 * Dépenses de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total y.c. FdC et AdP | Crédits de paiement › Titre 2 * Dépenses de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total y.c. FdC et AdP |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 – France Médias Monde |  | 260 508 150 | 260 508 150 |  | 260 508 150 | 260 508 150 |
-|  |  | 260 508 150 | 260 508 150 |  | 260 508 150 | 260 508 150 |
-| Total des crédits prévus en LFI * | 0 | 260 508 150 | 260 508 150 | 0 | 260 508 150 | 260 508 150 |
-| Ouvertures / annulations y.c. FdC et AdP |  |  |  |  |  |  |
-| Total des crédits ouverts | 0 | 260 508 150 | 260 508 150 | 0 | 260 508 150 | 260 508 150 |
-| Total des crédits consommés | 0 | 260 508 150 | 260 508 150 | 0 | 260 508 150 | 260 508 150 |
-| Crédits ouverts - crédits consommés |  |  |  |  |  |  |
+| Numéro et intitulé de l'action ou de la sous-action |  | Autorisations d'engagement › Titre 2 * Dépenses de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total y.c. FdC et AdP | Crédits de paiement › Titre 2 * Dépenses de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total y.c. FdC et AdP |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – France Médias Monde | Prévision LFI |  | 260 508 150 | 260 508 150 |  | 260 508 150 | 260 508 150 |
+| + | Consommation |  | 260 508 150 | 260 508 150 |  | 260 508 150 | 260 508 150 |
+| Total des crédits prévus en LFI * |  | 0 | 260 508 150 | 260 508 150 | 0 | 260 508 150 | 260 508 150 |
+| Ouvertures / annulations y.c. FdC et AdP |  |  |  |  |  |  |  |
+| Total des crédits ouverts |  | 0 | 260 508 150 | 260 508 150 | 0 | 260 508 150 | 260 508 150 |
+| Total des crédits consommés |  | 0 | 260 508 150 | 260 508 150 | 0 | 260 508 150 | 260 508 150 |
+| Crédits ouverts - crédits consommés |  |  |  |  |  |  |  |
 
 * hors FdC et AdP pour les montants de la LFI
 <!-- /tableau -->
@@ -3127,13 +3119,13 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 *
 
 ### 01 – France Médias Monde
 
-<!-- tableau id=p095-t242 pages=95 -->
+<!-- tableau id=p095-t242 pages=95 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 01 – France Médias Monde
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 – France Médias Monde |  | 260 508 150 | 260 508 150 |  | 260 508 150 | 260 508 150 |
-|  |  | 260 508 150 | 260 508 150 |  | 260 508 150 | 260 508 150 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – France Médias Monde | Prévision LFI y.c. FdC et AdP |  | 260 508 150 | 260 508 150 |  | 260 508 150 | 260 508 150 |
+| + | Réalisation |  | 260 508 150 | 260 508 150 |  | 260 508 150 | 260 508 150 |
 <!-- /tableau -->
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -3470,34 +3462,32 @@ Parallèlement, l’INA poursuit sa politique de maîtrise de ses charges d’ex
 
 ### 2020 / AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p106-t262 pages=106 -->
+<!-- tableau id=p106-t262 pages=106 lignes="Prévision LFI 2020|Consommation 2020" -->
 2020 / AUTORISATIONS D'ENGAGEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2020 Consommation 2020 | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FdC et AdP prévus en LFI |
-| --- | --- | --- | --- |
-| 01 – Institut national de l'audiovisuel | 88 185 942 | 88 185 942 | 88 185 942 |
-|  | 88 185 942 | 88 185 942 |  |
-| Total des AE prévues en LFI | 88 185 942 | 88 185 942 | 88 185 942 |
-| Ouvertures / annulations par FdC et AdP |  |  |  |
-| Ouvertures / annulations hors FdC et AdP |  |  |  |
-| Total des AE ouvertes | 88 185 942 | 88 185 942 |  |
-| Total des AE consommées | 88 185 942 | 88 185 942 |  |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FdC et AdP prévus en LFI |
+| --- | --- | --- | --- | --- |
+| 01 – Institut national de l'audiovisuel | Prévision LFI 2020 | 88 185 942 | 88 185 942 | 88 185 942 |
+| + | Consommation 2020 | 88 185 942 | 88 185 942 |  |
+| Total des AE prévues en LFI |  | 88 185 942 | 88 185 942 | 88 185 942 |
+| Ouvertures / annulations par FdC et AdP Ouvertures / annulations hors FdC et AdP |  |  |  |  |
+| Total des AE ouvertes |  | 88 185 942 | 88 185 942 |  |
+| Total des AE consommées |  | 88 185 942 | 88 185 942 |  |
 <!-- /tableau -->
 
 ### 2020 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p106-t451 pages=106 -->
+<!-- tableau id=p106-t451 pages=106 lignes="Prévision LFI 2020|Consommation 2020" -->
 2020 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2020 Consommation 2020 | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FdC et AdP prévus en LFI |
-| --- | --- | --- | --- |
-| 01 – Institut national de l'audiovisuel | 88 185 942 | 88 185 942 | 88 185 942 |
-|  | 88 185 942 | 88 185 942 |  |
-| Total des CP prévus en LFI | 88 185 942 | 88 185 942 | 88 185 942 |
-| Ouvertures / annulations par FdC et AdP |  |  |  |
-| Ouvertures / annulations hors FdC et AdP |  |  |  |
-| Total des CP ouverts | 88 185 942 | 88 185 942 |  |
-| Total des CP consommés | 88 185 942 | 88 185 942 |  |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FdC et AdP prévus en LFI |
+| --- | --- | --- | --- | --- |
+| 01 – Institut national de l'audiovisuel | Prévision LFI 2020 | 88 185 942 | 88 185 942 | 88 185 942 |
+| + | Consommation 2020 | 88 185 942 | 88 185 942 |  |
+| Total des CP prévus en LFI |  | 88 185 942 | 88 185 942 | 88 185 942 |
+| Ouvertures / annulations par FdC et AdP Ouvertures / annulations hors FdC et AdP |  |  |  |  |
+| Total des CP ouverts |  | 88 185 942 | 88 185 942 |  |
+| Total des CP consommés |  | 88 185 942 | 88 185 942 |  |
 <!-- /tableau -->
 
 <!-- p. 107 -->
@@ -3507,28 +3497,28 @@ Parallèlement, l’INA poursuit sa politique de maîtrise de ses charges d’ex
 
 ### 2019 / AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p107-t262 pages=107 -->
+<!-- tableau id=p107-t262 pages=107 lignes="Prévision LFI 2019|Consommation 2019" -->
 2019 / AUTORISATIONS D'ENGAGEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2019 Consommation 2019 | Titre 7 Dépenses d’opérations financières | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
-| --- | --- | --- | --- |
-| 01 – Institut national de l'audiovisuel | 89 185 942 | 89 185 942 | 89 185 942 |
-|  | 89 185 942 |  | 89 185 942 |
-| Total des AE prévues en LFI 89 185 942 |  | 89 185 942 | 89 185 942 |
-| Total des AE consommées 89 185 942 |  |  | 89 185 942 |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 7 Dépenses d’opérations financières | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
+| --- | --- | --- | --- | --- |
+| 01 – Institut national de l'audiovisuel | Prévision LFI 2019 | 89 185 942 | 89 185 942 | 89 185 942 |
+| + | Consommation 2019 | 89 185 942 |  | 89 185 942 |
+| Total des AE prévues en LFI 89 185 942 |  |  | 89 185 942 | 89 185 942 |
+| Total des AE consommées 89 185 942 |  |  |  | 89 185 942 |
 <!-- /tableau -->
 
 ### 2019 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p107-t410 pages=107 -->
+<!-- tableau id=p107-t410 pages=107 lignes="Prévision LFI 2019|Consommation 2019" -->
 2019 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2019 Consommation 2019 | Titre 7 Dépenses d’opérations financières | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
-| --- | --- | --- | --- |
-| 01 – Institut national de l'audiovisuel | 89 185 942 | 89 185 942 | 89 185 942 |
-|  | 89 185 942 |  | 89 185 942 |
-| Total des CP prévus en LFI 89 185 942 |  | 89 185 942 | 89 185 942 |
-| Total des CP consommés 89 185 942 |  |  | 89 185 942 |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 7 Dépenses d’opérations financières | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
+| --- | --- | --- | --- | --- |
+| 01 – Institut national de l'audiovisuel | Prévision LFI 2019 | 89 185 942 | 89 185 942 | 89 185 942 |
+| + | Consommation 2019 | 89 185 942 |  | 89 185 942 |
+| Total des CP prévus en LFI 89 185 942 |  |  | 89 185 942 | 89 185 942 |
+| Total des CP consommés 89 185 942 |  |  |  | 89 185 942 |
 <!-- /tableau -->
 
 ### PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -3555,18 +3545,18 @@ PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
 ### ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
 
-<!-- tableau id=p108-t272 pages=108 -->
+<!-- tableau id=p108-t272 pages=108 lignes="Prévision LFI|Consommation" -->
 ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI Consommation | Autorisations d'engagement › Titre 2 * Dépenses de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total y.c. FdC et AdP | Crédits de paiement › Titre 2 * Dépenses de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total y.c. FdC et AdP |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 – Institut national de l'audiovisuel |  | 88 185 942 | 88 185 942 |  | 88 185 942 | 88 185 942 |
-|  |  | 88 185 942 | 88 185 942 |  | 88 185 942 | 88 185 942 |
-| Total des crédits prévus en LFI * | 0 | 88 185 942 | 88 185 942 | 0 | 88 185 942 | 88 185 942 |
-| Ouvertures / annulations y.c. FdC et AdP |  |  |  |  |  |  |
-| Total des crédits ouverts | 0 | 88 185 942 | 88 185 942 | 0 | 88 185 942 | 88 185 942 |
-| Total des crédits consommés | 0 | 88 185 942 | 88 185 942 | 0 | 88 185 942 | 88 185 942 |
-| Crédits ouverts - crédits consommés |  |  |  |  |  |  |
+| Numéro et intitulé de l'action ou de la sous-action |  | Autorisations d'engagement › Titre 2 * Dépenses de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total y.c. FdC et AdP | Crédits de paiement › Titre 2 * Dépenses de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total y.c. FdC et AdP |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Institut national de l'audiovisuel | Prévision LFI |  | 88 185 942 | 88 185 942 |  | 88 185 942 | 88 185 942 |
+| + | Consommation |  | 88 185 942 | 88 185 942 |  | 88 185 942 | 88 185 942 |
+| Total des crédits prévus en LFI * |  | 0 | 88 185 942 | 88 185 942 | 0 | 88 185 942 | 88 185 942 |
+| Ouvertures / annulations y.c. FdC et AdP |  |  |  |  |  |  |  |
+| Total des crédits ouverts |  | 0 | 88 185 942 | 88 185 942 | 0 | 88 185 942 | 88 185 942 |
+| Total des crédits consommés |  | 0 | 88 185 942 | 88 185 942 | 0 | 88 185 942 | 88 185 942 |
+| Crédits ouverts - crédits consommés |  |  |  |  |  |  |  |
 
 * hors FdC et AdP pour les montants de la LFI
 <!-- /tableau -->
@@ -3775,13 +3765,13 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 *
 
 ### 01 – Institut national de l'audiovisuel
 
-<!-- tableau id=p115-t242 pages=115 -->
+<!-- tableau id=p115-t242 pages=115 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 01 – Institut national de l'audiovisuel
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 – Institut national de l'audiovisuel |  | 88 185 942 | 88 185 942 |  | 88 185 942 | 88 185 942 |
-|  |  | 88 185 942 | 88 185 942 |  | 88 185 942 | 88 185 942 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Institut national de l'audiovisuel | Prévision LFI y.c. FdC et AdP |  | 88 185 942 | 88 185 942 |  | 88 185 942 | 88 185 942 |
+| + | Réalisation |  | 88 185 942 | 88 185 942 |  | 88 185 942 | 88 185 942 |
 <!-- /tableau -->
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -4124,34 +4114,32 @@ D’une manière générale, les efforts de maîtrise des coûts et des effectif
 
 ### 2020 / AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p125-t262 pages=125 -->
+<!-- tableau id=p125-t262 pages=125 lignes="Prévision LFI 2020|Consommation 2020" -->
 2020 / AUTORISATIONS D'ENGAGEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2020 Consommation 2020 | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FdC et AdP prévus en LFI |
-| --- | --- | --- | --- |
-| 01 – TV5 Monde | 77 749 150 | 77 749 150 | 77 749 150 |
-|  | 77 749 150 | 77 749 150 |  |
-| Total des AE prévues en LFI | 77 749 150 | 77 749 150 | 77 749 150 |
-| Ouvertures / annulations par FdC et AdP |  |  |  |
-| Ouvertures / annulations hors FdC et AdP |  |  |  |
-| Total des AE ouvertes | 77 749 150 | 77 749 150 |  |
-| Total des AE consommées | 77 749 150 | 77 749 150 |  |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FdC et AdP prévus en LFI |
+| --- | --- | --- | --- | --- |
+| 01 – TV5 Monde | Prévision LFI 2020 | 77 749 150 | 77 749 150 | 77 749 150 |
+| + | Consommation 2020 | 77 749 150 | 77 749 150 |  |
+| Total des AE prévues en LFI |  | 77 749 150 | 77 749 150 | 77 749 150 |
+| Ouvertures / annulations par FdC et AdP Ouvertures / annulations hors FdC et AdP |  |  |  |  |
+| Total des AE ouvertes |  | 77 749 150 | 77 749 150 |  |
+| Total des AE consommées |  | 77 749 150 | 77 749 150 |  |
 <!-- /tableau -->
 
 ### 2020 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p125-t451 pages=125 -->
+<!-- tableau id=p125-t451 pages=125 lignes="Prévision LFI 2020|Consommation 2020" -->
 2020 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2020 Consommation 2020 | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FdC et AdP prévus en LFI |
-| --- | --- | --- | --- |
-| 01 – TV5 Monde | 77 749 150 | 77 749 150 | 77 749 150 |
-|  | 77 749 150 | 77 749 150 |  |
-| Total des CP prévus en LFI | 77 749 150 | 77 749 150 | 77 749 150 |
-| Ouvertures / annulations par FdC et AdP |  |  |  |
-| Ouvertures / annulations hors FdC et AdP |  |  |  |
-| Total des CP ouverts | 77 749 150 | 77 749 150 |  |
-| Total des CP consommés | 77 749 150 | 77 749 150 |  |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FdC et AdP prévus en LFI |
+| --- | --- | --- | --- | --- |
+| 01 – TV5 Monde | Prévision LFI 2020 | 77 749 150 | 77 749 150 | 77 749 150 |
+| + | Consommation 2020 | 77 749 150 | 77 749 150 |  |
+| Total des CP prévus en LFI |  | 77 749 150 | 77 749 150 | 77 749 150 |
+| Ouvertures / annulations par FdC et AdP Ouvertures / annulations hors FdC et AdP |  |  |  |  |
+| Total des CP ouverts |  | 77 749 150 | 77 749 150 |  |
+| Total des CP consommés |  | 77 749 150 | 77 749 150 |  |
 <!-- /tableau -->
 
 <!-- p. 126 -->
@@ -4161,28 +4149,28 @@ D’une manière générale, les efforts de maîtrise des coûts et des effectif
 
 ### 2019 / AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p126-t262 pages=126 -->
+<!-- tableau id=p126-t262 pages=126 lignes="Prévision LFI 2019|Consommation 2019" -->
 2019 / AUTORISATIONS D'ENGAGEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2019 Consommation 2019 | Titre 7 Dépenses d’opérations financières | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
-| --- | --- | --- | --- |
-| 01 – TV5 Monde | 77 749 150 | 77 749 150 | 77 749 150 |
-|  | 77 749 150 |  | 77 749 150 |
-| Total des AE prévues en LFI 77 749 150 |  | 77 749 150 | 77 749 150 |
-| Total des AE consommées 77 749 150 |  |  | 77 749 150 |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 7 Dépenses d’opérations financières | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
+| --- | --- | --- | --- | --- |
+| 01 – TV5 Monde | Prévision LFI 2019 | 77 749 150 | 77 749 150 | 77 749 150 |
+| + | Consommation 2019 | 77 749 150 |  | 77 749 150 |
+| Total des AE prévues en LFI 77 749 150 |  |  | 77 749 150 | 77 749 150 |
+| Total des AE consommées 77 749 150 |  |  |  | 77 749 150 |
 <!-- /tableau -->
 
 ### 2019 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p126-t410 pages=126 -->
+<!-- tableau id=p126-t410 pages=126 lignes="Prévision LFI 2019|Consommation 2019" -->
 2019 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2019 Consommation 2019 | Titre 7 Dépenses d’opérations financières | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
-| --- | --- | --- | --- |
-| 01 – TV5 Monde | 77 749 150 | 77 749 150 | 77 749 150 |
-|  | 77 749 150 |  | 77 749 150 |
-| Total des CP prévus en LFI 77 749 150 |  | 77 749 150 | 77 749 150 |
-| Total des CP consommés 77 749 150 |  |  | 77 749 150 |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 7 Dépenses d’opérations financières | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
+| --- | --- | --- | --- | --- |
+| 01 – TV5 Monde | Prévision LFI 2019 | 77 749 150 | 77 749 150 | 77 749 150 |
+| + | Consommation 2019 | 77 749 150 |  | 77 749 150 |
+| Total des CP prévus en LFI 77 749 150 |  |  | 77 749 150 | 77 749 150 |
+| Total des CP consommés 77 749 150 |  |  |  | 77 749 150 |
 <!-- /tableau -->
 
 ### PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -4209,18 +4197,18 @@ PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
 ### ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
 
-<!-- tableau id=p127-t272 pages=127 -->
+<!-- tableau id=p127-t272 pages=127 lignes="Prévision LFI|Consommation" -->
 ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI Consommation | Autorisations d'engagement › Titre 2 * Dépenses de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total y.c. FdC et AdP | Crédits de paiement › Titre 2 * Dépenses de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total y.c. FdC et AdP |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 – TV5 Monde |  | 77 749 150 | 77 749 150 |  | 77 749 150 | 77 749 150 |
-|  |  | 77 749 150 | 77 749 150 |  | 77 749 150 | 77 749 150 |
-| Total des crédits prévus en LFI * | 0 | 77 749 150 | 77 749 150 | 0 | 77 749 150 | 77 749 150 |
-| Ouvertures / annulations y.c. FdC et AdP |  |  |  |  |  |  |
-| Total des crédits ouverts | 0 | 77 749 150 | 77 749 150 | 0 | 77 749 150 | 77 749 150 |
-| Total des crédits consommés | 0 | 77 749 150 | 77 749 150 | 0 | 77 749 150 | 77 749 150 |
-| Crédits ouverts - crédits consommés |  |  |  |  |  |  |
+| Numéro et intitulé de l'action ou de la sous-action |  | Autorisations d'engagement › Titre 2 * Dépenses de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total y.c. FdC et AdP | Crédits de paiement › Titre 2 * Dépenses de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total y.c. FdC et AdP |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – TV5 Monde | Prévision LFI |  | 77 749 150 | 77 749 150 |  | 77 749 150 | 77 749 150 |
+| + | Consommation |  | 77 749 150 | 77 749 150 |  | 77 749 150 | 77 749 150 |
+| Total des crédits prévus en LFI * |  | 0 | 77 749 150 | 77 749 150 | 0 | 77 749 150 | 77 749 150 |
+| Ouvertures / annulations y.c. FdC et AdP |  |  |  |  |  |  |  |
+| Total des crédits ouverts |  | 0 | 77 749 150 | 77 749 150 | 0 | 77 749 150 | 77 749 150 |
+| Total des crédits consommés |  | 0 | 77 749 150 | 77 749 150 | 0 | 77 749 150 | 77 749 150 |
+| Crédits ouverts - crédits consommés |  |  |  |  |  |  |  |
 
 * hors FdC et AdP pour les montants de la LFI
 <!-- /tableau -->
@@ -4335,13 +4323,13 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 *
 
 ### 01 – TV5 Monde
 
-<!-- tableau id=p131-t242 pages=131 -->
+<!-- tableau id=p131-t242 pages=131 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 01 – TV5 Monde
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 – TV5 Monde |  | 77 749 150 | 77 749 150 |  | 77 749 150 | 77 749 150 |
-|  |  | 77 749 150 | 77 749 150 |  | 77 749 150 | 77 749 150 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – TV5 Monde | Prévision LFI y.c. FdC et AdP |  | 77 749 150 | 77 749 150 |  | 77 749 150 | 77 749 150 |
+| + | Réalisation |  | 77 749 150 | 77 749 150 |  | 77 749 150 | 77 749 150 |
 <!-- /tableau -->
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE

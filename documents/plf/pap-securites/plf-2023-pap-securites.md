@@ -400,7 +400,8 @@ RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION POUR 2022 ET 2023
 | + | PLF 2023 | 168 482 942 | \+85,29 % |  | 174 963 280 | \+85,66 % |  |
 | › 06-07 – Soutien (autres dépenses) | LFI 2022 | 1 821 923 145 |  | 13 364 053 | 1 683 315 846 |  | 13 364 053 |
 | + | PLF 2023 | 1 142 986 895 | -37,26 % | 15 358 015 | 1 057 694 620 | -37,17 % | 15 358 015 |
-| › 06-08 – Soutien (autres dépenses) - Administration centrale et cabinets | PLF 2023 | 39 086 374 2 303 571 017 | \+5 793,54 % |  | 39 086 374 2 303 571 017 | \+5 793,54 % |  |
+| › 06-08 – Soutien (autres dépenses) - Administration centrale et cabinets | LFI 2022 | 39 086 374 |  |  | 39 086 374 |  |  |
+| + | PLF 2023 | 2 303 571 017 | \+5 793,54 % |  | 2 303 571 017 | \+5 793,54 % |  |
 | 152 – Gendarmerie nationale | LFI 2022 | 9 941 164 076 |  | 159 203 055 | 9 315 038 356 |  | 159 203 055 |
 | + | PLF 2023 | 10 367 449 313 | \+4,29 % | 182 046 779 | 9 910 086 369 | \+6,39 % | 182 046 779 |
 | 01 – Ordre et sécurité publics | LFI 2022 | 3 622 636 149 |  |  | 3 622 636 149 |  |  |

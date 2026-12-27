@@ -2861,13 +2861,13 @@ Les dépenses d’intervention s'élèvent à 0,6 M€ et correspondent au verse
 
 ### 10 – Soutien
 
-<!-- tableau id=p075-t258 pages=75 -->
+<!-- tableau id=p075-t258 pages=75 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 10 – Soutien
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 10 – Soutien | 40 871 708 | 58 832 988 | 99 704 696 | 40 871 708 | 74 849 817 | 115 721 525 |
-|  | 43 673 066 | 58 351 773 | 102 024 839 | 43 673 066 | 79 445 729 | 123 118 795 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 10 – Soutien | Prévision LFI y.c. FdC et AdP | 40 871 708 | 58 832 988 | 99 704 696 | 40 871 708 | 74 849 817 | 115 721 525 |
+| + | Réalisation | 43 673 066 | 58 351 773 | 102 024 839 | 43 673 066 | 79 445 729 | 123 118 795 |
 <!-- /tableau -->
 
 La direction des services administratifs et financiers du Premier ministre (DSAF) exerce les missions d'administration générale destinées à fournir les moyens de leur fonctionnement au Premier ministre et aux membres du Gouvernement placés auprès de lui, à leurs cabinets, aux services centraux du Premier ministre et aux autorités qui lui sont budgétairement rattachées, sous réserve de leurs attributions.
@@ -3125,13 +3125,13 @@ Les dépenses d'intervention s'élèvent à 11,1 M€ en AE et 10,9 M€ en CP
 
 ### 11 – Stratégie et prospective
 
-<!-- tableau id=p083-t175 pages=83 -->
+<!-- tableau id=p083-t175 pages=83 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 11 – Stratégie et prospective
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 11 – Stratégie et prospective | 13 953 182 | 9 366 523 | 23 319 705 | 13 953 182 | 9 366 523 | 23 319 705 |
-|  | 13 514 016 | 7 411 152 | 20 925 167 | 13 514 016 | 6 933 485 | 20 447 500 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 11 – Stratégie et prospective | Prévision LFI y.c. FdC et AdP | 13 953 182 | 9 366 523 | 23 319 705 | 13 953 182 | 9 366 523 | 23 319 705 |
+| + | Réalisation | 13 514 016 | 7 411 152 | 20 925 167 | 13 514 016 | 6 933 485 | 20 447 500 |
 <!-- /tableau -->
 
 France Stratégie, nom d’usage du Commissariat général à la Stratégie et à la prospective (CGSP), est un organisme de réflexion, d’expertise et de concertation placé auprès du Premier ministre. Créé par le décret n°  2013-333 du 22 avril 2013, France Stratégie est à la fois un outil de concertation au service du débat social et citoyen et un outil de pilotage stratégique au service de l’exécutif. France Stratégie est également chargé de coordonner un réseau de sept organismes : le Conseil d’analyse économique (CAE), le Conseil d’orientation des retraites (COR), le Conseil d’orientation pour l’emploi (COE), le Haut Conseil de la famille, de l'enfance et de l'âge (HCFEA), le Haut Conseil pour l’avenir de l’assurance maladie (HCAAM), le Haut Conseil du financement de la protection sociale (HCFiPS) et le Centre d’études prospectives et d’informations internationales (CEPII).
@@ -3238,13 +3238,13 @@ Ces dépenses correspondent :
 
 ### 13 – Ordre de la Légion d'honneur
 
-<!-- tableau id=p085-t448 pages=85 -->
+<!-- tableau id=p085-t448 pages=85 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 13 – Ordre de la Légion d'honneur
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 13 – Ordre de la Légion d'honneur |  | 27 987 595 | 27 987 595 |  | 27 987 595 | 27 987 595 |
-|  |  | 27 246 962 | 27 246 962 |  | 27 246 962 | 27 246 962 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 13 – Ordre de la Légion d'honneur | Prévision LFI y.c. FdC et AdP |  | 27 987 595 | 27 987 595 |  | 27 987 595 | 27 987 595 |
+| + | Réalisation |  | 27 246 962 | 27 246 962 |  | 27 246 962 | 27 246 962 |
 <!-- /tableau -->
 
 L’action 13 correspond aux crédits versés à la Grande chancellerie de la Légion d’honneur. Les éléments de justification figurent dans le lot « Opérateurs ».
@@ -6230,13 +6230,13 @@ Les dépenses d’intervention de la CNIL se sont élevées à 7 k€ en AE et e
 
 ### 03 – Conseil supérieur de l'audiovisuel
 
-<!-- tableau id=p159-t164 pages=159 -->
+<!-- tableau id=p159-t164 pages=159 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 03 – Conseil supérieur de l'audiovisuel
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 03 – Conseil supérieur de l'audiovisuel |  | 37 478 593 | 37 478 593 |  | 37 478 593 | 37 478 593 |
-|  |  | 36 778 593 | 36 778 593 |  | 36 778 593 | 36 778 593 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 03 – Conseil supérieur de l'audiovisuel | Prévision LFI y.c. FdC et AdP |  | 37 478 593 | 37 478 593 |  | 37 478 593 | 37 478 593 |
+| + | Réalisation |  | 36 778 593 | 36 778 593 |  | 36 778 593 | 36 778 593 |
 <!-- /tableau -->
 
 Créé par la loi du 17 janvier 1989, le Conseil supérieur de l’audiovisuel (CSA) a pour mission de garantir la liberté de communication audiovisuelle en France. La loi du 30 septembre 1986, modifiée à de nombreuses reprises, lui confie de larges responsabilités.
@@ -6363,13 +6363,13 @@ L’année 2020 a été marquée par une plus faible consommation des crédits, 
 
 ### 06 – Autres autorités indépendantes
 
-<!-- tableau id=p162-t392 pages=162 -->
+<!-- tableau id=p162-t392 pages=162 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 06 – Autres autorités indépendantes
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 06 – Autres autorités indépendantes | 2 781 583 | 1 257 058 | 4 038 641 | 2 781 583 | 1 257 058 | 4 038 641 |
-|  | 2 514 959 | 1 224 604 | 3 739 563 | 2 514 959 | 1 073 466 | 3 588 425 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 06 – Autres autorités indépendantes | Prévision LFI y.c. FdC et AdP | 2 781 583 | 1 257 058 | 4 038 641 | 2 781 583 | 1 257 058 | 4 038 641 |
+| + | Réalisation | 2 514 959 | 1 224 604 | 3 739 563 | 2 514 959 | 1 073 466 | 3 588 425 |
 <!-- /tableau -->
 
 L’action 06 retrace les moyens de trois autorités indépendantes : la Commission d’accès aux documents administratifs, le Comité consultatif national d’éthique pour les sciences de la vie et de la santé et la Commission nationale consultative des droits de l’homme.
@@ -6453,13 +6453,13 @@ Les dépenses d'intervention prévues en LFI ont été employées pour la remise
 
 ### 09 – Défenseur des droits
 
-<!-- tableau id=p165-t164 pages=165 -->
+<!-- tableau id=p165-t164 pages=165 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 09 – Défenseur des droits
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 09 – Défenseur des droits | 16 706 815 | 6 194 082 | 22 900 897 | 16 706 815 | 6 194 082 | 22 900 897 |
-|  | 15 501 727 | 5 648 252 | 21 149 979 | 15 501 727 | 6 124 842 | 21 626 569 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 09 – Défenseur des droits | Prévision LFI y.c. FdC et AdP | 16 706 815 | 6 194 082 | 22 900 897 | 16 706 815 | 6 194 082 | 22 900 897 |
+| + | Réalisation | 15 501 727 | 5 648 252 | 21 149 979 | 15 501 727 | 6 124 842 | 21 626 569 |
 <!-- /tableau -->
 
 L’article 71-1 de la Constitution, issu de la loi constitutionnelle n° 2008-724 du 23 juillet 2008, a institué un Défenseur des droits en vue d’apporter un fondement constitutionnel à la mission de protection des droits et des libertés. L’institution regroupe les missions de quatre anciennes autorités, à savoir le Médiateur de la République, la Haute autorité de lutte contre les discriminations et pour l’égalité, le Défenseur des enfants et la Commission nationale de déontologie de la sécurité. Le transfert de compétences a officiellement eu lieu le 1er mai 2011.

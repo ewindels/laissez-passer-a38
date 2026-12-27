@@ -3005,13 +3005,13 @@ L'écart constaté entre la programmation et la consommation est lié au retard 
 
 Avertissement
 
-<!-- tableau id=p079-t703 pages=79 unite="(en milliers d’euros)" -->
+<!-- tableau id=p079-t703 pages=79 unite="(en milliers d’euros)" lignes=Prévision|Consommation -->
 Les dépenses 2014 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
 
-| Destination Prévision Consommation | Personnel | Fonctionnement | Intervention | Investissement | Total |
-| --- | --- | --- | --- | --- | --- |
-|  | 875 | 304 |  | 10 000 | 11 179 |
-|  | 727 | 523 |  | 3 226 | 4 476 |
+| Destination |  | Personnel | Fonctionnement | Intervention | Investissement | Total |
+| --- | --- | --- | --- | --- | --- | --- |
+|  | Prévision | 875 | 304 |  | 10 000 | 11 179 |
+| + | Consommation | 727 | 523 |  | 3 226 | 4 476 |
 <!-- /tableau -->
 
 <!-- p. 80 -->
@@ -3114,13 +3114,13 @@ Pour l’exercice 2014, la capacité d'autofinancement est de 825 506 €. Elle 
 
 Avertissement
 
-<!-- tableau id=p082-t182 pages=82 unite="(en milliers d’euros)" -->
+<!-- tableau id=p082-t182 pages=82 unite="(en milliers d’euros)" lignes=Prévision|Consommation -->
 Les dépenses 2014 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
 
-| Destination Prévision Consommation | Personnel | Fonctionnement | Intervention | Investissement | Total |
-| --- | --- | --- | --- | --- | --- |
-|  | 20 700 | 4 746 |  | 1 792 | 27 238 |
-|  | 20 082 | 7 316 |  | 5 145 | 32 543 |
+| Destination |  | Personnel | Fonctionnement | Intervention | Investissement | Total |
+| --- | --- | --- | --- | --- | --- | --- |
+|  | Prévision | 20 700 | 4 746 |  | 1 792 | 27 238 |
+| + | Consommation | 20 082 | 7 316 |  | 5 145 | 32 543 |
 <!-- /tableau -->
 
 L’établissement a poursuivi ses efforts de rationalisation et a diminué les traitements et salaires mais subit une augmentation des charges sociales. Les charges de fonctionnement ont augmenté (augmentation des achats de sous-traitance et de services extérieurs même si l'on constate une diminution des autres charges de gestion courante et des impôts et taxes). Les dépenses d'investissement augmentent également, en raison notamment des travaux d’entretien et de rénovation entrepris.
@@ -3244,13 +3244,13 @@ L’écart des ressources propres avec la prévision (0,1 M€) est principaleme
 
 Avertissement
 
-<!-- tableau id=p084-t486 pages=84 unite="(en milliers d’euros)" -->
+<!-- tableau id=p084-t486 pages=84 unite="(en milliers d’euros)" lignes=Prévision|Consommation -->
 Les dépenses 2014 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
 
-| Destination Prévision Consommation | Personnel | Fonctionnement | Intervention | Investissement | Total |
-| --- | --- | --- | --- | --- | --- |
-| Action: coordination de la sécurité et de la défense | 7 360 | 2 649 |  | 300 | 10 309 |
-|  | 6 493 | 2 571 |  | 251 | 9 315 |
+| Destination |  | Personnel | Fonctionnement | Intervention | Investissement | Total |
+| --- | --- | --- | --- | --- | --- | --- |
+| Action: coordination de la sécurité et de la défense | Prévision | 7 360 | 2 649 |  | 300 | 10 309 |
+| + | Consommation | 6 493 | 2 571 |  | 251 | 9 315 |
 <!-- /tableau -->
 
 <!-- tableau id=p084-t591 pages=84 -->
@@ -3491,13 +3491,13 @@ Alors qu'une insuffisance d'autofinancement de 74 000 € avait été prévue, l
 
 Avertissement
 
-<!-- tableau id=p089-t516 pages=89 unite="(en milliers d’euros)" -->
+<!-- tableau id=p089-t516 pages=89 unite="(en milliers d’euros)" lignes=Prévision|Consommation -->
 Les dépenses 2014 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
 
-| Destination Prévision Consommation | Personnel | Fonctionnement | Intervention | Investissement | Total |
-| --- | --- | --- | --- | --- | --- |
-|  | 2 176 | 1 305 |  | 90 | 3 571 |
-|  | 1 927 | 1 343 |  | 12 | 3 282 |
+| Destination |  | Personnel | Fonctionnement | Intervention | Investissement | Total |
+| --- | --- | --- | --- | --- | --- | --- |
+|  | Prévision | 2 176 | 1 305 |  | 90 | 3 571 |
+| + | Consommation | 1 927 | 1 343 |  | 12 | 3 282 |
 <!-- /tableau -->
 
 ### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR

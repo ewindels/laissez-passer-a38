@@ -752,13 +752,13 @@ Le montant estimé de 378,9 M€ de CP 2021 qui serviront à couvrir des engagem
 
 ### 03 – Renforcement des réseaux
 
-<!-- tableau id=p029-t242 pages=29 -->
+<!-- tableau id=p029-t242 pages=29 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 03 – Renforcement des réseaux
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 03 – Renforcement des réseaux |  | 164 200 000 | 164 200 000 |  | 164 200 000 | 164 200 000 |
-|  |  | 162 499 478 | 162 499 478 |  | 137 882 071 | 137 882 071 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 03 – Renforcement des réseaux | Prévision LFI y.c. FdC et AdP |  | 164 200 000 | 164 200 000 |  | 164 200 000 | 164 200 000 |
+| + | Réalisation |  | 162 499 478 | 162 499 478 |  | 137 882 071 | 137 882 071 |
 <!-- /tableau -->
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -791,13 +791,13 @@ L’exécution en CP est inférieure à l’enveloppe de crédits ouverts en LFI
 
 ### 04 – Extension des réseaux
 
-<!-- tableau id=p030-t175 pages=30 -->
+<!-- tableau id=p030-t175 pages=30 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 04 – Extension des réseaux
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 04 – Extension des réseaux |  | 41 600 000 | 41 600 000 |  | 41 600 000 | 41 600 000 |
-|  |  | 32 366 389 | 32 366 389 |  | 29 014 698 | 29 014 698 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 04 – Extension des réseaux | Prévision LFI y.c. FdC et AdP |  | 41 600 000 | 41 600 000 |  | 41 600 000 | 41 600 000 |
+| + | Réalisation |  | 32 366 389 | 32 366 389 |  | 29 014 698 | 29 014 698 |
 <!-- /tableau -->
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -932,13 +932,13 @@ L’exécution en CP est inférieure à l’enveloppe de crédits ouverts en LFI
 
 ### 08 – Fonctionnement
 
-<!-- tableau id=p032-t671 pages=32 -->
+<!-- tableau id=p032-t671 pages=32 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 08 – Fonctionnement
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 08 – Fonctionnement |  | 200 000 | 200 000 |  | 200 000 | 200 000 |
-|  |  | 304 156 | 304 156 |  | 313 588 | 313 588 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 08 – Fonctionnement | Prévision LFI y.c. FdC et AdP |  | 200 000 | 200 000 |  | 200 000 | 200 000 |
+| + | Réalisation |  | 304 156 | 304 156 |  | 313 588 | 313 588 |
 <!-- /tableau -->
 
 La consommation réelle en AE après traitement des retraits d’engagement s’est élevée à 316 548€.
@@ -1003,13 +1003,13 @@ Le service de gestion du CAS FACE n’a enregistré aucune demande au titre de c
 
 ### 10 – Intempéries
 
-<!-- tableau id=p034-t340 pages=34 -->
+<!-- tableau id=p034-t340 pages=34 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 10 – Intempéries
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 10 – Intempéries |  | 5 000 000 | 5 000 000 |  | 5 000 000 | 5 000 000 |
-|  |  | 19 637 629 | 19 637 629 |  | 9 565 234 | 9 565 234 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 10 – Intempéries | Prévision LFI y.c. FdC et AdP |  | 5 000 000 | 5 000 000 |  | 5 000 000 | 5 000 000 |
+| + | Réalisation |  | 19 637 629 | 19 637 629 |  | 9 565 234 | 9 565 234 |
 <!-- /tableau -->
 
 La consommation réelle en AE après traitement des retraits d’engagement s’est élevée à 19 910 768,85 €.
@@ -1313,13 +1313,13 @@ Le montant estimé de 3,4 M€ de CP 2021 qui serviront à couvrir des engagemen
 
 ### 02 – Sites isolés
 
-<!-- tableau id=p043-t242 pages=43 -->
+<!-- tableau id=p043-t242 pages=43 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 02 – Sites isolés
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 02 – Sites isolés |  | 1 000 000 | 1 000 000 |  | 1 000 000 | 1 000 000 |
-|  |  | -308 881 | -308 881 |  | 192 173 | 192 173 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 02 – Sites isolés | Prévision LFI y.c. FdC et AdP |  | 1 000 000 | 1 000 000 |  | 1 000 000 | 1 000 000 |
+| + | Réalisation |  | -308 881 | -308 881 |  | 192 173 | 192 173 |
 <!-- /tableau -->
 
 La consommation réelle en AE après traitement des retraits d’engagement s’est élevée à 306 331 €.
@@ -1399,13 +1399,13 @@ Concernant les CP, les montants consommés en 2020 sont inférieurs à la LFI du
 
 ### 04 – Maîtrise de la demande d'énergie
 
-<!-- tableau id=p045-t384 pages=45 -->
+<!-- tableau id=p045-t384 pages=45 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 04 – Maîtrise de la demande d'énergie
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 04 – Maîtrise de la demande d'énergie |  | 800 000 | 800 000 |  | 800 000 | 800 000 |
-|  |  | -405 055 | -405 055 |  | 99 084 | 99 084 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 04 – Maîtrise de la demande d'énergie | Prévision LFI y.c. FdC et AdP |  | 800 000 | 800 000 |  | 800 000 | 800 000 |
+| + | Réalisation |  | -405 055 | -405 055 |  | 99 084 | 99 084 |
 <!-- /tableau -->
 
 La consommation réelle en AE après traitement des retraits d’engagement s’est élevée à 91 370 €.

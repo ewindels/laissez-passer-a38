@@ -611,32 +611,32 @@ La prévision de base actualisée pour 2019 de demeurer sous un coût moyen de 7
 
 ### 2018 / AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p024-t189 pages=24 -->
+<!-- tableau id=p024-t189 pages=24 lignes="Prévision LFI 2018|Consommation 2018" -->
 2018 / AUTORISATIONS D'ENGAGEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2018 Consommation 2018 | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
-| --- | --- | --- | --- | --- |
-| 11 – Etudes | 20 000 000 |  | 20 000 000 | 20 000 000 |
-|  | 2 592 709 | 2 718 286 |  | 5 310 995 |
-| 12 – Travaux et gros entretien à la charge du propriétaire |  |  |  |  |
-| 13 – Acquisitions, construction | 143 733 | 166 230 |  | 309 963 |
-| Total des AE prévues en LFI | 20 000 000 |  | 20 000 000 | 20 000 000 |
-| Total des AE consommées | 2 736 442 | 2 884 516 |  | 5 620 958 |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
+| --- | --- | --- | --- | --- | --- |
+| 11 – Etudes | Prévision LFI 2018 | 20 000 000 |  | 20 000 000 | 20 000 000 |
+| + | Consommation 2018 | 2 592 709 | 2 718 286 |  | 5 310 995 |
+| 12 – Travaux et gros entretien à la charge du propriétaire |  |  |  |  |  |
+| 13 – Acquisitions, construction |  | 143 733 | 166 230 |  | 309 963 |
+| Total des AE prévues en LFI |  | 20 000 000 |  | 20 000 000 | 20 000 000 |
+| Total des AE consommées |  | 2 736 442 | 2 884 516 |  | 5 620 958 |
 <!-- /tableau -->
 
 ### 2018 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p024-t380 pages=24 -->
+<!-- tableau id=p024-t380 pages=24 lignes="Prévision LFI 2018|Consommation 2018" -->
 2018 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2018 Consommation 2018 | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
-| --- | --- | --- | --- | --- |
-| 11 – Etudes | 20 000 000 |  | 20 000 000 | 20 000 000 |
-|  | 1 079 896 | 764 572 |  | 1 844 468 |
-| 12 – Travaux et gros entretien à la charge du propriétaire |  |  |  |  |
-| 13 – Acquisitions, construction |  |  |  |  |
-| Total des CP prévus en LFI | 20 000 000 |  | 20 000 000 | 20 000 000 |
-| Total des CP consommés | 1 079 896 | 764 572 |  | 1 844 468 |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
+| --- | --- | --- | --- | --- | --- |
+| 11 – Etudes | Prévision LFI 2018 | 20 000 000 |  | 20 000 000 | 20 000 000 |
+| + | Consommation 2018 | 1 079 896 | 764 572 |  | 1 844 468 |
+| 12 – Travaux et gros entretien à la charge du propriétaire |  |  |  |  |  |
+| 13 – Acquisitions, construction |  |  |  |  |  |
+| Total des CP prévus en LFI |  | 20 000 000 |  | 20 000 000 | 20 000 000 |
+| Total des CP consommés |  | 1 079 896 | 764 572 |  | 1 844 468 |
 <!-- /tableau -->
 
 ### PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -2197,34 +2197,34 @@ Grâce à ces coopérations État-Territoires, 21 agents de l'administration cen
 
 ### 2019 / AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p073-t262 pages=73 -->
+<!-- tableau id=p073-t262 pages=73 lignes="Prévision LFI 2019|Consommation 2019" -->
 2019 / AUTORISATIONS D'ENGAGEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2019 Consommation 2019 | Titre 3 Dépenses de fonctionnement | Total | Total y.c. FdC et AdP prévus en LFI |
-| --- | --- | --- | --- |
-| 01 – Fonds pour l'accélération du financement des start-up d'État | 7 200 000 | 7 200 000 | 7 200 000 |
-|  | 7 356 524 | 7 356 524 |  |
-| Total des AE prévues en LFI | 7 200 000 | 7 200 000 | 7 200 000 |
-| Ouvertures / annulations par FdC et AdP | \+2 990 000 | \+2 990 000 |  |
-| Ouvertures / annulations hors FdC et AdP | \+769 200 | \+769 200 |  |
-| Total des AE ouvertes | 10 959 200 | 10 959 200 |  |
-| Total des AE consommées | 7 356 524 | 7 356 524 |  |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 3 Dépenses de fonctionnement | Total | Total y.c. FdC et AdP prévus en LFI |
+| --- | --- | --- | --- | --- |
+| 01 – Fonds pour l'accélération du financement des start-up d'État | Prévision LFI 2019 | 7 200 000 | 7 200 000 | 7 200 000 |
+| + | Consommation 2019 | 7 356 524 | 7 356 524 |  |
+| Total des AE prévues en LFI |  | 7 200 000 | 7 200 000 | 7 200 000 |
+| Ouvertures / annulations par FdC et AdP |  | \+2 990 000 | \+2 990 000 |  |
+| Ouvertures / annulations hors FdC et AdP |  | \+769 200 | \+769 200 |  |
+| Total des AE ouvertes |  | 10 959 200 | 10 959 200 |  |
+| Total des AE consommées |  | 7 356 524 | 7 356 524 |  |
 <!-- /tableau -->
 
 ### 2019 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p073-t450 pages=73 -->
+<!-- tableau id=p073-t450 pages=73 lignes="Prévision LFI 2019|Consommation 2019" -->
 2019 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2019 Consommation 2019 | Titre 3 Dépenses de fonctionnement | Total | Total y.c. FdC et AdP prévus en LFI |
-| --- | --- | --- | --- |
-| 01 – Fonds pour l'accélération du financement des start-up d'État | 2 100 000 | 2 100 000 | 2 100 000 |
-|  | 5 971 406 | 5 971 406 |  |
-| Total des CP prévus en LFI | 2 100 000 | 2 100 000 | 2 100 000 |
-| Ouvertures / annulations par FdC et AdP | \+2 990 000 | \+2 990 000 |  |
-| Ouvertures / annulations hors FdC et AdP | \+2 240 870 | \+2 240 870 |  |
-| Total des CP ouverts | 7 330 870 | 7 330 870 |  |
-| Total des CP consommés | 5 971 406 | 5 971 406 |  |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 3 Dépenses de fonctionnement | Total | Total y.c. FdC et AdP prévus en LFI |
+| --- | --- | --- | --- | --- |
+| 01 – Fonds pour l'accélération du financement des start-up d'État | Prévision LFI 2019 | 2 100 000 | 2 100 000 | 2 100 000 |
+| + | Consommation 2019 | 5 971 406 | 5 971 406 |  |
+| Total des CP prévus en LFI |  | 2 100 000 | 2 100 000 | 2 100 000 |
+| Ouvertures / annulations par FdC et AdP |  | \+2 990 000 | \+2 990 000 |  |
+| Ouvertures / annulations hors FdC et AdP |  | \+2 240 870 | \+2 240 870 |  |
+| Total des CP ouverts |  | 7 330 870 | 7 330 870 |  |
+| Total des CP consommés |  | 5 971 406 | 5 971 406 |  |
 <!-- /tableau -->
 
 <!-- p. 74 -->

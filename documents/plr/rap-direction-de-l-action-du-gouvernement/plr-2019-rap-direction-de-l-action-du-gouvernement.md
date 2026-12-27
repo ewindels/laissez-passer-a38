@@ -3883,15 +3883,15 @@ TABLEAU DE FINANCEMENT ABRÉGÉ
 
 ### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p093-t708 pages=93 unite="(en milliers d'euros)" -->
+<!-- tableau id=p093-t708 pages=93 unite="(en milliers d'euros)" lignes="Budget initial|Compte financier *" -->
 DÉPENSES PAR DESTINATION
 
-| Destination Budget initial Compte financier * | Personnel | Fonctionnement | Intervention | Investissement | Total |
-| --- | --- | --- | --- | --- | --- |
-| Aucune destination indiquée | 3 | 318 | 0 | 8 | 329 |
-|  | 3 | 341 | 0 | 3 | 347 |
-| Total | 3 | 318 | 0 | 8 | 329 |
-|  | 3 | 341 | 0 | 3 | 347 |
+| Destination |  | Personnel | Fonctionnement | Intervention | Investissement | Total |
+| --- | --- | --- | --- | --- | --- | --- |
+| Aucune destination indiquée | Budget initial | 3 | 318 | 0 | 8 | 329 |
+| + | Compte financier * | 3 | 341 | 0 | 3 | 347 |
+| Total | Budget initial | 3 | 318 | 0 | 8 | 329 |
+| + | Compte financier * | 3 | 341 | 0 | 3 | 347 |
 
 * Étape du processus de validation du compte financier non indiquée
 <!-- /tableau -->
@@ -4018,15 +4018,15 @@ Ces éléments ramènent le niveau de trésorerie immédiatement disponible à 7
 
 ### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p097-t357 pages=97 unite="(en milliers d'euros)" -->
+<!-- tableau id=p097-t357 pages=97 unite="(en milliers d'euros)" lignes="Budget initial|Compte financier *" -->
 DÉPENSES PAR DESTINATION
 
-| Destination Budget initial Compte financier * | Personnel | Fonctionnement | Intervention | Investissement | Total |
-| --- | --- | --- | --- | --- | --- |
-| Aucune destination indiquée | 21 925 | 5 227 | 0 | 2 931 | 30 083 |
-|  | 0 | 0 | 0 | 0 | 0 |
-| Total | 21 925 | 5 227 | 0 | 2 931 | 30 083 |
-|  | 0 | 0 | 0 | 0 | 0 |
+| Destination |  | Personnel | Fonctionnement | Intervention | Investissement | Total |
+| --- | --- | --- | --- | --- | --- | --- |
+| Aucune destination indiquée | Budget initial | 21 925 | 5 227 | 0 | 2 931 | 30 083 |
+| + | Compte financier * | 0 | 0 | 0 | 0 | 0 |
+| Total | Budget initial | 21 925 | 5 227 | 0 | 2 931 | 30 083 |
+| + | Compte financier * | 0 | 0 | 0 | 0 | 0 |
 
 * Étape du processus de validation du compte financier non indiquée
 <!-- /tableau -->

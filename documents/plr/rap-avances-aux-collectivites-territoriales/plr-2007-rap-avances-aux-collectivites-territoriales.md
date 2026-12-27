@@ -338,46 +338,42 @@ En 2007, aucune collectivité n'a fait de demande d'avance au titre du programme
 
 ### 2006 / AUTORISATIONS D’ENGAGEMENT
 
-<!-- tableau id=p018-t255 pages=18 -->
+<!-- tableau id=p018-t255 pages=18 lignes="Prévision LFI 2006|Consommation 2006" -->
 2006 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | + | Titre 7 › Dépenses d’opérations financières | Total y.c. FDC et ADP |
-| --- | --- | --- | --- |
-| Prévision LFI 2006 |  |  |  |
-| Consommation 2006 |  |  |  |
-| 01 | Avances de l’article 70 de la loi du | 6 000 000 | 6 000 000 |
-|  | 31 mars 1932 et de l’article L. 2336- | 45 735 | 45 735 |
-|  | 1 du code général des collectivités territoriales |  |  |
-| 02 | Avances de l’article 14 de la loi n° | 800 000 | 800 000 |
-|  | 46-2921 du 23 décembre 1946 et de l’article L. 2236-2 du code général des collectivités territoriales |  |  |
-| 03 | Avances de l’article 34 de la loi n° |  |  |
-|  | 53-1336 du 31 décembre 1953 |  |  |
-|  | (avances spéciales sur recettes budgétaires) |  |  |
-| 04 | Avances à la Nouvelle-Calédonie, au titre de la fiscalité du nickel |  |  |
-| Totaux des AE prévues en LFI |  | 6 800 000 | 6 800 000 |
-| Totaux des AE consommées |  | 45 735 | 45 735 |
+| Numéro et intitulé de l’action / sous-action | + |  | Titre 7 › Dépenses d’opérations financières | Total y.c. FDC et ADP |
+| --- | --- | --- | --- | --- |
+| 01 | Avances de l’article 70 de la loi du | Prévision LFI 2006 | 6 000 000 | 6 000 000 |
+| + | 31 mars 1932 et de l’article L. 2336- | Consommation 2006 | 45 735 | 45 735 |
+|  | 1 du code général des collectivités territoriales |  |  |  |
+| 02 | Avances de l’article 14 de la loi n° |  | 800 000 | 800 000 |
+|  | 46-2921 du 23 décembre 1946 et de l’article L. 2236-2 du code général des collectivités territoriales |  |  |  |
+| 03 | Avances de l’article 34 de la loi n° |  |  |  |
+|  | 53-1336 du 31 décembre 1953 |  |  |  |
+| + | (avances spéciales sur recettes budgétaires) |  |  |  |
+| 04 | Avances à la Nouvelle-Calédonie, au titre de la fiscalité du nickel |  |  |  |
+| Totaux des AE prévues en LFI |  |  | 6 800 000 | 6 800 000 |
+| Totaux des AE consommées |  |  | 45 735 | 45 735 |
 <!-- /tableau -->
 
 ### 2006 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p018-t512 pages=18 -->
+<!-- tableau id=p018-t512 pages=18 lignes="Prévision LFI 2006|Consommation 2006" -->
 2006 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | + | Titre 7 › Dépenses d’opérations financières | Total y.c. FDC et ADP |
-| --- | --- | --- | --- |
-| Prévision LFI 2006 |  |  |  |
-| Consommation 2006 |  |  |  |
-| 01 | Avances de l’article 70 de la loi du | 6 000 000 | 6 000 000 |
-|  | 31 mars 1932 et de l’article L. 2336- | 45 735 | 45 735 |
-|  | 1 du code général des collectivités territoriales |  |  |
-| 02 | Avances de l’article 14 de la loi n° | 800 000 | 800 000 |
-|  | 46-2921 du 23 décembre 1946 et de l’article L. 2236-2 du code général des collectivités territoriales |  |  |
-| 03 | Avances de l’article 34 de la loi n° |  |  |
-|  | 53-1336 du 31 décembre 1953 |  |  |
-|  | (avances spéciales sur recettes budgétaires) |  |  |
-| 04 | Avances à la Nouvelle-Calédonie, au titre de la fiscalité du nickel |  |  |
-| Totaux des CP prévus en LFI |  | 6 800 000 | 6 800 000 |
-| Totaux des CP consommés |  | 45 735 | 45 735 |
+| Numéro et intitulé de l’action / sous-action | + |  | Titre 7 › Dépenses d’opérations financières | Total y.c. FDC et ADP |
+| --- | --- | --- | --- | --- |
+| 01 | Avances de l’article 70 de la loi du | Prévision LFI 2006 | 6 000 000 | 6 000 000 |
+| + | 31 mars 1932 et de l’article L. 2336- | Consommation 2006 | 45 735 | 45 735 |
+|  | 1 du code général des collectivités territoriales |  |  |  |
+| 02 | Avances de l’article 14 de la loi n° |  | 800 000 | 800 000 |
+|  | 46-2921 du 23 décembre 1946 et de l’article L. 2236-2 du code général des collectivités territoriales |  |  |  |
+| 03 | Avances de l’article 34 de la loi n° |  |  |  |
+|  | 53-1336 du 31 décembre 1953 |  |  |  |
+| + | (avances spéciales sur recettes budgétaires) |  |  |  |
+| 04 | Avances à la Nouvelle-Calédonie, au titre de la fiscalité du nickel |  |  |  |
+| Totaux des CP prévus en LFI |  |  | 6 800 000 | 6 800 000 |
+| Totaux des CP consommés |  |  | 45 735 | 45 735 |
 <!-- /tableau -->
 
 <!-- p. 19 -->
@@ -666,32 +662,28 @@ Aussi, la performance du programme s’apprécie principalement à l’aune du r
 
 ### 2006 / AUTORISATIONS D’ENGAGEMENT
 
-<!-- tableau id=p030-t255 pages=30 -->
+<!-- tableau id=p030-t255 pages=30 lignes="Prévision LFI 2006|Consommation 2006" -->
 2006 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | + | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Titre 7 › Dépenses d’opérations financières | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Prévision LFI 2006 |  |  |  |  |  |  |  |
-| Consommation 2006 |  |  |  |  |  |  |  |
-| 01 | Avances sur le montant des |  |  |  | 75 050 000 000 | 75 050 000 000 | 75 050 000 000 |
-|  | impositions revenant aux régions, départements, communes, établissements et divers organismes | 6 575 503 255 | 2 233 951 819 | 3 788 352 409 | 61 209 272 224 |  | 73 807 079 707 |
-| Totaux des AE prévues en LFI |  |  |  |  | 75 050 000 000 | 75 050 000 000 | 75 050 000 000 |
-| Totaux des AE consommées |  | 6 575 503 255 | 2 233 951 819 | 3 788 352 409 | 61 209 272 224 |  | 73 807 079 707 |
+| Numéro et intitulé de l’action / sous-action | + |  | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Titre 7 › Dépenses d’opérations financières | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 | Avances sur le montant des impositions revenant aux régions, départements, communes, établissements et divers organismes | Prévision LFI 2006 |  |  |  | 75 050 000 000 | 75 050 000 000 | 75 050 000 000 |
+| + |  | Consommation 2006 | 6 575 503 255 | 2 233 951 819 | 3 788 352 409 | 61 209 272 224 |  | 73 807 079 707 |
+| Totaux des AE prévues en LFI |  |  |  |  |  | 75 050 000 000 | 75 050 000 000 | 75 050 000 000 |
+| Totaux des AE consommées |  |  | 6 575 503 255 | 2 233 951 819 | 3 788 352 409 | 61 209 272 224 |  | 73 807 079 707 |
 <!-- /tableau -->
 
 ### 2006 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p030-t424 pages=30 -->
+<!-- tableau id=p030-t424 pages=30 lignes="Prévision LFI 2006|Consommation 2006" -->
 2006 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | + | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Titre 7 › Dépenses d’opérations financières | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Prévision LFI 2006 |  |  |  |  |  |  |  |
-| Consommation 2006 |  |  |  |  |  |  |  |
-| 01 | Avances sur le montant des |  |  |  | 75 050 000 000 | 75 050 000 000 | 75 050 000 000 |
-|  | impositions revenant aux régions, départements, communes, établissements et divers organismes |  |  |  | 73 672 375 882 |  | 73 672 375 882 |
-| Totaux des CP prévus en LFI |  |  |  |  | 75 050 000 000 | 75 050 000 000 | 75 050 000 000 |
-| Totaux des CP consommés |  |  |  |  | 73 672 375 882 |  | 73 672 375 882 |
+| Numéro et intitulé de l’action / sous-action | + |  | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Titre 7 › Dépenses d’opérations financières | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 | Avances sur le montant des impositions revenant aux régions, départements, communes, établissements et divers organismes | Prévision LFI 2006 |  |  |  | 75 050 000 000 | 75 050 000 000 | 75 050 000 000 |
+| + |  | Consommation 2006 |  |  |  | 73 672 375 882 |  | 73 672 375 882 |
+| Totaux des CP prévus en LFI |  |  |  |  |  | 75 050 000 000 | 75 050 000 000 | 75 050 000 000 |
+| Totaux des CP consommés |  |  |  |  |  | 73 672 375 882 |  | 73 672 375 882 |
 <!-- /tableau -->
 
 <!-- p. 31 -->

@@ -2153,13 +2153,13 @@ Tableau de financement abrégé (en milliers d’euros)
 
 Avertissement
 
-<!-- tableau id=p082-t321 pages=82 unite="(en milliers d’euros)" -->
+<!-- tableau id=p082-t321 pages=82 unite="(en milliers d’euros)" lignes=Prévision|Consommation -->
 Les dépenses 2013 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
 
-| Destination Prévision Consommation | Personnel | Fonctionnement | Intervention | Investissement | Total |
-| --- | --- | --- | --- | --- | --- |
-| Action n°19 : "Modernisation de l’offre de soins" | 8 788 | 13 558 | 0 | 1 055 | 23 401 |
-|  | 8 327 | 7 052 | 0 | 1 027 | 16 406 |
+| Destination |  | Personnel | Fonctionnement | Intervention | Investissement | Total |
+| --- | --- | --- | --- | --- | --- | --- |
+| Action n°19 : "Modernisation de l’offre de soins" | Prévision | 8 788 | 13 558 | 0 | 1 055 | 23 401 |
+| + | Consommation | 8 327 | 7 052 | 0 | 1 027 | 16 406 |
 <!-- /tableau -->
 
 ### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -2251,13 +2251,13 @@ Une analyse détaillée du compte financier anticipé 2013 permet de souligner q
 
 Avertissement
 
-<!-- tableau id=p086-t333 pages=86 unite="(en milliers d’euros)" -->
+<!-- tableau id=p086-t333 pages=86 unite="(en milliers d’euros)" lignes=Prévision|Consommation -->
 Les dépenses 2013 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
 
-| Destination Prévision Consommation | Personnel | Fonctionnement | Intervention | Investissement | Total |
-| --- | --- | --- | --- | --- | --- |
-| Action n°19: " Modernisation de l’offre de soins" | 28 981 | 29 385 | 0 | 950 | 59 316 |
-|  | 20 495 | 22 578 | 0 | 330 | 43 403 |
+| Destination |  | Personnel | Fonctionnement | Intervention | Investissement | Total |
+| --- | --- | --- | --- | --- | --- | --- |
+| Action n°19: " Modernisation de l’offre de soins" | Prévision | 28 981 | 29 385 | 0 | 950 | 59 316 |
+| + | Consommation | 20 495 | 22 578 | 0 | 330 | 43 403 |
 <!-- /tableau -->
 
 ### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -3281,38 +3281,38 @@ Subsistent toutefois des facteurs déjà connus d’allongement des délais de p
 
 ### 2013 / AUTORISATIONS D’ENGAGEMENT
 
-<!-- tableau id=p118-t254 pages=118 -->
+<!-- tableau id=p118-t254 pages=118 lignes="Prévision LFI 2013|Consommation 2013" -->
 2013 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI 2013 Consommation 2013 | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
-| --- | --- | --- | --- | --- | --- |
-| 01 | Accès à la protection maladie complémentaire | 46 |  | 46 |  |
-| 02 | Aide médicale de l’Etat |  | 588 000 000 | 588 000 000 | 588 000 000 |
-|  |  | 164 833 | 743 815 526 | 743 980 359 |  |
-| 03 | Fonds d’indemnisation des victimes de l’amiante |  | 0 | 0 | 0 |
-| Total des AE prévues en LFI |  |  | 588 000 000 | 588 000 000 | 588 000 000 |
-| Ouvertures par voie de FDC et ADP |  |  |  |  |  |
-| Ouvertures / annulations (hors FDC et ADP) |  | \+156 000 000 |  | \+156 000 000 |  |
-| Total des AE ouvertes |  | 744 000 000 |  | 744 000 000 |  |
-| Total des AE consommées |  | 164 879 | 743 815 526 | 743 980 405 |  |
+| Numéro et intitulé de l’action / sous-action | + |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
+| --- | --- | --- | --- | --- | --- | --- |
+| 01 | Accès à la protection maladie complémentaire |  | 46 |  | 46 |  |
+| 02 | Aide médicale de l’Etat | Prévision LFI 2013 |  | 588 000 000 | 588 000 000 | 588 000 000 |
+| + |  | Consommation 2013 | 164 833 | 743 815 526 | 743 980 359 |  |
+| 03 | Fonds d’indemnisation des victimes de l’amiante |  |  | 0 | 0 | 0 |
+| Total des AE prévues en LFI |  |  |  | 588 000 000 | 588 000 000 | 588 000 000 |
+| Ouvertures par voie de FDC et ADP |  |  |  |  |  |  |
+| Ouvertures / annulations (hors FDC et ADP) |  |  | \+156 000 000 |  | \+156 000 000 |  |
+| Total des AE ouvertes |  |  | 744 000 000 |  | 744 000 000 |  |
+| Total des AE consommées |  |  | 164 879 | 743 815 526 | 743 980 405 |  |
 <!-- /tableau -->
 
 ### 2013 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p118-t479 pages=118 -->
+<!-- tableau id=p118-t479 pages=118 lignes="Prévision LFI 2013|Consommation 2013" -->
 2013 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI 2013 Consommation 2013 | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
-| --- | --- | --- | --- | --- | --- |
-| 01 | Accès à la protection maladie complémentaire | 46 |  | 46 |  |
-| 02 | Aide médicale de l’Etat |  | 588 000 000 | 588 000 000 | 588 000 000 |
-|  |  | 164 833 | 743 815 526 | 743 980 359 |  |
-| 03 | Fonds d’indemnisation des victimes de l’amiante |  | 0 | 0 | 0 |
-| Total des CP prévus en LFI |  |  | 588 000 000 | 588 000 000 | 588 000 000 |
-| Ouvertures par voie de FDC et ADP |  |  |  |  |  |
-| Ouvertures / annulations (hors FDC et ADP) |  | \+156 000 000 |  | \+156 000 000 |  |
-| Total des CP ouverts |  | 744 000 000 |  | 744 000 000 |  |
-| Total des CP consommés |  | 164 879 | 743 815 526 | 743 980 405 |  |
+| Numéro et intitulé de l’action / sous-action | + |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
+| --- | --- | --- | --- | --- | --- | --- |
+| 01 | Accès à la protection maladie complémentaire |  | 46 |  | 46 |  |
+| 02 | Aide médicale de l’Etat | Prévision LFI 2013 |  | 588 000 000 | 588 000 000 | 588 000 000 |
+| + |  | Consommation 2013 | 164 833 | 743 815 526 | 743 980 359 |  |
+| 03 | Fonds d’indemnisation des victimes de l’amiante |  |  | 0 | 0 | 0 |
+| Total des CP prévus en LFI |  |  |  | 588 000 000 | 588 000 000 | 588 000 000 |
+| Ouvertures par voie de FDC et ADP |  |  |  |  |  |  |
+| Ouvertures / annulations (hors FDC et ADP) |  |  | \+156 000 000 |  | \+156 000 000 |  |
+| Total des CP ouverts |  |  | 744 000 000 |  | 744 000 000 |  |
+| Total des CP consommés |  |  | 164 879 | 743 815 526 | 743 980 405 |  |
 <!-- /tableau -->
 
 <!-- p. 119 -->
@@ -3463,20 +3463,20 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (3)
 
 ### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-<!-- tableau id=p124-t221 pages=124 -->
+<!-- tableau id=p124-t221 pages=124 lignes="Prévision LFI|Consommation" -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI Consommation | + | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Accès à la protection maladie complémentaire |  | 46 | 46 |  | 46 | 46 |
-| 02 | Aide médicale de l’Etat |  | 588 000 000 | 588 000 000 |  | 588 000 000 | 588 000 000 |
-|  |  |  | 743 980 359 | 743 980 359 |  | 743 980 359 | 743 980 359 |
-| 03 | Fonds d’indemnisation des victimes de l’amiante |  | 0 | 0 |  | 0 | 0 |
-| Total des crédits prévus en LFI |  |  | 588 000 000 | 588 000 000 |  | 588 000 000 | 588 000 000 |
-| Ouvertures / annulations y.c. FDC et ADP |  |  | \+156 000 000 | \+156 000 000 |  | \+156 000 000 | \+156 000 000 |
-| Total des crédits ouverts |  |  | 744 000 000 | 744 000 000 |  | 744 000 000 | 744 000 000 |
-| Total des crédits consommés |  |  | 743 980 405 | 743 980 405 |  | 743 980 405 | 743 980 405 |
-| Crédits ouverts - crédits consommés |  |  | \+19 595 | \+19 595 |  | \+19 595 | \+19 595 |
+| Numéro et intitulé de l’action / sous-action | + |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 | Accès à la protection maladie complémentaire |  |  | 46 | 46 |  | 46 | 46 |
+| 02 | Aide médicale de l’Etat | Prévision LFI |  | 588 000 000 | 588 000 000 |  | 588 000 000 | 588 000 000 |
+| + |  | Consommation |  | 743 980 359 | 743 980 359 |  | 743 980 359 | 743 980 359 |
+| 03 | Fonds d’indemnisation des victimes de l’amiante |  |  | 0 | 0 |  | 0 | 0 |
+| Total des crédits prévus en LFI |  |  |  | 588 000 000 | 588 000 000 |  | 588 000 000 | 588 000 000 |
+| Ouvertures / annulations y.c. FDC et ADP |  |  |  | \+156 000 000 | \+156 000 000 |  | \+156 000 000 | \+156 000 000 |
+| Total des crédits ouverts |  |  |  | 744 000 000 | 744 000 000 |  | 744 000 000 | 744 000 000 |
+| Total des crédits consommés |  |  |  | 743 980 405 | 743 980 405 |  | 743 980 405 | 743 980 405 |
+| Crédits ouverts - crédits consommés |  |  |  | \+19 595 | \+19 595 |  | \+19 595 | \+19 595 |
 <!-- /tableau -->
 
 (*) hors FDC et ADP pour les montants de la LFI

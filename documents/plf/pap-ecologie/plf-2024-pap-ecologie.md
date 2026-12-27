@@ -763,7 +763,8 @@ Les cibles (projections des émissions de gaz à effet de serre par habitant) re
 | + | PLF 2024 | 6 500 000 | -14,62 % |  | 6 500 000 | -14,62 % |  |
 | 15 – Frais divers | LFI 2023 | 73 274 265 |  |  | 73 274 265 |  |  |
 | + | PLF 2024 | 404 922 | -99,45 % |  | 404 922 | -99,45 % |  |
-| › 15-01 – Frais financiers et de gestion des contrats | LFI 2023 | 72 364 658 | -100,00 % |  | 72 364 658 | -100,00 % |  |
+| › 15-01 – Frais financiers et de gestion des contrats | LFI 2023 | 72 364 658 |  |  | 72 364 658 |  |  |
+| + | PLF 2024 |  | -100,00 % |  |  | -100,00 % |  |
 | › 15-02 – Frais d'intermédiation | LFI 2023 | 909 607 |  |  | 909 607 |  |  |
 | + | PLF 2024 | 404 922 | -55,48 % |  | 404 922 | -55,48 % |  |
 | 17 – Mesures exceptionnelles de protection des consommateurs | LFI 2023 | 17 921 640 423 |  |  | 17 921 640 423 |  |  |
@@ -855,7 +856,8 @@ Les cibles (projections des émissions de gaz à effet de serre par habitant) re
 | + | PLF 2024 | 170 985 024 | \+22,39 % |  | 167 694 593 | \+20,45 % |  |
 | + | Prévision indicative 2025 | 150 622 447 | -11,91 % |  | 145 230 733 | -13,40 % |  |
 | + | Prévision indicative 2026 | 135 504 951 | -10,04 % |  | 135 504 951 | -6,70 % |  |
-| › Titre 7 – Dépenses d’opérations financières | LFI 2023 | 198 957 | -100,00 % |  | 198 957 | -100,00 % |  |
+| › Titre 7 – Dépenses d’opérations financières | LFI 2023 | 198 957 |  |  | 198 957 |  |  |
+| + | PLF 2024 |  | -100,00 % |  |  | -100,00 % |  |
 | 113 – Paysages, eau et biodiversité | LFI 2023 | 274 491 700 |  | 6 401 000 | 274 509 468 |  | 6 401 000 |
 | + | PLF 2024 | 577 954 847 | \+110,55 % | 5 972 700 | 511 972 615 | \+86,50 % | 5 972 700 |
 | + | Prévision indicative 2025 | 576 954 848 | -0,17 % | 6 401 000 | 526 972 615 | \+2,93 % | 6 401 000 |

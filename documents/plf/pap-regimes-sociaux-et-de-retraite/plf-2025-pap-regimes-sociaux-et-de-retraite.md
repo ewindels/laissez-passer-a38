@@ -1026,30 +1026,28 @@ Les cibles ont été déterminées sur la base de la moyenne constatée de recou
 
 ##### AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p033-t266 pages=33 -->
+<!-- tableau id=p033-t266 pages=33 lignes="LFI 2024|PLF 2025" -->
 AUTORISATIONS D'ENGAGEMENT
 
-| Action / Sous-action › LFI 2024 | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total | FdC et AdP attendus |
-| --- | --- | --- | --- | --- |
-| PLF 2025 |  |  |  |  |
-| 01 – Régimes de retraite et de sécurité sociale des marins | 12 995 065 | 774 342 095 | 787 337 160 | 0 |
-|  | 12 995 065 | 765 867 916 | 778 862 981 | 0 |
-| Totaux | 12 995 065 | 774 342 095 | 787 337 160 | 0 |
-|  | 12 995 065 | 765 867 916 | 778 862 981 | 0 |
+| Action / Sous-action |  | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total | FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- |
+| 01 – Régimes de retraite et de sécurité sociale des marins | LFI 2024 | 12 995 065 | 774 342 095 | 787 337 160 | 0 |
+| + | PLF 2025 | 12 995 065 | 765 867 916 | 778 862 981 | 0 |
+| Totaux | LFI 2024 | 12 995 065 | 774 342 095 | 787 337 160 | 0 |
+| + | PLF 2025 | 12 995 065 | 765 867 916 | 778 862 981 | 0 |
 <!-- /tableau -->
 
 ##### CREDITS DE PAIEMENTS
 
-<!-- tableau id=p033-t398 pages=33 -->
+<!-- tableau id=p033-t398 pages=33 lignes="LFI 2024|PLF 2025" -->
 CREDITS DE PAIEMENTS
 
-| Action / Sous-action › LFI 2024 | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total | FdC et AdP attendus |
-| --- | --- | --- | --- | --- |
-| PLF 2025 |  |  |  |  |
-| 01 – Régimes de retraite et de sécurité sociale des marins | 12 995 065 | 774 342 095 | 787 337 160 | 0 |
-|  | 12 995 065 | 765 867 916 | 778 862 981 | 0 |
-| Totaux | 12 995 065 | 774 342 095 | 787 337 160 | 0 |
-|  | 12 995 065 | 765 867 916 | 778 862 981 | 0 |
+| Action / Sous-action |  | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total | FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- |
+| 01 – Régimes de retraite et de sécurité sociale des marins | LFI 2024 | 12 995 065 | 774 342 095 | 787 337 160 | 0 |
+| + | PLF 2025 | 12 995 065 | 765 867 916 | 778 862 981 | 0 |
+| Totaux | LFI 2024 | 12 995 065 | 774 342 095 | 787 337 160 | 0 |
+| + | PLF 2025 | 12 995 065 | 765 867 916 | 778 862 981 | 0 |
 <!-- /tableau -->
 
 ##### PRESENTATION DES CREDITS PAR TITRE POUR 2024, 2025, 2026 ET 2027

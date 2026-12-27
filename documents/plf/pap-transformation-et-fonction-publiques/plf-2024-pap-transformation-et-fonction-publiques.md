@@ -252,7 +252,8 @@ RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION POUR 2023 ET 2024
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 348 – Performance et résilience des bâtiments de l'Etat et de ses opérateurs | LFI 2023 | 165 909 037 |  |  | 552 715 210 |  |  |
 | + | PLF 2024 | 654 843 385 | \+294,70 % |  | 527 867 705 | -4,50 % |  |
-| 11 – Etudes | PLF 2024 | 751 303 36 000 000 | \+4 691,68 % |  | 11 018 240 21 488 087 | \+95,02 % |  |
+| 11 – Etudes | LFI 2023 | 751 303 |  |  | 11 018 240 |  |  |
+| + | PLF 2024 | 36 000 000 | \+4 691,68 % |  | 21 488 087 | \+95,02 % |  |
 | 12 – Travaux et gros entretien à la charge du propriétaire | PLF 2024 | 15 157 734 313 288 480 | \+1 966,86 % |  | 234 179 029 227 774 548 | -2,73 % |  |
 | 13 – Acquisitions, construction | LFI 2023 |  |  |  | 157 517 941 |  |  |
 | + | PLF 2024 | 9 054 905 |  |  | 29 003 572 | -81,59 % |  |
@@ -264,8 +265,10 @@ RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION POUR 2023 ET 2024
 | + | PLF 2024 | 123 013 360 | -49,06 % |  | 140 374 233 | -26,24 % |  |
 | 02 – Accompagnement du changement de l'action publique | LFI 2023 | 17 050 000 |  |  | 17 050 000 |  |  |
 | + | PLF 2024 | 20 650 000 | \+21,11 % |  | 20 650 000 | \+21,11 % |  |
-| 03 – Conseillers numériques France Services | LFI 2023 | 44 000 000 | -100,00 % |  | 44 000 000 | -100,00 % |  |
-| 04 – Renouveau démocratique | PLF 2024 | 100 000 1 800 000 | \+1 700,00 % |  | 100 000 1 800 000 | \+1 700,00 % |  |
+| 03 – Conseillers numériques France Services | LFI 2023 | 44 000 000 |  |  | 44 000 000 |  |  |
+| + | PLF 2024 |  | -100,00 % |  |  | -100,00 % |  |
+| 04 – Renouveau démocratique | LFI 2023 | 100 000 |  |  | 100 000 |  |  |
+| + | PLF 2024 | 1 800 000 | \+1 700,00 % |  | 1 800 000 | \+1 700,00 % |  |
 | 352 – Innovation et transformation numériques | LFI 2023 | 10 600 000 |  | 1 000 000 | 10 600 000 |  | 1 000 000 |
 | + | PLF 2024 | 74 100 000 | \+599,06 % | 750 000 | 74 100 000 | \+599,06 % | 750 000 |
 | 01 – Fonds pour l'accélération du financement des start-up d'État | LFI 2023 | 7 300 000 |  | 1 000 000 | 7 300 000 |  | 1 000 000 |
@@ -286,7 +289,8 @@ RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION POUR 2023 ET 2024
 | + | PLF 2024 | 33 074 400 | -1,95 % |  | 33 074 400 | -1,95 % |  |
 | 02 – Pilotage des actions de modernisation (DITP) | LFI 2023 | 10 404 239 |  |  | 10 404 239 |  |  |
 | + | PLF 2024 | 15 291 348 | \+46,97 % |  | 15 291 348 | \+46,97 % |  |
-| 03 – Renouveau démocratique | LFI 2023 | 260 300 | -100,00 % |  | 260 300 | -100,00 % |  |
+| 03 – Renouveau démocratique | LFI 2023 | 260 300 |  |  | 260 300 |  |  |
+| + | PLF 2024 |  | -100,00 % |  |  | -100,00 % |  |
 | Totaux | LFI 2023 | 819 075 201 |  | 7 035 000 | 1 160 135 154 |  | 7 035 000 |
 | + | PLF 2024 | 1 198 548 322 | \+46,33 % | 6 785 000 | 1 095 721 681 | -5,55 % | 6 785 000 |
 <!-- /tableau -->

@@ -12129,13 +12129,13 @@ Tableau de financement abrégé (en milliers d’euros)
 
 Avertissement
 
-<!-- tableau id=p331-t644 pages=331 unite="(en milliers d’euros)" -->
+<!-- tableau id=p331-t644 pages=331 unite="(en milliers d’euros)" lignes=Prévision|Consommation -->
 Les dépenses 2013 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
 
-| Destination Prévision Consommation | Personnel | Fonctionnement | Intervention | Investissement | Total |
-| --- | --- | --- | --- | --- | --- |
-|  | 94 089 | 39 355 |  | 2 921 | 136 365 |
-|  | 89 878 | 46 839 |  | 6 320 | 143 037 |
+| Destination |  | Personnel | Fonctionnement | Intervention | Investissement | Total |
+| --- | --- | --- | --- | --- | --- | --- |
+|  | Prévision | 94 089 | 39 355 |  | 2 921 | 136 365 |
+| + | Consommation | 89 878 | 46 839 |  | 6 320 | 143 037 |
 <!-- /tableau -->
 
 <!-- p. 332 -->

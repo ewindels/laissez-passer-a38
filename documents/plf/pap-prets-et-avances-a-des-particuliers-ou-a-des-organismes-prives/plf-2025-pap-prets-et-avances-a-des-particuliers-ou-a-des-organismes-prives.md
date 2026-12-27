@@ -298,8 +298,8 @@ Enfin, la mission retrace les avances remboursables et des prêts bonifiés dest
 | + | PLF 2025 | 25 000 000 | -66,67 % |  | 25 000 000 | -66,67 % |  |
 | 876 – Prêts octroyés dans le cadre des programmes des investissements d'avenir | LFI 2024 |  |  |  | 11 000 000 |  |  |
 | + | PLF 2025 |  |  |  |  | -100,00 % |  |
-| 01 – Prêts octroyés dans le cadre du plan Nano | PLF 2025 |  |  |  | 11 000 000 |  |  |
-| 2022 | LFI 2024 |  |  |  |  | -100,00 % |  |
+| 01 – Prêts octroyés dans le cadre du plan Nano 2022 | LFI 2024 |  |  |  | 11 000 000 |  |  |
+| + | PLF 2025 |  |  |  |  | -100,00 % |  |
 | 869 – Prêts à la société concessionnaire de la liaison express entre Paris et l'aéroport Paris-Charles de Gaulle | LFI 2024 | 300 000 000 |  |  | 367 200 000 |  |  |
 | + | PLF 2025 |  | -100,00 % |  | 225 500 000 | -38,59 % |  |
 | 01 – Prêts à la société concessionnaire de la liaison express entre Paris et l'aéroport Paris-Charles de Gaulle | LFI 2024 | 300 000 000 |  |  | 367 200 000 |  |  |
@@ -334,7 +334,8 @@ Enfin, la mission retrace les avances remboursables et des prêts bonifiés dest
 | + | Prévision indicative 2027 | 25 000 000 |  |  | 25 000 000 |  |  |
 | 876 – Prêts octroyés dans le cadre des programmes des investissements d'avenir | LFI 2024 |  |  |  | 11 000 000 |  |  |
 | + | PLF 2025 |  |  |  |  | -100,00 % |  |
-| › Titre 7 – Dépenses d’opérations financières | LFI 2024 |  |  |  | 11 000 000 | -100,00 % |  |
+| › Titre 7 – Dépenses d’opérations financières | LFI 2024 |  |  |  | 11 000 000 |  |  |
+| + | PLF 2025 |  |  |  |  | -100,00 % |  |
 | 869 – Prêts à la société concessionnaire de la liaison express entre Paris et l'aéroport Paris-Charles de Gaulle | LFI 2024 | 300 000 000 |  |  | 367 200 000 |  |  |
 | + | PLF 2025 |  | -100,00 % |  | 225 500 000 | -38,59 % |  |
 | + | Prévision indicative 2026 |  |  |  | 150 728 119 | -33,16 % |  |
@@ -401,28 +402,28 @@ Afin de faciliter la prise de fonctions des agents de l’État servant à l’�
 
 ##### AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p019-t266 pages=19 -->
+<!-- tableau id=p019-t266 pages=19 lignes="LFI 2024|PLF 2025" -->
 AUTORISATIONS D'ENGAGEMENT
 
-| Action / Sous-action LFI 2024 PLF 2025 | Titre 7 Dépenses d’opérations financières | FdC et AdP attendus |
-| --- | --- | --- |
-| 04 – Avances aux agents de l'État à l'étranger pour la prise en location d'un logement | 50 000 | 0 |
-|  | 50 000 | 0 |
-| Totaux | 50 000 | 0 |
-|  | 50 000 | 0 |
+| Action / Sous-action |  | Titre 7 Dépenses d’opérations financières | FdC et AdP attendus |
+| --- | --- | --- | --- |
+| 04 – Avances aux agents de l'État à l'étranger pour la prise en location d'un logement | LFI 2024 | 50 000 | 0 |
+| + | PLF 2025 | 50 000 | 0 |
+| Totaux | LFI 2024 | 50 000 | 0 |
+| + | PLF 2025 | 50 000 | 0 |
 <!-- /tableau -->
 
 ##### CREDITS DE PAIEMENTS
 
-<!-- tableau id=p019-t398 pages=19 -->
+<!-- tableau id=p019-t398 pages=19 lignes="LFI 2024|PLF 2025" -->
 CREDITS DE PAIEMENTS
 
-| Action / Sous-action LFI 2024 PLF 2025 | Titre 7 Dépenses d’opérations financières | FdC et AdP attendus |
-| --- | --- | --- |
-| 04 – Avances aux agents de l'État à l'étranger pour la prise en location d'un logement | 50 000 | 0 |
-|  | 50 000 | 0 |
-| Totaux | 50 000 | 0 |
-|  | 50 000 | 0 |
+| Action / Sous-action |  | Titre 7 Dépenses d’opérations financières | FdC et AdP attendus |
+| --- | --- | --- | --- |
+| 04 – Avances aux agents de l'État à l'étranger pour la prise en location d'un logement | LFI 2024 | 50 000 | 0 |
+| + | PLF 2025 | 50 000 | 0 |
+| Totaux | LFI 2024 | 50 000 | 0 |
+| + | PLF 2025 | 50 000 | 0 |
 <!-- /tableau -->
 
 ##### PRESENTATION DES CREDITS PAR TITRE POUR 2024, 2025, 2026 ET 2027
@@ -680,28 +681,28 @@ En cohérence avec le sous-indicateur 1, la cible est fixée à 50 % pour les ex
 
 ##### AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p030-t266 pages=30 -->
+<!-- tableau id=p030-t266 pages=30 lignes="LFI 2024|PLF 2025" -->
 AUTORISATIONS D'ENGAGEMENT
 
-| Action / Sous-action LFI 2024 PLF 2025 | Titre 7 Dépenses d’opérations financières | FdC et AdP attendus |
-| --- | --- | --- |
-| 01 – Prêts pour le développement économique et social | 75 000 000 | 0 |
-|  | 25 000 000 | 0 |
-| Totaux | 75 000 000 | 0 |
-|  | 25 000 000 | 0 |
+| Action / Sous-action |  | Titre 7 Dépenses d’opérations financières | FdC et AdP attendus |
+| --- | --- | --- | --- |
+| 01 – Prêts pour le développement économique et social | LFI 2024 | 75 000 000 | 0 |
+| + | PLF 2025 | 25 000 000 | 0 |
+| Totaux | LFI 2024 | 75 000 000 | 0 |
+| + | PLF 2025 | 25 000 000 | 0 |
 <!-- /tableau -->
 
 ##### CREDITS DE PAIEMENTS
 
-<!-- tableau id=p030-t398 pages=30 -->
+<!-- tableau id=p030-t398 pages=30 lignes="LFI 2024|PLF 2025" -->
 CREDITS DE PAIEMENTS
 
-| Action / Sous-action LFI 2024 PLF 2025 | Titre 7 Dépenses d’opérations financières | FdC et AdP attendus |
-| --- | --- | --- |
-| 01 – Prêts pour le développement économique et social | 75 000 000 | 0 |
-|  | 25 000 000 | 0 |
-| Totaux | 75 000 000 | 0 |
-|  | 25 000 000 | 0 |
+| Action / Sous-action |  | Titre 7 Dépenses d’opérations financières | FdC et AdP attendus |
+| --- | --- | --- | --- |
+| 01 – Prêts pour le développement économique et social | LFI 2024 | 75 000 000 | 0 |
+| + | PLF 2025 | 25 000 000 | 0 |
+| Totaux | LFI 2024 | 75 000 000 | 0 |
+| + | PLF 2025 | 25 000 000 | 0 |
 <!-- /tableau -->
 
 ##### PRESENTATION DES CREDITS PAR TITRE POUR 2024, 2025, 2026 ET 2027
@@ -855,28 +856,24 @@ Le programme 878 contribue à soutenir les activités de la filière nickel en N
 
 ##### AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p039-t266 pages=39 -->
+<!-- tableau id=p039-t266 pages=39 lignes="LFI 2024|PLF 2025" -->
 AUTORISATIONS D'ENGAGEMENT
 
-| Action / Sous-action | FdC et AdP attendus |
-| --- | --- |
-| LFI 2024 |  |
-| PLF 2025 |  |
-| Totaux | 0 |
-|  | 0 |
+| Action / Sous-action |  | FdC et AdP attendus |
+| --- | --- | --- |
+| Totaux | LFI 2024 | 0 |
+| + | PLF 2025 | 0 |
 <!-- /tableau -->
 
 ##### CREDITS DE PAIEMENTS
 
-<!-- tableau id=p039-t376 pages=39 -->
+<!-- tableau id=p039-t376 pages=39 lignes="LFI 2024|PLF 2025" -->
 CREDITS DE PAIEMENTS
 
-| Action / Sous-action | FdC et AdP attendus |
-| --- | --- |
-| LFI 2024 |  |
-| PLF 2025 |  |
-| Totaux | 0 |
-|  | 0 |
+| Action / Sous-action |  | FdC et AdP attendus |
+| --- | --- | --- |
+| Totaux | LFI 2024 | 0 |
+| + | PLF 2025 | 0 |
 <!-- /tableau -->
 
 ##### PRESENTATION DES CREDITS PAR TITRE POUR 2024, 2025, 2026 ET 2027
@@ -1020,28 +1017,28 @@ Le soutien public à ce plan entraînera de nombreux effets positifs pour les é
 
 ##### AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p047-t266 pages=47 -->
+<!-- tableau id=p047-t266 pages=47 lignes="LFI 2024|PLF 2025" -->
 AUTORISATIONS D'ENGAGEMENT
 
-| Action / Sous-action LFI 2024 PLF 2025 | Titre 7 Dépenses d’opérations financières | FdC et AdP attendus |
-| --- | --- | --- |
-| 01 – Prêts octroyés dans le cadre du plan Nano 2022 | 0 | 0 |
-|  | 0 | 0 |
-| Totaux | 0 | 0 |
-|  | 0 | 0 |
+| Action / Sous-action |  | Titre 7 Dépenses d’opérations financières | FdC et AdP attendus |
+| --- | --- | --- | --- |
+| 01 – Prêts octroyés dans le cadre du plan Nano 2022 | LFI 2024 | 0 | 0 |
+| + | PLF 2025 | 0 | 0 |
+| Totaux | LFI 2024 | 0 | 0 |
+| + | PLF 2025 | 0 | 0 |
 <!-- /tableau -->
 
 ##### CREDITS DE PAIEMENTS
 
-<!-- tableau id=p047-t398 pages=47 -->
+<!-- tableau id=p047-t398 pages=47 lignes="LFI 2024|PLF 2025" -->
 CREDITS DE PAIEMENTS
 
-| Action / Sous-action LFI 2024 PLF 2025 | Titre 7 Dépenses d’opérations financières | FdC et AdP attendus |
-| --- | --- | --- |
-| 01 – Prêts octroyés dans le cadre du plan Nano 2022 | 11 000 000 | 0 |
-|  | 0 | 0 |
-| Totaux | 11 000 000 | 0 |
-|  | 0 | 0 |
+| Action / Sous-action |  | Titre 7 Dépenses d’opérations financières | FdC et AdP attendus |
+| --- | --- | --- | --- |
+| 01 – Prêts octroyés dans le cadre du plan Nano 2022 | LFI 2024 | 11 000 000 | 0 |
+| + | PLF 2025 | 0 | 0 |
+| Totaux | LFI 2024 | 11 000 000 | 0 |
+| + | PLF 2025 | 0 | 0 |
 <!-- /tableau -->
 
 ##### PRESENTATION DES CREDITS PAR TITRE POUR 2024, 2025, 2026 ET 2027
@@ -1204,28 +1201,28 @@ En période d’exploitation, le service de la dette sera assuré grâce aux rec
 
 ##### AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p056-t266 pages=56 -->
+<!-- tableau id=p056-t266 pages=56 lignes="LFI 2024|PLF 2025" -->
 AUTORISATIONS D'ENGAGEMENT
 
-| Action / Sous-action LFI 2024 PLF 2025 | Titre 7 Dépenses d’opérations financières | FdC et AdP attendus |
-| --- | --- | --- |
-| 01 – Prêts à la société concessionnaire de la liaison express entre Paris et l'aéroport Paris-Charles de | 300 000 000 | 0 |
-| › Gaulle | 0 | 0 |
-| Totaux | 300 000 000 | 0 |
-|  | 0 | 0 |
+| Action / Sous-action |  | Titre 7 Dépenses d’opérations financières | FdC et AdP attendus |
+| --- | --- | --- | --- |
+| 01 – Prêts à la société concessionnaire de la liaison express entre Paris et l'aéroport Paris-Charles de | PLF 2025 | 300 000 000 | 0 |
+| › Gaulle | PLF 2025 | 0 | 0 |
+| Totaux | LFI 2024 | 300 000 000 | 0 |
+| + | PLF 2025 | 0 | 0 |
 <!-- /tableau -->
 
 ##### CREDITS DE PAIEMENTS
 
-<!-- tableau id=p056-t398 pages=56 -->
+<!-- tableau id=p056-t398 pages=56 lignes="LFI 2024|PLF 2025" -->
 CREDITS DE PAIEMENTS
 
-| Action / Sous-action LFI 2024 PLF 2025 | Titre 7 Dépenses d’opérations financières | FdC et AdP attendus |
-| --- | --- | --- |
-| 01 – Prêts à la société concessionnaire de la liaison express entre Paris et l'aéroport Paris-Charles de | 367 200 000 | 0 |
-| › Gaulle | 225 500 000 | 0 |
-| Totaux | 367 200 000 | 0 |
-|  | 225 500 000 | 0 |
+| Action / Sous-action |  | Titre 7 Dépenses d’opérations financières | FdC et AdP attendus |
+| --- | --- | --- | --- |
+| 01 – Prêts à la société concessionnaire de la liaison express entre Paris et l'aéroport Paris-Charles de | PLF 2025 | 367 200 000 | 0 |
+| › Gaulle | PLF 2025 | 225 500 000 | 0 |
+| Totaux | LFI 2024 | 367 200 000 | 0 |
+| + | PLF 2025 | 225 500 000 | 0 |
 <!-- /tableau -->
 
 ##### PRESENTATION DES CREDITS PAR TITRE POUR 2024, 2025, 2026 ET 2027
@@ -1465,28 +1462,24 @@ En 2023, le taux de recouvrement a été de 41 %. Les aides octroyées bénéfic
 
 ##### AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p065-t266 pages=65 -->
+<!-- tableau id=p065-t266 pages=65 lignes="LFI 2024|PLF 2025" -->
 AUTORISATIONS D'ENGAGEMENT
 
-| Action / Sous-action | FdC et AdP attendus |
-| --- | --- |
-| LFI 2024 |  |
-| PLF 2025 |  |
-| Totaux | 0 |
-|  | 0 |
+| Action / Sous-action |  | FdC et AdP attendus |
+| --- | --- | --- |
+| Totaux | LFI 2024 | 0 |
+| + | PLF 2025 | 0 |
 <!-- /tableau -->
 
 ##### CREDITS DE PAIEMENTS
 
-<!-- tableau id=p065-t376 pages=65 -->
+<!-- tableau id=p065-t376 pages=65 lignes="LFI 2024|PLF 2025" -->
 CREDITS DE PAIEMENTS
 
-| Action / Sous-action | FdC et AdP attendus |
-| --- | --- |
-| LFI 2024 |  |
-| PLF 2025 |  |
-| Totaux | 0 |
-|  | 0 |
+| Action / Sous-action |  | FdC et AdP attendus |
+| --- | --- | --- |
+| Totaux | LFI 2024 | 0 |
+| + | PLF 2025 | 0 |
 <!-- /tableau -->
 
 ##### PRESENTATION DES CREDITS PAR TITRE POUR 2024, 2025, 2026 ET 2027

@@ -2082,34 +2082,28 @@ Enfin, une partie des crédits de l’Action n°2 a été dédiée au financemen
 
 #### 2007 / AUTORISATIONS D’ENGAGEMENT
 
-<!-- tableau id=p074-t255 pages=74 -->
+<!-- tableau id=p074-t255 pages=74 lignes="Prévision LFI 2007|Consommation 2007" -->
 2007 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | + | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- |
-| Prévision LFI 2007 |  |  |  |  |  |
-| Consommation 2007 |  |  |  |  |  |
-| 02 | Autres expériences en matière | 960 000 | 10 092 500 | 11 052 500 | 11 052 500 |
-|  | sociale et d’économie sociale | 529 369 | 10 602 013 |  | 11 131 382 |
-|  | (nouveau) |  |  |  |  |
-| Total des AE prévues en LFI |  | 960 000 | 10 092 500 | 11 052 500 | 11 052 500 |
-| Total des AE consommées |  | 529 369 | 10 602 013 |  | 11 131 382 |
+| Numéro et intitulé de l’action / sous-action | + |  | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- |
+| 02 | Autres expériences en matière sociale et d’économie sociale (nouveau) | Prévision LFI 2007 | 960 000 | 10 092 500 | 11 052 500 | 11 052 500 |
+| + |  | Consommation 2007 | 529 369 | 10 602 013 |  | 11 131 382 |
+| Total des AE prévues en LFI |  |  | 960 000 | 10 092 500 | 11 052 500 | 11 052 500 |
+| Total des AE consommées |  |  | 529 369 | 10 602 013 |  | 11 131 382 |
 <!-- /tableau -->
 
 #### 2007 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p074-t401 pages=74 -->
+<!-- tableau id=p074-t401 pages=74 lignes="Prévision LFI 2007|Consommation 2007" -->
 2007 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | + | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- |
-| Prévision LFI 2007 |  |  |  |  |  |
-| Consommation 2007 |  |  |  |  |  |
-| 02 | Autres expériences en matière | 960 000 | 10 092 500 | 11 052 500 | 11 052 500 |
-|  | sociale et d’économie sociale | 465 777 | 8 840 364 |  | 9 306 141 |
-|  | (nouveau) |  |  |  |  |
-| Total des CP prévus en LFI |  | 960 000 | 10 092 500 | 11 052 500 | 11 052 500 |
-| Total des CP consommés |  | 465 777 | 8 840 364 |  | 9 306 141 |
+| Numéro et intitulé de l’action / sous-action | + |  | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- |
+| 02 | Autres expériences en matière sociale et d’économie sociale (nouveau) | Prévision LFI 2007 | 960 000 | 10 092 500 | 11 052 500 | 11 052 500 |
+| + |  | Consommation 2007 | 465 777 | 8 840 364 |  | 9 306 141 |
+| Total des CP prévus en LFI |  |  | 960 000 | 10 092 500 | 11 052 500 | 11 052 500 |
+| Total des CP consommés |  |  | 465 777 | 8 840 364 |  | 9 306 141 |
 <!-- /tableau -->
 
 <!-- p. 75 -->

@@ -356,7 +356,8 @@ La cible fixée est une augmentation de 50 % de l’effort de R&D des lauréats 
 | + | PLF 2027 |  |  |  | 6 000 000 | -91,78 % |  |
 | 05 – Constitution d'écoles universitaires de recherche | LFI 2026 |  |  |  | 35 000 000 |  |  |
 | + | PLF 2027 |  |  |  | 20 000 000 | -42,86 % |  |
-| 07 – Territoires d'innovation pédagogique | LFI 2026 |  |  |  | 22 700 000 | -100,00 % |  |
+| 07 – Territoires d'innovation pédagogique | LFI 2026 |  |  |  | 22 700 000 |  |  |
+| + | PLF 2027 |  |  |  |  | -100,00 % |  |
 | 422 – Valorisation de la recherche | LFI 2026 |  |  |  | 32 161 600 |  |  |
 | + | PLF 2027 |  |  |  | 25 200 000 | -21,65 % |  |
 | 03 – Démonstrateurs et territoires d'innovation de grande ambition | LFI 2026 |  |  |  | 4 809 489 |  |  |
@@ -365,10 +366,12 @@ La cible fixée est une augmentation de 50 % de l’effort de R&D des lauréats 
 | + | PLF 2027 |  |  |  | 10 182 288 | -62,77 % |  |
 | 423 – Accélération de la modernisation des entreprises | LFI 2026 |  |  |  | 136 660 000 |  |  |
 | + | PLF 2027 |  |  |  |  | -100,00 % |  |
-| 01 – Soutien à l'innovation collaborative | LFI 2026 |  |  |  | 27 000 000 | -100,00 % |  |
+| 01 – Soutien à l'innovation collaborative | LFI 2026 |  |  |  | 27 000 000 |  |  |
+| + | PLF 2027 |  |  |  |  | -100,00 % |  |
 | 02 – Accompagnement et transformation des filières | LFI 2026 |  |  |  | 9 660 000 |  |  |
 | + | PLF 2027 |  |  |  |  | -100,00 % |  |
-| 09 – Grands défis | LFI 2026 |  |  |  | 100 000 000 | -100,00 % |  |
+| 09 – Grands défis | LFI 2026 |  |  |  | 100 000 000 |  |  |
+| + | PLF 2027 |  |  |  |  | -100,00 % |  |
 | 424 – Financement des investissements stratégiques | LFI 2026 |  |  |  | 2 653 875 009 |  |  |
 | + | PLF 2027 |  |  |  | 3 238 670 000 | \+22,04 % |  |
 | 01 – Programmes et équipements prioritaires de recherche | LFI 2026 |  |  |  | 240 000 000 |  |  |
@@ -430,7 +433,8 @@ La cible fixée est une augmentation de 50 % de l’effort de R&D des lauréats 
 | + | PLF 2027 |  |  |  |  | -100,00 % |  |
 | + | Prévision indicative 2028 |  |  |  | 10 000 000 |  |  |
 | + | Prévision indicative 2029 |  |  |  |  | -100,00 % |  |
-| › Titre 3 – Dépenses de fonctionnement | LFI 2026 |  |  |  | 100 000 000 | -100,00 % |  |
+| › Titre 3 – Dépenses de fonctionnement | LFI 2026 |  |  |  | 100 000 000 |  |  |
+| + | PLF 2027 |  |  |  |  | -100,00 % |  |
 | › Titre 6 – Dépenses d’intervention | LFI 2026 |  |  |  | 23 160 000 |  |  |
 | + | PLF 2027 |  |  |  |  | -100,00 % |  |
 | + | Prévision indicative 2028 |  |  |  | 5 000 000 |  |  |

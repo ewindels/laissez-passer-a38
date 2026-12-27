@@ -3523,13 +3523,13 @@ Tableau de financement abrégé (en milliers d’euros)
 
 Avertissement
 
-<!-- tableau id=p105-t182 pages=105 unite="(en milliers d’euros)" -->
+<!-- tableau id=p105-t182 pages=105 unite="(en milliers d’euros)" lignes=Prévision|Consommation -->
 Les dépenses 2013 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
 
-| Destination Prévision Consommation | Personnel | Fonctionnement | Intervention | Investissement | Total |
-| --- | --- | --- | --- | --- | --- |
-| Gestion des fréquences | 25 450 | 7 903 |  | 2 545 | 35 898 |
-|  | 25 413 | 7 749 |  | 2 757 | 35 919 |
+| Destination |  | Personnel | Fonctionnement | Intervention | Investissement | Total |
+| --- | --- | --- | --- | --- | --- | --- |
+| Gestion des fréquences | Prévision | 25 450 | 7 903 |  | 2 545 | 35 898 |
+| + | Consommation | 25 413 | 7 749 |  | 2 757 | 35 919 |
 <!-- /tableau -->
 
 Fonctionnement : hors dépenses en ressources affectées (712 k€), sans effet sur le résultat et dont le montant est indépendant de l’action de l’agence.
@@ -3688,13 +3688,13 @@ Tableau de financement abrégé (en milliers d’euros)
 
 Avertissement
 
-<!-- tableau id=p109-t182 pages=109 unite="(en milliers d’euros)" -->
+<!-- tableau id=p109-t182 pages=109 unite="(en milliers d’euros)" lignes=Prévision|Consommation -->
 Les dépenses 2013 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
 
-| Destination Prévision Consommation | Personnel | Fonctionnement | Intervention | Investissement | Total |
-| --- | --- | --- | --- | --- | --- |
-| APCE | 4 033 | 2 126 |  | 237 | 6 396 |
-|  | 3 998 | 2 122 |  | 198 | 6 318 |
+| Destination |  | Personnel | Fonctionnement | Intervention | Investissement | Total |
+| --- | --- | --- | --- | --- | --- | --- |
+| APCE | Prévision | 4 033 | 2 126 |  | 237 | 6 396 |
+| + | Consommation | 3 998 | 2 122 |  | 198 | 6 318 |
 <!-- /tableau -->
 
 Les chiffres relatifs au montant des investissements sont ceux constatés en trésorerie.
@@ -3777,13 +3777,13 @@ Les « Autres subventions » sont en hausse de 15 % par rapport à la prévision
 
 Avertissement
 
-<!-- tableau id=p111-t604 pages=111 unite="(en milliers d’euros)" -->
+<!-- tableau id=p111-t604 pages=111 unite="(en milliers d’euros)" lignes=Prévision|Consommation -->
 Les dépenses 2013 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
 
-| Destination Prévision Consommation | Personnel | Fonctionnement | Intervention | Investissement | Total |
-| --- | --- | --- | --- | --- | --- |
-| EPARECA | 3 419 | 1 619 | 95 309 | 14 030 | 114 377 |
-|  | 3 390 | 1 528 | 21 326 | 6 862 | 33 106 |
+| Destination |  | Personnel | Fonctionnement | Intervention | Investissement | Total |
+| --- | --- | --- | --- | --- | --- | --- |
+| EPARECA | Prévision | 3 419 | 1 619 | 95 309 | 14 030 | 114 377 |
+| + | Consommation | 3 390 | 1 528 | 21 326 | 6 862 | 33 106 |
 <!-- /tableau -->
 
 <!-- p. 112 -->
@@ -3847,13 +3847,13 @@ Tableau de financement abrégé (en milliers d’euros)
 
 Avertissement
 
-<!-- tableau id=p113-t361 pages=113 unite="(en milliers d’euros)" -->
+<!-- tableau id=p113-t361 pages=113 unite="(en milliers d’euros)" lignes=Prévision|Consommation -->
 Les dépenses 2013 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
 
-| Destination Prévision Consommation | Personnel | Fonctionnement | Intervention | Investissement | Total |
-| --- | --- | --- | --- | --- | --- |
-| FNPCA | 310 | 9 567 |  | 8 | 9 885 |
-|  | 272 | 9 452 |  | 1 | 9 725 |
+| Destination |  | Personnel | Fonctionnement | Intervention | Investissement | Total |
+| --- | --- | --- | --- | --- | --- | --- |
+| FNPCA | Prévision | 310 | 9 567 |  | 8 | 9 885 |
+| + | Consommation | 272 | 9 452 |  | 1 | 9 725 |
 <!-- /tableau -->
 
 ### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -3927,13 +3927,13 @@ La capacité d’autofinancement augmente de 10,5 M€ à 20,6 M€.
 
 Avertissement
 
-<!-- tableau id=p115-t324 pages=115 unite="(en milliers d’euros)" -->
+<!-- tableau id=p115-t324 pages=115 unite="(en milliers d’euros)" lignes=Prévision|Consommation -->
 Les dépenses 2013 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
 
-| Destination Prévision Consommation | Personnel | Fonctionnement | Intervention | Investissement | Total |
-| --- | --- | --- | --- | --- | --- |
-| INPI | 44 779 | 166 026 |  | 8 564 | 219 369 |
-|  | 45 337 | 153 041 |  | 4 764 | 203 142 |
+| Destination |  | Personnel | Fonctionnement | Intervention | Investissement | Total |
+| --- | --- | --- | --- | --- | --- | --- |
+| INPI | Prévision | 44 779 | 166 026 |  | 8 564 | 219 369 |
+| + | Consommation | 45 337 | 153 041 |  | 4 764 | 203 142 |
 <!-- /tableau -->
 
 ### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -4023,13 +4023,13 @@ Tableau de financement abrégé (en milliers d’euros)
 
 Avertissement
 
-<!-- tableau id=p117-t585 pages=117 unite="(en milliers d’euros)" -->
+<!-- tableau id=p117-t585 pages=117 unite="(en milliers d’euros)" lignes=Prévision|Consommation -->
 Les dépenses 2013 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
 
-| Destination Prévision Consommation | Personnel | Fonctionnement | Intervention | Investissement | Total |
-| --- | --- | --- | --- | --- | --- |
-| LNE | 52 720 | 24 285 | 4 689 | 5 360 | 87 054 |
-|  | 50 899 | 23 863 | 4 553 | 5 363 | 84 678 |
+| Destination |  | Personnel | Fonctionnement | Intervention | Investissement | Total |
+| --- | --- | --- | --- | --- | --- | --- |
+| LNE | Prévision | 52 720 | 24 285 | 4 689 | 5 360 | 87 054 |
+| + | Consommation | 50 899 | 23 863 | 4 553 | 5 363 | 84 678 |
 <!-- /tableau -->
 
 Les dépenses de fonctionnement ne tiennent pas compte des dotations aux amortissements (6,5 M€) mais incluent la quote-part de subvention virée au compte de résultat qui n’apparaît pas dans le fonctionnement du compte de résultat (4,7 M€). Les dépenses d’intervention recouvrent les montants des subventions destinées aux autres laboratoires nationaux de métrologie.

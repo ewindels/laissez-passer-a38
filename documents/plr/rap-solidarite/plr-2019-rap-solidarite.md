@@ -2284,15 +2284,15 @@ AUTORISATIONS BUDGÉTAIRES
 
 ### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p066-t641 pages=66 unite="(en milliers d'euros)" -->
+<!-- tableau id=p066-t641 pages=66 unite="(en milliers d'euros)" lignes="Budget initial|Compte financier *" -->
 DÉPENSES PAR DESTINATION
 
-| Destination Budget initial Compte financier * | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Dépenses par destination | 1 688 | 543 | 775 | 0 | 0 | 70 | 70 | 2 301 | 2 533 |
-|  | 1 599 | 468 | 659 | 0 | 0 | 7 | 7 | 2 074 | 2 265 |
-| Total | 1 688 | 543 | 775 | 0 | 0 | 70 | 70 | 2 301 | 2 533 |
-|  | 1 599 | 468 | 659 | 0 | 0 | 7 | 7 | 2 074 | 2 265 |
+| Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Dépenses par destination | Budget initial | 1 688 | 543 | 775 | 0 | 0 | 70 | 70 | 2 301 | 2 533 |
+| + | Compte financier * | 1 599 | 468 | 659 | 0 | 0 | 7 | 7 | 2 074 | 2 265 |
+| Total | Budget initial | 1 688 | 543 | 775 | 0 | 0 | 70 | 70 | 2 301 | 2 533 |
+| + | Compte financier * | 1 599 | 468 | 659 | 0 | 0 | 7 | 7 | 2 074 | 2 265 |
 
 * Étape du processus de validation du compte financier non indiquée
 <!-- /tableau -->

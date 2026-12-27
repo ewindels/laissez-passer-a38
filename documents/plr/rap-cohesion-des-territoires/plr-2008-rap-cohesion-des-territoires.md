@@ -293,19 +293,19 @@ Sur le plan qualitatif, l’ANRU a souhaité renforcer son implication dans le d
 
 ### 2008 / AUTORISATIONS D’ENGAGEMENT
 
-<!-- tableau id=p014-t254 pages=14 -->
+<!-- tableau id=p014-t254 pages=14 lignes="Prévision LFI 2008|Consommation 2008" -->
 2008 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI 2008 Consommation 2008 | + | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP |
-| --- | --- | --- | --- |
-| 03 | Programme national de rénovation | 382 299 349 | 382 299 349 |
-|  | urbaine | 362 058 279 |  |
-| 04 | Grands projets de ville - opérations de renouvellement urbain | 4 000 |  |
-| Total des AE prévues en LFI |  | 382 299 349 | 382 299 349 |
-| Ouvertures par voie de FDC et ADP |  |  |  |
-| Ouvertures / annulations (hors FDC et ADP) |  | -20 233 070 |  |
-| Total des AE ouvertes |  | 362 066 279 |  |
-| Total des AE consommées |  | 362 062 279 |  |
+| Numéro et intitulé de l’action / sous-action | + |  | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP |
+| --- | --- | --- | --- | --- |
+| 03 | Programme national de rénovation urbaine | Prévision LFI 2008 | 382 299 349 | 382 299 349 |
+| + |  | Consommation 2008 | 362 058 279 |  |
+| 04 | Grands projets de ville - opérations de renouvellement urbain |  | 4 000 |  |
+| Total des AE prévues en LFI |  |  | 382 299 349 | 382 299 349 |
+| Ouvertures par voie de FDC et ADP |  |  |  |  |
+| Ouvertures / annulations (hors FDC et ADP) |  |  | -20 233 070 |  |
+| Total des AE ouvertes |  |  | 362 066 279 |  |
+| Total des AE consommées |  |  | 362 062 279 |  |
 <!-- /tableau -->
 
 ### 2008 / CRÉDITS DE PAIEMENT

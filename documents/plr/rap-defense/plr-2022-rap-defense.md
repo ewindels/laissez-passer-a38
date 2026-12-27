@@ -4090,15 +4090,15 @@ AUTORISATIONS BUDGÉTAIRES
 
 ##### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p098-t141 pages=98 unite="(en milliers d'euros)" -->
+<!-- tableau id=p098-t141 pages=98 unite="(en milliers d'euros)" lignes="Budget initial|Compte financier *" -->
 DÉPENSES PAR DESTINATION
 
-| Destination Budget initial Compte financier * | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| PCampus, immobilier, logistique | 3 425 | 14 733 | 13 183 | 0 | 0 | 240 | 240 | 18 398 | 16 848 |
-|  | 2 570 | 15 128 | 13 348 | 0 | 0 | 6 | 33 | 17 703 | 15 951 |
-| Total | 3 425 | 14 733 | 13 183 | 0 | 0 | 240 | 240 | 18 398 | 16 848 |
-|  | 2 570 | 15 128 | 13 348 | 0 | 0 | 6 | 33 | 17 703 | 15 951 |
+| Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| PCampus, immobilier, logistique | Budget initial | 3 425 | 14 733 | 13 183 | 0 | 0 | 240 | 240 | 18 398 | 16 848 |
+| + | Compte financier * | 2 570 | 15 128 | 13 348 | 0 | 0 | 6 | 33 | 17 703 | 15 951 |
+| Total | Budget initial | 3 425 | 14 733 | 13 183 | 0 | 0 | 240 | 240 | 18 398 | 16 848 |
+| + | Compte financier * | 2 570 | 15 128 | 13 348 | 0 | 0 | 6 | 33 | 17 703 | 15 951 |
 
 * Étape du processus de validation du compte financier non indiquée
 <!-- /tableau -->
@@ -13100,13 +13100,13 @@ Les ressources nécessaires au financement de la redevance, dans la durée, deva
 
 - de la dotation dont bénéficiera le ministère au titre du mécanisme interministériel de compensation du surcoût de la TVA sur les prestations externalisées.
 
-<!-- tableau id=p303-t152 pages=303 -->
-| AE CP | 2020 et avant › Prévision | 2020 et avant › Exécution | 2021 › Prévision | 2021 › Exécution | 2022 › Prévision | 2022 › Exécution | 2023 › Prévision | 2024 › Prévision | 2025 et après › Prévision |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Investissement | 1 088 519 23 1 369 351 061 | 1 088 519 23 1 369 351 061 | 14 595 441 29 807 318 | 14 595 441 29 807 318 | 26 994 298 30 411 976 | 1 027 728 27 817 703 | 12 238 608 29 470 791 | 10 000 000 57 000 000 | 0 594 417 057 |
-| Fonctionnement | 1 082 721 87 9 1 082 721 879 | 1 082 721 87 9 931 514 415 | 160 528 207 160 528 207 | 160 528 207 160 340 804 | 150 805 018 158 937 096 | 157 017 355 162 292 704 | 155 439 090 167 121 041 | 134 090 000 146 140 000 | 0 111 379 470 |
-| Financement | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-|  | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+<!-- tableau id=p303-t152 pages=303 lignes=AE|CP -->
+|  |  | 2020 et avant › Prévision | 2020 et avant › Exécution | 2021 › Prévision | 2021 › Exécution | 2022 › Prévision | 2022 › Exécution | 2023 › Prévision | 2024 › Prévision | 2025 et après › Prévision |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Investissement |  | 1 088 519 23 1 369 351 061 | 1 088 519 23 1 369 351 061 | 14 595 441 29 807 318 | 14 595 441 29 807 318 | 26 994 298 30 411 976 | 1 027 728 27 817 703 | 12 238 608 29 470 791 | 10 000 000 57 000 000 | 0 594 417 057 |
+| Fonctionnement |  | 1 082 721 87 9 1 082 721 879 | 1 082 721 87 9 931 514 415 | 160 528 207 160 528 207 | 160 528 207 160 340 804 | 150 805 018 158 937 096 | 157 017 355 162 292 704 | 155 439 090 167 121 041 | 134 090 000 146 140 000 | 0 111 379 470 |
+| Financement | AE | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| + | CP | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 <!-- /tableau -->
 
 La sous-exécution en AE des dépenses d’investissements par rapport au PLF 2022 s’explique par :
@@ -13162,13 +13162,13 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 *
 
 #### ACTION 04 – Politique immobilière
 
-<!-- tableau id=p305-t197 pages=305 -->
+<!-- tableau id=p305-t197 pages=305 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 04 – Politique immobilière
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 04 – Politique immobilière |  | 3 471 044 040 | 3 471 044 040 |  | 515 647 796 | 515 647 796 |
-|  |  | 3 474 663 698 | 3 474 663 698 |  | 499 494 282 | 499 494 282 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 04 – Politique immobilière | Prévision LFI y.c. FdC et AdP |  | 3 471 044 040 | 3 471 044 040 |  | 515 647 796 | 515 647 796 |
+| + | Réalisation |  | 3 474 663 698 | 3 474 663 698 |  | 499 494 282 | 499 494 282 |
 <!-- /tableau -->
 
 ##### CONTENU DE L’ACTION
@@ -14073,13 +14073,13 @@ AUTORISATIONS D’ENGAGEMENTS ET CRÉDITS DE PAIEMENT ANNÉE 2022 (EN €)
 
 #### ACTION 10 – Restructurations
 
-<!-- tableau id=p323-t726 pages=323 -->
+<!-- tableau id=p323-t726 pages=323 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 10 – Restructurations
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 10 – Restructurations |  | 44 193 925 | 44 193 925 |  | 24 373 916 | 24 373 916 |
-|  | -301 | 13 708 049 | 13 707 748 | -301 | 22 853 999 | 22 853 698 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 10 – Restructurations | Prévision LFI y.c. FdC et AdP |  | 44 193 925 | 44 193 925 |  | 24 373 916 | 24 373 916 |
+| + | Réalisation | -301 | 13 708 049 | 13 707 748 | -301 | 22 853 999 | 22 853 698 |
 <!-- /tableau -->
 
 <!-- p. 324 -->
@@ -14265,13 +14265,13 @@ TABLEAU DES AUTORISATIONS D’ENGAGEMENTS SUR TRANCHES FONCTIONNELLES (EN €)
 
 #### ACTION 11 – Pilotage, soutien et communication
 
-<!-- tableau id=p328-t364 pages=328 -->
+<!-- tableau id=p328-t364 pages=328 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 11 – Pilotage, soutien et communication
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 11 – Pilotage, soutien et communication |  | 367 403 644 | 367 403 644 |  | 374 253 400 | 374 253 400 |
-|  |  | 330 571 184 | 330 571 184 |  | 362 620 461 | 362 620 461 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 11 – Pilotage, soutien et communication | Prévision LFI y.c. FdC et AdP |  | 367 403 644 | 367 403 644 |  | 374 253 400 | 374 253 400 |
+| + | Réalisation |  | 330 571 184 | 330 571 184 |  | 362 620 461 | 362 620 461 |
 <!-- /tableau -->
 
 ##### CONTENU DE L’ACTION

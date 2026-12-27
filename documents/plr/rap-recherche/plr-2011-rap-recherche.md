@@ -25220,13 +25220,13 @@ Tableau de financement abrégé (en milliers d’euros)
 
 ##### DÉPENSES 2011 DE L’OPÉRATEUR PAR DESTINATION
 
-<!-- tableau id=p589-t358 pages=589 unite="(en milliers d’euros)" -->
+<!-- tableau id=p589-t358 pages=589 unite="(en milliers d’euros)" lignes=Prévision|Consommation -->
 Avertissement : Les dépenses 2011 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
 
-| Destination Prévision Consommation | Personnel | Fonctionnement | Intervention | Investissement | Total |
-| --- | --- | --- | --- | --- | --- |
-| Dépenses par destination des Ecoles des Mines | 53 832 | 41 703 | 2 679 | 29 658 | 127 872 |
-|  | 51 860 | 43 012 | 2 779 | 23 598 | 121 249 |
+| Destination |  | Personnel | Fonctionnement | Intervention | Investissement | Total |
+| --- | --- | --- | --- | --- | --- | --- |
+| Dépenses par destination des Ecoles des Mines | Prévision | 53 832 | 41 703 | 2 679 | 29 658 | 127 872 |
+| + | Consommation | 51 860 | 43 012 | 2 779 | 23 598 | 121 249 |
 <!-- /tableau -->
 
 ##### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -25338,13 +25338,13 @@ Tableau de financement abrégé (en milliers d’euros)
 
 ##### DÉPENSES 2011 DE L’OPÉRATEUR PAR DESTINATION
 
-<!-- tableau id=p591-t585 pages=591 unite="(en milliers d’euros)" -->
+<!-- tableau id=p591-t585 pages=591 unite="(en milliers d’euros)" lignes=Prévision|Consommation -->
 Avertissement : Les dépenses 2011 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
 
-| Destination Prévision Consommation | Personnel | Fonctionnement | Intervention | Investissement | Total |
-| --- | --- | --- | --- | --- | --- |
-| Dépenses par nature de l’Institut Télécom | 106 567 | 38 309 | 1 163 | 8 183 | 154 222 |
-|  | 105 166 | 40 736 | 1 293 | 13 781 | 160 976 |
+| Destination |  | Personnel | Fonctionnement | Intervention | Investissement | Total |
+| --- | --- | --- | --- | --- | --- | --- |
+| Dépenses par nature de l’Institut Télécom | Prévision | 106 567 | 38 309 | 1 163 | 8 183 | 154 222 |
+| + | Consommation | 105 166 | 40 736 | 1 293 | 13 781 | 160 976 |
 <!-- /tableau -->
 
 ##### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -25452,13 +25452,13 @@ Tableau de financement abrégé (en milliers d’euros)
 
 ##### DÉPENSES 2011 DE L’OPÉRATEUR PAR DESTINATION
 
-<!-- tableau id=p593-t573 pages=593 unite="(en milliers d’euros)" -->
+<!-- tableau id=p593-t573 pages=593 unite="(en milliers d’euros)" lignes=Prévision|Consommation -->
 Avertissement : Les dépenses 2011 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
 
-| Destination Prévision Consommation | Personnel | Fonctionnement | Intervention | Investissement | Total |
-| --- | --- | --- | --- | --- | --- |
-| Dépenses par nature de Supélec | 29 125 | 8 226 |  | 5 000 | 42 351 |
-|  | 28 701 | 8 459 |  | 1 800 | 38 960 |
+| Destination |  | Personnel | Fonctionnement | Intervention | Investissement | Total |
+| --- | --- | --- | --- | --- | --- | --- |
+| Dépenses par nature de Supélec | Prévision | 29 125 | 8 226 |  | 5 000 | 42 351 |
+| + | Consommation | 28 701 | 8 459 |  | 1 800 | 38 960 |
 <!-- /tableau -->
 
 ##### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -29416,13 +29416,13 @@ Tableau de financement abrégé (en milliers d’euros)
 
 ##### DÉPENSES 2011 DE L’OPÉRATEUR PAR DESTINATION
 
-<!-- tableau id=p703-t192 pages=703 unite="(en milliers d’euros)" -->
+<!-- tableau id=p703-t192 pages=703 unite="(en milliers d’euros)" lignes=Prévision|Consommation -->
 Avertissement : Les dépenses 2011 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
 
-| Destination Prévision Consommation | Personnel | Fonctionnement | Intervention | Investissement | Total |
-| --- | --- | --- | --- | --- | --- |
-| TOTAL | 53 136 | 76 490 | 5 985 | 30 549 | 166 160 |
-|  | 55 333 | 101 941 | 2 840 | 27 142 | 187 256 |
+| Destination |  | Personnel | Fonctionnement | Intervention | Investissement | Total |
+| --- | --- | --- | --- | --- | --- | --- |
+| TOTAL | Prévision | 53 136 | 76 490 | 5 985 | 30 549 | 166 160 |
+| + | Consommation | 55 333 | 101 941 | 2 840 | 27 142 | 187 256 |
 <!-- /tableau -->
 
 ##### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR

@@ -321,34 +321,32 @@ Le dispositif de bonus-malus automobile permet l’accompagnement des constructe
 
 ### 2013 / AUTORISATIONS D’ENGAGEMENT
 
-<!-- tableau id=p019-t254 pages=19 -->
+<!-- tableau id=p019-t254 pages=19 lignes="Prévision LFI 2013|Consommation 2013" -->
 2013 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI 2013 Consommation 2013 |  | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP prévus en LFI |
-| --- | --- | --- | --- |
-| 01 | Contribution au financement de | 402 000 000 | 402 000 000 |
-|  | l’attribution d’aides à l’acquisition de véhicules propres | 280 932 191 |  |
-| Total des AE prévues en LFI |  | 402 000 000 | 402 000 000 |
-| Ouvertures par voie de FDC et ADP |  |  |  |
-| Ouvertures / annulations (hors FDC et ADP) |  |  |  |
-| Total des AE ouvertes |  | 402 000 000 |  |
-| Total des AE consommées |  | 280 932 191 |  |
+| Numéro et intitulé de l’action / sous-action |  |  | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP prévus en LFI |
+| --- | --- | --- | --- | --- |
+| 01 | Contribution au financement de l’attribution d’aides à l’acquisition de véhicules propres | Prévision LFI 2013 | 402 000 000 | 402 000 000 |
+| + |  | Consommation 2013 | 280 932 191 |  |
+| Total des AE prévues en LFI |  |  | 402 000 000 | 402 000 000 |
+| Ouvertures par voie de FDC et ADP Ouvertures / annulations (hors FDC et ADP) |  |  |  |  |
+| Total des AE ouvertes |  |  | 402 000 000 |  |
+| Total des AE consommées |  |  | 280 932 191 |  |
 <!-- /tableau -->
 
 ### 2013 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p019-t445 pages=19 -->
+<!-- tableau id=p019-t445 pages=19 lignes="Prévision LFI 2013|Consommation 2013" -->
 2013 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI 2013 Consommation 2013 |  | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP prévus en LFI |
-| --- | --- | --- | --- |
-| 01 | Contribution au financement de | 402 000 000 | 402 000 000 |
-|  | l’attribution d’aides à l’acquisition de véhicules propres | 280 932 191 |  |
-| Total des CP prévus en LFI |  | 402 000 000 | 402 000 000 |
-| Ouvertures par voie de FDC et ADP |  |  |  |
-| Ouvertures / annulations (hors FDC et ADP) |  |  |  |
-| Total des CP ouverts |  | 402 000 000 |  |
-| Total des CP consommés |  | 280 932 191 |  |
+| Numéro et intitulé de l’action / sous-action |  |  | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP prévus en LFI |
+| --- | --- | --- | --- | --- |
+| 01 | Contribution au financement de l’attribution d’aides à l’acquisition de véhicules propres | Prévision LFI 2013 | 402 000 000 | 402 000 000 |
+| + |  | Consommation 2013 | 280 932 191 |  |
+| Total des CP prévus en LFI |  |  | 402 000 000 | 402 000 000 |
+| Ouvertures par voie de FDC et ADP Ouvertures / annulations (hors FDC et ADP) |  |  |  |  |
+| Total des CP ouverts |  |  | 402 000 000 |  |
+| Total des CP consommés |  |  | 280 932 191 |  |
 <!-- /tableau -->
 
 <!-- p. 20 -->
@@ -358,32 +356,28 @@ Le dispositif de bonus-malus automobile permet l’accompagnement des constructe
 
 ### 2012 / AUTORISATIONS D’ENGAGEMENT
 
-<!-- tableau id=p020-t255 pages=20 -->
+<!-- tableau id=p020-t255 pages=20 lignes="Prévision LFI 2012|Consommation 2012" -->
 2012 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | + | Titre 6 › Dépenses d’intervention | Total y.c. FDC et ADP |
-| --- | --- | --- | --- |
-| Prévision LFI 2012 |  |  |  |
-| Consommation 2012 |  |  |  |
-| 01 | Contribution au financement de | 226 000 000 | 226 000 000 |
-|  | l’attribution d’aides à l’acquisition de véhicules propres | 225 999 627 | 225 999 627 |
-| Total des AE prévues en LFI |  | 226 000 000 | 226 000 000 |
-| Total des AE consommées |  | 225 999 627 | 225 999 627 |
+| Numéro et intitulé de l’action / sous-action | + |  | Titre 6 › Dépenses d’intervention | Total y.c. FDC et ADP |
+| --- | --- | --- | --- | --- |
+| 01 | Contribution au financement de l’attribution d’aides à l’acquisition de véhicules propres | Prévision LFI 2012 | 226 000 000 | 226 000 000 |
+| + |  | Consommation 2012 | 225 999 627 | 225 999 627 |
+| Total des AE prévues en LFI |  |  | 226 000 000 | 226 000 000 |
+| Total des AE consommées |  |  | 225 999 627 | 225 999 627 |
 <!-- /tableau -->
 
 ### 2012 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p020-t401 pages=20 -->
+<!-- tableau id=p020-t401 pages=20 lignes="Prévision LFI 2012|Consommation 2012" -->
 2012 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | + | Titre 6 › Dépenses d’intervention | Total y.c. FDC et ADP |
-| --- | --- | --- | --- |
-| Prévision LFI 2012 |  |  |  |
-| Consommation 2012 |  |  |  |
-| 01 | Contribution au financement de | 226 000 000 | 226 000 000 |
-|  | l’attribution d’aides à l’acquisition de véhicules propres | 225 999 627 | 225 999 627 |
-| Total des CP prévus en LFI |  | 226 000 000 | 226 000 000 |
-| Total des CP consommés |  | 225 999 627 | 225 999 627 |
+| Numéro et intitulé de l’action / sous-action | + |  | Titre 6 › Dépenses d’intervention | Total y.c. FDC et ADP |
+| --- | --- | --- | --- | --- |
+| 01 | Contribution au financement de l’attribution d’aides à l’acquisition de véhicules propres | Prévision LFI 2012 | 226 000 000 | 226 000 000 |
+| + |  | Consommation 2012 | 225 999 627 | 225 999 627 |
+| Total des CP prévus en LFI |  |  | 226 000 000 | 226 000 000 |
+| Total des CP consommés |  |  | 225 999 627 | 225 999 627 |
 <!-- /tableau -->
 
 <!-- p. 21 -->
@@ -430,18 +424,18 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 ### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-<!-- tableau id=p023-t221 pages=23 -->
+<!-- tableau id=p023-t221 pages=23 lignes="Prévision LFI|Consommation" -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI Consommation |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Contribution au financement de |  | 402 000 000 | 402 000 000 |  | 402 000 000 | 402 000 000 |
-|  | l’attribution d’aides à l’acquisition de véhicules propres |  | 280 932 191 | 280 932 191 |  | 280 932 191 | 280 932 191 |
-| Total des crédits prévus en LFI |  |  | 402 000 000 | 402 000 000 |  | 402 000 000 | 402 000 000 |
-| Ouvertures / annulations y.c. FDC et ADP |  |  |  |  |  |  |  |
-| Total des crédits ouverts |  |  | 402 000 000 | 402 000 000 |  | 402 000 000 | 402 000 000 |
-| Total des crédits consommés |  |  | 280 932 191 | 280 932 191 |  | 280 932 191 | 280 932 191 |
-| Crédits ouverts - crédits consommés |  |  | \+121 067 809 | \+121 067 809 |  | \+121 067 809 | \+121 067 809 |
+| Numéro et intitulé de l’action / sous-action |  |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 | Contribution au financement de l’attribution d’aides à l’acquisition de véhicules propres | Prévision LFI |  | 402 000 000 | 402 000 000 |  | 402 000 000 | 402 000 000 |
+| + |  | Consommation |  | 280 932 191 | 280 932 191 |  | 280 932 191 | 280 932 191 |
+| Total des crédits prévus en LFI |  |  |  | 402 000 000 | 402 000 000 |  | 402 000 000 | 402 000 000 |
+| Ouvertures / annulations y.c. FDC et ADP |  |  |  |  |  |  |  |  |
+| Total des crédits ouverts |  |  |  | 402 000 000 | 402 000 000 |  | 402 000 000 | 402 000 000 |
+| Total des crédits consommés |  |  |  | 280 932 191 | 280 932 191 |  | 280 932 191 | 280 932 191 |
+| Crédits ouverts - crédits consommés |  |  |  | \+121 067 809 | \+121 067 809 |  | \+121 067 809 | \+121 067 809 |
 <!-- /tableau -->
 
 (*) hors FDC et ADP pour les montants de la LFI
@@ -687,34 +681,34 @@ Le superbonus écologique consiste à verser une prime supplémentaire si la mis
 
 ### 2013 / AUTORISATIONS D’ENGAGEMENT
 
-<!-- tableau id=p032-t254 pages=32 -->
+<!-- tableau id=p032-t254 pages=32 lignes="Prévision LFI 2013|Consommation 2013" -->
 2013 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI 2013 Consommation 2013 |  | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP prévus en LFI |
-| --- | --- | --- | --- |
-| 01 | Contribution au financement de | 1 600 000 | 1 600 000 |
-|  | l’attribution d’aides au retrait de véhicules polluants | 605 883 |  |
-| Total des AE prévues en LFI |  | 1 600 000 | 1 600 000 |
-| Ouvertures par voie de FDC et ADP |  |  |  |
-| Ouvertures / annulations (hors FDC et ADP) |  | \+887 151 |  |
-| Total des AE ouvertes |  | 2 487 151 |  |
-| Total des AE consommées |  | 605 883 |  |
+| Numéro et intitulé de l’action / sous-action |  |  | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP prévus en LFI |
+| --- | --- | --- | --- | --- |
+| 01 | Contribution au financement de l’attribution d’aides au retrait de véhicules polluants | Prévision LFI 2013 | 1 600 000 | 1 600 000 |
+| + |  | Consommation 2013 | 605 883 |  |
+| Total des AE prévues en LFI |  |  | 1 600 000 | 1 600 000 |
+| Ouvertures par voie de FDC et ADP |  |  |  |  |
+| Ouvertures / annulations (hors FDC et ADP) |  |  | \+887 151 |  |
+| Total des AE ouvertes |  |  | 2 487 151 |  |
+| Total des AE consommées |  |  | 605 883 |  |
 <!-- /tableau -->
 
 ### 2013 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p032-t445 pages=32 -->
+<!-- tableau id=p032-t445 pages=32 lignes="Prévision LFI 2013|Consommation 2013" -->
 2013 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI 2013 Consommation 2013 |  | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP prévus en LFI |
-| --- | --- | --- | --- |
-| 01 | Contribution au financement de | 1 600 000 | 1 600 000 |
-|  | l’attribution d’aides au retrait de véhicules polluants | 605 883 |  |
-| Total des CP prévus en LFI |  | 1 600 000 | 1 600 000 |
-| Ouvertures par voie de FDC et ADP |  |  |  |
-| Ouvertures / annulations (hors FDC et ADP) |  | \+887 151 |  |
-| Total des CP ouverts |  | 2 487 151 |  |
-| Total des CP consommés |  | 605 883 |  |
+| Numéro et intitulé de l’action / sous-action |  |  | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP prévus en LFI |
+| --- | --- | --- | --- | --- |
+| 01 | Contribution au financement de l’attribution d’aides au retrait de véhicules polluants | Prévision LFI 2013 | 1 600 000 | 1 600 000 |
+| + |  | Consommation 2013 | 605 883 |  |
+| Total des CP prévus en LFI |  |  | 1 600 000 | 1 600 000 |
+| Ouvertures par voie de FDC et ADP |  |  |  |  |
+| Ouvertures / annulations (hors FDC et ADP) |  |  | \+887 151 |  |
+| Total des CP ouverts |  |  | 2 487 151 |  |
+| Total des CP consommés |  |  | 605 883 |  |
 <!-- /tableau -->
 
 <!-- p. 33 -->
@@ -724,32 +718,28 @@ Le superbonus écologique consiste à verser une prime supplémentaire si la mis
 
 ### 2012 / AUTORISATIONS D’ENGAGEMENT
 
-<!-- tableau id=p033-t255 pages=33 -->
+<!-- tableau id=p033-t255 pages=33 lignes="Prévision LFI 2012|Consommation 2012" -->
 2012 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | + | Titre 6 › Dépenses d’intervention | Total y.c. FDC et ADP |
-| --- | --- | --- | --- |
-| Prévision LFI 2012 |  |  |  |
-| Consommation 2012 |  |  |  |
-| 01 | Contribution au financement de | 8 000 000 | 8 000 000 |
-|  | l’attribution d’aides au retrait de véhicules polluants | 3 566 073 | 3 566 073 |
-| Total des AE prévues en LFI |  | 8 000 000 | 8 000 000 |
-| Total des AE consommées |  | 3 566 073 | 3 566 073 |
+| Numéro et intitulé de l’action / sous-action | + |  | Titre 6 › Dépenses d’intervention | Total y.c. FDC et ADP |
+| --- | --- | --- | --- | --- |
+| 01 | Contribution au financement de l’attribution d’aides au retrait de véhicules polluants | Prévision LFI 2012 | 8 000 000 | 8 000 000 |
+| + |  | Consommation 2012 | 3 566 073 | 3 566 073 |
+| Total des AE prévues en LFI |  |  | 8 000 000 | 8 000 000 |
+| Total des AE consommées |  |  | 3 566 073 | 3 566 073 |
 <!-- /tableau -->
 
 ### 2012 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p033-t401 pages=33 -->
+<!-- tableau id=p033-t401 pages=33 lignes="Prévision LFI 2012|Consommation 2012" -->
 2012 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | + | Titre 6 › Dépenses d’intervention | Total y.c. FDC et ADP |
-| --- | --- | --- | --- |
-| Prévision LFI 2012 |  |  |  |
-| Consommation 2012 |  |  |  |
-| 01 | Contribution au financement de | 8 000 000 | 8 000 000 |
-|  | l’attribution d’aides au retrait de véhicules polluants | 3 566 073 | 3 566 073 |
-| Total des CP prévus en LFI |  | 8 000 000 | 8 000 000 |
-| Total des CP consommés |  | 3 566 073 | 3 566 073 |
+| Numéro et intitulé de l’action / sous-action | + |  | Titre 6 › Dépenses d’intervention | Total y.c. FDC et ADP |
+| --- | --- | --- | --- | --- |
+| 01 | Contribution au financement de l’attribution d’aides au retrait de véhicules polluants | Prévision LFI 2012 | 8 000 000 | 8 000 000 |
+| + |  | Consommation 2012 | 3 566 073 | 3 566 073 |
+| Total des CP prévus en LFI |  |  | 8 000 000 | 8 000 000 |
+| Total des CP consommés |  |  | 3 566 073 | 3 566 073 |
 <!-- /tableau -->
 
 <!-- p. 34 -->
@@ -803,18 +793,18 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 ### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-<!-- tableau id=p036-t221 pages=36 -->
+<!-- tableau id=p036-t221 pages=36 lignes="Prévision LFI|Consommation" -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI Consommation |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Contribution au financement de |  | 1 600 000 | 1 600 000 |  | 1 600 000 | 1 600 000 |
-|  | l’attribution d’aides au retrait de véhicules polluants |  | 605 883 | 605 883 |  | 605 883 | 605 883 |
-| Total des crédits prévus en LFI |  |  | 1 600 000 | 1 600 000 |  | 1 600 000 | 1 600 000 |
-| Ouvertures / annulations y.c. FDC et ADP |  | 0 | \+887 151 | \+887 151 | 0 | \+887 151 | \+887 151 |
-| Total des crédits ouverts |  | 0 | 2 487 151 | 2 487 151 | 0 | 2 487 151 | 2 487 151 |
-| Total des crédits consommés |  |  | 605 883 | 605 883 |  | 605 883 | 605 883 |
-| Crédits ouverts - crédits consommés |  | 0 | \+1 881 268 | \+1 881 268 | 0 | \+1 881 268 | \+1 881 268 |
+| Numéro et intitulé de l’action / sous-action |  |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 | Contribution au financement de l’attribution d’aides au retrait de véhicules polluants | Prévision LFI |  | 1 600 000 | 1 600 000 |  | 1 600 000 | 1 600 000 |
+| + |  | Consommation |  | 605 883 | 605 883 |  | 605 883 | 605 883 |
+| Total des crédits prévus en LFI |  |  |  | 1 600 000 | 1 600 000 |  | 1 600 000 | 1 600 000 |
+| Ouvertures / annulations y.c. FDC et ADP |  |  | 0 | \+887 151 | \+887 151 | 0 | \+887 151 | \+887 151 |
+| Total des crédits ouverts |  |  | 0 | 2 487 151 | 2 487 151 | 0 | 2 487 151 | 2 487 151 |
+| Total des crédits consommés |  |  |  | 605 883 | 605 883 |  | 605 883 | 605 883 |
+| Crédits ouverts - crédits consommés |  |  | 0 | \+1 881 268 | \+1 881 268 | 0 | \+1 881 268 | \+1 881 268 |
 <!-- /tableau -->
 
 (*) hors FDC et ADP pour les montants de la LFI

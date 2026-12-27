@@ -10089,32 +10089,28 @@ Pour opérer une centralisation « automatique » des résultats d’audits, le 
 
 #### 2011 / AUTORISATIONS D’ENGAGEMENT
 
-<!-- tableau id=p272-t255 pages=272 -->
+<!-- tableau id=p272-t255 pages=272 lignes="Prévision LFI 2011|Consommation 2011" -->
 2011 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | + | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- | --- |
-| Prévision LFI 2011 |  |  |  |  |  |  |
-| Consommation 2011 |  |  |  |  |  |  |
-| 01 | Contrôles réglementaires (libellé | 214 866 282 |  |  | 214 866 282 | 214 866 282 |
-|  | modifié) | 64 100 640 | 117 464 009 | 10 366 963 |  | 191 931 612 |
-| Total des AE prévues en LFI |  | 214 866 282 |  |  | 214 866 282 | 214 866 282 |
-| Total des AE consommées |  | 64 100 640 | 117 464 009 | 10 366 963 |  | 191 931 612 |
+| Numéro et intitulé de l’action / sous-action | + |  | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 | Contrôles réglementaires (libellé modifié) | Prévision LFI 2011 | 214 866 282 |  |  | 214 866 282 | 214 866 282 |
+| + |  | Consommation 2011 | 64 100 640 | 117 464 009 | 10 366 963 |  | 191 931 612 |
+| Total des AE prévues en LFI |  |  | 214 866 282 |  |  | 214 866 282 | 214 866 282 |
+| Total des AE consommées |  |  | 64 100 640 | 117 464 009 | 10 366 963 |  | 191 931 612 |
 <!-- /tableau -->
 
 #### 2011 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p272-t395 pages=272 -->
+<!-- tableau id=p272-t395 pages=272 lignes="Prévision LFI 2011|Consommation 2011" -->
 2011 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | + | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- | --- |
-| Prévision LFI 2011 |  |  |  |  |  |  |
-| Consommation 2011 |  |  |  |  |  |  |
-| 01 | Contrôles réglementaires (libellé | 215 162 925 |  |  | 215 162 925 | 215 162 925 |
-|  | modifié) | 76 131 312 | 90 871 997 | 9 551 597 |  | 176 554 906 |
-| Total des CP prévus en LFI |  | 215 162 925 |  |  | 215 162 925 | 215 162 925 |
-| Total des CP consommés |  | 76 131 312 | 90 871 997 | 9 551 597 |  | 176 554 906 |
+| Numéro et intitulé de l’action / sous-action | + |  | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 | Contrôles réglementaires (libellé modifié) | Prévision LFI 2011 | 215 162 925 |  |  | 215 162 925 | 215 162 925 |
+| + |  | Consommation 2011 | 76 131 312 | 90 871 997 | 9 551 597 |  | 176 554 906 |
+| Total des CP prévus en LFI |  |  | 215 162 925 |  |  | 215 162 925 | 215 162 925 |
+| Total des CP consommés |  |  | 76 131 312 | 90 871 997 | 9 551 597 |  | 176 554 906 |
 <!-- /tableau -->
 
 <!-- p. 273 -->

@@ -4337,13 +4337,13 @@ Tableau de financement abrégé (en milliers d’euros)
 
 Avertissement
 
-<!-- tableau id=p153-t323 pages=153 unite="(en milliers d’euros)" -->
+<!-- tableau id=p153-t323 pages=153 unite="(en milliers d’euros)" lignes=Prévision|Consommation -->
 Les dépenses 2013 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
 
-| Destination Prévision Consommation | Personnel | Fonctionnement | Intervention | Investissement | Total |
-| --- | --- | --- | --- | --- | --- |
-|  | 2 430 | 1 548 | 218 933 | 11 335 | 234 246 |
-|  | 2 227 | 1 458 | 195 077 | 51 | 198 813 |
+| Destination |  | Personnel | Fonctionnement | Intervention | Investissement | Total |
+| --- | --- | --- | --- | --- | --- | --- |
+|  | Prévision | 2 430 | 1 548 | 218 933 | 11 335 | 234 246 |
+| + | Consommation | 2 227 | 1 458 | 195 077 | 51 | 198 813 |
 <!-- /tableau -->
 
 Les frais de fonctionnement de l’établissement (fonctionnement courant et dépenses de personnel) ne sont pas couverts par une subvention pour charges de service public et sont, pour l’essentiel, autofinancés par l’établissement (94 %) grâce aux commissions sur les garanties accordées ainsi qu’aux retours de prêts. Ces frais représentent 1,85 % du budget de l’établissement. En 2013, la CGLLS a poursuivi son effort de maîtrise de ces dépenses pour s'inscrire dans l'objectif de soutenabilité des finances publiques. Les dépenses de personnel, augmentent de +5,9 % par rapport à 2013 et atteignent 2,23 M€. Cette hausse s’explique par la hausse du nombre d’ ETPT, qui passe de 25,9 en 2012 à 28,2 en 2013 (année pour laquelle le plafond d’emplois est désormais saturé). En revanche la dépense de personnel par ETPT, diminue de -2,6 % en 2013 par rapport à 2012, confirmant la maîtrise de la masse salariale de l’établissement amorcée depuis plusieurs années. Cela s’explique par la mise en place d’une véritable politique salariale, désormais objectivée et strictement encadrée par des règles de gestion internes ayant reçu un accord des organisations syndicales comme du contrôleur budgétaire de l’établissement. Les dépenses de fonctionnement (hors personnel) sont en baisse de -2,2 % par rapport à 2012. Les économies réalisées ont notamment été obtenues grâce à la renégociation de plusieurs contrats ainsi que par des mesures de mutualisation et de rationalisation internes. La mise en place d’outils de gestion permettant un meilleur pilotage des achats et assurant une bonne visibilité sur le rythme de la dépense a également contribué de façon importante à la réduction de la dépense. En termes qualitatifs, des mesures ont été prises afin de fluidifier davantage la chaîne de la dépense et de renforcer les contrôles internes budgétaire et comptable. Les dépenses d’intervention diminuent de plus de 8,3 M€ par rapport à 2012. L’écart avec la prévision s’explique cette année par une moindre dynamique des aides, du fait tant de la diminution des demandes de la part des organismes, que du rythme des contributions des autres financeurs qui conditionne les versements de la part CGLLS. Les dépenses d’investissement sont stables par rapport à 2012. L’écart avec la prévision initiale s’explique par la prévision de décaissement d’un prêt pour 10 M€ faisant partie d’un protocole d’aide non encore finalisé au 31 décembre 2013 ainsi que par des prévisions d’appel en garantie finalement non intervenues.

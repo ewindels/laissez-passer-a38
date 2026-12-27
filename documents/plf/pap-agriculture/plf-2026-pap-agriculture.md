@@ -6579,32 +6579,28 @@ En 2024, la réalisation est de 30 % pour une cible de 31 %. En moyenne sur ces 
 
 ##### AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p205-t266 pages=205 -->
+<!-- tableau id=p205-t266 pages=205 lignes="LFI 2025|PLF 2026" -->
 AUTORISATIONS D'ENGAGEMENT
 
-| Action / Sous-action | Titre 6 › Dépenses d’intervention | FdC et AdP attendus |
-| --- | --- | --- |
-| LFI 2025 |  |  |
-| PLF 2026 |  |  |
-| 01 – Allègements de cotisations et contributions sociales | 448 500 000 | 0 |
-|  | 449 000 000 | 0 |
-| Totaux | 448 500 000 | 0 |
-|  | 449 000 000 | 0 |
+| Action / Sous-action |  | Titre 6 › Dépenses d’intervention | FdC et AdP attendus |
+| --- | --- | --- | --- |
+| 01 – Allègements de cotisations et contributions sociales | LFI 2025 | 448 500 000 | 0 |
+| + | PLF 2026 | 449 000 000 | 0 |
+| Totaux | LFI 2025 | 448 500 000 | 0 |
+| + | PLF 2026 | 449 000 000 | 0 |
 <!-- /tableau -->
 
 ##### CRÉDITS DE PAIEMENTS
 
-<!-- tableau id=p205-t398 pages=205 -->
+<!-- tableau id=p205-t398 pages=205 lignes="LFI 2025|PLF 2026" -->
 CRÉDITS DE PAIEMENTS
 
-| Action / Sous-action | Titre 6 › Dépenses d’intervention | FdC et AdP attendus |
-| --- | --- | --- |
-| LFI 2025 |  |  |
-| PLF 2026 |  |  |
-| 01 – Allègements de cotisations et contributions sociales | 448 500 000 | 0 |
-|  | 449 000 000 | 0 |
-| Totaux | 448 500 000 | 0 |
-|  | 449 000 000 | 0 |
+| Action / Sous-action |  | Titre 6 › Dépenses d’intervention | FdC et AdP attendus |
+| --- | --- | --- | --- |
+| 01 – Allègements de cotisations et contributions sociales | LFI 2025 | 448 500 000 | 0 |
+| + | PLF 2026 | 449 000 000 | 0 |
+| Totaux | LFI 2025 | 448 500 000 | 0 |
+| + | PLF 2026 | 449 000 000 | 0 |
 <!-- /tableau -->
 
 <!-- p. 206 -->

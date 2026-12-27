@@ -262,12 +262,18 @@ Indicateur 2.1 : Coût moyen des mesures de protection exercées par les service
 | + | PLF 2025 | 20 440 632 | \+56,89 % |  | 20 440 632 | \+56,89 % |  |
 | 124 – Conduite et soutien des politiques sanitaires et sociales | LFI 2024 | 636 141 993 |  | 120 000 | 732 870 790 |  | 120 000 |
 | + | PLF 2025 |  | -100,00 % |  |  | -100,00 % |  |
-| 10 – Fonctionnement des services | LFI 2024 | 14 616 736 | -100,00 % |  | 14 816 060 | -100,00 % |  |
-| 11 – Systèmes d'information | LFI 2024 | 65 273 291 | -100,00 % |  | 64 188 235 | -100,00 % |  |
-| 12 – Affaires immobilières | LFI 2024 | 41 898 031 | -100,00 % |  | 101 240 526 | -100,00 % |  |
-| 14 – Communication | LFI 2024 | 12 585 444 | -100,00 % |  | 12 585 444 | -100,00 % |  |
-| 15 – Affaires européennes et internationales | LFI 2024 | 3 890 793 | -100,00 % |  | 3 889 956 | -100,00 % |  |
-| 16 – Statistiques, études et recherche | LFI 2024 | 11 973 151 | -100,00 % |  | 11 241 480 | -100,00 % |  |
+| 10 – Fonctionnement des services | LFI 2024 | 14 616 736 |  |  | 14 816 060 |  |  |
+| + | PLF 2025 |  | -100,00 % |  |  | -100,00 % |  |
+| 11 – Systèmes d'information | LFI 2024 | 65 273 291 |  |  | 64 188 235 |  |  |
+| + | PLF 2025 |  | -100,00 % |  |  | -100,00 % |  |
+| 12 – Affaires immobilières | LFI 2024 | 41 898 031 |  |  | 101 240 526 |  |  |
+| + | PLF 2025 |  | -100,00 % |  |  | -100,00 % |  |
+| 14 – Communication | LFI 2024 | 12 585 444 |  |  | 12 585 444 |  |  |
+| + | PLF 2025 |  | -100,00 % |  |  | -100,00 % |  |
+| 15 – Affaires européennes et internationales | LFI 2024 | 3 890 793 |  |  | 3 889 956 |  |  |
+| + | PLF 2025 |  | -100,00 % |  |  | -100,00 % |  |
+| 16 – Statistiques, études et recherche | LFI 2024 | 11 973 151 |  |  | 11 241 480 |  |  |
+| + | PLF 2025 |  | -100,00 % |  |  | -100,00 % |  |
 | 17 – Financement des agences régionales de santé | LFI 2024 | 8 439 172 |  |  | 8 439 172 |  |  |
 | + | PLF 2025 |  | -100,00 % |  |  | -100,00 % |  |
 | 18 – Personnels mettant en oeuvre les politiques sociales et de la santé | LFI 2024 | 288 940 854 |  |  | 288 940 854 |  |  |
@@ -276,8 +282,10 @@ Indicateur 2.1 : Coût moyen des mesures de protection exercées par les service
 | + | PLF 2025 |  | -100,00 % |  |  | -100,00 % |  |
 | 21 – Personnels mettant en œuvre les politiques de la ville, du logement et de l'hébergement | LFI 2024 | 52 578 231 |  |  | 52 578 231 |  |  |
 | + | PLF 2025 |  | -100,00 % |  |  | -100,00 % |  |
-| 22 – Personnels transversaux et de soutien | LFI 2024 | 94 028 242 | -100,00 % |  | 94 028 242 | -100,00 % |  |
-| 23 – Politique des ressources humaines | LFI 2024 | 26 842 178 | -100,00 % | 120 000 | 26 883 720 | -100,00 % | 120 000 |
+| 22 – Personnels transversaux et de soutien | LFI 2024 | 94 028 242 |  |  | 94 028 242 |  |  |
+| + | PLF 2025 |  | -100,00 % |  |  | -100,00 % |  |
+| 23 – Politique des ressources humaines | LFI 2024 | 26 842 178 |  | 120 000 | 26 883 720 |  | 120 000 |
+| + | PLF 2025 |  | -100,00 % |  |  | -100,00 % |  |
 | 26 – Formations à des métiers de la santé et du soin | LFI 2024 |  |  |  | 38 963 000 |  |  |
 | + | PLF 2025 |  |  |  |  | -100,00 % |  |
 | Totaux | LFI 2024 | 30 379 215 216 |  | 120 000 | 30 477 105 347 |  | 120 000 |
@@ -337,10 +345,14 @@ Indicateur 2.1 : Coût moyen des mesures de protection exercées par les service
 | + | Prévision indicative 2027 | 84 504 513 | \+0,62 % |  | 84 504 513 | \+0,62 % |  |
 | 124 – Conduite et soutien des politiques sanitaires et sociales | LFI 2024 | 636 141 993 |  | 120 000 | 732 870 790 |  | 120 000 |
 | + | PLF 2025 |  | -100,00 % |  |  | -100,00 % |  |
-| › Titre 2 – Dépenses de personnel | LFI 2024 | 450 623 197 | -100,00 % |  | 450 623 197 | -100,00 % |  |
-| › Titre 3 – Dépenses de fonctionnement | LFI 2024 | 167 049 203 | -100,00 % | 120 000 | 193 088 684 | -100,00 % | 120 000 |
-| › Titre 5 – Dépenses d’investissement | LFI 2024 | 12 007 593 | -100,00 % |  | 44 133 909 | -100,00 % |  |
-| › Titre 6 – Dépenses d’intervention | LFI 2024 | 6 462 000 | -100,00 % |  | 45 025 000 | -100,00 % |  |
+| › Titre 2 – Dépenses de personnel | LFI 2024 | 450 623 197 |  |  | 450 623 197 |  |  |
+| + | PLF 2025 |  | -100,00 % |  |  | -100,00 % |  |
+| › Titre 3 – Dépenses de fonctionnement | LFI 2024 | 167 049 203 |  | 120 000 | 193 088 684 |  | 120 000 |
+| + | PLF 2025 |  | -100,00 % |  |  | -100,00 % |  |
+| › Titre 5 – Dépenses d’investissement | LFI 2024 | 12 007 593 |  |  | 44 133 909 |  |  |
+| + | PLF 2025 |  | -100,00 % |  |  | -100,00 % |  |
+| › Titre 6 – Dépenses d’intervention | LFI 2024 | 6 462 000 |  |  | 45 025 000 |  |  |
+| + | PLF 2025 |  | -100,00 % |  |  | -100,00 % |  |
 | Totaux | LFI 2024 | 30 379 215 216 |  | 120 000 | 30 477 105 347 |  | 120 000 |
 | + | PLF 2025 | 30 377 240 010 | -0,01 % |  | 30 373 601 344 | -0,34 % |  |
 | + | Prévision indicative 2026 | 31 830 883 580 | \+4,79 % |  | 31 834 444 914 | \+4,81 % |  |

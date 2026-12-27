@@ -2756,32 +2756,28 @@ L’indicateur retenu et les cibles sont cohérents avec ceux communiqués à la
 
 ##### AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p093-t267 pages=93 -->
+<!-- tableau id=p093-t267 pages=93 lignes="LFI 2025|PLF 2026" -->
 AUTORISATIONS D'ENGAGEMENT
 
-| Action / Sous-action | Titre 3 › Dépenses de fonctionnement | FdC et AdP attendus |
-| --- | --- | --- |
-| LFI 2025 |  |  |
-| PLF 2026 |  |  |
-| 02 – Ségur investissement du PNRR | 54 000 000 | 0 |
-|  | 242 000 000 | 0 |
-| Totaux | 54 000 000 | 0 |
-|  | 242 000 000 | 0 |
+| Action / Sous-action |  | Titre 3 › Dépenses de fonctionnement | FdC et AdP attendus |
+| --- | --- | --- | --- |
+| 02 – Ségur investissement du PNRR | LFI 2025 | 54 000 000 | 0 |
+| + | PLF 2026 | 242 000 000 | 0 |
+| Totaux | LFI 2025 | 54 000 000 | 0 |
+| + | PLF 2026 | 242 000 000 | 0 |
 <!-- /tableau -->
 
 ##### CREDITS DE PAIEMENTS
 
-<!-- tableau id=p093-t398 pages=93 -->
+<!-- tableau id=p093-t398 pages=93 lignes="LFI 2025|PLF 2026" -->
 CREDITS DE PAIEMENTS
 
-| Action / Sous-action | Titre 3 › Dépenses de fonctionnement | FdC et AdP attendus |
-| --- | --- | --- |
-| LFI 2025 |  |  |
-| PLF 2026 |  |  |
-| 02 – Ségur investissement du PNRR | 54 000 000 | 0 |
-|  | 242 000 000 | 0 |
-| Totaux | 54 000 000 | 0 |
-|  | 242 000 000 | 0 |
+| Action / Sous-action |  | Titre 3 › Dépenses de fonctionnement | FdC et AdP attendus |
+| --- | --- | --- | --- |
+| 02 – Ségur investissement du PNRR | LFI 2025 | 54 000 000 | 0 |
+| + | PLF 2026 | 242 000 000 | 0 |
+| Totaux | LFI 2025 | 54 000 000 | 0 |
+| + | PLF 2026 | 242 000 000 | 0 |
 <!-- /tableau -->
 
 ##### PRESENTATION DES CREDITS PAR TITRE POUR 2025, 2026, 2027 ET 2028

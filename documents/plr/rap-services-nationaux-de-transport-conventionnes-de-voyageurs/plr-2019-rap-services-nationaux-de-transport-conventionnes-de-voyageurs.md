@@ -1055,36 +1055,34 @@ Pourcentage de trains supprimés à cause d’une défaillance du matériel roul
 
 ### 2019 / AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p038-t262 pages=38 -->
+<!-- tableau id=p038-t262 pages=38 lignes="Prévision LFI 2019|Consommation 2019" -->
 2019 / AUTORISATIONS D'ENGAGEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2019 Consommation 2019 | Titre 6 Dépenses d’intervention | Total | Total y.c. FdC et AdP prévus en LFI |
-| --- | --- | --- | --- |
-| 01 – Contribution au matériel roulant des services nationaux de transport conventionnés | 73 000 000 | 73 000 000 | 73 000 000 |
-|  | 73 000 000 | 73 000 000 |  |
-| 02 – Frais d'enquêtes, d'études et de conseil relatifs au matériel roulant des services nationaux de transport conventionnés |  |  |  |
-| Total des AE prévues en LFI | 73 000 000 | 73 000 000 | 73 000 000 |
-| Ouvertures / annulations par FdC et AdP |  |  |  |
-| Ouvertures / annulations hors FdC et AdP |  |  |  |
-| Total des AE ouvertes | 73 000 000 | 73 000 000 |  |
-| Total des AE consommées | 73 000 000 | 73 000 000 |  |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 6 Dépenses d’intervention | Total | Total y.c. FdC et AdP prévus en LFI |
+| --- | --- | --- | --- | --- |
+| 01 – Contribution au matériel roulant des services nationaux de transport conventionnés | Prévision LFI 2019 | 73 000 000 | 73 000 000 | 73 000 000 |
+| + | Consommation 2019 | 73 000 000 | 73 000 000 |  |
+| 02 – Frais d'enquêtes, d'études et de conseil relatifs au matériel roulant des services nationaux de transport conventionnés |  |  |  |  |
+| Total des AE prévues en LFI |  | 73 000 000 | 73 000 000 | 73 000 000 |
+| Ouvertures / annulations par FdC et AdP Ouvertures / annulations hors FdC et AdP |  |  |  |  |
+| Total des AE ouvertes |  | 73 000 000 | 73 000 000 |  |
+| Total des AE consommées |  | 73 000 000 | 73 000 000 |  |
 <!-- /tableau -->
 
 ### 2019 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p038-t472 pages=38 -->
+<!-- tableau id=p038-t472 pages=38 lignes="Prévision LFI 2019|Consommation 2019" -->
 2019 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2019 Consommation 2019 | Titre 6 Dépenses d’intervention | Total | Total y.c. FdC et AdP prévus en LFI |
-| --- | --- | --- | --- |
-| 01 – Contribution au matériel roulant des services nationaux de transport conventionnés | 73 000 000 | 73 000 000 | 73 000 000 |
-|  | 73 000 000 | 73 000 000 |  |
-| 02 – Frais d'enquêtes, d'études et de conseil relatifs au matériel roulant des services nationaux de transport conventionnés |  |  |  |
-| Total des CP prévus en LFI | 73 000 000 | 73 000 000 | 73 000 000 |
-| Ouvertures / annulations par FdC et AdP |  |  |  |
-| Ouvertures / annulations hors FdC et AdP |  |  |  |
-| Total des CP ouverts | 73 000 000 | 73 000 000 |  |
-| Total des CP consommés | 73 000 000 | 73 000 000 |  |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 6 Dépenses d’intervention | Total | Total y.c. FdC et AdP prévus en LFI |
+| --- | --- | --- | --- | --- |
+| 01 – Contribution au matériel roulant des services nationaux de transport conventionnés | Prévision LFI 2019 | 73 000 000 | 73 000 000 | 73 000 000 |
+| + | Consommation 2019 | 73 000 000 | 73 000 000 |  |
+| 02 – Frais d'enquêtes, d'études et de conseil relatifs au matériel roulant des services nationaux de transport conventionnés |  |  |  |  |
+| Total des CP prévus en LFI |  | 73 000 000 | 73 000 000 | 73 000 000 |
+| Ouvertures / annulations par FdC et AdP Ouvertures / annulations hors FdC et AdP |  |  |  |  |
+| Total des CP ouverts |  | 73 000 000 | 73 000 000 |  |
+| Total des CP consommés |  | 73 000 000 | 73 000 000 |  |
 <!-- /tableau -->
 
 <!-- p. 39 -->
@@ -1094,30 +1092,30 @@ Pourcentage de trains supprimés à cause d’une défaillance du matériel roul
 
 ### 2018 / AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p039-t189 pages=39 -->
+<!-- tableau id=p039-t189 pages=39 lignes="Prévision LFI 2018|Consommation 2018" -->
 2018 / AUTORISATIONS D'ENGAGEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2018 Consommation 2018 | Titre 6 Dépenses d’intervention | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
-| --- | --- | --- | --- |
-| 01 – Contribution au matériel roulant des services nationaux de transport conventionnés | 81 300 000 | 81 300 000 | 81 300 000 |
-|  | 162 600 000 |  | 162 600 000 |
-| 02 – Frais d'enquêtes, d'études et de conseil relatifs au matériel roulant des services nationaux de transport conventionnés |  |  |  |
-| Total des AE prévues en LFI | 81 300 000 | 81 300 000 | 81 300 000 |
-| Total des AE consommées | 162 600 000 |  | 162 600 000 |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 6 Dépenses d’intervention | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
+| --- | --- | --- | --- | --- |
+| 01 – Contribution au matériel roulant des services nationaux de transport conventionnés | Prévision LFI 2018 | 81 300 000 | 81 300 000 | 81 300 000 |
+| + | Consommation 2018 | 162 600 000 |  | 162 600 000 |
+| 02 – Frais d'enquêtes, d'études et de conseil relatifs au matériel roulant des services nationaux de transport conventionnés |  |  |  |  |
+| Total des AE prévues en LFI |  | 81 300 000 | 81 300 000 | 81 300 000 |
+| Total des AE consommées |  | 162 600 000 |  | 162 600 000 |
 <!-- /tableau -->
 
 ### 2018 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p039-t358 pages=39 -->
+<!-- tableau id=p039-t358 pages=39 lignes="Prévision LFI 2018|Consommation 2018" -->
 2018 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2018 Consommation 2018 | Titre 6 Dépenses d’intervention | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
-| --- | --- | --- | --- |
-| 01 – Contribution au matériel roulant des services nationaux de transport conventionnés | 81 300 000 | 81 300 000 | 81 300 000 |
-|  | 162 600 000 |  | 162 600 000 |
-| 02 – Frais d'enquêtes, d'études et de conseil relatifs au matériel roulant des services nationaux de transport conventionnés |  |  |  |
-| Total des CP prévus en LFI | 81 300 000 | 81 300 000 | 81 300 000 |
-| Total des CP consommés | 162 600 000 |  | 162 600 000 |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 6 Dépenses d’intervention | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
+| --- | --- | --- | --- | --- |
+| 01 – Contribution au matériel roulant des services nationaux de transport conventionnés | Prévision LFI 2018 | 81 300 000 | 81 300 000 | 81 300 000 |
+| + | Consommation 2018 | 162 600 000 |  | 162 600 000 |
+| 02 – Frais d'enquêtes, d'études et de conseil relatifs au matériel roulant des services nationaux de transport conventionnés |  |  |  |  |
+| Total des CP prévus en LFI |  | 81 300 000 | 81 300 000 | 81 300 000 |
+| Total des CP consommés |  | 162 600 000 |  | 162 600 000 |
 <!-- /tableau -->
 
 ### PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS

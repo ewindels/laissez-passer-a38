@@ -3850,13 +3850,13 @@ Tableau de financement abrégé (en milliers d’euros)
 
 ### DÉPENSES 2011 DE L’OPÉRATEUR PAR DESTINATION
 
-<!-- tableau id=p102-t560 pages=102 unite="(en milliers d’euros)" -->
+<!-- tableau id=p102-t560 pages=102 unite="(en milliers d’euros)" lignes=Prévision|Consommation -->
 Avertissement : Les dépenses 2011 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
 
-| Destination Prévision Consommation | Personnel | Fonctionnement | Intervention | Investissement | Total |
-| --- | --- | --- | --- | --- | --- |
-| INI+CERAH | 24 542 | 7 932 |  | 6 909 | 39 383 |
-|  | 24 117 | 7 183 |  | 1 974 | 33 274 |
+| Destination |  | Personnel | Fonctionnement | Intervention | Investissement | Total |
+| --- | --- | --- | --- | --- | --- | --- |
+| INI+CERAH | Prévision | 24 542 | 7 932 |  | 6 909 | 39 383 |
+| + | Consommation | 24 117 | 7 183 |  | 1 974 | 33 274 |
 <!-- /tableau -->
 
 ### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR

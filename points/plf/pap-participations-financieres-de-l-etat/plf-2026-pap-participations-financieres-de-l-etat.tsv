@@ -81,8 +81,14 @@ p039-t238	5	3	5421152655		budget:budget-general etape:plf exercice:2026 grandeur
 p039-t238	5	4	0		budget:budget-general etape:plf exercice:2026 grandeur:cp mission:participations-financieres-de-l-etat programme:p731 titre:t2 unite:euro
 p039-t238	5	5	5421152655		budget:budget-general etape:plf exercice:2026 grandeur:cp mission:participations-financieres-de-l-etat programme:p731 titre:hors-t2 unite:euro
 p039-t238	5	6	5421152655		budget:budget-general etape:plf exercice:2026 grandeur:cp mission:participations-financieres-de-l-etat programme:p731 unite:euro
-p056-t251	2	1	0		budget:budget-general etape:plf exercice:2026 grandeur:ae mission:participations-financieres-de-l-etat programme:p732 titre:t7 unite:euro
-p056-t374	2	1	0		budget:budget-general etape:plf exercice:2026 grandeur:cp mission:participations-financieres-de-l-etat programme:p732 titre:t7 unite:euro
+p056-t251	0	2	0		action:p732-01 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:participations-financieres-de-l-etat programme:p732 titre:t7 unite:euro
+p056-t251	1	2	0		action:p732-01 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:participations-financieres-de-l-etat programme:p732 titre:t7 unite:euro
+p056-t251	2	2	0		budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:participations-financieres-de-l-etat programme:p732 titre:t7 unite:euro
+p056-t251	3	2	0		budget:budget-general etape:plf exercice:2026 grandeur:ae mission:participations-financieres-de-l-etat programme:p732 titre:t7 unite:euro
+p056-t374	0	2	0		action:p732-01 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:participations-financieres-de-l-etat programme:p732 titre:t7 unite:euro
+p056-t374	1	2	0		action:p732-01 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:participations-financieres-de-l-etat programme:p732 titre:t7 unite:euro
+p056-t374	2	2	0		budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:participations-financieres-de-l-etat programme:p732 titre:t7 unite:euro
+p056-t374	3	2	0		budget:budget-general etape:plf exercice:2026 grandeur:cp mission:participations-financieres-de-l-etat programme:p732 titre:t7 unite:euro
 p058-t238	0	1	0		action:p732-01 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:participations-financieres-de-l-etat programme:p732 titre:t2 unite:euro
 p058-t238	0	2	0		action:p732-01 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:participations-financieres-de-l-etat programme:p732 titre:hors-t2 unite:euro
 p058-t238	0	3	0		action:p732-01 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:participations-financieres-de-l-etat programme:p732 unite:euro

@@ -1461,13 +1461,13 @@ Par ailleurs, 2,53 M€ ont été remboursés à la commission européenne dans
 
 ### 04 – Soutien
 
-<!-- tableau id=p044-t428 pages=44 -->
+<!-- tableau id=p044-t428 pages=44 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 04 – Soutien
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 04 – Soutien |  | 15 520 088 | 15 520 088 |  | 15 520 088 | 15 520 088 |
-|  |  | 9 742 461 | 9 742 461 |  | 6 687 704 | 6 687 704 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 04 – Soutien | Prévision LFI y.c. FdC et AdP |  | 15 520 088 | 15 520 088 |  | 15 520 088 | 15 520 088 |
+| + | Réalisation |  | 9 742 461 | 9 742 461 |  | 6 687 704 | 6 687 704 |
 <!-- /tableau -->
 
 Cette action regroupe les dépenses relevant du fonctionnement courant des services et des systèmes d’information.
@@ -2687,13 +2687,13 @@ Les dépenses d’intervention au titre du fonds asile, migrations et intégrati
 
 ### 14 – Accès à la nationalité française
 
-<!-- tableau id=p075-t382 pages=75 -->
+<!-- tableau id=p075-t382 pages=75 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 14 – Accès à la nationalité française
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 14 – Accès à la nationalité française |  | 985 274 | 985 274 |  | 1 046 605 | 1 046 605 |
-|  |  | 968 399 | 968 399 |  | 973 870 | 973 870 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 14 – Accès à la nationalité française | Prévision LFI y.c. FdC et AdP |  | 985 274 | 985 274 |  | 1 046 605 | 1 046 605 |
+| + | Réalisation |  | 968 399 | 968 399 |  | 973 870 | 973 870 |
 <!-- /tableau -->
 
 Ces crédits ont financé les dépenses de fonctionnement de la sous-direction de l’accès à la nationalité française située à Rezé en Loire Atlantique.
@@ -2723,13 +2723,13 @@ Les dépenses d’investissement ont notamment permis le remplacement du véhicu
 
 ### 15 – Accompagnement des réfugiés
 
-<!-- tableau id=p076-t185 pages=76 -->
+<!-- tableau id=p076-t185 pages=76 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 15 – Accompagnement des réfugiés
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 15 – Accompagnement des réfugiés |  | 185 860 908 | 185 860 908 |  | 185 860 908 | 185 860 908 |
-|  |  | 138 481 714 | 138 481 714 |  | 138 259 981 | 138 259 981 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 15 – Accompagnement des réfugiés | Prévision LFI y.c. FdC et AdP |  | 185 860 908 | 185 860 908 |  | 185 860 908 | 185 860 908 |
+| + | Réalisation |  | 138 481 714 | 138 481 714 |  | 138 259 981 | 138 259 981 |
 <!-- /tableau -->
 
 L’exécution de l’action 15 « Accompagnement des réfugiés » au 31 décembre 2020 s’élève à 112,82 M€ en AE et à 112,69 M€ en CP (hors fonds européens), soit 100 % des crédits ouverts en AE et 99,9 % en CP. Avec les fonds européens, l’exécution s’élève à 138,48 M€ en AE et à 138,26 M€ en CP.

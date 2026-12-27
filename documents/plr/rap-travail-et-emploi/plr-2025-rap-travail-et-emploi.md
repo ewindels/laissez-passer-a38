@@ -6441,15 +6441,15 @@ COMPTE DE RESULTAT
 
 ##### DEPENSES PAR DESTINATION
 
-<!-- tableau id=p186-t151 pages=186 unite="(en milliers d'euros)" -->
+<!-- tableau id=p186-t151 pages=186 unite="(en milliers d'euros)" lignes="Budget initial|Compte financier *" -->
 DEPENSES PAR DESTINATION
 
-| Destination Budget initial Compte financier * | Personnel | Fonctionnement | Intervention | Investissement | Total |
-| --- | --- | --- | --- | --- | --- |
-| Total | 366 724 | 235 522 | 0 | 62 000 | 664 246 |
-|  | 375 644 | 237 153 | 0 | 31 272 | 644 069 |
-| Total | 366 724 | 235 522 | 0 | 62 000 | 664 246 |
-|  | 375 644 | 237 153 | 0 | 31 272 | 644 069 |
+| Destination |  | Personnel | Fonctionnement | Intervention | Investissement | Total |
+| --- | --- | --- | --- | --- | --- | --- |
+| Total | Budget initial | 366 724 | 235 522 | 0 | 62 000 | 664 246 |
+| + | Compte financier * | 375 644 | 237 153 | 0 | 31 272 | 644 069 |
+| Total | Budget initial | 366 724 | 235 522 | 0 | 62 000 | 664 246 |
+| + | Compte financier * | 375 644 | 237 153 | 0 | 31 272 | 644 069 |
 
 * Soumis à l'approbation du conseil d'administration
 <!-- /tableau -->
@@ -6692,15 +6692,15 @@ TRESORERIE
 
 ##### DEPENSES PAR DESTINATION
 
-<!-- tableau id=p192-t474 pages=192 unite="(en milliers d'euros)" -->
+<!-- tableau id=p192-t474 pages=192 unite="(en milliers d'euros)" lignes="Budget initial|Compte financier *" -->
 DEPENSES PAR DESTINATION
 
-| Destination Budget initial Compte financier * | Personnel | Fonctionnement | Intervention | Investissement | Total |
-| --- | --- | --- | --- | --- | --- |
-| France compétences BI | 9 706 | 49 821 | 14 056 935 | 3 178 | 14 119 641 |
-| 2024 | 9 589 | 30 938 | 13 719 798 | 3 148 | 13 763 473 |
-| Total | 9 706 | 49 821 | 14 056 935 | 3 178 | 14 119 641 |
-|  | 9 589 | 30 938 | 13 719 798 | 3 148 | 13 763 473 |
+| Destination |  | Personnel | Fonctionnement | Intervention | Investissement | Total |
+| --- | --- | --- | --- | --- | --- | --- |
+| France compétences BI |  | 9 706 | 49 821 | 14 056 935 | 3 178 | 14 119 641 |
+| 2024 |  | 9 589 | 30 938 | 13 719 798 | 3 148 | 13 763 473 |
+| Total | Budget initial | 9 706 | 49 821 | 14 056 935 | 3 178 | 14 119 641 |
+| + | Compte financier * | 9 589 | 30 938 | 13 719 798 | 3 148 | 13 763 473 |
 
 * Soumis à l'approbation du conseil d'administration
 <!-- /tableau -->
@@ -7668,13 +7668,13 @@ Par ailleurs, les restes à payer, d’un montant de 1,20 M€, relatifs au disp
 
 #### ACTION 01 – Santé et sécurité au travail
 
-<!-- tableau id=p221-t208 pages=221 -->
+<!-- tableau id=p221-t208 pages=221 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 01 – Santé et sécurité au travail
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 – Santé et sécurité au travail |  | 26 723 275 | 26 723 275 |  | 26 423 275 | 26 423 275 |
-|  |  | 25 483 666 | 25 483 666 |  | 25 440 255 | 25 440 255 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Santé et sécurité au travail | Prévision LFI y.c. FdC et AdP |  | 26 723 275 | 26 723 275 |  | 26 423 275 | 26 423 275 |
+| + | Réalisation |  | 25 483 666 | 25 483 666 |  | 25 440 255 | 25 440 255 |
 <!-- /tableau -->
 
 ##### ÉLEMENTS DE LA DEPENSE PAR NATURE
@@ -7979,13 +7979,13 @@ Enfin, s’agissant du soutien aux acteurs du dialogue social au niveau territor
 
 #### ACTION 04 – Lutte contre le travail illégal
 
-<!-- tableau id=p228-t451 pages=228 -->
+<!-- tableau id=p228-t451 pages=228 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 04 – Lutte contre le travail illégal
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 04 – Lutte contre le travail illégal |  |  | 0 |  |  | 0 |
-|  |  |  | 0 |  |  | 0 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 04 – Lutte contre le travail illégal | Prévision LFI y.c. FdC et AdP |  |  | 0 |  |  | 0 |
+| + | Réalisation |  |  | 0 |  |  | 0 |
 <!-- /tableau -->
 
 L’action 04 « Lutte contre le travail illégal » ne porte pas de crédit. C’est cette action qui sous-tend l’action de l’inspection du travail, dont les crédits de rémunération et les moyens de fonctionnement sont portés désormais par le programme 155 « Conception, gestion et évaluation des politiques de l’emploi et du travail » de la mission « travail et emploi ».
@@ -9990,13 +9990,13 @@ Les effectifs de l’action 24 s’élèvent à 1 884 ETPT annuels, soit 15 % de
 
 #### ACTION 31 – Affaires immobilières
 
-<!-- tableau id=p280-t167 pages=280 -->
+<!-- tableau id=p280-t167 pages=280 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 31 – Affaires immobilières
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 31 – Affaires immobilières |  | 33 800 000 | 33 800 000 |  | 116 000 000 | 116 000 000 |
-|  |  | 38 880 631 | 38 880 631 |  | 111 576 678 | 111 576 678 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 31 – Affaires immobilières | Prévision LFI y.c. FdC et AdP |  | 33 800 000 | 33 800 000 |  | 116 000 000 | 116 000 000 |
+| + | Réalisation |  | 38 880 631 | 38 880 631 |  | 111 576 678 | 111 576 678 |
 <!-- /tableau -->
 
 L’action n° 31 porte l’ensemble des dépenses immobilières de l’administration centrale et des cabinets ministériels des secteurs santé/solidarités et travail/emploi et, par exception, de la DCSTEP de Saint-Pierre et Miquelon.
@@ -10175,13 +10175,13 @@ Les 17,8 M€ d’écart entre la LFI et l’exécution de la subvention pour ch
 
 #### ACTION 34 – Politique des ressources humaines
 
-<!-- tableau id=p284-t611 pages=284 -->
+<!-- tableau id=p284-t611 pages=284 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 34 – Politique des ressources humaines
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 34 – Politique des ressources humaines |  | 48 089 556 | 48 089 556 |  | 48 015 340 | 48 015 340 |
-|  |  | 47 235 636 | 47 235 636 |  | 47 213 336 | 47 213 336 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 34 – Politique des ressources humaines | Prévision LFI y.c. FdC et AdP |  | 48 089 556 | 48 089 556 |  | 48 015 340 | 48 015 340 |
+| + | Réalisation |  | 47 235 636 | 47 235 636 |  | 47 213 336 | 47 213 336 |
 <!-- /tableau -->
 
 L’action n° 34 regroupe les dépenses de personnel hors masse salariale suivantes :
@@ -10286,13 +10286,13 @@ Elles sont correctement imputées au compte budgétaire 64, dont il convient de 
 
 #### ACTION 35 – Fonctionnement des services
 
-<!-- tableau id=p287-t336 pages=287 -->
+<!-- tableau id=p287-t336 pages=287 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 35 – Fonctionnement des services
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 35 – Fonctionnement des services |  | 15 665 894 | 15 665 894 |  | 15 812 335 | 15 812 335 |
-|  |  | 21 788 561 | 21 788 561 |  | 21 256 957 | 21 256 957 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 35 – Fonctionnement des services | Prévision LFI y.c. FdC et AdP |  | 15 665 894 | 15 665 894 |  | 15 812 335 | 15 812 335 |
+| + | Réalisation |  | 21 788 561 | 21 788 561 |  | 21 256 957 | 21 256 957 |
 <!-- /tableau -->
 
 ##### Fonctionnement des services
@@ -10415,13 +10415,13 @@ En 2025, les dépenses concourant à améliorer la performance de la sécurité 
 
 #### ACTION 36 – Systèmes d'information
 
-<!-- tableau id=p289-t618 pages=289 -->
+<!-- tableau id=p289-t618 pages=289 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 36 – Systèmes d'information
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 36 – Systèmes d'information |  | 90 218 065 | 90 218 065 |  | 89 795 486 | 89 795 486 |
-|  |  | 99 452 867 | 99 452 867 |  | 96 525 224 | 96 525 224 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 36 – Systèmes d'information | Prévision LFI y.c. FdC et AdP |  | 90 218 065 | 90 218 065 |  | 89 795 486 | 89 795 486 |
+| + | Réalisation |  | 99 452 867 | 99 452 867 |  | 96 525 224 | 96 525 224 |
 <!-- /tableau -->
 
 ##### A. Système d’information (Direction du numérique)
@@ -10581,13 +10581,13 @@ Enfin, la Dares porte un programme pluriannuel de réécriture des codes de l’
 
 #### ACTION 37 – Communication
 
-<!-- tableau id=p293-t442 pages=293 -->
+<!-- tableau id=p293-t442 pages=293 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 37 – Communication
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 37 – Communication |  | 18 290 274 | 18 290 274 |  | 18 289 377 | 18 289 377 |
-|  |  | 12 301 124 | 12 301 124 |  | 13 164 537 | 13 164 537 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 37 – Communication | Prévision LFI y.c. FdC et AdP |  | 18 290 274 | 18 290 274 |  | 18 289 377 | 18 289 377 |
+| + | Réalisation |  | 12 301 124 | 12 301 124 |  | 13 164 537 | 13 164 537 |
 <!-- /tableau -->
 
 ###### A. Communication (Délégation à l’information et à la Communication)
@@ -10769,13 +10769,13 @@ En 2025, les dépenses d’intervention se sont élevées à 360 559 € en AE e
 
 ###### Études & statistiques Santé/solidarité (Direction de la Recherche, des Études, de l’Évaluation et des Statistiques)
 
-<!-- tableau id=p298-t315 pages=298 -->
+<!-- tableau id=p298-t315 pages=298 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 Études & statistiques Santé/solidarité (Direction de la Recherche, des Études, de l’Évaluation et des Statistiques)
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d’engagement › Titre 2 | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 38 – Études, statistiques, évaluation et recherche |  | 11 458 380 | 11 458 380 |  | 11 460 926 | 11 460 926 |
-|  |  | 10 711 971 | 10 711 971 |  | 9 923 742 | 9 923 742 |
+| Action / Sous-action |  | Autorisations d’engagement › Titre 2 | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 38 – Études, statistiques, évaluation et recherche | Prévision LFI y.c. FdC et AdP |  | 11 458 380 | 11 458 380 |  | 11 460 926 | 11 460 926 |
+| + | Réalisation |  | 10 711 971 | 10 711 971 |  | 9 923 742 | 9 923 742 |
 <!-- /tableau -->
 
 L’action 38.2 regroupe les dépenses de production de statistiques, études et recherches de l’administration sanitaire et sociale. Elles sont exécutées en administration centrale par la direction de la recherche, des études, de l’évaluation et des statistiques (DREES) et en services déconcentrés (DREETS).
@@ -11507,15 +11507,15 @@ AUTORISATIONS BUDGETAIRES
 
 ##### DEPENSES PAR DESTINATION
 
-<!-- tableau id=p316-t424 pages=316 unite="(en milliers d'euros)" -->
+<!-- tableau id=p316-t424 pages=316 unite="(en milliers d'euros)" lignes="Budget initial|Compte financier *" -->
 DEPENSES PAR DESTINATION
 
-| Destination Budget initial › Compte financier * | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| INTEFP | 8 601 | 7 906 | 7 701 | 0 | 0 | 252 | 488 | 16 759 | 16 790 |
-|  | 7 943 | 6 856 | 7 004 | 0 | 0 | 290 | 501 | 15 088 | 15 447 |
-| Total | 8 601 | 7 906 | 7 701 | 0 | 0 | 252 | 488 | 16 759 | 16 790 |
-|  | 7 943 | 6 856 | 7 004 | 0 | 0 | 290 | 501 | 15 088 | 15 447 |
+| Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| INTEFP | Budget initial | 8 601 | 7 906 | 7 701 | 0 | 0 | 252 | 488 | 16 759 | 16 790 |
+| + | Compte financier * | 7 943 | 6 856 | 7 004 | 0 | 0 | 290 | 501 | 15 088 | 15 447 |
+| Total | Budget initial | 8 601 | 7 906 | 7 701 | 0 | 0 | 252 | 488 | 16 759 | 16 790 |
+| + | Compte financier * | 7 943 | 6 856 | 7 004 | 0 | 0 | 290 | 501 | 15 088 | 15 447 |
 
 * Soumis à l'approbation du conseil d'administration
 <!-- /tableau -->

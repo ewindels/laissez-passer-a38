@@ -4868,15 +4868,15 @@ Une sous consommation de crédits de rémunération du personnel de 15,5 k€ en
 
 Avertissement
 
-<!-- tableau id=p143-t710 pages=143 unite="(en milliers d’euros)" -->
+<!-- tableau id=p143-t710 pages=143 unite="(en milliers d’euros)" lignes="Prévision 2015|Consommation 2015" -->
 Les dépenses présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
 
-| Destination Prévision 2015 Consommation 2015 | Personnel | Fonctionnement | Intervention | Investissement | Total |
-| --- | --- | --- | --- | --- | --- |
-|  | 672 | 1 614 | 371 565 | 600 | 374 451 |
-|  | 656 | 1 863 | 407 434 | 434 | 410 387 |
-| Total des crédits prévus | 672 | 1 614 | 371 565 | 600 | 374 451 |
-| Total des crédits consommés | 656 | 1 863 | 407 434 | 434 | 410 387 |
+| Destination |  | Personnel | Fonctionnement | Intervention | Investissement | Total |
+| --- | --- | --- | --- | --- | --- | --- |
+|  | Prévision 2015 | 672 | 1 614 | 371 565 | 600 | 374 451 |
+| + | Consommation 2015 | 656 | 1 863 | 407 434 | 434 | 410 387 |
+| Total des crédits prévus |  | 672 | 1 614 | 371 565 | 600 | 374 451 |
+| Total des crédits consommés |  | 656 | 1 863 | 407 434 | 434 | 410 387 |
 <!-- /tableau -->
 
 <!-- p. 144 -->

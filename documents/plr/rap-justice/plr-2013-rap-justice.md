@@ -5559,13 +5559,13 @@ L’apport au fonds de roulement s’élève à 1,3 M€, dont 0,5 M€ correspo
 
 Avertissement
 
-<!-- tableau id=p157-t545 pages=157 unite="(en milliers d’euros)" -->
+<!-- tableau id=p157-t545 pages=157 unite="(en milliers d’euros)" lignes=Prévision|Consommation -->
 Les dépenses 2013 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
 
-| Destination Prévision Consommation | Personnel | Fonctionnement | Intervention | Investissement | Total |
-| --- | --- | --- | --- | --- | --- |
-|  | 14 957 | 10 268 | 0 | 852 | 26 077 |
-|  | 14 380 | 10 269 | 0 | 621 | 25 270 |
+| Destination |  | Personnel | Fonctionnement | Intervention | Investissement | Total |
+| --- | --- | --- | --- | --- | --- | --- |
+|  | Prévision | 14 957 | 10 268 | 0 | 852 | 26 077 |
+| + | Consommation | 14 380 | 10 269 | 0 | 621 | 25 270 |
 <!-- /tableau -->
 
 ### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -10511,13 +10511,13 @@ Tableau de financement abrégé (en milliers d’euros)
 
 Avertissement
 
-<!-- tableau id=p296-t700 pages=296 unite="(en milliers d’euros)" -->
+<!-- tableau id=p296-t700 pages=296 unite="(en milliers d’euros)" lignes=Prévision|Consommation -->
 Les dépenses 2013 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
 
-| Destination Prévision Consommation | Personnel | Fonctionnement | Intervention | Investissement | Total |
-| --- | --- | --- | --- | --- | --- |
-| Budget prévisionnel 2013 | 8 853 | 3 581 |  | 113 | 12 547 |
-|  | 8 500 | 3 228 |  | 110 | 11 838 |
+| Destination |  | Personnel | Fonctionnement | Intervention | Investissement | Total |
+| --- | --- | --- | --- | --- | --- | --- |
+| Budget prévisionnel 2013 | Prévision | 8 853 | 3 581 |  | 113 | 12 547 |
+| + | Consommation | 8 500 | 3 228 |  | 110 | 11 838 |
 <!-- /tableau -->
 
 <!-- p. 297 -->
@@ -10676,13 +10676,13 @@ Tableau de financement abrégé (en milliers d’euros)
 
 Avertissement
 
-<!-- tableau id=p300-t718 pages=300 unite="(en milliers d’euros)" -->
+<!-- tableau id=p300-t718 pages=300 unite="(en milliers d’euros)" lignes=Prévision|Consommation -->
 Les dépenses 2013 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
 
-| Destination Prévision Consommation | Personnel | Fonctionnement | Intervention | Investissement | Total |
-| --- | --- | --- | --- | --- | --- |
-| Budget prévisionnel 2013 | 37 | 1 167 |  |  | 1 204 |
-|  | 19 | 575 |  |  | 594 |
+| Destination |  | Personnel | Fonctionnement | Intervention | Investissement | Total |
+| --- | --- | --- | --- | --- | --- | --- |
+| Budget prévisionnel 2013 | Prévision | 37 | 1 167 |  |  | 1 204 |
+| + | Consommation | 19 | 575 |  |  | 594 |
 <!-- /tableau -->
 
 <!-- p. 301 -->
@@ -10983,34 +10983,34 @@ La hausse sensible du coût de fonctionnement par membre entre les exercices 201
 
 ### 2013 / AUTORISATIONS D’ENGAGEMENT
 
-<!-- tableau id=p312-t254 pages=312 -->
+<!-- tableau id=p312-t254 pages=312 lignes="Prévision LFI 2013|Consommation 2013" -->
 2013 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI 2013 Consommation 2013 |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FDC et ADP prévus en LFI |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Conseil supérieur de la | 2 731 228 | 5 724 918 |  |  | 8 456 146 | 8 456 146 |
-|  | magistrature | 2 373 439 | 3 990 499 | 21 622 | 182 500 | 6 568 060 |  |
-| Total des AE prévues en LFI |  | 2 731 228 | 5 724 918 |  |  | 8 456 146 | 8 456 146 |
-| Ouvertures par voie de FDC et ADP |  |  |  |  |  |  |  |
-| Ouvertures / annulations (hors FDC et ADP) |  | -9 498 | \+731 753 |  |  | \+722 255 |  |
-| Total des AE ouvertes |  | 2 721 730 | 6 456 671 |  |  | 9 178 401 |  |
-| Total des AE consommées |  | 2 373 439 | 3 990 499 | 21 622 | 182 500 | 6 568 060 |  |
+| Numéro et intitulé de l’action / sous-action |  |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FDC et ADP prévus en LFI |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 | Conseil supérieur de la magistrature | Prévision LFI 2013 | 2 731 228 | 5 724 918 |  |  | 8 456 146 | 8 456 146 |
+| + |  | Consommation 2013 | 2 373 439 | 3 990 499 | 21 622 | 182 500 | 6 568 060 |  |
+| Total des AE prévues en LFI |  |  | 2 731 228 | 5 724 918 |  |  | 8 456 146 | 8 456 146 |
+| Ouvertures par voie de FDC et ADP |  |  |  |  |  |  |  |  |
+| Ouvertures / annulations (hors FDC et ADP) |  |  | -9 498 | \+731 753 |  |  | \+722 255 |  |
+| Total des AE ouvertes |  |  | 2 721 730 | 6 456 671 |  |  | 9 178 401 |  |
+| Total des AE consommées |  |  | 2 373 439 | 3 990 499 | 21 622 | 182 500 | 6 568 060 |  |
 <!-- /tableau -->
 
 ### 2013 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p312-t439 pages=312 -->
+<!-- tableau id=p312-t439 pages=312 lignes="Prévision LFI 2013|Consommation 2013" -->
 2013 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI 2013 Consommation 2013 |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FDC et ADP prévus en LFI |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Conseil supérieur de la | 2 731 228 | 1 916 332 |  |  | 4 647 560 | 4 647 560 |
-|  | magistrature | 2 373 439 | 963 716 | 21 622 | 182 500 | 3 541 277 |  |
-| Total des CP prévus en LFI |  | 2 731 228 | 1 916 332 |  |  | 4 647 560 | 4 647 560 |
-| Ouvertures par voie de FDC et ADP |  |  |  |  |  |  |  |
-| Ouvertures / annulations (hors FDC et ADP) |  | -9 498 | \+765 669 |  |  | \+756 171 |  |
-| Total des CP ouverts |  | 2 721 730 | 2 682 001 |  |  | 5 403 731 |  |
-| Total des CP consommés |  | 2 373 439 | 963 716 | 21 622 | 182 500 | 3 541 277 |  |
+| Numéro et intitulé de l’action / sous-action |  |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FDC et ADP prévus en LFI |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 | Conseil supérieur de la magistrature | Prévision LFI 2013 | 2 731 228 | 1 916 332 |  |  | 4 647 560 | 4 647 560 |
+| + |  | Consommation 2013 | 2 373 439 | 963 716 | 21 622 | 182 500 | 3 541 277 |  |
+| Total des CP prévus en LFI |  |  | 2 731 228 | 1 916 332 |  |  | 4 647 560 | 4 647 560 |
+| Ouvertures par voie de FDC et ADP |  |  |  |  |  |  |  |  |
+| Ouvertures / annulations (hors FDC et ADP) |  |  | -9 498 | \+765 669 |  |  | \+756 171 |  |
+| Total des CP ouverts |  |  | 2 721 730 | 2 682 001 |  |  | 5 403 731 |  |
+| Total des CP consommés |  |  | 2 373 439 | 963 716 | 21 622 | 182 500 | 3 541 277 |  |
 <!-- /tableau -->
 
 <!-- p. 313 -->
@@ -11020,32 +11020,28 @@ La hausse sensible du coût de fonctionnement par membre entre les exercices 201
 
 ### 2012 / AUTORISATIONS D’ENGAGEMENT
 
-<!-- tableau id=p313-t255 pages=313 -->
+<!-- tableau id=p313-t255 pages=313 lignes="Prévision LFI 2012|Consommation 2012" -->
 2012 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- |
-| Prévision LFI 2012 |  |  |  |  |  |
-| Consommation 2012 |  |  |  |  |  |
-| 01 | Conseil supérieur de la | 2 485 818 | 1 175 205 | 3 661 023 | 3 661 023 |
-|  | magistrature | 2 440 365 | 476 703 |  | 2 917 068 |
-| Total des AE prévues en LFI |  | 2 485 818 | 1 175 205 | 3 661 023 | 3 661 023 |
-| Total des AE consommées |  | 2 440 365 | 476 703 |  | 2 917 068 |
+| Numéro et intitulé de l’action / sous-action | + |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- |
+| 01 | Conseil supérieur de la magistrature | Prévision LFI 2012 | 2 485 818 | 1 175 205 | 3 661 023 | 3 661 023 |
+| + |  | Consommation 2012 | 2 440 365 | 476 703 |  | 2 917 068 |
+| Total des AE prévues en LFI |  |  | 2 485 818 | 1 175 205 | 3 661 023 | 3 661 023 |
+| Total des AE consommées |  |  | 2 440 365 | 476 703 |  | 2 917 068 |
 <!-- /tableau -->
 
 ### 2012 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p313-t395 pages=313 -->
+<!-- tableau id=p313-t395 pages=313 lignes="Prévision LFI 2012|Consommation 2012" -->
 2012 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- |
-| Prévision LFI 2012 |  |  |  |  |  |
-| Consommation 2012 |  |  |  |  |  |
-| 01 | Conseil supérieur de la | 2 485 818 | 1 031 675 | 3 517 493 | 3 517 493 |
-|  | magistrature | 2 440 365 | 579 460 |  | 3 019 825 |
-| Total des CP prévus en LFI |  | 2 485 818 | 1 031 675 | 3 517 493 | 3 517 493 |
-| Total des CP consommés |  | 2 440 365 | 579 460 |  | 3 019 825 |
+| Numéro et intitulé de l’action / sous-action | + |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- |
+| 01 | Conseil supérieur de la magistrature | Prévision LFI 2012 | 2 485 818 | 1 031 675 | 3 517 493 | 3 517 493 |
+| + |  | Consommation 2012 | 2 440 365 | 579 460 |  | 3 019 825 |
+| Total des CP prévus en LFI |  |  | 2 485 818 | 1 031 675 | 3 517 493 | 3 517 493 |
+| Total des CP consommés |  |  | 2 440 365 | 579 460 |  | 3 019 825 |
 <!-- /tableau -->
 
 <!-- p. 314 -->
@@ -11118,18 +11114,18 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 ### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-<!-- tableau id=p316-t221 pages=316 -->
+<!-- tableau id=p316-t221 pages=316 lignes="Prévision LFI|Consommation" -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI Consommation |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Conseil supérieur de la | 2 731 228 | 5 724 918 | 8 456 146 | 2 731 228 | 1 916 332 | 4 647 560 |
-|  | magistrature | 2 373 439 | 4 194 621 | 6 568 060 | 2 373 439 | 1 167 838 | 3 541 277 |
-| Total des crédits prévus en LFI |  | 2 731 228 | 5 724 918 | 8 456 146 | 2 731 228 | 1 916 332 | 4 647 560 |
-| Ouvertures / annulations y.c. FDC et ADP |  | -9 498 | \+731 753 | \+722 255 | -9 498 | \+765 669 | \+756 171 |
-| Total des crédits ouverts |  | 2 721 730 | 6 456 671 | 9 178 401 | 2 721 730 | 2 682 001 | 5 403 731 |
-| Total des crédits consommés |  | 2 373 439 | 4 194 621 | 6 568 060 | 2 373 439 | 1 167 838 | 3 541 277 |
-| Crédits ouverts - crédits consommés |  | \+348 291 | \+2 262 050 | \+2 610 341 | \+348 291 | \+1 514 163 | \+1 862 454 |
+| Numéro et intitulé de l’action / sous-action |  |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 | Conseil supérieur de la magistrature | Prévision LFI | 2 731 228 | 5 724 918 | 8 456 146 | 2 731 228 | 1 916 332 | 4 647 560 |
+| + |  | Consommation | 2 373 439 | 4 194 621 | 6 568 060 | 2 373 439 | 1 167 838 | 3 541 277 |
+| Total des crédits prévus en LFI |  |  | 2 731 228 | 5 724 918 | 8 456 146 | 2 731 228 | 1 916 332 | 4 647 560 |
+| Ouvertures / annulations y.c. FDC et ADP |  |  | -9 498 | \+731 753 | \+722 255 | -9 498 | \+765 669 | \+756 171 |
+| Total des crédits ouverts |  |  | 2 721 730 | 6 456 671 | 9 178 401 | 2 721 730 | 2 682 001 | 5 403 731 |
+| Total des crédits consommés |  |  | 2 373 439 | 4 194 621 | 6 568 060 | 2 373 439 | 1 167 838 | 3 541 277 |
+| Crédits ouverts - crédits consommés |  |  | \+348 291 | \+2 262 050 | \+2 610 341 | \+348 291 | \+1 514 163 | \+1 862 454 |
 <!-- /tableau -->
 
 (*) hors FDC et ADP pour les montants de la LFI

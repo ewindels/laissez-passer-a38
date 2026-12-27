@@ -3183,13 +3183,13 @@ Les dépenses d'investissement réalisées en 2014 s'élèvent à 2,1 M€ et co
 
 Avertissement
 
-<!-- tableau id=p087-t582 pages=87 unite="(en milliers d’euros)" -->
+<!-- tableau id=p087-t582 pages=87 unite="(en milliers d’euros)" lignes=Prévision|Consommation -->
 Les dépenses 2014 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
 
-| Destination Prévision Consommation | Personnel | Fonctionnement | Intervention | Investissement | Total |
-| --- | --- | --- | --- | --- | --- |
-| INI+CERAH | 25 629 | 8 713 |  | 1 675 | 36 017 |
-|  | 25 184 | 7 759 |  | 2 105 | 35 048 |
+| Destination |  | Personnel | Fonctionnement | Intervention | Investissement | Total |
+| --- | --- | --- | --- | --- | --- | --- |
+| INI+CERAH | Prévision | 25 629 | 8 713 |  | 1 675 | 36 017 |
+| + | Consommation | 25 184 | 7 759 |  | 2 105 | 35 048 |
 <!-- /tableau -->
 
 ### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR

@@ -3868,13 +3868,13 @@ Au regard de la typologie et du montant du reste à payer du programme, celui-ci
 
 ### 01 – Financement des partis
 
-<!-- tableau id=p095-t242 pages=95 -->
+<!-- tableau id=p095-t242 pages=95 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 01 – Financement des partis
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 – Financement des partis | 50 750 | 68 680 672 | 68 731 422 | 50 750 | 68 680 672 | 68 731 422 |
-|  |  | 66 140 211 | 66 140 211 |  | 66 139 781 | 66 139 781 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Financement des partis | Prévision LFI y.c. FdC et AdP | 50 750 | 68 680 672 | 68 731 422 | 50 750 | 68 680 672 | 68 731 422 |
+| + | Réalisation |  | 66 140 211 | 66 140 211 |  | 66 139 781 | 66 139 781 |
 <!-- /tableau -->
 
 66,1 M€ ont été versés au titre de l’aide publique aux partis politiques. Le décret n° 2020-154 du 21 février 2020 a réparti les sommes entre les partis éligibles pour l’année 2020, selon les dispositions des articles 9 et 9-1 de la loi du 11 mars 1988 relative à la transparence de la vie politique. Comme chaque année de la mandature en cours, la répartition de la première fraction a été reconduite par rapport à celle versée en 2019 en fonction des résultats du dernier renouvellement de l’Assemblée nationale. La répartition de la seconde fraction a été actualisée des modifications constatées au mois de novembre 2019 dans les déclarations de rattachement des parlementaires. La modulation financière à l'encontre des partis ne respectant pas les règles de parité s'élève à 2 255 344 € pour 2020.
@@ -3904,13 +3904,13 @@ L'action 01 porte également l'indemnité en titre 2 et les dépenses de fonctio
 
 ### 02 – Organisation des élections
 
-<!-- tableau id=p096-t164 pages=96 -->
+<!-- tableau id=p096-t164 pages=96 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 02 – Organisation des élections
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 02 – Organisation des élections | 15 244 989 | 137 547 989 | 152 792 978 | 15 244 989 | 139 462 989 | 154 707 978 |
-|  | 5 721 478 | 144 463 498 | 150 184 975 | 5 721 478 | 140 722 537 | 146 444 014 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 02 – Organisation des élections | Prévision LFI y.c. FdC et AdP | 15 244 989 | 137 547 989 | 152 792 978 | 15 244 989 | 139 462 989 | 154 707 978 |
+| + | Réalisation | 5 721 478 | 144 463 498 | 150 184 975 | 5 721 478 | 140 722 537 | 146 444 014 |
 <!-- /tableau -->
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -4013,13 +4013,13 @@ Le reste des dépenses a été consacré à la mission de contrôle de la commis
 
 ### 04 – Cultes
 
-<!-- tableau id=p098-t164 pages=98 -->
+<!-- tableau id=p098-t164 pages=98 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 04 – Cultes
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 04 – Cultes |  | 2 757 037 | 2 757 037 |  | 2 777 037 | 2 777 037 |
-|  |  | 2 947 347 | 2 947 347 |  | 2 521 487 | 2 521 487 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 04 – Cultes | Prévision LFI y.c. FdC et AdP |  | 2 757 037 | 2 757 037 |  | 2 777 037 | 2 777 037 |
+| + | Réalisation |  | 2 947 347 | 2 947 347 |  | 2 521 487 | 2 521 487 |
 <!-- /tableau -->
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -6022,13 +6022,13 @@ Les CP 2021 qui permettront de couvrir les engagements non couverts au 31 décem
 
 ### 01 – État-major et services centraux
 
-<!-- tableau id=p146-t242 pages=146 -->
+<!-- tableau id=p146-t242 pages=146 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 01 – État-major et services centraux
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 – État-major et services centraux | 591 450 743 | 57 812 440 | 649 263 183 | 591 450 743 | 58 037 721 | 649 488 464 |
-|  | 565 909 692 | 52 569 449 | 618 479 141 | 565 909 692 | 51 030 023 | 616 939 714 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – État-major et services centraux | Prévision LFI y.c. FdC et AdP | 591 450 743 | 57 812 440 | 649 263 183 | 591 450 743 | 58 037 721 | 649 488 464 |
+| + | Réalisation | 565 909 692 | 52 569 449 | 618 479 141 | 565 909 692 | 51 030 023 | 616 939 714 |
 <!-- /tableau -->
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -6163,13 +6163,13 @@ L’écart entre la prévision LFI et l’exécution 2020 (-3,05 M€ en AE et
 
 ### 04 – Action sociale et formation
 
-<!-- tableau id=p149-t523 pages=149 -->
+<!-- tableau id=p149-t523 pages=149 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 04 – Action sociale et formation
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 04 – Action sociale et formation |  | 41 948 092 | 41 948 092 |  | 41 948 092 | 41 948 092 |
-|  | 19 372 | 37 715 634 | 37 735 006 | 19 372 | 36 404 999 | 36 424 371 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 04 – Action sociale et formation | Prévision LFI y.c. FdC et AdP |  | 41 948 092 | 41 948 092 |  | 41 948 092 | 41 948 092 |
+| + | Réalisation | 19 372 | 37 715 634 | 37 735 006 | 19 372 | 36 404 999 | 36 424 371 |
 <!-- /tableau -->
 
 Les dépenses de l’action 04 « Action sociale et formation », soit 37,7 M€ d’AE et 36,4 M€ de CP, couvrent les dépenses suivantes :
@@ -6302,13 +6302,13 @@ Les dépenses d’investissement réalisées en 2020 font suite à l’acquisiti
 
 ### 05 – Affaires immobilières
 
-<!-- tableau id=p153-t175 pages=153 -->
+<!-- tableau id=p153-t175 pages=153 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 05 – Affaires immobilières
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 05 – Affaires immobilières |  | 38 463 242 | 38 463 242 |  | 118 444 015 | 118 444 015 |
-|  |  | 83 825 644 | 83 825 644 |  | 125 990 547 | 125 990 547 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 05 – Affaires immobilières | Prévision LFI y.c. FdC et AdP |  | 38 463 242 | 38 463 242 |  | 118 444 015 | 118 444 015 |
+| + | Réalisation |  | 83 825 644 | 83 825 644 |  | 125 990 547 | 125 990 547 |
 <!-- /tableau -->
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -6351,13 +6351,13 @@ Une sur consommation de 45,3 M€ en AE et 7,6 M€ en CP peut être constaté
 
 ### 06 – Affaires juridiques et contentieuses
 
-<!-- tableau id=p154-t603 pages=154 -->
+<!-- tableau id=p154-t603 pages=154 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 06 – Affaires juridiques et contentieuses
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 06 – Affaires juridiques et contentieuses |  | 79 500 000 | 79 500 000 |  | 79 500 000 | 79 500 000 |
-|  | -34 832 | 81 957 859 | 81 923 027 | -34 832 | 81 716 954 | 81 682 122 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 06 – Affaires juridiques et contentieuses | Prévision LFI y.c. FdC et AdP |  | 79 500 000 | 79 500 000 |  | 79 500 000 | 79 500 000 |
+| + | Réalisation | -34 832 | 81 957 859 | 81 923 027 | -34 832 | 81 716 954 | 81 682 122 |
 <!-- /tableau -->
 
 De manière générale, la crise sanitaire, tout particulièrement avec la première période de confinement qui a fortement limité l’activité contentieuse, a entraîné des écarts parfois importants par rapport à la prévision initiale sur certains postes de dépenses.
@@ -6456,13 +6456,13 @@ Concernant le fonds de garantie des victimes des actes de terrorisme et d’autr
 
 ### 08 – Immigration, asile et intégration
 
-<!-- tableau id=p157-t408 pages=157 -->
+<!-- tableau id=p157-t408 pages=157 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 08 – Immigration, asile et intégration
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 08 – Immigration, asile et intégration | 41 385 501 |  | 41 385 501 | 41 385 501 |  | 41 385 501 |
-|  | 38 312 585 |  | 38 312 585 | 38 312 585 |  | 38 312 585 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 08 – Immigration, asile et intégration | Prévision LFI y.c. FdC et AdP | 41 385 501 |  | 41 385 501 | 41 385 501 |  | 41 385 501 |
+| + | Réalisation | 38 312 585 |  | 38 312 585 | 38 312 585 |  | 38 312 585 |
 <!-- /tableau -->
 
 L'action 08 « Immigration, asile et intégration » regroupe les effectifs et la masse salariale de la direction générale des étrangers en France (DGEF), avec une consommation conforme aux prévisions en LFI pour 2020.
@@ -6488,13 +6488,13 @@ L'action 08 « Immigration, asile et intégration » regroupe les effectifs et l
 
 ### 09 – Sécurité et éducation routières
 
-<!-- tableau id=p158-t164 pages=158 -->
+<!-- tableau id=p158-t164 pages=158 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 09 – Sécurité et éducation routières
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 09 – Sécurité et éducation routières | 127 231 205 |  | 127 231 205 | 127 231 205 |  | 127 231 205 |
-|  | 126 773 792 | 907 | 126 774 699 | 126 773 792 | 907 | 126 774 699 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 09 – Sécurité et éducation routières | Prévision LFI y.c. FdC et AdP | 127 231 205 |  | 127 231 205 | 127 231 205 |  | 127 231 205 |
+| + | Réalisation | 126 773 792 | 907 | 126 774 699 | 126 773 792 | 907 | 126 774 699 |
 <!-- /tableau -->
 
 L’action 09 « Sécurité et éducation routières » regroupe notamment les effectifs et la masse salariale de la délégation à la sécurité routière (DSR), avec une exécution conforme à la prévision en LFI pour 2020.

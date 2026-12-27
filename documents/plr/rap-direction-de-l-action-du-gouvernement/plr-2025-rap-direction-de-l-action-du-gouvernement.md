@@ -3130,13 +3130,13 @@ La subvention au GIE « Toute l’Europe » en 2025 s’élève à 0,6 M€, con
 
 #### ACTION 10 – Soutien
 
-<!-- tableau id=p081-t219 pages=81 -->
+<!-- tableau id=p081-t219 pages=81 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 10 – Soutien
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 10 – Soutien | 51 349 351 | 87 370 993 | 138 720 344 | 51 349 351 | 100 508 717 | 151 858 068 |
-|  | 51 326 462 | 70 543 154 | 121 869 616 | 51 326 462 | 93 614 765 | 144 941 227 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 10 – Soutien | Prévision LFI y.c. FdC et AdP | 51 349 351 | 87 370 993 | 138 720 344 | 51 349 351 | 100 508 717 | 151 858 068 |
+| + | Réalisation | 51 326 462 | 70 543 154 | 121 869 616 | 51 326 462 | 93 614 765 | 144 941 227 |
 <!-- /tableau -->
 
 La direction des services administratifs et financiers (DSAF) du Premier ministre exerce les missions d’administration générale destinées à fournir les moyens de leur fonctionnement au Premier ministre et aux membres du Gouvernement placés auprès de lui, à leurs cabinets, aux services qui relèvent de son autorité et aux entités qui lui sont budgétairement rattachées, sous réserve de leurs attributions. La DSAF assure notamment la fonction de soutien des services rattachés au Premier ministre dans les domaines suivants :
@@ -3296,13 +3296,13 @@ Trois fonds de concours ont porté des dépenses en 2025 :
 
 #### ACTION 11 – Stratégie et prospective
 
-<!-- tableau id=p085-t161 pages=85 -->
+<!-- tableau id=p085-t161 pages=85 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 11 – Stratégie et prospective
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 11 – Stratégie et prospective | 15 393 758 | 7 532 759 | 22 926 517 | 15 393 758 | 7 532 759 | 22 926 517 |
-|  | 14 174 156 | 6 261 270 | 20 435 426 | 14 174 156 | 6 690 362 | 20 864 518 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 11 – Stratégie et prospective | Prévision LFI y.c. FdC et AdP | 15 393 758 | 7 532 759 | 22 926 517 | 15 393 758 | 7 532 759 | 22 926 517 |
+| + | Réalisation | 14 174 156 | 6 261 270 | 20 435 426 | 14 174 156 | 6 690 362 | 20 864 518 |
 <!-- /tableau -->
 
 L’action 11 porte les crédits du Haut-Commissariat à la Stratégie et au Plan (HCSP), organisme d’étude, de prospective et de concertation placé auprès du Premier ministre et créé par le décret n° 2025-450 du 23 mai 2025 par une fusion entre France Stratégie et le Haut-commissariat au Plan. Il est à la fois un outil de concertation au service du débat social et citoyen et un outil de pilotage stratégique au service de l’exécutif. Il est également chargé de coordonner un réseau des organismes suivants : le Conseil d’analyse économique (CAE), le Conseil d’orientation des retraites (COR), le Haut Conseil de la famille, de l’enfance et de l’âge (HCFEA), le Haut Conseil pour l’avenir de l’assurance maladie (HCAAM) et le Haut Conseil du financement de la protection sociale (HCFiPS). Les organismes du réseau qu’anime le HCSP relèvent du périmètre budgétaire de l’action 11 « Stratégie et prospective ».
@@ -3390,13 +3390,13 @@ Concernant les fonds de concours, un montant de 0,2 M€ avait été versé en 2
 
 #### ACTION 13 – Ordre de la Légion d'honneur
 
-<!-- tableau id=p087-t296 pages=87 -->
+<!-- tableau id=p087-t296 pages=87 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 13 – Ordre de la Légion d'honneur
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 13 – Ordre de la Légion d'honneur |  | 30 810 819 | 30 810 819 |  | 30 810 819 | 30 810 819 |
-|  |  | 30 810 819 | 30 810 819 |  | 30 810 819 | 30 810 819 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 13 – Ordre de la Légion d'honneur | Prévision LFI y.c. FdC et AdP |  | 30 810 819 | 30 810 819 |  | 30 810 819 | 30 810 819 |
+| + | Réalisation |  | 30 810 819 | 30 810 819 |  | 30 810 819 | 30 810 819 |
 <!-- /tableau -->
 
 L’action de la Grande chancellerie de la Légion d’honneur à qui le programme 129 a versé 30,81 M€ de subvention pour charges de service public et de subvention pour charges d’investissement est détaillée dans la partie « opérateurs » du présent rapport annuel de performance.
@@ -7138,13 +7138,13 @@ Les dépenses d’intervention correspondent à la remise des dotations de l’�
 
 #### ACTION 09 – Défenseur des droits
 
-<!-- tableau id=p177-t535 pages=177 -->
+<!-- tableau id=p177-t535 pages=177 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 09 – Défenseur des droits
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 09 – Défenseur des droits | 22 033 530 | 8 902 242 | 30 935 772 | 22 033 530 | 8 902 242 | 30 935 772 |
-|  | 21 037 755 | 8 497 460 | 29 535 215 | 21 037 755 | 8 413 043 | 29 450 798 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 09 – Défenseur des droits | Prévision LFI y.c. FdC et AdP | 22 033 530 | 8 902 242 | 30 935 772 | 22 033 530 | 8 902 242 | 30 935 772 |
+| + | Réalisation | 21 037 755 | 8 497 460 | 29 535 215 | 21 037 755 | 8 413 043 | 29 450 798 |
 <!-- /tableau -->
 
 Institué par l’article 71-1 de la Constitution issu de la loi constitutionnelle n° 2008-724 du 23 juillet 2008, le Défenseur des droits est une autorité constitutionnelle indépendante chargée de la protection des droits et des libertés. Depuis le 1er mai 2011, cette institution regroupe les missions précédemment exercées par le Médiateur de la République, la Haute Autorité de lutte contre les discriminations et pour l’égalité, le Défenseur des enfants et la Commission nationale de déontologie de la sécurité. Le Défenseur des droits intervient dans les domaines suivants : défense des droits des usagers des services publics, lutte contre les discriminations, défense et promotion des droits de l’enfant, contrôle de la déontologie des personnes exerçant des activités de sécurité sur le territoire de la République, ainsi que protection et orientation des lanceurs d’alerte. Cette dernière mission a été renforcée par la loi n° 2022-401 du 21 mars 2022, qui a élargi les compétences de l’institution à la certification des lanceurs d’alerte, étendu la protection aux personnes concernées par une procédure d’alerte et instauré la publication d’un rapport public biennal sur le fonctionnement national du dispositif.

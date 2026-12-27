@@ -1864,15 +1864,15 @@ Le budget initial 2018 a été présenté à l’équilibre. Un budget rectifica
 
 Avertissement
 
-<!-- tableau id=p059-t672 pages=59 unite="(en milliers d’euros)" -->
+<!-- tableau id=p059-t672 pages=59 unite="(en milliers d’euros)" lignes="Budget initial 2018|Compte de résultat 2018 (1)" -->
 Les dépenses présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
 
-| Destination › Budget initial 2018 Compte de résultat 2018 (1) | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Dépenses par destination | 1 700 | 575 | 780 |  |  | 20 | 20 | 2 295 | 2 500 |
-|  | 1 581 | 505 | 749 |  |  | 15 | 16 | 2 101 | 2 346 |
-| Budget initial 2018 | 1 700 | 575 | 780 |  |  | 20 | 20 | 2 295 | 2 500 |
-| Compte financier 2018 (1) | 1 581 | 505 | 749 |  |  | 15 | 16 | 2 101 | 2 346 |
+| Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Dépenses par destination | Budget initial 2018 | 1 700 | 575 | 780 |  |  | 20 | 20 | 2 295 | 2 500 |
+| + | Compte de résultat 2018 (1) | 1 581 | 505 | 749 |  |  | 15 | 16 | 2 101 | 2 346 |
+| Budget initial 2018 |  | 1 700 | 575 | 780 |  |  | 20 | 20 | 2 295 | 2 500 |
+| Compte financier 2018 (1) |  | 1 581 | 505 | 749 |  |  | 15 | 16 | 2 101 | 2 346 |
 <!-- /tableau -->
 
 (1) Voté ou soumis à l’approbation du conseil d’administration ou soumis à certification du commissaire aux comptes.

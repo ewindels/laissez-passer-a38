@@ -267,6 +267,14 @@ p075-t564	2	3	1216300000		budget:budget-general etape:plf exercice:2026 grandeur
 p075-t564	2	4	0		budget:budget-general etape:plf exercice:2026 grandeur:cp mission:sante programme:p183 titre:t2 unite:euro
 p075-t564	2	5	1216300000		budget:budget-general etape:plf exercice:2026 grandeur:cp mission:sante programme:p183 titre:hors-t2 unite:euro
 p075-t564	2	6	1216300000		budget:budget-general etape:plf exercice:2026 grandeur:cp mission:sante programme:p183 unite:euro
+p093-t267	0	2	54000000		action:p379-02 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:sante programme:p379 titre:t3 unite:euro
+p093-t267	1	2	242000000		action:p379-02 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:sante programme:p379 titre:t3 unite:euro
+p093-t267	2	2	54000000		budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:sante programme:p379 titre:t3 unite:euro
+p093-t267	3	2	242000000		budget:budget-general etape:plf exercice:2026 grandeur:ae mission:sante programme:p379 titre:t3 unite:euro
+p093-t398	0	2	54000000		action:p379-02 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:sante programme:p379 titre:t3 unite:euro
+p093-t398	1	2	242000000		action:p379-02 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:sante programme:p379 titre:t3 unite:euro
+p093-t398	2	2	54000000		budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:sante programme:p379 titre:t3 unite:euro
+p093-t398	3	2	242000000		budget:budget-general etape:plf exercice:2026 grandeur:cp mission:sante programme:p379 titre:t3 unite:euro
 p094-t461	0	1	0		action:p379-02 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:sante programme:p379 titre:t2 unite:euro
 p094-t461	0	2	242000000		action:p379-02 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:sante programme:p379 titre:hors-t2 unite:euro
 p094-t461	0	3	242000000		action:p379-02 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:sante programme:p379 unite:euro

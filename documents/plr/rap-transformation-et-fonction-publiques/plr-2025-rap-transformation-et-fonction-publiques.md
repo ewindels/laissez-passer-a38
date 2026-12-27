@@ -865,13 +865,13 @@ Selon les estimations, sur la totalité des CP ouverts en 2026, 183 M€ devraie
 
 #### ACTION 11 – Etudes
 
-<!-- tableau id=p031-t208 pages=31 -->
+<!-- tableau id=p031-t208 pages=31 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 11 – Etudes
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 11 – Etudes |  | 7 000 000 | 7 000 000 |  | 24 452 184 | 24 452 184 |
-|  |  | 40 677 226 | 40 677 226 |  | 21 646 104 | 21 646 104 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 11 – Etudes | Prévision LFI y.c. FdC et AdP |  | 7 000 000 | 7 000 000 |  | 24 452 184 | 24 452 184 |
+| + | Réalisation |  | 40 677 226 | 40 677 226 |  | 21 646 104 | 21 646 104 |
 <!-- /tableau -->
 
 Selon les prévisions un montant de 7 M€ en AE et de 24,5 M€ en CP devait être consommé à partir de l’action 11 (« Études »), notamment pour le financement d’études que peuvent mener les responsables régionaux de la politique immobilière de l’État dans le cadre de la définition de leurs stratégies immobilières. Le différentiel entre les 7 M€ d’engagements prévus et les 40,7 M€ réellement engagés s’explique principalement par la passation d’un engagement à hauteur de 33 M€ au titre d’études à réaliser pour le projet de rénovation du CAD de Nanterre qui était initialement intégralement budgété de manière mutualisée sur l’action 12.
@@ -977,13 +977,13 @@ En termes d’exécution réelle, sur la totalité des 337,8 M€ engagés à pa
 
 #### ACTION 13 – Acquisitions, construction
 
-<!-- tableau id=p033-t584 pages=33 -->
+<!-- tableau id=p033-t584 pages=33 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 13 – Acquisitions, construction
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 13 – Acquisitions, construction |  |  | 0 |  |  | 0 |
-|  |  | 50 908 422 | 50 908 422 |  | 8 313 218 | 8 313 218 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 13 – Acquisitions, construction | Prévision LFI y.c. FdC et AdP |  |  | 0 |  |  | 0 |
+| + | Réalisation |  | 50 908 422 | 50 908 422 |  | 8 313 218 | 8 313 218 |
 <!-- /tableau -->
 
 Aucune consommation de crédits n’était programmée au niveau de l’action 13 (« Acquisitions, construction »).
@@ -1036,13 +1036,13 @@ Un montant d’engagements de 1,1 M€ figure en titre 7 (« Dépenses d’opér
 
 #### ACTION 14 – Résilience
 
-<!-- tableau id=p035-t167 pages=35 -->
+<!-- tableau id=p035-t167 pages=35 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 14 – Résilience
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 14 – Résilience |  | 21 500 000 | 21 500 000 |  | 54 747 303 | 54 747 303 |
-|  |  | 36 499 664 | 36 499 664 |  | 81 394 387 | 81 394 387 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 14 – Résilience | Prévision LFI y.c. FdC et AdP |  | 21 500 000 | 21 500 000 |  | 54 747 303 | 54 747 303 |
+| + | Réalisation |  | 36 499 664 | 36 499 664 |  | 81 394 387 | 81 394 387 |
 <!-- /tableau -->
 
 Le montant de 36,5 M€ finalement engagé à partir de l’action 14 (« Résilience ») est supérieur au montant programmé en LFI de 21,5 M€ notamment sur les opérations dites « à gains énergétiques rapides » raccrochées au volet 2024 de la mesure « transition écologique » ainsi qu’à l’achèvement (pour un montant consommé en AE de 3,7 M€) des mesures « Résilience II » et « Nouveaux Espaces de Travail I ». La même dynamique est observée au niveau des CP sur ces différentes mesures lancées entre 2023 et 2024 qui affichent une consommation deux fois plus élevée (81,4 M€) que celle comptabilisée en AE (36,5 M€). Ces évolutions entre la prévision faite à l’automne n-1 et le réalisé s’explique notamment par des reports de 2024 sur 2025 plus importants que prévu sur des plans d’actions destinés à se finaliser avant la fin 2025.
@@ -2296,13 +2296,13 @@ En 2025, une enveloppe de crédits T2 a été mise à disposition du programme d
 
 #### ACTION 04 – Renouveau démocratique
 
-<!-- tableau id=p072-t477 pages=72 -->
+<!-- tableau id=p072-t477 pages=72 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 04 – Renouveau démocratique
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 04 – Renouveau démocratique |  | 1 500 000 | 1 500 000 |  | 1 500 000 | 1 500 000 |
-|  |  | 459 207 | 459 207 |  | 467 999 | 467 999 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 04 – Renouveau démocratique | Prévision LFI y.c. FdC et AdP |  | 1 500 000 | 1 500 000 |  | 1 500 000 | 1 500 000 |
+| + | Réalisation |  | 459 207 | 459 207 |  | 467 999 | 467 999 |
 <!-- /tableau -->
 
 L’action 0349-04, dévolue au Renouveau démocratique, porte les crédits nécessaires au fonctionnement de l’application AGORA et au paiement de la cotisation annuelle à l’Open Government Partnership.
@@ -3250,13 +3250,13 @@ Enfin, un volume de restes à payer pour un montant de 11 M€ correspond à des
 
 #### ACTION 01 – Formation des fonctionnaires
 
-<!-- tableau id=p099-t208 pages=99 -->
+<!-- tableau id=p099-t208 pages=99 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 01 – Formation des fonctionnaires
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 – Formation des fonctionnaires | 290 000 | 92 843 650 | 93 133 650 | 290 000 | 92 842 248 | 93 132 248 |
-|  | 154 997 | 88 428 665 | 88 583 662 | 154 997 | 89 148 565 | 89 303 562 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Formation des fonctionnaires | Prévision LFI y.c. FdC et AdP | 290 000 | 92 843 650 | 93 133 650 | 290 000 | 92 842 248 | 93 132 248 |
+| + | Réalisation | 154 997 | 88 428 665 | 88 583 662 | 154 997 | 89 148 565 | 89 303 562 |
 <!-- /tableau -->
 
 La direction générale de l’administration et de la fonction publique (DGAFP) pilote les politiques de formation au sein de la fonction publique à travers la mise en place d’un schéma directeur de la politique de formation professionnelle tout au long de la vie des agents de l’État. Élaboré en lien avec les ministères, ce schéma directeur est un document cadre qui fixe, pour trois ans depuis 2018, les axes stratégiques et actions prioritaires pour les domaines communs à l’ensemble des ministères. Le schéma directeur défini pour la période 2024-2027 reprend les objectifs de coordination portés par le précédent notamment les mutualisations au niveau national (administrations centrales, services déconcentrés, établissements publics et écoles de service public) afin de structurer l’offre de formation dans les domaines transverses, garantir sa qualité, son accessibilité et sa pertinence. Les actions engagées dans le cadre de ce schéma 2024-2027 portent sur quatre principes :
@@ -3388,13 +3388,13 @@ La convention prévoyant ce cofinancement a pris fin en 2025.
 
 #### ACTION 02 – Action sociale interministérielle
 
-<!-- tableau id=p103-t509 pages=103 -->
+<!-- tableau id=p103-t509 pages=103 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 02 – Action sociale interministérielle
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 02 – Action sociale interministérielle |  | 146 296 216 | 146 296 216 |  | 147 963 913 | 147 963 913 |
-|  |  | 127 981 536 | 127 981 536 |  | 130 037 717 | 130 037 717 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 02 – Action sociale interministérielle | Prévision LFI y.c. FdC et AdP |  | 146 296 216 | 146 296 216 |  | 147 963 913 | 147 963 913 |
+| + | Réalisation |  | 127 981 536 | 127 981 536 |  | 130 037 717 | 130 037 717 |
 <!-- /tableau -->
 
 L’action sociale interministérielle finance des prestations visant à améliorer, directement ou indirectement, les conditions de vie des agents de l’État et de leurs familles, notamment dans le domaine de la restauration, du logement, de l’enfance et des loisirs ainsi qu’à les aider à faire face à des situations difficiles. Elle s’intègre dans la politique de gestion des ressources humaines de l’État employeur.
@@ -4726,13 +4726,13 @@ CONTRIBUTION AU PLAN DE RELANCE
 
 #### ACTION 03 – Renouveau démocratique
 
-<!-- tableau id=p143-t167 pages=143 -->
+<!-- tableau id=p143-t167 pages=143 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 03 – Renouveau démocratique
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 03 – Renouveau démocratique |  |  | 0 |  |  | 0 |
-|  |  |  | 0 |  |  | 0 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 03 – Renouveau démocratique | Prévision LFI y.c. FdC et AdP |  |  | 0 |  |  | 0 |
+| + | Réalisation |  |  | 0 |  |  | 0 |
 <!-- /tableau -->
 
 L’absence d’exécution sur l’action 03 s’explique par la faible volumétrie en emplois et en masse salariale de cette action. En exécution, les dépenses de l’action 03 ont été rattachées à l’action 02.

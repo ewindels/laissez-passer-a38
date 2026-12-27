@@ -414,28 +414,28 @@ Afin de faciliter la prise de fonctions des agents de l’État servant à l’�
 
 ##### AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p019-t267 pages=19 -->
+<!-- tableau id=p019-t267 pages=19 lignes="LFI 2026|PLF 2027" -->
 AUTORISATIONS D'ENGAGEMENT
 
-| Action / Sous-action LFI 2026 PLF 2027 | Titre 7 Dépenses d’opérations financières | FdC et AdP attendus |
-| --- | --- | --- |
-| 04 – Avances aux agents de l'État à l'étranger pour la prise en location d'un logement | 50 000 | 0 |
-|  | 50 000 | 0 |
-| Totaux | 50 000 | 0 |
-|  | 50 000 | 0 |
+| Action / Sous-action |  | Titre 7 Dépenses d’opérations financières | FdC et AdP attendus |
+| --- | --- | --- | --- |
+| 04 – Avances aux agents de l'État à l'étranger pour la prise en location d'un logement | LFI 2026 | 50 000 | 0 |
+| + | PLF 2027 | 50 000 | 0 |
+| Totaux | LFI 2026 | 50 000 | 0 |
+| + | PLF 2027 | 50 000 | 0 |
 <!-- /tableau -->
 
 ##### CRÉDITS DE PAIEMENTS
 
-<!-- tableau id=p019-t398 pages=19 -->
+<!-- tableau id=p019-t398 pages=19 lignes="LFI 2026|PLF 2027" -->
 CRÉDITS DE PAIEMENTS
 
-| Action / Sous-action LFI 2026 PLF 2027 | Titre 7 Dépenses d’opérations financières | FdC et AdP attendus |
-| --- | --- | --- |
-| 04 – Avances aux agents de l'État à l'étranger pour la prise en location d'un logement | 50 000 | 0 |
-|  | 50 000 | 0 |
-| Totaux | 50 000 | 0 |
-|  | 50 000 | 0 |
+| Action / Sous-action |  | Titre 7 Dépenses d’opérations financières | FdC et AdP attendus |
+| --- | --- | --- | --- |
+| 04 – Avances aux agents de l'État à l'étranger pour la prise en location d'un logement | LFI 2026 | 50 000 | 0 |
+| + | PLF 2027 | 50 000 | 0 |
+| Totaux | LFI 2026 | 50 000 | 0 |
+| + | PLF 2027 | 50 000 | 0 |
 <!-- /tableau -->
 
 <!-- p. 20 -->
@@ -685,28 +685,28 @@ La cible est fixée à 35 % pour les exercices 2027 et suivants, étant rappelé
 
 ##### AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p030-t267 pages=30 -->
+<!-- tableau id=p030-t267 pages=30 lignes="LFI 2026|PLF 2027" -->
 AUTORISATIONS D'ENGAGEMENT
 
-| Action / Sous-action LFI 2026 PLF 2027 | Titre 7 Dépenses d’opérations financières | FdC et AdP attendus |
-| --- | --- | --- |
-| 01 – Prêts pour le développement économique et social | 75 000 000 | 0 |
-|  | 100 000 000 | 0 |
-| Totaux | 75 000 000 | 0 |
-|  | 100 000 000 | 0 |
+| Action / Sous-action |  | Titre 7 Dépenses d’opérations financières | FdC et AdP attendus |
+| --- | --- | --- | --- |
+| 01 – Prêts pour le développement économique et social | LFI 2026 | 75 000 000 | 0 |
+| + | PLF 2027 | 100 000 000 | 0 |
+| Totaux | LFI 2026 | 75 000 000 | 0 |
+| + | PLF 2027 | 100 000 000 | 0 |
 <!-- /tableau -->
 
 ##### CRÉDITS DE PAIEMENTS
 
-<!-- tableau id=p030-t398 pages=30 -->
+<!-- tableau id=p030-t398 pages=30 lignes="LFI 2026|PLF 2027" -->
 CRÉDITS DE PAIEMENTS
 
-| Action / Sous-action LFI 2026 PLF 2027 | Titre 7 Dépenses d’opérations financières | FdC et AdP attendus |
-| --- | --- | --- |
-| 01 – Prêts pour le développement économique et social | 75 000 000 | 0 |
-|  | 100 000 000 | 0 |
-| Totaux | 75 000 000 | 0 |
-|  | 100 000 000 | 0 |
+| Action / Sous-action |  | Titre 7 Dépenses d’opérations financières | FdC et AdP attendus |
+| --- | --- | --- | --- |
+| 01 – Prêts pour le développement économique et social | LFI 2026 | 75 000 000 | 0 |
+| + | PLF 2027 | 100 000 000 | 0 |
+| Totaux | LFI 2026 | 75 000 000 | 0 |
+| + | PLF 2027 | 100 000 000 | 0 |
 <!-- /tableau -->
 
 <!-- p. 31 -->
@@ -860,28 +860,28 @@ Le programme 878 contribue à soutenir les activités de la filière nickel en N
 
 ##### AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p037-t267 pages=37 -->
+<!-- tableau id=p037-t267 pages=37 lignes="LFI 2026|PLF 2027" -->
 AUTORISATIONS D'ENGAGEMENT
 
-| Action / Sous-action LFI 2026 PLF 2027 | Titre 7 Dépenses d’opérations financières | FdC et AdP attendus |
-| --- | --- | --- |
-| 01 – Soutien à la filière nickel en Nouvelle-Calédonie | 290 000 000 | 0 |
-|  | 130 000 000 | 0 |
-| Totaux | 290 000 000 | 0 |
-|  | 130 000 000 | 0 |
+| Action / Sous-action |  | Titre 7 Dépenses d’opérations financières | FdC et AdP attendus |
+| --- | --- | --- | --- |
+| 01 – Soutien à la filière nickel en Nouvelle-Calédonie | LFI 2026 | 290 000 000 | 0 |
+| + | PLF 2027 | 130 000 000 | 0 |
+| Totaux | LFI 2026 | 290 000 000 | 0 |
+| + | PLF 2027 | 130 000 000 | 0 |
 <!-- /tableau -->
 
 ##### CRÉDITS DE PAIEMENTS
 
-<!-- tableau id=p037-t398 pages=37 -->
+<!-- tableau id=p037-t398 pages=37 lignes="LFI 2026|PLF 2027" -->
 CRÉDITS DE PAIEMENTS
 
-| Action / Sous-action LFI 2026 PLF 2027 | Titre 7 Dépenses d’opérations financières | FdC et AdP attendus |
-| --- | --- | --- |
-| 01 – Soutien à la filière nickel en Nouvelle-Calédonie | 290 000 000 | 0 |
-|  | 130 000 000 | 0 |
-| Totaux | 290 000 000 | 0 |
-|  | 130 000 000 | 0 |
+| Action / Sous-action |  | Titre 7 Dépenses d’opérations financières | FdC et AdP attendus |
+| --- | --- | --- | --- |
+| 01 – Soutien à la filière nickel en Nouvelle-Calédonie | LFI 2026 | 290 000 000 | 0 |
+| + | PLF 2027 | 130 000 000 | 0 |
+| Totaux | LFI 2026 | 290 000 000 | 0 |
+| + | PLF 2027 | 130 000 000 | 0 |
 <!-- /tableau -->
 
 <!-- p. 38 -->
@@ -1078,13 +1078,13 @@ PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2026, 2027, 2028 ET 2029
 
 ##### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2026 ET 2027
 
-<!-- tableau id=p046-t474 pages=46 -->
+<!-- tableau id=p046-t474 pages=46 lignes="LFI 2026|PLF 2027" -->
 PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2026 ET 2027
 
-| Titre / Catégorie LFI 2026 PLF 2027 | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
-| --- | --- | --- | --- | --- |
-| Totaux | 0 | 0 | 0 | 0 |
-|  | 0 | 0 | 0 | 0 |
+| Titre / Catégorie |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- |
+| Totaux | LFI 2026 | 0 | 0 | 0 | 0 |
+| + | PLF 2027 | 0 | 0 | 0 | 0 |
 <!-- /tableau -->
 
 <!-- p. 47 -->
@@ -1213,28 +1213,28 @@ Les remboursements, qui débuteront dès la mise en service du projet en mars 20
 
 ##### AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p054-t267 pages=54 -->
+<!-- tableau id=p054-t267 pages=54 lignes="LFI 2026|PLF 2027" -->
 AUTORISATIONS D'ENGAGEMENT
 
-| Action / Sous-action LFI 2026 PLF 2027 | Titre 7 Dépenses d’opérations financières | FdC et AdP attendus |
-| --- | --- | --- |
-| 01 – Prêts à la société concessionnaire de la liaison express entre Paris et l'aéroport Paris-Charles de | 0 | 0 |
-| › Gaulle | 0 | 0 |
-| Totaux | 0 | 0 |
-|  | 0 | 0 |
+| Action / Sous-action |  | Titre 7 Dépenses d’opérations financières | FdC et AdP attendus |
+| --- | --- | --- | --- |
+| 01 – Prêts à la société concessionnaire de la liaison express entre Paris et l'aéroport Paris-Charles de | PLF 2027 | 0 | 0 |
+| › Gaulle | PLF 2027 | 0 | 0 |
+| Totaux | LFI 2026 | 0 | 0 |
+| + | PLF 2027 | 0 | 0 |
 <!-- /tableau -->
 
 ##### CRÉDITS DE PAIEMENTS
 
-<!-- tableau id=p054-t398 pages=54 -->
+<!-- tableau id=p054-t398 pages=54 lignes="LFI 2026|PLF 2027" -->
 CRÉDITS DE PAIEMENTS
 
-| Action / Sous-action LFI 2026 PLF 2027 | Titre 7 Dépenses d’opérations financières | FdC et AdP attendus |
-| --- | --- | --- |
-| 01 – Prêts à la société concessionnaire de la liaison express entre Paris et l'aéroport Paris-Charles de | 150 000 000 | 0 |
-| › Gaulle | 121 785 310 | 0 |
-| Totaux | 150 000 000 | 0 |
-|  | 121 785 310 | 0 |
+| Action / Sous-action |  | Titre 7 Dépenses d’opérations financières | FdC et AdP attendus |
+| --- | --- | --- | --- |
+| 01 – Prêts à la société concessionnaire de la liaison express entre Paris et l'aéroport Paris-Charles de | PLF 2027 | 150 000 000 | 0 |
+| › Gaulle | PLF 2027 | 121 785 310 | 0 |
+| Totaux | LFI 2026 | 150 000 000 | 0 |
+| + | PLF 2027 | 121 785 310 | 0 |
 <!-- /tableau -->
 
 <!-- p. 55 -->
@@ -1514,13 +1514,13 @@ PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2026, 2027, 2028 ET 2029
 
 ##### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2026 ET 2027
 
-<!-- tableau id=p066-t474 pages=66 -->
+<!-- tableau id=p066-t474 pages=66 lignes="LFI 2026|PLF 2027" -->
 PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2026 ET 2027
 
-| Titre / Catégorie LFI 2026 PLF 2027 | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
-| --- | --- | --- | --- | --- |
-| Totaux | 0 | 0 | 0 | 0 |
-|  | 0 | 0 | 0 | 0 |
+| Titre / Catégorie |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- |
+| Totaux | LFI 2026 | 0 | 0 | 0 | 0 |
+| + | PLF 2027 | 0 | 0 | 0 | 0 |
 <!-- /tableau -->
 
 <!-- p. 67 -->

@@ -272,7 +272,8 @@ Source des données : Chorus pour les données de consommation et pour les cré
 | + | PLF 2023 |  |  |  | 183 300 000 | \+286,30 % |  |
 | 363 – Compétitivité | LFI 2022 | 547 249 167 |  |  | 2 762 667 917 |  |  |
 | + | PLF 2023 |  | -100,00 % |  | 380 409 638 | -86,23 % |  |
-| 01 – Financement des entreprises | LFI 2022 |  |  |  | 147 000 000 | -100,00 % |  |
+| 01 – Financement des entreprises | LFI 2022 |  |  |  | 147 000 000 |  |  |
+| + | PLF 2023 |  |  |  |  | -100,00 % |  |
 | 02 – Souveraineté technologique et résilience | LFI 2022 | 140 019 167 |  |  | 870 919 167 |  |  |
 | + | PLF 2023 |  | -100,00 % |  | 263 909 638 | -69,70 % |  |
 | 03 – Plan de soutien à l'export | LFI 2022 |  |  |  | 14 800 000 |  |  |
@@ -285,15 +286,20 @@ Source des données : Chorus pour les données de consommation et pour les cré
 | + | PLF 2023 |  |  |  | 36 500 000 | -12,26 % |  |
 | 364 – Cohésion | LFI 2022 | 825 010 205 |  |  | 4 546 356 265 |  |  |
 | + | PLF 2023 |  | -100,00 % |  | 460 689 628 | -89,87 % |  |
-| 01 – Sauvegarde de l'emploi | LFI 2022 |  |  |  | 45 445 700 | -100,00 % |  |
+| 01 – Sauvegarde de l'emploi | LFI 2022 |  |  |  | 45 445 700 |  |  |
+| + | PLF 2023 |  |  |  |  | -100,00 % |  |
 | 02 – Jeunes | LFI 2022 | 402 376 189 |  |  | 3 254 176 349 |  |  |
 | + | PLF 2023 |  | -100,00 % |  | 155 169 628 | -95,23 % |  |
-| 03 – Handicap | LFI 2022 |  |  |  | 13 246 563 | -100,00 % |  |
-| 04 – Formation professionnelle | LFI 2022 | 411 634 016 | -100,00 % |  | 567 890 272 | -100,00 % |  |
-| 05 – Recherche | LFI 2022 |  |  |  | 142 000 000 | -100,00 % |  |
+| 03 – Handicap | LFI 2022 |  |  |  | 13 246 563 |  |  |
+| + | PLF 2023 |  |  |  |  | -100,00 % |  |
+| 04 – Formation professionnelle | LFI 2022 | 411 634 016 |  |  | 567 890 272 |  |  |
+| + | PLF 2023 |  | -100,00 % |  |  | -100,00 % |  |
+| 05 – Recherche | LFI 2022 |  |  |  | 142 000 000 |  |  |
+| + | PLF 2023 |  |  |  |  | -100,00 % |  |
 | 07 – Cohésion territoriale | LFI 2022 | 11 000 000 |  |  | 438 400 000 |  |  |
 | + | PLF 2023 |  | -100,00 % |  | 305 520 000 | -30,31 % |  |
-| 08 – Soutien aux personnes précaires | LFI 2022 |  |  |  | 85 197 381 | -100,00 % |  |
+| 08 – Soutien aux personnes précaires | LFI 2022 |  |  |  | 85 197 381 |  |  |
+| + | PLF 2023 |  |  |  |  | -100,00 % |  |
 | Totaux | LFI 2022 | 1 511 259 372 |  |  | 13 005 896 116 |  |  |
 | + | PLF 2023 |  | -100,00 % |  | 4 397 478 782 | -66,19 % |  |
 <!-- /tableau -->
@@ -344,13 +350,16 @@ Source des données : Chorus pour les données de consommation et pour les cré
 | + | PLF 2023 |  | -100,00 % |  | 286 909 638 | -78,65 % |  |
 | + | Prévision indicative 2024 |  |  |  | 32 029 002 | -88,84 % |  |
 | + | Prévision indicative 2025 |  |  |  | 1 300 000 | -95,94 % |  |
-| › Titre 7 – Dépenses d’opérations financières | LFI 2022 | 83 090 795 | -100,00 % |  | 83 090 795 | -100,00 % |  |
+| › Titre 7 – Dépenses d’opérations financières | LFI 2022 | 83 090 795 |  |  | 83 090 795 |  |  |
+| + | PLF 2023 |  | -100,00 % |  |  | -100,00 % |  |
 | 364 – Cohésion | LFI 2022 | 825 010 205 |  |  | 4 546 356 265 |  |  |
 | + | PLF 2023 |  | -100,00 % |  | 460 689 628 | -89,87 % |  |
 | + | Prévision indicative 2024 |  |  |  | 205 620 000 | -55,37 % |  |
 | + | Prévision indicative 2025 |  |  |  | 86 460 000 | -57,95 % |  |
-| › Titre 2 – Dépenses de personnel | LFI 2022 | 45 255 988 | -100,00 % |  | 45 255 988 | -100,00 % |  |
-| › Titre 3 – Dépenses de fonctionnement | LFI 2022 | 175 000 000 | -100,00 % |  | 461 000 000 | -100,00 % |  |
+| › Titre 2 – Dépenses de personnel | LFI 2022 | 45 255 988 |  |  | 45 255 988 |  |  |
+| + | PLF 2023 |  | -100,00 % |  |  | -100,00 % |  |
+| › Titre 3 – Dépenses de fonctionnement | LFI 2022 | 175 000 000 |  |  | 461 000 000 |  |  |
+| + | PLF 2023 |  | -100,00 % |  |  | -100,00 % |  |
 | › Titre 6 – Dépenses d’intervention | LFI 2022 | 604 754 217 |  |  | 4 040 100 277 |  |  |
 | + | PLF 2023 |  | -100,00 % |  | 460 689 628 | -88,60 % |  |
 | + | Prévision indicative 2024 |  |  |  | 205 620 000 | -55,37 % |  |

@@ -894,13 +894,13 @@ En effet, les travaux de déploiement et de maintenance des radars s'effectuent 
 
 #### ACTION 01 – Dispositifs de contrôle
 
-<!-- tableau id=p030-t213 pages=30 -->
+<!-- tableau id=p030-t213 pages=30 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 01 – Dispositifs de contrôle
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 – Dispositifs de contrôle |  | 186 948 208 | 186 948 208 |  | 186 948 208 | 186 948 208 |
-|  |  | 201 644 571 | 201 644 571 |  | 194 497 188 | 194 497 188 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Dispositifs de contrôle | Prévision LFI y.c. FdC et AdP |  | 186 948 208 | 186 948 208 |  | 186 948 208 | 186 948 208 |
+| + | Réalisation |  | 201 644 571 | 201 644 571 |  | 194 497 188 | 194 497 188 |
 <!-- /tableau -->
 
 Les données ci-dessus ne tiennent pas compte des erreurs d’imputation comptable commises en gestion 2021, ni de l’impact des retraits d’AE opérés après clôture d’engagements juridiques antérieurs à 2021. Après corrections, le montant des dépenses relevant en réalité de l’action 01 est de 204,40 M€ en AE et de 193,82 M€ en CP.
@@ -1115,13 +1115,13 @@ Les dépenses d’intervention relevant, en 2021, de l’action 01 s'élèvent �
 
 #### ACTION 02 – Centre national de traitement
 
-<!-- tableau id=p034-t482 pages=34 -->
+<!-- tableau id=p034-t482 pages=34 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 02 – Centre national de traitement
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 02 – Centre national de traitement |  | 92 000 000 | 92 000 000 |  | 92 000 000 | 92 000 000 |
-|  |  | 73 600 000 | 73 600 000 |  | 73 638 641 | 73 638 641 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 02 – Centre national de traitement | Prévision LFI y.c. FdC et AdP |  | 92 000 000 | 92 000 000 |  | 92 000 000 | 92 000 000 |
+| + | Réalisation |  | 73 600 000 | 73 600 000 |  | 73 638 641 | 73 638 641 |
 <!-- /tableau -->
 
 Les données ci-dessus ne tiennent pas compte des erreurs d’imputation comptable commises en gestion 2021. Après corrections, le montant des dépenses relevant en réalité de l’action 01 est de 73,60 M€ en AE et en CP.
@@ -1164,13 +1164,13 @@ Une dotation en fonds propres de 15 M€ a été versée à l’ANTAI à ce tit
 
 #### ACTION 03 – Soutien au programme
 
-<!-- tableau id=p035-t657 pages=35 -->
+<!-- tableau id=p035-t657 pages=35 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 03 – Soutien au programme
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 03 – Soutien au programme |  | 17 950 000 | 17 950 000 |  | 17 950 000 | 17 950 000 |
-|  |  | 17 432 043 | 17 432 043 |  | 16 683 836 | 16 683 836 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 03 – Soutien au programme | Prévision LFI y.c. FdC et AdP |  | 17 950 000 | 17 950 000 |  | 17 950 000 | 17 950 000 |
+| + | Réalisation |  | 17 432 043 | 17 432 043 |  | 16 683 836 | 16 683 836 |
 <!-- /tableau -->
 
 Les données ci-dessus ne tiennent pas compte des erreurs d’imputation et de l’impact des retraits d’AE opérés après clôture d’engagements juridiques antérieurs à 2021.
@@ -1483,34 +1483,32 @@ Depuis fin 2017, les outils de verbalisation ont été remplacés progressivemen
 
 ##### 2021 / AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p046-t263 pages=46 -->
+<!-- tableau id=p046-t263 pages=46 lignes="Prévision LFI 2021|Consommation 2021" -->
 2021 / AUTORISATIONS D'ENGAGEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2021 Consommation 2021 | Titre 3 Dépenses de fonctionnement | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FdC et AdP prévus en LFI |
-| --- | --- | --- | --- | --- |
-| 01 – Déploiement du procès-verbal électronique | 25 200 000 | 1 000 000 | 26 200 000 | 26 200 000 |
-|  | 25 200 000 | 1 000 000 | 26 200 000 |  |
-| Total des AE prévues en LFI | 25 200 000 | 1 000 000 | 26 200 000 | 26 200 000 |
-| Ouvertures / annulations par FdC et AdP |  |  |  |  |
-| Ouvertures / annulations hors FdC et AdP |  |  |  |  |
-| Total des AE ouvertes 26 200 000 (hors titre 2) |  |  | 26 200 000 |  |
-| Total des AE consommées | 25 200 000 | 1 000 000 | 26 200 000 |  |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FdC et AdP prévus en LFI |
+| --- | --- | --- | --- | --- | --- |
+| 01 – Déploiement du procès-verbal électronique | Prévision LFI 2021 | 25 200 000 | 1 000 000 | 26 200 000 | 26 200 000 |
+| + | Consommation 2021 | 25 200 000 | 1 000 000 | 26 200 000 |  |
+| Total des AE prévues en LFI |  | 25 200 000 | 1 000 000 | 26 200 000 | 26 200 000 |
+| Ouvertures / annulations par FdC et AdP Ouvertures / annulations hors FdC et AdP |  |  |  |  |  |
+| Total des AE ouvertes 26 200 000 (hors titre 2) |  |  |  | 26 200 000 |  |
+| Total des AE consommées |  | 25 200 000 | 1 000 000 | 26 200 000 |  |
 <!-- /tableau -->
 
 ##### 2021 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p046-t451 pages=46 -->
+<!-- tableau id=p046-t451 pages=46 lignes="Prévision LFI 2021|Consommation 2021" -->
 2021 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2021 Consommation 2021 | Titre 3 Dépenses de fonctionnement | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FdC et AdP prévus en LFI |
-| --- | --- | --- | --- | --- |
-| 01 – Déploiement du procès-verbal électronique | 25 200 000 | 1 000 000 | 26 200 000 | 26 200 000 |
-|  | 25 200 000 | 1 000 000 | 26 200 000 |  |
-| Total des CP prévus en LFI | 25 200 000 | 1 000 000 | 26 200 000 | 26 200 000 |
-| Ouvertures / annulations par FdC et AdP |  |  |  |  |
-| Ouvertures / annulations hors FdC et AdP |  |  |  |  |
-| Total des CP ouverts 26 200 000 (hors titre 2) |  |  | 26 200 000 |  |
-| Total des CP consommés | 25 200 000 | 1 000 000 | 26 200 000 |  |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FdC et AdP prévus en LFI |
+| --- | --- | --- | --- | --- | --- |
+| 01 – Déploiement du procès-verbal électronique | Prévision LFI 2021 | 25 200 000 | 1 000 000 | 26 200 000 | 26 200 000 |
+| + | Consommation 2021 | 25 200 000 | 1 000 000 | 26 200 000 |  |
+| Total des CP prévus en LFI |  | 25 200 000 | 1 000 000 | 26 200 000 | 26 200 000 |
+| Ouvertures / annulations par FdC et AdP Ouvertures / annulations hors FdC et AdP |  |  |  |  |  |
+| Total des CP ouverts 26 200 000 (hors titre 2) |  |  |  | 26 200 000 |  |
+| Total des CP consommés |  | 25 200 000 | 1 000 000 | 26 200 000 |  |
 <!-- /tableau -->
 
 <!-- p. 47 -->
@@ -1520,28 +1518,28 @@ Depuis fin 2017, les outils de verbalisation ont été remplacés progressivemen
 
 ##### 2020 / AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p047-t259 pages=47 -->
+<!-- tableau id=p047-t259 pages=47 lignes="Prévision LFI 2020|Consommation 2020" -->
 2020 / AUTORISATIONS D'ENGAGEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2020 Consommation 2020 | Titre 3 Dépenses de fonctionnement | Titre 7 Dépenses d’opérations financières | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
-| --- | --- | --- | --- | --- |
-| 01 – Déploiement du procès-verbal électronique | 25 200 000 | 1 000 000 | 26 200 000 | 26 200 000 |
-|  | 25 200 000 | 1 000 000 |  | 26 200 000 |
-| Total des AE prévues en LFI 25 200 000 1 000 000 |  |  | 26 200 000 | 26 200 000 |
-| Total des AE consommées 25 200 000 1 000 000 |  |  |  | 26 200 000 |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 7 Dépenses d’opérations financières | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
+| --- | --- | --- | --- | --- | --- |
+| 01 – Déploiement du procès-verbal électronique | Prévision LFI 2020 | 25 200 000 | 1 000 000 | 26 200 000 | 26 200 000 |
+| + | Consommation 2020 | 25 200 000 | 1 000 000 |  | 26 200 000 |
+| Total des AE prévues en LFI 25 200 000 1 000 000 |  |  |  | 26 200 000 | 26 200 000 |
+| Total des AE consommées 25 200 000 1 000 000 |  |  |  |  | 26 200 000 |
 <!-- /tableau -->
 
 ##### 2020 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p047-t407 pages=47 -->
+<!-- tableau id=p047-t407 pages=47 lignes="Prévision LFI 2020|Consommation 2020" -->
 2020 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2020 Consommation 2020 | Titre 3 Dépenses de fonctionnement | Titre 7 Dépenses d’opérations financières | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
-| --- | --- | --- | --- | --- |
-| 01 – Déploiement du procès-verbal électronique | 25 200 000 | 1 000 000 | 26 200 000 | 26 200 000 |
-|  | 25 200 000 | 1 000 000 |  | 26 200 000 |
-| Total des CP prévus en LFI 25 200 000 1 000 000 |  |  | 26 200 000 | 26 200 000 |
-| Total des CP consommés 25 200 000 1 000 000 |  |  |  | 26 200 000 |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 7 Dépenses d’opérations financières | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
+| --- | --- | --- | --- | --- | --- |
+| 01 – Déploiement du procès-verbal électronique | Prévision LFI 2020 | 25 200 000 | 1 000 000 | 26 200 000 | 26 200 000 |
+| + | Consommation 2020 | 25 200 000 | 1 000 000 |  | 26 200 000 |
+| Total des CP prévus en LFI 25 200 000 1 000 000 |  |  |  | 26 200 000 | 26 200 000 |
+| Total des CP consommés 25 200 000 1 000 000 |  |  |  |  | 26 200 000 |
 <!-- /tableau -->
 
 ##### PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -2059,7 +2057,7 @@ Au 31 décembre 2021, la consommation du plafond d’emplois de l’ANTAI s’é
 
 # PGM 754
 
-PROGRAMME 754 : Contribution à l'équipement des collectivités territoriales pour l'amélioration des transports en commun, de la sécurité et de la circulation routières
+# PROGRAMME 754 : Contribution à l'équipement des collectivités territoriales pour l'amélioration des transports en commun, de la sécurité et de la circulation routières
 
 <!-- p. 62 -->
 <!-- entete-page: 62 Contribution à l'équipement des collectivités territoriales pour l'amélioration des transports en commun, de la sécurité et de la circulation routières Programme n° 754 Bilan stratégique PLR 2021 -->
@@ -2420,34 +2418,34 @@ L'exécution 2021 du P755 s'établit à 459 M€, pour un disponible de 465 M�
 
 ##### 2021 / AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p075-t263 pages=75 -->
+<!-- tableau id=p075-t263 pages=75 lignes="Prévision LFI 2021|Consommation 2021" -->
 2021 / AUTORISATIONS D'ENGAGEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2021 Consommation 2021 | Titre 3 Dépenses de fonctionnement | Total | Total y.c. FdC et AdP prévus en LFI |
-| --- | --- | --- | --- |
-| 01 – Désendettement de l'État | 606 524 312 | 606 524 312 | 606 524 312 |
-|  | 458 946 092 | 458 946 092 |  |
-| Total des AE prévues en LFI | 606 524 312 | 606 524 312 | 606 524 312 |
-| Ouvertures / annulations par FdC et AdP |  |  |  |
-| Ouvertures / annulations hors FdC et AdP | -117 486 219 | -117 486 219 |  |
-| Total des AE ouvertes | 489 038 093 | 489 038 093 |  |
-| Total des AE consommées | 458 946 092 | 458 946 092 |  |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 3 Dépenses de fonctionnement | Total | Total y.c. FdC et AdP prévus en LFI |
+| --- | --- | --- | --- | --- |
+| 01 – Désendettement de l'État | Prévision LFI 2021 | 606 524 312 | 606 524 312 | 606 524 312 |
+| + | Consommation 2021 | 458 946 092 | 458 946 092 |  |
+| Total des AE prévues en LFI |  | 606 524 312 | 606 524 312 | 606 524 312 |
+| Ouvertures / annulations par FdC et AdP |  |  |  |  |
+| Ouvertures / annulations hors FdC et AdP |  | -117 486 219 | -117 486 219 |  |
+| Total des AE ouvertes |  | 489 038 093 | 489 038 093 |  |
+| Total des AE consommées |  | 458 946 092 | 458 946 092 |  |
 <!-- /tableau -->
 
 ##### 2021 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p075-t451 pages=75 -->
+<!-- tableau id=p075-t451 pages=75 lignes="Prévision LFI 2021|Consommation 2021" -->
 2021 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2021 Consommation 2021 | Titre 3 Dépenses de fonctionnement | Total | Total y.c. FdC et AdP prévus en LFI |
-| --- | --- | --- | --- |
-| 01 – Désendettement de l'État | 606 524 312 | 606 524 312 | 606 524 312 |
-|  | 458 946 092 | 458 946 092 |  |
-| Total des CP prévus en LFI | 606 524 312 | 606 524 312 | 606 524 312 |
-| Ouvertures / annulations par FdC et AdP |  |  |  |
-| Ouvertures / annulations hors FdC et AdP | -117 486 219 | -117 486 219 |  |
-| Total des CP ouverts | 489 038 093 | 489 038 093 |  |
-| Total des CP consommés | 458 946 092 | 458 946 092 |  |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 3 Dépenses de fonctionnement | Total | Total y.c. FdC et AdP prévus en LFI |
+| --- | --- | --- | --- | --- |
+| 01 – Désendettement de l'État | Prévision LFI 2021 | 606 524 312 | 606 524 312 | 606 524 312 |
+| + | Consommation 2021 | 458 946 092 | 458 946 092 |  |
+| Total des CP prévus en LFI |  | 606 524 312 | 606 524 312 | 606 524 312 |
+| Ouvertures / annulations par FdC et AdP |  |  |  |  |
+| Ouvertures / annulations hors FdC et AdP |  | -117 486 219 | -117 486 219 |  |
+| Total des CP ouverts |  | 489 038 093 | 489 038 093 |  |
+| Total des CP consommés |  | 458 946 092 | 458 946 092 |  |
 <!-- /tableau -->
 
 <!-- p. 76 -->
@@ -2457,28 +2455,28 @@ L'exécution 2021 du P755 s'établit à 459 M€, pour un disponible de 465 M�
 
 ##### 2020 / AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p076-t259 pages=76 -->
+<!-- tableau id=p076-t259 pages=76 lignes="Prévision LFI 2020|Consommation 2020" -->
 2020 / AUTORISATIONS D'ENGAGEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2020 Consommation 2020 | Titre 3 Dépenses de fonctionnement | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
-| --- | --- | --- | --- |
-| 01 – Désendettement de l'État | 586 439 892 | 586 439 892 | 586 439 892 |
-|  | 342 695 872 |  | 342 695 872 |
-| Total des AE prévues en LFI 586 439 892 |  | 586 439 892 | 586 439 892 |
-| Total des AE consommées 342 695 872 |  |  | 342 695 872 |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 3 Dépenses de fonctionnement | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
+| --- | --- | --- | --- | --- |
+| 01 – Désendettement de l'État | Prévision LFI 2020 | 586 439 892 | 586 439 892 | 586 439 892 |
+| + | Consommation 2020 | 342 695 872 |  | 342 695 872 |
+| Total des AE prévues en LFI 586 439 892 |  |  | 586 439 892 | 586 439 892 |
+| Total des AE consommées 342 695 872 |  |  |  | 342 695 872 |
 <!-- /tableau -->
 
 ##### 2020 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p076-t407 pages=76 -->
+<!-- tableau id=p076-t407 pages=76 lignes="Prévision LFI 2020|Consommation 2020" -->
 2020 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2020 Consommation 2020 | Titre 3 Dépenses de fonctionnement | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
-| --- | --- | --- | --- |
-| 01 – Désendettement de l'État | 586 439 892 | 586 439 892 | 586 439 892 |
-|  | 342 695 872 |  | 342 695 872 |
-| Total des CP prévus en LFI 586 439 892 |  | 586 439 892 | 586 439 892 |
-| Total des CP consommés 342 695 872 |  |  | 342 695 872 |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 3 Dépenses de fonctionnement | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
+| --- | --- | --- | --- | --- |
+| 01 – Désendettement de l'État | Prévision LFI 2020 | 586 439 892 | 586 439 892 | 586 439 892 |
+| + | Consommation 2020 | 342 695 872 |  | 342 695 872 |
+| Total des CP prévus en LFI 586 439 892 |  |  | 586 439 892 | 586 439 892 |
+| Total des CP consommés 342 695 872 |  |  |  | 342 695 872 |
 <!-- /tableau -->
 
 ##### PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -2532,18 +2530,18 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 ##### ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
 
-<!-- tableau id=p078-t258 pages=78 -->
+<!-- tableau id=p078-t258 pages=78 lignes="Prévision LFI|Consommation" -->
 ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI Consommation | Autorisations d'engagement › Titre 2 * Dépenses de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total y.c. FdC et AdP | Crédits de paiement › Titre 2 * Dépenses de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total y.c. FdC et AdP |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 – Désendettement de l'État |  | 606 524 312 | 606 524 312 |  | 606 524 312 | 606 524 312 |
-|  |  | 458 946 092 | 458 946 092 |  | 458 946 092 | 458 946 092 |
-| Total des crédits prévus en LFI * | 0 | 606 524 312 | 606 524 312 | 0 | 606 524 312 | 606 524 312 |
-| Ouvertures / annulations y.c. FdC et AdP |  | -117 486 219 | -117 486 219 |  | -117 486 219 | -117 486 219 |
-| Total des crédits ouverts | 0 | 489 038 093 | 489 038 093 | 0 | 489 038 093 | 489 038 093 |
-| Total des crédits consommés | 0 | 458 946 092 | 458 946 092 | 0 | 458 946 092 | 458 946 092 |
-| Crédits ouverts - crédits consommés |  | \+30 092 001 | \+30 092 001 |  | \+30 092 001 | \+30 092 001 |
+| Numéro et intitulé de l'action ou de la sous-action |  | Autorisations d'engagement › Titre 2 * Dépenses de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total y.c. FdC et AdP | Crédits de paiement › Titre 2 * Dépenses de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total y.c. FdC et AdP |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Désendettement de l'État | Prévision LFI |  | 606 524 312 | 606 524 312 |  | 606 524 312 | 606 524 312 |
+| + | Consommation |  | 458 946 092 | 458 946 092 |  | 458 946 092 | 458 946 092 |
+| Total des crédits prévus en LFI * |  | 0 | 606 524 312 | 606 524 312 | 0 | 606 524 312 | 606 524 312 |
+| Ouvertures / annulations y.c. FdC et AdP |  |  | -117 486 219 | -117 486 219 |  | -117 486 219 | -117 486 219 |
+| Total des crédits ouverts |  | 0 | 489 038 093 | 489 038 093 | 0 | 489 038 093 | 489 038 093 |
+| Total des crédits consommés |  | 0 | 458 946 092 | 458 946 092 | 0 | 458 946 092 | 458 946 092 |
+| Crédits ouverts - crédits consommés |  |  | \+30 092 001 | \+30 092 001 |  | \+30 092 001 | \+30 092 001 |
 
 * hors FdC et AdP pour les montants de la LFI
 <!-- /tableau -->
@@ -2609,13 +2607,13 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 *
 
 #### ACTION 01 – Désendettement de l'État
 
-<!-- tableau id=p080-t213 pages=80 -->
+<!-- tableau id=p080-t213 pages=80 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 ACTION 01 – Désendettement de l'État
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 – Désendettement de l'État |  | 606 524 312 | 606 524 312 |  | 606 524 312 | 606 524 312 |
-|  |  | 458 946 092 | 458 946 092 |  | 458 946 092 | 458 946 092 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Désendettement de l'État | Prévision LFI y.c. FdC et AdP |  | 606 524 312 | 606 524 312 |  | 606 524 312 | 606 524 312 |
+| + | Réalisation |  | 458 946 092 | 458 946 092 |  | 458 946 092 | 458 946 092 |
 <!-- /tableau -->
 
 ##### ÉLÉMENTS DE LA DÉPENSE PAR NATURE

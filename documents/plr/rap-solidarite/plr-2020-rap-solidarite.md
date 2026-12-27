@@ -1055,23 +1055,23 @@ Le financement sous forme de dotation globale permet donc, grâce à la mise en 
 
 ### 2019 / AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p031-t500 pages=31 -->
+<!-- tableau id=p031-t500 pages=31 lignes="Prévision LFI 2019|Consommation 2019" -->
 2019 / AUTORISATIONS D'ENGAGEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2019 Consommation 2019 | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
-| --- | --- | --- | --- | --- | --- |
-| 11 – Prime d'activité et autres dispositifs 9 435 152 823 10 223 538 087 |  |  |  | 9 435 152 823 | 9 435 152 823 10 223 538 087 |
-| 13 – Ingénierie, outils de la gouvernance et expérimentations 676 511 622 054 531 740 |  |  |  | 676 511 | 676 511 1 153 794 |
-| 14 – Aide alimentaire 2 167 288 49 391 278 5 667 253 53 397 525 |  |  |  | 51 558 566 | 51 558 566 59 064 778 |
-| 15 – Qualification en travail social 1 947 603 2 353 424 1 358 250 1 937 865 2 320 070 1 114 360 |  |  |  | 5 659 277 | 5 659 277 5 372 294 |
-| 16 – Protection juridique des majeurs 666 794 716 280 219 667 009 420 |  |  |  | 666 794 716 | 666 794 716 667 289 639 |
-| 17 – Protection et accompagnement des enfants, des jeunes 2 312 877 153 789 078 et des familles vulnérables 2 680 988 138 677 154 |  |  |  | 156 101 955 | 156 101 955 141 358 142 |
-| 18 – Aide à la réinsertion familiale et sociale des anciens 200 000 migrants dans leur pays d'origine (ARFS) 3 932 131 068 |  |  |  | 200 000 | 200 000 135 000 |
-| 19 – Stratégie interministérielle de Prévention et de Lutte 2 000 000 149 000 000 contre la Pauvreté des Enfants et des Jeunes 829 743 143 024 808 |  |  |  | 151 000 000 | 151 000 000 143 854 550 |
-| 20 – Aide exceptionnelle de solidarité |  |  |  | 0 | 0 |
-|  |  |  |  |  | 0 |
-| Total des AE prévues en LFI 1 947 603 8 833 589 10 456 362 656 |  |  |  | 10 467 143 848 | 10 467 143 848 |
-| Total des AE consommées 1 937 865 12 404 260 11 227 424 160 |  |  |  |  | 11 241 766 285 |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
+| --- | --- | --- | --- | --- | --- | --- |
+| 11 – Prime d'activité et autres dispositifs 9 435 152 823 10 223 538 087 |  |  |  |  | 9 435 152 823 | 9 435 152 823 10 223 538 087 |
+| 13 – Ingénierie, outils de la gouvernance et expérimentations 676 511 622 054 531 740 |  |  |  |  | 676 511 | 676 511 1 153 794 |
+| 14 – Aide alimentaire 2 167 288 49 391 278 5 667 253 53 397 525 |  |  |  |  | 51 558 566 | 51 558 566 59 064 778 |
+| 15 – Qualification en travail social 1 947 603 2 353 424 1 358 250 1 937 865 2 320 070 1 114 360 |  |  |  |  | 5 659 277 | 5 659 277 5 372 294 |
+| 16 – Protection juridique des majeurs 666 794 716 280 219 667 009 420 |  |  |  |  | 666 794 716 | 666 794 716 667 289 639 |
+| 17 – Protection et accompagnement des enfants, des jeunes 2 312 877 153 789 078 et des familles vulnérables 2 680 988 138 677 154 |  |  |  |  | 156 101 955 | 156 101 955 141 358 142 |
+| 18 – Aide à la réinsertion familiale et sociale des anciens 200 000 migrants dans leur pays d'origine (ARFS) 3 932 131 068 |  |  |  |  | 200 000 | 200 000 135 000 |
+| 19 – Stratégie interministérielle de Prévention et de Lutte 2 000 000 149 000 000 contre la Pauvreté des Enfants et des Jeunes 829 743 143 024 808 |  |  |  |  | 151 000 000 | 151 000 000 143 854 550 |
+| 20 – Aide exceptionnelle de solidarité | Prévision LFI 2019 |  |  |  | 0 | 0 |
+| + | Consommation 2019 |  |  |  |  | 0 |
+| Total des AE prévues en LFI 1 947 603 8 833 589 10 456 362 656 |  |  |  |  | 10 467 143 848 | 10 467 143 848 |
+| Total des AE consommées 1 937 865 12 404 260 11 227 424 160 |  |  |  |  |  | 11 241 766 285 |
 <!-- /tableau -->
 
 <!-- p. 32 -->
@@ -1079,23 +1079,23 @@ Le financement sous forme de dotation globale permet donc, grâce à la mise en 
 
 ### 2019 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p032-t136 pages=32 -->
+<!-- tableau id=p032-t136 pages=32 lignes="Prévision LFI 2019|Consommation 2019" -->
 2019 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2019 Consommation 2019 | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
-| --- | --- | --- | --- | --- | --- |
-| 11 – Prime d'activité et autres dispositifs 9 435 152 823 10 223 538 087 |  |  |  | 9 435 152 823 | 9 435 152 823 10 223 538 087 |
-| 13 – Ingénierie, outils de la gouvernance et expérimentations 676 511 424 666 531 740 |  |  |  | 676 511 | 676 511 956 406 |
-| 14 – Aide alimentaire 2 167 288 49 391 278 6 251 646 52 423 389 |  |  |  | 51 558 566 | 51 558 566 58 675 034 |
-| 15 – Qualification en travail social 1 947 603 2 353 424 1 358 250 1 937 865 2 320 070 1 114 360 |  |  |  | 5 659 277 | 5 659 277 5 372 294 |
-| 16 – Protection juridique des majeurs 666 794 716 280 219 666 286 235 |  |  |  | 666 794 716 | 666 794 716 666 566 454 |
-| 17 – Protection et accompagnement des enfants, des jeunes 2 312 877 153 789 078 et des familles vulnérables 2 208 902 138 677 154 |  |  |  | 156 101 955 | 156 101 955 140 886 056 |
-| 18 – Aide à la réinsertion familiale et sociale des anciens 200 000 migrants dans leur pays d'origine (ARFS) 3 932 131 068 |  |  |  | 200 000 | 200 000 135 000 |
-| 19 – Stratégie interministérielle de Prévention et de Lutte 2 000 000 149 000 000 contre la Pauvreté des Enfants et des Jeunes 408 338 142 683 668 |  |  |  | 151 000 000 | 151 000 000 143 092 006 |
-| 20 – Aide exceptionnelle de solidarité |  |  |  | 0 | 0 |
-|  |  |  |  |  | 0 |
-| Total des CP prévus en LFI 1 947 603 8 833 589 10 456 362 656 |  |  |  | 10 467 143 848 | 10 467 143 848 |
-| Total des CP consommés 1 937 865 11 897 773 11 225 385 699 |  |  |  |  | 11 239 221 338 |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
+| --- | --- | --- | --- | --- | --- | --- |
+| 11 – Prime d'activité et autres dispositifs 9 435 152 823 10 223 538 087 |  |  |  |  | 9 435 152 823 | 9 435 152 823 10 223 538 087 |
+| 13 – Ingénierie, outils de la gouvernance et expérimentations 676 511 424 666 531 740 |  |  |  |  | 676 511 | 676 511 956 406 |
+| 14 – Aide alimentaire 2 167 288 49 391 278 6 251 646 52 423 389 |  |  |  |  | 51 558 566 | 51 558 566 58 675 034 |
+| 15 – Qualification en travail social 1 947 603 2 353 424 1 358 250 1 937 865 2 320 070 1 114 360 |  |  |  |  | 5 659 277 | 5 659 277 5 372 294 |
+| 16 – Protection juridique des majeurs 666 794 716 280 219 666 286 235 |  |  |  |  | 666 794 716 | 666 794 716 666 566 454 |
+| 17 – Protection et accompagnement des enfants, des jeunes 2 312 877 153 789 078 et des familles vulnérables 2 208 902 138 677 154 |  |  |  |  | 156 101 955 | 156 101 955 140 886 056 |
+| 18 – Aide à la réinsertion familiale et sociale des anciens 200 000 migrants dans leur pays d'origine (ARFS) 3 932 131 068 |  |  |  |  | 200 000 | 200 000 135 000 |
+| 19 – Stratégie interministérielle de Prévention et de Lutte 2 000 000 149 000 000 contre la Pauvreté des Enfants et des Jeunes 408 338 142 683 668 |  |  |  |  | 151 000 000 | 151 000 000 143 092 006 |
+| 20 – Aide exceptionnelle de solidarité | Prévision LFI 2019 |  |  |  | 0 | 0 |
+| + | Consommation 2019 |  |  |  |  | 0 |
+| Total des CP prévus en LFI 1 947 603 8 833 589 10 456 362 656 |  |  |  |  | 10 467 143 848 | 10 467 143 848 |
+| Total des CP consommés 1 937 865 11 897 773 11 225 385 699 |  |  |  |  |  | 11 239 221 338 |
 <!-- /tableau -->
 
 ### PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -1678,13 +1678,13 @@ L’association SIEL Bleu, qui accompagne les publics les plus fragiles, a propo
 
 ### 14 – Aide alimentaire
 
-<!-- tableau id=p047-t660 pages=47 -->
+<!-- tableau id=p047-t660 pages=47 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 14 – Aide alimentaire
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 14 – Aide alimentaire |  | 72 645 438 | 72 645 438 |  | 72 645 438 | 72 645 438 |
-|  |  | 170 898 197 | 170 898 197 |  | 169 988 475 | 169 988 475 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 14 – Aide alimentaire | Prévision LFI y.c. FdC et AdP |  | 72 645 438 | 72 645 438 |  | 72 645 438 | 72 645 438 |
+| + | Réalisation |  | 170 898 197 | 170 898 197 |  | 169 988 475 | 169 988 475 |
 <!-- /tableau -->
 
 Le programme 304 « inclusion sociale et protection des personnes » est l’un des outils financiers permettant de déployer la politique de lutte contre la précarité alimentaire au plus près des territoires.
@@ -1871,13 +1871,13 @@ Un montant de 3 307 389 € a été versé à FranceAgrimer, décomposé comm
 
 ### 15 – Qualification en travail social
 
-<!-- tableau id=p052-t395 pages=52 -->
+<!-- tableau id=p052-t395 pages=52 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 15 – Qualification en travail social
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 15 – Qualification en travail social | 1 947 603 | 3 318 882 | 5 266 485 | 1 947 603 | 3 318 882 | 5 266 485 |
-|  | 1 091 724 | 2 649 039 | 3 740 763 | 1 091 724 | 2 642 763 | 3 734 487 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 15 – Qualification en travail social | Prévision LFI y.c. FdC et AdP | 1 947 603 | 3 318 882 | 5 266 485 | 1 947 603 | 3 318 882 | 5 266 485 |
+| + | Réalisation | 1 091 724 | 2 649 039 | 3 740 763 | 1 091 724 | 2 642 763 | 3 734 487 |
 <!-- /tableau -->
 
 La qualification en travail social recouvre des actions de développement des ressources pédagogiques nationales et d’appui au développement de l’emploi social, qui se déclinent au niveau national et au niveau régional, par l’intermédiaire des services déconcentrés.
@@ -1941,13 +1941,13 @@ Les crédits exécutés ont permis le financement d’actions locales d’appui 
 
 ### 16 – Protection juridique des majeurs
 
-<!-- tableau id=p054-t164 pages=54 -->
+<!-- tableau id=p054-t164 pages=54 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 16 – Protection juridique des majeurs
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 16 – Protection juridique des majeurs |  | 688 446 627 | 688 446 627 |  | 688 446 627 | 688 446 627 |
-|  |  | 700 886 319 | 700 886 319 |  | 701 609 600 | 701 609 600 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 16 – Protection juridique des majeurs | Prévision LFI y.c. FdC et AdP |  | 688 446 627 | 688 446 627 |  | 688 446 627 | 688 446 627 |
+| + | Réalisation |  | 700 886 319 | 700 886 319 |  | 701 609 600 | 701 609 600 |
 <!-- /tableau -->
 
 Les crédits de l’action 16 concourent au financement des services mandataires judiciaires à la protection des majeurs et des mandataires exerçant à titre individuel.
@@ -2363,13 +2363,13 @@ Enfin, dans le cadre du programme 304 comme dans d’autres programmes budgétai
 
 ### 20 – Aide exceptionnelle de solidarité
 
-<!-- tableau id=p064-t576 pages=64 -->
+<!-- tableau id=p064-t576 pages=64 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 20 – Aide exceptionnelle de solidarité
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 20 – Aide exceptionnelle de solidarité |  |  | 0 |  |  | 0 |
-|  |  | 2 017 691 459 | 2 017 691 459 |  | 2 017 691 459 | 2 017 691 459 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 20 – Aide exceptionnelle de solidarité | Prévision LFI y.c. FdC et AdP |  |  | 0 |  |  | 0 |
+| + | Réalisation |  | 2 017 691 459 | 2 017 691 459 |  | 2 017 691 459 | 2 017 691 459 |
 <!-- /tableau -->
 
 La crise sanitaire a eu des conséquences significatives sur le pouvoir d’achat des personnes les plus précaires. Des aides exceptionnelles de solidarité (AES) ont été versées suite aux mesures de confinement (printemps et fin d’année) afin notamment de soutenir les personnes privées des réseaux d’entraide habituels, formels et informels, et de compenser pour partie l’augmentation des frais des familles (nourriture, énergie) liés à la fermeture des écoles et des cantines. Ces crédits ont été votés en lois de finances rectificatives.
@@ -4638,13 +4638,13 @@ L’utilisation de ces crédits a été la suivante :
 
 ### 22 – Partenariats et innovations
 
-<!-- tableau id=p133-t304 pages=133 -->
+<!-- tableau id=p133-t304 pages=133 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 22 – Partenariats et innovations
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 22 – Partenariats et innovations |  | 5 899 426 | 5 899 426 |  | 5 899 426 | 5 899 426 |
-|  |  | 4 664 517 | 4 664 517 |  | 5 139 369 | 5 139 369 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 22 – Partenariats et innovations | Prévision LFI y.c. FdC et AdP |  | 5 899 426 | 5 899 426 |  | 5 899 426 | 5 899 426 |
+| + | Réalisation |  | 4 664 517 | 4 664 517 |  | 5 139 369 | 5 139 369 |
 <!-- /tableau -->
 
 L’action 22 du programme contribue à soutenir les associations, structures et projets favorisant l’innovation, le renouvellement des pratiques et l’émergence des initiatives pour l’égalité entre les femmes et les hommes.
@@ -6321,13 +6321,13 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 *
 
 ### 10 – Fonctionnement des services
 
-<!-- tableau id=p174-t242 pages=174 -->
+<!-- tableau id=p174-t242 pages=174 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 10 – Fonctionnement des services
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 10 – Fonctionnement des services |  | 15 921 745 | 15 921 745 |  | 16 052 054 | 16 052 054 |
-|  |  | 14 277 079 | 14 277 079 |  | 14 584 609 | 14 584 609 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 10 – Fonctionnement des services | Prévision LFI y.c. FdC et AdP |  | 15 921 745 | 15 921 745 |  | 16 052 054 | 16 052 054 |
+| + | Réalisation |  | 14 277 079 | 14 277 079 |  | 14 584 609 | 14 584 609 |
 <!-- /tableau -->
 
 Les dépenses de fonctionnement des services portées par l’action n°10 recouvrent   :
@@ -6491,13 +6491,13 @@ Les dépenses d’intervention se sont élevées sur l’action n°10 à 248 92
 
 ### 11 – Systèmes d'information
 
-<!-- tableau id=p177-t622 pages=177 -->
+<!-- tableau id=p177-t622 pages=177 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 11 – Systèmes d'information
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 11 – Systèmes d'information |  | 48 514 191 | 48 514 191 |  | 48 484 869 | 48 484 869 |
-|  |  | 71 768 513 | 71 768 513 |  | 64 865 841 | 64 865 841 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 11 – Systèmes d'information | Prévision LFI y.c. FdC et AdP |  | 48 514 191 | 48 514 191 |  | 48 484 869 | 48 484 869 |
+| + | Réalisation |  | 71 768 513 | 71 768 513 |  | 64 865 841 | 64 865 841 |
 <!-- /tableau -->
 
 L’action n°11 regroupe les crédits dédiés aux systèmes d’information des ministères sociaux. Dans le détail, les dépenses effectuées recouvrent:
@@ -6608,13 +6608,13 @@ Les dépenses d’intervention sur l’action n° 11 s’élèvent en 2020 à 2 
 
 ### 12 – Affaires immobilières
 
-<!-- tableau id=p180-t178 pages=180 -->
+<!-- tableau id=p180-t178 pages=180 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 12 – Affaires immobilières
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 12 – Affaires immobilières |  | 85 068 348 | 85 068 348 |  | 56 653 593 | 56 653 593 |
-|  |  | 101 243 315 | 101 243 315 |  | 52 569 055 | 52 569 055 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 12 – Affaires immobilières | Prévision LFI y.c. FdC et AdP |  | 85 068 348 | 85 068 348 |  | 56 653 593 | 56 653 593 |
+| + | Réalisation |  | 101 243 315 | 101 243 315 |  | 52 569 055 | 52 569 055 |
 <!-- /tableau -->
 
 L’action n°12 porte l’ensemble des dépenses immobilières de l’administration centrale des secteur solidarités – santé et travail (y compris des cabinets ministériels des ministères sociaux).  Il s’agit des loyers privés, de la maintenance, de la mise en conformité et de la remise en État des locaux, des charges locatives, des taxes, de l’installation d’équipements techniques et des dépenses d’entretien.
@@ -6693,13 +6693,13 @@ Les nouvelles dépenses engagées en 2020 dans ce cadre (1,4 M€ en AE) corres
 
 ### 14 – Communication
 
-<!-- tableau id=p182-t164 pages=182 -->
+<!-- tableau id=p182-t164 pages=182 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 14 – Communication
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 14 – Communication |  | 5 529 562 | 5 529 562 |  | 5 529 562 | 5 529 562 |
-|  |  | 6 085 242 | 6 085 242 |  | 7 143 259 | 7 143 259 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 14 – Communication | Prévision LFI y.c. FdC et AdP |  | 5 529 562 | 5 529 562 |  | 5 529 562 | 5 529 562 |
+| + | Réalisation |  | 6 085 242 | 6 085 242 |  | 7 143 259 | 7 143 259 |
 <!-- /tableau -->
 
 L’action n°14 couvre les dépenses de communication des services de l’administration sanitaire, sociale, du sport, de la jeunesse et de la vie associative. Elles sont effectuées en grande majorité par la Délégation à l’information et à la communication (DICOM) et le bureau de la communication Jeunesse et Sports (BCOMJS) en administration centrale, et de façon résiduelle, par les Directions (régionales) (et ou départementales) de la jeunesse, des sports et de la cohésion sociale (D(R)(D)JSCS)
@@ -6902,13 +6902,13 @@ Le tableau suivant détaille l’ensemble des dépenses d’intervention effectu
 
 ### 16 – Statistiques, études et recherche
 
-<!-- tableau id=p186-t368 pages=186 -->
+<!-- tableau id=p186-t368 pages=186 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 16 – Statistiques, études et recherche
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 16 – Statistiques, études et recherche |  | 9 825 617 | 9 825 617 |  | 9 823 946 | 9 823 946 |
-|  |  | 11 101 278 | 11 101 278 |  | 9 651 564 | 9 651 564 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 16 – Statistiques, études et recherche | Prévision LFI y.c. FdC et AdP |  | 9 825 617 | 9 825 617 |  | 9 823 946 | 9 823 946 |
+| + | Réalisation |  | 11 101 278 | 11 101 278 |  | 9 651 564 | 9 651 564 |
 <!-- /tableau -->
 
 Cette action regroupe les dépenses de production de statistiques, études et recherches de l’administration sanitaire et sociale. Elles sont exécutées par la direction de la recherche, des études, de l’évaluation et des statistiques (DREES) et des directions d’administration centrale du ministère des solidarités et de la santé, ainsi que par les D(R)(D)JSCS.
@@ -7194,13 +7194,13 @@ Constitués des personnels transversaux et de soutien, les effectifs de l’acti
 
 ### 23 – Politique des ressources humaines
 
-<!-- tableau id=p192-t380 pages=192 -->
+<!-- tableau id=p192-t380 pages=192 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 23 – Politique des ressources humaines
 
-| Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| 23 – Politique des ressources humaines |  | 25 703 168 | 25 703 168 |  | 25 744 207 | 25 744 207 |
-|  | 3 627 | 22 398 616 | 22 402 243 | 3 627 | 19 670 787 | 19 674 414 |
+| Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 23 – Politique des ressources humaines | Prévision LFI y.c. FdC et AdP |  | 25 703 168 | 25 703 168 |  | 25 744 207 | 25 744 207 |
+| + | Réalisation | 3 627 | 22 398 616 | 22 402 243 | 3 627 | 19 670 787 | 19 674 414 |
 <!-- /tableau -->
 
 Cette action regroupe l’ensemble des dépenses de personnel, hors masse salariale, suivantes :
@@ -7597,15 +7597,15 @@ AUTORISATIONS BUDGÉTAIRES
 
 ### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p202-t696 pages=202 unite="(en milliers d'euros)" -->
+<!-- tableau id=p202-t696 pages=202 unite="(en milliers d'euros)" lignes="Budget initial|Compte financier *" -->
 DÉPENSES PAR DESTINATION
 
-| Destination Budget initial Compte financier * | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Total | 644 723 | 75 044 | 94 456 | 237 | 242 | 8 389 | 9 432 | 728 394 | 748 853 |
-|  | 652 280 | 87 433 | 89 540 | 1 618 | 1 139 | 13 454 | 11 583 | 754 785 | 754 541 |
-| Total | 644 723 | 75 044 | 94 456 | 237 | 242 | 8 389 | 9 432 | 728 394 | 748 853 |
-|  | 652 280 | 87 433 | 89 540 | 1 618 | 1 139 | 13 454 | 11 583 | 754 785 | 754 541 |
+| Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Total | Budget initial | 644 723 | 75 044 | 94 456 | 237 | 242 | 8 389 | 9 432 | 728 394 | 748 853 |
+| + | Compte financier * | 652 280 | 87 433 | 89 540 | 1 618 | 1 139 | 13 454 | 11 583 | 754 785 | 754 541 |
+| Total | Budget initial | 644 723 | 75 044 | 94 456 | 237 | 242 | 8 389 | 9 432 | 728 394 | 748 853 |
+| + | Compte financier * | 652 280 | 87 433 | 89 540 | 1 618 | 1 139 | 13 454 | 11 583 | 754 785 | 754 541 |
 
 * Étape du processus de validation du compte financier non indiquée
 <!-- /tableau -->

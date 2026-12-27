@@ -15379,15 +15379,15 @@ TABLEAU DE FINANCEMENT ABRÉGÉ
 
 ### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p393-t354 pages=393 unite="(en milliers d'euros)" -->
+<!-- tableau id=p393-t354 pages=393 unite="(en milliers d'euros)" lignes="Budget initial|Compte financier *" -->
 DÉPENSES PAR DESTINATION
 
-| Destination Budget initial Compte financier * | Personnel | Fonctionnement | Intervention | Investissement | Total |
-| --- | --- | --- | --- | --- | --- |
-| Expertises scientifiques | 0 | 2 651 | 2 382 | 75 | 5 108 |
-|  | 0 | 2 645 | 2 273 | 29 | 4 947 |
-| Total | 0 | 2 651 | 2 382 | 75 | 5 108 |
-|  | 0 | 2 645 | 2 273 | 29 | 4 947 |
+| Destination |  | Personnel | Fonctionnement | Intervention | Investissement | Total |
+| --- | --- | --- | --- | --- | --- | --- |
+| Expertises scientifiques | Budget initial | 0 | 2 651 | 2 382 | 75 | 5 108 |
+| + | Compte financier * | 0 | 2 645 | 2 273 | 29 | 4 947 |
+| Total | Budget initial | 0 | 2 651 | 2 382 | 75 | 5 108 |
+| + | Compte financier * | 0 | 2 645 | 2 273 | 29 | 4 947 |
 
 * Voté
 <!-- /tableau -->

@@ -245,26 +245,35 @@ Ces différents résultats devraient être complétés à l’automne par une é
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 362 – Écologie | LFI 2024 |  |  |  | 1 169 075 442 |  |  |
 | + | PLF 2025 |  |  |  | 100 000 000 | -91,45 % |  |
-| 01 – Rénovation énergétique | LFI 2024 |  |  |  | 682 607 086 | -100,00 % |  |
-| 02 – Biodiversité, lutte contre l'artificialisation | LFI 2024 |  |  |  | 29 332 347 | -100,00 % |  |
+| 01 – Rénovation énergétique | LFI 2024 |  |  |  | 682 607 086 |  |  |
+| + | PLF 2025 |  |  |  |  | -100,00 % |  |
+| 02 – Biodiversité, lutte contre l'artificialisation | LFI 2024 |  |  |  | 29 332 347 |  |  |
+| + | PLF 2025 |  |  |  |  | -100,00 % |  |
 | 04 – Économie circulaire et circuits courts | PLF 2025 |  |  |  | 50 000 000 |  |  |
-| 05 – Transition agricole | LFI 2024 |  |  |  | 42 448 788 | -100,00 % |  |
-| 06 – Mer | LFI 2024 |  |  |  | 35 320 000 | -100,00 % |  |
+| 05 – Transition agricole | LFI 2024 |  |  |  | 42 448 788 |  |  |
+| + | PLF 2025 |  |  |  |  | -100,00 % |  |
+| 06 – Mer | LFI 2024 |  |  |  | 35 320 000 |  |  |
+| + | PLF 2025 |  |  |  |  | -100,00 % |  |
 | 07 – Infrastructures et mobilité vertes | LFI 2024 |  |  |  | 246 717 221 |  |  |
 | + | PLF 2025 |  |  |  | 50 000 000 | -79,73 % |  |
-| 08 – Énergies et technologies vertes | LFI 2024 |  |  |  | 67 200 000 | -100,00 % |  |
-| 09 – Dotation régionale d'investissement | LFI 2024 |  |  |  | 65 450 000 | -100,00 % |  |
+| 08 – Énergies et technologies vertes | LFI 2024 |  |  |  | 67 200 000 |  |  |
+| + | PLF 2025 |  |  |  |  | -100,00 % |  |
+| 09 – Dotation régionale d'investissement | LFI 2024 |  |  |  | 65 450 000 |  |  |
+| + | PLF 2025 |  |  |  |  | -100,00 % |  |
 | 363 – Compétitivité | LFI 2024 |  |  |  | 65 985 600 |  |  |
 | + | PLF 2025 |  |  |  | 69 000 000 | \+4,57 % |  |
 | 02 – Souveraineté technologique et résilience | LFI 2024 |  |  |  | 27 400 000 |  |  |
 | + | PLF 2025 |  |  |  | 13 537 336 | -50,59 % |  |
-| 03 – Plan de soutien à l'export | LFI 2024 |  |  |  | 8 000 000 | -100,00 % |  |
+| 03 – Plan de soutien à l'export | LFI 2024 |  |  |  | 8 000 000 |  |  |
+| + | PLF 2025 |  |  |  |  | -100,00 % |  |
 | 04 – Mise à niveau numérique de l'État, des territoires et des entreprises – modernisation des administrations régaliennes | LFI 2024 |  |  |  | 20 585 600 |  |  |
 | + | PLF 2025 |  |  |  | 15 724 552 | -23,61 % |  |
 | 06 – Commandes militaires | LFI 2024 |  |  |  | 10 000 000 |  |  |
 | + | PLF 2025 |  |  |  | 39 738 112 | \+297,38 % |  |
-| 364 – Cohésion | LFI 2024 |  |  |  | 178 900 000 | -100,00 % |  |
-| 07 – Cohésion territoriale | LFI 2024 |  |  |  | 178 900 000 | -100,00 % |  |
+| 364 – Cohésion | LFI 2024 |  |  |  | 178 900 000 |  |  |
+| + | PLF 2025 |  |  |  |  | -100,00 % |  |
+| 07 – Cohésion territoriale | LFI 2024 |  |  |  | 178 900 000 |  |  |
+| + | PLF 2025 |  |  |  |  | -100,00 % |  |
 | Totaux | LFI 2024 |  |  |  | 1 413 961 042 |  |  |
 | + | PLF 2025 |  |  |  | 169 000 000 | -88,05 % |  |
 <!-- /tableau -->

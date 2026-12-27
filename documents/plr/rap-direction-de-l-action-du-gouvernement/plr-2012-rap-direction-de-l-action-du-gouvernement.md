@@ -3187,13 +3187,13 @@ Les travaux de rénovation du musée de l’Ordre de la Libération, qui devaien
 
 ### DÉPENSES 2012 DE L’OPÉRATEUR PAR DESTINATION
 
-<!-- tableau id=p083-t534 pages=83 unite="(en milliers d’euros)" -->
+<!-- tableau id=p083-t534 pages=83 unite="(en milliers d’euros)" lignes=Prévision|Consommation -->
 Avertissement : Les dépenses 2012 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
 
-| Destination Prévision Consommation | Personnel | Fonctionnement | Intervention | Investissement | Total |
-| --- | --- | --- | --- | --- | --- |
-|  | 927 | 346 |  | 1 110 | 2 383 |
-|  | 750 | 275 |  | 143 | 1 168 |
+| Destination |  | Personnel | Fonctionnement | Intervention | Investissement | Total |
+| --- | --- | --- | --- | --- | --- | --- |
+|  | Prévision | 927 | 346 |  | 1 110 | 2 383 |
+| + | Consommation | 750 | 275 |  | 143 | 1 168 |
 <!-- /tableau -->
 
 La différence, au niveau de la catégorie « Fonctionnement », entre le tableau ci-dessus et le compte de résultat, est liée aux amortissements, d’un montant de 20 000 €, non comptabilisés dans le tableau des dépenses par destination.
@@ -3279,13 +3279,13 @@ Tableau de financement abrégé (en milliers d’euros)
 
 ### DÉPENSES 2012 DE L’OPÉRATEUR PAR DESTINATION
 
-<!-- tableau id=p085-t623 pages=85 unite="(en milliers d’euros)" -->
+<!-- tableau id=p085-t623 pages=85 unite="(en milliers d’euros)" lignes=Prévision|Consommation -->
 Avertissement : Les dépenses 2012 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
 
-| Destination Prévision Consommation | Personnel | Fonctionnement | Intervention | Investissement | Total |
-| --- | --- | --- | --- | --- | --- |
-|  |  | 452 |  | 2 | 454 |
-|  |  | 443 |  | 59 | 502 |
+| Destination |  | Personnel | Fonctionnement | Intervention | Investissement | Total |
+| --- | --- | --- | --- | --- | --- | --- |
+|  | Prévision |  | 452 |  | 2 | 454 |
+| + | Consommation |  | 443 |  | 59 | 502 |
 <!-- /tableau -->
 
 Les dépenses correspondent aux frais de déplacement des formateurs, et à leur prise en charge sur les lieux de formation dans la zone des Caraïbes et d'Amérique latine et dans les trois départements français d'Amérique où l'opérateur a pour mission principale de mener des actions de formation de lutte contre les trafics de stupéfiants.
@@ -3741,13 +3741,13 @@ La capacité d’autofinancement est plus élevée dans le compte financier à c
 
 ### DÉPENSES 2012 DE L’OPÉRATEUR PAR DESTINATION
 
-<!-- tableau id=p095-t452 pages=95 unite="(en milliers d’euros)" -->
+<!-- tableau id=p095-t452 pages=95 unite="(en milliers d’euros)" lignes=Prévision|Consommation -->
 Avertissement : Les dépenses 2012 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
 
-| Destination Prévision Consommation | Personnel | Fonctionnement | Intervention | Investissement | Total |
-| --- | --- | --- | --- | --- | --- |
-|  | 2 140 | 1 349 |  | 130 | 3 619 |
-|  | 2 010 | 1 565 |  | 33 | 3 608 |
+| Destination |  | Personnel | Fonctionnement | Intervention | Investissement | Total |
+| --- | --- | --- | --- | --- | --- | --- |
+|  | Prévision | 2 140 | 1 349 |  | 130 | 3 619 |
+| + | Consommation | 2 010 | 1 565 |  | 33 | 3 608 |
 <!-- /tableau -->
 
 ### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
