@@ -1412,17 +1412,17 @@ Tableau n° 14 :  Recettes fiscales perdues du fait de la prise en compte de la 
 <!-- tableau id=p054-t120 pages=54 -->
 dans la fiscalité en 2021
 
-|  | Impôt |  | Dispositif |  | Montant en M€ |
-| --- | --- | --- | --- | --- | --- |
-| IR et CEHR† |  |  | QC§ |  | 11 062 |
-| › |  | QF§ |  | 16 544 |  |
-| › |  |  | Total |  | 27 606 |
-| › Contributions sociales (dont CSG) |  | Exonérations et taux réduits* |  |  | 327 |
-| › TF¥ |  |  | Exonérations personnes âgées et revenus modestes** | 331 |  |
-| › |  | Dégrèvements*** |  | 37 |  |
-| › |  |  | Total |  | 366 |
-| › Taxes sur l’immatriculation |  | Réduction d’impôt pour les familles nombreuses**** |  |  | 15 |
-|  | Total |  |  |  | 28 314 |
+| Impôt | Dispositif | Montant en M€ |
+| --- | --- | --- |
+| IR et CEHR† | QC§ | 11 062 |
+|  | QF§ | 16 544 |
+|  | Total | 27 606 |
+| Contributions sociales (dont CSG) | Exonérations et taux réduits* | 327 |
+| TF¥ | Exonérations personnes âgées et revenus modestes** | 331 |
+|  | Dégrèvements*** | 37 |
+|  | Total | 366 |
+| Taxes sur l’immatriculation | Réduction d’impôt pour les familles nombreuses**** | 15 |
+| Total |  | 28 314 |
 <!-- /tableau -->
 
 † Impôt 2021 sur les revenus 2020. § L’impact sur les recettes fiscales des mécanismes de QC et QF est une estimation réalisée à partir des chiffres de 2017, respectivement 11,1 Md€ et 16,6 Md€, issus de André et Sireyjol (2021), auxquels ont été appliquées une baisse de 0,3% calculée à partir des estimations relatives au QF de la DGFiP entre 2017 et 2021. ¥ Il s’agit de majorants dans la mesure où il n’est pas possible de distinguer les moindres recettes résultant de la majoration de seuils en fonction du nombre des parts.

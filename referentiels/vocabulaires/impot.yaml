@@ -93,3 +93,8 @@ valeurs:
     nom: Impôt sur la fortune immobilière
   droits-de-mutation-a-titre-gratuit-par-deces:
     nom: Droits de mutation à titre gratuit par décès
+  contribution-exceptionnelle-sur-les-hauts-revenus:
+    nom: Contribution exceptionnelle sur les hauts revenus
+    motifs:
+    - ^contribution exceptionnelle sur les hauts revenus\b
+    - ^cehr\b

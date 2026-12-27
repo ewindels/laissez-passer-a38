@@ -1,5 +1,5 @@
 cle: dispositif
-sens: un dispositif d'exonération ou d'allègement de cotisations sociales
+sens: un dispositif fiscal hors dépense fiscale ou d'exonération de cotisations sociales
 absent: tous les dispositifs (le total d'une catégorie)
 # Noms et motifs tirés de l'annexe 4 du PLFSS 2026 (tableaux 13, 14, 21 et 22). Un dispositif renommé
 # reçoit un motif de plus, pas une valeur de plus, tant que son périmètre ne change pas.
@@ -160,3 +160,13 @@ valeurs:
     nom: "Contrat d'accès à l'emploi en outre-mer (CAEDOM)"
     motifs:
     - ^contrat d acces a l emploi en outre mer\b
+  quotient-familial:
+    nom: Quotient familial
+    motifs:
+    - ^quotient familial\b
+    - ^qf\b
+  quotient-conjugal:
+    nom: Quotient conjugal
+    motifs:
+    - ^quotient conjugal\b
+    - ^qc\b

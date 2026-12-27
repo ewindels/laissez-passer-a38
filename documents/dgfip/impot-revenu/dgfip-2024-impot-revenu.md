@@ -104,6 +104,29 @@ L’évolution du revenu fiscal de référence (RFR) par part fiscale est relati
 
 ### Tableau 2 : Impôt au barème et hors barème par décile de RFR par part, revenus 2024
 
+<!-- tableau id=p004-t139 pages=4 -->
+| Répartition des foyers selon les déciles de revenu par part | RFR par part fiscale › Moyenne (en €) | RFR par part fiscale › Évolution (en %) | Impôt au barème › Moyenne (en €) | Impôt au barème › Évolution (en %) | Impôt hors barème › Moyenne (en €) | CEHR (*) › Moyenne (en €) | Impôt hors barème › Évolution (en %) | CEHR (*) › Évolution (en %) |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 1er dixième | n.s. (**) | n.s. (**) | 14 | 1,9 | 4 |  | 31,3 |  |
+| 2e dixième | 5 093 | 3,4 | 14 | 3,0 | 6 |  | 19,2 |  |
+| 3e dixième | 9 548 | 4,9 | 6 | 2,1 | 9 |  | 14,8 |  |
+| 4e dixième | 12 705 | 4,9 | 5 | 20,9 | 11 |  | 19,3 |  |
+| 5e dixième | 15 523 | 4,6 | 96 | 54,9 | 15 |  | 30,4 |  |
+| 6e dixième | 18 224 | 4,4 | 486 | 26,5 | 18 |  | 27,7 |  |
+| 7e dixième | 21 128 | 4,3 | 1 103 | 14,5 | 25 |  | 27,8 |  |
+| 8e dixième | 24 862 | 4,3 | 2 008 | 11,3 | 36 |  | 33,4 |  |
+| 9e dixième | 31 043 | 4,3 | 3 896 | 8,4 | 68 |  | 31,8 |  |
+| dernier dixième | 65 532 | 6,9 | 16 137 | 3,9 | 2 290 | 476 | 34,9 | 38,8 |
+| dont dernier centième | 213 672 | 12,9 | 57 713 | 3,9 | 19 423 | 4 754 | 34,9 | 38,8 |
+| dont dernier millième | 916 590 | 21,8 | 163 413 | 0,3 | 135 784 | 45 366 | 40,2 | 38,4 |
+|  | Montant (en Md€) | Évolution (en %) | Montant (en Md€) | Évolution (en %) | Montant (en Md€) | Montant (en Md€) | Évolution (en %) | Évolution (en %) |
+| Total | 846,91 | 6,0 | 98,84 | 7,2 | 10,32 | 1,98 | 35,8 | 40,1 |
+|  | Montant (en Md€) | Contribution (en point de %) | Montant (en Md€) | Contribution (en point de %) | Montant (en Md€) | Montant (en Md€) | Contribution (en point de %) | Contribution (en point de %) |
+| dernier dixième | 272,66 | 2,51 | 67,14 | 3,4 | 9,53 | 1,98 | 33,4 | 40,1 |
+| dont dernier centième | 88,90 | 1,36 | 24,01 | 0,7 | 8,08 | 1,98 | 29,4 | 40,1 |
+| dont dernier millième | 38,14 | 0,89 | 6,80 | 0,1 | 5,65 | 1,89 | 21,8 | 38,0 |
+<!-- /tableau -->
+
 Notes : Le RFR par part fiscale correspond au revenu fiscal de référence du foyer rapporté à son nombre de parts fiscales. (*) Contribution Exceptionnelle sur les Hauts Revenus (**) Non significatif : Le RFR n’inclut pas les prestations sociales non imposables qui jouent un rôle majeur dans la redistribution vers les revenus modestes. Celui des foyers sous le 1er décile de revenu est donc très faible. Source : DGFiP, fichier des déclarations de revenus (POTE), 3e émission.
 
 Parmi les différents dixièmes de RFR, la plus forte évolution du produit de l’impôt au barème est due au montant total payé par les foyers situés dans le milieu de la distribution de revenus (jusqu’à + 54,9 % pour les foyers du 5e dixième). Ce phénomène s’explique principalement par le faible montant initial acquitté par les populations concernées (moins de 50 € pour les foyers du 5e dixième) ainsi que par l’augmentation du nombre de foyers imposés au sein de ces dixièmes. En effet, la hausse du barème de l’impôt (+ 1,8 %) étant plus faible que celle du revenu (+ 4,9 %), un nombre non négligeable de foyers anciennement non imposés ont alors basculé dans la première tranche d’imposition. À titre d’exemple le nombre de foyers imposés au sein du 5e dixième de revenu a augmenté de 63 % (0,8 M de foyers imposés en 2025 contre 0,5 M en 2024) et celui du 6e dixième de 44,5 % (2,8 M de foyers imposés en 2025 contre 2,4 M en 2024). À l’inverse, l’impôt au barème des foyers du dernier millième reste relativement stable (+ 0,3 %).
