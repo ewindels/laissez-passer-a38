@@ -3,7 +3,7 @@ p006-t004	*	*			unite:euro
 p006-t004	*	2			etape:execution exercice:2021
 p006-t004	*	3			etape:lfi exercice:2022
 p006-t004	*	4			exercice:2022
-p006-t004	*	5			edition:2023 etape:prevision-revisee exercice:2022
+p006-t004	*	5			edition:2023 exercice:2022 statut:prevision
 p006-t004	*	10			etape:plf exercice:2023
 p006-t004	0	*			budget:budget-general categorie-recette:recettes-non-fiscales grandeur:recette
 p006-t004	1	*			ligne-recette:21
@@ -364,7 +364,7 @@ p008-t004	*	*			budget:budget-general grandeur:remboursements-et-degrevements un
 p008-t004	*	2			etape:execution exercice:2021
 p008-t004	*	3			etape:lfi exercice:2022
 p008-t004	*	4			exercice:2022
-p008-t004	*	5			edition:2023 etape:prevision-revisee exercice:2022
+p008-t004	*	5			edition:2023 exercice:2022 statut:prevision
 p008-t004	*	10			etape:plf exercice:2023
 p008-t004	1	*			programme:p200
 p008-t004	2	*			action:p200-11 programme:p200

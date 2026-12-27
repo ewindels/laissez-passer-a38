@@ -1,7 +1,10 @@
 cle: etape
-sens: l'étape du cycle budgétaire à laquelle la valeur est arrêtée
+sens: l'acte du cycle budgétaire qui arrête la valeur (le projet, la loi votée, l'exécution)
 # « etape » plutôt que « phase », que referentiels/composants.json de l'atelier emploie déjà pour propose, vote, execute.
-absent: valeur hors cycle budgétaire (statistique, compte constaté)
+absent: "valeur qu'aucun acte n'arrête : une estimation (elle a alors une edition), une statistique"
+# Un acte arrête une valeur une fois pour toutes : il n'y a qu'un PLF 2026, qu'une LFI 2026. Une estimation
+# (prévision révisée, chiffrage d'une dépense fiscale, cible d'indicateur) n'a pas d'étape, même imprimée dans
+# un PLF : elle porte l'edition où elle est faite. Jamais etape et edition sur un même point.
 # Une valeur par texte ou par étape, pas plus. Le périmètre (y compris fonds de concours),
 # le scénario (tendanciel, hypothèse basse) et la méthode n'y vont pas : ce sont d'autres axes.
 valeurs:
@@ -21,14 +24,8 @@ valeurs:
     nom: Projet de loi de financement de la sécurité sociale
     implique:
       statut: prevision
-  prevision-revisee:
-    nom: Prévision révisée
-    par-edition: true
-    implique:
-      statut: prevision
   execution:
     nom: Exécution
     implique:
       statut: realisation
-  # Pour ne pas bloquer les autres familles : plfr, lfr, lfss, execution-provisoire,
-  # cible (indicateurs, par-edition, statut objectif).
+  # Pour ne pas bloquer les autres familles : plfr, lfr, lfss.

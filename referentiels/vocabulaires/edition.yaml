@@ -1,6 +1,9 @@
 cle: edition
-sens: l'année de l'édition qui arrête une valeur révisable
-# Seulement quand la phase est marquée par-edition (une prévision révisée, une cible) : deux éditions
-# donnent alors deux valeurs, pas une contradiction. Ailleurs, l'édition est de la provenance.
+sens: l'édition dans laquelle une estimation est faite (son millésime)
+absent: valeur arrêtée par un acte (elle a alors une etape), ou qui n'est pas révisée (une statistique)
+# Une estimation se refait d'une édition à l'autre : la prévision de l'année en cours, le chiffrage d'une dépense
+# fiscale, une cible. Deux éditions donnent deux valeurs, pas une contradiction ; deux documents de la même édition
+# qui l'impriment se confirment. L'année est le millésime du document : l'édition 2027 est celle du PLF 2027,
+# publié à l'automne 2026. Jamais avec etape ; une prévision ou un objectif sans etape a toujours une edition.
 ouvert: true
 forme: \d{4}

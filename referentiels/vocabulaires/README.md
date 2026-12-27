@@ -14,6 +14,18 @@ dossier fixe les clés et leurs valeurs, pour qu'une même chose n'ait qu'un seu
 - **La provenance** dit d'où vient la valeur : document, tableau, cellule, texte et libellé imprimés, échelle
   imprimée. Elle n'est pas dans ce dossier.
 
+## Un acte ou une estimation
+
+Trois clés disent de quelle valeur il s'agit dans le temps, chacune pour une seule chose :
+
+- `exercice` : l'année dont parle la valeur ;
+- `statut` : une prévision, une réalisation ou un objectif ;
+- `etape` **ou** `edition` : qui l'arrête. Un acte du cycle budgétaire (le PLF 2026, la LFI 2026, l'exécution)
+  arrête une valeur une fois : `etape`. Une estimation se refait d'une édition à l'autre (la prévision de l'année
+  en cours, le chiffrage d'une dépense fiscale, une cible) : `edition`, le millésime du document où elle est faite.
+
+Jamais les deux sur un même point. Une prévision ou un objectif sans `etape` a toujours une `edition`.
+
 ## Un fichier par clé
 
 ```yaml
@@ -25,9 +37,6 @@ valeurs:
     nom: Loi de finances initiale           # nom canonique
     motifs: ['^lfi\b']                      # facultatif : ce qui la reconnaît dans un libellé
     implique: {statut: prevision}           # facultatif : ce qui s'en déduit
-  prevision-revisee:
-    nom: Prévision révisée
-    par-edition: true                       # l'édition entre dans le sens (clé edition)
 ```
 
 - **Un total s'écrit par l'absence de la clé.** Un point sans `titre` vaut pour tous les titres, sans `action`

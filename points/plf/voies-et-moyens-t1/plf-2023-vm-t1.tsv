@@ -3,7 +3,7 @@ p008-t450	*	*			budget:budget-general unite:euro
 p008-t450	*	1			etape:execution exercice:2021
 p008-t450	*	2			etape:lfi exercice:2022
 p008-t450	*	3			exercice:2022
-p008-t450	*	4			edition:2023 etape:prevision-revisee exercice:2022
+p008-t450	*	4			edition:2023 exercice:2022 statut:prevision
 p008-t450	*	6			etape:plf exercice:2023
 p008-t450	0	*			categorie-recette:recettes-fiscales grandeur:recette-nette
 p008-t450	1	*			grandeur:recette-nette impot:impot-sur-le-revenu
@@ -55,7 +55,7 @@ p008-t450	7	4	340100000000	1000000000
 p008-t450	7	6	345100000000	1000000000	
 p018-t119	*	*			impot:impot-sur-le-revenu unite:euro
 p018-t119	*	1			etape:execution exercice:2021
-p018-t119	*	2			edition:2023 etape:prevision-revisee exercice:2022
+p018-t119	*	2			edition:2023 exercice:2022 statut:prevision
 p018-t119	*	3			etape:plf exercice:2023
 p018-t119	0	*			grandeur:recette-brute
 p018-t119	1	*			grandeur:recette poste:prelevement-a-la-source
@@ -111,7 +111,7 @@ p018-t119	12	2	86800000000	1000000000
 p018-t119	12	3	86900000000	1000000000	
 p037-t170	*	*			unite:euro
 p037-t170	*	1			etape:execution exercice:2021
-p037-t170	*	2			edition:2023 etape:prevision-revisee exercice:2022
+p037-t170	*	2			edition:2023 exercice:2022 statut:prevision
 p037-t170	*	3			etape:plf exercice:2023
 p037-t170	0	*			grandeur:recette-brute impot:accise-sur-les-produits-energetiques
 p037-t170	1	*			administration:collectivites-locales grandeur:recette impot:accise-sur-les-produits-energetiques
@@ -147,7 +147,7 @@ p037-t170	7	2	18000000000	1000000000
 p037-t170	7	3	16800000000	1000000000	
 p040-t366	*	*			impot:taxe-sur-la-valeur-ajoutee unite:euro
 p040-t366	*	1			etape:execution exercice:2021
-p040-t366	*	2			edition:2023 etape:prevision-revisee exercice:2022
+p040-t366	*	2			edition:2023 exercice:2022 statut:prevision
 p040-t366	*	3			etape:plf exercice:2023
 p040-t366	0	*			grandeur:recette-brute
 p040-t366	1	*			grandeur:remboursements-et-degrevements
@@ -179,7 +179,7 @@ p040-t366	6	2	102100000000	1000000000
 p040-t366	6	3	97400000000	1000000000	
 p046-t119	*	*			unite:euro
 p046-t119	*	1			etape:execution exercice:2021
-p046-t119	*	2			edition:2023 etape:prevision-revisee exercice:2022
+p046-t119	*	2			edition:2023 exercice:2022 statut:prevision
 p046-t119	*	3			etape:plf exercice:2023
 p046-t119	0	*			grandeur:recette impot:accise-sur-l-electricite
 p046-t119	1	*			grandeur:recette impot:accise-sur-les-gaz-naturels

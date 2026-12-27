@@ -13,7 +13,7 @@ RACINE = pathlib.Path(__file__).resolve().parent.parent
 DOSSIER = "referentiels/vocabulaires"
 ID = re.compile(r"[a-z0-9]+(-[a-z0-9]+)*")
 CHAMPS_CLE = {"cle", "sens", "absent", "valeurs", "ouvert", "forme", "regles", "rattachement-avec"}
-CHAMPS_VALEUR = {"nom", "motifs", "implique", "par-edition"}
+CHAMPS_VALEUR = {"nom", "motifs", "implique"}
 CHAMPS_REGLE = {"motif", "implique", "pourquoi", "reciproque"}
 
 

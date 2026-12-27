@@ -2,7 +2,7 @@ tableau	rangee	colonne	valeur	facteur	tags
 p008-t454	*	*			budget:budget-general unite:euro
 p008-t454	*	1			etape:execution exercice:2023
 p008-t454	*	2			etape:lfi exercice:2024
-p008-t454	*	3			edition:2025 etape:prevision-revisee exercice:2024
+p008-t454	*	3			edition:2025 exercice:2024 statut:prevision
 p008-t454	*	5			etape:plf exercice:2025
 p008-t454	0	*			categorie-recette:recettes-fiscales grandeur:recette-nette
 p008-t454	1	*			grandeur:recette-nette impot:impot-sur-le-revenu
@@ -45,7 +45,7 @@ p008-t454	7	3	345900000000	1000000000
 p008-t454	7	5	378100000000	1000000000	
 p017-t577	*	*			impot:impot-sur-le-revenu unite:euro
 p017-t577	*	1			etape:execution exercice:2023
-p017-t577	*	2			edition:2025 etape:prevision-revisee exercice:2024
+p017-t577	*	2			edition:2025 exercice:2024 statut:prevision
 p017-t577	*	3			etape:plf exercice:2025
 p017-t577	0	*			grandeur:recette-brute
 p017-t577	1	*			grandeur:recette poste:prelevement-a-la-source
@@ -101,7 +101,7 @@ p017-t577	12	2	88100000000	1000000000
 p017-t577	12	3	93800000000	1000000000	
 p027-t614	*	*			unite:euro
 p027-t614	*	1			etape:execution exercice:2023
-p027-t614	*	2			edition:2025 etape:prevision-revisee exercice:2024
+p027-t614	*	2			edition:2025 exercice:2024 statut:prevision
 p027-t614	*	3			etape:plf exercice:2025
 p027-t614	0	*			grandeur:recette-brute impot:accise-sur-les-produits-energetiques
 p027-t614	1	*			administration:collectivites-locales grandeur:recette impot:accise-sur-les-produits-energetiques
@@ -137,7 +137,7 @@ p027-t614	7	2	15500000000	1000000000
 p027-t614	7	3	16500000000	1000000000	
 p030-t388	*	*			impot:taxe-sur-la-valeur-ajoutee unite:euro
 p030-t388	*	1			etape:execution exercice:2023
-p030-t388	*	2			edition:2025 etape:prevision-revisee exercice:2024
+p030-t388	*	2			edition:2025 exercice:2024 statut:prevision
 p030-t388	*	3			etape:plf exercice:2025
 p030-t388	0	*			grandeur:recette-brute
 p030-t388	1	*			grandeur:remboursements-et-degrevements
