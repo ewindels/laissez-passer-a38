@@ -2638,27 +2638,27 @@ ESTIMATION DU MONTANT DES DÉPENSES PUBLIQUES DE TOUTE NATURE CONSACRÉ À
 <!-- tableau id=p132-t109 pages=132 unite="(en milliards d’euros)" -->
 LA POLITIQUE FAMILIALE EN FRANCE DANS LA PÉRIODE ACTUELLE
 
-|  |  |  |
-| --- | --- | --- |
-|  | Prestations en espèces | 37,9 |
-| Prestations familiales versées par la CNAF (2024) (1) Dont prestations d’entretien 21,8 Dont PAJE 11,8 |  | 34,2 |
-| Supplément de salaires et de soldes dans la fonction publique (2) |  | 2,9 |
-| Bourses collèges et lycées (3) |  | 0,74 |
-| Prime de Noël (4) |  | 0,26 |
-|  | Scolarisation des enfants de moins de 2 ans (5) | 0,66 |
-|  | Aide et action sociale (6) | 10,8 |
-|  | Dépenses d’action sociale de la CNAF | 7,1 |
-|  | Financement des établissements d’accueil du jeune enfant – communes et EPCI | 3,7 |
-|  | Politique fiscale (7) | 26 |
-|  | Quotient familial (2023) | 11,8 |
-|  | Quotient conjugal (8) | 10,5 |
-|  | Crédits d’impôt garde d’enfant à domicile ou soutien scolaire (2023) | 1,42 |
-|  | Crédit d’impôt garde d’enfant en dehors du domicile (2023) | 1,74 |
-|  | Crédit d’impôt famille | 0,1 |
-|  | Suppléments pour enfants à charge des prestations de solidarité (9) | 6,2 |
-|  | Droits familiaux de retraite (10) | 24,9 |
-|  | Charges de gestion de la branche famille (11) | 2,9 |
-|  | TOTAL | 109 |
+|  |  |
+| --- | --- |
+| Prestations en espèces | 37,9 |
+| › Prestations familiales versées par la CNAF (2024) (1) Dont prestations d’entretien 21,8 Dont PAJE 11,8 | 34,2 |
+| › Supplément de salaires et de soldes dans la fonction publique (2) | 2,9 |
+| › Bourses collèges et lycées (3) | 0,74 |
+| › Prime de Noël (4) | 0,26 |
+| Scolarisation des enfants de moins de 2 ans (5) | 0,66 |
+| Aide et action sociale (6) | 10,8 |
+| › Dépenses d’action sociale de la CNAF | 7,1 |
+| › Financement des établissements d’accueil du jeune enfant – communes et EPCI | 3,7 |
+| Politique fiscale (7) | 26 |
+| › Quotient familial (2023) | 11,8 |
+| › Quotient conjugal (8) | 10,5 |
+| › Crédits d’impôt garde d’enfant à domicile ou soutien scolaire (2023) | 1,42 |
+| › Crédit d’impôt garde d’enfant en dehors du domicile (2023) | 1,74 |
+| › Crédit d’impôt famille | 0,1 |
+| Suppléments pour enfants à charge des prestations de solidarité (9) | 6,2 |
+| Droits familiaux de retraite (10) | 24,9 |
+| Charges de gestion de la branche famille (11) | 2,9 |
+| TOTAL | 109 |
 <!-- /tableau -->
 
 Source : Calculs de la mission d’information.

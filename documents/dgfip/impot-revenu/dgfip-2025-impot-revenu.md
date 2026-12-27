@@ -122,28 +122,28 @@ L’impôt au barème progresse relativement plus pour les 6e et 7e dixièmes (+
 <!-- tableau id=p004-t339 pages=4 -->
 Tableau 2 : Impôt au barème et hors barème par décile de RFR par part, revenus 2025
 
-| Répartition des foyers selon les déciles de revenu par part | + |  | RFR par part fiscale › Moyenne (en €) | RFR par part fiscale › Évolution (en %) | Impôt au barème › Moyenne (en €) |  | Impôt au barème › Évolution (en %) | Impôt hors barème (+ CEHR) › Moyenne (en €) | Impôt hors barème (+ CEHR) › Évolution (en %) | CDHR › Moyenne (en €) |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-|  | 1er dixième |  | 202 | n.s. (*) |  | 15 | n.s. (*) | 3 | -13,4 |  |
-|  | 2e dixième |  | 4 963 | n.s. (*) |  | 22 | n.s. (*) | 7 | 5,6 |  |
-|  | 3e dixième |  | 9 596 | 0,7 |  | 7 | 9,1 | 9 | 1,6 |  |
-|  | 4e dixième |  | 12 873 | 1,4 |  | 6 | 11,2 | 12 | 4,5 |  |
-|  | 5e dixième |  | 15 773 | 1,6 |  | 106 | 10,7 | 14 | 6,3 |  |
-|  | 6e dixième |  | 18 531 | 1,7 |  | 516 | 7,0 | 20 | 8,9 |  |
-|  | 7e dixième |  | 21 491 | 1,8 |  | 1 147 | 4,1 | 27 | 8,8 |  |
-|  | 8e dixième |  | 25 282 | 1,7 |  | 2 066 | 3,1 | 40 | 9,7 |  |
-|  | 9e dixième |  | 31 568 | 1,7 |  | 3 981 | 2,2 | 74 | 9,6 |  |
-|  | Dernier dixième |  | 64 162 | -2,0 |  | 16 339 | 1,3 | 1 801 (+330) | -20,7 (-28,9) | 148 |
-|  | dont dernier centième |  | 193 085 | -9,5 |  | 58 402 | 1,2 | 14 353 (+3 299) | -25,4 (-28,9) | 1 481 |
-|  | dont dernier millième |  | 726 806 | -20,5 |  | 176 435 | 8,0 | 88 724 (+31 348) | -33,8 (-29,2) | 13 646 |
-|  |  |  | Montant (en Md€) | Évolution (en %) | Montant (en Md€) |  | Évolution (en %) | Montant (en Md€) | Évolution (en %) | Montant (en Md€) |
-| Total |  |  | 858,51 | 1,2 |  | 101,70 | 2,9 | 8,43 (+1,39) | -17,7 (-28,3) | 0,62 |
-|  |  |  | Montant (en Md€) | Contributoi n (en point de %) | Montant (en Md€) |  | Contributoi n (en point de %) | Montant (en Md€) | Contributoi n (en point de %) | Montant (en Md€) |
-|  | dernier dixième |  | 269,62 | -0,34 |  | 68,66 | 1,52 | 7,57 (+1,39) | -17,9 (-28,3) | 0,62 |
-|  | dont dernier centième |  | 81,14 | -0,82 |  | 24,54 | 0,52 | 6,03 (+1,39) | -17,7 (-28,3) | 0,62 |
-|  | dont dernier millième |  | 30,54 | -0,70 |  | 7,41 | 0,66 | 3,73 (+1,32) | -14,7 (-27,1) | 0,57 |
-| › n.s. | : non significatif. | Les revenus des foyers des deux premiers dixièmes sont composés d’une part importante de |  |  |  |  |  |  |  |  |
-| › prestations sociales non imposables et ne faisant pas l’objet de déclaration fiscale, ils ne sont donc pas couverts par cette étude. Dans certains cas plus marginaux, les revenus peuvent être pour partie imposés à l’étranger, conduisant à un taux d’imposition artificiellement élevé. |  |  |  |  |  |  |  |  |  |  |
+| Répartition des foyers selon les déciles de revenu par part | RFR par part fiscale › Moyenne (en €) | RFR par part fiscale › Évolution (en %) | Impôt au barème › Moyenne (en €) | Impôt au barème › Évolution (en %) | Impôt hors barème › Moyenne (en €) | CEHR › Moyenne (en €) | Impôt hors barème › Évolution (en %) | CEHR › Évolution (en %) | CDHR › Moyenne (en €) |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 1er dixième | 202 | n.s. (*) | 15 | n.s. (*) | 3 |  | -13,4 |  |  |
+| 2e dixième | 4 963 | n.s. (*) | 22 | n.s. (*) | 7 |  | 5,6 |  |  |
+| 3e dixième | 9 596 | 0,7 | 7 | 9,1 | 9 |  | 1,6 |  |  |
+| 4e dixième | 12 873 | 1,4 | 6 | 11,2 | 12 |  | 4,5 |  |  |
+| 5e dixième | 15 773 | 1,6 | 106 | 10,7 | 14 |  | 6,3 |  |  |
+| 6e dixième | 18 531 | 1,7 | 516 | 7,0 | 20 |  | 8,9 |  |  |
+| 7e dixième | 21 491 | 1,8 | 1 147 | 4,1 | 27 |  | 8,8 |  |  |
+| 8e dixième | 25 282 | 1,7 | 2 066 | 3,1 | 40 |  | 9,7 |  |  |
+| 9e dixième | 31 568 | 1,7 | 3 981 | 2,2 | 74 |  | 9,6 |  |  |
+| Dernier dixième | 64 162 | -2,0 | 16 339 | 1,3 | 1 801 | 330 | -20,7 | -28,9 | 148 |
+| dont dernier centième | 193 085 | -9,5 | 58 402 | 1,2 | 14 353 | 3 299 | -25,4 | -28,9 | 1 481 |
+| dont dernier millième | 726 806 | -20,5 | 176 435 | 8,0 | 88 724 | 31 348 | -33,8 | -29,2 | 13 646 |
+|  | Montant (en Md€) | Évolution (en %) | Montant (en Md€) | Évolution (en %) | Montant (en Md€) | Montant (en Md€) | Évolution (en %) | Évolution (en %) | Montant (en Md€) |
+| Total | 858,51 | 1,2 | 101,70 | 2,9 | 8,43 | 1,39 | -17,7 | -28,3 | 0,62 |
+|  | Montant (en Md€) | Contribution (en point de %) | Montant (en Md€) | Contribution (en point de %) | Montant (en Md€) | Montant (en Md€) | Contribution (en point de %) | Contribution (en point de %) | Montant (en Md€) |
+| dernier dixième | 269,62 | -0,34 | 68,66 | 1,52 | 7,57 | 1,39 | -17,9 | -28,3 | 0,62 |
+| dont dernier centième | 81,14 | -0,82 | 24,54 | 0,52 | 6,03 | 1,39 | -17,7 | -28,3 | 0,62 |
+| dont dernier millième | 30,54 | -0,70 | 7,41 | 0,66 | 3,73 | 1,32 | -14,7 | -27,1 | 0,57 |
+
+n.s. : non significatif. Les revenus des foyers des deux premiers dixièmes sont composés d’une part importante de prestations sociales non imposables et ne faisant pas l’objet de déclaration fiscale, ils ne sont donc pas couverts par cette étude. Dans certains cas plus marginaux, les revenus peuvent être pour partie imposés à l’étranger, conduisant à un taux d’imposition artificiellement élevé.
 <!-- /tableau -->
 
 Lecture : Les 10 % des foyers fiscaux les plus aisés s'acquittent en moyenne de 16 339  € au titre de l’impôt au barème, de 1 801 € au titre de l’impôt hors barème, de 330 €  de CEHR et de 148 € de CDHR. Source : DGFiP, fichier des déclarations de revenus (Pote).

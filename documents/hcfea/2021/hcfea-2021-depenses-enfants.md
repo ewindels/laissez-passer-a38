@@ -589,12 +589,21 @@ Le tableau 1 présente la répartition de ces dépenses :
 <!-- tableau id=p027-t126 pages=27 -->
 en milliards d’euros
 
-| Prestations familiales Allocations familiales Dont Autres prestations d’entretien (CF, ASF, ARS) Prestation d’accueil du jeune enfant Autres prestations (AEEH, AJPP, etc.) Indemnités journalières (IJ) maternité, congé de paternité et d’accueil de l’enfant Supplément familial de traitement (SFT), supplément familial de solde et majorations familiales Bourses d'études dans le secondaire Sous total Prestations familiales et autres prestations en espèces | 31,4 12,6 5,8 11,9 1,1 3,4 2,9 1,0 38,7 | 36,9 % 4,0 % 3,4 % 1,2 % 45,5 % |
+|  |  |  |
 | --- | --- | --- |
+| Prestations familiales | 31,4 | 36,9 % |
+| › Dont Allocations familiales | 12,6 |  |
+| › Dont Autres prestations d’entretien (CF, ASF, ARS) | 5,8 |  |
+| › Dont Prestation d’accueil du jeune enfant | 11,9 |  |
+| › Dont Autres prestations (AEEH, AJPP, etc.) | 1,1 |  |
+| Indemnités journalières (IJ) maternité, congé de paternité et d’accueil de l’enfant | 3,4 | 4,0 % |
+| Supplément familial de traitement (SFT), supplément familial de solde et majorations familiales | 2,9 | 3,4 % |
+| Bourses d'études dans le secondaire | 1,0 | 1,2 % |
+| Sous total Prestations familiales et autres prestations en espèces | 38,7 | 45,5 % |
 | Aide sociale à l'enfance (départements) | 7,5 | 8,8 % |
 | Autres dispositifs d’aide et action sociales (dont 5,4 Md€ de la branche famille) | 13,5 | 15,9 % |
-| Dont Accueil des jeunes enfants en établissements (dont 3,7 Md € de la branche famille) | 6,5 |  |
-| Accueil et hébergement des enfants handicapés | 6,5 |  |
+| › Dont Accueil des jeunes enfants en établissements (dont 3,7 Md € de la branche famille) | 6,5 |  |
+| › Accueil et hébergement des enfants handicapés | 6,5 |  |
 | Sous total Aide et action sociales | 21,0 | 24,7 % |
 | Quotient familial | 12,8 | 15,1 % |
 | Crédit d'impôt pour frais de garde d'enfants (garde d’enfants de moins de 6 ans, garde d'enfant à domicile, crédit d'impôt famille) | 1,6 | 1,9 % |
