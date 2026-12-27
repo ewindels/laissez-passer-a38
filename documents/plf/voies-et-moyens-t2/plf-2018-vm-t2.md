@@ -924,7 +924,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 39 | 37 | 34 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p065-c01 -->
 - **Mission et programme :** Anciens combattants, mémoire et liens avec la nation / Reconnaissance et réparation en faveur du monde combattant (P169)
 - **Bénéficiaires 2016 :** 187 330 ménages
 - **Méthode de chiffrage :** Reconstitution de base taxable à partir de données autres que fiscales
@@ -943,7 +943,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 40 | 40 | 40 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p065-c02 -->
 - **Mission et programme :** Culture / Patrimoines (P175)
 - **Bénéficiaires 2016 :** (nombre non déterminé) ménages
 - **Méthode de chiffrage :** Simulation
@@ -962,7 +962,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 2 | 2 | 2 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p065-c03 -->
 - **Mission et programme :** Solidarité, insertion et égalité des chances / Handicap et dépendance (P157)
 - **Bénéficiaires 2016 :** 3 262 ménages
 - **Méthode de chiffrage :** Simulation
@@ -981,7 +981,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 28 | 30 | - |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p065-c04 -->
 - **Mission et programme :** Cohésion des territoires / Urbanisme, territoires et amélioration de l'habitat (P135)
 - **Bénéficiaires 2016 :** 29 876 ménages
 - **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
@@ -1006,7 +1006,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 315 | 317 | 320 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p066-c01 -->
 - **Mission et programme :** Solidarité, insertion et égalité des chances / Handicap et dépendance (P157)
 - **Bénéficiaires 2016 :** 6 115 460 ménages
 - **Méthode de chiffrage :** Simulation
@@ -1025,7 +1025,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 7 | 7 | 7 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p066-c02 -->
 - **Mission et programme :** Solidarité, insertion et égalité des chances / Inclusion sociale et protection des personnes (P304)
 - **Bénéficiaires 2016 :** 4 772 ménages
 - **Méthode de chiffrage :** Simulation
@@ -1052,7 +1052,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 540 | 547 | 550 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p067-c01 -->
 - **Mission et programme :** Solidarité, insertion et égalité des chances / Inclusion sociale et protection des personnes (P304)
 - **Bénéficiaires 2016 :** 1 041 434 ménages
 - **Méthode de chiffrage :** Simulation
@@ -1071,7 +1071,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 550 | 550 | 550 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p067-c02 -->
 - **Mission et programme :** Anciens combattants, mémoire et liens avec la nation / Reconnaissance et réparation en faveur du monde combattant (P169)
 - **Bénéficiaires 2016 :** 908 017 ménages
 - **Méthode de chiffrage :** Simulation
@@ -1090,7 +1090,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 390 | 390 | 390 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p067-c03 -->
 - **Mission et programme :** Solidarité, insertion et égalité des chances / Handicap et dépendance (P157)
 - **Bénéficiaires 2016 :** 1 368 743 ménages
 - **Méthode de chiffrage :** Simulation
@@ -1109,7 +1109,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 120 | 110 | 110 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p067-c04 -->
 - **Mission et programme :** Solidarité, insertion et égalité des chances / Inclusion sociale et protection des personnes (P304)
 - **Bénéficiaires 2016 :** 157 444 ménages
 - **Méthode de chiffrage :** Simulation
@@ -1128,7 +1128,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 125 | 135 | 135 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p067-c05 -->
 - **Mission et programme :** Solidarité, insertion et égalité des chances / Handicap et dépendance (P157)
 - **Missions et programmes à titre subsidiaire :** Solidarité, insertion et égalité des chances / Inclusion sociale et protection des personnes (P304)
 - **Bénéficiaires 2016 :** 280 217 ménages
@@ -1152,7 +1152,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 580 | 580 | 580 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p068-c01 -->
 - **Mission et programme :** Solidarité, insertion et égalité des chances / Inclusion sociale et protection des personnes (P304)
 - **Bénéficiaires 2016 :** 1 500 373 ménages
 - **Méthode de chiffrage :** Simulation
@@ -1173,7 +1173,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 1 365 | 1 390 | 1 410 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p068-c02 -->
 - **Mission et programme :** Sport, jeunesse et vie associative / Jeunesse et vie associative (P163)
 - **Missions et programmes à titre subsidiaire :** Recherche et enseignement supérieur / Formations supérieures et recherche universitaire (P150) ; Cohésion des territoires / Hébergement, parcours vers le logement et insertion des personnes vulnérables (P177)
 - **Bénéficiaires 2016 :** 5 753 127 ménages
@@ -1193,7 +1193,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 154 | 152 | 152 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p068-c03 -->
 - **Mission et programme :** Travail et emploi / Amélioration de la qualité de l'emploi et des relations du travail (P111)
 - **Bénéficiaires 2016 :** 1 619 448 ménages
 - **Méthode de chiffrage :** Simulation
@@ -1212,7 +1212,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 1 200 | 1 200 | 1 200 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p068-c04 -->
 - **Mission et programme :** Solidarité, insertion et égalité des chances / Inclusion sociale et protection des personnes (P304)
 - **Missions et programmes à titre subsidiaire :** Solidarité, insertion et égalité des chances / Égalité entre les femmes et les hommes (P137)
 - **Bénéficiaires 2016 :** 1 871 601 ménages
@@ -1232,7 +1232,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 8 | 8 | 9 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p068-c05 -->
 - **Mission et programme :** Engagements financiers de l'État / Épargne (P145)
 - **Bénéficiaires 2016 :** 49 155 ménages
 - **Méthode de chiffrage :** Simulation
@@ -1255,7 +1255,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 138 | 110 | 90 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p069-c01 -->
 - **Mission et programme :** Outre-mer / Conditions de vie outre-mer (P123)
 - **Missions et programmes à titre subsidiaire :** Cohésion des territoires / Urbanisme, territoires et amélioration de l'habitat (P135)
 - **Bénéficiaires 2016 :** 29 042 ménages
@@ -1275,7 +1275,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 54 | 45 | 46 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p069-c02 -->
 - **Mission et programme :** Gestion des finances publiques et des ressources humaines / Gestion fiscale et financière de l'État et du secteur public local (P156)
 - **Bénéficiaires 2016 :** 108 269 entreprises
 - **Méthode de chiffrage :** Simulation
@@ -1294,7 +1294,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 295 | 288 | 288 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p069-c03 -->
 - **Mission et programme :** Solidarité, insertion et égalité des chances / Handicap et dépendance (P157)
 - **Bénéficiaires 2016 :** 462 956 ménages
 - **Méthode de chiffrage :** Simulation
@@ -1313,7 +1313,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 1 490 | 1 425 | - |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p069-c04 -->
 - **Mission et programme :** Travail et emploi / Accompagnement des mutations économiques et développement de l'emploi (P103)
 - **Missions et programmes à titre subsidiaire :** Solidarité, insertion et égalité des chances / Inclusion sociale et protection des personnes (P304) ; Solidarité, insertion et égalité des chances / Handicap et dépendance (P157)
 - **Bénéficiaires 2016 :** 2 343 289 ménages
@@ -1333,7 +1333,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 170 | 173 | 180 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p069-c05 -->
 - **Mission et programme :** Enseignement scolaire / Vie de l'élève (P230)
 - **Missions et programmes à titre subsidiaire :** Enseignement scolaire / Enseignement technique agricole (P143)
 - **Bénéficiaires 2016 :** 2 499 975 ménages
@@ -1357,7 +1357,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 65 | 57 | 57 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p070-c01 -->
 - **Mission et programme :** Économie / Développement des entreprises et régulations (P134)
 - **Bénéficiaires 2016 :** 50 219 ménages
 - **Méthode de chiffrage :** Simulation
@@ -1376,7 +1376,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 32 | 32 | 32 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p070-c02 -->
 - **Mission et programme :** Recherche et enseignement supérieur / Recherche et enseignement supérieur en matière économique et industrielle (P192)
 - **Bénéficiaires 2016 :** 27 807 ménages
 - **Méthode de chiffrage :** Simulation
@@ -1395,7 +1395,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 5 | 5 | 5 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p070-c03 -->
 - **Mission et programme :** Économie / Développement des entreprises et régulations (P134)
 - **Bénéficiaires 2016 :** 2 540 ménages
 - **Méthode de chiffrage :** Simulation
@@ -1414,7 +1414,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 1 678 | 1 675 | 1 560 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p070-c04 -->
 - **Mission et programme :** Écologie, développement et mobilité durables / Énergie, climat et après-mines (P174)
 - **Missions et programmes à titre subsidiaire :** Cohésion des territoires / Urbanisme, territoires et amélioration de l'habitat (P135)
 - **Bénéficiaires 2016 :** 1 174 802 ménages
@@ -1434,7 +1434,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 43 | 47 | 48 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p070-c05 -->
 - **Mission et programme :** Solidarité, insertion et égalité des chances / Inclusion sociale et protection des personnes (P304)
 - **Bénéficiaires 2016 :** 14 923 ménages
 - **Méthode de chiffrage :** Simulation
@@ -1457,7 +1457,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 282 | 304 | 304 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p071-c01 -->
 - **Mission et programme :** Outre-mer / Conditions de vie outre-mer (P123)
 - **Bénéficiaires 2016 :** 18 727 ménages
 - **Méthode de chiffrage :** Simulation
@@ -1476,7 +1476,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 5 | 5 | 5 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p071-c02 -->
 - **Mission et programme :** Agriculture, alimentation, forêt et affaires rurales / Compétitivité et durabilité de l'agriculture, de l'agroalimentaire, de la forêt, de la pêche et de l'aquaculture (P149)
 - **Bénéficiaires 2016 :** 8 190 entreprises et ménages
 - **Méthode de chiffrage :** Simulation
@@ -1495,7 +1495,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 37 | - | - |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p071-c03 -->
 - **Mission et programme :** Travail et emploi / Accès et retour à l'emploi (P102)
 - **Bénéficiaires 2016 :** (nombre non déterminé) ménages
 - **Méthode de chiffrage :** Simulation
@@ -1514,7 +1514,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 24 | 24 | 24 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p071-c04 -->
 - **Mission et programme :** Économie / Développement des entreprises et régulations (P134)
 - **Bénéficiaires 2016 :** 21 868 ménages
 - **Méthode de chiffrage :** Simulation
@@ -1533,7 +1533,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 1 | 1 | 1 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p071-c05 -->
 - **Mission et programme :** Économie / Développement des entreprises et régulations (P134)
 - **Bénéficiaires 2016 :** 1 617 ménages
 - **Méthode de chiffrage :** Simulation
@@ -1552,7 +1552,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 5 | 4 | - |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p071-c06 -->
 - **Mission et programme :** Cohésion des territoires / Aide à l'accès au logement (P109)
 - **Bénéficiaires 2016 :** 33 154 ménages
 - **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
@@ -1575,7 +1575,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 47 | 60 | 67 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p072-c01 -->
 - **Mission et programme :** Cohésion des territoires / Urbanisme, territoires et amélioration de l'habitat (P135)
 - **Missions et programmes à titre subsidiaire :** Solidarité, insertion et égalité des chances / Handicap et dépendance (P157)
 - **Bénéficiaires 2016 :** 48 036 ménages
@@ -1595,7 +1595,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 1 | ε | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p072-c02 -->
 - **Mission et programme :** Recherche et enseignement supérieur / Vie étudiante (P231)
 - **Bénéficiaires 2016 :** 9 365 ménages
 - **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
@@ -1614,7 +1614,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | ε | ε | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p072-c03 -->
 - **Mission et programme :** Agriculture, alimentation, forêt et affaires rurales / Compétitivité et durabilité de l'agriculture, de l'agroalimentaire, de la forêt, de la pêche et de l'aquaculture (P149)
 - **Bénéficiaires 2016 :** 13 ménages
 - **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
@@ -1633,7 +1633,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 15 | 17 | 17 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p072-c04 -->
 - **Mission et programme :** Agriculture, alimentation, forêt et affaires rurales / Compétitivité et durabilité de l'agriculture, de l'agroalimentaire, de la forêt, de la pêche et de l'aquaculture (P149)
 - **Bénéficiaires 2016 :** 32 097 ménages
 - **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
@@ -1652,7 +1652,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | ε | ε | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p072-c05 -->
 - **Mission et programme :** Agriculture, alimentation, forêt et affaires rurales / Compétitivité et durabilité de l'agriculture, de l'agroalimentaire, de la forêt, de la pêche et de l'aquaculture (P149)
 - **Bénéficiaires 2016 :** 5 246 ménages
 - **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
@@ -1675,7 +1675,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 170 | 170 | 175 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p073-c01 -->
 - **Mission et programme :** Recherche et enseignement supérieur / Vie étudiante (P231)
 - **Missions et programmes à titre subsidiaire :** Recherche et enseignement supérieur / Enseignement supérieur et recherche agricoles (P142)
 - **Bénéficiaires 2016 :** 1 198 398 ménages
@@ -1695,7 +1695,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | ε | - | - |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p073-c02 -->
 - **Mission et programme :** Cohésion des territoires / Urbanisme, territoires et amélioration de l'habitat (P135)
 - **Missions et programmes à titre subsidiaire :** Cohésion des territoires / Hébergement, parcours vers le logement et insertion des personnes vulnérables (P177)
 - **Bénéficiaires 2016 :** 72 ménages
@@ -1715,7 +1715,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 21 | 21 | 28 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p073-c03 -->
 - **Mission et programme :** Médias, livre et industries culturelles / Livre et industries culturelles (P334)
 - **Missions et programmes à titre subsidiaire :** Culture / Création (P131)
 - **Bénéficiaires 2016 :** 6 827 ménages
@@ -1735,7 +1735,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 27 | 35 | 35 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p073-c04 -->
 - **Mission et programme :** Économie / Développement des entreprises et régulations (P134)
 - **Bénéficiaires 2016 :** 12 490 ménages
 - **Méthode de chiffrage :** Simulation
@@ -1754,7 +1754,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 2 017 | 2 080 | 4 740 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p073-c05 -->
 - **Mission et programme :** Travail et emploi / Accompagnement des mutations économiques et développement de l'emploi (P103)
 - **Missions et programmes à titre subsidiaire :** Solidarité, insertion et égalité des chances / Inclusion sociale et protection des personnes (P304) ; Solidarité, insertion et égalité des chances / Égalité entre les femmes et les hommes (P137)
 - **Bénéficiaires 2016 :** 1 528 951 ménages
@@ -1778,7 +1778,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 414 | 147 | 100 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p074-c01 -->
 - **Mission et programme :** Cohésion des territoires / Urbanisme, territoires et amélioration de l'habitat (P135)
 - **Bénéficiaires 2016 :** 684 987 ménages
 - **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
@@ -1797,7 +1797,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | ε | ε | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p074-c02 -->
 - **Mission et programme :** Culture / Patrimoines (P175)
 - **Bénéficiaires 2016 :** 616 ménages
 - **Méthode de chiffrage :** Reconstitution de base taxable à partir de données autres que fiscales
@@ -1816,7 +1816,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 30 | 29 | 42 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p074-c03 -->
 - **Mission et programme :** Culture / Patrimoines (P175)
 - **Bénéficiaires 2016 :** 9 565 ménages
 - **Méthode de chiffrage :** Simulation
@@ -1835,7 +1835,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 166 | 172 | 178 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p074-c04 -->
 - **Mission et programme :** Cohésion des territoires / Urbanisme, territoires et amélioration de l'habitat (P135)
 - **Bénéficiaires 2016 :** 51 151 ménages
 - **Méthode de chiffrage :** Simulation
@@ -1854,7 +1854,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 774 | 760 | 760 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p074-c05 -->
 - **Mission et programme :** Cohésion des territoires / Urbanisme, territoires et amélioration de l'habitat (P135)
 - **Bénéficiaires 2016 :** (nombre non déterminé) ménages
 - **Méthode de chiffrage :** Simulation
@@ -1877,7 +1877,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 387 | 380 | 380 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p075-c01 -->
 - **Mission et programme :** Cohésion des territoires / Urbanisme, territoires et amélioration de l'habitat (P135)
 - **Bénéficiaires 2016 :** (nombre non déterminé) ménages
 - **Méthode de chiffrage :** Simulation
@@ -1896,7 +1896,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 225 | 205 | 205 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p075-c02 -->
 - **Mission et programme :** Outre-mer / Conditions de vie outre-mer (P123)
 - **Bénéficiaires 2016 :** 8 872 ménages
 - **Méthode de chiffrage :** Simulation
@@ -1915,7 +1915,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 1 | ε | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p075-c03 -->
 - **Mission et programme :** Écologie, développement et mobilité durables / Paysages, eau et biodiversité (P113)
 - **Bénéficiaires 2016 :** 452 ménages
 - **Méthode de chiffrage :** Simulation
@@ -1934,7 +1934,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 23 | 22 | 22 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p075-c04 -->
 - **Mission et programme :** Outre-mer / Conditions de vie outre-mer (P123)
 - **Missions et programmes à titre subsidiaire :** Cohésion des territoires / Urbanisme, territoires et amélioration de l'habitat (P135)
 - **Bénéficiaires 2016 :** (nombre non déterminé) ménages
@@ -1954,7 +1954,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 11 | 11 | 11 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p075-c05 -->
 - **Mission et programme :** Outre-mer / Conditions de vie outre-mer (P123)
 - **Missions et programmes à titre subsidiaire :** Cohésion des territoires / Urbanisme, territoires et amélioration de l'habitat (P135)
 - **Bénéficiaires 2016 :** (nombre non déterminé) ménages
@@ -1978,7 +1978,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 1 | 1 | 1 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p076-c01 -->
 - **Mission et programme :** Outre-mer / Conditions de vie outre-mer (P123)
 - **Bénéficiaires 2016 :** 231 ménages
 - **Méthode de chiffrage :** Simulation
@@ -1997,7 +1997,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 191 | 354 | 554 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p076-c02 -->
 - **Mission et programme :** Cohésion des territoires / Urbanisme, territoires et amélioration de l'habitat (P135)
 - **Bénéficiaires 2016 :** 59 044 ménages
 - **Méthode de chiffrage :** Simulation
@@ -2016,7 +2016,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 5 | 5 | 5 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p076-c03 -->
 - **Mission et programme :** Agriculture, alimentation, forêt et affaires rurales / Compétitivité et durabilité de l'agriculture, de l'agroalimentaire, de la forêt, de la pêche et de l'aquaculture (P149)
 - **Bénéficiaires 2016 :** 7 213 ménages
 - **Méthode de chiffrage :** Simulation
@@ -2035,7 +2035,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | ε | ε | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p076-c04 -->
 - **Mission et programme :** Médias, livre et industries culturelles / Presse et médias (P180)
 - **Bénéficiaires 2016 :** 158 ménages
 - **Méthode de chiffrage :** Simulation
@@ -2054,7 +2054,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | - | - | 17 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p076-c05 -->
 - **Mission et programme :** Économie / Développement des entreprises et régulations (P134)
 - **Bénéficiaires 2016 :** 0 ménages
 - **Fiabilité :** Ordre de grandeur
@@ -2078,7 +2078,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 405 | 405 | 405 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p077-c01 -->
 - **Mission et programme :** Outre-mer / Conditions de vie outre-mer (P123)
 - **Bénéficiaires 2016 :** 471 761 ménages
 - **Méthode de chiffrage :** Simulation
@@ -2097,7 +2097,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p077-c02 -->
 - **Mission et programme :** Culture / Création (P131)
 - **Bénéficiaires 2016 :** (nombre non déterminé) ménages
 - **Création / modification :** 1953 / 1994
@@ -2114,7 +2114,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | ε | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p077-c03 -->
 - **Mission et programme :** Justice / Accès au droit et à la justice (P101)
 - **Bénéficiaires 2016 :** 140 ménages
 - **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
@@ -2141,7 +2141,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 1 | 1 | 1 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p078-c01 -->
 - **Mission et programme :** Agriculture, alimentation, forêt et affaires rurales / Compétitivité et durabilité de l'agriculture, de l'agroalimentaire, de la forêt, de la pêche et de l'aquaculture (P149)
 - **Bénéficiaires 2016 :** (nombre non déterminé) ménages
 - **Méthode de chiffrage :** Reconstitution de base taxable à partir de données autres que fiscales
@@ -2160,7 +2160,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | ε | ε | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p078-c02 -->
 - **Mission et programme :** Direction de l'action du Gouvernement / Coordination du travail gouvernemental (P129)
 - **Bénéficiaires 2016 :** (nombre non déterminé) ménages
 - **Méthode de chiffrage :** Reconstitution de base taxable à partir de données autres que fiscales
@@ -2179,7 +2179,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 1 440 | 1 600 | 1 600 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p078-c03 -->
 - **Mission et programme :** Engagements financiers de l'État / Épargne (P145)
 - **Bénéficiaires 2016 :** (nombre non déterminé) ménages
 - **Méthode de chiffrage :** Reconstitution de base taxable à partir de données autres que fiscales
@@ -2198,7 +2198,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 440 | 450 | 455 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p078-c04 -->
 - **Mission et programme :** Travail et emploi / Accompagnement des mutations économiques et développement de l'emploi (P103)
 - **Missions et programmes à titre subsidiaire :** Enseignement scolaire / Enseignement scolaire public du second degré (P141) ; Recherche et enseignement supérieur / Vie étudiante (P231)
 - **Bénéficiaires 2016 :** (nombre non déterminé) ménages
@@ -2218,7 +2218,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 360 | 375 | 380 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p078-c05 -->
 - **Mission et programme :** Travail et emploi / Amélioration de la qualité de l'emploi et des relations du travail (P111)
 - **Bénéficiaires 2016 :** 4 000 000 ménages
 - **Méthode de chiffrage :** Reconstitution de base taxable à partir de données autres que fiscales
@@ -2241,7 +2241,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 72 | 74 | 79 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p079-c01 -->
 - **Mission et programme :** Économie / Développement des entreprises et régulations (P134)
 - **Bénéficiaires 2016 :** 4 149 613 ménages
 - **Méthode de chiffrage :** Reconstitution de base taxable à partir de données autres que fiscales
@@ -2260,7 +2260,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 135 | 135 | 135 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p079-c02 -->
 - **Mission et programme :** Travail et emploi / Amélioration de la qualité de l'emploi et des relations du travail (P111)
 - **Missions et programmes à titre subsidiaire :** Écologie, développement et mobilité durables / Infrastructures et services de transports (P203)
 - **Bénéficiaires 2016 :** (nombre non déterminé) ménages
@@ -2280,7 +2280,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 10 | 10 | 10 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p079-c03 -->
 - **Mission et programme :** Travail et emploi / Amélioration de la qualité de l'emploi et des relations du travail (P111)
 - **Bénéficiaires 2016 :** (nombre non déterminé) ménages
 - **Méthode de chiffrage :** Reconstitution de base taxable à partir de données autres que fiscales
@@ -2299,7 +2299,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 375 | 375 | 375 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p079-c04 -->
 - **Mission et programme :** Santé / Protection maladie (P183)
 - **Bénéficiaires 2016 :** (nombre non déterminé) ménages
 - **Méthode de chiffrage :** Reconstitution de base taxable à partir de données autres que fiscales
@@ -2318,7 +2318,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | ε | ε | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p079-c05 -->
 - **Mission et programme :** Cohésion des territoires / Impulsion et coordination de la politique d'aménagement du territoire (P112)
 - **Bénéficiaires 2016 :** (nombre non déterminé) ménages
 - **Méthode de chiffrage :** Reconstitution de base taxable à partir de données autres que fiscales
@@ -2341,7 +2341,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 55 | 55 | 55 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p080-c01 -->
 - **Mission et programme :** Sécurités / Sécurité civile (P161)
 - **Bénéficiaires 2016 :** 193 656 ménages
 - **Méthode de chiffrage :** Reconstitution de base taxable à partir de données autres que fiscales
@@ -2360,7 +2360,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 155 | 155 | 155 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p080-c02 -->
 - **Mission et programme :** Économie / Développement des entreprises et régulations (P134)
 - **Bénéficiaires 2016 :** (nombre non déterminé) ménages
 - **Méthode de chiffrage :** Simulation
@@ -2379,7 +2379,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 180 | 175 | 175 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p080-c03 -->
 - **Mission et programme :** Anciens combattants, mémoire et liens avec la nation / Reconnaissance et réparation en faveur du monde combattant (P169)
 - **Missions et programmes à titre subsidiaire :** Anciens combattants, mémoire et liens avec la nation / Indemnisation des victimes des persécutions antisémites et des actes de barbarie pendant la seconde guerre mondiale (P158)
 - **Bénéficiaires 2016 :** 1 753 886 ménages
@@ -2399,7 +2399,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 47 | 62 | 65 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p080-c04 -->
 - **Mission et programme :** Défense / Préparation et emploi des forces (P178)
 - **Missions et programmes à titre subsidiaire :** Sécurités / Gendarmerie nationale (P152)
 - **Bénéficiaires 2016 :** (nombre non déterminé) ménages
@@ -2419,7 +2419,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p080-c05 -->
 - **Mission et programme :** Engagements financiers de l'État / Épargne (P145)
 - **Bénéficiaires 2016 :** (nombre non déterminé) ménages
 - **Création / modification :** 1992 / 2000
@@ -2440,7 +2440,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 4 | 4 | 4 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p081-c01 -->
 - **Mission et programme :** Travail et emploi / Accompagnement des mutations économiques et développement de l'emploi (P103)
 - **Missions et programmes à titre subsidiaire :** Économie / Développement des entreprises et régulations (P134)
 - **Bénéficiaires 2016 :** 9 596 ménages
@@ -2460,7 +2460,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 163 | 159 | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p081-c02 -->
 - **Mission et programme :** Économie / Développement des entreprises et régulations (P134)
 - **Bénéficiaires 2016 :** 11 256 ménages
 - **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
@@ -2479,7 +2479,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 290 | 295 | 300 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p081-c03 -->
 - **Mission et programme :** Recherche et enseignement supérieur / Vie étudiante (P231)
 - **Missions et programmes à titre subsidiaire :** Enseignement scolaire / Enseignement scolaire public du second degré (P141)
 - **Bénéficiaires 2016 :** (nombre non déterminé) ménages
@@ -2499,7 +2499,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 9 | 9 | 9 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p081-c04 -->
 - **Mission et programme :** Santé / Protection maladie (P183)
 - **Bénéficiaires 2016 :** 18 819 ménages
 - **Méthode de chiffrage :** Reconstitution de base taxable à partir de données autres que fiscales
@@ -2518,7 +2518,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 31 | 31 | 31 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p081-c05 -->
 - **Mission et programme :** Travail et emploi / Accompagnement des mutations économiques et développement de l'emploi (P103)
 - **Bénéficiaires 2016 :** (nombre non déterminé) ménages
 - **Méthode de chiffrage :** Reconstitution de base taxable à partir de données autres que fiscales
@@ -2541,7 +2541,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 5 | 5 | 5 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p082-c01 -->
 - **Mission et programme :** Économie / Développement des entreprises et régulations (P134)
 - **Bénéficiaires 2016 :** (nombre non déterminé) ménages
 - **Méthode de chiffrage :** Reconstitution de base taxable à partir de données autres que fiscales
@@ -2560,7 +2560,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 289 | 315 | 335 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p082-c02 -->
 - **Mission et programme :** Travail et emploi / Accompagnement des mutations économiques et développement de l'emploi (P103)
 - **Bénéficiaires 2016 :** 358 906 ménages
 - **Méthode de chiffrage :** Reconstitution de base taxable à partir de données autres que fiscales
@@ -2579,7 +2579,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 2 | 3 | 3 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p082-c03 -->
 - **Mission et programme :** Engagements financiers de l'État / Épargne (P145)
 - **Bénéficiaires 2016 :** 3 019 ménages
 - **Méthode de chiffrage :** Reconstitution de base taxable à partir de données autres que fiscales
@@ -2598,7 +2598,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 13 | 10 | 7 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p082-c04 -->
 - **Mission et programme :** Défense / Soutien de la politique de la défense (P212)
 - **Bénéficiaires 2016 :** (nombre non déterminé) ménages
 - **Méthode de chiffrage :** Reconstitution de base taxable à partir de données autres que fiscales
@@ -2617,7 +2617,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 4 | 4 | 4 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p082-c05 -->
 - **Mission et programme :** Défense / Soutien de la politique de la défense (P212)
 - **Bénéficiaires 2016 :** 427 ménages
 - **Méthode de chiffrage :** Reconstitution de base taxable à partir de données autres que fiscales
@@ -2640,7 +2640,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 15 | 15 | 15 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p083-c01 -->
 - **Mission et programme :** Solidarité, insertion et égalité des chances / Handicap et dépendance (P157)
 - **Bénéficiaires 2016 :** (nombre non déterminé) ménages
 - **Méthode de chiffrage :** Reconstitution de base taxable à partir de données autres que fiscales
@@ -2659,7 +2659,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | ε | ε | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p083-c02 -->
 - **Mission et programme :** Anciens combattants, mémoire et liens avec la nation / Reconnaissance et réparation en faveur du monde combattant (P169)
 - **Bénéficiaires 2016 :** 35 ménages
 - **Méthode de chiffrage :** Reconstitution de base taxable à partir de données autres que fiscales
@@ -2678,7 +2678,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | - | 24 | 27 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p083-c03 -->
 - **Mission et programme :** Défense / Préparation et emploi des forces (P178)
 - **Bénéficiaires 2016 :** (nombre non déterminé) ménages
 - **Méthode de chiffrage :** Reconstitution de base taxable à partir de données autres que fiscales
@@ -2697,7 +2697,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 8 | 10 | 11 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p083-c04 -->
 - **Mission et programme :** Sécurités / Police nationale (P176)
 - **Missions et programmes à titre subsidiaire :** Sécurités / Gendarmerie nationale (P152)
 - **Bénéficiaires 2016 :** 23 890 ménages
@@ -2719,7 +2719,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 60 | 60 | 60 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p083-c05 -->
 - **Mission et programme :** Cohésion des territoires / Aide à l'accès au logement (P109)
 - **Bénéficiaires 2016 :** 5 220 000 ménages
 - **Méthode de chiffrage :** Reconstitution de base taxable à partir de données autres que fiscales
@@ -2742,7 +2742,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 1 960 | 1 905 | 1 905 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p084-c01 -->
 - **Mission et programme :** Solidarité, insertion et égalité des chances / Inclusion sociale et protection des personnes (P304)
 - **Missions et programmes à titre subsidiaire :** Solidarité, insertion et égalité des chances / Handicap et dépendance (P157)
 - **Bénéficiaires 2016 :** (nombre non déterminé) ménages
@@ -2762,7 +2762,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p084-c02 -->
 - **Mission et programme :** Cohésion des territoires / Hébergement, parcours vers le logement et insertion des personnes vulnérables (P177)
 - **Bénéficiaires 2016 :** (nombre non déterminé) ménages
 - **Création / modification :** 1939 / 2016
@@ -2779,7 +2779,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 380 | 400 | 420 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p084-c03 -->
 - **Mission et programme :** Santé / Prévention, sécurité sanitaire et offre de soins (P204)
 - **Bénéficiaires 2016 :** (nombre non déterminé) ménages
 - **Méthode de chiffrage :** Reconstitution de base taxable à partir de données autres que fiscales
@@ -2798,7 +2798,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 120 | 125 | 125 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p084-c04 -->
 - **Mission et programme :** Solidarité, insertion et égalité des chances / Handicap et dépendance (P157)
 - **Bénéficiaires 2016 :** 1 508 925 ménages
 - **Méthode de chiffrage :** Reconstitution de base taxable à partir de données autres que fiscales
@@ -2817,7 +2817,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 63 | 66 | 68 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p084-c05 -->
 - **Mission et programme :** Solidarité, insertion et égalité des chances / Handicap et dépendance (P157)
 - **Bénéficiaires 2016 :** 184 000 ménages
 - **Méthode de chiffrage :** Reconstitution de base taxable à partir de données autres que fiscales
@@ -2840,7 +2840,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 1 | 1 | 1 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p085-c01 -->
 - **Mission et programme :** Travail et emploi / Accès et retour à l'emploi (P102)
 - **Bénéficiaires 2016 :** 44 537 ménages
 - **Méthode de chiffrage :** Reconstitution de base taxable à partir de données autres que fiscales
@@ -2861,7 +2861,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | ε | ε | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p085-c02 -->
 - **Mission et programme :** Économie / Développement des entreprises et régulations (P134)
 - **Bénéficiaires 2016 :** (nombre non déterminé) entreprises et ménages
 - **Méthode de chiffrage :** Reconstitution de base taxable à partir de données autres que fiscales
@@ -2880,7 +2880,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 2 | 1 | 1 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p085-c03 -->
 - **Mission et programme :** Travail et emploi / Accès et retour à l'emploi (P102)
 - **Bénéficiaires 2016 :** 793 832 ménages
 - **Méthode de chiffrage :** Simulation
@@ -2899,7 +2899,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | ε | ε | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p085-c04 -->
 - **Mission et programme :** Économie / Développement des entreprises et régulations (P134)
 - **Bénéficiaires 2016 :** (nombre non déterminé) ménages
 - **Méthode de chiffrage :** Reconstitution de base taxable à partir de données autres que fiscales
@@ -2920,7 +2920,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 4 045 | 4 060 | 4 075 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p085-c05 -->
 - **Mission et programme :** Solidarité, insertion et égalité des chances / Handicap et dépendance (P157)
 - **Bénéficiaires 2016 :** 13 841 863 ménages
 - **Méthode de chiffrage :** Simulation
@@ -2943,7 +2943,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | - | ε | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p086-c01 -->
 - **Mission et programme :** Économie / Développement des entreprises et régulations (P134)
 - **Bénéficiaires 2016 :** 0 ménages
 - **Création / modification :** 2015 / 2016
@@ -2962,7 +2962,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 250 | 250 | 250 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p086-c02 -->
 - **Mission et programme :** Solidarité, insertion et égalité des chances / Inclusion sociale et protection des personnes (P304)
 - **Bénéficiaires 2016 :** (nombre non déterminé) ménages
 - **Méthode de chiffrage :** Reconstitution de base taxable à partir de données autres que fiscales
@@ -2981,7 +2981,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 107 | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p086-c03 -->
 - **Mission et programme :** Engagements financiers de l'État / Épargne (P145)
 - **Bénéficiaires 2016 :** 9 068 ménages
 - **Méthode de chiffrage :** Simulation
@@ -3000,7 +3000,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 21 | 21 | 21 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p086-c04 -->
 - **Mission et programme :** Économie / Développement des entreprises et régulations (P134)
 - **Bénéficiaires 2016 :** 582 entreprises et ménages
 - **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
@@ -3019,7 +3019,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 18 | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p086-c05 -->
 - **Mission et programme :** Engagements financiers de l'État / Épargne (P145)
 - **Bénéficiaires 2016 :** 4 365 ménages
 - **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
@@ -3042,7 +3042,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p087-c01 -->
 - **Mission et programme :** Travail et emploi / Accompagnement des mutations économiques et développement de l'emploi (P103)
 - **Bénéficiaires 2016 :** (nombre non déterminé) ménages
 - **Création / modification :** 1988 / 2006
@@ -3059,7 +3059,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 126 | 124 | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p087-c02 -->
 - **Mission et programme :** Cohésion des territoires / Urbanisme, territoires et amélioration de l'habitat (P135)
 - **Missions et programmes à titre subsidiaire :** Engagements financiers de l'État / Épargne (P145)
 - **Bénéficiaires 2016 :** 28 846 ménages
@@ -3079,7 +3079,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | - | ε | 0 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p087-c03 -->
 - **Mission et programme :** Sport, jeunesse et vie associative / Sport (P219)
 - **Bénéficiaires 2016 :** 0 ménages
 - **Méthode de chiffrage :** Reconstitution de base taxable à partir de données autres que fiscales
@@ -3106,7 +3106,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | - | ε | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p088-c01 -->
 - **Mission et programme :** Cohésion des territoires / Urbanisme, territoires et amélioration de l'habitat (P135)
 - **Bénéficiaires 2016 :** 0 ménages
 - **Méthode de chiffrage :** Reconstitution de base taxable à partir de données autres que fiscales
@@ -3127,7 +3127,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 1 355 | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p088-c02 -->
 - **Mission et programme :** Cohésion des territoires / Urbanisme, territoires et amélioration de l'habitat (P135)
 - **Missions et programmes à titre subsidiaire :** Écologie, développement et mobilité durables / Prévention des risques (P181)
 - **Bénéficiaires 2016 :** 1 675 000 ménages
@@ -3147,7 +3147,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 37 | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p088-c03 -->
 - **Mission et programme :** Cohésion des territoires / Urbanisme, territoires et amélioration de l'habitat (P135)
 - **Bénéficiaires 2016 :** 53 000 ménages
 - **Méthode de chiffrage :** Simulation
@@ -3166,7 +3166,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 45 | 45 | 45 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p088-c04 -->
 - **Mission et programme :** Cohésion des territoires / Urbanisme, territoires et amélioration de l'habitat (P135)
 - **Bénéficiaires 2016 :** 70 000 ménages
 - **Méthode de chiffrage :** Simulation
@@ -3189,7 +3189,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 4 | 4 | 4 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p089-c01 -->
 - **Mission et programme :** Culture / Patrimoines (P175)
 - **Bénéficiaires 2016 :** 5 675 ménages
 - **Méthode de chiffrage :** Simulation
@@ -3208,7 +3208,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 285 | 190 | 95 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p089-c02 -->
 - **Mission et programme :** Cohésion des territoires / Urbanisme, territoires et amélioration de l'habitat (P135)
 - **Bénéficiaires 2016 :** 215 000 ménages
 - **Méthode de chiffrage :** Simulation
@@ -3227,7 +3227,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 17 | 14 | 10 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p089-c03 -->
 - **Mission et programme :** Cohésion des territoires / Urbanisme, territoires et amélioration de l'habitat (P135)
 - **Bénéficiaires 2016 :** 21 000 ménages
 - **Méthode de chiffrage :** Simulation
@@ -3246,7 +3246,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 13 | 13 | 13 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p089-c04 -->
 - **Mission et programme :** Cohésion des territoires / Urbanisme, territoires et amélioration de l'habitat (P135)
 - **Bénéficiaires 2016 :** 8 700 ménages
 - **Méthode de chiffrage :** Simulation
@@ -3265,7 +3265,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | ε | ε | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p089-c05 -->
 - **Mission et programme :** Écologie, développement et mobilité durables / Paysages, eau et biodiversité (P113)
 - **Bénéficiaires 2016 :** 475 ménages
 - **Méthode de chiffrage :** Simulation
@@ -3288,7 +3288,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 <!-- entete-page: 90 Chiffrages des dépenses fiscales Voies et Moyens II IMPÔT SUR LE REVENU PLF 2018 -->
 <!-- entete-page: (en millions d’euros) Revenus fonciers 2016 2017 2018 N° de la mesure Mesure -->
 
-<!-- champs -->
+<!-- champs id=p090-c01 -->
 - **Mission et programme :** Cohésion des territoires / Urbanisme, territoires et amélioration de l'habitat (P135)
 - **Bénéficiaires 2016 :** 29 600 ménages
 - **Méthode de chiffrage :** Simulation
@@ -3307,7 +3307,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 40 | 40 | 40 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p090-c02 -->
 - **Mission et programme :** Cohésion des territoires / Urbanisme, territoires et amélioration de l'habitat (P135)
 - **Bénéficiaires 2016 :** 42 000 ménages
 - **Méthode de chiffrage :** Simulation
@@ -3326,7 +3326,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 3 | 3 | 3 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p090-c03 -->
 - **Mission et programme :** Cohésion des territoires / Urbanisme, territoires et amélioration de l'habitat (P135)
 - **Bénéficiaires 2016 :** 1 400 ménages
 - **Méthode de chiffrage :** Simulation
@@ -3345,7 +3345,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | - | - | 12 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p090-c04 -->
 - **Mission et programme :** Cohésion des territoires / Urbanisme, territoires et amélioration de l'habitat (P135)
 - **Bénéficiaires 2016 :** 0 ménages
 - **Méthode de chiffrage :** Reconstitution de base taxable à partir de données autres que fiscales
@@ -3366,7 +3366,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 45 | 45 | 45 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p090-c05 -->
 - **Mission et programme :** Culture / Patrimoines (P175)
 - **Bénéficiaires 2016 :** (nombre non déterminé) ménages
 - **Méthode de chiffrage :** Simulation
@@ -3393,7 +3393,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 714 | 802 | 858 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p091-c01 -->
 - **Mission et programme :** Engagements financiers de l'État / Épargne (P145)
 - **Bénéficiaires 2016 :** 22 300 000 ménages
 - **Méthode de chiffrage :** Reconstitution de base taxable à partir de données autres que fiscales
@@ -3412,7 +3412,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 324 | 267 | 278 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p091-c02 -->
 - **Mission et programme :** Engagements financiers de l'État / Épargne (P145)
 - **Bénéficiaires 2016 :** 60 000 000 ménages
 - **Méthode de chiffrage :** Reconstitution de base taxable à partir de données autres que fiscales
@@ -3431,7 +3431,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 36 | 30 | 30 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p091-c03 -->
 - **Mission et programme :** Engagements financiers de l'État / Épargne (P145)
 - **Bénéficiaires 2016 :** (nombre non déterminé) ménages
 - **Méthode de chiffrage :** Reconstitution de base taxable à partir de données autres que fiscales
@@ -3450,7 +3450,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 148 | 124 | 127 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p091-c04 -->
 - **Mission et programme :** Engagements financiers de l'État / Épargne (P145)
 - **Missions et programmes à titre subsidiaire :** Écologie, développement et mobilité durables / Conduite et pilotage des politiques de l'écologie, du développement et de la mobilité durables (P217)
 - **Bénéficiaires 2016 :** 24 700 000 ménages
@@ -3470,7 +3470,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 37 | 31 | 31 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p091-c05 -->
 - **Mission et programme :** Engagements financiers de l'État / Épargne (P145)
 - **Bénéficiaires 2016 :** 8 900 000 ménages
 - **Méthode de chiffrage :** Reconstitution de base taxable à partir de données autres que fiscales
@@ -3493,7 +3493,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 16 | 13 | 13 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p092-c01 -->
 - **Mission et programme :** Engagements financiers de l'État / Épargne (P145)
 - **Bénéficiaires 2016 :** (nombre non déterminé) ménages
 - **Méthode de chiffrage :** Reconstitution de base taxable à partir de données autres que fiscales
@@ -3512,7 +3512,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p092-c02 -->
 - **Mission et programme :** Engagements financiers de l'État / Épargne (P145)
 - **Bénéficiaires 2016 :** (nombre non déterminé) ménages
 - **Création / modification :** 1959 / 1991
@@ -3529,7 +3529,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 320 | 320 | 320 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p092-c03 -->
 - **Mission et programme :** Engagements financiers de l'État / Épargne (P145)
 - **Bénéficiaires 2016 :** 10 000 000 ménages
 - **Méthode de chiffrage :** Reconstitution de base taxable à partir de données autres que fiscales
@@ -3548,7 +3548,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | ε | ε | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p092-c04 -->
 - **Mission et programme :** Engagements financiers de l'État / Épargne (P145)
 - **Bénéficiaires 2016 :** (nombre non déterminé) entreprises et ménages
 - **Méthode de chiffrage :** Reconstitution de base taxable à partir de données autres que fiscales
@@ -3567,7 +3567,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 170 | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p092-c05 -->
 - **Mission et programme :** Économie / Développement des entreprises et régulations (P134)
 - **Bénéficiaires 2016 :** (nombre non déterminé) ménages
 - **Méthode de chiffrage :** Reconstitution de base taxable à partir de données autres que fiscales
@@ -3586,7 +3586,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 1 530 | 1 475 | 1 490 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p092-c06 -->
 - **Mission et programme :** Engagements financiers de l'État / Épargne (P145)
 - **Bénéficiaires 2016 :** (nombre non déterminé) ménages
 - **Méthode de chiffrage :** Reconstitution de base taxable à partir de données autres que fiscales
@@ -3609,7 +3609,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 10 | 10 | 10 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p093-c01 -->
 - **Mission et programme :** Engagements financiers de l'État / Épargne (P145)
 - **Bénéficiaires 2016 :** (nombre non déterminé) ménages
 - **Méthode de chiffrage :** Reconstitution de base taxable à partir de données autres que fiscales
@@ -3628,7 +3628,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p093-c02 -->
 - **Mission et programme :** Engagements financiers de l'État / Épargne (P145)
 - **Bénéficiaires 2016 :** (nombre non déterminé) entreprises et ménages
 - **Création / modification :** 1973 / 2008
@@ -3645,7 +3645,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 13 | 13 | 13 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p093-c03 -->
 - **Mission et programme :** Économie / Développement des entreprises et régulations (P134)
 - **Bénéficiaires 2016 :** (nombre non déterminé) ménages
 - **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
@@ -3664,7 +3664,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 272 | 184 | 184 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p093-c04 -->
 - **Mission et programme :** Engagements financiers de l'État / Épargne (P145)
 - **Bénéficiaires 2016 :** (nombre non déterminé) ménages
 - **Méthode de chiffrage :** Reconstitution de base taxable à partir de données autres que fiscales
@@ -3683,7 +3683,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | ε | ε | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p093-c05 -->
 - **Mission et programme :** Recherche et enseignement supérieur / Recherche et enseignement supérieur en matière économique et industrielle (P192)
 - **Bénéficiaires 2016 :** (nombre non déterminé) ménages
 - **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
@@ -3702,7 +3702,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 3 | 2 | 1 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p093-c06 -->
 - **Mission et programme :** Économie / Stratégie économique et fiscale (P305)
 - **Bénéficiaires 2016 :** (nombre non déterminé) ménages
 - **Méthode de chiffrage :** Reconstitution de base taxable à partir de données autres que fiscales
@@ -3725,7 +3725,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 3 | 3 | 3 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p094-c01 -->
 - **Mission et programme :** Économie / Développement des entreprises et régulations (P134)
 - **Bénéficiaires 2016 :** 11 707 ménages
 - **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
@@ -3744,7 +3744,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | ε | ε | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p094-c02 -->
 - **Mission et programme :** Agriculture, alimentation, forêt et affaires rurales / Compétitivité et durabilité de l'agriculture, de l'agroalimentaire, de la forêt, de la pêche et de l'aquaculture (P149)
 - **Bénéficiaires 2016 :** (nombre non déterminé) ménages
 - **Méthode de chiffrage :** Reconstitution de base taxable à partir de données autres que fiscales
@@ -3765,7 +3765,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 1 | 1 | 1 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p094-c03 -->
 - **Mission et programme :** Aide publique au développement / Aide économique et financière au développement (P110)
 - **Bénéficiaires 2016 :** (nombre non déterminé) ménages
 - **Méthode de chiffrage :** Reconstitution de base taxable à partir de données autres que fiscales
@@ -3784,7 +3784,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | - | 1 | 1 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p094-c04 -->
 - **Mission et programme :** Engagements financiers de l'État / Épargne (P145)
 - **Bénéficiaires 2016 :** 0 ménages
 - **Méthode de chiffrage :** Reconstitution de base taxable à partir de données autres que fiscales
@@ -3811,7 +3811,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 10 | 10 | 10 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p095-c01 -->
 - **Mission et programme :** Cohésion des territoires / Urbanisme, territoires et amélioration de l'habitat (P135)
 - **Bénéficiaires 2016 :** (nombre non déterminé) ménages
 - **Méthode de chiffrage :** Reconstitution de base taxable à partir de données autres que fiscales
@@ -3830,7 +3830,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 10 | 10 | 10 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p095-c02 -->
 - **Mission et programme :** Solidarité, insertion et égalité des chances / Handicap et dépendance (P157)
 - **Bénéficiaires 2016 :** (nombre non déterminé) ménages
 - **Méthode de chiffrage :** Reconstitution de base taxable à partir de données autres que fiscales
@@ -3849,7 +3849,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 10 | 10 | 10 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p095-c03 -->
 - **Mission et programme :** Cohésion des territoires / Urbanisme, territoires et amélioration de l'habitat (P135)
 - **Bénéficiaires 2016 :** (nombre non déterminé) ménages
 - **Méthode de chiffrage :** Reconstitution de base taxable à partir de données autres que fiscales
@@ -3868,7 +3868,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | ε | ε | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p095-c04 -->
 - **Mission et programme :** Cohésion des territoires / Urbanisme, territoires et amélioration de l'habitat (P135)
 - **Bénéficiaires 2016 :** (nombre non déterminé) ménages
 - **Méthode de chiffrage :** Reconstitution de base taxable à partir de données autres que fiscales
@@ -3891,7 +3891,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 35 | 40 | 40 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p096-c01 -->
 - **Mission et programme :** Cohésion des territoires / Urbanisme, territoires et amélioration de l'habitat (P135)
 - **Bénéficiaires 2016 :** (nombre non déterminé) ménages
 - **Méthode de chiffrage :** Reconstitution de base taxable à partir de données autres que fiscales
@@ -3910,7 +3910,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p096-c02 -->
 - **Mission et programme :** Solidarité, insertion et égalité des chances / Handicap et dépendance (P157)
 - **Bénéficiaires 2016 :** (nombre non déterminé) ménages
 - **Création / modification :** 2011 / 2011
@@ -3929,7 +3929,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 20 | 20 | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p096-c03 -->
 - **Mission et programme :** Cohésion des territoires / Urbanisme, territoires et amélioration de l'habitat (P135)
 - **Bénéficiaires 2016 :** (nombre non déterminé) ménages
 - **Méthode de chiffrage :** Reconstitution de base taxable à partir de données autres que fiscales
@@ -3948,7 +3948,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 40 | 30 | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p096-c04 -->
 - **Mission et programme :** Cohésion des territoires / Urbanisme, territoires et amélioration de l'habitat (P135)
 - **Bénéficiaires 2016 :** (nombre non déterminé)
 - **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
@@ -3969,7 +3969,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | ε | ε | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p096-c05 -->
 - **Mission et programme :** Culture / Patrimoines (P175)
 - **Bénéficiaires 2016 :** (nombre non déterminé) ménages
 - **Méthode de chiffrage :** Reconstitution de base taxable à partir de données autres que fiscales
@@ -3992,7 +3992,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 <!-- entete-page: PLF 2018 IMPÔT SUR LE REVENU Chiffrages des dépenses fiscales Voies et Moyens II 97 -->
 <!-- entete-page: (en millions d’euros) Plus-values des particuliers 2016 2017 2018 N° de la mesure Mesure -->
 
-<!-- champs -->
+<!-- champs id=p097-c01 -->
 - **Mission et programme :** Culture / Patrimoines (P175)
 - **Bénéficiaires 2016 :** (nombre non déterminé) ménages
 - **Méthode de chiffrage :** Reconstitution de base taxable à partir de données autres que fiscales
@@ -4011,7 +4011,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p097-c02 -->
 - **Mission et programme :** Cohésion des territoires / Urbanisme, territoires et amélioration de l'habitat (P135)
 - **Bénéficiaires 2016 :** (nombre non déterminé) ménages
 - **Création / modification :** 2011 / 2014
@@ -4032,7 +4032,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 172 | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p097-c03 -->
 - **Mission et programme :** Économie / Développement des entreprises et régulations (P134)
 - **Bénéficiaires 2016 :** 2 649 entreprises et ménages
 - **Méthode de chiffrage :** Simulation
@@ -4051,7 +4051,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 157 | 190 | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p097-c04 -->
 - **Mission et programme :** Économie / Développement des entreprises et régulations (P134)
 - **Bénéficiaires 2016 :** 9 710 ménages
 - **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
@@ -4072,7 +4072,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 120 | 120 | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p097-c05 -->
 - **Mission et programme :** Engagements financiers de l'État / Épargne (P145)
 - **Bénéficiaires 2016 :** (nombre non déterminé) ménages
 - **Méthode de chiffrage :** Reconstitution de base taxable à partir de données autres que fiscales
@@ -4091,7 +4091,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p097-c06 -->
 - **Mission et programme :** Engagements financiers de l'État / Épargne (P145)
 - **Bénéficiaires 2016 :** (nombre non déterminé) ménages
 - **Création / modification :** 1978 / 2007
@@ -4112,7 +4112,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p098-c01 -->
 - **Mission et programme :** Engagements financiers de l'État / Épargne (P145)
 - **Bénéficiaires 2016 :** (nombre non déterminé) ménages
 - **Création / modification :** 1999 / 2007
@@ -4129,7 +4129,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | ε | ε | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p098-c02 -->
 - **Mission et programme :** Engagements financiers de l'État / Épargne (P145)
 - **Bénéficiaires 2016 :** (nombre non déterminé) ménages
 - **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
@@ -4148,7 +4148,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p098-c03 -->
 - **Mission et programme :** Engagements financiers de l'État / Épargne (P145)
 - **Bénéficiaires 2016 :** (nombre non déterminé) ménages
 - **Création / modification :** 1987 / 2016
@@ -4165,7 +4165,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 60 | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p098-c04 -->
 - **Mission et programme :** Économie / Développement des entreprises et régulations (P134)
 - **Bénéficiaires 2016 :** (nombre non déterminé) ménages
 - **Méthode de chiffrage :** Reconstitution de base taxable à partir de données autres que fiscales
@@ -4184,7 +4184,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | ε | ε | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p098-c05 -->
 - **Mission et programme :** Économie / Développement des entreprises et régulations (P134)
 - **Bénéficiaires 2016 :** (nombre non déterminé) entreprises et ménages
 - **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
@@ -4203,7 +4203,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 4 | 5 | 5 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p098-c06 -->
 - **Mission et programme :** Économie / Développement des entreprises et régulations (P134)
 - **Bénéficiaires 2016 :** 473 ménages
 - **Méthode de chiffrage :** Simulation
@@ -4226,7 +4226,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | - | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p099-c01 -->
 - **Mission et programme :** Engagements financiers de l'État / Épargne (P145)
 - **Bénéficiaires 2016 :** (nombre non déterminé) ménages
 - **Création / modification :** 2015 / 2015
@@ -4251,7 +4251,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | ε | ε | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p100-c01 -->
 - **Mission et programme :** Recherche et enseignement supérieur / Recherche et enseignement supérieur en matière économique et industrielle (P192)
 - **Bénéficiaires 2016 :** (nombre non déterminé) entreprises
 - **Méthode de chiffrage :** Reconstitution de base taxable à partir de données autres que fiscales
@@ -4272,7 +4272,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p100-c02 -->
 - **Mission et programme :** Culture / Création (P131)
 - **Bénéficiaires 2016 :** (nombre non déterminé) ménages
 - **Création / modification :** 1986 / 2008
@@ -4289,7 +4289,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 23 | 23 | 23 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p100-c03 -->
 - **Mission et programme :** Santé / Prévention, sécurité sanitaire et offre de soins (P204)
 - **Bénéficiaires 2016 :** 7 368 entreprises
 - **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
@@ -4308,7 +4308,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 19 | 19 | 19 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p100-c04 -->
 - **Mission et programme :** Sport, jeunesse et vie associative / Sport (P219)
 - **Bénéficiaires 2016 :** (nombre non déterminé) ménages
 - **Méthode de chiffrage :** Reconstitution de base taxable à partir de données autres que fiscales
@@ -4327,7 +4327,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | ε | ε | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p100-c05 -->
 - **Mission et programme :** Économie / Développement des entreprises et régulations (P134)
 - **Bénéficiaires 2016 :** 177 entreprises
 - **Méthode de chiffrage :** Simulation
@@ -4352,7 +4352,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 8 | 8 | 8 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p101-c01 -->
 - **Mission et programme :** Santé / Prévention, sécurité sanitaire et offre de soins (P204)
 - **Bénéficiaires 2016 :** (nombre non déterminé) entreprises
 - **Méthode de chiffrage :** Reconstitution de base taxable à partir de données autres que fiscales
@@ -4371,7 +4371,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 14 | 14 | 14 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p101-c02 -->
 - **Mission et programme :** Gestion des finances publiques et des ressources humaines / Gestion fiscale et financière de l'État et du secteur public local (P156)
 - **Bénéficiaires 2016 :** (nombre non déterminé) entreprises
 - **Méthode de chiffrage :** Reconstitution de base taxable à partir de données autres que fiscales
@@ -4390,7 +4390,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p101-c03 -->
 - **Mission et programme :** Sport, jeunesse et vie associative / Sport (P219)
 - **Bénéficiaires 2016 :** (nombre non déterminé) ménages
 - **Création / modification :** 1948 / 2000
@@ -4409,7 +4409,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 1 | 1 | 1 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p101-c04 -->
 - **Mission et programme :** Culture / Création (P131)
 - **Bénéficiaires 2016 :** 692 entreprises
 - **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
@@ -4436,7 +4436,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 78 | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p102-c01 -->
 - **Mission et programme :** Agriculture, alimentation, forêt et affaires rurales / Compétitivité et durabilité de l'agriculture, de l'agroalimentaire, de la forêt, de la pêche et de l'aquaculture (P149)
 - **Bénéficiaires 2016 :** 40 800 entreprises
 - **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
@@ -4455,7 +4455,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 13 | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p102-c02 -->
 - **Mission et programme :** Agriculture, alimentation, forêt et affaires rurales / Compétitivité et durabilité de l'agriculture, de l'agroalimentaire, de la forêt, de la pêche et de l'aquaculture (P149)
 - **Bénéficiaires 2016 :** 5 000 entreprises
 - **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
@@ -4476,7 +4476,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 35 | 35 | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p102-c03 -->
 - **Mission et programme :** Agriculture, alimentation, forêt et affaires rurales / Compétitivité et durabilité de l'agriculture, de l'agroalimentaire, de la forêt, de la pêche et de l'aquaculture (P149)
 - **Bénéficiaires 2016 :** 14 365 entreprises
 - **Méthode de chiffrage :** Simulation
@@ -4497,7 +4497,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 12 | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p102-c04 -->
 - **Mission et programme :** Agriculture, alimentation, forêt et affaires rurales / Compétitivité et durabilité de l'agriculture, de l'agroalimentaire, de la forêt, de la pêche et de l'aquaculture (P149)
 - **Bénéficiaires 2016 :** (nombre non déterminé) entreprises
 - **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
@@ -4520,7 +4520,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p103-c01 -->
 - **Mission et programme :** Agriculture, alimentation, forêt et affaires rurales / Compétitivité et durabilité de l'agriculture, de l'agroalimentaire, de la forêt, de la pêche et de l'aquaculture (P149)
 - **Bénéficiaires 2016 :** (nombre non déterminé) entreprises
 - **Création / modification :** 2012 / 2012
@@ -4539,7 +4539,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 1 | - | - |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p103-c02 -->
 - **Mission et programme :** Agriculture, alimentation, forêt et affaires rurales / Compétitivité et durabilité de l'agriculture, de l'agroalimentaire, de la forêt, de la pêche et de l'aquaculture (P149)
 - **Bénéficiaires 2016 :** (nombre non déterminé) entreprises
 - **Méthode de chiffrage :** Reconstitution de base taxable à partir de données autres que fiscales
@@ -4566,7 +4566,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 2 | 1 | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p104-c01 -->
 - **Mission et programme :** Solidarité, insertion et égalité des chances / Handicap et dépendance (P157)
 - **Bénéficiaires 2016 :** 973 entreprises et ménages
 - **Méthode de chiffrage :** Reconstitution de base taxable à partir de données autres que fiscales
@@ -4585,7 +4585,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p104-c02 -->
 - **Mission et programme :** Cohésion des territoires / Urbanisme, territoires et amélioration de l'habitat (P135)
 - **Bénéficiaires 2016 :** (nombre non déterminé) ménages
 - **Création / modification :** 1952 / 2001
@@ -4602,7 +4602,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 1 | 1 | 1 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p104-c03 -->
 - **Mission et programme :** Écologie, développement et mobilité durables / Énergie, climat et après-mines (P174)
 - **Bénéficiaires 2016 :** (nombre non déterminé) ménages
 - **Méthode de chiffrage :** Reconstitution de base taxable à partir de données autres que fiscales
@@ -4623,7 +4623,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | ε | - | - |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p104-c04 -->
 - **Mission et programme :** Écologie, développement et mobilité durables / Affaires maritimes (P205)
 - **Bénéficiaires 2016 :** 155 entreprises
 - **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
@@ -4642,7 +4642,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 7 | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p104-c05 -->
 - **Mission et programme :** Cohésion des territoires / Urbanisme, territoires et amélioration de l'habitat (P135)
 - **Bénéficiaires 2016 :** 3 018 entreprises
 - **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
@@ -4674,7 +4674,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 87 | 100 | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p105-c01 -->
 - **Mission et programme :** Économie / Développement des entreprises et régulations (P134)
 - **Bénéficiaires 2016 :** 2 193 entreprises
 - **Méthode de chiffrage :** Simulation
@@ -4693,7 +4693,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 0 | 0 | - |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p105-c02 -->
 - **Mission et programme :** Économie / Développement des entreprises et régulations (P134)
 - **Bénéficiaires 2016 :** 0 entreprises
 - **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
@@ -4712,7 +4712,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | ε | ε | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p105-c03 -->
 - **Mission et programme :** Économie / Développement des entreprises et régulations (P134)
 - **Bénéficiaires 2016 :** (nombre non déterminé) entreprises
 - **Méthode de chiffrage :** Reconstitution de base taxable à partir de données autres que fiscales
@@ -4731,7 +4731,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | - | - | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p105-c04 -->
 - **Mission et programme :** Santé / Prévention, sécurité sanitaire et offre de soins (P204)
 - **Bénéficiaires 2016 :** 0 entreprises
 - **Création / modification :** 2015 / 2015
@@ -4763,7 +4763,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | ε | ε | - |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p106-c01 -->
 - **Mission et programme :** Cohésion des territoires / Impulsion et coordination de la politique d'aménagement du territoire (P112)
 - **Bénéficiaires 2016 :** (nombre non déterminé) entreprises
 - **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
@@ -4782,7 +4782,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 2 | 3 | 2 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p106-c02 -->
 - **Mission et programme :** Économie / Développement des entreprises et régulations (P134)
 - **Bénéficiaires 2016 :** (nombre non déterminé) entreprises
 - **Méthode de chiffrage :** Reconstitution de base taxable à partir de données autres que fiscales
@@ -4801,7 +4801,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | ε | 1 | 1 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p106-c03 -->
 - **Mission et programme :** Économie / Développement des entreprises et régulations (P134)
 - **Bénéficiaires 2016 :** (nombre non déterminé) entreprises
 - **Méthode de chiffrage :** Reconstitution de base taxable à partir de données autres que fiscales
@@ -4820,7 +4820,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 4 | 4 | 1 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p106-c04 -->
 - **Mission et programme :** Agriculture, alimentation, forêt et affaires rurales / Compétitivité et durabilité de l'agriculture, de l'agroalimentaire, de la forêt, de la pêche et de l'aquaculture (P149)
 - **Bénéficiaires 2016 :** (nombre non déterminé) entreprises
 - **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
@@ -4846,7 +4846,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | ε | 4 | 8 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p107-c01 -->
 - **Mission et programme :** Agriculture, alimentation, forêt et affaires rurales / Compétitivité et durabilité de l'agriculture, de l'agroalimentaire, de la forêt, de la pêche et de l'aquaculture (P149)
 - **Bénéficiaires 2016 :** (nombre non déterminé) entreprises
 - **Méthode de chiffrage :** Reconstitution de base taxable à partir de données autres que fiscales
@@ -4867,7 +4867,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 5 555 | 5 707 | 5 802 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p107-c02 -->
 - **Mission et programme :** Recherche et enseignement supérieur / Recherches scientifiques et technologiques pluridisciplinaires (P172)
 - **Bénéficiaires 2016 :** 22 194 entreprises
 - **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
@@ -4886,7 +4886,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p107-c03 -->
 - **Mission et programme :** Économie / Développement des entreprises et régulations (P134)
 - **Bénéficiaires 2016 :** (nombre non déterminé) entreprises
 - **Création / modification :** 1999 / 1999
@@ -4903,7 +4903,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 173 | 176 | 180 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p107-c04 -->
 - **Mission et programme :** Recherche et enseignement supérieur / Recherche et enseignement supérieur en matière économique et industrielle (P192)
 - **Bénéficiaires 2016 :** (nombre non déterminé) entreprises
 - **Méthode de chiffrage :** Reconstitution de base taxable à partir de données autres que fiscales
@@ -4935,7 +4935,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 15 | 15 | 15 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p108-c01 -->
 - **Mission et programme :** Économie / Développement des entreprises et régulations (P134)
 - **Bénéficiaires 2016 :** 2 190 entreprises
 - **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
@@ -4956,7 +4956,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 2 | 2 | 2 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p108-c02 -->
 - **Mission et programme :** Culture / Création (P131)
 - **Bénéficiaires 2016 :** (nombre non déterminé) entreprises
 - **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
@@ -4975,7 +4975,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 80 | 450 | 720 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p108-c03 -->
 - **Mission et programme :** Économie / Développement des entreprises et régulations (P134)
 - **Bénéficiaires 2016 :** 170 000 entreprises
 - **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
@@ -4994,7 +4994,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p108-c04 -->
 - **Mission et programme :** Écologie, développement et mobilité durables / Énergie, climat et après-mines (P174)
 - **Bénéficiaires 2016 :** (nombre non déterminé) entreprises
 - **Création / modification :** 2015 / 2016
@@ -5013,7 +5013,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 51 | 56 | 56 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p108-c05 -->
 - **Mission et programme :** Cohésion des territoires / Impulsion et coordination de la politique d'aménagement du territoire (P112)
 - **Bénéficiaires 2016 :** 5 135 entreprises
 - **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
@@ -5039,7 +5039,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 2 | ε | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p109-c01 -->
 - **Mission et programme :** Culture / Patrimoines (P175)
 - **Bénéficiaires 2016 :** 145 entreprises
 - **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
@@ -5058,7 +5058,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p109-c02 -->
 - **Mission et programme :** Économie / Développement des entreprises et régulations (P134)
 - **Bénéficiaires 2016 :** (nombre non déterminé) entreprises
 - **Création / modification :** 2002 / 2002
@@ -5075,7 +5075,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 94 | 109 | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p109-c03 -->
 - **Mission et programme :** Solidarité, insertion et égalité des chances / Inclusion sociale et protection des personnes (P304)
 - **Missions et programmes à titre subsidiaire :** Solidarité, insertion et égalité des chances / Égalité entre les femmes et les hommes (P137)
 - **Bénéficiaires 2016 :** 8 594 entreprises
@@ -5095,7 +5095,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 930 | 990 | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p109-c04 -->
 - **Mission et programme :** Sport, jeunesse et vie associative / Jeunesse et vie associative (P163)
 - **Missions et programmes à titre subsidiaire :** Recherche et enseignement supérieur / Formations supérieures et recherche universitaire (P150)
 - **Bénéficiaires 2016 :** 58 787 entreprises
@@ -5115,7 +5115,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 231 | 213 | 213 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p109-c05 -->
 - **Mission et programme :** Travail et emploi / Accompagnement des mutations économiques et développement de l'emploi (P103)
 - **Bénéficiaires 2016 :** 140 870 entreprises
 - **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
@@ -5141,7 +5141,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 23 | 22 | 22 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p110-c01 -->
 - **Mission et programme :** Économie / Développement des entreprises et régulations (P134)
 - **Bénéficiaires 2016 :** 1 633 entreprises
 - **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
@@ -5160,7 +5160,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 935 | 776 | 951 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p110-c02 -->
 - **Mission et programme :** Cohésion des territoires / Urbanisme, territoires et amélioration de l'habitat (P135)
 - **Bénéficiaires 2016 :** (nombre non déterminé) ménages
 - **Méthode de chiffrage :** Reconstitution de base taxable à partir de données autres que fiscales
@@ -5179,7 +5179,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 51 | 48 | 48 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p110-c03 -->
 - **Mission et programme :** Travail et emploi / Accompagnement des mutations économiques et développement de l'emploi (P103)
 - **Bénéficiaires 2016 :** 206 362 entreprises
 - **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
@@ -5198,7 +5198,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 29 | 49 | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p110-c04 -->
 - **Mission et programme :** Agriculture, alimentation, forêt et affaires rurales / Compétitivité et durabilité de l'agriculture, de l'agroalimentaire, de la forêt, de la pêche et de l'aquaculture (P149)
 - **Bénéficiaires 2016 :** 12 237 entreprises
 - **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
@@ -5217,7 +5217,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 26 | 25 | 28 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p110-c05 -->
 - **Mission et programme :** Culture / Création (P131)
 - **Bénéficiaires 2016 :** 1 576 entreprises
 - **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
@@ -5236,7 +5236,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 12 | 10 | 10 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p110-c06 -->
 - **Mission et programme :** Travail et emploi / Amélioration de la qualité de l'emploi et des relations du travail (P111)
 - **Bénéficiaires 2016 :** 3 487 entreprises
 - **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
@@ -5262,7 +5262,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 75 | 57 | 51 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p111-c01 -->
 - **Mission et programme :** Cohésion des territoires / Urbanisme, territoires et amélioration de l'habitat (P135)
 - **Bénéficiaires 2016 :** 22 930 ménages
 - **Méthode de chiffrage :** Reconstitution de base taxable à partir de données autres que fiscales
@@ -5281,7 +5281,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 77 | 67 | 67 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p111-c02 -->
 - **Mission et programme :** Outre-mer / Emploi outre-mer (P138)
 - **Bénéficiaires 2016 :** 7 100 entreprises
 - **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
@@ -5300,7 +5300,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p111-c03 -->
 - **Mission et programme :** Cohésion des territoires / Urbanisme, territoires et amélioration de l'habitat (P135)
 - **Bénéficiaires 2016 :** (nombre non déterminé)
 - **Création / modification :** 2011 / 2014
@@ -5317,7 +5317,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 12 898 | 16 451 | 20 964 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p111-c04 -->
 - **Mission et programme :** Économie / Développement des entreprises et régulations (P134)
 - **Bénéficiaires 2016 :** 1 217 350 entreprises
 - **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
@@ -5336,7 +5336,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 40 | 85 | 125 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p111-c05 -->
 - **Mission et programme :** Outre-mer / Conditions de vie outre-mer (P123)
 - **Bénéficiaires 2016 :** 704 entreprises
 - **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
@@ -5368,7 +5368,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 36 | 24 | 12 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p112-c01 -->
 - **Mission et programme :** Cohésion des territoires / Politique de la ville (P147)
 - **Bénéficiaires 2016 :** 4 100 entreprises
 - **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
@@ -5387,7 +5387,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 192 | 196 | 201 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p112-c02 -->
 - **Mission et programme :** Cohésion des territoires / Politique de la ville (P147)
 - **Bénéficiaires 2016 :** 18 000 entreprises
 - **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
@@ -5406,7 +5406,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 46 | 55 | 61 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p112-c03 -->
 - **Mission et programme :** Cohésion des territoires / Impulsion et coordination de la politique d'aménagement du territoire (P112)
 - **Bénéficiaires 2016 :** 10 400 entreprises
 - **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
@@ -5425,7 +5425,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 2 | 2 | 2 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p112-c04 -->
 - **Mission et programme :** Recherche et enseignement supérieur / Recherche et enseignement supérieur en matière économique et industrielle (P192)
 - **Bénéficiaires 2016 :** 360 entreprises
 - **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
@@ -5457,7 +5457,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p113-c01 -->
 - **Mission et programme :** Cohésion des territoires / Urbanisme, territoires et amélioration de l'habitat (P135)
 - **Bénéficiaires 2016 :** (nombre non déterminé) entreprises
 - **Création / modification :** 1953 / 1959
@@ -5476,7 +5476,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | ε | ε | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p113-c02 -->
 - **Mission et programme :** Économie / Développement des entreprises et régulations (P134)
 - **Bénéficiaires 2016 :** 219 entreprises
 - **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
@@ -5495,7 +5495,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 6 | 5 | 5 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p113-c03 -->
 - **Mission et programme :** Économie / Développement des entreprises et régulations (P134)
 - **Bénéficiaires 2016 :** 1 649 entreprises
 - **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
@@ -5516,7 +5516,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 3 | 3 | 3 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p113-c04 -->
 - **Mission et programme :** Cohésion des territoires / Impulsion et coordination de la politique d'aménagement du territoire (P112)
 - **Bénéficiaires 2016 :** 270 entreprises
 - **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
@@ -5544,7 +5544,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 1 | 1 | 1 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p114-c01 -->
 - **Mission et programme :** Médias, livre et industries culturelles / Presse et médias (P180)
 - **Bénéficiaires 2016 :** 78 entreprises
 - **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
@@ -5563,7 +5563,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | ε | ε | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p114-c02 -->
 - **Mission et programme :** Économie / Développement des entreprises et régulations (P134)
 - **Bénéficiaires 2016 :** 11 entreprises
 - **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
@@ -5582,7 +5582,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 0 | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p114-c03 -->
 - **Mission et programme :** Économie / Développement des entreprises et régulations (P134)
 - **Bénéficiaires 2016 :** 1 500 entreprises
 - **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
@@ -5601,7 +5601,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 10 | 10 | 10 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p114-c04 -->
 - **Mission et programme :** Économie / Développement des entreprises et régulations (P134)
 - **Bénéficiaires 2016 :** (nombre non déterminé) entreprises
 - **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
@@ -5620,7 +5620,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | - | - | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p114-c05 -->
 - **Mission et programme :** Économie / Stratégie économique et fiscale (P305)
 - **Bénéficiaires 2016 :** 0 entreprises
 - **Création / modification :** 2016 / 2016
@@ -5639,7 +5639,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p114-c06 -->
 - **Mission et programme :** Recherche et enseignement supérieur / Recherche et enseignement supérieur en matière économique et industrielle (P192)
 - **Bénéficiaires 2016 :** (nombre non déterminé) entreprises
 - **Création / modification :** 1960 / 1972
@@ -5663,7 +5663,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 5 | - | - |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p115-c01 -->
 - **Mission et programme :** Santé / Prévention, sécurité sanitaire et offre de soins (P204)
 - **Bénéficiaires 2016 :** (nombre non déterminé) entreprises
 - **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
@@ -5682,7 +5682,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | ε | ε | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p115-c02 -->
 - **Mission et programme :** Agriculture, alimentation, forêt et affaires rurales / Compétitivité et durabilité de l'agriculture, de l'agroalimentaire, de la forêt, de la pêche et de l'aquaculture (P149)
 - **Bénéficiaires 2016 :** (nombre non déterminé) entreprises
 - **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
@@ -5701,7 +5701,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 3 | 3 | 3 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p115-c03 -->
 - **Mission et programme :** Écologie, développement et mobilité durables / Affaires maritimes (P205)
 - **Bénéficiaires 2016 :** (nombre non déterminé) entreprises
 - **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
@@ -5720,7 +5720,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 1 | 1 | 1 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p115-c04 -->
 - **Mission et programme :** Écologie, développement et mobilité durables / Infrastructures et services de transports (P203)
 - **Bénéficiaires 2016 :** (nombre non déterminé) entreprises
 - **Méthode de chiffrage :** Reconstitution de base taxable à partir de données autres que fiscales
@@ -5741,7 +5741,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p115-c05 -->
 - **Mission et programme :** Économie / Développement des entreprises et régulations (P134)
 - **Bénéficiaires 2016 :** (nombre non déterminé) entreprises
 - **Création / modification :** 1990 / 2000
@@ -5765,7 +5765,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 119 | 125 | 125 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p116-c01 -->
 - **Mission et programme :** Cohésion des territoires / Impulsion et coordination de la politique d'aménagement du territoire (P112)
 - **Bénéficiaires 2016 :** 21 900 entreprises
 - **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
@@ -5784,7 +5784,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 9 | 9 | 9 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p116-c02 -->
 - **Mission et programme :** Recherche et enseignement supérieur / Recherche et enseignement supérieur en matière économique et industrielle (P192)
 - **Bénéficiaires 2016 :** 460 entreprises
 - **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
@@ -5803,7 +5803,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 7 | 7 | 7 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p116-c03 -->
 - **Mission et programme :** Défense / Soutien de la politique de la défense (P212)
 - **Bénéficiaires 2016 :** 900 entreprises
 - **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
@@ -5822,7 +5822,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 6 | 6 | 6 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p116-c04 -->
 - **Mission et programme :** Cohésion des territoires / Impulsion et coordination de la politique d'aménagement du territoire (P112)
 - **Missions et programmes à titre subsidiaire :** Économie / Développement des entreprises et régulations (P134)
 - **Bénéficiaires 2016 :** 500 entreprises
@@ -5842,7 +5842,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p116-c05 -->
 - **Mission et programme :** Sport, jeunesse et vie associative / Sport (P219)
 - **Bénéficiaires 2016 :** (nombre non déterminé) entreprises
 - **Création / modification :** 2014 / 2014
@@ -5869,7 +5869,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 150 | 150 | 150 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p117-c01 -->
 - **Mission et programme :** Agriculture, alimentation, forêt et affaires rurales / Compétitivité et durabilité de l'agriculture, de l'agroalimentaire, de la forêt, de la pêche et de l'aquaculture (P149)
 - **Missions et programmes à titre subsidiaire :** Écologie, développement et mobilité durables / Affaires maritimes (P205)
 - **Bénéficiaires 2016 :** (nombre non déterminé) entreprises
@@ -5889,7 +5889,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 1 220 | 1 220 | 1 220 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p117-c02 -->
 - **Mission et programme :** Cohésion des territoires / Urbanisme, territoires et amélioration de l'habitat (P135)
 - **Bénéficiaires 2016 :** (nombre non déterminé) entreprises
 - **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
@@ -5909,7 +5909,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p117-c03 -->
 - **Mission et programme :** Écologie, développement et mobilité durables / Infrastructures et services de transports (P203)
 - **Bénéficiaires 2016 :** (nombre non déterminé) entreprises
 - **Création / modification :** 1942 / 1942
@@ -5926,7 +5926,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p117-c04 -->
 - **Mission et programme :** Écologie, développement et mobilité durables / Énergie, climat et après-mines (P174)
 - **Bénéficiaires 2016 :** (nombre non déterminé) entreprises
 - **Création / modification :** 1969 / 1999
@@ -5947,7 +5947,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | ε | ε | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p118-c01 -->
 - **Mission et programme :** Travail et emploi / Amélioration de la qualité de l'emploi et des relations du travail (P111)
 - **Bénéficiaires 2016 :** (nombre non déterminé) entreprises
 - **Méthode de chiffrage :** Reconstitution de base taxable à partir de données autres que fiscales
@@ -5966,7 +5966,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | ε | ε | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p118-c02 -->
 - **Mission et programme :** Cohésion des territoires / Urbanisme, territoires et amélioration de l'habitat (P135)
 - **Bénéficiaires 2016 :** (nombre non déterminé) entreprises
 - **Méthode de chiffrage :** Reconstitution de base taxable à partir de données autres que fiscales
@@ -5985,7 +5985,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 9 | 9 | 9 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p118-c03 -->
 - **Mission et programme :** Économie / Développement des entreprises et régulations (P134)
 - **Bénéficiaires 2016 :** 215 entreprises
 - **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
@@ -6006,7 +6006,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p118-c04 -->
 - **Mission et programme :** Recherche et enseignement supérieur / Enseignement supérieur et recherche agricoles (P142)
 - **Bénéficiaires 2016 :** (nombre non déterminé) entreprises
 - **Création / modification :** 1948 / 2002
@@ -6023,7 +6023,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 90 | 110 | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p118-c05 -->
 - **Mission et programme :** Économie / Développement des entreprises et régulations (P134)
 - **Bénéficiaires 2016 :** (nombre non déterminé) entreprises
 - **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
@@ -6042,7 +6042,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p118-c06 -->
 - **Mission et programme :** Économie / Développement des entreprises et régulations (P134)
 - **Bénéficiaires 2016 :** (nombre non déterminé) entreprises
 - **Création / modification :** 1975 / 1975
@@ -6063,7 +6063,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p119-c01 -->
 - **Mission et programme :** Cohésion des territoires / Urbanisme, territoires et amélioration de l'habitat (P135)
 - **Bénéficiaires 2016 :** (nombre non déterminé) entreprises
 - **Création / modification :** 1985 / 2004
@@ -6080,7 +6080,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 550 | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p119-c02 -->
 - **Mission et programme :** Économie / Développement des entreprises et régulations (P134)
 - **Bénéficiaires 2016 :** (nombre non déterminé) entreprises
 - **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
@@ -6099,7 +6099,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | ε | ε | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p119-c03 -->
 - **Mission et programme :** Recherche et enseignement supérieur / Recherche et enseignement supérieur en matière économique et industrielle (P192)
 - **Bénéficiaires 2016 :** (nombre non déterminé) entreprises
 - **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
@@ -6118,7 +6118,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 5 | 5 | 5 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p119-c04 -->
 - **Mission et programme :** Recherche et enseignement supérieur / Recherches scientifiques et technologiques pluridisciplinaires (P172)
 - **Bénéficiaires 2016 :** (nombre non déterminé) entreprises
 - **Méthode de chiffrage :** Reconstitution de base taxable à partir de données autres que fiscales
@@ -6137,7 +6137,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 6 | 6 | 6 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p119-c05 -->
 - **Mission et programme :** Engagements financiers de l'État / Épargne (P145)
 - **Bénéficiaires 2016 :** (nombre non déterminé) entreprises
 - **Méthode de chiffrage :** Reconstitution de base taxable à partir de données autres que fiscales
@@ -6160,7 +6160,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 480 | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p120-c01 -->
 - **Mission et programme :** Engagements financiers de l'État / Épargne (P145)
 - **Bénéficiaires 2016 :** (nombre non déterminé) entreprises
 - **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
@@ -6179,7 +6179,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 90 | 90 | 90 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p120-c02 -->
 - **Mission et programme :** Sport, jeunesse et vie associative / Jeunesse et vie associative (P163)
 - **Bénéficiaires 2016 :** 4 085 entreprises
 - **Méthode de chiffrage :** Reconstitution de base taxable à partir de données autres que fiscales
@@ -6200,7 +6200,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 0 | 0 | - |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p120-c03 -->
 - **Mission et programme :** Outre-mer / Emploi outre-mer (P138)
 - **Bénéficiaires 2016 :** 0 entreprises
 - **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
@@ -6219,7 +6219,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | ε | ε | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p120-c04 -->
 - **Mission et programme :** Outre-mer / Emploi outre-mer (P138)
 - **Bénéficiaires 2016 :** (nombre non déterminé) entreprises
 - **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
@@ -6246,7 +6246,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | ε | ε | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p121-c01 -->
 - **Mission et programme :** Agriculture, alimentation, forêt et affaires rurales / Compétitivité et durabilité de l'agriculture, de l'agroalimentaire, de la forêt, de la pêche et de l'aquaculture (P149)
 - **Bénéficiaires 2016 :** (nombre non déterminé) entreprises
 - **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
@@ -6271,7 +6271,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 15 | 15 | 15 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p122-c01 -->
 - **Mission et programme :** Sport, jeunesse et vie associative / Jeunesse et vie associative (P163)
 - **Missions et programmes à titre subsidiaire :** Cohésion des territoires / Hébergement, parcours vers le logement et insertion des personnes vulnérables (P177)
 - **Bénéficiaires 2016 :** (nombre non déterminé) entreprises
@@ -6291,7 +6291,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 3 | 3 | 3 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p122-c02 -->
 - **Mission et programme :** Économie / Stratégie économique et fiscale (P305)
 - **Bénéficiaires 2016 :** (nombre non déterminé) entreprises
 - **Méthode de chiffrage :** Reconstitution de base taxable à partir de données autres que fiscales
@@ -6310,7 +6310,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 97 | 60 | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p122-c03 -->
 - **Mission et programme :** Outre-mer / Conditions de vie outre-mer (P123)
 - **Bénéficiaires 2016 :** 1 500 entreprises
 - **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
@@ -6329,7 +6329,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 40 | 40 | 40 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p122-c04 -->
 - **Mission et programme :** Travail et emploi / Accompagnement des mutations économiques et développement de l'emploi (P103)
 - **Missions et programmes à titre subsidiaire :** Solidarité, insertion et égalité des chances / Handicap et dépendance (P157)
 - **Bénéficiaires 2016 :** (nombre non déterminé) entreprises et ménages
@@ -6353,7 +6353,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p123-c01 -->
 - **Mission et programme :** Sport, jeunesse et vie associative / Jeunesse et vie associative (P163)
 - **Missions et programmes à titre subsidiaire :** Cohésion des territoires / Hébergement, parcours vers le logement et insertion des personnes vulnérables (P177)
 - **Bénéficiaires 2016 :** (nombre non déterminé) entreprises
@@ -6371,7 +6371,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 86 | 3 | 3 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p123-c02 -->
 - **Mission et programme :** Culture / Patrimoines (P175)
 - **Bénéficiaires 2016 :** 49 entreprises
 - **Méthode de chiffrage :** Reconstitution de base taxable à partir de données autres que fiscales
@@ -6390,7 +6390,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 46 | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p123-c03 -->
 - **Mission et programme :** Écologie, développement et mobilité durables / Affaires maritimes (P205)
 - **Bénéficiaires 2016 :** (nombre non déterminé) entreprises
 - **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
@@ -6409,7 +6409,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 58 | 121 | 121 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p123-c04 -->
 - **Mission et programme :** Médias, livre et industries culturelles / Livre et industries culturelles (P334)
 - **Missions et programmes à titre subsidiaire :** Culture / Création (P131)
 - **Bénéficiaires 2016 :** (nombre non déterminé) entreprises
@@ -6429,7 +6429,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 8 | 8 | 8 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p123-c05 -->
 - **Mission et programme :** Agriculture, alimentation, forêt et affaires rurales / Compétitivité et durabilité de l'agriculture, de l'agroalimentaire, de la forêt, de la pêche et de l'aquaculture (P149)
 - **Bénéficiaires 2016 :** (nombre non déterminé) entreprises
 - **Méthode de chiffrage :** Reconstitution de base taxable à partir de données autres que fiscales
@@ -6452,7 +6452,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 <!-- entete-page: 124 Chiffrages des dépenses fiscales Voies et Moyens II IMPÔT SUR LES SOCIÉTÉS PLF 2018 -->
 <!-- entete-page: (en millions d’euros) Modalités particulières d'imposition 2016 2017 2018 N° de la mesure Mesure -->
 
-<!-- champs -->
+<!-- champs id=p124-c01 -->
 - **Mission et programme :** Médias, livre et industries culturelles / Livre et industries culturelles (P334)
 - **Bénéficiaires 2016 :** 128 entreprises
 - **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
@@ -6471,7 +6471,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 54 | 126 | 126 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p124-c02 -->
 - **Mission et programme :** Médias, livre et industries culturelles / Livre et industries culturelles (P334)
 - **Missions et programmes à titre subsidiaire :** Culture / Création (P131)
 - **Bénéficiaires 2016 :** (nombre non déterminé) entreprises
@@ -6491,7 +6491,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 1 | 1 | 1 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p124-c03 -->
 - **Mission et programme :** Économie / Développement des entreprises et régulations (P134)
 - **Bénéficiaires 2016 :** 63 entreprises
 - **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
@@ -6510,7 +6510,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 11 | 14 | 21 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p124-c04 -->
 - **Mission et programme :** Économie / Développement des entreprises et régulations (P134)
 - **Missions et programmes à titre subsidiaire :** Culture / Création (P131)
 - **Bénéficiaires 2016 :** 22 entreprises
@@ -6530,7 +6530,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 8 | 27 | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p124-c05 -->
 - **Mission et programme :** Outre-mer / Conditions de vie outre-mer (P123)
 - **Bénéficiaires 2016 :** 4 entreprises
 - **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
@@ -6549,7 +6549,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 2 | 2 | 2 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p124-c06 -->
 - **Mission et programme :** Économie / Développement des entreprises et régulations (P134)
 - **Bénéficiaires 2016 :** (nombre non déterminé) entreprises
 - **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
@@ -6572,7 +6572,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 186 | 660 | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p125-c01 -->
 - **Mission et programme :** Recherche et enseignement supérieur / Recherche et enseignement supérieur en matière économique et industrielle (P192)
 - **Bénéficiaires 2016 :** (nombre non déterminé) entreprises
 - **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
@@ -6591,7 +6591,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 19 | 40 | 46 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p125-c02 -->
 - **Mission et programme :** Médias, livre et industries culturelles / Livre et industries culturelles (P334)
 - **Bénéficiaires 2016 :** 21 entreprises
 - **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
@@ -6610,7 +6610,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 2 | 2 | 2 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p125-c03 -->
 - **Mission et programme :** Économie / Développement des entreprises et régulations (P134)
 - **Bénéficiaires 2016 :** (nombre non déterminé) entreprises
 - **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
@@ -6629,7 +6629,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | - | 2 | 6 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p125-c04 -->
 - **Mission et programme :** Culture / Création (P131)
 - **Bénéficiaires 2016 :** 0 entreprises
 - **Méthode de chiffrage :** Reconstitution de base taxable à partir de données autres que fiscales
@@ -6648,7 +6648,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | - | ε | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p125-c05 -->
 - **Mission et programme :** Écologie, développement et mobilité durables / Énergie, climat et après-mines (P174)
 - **Bénéficiaires 2016 :** 0 entreprises
 - **Méthode de chiffrage :** Reconstitution de base taxable à partir de données autres que fiscales
@@ -6677,7 +6677,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | nc | nc | - |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p126-c01 -->
 - **Mission et programme :** Économie / Développement des entreprises et régulations (P134)
 - **Bénéficiaires 2016 :** (nombre non déterminé) ménages
 - **Création / modification :** 1981 / 2017
@@ -6694,7 +6694,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 75 | 75 | - |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p126-c02 -->
 - **Mission et programme :** Engagements financiers de l'État / Épargne (P145)
 - **Bénéficiaires 2016 :** (nombre non déterminé) ménages
 - **Méthode de chiffrage :** Simulation
@@ -6713,7 +6713,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 52 | 52 | - |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p126-c03 -->
 - **Mission et programme :** Agriculture, alimentation, forêt et affaires rurales / Compétitivité et durabilité de l'agriculture, de l'agroalimentaire, de la forêt, de la pêche et de l'aquaculture (P149)
 - **Bénéficiaires 2016 :** (nombre non déterminé) ménages
 - **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
@@ -6732,7 +6732,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | nc | nc | - |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p126-c04 -->
 - **Mission et programme :** Culture / Patrimoines (P175)
 - **Bénéficiaires 2016 :** (nombre non déterminé) ménages
 - **Méthode de chiffrage :** Simulation
@@ -6754,7 +6754,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 22 | 22 | - |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p127-c01 -->
 - **Mission et programme :** Économie / Développement des entreprises et régulations (P134)
 - **Bénéficiaires 2016 :** (nombre non déterminé) ménages
 - **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
@@ -6773,7 +6773,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 200 | 210 | - |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p127-c02 -->
 - **Mission et programme :** Économie / Développement des entreprises et régulations (P134)
 - **Bénéficiaires 2016 :** (nombre non déterminé) ménages
 - **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
@@ -6792,7 +6792,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 61 | 63 | - |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p127-c03 -->
 - **Mission et programme :** Économie / Développement des entreprises et régulations (P134)
 - **Bénéficiaires 2016 :** (nombre non déterminé) ménages
 - **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
@@ -6811,7 +6811,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 10 | nc | - |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p127-c04 -->
 - **Mission et programme :** Économie / Développement des entreprises et régulations (P134)
 - **Bénéficiaires 2016 :** (nombre non déterminé) ménages
 - **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
@@ -6832,7 +6832,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 634 | 660 | - |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p127-c05 -->
 - **Mission et programme :** Économie / Développement des entreprises et régulations (P134)
 - **Bénéficiaires 2016 :** 71 721 ménages
 - **Méthode de chiffrage :** Simulation
@@ -6855,7 +6855,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 179 | 200 | - |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p128-c01 -->
 - **Mission et programme :** Sport, jeunesse et vie associative / Jeunesse et vie associative (P163)
 - **Missions et programmes à titre subsidiaire :** Recherche et enseignement supérieur / Formations supérieures et recherche universitaire (P150)
 - **Bénéficiaires 2016 :** 49 699 ménages
@@ -6881,7 +6881,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p129-c01 -->
 - **Mission et programme :** Sport, jeunesse et vie associative / Sport (P219)
 - **Bénéficiaires 2016 :** (nombre non déterminé) entreprises
 - **Création / modification :** 2014 / 2014
@@ -6906,7 +6906,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | - | - | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p130-c01 -->
 - **Mission et programme :** Économie / Développement des entreprises et régulations (P134)
 - **Bénéficiaires 2016 :** 0 ménages
 - **Création / modification :** 2017 / 2017
@@ -6921,7 +6921,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | - | - | 52 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p130-c02 -->
 - **Mission et programme :** Agriculture, alimentation, forêt et affaires rurales / Compétitivité et durabilité de l'agriculture, de l'agroalimentaire, de la forêt, de la pêche et de l'aquaculture (P149)
 - **Bénéficiaires 2016 :** 0 ménages
 - **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
@@ -6938,7 +6938,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | - | - | 10 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p130-c03 -->
 - **Mission et programme :** Économie / Développement des entreprises et régulations (P134)
 - **Bénéficiaires 2016 :** 0 ménages
 - **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
@@ -6957,7 +6957,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | - | - | 200 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p130-c04 -->
 - **Mission et programme :** Sport, jeunesse et vie associative / Jeunesse et vie associative (P163)
 - **Missions et programmes à titre subsidiaire :** Recherche et enseignement supérieur / Formations supérieures et recherche universitaire (P150)
 - **Bénéficiaires 2016 :** 0 ménages
@@ -6983,7 +6983,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 1 | 1 | 1 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p131-c01 -->
 - **Mission et programme :** Agriculture, alimentation, forêt et affaires rurales / Compétitivité et durabilité de l'agriculture, de l'agroalimentaire, de la forêt, de la pêche et de l'aquaculture (P149)
 - **Bénéficiaires 2016 :** (nombre non déterminé) entreprises
 - **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
@@ -7002,7 +7002,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 6 | 6 | 6 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p131-c02 -->
 - **Mission et programme :** Outre-mer / Conditions de vie outre-mer (P123)
 - **Bénéficiaires 2016 :** (nombre non déterminé) entreprises et ménages
 - **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
@@ -7027,7 +7027,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 1 | 1 | 1 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p132-c01 -->
 - **Mission et programme :** Culture / Patrimoines (P175)
 - **Bénéficiaires 2016 :** (nombre non déterminé) ménages
 - **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
@@ -7054,7 +7054,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p133-c01 -->
 - **Mission et programme :** Sport, jeunesse et vie associative / Jeunesse et vie associative (P163)
 - **Missions et programmes à titre subsidiaire :** Cohésion des territoires / Hébergement, parcours vers le logement et insertion des personnes vulnérables (P177)
 - **Bénéficiaires 2016 :** (nombre non déterminé) entreprises
@@ -7072,7 +7072,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | ε | 1 | 1 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p133-c02 -->
 - **Mission et programme :** Culture / Patrimoines (P175)
 - **Bénéficiaires 2016 :** (nombre non déterminé) ménages
 - **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
@@ -7091,7 +7091,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p133-c03 -->
 - **Mission et programme :** Cohésion des territoires / Urbanisme, territoires et amélioration de l'habitat (P135)
 - **Bénéficiaires 2016 :** (nombre non déterminé) entreprises et ménages
 - **Création / modification :** 1993 / 2000
@@ -7108,7 +7108,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p133-c04 -->
 - **Mission et programme :** Anciens combattants, mémoire et liens avec la nation / Reconnaissance et réparation en faveur du monde combattant (P169)
 - **Bénéficiaires 2016 :** (nombre non déterminé) ménages
 - **Création / modification :** 1939 / 2016
@@ -7125,7 +7125,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 62 | 65 | 65 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p133-c05 -->
 - **Mission et programme :** Agriculture, alimentation, forêt et affaires rurales / Compétitivité et durabilité de l'agriculture, de l'agroalimentaire, de la forêt, de la pêche et de l'aquaculture (P149)
 - **Bénéficiaires 2016 :** (nombre non déterminé) ménages
 - **Méthode de chiffrage :** Simulation
@@ -7148,7 +7148,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 500 | 500 | 500 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p134-c01 -->
 - **Mission et programme :** Économie / Développement des entreprises et régulations (P134)
 - **Bénéficiaires 2016 :** (nombre non déterminé) entreprises et ménages
 - **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
@@ -7167,7 +7167,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | ε | ε | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p134-c02 -->
 - **Mission et programme :** Écologie, développement et mobilité durables / Conduite et pilotage des politiques de l'écologie, du développement et de la mobilité durables (P217)
 - **Bénéficiaires 2016 :** (nombre non déterminé) ménages
 - **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
@@ -7186,7 +7186,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 20 | 21 | 21 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p134-c03 -->
 - **Mission et programme :** Cohésion des territoires / Impulsion et coordination de la politique d'aménagement du territoire (P112)
 - **Bénéficiaires 2016 :** (nombre non déterminé) ménages
 - **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
@@ -7205,7 +7205,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | ε | ε | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p134-c04 -->
 - **Mission et programme :** Sport, jeunesse et vie associative / Jeunesse et vie associative (P163)
 - **Missions et programmes à titre subsidiaire :** Cohésion des territoires / Hébergement, parcours vers le logement et insertion des personnes vulnérables (P177)
 - **Bénéficiaires 2016 :** (nombre non déterminé) ménages
@@ -7225,7 +7225,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | ε | ε | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p134-c05 -->
 - **Mission et programme :** Sécurités / Sécurité civile (P161)
 - **Bénéficiaires 2016 :** (nombre non déterminé) ménages
 - **Méthode de chiffrage :** Reconstitution de base taxable à partir de données autres que fiscales
@@ -7248,7 +7248,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 7 | 7 | 7 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p135-c01 -->
 - **Mission et programme :** Écologie, développement et mobilité durables / Paysages, eau et biodiversité (P113)
 - **Bénéficiaires 2016 :** (nombre non déterminé) ménages
 - **Méthode de chiffrage :** Reconstitution de base taxable à partir de données autres que fiscales
@@ -7267,7 +7267,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 115 | 115 | 115 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p135-c02 -->
 - **Mission et programme :** Sport, jeunesse et vie associative / Jeunesse et vie associative (P163)
 - **Missions et programmes à titre subsidiaire :** Recherche et enseignement supérieur / Formations supérieures et recherche universitaire (P150)
 - **Bénéficiaires 2016 :** (nombre non déterminé) ménages
@@ -7287,7 +7287,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | ε | ε | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p135-c03 -->
 - **Mission et programme :** Sécurités / Police nationale (P176)
 - **Missions et programmes à titre subsidiaire :** Sécurités / Gendarmerie nationale (P152)
 - **Bénéficiaires 2016 :** (nombre non déterminé) ménages
@@ -7307,7 +7307,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p135-c04 -->
 - **Mission et programme :** Cohésion des territoires / Impulsion et coordination de la politique d'aménagement du territoire (P112)
 - **Bénéficiaires 2016 :** (nombre non déterminé) ménages
 - **Création / modification :** 2013 / 2013
@@ -7324,7 +7324,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 20 | - | - |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p135-c05 -->
 - **Mission et programme :** Cohésion des territoires / Urbanisme, territoires et amélioration de l'habitat (P135)
 - **Bénéficiaires 2016 :** (nombre non déterminé) ménages
 - **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
@@ -7347,7 +7347,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 1 | 1 | 1 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p136-c01 -->
 - **Mission et programme :** Cohésion des territoires / Urbanisme, territoires et amélioration de l'habitat (P135)
 - **Bénéficiaires 2016 :** (nombre non déterminé) ménages
 - **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
@@ -7366,7 +7366,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p136-c02 -->
 - **Mission et programme :** Cohésion des territoires / Impulsion et coordination de la politique d'aménagement du territoire (P112)
 - **Bénéficiaires 2016 :** (nombre non déterminé) ménages
 - **Création / modification :** 2014 / 2017
@@ -7383,7 +7383,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p136-c03 -->
 - **Mission et programme :** Justice / Accès au droit et à la justice (P101)
 - **Missions et programmes à titre subsidiaire :** Sécurités / Sécurité civile (P161) ; Sécurités / Gendarmerie nationale (P152)
 - **Bénéficiaires 2016 :** (nombre non déterminé) ménages
@@ -7403,7 +7403,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 70 | 70 | 70 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p136-c04 -->
 - **Mission et programme :** Solidarité, insertion et égalité des chances / Handicap et dépendance (P157)
 - **Bénéficiaires 2016 :** (nombre non déterminé) ménages
 - **Méthode de chiffrage :** Simulation
@@ -7422,7 +7422,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 1 | 1 | 1 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p136-c05 -->
 - **Mission et programme :** Économie / Développement des entreprises et régulations (P134)
 - **Bénéficiaires 2016 :** (nombre non déterminé) entreprises et ménages
 - **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
@@ -7447,7 +7447,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | ε | ε | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p137-c01 -->
 - **Mission et programme :** Anciens combattants, mémoire et liens avec la nation / Reconnaissance et réparation en faveur du monde combattant (P169)
 - **Missions et programmes à titre subsidiaire :** Solidarité, insertion et égalité des chances / Handicap et dépendance (P157)
 - **Bénéficiaires 2016 :** (nombre non déterminé) ménages
@@ -7469,7 +7469,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p137-c02 -->
 - **Mission et programme :** Santé / Protection maladie (P183)
 - **Bénéficiaires 2016 :** (nombre non déterminé) ménages
 - **Création / modification :** 1992 / 2006
@@ -7486,7 +7486,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p137-c03 -->
 - **Mission et programme :** Cohésion des territoires / Impulsion et coordination de la politique d'aménagement du territoire (P112)
 - **Bénéficiaires 2016 :** (nombre non déterminé) ménages
 - **Création / modification :** 2013 / 2013
@@ -7503,7 +7503,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p137-c04 -->
 - **Mission et programme :** Cohésion des territoires / Impulsion et coordination de la politique d'aménagement du territoire (P112)
 - **Bénéficiaires 2016 :** (nombre non déterminé) ménages
 - **Création / modification :** 2014 / 2014
@@ -7528,7 +7528,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | ε | ε | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p138-c01 -->
 - **Mission et programme :** Cohésion des territoires / Urbanisme, territoires et amélioration de l'habitat (P135)
 - **Bénéficiaires 2016 :** (nombre non déterminé) ménages
 - **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
@@ -7547,7 +7547,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p138-c02 -->
 - **Mission et programme :** Économie / Stratégie économique et fiscale (P305)
 - **Missions et programmes à titre subsidiaire :** Cohésion des territoires / Hébergement, parcours vers le logement et insertion des personnes vulnérables (P177)
 - **Bénéficiaires 2016 :** (nombre non déterminé) entreprises
@@ -7567,7 +7567,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | ε | ε | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p138-c03 -->
 - **Mission et programme :** Cohésion des territoires / Urbanisme, territoires et amélioration de l'habitat (P135)
 - **Bénéficiaires 2016 :** (nombre non déterminé) entreprises
 - **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
@@ -7586,7 +7586,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 22 | 22 | 22 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p138-c04 -->
 - **Mission et programme :** Économie / Développement des entreprises et régulations (P134)
 - **Bénéficiaires 2016 :** (nombre non déterminé) entreprises et ménages
 - **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
@@ -7609,7 +7609,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 7 | 7 | 7 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p139-c01 -->
 - **Mission et programme :** Cohésion des territoires / Impulsion et coordination de la politique d'aménagement du territoire (P112)
 - **Bénéficiaires 2016 :** 2 387 entreprises
 - **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
@@ -7628,7 +7628,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 2 | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p139-c02 -->
 - **Mission et programme :** Cohésion des territoires / Urbanisme, territoires et amélioration de l'habitat (P135)
 - **Bénéficiaires 2016 :** (nombre non déterminé) entreprises
 - **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
@@ -7647,7 +7647,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 1 | 1 | 1 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p139-c03 -->
 - **Mission et programme :** Agriculture, alimentation, forêt et affaires rurales / Compétitivité et durabilité de l'agriculture, de l'agroalimentaire, de la forêt, de la pêche et de l'aquaculture (P149)
 - **Bénéficiaires 2016 :** (nombre non déterminé) entreprises
 - **Méthode de chiffrage :** Reconstitution de base taxable à partir de données autres que fiscales
@@ -7666,7 +7666,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | ε | ε | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p139-c04 -->
 - **Mission et programme :** Économie / Développement des entreprises et régulations (P134)
 - **Bénéficiaires 2016 :** 100 entreprises
 - **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
@@ -7685,7 +7685,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 4 | 4 | 4 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p139-c05 -->
 - **Mission et programme :** Économie / Développement des entreprises et régulations (P134)
 - **Bénéficiaires 2016 :** (nombre non déterminé) entreprises et ménages
 - **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
@@ -7710,7 +7710,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | ε | ε | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p140-c01 -->
 - **Mission et programme :** Cohésion des territoires / Urbanisme, territoires et amélioration de l'habitat (P135)
 - **Bénéficiaires 2016 :** (nombre non déterminé) ménages
 - **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
@@ -7729,7 +7729,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 33 | 33 | 33 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p140-c02 -->
 - **Mission et programme :** Économie / Stratégie économique et fiscale (P305)
 - **Bénéficiaires 2016 :** (nombre non déterminé) ménages
 - **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
@@ -7748,7 +7748,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | - | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p140-c03 -->
 - **Mission et programme :** Cohésion des territoires / Impulsion et coordination de la politique d'aménagement du territoire (P112)
 - **Bénéficiaires 2016 :** 0 ménages
 - **Création / modification :** 2017 / 2017
@@ -7773,7 +7773,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p141-c01 -->
 - **Mission et programme :** Économie / Développement des entreprises et régulations (P134)
 - **Bénéficiaires 2016 :** (nombre non déterminé) entreprises
 - **Création / modification :** 1965 / 2004
@@ -7790,7 +7790,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | ε | ε | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p141-c02 -->
 - **Mission et programme :** Économie / Développement des entreprises et régulations (P134)
 - **Bénéficiaires 2016 :** (nombre non déterminé) entreprises
 - **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
@@ -7811,7 +7811,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 8 | 8 | 8 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p141-c03 -->
 - **Mission et programme :** Cohésion des territoires / Urbanisme, territoires et amélioration de l'habitat (P135)
 - **Bénéficiaires 2016 :** (nombre non déterminé) entreprises
 - **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
@@ -7830,7 +7830,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | ε | ε | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p141-c04 -->
 - **Mission et programme :** Économie / Développement des entreprises et régulations (P134)
 - **Bénéficiaires 2016 :** (nombre non déterminé) entreprises
 - **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
@@ -7855,7 +7855,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 53 | 53 | 53 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p142-c01 -->
 - **Mission et programme :** Culture / Patrimoines (P175)
 - **Bénéficiaires 2016 :** (nombre non déterminé) ménages
 - **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
@@ -7874,7 +7874,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | ε | ε | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p142-c02 -->
 - **Mission et programme :** Engagements financiers de l'État / Épargne (P145)
 - **Bénéficiaires 2016 :** (nombre non déterminé) ménages
 - **Méthode de chiffrage :** Reconstitution de base taxable à partir de données autres que fiscales
@@ -7901,7 +7901,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 2 | 2 | 2 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p143-c01 -->
 - **Mission et programme :** Culture / Patrimoines (P175)
 - **Bénéficiaires 2016 :** (nombre non déterminé) entreprises
 - **Méthode de chiffrage :** Reconstitution de base taxable à partir de données autres que fiscales
@@ -7926,7 +7926,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 1 | 1 | 1 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p144-c01 -->
 - **Mission et programme :** Outre-mer / Conditions de vie outre-mer (P123)
 - **Bénéficiaires 2016 :** 80 entreprises
 - **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
@@ -7945,7 +7945,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 154 | 154 | 154 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p144-c02 -->
 - **Mission et programme :** Outre-mer / Emploi outre-mer (P138)
 - **Bénéficiaires 2016 :** (nombre non déterminé) entreprises
 - **Méthode de chiffrage :** Reconstitution de base taxable à partir de données autres que fiscales
@@ -7964,7 +7964,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 1 400 | 1 450 | 1 500 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p144-c03 -->
 - **Mission et programme :** Outre-mer / Conditions de vie outre-mer (P123)
 - **Bénéficiaires 2016 :** 71 131 entreprises
 - **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
@@ -7983,7 +7983,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 100 | 100 | 100 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p144-c04 -->
 - **Mission et programme :** Outre-mer / Emploi outre-mer (P138)
 - **Bénéficiaires 2016 :** (nombre non déterminé) entreprises
 - **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
@@ -8010,7 +8010,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 84 | 84 | 84 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p145-c01 -->
 - **Mission et programme :** Travail et emploi / Accès et retour à l'emploi (P102)
 - **Missions et programmes à titre subsidiaire :** Cohésion des territoires / Hébergement, parcours vers le logement et insertion des personnes vulnérables (P177)
 - **Bénéficiaires 2016 :** 686 entreprises
@@ -8030,7 +8030,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 572 | 572 | 572 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p145-c02 -->
 - **Mission et programme :** Travail et emploi / Accompagnement des mutations économiques et développement de l'emploi (P103)
 - **Missions et programmes à titre subsidiaire :** Solidarité, insertion et égalité des chances / Inclusion sociale et protection des personnes (P304) ; Solidarité, insertion et égalité des chances / Handicap et dépendance (P157)
 - **Bénéficiaires 2016 :** 5 480 entreprises
@@ -8050,7 +8050,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 60 | 60 | 60 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p145-c03 -->
 - **Mission et programme :** Travail et emploi / Accompagnement des mutations économiques et développement de l'emploi (P103)
 - **Missions et programmes à titre subsidiaire :** Solidarité, insertion et égalité des chances / Inclusion sociale et protection des personnes (P304) ; Solidarité, insertion et égalité des chances / Égalité entre les femmes et les hommes (P137)
 - **Bénéficiaires 2016 :** (nombre non déterminé) entreprises
@@ -8072,7 +8072,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 5 | 5 | 5 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p145-c04 -->
 - **Mission et programme :** Cohésion des territoires / Impulsion et coordination de la politique d'aménagement du territoire (P112)
 - **Bénéficiaires 2016 :** (nombre non déterminé) entreprises
 - **Méthode de chiffrage :** Reconstitution de base taxable à partir de données autres que fiscales
@@ -8095,7 +8095,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 0 | 0 | 0 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p146-c01 -->
 - **Mission et programme :** Cohésion des territoires / Impulsion et coordination de la politique d'aménagement du territoire (P112)
 - **Bénéficiaires 2016 :** (nombre non déterminé) entreprises
 - **Méthode de chiffrage :** Reconstitution de base taxable à partir de données autres que fiscales
@@ -8114,7 +8114,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 1 | 1 | 1 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p146-c02 -->
 - **Mission et programme :** Sport, jeunesse et vie associative / Jeunesse et vie associative (P163)
 - **Missions et programmes à titre subsidiaire :** Médias, livre et industries culturelles / Presse et médias (P180)
 - **Bénéficiaires 2016 :** (nombre non déterminé) entreprises
@@ -8134,7 +8134,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 5 | 5 | 5 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p146-c03 -->
 - **Mission et programme :** Écologie, développement et mobilité durables / Affaires maritimes (P205)
 - **Bénéficiaires 2016 :** (nombre non déterminé) entreprises
 - **Méthode de chiffrage :** Reconstitution de base taxable à partir de données autres que fiscales
@@ -8161,7 +8161,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 860 | 890 | 920 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p147-c01 -->
 - **Mission et programme :** Solidarité, insertion et égalité des chances / Handicap et dépendance (P157)
 - **Bénéficiaires 2016 :** (nombre non déterminé) entreprises
 - **Méthode de chiffrage :** Reconstitution de base taxable à partir de données autres que fiscales
@@ -8180,7 +8180,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 205 | 205 | 205 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p147-c02 -->
 - **Mission et programme :** Cohésion des territoires / Urbanisme, territoires et amélioration de l'habitat (P135)
 - **Bénéficiaires 2016 :** (nombre non déterminé) entreprises
 - **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
@@ -8199,7 +8199,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 690 | 710 | 730 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p147-c03 -->
 - **Mission et programme :** Économie / Développement des entreprises et régulations (P134)
 - **Bénéficiaires 2016 :** 34 500 entreprises
 - **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
@@ -8218,7 +8218,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 178 | 183 | 188 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p147-c04 -->
 - **Mission et programme :** Économie / Développement des entreprises et régulations (P134)
 - **Bénéficiaires 2016 :** 8 000 entreprises
 - **Méthode de chiffrage :** Reconstitution de base taxable à partir de données autres que fiscales
@@ -8241,7 +8241,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 880 | 905 | 930 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p148-c01 -->
 - **Mission et programme :** Travail et emploi / Amélioration de la qualité de l'emploi et des relations du travail (P111)
 - **Missions et programmes à titre subsidiaire :** Enseignement scolaire / Vie de l'élève (P230) ; Recherche et enseignement supérieur / Vie étudiante (P231)
 - **Bénéficiaires 2016 :** (nombre non déterminé) entreprises
@@ -8261,7 +8261,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 29 | 30 | 30 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p148-c02 -->
 - **Mission et programme :** Santé / Prévention, sécurité sanitaire et offre de soins (P204)
 - **Bénéficiaires 2016 :** (nombre non déterminé) entreprises
 - **Méthode de chiffrage :** Reconstitution de base taxable à partir de données autres que fiscales
@@ -8280,7 +8280,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 2 155 | 2 155 | 2 155 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p148-c03 -->
 - **Mission et programme :** Cohésion des territoires / Urbanisme, territoires et amélioration de l'habitat (P135)
 - **Bénéficiaires 2016 :** (nombre non déterminé) entreprises
 - **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
@@ -8300,7 +8300,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 24 | 24 | 24 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p148-c04 -->
 - **Mission et programme :** Agriculture, alimentation, forêt et affaires rurales / Compétitivité et durabilité de l'agriculture, de l'agroalimentaire, de la forêt, de la pêche et de l'aquaculture (P149)
 - **Bénéficiaires 2016 :** (nombre non déterminé) entreprises
 - **Méthode de chiffrage :** Reconstitution de base taxable à partir de données autres que fiscales
@@ -8323,7 +8323,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 <!-- entete-page: PLF 2018 TAXE SUR LA VALEUR AJOUTÉE Chiffrages des dépenses fiscales Voies et Moyens II 149 -->
 <!-- entete-page: (en millions d’euros) Assiette et taux 2016 2017 2018 N° de la mesure Mesure -->
 
-<!-- champs -->
+<!-- champs id=p149-c01 -->
 - **Mission et programme :** Cohésion des territoires / Urbanisme, territoires et amélioration de l'habitat (P135)
 - **Bénéficiaires 2016 :** 300 000 entreprises
 - **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
@@ -8342,7 +8342,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 202 | 203 | 206 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p149-c02 -->
 - **Mission et programme :** Travail et emploi / Accompagnement des mutations économiques et développement de l'emploi (P103)
 - **Missions et programmes à titre subsidiaire :** Solidarité, insertion et égalité des chances / Inclusion sociale et protection des personnes (P304) ; Solidarité, insertion et égalité des chances / Handicap et dépendance (P157)
 - **Bénéficiaires 2016 :** (nombre non déterminé) entreprises
@@ -8362,7 +8362,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p149-c03 -->
 - **Mission et programme :** Agriculture, alimentation, forêt et affaires rurales / Compétitivité et durabilité de l'agriculture, de l'agroalimentaire, de la forêt, de la pêche et de l'aquaculture (P149)
 - **Bénéficiaires 2016 :** (nombre non déterminé) entreprises
 - **Création / modification :** 2000 / 2012
@@ -8379,7 +8379,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 120 | 140 | 158 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p149-c04 -->
 - **Mission et programme :** Cohésion des territoires / Politique de la ville (P147)
 - **Bénéficiaires 2016 :** (nombre non déterminé) entreprises
 - **Méthode de chiffrage :** Reconstitution de base taxable à partir de données autres que fiscales
@@ -8398,7 +8398,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 55 | 55 | 55 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p149-c05 -->
 - **Mission et programme :** Écologie, développement et mobilité durables / Énergie, climat et après-mines (P174)
 - **Bénéficiaires 2016 :** (nombre non déterminé) entreprises
 - **Méthode de chiffrage :** Reconstitution de base taxable à partir de données autres que fiscales
@@ -8421,7 +8421,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 <!-- entete-page: 150 Chiffrages des dépenses fiscales Voies et Moyens II TAXE SUR LA VALEUR AJOUTÉE PLF 2018 -->
 <!-- entete-page: (en millions d’euros) Assiette et taux 2016 2017 2018 N° de la mesure Mesure -->
 
-<!-- champs -->
+<!-- champs id=p150-c01 -->
 - **Mission et programme :** Solidarité, insertion et égalité des chances / Handicap et dépendance (P157)
 - **Bénéficiaires 2016 :** 2 900 entreprises
 - **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
@@ -8440,7 +8440,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 8 | 8 | 8 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p150-c02 -->
 - **Mission et programme :** Relations avec les collectivités territoriales / Concours financiers aux collectivités territoriales et à leurs groupements (P119)
 - **Bénéficiaires 2016 :** (nombre non déterminé) entreprises
 - **Méthode de chiffrage :** Reconstitution de base taxable à partir de données autres que fiscales
@@ -8459,7 +8459,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 2 544 | 2 615 | 2 683 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p150-c03 -->
 - **Mission et programme :** Économie / Développement des entreprises et régulations (P134)
 - **Bénéficiaires 2016 :** (nombre non déterminé) entreprises
 - **Méthode de chiffrage :** Reconstitution de base taxable à partir de données autres que fiscales
@@ -8478,7 +8478,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 35 | 40 | 40 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p150-c04 -->
 - **Mission et programme :** Cohésion des territoires / Urbanisme, territoires et amélioration de l'habitat (P135)
 - **Bénéficiaires 2016 :** (nombre non déterminé) ménages
 - **Méthode de chiffrage :** Reconstitution de base taxable à partir de données autres que fiscales
@@ -8497,7 +8497,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 1 180 | 1 200 | 1 240 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p150-c05 -->
 - **Mission et programme :** Cohésion des territoires / Urbanisme, territoires et amélioration de l'habitat (P135)
 - **Missions et programmes à titre subsidiaire :** Écologie, développement et mobilité durables / Énergie, climat et après-mines (P174)
 - **Bénéficiaires 2016 :** 310 000 entreprises
@@ -8521,7 +8521,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 <!-- entete-page: PLF 2018 TAXE SUR LA VALEUR AJOUTÉE Chiffrages des dépenses fiscales Voies et Moyens II 151 -->
 <!-- entete-page: (en millions d’euros) Assiette et taux 2016 2017 2018 N° de la mesure Mesure -->
 
-<!-- champs -->
+<!-- champs id=p151-c01 -->
 - **Mission et programme :** Sport, jeunesse et vie associative / Sport (P219)
 - **Bénéficiaires 2016 :** 1 600 entreprises
 - **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
@@ -8542,7 +8542,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 60 | 61 | 62 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p151-c02 -->
 - **Mission et programme :** Culture / Création (P131)
 - **Bénéficiaires 2016 :** 2 400 entreprises
 - **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
@@ -8561,7 +8561,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 6 | 6 | 6 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p151-c03 -->
 - **Mission et programme :** Agriculture, alimentation, forêt et affaires rurales / Compétitivité et durabilité de l'agriculture, de l'agroalimentaire, de la forêt, de la pêche et de l'aquaculture (P149)
 - **Bénéficiaires 2016 :** 1 900 entreprises
 - **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
@@ -8580,7 +8580,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 2 530 | 2 515 | 2 510 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p151-c04 -->
 - **Mission et programme :** Santé / Prévention, sécurité sanitaire et offre de soins (P204)
 - **Bénéficiaires 2016 :** (nombre non déterminé) entreprises
 - **Méthode de chiffrage :** Reconstitution de base taxable à partir de données autres que fiscales
@@ -8599,7 +8599,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 160 | 160 | 165 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p151-c05 -->
 - **Mission et programme :** Médias, livre et industries culturelles / Presse et médias (P180)
 - **Bénéficiaires 2016 :** 1 700 entreprises
 - **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
@@ -8618,7 +8618,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 175 | 180 | 185 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p151-c06 -->
 - **Mission et programme :** Cohésion des territoires / Impulsion et coordination de la politique d'aménagement du territoire (P112)
 - **Bénéficiaires 2016 :** 20 000 entreprises
 - **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
@@ -8641,7 +8641,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 30 | 30 | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p152-c01 -->
 - **Mission et programme :** Outre-mer / Conditions de vie outre-mer (P123)
 - **Bénéficiaires 2016 :** (nombre non déterminé) entreprises
 - **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
@@ -8666,7 +8666,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 38 | 39 | 40 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p153-c01 -->
 - **Mission et programme :** Justice / Accès au droit et à la justice (P101)
 - **Bénéficiaires 2016 :** (nombre non déterminé) entreprises
 - **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
@@ -8685,7 +8685,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 19 | 19 | 20 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p153-c02 -->
 - **Mission et programme :** Culture / Création (P131)
 - **Bénéficiaires 2016 :** (nombre non déterminé) entreprises
 - **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
@@ -8704,7 +8704,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 125 | 130 | 130 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p153-c03 -->
 - **Mission et programme :** Sport, jeunesse et vie associative / Jeunesse et vie associative (P163)
 - **Missions et programmes à titre subsidiaire :** Cohésion des territoires / Hébergement, parcours vers le logement et insertion des personnes vulnérables (P177)
 - **Bénéficiaires 2016 :** (nombre non déterminé) entreprises
@@ -8724,7 +8724,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 650 | 650 | 650 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p153-c04 -->
 - **Mission et programme :** Avances à l'audiovisuel public / France Télévisions (P841)
 - **Missions et programmes à titre subsidiaire :** Avances à l'audiovisuel public / Radio France (P843) ; Avances à l'audiovisuel public / Institut national de l'audiovisuel (P845)
 - **Bénéficiaires 2016 :** (nombre non déterminé) entreprises
@@ -8755,7 +8755,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 29 | 35 | 42 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p154-c01 -->
 - **Mission et programme :** Écologie, développement et mobilité durables / Infrastructures et services de transports (P203)
 - **Missions et programmes à titre subsidiaire :** Écologie, développement et mobilité durables / Énergie, climat et après-mines (P174)
 - **Bénéficiaires 2016 :** 23 900 entreprises
@@ -8775,7 +8775,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 35 | - | - |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p154-c02 -->
 - **Mission et programme :** Agriculture, alimentation, forêt et affaires rurales / Compétitivité et durabilité de l'agriculture, de l'agroalimentaire, de la forêt, de la pêche et de l'aquaculture (P149)
 - **Bénéficiaires 2016 :** (nombre non déterminé) entreprises
 - **Méthode de chiffrage :** Reconstitution de base taxable à partir de données autres que fiscales
@@ -8794,7 +8794,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | ε | ε | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p154-c03 -->
 - **Mission et programme :** Écologie, développement et mobilité durables / Énergie, climat et après-mines (P174)
 - **Bénéficiaires 2016 :** (nombre non déterminé) entreprises
 - **Méthode de chiffrage :** Reconstitution de base taxable à partir de données autres que fiscales
@@ -8813,7 +8813,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | ε | ε | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p154-c04 -->
 - **Mission et programme :** Écologie, développement et mobilité durables / Affaires maritimes (P205)
 - **Bénéficiaires 2016 :** (nombre non déterminé) entreprises
 - **Méthode de chiffrage :** Reconstitution de base taxable à partir de données autres que fiscales
@@ -8836,7 +8836,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 12 | 17 | 25 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p155-c01 -->
 - **Mission et programme :** Écologie, développement et mobilité durables / Énergie, climat et après-mines (P174)
 - **Bénéficiaires 2016 :** (nombre non déterminé) entreprises
 - **Méthode de chiffrage :** Reconstitution de base taxable à partir de données autres que fiscales
@@ -8855,7 +8855,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 0 | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p155-c02 -->
 - **Mission et programme :** Écologie, développement et mobilité durables / Énergie, climat et après-mines (P174)
 - **Bénéficiaires 2016 :** 0 entreprises
 - **Méthode de chiffrage :** Reconstitution de base taxable à partir de données autres que fiscales
@@ -8874,7 +8874,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 37 | 40 | 44 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p155-c03 -->
 - **Mission et programme :** Écologie, développement et mobilité durables / Infrastructures et services de transports (P203)
 - **Bénéficiaires 2016 :** (nombre non déterminé) entreprises
 - **Méthode de chiffrage :** Reconstitution de base taxable à partir de données autres que fiscales
@@ -8893,7 +8893,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p155-c04 -->
 - **Mission et programme :** Écologie, développement et mobilité durables / Infrastructures et services de transports (P203)
 - **Bénéficiaires 2016 :** (nombre non déterminé) entreprises
 - **Création / modification :** 2016 / 2016
@@ -8912,7 +8912,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 1 785 | 1 835 | 1 965 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p155-c05 -->
 - **Mission et programme :** Agriculture, alimentation, forêt et affaires rurales / Compétitivité et durabilité de l'agriculture, de l'agroalimentaire, de la forêt, de la pêche et de l'aquaculture (P149)
 - **Bénéficiaires 2016 :** (nombre non déterminé) entreprises
 - **Méthode de chiffrage :** Reconstitution de base taxable à partir de données autres que fiscales
@@ -8935,7 +8935,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 <!-- entete-page: 156 Chiffrages des dépenses fiscales Voies et Moyens II TAXE INTÉRIEURE DE CONSOMMATION SUR LES PRODUITS ÉNERGÉTIQUES PLF 2018 -->
 <!-- entete-page: (en millions d’euros) Taxe intérieure de consommation sur les produits énergétiques 2016 2017 2018 N° de la mesure Mesure -->
 
-<!-- champs -->
+<!-- champs id=p156-c01 -->
 - **Mission et programme :** Écologie, développement et mobilité durables / Énergie, climat et après-mines (P174)
 - **Bénéficiaires 2016 :** (nombre non déterminé) entreprises
 - **Méthode de chiffrage :** Reconstitution de base taxable à partir de données autres que fiscales
@@ -8954,7 +8954,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 0 | 0 | 0 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p156-c02 -->
 - **Mission et programme :** Écologie, développement et mobilité durables / Énergie, climat et après-mines (P174)
 - **Bénéficiaires 2016 :** 0 entreprises
 - **Méthode de chiffrage :** Reconstitution de base taxable à partir de données autres que fiscales
@@ -8973,7 +8973,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 155 | 156 | 155 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p156-c03 -->
 - **Mission et programme :** Écologie, développement et mobilité durables / Énergie, climat et après-mines (P174)
 - **Bénéficiaires 2016 :** (nombre non déterminé) entreprises et ménages
 - **Méthode de chiffrage :** Reconstitution de base taxable à partir de données autres que fiscales
@@ -8992,7 +8992,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 75 | 75 | 75 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p156-c04 -->
 - **Mission et programme :** Écologie, développement et mobilité durables / Énergie, climat et après-mines (P174)
 - **Bénéficiaires 2016 :** (nombre non déterminé) entreprises et ménages
 - **Méthode de chiffrage :** Reconstitution de base taxable à partir de données autres que fiscales
@@ -9011,7 +9011,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | ε | ε | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p156-c05 -->
 - **Mission et programme :** Écologie, développement et mobilité durables / Infrastructures et services de transports (P203)
 - **Bénéficiaires 2016 :** 17 entreprises
 - **Méthode de chiffrage :** Reconstitution de base taxable à partir de données autres que fiscales
@@ -9030,7 +9030,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 228 | 350 | 515 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p156-c06 -->
 - **Mission et programme :** Écologie, développement et mobilité durables / Énergie, climat et après-mines (P174)
 - **Bénéficiaires 2016 :** (nombre non déterminé) entreprises
 - **Fiabilité :** Ordre de grandeur
@@ -9052,7 +9052,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 14 | 18 | 22 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p157-c01 -->
 - **Mission et programme :** Écologie, développement et mobilité durables / Énergie, climat et après-mines (P174)
 - **Bénéficiaires 2016 :** (nombre non déterminé) entreprises
 - **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
@@ -9071,7 +9071,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 69 | 69 | 69 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p157-c02 -->
 - **Mission et programme :** Écologie, développement et mobilité durables / Énergie, climat et après-mines (P174)
 - **Bénéficiaires 2016 :** (nombre non déterminé) entreprises
 - **Méthode de chiffrage :** Reconstitution de base taxable à partir de données autres que fiscales
@@ -9090,7 +9090,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 2 | 2 | 2 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p157-c03 -->
 - **Mission et programme :** Écologie, développement et mobilité durables / Infrastructures et services de transports (P203)
 - **Bénéficiaires 2016 :** (nombre non déterminé) entreprises et ménages
 - **Méthode de chiffrage :** Reconstitution de base taxable à partir de données autres que fiscales
@@ -9109,7 +9109,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 0 | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p157-c04 -->
 - **Mission et programme :** Écologie, développement et mobilité durables / Infrastructures et services de transports (P203)
 - **Bénéficiaires 2016 :** 0 entreprises
 - **Méthode de chiffrage :** Reconstitution de base taxable à partir de données autres que fiscales
@@ -9130,7 +9130,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 1 | 1 | 1 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p157-c05 -->
 - **Mission et programme :** Cohésion des territoires / Impulsion et coordination de la politique d'aménagement du territoire (P112)
 - **Bénéficiaires 2016 :** (nombre non déterminé) entreprises et ménages
 - **Méthode de chiffrage :** Reconstitution de base taxable à partir de données autres que fiscales
@@ -9155,7 +9155,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 996 | 1 055 | 1 169 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p158-c01 -->
 - **Mission et programme :** Outre-mer / Conditions de vie outre-mer (P123)
 - **Bénéficiaires 2016 :** (nombre non déterminé) entreprises
 - **Méthode de chiffrage :** Reconstitution de base taxable à partir de données autres que fiscales
@@ -9174,7 +9174,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 425 | 758 | 1 137 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p158-c02 -->
 - **Mission et programme :** Écologie, développement et mobilité durables / Infrastructures et services de transports (P203)
 - **Bénéficiaires 2016 :** (nombre non déterminé) entreprises
 - **Méthode de chiffrage :** Reconstitution de base taxable à partir de données autres que fiscales
@@ -9193,7 +9193,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 84 | 135 | 182 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p158-c03 -->
 - **Mission et programme :** Écologie, développement et mobilité durables / Infrastructures et services de transports (P203)
 - **Bénéficiaires 2016 :** (nombre non déterminé) entreprises
 - **Méthode de chiffrage :** Reconstitution de base taxable à partir de données autres que fiscales
@@ -9212,7 +9212,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 153 | 197 | 247 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p158-c04 -->
 - **Mission et programme :** Agriculture, alimentation, forêt et affaires rurales / Compétitivité et durabilité de l'agriculture, de l'agroalimentaire, de la forêt, de la pêche et de l'aquaculture (P149)
 - **Bénéficiaires 2016 :** (nombre non déterminé) entreprises
 - **Méthode de chiffrage :** Reconstitution de base taxable à partir de données autres que fiscales
@@ -9239,7 +9239,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 297 | 297 | 297 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p159-c01 -->
 - **Mission et programme :** Économie / Développement des entreprises et régulations (P134)
 - **Bénéficiaires 2016 :** (nombre non déterminé) entreprises
 - **Méthode de chiffrage :** Reconstitution de base taxable à partir de données autres que fiscales
@@ -9258,7 +9258,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 110 | 110 | 110 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p159-c02 -->
 - **Mission et programme :** Économie / Développement des entreprises et régulations (P134)
 - **Bénéficiaires 2016 :** (nombre non déterminé) entreprises
 - **Méthode de chiffrage :** Reconstitution de base taxable à partir de données autres que fiscales
@@ -9277,7 +9277,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 561 | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p159-c03 -->
 - **Mission et programme :** Économie / Développement des entreprises et régulations (P134)
 - **Bénéficiaires 2016 :** (nombre non déterminé) entreprises
 - **Méthode de chiffrage :** Reconstitution de base taxable à partir de données autres que fiscales
@@ -9296,7 +9296,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 186 | 186 | 186 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p159-c04 -->
 - **Mission et programme :** Écologie, développement et mobilité durables / Infrastructures et services de transports (P203)
 - **Bénéficiaires 2016 :** (nombre non déterminé) entreprises
 - **Méthode de chiffrage :** Reconstitution de base taxable à partir de données autres que fiscales
@@ -9330,7 +9330,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p160-c01 -->
 - **Mission et programme :** Santé / Prévention, sécurité sanitaire et offre de soins (P204)
 - **Missions et programmes à titre subsidiaire :** Sport, jeunesse et vie associative / Jeunesse et vie associative (P163)
 - **Bénéficiaires 2016 :** (nombre non déterminé) entreprises
@@ -9350,7 +9350,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | ε | ε | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p160-c02 -->
 - **Mission et programme :** Médias, livre et industries culturelles / Presse et médias (P180)
 - **Bénéficiaires 2016 :** (nombre non déterminé) entreprises
 - **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
@@ -9375,7 +9375,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 563 | 569 | 580 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p161-c01 -->
 - **Mission et programme :** Avances à l'audiovisuel public / France Télévisions (P841)
 - **Bénéficiaires 2016 :** 4 192 000 ménages
 - **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
@@ -9394,7 +9394,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 21 | 17 | 14 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p161-c02 -->
 - **Mission et programme :** Avances à l'audiovisuel public / France Télévisions (P841)
 - **Bénéficiaires 2016 :** 151 000 ménages
 - **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
@@ -9413,7 +9413,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | ε | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p161-c03 -->
 - **Mission et programme :** Justice / Accès au droit et à la justice (P101)
 - **Bénéficiaires 2016 :** 104 ménages
 - **Création / modification :** 2016 / 2016
@@ -9436,7 +9436,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | ε | ε | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p162-c01 -->
 - **Mission et programme :** Solidarité, insertion et égalité des chances / Handicap et dépendance (P157)
 - **Bénéficiaires 2016 :** (nombre non déterminé) ménages
 - **Méthode de chiffrage :** Reconstitution de base taxable à partir de données autres que fiscales
@@ -9465,7 +9465,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 1 | ε | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p163-c01 -->
 - **Mission et programme :** Cohésion des territoires / Impulsion et coordination de la politique d'aménagement du territoire (P112)
 - **Bénéficiaires 2016 :** 2 740 entreprises
 - **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
@@ -9484,7 +9484,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 0 | ε | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p163-c02 -->
 - **Mission et programme :** Cohésion des territoires / Politique de la ville (P147)
 - **Bénéficiaires 2016 :** 450 entreprises
 - **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
@@ -9503,7 +9503,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 0 | ε | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p163-c03 -->
 - **Mission et programme :** Cohésion des territoires / Politique de la ville (P147)
 - **Bénéficiaires 2016 :** 1 070 entreprises
 - **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
@@ -9522,7 +9522,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 2 | 1 | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p163-c04 -->
 - **Mission et programme :** Cohésion des territoires / Politique de la ville (P147)
 - **Bénéficiaires 2016 :** 7 400 entreprises
 - **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
@@ -9545,7 +9545,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 25 | 20 | 20 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p164-c01 -->
 - **Mission et programme :** Outre-mer / Conditions de vie outre-mer (P123)
 - **Bénéficiaires 2016 :** 3 260 entreprises
 - **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
@@ -9564,7 +9564,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 0 | 2 | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p164-c02 -->
 - **Mission et programme :** Cohésion des territoires / Politique de la ville (P147)
 - **Bénéficiaires 2016 :** 4 350 entreprises
 - **Méthode de chiffrage :** Simulation
@@ -9583,7 +9583,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | - | 11 | 11 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p164-c03 -->
 - **Mission et programme :** Médias, livre et industries culturelles / Presse et médias (P180)
 - **Bénéficiaires 2016 :** 0 entreprises
 - **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
@@ -9610,7 +9610,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 158 | 26 | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p165-c01 -->
 - **Mission et programme :** Solidarité, insertion et égalité des chances / Handicap et dépendance (P157)
 - **Bénéficiaires 2016 :** 1 300 000 ménages
 - **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
@@ -9629,7 +9629,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 37 | 14 | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p165-c02 -->
 - **Mission et programme :** Cohésion des territoires / Urbanisme, territoires et amélioration de l'habitat (P135)
 - **Bénéficiaires 2016 :** 1 700 000 ménages
 - **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
@@ -9648,7 +9648,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 105 | 67 | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p165-c03 -->
 - **Mission et programme :** Cohésion des territoires / Politique de la ville (P147)
 - **Bénéficiaires 2016 :** 1 600 000 entreprises
 - **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
@@ -9667,7 +9667,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 0 | 0 | 0 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p165-c04 -->
 - **Mission et programme :** Outre-mer / Conditions de vie outre-mer (P123)
 - **Bénéficiaires 2016 :** 0 entreprises et ménages
 - **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
@@ -9686,7 +9686,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 1 | 0 | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p165-c05 -->
 - **Mission et programme :** Cohésion des territoires / Politique de la ville (P147)
 - **Bénéficiaires 2016 :** 3 200 entreprises et ménages
 - **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
@@ -9709,7 +9709,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 8 | 8 | 9 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p166-c01 -->
 - **Mission et programme :** Outre-mer / Conditions de vie outre-mer (P123)
 - **Bénéficiaires 2016 :** 3 000 entreprises
 - **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
@@ -9728,7 +9728,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 6 | 3 | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p166-c02 -->
 - **Mission et programme :** Cohésion des territoires / Politique de la ville (P147)
 - **Bénéficiaires 2016 :** (nombre non déterminé) entreprises et ménages
 - **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
@@ -9749,7 +9749,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 116 | 118 | 121 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p166-c03 -->
 - **Mission et programme :** Solidarité, insertion et égalité des chances / Handicap et dépendance (P157)
 - **Bénéficiaires 2016 :** 512 000 ménages
 - **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
@@ -9768,7 +9768,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 42 | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p166-c04 -->
 - **Mission et programme :** Solidarité, insertion et égalité des chances / Handicap et dépendance (P157)
 - **Bénéficiaires 2016 :** (nombre non déterminé) entreprises
 - **Fiabilité :** Ordre de grandeur
@@ -9786,7 +9786,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 1 | 1 | 1 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p166-c05 -->
 - **Mission et programme :** Écologie, développement et mobilité durables / Prévention des risques (P181)
 - **Bénéficiaires 2016 :** (nombre non déterminé) entreprises
 - **Méthode de chiffrage :** Reconstitution de base taxable à partir de données autres que fiscales
@@ -9805,7 +9805,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 80 | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p166-c06 -->
 - **Mission et programme :** Écologie, développement et mobilité durables / Énergie, climat et après-mines (P174)
 - **Bénéficiaires 2016 :** 6 128 entreprises
 - **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
@@ -9832,7 +9832,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 138 | 124 | 125 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p167-c01 -->
 - **Mission et programme :** Agriculture, alimentation, forêt et affaires rurales / Compétitivité et durabilité de l'agriculture, de l'agroalimentaire, de la forêt, de la pêche et de l'aquaculture (P149)
 - **Bénéficiaires 2016 :** (nombre non déterminé) entreprises et ménages
 - **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
@@ -9851,7 +9851,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 3 | 1 | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p167-c02 -->
 - **Mission et programme :** Agriculture, alimentation, forêt et affaires rurales / Compétitivité et durabilité de l'agriculture, de l'agroalimentaire, de la forêt, de la pêche et de l'aquaculture (P149)
 - **Bénéficiaires 2016 :** (nombre non déterminé) entreprises et ménages
 - **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
@@ -9870,7 +9870,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 2 | 2 | 2 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p167-c03 -->
 - **Mission et programme :** Agriculture, alimentation, forêt et affaires rurales / Compétitivité et durabilité de l'agriculture, de l'agroalimentaire, de la forêt, de la pêche et de l'aquaculture (P149)
 - **Bénéficiaires 2016 :** (nombre non déterminé) entreprises et ménages
 - **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
@@ -9889,7 +9889,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 1 | 1 | 1 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p167-c04 -->
 - **Mission et programme :** Écologie, développement et mobilité durables / Paysages, eau et biodiversité (P113)
 - **Bénéficiaires 2016 :** (nombre non déterminé) entreprises et ménages
 - **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
@@ -9908,7 +9908,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 0 | 0 | 0 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p167-c05 -->
 - **Mission et programme :** Écologie, développement et mobilité durables / Paysages, eau et biodiversité (P113)
 - **Bénéficiaires 2016 :** 0 entreprises et ménages
 - **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
@@ -9931,7 +9931,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 7 | 7 | 7 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p168-c01 -->
 - **Mission et programme :** Outre-mer / Conditions de vie outre-mer (P123)
 - **Bénéficiaires 2016 :** (nombre non déterminé) entreprises
 - **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
@@ -9952,7 +9952,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 174 | 34 | 34 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p168-c02 -->
 - **Mission et programme :** Agriculture, alimentation, forêt et affaires rurales / Compétitivité et durabilité de l'agriculture, de l'agroalimentaire, de la forêt, de la pêche et de l'aquaculture (P149)
 - **Bénéficiaires 2016 :** 2 300 000 entreprises
 - **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
@@ -9971,7 +9971,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | ε | ε | - |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p168-c03 -->
 - **Mission et programme :** Agriculture, alimentation, forêt et affaires rurales / Compétitivité et durabilité de l'agriculture, de l'agroalimentaire, de la forêt, de la pêche et de l'aquaculture (P149)
 - **Bénéficiaires 2016 :** (nombre non déterminé) entreprises
 - **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
@@ -9990,7 +9990,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 9 | 9 | 9 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p168-c04 -->
 - **Mission et programme :** Agriculture, alimentation, forêt et affaires rurales / Compétitivité et durabilité de l'agriculture, de l'agroalimentaire, de la forêt, de la pêche et de l'aquaculture (P149)
 - **Bénéficiaires 2016 :** 52 100 entreprises
 - **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
@@ -10017,7 +10017,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 1 385 | 1 647 | 1 698 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p169-c01 -->
 - **Mission et programme :** Solidarité, insertion et égalité des chances / Handicap et dépendance (P157)
 - **Bénéficiaires 2016 :** 3 935 000 ménages
 - **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
@@ -10038,7 +10038,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 60 | 61 | 63 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p169-c02 -->
 - **Mission et programme :** Cohésion des territoires / Urbanisme, territoires et amélioration de l'habitat (P135)
 - **Bénéficiaires 2016 :** 33 000 entreprises
 - **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
@@ -10057,7 +10057,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 37 | 38 | 40 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p169-c03 -->
 - **Mission et programme :** Cohésion des territoires / Aide à l'accès au logement (P109)
 - **Bénéficiaires 2016 :** 121 000 ménages
 - **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
@@ -10076,7 +10076,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | ε | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p169-c04 -->
 - **Mission et programme :** Justice / Accès au droit et à la justice (P101)
 - **Bénéficiaires 2016 :** 104 ménages
 - **Fiabilité :** Très bonne
@@ -10102,7 +10102,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 1 | ε | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p170-c01 -->
 - **Mission et programme :** Cohésion des territoires / Impulsion et coordination de la politique d'aménagement du territoire (P112)
 - **Bénéficiaires 2016 :** 19 421 entreprises
 - **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
@@ -10121,7 +10121,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 7 | 7 | 7 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p170-c02 -->
 - **Mission et programme :** Cohésion des territoires / Impulsion et coordination de la politique d'aménagement du territoire (P112)
 - **Bénéficiaires 2016 :** 32 260 entreprises
 - **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
@@ -10140,7 +10140,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | ε | ε | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p170-c03 -->
 - **Mission et programme :** Cohésion des territoires / Politique de la ville (P147)
 - **Bénéficiaires 2016 :** 1 236 entreprises
 - **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
@@ -10159,7 +10159,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 1 | ε | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p170-c04 -->
 - **Mission et programme :** Cohésion des territoires / Politique de la ville (P147)
 - **Bénéficiaires 2016 :** 2 687 entreprises
 - **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
@@ -10178,7 +10178,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 2 | ε | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p170-c05 -->
 - **Mission et programme :** Cohésion des territoires / Politique de la ville (P147)
 - **Bénéficiaires 2016 :** 27 939 entreprises
 - **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
@@ -10201,7 +10201,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 13 | 14 | 14 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p171-c01 -->
 - **Mission et programme :** Outre-mer / Conditions de vie outre-mer (P123)
 - **Bénéficiaires 2016 :** 12 077 entreprises
 - **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
@@ -10220,7 +10220,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 10 | 4 | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p171-c02 -->
 - **Mission et programme :** Cohésion des territoires / Politique de la ville (P147)
 - **Bénéficiaires 2016 :** 11 694 entreprises
 - **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
@@ -10239,7 +10239,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | - | 11 | 11 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p171-c03 -->
 - **Mission et programme :** Médias, livre et industries culturelles / Presse et médias (P180)
 - **Bénéficiaires 2016 :** 0 entreprises
 - **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
@@ -10260,7 +10260,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 | 3 | ε | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p171-c04 -->
 - **Mission et programme :** Défense / Soutien de la politique de la défense (P212)
 - **Bénéficiaires 2016 :** 254 entreprises
 - **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
@@ -12007,7 +12007,7 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 | 690 | 725 | 750 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p218-c01 -->
 - **Bénéficiaires 2016 :** 1 069 658 ménages
 - **Méthode de chiffrage :** Simulation
 - **Fiabilité :** Bonne
@@ -12030,7 +12030,7 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 | 586 | 595 | 595 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p218-c02 -->
 - **Bénéficiaires 2016 :** 1 825 528 ménages
 - **Méthode de chiffrage :** Simulation
 - **Fiabilité :** Très bonne
@@ -12047,7 +12047,7 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 | 1 910 | 1 900 | 1 900 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p218-c03 -->
 - **Bénéficiaires 2016 :** 1 677 833 ménages
 - **Méthode de chiffrage :** Simulation
 - **Fiabilité :** Très bonne
@@ -12066,7 +12066,7 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 | 10 | 12 | 12 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p218-c04 -->
 - **Bénéficiaires 2016 :** 233 818 ménages
 - **Méthode de chiffrage :** Simulation
 - **Fiabilité :** Très bonne
@@ -12090,7 +12090,7 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 | 5 740 | 4 655 | 4 705 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p219-c01 -->
 - **Bénéficiaires 2016 :** 14 919 119 ménages
 - **Méthode de chiffrage :** Simulation
 - **Fiabilité :** Très bonne
@@ -12112,7 +12112,7 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 | 2 | 2 | 2 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p219-c02 -->
 - **Bénéficiaires 2016 :** 3 019 ménages
 - **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
 - **Fiabilité :** Bonne
@@ -12135,7 +12135,7 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 | 155 | 155 | 155 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p219-c03 -->
 - **Bénéficiaires 2016 :** (nombre non déterminé) ménages
 - **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
 - **Fiabilité :** Ordre de grandeur
@@ -12156,7 +12156,7 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 | 1 960 | 2 085 | 2 160 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p219-c04 -->
 - **Bénéficiaires 2016 :** 8 857 764 ménages
 - **Méthode de chiffrage :** Simulation
 - **Fiabilité :** Bonne
@@ -12181,7 +12181,7 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p220-c01 -->
 - **Bénéficiaires 2016 :** (nombre non déterminé) entreprises et ménages
 - **Création / modification :** 1979 / 1990
 - **Fin du fait générateur :** dépense fiscale non-bornée
@@ -12201,7 +12201,7 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 | 1 000 | 1 100 | 1 160 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p220-c02 -->
 - **Bénéficiaires 2016 :** (nombre non déterminé) ménages
 - **Méthode de chiffrage :** Reconstitution de base taxable à partir de données autres que fiscales
 - **Fiabilité :** Ordre de grandeur
@@ -12218,7 +12218,7 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 | 15 | 15 | 15 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p220-c03 -->
 - **Bénéficiaires 2016 :** (nombre non déterminé) ménages
 - **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
 - **Fiabilité :** Ordre de grandeur
@@ -12235,7 +12235,7 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p220-c04 -->
 - **Bénéficiaires 2016 :** (nombre non déterminé) ménages
 - **Fin du fait générateur :** dépense fiscale non-bornée
 - **Réf. CGI :** 150 U-II-6°
@@ -12252,7 +12252,7 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p220-c05 -->
 - **Bénéficiaires 2016 :** (nombre non déterminé) ménages
 - **Fin du fait générateur :** dépense fiscale non-bornée
 - **Réf. CGI :** 238 nonies, 238 decies-I et II, 238 undecies
@@ -12267,7 +12267,7 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p220-c06 -->
 - **Bénéficiaires 2016 :** (nombre non déterminé) ménages
 - **Fin du fait générateur :** dépense fiscale non-bornée
 - **Réf. CGI :** 150 U-II-5°
@@ -12282,7 +12282,7 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 | 1 780 | 1 960 | 2 110 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p220-c07 -->
 - **Bénéficiaires 2016 :** (nombre non déterminé) ménages
 - **Méthode de chiffrage :** Reconstitution de base taxable à partir de données autres que fiscales
 - **Fiabilité :** Ordre de grandeur
@@ -12295,7 +12295,7 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 <!-- entete-page: (en millions d’euros) Plus-values des particuliers 2016 2017 2018 N° de la mesure Mesure -->
 <!-- entete-page: (en millions d’euros) Bénéfices non commerciaux 2016 2017 2018 N° de la mesure Mesure -->
 
-<!-- champs -->
+<!-- champs id=p221-c01 -->
 - **PLF de déclassement :** 2006
 <!-- /champs -->
 
@@ -12309,7 +12309,7 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p221-c02 -->
 - **Bénéficiaires 2016 :** (nombre non déterminé) ménages
 - **Fin du fait générateur :** dépense fiscale non-bornée
 - **Réf. CGI :** 150 UA-II
@@ -12328,7 +12328,7 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p221-c03 -->
 - **Bénéficiaires 2016 :** (nombre non déterminé) ménages
 - **Fin du fait générateur :** dépense fiscale non-bornée
 - **Réf. CGI :** 150-0 B, 150 A bis
@@ -12343,7 +12343,7 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p221-c04 -->
 - **Bénéficiaires 2016 :** (nombre non déterminé) ménages
 - **Fin du fait générateur :** dépense fiscale non-bornée
 - **Réf. CGI :** 150 VC-I 4ème alinéa
@@ -12358,7 +12358,7 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p221-c05 -->
 - **Bénéficiaires 2016 :** (nombre non déterminé) ménages
 - **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
 - **Fiabilité :** Ordre de grandeur
@@ -12380,7 +12380,7 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 | ε | ε | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p221-c06 -->
 - **Bénéficiaires 2016 :** (nombre non déterminé) entreprises
 - **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
 - **Fiabilité :** Ordre de grandeur
@@ -12399,7 +12399,7 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 | 10 | 10 | 10 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p221-c07 -->
 - **Bénéficiaires 2016 :** (nombre non déterminé) entreprises
 - **Méthode de chiffrage :** Reconstitution de base taxable à partir de données autres que fiscales
 - **Fiabilité :** Ordre de grandeur
@@ -12424,7 +12424,7 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 | 67 | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p222-c01 -->
 - **Bénéficiaires 2016 :** 309 500 entreprises
 - **Méthode de chiffrage :** Simulation
 - **Fiabilité :** Ordre de grandeur
@@ -12441,7 +12441,7 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 | ε | ε | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p222-c02 -->
 - **Bénéficiaires 2016 :** (nombre non déterminé) entreprises
 - **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
 - **Fiabilité :** Ordre de grandeur
@@ -12459,7 +12459,7 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p222-c03 -->
 - **Bénéficiaires 2016 :** (nombre non déterminé) entreprises
 - **Fin du fait générateur :** dépense fiscale non-bornée
 - **Réf. CGI :** 93 quater-V
@@ -12474,7 +12474,7 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 | ε | ε | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p222-c04 -->
 - **Bénéficiaires 2016 :** (nombre non déterminé) entreprises
 - **Méthode de chiffrage :** Reconstitution de base taxable à partir de données autres que fiscales
 - **Fiabilité :** Ordre de grandeur
@@ -12496,7 +12496,7 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 | 30 | - | - |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p222-c05 -->
 - **Bénéficiaires 2016 :** (nombre non déterminé) entreprises
 - **Méthode de chiffrage :** Reconstitution de base taxable à partir de données autres que fiscales
 - **Fiabilité :** Ordre de grandeur
@@ -12513,7 +12513,7 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p222-c06 -->
 - **Bénéficiaires 2016 :** (nombre non déterminé) entreprises
 - **Fin du fait générateur :** dépense fiscale non-bornée
 - **Réf. CGI :** 75-0 B
@@ -12535,7 +12535,7 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p223-c01 -->
 - **Bénéficiaires 2016 :** (nombre non déterminé) entreprises
 - **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
 - **Fiabilité :** Ordre de grandeur
@@ -12556,7 +12556,7 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p223-c02 -->
 - **Bénéficiaires 2016 :** (nombre non déterminé) entreprises
 - **Fin du fait générateur :** dépense fiscale non-bornée
 - **Réf. CGI :** 39 octodecies
@@ -12573,7 +12573,7 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 | 303 | 300 | 300 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p223-c03 -->
 - **Bénéficiaires 2016 :** 584 000 entreprises
 - **Méthode de chiffrage :** Simulation
 - **Fiabilité :** Ordre de grandeur
@@ -12598,7 +12598,7 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 | 1 350 | 1 530 | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p223-c04 -->
 - **Bénéficiaires 2016 :** (nombre non déterminé) entreprises
 - **Méthode de chiffrage :** Reconstitution de base taxable à partir de données autres que fiscales
 - **Fiabilité :** Ordre de grandeur
@@ -12619,7 +12619,7 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p223-c05 -->
 - **Bénéficiaires 2016 :** (nombre non déterminé) ménages
 - **Fin du fait générateur :** dépense fiscale non-bornée
 - **Réf. CGI :** 39 terdecies-2, 93 quater-I
@@ -12632,7 +12632,7 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 
 ###### et bénéfices non commerciaux
 
-<!-- champs -->
+<!-- champs id=p224-c01 -->
 - **PLF de déclassement :** 2006
 <!-- /champs -->
 
@@ -12644,7 +12644,7 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 | 3 | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p224-c02 -->
 - **Bénéficiaires 2016 :** (nombre non déterminé) entreprises
 - **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
 - **Fiabilité :** Ordre de grandeur
@@ -12661,7 +12661,7 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 | 10 | 10 | 10 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p224-c03 -->
 - **Bénéficiaires 2016 :** (nombre non déterminé) entreprises
 - **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
 - **Fiabilité :** Ordre de grandeur
@@ -12679,7 +12679,7 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 | 120 | 120 | 120 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p224-c04 -->
 - **Bénéficiaires 2016 :** (nombre non déterminé) entreprises
 - **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
 - **Fiabilité :** Ordre de grandeur
@@ -12697,7 +12697,7 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p224-c05 -->
 - **Bénéficiaires 2016 :** (nombre non déterminé) entreprises
 - **Création / modification :** 1980 / 2007
 - **Fin du fait générateur :** dépense fiscale non-bornée
@@ -12713,7 +12713,7 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p224-c06 -->
 - **Bénéficiaires 2016 :** (nombre non déterminé) entreprises
 - **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
 - **Fiabilité :** Ordre de grandeur
@@ -12731,7 +12731,7 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 | 180 | 180 | 180 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p224-c07 -->
 - **Bénéficiaires 2016 :** (nombre non déterminé) entreprises
 - **Méthode de chiffrage :** Simulation
 - **Fiabilité :** Ordre de grandeur
@@ -12756,7 +12756,7 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 
 ###### et bénéfices non commerciaux
 
-<!-- champs -->
+<!-- champs id=p225-c01 -->
 - **Bénéficiaires 2016 :** (nombre non déterminé) entreprises
 - **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
 - **Fiabilité :** Ordre de grandeur
@@ -12791,7 +12791,7 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p226-c01 -->
 - **Bénéficiaires 2016 :** (nombre non déterminé) entreprises
 - **Création / modification :** 1987 / 2004
 - **Fin du fait générateur :** dépense fiscale non-bornée
@@ -12807,7 +12807,7 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p226-c02 -->
 - **Bénéficiaires 2016 :** (nombre non déterminé) entreprises
 - **Création / modification :** 1987 / 2005
 - **Fin du fait générateur :** dépense fiscale non-bornée
@@ -12823,7 +12823,7 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p226-c03 -->
 - **Bénéficiaires 2016 :** (nombre non déterminé) entreprises
 - **Création / modification :** 1980 / 2004
 - **Fin du fait générateur :** dépense fiscale non-bornée
@@ -12847,7 +12847,7 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p226-c04 -->
 - **Bénéficiaires 2016 :** (nombre non déterminé) entreprises
 - **Création / modification :** 1968 / 1994
 - **Fin du fait générateur :** dépense fiscale non-bornée
@@ -12863,7 +12863,7 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p226-c05 -->
 - **Bénéficiaires 2016 :** (nombre non déterminé) entreprises
 - **Création / modification :** 1959 / 2004
 - **Fin du fait générateur :** dépense fiscale non-bornée
@@ -12881,7 +12881,7 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 
 ###### bénéfices agricoles et bénéfices non commerciaux) et à l'impôt sur les sociétés
 
-<!-- champs -->
+<!-- champs id=p227-c01 -->
 - **PLF de déclassement :** 2009
 <!-- /champs -->
 
@@ -12893,7 +12893,7 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 | 75 | 75 | 75 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p227-c02 -->
 - **Bénéficiaires 2016 :** (nombre non déterminé) entreprises
 - **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
 - **Fiabilité :** Ordre de grandeur
@@ -12919,7 +12919,7 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p227-c03 -->
 - **Bénéficiaires 2016 :** (nombre non déterminé) entreprises
 - **Création / modification :** 1991 / 1995
 - **Fin du fait générateur :** dépense fiscale non-bornée
@@ -12935,7 +12935,7 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p227-c04 -->
 - **Bénéficiaires 2016 :** (nombre non déterminé) entreprises
 - **Création / modification :** 1967 / 1975
 - **Fin du fait générateur :** dépense fiscale non-bornée
@@ -12953,7 +12953,7 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p227-c05 -->
 - **Bénéficiaires 2016 :** (nombre non déterminé) entreprises
 - **Création / modification :** 1990 / 1990
 - **Fin du fait générateur :** dépense fiscale non-bornée
@@ -12975,7 +12975,7 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p227-c06 -->
 - **Bénéficiaires 2016 :** (nombre non déterminé) entreprises
 - **Création / modification :** 2005 / 2008
 - **Fin du fait générateur :** dépense fiscale non-bornée
@@ -13001,7 +13001,7 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 | 5 590 | 4 270 | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p228-c01 -->
 - **Bénéficiaires 2016 :** 6 030 entreprises
 - **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
 - **Fiabilité :** Ordre de grandeur
@@ -13019,7 +13019,7 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p228-c02 -->
 - **Bénéficiaires 2016 :** (nombre non déterminé) entreprises
 - **Fin du fait générateur :** dépense fiscale non-bornée
 - **Réf. CGI :** 220 quinquies
@@ -13034,7 +13034,7 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 | 2 720 | 2 750 | 1 980 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p228-c03 -->
 - **Bénéficiaires 2016 :** 708 000 entreprises
 - **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
 - **Fiabilité :** Bonne
@@ -13053,7 +13053,7 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 | 24 900 | 19 200 | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p228-c04 -->
 - **Bénéficiaires 2016 :** 46 000 entreprises
 - **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
 - **Fiabilité :** Ordre de grandeur
@@ -13070,7 +13070,7 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p228-c05 -->
 - **Bénéficiaires 2016 :** (nombre non déterminé) entreprises
 - **Fin du fait générateur :** dépense fiscale non-bornée
 - **Réf. CGI :** 209-II, 210 A, 210 B, 210 B bis, 210 C
@@ -13090,7 +13090,7 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 | 19 000 | 17 600 | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p229-c01 -->
 - **Bénéficiaires 2016 :** 12 000 entreprises
 - **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
 - **Fiabilité :** Bonne
@@ -13107,7 +13107,7 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p229-c02 -->
 - **Bénéficiaires 2016 :** (nombre non déterminé) entreprises
 - **Fin du fait générateur :** dépense fiscale non-bornée
 - **Réf. CGI :** 210 D
@@ -13124,7 +13124,7 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 | 3 | 3 | 3 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p229-c03 -->
 - **Bénéficiaires 2016 :** (nombre non déterminé) entreprises
 - **Méthode de chiffrage :** Reconstitution de base taxable à partir de données autres que fiscales
 - **Fiabilité :** Bonne
@@ -13152,7 +13152,7 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 | 1 143 | 1 200 | - |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p230-c01 -->
 - **Bénéficiaires 2016 :** 10 359 ménages
 - **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
 - **Fiabilité :** Ordre de grandeur
@@ -13172,7 +13172,7 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 | 500 | 510 | - |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p230-c02 -->
 - **Bénéficiaires 2016 :** (nombre non déterminé) ménages
 - **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
 - **Fiabilité :** Ordre de grandeur
@@ -13200,7 +13200,7 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 | ε | ε | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p231-c01 -->
 - **Bénéficiaires 2016 :** (nombre non déterminé) ménages
 - **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
 - **Fiabilité :** Ordre de grandeur
@@ -13217,7 +13217,7 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 | 429 | 429 | 429 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p231-c02 -->
 - **Bénéficiaires 2016 :** 187 823 ménages
 - **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
 - **Fiabilité :** Ordre de grandeur
@@ -13236,7 +13236,7 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 | 92 | 95 | 95 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p231-c03 -->
 - **Bénéficiaires 2016 :** (nombre non déterminé) ménages
 - **Méthode de chiffrage :** Simulation
 - **Fiabilité :** Ordre de grandeur
@@ -13256,7 +13256,7 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 | 170 | 180 | 180 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p231-c04 -->
 - **Bénéficiaires 2016 :** 38 000 ménages
 - **Méthode de chiffrage :** Simulation
 - **Fiabilité :** Ordre de grandeur
@@ -13274,7 +13274,7 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 | 30 | 30 | 30 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p231-c05 -->
 - **Bénéficiaires 2016 :** (nombre non déterminé) ménages
 - **Méthode de chiffrage :** Simulation
 - **Fiabilité :** Ordre de grandeur
@@ -13296,7 +13296,7 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 | 27 | 29 | 29 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p232-c01 -->
 - **Bénéficiaires 2016 :** 3 800 ménages
 - **Méthode de chiffrage :** Simulation
 - **Fiabilité :** Ordre de grandeur
@@ -13314,7 +13314,7 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 | ε | ε | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p232-c02 -->
 - **Bénéficiaires 2016 :** 894 ménages
 - **Méthode de chiffrage :** Simulation
 - **Fiabilité :** Ordre de grandeur
@@ -13334,7 +13334,7 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 | 22 | 13 | 13 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p232-c03 -->
 - **Bénéficiaires 2016 :** (nombre non déterminé) ménages
 - **Méthode de chiffrage :** Simulation
 - **Fiabilité :** Ordre de grandeur
@@ -13353,7 +13353,7 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p232-c04 -->
 - **Bénéficiaires 2016 :** (nombre non déterminé) ménages
 - **Méthode de chiffrage :** Simulation
 - **Fiabilité :** Ordre de grandeur
@@ -13376,7 +13376,7 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 | 73 | 73 | 73 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p232-c05 -->
 - **Bénéficiaires 2016 :** 188 800 entreprises
 - **Méthode de chiffrage :** Reconstitution de base taxable à partir de données autres que fiscales
 - **Fiabilité :** Ordre de grandeur
@@ -13395,7 +13395,7 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p232-c06 -->
 - **Bénéficiaires 2016 :** (nombre non déterminé) entreprises
 - **Fin du fait générateur :** dépense fiscale non-bornée
 - **Réf. CGI :** 832
@@ -13414,7 +13414,7 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p233-c01 -->
 - **Bénéficiaires 2016 :** (nombre non déterminé) entreprises
 - **Fin du fait générateur :** dépense fiscale non-bornée
 - **Réf. CGI :** 1052-I
@@ -13437,7 +13437,7 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 | 570 | 590 | 600 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p234-c01 -->
 - **Bénéficiaires 2016 :** (nombre non déterminé) entreprises
 - **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
 - **Fiabilité :** Bonne
@@ -13465,7 +13465,7 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 | 377 | 434 | 434 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p235-c01 -->
 - **Bénéficiaires 2016 :** (nombre non déterminé) entreprises
 - **Méthode de chiffrage :** Reconstitution de base taxable à partir de données autres que fiscales
 - **Fiabilité :** Ordre de grandeur
@@ -13483,7 +13483,7 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 | 265 | 355 | 355 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p235-c02 -->
 - **Bénéficiaires 2016 :** 8 entreprises
 - **Méthode de chiffrage :** Reconstitution de base taxable à partir de données autres que fiscales
 - **Fiabilité :** Ordre de grandeur
@@ -13501,7 +13501,7 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 | 2 835 | 3 015 | 3 015 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p235-c03 -->
 - **Bénéficiaires 2016 :** (nombre non déterminé) entreprises
 - **Méthode de chiffrage :** Reconstitution de base taxable à partir de données autres que fiscales
 - **Fiabilité :** Ordre de grandeur
@@ -13523,7 +13523,7 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p235-c04 -->
 - **Bénéficiaires 2016 :** (nombre non déterminé) entreprises
 - **Création / modification :** 2011 / 2011
 - **Fin du fait générateur :** dépense fiscale non-bornée
@@ -13548,7 +13548,7 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p236-c01 -->
 - **Bénéficiaires 2016 :** (nombre non déterminé) entreprises
 - **Création / modification :** 2012 / 2012
 - **Fin du fait générateur :** dépense fiscale non-bornée
@@ -13565,7 +13565,7 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p236-c02 -->
 - **Bénéficiaires 2016 :** (nombre non déterminé) entreprises
 - **Création / modification :** 2012 / 2012
 - **Fin du fait générateur :** dépense fiscale non-bornée
@@ -13582,7 +13582,7 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p236-c03 -->
 - **Bénéficiaires 2016 :** (nombre non déterminé) entreprises
 - **Création / modification :** 2012 / 2012
 - **Fin du fait générateur :** dépense fiscale non-bornée
@@ -13599,7 +13599,7 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p236-c04 -->
 - **Bénéficiaires 2016 :** (nombre non déterminé) entreprises
 - **Création / modification :** 2012 / 2012
 - **Fin du fait générateur :** dépense fiscale non-bornée
@@ -13616,7 +13616,7 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p236-c05 -->
 - **Bénéficiaires 2016 :** (nombre non déterminé) entreprises
 - **Création / modification :** 2012 / 2012
 - **Fin du fait générateur :** dépense fiscale non-bornée

@@ -26,7 +26,7 @@ _CHAMP = re.compile(r"^- \*\*(.+?)\*\*(?: (.*))?$")
 _ENTREE = re.compile(r"^( *)- (.*?)(?: — p\. (\d+))?$")
 ATTRIBUTS = {
     "tableau": {"id", "pages", "feuille", "plage", "unite", "titre", "lignes"},
-    "champs": set(),
+    "champs": {"id"},
     "sommaire": set(),
 }
 # ce qui, en tête de ligne d'un paragraphe, serait lu comme autre chose : on l'échappe d'une barre oblique
@@ -154,7 +154,9 @@ def _ecrire_document(meta, blocs):
         elif ty == "note":
             out.append(f"[^{b['numero']}]: " + " ".join((b["texte"] or "").split()))
         elif ty == "champs":
-            out.append("<!-- champs -->")
+            if not b.get("id"):
+                raise ValueError("une région champs a un id")
+            out.append(f"<!-- champs{_attrs({'id': b['id']})} -->")
             out += [
                 f"- **{' '.join(c['libelle'].split())}**"
                 + (f" {' '.join(str(c['valeur']).split())}" if c.get("valeur") else "")
@@ -565,6 +567,11 @@ def lire(texte):
                 if t["pages"]:
                     page = t["pages"][-1]
             elif sorte == "champs":
+                if "id" not in attrs:
+                    raise ErreurFormat(n, "une région champs a un id")
+                if attrs["id"] in ids:
+                    raise ErreurFormat(n, f"id déjà employé : {attrs['id']}")
+                ids.add(attrs["id"])
                 champs = []
                 for k, cl in enumerate(contenu):
                     mc = _CHAMP.match(cl)
@@ -573,7 +580,9 @@ def lire(texte):
                             n + 1 + k, "un champ : « - **Libellé** valeur »"
                         )
                     champs.append({"libelle": mc.group(1), "valeur": mc.group(2) or ""})
-                blocs.append({"type": "champs", "page": page, "champs": champs})
+                blocs.append(
+                    {"type": "champs", "id": attrs["id"], "page": page, "champs": champs}
+                )
             else:
                 entrees = []
                 for k, cl in enumerate(contenu):

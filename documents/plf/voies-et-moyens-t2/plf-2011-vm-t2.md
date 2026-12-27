@@ -750,7 +750,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 35 | 35 | 35 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p037-c01 -->
 - **Mission et programme :** Anciens combattants, mémoire et liens avec la nation / Reconnaissance et réparation en faveur du monde combattant (P169)
 - **Objectif :** Aider les anciens combattants
 - **Bénéficiaires 2009 :** 182 000 ménages
@@ -770,7 +770,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 30 | 30 | 30 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p037-c02 -->
 - **Mission et programme :** Culture / Patrimoines (P175)
 - **Objectif :** Aider les propriétaires à protéger le patrimoine culturel privé
 - **Bénéficiaires 2009 :** (nombre non déterminé) ménages
@@ -790,7 +790,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 1 | 1 | 1 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p037-c03 -->
 - **Mission et programme :** Solidarité, insertion et égalité des chances / Handicap et dépendance (P157)
 - **Objectif :** Aider à la prise en charge familiale des personnes âgées
 - **Bénéficiaires 2009 :** 2 200 ménages
@@ -810,7 +810,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | - | 4 | 4 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p037-c04 -->
 - **Mission et programme :** Ville et logement / Développement et amélioration de l’offre de logement (P135)
 - **Objectif :** Aider à l’amélioration du logement
 - **Bénéficiaires 2009 :** 0 ménages
@@ -836,7 +836,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 180 | 245 | 245 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p038-c01 -->
 - **Mission et programme :** Solidarité, insertion et égalité des chances / Handicap et dépendance (P157)
 - **Objectif :** Aider les personnes modestes âgées ou invalides
 - **Bénéficiaires 2009 :** 6 166 000 ménages
@@ -856,7 +856,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 5 | 5 | 5 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p038-c02 -->
 - **Mission et programme :** Solidarité, insertion et égalité des chances / Actions en faveur des familles vulnérables (P106)
 - **Objectif :** Aider les personnes ayant des enfants mariés à charge
 - **Bénéficiaires 2009 :** 5 800 ménages
@@ -884,7 +884,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 1 700 | 1 560 | 1 440 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p039-c01 -->
 - **Mission et programme :** Solidarité, insertion et égalité des chances / Actions en faveur des familles vulnérables (P106)
 - **Objectif :** Aider les personnes vivant seules et ayant eu des enfants à charge
 - **Bénéficiaires 2009 :** 4 470 000 ménages
@@ -904,7 +904,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 210 | 195 | 195 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p039-c02 -->
 - **Mission et programme :** Anciens combattants, mémoire et liens avec la nation / Reconnaissance et réparation en faveur du monde combattant (P169)
 - **Objectif :** Aider les anciens combattants
 - **Bénéficiaires 2009 :** 424 000 ménages
@@ -924,7 +924,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 360 | 340 | 340 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p039-c03 -->
 - **Mission et programme :** Solidarité, insertion et égalité des chances / Handicap et dépendance (P157)
 - **Objectif :** Aider les personnes invalides
 - **Bénéficiaires 2009 :** 1 392 000 ménages
@@ -944,7 +944,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 80 | 80 | 80 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p039-c04 -->
 - **Mission et programme :** Solidarité, insertion et égalité des chances / Actions en faveur des familles vulnérables (P106)
 - **Objectif :** Aider les personnes ayant des enfants à charge et dont le conjoint est décédé
 - **Bénéficiaires 2009 :** 197 500 ménages
@@ -968,7 +968,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 100 | 100 | 100 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p040-c01 -->
 - **Mission et programme :** Solidarité, insertion et égalité des chances / Handicap et dépendance (P157)
 - **Objectif :** Aider les personnes ayant des enfants invalides à charge
 - **Missions et programmes à titre subsidiaire :** Solidarité, insertion et égalité des chances / Actions en faveur des familles vulnérables (P106)
@@ -989,7 +989,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 420 | 420 | 420 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p040-c02 -->
 - **Mission et programme :** Solidarité, insertion et égalité des chances / Actions en faveur des familles vulnérables (P106)
 - **Objectif :** Aider les personnes vivant seules et ayant des enfants à charge
 - **Bénéficiaires 2009 :** 1 436 600 ménages
@@ -1011,7 +1011,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 989 | 1 000 | 1 000 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p040-c03 -->
 - **Mission et programme :** Sport, jeunesse et vie associative / Jeunesse et vie associative (P163)
 - **Objectif :** Aider les associations d’intérêt général
 - **Missions et programmes à titre subsidiaire :** Recherche et enseignement supérieur / Formations supérieures et recherche universitaire (P150) ; Ville et logement / Prévention de l’exclusion et insertion des personnes vulnérables (P177)
@@ -1032,7 +1032,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 123 | 130 | 130 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p040-c04 -->
 - **Mission et programme :** Travail et emploi / Amélioration de la qualité de l’emploi et des relations du travail (P111)
 - **Objectif :** Aider les organisations syndicales
 - **Bénéficiaires 2009 :** 1 539 000 ménages
@@ -1056,7 +1056,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 878 | 900 | 900 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p041-c01 -->
 - **Mission et programme :** Solidarité, insertion et égalité des chances / Actions en faveur des familles vulnérables (P106)
 - **Objectif :** Aider la garde des jeunes enfants
 - **Missions et programmes à titre subsidiaire :** Solidarité, insertion et égalité des chances / Égalité entre les hommes et les femmes (P137)
@@ -1077,7 +1077,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 10 | 10 | 10 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p041-c02 -->
 - **Mission et programme :** Engagements financiers de l’État / Épargne (P145)
 - **Objectif :** Orienter l’épargne vers la rente survie et l’épargne handicap
 - **Bénéficiaires 2009 :** 48 820 ménages
@@ -1097,7 +1097,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 361 | 370 | 370 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p041-c03 -->
 - **Mission et programme :** Outre-mer / Conditions de vie outre-mer (P123)
 - **Objectif :** Aider certains espaces géographiques (Outre-mer)
 - **Missions et programmes à titre subsidiaire :** Ville et logement / Développement et amélioration de l’offre de logement (P135)
@@ -1118,7 +1118,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 31 | 30 | 30 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p041-c04 -->
 - **Mission et programme :** Gestion des finances publiques et des ressources humaines / Gestion fiscale et financière de l’État et du secteur public local (P156)
 - **Objectif :** Orienter certains contribuables vers les centres de gestion agréés
 - **Bénéficiaires 2009 :** 65 610 entreprises
@@ -1138,7 +1138,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 161 | 175 | 175 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p041-c05 -->
 - **Mission et programme :** Solidarité, insertion et égalité des chances / Handicap et dépendance (P157)
 - **Objectif :** Aider les personnes dépendantes
 - **Bénéficiaires 2009 :** 320 000 ménages
@@ -1162,7 +1162,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 1 248 | 1 300 | 1 300 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p042-c01 -->
 - **Mission et programme :** Travail et emploi / Accompagnement des mutations économiques et développement de l’emploi (P103)
 - **Objectif :** Développer les emplois de service à la personne
 - **Missions et programmes à titre subsidiaire :** Solidarité, insertion et égalité des chances / Actions en faveur des familles vulnérables (P106) ; Solidarité, insertion et égalité des chances / Handicap et dépendance (P157)
@@ -1183,7 +1183,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 230 | 240 | 240 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p042-c02 -->
 - **Mission et programme :** Enseignement scolaire / Vie de l’élève (P230)
 - **Objectif :** Aider les familles
 - **Missions et programmes à titre subsidiaire :** Enseignement scolaire / Enseignement technique agricole (P143)
@@ -1204,7 +1204,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 210 | 230 | 230 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p042-c03 -->
 - **Mission et programme :** Économie / Développement des entreprises et de l’emploi (P134)
 - **Objectif :** Développer le financement des entreprises sur capitaux
 - **Bénéficiaires 2009 :** 115 000 ménages
@@ -1224,7 +1224,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 118 | 110 | 110 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p042-c04 -->
 - **Mission et programme :** Recherche et enseignement supérieur / Recherche et enseignement supérieur en matière économique et industrielle (P192)
 - **Objectif :** Orienter l’épargne vers le capital-risque
 - **Bénéficiaires 2009 :** 76 960 ménages
@@ -1248,7 +1248,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 49 | 50 | 50 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p043-c01 -->
 - **Mission et programme :** Économie / Tourisme (P223)
 - **Objectif :** Aider le secteur touristique
 - **Bénéficiaires 2009 :** 16 000 ménages
@@ -1268,7 +1268,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 2 763 | 2 600 | 1 950 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p043-c02 -->
 - **Mission et programme :** Écologie, développement et aménagement durables / Énergie, climat et après-mines (P174)
 - **Objectif :** Diminuer la consommation énergétique des logements
 - **Missions et programmes à titre subsidiaire :** Ville et logement / Développement et amélioration de l’offre de logement (P135)
@@ -1289,7 +1289,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 32 | 30 | 30 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p043-c03 -->
 - **Mission et programme :** Solidarité, insertion et égalité des chances / Actions en faveur des familles vulnérables (P106)
 - **Objectif :** Favoriser le versement de la prestation compensatoire sous forme de capital
 - **Bénéficiaires 2009 :** 14 600 ménages
@@ -1309,7 +1309,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 767 | 700 | 700 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p043-c04 -->
 - **Mission et programme :** Outre-mer / Conditions de vie outre-mer (P123)
 - **Objectif :** Aider certains espaces géographiques (Outre-mer)
 - **Bénéficiaires 2009 :** 18 600 ménages
@@ -1329,7 +1329,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 5 | 8 | 8 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p043-c05 -->
 - **Mission et programme :** Agriculture, pêche, alimentation, forêt et affaires rurales / Forêt (P149)
 - **Objectif :** Aider le secteur sylvicole
 - **Bénéficiaires 2009 :** 4 040 entreprises et ménages
@@ -1353,7 +1353,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 3 936 | 3 560 | 2 980 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p044-c01 -->
 - **Mission et programme :** Travail et emploi / Accès et retour à l’emploi (P102)
 - **Objectif :** Aider les personnes actives aux revenus modestes
 - **Bénéficiaires 2009 :** 8 400 000 ménages
@@ -1373,7 +1373,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 72 | 70 | 70 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p044-c02 -->
 - **Mission et programme :** Économie / Développement des entreprises et de l’emploi (P134)
 - **Objectif :** Orienter l’épargne vers le capital des PME d’un territoire donné
 - **Bénéficiaires 2009 :** 51 670 ménages
@@ -1393,7 +1393,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 2 | 2 | 2 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p044-c03 -->
 - **Mission et programme :** Économie / Développement des entreprises et de l’emploi (P134)
 - **Objectif :** Favoriser les reprises d’entreprises
 - **Bénéficiaires 2009 :** 3 000 ménages
@@ -1413,7 +1413,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 19 | 17 | - |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p044-c04 -->
 - **Mission et programme :** Gestion des finances publiques et des ressources humaines / Gestion fiscale et financière de l’État et du secteur public local (P156)
 - **Objectif :** Réduire le coût de collecte de l’impôt
 - **Bénéficiaires 2009 :** 1 563 500 ménages
@@ -1433,7 +1433,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 637 | 610 | - |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p044-c05 -->
 - **Mission et programme :** Économie / Développement des entreprises et de l’emploi (P134)
 - **Objectif :** Favoriser la capitalisation des entreprises françaises
 - **Bénéficiaires 2009 :** 11 253 000 ménages
@@ -1457,7 +1457,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | ε | ε | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p045-c01 -->
 - **Mission et programme :** Travail et emploi / Accompagnement des mutations économiques et développement de l’emploi (P103)
 - **Objectif :** Favoriser les créations et reprises d’entreprises par des chômeurs
 - **Missions et programmes à titre subsidiaire :** Économie / Développement des entreprises et de l’emploi (P134)
@@ -1478,7 +1478,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 6 | 6 | 6 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p045-c02 -->
 - **Mission et programme :** Ville et logement / Aide à l’accès au logement (P109)
 - **Objectif :** Favoriser l’accès des personnes modestes à la location d’un logement
 - **Bénéficiaires 2009 :** 47 800 ménages
@@ -1498,7 +1498,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 26 | - | - |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p045-c03 -->
 - **Mission et programme :** Travail et emploi / Accompagnement des mutations économiques et développement de l’emploi (P103)
 - **Objectif :** Orienter les jeunes vers les secteurs connaissant des difficultés de recrutement
 - **Bénéficiaires 2009 :** 21 800 ménages
@@ -1518,7 +1518,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 32 | 30 | 30 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p045-c04 -->
 - **Mission et programme :** Ville et logement / Développement et amélioration de l’offre de logement (P135)
 - **Objectif :** Aider les personnes âgées ou handicapées, prévenir les risques technologiques.
 - **Missions et programmes à titre subsidiaire :** Solidarité, insertion et égalité des chances / Handicap et dépendance (P157)
@@ -1539,7 +1539,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 4 | - | - |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p045-c05 -->
 - **Mission et programme :** Travail et emploi / Accès et retour à l’emploi (P102)
 - **Objectif :** Inciter à la reprise d’un emploi
 - **Bénéficiaires 2009 :** 1 800 ménages
@@ -1563,7 +1563,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 4 | 4 | 4 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p046-c01 -->
 - **Mission et programme :** Recherche et enseignement supérieur / Vie étudiante (P231)
 - **Objectif :** Développer l’enseignement supérieur (étudiants modestes)
 - **Bénéficiaires 2009 :** 48 440 ménages
@@ -1583,7 +1583,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | ε | ε | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p046-c02 -->
 - **Mission et programme :** Agriculture, pêche, alimentation, forêt et affaires rurales / Économie et développement durable de l’agriculture, de la pêche et des territoires (P154)
 - **Objectif :** Aider le secteur agricole
 - **Bénéficiaires 2009 :** 10 ménages
@@ -1603,7 +1603,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 10 | 10 | 10 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p046-c03 -->
 - **Mission et programme :** Agriculture, pêche, alimentation, forêt et affaires rurales / Économie et développement durable de l’agriculture, de la pêche et des territoires (P154)
 - **Objectif :** Aider le secteur agricole
 - **Bénéficiaires 2009 :** 24 230 ménages
@@ -1623,7 +1623,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | ε | ε | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p046-c04 -->
 - **Mission et programme :** Agriculture, pêche, alimentation, forêt et affaires rurales / Forêt (P149)
 - **Objectif :** Aider le secteur sylvicole
 - **Bénéficiaires 2009 :** 3 400 ménages
@@ -1643,7 +1643,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 190 | 200 | 200 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p046-c05 -->
 - **Mission et programme :** Recherche et enseignement supérieur / Vie étudiante (P231)
 - **Objectif :** Développer l’enseignement supérieur
 - **Missions et programmes à titre subsidiaire :** Recherche et enseignement supérieur / Enseignement supérieur et recherche agricoles (P142)
@@ -1668,7 +1668,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | ε | ε | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p047-c01 -->
 - **Mission et programme :** Ville et logement / Développement et amélioration de l’offre de logement (P135)
 - **Objectif :** Aider le secteur hôtelier social
 - **Missions et programmes à titre subsidiaire :** Ville et logement / Prévention de l’exclusion et insertion des personnes vulnérables (P177)
@@ -1689,7 +1689,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 28 | 30 | 30 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p047-c02 -->
 - **Mission et programme :** Culture / Transmission des savoirs et démocratisation de la culture (P224)
 - **Objectif :** Aider le secteur audiovisuel (production)
 - **Missions et programmes à titre subsidiaire :** Culture / Création (P131)
@@ -1710,7 +1710,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 10 | 13 | 13 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p047-c03 -->
 - **Mission et programme :** Économie / Développement des entreprises et de l’emploi (P134)
 - **Objectif :** Orienter l’épargne vers le capital des PME d’un territoire donné
 - **Bénéficiaires 2009 :** 3 740 ménages
@@ -1730,7 +1730,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 1 682 | 1 750 | 1 750 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p047-c04 -->
 - **Mission et programme :** Travail et emploi / Accompagnement des mutations économiques et développement de l’emploi (P103)
 - **Objectif :** Développer les emplois de service à la personne
 - **Missions et programmes à titre subsidiaire :** Solidarité, insertion et égalité des chances / Actions en faveur des familles vulnérables (P106) ; Solidarité, insertion et égalité des chances / Égalité entre les hommes et les femmes (P137)
@@ -1755,7 +1755,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 1 089 | 1 500 | 1 900 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p048-c01 -->
 - **Mission et programme :** Ville et logement / Développement et amélioration de l’offre de logement (P135)
 - **Objectif :** Aider à l’acquisition de son logement
 - **Bénéficiaires 2009 :** 970 000 ménages
@@ -1775,7 +1775,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | ε | ε | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p048-c02 -->
 - **Mission et programme :** Culture / Patrimoines (P175)
 - **Objectif :** Aider les propriétaires à protéger le patrimoine culturel privé
 - **Bénéficiaires 2009 :** 210 ménages
@@ -1795,7 +1795,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | - | 5 | 5 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p048-c03 -->
 - **Mission et programme :** Culture / Patrimoines (P175)
 - **Objectif :** Aider les propriétaires à protéger le patrimoine culturel privé
 - **Bénéficiaires 2009 :** 0 ménages
@@ -1815,7 +1815,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | - | 20 | 20 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p048-c04 -->
 - **Mission et programme :** Ville et logement / Développement et amélioration de l’offre de logement (P135)
 - **Objectif :** Augmenter l’offre de logements locatifs
 - **Bénéficiaires 2009 :** 0 ménages
@@ -1835,7 +1835,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | - | 80 | 200 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p048-c05 -->
 - **Mission et programme :** Ville et logement / Développement et amélioration de l’offre de logement (P135)
 - **Objectif :** Augmenter l’offre de logements locatifs
 - **Bénéficiaires 2009 :** 0 ménages
@@ -1859,7 +1859,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | - | 40 | 100 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p049-c01 -->
 - **Mission et programme :** Ville et logement / Développement et amélioration de l’offre de logement (P135)
 - **Objectif :** Augmenter l’offre de logements locatifs
 - **Bénéficiaires 2009 :** 0 ménages
@@ -1879,7 +1879,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | - | ε | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p049-c02 -->
 - **Mission et programme :** Aide publique au développement / Développement solidaire et migrations (P301)
 - **Objectif :** Aider les pays en développement
 - **Bénéficiaires 2009 :** 0 ménages
@@ -1899,7 +1899,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 1 004 | - | - |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p049-c03 -->
 - **Mission et programme :** Solidarité, insertion et égalité des chances / Lutte contre la pauvreté : revenu de solidarité active et expérimentations sociales (P304)
 - **Objectif :** Soutenir le pouvoir d’achat des ménages
 - **Bénéficiaires 2009 :** 5 515 400 ménages
@@ -1919,7 +1919,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | - | ε | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p049-c04 -->
 - **Mission et programme :** Agriculture, pêche, alimentation, forêt et affaires rurales / Économie et développement durable de l’agriculture, de la pêche et des territoires (P154)
 - **Objectif :** Aider le secteur piscicole
 - **Bénéficiaires 2009 :** 0 ménages
@@ -1943,7 +1943,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | - | 20 | 60 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p050-c01 -->
 - **Mission et programme :** Outre-mer / Conditions de vie outre-mer (P123)
 - **Objectif :** Aider certains espaces géographiques (Outre-mer)
 - **Bénéficiaires 2009 :** 0 ménages
@@ -1963,7 +1963,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | - | - | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p050-c02 -->
 - **Mission et programme :** Écologie, développement et aménagement durables / Urbanisme, paysages, eau et biodiversité (P113)
 - **Objectif :** Favoriser la protection des espaces naturels
 - **Bénéficiaires 2009 :** 0 ménages
@@ -1983,7 +1983,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | - | 2 | 5 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p050-c03 -->
 - **Mission et programme :** Outre-mer / Conditions de vie outre-mer (P123)
 - **Objectif :** Développement et amélioration de l’offre de logement
 - **Missions et programmes à titre subsidiaire :** Ville et logement / Développement et amélioration de l’offre de logement (P135)
@@ -2004,7 +2004,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | - | 1 | 3 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p050-c04 -->
 - **Mission et programme :** Outre-mer / Conditions de vie outre-mer (P123)
 - **Objectif :** Développement et amélioration de l’offre de logement
 - **Missions et programmes à titre subsidiaire :** Ville et logement / Développement et amélioration de l’offre de logement (P135)
@@ -2031,7 +2031,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 270 | 280 | 290 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p051-c01 -->
 - **Mission et programme :** Outre-mer / Conditions de vie outre-mer (P123)
 - **Objectif :** Aider certains espaces géographiques (Outre-mer)
 - **Bénéficiaires 2009 :** 470 000 ménages
@@ -2051,7 +2051,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p051-c02 -->
 - **Mission et programme :** Culture / Création (P131)
 - **Objectif :** Aider les secteurs artistique et sportif
 - **Bénéficiaires 2009 :** (nombre non déterminé) ménages
@@ -2077,7 +2077,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 1 | 1 | 1 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p052-c01 -->
 - **Mission et programme :** Agriculture, pêche, alimentation, forêt et affaires rurales / Économie et développement durable de l’agriculture, de la pêche et des territoires (P154)
 - **Objectif :** Aider le secteur agricole
 - **Bénéficiaires 2009 :** (nombre non déterminé) ménages
@@ -2097,7 +2097,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | ε | ε | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p052-c02 -->
 - **Mission et programme :** Direction de l’action du Gouvernement / Coordination du travail gouvernemental (P129)
 - **Objectif :** Aider les bénéficiaires de récompenses civiles et militaires
 - **Bénéficiaires 2009 :** (nombre non déterminé) ménages
@@ -2117,7 +2117,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 1 400 | 1 400 | 1 400 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p052-c03 -->
 - **Mission et programme :** Engagements financiers de l’État / Épargne (P145)
 - **Objectif :** Orienter l’épargne des salariés vers le capital de leur entreprise
 - **Bénéficiaires 2009 :** (nombre non déterminé) ménages
@@ -2142,7 +2142,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 255 | 265 | 275 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p053-c01 -->
 - **Mission et programme :** Travail et emploi / Accompagnement des mutations économiques et développement de l’emploi (P103)
 - **Objectif :** Développer l’apprentissage
 - **Missions et programmes à titre subsidiaire :** Enseignement scolaire / Enseignement scolaire public du second degré (P141) ; Recherche et enseignement supérieur / Vie étudiante (P231)
@@ -2163,7 +2163,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 30 | 30 | 30 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p053-c02 -->
 - **Mission et programme :** Enseignement scolaire / Enseignement scolaire public du second degré (P141)
 - **Objectif :** Augmenter les stages en entreprises
 - **Missions et programmes à titre subsidiaire :** Recherche et enseignement supérieur / Vie étudiante (P231)
@@ -2184,7 +2184,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 200 | 200 | 200 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p053-c03 -->
 - **Mission et programme :** Travail et emploi / Amélioration de la qualité de l’emploi et des relations du travail (P111)
 - **Objectif :** Aider les entreprises à financer la restauration de leurs salariés
 - **Bénéficiaires 2009 :** 2 700 000 ménages
@@ -2204,7 +2204,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 40 | 50 | 50 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p053-c04 -->
 - **Mission et programme :** Économie / Tourisme (P223)
 - **Objectif :** Aider les entreprises à financer les vacances de leurs salariés
 - **Bénéficiaires 2009 :** 3 060 000 ménages
@@ -2228,7 +2228,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 60 | 100 | 100 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p054-c01 -->
 - **Mission et programme :** Travail et emploi / Amélioration de la qualité de l’emploi et des relations du travail (P111)
 - **Objectif :** Inciter les salariés à utiliser les transports en commun pour le trajet domicile-travail
 - **Missions et programmes à titre subsidiaire :** Écologie, développement et aménagement durables / Infrastructures et services de transports (P203)
@@ -2249,7 +2249,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 800 | 800 | 800 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p054-c02 -->
 - **Mission et programme :** Solidarité, insertion et égalité des chances / Actions en faveur des familles vulnérables (P106)
 - **Objectif :** Aider les personnes ayant élevé au moins trois enfants
 - **Bénéficiaires 2009 :** 3 000 000 ménages
@@ -2270,7 +2270,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 50 | 50 | - |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p054-c03 -->
 - **Mission et programme :** Travail et emploi / Accompagnement des mutations économiques et développement de l’emploi (P103)
 - **Objectif :** Aider les personnes partant en préretraite ou en retraite
 - **Bénéficiaires 2009 :** (nombre non déterminé) ménages
@@ -2290,7 +2290,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 5 | 5 | 5 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p054-c04 -->
 - **Mission et programme :** Travail et emploi / Amélioration de la qualité de l’emploi et des relations du travail (P111)
 - **Objectif :** Aider les allocataires de la médaille d’honneur du travail
 - **Bénéficiaires 2009 :** (nombre non déterminé) ménages
@@ -2314,7 +2314,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 440 | 440 | 220 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p055-c01 -->
 - **Mission et programme :** Santé / Protection maladie (P183)
 - **Objectif :** Aider les personnes allocataires d’indemnités pour accidents du travail ou maladies professionnelles
 - **Bénéficiaires 2009 :** 2 800 000 ménages
@@ -2334,7 +2334,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | ε | ε | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p055-c02 -->
 - **Mission et programme :** Politique des territoires / Impulsion et coordination de la politique d’aménagement du territoire (P112)
 - **Objectif :** Augmenter la mobilité des salariés
 - **Bénéficiaires 2009 :** (nombre non déterminé) ménages
@@ -2354,7 +2354,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 20 | 20 | 20 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p055-c03 -->
 - **Mission et programme :** Sécurité civile / Coordination des moyens de secours (P128)
 - **Objectif :** Aider les sapeurs-pompiers volontaires
 - **Bénéficiaires 2009 :** (nombre non déterminé) ménages
@@ -2374,7 +2374,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 50 | 50 | 50 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p055-c04 -->
 - **Mission et programme :** Économie / Développement des entreprises et de l’emploi (P134)
 - **Objectif :** Aider les expatriés (salariés)
 - **Bénéficiaires 2009 :** 137 000 ménages
@@ -2394,7 +2394,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 200 | 200 | 200 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p055-c05 -->
 - **Mission et programme :** Anciens combattants, mémoire et liens avec la nation / Reconnaissance et réparation en faveur du monde combattant (P169)
 - **Objectif :** Aider les anciens combattants
 - **Bénéficiaires 2009 :** 2 218 000 ménages
@@ -2418,7 +2418,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 20 | 20 | 20 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p056-c01 -->
 - **Mission et programme :** Défense / Préparation et emploi des forces (P178)
 - **Objectif :** Augmenter le nombre de réservistes, de personnes accomplissant un service civique ou une autre forme de volontariat
 - **Missions et programmes à titre subsidiaire :** Sécurité / Gendarmerie nationale (P152)
@@ -2439,7 +2439,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p056-c02 -->
 - **Mission et programme :** Engagements financiers de l’État / Épargne (P145)
 - **Objectif :** Orienter l’épargne vers le capital des entreprises
 - **Bénéficiaires 2009 :** (nombre non déterminé) ménages
@@ -2457,7 +2457,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | ε | ε | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p056-c03 -->
 - **Mission et programme :** Travail et emploi / Accompagnement des mutations économiques et développement de l’emploi (P103)
 - **Objectif :** Favoriser les créations et reprises d’entreprises
 - **Missions et programmes à titre subsidiaire :** Économie / Développement des entreprises et de l’emploi (P134)
@@ -2478,7 +2478,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 70 | 90 | 90 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p056-c04 -->
 - **Mission et programme :** Économie / Développement des entreprises et de l’emploi (P134)
 - **Objectif :** Renforcer l’attractivité du territoire
 - **Bénéficiaires 2009 :** 8 430 ménages
@@ -2502,7 +2502,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 50 | 50 | 50 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p057-c01 -->
 - **Mission et programme :** Recherche et enseignement supérieur / Vie étudiante (P231)
 - **Objectif :** Aider les étudiants qui travaillent. Développer les boulots d’été des lycéens et étudiants
 - **Missions et programmes à titre subsidiaire :** Enseignement scolaire / Enseignement scolaire public du second degré (P141)
@@ -2523,7 +2523,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 10 | 10 | 10 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p057-c02 -->
 - **Mission et programme :** Santé / Protection maladie (P183)
 - **Objectif :** Aider les personnes victimes de l’amiante
 - **Bénéficiaires 2009 :** 13 300 ménages
@@ -2543,7 +2543,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 20 | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p057-c03 -->
 - **Mission et programme :** Travail et emploi / Accompagnement des mutations économiques et développement de l’emploi (P103)
 - **Objectif :** Développer les emplois de service à la personne
 - **Bénéficiaires 2009 :** (nombre non déterminé) ménages
@@ -2563,7 +2563,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | ε | 1 | 1 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p057-c04 -->
 - **Mission et programme :** Travail et emploi / Accompagnement des mutations économiques et développement de l’emploi (P103)
 - **Objectif :** Favoriser la mobilité des salariés
 - **Bénéficiaires 2009 :** 800 ménages
@@ -2583,7 +2583,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 1 290 | 1 360 | 1 360 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p057-c05 -->
 - **Mission et programme :** Travail et emploi / Accompagnement des mutations économiques et développement de l’emploi (P103)
 - **Objectif :** Augmenter les heures supplémentaires
 - **Bénéficiaires 2009 :** 8 800 000 ménages
@@ -2607,7 +2607,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 3 | 3 | 3 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p058-c01 -->
 - **Mission et programme :** Économie / Développement des entreprises et de l’emploi (P134)
 - **Objectif :** Favoriser la réutilisation de matériels informatiques
 - **Bénéficiaires 2009 :** (nombre non déterminé) ménages
@@ -2627,7 +2627,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 20 | 20 | 20 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p058-c02 -->
 - **Mission et programme :** Travail et emploi / Accompagnement des mutations économiques et développement de l’emploi (P103)
 - **Objectif :** Favoriser la rupture conventionnelle du contrat de travail
 - **Bénéficiaires 2009 :** 257 000 ménages
@@ -2647,7 +2647,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | - | ε | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p058-c03 -->
 - **Mission et programme :** Défense / Soutien de la politique de la défense (P212)
 - **Objectif :** Inciter les militaires à une seconde carrière professionnelle
 - **Bénéficiaires 2009 :** 0 ménages
@@ -2667,7 +2667,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | - | ε | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p058-c04 -->
 - **Mission et programme :** Défense / Soutien de la politique de la défense (P212)
 - **Objectif :** Accompagner la politique de redéploiement des armées
 - **Bénéficiaires 2009 :** 0 ménages
@@ -2687,7 +2687,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 10 | 10 | 10 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p058-c05 -->
 - **Mission et programme :** Solidarité, insertion et égalité des chances / Handicap et dépendance (P157)
 - **Objectif :** Aider les personnes dépendantes
 - **Bénéficiaires 2009 :** (nombre non déterminé) ménages
@@ -2711,7 +2711,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | - | - | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p059-c01 -->
 - **Mission et programme :** Anciens combattants, mémoire et liens avec la nation / Reconnaissance et réparation en faveur du monde combattant (P169)
 - **Objectif :** Aider les personnes victimes des essais nucléaires
 - **Bénéficiaires 2009 :** 0 ménages
@@ -2731,7 +2731,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | - | - | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p059-c02 -->
 - **Mission et programme :** Sport, jeunesse et vie associative / Sport (P219)
 - **Objectif :** Aider la profession d’agent sportif
 - **Bénéficiaires 2009 :** 0 ménages
@@ -2753,7 +2753,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 40 | 40 | 40 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p059-c03 -->
 - **Mission et programme :** Ville et logement / Aide à l’accès au logement (P109)
 - **Objectif :** Aider les allocataires d’aides au logement
 - **Bénéficiaires 2009 :** 4 960 000 ménages
@@ -2773,7 +2773,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 1 500 | 1 600 | 1 600 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p059-c04 -->
 - **Mission et programme :** Solidarité, insertion et égalité des chances / Actions en faveur des familles vulnérables (P106)
 - **Objectif :** Aider la garde des jeunes enfants
 - **Missions et programmes à titre subsidiaire :** Solidarité, insertion et égalité des chances / Handicap et dépendance (P157)
@@ -2794,7 +2794,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 10 | 20 | 30 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p059-c05 -->
 - **Mission et programme :** Ville et logement / Prévention de l’exclusion et insertion des personnes vulnérables (P177)
 - **Objectif :** Aider les allocataires de prestations d’assistance et d’assurance
 - **Bénéficiaires 2009 :** (nombre non déterminé) ménages
@@ -2818,7 +2818,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 220 | 240 | 240 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p060-c01 -->
 - **Mission et programme :** Santé / Prévention, sécurité sanitaire et offre de soins (P204)
 - **Objectif :** Aider les personnes en longue-maladie indemnisées par la sécurité sociale
 - **Bénéficiaires 2009 :** 754 000 ménages
@@ -2838,7 +2838,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 85 | 90 | 90 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p060-c02 -->
 - **Mission et programme :** Solidarité, insertion et égalité des chances / Handicap et dépendance (P157)
 - **Objectif :** Aider les personnes dépendantes
 - **Bénéficiaires 2009 :** 1 097 000 ménages
@@ -2858,7 +2858,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 20 | 20 | 30 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p060-c03 -->
 - **Mission et programme :** Solidarité, insertion et égalité des chances / Handicap et dépendance (P157)
 - **Objectif :** Aider les personnes handicapées
 - **Bénéficiaires 2009 :** 43 000 ménages
@@ -2878,7 +2878,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 5 | 2 | 2 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p060-c04 -->
 - **Mission et programme :** Travail et emploi / Accès et retour à l’emploi (P102)
 - **Objectif :** Inciter à la reprise d’un emploi
 - **Bénéficiaires 2009 :** (nombre non déterminé) ménages
@@ -2898,7 +2898,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | ε | ε | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p060-c05 -->
 - **Mission et programme :** Immigration, asile et intégration / Intégration et accès à la nationalité française (P104)
 - **Objectif :** Aider les anciens migrants à se réinsérer dans leur pays d’origine
 - **Bénéficiaires 2009 :** (nombre non déterminé) ménages
@@ -2922,7 +2922,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | - | 2 | 4 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p061-c01 -->
 - **Mission et programme :** Solidarité, insertion et égalité des chances / Lutte contre la pauvreté : revenu de solidarité active et expérimentations sociales (P304)
 - **Objectif :** Aider les personnes actives au revenus modestes dans les départements et collectivité d’Outre mer
 - **Bénéficiaires 2009 :** 0 ménages
@@ -2942,7 +2942,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | - | 5 | - |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p061-c02 -->
 - **Mission et programme :** Solidarité, insertion et égalité des chances / Lutte contre la pauvreté : revenu de solidarité active et expérimentations sociales (P304)
 - **Objectif :** Aider les bénéficiaires de l’APA, de la PAJE, de l’AEEH et certains demandeurs d’emploi
 - **Bénéficiaires 2009 :** 0 ménages
@@ -2962,7 +2962,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | - | ε | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p061-c03 -->
 - **Mission et programme :** Travail et emploi / Accompagnement des mutations économiques et développement de l’emploi (P103)
 - **Objectif :** Aider certains demandeurs d’emploi
 - **Bénéficiaires 2009 :** 0 ménages
@@ -2984,7 +2984,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 1 | 1 | 1 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p061-c04 -->
 - **Mission et programme :** Économie / Développement des entreprises et de l’emploi (P134)
 - **Objectif :** Favoriser les créations d’entreprises
 - **Bénéficiaires 2009 :** (nombre non déterminé) entreprises et ménages
@@ -3004,7 +3004,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 2 | 2 | 2 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p061-c05 -->
 - **Mission et programme :** Travail et emploi / Accès et retour à l’emploi (P102)
 - **Objectif :** Inciter à la reprise d’un emploi
 - **Bénéficiaires 2009 :** 488 400 ménages
@@ -3028,7 +3028,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | ε | ε | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p062-c01 -->
 - **Mission et programme :** Économie / Développement des entreprises et de l’emploi (P134)
 - **Objectif :** Favoriser les reprises d’entreprises
 - **Bénéficiaires 2009 :** (nombre non déterminé) ménages
@@ -3048,7 +3048,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | ε | ε | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p062-c02 -->
 - **Mission et programme :** Travail et emploi / Amélioration de la qualité de l’emploi et des relations du travail (P111)
 - **Objectif :** Orienter l’épargne vers la préparation de la retraite
 - **Bénéficiaires 2009 :** (nombre non déterminé) ménages
@@ -3070,7 +3070,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 2 490 | 2 640 | 2 700 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p062-c03 -->
 - **Mission et programme :** Solidarité, insertion et égalité des chances / Handicap et dépendance (P157)
 - **Objectif :** Aider les personnes retraitées
 - **Bénéficiaires 2009 :** 13 100 000 ménages
@@ -3092,7 +3092,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 140 | 140 | 140 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p062-c04 -->
 - **Mission et programme :** Solidarité, insertion et égalité des chances / Actions en faveur des familles vulnérables (P106)
 - **Objectif :** Aider les assistants maternels
 - **Bénéficiaires 2009 :** (nombre non déterminé) ménages
@@ -3112,7 +3112,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 25 | 20 | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p062-c05 -->
 - **Mission et programme :** Engagements financiers de l’État / Épargne (P145)
 - **Objectif :** Développer la distribution de stock-options
 - **Bénéficiaires 2009 :** 4 600 ménages
@@ -3136,7 +3136,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 4 | 3 | 3 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p063-c01 -->
 - **Mission et programme :** Économie / Développement des entreprises et de l’emploi (P134)
 - **Objectif :** Favoriser la cession d’entreprises par leurs créateurs
 - **Bénéficiaires 2009 :** (nombre non déterminé) entreprises et ménages
@@ -3156,7 +3156,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | ε | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p063-c02 -->
 - **Mission et programme :** Engagements financiers de l’État / Épargne (P145)
 - **Objectif :** Développer la distribution d’actions gratuites
 - **Bénéficiaires 2009 :** (nombre non déterminé) ménages
@@ -3176,7 +3176,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | ε | ε | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p063-c03 -->
 - **Mission et programme :** Travail et emploi / Accompagnement des mutations économiques et développement de l’emploi (P103)
 - **Objectif :** Augmenter l’épargne des salariés dans le capital de leur entreprise ou pour la retraite
 - **Bénéficiaires 2009 :** (nombre non déterminé) ménages
@@ -3196,7 +3196,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | ε | ε | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p063-c04 -->
 - **Mission et programme :** Ville et logement / Développement et amélioration de l’offre de logement (P135)
 - **Objectif :** Aider les personnes retraitées à acquérir leur logement
 - **Missions et programmes à titre subsidiaire :** Engagements financiers de l’État / Épargne (P145)
@@ -3225,7 +3225,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 850 | 850 | 850 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p064-c01 -->
 - **Mission et programme :** Ville et logement / Développement et amélioration de l’offre de logement (P135)
 - **Objectif :** Conserver et améliorer le patrimoine immobilier. Faciliter l’accès de personnes handicapées. Protéger les locaux des effets de l’amiante
 - **Missions et programmes à titre subsidiaire :** Écologie, développement et aménagement durables / Prévention des risques (P181)
@@ -3246,7 +3246,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 30 | 20 | 10 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p064-c02 -->
 - **Mission et programme :** Ville et logement / Développement et amélioration de l’offre de logement (P135)
 - **Objectif :** Augmenter l’offre de logements loués sous conditions de ressources
 - **Bénéficiaires 2009 :** (nombre non déterminé) ménages
@@ -3266,7 +3266,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 50 | 50 | 50 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p064-c03 -->
 - **Mission et programme :** Ville et logement / Développement et amélioration de l’offre de logement (P135)
 - **Objectif :** Augmenter l’offre de logements loués sous conditions de ressources
 - **Bénéficiaires 2009 :** 126 000 ménages
@@ -3290,7 +3290,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 45 | 30 | 10 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p065-c01 -->
 - **Mission et programme :** Culture / Patrimoines (P175)
 - **Objectif :** Aider les propriétaires à protéger le patrimoine culturel privé
 - **Bénéficiaires 2009 :** 5 200 ménages
@@ -3310,7 +3310,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 440 | 410 | 400 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p065-c02 -->
 - **Mission et programme :** Ville et logement / Développement et amélioration de l’offre de logement (P135)
 - **Objectif :** Augmenter l’offre de logements locatifs
 - **Bénéficiaires 2009 :** 270 000 ménages
@@ -3330,7 +3330,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 30 | 30 | 30 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p065-c03 -->
 - **Mission et programme :** Ville et logement / Développement et amélioration de l’offre de logement (P135)
 - **Objectif :** Augmenter l’offre de logements loués sous conditions de ressources
 - **Bénéficiaires 2009 :** 58 000 ménages
@@ -3350,7 +3350,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 15 | 15 | 20 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p065-c04 -->
 - **Mission et programme :** Ville et logement / Développement et amélioration de l’offre de logement (P135)
 - **Objectif :** Augmenter l’offre de logements loués dans certaines zones
 - **Bénéficiaires 2009 :** 6 000 ménages
@@ -3370,7 +3370,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 3 | 2 | 1 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p065-c05 -->
 - **Mission et programme :** Travail et emploi / Accès et retour à l’emploi (P102)
 - **Objectif :** Favoriser la mobilité des salariés
 - **Bénéficiaires 2009 :** 18 500 ménages
@@ -3394,7 +3394,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 1 | 1 | 1 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p066-c01 -->
 - **Mission et programme :** Écologie, développement et aménagement durables / Urbanisme, paysages, eau et biodiversité (P113)
 - **Objectif :** Favoriser l’entretien des espaces naturels
 - **Bénéficiaires 2009 :** 900 ménages
@@ -3414,7 +3414,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 30 | 60 | 100 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p066-c02 -->
 - **Mission et programme :** Ville et logement / Développement et amélioration de l’offre de logement (P135)
 - **Objectif :** Augmenter l’offre de logements loués sous conditions de ressources
 - **Bénéficiaires 2009 :** 19 000 ménages
@@ -3434,7 +3434,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 10 | 15 | 20 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p066-c03 -->
 - **Mission et programme :** Ville et logement / Développement et amélioration de l’offre de logement (P135)
 - **Objectif :** Augmenter l’offre de logements loués sous conditions de ressources
 - **Bénéficiaires 2009 :** 27 000 ménages
@@ -3454,7 +3454,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 6 | 3 | - |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p066-c04 -->
 - **Mission et programme :** Ville et logement / Développement et amélioration de l’offre de logement (P135)
 - **Objectif :** Inciter à la location des logements vacants
 - **Bénéficiaires 2009 :** 23 000 ménages
@@ -3474,7 +3474,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | ε | ε | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p066-c05 -->
 - **Mission et programme :** Ville et logement / Développement et amélioration de l’offre de logement (P135)
 - **Objectif :** Augmenter l’offre de logements locatifs
 - **Bénéficiaires 2009 :** (nombre non déterminé) ménages
@@ -3500,7 +3500,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | ε | ε | - |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p067-c01 -->
 - **Mission et programme :** Écologie, développement et aménagement durables / Urbanisme, paysages, eau et biodiversité (P113)
 - **Objectif :** Favoriser l’entretien des espaces naturels
 - **Bénéficiaires 2009 :** (nombre non déterminé) ménages
@@ -3520,7 +3520,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 40 | 40 | 40 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p067-c02 -->
 - **Mission et programme :** Culture / Patrimoines (P175)
 - **Objectif :** Aider les propriétaires à protéger le patrimoine culturel privé
 - **Bénéficiaires 2009 :** 4 300 ménages
@@ -3548,7 +3548,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 440 | 440 | 440 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p068-c01 -->
 - **Mission et programme :** Ville et logement / Développement et amélioration de l’offre de logement (P135)
 - **Objectif :** Orienter l’épargne vers l’immobilier
 - **Bénéficiaires 2009 :** 20 000 000 ménages
@@ -3568,7 +3568,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 280 | 200 | 190 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p068-c02 -->
 - **Mission et programme :** Engagements financiers de l’État / Épargne (P145)
 - **Objectif :** Orienter l’épargne vers l’immobilier social
 - **Bénéficiaires 2009 :** 50 000 000 ménages
@@ -3588,7 +3588,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 50 | 25 | 25 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p068-c03 -->
 - **Mission et programme :** Engagements financiers de l’État / Épargne (P145)
 - **Objectif :** Orienter l’épargne vers l’immobilier social
 - **Bénéficiaires 2009 :** (nombre non déterminé) ménages
@@ -3608,7 +3608,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 130 | 90 | 80 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p068-c04 -->
 - **Mission et programme :** Engagements financiers de l’État / Épargne (P145)
 - **Objectif :** Orienter l’épargne vers les projets de développement industriel ou durable
 - **Missions et programmes à titre subsidiaire :** Écologie, développement et aménagement durables / Conduite et pilotage des politiques de l’écologie, de l’énergie, du développement durable et de la mer (P217)
@@ -3633,7 +3633,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 60 | 50 | 50 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p069-c01 -->
 - **Mission et programme :** Engagements financiers de l’État / Épargne (P145)
 - **Objectif :** Favoriser l’épargne des contribuables modestes
 - **Bénéficiaires 2009 :** 11 800 000 ménages
@@ -3653,7 +3653,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 20 | 10 | 10 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p069-c02 -->
 - **Mission et programme :** Engagements financiers de l’État / Épargne (P145)
 - **Objectif :** Aider l’épargne des jeunes
 - **Bénéficiaires 2009 :** (nombre non déterminé) ménages
@@ -3673,7 +3673,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p069-c03 -->
 - **Mission et programme :** Engagements financiers de l’État / Épargne (P145)
 - **Objectif :** Divers
 - **Bénéficiaires 2009 :** (nombre non déterminé) ménages
@@ -3691,7 +3691,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 300 | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p069-c04 -->
 - **Mission et programme :** Engagements financiers de l’État / Épargne (P145)
 - **Objectif :** Orienter l’épargne des salariés vers le capital de leur entreprise
 - **Bénéficiaires 2009 :** 11 800 000 ménages
@@ -3711,7 +3711,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | ε | ε | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p069-c05 -->
 - **Mission et programme :** Engagements financiers de l’État / Épargne (P145)
 - **Objectif :** Orienter l’épargne des salariés vers le capital de leur entreprise
 - **Bénéficiaires 2009 :** (nombre non déterminé) entreprises et ménages
@@ -3735,7 +3735,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 130 | 115 | 115 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p070-c01 -->
 - **Mission et programme :** Économie / Développement des entreprises et de l’emploi (P134)
 - **Objectif :** Orienter l’épargne vers le capital des entreprises
 - **Bénéficiaires 2009 :** 3 720 630 ménages
@@ -3755,7 +3755,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 1 000 | 1 000 | 1 000 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p070-c02 -->
 - **Mission et programme :** Engagements financiers de l’État / Épargne (P145)
 - **Objectif :** Orienter l’épargne vers des produits de moyen-long terme
 - **Bénéficiaires 2009 :** (nombre non déterminé) ménages
@@ -3776,7 +3776,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 10 | 10 | 10 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p070-c03 -->
 - **Mission et programme :** Engagements financiers de l’État / Épargne (P145)
 - **Objectif :** Orienter l’épargne vers le capital des entreprises
 - **Bénéficiaires 2009 :** (nombre non déterminé) ménages
@@ -3796,7 +3796,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p070-c04 -->
 - **Mission et programme :** Engagements financiers de l’État / Épargne (P145)
 - **Objectif :** Faciliter le financement des investissements des entreprises françaises
 - **Bénéficiaires 2009 :** (nombre non déterminé) entreprises et ménages
@@ -3814,7 +3814,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 5 | 25 | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p070-c05 -->
 - **Mission et programme :** Économie / Développement des entreprises et de l’emploi (P134)
 - **Objectif :** Orienter l’épargne vers le capital-risque
 - **Bénéficiaires 2009 :** (nombre non déterminé) ménages
@@ -3838,7 +3838,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 350 | 350 | 350 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p071-c01 -->
 - **Mission et programme :** Engagements financiers de l’État / Épargne (P145)
 - **Objectif :** Favoriser l’épargne des contribuables modestes
 - **Bénéficiaires 2009 :** (nombre non déterminé) ménages
@@ -3858,7 +3858,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | ε | ε | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p071-c02 -->
 - **Mission et programme :** Recherche et enseignement supérieur / Recherche et enseignement supérieur en matière économique et industrielle (P192)
 - **Objectif :** Orienter l’épargne vers le capital-risque
 - **Bénéficiaires 2009 :** (nombre non déterminé) ménages
@@ -3878,7 +3878,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 10 | 10 | 10 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p071-c03 -->
 - **Mission et programme :** Économie / Stratégie économique et fiscale (P305)
 - **Objectif :** Favoriser les prêts familiaux
 - **Bénéficiaires 2009 :** (nombre non déterminé) ménages
@@ -3898,7 +3898,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | ε | ε | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p071-c04 -->
 - **Mission et programme :** Économie / Développement des entreprises et de l’emploi (P134)
 - **Objectif :** Favoriser la capitalisation des entreprises françaises
 - **Bénéficiaires 2009 :** 8 750 ménages
@@ -3918,7 +3918,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | - | - | 2 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p071-c05 -->
 - **Mission et programme :** Agriculture, pêche, alimentation, forêt et affaires rurales / Forêt (P149)
 - **Objectif :** Aider le secteur sylvicole
 - **Bénéficiaires 2009 :** 0 ménages
@@ -3944,7 +3944,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 375 | 330 | 330 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p072-c01 -->
 - **Mission et programme :** Économie / Développement des entreprises et de l’emploi (P134)
 - **Objectif :** Orienter l’épargne vers le capital des entreprises
 - **Bénéficiaires 2009 :** 9 828 000 ménages
@@ -3966,7 +3966,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 10 | 4 | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p072-c02 -->
 - **Mission et programme :** Économie / Développement des entreprises et de l’emploi (P134)
 - **Objectif :** Orienter l’épargne vers le capital-risque
 - **Bénéficiaires 2009 :** 1 500 entreprises
@@ -3986,7 +3986,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | ε | ε | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p072-c03 -->
 - **Mission et programme :** Aide publique au développement / Aide économique et financière au développement (P110)
 - **Objectif :** Orienter l’épargne vers les pays en développement
 - **Bénéficiaires 2009 :** 447 ménages
@@ -4014,7 +4014,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 20 | 20 | 20 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p073-c01 -->
 - **Mission et programme :** Ville et logement / Développement et amélioration de l’offre de logement (P135)
 - **Objectif :** Favoriser l’acquisition de logements
 - **Bénéficiaires 2009 :** (nombre non déterminé) ménages
@@ -4034,7 +4034,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 15 | 15 | 15 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p073-c02 -->
 - **Mission et programme :** Solidarité, insertion et égalité des chances / Handicap et dépendance (P157)
 - **Objectif :** Aider les personnes modestes âgées ou invalides
 - **Bénéficiaires 2009 :** 30 000 ménages
@@ -4054,7 +4054,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 10 | 10 | 10 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p073-c03 -->
 - **Mission et programme :** Ville et logement / Développement et amélioration de l’offre de logement (P135)
 - **Objectif :** Aider le secteur immobilier social
 - **Bénéficiaires 2009 :** (nombre non déterminé) ménages
@@ -4074,7 +4074,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | ε | ε | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p073-c04 -->
 - **Mission et programme :** Ville et logement / Développement et amélioration de l’offre de logement (P135)
 - **Objectif :** Aider le secteur immobilier social
 - **Bénéficiaires 2009 :** (nombre non déterminé) ménages
@@ -4100,7 +4100,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | ε | ε | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p074-c01 -->
 - **Mission et programme :** Culture / Patrimoines (P175)
 - **Objectif :** Aider l’acquisition d’oeuvres par les institutions culturelles
 - **Bénéficiaires 2009 :** (nombre non déterminé) ménages
@@ -4120,7 +4120,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 5 | 5 | 5 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p074-c02 -->
 - **Mission et programme :** Culture / Patrimoines (P175)
 - **Objectif :** Renforcer l’attractivité du marché de l’art en France
 - **Bénéficiaires 2009 :** (nombre non déterminé) ménages
@@ -4144,7 +4144,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 5 | 4 | 4 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p074-c03 -->
 - **Mission et programme :** Outre-mer / Conditions de vie outre-mer (P123)
 - **Objectif :** Aider certains espaces géographiques (Outre-mer)
 - **Bénéficiaires 2009 :** 100 ménages
@@ -4164,7 +4164,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 2 | 2 | 2 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p074-c04 -->
 - **Mission et programme :** Agriculture, pêche, alimentation, forêt et affaires rurales / Économie et développement durable de l’agriculture, de la pêche et des territoires (P154)
 - **Objectif :** Aider le secteur équestre
 - **Bénéficiaires 2009 :** (nombre non déterminé) ménages
@@ -4188,7 +4188,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 360 | 270 | 270 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p075-c01 -->
 - **Mission et programme :** Économie / Développement des entreprises et de l’emploi (P134)
 - **Objectif :** Aider les dirigeants de PME partant à la retraite
 - **Bénéficiaires 2009 :** 2 156 entreprises et ménages
@@ -4210,7 +4210,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 200 | 100 | 100 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p075-c02 -->
 - **Mission et programme :** Engagements financiers de l’État / Épargne (P145)
 - **Objectif :** Orienter l’épargne des salariés vers le capital de leur entreprise
 - **Bénéficiaires 2009 :** (nombre non déterminé) ménages
@@ -4230,7 +4230,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p075-c03 -->
 - **Mission et programme :** Engagements financiers de l’État / Épargne (P145)
 - **Objectif :** Orienter l’épargne vers le capital des entreprises
 - **Bénéficiaires 2009 :** (nombre non déterminé) ménages
@@ -4248,7 +4248,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p075-c04 -->
 - **Mission et programme :** Engagements financiers de l’État / Épargne (P145)
 - **Objectif :** Orienter l’épargne vers le capital des entreprises
 - **Bénéficiaires 2009 :** (nombre non déterminé) ménages
@@ -4266,7 +4266,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | ε | ε | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p075-c05 -->
 - **Mission et programme :** Engagements financiers de l’État / Épargne (P145)
 - **Objectif :** Orienter l’épargne vers le capital-risque
 - **Bénéficiaires 2009 :** (nombre non déterminé) ménages
@@ -4290,7 +4290,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p076-c01 -->
 - **Mission et programme :** Engagements financiers de l’État / Épargne (P145)
 - **Objectif :** Encourager les placements des non-résidents dans l’économie française
 - **Bénéficiaires 2009 :** (nombre non déterminé) ménages
@@ -4308,7 +4308,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 400 | 200 | 200 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p076-c02 -->
 - **Mission et programme :** Économie / Développement des entreprises et de l’emploi (P134)
 - **Objectif :** Orienter l’épargne vers le capital des entreprises
 - **Bénéficiaires 2009 :** (nombre non déterminé) ménages
@@ -4328,7 +4328,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p076-c03 -->
 - **Mission et programme :** Économie / Développement des entreprises et de l’emploi (P134)
 - **Objectif :** Favoriser les groupes d’entreprises familliaux
 - **Bénéficiaires 2009 :** (nombre non déterminé) ménages
@@ -4346,7 +4346,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | ε | ε | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p076-c04 -->
 - **Mission et programme :** Économie / Développement des entreprises et de l’emploi (P134)
 - **Objectif :** Orienter l’épargne vers le capital-risque
 - **Bénéficiaires 2009 :** (nombre non déterminé) entreprises et ménages
@@ -4366,7 +4366,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | ε | 1 | 1 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p076-c05 -->
 - **Mission et programme :** Recherche et enseignement supérieur / Recherche et enseignement supérieur en matière économique et industrielle (P192)
 - **Objectif :** Favoriser la transmission du capital des entreprises innovantes récentes
 - **Bénéficiaires 2009 :** (nombre non déterminé) ménages
@@ -4390,7 +4390,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | ε | ε | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p077-c01 -->
 - **Mission et programme :** Économie / Développement des entreprises et de l’emploi (P134)
 - **Objectif :** Favoriser la capitalisation des entreprises françaises
 - **Bénéficiaires 2009 :** 10 ménages
@@ -4418,7 +4418,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 1 | 1 | 1 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p078-c01 -->
 - **Mission et programme :** Recherche et enseignement supérieur / Recherche et enseignement supérieur en matière économique et industrielle (P192)
 - **Objectif :** Augmenter les cessions de licences et brevets
 - **Bénéficiaires 2009 :** (nombre non déterminé) entreprises
@@ -4438,7 +4438,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | ε | ε | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p078-c02 -->
 - **Mission et programme :** Recherche et enseignement supérieur / Recherche et enseignement supérieur en matière économique et industrielle (P192)
 - **Objectif :** Augmenter les cessions de licences et brevets
 - **Bénéficiaires 2009 :** (nombre non déterminé) entreprises
@@ -4460,7 +4460,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p078-c03 -->
 - **Mission et programme :** Culture / Création (P131)
 - **Objectif :** Aider les secteurs artistique et scientifique
 - **Bénéficiaires 2009 :** (nombre non déterminé) ménages
@@ -4478,7 +4478,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 1 | 1 | 1 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p078-c04 -->
 - **Mission et programme :** Économie / Développement des entreprises et de l’emploi (P134)
 - **Objectif :** Favoriser les reprises d’entreprises
 - **Bénéficiaires 2009 :** (nombre non déterminé) ménages
@@ -4502,7 +4502,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 5 | 5 | 5 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p079-c01 -->
 - **Mission et programme :** Santé / Prévention, sécurité sanitaire et offre de soins (P204)
 - **Objectif :** Réduire les zones à faible densité médicale
 - **Bénéficiaires 2009 :** 3 300 entreprises
@@ -4522,7 +4522,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 15 | 15 | 15 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p079-c02 -->
 - **Mission et programme :** Sport, jeunesse et vie associative / Sport (P219)
 - **Objectif :** Aider les arbitres
 - **Bénéficiaires 2009 :** (nombre non déterminé) ménages
@@ -4542,7 +4542,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | - | ε | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p079-c03 -->
 - **Mission et programme :** Économie / Développement des entreprises et de l’emploi (P134)
 - **Objectif :** Accompagner le développement international des personnes exerçant une profession libérale
 - **Bénéficiaires 2009 :** 0 entreprises
@@ -4564,7 +4564,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 10 | 10 | 10 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p079-c04 -->
 - **Mission et programme :** Santé / Prévention, sécurité sanitaire et offre de soins (P204)
 - **Objectif :** Inciter les médecins au conventionnement avec la sécurité sociale qui déclare les recettes des contribuables
 - **Bénéficiaires 2009 :** (nombre non déterminé) entreprises
@@ -4584,7 +4584,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 10 | 10 | 10 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p079-c05 -->
 - **Mission et programme :** Gestion des finances publiques et des ressources humaines / Gestion fiscale et financière de l’État et du secteur public local (P156)
 - **Objectif :** Orienter certains contribuables vers les centres de gestion agréés
 - **Bénéficiaires 2009 :** (nombre non déterminé) entreprises
@@ -4608,7 +4608,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p080-c01 -->
 - **Mission et programme :** Sport, jeunesse et vie associative / Sport (P219)
 - **Objectif :** Aider les sportifs à se réinsérer
 - **Bénéficiaires 2009 :** (nombre non déterminé) ménages
@@ -4628,7 +4628,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 1 | 1 | 1 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p080-c02 -->
 - **Mission et programme :** Culture / Création (P131)
 - **Objectif :** Aider le secteur artistique (jeunes artistes plastiques)
 - **Bénéficiaires 2009 :** (nombre non déterminé) entreprises
@@ -4656,7 +4656,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 305 | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p081-c01 -->
 - **Mission et programme :** Agriculture, pêche, alimentation, forêt et affaires rurales / Économie et développement durable de l’agriculture, de la pêche et des territoires (P154)
 - **Objectif :** Aider le secteur agricole
 - **Bénéficiaires 2009 :** 115 000 entreprises
@@ -4676,7 +4676,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 2 | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p081-c02 -->
 - **Mission et programme :** Agriculture, pêche, alimentation, forêt et affaires rurales / Économie et développement durable de l’agriculture, de la pêche et des territoires (P154)
 - **Objectif :** Aider le secteur agricole
 - **Bénéficiaires 2009 :** 1 100 entreprises
@@ -4698,7 +4698,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 66 | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p081-c03 -->
 - **Mission et programme :** Agriculture, pêche, alimentation, forêt et affaires rurales / Économie et développement durable de l’agriculture, de la pêche et des territoires (P154)
 - **Objectif :** Aider le secteur agricole
 - **Bénéficiaires 2009 :** 17 700 entreprises
@@ -4724,7 +4724,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 10 | 8 | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p082-c01 -->
 - **Mission et programme :** Agriculture, pêche, alimentation, forêt et affaires rurales / Économie et développement durable de l’agriculture, de la pêche et des territoires (P154)
 - **Objectif :** Aider le secteur agricole
 - **Bénéficiaires 2009 :** (nombre non déterminé) entreprises
@@ -4746,7 +4746,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 1 | 1 | 1 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p082-c02 -->
 - **Mission et programme :** Agriculture, pêche, alimentation, forêt et affaires rurales / Économie et développement durable de l’agriculture, de la pêche et des territoires (P154)
 - **Objectif :** Aider le secteur agricole
 - **Bénéficiaires 2009 :** (nombre non déterminé) entreprises
@@ -4774,7 +4774,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 3 | 4 | 4 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p083-c01 -->
 - **Mission et programme :** Solidarité, insertion et égalité des chances / Handicap et dépendance (P157)
 - **Objectif :** Aider les commerçants ou artisans modestes partant à la retraite
 - **Bénéficiaires 2009 :** 2 150 entreprises et ménages
@@ -4794,7 +4794,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p083-c02 -->
 - **Mission et programme :** Ville et logement / Développement et amélioration de l’offre de logement (P135)
 - **Objectif :** Favoriser la location d’une partie de son habitation
 - **Bénéficiaires 2009 :** (nombre non déterminé) ménages
@@ -4812,7 +4812,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | ε | ε | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p083-c03 -->
 - **Mission et programme :** Économie / Développement des entreprises et de l’emploi (P134)
 - **Objectif :** Aider les transmissions d’entreprise commerciale, artisanale ou de service réalisées dans le cadre d’une convention de tutorat
 - **Bénéficiaires 2009 :** 397 entreprises
@@ -4832,7 +4832,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | ε | ε | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p083-c04 -->
 - **Mission et programme :** Écologie, développement et aménagement durables / Énergie, climat et après-mines (P174)
 - **Objectif :** Encourager la production d’énergies renouvelables
 - **Bénéficiaires 2009 :** (nombre non déterminé) ménages
@@ -4858,7 +4858,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | ε | ε | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p084-c01 -->
 - **Mission et programme :** Agriculture, pêche, alimentation, forêt et affaires rurales / Économie et développement durable de l’agriculture, de la pêche et des territoires (P154)
 - **Objectif :** Aider le secteur piscicole
 - **Bénéficiaires 2009 :** 205 entreprises
@@ -4878,7 +4878,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 2 | 2 | 2 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p084-c02 -->
 - **Mission et programme :** Outre-mer / Emploi outre-mer (P138)
 - **Objectif :** Aider certains espaces géographiques (Outre-mer)
 - **Missions et programmes à titre subsidiaire :** Économie / Tourisme (P223)
@@ -4899,7 +4899,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | ε | ε | - |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p084-c03 -->
 - **Mission et programme :** Économie / Développement des entreprises et de l’emploi (P134)
 - **Objectif :** Favoriser l’investissement des entreprises
 - **Bénéficiaires 2009 :** (nombre non déterminé) entreprises
@@ -4919,7 +4919,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | ε | ε | - |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p084-c04 -->
 - **Mission et programme :** Agriculture, pêche, alimentation, forêt et affaires rurales / Sécurité et qualité sanitaires de l’alimentation (P206)
 - **Objectif :** Aider le secteur des hôtels, cafés et restaurants
 - **Missions et programmes à titre subsidiaire :** Économie / Tourisme (P223)
@@ -4944,7 +4944,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | ε | ε | - |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p085-c01 -->
 - **Mission et programme :** Économie / Tourisme (P223)
 - **Objectif :** Favoriser la vente par les hôtels, cafés et restaurants de leurs actifs immobiliers
 - **Bénéficiaires 2009 :** (nombre non déterminé) entreprises
@@ -4964,7 +4964,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 19 | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p085-c02 -->
 - **Mission et programme :** Ville et logement / Développement et amélioration de l’offre de logement (P135)
 - **Objectif :** Aider le secteur immobilier
 - **Bénéficiaires 2009 :** 5 700 entreprises
@@ -4992,7 +4992,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 175 | 130 | 130 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p086-c01 -->
 - **Mission et programme :** Économie / Développement des entreprises et de l’emploi (P134)
 - **Objectif :** Aider les dirigeants d’entreprises individuelles partant à la retraite
 - **Bénéficiaires 2009 :** 2 830 entreprises
@@ -5012,7 +5012,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 0 | 0 | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p086-c02 -->
 - **Mission et programme :** Économie / Développement des entreprises et de l’emploi (P134)
 - **Objectif :** Renforcer l’attractivité du territoire
 - **Bénéficiaires 2009 :** 0 entreprises
@@ -5042,7 +5042,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 0 | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p087-c01 -->
 - **Mission et programme :** Économie / Développement des entreprises et de l’emploi (P134)
 - **Objectif :** Aider les entreprises à commercer à l’étranger
 - **Bénéficiaires 2009 :** 0 entreprises
@@ -5064,7 +5064,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 3 | 3 | 3 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p087-c02 -->
 - **Mission et programme :** Écologie, développement et aménagement durables / Énergie, climat et après-mines (P174)
 - **Objectif :** Aider les entreprises à réduire l’impact de leur activité sur l’environnement
 - **Bénéficiaires 2009 :** (nombre non déterminé) entreprises
@@ -5084,7 +5084,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 2 | 2 | 2 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p087-c03 -->
 - **Mission et programme :** Écologie, développement et aménagement durables / Énergie, climat et après-mines (P174)
 - **Objectif :** Aider le secteur du transport automobile propre
 - **Bénéficiaires 2009 :** (nombre non déterminé) entreprises
@@ -5108,7 +5108,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | ε | ε | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p088-c01 -->
 - **Mission et programme :** Politique des territoires / Impulsion et coordination de la politique d’aménagement du territoire (P112)
 - **Objectif :** Aider certains espaces géographiques (ruraux et urbains)
 - **Bénéficiaires 2009 :** (nombre non déterminé) entreprises
@@ -5128,7 +5128,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 3 | 3 | 3 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p088-c02 -->
 - **Mission et programme :** Écologie, développement et aménagement durables / Prévention des risques (P181)
 - **Objectif :** Aider le secteur des équipements anti-bruits
 - **Bénéficiaires 2009 :** (nombre non déterminé) entreprises
@@ -5148,7 +5148,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 10 | 10 | 10 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p088-c03 -->
 - **Mission et programme :** Écologie, développement et aménagement durables / Énergie, climat et après-mines (P174)
 - **Objectif :** Aider le secteur du transport automobile propre
 - **Bénéficiaires 2009 :** (nombre non déterminé) entreprises
@@ -5168,7 +5168,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 10 | 10 | 10 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p088-c04 -->
 - **Mission et programme :** Écologie, développement et aménagement durables / Prévention des risques (P181)
 - **Objectif :** Aider les entreprises à réduire l’impact de leur activité sur l’environnement
 - **Bénéficiaires 2009 :** (nombre non déterminé) entreprises
@@ -5192,7 +5192,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | ε | 2 | 3 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p089-c01 -->
 - **Mission et programme :** Agriculture, pêche, alimentation, forêt et affaires rurales / Forêt (P149)
 - **Objectif :** Aider le secteur sylvicole
 - **Bénéficiaires 2009 :** (nombre non déterminé) entreprises
@@ -5214,7 +5214,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 6 200 | 4 500 | 2 100 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p089-c02 -->
 - **Mission et programme :** Recherche et enseignement supérieur / Recherches scientifiques et technologiques pluridisciplinaires (P172)
 - **Objectif :** Augmenter les dépenses de recherche
 - **Bénéficiaires 2009 :** 12 800 entreprises
@@ -5234,7 +5234,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 2 | 1 | - |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p089-c03 -->
 - **Mission et programme :** Politique des territoires / Impulsion et coordination de la politique d’aménagement du territoire (P112)
 - **Objectif :** Aider certains espaces géographiques (Corse)
 - **Bénéficiaires 2009 :** 750 entreprises
@@ -5254,7 +5254,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p089-c04 -->
 - **Mission et programme :** Économie / Développement des entreprises et de l’emploi (P134)
 - **Objectif :** Pérenniser l’orientation de l’épargne vers les actions
 - **Bénéficiaires 2009 :** (nombre non déterminé) entreprises
@@ -5272,7 +5272,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p089-c05 -->
 - **Mission et programme :** Économie / Développement des entreprises et de l’emploi (P134)
 - **Objectif :** Orienter l’épargne vers le capital-risque
 - **Bénéficiaires 2009 :** (nombre non déterminé) entreprises
@@ -5294,7 +5294,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 2 | 2 | 3 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p090-c01 -->
 - **Mission et programme :** Recherche et enseignement supérieur / Recherche et enseignement supérieur en matière économique et industrielle (P192)
 - **Objectif :** Augmenter les dépenses de recherche
 - **Missions et programmes à titre subsidiaire :** Recherche et enseignement supérieur / Recherches scientifiques et technologiques pluridisciplinaires (P172)
@@ -5315,7 +5315,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 1 | 1 | 1 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p090-c02 -->
 - **Mission et programme :** Politique des territoires / Impulsion et coordination de la politique d’aménagement du territoire (P112)
 - **Objectif :** Aider certains espaces géographiques (difficultés d’emploi)
 - **Missions et programmes à titre subsidiaire :** Économie / Développement des entreprises et de l’emploi (P134)
@@ -5344,7 +5344,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 30 | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p091-c01 -->
 - **Mission et programme :** Économie / Développement des entreprises et de l’emploi (P134)
 - **Objectif :** Favoriser la diffusion des technologies de l’information dans les entreprises
 - **Bénéficiaires 2009 :** (nombre non déterminé) entreprises
@@ -5366,7 +5366,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 3 | 3 | 3 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p091-c02 -->
 - **Mission et programme :** Culture / Création (P131)
 - **Objectif :** Aider le secteur artistique
 - **Bénéficiaires 2009 :** (nombre non déterminé) entreprises
@@ -5388,7 +5388,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 26 | 30 | 30 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p091-c03 -->
 - **Mission et programme :** Politique des territoires / Impulsion et coordination de la politique d’aménagement du territoire (P112)
 - **Objectif :** Aider certains espaces géographiques (Corse)
 - **Bénéficiaires 2009 :** 3 240 entreprises
@@ -5408,7 +5408,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 0 | 0 | 0 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p091-c04 -->
 - **Mission et programme :** Culture / Patrimoines (P175)
 - **Objectif :** Aider l’acquisition d’oeuvres par les institutions culturelles
 - **Bénéficiaires 2009 :** 0 entreprises
@@ -5432,7 +5432,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p092-c01 -->
 - **Mission et programme :** Économie / Développement des entreprises et de l’emploi (P134)
 - **Objectif :** Aider les entreprises ayant subi un sinistre
 - **Bénéficiaires 2009 :** (nombre non déterminé) entreprises
@@ -5450,7 +5450,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 66 | 54 | 45 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p092-c02 -->
 - **Mission et programme :** Solidarité, insertion et égalité des chances / Actions en faveur des familles vulnérables (P106)
 - **Objectif :** Aider les familles
 - **Missions et programmes à titre subsidiaire :** Solidarité, insertion et égalité des chances / Égalité entre les hommes et les femmes (P137)
@@ -5471,7 +5471,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 326 | 410 | 410 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p092-c03 -->
 - **Mission et programme :** Sport, jeunesse et vie associative / Jeunesse et vie associative (P163)
 - **Objectif :** Aider les associations d’intérêt général
 - **Missions et programmes à titre subsidiaire :** Recherche et enseignement supérieur / Formations supérieures et recherche universitaire (P150)
@@ -5492,7 +5492,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 440 | 440 | 440 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p092-c04 -->
 - **Mission et programme :** Travail et emploi / Accompagnement des mutations économiques et développement de l’emploi (P103)
 - **Objectif :** Développer l’apprentissage
 - **Bénéficiaires 2009 :** 181 000 entreprises
@@ -5512,7 +5512,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 14 | 13 | 13 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p092-c05 -->
 - **Mission et programme :** Économie / Développement des entreprises et de l’emploi (P134)
 - **Objectif :** Aider les entreprises (prospection)
 - **Bénéficiaires 2009 :** 1 000 entreprises
@@ -5536,7 +5536,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 700 | 920 | 1 060 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p093-c01 -->
 - **Mission et programme :** Ville et logement / Développement et amélioration de l’offre de logement (P135)
 - **Objectif :** Aider à l’acquisition de son logement
 - **Bénéficiaires 2009 :** 825 000 ménages
@@ -5556,7 +5556,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | ε | - | - |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p093-c02 -->
 - **Mission et programme :** Économie / Développement des entreprises et de l’emploi (P134)
 - **Objectif :** Favoriser la diffusion des technologies de l’information dans les entreprises
 - **Bénéficiaires 2009 :** 600 entreprises
@@ -5576,7 +5576,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 20 | 24 | 24 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p093-c03 -->
 - **Mission et programme :** Travail et emploi / Accompagnement des mutations économiques et développement de l’emploi (P103)
 - **Objectif :** Favoriser la formation
 - **Bénéficiaires 2009 :** 88 450 entreprises
@@ -5596,7 +5596,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 16 | 33 | 33 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p093-c04 -->
 - **Mission et programme :** Agriculture, pêche, alimentation, forêt et affaires rurales / Économie et développement durable de l’agriculture, de la pêche et des territoires (P154)
 - **Objectif :** Aider le secteur agricole biologique
 - **Bénéficiaires 2009 :** 8 400 entreprises
@@ -5616,7 +5616,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | ε | - | - |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p093-c05 -->
 - **Mission et programme :** Défense / Préparation et emploi des forces (P178)
 - **Objectif :** Augmenter le nombre de réservistes
 - **Bénéficiaires 2009 :** 24 entreprises
@@ -5640,7 +5640,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 11 | 12 | 12 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p094-c01 -->
 - **Mission et programme :** Culture / Création (P131)
 - **Objectif :** Aider le secteur artistique
 - **Bénéficiaires 2009 :** 440 entreprises
@@ -5660,7 +5660,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | ε | 50 | 100 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p094-c02 -->
 - **Mission et programme :** Travail et emploi / Amélioration de la qualité de l’emploi et des relations du travail (P111)
 - **Objectif :** Favoriser la pratique de l’intéressement dans les entreprises
 - **Bénéficiaires 2009 :** (nombre non déterminé) entreprises
@@ -5680,7 +5680,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | ε | 20 | 50 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p094-c03 -->
 - **Mission et programme :** Ville et logement / Développement et amélioration de l’offre de logement (P135)
 - **Objectif :** Diminuer la consommation énergétique des logements
 - **Bénéficiaires 2009 :** (nombre non déterminé) ménages
@@ -5700,7 +5700,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 90 | 90 | 90 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p094-c04 -->
 - **Mission et programme :** Outre-mer / Emploi outre-mer (P138)
 - **Objectif :** Aider certains espaces géographiques (Outre-mer)
 - **Bénéficiaires 2009 :** (nombre non déterminé) entreprises
@@ -5728,7 +5728,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 115 | 115 | 120 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p095-c01 -->
 - **Mission et programme :** Ville et logement / Politique de la ville (P147)
 - **Objectif :** Aider certains espaces géographiques (urbains)
 - **Bénéficiaires 2009 :** 13 800 entreprises
@@ -5748,7 +5748,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 85 | 85 | 90 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p095-c02 -->
 - **Mission et programme :** Ville et logement / Politique de la ville (P147)
 - **Objectif :** Aider certains espaces géographiques (urbains)
 - **Bénéficiaires 2009 :** 9 600 entreprises
@@ -5768,7 +5768,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | - | 5 | 15 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p095-c03 -->
 - **Mission et programme :** Défense / Soutien de la politique de la défense (P212)
 - **Objectif :** Accompagner la politique de redéploiement des armées
 - **Bénéficiaires 2009 :** 0 entreprises
@@ -5790,7 +5790,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | ε | - | - |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p095-c04 -->
 - **Mission et programme :** Engagements financiers de l’État / Épargne (P145)
 - **Objectif :** Orienter l’épargne des salariés vers le capital de leur entreprise
 - **Bénéficiaires 2009 :** 194 entreprises
@@ -5818,7 +5818,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p097-c01 -->
 - **Mission et programme :** Ville et logement / Développement et amélioration de l’offre de logement (P135)
 - **Objectif :** Favoriser la construction de logements
 - **Bénéficiaires 2009 :** (nombre non déterminé) entreprises
@@ -5838,7 +5838,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | ε | ε | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p097-c02 -->
 - **Mission et programme :** Économie / Développement des entreprises et de l’emploi (P134)
 - **Objectif :** Favoriser l’adhésion aux groupements de prévention agréés
 - **Bénéficiaires 2009 :** (nombre non déterminé) entreprises
@@ -5858,7 +5858,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 1 | 2 | 2 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p097-c03 -->
 - **Mission et programme :** Économie / Développement des entreprises et de l’emploi (P134)
 - **Objectif :** Aider le secteur des restaurants
 - **Bénéficiaires 2009 :** 295 entreprises
@@ -5878,7 +5878,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 3 | 3 | 3 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p097-c04 -->
 - **Mission et programme :** Économie / Développement des entreprises et de l’emploi (P134)
 - **Objectif :** Aider le secteur des débitants de tabac
 - **Bénéficiaires 2009 :** 4 200 entreprises
@@ -5904,7 +5904,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 5 | 5 | 5 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p098-c01 -->
 - **Mission et programme :** Politique des territoires / Impulsion et coordination de la politique d’aménagement du territoire (P112)
 - **Objectif :** Aider les bénéficiaires de subventions de développement
 - **Bénéficiaires 2009 :** 750 entreprises
@@ -5924,7 +5924,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 0 | 0 | 0 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p098-c02 -->
 - **Mission et programme :** Économie / Tourisme (P223)
 - **Objectif :** Favoriser la mise aux normes dans le secteur des hôtels, cafés et restaurants
 - **Missions et programmes à titre subsidiaire :** Santé / Prévention, sécurité sanitaire et offre de soins (P204) ; Solidarité, insertion et égalité des chances / Handicap et dépendance (P157)
@@ -5947,7 +5947,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | ε | ε | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p098-c03 -->
 - **Mission et programme :** Médias, livre et industries culturelles / Presse, livre et industries culturelles (P180)
 - **Objectif :** Aider le secteur de la presse
 - **Bénéficiaires 2009 :** (nombre non déterminé) entreprises
@@ -5967,7 +5967,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 11 | 0 | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p098-c04 -->
 - **Mission et programme :** Recherche et enseignement supérieur / Recherche dans les domaines de l’énergie, du développement et de l’aménagement durables (P190)
 - **Objectif :** Aider la recherche dans le secteur pétrolier
 - **Missions et programmes à titre subsidiaire :** Écologie, développement et aménagement durables / Énergie, climat et après-mines (P174)
@@ -5992,7 +5992,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | ε | ε | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p099-c01 -->
 - **Mission et programme :** Écologie, développement et aménagement durables / Énergie, climat et après-mines (P174)
 - **Objectif :** Encourager la recherche de matières premières
 - **Bénéficiaires 2009 :** (nombre non déterminé) entreprises
@@ -6012,7 +6012,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | ε | ε | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p099-c02 -->
 - **Mission et programme :** Économie / Développement des entreprises et de l’emploi (P134)
 - **Objectif :** Favoriser les créations d’entreprises
 - **Bénéficiaires 2009 :** (nombre non déterminé) entreprises
@@ -6032,7 +6032,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 95 | 95 | 95 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p099-c03 -->
 - **Mission et programme :** Économie / Développement des entreprises et de l’emploi (P134)
 - **Objectif :** Développer la participation des salariés aux résultats de l’entreprise
 - **Bénéficiaires 2009 :** 2 600 entreprises
@@ -6052,7 +6052,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 0 | 0 | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p099-c04 -->
 - **Mission et programme :** Économie / Développement des entreprises et de l’emploi (P134)
 - **Objectif :** Aider le secteur des assurances
 - **Bénéficiaires 2009 :** 0 entreprises
@@ -6072,7 +6072,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | - | - | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p099-c05 -->
 - **Mission et programme :** Économie / Développement des entreprises et de l’emploi (P134)
 - **Objectif :** Aider le secteur des assurances
 - **Bénéficiaires 2009 :** 0 entreprises
@@ -6098,7 +6098,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p100-c01 -->
 - **Mission et programme :** Recherche et enseignement supérieur / Recherche et enseignement supérieur en matière économique et industrielle (P192)
 - **Objectif :** Augmenter les dépenses de recherche
 - **Bénéficiaires 2009 :** (nombre non déterminé) entreprises
@@ -6116,7 +6116,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 1 | 1 | 1 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p100-c02 -->
 - **Mission et programme :** Santé / Prévention, sécurité sanitaire et offre de soins (P204)
 - **Objectif :** Aider les débitants de boisson (reconversion)
 - **Bénéficiaires 2009 :** (nombre non déterminé) entreprises
@@ -6136,7 +6136,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | ε | ε | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p100-c03 -->
 - **Mission et programme :** Agriculture, pêche, alimentation, forêt et affaires rurales / Forêt (P149)
 - **Objectif :** Aider le secteur sylvicole
 - **Bénéficiaires 2009 :** (nombre non déterminé) entreprises
@@ -6156,7 +6156,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | ε | ε | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p100-c04 -->
 - **Mission et programme :** Agriculture, pêche, alimentation, forêt et affaires rurales / Économie et développement durable de l’agriculture, de la pêche et des territoires (P154)
 - **Objectif :** Aider le secteur piscicole
 - **Bénéficiaires 2009 :** (nombre non déterminé) entreprises
@@ -6178,7 +6178,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p100-c05 -->
 - **Mission et programme :** Économie / Développement des entreprises et de l’emploi (P134)
 - **Objectif :** Orienter l’épargne vers le capital-risque
 - **Bénéficiaires 2009 :** (nombre non déterminé) entreprises
@@ -6200,7 +6200,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 120 | 120 | 130 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p101-c01 -->
 - **Mission et programme :** Politique des territoires / Impulsion et coordination de la politique d’aménagement du territoire (P112)
 - **Objectif :** Aider certains espaces géographiques
 - **Bénéficiaires 2009 :** 42 400 entreprises
@@ -6220,7 +6220,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 18 | 18 | 20 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p101-c02 -->
 - **Mission et programme :** Recherche et enseignement supérieur / Recherche et enseignement supérieur en matière économique et industrielle (P192)
 - **Objectif :** Augmenter les dépenses de recherche (jeunes entreprises)
 - **Bénéficiaires 2009 :** 600 entreprises
@@ -6250,7 +6250,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 50 | 50 | 50 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p102-c01 -->
 - **Mission et programme :** Agriculture, pêche, alimentation, forêt et affaires rurales / Économie et développement durable de l’agriculture, de la pêche et des territoires (P154)
 - **Objectif :** Aider les coopératives dans les secteurs agricole, artisanal et du transport
 - **Bénéficiaires 2009 :** (nombre non déterminé) entreprises
@@ -6270,7 +6270,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 800 | 700 | 700 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p102-c02 -->
 - **Mission et programme :** Ville et logement / Développement et amélioration de l’offre de logement (P135)
 - **Objectif :** Aider le secteur immobilier social
 - **Bénéficiaires 2009 :** 720 entreprises
@@ -6290,7 +6290,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p102-c03 -->
 - **Mission et programme :** Écologie, développement et aménagement durables / Infrastructures et services de transports (P203)
 - **Objectif :** Aider le secteur du transport maritime
 - **Bénéficiaires 2009 :** (nombre non déterminé) entreprises
@@ -6308,7 +6308,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 1 | 1 | 1 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p102-c04 -->
 - **Mission et programme :** Politique des territoires / Impulsion et coordination de la politique d’aménagement du territoire (P112)
 - **Objectif :** Aider certains espaces géographiques
 - **Bénéficiaires 2009 :** (nombre non déterminé) entreprises
@@ -6332,7 +6332,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p103-c01 -->
 - **Mission et programme :** Écologie, développement et aménagement durables / Énergie, climat et après-mines (P174)
 - **Objectif :** Aider les entreprises de divers secteurs
 - **Bénéficiaires 2009 :** (nombre non déterminé) entreprises
@@ -6350,7 +6350,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | ε | ε | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p103-c02 -->
 - **Mission et programme :** Travail et emploi / Amélioration de la qualité de l’emploi et des relations du travail (P111)
 - **Objectif :** Aider les organisations syndicales
 - **Bénéficiaires 2009 :** (nombre non déterminé) entreprises
@@ -6370,7 +6370,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | ε | ε | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p103-c03 -->
 - **Mission et programme :** Ville et logement / Développement et amélioration de l’offre de logement (P135)
 - **Objectif :** Soutenir l’économie sociale
 - **Bénéficiaires 2009 :** (nombre non déterminé) entreprises
@@ -6390,7 +6390,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 10 | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p103-c04 -->
 - **Mission et programme :** Économie / Développement des entreprises et de l’emploi (P134)
 - **Objectif :** Favoriser les reprises d’entreprises
 - **Bénéficiaires 2009 :** 370 entreprises
@@ -6410,7 +6410,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | - | - | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p103-c05 -->
 - **Mission et programme :** Santé / Protection maladie (P183)
 - **Objectif :** Orienter vers certains produits d’assurance maladie complémentaire
 - **Bénéficiaires 2009 :** 0 entreprises
@@ -6436,7 +6436,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p104-c01 -->
 - **Mission et programme :** Recherche et enseignement supérieur / Enseignement supérieur et recherche agricoles (P142)
 - **Objectif :** Augmenter les dépenses de recherche
 - **Bénéficiaires 2009 :** (nombre non déterminé) entreprises
@@ -6454,7 +6454,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 70 | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p104-c02 -->
 - **Mission et programme :** Économie / Développement des entreprises et de l’emploi (P134)
 - **Objectif :** Orienter l’épargne vers le capital-risque
 - **Bénéficiaires 2009 :** (nombre non déterminé) entreprises
@@ -6474,7 +6474,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p104-c03 -->
 - **Mission et programme :** Économie / Développement des entreprises et de l’emploi (P134)
 - **Objectif :** Harmoniser la situation des personnes qui ont la disposition d’un lieu (appartement meublé, parking…) sous couvert d’une société et celle des personnes ayant la possession directe de ces biens
 - **Bénéficiaires 2009 :** (nombre non déterminé) entreprises
@@ -6492,7 +6492,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p104-c04 -->
 - **Mission et programme :** Écologie, développement et aménagement durables / Urbanisme, paysages, eau et biodiversité (P113)
 - **Objectif :** Aider le secteur immobilier public
 - **Bénéficiaires 2009 :** (nombre non déterminé) entreprises
@@ -6510,7 +6510,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 300 | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p104-c05 -->
 - **Mission et programme :** Économie / Développement des entreprises et de l’emploi (P134)
 - **Objectif :** Aider le secteur immobilier
 - **Bénéficiaires 2009 :** (nombre non déterminé) entreprises
@@ -6534,7 +6534,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | ε | ε | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p105-c01 -->
 - **Mission et programme :** Recherche et enseignement supérieur / Recherche et enseignement supérieur en matière économique et industrielle (P192)
 - **Objectif :** Augmenter les dépenses de recherche
 - **Bénéficiaires 2009 :** (nombre non déterminé) entreprises
@@ -6554,7 +6554,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 5 | 5 | 5 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p105-c02 -->
 - **Mission et programme :** Recherche et enseignement supérieur / Recherches scientifiques et technologiques pluridisciplinaires (P172)
 - **Objectif :** Augmenter les dépenses de recherche (universités)
 - **Bénéficiaires 2009 :** (nombre non déterminé) entreprises
@@ -6574,7 +6574,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 5 | 5 | 5 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p105-c03 -->
 - **Mission et programme :** Engagements financiers de l’État / Épargne (P145)
 - **Objectif :** Aider le secteur des mutuelles
 - **Bénéficiaires 2009 :** (nombre non déterminé) entreprises
@@ -6594,7 +6594,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 3 | 11 | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p105-c04 -->
 - **Mission et programme :** Engagements financiers de l’État / Épargne (P145)
 - **Objectif :** Orienter l’épargne vers l’immobilier
 - **Bénéficiaires 2009 :** (nombre non déterminé) entreprises
@@ -6614,7 +6614,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 40 | 40 | 40 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p105-c05 -->
 - **Mission et programme :** Sport, jeunesse et vie associative / Jeunesse et vie associative (P163)
 - **Objectif :** Aider les organismes sans but lucratif
 - **Bénéficiaires 2009 :** (nombre non déterminé) entreprises
@@ -6640,7 +6640,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 1 | 0 | 0 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p106-c01 -->
 - **Mission et programme :** Outre-mer / Emploi outre-mer (P138)
 - **Objectif :** Aider certains espaces géographiques (Outre-mer)
 - **Bénéficiaires 2009 :** (nombre non déterminé) entreprises
@@ -6660,7 +6660,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | ε | ε | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p106-c02 -->
 - **Mission et programme :** Outre-mer / Emploi outre-mer (P138)
 - **Objectif :** Aider certains espaces géographiques (Outre-mer)
 - **Bénéficiaires 2009 :** (nombre non déterminé) entreprises
@@ -6688,7 +6688,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | ε | ε | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p107-c01 -->
 - **Mission et programme :** Culture / Transmission des savoirs et démocratisation de la culture (P224)
 - **Objectif :** Aider le secteur audiovisuel (production)
 - **Missions et programmes à titre subsidiaire :** Culture / Création (P131)
@@ -6709,7 +6709,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 65 | 0 | 0 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p107-c02 -->
 - **Mission et programme :** Économie / Développement des entreprises et de l’emploi (P134)
 - **Objectif :** Aider l’investissement lourd des entreprises
 - **Bénéficiaires 2009 :** (nombre non déterminé) entreprises
@@ -6729,7 +6729,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | ε | ε | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p107-c03 -->
 - **Mission et programme :** Agriculture, pêche, alimentation, forêt et affaires rurales / Forêt (P149)
 - **Objectif :** Aider le secteur sylvicole
 - **Bénéficiaires 2009 :** (nombre non déterminé) entreprises
@@ -6753,7 +6753,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | ε | ε | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p108-c01 -->
 - **Mission et programme :** Politique des territoires / Impulsion et coordination de la politique d’aménagement du territoire (P112)
 - **Objectif :** Aider certains espaces géographiques
 - **Bénéficiaires 2009 :** (nombre non déterminé) entreprises
@@ -6779,7 +6779,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 90 | 90 | 100 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p109-c01 -->
 - **Mission et programme :** Outre-mer / Emploi outre-mer (P138)
 - **Objectif :** Aider certains espaces géographiques (Outre-mer)
 - **Bénéficiaires 2009 :** (nombre non déterminé) entreprises
@@ -6799,7 +6799,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 10 | 10 | 10 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p109-c02 -->
 - **Mission et programme :** Sport, jeunesse et vie associative / Jeunesse et vie associative (P163)
 - **Objectif :** Aider les organismes sans but lucratif
 - **Missions et programmes à titre subsidiaire :** Ville et logement / Prévention de l’exclusion et insertion des personnes vulnérables (P177)
@@ -6820,7 +6820,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | ε | ε | - |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p109-c03 -->
 - **Mission et programme :** Sport, jeunesse et vie associative / Jeunesse et vie associative (P163)
 - **Objectif :** Aider les organismes sans but lucratif
 - **Missions et programmes à titre subsidiaire :** Ville et logement / Prévention de l’exclusion et insertion des personnes vulnérables (P177)
@@ -6841,7 +6841,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 3 | 3 | 3 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p109-c04 -->
 - **Mission et programme :** Économie / Stratégie économique et fiscale (P305)
 - **Objectif :** Favoriser le secteur de l’assurance-retraite et prévoyance
 - **Bénéficiaires 2009 :** (nombre non déterminé) entreprises
@@ -6865,7 +6865,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 0 | 0 | 0 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p110-c01 -->
 - **Mission et programme :** Politique des territoires / Impulsion et coordination de la politique d’aménagement du territoire (P112)
 - **Objectif :** Aider certains espaces géographiques
 - **Bénéficiaires 2009 :** 0 entreprises
@@ -6885,7 +6885,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 135 | 135 | 155 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p110-c02 -->
 - **Mission et programme :** Outre-mer / Conditions de vie outre-mer (P123)
 - **Objectif :** Aider certains espaces géographiques (Outre-mer)
 - **Bénéficiaires 2009 :** 3 800 entreprises
@@ -6905,7 +6905,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 10 | 10 | 10 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p110-c03 -->
 - **Mission et programme :** Travail et emploi / Accompagnement des mutations économiques et développement de l’emploi (P103)
 - **Objectif :** Développer les emplois de service à la personne
 - **Missions et programmes à titre subsidiaire :** Solidarité, insertion et égalité des chances / Handicap et dépendance (P157)
@@ -6926,7 +6926,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p110-c04 -->
 - **Mission et programme :** Sport, jeunesse et vie associative / Jeunesse et vie associative (P163)
 - **Objectif :** Aider les organismes sans but lucratif
 - **Missions et programmes à titre subsidiaire :** Ville et logement / Prévention de l’exclusion et insertion des personnes vulnérables (P177)
@@ -6949,7 +6949,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 17 | 9 | 10 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p111-c01 -->
 - **Mission et programme :** Culture / Patrimoines (P175)
 - **Objectif :** Aider l’acquisition d’oeuvres par les institutions culturelles
 - **Bénéficiaires 2009 :** 30 entreprises
@@ -6969,7 +6969,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 100 | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p111-c02 -->
 - **Mission et programme :** Écologie, développement et aménagement durables / Sécurité et affaires maritimes (P205)
 - **Objectif :** Aider le secteur du transport maritime
 - **Bénéficiaires 2009 :** (nombre non déterminé) entreprises
@@ -6989,7 +6989,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 5 | nc | - |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p111-c03 -->
 - **Mission et programme :** Économie / Développement des entreprises et de l’emploi (P134)
 - **Objectif :** Aider le secteur immobilier
 - **Bénéficiaires 2009 :** (nombre non déterminé) entreprises
@@ -7009,7 +7009,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 60 | 55 | 45 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p111-c04 -->
 - **Mission et programme :** Culture / Transmission des savoirs et démocratisation de la culture (P224)
 - **Objectif :** Aider le secteur audiovisuel (production)
 - **Missions et programmes à titre subsidiaire :** Culture / Création (P131)
@@ -7030,7 +7030,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | ε | ε | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p111-c05 -->
 - **Mission et programme :** Agriculture, pêche, alimentation, forêt et affaires rurales / Économie et développement durable de l’agriculture, de la pêche et des territoires (P154)
 - **Objectif :** Aider le secteur agricole
 - **Bénéficiaires 2009 :** (nombre non déterminé) entreprises
@@ -7054,7 +7054,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 150 | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p112-c01 -->
 - **Mission et programme :** Économie / Développement des entreprises et de l’emploi (P134)
 - **Objectif :** Aider le secteur immobilier
 - **Bénéficiaires 2009 :** (nombre non déterminé) entreprises
@@ -7074,7 +7074,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 70 | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p112-c02 -->
 - **Mission et programme :** Ville et logement / Développement et amélioration de l’offre de logement (P135)
 - **Objectif :** Aider le secteur immobilier social
 - **Bénéficiaires 2009 :** (nombre non déterminé) entreprises
@@ -7094,7 +7094,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | ε | ε | - |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p112-c03 -->
 - **Mission et programme :** Écologie, développement et aménagement durables / Énergie, climat et après-mines (P174)
 - **Objectif :** Aider le secteur de la production électrique
 - **Bénéficiaires 2009 :** (nombre non déterminé) entreprises
@@ -7114,7 +7114,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 2 | 3 | 3 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p112-c04 -->
 - **Mission et programme :** Culture / Création (P131)
 - **Objectif :** Aider le secteur artistique (industrie musicale)
 - **Bénéficiaires 2009 :** 24 entreprises
@@ -7134,7 +7134,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 60 | 50 | 50 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p112-c05 -->
 - **Mission et programme :** Culture / Transmission des savoirs et démocratisation de la culture (P224)
 - **Objectif :** Aider le secteur audiovisuel (production)
 - **Missions et programmes à titre subsidiaire :** Culture / Création (P131)
@@ -7159,7 +7159,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 39 | 26 | - |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p113-c01 -->
 - **Mission et programme :** Économie / Développement des entreprises et de l’emploi (P134)
 - **Objectif :** Orienter l’épargne vers les actions des PME à forte croissance
 - **Bénéficiaires 2009 :** 490 entreprises
@@ -7179,7 +7179,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | ε | 1 | 1 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p113-c02 -->
 - **Mission et programme :** Médias, livre et industries culturelles / Presse, livre et industries culturelles (P180)
 - **Objectif :** Aider le secteur de la presse
 - **Bénéficiaires 2009 :** 2 entreprises
@@ -7199,7 +7199,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | - | - | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p113-c03 -->
 - **Mission et programme :** Santé / Protection maladie (P183)
 - **Objectif :** Aider le secteur de l’assurance mutualiste
 - **Bénéficiaires 2009 :** 0 entreprises
@@ -7219,7 +7219,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 1 | - | - |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p113-c04 -->
 - **Mission et programme :** Culture / Transmission des savoirs et démocratisation de la culture (P224)
 - **Objectif :** Aider le secteur audiovisuel (distributon)
 - **Bénéficiaires 2009 :** 7 entreprises
@@ -7239,7 +7239,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | ε | ε | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p113-c05 -->
 - **Mission et programme :** Économie / Développement des entreprises et de l’emploi (P134)
 - **Objectif :** Favoriser les reprises d’entreprises par leurs salariés
 - **Bénéficiaires 2009 :** 10 entreprises
@@ -7263,7 +7263,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 14 | 12 | 7 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p114-c01 -->
 - **Mission et programme :** Économie / Développement des entreprises et de l’emploi (P134)
 - **Objectif :** Aider le secteur audiovisuel
 - **Missions et programmes à titre subsidiaire :** Culture / Création (P131)
@@ -7284,7 +7284,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | ε | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p114-c02 -->
 - **Mission et programme :** Ville et logement / Développement et amélioration de l’offre de logement (P135)
 - **Objectif :** Aider le secteur immobilier social
 - **Bénéficiaires 2009 :** (nombre non déterminé) entreprises
@@ -7304,7 +7304,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 1 | 1 | 1 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p114-c03 -->
 - **Mission et programme :** Économie / Développement des entreprises et de l’emploi (P134)
 - **Objectif :** Favoriser le renforcement des fonds propres des sociétés coopératives d’intérêt collectif
 - **Bénéficiaires 2009 :** (nombre non déterminé) entreprises
@@ -7324,7 +7324,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 760 | 800 | 800 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p114-c04 -->
 - **Mission et programme :** Recherche et enseignement supérieur / Recherche et enseignement supérieur en matière économique et industrielle (P192)
 - **Objectif :** Augmenter les cessions de licences et brevets
 - **Bénéficiaires 2009 :** 150 entreprises
@@ -7344,7 +7344,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | - | 5 | 13 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p114-c05 -->
 - **Mission et programme :** Culture / Transmission des savoirs et démocratisation de la culture (P224)
 - **Objectif :** Aider le secteur audiovisuel (production)
 - **Bénéficiaires 2009 :** 0 entreprises
@@ -7370,7 +7370,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 461 | 461 | 461 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p116-c01 -->
 - **Mission et programme :** Économie / Développement des entreprises et de l’emploi (P134)
 - **Objectif :** Accompagner le développement international des entreprises
 - **Bénéficiaires 2009 :** 4 entreprises
@@ -7390,7 +7390,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 0 | 0 | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p116-c02 -->
 - **Mission et programme :** Économie / Développement des entreprises et de l’emploi (P134)
 - **Objectif :** Accompagner le développement international des entreprises
 - **Bénéficiaires 2009 :** 0 entreprises
@@ -7420,7 +7420,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p117-c01 -->
 - **Mission et programme :** Économie / Développement des entreprises et de l’emploi (P134)
 - **Objectif :** Aider les dirigeants d’entreprise
 - **Bénéficiaires 2009 :** (nombre non déterminé) ménages
@@ -7438,7 +7438,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 81 | 87 | 88 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p117-c02 -->
 - **Mission et programme :** Engagements financiers de l’État / Épargne (P145)
 - **Objectif :** Encourager les placements des non-résidents dans l’économie française
 - **Bénéficiaires 2009 :** 7 300 ménages
@@ -7458,7 +7458,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 48 | 50 | 52 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p117-c03 -->
 - **Mission et programme :** Agriculture, pêche, alimentation, forêt et affaires rurales / Forêt (P149)
 - **Objectif :** Aider le secteur sylvicole
 - **Bénéficiaires 2009 :** 60 300 ménages
@@ -7478,7 +7478,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p117-c04 -->
 - **Mission et programme :** Culture / Patrimoines (P175)
 - **Objectif :** Aider le secteur artistique
 - **Bénéficiaires 2009 :** (nombre non déterminé) ménages
@@ -7500,7 +7500,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 6 | 7 | 7 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p118-c01 -->
 - **Mission et programme :** Économie / Développement des entreprises et de l’emploi (P134)
 - **Objectif :** Orienter l’épargne vers le capital des PME
 - **Bénéficiaires 2009 :** 13 400 ménages
@@ -7520,7 +7520,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 121 | 130 | 132 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p118-c02 -->
 - **Mission et programme :** Économie / Développement des entreprises et de l’emploi (P134)
 - **Objectif :** Orienter l’épargne vers le capital des entreprises
 - **Bénéficiaires 2009 :** 12 700 ménages
@@ -7540,7 +7540,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 111 | 118 | 119 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p118-c03 -->
 - **Mission et programme :** Économie / Développement des entreprises et de l’emploi (P134)
 - **Objectif :** Orienter l’épargne des mandataires sociaux et des salariés vers le capital de leur entreprise
 - **Bénéficiaires 2009 :** 10 700 ménages
@@ -7560,7 +7560,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 2 | 5 | 10 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p118-c04 -->
 - **Mission et programme :** Économie / Développement des entreprises et de l’emploi (P134)
 - **Objectif :** Renforcer l’attractivité du territoire
 - **Bénéficiaires 2009 :** (nombre non déterminé) ménages
@@ -7582,7 +7582,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 22 | 24 | 24 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p118-c05 -->
 - **Mission et programme :** Solidarité, insertion et égalité des chances / Actions en faveur des familles vulnérables (P106)
 - **Objectif :** Aider les familles
 - **Bénéficiaires 2009 :** 92 700 ménages
@@ -7606,7 +7606,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 661 | 768 | 733 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p119-c01 -->
 - **Mission et programme :** Économie / Développement des entreprises et de l’emploi (P134)
 - **Objectif :** Orienter l’épargne vers le capital des PME
 - **Bénéficiaires 2009 :** 81 300 ménages
@@ -7626,7 +7626,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 51 | 70 | 70 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p119-c02 -->
 - **Mission et programme :** Sport, jeunesse et vie associative / Jeunesse et vie associative (P163)
 - **Objectif :** Aider les associations d’intérêt général
 - **Missions et programmes à titre subsidiaire :** Recherche et enseignement supérieur / Formations supérieures et recherche universitaire (P150)
@@ -7649,7 +7649,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | ε | ε | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p119-c03 -->
 - **Mission et programme :** Agriculture, pêche, alimentation, forêt et affaires rurales / Économie et développement durable de l’agriculture, de la pêche et des territoires (P154)
 - **Objectif :** Aider le secteur agricole
 - **Bénéficiaires 2009 :** (nombre non déterminé) ménages
@@ -7675,7 +7675,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 3 | 1 | - |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p120-c01 -->
 - **Mission et programme :** Ville et logement / Politique de la ville (P147)
 - **Objectif :** Aider certains espaces géographiques (Corse)
 - **Missions et programmes à titre subsidiaire :** Politique des territoires / Impulsion et coordination de la politique d’aménagement du territoire (P112)
@@ -7696,7 +7696,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 56 | 17 | - |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p120-c02 -->
 - **Mission et programme :** Économie / Développement des entreprises et de l’emploi (P134)
 - **Objectif :** Aider les entreprises récentes ou en difficultés
 - **Bénéficiaires 2009 :** 11 300 entreprises
@@ -7724,7 +7724,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 1 | 2 | 1 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p121-c01 -->
 - **Mission et programme :** Agriculture, pêche, alimentation, forêt et affaires rurales / Économie et développement durable de l’agriculture, de la pêche et des territoires (P154)
 - **Objectif :** Aider les coopératives du secteur agricole
 - **Bénéficiaires 2009 :** (nombre non déterminé) entreprises
@@ -7744,7 +7744,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 4 | 2 | 2 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p121-c02 -->
 - **Mission et programme :** Outre-mer / Conditions de vie outre-mer (P123)
 - **Objectif :** Aider certains espaces géographiques (Outre-mer)
 - **Bénéficiaires 2009 :** (nombre non déterminé) entreprises et ménages
@@ -7770,7 +7770,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 0 | 0 | 0 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p122-c01 -->
 - **Mission et programme :** Culture / Patrimoines (P175)
 - **Objectif :** Aider l’acquisition d’oeuvres par les institutions culturelles
 - **Bénéficiaires 2009 :** 0 ménages
@@ -7798,7 +7798,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p123-c01 -->
 - **Mission et programme :** Sport, jeunesse et vie associative / Jeunesse et vie associative (P163)
 - **Objectif :** Aider certains organismes publics et collectivités locales
 - **Missions et programmes à titre subsidiaire :** Ville et logement / Prévention de l’exclusion et insertion des personnes vulnérables (P177)
@@ -7817,7 +7817,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | ε | ε | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p123-c02 -->
 - **Mission et programme :** Culture / Patrimoines (P175)
 - **Objectif :** Aider les propriétaires à protéger le patrimoine culturel privé
 - **Bénéficiaires 2009 :** 8 ménages
@@ -7837,7 +7837,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p123-c03 -->
 - **Mission et programme :** Ville et logement / Développement et amélioration de l’offre de logement (P135)
 - **Objectif :** Aider le secteur immobilier
 - **Bénéficiaires 2009 :** (nombre non déterminé) entreprises et ménages
@@ -7855,7 +7855,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p123-c04 -->
 - **Mission et programme :** Anciens combattants, mémoire et liens avec la nation / Reconnaissance et réparation en faveur du monde combattant (P169)
 - **Objectif :** Aider la famille des victimes d’opérations militaires ou d’actes de terrorisme
 - **Bénéficiaires 2009 :** (nombre non déterminé) ménages
@@ -7877,7 +7877,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 25 | 25 | 25 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p124-c01 -->
 - **Mission et programme :** Agriculture, pêche, alimentation, forêt et affaires rurales / Forêt (P149)
 - **Objectif :** Aider le secteur sylvicole
 - **Bénéficiaires 2009 :** 1 600 ménages
@@ -7897,7 +7897,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 470 | 470 | 470 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p124-c02 -->
 - **Mission et programme :** Économie / Développement des entreprises et de l’emploi (P134)
 - **Objectif :** Favoriser les reprises d’entreprises
 - **Bénéficiaires 2009 :** (nombre non déterminé) entreprises et ménages
@@ -7917,7 +7917,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | ε | ε | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p124-c03 -->
 - **Mission et programme :** Écologie, développement et aménagement durables / Conduite et pilotage des politiques de l’écologie, de l’énergie, du développement durable et de la mer (P217)
 - **Objectif :** Aider les associations de protection de l’environnement ou des animaux
 - **Bénéficiaires 2009 :** (nombre non déterminé) ménages
@@ -7937,7 +7937,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 25 | 25 | 25 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p124-c04 -->
 - **Mission et programme :** Politique des territoires / Impulsion et coordination de la politique d’aménagement du territoire (P112)
 - **Objectif :** Aider certains espaces géographiques (Corse)
 - **Bénéficiaires 2009 :** (nombre non déterminé) ménages
@@ -7961,7 +7961,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | ε | ε | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p125-c01 -->
 - **Mission et programme :** Sport, jeunesse et vie associative / Jeunesse et vie associative (P163)
 - **Objectif :** Aider les organismes d’utilité publique
 - **Missions et programmes à titre subsidiaire :** Ville et logement / Prévention de l’exclusion et insertion des personnes vulnérables (P177)
@@ -7982,7 +7982,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | ε | ε | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p125-c02 -->
 - **Mission et programme :** Sécurité civile / Intervention des services opérationnels (P161)
 - **Objectif :** Aider les sapeurs-pompiers
 - **Bénéficiaires 2009 :** (nombre non déterminé) ménages
@@ -8002,7 +8002,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 1 | 1 | - |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p125-c03 -->
 - **Mission et programme :** Économie / Développement des entreprises et de l’emploi (P134)
 - **Objectif :** Favoriser les reprises ou créations d’entreprises
 - **Bénéficiaires 2009 :** (nombre non déterminé) ménages
@@ -8022,7 +8022,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 2 | 2 | 2 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p125-c04 -->
 - **Mission et programme :** Écologie, développement et aménagement durables / Urbanisme, paysages, eau et biodiversité (P113)
 - **Objectif :** Favoriser la transmission des biens situés dans les espaces naturels protégés
 - **Bénéficiaires 2009 :** (nombre non déterminé) ménages
@@ -8046,7 +8046,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 40 | 50 | 50 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p126-c01 -->
 - **Mission et programme :** Sport, jeunesse et vie associative / Jeunesse et vie associative (P163)
 - **Objectif :** Aider les organismes d’intérêt général
 - **Missions et programmes à titre subsidiaire :** Recherche et enseignement supérieur / Formations supérieures et recherche universitaire (P150)
@@ -8067,7 +8067,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | - | ε | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p126-c02 -->
 - **Mission et programme :** Sécurité / Police nationale (P176)
 - **Objectif :** Aider les familles des policiers, gendarmes et agents des douanes décédés
 - **Missions et programmes à titre subsidiaire :** Sécurité / Gendarmerie nationale (P152)
@@ -8090,7 +8090,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 85 | 75 | 75 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p126-c03 -->
 - **Mission et programme :** Solidarité, insertion et égalité des chances / Handicap et dépendance (P157)
 - **Objectif :** Aider les personnes handicapées
 - **Bénéficiaires 2009 :** 9 500 ménages
@@ -8110,7 +8110,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 1 | 1 | 1 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p126-c04 -->
 - **Mission et programme :** Économie / Développement des entreprises et de l’emploi (P134)
 - **Objectif :** Favoriser la transmission d’entreprises
 - **Bénéficiaires 2009 :** (nombre non déterminé) entreprises et ménages
@@ -8136,7 +8136,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | ε | ε | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p127-c01 -->
 - **Mission et programme :** Anciens combattants, mémoire et liens avec la nation / Reconnaissance et réparation en faveur du monde combattant (P169)
 - **Objectif :** Aider les anciens combattants
 - **Missions et programmes à titre subsidiaire :** Solidarité, insertion et égalité des chances / Handicap et dépendance (P157)
@@ -8159,7 +8159,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p127-c02 -->
 - **Mission et programme :** Santé / Protection maladie (P183)
 - **Objectif :** Aider les personnes victimes d’accidents et de maladies
 - **Bénéficiaires 2009 :** (nombre non déterminé) ménages
@@ -8185,7 +8185,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | ε | ε | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p128-c01 -->
 - **Mission et programme :** Ville et logement / Développement et amélioration de l’offre de logement (P135)
 - **Objectif :** Aider le secteur immobilier social
 - **Bénéficiaires 2009 :** (nombre non déterminé) ménages
@@ -8205,7 +8205,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p128-c02 -->
 - **Mission et programme :** Économie / Stratégie économique et fiscale (P305)
 - **Objectif :** Favoriser les dons aux organismes d’intérêt général
 - **Missions et programmes à titre subsidiaire :** Ville et logement / Prévention de l’exclusion et insertion des personnes vulnérables (P177)
@@ -8226,7 +8226,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 10 | 10 | 10 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p128-c03 -->
 - **Mission et programme :** Écologie, développement et aménagement durables / Urbanisme, paysages, eau et biodiversité (P113)
 - **Objectif :** Inciter les collectivités locales à participer au financement de l’aménagement des territoires
 - **Bénéficiaires 2009 :** (nombre non déterminé) entreprises
@@ -8250,7 +8250,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 5 | 5 | 5 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p129-c01 -->
 - **Mission et programme :** Économie / Développement des entreprises et de l’emploi (P134)
 - **Objectif :** Orienter l’épargne vers le capital-risque
 - **Bénéficiaires 2009 :** (nombre non déterminé) entreprises et ménages
@@ -8270,7 +8270,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 5 | 5 | 5 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p129-c02 -->
 - **Mission et programme :** Politique des territoires / Impulsion et coordination de la politique d’aménagement du territoire (P112)
 - **Objectif :** Aider certains espaces géographiques
 - **Bénéficiaires 2009 :** (nombre non déterminé) entreprises
@@ -8290,7 +8290,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | ε | ε | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p129-c03 -->
 - **Mission et programme :** Ville et logement / Développement et amélioration de l’offre de logement (P135)
 - **Objectif :** Aider le secteur immobilier social
 - **Bénéficiaires 2009 :** (nombre non déterminé) entreprises
@@ -8310,7 +8310,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 2 | 2 | 2 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p129-c04 -->
 - **Mission et programme :** Agriculture, pêche, alimentation, forêt et affaires rurales / Économie et développement durable de l’agriculture, de la pêche et des territoires (P154)
 - **Objectif :** Aider le secteur agricole
 - **Bénéficiaires 2009 :** 12 000 entreprises
@@ -8330,7 +8330,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | ε | ε | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p129-c05 -->
 - **Mission et programme :** Sport, jeunesse et vie associative / Jeunesse et vie associative (P163)
 - **Objectif :** Aider les organismes d’intérêt général ayant une vocation humanitaire, d’assistance ou de bienfaisance
 - **Missions et programmes à titre subsidiaire :** Ville et logement / Prévention de l’exclusion et insertion des personnes vulnérables (P177)
@@ -8355,7 +8355,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | ε | ε | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p130-c01 -->
 - **Mission et programme :** Économie / Développement des entreprises et de l’emploi (P134)
 - **Objectif :** Favoriser la transmission d’entreprises
 - **Bénéficiaires 2009 :** 20 entreprises
@@ -8375,7 +8375,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 15 | 15 | 15 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p130-c02 -->
 - **Mission et programme :** Économie / Développement des entreprises et de l’emploi (P134)
 - **Objectif :** Favoriser la transmission d’entreprises
 - **Bénéficiaires 2009 :** (nombre non déterminé) entreprises et ménages
@@ -8401,7 +8401,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | ε | ε | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p131-c01 -->
 - **Mission et programme :** Politique des territoires / Impulsion et coordination de la politique d’aménagement du territoire (P112)
 - **Objectif :** Aider certains espaces géographiques (Corse)
 - **Bénéficiaires 2009 :** (nombre non déterminé) ménages
@@ -8427,7 +8427,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | ε | ε | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p132-c01 -->
 - **Mission et programme :** Politique des territoires / Impulsion et coordination de la politique d’aménagement du territoire (P112)
 - **Objectif :** Aider certains espaces géographiques (Corse)
 - **Bénéficiaires 2009 :** (nombre non déterminé) ménages
@@ -8447,7 +8447,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | ε | ε | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p132-c02 -->
 - **Mission et programme :** Ville et logement / Développement et amélioration de l’offre de logement (P135)
 - **Objectif :** Favoriser la réorganisation des copropriétés
 - **Bénéficiaires 2009 :** (nombre non déterminé) ménages
@@ -8467,7 +8467,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 5 | 5 | 5 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p132-c03 -->
 - **Mission et programme :** Économie / Stratégie économique et fiscale (P305)
 - **Objectif :** Aider les personnes divorcées
 - **Bénéficiaires 2009 :** (nombre non déterminé) ménages
@@ -8493,7 +8493,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | nc | nc | - |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p133-c01 -->
 - **Mission et programme :** Santé / Protection maladie (P183)
 - **Objectif :** Divers
 - **Bénéficiaires 2009 :** (nombre non déterminé) entreprises et ménages
@@ -8511,7 +8511,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 2 100 | 2 200 | - |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p133-c02 -->
 - **Mission et programme :** Santé / Protection maladie (P183)
 - **Objectif :** Orienter vers certains produits d’assurance maladie complémentaire
 - **Bénéficiaires 2009 :** 780 entreprises et ménages
@@ -8539,7 +8539,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p134-c01 -->
 - **Mission et programme :** Économie / Développement des entreprises et de l’emploi (P134)
 - **Objectif :** Favoriser les échanges d’actifs au sein de groupes de sociétés
 - **Bénéficiaires 2009 :** (nombre non déterminé) entreprises
@@ -8557,7 +8557,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 1 | 1 | 1 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p134-c02 -->
 - **Mission et programme :** Économie / Développement des entreprises et de l’emploi (P134)
 - **Objectif :** Favoriser les échanges d’actifs au sein de groupes de sociétés
 - **Bénéficiaires 2009 :** (nombre non déterminé) entreprises
@@ -8579,7 +8579,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | ε | ε | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p134-c03 -->
 - **Mission et programme :** Ville et logement / Développement et amélioration de l’offre de logement (P135)
 - **Objectif :** Aider le secteur immobilier
 - **Bénéficiaires 2009 :** (nombre non déterminé) entreprises
@@ -8599,7 +8599,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | ε | ε | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p134-c04 -->
 - **Mission et programme :** Économie / Développement des entreprises et de l’emploi (P134)
 - **Objectif :** Aider certaines sociétés mutualistes ou coopératives
 - **Bénéficiaires 2009 :** (nombre non déterminé) entreprises
@@ -8625,7 +8625,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 20 | 20 | 20 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p136-c01 -->
 - **Mission et programme :** Culture / Patrimoines (P175)
 - **Objectif :** Aider l’acquisition d’oeuvres par les institutions culturelles
 - **Bénéficiaires 2009 :** (nombre non déterminé) ménages
@@ -8653,7 +8653,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p137-c01 -->
 - **Mission et programme :** Économie / Développement des entreprises et de l’emploi (P134)
 - **Objectif :** Favoriser l’exploitation et l’exploration des ressources naturelles du plateau continental
 - **Bénéficiaires 2009 :** (nombre non déterminé) entreprises
@@ -8671,7 +8671,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 1 | 1 | 1 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p137-c02 -->
 - **Mission et programme :** Culture / Patrimoines (P175)
 - **Objectif :** Aider l’acquisition d’oeuvres par les institutions culturelles
 - **Bénéficiaires 2009 :** (nombre non déterminé) entreprises
@@ -8697,7 +8697,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | ε | ε | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p138-c01 -->
 - **Mission et programme :** Outre-mer / Conditions de vie outre-mer (P123)
 - **Objectif :** Aider certains espaces géographiques (Outre-mer)
 - **Bénéficiaires 2009 :** 130 entreprises
@@ -8717,7 +8717,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 65 | 65 | 65 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p138-c02 -->
 - **Mission et programme :** Outre-mer / Emploi outre-mer (P138)
 - **Objectif :** Aider certains espaces géographiques (Outre-mer)
 - **Bénéficiaires 2009 :** (nombre non déterminé) entreprises
@@ -8737,7 +8737,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 1 090 | 1 090 | 1 090 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p138-c03 -->
 - **Mission et programme :** Outre-mer / Conditions de vie outre-mer (P123)
 - **Objectif :** Aider certains espaces géographiques (Outre-mer)
 - **Bénéficiaires 2009 :** 62 000 entreprises
@@ -8757,7 +8757,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 160 | 100 | 100 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p138-c04 -->
 - **Mission et programme :** Outre-mer / Emploi outre-mer (P138)
 - **Objectif :** Aider certains espaces géographiques (Outre-mer)
 - **Bénéficiaires 2009 :** (nombre non déterminé) entreprises
@@ -8785,7 +8785,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 15 | 6 | - |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p139-c01 -->
 - **Mission et programme :** Ville et logement / Développement et amélioration de l’offre de logement (P135)
 - **Objectif :** Aider le secteur immobilier social
 - **Bénéficiaires 2009 :** 150 entreprises
@@ -8805,7 +8805,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p139-c02 -->
 - **Mission et programme :** Écologie, développement et aménagement durables / Urbanisme, paysages, eau et biodiversité (P113)
 - **Objectif :** Aider le secteur immobilier public
 - **Bénéficiaires 2009 :** (nombre non déterminé) entreprises
@@ -8823,7 +8823,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 70 | 70 | 70 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p139-c03 -->
 - **Mission et programme :** Travail et emploi / Accès et retour à l’emploi (P102)
 - **Objectif :** Aider les associations conventionnées à but non lucratif
 - **Missions et programmes à titre subsidiaire :** Ville et logement / Prévention de l’exclusion et insertion des personnes vulnérables (P177)
@@ -8848,7 +8848,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 600 | 650 | 700 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p140-c01 -->
 - **Mission et programme :** Travail et emploi / Accompagnement des mutations économiques et développement de l’emploi (P103)
 - **Objectif :** Développer les emplois de service à la personne
 - **Missions et programmes à titre subsidiaire :** Solidarité, insertion et égalité des chances / Actions en faveur des familles vulnérables (P106) ; Solidarité, insertion et égalité des chances / Handicap et dépendance (P157)
@@ -8869,7 +8869,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 2 | 2 | 1 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p140-c02 -->
 - **Mission et programme :** Travail et emploi / Accompagnement des mutations économiques et développement de l’emploi (P103)
 - **Objectif :** Aider la garde des jeunes enfants
 - **Missions et programmes à titre subsidiaire :** Solidarité, insertion et égalité des chances / Actions en faveur des familles vulnérables (P106) ; Solidarité, insertion et égalité des chances / Égalité entre les hommes et les femmes (P137)
@@ -8892,7 +8892,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 5 | 5 | 5 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p140-c03 -->
 - **Mission et programme :** Politique des territoires / Impulsion et coordination de la politique d’aménagement du territoire (P112)
 - **Objectif :** Aider certains espaces géographiques (Corse)
 - **Bénéficiaires 2009 :** (nombre non déterminé) entreprises
@@ -8912,7 +8912,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 0 | 0 | 0 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p140-c04 -->
 - **Mission et programme :** Politique des territoires / Impulsion et coordination de la politique d’aménagement du territoire (P112)
 - **Objectif :** Aider certains espaces géographiques
 - **Bénéficiaires 2009 :** 0 entreprises
@@ -8936,7 +8936,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 1 | 1 | 1 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p141-c01 -->
 - **Mission et programme :** Sport, jeunesse et vie associative / Jeunesse et vie associative (P163)
 - **Objectif :** Aider les collectivités locales et les organismes à but non lucratif
 - **Missions et programmes à titre subsidiaire :** Médias, livre et industries culturelles / Presse, livre et industries culturelles (P180)
@@ -8957,7 +8957,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 10 | 10 | 10 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p141-c02 -->
 - **Mission et programme :** Agriculture, pêche, alimentation, forêt et affaires rurales / Économie et développement durable de l’agriculture, de la pêche et des territoires (P154)
 - **Objectif :** Aider le secteur piscicole
 - **Bénéficiaires 2009 :** (nombre non déterminé) entreprises
@@ -8985,7 +8985,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 950 | 1 000 | 1 050 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p142-c01 -->
 - **Mission et programme :** Solidarité, insertion et égalité des chances / Handicap et dépendance (P157)
 - **Objectif :** Aider les personnes handicapées
 - **Bénéficiaires 2009 :** (nombre non déterminé) entreprises
@@ -9005,7 +9005,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 100 | 100 | 100 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p142-c02 -->
 - **Mission et programme :** Ville et logement / Développement et amélioration de l’offre de logement (P135)
 - **Objectif :** Aider le secteur immobilier social
 - **Bénéficiaires 2009 :** (nombre non déterminé) entreprises
@@ -9025,7 +9025,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 890 | 900 | 930 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p142-c03 -->
 - **Mission et programme :** Économie / Tourisme (P223)
 - **Objectif :** Aider le secteur hôtelier
 - **Bénéficiaires 2009 :** 33 000 entreprises
@@ -9046,7 +9046,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 160 | 170 | 170 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p142-c04 -->
 - **Mission et programme :** Économie / Tourisme (P223)
 - **Objectif :** Aider le secteur hôtelier (camping)
 - **Bénéficiaires 2009 :** 8 000 entreprises
@@ -9070,7 +9070,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 860 | 870 | 900 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p143-c01 -->
 - **Mission et programme :** Travail et emploi / Amélioration de la qualité de l’emploi et des relations du travail (P111)
 - **Objectif :** Aider le secteur de la restauration collective
 - **Missions et programmes à titre subsidiaire :** Enseignement scolaire / Vie de l’élève (P230) ; Recherche et enseignement supérieur / Vie étudiante (P231)
@@ -9091,7 +9091,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 40 | 40 | 40 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p143-c02 -->
 - **Mission et programme :** Santé / Prévention, sécurité sanitaire et offre de soins (P204)
 - **Objectif :** Aider le secteur thermal
 - **Bénéficiaires 2009 :** (nombre non déterminé) entreprises
@@ -9111,7 +9111,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 40 | 40 | 40 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p143-c03 -->
 - **Mission et programme :** Justice / Accès au droit et à la justice (P101)
 - **Objectif :** Aider le secteur du conseil juridique aux personnes modestes
 - **Bénéficiaires 2009 :** (nombre non déterminé) entreprises
@@ -9131,7 +9131,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 1 000 | 1 000 | 900 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p143-c04 -->
 - **Mission et programme :** Ville et logement / Développement et amélioration de l’offre de logement (P135)
 - **Objectif :** Aider le secteur immobilier social
 - **Bénéficiaires 2009 :** (nombre non déterminé) entreprises
@@ -9155,7 +9155,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 70 | 70 | 70 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p144-c01 -->
 - **Mission et programme :** Agriculture, pêche, alimentation, forêt et affaires rurales / Économie et développement durable de l’agriculture, de la pêche et des territoires (P154)
 - **Objectif :** Aider le secteur agricole
 - **Bénéficiaires 2009 :** (nombre non déterminé) entreprises
@@ -9175,7 +9175,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 5 150 | 5 050 | 5 050 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p144-c02 -->
 - **Mission et programme :** Ville et logement / Développement et amélioration de l’offre de logement (P135)
 - **Objectif :** Aider à l’amélioration du logement
 - **Bénéficiaires 2009 :** 300 000 entreprises
@@ -9195,7 +9195,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 110 | 110 | 120 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p144-c03 -->
 - **Mission et programme :** Travail et emploi / Accompagnement des mutations économiques et développement de l’emploi (P103)
 - **Objectif :** Développer les emplois de service à la personne
 - **Missions et programmes à titre subsidiaire :** Solidarité, insertion et égalité des chances / Actions en faveur des familles vulnérables (P106) ; Solidarité, insertion et égalité des chances / Handicap et dépendance (P157)
@@ -9216,7 +9216,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 3 | 3 | 3 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p144-c04 -->
 - **Mission et programme :** Agriculture, pêche, alimentation, forêt et affaires rurales / Forêt (P149)
 - **Objectif :** Aider le secteur sylvicole
 - **Bénéficiaires 2009 :** (nombre non déterminé) entreprises
@@ -9236,7 +9236,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 90 | 95 | 100 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p144-c05 -->
 - **Mission et programme :** Ville et logement / Politique de la ville (P147)
 - **Objectif :** Aider certains espaces géographiques (urbains)
 - **Bénéficiaires 2009 :** (nombre non déterminé) entreprises
@@ -9260,7 +9260,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 25 | 25 | 25 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p145-c01 -->
 - **Mission et programme :** Écologie, développement et aménagement durables / Énergie, climat et après-mines (P174)
 - **Objectif :** Augmenter la part des énergies renouvelables dans la consommation
 - **Bénéficiaires 2009 :** (nombre non déterminé) entreprises
@@ -9280,7 +9280,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 390 | 390 | 390 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p145-c02 -->
 - **Mission et programme :** Solidarité, insertion et égalité des chances / Handicap et dépendance (P157)
 - **Objectif :** Aider les personnes âgées, modestes ou handicapées
 - **Bénéficiaires 2009 :** 2 400 entreprises
@@ -9300,7 +9300,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 15 | 15 | 15 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p145-c03 -->
 - **Mission et programme :** Relations avec les collectivités territoriales / Concours financiers aux communes et groupements de communes (P119)
 - **Objectif :** Favoriser l’externalisation des prestations de déneigement
 - **Bénéficiaires 2009 :** (nombre non déterminé) entreprises
@@ -9320,7 +9320,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 1 275 | 3 130 | 3 130 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p145-c04 -->
 - **Mission et programme :** Économie / Développement des entreprises et de l’emploi (P134)
 - **Objectif :** Favoriser l’emploi dans le secteur de la restauration
 - **Bénéficiaires 2009 :** (nombre non déterminé) entreprises
@@ -9342,7 +9342,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 55 | 55 | 55 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p145-c05 -->
 - **Mission et programme :** Culture / Création (P131)
 - **Objectif :** Aider le secteur artistique (spectacles)
 - **Bénéficiaires 2009 :** 1 700 entreprises
@@ -9366,7 +9366,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 4 | 4 | 4 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p146-c01 -->
 - **Mission et programme :** Agriculture, pêche, alimentation, forêt et affaires rurales / Économie et développement durable de l’agriculture, de la pêche et des territoires (P154)
 - **Objectif :** Aider le secteur agricole
 - **Bénéficiaires 2009 :** 3 000 entreprises
@@ -9386,7 +9386,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 1 130 | 1 150 | 1 170 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p146-c02 -->
 - **Mission et programme :** Santé / Prévention, sécurité sanitaire et offre de soins (P204)
 - **Objectif :** Proposer des médicaments à faibles coûts
 - **Bénéficiaires 2009 :** 24 000 entreprises
@@ -9406,7 +9406,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 190 | 190 | 190 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p146-c03 -->
 - **Mission et programme :** Médias, livre et industries culturelles / Presse, livre et industries culturelles (P180)
 - **Objectif :** Aider le secteur de la presse
 - **Bénéficiaires 2009 :** 2 000 entreprises
@@ -9426,7 +9426,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 185 | 185 | 185 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p146-c04 -->
 - **Mission et programme :** Politique des territoires / Impulsion et coordination de la politique d’aménagement du territoire (P112)
 - **Objectif :** Aider certains espaces géographiques (Corse)
 - **Bénéficiaires 2009 :** 23 000 entreprises
@@ -9446,7 +9446,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 1 | 5 | 5 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p146-c05 -->
 - **Mission et programme :** Outre-mer / Conditions de vie outre-mer (P123)
 - **Objectif :** Aider certains espaces géographiques (Outre-mer)
 - **Bénéficiaires 2009 :** (nombre non déterminé) entreprises
@@ -9472,7 +9472,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 8 | 8 | 8 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p147-c01 -->
 - **Mission et programme :** Justice / Accès au droit et à la justice (P101)
 - **Objectif :** Aider le secteur du conseil juridique
 - **Bénéficiaires 2009 :** (nombre non déterminé) entreprises
@@ -9492,7 +9492,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 6 | 6 | 6 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p147-c02 -->
 - **Mission et programme :** Culture / Création (P131)
 - **Objectif :** Aider le secteur artistique
 - **Bénéficiaires 2009 :** 6 000 entreprises
@@ -9512,7 +9512,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | ε | ε | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p147-c03 -->
 - **Mission et programme :** Sport, jeunesse et vie associative / Jeunesse et vie associative (P163)
 - **Objectif :** Aider les organismes sans but lucratif
 - **Missions et programmes à titre subsidiaire :** Ville et logement / Prévention de l’exclusion et insertion des personnes vulnérables (P177)
@@ -9533,7 +9533,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 160 | 165 | 170 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p147-c04 -->
 - **Mission et programme :** Avances à l’audiovisuel public / France Télévisions (P841)
 - **Objectif :** Aider le secteur audiovisuel public
 - **Missions et programmes à titre subsidiaire :** Avances à l’audiovisuel public / Radio France (P843) ; Avances à l’audiovisuel public / Institut national de l’audiovisuel (P845)
@@ -9564,7 +9564,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 15 | 26 | 26 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p148-c01 -->
 - **Mission et programme :** Écologie, développement et aménagement durables / Infrastructures et services de transports (P203)
 - **Objectif :** Aider le secteur des taxis
 - **Missions et programmes à titre subsidiaire :** Écologie, développement et aménagement durables / Énergie, climat et après-mines (P174)
@@ -9585,7 +9585,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | ε | ε | - |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p148-c02 -->
 - **Mission et programme :** Politique des territoires / Impulsion et coordination de la politique d’aménagement du territoire (P112)
 - **Objectif :** Aider certains commerçants
 - **Bénéficiaires 2009 :** 350 entreprises
@@ -9605,7 +9605,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 546 | 360 | 196 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p148-c03 -->
 - **Mission et programme :** Agriculture, pêche, alimentation, forêt et affaires rurales / Économie et développement durable de l’agriculture, de la pêche et des territoires (P154)
 - **Objectif :** Aider le secteur agricole à produire des agrocarburants
 - **Bénéficiaires 2009 :** 52 entreprises
@@ -9630,7 +9630,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 10 | 10 | 7 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p149-c01 -->
 - **Mission et programme :** Écologie, développement et aménagement durables / Énergie, climat et après-mines (P174)
 - **Objectif :** Favoriser les économies d’énergie
 - **Bénéficiaires 2009 :** (nombre non déterminé) entreprises
@@ -9650,7 +9650,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | ε | ε | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p149-c02 -->
 - **Mission et programme :** Agriculture, pêche, alimentation, forêt et affaires rurales / Économie et développement durable de l’agriculture, de la pêche et des territoires (P154)
 - **Objectif :** Aider les secteurs agricole et piscicole
 - **Bénéficiaires 2009 :** (nombre non déterminé) entreprises
@@ -9670,7 +9670,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 3 | 3 | 3 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p149-c03 -->
 - **Mission et programme :** Écologie, développement et aménagement durables / Énergie, climat et après-mines (P174)
 - **Objectif :** Aider le secteur énergétique - biomase
 - **Bénéficiaires 2009 :** (nombre non déterminé) entreprises
@@ -9690,7 +9690,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 2 | 2 | 2 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p149-c04 -->
 - **Mission et programme :** Écologie, développement et aménagement durables / Énergie, climat et après-mines (P174)
 - **Objectif :** Aider le secteur énergétique gazier
 - **Bénéficiaires 2009 :** 2 entreprises
@@ -9714,7 +9714,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 237 | 245 | 253 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p150-c01 -->
 - **Mission et programme :** Écologie, développement et aménagement durables / Énergie, climat et après-mines (P174)
 - **Objectif :** Eviter des distorsions de traitement entre les particuliers en habitat individuel, utilisateurs directs du gaz naturel, et les particuliers en habitat collectif alimentés par un réseau de chaleur
 - **Bénéficiaires 2009 :** (nombre non déterminé) ménages
@@ -9736,7 +9736,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 1 100 | 1 100 | 1 100 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p150-c02 -->
 - **Mission et programme :** Agriculture, pêche, alimentation, forêt et affaires rurales / Économie et développement durable de l’agriculture, de la pêche et des territoires (P154)
 - **Objectif :** Aider les secteurs agricole et piscicole
 - **Bénéficiaires 2009 :** (nombre non déterminé) entreprises
@@ -9756,7 +9756,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 6 | 6 | 6 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p150-c03 -->
 - **Mission et programme :** Écologie, développement et aménagement durables / Énergie, climat et après-mines (P174)
 - **Objectif :** Favoriser les économies d’énergie
 - **Bénéficiaires 2009 :** (nombre non déterminé) entreprises
@@ -9776,7 +9776,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | ε | ε | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p150-c04 -->
 - **Mission et programme :** Écologie, développement et aménagement durables / Infrastructures et services de transports (P203)
 - **Objectif :** Favoriser les économies d’énergie
 - **Bénéficiaires 2009 :** (nombre non déterminé) entreprises
@@ -9800,7 +9800,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | ε | ε | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p151-c01 -->
 - **Mission et programme :** Écologie, développement et aménagement durables / Énergie, climat et après-mines (P174)
 - **Objectif :** Favoriser les économies d’énergie
 - **Bénéficiaires 2009 :** (nombre non déterminé) entreprises
@@ -9820,7 +9820,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 9 | 9 | 9 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p151-c02 -->
 - **Mission et programme :** Écologie, développement et aménagement durables / Énergie, climat et après-mines (P174)
 - **Objectif :** Aider le développement du carburant-gaz
 - **Bénéficiaires 2009 :** (nombre non déterminé) entreprises et ménages
@@ -9840,7 +9840,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 41 | 41 | 41 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p151-c03 -->
 - **Mission et programme :** Écologie, développement et aménagement durables / Énergie, climat et après-mines (P174)
 - **Objectif :** Aider le développement du gaz de pétrole liquéfié
 - **Bénéficiaires 2009 :** (nombre non déterminé) entreprises et ménages
@@ -9860,7 +9860,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | - | 75 | 75 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p151-c04 -->
 - **Mission et programme :** Écologie, développement et aménagement durables / Infrastructures et services de transports (P203)
 - **Objectif :** Aider le secteur agricole et le secteur du bâtiment et travaux publics
 - **Bénéficiaires 2009 :** 0 entreprises
@@ -9882,7 +9882,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 1 | 1 | 1 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p151-c05 -->
 - **Mission et programme :** Politique des territoires / Impulsion et coordination de la politique d’aménagement du territoire (P112)
 - **Objectif :** Aider certains espaces géographiques (Corse)
 - **Bénéficiaires 2009 :** 90 000 entreprises et ménages
@@ -9908,7 +9908,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 99 | 99 | 99 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p152-c01 -->
 - **Mission et programme :** Outre-mer / Conditions de vie outre-mer (P123)
 - **Objectif :** Aider certains espaces géographiques (Outre-mer)
 - **Bénéficiaires 2009 :** (nombre non déterminé) entreprises
@@ -9928,7 +9928,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | ε | ε | - |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p152-c02 -->
 - **Mission et programme :** Écologie, développement et aménagement durables / Énergie, climat et après-mines (P174)
 - **Objectif :** Aider les entreprises d’enlèvement des ordures ou de transport public
 - **Bénéficiaires 2009 :** (nombre non déterminé) entreprises
@@ -9948,7 +9948,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 288 | 308 | 300 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p152-c03 -->
 - **Mission et programme :** Écologie, développement et aménagement durables / Infrastructures et services de transports (P203)
 - **Objectif :** Aider le secteur du transport routier
 - **Bénéficiaires 2009 :** 25 000 entreprises
@@ -9968,7 +9968,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 26 | 26 | 26 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p152-c04 -->
 - **Mission et programme :** Écologie, développement et aménagement durables / Infrastructures et services de transports (P203)
 - **Objectif :** Aider les entreprises de transport public
 - **Bénéficiaires 2009 :** 1 507 entreprises
@@ -9992,7 +9992,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 101 | 150 | - |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p153-c01 -->
 - **Mission et programme :** Agriculture, pêche, alimentation, forêt et affaires rurales / Économie et développement durable de l’agriculture, de la pêche et des territoires (P154)
 - **Objectif :** Aider le secteur agricole
 - **Bénéficiaires 2009 :** 240 000 entreprises
@@ -10012,7 +10012,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | ε | ε | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p153-c02 -->
 - **Mission et programme :** Agriculture, pêche, alimentation, forêt et affaires rurales / Économie et développement durable de l’agriculture, de la pêche et des territoires (P154)
 - **Objectif :** Aider le secteur agricole
 - **Bénéficiaires 2009 :** 3 entreprises
@@ -10042,7 +10042,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p154-c01 -->
 - **Mission et programme :** Santé / Prévention, sécurité sanitaire et offre de soins (P204)
 - **Objectif :** Favoriser les dons aux organismes d’utilité publique
 - **Missions et programmes à titre subsidiaire :** Sport, jeunesse et vie associative / Jeunesse et vie associative (P163)
@@ -10063,7 +10063,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | ε | ε | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p154-c02 -->
 - **Mission et programme :** Médias, livre et industries culturelles / Contribution à l’audiovisuel et à la diversité radiophonique (P313)
 - **Objectif :** Aider le secteur audiovisuel (production)
 - **Bénéficiaires 2009 :** (nombre non déterminé) entreprises
@@ -10083,7 +10083,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | ε | ε | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p154-c03 -->
 - **Mission et programme :** Médias, livre et industries culturelles / Contribution à l’audiovisuel et à la diversité radiophonique (P313)
 - **Objectif :** Aider le secteur audiovisuel (production)
 - **Bénéficiaires 2009 :** (nombre non déterminé) entreprises
@@ -10109,7 +10109,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 5 | 5 | 5 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p155-c01 -->
 - **Mission et programme :** Outre-mer / Emploi outre-mer (P138)
 - **Objectif :** Aider certains espaces géographiques (Outre-mer)
 - **Bénéficiaires 2009 :** (nombre non déterminé) entreprises
@@ -10135,7 +10135,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 414 | 471 | 487 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p156-c01 -->
 - **Mission et programme :** Avances à l’audiovisuel public / France Télévisions (P841)
 - **Objectif :** Favoriser l’accès des personnes modestes à la télévision
 - **Bénéficiaires 2009 :** 3 583 000 ménages
@@ -10155,7 +10155,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 66 | 58 | 51 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p156-c02 -->
 - **Mission et programme :** Avances à l’audiovisuel public / France Télévisions (P841)
 - **Objectif :** Favoriser l’accès des personnes modestes à la télévision
 - **Bénéficiaires 2009 :** 564 000 ménages
@@ -10175,7 +10175,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 69 | 32 | 32 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p156-c03 -->
 - **Mission et programme :** Avances à l’audiovisuel public / France Télévisions (P841)
 - **Objectif :** Assurer la transition entre le RMI et le RSA
 - **Bénéficiaires 2009 :** 584 000 ménages
@@ -10201,7 +10201,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 14 | 14 | - |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p157-c01 -->
 - **Mission et programme :** Économie / Développement des entreprises et de l’emploi (P134)
 - **Objectif :** Aider les entreprises de divers secteurs
 - **Bénéficiaires 2009 :** 4 750 entreprises
@@ -10221,7 +10221,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | ε | ε | - |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p157-c02 -->
 - **Mission et programme :** Ville et logement / Politique de la ville (P147)
 - **Objectif :** Aider certains espaces géographiques (espaces urbains)
 - **Bénéficiaires 2009 :** 193 entreprises
@@ -10247,7 +10247,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | - | ε | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p158-c01 -->
 - **Mission et programme :** Solidarité, insertion et égalité des chances / Handicap et dépendance (P157)
 - **Objectif :** Aider les personnes handicapées
 - **Bénéficiaires 2009 :** 0 ménages
@@ -10277,7 +10277,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | - | - | 8 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p159-c01 -->
 - **Mission et programme :** Politique des territoires / Impulsion et coordination de la politique d’aménagement du territoire (P112)
 - **Objectif :** Aider certains espaces géographiques (espaces ruraux)
 - **Bénéficiaires 2009 :** 0 entreprises
@@ -10297,7 +10297,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | - | - | 5 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p159-c02 -->
 - **Mission et programme :** Ville et logement / Politique de la ville (P147)
 - **Objectif :** Aider certains espaces géographiques (espaces urbains)
 - **Bénéficiaires 2009 :** 0 entreprises
@@ -10317,7 +10317,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | - | - | 5 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p159-c03 -->
 - **Mission et programme :** Politique des territoires / Impulsion et coordination de la politique d’aménagement du territoire (P112)
 - **Objectif :** Aider certains espaces géographiques (Corse)
 - **Bénéficiaires 2009 :** 0 entreprises
@@ -10337,7 +10337,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | - | - | 15 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p159-c04 -->
 - **Mission et programme :** Ville et logement / Politique de la ville (P147)
 - **Objectif :** Aider certains espaces géographiques (urbains)
 - **Bénéficiaires 2009 :** 0 entreprises
@@ -10361,7 +10361,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | - | - | 13 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p160-c01 -->
 - **Mission et programme :** Ville et logement / Politique de la ville (P147)
 - **Objectif :** Aider certains espaces géographiques (urbains)
 - **Bénéficiaires 2009 :** 0 entreprises
@@ -10381,7 +10381,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | - | - | 20 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p160-c02 -->
 - **Mission et programme :** Ville et logement / Politique de la ville (P147)
 - **Objectif :** Aider certains espaces géographiques (urbains)
 - **Bénéficiaires 2009 :** 0 entreprises
@@ -10401,7 +10401,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | - | - | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p160-c03 -->
 - **Mission et programme :** Outre-mer / Conditions de vie outre-mer (P123)
 - **Objectif :** Aider certains espaces géographiques (Outre-mer)
 - **Bénéficiaires 2009 :** 0 entreprises
@@ -10419,7 +10419,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | - | - | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p160-c04 -->
 - **Mission et programme :** Politique des territoires / Impulsion et coordination de la politique d’aménagement du territoire (P112)
 - **Objectif :** Aider certains espaces géographiques (Corse)
 - **Bénéficiaires 2009 :** 0 entreprises
@@ -10447,7 +10447,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 255 | 244 | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p161-c01 -->
 - **Mission et programme :** Solidarité, insertion et égalité des chances / Handicap et dépendance (P157)
 - **Objectif :** Aider les personnes âgées ou modestes
 - **Bénéficiaires 2009 :** 1 200 000 ménages
@@ -10467,7 +10467,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 4 | 8 | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p161-c02 -->
 - **Mission et programme :** Ville et logement / Développement et amélioration de l’offre de logement (P135)
 - **Objectif :** Aider le secteur immobilier social
 - **Bénéficiaires 2009 :** 1 200 000 ménages
@@ -10487,7 +10487,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 3 | 3 | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p161-c03 -->
 - **Mission et programme :** Ville et logement / Politique de la ville (P147)
 - **Objectif :** Aider certains espaces géographiques (urbains)
 - **Bénéficiaires 2009 :** 3 200 entreprises et ménages
@@ -10507,7 +10507,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 2 | 3 | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p161-c04 -->
 - **Mission et programme :** Ville et logement / Politique de la ville (P147)
 - **Objectif :** Aider certains espaces géographiques (urbains)
 - **Bénéficiaires 2009 :** 2 100 entreprises et ménages
@@ -10531,7 +10531,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | ε | - | - |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p162-c01 -->
 - **Mission et programme :** Agriculture, pêche, alimentation, forêt et affaires rurales / Économie et développement durable de l’agriculture, de la pêche et des territoires (P154)
 - **Objectif :** Aider le secteur équestre
 - **Bénéficiaires 2009 :** (nombre non déterminé) entreprises
@@ -10551,7 +10551,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 81 | 78 | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p162-c02 -->
 - **Mission et programme :** Ville et logement / Politique de la ville (P147)
 - **Objectif :** Aider certains espaces géographiques (espaces urbains)
 - **Bénéficiaires 2009 :** 1 100 000 entreprises
@@ -10571,7 +10571,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 0 | 0 | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p162-c03 -->
 - **Mission et programme :** Outre-mer / Conditions de vie outre-mer (P123)
 - **Objectif :** Aider certains espaces géographiques (Outre-mer)
 - **Bénéficiaires 2009 :** 0 entreprises et ménages
@@ -10591,7 +10591,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 4 | 3 | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p162-c04 -->
 - **Mission et programme :** Ville et logement / Politique de la ville (P147)
 - **Objectif :** Aider certains espaces géographiques (urbains)
 - **Bénéficiaires 2009 :** 2 500 entreprises et ménages
@@ -10611,7 +10611,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 70 | 70 | 70 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p162-c05 -->
 - **Mission et programme :** Outre-mer / Conditions de vie outre-mer (P123)
 - **Objectif :** Aider certains espaces géographiques (Outre-mer)
 - **Bénéficiaires 2009 :** (nombre non déterminé) entreprises
@@ -10637,7 +10637,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 70 | 70 | 70 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p163-c01 -->
 - **Mission et programme :** Solidarité, insertion et égalité des chances / Handicap et dépendance (P157)
 - **Objectif :** Aider les personnes âgées et modestes
 - **Bénéficiaires 2009 :** 500 000 ménages
@@ -10657,7 +10657,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p163-c02 -->
 - **Mission et programme :** Solidarité, insertion et égalité des chances / Handicap et dépendance (P157)
 - **Objectif :** Aider les personnes handicapées
 - **Bénéficiaires 2009 :** (nombre non déterminé) entreprises
@@ -10675,7 +10675,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 5 | 5 | 5 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p163-c03 -->
 - **Mission et programme :** Écologie, développement et aménagement durables / Prévention des risques (P181)
 - **Objectif :** Aider les entreprises pour leurs travaux de prévention de risques
 - **Bénéficiaires 2009 :** (nombre non déterminé) entreprises
@@ -10695,7 +10695,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 3 | 20 | 50 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p163-c04 -->
 - **Mission et programme :** Écologie, développement et aménagement durables / Énergie, climat et après-mines (P174)
 - **Objectif :** Aider le secteur immobilier public pour travaux d’économies d’énergie
 - **Bénéficiaires 2009 :** (nombre non déterminé) entreprises
@@ -10723,7 +10723,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 221 | 197 | - |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p164-c01 -->
 - **Mission et programme :** Agriculture, pêche, alimentation, forêt et affaires rurales / Économie et développement durable de l’agriculture, de la pêche et des territoires (P154)
 - **Objectif :** Aider le secteur agricole
 - **Bénéficiaires 2009 :** (nombre non déterminé) entreprises et ménages
@@ -10743,7 +10743,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 173 | 174 | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p164-c02 -->
 - **Mission et programme :** Agriculture, pêche, alimentation, forêt et affaires rurales / Économie et développement durable de l’agriculture, de la pêche et des territoires (P154)
 - **Objectif :** Aider le secteur agricole
 - **Bénéficiaires 2009 :** (nombre non déterminé) entreprises et ménages
@@ -10763,7 +10763,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 7 | 7 | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p164-c03 -->
 - **Mission et programme :** Agriculture, pêche, alimentation, forêt et affaires rurales / Forêt (P149)
 - **Objectif :** Aider le secteur sylvicole
 - **Bénéficiaires 2009 :** (nombre non déterminé) entreprises et ménages
@@ -10783,7 +10783,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 2 | 2 | 2 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p164-c04 -->
 - **Mission et programme :** Agriculture, pêche, alimentation, forêt et affaires rurales / Économie et développement durable de l’agriculture, de la pêche et des territoires (P154)
 - **Objectif :** Aider certains espaces géographiques (Corse)
 - **Bénéficiaires 2009 :** (nombre non déterminé) entreprises et ménages
@@ -10807,7 +10807,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 0 | 0 | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p165-c01 -->
 - **Mission et programme :** Écologie, développement et aménagement durables / Urbanisme, paysages, eau et biodiversité (P113)
 - **Objectif :** Favoriser la protection des espaces naturels
 - **Bénéficiaires 2009 :** 0 entreprises et ménages
@@ -10827,7 +10827,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 1 | 1 | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p165-c02 -->
 - **Mission et programme :** Écologie, développement et aménagement durables / Urbanisme, paysages, eau et biodiversité (P113)
 - **Objectif :** Favoriser la protection des espaces naturels
 - **Bénéficiaires 2009 :** (nombre non déterminé) entreprises et ménages
@@ -10847,7 +10847,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 0 | 0 | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p165-c03 -->
 - **Mission et programme :** Écologie, développement et aménagement durables / Urbanisme, paysages, eau et biodiversité (P113)
 - **Objectif :** Favoriser la protection des espaces naturels situés outre-mer
 - **Bénéficiaires 2009 :** 0 entreprises et ménages
@@ -10867,7 +10867,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 10 | 10 | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p165-c04 -->
 - **Mission et programme :** Outre-mer / Conditions de vie outre-mer (P123)
 - **Objectif :** Aider certains espaces géographiques (Outre-mer)
 - **Bénéficiaires 2009 :** (nombre non déterminé) entreprises
@@ -10889,7 +10889,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 11 | 20 | 20 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p165-c05 -->
 - **Mission et programme :** Agriculture, pêche, alimentation, forêt et affaires rurales / Économie et développement durable de l’agriculture, de la pêche et des territoires (P154)
 - **Objectif :** Aider le secteur agricole
 - **Bénéficiaires 2009 :** (nombre non déterminé) entreprises
@@ -10913,7 +10913,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p166-c01 -->
 - **Mission et programme :** Agriculture, pêche, alimentation, forêt et affaires rurales / Économie et développement durable de l’agriculture, de la pêche et des territoires (P154)
 - **Objectif :** Aider le secteur agricole
 - **Bénéficiaires 2009 :** (nombre non déterminé) entreprises
@@ -10931,7 +10931,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 12 | 12 | 12 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p166-c02 -->
 - **Mission et programme :** Agriculture, pêche, alimentation, forêt et affaires rurales / Économie et développement durable de l’agriculture, de la pêche et des territoires (P154)
 - **Objectif :** Aider le secteur agricole
 - **Bénéficiaires 2009 :** 82 160 entreprises
@@ -10959,7 +10959,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 1 233 | 1 319 | 1 376 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p167-c01 -->
 - **Mission et programme :** Solidarité, insertion et égalité des chances / Handicap et dépendance (P157)
 - **Objectif :** Aider les personnes âgées, modestes ou handicapées
 - **Bénéficiaires 2009 :** 2 823 000 ménages
@@ -10981,7 +10981,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 20 | 21 | 21 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p167-c02 -->
 - **Mission et programme :** Ville et logement / Développement et amélioration de l’offre de logement (P135)
 - **Objectif :** Aider le secteur immobilier social
 - **Bénéficiaires 2009 :** 11 856 entreprises
@@ -11001,7 +11001,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 96 | 26 | 23 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p167-c03 -->
 - **Mission et programme :** Ville et logement / Prévention de l’exclusion et insertion des personnes vulnérables (P177)
 - **Objectif :** Aider les personnes allocataires du RMI
 - **Bénéficiaires 2009 :** 237 000 ménages
@@ -11021,7 +11021,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | - | 25 | 25 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p167-c04 -->
 - **Mission et programme :** Ville et logement / Aide à l’accès au logement (P109)
 - **Objectif :** Favoriser l’accès des personnes modestes à la location d’un logement
 - **Bénéficiaires 2009 :** 0 ménages
@@ -11049,7 +11049,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 1 | - | - |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p168-c01 -->
 - **Mission et programme :** Agriculture, pêche, alimentation, forêt et affaires rurales / Économie et développement durable de l’agriculture, de la pêche et des territoires (P154)
 - **Objectif :** Aider le secteur équestre
 - **Bénéficiaires 2009 :** (nombre non déterminé) entreprises
@@ -11069,7 +11069,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 19 | 19 | - |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p168-c02 -->
 - **Mission et programme :** Politique des territoires / Impulsion et coordination de la politique d’aménagement du territoire (P112)
 - **Objectif :** Aider certains espaces géographiques (espaces ruraux)
 - **Bénéficiaires 2009 :** 19 800 entreprises
@@ -11089,7 +11089,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 6 | 5 | - |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p168-c03 -->
 - **Mission et programme :** Ville et logement / Politique de la ville (P147)
 - **Objectif :** Aider certains espaces géographiques (espaces urbains)
 - **Bénéficiaires 2009 :** 5 370 entreprises
@@ -11109,7 +11109,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 3 | 3 | - |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p168-c04 -->
 - **Mission et programme :** Économie / Développement des entreprises et de l’emploi (P134)
 - **Objectif :** Aider certains espaces géographiques (Corse)
 - **Bénéficiaires 2009 :** 1 500 entreprises
@@ -11133,7 +11133,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 71 | 75 | - |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p169-c01 -->
 - **Mission et programme :** Politique des territoires / Impulsion et coordination de la politique d’aménagement du territoire (P112)
 - **Objectif :** Aider certains espaces géographiques (Corse)
 - **Bénéficiaires 2009 :** 25 120 entreprises
@@ -11153,7 +11153,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | ε | 0 | - |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p169-c02 -->
 - **Mission et programme :** Politique des territoires / Impulsion et coordination de la politique d’aménagement du territoire (P112)
 - **Objectif :** Aider certains espaces géographiques (Corse)
 - **Missions et programmes à titre subsidiaire :** Économie / Développement des entreprises et de l’emploi (P134)
@@ -11174,7 +11174,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 27 | 21 | - |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p169-c03 -->
 - **Mission et programme :** Ville et logement / Politique de la ville (P147)
 - **Objectif :** Aider certains espaces géographiques (urbains)
 - **Bénéficiaires 2009 :** 13 450 entreprises
@@ -11194,7 +11194,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 14 | 14 | - |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p169-c04 -->
 - **Mission et programme :** Ville et logement / Politique de la ville (P147)
 - **Objectif :** Aider certains espaces géographiques (urbains)
 - **Bénéficiaires 2009 :** 8 840 entreprises
@@ -11214,7 +11214,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 19 | 22 | - |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p169-c05 -->
 - **Mission et programme :** Ville et logement / Politique de la ville (P147)
 - **Objectif :** Aider certains espaces géographiques (urbains)
 - **Bénéficiaires 2009 :** 15 500 entreprises
@@ -11238,7 +11238,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 35 | 35 | - |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p170-c01 -->
 - **Mission et programme :** Outre-mer / Conditions de vie outre-mer (P123)
 - **Objectif :** Aider certains espaces géographiques (Outre-mer)
 - **Bénéficiaires 2009 :** (nombre non déterminé) entreprises
@@ -11260,7 +11260,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 286 | - | - |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p170-c02 -->
 - **Mission et programme :** Écologie, développement et aménagement durables / Infrastructures et services de transports (P203)
 - **Objectif :** Aider les entreprises disposant de flottes de transport
 - **Bénéficiaires 2009 :** 43 880 entreprises
@@ -11280,7 +11280,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 27 | - | - |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p170-c03 -->
 - **Mission et programme :** Santé / Prévention, sécurité sanitaire et offre de soins (P204)
 - **Objectif :** Aider le secteur du transport sanitaire
 - **Bénéficiaires 2009 :** 4 680 entreprises
@@ -11300,7 +11300,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 34 | - | - |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p170-c04 -->
 - **Mission et programme :** Écologie, développement et aménagement durables / Sécurité et affaires maritimes (P205)
 - **Objectif :** Aider le secteur du transport maritime
 - **Bénéficiaires 2009 :** 332 entreprises
@@ -11320,7 +11320,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 51 | - | - |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p170-c05 -->
 - **Mission et programme :** Recherche et enseignement supérieur / Recherches scientifiques et technologiques pluridisciplinaires (P172)
 - **Objectif :** Augmenter les dépenses de recherche
 - **Bénéficiaires 2009 :** 1 954 entreprises
@@ -11344,7 +11344,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 209 | - | - |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p171-c01 -->
 - **Mission et programme :** Politique des territoires / Impulsion et coordination de la politique d’aménagement du territoire (P112)
 - **Objectif :** Aider certains espaces géographiques (difficultés d’emploi)
 - **Bénéficiaires 2009 :** 6 510 entreprises
@@ -11364,7 +11364,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | ε | - | - |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p171-c02 -->
 - **Mission et programme :** Agriculture, pêche, alimentation, forêt et affaires rurales / Économie et développement durable de l’agriculture, de la pêche et des territoires (P154)
 - **Objectif :** Aider le secteur agricole et sylvicole
 - **Bénéficiaires 2009 :** (nombre non déterminé) entreprises
@@ -11384,7 +11384,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | 2 | - | - |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p171-c03 -->
 - **Mission et programme :** Défense / Soutien de la politique de la défense (P212)
 - **Objectif :** Accompagner la politique de redéploiement des armées
 - **Bénéficiaires 2009 :** (nombre non déterminé) entreprises
@@ -11412,7 +11412,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | - | - | 6 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p172-c01 -->
 - **Mission et programme :** Politique des territoires / Impulsion et coordination de la politique d’aménagement du territoire (P112)
 - **Objectif :** Aider certains espaces géographiques (espaces ruraux)
 - **Bénéficiaires 2009 :** 0 entreprises
@@ -11432,7 +11432,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | - | - | 1 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p172-c02 -->
 - **Mission et programme :** Ville et logement / Politique de la ville (P147)
 - **Objectif :** Aider certains espaces géographiques (espaces urbains)
 - **Bénéficiaires 2009 :** 0 entreprises
@@ -11452,7 +11452,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | - | - | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p172-c03 -->
 - **Mission et programme :** Politique des territoires / Impulsion et coordination de la politique d’aménagement du territoire (P112)
 - **Objectif :** Aider certains espaces géographiques (Corse)
 - **Bénéficiaires 2009 :** 0 entreprises
@@ -11472,7 +11472,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | - | - | 3 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p172-c04 -->
 - **Mission et programme :** Politique des territoires / Impulsion et coordination de la politique d’aménagement du territoire (P112)
 - **Objectif :** Aider certains espaces géographiques (Corse)
 - **Bénéficiaires 2009 :** 0 entreprises
@@ -11496,7 +11496,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | - | - | 4 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p173-c01 -->
 - **Mission et programme :** Ville et logement / Politique de la ville (P147)
 - **Objectif :** Aider certains espaces géographiques (espaces urbains)
 - **Bénéficiaires 2009 :** 0 entreprises
@@ -11516,7 +11516,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | - | - | 3 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p173-c02 -->
 - **Mission et programme :** Ville et logement / Politique de la ville (P147)
 - **Objectif :** Aider certains espaces géographiques (espaces urbains)
 - **Bénéficiaires 2009 :** 0 entreprises
@@ -11536,7 +11536,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | - | - | 9 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p173-c03 -->
 - **Mission et programme :** Ville et logement / Politique de la ville (P147)
 - **Objectif :** Aider certains espaces géographiques (espaces urbains)
 - **Bénéficiaires 2009 :** 0 entreprises
@@ -11556,7 +11556,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | - | - | 10 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p173-c04 -->
 - **Mission et programme :** Outre-mer / Conditions de vie outre-mer (P123)
 - **Objectif :** Aider certains espaces géographiques (Outre-mer)
 - **Bénéficiaires 2009 :** 0 entreprises
@@ -11576,7 +11576,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | - | - | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p173-c05 -->
 - **Mission et programme :** Politique des territoires / Impulsion et coordination de la politique d’aménagement du territoire (P112)
 - **Objectif :** Aider certains espaces géographiques (Corse)
 - **Bénéficiaires 2009 :** 0 entreprises
@@ -11602,7 +11602,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 | - | 2 | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p174-c01 -->
 - **Mission et programme :** Défense / Soutien de la politique de la défense (P212)
 - **Objectif :** Accompagner la politique de redéploiement des armées
 - **Bénéficiaires 2009 :** 0 entreprises
@@ -13670,7 +13670,7 @@ Les tables de correspondances ci-après permettent de faire le lien entre les ar
 | 575 | 620 | 620 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p223-c01 -->
 - **Objectif :**
 - **Bénéficiaires 2009 :** 1 788 000 ménages
 - **Méthode de chiffrage :** Simulation
@@ -13687,7 +13687,7 @@ Les tables de correspondances ci-après permettent de faire le lien entre les ar
 | 1 925 | 1 960 | 1 960 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p223-c02 -->
 - **Objectif :**
 - **Bénéficiaires 2009 :** 1 630 000 ménages
 - **Méthode de chiffrage :** Simulation
@@ -13706,7 +13706,7 @@ Les tables de correspondances ci-après permettent de faire le lien entre les ar
 | 0 | 0 | 0 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p223-c03 -->
 - **Objectif :**
 - **Bénéficiaires 2009 :** 0 ménages
 - **Méthode de chiffrage :** Simulation
@@ -13723,7 +13723,7 @@ Les tables de correspondances ci-après permettent de faire le lien entre les ar
 | 5 | 10 | 10 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p223-c04 -->
 - **Objectif :**
 - **Bénéficiaires 2009 :** 508 000 ménages
 - **Méthode de chiffrage :** Simulation
@@ -13740,7 +13740,7 @@ Les tables de correspondances ci-après permettent de faire le lien entre les ar
 | 890 | 1 975 | 1 975 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p223-c05 -->
 - **Objectif :**
 - **Bénéficiaires 2009 :** 13 700 000 ménages
 - **Méthode de chiffrage :** Simulation
@@ -13766,7 +13766,7 @@ Les tables de correspondances ci-après permettent de faire le lien entre les ar
 | 100 | 100 | 100 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p224-c01 -->
 - **Objectif :**
 - **Bénéficiaires 2009 :** (nombre non déterminé) ménages
 - **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
@@ -13787,7 +13787,7 @@ Les tables de correspondances ci-après permettent de faire le lien entre les ar
 | 600 | 700 | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p224-c02 -->
 - **Objectif :**
 - **Bénéficiaires 2009 :** (nombre non déterminé) ménages
 - **Méthode de chiffrage :** Reconstitution de base taxable à partir de données autres que fiscales
@@ -13804,7 +13804,7 @@ Les tables de correspondances ci-après permettent de faire le lien entre les ar
 | 10 | 10 | 10 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p224-c03 -->
 - **Objectif :**
 - **Bénéficiaires 2009 :** (nombre non déterminé) ménages
 - **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
@@ -13821,7 +13821,7 @@ Les tables de correspondances ci-après permettent de faire le lien entre les ar
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p224-c04 -->
 - **Objectif :**
 - **Bénéficiaires 2009 :** (nombre non déterminé) ménages
 - **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
@@ -13840,7 +13840,7 @@ Les tables de correspondances ci-après permettent de faire le lien entre les ar
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p224-c05 -->
 - **Objectif :**
 - **Bénéficiaires 2009 :** (nombre non déterminé) ménages
 - **Fin du fait générateur :** dépense fiscale non-bornée
@@ -13855,7 +13855,7 @@ Les tables de correspondances ci-après permettent de faire le lien entre les ar
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p224-c06 -->
 - **Objectif :**
 - **Bénéficiaires 2009 :** (nombre non déterminé) ménages
 - **Fin du fait générateur :** dépense fiscale non-bornée
@@ -13874,7 +13874,7 @@ Les tables de correspondances ci-après permettent de faire le lien entre les ar
 | 35 | 40 | 40 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p225-c01 -->
 - **Objectif :**
 - **Bénéficiaires 2009 :** 290 000 ménages
 - **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
@@ -13891,7 +13891,7 @@ Les tables de correspondances ci-après permettent de faire le lien entre les ar
 | 250 | 300 | 300 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p225-c02 -->
 - **Objectif :**
 - **Bénéficiaires 2009 :** (nombre non déterminé) ménages
 - **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
@@ -13910,7 +13910,7 @@ Les tables de correspondances ci-après permettent de faire le lien entre les ar
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p225-c03 -->
 - **Objectif :**
 - **Bénéficiaires 2009 :** (nombre non déterminé) ménages
 - **Fin du fait générateur :** dépense fiscale non-bornée
@@ -13929,7 +13929,7 @@ Les tables de correspondances ci-après permettent de faire le lien entre les ar
 | 1 725 | 860 | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p225-c04 -->
 - **Objectif :**
 - **Bénéficiaires 2009 :** 360 000 ménages
 - **Méthode de chiffrage :** Simulation
@@ -13946,7 +13946,7 @@ Les tables de correspondances ci-après permettent de faire le lien entre les ar
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p225-c05 -->
 - **Objectif :**
 - **Bénéficiaires 2009 :** (nombre non déterminé) ménages
 - **Fin du fait générateur :** dépense fiscale non-bornée
@@ -13961,7 +13961,7 @@ Les tables de correspondances ci-après permettent de faire le lien entre les ar
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p225-c06 -->
 - **Objectif :**
 - **Bénéficiaires 2009 :** (nombre non déterminé) ménages
 - **Fin du fait générateur :** dépense fiscale non-bornée
@@ -13985,7 +13985,7 @@ Les tables de correspondances ci-après permettent de faire le lien entre les ar
 | 60 | 60 | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p226-c01 -->
 - **Objectif :**
 - **Bénéficiaires 2009 :** 180 000 entreprises
 - **Méthode de chiffrage :** Simulation
@@ -14002,7 +14002,7 @@ Les tables de correspondances ci-après permettent de faire le lien entre les ar
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p226-c02 -->
 - **Objectif :**
 - **Bénéficiaires 2009 :** (nombre non déterminé) entreprises
 - **Fin du fait générateur :** dépense fiscale non-bornée
@@ -14021,7 +14021,7 @@ Les tables de correspondances ci-après permettent de faire le lien entre les ar
 | 30 | 30 | 30 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p226-c03 -->
 - **Objectif :**
 - **Bénéficiaires 2009 :** (nombre non déterminé) entreprises
 - **Méthode de chiffrage :** Reconstitution de base taxable à partir de données autres que fiscales
@@ -14038,7 +14038,7 @@ Les tables de correspondances ci-après permettent de faire le lien entre les ar
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p226-c04 -->
 - **Objectif :**
 - **Bénéficiaires 2009 :** (nombre non déterminé) entreprises
 - **Fin du fait générateur :** dépense fiscale non-bornée
@@ -14053,7 +14053,7 @@ Les tables de correspondances ci-après permettent de faire le lien entre les ar
 | 70 | 70 | 70 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p226-c05 -->
 - **Objectif :**
 - **Bénéficiaires 2009 :** (nombre non déterminé) entreprises
 - **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
@@ -14079,7 +14079,7 @@ Les tables de correspondances ci-après permettent de faire le lien entre les ar
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p227-c01 -->
 - **Objectif :**
 - **Bénéficiaires 2009 :** (nombre non déterminé) entreprises
 - **Fin du fait générateur :** dépense fiscale non-bornée
@@ -14096,7 +14096,7 @@ Les tables de correspondances ci-après permettent de faire le lien entre les ar
 | 70 | 70 | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p227-c02 -->
 - **Objectif :**
 - **Bénéficiaires 2009 :** 465 000 entreprises
 - **Méthode de chiffrage :** Simulation
@@ -14117,7 +14117,7 @@ Les tables de correspondances ci-après permettent de faire le lien entre les ar
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p227-c03 -->
 - **Objectif :**
 - **Bénéficiaires 2009 :** (nombre non déterminé) ménages
 - **Méthode de chiffrage :** Reconstitution de base taxable à partir de données autres que fiscales
@@ -14134,7 +14134,7 @@ Les tables de correspondances ci-après permettent de faire le lien entre les ar
 | ε | ε | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p227-c04 -->
 - **Objectif :**
 - **Bénéficiaires 2009 :** (nombre non déterminé) entreprises
 - **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
@@ -14160,7 +14160,7 @@ Les tables de correspondances ci-après permettent de faire le lien entre les ar
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p228-c01 -->
 - **Objectif :**
 - **Bénéficiaires 2009 :** (nombre non déterminé) entreprises
 - **Fin du fait générateur :** dépense fiscale non-bornée
@@ -14175,7 +14175,7 @@ Les tables de correspondances ci-après permettent de faire le lien entre les ar
 | 2 400 | 2 400 | 2 500 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p228-c02 -->
 - **Objectif :**
 - **Bénéficiaires 2009 :** 580 000 entreprises
 - **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
@@ -14194,7 +14194,7 @@ Les tables de correspondances ci-après permettent de faire le lien entre les ar
 | 34 000 | 23 300 | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p228-c03 -->
 - **Objectif :**
 - **Bénéficiaires 2009 :** 42 000 entreprises
 - **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
@@ -14211,7 +14211,7 @@ Les tables de correspondances ci-après permettent de faire le lien entre les ar
 | 35 | 30 | 30 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p228-c04 -->
 - **Objectif :**
 - **Bénéficiaires 2009 :** (nombre non déterminé) entreprises
 - **Fin du fait générateur :** dépense fiscale non-bornée
@@ -14226,7 +14226,7 @@ Les tables de correspondances ci-après permettent de faire le lien entre les ar
 | 18 400 | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p228-c05 -->
 - **Objectif :**
 - **Bénéficiaires 2009 :** 80 000 entreprises
 - **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
@@ -14243,7 +14243,7 @@ Les tables de correspondances ci-après permettent de faire le lien entre les ar
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p228-c06 -->
 - **Objectif :**
 - **Bénéficiaires 2009 :** (nombre non déterminé) entreprises
 - **Fin du fait générateur :** dépense fiscale non-bornée
@@ -14264,7 +14264,7 @@ Les tables de correspondances ci-après permettent de faire le lien entre les ar
 | 1 175 | 1 800 | - |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p229-c01 -->
 - **Objectif :**
 - **Bénéficiaires 2009 :** 715 000 entreprises
 - **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
@@ -14291,7 +14291,7 @@ Les tables de correspondances ci-après permettent de faire le lien entre les ar
 | 365 | 401 | 407 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p230-c01 -->
 - **Objectif :**
 - **Bénéficiaires 2009 :** 6 100 ménages
 - **Méthode de chiffrage :** Simulation
@@ -14310,7 +14310,7 @@ Les tables de correspondances ci-après permettent de faire le lien entre les ar
 | 491 | 501 | 508 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p230-c02 -->
 - **Objectif :**
 - **Bénéficiaires 2009 :** 516 400 ménages
 - **Méthode de chiffrage :** Simulation
@@ -14336,7 +14336,7 @@ Les tables de correspondances ci-après permettent de faire le lien entre les ar
 | ε | ε | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p231-c01 -->
 - **Objectif :**
 - **Bénéficiaires 2009 :** (nombre non déterminé) entreprises
 - **Méthode de chiffrage :** Reconstitution de base taxable à partir de données autres que fiscales
@@ -14357,7 +14357,7 @@ Les tables de correspondances ci-après permettent de faire le lien entre les ar
 | ε | ε | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p231-c02 -->
 - **Objectif :**
 - **Bénéficiaires 2009 :** (nombre non déterminé) ménages
 - **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
@@ -14376,7 +14376,7 @@ Les tables de correspondances ci-après permettent de faire le lien entre les ar
 | 14 | 13 | 12 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p231-c03 -->
 - **Objectif :**
 - **Bénéficiaires 2009 :** (nombre non déterminé) ménages
 - **Méthode de chiffrage :** Simulation
@@ -14401,7 +14401,7 @@ Les tables de correspondances ci-après permettent de faire le lien entre les ar
 | 50 | 50 | 50 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p232-c01 -->
 - **Objectif :**
 - **Bénéficiaires 2009 :** 130 000 entreprises
 - **Méthode de chiffrage :** Reconstitution de base taxable à partir de données autres que fiscales
@@ -14420,7 +14420,7 @@ Les tables de correspondances ci-après permettent de faire le lien entre les ar
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p232-c02 -->
 - **Objectif :**
 - **Bénéficiaires 2009 :** (nombre non déterminé) entreprises
 - **Fin du fait générateur :** dépense fiscale non-bornée
@@ -14435,7 +14435,7 @@ Les tables de correspondances ci-après permettent de faire le lien entre les ar
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p232-c03 -->
 - **Objectif :**
 - **Bénéficiaires 2009 :** (nombre non déterminé) entreprises
 - **Fin du fait générateur :** dépense fiscale non-bornée
@@ -14458,7 +14458,7 @@ Les tables de correspondances ci-après permettent de faire le lien entre les ar
 | 350 | 360 | 370 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p233-c01 -->
 - **Objectif :**
 - **Bénéficiaires 2009 :** 500 000 entreprises
 - **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
@@ -14488,7 +14488,7 @@ Les tables de correspondances ci-après permettent de faire le lien entre les ar
 | 1 500 | 1 300 | 1 300 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p234-c01 -->
 - **Objectif :**
 - **Bénéficiaires 2009 :** 5 350 000 ménages
 - **Méthode de chiffrage :** Simulation
@@ -14508,7 +14508,7 @@ Les tables de correspondances ci-après permettent de faire le lien entre les ar
 | 220 | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p234-c02 -->
 - **Objectif :**
 - **Bénéficiaires 2009 :** (nombre non déterminé) ménages
 - **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
@@ -14526,7 +14526,7 @@ Les tables de correspondances ci-après permettent de faire le lien entre les ar
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p234-c03 -->
 - **Objectif :**
 - **Bénéficiaires 2009 :** (nombre non déterminé) entreprises et ménages
 - **Création / modification :** 1979 / 1990
@@ -14548,7 +14548,7 @@ Les tables de correspondances ci-après permettent de faire le lien entre les ar
 | 5 | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p234-c04 -->
 - **Objectif :**
 - **Bénéficiaires 2009 :** (nombre non déterminé) ménages
 - **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
@@ -14573,7 +14573,7 @@ Les tables de correspondances ci-après permettent de faire le lien entre les ar
 | 180 | 180 | 180 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p235-c01 -->
 - **Objectif :**
 - **Bénéficiaires 2009 :** (nombre non déterminé) ménages
 - **Méthode de chiffrage :** Reconstitution de base taxable à partir de données autres que fiscales
@@ -14595,7 +14595,7 @@ Les tables de correspondances ci-après permettent de faire le lien entre les ar
 | 5 | 5 | 5 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p235-c02 -->
 - **Objectif :**
 - **Bénéficiaires 2009 :** (nombre non déterminé) entreprises
 - **Méthode de chiffrage :** Reconstitution de base taxable à partir de données autres que fiscales
@@ -14615,7 +14615,7 @@ Les tables de correspondances ci-après permettent de faire le lien entre les ar
 | ε | ε | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p235-c03 -->
 - **Objectif :**
 - **Bénéficiaires 2009 :** (nombre non déterminé) entreprises
 - **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
@@ -14633,7 +14633,7 @@ Les tables de correspondances ci-après permettent de faire le lien entre les ar
 | ε | ε | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p235-c04 -->
 - **Objectif :**
 - **Bénéficiaires 2009 :** (nombre non déterminé) entreprises
 - **Méthode de chiffrage :** Reconstitution de base taxable à partir de données autres que fiscales
@@ -14659,7 +14659,7 @@ Les tables de correspondances ci-après permettent de faire le lien entre les ar
 | 10 | 10 | 10 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p236-c01 -->
 - **Objectif :**
 - **Bénéficiaires 2009 :** (nombre non déterminé) entreprises
 - **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
@@ -14677,7 +14677,7 @@ Les tables de correspondances ci-après permettent de faire le lien entre les ar
 | 200 | 200 | 200 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p236-c02 -->
 - **Objectif :**
 - **Bénéficiaires 2009 :** (nombre non déterminé) entreprises
 - **Méthode de chiffrage :** Reconstitution de base taxable à partir de données autres que fiscales
@@ -14695,7 +14695,7 @@ Les tables de correspondances ci-après permettent de faire le lien entre les ar
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p236-c03 -->
 - **Objectif :**
 - **Bénéficiaires 2009 :** (nombre non déterminé) entreprises
 - **Création / modification :** 1980 / 2007
@@ -14711,7 +14711,7 @@ Les tables de correspondances ci-après permettent de faire le lien entre les ar
 | 20 | 20 | 20 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p236-c04 -->
 - **Objectif :**
 - **Bénéficiaires 2009 :** (nombre non déterminé) entreprises
 - **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
@@ -14729,7 +14729,7 @@ Les tables de correspondances ci-après permettent de faire le lien entre les ar
 | 250 | 170 | 170 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p236-c05 -->
 - **Objectif :**
 - **Bénéficiaires 2009 :** (nombre non déterminé) entreprises
 - **Méthode de chiffrage :** Simulation
@@ -14751,7 +14751,7 @@ Les tables de correspondances ci-après permettent de faire le lien entre les ar
 | 30 | 30 | 30 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p237-c01 -->
 - **Objectif :**
 - **Bénéficiaires 2009 :** (nombre non déterminé) entreprises
 - **Méthode de chiffrage :** Reconstitution de base taxable à partir de données autres que fiscales
@@ -14780,7 +14780,7 @@ Les tables de correspondances ci-après permettent de faire le lien entre les ar
 | nc | nc | 30 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p238-c01 -->
 - **Objectif :**
 - **Bénéficiaires 2009 :** (nombre non déterminé) entreprises
 - **Création / modification :** 1987 / 2004
@@ -14796,7 +14796,7 @@ Les tables de correspondances ci-après permettent de faire le lien entre les ar
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p238-c02 -->
 - **Objectif :**
 - **Bénéficiaires 2009 :** (nombre non déterminé) entreprises
 - **Création / modification :** 1987 / 2005
@@ -14812,7 +14812,7 @@ Les tables de correspondances ci-après permettent de faire le lien entre les ar
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p238-c03 -->
 - **Objectif :**
 - **Bénéficiaires 2009 :** (nombre non déterminé) entreprises
 - **Création / modification :** 1980 / 2004
@@ -14832,7 +14832,7 @@ Les tables de correspondances ci-après permettent de faire le lien entre les ar
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p238-c04 -->
 - **Objectif :**
 - **Bénéficiaires 2009 :** (nombre non déterminé) entreprises
 - **Création / modification :** 1968 / 1994
@@ -14848,7 +14848,7 @@ Les tables de correspondances ci-après permettent de faire le lien entre les ar
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p238-c05 -->
 - **Objectif :**
 - **Bénéficiaires 2009 :** (nombre non déterminé) entreprises
 - **Création / modification :** 1959 / 2004
@@ -14869,7 +14869,7 @@ Les tables de correspondances ci-après permettent de faire le lien entre les ar
 | 100 | 100 | 100 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p239-c01 -->
 - **Objectif :**
 - **Bénéficiaires 2009 :** (nombre non déterminé) entreprises
 - **Méthode de chiffrage :** Reconstitution de base taxable à partir de données autres que fiscales
@@ -14891,7 +14891,7 @@ Les tables de correspondances ci-après permettent de faire le lien entre les ar
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p239-c02 -->
 - **Objectif :**
 - **Bénéficiaires 2009 :** (nombre non déterminé) entreprises
 - **Création / modification :** 1991 / 1995
@@ -14907,7 +14907,7 @@ Les tables de correspondances ci-après permettent de faire le lien entre les ar
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p239-c03 -->
 - **Objectif :**
 - **Bénéficiaires 2009 :** (nombre non déterminé) entreprises
 - **Création / modification :** 1967 / 1975
@@ -14925,7 +14925,7 @@ Les tables de correspondances ci-après permettent de faire le lien entre les ar
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p239-c04 -->
 - **Objectif :**
 - **Bénéficiaires 2009 :** (nombre non déterminé) entreprises
 - **Création / modification :** 1990 / 1990
@@ -14950,7 +14950,7 @@ Les tables de correspondances ci-après permettent de faire le lien entre les ar
 | 3 400 | 2 200 | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p240-c01 -->
 - **Objectif :**
 - **Bénéficiaires 2009 :** 6 200 entreprises
 - **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
@@ -14970,7 +14970,7 @@ Les tables de correspondances ci-après permettent de faire le lien entre les ar
 | 5 | 5 | 5 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p240-c02 -->
 - **Objectif :**
 - **Bénéficiaires 2009 :** (nombre non déterminé) entreprises
 - **Méthode de chiffrage :** Reconstitution de base taxable à partir de données autres que fiscales
@@ -14998,7 +14998,7 @@ Les tables de correspondances ci-après permettent de faire le lien entre les ar
 | ε | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p241-c01 -->
 - **Objectif :**
 - **Bénéficiaires 2009 :** (nombre non déterminé) entreprises
 - **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
@@ -15026,7 +15026,7 @@ Les tables de correspondances ci-après permettent de faire le lien entre les ar
 | 200 | 200 | 200 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p242-c01 -->
 - **Objectif :**
 - **Bénéficiaires 2009 :** 90 000 ménages
 - **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
@@ -15044,7 +15044,7 @@ Les tables de correspondances ci-après permettent de faire le lien entre les ar
 | 80 | 90 | 105 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p242-c02 -->
 - **Objectif :**
 - **Bénéficiaires 2009 :** 1 200 ménages
 - **Méthode de chiffrage :** Simulation
@@ -15064,7 +15064,7 @@ Les tables de correspondances ci-après permettent de faire le lien entre les ar
 | 85 | 110 | 115 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p242-c03 -->
 - **Objectif :**
 - **Bénéficiaires 2009 :** 50 000 ménages
 - **Méthode de chiffrage :** Simulation
@@ -15082,7 +15082,7 @@ Les tables de correspondances ci-après permettent de faire le lien entre les ar
 | 30 | 35 | 35 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p242-c04 -->
 - **Objectif :**
 - **Bénéficiaires 2009 :** 9 000 ménages
 - **Méthode de chiffrage :** Simulation
@@ -15100,7 +15100,7 @@ Les tables de correspondances ci-après permettent de faire le lien entre les ar
 | 1 | 1 | 1 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p242-c05 -->
 - **Objectif :**
 - **Bénéficiaires 2009 :** 750 ménages
 - **Méthode de chiffrage :** Simulation
@@ -15122,7 +15122,7 @@ Les tables de correspondances ci-après permettent de faire le lien entre les ar
 | 7 | 2 | 3 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p243-c01 -->
 - **Objectif :**
 - **Bénéficiaires 2009 :** 1 000 ménages
 - **Méthode de chiffrage :** Simulation
@@ -15142,7 +15142,7 @@ Les tables de correspondances ci-après permettent de faire le lien entre les ar
 | 20 | 20 | 20 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p243-c02 -->
 - **Objectif :**
 - **Bénéficiaires 2009 :** 90 000 ménages
 - **Méthode de chiffrage :** Simulation
@@ -15160,7 +15160,7 @@ Les tables de correspondances ci-après permettent de faire le lien entre les ar
 | 280 | 270 | 290 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p243-c03 -->
 - **Objectif :**
 - **Bénéficiaires 2009 :** 253 000 ménages
 - **Méthode de chiffrage :** Simulation
@@ -15188,7 +15188,7 @@ Les tables de correspondances ci-après permettent de faire le lien entre les ar
 | 98 | 98 | 98 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p244-c01 -->
 - **Objectif :**
 - **Bénéficiaires 2009 :** (nombre non déterminé) entreprises
 - **Méthode de chiffrage :** Reconstitution de base taxable à partir de données autres que fiscales
@@ -15206,7 +15206,7 @@ Les tables de correspondances ci-après permettent de faire le lien entre les ar
 | 105 | 105 | 105 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p244-c02 -->
 - **Objectif :**
 - **Bénéficiaires 2009 :** 5 entreprises
 - **Méthode de chiffrage :** Reconstitution de base taxable à partir de données autres que fiscales
@@ -15224,7 +15224,7 @@ Les tables de correspondances ci-après permettent de faire le lien entre les ar
 | 3 500 | 3 500 | 3 500 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p244-c03 -->
 - **Objectif :**
 - **Bénéficiaires 2009 :** 200 entreprises
 - **Méthode de chiffrage :** Reconstitution de base taxable à partir de données autres que fiscales
@@ -15254,7 +15254,7 @@ Les tables de correspondances ci-après permettent de faire le lien entre les ar
 | 526 | - | - |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p245-c01 -->
 - **Mission et programme :** Économie / Développement des entreprises et de l’emploi (P134)
 - **Objectif :** Favoriser l’investissement des entreprises
 - **Bénéficiaires 2009 :** 337 254 entreprises
@@ -15287,7 +15287,7 @@ Les tables de correspondances ci-après permettent de faire le lien entre les ar
 | 390 | 390 | 390 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p246-c01 -->
 - **Mission et programme :** Engagements financiers de l’État / Épargne (P145)
 - **Objectif :** Orienter l’épargne vers la préparation de la retraite
 - **Bénéficiaires 2009 :** 1 092 000 ménages
@@ -15311,7 +15311,7 @@ Les tables de correspondances ci-après permettent de faire le lien entre les ar
 | ε | ε | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p246-c02 -->
 - **Mission et programme :** Engagements financiers de l’État / Épargne (P145)
 - **Objectif :** Orienter l’épargne vers la préparation de la retraite
 - **Bénéficiaires 2009 :** (nombre non déterminé) ménages
@@ -15339,7 +15339,7 @@ Les tables de correspondances ci-après permettent de faire le lien entre les ar
 | 700 | 800 | 800 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p247-c01 -->
 - **Mission et programme :** Santé / Protection maladie (P183)
 - **Objectif :** Inciter les professionnels indépendants à constituer une épargne retraite complémentaire
 - **Missions et programmes à titre subsidiaire :** Solidarité, insertion et égalité des chances / Handicap et dépendance (P157)
@@ -15368,7 +15368,7 @@ Les tables de correspondances ci-après permettent de faire le lien entre les ar
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p248-c01 -->
 - **Mission et programme :** Agriculture, pêche, alimentation, forêt et affaires rurales / Économie et développement durable de l’agriculture, de la pêche et des territoires (P154)
 - **Objectif :** Aider le secteur agricole
 - **Bénéficiaires 2009 :** (nombre non déterminé) entreprises

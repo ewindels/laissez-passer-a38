@@ -1066,7 +1066,7 @@ Finalité : Aider les anciens combattants
 | 38 | 41 | 41 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p038-c01 -->
 - **Création** 1941
 - **Modification** 2001
 - **Fin du fait générateur** non borné
@@ -1089,7 +1089,7 @@ Finalité : Aider les propriétaires à protéger le patrimoine culturel privé
 | 31 | 34 | 34 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p038-c02 -->
 - **Création** 1964
 - **Modification** 2017
 - **Fin du fait générateur** non borné
@@ -1115,7 +1115,7 @@ Finalité : Aider à la prise en charge familiale des personnes âgées
 | 4 | 3 | 3 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p039-c01 -->
 - **Création** 1984
 - **Modification** 2008
 - **Fin du fait générateur** non borné
@@ -1138,7 +1138,7 @@ Finalité : Aider à l’amélioration du logement
 | ε | ε | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p039-c02 -->
 - **Création** 2008
 - **Modification** 2016
 - **Fin du fait générateur** 2017
@@ -1163,7 +1163,7 @@ Finalité : Aider les personnes modestes âgées ou invalides
 | 429 | 440 | 466 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p039-c03 -->
 - **Création** 1972
 - **Modification** 2023
 - **Fin du fait générateur** non borné
@@ -1189,7 +1189,7 @@ Finalité : Aider les personnes ayant des enfants mariés à charge
 | 3 | 4 | 4 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p040-c01 -->
 - **Création** 1974
 - **Modification** 2009
 - **Fin du fait générateur** non borné
@@ -1216,7 +1216,7 @@ Finalité : Aider les personnes vivant seules et ayant eu des enfants à charge
 | 738 | 772 | 772 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p040-c02 -->
 - **Création** 1945
 - **Modification** 2008
 - **Fin du fait générateur** non borné
@@ -1239,7 +1239,7 @@ Finalité : Aider les anciens combattants
 | 495 | 476 | 476 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p040-c03 -->
 - **Création** 1945
 - **Modification** 2023
 - **Fin du fait générateur** non borné
@@ -1265,7 +1265,7 @@ Finalité : Aider les personnes invalides
 | 596 | 652 | 652 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p041-c01 -->
 - **Création** 1945
 - **Modification** 2002
 - **Fin du fait générateur** non borné
@@ -1288,7 +1288,7 @@ Finalité : Aider les personnes ayant des enfants à charge et dont le conjoint 
 | 123 | 122 | 122 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p041-c02 -->
 - **Création** 1929
 - **Modification** 2008
 - **Fin du fait générateur** non borné
@@ -1311,7 +1311,7 @@ Finalité : Aider les personnes ayant des enfants invalides à charge
 | 191 | 209 | 209 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p041-c03 -->
 - **Création** 1963
 - **Modification** 2002
 - **Fin du fait générateur** non borné
@@ -1337,7 +1337,7 @@ Finalité : Aider les personnes vivant seules et ayant des enfants à charge
 | 927 | 914 | 914 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p042-c01 -->
 - **Création** 1995
 - **Modification** 2002
 - **Fin du fait générateur** non borné
@@ -1362,7 +1362,7 @@ Finalité : Aider les associations d’intérêt général
 | 2 171 | 2 249 | 2 249 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p042-c02 -->
 - **Création** 1948
 - **Modification** 2026
 - **Fin du fait générateur** non borné
@@ -1385,7 +1385,7 @@ Finalité : Aider les organisations syndicales
 | 155 | 158 | 158 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p042-c03 -->
 - **Création** 1988
 - **Modification** 2015
 - **Fin du fait générateur** non borné
@@ -1411,7 +1411,7 @@ Finalité : Aider la garde des jeunes enfants
 | 1 791 | 1 767 | 1 767 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p043-c01 -->
 - **Création** 1988
 - **Modification** 2023
 - **Fin du fait générateur** non borné
@@ -1434,7 +1434,7 @@ Finalité : Orienter l’épargne vers la rente survie et l’épargne handicap
 | 7 | 7 | 7 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p043-c02 -->
 - **Création** 1941
 - **Modification** 2024
 - **Fin du fait générateur** non borné
@@ -1457,7 +1457,7 @@ Finalité : Aider certains espaces géographiques (Outre-mer)
 | 19 | 15 | 14 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p043-c03 -->
 - **Création** 2000
 - **Modification** 2023
 - **Fin du fait générateur** 2029
@@ -1483,7 +1483,7 @@ Finalité : Orienter certains contribuables vers les centres de gestion agréés
 | 146 | - | - |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p044-c01 -->
 - **Création** 1982
 - **Modification** 2025
 - **Fin du fait générateur** 2024
@@ -1506,7 +1506,7 @@ Finalité : Aider les personnes dépendantes
 | 306 | 322 | 332 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p044-c02 -->
 - **Création** 1988
 - **Modification** 2010
 - **Fin du fait générateur** non borné
@@ -1529,7 +1529,7 @@ Finalité : Aider les familles
 | 226 | 229 | 229 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p044-c03 -->
 - **Création** 1992
 - **Modification** 2002
 - **Fin du fait générateur** non borné
@@ -1555,7 +1555,7 @@ Finalité : Développer le financement des entreprises sur capitaux
 | 56 | 48 | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p045-c01 -->
 - **Création** 1994
 - **Modification** 2026
 - **Fin du fait générateur** non borné
@@ -1578,7 +1578,7 @@ Finalité : Orienter l’épargne vers le capital-risque
 | 28 | 56 | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p045-c02 -->
 - **Création** 1996
 - **Modification** 2026
 - **Fin du fait générateur** 2028
@@ -1601,7 +1601,7 @@ Finalité : Favoriser le versement de la prestation compensatoire sous forme de 
 | 51 | 49 | 49 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p045-c03 -->
 - **Création** 2000
 - **Modification** 2020
 - **Fin du fait générateur** non borné
@@ -1627,7 +1627,7 @@ Finalité : Aider certains espaces géographiques (Outre-mer)
 | 741 | 825 | 800 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p046-c01 -->
 - **Création** 2000
 - **Modification** 2026
 - **Fin du fait générateur** 2029
@@ -1650,7 +1650,7 @@ Finalité : Orienter l’épargne vers le capital des PME d’un territoire donn
 | 8 | - | - |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p046-c02 -->
 - **Création** 2003
 - **Modification** 2025
 - **Fin du fait générateur** 2025
@@ -1673,7 +1673,7 @@ Finalité : Favoriser les reprises d’entreprises
 | Ε | ε | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p046-c03 -->
 - **Création** 2003
 - **Modification** 2008
 - **Fin du fait générateur** 2011
@@ -1699,7 +1699,7 @@ Finalité : Aider les personnes âgées ou handicapées
 | 15 | 13 | 1 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p047-c01 -->
 - **Création** 2004
 - **Modification** 2024
 - **Fin du fait générateur** 2026
@@ -1722,7 +1722,7 @@ Finalité : Aider le secteur agricole
 | 33 | 40 | 41 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p047-c02 -->
 - **Création** 2006
 - **Modification** 2026
 - **Fin du fait générateur** 2027
@@ -1745,7 +1745,7 @@ Finalité : Aider le secteur sylvicole
 | 1 | 1 | 1 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p047-c03 -->
 - **Création** 2006
 - **Modification** 2006
 - **Fin du fait générateur** non borné
@@ -1771,7 +1771,7 @@ Finalité : Développer l’enseignement supérieur
 | 225 | 228 | 228 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p048-c01 -->
 - **Création** 1992
 - **Modification** 2002
 - **Fin du fait générateur** non borné
@@ -1794,7 +1794,7 @@ Finalité : Aider le secteur audiovisuel (production)
 | 35 | 35 | 35 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p048-c02 -->
 - **Création** 2006
 - **Modification** 2024
 - **Fin du fait générateur** 2029
@@ -1817,7 +1817,7 @@ Finalité : Orienter l’épargne vers le capital des PME d’un territoire donn
 | 8 | 5 | 5 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p048-c03 -->
 - **Création** 2006
 - **Modification** 2026
 - **Fin du fait générateur** non borné
@@ -1843,7 +1843,7 @@ Finalité : Développer les emplois de service à la personne
 | 6 879 | 7 107 | 7 117 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p049-c01 -->
 - **Création** 2006
 - **Modification** 2026
 - **Fin du fait générateur** non borné
@@ -1866,7 +1866,7 @@ Finalité : Aider les propriétaires à protéger le patrimoine culturel privé
 | 1 | 1 | 1 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p049-c02 -->
 - **Création** 2007
 - **Modification** 2007
 - **Fin du fait générateur** non borné
@@ -1889,7 +1889,7 @@ Finalité : Aider les propriétaires à protéger le patrimoine culturel privé
 | 38 | 36 | 36 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p049-c03 -->
 - **Création** 2008
 - **Modification** 2024
 - **Fin du fait générateur** non borné
@@ -1915,7 +1915,7 @@ Finalité : Augmenter l’offre de logements locatifs
 | 35 | 28 | 29 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p050-c01 -->
 - **Création** 2008
 - **Modification** 2023
 - **Fin du fait générateur** 2025
@@ -1938,7 +1938,7 @@ Finalité : Augmenter l’offre de logements locatifs
 | 19 | 15 | 15 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p050-c02 -->
 - **Création** 2008
 - **Modification** 2023
 - **Fin du fait générateur** 2025
@@ -1961,7 +1961,7 @@ Finalité : Augmenter l’offre de logements locatifs
 | 222 | 171 | 167 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p050-c03 -->
 - **Création** 2008
 - **Modification** 2023
 - **Fin du fait générateur** 2025
@@ -1987,7 +1987,7 @@ Finalité : Aider certains espaces géographiques (Outre-mer)
 | 10 | 11 | 11 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p051-c01 -->
 - **Création** 2009
 - **Modification** 2024
 - **Fin du fait générateur** 2029
@@ -2010,7 +2010,7 @@ Finalité : Augmenter l’offre de logements locatifs
 | ε | ε | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p051-c02 -->
 - **Création** 2009
 - **Modification** 2023
 - **Fin du fait générateur** 2025
@@ -2033,7 +2033,7 @@ Finalité : Augmenter l’offre de logements locatifs
 | 1 | ε | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p051-c03 -->
 - **Création** 2009
 - **Modification** 2023
 - **Fin du fait générateur** 2025
@@ -2059,7 +2059,7 @@ Finalité : Aider certains espaces géographiques (Outre-mer)
 | 5 | 3 | 3 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p052-c01 -->
 - **Création** 2011
 - **Modification** 2026
 - **Fin du fait générateur** non borné
@@ -2082,7 +2082,7 @@ Finalité : Augmenter l’offre de logements locatifs
 | 1 493 | 1 349 | 1 199 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p052-c02 -->
 - **Création** 2012
 - **Modification** 2020
 - **Fin du fait générateur** 2024
@@ -2105,7 +2105,7 @@ Finalité : Aider le secteur sylvicole
 | 20 | 22 | 22 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p052-c03 -->
 - **Création** 2013
 - **Modification** 2025
 - **Fin du fait générateur** 2027
@@ -2131,7 +2131,7 @@ Finalité : Aider le secteur de la presse
 | ε | ε | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p053-c01 -->
 - **Création** 2015
 - **Modification** 2025
 - **Fin du fait générateur** 2027
@@ -2154,7 +2154,7 @@ Finalité : Augmenter l’offre de logements locatifs
 | 4 | 8 | 11 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p053-c02 -->
 - **Création** 2018
 - **Modification** 2024
 - **Fin du fait générateur** 2027
@@ -2177,7 +2177,7 @@ Finalité : Augmenter l’offre de logements locatifs
 | 12 | 13 | 13 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p053-c03 -->
 - **Création** 2019
 - **Modification** 2026
 - **Fin du fait générateur** non borné
@@ -2203,7 +2203,7 @@ Finalité : Augmenter l’offre de logements locatifs
 | 24 | 32 | - |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p054-c01 -->
 - **Création** 2020
 - **Modification** 2024
 - **Fin du fait générateur** 2025
@@ -2226,7 +2226,7 @@ Finalité : Accroître l’offre de logements locatifs à loyers abordables
 | 12 | 19 | 19 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p054-c02 -->
 - **Création** 2021
 - **Modification** 2025
 - **Fin du fait générateur** 2027
@@ -2249,7 +2249,7 @@ Finalité : Orienter l’épargne des ménages vers le capital des jeunes entrep
 | 8 | 14 | 15 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p054-c03 -->
 - **Création** 2024
 - **Modification** 2026
 - **Fin du fait générateur** 2028
@@ -2275,7 +2275,7 @@ Finalité : Orienter l’épargne des ménages vers le capital des jeunes entrep
 | 19 | 21 | 21 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p055-c01 -->
 - **Création** 2024
 - **Modification** 2026
 - **Fin du fait générateur** 2028
@@ -2300,7 +2300,7 @@ Finalité : Aider certains espaces géographiques (Outre-mer)
 | 462 | 462 | 462 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p055-c02 -->
 - **Création** 1960
 - **Modification** 2018
 - **Fin du fait générateur** non borné
@@ -2323,7 +2323,7 @@ Finalité : Aider les secteurs artistique et sportif
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p055-c03 -->
 - **Création** 1953
 - **Modification** 1994
 - **Fin du fait générateur** non borné
@@ -2349,7 +2349,7 @@ Finalité : Aider les personnes victimes d’actes terroristes
 | 0 | 0 | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p056-c01 -->
 - **Création** 2016
 - **Modification** 2016
 - **Fin du fait générateur** non borné
@@ -2376,7 +2376,7 @@ Finalité : Aider le secteur agricole
 | 2 | 2 | 2 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p056-c02 -->
 - **Création** 1939
 - **Modification** 2013
 - **Fin du fait générateur** non borné
@@ -2399,7 +2399,7 @@ Finalité : Aider les bénéficiaires de récompenses civiles et militaires
 | Ε | - | - |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p056-c03 -->
 - **Création** 1939
 - **Modification** 2026
 - **Fin du fait générateur** 2025
@@ -2425,7 +2425,7 @@ Finalité : Orienter l’épargne des salariés vers le capital de leur entrepri
 | 3 077 | 3 077 | 3 077 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p057-c01 -->
 - **Création** 1973
 - **Modification** 2026
 - **Fin du fait générateur** non borné
@@ -2449,7 +2449,7 @@ Finalité : Développer l’apprentissage
 | 696 | 702 | 717 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p057-c02 -->
 - **Création** 1977
 - **Modification** 2015
 - **Fin du fait générateur** non borné
@@ -2473,7 +2473,7 @@ Finalité : Aider les entreprises à financer la restauration de leurs salariés
 | 496 | 528 | 528 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p057-c03 -->
 - **Création** 1967
 - **Modification** 2023
 - **Fin du fait générateur** non borné
@@ -2500,7 +2500,7 @@ Finalité : Aider les entreprises à financer les vacances de leurs salariés
 | 88 | 89 | 88 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p058-c01 -->
 - **Création** 1982
 - **Modification** 2009
 - **Fin du fait générateur** non borné
@@ -2523,7 +2523,7 @@ Finalité : Inciter les salariés à utiliser les transports en commun pour le t
 | 227 | 233 | 243 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p058-c02 -->
 - **Création** 1948
 - **Modification** 2026
 - **Fin du fait générateur** non borné
@@ -2546,7 +2546,7 @@ Finalité : Aider les allocataires de la médaille d’honneur du travail
 | 9 | - | - |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p058-c03 -->
 - **Création** 1948
 - **Modification** 2026
 - **Fin du fait générateur** 2025
@@ -2572,7 +2572,7 @@ Finalité : Aider les personnes allocataires d’indemnités pour accidents du t
 | 565 | 589 | 242 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p059-c01 -->
 - **Création** 1927
 - **Modification** 2009
 - **Fin du fait générateur** non borné
@@ -2595,7 +2595,7 @@ Finalité : Aider les sapeurs-pompiers volontaires
 | 84 | 84 | 84 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p059-c02 -->
 - **Création** 1996
 - **Modification** 2004
 - **Fin du fait générateur** non borné
@@ -2618,7 +2618,7 @@ Finalité : Aider les expatriés (salariés)
 | 69 | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p059-c03 -->
 - **Création** 1976
 - **Modification** 2026
 - **Fin du fait générateur** non borné
@@ -2644,7 +2644,7 @@ Finalité : Aider les anciens combattants
 | 87 | 85 | 77 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p060-c01 -->
 - **Création** 1934
 - **Modification** 2023
 - **Fin du fait générateur** non borné
@@ -2667,7 +2667,7 @@ Finalité : Augmenter le nombre de réservistes, de personnes accomplissant un s
 | 113 | 113 | 110 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p060-c02 -->
 - **Création** 2000
 - **Modification** 2010
 - **Fin du fait générateur** non borné
@@ -2690,7 +2690,7 @@ Finalité : Orienter l’épargne vers le capital des entreprises
 | 44 | 40 | 40 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p060-c03 -->
 - **Création** 1992
 - **Modification** 2000
 - **Fin du fait générateur** non borné
@@ -2716,7 +2716,7 @@ Finalité : Favoriser les créations et reprises d’entreprises
 | ε | ε | - |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p061-c01 -->
 - **Création** 2003
 - **Modification** 2026
 - **Fin du fait générateur** 2025
@@ -2739,7 +2739,7 @@ Finalité : Renforcer l’attractivité du territoire
 | 444 | 354 | 347 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p061-c02 -->
 - **Création** 2003
 - **Modification** 2018
 - **Fin du fait générateur** non borné
@@ -2762,7 +2762,7 @@ Finalité : Aider les étudiants qui travaillent. Développer l’emploi estudia
 | 338 | 350 | 358 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p061-c03 -->
 - **Création** 2004
 - **Modification** 2007
 - **Fin du fait générateur** non borné
@@ -2788,7 +2788,7 @@ Finalité : Aider les personnes victimes de l’amiante
 | 9 | 10 | 10 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p062-c01 -->
 - **Création** 2004
 - **Modification** 2004
 - **Fin du fait générateur** non borné
@@ -2811,7 +2811,7 @@ Finalité : Développer les emplois de service à la personne
 | 43 | 43 | 43 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p062-c02 -->
 - **Création** 2005
 - **Modification** 2024
 - **Fin du fait générateur** non borné
@@ -2834,7 +2834,7 @@ Finalité : Favoriser la rupture conventionnelle du contrat de travail
 | 338 | 352 | 888 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p062-c03 -->
 - **Création** 2008
 - **Modification** 2026
 - **Fin du fait générateur** non borné
@@ -2860,7 +2860,7 @@ Finalité : Orienter l’épargne vers la préparation de la retraite
 | 6 | 7 | 7 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p063-c01 -->
 - **Création** 2011
 - **Modification** 2026
 - **Fin du fait générateur** non borné
@@ -2883,7 +2883,7 @@ Finalité : Inciter les militaires à une seconde carrière professionnelle
 | 3 | 1 | 2 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p063-c02 -->
 - **Création** 2008
 - **Modification** 2019
 - **Fin du fait générateur** 2030
@@ -2906,7 +2906,7 @@ Finalité : Accompagner la politique de redéploiement des armées
 | ε | ε | - |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p063-c03 -->
 - **Création** 2008
 - **Modification** 2018
 - **Fin du fait générateur** 2025
@@ -2932,7 +2932,7 @@ Finalité : Aider les personnes dépendantes
 | 19 | 19 | 19 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p064-c01 -->
 - **Création** 1969
 - **Modification** 1969
 - **Fin du fait générateur** non borné
@@ -2955,7 +2955,7 @@ Finalité : Aider les personnes victimes des essais nucléaires
 | 1 | 1 | 1 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p064-c02 -->
 - **Création** 2010
 - **Modification** 2010
 - **Fin du fait générateur** non borné
@@ -2978,7 +2978,7 @@ Finalité : Aider les militaires
 | 8 | 12 | 12 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p064-c03 -->
 - **Création** 2016
 - **Modification** 2016
 - **Fin du fait générateur** non borné
@@ -3004,7 +3004,7 @@ Finalité : Aider les policiers, gendarmes
 | 15 | 14 | 14 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p065-c01 -->
 - **Création** 2016
 - **Modification** 2016
 - **Fin du fait générateur** non borné
@@ -3027,7 +3027,7 @@ Finalité : Favoriser le recours aux heures supplémentaires
 | 2 212 | 2 219 | 2 273 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p065-c02 -->
 - **Création** 2018
 - **Modification** 2022
 - **Fin du fait générateur** non borné
@@ -3050,7 +3050,7 @@ Finalité : Renforcer le soutien au pouvoir d’achat des salariés et l’attra
 | 200 | 200 | 200 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p065-c03 -->
 - **Création** 2022
 - **Modification**
 - **Fin du fait générateur** 2028
@@ -3078,7 +3078,7 @@ Finalité : Aider les allocataires d’aides au logement
 | 60 | 62 | 62 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p066-c01 -->
 - **Création** 1971
 - **Modification** 2023
 - **Fin du fait générateur** non borné
@@ -3101,7 +3101,7 @@ Finalité : Aider la garde des jeunes enfants
 | 1 577 | 1 598 | 1 598 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p066-c02 -->
 - **Création** 1926
 - **Modification** 2014
 - **Fin du fait générateur** non borné
@@ -3124,7 +3124,7 @@ Finalité : Aider les allocataires de prestations d’assistance et d’assuranc
 | 131 | 131 | 131 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p066-c03 -->
 - **Création** 1939
 - **Modification** 2016
 - **Fin du fait générateur** non borné
@@ -3150,7 +3150,7 @@ Finalité : Aider les personnes en longue-maladie indemnisées par la sécurité
 | 535 | 566 | 295 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p067-c01 -->
 - **Création** 1978
 - **Modification** 1996
 - **Fin du fait générateur** non borné
@@ -3173,7 +3173,7 @@ Finalité : Aider les personnes dépendantes
 | 139 | 139 | 139 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p067-c02 -->
 - **Création** 2001
 - **Modification** 2003
 - **Fin du fait générateur** non borné
@@ -3196,7 +3196,7 @@ Finalité : Aider les personnes handicapées
 | 102 | 111 | 120 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p067-c03 -->
 - **Création** 2005
 - **Modification** 2005
 - **Fin du fait générateur** non borné
@@ -3225,7 +3225,7 @@ Finalité : Aider les personnes retraitées
 | 5 347 | 5 598 | 4 715 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p068-c01 -->
 - **Création** 1977
 - **Modification** 1998
 - **Fin du fait générateur** non borné
@@ -3248,7 +3248,7 @@ Finalité : Développer la distribution d’actions gratuites
 | 263 | 223 | 223 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p068-c02 -->
 - **Création** 2015
 - **Modification** 2019
 - **Fin du fait générateur** non borné
@@ -3273,7 +3273,7 @@ Finalité : Aider les assistants maternels
 | 464 | 464 | 464 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p068-c03 -->
 - **Création** 1979
 - **Modification** 1981
 - **Fin du fait générateur** non borné
@@ -3299,7 +3299,7 @@ Finalité : Développer la distribution de stock-options
 | 8 | 9 | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p069-c01 -->
 - **Création** 1989
 - **Modification** 2012
 - **Fin du fait générateur** 2012
@@ -3322,7 +3322,7 @@ Finalité : Favoriser la cession d’entreprises par leurs créateurs
 | 65 | 50 | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p069-c02 -->
 - **Création** 1997
 - **Modification** 2026
 - **Fin du fait générateur** non borné
@@ -3345,7 +3345,7 @@ Finalité : Développer la distribution d’actions gratuites
 | 5 | 5 | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p069-c03 -->
 - **Création** 2004
 - **Modification** 2012
 - **Fin du fait générateur** 2012
@@ -3371,7 +3371,7 @@ Finalité : Aider les personnes retraitées à acquérir leur logement
 | 405 | 412 | 448 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p070-c01 -->
 - **Création** 2006
 - **Modification** 2019
 - **Fin du fait générateur** non borné
@@ -3394,7 +3394,7 @@ Finalité : Aider les bénéficiaires de récompenses civiles et militaires
 | 1 | ε | 0 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p070-c02 -->
 - **Création** 2015
 - **Modification** 2015
 - **Fin du fait générateur** non borné
@@ -3417,7 +3417,7 @@ Finalité : Favoriser la croissance des entreprises en alignant les intérêts d
 | - | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p070-c03 -->
 - **Création** 2025
 - **Modification** 2026
 - **Fin du fait générateur** non borné
@@ -3447,7 +3447,7 @@ Finalité : Augmenter l’offre de logements locatifs
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p071-c01 -->
 - **Création** 2016
 - **Modification** 2016
 - **Fin du fait générateur** non borné
@@ -3472,7 +3472,7 @@ Finalité : Conserver et améliorer le patrimoine immobilier. Faciliter l’acc�
 | 2 090 | 2 190 | 2 290 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p071-c02 -->
 - **Création** 1989
 - **Modification** 2008
 - **Fin du fait générateur** non borné
@@ -3495,7 +3495,7 @@ Finalité : Augmenter l’offre de logements loués sous conditions de ressource
 | 8 | 6 | 5 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p071-c03 -->
 - **Création** 1996
 - **Modification** 2023
 - **Fin du fait générateur** 2025
@@ -3521,7 +3521,7 @@ Finalité : Augmenter l’offre de logements locatifs
 | 6 | 4 | 3 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p072-c01 -->
 - **Création** 2003
 - **Modification** 2023
 - **Fin du fait générateur** 2025
@@ -3544,7 +3544,7 @@ Finalité : Augmenter l’offre de logements loués sous conditions de ressource
 | 1 | 1 | 1 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p072-c02 -->
 - **Création** 1998
 - **Modification** 2023
 - **Fin du fait générateur** 2025
@@ -3567,7 +3567,7 @@ Finalité : Augmenter l’offre de logements loués dans certaines zones
 | 4 | 3 | 3 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p072-c03 -->
 - **Création** 2005
 - **Modification** 2023
 - **Fin du fait générateur** 2025
@@ -3593,7 +3593,7 @@ Finalité : Favoriser l’entretien des espaces naturels
 | 1 | 1 | 1 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p073-c01 -->
 - **Création** 2005
 - **Modification** 2006
 - **Fin du fait générateur** non borné
@@ -3616,7 +3616,7 @@ Finalité : Augmenter l’offre de logements loués sous conditions de ressource
 | 12 | 10 | 8 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p073-c02 -->
 - **Création** 2006
 - **Modification** 2023
 - **Fin du fait générateur** 2025
@@ -3639,7 +3639,7 @@ Finalité : Augmenter l’offre de logements loués sous conditions de ressource
 | 47 | 46 | 45 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p073-c03 -->
 - **Création** 2006
 - **Modification** 2023
 - **Fin du fait générateur** 2016
@@ -3665,7 +3665,7 @@ Finalité : Augmenter l’offre de logements locatifs
 | 3 | 3 | 3 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p074-c01 -->
 - **Création** 2008
 - **Modification** 2008
 - **Fin du fait générateur** non borné
@@ -3688,7 +3688,7 @@ Finalité : Augmenter l’offre de logements locatifs
 | 21 | 16 | 11 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p074-c02 -->
 - **Création** 2016
 - **Modification** 2023
 - **Fin du fait générateur** 2022
@@ -3711,7 +3711,7 @@ Finalité : Relancer la construction de logements neufs et la réhabilitation de
 | - | - | 20 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p074-c03 -->
 - **Création** 2026
 - **Modification**
 - **Fin du fait générateur** non borné
@@ -3739,7 +3739,7 @@ Finalité : Aider les propriétaires à protéger le patrimoine culturel privé
 | 64 | 70 | 70 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p075-c01 -->
 - **Création** 1976
 - **Modification** 2020
 - **Fin du fait générateur** non borné
@@ -3762,7 +3762,7 @@ Finalité : Promouvoir la rénovation énergétique des passoires thermiques
 | 7 | 7 | 7 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p075-c02 -->
 - **Création** 2023
 - **Modification** 2026
 - **Fin du fait générateur** non borné
@@ -3793,7 +3793,7 @@ Finalité : Orienter l’épargne vers l’immobilier
 | 331 | 232 | 158 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p076-c01 -->
 - **Création** 1978
 - **Modification** 2005
 - **Fin du fait générateur** non borné
@@ -3816,7 +3816,7 @@ Finalité : Orienter l’épargne vers l’immobilier social
 | 1 045 | 785 | 584 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p076-c02 -->
 - **Création** 1952
 - **Modification** 2008
 - **Fin du fait générateur** non borné
@@ -3839,7 +3839,7 @@ Finalité : Orienter l’épargne vers l’immobilier social
 | 85 | 62 | 45 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p076-c03 -->
 - **Création** 1975
 - **Modification** 2008
 - **Fin du fait générateur** non borné
@@ -3865,7 +3865,7 @@ Finalité : Orienter l’épargne vers les projets de développement industriel 
 | 427 | 324 | 243 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p077-c01 -->
 - **Création** 1983
 - **Modification** 2006
 - **Fin du fait générateur** non borné
@@ -3888,7 +3888,7 @@ Finalité : Favoriser l’épargne des contribuables modestes
 | 149 | 109 | 88 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p077-c02 -->
 - **Création** 1982
 - **Modification** 2013
 - **Fin du fait générateur** non borné
@@ -3911,7 +3911,7 @@ Finalité : Aider l’épargne des jeunes
 | 12 | 10 | 9 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p077-c03 -->
 - **Création** 1996
 - **Modification** 2000
 - **Fin du fait générateur** non borné
@@ -3937,7 +3937,7 @@ Finalité : Orienter l’épargne des salariés vers le capital de leur entrepri
 | 698 | 698 | 698 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p078-c01 -->
 - **Création** 1986
 - **Modification** 2026
 - **Fin du fait générateur** non borné
@@ -3960,7 +3960,7 @@ Finalité : Orienter l’épargne vers le capital des entreprises
 | 488 | 526 | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p078-c02 -->
 - **Création** 1992
 - **Modification** 2014
 - **Fin du fait générateur** non borné
@@ -3983,7 +3983,7 @@ Finalité : Orienter l’épargne vers des produits de moyen-long terme
 | 584 | 584 | 574 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p078-c03 -->
 - **Création** 1982
 - **Modification** 2019
 - **Fin du fait générateur** non borné
@@ -4009,7 +4009,7 @@ Finalité : Orienter l’épargne vers le capital des entreprises
 | 2 | 2 | 2 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p079-c01 -->
 - **Création** 1998
 - **Modification** 2013
 - **Fin du fait générateur** non borné
@@ -4032,7 +4032,7 @@ Finalité : Orienter l’épargne vers le capital-risque
 | 12 | 8 | 8 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p079-c02 -->
 - **Création** 1984
 - **Modification** 2001
 - **Fin du fait générateur** non borné
@@ -4055,7 +4055,7 @@ Finalité : Favoriser l’épargne des contribuables modestes
 | 147 | 119 | 122 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p079-c03 -->
 - **Création** 1992
 - **Modification** 2000
 - **Fin du fait générateur** non borné
@@ -4081,7 +4081,7 @@ Finalité : Favoriser la capitalisation des entreprises françaises
 | 9 | 6 | 6 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p080-c01 -->
 - **Création** 2008
 - **Modification** 2016
 - **Fin du fait générateur** non borné
@@ -4104,7 +4104,7 @@ Orienter l’épargne des ménages vers le capital des entreprises contribuant a
 | Nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p080-c02 -->
 - **Création** 2024
 - **Modification**
 - **Fin du fait générateur** non borné
@@ -4129,7 +4129,7 @@ Finalité : Orienter l’épargne vers les pays en développement
 | 2 | 2 | 2 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p080-c03 -->
 - **Création** 2007
 - **Modification** 2007
 - **Fin du fait générateur** non borné
@@ -4155,7 +4155,7 @@ Finalité : Aider les entreprises de divers secteurs
 | 6 | 7 | 6 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p081-c01 -->
 - **Création** 2015
 - **Modification** 2023
 - **Fin du fait générateur** non borné
@@ -4182,7 +4182,7 @@ Finalité : Favoriser l’acquisition de logements
 | 15 | 15 | 15 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p081-c02 -->
 - **Création** 2003
 - **Modification** 2014
 - **Fin du fait générateur** non borné
@@ -4205,7 +4205,7 @@ Finalité : Aider les personnes modestes âgées ou invalides
 | 11 | 11 | 12 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p081-c03 -->
 - **Création** 2003
 - **Modification** 2016
 - **Fin du fait générateur** non borné
@@ -4231,7 +4231,7 @@ Finalité : Aider le secteur immobilier social
 | 10 | 10 | 10 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p082-c01 -->
 - **Création** 2005
 - **Modification** 2026
 - **Fin du fait générateur** 2027
@@ -4254,7 +4254,7 @@ Finalité : Aider le secteur immobilier social
 | Ε | ε | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p082-c02 -->
 - **Création** 2006
 - **Modification** 2026
 - **Fin du fait générateur** 2027
@@ -4277,7 +4277,7 @@ Finalité : Développement et amélioration de l’offre de logement
 | 35 | 35 | 40 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p082-c03 -->
 - **Création** 2011
 - **Modification** 2011
 - **Fin du fait générateur** non borné
@@ -4303,7 +4303,7 @@ Finalité : Aider les personnes âgées, modestes ou handicapées
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p083-c01 -->
 - **Création** 2011
 - **Modification** 2011
 - **Fin du fait générateur** non borné
@@ -4328,7 +4328,7 @@ Finalité : Aider les personnes âgées, modestes ou handicapées
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p083-c02 -->
 - **Création** 2020
 - **Modification** 2026
 - **Fin du fait générateur** 2029
@@ -4351,7 +4351,7 @@ Finalité : Conserver le plein avantage du régime fiscal des logements situés 
 | - | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p083-c03 -->
 - **Création** 2025
 - **Modification**
 - **Fin du fait générateur** non borné
@@ -4379,7 +4379,7 @@ Finalité : Aider l’acquisition d’œuvres par les institutions culturelles
 | 3 | 3 | 3 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p084-c01 -->
 - **Création** 1976
 - **Modification** 2003
 - **Fin du fait générateur** non borné
@@ -4402,7 +4402,7 @@ Finalité : Renforcer l’attractivité du marché de l’art en France
 | 23 | 10 | 10 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p084-c02 -->
 - **Création** 2005
 - **Modification** 2013
 - **Fin du fait générateur** non borné
@@ -4425,7 +4425,7 @@ Finalité : Développement et amélioration de l’offre de logement
 | Nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p084-c03 -->
 - **Création** 2011
 - **Modification** 2025
 - **Fin du fait générateur** 2026
@@ -4453,7 +4453,7 @@ Finalité : Aider les dirigeants de PME partant à la retraite
 | 88 | 63 | 63 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p085-c01 -->
 - **Création** 2005
 - **Modification** 2025
 - **Fin du fait générateur** 2031
@@ -4476,7 +4476,7 @@ Finalité : Favoriser la transmission d’entreprises
 | 209 | 83 | 83 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p085-c02 -->
 - **Création** 2013
 - **Modification** 2017
 - **Fin du fait générateur** non borné
@@ -4501,7 +4501,7 @@ Finalité : Orienter l’épargne des salariés vers le capital de leur entrepri
 | 123 | 111 | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p085-c03 -->
 - **Création** 1978
 - **Modification** 2019
 - **Fin du fait générateur** non borné
@@ -4527,7 +4527,7 @@ Finalité : Orienter l’épargne vers le capital des entreprises
 | Nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p086-c01 -->
 - **Création** 1978
 - **Modification** 2007
 - **Fin du fait générateur** non borné
@@ -4550,7 +4550,7 @@ Finalité : Orienter l’épargne vers le capital des entreprises
 | Nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p086-c02 -->
 - **Création** 1999
 - **Modification** 2007
 - **Fin du fait générateur** non borné
@@ -4573,7 +4573,7 @@ Finalité : Orienter l’épargne vers le capital-risque
 | Ε | ε | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p086-c03 -->
 - **Création** 1999
 - **Modification** 2007
 - **Fin du fait générateur** non borné
@@ -4599,7 +4599,7 @@ Finalité : Encourager les placements des non-résidents dans l’économie fran
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p087-c01 -->
 - **Création** 1987
 - **Modification** 2016
 - **Fin du fait générateur** non borné
@@ -4622,7 +4622,7 @@ Finalité : Orienter l’épargne vers le capital des entreprises
 | 92 | 118 | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p087-c02 -->
 - **Création** 1992
 - **Modification** 2025
 - **Fin du fait générateur** non borné
@@ -4645,7 +4645,7 @@ Finalité : Orienter l’épargne vers le capital-risque
 | ε | ε | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p087-c03 -->
 - **Création** 2000
 - **Modification** 2009
 - **Fin du fait générateur** non borné
@@ -4671,7 +4671,7 @@ Finalité : Favoriser la capitalisation des entreprises françaises
 | 7 | 3 | 3 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p088-c01 -->
 - **Création** 2008
 - **Modification** 2016
 - **Fin du fait générateur** non borné
@@ -4694,7 +4694,7 @@ Orienter l’épargne des ménages vers le capital des entreprises contribuant a
 | Nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p088-c02 -->
 - **Création** 2024
 - **Modification**
 - **Fin du fait générateur** non borné
@@ -4721,7 +4721,7 @@ Finalité : Augmenter les cessions de licences et brevets
 | Ε | ε | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p088-c03 -->
 - **Création** 1979
 - **Modification** 2018
 - **Fin du fait générateur** 2020
@@ -4749,7 +4749,7 @@ Finalité : Aider les secteurs artistique et scientifique
 | ε | ε | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p089-c01 -->
 - **Création** 1986
 - **Modification** 2008
 - **Fin du fait générateur** non borné
@@ -4772,7 +4772,7 @@ Finalité : Réduire les zones à faible densité médicale
 | 50 | 50 | 50 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p089-c02 -->
 - **Création** 2005
 - **Modification** 2005
 - **Fin du fait générateur** non borné
@@ -4795,7 +4795,7 @@ Finalité : Aider les arbitres
 | 7 | 7 | 7 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p089-c03 -->
 - **Création** 2006
 - **Modification** 2006
 - **Fin du fait générateur** non borné
@@ -4821,7 +4821,7 @@ Finalité : Aider les personnes handicapées
 | 79 | 79 | 79 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p090-c01 -->
 - **Création** 2019
 - **Modification**
 - **Fin du fait générateur** non borné
@@ -4846,7 +4846,7 @@ Finalité : Inciter les médecins au conventionnement avec la sécurité sociale
 | 35 | 39 | 39 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p090-c02 -->
 - **Création** 1963
 - **Modification** 2000
 - **Fin du fait générateur** non borné
@@ -4869,7 +4869,7 @@ Finalité : Inciter les médecins au conventionnement avec la sécurité sociale
 | 71 | 82 | 82 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p090-c03 -->
 - **Création** 1972
 - **Modification** 1972
 - **Fin du fait générateur** non borné
@@ -4895,7 +4895,7 @@ Finalité : Aider les sportifs à se réinsérer
 | nc | - | - |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p091-c01 -->
 - **Création** 1948
 - **Modification** 2026
 - **Fin du fait générateur** 2025
@@ -4920,7 +4920,7 @@ Finalité : Aider le secteur artistique (jeunes artistes plastiques)
 | 1 | 1 | 1 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p091-c02 -->
 - **Création** 2005
 - **Modification** 2005
 - **Fin du fait générateur** non borné
@@ -4947,7 +4947,7 @@ Finalité : Aider le secteur agricole
 | 76 | 35 | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p091-c03 -->
 - **Création** 2018
 - **Modification** 2026
 - **Fin du fait générateur** 2028
@@ -4973,7 +4973,7 @@ Limiter les effets de l’inflation sur la détermination du résultat imposable
 | Ε | - | - |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p092-c01 -->
 - **Création** 2024
 - **Modification**
 - **Fin du fait générateur** 2024
@@ -4996,7 +4996,7 @@ Finalité : Limiter les effets sur la détermination du résultat imposable des 
 | 6 | 6 | 6 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p092-c02 -->
 - **Création** 2025
 - **Modification**
 - **Fin du fait générateur** 2027
@@ -5022,7 +5022,7 @@ Finalité : Aider le secteur agricole
 | 52 | 58 | 58 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p092-c03 -->
 - **Création** 1992
 - **Modification** 2006
 - **Fin du fait générateur** non borné
@@ -5048,7 +5048,7 @@ Finalité : Aider les exploitants agricoles allocataires d’indemnités pour ac
 | 3 | 3 | 0 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p093-c01 -->
 - **Création** 2024
 - **Modification**
 - **Fin du fait générateur** non borné
@@ -5073,7 +5073,7 @@ Finalité : Aider le secteur agricole
 | 11 | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p093-c02 -->
 - **Création** 2005
 - **Modification** 2006
 - **Fin du fait générateur** non borné
@@ -5096,7 +5096,7 @@ Finalité : Aider le secteur agricole
 | 0 | 1 | 1 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p093-c03 -->
 - **Création** 2012
 - **Modification** 2012
 - **Fin du fait générateur** non borné
@@ -5126,7 +5126,7 @@ Finalité : Favoriser la location d’une partie de son habitation
 | Nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p094-c01 -->
 - **Création** 1952
 - **Modification** 2024
 - **Fin du fait générateur** 2026
@@ -5149,7 +5149,7 @@ Finalité : Encourager la production d’énergies renouvelables
 | 6 | 6 | 6 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p094-c02 -->
 - **Création** 2008
 - **Modification** 2008
 - **Fin du fait générateur** non borné
@@ -5174,7 +5174,7 @@ Finalité : Aider le secteur immobilier
 | 10 | 10 | 10 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p094-c03 -->
 - **Création** 1981
 - **Modification** 2019
 - **Fin du fait générateur** non borné
@@ -5205,7 +5205,7 @@ Finalité : Aider les dirigeants d’entreprises individuelles partant à la ret
 | 67 | 67 | 67 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p095-c01 -->
 - **Création** 2005
 - **Modification** 2025
 - **Fin du fait générateur** non borné
@@ -5228,7 +5228,7 @@ Finalité : Aider les personnes en longue-maladie indemnisées par la sécurité
 | 43 | 45 | 24 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p095-c02 -->
 - **Création** 2016
 - **Modification** 2016
 - **Fin du fait générateur** non borné
@@ -5260,7 +5260,7 @@ Finalité : Augmenter les dépenses de recherche
 | 7 273 | 7 067 | 7 382 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p096-c01 -->
 - **Création** 1982
 - **Modification** 2025
 - **Fin du fait générateur** non borné
@@ -5283,7 +5283,7 @@ Finalité : Orienter l’épargne vers le capital-risque
 | Nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p096-c02 -->
 - **Création** 1999
 - **Modification** 1999
 - **Fin du fait générateur** non borné
@@ -5309,7 +5309,7 @@ Finalité : Augmenter les dépenses de recherche et d’innovation
 | 417 | 340 | 350 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p097-c01 -->
 - **Création** 2012
 - **Modification** 2025
 - **Fin du fait générateur** 2027
@@ -5332,7 +5332,7 @@ Finalité : Encourager la recherche partenariale entre les entreprises et les or
 | 23 | 31 | 32 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p097-c02 -->
 - **Création** 2021
 - **Modification** 2026
 - **Fin du fait générateur** 2028
@@ -5357,7 +5357,7 @@ Finalité : Améliorer la compétitivité des entreprises
 | 215 | 207 | 207 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p097-c03 -->
 - **Création** 2015
 - **Modification** 2018
 - **Fin du fait générateur** 2017
@@ -5383,7 +5383,7 @@ Finalité : Aider les entreprises grandes consommatrices d’énergie
 | 15 | 14 | 14 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p098-c01 -->
 - **Création** 2015
 - **Modification** 2025
 - **Fin du fait générateur** 2030
@@ -5406,7 +5406,7 @@ Finalité : Aider les entreprises grandes consommatrices d’énergie
 | 5 | 4 | 4 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p098-c02 -->
 - **Création** 2018
 - **Modification**
 - **Fin du fait générateur** 2022
@@ -5436,7 +5436,7 @@ Finalité : Aider le secteur artistique
 | 2 | 4 | 4 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p099-c01 -->
 - **Création** 1987
 - **Modification** 2026
 - **Fin du fait générateur** 2028
@@ -5461,7 +5461,7 @@ Finalité : Aider certains espaces géographiques (Corse)
 | 98 | 98 | 98 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p099-c02 -->
 - **Création** 2002
 - **Modification** 2026
 - **Fin du fait générateur** 2028
@@ -5484,7 +5484,7 @@ Finalité : Aider les entreprises ayant subi un sinistre
 | ε | ε | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p099-c03 -->
 - **Création** 2002
 - **Modification** 2002
 - **Fin du fait générateur** non borné
@@ -5510,7 +5510,7 @@ Finalité : Aider les familles
 | 210 | 217 | 217 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p100-c01 -->
 - **Création** 2003
 - **Modification** 2019
 - **Fin du fait générateur** non borné
@@ -5533,7 +5533,7 @@ Finalité : Aider les associations d’intérêt général
 | 1 811 | 1 894 | 1 894 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p100-c02 -->
 - **Création** 2003
 - **Modification** 2025
 - **Fin du fait générateur** non borné
@@ -5556,7 +5556,7 @@ Finalité : Aider à l’acquisition de son logement
 | 697 | 869 | 1 165 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p100-c03 -->
 - **Création** 2004
 - **Modification** 2025
 - **Fin du fait générateur** 2027
@@ -5582,7 +5582,7 @@ Finalité : Favoriser la formation
 | 105 | 7 | - |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p101-c01 -->
 - **Création** 2005
 - **Modification** 2025
 - **Fin du fait générateur** 2024
@@ -5605,7 +5605,7 @@ Finalité : Aider le secteur agricole biologique
 | 165 | 191 | 191 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p101-c02 -->
 - **Création** 2006
 - **Modification** 2024
 - **Fin du fait générateur** 2028
@@ -5628,7 +5628,7 @@ Finalité : Aider le secteur artistique
 | 59 | 42 | 42 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p101-c03 -->
 - **Création** 2005
 - **Modification** 2026
 - **Fin du fait générateur** 2029
@@ -5654,7 +5654,7 @@ Finalité : Diminuer la consommation énergétique des logements
 | 178 | 256 | 354 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p102-c01 -->
 - **Création** 2008
 - **Modification** 2024
 - **Fin du fait générateur** 2027
@@ -5677,7 +5677,7 @@ Finalité : Aider certains espaces géographiques (Outre-mer)
 | 126 | 137 | 137 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p102-c02 -->
 - **Création** 2009
 - **Modification** 2026
 - **Fin du fait générateur** non borné
@@ -5700,7 +5700,7 @@ Finalité : Améliorer la compétitivité des entreprises
 | 70 | 55 | 40 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p102-c03 -->
 - **Création** 2012
 - **Modification** 2021
 - **Fin du fait générateur** non borné
@@ -5726,7 +5726,7 @@ Finalité : Aider certains départements, territoires et collectivités d’Outr
 | 366 | 347 | 347 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p103-c01 -->
 - **Création** 2013
 - **Modification** 2026
 - **Fin du fait générateur** 2029
@@ -5749,7 +5749,7 @@ Finalité : Améliorer la compétitivité des entreprises
 | 1 232 | 1 554 | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p103-c02 -->
 - **Création** 2018
 - **Modification** 2023
 - **Fin du fait générateur** non borné
@@ -5772,7 +5772,7 @@ Finalité : Améliorer la compétitivité des entreprises
 | 5 | - | - |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p103-c03 -->
 - **Création** 2020
 - **Modification** 2025
 - **Fin du fait générateur** 2024
@@ -5798,7 +5798,7 @@ Finalité : Améliorer la compétitivité des entreprises
 | 81 | - | - |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p104-c01 -->
 - **Création** 2020
 - **Modification** 2023
 - **Fin du fait générateur** 2023
@@ -5821,7 +5821,7 @@ Finalité : Améliorer la compétitivité des entreprises
 | 12 | 8 | 8 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p104-c02 -->
 - **Création** 2020
 - **Modification** 2026
 - **Fin du fait générateur** 2027
@@ -5844,7 +5844,7 @@ Finalité : Encourager l’acquisition de véhicules particuliers et utilitaires
 | Ε | ε | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p104-c03 -->
 - **Création** 2021
 - **Modification** 2025
 - **Fin du fait générateur** 2025
@@ -5870,7 +5870,7 @@ Finalité : Clarifier et adapter temporairement le traitement fiscal de l’amor
 | 29 | 29 | 29 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p105-c01 -->
 - **Création** 2021
 - **Modification** 2026
 - **Fin du fait générateur** 2029
@@ -5893,7 +5893,7 @@ Finalité : Clarifier et adapter temporairement le traitement fiscal de l’amor
 | 39 | 116 | 116 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p105-c02 -->
 - **Création** 2024
 - **Modification** 2026
 - **Fin du fait générateur** 2028
@@ -5916,7 +5916,7 @@ Finalité : Encourager la distribution de prêts avance mutation à taux zéro p
 | ε | ε | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p105-c03 -->
 - **Création** 2024
 - **Modification**
 - **Fin du fait générateur** 2027
@@ -5946,7 +5946,7 @@ Finalité : Aider certains espaces géographiques (urbains)
 | 98 | 86 | 86 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p106-c01 -->
 - **Création** 2006
 - **Modification** 2025
 - **Fin du fait générateur** 2025
@@ -5969,7 +5969,7 @@ Finalité : Aider certains espaces géographiques (espaces ruraux)
 | 470 | 433 | 379 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p106-c02 -->
 - **Création** 2011
 - **Modification** 2026
 - **Fin du fait générateur** 2024
@@ -5992,7 +5992,7 @@ Finalité : Soutenir les créations et les reprises d’activité dans les terri
 | 4 | 50 | 50 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p106-c03 -->
 - **Création** 2024
 - **Modification** 2026
 - **Fin du fait générateur** 2029
@@ -6018,7 +6018,7 @@ Finalité : Soutenir les créations et les reprises d’activité dans les terri
 | - | - | 13 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p107-c01 -->
 - **Création** 2026
 - **Modification**
 - **Fin du fait générateur** 2030
@@ -6045,7 +6045,7 @@ Finalité : Favoriser la construction de logements
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p107-c02 -->
 - **Création** 1953
 - **Modification** 1959
 - **Fin du fait générateur** non borné
@@ -6068,7 +6068,7 @@ Finalité : Améliorer la compétitivité des entreprises
 | 3 | 2 | 2 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p107-c03 -->
 - **Création** 2018
 - **Modification**
 - **Fin du fait générateur** 2020
@@ -6094,7 +6094,7 @@ Finalité : Aider le secteur du transport maritime
 | Ε | ε | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p108-c01 -->
 - **Création** 2018
 - **Modification** 2026
 - **Fin du fait générateur** 2027
@@ -6117,7 +6117,7 @@ Finalité : Aider le secteur du transport maritime
 | Ε | ε | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p108-c02 -->
 - **Création** 2019
 - **Modification**
 - **Fin du fait générateur** 2021
@@ -6140,7 +6140,7 @@ Finalité : Aider les entreprises grandes consommatrices d’énergie
 | 3 | 4 | 4 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p108-c03 -->
 - **Création** 2019
 - **Modification** 2024
 - **Fin du fait générateur** 2026
@@ -6166,7 +6166,7 @@ Finalité : Aider les entreprises grandes consommatrices d’énergie
 | ε | ε | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p109-c01 -->
 - **Création** 2019
 - **Modification**
 - **Fin du fait générateur** 2022
@@ -6191,7 +6191,7 @@ Finalité : Aider les bénéficiaires de subventions de développement
 | 1 | 1 | 1 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p109-c02 -->
 - **Création** 1979
 - **Modification** 2002
 - **Fin du fait générateur** 2006
@@ -6216,7 +6216,7 @@ Finalité : Aider le secteur de la presse
 | 1 | 0 | 0 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p109-c03 -->
 - **Création** 1959
 - **Modification** 2024
 - **Fin du fait générateur** 2029
@@ -6242,7 +6242,7 @@ Finalité : Développer la participation des salariés aux résultats de l’ent
 | 5 | 3 | 3 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p110-c01 -->
 - **Création** 1986
 - **Modification** 2015
 - **Fin du fait générateur** non borné
@@ -6265,7 +6265,7 @@ Finalité : Aider le secteur des assurances
 | Nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p110-c02 -->
 - **Création** 1974
 - **Modification** 2026
 - **Fin du fait générateur** non borné
@@ -6288,7 +6288,7 @@ Finalité : Aider le secteur des assurances
 | 1 | 2 | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p110-c03 -->
 - **Création** 2016
 - **Modification** 2016
 - **Fin du fait générateur** non borné
@@ -6316,7 +6316,7 @@ Finalité : Favoriser le secteur du transport fluvial
 | ε | ε | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p111-c01 -->
 - **Création** 2011
 - **Modification** 2011
 - **Fin du fait générateur** non borné
@@ -6341,7 +6341,7 @@ Finalité : Orienter l’épargne vers le capital-risque
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p111-c02 -->
 - **Création** 1990
 - **Modification** 2000
 - **Fin du fait générateur** non borné
@@ -6364,7 +6364,7 @@ Finalité : Aider certains espaces géographiques
 | 46 | 37 | 37 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p111-c03 -->
 - **Création** 1988
 - **Modification** 2023
 - **Fin du fait générateur** 2027
@@ -6390,7 +6390,7 @@ Finalité : Augmenter les dépenses de recherche des jeunes entreprises
 | 10 | 7 | 7 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p112-c01 -->
 - **Création** 2003
 - **Modification** 2026
 - **Fin du fait générateur** 2023
@@ -6413,7 +6413,7 @@ Finalité : Accompagner la politique de redéploiement des armées
 | 1 | 1 | 1 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p112-c02 -->
 - **Création** 2008
 - **Modification** 2020
 - **Fin du fait générateur** 2027
@@ -6436,7 +6436,7 @@ Finalité : Aider certains espaces géographiques (difficultés d’emploi)
 | 4 | 5 | 5 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p112-c03 -->
 - **Création** 2006
 - **Modification** 2025
 - **Fin du fait générateur** 2027
@@ -6462,7 +6462,7 @@ Finalité : Soutenir le secteur sportif
 | 11 | 0 | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p113-c01 -->
 - **Création** 2014
 - **Modification** 2023
 - **Fin du fait générateur** non borné
@@ -6485,7 +6485,7 @@ Finalité : Aider certains espaces géographiques (urbains)
 | 2 | 1 | 1 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p113-c02 -->
 - **Création** 2017
 - **Modification** 2026
 - **Fin du fait générateur** 2028
@@ -6508,7 +6508,7 @@ Finalité : Aider certains espaces géographiques
 | 1 | ε | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p113-c03 -->
 - **Création** 2018
 - **Modification** 2026
 - **Fin du fait générateur** 2030
@@ -6538,7 +6538,7 @@ Finalité :
 | - | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p114-c01 -->
 - **Création** 2026
 - **Modification**
 - **Fin du fait générateur** 2028
@@ -6563,7 +6563,7 @@ Finalité : Favoriser la mutualisation du matériel agricole
 | - | - | 30 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p114-c02 -->
 - **Création** 2026
 - **Modification**
 - **Fin du fait générateur** 2030
@@ -6595,7 +6595,7 @@ Finalité : Aider les coopératives dans les secteurs agricole, artisanal et du 
 | 219 | 147 | 147 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p115-c01 -->
 - **Création** 1948
 - **Modification** 1983
 - **Fin du fait générateur** non borné
@@ -6618,7 +6618,7 @@ Finalité : Aider le secteur immobilier social
 | 352 | 500 | 500 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p115-c02 -->
 - **Création** 2003
 - **Modification** 2016
 - **Fin du fait générateur** non borné
@@ -6644,7 +6644,7 @@ Finalité : Aider les entreprises de divers secteurs
 | Ε | ε | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p116-c01 -->
 - **Création** 1969
 - **Modification** 1999
 - **Fin du fait générateur** non borné
@@ -6668,7 +6668,7 @@ Finalité : Aider les organisations syndicales
 | Ε | ε | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p116-c02 -->
 - **Création** 2001
 - **Modification** 2019
 - **Fin du fait générateur** non borné
@@ -6691,7 +6691,7 @@ Finalité : Soutenir l’économie sociale
 | 5 | 5 | 5 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p116-c03 -->
 - **Création** 2005
 - **Modification** 2005
 - **Fin du fait générateur** non borné
@@ -6719,7 +6719,7 @@ Finalité : Orienter l’épargne vers le capital-risque
 | 186 | 102 | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p117-c01 -->
 - **Création** 1985
 - **Modification** 2006
 - **Fin du fait générateur** non borné
@@ -6743,7 +6743,7 @@ Finalité : Harmoniser la situation des personnes qui ont la disposition d’un 
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p117-c02 -->
 - **Création** 1975
 - **Modification** 2025
 - **Fin du fait générateur** 2026
@@ -6766,7 +6766,7 @@ Finalité : Aider le secteur immobilier
 | 500 | 471 | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p117-c03 -->
 - **Création** 2002
 - **Modification** 2014
 - **Fin du fait générateur** non borné
@@ -6792,7 +6792,7 @@ Finalité : Augmenter les dépenses de recherche (universités)
 | 29 | 22 | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p118-c01 -->
 - **Création** 2006
 - **Modification** 2015
 - **Fin du fait générateur** non borné
@@ -6815,7 +6815,7 @@ Finalité : Aider le secteur des mutuelles
 | 3 | 3 | 4 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p118-c02 -->
 - **Création** 1998
 - **Modification** 1998
 - **Fin du fait générateur** non borné
@@ -6838,7 +6838,7 @@ Finalité : Orienter l’épargne vers l’immobilier
 | 556 | 642 | 642 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p118-c03 -->
 - **Création** 2005
 - **Modification** 2006
 - **Fin du fait générateur** non borné
@@ -6864,7 +6864,7 @@ Finalité : Aider les organismes sans but lucratif
 | 139 | 139 | 136 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p119-c01 -->
 - **Création** 2004
 - **Modification** 2008
 - **Fin du fait générateur** non borné
@@ -6889,7 +6889,7 @@ Finalité : Aider certains espaces géographiques (Outre-mer)
 | 0 | ε | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p119-c02 -->
 - **Création** 1960
 - **Modification** 2021
 - **Fin du fait générateur** 2001
@@ -6916,7 +6916,7 @@ Finalité : Aider certains espaces géographiques (Outre-mer)
 | 1 | 1 | 1 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p119-c03 -->
 - **Création** 2016
 - **Modification**
 - **Fin du fait générateur** 2026
@@ -6944,7 +6944,7 @@ Finalité : Aider les organismes sans but lucratif
 | 82 | 83 | 85 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p120-c01 -->
 - **Création** 1951
 - **Modification** 2009
 - **Fin du fait générateur** non borné
@@ -6967,7 +6967,7 @@ Finalité : Aider certains espaces géographiques (Outre-mer)
 | 12 | 19 | 19 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p120-c02 -->
 - **Création** 1985
 - **Modification** 2024
 - **Fin du fait générateur** 2029
@@ -6990,7 +6990,7 @@ Finalité : Développer les emplois de service à la personne
 | 27 | 27 | 27 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p120-c03 -->
 - **Création** 1987
 - **Modification** 2017
 - **Fin du fait générateur** non borné
@@ -7016,7 +7016,7 @@ Finalité : Aider les organismes sans but lucratif
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p121-c01 -->
 - **Création** 1948
 - **Modification** 2019
 - **Fin du fait générateur** non borné
@@ -7039,7 +7039,7 @@ Finalité : Aider l’acquisition d’œuvres par les institutions culturelles
 | 15 | 9 | 1 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p121-c02 -->
 - **Création** 2002
 - **Modification** 2004
 - **Fin du fait générateur** non borné
@@ -7062,7 +7062,7 @@ Finalité : Aider le secteur du transport maritime
 | 1 437 | 520 | 320 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p121-c03 -->
 - **Création** 2002
 - **Modification** 2014
 - **Fin du fait générateur** non borné
@@ -7088,7 +7088,7 @@ Finalité : Aider le secteur audiovisuel (production)
 | 164 | 151 | 145 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p122-c01 -->
 - **Création** 2003
 - **Modification** 2026
 - **Fin du fait générateur** non borné
@@ -7111,7 +7111,7 @@ Finalité : Aider le secteur agricole
 | 1 | 1 | 1 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p122-c02 -->
 - **Création** 2005
 - **Modification** 2015
 - **Fin du fait générateur** non borné
@@ -7134,7 +7134,7 @@ Finalité : Aider le secteur artistique (industrie musicale)
 | 30 | 34 | 34 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p122-c03 -->
 - **Création** 2006
 - **Modification** 2026
 - **Fin du fait générateur** 2029
@@ -7160,7 +7160,7 @@ Finalité : Aider le secteur audiovisuel (production)
 | 223 | 234 | 169 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p123-c01 -->
 - **Création** 2004
 - **Modification** 2023
 - **Fin du fait générateur** non borné
@@ -7183,7 +7183,7 @@ Finalité : Aider le secteur de la presse
 | 0 | - | - |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p123-c02 -->
 - **Création** 2020
 - **Modification** 2025
 - **Fin du fait générateur** 2024
@@ -7206,7 +7206,7 @@ Finalité : Aider le secteur audiovisuel
 | 75 | 79 | 53 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p123-c03 -->
 - **Création** 2007
 - **Modification** 2025
 - **Fin du fait générateur** 2031
@@ -7232,7 +7232,7 @@ Finalité : Aider certains départements, territoires et collectivités d’Outr
 | 157 | 168 | 168 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p124-c01 -->
 - **Création** 2013
 - **Modification** 2024
 - **Fin du fait générateur** 2029
@@ -7255,7 +7255,7 @@ Finalité : Favoriser le renforcement des fonds propres des sociétés coopérat
 | 1 | ε | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p124-c02 -->
 - **Création** 2007
 - **Modification** 2007
 - **Fin du fait générateur** non borné
@@ -7278,7 +7278,7 @@ Finalité : Aider le secteur audiovisuel (production)
 | 117 | 112 | 149 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p124-c03 -->
 - **Création** 2008
 - **Modification** 2026
 - **Fin du fait générateur** 2028
@@ -7304,7 +7304,7 @@ Finalité : Développement et amélioration de l’offre de logement
 | 4 | 4 | 4 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p125-c01 -->
 - **Création** 2011
 - **Modification** 2024
 - **Fin du fait générateur** 2026
@@ -7327,7 +7327,7 @@ Finalité : Aider le secteur artistique (spectacles)
 | 49 | 57 | 57 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p125-c02 -->
 - **Création** 2015
 - **Modification** 2026
 - **Fin du fait générateur** 2029
@@ -7350,7 +7350,7 @@ Finalité : Encourager la mobilité durable
 | 4 | 6 | 6 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p125-c03 -->
 - **Création** 2015
 - **Modification** 2024
 - **Fin du fait générateur** 2027
@@ -7376,7 +7376,7 @@ Finalité : Aider le secteur du théâtre (œuvres dramatiques)
 | 5 | 5 | 5 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p126-c01 -->
 - **Création** 2020
 - **Modification** 2024
 - **Fin du fait générateur** 2027
@@ -7399,7 +7399,7 @@ Finalité : Aider le développement économique des collectivités d’Outre-mer
 | 4 | 24 | 24 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p126-c02 -->
 - **Création** 2020
 - **Modification** 2026
 - **Fin du fait générateur** 2029
@@ -7422,7 +7422,7 @@ Finalité : Favoriser la production de logements locatifs intermédiaires dans l
 | 1 | 4 | 4 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p126-c03 -->
 - **Création** 2021
 - **Modification** 2024
 - **Fin du fait générateur** non borné
@@ -7448,7 +7448,7 @@ Finalité : Soutenir les investissements dans le secteur de l’édition musical
 | 1 | 1 | 1 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p127-c01 -->
 - **Création** 2021
 - **Modification** 2026
 - **Fin du fait générateur** 2029
@@ -7471,7 +7471,7 @@ Finalité : Encourager l’achat en France de carburants d’aviation durables p
 | - | - | - |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p127-c02 -->
 - **Création** 2025
 - **Modification** 2026
 - **Fin du fait générateur** 2027
@@ -7501,7 +7501,7 @@ Finalité : Soutenir le secteur sportif
 | 0 | 0 | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p128-c01 -->
 - **Création** 2014
 - **Modification** 2023
 - **Fin du fait générateur** non borné
@@ -7528,7 +7528,7 @@ Finalité : Aider les dirigeants d’entreprise
 | Nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p128-c02 -->
 - **Création** 2017
 - **Modification** 2017
 - **Fin du fait générateur** non borné
@@ -7554,7 +7554,7 @@ Finalité : Aider le secteur sylvicole
 | 48 | 49 | 51 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p129-c01 -->
 - **Création** 2017
 - **Modification** 2017
 - **Fin du fait générateur** non borné
@@ -7577,7 +7577,7 @@ Finalité : Renforcer l’attractivité du territoire
 | 9 | 9 | 9 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p129-c02 -->
 - **Création** 2017
 - **Modification** 2017
 - **Fin du fait générateur** non borné
@@ -7600,7 +7600,7 @@ Finalité : Orienter l’épargne vers le capital des entreprises
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p129-c03 -->
 - **Création** 2017
 - **Modification** 2017
 - **Fin du fait générateur** non borné
@@ -7628,7 +7628,7 @@ Finalité : Aider les organismes sans but lucratif
 | 162 | 174 | 174 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p130-c01 -->
 - **Création** 2017
 - **Modification** 2017
 - **Fin du fait générateur** non borné
@@ -7658,7 +7658,7 @@ Finalité : Aider les coopératives du secteur agricole
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p131-c01 -->
 - **Création** 1936
 - **Modification** 1982
 - **Fin du fait générateur** non borné
@@ -7681,7 +7681,7 @@ Finalité : Aider certains espaces géographiques (Outre-mer)
 | 7 | 11 | 11 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p131-c02 -->
 - **Création** 1998
 - **Modification** 1999
 - **Fin du fait générateur** non borné
@@ -7709,7 +7709,7 @@ Finalité : Aider l’acquisition d’œuvres par les institutions culturelles
 | 0 | 0 | 0 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p132-c01 -->
 - **Création** 1968
 - **Modification** 1968
 - **Fin du fait générateur** non borné
@@ -7736,7 +7736,7 @@ Finalité : Aider certains organismes publics et collectivités locales
 | Nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p132-c02 -->
 - **Création** 1923
 - **Modification** 2021
 - **Fin du fait générateur** non borné
@@ -7762,7 +7762,7 @@ Finalité : Aider les propriétaires à protéger le patrimoine culturel privé
 | 1 | 1 | 1 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p133-c01 -->
 - **Création** 1988
 - **Modification** 1994
 - **Fin du fait générateur** non borné
@@ -7785,7 +7785,7 @@ Finalité : Aider le secteur immobilier
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p133-c02 -->
 - **Création** 1993
 - **Modification** 2000
 - **Fin du fait générateur** 1996
@@ -7808,7 +7808,7 @@ Finalité : Aider la famille des victimes d’opérations militaires ou d’acte
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p133-c03 -->
 - **Création** 1939
 - **Modification** 2020
 - **Fin du fait générateur** non borné
@@ -7834,7 +7834,7 @@ Finalité : Aider le secteur sylvicole
 | 50 | 50 | 50 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p134-c01 -->
 - **Création** 1959
 - **Modification** 2025
 - **Fin du fait générateur** non borné
@@ -7857,7 +7857,7 @@ Finalité : Favoriser les reprises d’entreprises
 | 3 800 | 3 800 | 3 800 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p134-c02 -->
 - **Création** 1999
 - **Modification** 2024
 - **Fin du fait générateur** non borné
@@ -7880,7 +7880,7 @@ Finalité : Aider les associations de protection de l’environnement ou des ani
 | 1 | 1 | 1 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p134-c03 -->
 - **Création** 1923
 - **Modification** 2020
 - **Fin du fait générateur** non borné
@@ -7906,7 +7906,7 @@ Finalité : Aider certains espaces géographiques (Corse)
 | 20 | 20 | 20 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p135-c01 -->
 - **Création** 2002
 - **Modification** 2025
 - **Fin du fait générateur** 2037
@@ -7929,7 +7929,7 @@ Finalité : Aider les organismes d’utilité publique
 | 1 | 1 | 1 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p135-c02 -->
 - **Création** 1973
 - **Modification** 2020
 - **Fin du fait générateur** non borné
@@ -7952,7 +7952,7 @@ Finalité : Aider les sapeurs-pompiers
 | ε | ε | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p135-c03 -->
 - **Création** 2004
 - **Modification** 2021
 - **Fin du fait générateur** non borné
@@ -7978,7 +7978,7 @@ Finalité : Favoriser la transmission des biens situés dans les espaces naturel
 | 12 | 12 | 12 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p136-c01 -->
 - **Création** 2005
 - **Modification** 2006
 - **Fin du fait générateur** non borné
@@ -8001,7 +8001,7 @@ Finalité : Aider les organismes d’intérêt général
 | 136 | 136 | 136 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p136-c02 -->
 - **Création** 2007
 - **Modification** 2017
 - **Fin du fait générateur** non borné
@@ -8025,7 +8025,7 @@ Finalité : Aider les familles des policiers, gendarmes et agents des douanes d�
 | Ε | ε | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p136-c03 -->
 - **Création** 2009
 - **Modification** 2015
 - **Fin du fait générateur** non borné
@@ -8051,7 +8051,7 @@ Finalité : Favoriser la transmission de biens nécessitant la reconstitution du
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p137-c01 -->
 - **Création** 2013
 - **Modification** 2013
 - **Fin du fait générateur** non borné
@@ -8074,7 +8074,7 @@ Finalité : Favoriser la transmission de biens nécessitant la reconstitution du
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p137-c02 -->
 - **Création** 2014
 - **Modification** 2025
 - **Fin du fait générateur** 2037
@@ -8097,7 +8097,7 @@ Finalité : Aider les personnes victimes d’actes terroristes
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p137-c03 -->
 - **Création** 2015
 - **Modification** 2016
 - **Fin du fait générateur** non borné
@@ -8123,7 +8123,7 @@ Finalité : Aider certains espaces géographiques (Outre-mer)
 | Nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p138-c01 -->
 - **Création** 2017
 - **Modification** 2026
 - **Fin du fait générateur** 2028
@@ -8146,7 +8146,7 @@ Finalité : Favoriser l’acquisition et la rénovation de logements
 | Nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p138-c02 -->
 - **Création** 2025
 - **Modification**
 - **Fin du fait générateur** 2026
@@ -8169,7 +8169,7 @@ Finalité : Accompagner la restitution aux ayants-droit du défunt des biens spo
 | Nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p138-c03 -->
 - **Création** 2024
 - **Modification**
 - **Fin du fait générateur** non borné
@@ -8197,7 +8197,7 @@ Finalité : Aider les personnes handicapées
 | 100 | 100 | 100 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p139-c01 -->
 - **Création** 1968
 - **Modification** 2007
 - **Fin du fait générateur** non borné
@@ -8220,7 +8220,7 @@ Finalité : Favoriser la transmission d’entreprises
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p139-c02 -->
 - **Création** 2003
 - **Modification** 2024
 - **Fin du fait générateur** non borné
@@ -8245,7 +8245,7 @@ Finalité : Aider les anciens combattants
 | ε | ε | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p139-c03 -->
 - **Création** 1949
 - **Modification** 2000
 - **Fin du fait générateur** non borné
@@ -8273,7 +8273,7 @@ Finalité : Aider les personnes victimes d’accidents et de maladies
 | Nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p140-c01 -->
 - **Création** 1992
 - **Modification** 2006
 - **Fin du fait générateur** non borné
@@ -8296,7 +8296,7 @@ Finalité : Favoriser la transmission de biens nécessitant la reconstitution du
 | Nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p140-c02 -->
 - **Création** 2013
 - **Modification** 2013
 - **Fin du fait générateur** non borné
@@ -8319,7 +8319,7 @@ Finalité : Favoriser la transmission de biens nécessitant la reconstitution du
 | Nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p140-c03 -->
 - **Création** 2014
 - **Modification** 2014
 - **Fin du fait générateur** non borné
@@ -8349,7 +8349,7 @@ Finalité : Aider le secteur immobilier social
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p141-c01 -->
 - **Création** 1963
 - **Modification** 2014
 - **Fin du fait générateur** non borné
@@ -8372,7 +8372,7 @@ Finalité : Favoriser les dons aux organismes d’intérêt général
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p141-c02 -->
 - **Création** 1969
 - **Modification** 1996
 - **Fin du fait générateur** non borné
@@ -8397,7 +8397,7 @@ Finalité : Inciter les collectivités locales à participer au financement de l
 | ε | ε | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p141-c03 -->
 - **Création** 1982
 - **Modification** 2023
 - **Fin du fait générateur** non borné
@@ -8423,7 +8423,7 @@ Finalité : Orienter l’épargne vers le capital-risque
 | 51 | 51 | 51 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p142-c01 -->
 - **Création** 1983
 - **Modification** 1983
 - **Fin du fait générateur** non borné
@@ -8446,7 +8446,7 @@ Finalité : Aider certains espaces géographiques
 | 6 | 6 | 6 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p142-c02 -->
 - **Création** 1995
 - **Modification** 2008
 - **Fin du fait générateur** non borné
@@ -8469,7 +8469,7 @@ Finalité : Aider le secteur immobilier social
 | 1 | 1 | 1 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p142-c03 -->
 - **Création** 1948
 - **Modification** 2021
 - **Fin du fait générateur** non borné
@@ -8495,7 +8495,7 @@ Finalité : Aider le secteur agricole
 | 2 | 2 | 2 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p143-c01 -->
 - **Création** 1998
 - **Modification** 2025
 - **Fin du fait générateur** non borné
@@ -8518,7 +8518,7 @@ Finalité : Favoriser la transmission d’entreprises
 | 2 | 2 | 2 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p143-c02 -->
 - **Création** 2008
 - **Modification** 2024
 - **Fin du fait générateur** non borné
@@ -8541,7 +8541,7 @@ Finalité : Aider les formes particulières de transmission de titres financiers
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p143-c03 -->
 - **Création** 1994
 - **Modification** 2009
 - **Fin du fait générateur** non borné
@@ -8567,7 +8567,7 @@ Finalité : Soutenir le développement des plans d’épargne entreprise
 | Nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p144-c01 -->
 - **Création** 2012
 - **Modification**
 - **Fin du fait générateur** non borné
@@ -8590,7 +8590,7 @@ Finalité : Soutenir les entreprises en favorisant les reprises d’entreprises 
 | Nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p144-c02 -->
 - **Création** 2012
 - **Modification**
 - **Fin du fait générateur** non borné
@@ -8613,7 +8613,7 @@ Finalité : Aider le secteur agricole
 | Nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p144-c03 -->
 - **Création** 1979
 - **Modification** 2020
 - **Fin du fait générateur** non borné
@@ -8639,7 +8639,7 @@ Finalité : Aider le secteur agricole
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p145-c01 -->
 - **Création** 1979
 - **Modification** 2020
 - **Fin du fait générateur** non borné
@@ -8662,7 +8662,7 @@ Finalité : Favoriser l’activité de financement de certains organismes de pla
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p145-c02 -->
 - **Création** 2005
 - **Modification** 2013
 - **Fin du fait générateur** non borné
@@ -8687,7 +8687,7 @@ Finalité : Favoriser la réorganisation des copropriétés
 | ε | ε | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p145-c03 -->
 - **Création** 1996
 - **Modification** 2011
 - **Fin du fait générateur** non borné
@@ -8713,7 +8713,7 @@ Finalité : Aider certains espaces géographiques (Corse)
 | Nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p146-c01 -->
 - **Création** 2017
 - **Modification** 2025
 - **Fin du fait générateur** 2037
@@ -8736,7 +8736,7 @@ Finalité : Aider certains espaces géographiques (Outre-mer)
 | Nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p146-c02 -->
 - **Création** 2017
 - **Modification** 2024
 - **Fin du fait générateur** 2038
@@ -8759,7 +8759,7 @@ Finalité : Favoriser l’activité de financement de certains organismes de pla
 | Nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p146-c03 -->
 - **Création** 1979
 - **Modification** 2007
 - **Fin du fait générateur** non borné
@@ -8789,7 +8789,7 @@ Finalité : Aider le secteur immobilier
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p147-c01 -->
 - **Création** 1963
 - **Modification** 2019
 - **Fin du fait générateur** non borné
@@ -8814,7 +8814,7 @@ Finalité : Aider l’acquisition d’œuvres par les institutions culturelles
 | 133 | 133 | 133 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p147-c02 -->
 - **Création** 2005
 - **Modification** 2013
 - **Fin du fait générateur** non borné
@@ -8840,7 +8840,7 @@ Finalité : Favoriser l’investissement vers des actifs plus risqués et plus c
 | Ε | ε | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p148-c01 -->
 - **Création** 2013
 - **Modification** 2013
 - **Fin du fait générateur** non borné
@@ -8867,7 +8867,7 @@ Finalité : Favoriser l’investissement vers des actifs plus risqués et plus c
 | Nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p148-c02 -->
 - **Création** 2022
 - **Modification** 2024
 - **Fin du fait générateur** non borné
@@ -8899,7 +8899,7 @@ Finalité : Aider certains espaces géographiques (Outre-mer)
 | ε | ε | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p149-c01 -->
 - **Création** 1961
 - **Modification** 2026
 - **Fin du fait générateur** non borné
@@ -8922,7 +8922,7 @@ Finalité : Aider certains espaces géographiques (Outre-mer)
 | 51 | 55 | 57 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p149-c02 -->
 - **Création** 1951
 - **Modification** 2026
 - **Fin du fait générateur** non borné
@@ -8948,7 +8948,7 @@ Finalité : Aider certains espaces géographiques (Outre-mer)
 | 1 100 | 1 110 | 1 185 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p150-c01 -->
 - **Création** 1966
 - **Modification** 2026
 - **Fin du fait générateur** non borné
@@ -8971,7 +8971,7 @@ Finalité : Aider certains espaces géographiques (Outre-mer)
 | 155 | 155 | 170 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p150-c02 -->
 - **Création** 1948
 - **Modification** 2026
 - **Fin du fait générateur** non borné
@@ -8994,7 +8994,7 @@ Finalité : Aider certains espaces géographiques (Outre-mer)
 | 0 | - | - |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p150-c03 -->
 - **Création** 2019
 - **Modification** 2023
 - **Fin du fait générateur** 2025
@@ -9020,7 +9020,7 @@ Finalité : Aider certains espaces géographiques (Outre-mer)
 | 16 | 17 | 18 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p151-c01 -->
 - **Création** 1976
 - **Modification** 2026
 - **Fin du fait générateur** non borné
@@ -9045,7 +9045,7 @@ Finalité : Aider certains espaces géographiques (Corse)
 | 215 | 223 | 238 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p151-c02 -->
 - **Création** 1967
 - **Modification** 2026
 - **Fin du fait générateur** non borné
@@ -9068,7 +9068,7 @@ Finalité : Aider certains espaces géographiques (Corse)
 | 3 | 3 | 4 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p151-c03 -->
 - **Création** 1978
 - **Modification** 2026
 - **Fin du fait générateur** non borné
@@ -9098,7 +9098,7 @@ Finalité : Développer les emplois de service à la personne
 | 80 | 84 | 88 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p152-c01 -->
 - **Création** 1999
 - **Modification** 2026
 - **Fin du fait générateur** non borné
@@ -9121,7 +9121,7 @@ Finalité : Aider le secteur thermal
 | 12 | 12 | 13 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p152-c02 -->
 - **Création** 1990
 - **Modification** 2026
 - **Fin du fait générateur** non borné
@@ -9146,7 +9146,7 @@ Finalité : Soutenir le secteur sportif
 | 65 | 65 | 70 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p152-c03 -->
 - **Création** 2014
 - **Modification** 2026
 - **Fin du fait générateur** non borné
@@ -9172,7 +9172,7 @@ Finalité : Aider l’acquisition d’œuvres par les institutions culturelles
 | 90 | 91 | 97 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p153-c01 -->
 - **Création** 2019
 - **Modification** 2026
 - **Fin du fait générateur** non borné
@@ -9195,7 +9195,7 @@ Finalité : Aider le secteur artistique (spectacles)
 | 255 | 258 | 274 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p153-c02 -->
 - **Création** 2020
 - **Modification** 2026
 - **Fin du fait générateur** non borné
@@ -9218,7 +9218,7 @@ Finalité : Aider le secteur artistique (spectacles)
 | 338 | 342 | 364 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p153-c03 -->
 - **Création** 2020
 - **Modification** 2026
 - **Fin du fait générateur** non borné
@@ -9244,7 +9244,7 @@ Finalité : Aider le secteur audiovisuel
 | 158 | 159 | 14 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p154-c01 -->
 - **Création** 2019
 - **Modification** 2026
 - **Fin du fait générateur** non borné
@@ -9267,7 +9267,7 @@ Finalité : aider les centres équestres
 | 54 | 55 | 58 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p154-c02 -->
 - **Création** 2024
 - **Modification** 2026
 - **Fin du fait générateur** non borné
@@ -9290,7 +9290,7 @@ Finalité : Aider le secteur de la presse
 | 59 | 59 | 63 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p154-c03 -->
 - **Création** 1976
 - **Modification** 2026
 - **Fin du fait générateur** non borné
@@ -9316,7 +9316,7 @@ Finalité : Aider le secteur artistique (spectacles)
 | 44 | 45 | 48 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p155-c01 -->
 - **Création** 1970
 - **Modification** 2026
 - **Fin du fait générateur** non borné
@@ -9341,7 +9341,7 @@ Finalité : Aider le secteur agricole
 | 3 | 4 | 4 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p155-c02 -->
 - **Création** 1970
 - **Modification** 2026
 - **Fin du fait générateur** non borné
@@ -9364,7 +9364,7 @@ Finalité : Aider le secteur piscicole
 | 1 | 1 | 2 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p155-c03 -->
 - **Création** 1934
 - **Modification** 2026
 - **Fin du fait générateur** non borné
@@ -9390,7 +9390,7 @@ Finalité : Aider le secteur agricole
 | 10 | 10 | 11 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p156-c01 -->
 - **Création** 1966
 - **Modification** 2026
 - **Fin du fait générateur** non borné
@@ -9415,7 +9415,7 @@ Finalité : Augmenter la part des énergies renouvelables dans la consommation
 | 52 | 53 | 56 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p156-c02 -->
 - **Création** 2006
 - **Modification** 2026
 - **Fin du fait générateur** non borné
@@ -9438,7 +9438,7 @@ Finalité : Aider le secteur sylvicole
 | 101 | 102 | 108 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p156-c03 -->
 - **Création** 2019
 - **Modification** 2026
 - **Fin du fait générateur** non borné
@@ -9464,7 +9464,7 @@ Finalité : Aider les entreprises pour leurs travaux de prévention de risques
 | 76 | 19 | - |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p157-c01 -->
 - **Création** 2018
 - **Modification**
 - **Fin du fait générateur** 2026
@@ -9489,7 +9489,7 @@ Finalité : Diminuer la consommation énergétique des logements
 | 895 | 915 | 980 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p157-c02 -->
 - **Création** 2013
 - **Modification** 2026
 - **Fin du fait générateur** non borné
@@ -9512,7 +9512,7 @@ Finalité : Aider à l’amélioration du logement
 | 2 250 | 2 300 | 2 470 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p157-c03 -->
 - **Création** 1999
 - **Modification** 2026
 - **Fin du fait générateur** non borné
@@ -9538,7 +9538,7 @@ Finalité : Favoriser l’installation dans les logements des équipements de pr
 | 5 | 30 | 32 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p158-c01 -->
 - **Création** 2025
 - **Modification** 2026
 - **Fin du fait générateur** non borné
@@ -9561,7 +9561,7 @@ Finalité : Favoriser l’installation dans les logements des équipements de pr
 | 5 | 6 | 7 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p158-c02 -->
 - **Création** 2023
 - **Modification** 2026
 - **Fin du fait générateur** non borné
@@ -9586,7 +9586,7 @@ Finalité : Aider le secteur hôtelier
 | 900 | 910 | 965 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p158-c03 -->
 - **Création** 1966
 - **Modification** 2026
 - **Fin du fait générateur** non borné
@@ -9612,7 +9612,7 @@ Finalité : Favoriser l’emploi dans le secteur de la restauration
 | 2 335 | 2 360 | 2 510 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p159-c01 -->
 - **Création** 2009
 - **Modification** 2026
 - **Fin du fait générateur** non borné
@@ -9637,7 +9637,7 @@ Finalité : Aider certains espaces géographiques (urbains)
 | 710 | 715 | 765 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p159-c02 -->
 - **Création** 2006
 - **Modification** 2026
 - **Fin du fait générateur** non borné
@@ -9661,7 +9661,7 @@ Finalité : Aider le secteur immobilier social
 | 520 | 525 | 560 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p159-c03 -->
 - **Création** 1998
 - **Modification** 2026
 - **Fin du fait générateur** non borné
@@ -9688,7 +9688,7 @@ Finalité : Développer l’offre de logements intermédiaires
 | 276 | 349 | 411 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p160-c01 -->
 - **Création** 2013
 - **Modification** 2026
 - **Fin du fait générateur** non borné
@@ -9711,7 +9711,7 @@ Finalité : Aider certains espaces géographiques (Outre-mer)
 | 13 | 13 | 14 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p160-c02 -->
 - **Création** 2009
 - **Modification** 2026
 - **Fin du fait générateur** non borné
@@ -9734,7 +9734,7 @@ Finalité : Aider les personnes âgées, modestes ou handicapées
 | Nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p160-c03 -->
 - **Création** 2004
 - **Modification** 2026
 - **Fin du fait générateur** non borné
@@ -9762,7 +9762,7 @@ Finalité : Aider le secteur du conseil juridique
 | 9 | 10 | 10 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p161-c01 -->
 - **Création** 1990
 - **Modification** 2026
 - **Fin du fait générateur** non borné
@@ -9785,7 +9785,7 @@ Finalité : Aider le secteur artistique
 | 3 | 3 | 3 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p161-c02 -->
 - **Création** 1992
 - **Modification** 2026
 - **Fin du fait générateur** non borné
@@ -9808,7 +9808,7 @@ Aider les organismes sans but lucratif
 | 79 | 80 | 86 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p161-c03 -->
 - **Création** 1975
 - **Modification** 2026
 - **Fin du fait générateur** non borné
@@ -9834,7 +9834,7 @@ Finalité : Soutenir les opérateurs ayant une activité agricole de faible ampl
 | 12 | 12 | 13 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p162-c01 -->
 - **Création** 1968
 - **Modification** 2026
 - **Fin du fait générateur** non borné
@@ -9866,7 +9866,7 @@ Finalité : Favoriser le secteur du transport fluvial
 | 56 | 56 | 56 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p163-c01 -->
 - **Création** 2011
 - **Modification** 2019
 - **Fin du fait générateur** non borné
@@ -9889,7 +9889,7 @@ Finalité : Favoriser le secteur du transport fluvial
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p163-c02 -->
 - **Création** 2016
 - **Modification** 2019
 - **Fin du fait générateur** non borné
@@ -9915,7 +9915,7 @@ Finalité : Aider les secteurs du transport maritime et aérien
 | 31 | 31 | 31 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p164-c01 -->
 - **Création** 2017
 - **Modification** 2026
 - **Fin du fait générateur** non borné
@@ -9938,7 +9938,7 @@ Finalité : Soutenir les services d’incendie et de secours
 | 32 | 29 | 29 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p164-c02 -->
 - **Création** 2023
 - **Modification**
 - **Fin du fait générateur** non borné
@@ -9963,7 +9963,7 @@ Finalité : Soutenir les services d’incendie et de secours
 | 646 | 531 | 398 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p164-c03 -->
 - **Création** 1970
 - **Modification** 2024
 - **Fin du fait générateur** 2029
@@ -9989,7 +9989,7 @@ Finalité : Aider le secteur agricole et le secteur du bâtiment et travaux publ
 | 0 | 0 | 0 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p165-c01 -->
 - **Création** 2007
 - **Modification** 2024
 - **Fin du fait générateur** 2029
@@ -10012,7 +10012,7 @@ Finalité : Aider le secteur agricole et le secteur du bâtiment et travaux publ
 | 189 | 202 | 215 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p165-c02 -->
 - **Création** 2015
 - **Modification** 2025
 - **Fin du fait générateur** non borné
@@ -10035,7 +10035,7 @@ Finalité : Aider le secteur agricole et le secteur du bâtiment et travaux publ
 | 2 | 2 | 2 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p165-c03 -->
 - **Création** 2016
 - **Modification** 2016
 - **Fin du fait générateur** non borné
@@ -10061,7 +10061,7 @@ Finalité : Aider le secteur agricole et le secteur du bâtiment et travaux publ
 | 187 | 214 | 214 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p166-c01 -->
 - **Création** 2017
 - **Modification** 2017
 - **Fin du fait générateur** non borné
@@ -10084,7 +10084,7 @@ Finalité : Aider le secteur agricole et le secteur du bâtiment et travaux publ
 | 488 | 488 | 488 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p166-c02 -->
 - **Création** 2017
 - **Modification** 2017
 - **Fin du fait générateur** non borné
@@ -10107,7 +10107,7 @@ Finalité : Aider le secteur des taxis
 | 58 | 66 | 66 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p166-c03 -->
 - **Création** 1982
 - **Modification** 2007
 - **Fin du fait générateur** non borné
@@ -10133,7 +10133,7 @@ Finalité : Aider le secteur du transport routier
 | 1 259 | 1 306 | 1 306 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p167-c01 -->
 - **Création** 1999
 - **Modification** 2019
 - **Fin du fait générateur** non borné
@@ -10156,7 +10156,7 @@ Finalité : Aider les entreprises de transport public
 | 200 | 185 | 185 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p167-c02 -->
 - **Création** 2001
 - **Modification** 2013
 - **Fin du fait générateur** non borné
@@ -10179,7 +10179,7 @@ Finalité : Aider les entreprises de transport public
 | 2 | 2 | 2 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p167-c03 -->
 - **Création** 2019
 - **Modification** 2022
 - **Fin du fait générateur** non borné
@@ -10205,7 +10205,7 @@ Finalité : Aider le secteur du transport ferroviaire
 | 65 | 65 | 65 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p168-c01 -->
 - **Création** 2019
 - **Modification** 2025
 - **Fin du fait générateur** non borné
@@ -10228,7 +10228,7 @@ Finalité : Aider le secteur du transport ferroviaire
 | 3 | 3 | 3 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p168-c02 -->
 - **Création** 2019
 - **Modification** 2022
 - **Fin du fait générateur** non borné
@@ -10251,7 +10251,7 @@ Finalité : Aider le secteur du transport maritime
 | 1 | 1 | 1 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p168-c03 -->
 - **Création** 2019
 - **Modification** 2022
 - **Fin du fait générateur** non borné
@@ -10277,7 +10277,7 @@ Finalité : Aider certains espaces géographiques (Corse)
 | 3 | 4 | 4 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p169-c01 -->
 - **Création** 2000
 - **Modification** 2026
 - **Fin du fait générateur** 2029
@@ -10300,7 +10300,7 @@ Finalité : Aider le secteur agricole
 | 2 288 | 1 719 | 1 719 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p169-c02 -->
 - **Création** 2004
 - **Modification** 2025
 - **Fin du fait générateur** non borné
@@ -10325,7 +10325,7 @@ Finalité : Aider certains espaces géographiques (Outre-mer)
 | 1 581 | 1 581 | 1 581 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p169-c03 -->
 - **Création** 2001
 - **Modification** 2001
 - **Fin du fait générateur** non borné
@@ -10355,7 +10355,7 @@ Finalité : Aider les entreprises grandes consommatrices d’énergie
 | 141 | 224 | 230 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p170-c01 -->
 - **Création** 2015
 - **Modification** 2026
 - **Fin du fait générateur** non borné
@@ -10378,7 +10378,7 @@ Finalité : Aider les entreprises grandes consommatrices d’énergie
 | 85 | 12 | - |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p170-c02 -->
 - **Création** 2015
 - **Modification** 2025
 - **Fin du fait générateur** 2025
@@ -10401,7 +10401,7 @@ Finalité : Aider les entreprises grandes consommatrices d’énergie
 | 722 | 885 | 830 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p170-c03 -->
 - **Création** 2015
 - **Modification** 2026
 - **Fin du fait générateur** non borné
@@ -10427,7 +10427,7 @@ Finalité : Aider les entreprises de transport public
 | 206 | 203 | 196 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p171-c01 -->
 - **Création** 2015
 - **Modification** 2016
 - **Fin du fait générateur** non borné
@@ -10450,7 +10450,7 @@ Finalité : Aider le secteur du transport aérien
 | 3 | 9 | 9 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p171-c02 -->
 - **Création** 2018
 - **Modification** 2026
 - **Fin du fait générateur** non borné
@@ -10473,7 +10473,7 @@ Finalité : Aider le secteur numérique
 | 41 | 32 | 27 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p171-c03 -->
 - **Création** 2018
 - **Modification** 2026
 - **Fin du fait générateur** non borné
@@ -10499,7 +10499,7 @@ Finalité : Aider le secteur du transport maritime
 | Ε | ε | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p172-c01 -->
 - **Création** 2019
 - **Modification** 2026
 - **Fin du fait générateur** 2027
@@ -10522,7 +10522,7 @@ Finalité : Aider le secteur du transport maritime
 | 2 | 1 | 1 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p172-c02 -->
 - **Création** 2019
 - **Modification** 2022
 - **Fin du fait générateur** non borné
@@ -10545,7 +10545,7 @@ Finalité : Soutenir l’électrification du secteur du transport aérien
 | Ε | 6 | 6 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p172-c03 -->
 - **Création** 2021
 - **Modification** 2026
 - **Fin du fait générateur** 2028
@@ -10571,7 +10571,7 @@ Finalité : Favoriser l’électricité d’origine renouvelable
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p173-c01 -->
 - **Création** 2017
 - **Modification** 2025
 - **Fin du fait générateur** non borné
@@ -10598,7 +10598,7 @@ Finalité : Aider le secteur énergétique - biomasse
 | 8 | 1 | 1 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p173-c02 -->
 - **Création** 2020
 - **Modification**
 - **Fin du fait générateur** non borné
@@ -10623,7 +10623,7 @@ Finalité : Aider le secteur énergétique - biomasse
 | 789 | 470 | 480 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p173-c03 -->
 - **Création** 2020
 - **Modification** 2024
 - **Fin du fait générateur** non borné
@@ -10649,7 +10649,7 @@ Finalité : Aider le secteur énergétique - biomasse
 | 159 | 124 | 125 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p174-c01 -->
 - **Création** 2020
 - **Modification** 2024
 - **Fin du fait générateur** non borné
@@ -10672,7 +10672,7 @@ Finalité : Aider le secteur agricole
 | 3 | 1 | 1 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p174-c02 -->
 - **Création** 2020
 - **Modification** 2025
 - **Fin du fait générateur** non borné
@@ -10695,7 +10695,7 @@ Finalité : Aider le secteur agricole
 | 14 | 12 | 9 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p174-c03 -->
 - **Création** 2013
 - **Modification**
 - **Fin du fait générateur** non borné
@@ -10725,7 +10725,7 @@ Finalité : Aider le secteur énergétique - biomasse
 | 2 | 1 | 1 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p175-c01 -->
 - **Création** 2007
 - **Modification** 2022
 - **Fin du fait générateur** 2026
@@ -10750,7 +10750,7 @@ Finalité : Aider le secteur énergétique - biomasse
 | 9 | 6 | 6 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p175-c02 -->
 - **Création** 2020
 - **Modification** 2024
 - **Fin du fait générateur** non borné
@@ -10782,7 +10782,7 @@ Finalité : Contribuer à la promotion et à la diffusion de spectacles ou d’�
 | 11 | 11 | 11 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p176-c01 -->
 - **Création** 2014
 - **Modification** 2019
 - **Fin du fait générateur** non borné
@@ -10809,7 +10809,7 @@ Finalité : Diminuer le coût d’utilisation des véhicules pour certaines miss
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p176-c02 -->
 - **Création** 2020
 - **Modification**
 - **Fin du fait générateur** non borné
@@ -10835,7 +10835,7 @@ Finalité : Diminuer le coût d’utilisation des véhicules présentant un int�
 | nc | nc | - |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p177-c01 -->
 - **Création** 2020
 - **Modification**
 - **Fin du fait générateur** 2025
@@ -10858,7 +10858,7 @@ Finalité : Diminuer le coût d’utilisation des véhicules de transport de mar
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p177-c02 -->
 - **Création** 2020
 - **Modification** 2023
 - **Fin du fait générateur** non borné
@@ -10885,7 +10885,7 @@ Finalité : Diminuer les coûts d’acquisition des véhicules pour les personne
 | ε | ε | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p177-c03 -->
 - **Création** 2020
 - **Modification**
 - **Fin du fait générateur** non borné
@@ -10911,7 +10911,7 @@ Finalité : Exonérer les véhicules dits « propres »
 | 1 538 | 3 404 | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p178-c01 -->
 - **Création** 2020
 - **Modification** 2026
 - **Fin du fait générateur** non borné
@@ -10934,7 +10934,7 @@ Finalité : Diminuer les coûts d’acquisition des véhicules affectés aux ser
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p178-c02 -->
 - **Création** 2023
 - **Modification** 2023
 - **Fin du fait générateur** non borné
@@ -10959,7 +10959,7 @@ Finalité : Diminuer le coût d’acquisition des véhicules pour les familles
 | 2 | 3 | 3 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p178-c03 -->
 - **Création** 2020
 - **Modification** 2024
 - **Fin du fait générateur** non borné
@@ -10985,7 +10985,7 @@ Finalité : Favoriser le transport collectif
 | 100 | 116 | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p179-c01 -->
 - **Création** 2020
 - **Modification** 2025
 - **Fin du fait générateur** non borné
@@ -11008,7 +11008,7 @@ Finalité : Éviter d’entraver la production de certains véhicules lourds
 | 2 | 0 | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p179-c02 -->
 - **Création** 2020
 - **Modification**
 - **Fin du fait générateur** non borné
@@ -11031,7 +11031,7 @@ Finalité : Diminuer les coûts d’acquisition des véhicules hybrides
 | 105 | 247 | 145 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p179-c03 -->
 - **Création** 2024
 - **Modification** 2025
 - **Fin du fait générateur** non borné
@@ -11057,7 +11057,7 @@ Finalité : soutenir l’achat des véhicules les moins émissifs, qui n’entre
 | 318 | 387 | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p180-c01 -->
 - **Création** 2025
 - **Modification** 2026
 - **Fin du fait générateur** non borné
@@ -11082,7 +11082,7 @@ Finalité : Aider les personnes handicapées
 | ε | ε | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p180-c02 -->
 - **Création** 2019
 - **Modification**
 - **Fin du fait générateur** non borné
@@ -11105,7 +11105,7 @@ Finalité : Aider les personnes handicapées
 | 5 | 2 | 2 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p180-c03 -->
 - **Création** 2019
 - **Modification** 2020
 - **Fin du fait générateur** non borné
@@ -11131,7 +11131,7 @@ Finalité : Aider les familles
 | 23 | 23 | 23 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p181-c01 -->
 - **Création** 2019
 - **Modification** 2024
 - **Fin du fait générateur** non borné
@@ -11154,7 +11154,7 @@ Finalité : Favoriser le transport collectif
 | 491 | 501 | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p181-c02 -->
 - **Création** 2020
 - **Modification** 2025
 - **Fin du fait générateur** non borné
@@ -11177,7 +11177,7 @@ Finalité : Diminuer les coûts d’acquisition des véhicules affectés aux ser
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p181-c03 -->
 - **Création** 2023
 - **Modification** 2023
 - **Fin du fait générateur** non borné
@@ -11207,7 +11207,7 @@ Finalité : Diminuer les coûts d’acquisition des véhicules affectés aux ser
 | 22 | 21 | 21 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p182-c01 -->
 - **Création** 1999
 - **Modification** 1999
 - **Fin du fait générateur** non borné
@@ -11232,7 +11232,7 @@ Finalité : Aider les entreprises pour leurs travaux de prévention de risques
 | 2 | 3 | 3 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p182-c02 -->
 - **Création** 2018
 - **Modification** 2026
 - **Fin du fait générateur** non borné
@@ -11255,7 +11255,7 @@ Finalité : Diminuer le coût de gestion des déchets outre-mer
 | 20 | 24 | 25 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p182-c03 -->
 - **Création** 2018
 - **Modification** 2026
 - **Fin du fait générateur** 2034
@@ -11281,7 +11281,7 @@ Finalité : Diminuer le coût de gestion des déchets en Corse
 | - | 2 | 2 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p183-c01 -->
 - **Création** 2025
 - **Modification** 2026
 - **Fin du fait générateur** 2029
@@ -11304,7 +11304,7 @@ Finalité : Prendre en compte les spécificités de la Corse dans la gestion des
 | - | 0 | 0 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p183-c02 -->
 - **Création** 2026
 - **Modification**
 - **Fin du fait générateur** 2029
@@ -11327,7 +11327,7 @@ Finalité : Prendre en compte les spécificités ultramarines dans la gestion de
 | 0 | 0 | 0 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p183-c03 -->
 - **Création** 2026
 - **Modification**
 - **Fin du fait générateur** 2034
@@ -11355,7 +11355,7 @@ Finalité : Soutien aux procédés de productions recourant à la co-incinérati
 | 4 | 2 | 2 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p184-c01 -->
 - **Création** 2018
 - **Modification** 2026
 - **Fin du fait générateur** non borné
@@ -11387,7 +11387,7 @@ Finalité : Aider certains espaces géographiques (espaces ruraux)
 | 1 | 1 | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p185-c01 -->
 - **Création** 2009
 - **Modification** 2025
 - **Fin du fait générateur** 2023
@@ -11410,7 +11410,7 @@ Finalité : Aider certains espaces géographiques (urbains)
 | 3 | 3 | 2 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p185-c02 -->
 - **Création** 2009
 - **Modification** 2025
 - **Fin du fait générateur** 2014
@@ -11436,7 +11436,7 @@ Finalité : Aider certains espaces géographiques (Outre-mer)
 | 5 | 5 | 5 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p186-c01 -->
 - **Création** 2009
 - **Modification** 2025
 - **Fin du fait générateur** 2023
@@ -11459,7 +11459,7 @@ Finalité : Aider certains espaces géographiques (urbains)
 | ε | ε | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p186-c02 -->
 - **Création** 2014
 - **Modification** 2025
 - **Fin du fait générateur** 2023
@@ -11482,7 +11482,7 @@ Finalité : Aider le secteur de la presse
 | 1 | 1 | 1 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p186-c03 -->
 - **Création** 2016
 - **Modification** 2025
 - **Fin du fait générateur** 2029
@@ -11508,7 +11508,7 @@ Finalité : Aider certains espaces géographiques (urbains)
 | ε | ε | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p187-c01 -->
 - **Création** 2017
 - **Modification** 2025
 - **Fin du fait générateur** 2029
@@ -11531,7 +11531,7 @@ Finalité : Aider certains espaces géographiques (urbains)
 | 0 | - | - |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p187-c02 -->
 - **Création** 2018
 - **Modification** 2025
 - **Fin du fait générateur** 2029
@@ -11554,7 +11554,7 @@ Finalité : Aider certains espaces géographiques (espaces ruraux)
 | 0 | - | - |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p187-c03 -->
 - **Création** 2019
 - **Modification** 2023
 - **Fin du fait générateur** 2024
@@ -11584,7 +11584,7 @@ Finalité : Aider les personnes âgées ou modestes
 | 31 | 33 | 33 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p188-c01 -->
 - **Création** 1965
 - **Modification** 2023
 - **Fin du fait générateur** non borné
@@ -11607,7 +11607,7 @@ Finalité : Aider le secteur immobilier social
 | 96 | 122 | 122 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p188-c02 -->
 - **Création** 1936
 - **Modification** 2023
 - **Fin du fait générateur** non borné
@@ -11630,7 +11630,7 @@ Finalité : Aider certains espaces géographiques (urbains)
 | 141 | 142 | 142 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p188-c03 -->
 - **Création** 2000
 - **Modification** 2024
 - **Fin du fait générateur** 2030
@@ -11656,7 +11656,7 @@ Finalité : Aider certains espaces géographiques (Outre-mer)
 | ε | ε | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p189-c01 -->
 - **Création** 2003
 - **Modification** 2016
 - **Fin du fait générateur** 2021
@@ -11679,7 +11679,7 @@ Finalité : Aider certains espaces géographiques (Outre-mer)
 | 13 | 14 | 14 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p189-c02 -->
 - **Création** 2009
 - **Modification** 2026
 - **Fin du fait générateur** non borné
@@ -11702,7 +11702,7 @@ Finalité : Aider certains espaces géographiques (urbains)
 | ε | ε | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p189-c03 -->
 - **Création** 2014
 - **Modification** 2026
 - **Fin du fait générateur** 2030
@@ -11728,7 +11728,7 @@ Finalité : Aider certains espaces géographiques (urbains)
 | ε | ε | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p190-c01 -->
 - **Création** 2017
 - **Modification** 2026
 - **Fin du fait générateur** 2028
@@ -11751,7 +11751,7 @@ Finalité : Aider certains espaces géographiques
 | 0 | 0 | 0 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p190-c02 -->
 - **Création** 2018
 - **Modification** 2023
 - **Fin du fait générateur** 2027
@@ -11774,7 +11774,7 @@ Finalité : Aider certains espaces géographiques (espaces ruraux)
 | 0 | - | - |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p190-c03 -->
 - **Création** 2019
 - **Modification** 2023
 - **Fin du fait générateur** 2024
@@ -11802,7 +11802,7 @@ Finalité : Aider les personnes âgées et modestes
 | 41 | 42 | 42 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p191-c01 -->
 - **Création** 2000
 - **Modification** 2023
 - **Fin du fait générateur** non borné
@@ -11825,7 +11825,7 @@ Finalité : Aider les personnes handicapées
 | 268 | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p191-c02 -->
 - **Création** 2001
 - **Modification** 2010
 - **Fin du fait générateur** non borné
@@ -11848,7 +11848,7 @@ Finalité : Aider les entreprises pour leurs travaux de prévention de risques
 | ε | ε | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p191-c03 -->
 - **Création** 2003
 - **Modification** 2010
 - **Fin du fait générateur** non borné
@@ -11874,7 +11874,7 @@ Finalité : Aider le secteur immobilier public pour travaux d’économies d’�
 | 176 | 176 | 176 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p192-c01 -->
 - **Création** 2005
 - **Modification** 2017
 - **Fin du fait générateur** non borné
@@ -11901,7 +11901,7 @@ Finalité : Aider le secteur agricole
 | 100 | 151 | 151 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p192-c02 -->
 - **Création** 2005
 - **Modification** 2025
 - **Fin du fait générateur** non borné
@@ -11924,7 +11924,7 @@ Finalité : Aider le secteur sylvicole
 | 1 | 1 | 1 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p192-c03 -->
 - **Création** 1941
 - **Modification** 2001
 - **Fin du fait générateur** non borné
@@ -11950,7 +11950,7 @@ Finalité : Aider certains espaces géographiques (Corse)
 | 2 | 2 | 2 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p193-c01 -->
 - **Création** 1994
 - **Modification** 1994
 - **Fin du fait générateur** non borné
@@ -11973,7 +11973,7 @@ Finalité : Aider certains espaces géographiques (Corse)
 | 0 | 0 | 0 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p193-c02 -->
 - **Création** 2016
 - **Modification** 2026
 - **Fin du fait générateur** 2027
@@ -11996,7 +11996,7 @@ Finalité : Favoriser la protection des espaces naturels
 | 1 | 1 | 1 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p193-c03 -->
 - **Création** 2005
 - **Modification** 2005
 - **Fin du fait générateur** non borné
@@ -12022,7 +12022,7 @@ Finalité : Aider certains espaces géographiques (Outre-mer)
 | 11 | 11 | 11 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p194-c01 -->
 - **Création** 2009
 - **Modification** 2018
 - **Fin du fait générateur** non borné
@@ -12047,7 +12047,7 @@ Finalité : Aider le secteur agricole
 | 87 | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p194-c02 -->
 - **Création** 1807
 - **Modification** 2000
 - **Fin du fait générateur** non borné
@@ -12070,7 +12070,7 @@ Finalité : Aider le secteur agricole
 | ε | ε | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p194-c03 -->
 - **Création** 1995
 - **Modification** 2024
 - **Fin du fait générateur** 2029
@@ -12096,7 +12096,7 @@ Finalité : Aider le secteur agricole
 | 7 | 7 | 7 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p195-c01 -->
 - **Création** 1991
 - **Modification** 2001
 - **Fin du fait générateur** non borné
@@ -12123,7 +12123,7 @@ Finalité : Aider le secteur immobilier social
 | 51 | - | - |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p195-c02 -->
 - **Création** 1998
 - **Modification** 2025
 - **Fin du fait générateur** 2025
@@ -12146,7 +12146,7 @@ Finalité : Faciliter le retour en France des non-résidents provenant d’une z
 | nc | nc | nc |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p195-c03 -->
 - **Création** 2024
 - **Modification**
 - **Fin du fait générateur** non borné
@@ -12176,7 +12176,7 @@ Finalité : Aider certains espaces géographiques (espaces ruraux)
 | ε | ε | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p196-c01 -->
 - **Création** 2009
 - **Modification** 2023
 - **Fin du fait générateur** 2024
@@ -12199,7 +12199,7 @@ Finalité : Aider certains espaces géographiques (Corse)
 | 8 | 8 | 8 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p196-c02 -->
 - **Création** 2009
 - **Modification** 2009
 - **Fin du fait générateur** non borné
@@ -12222,7 +12222,7 @@ Finalité : Aider certains espaces géographiques (espaces urbains)
 | ε | ε | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p196-c03 -->
 - **Création** 2009
 - **Modification** 2011
 - **Fin du fait générateur** 2014
@@ -12248,7 +12248,7 @@ Finalité : Aider certains espaces géographiques (Outre-mer)
 | 22 | 22 | 22 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p197-c01 -->
 - **Création** 2009
 - **Modification** 2026
 - **Fin du fait générateur** non borné
@@ -12271,7 +12271,7 @@ Finalité : Aider certains espaces géographiques (espaces urbains)
 | 1 | 1 | 1 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p197-c02 -->
 - **Création** 2014
 - **Modification** 2026
 - **Fin du fait générateur** 2030
@@ -12294,7 +12294,7 @@ Finalité : Aider le secteur de la presse
 | 5 | 5 | 5 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p197-c03 -->
 - **Création** 2016
 - **Modification** 2021
 - **Fin du fait générateur** non borné
@@ -12320,7 +12320,7 @@ Finalité : Aider certains espaces géographiques (urbains)
 | ε | ε | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p198-c01 -->
 - **Création** 2017
 - **Modification** 2026
 - **Fin du fait générateur** 2028
@@ -12343,7 +12343,7 @@ Finalité : Aider les entreprises
 | 339 | 355 | 355 |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p198-c02 -->
 - **Création** 2017
 - **Modification** 2017
 - **Fin du fait générateur** non borné
@@ -12366,7 +12366,7 @@ Finalité : Aider certains espaces géographiques
 | ε | ε | ε |
 <!-- /tableau -->
 
-<!-- champs -->
+<!-- champs id=p198-c03 -->
 - **Création** 2018
 - **Modification** 2026
 - **Fin du fait générateur** 2027

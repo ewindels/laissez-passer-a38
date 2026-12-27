@@ -163,7 +163,7 @@ Les blocs se séparent par une ligne vide. Dans l'ordre du document :
 | Paragraphe | lignes de texte | Les lignes d'un paragraphe se suivent sans ligne vide. Une ligne qui commencerait comme un autre bloc (`#`, `- `, `\|`, `<!--`, `[^`, `1. `, `> `, `\`) s'échappe par `\`. |
 | Liste | `- texte` | Un élément par ligne. |
 | Note | `[^3]: texte` | Le numéro imprimé. |
-| Champs (fiche) | région `<!-- champs -->` … `<!-- /champs -->` | Une ligne par champ : `- **Libellé :** valeur`. |
+| Champs (fiche) | région `<!-- champs id=… -->` … `<!-- /champs -->` | Une ligne par champ : `- **Libellé** valeur`. `id` obligatoire, unique dans le document (même espace que les tableaux, section 7). |
 | Sommaire | région `<!-- sommaire -->` … `<!-- /sommaire -->` | `- Titre — p. 12`, deux espaces de retrait par niveau. |
 | Tableau | région `<!-- tableau … -->` … `<!-- /tableau -->` | Section 5. |
 
@@ -322,10 +322,10 @@ Un classeur est un document, donc un fichier.
 - Une cellule porte la valeur enregistrée dans le classeur, pas son affichage arrondi.
 - Les rangées et colonnes masquées ne sont pas écrites.
 
-## 7. Les identifiants de tableau
+## 7. Les identifiants de bloc
 
-L'`id` d'un tableau est un nom, pas une position. Celui que donne l'import (`p004-t251` : page 4, à 251 points du
-haut de la page) est figé une fois écrit.
+L'`id` d'un tableau (`p004-t251`) ou d'une région `champs` (`p096-c01`) est un nom, pas une position. Une fois
+écrit, il est figé. Les deux partagent le même espace d'identifiants au sein du document.
 
 | Modification | `id` |
 | --- | --- |
