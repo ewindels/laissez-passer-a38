@@ -1,0 +1,407 @@
+tableau	rangee	colonne	valeur	facteur	tags
+p011-t239	0	2	709843385		budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:transformation-et-fonction-publiques programme:p348 unite:euro
+p011-t239	0	5	527867705		budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:transformation-et-fonction-publiques programme:p348 unite:euro
+p011-t239	1	2	674956624		budget:budget-general etape:plf exercice:2025 grandeur:ae mission:transformation-et-fonction-publiques programme:p348 unite:euro
+p011-t239	1	5	360300105		budget:budget-general etape:plf exercice:2025 grandeur:cp mission:transformation-et-fonction-publiques programme:p348 unite:euro
+p011-t239	2	2	36000000		action:p348-11 budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:transformation-et-fonction-publiques programme:p348 unite:euro
+p011-t239	2	5	21488087		action:p348-11 budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:transformation-et-fonction-publiques programme:p348 unite:euro
+p011-t239	3	2	7000000		action:p348-11 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:transformation-et-fonction-publiques programme:p348 unite:euro
+p011-t239	3	5	24452184		action:p348-11 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:transformation-et-fonction-publiques programme:p348 unite:euro
+p011-t239	4	2	368288480		action:p348-12 budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:transformation-et-fonction-publiques programme:p348 unite:euro
+p011-t239	4	5	227774548		action:p348-12 budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:transformation-et-fonction-publiques programme:p348 unite:euro
+p011-t239	5	2	646456624		action:p348-12 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:transformation-et-fonction-publiques programme:p348 unite:euro
+p011-t239	5	5	281100618		action:p348-12 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:transformation-et-fonction-publiques programme:p348 unite:euro
+p011-t239	6	2	9054905		action:p348-13 budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:transformation-et-fonction-publiques programme:p348 unite:euro
+p011-t239	6	5	29003572		action:p348-13 budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:transformation-et-fonction-publiques programme:p348 unite:euro
+p011-t239	7	2	296500000		action:p348-14 budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:transformation-et-fonction-publiques programme:p348 unite:euro
+p011-t239	7	5	249601498		action:p348-14 budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:transformation-et-fonction-publiques programme:p348 unite:euro
+p011-t239	8	2	21500000		action:p348-14 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:transformation-et-fonction-publiques programme:p348 unite:euro
+p011-t239	8	5	54747303		action:p348-14 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:transformation-et-fonction-publiques programme:p348 unite:euro
+p011-t239	9	2	145463360		budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:transformation-et-fonction-publiques programme:p349 unite:euro
+p011-t239	9	5	162824233		budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:transformation-et-fonction-publiques programme:p349 unite:euro
+p011-t239	10	2	77478806		budget:budget-general etape:plf exercice:2025 grandeur:ae mission:transformation-et-fonction-publiques programme:p349 unite:euro
+p011-t239	10	5	109570076		budget:budget-general etape:plf exercice:2025 grandeur:cp mission:transformation-et-fonction-publiques programme:p349 unite:euro
+p011-t239	11	2	123013360		action:p349-01 budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:transformation-et-fonction-publiques programme:p349 unite:euro
+p011-t239	11	5	140374233		action:p349-01 budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:transformation-et-fonction-publiques programme:p349 unite:euro
+p011-t239	12	2	53528806		action:p349-01 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:transformation-et-fonction-publiques programme:p349 unite:euro
+p011-t239	12	5	85620076		action:p349-01 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:transformation-et-fonction-publiques programme:p349 unite:euro
+p011-t239	13	2	20650000		action:p349-02 budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:transformation-et-fonction-publiques programme:p349 unite:euro
+p011-t239	13	5	20650000		action:p349-02 budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:transformation-et-fonction-publiques programme:p349 unite:euro
+p011-t239	14	2	22450000		action:p349-02 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:transformation-et-fonction-publiques programme:p349 unite:euro
+p011-t239	14	5	22450000		action:p349-02 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:transformation-et-fonction-publiques programme:p349 unite:euro
+p011-t239	15	2	1800000		action:p349-04 budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:transformation-et-fonction-publiques programme:p349 unite:euro
+p011-t239	15	5	1800000		action:p349-04 budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:transformation-et-fonction-publiques programme:p349 unite:euro
+p011-t239	16	2	1500000		action:p349-04 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:transformation-et-fonction-publiques programme:p349 unite:euro
+p011-t239	16	5	1500000		action:p349-04 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:transformation-et-fonction-publiques programme:p349 unite:euro
+p011-t239	17	2	74100000		budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:transformation-et-fonction-publiques programme:p352 unite:euro
+p011-t239	17	5	74100000		budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:transformation-et-fonction-publiques programme:p352 unite:euro
+p011-t239	18	2	70800000		action:p352-01 budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:transformation-et-fonction-publiques programme:p352 unite:euro
+p011-t239	18	5	70800000		action:p352-01 budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:transformation-et-fonction-publiques programme:p352 unite:euro
+p011-t239	20	2	3300000		action:p352-02 budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:transformation-et-fonction-publiques programme:p352 unite:euro
+p011-t239	20	5	3300000		action:p352-02 budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:transformation-et-fonction-publiques programme:p352 unite:euro
+p011-t239	22	2	275775829		budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:transformation-et-fonction-publiques programme:p148 unite:euro
+p011-t239	22	5	282563995		budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:transformation-et-fonction-publiques programme:p148 unite:euro
+p011-t239	23	2	275081997		budget:budget-general etape:plf exercice:2025 grandeur:ae mission:transformation-et-fonction-publiques programme:p148 unite:euro
+p011-t239	23	5	276780163		budget:budget-general etape:plf exercice:2025 grandeur:cp mission:transformation-et-fonction-publiques programme:p148 unite:euro
+p011-t239	24	2	88783650		action:p148-01 budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:transformation-et-fonction-publiques programme:p148 unite:euro
+p011-t239	24	5	88782248		action:p148-01 budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:transformation-et-fonction-publiques programme:p148 unite:euro
+p011-t239	25	2	93133650		action:p148-01 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:transformation-et-fonction-publiques programme:p148 unite:euro
+p011-t239	25	5	93132248		action:p148-01 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:transformation-et-fonction-publiques programme:p148 unite:euro
+p011-t239	26	2	158099548		action:p148-02 budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:transformation-et-fonction-publiques programme:p148 unite:euro
+p011-t239	26	5	164767245		action:p148-02 budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:transformation-et-fonction-publiques programme:p148 unite:euro
+p011-t239	27	2	151845112		action:p148-02 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:transformation-et-fonction-publiques programme:p148 unite:euro
+p011-t239	27	5	153512809		action:p148-02 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:transformation-et-fonction-publiques programme:p148 unite:euro
+p011-t239	28	2	28892631		action:p148-03 budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:transformation-et-fonction-publiques programme:p148 unite:euro
+p011-t239	28	5	29014502		action:p148-03 budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:transformation-et-fonction-publiques programme:p148 unite:euro
+p011-t239	29	2	30103235		action:p148-03 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:transformation-et-fonction-publiques programme:p148 unite:euro
+p011-t239	29	5	30135106		action:p148-03 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:transformation-et-fonction-publiques programme:p148 unite:euro
+p011-t239	30	2	48365748		budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:transformation-et-fonction-publiques programme:p368 unite:euro
+p011-t239	30	5	48365748		budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:transformation-et-fonction-publiques programme:p368 unite:euro
+p011-t239	31	2	53928654		budget:budget-general etape:plf exercice:2025 grandeur:ae mission:transformation-et-fonction-publiques programme:p368 unite:euro
+p011-t239	31	5	53928654		budget:budget-general etape:plf exercice:2025 grandeur:cp mission:transformation-et-fonction-publiques programme:p368 unite:euro
+p011-t239	32	2	33074400		action:p368-01 budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:transformation-et-fonction-publiques programme:p368 unite:euro
+p011-t239	32	5	33074400		action:p368-01 budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:transformation-et-fonction-publiques programme:p368 unite:euro
+p011-t239	33	2	36809426		action:p368-01 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:transformation-et-fonction-publiques programme:p368 unite:euro
+p011-t239	33	5	36809426		action:p368-01 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:transformation-et-fonction-publiques programme:p368 unite:euro
+p011-t239	34	2	15291348		action:p368-02 budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:transformation-et-fonction-publiques programme:p368 unite:euro
+p011-t239	34	5	15291348		action:p368-02 budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:transformation-et-fonction-publiques programme:p368 unite:euro
+p011-t239	35	2	17119228		action:p368-02 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:transformation-et-fonction-publiques programme:p368 unite:euro
+p011-t239	35	5	17119228		action:p368-02 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:transformation-et-fonction-publiques programme:p368 unite:euro
+p011-t239	36	2	1253548322		budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:transformation-et-fonction-publiques unite:euro
+p011-t239	36	5	1095721681		budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:transformation-et-fonction-publiques unite:euro
+p011-t239	37	2	1081446081		budget:budget-general etape:plf exercice:2025 grandeur:ae mission:transformation-et-fonction-publiques unite:euro
+p011-t239	37	5	800578998		budget:budget-general etape:plf exercice:2025 grandeur:cp mission:transformation-et-fonction-publiques unite:euro
+p021-t266	0	2	7000000		action:p348-11 budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:transformation-et-fonction-publiques programme:p348 titre:t3 unite:euro
+p021-t266	0	3	29000000		action:p348-11 budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:transformation-et-fonction-publiques programme:p348 titre:t5 unite:euro
+p021-t266	0	4	36000000		action:p348-11 budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:transformation-et-fonction-publiques programme:p348 unite:euro
+p021-t266	1	2	7000000		action:p348-11 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:transformation-et-fonction-publiques programme:p348 titre:t3 unite:euro
+p021-t266	1	3	0		action:p348-11 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:transformation-et-fonction-publiques programme:p348 titre:t5 unite:euro
+p021-t266	1	4	7000000		action:p348-11 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:transformation-et-fonction-publiques programme:p348 unite:euro
+p021-t266	2	2	0		action:p348-12 budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:transformation-et-fonction-publiques programme:p348 titre:t3 unite:euro
+p021-t266	2	3	368288480		action:p348-12 budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:transformation-et-fonction-publiques programme:p348 titre:t5 unite:euro
+p021-t266	2	4	368288480		action:p348-12 budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:transformation-et-fonction-publiques programme:p348 unite:euro
+p021-t266	3	2	0		action:p348-12 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:transformation-et-fonction-publiques programme:p348 titre:t3 unite:euro
+p021-t266	3	3	646456624		action:p348-12 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:transformation-et-fonction-publiques programme:p348 titre:t5 unite:euro
+p021-t266	3	4	646456624		action:p348-12 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:transformation-et-fonction-publiques programme:p348 unite:euro
+p021-t266	4	2	0		action:p348-13 budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:transformation-et-fonction-publiques programme:p348 titre:t3 unite:euro
+p021-t266	4	3	9054905		action:p348-13 budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:transformation-et-fonction-publiques programme:p348 titre:t5 unite:euro
+p021-t266	4	4	9054905		action:p348-13 budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:transformation-et-fonction-publiques programme:p348 unite:euro
+p021-t266	5	2	0		action:p348-13 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:transformation-et-fonction-publiques programme:p348 titre:t3 unite:euro
+p021-t266	5	3	0		action:p348-13 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:transformation-et-fonction-publiques programme:p348 titre:t5 unite:euro
+p021-t266	5	4	0		action:p348-13 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:transformation-et-fonction-publiques programme:p348 unite:euro
+p021-t266	6	2	6000000		action:p348-14 budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:transformation-et-fonction-publiques programme:p348 titre:t3 unite:euro
+p021-t266	6	3	290500000		action:p348-14 budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:transformation-et-fonction-publiques programme:p348 titre:t5 unite:euro
+p021-t266	6	4	296500000		action:p348-14 budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:transformation-et-fonction-publiques programme:p348 unite:euro
+p021-t266	7	2	14000000		action:p348-14 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:transformation-et-fonction-publiques programme:p348 titre:t3 unite:euro
+p021-t266	7	3	7500000		action:p348-14 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:transformation-et-fonction-publiques programme:p348 titre:t5 unite:euro
+p021-t266	7	4	21500000		action:p348-14 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:transformation-et-fonction-publiques programme:p348 unite:euro
+p021-t266	8	2	13000000		budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:transformation-et-fonction-publiques programme:p348 titre:t3 unite:euro
+p021-t266	8	3	696843385		budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:transformation-et-fonction-publiques programme:p348 titre:t5 unite:euro
+p021-t266	8	4	709843385		budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:transformation-et-fonction-publiques programme:p348 unite:euro
+p021-t266	9	2	21000000		budget:budget-general etape:plf exercice:2025 grandeur:ae mission:transformation-et-fonction-publiques programme:p348 titre:t3 unite:euro
+p021-t266	9	3	653956624		budget:budget-general etape:plf exercice:2025 grandeur:ae mission:transformation-et-fonction-publiques programme:p348 titre:t5 unite:euro
+p021-t266	9	4	674956624		budget:budget-general etape:plf exercice:2025 grandeur:ae mission:transformation-et-fonction-publiques programme:p348 unite:euro
+p021-t463	0	2	6000000		action:p348-11 budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:transformation-et-fonction-publiques programme:p348 titre:t3 unite:euro
+p021-t463	0	3	15488087		action:p348-11 budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:transformation-et-fonction-publiques programme:p348 titre:t5 unite:euro
+p021-t463	0	4	21488087		action:p348-11 budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:transformation-et-fonction-publiques programme:p348 unite:euro
+p021-t463	1	2	10900000		action:p348-11 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:transformation-et-fonction-publiques programme:p348 titre:t3 unite:euro
+p021-t463	1	3	13552184		action:p348-11 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:transformation-et-fonction-publiques programme:p348 titre:t5 unite:euro
+p021-t463	1	4	24452184		action:p348-11 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:transformation-et-fonction-publiques programme:p348 unite:euro
+p021-t463	2	2	0		action:p348-12 budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:transformation-et-fonction-publiques programme:p348 titre:t3 unite:euro
+p021-t463	2	3	227774548		action:p348-12 budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:transformation-et-fonction-publiques programme:p348 titre:t5 unite:euro
+p021-t463	2	4	227774548		action:p348-12 budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:transformation-et-fonction-publiques programme:p348 unite:euro
+p021-t463	3	2	0		action:p348-12 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:transformation-et-fonction-publiques programme:p348 titre:t3 unite:euro
+p021-t463	3	3	281100618		action:p348-12 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:transformation-et-fonction-publiques programme:p348 titre:t5 unite:euro
+p021-t463	3	4	281100618		action:p348-12 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:transformation-et-fonction-publiques programme:p348 unite:euro
+p021-t463	4	2	0		action:p348-13 budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:transformation-et-fonction-publiques programme:p348 titre:t3 unite:euro
+p021-t463	4	3	29003572		action:p348-13 budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:transformation-et-fonction-publiques programme:p348 titre:t5 unite:euro
+p021-t463	4	4	29003572		action:p348-13 budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:transformation-et-fonction-publiques programme:p348 unite:euro
+p021-t463	5	2	0		action:p348-13 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:transformation-et-fonction-publiques programme:p348 titre:t3 unite:euro
+p021-t463	5	3	0		action:p348-13 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:transformation-et-fonction-publiques programme:p348 titre:t5 unite:euro
+p021-t463	5	4	0		action:p348-13 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:transformation-et-fonction-publiques programme:p348 unite:euro
+p021-t463	6	2	6000000		action:p348-14 budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:transformation-et-fonction-publiques programme:p348 titre:t3 unite:euro
+p021-t463	6	3	243601498		action:p348-14 budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:transformation-et-fonction-publiques programme:p348 titre:t5 unite:euro
+p021-t463	6	4	249601498		action:p348-14 budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:transformation-et-fonction-publiques programme:p348 unite:euro
+p021-t463	7	2	10600000		action:p348-14 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:transformation-et-fonction-publiques programme:p348 titre:t3 unite:euro
+p021-t463	7	3	44147303		action:p348-14 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:transformation-et-fonction-publiques programme:p348 titre:t5 unite:euro
+p021-t463	7	4	54747303		action:p348-14 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:transformation-et-fonction-publiques programme:p348 unite:euro
+p021-t463	8	2	12000000		budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:transformation-et-fonction-publiques programme:p348 titre:t3 unite:euro
+p021-t463	8	3	515867705		budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:transformation-et-fonction-publiques programme:p348 titre:t5 unite:euro
+p021-t463	8	4	527867705		budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:transformation-et-fonction-publiques programme:p348 unite:euro
+p021-t463	9	2	21500000		budget:budget-general etape:plf exercice:2025 grandeur:cp mission:transformation-et-fonction-publiques programme:p348 titre:t3 unite:euro
+p021-t463	9	3	338800105		budget:budget-general etape:plf exercice:2025 grandeur:cp mission:transformation-et-fonction-publiques programme:p348 titre:t5 unite:euro
+p021-t463	9	4	360300105		budget:budget-general etape:plf exercice:2025 grandeur:cp mission:transformation-et-fonction-publiques programme:p348 unite:euro
+p023-t254	0	1	0		action:p348-11 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:transformation-et-fonction-publiques programme:p348 titre:t2 unite:euro
+p023-t254	0	2	7000000		action:p348-11 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:transformation-et-fonction-publiques programme:p348 titre:hors-t2 unite:euro
+p023-t254	0	3	7000000		action:p348-11 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:transformation-et-fonction-publiques programme:p348 unite:euro
+p023-t254	0	4	0		action:p348-11 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:transformation-et-fonction-publiques programme:p348 titre:t2 unite:euro
+p023-t254	0	5	24452184		action:p348-11 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:transformation-et-fonction-publiques programme:p348 titre:hors-t2 unite:euro
+p023-t254	0	6	24452184		action:p348-11 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:transformation-et-fonction-publiques programme:p348 unite:euro
+p023-t254	1	1	0		action:p348-12 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:transformation-et-fonction-publiques programme:p348 titre:t2 unite:euro
+p023-t254	1	2	646456624		action:p348-12 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:transformation-et-fonction-publiques programme:p348 titre:hors-t2 unite:euro
+p023-t254	1	3	646456624		action:p348-12 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:transformation-et-fonction-publiques programme:p348 unite:euro
+p023-t254	1	4	0		action:p348-12 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:transformation-et-fonction-publiques programme:p348 titre:t2 unite:euro
+p023-t254	1	5	281100618		action:p348-12 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:transformation-et-fonction-publiques programme:p348 titre:hors-t2 unite:euro
+p023-t254	1	6	281100618		action:p348-12 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:transformation-et-fonction-publiques programme:p348 unite:euro
+p023-t254	2	1	0		action:p348-13 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:transformation-et-fonction-publiques programme:p348 titre:t2 unite:euro
+p023-t254	2	2	0		action:p348-13 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:transformation-et-fonction-publiques programme:p348 titre:hors-t2 unite:euro
+p023-t254	2	3	0		action:p348-13 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:transformation-et-fonction-publiques programme:p348 unite:euro
+p023-t254	2	4	0		action:p348-13 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:transformation-et-fonction-publiques programme:p348 titre:t2 unite:euro
+p023-t254	2	5	0		action:p348-13 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:transformation-et-fonction-publiques programme:p348 titre:hors-t2 unite:euro
+p023-t254	2	6	0		action:p348-13 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:transformation-et-fonction-publiques programme:p348 unite:euro
+p023-t254	3	1	0		action:p348-14 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:transformation-et-fonction-publiques programme:p348 titre:t2 unite:euro
+p023-t254	3	2	21500000		action:p348-14 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:transformation-et-fonction-publiques programme:p348 titre:hors-t2 unite:euro
+p023-t254	3	3	21500000		action:p348-14 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:transformation-et-fonction-publiques programme:p348 unite:euro
+p023-t254	3	4	0		action:p348-14 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:transformation-et-fonction-publiques programme:p348 titre:t2 unite:euro
+p023-t254	3	5	54747303		action:p348-14 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:transformation-et-fonction-publiques programme:p348 titre:hors-t2 unite:euro
+p023-t254	3	6	54747303		action:p348-14 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:transformation-et-fonction-publiques programme:p348 unite:euro
+p023-t254	4	1	0		budget:budget-general etape:plf exercice:2025 grandeur:ae mission:transformation-et-fonction-publiques programme:p348 titre:t2 unite:euro
+p023-t254	4	2	674956624		budget:budget-general etape:plf exercice:2025 grandeur:ae mission:transformation-et-fonction-publiques programme:p348 titre:hors-t2 unite:euro
+p023-t254	4	3	674956624		budget:budget-general etape:plf exercice:2025 grandeur:ae mission:transformation-et-fonction-publiques programme:p348 unite:euro
+p023-t254	4	4	0		budget:budget-general etape:plf exercice:2025 grandeur:cp mission:transformation-et-fonction-publiques programme:p348 titre:t2 unite:euro
+p023-t254	4	5	360300105		budget:budget-general etape:plf exercice:2025 grandeur:cp mission:transformation-et-fonction-publiques programme:p348 titre:hors-t2 unite:euro
+p023-t254	4	6	360300105		budget:budget-general etape:plf exercice:2025 grandeur:cp mission:transformation-et-fonction-publiques programme:p348 unite:euro
+p040-t266	0	2	1500000		action:p349-01 budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:transformation-et-fonction-publiques programme:p349 titre:t2 unite:euro
+p040-t266	0	3	51025531		action:p349-01 budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:transformation-et-fonction-publiques programme:p349 titre:t3 unite:euro
+p040-t266	0	4	30364686		action:p349-01 budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:transformation-et-fonction-publiques programme:p349 titre:t5 unite:euro
+p040-t266	0	5	40123143		action:p349-01 budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:transformation-et-fonction-publiques programme:p349 titre:t6 unite:euro
+p040-t266	0	6	123013360		action:p349-01 budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:transformation-et-fonction-publiques programme:p349 unite:euro
+p040-t266	1	2	0		action:p349-01 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:transformation-et-fonction-publiques programme:p349 titre:t2 unite:euro
+p040-t266	1	3	34604754		action:p349-01 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:transformation-et-fonction-publiques programme:p349 titre:t3 unite:euro
+p040-t266	1	4	1674052		action:p349-01 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:transformation-et-fonction-publiques programme:p349 titre:t5 unite:euro
+p040-t266	1	5	17250000		action:p349-01 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:transformation-et-fonction-publiques programme:p349 titre:t6 unite:euro
+p040-t266	1	6	53528806		action:p349-01 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:transformation-et-fonction-publiques programme:p349 unite:euro
+p040-t266	2	2	0		action:p349-02 budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:transformation-et-fonction-publiques programme:p349 titre:t2 unite:euro
+p040-t266	2	3	19150000		action:p349-02 budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:transformation-et-fonction-publiques programme:p349 titre:t3 unite:euro
+p040-t266	2	4	1000000		action:p349-02 budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:transformation-et-fonction-publiques programme:p349 titre:t5 unite:euro
+p040-t266	2	5	500000		action:p349-02 budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:transformation-et-fonction-publiques programme:p349 titre:t6 unite:euro
+p040-t266	2	6	20650000		action:p349-02 budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:transformation-et-fonction-publiques programme:p349 unite:euro
+p040-t266	3	2	1500000		action:p349-02 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:transformation-et-fonction-publiques programme:p349 titre:t2 unite:euro
+p040-t266	3	3	16150000		action:p349-02 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:transformation-et-fonction-publiques programme:p349 titre:t3 unite:euro
+p040-t266	3	4	4600000		action:p349-02 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:transformation-et-fonction-publiques programme:p349 titre:t5 unite:euro
+p040-t266	3	5	200000		action:p349-02 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:transformation-et-fonction-publiques programme:p349 titre:t6 unite:euro
+p040-t266	3	6	22450000		action:p349-02 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:transformation-et-fonction-publiques programme:p349 unite:euro
+p040-t266	4	2	0		action:p349-04 budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:transformation-et-fonction-publiques programme:p349 titre:t2 unite:euro
+p040-t266	4	3	1800000		action:p349-04 budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:transformation-et-fonction-publiques programme:p349 titre:t3 unite:euro
+p040-t266	4	4	0		action:p349-04 budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:transformation-et-fonction-publiques programme:p349 titre:t5 unite:euro
+p040-t266	4	5	0		action:p349-04 budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:transformation-et-fonction-publiques programme:p349 titre:t6 unite:euro
+p040-t266	4	6	1800000		action:p349-04 budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:transformation-et-fonction-publiques programme:p349 unite:euro
+p040-t266	5	2	0		action:p349-04 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:transformation-et-fonction-publiques programme:p349 titre:t2 unite:euro
+p040-t266	5	3	1300000		action:p349-04 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:transformation-et-fonction-publiques programme:p349 titre:t3 unite:euro
+p040-t266	5	4	0		action:p349-04 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:transformation-et-fonction-publiques programme:p349 titre:t5 unite:euro
+p040-t266	5	5	200000		action:p349-04 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:transformation-et-fonction-publiques programme:p349 titre:t6 unite:euro
+p040-t266	5	6	1500000		action:p349-04 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:transformation-et-fonction-publiques programme:p349 unite:euro
+p040-t266	6	2	1500000		budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:transformation-et-fonction-publiques programme:p349 titre:t2 unite:euro
+p040-t266	6	3	71975531		budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:transformation-et-fonction-publiques programme:p349 titre:t3 unite:euro
+p040-t266	6	4	31364686		budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:transformation-et-fonction-publiques programme:p349 titre:t5 unite:euro
+p040-t266	6	5	40623143		budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:transformation-et-fonction-publiques programme:p349 titre:t6 unite:euro
+p040-t266	6	6	145463360		budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:transformation-et-fonction-publiques programme:p349 unite:euro
+p040-t266	7	2	1500000		budget:budget-general etape:plf exercice:2025 grandeur:ae mission:transformation-et-fonction-publiques programme:p349 titre:t2 unite:euro
+p040-t266	7	3	52054754		budget:budget-general etape:plf exercice:2025 grandeur:ae mission:transformation-et-fonction-publiques programme:p349 titre:t3 unite:euro
+p040-t266	7	4	6274052		budget:budget-general etape:plf exercice:2025 grandeur:ae mission:transformation-et-fonction-publiques programme:p349 titre:t5 unite:euro
+p040-t266	7	5	17650000		budget:budget-general etape:plf exercice:2025 grandeur:ae mission:transformation-et-fonction-publiques programme:p349 titre:t6 unite:euro
+p040-t266	7	6	77478806		budget:budget-general etape:plf exercice:2025 grandeur:ae mission:transformation-et-fonction-publiques programme:p349 unite:euro
+p040-t441	0	2	1500000		action:p349-01 budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:transformation-et-fonction-publiques programme:p349 titre:t2 unite:euro
+p040-t441	0	3	63497993		action:p349-01 budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:transformation-et-fonction-publiques programme:p349 titre:t3 unite:euro
+p040-t441	0	4	30533311		action:p349-01 budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:transformation-et-fonction-publiques programme:p349 titre:t5 unite:euro
+p040-t441	0	5	44842929		action:p349-01 budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:transformation-et-fonction-publiques programme:p349 titre:t6 unite:euro
+p040-t441	0	6	140374233		action:p349-01 budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:transformation-et-fonction-publiques programme:p349 unite:euro
+p040-t441	1	2	0		action:p349-01 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:transformation-et-fonction-publiques programme:p349 titre:t2 unite:euro
+p040-t441	1	3	38796860		action:p349-01 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:transformation-et-fonction-publiques programme:p349 titre:t3 unite:euro
+p040-t441	1	4	16573216		action:p349-01 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:transformation-et-fonction-publiques programme:p349 titre:t5 unite:euro
+p040-t441	1	5	30250000		action:p349-01 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:transformation-et-fonction-publiques programme:p349 titre:t6 unite:euro
+p040-t441	1	6	85620076		action:p349-01 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:transformation-et-fonction-publiques programme:p349 unite:euro
+p040-t441	2	2	0		action:p349-02 budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:transformation-et-fonction-publiques programme:p349 titre:t2 unite:euro
+p040-t441	2	3	18150000		action:p349-02 budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:transformation-et-fonction-publiques programme:p349 titre:t3 unite:euro
+p040-t441	2	4	2000000		action:p349-02 budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:transformation-et-fonction-publiques programme:p349 titre:t5 unite:euro
+p040-t441	2	5	500000		action:p349-02 budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:transformation-et-fonction-publiques programme:p349 titre:t6 unite:euro
+p040-t441	2	6	20650000		action:p349-02 budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:transformation-et-fonction-publiques programme:p349 unite:euro
+p040-t441	3	2	1500000		action:p349-02 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:transformation-et-fonction-publiques programme:p349 titre:t2 unite:euro
+p040-t441	3	3	16150000		action:p349-02 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:transformation-et-fonction-publiques programme:p349 titre:t3 unite:euro
+p040-t441	3	4	4600000		action:p349-02 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:transformation-et-fonction-publiques programme:p349 titre:t5 unite:euro
+p040-t441	3	5	200000		action:p349-02 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:transformation-et-fonction-publiques programme:p349 titre:t6 unite:euro
+p040-t441	3	6	22450000		action:p349-02 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:transformation-et-fonction-publiques programme:p349 unite:euro
+p040-t441	4	2	0		action:p349-04 budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:transformation-et-fonction-publiques programme:p349 titre:t2 unite:euro
+p040-t441	4	3	1800000		action:p349-04 budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:transformation-et-fonction-publiques programme:p349 titre:t3 unite:euro
+p040-t441	4	4	0		action:p349-04 budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:transformation-et-fonction-publiques programme:p349 titre:t5 unite:euro
+p040-t441	4	5	0		action:p349-04 budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:transformation-et-fonction-publiques programme:p349 titre:t6 unite:euro
+p040-t441	4	6	1800000		action:p349-04 budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:transformation-et-fonction-publiques programme:p349 unite:euro
+p040-t441	5	2	0		action:p349-04 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:transformation-et-fonction-publiques programme:p349 titre:t2 unite:euro
+p040-t441	5	3	1300000		action:p349-04 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:transformation-et-fonction-publiques programme:p349 titre:t3 unite:euro
+p040-t441	5	4	0		action:p349-04 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:transformation-et-fonction-publiques programme:p349 titre:t5 unite:euro
+p040-t441	5	5	200000		action:p349-04 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:transformation-et-fonction-publiques programme:p349 titre:t6 unite:euro
+p040-t441	5	6	1500000		action:p349-04 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:transformation-et-fonction-publiques programme:p349 unite:euro
+p040-t441	6	2	1500000		budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:transformation-et-fonction-publiques programme:p349 titre:t2 unite:euro
+p040-t441	6	3	83447993		budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:transformation-et-fonction-publiques programme:p349 titre:t3 unite:euro
+p040-t441	6	4	32533311		budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:transformation-et-fonction-publiques programme:p349 titre:t5 unite:euro
+p040-t441	6	5	45342929		budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:transformation-et-fonction-publiques programme:p349 titre:t6 unite:euro
+p040-t441	6	6	162824233		budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:transformation-et-fonction-publiques programme:p349 unite:euro
+p040-t441	7	2	1500000		budget:budget-general etape:plf exercice:2025 grandeur:cp mission:transformation-et-fonction-publiques programme:p349 titre:t2 unite:euro
+p040-t441	7	3	56246860		budget:budget-general etape:plf exercice:2025 grandeur:cp mission:transformation-et-fonction-publiques programme:p349 titre:t3 unite:euro
+p040-t441	7	4	21173216		budget:budget-general etape:plf exercice:2025 grandeur:cp mission:transformation-et-fonction-publiques programme:p349 titre:t5 unite:euro
+p040-t441	7	5	30650000		budget:budget-general etape:plf exercice:2025 grandeur:cp mission:transformation-et-fonction-publiques programme:p349 titre:t6 unite:euro
+p040-t441	7	6	109570076		budget:budget-general etape:plf exercice:2025 grandeur:cp mission:transformation-et-fonction-publiques programme:p349 unite:euro
+p042-t254	0	1	0		action:p349-01 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:transformation-et-fonction-publiques programme:p349 titre:t2 unite:euro
+p042-t254	0	2	53528806		action:p349-01 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:transformation-et-fonction-publiques programme:p349 titre:hors-t2 unite:euro
+p042-t254	0	3	53528806		action:p349-01 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:transformation-et-fonction-publiques programme:p349 unite:euro
+p042-t254	0	4	0		action:p349-01 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:transformation-et-fonction-publiques programme:p349 titre:t2 unite:euro
+p042-t254	0	5	85620076		action:p349-01 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:transformation-et-fonction-publiques programme:p349 titre:hors-t2 unite:euro
+p042-t254	0	6	85620076		action:p349-01 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:transformation-et-fonction-publiques programme:p349 unite:euro
+p042-t254	1	1	1500000		action:p349-02 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:transformation-et-fonction-publiques programme:p349 titre:t2 unite:euro
+p042-t254	1	2	20950000		action:p349-02 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:transformation-et-fonction-publiques programme:p349 titre:hors-t2 unite:euro
+p042-t254	1	3	22450000		action:p349-02 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:transformation-et-fonction-publiques programme:p349 unite:euro
+p042-t254	1	4	1500000		action:p349-02 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:transformation-et-fonction-publiques programme:p349 titre:t2 unite:euro
+p042-t254	1	5	20950000		action:p349-02 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:transformation-et-fonction-publiques programme:p349 titre:hors-t2 unite:euro
+p042-t254	1	6	22450000		action:p349-02 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:transformation-et-fonction-publiques programme:p349 unite:euro
+p042-t254	2	1	0		action:p349-04 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:transformation-et-fonction-publiques programme:p349 titre:t2 unite:euro
+p042-t254	2	2	1500000		action:p349-04 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:transformation-et-fonction-publiques programme:p349 titre:hors-t2 unite:euro
+p042-t254	2	3	1500000		action:p349-04 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:transformation-et-fonction-publiques programme:p349 unite:euro
+p042-t254	2	4	0		action:p349-04 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:transformation-et-fonction-publiques programme:p349 titre:t2 unite:euro
+p042-t254	2	5	1500000		action:p349-04 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:transformation-et-fonction-publiques programme:p349 titre:hors-t2 unite:euro
+p042-t254	2	6	1500000		action:p349-04 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:transformation-et-fonction-publiques programme:p349 unite:euro
+p042-t254	3	1	1500000		budget:budget-general etape:plf exercice:2025 grandeur:ae mission:transformation-et-fonction-publiques programme:p349 titre:t2 unite:euro
+p042-t254	3	2	75978806		budget:budget-general etape:plf exercice:2025 grandeur:ae mission:transformation-et-fonction-publiques programme:p349 titre:hors-t2 unite:euro
+p042-t254	3	3	77478806		budget:budget-general etape:plf exercice:2025 grandeur:ae mission:transformation-et-fonction-publiques programme:p349 unite:euro
+p042-t254	3	4	1500000		budget:budget-general etape:plf exercice:2025 grandeur:cp mission:transformation-et-fonction-publiques programme:p349 titre:t2 unite:euro
+p042-t254	3	5	108070076		budget:budget-general etape:plf exercice:2025 grandeur:cp mission:transformation-et-fonction-publiques programme:p349 titre:hors-t2 unite:euro
+p042-t254	3	6	109570076		budget:budget-general etape:plf exercice:2025 grandeur:cp mission:transformation-et-fonction-publiques programme:p349 unite:euro
+p064-t266	0	2	290000		action:p148-01 budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:transformation-et-fonction-publiques programme:p148 titre:t2 unite:euro
+p064-t266	0	3	49748275		action:p148-01 budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:transformation-et-fonction-publiques programme:p148 titre:t3 unite:euro
+p064-t266	0	4	0		action:p148-01 budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:transformation-et-fonction-publiques programme:p148 titre:t5 unite:euro
+p064-t266	0	5	38745375		action:p148-01 budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:transformation-et-fonction-publiques programme:p148 titre:t6 unite:euro
+p064-t266	0	6	88783650		action:p148-01 budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:transformation-et-fonction-publiques programme:p148 unite:euro
+p064-t266	1	2	290000		action:p148-01 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:transformation-et-fonction-publiques programme:p148 titre:t2 unite:euro
+p064-t266	1	3	55098275		action:p148-01 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:transformation-et-fonction-publiques programme:p148 titre:t3 unite:euro
+p064-t266	1	4	0		action:p148-01 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:transformation-et-fonction-publiques programme:p148 titre:t5 unite:euro
+p064-t266	1	5	37745375		action:p148-01 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:transformation-et-fonction-publiques programme:p148 titre:t6 unite:euro
+p064-t266	1	6	93133650		action:p148-01 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:transformation-et-fonction-publiques programme:p148 unite:euro
+p064-t266	2	2	0		action:p148-02 budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:transformation-et-fonction-publiques programme:p148 titre:t2 unite:euro
+p064-t266	2	3	124575658		action:p148-02 budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:transformation-et-fonction-publiques programme:p148 titre:t3 unite:euro
+p064-t266	2	4	26673660		action:p148-02 budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:transformation-et-fonction-publiques programme:p148 titre:t5 unite:euro
+p064-t266	2	5	6850230		action:p148-02 budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:transformation-et-fonction-publiques programme:p148 titre:t6 unite:euro
+p064-t266	2	6	158099548		action:p148-02 budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:transformation-et-fonction-publiques programme:p148 unite:euro
+p064-t266	3	2	0		action:p148-02 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:transformation-et-fonction-publiques programme:p148 titre:t2 unite:euro
+p064-t266	3	3	134331222		action:p148-02 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:transformation-et-fonction-publiques programme:p148 titre:t3 unite:euro
+p064-t266	3	4	7953660		action:p148-02 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:transformation-et-fonction-publiques programme:p148 titre:t5 unite:euro
+p064-t266	3	5	9560230		action:p148-02 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:transformation-et-fonction-publiques programme:p148 titre:t6 unite:euro
+p064-t266	3	6	151845112		action:p148-02 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:transformation-et-fonction-publiques programme:p148 unite:euro
+p064-t266	4	2	0		action:p148-03 budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:transformation-et-fonction-publiques programme:p148 titre:t2 unite:euro
+p064-t266	4	3	26623341		action:p148-03 budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:transformation-et-fonction-publiques programme:p148 titre:t3 unite:euro
+p064-t266	4	4	2269290		action:p148-03 budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:transformation-et-fonction-publiques programme:p148 titre:t5 unite:euro
+p064-t266	4	5	0		action:p148-03 budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:transformation-et-fonction-publiques programme:p148 titre:t6 unite:euro
+p064-t266	4	6	28892631		action:p148-03 budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:transformation-et-fonction-publiques programme:p148 unite:euro
+p064-t266	5	2	0		action:p148-03 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:transformation-et-fonction-publiques programme:p148 titre:t2 unite:euro
+p064-t266	5	3	27833945		action:p148-03 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:transformation-et-fonction-publiques programme:p148 titre:t3 unite:euro
+p064-t266	5	4	2269290		action:p148-03 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:transformation-et-fonction-publiques programme:p148 titre:t5 unite:euro
+p064-t266	5	5	0		action:p148-03 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:transformation-et-fonction-publiques programme:p148 titre:t6 unite:euro
+p064-t266	5	6	30103235		action:p148-03 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:transformation-et-fonction-publiques programme:p148 unite:euro
+p064-t266	6	2	290000		budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:transformation-et-fonction-publiques programme:p148 titre:t2 unite:euro
+p064-t266	6	3	200947274		budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:transformation-et-fonction-publiques programme:p148 titre:t3 unite:euro
+p064-t266	6	4	28942950		budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:transformation-et-fonction-publiques programme:p148 titre:t5 unite:euro
+p064-t266	6	5	45595605		budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:transformation-et-fonction-publiques programme:p148 titre:t6 unite:euro
+p064-t266	6	6	275775829		budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:transformation-et-fonction-publiques programme:p148 unite:euro
+p064-t266	7	2	290000		budget:budget-general etape:plf exercice:2025 grandeur:ae mission:transformation-et-fonction-publiques programme:p148 titre:t2 unite:euro
+p064-t266	7	3	217263442		budget:budget-general etape:plf exercice:2025 grandeur:ae mission:transformation-et-fonction-publiques programme:p148 titre:t3 unite:euro
+p064-t266	7	4	10222950		budget:budget-general etape:plf exercice:2025 grandeur:ae mission:transformation-et-fonction-publiques programme:p148 titre:t5 unite:euro
+p064-t266	7	5	47305605		budget:budget-general etape:plf exercice:2025 grandeur:ae mission:transformation-et-fonction-publiques programme:p148 titre:t6 unite:euro
+p064-t266	7	6	275081997		budget:budget-general etape:plf exercice:2025 grandeur:ae mission:transformation-et-fonction-publiques programme:p148 unite:euro
+p064-t441	0	2	290000		action:p148-01 budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:transformation-et-fonction-publiques programme:p148 titre:t2 unite:euro
+p064-t441	0	3	49746918		action:p148-01 budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:transformation-et-fonction-publiques programme:p148 titre:t3 unite:euro
+p064-t441	0	4	0		action:p148-01 budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:transformation-et-fonction-publiques programme:p148 titre:t5 unite:euro
+p064-t441	0	5	38745330		action:p148-01 budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:transformation-et-fonction-publiques programme:p148 titre:t6 unite:euro
+p064-t441	0	6	88782248		action:p148-01 budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:transformation-et-fonction-publiques programme:p148 unite:euro
+p064-t441	1	2	290000		action:p148-01 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:transformation-et-fonction-publiques programme:p148 titre:t2 unite:euro
+p064-t441	1	3	55096918		action:p148-01 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:transformation-et-fonction-publiques programme:p148 titre:t3 unite:euro
+p064-t441	1	4	0		action:p148-01 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:transformation-et-fonction-publiques programme:p148 titre:t5 unite:euro
+p064-t441	1	5	37745330		action:p148-01 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:transformation-et-fonction-publiques programme:p148 titre:t6 unite:euro
+p064-t441	1	6	93132248		action:p148-01 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:transformation-et-fonction-publiques programme:p148 unite:euro
+p064-t441	2	2	0		action:p148-02 budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:transformation-et-fonction-publiques programme:p148 titre:t2 unite:euro
+p064-t441	2	3	124741594		action:p148-02 budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:transformation-et-fonction-publiques programme:p148 titre:t3 unite:euro
+p064-t441	2	4	33175420		action:p148-02 budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:transformation-et-fonction-publiques programme:p148 titre:t5 unite:euro
+p064-t441	2	5	6850231		action:p148-02 budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:transformation-et-fonction-publiques programme:p148 titre:t6 unite:euro
+p064-t441	2	6	164767245		action:p148-02 budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:transformation-et-fonction-publiques programme:p148 unite:euro
+p064-t441	3	2	0		action:p148-02 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:transformation-et-fonction-publiques programme:p148 titre:t2 unite:euro
+p064-t441	3	3	134497158		action:p148-02 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:transformation-et-fonction-publiques programme:p148 titre:t3 unite:euro
+p064-t441	3	4	9455420		action:p148-02 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:transformation-et-fonction-publiques programme:p148 titre:t5 unite:euro
+p064-t441	3	5	9560231		action:p148-02 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:transformation-et-fonction-publiques programme:p148 titre:t6 unite:euro
+p064-t441	3	6	153512809		action:p148-02 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:transformation-et-fonction-publiques programme:p148 unite:euro
+p064-t441	4	2	0		action:p148-03 budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:transformation-et-fonction-publiques programme:p148 titre:t2 unite:euro
+p064-t441	4	3	26735599		action:p148-03 budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:transformation-et-fonction-publiques programme:p148 titre:t3 unite:euro
+p064-t441	4	4	2278903		action:p148-03 budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:transformation-et-fonction-publiques programme:p148 titre:t5 unite:euro
+p064-t441	4	5	0		action:p148-03 budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:transformation-et-fonction-publiques programme:p148 titre:t6 unite:euro
+p064-t441	4	6	29014502		action:p148-03 budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:transformation-et-fonction-publiques programme:p148 unite:euro
+p064-t441	5	2	0		action:p148-03 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:transformation-et-fonction-publiques programme:p148 titre:t2 unite:euro
+p064-t441	5	3	27856203		action:p148-03 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:transformation-et-fonction-publiques programme:p148 titre:t3 unite:euro
+p064-t441	5	4	2278903		action:p148-03 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:transformation-et-fonction-publiques programme:p148 titre:t5 unite:euro
+p064-t441	5	5	0		action:p148-03 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:transformation-et-fonction-publiques programme:p148 titre:t6 unite:euro
+p064-t441	5	6	30135106		action:p148-03 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:transformation-et-fonction-publiques programme:p148 unite:euro
+p064-t441	6	2	290000		budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:transformation-et-fonction-publiques programme:p148 titre:t2 unite:euro
+p064-t441	6	3	201224111		budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:transformation-et-fonction-publiques programme:p148 titre:t3 unite:euro
+p064-t441	6	4	35454323		budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:transformation-et-fonction-publiques programme:p148 titre:t5 unite:euro
+p064-t441	6	5	45595561		budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:transformation-et-fonction-publiques programme:p148 titre:t6 unite:euro
+p064-t441	6	6	282563995		budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:transformation-et-fonction-publiques programme:p148 unite:euro
+p064-t441	7	2	290000		budget:budget-general etape:plf exercice:2025 grandeur:cp mission:transformation-et-fonction-publiques programme:p148 titre:t2 unite:euro
+p064-t441	7	3	217450279		budget:budget-general etape:plf exercice:2025 grandeur:cp mission:transformation-et-fonction-publiques programme:p148 titre:t3 unite:euro
+p064-t441	7	4	11734323		budget:budget-general etape:plf exercice:2025 grandeur:cp mission:transformation-et-fonction-publiques programme:p148 titre:t5 unite:euro
+p064-t441	7	5	47305561		budget:budget-general etape:plf exercice:2025 grandeur:cp mission:transformation-et-fonction-publiques programme:p148 titre:t6 unite:euro
+p064-t441	7	6	276780163		budget:budget-general etape:plf exercice:2025 grandeur:cp mission:transformation-et-fonction-publiques programme:p148 unite:euro
+p066-t254	0	1	290000		action:p148-01 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:transformation-et-fonction-publiques programme:p148 titre:t2 unite:euro
+p066-t254	0	2	92843650		action:p148-01 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:transformation-et-fonction-publiques programme:p148 titre:hors-t2 unite:euro
+p066-t254	0	3	93133650		action:p148-01 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:transformation-et-fonction-publiques programme:p148 unite:euro
+p066-t254	0	4	290000		action:p148-01 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:transformation-et-fonction-publiques programme:p148 titre:t2 unite:euro
+p066-t254	0	5	92842248		action:p148-01 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:transformation-et-fonction-publiques programme:p148 titre:hors-t2 unite:euro
+p066-t254	0	6	93132248		action:p148-01 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:transformation-et-fonction-publiques programme:p148 unite:euro
+p066-t254	1	1	0		action:p148-02 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:transformation-et-fonction-publiques programme:p148 titre:t2 unite:euro
+p066-t254	1	2	151845112		action:p148-02 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:transformation-et-fonction-publiques programme:p148 titre:hors-t2 unite:euro
+p066-t254	1	3	151845112		action:p148-02 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:transformation-et-fonction-publiques programme:p148 unite:euro
+p066-t254	1	4	0		action:p148-02 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:transformation-et-fonction-publiques programme:p148 titre:t2 unite:euro
+p066-t254	1	5	153512809		action:p148-02 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:transformation-et-fonction-publiques programme:p148 titre:hors-t2 unite:euro
+p066-t254	1	6	153512809		action:p148-02 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:transformation-et-fonction-publiques programme:p148 unite:euro
+p066-t254	2	1	0		action:p148-03 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:transformation-et-fonction-publiques programme:p148 titre:t2 unite:euro
+p066-t254	2	2	30103235		action:p148-03 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:transformation-et-fonction-publiques programme:p148 titre:hors-t2 unite:euro
+p066-t254	2	3	30103235		action:p148-03 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:transformation-et-fonction-publiques programme:p148 unite:euro
+p066-t254	2	4	0		action:p148-03 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:transformation-et-fonction-publiques programme:p148 titre:t2 unite:euro
+p066-t254	2	5	30135106		action:p148-03 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:transformation-et-fonction-publiques programme:p148 titre:hors-t2 unite:euro
+p066-t254	2	6	30135106		action:p148-03 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:transformation-et-fonction-publiques programme:p148 unite:euro
+p066-t254	3	1	290000		budget:budget-general etape:plf exercice:2025 grandeur:ae mission:transformation-et-fonction-publiques programme:p148 titre:t2 unite:euro
+p066-t254	3	2	274791997		budget:budget-general etape:plf exercice:2025 grandeur:ae mission:transformation-et-fonction-publiques programme:p148 titre:hors-t2 unite:euro
+p066-t254	3	3	275081997		budget:budget-general etape:plf exercice:2025 grandeur:ae mission:transformation-et-fonction-publiques programme:p148 unite:euro
+p066-t254	3	4	290000		budget:budget-general etape:plf exercice:2025 grandeur:cp mission:transformation-et-fonction-publiques programme:p148 titre:t2 unite:euro
+p066-t254	3	5	276490163		budget:budget-general etape:plf exercice:2025 grandeur:cp mission:transformation-et-fonction-publiques programme:p148 titre:hors-t2 unite:euro
+p066-t254	3	6	276780163		budget:budget-general etape:plf exercice:2025 grandeur:cp mission:transformation-et-fonction-publiques programme:p148 unite:euro
+p090-t266	0	2	33074400		action:p368-01 budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:transformation-et-fonction-publiques programme:p368 titre:t2 unite:euro
+p090-t266	1	2	36809426		action:p368-01 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:transformation-et-fonction-publiques programme:p368 titre:t2 unite:euro
+p090-t266	2	2	15291348		action:p368-02 budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:transformation-et-fonction-publiques programme:p368 titre:t2 unite:euro
+p090-t266	3	2	17119228		action:p368-02 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:transformation-et-fonction-publiques programme:p368 titre:t2 unite:euro
+p090-t266	4	2	48365748		budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:transformation-et-fonction-publiques programme:p368 titre:t2 unite:euro
+p090-t266	5	2	53928654		budget:budget-general etape:plf exercice:2025 grandeur:ae mission:transformation-et-fonction-publiques programme:p368 titre:t2 unite:euro
+p090-t420	0	2	33074400		action:p368-01 budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:transformation-et-fonction-publiques programme:p368 titre:t2 unite:euro
+p090-t420	1	2	36809426		action:p368-01 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:transformation-et-fonction-publiques programme:p368 titre:t2 unite:euro
+p090-t420	2	2	15291348		action:p368-02 budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:transformation-et-fonction-publiques programme:p368 titre:t2 unite:euro
+p090-t420	3	2	17119228		action:p368-02 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:transformation-et-fonction-publiques programme:p368 titre:t2 unite:euro
+p090-t420	4	2	48365748		budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:transformation-et-fonction-publiques programme:p368 titre:t2 unite:euro
+p090-t420	5	2	53928654		budget:budget-general etape:plf exercice:2025 grandeur:cp mission:transformation-et-fonction-publiques programme:p368 titre:t2 unite:euro
+p092-t254	0	1	36809426		action:p368-01 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:transformation-et-fonction-publiques programme:p368 titre:t2 unite:euro
+p092-t254	0	2	0		action:p368-01 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:transformation-et-fonction-publiques programme:p368 titre:hors-t2 unite:euro
+p092-t254	0	3	36809426		action:p368-01 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:transformation-et-fonction-publiques programme:p368 unite:euro
+p092-t254	0	4	36809426		action:p368-01 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:transformation-et-fonction-publiques programme:p368 titre:t2 unite:euro
+p092-t254	0	5	0		action:p368-01 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:transformation-et-fonction-publiques programme:p368 titre:hors-t2 unite:euro
+p092-t254	0	6	36809426		action:p368-01 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:transformation-et-fonction-publiques programme:p368 unite:euro
+p092-t254	1	1	17119228		action:p368-02 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:transformation-et-fonction-publiques programme:p368 titre:t2 unite:euro
+p092-t254	1	2	0		action:p368-02 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:transformation-et-fonction-publiques programme:p368 titre:hors-t2 unite:euro
+p092-t254	1	3	17119228		action:p368-02 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:transformation-et-fonction-publiques programme:p368 unite:euro
+p092-t254	1	4	17119228		action:p368-02 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:transformation-et-fonction-publiques programme:p368 titre:t2 unite:euro
+p092-t254	1	5	0		action:p368-02 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:transformation-et-fonction-publiques programme:p368 titre:hors-t2 unite:euro
+p092-t254	1	6	17119228		action:p368-02 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:transformation-et-fonction-publiques programme:p368 unite:euro
+p092-t254	2	1	0		action:p368-03 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:transformation-et-fonction-publiques programme:p368 titre:t2 unite:euro
+p092-t254	2	2	0		action:p368-03 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:transformation-et-fonction-publiques programme:p368 titre:hors-t2 unite:euro
+p092-t254	2	3	0		action:p368-03 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:transformation-et-fonction-publiques programme:p368 unite:euro
+p092-t254	2	4	0		action:p368-03 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:transformation-et-fonction-publiques programme:p368 titre:t2 unite:euro
+p092-t254	2	5	0		action:p368-03 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:transformation-et-fonction-publiques programme:p368 titre:hors-t2 unite:euro
+p092-t254	2	6	0		action:p368-03 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:transformation-et-fonction-publiques programme:p368 unite:euro
+p092-t254	3	1	53928654		budget:budget-general etape:plf exercice:2025 grandeur:ae mission:transformation-et-fonction-publiques programme:p368 titre:t2 unite:euro
+p092-t254	3	2	0		budget:budget-general etape:plf exercice:2025 grandeur:ae mission:transformation-et-fonction-publiques programme:p368 titre:hors-t2 unite:euro
+p092-t254	3	3	53928654		budget:budget-general etape:plf exercice:2025 grandeur:ae mission:transformation-et-fonction-publiques programme:p368 unite:euro
+p092-t254	3	4	53928654		budget:budget-general etape:plf exercice:2025 grandeur:cp mission:transformation-et-fonction-publiques programme:p368 titre:t2 unite:euro
+p092-t254	3	5	0		budget:budget-general etape:plf exercice:2025 grandeur:cp mission:transformation-et-fonction-publiques programme:p368 titre:hors-t2 unite:euro
+p092-t254	3	6	53928654		budget:budget-general etape:plf exercice:2025 grandeur:cp mission:transformation-et-fonction-publiques programme:p368 unite:euro

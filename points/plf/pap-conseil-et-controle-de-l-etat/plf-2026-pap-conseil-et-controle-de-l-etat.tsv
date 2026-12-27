@@ -1,0 +1,575 @@
+tableau	rangee	colonne	valeur	facteur	tags
+p012-t225	0	2	511239270		budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:conseil-et-controle-de-l-etat programme:p165 unite:euro
+p012-t225	0	5	598979281		budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:conseil-et-controle-de-l-etat programme:p165 unite:euro
+p012-t225	1	2	537937237		budget:budget-general etape:plf exercice:2026 grandeur:ae mission:conseil-et-controle-de-l-etat programme:p165 unite:euro
+p012-t225	1	5	567956821		budget:budget-general etape:plf exercice:2026 grandeur:cp mission:conseil-et-controle-de-l-etat programme:p165 unite:euro
+p012-t225	2	2	35850339		action:p165-01 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:conseil-et-controle-de-l-etat programme:p165 unite:euro
+p012-t225	2	5	35850339		action:p165-01 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:conseil-et-controle-de-l-etat programme:p165 unite:euro
+p012-t225	3	2	36351408		action:p165-01 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:conseil-et-controle-de-l-etat programme:p165 unite:euro
+p012-t225	3	5	36351408		action:p165-01 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:conseil-et-controle-de-l-etat programme:p165 unite:euro
+p012-t225	4	2	66640510		action:p165-02 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:conseil-et-controle-de-l-etat programme:p165 unite:euro
+p012-t225	4	5	66640510		action:p165-02 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:conseil-et-controle-de-l-etat programme:p165 unite:euro
+p012-t225	5	2	67637629		action:p165-02 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:conseil-et-controle-de-l-etat programme:p165 unite:euro
+p012-t225	5	5	67637629		action:p165-02 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:conseil-et-controle-de-l-etat programme:p165 unite:euro
+p012-t225	6	2	214678270		action:p165-03 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:conseil-et-controle-de-l-etat programme:p165 unite:euro
+p012-t225	6	5	214678270		action:p165-03 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:conseil-et-controle-de-l-etat programme:p165 unite:euro
+p012-t225	7	2	217766830		action:p165-03 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:conseil-et-controle-de-l-etat programme:p165 unite:euro
+p012-t225	7	5	217766830		action:p165-03 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:conseil-et-controle-de-l-etat programme:p165 unite:euro
+p012-t225	8	2	18008168		action:p165-04 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:conseil-et-controle-de-l-etat programme:p165 unite:euro
+p012-t225	8	5	18008168		action:p165-04 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:conseil-et-controle-de-l-etat programme:p165 unite:euro
+p012-t225	9	2	18239114		action:p165-04 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:conseil-et-controle-de-l-etat programme:p165 unite:euro
+p012-t225	9	5	18239114		action:p165-04 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:conseil-et-controle-de-l-etat programme:p165 unite:euro
+p012-t225	10	2	9071404		action:p165-05 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:conseil-et-controle-de-l-etat programme:p165 unite:euro
+p012-t225	10	5	9071404		action:p165-05 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:conseil-et-controle-de-l-etat programme:p165 unite:euro
+p012-t225	11	2	9188656		action:p165-05 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:conseil-et-controle-de-l-etat programme:p165 unite:euro
+p012-t225	11	5	9188656		action:p165-05 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:conseil-et-controle-de-l-etat programme:p165 unite:euro
+p012-t225	12	2	105769315		action:p165-06 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:conseil-et-controle-de-l-etat programme:p165 unite:euro
+p012-t225	12	5	193509326		action:p165-06 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:conseil-et-controle-de-l-etat programme:p165 unite:euro
+p012-t225	13	2	127204364		action:p165-06 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:conseil-et-controle-de-l-etat programme:p165 unite:euro
+p012-t225	13	5	157223948		action:p165-06 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:conseil-et-controle-de-l-etat programme:p165 unite:euro
+p012-t225	14	2	51994748		action:p165-07 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:conseil-et-controle-de-l-etat programme:p165 unite:euro
+p012-t225	14	5	51994748		action:p165-07 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:conseil-et-controle-de-l-etat programme:p165 unite:euro
+p012-t225	15	2	52255173		action:p165-07 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:conseil-et-controle-de-l-etat programme:p165 unite:euro
+p012-t225	15	5	52255173		action:p165-07 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:conseil-et-controle-de-l-etat programme:p165 unite:euro
+p012-t225	16	2	9226516		action:p165-08 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:conseil-et-controle-de-l-etat programme:p165 unite:euro
+p012-t225	16	5	9226516		action:p165-08 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:conseil-et-controle-de-l-etat programme:p165 unite:euro
+p012-t225	17	2	9294063		action:p165-08 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:conseil-et-controle-de-l-etat programme:p165 unite:euro
+p012-t225	17	5	9294063		action:p165-08 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:conseil-et-controle-de-l-etat programme:p165 unite:euro
+p012-t225	18	2	34431190		budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:conseil-et-controle-de-l-etat programme:p126 unite:euro
+p012-t225	18	5	34431190		budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:conseil-et-controle-de-l-etat programme:p126 unite:euro
+p012-t225	19	2	34149438		budget:budget-general etape:plf exercice:2026 grandeur:ae mission:conseil-et-controle-de-l-etat programme:p126 unite:euro
+p012-t225	19	5	34149438		budget:budget-general etape:plf exercice:2026 grandeur:cp mission:conseil-et-controle-de-l-etat programme:p126 unite:euro
+p012-t225	20	2	17102676		action:p126-04 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:conseil-et-controle-de-l-etat programme:p126 unite:euro
+p012-t225	20	5	17102676		action:p126-04 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:conseil-et-controle-de-l-etat programme:p126 unite:euro
+p012-t225	21	2	12422625		action:p126-04 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:conseil-et-controle-de-l-etat programme:p126 unite:euro
+p012-t225	21	5	12422625		action:p126-04 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:conseil-et-controle-de-l-etat programme:p126 unite:euro
+p012-t225	22	2	17328514		action:p126-05 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:conseil-et-controle-de-l-etat programme:p126 unite:euro
+p012-t225	22	5	17328514		action:p126-05 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:conseil-et-controle-de-l-etat programme:p126 unite:euro
+p012-t225	23	2	21726813		action:p126-05 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:conseil-et-controle-de-l-etat programme:p126 unite:euro
+p012-t225	23	5	21726813		action:p126-05 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:conseil-et-controle-de-l-etat programme:p126 unite:euro
+p012-t225	24	2	263748167		budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:conseil-et-controle-de-l-etat programme:p164 unite:euro
+p012-t225	24	5	258991492		budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:conseil-et-controle-de-l-etat programme:p164 unite:euro
+p012-t225	25	2	264524368		budget:budget-general etape:plf exercice:2026 grandeur:ae mission:conseil-et-controle-de-l-etat programme:p164 unite:euro
+p012-t225	25	5	267167164		budget:budget-general etape:plf exercice:2026 grandeur:cp mission:conseil-et-controle-de-l-etat programme:p164 unite:euro
+p012-t225	26	2	53290761		action:p164-21 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:conseil-et-controle-de-l-etat programme:p164 unite:euro
+p012-t225	26	5	53290761		action:p164-21 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:conseil-et-controle-de-l-etat programme:p164 unite:euro
+p012-t225	27	2	53976535		action:p164-21 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:conseil-et-controle-de-l-etat programme:p164 unite:euro
+p012-t225	27	5	53976535		action:p164-21 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:conseil-et-controle-de-l-etat programme:p164 unite:euro
+p012-t225	28	2	20073967		action:p164-22 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:conseil-et-controle-de-l-etat programme:p164 unite:euro
+p012-t225	28	5	20073967		action:p164-22 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:conseil-et-controle-de-l-etat programme:p164 unite:euro
+p012-t225	29	2	20653464		action:p164-22 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:conseil-et-controle-de-l-etat programme:p164 unite:euro
+p012-t225	29	5	20653464		action:p164-22 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:conseil-et-controle-de-l-etat programme:p164 unite:euro
+p012-t225	30	2	74333068		action:p164-23 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:conseil-et-controle-de-l-etat programme:p164 unite:euro
+p012-t225	30	5	74333068		action:p164-23 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:conseil-et-controle-de-l-etat programme:p164 unite:euro
+p012-t225	31	2	77035403		action:p164-23 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:conseil-et-controle-de-l-etat programme:p164 unite:euro
+p012-t225	31	5	77035403		action:p164-23 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:conseil-et-controle-de-l-etat programme:p164 unite:euro
+p012-t225	32	2	42468141		action:p164-24 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:conseil-et-controle-de-l-etat programme:p164 unite:euro
+p012-t225	32	5	42468141		action:p164-24 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:conseil-et-controle-de-l-etat programme:p164 unite:euro
+p012-t225	33	2	43300796		action:p164-24 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:conseil-et-controle-de-l-etat programme:p164 unite:euro
+p012-t225	33	5	43300796		action:p164-24 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:conseil-et-controle-de-l-etat programme:p164 unite:euro
+p012-t225	34	2	9062731		action:p164-25 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:conseil-et-controle-de-l-etat programme:p164 unite:euro
+p012-t225	34	5	9062731		action:p164-25 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:conseil-et-controle-de-l-etat programme:p164 unite:euro
+p012-t225	35	2	9223695		action:p164-25 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:conseil-et-controle-de-l-etat programme:p164 unite:euro
+p012-t225	35	5	9223695		action:p164-25 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:conseil-et-controle-de-l-etat programme:p164 unite:euro
+p012-t225	36	2	6076714		action:p164-26 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:conseil-et-controle-de-l-etat programme:p164 unite:euro
+p012-t225	36	5	6076714		action:p164-26 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:conseil-et-controle-de-l-etat programme:p164 unite:euro
+p012-t225	37	2	6194835		action:p164-26 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:conseil-et-controle-de-l-etat programme:p164 unite:euro
+p012-t225	37	5	6194835		action:p164-26 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:conseil-et-controle-de-l-etat programme:p164 unite:euro
+p012-t225	38	2	56941768		action:p164-27 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:conseil-et-controle-de-l-etat programme:p164 unite:euro
+p012-t225	38	5	52185093		action:p164-27 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:conseil-et-controle-de-l-etat programme:p164 unite:euro
+p012-t225	39	2	52683592		action:p164-27 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:conseil-et-controle-de-l-etat programme:p164 unite:euro
+p012-t225	39	5	55326388		action:p164-27 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:conseil-et-controle-de-l-etat programme:p164 unite:euro
+p012-t225	40	2	1501017		action:p164-28 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:conseil-et-controle-de-l-etat programme:p164 unite:euro
+p012-t225	40	5	1501017		action:p164-28 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:conseil-et-controle-de-l-etat programme:p164 unite:euro
+p012-t225	41	2	1456048		action:p164-28 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:conseil-et-controle-de-l-etat programme:p164 unite:euro
+p012-t225	41	5	1456048		action:p164-28 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:conseil-et-controle-de-l-etat programme:p164 unite:euro
+p012-t225	42	2	809418627		budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:conseil-et-controle-de-l-etat unite:euro
+p012-t225	42	5	892401963		budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:conseil-et-controle-de-l-etat unite:euro
+p012-t225	43	2	836611043		budget:budget-general etape:plf exercice:2026 grandeur:ae mission:conseil-et-controle-de-l-etat unite:euro
+p012-t225	43	5	869273423		budget:budget-general etape:plf exercice:2026 grandeur:cp mission:conseil-et-controle-de-l-etat unite:euro
+p026-t251	0	2	35850339		action:p165-01 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:conseil-et-controle-de-l-etat programme:p165 titre:t2 unite:euro
+p026-t251	0	3	0		action:p165-01 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:conseil-et-controle-de-l-etat programme:p165 titre:t3 unite:euro
+p026-t251	0	4	0		action:p165-01 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:conseil-et-controle-de-l-etat programme:p165 titre:t5 unite:euro
+p026-t251	0	5	35850339		action:p165-01 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:conseil-et-controle-de-l-etat programme:p165 unite:euro
+p026-t251	1	2	36351408		action:p165-01 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:conseil-et-controle-de-l-etat programme:p165 titre:t2 unite:euro
+p026-t251	1	3	0		action:p165-01 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:conseil-et-controle-de-l-etat programme:p165 titre:t3 unite:euro
+p026-t251	1	4	0		action:p165-01 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:conseil-et-controle-de-l-etat programme:p165 titre:t5 unite:euro
+p026-t251	1	5	36351408		action:p165-01 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:conseil-et-controle-de-l-etat programme:p165 unite:euro
+p026-t251	2	2	66640510		action:p165-02 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:conseil-et-controle-de-l-etat programme:p165 titre:t2 unite:euro
+p026-t251	2	3	0		action:p165-02 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:conseil-et-controle-de-l-etat programme:p165 titre:t3 unite:euro
+p026-t251	2	4	0		action:p165-02 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:conseil-et-controle-de-l-etat programme:p165 titre:t5 unite:euro
+p026-t251	2	5	66640510		action:p165-02 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:conseil-et-controle-de-l-etat programme:p165 unite:euro
+p026-t251	3	2	67637629		action:p165-02 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:conseil-et-controle-de-l-etat programme:p165 titre:t2 unite:euro
+p026-t251	3	3	0		action:p165-02 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:conseil-et-controle-de-l-etat programme:p165 titre:t3 unite:euro
+p026-t251	3	4	0		action:p165-02 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:conseil-et-controle-de-l-etat programme:p165 titre:t5 unite:euro
+p026-t251	3	5	67637629		action:p165-02 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:conseil-et-controle-de-l-etat programme:p165 unite:euro
+p026-t251	4	2	214678270		action:p165-03 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:conseil-et-controle-de-l-etat programme:p165 titre:t2 unite:euro
+p026-t251	4	3	0		action:p165-03 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:conseil-et-controle-de-l-etat programme:p165 titre:t3 unite:euro
+p026-t251	4	4	0		action:p165-03 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:conseil-et-controle-de-l-etat programme:p165 titre:t5 unite:euro
+p026-t251	4	5	214678270		action:p165-03 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:conseil-et-controle-de-l-etat programme:p165 unite:euro
+p026-t251	5	2	217766830		action:p165-03 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:conseil-et-controle-de-l-etat programme:p165 titre:t2 unite:euro
+p026-t251	5	3	0		action:p165-03 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:conseil-et-controle-de-l-etat programme:p165 titre:t3 unite:euro
+p026-t251	5	4	0		action:p165-03 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:conseil-et-controle-de-l-etat programme:p165 titre:t5 unite:euro
+p026-t251	5	5	217766830		action:p165-03 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:conseil-et-controle-de-l-etat programme:p165 unite:euro
+p026-t251	6	2	18008168		action:p165-04 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:conseil-et-controle-de-l-etat programme:p165 titre:t2 unite:euro
+p026-t251	6	3	0		action:p165-04 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:conseil-et-controle-de-l-etat programme:p165 titre:t3 unite:euro
+p026-t251	6	4	0		action:p165-04 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:conseil-et-controle-de-l-etat programme:p165 titre:t5 unite:euro
+p026-t251	6	5	18008168		action:p165-04 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:conseil-et-controle-de-l-etat programme:p165 unite:euro
+p026-t251	7	2	18239114		action:p165-04 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:conseil-et-controle-de-l-etat programme:p165 titre:t2 unite:euro
+p026-t251	7	3	0		action:p165-04 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:conseil-et-controle-de-l-etat programme:p165 titre:t3 unite:euro
+p026-t251	7	4	0		action:p165-04 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:conseil-et-controle-de-l-etat programme:p165 titre:t5 unite:euro
+p026-t251	7	5	18239114		action:p165-04 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:conseil-et-controle-de-l-etat programme:p165 unite:euro
+p026-t251	8	2	9071404		action:p165-05 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:conseil-et-controle-de-l-etat programme:p165 titre:t2 unite:euro
+p026-t251	8	3	0		action:p165-05 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:conseil-et-controle-de-l-etat programme:p165 titre:t3 unite:euro
+p026-t251	8	4	0		action:p165-05 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:conseil-et-controle-de-l-etat programme:p165 titre:t5 unite:euro
+p026-t251	8	5	9071404		action:p165-05 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:conseil-et-controle-de-l-etat programme:p165 unite:euro
+p026-t251	9	2	9188656		action:p165-05 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:conseil-et-controle-de-l-etat programme:p165 titre:t2 unite:euro
+p026-t251	9	3	0		action:p165-05 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:conseil-et-controle-de-l-etat programme:p165 titre:t3 unite:euro
+p026-t251	9	4	0		action:p165-05 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:conseil-et-controle-de-l-etat programme:p165 titre:t5 unite:euro
+p026-t251	9	5	9188656		action:p165-05 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:conseil-et-controle-de-l-etat programme:p165 unite:euro
+p026-t251	10	2	51535956		action:p165-06 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:conseil-et-controle-de-l-etat programme:p165 titre:t2 unite:euro
+p026-t251	10	3	50599160		action:p165-06 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:conseil-et-controle-de-l-etat programme:p165 titre:t3 unite:euro
+p026-t251	10	4	3634199		action:p165-06 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:conseil-et-controle-de-l-etat programme:p165 titre:t5 unite:euro
+p026-t251	10	5	105769315		action:p165-06 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:conseil-et-controle-de-l-etat programme:p165 unite:euro
+p026-t251	11	2	51848495		action:p165-06 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:conseil-et-controle-de-l-etat programme:p165 titre:t2 unite:euro
+p026-t251	11	3	71151136		action:p165-06 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:conseil-et-controle-de-l-etat programme:p165 titre:t3 unite:euro
+p026-t251	11	4	4204733		action:p165-06 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:conseil-et-controle-de-l-etat programme:p165 titre:t5 unite:euro
+p026-t251	11	5	127204364		action:p165-06 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:conseil-et-controle-de-l-etat programme:p165 unite:euro
+p026-t251	12	2	51994748		action:p165-07 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:conseil-et-controle-de-l-etat programme:p165 titre:t2 unite:euro
+p026-t251	12	3	0		action:p165-07 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:conseil-et-controle-de-l-etat programme:p165 titre:t3 unite:euro
+p026-t251	12	4	0		action:p165-07 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:conseil-et-controle-de-l-etat programme:p165 titre:t5 unite:euro
+p026-t251	12	5	51994748		action:p165-07 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:conseil-et-controle-de-l-etat programme:p165 unite:euro
+p026-t251	13	2	52255173		action:p165-07 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:conseil-et-controle-de-l-etat programme:p165 titre:t2 unite:euro
+p026-t251	13	3	0		action:p165-07 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:conseil-et-controle-de-l-etat programme:p165 titre:t3 unite:euro
+p026-t251	13	4	0		action:p165-07 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:conseil-et-controle-de-l-etat programme:p165 titre:t5 unite:euro
+p026-t251	13	5	52255173		action:p165-07 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:conseil-et-controle-de-l-etat programme:p165 unite:euro
+p026-t251	14	2	9226516		action:p165-08 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:conseil-et-controle-de-l-etat programme:p165 titre:t2 unite:euro
+p026-t251	14	3	0		action:p165-08 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:conseil-et-controle-de-l-etat programme:p165 titre:t3 unite:euro
+p026-t251	14	4	0		action:p165-08 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:conseil-et-controle-de-l-etat programme:p165 titre:t5 unite:euro
+p026-t251	14	5	9226516		action:p165-08 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:conseil-et-controle-de-l-etat programme:p165 unite:euro
+p026-t251	15	2	9294063		action:p165-08 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:conseil-et-controle-de-l-etat programme:p165 titre:t2 unite:euro
+p026-t251	15	3	0		action:p165-08 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:conseil-et-controle-de-l-etat programme:p165 titre:t3 unite:euro
+p026-t251	15	4	0		action:p165-08 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:conseil-et-controle-de-l-etat programme:p165 titre:t5 unite:euro
+p026-t251	15	5	9294063		action:p165-08 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:conseil-et-controle-de-l-etat programme:p165 unite:euro
+p026-t251	16	2	457005911		budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:conseil-et-controle-de-l-etat programme:p165 titre:t2 unite:euro
+p026-t251	16	3	50599160		budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:conseil-et-controle-de-l-etat programme:p165 titre:t3 unite:euro
+p026-t251	16	4	3634199		budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:conseil-et-controle-de-l-etat programme:p165 titre:t5 unite:euro
+p026-t251	16	5	511239270		budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:conseil-et-controle-de-l-etat programme:p165 unite:euro
+p026-t251	17	2	462581368		budget:budget-general etape:plf exercice:2026 grandeur:ae mission:conseil-et-controle-de-l-etat programme:p165 titre:t2 unite:euro
+p026-t251	17	3	71151136		budget:budget-general etape:plf exercice:2026 grandeur:ae mission:conseil-et-controle-de-l-etat programme:p165 titre:t3 unite:euro
+p026-t251	17	4	4204733		budget:budget-general etape:plf exercice:2026 grandeur:ae mission:conseil-et-controle-de-l-etat programme:p165 titre:t5 unite:euro
+p026-t251	17	5	537937237		budget:budget-general etape:plf exercice:2026 grandeur:ae mission:conseil-et-controle-de-l-etat programme:p165 unite:euro
+p026-t518	0	2	35850339		action:p165-01 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:conseil-et-controle-de-l-etat programme:p165 titre:t2 unite:euro
+p026-t518	0	3	0		action:p165-01 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:conseil-et-controle-de-l-etat programme:p165 titre:t3 unite:euro
+p026-t518	0	4	0		action:p165-01 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:conseil-et-controle-de-l-etat programme:p165 titre:t5 unite:euro
+p026-t518	0	5	35850339		action:p165-01 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:conseil-et-controle-de-l-etat programme:p165 unite:euro
+p026-t518	1	2	36351408		action:p165-01 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:conseil-et-controle-de-l-etat programme:p165 titre:t2 unite:euro
+p026-t518	1	3	0		action:p165-01 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:conseil-et-controle-de-l-etat programme:p165 titre:t3 unite:euro
+p026-t518	1	4	0		action:p165-01 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:conseil-et-controle-de-l-etat programme:p165 titre:t5 unite:euro
+p026-t518	1	5	36351408		action:p165-01 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:conseil-et-controle-de-l-etat programme:p165 unite:euro
+p026-t518	2	2	66640510		action:p165-02 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:conseil-et-controle-de-l-etat programme:p165 titre:t2 unite:euro
+p026-t518	2	3	0		action:p165-02 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:conseil-et-controle-de-l-etat programme:p165 titre:t3 unite:euro
+p026-t518	2	4	0		action:p165-02 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:conseil-et-controle-de-l-etat programme:p165 titre:t5 unite:euro
+p026-t518	2	5	66640510		action:p165-02 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:conseil-et-controle-de-l-etat programme:p165 unite:euro
+p026-t518	3	2	67637629		action:p165-02 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:conseil-et-controle-de-l-etat programme:p165 titre:t2 unite:euro
+p026-t518	3	3	0		action:p165-02 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:conseil-et-controle-de-l-etat programme:p165 titre:t3 unite:euro
+p026-t518	3	4	0		action:p165-02 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:conseil-et-controle-de-l-etat programme:p165 titre:t5 unite:euro
+p026-t518	3	5	67637629		action:p165-02 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:conseil-et-controle-de-l-etat programme:p165 unite:euro
+p026-t518	4	2	214678270		action:p165-03 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:conseil-et-controle-de-l-etat programme:p165 titre:t2 unite:euro
+p026-t518	4	3	0		action:p165-03 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:conseil-et-controle-de-l-etat programme:p165 titre:t3 unite:euro
+p026-t518	4	4	0		action:p165-03 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:conseil-et-controle-de-l-etat programme:p165 titre:t5 unite:euro
+p026-t518	4	5	214678270		action:p165-03 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:conseil-et-controle-de-l-etat programme:p165 unite:euro
+p026-t518	5	2	217766830		action:p165-03 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:conseil-et-controle-de-l-etat programme:p165 titre:t2 unite:euro
+p026-t518	5	3	0		action:p165-03 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:conseil-et-controle-de-l-etat programme:p165 titre:t3 unite:euro
+p026-t518	5	4	0		action:p165-03 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:conseil-et-controle-de-l-etat programme:p165 titre:t5 unite:euro
+p026-t518	5	5	217766830		action:p165-03 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:conseil-et-controle-de-l-etat programme:p165 unite:euro
+p026-t518	6	2	18008168		action:p165-04 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:conseil-et-controle-de-l-etat programme:p165 titre:t2 unite:euro
+p026-t518	6	3	0		action:p165-04 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:conseil-et-controle-de-l-etat programme:p165 titre:t3 unite:euro
+p026-t518	6	4	0		action:p165-04 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:conseil-et-controle-de-l-etat programme:p165 titre:t5 unite:euro
+p026-t518	6	5	18008168		action:p165-04 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:conseil-et-controle-de-l-etat programme:p165 unite:euro
+p026-t518	7	2	18239114		action:p165-04 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:conseil-et-controle-de-l-etat programme:p165 titre:t2 unite:euro
+p026-t518	7	3	0		action:p165-04 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:conseil-et-controle-de-l-etat programme:p165 titre:t3 unite:euro
+p026-t518	7	4	0		action:p165-04 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:conseil-et-controle-de-l-etat programme:p165 titre:t5 unite:euro
+p026-t518	7	5	18239114		action:p165-04 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:conseil-et-controle-de-l-etat programme:p165 unite:euro
+p026-t518	8	2	9071404		action:p165-05 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:conseil-et-controle-de-l-etat programme:p165 titre:t2 unite:euro
+p026-t518	8	3	0		action:p165-05 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:conseil-et-controle-de-l-etat programme:p165 titre:t3 unite:euro
+p026-t518	8	4	0		action:p165-05 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:conseil-et-controle-de-l-etat programme:p165 titre:t5 unite:euro
+p026-t518	8	5	9071404		action:p165-05 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:conseil-et-controle-de-l-etat programme:p165 unite:euro
+p026-t518	9	2	9188656		action:p165-05 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:conseil-et-controle-de-l-etat programme:p165 titre:t2 unite:euro
+p026-t518	9	3	0		action:p165-05 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:conseil-et-controle-de-l-etat programme:p165 titre:t3 unite:euro
+p026-t518	9	4	0		action:p165-05 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:conseil-et-controle-de-l-etat programme:p165 titre:t5 unite:euro
+p026-t518	9	5	9188656		action:p165-05 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:conseil-et-controle-de-l-etat programme:p165 unite:euro
+p026-t518	10	2	51535956		action:p165-06 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:conseil-et-controle-de-l-etat programme:p165 titre:t2 unite:euro
+p026-t518	10	3	78963149		action:p165-06 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:conseil-et-controle-de-l-etat programme:p165 titre:t3 unite:euro
+p026-t518	10	4	63010221		action:p165-06 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:conseil-et-controle-de-l-etat programme:p165 titre:t5 unite:euro
+p026-t518	10	5	193509326		action:p165-06 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:conseil-et-controle-de-l-etat programme:p165 unite:euro
+p026-t518	11	2	51848495		action:p165-06 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:conseil-et-controle-de-l-etat programme:p165 titre:t2 unite:euro
+p026-t518	11	3	78084848		action:p165-06 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:conseil-et-controle-de-l-etat programme:p165 titre:t3 unite:euro
+p026-t518	11	4	27290605		action:p165-06 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:conseil-et-controle-de-l-etat programme:p165 titre:t5 unite:euro
+p026-t518	11	5	157223948		action:p165-06 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:conseil-et-controle-de-l-etat programme:p165 unite:euro
+p026-t518	12	2	51994748		action:p165-07 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:conseil-et-controle-de-l-etat programme:p165 titre:t2 unite:euro
+p026-t518	12	3	0		action:p165-07 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:conseil-et-controle-de-l-etat programme:p165 titre:t3 unite:euro
+p026-t518	12	4	0		action:p165-07 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:conseil-et-controle-de-l-etat programme:p165 titre:t5 unite:euro
+p026-t518	12	5	51994748		action:p165-07 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:conseil-et-controle-de-l-etat programme:p165 unite:euro
+p026-t518	13	2	52255173		action:p165-07 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:conseil-et-controle-de-l-etat programme:p165 titre:t2 unite:euro
+p026-t518	13	3	0		action:p165-07 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:conseil-et-controle-de-l-etat programme:p165 titre:t3 unite:euro
+p026-t518	13	4	0		action:p165-07 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:conseil-et-controle-de-l-etat programme:p165 titre:t5 unite:euro
+p026-t518	13	5	52255173		action:p165-07 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:conseil-et-controle-de-l-etat programme:p165 unite:euro
+p026-t518	14	2	9226516		action:p165-08 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:conseil-et-controle-de-l-etat programme:p165 titre:t2 unite:euro
+p026-t518	14	3	0		action:p165-08 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:conseil-et-controle-de-l-etat programme:p165 titre:t3 unite:euro
+p026-t518	14	4	0		action:p165-08 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:conseil-et-controle-de-l-etat programme:p165 titre:t5 unite:euro
+p026-t518	14	5	9226516		action:p165-08 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:conseil-et-controle-de-l-etat programme:p165 unite:euro
+p026-t518	15	2	9294063		action:p165-08 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:conseil-et-controle-de-l-etat programme:p165 titre:t2 unite:euro
+p026-t518	15	3	0		action:p165-08 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:conseil-et-controle-de-l-etat programme:p165 titre:t3 unite:euro
+p026-t518	15	4	0		action:p165-08 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:conseil-et-controle-de-l-etat programme:p165 titre:t5 unite:euro
+p026-t518	15	5	9294063		action:p165-08 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:conseil-et-controle-de-l-etat programme:p165 unite:euro
+p026-t518	16	2	457005911		budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:conseil-et-controle-de-l-etat programme:p165 titre:t2 unite:euro
+p026-t518	16	3	78963149		budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:conseil-et-controle-de-l-etat programme:p165 titre:t3 unite:euro
+p026-t518	16	4	63010221		budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:conseil-et-controle-de-l-etat programme:p165 titre:t5 unite:euro
+p026-t518	16	5	598979281		budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:conseil-et-controle-de-l-etat programme:p165 unite:euro
+p026-t518	17	2	462581368		budget:budget-general etape:plf exercice:2026 grandeur:cp mission:conseil-et-controle-de-l-etat programme:p165 titre:t2 unite:euro
+p026-t518	17	3	78084848		budget:budget-general etape:plf exercice:2026 grandeur:cp mission:conseil-et-controle-de-l-etat programme:p165 titre:t3 unite:euro
+p026-t518	17	4	27290605		budget:budget-general etape:plf exercice:2026 grandeur:cp mission:conseil-et-controle-de-l-etat programme:p165 titre:t5 unite:euro
+p026-t518	17	5	567956821		budget:budget-general etape:plf exercice:2026 grandeur:cp mission:conseil-et-controle-de-l-etat programme:p165 unite:euro
+p029-t238	0	1	36351408		action:p165-01 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:conseil-et-controle-de-l-etat programme:p165 titre:t2 unite:euro
+p029-t238	0	2	0		action:p165-01 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:conseil-et-controle-de-l-etat programme:p165 titre:hors-t2 unite:euro
+p029-t238	0	3	36351408		action:p165-01 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:conseil-et-controle-de-l-etat programme:p165 unite:euro
+p029-t238	0	4	36351408		action:p165-01 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:conseil-et-controle-de-l-etat programme:p165 titre:t2 unite:euro
+p029-t238	0	5	0		action:p165-01 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:conseil-et-controle-de-l-etat programme:p165 titre:hors-t2 unite:euro
+p029-t238	0	6	36351408		action:p165-01 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:conseil-et-controle-de-l-etat programme:p165 unite:euro
+p029-t238	1	1	67637629		action:p165-02 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:conseil-et-controle-de-l-etat programme:p165 titre:t2 unite:euro
+p029-t238	1	2	0		action:p165-02 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:conseil-et-controle-de-l-etat programme:p165 titre:hors-t2 unite:euro
+p029-t238	1	3	67637629		action:p165-02 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:conseil-et-controle-de-l-etat programme:p165 unite:euro
+p029-t238	1	4	67637629		action:p165-02 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:conseil-et-controle-de-l-etat programme:p165 titre:t2 unite:euro
+p029-t238	1	5	0		action:p165-02 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:conseil-et-controle-de-l-etat programme:p165 titre:hors-t2 unite:euro
+p029-t238	1	6	67637629		action:p165-02 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:conseil-et-controle-de-l-etat programme:p165 unite:euro
+p029-t238	2	1	217766830		action:p165-03 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:conseil-et-controle-de-l-etat programme:p165 titre:t2 unite:euro
+p029-t238	2	2	0		action:p165-03 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:conseil-et-controle-de-l-etat programme:p165 titre:hors-t2 unite:euro
+p029-t238	2	3	217766830		action:p165-03 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:conseil-et-controle-de-l-etat programme:p165 unite:euro
+p029-t238	2	4	217766830		action:p165-03 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:conseil-et-controle-de-l-etat programme:p165 titre:t2 unite:euro
+p029-t238	2	5	0		action:p165-03 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:conseil-et-controle-de-l-etat programme:p165 titre:hors-t2 unite:euro
+p029-t238	2	6	217766830		action:p165-03 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:conseil-et-controle-de-l-etat programme:p165 unite:euro
+p029-t238	3	1	18239114		action:p165-04 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:conseil-et-controle-de-l-etat programme:p165 titre:t2 unite:euro
+p029-t238	3	2	0		action:p165-04 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:conseil-et-controle-de-l-etat programme:p165 titre:hors-t2 unite:euro
+p029-t238	3	3	18239114		action:p165-04 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:conseil-et-controle-de-l-etat programme:p165 unite:euro
+p029-t238	3	4	18239114		action:p165-04 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:conseil-et-controle-de-l-etat programme:p165 titre:t2 unite:euro
+p029-t238	3	5	0		action:p165-04 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:conseil-et-controle-de-l-etat programme:p165 titre:hors-t2 unite:euro
+p029-t238	3	6	18239114		action:p165-04 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:conseil-et-controle-de-l-etat programme:p165 unite:euro
+p029-t238	4	1	9188656		action:p165-05 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:conseil-et-controle-de-l-etat programme:p165 titre:t2 unite:euro
+p029-t238	4	2	0		action:p165-05 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:conseil-et-controle-de-l-etat programme:p165 titre:hors-t2 unite:euro
+p029-t238	4	3	9188656		action:p165-05 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:conseil-et-controle-de-l-etat programme:p165 unite:euro
+p029-t238	4	4	9188656		action:p165-05 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:conseil-et-controle-de-l-etat programme:p165 titre:t2 unite:euro
+p029-t238	4	5	0		action:p165-05 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:conseil-et-controle-de-l-etat programme:p165 titre:hors-t2 unite:euro
+p029-t238	4	6	9188656		action:p165-05 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:conseil-et-controle-de-l-etat programme:p165 unite:euro
+p029-t238	5	1	51848495		action:p165-06 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:conseil-et-controle-de-l-etat programme:p165 titre:t2 unite:euro
+p029-t238	5	2	75355869		action:p165-06 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:conseil-et-controle-de-l-etat programme:p165 titre:hors-t2 unite:euro
+p029-t238	5	3	127204364		action:p165-06 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:conseil-et-controle-de-l-etat programme:p165 unite:euro
+p029-t238	5	4	51848495		action:p165-06 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:conseil-et-controle-de-l-etat programme:p165 titre:t2 unite:euro
+p029-t238	5	5	105375453		action:p165-06 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:conseil-et-controle-de-l-etat programme:p165 titre:hors-t2 unite:euro
+p029-t238	5	6	157223948		action:p165-06 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:conseil-et-controle-de-l-etat programme:p165 unite:euro
+p029-t238	6	1	52255173		action:p165-07 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:conseil-et-controle-de-l-etat programme:p165 titre:t2 unite:euro
+p029-t238	6	2	0		action:p165-07 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:conseil-et-controle-de-l-etat programme:p165 titre:hors-t2 unite:euro
+p029-t238	6	3	52255173		action:p165-07 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:conseil-et-controle-de-l-etat programme:p165 unite:euro
+p029-t238	6	4	52255173		action:p165-07 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:conseil-et-controle-de-l-etat programme:p165 titre:t2 unite:euro
+p029-t238	6	5	0		action:p165-07 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:conseil-et-controle-de-l-etat programme:p165 titre:hors-t2 unite:euro
+p029-t238	6	6	52255173		action:p165-07 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:conseil-et-controle-de-l-etat programme:p165 unite:euro
+p029-t238	7	1	9294063		action:p165-08 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:conseil-et-controle-de-l-etat programme:p165 titre:t2 unite:euro
+p029-t238	7	2	0		action:p165-08 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:conseil-et-controle-de-l-etat programme:p165 titre:hors-t2 unite:euro
+p029-t238	7	3	9294063		action:p165-08 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:conseil-et-controle-de-l-etat programme:p165 unite:euro
+p029-t238	7	4	9294063		action:p165-08 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:conseil-et-controle-de-l-etat programme:p165 titre:t2 unite:euro
+p029-t238	7	5	0		action:p165-08 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:conseil-et-controle-de-l-etat programme:p165 titre:hors-t2 unite:euro
+p029-t238	7	6	9294063		action:p165-08 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:conseil-et-controle-de-l-etat programme:p165 unite:euro
+p029-t238	8	1	462581368		budget:budget-general etape:plf exercice:2026 grandeur:ae mission:conseil-et-controle-de-l-etat programme:p165 titre:t2 unite:euro
+p029-t238	8	2	75355869		budget:budget-general etape:plf exercice:2026 grandeur:ae mission:conseil-et-controle-de-l-etat programme:p165 titre:hors-t2 unite:euro
+p029-t238	8	3	537937237		budget:budget-general etape:plf exercice:2026 grandeur:ae mission:conseil-et-controle-de-l-etat programme:p165 unite:euro
+p029-t238	8	4	462581368		budget:budget-general etape:plf exercice:2026 grandeur:cp mission:conseil-et-controle-de-l-etat programme:p165 titre:t2 unite:euro
+p029-t238	8	5	105375453		budget:budget-general etape:plf exercice:2026 grandeur:cp mission:conseil-et-controle-de-l-etat programme:p165 titre:hors-t2 unite:euro
+p029-t238	8	6	567956821		budget:budget-general etape:plf exercice:2026 grandeur:cp mission:conseil-et-controle-de-l-etat programme:p165 unite:euro
+p055-t251	0	2	14165898		action:p126-04 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:conseil-et-controle-de-l-etat programme:p126 titre:t2 unite:euro
+p055-t251	0	3	2936778		action:p126-04 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:conseil-et-controle-de-l-etat programme:p126 titre:t3 unite:euro
+p055-t251	0	4	17102676		action:p126-04 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:conseil-et-controle-de-l-etat programme:p126 unite:euro
+p055-t251	1	2	9791635		action:p126-04 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:conseil-et-controle-de-l-etat programme:p126 titre:t2 unite:euro
+p055-t251	1	3	2630990		action:p126-04 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:conseil-et-controle-de-l-etat programme:p126 titre:t3 unite:euro
+p055-t251	1	4	12422625		action:p126-04 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:conseil-et-controle-de-l-etat programme:p126 unite:euro
+p055-t251	2	2	13516899		action:p126-05 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:conseil-et-controle-de-l-etat programme:p126 titre:t2 unite:euro
+p055-t251	2	3	3811615		action:p126-05 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:conseil-et-controle-de-l-etat programme:p126 titre:t3 unite:euro
+p055-t251	2	4	17328514		action:p126-05 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:conseil-et-controle-de-l-etat programme:p126 unite:euro
+p055-t251	3	2	17999410		action:p126-05 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:conseil-et-controle-de-l-etat programme:p126 titre:t2 unite:euro
+p055-t251	3	3	3727403		action:p126-05 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:conseil-et-controle-de-l-etat programme:p126 titre:t3 unite:euro
+p055-t251	3	4	21726813		action:p126-05 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:conseil-et-controle-de-l-etat programme:p126 unite:euro
+p055-t251	4	2	27682797		budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:conseil-et-controle-de-l-etat programme:p126 titre:t2 unite:euro
+p055-t251	4	3	6748393		budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:conseil-et-controle-de-l-etat programme:p126 titre:t3 unite:euro
+p055-t251	4	4	34431190		budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:conseil-et-controle-de-l-etat programme:p126 unite:euro
+p055-t251	5	2	27791045		budget:budget-general etape:plf exercice:2026 grandeur:ae mission:conseil-et-controle-de-l-etat programme:p126 titre:t2 unite:euro
+p055-t251	5	3	6358393		budget:budget-general etape:plf exercice:2026 grandeur:ae mission:conseil-et-controle-de-l-etat programme:p126 titre:t3 unite:euro
+p055-t251	5	4	34149438		budget:budget-general etape:plf exercice:2026 grandeur:ae mission:conseil-et-controle-de-l-etat programme:p126 unite:euro
+p055-t395	0	2	14165898		action:p126-04 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:conseil-et-controle-de-l-etat programme:p126 titre:t2 unite:euro
+p055-t395	0	3	2936778		action:p126-04 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:conseil-et-controle-de-l-etat programme:p126 titre:t3 unite:euro
+p055-t395	0	4	17102676		action:p126-04 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:conseil-et-controle-de-l-etat programme:p126 unite:euro
+p055-t395	1	2	9791635		action:p126-04 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:conseil-et-controle-de-l-etat programme:p126 titre:t2 unite:euro
+p055-t395	1	3	2630990		action:p126-04 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:conseil-et-controle-de-l-etat programme:p126 titre:t3 unite:euro
+p055-t395	1	4	12422625		action:p126-04 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:conseil-et-controle-de-l-etat programme:p126 unite:euro
+p055-t395	2	2	13516899		action:p126-05 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:conseil-et-controle-de-l-etat programme:p126 titre:t2 unite:euro
+p055-t395	2	3	3811615		action:p126-05 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:conseil-et-controle-de-l-etat programme:p126 titre:t3 unite:euro
+p055-t395	2	4	17328514		action:p126-05 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:conseil-et-controle-de-l-etat programme:p126 unite:euro
+p055-t395	3	2	17999410		action:p126-05 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:conseil-et-controle-de-l-etat programme:p126 titre:t2 unite:euro
+p055-t395	3	3	3727403		action:p126-05 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:conseil-et-controle-de-l-etat programme:p126 titre:t3 unite:euro
+p055-t395	3	4	21726813		action:p126-05 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:conseil-et-controle-de-l-etat programme:p126 unite:euro
+p055-t395	4	2	27682797		budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:conseil-et-controle-de-l-etat programme:p126 titre:t2 unite:euro
+p055-t395	4	3	6748393		budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:conseil-et-controle-de-l-etat programme:p126 titre:t3 unite:euro
+p055-t395	4	4	34431190		budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:conseil-et-controle-de-l-etat programme:p126 unite:euro
+p055-t395	5	2	27791045		budget:budget-general etape:plf exercice:2026 grandeur:cp mission:conseil-et-controle-de-l-etat programme:p126 titre:t2 unite:euro
+p055-t395	5	3	6358393		budget:budget-general etape:plf exercice:2026 grandeur:cp mission:conseil-et-controle-de-l-etat programme:p126 titre:t3 unite:euro
+p055-t395	5	4	34149438		budget:budget-general etape:plf exercice:2026 grandeur:cp mission:conseil-et-controle-de-l-etat programme:p126 unite:euro
+p057-t240	0	1	9791635		action:p126-04 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:conseil-et-controle-de-l-etat programme:p126 titre:t2 unite:euro
+p057-t240	0	2	2630990		action:p126-04 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:conseil-et-controle-de-l-etat programme:p126 titre:hors-t2 unite:euro
+p057-t240	0	3	12422625		action:p126-04 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:conseil-et-controle-de-l-etat programme:p126 unite:euro
+p057-t240	0	4	9791635		action:p126-04 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:conseil-et-controle-de-l-etat programme:p126 titre:t2 unite:euro
+p057-t240	0	5	2630990		action:p126-04 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:conseil-et-controle-de-l-etat programme:p126 titre:hors-t2 unite:euro
+p057-t240	0	6	12422625		action:p126-04 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:conseil-et-controle-de-l-etat programme:p126 unite:euro
+p057-t240	1	1	17999410		action:p126-05 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:conseil-et-controle-de-l-etat programme:p126 titre:t2 unite:euro
+p057-t240	1	2	3727403		action:p126-05 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:conseil-et-controle-de-l-etat programme:p126 titre:hors-t2 unite:euro
+p057-t240	1	3	21726813		action:p126-05 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:conseil-et-controle-de-l-etat programme:p126 unite:euro
+p057-t240	1	4	17999410		action:p126-05 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:conseil-et-controle-de-l-etat programme:p126 titre:t2 unite:euro
+p057-t240	1	5	3727403		action:p126-05 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:conseil-et-controle-de-l-etat programme:p126 titre:hors-t2 unite:euro
+p057-t240	1	6	21726813		action:p126-05 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:conseil-et-controle-de-l-etat programme:p126 unite:euro
+p057-t240	2	1	27791045		budget:budget-general etape:plf exercice:2026 grandeur:ae mission:conseil-et-controle-de-l-etat programme:p126 titre:t2 unite:euro
+p057-t240	2	2	6358393		budget:budget-general etape:plf exercice:2026 grandeur:ae mission:conseil-et-controle-de-l-etat programme:p126 titre:hors-t2 unite:euro
+p057-t240	2	3	34149438		budget:budget-general etape:plf exercice:2026 grandeur:ae mission:conseil-et-controle-de-l-etat programme:p126 unite:euro
+p057-t240	2	4	27791045		budget:budget-general etape:plf exercice:2026 grandeur:cp mission:conseil-et-controle-de-l-etat programme:p126 titre:t2 unite:euro
+p057-t240	2	5	6358393		budget:budget-general etape:plf exercice:2026 grandeur:cp mission:conseil-et-controle-de-l-etat programme:p126 titre:hors-t2 unite:euro
+p057-t240	2	6	34149438		budget:budget-general etape:plf exercice:2026 grandeur:cp mission:conseil-et-controle-de-l-etat programme:p126 unite:euro
+p076-t251	0	2	52740761		action:p164-21 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:conseil-et-controle-de-l-etat programme:p164 titre:t2 unite:euro
+p076-t251	0	3	550000		action:p164-21 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:conseil-et-controle-de-l-etat programme:p164 titre:t3 unite:euro
+p076-t251	0	4	0		action:p164-21 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:conseil-et-controle-de-l-etat programme:p164 titre:t5 unite:euro
+p076-t251	0	5	0		action:p164-21 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:conseil-et-controle-de-l-etat programme:p164 titre:t6 unite:euro
+p076-t251	0	6	53290761		action:p164-21 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:conseil-et-controle-de-l-etat programme:p164 unite:euro
+p076-t251	1	2	53526535		action:p164-21 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:conseil-et-controle-de-l-etat programme:p164 titre:t2 unite:euro
+p076-t251	1	3	450000		action:p164-21 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:conseil-et-controle-de-l-etat programme:p164 titre:t3 unite:euro
+p076-t251	1	4	0		action:p164-21 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:conseil-et-controle-de-l-etat programme:p164 titre:t5 unite:euro
+p076-t251	1	5	0		action:p164-21 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:conseil-et-controle-de-l-etat programme:p164 titre:t6 unite:euro
+p076-t251	1	6	53976535		action:p164-21 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:conseil-et-controle-de-l-etat programme:p164 unite:euro
+p076-t251	2	2	20073967		action:p164-22 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:conseil-et-controle-de-l-etat programme:p164 titre:t2 unite:euro
+p076-t251	2	3	0		action:p164-22 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:conseil-et-controle-de-l-etat programme:p164 titre:t3 unite:euro
+p076-t251	2	4	0		action:p164-22 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:conseil-et-controle-de-l-etat programme:p164 titre:t5 unite:euro
+p076-t251	2	5	0		action:p164-22 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:conseil-et-controle-de-l-etat programme:p164 titre:t6 unite:euro
+p076-t251	2	6	20073967		action:p164-22 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:conseil-et-controle-de-l-etat programme:p164 unite:euro
+p076-t251	3	2	20653464		action:p164-22 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:conseil-et-controle-de-l-etat programme:p164 titre:t2 unite:euro
+p076-t251	3	3	0		action:p164-22 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:conseil-et-controle-de-l-etat programme:p164 titre:t3 unite:euro
+p076-t251	3	4	0		action:p164-22 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:conseil-et-controle-de-l-etat programme:p164 titre:t5 unite:euro
+p076-t251	3	5	0		action:p164-22 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:conseil-et-controle-de-l-etat programme:p164 titre:t6 unite:euro
+p076-t251	3	6	20653464		action:p164-22 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:conseil-et-controle-de-l-etat programme:p164 unite:euro
+p076-t251	4	2	74333068		action:p164-23 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:conseil-et-controle-de-l-etat programme:p164 titre:t2 unite:euro
+p076-t251	4	3	0		action:p164-23 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:conseil-et-controle-de-l-etat programme:p164 titre:t3 unite:euro
+p076-t251	4	4	0		action:p164-23 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:conseil-et-controle-de-l-etat programme:p164 titre:t5 unite:euro
+p076-t251	4	5	0		action:p164-23 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:conseil-et-controle-de-l-etat programme:p164 titre:t6 unite:euro
+p076-t251	4	6	74333068		action:p164-23 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:conseil-et-controle-de-l-etat programme:p164 unite:euro
+p076-t251	5	2	77035403		action:p164-23 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:conseil-et-controle-de-l-etat programme:p164 titre:t2 unite:euro
+p076-t251	5	3	0		action:p164-23 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:conseil-et-controle-de-l-etat programme:p164 titre:t3 unite:euro
+p076-t251	5	4	0		action:p164-23 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:conseil-et-controle-de-l-etat programme:p164 titre:t5 unite:euro
+p076-t251	5	5	0		action:p164-23 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:conseil-et-controle-de-l-etat programme:p164 titre:t6 unite:euro
+p076-t251	5	6	77035403		action:p164-23 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:conseil-et-controle-de-l-etat programme:p164 unite:euro
+p076-t251	6	2	42468141		action:p164-24 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:conseil-et-controle-de-l-etat programme:p164 titre:t2 unite:euro
+p076-t251	6	3	0		action:p164-24 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:conseil-et-controle-de-l-etat programme:p164 titre:t3 unite:euro
+p076-t251	6	4	0		action:p164-24 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:conseil-et-controle-de-l-etat programme:p164 titre:t5 unite:euro
+p076-t251	6	5	0		action:p164-24 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:conseil-et-controle-de-l-etat programme:p164 titre:t6 unite:euro
+p076-t251	6	6	42468141		action:p164-24 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:conseil-et-controle-de-l-etat programme:p164 unite:euro
+p076-t251	7	2	43300796		action:p164-24 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:conseil-et-controle-de-l-etat programme:p164 titre:t2 unite:euro
+p076-t251	7	3	0		action:p164-24 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:conseil-et-controle-de-l-etat programme:p164 titre:t3 unite:euro
+p076-t251	7	4	0		action:p164-24 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:conseil-et-controle-de-l-etat programme:p164 titre:t5 unite:euro
+p076-t251	7	5	0		action:p164-24 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:conseil-et-controle-de-l-etat programme:p164 titre:t6 unite:euro
+p076-t251	7	6	43300796		action:p164-24 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:conseil-et-controle-de-l-etat programme:p164 unite:euro
+p076-t251	8	2	9062731		action:p164-25 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:conseil-et-controle-de-l-etat programme:p164 titre:t2 unite:euro
+p076-t251	8	3	0		action:p164-25 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:conseil-et-controle-de-l-etat programme:p164 titre:t3 unite:euro
+p076-t251	8	4	0		action:p164-25 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:conseil-et-controle-de-l-etat programme:p164 titre:t5 unite:euro
+p076-t251	8	5	0		action:p164-25 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:conseil-et-controle-de-l-etat programme:p164 titre:t6 unite:euro
+p076-t251	8	6	9062731		action:p164-25 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:conseil-et-controle-de-l-etat programme:p164 unite:euro
+p076-t251	9	2	9223695		action:p164-25 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:conseil-et-controle-de-l-etat programme:p164 titre:t2 unite:euro
+p076-t251	9	3	0		action:p164-25 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:conseil-et-controle-de-l-etat programme:p164 titre:t3 unite:euro
+p076-t251	9	4	0		action:p164-25 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:conseil-et-controle-de-l-etat programme:p164 titre:t5 unite:euro
+p076-t251	9	5	0		action:p164-25 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:conseil-et-controle-de-l-etat programme:p164 titre:t6 unite:euro
+p076-t251	9	6	9223695		action:p164-25 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:conseil-et-controle-de-l-etat programme:p164 unite:euro
+p076-t251	10	2	6076714		action:p164-26 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:conseil-et-controle-de-l-etat programme:p164 titre:t2 unite:euro
+p076-t251	10	3	0		action:p164-26 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:conseil-et-controle-de-l-etat programme:p164 titre:t3 unite:euro
+p076-t251	10	4	0		action:p164-26 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:conseil-et-controle-de-l-etat programme:p164 titre:t5 unite:euro
+p076-t251	10	5	0		action:p164-26 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:conseil-et-controle-de-l-etat programme:p164 titre:t6 unite:euro
+p076-t251	10	6	6076714		action:p164-26 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:conseil-et-controle-de-l-etat programme:p164 unite:euro
+p076-t251	11	2	6194835		action:p164-26 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:conseil-et-controle-de-l-etat programme:p164 titre:t2 unite:euro
+p076-t251	11	3	0		action:p164-26 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:conseil-et-controle-de-l-etat programme:p164 titre:t3 unite:euro
+p076-t251	11	4	0		action:p164-26 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:conseil-et-controle-de-l-etat programme:p164 titre:t5 unite:euro
+p076-t251	11	5	0		action:p164-26 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:conseil-et-controle-de-l-etat programme:p164 titre:t6 unite:euro
+p076-t251	11	6	6194835		action:p164-26 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:conseil-et-controle-de-l-etat programme:p164 unite:euro
+p076-t251	12	2	27815325		action:p164-27 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:conseil-et-controle-de-l-etat programme:p164 titre:t2 unite:euro
+p076-t251	12	3	28677543		action:p164-27 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:conseil-et-controle-de-l-etat programme:p164 titre:t3 unite:euro
+p076-t251	12	4	375000		action:p164-27 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:conseil-et-controle-de-l-etat programme:p164 titre:t5 unite:euro
+p076-t251	12	5	73900		action:p164-27 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:conseil-et-controle-de-l-etat programme:p164 titre:t6 unite:euro
+p076-t251	12	6	56941768		action:p164-27 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:conseil-et-controle-de-l-etat programme:p164 unite:euro
+p076-t251	13	2	30856620		action:p164-27 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:conseil-et-controle-de-l-etat programme:p164 titre:t2 unite:euro
+p076-t251	13	3	21378072		action:p164-27 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:conseil-et-controle-de-l-etat programme:p164 titre:t3 unite:euro
+p076-t251	13	4	375000		action:p164-27 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:conseil-et-controle-de-l-etat programme:p164 titre:t5 unite:euro
+p076-t251	13	5	73900		action:p164-27 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:conseil-et-controle-de-l-etat programme:p164 titre:t6 unite:euro
+p076-t251	13	6	52683592		action:p164-27 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:conseil-et-controle-de-l-etat programme:p164 unite:euro
+p076-t251	14	2	1501017		action:p164-28 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:conseil-et-controle-de-l-etat programme:p164 titre:t2 unite:euro
+p076-t251	14	3	0		action:p164-28 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:conseil-et-controle-de-l-etat programme:p164 titre:t3 unite:euro
+p076-t251	14	4	0		action:p164-28 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:conseil-et-controle-de-l-etat programme:p164 titre:t5 unite:euro
+p076-t251	14	5	0		action:p164-28 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:conseil-et-controle-de-l-etat programme:p164 titre:t6 unite:euro
+p076-t251	14	6	1501017		action:p164-28 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:conseil-et-controle-de-l-etat programme:p164 unite:euro
+p076-t251	15	2	1456048		action:p164-28 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:conseil-et-controle-de-l-etat programme:p164 titre:t2 unite:euro
+p076-t251	15	3	0		action:p164-28 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:conseil-et-controle-de-l-etat programme:p164 titre:t3 unite:euro
+p076-t251	15	4	0		action:p164-28 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:conseil-et-controle-de-l-etat programme:p164 titre:t5 unite:euro
+p076-t251	15	5	0		action:p164-28 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:conseil-et-controle-de-l-etat programme:p164 titre:t6 unite:euro
+p076-t251	15	6	1456048		action:p164-28 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:conseil-et-controle-de-l-etat programme:p164 unite:euro
+p076-t251	16	2	234071724		budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:conseil-et-controle-de-l-etat programme:p164 titre:t2 unite:euro
+p076-t251	16	3	29227543		budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:conseil-et-controle-de-l-etat programme:p164 titre:t3 unite:euro
+p076-t251	16	4	375000		budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:conseil-et-controle-de-l-etat programme:p164 titre:t5 unite:euro
+p076-t251	16	5	73900		budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:conseil-et-controle-de-l-etat programme:p164 titre:t6 unite:euro
+p076-t251	16	6	263748167		budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:conseil-et-controle-de-l-etat programme:p164 unite:euro
+p076-t251	17	2	242247396		budget:budget-general etape:plf exercice:2026 grandeur:ae mission:conseil-et-controle-de-l-etat programme:p164 titre:t2 unite:euro
+p076-t251	17	3	21828072		budget:budget-general etape:plf exercice:2026 grandeur:ae mission:conseil-et-controle-de-l-etat programme:p164 titre:t3 unite:euro
+p076-t251	17	4	375000		budget:budget-general etape:plf exercice:2026 grandeur:ae mission:conseil-et-controle-de-l-etat programme:p164 titre:t5 unite:euro
+p076-t251	17	5	73900		budget:budget-general etape:plf exercice:2026 grandeur:ae mission:conseil-et-controle-de-l-etat programme:p164 titre:t6 unite:euro
+p076-t251	17	6	264524368		budget:budget-general etape:plf exercice:2026 grandeur:ae mission:conseil-et-controle-de-l-etat programme:p164 unite:euro
+p076-t525	0	2	52740761		action:p164-21 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:conseil-et-controle-de-l-etat programme:p164 titre:t2 unite:euro
+p076-t525	0	3	550000		action:p164-21 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:conseil-et-controle-de-l-etat programme:p164 titre:t3 unite:euro
+p076-t525	0	4	0		action:p164-21 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:conseil-et-controle-de-l-etat programme:p164 titre:t5 unite:euro
+p076-t525	0	5	0		action:p164-21 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:conseil-et-controle-de-l-etat programme:p164 titre:t6 unite:euro
+p076-t525	0	6	53290761		action:p164-21 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:conseil-et-controle-de-l-etat programme:p164 unite:euro
+p076-t525	1	2	53526535		action:p164-21 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:conseil-et-controle-de-l-etat programme:p164 titre:t2 unite:euro
+p076-t525	1	3	450000		action:p164-21 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:conseil-et-controle-de-l-etat programme:p164 titre:t3 unite:euro
+p076-t525	1	4	0		action:p164-21 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:conseil-et-controle-de-l-etat programme:p164 titre:t5 unite:euro
+p076-t525	1	5	0		action:p164-21 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:conseil-et-controle-de-l-etat programme:p164 titre:t6 unite:euro
+p076-t525	1	6	53976535		action:p164-21 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:conseil-et-controle-de-l-etat programme:p164 unite:euro
+p076-t525	2	2	20073967		action:p164-22 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:conseil-et-controle-de-l-etat programme:p164 titre:t2 unite:euro
+p076-t525	2	3	0		action:p164-22 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:conseil-et-controle-de-l-etat programme:p164 titre:t3 unite:euro
+p076-t525	2	4	0		action:p164-22 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:conseil-et-controle-de-l-etat programme:p164 titre:t5 unite:euro
+p076-t525	2	5	0		action:p164-22 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:conseil-et-controle-de-l-etat programme:p164 titre:t6 unite:euro
+p076-t525	2	6	20073967		action:p164-22 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:conseil-et-controle-de-l-etat programme:p164 unite:euro
+p076-t525	3	2	20653464		action:p164-22 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:conseil-et-controle-de-l-etat programme:p164 titre:t2 unite:euro
+p076-t525	3	3	0		action:p164-22 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:conseil-et-controle-de-l-etat programme:p164 titre:t3 unite:euro
+p076-t525	3	4	0		action:p164-22 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:conseil-et-controle-de-l-etat programme:p164 titre:t5 unite:euro
+p076-t525	3	5	0		action:p164-22 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:conseil-et-controle-de-l-etat programme:p164 titre:t6 unite:euro
+p076-t525	3	6	20653464		action:p164-22 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:conseil-et-controle-de-l-etat programme:p164 unite:euro
+p076-t525	4	2	74333068		action:p164-23 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:conseil-et-controle-de-l-etat programme:p164 titre:t2 unite:euro
+p076-t525	4	3	0		action:p164-23 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:conseil-et-controle-de-l-etat programme:p164 titre:t3 unite:euro
+p076-t525	4	4	0		action:p164-23 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:conseil-et-controle-de-l-etat programme:p164 titre:t5 unite:euro
+p076-t525	4	5	0		action:p164-23 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:conseil-et-controle-de-l-etat programme:p164 titre:t6 unite:euro
+p076-t525	4	6	74333068		action:p164-23 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:conseil-et-controle-de-l-etat programme:p164 unite:euro
+p076-t525	5	2	77035403		action:p164-23 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:conseil-et-controle-de-l-etat programme:p164 titre:t2 unite:euro
+p076-t525	5	3	0		action:p164-23 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:conseil-et-controle-de-l-etat programme:p164 titre:t3 unite:euro
+p076-t525	5	4	0		action:p164-23 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:conseil-et-controle-de-l-etat programme:p164 titre:t5 unite:euro
+p076-t525	5	5	0		action:p164-23 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:conseil-et-controle-de-l-etat programme:p164 titre:t6 unite:euro
+p076-t525	5	6	77035403		action:p164-23 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:conseil-et-controle-de-l-etat programme:p164 unite:euro
+p076-t525	6	2	42468141		action:p164-24 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:conseil-et-controle-de-l-etat programme:p164 titre:t2 unite:euro
+p076-t525	6	3	0		action:p164-24 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:conseil-et-controle-de-l-etat programme:p164 titre:t3 unite:euro
+p076-t525	6	4	0		action:p164-24 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:conseil-et-controle-de-l-etat programme:p164 titre:t5 unite:euro
+p076-t525	6	5	0		action:p164-24 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:conseil-et-controle-de-l-etat programme:p164 titre:t6 unite:euro
+p076-t525	6	6	42468141		action:p164-24 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:conseil-et-controle-de-l-etat programme:p164 unite:euro
+p076-t525	7	2	43300796		action:p164-24 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:conseil-et-controle-de-l-etat programme:p164 titre:t2 unite:euro
+p076-t525	7	3	0		action:p164-24 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:conseil-et-controle-de-l-etat programme:p164 titre:t3 unite:euro
+p076-t525	7	4	0		action:p164-24 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:conseil-et-controle-de-l-etat programme:p164 titre:t5 unite:euro
+p076-t525	7	5	0		action:p164-24 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:conseil-et-controle-de-l-etat programme:p164 titre:t6 unite:euro
+p076-t525	7	6	43300796		action:p164-24 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:conseil-et-controle-de-l-etat programme:p164 unite:euro
+p076-t525	8	2	9062731		action:p164-25 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:conseil-et-controle-de-l-etat programme:p164 titre:t2 unite:euro
+p076-t525	8	3	0		action:p164-25 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:conseil-et-controle-de-l-etat programme:p164 titre:t3 unite:euro
+p076-t525	8	4	0		action:p164-25 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:conseil-et-controle-de-l-etat programme:p164 titre:t5 unite:euro
+p076-t525	8	5	0		action:p164-25 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:conseil-et-controle-de-l-etat programme:p164 titre:t6 unite:euro
+p076-t525	8	6	9062731		action:p164-25 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:conseil-et-controle-de-l-etat programme:p164 unite:euro
+p076-t525	9	2	9223695		action:p164-25 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:conseil-et-controle-de-l-etat programme:p164 titre:t2 unite:euro
+p076-t525	9	3	0		action:p164-25 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:conseil-et-controle-de-l-etat programme:p164 titre:t3 unite:euro
+p076-t525	9	4	0		action:p164-25 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:conseil-et-controle-de-l-etat programme:p164 titre:t5 unite:euro
+p076-t525	9	5	0		action:p164-25 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:conseil-et-controle-de-l-etat programme:p164 titre:t6 unite:euro
+p076-t525	9	6	9223695		action:p164-25 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:conseil-et-controle-de-l-etat programme:p164 unite:euro
+p076-t525	10	2	6076714		action:p164-26 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:conseil-et-controle-de-l-etat programme:p164 titre:t2 unite:euro
+p076-t525	10	3	0		action:p164-26 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:conseil-et-controle-de-l-etat programme:p164 titre:t3 unite:euro
+p076-t525	10	4	0		action:p164-26 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:conseil-et-controle-de-l-etat programme:p164 titre:t5 unite:euro
+p076-t525	10	5	0		action:p164-26 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:conseil-et-controle-de-l-etat programme:p164 titre:t6 unite:euro
+p076-t525	10	6	6076714		action:p164-26 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:conseil-et-controle-de-l-etat programme:p164 unite:euro
+p076-t525	11	2	6194835		action:p164-26 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:conseil-et-controle-de-l-etat programme:p164 titre:t2 unite:euro
+p076-t525	11	3	0		action:p164-26 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:conseil-et-controle-de-l-etat programme:p164 titre:t3 unite:euro
+p076-t525	11	4	0		action:p164-26 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:conseil-et-controle-de-l-etat programme:p164 titre:t5 unite:euro
+p076-t525	11	5	0		action:p164-26 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:conseil-et-controle-de-l-etat programme:p164 titre:t6 unite:euro
+p076-t525	11	6	6194835		action:p164-26 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:conseil-et-controle-de-l-etat programme:p164 unite:euro
+p076-t525	12	2	27815325		action:p164-27 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:conseil-et-controle-de-l-etat programme:p164 titre:t2 unite:euro
+p076-t525	12	3	23920868		action:p164-27 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:conseil-et-controle-de-l-etat programme:p164 titre:t3 unite:euro
+p076-t525	12	4	375000		action:p164-27 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:conseil-et-controle-de-l-etat programme:p164 titre:t5 unite:euro
+p076-t525	12	5	73900		action:p164-27 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:conseil-et-controle-de-l-etat programme:p164 titre:t6 unite:euro
+p076-t525	12	6	52185093		action:p164-27 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:conseil-et-controle-de-l-etat programme:p164 unite:euro
+p076-t525	13	2	30856620		action:p164-27 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:conseil-et-controle-de-l-etat programme:p164 titre:t2 unite:euro
+p076-t525	13	3	24020868		action:p164-27 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:conseil-et-controle-de-l-etat programme:p164 titre:t3 unite:euro
+p076-t525	13	4	375000		action:p164-27 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:conseil-et-controle-de-l-etat programme:p164 titre:t5 unite:euro
+p076-t525	13	5	73900		action:p164-27 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:conseil-et-controle-de-l-etat programme:p164 titre:t6 unite:euro
+p076-t525	13	6	55326388		action:p164-27 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:conseil-et-controle-de-l-etat programme:p164 unite:euro
+p076-t525	14	2	1501017		action:p164-28 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:conseil-et-controle-de-l-etat programme:p164 titre:t2 unite:euro
+p076-t525	14	3	0		action:p164-28 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:conseil-et-controle-de-l-etat programme:p164 titre:t3 unite:euro
+p076-t525	14	4	0		action:p164-28 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:conseil-et-controle-de-l-etat programme:p164 titre:t5 unite:euro
+p076-t525	14	5	0		action:p164-28 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:conseil-et-controle-de-l-etat programme:p164 titre:t6 unite:euro
+p076-t525	14	6	1501017		action:p164-28 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:conseil-et-controle-de-l-etat programme:p164 unite:euro
+p076-t525	15	2	1456048		action:p164-28 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:conseil-et-controle-de-l-etat programme:p164 titre:t2 unite:euro
+p076-t525	15	3	0		action:p164-28 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:conseil-et-controle-de-l-etat programme:p164 titre:t3 unite:euro
+p076-t525	15	4	0		action:p164-28 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:conseil-et-controle-de-l-etat programme:p164 titre:t5 unite:euro
+p076-t525	15	5	0		action:p164-28 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:conseil-et-controle-de-l-etat programme:p164 titre:t6 unite:euro
+p076-t525	15	6	1456048		action:p164-28 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:conseil-et-controle-de-l-etat programme:p164 unite:euro
+p076-t525	16	2	234071724		budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:conseil-et-controle-de-l-etat programme:p164 titre:t2 unite:euro
+p076-t525	16	3	24470868		budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:conseil-et-controle-de-l-etat programme:p164 titre:t3 unite:euro
+p076-t525	16	4	375000		budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:conseil-et-controle-de-l-etat programme:p164 titre:t5 unite:euro
+p076-t525	16	5	73900		budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:conseil-et-controle-de-l-etat programme:p164 titre:t6 unite:euro
+p076-t525	16	6	258991492		budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:conseil-et-controle-de-l-etat programme:p164 unite:euro
+p076-t525	17	2	242247396		budget:budget-general etape:plf exercice:2026 grandeur:cp mission:conseil-et-controle-de-l-etat programme:p164 titre:t2 unite:euro
+p076-t525	17	3	24470868		budget:budget-general etape:plf exercice:2026 grandeur:cp mission:conseil-et-controle-de-l-etat programme:p164 titre:t3 unite:euro
+p076-t525	17	4	375000		budget:budget-general etape:plf exercice:2026 grandeur:cp mission:conseil-et-controle-de-l-etat programme:p164 titre:t5 unite:euro
+p076-t525	17	5	73900		budget:budget-general etape:plf exercice:2026 grandeur:cp mission:conseil-et-controle-de-l-etat programme:p164 titre:t6 unite:euro
+p076-t525	17	6	267167164		budget:budget-general etape:plf exercice:2026 grandeur:cp mission:conseil-et-controle-de-l-etat programme:p164 unite:euro
+p079-t238	0	1	53526535		action:p164-21 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:conseil-et-controle-de-l-etat programme:p164 titre:t2 unite:euro
+p079-t238	0	2	450000		action:p164-21 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:conseil-et-controle-de-l-etat programme:p164 titre:hors-t2 unite:euro
+p079-t238	0	3	53976535		action:p164-21 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:conseil-et-controle-de-l-etat programme:p164 unite:euro
+p079-t238	0	4	53526535		action:p164-21 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:conseil-et-controle-de-l-etat programme:p164 titre:t2 unite:euro
+p079-t238	0	5	450000		action:p164-21 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:conseil-et-controle-de-l-etat programme:p164 titre:hors-t2 unite:euro
+p079-t238	0	6	53976535		action:p164-21 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:conseil-et-controle-de-l-etat programme:p164 unite:euro
+p079-t238	1	1	20653464		action:p164-22 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:conseil-et-controle-de-l-etat programme:p164 titre:t2 unite:euro
+p079-t238	1	2	0		action:p164-22 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:conseil-et-controle-de-l-etat programme:p164 titre:hors-t2 unite:euro
+p079-t238	1	3	20653464		action:p164-22 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:conseil-et-controle-de-l-etat programme:p164 unite:euro
+p079-t238	1	4	20653464		action:p164-22 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:conseil-et-controle-de-l-etat programme:p164 titre:t2 unite:euro
+p079-t238	1	5	0		action:p164-22 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:conseil-et-controle-de-l-etat programme:p164 titre:hors-t2 unite:euro
+p079-t238	1	6	20653464		action:p164-22 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:conseil-et-controle-de-l-etat programme:p164 unite:euro
+p079-t238	2	1	77035403		action:p164-23 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:conseil-et-controle-de-l-etat programme:p164 titre:t2 unite:euro
+p079-t238	2	2	0		action:p164-23 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:conseil-et-controle-de-l-etat programme:p164 titre:hors-t2 unite:euro
+p079-t238	2	3	77035403		action:p164-23 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:conseil-et-controle-de-l-etat programme:p164 unite:euro
+p079-t238	2	4	77035403		action:p164-23 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:conseil-et-controle-de-l-etat programme:p164 titre:t2 unite:euro
+p079-t238	2	5	0		action:p164-23 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:conseil-et-controle-de-l-etat programme:p164 titre:hors-t2 unite:euro
+p079-t238	2	6	77035403		action:p164-23 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:conseil-et-controle-de-l-etat programme:p164 unite:euro
+p079-t238	3	1	43300796		action:p164-24 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:conseil-et-controle-de-l-etat programme:p164 titre:t2 unite:euro
+p079-t238	3	2	0		action:p164-24 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:conseil-et-controle-de-l-etat programme:p164 titre:hors-t2 unite:euro
+p079-t238	3	3	43300796		action:p164-24 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:conseil-et-controle-de-l-etat programme:p164 unite:euro
+p079-t238	3	4	43300796		action:p164-24 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:conseil-et-controle-de-l-etat programme:p164 titre:t2 unite:euro
+p079-t238	3	5	0		action:p164-24 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:conseil-et-controle-de-l-etat programme:p164 titre:hors-t2 unite:euro
+p079-t238	3	6	43300796		action:p164-24 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:conseil-et-controle-de-l-etat programme:p164 unite:euro
+p079-t238	4	1	9223695		action:p164-25 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:conseil-et-controle-de-l-etat programme:p164 titre:t2 unite:euro
+p079-t238	4	2	0		action:p164-25 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:conseil-et-controle-de-l-etat programme:p164 titre:hors-t2 unite:euro
+p079-t238	4	3	9223695		action:p164-25 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:conseil-et-controle-de-l-etat programme:p164 unite:euro
+p079-t238	4	4	9223695		action:p164-25 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:conseil-et-controle-de-l-etat programme:p164 titre:t2 unite:euro
+p079-t238	4	5	0		action:p164-25 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:conseil-et-controle-de-l-etat programme:p164 titre:hors-t2 unite:euro
+p079-t238	4	6	9223695		action:p164-25 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:conseil-et-controle-de-l-etat programme:p164 unite:euro
+p079-t238	5	1	6194835		action:p164-26 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:conseil-et-controle-de-l-etat programme:p164 titre:t2 unite:euro
+p079-t238	5	2	0		action:p164-26 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:conseil-et-controle-de-l-etat programme:p164 titre:hors-t2 unite:euro
+p079-t238	5	3	6194835		action:p164-26 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:conseil-et-controle-de-l-etat programme:p164 unite:euro
+p079-t238	5	4	6194835		action:p164-26 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:conseil-et-controle-de-l-etat programme:p164 titre:t2 unite:euro
+p079-t238	5	5	0		action:p164-26 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:conseil-et-controle-de-l-etat programme:p164 titre:hors-t2 unite:euro
+p079-t238	5	6	6194835		action:p164-26 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:conseil-et-controle-de-l-etat programme:p164 unite:euro
+p079-t238	6	1	30856620		action:p164-27 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:conseil-et-controle-de-l-etat programme:p164 titre:t2 unite:euro
+p079-t238	6	2	21826972		action:p164-27 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:conseil-et-controle-de-l-etat programme:p164 titre:hors-t2 unite:euro
+p079-t238	6	3	52683592		action:p164-27 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:conseil-et-controle-de-l-etat programme:p164 unite:euro
+p079-t238	6	4	30856620		action:p164-27 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:conseil-et-controle-de-l-etat programme:p164 titre:t2 unite:euro
+p079-t238	6	5	24469768		action:p164-27 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:conseil-et-controle-de-l-etat programme:p164 titre:hors-t2 unite:euro
+p079-t238	6	6	55326388		action:p164-27 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:conseil-et-controle-de-l-etat programme:p164 unite:euro
+p079-t238	7	1	1456048		action:p164-28 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:conseil-et-controle-de-l-etat programme:p164 titre:t2 unite:euro
+p079-t238	7	2	0		action:p164-28 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:conseil-et-controle-de-l-etat programme:p164 titre:hors-t2 unite:euro
+p079-t238	7	3	1456048		action:p164-28 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:conseil-et-controle-de-l-etat programme:p164 unite:euro
+p079-t238	7	4	1456048		action:p164-28 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:conseil-et-controle-de-l-etat programme:p164 titre:t2 unite:euro
+p079-t238	7	5	0		action:p164-28 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:conseil-et-controle-de-l-etat programme:p164 titre:hors-t2 unite:euro
+p079-t238	7	6	1456048		action:p164-28 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:conseil-et-controle-de-l-etat programme:p164 unite:euro
+p079-t238	8	1	242247396		budget:budget-general etape:plf exercice:2026 grandeur:ae mission:conseil-et-controle-de-l-etat programme:p164 titre:t2 unite:euro
+p079-t238	8	2	22276972		budget:budget-general etape:plf exercice:2026 grandeur:ae mission:conseil-et-controle-de-l-etat programme:p164 titre:hors-t2 unite:euro
+p079-t238	8	3	264524368		budget:budget-general etape:plf exercice:2026 grandeur:ae mission:conseil-et-controle-de-l-etat programme:p164 unite:euro
+p079-t238	8	4	242247396		budget:budget-general etape:plf exercice:2026 grandeur:cp mission:conseil-et-controle-de-l-etat programme:p164 titre:t2 unite:euro
+p079-t238	8	5	24919768		budget:budget-general etape:plf exercice:2026 grandeur:cp mission:conseil-et-controle-de-l-etat programme:p164 titre:hors-t2 unite:euro
+p079-t238	8	6	267167164		budget:budget-general etape:plf exercice:2026 grandeur:cp mission:conseil-et-controle-de-l-etat programme:p164 unite:euro

@@ -1,4 +1,9 @@
 {"controle": "chevron-seul", "tableau": "p102-t314"}
 {"controle": "chevron-seul", "tableau": "p158-t314"}
+{"controle": "contradiction", "tableaux": ["plf-2025-pap-travail-et-emploi#p015-t239", "plf-2025-pap-travail-et-emploi#p181-t266", "plf-2025-pap-travail-et-emploi#p184-t148"]}
+{"controle": "contradiction", "tableaux": ["plf-2025-pap-travail-et-emploi#p015-t239", "plf-2025-pap-travail-et-emploi#p182-t310", "plf-2025-pap-travail-et-emploi#p185-t136"]}
+{"controle": "contradiction", "tableaux": ["plf-2025-pap-travail-et-emploi#p181-t266", "plf-2025-pap-travail-et-emploi#p184-t148"]}
+{"controle": "contradiction", "tableaux": ["plf-2025-pap-travail-et-emploi#p182-t310", "plf-2025-pap-travail-et-emploi#p185-t136"]}
 {"controle": "en-tete-repete", "tableau": "p197-t119"}
 {"controle": "plusieurs-montants", "tableau": "p200-t413"}
+{"controle": "somme-des-actions", "tableau": "p184-t148"}

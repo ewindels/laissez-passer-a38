@@ -1,0 +1,339 @@
+tableau	rangee	colonne	valeur	facteur	tags
+p009-t239	0	2	54207000000		budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:engagements-financiers-de-l-etat programme:p117 unite:euro
+p009-t239	0	5	54207000000		budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:engagements-financiers-de-l-etat programme:p117 unite:euro
+p009-t239	1	2	58615000000		budget:budget-general etape:plf exercice:2026 grandeur:ae mission:engagements-financiers-de-l-etat programme:p117 unite:euro
+p009-t239	1	5	58615000000		budget:budget-general etape:plf exercice:2026 grandeur:cp mission:engagements-financiers-de-l-etat programme:p117 unite:euro
+p009-t239	2	2	53536000000		action:p117-01 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:engagements-financiers-de-l-etat programme:p117 unite:euro
+p009-t239	2	5	53536000000		action:p117-01 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:engagements-financiers-de-l-etat programme:p117 unite:euro
+p009-t239	3	2	58016000000		action:p117-01 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:engagements-financiers-de-l-etat programme:p117 unite:euro
+p009-t239	3	5	58016000000		action:p117-01 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:engagements-financiers-de-l-etat programme:p117 unite:euro
+p009-t239	4	2	671000000		action:p117-03 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:engagements-financiers-de-l-etat programme:p117 unite:euro
+p009-t239	4	5	671000000		action:p117-03 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:engagements-financiers-de-l-etat programme:p117 unite:euro
+p009-t239	5	2	599000000		action:p117-03 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:engagements-financiers-de-l-etat programme:p117 unite:euro
+p009-t239	5	5	599000000		action:p117-03 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:engagements-financiers-de-l-etat programme:p117 unite:euro
+p009-t239	6	2	985272597		budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:engagements-financiers-de-l-etat programme:p114 unite:euro
+p009-t239	6	5	985272597		budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:engagements-financiers-de-l-etat programme:p114 unite:euro
+p009-t239	7	2	790362961		budget:budget-general etape:plf exercice:2026 grandeur:ae mission:engagements-financiers-de-l-etat programme:p114 unite:euro
+p009-t239	7	5	790362961		budget:budget-general etape:plf exercice:2026 grandeur:cp mission:engagements-financiers-de-l-etat programme:p114 unite:euro
+p009-t239	8	2	100000		action:p114-01 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:engagements-financiers-de-l-etat programme:p114 unite:euro
+p009-t239	8	5	100000		action:p114-01 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:engagements-financiers-de-l-etat programme:p114 unite:euro
+p009-t239	9	2	200000		action:p114-01 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:engagements-financiers-de-l-etat programme:p114 unite:euro
+p009-t239	9	5	200000		action:p114-01 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:engagements-financiers-de-l-etat programme:p114 unite:euro
+p009-t239	10	2	26610000		action:p114-02 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:engagements-financiers-de-l-etat programme:p114 unite:euro
+p009-t239	10	5	26610000		action:p114-02 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:engagements-financiers-de-l-etat programme:p114 unite:euro
+p009-t239	11	2	21170000		action:p114-02 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:engagements-financiers-de-l-etat programme:p114 unite:euro
+p009-t239	11	5	21170000		action:p114-02 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:engagements-financiers-de-l-etat programme:p114 unite:euro
+p009-t239	12	2	684913563		action:p114-03 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:engagements-financiers-de-l-etat programme:p114 unite:euro
+p009-t239	12	5	684913563		action:p114-03 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:engagements-financiers-de-l-etat programme:p114 unite:euro
+p009-t239	13	2	538040190		action:p114-03 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:engagements-financiers-de-l-etat programme:p114 unite:euro
+p009-t239	13	5	538040190		action:p114-03 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:engagements-financiers-de-l-etat programme:p114 unite:euro
+p009-t239	14	2	99900000		action:p114-04 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:engagements-financiers-de-l-etat programme:p114 unite:euro
+p009-t239	14	5	99900000		action:p114-04 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:engagements-financiers-de-l-etat programme:p114 unite:euro
+p009-t239	15	2	68600000		action:p114-04 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:engagements-financiers-de-l-etat programme:p114 unite:euro
+p009-t239	15	5	68600000		action:p114-04 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:engagements-financiers-de-l-etat programme:p114 unite:euro
+p009-t239	16	2	76900000		action:p114-04 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:engagements-financiers-de-l-etat programme:p114 sous-action:p114-04-02 unite:euro
+p009-t239	16	5	76900000		action:p114-04 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:engagements-financiers-de-l-etat programme:p114 sous-action:p114-04-02 unite:euro
+p009-t239	17	2	61600000		action:p114-04 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:engagements-financiers-de-l-etat programme:p114 sous-action:p114-04-02 unite:euro
+p009-t239	17	5	61600000		action:p114-04 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:engagements-financiers-de-l-etat programme:p114 sous-action:p114-04-02 unite:euro
+p009-t239	18	2	1000000		action:p114-04 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:engagements-financiers-de-l-etat programme:p114 sous-action:p114-04-03 unite:euro
+p009-t239	18	5	1000000		action:p114-04 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:engagements-financiers-de-l-etat programme:p114 sous-action:p114-04-03 unite:euro
+p009-t239	19	2	1000000		action:p114-04 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:engagements-financiers-de-l-etat programme:p114 sous-action:p114-04-03 unite:euro
+p009-t239	19	5	1000000		action:p114-04 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:engagements-financiers-de-l-etat programme:p114 sous-action:p114-04-03 unite:euro
+p009-t239	20	2	22000000		action:p114-04 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:engagements-financiers-de-l-etat programme:p114 sous-action:p114-04-06 unite:euro
+p009-t239	20	5	22000000		action:p114-04 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:engagements-financiers-de-l-etat programme:p114 sous-action:p114-04-06 unite:euro
+p009-t239	21	2	6000000		action:p114-04 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:engagements-financiers-de-l-etat programme:p114 sous-action:p114-04-06 unite:euro
+p009-t239	21	5	6000000		action:p114-04 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:engagements-financiers-de-l-etat programme:p114 sous-action:p114-04-06 unite:euro
+p009-t239	22	2	173749034		action:p114-05 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:engagements-financiers-de-l-etat programme:p114 unite:euro
+p009-t239	22	5	173749034		action:p114-05 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:engagements-financiers-de-l-etat programme:p114 unite:euro
+p009-t239	23	2	162352771		action:p114-05 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:engagements-financiers-de-l-etat programme:p114 unite:euro
+p009-t239	23	5	162352771		action:p114-05 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:engagements-financiers-de-l-etat programme:p114 unite:euro
+p009-t239	24	2	113165287		budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:engagements-financiers-de-l-etat programme:p145 unite:euro
+p009-t239	24	5	113165287		budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:engagements-financiers-de-l-etat programme:p145 unite:euro
+p009-t239	25	2	96166608		budget:budget-general etape:plf exercice:2026 grandeur:ae mission:engagements-financiers-de-l-etat programme:p145 unite:euro
+p009-t239	25	5	96166608		budget:budget-general etape:plf exercice:2026 grandeur:cp mission:engagements-financiers-de-l-etat programme:p145 unite:euro
+p009-t239	26	2	112865287		action:p145-01 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:engagements-financiers-de-l-etat programme:p145 unite:euro
+p009-t239	26	5	112865287		action:p145-01 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:engagements-financiers-de-l-etat programme:p145 unite:euro
+p009-t239	27	2	95902608		action:p145-01 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:engagements-financiers-de-l-etat programme:p145 unite:euro
+p009-t239	27	5	95902608		action:p145-01 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:engagements-financiers-de-l-etat programme:p145 unite:euro
+p009-t239	28	2	300000		action:p145-02 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:engagements-financiers-de-l-etat programme:p145 unite:euro
+p009-t239	28	5	300000		action:p145-02 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:engagements-financiers-de-l-etat programme:p145 unite:euro
+p009-t239	29	2	264000		action:p145-02 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:engagements-financiers-de-l-etat programme:p145 unite:euro
+p009-t239	29	5	264000		action:p145-02 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:engagements-financiers-de-l-etat programme:p145 unite:euro
+p009-t239	30	2	692000000		budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:engagements-financiers-de-l-etat programme:p355 unite:euro
+p009-t239	30	5	692000000		budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:engagements-financiers-de-l-etat programme:p355 unite:euro
+p009-t239	31	2	661000000		budget:budget-general etape:plf exercice:2026 grandeur:ae mission:engagements-financiers-de-l-etat programme:p355 unite:euro
+p009-t239	31	5	661000000		budget:budget-general etape:plf exercice:2026 grandeur:cp mission:engagements-financiers-de-l-etat programme:p355 unite:euro
+p009-t239	32	2	692000000		action:p355-01 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:engagements-financiers-de-l-etat programme:p355 unite:euro
+p009-t239	32	5	692000000		action:p355-01 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:engagements-financiers-de-l-etat programme:p355 unite:euro
+p009-t239	33	2	661000000		action:p355-01 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:engagements-financiers-de-l-etat programme:p355 unite:euro
+p009-t239	33	5	661000000		action:p355-01 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:engagements-financiers-de-l-etat programme:p355 unite:euro
+p009-t239	34	2	37460000		budget:budget-general etape:plf exercice:2026 grandeur:ae mission:engagements-financiers-de-l-etat programme:p336 unite:euro
+p009-t239	34	5	37460000		budget:budget-general etape:plf exercice:2026 grandeur:cp mission:engagements-financiers-de-l-etat programme:p336 unite:euro
+p009-t239	35	2	37460000		action:p336-01 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:engagements-financiers-de-l-etat programme:p336 unite:euro
+p009-t239	35	5	37460000		action:p336-01 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:engagements-financiers-de-l-etat programme:p336 unite:euro
+p009-t239	36	5	171619269		budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:engagements-financiers-de-l-etat programme:p344 unite:euro
+p009-t239	37	5	178679630		budget:budget-general etape:plf exercice:2026 grandeur:cp mission:engagements-financiers-de-l-etat programme:p344 unite:euro
+p009-t239	38	5	171619269		action:p344-01 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:engagements-financiers-de-l-etat programme:p344 unite:euro
+p009-t239	39	5	178679630		action:p344-01 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:engagements-financiers-de-l-etat programme:p344 unite:euro
+p009-t239	40	2	55997437884		budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:engagements-financiers-de-l-etat unite:euro
+p009-t239	40	5	56169057153		budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:engagements-financiers-de-l-etat unite:euro
+p009-t239	41	2	60199989569		budget:budget-general etape:plf exercice:2026 grandeur:ae mission:engagements-financiers-de-l-etat unite:euro
+p009-t239	41	5	60378669199		budget:budget-general etape:plf exercice:2026 grandeur:cp mission:engagements-financiers-de-l-etat unite:euro
+p022-t268	0	2	53536000000		action:p117-01 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:engagements-financiers-de-l-etat programme:p117 titre:t4 unite:euro
+p022-t268	1	2	58016000000		action:p117-01 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:engagements-financiers-de-l-etat programme:p117 titre:t4 unite:euro
+p022-t268	2	2	671000000		action:p117-03 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:engagements-financiers-de-l-etat programme:p117 titre:t4 unite:euro
+p022-t268	3	2	599000000		action:p117-03 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:engagements-financiers-de-l-etat programme:p117 titre:t4 unite:euro
+p022-t268	4	2	54207000000		budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:engagements-financiers-de-l-etat programme:p117 titre:t4 unite:euro
+p022-t268	5	2	58615000000		budget:budget-general etape:plf exercice:2026 grandeur:ae mission:engagements-financiers-de-l-etat programme:p117 titre:t4 unite:euro
+p022-t421	0	2	53536000000		action:p117-01 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:engagements-financiers-de-l-etat programme:p117 titre:t4 unite:euro
+p022-t421	1	2	58016000000		action:p117-01 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:engagements-financiers-de-l-etat programme:p117 titre:t4 unite:euro
+p022-t421	2	2	671000000		action:p117-03 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:engagements-financiers-de-l-etat programme:p117 titre:t4 unite:euro
+p022-t421	3	2	599000000		action:p117-03 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:engagements-financiers-de-l-etat programme:p117 titre:t4 unite:euro
+p022-t421	4	2	54207000000		budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:engagements-financiers-de-l-etat programme:p117 titre:t4 unite:euro
+p022-t421	5	2	58615000000		budget:budget-general etape:plf exercice:2026 grandeur:cp mission:engagements-financiers-de-l-etat programme:p117 titre:t4 unite:euro
+p024-t254	0	1	0		action:p117-01 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:engagements-financiers-de-l-etat programme:p117 titre:t2 unite:euro
+p024-t254	0	2	58016000000		action:p117-01 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:engagements-financiers-de-l-etat programme:p117 titre:hors-t2 unite:euro
+p024-t254	0	3	58016000000		action:p117-01 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:engagements-financiers-de-l-etat programme:p117 unite:euro
+p024-t254	0	4	0		action:p117-01 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:engagements-financiers-de-l-etat programme:p117 titre:t2 unite:euro
+p024-t254	0	5	58016000000		action:p117-01 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:engagements-financiers-de-l-etat programme:p117 titre:hors-t2 unite:euro
+p024-t254	0	6	58016000000		action:p117-01 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:engagements-financiers-de-l-etat programme:p117 unite:euro
+p024-t254	1	1	0		action:p117-03 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:engagements-financiers-de-l-etat programme:p117 titre:t2 unite:euro
+p024-t254	1	2	599000000		action:p117-03 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:engagements-financiers-de-l-etat programme:p117 titre:hors-t2 unite:euro
+p024-t254	1	3	599000000		action:p117-03 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:engagements-financiers-de-l-etat programme:p117 unite:euro
+p024-t254	1	4	0		action:p117-03 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:engagements-financiers-de-l-etat programme:p117 titre:t2 unite:euro
+p024-t254	1	5	599000000		action:p117-03 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:engagements-financiers-de-l-etat programme:p117 titre:hors-t2 unite:euro
+p024-t254	1	6	599000000		action:p117-03 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:engagements-financiers-de-l-etat programme:p117 unite:euro
+p024-t254	2	1	0		budget:budget-general etape:plf exercice:2026 grandeur:ae mission:engagements-financiers-de-l-etat programme:p117 titre:t2 unite:euro
+p024-t254	2	2	58615000000		budget:budget-general etape:plf exercice:2026 grandeur:ae mission:engagements-financiers-de-l-etat programme:p117 titre:hors-t2 unite:euro
+p024-t254	2	3	58615000000		budget:budget-general etape:plf exercice:2026 grandeur:ae mission:engagements-financiers-de-l-etat programme:p117 unite:euro
+p024-t254	2	4	0		budget:budget-general etape:plf exercice:2026 grandeur:cp mission:engagements-financiers-de-l-etat programme:p117 titre:t2 unite:euro
+p024-t254	2	5	58615000000		budget:budget-general etape:plf exercice:2026 grandeur:cp mission:engagements-financiers-de-l-etat programme:p117 titre:hors-t2 unite:euro
+p024-t254	2	6	58615000000		budget:budget-general etape:plf exercice:2026 grandeur:cp mission:engagements-financiers-de-l-etat programme:p117 unite:euro
+p045-t267	0	2	100000		action:p114-01 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:engagements-financiers-de-l-etat programme:p114 titre:t6 unite:euro
+p045-t267	1	2	200000		action:p114-01 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:engagements-financiers-de-l-etat programme:p114 titre:t6 unite:euro
+p045-t267	2	2	26610000		action:p114-02 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:engagements-financiers-de-l-etat programme:p114 titre:t6 unite:euro
+p045-t267	3	2	21170000		action:p114-02 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:engagements-financiers-de-l-etat programme:p114 titre:t6 unite:euro
+p045-t267	4	2	684913563		action:p114-03 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:engagements-financiers-de-l-etat programme:p114 titre:t6 unite:euro
+p045-t267	5	2	538040190		action:p114-03 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:engagements-financiers-de-l-etat programme:p114 titre:t6 unite:euro
+p045-t267	6	2	99900000		action:p114-04 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:engagements-financiers-de-l-etat programme:p114 titre:t6 unite:euro
+p045-t267	7	2	68600000		action:p114-04 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:engagements-financiers-de-l-etat programme:p114 titre:t6 unite:euro
+p045-t267	8	2	76900000		action:p114-04 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:engagements-financiers-de-l-etat programme:p114 sous-action:p114-04-02 titre:t6 unite:euro
+p045-t267	9	2	61600000		action:p114-04 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:engagements-financiers-de-l-etat programme:p114 sous-action:p114-04-02 titre:t6 unite:euro
+p045-t267	10	2	1000000		action:p114-04 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:engagements-financiers-de-l-etat programme:p114 sous-action:p114-04-03 titre:t6 unite:euro
+p045-t267	11	2	1000000		action:p114-04 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:engagements-financiers-de-l-etat programme:p114 sous-action:p114-04-03 titre:t6 unite:euro
+p045-t267	12	2	22000000		action:p114-04 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:engagements-financiers-de-l-etat programme:p114 sous-action:p114-04-06 titre:t6 unite:euro
+p045-t267	13	2	6000000		action:p114-04 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:engagements-financiers-de-l-etat programme:p114 sous-action:p114-04-06 titre:t6 unite:euro
+p045-t267	14	2	173749034		action:p114-05 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:engagements-financiers-de-l-etat programme:p114 titre:t6 unite:euro
+p045-t267	15	2	162352771		action:p114-05 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:engagements-financiers-de-l-etat programme:p114 titre:t6 unite:euro
+p045-t267	16	2	985272597		budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:engagements-financiers-de-l-etat programme:p114 titre:t6 unite:euro
+p045-t267	17	2	790362961		budget:budget-general etape:plf exercice:2026 grandeur:ae mission:engagements-financiers-de-l-etat programme:p114 titre:t6 unite:euro
+p045-t550	0	2	100000		action:p114-01 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:engagements-financiers-de-l-etat programme:p114 titre:t6 unite:euro
+p045-t550	1	2	200000		action:p114-01 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:engagements-financiers-de-l-etat programme:p114 titre:t6 unite:euro
+p045-t550	2	2	26610000		action:p114-02 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:engagements-financiers-de-l-etat programme:p114 titre:t6 unite:euro
+p045-t550	3	2	21170000		action:p114-02 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:engagements-financiers-de-l-etat programme:p114 titre:t6 unite:euro
+p045-t550	4	2	684913563		action:p114-03 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:engagements-financiers-de-l-etat programme:p114 titre:t6 unite:euro
+p045-t550	5	2	538040190		action:p114-03 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:engagements-financiers-de-l-etat programme:p114 titre:t6 unite:euro
+p045-t550	6	2	99900000		action:p114-04 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:engagements-financiers-de-l-etat programme:p114 titre:t6 unite:euro
+p045-t550	7	2	68600000		action:p114-04 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:engagements-financiers-de-l-etat programme:p114 titre:t6 unite:euro
+p045-t550	8	2	76900000		action:p114-04 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:engagements-financiers-de-l-etat programme:p114 sous-action:p114-04-02 titre:t6 unite:euro
+p045-t550	9	2	61600000		action:p114-04 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:engagements-financiers-de-l-etat programme:p114 sous-action:p114-04-02 titre:t6 unite:euro
+p045-t550	10	2	1000000		action:p114-04 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:engagements-financiers-de-l-etat programme:p114 sous-action:p114-04-03 titre:t6 unite:euro
+p045-t550	11	2	1000000		action:p114-04 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:engagements-financiers-de-l-etat programme:p114 sous-action:p114-04-03 titre:t6 unite:euro
+p045-t550	12	2	22000000		action:p114-04 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:engagements-financiers-de-l-etat programme:p114 sous-action:p114-04-06 titre:t6 unite:euro
+p045-t550	13	2	6000000		action:p114-04 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:engagements-financiers-de-l-etat programme:p114 sous-action:p114-04-06 titre:t6 unite:euro
+p045-t550	14	2	173749034		action:p114-05 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:engagements-financiers-de-l-etat programme:p114 titre:t6 unite:euro
+p045-t550	15	2	162352771		action:p114-05 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:engagements-financiers-de-l-etat programme:p114 titre:t6 unite:euro
+p045-t550	16	2	985272597		budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:engagements-financiers-de-l-etat programme:p114 titre:t6 unite:euro
+p045-t550	17	2	790362961		budget:budget-general etape:plf exercice:2026 grandeur:cp mission:engagements-financiers-de-l-etat programme:p114 titre:t6 unite:euro
+p047-t254	0	1	0		action:p114-01 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:engagements-financiers-de-l-etat programme:p114 titre:t2 unite:euro
+p047-t254	0	2	200000		action:p114-01 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:engagements-financiers-de-l-etat programme:p114 titre:hors-t2 unite:euro
+p047-t254	0	3	200000		action:p114-01 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:engagements-financiers-de-l-etat programme:p114 unite:euro
+p047-t254	0	4	0		action:p114-01 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:engagements-financiers-de-l-etat programme:p114 titre:t2 unite:euro
+p047-t254	0	5	200000		action:p114-01 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:engagements-financiers-de-l-etat programme:p114 titre:hors-t2 unite:euro
+p047-t254	0	6	200000		action:p114-01 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:engagements-financiers-de-l-etat programme:p114 unite:euro
+p047-t254	1	1	0		action:p114-02 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:engagements-financiers-de-l-etat programme:p114 titre:t2 unite:euro
+p047-t254	1	2	21170000		action:p114-02 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:engagements-financiers-de-l-etat programme:p114 titre:hors-t2 unite:euro
+p047-t254	1	3	21170000		action:p114-02 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:engagements-financiers-de-l-etat programme:p114 unite:euro
+p047-t254	1	4	0		action:p114-02 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:engagements-financiers-de-l-etat programme:p114 titre:t2 unite:euro
+p047-t254	1	5	21170000		action:p114-02 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:engagements-financiers-de-l-etat programme:p114 titre:hors-t2 unite:euro
+p047-t254	1	6	21170000		action:p114-02 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:engagements-financiers-de-l-etat programme:p114 unite:euro
+p047-t254	2	1	0		action:p114-03 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:engagements-financiers-de-l-etat programme:p114 titre:t2 unite:euro
+p047-t254	2	2	538040190		action:p114-03 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:engagements-financiers-de-l-etat programme:p114 titre:hors-t2 unite:euro
+p047-t254	2	3	538040190		action:p114-03 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:engagements-financiers-de-l-etat programme:p114 unite:euro
+p047-t254	2	4	0		action:p114-03 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:engagements-financiers-de-l-etat programme:p114 titre:t2 unite:euro
+p047-t254	2	5	538040190		action:p114-03 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:engagements-financiers-de-l-etat programme:p114 titre:hors-t2 unite:euro
+p047-t254	2	6	538040190		action:p114-03 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:engagements-financiers-de-l-etat programme:p114 unite:euro
+p047-t254	3	1	0		action:p114-04 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:engagements-financiers-de-l-etat programme:p114 titre:t2 unite:euro
+p047-t254	3	2	68600000		action:p114-04 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:engagements-financiers-de-l-etat programme:p114 titre:hors-t2 unite:euro
+p047-t254	3	3	68600000		action:p114-04 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:engagements-financiers-de-l-etat programme:p114 unite:euro
+p047-t254	3	4	0		action:p114-04 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:engagements-financiers-de-l-etat programme:p114 titre:t2 unite:euro
+p047-t254	3	5	68600000		action:p114-04 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:engagements-financiers-de-l-etat programme:p114 titre:hors-t2 unite:euro
+p047-t254	3	6	68600000		action:p114-04 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:engagements-financiers-de-l-etat programme:p114 unite:euro
+p047-t254	4	1	0		action:p114-04 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:engagements-financiers-de-l-etat programme:p114 sous-action:p114-04-01 titre:t2 unite:euro
+p047-t254	4	2	0		action:p114-04 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:engagements-financiers-de-l-etat programme:p114 sous-action:p114-04-01 titre:hors-t2 unite:euro
+p047-t254	4	3	0		action:p114-04 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:engagements-financiers-de-l-etat programme:p114 sous-action:p114-04-01 unite:euro
+p047-t254	4	4	0		action:p114-04 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:engagements-financiers-de-l-etat programme:p114 sous-action:p114-04-01 titre:t2 unite:euro
+p047-t254	4	5	0		action:p114-04 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:engagements-financiers-de-l-etat programme:p114 sous-action:p114-04-01 titre:hors-t2 unite:euro
+p047-t254	4	6	0		action:p114-04 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:engagements-financiers-de-l-etat programme:p114 sous-action:p114-04-01 unite:euro
+p047-t254	5	1	0		action:p114-04 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:engagements-financiers-de-l-etat programme:p114 sous-action:p114-04-02 titre:t2 unite:euro
+p047-t254	5	2	61600000		action:p114-04 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:engagements-financiers-de-l-etat programme:p114 sous-action:p114-04-02 titre:hors-t2 unite:euro
+p047-t254	5	3	61600000		action:p114-04 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:engagements-financiers-de-l-etat programme:p114 sous-action:p114-04-02 unite:euro
+p047-t254	5	4	0		action:p114-04 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:engagements-financiers-de-l-etat programme:p114 sous-action:p114-04-02 titre:t2 unite:euro
+p047-t254	5	5	61600000		action:p114-04 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:engagements-financiers-de-l-etat programme:p114 sous-action:p114-04-02 titre:hors-t2 unite:euro
+p047-t254	5	6	61600000		action:p114-04 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:engagements-financiers-de-l-etat programme:p114 sous-action:p114-04-02 unite:euro
+p047-t254	6	1	0		action:p114-04 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:engagements-financiers-de-l-etat programme:p114 sous-action:p114-04-03 titre:t2 unite:euro
+p047-t254	6	2	1000000		action:p114-04 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:engagements-financiers-de-l-etat programme:p114 sous-action:p114-04-03 titre:hors-t2 unite:euro
+p047-t254	6	3	1000000		action:p114-04 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:engagements-financiers-de-l-etat programme:p114 sous-action:p114-04-03 unite:euro
+p047-t254	6	4	0		action:p114-04 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:engagements-financiers-de-l-etat programme:p114 sous-action:p114-04-03 titre:t2 unite:euro
+p047-t254	6	5	1000000		action:p114-04 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:engagements-financiers-de-l-etat programme:p114 sous-action:p114-04-03 titre:hors-t2 unite:euro
+p047-t254	6	6	1000000		action:p114-04 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:engagements-financiers-de-l-etat programme:p114 sous-action:p114-04-03 unite:euro
+p047-t254	7	1	0		action:p114-04 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:engagements-financiers-de-l-etat programme:p114 sous-action:p114-04-04 titre:t2 unite:euro
+p047-t254	7	2	0		action:p114-04 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:engagements-financiers-de-l-etat programme:p114 sous-action:p114-04-04 titre:hors-t2 unite:euro
+p047-t254	7	3	0		action:p114-04 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:engagements-financiers-de-l-etat programme:p114 sous-action:p114-04-04 unite:euro
+p047-t254	7	4	0		action:p114-04 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:engagements-financiers-de-l-etat programme:p114 sous-action:p114-04-04 titre:t2 unite:euro
+p047-t254	7	5	0		action:p114-04 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:engagements-financiers-de-l-etat programme:p114 sous-action:p114-04-04 titre:hors-t2 unite:euro
+p047-t254	7	6	0		action:p114-04 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:engagements-financiers-de-l-etat programme:p114 sous-action:p114-04-04 unite:euro
+p047-t254	8	1	0		action:p114-04 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:engagements-financiers-de-l-etat programme:p114 sous-action:p114-04-05 titre:t2 unite:euro
+p047-t254	8	2	0		action:p114-04 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:engagements-financiers-de-l-etat programme:p114 sous-action:p114-04-05 titre:hors-t2 unite:euro
+p047-t254	8	3	0		action:p114-04 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:engagements-financiers-de-l-etat programme:p114 sous-action:p114-04-05 unite:euro
+p047-t254	8	4	0		action:p114-04 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:engagements-financiers-de-l-etat programme:p114 sous-action:p114-04-05 titre:t2 unite:euro
+p047-t254	8	5	0		action:p114-04 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:engagements-financiers-de-l-etat programme:p114 sous-action:p114-04-05 titre:hors-t2 unite:euro
+p047-t254	8	6	0		action:p114-04 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:engagements-financiers-de-l-etat programme:p114 sous-action:p114-04-05 unite:euro
+p047-t254	9	1	0		action:p114-04 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:engagements-financiers-de-l-etat programme:p114 sous-action:p114-04-06 titre:t2 unite:euro
+p047-t254	9	2	6000000		action:p114-04 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:engagements-financiers-de-l-etat programme:p114 sous-action:p114-04-06 titre:hors-t2 unite:euro
+p047-t254	9	3	6000000		action:p114-04 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:engagements-financiers-de-l-etat programme:p114 sous-action:p114-04-06 unite:euro
+p047-t254	9	4	0		action:p114-04 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:engagements-financiers-de-l-etat programme:p114 sous-action:p114-04-06 titre:t2 unite:euro
+p047-t254	9	5	6000000		action:p114-04 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:engagements-financiers-de-l-etat programme:p114 sous-action:p114-04-06 titre:hors-t2 unite:euro
+p047-t254	9	6	6000000		action:p114-04 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:engagements-financiers-de-l-etat programme:p114 sous-action:p114-04-06 unite:euro
+p047-t254	10	1	0		action:p114-04 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:engagements-financiers-de-l-etat programme:p114 sous-action:p114-04-07 titre:t2 unite:euro
+p047-t254	10	2	0		action:p114-04 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:engagements-financiers-de-l-etat programme:p114 sous-action:p114-04-07 titre:hors-t2 unite:euro
+p047-t254	10	3	0		action:p114-04 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:engagements-financiers-de-l-etat programme:p114 sous-action:p114-04-07 unite:euro
+p047-t254	10	4	0		action:p114-04 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:engagements-financiers-de-l-etat programme:p114 sous-action:p114-04-07 titre:t2 unite:euro
+p047-t254	10	5	0		action:p114-04 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:engagements-financiers-de-l-etat programme:p114 sous-action:p114-04-07 titre:hors-t2 unite:euro
+p047-t254	10	6	0		action:p114-04 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:engagements-financiers-de-l-etat programme:p114 sous-action:p114-04-07 unite:euro
+p047-t254	11	1	0		action:p114-04 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:engagements-financiers-de-l-etat programme:p114 sous-action:p114-04-08 titre:t2 unite:euro
+p047-t254	11	2	0		action:p114-04 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:engagements-financiers-de-l-etat programme:p114 sous-action:p114-04-08 titre:hors-t2 unite:euro
+p047-t254	11	3	0		action:p114-04 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:engagements-financiers-de-l-etat programme:p114 sous-action:p114-04-08 unite:euro
+p047-t254	11	4	0		action:p114-04 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:engagements-financiers-de-l-etat programme:p114 sous-action:p114-04-08 titre:t2 unite:euro
+p047-t254	11	5	0		action:p114-04 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:engagements-financiers-de-l-etat programme:p114 sous-action:p114-04-08 titre:hors-t2 unite:euro
+p047-t254	11	6	0		action:p114-04 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:engagements-financiers-de-l-etat programme:p114 sous-action:p114-04-08 unite:euro
+p047-t254	12	1	0		action:p114-05 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:engagements-financiers-de-l-etat programme:p114 titre:t2 unite:euro
+p047-t254	12	2	162352771		action:p114-05 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:engagements-financiers-de-l-etat programme:p114 titre:hors-t2 unite:euro
+p047-t254	12	3	162352771		action:p114-05 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:engagements-financiers-de-l-etat programme:p114 unite:euro
+p047-t254	12	4	0		action:p114-05 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:engagements-financiers-de-l-etat programme:p114 titre:t2 unite:euro
+p047-t254	12	5	162352771		action:p114-05 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:engagements-financiers-de-l-etat programme:p114 titre:hors-t2 unite:euro
+p047-t254	12	6	162352771		action:p114-05 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:engagements-financiers-de-l-etat programme:p114 unite:euro
+p047-t254	13	1	0		budget:budget-general etape:plf exercice:2026 grandeur:ae mission:engagements-financiers-de-l-etat programme:p114 titre:t2 unite:euro
+p047-t254	13	2	790362961		budget:budget-general etape:plf exercice:2026 grandeur:ae mission:engagements-financiers-de-l-etat programme:p114 titre:hors-t2 unite:euro
+p047-t254	13	3	790362961		budget:budget-general etape:plf exercice:2026 grandeur:ae mission:engagements-financiers-de-l-etat programme:p114 unite:euro
+p047-t254	13	4	0		budget:budget-general etape:plf exercice:2026 grandeur:cp mission:engagements-financiers-de-l-etat programme:p114 titre:t2 unite:euro
+p047-t254	13	5	790362961		budget:budget-general etape:plf exercice:2026 grandeur:cp mission:engagements-financiers-de-l-etat programme:p114 titre:hors-t2 unite:euro
+p047-t254	13	6	790362961		budget:budget-general etape:plf exercice:2026 grandeur:cp mission:engagements-financiers-de-l-etat programme:p114 unite:euro
+p066-t267	0	2	1020000		action:p145-01 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:engagements-financiers-de-l-etat programme:p145 titre:t3 unite:euro
+p066-t267	0	3	111845287		action:p145-01 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:engagements-financiers-de-l-etat programme:p145 titre:t6 unite:euro
+p066-t267	0	4	112865287		action:p145-01 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:engagements-financiers-de-l-etat programme:p145 unite:euro
+p066-t267	1	2	1060000		action:p145-01 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:engagements-financiers-de-l-etat programme:p145 titre:t3 unite:euro
+p066-t267	1	3	94842608		action:p145-01 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:engagements-financiers-de-l-etat programme:p145 titre:t6 unite:euro
+p066-t267	1	4	95902608		action:p145-01 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:engagements-financiers-de-l-etat programme:p145 unite:euro
+p066-t267	2	2	300000		action:p145-02 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:engagements-financiers-de-l-etat programme:p145 titre:t3 unite:euro
+p066-t267	2	3	0		action:p145-02 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:engagements-financiers-de-l-etat programme:p145 titre:t6 unite:euro
+p066-t267	2	4	300000		action:p145-02 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:engagements-financiers-de-l-etat programme:p145 unite:euro
+p066-t267	3	2	264000		action:p145-02 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:engagements-financiers-de-l-etat programme:p145 titre:t3 unite:euro
+p066-t267	3	3	0		action:p145-02 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:engagements-financiers-de-l-etat programme:p145 titre:t6 unite:euro
+p066-t267	3	4	264000		action:p145-02 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:engagements-financiers-de-l-etat programme:p145 unite:euro
+p066-t267	4	2	1320000		budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:engagements-financiers-de-l-etat programme:p145 titre:t3 unite:euro
+p066-t267	4	3	111845287		budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:engagements-financiers-de-l-etat programme:p145 titre:t6 unite:euro
+p066-t267	4	4	113165287		budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:engagements-financiers-de-l-etat programme:p145 unite:euro
+p066-t267	5	2	1324000		budget:budget-general etape:plf exercice:2026 grandeur:ae mission:engagements-financiers-de-l-etat programme:p145 titre:t3 unite:euro
+p066-t267	5	3	94842608		budget:budget-general etape:plf exercice:2026 grandeur:ae mission:engagements-financiers-de-l-etat programme:p145 titre:t6 unite:euro
+p066-t267	5	4	96166608		budget:budget-general etape:plf exercice:2026 grandeur:ae mission:engagements-financiers-de-l-etat programme:p145 unite:euro
+p066-t420	0	2	1020000		action:p145-01 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:engagements-financiers-de-l-etat programme:p145 titre:t3 unite:euro
+p066-t420	0	3	111845287		action:p145-01 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:engagements-financiers-de-l-etat programme:p145 titre:t6 unite:euro
+p066-t420	0	4	112865287		action:p145-01 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:engagements-financiers-de-l-etat programme:p145 unite:euro
+p066-t420	1	2	1060000		action:p145-01 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:engagements-financiers-de-l-etat programme:p145 titre:t3 unite:euro
+p066-t420	1	3	94842608		action:p145-01 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:engagements-financiers-de-l-etat programme:p145 titre:t6 unite:euro
+p066-t420	1	4	95902608		action:p145-01 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:engagements-financiers-de-l-etat programme:p145 unite:euro
+p066-t420	2	2	300000		action:p145-02 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:engagements-financiers-de-l-etat programme:p145 titre:t3 unite:euro
+p066-t420	2	3	0		action:p145-02 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:engagements-financiers-de-l-etat programme:p145 titre:t6 unite:euro
+p066-t420	2	4	300000		action:p145-02 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:engagements-financiers-de-l-etat programme:p145 unite:euro
+p066-t420	3	2	264000		action:p145-02 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:engagements-financiers-de-l-etat programme:p145 titre:t3 unite:euro
+p066-t420	3	3	0		action:p145-02 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:engagements-financiers-de-l-etat programme:p145 titre:t6 unite:euro
+p066-t420	3	4	264000		action:p145-02 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:engagements-financiers-de-l-etat programme:p145 unite:euro
+p066-t420	4	2	1320000		budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:engagements-financiers-de-l-etat programme:p145 titre:t3 unite:euro
+p066-t420	4	3	111845287		budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:engagements-financiers-de-l-etat programme:p145 titre:t6 unite:euro
+p066-t420	4	4	113165287		budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:engagements-financiers-de-l-etat programme:p145 unite:euro
+p066-t420	5	2	1324000		budget:budget-general etape:plf exercice:2026 grandeur:cp mission:engagements-financiers-de-l-etat programme:p145 titre:t3 unite:euro
+p066-t420	5	3	94842608		budget:budget-general etape:plf exercice:2026 grandeur:cp mission:engagements-financiers-de-l-etat programme:p145 titre:t6 unite:euro
+p066-t420	5	4	96166608		budget:budget-general etape:plf exercice:2026 grandeur:cp mission:engagements-financiers-de-l-etat programme:p145 unite:euro
+p072-t254	0	1	0		action:p145-01 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:engagements-financiers-de-l-etat programme:p145 titre:t2 unite:euro
+p072-t254	0	2	95902608		action:p145-01 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:engagements-financiers-de-l-etat programme:p145 titre:hors-t2 unite:euro
+p072-t254	0	3	95902608		action:p145-01 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:engagements-financiers-de-l-etat programme:p145 unite:euro
+p072-t254	0	4	0		action:p145-01 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:engagements-financiers-de-l-etat programme:p145 titre:t2 unite:euro
+p072-t254	0	5	95902608		action:p145-01 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:engagements-financiers-de-l-etat programme:p145 titre:hors-t2 unite:euro
+p072-t254	0	6	95902608		action:p145-01 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:engagements-financiers-de-l-etat programme:p145 unite:euro
+p072-t254	1	1	0		action:p145-02 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:engagements-financiers-de-l-etat programme:p145 titre:t2 unite:euro
+p072-t254	1	2	264000		action:p145-02 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:engagements-financiers-de-l-etat programme:p145 titre:hors-t2 unite:euro
+p072-t254	1	3	264000		action:p145-02 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:engagements-financiers-de-l-etat programme:p145 unite:euro
+p072-t254	1	4	0		action:p145-02 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:engagements-financiers-de-l-etat programme:p145 titre:t2 unite:euro
+p072-t254	1	5	264000		action:p145-02 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:engagements-financiers-de-l-etat programme:p145 titre:hors-t2 unite:euro
+p072-t254	1	6	264000		action:p145-02 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:engagements-financiers-de-l-etat programme:p145 unite:euro
+p072-t254	2	1	0		budget:budget-general etape:plf exercice:2026 grandeur:ae mission:engagements-financiers-de-l-etat programme:p145 titre:t2 unite:euro
+p072-t254	2	2	96166608		budget:budget-general etape:plf exercice:2026 grandeur:ae mission:engagements-financiers-de-l-etat programme:p145 titre:hors-t2 unite:euro
+p072-t254	2	3	96166608		budget:budget-general etape:plf exercice:2026 grandeur:ae mission:engagements-financiers-de-l-etat programme:p145 unite:euro
+p072-t254	2	4	0		budget:budget-general etape:plf exercice:2026 grandeur:cp mission:engagements-financiers-de-l-etat programme:p145 titre:t2 unite:euro
+p072-t254	2	5	96166608		budget:budget-general etape:plf exercice:2026 grandeur:cp mission:engagements-financiers-de-l-etat programme:p145 titre:hors-t2 unite:euro
+p072-t254	2	6	96166608		budget:budget-general etape:plf exercice:2026 grandeur:cp mission:engagements-financiers-de-l-etat programme:p145 unite:euro
+p083-t254	0	1	0		action:p355-01 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:engagements-financiers-de-l-etat programme:p355 titre:t2 unite:euro
+p083-t254	0	2	661000000		action:p355-01 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:engagements-financiers-de-l-etat programme:p355 titre:hors-t2 unite:euro
+p083-t254	0	3	661000000		action:p355-01 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:engagements-financiers-de-l-etat programme:p355 unite:euro
+p083-t254	0	4	0		action:p355-01 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:engagements-financiers-de-l-etat programme:p355 titre:t2 unite:euro
+p083-t254	0	5	661000000		action:p355-01 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:engagements-financiers-de-l-etat programme:p355 titre:hors-t2 unite:euro
+p083-t254	0	6	661000000		action:p355-01 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:engagements-financiers-de-l-etat programme:p355 unite:euro
+p083-t254	1	1	0		budget:budget-general etape:plf exercice:2026 grandeur:ae mission:engagements-financiers-de-l-etat programme:p355 titre:t2 unite:euro
+p083-t254	1	2	661000000		budget:budget-general etape:plf exercice:2026 grandeur:ae mission:engagements-financiers-de-l-etat programme:p355 titre:hors-t2 unite:euro
+p083-t254	1	3	661000000		budget:budget-general etape:plf exercice:2026 grandeur:ae mission:engagements-financiers-de-l-etat programme:p355 unite:euro
+p083-t254	1	4	0		budget:budget-general etape:plf exercice:2026 grandeur:cp mission:engagements-financiers-de-l-etat programme:p355 titre:t2 unite:euro
+p083-t254	1	5	661000000		budget:budget-general etape:plf exercice:2026 grandeur:cp mission:engagements-financiers-de-l-etat programme:p355 titre:hors-t2 unite:euro
+p083-t254	1	6	661000000		budget:budget-general etape:plf exercice:2026 grandeur:cp mission:engagements-financiers-de-l-etat programme:p355 unite:euro
+p093-t254	0	1	0		action:p336-01 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:engagements-financiers-de-l-etat programme:p336 titre:t2 unite:euro
+p093-t254	0	2	37460000		action:p336-01 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:engagements-financiers-de-l-etat programme:p336 titre:hors-t2 unite:euro
+p093-t254	0	3	37460000		action:p336-01 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:engagements-financiers-de-l-etat programme:p336 unite:euro
+p093-t254	0	4	0		action:p336-01 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:engagements-financiers-de-l-etat programme:p336 titre:t2 unite:euro
+p093-t254	0	5	37460000		action:p336-01 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:engagements-financiers-de-l-etat programme:p336 titre:hors-t2 unite:euro
+p093-t254	0	6	37460000		action:p336-01 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:engagements-financiers-de-l-etat programme:p336 unite:euro
+p093-t254	1	1	0		budget:budget-general etape:plf exercice:2026 grandeur:ae mission:engagements-financiers-de-l-etat programme:p336 titre:t2 unite:euro
+p093-t254	1	2	37460000		budget:budget-general etape:plf exercice:2026 grandeur:ae mission:engagements-financiers-de-l-etat programme:p336 titre:hors-t2 unite:euro
+p093-t254	1	3	37460000		budget:budget-general etape:plf exercice:2026 grandeur:ae mission:engagements-financiers-de-l-etat programme:p336 unite:euro
+p093-t254	1	4	0		budget:budget-general etape:plf exercice:2026 grandeur:cp mission:engagements-financiers-de-l-etat programme:p336 titre:t2 unite:euro
+p093-t254	1	5	37460000		budget:budget-general etape:plf exercice:2026 grandeur:cp mission:engagements-financiers-de-l-etat programme:p336 titre:hors-t2 unite:euro
+p093-t254	1	6	37460000		budget:budget-general etape:plf exercice:2026 grandeur:cp mission:engagements-financiers-de-l-etat programme:p336 unite:euro
+p102-t254	0	1	0		action:p338-01 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:engagements-financiers-de-l-etat programme:p338 titre:t2 unite:euro
+p102-t254	0	2	0		action:p338-01 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:engagements-financiers-de-l-etat programme:p338 titre:hors-t2 unite:euro
+p102-t254	0	3	0		action:p338-01 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:engagements-financiers-de-l-etat programme:p338 unite:euro
+p102-t254	0	4	0		action:p338-01 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:engagements-financiers-de-l-etat programme:p338 titre:t2 unite:euro
+p102-t254	0	5	0		action:p338-01 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:engagements-financiers-de-l-etat programme:p338 titre:hors-t2 unite:euro
+p102-t254	0	6	0		action:p338-01 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:engagements-financiers-de-l-etat programme:p338 unite:euro
+p102-t254	1	1	0		budget:budget-general etape:plf exercice:2026 grandeur:ae mission:engagements-financiers-de-l-etat programme:p338 titre:t2 unite:euro
+p102-t254	1	2	0		budget:budget-general etape:plf exercice:2026 grandeur:ae mission:engagements-financiers-de-l-etat programme:p338 titre:hors-t2 unite:euro
+p102-t254	1	3	0		budget:budget-general etape:plf exercice:2026 grandeur:ae mission:engagements-financiers-de-l-etat programme:p338 unite:euro
+p102-t254	1	4	0		budget:budget-general etape:plf exercice:2026 grandeur:cp mission:engagements-financiers-de-l-etat programme:p338 titre:t2 unite:euro
+p102-t254	1	5	0		budget:budget-general etape:plf exercice:2026 grandeur:cp mission:engagements-financiers-de-l-etat programme:p338 titre:hors-t2 unite:euro
+p102-t254	1	6	0		budget:budget-general etape:plf exercice:2026 grandeur:cp mission:engagements-financiers-de-l-etat programme:p338 unite:euro
+p110-t267	3	1	0		budget:budget-general etape:plf exercice:2026 grandeur:ae mission:engagements-financiers-de-l-etat programme:p344 titre:t3 unite:euro
+p110-t267	3	2	0		budget:budget-general etape:plf exercice:2026 grandeur:ae mission:engagements-financiers-de-l-etat programme:p344 titre:t6 unite:euro
+p110-t267	3	3	0		budget:budget-general etape:plf exercice:2026 grandeur:ae mission:engagements-financiers-de-l-etat programme:p344 unite:euro
+p110-t398	3	1	90000		budget:budget-general etape:plf exercice:2026 grandeur:cp mission:engagements-financiers-de-l-etat programme:p344 titre:t3 unite:euro
+p110-t398	3	2	171529269		budget:budget-general etape:plf exercice:2026 grandeur:cp mission:engagements-financiers-de-l-etat programme:p344 titre:t6 unite:euro
+p110-t398	3	3	171619269		budget:budget-general etape:plf exercice:2026 grandeur:cp mission:engagements-financiers-de-l-etat programme:p344 unite:euro
+p112-t254	0	1	0		action:p344-01 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:engagements-financiers-de-l-etat programme:p344 titre:t2 unite:euro
+p112-t254	0	2	0		action:p344-01 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:engagements-financiers-de-l-etat programme:p344 titre:hors-t2 unite:euro
+p112-t254	0	3	0		action:p344-01 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:engagements-financiers-de-l-etat programme:p344 unite:euro
+p112-t254	0	4	0		action:p344-01 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:engagements-financiers-de-l-etat programme:p344 titre:t2 unite:euro
+p112-t254	0	5	178679630		action:p344-01 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:engagements-financiers-de-l-etat programme:p344 titre:hors-t2 unite:euro
+p112-t254	0	6	178679630		action:p344-01 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:engagements-financiers-de-l-etat programme:p344 unite:euro
+p112-t254	1	1	0		budget:budget-general etape:plf exercice:2026 grandeur:ae mission:engagements-financiers-de-l-etat programme:p344 titre:t2 unite:euro
+p112-t254	1	2	0		budget:budget-general etape:plf exercice:2026 grandeur:ae mission:engagements-financiers-de-l-etat programme:p344 titre:hors-t2 unite:euro
+p112-t254	1	3	0		budget:budget-general etape:plf exercice:2026 grandeur:ae mission:engagements-financiers-de-l-etat programme:p344 unite:euro
+p112-t254	1	4	0		budget:budget-general etape:plf exercice:2026 grandeur:cp mission:engagements-financiers-de-l-etat programme:p344 titre:t2 unite:euro
+p112-t254	1	5	178679630		budget:budget-general etape:plf exercice:2026 grandeur:cp mission:engagements-financiers-de-l-etat programme:p344 titre:hors-t2 unite:euro
+p112-t254	1	6	178679630		budget:budget-general etape:plf exercice:2026 grandeur:cp mission:engagements-financiers-de-l-etat programme:p344 unite:euro

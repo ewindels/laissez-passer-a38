@@ -1,0 +1,649 @@
+tableau	rangee	colonne	valeur	facteur	tags
+p011-t240	0	2	2739031813		budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:administration-generale-et-territoriale-de-l-etat programme:p354 unite:euro
+p011-t240	0	5	2658458305		budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:administration-generale-et-territoriale-de-l-etat programme:p354 unite:euro
+p011-t240	1	2	2805573725		budget:budget-general etape:plf exercice:2026 grandeur:ae mission:administration-generale-et-territoriale-de-l-etat programme:p354 unite:euro
+p011-t240	1	5	2754999891		budget:budget-general etape:plf exercice:2026 grandeur:cp mission:administration-generale-et-territoriale-de-l-etat programme:p354 unite:euro
+p011-t240	2	2	197679479		action:p354-01 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:administration-generale-et-territoriale-de-l-etat programme:p354 unite:euro
+p011-t240	2	5	197679479		action:p354-01 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:administration-generale-et-territoriale-de-l-etat programme:p354 unite:euro
+p011-t240	3	2	203918503		action:p354-01 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:administration-generale-et-territoriale-de-l-etat programme:p354 unite:euro
+p011-t240	3	5	203918503		action:p354-01 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:administration-generale-et-territoriale-de-l-etat programme:p354 unite:euro
+p011-t240	4	2	471946146		action:p354-02 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:administration-generale-et-territoriale-de-l-etat programme:p354 unite:euro
+p011-t240	4	5	471946146		action:p354-02 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:administration-generale-et-territoriale-de-l-etat programme:p354 unite:euro
+p011-t240	5	2	503269877		action:p354-02 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:administration-generale-et-territoriale-de-l-etat programme:p354 unite:euro
+p011-t240	5	5	503269877		action:p354-02 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:administration-generale-et-territoriale-de-l-etat programme:p354 unite:euro
+p011-t240	7	2	146187527		action:p354-03 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:administration-generale-et-territoriale-de-l-etat programme:p354 unite:euro
+p011-t240	7	5	146187527		action:p354-03 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:administration-generale-et-territoriale-de-l-etat programme:p354 unite:euro
+p011-t240	8	2	150154832		action:p354-03 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:administration-generale-et-territoriale-de-l-etat programme:p354 unite:euro
+p011-t240	8	5	150154832		action:p354-03 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:administration-generale-et-territoriale-de-l-etat programme:p354 unite:euro
+p011-t240	9	2	802921292		action:p354-04 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:administration-generale-et-territoriale-de-l-etat programme:p354 unite:euro
+p011-t240	9	5	802921292		action:p354-04 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:administration-generale-et-territoriale-de-l-etat programme:p354 unite:euro
+p011-t240	10	2	833604839		action:p354-04 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:administration-generale-et-territoriale-de-l-etat programme:p354 unite:euro
+p011-t240	10	5	833604839		action:p354-04 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:administration-generale-et-territoriale-de-l-etat programme:p354 unite:euro
+p011-t240	11	2	695350355		action:p354-05 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:administration-generale-et-territoriale-de-l-etat programme:p354 unite:euro
+p011-t240	11	5	684805552		action:p354-05 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:administration-generale-et-territoriale-de-l-etat programme:p354 unite:euro
+p011-t240	12	2	719678660		action:p354-05 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:administration-generale-et-territoriale-de-l-etat programme:p354 unite:euro
+p011-t240	12	5	709133531		action:p354-05 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:administration-generale-et-territoriale-de-l-etat programme:p354 unite:euro
+p011-t240	13	2	424947014		action:p354-06 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:administration-generale-et-territoriale-de-l-etat programme:p354 unite:euro
+p011-t240	13	5	354918309		action:p354-06 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:administration-generale-et-territoriale-de-l-etat programme:p354 unite:euro
+p011-t240	14	2	394947014		action:p354-06 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:administration-generale-et-territoriale-de-l-etat programme:p354 unite:euro
+p011-t240	14	5	354918309		action:p354-06 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:administration-generale-et-territoriale-de-l-etat programme:p354 unite:euro
+p011-t240	15	2	98322728		budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:administration-generale-et-territoriale-de-l-etat programme:p232 unite:euro
+p011-t240	15	5	100242420		budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:administration-generale-et-territoriale-de-l-etat programme:p232 unite:euro
+p011-t240	16	2	299561626		budget:budget-general etape:plf exercice:2026 grandeur:ae mission:administration-generale-et-territoriale-de-l-etat programme:p232 unite:euro
+p011-t240	16	5	300925020		budget:budget-general etape:plf exercice:2026 grandeur:cp mission:administration-generale-et-territoriale-de-l-etat programme:p232 unite:euro
+p011-t240	17	2	68670672		action:p232-01 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:administration-generale-et-territoriale-de-l-etat programme:p232 unite:euro
+p011-t240	17	5	68670672		action:p232-01 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:administration-generale-et-territoriale-de-l-etat programme:p232 unite:euro
+p011-t240	18	2	68670672		action:p232-01 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:administration-generale-et-territoriale-de-l-etat programme:p232 unite:euro
+p011-t240	18	5	68670672		action:p232-01 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:administration-generale-et-territoriale-de-l-etat programme:p232 unite:euro
+p011-t240	19	2	22310758		action:p232-02 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:administration-generale-et-territoriale-de-l-etat programme:p232 unite:euro
+p011-t240	19	5	23055130		action:p232-02 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:administration-generale-et-territoriale-de-l-etat programme:p232 unite:euro
+p011-t240	20	2	221674247		action:p232-02 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:administration-generale-et-territoriale-de-l-etat programme:p232 unite:euro
+p011-t240	20	5	221639608		action:p232-02 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:administration-generale-et-territoriale-de-l-etat programme:p232 unite:euro
+p011-t240	21	2	7341298		action:p232-03 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:administration-generale-et-territoriale-de-l-etat programme:p232 unite:euro
+p011-t240	21	5	8516618		action:p232-03 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:administration-generale-et-territoriale-de-l-etat programme:p232 unite:euro
+p011-t240	22	2	9216707		action:p232-03 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:administration-generale-et-territoriale-de-l-etat programme:p232 unite:euro
+p011-t240	22	5	10614740		action:p232-03 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:administration-generale-et-territoriale-de-l-etat programme:p232 unite:euro
+p011-t240	23	2	1858883693		budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:administration-generale-et-territoriale-de-l-etat programme:p216 unite:euro
+p011-t240	23	5	2189225539		budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:administration-generale-et-territoriale-de-l-etat programme:p216 unite:euro
+p011-t240	24	2	1926041488		budget:budget-general etape:plf exercice:2026 grandeur:ae mission:administration-generale-et-territoriale-de-l-etat programme:p216 unite:euro
+p011-t240	24	5	2060618552		budget:budget-general etape:plf exercice:2026 grandeur:cp mission:administration-generale-et-territoriale-de-l-etat programme:p216 unite:euro
+p011-t240	25	2	757628933		action:p216-01 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:administration-generale-et-territoriale-de-l-etat programme:p216 unite:euro
+p011-t240	25	5	756668414		action:p216-01 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:administration-generale-et-territoriale-de-l-etat programme:p216 unite:euro
+p011-t240	26	2	776806321		action:p216-01 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:administration-generale-et-territoriale-de-l-etat programme:p216 unite:euro
+p011-t240	26	5	775845802		action:p216-01 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:administration-generale-et-territoriale-de-l-etat programme:p216 unite:euro
+p011-t240	27	2	464873118		action:p216-03 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:administration-generale-et-territoriale-de-l-etat programme:p216 unite:euro
+p011-t240	27	5	353438804		action:p216-03 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:administration-generale-et-territoriale-de-l-etat programme:p216 unite:euro
+p011-t240	28	2	475741368		action:p216-03 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:administration-generale-et-territoriale-de-l-etat programme:p216 unite:euro
+p011-t240	28	5	399991711		action:p216-03 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:administration-generale-et-territoriale-de-l-etat programme:p216 unite:euro
+p011-t240	29	2	79531877		action:p216-04 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:administration-generale-et-territoriale-de-l-etat programme:p216 unite:euro
+p011-t240	29	5	80308404		action:p216-04 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:administration-generale-et-territoriale-de-l-etat programme:p216 unite:euro
+p011-t240	30	2	90648440		action:p216-04 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:administration-generale-et-territoriale-de-l-etat programme:p216 unite:euro
+p011-t240	30	5	91424967		action:p216-04 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:administration-generale-et-territoriale-de-l-etat programme:p216 unite:euro
+p011-t240	31	2	209729621		action:p216-05 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:administration-generale-et-territoriale-de-l-etat programme:p216 unite:euro
+p011-t240	31	5	651650770		action:p216-05 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:administration-generale-et-territoriale-de-l-etat programme:p216 unite:euro
+p011-t240	32	2	243284978		action:p216-05 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:administration-generale-et-territoriale-de-l-etat programme:p216 unite:euro
+p011-t240	32	5	453756688		action:p216-05 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:administration-generale-et-territoriale-de-l-etat programme:p216 unite:euro
+p011-t240	33	2	73549186		action:p216-06 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:administration-generale-et-territoriale-de-l-etat programme:p216 unite:euro
+p011-t240	33	5	73588189		action:p216-06 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:administration-generale-et-territoriale-de-l-etat programme:p216 unite:euro
+p011-t240	34	2	85149187		action:p216-06 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:administration-generale-et-territoriale-de-l-etat programme:p216 unite:euro
+p011-t240	34	5	85188190		action:p216-06 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:administration-generale-et-territoriale-de-l-etat programme:p216 unite:euro
+p011-t240	35	2	2109848		action:p216-07 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:administration-generale-et-territoriale-de-l-etat programme:p216 unite:euro
+p011-t240	35	5	2109848		action:p216-07 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:administration-generale-et-territoriale-de-l-etat programme:p216 unite:euro
+p011-t240	36	2	6699542		action:p216-07 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:administration-generale-et-territoriale-de-l-etat programme:p216 unite:euro
+p011-t240	36	5	6699542		action:p216-07 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:administration-generale-et-territoriale-de-l-etat programme:p216 unite:euro
+p011-t240	37	2	45104411		action:p216-08 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:administration-generale-et-territoriale-de-l-etat programme:p216 unite:euro
+p011-t240	37	5	45104411		action:p216-08 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:administration-generale-et-territoriale-de-l-etat programme:p216 unite:euro
+p011-t240	38	2	45005628		action:p216-08 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:administration-generale-et-territoriale-de-l-etat programme:p216 unite:euro
+p011-t240	38	5	45005628		action:p216-08 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:administration-generale-et-territoriale-de-l-etat programme:p216 unite:euro
+p011-t240	39	2	131987750		action:p216-09 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:administration-generale-et-territoriale-de-l-etat programme:p216 unite:euro
+p011-t240	39	5	131987750		action:p216-09 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:administration-generale-et-territoriale-de-l-etat programme:p216 unite:euro
+p011-t240	40	2	133126769		action:p216-09 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:administration-generale-et-territoriale-de-l-etat programme:p216 unite:euro
+p011-t240	40	5	133126769		action:p216-09 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:administration-generale-et-territoriale-de-l-etat programme:p216 unite:euro
+p011-t240	41	2	62412890		action:p216-10 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:administration-generale-et-territoriale-de-l-etat programme:p216 unite:euro
+p011-t240	41	5	62412890		action:p216-10 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:administration-generale-et-territoriale-de-l-etat programme:p216 unite:euro
+p011-t240	42	2	43454233		action:p216-10 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:administration-generale-et-territoriale-de-l-etat programme:p216 unite:euro
+p011-t240	42	5	43454233		action:p216-10 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:administration-generale-et-territoriale-de-l-etat programme:p216 unite:euro
+p011-t240	43	2	31956059		action:p216-11 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:administration-generale-et-territoriale-de-l-etat programme:p216 unite:euro
+p011-t240	43	5	31956059		action:p216-11 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:administration-generale-et-territoriale-de-l-etat programme:p216 unite:euro
+p011-t240	44	2	26125022		action:p216-11 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:administration-generale-et-territoriale-de-l-etat programme:p216 unite:euro
+p011-t240	44	5	26125022		action:p216-11 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:administration-generale-et-territoriale-de-l-etat programme:p216 unite:euro
+p011-t240	45	2	4696238234		budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:administration-generale-et-territoriale-de-l-etat unite:euro
+p011-t240	45	5	4947926264		budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:administration-generale-et-territoriale-de-l-etat unite:euro
+p011-t240	46	2	5031176839		budget:budget-general etape:plf exercice:2026 grandeur:ae mission:administration-generale-et-territoriale-de-l-etat unite:euro
+p011-t240	46	5	5116543463		budget:budget-general etape:plf exercice:2026 grandeur:cp mission:administration-generale-et-territoriale-de-l-etat unite:euro
+p037-t267	0	2	197679479		action:p354-01 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:administration-generale-et-territoriale-de-l-etat programme:p354 titre:t2 unite:euro
+p037-t267	0	3	0		action:p354-01 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:administration-generale-et-territoriale-de-l-etat programme:p354 titre:t3 unite:euro
+p037-t267	0	4	0		action:p354-01 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:administration-generale-et-territoriale-de-l-etat programme:p354 titre:t5 unite:euro
+p037-t267	0	5	0		action:p354-01 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:administration-generale-et-territoriale-de-l-etat programme:p354 titre:t6 unite:euro
+p037-t267	0	6	197679479		action:p354-01 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:administration-generale-et-territoriale-de-l-etat programme:p354 unite:euro
+p037-t267	1	2	203918503		action:p354-01 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:administration-generale-et-territoriale-de-l-etat programme:p354 titre:t2 unite:euro
+p037-t267	1	3	0		action:p354-01 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:administration-generale-et-territoriale-de-l-etat programme:p354 titre:t3 unite:euro
+p037-t267	1	4	0		action:p354-01 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:administration-generale-et-territoriale-de-l-etat programme:p354 titre:t5 unite:euro
+p037-t267	1	5	0		action:p354-01 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:administration-generale-et-territoriale-de-l-etat programme:p354 titre:t6 unite:euro
+p037-t267	1	6	203918503		action:p354-01 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:administration-generale-et-territoriale-de-l-etat programme:p354 unite:euro
+p037-t267	2	2	468150637		action:p354-02 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:administration-generale-et-territoriale-de-l-etat programme:p354 titre:t2 unite:euro
+p037-t267	2	3	3795509		action:p354-02 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:administration-generale-et-territoriale-de-l-etat programme:p354 titre:t3 unite:euro
+p037-t267	2	4	0		action:p354-02 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:administration-generale-et-territoriale-de-l-etat programme:p354 titre:t5 unite:euro
+p037-t267	2	5	0		action:p354-02 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:administration-generale-et-territoriale-de-l-etat programme:p354 titre:t6 unite:euro
+p037-t267	2	6	471946146		action:p354-02 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:administration-generale-et-territoriale-de-l-etat programme:p354 unite:euro
+p037-t267	3	2	499474368		action:p354-02 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:administration-generale-et-territoriale-de-l-etat programme:p354 titre:t2 unite:euro
+p037-t267	3	3	3795509		action:p354-02 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:administration-generale-et-territoriale-de-l-etat programme:p354 titre:t3 unite:euro
+p037-t267	3	4	0		action:p354-02 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:administration-generale-et-territoriale-de-l-etat programme:p354 titre:t5 unite:euro
+p037-t267	3	5	0		action:p354-02 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:administration-generale-et-territoriale-de-l-etat programme:p354 titre:t6 unite:euro
+p037-t267	3	6	503269877		action:p354-02 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:administration-generale-et-territoriale-de-l-etat programme:p354 unite:euro
+p037-t267	4	2	146187527		action:p354-03 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:administration-generale-et-territoriale-de-l-etat programme:p354 titre:t2 unite:euro
+p037-t267	4	3	0		action:p354-03 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:administration-generale-et-territoriale-de-l-etat programme:p354 titre:t3 unite:euro
+p037-t267	4	4	0		action:p354-03 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:administration-generale-et-territoriale-de-l-etat programme:p354 titre:t5 unite:euro
+p037-t267	4	5	0		action:p354-03 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:administration-generale-et-territoriale-de-l-etat programme:p354 titre:t6 unite:euro
+p037-t267	4	6	146187527		action:p354-03 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:administration-generale-et-territoriale-de-l-etat programme:p354 unite:euro
+p037-t267	5	2	150154832		action:p354-03 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:administration-generale-et-territoriale-de-l-etat programme:p354 titre:t2 unite:euro
+p037-t267	5	3	0		action:p354-03 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:administration-generale-et-territoriale-de-l-etat programme:p354 titre:t3 unite:euro
+p037-t267	5	4	0		action:p354-03 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:administration-generale-et-territoriale-de-l-etat programme:p354 titre:t5 unite:euro
+p037-t267	5	5	0		action:p354-03 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:administration-generale-et-territoriale-de-l-etat programme:p354 titre:t6 unite:euro
+p037-t267	5	6	150154832		action:p354-03 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:administration-generale-et-territoriale-de-l-etat programme:p354 unite:euro
+p037-t267	6	2	802921292		action:p354-04 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:administration-generale-et-territoriale-de-l-etat programme:p354 titre:t2 unite:euro
+p037-t267	6	3	0		action:p354-04 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:administration-generale-et-territoriale-de-l-etat programme:p354 titre:t3 unite:euro
+p037-t267	6	4	0		action:p354-04 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:administration-generale-et-territoriale-de-l-etat programme:p354 titre:t5 unite:euro
+p037-t267	6	5	0		action:p354-04 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:administration-generale-et-territoriale-de-l-etat programme:p354 titre:t6 unite:euro
+p037-t267	6	6	802921292		action:p354-04 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:administration-generale-et-territoriale-de-l-etat programme:p354 unite:euro
+p037-t267	7	2	833604839		action:p354-04 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:administration-generale-et-territoriale-de-l-etat programme:p354 titre:t2 unite:euro
+p037-t267	7	3	0		action:p354-04 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:administration-generale-et-territoriale-de-l-etat programme:p354 titre:t3 unite:euro
+p037-t267	7	4	0		action:p354-04 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:administration-generale-et-territoriale-de-l-etat programme:p354 titre:t5 unite:euro
+p037-t267	7	5	0		action:p354-04 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:administration-generale-et-territoriale-de-l-etat programme:p354 titre:t6 unite:euro
+p037-t267	7	6	833604839		action:p354-04 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:administration-generale-et-territoriale-de-l-etat programme:p354 unite:euro
+p037-t267	8	2	460533836		action:p354-05 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:administration-generale-et-territoriale-de-l-etat programme:p354 titre:t2 unite:euro
+p037-t267	8	3	211033301		action:p354-05 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:administration-generale-et-territoriale-de-l-etat programme:p354 titre:t3 unite:euro
+p037-t267	8	4	23783218		action:p354-05 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:administration-generale-et-territoriale-de-l-etat programme:p354 titre:t5 unite:euro
+p037-t267	8	5	0		action:p354-05 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:administration-generale-et-territoriale-de-l-etat programme:p354 titre:t6 unite:euro
+p037-t267	8	6	695350355		action:p354-05 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:administration-generale-et-territoriale-de-l-etat programme:p354 unite:euro
+p037-t267	9	2	473760592		action:p354-05 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:administration-generale-et-territoriale-de-l-etat programme:p354 titre:t2 unite:euro
+p037-t267	9	3	216134850		action:p354-05 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:administration-generale-et-territoriale-de-l-etat programme:p354 titre:t3 unite:euro
+p037-t267	9	4	29783218		action:p354-05 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:administration-generale-et-territoriale-de-l-etat programme:p354 titre:t5 unite:euro
+p037-t267	9	5	0		action:p354-05 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:administration-generale-et-territoriale-de-l-etat programme:p354 titre:t6 unite:euro
+p037-t267	9	6	719678660		action:p354-05 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:administration-generale-et-territoriale-de-l-etat programme:p354 unite:euro
+p037-t267	10	2	0		action:p354-06 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:administration-generale-et-territoriale-de-l-etat programme:p354 titre:t2 unite:euro
+p037-t267	10	3	337148123		action:p354-06 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:administration-generale-et-territoriale-de-l-etat programme:p354 titre:t3 unite:euro
+p037-t267	10	4	87798891		action:p354-06 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:administration-generale-et-territoriale-de-l-etat programme:p354 titre:t5 unite:euro
+p037-t267	10	5	0		action:p354-06 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:administration-generale-et-territoriale-de-l-etat programme:p354 titre:t6 unite:euro
+p037-t267	10	6	424947014		action:p354-06 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:administration-generale-et-territoriale-de-l-etat programme:p354 unite:euro
+p037-t267	11	2	0		action:p354-06 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:administration-generale-et-territoriale-de-l-etat programme:p354 titre:t2 unite:euro
+p037-t267	11	3	307148123		action:p354-06 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:administration-generale-et-territoriale-de-l-etat programme:p354 titre:t3 unite:euro
+p037-t267	11	4	87798891		action:p354-06 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:administration-generale-et-territoriale-de-l-etat programme:p354 titre:t5 unite:euro
+p037-t267	11	5	0		action:p354-06 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:administration-generale-et-territoriale-de-l-etat programme:p354 titre:t6 unite:euro
+p037-t267	11	6	394947014		action:p354-06 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:administration-generale-et-territoriale-de-l-etat programme:p354 unite:euro
+p037-t267	12	2	2075472771		budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:administration-generale-et-territoriale-de-l-etat programme:p354 titre:t2 unite:euro
+p037-t267	12	3	551976933		budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:administration-generale-et-territoriale-de-l-etat programme:p354 titre:t3 unite:euro
+p037-t267	12	4	111582109		budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:administration-generale-et-territoriale-de-l-etat programme:p354 titre:t5 unite:euro
+p037-t267	12	5	0		budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:administration-generale-et-territoriale-de-l-etat programme:p354 titre:t6 unite:euro
+p037-t267	12	6	2739031813		budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:administration-generale-et-territoriale-de-l-etat programme:p354 unite:euro
+p037-t267	13	2	2160913134		budget:budget-general etape:plf exercice:2026 grandeur:ae mission:administration-generale-et-territoriale-de-l-etat programme:p354 titre:t2 unite:euro
+p037-t267	13	3	527078482		budget:budget-general etape:plf exercice:2026 grandeur:ae mission:administration-generale-et-territoriale-de-l-etat programme:p354 titre:t3 unite:euro
+p037-t267	13	4	117582109		budget:budget-general etape:plf exercice:2026 grandeur:ae mission:administration-generale-et-territoriale-de-l-etat programme:p354 titre:t5 unite:euro
+p037-t267	13	5	0		budget:budget-general etape:plf exercice:2026 grandeur:ae mission:administration-generale-et-territoriale-de-l-etat programme:p354 titre:t6 unite:euro
+p037-t267	13	6	2805573725		budget:budget-general etape:plf exercice:2026 grandeur:ae mission:administration-generale-et-territoriale-de-l-etat programme:p354 unite:euro
+p037-t515	0	2	197679479		action:p354-01 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:administration-generale-et-territoriale-de-l-etat programme:p354 titre:t2 unite:euro
+p037-t515	0	3	0		action:p354-01 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:administration-generale-et-territoriale-de-l-etat programme:p354 titre:t3 unite:euro
+p037-t515	0	4	0		action:p354-01 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:administration-generale-et-territoriale-de-l-etat programme:p354 titre:t5 unite:euro
+p037-t515	0	5	0		action:p354-01 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:administration-generale-et-territoriale-de-l-etat programme:p354 titre:t6 unite:euro
+p037-t515	0	6	197679479		action:p354-01 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:administration-generale-et-territoriale-de-l-etat programme:p354 unite:euro
+p037-t515	1	2	203918503		action:p354-01 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:administration-generale-et-territoriale-de-l-etat programme:p354 titre:t2 unite:euro
+p037-t515	1	3	0		action:p354-01 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:administration-generale-et-territoriale-de-l-etat programme:p354 titre:t3 unite:euro
+p037-t515	1	4	0		action:p354-01 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:administration-generale-et-territoriale-de-l-etat programme:p354 titre:t5 unite:euro
+p037-t515	1	5	0		action:p354-01 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:administration-generale-et-territoriale-de-l-etat programme:p354 titre:t6 unite:euro
+p037-t515	1	6	203918503		action:p354-01 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:administration-generale-et-territoriale-de-l-etat programme:p354 unite:euro
+p037-t515	2	2	468150637		action:p354-02 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:administration-generale-et-territoriale-de-l-etat programme:p354 titre:t2 unite:euro
+p037-t515	2	3	3795509		action:p354-02 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:administration-generale-et-territoriale-de-l-etat programme:p354 titre:t3 unite:euro
+p037-t515	2	4	0		action:p354-02 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:administration-generale-et-territoriale-de-l-etat programme:p354 titre:t5 unite:euro
+p037-t515	2	5	0		action:p354-02 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:administration-generale-et-territoriale-de-l-etat programme:p354 titre:t6 unite:euro
+p037-t515	2	6	471946146		action:p354-02 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:administration-generale-et-territoriale-de-l-etat programme:p354 unite:euro
+p037-t515	3	2	499474368		action:p354-02 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:administration-generale-et-territoriale-de-l-etat programme:p354 titre:t2 unite:euro
+p037-t515	3	3	3795509		action:p354-02 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:administration-generale-et-territoriale-de-l-etat programme:p354 titre:t3 unite:euro
+p037-t515	3	4	0		action:p354-02 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:administration-generale-et-territoriale-de-l-etat programme:p354 titre:t5 unite:euro
+p037-t515	3	5	0		action:p354-02 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:administration-generale-et-territoriale-de-l-etat programme:p354 titre:t6 unite:euro
+p037-t515	3	6	503269877		action:p354-02 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:administration-generale-et-territoriale-de-l-etat programme:p354 unite:euro
+p037-t515	4	2	146187527		action:p354-03 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:administration-generale-et-territoriale-de-l-etat programme:p354 titre:t2 unite:euro
+p037-t515	4	3	0		action:p354-03 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:administration-generale-et-territoriale-de-l-etat programme:p354 titre:t3 unite:euro
+p037-t515	4	4	0		action:p354-03 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:administration-generale-et-territoriale-de-l-etat programme:p354 titre:t5 unite:euro
+p037-t515	4	5	0		action:p354-03 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:administration-generale-et-territoriale-de-l-etat programme:p354 titre:t6 unite:euro
+p037-t515	4	6	146187527		action:p354-03 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:administration-generale-et-territoriale-de-l-etat programme:p354 unite:euro
+p037-t515	5	2	150154832		action:p354-03 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:administration-generale-et-territoriale-de-l-etat programme:p354 titre:t2 unite:euro
+p037-t515	5	3	0		action:p354-03 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:administration-generale-et-territoriale-de-l-etat programme:p354 titre:t3 unite:euro
+p037-t515	5	4	0		action:p354-03 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:administration-generale-et-territoriale-de-l-etat programme:p354 titre:t5 unite:euro
+p037-t515	5	5	0		action:p354-03 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:administration-generale-et-territoriale-de-l-etat programme:p354 titre:t6 unite:euro
+p037-t515	5	6	150154832		action:p354-03 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:administration-generale-et-territoriale-de-l-etat programme:p354 unite:euro
+p037-t515	6	2	802921292		action:p354-04 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:administration-generale-et-territoriale-de-l-etat programme:p354 titre:t2 unite:euro
+p037-t515	6	3	0		action:p354-04 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:administration-generale-et-territoriale-de-l-etat programme:p354 titre:t3 unite:euro
+p037-t515	6	4	0		action:p354-04 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:administration-generale-et-territoriale-de-l-etat programme:p354 titre:t5 unite:euro
+p037-t515	6	5	0		action:p354-04 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:administration-generale-et-territoriale-de-l-etat programme:p354 titre:t6 unite:euro
+p037-t515	6	6	802921292		action:p354-04 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:administration-generale-et-territoriale-de-l-etat programme:p354 unite:euro
+p037-t515	7	2	833604839		action:p354-04 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:administration-generale-et-territoriale-de-l-etat programme:p354 titre:t2 unite:euro
+p037-t515	7	3	0		action:p354-04 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:administration-generale-et-territoriale-de-l-etat programme:p354 titre:t3 unite:euro
+p037-t515	7	4	0		action:p354-04 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:administration-generale-et-territoriale-de-l-etat programme:p354 titre:t5 unite:euro
+p037-t515	7	5	0		action:p354-04 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:administration-generale-et-territoriale-de-l-etat programme:p354 titre:t6 unite:euro
+p037-t515	7	6	833604839		action:p354-04 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:administration-generale-et-territoriale-de-l-etat programme:p354 unite:euro
+p037-t515	8	2	460533836		action:p354-05 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:administration-generale-et-territoriale-de-l-etat programme:p354 titre:t2 unite:euro
+p037-t515	8	3	202026398		action:p354-05 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:administration-generale-et-territoriale-de-l-etat programme:p354 titre:t3 unite:euro
+p037-t515	8	4	22245318		action:p354-05 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:administration-generale-et-territoriale-de-l-etat programme:p354 titre:t5 unite:euro
+p037-t515	8	5	0		action:p354-05 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:administration-generale-et-territoriale-de-l-etat programme:p354 titre:t6 unite:euro
+p037-t515	8	6	684805552		action:p354-05 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:administration-generale-et-territoriale-de-l-etat programme:p354 unite:euro
+p037-t515	9	2	473760592		action:p354-05 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:administration-generale-et-territoriale-de-l-etat programme:p354 titre:t2 unite:euro
+p037-t515	9	3	207127621		action:p354-05 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:administration-generale-et-territoriale-de-l-etat programme:p354 titre:t3 unite:euro
+p037-t515	9	4	28245318		action:p354-05 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:administration-generale-et-territoriale-de-l-etat programme:p354 titre:t5 unite:euro
+p037-t515	9	5	0		action:p354-05 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:administration-generale-et-territoriale-de-l-etat programme:p354 titre:t6 unite:euro
+p037-t515	9	6	709133531		action:p354-05 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:administration-generale-et-territoriale-de-l-etat programme:p354 unite:euro
+p037-t515	10	2	0		action:p354-06 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:administration-generale-et-territoriale-de-l-etat programme:p354 titre:t2 unite:euro
+p037-t515	10	3	290146076		action:p354-06 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:administration-generale-et-territoriale-de-l-etat programme:p354 titre:t3 unite:euro
+p037-t515	10	4	64772233		action:p354-06 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:administration-generale-et-territoriale-de-l-etat programme:p354 titre:t5 unite:euro
+p037-t515	10	5	0		action:p354-06 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:administration-generale-et-territoriale-de-l-etat programme:p354 titre:t6 unite:euro
+p037-t515	10	6	354918309		action:p354-06 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:administration-generale-et-territoriale-de-l-etat programme:p354 unite:euro
+p037-t515	11	2	0		action:p354-06 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:administration-generale-et-territoriale-de-l-etat programme:p354 titre:t2 unite:euro
+p037-t515	11	3	284146076		action:p354-06 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:administration-generale-et-territoriale-de-l-etat programme:p354 titre:t3 unite:euro
+p037-t515	11	4	70772233		action:p354-06 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:administration-generale-et-territoriale-de-l-etat programme:p354 titre:t5 unite:euro
+p037-t515	11	5	0		action:p354-06 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:administration-generale-et-territoriale-de-l-etat programme:p354 titre:t6 unite:euro
+p037-t515	11	6	354918309		action:p354-06 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:administration-generale-et-territoriale-de-l-etat programme:p354 unite:euro
+p037-t515	12	2	2075472771		budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:administration-generale-et-territoriale-de-l-etat programme:p354 titre:t2 unite:euro
+p037-t515	12	3	495967983		budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:administration-generale-et-territoriale-de-l-etat programme:p354 titre:t3 unite:euro
+p037-t515	12	4	87017551		budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:administration-generale-et-territoriale-de-l-etat programme:p354 titre:t5 unite:euro
+p037-t515	12	5	0		budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:administration-generale-et-territoriale-de-l-etat programme:p354 titre:t6 unite:euro
+p037-t515	12	6	2658458305		budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:administration-generale-et-territoriale-de-l-etat programme:p354 unite:euro
+p037-t515	13	2	2160913134		budget:budget-general etape:plf exercice:2026 grandeur:cp mission:administration-generale-et-territoriale-de-l-etat programme:p354 titre:t2 unite:euro
+p037-t515	13	3	495069206		budget:budget-general etape:plf exercice:2026 grandeur:cp mission:administration-generale-et-territoriale-de-l-etat programme:p354 titre:t3 unite:euro
+p037-t515	13	4	99017551		budget:budget-general etape:plf exercice:2026 grandeur:cp mission:administration-generale-et-territoriale-de-l-etat programme:p354 titre:t5 unite:euro
+p037-t515	13	5	0		budget:budget-general etape:plf exercice:2026 grandeur:cp mission:administration-generale-et-territoriale-de-l-etat programme:p354 titre:t6 unite:euro
+p037-t515	13	6	2754999891		budget:budget-general etape:plf exercice:2026 grandeur:cp mission:administration-generale-et-territoriale-de-l-etat programme:p354 unite:euro
+p040-t254	0	1	203918503		action:p354-01 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:administration-generale-et-territoriale-de-l-etat programme:p354 titre:t2 unite:euro
+p040-t254	0	2	0		action:p354-01 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:administration-generale-et-territoriale-de-l-etat programme:p354 titre:hors-t2 unite:euro
+p040-t254	0	3	203918503		action:p354-01 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:administration-generale-et-territoriale-de-l-etat programme:p354 unite:euro
+p040-t254	0	4	203918503		action:p354-01 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:administration-generale-et-territoriale-de-l-etat programme:p354 titre:t2 unite:euro
+p040-t254	0	5	0		action:p354-01 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:administration-generale-et-territoriale-de-l-etat programme:p354 titre:hors-t2 unite:euro
+p040-t254	0	6	203918503		action:p354-01 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:administration-generale-et-territoriale-de-l-etat programme:p354 unite:euro
+p040-t254	1	1	499474368		action:p354-02 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:administration-generale-et-territoriale-de-l-etat programme:p354 titre:t2 unite:euro
+p040-t254	1	2	3795509		action:p354-02 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:administration-generale-et-territoriale-de-l-etat programme:p354 titre:hors-t2 unite:euro
+p040-t254	1	3	503269877		action:p354-02 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:administration-generale-et-territoriale-de-l-etat programme:p354 unite:euro
+p040-t254	1	4	499474368		action:p354-02 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:administration-generale-et-territoriale-de-l-etat programme:p354 titre:t2 unite:euro
+p040-t254	1	5	3795509		action:p354-02 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:administration-generale-et-territoriale-de-l-etat programme:p354 titre:hors-t2 unite:euro
+p040-t254	1	6	503269877		action:p354-02 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:administration-generale-et-territoriale-de-l-etat programme:p354 unite:euro
+p040-t254	2	1	150154832		action:p354-03 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:administration-generale-et-territoriale-de-l-etat programme:p354 titre:t2 unite:euro
+p040-t254	2	2	0		action:p354-03 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:administration-generale-et-territoriale-de-l-etat programme:p354 titre:hors-t2 unite:euro
+p040-t254	2	3	150154832		action:p354-03 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:administration-generale-et-territoriale-de-l-etat programme:p354 unite:euro
+p040-t254	2	4	150154832		action:p354-03 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:administration-generale-et-territoriale-de-l-etat programme:p354 titre:t2 unite:euro
+p040-t254	2	5	0		action:p354-03 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:administration-generale-et-territoriale-de-l-etat programme:p354 titre:hors-t2 unite:euro
+p040-t254	2	6	150154832		action:p354-03 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:administration-generale-et-territoriale-de-l-etat programme:p354 unite:euro
+p040-t254	3	1	833604839		action:p354-04 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:administration-generale-et-territoriale-de-l-etat programme:p354 titre:t2 unite:euro
+p040-t254	3	2	0		action:p354-04 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:administration-generale-et-territoriale-de-l-etat programme:p354 titre:hors-t2 unite:euro
+p040-t254	3	3	833604839		action:p354-04 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:administration-generale-et-territoriale-de-l-etat programme:p354 unite:euro
+p040-t254	3	4	833604839		action:p354-04 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:administration-generale-et-territoriale-de-l-etat programme:p354 titre:t2 unite:euro
+p040-t254	3	5	0		action:p354-04 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:administration-generale-et-territoriale-de-l-etat programme:p354 titre:hors-t2 unite:euro
+p040-t254	3	6	833604839		action:p354-04 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:administration-generale-et-territoriale-de-l-etat programme:p354 unite:euro
+p040-t254	4	1	473760592		action:p354-05 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:administration-generale-et-territoriale-de-l-etat programme:p354 titre:t2 unite:euro
+p040-t254	4	2	245918068		action:p354-05 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:administration-generale-et-territoriale-de-l-etat programme:p354 titre:hors-t2 unite:euro
+p040-t254	4	3	719678660		action:p354-05 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:administration-generale-et-territoriale-de-l-etat programme:p354 unite:euro
+p040-t254	4	4	473760592		action:p354-05 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:administration-generale-et-territoriale-de-l-etat programme:p354 titre:t2 unite:euro
+p040-t254	4	5	235372939		action:p354-05 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:administration-generale-et-territoriale-de-l-etat programme:p354 titre:hors-t2 unite:euro
+p040-t254	4	6	709133531		action:p354-05 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:administration-generale-et-territoriale-de-l-etat programme:p354 unite:euro
+p040-t254	5	1	0		action:p354-06 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:administration-generale-et-territoriale-de-l-etat programme:p354 titre:t2 unite:euro
+p040-t254	5	2	394947014		action:p354-06 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:administration-generale-et-territoriale-de-l-etat programme:p354 titre:hors-t2 unite:euro
+p040-t254	5	3	394947014		action:p354-06 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:administration-generale-et-territoriale-de-l-etat programme:p354 unite:euro
+p040-t254	5	4	0		action:p354-06 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:administration-generale-et-territoriale-de-l-etat programme:p354 titre:t2 unite:euro
+p040-t254	5	5	354918309		action:p354-06 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:administration-generale-et-territoriale-de-l-etat programme:p354 titre:hors-t2 unite:euro
+p040-t254	5	6	354918309		action:p354-06 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:administration-generale-et-territoriale-de-l-etat programme:p354 unite:euro
+p040-t254	6	1	2160913134		budget:budget-general etape:plf exercice:2026 grandeur:ae mission:administration-generale-et-territoriale-de-l-etat programme:p354 titre:t2 unite:euro
+p040-t254	6	2	644660591		budget:budget-general etape:plf exercice:2026 grandeur:ae mission:administration-generale-et-territoriale-de-l-etat programme:p354 titre:hors-t2 unite:euro
+p040-t254	6	3	2805573725		budget:budget-general etape:plf exercice:2026 grandeur:ae mission:administration-generale-et-territoriale-de-l-etat programme:p354 unite:euro
+p040-t254	6	4	2160913134		budget:budget-general etape:plf exercice:2026 grandeur:cp mission:administration-generale-et-territoriale-de-l-etat programme:p354 titre:t2 unite:euro
+p040-t254	6	5	594086757		budget:budget-general etape:plf exercice:2026 grandeur:cp mission:administration-generale-et-territoriale-de-l-etat programme:p354 titre:hors-t2 unite:euro
+p040-t254	6	6	2754999891		budget:budget-general etape:plf exercice:2026 grandeur:cp mission:administration-generale-et-territoriale-de-l-etat programme:p354 unite:euro
+p076-t267	0	2	0		action:p232-01 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:administration-generale-et-territoriale-de-l-etat programme:p232 titre:t2 unite:euro
+p076-t267	0	3	0		action:p232-01 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:administration-generale-et-territoriale-de-l-etat programme:p232 titre:t3 unite:euro
+p076-t267	0	4	68670672		action:p232-01 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:administration-generale-et-territoriale-de-l-etat programme:p232 titre:t6 unite:euro
+p076-t267	0	5	68670672		action:p232-01 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:administration-generale-et-territoriale-de-l-etat programme:p232 unite:euro
+p076-t267	1	2	0		action:p232-01 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:administration-generale-et-territoriale-de-l-etat programme:p232 titre:t2 unite:euro
+p076-t267	1	3	0		action:p232-01 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:administration-generale-et-territoriale-de-l-etat programme:p232 titre:t3 unite:euro
+p076-t267	1	4	68670672		action:p232-01 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:administration-generale-et-territoriale-de-l-etat programme:p232 titre:t6 unite:euro
+p076-t267	1	5	68670672		action:p232-01 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:administration-generale-et-territoriale-de-l-etat programme:p232 unite:euro
+p076-t267	2	2	223172		action:p232-02 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:administration-generale-et-territoriale-de-l-etat programme:p232 titre:t2 unite:euro
+p076-t267	2	3	21637586		action:p232-02 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:administration-generale-et-territoriale-de-l-etat programme:p232 titre:t3 unite:euro
+p076-t267	2	4	450000		action:p232-02 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:administration-generale-et-territoriale-de-l-etat programme:p232 titre:t6 unite:euro
+p076-t267	2	5	22310758		action:p232-02 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:administration-generale-et-territoriale-de-l-etat programme:p232 unite:euro
+p076-t267	3	2	9470343		action:p232-02 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:administration-generale-et-territoriale-de-l-etat programme:p232 titre:t2 unite:euro
+p076-t267	3	3	200940328		action:p232-02 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:administration-generale-et-territoriale-de-l-etat programme:p232 titre:t3 unite:euro
+p076-t267	3	4	11263576		action:p232-02 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:administration-generale-et-territoriale-de-l-etat programme:p232 titre:t6 unite:euro
+p076-t267	3	5	221674247		action:p232-02 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:administration-generale-et-territoriale-de-l-etat programme:p232 unite:euro
+p076-t267	4	2	5120000		action:p232-03 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:administration-generale-et-territoriale-de-l-etat programme:p232 titre:t2 unite:euro
+p076-t267	4	3	2221298		action:p232-03 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:administration-generale-et-territoriale-de-l-etat programme:p232 titre:t3 unite:euro
+p076-t267	4	4	0		action:p232-03 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:administration-generale-et-territoriale-de-l-etat programme:p232 titre:t6 unite:euro
+p076-t267	4	5	7341298		action:p232-03 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:administration-generale-et-territoriale-de-l-etat programme:p232 unite:euro
+p076-t267	5	2	5752600		action:p232-03 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:administration-generale-et-territoriale-de-l-etat programme:p232 titre:t2 unite:euro
+p076-t267	5	3	3464107		action:p232-03 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:administration-generale-et-territoriale-de-l-etat programme:p232 titre:t3 unite:euro
+p076-t267	5	4	0		action:p232-03 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:administration-generale-et-territoriale-de-l-etat programme:p232 titre:t6 unite:euro
+p076-t267	5	5	9216707		action:p232-03 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:administration-generale-et-territoriale-de-l-etat programme:p232 unite:euro
+p076-t267	6	2	5343172		budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:administration-generale-et-territoriale-de-l-etat programme:p232 titre:t2 unite:euro
+p076-t267	6	3	23858884		budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:administration-generale-et-territoriale-de-l-etat programme:p232 titre:t3 unite:euro
+p076-t267	6	4	69120672		budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:administration-generale-et-territoriale-de-l-etat programme:p232 titre:t6 unite:euro
+p076-t267	6	5	98322728		budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:administration-generale-et-territoriale-de-l-etat programme:p232 unite:euro
+p076-t267	7	2	15222943		budget:budget-general etape:plf exercice:2026 grandeur:ae mission:administration-generale-et-territoriale-de-l-etat programme:p232 titre:t2 unite:euro
+p076-t267	7	3	204404435		budget:budget-general etape:plf exercice:2026 grandeur:ae mission:administration-generale-et-territoriale-de-l-etat programme:p232 titre:t3 unite:euro
+p076-t267	7	4	79934248		budget:budget-general etape:plf exercice:2026 grandeur:ae mission:administration-generale-et-territoriale-de-l-etat programme:p232 titre:t6 unite:euro
+p076-t267	7	5	299561626		budget:budget-general etape:plf exercice:2026 grandeur:ae mission:administration-generale-et-territoriale-de-l-etat programme:p232 unite:euro
+p076-t441	0	2	0		action:p232-01 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:administration-generale-et-territoriale-de-l-etat programme:p232 titre:t2 unite:euro
+p076-t441	0	3	0		action:p232-01 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:administration-generale-et-territoriale-de-l-etat programme:p232 titre:t3 unite:euro
+p076-t441	0	4	68670672		action:p232-01 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:administration-generale-et-territoriale-de-l-etat programme:p232 titre:t6 unite:euro
+p076-t441	0	5	68670672		action:p232-01 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:administration-generale-et-territoriale-de-l-etat programme:p232 unite:euro
+p076-t441	1	2	0		action:p232-01 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:administration-generale-et-territoriale-de-l-etat programme:p232 titre:t2 unite:euro
+p076-t441	1	3	0		action:p232-01 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:administration-generale-et-territoriale-de-l-etat programme:p232 titre:t3 unite:euro
+p076-t441	1	4	68670672		action:p232-01 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:administration-generale-et-territoriale-de-l-etat programme:p232 titre:t6 unite:euro
+p076-t441	1	5	68670672		action:p232-01 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:administration-generale-et-territoriale-de-l-etat programme:p232 unite:euro
+p076-t441	2	2	223172		action:p232-02 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:administration-generale-et-territoriale-de-l-etat programme:p232 titre:t2 unite:euro
+p076-t441	2	3	22381958		action:p232-02 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:administration-generale-et-territoriale-de-l-etat programme:p232 titre:t3 unite:euro
+p076-t441	2	4	450000		action:p232-02 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:administration-generale-et-territoriale-de-l-etat programme:p232 titre:t6 unite:euro
+p076-t441	2	5	23055130		action:p232-02 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:administration-generale-et-territoriale-de-l-etat programme:p232 unite:euro
+p076-t441	3	2	9470343		action:p232-02 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:administration-generale-et-territoriale-de-l-etat programme:p232 titre:t2 unite:euro
+p076-t441	3	3	200905689		action:p232-02 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:administration-generale-et-territoriale-de-l-etat programme:p232 titre:t3 unite:euro
+p076-t441	3	4	11263576		action:p232-02 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:administration-generale-et-territoriale-de-l-etat programme:p232 titre:t6 unite:euro
+p076-t441	3	5	221639608		action:p232-02 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:administration-generale-et-territoriale-de-l-etat programme:p232 unite:euro
+p076-t441	4	2	5120000		action:p232-03 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:administration-generale-et-territoriale-de-l-etat programme:p232 titre:t2 unite:euro
+p076-t441	4	3	3396618		action:p232-03 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:administration-generale-et-territoriale-de-l-etat programme:p232 titre:t3 unite:euro
+p076-t441	4	4	0		action:p232-03 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:administration-generale-et-territoriale-de-l-etat programme:p232 titre:t6 unite:euro
+p076-t441	4	5	8516618		action:p232-03 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:administration-generale-et-territoriale-de-l-etat programme:p232 unite:euro
+p076-t441	5	2	5752600		action:p232-03 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:administration-generale-et-territoriale-de-l-etat programme:p232 titre:t2 unite:euro
+p076-t441	5	3	4862140		action:p232-03 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:administration-generale-et-territoriale-de-l-etat programme:p232 titre:t3 unite:euro
+p076-t441	5	4	0		action:p232-03 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:administration-generale-et-territoriale-de-l-etat programme:p232 titre:t6 unite:euro
+p076-t441	5	5	10614740		action:p232-03 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:administration-generale-et-territoriale-de-l-etat programme:p232 unite:euro
+p076-t441	6	2	5343172		budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:administration-generale-et-territoriale-de-l-etat programme:p232 titre:t2 unite:euro
+p076-t441	6	3	25778576		budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:administration-generale-et-territoriale-de-l-etat programme:p232 titre:t3 unite:euro
+p076-t441	6	4	69120672		budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:administration-generale-et-territoriale-de-l-etat programme:p232 titre:t6 unite:euro
+p076-t441	6	5	100242420		budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:administration-generale-et-territoriale-de-l-etat programme:p232 unite:euro
+p076-t441	7	2	15222943		budget:budget-general etape:plf exercice:2026 grandeur:cp mission:administration-generale-et-territoriale-de-l-etat programme:p232 titre:t2 unite:euro
+p076-t441	7	3	205767829		budget:budget-general etape:plf exercice:2026 grandeur:cp mission:administration-generale-et-territoriale-de-l-etat programme:p232 titre:t3 unite:euro
+p076-t441	7	4	79934248		budget:budget-general etape:plf exercice:2026 grandeur:cp mission:administration-generale-et-territoriale-de-l-etat programme:p232 titre:t6 unite:euro
+p076-t441	7	5	300925020		budget:budget-general etape:plf exercice:2026 grandeur:cp mission:administration-generale-et-territoriale-de-l-etat programme:p232 unite:euro
+p078-t254	0	1	0		action:p232-01 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:administration-generale-et-territoriale-de-l-etat programme:p232 titre:t2 unite:euro
+p078-t254	0	2	68670672		action:p232-01 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:administration-generale-et-territoriale-de-l-etat programme:p232 titre:hors-t2 unite:euro
+p078-t254	0	3	68670672		action:p232-01 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:administration-generale-et-territoriale-de-l-etat programme:p232 unite:euro
+p078-t254	0	4	0		action:p232-01 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:administration-generale-et-territoriale-de-l-etat programme:p232 titre:t2 unite:euro
+p078-t254	0	5	68670672		action:p232-01 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:administration-generale-et-territoriale-de-l-etat programme:p232 titre:hors-t2 unite:euro
+p078-t254	0	6	68670672		action:p232-01 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:administration-generale-et-territoriale-de-l-etat programme:p232 unite:euro
+p078-t254	1	1	9470343		action:p232-02 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:administration-generale-et-territoriale-de-l-etat programme:p232 titre:t2 unite:euro
+p078-t254	1	2	212203904		action:p232-02 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:administration-generale-et-territoriale-de-l-etat programme:p232 titre:hors-t2 unite:euro
+p078-t254	1	3	221674247		action:p232-02 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:administration-generale-et-territoriale-de-l-etat programme:p232 unite:euro
+p078-t254	1	4	9470343		action:p232-02 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:administration-generale-et-territoriale-de-l-etat programme:p232 titre:t2 unite:euro
+p078-t254	1	5	212169265		action:p232-02 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:administration-generale-et-territoriale-de-l-etat programme:p232 titre:hors-t2 unite:euro
+p078-t254	1	6	221639608		action:p232-02 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:administration-generale-et-territoriale-de-l-etat programme:p232 unite:euro
+p078-t254	2	1	5752600		action:p232-03 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:administration-generale-et-territoriale-de-l-etat programme:p232 titre:t2 unite:euro
+p078-t254	2	2	3464107		action:p232-03 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:administration-generale-et-territoriale-de-l-etat programme:p232 titre:hors-t2 unite:euro
+p078-t254	2	3	9216707		action:p232-03 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:administration-generale-et-territoriale-de-l-etat programme:p232 unite:euro
+p078-t254	2	4	5752600		action:p232-03 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:administration-generale-et-territoriale-de-l-etat programme:p232 titre:t2 unite:euro
+p078-t254	2	5	4862140		action:p232-03 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:administration-generale-et-territoriale-de-l-etat programme:p232 titre:hors-t2 unite:euro
+p078-t254	2	6	10614740		action:p232-03 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:administration-generale-et-territoriale-de-l-etat programme:p232 unite:euro
+p078-t254	3	1	15222943		budget:budget-general etape:plf exercice:2026 grandeur:ae mission:administration-generale-et-territoriale-de-l-etat programme:p232 titre:t2 unite:euro
+p078-t254	3	2	284338683		budget:budget-general etape:plf exercice:2026 grandeur:ae mission:administration-generale-et-territoriale-de-l-etat programme:p232 titre:hors-t2 unite:euro
+p078-t254	3	3	299561626		budget:budget-general etape:plf exercice:2026 grandeur:ae mission:administration-generale-et-territoriale-de-l-etat programme:p232 unite:euro
+p078-t254	3	4	15222943		budget:budget-general etape:plf exercice:2026 grandeur:cp mission:administration-generale-et-territoriale-de-l-etat programme:p232 titre:t2 unite:euro
+p078-t254	3	5	285702077		budget:budget-general etape:plf exercice:2026 grandeur:cp mission:administration-generale-et-territoriale-de-l-etat programme:p232 titre:hors-t2 unite:euro
+p078-t254	3	6	300925020		budget:budget-general etape:plf exercice:2026 grandeur:cp mission:administration-generale-et-territoriale-de-l-etat programme:p232 unite:euro
+p099-t267	0	2	700216864		action:p216-01 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:administration-generale-et-territoriale-de-l-etat programme:p216 titre:t2 unite:euro
+p099-t267	0	3	56012069		action:p216-01 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:administration-generale-et-territoriale-de-l-etat programme:p216 titre:t3 unite:euro
+p099-t267	0	4	1400000		action:p216-01 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:administration-generale-et-territoriale-de-l-etat programme:p216 titre:t5 unite:euro
+p099-t267	0	5	0		action:p216-01 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:administration-generale-et-territoriale-de-l-etat programme:p216 titre:t6 unite:euro
+p099-t267	0	6	757628933		action:p216-01 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:administration-generale-et-territoriale-de-l-etat programme:p216 unite:euro
+p099-t267	1	2	719172528		action:p216-01 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:administration-generale-et-territoriale-de-l-etat programme:p216 titre:t2 unite:euro
+p099-t267	1	3	56233793		action:p216-01 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:administration-generale-et-territoriale-de-l-etat programme:p216 titre:t3 unite:euro
+p099-t267	1	4	1400000		action:p216-01 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:administration-generale-et-territoriale-de-l-etat programme:p216 titre:t5 unite:euro
+p099-t267	1	5	0		action:p216-01 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:administration-generale-et-territoriale-de-l-etat programme:p216 titre:t6 unite:euro
+p099-t267	1	6	776806321		action:p216-01 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:administration-generale-et-territoriale-de-l-etat programme:p216 unite:euro
+p099-t267	2	2	0		action:p216-03 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:administration-generale-et-territoriale-de-l-etat programme:p216 titre:t2 unite:euro
+p099-t267	2	3	244751952		action:p216-03 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:administration-generale-et-territoriale-de-l-etat programme:p216 titre:t3 unite:euro
+p099-t267	2	4	220121166		action:p216-03 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:administration-generale-et-territoriale-de-l-etat programme:p216 titre:t5 unite:euro
+p099-t267	2	5	0		action:p216-03 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:administration-generale-et-territoriale-de-l-etat programme:p216 titre:t6 unite:euro
+p099-t267	2	6	464873118		action:p216-03 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:administration-generale-et-territoriale-de-l-etat programme:p216 unite:euro
+p099-t267	3	2	0		action:p216-03 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:administration-generale-et-territoriale-de-l-etat programme:p216 titre:t2 unite:euro
+p099-t267	3	3	185326591		action:p216-03 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:administration-generale-et-territoriale-de-l-etat programme:p216 titre:t3 unite:euro
+p099-t267	3	4	290414777		action:p216-03 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:administration-generale-et-territoriale-de-l-etat programme:p216 titre:t5 unite:euro
+p099-t267	3	5	0		action:p216-03 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:administration-generale-et-territoriale-de-l-etat programme:p216 titre:t6 unite:euro
+p099-t267	3	6	475741368		action:p216-03 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:administration-generale-et-territoriale-de-l-etat programme:p216 unite:euro
+p099-t267	4	2	0		action:p216-04 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:administration-generale-et-territoriale-de-l-etat programme:p216 titre:t2 unite:euro
+p099-t267	4	3	79531877		action:p216-04 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:administration-generale-et-territoriale-de-l-etat programme:p216 titre:t3 unite:euro
+p099-t267	4	4	0		action:p216-04 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:administration-generale-et-territoriale-de-l-etat programme:p216 titre:t5 unite:euro
+p099-t267	4	5	0		action:p216-04 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:administration-generale-et-territoriale-de-l-etat programme:p216 titre:t6 unite:euro
+p099-t267	4	6	79531877		action:p216-04 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:administration-generale-et-territoriale-de-l-etat programme:p216 unite:euro
+p099-t267	5	2	0		action:p216-04 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:administration-generale-et-territoriale-de-l-etat programme:p216 titre:t2 unite:euro
+p099-t267	5	3	90648440		action:p216-04 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:administration-generale-et-territoriale-de-l-etat programme:p216 titre:t3 unite:euro
+p099-t267	5	4	0		action:p216-04 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:administration-generale-et-territoriale-de-l-etat programme:p216 titre:t5 unite:euro
+p099-t267	5	5	0		action:p216-04 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:administration-generale-et-territoriale-de-l-etat programme:p216 titre:t6 unite:euro
+p099-t267	5	6	90648440		action:p216-04 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:administration-generale-et-territoriale-de-l-etat programme:p216 unite:euro
+p099-t267	6	2	0		action:p216-05 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:administration-generale-et-territoriale-de-l-etat programme:p216 titre:t2 unite:euro
+p099-t267	6	3	118407823		action:p216-05 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:administration-generale-et-territoriale-de-l-etat programme:p216 titre:t3 unite:euro
+p099-t267	6	4	91321798		action:p216-05 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:administration-generale-et-territoriale-de-l-etat programme:p216 titre:t5 unite:euro
+p099-t267	6	5	0		action:p216-05 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:administration-generale-et-territoriale-de-l-etat programme:p216 titre:t6 unite:euro
+p099-t267	6	6	209729621		action:p216-05 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:administration-generale-et-territoriale-de-l-etat programme:p216 unite:euro
+p099-t267	7	2	0		action:p216-05 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:administration-generale-et-territoriale-de-l-etat programme:p216 titre:t2 unite:euro
+p099-t267	7	3	160702252		action:p216-05 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:administration-generale-et-territoriale-de-l-etat programme:p216 titre:t3 unite:euro
+p099-t267	7	4	82582726		action:p216-05 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:administration-generale-et-territoriale-de-l-etat programme:p216 titre:t5 unite:euro
+p099-t267	7	5	0		action:p216-05 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:administration-generale-et-territoriale-de-l-etat programme:p216 titre:t6 unite:euro
+p099-t267	7	6	243284978		action:p216-05 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:administration-generale-et-territoriale-de-l-etat programme:p216 unite:euro
+p099-t267	8	2	0		action:p216-06 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:administration-generale-et-territoriale-de-l-etat programme:p216 titre:t2 unite:euro
+p099-t267	8	3	73549186		action:p216-06 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:administration-generale-et-territoriale-de-l-etat programme:p216 titre:t3 unite:euro
+p099-t267	8	4	0		action:p216-06 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:administration-generale-et-territoriale-de-l-etat programme:p216 titre:t5 unite:euro
+p099-t267	8	5	0		action:p216-06 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:administration-generale-et-territoriale-de-l-etat programme:p216 titre:t6 unite:euro
+p099-t267	8	6	73549186		action:p216-06 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:administration-generale-et-territoriale-de-l-etat programme:p216 unite:euro
+p099-t267	9	2	0		action:p216-06 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:administration-generale-et-territoriale-de-l-etat programme:p216 titre:t2 unite:euro
+p099-t267	9	3	85149187		action:p216-06 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:administration-generale-et-territoriale-de-l-etat programme:p216 titre:t3 unite:euro
+p099-t267	9	4	0		action:p216-06 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:administration-generale-et-territoriale-de-l-etat programme:p216 titre:t5 unite:euro
+p099-t267	9	5	0		action:p216-06 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:administration-generale-et-territoriale-de-l-etat programme:p216 titre:t6 unite:euro
+p099-t267	9	6	85149187		action:p216-06 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:administration-generale-et-territoriale-de-l-etat programme:p216 unite:euro
+p099-t267	10	2	0		action:p216-07 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:administration-generale-et-territoriale-de-l-etat programme:p216 titre:t2 unite:euro
+p099-t267	10	3	0		action:p216-07 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:administration-generale-et-territoriale-de-l-etat programme:p216 titre:t3 unite:euro
+p099-t267	10	4	0		action:p216-07 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:administration-generale-et-territoriale-de-l-etat programme:p216 titre:t5 unite:euro
+p099-t267	10	5	2109848		action:p216-07 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:administration-generale-et-territoriale-de-l-etat programme:p216 titre:t6 unite:euro
+p099-t267	10	6	2109848		action:p216-07 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:administration-generale-et-territoriale-de-l-etat programme:p216 unite:euro
+p099-t267	11	2	0		action:p216-07 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:administration-generale-et-territoriale-de-l-etat programme:p216 titre:t2 unite:euro
+p099-t267	11	3	0		action:p216-07 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:administration-generale-et-territoriale-de-l-etat programme:p216 titre:t3 unite:euro
+p099-t267	11	4	0		action:p216-07 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:administration-generale-et-territoriale-de-l-etat programme:p216 titre:t5 unite:euro
+p099-t267	11	5	6699542		action:p216-07 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:administration-generale-et-territoriale-de-l-etat programme:p216 titre:t6 unite:euro
+p099-t267	11	6	6699542		action:p216-07 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:administration-generale-et-territoriale-de-l-etat programme:p216 unite:euro
+p099-t267	12	2	45104411		action:p216-08 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:administration-generale-et-territoriale-de-l-etat programme:p216 titre:t2 unite:euro
+p099-t267	12	3	0		action:p216-08 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:administration-generale-et-territoriale-de-l-etat programme:p216 titre:t3 unite:euro
+p099-t267	12	4	0		action:p216-08 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:administration-generale-et-territoriale-de-l-etat programme:p216 titre:t5 unite:euro
+p099-t267	12	5	0		action:p216-08 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:administration-generale-et-territoriale-de-l-etat programme:p216 titre:t6 unite:euro
+p099-t267	12	6	45104411		action:p216-08 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:administration-generale-et-territoriale-de-l-etat programme:p216 unite:euro
+p099-t267	13	2	45005628		action:p216-08 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:administration-generale-et-territoriale-de-l-etat programme:p216 titre:t2 unite:euro
+p099-t267	13	3	0		action:p216-08 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:administration-generale-et-territoriale-de-l-etat programme:p216 titre:t3 unite:euro
+p099-t267	13	4	0		action:p216-08 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:administration-generale-et-territoriale-de-l-etat programme:p216 titre:t5 unite:euro
+p099-t267	13	5	0		action:p216-08 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:administration-generale-et-territoriale-de-l-etat programme:p216 titre:t6 unite:euro
+p099-t267	13	6	45005628		action:p216-08 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:administration-generale-et-territoriale-de-l-etat programme:p216 unite:euro
+p099-t267	14	2	131987750		action:p216-09 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:administration-generale-et-territoriale-de-l-etat programme:p216 titre:t2 unite:euro
+p099-t267	14	3	0		action:p216-09 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:administration-generale-et-territoriale-de-l-etat programme:p216 titre:t3 unite:euro
+p099-t267	14	4	0		action:p216-09 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:administration-generale-et-territoriale-de-l-etat programme:p216 titre:t5 unite:euro
+p099-t267	14	5	0		action:p216-09 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:administration-generale-et-territoriale-de-l-etat programme:p216 titre:t6 unite:euro
+p099-t267	14	6	131987750		action:p216-09 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:administration-generale-et-territoriale-de-l-etat programme:p216 unite:euro
+p099-t267	15	2	133126769		action:p216-09 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:administration-generale-et-territoriale-de-l-etat programme:p216 titre:t2 unite:euro
+p099-t267	15	3	0		action:p216-09 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:administration-generale-et-territoriale-de-l-etat programme:p216 titre:t3 unite:euro
+p099-t267	15	4	0		action:p216-09 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:administration-generale-et-territoriale-de-l-etat programme:p216 titre:t5 unite:euro
+p099-t267	15	5	0		action:p216-09 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:administration-generale-et-territoriale-de-l-etat programme:p216 titre:t6 unite:euro
+p099-t267	15	6	133126769		action:p216-09 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:administration-generale-et-territoriale-de-l-etat programme:p216 unite:euro
+p099-t267	16	2	0		action:p216-10 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:administration-generale-et-territoriale-de-l-etat programme:p216 titre:t2 unite:euro
+p099-t267	16	3	350080		action:p216-10 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:administration-generale-et-territoriale-de-l-etat programme:p216 titre:t3 unite:euro
+p099-t267	16	4	0		action:p216-10 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:administration-generale-et-territoriale-de-l-etat programme:p216 titre:t5 unite:euro
+p099-t267	16	5	62062810		action:p216-10 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:administration-generale-et-territoriale-de-l-etat programme:p216 titre:t6 unite:euro
+p099-t267	16	6	62412890		action:p216-10 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:administration-generale-et-territoriale-de-l-etat programme:p216 unite:euro
+p099-t267	17	2	0		action:p216-10 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:administration-generale-et-territoriale-de-l-etat programme:p216 titre:t2 unite:euro
+p099-t267	17	3	350080		action:p216-10 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:administration-generale-et-territoriale-de-l-etat programme:p216 titre:t3 unite:euro
+p099-t267	17	4	0		action:p216-10 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:administration-generale-et-territoriale-de-l-etat programme:p216 titre:t5 unite:euro
+p099-t267	17	5	43104153		action:p216-10 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:administration-generale-et-territoriale-de-l-etat programme:p216 titre:t6 unite:euro
+p099-t267	17	6	43454233		action:p216-10 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:administration-generale-et-territoriale-de-l-etat programme:p216 unite:euro
+p099-t267	18	2	0		action:p216-11 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:administration-generale-et-territoriale-de-l-etat programme:p216 titre:t2 unite:euro
+p099-t267	18	3	0		action:p216-11 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:administration-generale-et-territoriale-de-l-etat programme:p216 titre:t3 unite:euro
+p099-t267	18	4	0		action:p216-11 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:administration-generale-et-territoriale-de-l-etat programme:p216 titre:t5 unite:euro
+p099-t267	18	5	31956059		action:p216-11 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:administration-generale-et-territoriale-de-l-etat programme:p216 titre:t6 unite:euro
+p099-t267	18	6	31956059		action:p216-11 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:administration-generale-et-territoriale-de-l-etat programme:p216 unite:euro
+p099-t267	19	2	0		action:p216-11 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:administration-generale-et-territoriale-de-l-etat programme:p216 titre:t2 unite:euro
+p099-t267	19	3	0		action:p216-11 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:administration-generale-et-territoriale-de-l-etat programme:p216 titre:t3 unite:euro
+p099-t267	19	4	0		action:p216-11 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:administration-generale-et-territoriale-de-l-etat programme:p216 titre:t5 unite:euro
+p099-t267	19	5	26125022		action:p216-11 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:administration-generale-et-territoriale-de-l-etat programme:p216 titre:t6 unite:euro
+p099-t267	19	6	26125022		action:p216-11 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:administration-generale-et-territoriale-de-l-etat programme:p216 unite:euro
+p099-t267	20	2	877309025		budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:administration-generale-et-territoriale-de-l-etat programme:p216 titre:t2 unite:euro
+p099-t267	20	3	572602987		budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:administration-generale-et-territoriale-de-l-etat programme:p216 titre:t3 unite:euro
+p099-t267	20	4	312842964		budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:administration-generale-et-territoriale-de-l-etat programme:p216 titre:t5 unite:euro
+p099-t267	20	5	96128717		budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:administration-generale-et-territoriale-de-l-etat programme:p216 titre:t6 unite:euro
+p099-t267	20	6	1858883693		budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:administration-generale-et-territoriale-de-l-etat programme:p216 unite:euro
+p099-t267	21	2	897304925		budget:budget-general etape:plf exercice:2026 grandeur:ae mission:administration-generale-et-territoriale-de-l-etat programme:p216 titre:t2 unite:euro
+p099-t267	21	3	578410343		budget:budget-general etape:plf exercice:2026 grandeur:ae mission:administration-generale-et-territoriale-de-l-etat programme:p216 titre:t3 unite:euro
+p099-t267	21	4	374397503		budget:budget-general etape:plf exercice:2026 grandeur:ae mission:administration-generale-et-territoriale-de-l-etat programme:p216 titre:t5 unite:euro
+p099-t267	21	5	75928717		budget:budget-general etape:plf exercice:2026 grandeur:ae mission:administration-generale-et-territoriale-de-l-etat programme:p216 titre:t6 unite:euro
+p099-t267	21	6	1926041488		budget:budget-general etape:plf exercice:2026 grandeur:ae mission:administration-generale-et-territoriale-de-l-etat programme:p216 unite:euro
+p099-t618	0	2	700216864		action:p216-01 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:administration-generale-et-territoriale-de-l-etat programme:p216 titre:t2 unite:euro
+p099-t618	0	3	55051550		action:p216-01 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:administration-generale-et-territoriale-de-l-etat programme:p216 titre:t3 unite:euro
+p099-t618	0	4	1400000		action:p216-01 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:administration-generale-et-territoriale-de-l-etat programme:p216 titre:t5 unite:euro
+p099-t618	0	5	0		action:p216-01 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:administration-generale-et-territoriale-de-l-etat programme:p216 titre:t6 unite:euro
+p099-t618	0	6	756668414		action:p216-01 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:administration-generale-et-territoriale-de-l-etat programme:p216 unite:euro
+p099-t618	1	2	719172528		action:p216-01 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:administration-generale-et-territoriale-de-l-etat programme:p216 titre:t2 unite:euro
+p099-t618	1	3	55273274		action:p216-01 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:administration-generale-et-territoriale-de-l-etat programme:p216 titre:t3 unite:euro
+p099-t618	1	4	1400000		action:p216-01 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:administration-generale-et-territoriale-de-l-etat programme:p216 titre:t5 unite:euro
+p099-t618	1	5	0		action:p216-01 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:administration-generale-et-territoriale-de-l-etat programme:p216 titre:t6 unite:euro
+p099-t618	1	6	775845802		action:p216-01 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:administration-generale-et-territoriale-de-l-etat programme:p216 unite:euro
+p099-t618	2	2	0		action:p216-03 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:administration-generale-et-territoriale-de-l-etat programme:p216 titre:t2 unite:euro
+p099-t618	2	3	173430032		action:p216-03 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:administration-generale-et-territoriale-de-l-etat programme:p216 titre:t3 unite:euro
+p099-t618	2	4	180008772		action:p216-03 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:administration-generale-et-territoriale-de-l-etat programme:p216 titre:t5 unite:euro
+p099-t618	2	5	0		action:p216-03 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:administration-generale-et-territoriale-de-l-etat programme:p216 titre:t6 unite:euro
+p099-t618	2	6	353438804		action:p216-03 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:administration-generale-et-territoriale-de-l-etat programme:p216 unite:euro
+p099-t618	3	2	0		action:p216-03 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:administration-generale-et-territoriale-de-l-etat programme:p216 titre:t2 unite:euro
+p099-t618	3	3	211350494		action:p216-03 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:administration-generale-et-territoriale-de-l-etat programme:p216 titre:t3 unite:euro
+p099-t618	3	4	188641217		action:p216-03 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:administration-generale-et-territoriale-de-l-etat programme:p216 titre:t5 unite:euro
+p099-t618	3	5	0		action:p216-03 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:administration-generale-et-territoriale-de-l-etat programme:p216 titre:t6 unite:euro
+p099-t618	3	6	399991711		action:p216-03 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:administration-generale-et-territoriale-de-l-etat programme:p216 unite:euro
+p099-t618	4	2	0		action:p216-04 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:administration-generale-et-territoriale-de-l-etat programme:p216 titre:t2 unite:euro
+p099-t618	4	3	80308404		action:p216-04 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:administration-generale-et-territoriale-de-l-etat programme:p216 titre:t3 unite:euro
+p099-t618	4	4	0		action:p216-04 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:administration-generale-et-territoriale-de-l-etat programme:p216 titre:t5 unite:euro
+p099-t618	4	5	0		action:p216-04 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:administration-generale-et-territoriale-de-l-etat programme:p216 titre:t6 unite:euro
+p099-t618	4	6	80308404		action:p216-04 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:administration-generale-et-territoriale-de-l-etat programme:p216 unite:euro
+p099-t618	5	2	0		action:p216-04 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:administration-generale-et-territoriale-de-l-etat programme:p216 titre:t2 unite:euro
+p099-t618	5	3	91424967		action:p216-04 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:administration-generale-et-territoriale-de-l-etat programme:p216 titre:t3 unite:euro
+p099-t618	5	4	0		action:p216-04 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:administration-generale-et-territoriale-de-l-etat programme:p216 titre:t5 unite:euro
+p099-t618	5	5	0		action:p216-04 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:administration-generale-et-territoriale-de-l-etat programme:p216 titre:t6 unite:euro
+p099-t618	5	6	91424967		action:p216-04 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:administration-generale-et-territoriale-de-l-etat programme:p216 unite:euro
+p099-t618	6	2	0		action:p216-05 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:administration-generale-et-territoriale-de-l-etat programme:p216 titre:t2 unite:euro
+p099-t618	6	3	140300719		action:p216-05 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:administration-generale-et-territoriale-de-l-etat programme:p216 titre:t3 unite:euro
+p099-t618	6	4	511350051		action:p216-05 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:administration-generale-et-territoriale-de-l-etat programme:p216 titre:t5 unite:euro
+p099-t618	6	5	0		action:p216-05 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:administration-generale-et-territoriale-de-l-etat programme:p216 titre:t6 unite:euro
+p099-t618	6	6	651650770		action:p216-05 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:administration-generale-et-territoriale-de-l-etat programme:p216 unite:euro
+p099-t618	7	2	0		action:p216-05 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:administration-generale-et-territoriale-de-l-etat programme:p216 titre:t2 unite:euro
+p099-t618	7	3	162547123		action:p216-05 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:administration-generale-et-territoriale-de-l-etat programme:p216 titre:t3 unite:euro
+p099-t618	7	4	291209565		action:p216-05 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:administration-generale-et-territoriale-de-l-etat programme:p216 titre:t5 unite:euro
+p099-t618	7	5	0		action:p216-05 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:administration-generale-et-territoriale-de-l-etat programme:p216 titre:t6 unite:euro
+p099-t618	7	6	453756688		action:p216-05 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:administration-generale-et-territoriale-de-l-etat programme:p216 unite:euro
+p099-t618	8	2	0		action:p216-06 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:administration-generale-et-territoriale-de-l-etat programme:p216 titre:t2 unite:euro
+p099-t618	8	3	73588189		action:p216-06 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:administration-generale-et-territoriale-de-l-etat programme:p216 titre:t3 unite:euro
+p099-t618	8	4	0		action:p216-06 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:administration-generale-et-territoriale-de-l-etat programme:p216 titre:t5 unite:euro
+p099-t618	8	5	0		action:p216-06 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:administration-generale-et-territoriale-de-l-etat programme:p216 titre:t6 unite:euro
+p099-t618	8	6	73588189		action:p216-06 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:administration-generale-et-territoriale-de-l-etat programme:p216 unite:euro
+p099-t618	9	2	0		action:p216-06 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:administration-generale-et-territoriale-de-l-etat programme:p216 titre:t2 unite:euro
+p099-t618	9	3	85188190		action:p216-06 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:administration-generale-et-territoriale-de-l-etat programme:p216 titre:t3 unite:euro
+p099-t618	9	4	0		action:p216-06 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:administration-generale-et-territoriale-de-l-etat programme:p216 titre:t5 unite:euro
+p099-t618	9	5	0		action:p216-06 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:administration-generale-et-territoriale-de-l-etat programme:p216 titre:t6 unite:euro
+p099-t618	9	6	85188190		action:p216-06 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:administration-generale-et-territoriale-de-l-etat programme:p216 unite:euro
+p099-t618	10	2	0		action:p216-07 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:administration-generale-et-territoriale-de-l-etat programme:p216 titre:t2 unite:euro
+p099-t618	10	3	0		action:p216-07 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:administration-generale-et-territoriale-de-l-etat programme:p216 titre:t3 unite:euro
+p099-t618	10	4	0		action:p216-07 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:administration-generale-et-territoriale-de-l-etat programme:p216 titre:t5 unite:euro
+p099-t618	10	5	2109848		action:p216-07 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:administration-generale-et-territoriale-de-l-etat programme:p216 titre:t6 unite:euro
+p099-t618	10	6	2109848		action:p216-07 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:administration-generale-et-territoriale-de-l-etat programme:p216 unite:euro
+p099-t618	11	2	0		action:p216-07 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:administration-generale-et-territoriale-de-l-etat programme:p216 titre:t2 unite:euro
+p099-t618	11	3	0		action:p216-07 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:administration-generale-et-territoriale-de-l-etat programme:p216 titre:t3 unite:euro
+p099-t618	11	4	0		action:p216-07 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:administration-generale-et-territoriale-de-l-etat programme:p216 titre:t5 unite:euro
+p099-t618	11	5	6699542		action:p216-07 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:administration-generale-et-territoriale-de-l-etat programme:p216 titre:t6 unite:euro
+p099-t618	11	6	6699542		action:p216-07 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:administration-generale-et-territoriale-de-l-etat programme:p216 unite:euro
+p099-t618	12	2	45104411		action:p216-08 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:administration-generale-et-territoriale-de-l-etat programme:p216 titre:t2 unite:euro
+p099-t618	12	3	0		action:p216-08 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:administration-generale-et-territoriale-de-l-etat programme:p216 titre:t3 unite:euro
+p099-t618	12	4	0		action:p216-08 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:administration-generale-et-territoriale-de-l-etat programme:p216 titre:t5 unite:euro
+p099-t618	12	5	0		action:p216-08 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:administration-generale-et-territoriale-de-l-etat programme:p216 titre:t6 unite:euro
+p099-t618	12	6	45104411		action:p216-08 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:administration-generale-et-territoriale-de-l-etat programme:p216 unite:euro
+p099-t618	13	2	45005628		action:p216-08 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:administration-generale-et-territoriale-de-l-etat programme:p216 titre:t2 unite:euro
+p099-t618	13	3	0		action:p216-08 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:administration-generale-et-territoriale-de-l-etat programme:p216 titre:t3 unite:euro
+p099-t618	13	4	0		action:p216-08 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:administration-generale-et-territoriale-de-l-etat programme:p216 titre:t5 unite:euro
+p099-t618	13	5	0		action:p216-08 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:administration-generale-et-territoriale-de-l-etat programme:p216 titre:t6 unite:euro
+p099-t618	13	6	45005628		action:p216-08 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:administration-generale-et-territoriale-de-l-etat programme:p216 unite:euro
+p099-t618	14	2	131987750		action:p216-09 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:administration-generale-et-territoriale-de-l-etat programme:p216 titre:t2 unite:euro
+p099-t618	14	3	0		action:p216-09 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:administration-generale-et-territoriale-de-l-etat programme:p216 titre:t3 unite:euro
+p099-t618	14	4	0		action:p216-09 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:administration-generale-et-territoriale-de-l-etat programme:p216 titre:t5 unite:euro
+p099-t618	14	5	0		action:p216-09 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:administration-generale-et-territoriale-de-l-etat programme:p216 titre:t6 unite:euro
+p099-t618	14	6	131987750		action:p216-09 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:administration-generale-et-territoriale-de-l-etat programme:p216 unite:euro
+p099-t618	15	2	133126769		action:p216-09 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:administration-generale-et-territoriale-de-l-etat programme:p216 titre:t2 unite:euro
+p099-t618	15	3	0		action:p216-09 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:administration-generale-et-territoriale-de-l-etat programme:p216 titre:t3 unite:euro
+p099-t618	15	4	0		action:p216-09 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:administration-generale-et-territoriale-de-l-etat programme:p216 titre:t5 unite:euro
+p099-t618	15	5	0		action:p216-09 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:administration-generale-et-territoriale-de-l-etat programme:p216 titre:t6 unite:euro
+p099-t618	15	6	133126769		action:p216-09 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:administration-generale-et-territoriale-de-l-etat programme:p216 unite:euro
+p099-t618	16	2	0		action:p216-10 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:administration-generale-et-territoriale-de-l-etat programme:p216 titre:t2 unite:euro
+p099-t618	16	3	350080		action:p216-10 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:administration-generale-et-territoriale-de-l-etat programme:p216 titre:t3 unite:euro
+p099-t618	16	4	0		action:p216-10 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:administration-generale-et-territoriale-de-l-etat programme:p216 titre:t5 unite:euro
+p099-t618	16	5	62062810		action:p216-10 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:administration-generale-et-territoriale-de-l-etat programme:p216 titre:t6 unite:euro
+p099-t618	16	6	62412890		action:p216-10 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:administration-generale-et-territoriale-de-l-etat programme:p216 unite:euro
+p099-t618	17	2	0		action:p216-10 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:administration-generale-et-territoriale-de-l-etat programme:p216 titre:t2 unite:euro
+p099-t618	17	3	350080		action:p216-10 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:administration-generale-et-territoriale-de-l-etat programme:p216 titre:t3 unite:euro
+p099-t618	17	4	0		action:p216-10 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:administration-generale-et-territoriale-de-l-etat programme:p216 titre:t5 unite:euro
+p099-t618	17	5	43104153		action:p216-10 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:administration-generale-et-territoriale-de-l-etat programme:p216 titre:t6 unite:euro
+p099-t618	17	6	43454233		action:p216-10 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:administration-generale-et-territoriale-de-l-etat programme:p216 unite:euro
+p099-t618	18	2	0		action:p216-11 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:administration-generale-et-territoriale-de-l-etat programme:p216 titre:t2 unite:euro
+p099-t618	18	3	0		action:p216-11 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:administration-generale-et-territoriale-de-l-etat programme:p216 titre:t3 unite:euro
+p099-t618	18	4	0		action:p216-11 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:administration-generale-et-territoriale-de-l-etat programme:p216 titre:t5 unite:euro
+p099-t618	18	5	31956059		action:p216-11 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:administration-generale-et-territoriale-de-l-etat programme:p216 titre:t6 unite:euro
+p099-t618	18	6	31956059		action:p216-11 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:administration-generale-et-territoriale-de-l-etat programme:p216 unite:euro
+p099-t618	19	2	0		action:p216-11 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:administration-generale-et-territoriale-de-l-etat programme:p216 titre:t2 unite:euro
+p099-t618	19	3	0		action:p216-11 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:administration-generale-et-territoriale-de-l-etat programme:p216 titre:t3 unite:euro
+p099-t618	19	4	0		action:p216-11 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:administration-generale-et-territoriale-de-l-etat programme:p216 titre:t5 unite:euro
+p099-t618	19	5	26125022		action:p216-11 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:administration-generale-et-territoriale-de-l-etat programme:p216 titre:t6 unite:euro
+p099-t618	19	6	26125022		action:p216-11 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:administration-generale-et-territoriale-de-l-etat programme:p216 unite:euro
+p099-t618	20	2	877309025		budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:administration-generale-et-territoriale-de-l-etat programme:p216 titre:t2 unite:euro
+p099-t618	20	3	523028974		budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:administration-generale-et-territoriale-de-l-etat programme:p216 titre:t3 unite:euro
+p099-t618	20	4	692758823		budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:administration-generale-et-territoriale-de-l-etat programme:p216 titre:t5 unite:euro
+p099-t618	20	5	96128717		budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:administration-generale-et-territoriale-de-l-etat programme:p216 titre:t6 unite:euro
+p099-t618	20	6	2189225539		budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:administration-generale-et-territoriale-de-l-etat programme:p216 unite:euro
+p099-t618	21	2	897304925		budget:budget-general etape:plf exercice:2026 grandeur:cp mission:administration-generale-et-territoriale-de-l-etat programme:p216 titre:t2 unite:euro
+p099-t618	21	3	606134128		budget:budget-general etape:plf exercice:2026 grandeur:cp mission:administration-generale-et-territoriale-de-l-etat programme:p216 titre:t3 unite:euro
+p099-t618	21	4	481250782		budget:budget-general etape:plf exercice:2026 grandeur:cp mission:administration-generale-et-territoriale-de-l-etat programme:p216 titre:t5 unite:euro
+p099-t618	21	5	75928717		budget:budget-general etape:plf exercice:2026 grandeur:cp mission:administration-generale-et-territoriale-de-l-etat programme:p216 titre:t6 unite:euro
+p099-t618	21	6	2060618552		budget:budget-general etape:plf exercice:2026 grandeur:cp mission:administration-generale-et-territoriale-de-l-etat programme:p216 unite:euro
+p102-t254	0	1	719172528		action:p216-01 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:administration-generale-et-territoriale-de-l-etat programme:p216 titre:t2 unite:euro
+p102-t254	0	2	57633793		action:p216-01 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:administration-generale-et-territoriale-de-l-etat programme:p216 titre:hors-t2 unite:euro
+p102-t254	0	3	776806321		action:p216-01 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:administration-generale-et-territoriale-de-l-etat programme:p216 unite:euro
+p102-t254	0	4	719172528		action:p216-01 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:administration-generale-et-territoriale-de-l-etat programme:p216 titre:t2 unite:euro
+p102-t254	0	5	56673274		action:p216-01 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:administration-generale-et-territoriale-de-l-etat programme:p216 titre:hors-t2 unite:euro
+p102-t254	0	6	775845802		action:p216-01 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:administration-generale-et-territoriale-de-l-etat programme:p216 unite:euro
+p102-t254	1	1	0		action:p216-03 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:administration-generale-et-territoriale-de-l-etat programme:p216 titre:t2 unite:euro
+p102-t254	1	2	475741368		action:p216-03 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:administration-generale-et-territoriale-de-l-etat programme:p216 titre:hors-t2 unite:euro
+p102-t254	1	3	475741368		action:p216-03 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:administration-generale-et-territoriale-de-l-etat programme:p216 unite:euro
+p102-t254	1	4	0		action:p216-03 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:administration-generale-et-territoriale-de-l-etat programme:p216 titre:t2 unite:euro
+p102-t254	1	5	399991711		action:p216-03 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:administration-generale-et-territoriale-de-l-etat programme:p216 titre:hors-t2 unite:euro
+p102-t254	1	6	399991711		action:p216-03 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:administration-generale-et-territoriale-de-l-etat programme:p216 unite:euro
+p102-t254	2	1	0		action:p216-04 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:administration-generale-et-territoriale-de-l-etat programme:p216 titre:t2 unite:euro
+p102-t254	2	2	90648440		action:p216-04 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:administration-generale-et-territoriale-de-l-etat programme:p216 titre:hors-t2 unite:euro
+p102-t254	2	3	90648440		action:p216-04 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:administration-generale-et-territoriale-de-l-etat programme:p216 unite:euro
+p102-t254	2	4	0		action:p216-04 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:administration-generale-et-territoriale-de-l-etat programme:p216 titre:t2 unite:euro
+p102-t254	2	5	91424967		action:p216-04 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:administration-generale-et-territoriale-de-l-etat programme:p216 titre:hors-t2 unite:euro
+p102-t254	2	6	91424967		action:p216-04 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:administration-generale-et-territoriale-de-l-etat programme:p216 unite:euro
+p102-t254	3	1	0		action:p216-05 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:administration-generale-et-territoriale-de-l-etat programme:p216 titre:t2 unite:euro
+p102-t254	3	2	243284978		action:p216-05 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:administration-generale-et-territoriale-de-l-etat programme:p216 titre:hors-t2 unite:euro
+p102-t254	3	3	243284978		action:p216-05 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:administration-generale-et-territoriale-de-l-etat programme:p216 unite:euro
+p102-t254	3	4	0		action:p216-05 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:administration-generale-et-territoriale-de-l-etat programme:p216 titre:t2 unite:euro
+p102-t254	3	5	453756688		action:p216-05 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:administration-generale-et-territoriale-de-l-etat programme:p216 titre:hors-t2 unite:euro
+p102-t254	3	6	453756688		action:p216-05 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:administration-generale-et-territoriale-de-l-etat programme:p216 unite:euro
+p102-t254	4	1	0		action:p216-06 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:administration-generale-et-territoriale-de-l-etat programme:p216 titre:t2 unite:euro
+p102-t254	4	2	85149187		action:p216-06 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:administration-generale-et-territoriale-de-l-etat programme:p216 titre:hors-t2 unite:euro
+p102-t254	4	3	85149187		action:p216-06 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:administration-generale-et-territoriale-de-l-etat programme:p216 unite:euro
+p102-t254	4	4	0		action:p216-06 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:administration-generale-et-territoriale-de-l-etat programme:p216 titre:t2 unite:euro
+p102-t254	4	5	85188190		action:p216-06 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:administration-generale-et-territoriale-de-l-etat programme:p216 titre:hors-t2 unite:euro
+p102-t254	4	6	85188190		action:p216-06 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:administration-generale-et-territoriale-de-l-etat programme:p216 unite:euro
+p102-t254	5	1	0		action:p216-07 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:administration-generale-et-territoriale-de-l-etat programme:p216 titre:t2 unite:euro
+p102-t254	5	2	6699542		action:p216-07 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:administration-generale-et-territoriale-de-l-etat programme:p216 titre:hors-t2 unite:euro
+p102-t254	5	3	6699542		action:p216-07 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:administration-generale-et-territoriale-de-l-etat programme:p216 unite:euro
+p102-t254	5	4	0		action:p216-07 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:administration-generale-et-territoriale-de-l-etat programme:p216 titre:t2 unite:euro
+p102-t254	5	5	6699542		action:p216-07 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:administration-generale-et-territoriale-de-l-etat programme:p216 titre:hors-t2 unite:euro
+p102-t254	5	6	6699542		action:p216-07 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:administration-generale-et-territoriale-de-l-etat programme:p216 unite:euro
+p102-t254	6	1	45005628		action:p216-08 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:administration-generale-et-territoriale-de-l-etat programme:p216 titre:t2 unite:euro
+p102-t254	6	2	0		action:p216-08 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:administration-generale-et-territoriale-de-l-etat programme:p216 titre:hors-t2 unite:euro
+p102-t254	6	3	45005628		action:p216-08 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:administration-generale-et-territoriale-de-l-etat programme:p216 unite:euro
+p102-t254	6	4	45005628		action:p216-08 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:administration-generale-et-territoriale-de-l-etat programme:p216 titre:t2 unite:euro
+p102-t254	6	5	0		action:p216-08 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:administration-generale-et-territoriale-de-l-etat programme:p216 titre:hors-t2 unite:euro
+p102-t254	6	6	45005628		action:p216-08 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:administration-generale-et-territoriale-de-l-etat programme:p216 unite:euro
+p102-t254	7	1	133126769		action:p216-09 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:administration-generale-et-territoriale-de-l-etat programme:p216 titre:t2 unite:euro
+p102-t254	7	2	0		action:p216-09 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:administration-generale-et-territoriale-de-l-etat programme:p216 titre:hors-t2 unite:euro
+p102-t254	7	3	133126769		action:p216-09 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:administration-generale-et-territoriale-de-l-etat programme:p216 unite:euro
+p102-t254	7	4	133126769		action:p216-09 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:administration-generale-et-territoriale-de-l-etat programme:p216 titre:t2 unite:euro
+p102-t254	7	5	0		action:p216-09 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:administration-generale-et-territoriale-de-l-etat programme:p216 titre:hors-t2 unite:euro
+p102-t254	7	6	133126769		action:p216-09 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:administration-generale-et-territoriale-de-l-etat programme:p216 unite:euro
+p102-t254	8	1	0		action:p216-10 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:administration-generale-et-territoriale-de-l-etat programme:p216 titre:t2 unite:euro
+p102-t254	8	2	43454233		action:p216-10 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:administration-generale-et-territoriale-de-l-etat programme:p216 titre:hors-t2 unite:euro
+p102-t254	8	3	43454233		action:p216-10 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:administration-generale-et-territoriale-de-l-etat programme:p216 unite:euro
+p102-t254	8	4	0		action:p216-10 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:administration-generale-et-territoriale-de-l-etat programme:p216 titre:t2 unite:euro
+p102-t254	8	5	43454233		action:p216-10 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:administration-generale-et-territoriale-de-l-etat programme:p216 titre:hors-t2 unite:euro
+p102-t254	8	6	43454233		action:p216-10 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:administration-generale-et-territoriale-de-l-etat programme:p216 unite:euro
+p102-t254	9	1	0		action:p216-11 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:administration-generale-et-territoriale-de-l-etat programme:p216 titre:t2 unite:euro
+p102-t254	9	2	26125022		action:p216-11 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:administration-generale-et-territoriale-de-l-etat programme:p216 titre:hors-t2 unite:euro
+p102-t254	9	3	26125022		action:p216-11 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:administration-generale-et-territoriale-de-l-etat programme:p216 unite:euro
+p102-t254	9	4	0		action:p216-11 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:administration-generale-et-territoriale-de-l-etat programme:p216 titre:t2 unite:euro
+p102-t254	9	5	26125022		action:p216-11 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:administration-generale-et-territoriale-de-l-etat programme:p216 titre:hors-t2 unite:euro
+p102-t254	9	6	26125022		action:p216-11 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:administration-generale-et-territoriale-de-l-etat programme:p216 unite:euro
+p102-t254	10	1	897304925		budget:budget-general etape:plf exercice:2026 grandeur:ae mission:administration-generale-et-territoriale-de-l-etat programme:p216 titre:t2 unite:euro
+p102-t254	10	2	1028736563		budget:budget-general etape:plf exercice:2026 grandeur:ae mission:administration-generale-et-territoriale-de-l-etat programme:p216 titre:hors-t2 unite:euro
+p102-t254	10	3	1926041488		budget:budget-general etape:plf exercice:2026 grandeur:ae mission:administration-generale-et-territoriale-de-l-etat programme:p216 unite:euro
+p102-t254	10	4	897304925		budget:budget-general etape:plf exercice:2026 grandeur:cp mission:administration-generale-et-territoriale-de-l-etat programme:p216 titre:t2 unite:euro
+p102-t254	10	5	1163313627		budget:budget-general etape:plf exercice:2026 grandeur:cp mission:administration-generale-et-territoriale-de-l-etat programme:p216 titre:hors-t2 unite:euro
+p102-t254	10	6	2060618552		budget:budget-general etape:plf exercice:2026 grandeur:cp mission:administration-generale-et-territoriale-de-l-etat programme:p216 unite:euro

@@ -1,0 +1,318 @@
+tableau	rangee	colonne	valeur	facteur	tags
+p010-t239	0	2	2461229419		budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:aide-publique-au-developpement programme:p110 unite:euro
+p010-t239	0	5	1512674817		budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:aide-publique-au-developpement programme:p110 unite:euro
+p010-t239	1	2	1352435000		budget:budget-general etape:plf exercice:2026 grandeur:ae mission:aide-publique-au-developpement programme:p110 unite:euro
+p010-t239	1	5	1289107524		budget:budget-general etape:plf exercice:2026 grandeur:cp mission:aide-publique-au-developpement programme:p110 unite:euro
+p010-t239	2	2	1290360000		action:p110-01 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:aide-publique-au-developpement programme:p110 unite:euro
+p010-t239	2	5	858435309		action:p110-01 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:aide-publique-au-developpement programme:p110 unite:euro
+p010-t239	3	2	512070000		action:p110-01 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:aide-publique-au-developpement programme:p110 unite:euro
+p010-t239	3	5	593743754		action:p110-01 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:aide-publique-au-developpement programme:p110 unite:euro
+p010-t239	4	2	1170869419		action:p110-02 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:aide-publique-au-developpement programme:p110 unite:euro
+p010-t239	4	5	601559076		action:p110-02 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:aide-publique-au-developpement programme:p110 unite:euro
+p010-t239	5	2	825665000		action:p110-02 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:aide-publique-au-developpement programme:p110 unite:euro
+p010-t239	5	5	601940000		action:p110-02 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:aide-publique-au-developpement programme:p110 unite:euro
+p010-t239	6	5	52680432		action:p110-03 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:aide-publique-au-developpement programme:p110 unite:euro
+p010-t239	7	2	14700000		action:p110-03 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:aide-publique-au-developpement programme:p110 unite:euro
+p010-t239	7	5	93423770		action:p110-03 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:aide-publique-au-developpement programme:p110 unite:euro
+p010-t239	8	2	145000000		budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:aide-publique-au-developpement programme:p365 unite:euro
+p010-t239	8	5	145000000		budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:aide-publique-au-developpement programme:p365 unite:euro
+p010-t239	9	2	100000000		budget:budget-general etape:plf exercice:2026 grandeur:ae mission:aide-publique-au-developpement programme:p365 unite:euro
+p010-t239	9	5	100000000		budget:budget-general etape:plf exercice:2026 grandeur:cp mission:aide-publique-au-developpement programme:p365 unite:euro
+p010-t239	10	2	145000000		action:p365-01 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:aide-publique-au-developpement programme:p365 unite:euro
+p010-t239	10	5	145000000		action:p365-01 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:aide-publique-au-developpement programme:p365 unite:euro
+p010-t239	11	2	100000000		action:p365-01 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:aide-publique-au-developpement programme:p365 unite:euro
+p010-t239	11	5	100000000		action:p365-01 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:aide-publique-au-developpement programme:p365 unite:euro
+p010-t239	12	2	1748068051		budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:aide-publique-au-developpement programme:p209 unite:euro
+p010-t239	12	5	1976928976		budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:aide-publique-au-developpement programme:p209 unite:euro
+p010-t239	13	2	1129960856		budget:budget-general etape:plf exercice:2026 grandeur:ae mission:aide-publique-au-developpement programme:p209 unite:euro
+p010-t239	13	5	1541928976		budget:budget-general etape:plf exercice:2026 grandeur:cp mission:aide-publique-au-developpement programme:p209 unite:euro
+p010-t239	14	2	1366865338		action:p209-02 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:aide-publique-au-developpement programme:p209 unite:euro
+p010-t239	14	5	1560410937		action:p209-02 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:aide-publique-au-developpement programme:p209 unite:euro
+p010-t239	15	2	650772026		action:p209-02 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:aide-publique-au-developpement programme:p209 unite:euro
+p010-t239	15	5	1062402820		action:p209-02 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:aide-publique-au-developpement programme:p209 unite:euro
+p010-t239	16	2	237098051		action:p209-05 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:aide-publique-au-developpement programme:p209 unite:euro
+p010-t239	16	5	272413377		action:p209-05 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:aide-publique-au-developpement programme:p209 unite:euro
+p010-t239	17	2	60500000		action:p209-05 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:aide-publique-au-developpement programme:p209 unite:euro
+p010-t239	17	5	60837326		action:p209-05 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:aide-publique-au-developpement programme:p209 unite:euro
+p010-t239	18	2	144104662		action:p209-07 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:aide-publique-au-developpement programme:p209 unite:euro
+p010-t239	18	5	144104662		action:p209-07 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:aide-publique-au-developpement programme:p209 unite:euro
+p010-t239	19	2	124688830		action:p209-07 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:aide-publique-au-developpement programme:p209 unite:euro
+p010-t239	19	5	124688830		action:p209-07 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:aide-publique-au-developpement programme:p209 unite:euro
+p010-t239	20	2	294000000		action:p209-10 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:aide-publique-au-developpement programme:p209 unite:euro
+p010-t239	20	5	294000000		action:p209-10 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:aide-publique-au-developpement programme:p209 unite:euro
+p010-t239	21	2	244000000		action:p209-10 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:aide-publique-au-developpement programme:p209 sous-action:p209-10-01 unite:euro
+p010-t239	21	5	244000000		action:p209-10 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:aide-publique-au-developpement programme:p209 sous-action:p209-10-01 unite:euro
+p010-t239	22	2	50000000		action:p209-10 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:aide-publique-au-developpement programme:p209 sous-action:p209-10-02 unite:euro
+p010-t239	22	5	50000000		action:p209-10 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:aide-publique-au-developpement programme:p209 sous-action:p209-10-02 unite:euro
+p010-t239	23	2	32000000		budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:aide-publique-au-developpement programme:p370 unite:euro
+p010-t239	24	2	32000000		action:p370-01 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:aide-publique-au-developpement programme:p370 unite:euro
+p010-t239	25	2	738000000		budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:aide-publique-au-developpement programme:p384 unite:euro
+p010-t239	25	5	738000000		budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:aide-publique-au-developpement programme:p384 unite:euro
+p010-t239	26	2	1843685704		budget:budget-general etape:plf exercice:2026 grandeur:ae mission:aide-publique-au-developpement programme:p384 unite:euro
+p010-t239	26	5	738000000		budget:budget-general etape:plf exercice:2026 grandeur:cp mission:aide-publique-au-developpement programme:p384 unite:euro
+p010-t239	27	2	738000000		action:p384-01 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:aide-publique-au-developpement programme:p384 unite:euro
+p010-t239	27	5	738000000		action:p384-01 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:aide-publique-au-developpement programme:p384 unite:euro
+p010-t239	28	2	1843685704		action:p384-01 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:aide-publique-au-developpement programme:p384 unite:euro
+p010-t239	28	5	738000000		action:p384-01 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:aide-publique-au-developpement programme:p384 unite:euro
+p010-t239	29	2	5124297470		budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:aide-publique-au-developpement unite:euro
+p010-t239	29	5	4372603793		budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:aide-publique-au-developpement unite:euro
+p010-t239	30	2	4426081560		budget:budget-general etape:plf exercice:2026 grandeur:ae mission:aide-publique-au-developpement unite:euro
+p010-t239	30	5	3669036500		budget:budget-general etape:plf exercice:2026 grandeur:cp mission:aide-publique-au-developpement unite:euro
+p024-t267	0	2	0		action:p110-01 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:aide-publique-au-developpement programme:p110 titre:t3 unite:euro
+p024-t267	0	3	118360000		action:p110-01 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:aide-publique-au-developpement programme:p110 titre:t6 unite:euro
+p024-t267	0	4	1172000000		action:p110-01 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:aide-publique-au-developpement programme:p110 titre:t7 unite:euro
+p024-t267	0	5	1290360000		action:p110-01 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:aide-publique-au-developpement programme:p110 unite:euro
+p024-t267	1	2	0		action:p110-01 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:aide-publique-au-developpement programme:p110 titre:t3 unite:euro
+p024-t267	1	3	237070000		action:p110-01 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:aide-publique-au-developpement programme:p110 titre:t6 unite:euro
+p024-t267	1	4	275000000		action:p110-01 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:aide-publique-au-developpement programme:p110 titre:t7 unite:euro
+p024-t267	1	5	512070000		action:p110-01 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:aide-publique-au-developpement programme:p110 unite:euro
+p024-t267	2	2	8930000		action:p110-02 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:aide-publique-au-developpement programme:p110 titre:t3 unite:euro
+p024-t267	2	3	1161939419		action:p110-02 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:aide-publique-au-developpement programme:p110 titre:t6 unite:euro
+p024-t267	2	4	0		action:p110-02 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:aide-publique-au-developpement programme:p110 titre:t7 unite:euro
+p024-t267	2	5	1170869419		action:p110-02 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:aide-publique-au-developpement programme:p110 unite:euro
+p024-t267	3	2	8430000		action:p110-02 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:aide-publique-au-developpement programme:p110 titre:t3 unite:euro
+p024-t267	3	3	817235000		action:p110-02 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:aide-publique-au-developpement programme:p110 titre:t6 unite:euro
+p024-t267	3	4	0		action:p110-02 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:aide-publique-au-developpement programme:p110 titre:t7 unite:euro
+p024-t267	3	5	825665000		action:p110-02 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:aide-publique-au-developpement programme:p110 unite:euro
+p024-t267	4	2	0		action:p110-03 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:aide-publique-au-developpement programme:p110 titre:t3 unite:euro
+p024-t267	4	3	0		action:p110-03 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:aide-publique-au-developpement programme:p110 titre:t6 unite:euro
+p024-t267	4	4	0		action:p110-03 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:aide-publique-au-developpement programme:p110 titre:t7 unite:euro
+p024-t267	4	5	0		action:p110-03 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:aide-publique-au-developpement programme:p110 unite:euro
+p024-t267	5	2	0		action:p110-03 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:aide-publique-au-developpement programme:p110 titre:t3 unite:euro
+p024-t267	5	3	0		action:p110-03 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:aide-publique-au-developpement programme:p110 titre:t6 unite:euro
+p024-t267	5	4	14700000		action:p110-03 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:aide-publique-au-developpement programme:p110 titre:t7 unite:euro
+p024-t267	5	5	14700000		action:p110-03 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:aide-publique-au-developpement programme:p110 unite:euro
+p024-t267	6	2	8930000		budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:aide-publique-au-developpement programme:p110 titre:t3 unite:euro
+p024-t267	6	3	1280299419		budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:aide-publique-au-developpement programme:p110 titre:t6 unite:euro
+p024-t267	6	4	1172000000		budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:aide-publique-au-developpement programme:p110 titre:t7 unite:euro
+p024-t267	6	5	2461229419		budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:aide-publique-au-developpement programme:p110 unite:euro
+p024-t267	7	2	8430000		budget:budget-general etape:plf exercice:2026 grandeur:ae mission:aide-publique-au-developpement programme:p110 titre:t3 unite:euro
+p024-t267	7	3	1054305000		budget:budget-general etape:plf exercice:2026 grandeur:ae mission:aide-publique-au-developpement programme:p110 titre:t6 unite:euro
+p024-t267	7	4	289700000		budget:budget-general etape:plf exercice:2026 grandeur:ae mission:aide-publique-au-developpement programme:p110 titre:t7 unite:euro
+p024-t267	7	5	1352435000		budget:budget-general etape:plf exercice:2026 grandeur:ae mission:aide-publique-au-developpement programme:p110 unite:euro
+p024-t443	0	2	0		action:p110-01 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:aide-publique-au-developpement programme:p110 titre:t3 unite:euro
+p024-t443	0	3	292087247		action:p110-01 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:aide-publique-au-developpement programme:p110 titre:t6 unite:euro
+p024-t443	0	4	566348062		action:p110-01 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:aide-publique-au-developpement programme:p110 titre:t7 unite:euro
+p024-t443	0	5	858435309		action:p110-01 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:aide-publique-au-developpement programme:p110 unite:euro
+p024-t443	1	2	0		action:p110-01 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:aide-publique-au-developpement programme:p110 titre:t3 unite:euro
+p024-t443	1	3	297387412		action:p110-01 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:aide-publique-au-developpement programme:p110 titre:t6 unite:euro
+p024-t443	1	4	296356342		action:p110-01 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:aide-publique-au-developpement programme:p110 titre:t7 unite:euro
+p024-t443	1	5	593743754		action:p110-01 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:aide-publique-au-developpement programme:p110 unite:euro
+p024-t443	2	2	8930000		action:p110-02 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:aide-publique-au-developpement programme:p110 titre:t3 unite:euro
+p024-t443	2	3	592629076		action:p110-02 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:aide-publique-au-developpement programme:p110 titre:t6 unite:euro
+p024-t443	2	4	0		action:p110-02 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:aide-publique-au-developpement programme:p110 titre:t7 unite:euro
+p024-t443	2	5	601559076		action:p110-02 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:aide-publique-au-developpement programme:p110 unite:euro
+p024-t443	3	2	8430000		action:p110-02 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:aide-publique-au-developpement programme:p110 titre:t3 unite:euro
+p024-t443	3	3	593510000		action:p110-02 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:aide-publique-au-developpement programme:p110 titre:t6 unite:euro
+p024-t443	3	4	0		action:p110-02 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:aide-publique-au-developpement programme:p110 titre:t7 unite:euro
+p024-t443	3	5	601940000		action:p110-02 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:aide-publique-au-developpement programme:p110 unite:euro
+p024-t443	4	2	0		action:p110-03 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:aide-publique-au-developpement programme:p110 titre:t3 unite:euro
+p024-t443	4	3	0		action:p110-03 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:aide-publique-au-developpement programme:p110 titre:t6 unite:euro
+p024-t443	4	4	52680432		action:p110-03 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:aide-publique-au-developpement programme:p110 titre:t7 unite:euro
+p024-t443	4	5	52680432		action:p110-03 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:aide-publique-au-developpement programme:p110 unite:euro
+p024-t443	5	2	0		action:p110-03 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:aide-publique-au-developpement programme:p110 titre:t3 unite:euro
+p024-t443	5	3	0		action:p110-03 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:aide-publique-au-developpement programme:p110 titre:t6 unite:euro
+p024-t443	5	4	93423770		action:p110-03 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:aide-publique-au-developpement programme:p110 titre:t7 unite:euro
+p024-t443	5	5	93423770		action:p110-03 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:aide-publique-au-developpement programme:p110 unite:euro
+p024-t443	6	2	8930000		budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:aide-publique-au-developpement programme:p110 titre:t3 unite:euro
+p024-t443	6	3	884716323		budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:aide-publique-au-developpement programme:p110 titre:t6 unite:euro
+p024-t443	6	4	619028494		budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:aide-publique-au-developpement programme:p110 titre:t7 unite:euro
+p024-t443	6	5	1512674817		budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:aide-publique-au-developpement programme:p110 unite:euro
+p024-t443	7	2	8430000		budget:budget-general etape:plf exercice:2026 grandeur:cp mission:aide-publique-au-developpement programme:p110 titre:t3 unite:euro
+p024-t443	7	3	890897412		budget:budget-general etape:plf exercice:2026 grandeur:cp mission:aide-publique-au-developpement programme:p110 titre:t6 unite:euro
+p024-t443	7	4	389780112		budget:budget-general etape:plf exercice:2026 grandeur:cp mission:aide-publique-au-developpement programme:p110 titre:t7 unite:euro
+p024-t443	7	5	1289107524		budget:budget-general etape:plf exercice:2026 grandeur:cp mission:aide-publique-au-developpement programme:p110 unite:euro
+p027-t254	0	1	0		action:p110-01 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:aide-publique-au-developpement programme:p110 titre:t2 unite:euro
+p027-t254	0	2	512070000		action:p110-01 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:aide-publique-au-developpement programme:p110 titre:hors-t2 unite:euro
+p027-t254	0	3	512070000		action:p110-01 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:aide-publique-au-developpement programme:p110 unite:euro
+p027-t254	0	4	0		action:p110-01 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:aide-publique-au-developpement programme:p110 titre:t2 unite:euro
+p027-t254	0	5	593743754		action:p110-01 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:aide-publique-au-developpement programme:p110 titre:hors-t2 unite:euro
+p027-t254	0	6	593743754		action:p110-01 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:aide-publique-au-developpement programme:p110 unite:euro
+p027-t254	1	1	0		action:p110-02 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:aide-publique-au-developpement programme:p110 titre:t2 unite:euro
+p027-t254	1	2	825665000		action:p110-02 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:aide-publique-au-developpement programme:p110 titre:hors-t2 unite:euro
+p027-t254	1	3	825665000		action:p110-02 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:aide-publique-au-developpement programme:p110 unite:euro
+p027-t254	1	4	0		action:p110-02 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:aide-publique-au-developpement programme:p110 titre:t2 unite:euro
+p027-t254	1	5	601940000		action:p110-02 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:aide-publique-au-developpement programme:p110 titre:hors-t2 unite:euro
+p027-t254	1	6	601940000		action:p110-02 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:aide-publique-au-developpement programme:p110 unite:euro
+p027-t254	2	1	0		action:p110-03 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:aide-publique-au-developpement programme:p110 titre:t2 unite:euro
+p027-t254	2	2	14700000		action:p110-03 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:aide-publique-au-developpement programme:p110 titre:hors-t2 unite:euro
+p027-t254	2	3	14700000		action:p110-03 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:aide-publique-au-developpement programme:p110 unite:euro
+p027-t254	2	4	0		action:p110-03 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:aide-publique-au-developpement programme:p110 titre:t2 unite:euro
+p027-t254	2	5	93423770		action:p110-03 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:aide-publique-au-developpement programme:p110 titre:hors-t2 unite:euro
+p027-t254	2	6	93423770		action:p110-03 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:aide-publique-au-developpement programme:p110 unite:euro
+p027-t254	3	1	0		budget:budget-general etape:plf exercice:2026 grandeur:ae mission:aide-publique-au-developpement programme:p110 titre:t2 unite:euro
+p027-t254	3	2	1352435000		budget:budget-general etape:plf exercice:2026 grandeur:ae mission:aide-publique-au-developpement programme:p110 titre:hors-t2 unite:euro
+p027-t254	3	3	1352435000		budget:budget-general etape:plf exercice:2026 grandeur:ae mission:aide-publique-au-developpement programme:p110 unite:euro
+p027-t254	3	4	0		budget:budget-general etape:plf exercice:2026 grandeur:cp mission:aide-publique-au-developpement programme:p110 titre:t2 unite:euro
+p027-t254	3	5	1289107524		budget:budget-general etape:plf exercice:2026 grandeur:cp mission:aide-publique-au-developpement programme:p110 titre:hors-t2 unite:euro
+p027-t254	3	6	1289107524		budget:budget-general etape:plf exercice:2026 grandeur:cp mission:aide-publique-au-developpement programme:p110 unite:euro
+p055-t267	3	1	145000000		budget:budget-general etape:plf exercice:2026 grandeur:ae mission:aide-publique-au-developpement programme:p365 titre:t7 unite:euro
+p055-t398	3	1	145000000		budget:budget-general etape:plf exercice:2026 grandeur:cp mission:aide-publique-au-developpement programme:p365 titre:t7 unite:euro
+p056-t461	0	1	0		action:p365-01 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:aide-publique-au-developpement programme:p365 titre:t2 unite:euro
+p056-t461	0	2	100000000		action:p365-01 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:aide-publique-au-developpement programme:p365 titre:hors-t2 unite:euro
+p056-t461	0	3	100000000		action:p365-01 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:aide-publique-au-developpement programme:p365 unite:euro
+p056-t461	0	4	0		action:p365-01 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:aide-publique-au-developpement programme:p365 titre:t2 unite:euro
+p056-t461	0	5	100000000		action:p365-01 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:aide-publique-au-developpement programme:p365 titre:hors-t2 unite:euro
+p056-t461	0	6	100000000		action:p365-01 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:aide-publique-au-developpement programme:p365 unite:euro
+p056-t461	1	1	0		budget:budget-general etape:plf exercice:2026 grandeur:ae mission:aide-publique-au-developpement programme:p365 titre:t2 unite:euro
+p056-t461	1	2	100000000		budget:budget-general etape:plf exercice:2026 grandeur:ae mission:aide-publique-au-developpement programme:p365 titre:hors-t2 unite:euro
+p056-t461	1	3	100000000		budget:budget-general etape:plf exercice:2026 grandeur:ae mission:aide-publique-au-developpement programme:p365 unite:euro
+p056-t461	1	4	0		budget:budget-general etape:plf exercice:2026 grandeur:cp mission:aide-publique-au-developpement programme:p365 titre:t2 unite:euro
+p056-t461	1	5	100000000		budget:budget-general etape:plf exercice:2026 grandeur:cp mission:aide-publique-au-developpement programme:p365 titre:hors-t2 unite:euro
+p056-t461	1	6	100000000		budget:budget-general etape:plf exercice:2026 grandeur:cp mission:aide-publique-au-developpement programme:p365 unite:euro
+p071-t267	0	2	3000000		action:p209-02 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:aide-publique-au-developpement programme:p209 titre:t3 unite:euro
+p071-t267	0	3	1363865338		action:p209-02 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:aide-publique-au-developpement programme:p209 titre:t6 unite:euro
+p071-t267	0	4	1366865338		action:p209-02 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:aide-publique-au-developpement programme:p209 unite:euro
+p071-t267	1	2	1301539		action:p209-02 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:aide-publique-au-developpement programme:p209 titre:t3 unite:euro
+p071-t267	1	3	649470487		action:p209-02 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:aide-publique-au-developpement programme:p209 titre:t6 unite:euro
+p071-t267	1	4	650772026		action:p209-02 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:aide-publique-au-developpement programme:p209 unite:euro
+p071-t267	2	2	550000		action:p209-05 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:aide-publique-au-developpement programme:p209 titre:t3 unite:euro
+p071-t267	2	3	236548051		action:p209-05 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:aide-publique-au-developpement programme:p209 titre:t6 unite:euro
+p071-t267	2	4	237098051		action:p209-05 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:aide-publique-au-developpement programme:p209 unite:euro
+p071-t267	3	2	550000		action:p209-05 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:aide-publique-au-developpement programme:p209 titre:t3 unite:euro
+p071-t267	3	3	59950000		action:p209-05 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:aide-publique-au-developpement programme:p209 titre:t6 unite:euro
+p071-t267	3	4	60500000		action:p209-05 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:aide-publique-au-developpement programme:p209 unite:euro
+p071-t267	4	2	0		action:p209-07 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:aide-publique-au-developpement programme:p209 titre:t3 unite:euro
+p071-t267	4	3	144104662		action:p209-07 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:aide-publique-au-developpement programme:p209 titre:t6 unite:euro
+p071-t267	4	4	144104662		action:p209-07 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:aide-publique-au-developpement programme:p209 unite:euro
+p071-t267	5	2	0		action:p209-07 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:aide-publique-au-developpement programme:p209 titre:t3 unite:euro
+p071-t267	5	3	124688830		action:p209-07 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:aide-publique-au-developpement programme:p209 titre:t6 unite:euro
+p071-t267	5	4	124688830		action:p209-07 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:aide-publique-au-developpement programme:p209 unite:euro
+p071-t267	6	2	0		action:p209-10 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:aide-publique-au-developpement programme:p209 titre:t3 unite:euro
+p071-t267	6	3	0		action:p209-10 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:aide-publique-au-developpement programme:p209 titre:t6 unite:euro
+p071-t267	6	4	0		action:p209-10 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:aide-publique-au-developpement programme:p209 unite:euro
+p071-t267	7	2	1645433		action:p209-10 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:aide-publique-au-developpement programme:p209 titre:t3 unite:euro
+p071-t267	7	3	292354567		action:p209-10 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:aide-publique-au-developpement programme:p209 titre:t6 unite:euro
+p071-t267	7	4	294000000		action:p209-10 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:aide-publique-au-developpement programme:p209 unite:euro
+p071-t267	8	2	0		action:p209-10 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:aide-publique-au-developpement programme:p209 sous-action:p209-10-01 titre:t3 unite:euro
+p071-t267	8	3	0		action:p209-10 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:aide-publique-au-developpement programme:p209 sous-action:p209-10-01 titre:t6 unite:euro
+p071-t267	8	4	0		action:p209-10 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:aide-publique-au-developpement programme:p209 sous-action:p209-10-01 unite:euro
+p071-t267	9	2	1645433		action:p209-10 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:aide-publique-au-developpement programme:p209 sous-action:p209-10-01 titre:t3 unite:euro
+p071-t267	9	3	242354567		action:p209-10 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:aide-publique-au-developpement programme:p209 sous-action:p209-10-01 titre:t6 unite:euro
+p071-t267	9	4	244000000		action:p209-10 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:aide-publique-au-developpement programme:p209 sous-action:p209-10-01 unite:euro
+p071-t267	10	2	0		action:p209-10 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:aide-publique-au-developpement programme:p209 sous-action:p209-10-02 titre:t3 unite:euro
+p071-t267	10	3	0		action:p209-10 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:aide-publique-au-developpement programme:p209 sous-action:p209-10-02 titre:t6 unite:euro
+p071-t267	10	4	0		action:p209-10 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:aide-publique-au-developpement programme:p209 sous-action:p209-10-02 unite:euro
+p071-t267	11	2	0		action:p209-10 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:aide-publique-au-developpement programme:p209 sous-action:p209-10-02 titre:t3 unite:euro
+p071-t267	11	3	50000000		action:p209-10 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:aide-publique-au-developpement programme:p209 sous-action:p209-10-02 titre:t6 unite:euro
+p071-t267	11	4	50000000		action:p209-10 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:aide-publique-au-developpement programme:p209 sous-action:p209-10-02 unite:euro
+p071-t267	12	2	3550000		budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:aide-publique-au-developpement programme:p209 titre:t3 unite:euro
+p071-t267	12	3	1744518051		budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:aide-publique-au-developpement programme:p209 titre:t6 unite:euro
+p071-t267	12	4	1748068051		budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:aide-publique-au-developpement programme:p209 unite:euro
+p071-t267	13	2	3496972		budget:budget-general etape:plf exercice:2026 grandeur:ae mission:aide-publique-au-developpement programme:p209 titre:t3 unite:euro
+p071-t267	13	3	1126463884		budget:budget-general etape:plf exercice:2026 grandeur:ae mission:aide-publique-au-developpement programme:p209 titre:t6 unite:euro
+p071-t267	13	4	1129960856		budget:budget-general etape:plf exercice:2026 grandeur:ae mission:aide-publique-au-developpement programme:p209 unite:euro
+p071-t507	0	2	3000000		action:p209-02 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:aide-publique-au-developpement programme:p209 titre:t3 unite:euro
+p071-t507	0	3	1557410937		action:p209-02 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:aide-publique-au-developpement programme:p209 titre:t6 unite:euro
+p071-t507	0	4	1560410937		action:p209-02 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:aide-publique-au-developpement programme:p209 unite:euro
+p071-t507	1	2	2124900		action:p209-02 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:aide-publique-au-developpement programme:p209 titre:t3 unite:euro
+p071-t507	1	3	1060277920		action:p209-02 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:aide-publique-au-developpement programme:p209 titre:t6 unite:euro
+p071-t507	1	4	1062402820		action:p209-02 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:aide-publique-au-developpement programme:p209 unite:euro
+p071-t507	2	2	6800000		action:p209-05 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:aide-publique-au-developpement programme:p209 titre:t3 unite:euro
+p071-t507	2	3	265613377		action:p209-05 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:aide-publique-au-developpement programme:p209 titre:t6 unite:euro
+p071-t507	2	4	272413377		action:p209-05 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:aide-publique-au-developpement programme:p209 unite:euro
+p071-t507	3	2	7337326		action:p209-05 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:aide-publique-au-developpement programme:p209 titre:t3 unite:euro
+p071-t507	3	3	53500000		action:p209-05 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:aide-publique-au-developpement programme:p209 titre:t6 unite:euro
+p071-t507	3	4	60837326		action:p209-05 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:aide-publique-au-developpement programme:p209 unite:euro
+p071-t507	4	2	0		action:p209-07 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:aide-publique-au-developpement programme:p209 titre:t3 unite:euro
+p071-t507	4	3	144104662		action:p209-07 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:aide-publique-au-developpement programme:p209 titre:t6 unite:euro
+p071-t507	4	4	144104662		action:p209-07 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:aide-publique-au-developpement programme:p209 unite:euro
+p071-t507	5	2	0		action:p209-07 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:aide-publique-au-developpement programme:p209 titre:t3 unite:euro
+p071-t507	5	3	124688830		action:p209-07 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:aide-publique-au-developpement programme:p209 titre:t6 unite:euro
+p071-t507	5	4	124688830		action:p209-07 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:aide-publique-au-developpement programme:p209 unite:euro
+p071-t507	6	2	0		action:p209-10 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:aide-publique-au-developpement programme:p209 titre:t3 unite:euro
+p071-t507	6	3	0		action:p209-10 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:aide-publique-au-developpement programme:p209 titre:t6 unite:euro
+p071-t507	6	4	0		action:p209-10 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:aide-publique-au-developpement programme:p209 unite:euro
+p071-t507	7	2	1645433		action:p209-10 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:aide-publique-au-developpement programme:p209 titre:t3 unite:euro
+p071-t507	7	3	292354567		action:p209-10 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:aide-publique-au-developpement programme:p209 titre:t6 unite:euro
+p071-t507	7	4	294000000		action:p209-10 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:aide-publique-au-developpement programme:p209 unite:euro
+p071-t507	8	2	0		action:p209-10 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:aide-publique-au-developpement programme:p209 sous-action:p209-10-01 titre:t3 unite:euro
+p071-t507	8	3	0		action:p209-10 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:aide-publique-au-developpement programme:p209 sous-action:p209-10-01 titre:t6 unite:euro
+p071-t507	8	4	0		action:p209-10 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:aide-publique-au-developpement programme:p209 sous-action:p209-10-01 unite:euro
+p071-t507	9	2	1645433		action:p209-10 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:aide-publique-au-developpement programme:p209 sous-action:p209-10-01 titre:t3 unite:euro
+p071-t507	9	3	242354567		action:p209-10 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:aide-publique-au-developpement programme:p209 sous-action:p209-10-01 titre:t6 unite:euro
+p071-t507	9	4	244000000		action:p209-10 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:aide-publique-au-developpement programme:p209 sous-action:p209-10-01 unite:euro
+p071-t507	10	2	0		action:p209-10 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:aide-publique-au-developpement programme:p209 sous-action:p209-10-02 titre:t3 unite:euro
+p071-t507	10	3	0		action:p209-10 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:aide-publique-au-developpement programme:p209 sous-action:p209-10-02 titre:t6 unite:euro
+p071-t507	10	4	0		action:p209-10 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:aide-publique-au-developpement programme:p209 sous-action:p209-10-02 unite:euro
+p071-t507	11	2	0		action:p209-10 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:aide-publique-au-developpement programme:p209 sous-action:p209-10-02 titre:t3 unite:euro
+p071-t507	11	3	50000000		action:p209-10 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:aide-publique-au-developpement programme:p209 sous-action:p209-10-02 titre:t6 unite:euro
+p071-t507	11	4	50000000		action:p209-10 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:aide-publique-au-developpement programme:p209 sous-action:p209-10-02 unite:euro
+p071-t507	12	2	9800000		budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:aide-publique-au-developpement programme:p209 titre:t3 unite:euro
+p071-t507	12	3	1967128976		budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:aide-publique-au-developpement programme:p209 titre:t6 unite:euro
+p071-t507	12	4	1976928976		budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:aide-publique-au-developpement programme:p209 unite:euro
+p071-t507	13	2	11107659		budget:budget-general etape:plf exercice:2026 grandeur:cp mission:aide-publique-au-developpement programme:p209 titre:t3 unite:euro
+p071-t507	13	3	1530821317		budget:budget-general etape:plf exercice:2026 grandeur:cp mission:aide-publique-au-developpement programme:p209 titre:t6 unite:euro
+p071-t507	13	4	1541928976		budget:budget-general etape:plf exercice:2026 grandeur:cp mission:aide-publique-au-developpement programme:p209 unite:euro
+p073-t241	0	1	0		action:p209-02 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:aide-publique-au-developpement programme:p209 titre:t2 unite:euro
+p073-t241	0	2	650772026		action:p209-02 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:aide-publique-au-developpement programme:p209 titre:hors-t2 unite:euro
+p073-t241	0	3	650772026		action:p209-02 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:aide-publique-au-developpement programme:p209 unite:euro
+p073-t241	0	4	0		action:p209-02 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:aide-publique-au-developpement programme:p209 titre:t2 unite:euro
+p073-t241	0	5	1062402820		action:p209-02 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:aide-publique-au-developpement programme:p209 titre:hors-t2 unite:euro
+p073-t241	0	6	1062402820		action:p209-02 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:aide-publique-au-developpement programme:p209 unite:euro
+p073-t241	1	1	0		action:p209-05 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:aide-publique-au-developpement programme:p209 titre:t2 unite:euro
+p073-t241	1	2	60500000		action:p209-05 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:aide-publique-au-developpement programme:p209 titre:hors-t2 unite:euro
+p073-t241	1	3	60500000		action:p209-05 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:aide-publique-au-developpement programme:p209 unite:euro
+p073-t241	1	4	0		action:p209-05 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:aide-publique-au-developpement programme:p209 titre:t2 unite:euro
+p073-t241	1	5	60837326		action:p209-05 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:aide-publique-au-developpement programme:p209 titre:hors-t2 unite:euro
+p073-t241	1	6	60837326		action:p209-05 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:aide-publique-au-developpement programme:p209 unite:euro
+p073-t241	2	1	0		action:p209-07 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:aide-publique-au-developpement programme:p209 titre:t2 unite:euro
+p073-t241	2	2	124688830		action:p209-07 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:aide-publique-au-developpement programme:p209 titre:hors-t2 unite:euro
+p073-t241	2	3	124688830		action:p209-07 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:aide-publique-au-developpement programme:p209 unite:euro
+p073-t241	2	4	0		action:p209-07 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:aide-publique-au-developpement programme:p209 titre:t2 unite:euro
+p073-t241	2	5	124688830		action:p209-07 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:aide-publique-au-developpement programme:p209 titre:hors-t2 unite:euro
+p073-t241	2	6	124688830		action:p209-07 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:aide-publique-au-developpement programme:p209 unite:euro
+p073-t241	3	1	0		action:p209-10 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:aide-publique-au-developpement programme:p209 titre:t2 unite:euro
+p073-t241	3	2	294000000		action:p209-10 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:aide-publique-au-developpement programme:p209 titre:hors-t2 unite:euro
+p073-t241	3	3	294000000		action:p209-10 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:aide-publique-au-developpement programme:p209 unite:euro
+p073-t241	3	4	0		action:p209-10 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:aide-publique-au-developpement programme:p209 titre:t2 unite:euro
+p073-t241	3	5	294000000		action:p209-10 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:aide-publique-au-developpement programme:p209 titre:hors-t2 unite:euro
+p073-t241	3	6	294000000		action:p209-10 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:aide-publique-au-developpement programme:p209 unite:euro
+p073-t241	4	1	0		action:p209-10 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:aide-publique-au-developpement programme:p209 sous-action:p209-10-01 titre:t2 unite:euro
+p073-t241	4	2	244000000		action:p209-10 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:aide-publique-au-developpement programme:p209 sous-action:p209-10-01 titre:hors-t2 unite:euro
+p073-t241	4	3	244000000		action:p209-10 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:aide-publique-au-developpement programme:p209 sous-action:p209-10-01 unite:euro
+p073-t241	4	4	0		action:p209-10 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:aide-publique-au-developpement programme:p209 sous-action:p209-10-01 titre:t2 unite:euro
+p073-t241	4	5	244000000		action:p209-10 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:aide-publique-au-developpement programme:p209 sous-action:p209-10-01 titre:hors-t2 unite:euro
+p073-t241	4	6	244000000		action:p209-10 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:aide-publique-au-developpement programme:p209 sous-action:p209-10-01 unite:euro
+p073-t241	5	1	0		action:p209-10 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:aide-publique-au-developpement programme:p209 sous-action:p209-10-02 titre:t2 unite:euro
+p073-t241	5	2	50000000		action:p209-10 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:aide-publique-au-developpement programme:p209 sous-action:p209-10-02 titre:hors-t2 unite:euro
+p073-t241	5	3	50000000		action:p209-10 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:aide-publique-au-developpement programme:p209 sous-action:p209-10-02 unite:euro
+p073-t241	5	4	0		action:p209-10 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:aide-publique-au-developpement programme:p209 sous-action:p209-10-02 titre:t2 unite:euro
+p073-t241	5	5	50000000		action:p209-10 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:aide-publique-au-developpement programme:p209 sous-action:p209-10-02 titre:hors-t2 unite:euro
+p073-t241	5	6	50000000		action:p209-10 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:aide-publique-au-developpement programme:p209 sous-action:p209-10-02 unite:euro
+p073-t241	6	1	0		budget:budget-general etape:plf exercice:2026 grandeur:ae mission:aide-publique-au-developpement programme:p209 titre:t2 unite:euro
+p073-t241	6	2	1129960856		budget:budget-general etape:plf exercice:2026 grandeur:ae mission:aide-publique-au-developpement programme:p209 titre:hors-t2 unite:euro
+p073-t241	6	3	1129960856		budget:budget-general etape:plf exercice:2026 grandeur:ae mission:aide-publique-au-developpement programme:p209 unite:euro
+p073-t241	6	4	0		budget:budget-general etape:plf exercice:2026 grandeur:cp mission:aide-publique-au-developpement programme:p209 titre:t2 unite:euro
+p073-t241	6	5	1541928976		budget:budget-general etape:plf exercice:2026 grandeur:cp mission:aide-publique-au-developpement programme:p209 titre:hors-t2 unite:euro
+p073-t241	6	6	1541928976		budget:budget-general etape:plf exercice:2026 grandeur:cp mission:aide-publique-au-developpement programme:p209 unite:euro
+p110-t254	0	1	0		action:p370-01 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:aide-publique-au-developpement programme:p370 titre:t2 unite:euro
+p110-t254	0	2	0		action:p370-01 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:aide-publique-au-developpement programme:p370 titre:hors-t2 unite:euro
+p110-t254	0	3	0		action:p370-01 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:aide-publique-au-developpement programme:p370 unite:euro
+p110-t254	0	4	0		action:p370-01 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:aide-publique-au-developpement programme:p370 titre:t2 unite:euro
+p110-t254	0	5	0		action:p370-01 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:aide-publique-au-developpement programme:p370 titre:hors-t2 unite:euro
+p110-t254	0	6	0		action:p370-01 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:aide-publique-au-developpement programme:p370 unite:euro
+p110-t254	1	1	0		action:p370-02 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:aide-publique-au-developpement programme:p370 titre:t2 unite:euro
+p110-t254	1	2	0		action:p370-02 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:aide-publique-au-developpement programme:p370 titre:hors-t2 unite:euro
+p110-t254	1	3	0		action:p370-02 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:aide-publique-au-developpement programme:p370 unite:euro
+p110-t254	1	4	0		action:p370-02 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:aide-publique-au-developpement programme:p370 titre:t2 unite:euro
+p110-t254	1	5	0		action:p370-02 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:aide-publique-au-developpement programme:p370 titre:hors-t2 unite:euro
+p110-t254	1	6	0		action:p370-02 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:aide-publique-au-developpement programme:p370 unite:euro
+p110-t254	2	1	0		budget:budget-general etape:plf exercice:2026 grandeur:ae mission:aide-publique-au-developpement programme:p370 titre:t2 unite:euro
+p110-t254	2	2	0		budget:budget-general etape:plf exercice:2026 grandeur:ae mission:aide-publique-au-developpement programme:p370 titre:hors-t2 unite:euro
+p110-t254	2	3	0		budget:budget-general etape:plf exercice:2026 grandeur:ae mission:aide-publique-au-developpement programme:p370 unite:euro
+p110-t254	2	4	0		budget:budget-general etape:plf exercice:2026 grandeur:cp mission:aide-publique-au-developpement programme:p370 titre:t2 unite:euro
+p110-t254	2	5	0		budget:budget-general etape:plf exercice:2026 grandeur:cp mission:aide-publique-au-developpement programme:p370 titre:hors-t2 unite:euro
+p110-t254	2	6	0		budget:budget-general etape:plf exercice:2026 grandeur:cp mission:aide-publique-au-developpement programme:p370 unite:euro
+p119-t254	0	1	0		action:p384-01 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:aide-publique-au-developpement programme:p384 titre:t2 unite:euro
+p119-t254	0	2	1843685704		action:p384-01 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:aide-publique-au-developpement programme:p384 titre:hors-t2 unite:euro
+p119-t254	0	3	1843685704		action:p384-01 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:aide-publique-au-developpement programme:p384 unite:euro
+p119-t254	0	4	0		action:p384-01 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:aide-publique-au-developpement programme:p384 titre:t2 unite:euro
+p119-t254	0	5	738000000		action:p384-01 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:aide-publique-au-developpement programme:p384 titre:hors-t2 unite:euro
+p119-t254	0	6	738000000		action:p384-01 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:aide-publique-au-developpement programme:p384 unite:euro
+p119-t254	1	1	0		budget:budget-general etape:plf exercice:2026 grandeur:ae mission:aide-publique-au-developpement programme:p384 titre:t2 unite:euro
+p119-t254	1	2	1843685704		budget:budget-general etape:plf exercice:2026 grandeur:ae mission:aide-publique-au-developpement programme:p384 titre:hors-t2 unite:euro
+p119-t254	1	3	1843685704		budget:budget-general etape:plf exercice:2026 grandeur:ae mission:aide-publique-au-developpement programme:p384 unite:euro
+p119-t254	1	4	0		budget:budget-general etape:plf exercice:2026 grandeur:cp mission:aide-publique-au-developpement programme:p384 titre:t2 unite:euro
+p119-t254	1	5	738000000		budget:budget-general etape:plf exercice:2026 grandeur:cp mission:aide-publique-au-developpement programme:p384 titre:hors-t2 unite:euro
+p119-t254	1	6	738000000		budget:budget-general etape:plf exercice:2026 grandeur:cp mission:aide-publique-au-developpement programme:p384 unite:euro

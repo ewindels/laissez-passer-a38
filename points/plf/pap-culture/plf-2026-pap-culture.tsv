@@ -1,0 +1,539 @@
+tableau	rangee	colonne	valeur	facteur	tags
+p017-t225	0	2	1279529512		budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:culture programme:p175 unite:euro
+p017-t225	0	5	1251197231		budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:culture programme:p175 unite:euro
+p017-t225	1	2	1047381960		budget:budget-general etape:plf exercice:2026 grandeur:ae mission:culture programme:p175 unite:euro
+p017-t225	1	5	1145372429		budget:budget-general etape:plf exercice:2026 grandeur:cp mission:culture programme:p175 unite:euro
+p017-t225	2	2	610267542		action:p175-01 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:culture programme:p175 unite:euro
+p017-t225	2	5	551794768		action:p175-01 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:culture programme:p175 unite:euro
+p017-t225	3	2	400231478		action:p175-01 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:culture programme:p175 unite:euro
+p017-t225	3	5	437068491		action:p175-01 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:culture programme:p175 unite:euro
+p017-t225	4	2	38441470		action:p175-02 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:culture programme:p175 unite:euro
+p017-t225	4	5	38355685		action:p175-02 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:culture programme:p175 unite:euro
+p017-t225	5	2	38639229		action:p175-02 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:culture programme:p175 unite:euro
+p017-t225	5	5	38630595		action:p175-02 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:culture programme:p175 unite:euro
+p017-t225	6	2	428346518		action:p175-03 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:culture programme:p175 unite:euro
+p017-t225	6	5	439521463		action:p175-03 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:culture programme:p175 unite:euro
+p017-t225	7	2	403315985		action:p175-03 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:culture programme:p175 unite:euro
+p017-t225	7	5	440949321		action:p175-03 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:culture programme:p175 unite:euro
+p017-t225	8	2	28008791		action:p175-04 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:culture programme:p175 unite:euro
+p017-t225	8	5	49018923		action:p175-04 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:culture programme:p175 unite:euro
+p017-t225	9	2	30508192		action:p175-04 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:culture programme:p175 unite:euro
+p017-t225	9	5	55789225		action:p175-04 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:culture programme:p175 unite:euro
+p017-t225	10	2	9356117		action:p175-08 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:culture programme:p175 unite:euro
+p017-t225	10	5	9335238		action:p175-08 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:culture programme:p175 unite:euro
+p017-t225	11	2	9358130		action:p175-08 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:culture programme:p175 unite:euro
+p017-t225	11	5	9341245		action:p175-08 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:culture programme:p175 unite:euro
+p017-t225	12	2	165109074		action:p175-09 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:culture programme:p175 unite:euro
+p017-t225	12	5	163171154		action:p175-09 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:culture programme:p175 unite:euro
+p017-t225	13	2	165328946		action:p175-09 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:culture programme:p175 unite:euro
+p017-t225	13	5	163593552		action:p175-09 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:culture programme:p175 unite:euro
+p017-t225	14	2	1072642546		budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:culture programme:p131 unite:euro
+p017-t225	14	5	1043774435		budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:culture programme:p131 unite:euro
+p017-t225	15	2	1080312811		budget:budget-general etape:plf exercice:2026 grandeur:ae mission:culture programme:p131 unite:euro
+p017-t225	15	5	1009899700		budget:budget-general etape:plf exercice:2026 grandeur:cp mission:culture programme:p131 unite:euro
+p017-t225	16	2	848945427		action:p131-01 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:culture programme:p131 unite:euro
+p017-t225	16	5	819438642		action:p131-01 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:culture programme:p131 unite:euro
+p017-t225	17	2	820779370		action:p131-01 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:culture programme:p131 unite:euro
+p017-t225	17	5	789366589		action:p131-01 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:culture programme:p131 unite:euro
+p017-t225	18	2	151977959		action:p131-02 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:culture programme:p131 unite:euro
+p017-t225	18	5	152616633		action:p131-02 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:culture programme:p131 unite:euro
+p017-t225	19	2	192814281		action:p131-02 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:culture programme:p131 unite:euro
+p017-t225	19	5	153813951		action:p131-02 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:culture programme:p131 unite:euro
+p017-t225	20	2	71719160		action:p131-06 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:culture programme:p131 unite:euro
+p017-t225	20	5	71719160		action:p131-06 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:culture programme:p131 unite:euro
+p017-t225	21	2	66719160		action:p131-06 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:culture programme:p131 unite:euro
+p017-t225	21	5	66719160		action:p131-06 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:culture programme:p131 unite:euro
+p017-t225	22	2	810781961		budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:culture programme:p361 unite:euro
+p017-t225	22	5	759910851		budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:culture programme:p361 unite:euro
+p017-t225	23	2	737642989		budget:budget-general etape:plf exercice:2026 grandeur:ae mission:culture programme:p361 unite:euro
+p017-t225	23	5	722574664		budget:budget-general etape:plf exercice:2026 grandeur:cp mission:culture programme:p361 unite:euro
+p017-t225	24	2	360662950		action:p361-01 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:culture programme:p361 unite:euro
+p017-t225	24	5	319286983		action:p361-01 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:culture programme:p361 unite:euro
+p017-t225	25	2	331666684		action:p361-01 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:culture programme:p361 unite:euro
+p017-t225	25	5	322563981		action:p361-01 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:culture programme:p361 unite:euro
+p017-t225	26	2	323156205		action:p361-02 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:culture programme:p361 unite:euro
+p017-t225	26	5	314223040		action:p361-02 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:culture programme:p361 unite:euro
+p017-t225	27	2	278892185		action:p361-02 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:culture programme:p361 unite:euro
+p017-t225	27	5	273426182		action:p361-02 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:culture programme:p361 unite:euro
+p017-t225	28	2	4224338		action:p361-03 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:culture programme:p361 unite:euro
+p017-t225	28	5	4224338		action:p361-03 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:culture programme:p361 unite:euro
+p017-t225	29	2	4224338		action:p361-03 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:culture programme:p361 unite:euro
+p017-t225	29	5	4224338		action:p361-03 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:culture programme:p361 unite:euro
+p017-t225	30	2	122738468		action:p361-04 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:culture programme:p361 unite:euro
+p017-t225	30	5	122176490		action:p361-04 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:culture programme:p361 unite:euro
+p017-t225	31	2	122859782		action:p361-04 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:culture programme:p361 unite:euro
+p017-t225	31	5	122360163		action:p361-04 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:culture programme:p361 unite:euro
+p017-t225	32	2	865785626		budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:culture programme:p224 unite:euro
+p017-t225	32	5	863145802		budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:culture programme:p224 unite:euro
+p017-t225	33	2	871150209		budget:budget-general etape:plf exercice:2026 grandeur:ae mission:culture programme:p224 unite:euro
+p017-t225	33	5	870010384		budget:budget-general etape:plf exercice:2026 grandeur:cp mission:culture programme:p224 unite:euro
+p017-t225	34	2	10940068		action:p224-06 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:culture programme:p224 unite:euro
+p017-t225	34	5	10933981		action:p224-06 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:culture programme:p224 unite:euro
+p017-t225	35	2	10540068		action:p224-06 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:culture programme:p224 unite:euro
+p017-t225	35	5	10533981		action:p224-06 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:culture programme:p224 unite:euro
+p017-t225	36	2	854845558		action:p224-07 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:culture programme:p224 unite:euro
+p017-t225	36	5	852211821		action:p224-07 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:culture programme:p224 unite:euro
+p017-t225	37	2	860610141		action:p224-07 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:culture programme:p224 unite:euro
+p017-t225	37	5	859476403		action:p224-07 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:culture programme:p224 unite:euro
+p017-t225	38	2	4028739645		budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:culture unite:euro
+p017-t225	38	5	3918028319		budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:culture unite:euro
+p017-t225	39	2	3736487969		budget:budget-general etape:plf exercice:2026 grandeur:ae mission:culture unite:euro
+p017-t225	39	5	3747857177		budget:budget-general etape:plf exercice:2026 grandeur:cp mission:culture unite:euro
+p033-t251	0	2	109959694		action:p175-01 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:culture programme:p175 titre:t3 unite:euro
+p033-t251	0	3	333738909		action:p175-01 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:culture programme:p175 titre:t5 unite:euro
+p033-t251	0	4	163914499		action:p175-01 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:culture programme:p175 titre:t6 unite:euro
+p033-t251	0	5	2654440		action:p175-01 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:culture programme:p175 titre:t7 unite:euro
+p033-t251	0	6	610267542		action:p175-01 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:culture programme:p175 unite:euro
+p033-t251	1	2	113092852		action:p175-01 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:culture programme:p175 titre:t3 unite:euro
+p033-t251	1	3	177049469		action:p175-01 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:culture programme:p175 titre:t5 unite:euro
+p033-t251	1	4	108434717		action:p175-01 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:culture programme:p175 titre:t6 unite:euro
+p033-t251	1	5	1654440		action:p175-01 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:culture programme:p175 titre:t7 unite:euro
+p033-t251	1	6	400231478		action:p175-01 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:culture programme:p175 unite:euro
+p033-t251	2	2	18737838		action:p175-02 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:culture programme:p175 titre:t3 unite:euro
+p033-t251	2	3	720283		action:p175-02 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:culture programme:p175 titre:t5 unite:euro
+p033-t251	2	4	18983349		action:p175-02 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:culture programme:p175 titre:t6 unite:euro
+p033-t251	2	5	0		action:p175-02 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:culture programme:p175 titre:t7 unite:euro
+p033-t251	2	6	38441470		action:p175-02 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:culture programme:p175 unite:euro
+p033-t251	3	2	18735597		action:p175-02 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:culture programme:p175 titre:t3 unite:euro
+p033-t251	3	3	920283		action:p175-02 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:culture programme:p175 titre:t5 unite:euro
+p033-t251	3	4	18983349		action:p175-02 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:culture programme:p175 titre:t6 unite:euro
+p033-t251	3	5	0		action:p175-02 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:culture programme:p175 titre:t7 unite:euro
+p033-t251	3	6	38639229		action:p175-02 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:culture programme:p175 unite:euro
+p033-t251	4	2	329810277		action:p175-03 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:culture programme:p175 titre:t3 unite:euro
+p033-t251	4	3	45157052		action:p175-03 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:culture programme:p175 titre:t5 unite:euro
+p033-t251	4	4	53379189		action:p175-03 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:culture programme:p175 titre:t6 unite:euro
+p033-t251	4	5	0		action:p175-03 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:culture programme:p175 titre:t7 unite:euro
+p033-t251	4	6	428346518		action:p175-03 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:culture programme:p175 unite:euro
+p033-t251	5	2	327931364		action:p175-03 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:culture programme:p175 titre:t3 unite:euro
+p033-t251	5	3	34315672		action:p175-03 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:culture programme:p175 titre:t5 unite:euro
+p033-t251	5	4	41068949		action:p175-03 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:culture programme:p175 titre:t6 unite:euro
+p033-t251	5	5	0		action:p175-03 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:culture programme:p175 titre:t7 unite:euro
+p033-t251	5	6	403315985		action:p175-03 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:culture programme:p175 unite:euro
+p033-t251	6	2	14410361		action:p175-04 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:culture programme:p175 titre:t3 unite:euro
+p033-t251	6	3	5427698		action:p175-04 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:culture programme:p175 titre:t5 unite:euro
+p033-t251	6	4	8170732		action:p175-04 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:culture programme:p175 titre:t6 unite:euro
+p033-t251	6	5	0		action:p175-04 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:culture programme:p175 titre:t7 unite:euro
+p033-t251	6	6	28008791		action:p175-04 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:culture programme:p175 unite:euro
+p033-t251	7	2	14409762		action:p175-04 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:culture programme:p175 titre:t3 unite:euro
+p033-t251	7	3	7927698		action:p175-04 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:culture programme:p175 titre:t5 unite:euro
+p033-t251	7	4	8170732		action:p175-04 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:culture programme:p175 titre:t6 unite:euro
+p033-t251	7	5	0		action:p175-04 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:culture programme:p175 titre:t7 unite:euro
+p033-t251	7	6	30508192		action:p175-04 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:culture programme:p175 unite:euro
+p033-t251	8	2	48176		action:p175-08 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:culture programme:p175 titre:t3 unite:euro
+p033-t251	8	3	5525996		action:p175-08 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:culture programme:p175 titre:t5 unite:euro
+p033-t251	8	4	3781945		action:p175-08 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:culture programme:p175 titre:t6 unite:euro
+p033-t251	8	5	0		action:p175-08 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:culture programme:p175 titre:t7 unite:euro
+p033-t251	8	6	9356117		action:p175-08 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:culture programme:p175 unite:euro
+p033-t251	9	2	48000		action:p175-08 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:culture programme:p175 titre:t3 unite:euro
+p033-t251	9	3	5528185		action:p175-08 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:culture programme:p175 titre:t5 unite:euro
+p033-t251	9	4	3781945		action:p175-08 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:culture programme:p175 titre:t6 unite:euro
+p033-t251	9	5	0		action:p175-08 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:culture programme:p175 titre:t7 unite:euro
+p033-t251	9	6	9358130		action:p175-08 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:culture programme:p175 unite:euro
+p033-t251	10	2	97343056		action:p175-09 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:culture programme:p175 titre:t3 unite:euro
+p033-t251	10	3	5032382		action:p175-09 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:culture programme:p175 titre:t5 unite:euro
+p033-t251	10	4	62733636		action:p175-09 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:culture programme:p175 titre:t6 unite:euro
+p033-t251	10	5	0		action:p175-09 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:culture programme:p175 titre:t7 unite:euro
+p033-t251	10	6	165109074		action:p175-09 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:culture programme:p175 unite:euro
+p033-t251	11	2	97562928		action:p175-09 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:culture programme:p175 titre:t3 unite:euro
+p033-t251	11	3	1660048		action:p175-09 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:culture programme:p175 titre:t5 unite:euro
+p033-t251	11	4	66105970		action:p175-09 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:culture programme:p175 titre:t6 unite:euro
+p033-t251	11	5	0		action:p175-09 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:culture programme:p175 titre:t7 unite:euro
+p033-t251	11	6	165328946		action:p175-09 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:culture programme:p175 unite:euro
+p033-t251	12	2	570309402		budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:culture programme:p175 titre:t3 unite:euro
+p033-t251	12	3	395602320		budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:culture programme:p175 titre:t5 unite:euro
+p033-t251	12	4	310963350		budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:culture programme:p175 titre:t6 unite:euro
+p033-t251	12	5	2654440		budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:culture programme:p175 titre:t7 unite:euro
+p033-t251	12	6	1279529512		budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:culture programme:p175 unite:euro
+p033-t251	13	2	571780503		budget:budget-general etape:plf exercice:2026 grandeur:ae mission:culture programme:p175 titre:t3 unite:euro
+p033-t251	13	3	227401355		budget:budget-general etape:plf exercice:2026 grandeur:ae mission:culture programme:p175 titre:t5 unite:euro
+p033-t251	13	4	246545662		budget:budget-general etape:plf exercice:2026 grandeur:ae mission:culture programme:p175 titre:t6 unite:euro
+p033-t251	13	5	1654440		budget:budget-general etape:plf exercice:2026 grandeur:ae mission:culture programme:p175 titre:t7 unite:euro
+p033-t251	13	6	1047381960		budget:budget-general etape:plf exercice:2026 grandeur:ae mission:culture programme:p175 unite:euro
+p033-t478	0	2	109667931		action:p175-01 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:culture programme:p175 titre:t3 unite:euro
+p033-t478	0	3	271290811		action:p175-01 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:culture programme:p175 titre:t5 unite:euro
+p033-t478	0	4	168187510		action:p175-01 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:culture programme:p175 titre:t6 unite:euro
+p033-t478	0	5	2648516		action:p175-01 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:culture programme:p175 titre:t7 unite:euro
+p033-t478	0	6	551794768		action:p175-01 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:culture programme:p175 unite:euro
+p033-t478	1	2	113086503		action:p175-01 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:culture programme:p175 titre:t3 unite:euro
+p033-t478	1	3	197388055		action:p175-01 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:culture programme:p175 titre:t5 unite:euro
+p033-t478	1	4	124945417		action:p175-01 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:culture programme:p175 titre:t6 unite:euro
+p033-t478	1	5	1648516		action:p175-01 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:culture programme:p175 titre:t7 unite:euro
+p033-t478	1	6	437068491		action:p175-01 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:culture programme:p175 unite:euro
+p033-t478	2	2	18696023		action:p175-02 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:culture programme:p175 titre:t3 unite:euro
+p033-t478	2	3	718676		action:p175-02 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:culture programme:p175 titre:t5 unite:euro
+p033-t478	2	4	18940986		action:p175-02 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:culture programme:p175 titre:t6 unite:euro
+p033-t478	2	5	0		action:p175-02 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:culture programme:p175 titre:t7 unite:euro
+p033-t478	2	6	38355685		action:p175-02 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:culture programme:p175 unite:euro
+p033-t478	3	2	18734810		action:p175-02 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:culture programme:p175 titre:t3 unite:euro
+p033-t478	3	3	918676		action:p175-02 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:culture programme:p175 titre:t5 unite:euro
+p033-t478	3	4	18977109		action:p175-02 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:culture programme:p175 titre:t6 unite:euro
+p033-t478	3	5	0		action:p175-02 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:culture programme:p175 titre:t7 unite:euro
+p033-t478	3	6	38630595		action:p175-02 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:culture programme:p175 unite:euro
+p033-t478	4	2	331862252		action:p175-03 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:culture programme:p175 titre:t3 unite:euro
+p033-t478	4	3	69608077		action:p175-03 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:culture programme:p175 titre:t5 unite:euro
+p033-t478	4	4	38051134		action:p175-03 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:culture programme:p175 titre:t6 unite:euro
+p033-t478	4	5	0		action:p175-03 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:culture programme:p175 titre:t7 unite:euro
+p033-t478	4	6	439521463		action:p175-03 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:culture programme:p175 unite:euro
+p033-t478	5	2	327903033		action:p175-03 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:culture programme:p175 titre:t3 unite:euro
+p033-t478	5	3	67464052		action:p175-03 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:culture programme:p175 titre:t5 unite:euro
+p033-t478	5	4	45582236		action:p175-03 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:culture programme:p175 titre:t6 unite:euro
+p033-t478	5	5	0		action:p175-03 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:culture programme:p175 titre:t7 unite:euro
+p033-t478	5	6	440949321		action:p175-03 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:culture programme:p175 unite:euro
+p033-t478	6	2	14378203		action:p175-04 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:culture programme:p175 titre:t3 unite:euro
+p033-t478	6	3	26488223		action:p175-04 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:culture programme:p175 titre:t5 unite:euro
+p033-t478	6	4	8152497		action:p175-04 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:culture programme:p175 titre:t6 unite:euro
+p033-t478	6	5	0		action:p175-04 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:culture programme:p175 titre:t7 unite:euro
+p033-t478	6	6	49018923		action:p175-04 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:culture programme:p175 unite:euro
+p033-t478	7	2	14377969		action:p175-04 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:culture programme:p175 titre:t3 unite:euro
+p033-t478	7	3	33241618		action:p175-04 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:culture programme:p175 titre:t5 unite:euro
+p033-t478	7	4	8169638		action:p175-04 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:culture programme:p175 titre:t6 unite:euro
+p033-t478	7	5	0		action:p175-04 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:culture programme:p175 titre:t7 unite:euro
+p033-t478	7	6	55789225		action:p175-04 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:culture programme:p175 unite:euro
+p033-t478	8	2	48069		action:p175-08 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:culture programme:p175 titre:t3 unite:euro
+p033-t478	8	3	5513664		action:p175-08 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:culture programme:p175 titre:t5 unite:euro
+p033-t478	8	4	3773505		action:p175-08 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:culture programme:p175 titre:t6 unite:euro
+p033-t478	8	5	0		action:p175-08 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:culture programme:p175 titre:t7 unite:euro
+p033-t478	8	6	9335238		action:p175-08 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:culture programme:p175 unite:euro
+p033-t478	9	2	48000		action:p175-08 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:culture programme:p175 titre:t3 unite:euro
+p033-t478	9	3	5515981		action:p175-08 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:culture programme:p175 titre:t5 unite:euro
+p033-t478	9	4	3777264		action:p175-08 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:culture programme:p175 titre:t6 unite:euro
+p033-t478	9	5	0		action:p175-08 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:culture programme:p175 titre:t7 unite:euro
+p033-t478	9	6	9341245		action:p175-08 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:culture programme:p175 unite:euro
+p033-t478	10	2	96998423		action:p175-09 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:culture programme:p175 titre:t3 unite:euro
+p033-t478	10	3	3579090		action:p175-09 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:culture programme:p175 titre:t5 unite:euro
+p033-t478	10	4	62593641		action:p175-09 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:culture programme:p175 titre:t6 unite:euro
+p033-t478	10	5	0		action:p175-09 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:culture programme:p175 titre:t7 unite:euro
+p033-t478	10	6	163171154		action:p175-09 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:culture programme:p175 unite:euro
+p033-t478	11	2	97562575		action:p175-09 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:culture programme:p175 titre:t3 unite:euro
+p033-t478	11	3	1458426		action:p175-09 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:culture programme:p175 titre:t5 unite:euro
+p033-t478	11	4	64572551		action:p175-09 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:culture programme:p175 titre:t6 unite:euro
+p033-t478	11	5	0		action:p175-09 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:culture programme:p175 titre:t7 unite:euro
+p033-t478	11	6	163593552		action:p175-09 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:culture programme:p175 unite:euro
+p033-t478	12	2	571650901		budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:culture programme:p175 titre:t3 unite:euro
+p033-t478	12	3	377198541		budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:culture programme:p175 titre:t5 unite:euro
+p033-t478	12	4	299699273		budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:culture programme:p175 titre:t6 unite:euro
+p033-t478	12	5	2648516		budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:culture programme:p175 titre:t7 unite:euro
+p033-t478	12	6	1251197231		budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:culture programme:p175 unite:euro
+p033-t478	13	2	571712890		budget:budget-general etape:plf exercice:2026 grandeur:cp mission:culture programme:p175 titre:t3 unite:euro
+p033-t478	13	3	305986808		budget:budget-general etape:plf exercice:2026 grandeur:cp mission:culture programme:p175 titre:t5 unite:euro
+p033-t478	13	4	266024215		budget:budget-general etape:plf exercice:2026 grandeur:cp mission:culture programme:p175 titre:t6 unite:euro
+p033-t478	13	5	1648516		budget:budget-general etape:plf exercice:2026 grandeur:cp mission:culture programme:p175 titre:t7 unite:euro
+p033-t478	13	6	1145372429		budget:budget-general etape:plf exercice:2026 grandeur:cp mission:culture programme:p175 unite:euro
+p039-t238	0	1	0		action:p175-01 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:culture programme:p175 titre:t2 unite:euro
+p039-t238	0	2	400231478		action:p175-01 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:culture programme:p175 titre:hors-t2 unite:euro
+p039-t238	0	3	400231478		action:p175-01 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:culture programme:p175 unite:euro
+p039-t238	0	4	0		action:p175-01 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:culture programme:p175 titre:t2 unite:euro
+p039-t238	0	5	437068491		action:p175-01 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:culture programme:p175 titre:hors-t2 unite:euro
+p039-t238	0	6	437068491		action:p175-01 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:culture programme:p175 unite:euro
+p039-t238	1	1	0		action:p175-02 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:culture programme:p175 titre:t2 unite:euro
+p039-t238	1	2	38639229		action:p175-02 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:culture programme:p175 titre:hors-t2 unite:euro
+p039-t238	1	3	38639229		action:p175-02 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:culture programme:p175 unite:euro
+p039-t238	1	4	0		action:p175-02 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:culture programme:p175 titre:t2 unite:euro
+p039-t238	1	5	38630595		action:p175-02 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:culture programme:p175 titre:hors-t2 unite:euro
+p039-t238	1	6	38630595		action:p175-02 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:culture programme:p175 unite:euro
+p039-t238	2	1	0		action:p175-03 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:culture programme:p175 titre:t2 unite:euro
+p039-t238	2	2	403315985		action:p175-03 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:culture programme:p175 titre:hors-t2 unite:euro
+p039-t238	2	3	403315985		action:p175-03 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:culture programme:p175 unite:euro
+p039-t238	2	4	0		action:p175-03 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:culture programme:p175 titre:t2 unite:euro
+p039-t238	2	5	440949321		action:p175-03 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:culture programme:p175 titre:hors-t2 unite:euro
+p039-t238	2	6	440949321		action:p175-03 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:culture programme:p175 unite:euro
+p039-t238	3	1	0		action:p175-04 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:culture programme:p175 titre:t2 unite:euro
+p039-t238	3	2	30508192		action:p175-04 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:culture programme:p175 titre:hors-t2 unite:euro
+p039-t238	3	3	30508192		action:p175-04 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:culture programme:p175 unite:euro
+p039-t238	3	4	0		action:p175-04 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:culture programme:p175 titre:t2 unite:euro
+p039-t238	3	5	55789225		action:p175-04 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:culture programme:p175 titre:hors-t2 unite:euro
+p039-t238	3	6	55789225		action:p175-04 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:culture programme:p175 unite:euro
+p039-t238	4	1	0		action:p175-08 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:culture programme:p175 titre:t2 unite:euro
+p039-t238	4	2	9358130		action:p175-08 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:culture programme:p175 titre:hors-t2 unite:euro
+p039-t238	4	3	9358130		action:p175-08 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:culture programme:p175 unite:euro
+p039-t238	4	4	0		action:p175-08 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:culture programme:p175 titre:t2 unite:euro
+p039-t238	4	5	9341245		action:p175-08 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:culture programme:p175 titre:hors-t2 unite:euro
+p039-t238	4	6	9341245		action:p175-08 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:culture programme:p175 unite:euro
+p039-t238	5	1	0		action:p175-09 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:culture programme:p175 titre:t2 unite:euro
+p039-t238	5	2	165328946		action:p175-09 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:culture programme:p175 titre:hors-t2 unite:euro
+p039-t238	5	3	165328946		action:p175-09 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:culture programme:p175 unite:euro
+p039-t238	5	4	0		action:p175-09 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:culture programme:p175 titre:t2 unite:euro
+p039-t238	5	5	163593552		action:p175-09 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:culture programme:p175 titre:hors-t2 unite:euro
+p039-t238	5	6	163593552		action:p175-09 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:culture programme:p175 unite:euro
+p039-t238	6	1	0		budget:budget-general etape:plf exercice:2026 grandeur:ae mission:culture programme:p175 titre:t2 unite:euro
+p039-t238	6	2	1047381960		budget:budget-general etape:plf exercice:2026 grandeur:ae mission:culture programme:p175 titre:hors-t2 unite:euro
+p039-t238	6	3	1047381960		budget:budget-general etape:plf exercice:2026 grandeur:ae mission:culture programme:p175 unite:euro
+p039-t238	6	4	0		budget:budget-general etape:plf exercice:2026 grandeur:cp mission:culture programme:p175 titre:t2 unite:euro
+p039-t238	6	5	1145372429		budget:budget-general etape:plf exercice:2026 grandeur:cp mission:culture programme:p175 titre:hors-t2 unite:euro
+p039-t238	6	6	1145372429		budget:budget-general etape:plf exercice:2026 grandeur:cp mission:culture programme:p175 unite:euro
+p119-t251	0	2	278127942		action:p131-01 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:culture programme:p131 titre:t3 unite:euro
+p119-t251	0	3	71162781		action:p131-01 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:culture programme:p131 titre:t5 unite:euro
+p119-t251	0	4	499654704		action:p131-01 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:culture programme:p131 titre:t6 unite:euro
+p119-t251	0	5	848945427		action:p131-01 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:culture programme:p131 unite:euro
+p119-t251	1	2	276047942		action:p131-01 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:culture programme:p131 titre:t3 unite:euro
+p119-t251	1	3	71403799		action:p131-01 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:culture programme:p131 titre:t5 unite:euro
+p119-t251	1	4	473327629		action:p131-01 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:culture programme:p131 titre:t6 unite:euro
+p119-t251	1	5	820779370		action:p131-01 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:culture programme:p131 unite:euro
+p119-t251	2	2	53115258		action:p131-02 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:culture programme:p131 titre:t3 unite:euro
+p119-t251	2	3	31903891		action:p131-02 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:culture programme:p131 titre:t5 unite:euro
+p119-t251	2	4	66958810		action:p131-02 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:culture programme:p131 titre:t6 unite:euro
+p119-t251	2	5	151977959		action:p131-02 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:culture programme:p131 unite:euro
+p119-t251	3	2	66285502		action:p131-02 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:culture programme:p131 titre:t3 unite:euro
+p119-t251	3	3	64203891		action:p131-02 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:culture programme:p131 titre:t5 unite:euro
+p119-t251	3	4	62324888		action:p131-02 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:culture programme:p131 titre:t6 unite:euro
+p119-t251	3	5	192814281		action:p131-02 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:culture programme:p131 unite:euro
+p119-t251	4	2	0		action:p131-06 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:culture programme:p131 titre:t3 unite:euro
+p119-t251	4	3	0		action:p131-06 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:culture programme:p131 titre:t5 unite:euro
+p119-t251	4	4	71719160		action:p131-06 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:culture programme:p131 titre:t6 unite:euro
+p119-t251	4	5	71719160		action:p131-06 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:culture programme:p131 unite:euro
+p119-t251	5	2	0		action:p131-06 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:culture programme:p131 titre:t3 unite:euro
+p119-t251	5	3	0		action:p131-06 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:culture programme:p131 titre:t5 unite:euro
+p119-t251	5	4	66719160		action:p131-06 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:culture programme:p131 titre:t6 unite:euro
+p119-t251	5	5	66719160		action:p131-06 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:culture programme:p131 unite:euro
+p119-t251	6	2	331243200		budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:culture programme:p131 titre:t3 unite:euro
+p119-t251	6	3	103066672		budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:culture programme:p131 titre:t5 unite:euro
+p119-t251	6	4	638332674		budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:culture programme:p131 titre:t6 unite:euro
+p119-t251	6	5	1072642546		budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:culture programme:p131 unite:euro
+p119-t251	7	2	342333444		budget:budget-general etape:plf exercice:2026 grandeur:ae mission:culture programme:p131 titre:t3 unite:euro
+p119-t251	7	3	135607690		budget:budget-general etape:plf exercice:2026 grandeur:ae mission:culture programme:p131 titre:t5 unite:euro
+p119-t251	7	4	602371677		budget:budget-general etape:plf exercice:2026 grandeur:ae mission:culture programme:p131 titre:t6 unite:euro
+p119-t251	7	5	1080312811		budget:budget-general etape:plf exercice:2026 grandeur:ae mission:culture programme:p131 unite:euro
+p119-t415	0	2	278127942		action:p131-01 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:culture programme:p131 titre:t3 unite:euro
+p119-t415	0	3	46656000		action:p131-01 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:culture programme:p131 titre:t5 unite:euro
+p119-t415	0	4	494654700		action:p131-01 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:culture programme:p131 titre:t6 unite:euro
+p119-t415	0	5	819438642		action:p131-01 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:culture programme:p131 unite:euro
+p119-t415	1	2	276047942		action:p131-01 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:culture programme:p131 titre:t3 unite:euro
+p119-t415	1	3	41991021		action:p131-01 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:culture programme:p131 titre:t5 unite:euro
+p119-t415	1	4	471327626		action:p131-01 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:culture programme:p131 titre:t6 unite:euro
+p119-t415	1	5	789366589		action:p131-01 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:culture programme:p131 unite:euro
+p119-t415	2	2	53115258		action:p131-02 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:culture programme:p131 titre:t3 unite:euro
+p119-t415	2	3	35183562		action:p131-02 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:culture programme:p131 titre:t5 unite:euro
+p119-t415	2	4	64317813		action:p131-02 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:culture programme:p131 titre:t6 unite:euro
+p119-t415	2	5	152616633		action:p131-02 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:culture programme:p131 unite:euro
+p119-t415	3	2	66285502		action:p131-02 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:culture programme:p131 titre:t3 unite:euro
+p119-t415	3	3	27103562		action:p131-02 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:culture programme:p131 titre:t5 unite:euro
+p119-t415	3	4	60424887		action:p131-02 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:culture programme:p131 titre:t6 unite:euro
+p119-t415	3	5	153813951		action:p131-02 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:culture programme:p131 unite:euro
+p119-t415	4	2	0		action:p131-06 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:culture programme:p131 titre:t3 unite:euro
+p119-t415	4	3	0		action:p131-06 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:culture programme:p131 titre:t5 unite:euro
+p119-t415	4	4	71719160		action:p131-06 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:culture programme:p131 titre:t6 unite:euro
+p119-t415	4	5	71719160		action:p131-06 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:culture programme:p131 unite:euro
+p119-t415	5	2	0		action:p131-06 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:culture programme:p131 titre:t3 unite:euro
+p119-t415	5	3	0		action:p131-06 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:culture programme:p131 titre:t5 unite:euro
+p119-t415	5	4	66719160		action:p131-06 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:culture programme:p131 titre:t6 unite:euro
+p119-t415	5	5	66719160		action:p131-06 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:culture programme:p131 unite:euro
+p119-t415	6	2	331243200		budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:culture programme:p131 titre:t3 unite:euro
+p119-t415	6	3	81839562		budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:culture programme:p131 titre:t5 unite:euro
+p119-t415	6	4	630691673		budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:culture programme:p131 titre:t6 unite:euro
+p119-t415	6	5	1043774435		budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:culture programme:p131 unite:euro
+p119-t415	7	2	342333444		budget:budget-general etape:plf exercice:2026 grandeur:cp mission:culture programme:p131 titre:t3 unite:euro
+p119-t415	7	3	69094583		budget:budget-general etape:plf exercice:2026 grandeur:cp mission:culture programme:p131 titre:t5 unite:euro
+p119-t415	7	4	598471673		budget:budget-general etape:plf exercice:2026 grandeur:cp mission:culture programme:p131 titre:t6 unite:euro
+p119-t415	7	5	1009899700		budget:budget-general etape:plf exercice:2026 grandeur:cp mission:culture programme:p131 unite:euro
+p126-t238	0	1	0		action:p131-01 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:culture programme:p131 titre:t2 unite:euro
+p126-t238	0	2	820779370		action:p131-01 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:culture programme:p131 titre:hors-t2 unite:euro
+p126-t238	0	3	820779370		action:p131-01 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:culture programme:p131 unite:euro
+p126-t238	0	4	0		action:p131-01 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:culture programme:p131 titre:t2 unite:euro
+p126-t238	0	5	789366589		action:p131-01 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:culture programme:p131 titre:hors-t2 unite:euro
+p126-t238	0	6	789366589		action:p131-01 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:culture programme:p131 unite:euro
+p126-t238	1	1	0		action:p131-02 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:culture programme:p131 titre:t2 unite:euro
+p126-t238	1	2	192814281		action:p131-02 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:culture programme:p131 titre:hors-t2 unite:euro
+p126-t238	1	3	192814281		action:p131-02 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:culture programme:p131 unite:euro
+p126-t238	1	4	0		action:p131-02 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:culture programme:p131 titre:t2 unite:euro
+p126-t238	1	5	153813951		action:p131-02 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:culture programme:p131 titre:hors-t2 unite:euro
+p126-t238	1	6	153813951		action:p131-02 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:culture programme:p131 unite:euro
+p126-t238	2	1	0		action:p131-06 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:culture programme:p131 titre:t2 unite:euro
+p126-t238	2	2	66719160		action:p131-06 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:culture programme:p131 titre:hors-t2 unite:euro
+p126-t238	2	3	66719160		action:p131-06 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:culture programme:p131 unite:euro
+p126-t238	2	4	0		action:p131-06 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:culture programme:p131 titre:t2 unite:euro
+p126-t238	2	5	66719160		action:p131-06 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:culture programme:p131 titre:hors-t2 unite:euro
+p126-t238	2	6	66719160		action:p131-06 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:culture programme:p131 unite:euro
+p126-t238	3	1	0		budget:budget-general etape:plf exercice:2026 grandeur:ae mission:culture programme:p131 titre:t2 unite:euro
+p126-t238	3	2	1080312811		budget:budget-general etape:plf exercice:2026 grandeur:ae mission:culture programme:p131 titre:hors-t2 unite:euro
+p126-t238	3	3	1080312811		budget:budget-general etape:plf exercice:2026 grandeur:ae mission:culture programme:p131 unite:euro
+p126-t238	3	4	0		budget:budget-general etape:plf exercice:2026 grandeur:cp mission:culture programme:p131 titre:t2 unite:euro
+p126-t238	3	5	1009899700		budget:budget-general etape:plf exercice:2026 grandeur:cp mission:culture programme:p131 titre:hors-t2 unite:euro
+p126-t238	3	6	1009899700		budget:budget-general etape:plf exercice:2026 grandeur:cp mission:culture programme:p131 unite:euro
+p186-t251	0	2	155366303		action:p361-01 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:culture programme:p361 titre:t3 unite:euro
+p186-t251	0	3	88276711		action:p361-01 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:culture programme:p361 titre:t5 unite:euro
+p186-t251	0	4	117019936		action:p361-01 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:culture programme:p361 titre:t6 unite:euro
+p186-t251	0	5	360662950		action:p361-01 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:culture programme:p361 unite:euro
+p186-t251	1	2	155243108		action:p361-01 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:culture programme:p361 titre:t3 unite:euro
+p186-t251	1	3	58753713		action:p361-01 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:culture programme:p361 titre:t5 unite:euro
+p186-t251	1	4	117669863		action:p361-01 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:culture programme:p361 titre:t6 unite:euro
+p186-t251	1	5	331666684		action:p361-01 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:culture programme:p361 unite:euro
+p186-t251	2	2	4843000		action:p361-02 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:culture programme:p361 titre:t3 unite:euro
+p186-t251	2	3	0		action:p361-02 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:culture programme:p361 titre:t5 unite:euro
+p186-t251	2	4	318313205		action:p361-02 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:culture programme:p361 titre:t6 unite:euro
+p186-t251	2	5	323156205		action:p361-02 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:culture programme:p361 unite:euro
+p186-t251	3	2	4843000		action:p361-02 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:culture programme:p361 titre:t3 unite:euro
+p186-t251	3	3	0		action:p361-02 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:culture programme:p361 titre:t5 unite:euro
+p186-t251	3	4	274049185		action:p361-02 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:culture programme:p361 titre:t6 unite:euro
+p186-t251	3	5	278892185		action:p361-02 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:culture programme:p361 unite:euro
+p186-t251	4	2	0		action:p361-03 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:culture programme:p361 titre:t3 unite:euro
+p186-t251	4	3	0		action:p361-03 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:culture programme:p361 titre:t5 unite:euro
+p186-t251	4	4	4224338		action:p361-03 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:culture programme:p361 titre:t6 unite:euro
+p186-t251	4	5	4224338		action:p361-03 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:culture programme:p361 unite:euro
+p186-t251	5	2	0		action:p361-03 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:culture programme:p361 titre:t3 unite:euro
+p186-t251	5	3	0		action:p361-03 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:culture programme:p361 titre:t5 unite:euro
+p186-t251	5	4	4224338		action:p361-03 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:culture programme:p361 titre:t6 unite:euro
+p186-t251	5	5	4224338		action:p361-03 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:culture programme:p361 unite:euro
+p186-t251	6	2	108221712		action:p361-04 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:culture programme:p361 titre:t3 unite:euro
+p186-t251	6	3	9799330		action:p361-04 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:culture programme:p361 titre:t5 unite:euro
+p186-t251	6	4	4717426		action:p361-04 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:culture programme:p361 titre:t6 unite:euro
+p186-t251	6	5	122738468		action:p361-04 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:culture programme:p361 unite:euro
+p186-t251	7	2	108343026		action:p361-04 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:culture programme:p361 titre:t3 unite:euro
+p186-t251	7	3	9799330		action:p361-04 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:culture programme:p361 titre:t5 unite:euro
+p186-t251	7	4	4717426		action:p361-04 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:culture programme:p361 titre:t6 unite:euro
+p186-t251	7	5	122859782		action:p361-04 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:culture programme:p361 unite:euro
+p186-t251	8	2	268431015		budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:culture programme:p361 titre:t3 unite:euro
+p186-t251	8	3	98076041		budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:culture programme:p361 titre:t5 unite:euro
+p186-t251	8	4	444274905		budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:culture programme:p361 titre:t6 unite:euro
+p186-t251	8	5	810781961		budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:culture programme:p361 unite:euro
+p186-t251	9	2	268429134		budget:budget-general etape:plf exercice:2026 grandeur:ae mission:culture programme:p361 titre:t3 unite:euro
+p186-t251	9	3	68553043		budget:budget-general etape:plf exercice:2026 grandeur:ae mission:culture programme:p361 titre:t5 unite:euro
+p186-t251	9	4	400660812		budget:budget-general etape:plf exercice:2026 grandeur:ae mission:culture programme:p361 titre:t6 unite:euro
+p186-t251	9	5	737642989		budget:budget-general etape:plf exercice:2026 grandeur:ae mission:culture programme:p361 unite:euro
+p186-t436	0	2	155366303		action:p361-01 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:culture programme:p361 titre:t3 unite:euro
+p186-t436	0	3	52738204		action:p361-01 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:culture programme:p361 titre:t5 unite:euro
+p186-t436	0	4	111182476		action:p361-01 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:culture programme:p361 titre:t6 unite:euro
+p186-t436	0	5	319286983		action:p361-01 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:culture programme:p361 unite:euro
+p186-t436	1	2	155243108		action:p361-01 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:culture programme:p361 titre:t3 unite:euro
+p186-t436	1	3	48445005		action:p361-01 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:culture programme:p361 titre:t5 unite:euro
+p186-t436	1	4	118875868		action:p361-01 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:culture programme:p361 titre:t6 unite:euro
+p186-t436	1	5	322563981		action:p361-01 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:culture programme:p361 unite:euro
+p186-t436	2	2	4843000		action:p361-02 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:culture programme:p361 titre:t3 unite:euro
+p186-t436	2	3	0		action:p361-02 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:culture programme:p361 titre:t5 unite:euro
+p186-t436	2	4	309380040		action:p361-02 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:culture programme:p361 titre:t6 unite:euro
+p186-t436	2	5	314223040		action:p361-02 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:culture programme:p361 unite:euro
+p186-t436	3	2	4843000		action:p361-02 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:culture programme:p361 titre:t3 unite:euro
+p186-t436	3	3	0		action:p361-02 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:culture programme:p361 titre:t5 unite:euro
+p186-t436	3	4	268583182		action:p361-02 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:culture programme:p361 titre:t6 unite:euro
+p186-t436	3	5	273426182		action:p361-02 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:culture programme:p361 unite:euro
+p186-t436	4	2	0		action:p361-03 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:culture programme:p361 titre:t3 unite:euro
+p186-t436	4	3	0		action:p361-03 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:culture programme:p361 titre:t5 unite:euro
+p186-t436	4	4	4224338		action:p361-03 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:culture programme:p361 titre:t6 unite:euro
+p186-t436	4	5	4224338		action:p361-03 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:culture programme:p361 unite:euro
+p186-t436	5	2	0		action:p361-03 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:culture programme:p361 titre:t3 unite:euro
+p186-t436	5	3	0		action:p361-03 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:culture programme:p361 titre:t5 unite:euro
+p186-t436	5	4	4224338		action:p361-03 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:culture programme:p361 titre:t6 unite:euro
+p186-t436	5	5	4224338		action:p361-03 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:culture programme:p361 unite:euro
+p186-t436	6	2	107659734		action:p361-04 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:culture programme:p361 titre:t3 unite:euro
+p186-t436	6	3	9799330		action:p361-04 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:culture programme:p361 titre:t5 unite:euro
+p186-t436	6	4	4717426		action:p361-04 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:culture programme:p361 titre:t6 unite:euro
+p186-t436	6	5	122176490		action:p361-04 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:culture programme:p361 unite:euro
+p186-t436	7	2	107781048		action:p361-04 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:culture programme:p361 titre:t3 unite:euro
+p186-t436	7	3	9861689		action:p361-04 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:culture programme:p361 titre:t5 unite:euro
+p186-t436	7	4	4717426		action:p361-04 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:culture programme:p361 titre:t6 unite:euro
+p186-t436	7	5	122360163		action:p361-04 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:culture programme:p361 unite:euro
+p186-t436	8	2	267869037		budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:culture programme:p361 titre:t3 unite:euro
+p186-t436	8	3	62537534		budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:culture programme:p361 titre:t5 unite:euro
+p186-t436	8	4	429504280		budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:culture programme:p361 titre:t6 unite:euro
+p186-t436	8	5	759910851		budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:culture programme:p361 unite:euro
+p186-t436	9	2	267867156		budget:budget-general etape:plf exercice:2026 grandeur:cp mission:culture programme:p361 titre:t3 unite:euro
+p186-t436	9	3	58306694		budget:budget-general etape:plf exercice:2026 grandeur:cp mission:culture programme:p361 titre:t5 unite:euro
+p186-t436	9	4	396400814		budget:budget-general etape:plf exercice:2026 grandeur:cp mission:culture programme:p361 titre:t6 unite:euro
+p186-t436	9	5	722574664		budget:budget-general etape:plf exercice:2026 grandeur:cp mission:culture programme:p361 unite:euro
+p189-t238	0	1	0		action:p361-01 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:culture programme:p361 titre:t2 unite:euro
+p189-t238	0	2	331666684		action:p361-01 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:culture programme:p361 titre:hors-t2 unite:euro
+p189-t238	0	3	331666684		action:p361-01 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:culture programme:p361 unite:euro
+p189-t238	0	4	0		action:p361-01 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:culture programme:p361 titre:t2 unite:euro
+p189-t238	0	5	322563981		action:p361-01 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:culture programme:p361 titre:hors-t2 unite:euro
+p189-t238	0	6	322563981		action:p361-01 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:culture programme:p361 unite:euro
+p189-t238	1	1	0		action:p361-02 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:culture programme:p361 titre:t2 unite:euro
+p189-t238	1	2	278892185		action:p361-02 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:culture programme:p361 titre:hors-t2 unite:euro
+p189-t238	1	3	278892185		action:p361-02 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:culture programme:p361 unite:euro
+p189-t238	1	4	0		action:p361-02 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:culture programme:p361 titre:t2 unite:euro
+p189-t238	1	5	273426182		action:p361-02 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:culture programme:p361 titre:hors-t2 unite:euro
+p189-t238	1	6	273426182		action:p361-02 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:culture programme:p361 unite:euro
+p189-t238	2	1	0		action:p361-03 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:culture programme:p361 titre:t2 unite:euro
+p189-t238	2	2	4224338		action:p361-03 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:culture programme:p361 titre:hors-t2 unite:euro
+p189-t238	2	3	4224338		action:p361-03 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:culture programme:p361 unite:euro
+p189-t238	2	4	0		action:p361-03 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:culture programme:p361 titre:t2 unite:euro
+p189-t238	2	5	4224338		action:p361-03 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:culture programme:p361 titre:hors-t2 unite:euro
+p189-t238	2	6	4224338		action:p361-03 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:culture programme:p361 unite:euro
+p189-t238	3	1	0		action:p361-04 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:culture programme:p361 titre:t2 unite:euro
+p189-t238	3	2	122859782		action:p361-04 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:culture programme:p361 titre:hors-t2 unite:euro
+p189-t238	3	3	122859782		action:p361-04 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:culture programme:p361 unite:euro
+p189-t238	3	4	0		action:p361-04 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:culture programme:p361 titre:t2 unite:euro
+p189-t238	3	5	122360163		action:p361-04 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:culture programme:p361 titre:hors-t2 unite:euro
+p189-t238	3	6	122360163		action:p361-04 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:culture programme:p361 unite:euro
+p189-t238	4	1	0		budget:budget-general etape:plf exercice:2026 grandeur:ae mission:culture programme:p361 titre:t2 unite:euro
+p189-t238	4	2	737642989		budget:budget-general etape:plf exercice:2026 grandeur:ae mission:culture programme:p361 titre:hors-t2 unite:euro
+p189-t238	4	3	737642989		budget:budget-general etape:plf exercice:2026 grandeur:ae mission:culture programme:p361 unite:euro
+p189-t238	4	4	0		budget:budget-general etape:plf exercice:2026 grandeur:cp mission:culture programme:p361 titre:t2 unite:euro
+p189-t238	4	5	722574664		budget:budget-general etape:plf exercice:2026 grandeur:cp mission:culture programme:p361 titre:hors-t2 unite:euro
+p189-t238	4	6	722574664		budget:budget-general etape:plf exercice:2026 grandeur:cp mission:culture programme:p361 unite:euro
+p257-t251	0	2	0		action:p224-06 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:culture programme:p224 titre:t2 unite:euro
+p257-t251	0	3	0		action:p224-06 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:culture programme:p224 titre:t3 unite:euro
+p257-t251	0	4	0		action:p224-06 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:culture programme:p224 titre:t5 unite:euro
+p257-t251	0	5	10940068		action:p224-06 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:culture programme:p224 titre:t6 unite:euro
+p257-t251	0	6	10940068		action:p224-06 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:culture programme:p224 unite:euro
+p257-t251	1	2	0		action:p224-06 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:culture programme:p224 titre:t2 unite:euro
+p257-t251	1	3	0		action:p224-06 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:culture programme:p224 titre:t3 unite:euro
+p257-t251	1	4	0		action:p224-06 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:culture programme:p224 titre:t5 unite:euro
+p257-t251	1	5	10540068		action:p224-06 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:culture programme:p224 titre:t6 unite:euro
+p257-t251	1	6	10540068		action:p224-06 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:culture programme:p224 unite:euro
+p257-t251	2	2	754110769		action:p224-07 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:culture programme:p224 titre:t2 unite:euro
+p257-t251	2	3	85876345		action:p224-07 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:culture programme:p224 titre:t3 unite:euro
+p257-t251	2	4	14858444		action:p224-07 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:culture programme:p224 titre:t5 unite:euro
+p257-t251	2	5	0		action:p224-07 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:culture programme:p224 titre:t6 unite:euro
+p257-t251	2	6	854845558		action:p224-07 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:culture programme:p224 unite:euro
+p257-t251	3	2	763632585		action:p224-07 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:culture programme:p224 titre:t2 unite:euro
+p257-t251	3	3	83869111		action:p224-07 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:culture programme:p224 titre:t3 unite:euro
+p257-t251	3	4	13108445		action:p224-07 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:culture programme:p224 titre:t5 unite:euro
+p257-t251	3	5	0		action:p224-07 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:culture programme:p224 titre:t6 unite:euro
+p257-t251	3	6	860610141		action:p224-07 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:culture programme:p224 unite:euro
+p257-t251	4	2	754110769		budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:culture programme:p224 titre:t2 unite:euro
+p257-t251	4	3	85876345		budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:culture programme:p224 titre:t3 unite:euro
+p257-t251	4	4	14858444		budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:culture programme:p224 titre:t5 unite:euro
+p257-t251	4	5	10940068		budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:culture programme:p224 titre:t6 unite:euro
+p257-t251	4	6	865785626		budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:culture programme:p224 unite:euro
+p257-t251	5	2	763632585		budget:budget-general etape:plf exercice:2026 grandeur:ae mission:culture programme:p224 titre:t2 unite:euro
+p257-t251	5	3	83869111		budget:budget-general etape:plf exercice:2026 grandeur:ae mission:culture programme:p224 titre:t3 unite:euro
+p257-t251	5	4	13108445		budget:budget-general etape:plf exercice:2026 grandeur:ae mission:culture programme:p224 titre:t5 unite:euro
+p257-t251	5	5	10540068		budget:budget-general etape:plf exercice:2026 grandeur:ae mission:culture programme:p224 titre:t6 unite:euro
+p257-t251	5	6	871150209		budget:budget-general etape:plf exercice:2026 grandeur:ae mission:culture programme:p224 unite:euro
+p257-t395	0	2	0		action:p224-06 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:culture programme:p224 titre:t2 unite:euro
+p257-t395	0	3	0		action:p224-06 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:culture programme:p224 titre:t3 unite:euro
+p257-t395	0	4	0		action:p224-06 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:culture programme:p224 titre:t5 unite:euro
+p257-t395	0	5	10933981		action:p224-06 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:culture programme:p224 titre:t6 unite:euro
+p257-t395	0	6	10933981		action:p224-06 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:culture programme:p224 unite:euro
+p257-t395	1	2	0		action:p224-06 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:culture programme:p224 titre:t2 unite:euro
+p257-t395	1	3	0		action:p224-06 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:culture programme:p224 titre:t3 unite:euro
+p257-t395	1	4	0		action:p224-06 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:culture programme:p224 titre:t5 unite:euro
+p257-t395	1	5	10533981		action:p224-06 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:culture programme:p224 titre:t6 unite:euro
+p257-t395	1	6	10533981		action:p224-06 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:culture programme:p224 unite:euro
+p257-t395	2	2	754110769		action:p224-07 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:culture programme:p224 titre:t2 unite:euro
+p257-t395	2	3	83999900		action:p224-07 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:culture programme:p224 titre:t3 unite:euro
+p257-t395	2	4	14101152		action:p224-07 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:culture programme:p224 titre:t5 unite:euro
+p257-t395	2	5	0		action:p224-07 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:culture programme:p224 titre:t6 unite:euro
+p257-t395	2	6	852211821		action:p224-07 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:culture programme:p224 unite:euro
+p257-t395	3	2	763632585		action:p224-07 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:culture programme:p224 titre:t2 unite:euro
+p257-t395	3	3	81992666		action:p224-07 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:culture programme:p224 titre:t3 unite:euro
+p257-t395	3	4	13851152		action:p224-07 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:culture programme:p224 titre:t5 unite:euro
+p257-t395	3	5	0		action:p224-07 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:culture programme:p224 titre:t6 unite:euro
+p257-t395	3	6	859476403		action:p224-07 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:culture programme:p224 unite:euro
+p257-t395	4	2	754110769		budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:culture programme:p224 titre:t2 unite:euro
+p257-t395	4	3	83999900		budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:culture programme:p224 titre:t3 unite:euro
+p257-t395	4	4	14101152		budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:culture programme:p224 titre:t5 unite:euro
+p257-t395	4	5	10933981		budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:culture programme:p224 titre:t6 unite:euro
+p257-t395	4	6	863145802		budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:culture programme:p224 unite:euro
+p257-t395	5	2	763632585		budget:budget-general etape:plf exercice:2026 grandeur:cp mission:culture programme:p224 titre:t2 unite:euro
+p257-t395	5	3	81992666		budget:budget-general etape:plf exercice:2026 grandeur:cp mission:culture programme:p224 titre:t3 unite:euro
+p257-t395	5	4	13851152		budget:budget-general etape:plf exercice:2026 grandeur:cp mission:culture programme:p224 titre:t5 unite:euro
+p257-t395	5	5	10533981		budget:budget-general etape:plf exercice:2026 grandeur:cp mission:culture programme:p224 titre:t6 unite:euro
+p257-t395	5	6	870010384		budget:budget-general etape:plf exercice:2026 grandeur:cp mission:culture programme:p224 unite:euro
+p260-t238	0	1	0		action:p224-06 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:culture programme:p224 titre:t2 unite:euro
+p260-t238	0	2	10540068		action:p224-06 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:culture programme:p224 titre:hors-t2 unite:euro
+p260-t238	0	3	10540068		action:p224-06 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:culture programme:p224 unite:euro
+p260-t238	0	4	0		action:p224-06 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:culture programme:p224 titre:t2 unite:euro
+p260-t238	0	5	10533981		action:p224-06 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:culture programme:p224 titre:hors-t2 unite:euro
+p260-t238	0	6	10533981		action:p224-06 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:culture programme:p224 unite:euro
+p260-t238	1	1	763632585		action:p224-07 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:culture programme:p224 titre:t2 unite:euro
+p260-t238	1	2	96977556		action:p224-07 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:culture programme:p224 titre:hors-t2 unite:euro
+p260-t238	1	3	860610141		action:p224-07 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:culture programme:p224 unite:euro
+p260-t238	1	4	763632585		action:p224-07 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:culture programme:p224 titre:t2 unite:euro
+p260-t238	1	5	95843818		action:p224-07 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:culture programme:p224 titre:hors-t2 unite:euro
+p260-t238	1	6	859476403		action:p224-07 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:culture programme:p224 unite:euro
+p260-t238	2	1	763632585		budget:budget-general etape:plf exercice:2026 grandeur:ae mission:culture programme:p224 titre:t2 unite:euro
+p260-t238	2	2	107517624		budget:budget-general etape:plf exercice:2026 grandeur:ae mission:culture programme:p224 titre:hors-t2 unite:euro
+p260-t238	2	3	871150209		budget:budget-general etape:plf exercice:2026 grandeur:ae mission:culture programme:p224 unite:euro
+p260-t238	2	4	763632585		budget:budget-general etape:plf exercice:2026 grandeur:cp mission:culture programme:p224 titre:t2 unite:euro
+p260-t238	2	5	106377799		budget:budget-general etape:plf exercice:2026 grandeur:cp mission:culture programme:p224 titre:hors-t2 unite:euro
+p260-t238	2	6	870010384		budget:budget-general etape:plf exercice:2026 grandeur:cp mission:culture programme:p224 unite:euro
