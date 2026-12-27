@@ -361,7 +361,7 @@ La colonne « ETPT » est renseignée de la façon suivante :
 
 # PGM 851
 
-PROGRAMME 851 : Prêts du Trésor à des États étrangers en vue de faciliter la vente de biens et de services concourant au développement du commerce extérieur de la France
+# PROGRAMME 851 : Prêts du Trésor à des États étrangers en vue de faciliter la vente de biens et de services concourant au développement du commerce extérieur de la France
 
 <!-- p. 18 -->
 <!-- entete-page: 18 Prêts du Trésor à des États étrangers en vue de faciliter la vente de biens et de services concourant au développement du commerce extérieur de la France Programme n° 851 Bilan stratégique PLR 2022 -->

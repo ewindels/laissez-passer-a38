@@ -1031,9 +1031,7 @@ A compter de 2023, dans le cadre de la suppression de la CVAE, les frais de gest
 
 # PGM 834
 
-PROGRAMME 834 : Avances remboursables de droits de mutation à titre onéreux destinées à soutenir les départements et d'autres collectivités affectés par les conséquences
-
-# économiques de l'épidémie de Covid-19
+# PROGRAMME 834 : Avances remboursables de droits de mutation à titre onéreux destinées à soutenir les départements et d'autres collectivités affectés par les conséquences économiques de l'épidémie de Covid-19
 
 ##### MINISTRE CONCERNÉ : BRUNO LE MAIRE, MINISTRE DE L'ÉCONOMIE, DES FINANCES ET DE LA SOUVERAINETÉ INDUSTRIELLE ET NUMÉRIQUE
 

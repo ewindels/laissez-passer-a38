@@ -1035,9 +1035,7 @@ Dans le cadre du pacte de confiance et de responsabilité conclu le 16 juillet 2
 
 <!-- p. 37 -->
 
-PROGRAMME 834 : Avances remboursables de droits de mutation à titre onéreux destinées à soutenir les départements et d'autres collectivités affectés par les conséquences
-
-# économiques de l'épidémie de Covid-19
+# PROGRAMME 834 : Avances remboursables de droits de mutation à titre onéreux destinées à soutenir les départements et d'autres collectivités affectés par les conséquences économiques de l'épidémie de Covid-19
 
 <!-- p. 38 -->
 <!-- entete-page: 38 PLR – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
