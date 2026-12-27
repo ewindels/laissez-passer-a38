@@ -1,313 +1,423 @@
 tableau	rangee	colonne	valeur	facteur	tags
-p033-t267	0	2	39343970		action:p219-01 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:sport-jeunesse-et-vie-associative programme:p219 titre:t2 unite:euro
-p033-t267	0	3	9826327		action:p219-01 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:sport-jeunesse-et-vie-associative programme:p219 titre:t3 unite:euro
-p033-t267	0	4	0		action:p219-01 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:sport-jeunesse-et-vie-associative programme:p219 titre:t5 unite:euro
-p033-t267	0	5	248392939		action:p219-01 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:sport-jeunesse-et-vie-associative programme:p219 titre:t6 unite:euro
-p033-t267	0	6	297563236		action:p219-01 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:sport-jeunesse-et-vie-associative programme:p219 unite:euro
-p033-t267	1	2	39925308		action:p219-01 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:sport-jeunesse-et-vie-associative programme:p219 titre:t2 unite:euro
-p033-t267	1	3	9826327		action:p219-01 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:sport-jeunesse-et-vie-associative programme:p219 titre:t3 unite:euro
-p033-t267	1	4	0		action:p219-01 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:sport-jeunesse-et-vie-associative programme:p219 titre:t5 unite:euro
-p033-t267	1	5	96852771		action:p219-01 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:sport-jeunesse-et-vie-associative programme:p219 titre:t6 unite:euro
-p033-t267	1	6	146604406		action:p219-01 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:sport-jeunesse-et-vie-associative programme:p219 unite:euro
-p033-t267	2	2	63278659		action:p219-02 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:sport-jeunesse-et-vie-associative programme:p219 titre:t2 unite:euro
-p033-t267	2	3	43104516		action:p219-02 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:sport-jeunesse-et-vie-associative programme:p219 titre:t3 unite:euro
-p033-t267	2	4	5360632		action:p219-02 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:sport-jeunesse-et-vie-associative programme:p219 titre:t5 unite:euro
-p033-t267	2	5	203211339		action:p219-02 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:sport-jeunesse-et-vie-associative programme:p219 titre:t6 unite:euro
-p033-t267	2	6	314955146		action:p219-02 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:sport-jeunesse-et-vie-associative programme:p219 unite:euro
-p033-t267	3	2	64213653		action:p219-02 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:sport-jeunesse-et-vie-associative programme:p219 titre:t2 unite:euro
-p033-t267	3	3	42660272		action:p219-02 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:sport-jeunesse-et-vie-associative programme:p219 titre:t3 unite:euro
-p033-t267	3	4	5360632		action:p219-02 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:sport-jeunesse-et-vie-associative programme:p219 titre:t5 unite:euro
-p033-t267	3	5	226675448		action:p219-02 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:sport-jeunesse-et-vie-associative programme:p219 titre:t6 unite:euro
-p033-t267	3	6	338910005		action:p219-02 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:sport-jeunesse-et-vie-associative programme:p219 unite:euro
-p033-t267	4	2	7995882		action:p219-03 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:sport-jeunesse-et-vie-associative programme:p219 titre:t2 unite:euro
-p033-t267	4	3	805169		action:p219-03 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:sport-jeunesse-et-vie-associative programme:p219 titre:t3 unite:euro
-p033-t267	4	4	0		action:p219-03 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:sport-jeunesse-et-vie-associative programme:p219 titre:t5 unite:euro
-p033-t267	4	5	24844176		action:p219-03 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:sport-jeunesse-et-vie-associative programme:p219 titre:t6 unite:euro
-p033-t267	4	6	33645227		action:p219-03 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:sport-jeunesse-et-vie-associative programme:p219 unite:euro
-p033-t267	5	2	8114026		action:p219-03 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:sport-jeunesse-et-vie-associative programme:p219 titre:t2 unite:euro
-p033-t267	5	3	805169		action:p219-03 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:sport-jeunesse-et-vie-associative programme:p219 titre:t3 unite:euro
-p033-t267	5	4	0		action:p219-03 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:sport-jeunesse-et-vie-associative programme:p219 titre:t5 unite:euro
-p033-t267	5	5	24844176		action:p219-03 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:sport-jeunesse-et-vie-associative programme:p219 titre:t6 unite:euro
-p033-t267	5	6	33763371		action:p219-03 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:sport-jeunesse-et-vie-associative programme:p219 unite:euro
-p033-t267	6	2	21763623		action:p219-04 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:sport-jeunesse-et-vie-associative programme:p219 titre:t2 unite:euro
-p033-t267	6	3	23233231		action:p219-04 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:sport-jeunesse-et-vie-associative programme:p219 titre:t3 unite:euro
-p033-t267	6	4	0		action:p219-04 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:sport-jeunesse-et-vie-associative programme:p219 titre:t5 unite:euro
-p033-t267	6	5	3497836		action:p219-04 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:sport-jeunesse-et-vie-associative programme:p219 titre:t6 unite:euro
-p033-t267	6	6	48494690		action:p219-04 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:sport-jeunesse-et-vie-associative programme:p219 unite:euro
-p033-t267	7	2	22085198		action:p219-04 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:sport-jeunesse-et-vie-associative programme:p219 titre:t2 unite:euro
-p033-t267	7	3	23233231		action:p219-04 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:sport-jeunesse-et-vie-associative programme:p219 titre:t3 unite:euro
-p033-t267	7	4	0		action:p219-04 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:sport-jeunesse-et-vie-associative programme:p219 titre:t5 unite:euro
-p033-t267	7	5	3322836		action:p219-04 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:sport-jeunesse-et-vie-associative programme:p219 titre:t6 unite:euro
-p033-t267	7	6	48641265		action:p219-04 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:sport-jeunesse-et-vie-associative programme:p219 unite:euro
-p033-t267	8	2	132382134		budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:sport-jeunesse-et-vie-associative programme:p219 titre:t2 unite:euro
-p033-t267	8	3	76969243		budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:sport-jeunesse-et-vie-associative programme:p219 titre:t3 unite:euro
-p033-t267	8	4	5360632		budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:sport-jeunesse-et-vie-associative programme:p219 titre:t5 unite:euro
-p033-t267	8	5	479946290		budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:sport-jeunesse-et-vie-associative programme:p219 titre:t6 unite:euro
-p033-t267	8	6	694658299		budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:sport-jeunesse-et-vie-associative programme:p219 unite:euro
-p033-t267	9	2	134338185		budget:budget-general etape:plf exercice:2026 grandeur:ae mission:sport-jeunesse-et-vie-associative programme:p219 titre:t2 unite:euro
-p033-t267	9	3	76524999		budget:budget-general etape:plf exercice:2026 grandeur:ae mission:sport-jeunesse-et-vie-associative programme:p219 titre:t3 unite:euro
-p033-t267	9	4	5360632		budget:budget-general etape:plf exercice:2026 grandeur:ae mission:sport-jeunesse-et-vie-associative programme:p219 titre:t5 unite:euro
-p033-t267	9	5	351695231		budget:budget-general etape:plf exercice:2026 grandeur:ae mission:sport-jeunesse-et-vie-associative programme:p219 titre:t6 unite:euro
-p033-t267	9	6	567919047		budget:budget-general etape:plf exercice:2026 grandeur:ae mission:sport-jeunesse-et-vie-associative programme:p219 unite:euro
-p033-t463	0	2	39343970		action:p219-01 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:sport-jeunesse-et-vie-associative programme:p219 titre:t2 unite:euro
-p033-t463	0	3	9926327		action:p219-01 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:sport-jeunesse-et-vie-associative programme:p219 titre:t3 unite:euro
-p033-t463	0	4	0		action:p219-01 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:sport-jeunesse-et-vie-associative programme:p219 titre:t5 unite:euro
-p033-t463	0	5	148461924		action:p219-01 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:sport-jeunesse-et-vie-associative programme:p219 titre:t6 unite:euro
-p033-t463	0	6	197732221		action:p219-01 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:sport-jeunesse-et-vie-associative programme:p219 unite:euro
-p033-t463	1	2	39925308		action:p219-01 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:sport-jeunesse-et-vie-associative programme:p219 titre:t2 unite:euro
-p033-t463	1	3	9926327		action:p219-01 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:sport-jeunesse-et-vie-associative programme:p219 titre:t3 unite:euro
-p033-t463	1	4	0		action:p219-01 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:sport-jeunesse-et-vie-associative programme:p219 titre:t5 unite:euro
-p033-t463	1	5	96921756		action:p219-01 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:sport-jeunesse-et-vie-associative programme:p219 titre:t6 unite:euro
-p033-t463	1	6	146773391		action:p219-01 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:sport-jeunesse-et-vie-associative programme:p219 unite:euro
-p033-t463	2	2	63278659		action:p219-02 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:sport-jeunesse-et-vie-associative programme:p219 titre:t2 unite:euro
-p033-t463	2	3	43167016		action:p219-02 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:sport-jeunesse-et-vie-associative programme:p219 titre:t3 unite:euro
-p033-t463	2	4	7669332		action:p219-02 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:sport-jeunesse-et-vie-associative programme:p219 titre:t5 unite:euro
-p033-t463	2	5	199011339		action:p219-02 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:sport-jeunesse-et-vie-associative programme:p219 titre:t6 unite:euro
-p033-t463	2	6	313126346		action:p219-02 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:sport-jeunesse-et-vie-associative programme:p219 unite:euro
-p033-t463	3	2	64213653		action:p219-02 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:sport-jeunesse-et-vie-associative programme:p219 titre:t2 unite:euro
-p033-t463	3	3	42722772		action:p219-02 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:sport-jeunesse-et-vie-associative programme:p219 titre:t3 unite:euro
-p033-t463	3	4	7669332		action:p219-02 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:sport-jeunesse-et-vie-associative programme:p219 titre:t5 unite:euro
-p033-t463	3	5	210475448		action:p219-02 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:sport-jeunesse-et-vie-associative programme:p219 titre:t6 unite:euro
-p033-t463	3	6	325081205		action:p219-02 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:sport-jeunesse-et-vie-associative programme:p219 unite:euro
-p033-t463	4	2	7995882		action:p219-03 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:sport-jeunesse-et-vie-associative programme:p219 titre:t2 unite:euro
-p033-t463	4	3	805169		action:p219-03 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:sport-jeunesse-et-vie-associative programme:p219 titre:t3 unite:euro
-p033-t463	4	4	0		action:p219-03 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:sport-jeunesse-et-vie-associative programme:p219 titre:t5 unite:euro
-p033-t463	4	5	24897439		action:p219-03 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:sport-jeunesse-et-vie-associative programme:p219 titre:t6 unite:euro
-p033-t463	4	6	33698490		action:p219-03 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:sport-jeunesse-et-vie-associative programme:p219 unite:euro
-p033-t463	5	2	8114026		action:p219-03 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:sport-jeunesse-et-vie-associative programme:p219 titre:t2 unite:euro
-p033-t463	5	3	805169		action:p219-03 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:sport-jeunesse-et-vie-associative programme:p219 titre:t3 unite:euro
-p033-t463	5	4	0		action:p219-03 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:sport-jeunesse-et-vie-associative programme:p219 titre:t5 unite:euro
-p033-t463	5	5	24897439		action:p219-03 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:sport-jeunesse-et-vie-associative programme:p219 titre:t6 unite:euro
-p033-t463	5	6	33816634		action:p219-03 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:sport-jeunesse-et-vie-associative programme:p219 unite:euro
-p033-t463	6	2	21763623		action:p219-04 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:sport-jeunesse-et-vie-associative programme:p219 titre:t2 unite:euro
-p033-t463	6	3	23233231		action:p219-04 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:sport-jeunesse-et-vie-associative programme:p219 titre:t3 unite:euro
-p033-t463	6	4	0		action:p219-04 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:sport-jeunesse-et-vie-associative programme:p219 titre:t5 unite:euro
-p033-t463	6	5	3595721		action:p219-04 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:sport-jeunesse-et-vie-associative programme:p219 titre:t6 unite:euro
-p033-t463	6	6	48592575		action:p219-04 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:sport-jeunesse-et-vie-associative programme:p219 unite:euro
-p033-t463	7	2	22085198		action:p219-04 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:sport-jeunesse-et-vie-associative programme:p219 titre:t2 unite:euro
-p033-t463	7	3	23233231		action:p219-04 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:sport-jeunesse-et-vie-associative programme:p219 titre:t3 unite:euro
-p033-t463	7	4	0		action:p219-04 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:sport-jeunesse-et-vie-associative programme:p219 titre:t5 unite:euro
-p033-t463	7	5	3420721		action:p219-04 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:sport-jeunesse-et-vie-associative programme:p219 titre:t6 unite:euro
-p033-t463	7	6	48739150		action:p219-04 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:sport-jeunesse-et-vie-associative programme:p219 unite:euro
-p033-t463	8	2	132382134		budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:sport-jeunesse-et-vie-associative programme:p219 titre:t2 unite:euro
-p033-t463	8	3	77131743		budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:sport-jeunesse-et-vie-associative programme:p219 titre:t3 unite:euro
-p033-t463	8	4	7669332		budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:sport-jeunesse-et-vie-associative programme:p219 titre:t5 unite:euro
-p033-t463	8	5	375966423		budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:sport-jeunesse-et-vie-associative programme:p219 titre:t6 unite:euro
-p033-t463	8	6	593149632		budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:sport-jeunesse-et-vie-associative programme:p219 unite:euro
-p033-t463	9	2	134338185		budget:budget-general etape:plf exercice:2026 grandeur:cp mission:sport-jeunesse-et-vie-associative programme:p219 titre:t2 unite:euro
-p033-t463	9	3	76687499		budget:budget-general etape:plf exercice:2026 grandeur:cp mission:sport-jeunesse-et-vie-associative programme:p219 titre:t3 unite:euro
-p033-t463	9	4	7669332		budget:budget-general etape:plf exercice:2026 grandeur:cp mission:sport-jeunesse-et-vie-associative programme:p219 titre:t5 unite:euro
-p033-t463	9	5	335715364		budget:budget-general etape:plf exercice:2026 grandeur:cp mission:sport-jeunesse-et-vie-associative programme:p219 titre:t6 unite:euro
-p033-t463	9	6	554410380		budget:budget-general etape:plf exercice:2026 grandeur:cp mission:sport-jeunesse-et-vie-associative programme:p219 unite:euro
-p038-t254	0	1	39925308		action:p219-01 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:sport-jeunesse-et-vie-associative programme:p219 titre:t2 unite:euro
-p038-t254	0	2	106679098		action:p219-01 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:sport-jeunesse-et-vie-associative programme:p219 titre:hors-t2 unite:euro
-p038-t254	0	3	146604406		action:p219-01 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:sport-jeunesse-et-vie-associative programme:p219 unite:euro
-p038-t254	0	4	39925308		action:p219-01 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:sport-jeunesse-et-vie-associative programme:p219 titre:t2 unite:euro
-p038-t254	0	5	106848083		action:p219-01 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:sport-jeunesse-et-vie-associative programme:p219 titre:hors-t2 unite:euro
-p038-t254	0	6	146773391		action:p219-01 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:sport-jeunesse-et-vie-associative programme:p219 unite:euro
-p038-t254	1	1	64213653		action:p219-02 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:sport-jeunesse-et-vie-associative programme:p219 titre:t2 unite:euro
-p038-t254	1	2	274696352		action:p219-02 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:sport-jeunesse-et-vie-associative programme:p219 titre:hors-t2 unite:euro
-p038-t254	1	3	338910005		action:p219-02 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:sport-jeunesse-et-vie-associative programme:p219 unite:euro
-p038-t254	1	4	64213653		action:p219-02 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:sport-jeunesse-et-vie-associative programme:p219 titre:t2 unite:euro
-p038-t254	1	5	260867552		action:p219-02 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:sport-jeunesse-et-vie-associative programme:p219 titre:hors-t2 unite:euro
-p038-t254	1	6	325081205		action:p219-02 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:sport-jeunesse-et-vie-associative programme:p219 unite:euro
-p038-t254	2	1	8114026		action:p219-03 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:sport-jeunesse-et-vie-associative programme:p219 titre:t2 unite:euro
-p038-t254	2	2	25649345		action:p219-03 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:sport-jeunesse-et-vie-associative programme:p219 titre:hors-t2 unite:euro
-p038-t254	2	3	33763371		action:p219-03 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:sport-jeunesse-et-vie-associative programme:p219 unite:euro
-p038-t254	2	4	8114026		action:p219-03 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:sport-jeunesse-et-vie-associative programme:p219 titre:t2 unite:euro
-p038-t254	2	5	25702608		action:p219-03 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:sport-jeunesse-et-vie-associative programme:p219 titre:hors-t2 unite:euro
-p038-t254	2	6	33816634		action:p219-03 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:sport-jeunesse-et-vie-associative programme:p219 unite:euro
-p038-t254	3	1	22085198		action:p219-04 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:sport-jeunesse-et-vie-associative programme:p219 titre:t2 unite:euro
-p038-t254	3	2	26556067		action:p219-04 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:sport-jeunesse-et-vie-associative programme:p219 titre:hors-t2 unite:euro
-p038-t254	3	3	48641265		action:p219-04 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:sport-jeunesse-et-vie-associative programme:p219 unite:euro
-p038-t254	3	4	22085198		action:p219-04 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:sport-jeunesse-et-vie-associative programme:p219 titre:t2 unite:euro
-p038-t254	3	5	26653952		action:p219-04 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:sport-jeunesse-et-vie-associative programme:p219 titre:hors-t2 unite:euro
-p038-t254	3	6	48739150		action:p219-04 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:sport-jeunesse-et-vie-associative programme:p219 unite:euro
-p038-t254	4	1	134338185		budget:budget-general etape:plf exercice:2026 grandeur:ae mission:sport-jeunesse-et-vie-associative programme:p219 titre:t2 unite:euro
-p038-t254	4	2	433580862		budget:budget-general etape:plf exercice:2026 grandeur:ae mission:sport-jeunesse-et-vie-associative programme:p219 titre:hors-t2 unite:euro
-p038-t254	4	3	567919047		budget:budget-general etape:plf exercice:2026 grandeur:ae mission:sport-jeunesse-et-vie-associative programme:p219 unite:euro
-p038-t254	4	4	134338185		budget:budget-general etape:plf exercice:2026 grandeur:cp mission:sport-jeunesse-et-vie-associative programme:p219 titre:t2 unite:euro
-p038-t254	4	5	420072195		budget:budget-general etape:plf exercice:2026 grandeur:cp mission:sport-jeunesse-et-vie-associative programme:p219 titre:hors-t2 unite:euro
-p038-t254	4	6	554410380		budget:budget-general etape:plf exercice:2026 grandeur:cp mission:sport-jeunesse-et-vie-associative programme:p219 unite:euro
-p084-t267	0	2	0		action:p163-01 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:sport-jeunesse-et-vie-associative programme:p163 titre:t2 unite:euro
-p084-t267	0	3	4215304		action:p163-01 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:sport-jeunesse-et-vie-associative programme:p163 titre:t3 unite:euro
-p084-t267	0	4	51373824		action:p163-01 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:sport-jeunesse-et-vie-associative programme:p163 titre:t6 unite:euro
-p084-t267	0	5	55589128		action:p163-01 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:sport-jeunesse-et-vie-associative programme:p163 unite:euro
-p084-t267	1	2	0		action:p163-01 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:sport-jeunesse-et-vie-associative programme:p163 titre:t2 unite:euro
-p084-t267	1	3	4215304		action:p163-01 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:sport-jeunesse-et-vie-associative programme:p163 titre:t3 unite:euro
-p084-t267	1	4	44045239		action:p163-01 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:sport-jeunesse-et-vie-associative programme:p163 titre:t6 unite:euro
-p084-t267	1	5	48260543		action:p163-01 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:sport-jeunesse-et-vie-associative programme:p163 unite:euro
-p084-t267	2	2	0		action:p163-02 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:sport-jeunesse-et-vie-associative programme:p163 titre:t2 unite:euro
-p084-t267	2	3	1463690		action:p163-02 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:sport-jeunesse-et-vie-associative programme:p163 titre:t3 unite:euro
-p084-t267	2	4	145802794		action:p163-02 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:sport-jeunesse-et-vie-associative programme:p163 titre:t6 unite:euro
-p084-t267	2	5	147266484		action:p163-02 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:sport-jeunesse-et-vie-associative programme:p163 unite:euro
-p084-t267	3	2	0		action:p163-02 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:sport-jeunesse-et-vie-associative programme:p163 titre:t2 unite:euro
-p084-t267	3	3	1548690		action:p163-02 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:sport-jeunesse-et-vie-associative programme:p163 titre:t3 unite:euro
-p084-t267	3	4	111831379		action:p163-02 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:sport-jeunesse-et-vie-associative programme:p163 titre:t6 unite:euro
-p084-t267	3	5	113380069		action:p163-02 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:sport-jeunesse-et-vie-associative programme:p163 unite:euro
-p084-t267	4	2	0		action:p163-04 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:sport-jeunesse-et-vie-associative programme:p163 titre:t2 unite:euro
-p084-t267	4	3	579359187		action:p163-04 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:sport-jeunesse-et-vie-associative programme:p163 titre:t3 unite:euro
-p084-t267	4	4	0		action:p163-04 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:sport-jeunesse-et-vie-associative programme:p163 titre:t6 unite:euro
-p084-t267	4	5	579359187		action:p163-04 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:sport-jeunesse-et-vie-associative programme:p163 unite:euro
-p084-t267	5	2	0		action:p163-04 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:sport-jeunesse-et-vie-associative programme:p163 titre:t2 unite:euro
-p084-t267	5	3	465000000		action:p163-04 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:sport-jeunesse-et-vie-associative programme:p163 titre:t3 unite:euro
-p084-t267	5	4	0		action:p163-04 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:sport-jeunesse-et-vie-associative programme:p163 titre:t6 unite:euro
-p084-t267	5	5	465000000		action:p163-04 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:sport-jeunesse-et-vie-associative programme:p163 unite:euro
-p084-t267	6	2	27324000		action:p163-06 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:sport-jeunesse-et-vie-associative programme:p163 titre:t2 unite:euro
-p084-t267	6	3	38563188		action:p163-06 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:sport-jeunesse-et-vie-associative programme:p163 titre:t3 unite:euro
-p084-t267	6	4	0		action:p163-06 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:sport-jeunesse-et-vie-associative programme:p163 titre:t6 unite:euro
-p084-t267	6	5	65887188		action:p163-06 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:sport-jeunesse-et-vie-associative programme:p163 unite:euro
-p084-t267	7	2	0		action:p163-06 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:sport-jeunesse-et-vie-associative programme:p163 titre:t2 unite:euro
-p084-t267	7	3	0		action:p163-06 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:sport-jeunesse-et-vie-associative programme:p163 titre:t3 unite:euro
-p084-t267	7	4	0		action:p163-06 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:sport-jeunesse-et-vie-associative programme:p163 titre:t6 unite:euro
-p084-t267	7	5	0		action:p163-06 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:sport-jeunesse-et-vie-associative programme:p163 unite:euro
-p084-t267	8	2	27324000		budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:sport-jeunesse-et-vie-associative programme:p163 titre:t2 unite:euro
-p084-t267	8	3	623601369		budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:sport-jeunesse-et-vie-associative programme:p163 titre:t3 unite:euro
-p084-t267	8	4	197176618		budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:sport-jeunesse-et-vie-associative programme:p163 titre:t6 unite:euro
-p084-t267	8	5	848101987		budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:sport-jeunesse-et-vie-associative programme:p163 unite:euro
-p084-t267	9	2	0		budget:budget-general etape:plf exercice:2026 grandeur:ae mission:sport-jeunesse-et-vie-associative programme:p163 titre:t2 unite:euro
-p084-t267	9	3	470763994		budget:budget-general etape:plf exercice:2026 grandeur:ae mission:sport-jeunesse-et-vie-associative programme:p163 titre:t3 unite:euro
-p084-t267	9	4	155876618		budget:budget-general etape:plf exercice:2026 grandeur:ae mission:sport-jeunesse-et-vie-associative programme:p163 titre:t6 unite:euro
-p084-t267	9	5	626640612		budget:budget-general etape:plf exercice:2026 grandeur:ae mission:sport-jeunesse-et-vie-associative programme:p163 unite:euro
-p084-t463	0	2	0		action:p163-01 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:sport-jeunesse-et-vie-associative programme:p163 titre:t2 unite:euro
-p084-t463	0	3	4215304		action:p163-01 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:sport-jeunesse-et-vie-associative programme:p163 titre:t3 unite:euro
-p084-t463	0	4	51373824		action:p163-01 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:sport-jeunesse-et-vie-associative programme:p163 titre:t6 unite:euro
-p084-t463	0	5	55589128		action:p163-01 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:sport-jeunesse-et-vie-associative programme:p163 unite:euro
-p084-t463	1	2	0		action:p163-01 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:sport-jeunesse-et-vie-associative programme:p163 titre:t2 unite:euro
-p084-t463	1	3	4215304		action:p163-01 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:sport-jeunesse-et-vie-associative programme:p163 titre:t3 unite:euro
-p084-t463	1	4	44045239		action:p163-01 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:sport-jeunesse-et-vie-associative programme:p163 titre:t6 unite:euro
-p084-t463	1	5	48260543		action:p163-01 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:sport-jeunesse-et-vie-associative programme:p163 unite:euro
-p084-t463	2	2	0		action:p163-02 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:sport-jeunesse-et-vie-associative programme:p163 titre:t2 unite:euro
-p084-t463	2	3	1463690		action:p163-02 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:sport-jeunesse-et-vie-associative programme:p163 titre:t3 unite:euro
-p084-t463	2	4	145802794		action:p163-02 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:sport-jeunesse-et-vie-associative programme:p163 titre:t6 unite:euro
-p084-t463	2	5	147266484		action:p163-02 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:sport-jeunesse-et-vie-associative programme:p163 unite:euro
-p084-t463	3	2	0		action:p163-02 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:sport-jeunesse-et-vie-associative programme:p163 titre:t2 unite:euro
-p084-t463	3	3	1548690		action:p163-02 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:sport-jeunesse-et-vie-associative programme:p163 titre:t3 unite:euro
-p084-t463	3	4	111831379		action:p163-02 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:sport-jeunesse-et-vie-associative programme:p163 titre:t6 unite:euro
-p084-t463	3	5	113380069		action:p163-02 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:sport-jeunesse-et-vie-associative programme:p163 unite:euro
-p084-t463	4	2	0		action:p163-04 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:sport-jeunesse-et-vie-associative programme:p163 titre:t2 unite:euro
-p084-t463	4	3	579359187		action:p163-04 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:sport-jeunesse-et-vie-associative programme:p163 titre:t3 unite:euro
-p084-t463	4	4	0		action:p163-04 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:sport-jeunesse-et-vie-associative programme:p163 titre:t6 unite:euro
-p084-t463	4	5	579359187		action:p163-04 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:sport-jeunesse-et-vie-associative programme:p163 unite:euro
-p084-t463	5	2	0		action:p163-04 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:sport-jeunesse-et-vie-associative programme:p163 titre:t2 unite:euro
-p084-t463	5	3	465000000		action:p163-04 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:sport-jeunesse-et-vie-associative programme:p163 titre:t3 unite:euro
-p084-t463	5	4	0		action:p163-04 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:sport-jeunesse-et-vie-associative programme:p163 titre:t6 unite:euro
-p084-t463	5	5	465000000		action:p163-04 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:sport-jeunesse-et-vie-associative programme:p163 unite:euro
-p084-t463	6	2	27324000		action:p163-06 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:sport-jeunesse-et-vie-associative programme:p163 titre:t2 unite:euro
-p084-t463	6	3	38563188		action:p163-06 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:sport-jeunesse-et-vie-associative programme:p163 titre:t3 unite:euro
-p084-t463	6	4	0		action:p163-06 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:sport-jeunesse-et-vie-associative programme:p163 titre:t6 unite:euro
-p084-t463	6	5	65887188		action:p163-06 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:sport-jeunesse-et-vie-associative programme:p163 unite:euro
-p084-t463	7	2	0		action:p163-06 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:sport-jeunesse-et-vie-associative programme:p163 titre:t2 unite:euro
-p084-t463	7	3	0		action:p163-06 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:sport-jeunesse-et-vie-associative programme:p163 titre:t3 unite:euro
-p084-t463	7	4	0		action:p163-06 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:sport-jeunesse-et-vie-associative programme:p163 titre:t6 unite:euro
-p084-t463	7	5	0		action:p163-06 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:sport-jeunesse-et-vie-associative programme:p163 unite:euro
-p084-t463	8	2	27324000		budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:sport-jeunesse-et-vie-associative programme:p163 titre:t2 unite:euro
-p084-t463	8	3	623601369		budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:sport-jeunesse-et-vie-associative programme:p163 titre:t3 unite:euro
-p084-t463	8	4	197176618		budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:sport-jeunesse-et-vie-associative programme:p163 titre:t6 unite:euro
-p084-t463	8	5	848101987		budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:sport-jeunesse-et-vie-associative programme:p163 unite:euro
-p084-t463	9	2	0		budget:budget-general etape:plf exercice:2026 grandeur:cp mission:sport-jeunesse-et-vie-associative programme:p163 titre:t2 unite:euro
-p084-t463	9	3	470763994		budget:budget-general etape:plf exercice:2026 grandeur:cp mission:sport-jeunesse-et-vie-associative programme:p163 titre:t3 unite:euro
-p084-t463	9	4	155876618		budget:budget-general etape:plf exercice:2026 grandeur:cp mission:sport-jeunesse-et-vie-associative programme:p163 titre:t6 unite:euro
-p084-t463	9	5	626640612		budget:budget-general etape:plf exercice:2026 grandeur:cp mission:sport-jeunesse-et-vie-associative programme:p163 unite:euro
-p088-t254	0	1	0		action:p163-01 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:sport-jeunesse-et-vie-associative programme:p163 titre:t2 unite:euro
-p088-t254	0	2	48260543		action:p163-01 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:sport-jeunesse-et-vie-associative programme:p163 titre:hors-t2 unite:euro
-p088-t254	0	3	48260543		action:p163-01 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:sport-jeunesse-et-vie-associative programme:p163 unite:euro
-p088-t254	0	4	0		action:p163-01 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:sport-jeunesse-et-vie-associative programme:p163 titre:t2 unite:euro
-p088-t254	0	5	48260543		action:p163-01 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:sport-jeunesse-et-vie-associative programme:p163 titre:hors-t2 unite:euro
-p088-t254	0	6	48260543		action:p163-01 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:sport-jeunesse-et-vie-associative programme:p163 unite:euro
-p088-t254	1	1	0		action:p163-02 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:sport-jeunesse-et-vie-associative programme:p163 titre:t2 unite:euro
-p088-t254	1	2	113380069		action:p163-02 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:sport-jeunesse-et-vie-associative programme:p163 titre:hors-t2 unite:euro
-p088-t254	1	3	113380069		action:p163-02 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:sport-jeunesse-et-vie-associative programme:p163 unite:euro
-p088-t254	1	4	0		action:p163-02 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:sport-jeunesse-et-vie-associative programme:p163 titre:t2 unite:euro
-p088-t254	1	5	113380069		action:p163-02 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:sport-jeunesse-et-vie-associative programme:p163 titre:hors-t2 unite:euro
-p088-t254	1	6	113380069		action:p163-02 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:sport-jeunesse-et-vie-associative programme:p163 unite:euro
-p088-t254	2	1	0		action:p163-04 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:sport-jeunesse-et-vie-associative programme:p163 titre:t2 unite:euro
-p088-t254	2	2	465000000		action:p163-04 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:sport-jeunesse-et-vie-associative programme:p163 titre:hors-t2 unite:euro
-p088-t254	2	3	465000000		action:p163-04 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:sport-jeunesse-et-vie-associative programme:p163 unite:euro
-p088-t254	2	4	0		action:p163-04 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:sport-jeunesse-et-vie-associative programme:p163 titre:t2 unite:euro
-p088-t254	2	5	465000000		action:p163-04 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:sport-jeunesse-et-vie-associative programme:p163 titre:hors-t2 unite:euro
-p088-t254	2	6	465000000		action:p163-04 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:sport-jeunesse-et-vie-associative programme:p163 unite:euro
-p088-t254	3	1	0		action:p163-06 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:sport-jeunesse-et-vie-associative programme:p163 titre:t2 unite:euro
-p088-t254	3	2	0		action:p163-06 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:sport-jeunesse-et-vie-associative programme:p163 titre:hors-t2 unite:euro
-p088-t254	3	3	0		action:p163-06 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:sport-jeunesse-et-vie-associative programme:p163 unite:euro
-p088-t254	3	4	0		action:p163-06 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:sport-jeunesse-et-vie-associative programme:p163 titre:t2 unite:euro
-p088-t254	3	5	0		action:p163-06 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:sport-jeunesse-et-vie-associative programme:p163 titre:hors-t2 unite:euro
-p088-t254	3	6	0		action:p163-06 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:sport-jeunesse-et-vie-associative programme:p163 unite:euro
-p088-t254	4	1	0		budget:budget-general etape:plf exercice:2026 grandeur:ae mission:sport-jeunesse-et-vie-associative programme:p163 titre:t2 unite:euro
-p088-t254	4	2	626640612		budget:budget-general etape:plf exercice:2026 grandeur:ae mission:sport-jeunesse-et-vie-associative programme:p163 titre:hors-t2 unite:euro
-p088-t254	4	3	626640612		budget:budget-general etape:plf exercice:2026 grandeur:ae mission:sport-jeunesse-et-vie-associative programme:p163 unite:euro
-p088-t254	4	4	0		budget:budget-general etape:plf exercice:2026 grandeur:cp mission:sport-jeunesse-et-vie-associative programme:p163 titre:t2 unite:euro
-p088-t254	4	5	626640612		budget:budget-general etape:plf exercice:2026 grandeur:cp mission:sport-jeunesse-et-vie-associative programme:p163 titre:hors-t2 unite:euro
-p088-t254	4	6	626640612		budget:budget-general etape:plf exercice:2026 grandeur:cp mission:sport-jeunesse-et-vie-associative programme:p163 unite:euro
-p115-t267	0	2	2000000		action:p385-01 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:sport-jeunesse-et-vie-associative programme:p385 titre:t3 unite:euro
-p115-t267	0	3	0		action:p385-01 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:sport-jeunesse-et-vie-associative programme:p385 titre:t5 unite:euro
-p115-t267	0	4	18000000		action:p385-01 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:sport-jeunesse-et-vie-associative programme:p385 titre:t6 unite:euro
-p115-t267	0	5	20000000		action:p385-01 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:sport-jeunesse-et-vie-associative programme:p385 unite:euro
-p115-t267	1	2	4000000		action:p385-01 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:sport-jeunesse-et-vie-associative programme:p385 titre:t3 unite:euro
-p115-t267	1	3	27571966		action:p385-01 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:sport-jeunesse-et-vie-associative programme:p385 titre:t5 unite:euro
-p115-t267	1	4	7635683		action:p385-01 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:sport-jeunesse-et-vie-associative programme:p385 titre:t6 unite:euro
-p115-t267	1	5	39207649		action:p385-01 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:sport-jeunesse-et-vie-associative programme:p385 unite:euro
-p115-t267	2	2	0		action:p385-02 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:sport-jeunesse-et-vie-associative programme:p385 titre:t3 unite:euro
-p115-t267	2	3	0		action:p385-02 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:sport-jeunesse-et-vie-associative programme:p385 titre:t5 unite:euro
-p115-t267	2	4	0		action:p385-02 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:sport-jeunesse-et-vie-associative programme:p385 titre:t6 unite:euro
-p115-t267	2	5	0		action:p385-02 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:sport-jeunesse-et-vie-associative programme:p385 unite:euro
-p115-t267	3	2	0		action:p385-02 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:sport-jeunesse-et-vie-associative programme:p385 titre:t3 unite:euro
-p115-t267	3	3	0		action:p385-02 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:sport-jeunesse-et-vie-associative programme:p385 titre:t5 unite:euro
-p115-t267	3	4	361500000		action:p385-02 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:sport-jeunesse-et-vie-associative programme:p385 titre:t6 unite:euro
-p115-t267	3	5	361500000		action:p385-02 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:sport-jeunesse-et-vie-associative programme:p385 unite:euro
-p115-t267	4	2	2000000		budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:sport-jeunesse-et-vie-associative programme:p385 titre:t3 unite:euro
-p115-t267	4	3	0		budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:sport-jeunesse-et-vie-associative programme:p385 titre:t5 unite:euro
-p115-t267	4	4	18000000		budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:sport-jeunesse-et-vie-associative programme:p385 titre:t6 unite:euro
-p115-t267	4	5	20000000		budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:sport-jeunesse-et-vie-associative programme:p385 unite:euro
-p115-t267	5	2	4000000		budget:budget-general etape:plf exercice:2026 grandeur:ae mission:sport-jeunesse-et-vie-associative programme:p385 titre:t3 unite:euro
-p115-t267	5	3	27571966		budget:budget-general etape:plf exercice:2026 grandeur:ae mission:sport-jeunesse-et-vie-associative programme:p385 titre:t5 unite:euro
-p115-t267	5	4	369135683		budget:budget-general etape:plf exercice:2026 grandeur:ae mission:sport-jeunesse-et-vie-associative programme:p385 titre:t6 unite:euro
-p115-t267	5	5	400707649		budget:budget-general etape:plf exercice:2026 grandeur:ae mission:sport-jeunesse-et-vie-associative programme:p385 unite:euro
-p115-t420	0	2	2000000		action:p385-01 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:sport-jeunesse-et-vie-associative programme:p385 titre:t3 unite:euro
-p115-t420	0	3	0		action:p385-01 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:sport-jeunesse-et-vie-associative programme:p385 titre:t5 unite:euro
-p115-t420	0	4	7200000		action:p385-01 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:sport-jeunesse-et-vie-associative programme:p385 titre:t6 unite:euro
-p115-t420	0	5	9200000		action:p385-01 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:sport-jeunesse-et-vie-associative programme:p385 unite:euro
-p115-t420	1	2	4000000		action:p385-01 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:sport-jeunesse-et-vie-associative programme:p385 titre:t3 unite:euro
-p115-t420	1	3	7290492		action:p385-01 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:sport-jeunesse-et-vie-associative programme:p385 titre:t5 unite:euro
-p115-t420	1	4	1915266		action:p385-01 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:sport-jeunesse-et-vie-associative programme:p385 titre:t6 unite:euro
-p115-t420	1	5	13205758		action:p385-01 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:sport-jeunesse-et-vie-associative programme:p385 unite:euro
-p115-t420	2	2	0		action:p385-02 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:sport-jeunesse-et-vie-associative programme:p385 titre:t3 unite:euro
-p115-t420	2	3	0		action:p385-02 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:sport-jeunesse-et-vie-associative programme:p385 titre:t5 unite:euro
-p115-t420	2	4	0		action:p385-02 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:sport-jeunesse-et-vie-associative programme:p385 titre:t6 unite:euro
-p115-t420	2	5	0		action:p385-02 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:sport-jeunesse-et-vie-associative programme:p385 unite:euro
-p115-t420	3	2	0		action:p385-02 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:sport-jeunesse-et-vie-associative programme:p385 titre:t3 unite:euro
-p115-t420	3	3	0		action:p385-02 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:sport-jeunesse-et-vie-associative programme:p385 titre:t5 unite:euro
-p115-t420	3	4	41600000		action:p385-02 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:sport-jeunesse-et-vie-associative programme:p385 titre:t6 unite:euro
-p115-t420	3	5	41600000		action:p385-02 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:sport-jeunesse-et-vie-associative programme:p385 unite:euro
-p115-t420	4	2	2000000		budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:sport-jeunesse-et-vie-associative programme:p385 titre:t3 unite:euro
-p115-t420	4	3	0		budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:sport-jeunesse-et-vie-associative programme:p385 titre:t5 unite:euro
-p115-t420	4	4	7200000		budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:sport-jeunesse-et-vie-associative programme:p385 titre:t6 unite:euro
-p115-t420	4	5	9200000		budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:sport-jeunesse-et-vie-associative programme:p385 unite:euro
-p115-t420	5	2	4000000		budget:budget-general etape:plf exercice:2026 grandeur:cp mission:sport-jeunesse-et-vie-associative programme:p385 titre:t3 unite:euro
-p115-t420	5	3	7290492		budget:budget-general etape:plf exercice:2026 grandeur:cp mission:sport-jeunesse-et-vie-associative programme:p385 titre:t5 unite:euro
-p115-t420	5	4	43515266		budget:budget-general etape:plf exercice:2026 grandeur:cp mission:sport-jeunesse-et-vie-associative programme:p385 titre:t6 unite:euro
-p115-t420	5	5	54805758		budget:budget-general etape:plf exercice:2026 grandeur:cp mission:sport-jeunesse-et-vie-associative programme:p385 unite:euro
-p117-t254	0	1	0		action:p385-01 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:sport-jeunesse-et-vie-associative programme:p385 titre:t2 unite:euro
-p117-t254	0	2	39207649		action:p385-01 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:sport-jeunesse-et-vie-associative programme:p385 titre:hors-t2 unite:euro
-p117-t254	0	3	39207649		action:p385-01 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:sport-jeunesse-et-vie-associative programme:p385 unite:euro
-p117-t254	0	4	0		action:p385-01 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:sport-jeunesse-et-vie-associative programme:p385 titre:t2 unite:euro
-p117-t254	0	5	13205758		action:p385-01 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:sport-jeunesse-et-vie-associative programme:p385 titre:hors-t2 unite:euro
-p117-t254	0	6	13205758		action:p385-01 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:sport-jeunesse-et-vie-associative programme:p385 unite:euro
-p117-t254	1	1	0		action:p385-02 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:sport-jeunesse-et-vie-associative programme:p385 titre:t2 unite:euro
-p117-t254	1	2	361500000		action:p385-02 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:sport-jeunesse-et-vie-associative programme:p385 titre:hors-t2 unite:euro
-p117-t254	1	3	361500000		action:p385-02 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:sport-jeunesse-et-vie-associative programme:p385 unite:euro
-p117-t254	1	4	0		action:p385-02 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:sport-jeunesse-et-vie-associative programme:p385 titre:t2 unite:euro
-p117-t254	1	5	41600000		action:p385-02 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:sport-jeunesse-et-vie-associative programme:p385 titre:hors-t2 unite:euro
-p117-t254	1	6	41600000		action:p385-02 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:sport-jeunesse-et-vie-associative programme:p385 unite:euro
-p117-t254	2	1	0		action:p385-03 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:sport-jeunesse-et-vie-associative programme:p385 titre:t2 unite:euro
-p117-t254	2	2	0		action:p385-03 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:sport-jeunesse-et-vie-associative programme:p385 titre:hors-t2 unite:euro
-p117-t254	2	3	0		action:p385-03 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:sport-jeunesse-et-vie-associative programme:p385 unite:euro
-p117-t254	2	4	0		action:p385-03 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:sport-jeunesse-et-vie-associative programme:p385 titre:t2 unite:euro
-p117-t254	2	5	0		action:p385-03 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:sport-jeunesse-et-vie-associative programme:p385 titre:hors-t2 unite:euro
-p117-t254	2	6	0		action:p385-03 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:sport-jeunesse-et-vie-associative programme:p385 unite:euro
-p117-t254	3	1	0		budget:budget-general etape:plf exercice:2026 grandeur:ae mission:sport-jeunesse-et-vie-associative programme:p385 titre:t2 unite:euro
-p117-t254	3	2	400707649		budget:budget-general etape:plf exercice:2026 grandeur:ae mission:sport-jeunesse-et-vie-associative programme:p385 titre:hors-t2 unite:euro
-p117-t254	3	3	400707649		budget:budget-general etape:plf exercice:2026 grandeur:ae mission:sport-jeunesse-et-vie-associative programme:p385 unite:euro
-p117-t254	3	4	0		budget:budget-general etape:plf exercice:2026 grandeur:cp mission:sport-jeunesse-et-vie-associative programme:p385 titre:t2 unite:euro
-p117-t254	3	5	54805758		budget:budget-general etape:plf exercice:2026 grandeur:cp mission:sport-jeunesse-et-vie-associative programme:p385 titre:hors-t2 unite:euro
-p117-t254	3	6	54805758		budget:budget-general etape:plf exercice:2026 grandeur:cp mission:sport-jeunesse-et-vie-associative programme:p385 unite:euro
+p033-t267	*	*			budget:budget-general grandeur:ae mission:sport-jeunesse-et-vie-associative programme:p219 unite:euro
+p033-t267	*	2			titre:t2
+p033-t267	*	3			titre:t3
+p033-t267	*	4			titre:t5
+p033-t267	*	5			titre:t6
+p033-t267	0	*			action:p219-01 etape:lfi exercice:2025
+p033-t267	1	*			action:p219-01 etape:plf exercice:2026
+p033-t267	2	*			action:p219-02 etape:lfi exercice:2025
+p033-t267	3	*			action:p219-02 etape:plf exercice:2026
+p033-t267	4	*			action:p219-03 etape:lfi exercice:2025
+p033-t267	5	*			action:p219-03 etape:plf exercice:2026
+p033-t267	6	*			action:p219-04 etape:lfi exercice:2025
+p033-t267	7	*			action:p219-04 etape:plf exercice:2026
+p033-t267	8	*			etape:lfi exercice:2025
+p033-t267	9	*			etape:plf exercice:2026
+p033-t267	0	2	39343970		
+p033-t267	0	3	9826327		
+p033-t267	0	4	0		
+p033-t267	0	5	248392939		
+p033-t267	0	6	297563236		
+p033-t267	1	2	39925308		
+p033-t267	1	3	9826327		
+p033-t267	1	4	0		
+p033-t267	1	5	96852771		
+p033-t267	1	6	146604406		
+p033-t267	2	2	63278659		
+p033-t267	2	3	43104516		
+p033-t267	2	4	5360632		
+p033-t267	2	5	203211339		
+p033-t267	2	6	314955146		
+p033-t267	3	2	64213653		
+p033-t267	3	3	42660272		
+p033-t267	3	4	5360632		
+p033-t267	3	5	226675448		
+p033-t267	3	6	338910005		
+p033-t267	4	2	7995882		
+p033-t267	4	3	805169		
+p033-t267	4	4	0		
+p033-t267	4	5	24844176		
+p033-t267	4	6	33645227		
+p033-t267	5	2	8114026		
+p033-t267	5	3	805169		
+p033-t267	5	4	0		
+p033-t267	5	5	24844176		
+p033-t267	5	6	33763371		
+p033-t267	6	2	21763623		
+p033-t267	6	3	23233231		
+p033-t267	6	4	0		
+p033-t267	6	5	3497836		
+p033-t267	6	6	48494690		
+p033-t267	7	2	22085198		
+p033-t267	7	3	23233231		
+p033-t267	7	4	0		
+p033-t267	7	5	3322836		
+p033-t267	7	6	48641265		
+p033-t267	8	2	132382134		
+p033-t267	8	3	76969243		
+p033-t267	8	4	5360632		
+p033-t267	8	5	479946290		
+p033-t267	8	6	694658299		
+p033-t267	9	2	134338185		
+p033-t267	9	3	76524999		
+p033-t267	9	4	5360632		
+p033-t267	9	5	351695231		
+p033-t267	9	6	567919047		
+p033-t463	*	*			budget:budget-general grandeur:cp mission:sport-jeunesse-et-vie-associative programme:p219 unite:euro
+p033-t463	*	2			titre:t2
+p033-t463	*	3			titre:t3
+p033-t463	*	4			titre:t5
+p033-t463	*	5			titre:t6
+p033-t463	0	*			action:p219-01 etape:lfi exercice:2025
+p033-t463	1	*			action:p219-01 etape:plf exercice:2026
+p033-t463	2	*			action:p219-02 etape:lfi exercice:2025
+p033-t463	3	*			action:p219-02 etape:plf exercice:2026
+p033-t463	4	*			action:p219-03 etape:lfi exercice:2025
+p033-t463	5	*			action:p219-03 etape:plf exercice:2026
+p033-t463	6	*			action:p219-04 etape:lfi exercice:2025
+p033-t463	7	*			action:p219-04 etape:plf exercice:2026
+p033-t463	8	*			etape:lfi exercice:2025
+p033-t463	9	*			etape:plf exercice:2026
+p033-t463	0	2	39343970		
+p033-t463	0	3	9926327		
+p033-t463	0	4	0		
+p033-t463	0	5	148461924		
+p033-t463	0	6	197732221		
+p033-t463	1	2	39925308		
+p033-t463	1	3	9926327		
+p033-t463	1	4	0		
+p033-t463	1	5	96921756		
+p033-t463	1	6	146773391		
+p033-t463	2	2	63278659		
+p033-t463	2	3	43167016		
+p033-t463	2	4	7669332		
+p033-t463	2	5	199011339		
+p033-t463	2	6	313126346		
+p033-t463	3	2	64213653		
+p033-t463	3	3	42722772		
+p033-t463	3	4	7669332		
+p033-t463	3	5	210475448		
+p033-t463	3	6	325081205		
+p033-t463	4	2	7995882		
+p033-t463	4	3	805169		
+p033-t463	4	4	0		
+p033-t463	4	5	24897439		
+p033-t463	4	6	33698490		
+p033-t463	5	2	8114026		
+p033-t463	5	3	805169		
+p033-t463	5	4	0		
+p033-t463	5	5	24897439		
+p033-t463	5	6	33816634		
+p033-t463	6	2	21763623		
+p033-t463	6	3	23233231		
+p033-t463	6	4	0		
+p033-t463	6	5	3595721		
+p033-t463	6	6	48592575		
+p033-t463	7	2	22085198		
+p033-t463	7	3	23233231		
+p033-t463	7	4	0		
+p033-t463	7	5	3420721		
+p033-t463	7	6	48739150		
+p033-t463	8	2	132382134		
+p033-t463	8	3	77131743		
+p033-t463	8	4	7669332		
+p033-t463	8	5	375966423		
+p033-t463	8	6	593149632		
+p033-t463	9	2	134338185		
+p033-t463	9	3	76687499		
+p033-t463	9	4	7669332		
+p033-t463	9	5	335715364		
+p033-t463	9	6	554410380		
+p038-t254	*	*			budget:budget-general etape:plf exercice:2026 mission:sport-jeunesse-et-vie-associative programme:p219 unite:euro
+p038-t254	*	1			grandeur:ae titre:t2
+p038-t254	*	2			grandeur:ae titre:hors-t2
+p038-t254	*	3			grandeur:ae
+p038-t254	*	4			grandeur:cp titre:t2
+p038-t254	*	5			grandeur:cp titre:hors-t2
+p038-t254	*	6			grandeur:cp
+p038-t254	0	*			action:p219-01
+p038-t254	1	*			action:p219-02
+p038-t254	2	*			action:p219-03
+p038-t254	3	*			action:p219-04
+p038-t254	0	1	39925308		
+p038-t254	0	2	106679098		
+p038-t254	0	3	146604406		
+p038-t254	0	4	39925308		
+p038-t254	0	5	106848083		
+p038-t254	0	6	146773391		
+p038-t254	1	1	64213653		
+p038-t254	1	2	274696352		
+p038-t254	1	3	338910005		
+p038-t254	1	4	64213653		
+p038-t254	1	5	260867552		
+p038-t254	1	6	325081205		
+p038-t254	2	1	8114026		
+p038-t254	2	2	25649345		
+p038-t254	2	3	33763371		
+p038-t254	2	4	8114026		
+p038-t254	2	5	25702608		
+p038-t254	2	6	33816634		
+p038-t254	3	1	22085198		
+p038-t254	3	2	26556067		
+p038-t254	3	3	48641265		
+p038-t254	3	4	22085198		
+p038-t254	3	5	26653952		
+p038-t254	3	6	48739150		
+p038-t254	4	1	134338185		
+p038-t254	4	2	433580862		
+p038-t254	4	3	567919047		
+p038-t254	4	4	134338185		
+p038-t254	4	5	420072195		
+p038-t254	4	6	554410380		
+p084-t267	*	*			budget:budget-general grandeur:ae mission:sport-jeunesse-et-vie-associative programme:p163 unite:euro
+p084-t267	*	2			titre:t2
+p084-t267	*	3			titre:t3
+p084-t267	*	4			titre:t6
+p084-t267	0	*			action:p163-01 etape:lfi exercice:2025
+p084-t267	1	*			action:p163-01 etape:plf exercice:2026
+p084-t267	2	*			action:p163-02 etape:lfi exercice:2025
+p084-t267	3	*			action:p163-02 etape:plf exercice:2026
+p084-t267	4	*			action:p163-04 etape:lfi exercice:2025
+p084-t267	5	*			action:p163-04 etape:plf exercice:2026
+p084-t267	6	*			action:p163-06 etape:lfi exercice:2025
+p084-t267	7	*			action:p163-06 etape:plf exercice:2026
+p084-t267	8	*			etape:lfi exercice:2025
+p084-t267	9	*			etape:plf exercice:2026
+p084-t267	0	2	0		
+p084-t267	0	3	4215304		
+p084-t267	0	4	51373824		
+p084-t267	0	5	55589128		
+p084-t267	1	2	0		
+p084-t267	1	3	4215304		
+p084-t267	1	4	44045239		
+p084-t267	1	5	48260543		
+p084-t267	2	2	0		
+p084-t267	2	3	1463690		
+p084-t267	2	4	145802794		
+p084-t267	2	5	147266484		
+p084-t267	3	2	0		
+p084-t267	3	3	1548690		
+p084-t267	3	4	111831379		
+p084-t267	3	5	113380069		
+p084-t267	4	2	0		
+p084-t267	4	3	579359187		
+p084-t267	4	4	0		
+p084-t267	4	5	579359187		
+p084-t267	5	2	0		
+p084-t267	5	3	465000000		
+p084-t267	5	4	0		
+p084-t267	5	5	465000000		
+p084-t267	6	2	27324000		
+p084-t267	6	3	38563188		
+p084-t267	6	4	0		
+p084-t267	6	5	65887188		
+p084-t267	7	2	0		
+p084-t267	7	3	0		
+p084-t267	7	4	0		
+p084-t267	7	5	0		
+p084-t267	8	2	27324000		
+p084-t267	8	3	623601369		
+p084-t267	8	4	197176618		
+p084-t267	8	5	848101987		
+p084-t267	9	2	0		
+p084-t267	9	3	470763994		
+p084-t267	9	4	155876618		
+p084-t267	9	5	626640612		
+p084-t463	*	*			budget:budget-general grandeur:cp mission:sport-jeunesse-et-vie-associative programme:p163 unite:euro
+p084-t463	*	2			titre:t2
+p084-t463	*	3			titre:t3
+p084-t463	*	4			titre:t6
+p084-t463	0	*			action:p163-01 etape:lfi exercice:2025
+p084-t463	1	*			action:p163-01 etape:plf exercice:2026
+p084-t463	2	*			action:p163-02 etape:lfi exercice:2025
+p084-t463	3	*			action:p163-02 etape:plf exercice:2026
+p084-t463	4	*			action:p163-04 etape:lfi exercice:2025
+p084-t463	5	*			action:p163-04 etape:plf exercice:2026
+p084-t463	6	*			action:p163-06 etape:lfi exercice:2025
+p084-t463	7	*			action:p163-06 etape:plf exercice:2026
+p084-t463	8	*			etape:lfi exercice:2025
+p084-t463	9	*			etape:plf exercice:2026
+p084-t463	0	2	0		
+p084-t463	0	3	4215304		
+p084-t463	0	4	51373824		
+p084-t463	0	5	55589128		
+p084-t463	1	2	0		
+p084-t463	1	3	4215304		
+p084-t463	1	4	44045239		
+p084-t463	1	5	48260543		
+p084-t463	2	2	0		
+p084-t463	2	3	1463690		
+p084-t463	2	4	145802794		
+p084-t463	2	5	147266484		
+p084-t463	3	2	0		
+p084-t463	3	3	1548690		
+p084-t463	3	4	111831379		
+p084-t463	3	5	113380069		
+p084-t463	4	2	0		
+p084-t463	4	3	579359187		
+p084-t463	4	4	0		
+p084-t463	4	5	579359187		
+p084-t463	5	2	0		
+p084-t463	5	3	465000000		
+p084-t463	5	4	0		
+p084-t463	5	5	465000000		
+p084-t463	6	2	27324000		
+p084-t463	6	3	38563188		
+p084-t463	6	4	0		
+p084-t463	6	5	65887188		
+p084-t463	7	2	0		
+p084-t463	7	3	0		
+p084-t463	7	4	0		
+p084-t463	7	5	0		
+p084-t463	8	2	27324000		
+p084-t463	8	3	623601369		
+p084-t463	8	4	197176618		
+p084-t463	8	5	848101987		
+p084-t463	9	2	0		
+p084-t463	9	3	470763994		
+p084-t463	9	4	155876618		
+p084-t463	9	5	626640612		
+p088-t254	*	*			budget:budget-general etape:plf exercice:2026 mission:sport-jeunesse-et-vie-associative programme:p163 unite:euro
+p088-t254	*	1			grandeur:ae titre:t2
+p088-t254	*	2			grandeur:ae titre:hors-t2
+p088-t254	*	3			grandeur:ae
+p088-t254	*	4			grandeur:cp titre:t2
+p088-t254	*	5			grandeur:cp titre:hors-t2
+p088-t254	*	6			grandeur:cp
+p088-t254	0	*			action:p163-01
+p088-t254	1	*			action:p163-02
+p088-t254	2	*			action:p163-04
+p088-t254	3	*			action:p163-06
+p088-t254	0	1	0		
+p088-t254	0	2	48260543		
+p088-t254	0	3	48260543		
+p088-t254	0	4	0		
+p088-t254	0	5	48260543		
+p088-t254	0	6	48260543		
+p088-t254	1	1	0		
+p088-t254	1	2	113380069		
+p088-t254	1	3	113380069		
+p088-t254	1	4	0		
+p088-t254	1	5	113380069		
+p088-t254	1	6	113380069		
+p088-t254	2	1	0		
+p088-t254	2	2	465000000		
+p088-t254	2	3	465000000		
+p088-t254	2	4	0		
+p088-t254	2	5	465000000		
+p088-t254	2	6	465000000		
+p088-t254	3	1	0		
+p088-t254	3	2	0		
+p088-t254	3	3	0		
+p088-t254	3	4	0		
+p088-t254	3	5	0		
+p088-t254	3	6	0		
+p088-t254	4	1	0		
+p088-t254	4	2	626640612		
+p088-t254	4	3	626640612		
+p088-t254	4	4	0		
+p088-t254	4	5	626640612		
+p088-t254	4	6	626640612		
+p115-t267	*	*			budget:budget-general grandeur:ae mission:sport-jeunesse-et-vie-associative programme:p385 unite:euro
+p115-t267	*	2			titre:t3
+p115-t267	*	3			titre:t5
+p115-t267	*	4			titre:t6
+p115-t267	0	*			action:p385-01 etape:lfi exercice:2025
+p115-t267	1	*			action:p385-01 etape:plf exercice:2026
+p115-t267	2	*			action:p385-02 etape:lfi exercice:2025
+p115-t267	3	*			action:p385-02 etape:plf exercice:2026
+p115-t267	4	*			etape:lfi exercice:2025
+p115-t267	5	*			etape:plf exercice:2026
+p115-t267	0	2	2000000		
+p115-t267	0	3	0		
+p115-t267	0	4	18000000		
+p115-t267	0	5	20000000		
+p115-t267	1	2	4000000		
+p115-t267	1	3	27571966		
+p115-t267	1	4	7635683		
+p115-t267	1	5	39207649		
+p115-t267	2	2	0		
+p115-t267	2	3	0		
+p115-t267	2	4	0		
+p115-t267	2	5	0		
+p115-t267	3	2	0		
+p115-t267	3	3	0		
+p115-t267	3	4	361500000		
+p115-t267	3	5	361500000		
+p115-t267	4	2	2000000		
+p115-t267	4	3	0		
+p115-t267	4	4	18000000		
+p115-t267	4	5	20000000		
+p115-t267	5	2	4000000		
+p115-t267	5	3	27571966		
+p115-t267	5	4	369135683		
+p115-t267	5	5	400707649		
+p115-t420	*	*			budget:budget-general grandeur:cp mission:sport-jeunesse-et-vie-associative programme:p385 unite:euro
+p115-t420	*	2			titre:t3
+p115-t420	*	3			titre:t5
+p115-t420	*	4			titre:t6
+p115-t420	0	*			action:p385-01 etape:lfi exercice:2025
+p115-t420	1	*			action:p385-01 etape:plf exercice:2026
+p115-t420	2	*			action:p385-02 etape:lfi exercice:2025
+p115-t420	3	*			action:p385-02 etape:plf exercice:2026
+p115-t420	4	*			etape:lfi exercice:2025
+p115-t420	5	*			etape:plf exercice:2026
+p115-t420	0	2	2000000		
+p115-t420	0	3	0		
+p115-t420	0	4	7200000		
+p115-t420	0	5	9200000		
+p115-t420	1	2	4000000		
+p115-t420	1	3	7290492		
+p115-t420	1	4	1915266		
+p115-t420	1	5	13205758		
+p115-t420	2	2	0		
+p115-t420	2	3	0		
+p115-t420	2	4	0		
+p115-t420	2	5	0		
+p115-t420	3	2	0		
+p115-t420	3	3	0		
+p115-t420	3	4	41600000		
+p115-t420	3	5	41600000		
+p115-t420	4	2	2000000		
+p115-t420	4	3	0		
+p115-t420	4	4	7200000		
+p115-t420	4	5	9200000		
+p115-t420	5	2	4000000		
+p115-t420	5	3	7290492		
+p115-t420	5	4	43515266		
+p115-t420	5	5	54805758		
+p117-t254	*	*			budget:budget-general etape:plf exercice:2026 mission:sport-jeunesse-et-vie-associative programme:p385 unite:euro
+p117-t254	*	1			grandeur:ae titre:t2
+p117-t254	*	2			grandeur:ae titre:hors-t2
+p117-t254	*	3			grandeur:ae
+p117-t254	*	4			grandeur:cp titre:t2
+p117-t254	*	5			grandeur:cp titre:hors-t2
+p117-t254	*	6			grandeur:cp
+p117-t254	0	*			action:p385-01
+p117-t254	1	*			action:p385-02
+p117-t254	2	*			action:p385-03
+p117-t254	0	1	0		
+p117-t254	0	2	39207649		
+p117-t254	0	3	39207649		
+p117-t254	0	4	0		
+p117-t254	0	5	13205758		
+p117-t254	0	6	13205758		
+p117-t254	1	1	0		
+p117-t254	1	2	361500000		
+p117-t254	1	3	361500000		
+p117-t254	1	4	0		
+p117-t254	1	5	41600000		
+p117-t254	1	6	41600000		
+p117-t254	2	1	0		
+p117-t254	2	2	0		
+p117-t254	2	3	0		
+p117-t254	2	4	0		
+p117-t254	2	5	0		
+p117-t254	2	6	0		
+p117-t254	3	1	0		
+p117-t254	3	2	400707649		
+p117-t254	3	3	400707649		
+p117-t254	3	4	0		
+p117-t254	3	5	54805758		
+p117-t254	3	6	54805758		

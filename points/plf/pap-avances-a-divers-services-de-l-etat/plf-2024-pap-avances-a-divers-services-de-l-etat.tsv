@@ -1,203 +1,312 @@
 tableau	rangee	colonne	valeur	facteur	tags
-p019-t250	0	2	10000000000		budget:budget-general etape:lfi exercice:2023 grandeur:ae mission:prets-et-avances-a-divers-services-de-l-etat-ou-organismes-gerant-des-services-publics programme:p821 unite:euro
-p019-t250	0	5	10000000000		budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:prets-et-avances-a-divers-services-de-l-etat-ou-organismes-gerant-des-services-publics programme:p821 unite:euro
-p019-t250	1	2	10000000000		budget:budget-general etape:plf exercice:2024 grandeur:ae mission:prets-et-avances-a-divers-services-de-l-etat-ou-organismes-gerant-des-services-publics programme:p821 unite:euro
-p019-t250	1	5	10000000000		budget:budget-general etape:plf exercice:2024 grandeur:cp mission:prets-et-avances-a-divers-services-de-l-etat-ou-organismes-gerant-des-services-publics programme:p821 unite:euro
-p019-t250	2	2	10000000000		action:p821-01 budget:budget-general etape:lfi exercice:2023 grandeur:ae mission:prets-et-avances-a-divers-services-de-l-etat-ou-organismes-gerant-des-services-publics programme:p821 unite:euro
-p019-t250	2	5	10000000000		action:p821-01 budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:prets-et-avances-a-divers-services-de-l-etat-ou-organismes-gerant-des-services-publics programme:p821 unite:euro
-p019-t250	3	2	10000000000		action:p821-01 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:prets-et-avances-a-divers-services-de-l-etat-ou-organismes-gerant-des-services-publics programme:p821 unite:euro
-p019-t250	3	5	10000000000		action:p821-01 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:prets-et-avances-a-divers-services-de-l-etat-ou-organismes-gerant-des-services-publics programme:p821 unite:euro
-p019-t250	4	2	228800000		budget:budget-general etape:lfi exercice:2023 grandeur:ae mission:prets-et-avances-a-divers-services-de-l-etat-ou-organismes-gerant-des-services-publics programme:p823 unite:euro
-p019-t250	4	5	228800000		budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:prets-et-avances-a-divers-services-de-l-etat-ou-organismes-gerant-des-services-publics programme:p823 unite:euro
-p019-t250	5	2	210000000		budget:budget-general etape:plf exercice:2024 grandeur:ae mission:prets-et-avances-a-divers-services-de-l-etat-ou-organismes-gerant-des-services-publics programme:p823 unite:euro
-p019-t250	5	5	210000000		budget:budget-general etape:plf exercice:2024 grandeur:cp mission:prets-et-avances-a-divers-services-de-l-etat-ou-organismes-gerant-des-services-publics programme:p823 unite:euro
-p019-t250	6	2	228800000		action:p823-01 budget:budget-general etape:lfi exercice:2023 grandeur:ae mission:prets-et-avances-a-divers-services-de-l-etat-ou-organismes-gerant-des-services-publics programme:p823 unite:euro
-p019-t250	6	5	228800000		action:p823-01 budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:prets-et-avances-a-divers-services-de-l-etat-ou-organismes-gerant-des-services-publics programme:p823 unite:euro
-p019-t250	7	2	210000000		action:p823-01 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:prets-et-avances-a-divers-services-de-l-etat-ou-organismes-gerant-des-services-publics programme:p823 unite:euro
-p019-t250	7	5	210000000		action:p823-01 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:prets-et-avances-a-divers-services-de-l-etat-ou-organismes-gerant-des-services-publics programme:p823 unite:euro
-p019-t250	8	2	256619989		budget:budget-general etape:lfi exercice:2023 grandeur:ae mission:prets-et-avances-a-divers-services-de-l-etat-ou-organismes-gerant-des-services-publics programme:p824 unite:euro
-p019-t250	8	5	256619989		budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:prets-et-avances-a-divers-services-de-l-etat-ou-organismes-gerant-des-services-publics programme:p824 unite:euro
-p019-t250	9	2	238217124		budget:budget-general etape:plf exercice:2024 grandeur:ae mission:prets-et-avances-a-divers-services-de-l-etat-ou-organismes-gerant-des-services-publics programme:p824 unite:euro
-p019-t250	9	5	238217124		budget:budget-general etape:plf exercice:2024 grandeur:cp mission:prets-et-avances-a-divers-services-de-l-etat-ou-organismes-gerant-des-services-publics programme:p824 unite:euro
-p019-t250	10	2	256619989		action:p824-01 budget:budget-general etape:lfi exercice:2023 grandeur:ae mission:prets-et-avances-a-divers-services-de-l-etat-ou-organismes-gerant-des-services-publics programme:p824 unite:euro
-p019-t250	10	5	256619989		action:p824-01 budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:prets-et-avances-a-divers-services-de-l-etat-ou-organismes-gerant-des-services-publics programme:p824 unite:euro
-p019-t250	11	2	238217124		action:p824-01 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:prets-et-avances-a-divers-services-de-l-etat-ou-organismes-gerant-des-services-publics programme:p824 unite:euro
-p019-t250	11	5	238217124		action:p824-01 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:prets-et-avances-a-divers-services-de-l-etat-ou-organismes-gerant-des-services-publics programme:p824 unite:euro
-p019-t250	12	2	15000000		budget:budget-general etape:lfi exercice:2023 grandeur:ae mission:prets-et-avances-a-divers-services-de-l-etat-ou-organismes-gerant-des-services-publics programme:p825 unite:euro
-p019-t250	12	5	15000000		budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:prets-et-avances-a-divers-services-de-l-etat-ou-organismes-gerant-des-services-publics programme:p825 unite:euro
-p019-t250	13	2	15000000		budget:budget-general etape:plf exercice:2024 grandeur:ae mission:prets-et-avances-a-divers-services-de-l-etat-ou-organismes-gerant-des-services-publics programme:p825 unite:euro
-p019-t250	13	5	15000000		budget:budget-general etape:plf exercice:2024 grandeur:cp mission:prets-et-avances-a-divers-services-de-l-etat-ou-organismes-gerant-des-services-publics programme:p825 unite:euro
-p019-t250	14	2	15000000		action:p825-01 budget:budget-general etape:lfi exercice:2023 grandeur:ae mission:prets-et-avances-a-divers-services-de-l-etat-ou-organismes-gerant-des-services-publics programme:p825 unite:euro
-p019-t250	14	5	15000000		action:p825-01 budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:prets-et-avances-a-divers-services-de-l-etat-ou-organismes-gerant-des-services-publics programme:p825 unite:euro
-p019-t250	15	2	15000000		action:p825-01 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:prets-et-avances-a-divers-services-de-l-etat-ou-organismes-gerant-des-services-publics programme:p825 unite:euro
-p019-t250	15	5	15000000		action:p825-01 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:prets-et-avances-a-divers-services-de-l-etat-ou-organismes-gerant-des-services-publics programme:p825 unite:euro
-p019-t250	16	5	100000000		budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:prets-et-avances-a-divers-services-de-l-etat-ou-organismes-gerant-des-services-publics programme:p829 unite:euro
-p019-t250	18	5	100000000		action:p829-01 budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:prets-et-avances-a-divers-services-de-l-etat-ou-organismes-gerant-des-services-publics programme:p829 unite:euro
-p019-t250	20	2	100000000		budget:budget-general etape:lfi exercice:2023 grandeur:ae mission:prets-et-avances-a-divers-services-de-l-etat-ou-organismes-gerant-des-services-publics programme:p830 unite:euro
-p019-t250	20	5	100000000		budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:prets-et-avances-a-divers-services-de-l-etat-ou-organismes-gerant-des-services-publics programme:p830 unite:euro
-p019-t250	21	2	70000000		budget:budget-general etape:plf exercice:2024 grandeur:ae mission:prets-et-avances-a-divers-services-de-l-etat-ou-organismes-gerant-des-services-publics programme:p830 unite:euro
-p019-t250	21	5	70000000		budget:budget-general etape:plf exercice:2024 grandeur:cp mission:prets-et-avances-a-divers-services-de-l-etat-ou-organismes-gerant-des-services-publics programme:p830 unite:euro
-p019-t250	22	2	100000000		action:p830-01 budget:budget-general etape:lfi exercice:2023 grandeur:ae mission:prets-et-avances-a-divers-services-de-l-etat-ou-organismes-gerant-des-services-publics programme:p830 unite:euro
-p019-t250	22	5	100000000		action:p830-01 budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:prets-et-avances-a-divers-services-de-l-etat-ou-organismes-gerant-des-services-publics programme:p830 unite:euro
-p019-t250	23	2	70000000		action:p830-01 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:prets-et-avances-a-divers-services-de-l-etat-ou-organismes-gerant-des-services-publics programme:p830 unite:euro
-p019-t250	23	5	70000000		action:p830-01 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:prets-et-avances-a-divers-services-de-l-etat-ou-organismes-gerant-des-services-publics programme:p830 unite:euro
-p019-t250	24	2	10600419989		budget:budget-general etape:lfi exercice:2023 grandeur:ae mission:prets-et-avances-a-divers-services-de-l-etat-ou-organismes-gerant-des-services-publics unite:euro
-p019-t250	24	5	10700419989		budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:prets-et-avances-a-divers-services-de-l-etat-ou-organismes-gerant-des-services-publics unite:euro
-p019-t250	25	2	10533217124		budget:budget-general etape:plf exercice:2024 grandeur:ae mission:prets-et-avances-a-divers-services-de-l-etat-ou-organismes-gerant-des-services-publics unite:euro
-p019-t250	25	5	10533217124		budget:budget-general etape:plf exercice:2024 grandeur:cp mission:prets-et-avances-a-divers-services-de-l-etat-ou-organismes-gerant-des-services-publics unite:euro
-p025-t265	0	2	10000000000		action:p821-01 budget:budget-general etape:lfi exercice:2023 grandeur:ae mission:prets-et-avances-a-divers-services-de-l-etat-ou-organismes-gerant-des-services-publics programme:p821 titre:t7 unite:euro
-p025-t265	1	2	10000000000		action:p821-01 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:prets-et-avances-a-divers-services-de-l-etat-ou-organismes-gerant-des-services-publics programme:p821 titre:t7 unite:euro
-p025-t265	2	2	10000000000		budget:budget-general etape:lfi exercice:2023 grandeur:ae mission:prets-et-avances-a-divers-services-de-l-etat-ou-organismes-gerant-des-services-publics programme:p821 titre:t7 unite:euro
-p025-t265	3	2	10000000000		budget:budget-general etape:plf exercice:2024 grandeur:ae mission:prets-et-avances-a-divers-services-de-l-etat-ou-organismes-gerant-des-services-publics programme:p821 titre:t7 unite:euro
-p025-t401	0	2	10000000000		action:p821-01 budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:prets-et-avances-a-divers-services-de-l-etat-ou-organismes-gerant-des-services-publics programme:p821 titre:t7 unite:euro
-p025-t401	1	2	10000000000		action:p821-01 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:prets-et-avances-a-divers-services-de-l-etat-ou-organismes-gerant-des-services-publics programme:p821 titre:t7 unite:euro
-p025-t401	2	2	10000000000		budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:prets-et-avances-a-divers-services-de-l-etat-ou-organismes-gerant-des-services-publics programme:p821 titre:t7 unite:euro
-p025-t401	3	2	10000000000		budget:budget-general etape:plf exercice:2024 grandeur:cp mission:prets-et-avances-a-divers-services-de-l-etat-ou-organismes-gerant-des-services-publics programme:p821 titre:t7 unite:euro
-p027-t261	0	1	0		action:p821-01 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:prets-et-avances-a-divers-services-de-l-etat-ou-organismes-gerant-des-services-publics programme:p821 titre:t2 unite:euro
-p027-t261	0	2	10000000000		action:p821-01 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:prets-et-avances-a-divers-services-de-l-etat-ou-organismes-gerant-des-services-publics programme:p821 titre:hors-t2 unite:euro
-p027-t261	0	3	10000000000		action:p821-01 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:prets-et-avances-a-divers-services-de-l-etat-ou-organismes-gerant-des-services-publics programme:p821 unite:euro
-p027-t261	0	4	0		action:p821-01 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:prets-et-avances-a-divers-services-de-l-etat-ou-organismes-gerant-des-services-publics programme:p821 titre:t2 unite:euro
-p027-t261	0	5	10000000000		action:p821-01 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:prets-et-avances-a-divers-services-de-l-etat-ou-organismes-gerant-des-services-publics programme:p821 titre:hors-t2 unite:euro
-p027-t261	0	6	10000000000		action:p821-01 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:prets-et-avances-a-divers-services-de-l-etat-ou-organismes-gerant-des-services-publics programme:p821 unite:euro
-p027-t261	1	1	0		budget:budget-general etape:plf exercice:2024 grandeur:ae mission:prets-et-avances-a-divers-services-de-l-etat-ou-organismes-gerant-des-services-publics programme:p821 titre:t2 unite:euro
-p027-t261	1	2	10000000000		budget:budget-general etape:plf exercice:2024 grandeur:ae mission:prets-et-avances-a-divers-services-de-l-etat-ou-organismes-gerant-des-services-publics programme:p821 titre:hors-t2 unite:euro
-p027-t261	1	3	10000000000		budget:budget-general etape:plf exercice:2024 grandeur:ae mission:prets-et-avances-a-divers-services-de-l-etat-ou-organismes-gerant-des-services-publics programme:p821 unite:euro
-p027-t261	1	4	0		budget:budget-general etape:plf exercice:2024 grandeur:cp mission:prets-et-avances-a-divers-services-de-l-etat-ou-organismes-gerant-des-services-publics programme:p821 titre:t2 unite:euro
-p027-t261	1	5	10000000000		budget:budget-general etape:plf exercice:2024 grandeur:cp mission:prets-et-avances-a-divers-services-de-l-etat-ou-organismes-gerant-des-services-publics programme:p821 titre:hors-t2 unite:euro
-p027-t261	1	6	10000000000		budget:budget-general etape:plf exercice:2024 grandeur:cp mission:prets-et-avances-a-divers-services-de-l-etat-ou-organismes-gerant-des-services-publics programme:p821 unite:euro
-p033-t265	0	2	228800000		action:p823-01 budget:budget-general etape:lfi exercice:2023 grandeur:ae mission:prets-et-avances-a-divers-services-de-l-etat-ou-organismes-gerant-des-services-publics programme:p823 titre:t7 unite:euro
-p033-t265	1	2	210000000		action:p823-01 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:prets-et-avances-a-divers-services-de-l-etat-ou-organismes-gerant-des-services-publics programme:p823 titre:t7 unite:euro
-p033-t265	2	2	228800000		budget:budget-general etape:lfi exercice:2023 grandeur:ae mission:prets-et-avances-a-divers-services-de-l-etat-ou-organismes-gerant-des-services-publics programme:p823 titre:t7 unite:euro
-p033-t265	3	2	210000000		budget:budget-general etape:plf exercice:2024 grandeur:ae mission:prets-et-avances-a-divers-services-de-l-etat-ou-organismes-gerant-des-services-publics programme:p823 titre:t7 unite:euro
-p033-t401	0	2	228800000		action:p823-01 budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:prets-et-avances-a-divers-services-de-l-etat-ou-organismes-gerant-des-services-publics programme:p823 titre:t7 unite:euro
-p033-t401	1	2	210000000		action:p823-01 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:prets-et-avances-a-divers-services-de-l-etat-ou-organismes-gerant-des-services-publics programme:p823 titre:t7 unite:euro
-p033-t401	2	2	228800000		budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:prets-et-avances-a-divers-services-de-l-etat-ou-organismes-gerant-des-services-publics programme:p823 titre:t7 unite:euro
-p033-t401	3	2	210000000		budget:budget-general etape:plf exercice:2024 grandeur:cp mission:prets-et-avances-a-divers-services-de-l-etat-ou-organismes-gerant-des-services-publics programme:p823 titre:t7 unite:euro
-p035-t261	0	1	0		action:p823-01 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:prets-et-avances-a-divers-services-de-l-etat-ou-organismes-gerant-des-services-publics programme:p823 titre:t2 unite:euro
-p035-t261	0	2	210000000		action:p823-01 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:prets-et-avances-a-divers-services-de-l-etat-ou-organismes-gerant-des-services-publics programme:p823 titre:hors-t2 unite:euro
-p035-t261	0	3	210000000		action:p823-01 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:prets-et-avances-a-divers-services-de-l-etat-ou-organismes-gerant-des-services-publics programme:p823 unite:euro
-p035-t261	0	4	0		action:p823-01 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:prets-et-avances-a-divers-services-de-l-etat-ou-organismes-gerant-des-services-publics programme:p823 titre:t2 unite:euro
-p035-t261	0	5	210000000		action:p823-01 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:prets-et-avances-a-divers-services-de-l-etat-ou-organismes-gerant-des-services-publics programme:p823 titre:hors-t2 unite:euro
-p035-t261	0	6	210000000		action:p823-01 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:prets-et-avances-a-divers-services-de-l-etat-ou-organismes-gerant-des-services-publics programme:p823 unite:euro
-p035-t261	1	1	0		budget:budget-general etape:plf exercice:2024 grandeur:ae mission:prets-et-avances-a-divers-services-de-l-etat-ou-organismes-gerant-des-services-publics programme:p823 titre:t2 unite:euro
-p035-t261	1	2	210000000		budget:budget-general etape:plf exercice:2024 grandeur:ae mission:prets-et-avances-a-divers-services-de-l-etat-ou-organismes-gerant-des-services-publics programme:p823 titre:hors-t2 unite:euro
-p035-t261	1	3	210000000		budget:budget-general etape:plf exercice:2024 grandeur:ae mission:prets-et-avances-a-divers-services-de-l-etat-ou-organismes-gerant-des-services-publics programme:p823 unite:euro
-p035-t261	1	4	0		budget:budget-general etape:plf exercice:2024 grandeur:cp mission:prets-et-avances-a-divers-services-de-l-etat-ou-organismes-gerant-des-services-publics programme:p823 titre:t2 unite:euro
-p035-t261	1	5	210000000		budget:budget-general etape:plf exercice:2024 grandeur:cp mission:prets-et-avances-a-divers-services-de-l-etat-ou-organismes-gerant-des-services-publics programme:p823 titre:hors-t2 unite:euro
-p035-t261	1	6	210000000		budget:budget-general etape:plf exercice:2024 grandeur:cp mission:prets-et-avances-a-divers-services-de-l-etat-ou-organismes-gerant-des-services-publics programme:p823 unite:euro
-p041-t265	0	2	256619989		action:p824-01 budget:budget-general etape:lfi exercice:2023 grandeur:ae mission:prets-et-avances-a-divers-services-de-l-etat-ou-organismes-gerant-des-services-publics programme:p824 titre:t7 unite:euro
-p041-t265	1	2	238217124		action:p824-01 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:prets-et-avances-a-divers-services-de-l-etat-ou-organismes-gerant-des-services-publics programme:p824 titre:t7 unite:euro
-p041-t265	2	2	256619989		budget:budget-general etape:lfi exercice:2023 grandeur:ae mission:prets-et-avances-a-divers-services-de-l-etat-ou-organismes-gerant-des-services-publics programme:p824 titre:t7 unite:euro
-p041-t265	3	2	238217124		budget:budget-general etape:plf exercice:2024 grandeur:ae mission:prets-et-avances-a-divers-services-de-l-etat-ou-organismes-gerant-des-services-publics programme:p824 titre:t7 unite:euro
-p041-t401	0	2	256619989		action:p824-01 budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:prets-et-avances-a-divers-services-de-l-etat-ou-organismes-gerant-des-services-publics programme:p824 titre:t7 unite:euro
-p041-t401	1	2	238217124		action:p824-01 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:prets-et-avances-a-divers-services-de-l-etat-ou-organismes-gerant-des-services-publics programme:p824 titre:t7 unite:euro
-p041-t401	2	2	256619989		budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:prets-et-avances-a-divers-services-de-l-etat-ou-organismes-gerant-des-services-publics programme:p824 titre:t7 unite:euro
-p041-t401	3	2	238217124		budget:budget-general etape:plf exercice:2024 grandeur:cp mission:prets-et-avances-a-divers-services-de-l-etat-ou-organismes-gerant-des-services-publics programme:p824 titre:t7 unite:euro
-p043-t261	0	1	0		action:p824-01 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:prets-et-avances-a-divers-services-de-l-etat-ou-organismes-gerant-des-services-publics programme:p824 titre:t2 unite:euro
-p043-t261	0	2	238217124		action:p824-01 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:prets-et-avances-a-divers-services-de-l-etat-ou-organismes-gerant-des-services-publics programme:p824 titre:hors-t2 unite:euro
-p043-t261	0	3	238217124		action:p824-01 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:prets-et-avances-a-divers-services-de-l-etat-ou-organismes-gerant-des-services-publics programme:p824 unite:euro
-p043-t261	0	4	0		action:p824-01 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:prets-et-avances-a-divers-services-de-l-etat-ou-organismes-gerant-des-services-publics programme:p824 titre:t2 unite:euro
-p043-t261	0	5	238217124		action:p824-01 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:prets-et-avances-a-divers-services-de-l-etat-ou-organismes-gerant-des-services-publics programme:p824 titre:hors-t2 unite:euro
-p043-t261	0	6	238217124		action:p824-01 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:prets-et-avances-a-divers-services-de-l-etat-ou-organismes-gerant-des-services-publics programme:p824 unite:euro
-p043-t261	1	1	0		budget:budget-general etape:plf exercice:2024 grandeur:ae mission:prets-et-avances-a-divers-services-de-l-etat-ou-organismes-gerant-des-services-publics programme:p824 titre:t2 unite:euro
-p043-t261	1	2	238217124		budget:budget-general etape:plf exercice:2024 grandeur:ae mission:prets-et-avances-a-divers-services-de-l-etat-ou-organismes-gerant-des-services-publics programme:p824 titre:hors-t2 unite:euro
-p043-t261	1	3	238217124		budget:budget-general etape:plf exercice:2024 grandeur:ae mission:prets-et-avances-a-divers-services-de-l-etat-ou-organismes-gerant-des-services-publics programme:p824 unite:euro
-p043-t261	1	4	0		budget:budget-general etape:plf exercice:2024 grandeur:cp mission:prets-et-avances-a-divers-services-de-l-etat-ou-organismes-gerant-des-services-publics programme:p824 titre:t2 unite:euro
-p043-t261	1	5	238217124		budget:budget-general etape:plf exercice:2024 grandeur:cp mission:prets-et-avances-a-divers-services-de-l-etat-ou-organismes-gerant-des-services-publics programme:p824 titre:hors-t2 unite:euro
-p043-t261	1	6	238217124		budget:budget-general etape:plf exercice:2024 grandeur:cp mission:prets-et-avances-a-divers-services-de-l-etat-ou-organismes-gerant-des-services-publics programme:p824 unite:euro
-p049-t265	0	2	15000000		action:p825-01 budget:budget-general etape:lfi exercice:2023 grandeur:ae mission:prets-et-avances-a-divers-services-de-l-etat-ou-organismes-gerant-des-services-publics programme:p825 titre:t7 unite:euro
-p049-t265	1	2	15000000		action:p825-01 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:prets-et-avances-a-divers-services-de-l-etat-ou-organismes-gerant-des-services-publics programme:p825 titre:t7 unite:euro
-p049-t265	2	2	15000000		budget:budget-general etape:lfi exercice:2023 grandeur:ae mission:prets-et-avances-a-divers-services-de-l-etat-ou-organismes-gerant-des-services-publics programme:p825 titre:t7 unite:euro
-p049-t265	3	2	15000000		budget:budget-general etape:plf exercice:2024 grandeur:ae mission:prets-et-avances-a-divers-services-de-l-etat-ou-organismes-gerant-des-services-publics programme:p825 titre:t7 unite:euro
-p049-t401	0	2	15000000		action:p825-01 budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:prets-et-avances-a-divers-services-de-l-etat-ou-organismes-gerant-des-services-publics programme:p825 titre:t7 unite:euro
-p049-t401	1	2	15000000		action:p825-01 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:prets-et-avances-a-divers-services-de-l-etat-ou-organismes-gerant-des-services-publics programme:p825 titre:t7 unite:euro
-p049-t401	2	2	15000000		budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:prets-et-avances-a-divers-services-de-l-etat-ou-organismes-gerant-des-services-publics programme:p825 titre:t7 unite:euro
-p049-t401	3	2	15000000		budget:budget-general etape:plf exercice:2024 grandeur:cp mission:prets-et-avances-a-divers-services-de-l-etat-ou-organismes-gerant-des-services-publics programme:p825 titre:t7 unite:euro
-p051-t261	0	1	0		action:p825-01 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:prets-et-avances-a-divers-services-de-l-etat-ou-organismes-gerant-des-services-publics programme:p825 titre:t2 unite:euro
-p051-t261	0	2	15000000		action:p825-01 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:prets-et-avances-a-divers-services-de-l-etat-ou-organismes-gerant-des-services-publics programme:p825 titre:hors-t2 unite:euro
-p051-t261	0	3	15000000		action:p825-01 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:prets-et-avances-a-divers-services-de-l-etat-ou-organismes-gerant-des-services-publics programme:p825 unite:euro
-p051-t261	0	4	0		action:p825-01 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:prets-et-avances-a-divers-services-de-l-etat-ou-organismes-gerant-des-services-publics programme:p825 titre:t2 unite:euro
-p051-t261	0	5	15000000		action:p825-01 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:prets-et-avances-a-divers-services-de-l-etat-ou-organismes-gerant-des-services-publics programme:p825 titre:hors-t2 unite:euro
-p051-t261	0	6	15000000		action:p825-01 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:prets-et-avances-a-divers-services-de-l-etat-ou-organismes-gerant-des-services-publics programme:p825 unite:euro
-p051-t261	1	1	0		budget:budget-general etape:plf exercice:2024 grandeur:ae mission:prets-et-avances-a-divers-services-de-l-etat-ou-organismes-gerant-des-services-publics programme:p825 titre:t2 unite:euro
-p051-t261	1	2	15000000		budget:budget-general etape:plf exercice:2024 grandeur:ae mission:prets-et-avances-a-divers-services-de-l-etat-ou-organismes-gerant-des-services-publics programme:p825 titre:hors-t2 unite:euro
-p051-t261	1	3	15000000		budget:budget-general etape:plf exercice:2024 grandeur:ae mission:prets-et-avances-a-divers-services-de-l-etat-ou-organismes-gerant-des-services-publics programme:p825 unite:euro
-p051-t261	1	4	0		budget:budget-general etape:plf exercice:2024 grandeur:cp mission:prets-et-avances-a-divers-services-de-l-etat-ou-organismes-gerant-des-services-publics programme:p825 titre:t2 unite:euro
-p051-t261	1	5	15000000		budget:budget-general etape:plf exercice:2024 grandeur:cp mission:prets-et-avances-a-divers-services-de-l-etat-ou-organismes-gerant-des-services-publics programme:p825 titre:hors-t2 unite:euro
-p051-t261	1	6	15000000		budget:budget-general etape:plf exercice:2024 grandeur:cp mission:prets-et-avances-a-divers-services-de-l-etat-ou-organismes-gerant-des-services-publics programme:p825 unite:euro
-p058-t261	0	1	0		action:p826-01 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:prets-et-avances-a-divers-services-de-l-etat-ou-organismes-gerant-des-services-publics programme:p826 titre:t2 unite:euro
-p058-t261	0	2	0		action:p826-01 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:prets-et-avances-a-divers-services-de-l-etat-ou-organismes-gerant-des-services-publics programme:p826 titre:hors-t2 unite:euro
-p058-t261	0	3	0		action:p826-01 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:prets-et-avances-a-divers-services-de-l-etat-ou-organismes-gerant-des-services-publics programme:p826 unite:euro
-p058-t261	0	4	0		action:p826-01 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:prets-et-avances-a-divers-services-de-l-etat-ou-organismes-gerant-des-services-publics programme:p826 titre:t2 unite:euro
-p058-t261	0	5	0		action:p826-01 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:prets-et-avances-a-divers-services-de-l-etat-ou-organismes-gerant-des-services-publics programme:p826 titre:hors-t2 unite:euro
-p058-t261	0	6	0		action:p826-01 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:prets-et-avances-a-divers-services-de-l-etat-ou-organismes-gerant-des-services-publics programme:p826 unite:euro
-p058-t261	1	1	0		budget:budget-general etape:plf exercice:2024 grandeur:ae mission:prets-et-avances-a-divers-services-de-l-etat-ou-organismes-gerant-des-services-publics programme:p826 titre:t2 unite:euro
-p058-t261	1	2	0		budget:budget-general etape:plf exercice:2024 grandeur:ae mission:prets-et-avances-a-divers-services-de-l-etat-ou-organismes-gerant-des-services-publics programme:p826 titre:hors-t2 unite:euro
-p058-t261	1	3	0		budget:budget-general etape:plf exercice:2024 grandeur:ae mission:prets-et-avances-a-divers-services-de-l-etat-ou-organismes-gerant-des-services-publics programme:p826 unite:euro
-p058-t261	1	4	0		budget:budget-general etape:plf exercice:2024 grandeur:cp mission:prets-et-avances-a-divers-services-de-l-etat-ou-organismes-gerant-des-services-publics programme:p826 titre:t2 unite:euro
-p058-t261	1	5	0		budget:budget-general etape:plf exercice:2024 grandeur:cp mission:prets-et-avances-a-divers-services-de-l-etat-ou-organismes-gerant-des-services-publics programme:p826 titre:hors-t2 unite:euro
-p058-t261	1	6	0		budget:budget-general etape:plf exercice:2024 grandeur:cp mission:prets-et-avances-a-divers-services-de-l-etat-ou-organismes-gerant-des-services-publics programme:p826 unite:euro
-p065-t261	0	1	0		action:p827-01 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:prets-et-avances-a-divers-services-de-l-etat-ou-organismes-gerant-des-services-publics programme:p827 titre:t2 unite:euro
-p065-t261	0	2	0		action:p827-01 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:prets-et-avances-a-divers-services-de-l-etat-ou-organismes-gerant-des-services-publics programme:p827 titre:hors-t2 unite:euro
-p065-t261	0	3	0		action:p827-01 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:prets-et-avances-a-divers-services-de-l-etat-ou-organismes-gerant-des-services-publics programme:p827 unite:euro
-p065-t261	0	4	0		action:p827-01 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:prets-et-avances-a-divers-services-de-l-etat-ou-organismes-gerant-des-services-publics programme:p827 titre:t2 unite:euro
-p065-t261	0	5	0		action:p827-01 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:prets-et-avances-a-divers-services-de-l-etat-ou-organismes-gerant-des-services-publics programme:p827 titre:hors-t2 unite:euro
-p065-t261	0	6	0		action:p827-01 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:prets-et-avances-a-divers-services-de-l-etat-ou-organismes-gerant-des-services-publics programme:p827 unite:euro
-p065-t261	1	1	0		budget:budget-general etape:plf exercice:2024 grandeur:ae mission:prets-et-avances-a-divers-services-de-l-etat-ou-organismes-gerant-des-services-publics programme:p827 titre:t2 unite:euro
-p065-t261	1	2	0		budget:budget-general etape:plf exercice:2024 grandeur:ae mission:prets-et-avances-a-divers-services-de-l-etat-ou-organismes-gerant-des-services-publics programme:p827 titre:hors-t2 unite:euro
-p065-t261	1	3	0		budget:budget-general etape:plf exercice:2024 grandeur:ae mission:prets-et-avances-a-divers-services-de-l-etat-ou-organismes-gerant-des-services-publics programme:p827 unite:euro
-p065-t261	1	4	0		budget:budget-general etape:plf exercice:2024 grandeur:cp mission:prets-et-avances-a-divers-services-de-l-etat-ou-organismes-gerant-des-services-publics programme:p827 titre:t2 unite:euro
-p065-t261	1	5	0		budget:budget-general etape:plf exercice:2024 grandeur:cp mission:prets-et-avances-a-divers-services-de-l-etat-ou-organismes-gerant-des-services-publics programme:p827 titre:hors-t2 unite:euro
-p065-t261	1	6	0		budget:budget-general etape:plf exercice:2024 grandeur:cp mission:prets-et-avances-a-divers-services-de-l-etat-ou-organismes-gerant-des-services-publics programme:p827 unite:euro
-p073-t261	0	1	0		action:p828-01 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:prets-et-avances-a-divers-services-de-l-etat-ou-organismes-gerant-des-services-publics programme:p828 titre:t2 unite:euro
-p073-t261	0	2	0		action:p828-01 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:prets-et-avances-a-divers-services-de-l-etat-ou-organismes-gerant-des-services-publics programme:p828 titre:hors-t2 unite:euro
-p073-t261	0	3	0		action:p828-01 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:prets-et-avances-a-divers-services-de-l-etat-ou-organismes-gerant-des-services-publics programme:p828 unite:euro
-p073-t261	0	4	0		action:p828-01 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:prets-et-avances-a-divers-services-de-l-etat-ou-organismes-gerant-des-services-publics programme:p828 titre:t2 unite:euro
-p073-t261	0	5	0		action:p828-01 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:prets-et-avances-a-divers-services-de-l-etat-ou-organismes-gerant-des-services-publics programme:p828 titre:hors-t2 unite:euro
-p073-t261	0	6	0		action:p828-01 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:prets-et-avances-a-divers-services-de-l-etat-ou-organismes-gerant-des-services-publics programme:p828 unite:euro
-p073-t261	1	1	0		budget:budget-general etape:plf exercice:2024 grandeur:ae mission:prets-et-avances-a-divers-services-de-l-etat-ou-organismes-gerant-des-services-publics programme:p828 titre:t2 unite:euro
-p073-t261	1	2	0		budget:budget-general etape:plf exercice:2024 grandeur:ae mission:prets-et-avances-a-divers-services-de-l-etat-ou-organismes-gerant-des-services-publics programme:p828 titre:hors-t2 unite:euro
-p073-t261	1	3	0		budget:budget-general etape:plf exercice:2024 grandeur:ae mission:prets-et-avances-a-divers-services-de-l-etat-ou-organismes-gerant-des-services-publics programme:p828 unite:euro
-p073-t261	1	4	0		budget:budget-general etape:plf exercice:2024 grandeur:cp mission:prets-et-avances-a-divers-services-de-l-etat-ou-organismes-gerant-des-services-publics programme:p828 titre:t2 unite:euro
-p073-t261	1	5	0		budget:budget-general etape:plf exercice:2024 grandeur:cp mission:prets-et-avances-a-divers-services-de-l-etat-ou-organismes-gerant-des-services-publics programme:p828 titre:hors-t2 unite:euro
-p073-t261	1	6	0		budget:budget-general etape:plf exercice:2024 grandeur:cp mission:prets-et-avances-a-divers-services-de-l-etat-ou-organismes-gerant-des-services-publics programme:p828 unite:euro
-p079-t265	0	2	0		action:p829-01 budget:budget-general etape:lfi exercice:2023 grandeur:ae mission:prets-et-avances-a-divers-services-de-l-etat-ou-organismes-gerant-des-services-publics programme:p829 titre:t7 unite:euro
-p079-t265	1	2	0		action:p829-01 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:prets-et-avances-a-divers-services-de-l-etat-ou-organismes-gerant-des-services-publics programme:p829 titre:t7 unite:euro
-p079-t265	2	2	0		budget:budget-general etape:lfi exercice:2023 grandeur:ae mission:prets-et-avances-a-divers-services-de-l-etat-ou-organismes-gerant-des-services-publics programme:p829 titre:t7 unite:euro
-p079-t265	3	2	0		budget:budget-general etape:plf exercice:2024 grandeur:ae mission:prets-et-avances-a-divers-services-de-l-etat-ou-organismes-gerant-des-services-publics programme:p829 titre:t7 unite:euro
-p079-t401	0	2	100000000		action:p829-01 budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:prets-et-avances-a-divers-services-de-l-etat-ou-organismes-gerant-des-services-publics programme:p829 titre:t7 unite:euro
-p079-t401	1	2	0		action:p829-01 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:prets-et-avances-a-divers-services-de-l-etat-ou-organismes-gerant-des-services-publics programme:p829 titre:t7 unite:euro
-p079-t401	2	2	100000000		budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:prets-et-avances-a-divers-services-de-l-etat-ou-organismes-gerant-des-services-publics programme:p829 titre:t7 unite:euro
-p079-t401	3	2	0		budget:budget-general etape:plf exercice:2024 grandeur:cp mission:prets-et-avances-a-divers-services-de-l-etat-ou-organismes-gerant-des-services-publics programme:p829 titre:t7 unite:euro
-p080-t261	0	1	0		action:p829-01 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:prets-et-avances-a-divers-services-de-l-etat-ou-organismes-gerant-des-services-publics programme:p829 titre:t2 unite:euro
-p080-t261	0	2	0		action:p829-01 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:prets-et-avances-a-divers-services-de-l-etat-ou-organismes-gerant-des-services-publics programme:p829 titre:hors-t2 unite:euro
-p080-t261	0	3	0		action:p829-01 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:prets-et-avances-a-divers-services-de-l-etat-ou-organismes-gerant-des-services-publics programme:p829 unite:euro
-p080-t261	0	4	0		action:p829-01 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:prets-et-avances-a-divers-services-de-l-etat-ou-organismes-gerant-des-services-publics programme:p829 titre:t2 unite:euro
-p080-t261	0	5	0		action:p829-01 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:prets-et-avances-a-divers-services-de-l-etat-ou-organismes-gerant-des-services-publics programme:p829 titre:hors-t2 unite:euro
-p080-t261	0	6	0		action:p829-01 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:prets-et-avances-a-divers-services-de-l-etat-ou-organismes-gerant-des-services-publics programme:p829 unite:euro
-p080-t261	1	1	0		budget:budget-general etape:plf exercice:2024 grandeur:ae mission:prets-et-avances-a-divers-services-de-l-etat-ou-organismes-gerant-des-services-publics programme:p829 titre:t2 unite:euro
-p080-t261	1	2	0		budget:budget-general etape:plf exercice:2024 grandeur:ae mission:prets-et-avances-a-divers-services-de-l-etat-ou-organismes-gerant-des-services-publics programme:p829 titre:hors-t2 unite:euro
-p080-t261	1	3	0		budget:budget-general etape:plf exercice:2024 grandeur:ae mission:prets-et-avances-a-divers-services-de-l-etat-ou-organismes-gerant-des-services-publics programme:p829 unite:euro
-p080-t261	1	4	0		budget:budget-general etape:plf exercice:2024 grandeur:cp mission:prets-et-avances-a-divers-services-de-l-etat-ou-organismes-gerant-des-services-publics programme:p829 titre:t2 unite:euro
-p080-t261	1	5	0		budget:budget-general etape:plf exercice:2024 grandeur:cp mission:prets-et-avances-a-divers-services-de-l-etat-ou-organismes-gerant-des-services-publics programme:p829 titre:hors-t2 unite:euro
-p080-t261	1	6	0		budget:budget-general etape:plf exercice:2024 grandeur:cp mission:prets-et-avances-a-divers-services-de-l-etat-ou-organismes-gerant-des-services-publics programme:p829 unite:euro
-p085-t265	0	2	100000000		action:p830-01 budget:budget-general etape:lfi exercice:2023 grandeur:ae mission:prets-et-avances-a-divers-services-de-l-etat-ou-organismes-gerant-des-services-publics programme:p830 titre:t7 unite:euro
-p085-t265	1	2	70000000		action:p830-01 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:prets-et-avances-a-divers-services-de-l-etat-ou-organismes-gerant-des-services-publics programme:p830 titre:t7 unite:euro
-p085-t265	2	2	100000000		budget:budget-general etape:lfi exercice:2023 grandeur:ae mission:prets-et-avances-a-divers-services-de-l-etat-ou-organismes-gerant-des-services-publics programme:p830 titre:t7 unite:euro
-p085-t265	3	2	70000000		budget:budget-general etape:plf exercice:2024 grandeur:ae mission:prets-et-avances-a-divers-services-de-l-etat-ou-organismes-gerant-des-services-publics programme:p830 titre:t7 unite:euro
-p085-t401	0	2	100000000		action:p830-01 budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:prets-et-avances-a-divers-services-de-l-etat-ou-organismes-gerant-des-services-publics programme:p830 titre:t7 unite:euro
-p085-t401	1	2	70000000		action:p830-01 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:prets-et-avances-a-divers-services-de-l-etat-ou-organismes-gerant-des-services-publics programme:p830 titre:t7 unite:euro
-p085-t401	2	2	100000000		budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:prets-et-avances-a-divers-services-de-l-etat-ou-organismes-gerant-des-services-publics programme:p830 titre:t7 unite:euro
-p085-t401	3	2	70000000		budget:budget-general etape:plf exercice:2024 grandeur:cp mission:prets-et-avances-a-divers-services-de-l-etat-ou-organismes-gerant-des-services-publics programme:p830 titre:t7 unite:euro
-p087-t261	0	1	0		action:p830-01 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:prets-et-avances-a-divers-services-de-l-etat-ou-organismes-gerant-des-services-publics programme:p830 titre:t2 unite:euro
-p087-t261	0	2	70000000		action:p830-01 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:prets-et-avances-a-divers-services-de-l-etat-ou-organismes-gerant-des-services-publics programme:p830 titre:hors-t2 unite:euro
-p087-t261	0	3	70000000		action:p830-01 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:prets-et-avances-a-divers-services-de-l-etat-ou-organismes-gerant-des-services-publics programme:p830 unite:euro
-p087-t261	0	4	0		action:p830-01 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:prets-et-avances-a-divers-services-de-l-etat-ou-organismes-gerant-des-services-publics programme:p830 titre:t2 unite:euro
-p087-t261	0	5	70000000		action:p830-01 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:prets-et-avances-a-divers-services-de-l-etat-ou-organismes-gerant-des-services-publics programme:p830 titre:hors-t2 unite:euro
-p087-t261	0	6	70000000		action:p830-01 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:prets-et-avances-a-divers-services-de-l-etat-ou-organismes-gerant-des-services-publics programme:p830 unite:euro
-p087-t261	1	1	0		budget:budget-general etape:plf exercice:2024 grandeur:ae mission:prets-et-avances-a-divers-services-de-l-etat-ou-organismes-gerant-des-services-publics programme:p830 titre:t2 unite:euro
-p087-t261	1	2	70000000		budget:budget-general etape:plf exercice:2024 grandeur:ae mission:prets-et-avances-a-divers-services-de-l-etat-ou-organismes-gerant-des-services-publics programme:p830 titre:hors-t2 unite:euro
-p087-t261	1	3	70000000		budget:budget-general etape:plf exercice:2024 grandeur:ae mission:prets-et-avances-a-divers-services-de-l-etat-ou-organismes-gerant-des-services-publics programme:p830 unite:euro
-p087-t261	1	4	0		budget:budget-general etape:plf exercice:2024 grandeur:cp mission:prets-et-avances-a-divers-services-de-l-etat-ou-organismes-gerant-des-services-publics programme:p830 titre:t2 unite:euro
-p087-t261	1	5	70000000		budget:budget-general etape:plf exercice:2024 grandeur:cp mission:prets-et-avances-a-divers-services-de-l-etat-ou-organismes-gerant-des-services-publics programme:p830 titre:hors-t2 unite:euro
-p087-t261	1	6	70000000		budget:budget-general etape:plf exercice:2024 grandeur:cp mission:prets-et-avances-a-divers-services-de-l-etat-ou-organismes-gerant-des-services-publics programme:p830 unite:euro
+p019-t250	*	*			budget:budget-general mission:prets-et-avances-a-divers-services-de-l-etat-ou-organismes-gerant-des-services-publics unite:euro
+p019-t250	*	2			grandeur:ae
+p019-t250	*	5			grandeur:cp
+p019-t250	0	*			etape:lfi exercice:2023 programme:p821
+p019-t250	1	*			etape:plf exercice:2024 programme:p821
+p019-t250	2	*			action:p821-01 etape:lfi exercice:2023 programme:p821
+p019-t250	3	*			action:p821-01 etape:plf exercice:2024 programme:p821
+p019-t250	4	*			etape:lfi exercice:2023 programme:p823
+p019-t250	5	*			etape:plf exercice:2024 programme:p823
+p019-t250	6	*			action:p823-01 etape:lfi exercice:2023 programme:p823
+p019-t250	7	*			action:p823-01 etape:plf exercice:2024 programme:p823
+p019-t250	8	*			etape:lfi exercice:2023 programme:p824
+p019-t250	9	*			etape:plf exercice:2024 programme:p824
+p019-t250	10	*			action:p824-01 etape:lfi exercice:2023 programme:p824
+p019-t250	11	*			action:p824-01 etape:plf exercice:2024 programme:p824
+p019-t250	12	*			etape:lfi exercice:2023 programme:p825
+p019-t250	13	*			etape:plf exercice:2024 programme:p825
+p019-t250	14	*			action:p825-01 etape:lfi exercice:2023 programme:p825
+p019-t250	15	*			action:p825-01 etape:plf exercice:2024 programme:p825
+p019-t250	20	*			etape:lfi exercice:2023 programme:p830
+p019-t250	21	*			etape:plf exercice:2024 programme:p830
+p019-t250	22	*			action:p830-01 etape:lfi exercice:2023 programme:p830
+p019-t250	23	*			action:p830-01 etape:plf exercice:2024 programme:p830
+p019-t250	24	*			etape:lfi exercice:2023
+p019-t250	25	*			etape:plf exercice:2024
+p019-t250	0	2	10000000000		
+p019-t250	0	5	10000000000		
+p019-t250	1	2	10000000000		
+p019-t250	1	5	10000000000		
+p019-t250	2	2	10000000000		
+p019-t250	2	5	10000000000		
+p019-t250	3	2	10000000000		
+p019-t250	3	5	10000000000		
+p019-t250	4	2	228800000		
+p019-t250	4	5	228800000		
+p019-t250	5	2	210000000		
+p019-t250	5	5	210000000		
+p019-t250	6	2	228800000		
+p019-t250	6	5	228800000		
+p019-t250	7	2	210000000		
+p019-t250	7	5	210000000		
+p019-t250	8	2	256619989		
+p019-t250	8	5	256619989		
+p019-t250	9	2	238217124		
+p019-t250	9	5	238217124		
+p019-t250	10	2	256619989		
+p019-t250	10	5	256619989		
+p019-t250	11	2	238217124		
+p019-t250	11	5	238217124		
+p019-t250	12	2	15000000		
+p019-t250	12	5	15000000		
+p019-t250	13	2	15000000		
+p019-t250	13	5	15000000		
+p019-t250	14	2	15000000		
+p019-t250	14	5	15000000		
+p019-t250	15	2	15000000		
+p019-t250	15	5	15000000		
+p019-t250	16	5	100000000		etape:lfi exercice:2023 programme:p829
+p019-t250	18	5	100000000		action:p829-01 etape:lfi exercice:2023 programme:p829
+p019-t250	20	2	100000000		
+p019-t250	20	5	100000000		
+p019-t250	21	2	70000000		
+p019-t250	21	5	70000000		
+p019-t250	22	2	100000000		
+p019-t250	22	5	100000000		
+p019-t250	23	2	70000000		
+p019-t250	23	5	70000000		
+p019-t250	24	2	10600419989		
+p019-t250	24	5	10700419989		
+p019-t250	25	2	10533217124		
+p019-t250	25	5	10533217124		
+p025-t265	*	*			budget:budget-general grandeur:ae mission:prets-et-avances-a-divers-services-de-l-etat-ou-organismes-gerant-des-services-publics programme:p821 titre:t7 unite:euro
+p025-t265	0	2	10000000000		action:p821-01 etape:lfi exercice:2023
+p025-t265	1	2	10000000000		action:p821-01 etape:plf exercice:2024
+p025-t265	2	2	10000000000		etape:lfi exercice:2023
+p025-t265	3	2	10000000000		etape:plf exercice:2024
+p025-t401	*	*			budget:budget-general grandeur:cp mission:prets-et-avances-a-divers-services-de-l-etat-ou-organismes-gerant-des-services-publics programme:p821 titre:t7 unite:euro
+p025-t401	0	2	10000000000		action:p821-01 etape:lfi exercice:2023
+p025-t401	1	2	10000000000		action:p821-01 etape:plf exercice:2024
+p025-t401	2	2	10000000000		etape:lfi exercice:2023
+p025-t401	3	2	10000000000		etape:plf exercice:2024
+p027-t261	*	*			budget:budget-general etape:plf exercice:2024 mission:prets-et-avances-a-divers-services-de-l-etat-ou-organismes-gerant-des-services-publics programme:p821 unite:euro
+p027-t261	*	1			grandeur:ae titre:t2
+p027-t261	*	2			grandeur:ae titre:hors-t2
+p027-t261	*	3			grandeur:ae
+p027-t261	*	4			grandeur:cp titre:t2
+p027-t261	*	5			grandeur:cp titre:hors-t2
+p027-t261	*	6			grandeur:cp
+p027-t261	0	*			action:p821-01
+p027-t261	0	1	0		
+p027-t261	0	2	10000000000		
+p027-t261	0	3	10000000000		
+p027-t261	0	4	0		
+p027-t261	0	5	10000000000		
+p027-t261	0	6	10000000000		
+p027-t261	1	1	0		
+p027-t261	1	2	10000000000		
+p027-t261	1	3	10000000000		
+p027-t261	1	4	0		
+p027-t261	1	5	10000000000		
+p027-t261	1	6	10000000000		
+p033-t265	*	*			budget:budget-general grandeur:ae mission:prets-et-avances-a-divers-services-de-l-etat-ou-organismes-gerant-des-services-publics programme:p823 titre:t7 unite:euro
+p033-t265	0	2	228800000		action:p823-01 etape:lfi exercice:2023
+p033-t265	1	2	210000000		action:p823-01 etape:plf exercice:2024
+p033-t265	2	2	228800000		etape:lfi exercice:2023
+p033-t265	3	2	210000000		etape:plf exercice:2024
+p033-t401	*	*			budget:budget-general grandeur:cp mission:prets-et-avances-a-divers-services-de-l-etat-ou-organismes-gerant-des-services-publics programme:p823 titre:t7 unite:euro
+p033-t401	0	2	228800000		action:p823-01 etape:lfi exercice:2023
+p033-t401	1	2	210000000		action:p823-01 etape:plf exercice:2024
+p033-t401	2	2	228800000		etape:lfi exercice:2023
+p033-t401	3	2	210000000		etape:plf exercice:2024
+p035-t261	*	*			budget:budget-general etape:plf exercice:2024 mission:prets-et-avances-a-divers-services-de-l-etat-ou-organismes-gerant-des-services-publics programme:p823 unite:euro
+p035-t261	*	1			grandeur:ae titre:t2
+p035-t261	*	2			grandeur:ae titre:hors-t2
+p035-t261	*	3			grandeur:ae
+p035-t261	*	4			grandeur:cp titre:t2
+p035-t261	*	5			grandeur:cp titre:hors-t2
+p035-t261	*	6			grandeur:cp
+p035-t261	0	*			action:p823-01
+p035-t261	0	1	0		
+p035-t261	0	2	210000000		
+p035-t261	0	3	210000000		
+p035-t261	0	4	0		
+p035-t261	0	5	210000000		
+p035-t261	0	6	210000000		
+p035-t261	1	1	0		
+p035-t261	1	2	210000000		
+p035-t261	1	3	210000000		
+p035-t261	1	4	0		
+p035-t261	1	5	210000000		
+p035-t261	1	6	210000000		
+p041-t265	*	*			budget:budget-general grandeur:ae mission:prets-et-avances-a-divers-services-de-l-etat-ou-organismes-gerant-des-services-publics programme:p824 titre:t7 unite:euro
+p041-t265	0	2	256619989		action:p824-01 etape:lfi exercice:2023
+p041-t265	1	2	238217124		action:p824-01 etape:plf exercice:2024
+p041-t265	2	2	256619989		etape:lfi exercice:2023
+p041-t265	3	2	238217124		etape:plf exercice:2024
+p041-t401	*	*			budget:budget-general grandeur:cp mission:prets-et-avances-a-divers-services-de-l-etat-ou-organismes-gerant-des-services-publics programme:p824 titre:t7 unite:euro
+p041-t401	0	2	256619989		action:p824-01 etape:lfi exercice:2023
+p041-t401	1	2	238217124		action:p824-01 etape:plf exercice:2024
+p041-t401	2	2	256619989		etape:lfi exercice:2023
+p041-t401	3	2	238217124		etape:plf exercice:2024
+p043-t261	*	*			budget:budget-general etape:plf exercice:2024 mission:prets-et-avances-a-divers-services-de-l-etat-ou-organismes-gerant-des-services-publics programme:p824 unite:euro
+p043-t261	*	1			grandeur:ae titre:t2
+p043-t261	*	2			grandeur:ae titre:hors-t2
+p043-t261	*	3			grandeur:ae
+p043-t261	*	4			grandeur:cp titre:t2
+p043-t261	*	5			grandeur:cp titre:hors-t2
+p043-t261	*	6			grandeur:cp
+p043-t261	0	*			action:p824-01
+p043-t261	0	1	0		
+p043-t261	0	2	238217124		
+p043-t261	0	3	238217124		
+p043-t261	0	4	0		
+p043-t261	0	5	238217124		
+p043-t261	0	6	238217124		
+p043-t261	1	1	0		
+p043-t261	1	2	238217124		
+p043-t261	1	3	238217124		
+p043-t261	1	4	0		
+p043-t261	1	5	238217124		
+p043-t261	1	6	238217124		
+p049-t265	*	*			budget:budget-general grandeur:ae mission:prets-et-avances-a-divers-services-de-l-etat-ou-organismes-gerant-des-services-publics programme:p825 titre:t7 unite:euro
+p049-t265	0	2	15000000		action:p825-01 etape:lfi exercice:2023
+p049-t265	1	2	15000000		action:p825-01 etape:plf exercice:2024
+p049-t265	2	2	15000000		etape:lfi exercice:2023
+p049-t265	3	2	15000000		etape:plf exercice:2024
+p049-t401	*	*			budget:budget-general grandeur:cp mission:prets-et-avances-a-divers-services-de-l-etat-ou-organismes-gerant-des-services-publics programme:p825 titre:t7 unite:euro
+p049-t401	0	2	15000000		action:p825-01 etape:lfi exercice:2023
+p049-t401	1	2	15000000		action:p825-01 etape:plf exercice:2024
+p049-t401	2	2	15000000		etape:lfi exercice:2023
+p049-t401	3	2	15000000		etape:plf exercice:2024
+p051-t261	*	*			budget:budget-general etape:plf exercice:2024 mission:prets-et-avances-a-divers-services-de-l-etat-ou-organismes-gerant-des-services-publics programme:p825 unite:euro
+p051-t261	*	1			grandeur:ae titre:t2
+p051-t261	*	2			grandeur:ae titre:hors-t2
+p051-t261	*	3			grandeur:ae
+p051-t261	*	4			grandeur:cp titre:t2
+p051-t261	*	5			grandeur:cp titre:hors-t2
+p051-t261	*	6			grandeur:cp
+p051-t261	0	*			action:p825-01
+p051-t261	0	1	0		
+p051-t261	0	2	15000000		
+p051-t261	0	3	15000000		
+p051-t261	0	4	0		
+p051-t261	0	5	15000000		
+p051-t261	0	6	15000000		
+p051-t261	1	1	0		
+p051-t261	1	2	15000000		
+p051-t261	1	3	15000000		
+p051-t261	1	4	0		
+p051-t261	1	5	15000000		
+p051-t261	1	6	15000000		
+p058-t261	*	*			budget:budget-general etape:plf exercice:2024 mission:prets-et-avances-a-divers-services-de-l-etat-ou-organismes-gerant-des-services-publics programme:p826 unite:euro
+p058-t261	*	1			grandeur:ae titre:t2
+p058-t261	*	2			grandeur:ae titre:hors-t2
+p058-t261	*	3			grandeur:ae
+p058-t261	*	4			grandeur:cp titre:t2
+p058-t261	*	5			grandeur:cp titre:hors-t2
+p058-t261	*	6			grandeur:cp
+p058-t261	0	*			action:p826-01
+p058-t261	0	1	0		
+p058-t261	0	2	0		
+p058-t261	0	3	0		
+p058-t261	0	4	0		
+p058-t261	0	5	0		
+p058-t261	0	6	0		
+p058-t261	1	1	0		
+p058-t261	1	2	0		
+p058-t261	1	3	0		
+p058-t261	1	4	0		
+p058-t261	1	5	0		
+p058-t261	1	6	0		
+p065-t261	*	*			budget:budget-general etape:plf exercice:2024 mission:prets-et-avances-a-divers-services-de-l-etat-ou-organismes-gerant-des-services-publics programme:p827 unite:euro
+p065-t261	*	1			grandeur:ae titre:t2
+p065-t261	*	2			grandeur:ae titre:hors-t2
+p065-t261	*	3			grandeur:ae
+p065-t261	*	4			grandeur:cp titre:t2
+p065-t261	*	5			grandeur:cp titre:hors-t2
+p065-t261	*	6			grandeur:cp
+p065-t261	0	*			action:p827-01
+p065-t261	0	1	0		
+p065-t261	0	2	0		
+p065-t261	0	3	0		
+p065-t261	0	4	0		
+p065-t261	0	5	0		
+p065-t261	0	6	0		
+p065-t261	1	1	0		
+p065-t261	1	2	0		
+p065-t261	1	3	0		
+p065-t261	1	4	0		
+p065-t261	1	5	0		
+p065-t261	1	6	0		
+p073-t261	*	*			budget:budget-general etape:plf exercice:2024 mission:prets-et-avances-a-divers-services-de-l-etat-ou-organismes-gerant-des-services-publics programme:p828 unite:euro
+p073-t261	*	1			grandeur:ae titre:t2
+p073-t261	*	2			grandeur:ae titre:hors-t2
+p073-t261	*	3			grandeur:ae
+p073-t261	*	4			grandeur:cp titre:t2
+p073-t261	*	5			grandeur:cp titre:hors-t2
+p073-t261	*	6			grandeur:cp
+p073-t261	0	*			action:p828-01
+p073-t261	0	1	0		
+p073-t261	0	2	0		
+p073-t261	0	3	0		
+p073-t261	0	4	0		
+p073-t261	0	5	0		
+p073-t261	0	6	0		
+p073-t261	1	1	0		
+p073-t261	1	2	0		
+p073-t261	1	3	0		
+p073-t261	1	4	0		
+p073-t261	1	5	0		
+p073-t261	1	6	0		
+p079-t265	*	*			budget:budget-general grandeur:ae mission:prets-et-avances-a-divers-services-de-l-etat-ou-organismes-gerant-des-services-publics programme:p829 titre:t7 unite:euro
+p079-t265	0	2	0		action:p829-01 etape:lfi exercice:2023
+p079-t265	1	2	0		action:p829-01 etape:plf exercice:2024
+p079-t265	2	2	0		etape:lfi exercice:2023
+p079-t265	3	2	0		etape:plf exercice:2024
+p079-t401	*	*			budget:budget-general grandeur:cp mission:prets-et-avances-a-divers-services-de-l-etat-ou-organismes-gerant-des-services-publics programme:p829 titre:t7 unite:euro
+p079-t401	0	2	100000000		action:p829-01 etape:lfi exercice:2023
+p079-t401	1	2	0		action:p829-01 etape:plf exercice:2024
+p079-t401	2	2	100000000		etape:lfi exercice:2023
+p079-t401	3	2	0		etape:plf exercice:2024
+p080-t261	*	*			budget:budget-general etape:plf exercice:2024 mission:prets-et-avances-a-divers-services-de-l-etat-ou-organismes-gerant-des-services-publics programme:p829 unite:euro
+p080-t261	*	1			grandeur:ae titre:t2
+p080-t261	*	2			grandeur:ae titre:hors-t2
+p080-t261	*	3			grandeur:ae
+p080-t261	*	4			grandeur:cp titre:t2
+p080-t261	*	5			grandeur:cp titre:hors-t2
+p080-t261	*	6			grandeur:cp
+p080-t261	0	*			action:p829-01
+p080-t261	0	1	0		
+p080-t261	0	2	0		
+p080-t261	0	3	0		
+p080-t261	0	4	0		
+p080-t261	0	5	0		
+p080-t261	0	6	0		
+p080-t261	1	1	0		
+p080-t261	1	2	0		
+p080-t261	1	3	0		
+p080-t261	1	4	0		
+p080-t261	1	5	0		
+p080-t261	1	6	0		
+p085-t265	*	*			budget:budget-general grandeur:ae mission:prets-et-avances-a-divers-services-de-l-etat-ou-organismes-gerant-des-services-publics programme:p830 titre:t7 unite:euro
+p085-t265	0	2	100000000		action:p830-01 etape:lfi exercice:2023
+p085-t265	1	2	70000000		action:p830-01 etape:plf exercice:2024
+p085-t265	2	2	100000000		etape:lfi exercice:2023
+p085-t265	3	2	70000000		etape:plf exercice:2024
+p085-t401	*	*			budget:budget-general grandeur:cp mission:prets-et-avances-a-divers-services-de-l-etat-ou-organismes-gerant-des-services-publics programme:p830 titre:t7 unite:euro
+p085-t401	0	2	100000000		action:p830-01 etape:lfi exercice:2023
+p085-t401	1	2	70000000		action:p830-01 etape:plf exercice:2024
+p085-t401	2	2	100000000		etape:lfi exercice:2023
+p085-t401	3	2	70000000		etape:plf exercice:2024
+p087-t261	*	*			budget:budget-general etape:plf exercice:2024 mission:prets-et-avances-a-divers-services-de-l-etat-ou-organismes-gerant-des-services-publics programme:p830 unite:euro
+p087-t261	*	1			grandeur:ae titre:t2
+p087-t261	*	2			grandeur:ae titre:hors-t2
+p087-t261	*	3			grandeur:ae
+p087-t261	*	4			grandeur:cp titre:t2
+p087-t261	*	5			grandeur:cp titre:hors-t2
+p087-t261	*	6			grandeur:cp
+p087-t261	0	*			action:p830-01
+p087-t261	0	1	0		
+p087-t261	0	2	70000000		
+p087-t261	0	3	70000000		
+p087-t261	0	4	0		
+p087-t261	0	5	70000000		
+p087-t261	0	6	70000000		
+p087-t261	1	1	0		
+p087-t261	1	2	70000000		
+p087-t261	1	3	70000000		
+p087-t261	1	4	0		
+p087-t261	1	5	70000000		
+p087-t261	1	6	70000000		

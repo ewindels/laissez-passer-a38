@@ -1,231 +1,310 @@
 tableau	rangee	colonne	valeur	facteur	tags
-p012-t239	0	2	3798201744		budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:relations-avec-les-collectivites-territoriales programme:p119 unite:euro
-p012-t239	0	5	3711788506		budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:relations-avec-les-collectivites-territoriales programme:p119 unite:euro
-p012-t239	1	2	3799207080		budget:budget-general etape:plf exercice:2025 grandeur:ae mission:relations-avec-les-collectivites-territoriales programme:p119 unite:euro
-p012-t239	1	5	3746208204		budget:budget-general etape:plf exercice:2025 grandeur:cp mission:relations-avec-les-collectivites-territoriales programme:p119 unite:euro
-p012-t239	2	2	1970250000		action:p119-01 budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:relations-avec-les-collectivites-territoriales programme:p119 unite:euro
-p012-t239	2	5	1829927797		action:p119-01 budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:relations-avec-les-collectivites-territoriales programme:p119 unite:euro
-p012-t239	3	2	1970250000		action:p119-01 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:relations-avec-les-collectivites-territoriales programme:p119 unite:euro
-p012-t239	3	5	1846980871		action:p119-01 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:relations-avec-les-collectivites-territoriales programme:p119 unite:euro
-p012-t239	4	2	141091268		action:p119-02 budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:relations-avec-les-collectivites-territoriales programme:p119 unite:euro
-p012-t239	4	5	141091268		action:p119-02 budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:relations-avec-les-collectivites-territoriales programme:p119 unite:euro
-p012-t239	5	2	140895251		action:p119-02 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:relations-avec-les-collectivites-territoriales programme:p119 unite:euro
-p012-t239	5	5	140895251		action:p119-02 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:relations-avec-les-collectivites-territoriales programme:p119 unite:euro
-p012-t239	6	2	211855969		action:p119-03 budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:relations-avec-les-collectivites-territoriales programme:p119 unite:euro
-p012-t239	6	5	154871382		action:p119-03 budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:relations-avec-les-collectivites-territoriales programme:p119 unite:euro
-p012-t239	7	2	211855969		action:p119-03 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:relations-avec-les-collectivites-territoriales programme:p119 unite:euro
-p012-t239	7	5	167708548		action:p119-03 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:relations-avec-les-collectivites-territoriales programme:p119 unite:euro
-p012-t239	8	2	265413480		action:p119-04 budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:relations-avec-les-collectivites-territoriales programme:p119 unite:euro
-p012-t239	8	5	265413480		action:p119-04 budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:relations-avec-les-collectivites-territoriales programme:p119 unite:euro
-p012-t239	9	2	265401963		action:p119-04 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:relations-avec-les-collectivites-territoriales programme:p119 unite:euro
-p012-t239	9	5	265401963		action:p119-04 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:relations-avec-les-collectivites-territoriales programme:p119 unite:euro
-p012-t239	10	2	937541150		action:p119-05 budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:relations-avec-les-collectivites-territoriales programme:p119 unite:euro
-p012-t239	10	5	937541150		action:p119-05 budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:relations-avec-les-collectivites-territoriales programme:p119 unite:euro
-p012-t239	11	2	938335116		action:p119-05 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:relations-avec-les-collectivites-territoriales programme:p119 unite:euro
-p012-t239	11	5	938335116		action:p119-05 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:relations-avec-les-collectivites-territoriales programme:p119 unite:euro
-p012-t239	12	2	272049877		action:p119-06 budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:relations-avec-les-collectivites-territoriales programme:p119 unite:euro
-p012-t239	12	5	272049877		action:p119-06 budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:relations-avec-les-collectivites-territoriales programme:p119 unite:euro
-p012-t239	13	2	272468781		action:p119-06 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:relations-avec-les-collectivites-territoriales programme:p119 unite:euro
-p012-t239	13	5	272468781		action:p119-06 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:relations-avec-les-collectivites-territoriales programme:p119 unite:euro
-p012-t239	14	5	110893552		action:p119-09 budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:relations-avec-les-collectivites-territoriales programme:p119 unite:euro
-p012-t239	15	5	114417674		action:p119-09 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:relations-avec-les-collectivites-territoriales programme:p119 unite:euro
-p012-t239	16	2	297541400		budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:relations-avec-les-collectivites-territoriales programme:p122 unite:euro
-p012-t239	16	5	249601155		budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:relations-avec-les-collectivites-territoriales programme:p122 unite:euro
-p012-t239	17	2	212225935		budget:budget-general etape:plf exercice:2025 grandeur:ae mission:relations-avec-les-collectivites-territoriales programme:p122 unite:euro
-p012-t239	17	5	314420098		budget:budget-general etape:plf exercice:2025 grandeur:cp mission:relations-avec-les-collectivites-territoriales programme:p122 unite:euro
-p012-t239	18	2	139300000		action:p122-01 budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:relations-avec-les-collectivites-territoriales programme:p122 unite:euro
-p012-t239	18	5	90950303		action:p122-01 budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:relations-avec-les-collectivites-territoriales programme:p122 unite:euro
-p012-t239	19	2	50300000		action:p122-01 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:relations-avec-les-collectivites-territoriales programme:p122 unite:euro
-p012-t239	19	5	152088913		action:p122-01 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:relations-avec-les-collectivites-territoriales programme:p122 unite:euro
-p012-t239	20	2	8300461		action:p122-02 budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:relations-avec-les-collectivites-territoriales programme:p122 unite:euro
-p012-t239	20	5	8709913		action:p122-02 budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:relations-avec-les-collectivites-territoriales programme:p122 unite:euro
-p012-t239	21	2	10739174		action:p122-02 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:relations-avec-les-collectivites-territoriales programme:p122 unite:euro
-p012-t239	21	5	11144424		action:p122-02 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:relations-avec-les-collectivites-territoriales programme:p122 unite:euro
-p012-t239	22	2	149940939		action:p122-04 budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:relations-avec-les-collectivites-territoriales programme:p122 unite:euro
-p012-t239	22	5	149940939		action:p122-04 budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:relations-avec-les-collectivites-territoriales programme:p122 unite:euro
-p012-t239	23	2	151186761		action:p122-04 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:relations-avec-les-collectivites-territoriales programme:p122 unite:euro
-p012-t239	23	5	151186761		action:p122-04 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:relations-avec-les-collectivites-territoriales programme:p122 unite:euro
-p012-t239	24	2	4095743144		budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:relations-avec-les-collectivites-territoriales unite:euro
-p012-t239	24	5	3961389661		budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:relations-avec-les-collectivites-territoriales unite:euro
-p012-t239	25	2	4011433015		budget:budget-general etape:plf exercice:2025 grandeur:ae mission:relations-avec-les-collectivites-territoriales unite:euro
-p012-t239	25	5	4060628302		budget:budget-general etape:plf exercice:2025 grandeur:cp mission:relations-avec-les-collectivites-territoriales unite:euro
-p021-t266	0	2	1970250000		action:p119-01 budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:relations-avec-les-collectivites-territoriales programme:p119 titre:t6 unite:euro
-p021-t266	1	2	1970250000		action:p119-01 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:relations-avec-les-collectivites-territoriales programme:p119 titre:t6 unite:euro
-p021-t266	2	2	141091268		action:p119-02 budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:relations-avec-les-collectivites-territoriales programme:p119 titre:t6 unite:euro
-p021-t266	3	2	140895251		action:p119-02 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:relations-avec-les-collectivites-territoriales programme:p119 titre:t6 unite:euro
-p021-t266	4	2	211855969		action:p119-03 budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:relations-avec-les-collectivites-territoriales programme:p119 titre:t6 unite:euro
-p021-t266	5	2	211855969		action:p119-03 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:relations-avec-les-collectivites-territoriales programme:p119 titre:t6 unite:euro
-p021-t266	6	2	265413480		action:p119-04 budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:relations-avec-les-collectivites-territoriales programme:p119 titre:t6 unite:euro
-p021-t266	7	2	265401963		action:p119-04 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:relations-avec-les-collectivites-territoriales programme:p119 titre:t6 unite:euro
-p021-t266	8	2	937541150		action:p119-05 budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:relations-avec-les-collectivites-territoriales programme:p119 titre:t6 unite:euro
-p021-t266	9	2	938335116		action:p119-05 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:relations-avec-les-collectivites-territoriales programme:p119 titre:t6 unite:euro
-p021-t266	10	2	272049877		action:p119-06 budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:relations-avec-les-collectivites-territoriales programme:p119 titre:t6 unite:euro
-p021-t266	11	2	272468781		action:p119-06 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:relations-avec-les-collectivites-territoriales programme:p119 titre:t6 unite:euro
-p021-t266	12	2	0		action:p119-09 budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:relations-avec-les-collectivites-territoriales programme:p119 titre:t6 unite:euro
-p021-t266	13	2	0		action:p119-09 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:relations-avec-les-collectivites-territoriales programme:p119 titre:t6 unite:euro
-p021-t266	14	2	3798201744		budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:relations-avec-les-collectivites-territoriales programme:p119 titre:t6 unite:euro
-p021-t266	15	2	3799207080		budget:budget-general etape:plf exercice:2025 grandeur:ae mission:relations-avec-les-collectivites-territoriales programme:p119 titre:t6 unite:euro
-p021-t528	0	2	1829927797		action:p119-01 budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:relations-avec-les-collectivites-territoriales programme:p119 titre:t6 unite:euro
-p021-t528	1	2	1846980871		action:p119-01 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:relations-avec-les-collectivites-territoriales programme:p119 titre:t6 unite:euro
-p021-t528	2	2	141091268		action:p119-02 budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:relations-avec-les-collectivites-territoriales programme:p119 titre:t6 unite:euro
-p021-t528	3	2	140895251		action:p119-02 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:relations-avec-les-collectivites-territoriales programme:p119 titre:t6 unite:euro
-p021-t528	4	2	154871382		action:p119-03 budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:relations-avec-les-collectivites-territoriales programme:p119 titre:t6 unite:euro
-p021-t528	5	2	167708548		action:p119-03 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:relations-avec-les-collectivites-territoriales programme:p119 titre:t6 unite:euro
-p021-t528	6	2	265413480		action:p119-04 budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:relations-avec-les-collectivites-territoriales programme:p119 titre:t6 unite:euro
-p021-t528	7	2	265401963		action:p119-04 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:relations-avec-les-collectivites-territoriales programme:p119 titre:t6 unite:euro
-p021-t528	8	2	937541150		action:p119-05 budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:relations-avec-les-collectivites-territoriales programme:p119 titre:t6 unite:euro
-p021-t528	9	2	938335116		action:p119-05 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:relations-avec-les-collectivites-territoriales programme:p119 titre:t6 unite:euro
-p021-t528	10	2	272049877		action:p119-06 budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:relations-avec-les-collectivites-territoriales programme:p119 titre:t6 unite:euro
-p021-t528	11	2	272468781		action:p119-06 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:relations-avec-les-collectivites-territoriales programme:p119 titre:t6 unite:euro
-p021-t528	12	2	110893552		action:p119-09 budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:relations-avec-les-collectivites-territoriales programme:p119 titre:t6 unite:euro
-p021-t528	13	2	114417674		action:p119-09 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:relations-avec-les-collectivites-territoriales programme:p119 titre:t6 unite:euro
-p021-t528	14	2	3711788506		budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:relations-avec-les-collectivites-territoriales programme:p119 titre:t6 unite:euro
-p021-t528	15	2	3746208204		budget:budget-general etape:plf exercice:2025 grandeur:cp mission:relations-avec-les-collectivites-territoriales programme:p119 titre:t6 unite:euro
-p023-t254	0	1	0		action:p119-01 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:relations-avec-les-collectivites-territoriales programme:p119 titre:t2 unite:euro
-p023-t254	0	2	1970250000		action:p119-01 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:relations-avec-les-collectivites-territoriales programme:p119 titre:hors-t2 unite:euro
-p023-t254	0	3	1970250000		action:p119-01 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:relations-avec-les-collectivites-territoriales programme:p119 unite:euro
-p023-t254	0	4	0		action:p119-01 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:relations-avec-les-collectivites-territoriales programme:p119 titre:t2 unite:euro
-p023-t254	0	5	1846980871		action:p119-01 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:relations-avec-les-collectivites-territoriales programme:p119 titre:hors-t2 unite:euro
-p023-t254	0	6	1846980871		action:p119-01 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:relations-avec-les-collectivites-territoriales programme:p119 unite:euro
-p023-t254	1	1	0		action:p119-02 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:relations-avec-les-collectivites-territoriales programme:p119 titre:t2 unite:euro
-p023-t254	1	2	140895251		action:p119-02 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:relations-avec-les-collectivites-territoriales programme:p119 titre:hors-t2 unite:euro
-p023-t254	1	3	140895251		action:p119-02 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:relations-avec-les-collectivites-territoriales programme:p119 unite:euro
-p023-t254	1	4	0		action:p119-02 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:relations-avec-les-collectivites-territoriales programme:p119 titre:t2 unite:euro
-p023-t254	1	5	140895251		action:p119-02 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:relations-avec-les-collectivites-territoriales programme:p119 titre:hors-t2 unite:euro
-p023-t254	1	6	140895251		action:p119-02 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:relations-avec-les-collectivites-territoriales programme:p119 unite:euro
-p023-t254	2	1	0		action:p119-03 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:relations-avec-les-collectivites-territoriales programme:p119 titre:t2 unite:euro
-p023-t254	2	2	211855969		action:p119-03 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:relations-avec-les-collectivites-territoriales programme:p119 titre:hors-t2 unite:euro
-p023-t254	2	3	211855969		action:p119-03 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:relations-avec-les-collectivites-territoriales programme:p119 unite:euro
-p023-t254	2	4	0		action:p119-03 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:relations-avec-les-collectivites-territoriales programme:p119 titre:t2 unite:euro
-p023-t254	2	5	167708548		action:p119-03 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:relations-avec-les-collectivites-territoriales programme:p119 titre:hors-t2 unite:euro
-p023-t254	2	6	167708548		action:p119-03 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:relations-avec-les-collectivites-territoriales programme:p119 unite:euro
-p023-t254	3	1	0		action:p119-04 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:relations-avec-les-collectivites-territoriales programme:p119 titre:t2 unite:euro
-p023-t254	3	2	265401963		action:p119-04 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:relations-avec-les-collectivites-territoriales programme:p119 titre:hors-t2 unite:euro
-p023-t254	3	3	265401963		action:p119-04 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:relations-avec-les-collectivites-territoriales programme:p119 unite:euro
-p023-t254	3	4	0		action:p119-04 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:relations-avec-les-collectivites-territoriales programme:p119 titre:t2 unite:euro
-p023-t254	3	5	265401963		action:p119-04 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:relations-avec-les-collectivites-territoriales programme:p119 titre:hors-t2 unite:euro
-p023-t254	3	6	265401963		action:p119-04 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:relations-avec-les-collectivites-territoriales programme:p119 unite:euro
-p023-t254	4	1	0		action:p119-05 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:relations-avec-les-collectivites-territoriales programme:p119 titre:t2 unite:euro
-p023-t254	4	2	938335116		action:p119-05 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:relations-avec-les-collectivites-territoriales programme:p119 titre:hors-t2 unite:euro
-p023-t254	4	3	938335116		action:p119-05 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:relations-avec-les-collectivites-territoriales programme:p119 unite:euro
-p023-t254	4	4	0		action:p119-05 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:relations-avec-les-collectivites-territoriales programme:p119 titre:t2 unite:euro
-p023-t254	4	5	938335116		action:p119-05 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:relations-avec-les-collectivites-territoriales programme:p119 titre:hors-t2 unite:euro
-p023-t254	4	6	938335116		action:p119-05 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:relations-avec-les-collectivites-territoriales programme:p119 unite:euro
-p023-t254	5	1	0		action:p119-06 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:relations-avec-les-collectivites-territoriales programme:p119 titre:t2 unite:euro
-p023-t254	5	2	272468781		action:p119-06 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:relations-avec-les-collectivites-territoriales programme:p119 titre:hors-t2 unite:euro
-p023-t254	5	3	272468781		action:p119-06 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:relations-avec-les-collectivites-territoriales programme:p119 unite:euro
-p023-t254	5	4	0		action:p119-06 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:relations-avec-les-collectivites-territoriales programme:p119 titre:t2 unite:euro
-p023-t254	5	5	272468781		action:p119-06 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:relations-avec-les-collectivites-territoriales programme:p119 titre:hors-t2 unite:euro
-p023-t254	5	6	272468781		action:p119-06 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:relations-avec-les-collectivites-territoriales programme:p119 unite:euro
-p023-t254	6	1	0		action:p119-08 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:relations-avec-les-collectivites-territoriales programme:p119 titre:t2 unite:euro
-p023-t254	6	2	0		action:p119-08 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:relations-avec-les-collectivites-territoriales programme:p119 titre:hors-t2 unite:euro
-p023-t254	6	3	0		action:p119-08 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:relations-avec-les-collectivites-territoriales programme:p119 unite:euro
-p023-t254	6	4	0		action:p119-08 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:relations-avec-les-collectivites-territoriales programme:p119 titre:t2 unite:euro
-p023-t254	6	5	0		action:p119-08 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:relations-avec-les-collectivites-territoriales programme:p119 titre:hors-t2 unite:euro
-p023-t254	6	6	0		action:p119-08 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:relations-avec-les-collectivites-territoriales programme:p119 unite:euro
-p023-t254	7	1	0		action:p119-09 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:relations-avec-les-collectivites-territoriales programme:p119 titre:t2 unite:euro
-p023-t254	7	2	0		action:p119-09 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:relations-avec-les-collectivites-territoriales programme:p119 titre:hors-t2 unite:euro
-p023-t254	7	3	0		action:p119-09 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:relations-avec-les-collectivites-territoriales programme:p119 unite:euro
-p023-t254	7	4	0		action:p119-09 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:relations-avec-les-collectivites-territoriales programme:p119 titre:t2 unite:euro
-p023-t254	7	5	114417674		action:p119-09 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:relations-avec-les-collectivites-territoriales programme:p119 titre:hors-t2 unite:euro
-p023-t254	7	6	114417674		action:p119-09 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:relations-avec-les-collectivites-territoriales programme:p119 unite:euro
-p023-t254	8	1	0		budget:budget-general etape:plf exercice:2025 grandeur:ae mission:relations-avec-les-collectivites-territoriales programme:p119 titre:t2 unite:euro
-p023-t254	8	2	3799207080		budget:budget-general etape:plf exercice:2025 grandeur:ae mission:relations-avec-les-collectivites-territoriales programme:p119 titre:hors-t2 unite:euro
-p023-t254	8	3	3799207080		budget:budget-general etape:plf exercice:2025 grandeur:ae mission:relations-avec-les-collectivites-territoriales programme:p119 unite:euro
-p023-t254	8	4	0		budget:budget-general etape:plf exercice:2025 grandeur:cp mission:relations-avec-les-collectivites-territoriales programme:p119 titre:t2 unite:euro
-p023-t254	8	5	3746208204		budget:budget-general etape:plf exercice:2025 grandeur:cp mission:relations-avec-les-collectivites-territoriales programme:p119 titre:hors-t2 unite:euro
-p023-t254	8	6	3746208204		budget:budget-general etape:plf exercice:2025 grandeur:cp mission:relations-avec-les-collectivites-territoriales programme:p119 unite:euro
-p039-t266	0	2	139300000		action:p122-01 budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:relations-avec-les-collectivites-territoriales programme:p122 titre:t6 unite:euro
-p039-t266	0	3	0		action:p122-01 budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:relations-avec-les-collectivites-territoriales programme:p122 titre:t3 unite:euro
-p039-t266	0	4	0		action:p122-01 budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:relations-avec-les-collectivites-territoriales programme:p122 titre:t5 unite:euro
-p039-t266	0	5	139300000		action:p122-01 budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:relations-avec-les-collectivites-territoriales programme:p122 unite:euro
-p039-t266	1	2	50300000		action:p122-01 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:relations-avec-les-collectivites-territoriales programme:p122 titre:t6 unite:euro
-p039-t266	1	3	0		action:p122-01 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:relations-avec-les-collectivites-territoriales programme:p122 titre:t3 unite:euro
-p039-t266	1	4	0		action:p122-01 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:relations-avec-les-collectivites-territoriales programme:p122 titre:t5 unite:euro
-p039-t266	1	5	50300000		action:p122-01 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:relations-avec-les-collectivites-territoriales programme:p122 unite:euro
-p039-t266	2	2	0		action:p122-02 budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:relations-avec-les-collectivites-territoriales programme:p122 titre:t6 unite:euro
-p039-t266	2	3	600751		action:p122-02 budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:relations-avec-les-collectivites-territoriales programme:p122 titre:t3 unite:euro
-p039-t266	2	4	7699710		action:p122-02 budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:relations-avec-les-collectivites-territoriales programme:p122 titre:t5 unite:euro
-p039-t266	2	5	8300461		action:p122-02 budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:relations-avec-les-collectivites-territoriales programme:p122 unite:euro
-p039-t266	3	2	0		action:p122-02 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:relations-avec-les-collectivites-territoriales programme:p122 titre:t6 unite:euro
-p039-t266	3	3	600751		action:p122-02 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:relations-avec-les-collectivites-territoriales programme:p122 titre:t3 unite:euro
-p039-t266	3	4	10138423		action:p122-02 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:relations-avec-les-collectivites-territoriales programme:p122 titre:t5 unite:euro
-p039-t266	3	5	10739174		action:p122-02 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:relations-avec-les-collectivites-territoriales programme:p122 unite:euro
-p039-t266	4	2	149940939		action:p122-04 budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:relations-avec-les-collectivites-territoriales programme:p122 titre:t6 unite:euro
-p039-t266	4	3	0		action:p122-04 budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:relations-avec-les-collectivites-territoriales programme:p122 titre:t3 unite:euro
-p039-t266	4	4	0		action:p122-04 budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:relations-avec-les-collectivites-territoriales programme:p122 titre:t5 unite:euro
-p039-t266	4	5	149940939		action:p122-04 budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:relations-avec-les-collectivites-territoriales programme:p122 unite:euro
-p039-t266	5	2	151186761		action:p122-04 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:relations-avec-les-collectivites-territoriales programme:p122 titre:t6 unite:euro
-p039-t266	5	3	0		action:p122-04 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:relations-avec-les-collectivites-territoriales programme:p122 titre:t3 unite:euro
-p039-t266	5	4	0		action:p122-04 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:relations-avec-les-collectivites-territoriales programme:p122 titre:t5 unite:euro
-p039-t266	5	5	151186761		action:p122-04 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:relations-avec-les-collectivites-territoriales programme:p122 unite:euro
-p039-t266	6	2	289240939		budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:relations-avec-les-collectivites-territoriales programme:p122 titre:t6 unite:euro
-p039-t266	6	3	600751		budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:relations-avec-les-collectivites-territoriales programme:p122 titre:t3 unite:euro
-p039-t266	6	4	7699710		budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:relations-avec-les-collectivites-territoriales programme:p122 titre:t5 unite:euro
-p039-t266	6	5	297541400		budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:relations-avec-les-collectivites-territoriales programme:p122 unite:euro
-p039-t266	7	2	201486761		budget:budget-general etape:plf exercice:2025 grandeur:ae mission:relations-avec-les-collectivites-territoriales programme:p122 titre:t6 unite:euro
-p039-t266	7	3	600751		budget:budget-general etape:plf exercice:2025 grandeur:ae mission:relations-avec-les-collectivites-territoriales programme:p122 titre:t3 unite:euro
-p039-t266	7	4	10138423		budget:budget-general etape:plf exercice:2025 grandeur:ae mission:relations-avec-les-collectivites-territoriales programme:p122 titre:t5 unite:euro
-p039-t266	7	5	212225935		budget:budget-general etape:plf exercice:2025 grandeur:ae mission:relations-avec-les-collectivites-territoriales programme:p122 unite:euro
-p039-t441	0	2	90950303		action:p122-01 budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:relations-avec-les-collectivites-territoriales programme:p122 titre:t6 unite:euro
-p039-t441	0	3	0		action:p122-01 budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:relations-avec-les-collectivites-territoriales programme:p122 titre:t3 unite:euro
-p039-t441	0	4	0		action:p122-01 budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:relations-avec-les-collectivites-territoriales programme:p122 titre:t5 unite:euro
-p039-t441	0	5	90950303		action:p122-01 budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:relations-avec-les-collectivites-territoriales programme:p122 unite:euro
-p039-t441	1	2	152088913		action:p122-01 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:relations-avec-les-collectivites-territoriales programme:p122 titre:t6 unite:euro
-p039-t441	1	3	0		action:p122-01 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:relations-avec-les-collectivites-territoriales programme:p122 titre:t3 unite:euro
-p039-t441	1	4	0		action:p122-01 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:relations-avec-les-collectivites-territoriales programme:p122 titre:t5 unite:euro
-p039-t441	1	5	152088913		action:p122-01 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:relations-avec-les-collectivites-territoriales programme:p122 unite:euro
-p039-t441	2	2	0		action:p122-02 budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:relations-avec-les-collectivites-territoriales programme:p122 titre:t6 unite:euro
-p039-t441	2	3	599751		action:p122-02 budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:relations-avec-les-collectivites-territoriales programme:p122 titre:t3 unite:euro
-p039-t441	2	4	8110162		action:p122-02 budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:relations-avec-les-collectivites-territoriales programme:p122 titre:t5 unite:euro
-p039-t441	2	5	8709913		action:p122-02 budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:relations-avec-les-collectivites-territoriales programme:p122 unite:euro
-p039-t441	3	2	0		action:p122-02 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:relations-avec-les-collectivites-territoriales programme:p122 titre:t6 unite:euro
-p039-t441	3	3	599751		action:p122-02 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:relations-avec-les-collectivites-territoriales programme:p122 titre:t3 unite:euro
-p039-t441	3	4	10544673		action:p122-02 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:relations-avec-les-collectivites-territoriales programme:p122 titre:t5 unite:euro
-p039-t441	3	5	11144424		action:p122-02 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:relations-avec-les-collectivites-territoriales programme:p122 unite:euro
-p039-t441	4	2	149940939		action:p122-04 budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:relations-avec-les-collectivites-territoriales programme:p122 titre:t6 unite:euro
-p039-t441	4	3	0		action:p122-04 budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:relations-avec-les-collectivites-territoriales programme:p122 titre:t3 unite:euro
-p039-t441	4	4	0		action:p122-04 budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:relations-avec-les-collectivites-territoriales programme:p122 titre:t5 unite:euro
-p039-t441	4	5	149940939		action:p122-04 budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:relations-avec-les-collectivites-territoriales programme:p122 unite:euro
-p039-t441	5	2	151186761		action:p122-04 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:relations-avec-les-collectivites-territoriales programme:p122 titre:t6 unite:euro
-p039-t441	5	3	0		action:p122-04 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:relations-avec-les-collectivites-territoriales programme:p122 titre:t3 unite:euro
-p039-t441	5	4	0		action:p122-04 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:relations-avec-les-collectivites-territoriales programme:p122 titre:t5 unite:euro
-p039-t441	5	5	151186761		action:p122-04 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:relations-avec-les-collectivites-territoriales programme:p122 unite:euro
-p039-t441	6	2	240891242		budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:relations-avec-les-collectivites-territoriales programme:p122 titre:t6 unite:euro
-p039-t441	6	3	599751		budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:relations-avec-les-collectivites-territoriales programme:p122 titre:t3 unite:euro
-p039-t441	6	4	8110162		budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:relations-avec-les-collectivites-territoriales programme:p122 titre:t5 unite:euro
-p039-t441	6	5	249601155		budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:relations-avec-les-collectivites-territoriales programme:p122 unite:euro
-p039-t441	7	2	303275674		budget:budget-general etape:plf exercice:2025 grandeur:cp mission:relations-avec-les-collectivites-territoriales programme:p122 titre:t6 unite:euro
-p039-t441	7	3	599751		budget:budget-general etape:plf exercice:2025 grandeur:cp mission:relations-avec-les-collectivites-territoriales programme:p122 titre:t3 unite:euro
-p039-t441	7	4	10544673		budget:budget-general etape:plf exercice:2025 grandeur:cp mission:relations-avec-les-collectivites-territoriales programme:p122 titre:t5 unite:euro
-p039-t441	7	5	314420098		budget:budget-general etape:plf exercice:2025 grandeur:cp mission:relations-avec-les-collectivites-territoriales programme:p122 unite:euro
-p041-t254	0	1	0		action:p122-01 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:relations-avec-les-collectivites-territoriales programme:p122 titre:t2 unite:euro
-p041-t254	0	2	50300000		action:p122-01 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:relations-avec-les-collectivites-territoriales programme:p122 titre:hors-t2 unite:euro
-p041-t254	0	3	50300000		action:p122-01 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:relations-avec-les-collectivites-territoriales programme:p122 unite:euro
-p041-t254	0	4	0		action:p122-01 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:relations-avec-les-collectivites-territoriales programme:p122 titre:t2 unite:euro
-p041-t254	0	5	152088913		action:p122-01 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:relations-avec-les-collectivites-territoriales programme:p122 titre:hors-t2 unite:euro
-p041-t254	0	6	152088913		action:p122-01 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:relations-avec-les-collectivites-territoriales programme:p122 unite:euro
-p041-t254	1	1	0		action:p122-02 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:relations-avec-les-collectivites-territoriales programme:p122 titre:t2 unite:euro
-p041-t254	1	2	10739174		action:p122-02 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:relations-avec-les-collectivites-territoriales programme:p122 titre:hors-t2 unite:euro
-p041-t254	1	3	10739174		action:p122-02 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:relations-avec-les-collectivites-territoriales programme:p122 unite:euro
-p041-t254	1	4	0		action:p122-02 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:relations-avec-les-collectivites-territoriales programme:p122 titre:t2 unite:euro
-p041-t254	1	5	11144424		action:p122-02 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:relations-avec-les-collectivites-territoriales programme:p122 titre:hors-t2 unite:euro
-p041-t254	1	6	11144424		action:p122-02 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:relations-avec-les-collectivites-territoriales programme:p122 unite:euro
-p041-t254	2	1	0		action:p122-04 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:relations-avec-les-collectivites-territoriales programme:p122 titre:t2 unite:euro
-p041-t254	2	2	151186761		action:p122-04 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:relations-avec-les-collectivites-territoriales programme:p122 titre:hors-t2 unite:euro
-p041-t254	2	3	151186761		action:p122-04 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:relations-avec-les-collectivites-territoriales programme:p122 unite:euro
-p041-t254	2	4	0		action:p122-04 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:relations-avec-les-collectivites-territoriales programme:p122 titre:t2 unite:euro
-p041-t254	2	5	151186761		action:p122-04 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:relations-avec-les-collectivites-territoriales programme:p122 titre:hors-t2 unite:euro
-p041-t254	2	6	151186761		action:p122-04 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:relations-avec-les-collectivites-territoriales programme:p122 unite:euro
-p041-t254	3	1	0		action:p122-06 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:relations-avec-les-collectivites-territoriales programme:p122 titre:t2 unite:euro
-p041-t254	3	2	0		action:p122-06 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:relations-avec-les-collectivites-territoriales programme:p122 titre:hors-t2 unite:euro
-p041-t254	3	3	0		action:p122-06 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:relations-avec-les-collectivites-territoriales programme:p122 unite:euro
-p041-t254	3	4	0		action:p122-06 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:relations-avec-les-collectivites-territoriales programme:p122 titre:t2 unite:euro
-p041-t254	3	5	0		action:p122-06 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:relations-avec-les-collectivites-territoriales programme:p122 titre:hors-t2 unite:euro
-p041-t254	3	6	0		action:p122-06 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:relations-avec-les-collectivites-territoriales programme:p122 unite:euro
-p041-t254	4	1	0		budget:budget-general etape:plf exercice:2025 grandeur:ae mission:relations-avec-les-collectivites-territoriales programme:p122 titre:t2 unite:euro
-p041-t254	4	2	212225935		budget:budget-general etape:plf exercice:2025 grandeur:ae mission:relations-avec-les-collectivites-territoriales programme:p122 titre:hors-t2 unite:euro
-p041-t254	4	3	212225935		budget:budget-general etape:plf exercice:2025 grandeur:ae mission:relations-avec-les-collectivites-territoriales programme:p122 unite:euro
-p041-t254	4	4	0		budget:budget-general etape:plf exercice:2025 grandeur:cp mission:relations-avec-les-collectivites-territoriales programme:p122 titre:t2 unite:euro
-p041-t254	4	5	314420098		budget:budget-general etape:plf exercice:2025 grandeur:cp mission:relations-avec-les-collectivites-territoriales programme:p122 titre:hors-t2 unite:euro
-p041-t254	4	6	314420098		budget:budget-general etape:plf exercice:2025 grandeur:cp mission:relations-avec-les-collectivites-territoriales programme:p122 unite:euro
+p012-t239	*	*			budget:budget-general mission:relations-avec-les-collectivites-territoriales unite:euro
+p012-t239	*	2			grandeur:ae
+p012-t239	*	5			grandeur:cp
+p012-t239	0	*			etape:lfi exercice:2024 programme:p119
+p012-t239	1	*			etape:plf exercice:2025 programme:p119
+p012-t239	2	*			action:p119-01 etape:lfi exercice:2024 programme:p119
+p012-t239	3	*			action:p119-01 etape:plf exercice:2025 programme:p119
+p012-t239	4	*			action:p119-02 etape:lfi exercice:2024 programme:p119
+p012-t239	5	*			action:p119-02 etape:plf exercice:2025 programme:p119
+p012-t239	6	*			action:p119-03 etape:lfi exercice:2024 programme:p119
+p012-t239	7	*			action:p119-03 etape:plf exercice:2025 programme:p119
+p012-t239	8	*			action:p119-04 etape:lfi exercice:2024 programme:p119
+p012-t239	9	*			action:p119-04 etape:plf exercice:2025 programme:p119
+p012-t239	10	*			action:p119-05 etape:lfi exercice:2024 programme:p119
+p012-t239	11	*			action:p119-05 etape:plf exercice:2025 programme:p119
+p012-t239	12	*			action:p119-06 etape:lfi exercice:2024 programme:p119
+p012-t239	13	*			action:p119-06 etape:plf exercice:2025 programme:p119
+p012-t239	16	*			etape:lfi exercice:2024 programme:p122
+p012-t239	17	*			etape:plf exercice:2025 programme:p122
+p012-t239	18	*			action:p122-01 etape:lfi exercice:2024 programme:p122
+p012-t239	19	*			action:p122-01 etape:plf exercice:2025 programme:p122
+p012-t239	20	*			action:p122-02 etape:lfi exercice:2024 programme:p122
+p012-t239	21	*			action:p122-02 etape:plf exercice:2025 programme:p122
+p012-t239	22	*			action:p122-04 etape:lfi exercice:2024 programme:p122
+p012-t239	23	*			action:p122-04 etape:plf exercice:2025 programme:p122
+p012-t239	24	*			etape:lfi exercice:2024
+p012-t239	25	*			etape:plf exercice:2025
+p012-t239	0	2	3798201744		
+p012-t239	0	5	3711788506		
+p012-t239	1	2	3799207080		
+p012-t239	1	5	3746208204		
+p012-t239	2	2	1970250000		
+p012-t239	2	5	1829927797		
+p012-t239	3	2	1970250000		
+p012-t239	3	5	1846980871		
+p012-t239	4	2	141091268		
+p012-t239	4	5	141091268		
+p012-t239	5	2	140895251		
+p012-t239	5	5	140895251		
+p012-t239	6	2	211855969		
+p012-t239	6	5	154871382		
+p012-t239	7	2	211855969		
+p012-t239	7	5	167708548		
+p012-t239	8	2	265413480		
+p012-t239	8	5	265413480		
+p012-t239	9	2	265401963		
+p012-t239	9	5	265401963		
+p012-t239	10	2	937541150		
+p012-t239	10	5	937541150		
+p012-t239	11	2	938335116		
+p012-t239	11	5	938335116		
+p012-t239	12	2	272049877		
+p012-t239	12	5	272049877		
+p012-t239	13	2	272468781		
+p012-t239	13	5	272468781		
+p012-t239	14	5	110893552		action:p119-09 etape:lfi exercice:2024 programme:p119
+p012-t239	15	5	114417674		action:p119-09 etape:plf exercice:2025 programme:p119
+p012-t239	16	2	297541400		
+p012-t239	16	5	249601155		
+p012-t239	17	2	212225935		
+p012-t239	17	5	314420098		
+p012-t239	18	2	139300000		
+p012-t239	18	5	90950303		
+p012-t239	19	2	50300000		
+p012-t239	19	5	152088913		
+p012-t239	20	2	8300461		
+p012-t239	20	5	8709913		
+p012-t239	21	2	10739174		
+p012-t239	21	5	11144424		
+p012-t239	22	2	149940939		
+p012-t239	22	5	149940939		
+p012-t239	23	2	151186761		
+p012-t239	23	5	151186761		
+p012-t239	24	2	4095743144		
+p012-t239	24	5	3961389661		
+p012-t239	25	2	4011433015		
+p012-t239	25	5	4060628302		
+p021-t266	*	*			budget:budget-general grandeur:ae mission:relations-avec-les-collectivites-territoriales programme:p119 titre:t6 unite:euro
+p021-t266	0	2	1970250000		action:p119-01 etape:lfi exercice:2024
+p021-t266	1	2	1970250000		action:p119-01 etape:plf exercice:2025
+p021-t266	2	2	141091268		action:p119-02 etape:lfi exercice:2024
+p021-t266	3	2	140895251		action:p119-02 etape:plf exercice:2025
+p021-t266	4	2	211855969		action:p119-03 etape:lfi exercice:2024
+p021-t266	5	2	211855969		action:p119-03 etape:plf exercice:2025
+p021-t266	6	2	265413480		action:p119-04 etape:lfi exercice:2024
+p021-t266	7	2	265401963		action:p119-04 etape:plf exercice:2025
+p021-t266	8	2	937541150		action:p119-05 etape:lfi exercice:2024
+p021-t266	9	2	938335116		action:p119-05 etape:plf exercice:2025
+p021-t266	10	2	272049877		action:p119-06 etape:lfi exercice:2024
+p021-t266	11	2	272468781		action:p119-06 etape:plf exercice:2025
+p021-t266	12	2	0		action:p119-09 etape:lfi exercice:2024
+p021-t266	13	2	0		action:p119-09 etape:plf exercice:2025
+p021-t266	14	2	3798201744		etape:lfi exercice:2024
+p021-t266	15	2	3799207080		etape:plf exercice:2025
+p021-t528	*	*			budget:budget-general grandeur:cp mission:relations-avec-les-collectivites-territoriales programme:p119 titre:t6 unite:euro
+p021-t528	0	2	1829927797		action:p119-01 etape:lfi exercice:2024
+p021-t528	1	2	1846980871		action:p119-01 etape:plf exercice:2025
+p021-t528	2	2	141091268		action:p119-02 etape:lfi exercice:2024
+p021-t528	3	2	140895251		action:p119-02 etape:plf exercice:2025
+p021-t528	4	2	154871382		action:p119-03 etape:lfi exercice:2024
+p021-t528	5	2	167708548		action:p119-03 etape:plf exercice:2025
+p021-t528	6	2	265413480		action:p119-04 etape:lfi exercice:2024
+p021-t528	7	2	265401963		action:p119-04 etape:plf exercice:2025
+p021-t528	8	2	937541150		action:p119-05 etape:lfi exercice:2024
+p021-t528	9	2	938335116		action:p119-05 etape:plf exercice:2025
+p021-t528	10	2	272049877		action:p119-06 etape:lfi exercice:2024
+p021-t528	11	2	272468781		action:p119-06 etape:plf exercice:2025
+p021-t528	12	2	110893552		action:p119-09 etape:lfi exercice:2024
+p021-t528	13	2	114417674		action:p119-09 etape:plf exercice:2025
+p021-t528	14	2	3711788506		etape:lfi exercice:2024
+p021-t528	15	2	3746208204		etape:plf exercice:2025
+p023-t254	*	*			budget:budget-general etape:plf exercice:2025 mission:relations-avec-les-collectivites-territoriales programme:p119 unite:euro
+p023-t254	*	1			grandeur:ae titre:t2
+p023-t254	*	2			grandeur:ae titre:hors-t2
+p023-t254	*	3			grandeur:ae
+p023-t254	*	4			grandeur:cp titre:t2
+p023-t254	*	5			grandeur:cp titre:hors-t2
+p023-t254	*	6			grandeur:cp
+p023-t254	0	*			action:p119-01
+p023-t254	1	*			action:p119-02
+p023-t254	2	*			action:p119-03
+p023-t254	3	*			action:p119-04
+p023-t254	4	*			action:p119-05
+p023-t254	5	*			action:p119-06
+p023-t254	6	*			action:p119-08
+p023-t254	7	*			action:p119-09
+p023-t254	0	1	0		
+p023-t254	0	2	1970250000		
+p023-t254	0	3	1970250000		
+p023-t254	0	4	0		
+p023-t254	0	5	1846980871		
+p023-t254	0	6	1846980871		
+p023-t254	1	1	0		
+p023-t254	1	2	140895251		
+p023-t254	1	3	140895251		
+p023-t254	1	4	0		
+p023-t254	1	5	140895251		
+p023-t254	1	6	140895251		
+p023-t254	2	1	0		
+p023-t254	2	2	211855969		
+p023-t254	2	3	211855969		
+p023-t254	2	4	0		
+p023-t254	2	5	167708548		
+p023-t254	2	6	167708548		
+p023-t254	3	1	0		
+p023-t254	3	2	265401963		
+p023-t254	3	3	265401963		
+p023-t254	3	4	0		
+p023-t254	3	5	265401963		
+p023-t254	3	6	265401963		
+p023-t254	4	1	0		
+p023-t254	4	2	938335116		
+p023-t254	4	3	938335116		
+p023-t254	4	4	0		
+p023-t254	4	5	938335116		
+p023-t254	4	6	938335116		
+p023-t254	5	1	0		
+p023-t254	5	2	272468781		
+p023-t254	5	3	272468781		
+p023-t254	5	4	0		
+p023-t254	5	5	272468781		
+p023-t254	5	6	272468781		
+p023-t254	6	1	0		
+p023-t254	6	2	0		
+p023-t254	6	3	0		
+p023-t254	6	4	0		
+p023-t254	6	5	0		
+p023-t254	6	6	0		
+p023-t254	7	1	0		
+p023-t254	7	2	0		
+p023-t254	7	3	0		
+p023-t254	7	4	0		
+p023-t254	7	5	114417674		
+p023-t254	7	6	114417674		
+p023-t254	8	1	0		
+p023-t254	8	2	3799207080		
+p023-t254	8	3	3799207080		
+p023-t254	8	4	0		
+p023-t254	8	5	3746208204		
+p023-t254	8	6	3746208204		
+p039-t266	*	*			budget:budget-general grandeur:ae mission:relations-avec-les-collectivites-territoriales programme:p122 unite:euro
+p039-t266	*	2			titre:t6
+p039-t266	*	3			titre:t3
+p039-t266	*	4			titre:t5
+p039-t266	0	*			action:p122-01 etape:lfi exercice:2024
+p039-t266	1	*			action:p122-01 etape:plf exercice:2025
+p039-t266	2	*			action:p122-02 etape:lfi exercice:2024
+p039-t266	3	*			action:p122-02 etape:plf exercice:2025
+p039-t266	4	*			action:p122-04 etape:lfi exercice:2024
+p039-t266	5	*			action:p122-04 etape:plf exercice:2025
+p039-t266	6	*			etape:lfi exercice:2024
+p039-t266	7	*			etape:plf exercice:2025
+p039-t266	0	2	139300000		
+p039-t266	0	3	0		
+p039-t266	0	4	0		
+p039-t266	0	5	139300000		
+p039-t266	1	2	50300000		
+p039-t266	1	3	0		
+p039-t266	1	4	0		
+p039-t266	1	5	50300000		
+p039-t266	2	2	0		
+p039-t266	2	3	600751		
+p039-t266	2	4	7699710		
+p039-t266	2	5	8300461		
+p039-t266	3	2	0		
+p039-t266	3	3	600751		
+p039-t266	3	4	10138423		
+p039-t266	3	5	10739174		
+p039-t266	4	2	149940939		
+p039-t266	4	3	0		
+p039-t266	4	4	0		
+p039-t266	4	5	149940939		
+p039-t266	5	2	151186761		
+p039-t266	5	3	0		
+p039-t266	5	4	0		
+p039-t266	5	5	151186761		
+p039-t266	6	2	289240939		
+p039-t266	6	3	600751		
+p039-t266	6	4	7699710		
+p039-t266	6	5	297541400		
+p039-t266	7	2	201486761		
+p039-t266	7	3	600751		
+p039-t266	7	4	10138423		
+p039-t266	7	5	212225935		
+p039-t441	*	*			budget:budget-general grandeur:cp mission:relations-avec-les-collectivites-territoriales programme:p122 unite:euro
+p039-t441	*	2			titre:t6
+p039-t441	*	3			titre:t3
+p039-t441	*	4			titre:t5
+p039-t441	0	*			action:p122-01 etape:lfi exercice:2024
+p039-t441	1	*			action:p122-01 etape:plf exercice:2025
+p039-t441	2	*			action:p122-02 etape:lfi exercice:2024
+p039-t441	3	*			action:p122-02 etape:plf exercice:2025
+p039-t441	4	*			action:p122-04 etape:lfi exercice:2024
+p039-t441	5	*			action:p122-04 etape:plf exercice:2025
+p039-t441	6	*			etape:lfi exercice:2024
+p039-t441	7	*			etape:plf exercice:2025
+p039-t441	0	2	90950303		
+p039-t441	0	3	0		
+p039-t441	0	4	0		
+p039-t441	0	5	90950303		
+p039-t441	1	2	152088913		
+p039-t441	1	3	0		
+p039-t441	1	4	0		
+p039-t441	1	5	152088913		
+p039-t441	2	2	0		
+p039-t441	2	3	599751		
+p039-t441	2	4	8110162		
+p039-t441	2	5	8709913		
+p039-t441	3	2	0		
+p039-t441	3	3	599751		
+p039-t441	3	4	10544673		
+p039-t441	3	5	11144424		
+p039-t441	4	2	149940939		
+p039-t441	4	3	0		
+p039-t441	4	4	0		
+p039-t441	4	5	149940939		
+p039-t441	5	2	151186761		
+p039-t441	5	3	0		
+p039-t441	5	4	0		
+p039-t441	5	5	151186761		
+p039-t441	6	2	240891242		
+p039-t441	6	3	599751		
+p039-t441	6	4	8110162		
+p039-t441	6	5	249601155		
+p039-t441	7	2	303275674		
+p039-t441	7	3	599751		
+p039-t441	7	4	10544673		
+p039-t441	7	5	314420098		
+p041-t254	*	*			budget:budget-general etape:plf exercice:2025 mission:relations-avec-les-collectivites-territoriales programme:p122 unite:euro
+p041-t254	*	1			grandeur:ae titre:t2
+p041-t254	*	2			grandeur:ae titre:hors-t2
+p041-t254	*	3			grandeur:ae
+p041-t254	*	4			grandeur:cp titre:t2
+p041-t254	*	5			grandeur:cp titre:hors-t2
+p041-t254	*	6			grandeur:cp
+p041-t254	0	*			action:p122-01
+p041-t254	1	*			action:p122-02
+p041-t254	2	*			action:p122-04
+p041-t254	3	*			action:p122-06
+p041-t254	0	1	0		
+p041-t254	0	2	50300000		
+p041-t254	0	3	50300000		
+p041-t254	0	4	0		
+p041-t254	0	5	152088913		
+p041-t254	0	6	152088913		
+p041-t254	1	1	0		
+p041-t254	1	2	10739174		
+p041-t254	1	3	10739174		
+p041-t254	1	4	0		
+p041-t254	1	5	11144424		
+p041-t254	1	6	11144424		
+p041-t254	2	1	0		
+p041-t254	2	2	151186761		
+p041-t254	2	3	151186761		
+p041-t254	2	4	0		
+p041-t254	2	5	151186761		
+p041-t254	2	6	151186761		
+p041-t254	3	1	0		
+p041-t254	3	2	0		
+p041-t254	3	3	0		
+p041-t254	3	4	0		
+p041-t254	3	5	0		
+p041-t254	3	6	0		
+p041-t254	4	1	0		
+p041-t254	4	2	212225935		
+p041-t254	4	3	212225935		
+p041-t254	4	4	0		
+p041-t254	4	5	314420098		
+p041-t254	4	6	314420098		

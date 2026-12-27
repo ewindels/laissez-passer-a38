@@ -1,885 +1,1171 @@
 tableau	rangee	colonne	valeur	facteur	tags
-p012-t250	0	2	13987377235		budget:budget-general etape:lfi exercice:2023 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p304 unite:euro
-p012-t250	0	5	13987377235		budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p304 unite:euro
-p012-t250	1	2	14034617889		budget:budget-general etape:plf exercice:2024 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p304 unite:euro
-p012-t250	1	5	14035779223		budget:budget-general etape:plf exercice:2024 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p304 unite:euro
-p012-t250	2	2	12404164245		action:p304-11 budget:budget-general etape:lfi exercice:2023 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p304 unite:euro
-p012-t250	2	5	12404164245		action:p304-11 budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p304 unite:euro
-p012-t250	3	2	12469827225		action:p304-11 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p304 unite:euro
-p012-t250	3	5	12470988559		action:p304-11 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p304 unite:euro
-p012-t250	4	2	8874026		action:p304-13 budget:budget-general etape:lfi exercice:2023 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p304 unite:euro
-p012-t250	4	5	8874026		action:p304-13 budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p304 unite:euro
-p012-t250	5	2	18400635		action:p304-13 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p304 unite:euro
-p012-t250	5	5	18400635		action:p304-13 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p304 unite:euro
-p012-t250	6	2	118095855		action:p304-14 budget:budget-general etape:lfi exercice:2023 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p304 unite:euro
-p012-t250	6	5	118095855		action:p304-14 budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p304 unite:euro
-p012-t250	7	2	142525485		action:p304-14 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p304 unite:euro
-p012-t250	7	5	142525485		action:p304-14 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p304 unite:euro
-p012-t250	8	2	5448347		action:p304-15 budget:budget-general etape:lfi exercice:2023 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p304 unite:euro
-p012-t250	8	5	5448347		action:p304-15 budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p304 unite:euro
-p012-t250	9	2	7148347		action:p304-15 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p304 unite:euro
-p012-t250	9	5	7148347		action:p304-15 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p304 unite:euro
-p012-t250	10	2	825613914		action:p304-16 budget:budget-general etape:lfi exercice:2023 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p304 unite:euro
-p012-t250	10	5	825613914		action:p304-16 budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p304 unite:euro
-p012-t250	11	2	857563727		action:p304-16 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p304 unite:euro
-p012-t250	11	5	857563727		action:p304-16 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p304 unite:euro
-p012-t250	12	2	331287954		action:p304-17 budget:budget-general etape:lfi exercice:2023 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p304 unite:euro
-p012-t250	12	5	331287954		action:p304-17 budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p304 unite:euro
-p012-t250	13	2	311767915		action:p304-17 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p304 unite:euro
-p012-t250	13	5	311767915		action:p304-17 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p304 unite:euro
-p012-t250	14	2	948834		action:p304-18 budget:budget-general etape:lfi exercice:2023 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p304 unite:euro
-p012-t250	14	5	948834		action:p304-18 budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p304 unite:euro
-p012-t250	15	2	674555		action:p304-18 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p304 unite:euro
-p012-t250	15	5	674555		action:p304-18 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p304 unite:euro
-p012-t250	16	2	256944060		action:p304-19 budget:budget-general etape:lfi exercice:2023 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p304 unite:euro
-p012-t250	16	5	256944060		action:p304-19 budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p304 unite:euro
-p012-t250	18	2	36000000		action:p304-21 budget:budget-general etape:lfi exercice:2023 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p304 unite:euro
-p012-t250	18	5	36000000		action:p304-21 budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p304 unite:euro
-p012-t250	19	2	36000000		action:p304-21 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p304 unite:euro
-p012-t250	19	5	36000000		action:p304-21 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p304 unite:euro
-p012-t250	21	2	190710000		action:p304-23 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p304 unite:euro
-p012-t250	21	5	190710000		action:p304-23 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p304 unite:euro
-p012-t250	22	2	14085171428		budget:budget-general etape:lfi exercice:2023 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p157 unite:euro
-p012-t250	22	5	14086467878		budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p157 unite:euro
-p012-t250	23	2	15381767027		budget:budget-general etape:plf exercice:2024 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p157 unite:euro
-p012-t250	23	5	15381767027		budget:budget-general etape:plf exercice:2024 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p157 unite:euro
-p012-t250	24	2	14039750347		action:p157-12 budget:budget-general etape:lfi exercice:2023 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p157 unite:euro
-p012-t250	24	5	14039750347		action:p157-12 budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p157 unite:euro
-p012-t250	25	2	15316997783		action:p157-12 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p157 unite:euro
-p012-t250	25	5	15316997783		action:p157-12 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p157 unite:euro
-p012-t250	26	2	45421081		action:p157-13 budget:budget-general etape:lfi exercice:2023 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p157 unite:euro
-p012-t250	26	5	46717531		action:p157-13 budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p157 unite:euro
-p012-t250	27	2	64769244		action:p157-13 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p157 unite:euro
-p012-t250	27	5	64769244		action:p157-13 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p157 unite:euro
-p012-t250	28	2	62157966		budget:budget-general etape:lfi exercice:2023 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p137 unite:euro
-p012-t250	28	5	65378788		budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p137 unite:euro
-p012-t250	29	2	76008682		budget:budget-general etape:plf exercice:2024 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p137 unite:euro
-p012-t250	29	5	76008682		budget:budget-general etape:plf exercice:2024 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p137 unite:euro
-p012-t250	30	2	1534357		action:p137-23 budget:budget-general etape:lfi exercice:2023 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p137 unite:euro
-p012-t250	30	5	1534357		action:p137-23 budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p137 unite:euro
-p012-t250	31	2	884357		action:p137-23 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p137 unite:euro
-p012-t250	31	5	884357		action:p137-23 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p137 unite:euro
-p012-t250	32	2	25439272		action:p137-24 budget:budget-general etape:lfi exercice:2023 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p137 unite:euro
-p012-t250	32	5	25439272		action:p137-24 budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p137 unite:euro
-p012-t250	33	2	24019421		action:p137-24 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p137 unite:euro
-p012-t250	33	5	24019421		action:p137-24 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p137 unite:euro
-p012-t250	34	2	35184337		action:p137-25 budget:budget-general etape:lfi exercice:2023 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p137 unite:euro
-p012-t250	34	5	38405159		action:p137-25 budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p137 unite:euro
-p012-t250	35	2	38076357		action:p137-25 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p137 unite:euro
-p012-t250	35	5	38076357		action:p137-25 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p137 unite:euro
-p012-t250	37	2	13028547		action:p137-26 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p137 unite:euro
-p012-t250	37	5	13028547		action:p137-26 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p137 unite:euro
-p012-t250	38	2	1243799092		budget:budget-general etape:lfi exercice:2023 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p124 unite:euro
-p012-t250	38	5	1338493140		budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p124 unite:euro
-p012-t250	39	2	1255086137		budget:budget-general etape:plf exercice:2024 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p124 unite:euro
-p012-t250	39	5	1351814934		budget:budget-general etape:plf exercice:2024 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p124 unite:euro
-p012-t250	40	2	16951404		action:p124-10 budget:budget-general etape:lfi exercice:2023 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p124 unite:euro
-p012-t250	40	5	17650728		action:p124-10 budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p124 unite:euro
-p012-t250	41	2	14366736		action:p124-10 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p124 unite:euro
-p012-t250	41	5	14566060		action:p124-10 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p124 unite:euro
-p012-t250	42	2	64647701		action:p124-11 budget:budget-general etape:lfi exercice:2023 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p124 unite:euro
-p012-t250	42	5	64618379		action:p124-11 budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p124 unite:euro
-p012-t250	43	2	65273291		action:p124-11 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p124 unite:euro
-p012-t250	43	5	64188235		action:p124-11 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p124 unite:euro
-p012-t250	44	2	62575634		action:p124-12 budget:budget-general etape:lfi exercice:2023 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p124 unite:euro
-p012-t250	44	5	95753646		action:p124-12 budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p124 unite:euro
-p012-t250	45	2	41898031		action:p124-12 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p124 unite:euro
-p012-t250	45	5	101240526		action:p124-12 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p124 unite:euro
-p012-t250	46	2	9835098		action:p124-14 budget:budget-general etape:lfi exercice:2023 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p124 unite:euro
-p012-t250	46	5	9835098		action:p124-14 budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p124 unite:euro
-p012-t250	47	2	12585444		action:p124-14 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p124 unite:euro
-p012-t250	47	5	12585444		action:p124-14 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p124 unite:euro
-p012-t250	48	2	3890793		action:p124-15 budget:budget-general etape:lfi exercice:2023 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p124 unite:euro
-p012-t250	48	5	3889956		action:p124-15 budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p124 unite:euro
-p012-t250	49	2	3890793		action:p124-15 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p124 unite:euro
-p012-t250	49	5	3889956		action:p124-15 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p124 unite:euro
-p012-t250	50	2	11973151		action:p124-16 budget:budget-general etape:lfi exercice:2023 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p124 unite:euro
-p012-t250	50	5	11241480		action:p124-16 budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p124 unite:euro
-p012-t250	51	2	11973151		action:p124-16 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p124 unite:euro
-p012-t250	51	5	11241480		action:p124-16 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p124 unite:euro
-p012-t250	52	2	624156446		action:p124-17 budget:budget-general etape:lfi exercice:2023 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p124 unite:euro
-p012-t250	52	5	624156446		action:p124-17 budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p124 unite:euro
-p012-t250	53	2	630220316		action:p124-17 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p124 unite:euro
-p012-t250	53	5	630220316		action:p124-17 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p124 unite:euro
-p012-t250	54	2	269880512		action:p124-18 budget:budget-general etape:lfi exercice:2023 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p124 unite:euro
-p012-t250	54	5	269880512		action:p124-18 budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p124 unite:euro
-p012-t250	55	2	286668854		action:p124-18 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p124 unite:euro
-p012-t250	55	5	286668854		action:p124-18 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p124 unite:euro
-p012-t250	56	2	14051355		action:p124-20 budget:budget-general etape:lfi exercice:2023 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p124 unite:euro
-p012-t250	56	5	14051355		action:p124-20 budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p124 unite:euro
-p012-t250	57	2	14760870		action:p124-20 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p124 unite:euro
-p012-t250	57	5	14760870		action:p124-20 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p124 unite:euro
-p012-t250	58	2	56123479		action:p124-21 budget:budget-general etape:lfi exercice:2023 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p124 unite:euro
-p012-t250	58	5	56123479		action:p124-21 budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p124 unite:euro
-p012-t250	59	2	52578231		action:p124-21 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p124 unite:euro
-p012-t250	59	5	52578231		action:p124-21 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p124 unite:euro
-p012-t250	60	2	82866339		action:p124-22 budget:budget-general etape:lfi exercice:2023 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p124 unite:euro
-p012-t250	60	5	82866339		action:p124-22 budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p124 unite:euro
-p012-t250	61	2	94028242		action:p124-22 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p124 unite:euro
-p012-t250	61	5	94028242		action:p124-22 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p124 unite:euro
-p012-t250	62	2	26847180		action:p124-23 budget:budget-general etape:lfi exercice:2023 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p124 unite:euro
-p012-t250	62	5	26888722		action:p124-23 budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p124 unite:euro
-p012-t250	63	2	26842178		action:p124-23 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p124 unite:euro
-p012-t250	63	5	26883720		action:p124-23 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p124 unite:euro
-p012-t250	64	5	61537000		action:p124-26 budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p124 unite:euro
-p012-t250	65	5	38963000		action:p124-26 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p124 unite:euro
-p012-t250	66	2	29378505721		budget:budget-general etape:lfi exercice:2023 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances unite:euro
-p012-t250	66	5	29477717041		budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances unite:euro
-p012-t250	67	2	30747479735		budget:budget-general etape:plf exercice:2024 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances unite:euro
-p012-t250	67	5	30845369866		budget:budget-general etape:plf exercice:2024 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances unite:euro
-p029-t265	0	2	0		action:p304-11 budget:budget-general etape:lfi exercice:2023 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p304 titre:t2 unite:euro
-p029-t265	0	3	0		action:p304-11 budget:budget-general etape:lfi exercice:2023 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p304 titre:t3 unite:euro
-p029-t265	0	4	12404164245		action:p304-11 budget:budget-general etape:lfi exercice:2023 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p304 titre:t6 unite:euro
-p029-t265	0	5	12404164245		action:p304-11 budget:budget-general etape:lfi exercice:2023 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p304 unite:euro
-p029-t265	1	2	0		action:p304-11 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p304 titre:t2 unite:euro
-p029-t265	1	3	0		action:p304-11 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p304 titre:t3 unite:euro
-p029-t265	1	4	12469827225		action:p304-11 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p304 titre:t6 unite:euro
-p029-t265	1	5	12469827225		action:p304-11 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p304 unite:euro
-p029-t265	2	2	0		action:p304-13 budget:budget-general etape:lfi exercice:2023 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p304 titre:t2 unite:euro
-p029-t265	2	3	1614029		action:p304-13 budget:budget-general etape:lfi exercice:2023 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p304 titre:t3 unite:euro
-p029-t265	2	4	7259997		action:p304-13 budget:budget-general etape:lfi exercice:2023 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p304 titre:t6 unite:euro
-p029-t265	2	5	8874026		action:p304-13 budget:budget-general etape:lfi exercice:2023 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p304 unite:euro
-p029-t265	3	2	0		action:p304-13 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p304 titre:t2 unite:euro
-p029-t265	3	3	1416113		action:p304-13 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p304 titre:t3 unite:euro
-p029-t265	3	4	16984522		action:p304-13 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p304 titre:t6 unite:euro
-p029-t265	3	5	18400635		action:p304-13 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p304 unite:euro
-p029-t265	4	2	0		action:p304-14 budget:budget-general etape:lfi exercice:2023 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p304 titre:t2 unite:euro
-p029-t265	4	3	2900000		action:p304-14 budget:budget-general etape:lfi exercice:2023 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p304 titre:t3 unite:euro
-p029-t265	4	4	115195855		action:p304-14 budget:budget-general etape:lfi exercice:2023 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p304 titre:t6 unite:euro
-p029-t265	4	5	118095855		action:p304-14 budget:budget-general etape:lfi exercice:2023 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p304 unite:euro
-p029-t265	5	2	0		action:p304-14 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p304 titre:t2 unite:euro
-p029-t265	5	3	2900000		action:p304-14 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p304 titre:t3 unite:euro
-p029-t265	5	4	139625485		action:p304-14 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p304 titre:t6 unite:euro
-p029-t265	5	5	142525485		action:p304-14 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p304 unite:euro
-p029-t265	6	2	1700000		action:p304-15 budget:budget-general etape:lfi exercice:2023 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p304 titre:t2 unite:euro
-p029-t265	6	3	2353424		action:p304-15 budget:budget-general etape:lfi exercice:2023 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p304 titre:t3 unite:euro
-p029-t265	6	4	1394923		action:p304-15 budget:budget-general etape:lfi exercice:2023 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p304 titre:t6 unite:euro
-p029-t265	6	5	5448347		action:p304-15 budget:budget-general etape:lfi exercice:2023 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p304 unite:euro
-p029-t265	7	2	3400000		action:p304-15 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p304 titre:t2 unite:euro
-p029-t265	7	3	2353424		action:p304-15 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p304 titre:t3 unite:euro
-p029-t265	7	4	1394923		action:p304-15 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p304 titre:t6 unite:euro
-p029-t265	7	5	7148347		action:p304-15 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p304 unite:euro
-p029-t265	8	2	0		action:p304-16 budget:budget-general etape:lfi exercice:2023 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p304 titre:t2 unite:euro
-p029-t265	8	3	0		action:p304-16 budget:budget-general etape:lfi exercice:2023 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p304 titre:t3 unite:euro
-p029-t265	8	4	825613914		action:p304-16 budget:budget-general etape:lfi exercice:2023 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p304 titre:t6 unite:euro
-p029-t265	8	5	825613914		action:p304-16 budget:budget-general etape:lfi exercice:2023 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p304 unite:euro
-p029-t265	9	2	0		action:p304-16 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p304 titre:t2 unite:euro
-p029-t265	9	3	0		action:p304-16 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p304 titre:t3 unite:euro
-p029-t265	9	4	857563727		action:p304-16 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p304 titre:t6 unite:euro
-p029-t265	9	5	857563727		action:p304-16 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p304 unite:euro
-p029-t265	10	2	0		action:p304-17 budget:budget-general etape:lfi exercice:2023 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p304 titre:t2 unite:euro
-p029-t265	10	3	100000		action:p304-17 budget:budget-general etape:lfi exercice:2023 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p304 titre:t3 unite:euro
-p029-t265	10	4	331187954		action:p304-17 budget:budget-general etape:lfi exercice:2023 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p304 titre:t6 unite:euro
-p029-t265	10	5	331287954		action:p304-17 budget:budget-general etape:lfi exercice:2023 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p304 unite:euro
-p029-t265	11	2	0		action:p304-17 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p304 titre:t2 unite:euro
-p029-t265	11	3	5496068		action:p304-17 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p304 titre:t3 unite:euro
-p029-t265	11	4	306271847		action:p304-17 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p304 titre:t6 unite:euro
-p029-t265	11	5	311767915		action:p304-17 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p304 unite:euro
-p029-t265	12	2	0		action:p304-18 budget:budget-general etape:lfi exercice:2023 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p304 titre:t2 unite:euro
-p029-t265	12	3	0		action:p304-18 budget:budget-general etape:lfi exercice:2023 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p304 titre:t3 unite:euro
-p029-t265	12	4	948834		action:p304-18 budget:budget-general etape:lfi exercice:2023 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p304 titre:t6 unite:euro
-p029-t265	12	5	948834		action:p304-18 budget:budget-general etape:lfi exercice:2023 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p304 unite:euro
-p029-t265	13	2	0		action:p304-18 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p304 titre:t2 unite:euro
-p029-t265	13	3	0		action:p304-18 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p304 titre:t3 unite:euro
-p029-t265	13	4	674555		action:p304-18 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p304 titre:t6 unite:euro
-p029-t265	13	5	674555		action:p304-18 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p304 unite:euro
-p029-t265	14	2	0		action:p304-19 budget:budget-general etape:lfi exercice:2023 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p304 titre:t2 unite:euro
-p029-t265	14	3	2000000		action:p304-19 budget:budget-general etape:lfi exercice:2023 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p304 titre:t3 unite:euro
-p029-t265	14	4	254944060		action:p304-19 budget:budget-general etape:lfi exercice:2023 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p304 titre:t6 unite:euro
-p029-t265	14	5	256944060		action:p304-19 budget:budget-general etape:lfi exercice:2023 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p304 unite:euro
-p029-t265	15	2	0		action:p304-19 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p304 titre:t2 unite:euro
-p029-t265	15	3	0		action:p304-19 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p304 titre:t3 unite:euro
-p029-t265	15	4	0		action:p304-19 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p304 titre:t6 unite:euro
-p029-t265	15	5	0		action:p304-19 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p304 unite:euro
-p029-t265	16	2	0		action:p304-21 budget:budget-general etape:lfi exercice:2023 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p304 titre:t2 unite:euro
-p029-t265	16	3	0		action:p304-21 budget:budget-general etape:lfi exercice:2023 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p304 titre:t3 unite:euro
-p029-t265	16	4	36000000		action:p304-21 budget:budget-general etape:lfi exercice:2023 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p304 titre:t6 unite:euro
-p029-t265	16	5	36000000		action:p304-21 budget:budget-general etape:lfi exercice:2023 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p304 unite:euro
-p029-t265	17	2	0		action:p304-21 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p304 titre:t2 unite:euro
-p029-t265	17	3	0		action:p304-21 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p304 titre:t3 unite:euro
-p029-t265	17	4	36000000		action:p304-21 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p304 titre:t6 unite:euro
-p029-t265	17	5	36000000		action:p304-21 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p304 unite:euro
-p029-t265	18	2	0		action:p304-23 budget:budget-general etape:lfi exercice:2023 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p304 titre:t2 unite:euro
-p029-t265	18	3	0		action:p304-23 budget:budget-general etape:lfi exercice:2023 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p304 titre:t3 unite:euro
-p029-t265	18	4	0		action:p304-23 budget:budget-general etape:lfi exercice:2023 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p304 titre:t6 unite:euro
-p029-t265	18	5	0		action:p304-23 budget:budget-general etape:lfi exercice:2023 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p304 unite:euro
-p029-t265	19	2	0		action:p304-23 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p304 titre:t2 unite:euro
-p029-t265	19	3	0		action:p304-23 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p304 titre:t3 unite:euro
-p029-t265	19	4	190710000		action:p304-23 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p304 titre:t6 unite:euro
-p029-t265	19	5	190710000		action:p304-23 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p304 unite:euro
-p029-t265	20	2	1700000		budget:budget-general etape:lfi exercice:2023 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p304 titre:t2 unite:euro
-p029-t265	20	3	8967453		budget:budget-general etape:lfi exercice:2023 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p304 titre:t3 unite:euro
-p029-t265	20	4	13976709782		budget:budget-general etape:lfi exercice:2023 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p304 titre:t6 unite:euro
-p029-t265	20	5	13987377235		budget:budget-general etape:lfi exercice:2023 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p304 unite:euro
-p029-t265	21	2	3400000		budget:budget-general etape:plf exercice:2024 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p304 titre:t2 unite:euro
-p029-t265	21	3	12165605		budget:budget-general etape:plf exercice:2024 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p304 titre:t3 unite:euro
-p029-t265	21	4	14019052284		budget:budget-general etape:plf exercice:2024 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p304 titre:t6 unite:euro
-p029-t265	21	5	14034617889		budget:budget-general etape:plf exercice:2024 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p304 unite:euro
-p029-t594	0	2	0		action:p304-11 budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p304 titre:t2 unite:euro
-p029-t594	0	3	0		action:p304-11 budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p304 titre:t3 unite:euro
-p029-t594	0	4	12404164245		action:p304-11 budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p304 titre:t6 unite:euro
-p029-t594	0	5	12404164245		action:p304-11 budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p304 unite:euro
-p029-t594	1	2	0		action:p304-11 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p304 titre:t2 unite:euro
-p029-t594	1	3	0		action:p304-11 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p304 titre:t3 unite:euro
-p029-t594	1	4	12470988559		action:p304-11 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p304 titre:t6 unite:euro
-p029-t594	1	5	12470988559		action:p304-11 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p304 unite:euro
-p029-t594	2	2	0		action:p304-13 budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p304 titre:t2 unite:euro
-p029-t594	2	3	1614029		action:p304-13 budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p304 titre:t3 unite:euro
-p029-t594	2	4	7259997		action:p304-13 budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p304 titre:t6 unite:euro
-p029-t594	2	5	8874026		action:p304-13 budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p304 unite:euro
-p029-t594	3	2	0		action:p304-13 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p304 titre:t2 unite:euro
-p029-t594	3	3	1416113		action:p304-13 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p304 titre:t3 unite:euro
-p029-t594	3	4	16984522		action:p304-13 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p304 titre:t6 unite:euro
-p029-t594	3	5	18400635		action:p304-13 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p304 unite:euro
-p029-t594	4	2	0		action:p304-14 budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p304 titre:t2 unite:euro
-p029-t594	4	3	2900000		action:p304-14 budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p304 titre:t3 unite:euro
-p029-t594	4	4	115195855		action:p304-14 budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p304 titre:t6 unite:euro
-p029-t594	4	5	118095855		action:p304-14 budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p304 unite:euro
-p029-t594	5	2	0		action:p304-14 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p304 titre:t2 unite:euro
-p029-t594	5	3	2900000		action:p304-14 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p304 titre:t3 unite:euro
-p029-t594	5	4	139625485		action:p304-14 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p304 titre:t6 unite:euro
-p029-t594	5	5	142525485		action:p304-14 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p304 unite:euro
-p029-t594	6	2	1700000		action:p304-15 budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p304 titre:t2 unite:euro
-p029-t594	6	3	2353424		action:p304-15 budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p304 titre:t3 unite:euro
-p029-t594	6	4	1394923		action:p304-15 budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p304 titre:t6 unite:euro
-p029-t594	6	5	5448347		action:p304-15 budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p304 unite:euro
-p029-t594	7	2	3400000		action:p304-15 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p304 titre:t2 unite:euro
-p029-t594	7	3	2353424		action:p304-15 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p304 titre:t3 unite:euro
-p029-t594	7	4	1394923		action:p304-15 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p304 titre:t6 unite:euro
-p029-t594	7	5	7148347		action:p304-15 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p304 unite:euro
-p029-t594	8	2	0		action:p304-16 budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p304 titre:t2 unite:euro
-p029-t594	8	3	0		action:p304-16 budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p304 titre:t3 unite:euro
-p029-t594	8	4	825613914		action:p304-16 budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p304 titre:t6 unite:euro
-p029-t594	8	5	825613914		action:p304-16 budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p304 unite:euro
-p029-t594	9	2	0		action:p304-16 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p304 titre:t2 unite:euro
-p029-t594	9	3	0		action:p304-16 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p304 titre:t3 unite:euro
-p029-t594	9	4	857563727		action:p304-16 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p304 titre:t6 unite:euro
-p029-t594	9	5	857563727		action:p304-16 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p304 unite:euro
-p029-t594	10	2	0		action:p304-17 budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p304 titre:t2 unite:euro
-p029-t594	10	3	100000		action:p304-17 budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p304 titre:t3 unite:euro
-p029-t594	10	4	331187954		action:p304-17 budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p304 titre:t6 unite:euro
-p029-t594	10	5	331287954		action:p304-17 budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p304 unite:euro
-p029-t594	11	2	0		action:p304-17 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p304 titre:t2 unite:euro
-p029-t594	11	3	5496068		action:p304-17 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p304 titre:t3 unite:euro
-p029-t594	11	4	306271847		action:p304-17 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p304 titre:t6 unite:euro
-p029-t594	11	5	311767915		action:p304-17 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p304 unite:euro
-p029-t594	12	2	0		action:p304-18 budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p304 titre:t2 unite:euro
-p029-t594	12	3	0		action:p304-18 budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p304 titre:t3 unite:euro
-p029-t594	12	4	948834		action:p304-18 budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p304 titre:t6 unite:euro
-p029-t594	12	5	948834		action:p304-18 budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p304 unite:euro
-p029-t594	13	2	0		action:p304-18 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p304 titre:t2 unite:euro
-p029-t594	13	3	0		action:p304-18 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p304 titre:t3 unite:euro
-p029-t594	13	4	674555		action:p304-18 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p304 titre:t6 unite:euro
-p029-t594	13	5	674555		action:p304-18 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p304 unite:euro
-p029-t594	14	2	0		action:p304-19 budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p304 titre:t2 unite:euro
-p029-t594	14	3	2000000		action:p304-19 budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p304 titre:t3 unite:euro
-p029-t594	14	4	254944060		action:p304-19 budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p304 titre:t6 unite:euro
-p029-t594	14	5	256944060		action:p304-19 budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p304 unite:euro
-p029-t594	15	2	0		action:p304-19 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p304 titre:t2 unite:euro
-p029-t594	15	3	0		action:p304-19 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p304 titre:t3 unite:euro
-p029-t594	15	4	0		action:p304-19 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p304 titre:t6 unite:euro
-p029-t594	15	5	0		action:p304-19 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p304 unite:euro
-p029-t594	16	2	0		action:p304-21 budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p304 titre:t2 unite:euro
-p029-t594	16	3	0		action:p304-21 budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p304 titre:t3 unite:euro
-p029-t594	16	4	36000000		action:p304-21 budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p304 titre:t6 unite:euro
-p029-t594	16	5	36000000		action:p304-21 budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p304 unite:euro
-p029-t594	17	2	0		action:p304-21 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p304 titre:t2 unite:euro
-p029-t594	17	3	0		action:p304-21 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p304 titre:t3 unite:euro
-p029-t594	17	4	36000000		action:p304-21 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p304 titre:t6 unite:euro
-p029-t594	17	5	36000000		action:p304-21 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p304 unite:euro
-p029-t594	18	2	0		action:p304-23 budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p304 titre:t2 unite:euro
-p029-t594	18	3	0		action:p304-23 budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p304 titre:t3 unite:euro
-p029-t594	18	4	0		action:p304-23 budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p304 titre:t6 unite:euro
-p029-t594	18	5	0		action:p304-23 budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p304 unite:euro
-p029-t594	19	2	0		action:p304-23 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p304 titre:t2 unite:euro
-p029-t594	19	3	0		action:p304-23 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p304 titre:t3 unite:euro
-p029-t594	19	4	190710000		action:p304-23 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p304 titre:t6 unite:euro
-p029-t594	19	5	190710000		action:p304-23 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p304 unite:euro
-p029-t594	20	2	1700000		budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p304 titre:t2 unite:euro
-p029-t594	20	3	8967453		budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p304 titre:t3 unite:euro
-p029-t594	20	4	13976709782		budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p304 titre:t6 unite:euro
-p029-t594	20	5	13987377235		budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p304 unite:euro
-p029-t594	21	2	3400000		budget:budget-general etape:plf exercice:2024 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p304 titre:t2 unite:euro
-p029-t594	21	3	12165605		budget:budget-general etape:plf exercice:2024 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p304 titre:t3 unite:euro
-p029-t594	21	4	14020213618		budget:budget-general etape:plf exercice:2024 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p304 titre:t6 unite:euro
-p029-t594	21	5	14035779223		budget:budget-general etape:plf exercice:2024 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p304 unite:euro
-p035-t261	0	1	0		action:p304-11 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p304 titre:t2 unite:euro
-p035-t261	0	2	12469827225		action:p304-11 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p304 titre:hors-t2 unite:euro
-p035-t261	0	3	12469827225		action:p304-11 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p304 unite:euro
-p035-t261	0	4	0		action:p304-11 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p304 titre:t2 unite:euro
-p035-t261	0	5	12470988559		action:p304-11 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p304 titre:hors-t2 unite:euro
-p035-t261	0	6	12470988559		action:p304-11 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p304 unite:euro
-p035-t261	1	1	0		action:p304-13 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p304 titre:t2 unite:euro
-p035-t261	1	2	18400635		action:p304-13 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p304 titre:hors-t2 unite:euro
-p035-t261	1	3	18400635		action:p304-13 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p304 unite:euro
-p035-t261	1	4	0		action:p304-13 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p304 titre:t2 unite:euro
-p035-t261	1	5	18400635		action:p304-13 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p304 titre:hors-t2 unite:euro
-p035-t261	1	6	18400635		action:p304-13 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p304 unite:euro
-p035-t261	2	1	0		action:p304-14 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p304 titre:t2 unite:euro
-p035-t261	2	2	142525485		action:p304-14 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p304 titre:hors-t2 unite:euro
-p035-t261	2	3	142525485		action:p304-14 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p304 unite:euro
-p035-t261	2	4	0		action:p304-14 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p304 titre:t2 unite:euro
-p035-t261	2	5	142525485		action:p304-14 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p304 titre:hors-t2 unite:euro
-p035-t261	2	6	142525485		action:p304-14 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p304 unite:euro
-p035-t261	3	1	3400000		action:p304-15 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p304 titre:t2 unite:euro
-p035-t261	3	2	3748347		action:p304-15 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p304 titre:hors-t2 unite:euro
-p035-t261	3	3	7148347		action:p304-15 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p304 unite:euro
-p035-t261	3	4	3400000		action:p304-15 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p304 titre:t2 unite:euro
-p035-t261	3	5	3748347		action:p304-15 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p304 titre:hors-t2 unite:euro
-p035-t261	3	6	7148347		action:p304-15 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p304 unite:euro
-p035-t261	4	1	0		action:p304-16 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p304 titre:t2 unite:euro
-p035-t261	4	2	857563727		action:p304-16 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p304 titre:hors-t2 unite:euro
-p035-t261	4	3	857563727		action:p304-16 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p304 unite:euro
-p035-t261	4	4	0		action:p304-16 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p304 titre:t2 unite:euro
-p035-t261	4	5	857563727		action:p304-16 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p304 titre:hors-t2 unite:euro
-p035-t261	4	6	857563727		action:p304-16 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p304 unite:euro
-p035-t261	5	1	0		action:p304-17 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p304 titre:t2 unite:euro
-p035-t261	5	2	311767915		action:p304-17 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p304 titre:hors-t2 unite:euro
-p035-t261	5	3	311767915		action:p304-17 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p304 unite:euro
-p035-t261	5	4	0		action:p304-17 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p304 titre:t2 unite:euro
-p035-t261	5	5	311767915		action:p304-17 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p304 titre:hors-t2 unite:euro
-p035-t261	5	6	311767915		action:p304-17 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p304 unite:euro
-p035-t261	6	1	0		action:p304-18 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p304 titre:t2 unite:euro
-p035-t261	6	2	674555		action:p304-18 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p304 titre:hors-t2 unite:euro
-p035-t261	6	3	674555		action:p304-18 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p304 unite:euro
-p035-t261	6	4	0		action:p304-18 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p304 titre:t2 unite:euro
-p035-t261	6	5	674555		action:p304-18 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p304 titre:hors-t2 unite:euro
-p035-t261	6	6	674555		action:p304-18 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p304 unite:euro
-p035-t261	7	1	0		action:p304-19 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p304 titre:t2 unite:euro
-p035-t261	7	2	0		action:p304-19 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p304 titre:hors-t2 unite:euro
-p035-t261	7	3	0		action:p304-19 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p304 unite:euro
-p035-t261	7	4	0		action:p304-19 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p304 titre:t2 unite:euro
-p035-t261	7	5	0		action:p304-19 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p304 titre:hors-t2 unite:euro
-p035-t261	7	6	0		action:p304-19 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p304 unite:euro
-p035-t261	8	1	0		action:p304-21 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p304 titre:t2 unite:euro
-p035-t261	8	2	36000000		action:p304-21 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p304 titre:hors-t2 unite:euro
-p035-t261	8	3	36000000		action:p304-21 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p304 unite:euro
-p035-t261	8	4	0		action:p304-21 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p304 titre:t2 unite:euro
-p035-t261	8	5	36000000		action:p304-21 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p304 titre:hors-t2 unite:euro
-p035-t261	8	6	36000000		action:p304-21 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p304 unite:euro
-p035-t261	9	1	0		action:p304-22 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p304 titre:t2 unite:euro
-p035-t261	9	2	0		action:p304-22 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p304 titre:hors-t2 unite:euro
-p035-t261	9	3	0		action:p304-22 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p304 unite:euro
-p035-t261	9	4	0		action:p304-22 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p304 titre:t2 unite:euro
-p035-t261	9	5	0		action:p304-22 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p304 titre:hors-t2 unite:euro
-p035-t261	9	6	0		action:p304-22 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p304 unite:euro
-p035-t261	10	1	0		action:p304-23 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p304 titre:t2 unite:euro
-p035-t261	10	2	190710000		action:p304-23 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p304 titre:hors-t2 unite:euro
-p035-t261	10	3	190710000		action:p304-23 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p304 unite:euro
-p035-t261	10	4	0		action:p304-23 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p304 titre:t2 unite:euro
-p035-t261	10	5	190710000		action:p304-23 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p304 titre:hors-t2 unite:euro
-p035-t261	10	6	190710000		action:p304-23 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p304 unite:euro
-p035-t261	11	1	3400000		budget:budget-general etape:plf exercice:2024 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p304 titre:t2 unite:euro
-p035-t261	11	2	14031217889		budget:budget-general etape:plf exercice:2024 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p304 titre:hors-t2 unite:euro
-p035-t261	11	3	14034617889		budget:budget-general etape:plf exercice:2024 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p304 unite:euro
-p035-t261	11	4	3400000		budget:budget-general etape:plf exercice:2024 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p304 titre:t2 unite:euro
-p035-t261	11	5	14032379223		budget:budget-general etape:plf exercice:2024 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p304 titre:hors-t2 unite:euro
-p035-t261	11	6	14035779223		budget:budget-general etape:plf exercice:2024 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p304 unite:euro
-p074-t265	0	2	0		action:p157-12 budget:budget-general etape:lfi exercice:2023 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p157 titre:t3 unite:euro
-p074-t265	0	3	14039750347		action:p157-12 budget:budget-general etape:lfi exercice:2023 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p157 titre:t6 unite:euro
-p074-t265	0	4	14039750347		action:p157-12 budget:budget-general etape:lfi exercice:2023 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p157 unite:euro
-p074-t265	1	2	0		action:p157-12 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p157 titre:t3 unite:euro
-p074-t265	1	3	15316997783		action:p157-12 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p157 titre:t6 unite:euro
-p074-t265	1	4	15316997783		action:p157-12 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p157 unite:euro
-p074-t265	2	2	977394		action:p157-13 budget:budget-general etape:lfi exercice:2023 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p157 titre:t3 unite:euro
-p074-t265	2	3	44443687		action:p157-13 budget:budget-general etape:lfi exercice:2023 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p157 titre:t6 unite:euro
-p074-t265	2	4	45421081		action:p157-13 budget:budget-general etape:lfi exercice:2023 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p157 unite:euro
-p074-t265	3	2	999329		action:p157-13 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p157 titre:t3 unite:euro
-p074-t265	3	3	63769915		action:p157-13 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p157 titre:t6 unite:euro
-p074-t265	3	4	64769244		action:p157-13 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p157 unite:euro
-p074-t265	4	2	977394		budget:budget-general etape:lfi exercice:2023 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p157 titre:t3 unite:euro
-p074-t265	4	3	14084194034		budget:budget-general etape:lfi exercice:2023 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p157 titre:t6 unite:euro
-p074-t265	4	4	14085171428		budget:budget-general etape:lfi exercice:2023 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p157 unite:euro
-p074-t265	5	2	999329		budget:budget-general etape:plf exercice:2024 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p157 titre:t3 unite:euro
-p074-t265	5	3	15380767698		budget:budget-general etape:plf exercice:2024 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p157 titre:t6 unite:euro
-p074-t265	5	4	15381767027		budget:budget-general etape:plf exercice:2024 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p157 unite:euro
-p074-t422	0	2	0		action:p157-12 budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p157 titre:t3 unite:euro
-p074-t422	0	3	14039750347		action:p157-12 budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p157 titre:t6 unite:euro
-p074-t422	0	4	14039750347		action:p157-12 budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p157 unite:euro
-p074-t422	1	2	0		action:p157-12 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p157 titre:t3 unite:euro
-p074-t422	1	3	15316997783		action:p157-12 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p157 titre:t6 unite:euro
-p074-t422	1	4	15316997783		action:p157-12 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p157 unite:euro
-p074-t422	2	2	977394		action:p157-13 budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p157 titre:t3 unite:euro
-p074-t422	2	3	45740137		action:p157-13 budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p157 titre:t6 unite:euro
-p074-t422	2	4	46717531		action:p157-13 budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p157 unite:euro
-p074-t422	3	2	999329		action:p157-13 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p157 titre:t3 unite:euro
-p074-t422	3	3	63769915		action:p157-13 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p157 titre:t6 unite:euro
-p074-t422	3	4	64769244		action:p157-13 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p157 unite:euro
-p074-t422	4	2	977394		budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p157 titre:t3 unite:euro
-p074-t422	4	3	14085490484		budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p157 titre:t6 unite:euro
-p074-t422	4	4	14086467878		budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p157 unite:euro
-p074-t422	5	2	999329		budget:budget-general etape:plf exercice:2024 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p157 titre:t3 unite:euro
-p074-t422	5	3	15380767698		budget:budget-general etape:plf exercice:2024 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p157 titre:t6 unite:euro
-p074-t422	5	4	15381767027		budget:budget-general etape:plf exercice:2024 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p157 unite:euro
-p080-t261	0	1	0		action:p157-12 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p157 titre:t2 unite:euro
-p080-t261	0	2	15316997783		action:p157-12 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p157 titre:hors-t2 unite:euro
-p080-t261	0	3	15316997783		action:p157-12 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p157 unite:euro
-p080-t261	0	4	0		action:p157-12 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p157 titre:t2 unite:euro
-p080-t261	0	5	15316997783		action:p157-12 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p157 titre:hors-t2 unite:euro
-p080-t261	0	6	15316997783		action:p157-12 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p157 unite:euro
-p080-t261	1	1	0		action:p157-13 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p157 titre:t2 unite:euro
-p080-t261	1	2	64769244		action:p157-13 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p157 titre:hors-t2 unite:euro
-p080-t261	1	3	64769244		action:p157-13 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p157 unite:euro
-p080-t261	1	4	0		action:p157-13 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p157 titre:t2 unite:euro
-p080-t261	1	5	64769244		action:p157-13 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p157 titre:hors-t2 unite:euro
-p080-t261	1	6	64769244		action:p157-13 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p157 unite:euro
-p080-t261	2	1	0		budget:budget-general etape:plf exercice:2024 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p157 titre:t2 unite:euro
-p080-t261	2	2	15381767027		budget:budget-general etape:plf exercice:2024 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p157 titre:hors-t2 unite:euro
-p080-t261	2	3	15381767027		budget:budget-general etape:plf exercice:2024 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p157 unite:euro
-p080-t261	2	4	0		budget:budget-general etape:plf exercice:2024 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p157 titre:t2 unite:euro
-p080-t261	2	5	15381767027		budget:budget-general etape:plf exercice:2024 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p157 titre:hors-t2 unite:euro
-p080-t261	2	6	15381767027		budget:budget-general etape:plf exercice:2024 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p157 unite:euro
-p106-t265	0	2	1534357		action:p137-23 budget:budget-general etape:lfi exercice:2023 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p137 titre:t3 unite:euro
-p106-t265	0	3	0		action:p137-23 budget:budget-general etape:lfi exercice:2023 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p137 titre:t6 unite:euro
-p106-t265	0	4	1534357		action:p137-23 budget:budget-general etape:lfi exercice:2023 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p137 unite:euro
-p106-t265	1	2	884357		action:p137-23 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p137 titre:t3 unite:euro
-p106-t265	1	3	0		action:p137-23 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p137 titre:t6 unite:euro
-p106-t265	1	4	884357		action:p137-23 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p137 unite:euro
-p106-t265	2	2	0		action:p137-24 budget:budget-general etape:lfi exercice:2023 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p137 titre:t3 unite:euro
-p106-t265	2	3	25439272		action:p137-24 budget:budget-general etape:lfi exercice:2023 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p137 titre:t6 unite:euro
-p106-t265	2	4	25439272		action:p137-24 budget:budget-general etape:lfi exercice:2023 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p137 unite:euro
-p106-t265	3	2	0		action:p137-24 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p137 titre:t3 unite:euro
-p106-t265	3	3	24019421		action:p137-24 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p137 titre:t6 unite:euro
-p106-t265	3	4	24019421		action:p137-24 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p137 unite:euro
-p106-t265	4	2	0		action:p137-25 budget:budget-general etape:lfi exercice:2023 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p137 titre:t3 unite:euro
-p106-t265	4	3	35184337		action:p137-25 budget:budget-general etape:lfi exercice:2023 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p137 titre:t6 unite:euro
-p106-t265	4	4	35184337		action:p137-25 budget:budget-general etape:lfi exercice:2023 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p137 unite:euro
-p106-t265	5	2	0		action:p137-25 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p137 titre:t3 unite:euro
-p106-t265	5	3	38076357		action:p137-25 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p137 titre:t6 unite:euro
-p106-t265	5	4	38076357		action:p137-25 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p137 unite:euro
-p106-t265	6	2	0		action:p137-26 budget:budget-general etape:lfi exercice:2023 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p137 titre:t3 unite:euro
-p106-t265	6	3	0		action:p137-26 budget:budget-general etape:lfi exercice:2023 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p137 titre:t6 unite:euro
-p106-t265	6	4	0		action:p137-26 budget:budget-general etape:lfi exercice:2023 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p137 unite:euro
-p106-t265	7	2	0		action:p137-26 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p137 titre:t3 unite:euro
-p106-t265	7	3	13028547		action:p137-26 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p137 titre:t6 unite:euro
-p106-t265	7	4	13028547		action:p137-26 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p137 unite:euro
-p106-t265	8	2	1534357		budget:budget-general etape:lfi exercice:2023 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p137 titre:t3 unite:euro
-p106-t265	8	3	60623609		budget:budget-general etape:lfi exercice:2023 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p137 titre:t6 unite:euro
-p106-t265	8	4	62157966		budget:budget-general etape:lfi exercice:2023 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p137 unite:euro
-p106-t265	9	2	884357		budget:budget-general etape:plf exercice:2024 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p137 titre:t3 unite:euro
-p106-t265	9	3	75124325		budget:budget-general etape:plf exercice:2024 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p137 titre:t6 unite:euro
-p106-t265	9	4	76008682		budget:budget-general etape:plf exercice:2024 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p137 unite:euro
-p106-t465	0	2	1534357		action:p137-23 budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p137 titre:t3 unite:euro
-p106-t465	0	3	0		action:p137-23 budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p137 titre:t6 unite:euro
-p106-t465	0	4	1534357		action:p137-23 budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p137 unite:euro
-p106-t465	1	2	884357		action:p137-23 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p137 titre:t3 unite:euro
-p106-t465	1	3	0		action:p137-23 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p137 titre:t6 unite:euro
-p106-t465	1	4	884357		action:p137-23 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p137 unite:euro
-p106-t465	2	2	0		action:p137-24 budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p137 titre:t3 unite:euro
-p106-t465	2	3	25439272		action:p137-24 budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p137 titre:t6 unite:euro
-p106-t465	2	4	25439272		action:p137-24 budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p137 unite:euro
-p106-t465	3	2	0		action:p137-24 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p137 titre:t3 unite:euro
-p106-t465	3	3	24019421		action:p137-24 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p137 titre:t6 unite:euro
-p106-t465	3	4	24019421		action:p137-24 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p137 unite:euro
-p106-t465	4	2	0		action:p137-25 budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p137 titre:t3 unite:euro
-p106-t465	4	3	38405159		action:p137-25 budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p137 titre:t6 unite:euro
-p106-t465	4	4	38405159		action:p137-25 budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p137 unite:euro
-p106-t465	5	2	0		action:p137-25 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p137 titre:t3 unite:euro
-p106-t465	5	3	38076357		action:p137-25 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p137 titre:t6 unite:euro
-p106-t465	5	4	38076357		action:p137-25 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p137 unite:euro
-p106-t465	6	2	0		action:p137-26 budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p137 titre:t3 unite:euro
-p106-t465	6	3	0		action:p137-26 budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p137 titre:t6 unite:euro
-p106-t465	6	4	0		action:p137-26 budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p137 unite:euro
-p106-t465	7	2	0		action:p137-26 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p137 titre:t3 unite:euro
-p106-t465	7	3	13028547		action:p137-26 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p137 titre:t6 unite:euro
-p106-t465	7	4	13028547		action:p137-26 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p137 unite:euro
-p106-t465	8	2	1534357		budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p137 titre:t3 unite:euro
-p106-t465	8	3	63844431		budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p137 titre:t6 unite:euro
-p106-t465	8	4	65378788		budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p137 unite:euro
-p106-t465	9	2	884357		budget:budget-general etape:plf exercice:2024 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p137 titre:t3 unite:euro
-p106-t465	9	3	75124325		budget:budget-general etape:plf exercice:2024 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p137 titre:t6 unite:euro
-p106-t465	9	4	76008682		budget:budget-general etape:plf exercice:2024 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p137 unite:euro
-p109-t261	0	1	0		action:p137-23 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p137 titre:t2 unite:euro
-p109-t261	0	2	884357		action:p137-23 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p137 titre:hors-t2 unite:euro
-p109-t261	0	3	884357		action:p137-23 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p137 unite:euro
-p109-t261	0	4	0		action:p137-23 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p137 titre:t2 unite:euro
-p109-t261	0	5	884357		action:p137-23 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p137 titre:hors-t2 unite:euro
-p109-t261	0	6	884357		action:p137-23 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p137 unite:euro
-p109-t261	1	1	0		action:p137-24 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p137 titre:t2 unite:euro
-p109-t261	1	2	24019421		action:p137-24 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p137 titre:hors-t2 unite:euro
-p109-t261	1	3	24019421		action:p137-24 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p137 unite:euro
-p109-t261	1	4	0		action:p137-24 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p137 titre:t2 unite:euro
-p109-t261	1	5	24019421		action:p137-24 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p137 titre:hors-t2 unite:euro
-p109-t261	1	6	24019421		action:p137-24 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p137 unite:euro
-p109-t261	2	1	0		action:p137-25 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p137 titre:t2 unite:euro
-p109-t261	2	2	38076357		action:p137-25 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p137 titre:hors-t2 unite:euro
-p109-t261	2	3	38076357		action:p137-25 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p137 unite:euro
-p109-t261	2	4	0		action:p137-25 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p137 titre:t2 unite:euro
-p109-t261	2	5	38076357		action:p137-25 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p137 titre:hors-t2 unite:euro
-p109-t261	2	6	38076357		action:p137-25 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p137 unite:euro
-p109-t261	3	1	0		action:p137-26 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p137 titre:t2 unite:euro
-p109-t261	3	2	13028547		action:p137-26 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p137 titre:hors-t2 unite:euro
-p109-t261	3	3	13028547		action:p137-26 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p137 unite:euro
-p109-t261	3	4	0		action:p137-26 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p137 titre:t2 unite:euro
-p109-t261	3	5	13028547		action:p137-26 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p137 titre:hors-t2 unite:euro
-p109-t261	3	6	13028547		action:p137-26 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p137 unite:euro
-p109-t261	4	1	0		budget:budget-general etape:plf exercice:2024 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p137 titre:t2 unite:euro
-p109-t261	4	2	76008682		budget:budget-general etape:plf exercice:2024 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p137 titre:hors-t2 unite:euro
-p109-t261	4	3	76008682		budget:budget-general etape:plf exercice:2024 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p137 unite:euro
-p109-t261	4	4	0		budget:budget-general etape:plf exercice:2024 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p137 titre:t2 unite:euro
-p109-t261	4	5	76008682		budget:budget-general etape:plf exercice:2024 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p137 titre:hors-t2 unite:euro
-p109-t261	4	6	76008682		budget:budget-general etape:plf exercice:2024 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p137 unite:euro
-p131-t265	0	2	0		action:p124-10 budget:budget-general etape:lfi exercice:2023 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p124 titre:t2 unite:euro
-p131-t265	0	3	16951404		action:p124-10 budget:budget-general etape:lfi exercice:2023 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p124 titre:t3 unite:euro
-p131-t265	0	4	0		action:p124-10 budget:budget-general etape:lfi exercice:2023 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p124 titre:t5 unite:euro
-p131-t265	0	5	0		action:p124-10 budget:budget-general etape:lfi exercice:2023 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p124 titre:t6 unite:euro
-p131-t265	0	6	16951404		action:p124-10 budget:budget-general etape:lfi exercice:2023 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p124 unite:euro
-p131-t265	1	2	0		action:p124-10 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p124 titre:t2 unite:euro
-p131-t265	1	3	14366736		action:p124-10 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p124 titre:t3 unite:euro
-p131-t265	1	4	0		action:p124-10 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p124 titre:t5 unite:euro
-p131-t265	1	5	0		action:p124-10 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p124 titre:t6 unite:euro
-p131-t265	1	6	14366736		action:p124-10 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p124 unite:euro
-p131-t265	2	2	0		action:p124-11 budget:budget-general etape:lfi exercice:2023 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p124 titre:t2 unite:euro
-p131-t265	2	3	63285701		action:p124-11 budget:budget-general etape:lfi exercice:2023 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p124 titre:t3 unite:euro
-p131-t265	2	4	0		action:p124-11 budget:budget-general etape:lfi exercice:2023 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p124 titre:t5 unite:euro
-p131-t265	2	5	1362000		action:p124-11 budget:budget-general etape:lfi exercice:2023 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p124 titre:t6 unite:euro
-p131-t265	2	6	64647701		action:p124-11 budget:budget-general etape:lfi exercice:2023 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p124 unite:euro
-p131-t265	3	2	0		action:p124-11 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p124 titre:t2 unite:euro
-p131-t265	3	3	63911291		action:p124-11 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p124 titre:t3 unite:euro
-p131-t265	3	4	0		action:p124-11 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p124 titre:t5 unite:euro
-p131-t265	3	5	1362000		action:p124-11 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p124 titre:t6 unite:euro
-p131-t265	3	6	65273291		action:p124-11 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p124 unite:euro
-p131-t265	4	2	0		action:p124-12 budget:budget-general etape:lfi exercice:2023 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p124 titre:t2 unite:euro
-p131-t265	4	3	49211051		action:p124-12 budget:budget-general etape:lfi exercice:2023 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p124 titre:t3 unite:euro
-p131-t265	4	4	13364583		action:p124-12 budget:budget-general etape:lfi exercice:2023 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p124 titre:t5 unite:euro
-p131-t265	4	5	0		action:p124-12 budget:budget-general etape:lfi exercice:2023 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p124 titre:t6 unite:euro
-p131-t265	4	6	62575634		action:p124-12 budget:budget-general etape:lfi exercice:2023 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p124 unite:euro
-p131-t265	5	2	0		action:p124-12 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p124 titre:t2 unite:euro
-p131-t265	5	3	38329610		action:p124-12 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p124 titre:t3 unite:euro
-p131-t265	5	4	3568421		action:p124-12 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p124 titre:t5 unite:euro
-p131-t265	5	5	0		action:p124-12 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p124 titre:t6 unite:euro
-p131-t265	5	6	41898031		action:p124-12 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p124 unite:euro
-p131-t265	6	2	0		action:p124-14 budget:budget-general etape:lfi exercice:2023 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p124 titre:t2 unite:euro
-p131-t265	6	3	9835098		action:p124-14 budget:budget-general etape:lfi exercice:2023 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p124 titre:t3 unite:euro
-p131-t265	6	4	0		action:p124-14 budget:budget-general etape:lfi exercice:2023 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p124 titre:t5 unite:euro
-p131-t265	6	5	0		action:p124-14 budget:budget-general etape:lfi exercice:2023 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p124 titre:t6 unite:euro
-p131-t265	6	6	9835098		action:p124-14 budget:budget-general etape:lfi exercice:2023 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p124 unite:euro
-p131-t265	7	2	0		action:p124-14 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p124 titre:t2 unite:euro
-p131-t265	7	3	12585444		action:p124-14 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p124 titre:t3 unite:euro
-p131-t265	7	4	0		action:p124-14 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p124 titre:t5 unite:euro
-p131-t265	7	5	0		action:p124-14 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p124 titre:t6 unite:euro
-p131-t265	7	6	12585444		action:p124-14 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p124 unite:euro
-p131-t265	8	2	0		action:p124-15 budget:budget-general etape:lfi exercice:2023 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p124 titre:t2 unite:euro
-p131-t265	8	3	290793		action:p124-15 budget:budget-general etape:lfi exercice:2023 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p124 titre:t3 unite:euro
-p131-t265	8	4	0		action:p124-15 budget:budget-general etape:lfi exercice:2023 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p124 titre:t5 unite:euro
-p131-t265	8	5	3600000		action:p124-15 budget:budget-general etape:lfi exercice:2023 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p124 titre:t6 unite:euro
-p131-t265	8	6	3890793		action:p124-15 budget:budget-general etape:lfi exercice:2023 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p124 unite:euro
-p131-t265	9	2	0		action:p124-15 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p124 titre:t2 unite:euro
-p131-t265	9	3	290793		action:p124-15 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p124 titre:t3 unite:euro
-p131-t265	9	4	0		action:p124-15 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p124 titre:t5 unite:euro
-p131-t265	9	5	3600000		action:p124-15 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p124 titre:t6 unite:euro
-p131-t265	9	6	3890793		action:p124-15 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p124 unite:euro
-p131-t265	10	2	0		action:p124-16 budget:budget-general etape:lfi exercice:2023 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p124 titre:t2 unite:euro
-p131-t265	10	3	10473151		action:p124-16 budget:budget-general etape:lfi exercice:2023 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p124 titre:t3 unite:euro
-p131-t265	10	4	0		action:p124-16 budget:budget-general etape:lfi exercice:2023 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p124 titre:t5 unite:euro
-p131-t265	10	5	1500000		action:p124-16 budget:budget-general etape:lfi exercice:2023 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p124 titre:t6 unite:euro
-p131-t265	10	6	11973151		action:p124-16 budget:budget-general etape:lfi exercice:2023 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p124 unite:euro
-p131-t265	11	2	0		action:p124-16 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p124 titre:t2 unite:euro
-p131-t265	11	3	10473151		action:p124-16 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p124 titre:t3 unite:euro
-p131-t265	11	4	0		action:p124-16 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p124 titre:t5 unite:euro
-p131-t265	11	5	1500000		action:p124-16 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p124 titre:t6 unite:euro
-p131-t265	11	6	11973151		action:p124-16 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p124 unite:euro
-p131-t265	12	2	0		action:p124-17 budget:budget-general etape:lfi exercice:2023 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p124 titre:t2 unite:euro
-p131-t265	12	3	615375779		action:p124-17 budget:budget-general etape:lfi exercice:2023 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p124 titre:t3 unite:euro
-p131-t265	12	4	8780667		action:p124-17 budget:budget-general etape:lfi exercice:2023 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p124 titre:t5 unite:euro
-p131-t265	12	5	0		action:p124-17 budget:budget-general etape:lfi exercice:2023 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p124 titre:t6 unite:euro
-p131-t265	12	6	624156446		action:p124-17 budget:budget-general etape:lfi exercice:2023 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p124 unite:euro
-p131-t265	13	2	0		action:p124-17 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p124 titre:t2 unite:euro
-p131-t265	13	3	621781144		action:p124-17 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p124 titre:t3 unite:euro
-p131-t265	13	4	8439172		action:p124-17 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p124 titre:t5 unite:euro
-p131-t265	13	5	0		action:p124-17 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p124 titre:t6 unite:euro
-p131-t265	13	6	630220316		action:p124-17 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p124 unite:euro
-p131-t265	14	2	269880512		action:p124-18 budget:budget-general etape:lfi exercice:2023 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p124 titre:t2 unite:euro
-p131-t265	14	3	0		action:p124-18 budget:budget-general etape:lfi exercice:2023 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p124 titre:t3 unite:euro
-p131-t265	14	4	0		action:p124-18 budget:budget-general etape:lfi exercice:2023 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p124 titre:t5 unite:euro
-p131-t265	14	5	0		action:p124-18 budget:budget-general etape:lfi exercice:2023 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p124 titre:t6 unite:euro
-p131-t265	14	6	269880512		action:p124-18 budget:budget-general etape:lfi exercice:2023 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p124 unite:euro
-p131-t265	15	2	286668854		action:p124-18 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p124 titre:t2 unite:euro
-p131-t265	15	3	0		action:p124-18 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p124 titre:t3 unite:euro
-p131-t265	15	4	0		action:p124-18 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p124 titre:t5 unite:euro
-p131-t265	15	5	0		action:p124-18 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p124 titre:t6 unite:euro
-p131-t265	15	6	286668854		action:p124-18 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p124 unite:euro
-p131-t265	16	2	14051355		action:p124-20 budget:budget-general etape:lfi exercice:2023 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p124 titre:t2 unite:euro
-p131-t265	16	3	0		action:p124-20 budget:budget-general etape:lfi exercice:2023 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p124 titre:t3 unite:euro
-p131-t265	16	4	0		action:p124-20 budget:budget-general etape:lfi exercice:2023 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p124 titre:t5 unite:euro
-p131-t265	16	5	0		action:p124-20 budget:budget-general etape:lfi exercice:2023 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p124 titre:t6 unite:euro
-p131-t265	16	6	14051355		action:p124-20 budget:budget-general etape:lfi exercice:2023 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p124 unite:euro
-p131-t265	17	2	14760870		action:p124-20 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p124 titre:t2 unite:euro
-p131-t265	17	3	0		action:p124-20 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p124 titre:t3 unite:euro
-p131-t265	17	4	0		action:p124-20 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p124 titre:t5 unite:euro
-p131-t265	17	5	0		action:p124-20 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p124 titre:t6 unite:euro
-p131-t265	17	6	14760870		action:p124-20 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p124 unite:euro
-p131-t265	18	2	56123479		action:p124-21 budget:budget-general etape:lfi exercice:2023 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p124 titre:t2 unite:euro
-p131-t265	18	3	0		action:p124-21 budget:budget-general etape:lfi exercice:2023 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p124 titre:t3 unite:euro
-p131-t265	18	4	0		action:p124-21 budget:budget-general etape:lfi exercice:2023 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p124 titre:t5 unite:euro
-p131-t265	18	5	0		action:p124-21 budget:budget-general etape:lfi exercice:2023 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p124 titre:t6 unite:euro
-p131-t265	18	6	56123479		action:p124-21 budget:budget-general etape:lfi exercice:2023 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p124 unite:euro
-p131-t265	19	2	52578231		action:p124-21 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p124 titre:t2 unite:euro
-p131-t265	19	3	0		action:p124-21 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p124 titre:t3 unite:euro
-p131-t265	19	4	0		action:p124-21 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p124 titre:t5 unite:euro
-p131-t265	19	5	0		action:p124-21 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p124 titre:t6 unite:euro
-p131-t265	19	6	52578231		action:p124-21 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p124 unite:euro
-p131-t265	20	2	82866339		action:p124-22 budget:budget-general etape:lfi exercice:2023 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p124 titre:t2 unite:euro
-p131-t265	20	3	0		action:p124-22 budget:budget-general etape:lfi exercice:2023 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p124 titre:t3 unite:euro
-p131-t265	20	4	0		action:p124-22 budget:budget-general etape:lfi exercice:2023 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p124 titre:t5 unite:euro
-p131-t265	20	5	0		action:p124-22 budget:budget-general etape:lfi exercice:2023 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p124 titre:t6 unite:euro
-p131-t265	20	6	82866339		action:p124-22 budget:budget-general etape:lfi exercice:2023 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p124 unite:euro
-p131-t265	21	2	94028242		action:p124-22 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p124 titre:t2 unite:euro
-p131-t265	21	3	0		action:p124-22 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p124 titre:t3 unite:euro
-p131-t265	21	4	0		action:p124-22 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p124 titre:t5 unite:euro
-p131-t265	21	5	0		action:p124-22 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p124 titre:t6 unite:euro
-p131-t265	21	6	94028242		action:p124-22 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p124 unite:euro
-p131-t265	22	2	0		action:p124-23 budget:budget-general etape:lfi exercice:2023 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p124 titre:t2 unite:euro
-p131-t265	22	3	26847180		action:p124-23 budget:budget-general etape:lfi exercice:2023 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p124 titre:t3 unite:euro
-p131-t265	22	4	0		action:p124-23 budget:budget-general etape:lfi exercice:2023 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p124 titre:t5 unite:euro
-p131-t265	22	5	0		action:p124-23 budget:budget-general etape:lfi exercice:2023 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p124 titre:t6 unite:euro
-p131-t265	22	6	26847180		action:p124-23 budget:budget-general etape:lfi exercice:2023 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p124 unite:euro
-p131-t265	23	2	0		action:p124-23 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p124 titre:t2 unite:euro
-p131-t265	23	3	26842178		action:p124-23 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p124 titre:t3 unite:euro
-p131-t265	23	4	0		action:p124-23 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p124 titre:t5 unite:euro
-p131-t265	23	5	0		action:p124-23 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p124 titre:t6 unite:euro
-p131-t265	23	6	26842178		action:p124-23 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p124 unite:euro
-p131-t265	24	2	0		action:p124-26 budget:budget-general etape:lfi exercice:2023 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p124 titre:t2 unite:euro
-p131-t265	24	3	0		action:p124-26 budget:budget-general etape:lfi exercice:2023 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p124 titre:t3 unite:euro
-p131-t265	24	4	0		action:p124-26 budget:budget-general etape:lfi exercice:2023 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p124 titre:t5 unite:euro
-p131-t265	24	5	0		action:p124-26 budget:budget-general etape:lfi exercice:2023 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p124 titre:t6 unite:euro
-p131-t265	24	6	0		action:p124-26 budget:budget-general etape:lfi exercice:2023 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p124 unite:euro
-p131-t265	25	2	0		action:p124-26 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p124 titre:t2 unite:euro
-p131-t265	25	3	0		action:p124-26 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p124 titre:t3 unite:euro
-p131-t265	25	4	0		action:p124-26 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p124 titre:t5 unite:euro
-p131-t265	25	5	0		action:p124-26 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p124 titre:t6 unite:euro
-p131-t265	25	6	0		action:p124-26 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p124 unite:euro
-p131-t265	26	2	422921685		budget:budget-general etape:lfi exercice:2023 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p124 titre:t2 unite:euro
-p131-t265	26	3	792270157		budget:budget-general etape:lfi exercice:2023 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p124 titre:t3 unite:euro
-p131-t265	26	4	22145250		budget:budget-general etape:lfi exercice:2023 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p124 titre:t5 unite:euro
-p131-t265	26	5	6462000		budget:budget-general etape:lfi exercice:2023 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p124 titre:t6 unite:euro
-p131-t265	26	6	1243799092		budget:budget-general etape:lfi exercice:2023 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p124 unite:euro
-p131-t265	27	2	448036197		budget:budget-general etape:plf exercice:2024 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p124 titre:t2 unite:euro
-p131-t265	27	3	788580347		budget:budget-general etape:plf exercice:2024 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p124 titre:t3 unite:euro
-p131-t265	27	4	12007593		budget:budget-general etape:plf exercice:2024 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p124 titre:t5 unite:euro
-p131-t265	27	5	6462000		budget:budget-general etape:plf exercice:2024 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p124 titre:t6 unite:euro
-p131-t265	27	6	1255086137		budget:budget-general etape:plf exercice:2024 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p124 unite:euro
-p131-t667	0	2	0		action:p124-10 budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p124 titre:t2 unite:euro
-p131-t667	0	3	17650728		action:p124-10 budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p124 titre:t3 unite:euro
-p131-t667	0	4	0		action:p124-10 budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p124 titre:t5 unite:euro
-p131-t667	0	5	0		action:p124-10 budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p124 titre:t6 unite:euro
-p131-t667	0	6	17650728		action:p124-10 budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p124 unite:euro
-p131-t667	1	2	0		action:p124-10 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p124 titre:t2 unite:euro
-p131-t667	1	3	14566060		action:p124-10 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p124 titre:t3 unite:euro
-p131-t667	1	4	0		action:p124-10 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p124 titre:t5 unite:euro
-p131-t667	1	5	0		action:p124-10 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p124 titre:t6 unite:euro
-p131-t667	1	6	14566060		action:p124-10 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p124 unite:euro
-p131-t667	2	2	0		action:p124-11 budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p124 titre:t2 unite:euro
-p131-t667	2	3	63256379		action:p124-11 budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p124 titre:t3 unite:euro
-p131-t667	2	4	0		action:p124-11 budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p124 titre:t5 unite:euro
-p131-t667	2	5	1362000		action:p124-11 budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p124 titre:t6 unite:euro
-p131-t667	2	6	64618379		action:p124-11 budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p124 unite:euro
-p131-t667	3	2	0		action:p124-11 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p124 titre:t2 unite:euro
-p131-t667	3	3	62826235		action:p124-11 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p124 titre:t3 unite:euro
-p131-t667	3	4	0		action:p124-11 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p124 titre:t5 unite:euro
-p131-t667	3	5	1362000		action:p124-11 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p124 titre:t6 unite:euro
-p131-t667	3	6	64188235		action:p124-11 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p124 unite:euro
-p131-t667	4	2	0		action:p124-12 budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p124 titre:t2 unite:euro
-p131-t667	4	3	61243229		action:p124-12 budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p124 titre:t3 unite:euro
-p131-t667	4	4	34510417		action:p124-12 budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p124 titre:t5 unite:euro
-p131-t667	4	5	0		action:p124-12 budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p124 titre:t6 unite:euro
-p131-t667	4	6	95753646		action:p124-12 budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p124 unite:euro
-p131-t667	5	2	0		action:p124-12 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p124 titre:t2 unite:euro
-p131-t667	5	3	65545789		action:p124-12 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p124 titre:t3 unite:euro
-p131-t667	5	4	35694737		action:p124-12 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p124 titre:t5 unite:euro
-p131-t667	5	5	0		action:p124-12 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p124 titre:t6 unite:euro
-p131-t667	5	6	101240526		action:p124-12 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p124 unite:euro
-p131-t667	6	2	0		action:p124-14 budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p124 titre:t2 unite:euro
-p131-t667	6	3	9835098		action:p124-14 budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p124 titre:t3 unite:euro
-p131-t667	6	4	0		action:p124-14 budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p124 titre:t5 unite:euro
-p131-t667	6	5	0		action:p124-14 budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p124 titre:t6 unite:euro
-p131-t667	6	6	9835098		action:p124-14 budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p124 unite:euro
-p131-t667	7	2	0		action:p124-14 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p124 titre:t2 unite:euro
-p131-t667	7	3	12585444		action:p124-14 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p124 titre:t3 unite:euro
-p131-t667	7	4	0		action:p124-14 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p124 titre:t5 unite:euro
-p131-t667	7	5	0		action:p124-14 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p124 titre:t6 unite:euro
-p131-t667	7	6	12585444		action:p124-14 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p124 unite:euro
-p131-t667	8	2	0		action:p124-15 budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p124 titre:t2 unite:euro
-p131-t667	8	3	289956		action:p124-15 budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p124 titre:t3 unite:euro
-p131-t667	8	4	0		action:p124-15 budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p124 titre:t5 unite:euro
-p131-t667	8	5	3600000		action:p124-15 budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p124 titre:t6 unite:euro
-p131-t667	8	6	3889956		action:p124-15 budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p124 unite:euro
-p131-t667	9	2	0		action:p124-15 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p124 titre:t2 unite:euro
-p131-t667	9	3	289956		action:p124-15 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p124 titre:t3 unite:euro
-p131-t667	9	4	0		action:p124-15 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p124 titre:t5 unite:euro
-p131-t667	9	5	3600000		action:p124-15 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p124 titre:t6 unite:euro
-p131-t667	9	6	3889956		action:p124-15 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p124 unite:euro
-p131-t667	10	2	0		action:p124-16 budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p124 titre:t2 unite:euro
-p131-t667	10	3	10141480		action:p124-16 budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p124 titre:t3 unite:euro
-p131-t667	10	4	0		action:p124-16 budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p124 titre:t5 unite:euro
-p131-t667	10	5	1100000		action:p124-16 budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p124 titre:t6 unite:euro
-p131-t667	10	6	11241480		action:p124-16 budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p124 unite:euro
-p131-t667	11	2	0		action:p124-16 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p124 titre:t2 unite:euro
-p131-t667	11	3	10141480		action:p124-16 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p124 titre:t3 unite:euro
-p131-t667	11	4	0		action:p124-16 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p124 titre:t5 unite:euro
-p131-t667	11	5	1100000		action:p124-16 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p124 titre:t6 unite:euro
-p131-t667	11	6	11241480		action:p124-16 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p124 unite:euro
-p131-t667	12	2	0		action:p124-17 budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p124 titre:t2 unite:euro
-p131-t667	12	3	615375779		action:p124-17 budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p124 titre:t3 unite:euro
-p131-t667	12	4	8780667		action:p124-17 budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p124 titre:t5 unite:euro
-p131-t667	12	5	0		action:p124-17 budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p124 titre:t6 unite:euro
-p131-t667	12	6	624156446		action:p124-17 budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p124 unite:euro
-p131-t667	13	2	0		action:p124-17 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p124 titre:t2 unite:euro
-p131-t667	13	3	621781144		action:p124-17 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p124 titre:t3 unite:euro
-p131-t667	13	4	8439172		action:p124-17 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p124 titre:t5 unite:euro
-p131-t667	13	5	0		action:p124-17 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p124 titre:t6 unite:euro
-p131-t667	13	6	630220316		action:p124-17 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p124 unite:euro
-p131-t667	14	2	269880512		action:p124-18 budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p124 titre:t2 unite:euro
-p131-t667	14	3	0		action:p124-18 budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p124 titre:t3 unite:euro
-p131-t667	14	4	0		action:p124-18 budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p124 titre:t5 unite:euro
-p131-t667	14	5	0		action:p124-18 budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p124 titre:t6 unite:euro
-p131-t667	14	6	269880512		action:p124-18 budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p124 unite:euro
-p131-t667	15	2	286668854		action:p124-18 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p124 titre:t2 unite:euro
-p131-t667	15	3	0		action:p124-18 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p124 titre:t3 unite:euro
-p131-t667	15	4	0		action:p124-18 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p124 titre:t5 unite:euro
-p131-t667	15	5	0		action:p124-18 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p124 titre:t6 unite:euro
-p131-t667	15	6	286668854		action:p124-18 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p124 unite:euro
-p131-t667	16	2	14051355		action:p124-20 budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p124 titre:t2 unite:euro
-p131-t667	16	3	0		action:p124-20 budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p124 titre:t3 unite:euro
-p131-t667	16	4	0		action:p124-20 budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p124 titre:t5 unite:euro
-p131-t667	16	5	0		action:p124-20 budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p124 titre:t6 unite:euro
-p131-t667	16	6	14051355		action:p124-20 budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p124 unite:euro
-p131-t667	17	2	14760870		action:p124-20 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p124 titre:t2 unite:euro
-p131-t667	17	3	0		action:p124-20 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p124 titre:t3 unite:euro
-p131-t667	17	4	0		action:p124-20 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p124 titre:t5 unite:euro
-p131-t667	17	5	0		action:p124-20 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p124 titre:t6 unite:euro
-p131-t667	17	6	14760870		action:p124-20 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p124 unite:euro
-p131-t667	18	2	56123479		action:p124-21 budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p124 titre:t2 unite:euro
-p131-t667	18	3	0		action:p124-21 budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p124 titre:t3 unite:euro
-p131-t667	18	4	0		action:p124-21 budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p124 titre:t5 unite:euro
-p131-t667	18	5	0		action:p124-21 budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p124 titre:t6 unite:euro
-p131-t667	18	6	56123479		action:p124-21 budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p124 unite:euro
-p131-t667	19	2	52578231		action:p124-21 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p124 titre:t2 unite:euro
-p131-t667	19	3	0		action:p124-21 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p124 titre:t3 unite:euro
-p131-t667	19	4	0		action:p124-21 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p124 titre:t5 unite:euro
-p131-t667	19	5	0		action:p124-21 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p124 titre:t6 unite:euro
-p131-t667	19	6	52578231		action:p124-21 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p124 unite:euro
-p131-t667	20	2	82866339		action:p124-22 budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p124 titre:t2 unite:euro
-p131-t667	20	3	0		action:p124-22 budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p124 titre:t3 unite:euro
-p131-t667	20	4	0		action:p124-22 budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p124 titre:t5 unite:euro
-p131-t667	20	5	0		action:p124-22 budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p124 titre:t6 unite:euro
-p131-t667	20	6	82866339		action:p124-22 budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p124 unite:euro
-p131-t667	21	2	94028242		action:p124-22 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p124 titre:t2 unite:euro
-p131-t667	21	3	0		action:p124-22 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p124 titre:t3 unite:euro
-p131-t667	21	4	0		action:p124-22 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p124 titre:t5 unite:euro
-p131-t667	21	5	0		action:p124-22 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p124 titre:t6 unite:euro
-p131-t667	21	6	94028242		action:p124-22 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p124 unite:euro
-p131-t667	22	2	0		action:p124-23 budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p124 titre:t2 unite:euro
-p131-t667	22	3	26888722		action:p124-23 budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p124 titre:t3 unite:euro
-p131-t667	22	4	0		action:p124-23 budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p124 titre:t5 unite:euro
-p131-t667	22	5	0		action:p124-23 budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p124 titre:t6 unite:euro
-p131-t667	22	6	26888722		action:p124-23 budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p124 unite:euro
-p131-t667	23	2	0		action:p124-23 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p124 titre:t2 unite:euro
-p131-t667	23	3	26883720		action:p124-23 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p124 titre:t3 unite:euro
-p131-t667	23	4	0		action:p124-23 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p124 titre:t5 unite:euro
-p131-t667	23	5	0		action:p124-23 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p124 titre:t6 unite:euro
-p131-t667	23	6	26883720		action:p124-23 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p124 unite:euro
-p131-t667	24	2	0		action:p124-26 budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p124 titre:t2 unite:euro
-p131-t667	24	3	0		action:p124-26 budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p124 titre:t3 unite:euro
-p131-t667	24	4	0		action:p124-26 budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p124 titre:t5 unite:euro
-p131-t667	24	5	61537000		action:p124-26 budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p124 titre:t6 unite:euro
-p131-t667	24	6	61537000		action:p124-26 budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p124 unite:euro
-p131-t667	25	2	0		action:p124-26 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p124 titre:t2 unite:euro
-p131-t667	25	3	0		action:p124-26 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p124 titre:t3 unite:euro
-p131-t667	25	4	0		action:p124-26 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p124 titre:t5 unite:euro
-p131-t667	25	5	38963000		action:p124-26 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p124 titre:t6 unite:euro
-p131-t667	25	6	38963000		action:p124-26 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p124 unite:euro
-p131-t667	26	2	422921685		budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p124 titre:t2 unite:euro
-p131-t667	26	3	804681371		budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p124 titre:t3 unite:euro
-p131-t667	26	4	43291084		budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p124 titre:t5 unite:euro
-p131-t667	26	5	67599000		budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p124 titre:t6 unite:euro
-p131-t667	26	6	1338493140		budget:budget-general etape:lfi exercice:2023 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p124 unite:euro
-p131-t667	27	2	448036197		budget:budget-general etape:plf exercice:2024 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p124 titre:t2 unite:euro
-p131-t667	27	3	814619828		budget:budget-general etape:plf exercice:2024 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p124 titre:t3 unite:euro
-p131-t667	27	4	44133909		budget:budget-general etape:plf exercice:2024 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p124 titre:t5 unite:euro
-p131-t667	27	5	45025000		budget:budget-general etape:plf exercice:2024 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p124 titre:t6 unite:euro
-p131-t667	27	6	1351814934		budget:budget-general etape:plf exercice:2024 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p124 unite:euro
-p134-t261	0	1	0		action:p124-10 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p124 titre:t2 unite:euro
-p134-t261	0	2	14366736		action:p124-10 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p124 titre:hors-t2 unite:euro
-p134-t261	0	3	14366736		action:p124-10 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p124 unite:euro
-p134-t261	0	4	0		action:p124-10 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p124 titre:t2 unite:euro
-p134-t261	0	5	14566060		action:p124-10 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p124 titre:hors-t2 unite:euro
-p134-t261	0	6	14566060		action:p124-10 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p124 unite:euro
-p134-t261	1	1	0		action:p124-11 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p124 titre:t2 unite:euro
-p134-t261	1	2	65273291		action:p124-11 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p124 titre:hors-t2 unite:euro
-p134-t261	1	3	65273291		action:p124-11 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p124 unite:euro
-p134-t261	1	4	0		action:p124-11 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p124 titre:t2 unite:euro
-p134-t261	1	5	64188235		action:p124-11 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p124 titre:hors-t2 unite:euro
-p134-t261	1	6	64188235		action:p124-11 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p124 unite:euro
-p134-t261	2	1	0		action:p124-12 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p124 titre:t2 unite:euro
-p134-t261	2	2	41898031		action:p124-12 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p124 titre:hors-t2 unite:euro
-p134-t261	2	3	41898031		action:p124-12 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p124 unite:euro
-p134-t261	2	4	0		action:p124-12 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p124 titre:t2 unite:euro
-p134-t261	2	5	101240526		action:p124-12 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p124 titre:hors-t2 unite:euro
-p134-t261	2	6	101240526		action:p124-12 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p124 unite:euro
-p134-t261	3	1	0		action:p124-14 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p124 titre:t2 unite:euro
-p134-t261	3	2	12585444		action:p124-14 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p124 titre:hors-t2 unite:euro
-p134-t261	3	3	12585444		action:p124-14 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p124 unite:euro
-p134-t261	3	4	0		action:p124-14 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p124 titre:t2 unite:euro
-p134-t261	3	5	12585444		action:p124-14 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p124 titre:hors-t2 unite:euro
-p134-t261	3	6	12585444		action:p124-14 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p124 unite:euro
-p134-t261	4	1	0		action:p124-15 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p124 titre:t2 unite:euro
-p134-t261	4	2	3890793		action:p124-15 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p124 titre:hors-t2 unite:euro
-p134-t261	4	3	3890793		action:p124-15 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p124 unite:euro
-p134-t261	4	4	0		action:p124-15 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p124 titre:t2 unite:euro
-p134-t261	4	5	3889956		action:p124-15 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p124 titre:hors-t2 unite:euro
-p134-t261	4	6	3889956		action:p124-15 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p124 unite:euro
-p134-t261	5	1	0		action:p124-16 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p124 titre:t2 unite:euro
-p134-t261	5	2	11973151		action:p124-16 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p124 titre:hors-t2 unite:euro
-p134-t261	5	3	11973151		action:p124-16 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p124 unite:euro
-p134-t261	5	4	0		action:p124-16 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p124 titre:t2 unite:euro
-p134-t261	5	5	11241480		action:p124-16 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p124 titre:hors-t2 unite:euro
-p134-t261	5	6	11241480		action:p124-16 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p124 unite:euro
-p134-t261	6	1	0		action:p124-17 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p124 titre:t2 unite:euro
-p134-t261	6	2	630220316		action:p124-17 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p124 titre:hors-t2 unite:euro
-p134-t261	6	3	630220316		action:p124-17 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p124 unite:euro
-p134-t261	6	4	0		action:p124-17 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p124 titre:t2 unite:euro
-p134-t261	6	5	630220316		action:p124-17 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p124 titre:hors-t2 unite:euro
-p134-t261	6	6	630220316		action:p124-17 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p124 unite:euro
-p134-t261	7	1	286668854		action:p124-18 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p124 titre:t2 unite:euro
-p134-t261	7	2	0		action:p124-18 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p124 titre:hors-t2 unite:euro
-p134-t261	7	3	286668854		action:p124-18 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p124 unite:euro
-p134-t261	7	4	286668854		action:p124-18 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p124 titre:t2 unite:euro
-p134-t261	7	5	0		action:p124-18 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p124 titre:hors-t2 unite:euro
-p134-t261	7	6	286668854		action:p124-18 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p124 unite:euro
-p134-t261	8	1	14760870		action:p124-20 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p124 titre:t2 unite:euro
-p134-t261	8	2	0		action:p124-20 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p124 titre:hors-t2 unite:euro
-p134-t261	8	3	14760870		action:p124-20 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p124 unite:euro
-p134-t261	8	4	14760870		action:p124-20 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p124 titre:t2 unite:euro
-p134-t261	8	5	0		action:p124-20 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p124 titre:hors-t2 unite:euro
-p134-t261	8	6	14760870		action:p124-20 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p124 unite:euro
-p134-t261	9	1	52578231		action:p124-21 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p124 titre:t2 unite:euro
-p134-t261	9	2	0		action:p124-21 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p124 titre:hors-t2 unite:euro
-p134-t261	9	3	52578231		action:p124-21 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p124 unite:euro
-p134-t261	9	4	52578231		action:p124-21 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p124 titre:t2 unite:euro
-p134-t261	9	5	0		action:p124-21 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p124 titre:hors-t2 unite:euro
-p134-t261	9	6	52578231		action:p124-21 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p124 unite:euro
-p134-t261	10	1	94028242		action:p124-22 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p124 titre:t2 unite:euro
-p134-t261	10	2	0		action:p124-22 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p124 titre:hors-t2 unite:euro
-p134-t261	10	3	94028242		action:p124-22 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p124 unite:euro
-p134-t261	10	4	94028242		action:p124-22 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p124 titre:t2 unite:euro
-p134-t261	10	5	0		action:p124-22 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p124 titre:hors-t2 unite:euro
-p134-t261	10	6	94028242		action:p124-22 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p124 unite:euro
-p134-t261	11	1	0		action:p124-23 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p124 titre:t2 unite:euro
-p134-t261	11	2	26842178		action:p124-23 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p124 titre:hors-t2 unite:euro
-p134-t261	11	3	26842178		action:p124-23 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p124 unite:euro
-p134-t261	11	4	0		action:p124-23 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p124 titre:t2 unite:euro
-p134-t261	11	5	26883720		action:p124-23 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p124 titre:hors-t2 unite:euro
-p134-t261	11	6	26883720		action:p124-23 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p124 unite:euro
-p134-t261	12	1	0		action:p124-26 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p124 titre:t2 unite:euro
-p134-t261	12	2	0		action:p124-26 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p124 titre:hors-t2 unite:euro
-p134-t261	12	3	0		action:p124-26 budget:budget-general etape:plf exercice:2024 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p124 unite:euro
-p134-t261	12	4	0		action:p124-26 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p124 titre:t2 unite:euro
-p134-t261	12	5	38963000		action:p124-26 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p124 titre:hors-t2 unite:euro
-p134-t261	12	6	38963000		action:p124-26 budget:budget-general etape:plf exercice:2024 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p124 unite:euro
-p134-t261	13	1	448036197		budget:budget-general etape:plf exercice:2024 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p124 titre:t2 unite:euro
-p134-t261	13	2	807049940		budget:budget-general etape:plf exercice:2024 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p124 titre:hors-t2 unite:euro
-p134-t261	13	3	1255086137		budget:budget-general etape:plf exercice:2024 grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p124 unite:euro
-p134-t261	13	4	448036197		budget:budget-general etape:plf exercice:2024 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p124 titre:t2 unite:euro
-p134-t261	13	5	903778737		budget:budget-general etape:plf exercice:2024 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p124 titre:hors-t2 unite:euro
-p134-t261	13	6	1351814934		budget:budget-general etape:plf exercice:2024 grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p124 unite:euro
+p012-t250	*	*			budget:budget-general mission:solidarite-insertion-et-egalite-des-chances unite:euro
+p012-t250	*	2			grandeur:ae
+p012-t250	*	5			grandeur:cp
+p012-t250	0	*			etape:lfi exercice:2023 programme:p304
+p012-t250	1	*			etape:plf exercice:2024 programme:p304
+p012-t250	2	*			action:p304-11 etape:lfi exercice:2023 programme:p304
+p012-t250	3	*			action:p304-11 etape:plf exercice:2024 programme:p304
+p012-t250	4	*			action:p304-13 etape:lfi exercice:2023 programme:p304
+p012-t250	5	*			action:p304-13 etape:plf exercice:2024 programme:p304
+p012-t250	6	*			action:p304-14 etape:lfi exercice:2023 programme:p304
+p012-t250	7	*			action:p304-14 etape:plf exercice:2024 programme:p304
+p012-t250	8	*			action:p304-15 etape:lfi exercice:2023 programme:p304
+p012-t250	9	*			action:p304-15 etape:plf exercice:2024 programme:p304
+p012-t250	10	*			action:p304-16 etape:lfi exercice:2023 programme:p304
+p012-t250	11	*			action:p304-16 etape:plf exercice:2024 programme:p304
+p012-t250	12	*			action:p304-17 etape:lfi exercice:2023 programme:p304
+p012-t250	13	*			action:p304-17 etape:plf exercice:2024 programme:p304
+p012-t250	14	*			action:p304-18 etape:lfi exercice:2023 programme:p304
+p012-t250	15	*			action:p304-18 etape:plf exercice:2024 programme:p304
+p012-t250	16	*			action:p304-19 etape:lfi exercice:2023 programme:p304
+p012-t250	18	*			action:p304-21 etape:lfi exercice:2023 programme:p304
+p012-t250	19	*			action:p304-21 etape:plf exercice:2024 programme:p304
+p012-t250	21	*			action:p304-23 etape:plf exercice:2024 programme:p304
+p012-t250	22	*			etape:lfi exercice:2023 programme:p157
+p012-t250	23	*			etape:plf exercice:2024 programme:p157
+p012-t250	24	*			action:p157-12 etape:lfi exercice:2023 programme:p157
+p012-t250	25	*			action:p157-12 etape:plf exercice:2024 programme:p157
+p012-t250	26	*			action:p157-13 etape:lfi exercice:2023 programme:p157
+p012-t250	27	*			action:p157-13 etape:plf exercice:2024 programme:p157
+p012-t250	28	*			etape:lfi exercice:2023 programme:p137
+p012-t250	29	*			etape:plf exercice:2024 programme:p137
+p012-t250	30	*			action:p137-23 etape:lfi exercice:2023 programme:p137
+p012-t250	31	*			action:p137-23 etape:plf exercice:2024 programme:p137
+p012-t250	32	*			action:p137-24 etape:lfi exercice:2023 programme:p137
+p012-t250	33	*			action:p137-24 etape:plf exercice:2024 programme:p137
+p012-t250	34	*			action:p137-25 etape:lfi exercice:2023 programme:p137
+p012-t250	35	*			action:p137-25 etape:plf exercice:2024 programme:p137
+p012-t250	37	*			action:p137-26 etape:plf exercice:2024 programme:p137
+p012-t250	38	*			etape:lfi exercice:2023 programme:p124
+p012-t250	39	*			etape:plf exercice:2024 programme:p124
+p012-t250	40	*			action:p124-10 etape:lfi exercice:2023 programme:p124
+p012-t250	41	*			action:p124-10 etape:plf exercice:2024 programme:p124
+p012-t250	42	*			action:p124-11 etape:lfi exercice:2023 programme:p124
+p012-t250	43	*			action:p124-11 etape:plf exercice:2024 programme:p124
+p012-t250	44	*			action:p124-12 etape:lfi exercice:2023 programme:p124
+p012-t250	45	*			action:p124-12 etape:plf exercice:2024 programme:p124
+p012-t250	46	*			action:p124-14 etape:lfi exercice:2023 programme:p124
+p012-t250	47	*			action:p124-14 etape:plf exercice:2024 programme:p124
+p012-t250	48	*			action:p124-15 etape:lfi exercice:2023 programme:p124
+p012-t250	49	*			action:p124-15 etape:plf exercice:2024 programme:p124
+p012-t250	50	*			action:p124-16 etape:lfi exercice:2023 programme:p124
+p012-t250	51	*			action:p124-16 etape:plf exercice:2024 programme:p124
+p012-t250	52	*			action:p124-17 etape:lfi exercice:2023 programme:p124
+p012-t250	53	*			action:p124-17 etape:plf exercice:2024 programme:p124
+p012-t250	54	*			action:p124-18 etape:lfi exercice:2023 programme:p124
+p012-t250	55	*			action:p124-18 etape:plf exercice:2024 programme:p124
+p012-t250	56	*			action:p124-20 etape:lfi exercice:2023 programme:p124
+p012-t250	57	*			action:p124-20 etape:plf exercice:2024 programme:p124
+p012-t250	58	*			action:p124-21 etape:lfi exercice:2023 programme:p124
+p012-t250	59	*			action:p124-21 etape:plf exercice:2024 programme:p124
+p012-t250	60	*			action:p124-22 etape:lfi exercice:2023 programme:p124
+p012-t250	61	*			action:p124-22 etape:plf exercice:2024 programme:p124
+p012-t250	62	*			action:p124-23 etape:lfi exercice:2023 programme:p124
+p012-t250	63	*			action:p124-23 etape:plf exercice:2024 programme:p124
+p012-t250	66	*			etape:lfi exercice:2023
+p012-t250	67	*			etape:plf exercice:2024
+p012-t250	0	2	13987377235		
+p012-t250	0	5	13987377235		
+p012-t250	1	2	14034617889		
+p012-t250	1	5	14035779223		
+p012-t250	2	2	12404164245		
+p012-t250	2	5	12404164245		
+p012-t250	3	2	12469827225		
+p012-t250	3	5	12470988559		
+p012-t250	4	2	8874026		
+p012-t250	4	5	8874026		
+p012-t250	5	2	18400635		
+p012-t250	5	5	18400635		
+p012-t250	6	2	118095855		
+p012-t250	6	5	118095855		
+p012-t250	7	2	142525485		
+p012-t250	7	5	142525485		
+p012-t250	8	2	5448347		
+p012-t250	8	5	5448347		
+p012-t250	9	2	7148347		
+p012-t250	9	5	7148347		
+p012-t250	10	2	825613914		
+p012-t250	10	5	825613914		
+p012-t250	11	2	857563727		
+p012-t250	11	5	857563727		
+p012-t250	12	2	331287954		
+p012-t250	12	5	331287954		
+p012-t250	13	2	311767915		
+p012-t250	13	5	311767915		
+p012-t250	14	2	948834		
+p012-t250	14	5	948834		
+p012-t250	15	2	674555		
+p012-t250	15	5	674555		
+p012-t250	16	2	256944060		
+p012-t250	16	5	256944060		
+p012-t250	18	2	36000000		
+p012-t250	18	5	36000000		
+p012-t250	19	2	36000000		
+p012-t250	19	5	36000000		
+p012-t250	21	2	190710000		
+p012-t250	21	5	190710000		
+p012-t250	22	2	14085171428		
+p012-t250	22	5	14086467878		
+p012-t250	23	2	15381767027		
+p012-t250	23	5	15381767027		
+p012-t250	24	2	14039750347		
+p012-t250	24	5	14039750347		
+p012-t250	25	2	15316997783		
+p012-t250	25	5	15316997783		
+p012-t250	26	2	45421081		
+p012-t250	26	5	46717531		
+p012-t250	27	2	64769244		
+p012-t250	27	5	64769244		
+p012-t250	28	2	62157966		
+p012-t250	28	5	65378788		
+p012-t250	29	2	76008682		
+p012-t250	29	5	76008682		
+p012-t250	30	2	1534357		
+p012-t250	30	5	1534357		
+p012-t250	31	2	884357		
+p012-t250	31	5	884357		
+p012-t250	32	2	25439272		
+p012-t250	32	5	25439272		
+p012-t250	33	2	24019421		
+p012-t250	33	5	24019421		
+p012-t250	34	2	35184337		
+p012-t250	34	5	38405159		
+p012-t250	35	2	38076357		
+p012-t250	35	5	38076357		
+p012-t250	37	2	13028547		
+p012-t250	37	5	13028547		
+p012-t250	38	2	1243799092		
+p012-t250	38	5	1338493140		
+p012-t250	39	2	1255086137		
+p012-t250	39	5	1351814934		
+p012-t250	40	2	16951404		
+p012-t250	40	5	17650728		
+p012-t250	41	2	14366736		
+p012-t250	41	5	14566060		
+p012-t250	42	2	64647701		
+p012-t250	42	5	64618379		
+p012-t250	43	2	65273291		
+p012-t250	43	5	64188235		
+p012-t250	44	2	62575634		
+p012-t250	44	5	95753646		
+p012-t250	45	2	41898031		
+p012-t250	45	5	101240526		
+p012-t250	46	2	9835098		
+p012-t250	46	5	9835098		
+p012-t250	47	2	12585444		
+p012-t250	47	5	12585444		
+p012-t250	48	2	3890793		
+p012-t250	48	5	3889956		
+p012-t250	49	2	3890793		
+p012-t250	49	5	3889956		
+p012-t250	50	2	11973151		
+p012-t250	50	5	11241480		
+p012-t250	51	2	11973151		
+p012-t250	51	5	11241480		
+p012-t250	52	2	624156446		
+p012-t250	52	5	624156446		
+p012-t250	53	2	630220316		
+p012-t250	53	5	630220316		
+p012-t250	54	2	269880512		
+p012-t250	54	5	269880512		
+p012-t250	55	2	286668854		
+p012-t250	55	5	286668854		
+p012-t250	56	2	14051355		
+p012-t250	56	5	14051355		
+p012-t250	57	2	14760870		
+p012-t250	57	5	14760870		
+p012-t250	58	2	56123479		
+p012-t250	58	5	56123479		
+p012-t250	59	2	52578231		
+p012-t250	59	5	52578231		
+p012-t250	60	2	82866339		
+p012-t250	60	5	82866339		
+p012-t250	61	2	94028242		
+p012-t250	61	5	94028242		
+p012-t250	62	2	26847180		
+p012-t250	62	5	26888722		
+p012-t250	63	2	26842178		
+p012-t250	63	5	26883720		
+p012-t250	64	5	61537000		action:p124-26 etape:lfi exercice:2023 programme:p124
+p012-t250	65	5	38963000		action:p124-26 etape:plf exercice:2024 programme:p124
+p012-t250	66	2	29378505721		
+p012-t250	66	5	29477717041		
+p012-t250	67	2	30747479735		
+p012-t250	67	5	30845369866		
+p029-t265	*	*			budget:budget-general grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p304 unite:euro
+p029-t265	*	2			titre:t2
+p029-t265	*	3			titre:t3
+p029-t265	*	4			titre:t6
+p029-t265	0	*			action:p304-11 etape:lfi exercice:2023
+p029-t265	1	*			action:p304-11 etape:plf exercice:2024
+p029-t265	2	*			action:p304-13 etape:lfi exercice:2023
+p029-t265	3	*			action:p304-13 etape:plf exercice:2024
+p029-t265	4	*			action:p304-14 etape:lfi exercice:2023
+p029-t265	5	*			action:p304-14 etape:plf exercice:2024
+p029-t265	6	*			action:p304-15 etape:lfi exercice:2023
+p029-t265	7	*			action:p304-15 etape:plf exercice:2024
+p029-t265	8	*			action:p304-16 etape:lfi exercice:2023
+p029-t265	9	*			action:p304-16 etape:plf exercice:2024
+p029-t265	10	*			action:p304-17 etape:lfi exercice:2023
+p029-t265	11	*			action:p304-17 etape:plf exercice:2024
+p029-t265	12	*			action:p304-18 etape:lfi exercice:2023
+p029-t265	13	*			action:p304-18 etape:plf exercice:2024
+p029-t265	14	*			action:p304-19 etape:lfi exercice:2023
+p029-t265	15	*			action:p304-19 etape:plf exercice:2024
+p029-t265	16	*			action:p304-21 etape:lfi exercice:2023
+p029-t265	17	*			action:p304-21 etape:plf exercice:2024
+p029-t265	18	*			action:p304-23 etape:lfi exercice:2023
+p029-t265	19	*			action:p304-23 etape:plf exercice:2024
+p029-t265	20	*			etape:lfi exercice:2023
+p029-t265	21	*			etape:plf exercice:2024
+p029-t265	0	2	0		
+p029-t265	0	3	0		
+p029-t265	0	4	12404164245		
+p029-t265	0	5	12404164245		
+p029-t265	1	2	0		
+p029-t265	1	3	0		
+p029-t265	1	4	12469827225		
+p029-t265	1	5	12469827225		
+p029-t265	2	2	0		
+p029-t265	2	3	1614029		
+p029-t265	2	4	7259997		
+p029-t265	2	5	8874026		
+p029-t265	3	2	0		
+p029-t265	3	3	1416113		
+p029-t265	3	4	16984522		
+p029-t265	3	5	18400635		
+p029-t265	4	2	0		
+p029-t265	4	3	2900000		
+p029-t265	4	4	115195855		
+p029-t265	4	5	118095855		
+p029-t265	5	2	0		
+p029-t265	5	3	2900000		
+p029-t265	5	4	139625485		
+p029-t265	5	5	142525485		
+p029-t265	6	2	1700000		
+p029-t265	6	3	2353424		
+p029-t265	6	4	1394923		
+p029-t265	6	5	5448347		
+p029-t265	7	2	3400000		
+p029-t265	7	3	2353424		
+p029-t265	7	4	1394923		
+p029-t265	7	5	7148347		
+p029-t265	8	2	0		
+p029-t265	8	3	0		
+p029-t265	8	4	825613914		
+p029-t265	8	5	825613914		
+p029-t265	9	2	0		
+p029-t265	9	3	0		
+p029-t265	9	4	857563727		
+p029-t265	9	5	857563727		
+p029-t265	10	2	0		
+p029-t265	10	3	100000		
+p029-t265	10	4	331187954		
+p029-t265	10	5	331287954		
+p029-t265	11	2	0		
+p029-t265	11	3	5496068		
+p029-t265	11	4	306271847		
+p029-t265	11	5	311767915		
+p029-t265	12	2	0		
+p029-t265	12	3	0		
+p029-t265	12	4	948834		
+p029-t265	12	5	948834		
+p029-t265	13	2	0		
+p029-t265	13	3	0		
+p029-t265	13	4	674555		
+p029-t265	13	5	674555		
+p029-t265	14	2	0		
+p029-t265	14	3	2000000		
+p029-t265	14	4	254944060		
+p029-t265	14	5	256944060		
+p029-t265	15	2	0		
+p029-t265	15	3	0		
+p029-t265	15	4	0		
+p029-t265	15	5	0		
+p029-t265	16	2	0		
+p029-t265	16	3	0		
+p029-t265	16	4	36000000		
+p029-t265	16	5	36000000		
+p029-t265	17	2	0		
+p029-t265	17	3	0		
+p029-t265	17	4	36000000		
+p029-t265	17	5	36000000		
+p029-t265	18	2	0		
+p029-t265	18	3	0		
+p029-t265	18	4	0		
+p029-t265	18	5	0		
+p029-t265	19	2	0		
+p029-t265	19	3	0		
+p029-t265	19	4	190710000		
+p029-t265	19	5	190710000		
+p029-t265	20	2	1700000		
+p029-t265	20	3	8967453		
+p029-t265	20	4	13976709782		
+p029-t265	20	5	13987377235		
+p029-t265	21	2	3400000		
+p029-t265	21	3	12165605		
+p029-t265	21	4	14019052284		
+p029-t265	21	5	14034617889		
+p029-t594	*	*			budget:budget-general grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p304 unite:euro
+p029-t594	*	2			titre:t2
+p029-t594	*	3			titre:t3
+p029-t594	*	4			titre:t6
+p029-t594	0	*			action:p304-11 etape:lfi exercice:2023
+p029-t594	1	*			action:p304-11 etape:plf exercice:2024
+p029-t594	2	*			action:p304-13 etape:lfi exercice:2023
+p029-t594	3	*			action:p304-13 etape:plf exercice:2024
+p029-t594	4	*			action:p304-14 etape:lfi exercice:2023
+p029-t594	5	*			action:p304-14 etape:plf exercice:2024
+p029-t594	6	*			action:p304-15 etape:lfi exercice:2023
+p029-t594	7	*			action:p304-15 etape:plf exercice:2024
+p029-t594	8	*			action:p304-16 etape:lfi exercice:2023
+p029-t594	9	*			action:p304-16 etape:plf exercice:2024
+p029-t594	10	*			action:p304-17 etape:lfi exercice:2023
+p029-t594	11	*			action:p304-17 etape:plf exercice:2024
+p029-t594	12	*			action:p304-18 etape:lfi exercice:2023
+p029-t594	13	*			action:p304-18 etape:plf exercice:2024
+p029-t594	14	*			action:p304-19 etape:lfi exercice:2023
+p029-t594	15	*			action:p304-19 etape:plf exercice:2024
+p029-t594	16	*			action:p304-21 etape:lfi exercice:2023
+p029-t594	17	*			action:p304-21 etape:plf exercice:2024
+p029-t594	18	*			action:p304-23 etape:lfi exercice:2023
+p029-t594	19	*			action:p304-23 etape:plf exercice:2024
+p029-t594	20	*			etape:lfi exercice:2023
+p029-t594	21	*			etape:plf exercice:2024
+p029-t594	0	2	0		
+p029-t594	0	3	0		
+p029-t594	0	4	12404164245		
+p029-t594	0	5	12404164245		
+p029-t594	1	2	0		
+p029-t594	1	3	0		
+p029-t594	1	4	12470988559		
+p029-t594	1	5	12470988559		
+p029-t594	2	2	0		
+p029-t594	2	3	1614029		
+p029-t594	2	4	7259997		
+p029-t594	2	5	8874026		
+p029-t594	3	2	0		
+p029-t594	3	3	1416113		
+p029-t594	3	4	16984522		
+p029-t594	3	5	18400635		
+p029-t594	4	2	0		
+p029-t594	4	3	2900000		
+p029-t594	4	4	115195855		
+p029-t594	4	5	118095855		
+p029-t594	5	2	0		
+p029-t594	5	3	2900000		
+p029-t594	5	4	139625485		
+p029-t594	5	5	142525485		
+p029-t594	6	2	1700000		
+p029-t594	6	3	2353424		
+p029-t594	6	4	1394923		
+p029-t594	6	5	5448347		
+p029-t594	7	2	3400000		
+p029-t594	7	3	2353424		
+p029-t594	7	4	1394923		
+p029-t594	7	5	7148347		
+p029-t594	8	2	0		
+p029-t594	8	3	0		
+p029-t594	8	4	825613914		
+p029-t594	8	5	825613914		
+p029-t594	9	2	0		
+p029-t594	9	3	0		
+p029-t594	9	4	857563727		
+p029-t594	9	5	857563727		
+p029-t594	10	2	0		
+p029-t594	10	3	100000		
+p029-t594	10	4	331187954		
+p029-t594	10	5	331287954		
+p029-t594	11	2	0		
+p029-t594	11	3	5496068		
+p029-t594	11	4	306271847		
+p029-t594	11	5	311767915		
+p029-t594	12	2	0		
+p029-t594	12	3	0		
+p029-t594	12	4	948834		
+p029-t594	12	5	948834		
+p029-t594	13	2	0		
+p029-t594	13	3	0		
+p029-t594	13	4	674555		
+p029-t594	13	5	674555		
+p029-t594	14	2	0		
+p029-t594	14	3	2000000		
+p029-t594	14	4	254944060		
+p029-t594	14	5	256944060		
+p029-t594	15	2	0		
+p029-t594	15	3	0		
+p029-t594	15	4	0		
+p029-t594	15	5	0		
+p029-t594	16	2	0		
+p029-t594	16	3	0		
+p029-t594	16	4	36000000		
+p029-t594	16	5	36000000		
+p029-t594	17	2	0		
+p029-t594	17	3	0		
+p029-t594	17	4	36000000		
+p029-t594	17	5	36000000		
+p029-t594	18	2	0		
+p029-t594	18	3	0		
+p029-t594	18	4	0		
+p029-t594	18	5	0		
+p029-t594	19	2	0		
+p029-t594	19	3	0		
+p029-t594	19	4	190710000		
+p029-t594	19	5	190710000		
+p029-t594	20	2	1700000		
+p029-t594	20	3	8967453		
+p029-t594	20	4	13976709782		
+p029-t594	20	5	13987377235		
+p029-t594	21	2	3400000		
+p029-t594	21	3	12165605		
+p029-t594	21	4	14020213618		
+p029-t594	21	5	14035779223		
+p035-t261	*	*			budget:budget-general etape:plf exercice:2024 mission:solidarite-insertion-et-egalite-des-chances programme:p304 unite:euro
+p035-t261	*	1			grandeur:ae titre:t2
+p035-t261	*	2			grandeur:ae titre:hors-t2
+p035-t261	*	3			grandeur:ae
+p035-t261	*	4			grandeur:cp titre:t2
+p035-t261	*	5			grandeur:cp titre:hors-t2
+p035-t261	*	6			grandeur:cp
+p035-t261	0	*			action:p304-11
+p035-t261	1	*			action:p304-13
+p035-t261	2	*			action:p304-14
+p035-t261	3	*			action:p304-15
+p035-t261	4	*			action:p304-16
+p035-t261	5	*			action:p304-17
+p035-t261	6	*			action:p304-18
+p035-t261	7	*			action:p304-19
+p035-t261	8	*			action:p304-21
+p035-t261	9	*			action:p304-22
+p035-t261	10	*			action:p304-23
+p035-t261	0	1	0		
+p035-t261	0	2	12469827225		
+p035-t261	0	3	12469827225		
+p035-t261	0	4	0		
+p035-t261	0	5	12470988559		
+p035-t261	0	6	12470988559		
+p035-t261	1	1	0		
+p035-t261	1	2	18400635		
+p035-t261	1	3	18400635		
+p035-t261	1	4	0		
+p035-t261	1	5	18400635		
+p035-t261	1	6	18400635		
+p035-t261	2	1	0		
+p035-t261	2	2	142525485		
+p035-t261	2	3	142525485		
+p035-t261	2	4	0		
+p035-t261	2	5	142525485		
+p035-t261	2	6	142525485		
+p035-t261	3	1	3400000		
+p035-t261	3	2	3748347		
+p035-t261	3	3	7148347		
+p035-t261	3	4	3400000		
+p035-t261	3	5	3748347		
+p035-t261	3	6	7148347		
+p035-t261	4	1	0		
+p035-t261	4	2	857563727		
+p035-t261	4	3	857563727		
+p035-t261	4	4	0		
+p035-t261	4	5	857563727		
+p035-t261	4	6	857563727		
+p035-t261	5	1	0		
+p035-t261	5	2	311767915		
+p035-t261	5	3	311767915		
+p035-t261	5	4	0		
+p035-t261	5	5	311767915		
+p035-t261	5	6	311767915		
+p035-t261	6	1	0		
+p035-t261	6	2	674555		
+p035-t261	6	3	674555		
+p035-t261	6	4	0		
+p035-t261	6	5	674555		
+p035-t261	6	6	674555		
+p035-t261	7	1	0		
+p035-t261	7	2	0		
+p035-t261	7	3	0		
+p035-t261	7	4	0		
+p035-t261	7	5	0		
+p035-t261	7	6	0		
+p035-t261	8	1	0		
+p035-t261	8	2	36000000		
+p035-t261	8	3	36000000		
+p035-t261	8	4	0		
+p035-t261	8	5	36000000		
+p035-t261	8	6	36000000		
+p035-t261	9	1	0		
+p035-t261	9	2	0		
+p035-t261	9	3	0		
+p035-t261	9	4	0		
+p035-t261	9	5	0		
+p035-t261	9	6	0		
+p035-t261	10	1	0		
+p035-t261	10	2	190710000		
+p035-t261	10	3	190710000		
+p035-t261	10	4	0		
+p035-t261	10	5	190710000		
+p035-t261	10	6	190710000		
+p035-t261	11	1	3400000		
+p035-t261	11	2	14031217889		
+p035-t261	11	3	14034617889		
+p035-t261	11	4	3400000		
+p035-t261	11	5	14032379223		
+p035-t261	11	6	14035779223		
+p074-t265	*	*			budget:budget-general grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p157 unite:euro
+p074-t265	*	2			titre:t3
+p074-t265	*	3			titre:t6
+p074-t265	0	*			action:p157-12 etape:lfi exercice:2023
+p074-t265	1	*			action:p157-12 etape:plf exercice:2024
+p074-t265	2	*			action:p157-13 etape:lfi exercice:2023
+p074-t265	3	*			action:p157-13 etape:plf exercice:2024
+p074-t265	4	*			etape:lfi exercice:2023
+p074-t265	5	*			etape:plf exercice:2024
+p074-t265	0	2	0		
+p074-t265	0	3	14039750347		
+p074-t265	0	4	14039750347		
+p074-t265	1	2	0		
+p074-t265	1	3	15316997783		
+p074-t265	1	4	15316997783		
+p074-t265	2	2	977394		
+p074-t265	2	3	44443687		
+p074-t265	2	4	45421081		
+p074-t265	3	2	999329		
+p074-t265	3	3	63769915		
+p074-t265	3	4	64769244		
+p074-t265	4	2	977394		
+p074-t265	4	3	14084194034		
+p074-t265	4	4	14085171428		
+p074-t265	5	2	999329		
+p074-t265	5	3	15380767698		
+p074-t265	5	4	15381767027		
+p074-t422	*	*			budget:budget-general grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p157 unite:euro
+p074-t422	*	2			titre:t3
+p074-t422	*	3			titre:t6
+p074-t422	0	*			action:p157-12 etape:lfi exercice:2023
+p074-t422	1	*			action:p157-12 etape:plf exercice:2024
+p074-t422	2	*			action:p157-13 etape:lfi exercice:2023
+p074-t422	3	*			action:p157-13 etape:plf exercice:2024
+p074-t422	4	*			etape:lfi exercice:2023
+p074-t422	5	*			etape:plf exercice:2024
+p074-t422	0	2	0		
+p074-t422	0	3	14039750347		
+p074-t422	0	4	14039750347		
+p074-t422	1	2	0		
+p074-t422	1	3	15316997783		
+p074-t422	1	4	15316997783		
+p074-t422	2	2	977394		
+p074-t422	2	3	45740137		
+p074-t422	2	4	46717531		
+p074-t422	3	2	999329		
+p074-t422	3	3	63769915		
+p074-t422	3	4	64769244		
+p074-t422	4	2	977394		
+p074-t422	4	3	14085490484		
+p074-t422	4	4	14086467878		
+p074-t422	5	2	999329		
+p074-t422	5	3	15380767698		
+p074-t422	5	4	15381767027		
+p080-t261	*	*			budget:budget-general etape:plf exercice:2024 mission:solidarite-insertion-et-egalite-des-chances programme:p157 unite:euro
+p080-t261	*	1			grandeur:ae titre:t2
+p080-t261	*	2			grandeur:ae titre:hors-t2
+p080-t261	*	3			grandeur:ae
+p080-t261	*	4			grandeur:cp titre:t2
+p080-t261	*	5			grandeur:cp titre:hors-t2
+p080-t261	*	6			grandeur:cp
+p080-t261	0	*			action:p157-12
+p080-t261	1	*			action:p157-13
+p080-t261	0	1	0		
+p080-t261	0	2	15316997783		
+p080-t261	0	3	15316997783		
+p080-t261	0	4	0		
+p080-t261	0	5	15316997783		
+p080-t261	0	6	15316997783		
+p080-t261	1	1	0		
+p080-t261	1	2	64769244		
+p080-t261	1	3	64769244		
+p080-t261	1	4	0		
+p080-t261	1	5	64769244		
+p080-t261	1	6	64769244		
+p080-t261	2	1	0		
+p080-t261	2	2	15381767027		
+p080-t261	2	3	15381767027		
+p080-t261	2	4	0		
+p080-t261	2	5	15381767027		
+p080-t261	2	6	15381767027		
+p106-t265	*	*			budget:budget-general grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p137 unite:euro
+p106-t265	*	2			titre:t3
+p106-t265	*	3			titre:t6
+p106-t265	0	*			action:p137-23 etape:lfi exercice:2023
+p106-t265	1	*			action:p137-23 etape:plf exercice:2024
+p106-t265	2	*			action:p137-24 etape:lfi exercice:2023
+p106-t265	3	*			action:p137-24 etape:plf exercice:2024
+p106-t265	4	*			action:p137-25 etape:lfi exercice:2023
+p106-t265	5	*			action:p137-25 etape:plf exercice:2024
+p106-t265	6	*			action:p137-26 etape:lfi exercice:2023
+p106-t265	7	*			action:p137-26 etape:plf exercice:2024
+p106-t265	8	*			etape:lfi exercice:2023
+p106-t265	9	*			etape:plf exercice:2024
+p106-t265	0	2	1534357		
+p106-t265	0	3	0		
+p106-t265	0	4	1534357		
+p106-t265	1	2	884357		
+p106-t265	1	3	0		
+p106-t265	1	4	884357		
+p106-t265	2	2	0		
+p106-t265	2	3	25439272		
+p106-t265	2	4	25439272		
+p106-t265	3	2	0		
+p106-t265	3	3	24019421		
+p106-t265	3	4	24019421		
+p106-t265	4	2	0		
+p106-t265	4	3	35184337		
+p106-t265	4	4	35184337		
+p106-t265	5	2	0		
+p106-t265	5	3	38076357		
+p106-t265	5	4	38076357		
+p106-t265	6	2	0		
+p106-t265	6	3	0		
+p106-t265	6	4	0		
+p106-t265	7	2	0		
+p106-t265	7	3	13028547		
+p106-t265	7	4	13028547		
+p106-t265	8	2	1534357		
+p106-t265	8	3	60623609		
+p106-t265	8	4	62157966		
+p106-t265	9	2	884357		
+p106-t265	9	3	75124325		
+p106-t265	9	4	76008682		
+p106-t465	*	*			budget:budget-general grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p137 unite:euro
+p106-t465	*	2			titre:t3
+p106-t465	*	3			titre:t6
+p106-t465	0	*			action:p137-23 etape:lfi exercice:2023
+p106-t465	1	*			action:p137-23 etape:plf exercice:2024
+p106-t465	2	*			action:p137-24 etape:lfi exercice:2023
+p106-t465	3	*			action:p137-24 etape:plf exercice:2024
+p106-t465	4	*			action:p137-25 etape:lfi exercice:2023
+p106-t465	5	*			action:p137-25 etape:plf exercice:2024
+p106-t465	6	*			action:p137-26 etape:lfi exercice:2023
+p106-t465	7	*			action:p137-26 etape:plf exercice:2024
+p106-t465	8	*			etape:lfi exercice:2023
+p106-t465	9	*			etape:plf exercice:2024
+p106-t465	0	2	1534357		
+p106-t465	0	3	0		
+p106-t465	0	4	1534357		
+p106-t465	1	2	884357		
+p106-t465	1	3	0		
+p106-t465	1	4	884357		
+p106-t465	2	2	0		
+p106-t465	2	3	25439272		
+p106-t465	2	4	25439272		
+p106-t465	3	2	0		
+p106-t465	3	3	24019421		
+p106-t465	3	4	24019421		
+p106-t465	4	2	0		
+p106-t465	4	3	38405159		
+p106-t465	4	4	38405159		
+p106-t465	5	2	0		
+p106-t465	5	3	38076357		
+p106-t465	5	4	38076357		
+p106-t465	6	2	0		
+p106-t465	6	3	0		
+p106-t465	6	4	0		
+p106-t465	7	2	0		
+p106-t465	7	3	13028547		
+p106-t465	7	4	13028547		
+p106-t465	8	2	1534357		
+p106-t465	8	3	63844431		
+p106-t465	8	4	65378788		
+p106-t465	9	2	884357		
+p106-t465	9	3	75124325		
+p106-t465	9	4	76008682		
+p109-t261	*	*			budget:budget-general etape:plf exercice:2024 mission:solidarite-insertion-et-egalite-des-chances programme:p137 unite:euro
+p109-t261	*	1			grandeur:ae titre:t2
+p109-t261	*	2			grandeur:ae titre:hors-t2
+p109-t261	*	3			grandeur:ae
+p109-t261	*	4			grandeur:cp titre:t2
+p109-t261	*	5			grandeur:cp titre:hors-t2
+p109-t261	*	6			grandeur:cp
+p109-t261	0	*			action:p137-23
+p109-t261	1	*			action:p137-24
+p109-t261	2	*			action:p137-25
+p109-t261	3	*			action:p137-26
+p109-t261	0	1	0		
+p109-t261	0	2	884357		
+p109-t261	0	3	884357		
+p109-t261	0	4	0		
+p109-t261	0	5	884357		
+p109-t261	0	6	884357		
+p109-t261	1	1	0		
+p109-t261	1	2	24019421		
+p109-t261	1	3	24019421		
+p109-t261	1	4	0		
+p109-t261	1	5	24019421		
+p109-t261	1	6	24019421		
+p109-t261	2	1	0		
+p109-t261	2	2	38076357		
+p109-t261	2	3	38076357		
+p109-t261	2	4	0		
+p109-t261	2	5	38076357		
+p109-t261	2	6	38076357		
+p109-t261	3	1	0		
+p109-t261	3	2	13028547		
+p109-t261	3	3	13028547		
+p109-t261	3	4	0		
+p109-t261	3	5	13028547		
+p109-t261	3	6	13028547		
+p109-t261	4	1	0		
+p109-t261	4	2	76008682		
+p109-t261	4	3	76008682		
+p109-t261	4	4	0		
+p109-t261	4	5	76008682		
+p109-t261	4	6	76008682		
+p131-t265	*	*			budget:budget-general grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p124 unite:euro
+p131-t265	*	2			titre:t2
+p131-t265	*	3			titre:t3
+p131-t265	*	4			titre:t5
+p131-t265	*	5			titre:t6
+p131-t265	0	*			action:p124-10 etape:lfi exercice:2023
+p131-t265	1	*			action:p124-10 etape:plf exercice:2024
+p131-t265	2	*			action:p124-11 etape:lfi exercice:2023
+p131-t265	3	*			action:p124-11 etape:plf exercice:2024
+p131-t265	4	*			action:p124-12 etape:lfi exercice:2023
+p131-t265	5	*			action:p124-12 etape:plf exercice:2024
+p131-t265	6	*			action:p124-14 etape:lfi exercice:2023
+p131-t265	7	*			action:p124-14 etape:plf exercice:2024
+p131-t265	8	*			action:p124-15 etape:lfi exercice:2023
+p131-t265	9	*			action:p124-15 etape:plf exercice:2024
+p131-t265	10	*			action:p124-16 etape:lfi exercice:2023
+p131-t265	11	*			action:p124-16 etape:plf exercice:2024
+p131-t265	12	*			action:p124-17 etape:lfi exercice:2023
+p131-t265	13	*			action:p124-17 etape:plf exercice:2024
+p131-t265	14	*			action:p124-18 etape:lfi exercice:2023
+p131-t265	15	*			action:p124-18 etape:plf exercice:2024
+p131-t265	16	*			action:p124-20 etape:lfi exercice:2023
+p131-t265	17	*			action:p124-20 etape:plf exercice:2024
+p131-t265	18	*			action:p124-21 etape:lfi exercice:2023
+p131-t265	19	*			action:p124-21 etape:plf exercice:2024
+p131-t265	20	*			action:p124-22 etape:lfi exercice:2023
+p131-t265	21	*			action:p124-22 etape:plf exercice:2024
+p131-t265	22	*			action:p124-23 etape:lfi exercice:2023
+p131-t265	23	*			action:p124-23 etape:plf exercice:2024
+p131-t265	24	*			action:p124-26 etape:lfi exercice:2023
+p131-t265	25	*			action:p124-26 etape:plf exercice:2024
+p131-t265	26	*			etape:lfi exercice:2023
+p131-t265	27	*			etape:plf exercice:2024
+p131-t265	0	2	0		
+p131-t265	0	3	16951404		
+p131-t265	0	4	0		
+p131-t265	0	5	0		
+p131-t265	0	6	16951404		
+p131-t265	1	2	0		
+p131-t265	1	3	14366736		
+p131-t265	1	4	0		
+p131-t265	1	5	0		
+p131-t265	1	6	14366736		
+p131-t265	2	2	0		
+p131-t265	2	3	63285701		
+p131-t265	2	4	0		
+p131-t265	2	5	1362000		
+p131-t265	2	6	64647701		
+p131-t265	3	2	0		
+p131-t265	3	3	63911291		
+p131-t265	3	4	0		
+p131-t265	3	5	1362000		
+p131-t265	3	6	65273291		
+p131-t265	4	2	0		
+p131-t265	4	3	49211051		
+p131-t265	4	4	13364583		
+p131-t265	4	5	0		
+p131-t265	4	6	62575634		
+p131-t265	5	2	0		
+p131-t265	5	3	38329610		
+p131-t265	5	4	3568421		
+p131-t265	5	5	0		
+p131-t265	5	6	41898031		
+p131-t265	6	2	0		
+p131-t265	6	3	9835098		
+p131-t265	6	4	0		
+p131-t265	6	5	0		
+p131-t265	6	6	9835098		
+p131-t265	7	2	0		
+p131-t265	7	3	12585444		
+p131-t265	7	4	0		
+p131-t265	7	5	0		
+p131-t265	7	6	12585444		
+p131-t265	8	2	0		
+p131-t265	8	3	290793		
+p131-t265	8	4	0		
+p131-t265	8	5	3600000		
+p131-t265	8	6	3890793		
+p131-t265	9	2	0		
+p131-t265	9	3	290793		
+p131-t265	9	4	0		
+p131-t265	9	5	3600000		
+p131-t265	9	6	3890793		
+p131-t265	10	2	0		
+p131-t265	10	3	10473151		
+p131-t265	10	4	0		
+p131-t265	10	5	1500000		
+p131-t265	10	6	11973151		
+p131-t265	11	2	0		
+p131-t265	11	3	10473151		
+p131-t265	11	4	0		
+p131-t265	11	5	1500000		
+p131-t265	11	6	11973151		
+p131-t265	12	2	0		
+p131-t265	12	3	615375779		
+p131-t265	12	4	8780667		
+p131-t265	12	5	0		
+p131-t265	12	6	624156446		
+p131-t265	13	2	0		
+p131-t265	13	3	621781144		
+p131-t265	13	4	8439172		
+p131-t265	13	5	0		
+p131-t265	13	6	630220316		
+p131-t265	14	2	269880512		
+p131-t265	14	3	0		
+p131-t265	14	4	0		
+p131-t265	14	5	0		
+p131-t265	14	6	269880512		
+p131-t265	15	2	286668854		
+p131-t265	15	3	0		
+p131-t265	15	4	0		
+p131-t265	15	5	0		
+p131-t265	15	6	286668854		
+p131-t265	16	2	14051355		
+p131-t265	16	3	0		
+p131-t265	16	4	0		
+p131-t265	16	5	0		
+p131-t265	16	6	14051355		
+p131-t265	17	2	14760870		
+p131-t265	17	3	0		
+p131-t265	17	4	0		
+p131-t265	17	5	0		
+p131-t265	17	6	14760870		
+p131-t265	18	2	56123479		
+p131-t265	18	3	0		
+p131-t265	18	4	0		
+p131-t265	18	5	0		
+p131-t265	18	6	56123479		
+p131-t265	19	2	52578231		
+p131-t265	19	3	0		
+p131-t265	19	4	0		
+p131-t265	19	5	0		
+p131-t265	19	6	52578231		
+p131-t265	20	2	82866339		
+p131-t265	20	3	0		
+p131-t265	20	4	0		
+p131-t265	20	5	0		
+p131-t265	20	6	82866339		
+p131-t265	21	2	94028242		
+p131-t265	21	3	0		
+p131-t265	21	4	0		
+p131-t265	21	5	0		
+p131-t265	21	6	94028242		
+p131-t265	22	2	0		
+p131-t265	22	3	26847180		
+p131-t265	22	4	0		
+p131-t265	22	5	0		
+p131-t265	22	6	26847180		
+p131-t265	23	2	0		
+p131-t265	23	3	26842178		
+p131-t265	23	4	0		
+p131-t265	23	5	0		
+p131-t265	23	6	26842178		
+p131-t265	24	2	0		
+p131-t265	24	3	0		
+p131-t265	24	4	0		
+p131-t265	24	5	0		
+p131-t265	24	6	0		
+p131-t265	25	2	0		
+p131-t265	25	3	0		
+p131-t265	25	4	0		
+p131-t265	25	5	0		
+p131-t265	25	6	0		
+p131-t265	26	2	422921685		
+p131-t265	26	3	792270157		
+p131-t265	26	4	22145250		
+p131-t265	26	5	6462000		
+p131-t265	26	6	1243799092		
+p131-t265	27	2	448036197		
+p131-t265	27	3	788580347		
+p131-t265	27	4	12007593		
+p131-t265	27	5	6462000		
+p131-t265	27	6	1255086137		
+p131-t667	*	*			budget:budget-general grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p124 unite:euro
+p131-t667	*	2			titre:t2
+p131-t667	*	3			titre:t3
+p131-t667	*	4			titre:t5
+p131-t667	*	5			titre:t6
+p131-t667	0	*			action:p124-10 etape:lfi exercice:2023
+p131-t667	1	*			action:p124-10 etape:plf exercice:2024
+p131-t667	2	*			action:p124-11 etape:lfi exercice:2023
+p131-t667	3	*			action:p124-11 etape:plf exercice:2024
+p131-t667	4	*			action:p124-12 etape:lfi exercice:2023
+p131-t667	5	*			action:p124-12 etape:plf exercice:2024
+p131-t667	6	*			action:p124-14 etape:lfi exercice:2023
+p131-t667	7	*			action:p124-14 etape:plf exercice:2024
+p131-t667	8	*			action:p124-15 etape:lfi exercice:2023
+p131-t667	9	*			action:p124-15 etape:plf exercice:2024
+p131-t667	10	*			action:p124-16 etape:lfi exercice:2023
+p131-t667	11	*			action:p124-16 etape:plf exercice:2024
+p131-t667	12	*			action:p124-17 etape:lfi exercice:2023
+p131-t667	13	*			action:p124-17 etape:plf exercice:2024
+p131-t667	14	*			action:p124-18 etape:lfi exercice:2023
+p131-t667	15	*			action:p124-18 etape:plf exercice:2024
+p131-t667	16	*			action:p124-20 etape:lfi exercice:2023
+p131-t667	17	*			action:p124-20 etape:plf exercice:2024
+p131-t667	18	*			action:p124-21 etape:lfi exercice:2023
+p131-t667	19	*			action:p124-21 etape:plf exercice:2024
+p131-t667	20	*			action:p124-22 etape:lfi exercice:2023
+p131-t667	21	*			action:p124-22 etape:plf exercice:2024
+p131-t667	22	*			action:p124-23 etape:lfi exercice:2023
+p131-t667	23	*			action:p124-23 etape:plf exercice:2024
+p131-t667	24	*			action:p124-26 etape:lfi exercice:2023
+p131-t667	25	*			action:p124-26 etape:plf exercice:2024
+p131-t667	26	*			etape:lfi exercice:2023
+p131-t667	27	*			etape:plf exercice:2024
+p131-t667	0	2	0		
+p131-t667	0	3	17650728		
+p131-t667	0	4	0		
+p131-t667	0	5	0		
+p131-t667	0	6	17650728		
+p131-t667	1	2	0		
+p131-t667	1	3	14566060		
+p131-t667	1	4	0		
+p131-t667	1	5	0		
+p131-t667	1	6	14566060		
+p131-t667	2	2	0		
+p131-t667	2	3	63256379		
+p131-t667	2	4	0		
+p131-t667	2	5	1362000		
+p131-t667	2	6	64618379		
+p131-t667	3	2	0		
+p131-t667	3	3	62826235		
+p131-t667	3	4	0		
+p131-t667	3	5	1362000		
+p131-t667	3	6	64188235		
+p131-t667	4	2	0		
+p131-t667	4	3	61243229		
+p131-t667	4	4	34510417		
+p131-t667	4	5	0		
+p131-t667	4	6	95753646		
+p131-t667	5	2	0		
+p131-t667	5	3	65545789		
+p131-t667	5	4	35694737		
+p131-t667	5	5	0		
+p131-t667	5	6	101240526		
+p131-t667	6	2	0		
+p131-t667	6	3	9835098		
+p131-t667	6	4	0		
+p131-t667	6	5	0		
+p131-t667	6	6	9835098		
+p131-t667	7	2	0		
+p131-t667	7	3	12585444		
+p131-t667	7	4	0		
+p131-t667	7	5	0		
+p131-t667	7	6	12585444		
+p131-t667	8	2	0		
+p131-t667	8	3	289956		
+p131-t667	8	4	0		
+p131-t667	8	5	3600000		
+p131-t667	8	6	3889956		
+p131-t667	9	2	0		
+p131-t667	9	3	289956		
+p131-t667	9	4	0		
+p131-t667	9	5	3600000		
+p131-t667	9	6	3889956		
+p131-t667	10	2	0		
+p131-t667	10	3	10141480		
+p131-t667	10	4	0		
+p131-t667	10	5	1100000		
+p131-t667	10	6	11241480		
+p131-t667	11	2	0		
+p131-t667	11	3	10141480		
+p131-t667	11	4	0		
+p131-t667	11	5	1100000		
+p131-t667	11	6	11241480		
+p131-t667	12	2	0		
+p131-t667	12	3	615375779		
+p131-t667	12	4	8780667		
+p131-t667	12	5	0		
+p131-t667	12	6	624156446		
+p131-t667	13	2	0		
+p131-t667	13	3	621781144		
+p131-t667	13	4	8439172		
+p131-t667	13	5	0		
+p131-t667	13	6	630220316		
+p131-t667	14	2	269880512		
+p131-t667	14	3	0		
+p131-t667	14	4	0		
+p131-t667	14	5	0		
+p131-t667	14	6	269880512		
+p131-t667	15	2	286668854		
+p131-t667	15	3	0		
+p131-t667	15	4	0		
+p131-t667	15	5	0		
+p131-t667	15	6	286668854		
+p131-t667	16	2	14051355		
+p131-t667	16	3	0		
+p131-t667	16	4	0		
+p131-t667	16	5	0		
+p131-t667	16	6	14051355		
+p131-t667	17	2	14760870		
+p131-t667	17	3	0		
+p131-t667	17	4	0		
+p131-t667	17	5	0		
+p131-t667	17	6	14760870		
+p131-t667	18	2	56123479		
+p131-t667	18	3	0		
+p131-t667	18	4	0		
+p131-t667	18	5	0		
+p131-t667	18	6	56123479		
+p131-t667	19	2	52578231		
+p131-t667	19	3	0		
+p131-t667	19	4	0		
+p131-t667	19	5	0		
+p131-t667	19	6	52578231		
+p131-t667	20	2	82866339		
+p131-t667	20	3	0		
+p131-t667	20	4	0		
+p131-t667	20	5	0		
+p131-t667	20	6	82866339		
+p131-t667	21	2	94028242		
+p131-t667	21	3	0		
+p131-t667	21	4	0		
+p131-t667	21	5	0		
+p131-t667	21	6	94028242		
+p131-t667	22	2	0		
+p131-t667	22	3	26888722		
+p131-t667	22	4	0		
+p131-t667	22	5	0		
+p131-t667	22	6	26888722		
+p131-t667	23	2	0		
+p131-t667	23	3	26883720		
+p131-t667	23	4	0		
+p131-t667	23	5	0		
+p131-t667	23	6	26883720		
+p131-t667	24	2	0		
+p131-t667	24	3	0		
+p131-t667	24	4	0		
+p131-t667	24	5	61537000		
+p131-t667	24	6	61537000		
+p131-t667	25	2	0		
+p131-t667	25	3	0		
+p131-t667	25	4	0		
+p131-t667	25	5	38963000		
+p131-t667	25	6	38963000		
+p131-t667	26	2	422921685		
+p131-t667	26	3	804681371		
+p131-t667	26	4	43291084		
+p131-t667	26	5	67599000		
+p131-t667	26	6	1338493140		
+p131-t667	27	2	448036197		
+p131-t667	27	3	814619828		
+p131-t667	27	4	44133909		
+p131-t667	27	5	45025000		
+p131-t667	27	6	1351814934		
+p134-t261	*	*			budget:budget-general etape:plf exercice:2024 mission:solidarite-insertion-et-egalite-des-chances programme:p124 unite:euro
+p134-t261	*	1			grandeur:ae titre:t2
+p134-t261	*	2			grandeur:ae titre:hors-t2
+p134-t261	*	3			grandeur:ae
+p134-t261	*	4			grandeur:cp titre:t2
+p134-t261	*	5			grandeur:cp titre:hors-t2
+p134-t261	*	6			grandeur:cp
+p134-t261	0	*			action:p124-10
+p134-t261	1	*			action:p124-11
+p134-t261	2	*			action:p124-12
+p134-t261	3	*			action:p124-14
+p134-t261	4	*			action:p124-15
+p134-t261	5	*			action:p124-16
+p134-t261	6	*			action:p124-17
+p134-t261	7	*			action:p124-18
+p134-t261	8	*			action:p124-20
+p134-t261	9	*			action:p124-21
+p134-t261	10	*			action:p124-22
+p134-t261	11	*			action:p124-23
+p134-t261	12	*			action:p124-26
+p134-t261	0	1	0		
+p134-t261	0	2	14366736		
+p134-t261	0	3	14366736		
+p134-t261	0	4	0		
+p134-t261	0	5	14566060		
+p134-t261	0	6	14566060		
+p134-t261	1	1	0		
+p134-t261	1	2	65273291		
+p134-t261	1	3	65273291		
+p134-t261	1	4	0		
+p134-t261	1	5	64188235		
+p134-t261	1	6	64188235		
+p134-t261	2	1	0		
+p134-t261	2	2	41898031		
+p134-t261	2	3	41898031		
+p134-t261	2	4	0		
+p134-t261	2	5	101240526		
+p134-t261	2	6	101240526		
+p134-t261	3	1	0		
+p134-t261	3	2	12585444		
+p134-t261	3	3	12585444		
+p134-t261	3	4	0		
+p134-t261	3	5	12585444		
+p134-t261	3	6	12585444		
+p134-t261	4	1	0		
+p134-t261	4	2	3890793		
+p134-t261	4	3	3890793		
+p134-t261	4	4	0		
+p134-t261	4	5	3889956		
+p134-t261	4	6	3889956		
+p134-t261	5	1	0		
+p134-t261	5	2	11973151		
+p134-t261	5	3	11973151		
+p134-t261	5	4	0		
+p134-t261	5	5	11241480		
+p134-t261	5	6	11241480		
+p134-t261	6	1	0		
+p134-t261	6	2	630220316		
+p134-t261	6	3	630220316		
+p134-t261	6	4	0		
+p134-t261	6	5	630220316		
+p134-t261	6	6	630220316		
+p134-t261	7	1	286668854		
+p134-t261	7	2	0		
+p134-t261	7	3	286668854		
+p134-t261	7	4	286668854		
+p134-t261	7	5	0		
+p134-t261	7	6	286668854		
+p134-t261	8	1	14760870		
+p134-t261	8	2	0		
+p134-t261	8	3	14760870		
+p134-t261	8	4	14760870		
+p134-t261	8	5	0		
+p134-t261	8	6	14760870		
+p134-t261	9	1	52578231		
+p134-t261	9	2	0		
+p134-t261	9	3	52578231		
+p134-t261	9	4	52578231		
+p134-t261	9	5	0		
+p134-t261	9	6	52578231		
+p134-t261	10	1	94028242		
+p134-t261	10	2	0		
+p134-t261	10	3	94028242		
+p134-t261	10	4	94028242		
+p134-t261	10	5	0		
+p134-t261	10	6	94028242		
+p134-t261	11	1	0		
+p134-t261	11	2	26842178		
+p134-t261	11	3	26842178		
+p134-t261	11	4	0		
+p134-t261	11	5	26883720		
+p134-t261	11	6	26883720		
+p134-t261	12	1	0		
+p134-t261	12	2	0		
+p134-t261	12	3	0		
+p134-t261	12	4	0		
+p134-t261	12	5	38963000		
+p134-t261	12	6	38963000		
+p134-t261	13	1	448036197		
+p134-t261	13	2	807049940		
+p134-t261	13	3	1255086137		
+p134-t261	13	4	448036197		
+p134-t261	13	5	903778737		
+p134-t261	13	6	1351814934		

@@ -1,277 +1,378 @@
 tableau	rangee	colonne	valeur	facteur	tags
-p013-t239	0	2	357000000		budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:financement-des-aides-aux-collectivites-pour-l-electrification-rurale programme:p793 unite:euro
-p013-t239	0	5	357000000		budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:financement-des-aides-aux-collectivites-pour-l-electrification-rurale programme:p793 unite:euro
-p013-t239	1	2	357000000		budget:budget-general etape:plf exercice:2025 grandeur:ae mission:financement-des-aides-aux-collectivites-pour-l-electrification-rurale programme:p793 unite:euro
-p013-t239	1	5	357000000		budget:budget-general etape:plf exercice:2025 grandeur:cp mission:financement-des-aides-aux-collectivites-pour-l-electrification-rurale programme:p793 unite:euro
-p013-t239	2	2	181000000		action:p793-03 budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:financement-des-aides-aux-collectivites-pour-l-electrification-rurale programme:p793 unite:euro
-p013-t239	2	5	181000000		action:p793-03 budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:financement-des-aides-aux-collectivites-pour-l-electrification-rurale programme:p793 unite:euro
-p013-t239	3	2	187000000		action:p793-03 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:financement-des-aides-aux-collectivites-pour-l-electrification-rurale programme:p793 unite:euro
-p013-t239	3	5	187000000		action:p793-03 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:financement-des-aides-aux-collectivites-pour-l-electrification-rurale programme:p793 unite:euro
-p013-t239	4	2	30000000		action:p793-04 budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:financement-des-aides-aux-collectivites-pour-l-electrification-rurale programme:p793 unite:euro
-p013-t239	4	5	30000000		action:p793-04 budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:financement-des-aides-aux-collectivites-pour-l-electrification-rurale programme:p793 unite:euro
-p013-t239	5	2	30000000		action:p793-04 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:financement-des-aides-aux-collectivites-pour-l-electrification-rurale programme:p793 unite:euro
-p013-t239	5	5	30000000		action:p793-04 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:financement-des-aides-aux-collectivites-pour-l-electrification-rurale programme:p793 unite:euro
-p013-t239	6	2	45000000		action:p793-05 budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:financement-des-aides-aux-collectivites-pour-l-electrification-rurale programme:p793 unite:euro
-p013-t239	6	5	45000000		action:p793-05 budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:financement-des-aides-aux-collectivites-pour-l-electrification-rurale programme:p793 unite:euro
-p013-t239	7	2	46200000		action:p793-05 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:financement-des-aides-aux-collectivites-pour-l-electrification-rurale programme:p793 unite:euro
-p013-t239	7	5	46200000		action:p793-05 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:financement-des-aides-aux-collectivites-pour-l-electrification-rurale programme:p793 unite:euro
-p013-t239	8	2	800000		action:p793-08 budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:financement-des-aides-aux-collectivites-pour-l-electrification-rurale programme:p793 unite:euro
-p013-t239	8	5	800000		action:p793-08 budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:financement-des-aides-aux-collectivites-pour-l-electrification-rurale programme:p793 unite:euro
-p013-t239	9	2	700000		action:p793-08 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:financement-des-aides-aux-collectivites-pour-l-electrification-rurale programme:p793 unite:euro
-p013-t239	9	5	700000		action:p793-08 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:financement-des-aides-aux-collectivites-pour-l-electrification-rurale programme:p793 unite:euro
-p013-t239	10	2	200000		action:p793-09 budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:financement-des-aides-aux-collectivites-pour-l-electrification-rurale programme:p793 unite:euro
-p013-t239	10	5	200000		action:p793-09 budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:financement-des-aides-aux-collectivites-pour-l-electrification-rurale programme:p793 unite:euro
-p013-t239	11	2	100000		action:p793-09 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:financement-des-aides-aux-collectivites-pour-l-electrification-rurale programme:p793 unite:euro
-p013-t239	11	5	100000		action:p793-09 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:financement-des-aides-aux-collectivites-pour-l-electrification-rurale programme:p793 unite:euro
-p013-t239	12	2	5000000		action:p793-10 budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:financement-des-aides-aux-collectivites-pour-l-electrification-rurale programme:p793 unite:euro
-p013-t239	12	5	5000000		action:p793-10 budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:financement-des-aides-aux-collectivites-pour-l-electrification-rurale programme:p793 unite:euro
-p013-t239	13	2	3000000		action:p793-10 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:financement-des-aides-aux-collectivites-pour-l-electrification-rurale programme:p793 unite:euro
-p013-t239	13	5	3000000		action:p793-10 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:financement-des-aides-aux-collectivites-pour-l-electrification-rurale programme:p793 unite:euro
-p013-t239	14	2	95000000		action:p793-11 budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:financement-des-aides-aux-collectivites-pour-l-electrification-rurale programme:p793 unite:euro
-p013-t239	14	5	95000000		action:p793-11 budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:financement-des-aides-aux-collectivites-pour-l-electrification-rurale programme:p793 unite:euro
-p013-t239	15	2	90000000		action:p793-11 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:financement-des-aides-aux-collectivites-pour-l-electrification-rurale programme:p793 unite:euro
-p013-t239	15	5	90000000		action:p793-11 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:financement-des-aides-aux-collectivites-pour-l-electrification-rurale programme:p793 unite:euro
-p013-t239	16	2	3000000		budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:financement-des-aides-aux-collectivites-pour-l-electrification-rurale programme:p794 unite:euro
-p013-t239	16	5	3000000		budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:financement-des-aides-aux-collectivites-pour-l-electrification-rurale programme:p794 unite:euro
-p013-t239	17	2	3000000		budget:budget-general etape:plf exercice:2025 grandeur:ae mission:financement-des-aides-aux-collectivites-pour-l-electrification-rurale programme:p794 unite:euro
-p013-t239	17	5	3000000		budget:budget-general etape:plf exercice:2025 grandeur:cp mission:financement-des-aides-aux-collectivites-pour-l-electrification-rurale programme:p794 unite:euro
-p013-t239	18	2	500000		action:p794-02 budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:financement-des-aides-aux-collectivites-pour-l-electrification-rurale programme:p794 unite:euro
-p013-t239	18	5	500000		action:p794-02 budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:financement-des-aides-aux-collectivites-pour-l-electrification-rurale programme:p794 unite:euro
-p013-t239	19	2	300000		action:p794-02 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:financement-des-aides-aux-collectivites-pour-l-electrification-rurale programme:p794 unite:euro
-p013-t239	19	5	300000		action:p794-02 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:financement-des-aides-aux-collectivites-pour-l-electrification-rurale programme:p794 unite:euro
-p013-t239	20	2	500000		action:p794-03 budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:financement-des-aides-aux-collectivites-pour-l-electrification-rurale programme:p794 unite:euro
-p013-t239	20	5	500000		action:p794-03 budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:financement-des-aides-aux-collectivites-pour-l-electrification-rurale programme:p794 unite:euro
-p013-t239	21	2	500000		action:p794-03 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:financement-des-aides-aux-collectivites-pour-l-electrification-rurale programme:p794 unite:euro
-p013-t239	21	5	500000		action:p794-03 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:financement-des-aides-aux-collectivites-pour-l-electrification-rurale programme:p794 unite:euro
-p013-t239	22	2	500000		action:p794-04 budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:financement-des-aides-aux-collectivites-pour-l-electrification-rurale programme:p794 unite:euro
-p013-t239	22	5	500000		action:p794-04 budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:financement-des-aides-aux-collectivites-pour-l-electrification-rurale programme:p794 unite:euro
-p013-t239	23	2	100000		action:p794-04 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:financement-des-aides-aux-collectivites-pour-l-electrification-rurale programme:p794 unite:euro
-p013-t239	23	5	100000		action:p794-04 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:financement-des-aides-aux-collectivites-pour-l-electrification-rurale programme:p794 unite:euro
-p013-t239	24	2	1000000		action:p794-07 budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:financement-des-aides-aux-collectivites-pour-l-electrification-rurale programme:p794 unite:euro
-p013-t239	24	5	1000000		action:p794-07 budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:financement-des-aides-aux-collectivites-pour-l-electrification-rurale programme:p794 unite:euro
-p013-t239	25	2	2000000		action:p794-07 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:financement-des-aides-aux-collectivites-pour-l-electrification-rurale programme:p794 unite:euro
-p013-t239	25	5	2000000		action:p794-07 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:financement-des-aides-aux-collectivites-pour-l-electrification-rurale programme:p794 unite:euro
-p013-t239	26	2	500000		action:p794-08 budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:financement-des-aides-aux-collectivites-pour-l-electrification-rurale programme:p794 unite:euro
-p013-t239	26	5	500000		action:p794-08 budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:financement-des-aides-aux-collectivites-pour-l-electrification-rurale programme:p794 unite:euro
-p013-t239	27	2	100000		action:p794-08 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:financement-des-aides-aux-collectivites-pour-l-electrification-rurale programme:p794 unite:euro
-p013-t239	27	5	100000		action:p794-08 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:financement-des-aides-aux-collectivites-pour-l-electrification-rurale programme:p794 unite:euro
-p013-t239	28	2	360000000		budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:financement-des-aides-aux-collectivites-pour-l-electrification-rurale unite:euro
-p013-t239	28	5	360000000		budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:financement-des-aides-aux-collectivites-pour-l-electrification-rurale unite:euro
-p013-t239	29	2	360000000		budget:budget-general etape:plf exercice:2025 grandeur:ae mission:financement-des-aides-aux-collectivites-pour-l-electrification-rurale unite:euro
-p013-t239	29	5	360000000		budget:budget-general etape:plf exercice:2025 grandeur:cp mission:financement-des-aides-aux-collectivites-pour-l-electrification-rurale unite:euro
-p021-t266	0	2	0		action:p793-03 budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:financement-des-aides-aux-collectivites-pour-l-electrification-rurale programme:p793 titre:t3 unite:euro
-p021-t266	0	3	181000000		action:p793-03 budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:financement-des-aides-aux-collectivites-pour-l-electrification-rurale programme:p793 titre:t6 unite:euro
-p021-t266	0	4	181000000		action:p793-03 budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:financement-des-aides-aux-collectivites-pour-l-electrification-rurale programme:p793 unite:euro
-p021-t266	1	2	0		action:p793-03 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:financement-des-aides-aux-collectivites-pour-l-electrification-rurale programme:p793 titre:t3 unite:euro
-p021-t266	1	3	187000000		action:p793-03 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:financement-des-aides-aux-collectivites-pour-l-electrification-rurale programme:p793 titre:t6 unite:euro
-p021-t266	1	4	187000000		action:p793-03 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:financement-des-aides-aux-collectivites-pour-l-electrification-rurale programme:p793 unite:euro
-p021-t266	2	2	0		action:p793-04 budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:financement-des-aides-aux-collectivites-pour-l-electrification-rurale programme:p793 titre:t3 unite:euro
-p021-t266	2	3	30000000		action:p793-04 budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:financement-des-aides-aux-collectivites-pour-l-electrification-rurale programme:p793 titre:t6 unite:euro
-p021-t266	2	4	30000000		action:p793-04 budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:financement-des-aides-aux-collectivites-pour-l-electrification-rurale programme:p793 unite:euro
-p021-t266	3	2	0		action:p793-04 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:financement-des-aides-aux-collectivites-pour-l-electrification-rurale programme:p793 titre:t3 unite:euro
-p021-t266	3	3	30000000		action:p793-04 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:financement-des-aides-aux-collectivites-pour-l-electrification-rurale programme:p793 titre:t6 unite:euro
-p021-t266	3	4	30000000		action:p793-04 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:financement-des-aides-aux-collectivites-pour-l-electrification-rurale programme:p793 unite:euro
-p021-t266	4	2	0		action:p793-05 budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:financement-des-aides-aux-collectivites-pour-l-electrification-rurale programme:p793 titre:t3 unite:euro
-p021-t266	4	3	45000000		action:p793-05 budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:financement-des-aides-aux-collectivites-pour-l-electrification-rurale programme:p793 titre:t6 unite:euro
-p021-t266	4	4	45000000		action:p793-05 budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:financement-des-aides-aux-collectivites-pour-l-electrification-rurale programme:p793 unite:euro
-p021-t266	5	2	0		action:p793-05 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:financement-des-aides-aux-collectivites-pour-l-electrification-rurale programme:p793 titre:t3 unite:euro
-p021-t266	5	3	46200000		action:p793-05 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:financement-des-aides-aux-collectivites-pour-l-electrification-rurale programme:p793 titre:t6 unite:euro
-p021-t266	5	4	46200000		action:p793-05 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:financement-des-aides-aux-collectivites-pour-l-electrification-rurale programme:p793 unite:euro
-p021-t266	6	2	800000		action:p793-08 budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:financement-des-aides-aux-collectivites-pour-l-electrification-rurale programme:p793 titre:t3 unite:euro
-p021-t266	6	3	0		action:p793-08 budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:financement-des-aides-aux-collectivites-pour-l-electrification-rurale programme:p793 titre:t6 unite:euro
-p021-t266	6	4	800000		action:p793-08 budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:financement-des-aides-aux-collectivites-pour-l-electrification-rurale programme:p793 unite:euro
-p021-t266	7	2	700000		action:p793-08 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:financement-des-aides-aux-collectivites-pour-l-electrification-rurale programme:p793 titre:t3 unite:euro
-p021-t266	7	3	0		action:p793-08 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:financement-des-aides-aux-collectivites-pour-l-electrification-rurale programme:p793 titre:t6 unite:euro
-p021-t266	7	4	700000		action:p793-08 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:financement-des-aides-aux-collectivites-pour-l-electrification-rurale programme:p793 unite:euro
-p021-t266	8	2	0		action:p793-09 budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:financement-des-aides-aux-collectivites-pour-l-electrification-rurale programme:p793 titre:t3 unite:euro
-p021-t266	8	3	200000		action:p793-09 budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:financement-des-aides-aux-collectivites-pour-l-electrification-rurale programme:p793 titre:t6 unite:euro
-p021-t266	8	4	200000		action:p793-09 budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:financement-des-aides-aux-collectivites-pour-l-electrification-rurale programme:p793 unite:euro
-p021-t266	9	2	0		action:p793-09 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:financement-des-aides-aux-collectivites-pour-l-electrification-rurale programme:p793 titre:t3 unite:euro
-p021-t266	9	3	100000		action:p793-09 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:financement-des-aides-aux-collectivites-pour-l-electrification-rurale programme:p793 titre:t6 unite:euro
-p021-t266	9	4	100000		action:p793-09 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:financement-des-aides-aux-collectivites-pour-l-electrification-rurale programme:p793 unite:euro
-p021-t266	10	2	0		action:p793-10 budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:financement-des-aides-aux-collectivites-pour-l-electrification-rurale programme:p793 titre:t3 unite:euro
-p021-t266	10	3	5000000		action:p793-10 budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:financement-des-aides-aux-collectivites-pour-l-electrification-rurale programme:p793 titre:t6 unite:euro
-p021-t266	10	4	5000000		action:p793-10 budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:financement-des-aides-aux-collectivites-pour-l-electrification-rurale programme:p793 unite:euro
-p021-t266	11	2	0		action:p793-10 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:financement-des-aides-aux-collectivites-pour-l-electrification-rurale programme:p793 titre:t3 unite:euro
-p021-t266	11	3	3000000		action:p793-10 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:financement-des-aides-aux-collectivites-pour-l-electrification-rurale programme:p793 titre:t6 unite:euro
-p021-t266	11	4	3000000		action:p793-10 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:financement-des-aides-aux-collectivites-pour-l-electrification-rurale programme:p793 unite:euro
-p021-t266	12	2	0		action:p793-11 budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:financement-des-aides-aux-collectivites-pour-l-electrification-rurale programme:p793 titre:t3 unite:euro
-p021-t266	12	3	95000000		action:p793-11 budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:financement-des-aides-aux-collectivites-pour-l-electrification-rurale programme:p793 titre:t6 unite:euro
-p021-t266	12	4	95000000		action:p793-11 budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:financement-des-aides-aux-collectivites-pour-l-electrification-rurale programme:p793 unite:euro
-p021-t266	13	2	0		action:p793-11 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:financement-des-aides-aux-collectivites-pour-l-electrification-rurale programme:p793 titre:t3 unite:euro
-p021-t266	13	3	90000000		action:p793-11 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:financement-des-aides-aux-collectivites-pour-l-electrification-rurale programme:p793 titre:t6 unite:euro
-p021-t266	13	4	90000000		action:p793-11 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:financement-des-aides-aux-collectivites-pour-l-electrification-rurale programme:p793 unite:euro
-p021-t266	14	2	800000		budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:financement-des-aides-aux-collectivites-pour-l-electrification-rurale programme:p793 titre:t3 unite:euro
-p021-t266	14	3	356200000		budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:financement-des-aides-aux-collectivites-pour-l-electrification-rurale programme:p793 titre:t6 unite:euro
-p021-t266	14	4	357000000		budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:financement-des-aides-aux-collectivites-pour-l-electrification-rurale programme:p793 unite:euro
-p021-t266	15	2	700000		budget:budget-general etape:plf exercice:2025 grandeur:ae mission:financement-des-aides-aux-collectivites-pour-l-electrification-rurale programme:p793 titre:t3 unite:euro
-p021-t266	15	3	356300000		budget:budget-general etape:plf exercice:2025 grandeur:ae mission:financement-des-aides-aux-collectivites-pour-l-electrification-rurale programme:p793 titre:t6 unite:euro
-p021-t266	15	4	357000000		budget:budget-general etape:plf exercice:2025 grandeur:ae mission:financement-des-aides-aux-collectivites-pour-l-electrification-rurale programme:p793 unite:euro
-p021-t528	0	2	0		action:p793-03 budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:financement-des-aides-aux-collectivites-pour-l-electrification-rurale programme:p793 titre:t3 unite:euro
-p021-t528	0	3	181000000		action:p793-03 budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:financement-des-aides-aux-collectivites-pour-l-electrification-rurale programme:p793 titre:t6 unite:euro
-p021-t528	0	4	181000000		action:p793-03 budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:financement-des-aides-aux-collectivites-pour-l-electrification-rurale programme:p793 unite:euro
-p021-t528	1	2	0		action:p793-03 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:financement-des-aides-aux-collectivites-pour-l-electrification-rurale programme:p793 titre:t3 unite:euro
-p021-t528	1	3	187000000		action:p793-03 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:financement-des-aides-aux-collectivites-pour-l-electrification-rurale programme:p793 titre:t6 unite:euro
-p021-t528	1	4	187000000		action:p793-03 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:financement-des-aides-aux-collectivites-pour-l-electrification-rurale programme:p793 unite:euro
-p021-t528	2	2	0		action:p793-04 budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:financement-des-aides-aux-collectivites-pour-l-electrification-rurale programme:p793 titre:t3 unite:euro
-p021-t528	2	3	30000000		action:p793-04 budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:financement-des-aides-aux-collectivites-pour-l-electrification-rurale programme:p793 titre:t6 unite:euro
-p021-t528	2	4	30000000		action:p793-04 budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:financement-des-aides-aux-collectivites-pour-l-electrification-rurale programme:p793 unite:euro
-p021-t528	3	2	0		action:p793-04 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:financement-des-aides-aux-collectivites-pour-l-electrification-rurale programme:p793 titre:t3 unite:euro
-p021-t528	3	3	30000000		action:p793-04 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:financement-des-aides-aux-collectivites-pour-l-electrification-rurale programme:p793 titre:t6 unite:euro
-p021-t528	3	4	30000000		action:p793-04 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:financement-des-aides-aux-collectivites-pour-l-electrification-rurale programme:p793 unite:euro
-p021-t528	4	2	0		action:p793-05 budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:financement-des-aides-aux-collectivites-pour-l-electrification-rurale programme:p793 titre:t3 unite:euro
-p021-t528	4	3	45000000		action:p793-05 budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:financement-des-aides-aux-collectivites-pour-l-electrification-rurale programme:p793 titre:t6 unite:euro
-p021-t528	4	4	45000000		action:p793-05 budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:financement-des-aides-aux-collectivites-pour-l-electrification-rurale programme:p793 unite:euro
-p021-t528	5	2	0		action:p793-05 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:financement-des-aides-aux-collectivites-pour-l-electrification-rurale programme:p793 titre:t3 unite:euro
-p021-t528	5	3	46200000		action:p793-05 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:financement-des-aides-aux-collectivites-pour-l-electrification-rurale programme:p793 titre:t6 unite:euro
-p021-t528	5	4	46200000		action:p793-05 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:financement-des-aides-aux-collectivites-pour-l-electrification-rurale programme:p793 unite:euro
-p021-t528	6	2	800000		action:p793-08 budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:financement-des-aides-aux-collectivites-pour-l-electrification-rurale programme:p793 titre:t3 unite:euro
-p021-t528	6	3	0		action:p793-08 budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:financement-des-aides-aux-collectivites-pour-l-electrification-rurale programme:p793 titre:t6 unite:euro
-p021-t528	6	4	800000		action:p793-08 budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:financement-des-aides-aux-collectivites-pour-l-electrification-rurale programme:p793 unite:euro
-p021-t528	7	2	700000		action:p793-08 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:financement-des-aides-aux-collectivites-pour-l-electrification-rurale programme:p793 titre:t3 unite:euro
-p021-t528	7	3	0		action:p793-08 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:financement-des-aides-aux-collectivites-pour-l-electrification-rurale programme:p793 titre:t6 unite:euro
-p021-t528	7	4	700000		action:p793-08 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:financement-des-aides-aux-collectivites-pour-l-electrification-rurale programme:p793 unite:euro
-p021-t528	8	2	0		action:p793-09 budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:financement-des-aides-aux-collectivites-pour-l-electrification-rurale programme:p793 titre:t3 unite:euro
-p021-t528	8	3	200000		action:p793-09 budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:financement-des-aides-aux-collectivites-pour-l-electrification-rurale programme:p793 titre:t6 unite:euro
-p021-t528	8	4	200000		action:p793-09 budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:financement-des-aides-aux-collectivites-pour-l-electrification-rurale programme:p793 unite:euro
-p021-t528	9	2	0		action:p793-09 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:financement-des-aides-aux-collectivites-pour-l-electrification-rurale programme:p793 titre:t3 unite:euro
-p021-t528	9	3	100000		action:p793-09 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:financement-des-aides-aux-collectivites-pour-l-electrification-rurale programme:p793 titre:t6 unite:euro
-p021-t528	9	4	100000		action:p793-09 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:financement-des-aides-aux-collectivites-pour-l-electrification-rurale programme:p793 unite:euro
-p021-t528	10	2	0		action:p793-10 budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:financement-des-aides-aux-collectivites-pour-l-electrification-rurale programme:p793 titre:t3 unite:euro
-p021-t528	10	3	5000000		action:p793-10 budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:financement-des-aides-aux-collectivites-pour-l-electrification-rurale programme:p793 titre:t6 unite:euro
-p021-t528	10	4	5000000		action:p793-10 budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:financement-des-aides-aux-collectivites-pour-l-electrification-rurale programme:p793 unite:euro
-p021-t528	11	2	0		action:p793-10 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:financement-des-aides-aux-collectivites-pour-l-electrification-rurale programme:p793 titre:t3 unite:euro
-p021-t528	11	3	3000000		action:p793-10 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:financement-des-aides-aux-collectivites-pour-l-electrification-rurale programme:p793 titre:t6 unite:euro
-p021-t528	11	4	3000000		action:p793-10 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:financement-des-aides-aux-collectivites-pour-l-electrification-rurale programme:p793 unite:euro
-p021-t528	12	2	0		action:p793-11 budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:financement-des-aides-aux-collectivites-pour-l-electrification-rurale programme:p793 titre:t3 unite:euro
-p021-t528	12	3	95000000		action:p793-11 budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:financement-des-aides-aux-collectivites-pour-l-electrification-rurale programme:p793 titre:t6 unite:euro
-p021-t528	12	4	95000000		action:p793-11 budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:financement-des-aides-aux-collectivites-pour-l-electrification-rurale programme:p793 unite:euro
-p021-t528	13	2	0		action:p793-11 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:financement-des-aides-aux-collectivites-pour-l-electrification-rurale programme:p793 titre:t3 unite:euro
-p021-t528	13	3	90000000		action:p793-11 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:financement-des-aides-aux-collectivites-pour-l-electrification-rurale programme:p793 titre:t6 unite:euro
-p021-t528	13	4	90000000		action:p793-11 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:financement-des-aides-aux-collectivites-pour-l-electrification-rurale programme:p793 unite:euro
-p021-t528	14	2	800000		budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:financement-des-aides-aux-collectivites-pour-l-electrification-rurale programme:p793 titre:t3 unite:euro
-p021-t528	14	3	356200000		budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:financement-des-aides-aux-collectivites-pour-l-electrification-rurale programme:p793 titre:t6 unite:euro
-p021-t528	14	4	357000000		budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:financement-des-aides-aux-collectivites-pour-l-electrification-rurale programme:p793 unite:euro
-p021-t528	15	2	700000		budget:budget-general etape:plf exercice:2025 grandeur:cp mission:financement-des-aides-aux-collectivites-pour-l-electrification-rurale programme:p793 titre:t3 unite:euro
-p021-t528	15	3	356300000		budget:budget-general etape:plf exercice:2025 grandeur:cp mission:financement-des-aides-aux-collectivites-pour-l-electrification-rurale programme:p793 titre:t6 unite:euro
-p021-t528	15	4	357000000		budget:budget-general etape:plf exercice:2025 grandeur:cp mission:financement-des-aides-aux-collectivites-pour-l-electrification-rurale programme:p793 unite:euro
-p023-t254	0	1	0		action:p793-03 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:financement-des-aides-aux-collectivites-pour-l-electrification-rurale programme:p793 titre:t2 unite:euro
-p023-t254	0	2	187000000		action:p793-03 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:financement-des-aides-aux-collectivites-pour-l-electrification-rurale programme:p793 titre:hors-t2 unite:euro
-p023-t254	0	3	187000000		action:p793-03 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:financement-des-aides-aux-collectivites-pour-l-electrification-rurale programme:p793 unite:euro
-p023-t254	0	4	0		action:p793-03 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:financement-des-aides-aux-collectivites-pour-l-electrification-rurale programme:p793 titre:t2 unite:euro
-p023-t254	0	5	187000000		action:p793-03 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:financement-des-aides-aux-collectivites-pour-l-electrification-rurale programme:p793 titre:hors-t2 unite:euro
-p023-t254	0	6	187000000		action:p793-03 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:financement-des-aides-aux-collectivites-pour-l-electrification-rurale programme:p793 unite:euro
-p023-t254	1	1	0		action:p793-04 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:financement-des-aides-aux-collectivites-pour-l-electrification-rurale programme:p793 titre:t2 unite:euro
-p023-t254	1	2	30000000		action:p793-04 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:financement-des-aides-aux-collectivites-pour-l-electrification-rurale programme:p793 titre:hors-t2 unite:euro
-p023-t254	1	3	30000000		action:p793-04 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:financement-des-aides-aux-collectivites-pour-l-electrification-rurale programme:p793 unite:euro
-p023-t254	1	4	0		action:p793-04 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:financement-des-aides-aux-collectivites-pour-l-electrification-rurale programme:p793 titre:t2 unite:euro
-p023-t254	1	5	30000000		action:p793-04 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:financement-des-aides-aux-collectivites-pour-l-electrification-rurale programme:p793 titre:hors-t2 unite:euro
-p023-t254	1	6	30000000		action:p793-04 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:financement-des-aides-aux-collectivites-pour-l-electrification-rurale programme:p793 unite:euro
-p023-t254	2	1	0		action:p793-05 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:financement-des-aides-aux-collectivites-pour-l-electrification-rurale programme:p793 titre:t2 unite:euro
-p023-t254	2	2	46200000		action:p793-05 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:financement-des-aides-aux-collectivites-pour-l-electrification-rurale programme:p793 titre:hors-t2 unite:euro
-p023-t254	2	3	46200000		action:p793-05 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:financement-des-aides-aux-collectivites-pour-l-electrification-rurale programme:p793 unite:euro
-p023-t254	2	4	0		action:p793-05 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:financement-des-aides-aux-collectivites-pour-l-electrification-rurale programme:p793 titre:t2 unite:euro
-p023-t254	2	5	46200000		action:p793-05 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:financement-des-aides-aux-collectivites-pour-l-electrification-rurale programme:p793 titre:hors-t2 unite:euro
-p023-t254	2	6	46200000		action:p793-05 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:financement-des-aides-aux-collectivites-pour-l-electrification-rurale programme:p793 unite:euro
-p023-t254	3	1	0		action:p793-06 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:financement-des-aides-aux-collectivites-pour-l-electrification-rurale programme:p793 titre:t2 unite:euro
-p023-t254	3	2	0		action:p793-06 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:financement-des-aides-aux-collectivites-pour-l-electrification-rurale programme:p793 titre:hors-t2 unite:euro
-p023-t254	3	3	0		action:p793-06 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:financement-des-aides-aux-collectivites-pour-l-electrification-rurale programme:p793 unite:euro
-p023-t254	3	4	0		action:p793-06 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:financement-des-aides-aux-collectivites-pour-l-electrification-rurale programme:p793 titre:t2 unite:euro
-p023-t254	3	5	0		action:p793-06 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:financement-des-aides-aux-collectivites-pour-l-electrification-rurale programme:p793 titre:hors-t2 unite:euro
-p023-t254	3	6	0		action:p793-06 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:financement-des-aides-aux-collectivites-pour-l-electrification-rurale programme:p793 unite:euro
-p023-t254	4	1	0		action:p793-07 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:financement-des-aides-aux-collectivites-pour-l-electrification-rurale programme:p793 titre:t2 unite:euro
-p023-t254	4	2	0		action:p793-07 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:financement-des-aides-aux-collectivites-pour-l-electrification-rurale programme:p793 titre:hors-t2 unite:euro
-p023-t254	4	3	0		action:p793-07 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:financement-des-aides-aux-collectivites-pour-l-electrification-rurale programme:p793 unite:euro
-p023-t254	4	4	0		action:p793-07 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:financement-des-aides-aux-collectivites-pour-l-electrification-rurale programme:p793 titre:t2 unite:euro
-p023-t254	4	5	0		action:p793-07 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:financement-des-aides-aux-collectivites-pour-l-electrification-rurale programme:p793 titre:hors-t2 unite:euro
-p023-t254	4	6	0		action:p793-07 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:financement-des-aides-aux-collectivites-pour-l-electrification-rurale programme:p793 unite:euro
-p023-t254	5	1	0		action:p793-08 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:financement-des-aides-aux-collectivites-pour-l-electrification-rurale programme:p793 titre:t2 unite:euro
-p023-t254	5	2	700000		action:p793-08 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:financement-des-aides-aux-collectivites-pour-l-electrification-rurale programme:p793 titre:hors-t2 unite:euro
-p023-t254	5	3	700000		action:p793-08 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:financement-des-aides-aux-collectivites-pour-l-electrification-rurale programme:p793 unite:euro
-p023-t254	5	4	0		action:p793-08 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:financement-des-aides-aux-collectivites-pour-l-electrification-rurale programme:p793 titre:t2 unite:euro
-p023-t254	5	5	700000		action:p793-08 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:financement-des-aides-aux-collectivites-pour-l-electrification-rurale programme:p793 titre:hors-t2 unite:euro
-p023-t254	5	6	700000		action:p793-08 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:financement-des-aides-aux-collectivites-pour-l-electrification-rurale programme:p793 unite:euro
-p023-t254	6	1	0		action:p793-09 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:financement-des-aides-aux-collectivites-pour-l-electrification-rurale programme:p793 titre:t2 unite:euro
-p023-t254	6	2	100000		action:p793-09 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:financement-des-aides-aux-collectivites-pour-l-electrification-rurale programme:p793 titre:hors-t2 unite:euro
-p023-t254	6	3	100000		action:p793-09 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:financement-des-aides-aux-collectivites-pour-l-electrification-rurale programme:p793 unite:euro
-p023-t254	6	4	0		action:p793-09 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:financement-des-aides-aux-collectivites-pour-l-electrification-rurale programme:p793 titre:t2 unite:euro
-p023-t254	6	5	100000		action:p793-09 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:financement-des-aides-aux-collectivites-pour-l-electrification-rurale programme:p793 titre:hors-t2 unite:euro
-p023-t254	6	6	100000		action:p793-09 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:financement-des-aides-aux-collectivites-pour-l-electrification-rurale programme:p793 unite:euro
-p023-t254	7	1	0		action:p793-10 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:financement-des-aides-aux-collectivites-pour-l-electrification-rurale programme:p793 titre:t2 unite:euro
-p023-t254	7	2	3000000		action:p793-10 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:financement-des-aides-aux-collectivites-pour-l-electrification-rurale programme:p793 titre:hors-t2 unite:euro
-p023-t254	7	3	3000000		action:p793-10 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:financement-des-aides-aux-collectivites-pour-l-electrification-rurale programme:p793 unite:euro
-p023-t254	7	4	0		action:p793-10 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:financement-des-aides-aux-collectivites-pour-l-electrification-rurale programme:p793 titre:t2 unite:euro
-p023-t254	7	5	3000000		action:p793-10 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:financement-des-aides-aux-collectivites-pour-l-electrification-rurale programme:p793 titre:hors-t2 unite:euro
-p023-t254	7	6	3000000		action:p793-10 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:financement-des-aides-aux-collectivites-pour-l-electrification-rurale programme:p793 unite:euro
-p023-t254	8	1	0		action:p793-11 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:financement-des-aides-aux-collectivites-pour-l-electrification-rurale programme:p793 titre:t2 unite:euro
-p023-t254	8	2	90000000		action:p793-11 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:financement-des-aides-aux-collectivites-pour-l-electrification-rurale programme:p793 titre:hors-t2 unite:euro
-p023-t254	8	3	90000000		action:p793-11 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:financement-des-aides-aux-collectivites-pour-l-electrification-rurale programme:p793 unite:euro
-p023-t254	8	4	0		action:p793-11 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:financement-des-aides-aux-collectivites-pour-l-electrification-rurale programme:p793 titre:t2 unite:euro
-p023-t254	8	5	90000000		action:p793-11 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:financement-des-aides-aux-collectivites-pour-l-electrification-rurale programme:p793 titre:hors-t2 unite:euro
-p023-t254	8	6	90000000		action:p793-11 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:financement-des-aides-aux-collectivites-pour-l-electrification-rurale programme:p793 unite:euro
-p023-t254	9	1	0		budget:budget-general etape:plf exercice:2025 grandeur:ae mission:financement-des-aides-aux-collectivites-pour-l-electrification-rurale programme:p793 titre:t2 unite:euro
-p023-t254	9	2	357000000		budget:budget-general etape:plf exercice:2025 grandeur:ae mission:financement-des-aides-aux-collectivites-pour-l-electrification-rurale programme:p793 titre:hors-t2 unite:euro
-p023-t254	9	3	357000000		budget:budget-general etape:plf exercice:2025 grandeur:ae mission:financement-des-aides-aux-collectivites-pour-l-electrification-rurale programme:p793 unite:euro
-p023-t254	9	4	0		budget:budget-general etape:plf exercice:2025 grandeur:cp mission:financement-des-aides-aux-collectivites-pour-l-electrification-rurale programme:p793 titre:t2 unite:euro
-p023-t254	9	5	357000000		budget:budget-general etape:plf exercice:2025 grandeur:cp mission:financement-des-aides-aux-collectivites-pour-l-electrification-rurale programme:p793 titre:hors-t2 unite:euro
-p023-t254	9	6	357000000		budget:budget-general etape:plf exercice:2025 grandeur:cp mission:financement-des-aides-aux-collectivites-pour-l-electrification-rurale programme:p793 unite:euro
-p033-t266	0	2	500000		action:p794-02 budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:financement-des-aides-aux-collectivites-pour-l-electrification-rurale programme:p794 titre:t6 unite:euro
-p033-t266	1	2	300000		action:p794-02 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:financement-des-aides-aux-collectivites-pour-l-electrification-rurale programme:p794 titre:t6 unite:euro
-p033-t266	2	2	500000		action:p794-03 budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:financement-des-aides-aux-collectivites-pour-l-electrification-rurale programme:p794 titre:t6 unite:euro
-p033-t266	3	2	500000		action:p794-03 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:financement-des-aides-aux-collectivites-pour-l-electrification-rurale programme:p794 titre:t6 unite:euro
-p033-t266	4	2	500000		action:p794-04 budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:financement-des-aides-aux-collectivites-pour-l-electrification-rurale programme:p794 titre:t6 unite:euro
-p033-t266	5	2	100000		action:p794-04 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:financement-des-aides-aux-collectivites-pour-l-electrification-rurale programme:p794 titre:t6 unite:euro
-p033-t266	6	2	1000000		action:p794-07 budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:financement-des-aides-aux-collectivites-pour-l-electrification-rurale programme:p794 titre:t6 unite:euro
-p033-t266	7	2	2000000		action:p794-07 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:financement-des-aides-aux-collectivites-pour-l-electrification-rurale programme:p794 titre:t6 unite:euro
-p033-t266	8	2	500000		action:p794-08 budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:financement-des-aides-aux-collectivites-pour-l-electrification-rurale programme:p794 titre:t6 unite:euro
-p033-t266	9	2	100000		action:p794-08 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:financement-des-aides-aux-collectivites-pour-l-electrification-rurale programme:p794 titre:t6 unite:euro
-p033-t266	10	2	3000000		budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:financement-des-aides-aux-collectivites-pour-l-electrification-rurale programme:p794 titre:t6 unite:euro
-p033-t266	11	2	3000000		budget:budget-general etape:plf exercice:2025 grandeur:ae mission:financement-des-aides-aux-collectivites-pour-l-electrification-rurale programme:p794 titre:t6 unite:euro
-p033-t485	0	2	500000		action:p794-02 budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:financement-des-aides-aux-collectivites-pour-l-electrification-rurale programme:p794 titre:t6 unite:euro
-p033-t485	1	2	300000		action:p794-02 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:financement-des-aides-aux-collectivites-pour-l-electrification-rurale programme:p794 titre:t6 unite:euro
-p033-t485	2	2	500000		action:p794-03 budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:financement-des-aides-aux-collectivites-pour-l-electrification-rurale programme:p794 titre:t6 unite:euro
-p033-t485	3	2	500000		action:p794-03 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:financement-des-aides-aux-collectivites-pour-l-electrification-rurale programme:p794 titre:t6 unite:euro
-p033-t485	4	2	500000		action:p794-04 budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:financement-des-aides-aux-collectivites-pour-l-electrification-rurale programme:p794 titre:t6 unite:euro
-p033-t485	5	2	100000		action:p794-04 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:financement-des-aides-aux-collectivites-pour-l-electrification-rurale programme:p794 titre:t6 unite:euro
-p033-t485	6	2	1000000		action:p794-07 budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:financement-des-aides-aux-collectivites-pour-l-electrification-rurale programme:p794 titre:t6 unite:euro
-p033-t485	7	2	2000000		action:p794-07 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:financement-des-aides-aux-collectivites-pour-l-electrification-rurale programme:p794 titre:t6 unite:euro
-p033-t485	8	2	500000		action:p794-08 budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:financement-des-aides-aux-collectivites-pour-l-electrification-rurale programme:p794 titre:t6 unite:euro
-p033-t485	9	2	100000		action:p794-08 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:financement-des-aides-aux-collectivites-pour-l-electrification-rurale programme:p794 titre:t6 unite:euro
-p033-t485	10	2	3000000		budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:financement-des-aides-aux-collectivites-pour-l-electrification-rurale programme:p794 titre:t6 unite:euro
-p033-t485	11	2	3000000		budget:budget-general etape:plf exercice:2025 grandeur:cp mission:financement-des-aides-aux-collectivites-pour-l-electrification-rurale programme:p794 titre:t6 unite:euro
-p035-t254	0	1	0		action:p794-02 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:financement-des-aides-aux-collectivites-pour-l-electrification-rurale programme:p794 titre:t2 unite:euro
-p035-t254	0	2	300000		action:p794-02 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:financement-des-aides-aux-collectivites-pour-l-electrification-rurale programme:p794 titre:hors-t2 unite:euro
-p035-t254	0	3	300000		action:p794-02 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:financement-des-aides-aux-collectivites-pour-l-electrification-rurale programme:p794 unite:euro
-p035-t254	0	4	0		action:p794-02 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:financement-des-aides-aux-collectivites-pour-l-electrification-rurale programme:p794 titre:t2 unite:euro
-p035-t254	0	5	300000		action:p794-02 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:financement-des-aides-aux-collectivites-pour-l-electrification-rurale programme:p794 titre:hors-t2 unite:euro
-p035-t254	0	6	300000		action:p794-02 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:financement-des-aides-aux-collectivites-pour-l-electrification-rurale programme:p794 unite:euro
-p035-t254	1	1	0		action:p794-03 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:financement-des-aides-aux-collectivites-pour-l-electrification-rurale programme:p794 titre:t2 unite:euro
-p035-t254	1	2	500000		action:p794-03 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:financement-des-aides-aux-collectivites-pour-l-electrification-rurale programme:p794 titre:hors-t2 unite:euro
-p035-t254	1	3	500000		action:p794-03 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:financement-des-aides-aux-collectivites-pour-l-electrification-rurale programme:p794 unite:euro
-p035-t254	1	4	0		action:p794-03 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:financement-des-aides-aux-collectivites-pour-l-electrification-rurale programme:p794 titre:t2 unite:euro
-p035-t254	1	5	500000		action:p794-03 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:financement-des-aides-aux-collectivites-pour-l-electrification-rurale programme:p794 titre:hors-t2 unite:euro
-p035-t254	1	6	500000		action:p794-03 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:financement-des-aides-aux-collectivites-pour-l-electrification-rurale programme:p794 unite:euro
-p035-t254	2	1	0		action:p794-04 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:financement-des-aides-aux-collectivites-pour-l-electrification-rurale programme:p794 titre:t2 unite:euro
-p035-t254	2	2	100000		action:p794-04 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:financement-des-aides-aux-collectivites-pour-l-electrification-rurale programme:p794 titre:hors-t2 unite:euro
-p035-t254	2	3	100000		action:p794-04 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:financement-des-aides-aux-collectivites-pour-l-electrification-rurale programme:p794 unite:euro
-p035-t254	2	4	0		action:p794-04 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:financement-des-aides-aux-collectivites-pour-l-electrification-rurale programme:p794 titre:t2 unite:euro
-p035-t254	2	5	100000		action:p794-04 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:financement-des-aides-aux-collectivites-pour-l-electrification-rurale programme:p794 titre:hors-t2 unite:euro
-p035-t254	2	6	100000		action:p794-04 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:financement-des-aides-aux-collectivites-pour-l-electrification-rurale programme:p794 unite:euro
-p035-t254	3	1	0		action:p794-07 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:financement-des-aides-aux-collectivites-pour-l-electrification-rurale programme:p794 titre:t2 unite:euro
-p035-t254	3	2	2000000		action:p794-07 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:financement-des-aides-aux-collectivites-pour-l-electrification-rurale programme:p794 titre:hors-t2 unite:euro
-p035-t254	3	3	2000000		action:p794-07 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:financement-des-aides-aux-collectivites-pour-l-electrification-rurale programme:p794 unite:euro
-p035-t254	3	4	0		action:p794-07 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:financement-des-aides-aux-collectivites-pour-l-electrification-rurale programme:p794 titre:t2 unite:euro
-p035-t254	3	5	2000000		action:p794-07 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:financement-des-aides-aux-collectivites-pour-l-electrification-rurale programme:p794 titre:hors-t2 unite:euro
-p035-t254	3	6	2000000		action:p794-07 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:financement-des-aides-aux-collectivites-pour-l-electrification-rurale programme:p794 unite:euro
-p035-t254	4	1	0		action:p794-08 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:financement-des-aides-aux-collectivites-pour-l-electrification-rurale programme:p794 titre:t2 unite:euro
-p035-t254	4	2	100000		action:p794-08 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:financement-des-aides-aux-collectivites-pour-l-electrification-rurale programme:p794 titre:hors-t2 unite:euro
-p035-t254	4	3	100000		action:p794-08 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:financement-des-aides-aux-collectivites-pour-l-electrification-rurale programme:p794 unite:euro
-p035-t254	4	4	0		action:p794-08 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:financement-des-aides-aux-collectivites-pour-l-electrification-rurale programme:p794 titre:t2 unite:euro
-p035-t254	4	5	100000		action:p794-08 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:financement-des-aides-aux-collectivites-pour-l-electrification-rurale programme:p794 titre:hors-t2 unite:euro
-p035-t254	4	6	100000		action:p794-08 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:financement-des-aides-aux-collectivites-pour-l-electrification-rurale programme:p794 unite:euro
-p035-t254	5	1	0		budget:budget-general etape:plf exercice:2025 grandeur:ae mission:financement-des-aides-aux-collectivites-pour-l-electrification-rurale programme:p794 titre:t2 unite:euro
-p035-t254	5	2	3000000		budget:budget-general etape:plf exercice:2025 grandeur:ae mission:financement-des-aides-aux-collectivites-pour-l-electrification-rurale programme:p794 titre:hors-t2 unite:euro
-p035-t254	5	3	3000000		budget:budget-general etape:plf exercice:2025 grandeur:ae mission:financement-des-aides-aux-collectivites-pour-l-electrification-rurale programme:p794 unite:euro
-p035-t254	5	4	0		budget:budget-general etape:plf exercice:2025 grandeur:cp mission:financement-des-aides-aux-collectivites-pour-l-electrification-rurale programme:p794 titre:t2 unite:euro
-p035-t254	5	5	3000000		budget:budget-general etape:plf exercice:2025 grandeur:cp mission:financement-des-aides-aux-collectivites-pour-l-electrification-rurale programme:p794 titre:hors-t2 unite:euro
-p035-t254	5	6	3000000		budget:budget-general etape:plf exercice:2025 grandeur:cp mission:financement-des-aides-aux-collectivites-pour-l-electrification-rurale programme:p794 unite:euro
+p013-t239	*	*			budget:budget-general mission:financement-des-aides-aux-collectivites-pour-l-electrification-rurale unite:euro
+p013-t239	*	2			grandeur:ae
+p013-t239	*	5			grandeur:cp
+p013-t239	0	*			etape:lfi exercice:2024 programme:p793
+p013-t239	1	*			etape:plf exercice:2025 programme:p793
+p013-t239	2	*			action:p793-03 etape:lfi exercice:2024 programme:p793
+p013-t239	3	*			action:p793-03 etape:plf exercice:2025 programme:p793
+p013-t239	4	*			action:p793-04 etape:lfi exercice:2024 programme:p793
+p013-t239	5	*			action:p793-04 etape:plf exercice:2025 programme:p793
+p013-t239	6	*			action:p793-05 etape:lfi exercice:2024 programme:p793
+p013-t239	7	*			action:p793-05 etape:plf exercice:2025 programme:p793
+p013-t239	8	*			action:p793-08 etape:lfi exercice:2024 programme:p793
+p013-t239	9	*			action:p793-08 etape:plf exercice:2025 programme:p793
+p013-t239	10	*			action:p793-09 etape:lfi exercice:2024 programme:p793
+p013-t239	11	*			action:p793-09 etape:plf exercice:2025 programme:p793
+p013-t239	12	*			action:p793-10 etape:lfi exercice:2024 programme:p793
+p013-t239	13	*			action:p793-10 etape:plf exercice:2025 programme:p793
+p013-t239	14	*			action:p793-11 etape:lfi exercice:2024 programme:p793
+p013-t239	15	*			action:p793-11 etape:plf exercice:2025 programme:p793
+p013-t239	16	*			etape:lfi exercice:2024 programme:p794
+p013-t239	17	*			etape:plf exercice:2025 programme:p794
+p013-t239	18	*			action:p794-02 etape:lfi exercice:2024 programme:p794
+p013-t239	19	*			action:p794-02 etape:plf exercice:2025 programme:p794
+p013-t239	20	*			action:p794-03 etape:lfi exercice:2024 programme:p794
+p013-t239	21	*			action:p794-03 etape:plf exercice:2025 programme:p794
+p013-t239	22	*			action:p794-04 etape:lfi exercice:2024 programme:p794
+p013-t239	23	*			action:p794-04 etape:plf exercice:2025 programme:p794
+p013-t239	24	*			action:p794-07 etape:lfi exercice:2024 programme:p794
+p013-t239	25	*			action:p794-07 etape:plf exercice:2025 programme:p794
+p013-t239	26	*			action:p794-08 etape:lfi exercice:2024 programme:p794
+p013-t239	27	*			action:p794-08 etape:plf exercice:2025 programme:p794
+p013-t239	28	*			etape:lfi exercice:2024
+p013-t239	29	*			etape:plf exercice:2025
+p013-t239	0	2	357000000		
+p013-t239	0	5	357000000		
+p013-t239	1	2	357000000		
+p013-t239	1	5	357000000		
+p013-t239	2	2	181000000		
+p013-t239	2	5	181000000		
+p013-t239	3	2	187000000		
+p013-t239	3	5	187000000		
+p013-t239	4	2	30000000		
+p013-t239	4	5	30000000		
+p013-t239	5	2	30000000		
+p013-t239	5	5	30000000		
+p013-t239	6	2	45000000		
+p013-t239	6	5	45000000		
+p013-t239	7	2	46200000		
+p013-t239	7	5	46200000		
+p013-t239	8	2	800000		
+p013-t239	8	5	800000		
+p013-t239	9	2	700000		
+p013-t239	9	5	700000		
+p013-t239	10	2	200000		
+p013-t239	10	5	200000		
+p013-t239	11	2	100000		
+p013-t239	11	5	100000		
+p013-t239	12	2	5000000		
+p013-t239	12	5	5000000		
+p013-t239	13	2	3000000		
+p013-t239	13	5	3000000		
+p013-t239	14	2	95000000		
+p013-t239	14	5	95000000		
+p013-t239	15	2	90000000		
+p013-t239	15	5	90000000		
+p013-t239	16	2	3000000		
+p013-t239	16	5	3000000		
+p013-t239	17	2	3000000		
+p013-t239	17	5	3000000		
+p013-t239	18	2	500000		
+p013-t239	18	5	500000		
+p013-t239	19	2	300000		
+p013-t239	19	5	300000		
+p013-t239	20	2	500000		
+p013-t239	20	5	500000		
+p013-t239	21	2	500000		
+p013-t239	21	5	500000		
+p013-t239	22	2	500000		
+p013-t239	22	5	500000		
+p013-t239	23	2	100000		
+p013-t239	23	5	100000		
+p013-t239	24	2	1000000		
+p013-t239	24	5	1000000		
+p013-t239	25	2	2000000		
+p013-t239	25	5	2000000		
+p013-t239	26	2	500000		
+p013-t239	26	5	500000		
+p013-t239	27	2	100000		
+p013-t239	27	5	100000		
+p013-t239	28	2	360000000		
+p013-t239	28	5	360000000		
+p013-t239	29	2	360000000		
+p013-t239	29	5	360000000		
+p021-t266	*	*			budget:budget-general grandeur:ae mission:financement-des-aides-aux-collectivites-pour-l-electrification-rurale programme:p793 unite:euro
+p021-t266	*	2			titre:t3
+p021-t266	*	3			titre:t6
+p021-t266	0	*			action:p793-03 etape:lfi exercice:2024
+p021-t266	1	*			action:p793-03 etape:plf exercice:2025
+p021-t266	2	*			action:p793-04 etape:lfi exercice:2024
+p021-t266	3	*			action:p793-04 etape:plf exercice:2025
+p021-t266	4	*			action:p793-05 etape:lfi exercice:2024
+p021-t266	5	*			action:p793-05 etape:plf exercice:2025
+p021-t266	6	*			action:p793-08 etape:lfi exercice:2024
+p021-t266	7	*			action:p793-08 etape:plf exercice:2025
+p021-t266	8	*			action:p793-09 etape:lfi exercice:2024
+p021-t266	9	*			action:p793-09 etape:plf exercice:2025
+p021-t266	10	*			action:p793-10 etape:lfi exercice:2024
+p021-t266	11	*			action:p793-10 etape:plf exercice:2025
+p021-t266	12	*			action:p793-11 etape:lfi exercice:2024
+p021-t266	13	*			action:p793-11 etape:plf exercice:2025
+p021-t266	14	*			etape:lfi exercice:2024
+p021-t266	15	*			etape:plf exercice:2025
+p021-t266	0	2	0		
+p021-t266	0	3	181000000		
+p021-t266	0	4	181000000		
+p021-t266	1	2	0		
+p021-t266	1	3	187000000		
+p021-t266	1	4	187000000		
+p021-t266	2	2	0		
+p021-t266	2	3	30000000		
+p021-t266	2	4	30000000		
+p021-t266	3	2	0		
+p021-t266	3	3	30000000		
+p021-t266	3	4	30000000		
+p021-t266	4	2	0		
+p021-t266	4	3	45000000		
+p021-t266	4	4	45000000		
+p021-t266	5	2	0		
+p021-t266	5	3	46200000		
+p021-t266	5	4	46200000		
+p021-t266	6	2	800000		
+p021-t266	6	3	0		
+p021-t266	6	4	800000		
+p021-t266	7	2	700000		
+p021-t266	7	3	0		
+p021-t266	7	4	700000		
+p021-t266	8	2	0		
+p021-t266	8	3	200000		
+p021-t266	8	4	200000		
+p021-t266	9	2	0		
+p021-t266	9	3	100000		
+p021-t266	9	4	100000		
+p021-t266	10	2	0		
+p021-t266	10	3	5000000		
+p021-t266	10	4	5000000		
+p021-t266	11	2	0		
+p021-t266	11	3	3000000		
+p021-t266	11	4	3000000		
+p021-t266	12	2	0		
+p021-t266	12	3	95000000		
+p021-t266	12	4	95000000		
+p021-t266	13	2	0		
+p021-t266	13	3	90000000		
+p021-t266	13	4	90000000		
+p021-t266	14	2	800000		
+p021-t266	14	3	356200000		
+p021-t266	14	4	357000000		
+p021-t266	15	2	700000		
+p021-t266	15	3	356300000		
+p021-t266	15	4	357000000		
+p021-t528	*	*			budget:budget-general grandeur:cp mission:financement-des-aides-aux-collectivites-pour-l-electrification-rurale programme:p793 unite:euro
+p021-t528	*	2			titre:t3
+p021-t528	*	3			titre:t6
+p021-t528	0	*			action:p793-03 etape:lfi exercice:2024
+p021-t528	1	*			action:p793-03 etape:plf exercice:2025
+p021-t528	2	*			action:p793-04 etape:lfi exercice:2024
+p021-t528	3	*			action:p793-04 etape:plf exercice:2025
+p021-t528	4	*			action:p793-05 etape:lfi exercice:2024
+p021-t528	5	*			action:p793-05 etape:plf exercice:2025
+p021-t528	6	*			action:p793-08 etape:lfi exercice:2024
+p021-t528	7	*			action:p793-08 etape:plf exercice:2025
+p021-t528	8	*			action:p793-09 etape:lfi exercice:2024
+p021-t528	9	*			action:p793-09 etape:plf exercice:2025
+p021-t528	10	*			action:p793-10 etape:lfi exercice:2024
+p021-t528	11	*			action:p793-10 etape:plf exercice:2025
+p021-t528	12	*			action:p793-11 etape:lfi exercice:2024
+p021-t528	13	*			action:p793-11 etape:plf exercice:2025
+p021-t528	14	*			etape:lfi exercice:2024
+p021-t528	15	*			etape:plf exercice:2025
+p021-t528	0	2	0		
+p021-t528	0	3	181000000		
+p021-t528	0	4	181000000		
+p021-t528	1	2	0		
+p021-t528	1	3	187000000		
+p021-t528	1	4	187000000		
+p021-t528	2	2	0		
+p021-t528	2	3	30000000		
+p021-t528	2	4	30000000		
+p021-t528	3	2	0		
+p021-t528	3	3	30000000		
+p021-t528	3	4	30000000		
+p021-t528	4	2	0		
+p021-t528	4	3	45000000		
+p021-t528	4	4	45000000		
+p021-t528	5	2	0		
+p021-t528	5	3	46200000		
+p021-t528	5	4	46200000		
+p021-t528	6	2	800000		
+p021-t528	6	3	0		
+p021-t528	6	4	800000		
+p021-t528	7	2	700000		
+p021-t528	7	3	0		
+p021-t528	7	4	700000		
+p021-t528	8	2	0		
+p021-t528	8	3	200000		
+p021-t528	8	4	200000		
+p021-t528	9	2	0		
+p021-t528	9	3	100000		
+p021-t528	9	4	100000		
+p021-t528	10	2	0		
+p021-t528	10	3	5000000		
+p021-t528	10	4	5000000		
+p021-t528	11	2	0		
+p021-t528	11	3	3000000		
+p021-t528	11	4	3000000		
+p021-t528	12	2	0		
+p021-t528	12	3	95000000		
+p021-t528	12	4	95000000		
+p021-t528	13	2	0		
+p021-t528	13	3	90000000		
+p021-t528	13	4	90000000		
+p021-t528	14	2	800000		
+p021-t528	14	3	356200000		
+p021-t528	14	4	357000000		
+p021-t528	15	2	700000		
+p021-t528	15	3	356300000		
+p021-t528	15	4	357000000		
+p023-t254	*	*			budget:budget-general etape:plf exercice:2025 mission:financement-des-aides-aux-collectivites-pour-l-electrification-rurale programme:p793 unite:euro
+p023-t254	*	1			grandeur:ae titre:t2
+p023-t254	*	2			grandeur:ae titre:hors-t2
+p023-t254	*	3			grandeur:ae
+p023-t254	*	4			grandeur:cp titre:t2
+p023-t254	*	5			grandeur:cp titre:hors-t2
+p023-t254	*	6			grandeur:cp
+p023-t254	0	*			action:p793-03
+p023-t254	1	*			action:p793-04
+p023-t254	2	*			action:p793-05
+p023-t254	3	*			action:p793-06
+p023-t254	4	*			action:p793-07
+p023-t254	5	*			action:p793-08
+p023-t254	6	*			action:p793-09
+p023-t254	7	*			action:p793-10
+p023-t254	8	*			action:p793-11
+p023-t254	0	1	0		
+p023-t254	0	2	187000000		
+p023-t254	0	3	187000000		
+p023-t254	0	4	0		
+p023-t254	0	5	187000000		
+p023-t254	0	6	187000000		
+p023-t254	1	1	0		
+p023-t254	1	2	30000000		
+p023-t254	1	3	30000000		
+p023-t254	1	4	0		
+p023-t254	1	5	30000000		
+p023-t254	1	6	30000000		
+p023-t254	2	1	0		
+p023-t254	2	2	46200000		
+p023-t254	2	3	46200000		
+p023-t254	2	4	0		
+p023-t254	2	5	46200000		
+p023-t254	2	6	46200000		
+p023-t254	3	1	0		
+p023-t254	3	2	0		
+p023-t254	3	3	0		
+p023-t254	3	4	0		
+p023-t254	3	5	0		
+p023-t254	3	6	0		
+p023-t254	4	1	0		
+p023-t254	4	2	0		
+p023-t254	4	3	0		
+p023-t254	4	4	0		
+p023-t254	4	5	0		
+p023-t254	4	6	0		
+p023-t254	5	1	0		
+p023-t254	5	2	700000		
+p023-t254	5	3	700000		
+p023-t254	5	4	0		
+p023-t254	5	5	700000		
+p023-t254	5	6	700000		
+p023-t254	6	1	0		
+p023-t254	6	2	100000		
+p023-t254	6	3	100000		
+p023-t254	6	4	0		
+p023-t254	6	5	100000		
+p023-t254	6	6	100000		
+p023-t254	7	1	0		
+p023-t254	7	2	3000000		
+p023-t254	7	3	3000000		
+p023-t254	7	4	0		
+p023-t254	7	5	3000000		
+p023-t254	7	6	3000000		
+p023-t254	8	1	0		
+p023-t254	8	2	90000000		
+p023-t254	8	3	90000000		
+p023-t254	8	4	0		
+p023-t254	8	5	90000000		
+p023-t254	8	6	90000000		
+p023-t254	9	1	0		
+p023-t254	9	2	357000000		
+p023-t254	9	3	357000000		
+p023-t254	9	4	0		
+p023-t254	9	5	357000000		
+p023-t254	9	6	357000000		
+p033-t266	*	*			budget:budget-general grandeur:ae mission:financement-des-aides-aux-collectivites-pour-l-electrification-rurale programme:p794 titre:t6 unite:euro
+p033-t266	0	2	500000		action:p794-02 etape:lfi exercice:2024
+p033-t266	1	2	300000		action:p794-02 etape:plf exercice:2025
+p033-t266	2	2	500000		action:p794-03 etape:lfi exercice:2024
+p033-t266	3	2	500000		action:p794-03 etape:plf exercice:2025
+p033-t266	4	2	500000		action:p794-04 etape:lfi exercice:2024
+p033-t266	5	2	100000		action:p794-04 etape:plf exercice:2025
+p033-t266	6	2	1000000		action:p794-07 etape:lfi exercice:2024
+p033-t266	7	2	2000000		action:p794-07 etape:plf exercice:2025
+p033-t266	8	2	500000		action:p794-08 etape:lfi exercice:2024
+p033-t266	9	2	100000		action:p794-08 etape:plf exercice:2025
+p033-t266	10	2	3000000		etape:lfi exercice:2024
+p033-t266	11	2	3000000		etape:plf exercice:2025
+p033-t485	*	*			budget:budget-general grandeur:cp mission:financement-des-aides-aux-collectivites-pour-l-electrification-rurale programme:p794 titre:t6 unite:euro
+p033-t485	0	2	500000		action:p794-02 etape:lfi exercice:2024
+p033-t485	1	2	300000		action:p794-02 etape:plf exercice:2025
+p033-t485	2	2	500000		action:p794-03 etape:lfi exercice:2024
+p033-t485	3	2	500000		action:p794-03 etape:plf exercice:2025
+p033-t485	4	2	500000		action:p794-04 etape:lfi exercice:2024
+p033-t485	5	2	100000		action:p794-04 etape:plf exercice:2025
+p033-t485	6	2	1000000		action:p794-07 etape:lfi exercice:2024
+p033-t485	7	2	2000000		action:p794-07 etape:plf exercice:2025
+p033-t485	8	2	500000		action:p794-08 etape:lfi exercice:2024
+p033-t485	9	2	100000		action:p794-08 etape:plf exercice:2025
+p033-t485	10	2	3000000		etape:lfi exercice:2024
+p033-t485	11	2	3000000		etape:plf exercice:2025
+p035-t254	*	*			budget:budget-general etape:plf exercice:2025 mission:financement-des-aides-aux-collectivites-pour-l-electrification-rurale programme:p794 unite:euro
+p035-t254	*	1			grandeur:ae titre:t2
+p035-t254	*	2			grandeur:ae titre:hors-t2
+p035-t254	*	3			grandeur:ae
+p035-t254	*	4			grandeur:cp titre:t2
+p035-t254	*	5			grandeur:cp titre:hors-t2
+p035-t254	*	6			grandeur:cp
+p035-t254	0	*			action:p794-02
+p035-t254	1	*			action:p794-03
+p035-t254	2	*			action:p794-04
+p035-t254	3	*			action:p794-07
+p035-t254	4	*			action:p794-08
+p035-t254	0	1	0		
+p035-t254	0	2	300000		
+p035-t254	0	3	300000		
+p035-t254	0	4	0		
+p035-t254	0	5	300000		
+p035-t254	0	6	300000		
+p035-t254	1	1	0		
+p035-t254	1	2	500000		
+p035-t254	1	3	500000		
+p035-t254	1	4	0		
+p035-t254	1	5	500000		
+p035-t254	1	6	500000		
+p035-t254	2	1	0		
+p035-t254	2	2	100000		
+p035-t254	2	3	100000		
+p035-t254	2	4	0		
+p035-t254	2	5	100000		
+p035-t254	2	6	100000		
+p035-t254	3	1	0		
+p035-t254	3	2	2000000		
+p035-t254	3	3	2000000		
+p035-t254	3	4	0		
+p035-t254	3	5	2000000		
+p035-t254	3	6	2000000		
+p035-t254	4	1	0		
+p035-t254	4	2	100000		
+p035-t254	4	3	100000		
+p035-t254	4	4	0		
+p035-t254	4	5	100000		
+p035-t254	4	6	100000		
+p035-t254	5	1	0		
+p035-t254	5	2	3000000		
+p035-t254	5	3	3000000		
+p035-t254	5	4	0		
+p035-t254	5	5	3000000		
+p035-t254	5	6	3000000		

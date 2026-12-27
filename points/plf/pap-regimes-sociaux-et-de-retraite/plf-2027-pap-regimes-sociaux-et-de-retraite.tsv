@@ -1,357 +1,502 @@
 tableau	rangee	colonne	valeur	facteur	tags
-p012-t193	0	2	4185882889		budget:budget-general etape:lfi exercice:2026 grandeur:ae mission:regimes-sociaux-et-de-retraite programme:p198 unite:euro
-p012-t193	0	5	4185882889		budget:budget-general etape:lfi exercice:2026 grandeur:cp mission:regimes-sociaux-et-de-retraite programme:p198 unite:euro
-p012-t193	1	2	3856323110		budget:budget-general etape:plf exercice:2027 grandeur:ae mission:regimes-sociaux-et-de-retraite programme:p198 unite:euro
-p012-t193	1	5	3856323110		budget:budget-general etape:plf exercice:2027 grandeur:cp mission:regimes-sociaux-et-de-retraite programme:p198 unite:euro
-p012-t193	2	2	3275255358		action:p198-03 budget:budget-general etape:lfi exercice:2026 grandeur:ae mission:regimes-sociaux-et-de-retraite programme:p198 unite:euro
-p012-t193	2	5	3275255358		action:p198-03 budget:budget-general etape:lfi exercice:2026 grandeur:cp mission:regimes-sociaux-et-de-retraite programme:p198 unite:euro
-p012-t193	3	2	2959399234		action:p198-03 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:regimes-sociaux-et-de-retraite programme:p198 unite:euro
-p012-t193	3	5	2959399234		action:p198-03 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:regimes-sociaux-et-de-retraite programme:p198 unite:euro
-p012-t193	4	2	899210955		action:p198-04 budget:budget-general etape:lfi exercice:2026 grandeur:ae mission:regimes-sociaux-et-de-retraite programme:p198 unite:euro
-p012-t193	4	5	899210955		action:p198-04 budget:budget-general etape:lfi exercice:2026 grandeur:cp mission:regimes-sociaux-et-de-retraite programme:p198 unite:euro
-p012-t193	5	2	887253314		action:p198-04 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:regimes-sociaux-et-de-retraite programme:p198 unite:euro
-p012-t193	5	5	887253314		action:p198-04 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:regimes-sociaux-et-de-retraite programme:p198 unite:euro
-p012-t193	6	2	11416576		action:p198-05 budget:budget-general etape:lfi exercice:2026 grandeur:ae mission:regimes-sociaux-et-de-retraite programme:p198 unite:euro
-p012-t193	6	5	11416576		action:p198-05 budget:budget-general etape:lfi exercice:2026 grandeur:cp mission:regimes-sociaux-et-de-retraite programme:p198 unite:euro
-p012-t193	7	2	9670562		action:p198-05 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:regimes-sociaux-et-de-retraite programme:p198 unite:euro
-p012-t193	7	5	9670562		action:p198-05 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:regimes-sociaux-et-de-retraite programme:p198 unite:euro
-p012-t193	8	2	811267991		budget:budget-general etape:lfi exercice:2026 grandeur:ae mission:regimes-sociaux-et-de-retraite programme:p197 unite:euro
-p012-t193	8	5	811267991		budget:budget-general etape:lfi exercice:2026 grandeur:cp mission:regimes-sociaux-et-de-retraite programme:p197 unite:euro
-p012-t193	9	2	786911970		budget:budget-general etape:plf exercice:2027 grandeur:ae mission:regimes-sociaux-et-de-retraite programme:p197 unite:euro
-p012-t193	9	5	786911970		budget:budget-general etape:plf exercice:2027 grandeur:cp mission:regimes-sociaux-et-de-retraite programme:p197 unite:euro
-p012-t193	10	2	811267991		action:p197-01 budget:budget-general etape:lfi exercice:2026 grandeur:ae mission:regimes-sociaux-et-de-retraite programme:p197 unite:euro
-p012-t193	10	5	811267991		action:p197-01 budget:budget-general etape:lfi exercice:2026 grandeur:cp mission:regimes-sociaux-et-de-retraite programme:p197 unite:euro
-p012-t193	11	2	786911970		action:p197-01 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:regimes-sociaux-et-de-retraite programme:p197 unite:euro
-p012-t193	11	5	786911970		action:p197-01 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:regimes-sociaux-et-de-retraite programme:p197 unite:euro
-p012-t193	12	2	1070727204		budget:budget-general etape:lfi exercice:2026 grandeur:ae mission:regimes-sociaux-et-de-retraite programme:p195 unite:euro
-p012-t193	12	5	1070727204		budget:budget-general etape:lfi exercice:2026 grandeur:cp mission:regimes-sociaux-et-de-retraite programme:p195 unite:euro
-p012-t193	13	2	998980968		budget:budget-general etape:plf exercice:2027 grandeur:ae mission:regimes-sociaux-et-de-retraite programme:p195 unite:euro
-p012-t193	13	5	998980968		budget:budget-general etape:plf exercice:2027 grandeur:cp mission:regimes-sociaux-et-de-retraite programme:p195 unite:euro
-p012-t193	14	2	839166047		action:p195-01 budget:budget-general etape:lfi exercice:2026 grandeur:ae mission:regimes-sociaux-et-de-retraite programme:p195 unite:euro
-p012-t193	14	5	839166047		action:p195-01 budget:budget-general etape:lfi exercice:2026 grandeur:cp mission:regimes-sociaux-et-de-retraite programme:p195 unite:euro
-p012-t193	15	2	779511217		action:p195-01 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:regimes-sociaux-et-de-retraite programme:p195 unite:euro
-p012-t193	15	5	779511217		action:p195-01 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:regimes-sociaux-et-de-retraite programme:p195 unite:euro
-p012-t193	16	2	129779647		action:p195-02 budget:budget-general etape:lfi exercice:2026 grandeur:ae mission:regimes-sociaux-et-de-retraite programme:p195 unite:euro
-p012-t193	16	5	129779647		action:p195-02 budget:budget-general etape:lfi exercice:2026 grandeur:cp mission:regimes-sociaux-et-de-retraite programme:p195 unite:euro
-p012-t193	17	2	123726256		action:p195-02 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:regimes-sociaux-et-de-retraite programme:p195 unite:euro
-p012-t193	17	5	123726256		action:p195-02 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:regimes-sociaux-et-de-retraite programme:p195 unite:euro
-p012-t193	18	2	578023		action:p195-04 budget:budget-general etape:lfi exercice:2026 grandeur:ae mission:regimes-sociaux-et-de-retraite programme:p195 unite:euro
-p012-t193	18	5	578023		action:p195-04 budget:budget-general etape:lfi exercice:2026 grandeur:cp mission:regimes-sociaux-et-de-retraite programme:p195 unite:euro
-p012-t193	19	2	496921		action:p195-04 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:regimes-sociaux-et-de-retraite programme:p195 unite:euro
-p012-t193	19	5	496921		action:p195-04 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:regimes-sociaux-et-de-retraite programme:p195 unite:euro
-p012-t193	20	2	4823155		action:p195-05 budget:budget-general etape:lfi exercice:2026 grandeur:ae mission:regimes-sociaux-et-de-retraite programme:p195 unite:euro
-p012-t193	20	5	4823155		action:p195-05 budget:budget-general etape:lfi exercice:2026 grandeur:cp mission:regimes-sociaux-et-de-retraite programme:p195 unite:euro
-p012-t193	21	2	5067360		action:p195-05 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:regimes-sociaux-et-de-retraite programme:p195 unite:euro
-p012-t193	21	5	5067360		action:p195-05 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:regimes-sociaux-et-de-retraite programme:p195 unite:euro
-p012-t193	22	2	24163192		action:p195-06 budget:budget-general etape:lfi exercice:2026 grandeur:ae mission:regimes-sociaux-et-de-retraite programme:p195 unite:euro
-p012-t193	22	5	24163192		action:p195-06 budget:budget-general etape:lfi exercice:2026 grandeur:cp mission:regimes-sociaux-et-de-retraite programme:p195 unite:euro
-p012-t193	23	2	25520369		action:p195-06 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:regimes-sociaux-et-de-retraite programme:p195 unite:euro
-p012-t193	23	5	25520369		action:p195-06 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:regimes-sociaux-et-de-retraite programme:p195 unite:euro
-p012-t193	24	2	58620		action:p195-07 budget:budget-general etape:lfi exercice:2026 grandeur:ae mission:regimes-sociaux-et-de-retraite programme:p195 unite:euro
-p012-t193	24	5	58620		action:p195-07 budget:budget-general etape:lfi exercice:2026 grandeur:cp mission:regimes-sociaux-et-de-retraite programme:p195 unite:euro
-p012-t193	25	2	39228		action:p195-07 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:regimes-sociaux-et-de-retraite programme:p195 unite:euro
-p012-t193	25	5	39228		action:p195-07 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:regimes-sociaux-et-de-retraite programme:p195 unite:euro
-p012-t193	26	2	72158520		action:p195-08 budget:budget-general etape:lfi exercice:2026 grandeur:ae mission:regimes-sociaux-et-de-retraite programme:p195 unite:euro
-p012-t193	26	5	72158520		action:p195-08 budget:budget-general etape:lfi exercice:2026 grandeur:cp mission:regimes-sociaux-et-de-retraite programme:p195 unite:euro
-p012-t193	27	2	52000000		action:p195-08 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:regimes-sociaux-et-de-retraite programme:p195 unite:euro
-p012-t193	27	5	52000000		action:p195-08 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:regimes-sociaux-et-de-retraite programme:p195 unite:euro
-p012-t193	28	2	9719617		action:p195-12 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:regimes-sociaux-et-de-retraite programme:p195 unite:euro
-p012-t193	28	5	9719617		action:p195-12 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:regimes-sociaux-et-de-retraite programme:p195 unite:euro
-p012-t193	29	2	2900000		action:p195-13 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:regimes-sociaux-et-de-retraite programme:p195 unite:euro
-p012-t193	29	5	2900000		action:p195-13 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:regimes-sociaux-et-de-retraite programme:p195 unite:euro
-p012-t193	30	2	630877815		budget:budget-general etape:plf exercice:2027 grandeur:ae mission:regimes-sociaux-et-de-retraite programme:p196 unite:euro
-p012-t193	30	5	630877815		budget:budget-general etape:plf exercice:2027 grandeur:cp mission:regimes-sociaux-et-de-retraite programme:p196 unite:euro
-p012-t193	31	2	106041436		action:p196-01 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:regimes-sociaux-et-de-retraite programme:p196 unite:euro
-p012-t193	31	5	106041436		action:p196-01 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:regimes-sociaux-et-de-retraite programme:p196 unite:euro
-p012-t193	32	2	524836379		action:p196-02 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:regimes-sociaux-et-de-retraite programme:p196 unite:euro
-p012-t193	32	5	524836379		action:p196-02 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:regimes-sociaux-et-de-retraite programme:p196 unite:euro
-p012-t193	33	2	6067878084		budget:budget-general etape:lfi exercice:2026 grandeur:ae mission:regimes-sociaux-et-de-retraite unite:euro
-p012-t193	33	5	6067878084		budget:budget-general etape:lfi exercice:2026 grandeur:cp mission:regimes-sociaux-et-de-retraite unite:euro
-p012-t193	34	2	6273093863		budget:budget-general etape:plf exercice:2027 grandeur:ae mission:regimes-sociaux-et-de-retraite unite:euro
-p012-t193	34	5	6273093863		budget:budget-general etape:plf exercice:2027 grandeur:cp mission:regimes-sociaux-et-de-retraite unite:euro
-p022-t266	0	2	3275255358		action:p198-03 budget:budget-general etape:lfi exercice:2026 grandeur:ae mission:regimes-sociaux-et-de-retraite programme:p198 titre:t6 unite:euro
-p022-t266	1	2	2959399234		action:p198-03 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:regimes-sociaux-et-de-retraite programme:p198 titre:t6 unite:euro
-p022-t266	2	2	899210955		action:p198-04 budget:budget-general etape:lfi exercice:2026 grandeur:ae mission:regimes-sociaux-et-de-retraite programme:p198 titre:t6 unite:euro
-p022-t266	3	2	887253314		action:p198-04 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:regimes-sociaux-et-de-retraite programme:p198 titre:t6 unite:euro
-p022-t266	4	2	11416576		action:p198-05 budget:budget-general etape:lfi exercice:2026 grandeur:ae mission:regimes-sociaux-et-de-retraite programme:p198 titre:t6 unite:euro
-p022-t266	5	2	9670562		action:p198-05 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:regimes-sociaux-et-de-retraite programme:p198 titre:t6 unite:euro
-p022-t266	6	2	4185882889		budget:budget-general etape:lfi exercice:2026 grandeur:ae mission:regimes-sociaux-et-de-retraite programme:p198 titre:t6 unite:euro
-p022-t266	7	2	3856323110		budget:budget-general etape:plf exercice:2027 grandeur:ae mission:regimes-sociaux-et-de-retraite programme:p198 titre:t6 unite:euro
-p022-t441	0	2	3275255358		action:p198-03 budget:budget-general etape:lfi exercice:2026 grandeur:cp mission:regimes-sociaux-et-de-retraite programme:p198 titre:t6 unite:euro
-p022-t441	1	2	2959399234		action:p198-03 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:regimes-sociaux-et-de-retraite programme:p198 titre:t6 unite:euro
-p022-t441	2	2	899210955		action:p198-04 budget:budget-general etape:lfi exercice:2026 grandeur:cp mission:regimes-sociaux-et-de-retraite programme:p198 titre:t6 unite:euro
-p022-t441	3	2	887253314		action:p198-04 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:regimes-sociaux-et-de-retraite programme:p198 titre:t6 unite:euro
-p022-t441	4	2	11416576		action:p198-05 budget:budget-general etape:lfi exercice:2026 grandeur:cp mission:regimes-sociaux-et-de-retraite programme:p198 titre:t6 unite:euro
-p022-t441	5	2	9670562		action:p198-05 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:regimes-sociaux-et-de-retraite programme:p198 titre:t6 unite:euro
-p022-t441	6	2	4185882889		budget:budget-general etape:lfi exercice:2026 grandeur:cp mission:regimes-sociaux-et-de-retraite programme:p198 titre:t6 unite:euro
-p022-t441	7	2	3856323110		budget:budget-general etape:plf exercice:2027 grandeur:cp mission:regimes-sociaux-et-de-retraite programme:p198 titre:t6 unite:euro
-p024-t254	0	1	0		action:p198-03 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:regimes-sociaux-et-de-retraite programme:p198 titre:t2 unite:euro
-p024-t254	0	2	2959399234		action:p198-03 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:regimes-sociaux-et-de-retraite programme:p198 titre:hors-t2 unite:euro
-p024-t254	0	3	2959399234		action:p198-03 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:regimes-sociaux-et-de-retraite programme:p198 unite:euro
-p024-t254	0	4	0		action:p198-03 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:regimes-sociaux-et-de-retraite programme:p198 titre:t2 unite:euro
-p024-t254	0	5	2959399234		action:p198-03 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:regimes-sociaux-et-de-retraite programme:p198 titre:hors-t2 unite:euro
-p024-t254	0	6	2959399234		action:p198-03 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:regimes-sociaux-et-de-retraite programme:p198 unite:euro
-p024-t254	1	1	0		action:p198-04 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:regimes-sociaux-et-de-retraite programme:p198 titre:t2 unite:euro
-p024-t254	1	2	887253314		action:p198-04 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:regimes-sociaux-et-de-retraite programme:p198 titre:hors-t2 unite:euro
-p024-t254	1	3	887253314		action:p198-04 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:regimes-sociaux-et-de-retraite programme:p198 unite:euro
-p024-t254	1	4	0		action:p198-04 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:regimes-sociaux-et-de-retraite programme:p198 titre:t2 unite:euro
-p024-t254	1	5	887253314		action:p198-04 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:regimes-sociaux-et-de-retraite programme:p198 titre:hors-t2 unite:euro
-p024-t254	1	6	887253314		action:p198-04 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:regimes-sociaux-et-de-retraite programme:p198 unite:euro
-p024-t254	2	1	0		action:p198-05 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:regimes-sociaux-et-de-retraite programme:p198 titre:t2 unite:euro
-p024-t254	2	2	9670562		action:p198-05 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:regimes-sociaux-et-de-retraite programme:p198 titre:hors-t2 unite:euro
-p024-t254	2	3	9670562		action:p198-05 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:regimes-sociaux-et-de-retraite programme:p198 unite:euro
-p024-t254	2	4	0		action:p198-05 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:regimes-sociaux-et-de-retraite programme:p198 titre:t2 unite:euro
-p024-t254	2	5	9670562		action:p198-05 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:regimes-sociaux-et-de-retraite programme:p198 titre:hors-t2 unite:euro
-p024-t254	2	6	9670562		action:p198-05 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:regimes-sociaux-et-de-retraite programme:p198 unite:euro
-p024-t254	3	1	0		budget:budget-general etape:plf exercice:2027 grandeur:ae mission:regimes-sociaux-et-de-retraite programme:p198 titre:t2 unite:euro
-p024-t254	3	2	3856323110		budget:budget-general etape:plf exercice:2027 grandeur:ae mission:regimes-sociaux-et-de-retraite programme:p198 titre:hors-t2 unite:euro
-p024-t254	3	3	3856323110		budget:budget-general etape:plf exercice:2027 grandeur:ae mission:regimes-sociaux-et-de-retraite programme:p198 unite:euro
-p024-t254	3	4	0		budget:budget-general etape:plf exercice:2027 grandeur:cp mission:regimes-sociaux-et-de-retraite programme:p198 titre:t2 unite:euro
-p024-t254	3	5	3856323110		budget:budget-general etape:plf exercice:2027 grandeur:cp mission:regimes-sociaux-et-de-retraite programme:p198 titre:hors-t2 unite:euro
-p024-t254	3	6	3856323110		budget:budget-general etape:plf exercice:2027 grandeur:cp mission:regimes-sociaux-et-de-retraite programme:p198 unite:euro
-p039-t266	0	2	11394716		action:p197-01 budget:budget-general etape:lfi exercice:2026 grandeur:ae mission:regimes-sociaux-et-de-retraite programme:p197 titre:t3 unite:euro
-p039-t266	0	3	799873275		action:p197-01 budget:budget-general etape:lfi exercice:2026 grandeur:ae mission:regimes-sociaux-et-de-retraite programme:p197 titre:t6 unite:euro
-p039-t266	0	4	811267991		action:p197-01 budget:budget-general etape:lfi exercice:2026 grandeur:ae mission:regimes-sociaux-et-de-retraite programme:p197 unite:euro
-p039-t266	1	2	11166850		action:p197-01 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:regimes-sociaux-et-de-retraite programme:p197 titre:t3 unite:euro
-p039-t266	1	3	775745120		action:p197-01 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:regimes-sociaux-et-de-retraite programme:p197 titre:t6 unite:euro
-p039-t266	1	4	786911970		action:p197-01 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:regimes-sociaux-et-de-retraite programme:p197 unite:euro
-p039-t266	2	2	11394716		budget:budget-general etape:lfi exercice:2026 grandeur:ae mission:regimes-sociaux-et-de-retraite programme:p197 titre:t3 unite:euro
-p039-t266	2	3	799873275		budget:budget-general etape:lfi exercice:2026 grandeur:ae mission:regimes-sociaux-et-de-retraite programme:p197 titre:t6 unite:euro
-p039-t266	2	4	811267991		budget:budget-general etape:lfi exercice:2026 grandeur:ae mission:regimes-sociaux-et-de-retraite programme:p197 unite:euro
-p039-t266	3	2	11166850		budget:budget-general etape:plf exercice:2027 grandeur:ae mission:regimes-sociaux-et-de-retraite programme:p197 titre:t3 unite:euro
-p039-t266	3	3	775745120		budget:budget-general etape:plf exercice:2027 grandeur:ae mission:regimes-sociaux-et-de-retraite programme:p197 titre:t6 unite:euro
-p039-t266	3	4	786911970		budget:budget-general etape:plf exercice:2027 grandeur:ae mission:regimes-sociaux-et-de-retraite programme:p197 unite:euro
-p039-t398	0	2	11394716		action:p197-01 budget:budget-general etape:lfi exercice:2026 grandeur:cp mission:regimes-sociaux-et-de-retraite programme:p197 titre:t3 unite:euro
-p039-t398	0	3	799873275		action:p197-01 budget:budget-general etape:lfi exercice:2026 grandeur:cp mission:regimes-sociaux-et-de-retraite programme:p197 titre:t6 unite:euro
-p039-t398	0	4	811267991		action:p197-01 budget:budget-general etape:lfi exercice:2026 grandeur:cp mission:regimes-sociaux-et-de-retraite programme:p197 unite:euro
-p039-t398	1	2	11166850		action:p197-01 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:regimes-sociaux-et-de-retraite programme:p197 titre:t3 unite:euro
-p039-t398	1	3	775745120		action:p197-01 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:regimes-sociaux-et-de-retraite programme:p197 titre:t6 unite:euro
-p039-t398	1	4	786911970		action:p197-01 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:regimes-sociaux-et-de-retraite programme:p197 unite:euro
-p039-t398	2	2	11394716		budget:budget-general etape:lfi exercice:2026 grandeur:cp mission:regimes-sociaux-et-de-retraite programme:p197 titre:t3 unite:euro
-p039-t398	2	3	799873275		budget:budget-general etape:lfi exercice:2026 grandeur:cp mission:regimes-sociaux-et-de-retraite programme:p197 titre:t6 unite:euro
-p039-t398	2	4	811267991		budget:budget-general etape:lfi exercice:2026 grandeur:cp mission:regimes-sociaux-et-de-retraite programme:p197 unite:euro
-p039-t398	3	2	11166850		budget:budget-general etape:plf exercice:2027 grandeur:cp mission:regimes-sociaux-et-de-retraite programme:p197 titre:t3 unite:euro
-p039-t398	3	3	775745120		budget:budget-general etape:plf exercice:2027 grandeur:cp mission:regimes-sociaux-et-de-retraite programme:p197 titre:t6 unite:euro
-p039-t398	3	4	786911970		budget:budget-general etape:plf exercice:2027 grandeur:cp mission:regimes-sociaux-et-de-retraite programme:p197 unite:euro
-p042-t254	0	1	0		action:p197-01 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:regimes-sociaux-et-de-retraite programme:p197 titre:t2 unite:euro
-p042-t254	0	2	786911970		action:p197-01 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:regimes-sociaux-et-de-retraite programme:p197 titre:hors-t2 unite:euro
-p042-t254	0	3	786911970		action:p197-01 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:regimes-sociaux-et-de-retraite programme:p197 unite:euro
-p042-t254	0	4	0		action:p197-01 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:regimes-sociaux-et-de-retraite programme:p197 titre:t2 unite:euro
-p042-t254	0	5	786911970		action:p197-01 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:regimes-sociaux-et-de-retraite programme:p197 titre:hors-t2 unite:euro
-p042-t254	0	6	786911970		action:p197-01 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:regimes-sociaux-et-de-retraite programme:p197 unite:euro
-p042-t254	1	1	0		budget:budget-general etape:plf exercice:2027 grandeur:ae mission:regimes-sociaux-et-de-retraite programme:p197 titre:t2 unite:euro
-p042-t254	1	2	786911970		budget:budget-general etape:plf exercice:2027 grandeur:ae mission:regimes-sociaux-et-de-retraite programme:p197 titre:hors-t2 unite:euro
-p042-t254	1	3	786911970		budget:budget-general etape:plf exercice:2027 grandeur:ae mission:regimes-sociaux-et-de-retraite programme:p197 unite:euro
-p042-t254	1	4	0		budget:budget-general etape:plf exercice:2027 grandeur:cp mission:regimes-sociaux-et-de-retraite programme:p197 titre:t2 unite:euro
-p042-t254	1	5	786911970		budget:budget-general etape:plf exercice:2027 grandeur:cp mission:regimes-sociaux-et-de-retraite programme:p197 titre:hors-t2 unite:euro
-p042-t254	1	6	786911970		budget:budget-general etape:plf exercice:2027 grandeur:cp mission:regimes-sociaux-et-de-retraite programme:p197 unite:euro
-p060-t266	0	2	0		action:p195-01 budget:budget-general etape:lfi exercice:2026 grandeur:ae mission:regimes-sociaux-et-de-retraite programme:p195 titre:t3 unite:euro
-p060-t266	0	3	839166047		action:p195-01 budget:budget-general etape:lfi exercice:2026 grandeur:ae mission:regimes-sociaux-et-de-retraite programme:p195 titre:t6 unite:euro
-p060-t266	0	4	839166047		action:p195-01 budget:budget-general etape:lfi exercice:2026 grandeur:ae mission:regimes-sociaux-et-de-retraite programme:p195 unite:euro
-p060-t266	1	2	0		action:p195-01 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:regimes-sociaux-et-de-retraite programme:p195 titre:t3 unite:euro
-p060-t266	1	3	779511217		action:p195-01 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:regimes-sociaux-et-de-retraite programme:p195 titre:t6 unite:euro
-p060-t266	1	4	779511217		action:p195-01 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:regimes-sociaux-et-de-retraite programme:p195 unite:euro
-p060-t266	2	2	0		action:p195-02 budget:budget-general etape:lfi exercice:2026 grandeur:ae mission:regimes-sociaux-et-de-retraite programme:p195 titre:t3 unite:euro
-p060-t266	2	3	129779647		action:p195-02 budget:budget-general etape:lfi exercice:2026 grandeur:ae mission:regimes-sociaux-et-de-retraite programme:p195 titre:t6 unite:euro
-p060-t266	2	4	129779647		action:p195-02 budget:budget-general etape:lfi exercice:2026 grandeur:ae mission:regimes-sociaux-et-de-retraite programme:p195 unite:euro
-p060-t266	3	2	0		action:p195-02 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:regimes-sociaux-et-de-retraite programme:p195 titre:t3 unite:euro
-p060-t266	3	3	123726256		action:p195-02 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:regimes-sociaux-et-de-retraite programme:p195 titre:t6 unite:euro
-p060-t266	3	4	123726256		action:p195-02 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:regimes-sociaux-et-de-retraite programme:p195 unite:euro
-p060-t266	4	2	0		action:p195-04 budget:budget-general etape:lfi exercice:2026 grandeur:ae mission:regimes-sociaux-et-de-retraite programme:p195 titre:t3 unite:euro
-p060-t266	4	3	578023		action:p195-04 budget:budget-general etape:lfi exercice:2026 grandeur:ae mission:regimes-sociaux-et-de-retraite programme:p195 titre:t6 unite:euro
-p060-t266	4	4	578023		action:p195-04 budget:budget-general etape:lfi exercice:2026 grandeur:ae mission:regimes-sociaux-et-de-retraite programme:p195 unite:euro
-p060-t266	5	2	0		action:p195-04 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:regimes-sociaux-et-de-retraite programme:p195 titre:t3 unite:euro
-p060-t266	5	3	496921		action:p195-04 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:regimes-sociaux-et-de-retraite programme:p195 titre:t6 unite:euro
-p060-t266	5	4	496921		action:p195-04 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:regimes-sociaux-et-de-retraite programme:p195 unite:euro
-p060-t266	6	2	51064		action:p195-05 budget:budget-general etape:lfi exercice:2026 grandeur:ae mission:regimes-sociaux-et-de-retraite programme:p195 titre:t3 unite:euro
-p060-t266	6	3	4772091		action:p195-05 budget:budget-general etape:lfi exercice:2026 grandeur:ae mission:regimes-sociaux-et-de-retraite programme:p195 titre:t6 unite:euro
-p060-t266	6	4	4823155		action:p195-05 budget:budget-general etape:lfi exercice:2026 grandeur:ae mission:regimes-sociaux-et-de-retraite programme:p195 unite:euro
-p060-t266	7	2	0		action:p195-05 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:regimes-sociaux-et-de-retraite programme:p195 titre:t3 unite:euro
-p060-t266	7	3	5067360		action:p195-05 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:regimes-sociaux-et-de-retraite programme:p195 titre:t6 unite:euro
-p060-t266	7	4	5067360		action:p195-05 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:regimes-sociaux-et-de-retraite programme:p195 unite:euro
-p060-t266	8	2	0		action:p195-06 budget:budget-general etape:lfi exercice:2026 grandeur:ae mission:regimes-sociaux-et-de-retraite programme:p195 titre:t3 unite:euro
-p060-t266	8	3	24163192		action:p195-06 budget:budget-general etape:lfi exercice:2026 grandeur:ae mission:regimes-sociaux-et-de-retraite programme:p195 titre:t6 unite:euro
-p060-t266	8	4	24163192		action:p195-06 budget:budget-general etape:lfi exercice:2026 grandeur:ae mission:regimes-sociaux-et-de-retraite programme:p195 unite:euro
-p060-t266	9	2	0		action:p195-06 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:regimes-sociaux-et-de-retraite programme:p195 titre:t3 unite:euro
-p060-t266	9	3	25520369		action:p195-06 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:regimes-sociaux-et-de-retraite programme:p195 titre:t6 unite:euro
-p060-t266	9	4	25520369		action:p195-06 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:regimes-sociaux-et-de-retraite programme:p195 unite:euro
-p060-t266	10	2	0		action:p195-07 budget:budget-general etape:lfi exercice:2026 grandeur:ae mission:regimes-sociaux-et-de-retraite programme:p195 titre:t3 unite:euro
-p060-t266	10	3	58620		action:p195-07 budget:budget-general etape:lfi exercice:2026 grandeur:ae mission:regimes-sociaux-et-de-retraite programme:p195 titre:t6 unite:euro
-p060-t266	10	4	58620		action:p195-07 budget:budget-general etape:lfi exercice:2026 grandeur:ae mission:regimes-sociaux-et-de-retraite programme:p195 unite:euro
-p060-t266	11	2	0		action:p195-07 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:regimes-sociaux-et-de-retraite programme:p195 titre:t3 unite:euro
-p060-t266	11	3	39228		action:p195-07 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:regimes-sociaux-et-de-retraite programme:p195 titre:t6 unite:euro
-p060-t266	11	4	39228		action:p195-07 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:regimes-sociaux-et-de-retraite programme:p195 unite:euro
-p060-t266	12	2	0		action:p195-08 budget:budget-general etape:lfi exercice:2026 grandeur:ae mission:regimes-sociaux-et-de-retraite programme:p195 titre:t3 unite:euro
-p060-t266	12	3	72158520		action:p195-08 budget:budget-general etape:lfi exercice:2026 grandeur:ae mission:regimes-sociaux-et-de-retraite programme:p195 titre:t6 unite:euro
-p060-t266	12	4	72158520		action:p195-08 budget:budget-general etape:lfi exercice:2026 grandeur:ae mission:regimes-sociaux-et-de-retraite programme:p195 unite:euro
-p060-t266	13	2	0		action:p195-08 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:regimes-sociaux-et-de-retraite programme:p195 titre:t3 unite:euro
-p060-t266	13	3	52000000		action:p195-08 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:regimes-sociaux-et-de-retraite programme:p195 titre:t6 unite:euro
-p060-t266	13	4	52000000		action:p195-08 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:regimes-sociaux-et-de-retraite programme:p195 unite:euro
-p060-t266	14	2	0		action:p195-12 budget:budget-general etape:lfi exercice:2026 grandeur:ae mission:regimes-sociaux-et-de-retraite programme:p195 titre:t3 unite:euro
-p060-t266	14	3	0		action:p195-12 budget:budget-general etape:lfi exercice:2026 grandeur:ae mission:regimes-sociaux-et-de-retraite programme:p195 titre:t6 unite:euro
-p060-t266	14	4	0		action:p195-12 budget:budget-general etape:lfi exercice:2026 grandeur:ae mission:regimes-sociaux-et-de-retraite programme:p195 unite:euro
-p060-t266	15	2	0		action:p195-12 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:regimes-sociaux-et-de-retraite programme:p195 titre:t3 unite:euro
-p060-t266	15	3	9719617		action:p195-12 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:regimes-sociaux-et-de-retraite programme:p195 titre:t6 unite:euro
-p060-t266	15	4	9719617		action:p195-12 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:regimes-sociaux-et-de-retraite programme:p195 unite:euro
-p060-t266	16	2	0		action:p195-13 budget:budget-general etape:lfi exercice:2026 grandeur:ae mission:regimes-sociaux-et-de-retraite programme:p195 titre:t3 unite:euro
-p060-t266	16	3	0		action:p195-13 budget:budget-general etape:lfi exercice:2026 grandeur:ae mission:regimes-sociaux-et-de-retraite programme:p195 titre:t6 unite:euro
-p060-t266	16	4	0		action:p195-13 budget:budget-general etape:lfi exercice:2026 grandeur:ae mission:regimes-sociaux-et-de-retraite programme:p195 unite:euro
-p060-t266	17	2	0		action:p195-13 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:regimes-sociaux-et-de-retraite programme:p195 titre:t3 unite:euro
-p060-t266	17	3	2900000		action:p195-13 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:regimes-sociaux-et-de-retraite programme:p195 titre:t6 unite:euro
-p060-t266	17	4	2900000		action:p195-13 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:regimes-sociaux-et-de-retraite programme:p195 unite:euro
-p060-t266	18	2	51064		budget:budget-general etape:lfi exercice:2026 grandeur:ae mission:regimes-sociaux-et-de-retraite programme:p195 titre:t3 unite:euro
-p060-t266	18	3	1070676140		budget:budget-general etape:lfi exercice:2026 grandeur:ae mission:regimes-sociaux-et-de-retraite programme:p195 titre:t6 unite:euro
-p060-t266	18	4	1070727204		budget:budget-general etape:lfi exercice:2026 grandeur:ae mission:regimes-sociaux-et-de-retraite programme:p195 unite:euro
-p060-t266	19	2	0		budget:budget-general etape:plf exercice:2027 grandeur:ae mission:regimes-sociaux-et-de-retraite programme:p195 titre:t3 unite:euro
-p060-t266	19	3	998980968		budget:budget-general etape:plf exercice:2027 grandeur:ae mission:regimes-sociaux-et-de-retraite programme:p195 titre:t6 unite:euro
-p060-t266	19	4	998980968		budget:budget-general etape:plf exercice:2027 grandeur:ae mission:regimes-sociaux-et-de-retraite programme:p195 unite:euro
-p061-t136	0	2	0		action:p195-01 budget:budget-general etape:lfi exercice:2026 grandeur:cp mission:regimes-sociaux-et-de-retraite programme:p195 titre:t3 unite:euro
-p061-t136	0	3	839166047		action:p195-01 budget:budget-general etape:lfi exercice:2026 grandeur:cp mission:regimes-sociaux-et-de-retraite programme:p195 titre:t6 unite:euro
-p061-t136	0	4	839166047		action:p195-01 budget:budget-general etape:lfi exercice:2026 grandeur:cp mission:regimes-sociaux-et-de-retraite programme:p195 unite:euro
-p061-t136	1	2	0		action:p195-01 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:regimes-sociaux-et-de-retraite programme:p195 titre:t3 unite:euro
-p061-t136	1	3	779511217		action:p195-01 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:regimes-sociaux-et-de-retraite programme:p195 titre:t6 unite:euro
-p061-t136	1	4	779511217		action:p195-01 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:regimes-sociaux-et-de-retraite programme:p195 unite:euro
-p061-t136	2	2	0		action:p195-02 budget:budget-general etape:lfi exercice:2026 grandeur:cp mission:regimes-sociaux-et-de-retraite programme:p195 titre:t3 unite:euro
-p061-t136	2	3	129779647		action:p195-02 budget:budget-general etape:lfi exercice:2026 grandeur:cp mission:regimes-sociaux-et-de-retraite programme:p195 titre:t6 unite:euro
-p061-t136	2	4	129779647		action:p195-02 budget:budget-general etape:lfi exercice:2026 grandeur:cp mission:regimes-sociaux-et-de-retraite programme:p195 unite:euro
-p061-t136	3	2	0		action:p195-02 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:regimes-sociaux-et-de-retraite programme:p195 titre:t3 unite:euro
-p061-t136	3	3	123726256		action:p195-02 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:regimes-sociaux-et-de-retraite programme:p195 titre:t6 unite:euro
-p061-t136	3	4	123726256		action:p195-02 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:regimes-sociaux-et-de-retraite programme:p195 unite:euro
-p061-t136	4	2	0		action:p195-04 budget:budget-general etape:lfi exercice:2026 grandeur:cp mission:regimes-sociaux-et-de-retraite programme:p195 titre:t3 unite:euro
-p061-t136	4	3	578023		action:p195-04 budget:budget-general etape:lfi exercice:2026 grandeur:cp mission:regimes-sociaux-et-de-retraite programme:p195 titre:t6 unite:euro
-p061-t136	4	4	578023		action:p195-04 budget:budget-general etape:lfi exercice:2026 grandeur:cp mission:regimes-sociaux-et-de-retraite programme:p195 unite:euro
-p061-t136	5	2	0		action:p195-04 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:regimes-sociaux-et-de-retraite programme:p195 titre:t3 unite:euro
-p061-t136	5	3	496921		action:p195-04 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:regimes-sociaux-et-de-retraite programme:p195 titre:t6 unite:euro
-p061-t136	5	4	496921		action:p195-04 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:regimes-sociaux-et-de-retraite programme:p195 unite:euro
-p061-t136	6	2	51064		action:p195-05 budget:budget-general etape:lfi exercice:2026 grandeur:cp mission:regimes-sociaux-et-de-retraite programme:p195 titre:t3 unite:euro
-p061-t136	6	3	4772091		action:p195-05 budget:budget-general etape:lfi exercice:2026 grandeur:cp mission:regimes-sociaux-et-de-retraite programme:p195 titre:t6 unite:euro
-p061-t136	6	4	4823155		action:p195-05 budget:budget-general etape:lfi exercice:2026 grandeur:cp mission:regimes-sociaux-et-de-retraite programme:p195 unite:euro
-p061-t136	7	2	0		action:p195-05 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:regimes-sociaux-et-de-retraite programme:p195 titre:t3 unite:euro
-p061-t136	7	3	5067360		action:p195-05 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:regimes-sociaux-et-de-retraite programme:p195 titre:t6 unite:euro
-p061-t136	7	4	5067360		action:p195-05 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:regimes-sociaux-et-de-retraite programme:p195 unite:euro
-p061-t136	8	2	0		action:p195-06 budget:budget-general etape:lfi exercice:2026 grandeur:cp mission:regimes-sociaux-et-de-retraite programme:p195 titre:t3 unite:euro
-p061-t136	8	3	24163192		action:p195-06 budget:budget-general etape:lfi exercice:2026 grandeur:cp mission:regimes-sociaux-et-de-retraite programme:p195 titre:t6 unite:euro
-p061-t136	8	4	24163192		action:p195-06 budget:budget-general etape:lfi exercice:2026 grandeur:cp mission:regimes-sociaux-et-de-retraite programme:p195 unite:euro
-p061-t136	9	2	0		action:p195-06 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:regimes-sociaux-et-de-retraite programme:p195 titre:t3 unite:euro
-p061-t136	9	3	25520369		action:p195-06 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:regimes-sociaux-et-de-retraite programme:p195 titre:t6 unite:euro
-p061-t136	9	4	25520369		action:p195-06 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:regimes-sociaux-et-de-retraite programme:p195 unite:euro
-p061-t136	10	2	0		action:p195-07 budget:budget-general etape:lfi exercice:2026 grandeur:cp mission:regimes-sociaux-et-de-retraite programme:p195 titre:t3 unite:euro
-p061-t136	10	3	58620		action:p195-07 budget:budget-general etape:lfi exercice:2026 grandeur:cp mission:regimes-sociaux-et-de-retraite programme:p195 titre:t6 unite:euro
-p061-t136	10	4	58620		action:p195-07 budget:budget-general etape:lfi exercice:2026 grandeur:cp mission:regimes-sociaux-et-de-retraite programme:p195 unite:euro
-p061-t136	11	2	0		action:p195-07 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:regimes-sociaux-et-de-retraite programme:p195 titre:t3 unite:euro
-p061-t136	11	3	39228		action:p195-07 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:regimes-sociaux-et-de-retraite programme:p195 titre:t6 unite:euro
-p061-t136	11	4	39228		action:p195-07 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:regimes-sociaux-et-de-retraite programme:p195 unite:euro
-p061-t136	12	2	0		action:p195-08 budget:budget-general etape:lfi exercice:2026 grandeur:cp mission:regimes-sociaux-et-de-retraite programme:p195 titre:t3 unite:euro
-p061-t136	12	3	72158520		action:p195-08 budget:budget-general etape:lfi exercice:2026 grandeur:cp mission:regimes-sociaux-et-de-retraite programme:p195 titre:t6 unite:euro
-p061-t136	12	4	72158520		action:p195-08 budget:budget-general etape:lfi exercice:2026 grandeur:cp mission:regimes-sociaux-et-de-retraite programme:p195 unite:euro
-p061-t136	13	2	0		action:p195-08 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:regimes-sociaux-et-de-retraite programme:p195 titre:t3 unite:euro
-p061-t136	13	3	52000000		action:p195-08 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:regimes-sociaux-et-de-retraite programme:p195 titre:t6 unite:euro
-p061-t136	13	4	52000000		action:p195-08 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:regimes-sociaux-et-de-retraite programme:p195 unite:euro
-p061-t136	14	2	0		action:p195-12 budget:budget-general etape:lfi exercice:2026 grandeur:cp mission:regimes-sociaux-et-de-retraite programme:p195 titre:t3 unite:euro
-p061-t136	14	3	0		action:p195-12 budget:budget-general etape:lfi exercice:2026 grandeur:cp mission:regimes-sociaux-et-de-retraite programme:p195 titre:t6 unite:euro
-p061-t136	14	4	0		action:p195-12 budget:budget-general etape:lfi exercice:2026 grandeur:cp mission:regimes-sociaux-et-de-retraite programme:p195 unite:euro
-p061-t136	15	2	0		action:p195-12 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:regimes-sociaux-et-de-retraite programme:p195 titre:t3 unite:euro
-p061-t136	15	3	9719617		action:p195-12 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:regimes-sociaux-et-de-retraite programme:p195 titre:t6 unite:euro
-p061-t136	15	4	9719617		action:p195-12 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:regimes-sociaux-et-de-retraite programme:p195 unite:euro
-p061-t136	16	2	0		action:p195-13 budget:budget-general etape:lfi exercice:2026 grandeur:cp mission:regimes-sociaux-et-de-retraite programme:p195 titre:t3 unite:euro
-p061-t136	16	3	0		action:p195-13 budget:budget-general etape:lfi exercice:2026 grandeur:cp mission:regimes-sociaux-et-de-retraite programme:p195 titre:t6 unite:euro
-p061-t136	16	4	0		action:p195-13 budget:budget-general etape:lfi exercice:2026 grandeur:cp mission:regimes-sociaux-et-de-retraite programme:p195 unite:euro
-p061-t136	17	2	0		action:p195-13 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:regimes-sociaux-et-de-retraite programme:p195 titre:t3 unite:euro
-p061-t136	17	3	2900000		action:p195-13 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:regimes-sociaux-et-de-retraite programme:p195 titre:t6 unite:euro
-p061-t136	17	4	2900000		action:p195-13 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:regimes-sociaux-et-de-retraite programme:p195 unite:euro
-p061-t136	18	2	51064		budget:budget-general etape:lfi exercice:2026 grandeur:cp mission:regimes-sociaux-et-de-retraite programme:p195 titre:t3 unite:euro
-p061-t136	18	3	1070676140		budget:budget-general etape:lfi exercice:2026 grandeur:cp mission:regimes-sociaux-et-de-retraite programme:p195 titre:t6 unite:euro
-p061-t136	18	4	1070727204		budget:budget-general etape:lfi exercice:2026 grandeur:cp mission:regimes-sociaux-et-de-retraite programme:p195 unite:euro
-p061-t136	19	2	0		budget:budget-general etape:plf exercice:2027 grandeur:cp mission:regimes-sociaux-et-de-retraite programme:p195 titre:t3 unite:euro
-p061-t136	19	3	998980968		budget:budget-general etape:plf exercice:2027 grandeur:cp mission:regimes-sociaux-et-de-retraite programme:p195 titre:t6 unite:euro
-p061-t136	19	4	998980968		budget:budget-general etape:plf exercice:2027 grandeur:cp mission:regimes-sociaux-et-de-retraite programme:p195 unite:euro
-p064-t254	0	1	0		action:p195-01 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:regimes-sociaux-et-de-retraite programme:p195 titre:t2 unite:euro
-p064-t254	0	2	779511217		action:p195-01 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:regimes-sociaux-et-de-retraite programme:p195 titre:hors-t2 unite:euro
-p064-t254	0	3	779511217		action:p195-01 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:regimes-sociaux-et-de-retraite programme:p195 unite:euro
-p064-t254	0	4	0		action:p195-01 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:regimes-sociaux-et-de-retraite programme:p195 titre:t2 unite:euro
-p064-t254	0	5	779511217		action:p195-01 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:regimes-sociaux-et-de-retraite programme:p195 titre:hors-t2 unite:euro
-p064-t254	0	6	779511217		action:p195-01 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:regimes-sociaux-et-de-retraite programme:p195 unite:euro
-p064-t254	1	1	0		action:p195-02 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:regimes-sociaux-et-de-retraite programme:p195 titre:t2 unite:euro
-p064-t254	1	2	123726256		action:p195-02 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:regimes-sociaux-et-de-retraite programme:p195 titre:hors-t2 unite:euro
-p064-t254	1	3	123726256		action:p195-02 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:regimes-sociaux-et-de-retraite programme:p195 unite:euro
-p064-t254	1	4	0		action:p195-02 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:regimes-sociaux-et-de-retraite programme:p195 titre:t2 unite:euro
-p064-t254	1	5	123726256		action:p195-02 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:regimes-sociaux-et-de-retraite programme:p195 titre:hors-t2 unite:euro
-p064-t254	1	6	123726256		action:p195-02 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:regimes-sociaux-et-de-retraite programme:p195 unite:euro
-p064-t254	2	1	0		action:p195-04 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:regimes-sociaux-et-de-retraite programme:p195 titre:t2 unite:euro
-p064-t254	2	2	496921		action:p195-04 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:regimes-sociaux-et-de-retraite programme:p195 titre:hors-t2 unite:euro
-p064-t254	2	3	496921		action:p195-04 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:regimes-sociaux-et-de-retraite programme:p195 unite:euro
-p064-t254	2	4	0		action:p195-04 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:regimes-sociaux-et-de-retraite programme:p195 titre:t2 unite:euro
-p064-t254	2	5	496921		action:p195-04 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:regimes-sociaux-et-de-retraite programme:p195 titre:hors-t2 unite:euro
-p064-t254	2	6	496921		action:p195-04 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:regimes-sociaux-et-de-retraite programme:p195 unite:euro
-p064-t254	3	1	0		action:p195-05 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:regimes-sociaux-et-de-retraite programme:p195 titre:t2 unite:euro
-p064-t254	3	2	5067360		action:p195-05 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:regimes-sociaux-et-de-retraite programme:p195 titre:hors-t2 unite:euro
-p064-t254	3	3	5067360		action:p195-05 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:regimes-sociaux-et-de-retraite programme:p195 unite:euro
-p064-t254	3	4	0		action:p195-05 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:regimes-sociaux-et-de-retraite programme:p195 titre:t2 unite:euro
-p064-t254	3	5	5067360		action:p195-05 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:regimes-sociaux-et-de-retraite programme:p195 titre:hors-t2 unite:euro
-p064-t254	3	6	5067360		action:p195-05 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:regimes-sociaux-et-de-retraite programme:p195 unite:euro
-p064-t254	4	1	0		action:p195-06 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:regimes-sociaux-et-de-retraite programme:p195 titre:t2 unite:euro
-p064-t254	4	2	25520369		action:p195-06 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:regimes-sociaux-et-de-retraite programme:p195 titre:hors-t2 unite:euro
-p064-t254	4	3	25520369		action:p195-06 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:regimes-sociaux-et-de-retraite programme:p195 unite:euro
-p064-t254	4	4	0		action:p195-06 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:regimes-sociaux-et-de-retraite programme:p195 titre:t2 unite:euro
-p064-t254	4	5	25520369		action:p195-06 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:regimes-sociaux-et-de-retraite programme:p195 titre:hors-t2 unite:euro
-p064-t254	4	6	25520369		action:p195-06 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:regimes-sociaux-et-de-retraite programme:p195 unite:euro
-p064-t254	5	1	0		action:p195-07 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:regimes-sociaux-et-de-retraite programme:p195 titre:t2 unite:euro
-p064-t254	5	2	39228		action:p195-07 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:regimes-sociaux-et-de-retraite programme:p195 titre:hors-t2 unite:euro
-p064-t254	5	3	39228		action:p195-07 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:regimes-sociaux-et-de-retraite programme:p195 unite:euro
-p064-t254	5	4	0		action:p195-07 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:regimes-sociaux-et-de-retraite programme:p195 titre:t2 unite:euro
-p064-t254	5	5	39228		action:p195-07 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:regimes-sociaux-et-de-retraite programme:p195 titre:hors-t2 unite:euro
-p064-t254	5	6	39228		action:p195-07 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:regimes-sociaux-et-de-retraite programme:p195 unite:euro
-p064-t254	6	1	0		action:p195-08 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:regimes-sociaux-et-de-retraite programme:p195 titre:t2 unite:euro
-p064-t254	6	2	52000000		action:p195-08 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:regimes-sociaux-et-de-retraite programme:p195 titre:hors-t2 unite:euro
-p064-t254	6	3	52000000		action:p195-08 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:regimes-sociaux-et-de-retraite programme:p195 unite:euro
-p064-t254	6	4	0		action:p195-08 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:regimes-sociaux-et-de-retraite programme:p195 titre:t2 unite:euro
-p064-t254	6	5	52000000		action:p195-08 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:regimes-sociaux-et-de-retraite programme:p195 titre:hors-t2 unite:euro
-p064-t254	6	6	52000000		action:p195-08 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:regimes-sociaux-et-de-retraite programme:p195 unite:euro
-p064-t254	7	1	0		action:p195-12 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:regimes-sociaux-et-de-retraite programme:p195 titre:t2 unite:euro
-p064-t254	7	2	9719617		action:p195-12 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:regimes-sociaux-et-de-retraite programme:p195 titre:hors-t2 unite:euro
-p064-t254	7	3	9719617		action:p195-12 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:regimes-sociaux-et-de-retraite programme:p195 unite:euro
-p064-t254	7	4	0		action:p195-12 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:regimes-sociaux-et-de-retraite programme:p195 titre:t2 unite:euro
-p064-t254	7	5	9719617		action:p195-12 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:regimes-sociaux-et-de-retraite programme:p195 titre:hors-t2 unite:euro
-p064-t254	7	6	9719617		action:p195-12 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:regimes-sociaux-et-de-retraite programme:p195 unite:euro
-p064-t254	8	1	0		action:p195-13 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:regimes-sociaux-et-de-retraite programme:p195 titre:t2 unite:euro
-p064-t254	8	2	2900000		action:p195-13 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:regimes-sociaux-et-de-retraite programme:p195 titre:hors-t2 unite:euro
-p064-t254	8	3	2900000		action:p195-13 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:regimes-sociaux-et-de-retraite programme:p195 unite:euro
-p064-t254	8	4	0		action:p195-13 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:regimes-sociaux-et-de-retraite programme:p195 titre:t2 unite:euro
-p064-t254	8	5	2900000		action:p195-13 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:regimes-sociaux-et-de-retraite programme:p195 titre:hors-t2 unite:euro
-p064-t254	8	6	2900000		action:p195-13 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:regimes-sociaux-et-de-retraite programme:p195 unite:euro
-p064-t254	9	1	0		budget:budget-general etape:plf exercice:2027 grandeur:ae mission:regimes-sociaux-et-de-retraite programme:p195 titre:t2 unite:euro
-p064-t254	9	2	998980968		budget:budget-general etape:plf exercice:2027 grandeur:ae mission:regimes-sociaux-et-de-retraite programme:p195 titre:hors-t2 unite:euro
-p064-t254	9	3	998980968		budget:budget-general etape:plf exercice:2027 grandeur:ae mission:regimes-sociaux-et-de-retraite programme:p195 unite:euro
-p064-t254	9	4	0		budget:budget-general etape:plf exercice:2027 grandeur:cp mission:regimes-sociaux-et-de-retraite programme:p195 titre:t2 unite:euro
-p064-t254	9	5	998980968		budget:budget-general etape:plf exercice:2027 grandeur:cp mission:regimes-sociaux-et-de-retraite programme:p195 titre:hors-t2 unite:euro
-p064-t254	9	6	998980968		budget:budget-general etape:plf exercice:2027 grandeur:cp mission:regimes-sociaux-et-de-retraite programme:p195 unite:euro
-p079-t266	0	2	0		action:p196-01 budget:budget-general etape:lfi exercice:2026 grandeur:ae mission:regimes-sociaux-et-de-retraite programme:p196 titre:t3 unite:euro
-p079-t266	1	2	106041436		action:p196-01 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:regimes-sociaux-et-de-retraite programme:p196 titre:t3 unite:euro
-p079-t266	2	2	0		action:p196-02 budget:budget-general etape:lfi exercice:2026 grandeur:ae mission:regimes-sociaux-et-de-retraite programme:p196 titre:t3 unite:euro
-p079-t266	3	2	524836379		action:p196-02 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:regimes-sociaux-et-de-retraite programme:p196 titre:t3 unite:euro
-p079-t266	4	2	0		budget:budget-general etape:lfi exercice:2026 grandeur:ae mission:regimes-sociaux-et-de-retraite programme:p196 titre:t3 unite:euro
-p079-t266	5	2	630877815		budget:budget-general etape:plf exercice:2027 grandeur:ae mission:regimes-sociaux-et-de-retraite programme:p196 titre:t3 unite:euro
-p079-t420	0	2	0		action:p196-01 budget:budget-general etape:lfi exercice:2026 grandeur:cp mission:regimes-sociaux-et-de-retraite programme:p196 titre:t3 unite:euro
-p079-t420	1	2	106041436		action:p196-01 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:regimes-sociaux-et-de-retraite programme:p196 titre:t3 unite:euro
-p079-t420	2	2	0		action:p196-02 budget:budget-general etape:lfi exercice:2026 grandeur:cp mission:regimes-sociaux-et-de-retraite programme:p196 titre:t3 unite:euro
-p079-t420	3	2	524836379		action:p196-02 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:regimes-sociaux-et-de-retraite programme:p196 titre:t3 unite:euro
-p079-t420	4	2	0		budget:budget-general etape:lfi exercice:2026 grandeur:cp mission:regimes-sociaux-et-de-retraite programme:p196 titre:t3 unite:euro
-p079-t420	5	2	630877815		budget:budget-general etape:plf exercice:2027 grandeur:cp mission:regimes-sociaux-et-de-retraite programme:p196 titre:t3 unite:euro
-p081-t254	0	1	0		action:p196-01 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:regimes-sociaux-et-de-retraite programme:p196 titre:t2 unite:euro
-p081-t254	0	2	106041436		action:p196-01 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:regimes-sociaux-et-de-retraite programme:p196 titre:hors-t2 unite:euro
-p081-t254	0	3	106041436		action:p196-01 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:regimes-sociaux-et-de-retraite programme:p196 unite:euro
-p081-t254	0	4	0		action:p196-01 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:regimes-sociaux-et-de-retraite programme:p196 titre:t2 unite:euro
-p081-t254	0	5	106041436		action:p196-01 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:regimes-sociaux-et-de-retraite programme:p196 titre:hors-t2 unite:euro
-p081-t254	0	6	106041436		action:p196-01 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:regimes-sociaux-et-de-retraite programme:p196 unite:euro
-p081-t254	1	1	0		action:p196-02 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:regimes-sociaux-et-de-retraite programme:p196 titre:t2 unite:euro
-p081-t254	1	2	524836379		action:p196-02 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:regimes-sociaux-et-de-retraite programme:p196 titre:hors-t2 unite:euro
-p081-t254	1	3	524836379		action:p196-02 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:regimes-sociaux-et-de-retraite programme:p196 unite:euro
-p081-t254	1	4	0		action:p196-02 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:regimes-sociaux-et-de-retraite programme:p196 titre:t2 unite:euro
-p081-t254	1	5	524836379		action:p196-02 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:regimes-sociaux-et-de-retraite programme:p196 titre:hors-t2 unite:euro
-p081-t254	1	6	524836379		action:p196-02 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:regimes-sociaux-et-de-retraite programme:p196 unite:euro
-p081-t254	2	1	0		budget:budget-general etape:plf exercice:2027 grandeur:ae mission:regimes-sociaux-et-de-retraite programme:p196 titre:t2 unite:euro
-p081-t254	2	2	630877815		budget:budget-general etape:plf exercice:2027 grandeur:ae mission:regimes-sociaux-et-de-retraite programme:p196 titre:hors-t2 unite:euro
-p081-t254	2	3	630877815		budget:budget-general etape:plf exercice:2027 grandeur:ae mission:regimes-sociaux-et-de-retraite programme:p196 unite:euro
-p081-t254	2	4	0		budget:budget-general etape:plf exercice:2027 grandeur:cp mission:regimes-sociaux-et-de-retraite programme:p196 titre:t2 unite:euro
-p081-t254	2	5	630877815		budget:budget-general etape:plf exercice:2027 grandeur:cp mission:regimes-sociaux-et-de-retraite programme:p196 titre:hors-t2 unite:euro
-p081-t254	2	6	630877815		budget:budget-general etape:plf exercice:2027 grandeur:cp mission:regimes-sociaux-et-de-retraite programme:p196 unite:euro
+p012-t193	*	*			budget:budget-general mission:regimes-sociaux-et-de-retraite unite:euro
+p012-t193	*	2			grandeur:ae
+p012-t193	*	5			grandeur:cp
+p012-t193	0	*			etape:lfi exercice:2026 programme:p198
+p012-t193	1	*			etape:plf exercice:2027 programme:p198
+p012-t193	2	*			action:p198-03 etape:lfi exercice:2026 programme:p198
+p012-t193	3	*			action:p198-03 etape:plf exercice:2027 programme:p198
+p012-t193	4	*			action:p198-04 etape:lfi exercice:2026 programme:p198
+p012-t193	5	*			action:p198-04 etape:plf exercice:2027 programme:p198
+p012-t193	6	*			action:p198-05 etape:lfi exercice:2026 programme:p198
+p012-t193	7	*			action:p198-05 etape:plf exercice:2027 programme:p198
+p012-t193	8	*			etape:lfi exercice:2026 programme:p197
+p012-t193	9	*			etape:plf exercice:2027 programme:p197
+p012-t193	10	*			action:p197-01 etape:lfi exercice:2026 programme:p197
+p012-t193	11	*			action:p197-01 etape:plf exercice:2027 programme:p197
+p012-t193	12	*			etape:lfi exercice:2026 programme:p195
+p012-t193	13	*			etape:plf exercice:2027 programme:p195
+p012-t193	14	*			action:p195-01 etape:lfi exercice:2026 programme:p195
+p012-t193	15	*			action:p195-01 etape:plf exercice:2027 programme:p195
+p012-t193	16	*			action:p195-02 etape:lfi exercice:2026 programme:p195
+p012-t193	17	*			action:p195-02 etape:plf exercice:2027 programme:p195
+p012-t193	18	*			action:p195-04 etape:lfi exercice:2026 programme:p195
+p012-t193	19	*			action:p195-04 etape:plf exercice:2027 programme:p195
+p012-t193	20	*			action:p195-05 etape:lfi exercice:2026 programme:p195
+p012-t193	21	*			action:p195-05 etape:plf exercice:2027 programme:p195
+p012-t193	22	*			action:p195-06 etape:lfi exercice:2026 programme:p195
+p012-t193	23	*			action:p195-06 etape:plf exercice:2027 programme:p195
+p012-t193	24	*			action:p195-07 etape:lfi exercice:2026 programme:p195
+p012-t193	25	*			action:p195-07 etape:plf exercice:2027 programme:p195
+p012-t193	26	*			action:p195-08 etape:lfi exercice:2026 programme:p195
+p012-t193	27	*			action:p195-08 etape:plf exercice:2027 programme:p195
+p012-t193	28	*			action:p195-12 etape:plf exercice:2027 programme:p195
+p012-t193	29	*			action:p195-13 etape:plf exercice:2027 programme:p195
+p012-t193	30	*			etape:plf exercice:2027 programme:p196
+p012-t193	31	*			action:p196-01 etape:plf exercice:2027 programme:p196
+p012-t193	32	*			action:p196-02 etape:plf exercice:2027 programme:p196
+p012-t193	33	*			etape:lfi exercice:2026
+p012-t193	34	*			etape:plf exercice:2027
+p012-t193	0	2	4185882889		
+p012-t193	0	5	4185882889		
+p012-t193	1	2	3856323110		
+p012-t193	1	5	3856323110		
+p012-t193	2	2	3275255358		
+p012-t193	2	5	3275255358		
+p012-t193	3	2	2959399234		
+p012-t193	3	5	2959399234		
+p012-t193	4	2	899210955		
+p012-t193	4	5	899210955		
+p012-t193	5	2	887253314		
+p012-t193	5	5	887253314		
+p012-t193	6	2	11416576		
+p012-t193	6	5	11416576		
+p012-t193	7	2	9670562		
+p012-t193	7	5	9670562		
+p012-t193	8	2	811267991		
+p012-t193	8	5	811267991		
+p012-t193	9	2	786911970		
+p012-t193	9	5	786911970		
+p012-t193	10	2	811267991		
+p012-t193	10	5	811267991		
+p012-t193	11	2	786911970		
+p012-t193	11	5	786911970		
+p012-t193	12	2	1070727204		
+p012-t193	12	5	1070727204		
+p012-t193	13	2	998980968		
+p012-t193	13	5	998980968		
+p012-t193	14	2	839166047		
+p012-t193	14	5	839166047		
+p012-t193	15	2	779511217		
+p012-t193	15	5	779511217		
+p012-t193	16	2	129779647		
+p012-t193	16	5	129779647		
+p012-t193	17	2	123726256		
+p012-t193	17	5	123726256		
+p012-t193	18	2	578023		
+p012-t193	18	5	578023		
+p012-t193	19	2	496921		
+p012-t193	19	5	496921		
+p012-t193	20	2	4823155		
+p012-t193	20	5	4823155		
+p012-t193	21	2	5067360		
+p012-t193	21	5	5067360		
+p012-t193	22	2	24163192		
+p012-t193	22	5	24163192		
+p012-t193	23	2	25520369		
+p012-t193	23	5	25520369		
+p012-t193	24	2	58620		
+p012-t193	24	5	58620		
+p012-t193	25	2	39228		
+p012-t193	25	5	39228		
+p012-t193	26	2	72158520		
+p012-t193	26	5	72158520		
+p012-t193	27	2	52000000		
+p012-t193	27	5	52000000		
+p012-t193	28	2	9719617		
+p012-t193	28	5	9719617		
+p012-t193	29	2	2900000		
+p012-t193	29	5	2900000		
+p012-t193	30	2	630877815		
+p012-t193	30	5	630877815		
+p012-t193	31	2	106041436		
+p012-t193	31	5	106041436		
+p012-t193	32	2	524836379		
+p012-t193	32	5	524836379		
+p012-t193	33	2	6067878084		
+p012-t193	33	5	6067878084		
+p012-t193	34	2	6273093863		
+p012-t193	34	5	6273093863		
+p022-t266	*	*			budget:budget-general grandeur:ae mission:regimes-sociaux-et-de-retraite programme:p198 titre:t6 unite:euro
+p022-t266	0	2	3275255358		action:p198-03 etape:lfi exercice:2026
+p022-t266	1	2	2959399234		action:p198-03 etape:plf exercice:2027
+p022-t266	2	2	899210955		action:p198-04 etape:lfi exercice:2026
+p022-t266	3	2	887253314		action:p198-04 etape:plf exercice:2027
+p022-t266	4	2	11416576		action:p198-05 etape:lfi exercice:2026
+p022-t266	5	2	9670562		action:p198-05 etape:plf exercice:2027
+p022-t266	6	2	4185882889		etape:lfi exercice:2026
+p022-t266	7	2	3856323110		etape:plf exercice:2027
+p022-t441	*	*			budget:budget-general grandeur:cp mission:regimes-sociaux-et-de-retraite programme:p198 titre:t6 unite:euro
+p022-t441	0	2	3275255358		action:p198-03 etape:lfi exercice:2026
+p022-t441	1	2	2959399234		action:p198-03 etape:plf exercice:2027
+p022-t441	2	2	899210955		action:p198-04 etape:lfi exercice:2026
+p022-t441	3	2	887253314		action:p198-04 etape:plf exercice:2027
+p022-t441	4	2	11416576		action:p198-05 etape:lfi exercice:2026
+p022-t441	5	2	9670562		action:p198-05 etape:plf exercice:2027
+p022-t441	6	2	4185882889		etape:lfi exercice:2026
+p022-t441	7	2	3856323110		etape:plf exercice:2027
+p024-t254	*	*			budget:budget-general etape:plf exercice:2027 mission:regimes-sociaux-et-de-retraite programme:p198 unite:euro
+p024-t254	*	1			grandeur:ae titre:t2
+p024-t254	*	2			grandeur:ae titre:hors-t2
+p024-t254	*	3			grandeur:ae
+p024-t254	*	4			grandeur:cp titre:t2
+p024-t254	*	5			grandeur:cp titre:hors-t2
+p024-t254	*	6			grandeur:cp
+p024-t254	0	*			action:p198-03
+p024-t254	1	*			action:p198-04
+p024-t254	2	*			action:p198-05
+p024-t254	0	1	0		
+p024-t254	0	2	2959399234		
+p024-t254	0	3	2959399234		
+p024-t254	0	4	0		
+p024-t254	0	5	2959399234		
+p024-t254	0	6	2959399234		
+p024-t254	1	1	0		
+p024-t254	1	2	887253314		
+p024-t254	1	3	887253314		
+p024-t254	1	4	0		
+p024-t254	1	5	887253314		
+p024-t254	1	6	887253314		
+p024-t254	2	1	0		
+p024-t254	2	2	9670562		
+p024-t254	2	3	9670562		
+p024-t254	2	4	0		
+p024-t254	2	5	9670562		
+p024-t254	2	6	9670562		
+p024-t254	3	1	0		
+p024-t254	3	2	3856323110		
+p024-t254	3	3	3856323110		
+p024-t254	3	4	0		
+p024-t254	3	5	3856323110		
+p024-t254	3	6	3856323110		
+p039-t266	*	*			budget:budget-general grandeur:ae mission:regimes-sociaux-et-de-retraite programme:p197 unite:euro
+p039-t266	*	2			titre:t3
+p039-t266	*	3			titre:t6
+p039-t266	0	*			action:p197-01 etape:lfi exercice:2026
+p039-t266	1	*			action:p197-01 etape:plf exercice:2027
+p039-t266	2	*			etape:lfi exercice:2026
+p039-t266	3	*			etape:plf exercice:2027
+p039-t266	0	2	11394716		
+p039-t266	0	3	799873275		
+p039-t266	0	4	811267991		
+p039-t266	1	2	11166850		
+p039-t266	1	3	775745120		
+p039-t266	1	4	786911970		
+p039-t266	2	2	11394716		
+p039-t266	2	3	799873275		
+p039-t266	2	4	811267991		
+p039-t266	3	2	11166850		
+p039-t266	3	3	775745120		
+p039-t266	3	4	786911970		
+p039-t398	*	*			budget:budget-general grandeur:cp mission:regimes-sociaux-et-de-retraite programme:p197 unite:euro
+p039-t398	*	2			titre:t3
+p039-t398	*	3			titre:t6
+p039-t398	0	*			action:p197-01 etape:lfi exercice:2026
+p039-t398	1	*			action:p197-01 etape:plf exercice:2027
+p039-t398	2	*			etape:lfi exercice:2026
+p039-t398	3	*			etape:plf exercice:2027
+p039-t398	0	2	11394716		
+p039-t398	0	3	799873275		
+p039-t398	0	4	811267991		
+p039-t398	1	2	11166850		
+p039-t398	1	3	775745120		
+p039-t398	1	4	786911970		
+p039-t398	2	2	11394716		
+p039-t398	2	3	799873275		
+p039-t398	2	4	811267991		
+p039-t398	3	2	11166850		
+p039-t398	3	3	775745120		
+p039-t398	3	4	786911970		
+p042-t254	*	*			budget:budget-general etape:plf exercice:2027 mission:regimes-sociaux-et-de-retraite programme:p197 unite:euro
+p042-t254	*	1			grandeur:ae titre:t2
+p042-t254	*	2			grandeur:ae titre:hors-t2
+p042-t254	*	3			grandeur:ae
+p042-t254	*	4			grandeur:cp titre:t2
+p042-t254	*	5			grandeur:cp titre:hors-t2
+p042-t254	*	6			grandeur:cp
+p042-t254	0	*			action:p197-01
+p042-t254	0	1	0		
+p042-t254	0	2	786911970		
+p042-t254	0	3	786911970		
+p042-t254	0	4	0		
+p042-t254	0	5	786911970		
+p042-t254	0	6	786911970		
+p042-t254	1	1	0		
+p042-t254	1	2	786911970		
+p042-t254	1	3	786911970		
+p042-t254	1	4	0		
+p042-t254	1	5	786911970		
+p042-t254	1	6	786911970		
+p060-t266	*	*			budget:budget-general grandeur:ae mission:regimes-sociaux-et-de-retraite programme:p195 unite:euro
+p060-t266	*	2			titre:t3
+p060-t266	*	3			titre:t6
+p060-t266	0	*			action:p195-01 etape:lfi exercice:2026
+p060-t266	1	*			action:p195-01 etape:plf exercice:2027
+p060-t266	2	*			action:p195-02 etape:lfi exercice:2026
+p060-t266	3	*			action:p195-02 etape:plf exercice:2027
+p060-t266	4	*			action:p195-04 etape:lfi exercice:2026
+p060-t266	5	*			action:p195-04 etape:plf exercice:2027
+p060-t266	6	*			action:p195-05 etape:lfi exercice:2026
+p060-t266	7	*			action:p195-05 etape:plf exercice:2027
+p060-t266	8	*			action:p195-06 etape:lfi exercice:2026
+p060-t266	9	*			action:p195-06 etape:plf exercice:2027
+p060-t266	10	*			action:p195-07 etape:lfi exercice:2026
+p060-t266	11	*			action:p195-07 etape:plf exercice:2027
+p060-t266	12	*			action:p195-08 etape:lfi exercice:2026
+p060-t266	13	*			action:p195-08 etape:plf exercice:2027
+p060-t266	14	*			action:p195-12 etape:lfi exercice:2026
+p060-t266	15	*			action:p195-12 etape:plf exercice:2027
+p060-t266	16	*			action:p195-13 etape:lfi exercice:2026
+p060-t266	17	*			action:p195-13 etape:plf exercice:2027
+p060-t266	18	*			etape:lfi exercice:2026
+p060-t266	19	*			etape:plf exercice:2027
+p060-t266	0	2	0		
+p060-t266	0	3	839166047		
+p060-t266	0	4	839166047		
+p060-t266	1	2	0		
+p060-t266	1	3	779511217		
+p060-t266	1	4	779511217		
+p060-t266	2	2	0		
+p060-t266	2	3	129779647		
+p060-t266	2	4	129779647		
+p060-t266	3	2	0		
+p060-t266	3	3	123726256		
+p060-t266	3	4	123726256		
+p060-t266	4	2	0		
+p060-t266	4	3	578023		
+p060-t266	4	4	578023		
+p060-t266	5	2	0		
+p060-t266	5	3	496921		
+p060-t266	5	4	496921		
+p060-t266	6	2	51064		
+p060-t266	6	3	4772091		
+p060-t266	6	4	4823155		
+p060-t266	7	2	0		
+p060-t266	7	3	5067360		
+p060-t266	7	4	5067360		
+p060-t266	8	2	0		
+p060-t266	8	3	24163192		
+p060-t266	8	4	24163192		
+p060-t266	9	2	0		
+p060-t266	9	3	25520369		
+p060-t266	9	4	25520369		
+p060-t266	10	2	0		
+p060-t266	10	3	58620		
+p060-t266	10	4	58620		
+p060-t266	11	2	0		
+p060-t266	11	3	39228		
+p060-t266	11	4	39228		
+p060-t266	12	2	0		
+p060-t266	12	3	72158520		
+p060-t266	12	4	72158520		
+p060-t266	13	2	0		
+p060-t266	13	3	52000000		
+p060-t266	13	4	52000000		
+p060-t266	14	2	0		
+p060-t266	14	3	0		
+p060-t266	14	4	0		
+p060-t266	15	2	0		
+p060-t266	15	3	9719617		
+p060-t266	15	4	9719617		
+p060-t266	16	2	0		
+p060-t266	16	3	0		
+p060-t266	16	4	0		
+p060-t266	17	2	0		
+p060-t266	17	3	2900000		
+p060-t266	17	4	2900000		
+p060-t266	18	2	51064		
+p060-t266	18	3	1070676140		
+p060-t266	18	4	1070727204		
+p060-t266	19	2	0		
+p060-t266	19	3	998980968		
+p060-t266	19	4	998980968		
+p061-t136	*	*			budget:budget-general grandeur:cp mission:regimes-sociaux-et-de-retraite programme:p195 unite:euro
+p061-t136	*	2			titre:t3
+p061-t136	*	3			titre:t6
+p061-t136	0	*			action:p195-01 etape:lfi exercice:2026
+p061-t136	1	*			action:p195-01 etape:plf exercice:2027
+p061-t136	2	*			action:p195-02 etape:lfi exercice:2026
+p061-t136	3	*			action:p195-02 etape:plf exercice:2027
+p061-t136	4	*			action:p195-04 etape:lfi exercice:2026
+p061-t136	5	*			action:p195-04 etape:plf exercice:2027
+p061-t136	6	*			action:p195-05 etape:lfi exercice:2026
+p061-t136	7	*			action:p195-05 etape:plf exercice:2027
+p061-t136	8	*			action:p195-06 etape:lfi exercice:2026
+p061-t136	9	*			action:p195-06 etape:plf exercice:2027
+p061-t136	10	*			action:p195-07 etape:lfi exercice:2026
+p061-t136	11	*			action:p195-07 etape:plf exercice:2027
+p061-t136	12	*			action:p195-08 etape:lfi exercice:2026
+p061-t136	13	*			action:p195-08 etape:plf exercice:2027
+p061-t136	14	*			action:p195-12 etape:lfi exercice:2026
+p061-t136	15	*			action:p195-12 etape:plf exercice:2027
+p061-t136	16	*			action:p195-13 etape:lfi exercice:2026
+p061-t136	17	*			action:p195-13 etape:plf exercice:2027
+p061-t136	18	*			etape:lfi exercice:2026
+p061-t136	19	*			etape:plf exercice:2027
+p061-t136	0	2	0		
+p061-t136	0	3	839166047		
+p061-t136	0	4	839166047		
+p061-t136	1	2	0		
+p061-t136	1	3	779511217		
+p061-t136	1	4	779511217		
+p061-t136	2	2	0		
+p061-t136	2	3	129779647		
+p061-t136	2	4	129779647		
+p061-t136	3	2	0		
+p061-t136	3	3	123726256		
+p061-t136	3	4	123726256		
+p061-t136	4	2	0		
+p061-t136	4	3	578023		
+p061-t136	4	4	578023		
+p061-t136	5	2	0		
+p061-t136	5	3	496921		
+p061-t136	5	4	496921		
+p061-t136	6	2	51064		
+p061-t136	6	3	4772091		
+p061-t136	6	4	4823155		
+p061-t136	7	2	0		
+p061-t136	7	3	5067360		
+p061-t136	7	4	5067360		
+p061-t136	8	2	0		
+p061-t136	8	3	24163192		
+p061-t136	8	4	24163192		
+p061-t136	9	2	0		
+p061-t136	9	3	25520369		
+p061-t136	9	4	25520369		
+p061-t136	10	2	0		
+p061-t136	10	3	58620		
+p061-t136	10	4	58620		
+p061-t136	11	2	0		
+p061-t136	11	3	39228		
+p061-t136	11	4	39228		
+p061-t136	12	2	0		
+p061-t136	12	3	72158520		
+p061-t136	12	4	72158520		
+p061-t136	13	2	0		
+p061-t136	13	3	52000000		
+p061-t136	13	4	52000000		
+p061-t136	14	2	0		
+p061-t136	14	3	0		
+p061-t136	14	4	0		
+p061-t136	15	2	0		
+p061-t136	15	3	9719617		
+p061-t136	15	4	9719617		
+p061-t136	16	2	0		
+p061-t136	16	3	0		
+p061-t136	16	4	0		
+p061-t136	17	2	0		
+p061-t136	17	3	2900000		
+p061-t136	17	4	2900000		
+p061-t136	18	2	51064		
+p061-t136	18	3	1070676140		
+p061-t136	18	4	1070727204		
+p061-t136	19	2	0		
+p061-t136	19	3	998980968		
+p061-t136	19	4	998980968		
+p064-t254	*	*			budget:budget-general etape:plf exercice:2027 mission:regimes-sociaux-et-de-retraite programme:p195 unite:euro
+p064-t254	*	1			grandeur:ae titre:t2
+p064-t254	*	2			grandeur:ae titre:hors-t2
+p064-t254	*	3			grandeur:ae
+p064-t254	*	4			grandeur:cp titre:t2
+p064-t254	*	5			grandeur:cp titre:hors-t2
+p064-t254	*	6			grandeur:cp
+p064-t254	0	*			action:p195-01
+p064-t254	1	*			action:p195-02
+p064-t254	2	*			action:p195-04
+p064-t254	3	*			action:p195-05
+p064-t254	4	*			action:p195-06
+p064-t254	5	*			action:p195-07
+p064-t254	6	*			action:p195-08
+p064-t254	7	*			action:p195-12
+p064-t254	8	*			action:p195-13
+p064-t254	0	1	0		
+p064-t254	0	2	779511217		
+p064-t254	0	3	779511217		
+p064-t254	0	4	0		
+p064-t254	0	5	779511217		
+p064-t254	0	6	779511217		
+p064-t254	1	1	0		
+p064-t254	1	2	123726256		
+p064-t254	1	3	123726256		
+p064-t254	1	4	0		
+p064-t254	1	5	123726256		
+p064-t254	1	6	123726256		
+p064-t254	2	1	0		
+p064-t254	2	2	496921		
+p064-t254	2	3	496921		
+p064-t254	2	4	0		
+p064-t254	2	5	496921		
+p064-t254	2	6	496921		
+p064-t254	3	1	0		
+p064-t254	3	2	5067360		
+p064-t254	3	3	5067360		
+p064-t254	3	4	0		
+p064-t254	3	5	5067360		
+p064-t254	3	6	5067360		
+p064-t254	4	1	0		
+p064-t254	4	2	25520369		
+p064-t254	4	3	25520369		
+p064-t254	4	4	0		
+p064-t254	4	5	25520369		
+p064-t254	4	6	25520369		
+p064-t254	5	1	0		
+p064-t254	5	2	39228		
+p064-t254	5	3	39228		
+p064-t254	5	4	0		
+p064-t254	5	5	39228		
+p064-t254	5	6	39228		
+p064-t254	6	1	0		
+p064-t254	6	2	52000000		
+p064-t254	6	3	52000000		
+p064-t254	6	4	0		
+p064-t254	6	5	52000000		
+p064-t254	6	6	52000000		
+p064-t254	7	1	0		
+p064-t254	7	2	9719617		
+p064-t254	7	3	9719617		
+p064-t254	7	4	0		
+p064-t254	7	5	9719617		
+p064-t254	7	6	9719617		
+p064-t254	8	1	0		
+p064-t254	8	2	2900000		
+p064-t254	8	3	2900000		
+p064-t254	8	4	0		
+p064-t254	8	5	2900000		
+p064-t254	8	6	2900000		
+p064-t254	9	1	0		
+p064-t254	9	2	998980968		
+p064-t254	9	3	998980968		
+p064-t254	9	4	0		
+p064-t254	9	5	998980968		
+p064-t254	9	6	998980968		
+p079-t266	*	*			budget:budget-general grandeur:ae mission:regimes-sociaux-et-de-retraite programme:p196 titre:t3 unite:euro
+p079-t266	0	2	0		action:p196-01 etape:lfi exercice:2026
+p079-t266	1	2	106041436		action:p196-01 etape:plf exercice:2027
+p079-t266	2	2	0		action:p196-02 etape:lfi exercice:2026
+p079-t266	3	2	524836379		action:p196-02 etape:plf exercice:2027
+p079-t266	4	2	0		etape:lfi exercice:2026
+p079-t266	5	2	630877815		etape:plf exercice:2027
+p079-t420	*	*			budget:budget-general grandeur:cp mission:regimes-sociaux-et-de-retraite programme:p196 titre:t3 unite:euro
+p079-t420	0	2	0		action:p196-01 etape:lfi exercice:2026
+p079-t420	1	2	106041436		action:p196-01 etape:plf exercice:2027
+p079-t420	2	2	0		action:p196-02 etape:lfi exercice:2026
+p079-t420	3	2	524836379		action:p196-02 etape:plf exercice:2027
+p079-t420	4	2	0		etape:lfi exercice:2026
+p079-t420	5	2	630877815		etape:plf exercice:2027
+p081-t254	*	*			budget:budget-general etape:plf exercice:2027 mission:regimes-sociaux-et-de-retraite programme:p196 unite:euro
+p081-t254	*	1			grandeur:ae titre:t2
+p081-t254	*	2			grandeur:ae titre:hors-t2
+p081-t254	*	3			grandeur:ae
+p081-t254	*	4			grandeur:cp titre:t2
+p081-t254	*	5			grandeur:cp titre:hors-t2
+p081-t254	*	6			grandeur:cp
+p081-t254	0	*			action:p196-01
+p081-t254	1	*			action:p196-02
+p081-t254	0	1	0		
+p081-t254	0	2	106041436		
+p081-t254	0	3	106041436		
+p081-t254	0	4	0		
+p081-t254	0	5	106041436		
+p081-t254	0	6	106041436		
+p081-t254	1	1	0		
+p081-t254	1	2	524836379		
+p081-t254	1	3	524836379		
+p081-t254	1	4	0		
+p081-t254	1	5	524836379		
+p081-t254	1	6	524836379		
+p081-t254	2	1	0		
+p081-t254	2	2	630877815		
+p081-t254	2	3	630877815		
+p081-t254	2	4	0		
+p081-t254	2	5	630877815		
+p081-t254	2	6	630877815		

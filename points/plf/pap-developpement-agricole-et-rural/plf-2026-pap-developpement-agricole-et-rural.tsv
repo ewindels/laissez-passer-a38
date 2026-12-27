@@ -1,137 +1,208 @@
 tableau	rangee	colonne	valeur	facteur	tags
-p012-t225	0	2	67930000		budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:developpement-agricole-et-rural programme:p775 unite:euro
-p012-t225	0	5	67930000		budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:developpement-agricole-et-rural programme:p775 unite:euro
-p012-t225	1	2	67930000		budget:budget-general etape:plf exercice:2026 grandeur:ae mission:developpement-agricole-et-rural programme:p775 unite:euro
-p012-t225	1	5	67930000		budget:budget-general etape:plf exercice:2026 grandeur:cp mission:developpement-agricole-et-rural programme:p775 unite:euro
-p012-t225	2	2	67855600		action:p775-01 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:developpement-agricole-et-rural programme:p775 unite:euro
-p012-t225	2	5	67855600		action:p775-01 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:developpement-agricole-et-rural programme:p775 unite:euro
-p012-t225	3	2	67900000		action:p775-01 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:developpement-agricole-et-rural programme:p775 unite:euro
-p012-t225	3	5	67900000		action:p775-01 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:developpement-agricole-et-rural programme:p775 unite:euro
-p012-t225	4	2	74400		action:p775-02 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:developpement-agricole-et-rural programme:p775 unite:euro
-p012-t225	4	5	74400		action:p775-02 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:developpement-agricole-et-rural programme:p775 unite:euro
-p012-t225	5	2	30000		action:p775-02 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:developpement-agricole-et-rural programme:p775 unite:euro
-p012-t225	5	5	30000		action:p775-02 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:developpement-agricole-et-rural programme:p775 unite:euro
-p012-t225	6	2	78070000		budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:developpement-agricole-et-rural programme:p776 unite:euro
-p012-t225	6	5	78070000		budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:developpement-agricole-et-rural programme:p776 unite:euro
-p012-t225	7	2	103070000		budget:budget-general etape:plf exercice:2026 grandeur:ae mission:developpement-agricole-et-rural programme:p776 unite:euro
-p012-t225	7	5	103070000		budget:budget-general etape:plf exercice:2026 grandeur:cp mission:developpement-agricole-et-rural programme:p776 unite:euro
-p012-t225	8	2	77570000		action:p776-01 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:developpement-agricole-et-rural programme:p776 unite:euro
-p012-t225	8	5	77570000		action:p776-01 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:developpement-agricole-et-rural programme:p776 unite:euro
-p012-t225	9	2	102570000		action:p776-01 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:developpement-agricole-et-rural programme:p776 unite:euro
-p012-t225	9	5	102570000		action:p776-01 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:developpement-agricole-et-rural programme:p776 unite:euro
-p012-t225	10	2	500000		action:p776-02 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:developpement-agricole-et-rural programme:p776 unite:euro
-p012-t225	10	5	500000		action:p776-02 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:developpement-agricole-et-rural programme:p776 unite:euro
-p012-t225	11	2	500000		action:p776-02 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:developpement-agricole-et-rural programme:p776 unite:euro
-p012-t225	11	5	500000		action:p776-02 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:developpement-agricole-et-rural programme:p776 unite:euro
-p012-t225	12	2	146000000		budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:developpement-agricole-et-rural unite:euro
-p012-t225	12	5	146000000		budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:developpement-agricole-et-rural unite:euro
-p012-t225	13	2	171000000		budget:budget-general etape:plf exercice:2026 grandeur:ae mission:developpement-agricole-et-rural unite:euro
-p012-t225	13	5	171000000		budget:budget-general etape:plf exercice:2026 grandeur:cp mission:developpement-agricole-et-rural unite:euro
-p020-t251	0	2	0		action:p775-01 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:developpement-agricole-et-rural programme:p775 titre:t3 unite:euro
-p020-t251	0	3	67855600		action:p775-01 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:developpement-agricole-et-rural programme:p775 titre:t6 unite:euro
-p020-t251	0	4	67855600		action:p775-01 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:developpement-agricole-et-rural programme:p775 unite:euro
-p020-t251	1	2	0		action:p775-01 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:developpement-agricole-et-rural programme:p775 titre:t3 unite:euro
-p020-t251	1	3	67900000		action:p775-01 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:developpement-agricole-et-rural programme:p775 titre:t6 unite:euro
-p020-t251	1	4	67900000		action:p775-01 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:developpement-agricole-et-rural programme:p775 unite:euro
-p020-t251	2	2	74400		action:p775-02 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:developpement-agricole-et-rural programme:p775 titre:t3 unite:euro
-p020-t251	2	3	0		action:p775-02 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:developpement-agricole-et-rural programme:p775 titre:t6 unite:euro
-p020-t251	2	4	74400		action:p775-02 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:developpement-agricole-et-rural programme:p775 unite:euro
-p020-t251	3	2	30000		action:p775-02 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:developpement-agricole-et-rural programme:p775 titre:t3 unite:euro
-p020-t251	3	3	0		action:p775-02 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:developpement-agricole-et-rural programme:p775 titre:t6 unite:euro
-p020-t251	3	4	30000		action:p775-02 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:developpement-agricole-et-rural programme:p775 unite:euro
-p020-t251	4	2	74400		budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:developpement-agricole-et-rural programme:p775 titre:t3 unite:euro
-p020-t251	4	3	67855600		budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:developpement-agricole-et-rural programme:p775 titre:t6 unite:euro
-p020-t251	4	4	67930000		budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:developpement-agricole-et-rural programme:p775 unite:euro
-p020-t251	5	2	30000		budget:budget-general etape:plf exercice:2026 grandeur:ae mission:developpement-agricole-et-rural programme:p775 titre:t3 unite:euro
-p020-t251	5	3	67900000		budget:budget-general etape:plf exercice:2026 grandeur:ae mission:developpement-agricole-et-rural programme:p775 titre:t6 unite:euro
-p020-t251	5	4	67930000		budget:budget-general etape:plf exercice:2026 grandeur:ae mission:developpement-agricole-et-rural programme:p775 unite:euro
-p020-t395	0	2	0		action:p775-01 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:developpement-agricole-et-rural programme:p775 titre:t3 unite:euro
-p020-t395	0	3	67855600		action:p775-01 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:developpement-agricole-et-rural programme:p775 titre:t6 unite:euro
-p020-t395	0	4	67855600		action:p775-01 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:developpement-agricole-et-rural programme:p775 unite:euro
-p020-t395	1	2	0		action:p775-01 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:developpement-agricole-et-rural programme:p775 titre:t3 unite:euro
-p020-t395	1	3	67900000		action:p775-01 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:developpement-agricole-et-rural programme:p775 titre:t6 unite:euro
-p020-t395	1	4	67900000		action:p775-01 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:developpement-agricole-et-rural programme:p775 unite:euro
-p020-t395	2	2	74400		action:p775-02 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:developpement-agricole-et-rural programme:p775 titre:t3 unite:euro
-p020-t395	2	3	0		action:p775-02 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:developpement-agricole-et-rural programme:p775 titre:t6 unite:euro
-p020-t395	2	4	74400		action:p775-02 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:developpement-agricole-et-rural programme:p775 unite:euro
-p020-t395	3	2	30000		action:p775-02 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:developpement-agricole-et-rural programme:p775 titre:t3 unite:euro
-p020-t395	3	3	0		action:p775-02 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:developpement-agricole-et-rural programme:p775 titre:t6 unite:euro
-p020-t395	3	4	30000		action:p775-02 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:developpement-agricole-et-rural programme:p775 unite:euro
-p020-t395	4	2	74400		budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:developpement-agricole-et-rural programme:p775 titre:t3 unite:euro
-p020-t395	4	3	67855600		budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:developpement-agricole-et-rural programme:p775 titre:t6 unite:euro
-p020-t395	4	4	67930000		budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:developpement-agricole-et-rural programme:p775 unite:euro
-p020-t395	5	2	30000		budget:budget-general etape:plf exercice:2026 grandeur:cp mission:developpement-agricole-et-rural programme:p775 titre:t3 unite:euro
-p020-t395	5	3	67900000		budget:budget-general etape:plf exercice:2026 grandeur:cp mission:developpement-agricole-et-rural programme:p775 titre:t6 unite:euro
-p020-t395	5	4	67930000		budget:budget-general etape:plf exercice:2026 grandeur:cp mission:developpement-agricole-et-rural programme:p775 unite:euro
-p022-t240	0	1	0		action:p775-01 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:developpement-agricole-et-rural programme:p775 titre:t2 unite:euro
-p022-t240	0	2	67900000		action:p775-01 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:developpement-agricole-et-rural programme:p775 titre:hors-t2 unite:euro
-p022-t240	0	3	67900000		action:p775-01 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:developpement-agricole-et-rural programme:p775 unite:euro
-p022-t240	0	4	0		action:p775-01 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:developpement-agricole-et-rural programme:p775 titre:t2 unite:euro
-p022-t240	0	5	67900000		action:p775-01 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:developpement-agricole-et-rural programme:p775 titre:hors-t2 unite:euro
-p022-t240	0	6	67900000		action:p775-01 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:developpement-agricole-et-rural programme:p775 unite:euro
-p022-t240	1	1	0		action:p775-02 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:developpement-agricole-et-rural programme:p775 titre:t2 unite:euro
-p022-t240	1	2	30000		action:p775-02 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:developpement-agricole-et-rural programme:p775 titre:hors-t2 unite:euro
-p022-t240	1	3	30000		action:p775-02 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:developpement-agricole-et-rural programme:p775 unite:euro
-p022-t240	1	4	0		action:p775-02 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:developpement-agricole-et-rural programme:p775 titre:t2 unite:euro
-p022-t240	1	5	30000		action:p775-02 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:developpement-agricole-et-rural programme:p775 titre:hors-t2 unite:euro
-p022-t240	1	6	30000		action:p775-02 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:developpement-agricole-et-rural programme:p775 unite:euro
-p022-t240	2	1	0		budget:budget-general etape:plf exercice:2026 grandeur:ae mission:developpement-agricole-et-rural programme:p775 titre:t2 unite:euro
-p022-t240	2	2	67930000		budget:budget-general etape:plf exercice:2026 grandeur:ae mission:developpement-agricole-et-rural programme:p775 titre:hors-t2 unite:euro
-p022-t240	2	3	67930000		budget:budget-general etape:plf exercice:2026 grandeur:ae mission:developpement-agricole-et-rural programme:p775 unite:euro
-p022-t240	2	4	0		budget:budget-general etape:plf exercice:2026 grandeur:cp mission:developpement-agricole-et-rural programme:p775 titre:t2 unite:euro
-p022-t240	2	5	67930000		budget:budget-general etape:plf exercice:2026 grandeur:cp mission:developpement-agricole-et-rural programme:p775 titre:hors-t2 unite:euro
-p022-t240	2	6	67930000		budget:budget-general etape:plf exercice:2026 grandeur:cp mission:developpement-agricole-et-rural programme:p775 unite:euro
-p036-t251	0	2	0		action:p776-01 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:developpement-agricole-et-rural programme:p776 titre:t3 unite:euro
-p036-t251	0	3	77570000		action:p776-01 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:developpement-agricole-et-rural programme:p776 titre:t6 unite:euro
-p036-t251	0	4	77570000		action:p776-01 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:developpement-agricole-et-rural programme:p776 unite:euro
-p036-t251	1	2	0		action:p776-01 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:developpement-agricole-et-rural programme:p776 titre:t3 unite:euro
-p036-t251	1	3	102570000		action:p776-01 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:developpement-agricole-et-rural programme:p776 titre:t6 unite:euro
-p036-t251	1	4	102570000		action:p776-01 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:developpement-agricole-et-rural programme:p776 unite:euro
-p036-t251	2	2	500000		action:p776-02 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:developpement-agricole-et-rural programme:p776 titre:t3 unite:euro
-p036-t251	2	3	0		action:p776-02 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:developpement-agricole-et-rural programme:p776 titre:t6 unite:euro
-p036-t251	2	4	500000		action:p776-02 budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:developpement-agricole-et-rural programme:p776 unite:euro
-p036-t251	3	2	500000		action:p776-02 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:developpement-agricole-et-rural programme:p776 titre:t3 unite:euro
-p036-t251	3	3	0		action:p776-02 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:developpement-agricole-et-rural programme:p776 titre:t6 unite:euro
-p036-t251	3	4	500000		action:p776-02 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:developpement-agricole-et-rural programme:p776 unite:euro
-p036-t251	4	2	500000		budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:developpement-agricole-et-rural programme:p776 titre:t3 unite:euro
-p036-t251	4	3	77570000		budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:developpement-agricole-et-rural programme:p776 titre:t6 unite:euro
-p036-t251	4	4	78070000		budget:budget-general etape:lfi exercice:2025 grandeur:ae mission:developpement-agricole-et-rural programme:p776 unite:euro
-p036-t251	5	2	500000		budget:budget-general etape:plf exercice:2026 grandeur:ae mission:developpement-agricole-et-rural programme:p776 titre:t3 unite:euro
-p036-t251	5	3	102570000		budget:budget-general etape:plf exercice:2026 grandeur:ae mission:developpement-agricole-et-rural programme:p776 titre:t6 unite:euro
-p036-t251	5	4	103070000		budget:budget-general etape:plf exercice:2026 grandeur:ae mission:developpement-agricole-et-rural programme:p776 unite:euro
-p036-t395	0	2	0		action:p776-01 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:developpement-agricole-et-rural programme:p776 titre:t3 unite:euro
-p036-t395	0	3	77570000		action:p776-01 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:developpement-agricole-et-rural programme:p776 titre:t6 unite:euro
-p036-t395	0	4	77570000		action:p776-01 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:developpement-agricole-et-rural programme:p776 unite:euro
-p036-t395	1	2	0		action:p776-01 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:developpement-agricole-et-rural programme:p776 titre:t3 unite:euro
-p036-t395	1	3	102570000		action:p776-01 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:developpement-agricole-et-rural programme:p776 titre:t6 unite:euro
-p036-t395	1	4	102570000		action:p776-01 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:developpement-agricole-et-rural programme:p776 unite:euro
-p036-t395	2	2	500000		action:p776-02 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:developpement-agricole-et-rural programme:p776 titre:t3 unite:euro
-p036-t395	2	3	0		action:p776-02 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:developpement-agricole-et-rural programme:p776 titre:t6 unite:euro
-p036-t395	2	4	500000		action:p776-02 budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:developpement-agricole-et-rural programme:p776 unite:euro
-p036-t395	3	2	500000		action:p776-02 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:developpement-agricole-et-rural programme:p776 titre:t3 unite:euro
-p036-t395	3	3	0		action:p776-02 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:developpement-agricole-et-rural programme:p776 titre:t6 unite:euro
-p036-t395	3	4	500000		action:p776-02 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:developpement-agricole-et-rural programme:p776 unite:euro
-p036-t395	4	2	500000		budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:developpement-agricole-et-rural programme:p776 titre:t3 unite:euro
-p036-t395	4	3	77570000		budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:developpement-agricole-et-rural programme:p776 titre:t6 unite:euro
-p036-t395	4	4	78070000		budget:budget-general etape:lfi exercice:2025 grandeur:cp mission:developpement-agricole-et-rural programme:p776 unite:euro
-p036-t395	5	2	500000		budget:budget-general etape:plf exercice:2026 grandeur:cp mission:developpement-agricole-et-rural programme:p776 titre:t3 unite:euro
-p036-t395	5	3	102570000		budget:budget-general etape:plf exercice:2026 grandeur:cp mission:developpement-agricole-et-rural programme:p776 titre:t6 unite:euro
-p036-t395	5	4	103070000		budget:budget-general etape:plf exercice:2026 grandeur:cp mission:developpement-agricole-et-rural programme:p776 unite:euro
-p038-t240	0	1	0		action:p776-01 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:developpement-agricole-et-rural programme:p776 titre:t2 unite:euro
-p038-t240	0	2	102570000		action:p776-01 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:developpement-agricole-et-rural programme:p776 titre:hors-t2 unite:euro
-p038-t240	0	3	102570000		action:p776-01 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:developpement-agricole-et-rural programme:p776 unite:euro
-p038-t240	0	4	0		action:p776-01 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:developpement-agricole-et-rural programme:p776 titre:t2 unite:euro
-p038-t240	0	5	102570000		action:p776-01 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:developpement-agricole-et-rural programme:p776 titre:hors-t2 unite:euro
-p038-t240	0	6	102570000		action:p776-01 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:developpement-agricole-et-rural programme:p776 unite:euro
-p038-t240	1	1	0		action:p776-02 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:developpement-agricole-et-rural programme:p776 titre:t2 unite:euro
-p038-t240	1	2	500000		action:p776-02 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:developpement-agricole-et-rural programme:p776 titre:hors-t2 unite:euro
-p038-t240	1	3	500000		action:p776-02 budget:budget-general etape:plf exercice:2026 grandeur:ae mission:developpement-agricole-et-rural programme:p776 unite:euro
-p038-t240	1	4	0		action:p776-02 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:developpement-agricole-et-rural programme:p776 titre:t2 unite:euro
-p038-t240	1	5	500000		action:p776-02 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:developpement-agricole-et-rural programme:p776 titre:hors-t2 unite:euro
-p038-t240	1	6	500000		action:p776-02 budget:budget-general etape:plf exercice:2026 grandeur:cp mission:developpement-agricole-et-rural programme:p776 unite:euro
-p038-t240	2	1	0		budget:budget-general etape:plf exercice:2026 grandeur:ae mission:developpement-agricole-et-rural programme:p776 titre:t2 unite:euro
-p038-t240	2	2	103070000		budget:budget-general etape:plf exercice:2026 grandeur:ae mission:developpement-agricole-et-rural programme:p776 titre:hors-t2 unite:euro
-p038-t240	2	3	103070000		budget:budget-general etape:plf exercice:2026 grandeur:ae mission:developpement-agricole-et-rural programme:p776 unite:euro
-p038-t240	2	4	0		budget:budget-general etape:plf exercice:2026 grandeur:cp mission:developpement-agricole-et-rural programme:p776 titre:t2 unite:euro
-p038-t240	2	5	103070000		budget:budget-general etape:plf exercice:2026 grandeur:cp mission:developpement-agricole-et-rural programme:p776 titre:hors-t2 unite:euro
-p038-t240	2	6	103070000		budget:budget-general etape:plf exercice:2026 grandeur:cp mission:developpement-agricole-et-rural programme:p776 unite:euro
+p012-t225	*	*			budget:budget-general mission:developpement-agricole-et-rural unite:euro
+p012-t225	*	2			grandeur:ae
+p012-t225	*	5			grandeur:cp
+p012-t225	0	*			etape:lfi exercice:2025 programme:p775
+p012-t225	1	*			etape:plf exercice:2026 programme:p775
+p012-t225	2	*			action:p775-01 etape:lfi exercice:2025 programme:p775
+p012-t225	3	*			action:p775-01 etape:plf exercice:2026 programme:p775
+p012-t225	4	*			action:p775-02 etape:lfi exercice:2025 programme:p775
+p012-t225	5	*			action:p775-02 etape:plf exercice:2026 programme:p775
+p012-t225	6	*			etape:lfi exercice:2025 programme:p776
+p012-t225	7	*			etape:plf exercice:2026 programme:p776
+p012-t225	8	*			action:p776-01 etape:lfi exercice:2025 programme:p776
+p012-t225	9	*			action:p776-01 etape:plf exercice:2026 programme:p776
+p012-t225	10	*			action:p776-02 etape:lfi exercice:2025 programme:p776
+p012-t225	11	*			action:p776-02 etape:plf exercice:2026 programme:p776
+p012-t225	12	*			etape:lfi exercice:2025
+p012-t225	13	*			etape:plf exercice:2026
+p012-t225	0	2	67930000		
+p012-t225	0	5	67930000		
+p012-t225	1	2	67930000		
+p012-t225	1	5	67930000		
+p012-t225	2	2	67855600		
+p012-t225	2	5	67855600		
+p012-t225	3	2	67900000		
+p012-t225	3	5	67900000		
+p012-t225	4	2	74400		
+p012-t225	4	5	74400		
+p012-t225	5	2	30000		
+p012-t225	5	5	30000		
+p012-t225	6	2	78070000		
+p012-t225	6	5	78070000		
+p012-t225	7	2	103070000		
+p012-t225	7	5	103070000		
+p012-t225	8	2	77570000		
+p012-t225	8	5	77570000		
+p012-t225	9	2	102570000		
+p012-t225	9	5	102570000		
+p012-t225	10	2	500000		
+p012-t225	10	5	500000		
+p012-t225	11	2	500000		
+p012-t225	11	5	500000		
+p012-t225	12	2	146000000		
+p012-t225	12	5	146000000		
+p012-t225	13	2	171000000		
+p012-t225	13	5	171000000		
+p020-t251	*	*			budget:budget-general grandeur:ae mission:developpement-agricole-et-rural programme:p775 unite:euro
+p020-t251	*	2			titre:t3
+p020-t251	*	3			titre:t6
+p020-t251	0	*			action:p775-01 etape:lfi exercice:2025
+p020-t251	1	*			action:p775-01 etape:plf exercice:2026
+p020-t251	2	*			action:p775-02 etape:lfi exercice:2025
+p020-t251	3	*			action:p775-02 etape:plf exercice:2026
+p020-t251	4	*			etape:lfi exercice:2025
+p020-t251	5	*			etape:plf exercice:2026
+p020-t251	0	2	0		
+p020-t251	0	3	67855600		
+p020-t251	0	4	67855600		
+p020-t251	1	2	0		
+p020-t251	1	3	67900000		
+p020-t251	1	4	67900000		
+p020-t251	2	2	74400		
+p020-t251	2	3	0		
+p020-t251	2	4	74400		
+p020-t251	3	2	30000		
+p020-t251	3	3	0		
+p020-t251	3	4	30000		
+p020-t251	4	2	74400		
+p020-t251	4	3	67855600		
+p020-t251	4	4	67930000		
+p020-t251	5	2	30000		
+p020-t251	5	3	67900000		
+p020-t251	5	4	67930000		
+p020-t395	*	*			budget:budget-general grandeur:cp mission:developpement-agricole-et-rural programme:p775 unite:euro
+p020-t395	*	2			titre:t3
+p020-t395	*	3			titre:t6
+p020-t395	0	*			action:p775-01 etape:lfi exercice:2025
+p020-t395	1	*			action:p775-01 etape:plf exercice:2026
+p020-t395	2	*			action:p775-02 etape:lfi exercice:2025
+p020-t395	3	*			action:p775-02 etape:plf exercice:2026
+p020-t395	4	*			etape:lfi exercice:2025
+p020-t395	5	*			etape:plf exercice:2026
+p020-t395	0	2	0		
+p020-t395	0	3	67855600		
+p020-t395	0	4	67855600		
+p020-t395	1	2	0		
+p020-t395	1	3	67900000		
+p020-t395	1	4	67900000		
+p020-t395	2	2	74400		
+p020-t395	2	3	0		
+p020-t395	2	4	74400		
+p020-t395	3	2	30000		
+p020-t395	3	3	0		
+p020-t395	3	4	30000		
+p020-t395	4	2	74400		
+p020-t395	4	3	67855600		
+p020-t395	4	4	67930000		
+p020-t395	5	2	30000		
+p020-t395	5	3	67900000		
+p020-t395	5	4	67930000		
+p022-t240	*	*			budget:budget-general etape:plf exercice:2026 mission:developpement-agricole-et-rural programme:p775 unite:euro
+p022-t240	*	1			grandeur:ae titre:t2
+p022-t240	*	2			grandeur:ae titre:hors-t2
+p022-t240	*	3			grandeur:ae
+p022-t240	*	4			grandeur:cp titre:t2
+p022-t240	*	5			grandeur:cp titre:hors-t2
+p022-t240	*	6			grandeur:cp
+p022-t240	0	*			action:p775-01
+p022-t240	1	*			action:p775-02
+p022-t240	0	1	0		
+p022-t240	0	2	67900000		
+p022-t240	0	3	67900000		
+p022-t240	0	4	0		
+p022-t240	0	5	67900000		
+p022-t240	0	6	67900000		
+p022-t240	1	1	0		
+p022-t240	1	2	30000		
+p022-t240	1	3	30000		
+p022-t240	1	4	0		
+p022-t240	1	5	30000		
+p022-t240	1	6	30000		
+p022-t240	2	1	0		
+p022-t240	2	2	67930000		
+p022-t240	2	3	67930000		
+p022-t240	2	4	0		
+p022-t240	2	5	67930000		
+p022-t240	2	6	67930000		
+p036-t251	*	*			budget:budget-general grandeur:ae mission:developpement-agricole-et-rural programme:p776 unite:euro
+p036-t251	*	2			titre:t3
+p036-t251	*	3			titre:t6
+p036-t251	0	*			action:p776-01 etape:lfi exercice:2025
+p036-t251	1	*			action:p776-01 etape:plf exercice:2026
+p036-t251	2	*			action:p776-02 etape:lfi exercice:2025
+p036-t251	3	*			action:p776-02 etape:plf exercice:2026
+p036-t251	4	*			etape:lfi exercice:2025
+p036-t251	5	*			etape:plf exercice:2026
+p036-t251	0	2	0		
+p036-t251	0	3	77570000		
+p036-t251	0	4	77570000		
+p036-t251	1	2	0		
+p036-t251	1	3	102570000		
+p036-t251	1	4	102570000		
+p036-t251	2	2	500000		
+p036-t251	2	3	0		
+p036-t251	2	4	500000		
+p036-t251	3	2	500000		
+p036-t251	3	3	0		
+p036-t251	3	4	500000		
+p036-t251	4	2	500000		
+p036-t251	4	3	77570000		
+p036-t251	4	4	78070000		
+p036-t251	5	2	500000		
+p036-t251	5	3	102570000		
+p036-t251	5	4	103070000		
+p036-t395	*	*			budget:budget-general grandeur:cp mission:developpement-agricole-et-rural programme:p776 unite:euro
+p036-t395	*	2			titre:t3
+p036-t395	*	3			titre:t6
+p036-t395	0	*			action:p776-01 etape:lfi exercice:2025
+p036-t395	1	*			action:p776-01 etape:plf exercice:2026
+p036-t395	2	*			action:p776-02 etape:lfi exercice:2025
+p036-t395	3	*			action:p776-02 etape:plf exercice:2026
+p036-t395	4	*			etape:lfi exercice:2025
+p036-t395	5	*			etape:plf exercice:2026
+p036-t395	0	2	0		
+p036-t395	0	3	77570000		
+p036-t395	0	4	77570000		
+p036-t395	1	2	0		
+p036-t395	1	3	102570000		
+p036-t395	1	4	102570000		
+p036-t395	2	2	500000		
+p036-t395	2	3	0		
+p036-t395	2	4	500000		
+p036-t395	3	2	500000		
+p036-t395	3	3	0		
+p036-t395	3	4	500000		
+p036-t395	4	2	500000		
+p036-t395	4	3	77570000		
+p036-t395	4	4	78070000		
+p036-t395	5	2	500000		
+p036-t395	5	3	102570000		
+p036-t395	5	4	103070000		
+p038-t240	*	*			budget:budget-general etape:plf exercice:2026 mission:developpement-agricole-et-rural programme:p776 unite:euro
+p038-t240	*	1			grandeur:ae titre:t2
+p038-t240	*	2			grandeur:ae titre:hors-t2
+p038-t240	*	3			grandeur:ae
+p038-t240	*	4			grandeur:cp titre:t2
+p038-t240	*	5			grandeur:cp titre:hors-t2
+p038-t240	*	6			grandeur:cp
+p038-t240	0	*			action:p776-01
+p038-t240	1	*			action:p776-02
+p038-t240	0	1	0		
+p038-t240	0	2	102570000		
+p038-t240	0	3	102570000		
+p038-t240	0	4	0		
+p038-t240	0	5	102570000		
+p038-t240	0	6	102570000		
+p038-t240	1	1	0		
+p038-t240	1	2	500000		
+p038-t240	1	3	500000		
+p038-t240	1	4	0		
+p038-t240	1	5	500000		
+p038-t240	1	6	500000		
+p038-t240	2	1	0		
+p038-t240	2	2	103070000		
+p038-t240	2	3	103070000		
+p038-t240	2	4	0		
+p038-t240	2	5	103070000		
+p038-t240	2	6	103070000		

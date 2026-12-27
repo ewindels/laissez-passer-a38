@@ -1,799 +1,1096 @@
 tableau	rangee	colonne	valeur	facteur	tags
-p016-t248	0	2	2785788444		budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:cohesion-des-territoires programme:p177 unite:euro
-p016-t248	0	5	2677488444		budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:cohesion-des-territoires programme:p177 unite:euro
-p016-t248	1	2	2755658231		budget:budget-general etape:plf exercice:2023 grandeur:ae mission:cohesion-des-territoires programme:p177 unite:euro
-p016-t248	1	5	2780411675		budget:budget-general etape:plf exercice:2023 grandeur:cp mission:cohesion-des-territoires programme:p177 unite:euro
-p016-t248	2	2	31771000		action:p177-11 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:cohesion-des-territoires programme:p177 unite:euro
-p016-t248	2	5	31771000		action:p177-11 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:cohesion-des-territoires programme:p177 unite:euro
-p016-t248	3	2	31771000		action:p177-11 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:cohesion-des-territoires programme:p177 unite:euro
-p016-t248	3	5	31771000		action:p177-11 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:cohesion-des-territoires programme:p177 unite:euro
-p016-t248	4	2	2744885444		action:p177-12 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:cohesion-des-territoires programme:p177 unite:euro
-p016-t248	4	5	2636585444		action:p177-12 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:cohesion-des-territoires programme:p177 unite:euro
-p016-t248	5	2	2715514531		action:p177-12 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:cohesion-des-territoires programme:p177 unite:euro
-p016-t248	5	5	2740267975		action:p177-12 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:cohesion-des-territoires programme:p177 unite:euro
-p016-t248	6	2	9132000		action:p177-14 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:cohesion-des-territoires programme:p177 unite:euro
-p016-t248	6	5	9132000		action:p177-14 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:cohesion-des-territoires programme:p177 unite:euro
-p016-t248	7	2	8372700		action:p177-14 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:cohesion-des-territoires programme:p177 unite:euro
-p016-t248	7	5	8372700		action:p177-14 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:cohesion-des-territoires programme:p177 unite:euro
-p016-t248	8	2	13079400000		budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:cohesion-des-territoires programme:p109 unite:euro
-p016-t248	8	5	13079400000		budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:cohesion-des-territoires programme:p109 unite:euro
-p016-t248	9	2	13371300000		budget:budget-general etape:plf exercice:2023 grandeur:ae mission:cohesion-des-territoires programme:p109 unite:euro
-p016-t248	9	5	13371300000		budget:budget-general etape:plf exercice:2023 grandeur:cp mission:cohesion-des-territoires programme:p109 unite:euro
-p016-t248	10	2	13070000000		action:p109-01 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:cohesion-des-territoires programme:p109 unite:euro
-p016-t248	10	5	13070000000		action:p109-01 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:cohesion-des-territoires programme:p109 unite:euro
-p016-t248	11	2	13362000000		action:p109-01 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:cohesion-des-territoires programme:p109 unite:euro
-p016-t248	11	5	13362000000		action:p109-01 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:cohesion-des-territoires programme:p109 unite:euro
-p016-t248	12	2	9400000		action:p109-02 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:cohesion-des-territoires programme:p109 unite:euro
-p016-t248	12	5	9400000		action:p109-02 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:cohesion-des-territoires programme:p109 unite:euro
-p016-t248	13	2	9300000		action:p109-02 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:cohesion-des-territoires programme:p109 unite:euro
-p016-t248	13	5	9300000		action:p109-02 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:cohesion-des-territoires programme:p109 unite:euro
-p016-t248	14	2	529541333		budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:cohesion-des-territoires programme:p135 unite:euro
-p016-t248	14	5	529541333		budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:cohesion-des-territoires programme:p135 unite:euro
-p016-t248	15	2	803075870		budget:budget-general etape:plf exercice:2023 grandeur:ae mission:cohesion-des-territoires programme:p135 unite:euro
-p016-t248	15	5	780775870		budget:budget-general etape:plf exercice:2023 grandeur:cp mission:cohesion-des-territoires programme:p135 unite:euro
-p016-t248	16	2	17500000		action:p135-01 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:cohesion-des-territoires programme:p135 unite:euro
-p016-t248	16	5	17500000		action:p135-01 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:cohesion-des-territoires programme:p135 unite:euro
-p016-t248	17	2	42988760		action:p135-01 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:cohesion-des-territoires programme:p135 unite:euro
-p016-t248	17	5	17988760		action:p135-01 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:cohesion-des-territoires programme:p135 unite:euro
-p016-t248	18	2	4100000		action:p135-02 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:cohesion-des-territoires programme:p135 unite:euro
-p016-t248	18	5	4100000		action:p135-02 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:cohesion-des-territoires programme:p135 unite:euro
-p016-t248	19	2	4100000		action:p135-02 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:cohesion-des-territoires programme:p135 unite:euro
-p016-t248	19	5	4100000		action:p135-02 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:cohesion-des-territoires programme:p135 unite:euro
-p016-t248	20	2	15500000		action:p135-03 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:cohesion-des-territoires programme:p135 unite:euro
-p016-t248	20	5	15500000		action:p135-03 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:cohesion-des-territoires programme:p135 unite:euro
-p016-t248	21	2	15500000		action:p135-03 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:cohesion-des-territoires programme:p135 unite:euro
-p016-t248	21	5	15500000		action:p135-03 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:cohesion-des-territoires programme:p135 unite:euro
-p016-t248	22	2	217400000		action:p135-04 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:cohesion-des-territoires programme:p135 unite:euro
-p016-t248	22	5	217400000		action:p135-04 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:cohesion-des-territoires programme:p135 unite:euro
-p016-t248	23	2	455303800		action:p135-04 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:cohesion-des-territoires programme:p135 unite:euro
-p016-t248	23	5	455303800		action:p135-04 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:cohesion-des-territoires programme:p135 unite:euro
-p016-t248	24	2	28693401		action:p135-05 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:cohesion-des-territoires programme:p135 unite:euro
-p016-t248	24	5	28693401		action:p135-05 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:cohesion-des-territoires programme:p135 unite:euro
-p016-t248	25	2	35308401		action:p135-05 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:cohesion-des-territoires programme:p135 unite:euro
-p016-t248	25	5	33008401		action:p135-05 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:cohesion-des-territoires programme:p135 unite:euro
-p016-t248	26	2	246347932		action:p135-07 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:cohesion-des-territoires programme:p135 unite:euro
-p016-t248	26	5	246347932		action:p135-07 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:cohesion-des-territoires programme:p135 unite:euro
-p016-t248	27	2	249874909		action:p135-07 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:cohesion-des-territoires programme:p135 unite:euro
-p016-t248	27	5	254874909		action:p135-07 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:cohesion-des-territoires programme:p135 unite:euro
-p016-t248	28	2	244235164		budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:cohesion-des-territoires programme:p112 unite:euro
-p016-t248	28	5	246990195		budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:cohesion-des-territoires programme:p112 unite:euro
-p016-t248	29	2	329421467		budget:budget-general etape:plf exercice:2023 grandeur:ae mission:cohesion-des-territoires programme:p112 unite:euro
-p016-t248	29	5	262448144		budget:budget-general etape:plf exercice:2023 grandeur:cp mission:cohesion-des-territoires programme:p112 unite:euro
-p016-t248	30	2	118246423		action:p112-11 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:cohesion-des-territoires programme:p112 unite:euro
-p016-t248	30	5	97043077		action:p112-11 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:cohesion-des-territoires programme:p112 unite:euro
-p016-t248	31	2	196556726		action:p112-11 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:cohesion-des-territoires programme:p112 unite:euro
-p016-t248	31	5	118818189		action:p112-11 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:cohesion-des-territoires programme:p112 unite:euro
-p016-t248	32	2	60659299		action:p112-12 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:cohesion-des-territoires programme:p112 unite:euro
-p016-t248	32	5	65725569		action:p112-12 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:cohesion-des-territoires programme:p112 unite:euro
-p016-t248	33	2	64903299		action:p112-12 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:cohesion-des-territoires programme:p112 unite:euro
-p016-t248	33	5	63370841		action:p112-12 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:cohesion-des-territoires programme:p112 unite:euro
-p016-t248	34	2	65329442		action:p112-13 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:cohesion-des-territoires programme:p112 unite:euro
-p016-t248	34	5	65329442		action:p112-13 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:cohesion-des-territoires programme:p112 unite:euro
-p016-t248	35	2	67961442		action:p112-13 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:cohesion-des-territoires programme:p112 unite:euro
-p016-t248	35	5	67961442		action:p112-13 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:cohesion-des-territoires programme:p112 unite:euro
-p016-t248	36	5	18892107		action:p112-14 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:cohesion-des-territoires programme:p112 unite:euro
-p016-t248	37	5	12297672		action:p112-14 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:cohesion-des-territoires programme:p112 unite:euro
-p016-t248	38	2	557980516		budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:cohesion-des-territoires programme:p147 unite:euro
-p016-t248	38	5	557980516		budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:cohesion-des-territoires programme:p147 unite:euro
-p016-t248	39	2	597541138		budget:budget-general etape:plf exercice:2023 grandeur:ae mission:cohesion-des-territoires programme:p147 unite:euro
-p016-t248	39	5	597541138		budget:budget-general etape:plf exercice:2023 grandeur:cp mission:cohesion-des-territoires programme:p147 unite:euro
-p016-t248	40	2	490384402		action:p147-01 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:cohesion-des-territoires programme:p147 unite:euro
-p016-t248	40	5	490384402		action:p147-01 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:cohesion-des-territoires programme:p147 unite:euro
-p016-t248	41	2	522752402		action:p147-01 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:cohesion-des-territoires programme:p147 unite:euro
-p016-t248	41	5	522752402		action:p147-01 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:cohesion-des-territoires programme:p147 unite:euro
-p016-t248	42	2	33724465		action:p147-02 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:cohesion-des-territoires programme:p147 unite:euro
-p016-t248	42	5	33724465		action:p147-02 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:cohesion-des-territoires programme:p147 unite:euro
-p016-t248	43	2	40917087		action:p147-02 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:cohesion-des-territoires programme:p147 unite:euro
-p016-t248	43	5	40917087		action:p147-02 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:cohesion-des-territoires programme:p147 unite:euro
-p016-t248	44	2	18871649		action:p147-03 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:cohesion-des-territoires programme:p147 unite:euro
-p016-t248	44	5	18871649		action:p147-03 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:cohesion-des-territoires programme:p147 unite:euro
-p016-t248	45	2	18871649		action:p147-03 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:cohesion-des-territoires programme:p147 unite:euro
-p016-t248	45	5	18871649		action:p147-03 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:cohesion-des-territoires programme:p147 unite:euro
-p016-t248	46	2	15000000		action:p147-04 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:cohesion-des-territoires programme:p147 unite:euro
-p016-t248	46	5	15000000		action:p147-04 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:cohesion-des-territoires programme:p147 unite:euro
-p016-t248	47	2	15000000		action:p147-04 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:cohesion-des-territoires programme:p147 unite:euro
-p016-t248	47	5	15000000		action:p147-04 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:cohesion-des-territoires programme:p147 unite:euro
-p016-t248	48	2	98420635		budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:cohesion-des-territoires programme:p162 unite:euro
-p016-t248	48	5	92284223		budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:cohesion-des-territoires programme:p162 unite:euro
-p016-t248	49	2	85820393		budget:budget-general etape:plf exercice:2023 grandeur:ae mission:cohesion-des-territoires programme:p162 unite:euro
-p016-t248	49	5	61561867		budget:budget-general etape:plf exercice:2023 grandeur:cp mission:cohesion-des-territoires programme:p162 unite:euro
-p016-t248	50	2	1967481		action:p162-02 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:cohesion-des-territoires programme:p162 unite:euro
-p016-t248	50	5	1964489		action:p162-02 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:cohesion-des-territoires programme:p162 unite:euro
-p016-t248	51	2	1967481		action:p162-02 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:cohesion-des-territoires programme:p162 unite:euro
-p016-t248	51	5	1964489		action:p162-02 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:cohesion-des-territoires programme:p162 unite:euro
-p016-t248	52	2	72997894		action:p162-04 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:cohesion-des-territoires programme:p162 unite:euro
-p016-t248	52	5	67684844		action:p162-04 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:cohesion-des-territoires programme:p162 unite:euro
-p016-t248	53	2	50000000		action:p162-04 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:cohesion-des-territoires programme:p162 unite:euro
-p016-t248	53	5	30652138		action:p162-04 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:cohesion-des-territoires programme:p162 unite:euro
-p016-t248	54	2	4292355		action:p162-08 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:cohesion-des-territoires programme:p162 unite:euro
-p016-t248	54	5	4297650		action:p162-08 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:cohesion-des-territoires programme:p162 unite:euro
-p016-t248	55	2	4450000		action:p162-08 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:cohesion-des-territoires programme:p162 unite:euro
-p016-t248	55	5	4450000		action:p162-08 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:cohesion-des-territoires programme:p162 unite:euro
-p016-t248	56	2	5917993		action:p162-09 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:cohesion-des-territoires programme:p162 unite:euro
-p016-t248	56	5	4426794		action:p162-09 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:cohesion-des-territoires programme:p162 unite:euro
-p016-t248	57	2	10000000		action:p162-09 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:cohesion-des-territoires programme:p162 unite:euro
-p016-t248	57	5	4426794		action:p162-09 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:cohesion-des-territoires programme:p162 unite:euro
-p016-t248	58	2	11915330		action:p162-10 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:cohesion-des-territoires programme:p162 unite:euro
-p016-t248	58	5	11947018		action:p162-10 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:cohesion-des-territoires programme:p162 unite:euro
-p016-t248	59	2	12115330		action:p162-10 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:cohesion-des-territoires programme:p162 unite:euro
-p016-t248	59	5	12147018		action:p162-10 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:cohesion-des-territoires programme:p162 unite:euro
-p016-t248	60	2	59491		action:p162-11 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:cohesion-des-territoires programme:p162 unite:euro
-p016-t248	60	5	693403		action:p162-11 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:cohesion-des-territoires programme:p162 unite:euro
-p016-t248	61	2	59491		action:p162-11 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:cohesion-des-territoires programme:p162 unite:euro
-p016-t248	61	5	693403		action:p162-11 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:cohesion-des-territoires programme:p162 unite:euro
-p016-t248	62	2	1270091		action:p162-12 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:cohesion-des-territoires programme:p162 unite:euro
-p016-t248	62	5	1270025		action:p162-12 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:cohesion-des-territoires programme:p162 unite:euro
-p016-t248	63	2	2158091		action:p162-12 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:cohesion-des-territoires programme:p162 unite:euro
-p016-t248	63	5	2158025		action:p162-12 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:cohesion-des-territoires programme:p162 unite:euro
-p016-t248	64	2	5070000		action:p162-13 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:cohesion-des-territoires programme:p162 unite:euro
-p016-t248	64	5	5070000		action:p162-13 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:cohesion-des-territoires programme:p162 unite:euro
-p016-t248	65	2	17295366092		budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:cohesion-des-territoires unite:euro
-p016-t248	65	5	17183684711		budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:cohesion-des-territoires unite:euro
-p016-t248	66	2	17942817099		budget:budget-general etape:plf exercice:2023 grandeur:ae mission:cohesion-des-territoires unite:euro
-p016-t248	66	5	17854038694		budget:budget-general etape:plf exercice:2023 grandeur:cp mission:cohesion-des-territoires unite:euro
-p030-t263	0	2	0		action:p177-11 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:cohesion-des-territoires programme:p177 titre:t3 unite:euro
-p030-t263	0	3	31771000		action:p177-11 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:cohesion-des-territoires programme:p177 titre:t6 unite:euro
-p030-t263	0	4	31771000		action:p177-11 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:cohesion-des-territoires programme:p177 unite:euro
-p030-t263	1	2	0		action:p177-11 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:cohesion-des-territoires programme:p177 titre:t3 unite:euro
-p030-t263	1	3	31771000		action:p177-11 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:cohesion-des-territoires programme:p177 titre:t6 unite:euro
-p030-t263	1	4	31771000		action:p177-11 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:cohesion-des-territoires programme:p177 unite:euro
-p030-t263	2	2	0		action:p177-12 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:cohesion-des-territoires programme:p177 titre:t3 unite:euro
-p030-t263	2	3	2744885444		action:p177-12 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:cohesion-des-territoires programme:p177 titre:t6 unite:euro
-p030-t263	2	4	2744885444		action:p177-12 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:cohesion-des-territoires programme:p177 unite:euro
-p030-t263	3	2	0		action:p177-12 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:cohesion-des-territoires programme:p177 titre:t3 unite:euro
-p030-t263	3	3	2715514531		action:p177-12 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:cohesion-des-territoires programme:p177 titre:t6 unite:euro
-p030-t263	3	4	2715514531		action:p177-12 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:cohesion-des-territoires programme:p177 unite:euro
-p030-t263	4	2	3200000		action:p177-14 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:cohesion-des-territoires programme:p177 titre:t3 unite:euro
-p030-t263	4	3	5932000		action:p177-14 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:cohesion-des-territoires programme:p177 titre:t6 unite:euro
-p030-t263	4	4	9132000		action:p177-14 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:cohesion-des-territoires programme:p177 unite:euro
-p030-t263	5	2	2859000		action:p177-14 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:cohesion-des-territoires programme:p177 titre:t3 unite:euro
-p030-t263	5	3	5513700		action:p177-14 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:cohesion-des-territoires programme:p177 titre:t6 unite:euro
-p030-t263	5	4	8372700		action:p177-14 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:cohesion-des-territoires programme:p177 unite:euro
-p030-t263	6	2	3200000		budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:cohesion-des-territoires programme:p177 titre:t3 unite:euro
-p030-t263	6	3	2782588444		budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:cohesion-des-territoires programme:p177 titre:t6 unite:euro
-p030-t263	6	4	2785788444		budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:cohesion-des-territoires programme:p177 unite:euro
-p030-t263	7	2	2859000		budget:budget-general etape:plf exercice:2023 grandeur:ae mission:cohesion-des-territoires programme:p177 titre:t3 unite:euro
-p030-t263	7	3	2752799231		budget:budget-general etape:plf exercice:2023 grandeur:ae mission:cohesion-des-territoires programme:p177 titre:t6 unite:euro
-p030-t263	7	4	2755658231		budget:budget-general etape:plf exercice:2023 grandeur:ae mission:cohesion-des-territoires programme:p177 unite:euro
-p030-t441	0	2	0		action:p177-11 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:cohesion-des-territoires programme:p177 titre:t3 unite:euro
-p030-t441	0	3	31771000		action:p177-11 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:cohesion-des-territoires programme:p177 titre:t6 unite:euro
-p030-t441	0	4	31771000		action:p177-11 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:cohesion-des-territoires programme:p177 unite:euro
-p030-t441	1	2	0		action:p177-11 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:cohesion-des-territoires programme:p177 titre:t3 unite:euro
-p030-t441	1	3	31771000		action:p177-11 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:cohesion-des-territoires programme:p177 titre:t6 unite:euro
-p030-t441	1	4	31771000		action:p177-11 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:cohesion-des-territoires programme:p177 unite:euro
-p030-t441	2	2	0		action:p177-12 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:cohesion-des-territoires programme:p177 titre:t3 unite:euro
-p030-t441	2	3	2636585444		action:p177-12 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:cohesion-des-territoires programme:p177 titre:t6 unite:euro
-p030-t441	2	4	2636585444		action:p177-12 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:cohesion-des-territoires programme:p177 unite:euro
-p030-t441	3	2	0		action:p177-12 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:cohesion-des-territoires programme:p177 titre:t3 unite:euro
-p030-t441	3	3	2740267975		action:p177-12 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:cohesion-des-territoires programme:p177 titre:t6 unite:euro
-p030-t441	3	4	2740267975		action:p177-12 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:cohesion-des-territoires programme:p177 unite:euro
-p030-t441	4	2	3200000		action:p177-14 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:cohesion-des-territoires programme:p177 titre:t3 unite:euro
-p030-t441	4	3	5932000		action:p177-14 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:cohesion-des-territoires programme:p177 titre:t6 unite:euro
-p030-t441	4	4	9132000		action:p177-14 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:cohesion-des-territoires programme:p177 unite:euro
-p030-t441	5	2	2859000		action:p177-14 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:cohesion-des-territoires programme:p177 titre:t3 unite:euro
-p030-t441	5	3	5513700		action:p177-14 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:cohesion-des-territoires programme:p177 titre:t6 unite:euro
-p030-t441	5	4	8372700		action:p177-14 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:cohesion-des-territoires programme:p177 unite:euro
-p030-t441	6	2	3200000		budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:cohesion-des-territoires programme:p177 titre:t3 unite:euro
-p030-t441	6	3	2674288444		budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:cohesion-des-territoires programme:p177 titre:t6 unite:euro
-p030-t441	6	4	2677488444		budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:cohesion-des-territoires programme:p177 unite:euro
-p030-t441	7	2	2859000		budget:budget-general etape:plf exercice:2023 grandeur:cp mission:cohesion-des-territoires programme:p177 titre:t3 unite:euro
-p030-t441	7	3	2777552675		budget:budget-general etape:plf exercice:2023 grandeur:cp mission:cohesion-des-territoires programme:p177 titre:t6 unite:euro
-p030-t441	7	4	2780411675		budget:budget-general etape:plf exercice:2023 grandeur:cp mission:cohesion-des-territoires programme:p177 unite:euro
-p034-t258	0	1	0		action:p177-11 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:cohesion-des-territoires programme:p177 titre:t2 unite:euro
-p034-t258	0	2	31771000		action:p177-11 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:cohesion-des-territoires programme:p177 titre:hors-t2 unite:euro
-p034-t258	0	3	31771000		action:p177-11 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:cohesion-des-territoires programme:p177 unite:euro
-p034-t258	0	4	0		action:p177-11 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:cohesion-des-territoires programme:p177 titre:t2 unite:euro
-p034-t258	0	5	31771000		action:p177-11 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:cohesion-des-territoires programme:p177 titre:hors-t2 unite:euro
-p034-t258	0	6	31771000		action:p177-11 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:cohesion-des-territoires programme:p177 unite:euro
-p034-t258	1	1	0		action:p177-12 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:cohesion-des-territoires programme:p177 titre:t2 unite:euro
-p034-t258	1	2	2715514531		action:p177-12 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:cohesion-des-territoires programme:p177 titre:hors-t2 unite:euro
-p034-t258	1	3	2715514531		action:p177-12 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:cohesion-des-territoires programme:p177 unite:euro
-p034-t258	1	4	0		action:p177-12 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:cohesion-des-territoires programme:p177 titre:t2 unite:euro
-p034-t258	1	5	2740267975		action:p177-12 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:cohesion-des-territoires programme:p177 titre:hors-t2 unite:euro
-p034-t258	1	6	2740267975		action:p177-12 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:cohesion-des-territoires programme:p177 unite:euro
-p034-t258	2	1	0		action:p177-14 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:cohesion-des-territoires programme:p177 titre:t2 unite:euro
-p034-t258	2	2	8372700		action:p177-14 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:cohesion-des-territoires programme:p177 titre:hors-t2 unite:euro
-p034-t258	2	3	8372700		action:p177-14 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:cohesion-des-territoires programme:p177 unite:euro
-p034-t258	2	4	0		action:p177-14 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:cohesion-des-territoires programme:p177 titre:t2 unite:euro
-p034-t258	2	5	8372700		action:p177-14 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:cohesion-des-territoires programme:p177 titre:hors-t2 unite:euro
-p034-t258	2	6	8372700		action:p177-14 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:cohesion-des-territoires programme:p177 unite:euro
-p034-t258	3	1	0		budget:budget-general etape:plf exercice:2023 grandeur:ae mission:cohesion-des-territoires programme:p177 titre:t2 unite:euro
-p034-t258	3	2	2755658231		budget:budget-general etape:plf exercice:2023 grandeur:ae mission:cohesion-des-territoires programme:p177 titre:hors-t2 unite:euro
-p034-t258	3	3	2755658231		budget:budget-general etape:plf exercice:2023 grandeur:ae mission:cohesion-des-territoires programme:p177 unite:euro
-p034-t258	3	4	0		budget:budget-general etape:plf exercice:2023 grandeur:cp mission:cohesion-des-territoires programme:p177 titre:t2 unite:euro
-p034-t258	3	5	2780411675		budget:budget-general etape:plf exercice:2023 grandeur:cp mission:cohesion-des-territoires programme:p177 titre:hors-t2 unite:euro
-p034-t258	3	6	2780411675		budget:budget-general etape:plf exercice:2023 grandeur:cp mission:cohesion-des-territoires programme:p177 unite:euro
-p054-t263	0	2	13070000000		action:p109-01 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:cohesion-des-territoires programme:p109 titre:t6 unite:euro
-p054-t263	1	2	13362000000		action:p109-01 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:cohesion-des-territoires programme:p109 titre:t6 unite:euro
-p054-t263	2	2	9400000		action:p109-02 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:cohesion-des-territoires programme:p109 titre:t6 unite:euro
-p054-t263	3	2	9300000		action:p109-02 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:cohesion-des-territoires programme:p109 titre:t6 unite:euro
-p054-t263	4	2	13079400000		budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:cohesion-des-territoires programme:p109 titre:t6 unite:euro
-p054-t263	5	2	13371300000		budget:budget-general etape:plf exercice:2023 grandeur:ae mission:cohesion-des-territoires programme:p109 titre:t6 unite:euro
-p054-t419	0	2	13070000000		action:p109-01 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:cohesion-des-territoires programme:p109 titre:t6 unite:euro
-p054-t419	1	2	13362000000		action:p109-01 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:cohesion-des-territoires programme:p109 titre:t6 unite:euro
-p054-t419	2	2	9400000		action:p109-02 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:cohesion-des-territoires programme:p109 titre:t6 unite:euro
-p054-t419	3	2	9300000		action:p109-02 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:cohesion-des-territoires programme:p109 titre:t6 unite:euro
-p054-t419	4	2	13079400000		budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:cohesion-des-territoires programme:p109 titre:t6 unite:euro
-p054-t419	5	2	13371300000		budget:budget-general etape:plf exercice:2023 grandeur:cp mission:cohesion-des-territoires programme:p109 titre:t6 unite:euro
-p057-t258	0	1	0		action:p109-01 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:cohesion-des-territoires programme:p109 titre:t2 unite:euro
-p057-t258	0	2	13362000000		action:p109-01 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:cohesion-des-territoires programme:p109 titre:hors-t2 unite:euro
-p057-t258	0	3	13362000000		action:p109-01 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:cohesion-des-territoires programme:p109 unite:euro
-p057-t258	0	4	0		action:p109-01 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:cohesion-des-territoires programme:p109 titre:t2 unite:euro
-p057-t258	0	5	13362000000		action:p109-01 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:cohesion-des-territoires programme:p109 titre:hors-t2 unite:euro
-p057-t258	0	6	13362000000		action:p109-01 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:cohesion-des-territoires programme:p109 unite:euro
-p057-t258	1	1	0		action:p109-02 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:cohesion-des-territoires programme:p109 titre:t2 unite:euro
-p057-t258	1	2	9300000		action:p109-02 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:cohesion-des-territoires programme:p109 titre:hors-t2 unite:euro
-p057-t258	1	3	9300000		action:p109-02 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:cohesion-des-territoires programme:p109 unite:euro
-p057-t258	1	4	0		action:p109-02 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:cohesion-des-territoires programme:p109 titre:t2 unite:euro
-p057-t258	1	5	9300000		action:p109-02 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:cohesion-des-territoires programme:p109 titre:hors-t2 unite:euro
-p057-t258	1	6	9300000		action:p109-02 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:cohesion-des-territoires programme:p109 unite:euro
-p057-t258	2	1	0		budget:budget-general etape:plf exercice:2023 grandeur:ae mission:cohesion-des-territoires programme:p109 titre:t2 unite:euro
-p057-t258	2	2	13371300000		budget:budget-general etape:plf exercice:2023 grandeur:ae mission:cohesion-des-territoires programme:p109 titre:hors-t2 unite:euro
-p057-t258	2	3	13371300000		budget:budget-general etape:plf exercice:2023 grandeur:ae mission:cohesion-des-territoires programme:p109 unite:euro
-p057-t258	2	4	0		budget:budget-general etape:plf exercice:2023 grandeur:cp mission:cohesion-des-territoires programme:p109 titre:t2 unite:euro
-p057-t258	2	5	13371300000		budget:budget-general etape:plf exercice:2023 grandeur:cp mission:cohesion-des-territoires programme:p109 titre:hors-t2 unite:euro
-p057-t258	2	6	13371300000		budget:budget-general etape:plf exercice:2023 grandeur:cp mission:cohesion-des-territoires programme:p109 unite:euro
-p089-t263	0	2	1780000		action:p135-01 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:cohesion-des-territoires programme:p135 titre:t3 unite:euro
-p089-t263	0	3	15720000		action:p135-01 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:cohesion-des-territoires programme:p135 titre:t6 unite:euro
-p089-t263	0	4	0		action:p135-01 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:cohesion-des-territoires programme:p135 titre:t5 unite:euro
-p089-t263	0	5	17500000		action:p135-01 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:cohesion-des-territoires programme:p135 unite:euro
-p089-t263	1	2	1780000		action:p135-01 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:cohesion-des-territoires programme:p135 titre:t3 unite:euro
-p089-t263	1	3	41208760		action:p135-01 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:cohesion-des-territoires programme:p135 titre:t6 unite:euro
-p089-t263	1	4	0		action:p135-01 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:cohesion-des-territoires programme:p135 titre:t5 unite:euro
-p089-t263	1	5	42988760		action:p135-01 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:cohesion-des-territoires programme:p135 unite:euro
-p089-t263	2	2	4100000		action:p135-02 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:cohesion-des-territoires programme:p135 titre:t3 unite:euro
-p089-t263	2	3	0		action:p135-02 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:cohesion-des-territoires programme:p135 titre:t6 unite:euro
-p089-t263	2	4	0		action:p135-02 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:cohesion-des-territoires programme:p135 titre:t5 unite:euro
-p089-t263	2	5	4100000		action:p135-02 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:cohesion-des-territoires programme:p135 unite:euro
-p089-t263	3	2	4100000		action:p135-02 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:cohesion-des-territoires programme:p135 titre:t3 unite:euro
-p089-t263	3	3	0		action:p135-02 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:cohesion-des-territoires programme:p135 titre:t6 unite:euro
-p089-t263	3	4	0		action:p135-02 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:cohesion-des-territoires programme:p135 titre:t5 unite:euro
-p089-t263	3	5	4100000		action:p135-02 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:cohesion-des-territoires programme:p135 unite:euro
-p089-t263	4	2	2750000		action:p135-03 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:cohesion-des-territoires programme:p135 titre:t3 unite:euro
-p089-t263	4	3	12750000		action:p135-03 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:cohesion-des-territoires programme:p135 titre:t6 unite:euro
-p089-t263	4	4	0		action:p135-03 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:cohesion-des-territoires programme:p135 titre:t5 unite:euro
-p089-t263	4	5	15500000		action:p135-03 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:cohesion-des-territoires programme:p135 unite:euro
-p089-t263	5	2	2750000		action:p135-03 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:cohesion-des-territoires programme:p135 titre:t3 unite:euro
-p089-t263	5	3	12750000		action:p135-03 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:cohesion-des-territoires programme:p135 titre:t6 unite:euro
-p089-t263	5	4	0		action:p135-03 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:cohesion-des-territoires programme:p135 titre:t5 unite:euro
-p089-t263	5	5	15500000		action:p135-03 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:cohesion-des-territoires programme:p135 unite:euro
-p089-t263	6	2	43800000		action:p135-04 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:cohesion-des-territoires programme:p135 titre:t3 unite:euro
-p089-t263	6	3	173600000		action:p135-04 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:cohesion-des-territoires programme:p135 titre:t6 unite:euro
-p089-t263	6	4	0		action:p135-04 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:cohesion-des-territoires programme:p135 titre:t5 unite:euro
-p089-t263	6	5	217400000		action:p135-04 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:cohesion-des-territoires programme:p135 unite:euro
-p089-t263	7	2	47800000		action:p135-04 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:cohesion-des-territoires programme:p135 titre:t3 unite:euro
-p089-t263	7	3	407503800		action:p135-04 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:cohesion-des-territoires programme:p135 titre:t6 unite:euro
-p089-t263	7	4	0		action:p135-04 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:cohesion-des-territoires programme:p135 titre:t5 unite:euro
-p089-t263	7	5	455303800		action:p135-04 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:cohesion-des-territoires programme:p135 unite:euro
-p089-t263	8	2	14163401		action:p135-05 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:cohesion-des-territoires programme:p135 titre:t3 unite:euro
-p089-t263	8	3	0		action:p135-05 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:cohesion-des-territoires programme:p135 titre:t6 unite:euro
-p089-t263	8	4	14530000		action:p135-05 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:cohesion-des-territoires programme:p135 titre:t5 unite:euro
-p089-t263	8	5	28693401		action:p135-05 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:cohesion-des-territoires programme:p135 unite:euro
-p089-t263	9	2	19150000		action:p135-05 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:cohesion-des-territoires programme:p135 titre:t3 unite:euro
-p089-t263	9	3	0		action:p135-05 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:cohesion-des-territoires programme:p135 titre:t6 unite:euro
-p089-t263	9	4	16158401		action:p135-05 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:cohesion-des-territoires programme:p135 titre:t5 unite:euro
-p089-t263	9	5	35308401		action:p135-05 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:cohesion-des-territoires programme:p135 unite:euro
-p089-t263	10	2	9120000		action:p135-07 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:cohesion-des-territoires programme:p135 titre:t3 unite:euro
-p089-t263	10	3	237227932		action:p135-07 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:cohesion-des-territoires programme:p135 titre:t6 unite:euro
-p089-t263	10	4	0		action:p135-07 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:cohesion-des-territoires programme:p135 titre:t5 unite:euro
-p089-t263	10	5	246347932		action:p135-07 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:cohesion-des-territoires programme:p135 unite:euro
-p089-t263	11	2	8916000		action:p135-07 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:cohesion-des-territoires programme:p135 titre:t3 unite:euro
-p089-t263	11	3	240958909		action:p135-07 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:cohesion-des-territoires programme:p135 titre:t6 unite:euro
-p089-t263	11	4	0		action:p135-07 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:cohesion-des-territoires programme:p135 titre:t5 unite:euro
-p089-t263	11	5	249874909		action:p135-07 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:cohesion-des-territoires programme:p135 unite:euro
-p089-t263	12	2	75713401		budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:cohesion-des-territoires programme:p135 titre:t3 unite:euro
-p089-t263	12	3	439297932		budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:cohesion-des-territoires programme:p135 titre:t6 unite:euro
-p089-t263	12	4	14530000		budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:cohesion-des-territoires programme:p135 titre:t5 unite:euro
-p089-t263	12	5	529541333		budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:cohesion-des-territoires programme:p135 unite:euro
-p089-t263	13	2	84496000		budget:budget-general etape:plf exercice:2023 grandeur:ae mission:cohesion-des-territoires programme:p135 titre:t3 unite:euro
-p089-t263	13	3	702421469		budget:budget-general etape:plf exercice:2023 grandeur:ae mission:cohesion-des-territoires programme:p135 titre:t6 unite:euro
-p089-t263	13	4	16158401		budget:budget-general etape:plf exercice:2023 grandeur:ae mission:cohesion-des-territoires programme:p135 titre:t5 unite:euro
-p089-t263	13	5	803075870		budget:budget-general etape:plf exercice:2023 grandeur:ae mission:cohesion-des-territoires programme:p135 unite:euro
-p089-t505	0	2	1780000		action:p135-01 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:cohesion-des-territoires programme:p135 titre:t3 unite:euro
-p089-t505	0	3	15720000		action:p135-01 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:cohesion-des-territoires programme:p135 titre:t6 unite:euro
-p089-t505	0	4	0		action:p135-01 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:cohesion-des-territoires programme:p135 titre:t5 unite:euro
-p089-t505	0	5	17500000		action:p135-01 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:cohesion-des-territoires programme:p135 unite:euro
-p089-t505	1	2	1780000		action:p135-01 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:cohesion-des-territoires programme:p135 titre:t3 unite:euro
-p089-t505	1	3	16208760		action:p135-01 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:cohesion-des-territoires programme:p135 titre:t6 unite:euro
-p089-t505	1	4	0		action:p135-01 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:cohesion-des-territoires programme:p135 titre:t5 unite:euro
-p089-t505	1	5	17988760		action:p135-01 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:cohesion-des-territoires programme:p135 unite:euro
-p089-t505	2	2	4100000		action:p135-02 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:cohesion-des-territoires programme:p135 titre:t3 unite:euro
-p089-t505	2	3	0		action:p135-02 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:cohesion-des-territoires programme:p135 titre:t6 unite:euro
-p089-t505	2	4	0		action:p135-02 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:cohesion-des-territoires programme:p135 titre:t5 unite:euro
-p089-t505	2	5	4100000		action:p135-02 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:cohesion-des-territoires programme:p135 unite:euro
-p089-t505	3	2	4100000		action:p135-02 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:cohesion-des-territoires programme:p135 titre:t3 unite:euro
-p089-t505	3	3	0		action:p135-02 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:cohesion-des-territoires programme:p135 titre:t6 unite:euro
-p089-t505	3	4	0		action:p135-02 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:cohesion-des-territoires programme:p135 titre:t5 unite:euro
-p089-t505	3	5	4100000		action:p135-02 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:cohesion-des-territoires programme:p135 unite:euro
-p089-t505	4	2	2750000		action:p135-03 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:cohesion-des-territoires programme:p135 titre:t3 unite:euro
-p089-t505	4	3	12750000		action:p135-03 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:cohesion-des-territoires programme:p135 titre:t6 unite:euro
-p089-t505	4	4	0		action:p135-03 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:cohesion-des-territoires programme:p135 titre:t5 unite:euro
-p089-t505	4	5	15500000		action:p135-03 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:cohesion-des-territoires programme:p135 unite:euro
-p089-t505	5	2	2750000		action:p135-03 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:cohesion-des-territoires programme:p135 titre:t3 unite:euro
-p089-t505	5	3	12750000		action:p135-03 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:cohesion-des-territoires programme:p135 titre:t6 unite:euro
-p089-t505	5	4	0		action:p135-03 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:cohesion-des-territoires programme:p135 titre:t5 unite:euro
-p089-t505	5	5	15500000		action:p135-03 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:cohesion-des-territoires programme:p135 unite:euro
-p089-t505	6	2	43800000		action:p135-04 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:cohesion-des-territoires programme:p135 titre:t3 unite:euro
-p089-t505	6	3	173600000		action:p135-04 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:cohesion-des-territoires programme:p135 titre:t6 unite:euro
-p089-t505	6	4	0		action:p135-04 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:cohesion-des-territoires programme:p135 titre:t5 unite:euro
-p089-t505	6	5	217400000		action:p135-04 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:cohesion-des-territoires programme:p135 unite:euro
-p089-t505	7	2	47800000		action:p135-04 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:cohesion-des-territoires programme:p135 titre:t3 unite:euro
-p089-t505	7	3	407503800		action:p135-04 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:cohesion-des-territoires programme:p135 titre:t6 unite:euro
-p089-t505	7	4	0		action:p135-04 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:cohesion-des-territoires programme:p135 titre:t5 unite:euro
-p089-t505	7	5	455303800		action:p135-04 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:cohesion-des-territoires programme:p135 unite:euro
-p089-t505	8	2	14163401		action:p135-05 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:cohesion-des-territoires programme:p135 titre:t3 unite:euro
-p089-t505	8	3	0		action:p135-05 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:cohesion-des-territoires programme:p135 titre:t6 unite:euro
-p089-t505	8	4	14530000		action:p135-05 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:cohesion-des-territoires programme:p135 titre:t5 unite:euro
-p089-t505	8	5	28693401		action:p135-05 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:cohesion-des-territoires programme:p135 unite:euro
-p089-t505	9	2	17800000		action:p135-05 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:cohesion-des-territoires programme:p135 titre:t3 unite:euro
-p089-t505	9	3	0		action:p135-05 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:cohesion-des-territoires programme:p135 titre:t6 unite:euro
-p089-t505	9	4	15208401		action:p135-05 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:cohesion-des-territoires programme:p135 titre:t5 unite:euro
-p089-t505	9	5	33008401		action:p135-05 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:cohesion-des-territoires programme:p135 unite:euro
-p089-t505	10	2	9120000		action:p135-07 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:cohesion-des-territoires programme:p135 titre:t3 unite:euro
-p089-t505	10	3	237227932		action:p135-07 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:cohesion-des-territoires programme:p135 titre:t6 unite:euro
-p089-t505	10	4	0		action:p135-07 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:cohesion-des-territoires programme:p135 titre:t5 unite:euro
-p089-t505	10	5	246347932		action:p135-07 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:cohesion-des-territoires programme:p135 unite:euro
-p089-t505	11	2	8916000		action:p135-07 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:cohesion-des-territoires programme:p135 titre:t3 unite:euro
-p089-t505	11	3	245958909		action:p135-07 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:cohesion-des-territoires programme:p135 titre:t6 unite:euro
-p089-t505	11	4	0		action:p135-07 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:cohesion-des-territoires programme:p135 titre:t5 unite:euro
-p089-t505	11	5	254874909		action:p135-07 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:cohesion-des-territoires programme:p135 unite:euro
-p089-t505	12	2	75713401		budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:cohesion-des-territoires programme:p135 titre:t3 unite:euro
-p089-t505	12	3	439297932		budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:cohesion-des-territoires programme:p135 titre:t6 unite:euro
-p089-t505	12	4	14530000		budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:cohesion-des-territoires programme:p135 titre:t5 unite:euro
-p089-t505	12	5	529541333		budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:cohesion-des-territoires programme:p135 unite:euro
-p089-t505	13	2	83146000		budget:budget-general etape:plf exercice:2023 grandeur:cp mission:cohesion-des-territoires programme:p135 titre:t3 unite:euro
-p089-t505	13	3	682421469		budget:budget-general etape:plf exercice:2023 grandeur:cp mission:cohesion-des-territoires programme:p135 titre:t6 unite:euro
-p089-t505	13	4	15208401		budget:budget-general etape:plf exercice:2023 grandeur:cp mission:cohesion-des-territoires programme:p135 titre:t5 unite:euro
-p089-t505	13	5	780775870		budget:budget-general etape:plf exercice:2023 grandeur:cp mission:cohesion-des-territoires programme:p135 unite:euro
-p099-t258	0	1	0		action:p135-01 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:cohesion-des-territoires programme:p135 titre:t2 unite:euro
-p099-t258	0	2	42988760		action:p135-01 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:cohesion-des-territoires programme:p135 titre:hors-t2 unite:euro
-p099-t258	0	3	42988760		action:p135-01 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:cohesion-des-territoires programme:p135 unite:euro
-p099-t258	0	4	0		action:p135-01 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:cohesion-des-territoires programme:p135 titre:t2 unite:euro
-p099-t258	0	5	17988760		action:p135-01 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:cohesion-des-territoires programme:p135 titre:hors-t2 unite:euro
-p099-t258	0	6	17988760		action:p135-01 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:cohesion-des-territoires programme:p135 unite:euro
-p099-t258	1	1	0		action:p135-02 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:cohesion-des-territoires programme:p135 titre:t2 unite:euro
-p099-t258	1	2	4100000		action:p135-02 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:cohesion-des-territoires programme:p135 titre:hors-t2 unite:euro
-p099-t258	1	3	4100000		action:p135-02 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:cohesion-des-territoires programme:p135 unite:euro
-p099-t258	1	4	0		action:p135-02 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:cohesion-des-territoires programme:p135 titre:t2 unite:euro
-p099-t258	1	5	4100000		action:p135-02 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:cohesion-des-territoires programme:p135 titre:hors-t2 unite:euro
-p099-t258	1	6	4100000		action:p135-02 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:cohesion-des-territoires programme:p135 unite:euro
-p099-t258	2	1	0		action:p135-03 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:cohesion-des-territoires programme:p135 titre:t2 unite:euro
-p099-t258	2	2	15500000		action:p135-03 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:cohesion-des-territoires programme:p135 titre:hors-t2 unite:euro
-p099-t258	2	3	15500000		action:p135-03 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:cohesion-des-territoires programme:p135 unite:euro
-p099-t258	2	4	0		action:p135-03 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:cohesion-des-territoires programme:p135 titre:t2 unite:euro
-p099-t258	2	5	15500000		action:p135-03 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:cohesion-des-territoires programme:p135 titre:hors-t2 unite:euro
-p099-t258	2	6	15500000		action:p135-03 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:cohesion-des-territoires programme:p135 unite:euro
-p099-t258	3	1	0		action:p135-04 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:cohesion-des-territoires programme:p135 titre:t2 unite:euro
-p099-t258	3	2	455303800		action:p135-04 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:cohesion-des-territoires programme:p135 titre:hors-t2 unite:euro
-p099-t258	3	3	455303800		action:p135-04 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:cohesion-des-territoires programme:p135 unite:euro
-p099-t258	3	4	0		action:p135-04 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:cohesion-des-territoires programme:p135 titre:t2 unite:euro
-p099-t258	3	5	455303800		action:p135-04 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:cohesion-des-territoires programme:p135 titre:hors-t2 unite:euro
-p099-t258	3	6	455303800		action:p135-04 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:cohesion-des-territoires programme:p135 unite:euro
-p099-t258	4	1	0		action:p135-05 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:cohesion-des-territoires programme:p135 titre:t2 unite:euro
-p099-t258	4	2	35308401		action:p135-05 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:cohesion-des-territoires programme:p135 titre:hors-t2 unite:euro
-p099-t258	4	3	35308401		action:p135-05 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:cohesion-des-territoires programme:p135 unite:euro
-p099-t258	4	4	0		action:p135-05 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:cohesion-des-territoires programme:p135 titre:t2 unite:euro
-p099-t258	4	5	33008401		action:p135-05 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:cohesion-des-territoires programme:p135 titre:hors-t2 unite:euro
-p099-t258	4	6	33008401		action:p135-05 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:cohesion-des-territoires programme:p135 unite:euro
-p099-t258	5	1	0		action:p135-07 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:cohesion-des-territoires programme:p135 titre:t2 unite:euro
-p099-t258	5	2	249874909		action:p135-07 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:cohesion-des-territoires programme:p135 titre:hors-t2 unite:euro
-p099-t258	5	3	249874909		action:p135-07 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:cohesion-des-territoires programme:p135 unite:euro
-p099-t258	5	4	0		action:p135-07 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:cohesion-des-territoires programme:p135 titre:t2 unite:euro
-p099-t258	5	5	254874909		action:p135-07 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:cohesion-des-territoires programme:p135 titre:hors-t2 unite:euro
-p099-t258	5	6	254874909		action:p135-07 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:cohesion-des-territoires programme:p135 unite:euro
-p099-t258	6	1	0		action:p135-09 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:cohesion-des-territoires programme:p135 titre:t2 unite:euro
-p099-t258	6	2	0		action:p135-09 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:cohesion-des-territoires programme:p135 titre:hors-t2 unite:euro
-p099-t258	6	3	0		action:p135-09 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:cohesion-des-territoires programme:p135 unite:euro
-p099-t258	6	4	0		action:p135-09 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:cohesion-des-territoires programme:p135 titre:t2 unite:euro
-p099-t258	6	5	0		action:p135-09 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:cohesion-des-territoires programme:p135 titre:hors-t2 unite:euro
-p099-t258	6	6	0		action:p135-09 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:cohesion-des-territoires programme:p135 unite:euro
-p099-t258	7	1	0		action:p135-10 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:cohesion-des-territoires programme:p135 titre:t2 unite:euro
-p099-t258	7	2	0		action:p135-10 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:cohesion-des-territoires programme:p135 titre:hors-t2 unite:euro
-p099-t258	7	3	0		action:p135-10 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:cohesion-des-territoires programme:p135 unite:euro
-p099-t258	7	4	0		action:p135-10 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:cohesion-des-territoires programme:p135 titre:t2 unite:euro
-p099-t258	7	5	0		action:p135-10 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:cohesion-des-territoires programme:p135 titre:hors-t2 unite:euro
-p099-t258	7	6	0		action:p135-10 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:cohesion-des-territoires programme:p135 unite:euro
-p099-t258	8	1	0		budget:budget-general etape:plf exercice:2023 grandeur:ae mission:cohesion-des-territoires programme:p135 titre:t2 unite:euro
-p099-t258	8	2	803075870		budget:budget-general etape:plf exercice:2023 grandeur:ae mission:cohesion-des-territoires programme:p135 titre:hors-t2 unite:euro
-p099-t258	8	3	803075870		budget:budget-general etape:plf exercice:2023 grandeur:ae mission:cohesion-des-territoires programme:p135 unite:euro
-p099-t258	8	4	0		budget:budget-general etape:plf exercice:2023 grandeur:cp mission:cohesion-des-territoires programme:p135 titre:t2 unite:euro
-p099-t258	8	5	780775870		budget:budget-general etape:plf exercice:2023 grandeur:cp mission:cohesion-des-territoires programme:p135 titre:hors-t2 unite:euro
-p099-t258	8	6	780775870		budget:budget-general etape:plf exercice:2023 grandeur:cp mission:cohesion-des-territoires programme:p135 unite:euro
-p147-t263	0	2	0		action:p112-11 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:cohesion-des-territoires programme:p112 titre:t3 unite:euro
-p147-t263	0	3	118246423		action:p112-11 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:cohesion-des-territoires programme:p112 titre:t6 unite:euro
-p147-t263	0	4	118246423		action:p112-11 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:cohesion-des-territoires programme:p112 unite:euro
-p147-t263	1	2	0		action:p112-11 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:cohesion-des-territoires programme:p112 titre:t3 unite:euro
-p147-t263	1	3	196556726		action:p112-11 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:cohesion-des-territoires programme:p112 titre:t6 unite:euro
-p147-t263	1	4	196556726		action:p112-11 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:cohesion-des-territoires programme:p112 unite:euro
-p147-t263	2	2	0		action:p112-12 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:cohesion-des-territoires programme:p112 titre:t3 unite:euro
-p147-t263	2	3	60659299		action:p112-12 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:cohesion-des-territoires programme:p112 titre:t6 unite:euro
-p147-t263	2	4	60659299		action:p112-12 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:cohesion-des-territoires programme:p112 unite:euro
-p147-t263	3	2	0		action:p112-12 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:cohesion-des-territoires programme:p112 titre:t3 unite:euro
-p147-t263	3	3	64903299		action:p112-12 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:cohesion-des-territoires programme:p112 titre:t6 unite:euro
-p147-t263	3	4	64903299		action:p112-12 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:cohesion-des-territoires programme:p112 unite:euro
-p147-t263	4	2	65329442		action:p112-13 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:cohesion-des-territoires programme:p112 titre:t3 unite:euro
-p147-t263	4	3	0		action:p112-13 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:cohesion-des-territoires programme:p112 titre:t6 unite:euro
-p147-t263	4	4	65329442		action:p112-13 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:cohesion-des-territoires programme:p112 unite:euro
-p147-t263	5	2	67961442		action:p112-13 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:cohesion-des-territoires programme:p112 titre:t3 unite:euro
-p147-t263	5	3	0		action:p112-13 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:cohesion-des-territoires programme:p112 titre:t6 unite:euro
-p147-t263	5	4	67961442		action:p112-13 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:cohesion-des-territoires programme:p112 unite:euro
-p147-t263	6	2	0		action:p112-14 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:cohesion-des-territoires programme:p112 titre:t3 unite:euro
-p147-t263	6	3	0		action:p112-14 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:cohesion-des-territoires programme:p112 titre:t6 unite:euro
-p147-t263	6	4	0		action:p112-14 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:cohesion-des-territoires programme:p112 unite:euro
-p147-t263	7	2	0		action:p112-14 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:cohesion-des-territoires programme:p112 titre:t3 unite:euro
-p147-t263	7	3	0		action:p112-14 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:cohesion-des-territoires programme:p112 titre:t6 unite:euro
-p147-t263	7	4	0		action:p112-14 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:cohesion-des-territoires programme:p112 unite:euro
-p147-t263	8	2	65329442		budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:cohesion-des-territoires programme:p112 titre:t3 unite:euro
-p147-t263	8	3	178905722		budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:cohesion-des-territoires programme:p112 titre:t6 unite:euro
-p147-t263	8	4	244235164		budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:cohesion-des-territoires programme:p112 unite:euro
-p147-t263	9	2	67961442		budget:budget-general etape:plf exercice:2023 grandeur:ae mission:cohesion-des-territoires programme:p112 titre:t3 unite:euro
-p147-t263	9	3	261460025		budget:budget-general etape:plf exercice:2023 grandeur:ae mission:cohesion-des-territoires programme:p112 titre:t6 unite:euro
-p147-t263	9	4	329421467		budget:budget-general etape:plf exercice:2023 grandeur:ae mission:cohesion-des-territoires programme:p112 unite:euro
-p147-t462	0	2	0		action:p112-11 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:cohesion-des-territoires programme:p112 titre:t3 unite:euro
-p147-t462	0	3	97043077		action:p112-11 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:cohesion-des-territoires programme:p112 titre:t6 unite:euro
-p147-t462	0	4	97043077		action:p112-11 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:cohesion-des-territoires programme:p112 unite:euro
-p147-t462	1	2	0		action:p112-11 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:cohesion-des-territoires programme:p112 titre:t3 unite:euro
-p147-t462	1	3	118818189		action:p112-11 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:cohesion-des-territoires programme:p112 titre:t6 unite:euro
-p147-t462	1	4	118818189		action:p112-11 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:cohesion-des-territoires programme:p112 unite:euro
-p147-t462	2	2	0		action:p112-12 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:cohesion-des-territoires programme:p112 titre:t3 unite:euro
-p147-t462	2	3	65725569		action:p112-12 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:cohesion-des-territoires programme:p112 titre:t6 unite:euro
-p147-t462	2	4	65725569		action:p112-12 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:cohesion-des-territoires programme:p112 unite:euro
-p147-t462	3	2	0		action:p112-12 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:cohesion-des-territoires programme:p112 titre:t3 unite:euro
-p147-t462	3	3	63370841		action:p112-12 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:cohesion-des-territoires programme:p112 titre:t6 unite:euro
-p147-t462	3	4	63370841		action:p112-12 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:cohesion-des-territoires programme:p112 unite:euro
-p147-t462	4	2	65329442		action:p112-13 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:cohesion-des-territoires programme:p112 titre:t3 unite:euro
-p147-t462	4	3	0		action:p112-13 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:cohesion-des-territoires programme:p112 titre:t6 unite:euro
-p147-t462	4	4	65329442		action:p112-13 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:cohesion-des-territoires programme:p112 unite:euro
-p147-t462	5	2	67961442		action:p112-13 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:cohesion-des-territoires programme:p112 titre:t3 unite:euro
-p147-t462	5	3	0		action:p112-13 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:cohesion-des-territoires programme:p112 titre:t6 unite:euro
-p147-t462	5	4	67961442		action:p112-13 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:cohesion-des-territoires programme:p112 unite:euro
-p147-t462	6	2	0		action:p112-14 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:cohesion-des-territoires programme:p112 titre:t3 unite:euro
-p147-t462	6	3	18892107		action:p112-14 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:cohesion-des-territoires programme:p112 titre:t6 unite:euro
-p147-t462	6	4	18892107		action:p112-14 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:cohesion-des-territoires programme:p112 unite:euro
-p147-t462	7	2	0		action:p112-14 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:cohesion-des-territoires programme:p112 titre:t3 unite:euro
-p147-t462	7	3	12297672		action:p112-14 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:cohesion-des-territoires programme:p112 titre:t6 unite:euro
-p147-t462	7	4	12297672		action:p112-14 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:cohesion-des-territoires programme:p112 unite:euro
-p147-t462	8	2	65329442		budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:cohesion-des-territoires programme:p112 titre:t3 unite:euro
-p147-t462	8	3	181660753		budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:cohesion-des-territoires programme:p112 titre:t6 unite:euro
-p147-t462	8	4	246990195		budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:cohesion-des-territoires programme:p112 unite:euro
-p147-t462	9	2	67961442		budget:budget-general etape:plf exercice:2023 grandeur:cp mission:cohesion-des-territoires programme:p112 titre:t3 unite:euro
-p147-t462	9	3	194486702		budget:budget-general etape:plf exercice:2023 grandeur:cp mission:cohesion-des-territoires programme:p112 titre:t6 unite:euro
-p147-t462	9	4	262448144		budget:budget-general etape:plf exercice:2023 grandeur:cp mission:cohesion-des-territoires programme:p112 unite:euro
-p154-t258	0	1	0		action:p112-11 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:cohesion-des-territoires programme:p112 titre:t2 unite:euro
-p154-t258	0	2	196556726		action:p112-11 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:cohesion-des-territoires programme:p112 titre:hors-t2 unite:euro
-p154-t258	0	3	196556726		action:p112-11 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:cohesion-des-territoires programme:p112 unite:euro
-p154-t258	0	4	0		action:p112-11 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:cohesion-des-territoires programme:p112 titre:t2 unite:euro
-p154-t258	0	5	118818189		action:p112-11 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:cohesion-des-territoires programme:p112 titre:hors-t2 unite:euro
-p154-t258	0	6	118818189		action:p112-11 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:cohesion-des-territoires programme:p112 unite:euro
-p154-t258	1	1	0		action:p112-12 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:cohesion-des-territoires programme:p112 titre:t2 unite:euro
-p154-t258	1	2	64903299		action:p112-12 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:cohesion-des-territoires programme:p112 titre:hors-t2 unite:euro
-p154-t258	1	3	64903299		action:p112-12 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:cohesion-des-territoires programme:p112 unite:euro
-p154-t258	1	4	0		action:p112-12 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:cohesion-des-territoires programme:p112 titre:t2 unite:euro
-p154-t258	1	5	63370841		action:p112-12 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:cohesion-des-territoires programme:p112 titre:hors-t2 unite:euro
-p154-t258	1	6	63370841		action:p112-12 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:cohesion-des-territoires programme:p112 unite:euro
-p154-t258	2	1	0		action:p112-13 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:cohesion-des-territoires programme:p112 titre:t2 unite:euro
-p154-t258	2	2	67961442		action:p112-13 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:cohesion-des-territoires programme:p112 titre:hors-t2 unite:euro
-p154-t258	2	3	67961442		action:p112-13 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:cohesion-des-territoires programme:p112 unite:euro
-p154-t258	2	4	0		action:p112-13 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:cohesion-des-territoires programme:p112 titre:t2 unite:euro
-p154-t258	2	5	67961442		action:p112-13 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:cohesion-des-territoires programme:p112 titre:hors-t2 unite:euro
-p154-t258	2	6	67961442		action:p112-13 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:cohesion-des-territoires programme:p112 unite:euro
-p154-t258	3	1	0		action:p112-14 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:cohesion-des-territoires programme:p112 titre:t2 unite:euro
-p154-t258	3	2	0		action:p112-14 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:cohesion-des-territoires programme:p112 titre:hors-t2 unite:euro
-p154-t258	3	3	0		action:p112-14 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:cohesion-des-territoires programme:p112 unite:euro
-p154-t258	3	4	0		action:p112-14 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:cohesion-des-territoires programme:p112 titre:t2 unite:euro
-p154-t258	3	5	12297672		action:p112-14 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:cohesion-des-territoires programme:p112 titre:hors-t2 unite:euro
-p154-t258	3	6	12297672		action:p112-14 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:cohesion-des-territoires programme:p112 unite:euro
-p154-t258	4	1	0		budget:budget-general etape:plf exercice:2023 grandeur:ae mission:cohesion-des-territoires programme:p112 titre:t2 unite:euro
-p154-t258	4	2	329421467		budget:budget-general etape:plf exercice:2023 grandeur:ae mission:cohesion-des-territoires programme:p112 titre:hors-t2 unite:euro
-p154-t258	4	3	329421467		budget:budget-general etape:plf exercice:2023 grandeur:ae mission:cohesion-des-territoires programme:p112 unite:euro
-p154-t258	4	4	0		budget:budget-general etape:plf exercice:2023 grandeur:cp mission:cohesion-des-territoires programme:p112 titre:t2 unite:euro
-p154-t258	4	5	262448144		budget:budget-general etape:plf exercice:2023 grandeur:cp mission:cohesion-des-territoires programme:p112 titre:hors-t2 unite:euro
-p154-t258	4	6	262448144		budget:budget-general etape:plf exercice:2023 grandeur:cp mission:cohesion-des-territoires programme:p112 unite:euro
-p181-t263	0	2	0		action:p147-01 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:cohesion-des-territoires programme:p147 titre:t2 unite:euro
-p181-t263	0	3	1406486		action:p147-01 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:cohesion-des-territoires programme:p147 titre:t3 unite:euro
-p181-t263	0	4	488977916		action:p147-01 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:cohesion-des-territoires programme:p147 titre:t6 unite:euro
-p181-t263	0	5	490384402		action:p147-01 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:cohesion-des-territoires programme:p147 unite:euro
-p181-t263	1	2	0		action:p147-01 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:cohesion-des-territoires programme:p147 titre:t2 unite:euro
-p181-t263	1	3	1406486		action:p147-01 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:cohesion-des-territoires programme:p147 titre:t3 unite:euro
-p181-t263	1	4	521345916		action:p147-01 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:cohesion-des-territoires programme:p147 titre:t6 unite:euro
-p181-t263	1	5	522752402		action:p147-01 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:cohesion-des-territoires programme:p147 unite:euro
-p181-t263	2	2	0		action:p147-02 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:cohesion-des-territoires programme:p147 titre:t2 unite:euro
-p181-t263	2	3	31226490		action:p147-02 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:cohesion-des-territoires programme:p147 titre:t3 unite:euro
-p181-t263	2	4	2497975		action:p147-02 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:cohesion-des-territoires programme:p147 titre:t6 unite:euro
-p181-t263	2	5	33724465		action:p147-02 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:cohesion-des-territoires programme:p147 unite:euro
-p181-t263	3	2	0		action:p147-02 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:cohesion-des-territoires programme:p147 titre:t2 unite:euro
-p181-t263	3	3	38926490		action:p147-02 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:cohesion-des-territoires programme:p147 titre:t3 unite:euro
-p181-t263	3	4	1990597		action:p147-02 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:cohesion-des-territoires programme:p147 titre:t6 unite:euro
-p181-t263	3	5	40917087		action:p147-02 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:cohesion-des-territoires programme:p147 unite:euro
-p181-t263	4	2	18871649		action:p147-03 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:cohesion-des-territoires programme:p147 titre:t2 unite:euro
-p181-t263	4	3	0		action:p147-03 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:cohesion-des-territoires programme:p147 titre:t3 unite:euro
-p181-t263	4	4	0		action:p147-03 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:cohesion-des-territoires programme:p147 titre:t6 unite:euro
-p181-t263	4	5	18871649		action:p147-03 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:cohesion-des-territoires programme:p147 unite:euro
-p181-t263	5	2	18871649		action:p147-03 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:cohesion-des-territoires programme:p147 titre:t2 unite:euro
-p181-t263	5	3	0		action:p147-03 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:cohesion-des-territoires programme:p147 titre:t3 unite:euro
-p181-t263	5	4	0		action:p147-03 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:cohesion-des-territoires programme:p147 titre:t6 unite:euro
-p181-t263	5	5	18871649		action:p147-03 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:cohesion-des-territoires programme:p147 unite:euro
-p181-t263	6	2	0		action:p147-04 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:cohesion-des-territoires programme:p147 titre:t2 unite:euro
-p181-t263	6	3	0		action:p147-04 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:cohesion-des-territoires programme:p147 titre:t3 unite:euro
-p181-t263	6	4	15000000		action:p147-04 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:cohesion-des-territoires programme:p147 titre:t6 unite:euro
-p181-t263	6	5	15000000		action:p147-04 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:cohesion-des-territoires programme:p147 unite:euro
-p181-t263	7	2	0		action:p147-04 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:cohesion-des-territoires programme:p147 titre:t2 unite:euro
-p181-t263	7	3	0		action:p147-04 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:cohesion-des-territoires programme:p147 titre:t3 unite:euro
-p181-t263	7	4	15000000		action:p147-04 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:cohesion-des-territoires programme:p147 titre:t6 unite:euro
-p181-t263	7	5	15000000		action:p147-04 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:cohesion-des-territoires programme:p147 unite:euro
-p181-t263	8	2	18871649		budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:cohesion-des-territoires programme:p147 titre:t2 unite:euro
-p181-t263	8	3	32632976		budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:cohesion-des-territoires programme:p147 titre:t3 unite:euro
-p181-t263	8	4	506475891		budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:cohesion-des-territoires programme:p147 titre:t6 unite:euro
-p181-t263	8	5	557980516		budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:cohesion-des-territoires programme:p147 unite:euro
-p181-t263	9	2	18871649		budget:budget-general etape:plf exercice:2023 grandeur:ae mission:cohesion-des-territoires programme:p147 titre:t2 unite:euro
-p181-t263	9	3	40332976		budget:budget-general etape:plf exercice:2023 grandeur:ae mission:cohesion-des-territoires programme:p147 titre:t3 unite:euro
-p181-t263	9	4	538336513		budget:budget-general etape:plf exercice:2023 grandeur:ae mission:cohesion-des-territoires programme:p147 titre:t6 unite:euro
-p181-t263	9	5	597541138		budget:budget-general etape:plf exercice:2023 grandeur:ae mission:cohesion-des-territoires programme:p147 unite:euro
-p181-t462	0	2	0		action:p147-01 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:cohesion-des-territoires programme:p147 titre:t2 unite:euro
-p181-t462	0	3	1406486		action:p147-01 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:cohesion-des-territoires programme:p147 titre:t3 unite:euro
-p181-t462	0	4	488977916		action:p147-01 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:cohesion-des-territoires programme:p147 titre:t6 unite:euro
-p181-t462	0	5	490384402		action:p147-01 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:cohesion-des-territoires programme:p147 unite:euro
-p181-t462	1	2	0		action:p147-01 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:cohesion-des-territoires programme:p147 titre:t2 unite:euro
-p181-t462	1	3	1406486		action:p147-01 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:cohesion-des-territoires programme:p147 titre:t3 unite:euro
-p181-t462	1	4	521345916		action:p147-01 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:cohesion-des-territoires programme:p147 titre:t6 unite:euro
-p181-t462	1	5	522752402		action:p147-01 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:cohesion-des-territoires programme:p147 unite:euro
-p181-t462	2	2	0		action:p147-02 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:cohesion-des-territoires programme:p147 titre:t2 unite:euro
-p181-t462	2	3	31226490		action:p147-02 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:cohesion-des-territoires programme:p147 titre:t3 unite:euro
-p181-t462	2	4	2497975		action:p147-02 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:cohesion-des-territoires programme:p147 titre:t6 unite:euro
-p181-t462	2	5	33724465		action:p147-02 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:cohesion-des-territoires programme:p147 unite:euro
-p181-t462	3	2	0		action:p147-02 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:cohesion-des-territoires programme:p147 titre:t2 unite:euro
-p181-t462	3	3	38926490		action:p147-02 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:cohesion-des-territoires programme:p147 titre:t3 unite:euro
-p181-t462	3	4	1990597		action:p147-02 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:cohesion-des-territoires programme:p147 titre:t6 unite:euro
-p181-t462	3	5	40917087		action:p147-02 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:cohesion-des-territoires programme:p147 unite:euro
-p181-t462	4	2	18871649		action:p147-03 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:cohesion-des-territoires programme:p147 titre:t2 unite:euro
-p181-t462	4	3	0		action:p147-03 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:cohesion-des-territoires programme:p147 titre:t3 unite:euro
-p181-t462	4	4	0		action:p147-03 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:cohesion-des-territoires programme:p147 titre:t6 unite:euro
-p181-t462	4	5	18871649		action:p147-03 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:cohesion-des-territoires programme:p147 unite:euro
-p181-t462	5	2	18871649		action:p147-03 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:cohesion-des-territoires programme:p147 titre:t2 unite:euro
-p181-t462	5	3	0		action:p147-03 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:cohesion-des-territoires programme:p147 titre:t3 unite:euro
-p181-t462	5	4	0		action:p147-03 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:cohesion-des-territoires programme:p147 titre:t6 unite:euro
-p181-t462	5	5	18871649		action:p147-03 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:cohesion-des-territoires programme:p147 unite:euro
-p181-t462	6	2	0		action:p147-04 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:cohesion-des-territoires programme:p147 titre:t2 unite:euro
-p181-t462	6	3	0		action:p147-04 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:cohesion-des-territoires programme:p147 titre:t3 unite:euro
-p181-t462	6	4	15000000		action:p147-04 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:cohesion-des-territoires programme:p147 titre:t6 unite:euro
-p181-t462	6	5	15000000		action:p147-04 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:cohesion-des-territoires programme:p147 unite:euro
-p181-t462	7	2	0		action:p147-04 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:cohesion-des-territoires programme:p147 titre:t2 unite:euro
-p181-t462	7	3	0		action:p147-04 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:cohesion-des-territoires programme:p147 titre:t3 unite:euro
-p181-t462	7	4	15000000		action:p147-04 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:cohesion-des-territoires programme:p147 titre:t6 unite:euro
-p181-t462	7	5	15000000		action:p147-04 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:cohesion-des-territoires programme:p147 unite:euro
-p181-t462	8	2	18871649		budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:cohesion-des-territoires programme:p147 titre:t2 unite:euro
-p181-t462	8	3	32632976		budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:cohesion-des-territoires programme:p147 titre:t3 unite:euro
-p181-t462	8	4	506475891		budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:cohesion-des-territoires programme:p147 titre:t6 unite:euro
-p181-t462	8	5	557980516		budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:cohesion-des-territoires programme:p147 unite:euro
-p181-t462	9	2	18871649		budget:budget-general etape:plf exercice:2023 grandeur:cp mission:cohesion-des-territoires programme:p147 titre:t2 unite:euro
-p181-t462	9	3	40332976		budget:budget-general etape:plf exercice:2023 grandeur:cp mission:cohesion-des-territoires programme:p147 titre:t3 unite:euro
-p181-t462	9	4	538336513		budget:budget-general etape:plf exercice:2023 grandeur:cp mission:cohesion-des-territoires programme:p147 titre:t6 unite:euro
-p181-t462	9	5	597541138		budget:budget-general etape:plf exercice:2023 grandeur:cp mission:cohesion-des-territoires programme:p147 unite:euro
-p187-t260	0	1	0		action:p147-01 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:cohesion-des-territoires programme:p147 titre:t2 unite:euro
-p187-t260	0	2	522752402		action:p147-01 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:cohesion-des-territoires programme:p147 titre:hors-t2 unite:euro
-p187-t260	0	3	522752402		action:p147-01 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:cohesion-des-territoires programme:p147 unite:euro
-p187-t260	0	4	0		action:p147-01 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:cohesion-des-territoires programme:p147 titre:t2 unite:euro
-p187-t260	0	5	522752402		action:p147-01 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:cohesion-des-territoires programme:p147 titre:hors-t2 unite:euro
-p187-t260	0	6	522752402		action:p147-01 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:cohesion-des-territoires programme:p147 unite:euro
-p187-t260	1	1	0		action:p147-02 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:cohesion-des-territoires programme:p147 titre:t2 unite:euro
-p187-t260	1	2	40917087		action:p147-02 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:cohesion-des-territoires programme:p147 titre:hors-t2 unite:euro
-p187-t260	1	3	40917087		action:p147-02 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:cohesion-des-territoires programme:p147 unite:euro
-p187-t260	1	4	0		action:p147-02 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:cohesion-des-territoires programme:p147 titre:t2 unite:euro
-p187-t260	1	5	40917087		action:p147-02 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:cohesion-des-territoires programme:p147 titre:hors-t2 unite:euro
-p187-t260	1	6	40917087		action:p147-02 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:cohesion-des-territoires programme:p147 unite:euro
-p187-t260	2	1	18871649		action:p147-03 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:cohesion-des-territoires programme:p147 titre:t2 unite:euro
-p187-t260	2	2	0		action:p147-03 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:cohesion-des-territoires programme:p147 titre:hors-t2 unite:euro
-p187-t260	2	3	18871649		action:p147-03 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:cohesion-des-territoires programme:p147 unite:euro
-p187-t260	2	4	18871649		action:p147-03 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:cohesion-des-territoires programme:p147 titre:t2 unite:euro
-p187-t260	2	5	0		action:p147-03 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:cohesion-des-territoires programme:p147 titre:hors-t2 unite:euro
-p187-t260	2	6	18871649		action:p147-03 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:cohesion-des-territoires programme:p147 unite:euro
-p187-t260	3	1	0		action:p147-04 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:cohesion-des-territoires programme:p147 titre:t2 unite:euro
-p187-t260	3	2	15000000		action:p147-04 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:cohesion-des-territoires programme:p147 titre:hors-t2 unite:euro
-p187-t260	3	3	15000000		action:p147-04 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:cohesion-des-territoires programme:p147 unite:euro
-p187-t260	3	4	0		action:p147-04 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:cohesion-des-territoires programme:p147 titre:t2 unite:euro
-p187-t260	3	5	15000000		action:p147-04 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:cohesion-des-territoires programme:p147 titre:hors-t2 unite:euro
-p187-t260	3	6	15000000		action:p147-04 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:cohesion-des-territoires programme:p147 unite:euro
-p187-t260	4	1	18871649		budget:budget-general etape:plf exercice:2023 grandeur:ae mission:cohesion-des-territoires programme:p147 titre:t2 unite:euro
-p187-t260	4	2	578669489		budget:budget-general etape:plf exercice:2023 grandeur:ae mission:cohesion-des-territoires programme:p147 titre:hors-t2 unite:euro
-p187-t260	4	3	597541138		budget:budget-general etape:plf exercice:2023 grandeur:ae mission:cohesion-des-territoires programme:p147 unite:euro
-p187-t260	4	4	18871649		budget:budget-general etape:plf exercice:2023 grandeur:cp mission:cohesion-des-territoires programme:p147 titre:t2 unite:euro
-p187-t260	4	5	578669489		budget:budget-general etape:plf exercice:2023 grandeur:cp mission:cohesion-des-territoires programme:p147 titre:hors-t2 unite:euro
-p187-t260	4	6	597541138		budget:budget-general etape:plf exercice:2023 grandeur:cp mission:cohesion-des-territoires programme:p147 unite:euro
-p212-t263	0	2	975000		action:p162-02 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:cohesion-des-territoires programme:p162 titre:t3 unite:euro
-p212-t263	0	3	992481		action:p162-02 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:cohesion-des-territoires programme:p162 titre:t6 unite:euro
-p212-t263	0	4	0		action:p162-02 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:cohesion-des-territoires programme:p162 titre:t5 unite:euro
-p212-t263	0	5	1967481		action:p162-02 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:cohesion-des-territoires programme:p162 unite:euro
-p212-t263	1	2	1482356		action:p162-02 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:cohesion-des-territoires programme:p162 titre:t3 unite:euro
-p212-t263	1	3	485125		action:p162-02 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:cohesion-des-territoires programme:p162 titre:t6 unite:euro
-p212-t263	1	4	0		action:p162-02 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:cohesion-des-territoires programme:p162 titre:t5 unite:euro
-p212-t263	1	5	1967481		action:p162-02 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:cohesion-des-territoires programme:p162 unite:euro
-p212-t263	2	2	0		action:p162-04 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:cohesion-des-territoires programme:p162 titre:t3 unite:euro
-p212-t263	2	3	72997894		action:p162-04 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:cohesion-des-territoires programme:p162 titre:t6 unite:euro
-p212-t263	2	4	0		action:p162-04 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:cohesion-des-territoires programme:p162 titre:t5 unite:euro
-p212-t263	2	5	72997894		action:p162-04 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:cohesion-des-territoires programme:p162 unite:euro
-p212-t263	3	2	0		action:p162-04 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:cohesion-des-territoires programme:p162 titre:t3 unite:euro
-p212-t263	3	3	50000000		action:p162-04 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:cohesion-des-territoires programme:p162 titre:t6 unite:euro
-p212-t263	3	4	0		action:p162-04 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:cohesion-des-territoires programme:p162 titre:t5 unite:euro
-p212-t263	3	5	50000000		action:p162-04 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:cohesion-des-territoires programme:p162 unite:euro
-p212-t263	4	2	2942355		action:p162-08 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:cohesion-des-territoires programme:p162 titre:t3 unite:euro
-p212-t263	4	3	1350000		action:p162-08 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:cohesion-des-territoires programme:p162 titre:t6 unite:euro
-p212-t263	4	4	0		action:p162-08 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:cohesion-des-territoires programme:p162 titre:t5 unite:euro
-p212-t263	4	5	4292355		action:p162-08 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:cohesion-des-territoires programme:p162 unite:euro
-p212-t263	5	2	2132940		action:p162-08 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:cohesion-des-territoires programme:p162 titre:t3 unite:euro
-p212-t263	5	3	2317060		action:p162-08 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:cohesion-des-territoires programme:p162 titre:t6 unite:euro
-p212-t263	5	4	0		action:p162-08 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:cohesion-des-territoires programme:p162 titre:t5 unite:euro
-p212-t263	5	5	4450000		action:p162-08 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:cohesion-des-territoires programme:p162 unite:euro
-p212-t263	6	2	350000		action:p162-09 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:cohesion-des-territoires programme:p162 titre:t3 unite:euro
-p212-t263	6	3	5567993		action:p162-09 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:cohesion-des-territoires programme:p162 titre:t6 unite:euro
-p212-t263	6	4	0		action:p162-09 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:cohesion-des-territoires programme:p162 titre:t5 unite:euro
-p212-t263	6	5	5917993		action:p162-09 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:cohesion-des-territoires programme:p162 unite:euro
-p212-t263	7	2	700000		action:p162-09 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:cohesion-des-territoires programme:p162 titre:t3 unite:euro
-p212-t263	7	3	9300000		action:p162-09 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:cohesion-des-territoires programme:p162 titre:t6 unite:euro
-p212-t263	7	4	0		action:p162-09 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:cohesion-des-territoires programme:p162 titre:t5 unite:euro
-p212-t263	7	5	10000000		action:p162-09 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:cohesion-des-territoires programme:p162 unite:euro
-p212-t263	8	2	448393		action:p162-10 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:cohesion-des-territoires programme:p162 titre:t3 unite:euro
-p212-t263	8	3	7702471		action:p162-10 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:cohesion-des-territoires programme:p162 titre:t6 unite:euro
-p212-t263	8	4	3764466		action:p162-10 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:cohesion-des-territoires programme:p162 titre:t5 unite:euro
-p212-t263	8	5	11915330		action:p162-10 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:cohesion-des-territoires programme:p162 unite:euro
-p212-t263	9	2	222988		action:p162-10 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:cohesion-des-territoires programme:p162 titre:t3 unite:euro
-p212-t263	9	3	9077115		action:p162-10 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:cohesion-des-territoires programme:p162 titre:t6 unite:euro
-p212-t263	9	4	2815227		action:p162-10 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:cohesion-des-territoires programme:p162 titre:t5 unite:euro
-p212-t263	9	5	12115330		action:p162-10 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:cohesion-des-territoires programme:p162 unite:euro
-p212-t263	10	2	0		action:p162-11 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:cohesion-des-territoires programme:p162 titre:t3 unite:euro
-p212-t263	10	3	59491		action:p162-11 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:cohesion-des-territoires programme:p162 titre:t6 unite:euro
-p212-t263	10	4	0		action:p162-11 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:cohesion-des-territoires programme:p162 titre:t5 unite:euro
-p212-t263	10	5	59491		action:p162-11 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:cohesion-des-territoires programme:p162 unite:euro
-p212-t263	11	2	0		action:p162-11 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:cohesion-des-territoires programme:p162 titre:t3 unite:euro
-p212-t263	11	3	59491		action:p162-11 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:cohesion-des-territoires programme:p162 titre:t6 unite:euro
-p212-t263	11	4	0		action:p162-11 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:cohesion-des-territoires programme:p162 titre:t5 unite:euro
-p212-t263	11	5	59491		action:p162-11 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:cohesion-des-territoires programme:p162 unite:euro
-p212-t263	12	2	0		action:p162-12 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:cohesion-des-territoires programme:p162 titre:t3 unite:euro
-p212-t263	12	3	1270091		action:p162-12 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:cohesion-des-territoires programme:p162 titre:t6 unite:euro
-p212-t263	12	4	0		action:p162-12 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:cohesion-des-territoires programme:p162 titre:t5 unite:euro
-p212-t263	12	5	1270091		action:p162-12 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:cohesion-des-territoires programme:p162 unite:euro
-p212-t263	13	2	0		action:p162-12 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:cohesion-des-territoires programme:p162 titre:t3 unite:euro
-p212-t263	13	3	2158091		action:p162-12 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:cohesion-des-territoires programme:p162 titre:t6 unite:euro
-p212-t263	13	4	0		action:p162-12 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:cohesion-des-territoires programme:p162 titre:t5 unite:euro
-p212-t263	13	5	2158091		action:p162-12 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:cohesion-des-territoires programme:p162 unite:euro
-p212-t263	14	2	0		action:p162-13 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:cohesion-des-territoires programme:p162 titre:t3 unite:euro
-p212-t263	14	3	0		action:p162-13 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:cohesion-des-territoires programme:p162 titre:t6 unite:euro
-p212-t263	14	4	0		action:p162-13 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:cohesion-des-territoires programme:p162 titre:t5 unite:euro
-p212-t263	14	5	0		action:p162-13 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:cohesion-des-territoires programme:p162 unite:euro
-p212-t263	15	2	0		action:p162-13 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:cohesion-des-territoires programme:p162 titre:t3 unite:euro
-p212-t263	15	3	5070000		action:p162-13 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:cohesion-des-territoires programme:p162 titre:t6 unite:euro
-p212-t263	15	4	0		action:p162-13 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:cohesion-des-territoires programme:p162 titre:t5 unite:euro
-p212-t263	15	5	5070000		action:p162-13 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:cohesion-des-territoires programme:p162 unite:euro
-p212-t263	16	2	4715748		budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:cohesion-des-territoires programme:p162 titre:t3 unite:euro
-p212-t263	16	3	89940421		budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:cohesion-des-territoires programme:p162 titre:t6 unite:euro
-p212-t263	16	4	3764466		budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:cohesion-des-territoires programme:p162 titre:t5 unite:euro
-p212-t263	16	5	98420635		budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:cohesion-des-territoires programme:p162 unite:euro
-p212-t263	17	2	4538284		budget:budget-general etape:plf exercice:2023 grandeur:ae mission:cohesion-des-territoires programme:p162 titre:t3 unite:euro
-p212-t263	17	3	78466882		budget:budget-general etape:plf exercice:2023 grandeur:ae mission:cohesion-des-territoires programme:p162 titre:t6 unite:euro
-p212-t263	17	4	2815227		budget:budget-general etape:plf exercice:2023 grandeur:ae mission:cohesion-des-territoires programme:p162 titre:t5 unite:euro
-p212-t263	17	5	85820393		budget:budget-general etape:plf exercice:2023 grandeur:ae mission:cohesion-des-territoires programme:p162 unite:euro
-p212-t548	0	2	993485		action:p162-02 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:cohesion-des-territoires programme:p162 titre:t3 unite:euro
-p212-t548	0	3	971004		action:p162-02 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:cohesion-des-territoires programme:p162 titre:t6 unite:euro
-p212-t548	0	4	0		action:p162-02 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:cohesion-des-territoires programme:p162 titre:t5 unite:euro
-p212-t548	0	5	1964489		action:p162-02 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:cohesion-des-territoires programme:p162 unite:euro
-p212-t548	1	2	1167967		action:p162-02 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:cohesion-des-territoires programme:p162 titre:t3 unite:euro
-p212-t548	1	3	796522		action:p162-02 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:cohesion-des-territoires programme:p162 titre:t6 unite:euro
-p212-t548	1	4	0		action:p162-02 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:cohesion-des-territoires programme:p162 titre:t5 unite:euro
-p212-t548	1	5	1964489		action:p162-02 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:cohesion-des-territoires programme:p162 unite:euro
-p212-t548	2	2	0		action:p162-04 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:cohesion-des-territoires programme:p162 titre:t3 unite:euro
-p212-t548	2	3	67684844		action:p162-04 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:cohesion-des-territoires programme:p162 titre:t6 unite:euro
-p212-t548	2	4	0		action:p162-04 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:cohesion-des-territoires programme:p162 titre:t5 unite:euro
-p212-t548	2	5	67684844		action:p162-04 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:cohesion-des-territoires programme:p162 unite:euro
-p212-t548	3	2	0		action:p162-04 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:cohesion-des-territoires programme:p162 titre:t3 unite:euro
-p212-t548	3	3	30652138		action:p162-04 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:cohesion-des-territoires programme:p162 titre:t6 unite:euro
-p212-t548	3	4	0		action:p162-04 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:cohesion-des-territoires programme:p162 titre:t5 unite:euro
-p212-t548	3	5	30652138		action:p162-04 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:cohesion-des-territoires programme:p162 unite:euro
-p212-t548	4	2	2881305		action:p162-08 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:cohesion-des-territoires programme:p162 titre:t3 unite:euro
-p212-t548	4	3	1416345		action:p162-08 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:cohesion-des-territoires programme:p162 titre:t6 unite:euro
-p212-t548	4	4	0		action:p162-08 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:cohesion-des-territoires programme:p162 titre:t5 unite:euro
-p212-t548	4	5	4297650		action:p162-08 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:cohesion-des-territoires programme:p162 unite:euro
-p212-t548	5	2	2399540		action:p162-08 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:cohesion-des-territoires programme:p162 titre:t3 unite:euro
-p212-t548	5	3	2050460		action:p162-08 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:cohesion-des-territoires programme:p162 titre:t6 unite:euro
-p212-t548	5	4	0		action:p162-08 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:cohesion-des-territoires programme:p162 titre:t5 unite:euro
-p212-t548	5	5	4450000		action:p162-08 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:cohesion-des-territoires programme:p162 unite:euro
-p212-t548	6	2	200000		action:p162-09 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:cohesion-des-territoires programme:p162 titre:t3 unite:euro
-p212-t548	6	3	4226794		action:p162-09 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:cohesion-des-territoires programme:p162 titre:t6 unite:euro
-p212-t548	6	4	0		action:p162-09 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:cohesion-des-territoires programme:p162 titre:t5 unite:euro
-p212-t548	6	5	4426794		action:p162-09 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:cohesion-des-territoires programme:p162 unite:euro
-p212-t548	7	2	200000		action:p162-09 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:cohesion-des-territoires programme:p162 titre:t3 unite:euro
-p212-t548	7	3	4226794		action:p162-09 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:cohesion-des-territoires programme:p162 titre:t6 unite:euro
-p212-t548	7	4	0		action:p162-09 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:cohesion-des-territoires programme:p162 titre:t5 unite:euro
-p212-t548	7	5	4426794		action:p162-09 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:cohesion-des-territoires programme:p162 unite:euro
-p212-t548	8	2	127297		action:p162-10 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:cohesion-des-territoires programme:p162 titre:t3 unite:euro
-p212-t548	8	3	10940349		action:p162-10 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:cohesion-des-territoires programme:p162 titre:t6 unite:euro
-p212-t548	8	4	879372		action:p162-10 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:cohesion-des-territoires programme:p162 titre:t5 unite:euro
-p212-t548	8	5	11947018		action:p162-10 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:cohesion-des-territoires programme:p162 unite:euro
-p212-t548	9	2	449586		action:p162-10 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:cohesion-des-territoires programme:p162 titre:t3 unite:euro
-p212-t548	9	3	7922955		action:p162-10 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:cohesion-des-territoires programme:p162 titre:t6 unite:euro
-p212-t548	9	4	3774477		action:p162-10 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:cohesion-des-territoires programme:p162 titre:t5 unite:euro
-p212-t548	9	5	12147018		action:p162-10 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:cohesion-des-territoires programme:p162 unite:euro
-p212-t548	10	2	0		action:p162-11 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:cohesion-des-territoires programme:p162 titre:t3 unite:euro
-p212-t548	10	3	693403		action:p162-11 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:cohesion-des-territoires programme:p162 titre:t6 unite:euro
-p212-t548	10	4	0		action:p162-11 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:cohesion-des-territoires programme:p162 titre:t5 unite:euro
-p212-t548	10	5	693403		action:p162-11 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:cohesion-des-territoires programme:p162 unite:euro
-p212-t548	11	2	0		action:p162-11 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:cohesion-des-territoires programme:p162 titre:t3 unite:euro
-p212-t548	11	3	693403		action:p162-11 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:cohesion-des-territoires programme:p162 titre:t6 unite:euro
-p212-t548	11	4	0		action:p162-11 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:cohesion-des-territoires programme:p162 titre:t5 unite:euro
-p212-t548	11	5	693403		action:p162-11 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:cohesion-des-territoires programme:p162 unite:euro
-p212-t548	12	2	0		action:p162-12 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:cohesion-des-territoires programme:p162 titre:t3 unite:euro
-p212-t548	12	3	1270025		action:p162-12 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:cohesion-des-territoires programme:p162 titre:t6 unite:euro
-p212-t548	12	4	0		action:p162-12 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:cohesion-des-territoires programme:p162 titre:t5 unite:euro
-p212-t548	12	5	1270025		action:p162-12 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:cohesion-des-territoires programme:p162 unite:euro
-p212-t548	13	2	0		action:p162-12 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:cohesion-des-territoires programme:p162 titre:t3 unite:euro
-p212-t548	13	3	2158025		action:p162-12 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:cohesion-des-territoires programme:p162 titre:t6 unite:euro
-p212-t548	13	4	0		action:p162-12 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:cohesion-des-territoires programme:p162 titre:t5 unite:euro
-p212-t548	13	5	2158025		action:p162-12 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:cohesion-des-territoires programme:p162 unite:euro
-p212-t548	14	2	0		action:p162-13 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:cohesion-des-territoires programme:p162 titre:t3 unite:euro
-p212-t548	14	3	0		action:p162-13 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:cohesion-des-territoires programme:p162 titre:t6 unite:euro
-p212-t548	14	4	0		action:p162-13 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:cohesion-des-territoires programme:p162 titre:t5 unite:euro
-p212-t548	14	5	0		action:p162-13 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:cohesion-des-territoires programme:p162 unite:euro
-p212-t548	15	2	0		action:p162-13 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:cohesion-des-territoires programme:p162 titre:t3 unite:euro
-p212-t548	15	3	5070000		action:p162-13 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:cohesion-des-territoires programme:p162 titre:t6 unite:euro
-p212-t548	15	4	0		action:p162-13 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:cohesion-des-territoires programme:p162 titre:t5 unite:euro
-p212-t548	15	5	5070000		action:p162-13 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:cohesion-des-territoires programme:p162 unite:euro
-p212-t548	16	2	4202087		budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:cohesion-des-territoires programme:p162 titre:t3 unite:euro
-p212-t548	16	3	87202764		budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:cohesion-des-territoires programme:p162 titre:t6 unite:euro
-p212-t548	16	4	879372		budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:cohesion-des-territoires programme:p162 titre:t5 unite:euro
-p212-t548	16	5	92284223		budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:cohesion-des-territoires programme:p162 unite:euro
-p212-t548	17	2	4217093		budget:budget-general etape:plf exercice:2023 grandeur:cp mission:cohesion-des-territoires programme:p162 titre:t3 unite:euro
-p212-t548	17	3	53570297		budget:budget-general etape:plf exercice:2023 grandeur:cp mission:cohesion-des-territoires programme:p162 titre:t6 unite:euro
-p212-t548	17	4	3774477		budget:budget-general etape:plf exercice:2023 grandeur:cp mission:cohesion-des-territoires programme:p162 titre:t5 unite:euro
-p212-t548	17	5	61561867		budget:budget-general etape:plf exercice:2023 grandeur:cp mission:cohesion-des-territoires programme:p162 unite:euro
-p214-t258	0	1	0		action:p162-02 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:cohesion-des-territoires programme:p162 titre:t2 unite:euro
-p214-t258	0	2	1967481		action:p162-02 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:cohesion-des-territoires programme:p162 titre:hors-t2 unite:euro
-p214-t258	0	3	1967481		action:p162-02 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:cohesion-des-territoires programme:p162 unite:euro
-p214-t258	0	4	0		action:p162-02 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:cohesion-des-territoires programme:p162 titre:t2 unite:euro
-p214-t258	0	5	1964489		action:p162-02 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:cohesion-des-territoires programme:p162 titre:hors-t2 unite:euro
-p214-t258	0	6	1964489		action:p162-02 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:cohesion-des-territoires programme:p162 unite:euro
-p214-t258	1	1	0		action:p162-04 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:cohesion-des-territoires programme:p162 titre:t2 unite:euro
-p214-t258	1	2	50000000		action:p162-04 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:cohesion-des-territoires programme:p162 titre:hors-t2 unite:euro
-p214-t258	1	3	50000000		action:p162-04 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:cohesion-des-territoires programme:p162 unite:euro
-p214-t258	1	4	0		action:p162-04 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:cohesion-des-territoires programme:p162 titre:t2 unite:euro
-p214-t258	1	5	30652138		action:p162-04 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:cohesion-des-territoires programme:p162 titre:hors-t2 unite:euro
-p214-t258	1	6	30652138		action:p162-04 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:cohesion-des-territoires programme:p162 unite:euro
-p214-t258	2	1	0		action:p162-08 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:cohesion-des-territoires programme:p162 titre:t2 unite:euro
-p214-t258	2	2	4450000		action:p162-08 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:cohesion-des-territoires programme:p162 titre:hors-t2 unite:euro
-p214-t258	2	3	4450000		action:p162-08 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:cohesion-des-territoires programme:p162 unite:euro
-p214-t258	2	4	0		action:p162-08 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:cohesion-des-territoires programme:p162 titre:t2 unite:euro
-p214-t258	2	5	4450000		action:p162-08 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:cohesion-des-territoires programme:p162 titre:hors-t2 unite:euro
-p214-t258	2	6	4450000		action:p162-08 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:cohesion-des-territoires programme:p162 unite:euro
-p214-t258	3	1	0		action:p162-09 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:cohesion-des-territoires programme:p162 titre:t2 unite:euro
-p214-t258	3	2	10000000		action:p162-09 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:cohesion-des-territoires programme:p162 titre:hors-t2 unite:euro
-p214-t258	3	3	10000000		action:p162-09 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:cohesion-des-territoires programme:p162 unite:euro
-p214-t258	3	4	0		action:p162-09 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:cohesion-des-territoires programme:p162 titre:t2 unite:euro
-p214-t258	3	5	4426794		action:p162-09 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:cohesion-des-territoires programme:p162 titre:hors-t2 unite:euro
-p214-t258	3	6	4426794		action:p162-09 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:cohesion-des-territoires programme:p162 unite:euro
-p214-t258	4	1	0		action:p162-10 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:cohesion-des-territoires programme:p162 titre:t2 unite:euro
-p214-t258	4	2	12115330		action:p162-10 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:cohesion-des-territoires programme:p162 titre:hors-t2 unite:euro
-p214-t258	4	3	12115330		action:p162-10 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:cohesion-des-territoires programme:p162 unite:euro
-p214-t258	4	4	0		action:p162-10 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:cohesion-des-territoires programme:p162 titre:t2 unite:euro
-p214-t258	4	5	12147018		action:p162-10 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:cohesion-des-territoires programme:p162 titre:hors-t2 unite:euro
-p214-t258	4	6	12147018		action:p162-10 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:cohesion-des-territoires programme:p162 unite:euro
-p214-t258	5	1	0		action:p162-11 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:cohesion-des-territoires programme:p162 titre:t2 unite:euro
-p214-t258	5	2	59491		action:p162-11 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:cohesion-des-territoires programme:p162 titre:hors-t2 unite:euro
-p214-t258	5	3	59491		action:p162-11 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:cohesion-des-territoires programme:p162 unite:euro
-p214-t258	5	4	0		action:p162-11 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:cohesion-des-territoires programme:p162 titre:t2 unite:euro
-p214-t258	5	5	693403		action:p162-11 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:cohesion-des-territoires programme:p162 titre:hors-t2 unite:euro
-p214-t258	5	6	693403		action:p162-11 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:cohesion-des-territoires programme:p162 unite:euro
-p214-t258	6	1	0		action:p162-12 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:cohesion-des-territoires programme:p162 titre:t2 unite:euro
-p214-t258	6	2	2158091		action:p162-12 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:cohesion-des-territoires programme:p162 titre:hors-t2 unite:euro
-p214-t258	6	3	2158091		action:p162-12 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:cohesion-des-territoires programme:p162 unite:euro
-p214-t258	6	4	0		action:p162-12 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:cohesion-des-territoires programme:p162 titre:t2 unite:euro
-p214-t258	6	5	2158025		action:p162-12 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:cohesion-des-territoires programme:p162 titre:hors-t2 unite:euro
-p214-t258	6	6	2158025		action:p162-12 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:cohesion-des-territoires programme:p162 unite:euro
-p214-t258	7	1	0		action:p162-13 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:cohesion-des-territoires programme:p162 titre:t2 unite:euro
-p214-t258	7	2	5070000		action:p162-13 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:cohesion-des-territoires programme:p162 titre:hors-t2 unite:euro
-p214-t258	7	3	5070000		action:p162-13 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:cohesion-des-territoires programme:p162 unite:euro
-p214-t258	7	4	0		action:p162-13 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:cohesion-des-territoires programme:p162 titre:t2 unite:euro
-p214-t258	7	5	5070000		action:p162-13 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:cohesion-des-territoires programme:p162 titre:hors-t2 unite:euro
-p214-t258	7	6	5070000		action:p162-13 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:cohesion-des-territoires programme:p162 unite:euro
-p214-t258	8	1	0		budget:budget-general etape:plf exercice:2023 grandeur:ae mission:cohesion-des-territoires programme:p162 titre:t2 unite:euro
-p214-t258	8	2	85820393		budget:budget-general etape:plf exercice:2023 grandeur:ae mission:cohesion-des-territoires programme:p162 titre:hors-t2 unite:euro
-p214-t258	8	3	85820393		budget:budget-general etape:plf exercice:2023 grandeur:ae mission:cohesion-des-territoires programme:p162 unite:euro
-p214-t258	8	4	0		budget:budget-general etape:plf exercice:2023 grandeur:cp mission:cohesion-des-territoires programme:p162 titre:t2 unite:euro
-p214-t258	8	5	61561867		budget:budget-general etape:plf exercice:2023 grandeur:cp mission:cohesion-des-territoires programme:p162 titre:hors-t2 unite:euro
-p214-t258	8	6	61561867		budget:budget-general etape:plf exercice:2023 grandeur:cp mission:cohesion-des-territoires programme:p162 unite:euro
+p016-t248	*	*			budget:budget-general mission:cohesion-des-territoires unite:euro
+p016-t248	*	2			grandeur:ae
+p016-t248	*	5			grandeur:cp
+p016-t248	0	*			etape:lfi exercice:2022 programme:p177
+p016-t248	1	*			etape:plf exercice:2023 programme:p177
+p016-t248	2	*			action:p177-11 etape:lfi exercice:2022 programme:p177
+p016-t248	3	*			action:p177-11 etape:plf exercice:2023 programme:p177
+p016-t248	4	*			action:p177-12 etape:lfi exercice:2022 programme:p177
+p016-t248	5	*			action:p177-12 etape:plf exercice:2023 programme:p177
+p016-t248	6	*			action:p177-14 etape:lfi exercice:2022 programme:p177
+p016-t248	7	*			action:p177-14 etape:plf exercice:2023 programme:p177
+p016-t248	8	*			etape:lfi exercice:2022 programme:p109
+p016-t248	9	*			etape:plf exercice:2023 programme:p109
+p016-t248	10	*			action:p109-01 etape:lfi exercice:2022 programme:p109
+p016-t248	11	*			action:p109-01 etape:plf exercice:2023 programme:p109
+p016-t248	12	*			action:p109-02 etape:lfi exercice:2022 programme:p109
+p016-t248	13	*			action:p109-02 etape:plf exercice:2023 programme:p109
+p016-t248	14	*			etape:lfi exercice:2022 programme:p135
+p016-t248	15	*			etape:plf exercice:2023 programme:p135
+p016-t248	16	*			action:p135-01 etape:lfi exercice:2022 programme:p135
+p016-t248	17	*			action:p135-01 etape:plf exercice:2023 programme:p135
+p016-t248	18	*			action:p135-02 etape:lfi exercice:2022 programme:p135
+p016-t248	19	*			action:p135-02 etape:plf exercice:2023 programme:p135
+p016-t248	20	*			action:p135-03 etape:lfi exercice:2022 programme:p135
+p016-t248	21	*			action:p135-03 etape:plf exercice:2023 programme:p135
+p016-t248	22	*			action:p135-04 etape:lfi exercice:2022 programme:p135
+p016-t248	23	*			action:p135-04 etape:plf exercice:2023 programme:p135
+p016-t248	24	*			action:p135-05 etape:lfi exercice:2022 programme:p135
+p016-t248	25	*			action:p135-05 etape:plf exercice:2023 programme:p135
+p016-t248	26	*			action:p135-07 etape:lfi exercice:2022 programme:p135
+p016-t248	27	*			action:p135-07 etape:plf exercice:2023 programme:p135
+p016-t248	28	*			etape:lfi exercice:2022 programme:p112
+p016-t248	29	*			etape:plf exercice:2023 programme:p112
+p016-t248	30	*			action:p112-11 etape:lfi exercice:2022 programme:p112
+p016-t248	31	*			action:p112-11 etape:plf exercice:2023 programme:p112
+p016-t248	32	*			action:p112-12 etape:lfi exercice:2022 programme:p112
+p016-t248	33	*			action:p112-12 etape:plf exercice:2023 programme:p112
+p016-t248	34	*			action:p112-13 etape:lfi exercice:2022 programme:p112
+p016-t248	35	*			action:p112-13 etape:plf exercice:2023 programme:p112
+p016-t248	38	*			etape:lfi exercice:2022 programme:p147
+p016-t248	39	*			etape:plf exercice:2023 programme:p147
+p016-t248	40	*			action:p147-01 etape:lfi exercice:2022 programme:p147
+p016-t248	41	*			action:p147-01 etape:plf exercice:2023 programme:p147
+p016-t248	42	*			action:p147-02 etape:lfi exercice:2022 programme:p147
+p016-t248	43	*			action:p147-02 etape:plf exercice:2023 programme:p147
+p016-t248	44	*			action:p147-03 etape:lfi exercice:2022 programme:p147
+p016-t248	45	*			action:p147-03 etape:plf exercice:2023 programme:p147
+p016-t248	46	*			action:p147-04 etape:lfi exercice:2022 programme:p147
+p016-t248	47	*			action:p147-04 etape:plf exercice:2023 programme:p147
+p016-t248	48	*			etape:lfi exercice:2022 programme:p162
+p016-t248	49	*			etape:plf exercice:2023 programme:p162
+p016-t248	50	*			action:p162-02 etape:lfi exercice:2022 programme:p162
+p016-t248	51	*			action:p162-02 etape:plf exercice:2023 programme:p162
+p016-t248	52	*			action:p162-04 etape:lfi exercice:2022 programme:p162
+p016-t248	53	*			action:p162-04 etape:plf exercice:2023 programme:p162
+p016-t248	54	*			action:p162-08 etape:lfi exercice:2022 programme:p162
+p016-t248	55	*			action:p162-08 etape:plf exercice:2023 programme:p162
+p016-t248	56	*			action:p162-09 etape:lfi exercice:2022 programme:p162
+p016-t248	57	*			action:p162-09 etape:plf exercice:2023 programme:p162
+p016-t248	58	*			action:p162-10 etape:lfi exercice:2022 programme:p162
+p016-t248	59	*			action:p162-10 etape:plf exercice:2023 programme:p162
+p016-t248	60	*			action:p162-11 etape:lfi exercice:2022 programme:p162
+p016-t248	61	*			action:p162-11 etape:plf exercice:2023 programme:p162
+p016-t248	62	*			action:p162-12 etape:lfi exercice:2022 programme:p162
+p016-t248	63	*			action:p162-12 etape:plf exercice:2023 programme:p162
+p016-t248	64	*			action:p162-13 etape:plf exercice:2023 programme:p162
+p016-t248	65	*			etape:lfi exercice:2022
+p016-t248	66	*			etape:plf exercice:2023
+p016-t248	0	2	2785788444		
+p016-t248	0	5	2677488444		
+p016-t248	1	2	2755658231		
+p016-t248	1	5	2780411675		
+p016-t248	2	2	31771000		
+p016-t248	2	5	31771000		
+p016-t248	3	2	31771000		
+p016-t248	3	5	31771000		
+p016-t248	4	2	2744885444		
+p016-t248	4	5	2636585444		
+p016-t248	5	2	2715514531		
+p016-t248	5	5	2740267975		
+p016-t248	6	2	9132000		
+p016-t248	6	5	9132000		
+p016-t248	7	2	8372700		
+p016-t248	7	5	8372700		
+p016-t248	8	2	13079400000		
+p016-t248	8	5	13079400000		
+p016-t248	9	2	13371300000		
+p016-t248	9	5	13371300000		
+p016-t248	10	2	13070000000		
+p016-t248	10	5	13070000000		
+p016-t248	11	2	13362000000		
+p016-t248	11	5	13362000000		
+p016-t248	12	2	9400000		
+p016-t248	12	5	9400000		
+p016-t248	13	2	9300000		
+p016-t248	13	5	9300000		
+p016-t248	14	2	529541333		
+p016-t248	14	5	529541333		
+p016-t248	15	2	803075870		
+p016-t248	15	5	780775870		
+p016-t248	16	2	17500000		
+p016-t248	16	5	17500000		
+p016-t248	17	2	42988760		
+p016-t248	17	5	17988760		
+p016-t248	18	2	4100000		
+p016-t248	18	5	4100000		
+p016-t248	19	2	4100000		
+p016-t248	19	5	4100000		
+p016-t248	20	2	15500000		
+p016-t248	20	5	15500000		
+p016-t248	21	2	15500000		
+p016-t248	21	5	15500000		
+p016-t248	22	2	217400000		
+p016-t248	22	5	217400000		
+p016-t248	23	2	455303800		
+p016-t248	23	5	455303800		
+p016-t248	24	2	28693401		
+p016-t248	24	5	28693401		
+p016-t248	25	2	35308401		
+p016-t248	25	5	33008401		
+p016-t248	26	2	246347932		
+p016-t248	26	5	246347932		
+p016-t248	27	2	249874909		
+p016-t248	27	5	254874909		
+p016-t248	28	2	244235164		
+p016-t248	28	5	246990195		
+p016-t248	29	2	329421467		
+p016-t248	29	5	262448144		
+p016-t248	30	2	118246423		
+p016-t248	30	5	97043077		
+p016-t248	31	2	196556726		
+p016-t248	31	5	118818189		
+p016-t248	32	2	60659299		
+p016-t248	32	5	65725569		
+p016-t248	33	2	64903299		
+p016-t248	33	5	63370841		
+p016-t248	34	2	65329442		
+p016-t248	34	5	65329442		
+p016-t248	35	2	67961442		
+p016-t248	35	5	67961442		
+p016-t248	36	5	18892107		action:p112-14 etape:lfi exercice:2022 programme:p112
+p016-t248	37	5	12297672		action:p112-14 etape:plf exercice:2023 programme:p112
+p016-t248	38	2	557980516		
+p016-t248	38	5	557980516		
+p016-t248	39	2	597541138		
+p016-t248	39	5	597541138		
+p016-t248	40	2	490384402		
+p016-t248	40	5	490384402		
+p016-t248	41	2	522752402		
+p016-t248	41	5	522752402		
+p016-t248	42	2	33724465		
+p016-t248	42	5	33724465		
+p016-t248	43	2	40917087		
+p016-t248	43	5	40917087		
+p016-t248	44	2	18871649		
+p016-t248	44	5	18871649		
+p016-t248	45	2	18871649		
+p016-t248	45	5	18871649		
+p016-t248	46	2	15000000		
+p016-t248	46	5	15000000		
+p016-t248	47	2	15000000		
+p016-t248	47	5	15000000		
+p016-t248	48	2	98420635		
+p016-t248	48	5	92284223		
+p016-t248	49	2	85820393		
+p016-t248	49	5	61561867		
+p016-t248	50	2	1967481		
+p016-t248	50	5	1964489		
+p016-t248	51	2	1967481		
+p016-t248	51	5	1964489		
+p016-t248	52	2	72997894		
+p016-t248	52	5	67684844		
+p016-t248	53	2	50000000		
+p016-t248	53	5	30652138		
+p016-t248	54	2	4292355		
+p016-t248	54	5	4297650		
+p016-t248	55	2	4450000		
+p016-t248	55	5	4450000		
+p016-t248	56	2	5917993		
+p016-t248	56	5	4426794		
+p016-t248	57	2	10000000		
+p016-t248	57	5	4426794		
+p016-t248	58	2	11915330		
+p016-t248	58	5	11947018		
+p016-t248	59	2	12115330		
+p016-t248	59	5	12147018		
+p016-t248	60	2	59491		
+p016-t248	60	5	693403		
+p016-t248	61	2	59491		
+p016-t248	61	5	693403		
+p016-t248	62	2	1270091		
+p016-t248	62	5	1270025		
+p016-t248	63	2	2158091		
+p016-t248	63	5	2158025		
+p016-t248	64	2	5070000		
+p016-t248	64	5	5070000		
+p016-t248	65	2	17295366092		
+p016-t248	65	5	17183684711		
+p016-t248	66	2	17942817099		
+p016-t248	66	5	17854038694		
+p030-t263	*	*			budget:budget-general grandeur:ae mission:cohesion-des-territoires programme:p177 unite:euro
+p030-t263	*	2			titre:t3
+p030-t263	*	3			titre:t6
+p030-t263	0	*			action:p177-11 etape:lfi exercice:2022
+p030-t263	1	*			action:p177-11 etape:plf exercice:2023
+p030-t263	2	*			action:p177-12 etape:lfi exercice:2022
+p030-t263	3	*			action:p177-12 etape:plf exercice:2023
+p030-t263	4	*			action:p177-14 etape:lfi exercice:2022
+p030-t263	5	*			action:p177-14 etape:plf exercice:2023
+p030-t263	6	*			etape:lfi exercice:2022
+p030-t263	7	*			etape:plf exercice:2023
+p030-t263	0	2	0		
+p030-t263	0	3	31771000		
+p030-t263	0	4	31771000		
+p030-t263	1	2	0		
+p030-t263	1	3	31771000		
+p030-t263	1	4	31771000		
+p030-t263	2	2	0		
+p030-t263	2	3	2744885444		
+p030-t263	2	4	2744885444		
+p030-t263	3	2	0		
+p030-t263	3	3	2715514531		
+p030-t263	3	4	2715514531		
+p030-t263	4	2	3200000		
+p030-t263	4	3	5932000		
+p030-t263	4	4	9132000		
+p030-t263	5	2	2859000		
+p030-t263	5	3	5513700		
+p030-t263	5	4	8372700		
+p030-t263	6	2	3200000		
+p030-t263	6	3	2782588444		
+p030-t263	6	4	2785788444		
+p030-t263	7	2	2859000		
+p030-t263	7	3	2752799231		
+p030-t263	7	4	2755658231		
+p030-t441	*	*			budget:budget-general grandeur:cp mission:cohesion-des-territoires programme:p177 unite:euro
+p030-t441	*	2			titre:t3
+p030-t441	*	3			titre:t6
+p030-t441	0	*			action:p177-11 etape:lfi exercice:2022
+p030-t441	1	*			action:p177-11 etape:plf exercice:2023
+p030-t441	2	*			action:p177-12 etape:lfi exercice:2022
+p030-t441	3	*			action:p177-12 etape:plf exercice:2023
+p030-t441	4	*			action:p177-14 etape:lfi exercice:2022
+p030-t441	5	*			action:p177-14 etape:plf exercice:2023
+p030-t441	6	*			etape:lfi exercice:2022
+p030-t441	7	*			etape:plf exercice:2023
+p030-t441	0	2	0		
+p030-t441	0	3	31771000		
+p030-t441	0	4	31771000		
+p030-t441	1	2	0		
+p030-t441	1	3	31771000		
+p030-t441	1	4	31771000		
+p030-t441	2	2	0		
+p030-t441	2	3	2636585444		
+p030-t441	2	4	2636585444		
+p030-t441	3	2	0		
+p030-t441	3	3	2740267975		
+p030-t441	3	4	2740267975		
+p030-t441	4	2	3200000		
+p030-t441	4	3	5932000		
+p030-t441	4	4	9132000		
+p030-t441	5	2	2859000		
+p030-t441	5	3	5513700		
+p030-t441	5	4	8372700		
+p030-t441	6	2	3200000		
+p030-t441	6	3	2674288444		
+p030-t441	6	4	2677488444		
+p030-t441	7	2	2859000		
+p030-t441	7	3	2777552675		
+p030-t441	7	4	2780411675		
+p034-t258	*	*			budget:budget-general etape:plf exercice:2023 mission:cohesion-des-territoires programme:p177 unite:euro
+p034-t258	*	1			grandeur:ae titre:t2
+p034-t258	*	2			grandeur:ae titre:hors-t2
+p034-t258	*	3			grandeur:ae
+p034-t258	*	4			grandeur:cp titre:t2
+p034-t258	*	5			grandeur:cp titre:hors-t2
+p034-t258	*	6			grandeur:cp
+p034-t258	0	*			action:p177-11
+p034-t258	1	*			action:p177-12
+p034-t258	2	*			action:p177-14
+p034-t258	0	1	0		
+p034-t258	0	2	31771000		
+p034-t258	0	3	31771000		
+p034-t258	0	4	0		
+p034-t258	0	5	31771000		
+p034-t258	0	6	31771000		
+p034-t258	1	1	0		
+p034-t258	1	2	2715514531		
+p034-t258	1	3	2715514531		
+p034-t258	1	4	0		
+p034-t258	1	5	2740267975		
+p034-t258	1	6	2740267975		
+p034-t258	2	1	0		
+p034-t258	2	2	8372700		
+p034-t258	2	3	8372700		
+p034-t258	2	4	0		
+p034-t258	2	5	8372700		
+p034-t258	2	6	8372700		
+p034-t258	3	1	0		
+p034-t258	3	2	2755658231		
+p034-t258	3	3	2755658231		
+p034-t258	3	4	0		
+p034-t258	3	5	2780411675		
+p034-t258	3	6	2780411675		
+p054-t263	*	*			budget:budget-general grandeur:ae mission:cohesion-des-territoires programme:p109 titre:t6 unite:euro
+p054-t263	0	2	13070000000		action:p109-01 etape:lfi exercice:2022
+p054-t263	1	2	13362000000		action:p109-01 etape:plf exercice:2023
+p054-t263	2	2	9400000		action:p109-02 etape:lfi exercice:2022
+p054-t263	3	2	9300000		action:p109-02 etape:plf exercice:2023
+p054-t263	4	2	13079400000		etape:lfi exercice:2022
+p054-t263	5	2	13371300000		etape:plf exercice:2023
+p054-t419	*	*			budget:budget-general grandeur:cp mission:cohesion-des-territoires programme:p109 titre:t6 unite:euro
+p054-t419	0	2	13070000000		action:p109-01 etape:lfi exercice:2022
+p054-t419	1	2	13362000000		action:p109-01 etape:plf exercice:2023
+p054-t419	2	2	9400000		action:p109-02 etape:lfi exercice:2022
+p054-t419	3	2	9300000		action:p109-02 etape:plf exercice:2023
+p054-t419	4	2	13079400000		etape:lfi exercice:2022
+p054-t419	5	2	13371300000		etape:plf exercice:2023
+p057-t258	*	*			budget:budget-general etape:plf exercice:2023 mission:cohesion-des-territoires programme:p109 unite:euro
+p057-t258	*	1			grandeur:ae titre:t2
+p057-t258	*	2			grandeur:ae titre:hors-t2
+p057-t258	*	3			grandeur:ae
+p057-t258	*	4			grandeur:cp titre:t2
+p057-t258	*	5			grandeur:cp titre:hors-t2
+p057-t258	*	6			grandeur:cp
+p057-t258	0	*			action:p109-01
+p057-t258	1	*			action:p109-02
+p057-t258	0	1	0		
+p057-t258	0	2	13362000000		
+p057-t258	0	3	13362000000		
+p057-t258	0	4	0		
+p057-t258	0	5	13362000000		
+p057-t258	0	6	13362000000		
+p057-t258	1	1	0		
+p057-t258	1	2	9300000		
+p057-t258	1	3	9300000		
+p057-t258	1	4	0		
+p057-t258	1	5	9300000		
+p057-t258	1	6	9300000		
+p057-t258	2	1	0		
+p057-t258	2	2	13371300000		
+p057-t258	2	3	13371300000		
+p057-t258	2	4	0		
+p057-t258	2	5	13371300000		
+p057-t258	2	6	13371300000		
+p089-t263	*	*			budget:budget-general grandeur:ae mission:cohesion-des-territoires programme:p135 unite:euro
+p089-t263	*	2			titre:t3
+p089-t263	*	3			titre:t6
+p089-t263	*	4			titre:t5
+p089-t263	0	*			action:p135-01 etape:lfi exercice:2022
+p089-t263	1	*			action:p135-01 etape:plf exercice:2023
+p089-t263	2	*			action:p135-02 etape:lfi exercice:2022
+p089-t263	3	*			action:p135-02 etape:plf exercice:2023
+p089-t263	4	*			action:p135-03 etape:lfi exercice:2022
+p089-t263	5	*			action:p135-03 etape:plf exercice:2023
+p089-t263	6	*			action:p135-04 etape:lfi exercice:2022
+p089-t263	7	*			action:p135-04 etape:plf exercice:2023
+p089-t263	8	*			action:p135-05 etape:lfi exercice:2022
+p089-t263	9	*			action:p135-05 etape:plf exercice:2023
+p089-t263	10	*			action:p135-07 etape:lfi exercice:2022
+p089-t263	11	*			action:p135-07 etape:plf exercice:2023
+p089-t263	12	*			etape:lfi exercice:2022
+p089-t263	13	*			etape:plf exercice:2023
+p089-t263	0	2	1780000		
+p089-t263	0	3	15720000		
+p089-t263	0	4	0		
+p089-t263	0	5	17500000		
+p089-t263	1	2	1780000		
+p089-t263	1	3	41208760		
+p089-t263	1	4	0		
+p089-t263	1	5	42988760		
+p089-t263	2	2	4100000		
+p089-t263	2	3	0		
+p089-t263	2	4	0		
+p089-t263	2	5	4100000		
+p089-t263	3	2	4100000		
+p089-t263	3	3	0		
+p089-t263	3	4	0		
+p089-t263	3	5	4100000		
+p089-t263	4	2	2750000		
+p089-t263	4	3	12750000		
+p089-t263	4	4	0		
+p089-t263	4	5	15500000		
+p089-t263	5	2	2750000		
+p089-t263	5	3	12750000		
+p089-t263	5	4	0		
+p089-t263	5	5	15500000		
+p089-t263	6	2	43800000		
+p089-t263	6	3	173600000		
+p089-t263	6	4	0		
+p089-t263	6	5	217400000		
+p089-t263	7	2	47800000		
+p089-t263	7	3	407503800		
+p089-t263	7	4	0		
+p089-t263	7	5	455303800		
+p089-t263	8	2	14163401		
+p089-t263	8	3	0		
+p089-t263	8	4	14530000		
+p089-t263	8	5	28693401		
+p089-t263	9	2	19150000		
+p089-t263	9	3	0		
+p089-t263	9	4	16158401		
+p089-t263	9	5	35308401		
+p089-t263	10	2	9120000		
+p089-t263	10	3	237227932		
+p089-t263	10	4	0		
+p089-t263	10	5	246347932		
+p089-t263	11	2	8916000		
+p089-t263	11	3	240958909		
+p089-t263	11	4	0		
+p089-t263	11	5	249874909		
+p089-t263	12	2	75713401		
+p089-t263	12	3	439297932		
+p089-t263	12	4	14530000		
+p089-t263	12	5	529541333		
+p089-t263	13	2	84496000		
+p089-t263	13	3	702421469		
+p089-t263	13	4	16158401		
+p089-t263	13	5	803075870		
+p089-t505	*	*			budget:budget-general grandeur:cp mission:cohesion-des-territoires programme:p135 unite:euro
+p089-t505	*	2			titre:t3
+p089-t505	*	3			titre:t6
+p089-t505	*	4			titre:t5
+p089-t505	0	*			action:p135-01 etape:lfi exercice:2022
+p089-t505	1	*			action:p135-01 etape:plf exercice:2023
+p089-t505	2	*			action:p135-02 etape:lfi exercice:2022
+p089-t505	3	*			action:p135-02 etape:plf exercice:2023
+p089-t505	4	*			action:p135-03 etape:lfi exercice:2022
+p089-t505	5	*			action:p135-03 etape:plf exercice:2023
+p089-t505	6	*			action:p135-04 etape:lfi exercice:2022
+p089-t505	7	*			action:p135-04 etape:plf exercice:2023
+p089-t505	8	*			action:p135-05 etape:lfi exercice:2022
+p089-t505	9	*			action:p135-05 etape:plf exercice:2023
+p089-t505	10	*			action:p135-07 etape:lfi exercice:2022
+p089-t505	11	*			action:p135-07 etape:plf exercice:2023
+p089-t505	12	*			etape:lfi exercice:2022
+p089-t505	13	*			etape:plf exercice:2023
+p089-t505	0	2	1780000		
+p089-t505	0	3	15720000		
+p089-t505	0	4	0		
+p089-t505	0	5	17500000		
+p089-t505	1	2	1780000		
+p089-t505	1	3	16208760		
+p089-t505	1	4	0		
+p089-t505	1	5	17988760		
+p089-t505	2	2	4100000		
+p089-t505	2	3	0		
+p089-t505	2	4	0		
+p089-t505	2	5	4100000		
+p089-t505	3	2	4100000		
+p089-t505	3	3	0		
+p089-t505	3	4	0		
+p089-t505	3	5	4100000		
+p089-t505	4	2	2750000		
+p089-t505	4	3	12750000		
+p089-t505	4	4	0		
+p089-t505	4	5	15500000		
+p089-t505	5	2	2750000		
+p089-t505	5	3	12750000		
+p089-t505	5	4	0		
+p089-t505	5	5	15500000		
+p089-t505	6	2	43800000		
+p089-t505	6	3	173600000		
+p089-t505	6	4	0		
+p089-t505	6	5	217400000		
+p089-t505	7	2	47800000		
+p089-t505	7	3	407503800		
+p089-t505	7	4	0		
+p089-t505	7	5	455303800		
+p089-t505	8	2	14163401		
+p089-t505	8	3	0		
+p089-t505	8	4	14530000		
+p089-t505	8	5	28693401		
+p089-t505	9	2	17800000		
+p089-t505	9	3	0		
+p089-t505	9	4	15208401		
+p089-t505	9	5	33008401		
+p089-t505	10	2	9120000		
+p089-t505	10	3	237227932		
+p089-t505	10	4	0		
+p089-t505	10	5	246347932		
+p089-t505	11	2	8916000		
+p089-t505	11	3	245958909		
+p089-t505	11	4	0		
+p089-t505	11	5	254874909		
+p089-t505	12	2	75713401		
+p089-t505	12	3	439297932		
+p089-t505	12	4	14530000		
+p089-t505	12	5	529541333		
+p089-t505	13	2	83146000		
+p089-t505	13	3	682421469		
+p089-t505	13	4	15208401		
+p089-t505	13	5	780775870		
+p099-t258	*	*			budget:budget-general etape:plf exercice:2023 mission:cohesion-des-territoires programme:p135 unite:euro
+p099-t258	*	1			grandeur:ae titre:t2
+p099-t258	*	2			grandeur:ae titre:hors-t2
+p099-t258	*	3			grandeur:ae
+p099-t258	*	4			grandeur:cp titre:t2
+p099-t258	*	5			grandeur:cp titre:hors-t2
+p099-t258	*	6			grandeur:cp
+p099-t258	0	*			action:p135-01
+p099-t258	1	*			action:p135-02
+p099-t258	2	*			action:p135-03
+p099-t258	3	*			action:p135-04
+p099-t258	4	*			action:p135-05
+p099-t258	5	*			action:p135-07
+p099-t258	6	*			action:p135-09
+p099-t258	7	*			action:p135-10
+p099-t258	0	1	0		
+p099-t258	0	2	42988760		
+p099-t258	0	3	42988760		
+p099-t258	0	4	0		
+p099-t258	0	5	17988760		
+p099-t258	0	6	17988760		
+p099-t258	1	1	0		
+p099-t258	1	2	4100000		
+p099-t258	1	3	4100000		
+p099-t258	1	4	0		
+p099-t258	1	5	4100000		
+p099-t258	1	6	4100000		
+p099-t258	2	1	0		
+p099-t258	2	2	15500000		
+p099-t258	2	3	15500000		
+p099-t258	2	4	0		
+p099-t258	2	5	15500000		
+p099-t258	2	6	15500000		
+p099-t258	3	1	0		
+p099-t258	3	2	455303800		
+p099-t258	3	3	455303800		
+p099-t258	3	4	0		
+p099-t258	3	5	455303800		
+p099-t258	3	6	455303800		
+p099-t258	4	1	0		
+p099-t258	4	2	35308401		
+p099-t258	4	3	35308401		
+p099-t258	4	4	0		
+p099-t258	4	5	33008401		
+p099-t258	4	6	33008401		
+p099-t258	5	1	0		
+p099-t258	5	2	249874909		
+p099-t258	5	3	249874909		
+p099-t258	5	4	0		
+p099-t258	5	5	254874909		
+p099-t258	5	6	254874909		
+p099-t258	6	1	0		
+p099-t258	6	2	0		
+p099-t258	6	3	0		
+p099-t258	6	4	0		
+p099-t258	6	5	0		
+p099-t258	6	6	0		
+p099-t258	7	1	0		
+p099-t258	7	2	0		
+p099-t258	7	3	0		
+p099-t258	7	4	0		
+p099-t258	7	5	0		
+p099-t258	7	6	0		
+p099-t258	8	1	0		
+p099-t258	8	2	803075870		
+p099-t258	8	3	803075870		
+p099-t258	8	4	0		
+p099-t258	8	5	780775870		
+p099-t258	8	6	780775870		
+p147-t263	*	*			budget:budget-general grandeur:ae mission:cohesion-des-territoires programme:p112 unite:euro
+p147-t263	*	2			titre:t3
+p147-t263	*	3			titre:t6
+p147-t263	0	*			action:p112-11 etape:lfi exercice:2022
+p147-t263	1	*			action:p112-11 etape:plf exercice:2023
+p147-t263	2	*			action:p112-12 etape:lfi exercice:2022
+p147-t263	3	*			action:p112-12 etape:plf exercice:2023
+p147-t263	4	*			action:p112-13 etape:lfi exercice:2022
+p147-t263	5	*			action:p112-13 etape:plf exercice:2023
+p147-t263	6	*			action:p112-14 etape:lfi exercice:2022
+p147-t263	7	*			action:p112-14 etape:plf exercice:2023
+p147-t263	8	*			etape:lfi exercice:2022
+p147-t263	9	*			etape:plf exercice:2023
+p147-t263	0	2	0		
+p147-t263	0	3	118246423		
+p147-t263	0	4	118246423		
+p147-t263	1	2	0		
+p147-t263	1	3	196556726		
+p147-t263	1	4	196556726		
+p147-t263	2	2	0		
+p147-t263	2	3	60659299		
+p147-t263	2	4	60659299		
+p147-t263	3	2	0		
+p147-t263	3	3	64903299		
+p147-t263	3	4	64903299		
+p147-t263	4	2	65329442		
+p147-t263	4	3	0		
+p147-t263	4	4	65329442		
+p147-t263	5	2	67961442		
+p147-t263	5	3	0		
+p147-t263	5	4	67961442		
+p147-t263	6	2	0		
+p147-t263	6	3	0		
+p147-t263	6	4	0		
+p147-t263	7	2	0		
+p147-t263	7	3	0		
+p147-t263	7	4	0		
+p147-t263	8	2	65329442		
+p147-t263	8	3	178905722		
+p147-t263	8	4	244235164		
+p147-t263	9	2	67961442		
+p147-t263	9	3	261460025		
+p147-t263	9	4	329421467		
+p147-t462	*	*			budget:budget-general grandeur:cp mission:cohesion-des-territoires programme:p112 unite:euro
+p147-t462	*	2			titre:t3
+p147-t462	*	3			titre:t6
+p147-t462	0	*			action:p112-11 etape:lfi exercice:2022
+p147-t462	1	*			action:p112-11 etape:plf exercice:2023
+p147-t462	2	*			action:p112-12 etape:lfi exercice:2022
+p147-t462	3	*			action:p112-12 etape:plf exercice:2023
+p147-t462	4	*			action:p112-13 etape:lfi exercice:2022
+p147-t462	5	*			action:p112-13 etape:plf exercice:2023
+p147-t462	6	*			action:p112-14 etape:lfi exercice:2022
+p147-t462	7	*			action:p112-14 etape:plf exercice:2023
+p147-t462	8	*			etape:lfi exercice:2022
+p147-t462	9	*			etape:plf exercice:2023
+p147-t462	0	2	0		
+p147-t462	0	3	97043077		
+p147-t462	0	4	97043077		
+p147-t462	1	2	0		
+p147-t462	1	3	118818189		
+p147-t462	1	4	118818189		
+p147-t462	2	2	0		
+p147-t462	2	3	65725569		
+p147-t462	2	4	65725569		
+p147-t462	3	2	0		
+p147-t462	3	3	63370841		
+p147-t462	3	4	63370841		
+p147-t462	4	2	65329442		
+p147-t462	4	3	0		
+p147-t462	4	4	65329442		
+p147-t462	5	2	67961442		
+p147-t462	5	3	0		
+p147-t462	5	4	67961442		
+p147-t462	6	2	0		
+p147-t462	6	3	18892107		
+p147-t462	6	4	18892107		
+p147-t462	7	2	0		
+p147-t462	7	3	12297672		
+p147-t462	7	4	12297672		
+p147-t462	8	2	65329442		
+p147-t462	8	3	181660753		
+p147-t462	8	4	246990195		
+p147-t462	9	2	67961442		
+p147-t462	9	3	194486702		
+p147-t462	9	4	262448144		
+p154-t258	*	*			budget:budget-general etape:plf exercice:2023 mission:cohesion-des-territoires programme:p112 unite:euro
+p154-t258	*	1			grandeur:ae titre:t2
+p154-t258	*	2			grandeur:ae titre:hors-t2
+p154-t258	*	3			grandeur:ae
+p154-t258	*	4			grandeur:cp titre:t2
+p154-t258	*	5			grandeur:cp titre:hors-t2
+p154-t258	*	6			grandeur:cp
+p154-t258	0	*			action:p112-11
+p154-t258	1	*			action:p112-12
+p154-t258	2	*			action:p112-13
+p154-t258	3	*			action:p112-14
+p154-t258	0	1	0		
+p154-t258	0	2	196556726		
+p154-t258	0	3	196556726		
+p154-t258	0	4	0		
+p154-t258	0	5	118818189		
+p154-t258	0	6	118818189		
+p154-t258	1	1	0		
+p154-t258	1	2	64903299		
+p154-t258	1	3	64903299		
+p154-t258	1	4	0		
+p154-t258	1	5	63370841		
+p154-t258	1	6	63370841		
+p154-t258	2	1	0		
+p154-t258	2	2	67961442		
+p154-t258	2	3	67961442		
+p154-t258	2	4	0		
+p154-t258	2	5	67961442		
+p154-t258	2	6	67961442		
+p154-t258	3	1	0		
+p154-t258	3	2	0		
+p154-t258	3	3	0		
+p154-t258	3	4	0		
+p154-t258	3	5	12297672		
+p154-t258	3	6	12297672		
+p154-t258	4	1	0		
+p154-t258	4	2	329421467		
+p154-t258	4	3	329421467		
+p154-t258	4	4	0		
+p154-t258	4	5	262448144		
+p154-t258	4	6	262448144		
+p181-t263	*	*			budget:budget-general grandeur:ae mission:cohesion-des-territoires programme:p147 unite:euro
+p181-t263	*	2			titre:t2
+p181-t263	*	3			titre:t3
+p181-t263	*	4			titre:t6
+p181-t263	0	*			action:p147-01 etape:lfi exercice:2022
+p181-t263	1	*			action:p147-01 etape:plf exercice:2023
+p181-t263	2	*			action:p147-02 etape:lfi exercice:2022
+p181-t263	3	*			action:p147-02 etape:plf exercice:2023
+p181-t263	4	*			action:p147-03 etape:lfi exercice:2022
+p181-t263	5	*			action:p147-03 etape:plf exercice:2023
+p181-t263	6	*			action:p147-04 etape:lfi exercice:2022
+p181-t263	7	*			action:p147-04 etape:plf exercice:2023
+p181-t263	8	*			etape:lfi exercice:2022
+p181-t263	9	*			etape:plf exercice:2023
+p181-t263	0	2	0		
+p181-t263	0	3	1406486		
+p181-t263	0	4	488977916		
+p181-t263	0	5	490384402		
+p181-t263	1	2	0		
+p181-t263	1	3	1406486		
+p181-t263	1	4	521345916		
+p181-t263	1	5	522752402		
+p181-t263	2	2	0		
+p181-t263	2	3	31226490		
+p181-t263	2	4	2497975		
+p181-t263	2	5	33724465		
+p181-t263	3	2	0		
+p181-t263	3	3	38926490		
+p181-t263	3	4	1990597		
+p181-t263	3	5	40917087		
+p181-t263	4	2	18871649		
+p181-t263	4	3	0		
+p181-t263	4	4	0		
+p181-t263	4	5	18871649		
+p181-t263	5	2	18871649		
+p181-t263	5	3	0		
+p181-t263	5	4	0		
+p181-t263	5	5	18871649		
+p181-t263	6	2	0		
+p181-t263	6	3	0		
+p181-t263	6	4	15000000		
+p181-t263	6	5	15000000		
+p181-t263	7	2	0		
+p181-t263	7	3	0		
+p181-t263	7	4	15000000		
+p181-t263	7	5	15000000		
+p181-t263	8	2	18871649		
+p181-t263	8	3	32632976		
+p181-t263	8	4	506475891		
+p181-t263	8	5	557980516		
+p181-t263	9	2	18871649		
+p181-t263	9	3	40332976		
+p181-t263	9	4	538336513		
+p181-t263	9	5	597541138		
+p181-t462	*	*			budget:budget-general grandeur:cp mission:cohesion-des-territoires programme:p147 unite:euro
+p181-t462	*	2			titre:t2
+p181-t462	*	3			titre:t3
+p181-t462	*	4			titre:t6
+p181-t462	0	*			action:p147-01 etape:lfi exercice:2022
+p181-t462	1	*			action:p147-01 etape:plf exercice:2023
+p181-t462	2	*			action:p147-02 etape:lfi exercice:2022
+p181-t462	3	*			action:p147-02 etape:plf exercice:2023
+p181-t462	4	*			action:p147-03 etape:lfi exercice:2022
+p181-t462	5	*			action:p147-03 etape:plf exercice:2023
+p181-t462	6	*			action:p147-04 etape:lfi exercice:2022
+p181-t462	7	*			action:p147-04 etape:plf exercice:2023
+p181-t462	8	*			etape:lfi exercice:2022
+p181-t462	9	*			etape:plf exercice:2023
+p181-t462	0	2	0		
+p181-t462	0	3	1406486		
+p181-t462	0	4	488977916		
+p181-t462	0	5	490384402		
+p181-t462	1	2	0		
+p181-t462	1	3	1406486		
+p181-t462	1	4	521345916		
+p181-t462	1	5	522752402		
+p181-t462	2	2	0		
+p181-t462	2	3	31226490		
+p181-t462	2	4	2497975		
+p181-t462	2	5	33724465		
+p181-t462	3	2	0		
+p181-t462	3	3	38926490		
+p181-t462	3	4	1990597		
+p181-t462	3	5	40917087		
+p181-t462	4	2	18871649		
+p181-t462	4	3	0		
+p181-t462	4	4	0		
+p181-t462	4	5	18871649		
+p181-t462	5	2	18871649		
+p181-t462	5	3	0		
+p181-t462	5	4	0		
+p181-t462	5	5	18871649		
+p181-t462	6	2	0		
+p181-t462	6	3	0		
+p181-t462	6	4	15000000		
+p181-t462	6	5	15000000		
+p181-t462	7	2	0		
+p181-t462	7	3	0		
+p181-t462	7	4	15000000		
+p181-t462	7	5	15000000		
+p181-t462	8	2	18871649		
+p181-t462	8	3	32632976		
+p181-t462	8	4	506475891		
+p181-t462	8	5	557980516		
+p181-t462	9	2	18871649		
+p181-t462	9	3	40332976		
+p181-t462	9	4	538336513		
+p181-t462	9	5	597541138		
+p187-t260	*	*			budget:budget-general etape:plf exercice:2023 mission:cohesion-des-territoires programme:p147 unite:euro
+p187-t260	*	1			grandeur:ae titre:t2
+p187-t260	*	2			grandeur:ae titre:hors-t2
+p187-t260	*	3			grandeur:ae
+p187-t260	*	4			grandeur:cp titre:t2
+p187-t260	*	5			grandeur:cp titre:hors-t2
+p187-t260	*	6			grandeur:cp
+p187-t260	0	*			action:p147-01
+p187-t260	1	*			action:p147-02
+p187-t260	2	*			action:p147-03
+p187-t260	3	*			action:p147-04
+p187-t260	0	1	0		
+p187-t260	0	2	522752402		
+p187-t260	0	3	522752402		
+p187-t260	0	4	0		
+p187-t260	0	5	522752402		
+p187-t260	0	6	522752402		
+p187-t260	1	1	0		
+p187-t260	1	2	40917087		
+p187-t260	1	3	40917087		
+p187-t260	1	4	0		
+p187-t260	1	5	40917087		
+p187-t260	1	6	40917087		
+p187-t260	2	1	18871649		
+p187-t260	2	2	0		
+p187-t260	2	3	18871649		
+p187-t260	2	4	18871649		
+p187-t260	2	5	0		
+p187-t260	2	6	18871649		
+p187-t260	3	1	0		
+p187-t260	3	2	15000000		
+p187-t260	3	3	15000000		
+p187-t260	3	4	0		
+p187-t260	3	5	15000000		
+p187-t260	3	6	15000000		
+p187-t260	4	1	18871649		
+p187-t260	4	2	578669489		
+p187-t260	4	3	597541138		
+p187-t260	4	4	18871649		
+p187-t260	4	5	578669489		
+p187-t260	4	6	597541138		
+p212-t263	*	*			budget:budget-general grandeur:ae mission:cohesion-des-territoires programme:p162 unite:euro
+p212-t263	*	2			titre:t3
+p212-t263	*	3			titre:t6
+p212-t263	*	4			titre:t5
+p212-t263	0	*			action:p162-02 etape:lfi exercice:2022
+p212-t263	1	*			action:p162-02 etape:plf exercice:2023
+p212-t263	2	*			action:p162-04 etape:lfi exercice:2022
+p212-t263	3	*			action:p162-04 etape:plf exercice:2023
+p212-t263	4	*			action:p162-08 etape:lfi exercice:2022
+p212-t263	5	*			action:p162-08 etape:plf exercice:2023
+p212-t263	6	*			action:p162-09 etape:lfi exercice:2022
+p212-t263	7	*			action:p162-09 etape:plf exercice:2023
+p212-t263	8	*			action:p162-10 etape:lfi exercice:2022
+p212-t263	9	*			action:p162-10 etape:plf exercice:2023
+p212-t263	10	*			action:p162-11 etape:lfi exercice:2022
+p212-t263	11	*			action:p162-11 etape:plf exercice:2023
+p212-t263	12	*			action:p162-12 etape:lfi exercice:2022
+p212-t263	13	*			action:p162-12 etape:plf exercice:2023
+p212-t263	14	*			action:p162-13 etape:lfi exercice:2022
+p212-t263	15	*			action:p162-13 etape:plf exercice:2023
+p212-t263	16	*			etape:lfi exercice:2022
+p212-t263	17	*			etape:plf exercice:2023
+p212-t263	0	2	975000		
+p212-t263	0	3	992481		
+p212-t263	0	4	0		
+p212-t263	0	5	1967481		
+p212-t263	1	2	1482356		
+p212-t263	1	3	485125		
+p212-t263	1	4	0		
+p212-t263	1	5	1967481		
+p212-t263	2	2	0		
+p212-t263	2	3	72997894		
+p212-t263	2	4	0		
+p212-t263	2	5	72997894		
+p212-t263	3	2	0		
+p212-t263	3	3	50000000		
+p212-t263	3	4	0		
+p212-t263	3	5	50000000		
+p212-t263	4	2	2942355		
+p212-t263	4	3	1350000		
+p212-t263	4	4	0		
+p212-t263	4	5	4292355		
+p212-t263	5	2	2132940		
+p212-t263	5	3	2317060		
+p212-t263	5	4	0		
+p212-t263	5	5	4450000		
+p212-t263	6	2	350000		
+p212-t263	6	3	5567993		
+p212-t263	6	4	0		
+p212-t263	6	5	5917993		
+p212-t263	7	2	700000		
+p212-t263	7	3	9300000		
+p212-t263	7	4	0		
+p212-t263	7	5	10000000		
+p212-t263	8	2	448393		
+p212-t263	8	3	7702471		
+p212-t263	8	4	3764466		
+p212-t263	8	5	11915330		
+p212-t263	9	2	222988		
+p212-t263	9	3	9077115		
+p212-t263	9	4	2815227		
+p212-t263	9	5	12115330		
+p212-t263	10	2	0		
+p212-t263	10	3	59491		
+p212-t263	10	4	0		
+p212-t263	10	5	59491		
+p212-t263	11	2	0		
+p212-t263	11	3	59491		
+p212-t263	11	4	0		
+p212-t263	11	5	59491		
+p212-t263	12	2	0		
+p212-t263	12	3	1270091		
+p212-t263	12	4	0		
+p212-t263	12	5	1270091		
+p212-t263	13	2	0		
+p212-t263	13	3	2158091		
+p212-t263	13	4	0		
+p212-t263	13	5	2158091		
+p212-t263	14	2	0		
+p212-t263	14	3	0		
+p212-t263	14	4	0		
+p212-t263	14	5	0		
+p212-t263	15	2	0		
+p212-t263	15	3	5070000		
+p212-t263	15	4	0		
+p212-t263	15	5	5070000		
+p212-t263	16	2	4715748		
+p212-t263	16	3	89940421		
+p212-t263	16	4	3764466		
+p212-t263	16	5	98420635		
+p212-t263	17	2	4538284		
+p212-t263	17	3	78466882		
+p212-t263	17	4	2815227		
+p212-t263	17	5	85820393		
+p212-t548	*	*			budget:budget-general grandeur:cp mission:cohesion-des-territoires programme:p162 unite:euro
+p212-t548	*	2			titre:t3
+p212-t548	*	3			titre:t6
+p212-t548	*	4			titre:t5
+p212-t548	0	*			action:p162-02 etape:lfi exercice:2022
+p212-t548	1	*			action:p162-02 etape:plf exercice:2023
+p212-t548	2	*			action:p162-04 etape:lfi exercice:2022
+p212-t548	3	*			action:p162-04 etape:plf exercice:2023
+p212-t548	4	*			action:p162-08 etape:lfi exercice:2022
+p212-t548	5	*			action:p162-08 etape:plf exercice:2023
+p212-t548	6	*			action:p162-09 etape:lfi exercice:2022
+p212-t548	7	*			action:p162-09 etape:plf exercice:2023
+p212-t548	8	*			action:p162-10 etape:lfi exercice:2022
+p212-t548	9	*			action:p162-10 etape:plf exercice:2023
+p212-t548	10	*			action:p162-11 etape:lfi exercice:2022
+p212-t548	11	*			action:p162-11 etape:plf exercice:2023
+p212-t548	12	*			action:p162-12 etape:lfi exercice:2022
+p212-t548	13	*			action:p162-12 etape:plf exercice:2023
+p212-t548	14	*			action:p162-13 etape:lfi exercice:2022
+p212-t548	15	*			action:p162-13 etape:plf exercice:2023
+p212-t548	16	*			etape:lfi exercice:2022
+p212-t548	17	*			etape:plf exercice:2023
+p212-t548	0	2	993485		
+p212-t548	0	3	971004		
+p212-t548	0	4	0		
+p212-t548	0	5	1964489		
+p212-t548	1	2	1167967		
+p212-t548	1	3	796522		
+p212-t548	1	4	0		
+p212-t548	1	5	1964489		
+p212-t548	2	2	0		
+p212-t548	2	3	67684844		
+p212-t548	2	4	0		
+p212-t548	2	5	67684844		
+p212-t548	3	2	0		
+p212-t548	3	3	30652138		
+p212-t548	3	4	0		
+p212-t548	3	5	30652138		
+p212-t548	4	2	2881305		
+p212-t548	4	3	1416345		
+p212-t548	4	4	0		
+p212-t548	4	5	4297650		
+p212-t548	5	2	2399540		
+p212-t548	5	3	2050460		
+p212-t548	5	4	0		
+p212-t548	5	5	4450000		
+p212-t548	6	2	200000		
+p212-t548	6	3	4226794		
+p212-t548	6	4	0		
+p212-t548	6	5	4426794		
+p212-t548	7	2	200000		
+p212-t548	7	3	4226794		
+p212-t548	7	4	0		
+p212-t548	7	5	4426794		
+p212-t548	8	2	127297		
+p212-t548	8	3	10940349		
+p212-t548	8	4	879372		
+p212-t548	8	5	11947018		
+p212-t548	9	2	449586		
+p212-t548	9	3	7922955		
+p212-t548	9	4	3774477		
+p212-t548	9	5	12147018		
+p212-t548	10	2	0		
+p212-t548	10	3	693403		
+p212-t548	10	4	0		
+p212-t548	10	5	693403		
+p212-t548	11	2	0		
+p212-t548	11	3	693403		
+p212-t548	11	4	0		
+p212-t548	11	5	693403		
+p212-t548	12	2	0		
+p212-t548	12	3	1270025		
+p212-t548	12	4	0		
+p212-t548	12	5	1270025		
+p212-t548	13	2	0		
+p212-t548	13	3	2158025		
+p212-t548	13	4	0		
+p212-t548	13	5	2158025		
+p212-t548	14	2	0		
+p212-t548	14	3	0		
+p212-t548	14	4	0		
+p212-t548	14	5	0		
+p212-t548	15	2	0		
+p212-t548	15	3	5070000		
+p212-t548	15	4	0		
+p212-t548	15	5	5070000		
+p212-t548	16	2	4202087		
+p212-t548	16	3	87202764		
+p212-t548	16	4	879372		
+p212-t548	16	5	92284223		
+p212-t548	17	2	4217093		
+p212-t548	17	3	53570297		
+p212-t548	17	4	3774477		
+p212-t548	17	5	61561867		
+p214-t258	*	*			budget:budget-general etape:plf exercice:2023 mission:cohesion-des-territoires programme:p162 unite:euro
+p214-t258	*	1			grandeur:ae titre:t2
+p214-t258	*	2			grandeur:ae titre:hors-t2
+p214-t258	*	3			grandeur:ae
+p214-t258	*	4			grandeur:cp titre:t2
+p214-t258	*	5			grandeur:cp titre:hors-t2
+p214-t258	*	6			grandeur:cp
+p214-t258	0	*			action:p162-02
+p214-t258	1	*			action:p162-04
+p214-t258	2	*			action:p162-08
+p214-t258	3	*			action:p162-09
+p214-t258	4	*			action:p162-10
+p214-t258	5	*			action:p162-11
+p214-t258	6	*			action:p162-12
+p214-t258	7	*			action:p162-13
+p214-t258	0	1	0		
+p214-t258	0	2	1967481		
+p214-t258	0	3	1967481		
+p214-t258	0	4	0		
+p214-t258	0	5	1964489		
+p214-t258	0	6	1964489		
+p214-t258	1	1	0		
+p214-t258	1	2	50000000		
+p214-t258	1	3	50000000		
+p214-t258	1	4	0		
+p214-t258	1	5	30652138		
+p214-t258	1	6	30652138		
+p214-t258	2	1	0		
+p214-t258	2	2	4450000		
+p214-t258	2	3	4450000		
+p214-t258	2	4	0		
+p214-t258	2	5	4450000		
+p214-t258	2	6	4450000		
+p214-t258	3	1	0		
+p214-t258	3	2	10000000		
+p214-t258	3	3	10000000		
+p214-t258	3	4	0		
+p214-t258	3	5	4426794		
+p214-t258	3	6	4426794		
+p214-t258	4	1	0		
+p214-t258	4	2	12115330		
+p214-t258	4	3	12115330		
+p214-t258	4	4	0		
+p214-t258	4	5	12147018		
+p214-t258	4	6	12147018		
+p214-t258	5	1	0		
+p214-t258	5	2	59491		
+p214-t258	5	3	59491		
+p214-t258	5	4	0		
+p214-t258	5	5	693403		
+p214-t258	5	6	693403		
+p214-t258	6	1	0		
+p214-t258	6	2	2158091		
+p214-t258	6	3	2158091		
+p214-t258	6	4	0		
+p214-t258	6	5	2158025		
+p214-t258	6	6	2158025		
+p214-t258	7	1	0		
+p214-t258	7	2	5070000		
+p214-t258	7	3	5070000		
+p214-t258	7	4	0		
+p214-t258	7	5	5070000		
+p214-t258	7	6	5070000		
+p214-t258	8	1	0		
+p214-t258	8	2	85820393		
+p214-t258	8	3	85820393		
+p214-t258	8	4	0		
+p214-t258	8	5	61561867		
+p214-t258	8	6	61561867		
