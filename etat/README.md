@@ -12,9 +12,10 @@ Une contradiction nomme ses `tableaux` (`plf-2026-vm-t1#p028-t129`) et s'écrit 
 
 ## La règle
 
-Une anomalie connue est acceptable ; en introduire une sans le voir ne l'est pas. Le diff de `etat/` montre ce
-qu'une *pull request* ajoute et règle : une anomalie nouvelle se règle avant la fusion, ou la PR dit pourquoi on la
-garde. Ce qu'un détecteur voit se suit ici ; les *issues* servent à ce qu'aucun ne voit.
+Une anomalie nouvelle est utile : elle montre un problème du Markdown, du schéma, des tags ou de la source. **On
+ne retire jamais un point pour la faire disparaître** (`docs/points.md`, section 4), et le nombre d'anomalies n'est
+pas un score à faire baisser. Le diff de `etat/` montre ce qu'une *pull request* ajoute et règle ; la PR dit d'où
+viennent les anomalies nouvelles. Elles n'empêchent pas la fusion. Ce qu'un détecteur voit se suit ici ; les *issues* servent à ce qu'aucun ne voit.
 
 Un détecteur n'entre qu'après 50 anomalies tirées au hasard et vérifiées contre la source, sans faux positif.
 

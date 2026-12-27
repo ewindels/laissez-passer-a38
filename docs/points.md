@@ -5,6 +5,9 @@
 
 ## 1. Principe
 
+- **On n'écarte ni ne retire jamais un point parce qu'il gêne.** Si la source imprime la valeur, le point entre,
+  même s'il provoque une anomalie : elle montre un problème dans le Markdown, le schéma, les tags ou la source, et
+  c'est ce problème qu'on règle. Voir la section 4.
 - **Un document = un fichier `.tsv`, et il fait foi.** Comme pour le Markdown, les points d'un document
   s'extraient une fois, puis s'améliorent par *pull request* ou par script de migration. On ne les regénère
   jamais aveuglément depuis le code d'extraction.
@@ -105,3 +108,32 @@ Pour chaque fichier de `points/` :
 
 Les anomalies de fond (`hors-vocabulaire`, `cellules-indiscernables`, `contradiction`, `somme-des-actions`)
 continuent d'être suivies dans `etat/`.
+
+## 4. Ne jamais écarter un point
+
+Une anomalie est une bonne nouvelle : elle signale un problème qu'on ne voyait pas. Retirer le point qui la
+provoque efface le signal et laisse le problème.
+
+**Ne sont jamais des raisons d'écarter ou de retirer un point :**
+
+- il en contredit un autre (un PAP qui redonne la loi de finances de l'année d'avant avec d'autres programmes) ;
+- il répète une valeur déjà taggée, ou la donne en moins précis ;
+- la somme de son tableau est fausse ;
+- un de ses tags n'est pas au vocabulaire, ou ses tags ne le distinguent pas d'un autre point ;
+- il semble inutile. Choisir entre deux valeurs revient à celui qui s'en sert, pas au corpus.
+
+**Que faire de l'anomalie ?** On fige le point, puis on cherche la cause :
+
+| Cause | Correction |
+| --- | --- |
+| Le Markdown transcrit mal la page | Corriger le document, puis le point |
+| Il manque un tag ou une valeur au vocabulaire | L'ajouter, et tagger les points concernés |
+| La source se trompe, c'est sûr | Un `errata` dans l'en-tête du document |
+| La source dit vraiment les deux | Rien : les deux points restent, et l'anomalie aussi, tant qu'aucun tag ne les distingue |
+| Le détecteur se trompe | Resserrer le détecteur |
+
+Une cause qu'on ne règle pas tout de suite laisse l'anomalie dans `etat/`.
+
+**Un point ne se retire que s'il est faux** : sa cellule n'est pas la valeur que disent ses tags (ligne mal lue,
+mauvaise année). On le corrige si on peut. Quand on ne sait pas lire ce que dit une cellule, on ne devine pas ses
+tags : on corrige le tableau, ou on ouvre une *issue*. La *pull request* nomme chaque point retiré et sa raison.
