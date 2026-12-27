@@ -1,8 +1,8 @@
 tableau	rangee	colonne	valeur	facteur	tags
 p011-t249	*	*			budget:budget-general mission:direction-de-l-action-du-gouvernement unite:euro
-p011-t249	*	1			etape:lfi exercice:2019 grandeur:ae
+p011-t249	*	1			etape:lfi exercice:2019 grandeur:ae maquette:2020
 p011-t249	*	2			etape:plf exercice:2020 grandeur:ae
-p011-t249	*	4			etape:lfi exercice:2019 grandeur:cp
+p011-t249	*	4			etape:lfi exercice:2019 grandeur:cp maquette:2020
 p011-t249	*	5			etape:plf exercice:2020 grandeur:cp
 p011-t249	0	*			programme:p129
 p011-t249	1	*			action:p129-01 programme:p129
@@ -124,9 +124,9 @@ p011-t249	23	2	813590789
 p011-t249	23	4	1326037346		
 p011-t249	23	5	793651221		
 p013-t249	*	*			budget:budget-general mission:direction-de-l-action-du-gouvernement unite:euro
-p013-t249	18	1	1431529153		etape:lfi exercice:2019 grandeur:ae
+p013-t249	18	1	1431529153		etape:lfi exercice:2019 grandeur:ae maquette:2020
 p013-t249	18	2	813590789		etape:plf exercice:2020 grandeur:ae
-p013-t249	18	4	1326037346		etape:lfi exercice:2019 grandeur:cp
+p013-t249	18	4	1326037346		etape:lfi exercice:2019 grandeur:cp maquette:2020
 p013-t249	18	5	793651221		etape:plf exercice:2020 grandeur:cp
 p041-t262	*	*			budget:budget-general etape:plf exercice:2020 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p129 unite:euro
 p041-t262	*	1			titre:t2
@@ -264,7 +264,7 @@ p041-t522	8	3	117730508
 p041-t522	8	4	45994105		
 p041-t522	8	5	2882425		
 p041-t522	8	6	692565556		
-p042-t263	*	*			budget:budget-general etape:lfi exercice:2019 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p129 unite:euro
+p042-t263	*	*			budget:budget-general etape:lfi exercice:2019 grandeur:ae maquette:2020 mission:direction-de-l-action-du-gouvernement programme:p129 unite:euro
 p042-t263	*	1			titre:t2
 p042-t263	*	2			titre:t3
 p042-t263	*	3			titre:t5
@@ -332,7 +332,7 @@ p042-t263	8	3	109541187
 p042-t263	8	4	46676820		
 p042-t263	8	5	2804603		
 p042-t263	8	6	682510075		
-p042-t522	*	*			budget:budget-general etape:lfi exercice:2019 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p129 unite:euro
+p042-t522	*	*			budget:budget-general etape:lfi exercice:2019 grandeur:cp maquette:2020 mission:direction-de-l-action-du-gouvernement programme:p129 unite:euro
 p042-t522	*	1			titre:t2
 p042-t522	*	2			titre:t3
 p042-t522	*	3			titre:t5
@@ -597,7 +597,7 @@ p128-t532	9	2	14885945
 p128-t532	9	3	150000		
 p128-t532	9	4	37644123		
 p128-t532	9	5	101085665		
-p129-t263	*	*			budget:budget-general etape:lfi exercice:2019 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p308 unite:euro
+p129-t263	*	*			budget:budget-general etape:lfi exercice:2019 grandeur:ae maquette:2020 mission:direction-de-l-action-du-gouvernement programme:p308 unite:euro
 p129-t263	*	1			titre:t2
 p129-t263	*	2			titre:t3
 p129-t263	*	3			titre:t5
@@ -661,7 +661,7 @@ p129-t263	9	2	13504756
 p129-t263	9	3	138000		
 p129-t263	9	4	37515931		
 p129-t263	9	5	97085917		
-p129-t532	*	*			budget:budget-general etape:lfi exercice:2019 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p308 unite:euro
+p129-t532	*	*			budget:budget-general etape:lfi exercice:2019 grandeur:cp maquette:2020 mission:direction-de-l-action-du-gouvernement programme:p308 unite:euro
 p129-t532	*	1			titre:t2
 p129-t532	*	2			titre:t3
 p129-t532	*	3			titre:t5

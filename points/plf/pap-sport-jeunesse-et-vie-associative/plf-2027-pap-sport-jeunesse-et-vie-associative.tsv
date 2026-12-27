@@ -2,30 +2,30 @@ tableau	rangee	colonne	valeur	facteur	tags
 p014-t193	*	*			budget:budget-general mission:sport-jeunesse-et-vie-associative unite:euro
 p014-t193	*	2			grandeur:ae
 p014-t193	*	5			grandeur:cp
-p014-t193	0	*			etape:lfi exercice:2026 programme:p219
+p014-t193	0	*			etape:lfi exercice:2026 maquette:2027 programme:p219
 p014-t193	1	*			etape:plf exercice:2027 programme:p219
-p014-t193	2	*			action:p219-01 etape:lfi exercice:2026 programme:p219
+p014-t193	2	*			action:p219-01 etape:lfi exercice:2026 maquette:2027 programme:p219
 p014-t193	3	*			action:p219-01 etape:plf exercice:2027 programme:p219
-p014-t193	4	*			action:p219-02 etape:lfi exercice:2026 programme:p219
+p014-t193	4	*			action:p219-02 etape:lfi exercice:2026 maquette:2027 programme:p219
 p014-t193	5	*			action:p219-02 etape:plf exercice:2027 programme:p219
-p014-t193	6	*			action:p219-03 etape:lfi exercice:2026 programme:p219
+p014-t193	6	*			action:p219-03 etape:lfi exercice:2026 maquette:2027 programme:p219
 p014-t193	7	*			action:p219-03 etape:plf exercice:2027 programme:p219
-p014-t193	8	*			action:p219-04 etape:lfi exercice:2026 programme:p219
+p014-t193	8	*			action:p219-04 etape:lfi exercice:2026 maquette:2027 programme:p219
 p014-t193	9	*			action:p219-04 etape:plf exercice:2027 programme:p219
-p014-t193	10	*			etape:lfi exercice:2026 programme:p163
+p014-t193	10	*			etape:lfi exercice:2026 maquette:2027 programme:p163
 p014-t193	11	*			etape:plf exercice:2027 programme:p163
-p014-t193	12	*			action:p163-01 etape:lfi exercice:2026 programme:p163
+p014-t193	12	*			action:p163-01 etape:lfi exercice:2026 maquette:2027 programme:p163
 p014-t193	13	*			action:p163-01 etape:plf exercice:2027 programme:p163
-p014-t193	14	*			action:p163-02 etape:lfi exercice:2026 programme:p163
+p014-t193	14	*			action:p163-02 etape:lfi exercice:2026 maquette:2027 programme:p163
 p014-t193	15	*			action:p163-02 etape:plf exercice:2027 programme:p163
-p014-t193	16	*			action:p163-04 etape:lfi exercice:2026 programme:p163
+p014-t193	16	*			action:p163-04 etape:lfi exercice:2026 maquette:2027 programme:p163
 p014-t193	17	*			action:p163-04 etape:plf exercice:2027 programme:p163
-p014-t193	18	*			etape:lfi exercice:2026 programme:p385
+p014-t193	18	*			etape:lfi exercice:2026 maquette:2027 programme:p385
 p014-t193	19	*			etape:plf exercice:2027 programme:p385
-p014-t193	20	*			action:p385-01 etape:lfi exercice:2026 programme:p385
+p014-t193	20	*			action:p385-01 etape:lfi exercice:2026 maquette:2027 programme:p385
 p014-t193	21	*			action:p385-01 etape:plf exercice:2027 programme:p385
-p014-t193	22	*			action:p385-02 etape:lfi exercice:2026 programme:p385
-p014-t193	24	*			etape:lfi exercice:2026
+p014-t193	22	*			action:p385-02 etape:lfi exercice:2026 maquette:2027 programme:p385
+p014-t193	24	*			etape:lfi exercice:2026 maquette:2027
 p014-t193	25	*			etape:plf exercice:2027
 p014-t193	0	2	561761194		
 p014-t193	0	5	548252527		
@@ -83,15 +83,15 @@ p035-t266	*	2			titre:t2
 p035-t266	*	3			titre:t3
 p035-t266	*	4			titre:t5
 p035-t266	*	5			titre:t6
-p035-t266	0	*			action:p219-01 etape:lfi exercice:2026
+p035-t266	0	*			action:p219-01 etape:lfi exercice:2026 maquette:2027
 p035-t266	1	*			action:p219-01 etape:plf exercice:2027
-p035-t266	2	*			action:p219-02 etape:lfi exercice:2026
+p035-t266	2	*			action:p219-02 etape:lfi exercice:2026 maquette:2027
 p035-t266	3	*			action:p219-02 etape:plf exercice:2027
-p035-t266	4	*			action:p219-03 etape:lfi exercice:2026
+p035-t266	4	*			action:p219-03 etape:lfi exercice:2026 maquette:2027
 p035-t266	5	*			action:p219-03 etape:plf exercice:2027
-p035-t266	6	*			action:p219-04 etape:lfi exercice:2026
+p035-t266	6	*			action:p219-04 etape:lfi exercice:2026 maquette:2027
 p035-t266	7	*			action:p219-04 etape:plf exercice:2027
-p035-t266	8	*			etape:lfi exercice:2026
+p035-t266	8	*			etape:lfi exercice:2026 maquette:2027
 p035-t266	9	*			etape:plf exercice:2027
 p035-t266	0	2	39925308		
 p035-t266	0	3	9826327		
@@ -148,15 +148,15 @@ p035-t463	*	2			titre:t2
 p035-t463	*	3			titre:t3
 p035-t463	*	4			titre:t5
 p035-t463	*	5			titre:t6
-p035-t463	0	*			action:p219-01 etape:lfi exercice:2026
+p035-t463	0	*			action:p219-01 etape:lfi exercice:2026 maquette:2027
 p035-t463	1	*			action:p219-01 etape:plf exercice:2027
-p035-t463	2	*			action:p219-02 etape:lfi exercice:2026
+p035-t463	2	*			action:p219-02 etape:lfi exercice:2026 maquette:2027
 p035-t463	3	*			action:p219-02 etape:plf exercice:2027
-p035-t463	4	*			action:p219-03 etape:lfi exercice:2026
+p035-t463	4	*			action:p219-03 etape:lfi exercice:2026 maquette:2027
 p035-t463	5	*			action:p219-03 etape:plf exercice:2027
-p035-t463	6	*			action:p219-04 etape:lfi exercice:2026
+p035-t463	6	*			action:p219-04 etape:lfi exercice:2026 maquette:2027
 p035-t463	7	*			action:p219-04 etape:plf exercice:2027
-p035-t463	8	*			etape:lfi exercice:2026
+p035-t463	8	*			etape:lfi exercice:2026 maquette:2027
 p035-t463	9	*			etape:plf exercice:2027
 p035-t463	0	2	39925308		
 p035-t463	0	3	9926327		
@@ -252,13 +252,13 @@ p041-t254	4	6	500807155
 p085-t266	*	*			budget:budget-general grandeur:ae mission:sport-jeunesse-et-vie-associative programme:p163 unite:euro
 p085-t266	*	2			titre:t3
 p085-t266	*	3			titre:t6
-p085-t266	0	*			action:p163-01 etape:lfi exercice:2026
+p085-t266	0	*			action:p163-01 etape:lfi exercice:2026 maquette:2027
 p085-t266	1	*			action:p163-01 etape:plf exercice:2027
-p085-t266	2	*			action:p163-02 etape:lfi exercice:2026
+p085-t266	2	*			action:p163-02 etape:lfi exercice:2026 maquette:2027
 p085-t266	3	*			action:p163-02 etape:plf exercice:2027
-p085-t266	4	*			action:p163-04 etape:lfi exercice:2026
+p085-t266	4	*			action:p163-04 etape:lfi exercice:2026 maquette:2027
 p085-t266	5	*			action:p163-04 etape:plf exercice:2027
-p085-t266	6	*			etape:lfi exercice:2026
+p085-t266	6	*			etape:lfi exercice:2026 maquette:2027
 p085-t266	7	*			etape:plf exercice:2027
 p085-t266	0	2	3983462		
 p085-t266	0	3	39269133		
@@ -287,13 +287,13 @@ p085-t266	7	4	637938336
 p085-t441	*	*			budget:budget-general grandeur:cp mission:sport-jeunesse-et-vie-associative programme:p163 unite:euro
 p085-t441	*	2			titre:t3
 p085-t441	*	3			titre:t6
-p085-t441	0	*			action:p163-01 etape:lfi exercice:2026
+p085-t441	0	*			action:p163-01 etape:lfi exercice:2026 maquette:2027
 p085-t441	1	*			action:p163-01 etape:plf exercice:2027
-p085-t441	2	*			action:p163-02 etape:lfi exercice:2026
+p085-t441	2	*			action:p163-02 etape:lfi exercice:2026 maquette:2027
 p085-t441	3	*			action:p163-02 etape:plf exercice:2027
-p085-t441	4	*			action:p163-04 etape:lfi exercice:2026
+p085-t441	4	*			action:p163-04 etape:lfi exercice:2026 maquette:2027
 p085-t441	5	*			action:p163-04 etape:plf exercice:2027
-p085-t441	6	*			etape:lfi exercice:2026
+p085-t441	6	*			etape:lfi exercice:2026 maquette:2027
 p085-t441	7	*			etape:plf exercice:2027
 p085-t441	0	2	3983462		
 p085-t441	0	3	39269133		
@@ -364,11 +364,11 @@ p116-t266	*	*			budget:budget-general grandeur:ae mission:sport-jeunesse-et-vie-
 p116-t266	*	2			titre:t3
 p116-t266	*	3			titre:t5
 p116-t266	*	4			titre:t6
-p116-t266	0	*			action:p385-01 etape:lfi exercice:2026
+p116-t266	0	*			action:p385-01 etape:lfi exercice:2026 maquette:2027
 p116-t266	1	*			action:p385-01 etape:plf exercice:2027
-p116-t266	2	*			action:p385-02 etape:lfi exercice:2026
+p116-t266	2	*			action:p385-02 etape:lfi exercice:2026 maquette:2027
 p116-t266	3	*			action:p385-02 etape:plf exercice:2027
-p116-t266	4	*			etape:lfi exercice:2026
+p116-t266	4	*			etape:lfi exercice:2026 maquette:2027
 p116-t266	5	*			etape:plf exercice:2027
 p116-t266	0	2	30000000		
 p116-t266	0	3	27571966		
@@ -398,11 +398,11 @@ p116-t420	*	*			budget:budget-general grandeur:cp mission:sport-jeunesse-et-vie-
 p116-t420	*	2			titre:t3
 p116-t420	*	3			titre:t5
 p116-t420	*	4			titre:t6
-p116-t420	0	*			action:p385-01 etape:lfi exercice:2026
+p116-t420	0	*			action:p385-01 etape:lfi exercice:2026 maquette:2027
 p116-t420	1	*			action:p385-01 etape:plf exercice:2027
-p116-t420	2	*			action:p385-02 etape:lfi exercice:2026
+p116-t420	2	*			action:p385-02 etape:lfi exercice:2026 maquette:2027
 p116-t420	3	*			action:p385-02 etape:plf exercice:2027
-p116-t420	4	*			etape:lfi exercice:2026
+p116-t420	4	*			etape:lfi exercice:2026 maquette:2027
 p116-t420	5	*			etape:plf exercice:2027
 p116-t420	0	2	30000000		
 p116-t420	0	3	16113212		

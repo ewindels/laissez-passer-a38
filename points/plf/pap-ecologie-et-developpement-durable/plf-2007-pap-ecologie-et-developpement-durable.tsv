@@ -1,8 +1,8 @@
 tableau	rangee	colonne	valeur	facteur	tags
 p009-t170	*	*			budget:budget-general mission:ecologie-et-developpement-durable unite:euro
-p009-t170	*	2			etape:lfi exercice:2006 grandeur:ae
+p009-t170	*	2			etape:lfi exercice:2006 grandeur:ae maquette:2007
 p009-t170	*	3			etape:plf exercice:2007 grandeur:ae
-p009-t170	*	5			etape:lfi exercice:2006 grandeur:cp
+p009-t170	*	5			etape:lfi exercice:2006 grandeur:cp maquette:2007
 p009-t170	*	6			etape:plf exercice:2007 grandeur:cp
 p009-t170	0	*			programme:p181
 p009-t170	1	*			action:p181-01 programme:p181
@@ -108,9 +108,9 @@ p009-t170	20	3	1933874
 p009-t170	20	5	1921107		
 p009-t170	20	6	1933874		
 p010-t170	*	*			budget:budget-general mission:ecologie-et-developpement-durable unite:euro
-p010-t170	14	1	631999211		etape:lfi exercice:2006 grandeur:ae
+p010-t170	14	1	631999211		etape:lfi exercice:2006 grandeur:ae maquette:2007
 p010-t170	14	2	698090503		etape:plf exercice:2007 grandeur:ae
-p010-t170	14	4	614620007		etape:lfi exercice:2006 grandeur:cp
+p010-t170	14	4	614620007		etape:lfi exercice:2006 grandeur:cp maquette:2007
 p010-t170	14	5	637043003		etape:plf exercice:2007 grandeur:cp
 p016-t255	*	*			budget:budget-general etape:plf exercice:2007 grandeur:ae mission:ecologie-et-developpement-durable programme:p181 unite:euro
 p016-t255	*	2			titre:t3
@@ -174,7 +174,7 @@ p016-t452	5	2	86859333
 p016-t452	5	3	16625042		
 p016-t452	5	4	29957065		
 p016-t452	5	5	133441440		
-p017-t255	*	*			budget:budget-general etape:lfi exercice:2006 grandeur:ae mission:ecologie-et-developpement-durable programme:p181 unite:euro
+p017-t255	*	*			budget:budget-general etape:lfi exercice:2006 grandeur:ae maquette:2007 mission:ecologie-et-developpement-durable programme:p181 unite:euro
 p017-t255	*	2			titre:t3
 p017-t255	*	3			titre:t5
 p017-t255	*	4			titre:t6
@@ -210,7 +210,7 @@ p017-t255	6	2	103909531
 p017-t255	6	3	27148487		
 p017-t255	6	4	46162479		
 p017-t255	6	5	177220497		
-p017-t472	*	*			budget:budget-general etape:lfi exercice:2006 grandeur:cp mission:ecologie-et-developpement-durable programme:p181 unite:euro
+p017-t472	*	*			budget:budget-general etape:lfi exercice:2006 grandeur:cp maquette:2007 mission:ecologie-et-developpement-durable programme:p181 unite:euro
 p017-t472	*	2			titre:t3
 p017-t472	*	3			titre:t5
 p017-t472	*	4			titre:t6
@@ -352,7 +352,7 @@ p074-t463	4	2	121588500
 p074-t463	4	3	600000		
 p074-t463	4	4	65536800		
 p074-t463	4	5	187725300		
-p075-t255	*	*			budget:budget-general etape:lfi exercice:2006 grandeur:ae mission:ecologie-et-developpement-durable programme:p153 unite:euro
+p075-t255	*	*			budget:budget-general etape:lfi exercice:2006 grandeur:ae maquette:2007 mission:ecologie-et-developpement-durable programme:p153 unite:euro
 p075-t255	*	2			titre:t3
 p075-t255	*	3			titre:t5
 p075-t255	*	4			titre:t6
@@ -378,7 +378,7 @@ p075-t255	4	2	104142453
 p075-t255	4	3	2457000		
 p075-t255	4	4	60803981		
 p075-t255	4	5	167403434		
-p075-t463	*	*			budget:budget-general etape:lfi exercice:2006 grandeur:cp mission:ecologie-et-developpement-durable programme:p153 unite:euro
+p075-t463	*	*			budget:budget-general etape:lfi exercice:2006 grandeur:cp maquette:2007 mission:ecologie-et-developpement-durable programme:p153 unite:euro
 p075-t463	*	2			titre:t3
 p075-t463	*	3			titre:t5
 p075-t463	*	4			titre:t6
@@ -534,7 +534,7 @@ p126-t490	8	3	72610920
 p126-t490	8	4	5829534		
 p126-t490	8	5	10388809		
 p126-t490	8	6	315876263		
-p127-t255	*	*			budget:budget-general etape:lfi exercice:2006 grandeur:ae mission:ecologie-et-developpement-durable programme:p211 unite:euro
+p127-t255	*	*			budget:budget-general etape:lfi exercice:2006 grandeur:ae maquette:2007 mission:ecologie-et-developpement-durable programme:p211 unite:euro
 p127-t255	*	2			titre:t2
 p127-t255	*	3			titre:t3
 p127-t255	*	4			titre:t5
@@ -577,7 +577,7 @@ p127-t255	8	3	47429773
 p127-t255	8	4	5033625		
 p127-t255	8	5	10872232		
 p127-t255	8	6	287375280		
-p127-t489	*	*			budget:budget-general etape:lfi exercice:2006 grandeur:cp mission:ecologie-et-developpement-durable programme:p211 unite:euro
+p127-t489	*	*			budget:budget-general etape:lfi exercice:2006 grandeur:cp maquette:2007 mission:ecologie-et-developpement-durable programme:p211 unite:euro
 p127-t489	*	2			titre:t2
 p127-t489	*	3			titre:t3
 p127-t489	*	4			titre:t5

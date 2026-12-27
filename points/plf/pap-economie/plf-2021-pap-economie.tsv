@@ -1,8 +1,8 @@
 tableau	rangee	colonne	valeur	facteur	tags
 p014-t237	*	*			budget:budget-general mission:economie unite:euro
-p014-t237	*	1			etape:lfi exercice:2020 grandeur:ae
+p014-t237	*	1			etape:lfi exercice:2020 grandeur:ae maquette:2021
 p014-t237	*	2			etape:plf exercice:2021 grandeur:ae
-p014-t237	*	4			etape:lfi exercice:2020 grandeur:cp
+p014-t237	*	4			etape:lfi exercice:2020 grandeur:cp maquette:2021
 p014-t237	*	5			etape:plf exercice:2021 grandeur:cp
 p014-t237	0	*			programme:p134
 p014-t237	1	*			action:p134-04 programme:p134
@@ -139,9 +139,9 @@ p014-t237	26	2	2028627597
 p014-t237	26	4	2357023068		
 p014-t237	26	5	2655060280		
 p016-t249	*	*			budget:budget-general mission:economie unite:euro
-p016-t249	20	1	1901887153		etape:lfi exercice:2020 grandeur:ae
+p016-t249	20	1	1901887153		etape:lfi exercice:2020 grandeur:ae maquette:2021
 p016-t249	20	2	2028627597		etape:plf exercice:2021 grandeur:ae
-p016-t249	20	4	2357023068		etape:lfi exercice:2020 grandeur:cp
+p016-t249	20	4	2357023068		etape:lfi exercice:2020 grandeur:cp maquette:2021
 p016-t249	20	5	2655060280		etape:plf exercice:2021 grandeur:cp
 p029-t247	*	*			budget:budget-general etape:plf exercice:2021 grandeur:ae mission:economie programme:p134 unite:euro
 p029-t247	*	1			titre:t2
@@ -293,7 +293,7 @@ p029-t546	9	3	280000
 p029-t546	9	4	570745254		
 p029-t546	9	5	3912000		
 p029-t546	9	6	1176731822		
-p030-t263	*	*			budget:budget-general etape:lfi exercice:2020 grandeur:ae mission:economie programme:p134 unite:euro
+p030-t263	*	*			budget:budget-general etape:lfi exercice:2020 grandeur:ae maquette:2021 mission:economie programme:p134 unite:euro
 p030-t263	*	1			titre:t2
 p030-t263	*	2			titre:t3
 p030-t263	*	3			titre:t5
@@ -351,7 +351,7 @@ p030-t263	8	2	210661538
 p030-t263	8	3	300000		
 p030-t263	8	4	472344152		
 p030-t263	8	5	1066825160		
-p030-t519	*	*			budget:budget-general etape:lfi exercice:2020 grandeur:cp mission:economie programme:p134 unite:euro
+p030-t519	*	*			budget:budget-general etape:lfi exercice:2020 grandeur:cp maquette:2021 mission:economie programme:p134 unite:euro
 p030-t519	*	1			titre:t2
 p030-t519	*	2			titre:t3
 p030-t519	*	3			titre:t5
@@ -491,10 +491,10 @@ p084-t262	1	1	250000
 p084-t376	*	*			budget:budget-general etape:plf exercice:2021 grandeur:cp mission:economie programme:p343 titre:t6 unite:euro
 p084-t376	0	1	622334823		action:p343-01
 p084-t376	1	1	622334823		
-p084-t598	*	*			budget:budget-general etape:lfi exercice:2020 grandeur:ae mission:economie programme:p343 titre:t6 unite:euro
+p084-t598	*	*			budget:budget-general etape:lfi exercice:2020 grandeur:ae maquette:2021 mission:economie programme:p343 titre:t6 unite:euro
 p084-t598	0	1	3300000		action:p343-01
 p084-t598	1	1	3300000		
-p084-t711	*	*			budget:budget-general etape:lfi exercice:2020 grandeur:cp mission:economie programme:p343 titre:t6 unite:euro
+p084-t711	*	*			budget:budget-general etape:lfi exercice:2020 grandeur:cp maquette:2021 mission:economie programme:p343 titre:t6 unite:euro
 p084-t711	0	1	440000000		action:p343-01
 p084-t711	1	1	440000000		
 p086-t286	*	*			budget:budget-general etape:plf exercice:2021 mission:economie programme:p343 unite:euro
@@ -585,7 +585,7 @@ p097-t432	4	2	41205555
 p097-t432	4	3	4502193		
 p097-t432	4	4	20258781		
 p097-t432	4	5	434956901		
-p098-t263	*	*			budget:budget-general etape:lfi exercice:2020 grandeur:ae mission:economie programme:p220 unite:euro
+p098-t263	*	*			budget:budget-general etape:lfi exercice:2020 grandeur:ae maquette:2021 mission:economie programme:p220 unite:euro
 p098-t263	*	1			titre:t2
 p098-t263	*	2			titre:t3
 p098-t263	*	3			titre:t5
@@ -631,7 +631,7 @@ p098-t263	6	2	36829715
 p098-t263	6	3	4253787		
 p098-t263	6	4	20743781		
 p098-t263	6	5	430681734		
-p098-t460	*	*			budget:budget-general etape:lfi exercice:2020 grandeur:cp mission:economie programme:p220 unite:euro
+p098-t460	*	*			budget:budget-general etape:lfi exercice:2020 grandeur:cp maquette:2021 mission:economie programme:p220 unite:euro
 p098-t460	*	1			titre:t2
 p098-t460	*	2			titre:t3
 p098-t460	*	3			titre:t5
@@ -764,7 +764,7 @@ p124-t443	3	1	127599806
 p124-t443	3	2	266856184		
 p124-t443	3	3	26580744		
 p124-t443	3	4	421036734		
-p125-t263	*	*			budget:budget-general etape:lfi exercice:2020 grandeur:ae mission:economie programme:p305 unite:euro
+p125-t263	*	*			budget:budget-general etape:lfi exercice:2020 grandeur:ae maquette:2021 mission:economie programme:p305 unite:euro
 p125-t263	*	1			titre:t2
 p125-t263	*	2			titre:t3
 p125-t263	*	3			titre:t6
@@ -787,7 +787,7 @@ p125-t263	3	1	147754575
 p125-t263	3	2	252225684		
 p125-t263	3	3	1100000		
 p125-t263	3	4	401080259		
-p125-t435	*	*			budget:budget-general etape:lfi exercice:2020 grandeur:cp mission:economie programme:p305 unite:euro
+p125-t435	*	*			budget:budget-general etape:lfi exercice:2020 grandeur:cp maquette:2021 mission:economie programme:p305 unite:euro
 p125-t435	*	1			titre:t2
 p125-t435	*	2			titre:t3
 p125-t435	*	3			titre:t6

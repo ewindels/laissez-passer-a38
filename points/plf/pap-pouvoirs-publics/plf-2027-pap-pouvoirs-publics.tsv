@@ -2,35 +2,35 @@ tableau	rangee	colonne	valeur	facteur	tags
 p007-t262	*	*			budget:budget-general mission:pouvoirs-publics unite:euro
 p007-t262	*	2			grandeur:ae
 p007-t262	*	5			grandeur:cp
-p007-t262	0	*			etape:lfi exercice:2026 programme:p501
+p007-t262	0	*			etape:lfi exercice:2026 maquette:2027 programme:p501
 p007-t262	1	*			etape:plf exercice:2027 programme:p501
-p007-t262	2	*			action:p501-01 etape:lfi exercice:2026 programme:p501
+p007-t262	2	*			action:p501-01 etape:lfi exercice:2026 maquette:2027 programme:p501
 p007-t262	3	*			action:p501-01 etape:plf exercice:2027 programme:p501
-p007-t262	4	*			etape:lfi exercice:2026 programme:p511
+p007-t262	4	*			etape:lfi exercice:2026 maquette:2027 programme:p511
 p007-t262	5	*			etape:plf exercice:2027 programme:p511
-p007-t262	6	*			action:p511-01 etape:lfi exercice:2026 programme:p511
+p007-t262	6	*			action:p511-01 etape:lfi exercice:2026 maquette:2027 programme:p511
 p007-t262	7	*			action:p511-01 etape:plf exercice:2027 programme:p511
-p007-t262	8	*			etape:lfi exercice:2026 programme:p521
+p007-t262	8	*			etape:lfi exercice:2026 maquette:2027 programme:p521
 p007-t262	9	*			etape:plf exercice:2027 programme:p521
-p007-t262	10	*			action:p521-01 etape:lfi exercice:2026 programme:p521
+p007-t262	10	*			action:p521-01 etape:lfi exercice:2026 maquette:2027 programme:p521
 p007-t262	11	*			action:p521-01 etape:plf exercice:2027 programme:p521
-p007-t262	12	*			action:p521-02 etape:lfi exercice:2026 programme:p521
+p007-t262	12	*			action:p521-02 etape:lfi exercice:2026 maquette:2027 programme:p521
 p007-t262	13	*			action:p521-02 etape:plf exercice:2027 programme:p521
-p007-t262	14	*			etape:lfi exercice:2026 programme:p541
+p007-t262	14	*			etape:lfi exercice:2026 maquette:2027 programme:p541
 p007-t262	15	*			etape:plf exercice:2027 programme:p541
-p007-t262	16	*			action:p541-01 etape:lfi exercice:2026 programme:p541
+p007-t262	16	*			action:p541-01 etape:lfi exercice:2026 maquette:2027 programme:p541
 p007-t262	17	*			action:p541-01 etape:plf exercice:2027 programme:p541
-p007-t262	18	*			action:p541-02 etape:lfi exercice:2026 programme:p541
+p007-t262	18	*			action:p541-02 etape:lfi exercice:2026 maquette:2027 programme:p541
 p007-t262	19	*			action:p541-02 etape:plf exercice:2027 programme:p541
-p007-t262	20	*			etape:lfi exercice:2026 programme:p531
+p007-t262	20	*			etape:lfi exercice:2026 maquette:2027 programme:p531
 p007-t262	21	*			etape:plf exercice:2027 programme:p531
-p007-t262	22	*			action:p531-01 etape:lfi exercice:2026 programme:p531
+p007-t262	22	*			action:p531-01 etape:lfi exercice:2026 maquette:2027 programme:p531
 p007-t262	23	*			action:p531-01 etape:plf exercice:2027 programme:p531
-p007-t262	24	*			etape:lfi exercice:2026 programme:p533
+p007-t262	24	*			etape:lfi exercice:2026 maquette:2027 programme:p533
 p007-t262	25	*			etape:plf exercice:2027 programme:p533
-p007-t262	26	*			action:p533-01 etape:lfi exercice:2026 programme:p533
+p007-t262	26	*			action:p533-01 etape:lfi exercice:2026 maquette:2027 programme:p533
 p007-t262	27	*			action:p533-01 etape:plf exercice:2027 programme:p533
-p007-t262	28	*			etape:lfi exercice:2026
+p007-t262	28	*			etape:lfi exercice:2026 maquette:2027
 p007-t262	29	*			etape:plf exercice:2027
 p007-t262	0	2	122563852		
 p007-t262	0	5	122563852		

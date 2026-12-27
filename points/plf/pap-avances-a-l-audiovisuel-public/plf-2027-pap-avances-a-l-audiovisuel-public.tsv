@@ -2,31 +2,31 @@ tableau	rangee	colonne	valeur	facteur	tags
 p013-t262	*	*			budget:budget-general mission:avances-a-l-audiovisuel-public unite:euro
 p013-t262	*	2			grandeur:ae
 p013-t262	*	5			grandeur:cp
-p013-t262	0	*			etape:lfi exercice:2026 programme:p841
+p013-t262	0	*			etape:lfi exercice:2026 maquette:2027 programme:p841
 p013-t262	1	*			etape:plf exercice:2027 programme:p841
-p013-t262	2	*			action:p841-01 etape:lfi exercice:2026 programme:p841
+p013-t262	2	*			action:p841-01 etape:lfi exercice:2026 maquette:2027 programme:p841
 p013-t262	3	*			action:p841-01 etape:plf exercice:2027 programme:p841
-p013-t262	4	*			etape:lfi exercice:2026 programme:p842
+p013-t262	4	*			etape:lfi exercice:2026 maquette:2027 programme:p842
 p013-t262	5	*			etape:plf exercice:2027 programme:p842
-p013-t262	6	*			action:p842-01 etape:lfi exercice:2026 programme:p842
+p013-t262	6	*			action:p842-01 etape:lfi exercice:2026 maquette:2027 programme:p842
 p013-t262	7	*			action:p842-01 etape:plf exercice:2027 programme:p842
-p013-t262	8	*			etape:lfi exercice:2026 programme:p843
+p013-t262	8	*			etape:lfi exercice:2026 maquette:2027 programme:p843
 p013-t262	9	*			etape:plf exercice:2027 programme:p843
-p013-t262	10	*			action:p843-01 etape:lfi exercice:2026 programme:p843
+p013-t262	10	*			action:p843-01 etape:lfi exercice:2026 maquette:2027 programme:p843
 p013-t262	11	*			action:p843-01 etape:plf exercice:2027 programme:p843
-p013-t262	12	*			etape:lfi exercice:2026 programme:p844
+p013-t262	12	*			etape:lfi exercice:2026 maquette:2027 programme:p844
 p013-t262	13	*			etape:plf exercice:2027 programme:p844
-p013-t262	14	*			action:p844-01 etape:lfi exercice:2026 programme:p844
+p013-t262	14	*			action:p844-01 etape:lfi exercice:2026 maquette:2027 programme:p844
 p013-t262	15	*			action:p844-01 etape:plf exercice:2027 programme:p844
-p013-t262	16	*			etape:lfi exercice:2026 programme:p845
+p013-t262	16	*			etape:lfi exercice:2026 maquette:2027 programme:p845
 p013-t262	17	*			etape:plf exercice:2027 programme:p845
-p013-t262	18	*			action:p845-01 etape:lfi exercice:2026 programme:p845
+p013-t262	18	*			action:p845-01 etape:lfi exercice:2026 maquette:2027 programme:p845
 p013-t262	19	*			action:p845-01 etape:plf exercice:2027 programme:p845
-p013-t262	20	*			etape:lfi exercice:2026 programme:p847
+p013-t262	20	*			etape:lfi exercice:2026 maquette:2027 programme:p847
 p013-t262	21	*			etape:plf exercice:2027 programme:p847
-p013-t262	22	*			action:p847-01 etape:lfi exercice:2026 programme:p847
+p013-t262	22	*			action:p847-01 etape:lfi exercice:2026 maquette:2027 programme:p847
 p013-t262	23	*			action:p847-01 etape:plf exercice:2027 programme:p847
-p013-t262	24	*			etape:lfi exercice:2026
+p013-t262	24	*			etape:lfi exercice:2026 maquette:2027
 p013-t262	25	*			etape:plf exercice:2027
 p013-t262	0	2	2425577000		
 p013-t262	0	5	2425577000		
@@ -81,14 +81,14 @@ p013-t262	24	5	3863312945
 p013-t262	25	2	3816514211		
 p013-t262	25	5	3816514211		
 p027-t266	*	*			budget:budget-general grandeur:ae mission:avances-a-l-audiovisuel-public programme:p841 titre:t7 unite:euro
-p027-t266	0	2	2425577000		action:p841-01 etape:lfi exercice:2026
+p027-t266	0	2	2425577000		action:p841-01 etape:lfi exercice:2026 maquette:2027
 p027-t266	1	2	2378650000		action:p841-01 etape:plf exercice:2027
-p027-t266	2	2	2425577000		etape:lfi exercice:2026
+p027-t266	2	2	2425577000		etape:lfi exercice:2026 maquette:2027
 p027-t266	3	2	2378650000		etape:plf exercice:2027
 p027-t398	*	*			budget:budget-general grandeur:cp mission:avances-a-l-audiovisuel-public programme:p841 titre:t7 unite:euro
-p027-t398	0	2	2425577000		action:p841-01 etape:lfi exercice:2026
+p027-t398	0	2	2425577000		action:p841-01 etape:lfi exercice:2026 maquette:2027
 p027-t398	1	2	2378650000		action:p841-01 etape:plf exercice:2027
-p027-t398	2	2	2425577000		etape:lfi exercice:2026
+p027-t398	2	2	2425577000		etape:lfi exercice:2026 maquette:2027
 p027-t398	3	2	2378650000		etape:plf exercice:2027
 p029-t254	*	*			budget:budget-general etape:plf exercice:2027 mission:avances-a-l-audiovisuel-public programme:p841 unite:euro
 p029-t254	*	1			grandeur:ae titre:t2
@@ -111,14 +111,14 @@ p029-t254	1	4	0
 p029-t254	1	5	2378650000		
 p029-t254	1	6	2378650000		
 p040-t266	*	*			budget:budget-general grandeur:ae mission:avances-a-l-audiovisuel-public programme:p842 titre:t7 unite:euro
-p040-t266	0	2	298114886		action:p842-01 etape:lfi exercice:2026
+p040-t266	0	2	298114886		action:p842-01 etape:lfi exercice:2026 maquette:2027
 p040-t266	1	2	298114886		action:p842-01 etape:plf exercice:2027
-p040-t266	2	2	298114886		etape:lfi exercice:2026
+p040-t266	2	2	298114886		etape:lfi exercice:2026 maquette:2027
 p040-t266	3	2	298114886		etape:plf exercice:2027
 p040-t398	*	*			budget:budget-general grandeur:cp mission:avances-a-l-audiovisuel-public programme:p842 titre:t7 unite:euro
-p040-t398	0	2	298114886		action:p842-01 etape:lfi exercice:2026
+p040-t398	0	2	298114886		action:p842-01 etape:lfi exercice:2026 maquette:2027
 p040-t398	1	2	298114886		action:p842-01 etape:plf exercice:2027
-p040-t398	2	2	298114886		etape:lfi exercice:2026
+p040-t398	2	2	298114886		etape:lfi exercice:2026 maquette:2027
 p040-t398	3	2	298114886		etape:plf exercice:2027
 p042-t254	*	*			budget:budget-general etape:plf exercice:2027 mission:avances-a-l-audiovisuel-public programme:p842 unite:euro
 p042-t254	*	1			grandeur:ae titre:t2
@@ -141,14 +141,14 @@ p042-t254	1	4	0
 p042-t254	1	5	298114886		
 p042-t254	1	6	298114886		
 p058-t266	*	*			budget:budget-general grandeur:ae mission:avances-a-l-audiovisuel-public programme:p843 titre:t7 unite:euro
-p058-t266	0	2	648033908		action:p843-01 etape:lfi exercice:2026
+p058-t266	0	2	648033908		action:p843-01 etape:lfi exercice:2026 maquette:2027
 p058-t266	1	2	645600000		action:p843-01 etape:plf exercice:2027
-p058-t266	2	2	648033908		etape:lfi exercice:2026
+p058-t266	2	2	648033908		etape:lfi exercice:2026 maquette:2027
 p058-t266	3	2	645600000		etape:plf exercice:2027
 p058-t398	*	*			budget:budget-general grandeur:cp mission:avances-a-l-audiovisuel-public programme:p843 titre:t7 unite:euro
-p058-t398	0	2	648033908		action:p843-01 etape:lfi exercice:2026
+p058-t398	0	2	648033908		action:p843-01 etape:lfi exercice:2026 maquette:2027
 p058-t398	1	2	645600000		action:p843-01 etape:plf exercice:2027
-p058-t398	2	2	648033908		etape:lfi exercice:2026
+p058-t398	2	2	648033908		etape:lfi exercice:2026 maquette:2027
 p058-t398	3	2	645600000		etape:plf exercice:2027
 p060-t254	*	*			budget:budget-general etape:plf exercice:2027 mission:avances-a-l-audiovisuel-public programme:p843 unite:euro
 p060-t254	*	1			grandeur:ae titre:t2
@@ -171,14 +171,14 @@ p060-t254	1	4	0
 p060-t254	1	5	645600000		
 p060-t254	1	6	645600000		
 p077-t266	*	*			budget:budget-general grandeur:ae mission:avances-a-l-audiovisuel-public programme:p844 titre:t7 unite:euro
-p077-t266	0	2	303883551		action:p844-01 etape:lfi exercice:2026
+p077-t266	0	2	303883551		action:p844-01 etape:lfi exercice:2026 maquette:2027
 p077-t266	1	2	306983551		action:p844-01 etape:plf exercice:2027
-p077-t266	2	2	303883551		etape:lfi exercice:2026
+p077-t266	2	2	303883551		etape:lfi exercice:2026 maquette:2027
 p077-t266	3	2	306983551		etape:plf exercice:2027
 p077-t398	*	*			budget:budget-general grandeur:cp mission:avances-a-l-audiovisuel-public programme:p844 titre:t7 unite:euro
-p077-t398	0	2	303883551		action:p844-01 etape:lfi exercice:2026
+p077-t398	0	2	303883551		action:p844-01 etape:lfi exercice:2026 maquette:2027
 p077-t398	1	2	306983551		action:p844-01 etape:plf exercice:2027
-p077-t398	2	2	303883551		etape:lfi exercice:2026
+p077-t398	2	2	303883551		etape:lfi exercice:2026 maquette:2027
 p077-t398	3	2	306983551		etape:plf exercice:2027
 p079-t254	*	*			budget:budget-general etape:plf exercice:2027 mission:avances-a-l-audiovisuel-public programme:p844 unite:euro
 p079-t254	*	1			grandeur:ae titre:t2
@@ -201,14 +201,14 @@ p079-t254	1	4	0
 p079-t254	1	5	306983551		
 p079-t254	1	6	306983551		
 p093-t266	*	*			budget:budget-general grandeur:ae mission:avances-a-l-audiovisuel-public programme:p845 titre:t7 unite:euro
-p093-t266	0	2	103461144		action:p845-01 etape:lfi exercice:2026
+p093-t266	0	2	103461144		action:p845-01 etape:lfi exercice:2026 maquette:2027
 p093-t266	1	2	102923318		action:p845-01 etape:plf exercice:2027
-p093-t266	2	2	103461144		etape:lfi exercice:2026
+p093-t266	2	2	103461144		etape:lfi exercice:2026 maquette:2027
 p093-t266	3	2	102923318		etape:plf exercice:2027
 p093-t398	*	*			budget:budget-general grandeur:cp mission:avances-a-l-audiovisuel-public programme:p845 titre:t7 unite:euro
-p093-t398	0	2	103461144		action:p845-01 etape:lfi exercice:2026
+p093-t398	0	2	103461144		action:p845-01 etape:lfi exercice:2026 maquette:2027
 p093-t398	1	2	102923318		action:p845-01 etape:plf exercice:2027
-p093-t398	2	2	103461144		etape:lfi exercice:2026
+p093-t398	2	2	103461144		etape:lfi exercice:2026 maquette:2027
 p093-t398	3	2	102923318		etape:plf exercice:2027
 p095-t254	*	*			budget:budget-general etape:plf exercice:2027 mission:avances-a-l-audiovisuel-public programme:p845 unite:euro
 p095-t254	*	1			grandeur:ae titre:t2
@@ -231,14 +231,14 @@ p095-t254	1	4	0
 p095-t254	1	5	102923318		
 p095-t254	1	6	102923318		
 p109-t266	*	*			budget:budget-general grandeur:ae mission:avances-a-l-audiovisuel-public programme:p847 titre:t7 unite:euro
-p109-t266	0	2	84242456		action:p847-01 etape:lfi exercice:2026
+p109-t266	0	2	84242456		action:p847-01 etape:lfi exercice:2026 maquette:2027
 p109-t266	1	2	84242456		action:p847-01 etape:plf exercice:2027
-p109-t266	2	2	84242456		etape:lfi exercice:2026
+p109-t266	2	2	84242456		etape:lfi exercice:2026 maquette:2027
 p109-t266	3	2	84242456		etape:plf exercice:2027
 p109-t398	*	*			budget:budget-general grandeur:cp mission:avances-a-l-audiovisuel-public programme:p847 titre:t7 unite:euro
-p109-t398	0	2	84242456		action:p847-01 etape:lfi exercice:2026
+p109-t398	0	2	84242456		action:p847-01 etape:lfi exercice:2026 maquette:2027
 p109-t398	1	2	84242456		action:p847-01 etape:plf exercice:2027
-p109-t398	2	2	84242456		etape:lfi exercice:2026
+p109-t398	2	2	84242456		etape:lfi exercice:2026 maquette:2027
 p109-t398	3	2	84242456		etape:plf exercice:2027
 p111-t254	*	*			budget:budget-general etape:plf exercice:2027 mission:avances-a-l-audiovisuel-public programme:p847 unite:euro
 p111-t254	*	1			grandeur:ae titre:t2

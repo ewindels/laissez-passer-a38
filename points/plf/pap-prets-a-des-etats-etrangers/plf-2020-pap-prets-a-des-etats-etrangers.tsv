@@ -1,8 +1,8 @@
 tableau	rangee	colonne	valeur	facteur	tags
 p011-t249	*	*			budget:budget-general mission:prets-a-des-etats-etrangers unite:euro
-p011-t249	*	1			etape:lfi exercice:2019 grandeur:ae
+p011-t249	*	1			etape:lfi exercice:2019 grandeur:ae maquette:2020
 p011-t249	*	2			etape:plf exercice:2020 grandeur:ae
-p011-t249	*	4			etape:lfi exercice:2019 grandeur:cp
+p011-t249	*	4			etape:lfi exercice:2019 grandeur:cp maquette:2020
 p011-t249	*	5			etape:plf exercice:2020 grandeur:cp
 p011-t249	0	*			programme:p851
 p011-t249	1	*			action:p851-01 programme:p851
@@ -49,9 +49,9 @@ p011-t249	8	2	1250296650
 p011-t249	8	4	1114300000		
 p011-t249	8	5	1041669980		
 p013-t249	*	*			budget:budget-general mission:prets-a-des-etats-etrangers unite:euro
-p013-t249	7	1	1245350000		etape:lfi exercice:2019 grandeur:ae
+p013-t249	7	1	1245350000		etape:lfi exercice:2019 grandeur:ae maquette:2020
 p013-t249	7	2	1250296650		etape:plf exercice:2020 grandeur:ae
-p013-t249	7	4	1114300000		etape:lfi exercice:2019 grandeur:cp
+p013-t249	7	4	1114300000		etape:lfi exercice:2019 grandeur:cp maquette:2020
 p013-t249	7	5	1041669980		etape:plf exercice:2020 grandeur:cp
 p019-t262	*	*			budget:budget-general etape:plf exercice:2020 grandeur:ae mission:prets-a-des-etats-etrangers programme:p851 titre:t7 unite:euro
 p019-t262	0	1	1000000000		action:p851-01
@@ -59,10 +59,10 @@ p019-t262	1	1	1000000000
 p019-t403	*	*			budget:budget-general etape:plf exercice:2020 grandeur:cp mission:prets-a-des-etats-etrangers programme:p851 titre:t7 unite:euro
 p019-t403	0	1	367073330		action:p851-01
 p019-t403	1	1	367073330		
-p020-t263	*	*			budget:budget-general etape:lfi exercice:2019 grandeur:ae mission:prets-a-des-etats-etrangers programme:p851 titre:t7 unite:euro
+p020-t263	*	*			budget:budget-general etape:lfi exercice:2019 grandeur:ae maquette:2020 mission:prets-a-des-etats-etrangers programme:p851 titre:t7 unite:euro
 p020-t263	0	1	1000000000		action:p851-01
 p020-t263	1	1	1000000000		
-p020-t404	*	*			budget:budget-general etape:lfi exercice:2019 grandeur:cp mission:prets-a-des-etats-etrangers programme:p851 titre:t7 unite:euro
+p020-t404	*	*			budget:budget-general etape:lfi exercice:2019 grandeur:cp maquette:2020 mission:prets-a-des-etats-etrangers programme:p851 titre:t7 unite:euro
 p020-t404	0	1	480950000		action:p851-01
 p020-t404	1	1	480950000		
 p022-t232	*	*			budget:budget-general etape:plf exercice:2020 mission:prets-a-des-etats-etrangers programme:p851 unite:euro
@@ -91,10 +91,10 @@ p031-t262	1	1	250296650
 p031-t403	*	*			budget:budget-general etape:plf exercice:2020 grandeur:cp mission:prets-a-des-etats-etrangers programme:p852 titre:t7 unite:euro
 p031-t403	0	1	250296650		action:p852-01
 p031-t403	1	1	250296650		
-p032-t263	*	*			budget:budget-general etape:lfi exercice:2019 grandeur:ae mission:prets-a-des-etats-etrangers programme:p852 titre:t7 unite:euro
+p032-t263	*	*			budget:budget-general etape:lfi exercice:2019 grandeur:ae maquette:2020 mission:prets-a-des-etats-etrangers programme:p852 titre:t7 unite:euro
 p032-t263	0	1	245350000		action:p852-01
 p032-t263	1	1	245350000		
-p032-t404	*	*			budget:budget-general etape:lfi exercice:2019 grandeur:cp mission:prets-a-des-etats-etrangers programme:p852 titre:t7 unite:euro
+p032-t404	*	*			budget:budget-general etape:lfi exercice:2019 grandeur:cp maquette:2020 mission:prets-a-des-etats-etrangers programme:p852 titre:t7 unite:euro
 p032-t404	0	1	245350000		action:p852-01
 p032-t404	1	1	245350000		
 p034-t232	*	*			budget:budget-general etape:plf exercice:2020 mission:prets-a-des-etats-etrangers programme:p852 unite:euro
@@ -123,10 +123,10 @@ p039-t262	1	1	0
 p039-t403	*	*			budget:budget-general etape:plf exercice:2020 grandeur:cp mission:prets-a-des-etats-etrangers programme:p853 titre:t7 unite:euro
 p039-t403	0	1	424300000		action:p853-01
 p039-t403	1	1	424300000		
-p040-t263	*	*			budget:budget-general etape:lfi exercice:2019 grandeur:ae mission:prets-a-des-etats-etrangers programme:p853 titre:t7 unite:euro
+p040-t263	*	*			budget:budget-general etape:lfi exercice:2019 grandeur:ae maquette:2020 mission:prets-a-des-etats-etrangers programme:p853 titre:t7 unite:euro
 p040-t263	0	1	0		action:p853-01
 p040-t263	1	1	0		
-p040-t404	*	*			budget:budget-general etape:lfi exercice:2019 grandeur:cp mission:prets-a-des-etats-etrangers programme:p853 titre:t7 unite:euro
+p040-t404	*	*			budget:budget-general etape:lfi exercice:2019 grandeur:cp maquette:2020 mission:prets-a-des-etats-etrangers programme:p853 titre:t7 unite:euro
 p040-t404	0	1	388000000		action:p853-01
 p040-t404	1	1	388000000		
 p042-t232	*	*			budget:budget-general etape:plf exercice:2020 mission:prets-a-des-etats-etrangers programme:p853 unite:euro

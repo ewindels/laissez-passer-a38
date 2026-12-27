@@ -1,8 +1,8 @@
 tableau	rangee	colonne	valeur	facteur	tags
 p011-t249	*	*			budget:budget-general mission:regimes-sociaux-et-de-retraite unite:euro
-p011-t249	*	1			etape:lfi exercice:2021 grandeur:ae
+p011-t249	*	1			etape:lfi exercice:2021 grandeur:ae maquette:2022
 p011-t249	*	2			etape:plf exercice:2022 grandeur:ae
-p011-t249	*	4			etape:lfi exercice:2021 grandeur:cp
+p011-t249	*	4			etape:lfi exercice:2021 grandeur:cp maquette:2022
 p011-t249	*	5			etape:plf exercice:2022 grandeur:cp
 p011-t249	0	*			programme:p198
 p011-t249	1	*			action:p198-03 programme:p198
@@ -69,9 +69,9 @@ p011-t249	12	2	6058051871
 p011-t249	12	4	6153300766		
 p011-t249	12	5	6058051871		
 p012-t249	*	*			budget:budget-general mission:regimes-sociaux-et-de-retraite unite:euro
-p012-t249	7	1	6153300766		etape:lfi exercice:2021 grandeur:ae
+p012-t249	7	1	6153300766		etape:lfi exercice:2021 grandeur:ae maquette:2022
 p012-t249	7	2	6058051871		etape:plf exercice:2022 grandeur:ae
-p012-t249	7	4	6153300766		etape:lfi exercice:2021 grandeur:cp
+p012-t249	7	4	6153300766		etape:lfi exercice:2021 grandeur:cp maquette:2022
 p012-t249	7	5	6058051871		etape:plf exercice:2022 grandeur:cp
 p023-t262	*	*			budget:budget-general etape:plf exercice:2022 grandeur:ae mission:regimes-sociaux-et-de-retraite programme:p198 titre:t6 unite:euro
 p023-t262	0	1	3273160169		action:p198-03
@@ -83,12 +83,12 @@ p023-t403	0	1	3273160169		action:p198-03
 p023-t403	1	1	751300000		action:p198-04
 p023-t403	2	1	163869857		action:p198-05
 p023-t403	3	1	4188330026		
-p024-t263	*	*			budget:budget-general etape:lfi exercice:2021 grandeur:ae mission:regimes-sociaux-et-de-retraite programme:p198 titre:t6 unite:euro
+p024-t263	*	*			budget:budget-general etape:lfi exercice:2021 grandeur:ae maquette:2022 mission:regimes-sociaux-et-de-retraite programme:p198 titre:t6 unite:euro
 p024-t263	0	1	3290378055		action:p198-03
 p024-t263	1	1	737000000		action:p198-04
 p024-t263	2	1	167638088		action:p198-05
 p024-t263	3	1	4195016143		
-p024-t403	*	*			budget:budget-general etape:lfi exercice:2021 grandeur:cp mission:regimes-sociaux-et-de-retraite programme:p198 titre:t6 unite:euro
+p024-t403	*	*			budget:budget-general etape:lfi exercice:2021 grandeur:cp maquette:2022 mission:regimes-sociaux-et-de-retraite programme:p198 titre:t6 unite:euro
 p024-t403	0	1	3290378055		action:p198-03
 p024-t403	1	1	737000000		action:p198-04
 p024-t403	2	1	167638088		action:p198-05
@@ -147,7 +147,7 @@ p043-t376	0	3	791309370
 p043-t376	1	1	10195065		
 p043-t376	1	2	781114305		
 p043-t376	1	3	791309370		
-p044-t262	*	*			budget:budget-general etape:lfi exercice:2021 grandeur:ae mission:regimes-sociaux-et-de-retraite programme:p197 unite:euro
+p044-t262	*	*			budget:budget-general etape:lfi exercice:2021 grandeur:ae maquette:2022 mission:regimes-sociaux-et-de-retraite programme:p197 unite:euro
 p044-t262	*	1			titre:t3
 p044-t262	*	2			titre:t6
 p044-t262	0	*			action:p197-01
@@ -157,7 +157,7 @@ p044-t262	0	3	809570163
 p044-t262	1	1	10195065		
 p044-t262	1	2	799375098		
 p044-t262	1	3	809570163		
-p044-t375	*	*			budget:budget-general etape:lfi exercice:2021 grandeur:cp mission:regimes-sociaux-et-de-retraite programme:p197 unite:euro
+p044-t375	*	*			budget:budget-general etape:lfi exercice:2021 grandeur:cp maquette:2022 mission:regimes-sociaux-et-de-retraite programme:p197 unite:euro
 p044-t375	*	1			titre:t3
 p044-t375	*	2			titre:t6
 p044-t375	0	*			action:p197-01
@@ -201,13 +201,13 @@ p063-t438	2	1	929506		action:p195-04
 p063-t438	3	1	90000		action:p195-07
 p063-t438	4	1	0		action:p195-11
 p063-t438	5	1	1078412475		
-p064-t263	*	*			budget:budget-general etape:lfi exercice:2021 grandeur:ae mission:regimes-sociaux-et-de-retraite programme:p195 titre:t6 unite:euro
+p064-t263	*	*			budget:budget-general etape:lfi exercice:2021 grandeur:ae maquette:2022 mission:regimes-sociaux-et-de-retraite programme:p195 titre:t6 unite:euro
 p064-t263	0	1	1011251217		action:p195-01
 p064-t263	1	1	136263707		action:p195-02
 p064-t263	2	1	1099536		action:p195-04
 p064-t263	3	1	100000		action:p195-07
 p064-t263	4	1	1148714460		
-p064-t425	*	*			budget:budget-general etape:lfi exercice:2021 grandeur:cp mission:regimes-sociaux-et-de-retraite programme:p195 titre:t6 unite:euro
+p064-t425	*	*			budget:budget-general etape:lfi exercice:2021 grandeur:cp maquette:2022 mission:regimes-sociaux-et-de-retraite programme:p195 titre:t6 unite:euro
 p064-t425	0	1	1011251217		action:p195-01
 p064-t425	1	1	136263707		action:p195-02
 p064-t425	2	1	1099536		action:p195-04

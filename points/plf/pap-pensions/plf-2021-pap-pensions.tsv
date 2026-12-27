@@ -1,8 +1,8 @@
 tableau	rangee	colonne	valeur	facteur	tags
 p027-t249	*	*			budget:budget-general mission:pensions unite:euro
-p027-t249	*	1			etape:lfi exercice:2020 grandeur:ae
+p027-t249	*	1			etape:lfi exercice:2020 grandeur:ae maquette:2021
 p027-t249	*	2			etape:plf exercice:2021 grandeur:ae
-p027-t249	*	4			etape:lfi exercice:2020 grandeur:cp
+p027-t249	*	4			etape:lfi exercice:2020 grandeur:cp maquette:2021
 p027-t249	*	5			etape:plf exercice:2021 grandeur:cp
 p027-t249	0	*			programme:p741
 p027-t249	1	*			action:p741-01 programme:p741
@@ -94,9 +94,9 @@ p027-t249	17	2	60224602189
 p027-t249	17	4	59612831053		
 p027-t249	17	5	60224602189		
 p028-t249	*	*			budget:budget-general mission:pensions unite:euro
-p028-t249	14	1	59612831053		etape:lfi exercice:2020 grandeur:ae
+p028-t249	14	1	59612831053		etape:lfi exercice:2020 grandeur:ae maquette:2021
 p028-t249	14	2	60224602189		etape:plf exercice:2021 grandeur:ae
-p028-t249	14	4	59612831053		etape:lfi exercice:2020 grandeur:cp
+p028-t249	14	4	59612831053		etape:lfi exercice:2020 grandeur:cp maquette:2021
 p028-t249	14	5	60224602189		etape:plf exercice:2021 grandeur:cp
 p039-t262	*	*			budget:budget-general etape:plf exercice:2021 grandeur:ae mission:pensions programme:p741 unite:euro
 p039-t262	*	1			titre:t2
@@ -144,7 +144,7 @@ p039-t427	3	1	56740576489
 p039-t427	3	2	350000		
 p039-t427	3	3	2650000		
 p039-t427	3	4	56743576489		
-p040-t263	*	*			budget:budget-general etape:lfi exercice:2020 grandeur:ae mission:pensions programme:p741 unite:euro
+p040-t263	*	*			budget:budget-general etape:lfi exercice:2020 grandeur:ae maquette:2021 mission:pensions programme:p741 unite:euro
 p040-t263	*	1			titre:t2
 p040-t263	*	2			titre:t3
 p040-t263	*	3			titre:t6
@@ -167,7 +167,7 @@ p040-t263	3	1	56056543416
 p040-t263	3	2	300000		
 p040-t263	3	3	2300000		
 p040-t263	3	4	56059143416		
-p040-t427	*	*			budget:budget-general etape:lfi exercice:2020 grandeur:cp mission:pensions programme:p741 unite:euro
+p040-t427	*	*			budget:budget-general etape:lfi exercice:2020 grandeur:cp maquette:2021 mission:pensions programme:p741 unite:euro
 p040-t427	*	1			titre:t2
 p040-t427	*	2			titre:t3
 p040-t427	*	3			titre:t6
@@ -268,7 +268,7 @@ p058-t432	3	3	56601847
 p058-t432	4	1	1930823214		
 p058-t432	4	2	6689018		
 p058-t432	4	3	1937512232		
-p059-t263	*	*			budget:budget-general etape:lfi exercice:2020 grandeur:ae mission:pensions programme:p742 unite:euro
+p059-t263	*	*			budget:budget-general etape:lfi exercice:2020 grandeur:ae maquette:2021 mission:pensions programme:p742 unite:euro
 p059-t263	*	1			titre:t2
 p059-t263	*	2			titre:t3
 p059-t263	0	*			action:p742-01
@@ -290,7 +290,7 @@ p059-t263	3	3	53508944
 p059-t263	4	1	1926652951		
 p059-t263	4	2	6995000		
 p059-t263	4	3	1933647951		
-p059-t433	*	*			budget:budget-general etape:lfi exercice:2020 grandeur:cp mission:pensions programme:p742 unite:euro
+p059-t433	*	*			budget:budget-general etape:lfi exercice:2020 grandeur:cp maquette:2021 mission:pensions programme:p742 unite:euro
 p059-t433	*	1			titre:t2
 p059-t433	*	2			titre:t3
 p059-t433	0	*			action:p742-01
@@ -439,7 +439,7 @@ p070-t489	7	1	16000000
 p070-t489	7	2	473600		
 p070-t489	7	3	1527039868		
 p070-t489	7	4	1543513468		
-p071-t263	*	*			budget:budget-general etape:lfi exercice:2020 grandeur:ae mission:pensions programme:p743 unite:euro
+p071-t263	*	*			budget:budget-general etape:lfi exercice:2020 grandeur:ae maquette:2021 mission:pensions programme:p743 unite:euro
 p071-t263	*	1			titre:t2
 p071-t263	*	2			titre:t3
 p071-t263	*	3			titre:t6
@@ -482,7 +482,7 @@ p071-t263	7	1	16000000
 p071-t263	7	2	494600		
 p071-t263	7	3	1603545086		
 p071-t263	7	4	1620039686		
-p071-t489	*	*			budget:budget-general etape:lfi exercice:2020 grandeur:cp mission:pensions programme:p743 unite:euro
+p071-t489	*	*			budget:budget-general etape:lfi exercice:2020 grandeur:cp maquette:2021 mission:pensions programme:p743 unite:euro
 p071-t489	*	1			titre:t2
 p071-t489	*	2			titre:t3
 p071-t489	*	3			titre:t6

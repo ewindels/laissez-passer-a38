@@ -1,8 +1,8 @@
 tableau	rangee	colonne	valeur	facteur	tags
 p008-t249	*	*			budget:budget-general mission:pouvoirs-publics unite:euro
-p008-t249	*	1			etape:lfi exercice:2021 grandeur:ae
+p008-t249	*	1			etape:lfi exercice:2021 grandeur:ae maquette:2022
 p008-t249	*	2			etape:plf exercice:2022 grandeur:ae
-p008-t249	*	4			etape:lfi exercice:2021 grandeur:cp
+p008-t249	*	4			etape:lfi exercice:2021 grandeur:cp maquette:2022
 p008-t249	*	5			etape:plf exercice:2022 grandeur:cp
 p008-t249	0	*			programme:p501
 p008-t249	1	*			action:p501-01 programme:p501

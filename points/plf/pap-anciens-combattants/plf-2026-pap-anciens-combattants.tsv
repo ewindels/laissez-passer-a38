@@ -2,56 +2,56 @@ tableau	rangee	colonne	valeur	facteur	tags
 p011-t225	*	*			budget:budget-general mission:monde-combattant-memoire-et-liens-avec-la-nation unite:euro
 p011-t225	*	2			grandeur:ae
 p011-t225	*	5			grandeur:cp
-p011-t225	0	*			etape:lfi exercice:2025 programme:p169
+p011-t225	0	*			etape:lfi exercice:2025 maquette:2026 programme:p169
 p011-t225	1	*			etape:plf exercice:2026 programme:p169
-p011-t225	2	*			action:p169-02 etape:lfi exercice:2025 programme:p169
+p011-t225	2	*			action:p169-02 etape:lfi exercice:2025 maquette:2026 programme:p169
 p011-t225	3	*			action:p169-02 etape:plf exercice:2026 programme:p169
-p011-t225	4	*			action:p169-02 etape:lfi exercice:2025 programme:p169 sous-action:p169-02-21
+p011-t225	4	*			action:p169-02 etape:lfi exercice:2025 maquette:2026 programme:p169 sous-action:p169-02-21
 p011-t225	5	*			action:p169-02 etape:plf exercice:2026 programme:p169 sous-action:p169-02-21
-p011-t225	6	*			action:p169-02 etape:lfi exercice:2025 programme:p169 sous-action:p169-02-22
+p011-t225	6	*			action:p169-02 etape:lfi exercice:2025 maquette:2026 programme:p169 sous-action:p169-02-22
 p011-t225	7	*			action:p169-02 etape:plf exercice:2026 programme:p169 sous-action:p169-02-22
-p011-t225	8	*			action:p169-02 etape:lfi exercice:2025 programme:p169 sous-action:p169-02-23
+p011-t225	8	*			action:p169-02 etape:lfi exercice:2025 maquette:2026 programme:p169 sous-action:p169-02-23
 p011-t225	9	*			action:p169-02 etape:plf exercice:2026 programme:p169 sous-action:p169-02-23
-p011-t225	10	*			action:p169-02 etape:lfi exercice:2025 programme:p169 sous-action:p169-02-24
+p011-t225	10	*			action:p169-02 etape:lfi exercice:2025 maquette:2026 programme:p169 sous-action:p169-02-24
 p011-t225	11	*			action:p169-02 etape:plf exercice:2026 programme:p169 sous-action:p169-02-24
-p011-t225	12	*			action:p169-02 etape:lfi exercice:2025 programme:p169 sous-action:p169-02-25
+p011-t225	12	*			action:p169-02 etape:lfi exercice:2025 maquette:2026 programme:p169 sous-action:p169-02-25
 p011-t225	13	*			action:p169-02 etape:plf exercice:2026 programme:p169 sous-action:p169-02-25
-p011-t225	14	*			action:p169-03 etape:lfi exercice:2025 programme:p169
+p011-t225	14	*			action:p169-03 etape:lfi exercice:2025 maquette:2026 programme:p169
 p011-t225	15	*			action:p169-03 etape:plf exercice:2026 programme:p169
-p011-t225	16	*			action:p169-03 etape:lfi exercice:2025 programme:p169 sous-action:p169-03-31
+p011-t225	16	*			action:p169-03 etape:lfi exercice:2025 maquette:2026 programme:p169 sous-action:p169-03-31
 p011-t225	17	*			action:p169-03 etape:plf exercice:2026 programme:p169 sous-action:p169-03-31
-p011-t225	18	*			action:p169-03 etape:lfi exercice:2025 programme:p169 sous-action:p169-03-32
+p011-t225	18	*			action:p169-03 etape:lfi exercice:2025 maquette:2026 programme:p169 sous-action:p169-03-32
 p011-t225	19	*			action:p169-03 etape:plf exercice:2026 programme:p169 sous-action:p169-03-32
-p011-t225	20	*			action:p169-03 etape:lfi exercice:2025 programme:p169 sous-action:p169-03-33
+p011-t225	20	*			action:p169-03 etape:lfi exercice:2025 maquette:2026 programme:p169 sous-action:p169-03-33
 p011-t225	21	*			action:p169-03 etape:plf exercice:2026 programme:p169 sous-action:p169-03-33
-p011-t225	22	*			action:p169-03 etape:lfi exercice:2025 programme:p169 sous-action:p169-03-34
+p011-t225	22	*			action:p169-03 etape:lfi exercice:2025 maquette:2026 programme:p169 sous-action:p169-03-34
 p011-t225	23	*			action:p169-03 etape:plf exercice:2026 programme:p169 sous-action:p169-03-34
-p011-t225	24	*			action:p169-03 etape:lfi exercice:2025 programme:p169 sous-action:p169-03-35
+p011-t225	24	*			action:p169-03 etape:lfi exercice:2025 maquette:2026 programme:p169 sous-action:p169-03-35
 p011-t225	25	*			action:p169-03 etape:plf exercice:2026 programme:p169 sous-action:p169-03-35
-p011-t225	26	*			action:p169-03 etape:lfi exercice:2025 programme:p169 sous-action:p169-03-38
+p011-t225	26	*			action:p169-03 etape:lfi exercice:2025 maquette:2026 programme:p169 sous-action:p169-03-38
 p011-t225	27	*			action:p169-03 etape:plf exercice:2026 programme:p169 sous-action:p169-03-38
 p011-t225	28	*			action:p169-03 etape:plf exercice:2026 programme:p169 sous-action:p169-03-39
-p011-t225	29	*			action:p169-07 etape:lfi exercice:2025 programme:p169
+p011-t225	29	*			action:p169-07 etape:lfi exercice:2025 maquette:2026 programme:p169
 p011-t225	30	*			action:p169-07 etape:plf exercice:2026 programme:p169
-p011-t225	31	*			action:p169-08 etape:lfi exercice:2025 programme:p169
+p011-t225	31	*			action:p169-08 etape:lfi exercice:2025 maquette:2026 programme:p169
 p011-t225	32	*			action:p169-08 etape:plf exercice:2026 programme:p169
-p011-t225	33	*			action:p169-09 etape:lfi exercice:2025 programme:p169
+p011-t225	33	*			action:p169-09 etape:lfi exercice:2025 maquette:2026 programme:p169
 p011-t225	34	*			action:p169-09 etape:plf exercice:2026 programme:p169
-p011-t225	35	*			action:p169-09 etape:lfi exercice:2025 programme:p169 sous-action:p169-09-01
+p011-t225	35	*			action:p169-09 etape:lfi exercice:2025 maquette:2026 programme:p169 sous-action:p169-09-01
 p011-t225	36	*			action:p169-09 etape:plf exercice:2026 programme:p169 sous-action:p169-09-01
-p011-t225	37	*			action:p169-09 etape:lfi exercice:2025 programme:p169 sous-action:p169-09-02
+p011-t225	37	*			action:p169-09 etape:lfi exercice:2025 maquette:2026 programme:p169 sous-action:p169-09-02
 p011-t225	38	*			action:p169-09 etape:plf exercice:2026 programme:p169 sous-action:p169-09-02
-p011-t225	39	*			etape:lfi exercice:2025 programme:p158
+p011-t225	39	*			etape:lfi exercice:2025 maquette:2026 programme:p158
 p011-t225	40	*			etape:plf exercice:2026 programme:p158
-p011-t225	41	*			action:p158-01 etape:lfi exercice:2025 programme:p158
+p011-t225	41	*			action:p158-01 etape:lfi exercice:2025 maquette:2026 programme:p158
 p011-t225	42	*			action:p158-01 etape:plf exercice:2026 programme:p158
-p011-t225	43	*			action:p158-01 etape:lfi exercice:2025 programme:p158 sous-action:p158-01-01
+p011-t225	43	*			action:p158-01 etape:lfi exercice:2025 maquette:2026 programme:p158 sous-action:p158-01-01
 p011-t225	44	*			action:p158-01 etape:plf exercice:2026 programme:p158 sous-action:p158-01-01
-p011-t225	45	*			action:p158-01 etape:lfi exercice:2025 programme:p158 sous-action:p158-01-02
+p011-t225	45	*			action:p158-01 etape:lfi exercice:2025 maquette:2026 programme:p158 sous-action:p158-01-02
 p011-t225	46	*			action:p158-01 etape:plf exercice:2026 programme:p158 sous-action:p158-01-02
-p011-t225	47	*			action:p158-02 etape:lfi exercice:2025 programme:p158
+p011-t225	47	*			action:p158-02 etape:lfi exercice:2025 maquette:2026 programme:p158
 p011-t225	48	*			action:p158-02 etape:plf exercice:2026 programme:p158
-p011-t225	49	*			etape:lfi exercice:2025
+p011-t225	49	*			etape:lfi exercice:2025 maquette:2026
 p011-t225	50	*			etape:plf exercice:2026
 p011-t225	0	2	1765050569		
 p011-t225	0	5	1769140569		
@@ -159,45 +159,45 @@ p027-t251	*	*			budget:budget-general grandeur:ae mission:monde-combattant-memoi
 p027-t251	*	2			titre:t3
 p027-t251	*	3			titre:t5
 p027-t251	*	4			titre:t6
-p027-t251	0	*			action:p169-02 etape:lfi exercice:2025
+p027-t251	0	*			action:p169-02 etape:lfi exercice:2025 maquette:2026
 p027-t251	1	*			action:p169-02 etape:plf exercice:2026
-p027-t251	2	*			action:p169-02 etape:lfi exercice:2025 sous-action:p169-02-21
+p027-t251	2	*			action:p169-02 etape:lfi exercice:2025 maquette:2026 sous-action:p169-02-21
 p027-t251	3	*			action:p169-02 etape:plf exercice:2026 sous-action:p169-02-21
-p027-t251	4	*			action:p169-02 etape:lfi exercice:2025 sous-action:p169-02-22
+p027-t251	4	*			action:p169-02 etape:lfi exercice:2025 maquette:2026 sous-action:p169-02-22
 p027-t251	5	*			action:p169-02 etape:plf exercice:2026 sous-action:p169-02-22
-p027-t251	6	*			action:p169-02 etape:lfi exercice:2025 sous-action:p169-02-23
+p027-t251	6	*			action:p169-02 etape:lfi exercice:2025 maquette:2026 sous-action:p169-02-23
 p027-t251	7	*			action:p169-02 etape:plf exercice:2026 sous-action:p169-02-23
-p027-t251	8	*			action:p169-02 etape:lfi exercice:2025 sous-action:p169-02-24
+p027-t251	8	*			action:p169-02 etape:lfi exercice:2025 maquette:2026 sous-action:p169-02-24
 p027-t251	9	*			action:p169-02 etape:plf exercice:2026 sous-action:p169-02-24
-p027-t251	10	*			action:p169-02 etape:lfi exercice:2025 sous-action:p169-02-25
+p027-t251	10	*			action:p169-02 etape:lfi exercice:2025 maquette:2026 sous-action:p169-02-25
 p027-t251	11	*			action:p169-02 etape:plf exercice:2026 sous-action:p169-02-25
-p027-t251	12	*			action:p169-03 etape:lfi exercice:2025
+p027-t251	12	*			action:p169-03 etape:lfi exercice:2025 maquette:2026
 p027-t251	13	*			action:p169-03 etape:plf exercice:2026
-p027-t251	14	*			action:p169-03 etape:lfi exercice:2025 sous-action:p169-03-31
+p027-t251	14	*			action:p169-03 etape:lfi exercice:2025 maquette:2026 sous-action:p169-03-31
 p027-t251	15	*			action:p169-03 etape:plf exercice:2026 sous-action:p169-03-31
-p027-t251	16	*			action:p169-03 etape:lfi exercice:2025 sous-action:p169-03-32
+p027-t251	16	*			action:p169-03 etape:lfi exercice:2025 maquette:2026 sous-action:p169-03-32
 p027-t251	17	*			action:p169-03 etape:plf exercice:2026 sous-action:p169-03-32
-p027-t251	18	*			action:p169-03 etape:lfi exercice:2025 sous-action:p169-03-33
+p027-t251	18	*			action:p169-03 etape:lfi exercice:2025 maquette:2026 sous-action:p169-03-33
 p027-t251	19	*			action:p169-03 etape:plf exercice:2026 sous-action:p169-03-33
-p027-t251	20	*			action:p169-03 etape:lfi exercice:2025 sous-action:p169-03-34
+p027-t251	20	*			action:p169-03 etape:lfi exercice:2025 maquette:2026 sous-action:p169-03-34
 p027-t251	21	*			action:p169-03 etape:plf exercice:2026 sous-action:p169-03-34
-p027-t251	22	*			action:p169-03 etape:lfi exercice:2025 sous-action:p169-03-35
+p027-t251	22	*			action:p169-03 etape:lfi exercice:2025 maquette:2026 sous-action:p169-03-35
 p027-t251	23	*			action:p169-03 etape:plf exercice:2026 sous-action:p169-03-35
-p027-t251	24	*			action:p169-03 etape:lfi exercice:2025 sous-action:p169-03-38
+p027-t251	24	*			action:p169-03 etape:lfi exercice:2025 maquette:2026 sous-action:p169-03-38
 p027-t251	25	*			action:p169-03 etape:plf exercice:2026 sous-action:p169-03-38
-p027-t251	26	*			action:p169-03 etape:lfi exercice:2025 sous-action:p169-03-39
+p027-t251	26	*			action:p169-03 etape:lfi exercice:2025 maquette:2026 sous-action:p169-03-39
 p027-t251	27	*			action:p169-03 etape:plf exercice:2026 sous-action:p169-03-39
-p027-t251	28	*			action:p169-07 etape:lfi exercice:2025
+p027-t251	28	*			action:p169-07 etape:lfi exercice:2025 maquette:2026
 p027-t251	29	*			action:p169-07 etape:plf exercice:2026
-p027-t251	30	*			action:p169-08 etape:lfi exercice:2025
+p027-t251	30	*			action:p169-08 etape:lfi exercice:2025 maquette:2026
 p027-t251	31	*			action:p169-08 etape:plf exercice:2026
-p027-t251	32	*			action:p169-09 etape:lfi exercice:2025
+p027-t251	32	*			action:p169-09 etape:lfi exercice:2025 maquette:2026
 p027-t251	33	*			action:p169-09 etape:plf exercice:2026
-p027-t251	34	*			action:p169-09 etape:lfi exercice:2025 sous-action:p169-09-01
+p027-t251	34	*			action:p169-09 etape:lfi exercice:2025 maquette:2026 sous-action:p169-09-01
 p027-t251	35	*			action:p169-09 etape:plf exercice:2026 sous-action:p169-09-01
-p027-t251	36	*			action:p169-09 etape:lfi exercice:2025 sous-action:p169-09-02
+p027-t251	36	*			action:p169-09 etape:lfi exercice:2025 maquette:2026 sous-action:p169-09-02
 p027-t251	37	*			action:p169-09 etape:plf exercice:2026 sous-action:p169-09-02
-p027-t251	38	*			etape:lfi exercice:2025
+p027-t251	38	*			etape:lfi exercice:2025 maquette:2026
 p027-t251	39	*			etape:plf exercice:2026
 p027-t251	0	2	19139000		
 p027-t251	0	3	7200000		
@@ -363,45 +363,45 @@ p028-t128	*	*			budget:budget-general grandeur:cp mission:monde-combattant-memoi
 p028-t128	*	2			titre:t3
 p028-t128	*	3			titre:t5
 p028-t128	*	4			titre:t6
-p028-t128	0	*			action:p169-02 etape:lfi exercice:2025
+p028-t128	0	*			action:p169-02 etape:lfi exercice:2025 maquette:2026
 p028-t128	1	*			action:p169-02 etape:plf exercice:2026
-p028-t128	2	*			action:p169-02 etape:lfi exercice:2025 sous-action:p169-02-21
+p028-t128	2	*			action:p169-02 etape:lfi exercice:2025 maquette:2026 sous-action:p169-02-21
 p028-t128	3	*			action:p169-02 etape:plf exercice:2026 sous-action:p169-02-21
-p028-t128	4	*			action:p169-02 etape:lfi exercice:2025 sous-action:p169-02-22
+p028-t128	4	*			action:p169-02 etape:lfi exercice:2025 maquette:2026 sous-action:p169-02-22
 p028-t128	5	*			action:p169-02 etape:plf exercice:2026 sous-action:p169-02-22
-p028-t128	6	*			action:p169-02 etape:lfi exercice:2025 sous-action:p169-02-23
+p028-t128	6	*			action:p169-02 etape:lfi exercice:2025 maquette:2026 sous-action:p169-02-23
 p028-t128	7	*			action:p169-02 etape:plf exercice:2026 sous-action:p169-02-23
-p028-t128	8	*			action:p169-02 etape:lfi exercice:2025 sous-action:p169-02-24
+p028-t128	8	*			action:p169-02 etape:lfi exercice:2025 maquette:2026 sous-action:p169-02-24
 p028-t128	9	*			action:p169-02 etape:plf exercice:2026 sous-action:p169-02-24
-p028-t128	10	*			action:p169-02 etape:lfi exercice:2025 sous-action:p169-02-25
+p028-t128	10	*			action:p169-02 etape:lfi exercice:2025 maquette:2026 sous-action:p169-02-25
 p028-t128	11	*			action:p169-02 etape:plf exercice:2026 sous-action:p169-02-25
-p028-t128	12	*			action:p169-03 etape:lfi exercice:2025
+p028-t128	12	*			action:p169-03 etape:lfi exercice:2025 maquette:2026
 p028-t128	13	*			action:p169-03 etape:plf exercice:2026
-p028-t128	14	*			action:p169-03 etape:lfi exercice:2025 sous-action:p169-03-31
+p028-t128	14	*			action:p169-03 etape:lfi exercice:2025 maquette:2026 sous-action:p169-03-31
 p028-t128	15	*			action:p169-03 etape:plf exercice:2026 sous-action:p169-03-31
-p028-t128	16	*			action:p169-03 etape:lfi exercice:2025 sous-action:p169-03-32
+p028-t128	16	*			action:p169-03 etape:lfi exercice:2025 maquette:2026 sous-action:p169-03-32
 p028-t128	17	*			action:p169-03 etape:plf exercice:2026 sous-action:p169-03-32
-p028-t128	18	*			action:p169-03 etape:lfi exercice:2025 sous-action:p169-03-33
+p028-t128	18	*			action:p169-03 etape:lfi exercice:2025 maquette:2026 sous-action:p169-03-33
 p028-t128	19	*			action:p169-03 etape:plf exercice:2026 sous-action:p169-03-33
-p028-t128	20	*			action:p169-03 etape:lfi exercice:2025 sous-action:p169-03-34
+p028-t128	20	*			action:p169-03 etape:lfi exercice:2025 maquette:2026 sous-action:p169-03-34
 p028-t128	21	*			action:p169-03 etape:plf exercice:2026 sous-action:p169-03-34
-p028-t128	22	*			action:p169-03 etape:lfi exercice:2025 sous-action:p169-03-35
+p028-t128	22	*			action:p169-03 etape:lfi exercice:2025 maquette:2026 sous-action:p169-03-35
 p028-t128	23	*			action:p169-03 etape:plf exercice:2026 sous-action:p169-03-35
-p028-t128	24	*			action:p169-03 etape:lfi exercice:2025 sous-action:p169-03-38
+p028-t128	24	*			action:p169-03 etape:lfi exercice:2025 maquette:2026 sous-action:p169-03-38
 p028-t128	25	*			action:p169-03 etape:plf exercice:2026 sous-action:p169-03-38
-p028-t128	26	*			action:p169-03 etape:lfi exercice:2025 sous-action:p169-03-39
+p028-t128	26	*			action:p169-03 etape:lfi exercice:2025 maquette:2026 sous-action:p169-03-39
 p028-t128	27	*			action:p169-03 etape:plf exercice:2026 sous-action:p169-03-39
-p028-t128	28	*			action:p169-07 etape:lfi exercice:2025
+p028-t128	28	*			action:p169-07 etape:lfi exercice:2025 maquette:2026
 p028-t128	29	*			action:p169-07 etape:plf exercice:2026
-p028-t128	30	*			action:p169-08 etape:lfi exercice:2025
+p028-t128	30	*			action:p169-08 etape:lfi exercice:2025 maquette:2026
 p028-t128	31	*			action:p169-08 etape:plf exercice:2026
-p028-t128	32	*			action:p169-09 etape:lfi exercice:2025
+p028-t128	32	*			action:p169-09 etape:lfi exercice:2025 maquette:2026
 p028-t128	33	*			action:p169-09 etape:plf exercice:2026
-p028-t128	34	*			action:p169-09 etape:lfi exercice:2025 sous-action:p169-09-01
+p028-t128	34	*			action:p169-09 etape:lfi exercice:2025 maquette:2026 sous-action:p169-09-01
 p028-t128	35	*			action:p169-09 etape:plf exercice:2026 sous-action:p169-09-01
-p028-t128	36	*			action:p169-09 etape:lfi exercice:2025 sous-action:p169-09-02
+p028-t128	36	*			action:p169-09 etape:lfi exercice:2025 maquette:2026 sous-action:p169-09-02
 p028-t128	37	*			action:p169-09 etape:plf exercice:2026 sous-action:p169-09-02
-p028-t128	38	*			etape:lfi exercice:2025
+p028-t128	38	*			etape:lfi exercice:2025 maquette:2026
 p028-t128	39	*			etape:plf exercice:2026
 p028-t128	0	2	19139000		
 p028-t128	0	3	11290000		
@@ -713,15 +713,15 @@ p073-t251	*	*			budget:budget-general grandeur:ae mission:monde-combattant-memoi
 p073-t251	*	2			titre:t2
 p073-t251	*	3			titre:t3
 p073-t251	*	4			titre:t6
-p073-t251	0	*			action:p158-01 etape:lfi exercice:2025
+p073-t251	0	*			action:p158-01 etape:lfi exercice:2025 maquette:2026
 p073-t251	1	*			action:p158-01 etape:plf exercice:2026
-p073-t251	3	*			action:p158-01 etape:lfi exercice:2025 sous-action:p158-01-01
+p073-t251	3	*			action:p158-01 etape:lfi exercice:2025 maquette:2026 sous-action:p158-01-01
 p073-t251	4	*			action:p158-01 etape:plf exercice:2026 sous-action:p158-01-01
-p073-t251	5	*			action:p158-01 etape:lfi exercice:2025 sous-action:p158-01-02
+p073-t251	5	*			action:p158-01 etape:lfi exercice:2025 maquette:2026 sous-action:p158-01-02
 p073-t251	6	*			action:p158-01 etape:plf exercice:2026 sous-action:p158-01-02
-p073-t251	7	*			action:p158-02 etape:lfi exercice:2025
+p073-t251	7	*			action:p158-02 etape:lfi exercice:2025 maquette:2026
 p073-t251	8	*			action:p158-02 etape:plf exercice:2026
-p073-t251	9	*			etape:lfi exercice:2025
+p073-t251	9	*			etape:lfi exercice:2025 maquette:2026
 p073-t251	10	*			etape:plf exercice:2026
 p073-t251	0	2	1589256		
 p073-t251	0	3	382063		
@@ -767,15 +767,15 @@ p073-t443	*	*			budget:budget-general grandeur:cp mission:monde-combattant-memoi
 p073-t443	*	2			titre:t2
 p073-t443	*	3			titre:t3
 p073-t443	*	4			titre:t6
-p073-t443	0	*			action:p158-01 etape:lfi exercice:2025
+p073-t443	0	*			action:p158-01 etape:lfi exercice:2025 maquette:2026
 p073-t443	1	*			action:p158-01 etape:plf exercice:2026
-p073-t443	3	*			action:p158-01 etape:lfi exercice:2025 sous-action:p158-01-01
+p073-t443	3	*			action:p158-01 etape:lfi exercice:2025 maquette:2026 sous-action:p158-01-01
 p073-t443	4	*			action:p158-01 etape:plf exercice:2026 sous-action:p158-01-01
-p073-t443	5	*			action:p158-01 etape:lfi exercice:2025 sous-action:p158-01-02
+p073-t443	5	*			action:p158-01 etape:lfi exercice:2025 maquette:2026 sous-action:p158-01-02
 p073-t443	6	*			action:p158-01 etape:plf exercice:2026 sous-action:p158-01-02
-p073-t443	7	*			action:p158-02 etape:lfi exercice:2025
+p073-t443	7	*			action:p158-02 etape:lfi exercice:2025 maquette:2026
 p073-t443	8	*			action:p158-02 etape:plf exercice:2026
-p073-t443	9	*			etape:lfi exercice:2025
+p073-t443	9	*			etape:lfi exercice:2025 maquette:2026
 p073-t443	10	*			etape:plf exercice:2026
 p073-t443	0	2	1589256		
 p073-t443	0	3	382063		

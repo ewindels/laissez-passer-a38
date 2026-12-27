@@ -1,8 +1,8 @@
 tableau	rangee	colonne	valeur	facteur	tags
 p011-t260	*	*			budget:budget-general mission:defense unite:euro
-p011-t260	*	1			etape:lfi exercice:2019 grandeur:ae
+p011-t260	*	1			etape:lfi exercice:2019 grandeur:ae maquette:2020
 p011-t260	*	2			etape:plf exercice:2020 grandeur:ae
-p011-t260	*	4			etape:lfi exercice:2019 grandeur:cp
+p011-t260	*	4			etape:lfi exercice:2019 grandeur:cp maquette:2020
 p011-t260	*	5			etape:plf exercice:2020 grandeur:cp
 p011-t260	0	*			programme:p144
 p011-t260	1	*			action:p144-03 programme:p144
@@ -234,9 +234,9 @@ p011-t260	45	2	65346874671
 p011-t260	45	4	44354203916		
 p011-t260	45	5	46075273560		
 p014-t249	*	*			budget:budget-general mission:defense unite:euro
-p014-t249	21	1	54494386400		etape:lfi exercice:2019 grandeur:ae
+p014-t249	21	1	54494386400		etape:lfi exercice:2019 grandeur:ae maquette:2020
 p014-t249	21	2	65346874671		etape:plf exercice:2020 grandeur:ae
-p014-t249	21	4	44354203916		etape:lfi exercice:2019 grandeur:cp
+p014-t249	21	4	44354203916		etape:lfi exercice:2019 grandeur:cp maquette:2020
 p014-t249	21	5	46075273560		etape:plf exercice:2020 grandeur:cp
 p025-t262	*	*			budget:budget-general etape:plf exercice:2020 grandeur:ae mission:defense programme:p144 unite:euro
 p025-t262	*	1			titre:t3
@@ -366,7 +366,7 @@ p025-t525	9	2	172537376
 p025-t525	9	3	61000915		
 p025-t525	9	4	3450000		
 p025-t525	9	5	1547763904		
-p026-t263	*	*			budget:budget-general etape:lfi exercice:2019 grandeur:ae mission:defense programme:p144 unite:euro
+p026-t263	*	*			budget:budget-general etape:lfi exercice:2019 grandeur:ae maquette:2020 mission:defense programme:p144 unite:euro
 p026-t263	*	1			titre:t3
 p026-t263	*	2			titre:t5
 p026-t263	*	3			titre:t6
@@ -400,7 +400,7 @@ p026-t263	16	2	155042799
 p026-t263	16	3	58569821		
 p026-t263	16	4	2000000		
 p026-t263	16	5	1628787470		
-p027-t164	*	*			budget:budget-general etape:lfi exercice:2019 grandeur:cp mission:defense programme:p144 unite:euro
+p027-t164	*	*			budget:budget-general etape:lfi exercice:2019 grandeur:cp maquette:2020 mission:defense programme:p144 unite:euro
 p027-t164	*	1			titre:t3
 p027-t164	*	2			titre:t5
 p027-t164	*	3			titre:t6
@@ -962,7 +962,7 @@ p087-t374	36	2	1444560726
 p087-t374	36	3	197108513		
 p087-t374	36	4	701615		
 p087-t374	36	5	10003787929		
-p089-t263	*	*			budget:budget-general etape:lfi exercice:2019 grandeur:ae mission:defense programme:p178 unite:euro
+p089-t263	*	*			budget:budget-general etape:lfi exercice:2019 grandeur:ae maquette:2020 mission:defense programme:p178 unite:euro
 p089-t263	*	1			titre:t3
 p089-t263	*	2			titre:t5
 p089-t263	*	3			titre:t6
@@ -1062,7 +1062,7 @@ p089-t263	43	2	592546444
 p089-t263	43	3	205194759		
 p089-t263	43	4	701000		
 p089-t263	43	5	14991575939		
-p090-t522	*	*			budget:budget-general etape:lfi exercice:2019 grandeur:cp mission:defense programme:p178 unite:euro
+p090-t522	*	*			budget:budget-general etape:lfi exercice:2019 grandeur:cp maquette:2020 mission:defense programme:p178 unite:euro
 p090-t522	*	1			titre:t3
 p090-t522	*	2			titre:t5
 p090-t522	*	3			titre:t6
@@ -2487,7 +2487,7 @@ p220-t609	74	3	496371922
 p220-t609	74	4	18779727		
 p220-t609	74	5	26407721		
 p220-t609	74	6	21935912887		
-p225-t263	*	*			budget:budget-general etape:lfi exercice:2019 grandeur:ae mission:defense programme:p212 unite:euro
+p225-t263	*	*			budget:budget-general etape:lfi exercice:2019 grandeur:ae maquette:2020 mission:defense programme:p212 unite:euro
 p225-t263	*	1			titre:t2
 p225-t263	*	2			titre:t3
 p225-t263	*	3			titre:t5
@@ -2954,7 +2954,7 @@ p225-t263	73	3	1848860032
 p225-t263	73	4	15077896		
 p225-t263	73	5	2940061		
 p225-t263	73	6	23401808588		
-p228-t504	*	*			budget:budget-general etape:lfi exercice:2019 grandeur:cp mission:defense programme:p212 unite:euro
+p228-t504	*	*			budget:budget-general etape:lfi exercice:2019 grandeur:cp maquette:2020 mission:defense programme:p212 unite:euro
 p228-t504	*	1			titre:t2
 p228-t504	*	2			titre:t3
 p228-t504	*	3			titre:t5
@@ -4360,7 +4360,7 @@ p325-t262	81	1	1300346012
 p325-t262	81	2	24014691266		
 p325-t262	81	3	37249497		
 p325-t262	81	4	25352286775		
-p331-t263	*	*			budget:budget-general etape:lfi exercice:2019 grandeur:ae mission:defense programme:p146 unite:euro
+p331-t263	*	*			budget:budget-general etape:lfi exercice:2019 grandeur:ae maquette:2020 mission:defense programme:p146 unite:euro
 p331-t263	*	1			titre:t3
 p331-t263	*	2			titre:t5
 p331-t263	*	3			titre:t6
@@ -4438,7 +4438,7 @@ p331-t263	98	1	1314607971
 p331-t263	98	2	13135752617		
 p331-t263	98	3	21853815		
 p331-t263	98	4	14472214403		
-p334-t564	*	*			budget:budget-general etape:lfi exercice:2019 grandeur:cp mission:defense programme:p146 unite:euro
+p334-t564	*	*			budget:budget-general etape:lfi exercice:2019 grandeur:cp maquette:2020 mission:defense programme:p146 unite:euro
 p334-t564	*	1			titre:t3
 p334-t564	*	2			titre:t5
 p334-t564	*	3			titre:t6

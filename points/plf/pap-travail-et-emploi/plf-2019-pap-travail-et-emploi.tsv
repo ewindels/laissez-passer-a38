@@ -1,8 +1,8 @@
 tableau	rangee	colonne	valeur	facteur	tags
 p014-t256	*	*			budget:budget-general mission:travail-et-emploi unite:euro
-p014-t256	*	1			etape:lfi exercice:2018 grandeur:ae
+p014-t256	*	1			etape:lfi exercice:2018 grandeur:ae maquette:2019
 p014-t256	*	2			etape:plf exercice:2019 grandeur:ae
-p014-t256	*	4			etape:lfi exercice:2018 grandeur:cp
+p014-t256	*	4			etape:lfi exercice:2018 grandeur:cp maquette:2019
 p014-t256	*	5			etape:plf exercice:2019 grandeur:cp
 p014-t256	0	*			programme:p102
 p014-t256	1	*			action:p102-01 programme:p102
@@ -130,9 +130,9 @@ p014-t256	26	2	101512491
 p014-t256	26	4	99737761		
 p014-t256	26	5	101512491		
 p016-t243	*	*			budget:budget-general mission:travail-et-emploi unite:euro
-p016-t243	15	1	13872016299		etape:lfi exercice:2018 grandeur:ae
+p016-t243	15	1	13872016299		etape:lfi exercice:2018 grandeur:ae maquette:2019
 p016-t243	15	2	13375433069		etape:plf exercice:2019 grandeur:ae
-p016-t243	15	4	15361558729		etape:lfi exercice:2018 grandeur:cp
+p016-t243	15	4	15361558729		etape:lfi exercice:2018 grandeur:cp maquette:2019
 p016-t243	15	5	12415918883		etape:plf exercice:2019 grandeur:cp
 p033-t255	*	*			budget:budget-general etape:plf exercice:2019 grandeur:ae mission:travail-et-emploi programme:p102 unite:euro
 p033-t255	*	1			titre:t3
@@ -208,7 +208,7 @@ p033-t528	7	1	1472199351
 p033-t528	7	2	4974589400		
 p033-t528	7	3	3000000		
 p033-t528	7	4	6449788751		
-p034-t255	*	*			budget:budget-general etape:lfi exercice:2018 grandeur:ae mission:travail-et-emploi programme:p102 unite:euro
+p034-t255	*	*			budget:budget-general etape:lfi exercice:2018 grandeur:ae maquette:2019 mission:travail-et-emploi programme:p102 unite:euro
 p034-t255	*	1			titre:t3
 p034-t255	*	2			titre:t6
 p034-t255	*	3			titre:t7
@@ -246,7 +246,7 @@ p034-t255	7	1	1564785867
 p034-t255	7	2	5586334398		
 p034-t255	7	3	3000000		
 p034-t255	7	4	7154120265		
-p034-t528	*	*			budget:budget-general etape:lfi exercice:2018 grandeur:cp mission:travail-et-emploi programme:p102 unite:euro
+p034-t528	*	*			budget:budget-general etape:lfi exercice:2018 grandeur:cp maquette:2019 mission:travail-et-emploi programme:p102 unite:euro
 p034-t528	*	1			titre:t3
 p034-t528	*	2			titre:t6
 p034-t528	*	3			titre:t7
@@ -414,7 +414,7 @@ p089-t256	9	3	387707859
 p089-t256	10	1	7121650		
 p089-t256	10	2	5181641673		
 p089-t256	10	3	5188763323		
-p090-t255	*	*			budget:budget-general etape:lfi exercice:2018 grandeur:ae mission:travail-et-emploi programme:p103 unite:euro
+p090-t255	*	*			budget:budget-general etape:lfi exercice:2018 grandeur:ae maquette:2019 mission:travail-et-emploi programme:p103 unite:euro
 p090-t255	*	1			titre:t3
 p090-t255	*	2			titre:t6
 p090-t255	0	*			action:p103-01
@@ -452,7 +452,7 @@ p090-t255	9	3	751650282
 p090-t255	10	1	12386722		
 p090-t255	10	2	5863934916		
 p090-t255	10	3	5876321638		
-p090-t614	*	*			budget:budget-general etape:lfi exercice:2018 grandeur:cp mission:travail-et-emploi programme:p103 unite:euro
+p090-t614	*	*			budget:budget-general etape:lfi exercice:2018 grandeur:cp maquette:2019 mission:travail-et-emploi programme:p103 unite:euro
 p090-t614	*	1			titre:t3
 p090-t614	*	2			titre:t6
 p090-t614	0	*			action:p103-01
@@ -585,7 +585,7 @@ p145-t694	2	3	42447570
 p145-t694	4	1	25132570		
 p145-t694	4	2	62942000		
 p145-t694	4	3	88074570		
-p147-t255	*	*			budget:budget-general etape:lfi exercice:2018 grandeur:ae mission:travail-et-emploi programme:p111 unite:euro
+p147-t255	*	*			budget:budget-general etape:lfi exercice:2018 grandeur:ae maquette:2019 mission:travail-et-emploi programme:p111 unite:euro
 p147-t255	*	1			titre:t3
 p147-t255	*	2			titre:t6
 p147-t255	0	*			action:p111-01
@@ -603,7 +603,7 @@ p147-t255	2	3	106493659
 p147-t255	4	1	22029799		
 p147-t255	4	2	132898589		
 p147-t255	4	3	154928388		
-p147-t412	*	*			budget:budget-general etape:lfi exercice:2018 grandeur:cp mission:travail-et-emploi programme:p111 unite:euro
+p147-t412	*	*			budget:budget-general etape:lfi exercice:2018 grandeur:cp maquette:2019 mission:travail-et-emploi programme:p111 unite:euro
 p147-t412	*	1			titre:t3
 p147-t412	*	2			titre:t6
 p147-t412	0	*			action:p111-01
@@ -729,7 +729,7 @@ p178-t256	12	1	614456970
 p178-t256	12	2	74640880		
 p178-t256	12	3	194389		
 p178-t256	12	4	689292239		
-p179-t255	*	*			budget:budget-general etape:lfi exercice:2018 grandeur:ae mission:travail-et-emploi programme:p155 unite:euro
+p179-t255	*	*			budget:budget-general etape:lfi exercice:2018 grandeur:ae maquette:2019 mission:travail-et-emploi programme:p155 unite:euro
 p179-t255	*	1			titre:t2
 p179-t255	*	2			titre:t3
 p179-t255	*	3			titre:t6
@@ -771,7 +771,7 @@ p179-t255	12	1	622445831
 p179-t255	12	2	63992926		
 p179-t255	12	3	207251		
 p179-t255	12	4	686646008		
-p179-t587	*	*			budget:budget-general etape:lfi exercice:2018 grandeur:cp mission:travail-et-emploi programme:p155 unite:euro
+p179-t587	*	*			budget:budget-general etape:lfi exercice:2018 grandeur:cp maquette:2019 mission:travail-et-emploi programme:p155 unite:euro
 p179-t587	*	1			titre:t2
 p179-t587	*	2			titre:t3
 p179-t587	*	3			titre:t6

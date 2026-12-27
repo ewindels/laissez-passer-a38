@@ -1,8 +1,8 @@
 tableau	rangee	colonne	valeur	facteur	tags
 p012-t249	*	*			budget:budget-general mission:prets-a-des-etats-etrangers unite:euro
-p012-t249	*	1			etape:lfi exercice:2021 grandeur:ae
+p012-t249	*	1			etape:lfi exercice:2021 grandeur:ae maquette:2022
 p012-t249	*	2			etape:plf exercice:2022 grandeur:ae
-p012-t249	*	4			etape:lfi exercice:2021 grandeur:cp
+p012-t249	*	4			etape:lfi exercice:2021 grandeur:cp maquette:2022
 p012-t249	*	5			etape:plf exercice:2022 grandeur:cp
 p012-t249	0	*			programme:p851
 p012-t249	1	*			action:p851-01 programme:p851
@@ -49,9 +49,9 @@ p012-t249	8	2	1224028997
 p012-t249	8	4	1274302676		
 p012-t249	8	5	725331569		
 p013-t249	*	*			budget:budget-general mission:prets-a-des-etats-etrangers unite:euro
-p013-t249	7	1	1554744526		etape:lfi exercice:2021 grandeur:ae
+p013-t249	7	1	1554744526		etape:lfi exercice:2021 grandeur:ae maquette:2022
 p013-t249	7	2	1224028997		etape:plf exercice:2022 grandeur:ae
-p013-t249	7	4	1274302676		etape:lfi exercice:2021 grandeur:cp
+p013-t249	7	4	1274302676		etape:lfi exercice:2021 grandeur:cp maquette:2022
 p013-t249	7	5	725331569		etape:plf exercice:2022 grandeur:cp
 p019-t262	*	*			budget:budget-general etape:plf exercice:2022 grandeur:ae mission:prets-a-des-etats-etrangers programme:p851 titre:t7 unite:euro
 p019-t262	0	1	1000000000		action:p851-01
@@ -59,10 +59,10 @@ p019-t262	1	1	1000000000
 p019-t395	*	*			budget:budget-general etape:plf exercice:2022 grandeur:cp mission:prets-a-des-etats-etrangers programme:p851 titre:t7 unite:euro
 p019-t395	0	1	311302572		action:p851-01
 p019-t395	1	1	311302572		
-p020-t263	*	*			budget:budget-general etape:lfi exercice:2021 grandeur:ae mission:prets-a-des-etats-etrangers programme:p851 titre:t7 unite:euro
+p020-t263	*	*			budget:budget-general etape:lfi exercice:2021 grandeur:ae maquette:2022 mission:prets-a-des-etats-etrangers programme:p851 titre:t7 unite:euro
 p020-t263	0	1	1000000000		action:p851-01
 p020-t263	1	1	1000000000		
-p020-t396	*	*			budget:budget-general etape:lfi exercice:2021 grandeur:cp mission:prets-a-des-etats-etrangers programme:p851 titre:t7 unite:euro
+p020-t396	*	*			budget:budget-general etape:lfi exercice:2021 grandeur:cp maquette:2022 mission:prets-a-des-etats-etrangers programme:p851 titre:t7 unite:euro
 p020-t396	0	1	461558150		action:p851-01
 p020-t396	1	1	461558150		
 p021-t286	*	*			budget:budget-general etape:plf exercice:2022 mission:prets-a-des-etats-etrangers programme:p851 unite:euro
@@ -91,10 +91,10 @@ p031-t262	1	1	224028997
 p031-t387	*	*			budget:budget-general etape:plf exercice:2022 grandeur:cp mission:prets-a-des-etats-etrangers programme:p852 titre:t7 unite:euro
 p031-t387	0	1	224028997		action:p852-01
 p031-t387	1	1	224028997		
-p032-t263	*	*			budget:budget-general etape:lfi exercice:2021 grandeur:ae mission:prets-a-des-etats-etrangers programme:p852 titre:t7 unite:euro
+p032-t263	*	*			budget:budget-general etape:lfi exercice:2021 grandeur:ae maquette:2022 mission:prets-a-des-etats-etrangers programme:p852 titre:t7 unite:euro
 p032-t263	0	1	554744526		action:p852-01
 p032-t263	1	1	554744526		
-p032-t388	*	*			budget:budget-general etape:lfi exercice:2021 grandeur:cp mission:prets-a-des-etats-etrangers programme:p852 titre:t7 unite:euro
+p032-t388	*	*			budget:budget-general etape:lfi exercice:2021 grandeur:cp maquette:2022 mission:prets-a-des-etats-etrangers programme:p852 titre:t7 unite:euro
 p032-t388	0	1	554744526		action:p852-01
 p032-t388	1	1	554744526		
 p033-t286	*	*			budget:budget-general etape:plf exercice:2022 mission:prets-a-des-etats-etrangers programme:p852 unite:euro
@@ -123,10 +123,10 @@ p039-t262	1	1	0
 p039-t387	*	*			budget:budget-general etape:plf exercice:2022 grandeur:cp mission:prets-a-des-etats-etrangers programme:p853 titre:t7 unite:euro
 p039-t387	0	1	190000000		action:p853-01
 p039-t387	1	1	190000000		
-p040-t263	*	*			budget:budget-general etape:lfi exercice:2021 grandeur:ae mission:prets-a-des-etats-etrangers programme:p853 titre:t7 unite:euro
+p040-t263	*	*			budget:budget-general etape:lfi exercice:2021 grandeur:ae maquette:2022 mission:prets-a-des-etats-etrangers programme:p853 titre:t7 unite:euro
 p040-t263	0	1	0		action:p853-01
 p040-t263	1	1	0		
-p040-t388	*	*			budget:budget-general etape:lfi exercice:2021 grandeur:cp mission:prets-a-des-etats-etrangers programme:p853 titre:t7 unite:euro
+p040-t388	*	*			budget:budget-general etape:lfi exercice:2021 grandeur:cp maquette:2022 mission:prets-a-des-etats-etrangers programme:p853 titre:t7 unite:euro
 p040-t388	0	1	258000000		action:p853-01
 p040-t388	1	1	258000000		
 p041-t286	*	*			budget:budget-general etape:plf exercice:2022 mission:prets-a-des-etats-etrangers programme:p853 unite:euro

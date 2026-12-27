@@ -2,61 +2,61 @@ tableau	rangee	colonne	valeur	facteur	tags
 p015-t169	*	*			budget:budget-general mission:direction-de-l-action-du-gouvernement unite:euro
 p015-t169	*	2			grandeur:ae
 p015-t169	*	5			grandeur:cp
-p015-t169	0	*			etape:lfi exercice:2026 programme:p129
+p015-t169	0	*			etape:lfi exercice:2026 maquette:2027 programme:p129
 p015-t169	1	*			etape:plf exercice:2027 programme:p129
-p015-t169	2	*			action:p129-01 etape:lfi exercice:2026 programme:p129
+p015-t169	2	*			action:p129-01 etape:lfi exercice:2026 maquette:2027 programme:p129
 p015-t169	3	*			action:p129-01 etape:plf exercice:2027 programme:p129
-p015-t169	4	*			action:p129-02 etape:lfi exercice:2026 programme:p129
+p015-t169	4	*			action:p129-02 etape:lfi exercice:2026 maquette:2027 programme:p129
 p015-t169	5	*			action:p129-02 etape:plf exercice:2027 programme:p129
-p015-t169	6	*			action:p129-03 etape:lfi exercice:2026 programme:p129
+p015-t169	6	*			action:p129-03 etape:lfi exercice:2026 maquette:2027 programme:p129
 p015-t169	7	*			action:p129-03 etape:plf exercice:2027 programme:p129
-p015-t169	8	*			action:p129-10 etape:lfi exercice:2026 programme:p129
+p015-t169	8	*			action:p129-10 etape:lfi exercice:2026 maquette:2027 programme:p129
 p015-t169	9	*			action:p129-10 etape:plf exercice:2027 programme:p129
-p015-t169	10	*			action:p129-11 etape:lfi exercice:2026 programme:p129
+p015-t169	10	*			action:p129-11 etape:lfi exercice:2026 maquette:2027 programme:p129
 p015-t169	11	*			action:p129-11 etape:plf exercice:2027 programme:p129
-p015-t169	12	*			action:p129-13 etape:lfi exercice:2026 programme:p129
+p015-t169	12	*			action:p129-13 etape:lfi exercice:2026 maquette:2027 programme:p129
 p015-t169	13	*			action:p129-13 etape:plf exercice:2027 programme:p129
-p015-t169	14	*			action:p129-15 etape:lfi exercice:2026 programme:p129
+p015-t169	14	*			action:p129-15 etape:lfi exercice:2026 maquette:2027 programme:p129
 p015-t169	15	*			action:p129-15 etape:plf exercice:2027 programme:p129
-p015-t169	16	*			action:p129-16 etape:lfi exercice:2026 programme:p129
+p015-t169	16	*			action:p129-16 etape:lfi exercice:2026 maquette:2027 programme:p129
 p015-t169	17	*			action:p129-16 etape:plf exercice:2027 programme:p129
-p015-t169	18	*			action:p129-16 etape:lfi exercice:2026 programme:p129 sous-action:p129-16-01
+p015-t169	18	*			action:p129-16 etape:lfi exercice:2026 maquette:2027 programme:p129 sous-action:p129-16-01
 p015-t169	19	*			action:p129-16 etape:plf exercice:2027 programme:p129 sous-action:p129-16-01
-p015-t169	20	*			action:p129-16 etape:lfi exercice:2026 programme:p129 sous-action:p129-16-02
+p015-t169	20	*			action:p129-16 etape:lfi exercice:2026 maquette:2027 programme:p129 sous-action:p129-16-02
 p015-t169	21	*			action:p129-16 etape:plf exercice:2027 programme:p129 sous-action:p129-16-02
-p015-t169	22	*			action:p129-16 etape:lfi exercice:2026 programme:p129 sous-action:p129-16-03
+p015-t169	22	*			action:p129-16 etape:lfi exercice:2026 maquette:2027 programme:p129 sous-action:p129-16-03
 p015-t169	23	*			action:p129-16 etape:plf exercice:2027 programme:p129 sous-action:p129-16-03
-p015-t169	24	*			action:p129-16 etape:lfi exercice:2026 programme:p129 sous-action:p129-16-04
-p015-t169	26	*			action:p129-16 etape:lfi exercice:2026 programme:p129 sous-action:p129-16-05
+p015-t169	24	*			action:p129-16 etape:lfi exercice:2026 maquette:2027 programme:p129 sous-action:p129-16-04
+p015-t169	26	*			action:p129-16 etape:lfi exercice:2026 maquette:2027 programme:p129 sous-action:p129-16-05
 p015-t169	27	*			action:p129-16 etape:plf exercice:2027 programme:p129 sous-action:p129-16-05
-p015-t169	28	*			action:p129-17 etape:lfi exercice:2026 programme:p129
+p015-t169	28	*			action:p129-17 etape:lfi exercice:2026 maquette:2027 programme:p129
 p015-t169	29	*			action:p129-17 etape:plf exercice:2027 programme:p129
-p015-t169	30	*			etape:lfi exercice:2026 programme:p308
+p015-t169	30	*			etape:lfi exercice:2026 maquette:2027 programme:p308
 p015-t169	31	*			etape:plf exercice:2027 programme:p308
-p015-t169	32	*			action:p308-02 etape:lfi exercice:2026 programme:p308
+p015-t169	32	*			action:p308-02 etape:lfi exercice:2026 maquette:2027 programme:p308
 p015-t169	33	*			action:p308-02 etape:plf exercice:2027 programme:p308
-p015-t169	34	*			action:p308-03 etape:lfi exercice:2026 programme:p308
+p015-t169	34	*			action:p308-03 etape:lfi exercice:2026 maquette:2027 programme:p308
 p015-t169	35	*			action:p308-03 etape:plf exercice:2027 programme:p308
-p015-t169	36	*			action:p308-05 etape:lfi exercice:2026 programme:p308
+p015-t169	36	*			action:p308-05 etape:lfi exercice:2026 maquette:2027 programme:p308
 p015-t169	37	*			action:p308-05 etape:plf exercice:2027 programme:p308
-p015-t169	38	*			action:p308-06 etape:lfi exercice:2026 programme:p308
+p015-t169	38	*			action:p308-06 etape:lfi exercice:2026 maquette:2027 programme:p308
 p015-t169	39	*			action:p308-06 etape:plf exercice:2027 programme:p308
-p015-t169	40	*			action:p308-06 etape:lfi exercice:2026 programme:p308 sous-action:p308-06-01
+p015-t169	40	*			action:p308-06 etape:lfi exercice:2026 maquette:2027 programme:p308 sous-action:p308-06-01
 p015-t169	41	*			action:p308-06 etape:plf exercice:2027 programme:p308 sous-action:p308-06-01
-p015-t169	42	*			action:p308-06 etape:lfi exercice:2026 programme:p308 sous-action:p308-06-02
-p015-t169	44	*			action:p308-06 etape:lfi exercice:2026 programme:p308 sous-action:p308-06-03
-p015-t169	46	*			action:p308-09 etape:lfi exercice:2026 programme:p308
+p015-t169	42	*			action:p308-06 etape:lfi exercice:2026 maquette:2027 programme:p308 sous-action:p308-06-02
+p015-t169	44	*			action:p308-06 etape:lfi exercice:2026 maquette:2027 programme:p308 sous-action:p308-06-03
+p015-t169	46	*			action:p308-09 etape:lfi exercice:2026 maquette:2027 programme:p308
 p015-t169	47	*			action:p308-09 etape:plf exercice:2027 programme:p308
-p015-t169	48	*			action:p308-10 etape:lfi exercice:2026 programme:p308
+p015-t169	48	*			action:p308-10 etape:lfi exercice:2026 maquette:2027 programme:p308
 p015-t169	49	*			action:p308-10 etape:plf exercice:2027 programme:p308
-p015-t169	50	*			action:p308-12 etape:lfi exercice:2026 programme:p308
+p015-t169	50	*			action:p308-12 etape:lfi exercice:2026 maquette:2027 programme:p308
 p015-t169	51	*			action:p308-12 etape:plf exercice:2027 programme:p308
-p015-t169	52	*			action:p308-13 etape:lfi exercice:2026 programme:p308
+p015-t169	52	*			action:p308-13 etape:lfi exercice:2026 maquette:2027 programme:p308
 p015-t169	53	*			action:p308-13 etape:plf exercice:2027 programme:p308
 p015-t169	54	*			action:p308-14 etape:plf exercice:2027 programme:p308
 p015-t169	55	*			action:p308-15 etape:plf exercice:2027 programme:p308
 p015-t169	56	*			action:p308-16 etape:plf exercice:2027 programme:p308
-p015-t169	57	*			etape:lfi exercice:2026
+p015-t169	57	*			etape:lfi exercice:2026 maquette:2027
 p015-t169	58	*			etape:plf exercice:2027
 p015-t169	0	2	882040008		
 p015-t169	0	5	912311113		
@@ -175,35 +175,35 @@ p041-t267	*	2			titre:t2
 p041-t267	*	3			titre:t3
 p041-t267	*	4			titre:t5
 p041-t267	*	5			titre:t6
-p041-t267	0	*			action:p129-01 etape:lfi exercice:2026
+p041-t267	0	*			action:p129-01 etape:lfi exercice:2026 maquette:2027
 p041-t267	1	*			action:p129-01 etape:plf exercice:2027
-p041-t267	2	*			action:p129-02 etape:lfi exercice:2026
+p041-t267	2	*			action:p129-02 etape:lfi exercice:2026 maquette:2027
 p041-t267	3	*			action:p129-02 etape:plf exercice:2027
-p041-t267	4	*			action:p129-03 etape:lfi exercice:2026
+p041-t267	4	*			action:p129-03 etape:lfi exercice:2026 maquette:2027
 p041-t267	5	*			action:p129-03 etape:plf exercice:2027
-p041-t267	6	*			action:p129-10 etape:lfi exercice:2026
+p041-t267	6	*			action:p129-10 etape:lfi exercice:2026 maquette:2027
 p041-t267	7	*			action:p129-10 etape:plf exercice:2027
-p041-t267	8	*			action:p129-11 etape:lfi exercice:2026
+p041-t267	8	*			action:p129-11 etape:lfi exercice:2026 maquette:2027
 p041-t267	9	*			action:p129-11 etape:plf exercice:2027
-p041-t267	10	*			action:p129-13 etape:lfi exercice:2026
+p041-t267	10	*			action:p129-13 etape:lfi exercice:2026 maquette:2027
 p041-t267	11	*			action:p129-13 etape:plf exercice:2027
-p041-t267	12	*			action:p129-15 etape:lfi exercice:2026
+p041-t267	12	*			action:p129-15 etape:lfi exercice:2026 maquette:2027
 p041-t267	13	*			action:p129-15 etape:plf exercice:2027
-p041-t267	14	*			action:p129-16 etape:lfi exercice:2026
+p041-t267	14	*			action:p129-16 etape:lfi exercice:2026 maquette:2027
 p041-t267	15	*			action:p129-16 etape:plf exercice:2027
-p041-t267	16	*			action:p129-16 etape:lfi exercice:2026 sous-action:p129-16-01
+p041-t267	16	*			action:p129-16 etape:lfi exercice:2026 maquette:2027 sous-action:p129-16-01
 p041-t267	17	*			action:p129-16 etape:plf exercice:2027 sous-action:p129-16-01
-p041-t267	18	*			action:p129-16 etape:lfi exercice:2026 sous-action:p129-16-02
+p041-t267	18	*			action:p129-16 etape:lfi exercice:2026 maquette:2027 sous-action:p129-16-02
 p041-t267	19	*			action:p129-16 etape:plf exercice:2027 sous-action:p129-16-02
-p041-t267	20	*			action:p129-16 etape:lfi exercice:2026 sous-action:p129-16-03
+p041-t267	20	*			action:p129-16 etape:lfi exercice:2026 maquette:2027 sous-action:p129-16-03
 p041-t267	21	*			action:p129-16 etape:plf exercice:2027 sous-action:p129-16-03
-p041-t267	22	*			action:p129-16 etape:lfi exercice:2026 sous-action:p129-16-04
+p041-t267	22	*			action:p129-16 etape:lfi exercice:2026 maquette:2027 sous-action:p129-16-04
 p041-t267	23	*			action:p129-16 etape:plf exercice:2027 sous-action:p129-16-04
-p041-t267	24	*			action:p129-16 etape:lfi exercice:2026 sous-action:p129-16-05
+p041-t267	24	*			action:p129-16 etape:lfi exercice:2026 maquette:2027 sous-action:p129-16-05
 p041-t267	25	*			action:p129-16 etape:plf exercice:2027 sous-action:p129-16-05
-p041-t267	26	*			action:p129-17 etape:lfi exercice:2026
+p041-t267	26	*			action:p129-17 etape:lfi exercice:2026 maquette:2027
 p041-t267	27	*			action:p129-17 etape:plf exercice:2027
-p041-t267	28	*			etape:lfi exercice:2026
+p041-t267	28	*			etape:lfi exercice:2026 maquette:2027
 p041-t267	29	*			etape:plf exercice:2027
 p041-t267	0	2	74971385		
 p041-t267	0	3	14790995		
@@ -360,35 +360,35 @@ p041-t705	*	2			titre:t2
 p041-t705	*	3			titre:t3
 p041-t705	*	4			titre:t5
 p041-t705	*	5			titre:t6
-p041-t705	0	*			action:p129-01 etape:lfi exercice:2026
+p041-t705	0	*			action:p129-01 etape:lfi exercice:2026 maquette:2027
 p041-t705	1	*			action:p129-01 etape:plf exercice:2027
-p041-t705	2	*			action:p129-02 etape:lfi exercice:2026
+p041-t705	2	*			action:p129-02 etape:lfi exercice:2026 maquette:2027
 p041-t705	3	*			action:p129-02 etape:plf exercice:2027
-p041-t705	4	*			action:p129-03 etape:lfi exercice:2026
+p041-t705	4	*			action:p129-03 etape:lfi exercice:2026 maquette:2027
 p041-t705	5	*			action:p129-03 etape:plf exercice:2027
-p041-t705	6	*			action:p129-10 etape:lfi exercice:2026
+p041-t705	6	*			action:p129-10 etape:lfi exercice:2026 maquette:2027
 p041-t705	7	*			action:p129-10 etape:plf exercice:2027
-p041-t705	8	*			action:p129-11 etape:lfi exercice:2026
+p041-t705	8	*			action:p129-11 etape:lfi exercice:2026 maquette:2027
 p041-t705	9	*			action:p129-11 etape:plf exercice:2027
-p041-t705	10	*			action:p129-13 etape:lfi exercice:2026
+p041-t705	10	*			action:p129-13 etape:lfi exercice:2026 maquette:2027
 p041-t705	11	*			action:p129-13 etape:plf exercice:2027
-p041-t705	12	*			action:p129-15 etape:lfi exercice:2026
+p041-t705	12	*			action:p129-15 etape:lfi exercice:2026 maquette:2027
 p041-t705	13	*			action:p129-15 etape:plf exercice:2027
-p041-t705	14	*			action:p129-16 etape:lfi exercice:2026
+p041-t705	14	*			action:p129-16 etape:lfi exercice:2026 maquette:2027
 p041-t705	15	*			action:p129-16 etape:plf exercice:2027
-p041-t705	16	*			action:p129-16 etape:lfi exercice:2026 sous-action:p129-16-01
+p041-t705	16	*			action:p129-16 etape:lfi exercice:2026 maquette:2027 sous-action:p129-16-01
 p041-t705	17	*			action:p129-16 etape:plf exercice:2027 sous-action:p129-16-01
-p041-t705	18	*			action:p129-16 etape:lfi exercice:2026 sous-action:p129-16-02
+p041-t705	18	*			action:p129-16 etape:lfi exercice:2026 maquette:2027 sous-action:p129-16-02
 p041-t705	19	*			action:p129-16 etape:plf exercice:2027 sous-action:p129-16-02
-p041-t705	20	*			action:p129-16 etape:lfi exercice:2026 sous-action:p129-16-03
+p041-t705	20	*			action:p129-16 etape:lfi exercice:2026 maquette:2027 sous-action:p129-16-03
 p041-t705	21	*			action:p129-16 etape:plf exercice:2027 sous-action:p129-16-03
-p041-t705	22	*			action:p129-16 etape:lfi exercice:2026 sous-action:p129-16-04
+p041-t705	22	*			action:p129-16 etape:lfi exercice:2026 maquette:2027 sous-action:p129-16-04
 p041-t705	23	*			action:p129-16 etape:plf exercice:2027 sous-action:p129-16-04
-p041-t705	24	*			action:p129-16 etape:lfi exercice:2026 sous-action:p129-16-05
+p041-t705	24	*			action:p129-16 etape:lfi exercice:2026 maquette:2027 sous-action:p129-16-05
 p041-t705	25	*			action:p129-16 etape:plf exercice:2027 sous-action:p129-16-05
-p041-t705	26	*			action:p129-17 etape:lfi exercice:2026
+p041-t705	26	*			action:p129-17 etape:lfi exercice:2026 maquette:2027
 p041-t705	27	*			action:p129-17 etape:plf exercice:2027
-p041-t705	28	*			etape:lfi exercice:2026
+p041-t705	28	*			etape:lfi exercice:2026 maquette:2027
 p041-t705	29	*			etape:plf exercice:2027
 p041-t705	0	2	74971385		
 p041-t705	0	3	14790995		
@@ -663,35 +663,35 @@ p128-t267	*	2			titre:t2
 p128-t267	*	3			titre:t3
 p128-t267	*	4			titre:t5
 p128-t267	*	5			titre:t6
-p128-t267	0	*			action:p308-02 etape:lfi exercice:2026
+p128-t267	0	*			action:p308-02 etape:lfi exercice:2026 maquette:2027
 p128-t267	1	*			action:p308-02 etape:plf exercice:2027
-p128-t267	2	*			action:p308-03 etape:lfi exercice:2026
+p128-t267	2	*			action:p308-03 etape:lfi exercice:2026 maquette:2027
 p128-t267	3	*			action:p308-03 etape:plf exercice:2027
-p128-t267	4	*			action:p308-05 etape:lfi exercice:2026
+p128-t267	4	*			action:p308-05 etape:lfi exercice:2026 maquette:2027
 p128-t267	5	*			action:p308-05 etape:plf exercice:2027
-p128-t267	6	*			action:p308-06 etape:lfi exercice:2026
+p128-t267	6	*			action:p308-06 etape:lfi exercice:2026 maquette:2027
 p128-t267	7	*			action:p308-06 etape:plf exercice:2027
-p128-t267	8	*			action:p308-06 etape:lfi exercice:2026 sous-action:p308-06-01
+p128-t267	8	*			action:p308-06 etape:lfi exercice:2026 maquette:2027 sous-action:p308-06-01
 p128-t267	9	*			action:p308-06 etape:plf exercice:2027 sous-action:p308-06-01
-p128-t267	10	*			action:p308-06 etape:lfi exercice:2026 sous-action:p308-06-02
+p128-t267	10	*			action:p308-06 etape:lfi exercice:2026 maquette:2027 sous-action:p308-06-02
 p128-t267	11	*			action:p308-06 etape:plf exercice:2027 sous-action:p308-06-02
-p128-t267	12	*			action:p308-06 etape:lfi exercice:2026 sous-action:p308-06-03
+p128-t267	12	*			action:p308-06 etape:lfi exercice:2026 maquette:2027 sous-action:p308-06-03
 p128-t267	13	*			action:p308-06 etape:plf exercice:2027 sous-action:p308-06-03
-p128-t267	14	*			action:p308-09 etape:lfi exercice:2026
+p128-t267	14	*			action:p308-09 etape:lfi exercice:2026 maquette:2027
 p128-t267	15	*			action:p308-09 etape:plf exercice:2027
-p128-t267	16	*			action:p308-10 etape:lfi exercice:2026
+p128-t267	16	*			action:p308-10 etape:lfi exercice:2026 maquette:2027
 p128-t267	17	*			action:p308-10 etape:plf exercice:2027
-p128-t267	18	*			action:p308-12 etape:lfi exercice:2026
+p128-t267	18	*			action:p308-12 etape:lfi exercice:2026 maquette:2027
 p128-t267	19	*			action:p308-12 etape:plf exercice:2027
-p128-t267	20	*			action:p308-13 etape:lfi exercice:2026
+p128-t267	20	*			action:p308-13 etape:lfi exercice:2026 maquette:2027
 p128-t267	21	*			action:p308-13 etape:plf exercice:2027
-p128-t267	22	*			action:p308-14 etape:lfi exercice:2026
+p128-t267	22	*			action:p308-14 etape:lfi exercice:2026 maquette:2027
 p128-t267	23	*			action:p308-14 etape:plf exercice:2027
-p128-t267	24	*			action:p308-15 etape:lfi exercice:2026
+p128-t267	24	*			action:p308-15 etape:lfi exercice:2026 maquette:2027
 p128-t267	25	*			action:p308-15 etape:plf exercice:2027
-p128-t267	26	*			action:p308-16 etape:lfi exercice:2026
+p128-t267	26	*			action:p308-16 etape:lfi exercice:2026 maquette:2027
 p128-t267	27	*			action:p308-16 etape:plf exercice:2027
-p128-t267	28	*			etape:lfi exercice:2026
+p128-t267	28	*			etape:lfi exercice:2026 maquette:2027
 p128-t267	29	*			etape:plf exercice:2027
 p128-t267	0	2	26824046		
 p128-t267	0	3	4081361		
@@ -848,35 +848,35 @@ p128-t689	*	2			titre:t2
 p128-t689	*	3			titre:t3
 p128-t689	*	4			titre:t5
 p128-t689	*	5			titre:t6
-p128-t689	0	*			action:p308-02 etape:lfi exercice:2026
+p128-t689	0	*			action:p308-02 etape:lfi exercice:2026 maquette:2027
 p128-t689	1	*			action:p308-02 etape:plf exercice:2027
-p128-t689	2	*			action:p308-03 etape:lfi exercice:2026
+p128-t689	2	*			action:p308-03 etape:lfi exercice:2026 maquette:2027
 p128-t689	3	*			action:p308-03 etape:plf exercice:2027
-p128-t689	4	*			action:p308-05 etape:lfi exercice:2026
+p128-t689	4	*			action:p308-05 etape:lfi exercice:2026 maquette:2027
 p128-t689	5	*			action:p308-05 etape:plf exercice:2027
-p128-t689	6	*			action:p308-06 etape:lfi exercice:2026
+p128-t689	6	*			action:p308-06 etape:lfi exercice:2026 maquette:2027
 p128-t689	7	*			action:p308-06 etape:plf exercice:2027
-p128-t689	8	*			action:p308-06 etape:lfi exercice:2026 sous-action:p308-06-01
+p128-t689	8	*			action:p308-06 etape:lfi exercice:2026 maquette:2027 sous-action:p308-06-01
 p128-t689	9	*			action:p308-06 etape:plf exercice:2027 sous-action:p308-06-01
-p128-t689	10	*			action:p308-06 etape:lfi exercice:2026 sous-action:p308-06-02
+p128-t689	10	*			action:p308-06 etape:lfi exercice:2026 maquette:2027 sous-action:p308-06-02
 p128-t689	11	*			action:p308-06 etape:plf exercice:2027 sous-action:p308-06-02
-p128-t689	12	*			action:p308-06 etape:lfi exercice:2026 sous-action:p308-06-03
+p128-t689	12	*			action:p308-06 etape:lfi exercice:2026 maquette:2027 sous-action:p308-06-03
 p128-t689	13	*			action:p308-06 etape:plf exercice:2027 sous-action:p308-06-03
-p128-t689	14	*			action:p308-09 etape:lfi exercice:2026
+p128-t689	14	*			action:p308-09 etape:lfi exercice:2026 maquette:2027
 p128-t689	15	*			action:p308-09 etape:plf exercice:2027
-p128-t689	16	*			action:p308-10 etape:lfi exercice:2026
+p128-t689	16	*			action:p308-10 etape:lfi exercice:2026 maquette:2027
 p128-t689	17	*			action:p308-10 etape:plf exercice:2027
-p128-t689	18	*			action:p308-12 etape:lfi exercice:2026
+p128-t689	18	*			action:p308-12 etape:lfi exercice:2026 maquette:2027
 p128-t689	19	*			action:p308-12 etape:plf exercice:2027
-p128-t689	20	*			action:p308-13 etape:lfi exercice:2026
+p128-t689	20	*			action:p308-13 etape:lfi exercice:2026 maquette:2027
 p128-t689	21	*			action:p308-13 etape:plf exercice:2027
-p128-t689	22	*			action:p308-14 etape:lfi exercice:2026
+p128-t689	22	*			action:p308-14 etape:lfi exercice:2026 maquette:2027
 p128-t689	23	*			action:p308-14 etape:plf exercice:2027
-p128-t689	24	*			action:p308-15 etape:lfi exercice:2026
+p128-t689	24	*			action:p308-15 etape:lfi exercice:2026 maquette:2027
 p128-t689	25	*			action:p308-15 etape:plf exercice:2027
-p128-t689	26	*			action:p308-16 etape:lfi exercice:2026
+p128-t689	26	*			action:p308-16 etape:lfi exercice:2026 maquette:2027
 p128-t689	27	*			action:p308-16 etape:plf exercice:2027
-p128-t689	28	*			etape:lfi exercice:2026
+p128-t689	28	*			etape:lfi exercice:2026 maquette:2027
 p128-t689	29	*			etape:plf exercice:2027
 p128-t689	0	2	26824046		
 p128-t689	0	3	4081361		

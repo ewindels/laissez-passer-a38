@@ -1,8 +1,8 @@
 tableau	rangee	colonne	valeur	facteur	tags
 p007-t153	*	*			budget:budget-general mission:ville-et-logement unite:euro
-p007-t153	*	2			etape:lfi exercice:2005 grandeur:ae
+p007-t153	*	2			etape:lfi exercice:2005 grandeur:ae maquette:2006
 p007-t153	*	3			etape:plf exercice:2006 grandeur:ae
-p007-t153	*	5			etape:lfi exercice:2005 grandeur:cp
+p007-t153	*	5			etape:lfi exercice:2005 grandeur:cp maquette:2006
 p007-t153	*	6			etape:plf exercice:2006 grandeur:cp
 p007-t153	0	*			programme:p202
 p007-t153	1	*			action:p202-01 programme:p202
@@ -85,9 +85,9 @@ p007-t153	17	3	156904200
 p007-t153	17	5	157797378		
 p007-t153	17	6	156489200		
 p008-t154	*	*			budget:budget-general mission:ville-et-logement unite:euro
-p008-t154	15	2	7379924882		etape:lfi exercice:2005 grandeur:ae
+p008-t154	15	2	7379924882		etape:lfi exercice:2005 grandeur:ae maquette:2006
 p008-t154	15	3	7221915180		etape:plf exercice:2006 grandeur:ae
-p008-t154	15	5	7430524882		etape:lfi exercice:2005 grandeur:cp
+p008-t154	15	5	7430524882		etape:lfi exercice:2005 grandeur:cp maquette:2006
 p008-t154	15	6	7190000180		etape:plf exercice:2006 grandeur:cp
 p010-t244	*	*			budget:budget-general etape:plf exercice:2006 grandeur:ae mission:ville-et-logement programme:p202 titre:t6 unite:euro
 p010-t244	0	2	213500000		action:p202-01
@@ -97,11 +97,11 @@ p010-t382	*	*			budget:budget-general etape:plf exercice:2006 grandeur:cp missio
 p010-t382	0	2	133000000		action:p202-01
 p010-t382	1	2	100000000		action:p202-02
 p010-t382	2	2	233000000		
-p011-t174	*	*			budget:budget-general etape:lfi exercice:2005 grandeur:ae mission:ville-et-logement programme:p202 titre:t6 unite:euro
+p011-t174	*	*			budget:budget-general etape:lfi exercice:2005 grandeur:ae maquette:2006 mission:ville-et-logement programme:p202 titre:t6 unite:euro
 p011-t174	0	1	223000000		action:p202-01
 p011-t174	1	1	192000000		action:p202-02
 p011-t174	2	1	415000000		
-p011-t312	*	*			budget:budget-general etape:lfi exercice:2005 grandeur:cp mission:ville-et-logement programme:p202 titre:t6 unite:euro
+p011-t312	*	*			budget:budget-general etape:lfi exercice:2005 grandeur:cp maquette:2006 mission:ville-et-logement programme:p202 titre:t6 unite:euro
 p011-t312	0	1	98500000		action:p202-01
 p011-t312	1	1	128100000		action:p202-02
 p011-t312	2	1	226600000		
@@ -154,7 +154,7 @@ p034-t379	3	2	7600000
 p034-t379	3	3	400000		
 p034-t379	3	4	602760980		
 p034-t379	3	5	610760980		
-p035-t174	*	*			budget:budget-general etape:lfi exercice:2005 grandeur:ae mission:ville-et-logement programme:p147 unite:euro
+p035-t174	*	*			budget:budget-general etape:lfi exercice:2005 grandeur:ae maquette:2006 mission:ville-et-logement programme:p147 unite:euro
 p035-t174	*	1			titre:t3
 p035-t174	*	2			titre:t5
 p035-t174	*	3			titre:t6
@@ -174,7 +174,7 @@ p035-t174	3	1	8000039
 p035-t174	3	2	405900		
 p035-t174	3	3	626483565		
 p035-t174	3	4	634889504		
-p035-t309	*	*			budget:budget-general etape:lfi exercice:2005 grandeur:cp mission:ville-et-logement programme:p147 unite:euro
+p035-t309	*	*			budget:budget-general etape:lfi exercice:2005 grandeur:cp maquette:2006 mission:ville-et-logement programme:p147 unite:euro
 p035-t309	*	1			titre:t3
 p035-t309	*	2			titre:t5
 p035-t309	*	3			titre:t6
@@ -216,11 +216,11 @@ p066-t374	*	*			budget:budget-general etape:plf exercice:2006 grandeur:cp missio
 p066-t374	0	2	5107000000		action:p109-01
 p066-t374	1	2	7650000		action:p109-02
 p066-t374	2	2	5114650000		
-p067-t174	*	*			budget:budget-general etape:lfi exercice:2005 grandeur:ae mission:ville-et-logement programme:p109 titre:t6 unite:euro
+p067-t174	*	*			budget:budget-general etape:lfi exercice:2005 grandeur:ae maquette:2006 mission:ville-et-logement programme:p109 titre:t6 unite:euro
 p067-t174	0	1	5179000000		action:p109-01
 p067-t174	1	1	7508000		action:p109-02
 p067-t174	2	1	5186508000		
-p067-t304	*	*			budget:budget-general etape:lfi exercice:2005 grandeur:cp mission:ville-et-logement programme:p109 titre:t6 unite:euro
+p067-t304	*	*			budget:budget-general etape:lfi exercice:2005 grandeur:cp maquette:2006 mission:ville-et-logement programme:p109 titre:t6 unite:euro
 p067-t304	0	1	5179000000		action:p109-01
 p067-t304	1	1	7508000		action:p109-02
 p067-t304	2	1	5186508000		
@@ -287,7 +287,7 @@ p084-t421	5	2	148164200
 p084-t421	5	3	14125000		
 p084-t421	5	4	1069300000		
 p084-t421	5	5	1231589200		
-p085-t174	*	*			budget:budget-general etape:lfi exercice:2005 grandeur:ae mission:ville-et-logement programme:p135 unite:euro
+p085-t174	*	*			budget:budget-general etape:lfi exercice:2005 grandeur:ae maquette:2006 mission:ville-et-logement programme:p135 unite:euro
 p085-t174	*	1			titre:t2
 p085-t174	*	2			titre:t3
 p085-t174	*	3			titre:t6
@@ -312,7 +312,7 @@ p085-t174	5	1	144001500
 p085-t174	5	2	12395878		
 p085-t174	5	3	987130000		
 p085-t174	5	4	1143527378		
-p085-t351	*	*			budget:budget-general etape:lfi exercice:2005 grandeur:cp mission:ville-et-logement programme:p135 unite:euro
+p085-t351	*	*			budget:budget-general etape:lfi exercice:2005 grandeur:cp maquette:2006 mission:ville-et-logement programme:p135 unite:euro
 p085-t351	*	1			titre:t2
 p085-t351	*	2			titre:t3
 p085-t351	*	3			titre:t6

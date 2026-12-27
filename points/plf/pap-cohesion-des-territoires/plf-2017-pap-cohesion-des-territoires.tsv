@@ -1,8 +1,8 @@
 tableau	rangee	colonne	valeur	facteur	tags
 p012-t243	*	*			budget:budget-general mission:egalite-des-territoires-et-logement unite:euro
-p012-t243	*	1			etape:lfi exercice:2016 grandeur:ae
+p012-t243	*	1			etape:lfi exercice:2016 grandeur:ae maquette:2017
 p012-t243	*	2			etape:plf exercice:2017 grandeur:ae
-p012-t243	*	4			etape:lfi exercice:2016 grandeur:cp
+p012-t243	*	4			etape:lfi exercice:2016 grandeur:cp maquette:2017
 p012-t243	*	5			etape:plf exercice:2017 grandeur:cp
 p012-t243	0	*			programme:p177
 p012-t243	1	*			action:p177-11 programme:p177
@@ -95,9 +95,9 @@ p012-t243	18	2	124580786
 p012-t243	18	4	115467095		
 p012-t243	18	5	124580786		
 p013-t243	*	*			budget:budget-general mission:egalite-des-territoires-et-logement unite:euro
-p013-t243	11	1	18363003387		etape:lfi exercice:2016 grandeur:ae
+p013-t243	11	1	18363003387		etape:lfi exercice:2016 grandeur:ae maquette:2017
 p013-t243	11	2	18368925361		etape:plf exercice:2017 grandeur:ae
-p013-t243	11	4	18153003387		etape:lfi exercice:2016 grandeur:cp
+p013-t243	11	4	18153003387		etape:lfi exercice:2016 grandeur:cp maquette:2017
 p013-t243	11	5	18337325361		etape:plf exercice:2017 grandeur:cp
 p029-t255	*	*			budget:budget-general etape:plf exercice:2017 grandeur:ae mission:egalite-des-territoires-et-logement programme:p177 unite:euro
 p029-t255	*	1			titre:t3
@@ -131,7 +131,7 @@ p029-t408	2	3	10158657
 p029-t408	3	1	188657		
 p029-t408	3	2	1739298343		
 p029-t408	3	3	1739487000		
-p030-t255	*	*			budget:budget-general etape:lfi exercice:2016 grandeur:ae mission:egalite-des-territoires-et-logement programme:p177 unite:euro
+p030-t255	*	*			budget:budget-general etape:lfi exercice:2016 grandeur:ae maquette:2017 mission:egalite-des-territoires-et-logement programme:p177 unite:euro
 p030-t255	*	1			titre:t3
 p030-t255	*	2			titre:t6
 p030-t255	0	*			action:p177-11
@@ -147,7 +147,7 @@ p030-t255	2	3	10358147
 p030-t255	3	1	188647		
 p030-t255	3	2	1512820424		
 p030-t255	3	3	1513009071		
-p030-t408	*	*			budget:budget-general etape:lfi exercice:2016 grandeur:cp mission:egalite-des-territoires-et-logement programme:p177 unite:euro
+p030-t408	*	*			budget:budget-general etape:lfi exercice:2016 grandeur:cp maquette:2017 mission:egalite-des-territoires-et-logement programme:p177 unite:euro
 p030-t408	*	1			titre:t3
 p030-t408	*	2			titre:t6
 p030-t408	0	*			action:p177-11
@@ -204,12 +204,12 @@ p054-t413	0	1	15422000000		action:p109-01
 p054-t413	1	1	8000000		action:p109-02
 p054-t413	2	1	9300000		action:p109-03
 p054-t413	3	1	15439300000		
-p055-t259	*	*			budget:budget-general etape:lfi exercice:2016 grandeur:ae mission:egalite-des-territoires-et-logement programme:p109 titre:t6 unite:euro
+p055-t259	*	*			budget:budget-general etape:lfi exercice:2016 grandeur:ae maquette:2017 mission:egalite-des-territoires-et-logement programme:p109 titre:t6 unite:euro
 p055-t259	0	1	15421967265		action:p109-01
 p055-t259	1	1	8119000		action:p109-02
 p055-t259	2	1	8200000		action:p109-03
 p055-t259	3	1	15438286265		
-p055-t412	*	*			budget:budget-general etape:lfi exercice:2016 grandeur:cp mission:egalite-des-territoires-et-logement programme:p109 titre:t6 unite:euro
+p055-t412	*	*			budget:budget-general etape:lfi exercice:2016 grandeur:cp maquette:2017 mission:egalite-des-territoires-et-logement programme:p109 titre:t6 unite:euro
 p055-t412	0	1	15421967265		action:p109-01
 p055-t412	1	1	8119000		action:p109-02
 p055-t412	2	1	8200000		action:p109-03
@@ -326,7 +326,7 @@ p087-t468	7	1	72528783
 p087-t468	7	2	4062815		
 p087-t468	7	3	300549173		
 p087-t468	7	4	377140771		
-p088-t255	*	*			budget:budget-general etape:lfi exercice:2016 grandeur:ae mission:egalite-des-territoires-et-logement programme:p135 unite:euro
+p088-t255	*	*			budget:budget-general etape:lfi exercice:2016 grandeur:ae maquette:2017 mission:egalite-des-territoires-et-logement programme:p135 unite:euro
 p088-t255	*	1			titre:t3
 p088-t255	*	2			titre:t5
 p088-t255	*	3			titre:t6
@@ -359,7 +359,7 @@ p088-t255	7	1	77438246
 p088-t255	7	2	4462486		
 p088-t255	7	3	564259741		
 p088-t255	7	4	646160473		
-p088-t468	*	*			budget:budget-general etape:lfi exercice:2016 grandeur:cp mission:egalite-des-territoires-et-logement programme:p135 unite:euro
+p088-t468	*	*			budget:budget-general etape:lfi exercice:2016 grandeur:cp maquette:2017 mission:egalite-des-territoires-et-logement programme:p135 unite:euro
 p088-t468	*	1			titre:t3
 p088-t468	*	2			titre:t5
 p088-t468	*	3			titre:t6
@@ -439,11 +439,11 @@ p145-t432	*	*			budget:budget-general etape:plf exercice:2017 grandeur:cp missio
 p145-t432	0	1	656816804		action:p337-01
 p145-t432	1	1	124580786		action:p337-02
 p145-t432	2	1	781397590		
-p146-t259	*	*			budget:budget-general etape:lfi exercice:2016 grandeur:ae mission:egalite-des-territoires-et-logement programme:p337 titre:t2 unite:euro
+p146-t259	*	*			budget:budget-general etape:lfi exercice:2016 grandeur:ae maquette:2017 mission:egalite-des-territoires-et-logement programme:p337 titre:t2 unite:euro
 p146-t259	0	1	650080483		action:p337-01
 p146-t259	1	1	115467095		action:p337-02
 p146-t259	2	1	765547578		
-p146-t432	*	*			budget:budget-general etape:lfi exercice:2016 grandeur:cp mission:egalite-des-territoires-et-logement programme:p337 titre:t2 unite:euro
+p146-t432	*	*			budget:budget-general etape:lfi exercice:2016 grandeur:cp maquette:2017 mission:egalite-des-territoires-et-logement programme:p337 titre:t2 unite:euro
 p146-t432	0	1	650080483		action:p337-01
 p146-t432	1	1	115467095		action:p337-02
 p146-t432	2	1	765547578		

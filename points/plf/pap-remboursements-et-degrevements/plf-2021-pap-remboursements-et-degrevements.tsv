@@ -1,8 +1,8 @@
 tableau	rangee	colonne	valeur	facteur	tags
 p009-t513	*	*			budget:budget-general mission:remboursements-et-degrevements unite:euro
-p009-t513	*	1			etape:lfi exercice:2020 grandeur:ae
+p009-t513	*	1			etape:lfi exercice:2020 grandeur:ae maquette:2021
 p009-t513	*	2			etape:plf exercice:2021 grandeur:ae
-p009-t513	*	4			etape:lfi exercice:2020 grandeur:cp
+p009-t513	*	4			etape:lfi exercice:2020 grandeur:cp maquette:2021
 p009-t513	*	5			etape:plf exercice:2021 grandeur:cp
 p009-t513	0	*			programme:p200
 p009-t513	1	*			action:p200-11 programme:p200
@@ -54,9 +54,9 @@ p009-t513	9	2	126121841041
 p009-t513	9	4	140830325376		
 p009-t513	9	5	126121841041		
 p010-t249	*	*			budget:budget-general mission:remboursements-et-degrevements unite:euro
-p010-t249	5	1	140830325376		etape:lfi exercice:2020 grandeur:ae
+p010-t249	5	1	140830325376		etape:lfi exercice:2020 grandeur:ae maquette:2021
 p010-t249	5	2	126121841041		etape:plf exercice:2021 grandeur:ae
-p010-t249	5	4	140830325376		etape:lfi exercice:2020 grandeur:cp
+p010-t249	5	4	140830325376		etape:lfi exercice:2020 grandeur:cp maquette:2021
 p010-t249	5	5	126121841041		etape:plf exercice:2021 grandeur:cp
 p017-t262	*	*			budget:budget-general etape:plf exercice:2021 grandeur:ae mission:remboursements-et-degrevements programme:p200 unite:euro
 p017-t262	*	1			titre:t3
@@ -286,7 +286,7 @@ p018-t340	26	3	259400000
 p018-t340	27	1	3726323434		
 p018-t340	27	2	115504731634		
 p018-t340	27	3	119231055068		
-p020-t263	*	*			budget:budget-general etape:lfi exercice:2020 grandeur:ae mission:remboursements-et-degrevements programme:p200 unite:euro
+p020-t263	*	*			budget:budget-general etape:lfi exercice:2020 grandeur:ae maquette:2021 mission:remboursements-et-degrevements programme:p200 unite:euro
 p020-t263	*	1			titre:t3
 p020-t263	*	2			titre:t6
 p020-t263	0	*			action:p200-11
@@ -388,7 +388,7 @@ p020-t263	23	3	200000000
 p020-t263	24	1	4517000000		
 p020-t263	24	2	113151325376		
 p020-t263	24	3	117668325376		
-p021-t310	*	*			budget:budget-general etape:lfi exercice:2020 grandeur:cp mission:remboursements-et-degrevements programme:p200 unite:euro
+p021-t310	*	*			budget:budget-general etape:lfi exercice:2020 grandeur:cp maquette:2021 mission:remboursements-et-degrevements programme:p200 unite:euro
 p021-t310	*	1			titre:t3
 p021-t310	*	2			titre:t6
 p021-t310	0	*			action:p200-11
@@ -712,7 +712,7 @@ p044-t559	5	1	778000000		action:p201-03 sous-action:p201-03-01
 p044-t559	6	1	484000000		action:p201-04
 p044-t559	7	1	484000000		action:p201-04 sous-action:p201-04-01
 p044-t559	8	1	6890785973		
-p045-t263	*	*			budget:budget-general etape:lfi exercice:2020 grandeur:ae mission:remboursements-et-degrevements programme:p201 titre:t6 unite:euro
+p045-t263	*	*			budget:budget-general etape:lfi exercice:2020 grandeur:ae maquette:2021 mission:remboursements-et-degrevements programme:p201 titre:t6 unite:euro
 p045-t263	0	1	6271000000		action:p201-01
 p045-t263	1	1	6271000000		action:p201-01 sous-action:p201-01-01
 p045-t263	2	1	1560000000		action:p201-02
@@ -722,7 +722,7 @@ p045-t263	5	1	14793000000		action:p201-03 sous-action:p201-03-01
 p045-t263	6	1	538000000		action:p201-04
 p045-t263	7	1	538000000		action:p201-04 sous-action:p201-04-01
 p045-t263	8	1	23162000000		
-p045-t559	*	*			budget:budget-general etape:lfi exercice:2020 grandeur:cp mission:remboursements-et-degrevements programme:p201 titre:t6 unite:euro
+p045-t559	*	*			budget:budget-general etape:lfi exercice:2020 grandeur:cp maquette:2021 mission:remboursements-et-degrevements programme:p201 titre:t6 unite:euro
 p045-t559	0	1	6271000000		action:p201-01
 p045-t559	1	1	6271000000		action:p201-01 sous-action:p201-01-01
 p045-t559	2	1	1560000000		action:p201-02

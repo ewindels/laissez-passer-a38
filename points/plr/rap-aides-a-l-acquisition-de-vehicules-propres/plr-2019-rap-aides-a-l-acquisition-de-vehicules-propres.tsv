@@ -8,9 +8,9 @@ p012-t325	10	2	327270374
 p012-t325	11	1	328278868		
 p012-t325	11	2	326127720		
 p013-t249	*	*			budget:budget-general mission:aides-a-l-acquisition-de-vehicules-propres unite:euro
-p013-t249	*	2			exercice:2018 grandeur:ae
+p013-t249	*	2			exercice:2018 grandeur:ae maquette:2019
 p013-t249	*	3			exercice:2019 grandeur:ae
-p013-t249	*	4			exercice:2018 grandeur:cp
+p013-t249	*	4			exercice:2018 grandeur:cp maquette:2019
 p013-t249	*	5			exercice:2019 grandeur:cp
 p013-t249	0	*			etape:lfi fonds-de-concours:inclus programme:p797
 p013-t249	1	*			etape:execution programme:p797

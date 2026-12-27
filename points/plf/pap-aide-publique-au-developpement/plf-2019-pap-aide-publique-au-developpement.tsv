@@ -1,8 +1,8 @@
 tableau	rangee	colonne	valeur	facteur	tags
 p010-t243	*	*			budget:budget-general mission:aide-publique-au-developpement unite:euro
-p010-t243	*	1			etape:lfi exercice:2018 grandeur:ae
+p010-t243	*	1			etape:lfi exercice:2018 grandeur:ae maquette:2019
 p010-t243	*	2			etape:plf exercice:2019 grandeur:ae
-p010-t243	*	4			etape:lfi exercice:2018 grandeur:cp
+p010-t243	*	4			etape:lfi exercice:2018 grandeur:cp maquette:2019
 p010-t243	*	5			etape:plf exercice:2019 grandeur:cp
 p010-t243	0	*			programme:p110
 p010-t243	1	*			action:p110-01 programme:p110
@@ -53,9 +53,9 @@ p010-t243	8	5	153150588
 p010-t243	9	1	917000		
 p010-t243	9	4	917000		
 p011-t243	*	*			budget:budget-general mission:aide-publique-au-developpement unite:euro
-p011-t243	9	1	2683927153		etape:lfi exercice:2018 grandeur:ae
+p011-t243	9	1	2683927153		etape:lfi exercice:2018 grandeur:ae maquette:2019
 p011-t243	9	2	4519398520		etape:plf exercice:2019 grandeur:ae
-p011-t243	9	4	2700515532		etape:lfi exercice:2018 grandeur:cp
+p011-t243	9	4	2700515532		etape:lfi exercice:2018 grandeur:cp maquette:2019
 p011-t243	9	5	3097776208		etape:plf exercice:2019 grandeur:cp
 p019-t255	*	*			budget:budget-general etape:plf exercice:2019 grandeur:ae mission:aide-publique-au-developpement programme:p110 unite:euro
 p019-t255	*	1			titre:t3
@@ -97,7 +97,7 @@ p019-t417	3	1	8180000
 p019-t417	3	2	504170661		
 p019-t417	3	3	566681778		
 p019-t417	3	4	1079032439		
-p020-t255	*	*			budget:budget-general etape:lfi exercice:2018 grandeur:ae mission:aide-publique-au-developpement programme:p110 unite:euro
+p020-t255	*	*			budget:budget-general etape:lfi exercice:2018 grandeur:ae maquette:2019 mission:aide-publique-au-developpement programme:p110 unite:euro
 p020-t255	*	1			titre:t3
 p020-t255	*	2			titre:t6
 p020-t255	*	3			titre:t7
@@ -118,7 +118,7 @@ p020-t255	3	1	7080000
 p020-t255	3	2	783420721		
 p020-t255	3	3	50000000		
 p020-t255	3	4	840500721		
-p020-t417	*	*			budget:budget-general etape:lfi exercice:2018 grandeur:cp mission:aide-publique-au-developpement programme:p110 unite:euro
+p020-t417	*	*			budget:budget-general etape:lfi exercice:2018 grandeur:cp maquette:2019 mission:aide-publique-au-developpement programme:p110 unite:euro
 p020-t417	*	1			titre:t3
 p020-t417	*	2			titre:t6
 p020-t417	*	3			titre:t7
@@ -207,7 +207,7 @@ p064-t443	5	1	153150588
 p064-t443	5	2	6567133		
 p064-t443	5	3	1859026048		
 p064-t443	5	4	2018743769		
-p065-t255	*	*			budget:budget-general etape:lfi exercice:2018 grandeur:ae mission:aide-publique-au-developpement programme:p209 unite:euro
+p065-t255	*	*			budget:budget-general etape:lfi exercice:2018 grandeur:ae maquette:2019 mission:aide-publique-au-developpement programme:p209 unite:euro
 p065-t255	*	1			titre:t2
 p065-t255	*	2			titre:t3
 p065-t255	*	3			titre:t6
@@ -232,7 +232,7 @@ p065-t255	5	1	165230981
 p065-t255	5	2	35118022		
 p065-t255	5	3	1643077429		
 p065-t255	5	4	1843426432		
-p065-t443	*	*			budget:budget-general etape:lfi exercice:2018 grandeur:cp mission:aide-publique-au-developpement programme:p209 unite:euro
+p065-t443	*	*			budget:budget-general etape:lfi exercice:2018 grandeur:cp maquette:2019 mission:aide-publique-au-developpement programme:p209 unite:euro
 p065-t443	*	1			titre:t2
 p065-t443	*	2			titre:t3
 p065-t443	*	3			titre:t6

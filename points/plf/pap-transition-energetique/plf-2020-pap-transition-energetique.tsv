@@ -1,8 +1,8 @@
 tableau	rangee	colonne	valeur	facteur	tags
 p014-t249	*	*			budget:budget-general mission:transition-energetique unite:euro
-p014-t249	*	1			etape:lfi exercice:2019 grandeur:ae
+p014-t249	*	1			etape:lfi exercice:2019 grandeur:ae maquette:2020
 p014-t249	*	2			etape:plf exercice:2020 grandeur:ae
-p014-t249	*	4			etape:lfi exercice:2019 grandeur:cp
+p014-t249	*	4			etape:lfi exercice:2019 grandeur:cp maquette:2020
 p014-t249	*	5			etape:plf exercice:2020 grandeur:cp
 p014-t249	0	*			programme:p764
 p014-t249	1	*			action:p764-01 programme:p764
@@ -49,9 +49,9 @@ p014-t249	8	2	6309900000
 p014-t249	8	4	7279400000		
 p014-t249	8	5	6309900000		
 p015-t249	*	*			budget:budget-general mission:transition-energetique unite:euro
-p015-t249	4	1	7279400000		etape:lfi exercice:2019 grandeur:ae
+p015-t249	4	1	7279400000		etape:lfi exercice:2019 grandeur:ae maquette:2020
 p015-t249	4	2	6309900000		etape:plf exercice:2020 grandeur:ae
-p015-t249	4	4	7279400000		etape:lfi exercice:2019 grandeur:cp
+p015-t249	4	4	7279400000		etape:lfi exercice:2019 grandeur:cp maquette:2020
 p015-t249	4	5	6309900000		etape:plf exercice:2020 grandeur:cp
 p022-t262	*	*			budget:budget-general etape:plf exercice:2020 grandeur:ae mission:transition-energetique programme:p764 titre:t6 unite:euro
 p022-t262	0	1	5104260667		action:p764-01
@@ -65,13 +65,13 @@ p022-t432	1	1	40000000		action:p764-02
 p022-t432	2	1	248539333		action:p764-03
 p022-t432	3	1	20300000		action:p764-04
 p022-t432	4	1	5413100000		
-p023-t263	*	*			budget:budget-general etape:lfi exercice:2019 grandeur:ae mission:transition-energetique programme:p764 titre:t6 unite:euro
+p023-t263	*	*			budget:budget-general etape:lfi exercice:2019 grandeur:ae maquette:2020 mission:transition-energetique programme:p764 titre:t6 unite:euro
 p023-t263	0	1	5261909997		action:p764-01
 p023-t263	1	1	45000000		action:p764-02
 p023-t263	2	1	132090003		action:p764-03
 p023-t263	3	1	1400000		action:p764-04
 p023-t263	4	1	5440400000		
-p023-t433	*	*			budget:budget-general etape:lfi exercice:2019 grandeur:cp mission:transition-energetique programme:p764 titre:t6 unite:euro
+p023-t433	*	*			budget:budget-general etape:lfi exercice:2019 grandeur:cp maquette:2020 mission:transition-energetique programme:p764 titre:t6 unite:euro
 p023-t433	0	1	5261909997		action:p764-01
 p023-t433	1	1	45000000		action:p764-02
 p023-t433	2	1	132090003		action:p764-03
@@ -126,10 +126,10 @@ p033-t413	*	*			budget:budget-general etape:plf exercice:2020 grandeur:cp missio
 p033-t413	0	1	896800000		action:p765-01
 p033-t413	1	1	0		action:p765-03
 p033-t413	2	1	896800000		
-p034-t263	*	*			budget:budget-general etape:lfi exercice:2019 grandeur:ae mission:transition-energetique programme:p765 titre:t6 unite:euro
+p034-t263	*	*			budget:budget-general etape:lfi exercice:2019 grandeur:ae maquette:2020 mission:transition-energetique programme:p765 titre:t6 unite:euro
 p034-t263	0	1	1839000000		action:p765-01
 p034-t263	1	1	1839000000		
-p034-t392	*	*			budget:budget-general etape:lfi exercice:2019 grandeur:cp mission:transition-energetique programme:p765 titre:t6 unite:euro
+p034-t392	*	*			budget:budget-general etape:lfi exercice:2019 grandeur:cp maquette:2020 mission:transition-energetique programme:p765 titre:t6 unite:euro
 p034-t392	0	1	1839000000		action:p765-01
 p034-t392	1	1	1839000000		
 p036-t232	*	*			budget:budget-general etape:plf exercice:2020 mission:transition-energetique programme:p765 unite:euro

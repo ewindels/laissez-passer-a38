@@ -1,8 +1,8 @@
 tableau	rangee	colonne	valeur	facteur	tags
 p013-t249	*	*			budget:budget-general mission:immigration-asile-et-integration unite:euro
-p013-t249	*	1			etape:lfi exercice:2019 grandeur:ae
+p013-t249	*	1			etape:lfi exercice:2019 grandeur:ae maquette:2020
 p013-t249	*	2			etape:plf exercice:2020 grandeur:ae
-p013-t249	*	4			etape:lfi exercice:2019 grandeur:cp
+p013-t249	*	4			etape:lfi exercice:2019 grandeur:cp maquette:2020
 p013-t249	*	5			etape:plf exercice:2020 grandeur:cp
 p013-t249	0	*			programme:p303
 p013-t249	1	*			action:p303-01 programme:p303
@@ -64,9 +64,9 @@ p013-t249	11	2	1933565251
 p013-t249	11	4	1688406760		
 p013-t249	11	5	1818095268		
 p014-t249	*	*			budget:budget-general mission:immigration-asile-et-integration unite:euro
-p014-t249	7	1	1850908630		etape:lfi exercice:2019 grandeur:ae
+p014-t249	7	1	1850908630		etape:lfi exercice:2019 grandeur:ae maquette:2020
 p014-t249	7	2	1933565251		etape:plf exercice:2020 grandeur:ae
-p014-t249	7	4	1688406760		etape:lfi exercice:2019 grandeur:cp
+p014-t249	7	4	1688406760		etape:lfi exercice:2019 grandeur:cp maquette:2020
 p014-t249	7	5	1818095268		etape:plf exercice:2020 grandeur:cp
 p030-t262	*	*			budget:budget-general etape:plf exercice:2020 grandeur:ae mission:immigration-asile-et-integration programme:p303 unite:euro
 p030-t262	*	1			titre:t3
@@ -124,7 +124,7 @@ p030-t424	4	1	176152493
 p030-t424	4	2	23644704		
 p030-t424	4	3	1180732155		
 p030-t424	4	4	1380529352		
-p031-t263	*	*			budget:budget-general etape:lfi exercice:2019 grandeur:ae mission:immigration-asile-et-integration programme:p303 unite:euro
+p031-t263	*	*			budget:budget-general etape:lfi exercice:2019 grandeur:ae maquette:2020 mission:immigration-asile-et-integration programme:p303 unite:euro
 p031-t263	*	1			titre:t3
 p031-t263	*	2			titre:t5
 p031-t263	*	3			titre:t6
@@ -152,7 +152,7 @@ p031-t263	4	1	162427236
 p031-t263	4	2	65675789		
 p031-t263	4	3	1214194791		
 p031-t263	4	4	1442297816		
-p031-t425	*	*			budget:budget-general etape:lfi exercice:2019 grandeur:cp mission:immigration-asile-et-integration programme:p303 unite:euro
+p031-t425	*	*			budget:budget-general etape:lfi exercice:2019 grandeur:cp maquette:2020 mission:immigration-asile-et-integration programme:p303 unite:euro
 p031-t425	*	1			titre:t3
 p031-t425	*	2			titre:t5
 p031-t425	*	3			titre:t6
@@ -273,7 +273,7 @@ p061-t454	4	3	8538000
 p061-t454	5	1	249486173		
 p061-t454	5	2	188079743		
 p061-t454	5	3	437565916		
-p062-t263	*	*			budget:budget-general etape:lfi exercice:2019 grandeur:ae mission:immigration-asile-et-integration programme:p104 unite:euro
+p062-t263	*	*			budget:budget-general etape:lfi exercice:2019 grandeur:ae maquette:2020 mission:immigration-asile-et-integration programme:p104 unite:euro
 p062-t263	*	1			titre:t3
 p062-t263	*	2			titre:t6
 p062-t263	0	*			action:p104-11
@@ -299,7 +299,7 @@ p062-t263	4	3	8538000
 p062-t263	5	1	239491182		
 p062-t263	5	2	169119632		
 p062-t263	5	3	408610814		
-p062-t454	*	*			budget:budget-general etape:lfi exercice:2019 grandeur:cp mission:immigration-asile-et-integration programme:p104 unite:euro
+p062-t454	*	*			budget:budget-general etape:lfi exercice:2019 grandeur:cp maquette:2020 mission:immigration-asile-et-integration programme:p104 unite:euro
 p062-t454	*	1			titre:t3
 p062-t454	*	2			titre:t6
 p062-t454	0	*			action:p104-11

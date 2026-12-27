@@ -9,43 +9,43 @@ p011-t157	2	7	22.1		edition:2027 exercice:2029 statut:objectif
 p016-t193	*	*			budget:budget-general mission:solidarite-insertion-et-egalite-des-chances unite:euro
 p016-t193	*	2			grandeur:ae
 p016-t193	*	5			grandeur:cp
-p016-t193	0	*			etape:lfi exercice:2026 programme:p304
+p016-t193	0	*			etape:lfi exercice:2026 maquette:2027 programme:p304
 p016-t193	1	*			etape:plf exercice:2027 programme:p304
-p016-t193	2	*			action:p304-11 etape:lfi exercice:2026 programme:p304
+p016-t193	2	*			action:p304-11 etape:lfi exercice:2026 maquette:2027 programme:p304
 p016-t193	3	*			action:p304-11 etape:plf exercice:2027 programme:p304
-p016-t193	4	*			action:p304-13 etape:lfi exercice:2026 programme:p304
+p016-t193	4	*			action:p304-13 etape:lfi exercice:2026 maquette:2027 programme:p304
 p016-t193	5	*			action:p304-13 etape:plf exercice:2027 programme:p304
-p016-t193	6	*			action:p304-14 etape:lfi exercice:2026 programme:p304
+p016-t193	6	*			action:p304-14 etape:lfi exercice:2026 maquette:2027 programme:p304
 p016-t193	7	*			action:p304-14 etape:plf exercice:2027 programme:p304
-p016-t193	8	*			action:p304-15 etape:lfi exercice:2026 programme:p304
+p016-t193	8	*			action:p304-15 etape:lfi exercice:2026 maquette:2027 programme:p304
 p016-t193	9	*			action:p304-15 etape:plf exercice:2027 programme:p304
-p016-t193	10	*			action:p304-16 etape:lfi exercice:2026 programme:p304
+p016-t193	10	*			action:p304-16 etape:lfi exercice:2026 maquette:2027 programme:p304
 p016-t193	11	*			action:p304-16 etape:plf exercice:2027 programme:p304
-p016-t193	12	*			action:p304-17 etape:lfi exercice:2026 programme:p304
+p016-t193	12	*			action:p304-17 etape:lfi exercice:2026 maquette:2027 programme:p304
 p016-t193	13	*			action:p304-17 etape:plf exercice:2027 programme:p304
-p016-t193	14	*			action:p304-18 etape:lfi exercice:2026 programme:p304
+p016-t193	14	*			action:p304-18 etape:lfi exercice:2026 maquette:2027 programme:p304
 p016-t193	15	*			action:p304-18 etape:plf exercice:2027 programme:p304
-p016-t193	16	*			action:p304-21 etape:lfi exercice:2026 programme:p304
+p016-t193	16	*			action:p304-21 etape:lfi exercice:2026 maquette:2027 programme:p304
 p016-t193	17	*			action:p304-21 etape:plf exercice:2027 programme:p304
-p016-t193	18	*			action:p304-23 etape:lfi exercice:2026 programme:p304
+p016-t193	18	*			action:p304-23 etape:lfi exercice:2026 maquette:2027 programme:p304
 p016-t193	19	*			action:p304-23 etape:plf exercice:2027 programme:p304
-p016-t193	20	*			etape:lfi exercice:2026 programme:p157
+p016-t193	20	*			etape:lfi exercice:2026 maquette:2027 programme:p157
 p016-t193	21	*			etape:plf exercice:2027 programme:p157
-p016-t193	22	*			action:p157-12 etape:lfi exercice:2026 programme:p157
+p016-t193	22	*			action:p157-12 etape:lfi exercice:2026 maquette:2027 programme:p157
 p016-t193	23	*			action:p157-12 etape:plf exercice:2027 programme:p157
-p016-t193	24	*			action:p157-13 etape:lfi exercice:2026 programme:p157
+p016-t193	24	*			action:p157-13 etape:lfi exercice:2026 maquette:2027 programme:p157
 p016-t193	25	*			action:p157-13 etape:plf exercice:2027 programme:p157
-p016-t193	26	*			etape:lfi exercice:2026 programme:p137
+p016-t193	26	*			etape:lfi exercice:2026 maquette:2027 programme:p137
 p016-t193	27	*			etape:plf exercice:2027 programme:p137
-p016-t193	28	*			action:p137-23 etape:lfi exercice:2026 programme:p137
+p016-t193	28	*			action:p137-23 etape:lfi exercice:2026 maquette:2027 programme:p137
 p016-t193	29	*			action:p137-23 etape:plf exercice:2027 programme:p137
-p016-t193	30	*			action:p137-24 etape:lfi exercice:2026 programme:p137
+p016-t193	30	*			action:p137-24 etape:lfi exercice:2026 maquette:2027 programme:p137
 p016-t193	31	*			action:p137-24 etape:plf exercice:2027 programme:p137
-p016-t193	32	*			action:p137-25 etape:lfi exercice:2026 programme:p137
+p016-t193	32	*			action:p137-25 etape:lfi exercice:2026 maquette:2027 programme:p137
 p016-t193	33	*			action:p137-25 etape:plf exercice:2027 programme:p137
-p016-t193	34	*			action:p137-26 etape:lfi exercice:2026 programme:p137
+p016-t193	34	*			action:p137-26 etape:lfi exercice:2026 maquette:2027 programme:p137
 p016-t193	35	*			action:p137-26 etape:plf exercice:2027 programme:p137
-p016-t193	36	*			etape:lfi exercice:2026
+p016-t193	36	*			etape:lfi exercice:2026 maquette:2027
 p016-t193	37	*			etape:plf exercice:2027
 p016-t193	0	2	14783943490		
 p016-t193	0	5	14785155974		
@@ -134,25 +134,25 @@ p031-t267	*	*			budget:budget-general grandeur:ae mission:solidarite-insertion-e
 p031-t267	*	2			titre:t2
 p031-t267	*	3			titre:t3
 p031-t267	*	4			titre:t6
-p031-t267	0	*			action:p304-11 etape:lfi exercice:2026
+p031-t267	0	*			action:p304-11 etape:lfi exercice:2026 maquette:2027
 p031-t267	1	*			action:p304-11 etape:plf exercice:2027
-p031-t267	2	*			action:p304-13 etape:lfi exercice:2026
+p031-t267	2	*			action:p304-13 etape:lfi exercice:2026 maquette:2027
 p031-t267	3	*			action:p304-13 etape:plf exercice:2027
-p031-t267	4	*			action:p304-14 etape:lfi exercice:2026
+p031-t267	4	*			action:p304-14 etape:lfi exercice:2026 maquette:2027
 p031-t267	5	*			action:p304-14 etape:plf exercice:2027
-p031-t267	6	*			action:p304-15 etape:lfi exercice:2026
+p031-t267	6	*			action:p304-15 etape:lfi exercice:2026 maquette:2027
 p031-t267	7	*			action:p304-15 etape:plf exercice:2027
-p031-t267	8	*			action:p304-16 etape:lfi exercice:2026
+p031-t267	8	*			action:p304-16 etape:lfi exercice:2026 maquette:2027
 p031-t267	9	*			action:p304-16 etape:plf exercice:2027
-p031-t267	10	*			action:p304-17 etape:lfi exercice:2026
+p031-t267	10	*			action:p304-17 etape:lfi exercice:2026 maquette:2027
 p031-t267	11	*			action:p304-17 etape:plf exercice:2027
-p031-t267	12	*			action:p304-18 etape:lfi exercice:2026
+p031-t267	12	*			action:p304-18 etape:lfi exercice:2026 maquette:2027
 p031-t267	13	*			action:p304-18 etape:plf exercice:2027
-p031-t267	14	*			action:p304-21 etape:lfi exercice:2026
+p031-t267	14	*			action:p304-21 etape:lfi exercice:2026 maquette:2027
 p031-t267	15	*			action:p304-21 etape:plf exercice:2027
-p031-t267	16	*			action:p304-23 etape:lfi exercice:2026
+p031-t267	16	*			action:p304-23 etape:lfi exercice:2026 maquette:2027
 p031-t267	17	*			action:p304-23 etape:plf exercice:2027
-p031-t267	18	*			etape:lfi exercice:2026
+p031-t267	18	*			etape:lfi exercice:2026 maquette:2027
 p031-t267	19	*			etape:plf exercice:2027
 p031-t267	0	2	0		
 p031-t267	0	3	0		
@@ -238,25 +238,25 @@ p032-t136	*	*			budget:budget-general grandeur:cp mission:solidarite-insertion-e
 p032-t136	*	2			titre:t2
 p032-t136	*	3			titre:t3
 p032-t136	*	4			titre:t6
-p032-t136	0	*			action:p304-11 etape:lfi exercice:2026
+p032-t136	0	*			action:p304-11 etape:lfi exercice:2026 maquette:2027
 p032-t136	1	*			action:p304-11 etape:plf exercice:2027
-p032-t136	2	*			action:p304-13 etape:lfi exercice:2026
+p032-t136	2	*			action:p304-13 etape:lfi exercice:2026 maquette:2027
 p032-t136	3	*			action:p304-13 etape:plf exercice:2027
-p032-t136	4	*			action:p304-14 etape:lfi exercice:2026
+p032-t136	4	*			action:p304-14 etape:lfi exercice:2026 maquette:2027
 p032-t136	5	*			action:p304-14 etape:plf exercice:2027
-p032-t136	6	*			action:p304-15 etape:lfi exercice:2026
+p032-t136	6	*			action:p304-15 etape:lfi exercice:2026 maquette:2027
 p032-t136	7	*			action:p304-15 etape:plf exercice:2027
-p032-t136	8	*			action:p304-16 etape:lfi exercice:2026
+p032-t136	8	*			action:p304-16 etape:lfi exercice:2026 maquette:2027
 p032-t136	9	*			action:p304-16 etape:plf exercice:2027
-p032-t136	10	*			action:p304-17 etape:lfi exercice:2026
+p032-t136	10	*			action:p304-17 etape:lfi exercice:2026 maquette:2027
 p032-t136	11	*			action:p304-17 etape:plf exercice:2027
-p032-t136	12	*			action:p304-18 etape:lfi exercice:2026
+p032-t136	12	*			action:p304-18 etape:lfi exercice:2026 maquette:2027
 p032-t136	13	*			action:p304-18 etape:plf exercice:2027
-p032-t136	14	*			action:p304-21 etape:lfi exercice:2026
+p032-t136	14	*			action:p304-21 etape:lfi exercice:2026 maquette:2027
 p032-t136	15	*			action:p304-21 etape:plf exercice:2027
-p032-t136	16	*			action:p304-23 etape:lfi exercice:2026
+p032-t136	16	*			action:p304-23 etape:lfi exercice:2026 maquette:2027
 p032-t136	17	*			action:p304-23 etape:plf exercice:2027
-p032-t136	18	*			etape:lfi exercice:2026
+p032-t136	18	*			etape:lfi exercice:2026 maquette:2027
 p032-t136	19	*			etape:plf exercice:2027
 p032-t136	0	2	0		
 p032-t136	0	3	0		
@@ -438,11 +438,11 @@ p065-t717	0	7	1.8		edition:2027 exercice:2029 statut:objectif
 p070-t267	*	*			budget:budget-general grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p157 unite:euro
 p070-t267	*	2			titre:t3
 p070-t267	*	3			titre:t6
-p070-t267	0	*			action:p157-12 etape:lfi exercice:2026
+p070-t267	0	*			action:p157-12 etape:lfi exercice:2026 maquette:2027
 p070-t267	1	*			action:p157-12 etape:plf exercice:2027
-p070-t267	2	*			action:p157-13 etape:lfi exercice:2026
+p070-t267	2	*			action:p157-13 etape:lfi exercice:2026 maquette:2027
 p070-t267	3	*			action:p157-13 etape:plf exercice:2027
-p070-t267	4	*			etape:lfi exercice:2026
+p070-t267	4	*			etape:lfi exercice:2026 maquette:2027
 p070-t267	5	*			etape:plf exercice:2027
 p070-t267	0	2	2562880		
 p070-t267	0	3	16368557166		
@@ -465,11 +465,11 @@ p070-t267	5	4	17297262506
 p070-t420	*	*			budget:budget-general grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p157 unite:euro
 p070-t420	*	2			titre:t3
 p070-t420	*	3			titre:t6
-p070-t420	0	*			action:p157-12 etape:lfi exercice:2026
+p070-t420	0	*			action:p157-12 etape:lfi exercice:2026 maquette:2027
 p070-t420	1	*			action:p157-12 etape:plf exercice:2027
-p070-t420	2	*			action:p157-13 etape:lfi exercice:2026
+p070-t420	2	*			action:p157-13 etape:lfi exercice:2026 maquette:2027
 p070-t420	3	*			action:p157-13 etape:plf exercice:2027
-p070-t420	4	*			etape:lfi exercice:2026
+p070-t420	4	*			etape:lfi exercice:2026 maquette:2027
 p070-t420	5	*			etape:plf exercice:2027
 p070-t420	0	2	2562880		
 p070-t420	0	3	16368557166		
@@ -519,15 +519,15 @@ p076-t254	2	6	17296002573
 p096-t267	*	*			budget:budget-general grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p137 unite:euro
 p096-t267	*	2			titre:t3
 p096-t267	*	3			titre:t6
-p096-t267	0	*			action:p137-23 etape:lfi exercice:2026
+p096-t267	0	*			action:p137-23 etape:lfi exercice:2026 maquette:2027
 p096-t267	1	*			action:p137-23 etape:plf exercice:2027
-p096-t267	2	*			action:p137-24 etape:lfi exercice:2026
+p096-t267	2	*			action:p137-24 etape:lfi exercice:2026 maquette:2027
 p096-t267	3	*			action:p137-24 etape:plf exercice:2027
-p096-t267	4	*			action:p137-25 etape:lfi exercice:2026
+p096-t267	4	*			action:p137-25 etape:lfi exercice:2026 maquette:2027
 p096-t267	5	*			action:p137-25 etape:plf exercice:2027
-p096-t267	6	*			action:p137-26 etape:lfi exercice:2026
+p096-t267	6	*			action:p137-26 etape:lfi exercice:2026 maquette:2027
 p096-t267	7	*			action:p137-26 etape:plf exercice:2027
-p096-t267	8	*			etape:lfi exercice:2026
+p096-t267	8	*			etape:lfi exercice:2026 maquette:2027
 p096-t267	9	*			etape:plf exercice:2027
 p096-t267	0	2	784357		
 p096-t267	0	3	0		
@@ -562,15 +562,15 @@ p096-t267	9	4	106279485
 p096-t463	*	*			budget:budget-general grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p137 unite:euro
 p096-t463	*	2			titre:t3
 p096-t463	*	3			titre:t6
-p096-t463	0	*			action:p137-23 etape:lfi exercice:2026
+p096-t463	0	*			action:p137-23 etape:lfi exercice:2026 maquette:2027
 p096-t463	1	*			action:p137-23 etape:plf exercice:2027
-p096-t463	2	*			action:p137-24 etape:lfi exercice:2026
+p096-t463	2	*			action:p137-24 etape:lfi exercice:2026 maquette:2027
 p096-t463	3	*			action:p137-24 etape:plf exercice:2027
-p096-t463	4	*			action:p137-25 etape:lfi exercice:2026
+p096-t463	4	*			action:p137-25 etape:lfi exercice:2026 maquette:2027
 p096-t463	5	*			action:p137-25 etape:plf exercice:2027
-p096-t463	6	*			action:p137-26 etape:lfi exercice:2026
+p096-t463	6	*			action:p137-26 etape:lfi exercice:2026 maquette:2027
 p096-t463	7	*			action:p137-26 etape:plf exercice:2027
-p096-t463	8	*			etape:lfi exercice:2026
+p096-t463	8	*			etape:lfi exercice:2026 maquette:2027
 p096-t463	9	*			etape:plf exercice:2027
 p096-t463	0	2	784357		
 p096-t463	0	3	0		

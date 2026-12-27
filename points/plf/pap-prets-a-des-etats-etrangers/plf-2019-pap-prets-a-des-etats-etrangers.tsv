@@ -1,8 +1,8 @@
 tableau	rangee	colonne	valeur	facteur	tags
 p012-t243	*	*			budget:budget-general mission:prets-a-des-etats-etrangers unite:euro
-p012-t243	*	1			etape:lfi exercice:2018 grandeur:ae
+p012-t243	*	1			etape:lfi exercice:2018 grandeur:ae maquette:2019
 p012-t243	*	2			etape:plf exercice:2019 grandeur:ae
-p012-t243	*	4			etape:lfi exercice:2018 grandeur:cp
+p012-t243	*	4			etape:lfi exercice:2018 grandeur:cp maquette:2019
 p012-t243	*	5			etape:plf exercice:2019 grandeur:cp
 p012-t243	1	*			programme:p851
 p012-t243	2	*			action:p851-01 programme:p851
@@ -50,10 +50,10 @@ p018-t260	1	1	1000000000
 p018-t411	*	*			budget:budget-general etape:plf exercice:2019 grandeur:cp mission:prets-a-des-etats-etrangers programme:p851 titre:t7 unite:euro
 p018-t411	0	1	480950000		action:p851-01
 p018-t411	1	1	480950000		
-p019-t259	*	*			budget:budget-general etape:lfi exercice:2018 grandeur:ae mission:prets-a-des-etats-etrangers programme:p851 titre:t7 unite:euro
+p019-t259	*	*			budget:budget-general etape:lfi exercice:2018 grandeur:ae maquette:2019 mission:prets-a-des-etats-etrangers programme:p851 titre:t7 unite:euro
 p019-t259	0	1	800000000		action:p851-01
 p019-t259	1	1	800000000		
-p019-t410	*	*			budget:budget-general etape:lfi exercice:2018 grandeur:cp mission:prets-a-des-etats-etrangers programme:p851 titre:t7 unite:euro
+p019-t410	*	*			budget:budget-general etape:lfi exercice:2018 grandeur:cp maquette:2019 mission:prets-a-des-etats-etrangers programme:p851 titre:t7 unite:euro
 p019-t410	0	1	353100000		action:p851-01
 p019-t410	1	1	353100000		
 p021-t224	*	*			budget:budget-general etape:plf exercice:2019 mission:prets-a-des-etats-etrangers programme:p851 unite:euro
@@ -76,10 +76,10 @@ p031-t260	1	1	245350000
 p031-t411	*	*			budget:budget-general etape:plf exercice:2019 grandeur:cp mission:prets-a-des-etats-etrangers programme:p852 titre:t7 unite:euro
 p031-t411	0	1	245350000		action:p852-01
 p031-t411	1	1	245350000		
-p032-t259	*	*			budget:budget-general etape:lfi exercice:2018 grandeur:ae mission:prets-a-des-etats-etrangers programme:p852 titre:t7 unite:euro
+p032-t259	*	*			budget:budget-general etape:lfi exercice:2018 grandeur:ae maquette:2019 mission:prets-a-des-etats-etrangers programme:p852 titre:t7 unite:euro
 p032-t259	0	1	268450000		action:p852-01
 p032-t259	1	1	268450000		
-p032-t410	*	*			budget:budget-general etape:lfi exercice:2018 grandeur:cp mission:prets-a-des-etats-etrangers programme:p852 titre:t7 unite:euro
+p032-t410	*	*			budget:budget-general etape:lfi exercice:2018 grandeur:cp maquette:2019 mission:prets-a-des-etats-etrangers programme:p852 titre:t7 unite:euro
 p032-t410	0	1	268450000		action:p852-01
 p032-t410	1	1	268450000		
 p034-t224	*	*			budget:budget-general etape:plf exercice:2019 mission:prets-a-des-etats-etrangers programme:p852 unite:euro
@@ -102,10 +102,10 @@ p039-t260	1	1	0
 p039-t411	*	*			budget:budget-general etape:plf exercice:2019 grandeur:cp mission:prets-a-des-etats-etrangers programme:p853 titre:t7 unite:euro
 p039-t411	0	1	388000000		action:p853-01
 p039-t411	1	1	388000000		
-p040-t259	*	*			budget:budget-general etape:lfi exercice:2018 grandeur:ae mission:prets-a-des-etats-etrangers programme:p853 titre:t7 unite:euro
+p040-t259	*	*			budget:budget-general etape:lfi exercice:2018 grandeur:ae maquette:2019 mission:prets-a-des-etats-etrangers programme:p853 titre:t7 unite:euro
 p040-t259	0	1	545000000		action:p853-01
 p040-t259	1	1	545000000		
-p040-t410	*	*			budget:budget-general etape:lfi exercice:2018 grandeur:cp mission:prets-a-des-etats-etrangers programme:p853 titre:t7 unite:euro
+p040-t410	*	*			budget:budget-general etape:lfi exercice:2018 grandeur:cp maquette:2019 mission:prets-a-des-etats-etrangers programme:p853 titre:t7 unite:euro
 p040-t410	0	1	1033000000		action:p853-01
 p040-t410	1	1	1033000000		
 p042-t224	*	*			budget:budget-general etape:plf exercice:2019 mission:prets-a-des-etats-etrangers programme:p853 unite:euro
@@ -128,10 +128,10 @@ p047-t260	1	1	0
 p047-t402	*	*			budget:budget-general etape:plf exercice:2019 grandeur:cp mission:prets-a-des-etats-etrangers programme:p854 titre:t7 unite:euro
 p047-t402	0	1	0		action:p854-01
 p047-t402	1	1	0		
-p048-t259	*	*			budget:budget-general etape:lfi exercice:2018 grandeur:ae mission:prets-a-des-etats-etrangers programme:p854 titre:t7 unite:euro
+p048-t259	*	*			budget:budget-general etape:lfi exercice:2018 grandeur:ae maquette:2019 mission:prets-a-des-etats-etrangers programme:p854 titre:t7 unite:euro
 p048-t259	0	1	0		action:p854-01
 p048-t259	1	1	0		
-p048-t402	*	*			budget:budget-general etape:lfi exercice:2018 grandeur:cp mission:prets-a-des-etats-etrangers programme:p854 titre:t7 unite:euro
+p048-t402	*	*			budget:budget-general etape:lfi exercice:2018 grandeur:cp maquette:2019 mission:prets-a-des-etats-etrangers programme:p854 titre:t7 unite:euro
 p048-t402	0	1	0		action:p854-01
 p048-t402	1	1	0		
 p050-t224	*	*			budget:budget-general etape:plf exercice:2019 mission:prets-a-des-etats-etrangers programme:p854 unite:euro

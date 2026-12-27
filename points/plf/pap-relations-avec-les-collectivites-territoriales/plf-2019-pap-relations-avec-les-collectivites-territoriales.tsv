@@ -1,8 +1,8 @@
 tableau	rangee	colonne	valeur	facteur	tags
 p011-t243	*	*			budget:budget-general mission:relations-avec-les-collectivites-territoriales unite:euro
-p011-t243	*	1			etape:lfi exercice:2018 grandeur:ae
+p011-t243	*	1			etape:lfi exercice:2018 grandeur:ae maquette:2019
 p011-t243	*	2			etape:plf exercice:2019 grandeur:ae
-p011-t243	*	4			etape:lfi exercice:2018 grandeur:cp
+p011-t243	*	4			etape:lfi exercice:2018 grandeur:cp maquette:2019
 p011-t243	*	5			etape:plf exercice:2019 grandeur:cp
 p011-t243	0	*			programme:p119
 p011-t243	1	*			action:p119-01 programme:p119
@@ -63,9 +63,9 @@ p011-t243	11	2	141215809
 p011-t243	11	4	140208046		
 p011-t243	11	5	141215809		
 p012-t243	*	*			budget:budget-general mission:relations-avec-les-collectivites-territoriales unite:euro
-p012-t243	6	1	3792584539		etape:lfi exercice:2018 grandeur:ae
+p012-t243	6	1	3792584539		etape:lfi exercice:2018 grandeur:ae maquette:2019
 p012-t243	6	2	3889763499		etape:plf exercice:2019 grandeur:ae
-p012-t243	6	4	3661750994		etape:lfi exercice:2018 grandeur:cp
+p012-t243	6	4	3661750994		etape:lfi exercice:2018 grandeur:cp maquette:2019
 p012-t243	6	5	3433359045		etape:plf exercice:2019 grandeur:cp
 p018-t260	*	*			budget:budget-general etape:plf exercice:2019 grandeur:ae mission:relations-avec-les-collectivites-territoriales programme:p119 titre:t6 unite:euro
 p018-t260	0	1	1810279990		action:p119-01
@@ -83,7 +83,7 @@ p018-t511	3	1	265431439		action:p119-04
 p018-t511	4	1	913730621		action:p119-05
 p018-t511	5	1	236077587		action:p119-06
 p018-t511	7	1	3160524426		
-p019-t259	*	*			budget:budget-general etape:lfi exercice:2018 grandeur:ae mission:relations-avec-les-collectivites-territoriales programme:p119 titre:t6 unite:euro
+p019-t259	*	*			budget:budget-general etape:lfi exercice:2018 grandeur:ae maquette:2019 mission:relations-avec-les-collectivites-territoriales programme:p119 titre:t6 unite:euro
 p019-t259	0	1	1855279990		action:p119-01
 p019-t259	1	1	130308258		action:p119-02
 p019-t259	2	1	211855969		action:p119-03
@@ -92,7 +92,7 @@ p019-t259	4	1	908959424		action:p119-05
 p019-t259	5	1	236077587		action:p119-06
 p019-t259	6	1	0		action:p119-07
 p019-t259	7	1	3607912667		
-p019-t511	*	*			budget:budget-general etape:lfi exercice:2018 grandeur:cp mission:relations-avec-les-collectivites-territoriales programme:p119 titre:t6 unite:euro
+p019-t511	*	*			budget:budget-general etape:lfi exercice:2018 grandeur:cp maquette:2019 mission:relations-avec-les-collectivites-territoriales programme:p119 titre:t6 unite:euro
 p019-t511	0	1	1417727153		action:p119-01
 p019-t511	1	1	130308258		action:p119-02
 p019-t511	2	1	461855969		action:p119-03
@@ -176,7 +176,7 @@ p038-t418	3	1	514951
 p038-t418	3	2	2402200		
 p038-t418	3	3	269917468		
 p038-t418	3	4	272834619		
-p039-t255	*	*			budget:budget-general etape:lfi exercice:2018 grandeur:ae mission:relations-avec-les-collectivites-territoriales programme:p122 unite:euro
+p039-t255	*	*			budget:budget-general etape:lfi exercice:2018 grandeur:ae maquette:2019 mission:relations-avec-les-collectivites-territoriales programme:p122 unite:euro
 p039-t255	*	1			titre:t3
 p039-t255	*	2			titre:t5
 p039-t255	*	3			titre:t6
@@ -194,7 +194,7 @@ p039-t255	3	1	551826
 p039-t255	3	2	1912000		
 p039-t255	3	3	182208046		
 p039-t255	3	4	184671872		
-p039-t418	*	*			budget:budget-general etape:lfi exercice:2018 grandeur:cp mission:relations-avec-les-collectivites-territoriales programme:p122 unite:euro
+p039-t418	*	*			budget:budget-general etape:lfi exercice:2018 grandeur:cp maquette:2019 mission:relations-avec-les-collectivites-territoriales programme:p122 unite:euro
 p039-t418	*	1			titre:t3
 p039-t418	*	2			titre:t5
 p039-t418	*	3			titre:t6

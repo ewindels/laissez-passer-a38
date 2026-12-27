@@ -1,8 +1,8 @@
 tableau	rangee	colonne	valeur	facteur	tags
 p013-t249	*	*			budget:budget-general mission:medias-livre-et-industries-culturelles unite:euro
-p013-t249	*	1			etape:lfi exercice:2020 grandeur:ae
+p013-t249	*	1			etape:lfi exercice:2020 grandeur:ae maquette:2021
 p013-t249	*	2			etape:plf exercice:2021 grandeur:ae
-p013-t249	*	4			etape:lfi exercice:2020 grandeur:cp
+p013-t249	*	4			etape:lfi exercice:2020 grandeur:cp maquette:2021
 p013-t249	*	5			etape:plf exercice:2021 grandeur:cp
 p013-t249	0	*			programme:p180
 p013-t249	1	*			action:p180-01 programme:p180
@@ -54,9 +54,9 @@ p013-t249	9	2	625287989
 p013-t249	9	4	586750028		
 p013-t249	9	5	606489591		
 p014-t249	*	*			budget:budget-general mission:medias-livre-et-industries-culturelles unite:euro
-p014-t249	8	1	576859811		etape:lfi exercice:2020 grandeur:ae
+p014-t249	8	1	576859811		etape:lfi exercice:2020 grandeur:ae maquette:2021
 p014-t249	8	2	625287989		etape:plf exercice:2021 grandeur:ae
-p014-t249	8	4	586750028		etape:lfi exercice:2020 grandeur:cp
+p014-t249	8	4	586750028		etape:lfi exercice:2020 grandeur:cp maquette:2021
 p014-t249	8	5	606489591		etape:plf exercice:2021 grandeur:cp
 p025-t262	*	*			budget:budget-general etape:plf exercice:2021 grandeur:ae mission:medias-livre-et-industries-culturelles programme:p180 unite:euro
 p025-t262	*	1			titre:t3
@@ -110,7 +110,7 @@ p025-t446	4	3	1666500
 p025-t446	5	1	21782374		
 p025-t446	5	2	266776989		
 p025-t446	5	3	288559363		
-p026-t263	*	*			budget:budget-general etape:lfi exercice:2020 grandeur:ae mission:medias-livre-et-industries-culturelles programme:p180 unite:euro
+p026-t263	*	*			budget:budget-general etape:lfi exercice:2020 grandeur:ae maquette:2021 mission:medias-livre-et-industries-culturelles programme:p180 unite:euro
 p026-t263	*	1			titre:t3
 p026-t263	*	2			titre:t6
 p026-t263	0	*			action:p180-01
@@ -136,7 +136,7 @@ p026-t263	4	3	1666500
 p026-t263	5	1	21778375		
 p026-t263	5	2	258618988		
 p026-t263	5	3	280397363		
-p026-t446	*	*			budget:budget-general etape:lfi exercice:2020 grandeur:cp mission:medias-livre-et-industries-culturelles programme:p180 unite:euro
+p026-t446	*	*			budget:budget-general etape:lfi exercice:2020 grandeur:cp maquette:2021 mission:medias-livre-et-industries-culturelles programme:p180 unite:euro
 p026-t446	*	1			titre:t3
 p026-t446	*	2			titre:t6
 p026-t446	0	*			action:p180-01
@@ -254,7 +254,7 @@ p056-t392	2	2	8023500
 p056-t392	2	3	32270084		
 p056-t392	2	4	31313697		
 p056-t392	2	5	317930228		
-p057-t263	*	*			budget:budget-general etape:lfi exercice:2020 grandeur:ae mission:medias-livre-et-industries-culturelles programme:p334 unite:euro
+p057-t263	*	*			budget:budget-general etape:lfi exercice:2020 grandeur:ae maquette:2021 mission:medias-livre-et-industries-culturelles programme:p334 unite:euro
 p057-t263	*	1			titre:t3
 p057-t263	*	2			titre:t5
 p057-t263	*	3			titre:t6
@@ -276,7 +276,7 @@ p057-t263	2	2	0
 p057-t263	2	3	32570084		
 p057-t263	2	4	28135595		
 p057-t263	2	5	296462448		
-p057-t393	*	*			budget:budget-general etape:lfi exercice:2020 grandeur:cp mission:medias-livre-et-industries-culturelles programme:p334 unite:euro
+p057-t393	*	*			budget:budget-general etape:lfi exercice:2020 grandeur:cp maquette:2021 mission:medias-livre-et-industries-culturelles programme:p334 unite:euro
 p057-t393	*	1			titre:t3
 p057-t393	*	2			titre:t5
 p057-t393	*	3			titre:t6

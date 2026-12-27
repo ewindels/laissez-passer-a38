@@ -1,8 +1,8 @@
 tableau	rangee	colonne	valeur	facteur	tags
 p010-t249	*	*			budget:budget-general mission:plan-d-urgence-face-a-la-crise-sanitaire unite:euro
-p010-t249	*	1			etape:lfi exercice:2020 grandeur:ae
+p010-t249	*	1			etape:lfi exercice:2020 grandeur:ae maquette:2021
 p010-t249	*	2			etape:plf exercice:2021 grandeur:ae
-p010-t249	*	4			etape:lfi exercice:2020 grandeur:cp
+p010-t249	*	4			etape:lfi exercice:2020 grandeur:cp maquette:2021
 p010-t249	*	5			etape:plf exercice:2021 grandeur:cp
 p010-t249	0	*			programme:p356
 p010-t249	1	*			action:p356-01 programme:p356
@@ -49,9 +49,9 @@ p010-t249	8	2	0
 p010-t249	8	4	0		
 p010-t249	8	5	0		
 p011-t249	*	*			budget:budget-general mission:plan-d-urgence-face-a-la-crise-sanitaire unite:euro
-p011-t249	4	1	0		etape:lfi exercice:2020 grandeur:ae
+p011-t249	4	1	0		etape:lfi exercice:2020 grandeur:ae maquette:2021
 p011-t249	4	2	0		etape:plf exercice:2021 grandeur:ae
-p011-t249	4	4	0		etape:lfi exercice:2020 grandeur:cp
+p011-t249	4	4	0		etape:lfi exercice:2020 grandeur:cp maquette:2021
 p011-t249	4	5	0		etape:plf exercice:2021 grandeur:cp
 p022-t286	*	*			budget:budget-general etape:plf exercice:2021 mission:plan-d-urgence-face-a-la-crise-sanitaire programme:p356 unite:euro
 p022-t286	*	1			grandeur:ae titre:t2

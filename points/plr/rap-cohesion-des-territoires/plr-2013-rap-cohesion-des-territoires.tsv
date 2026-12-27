@@ -8,9 +8,9 @@ p011-t295	26	2	7617971632
 p011-t295	27	1	7737463433		
 p011-t295	27	2	7689615192		
 p012-t230	*	*			budget:budget-general mission:egalite-des-territoires-logement-et-ville unite:euro
-p012-t230	*	2			exercice:2012 grandeur:ae
+p012-t230	*	2			exercice:2012 grandeur:ae maquette:2013
 p012-t230	*	3			exercice:2013 grandeur:ae
-p012-t230	*	4			exercice:2012 grandeur:cp
+p012-t230	*	4			exercice:2012 grandeur:cp maquette:2013
 p012-t230	*	5			exercice:2013 grandeur:cp
 p012-t230	0	*			etape:lfi fonds-de-concours:inclus programme:p177
 p012-t230	1	*			etape:execution programme:p177
@@ -335,7 +335,7 @@ p027-t507	8	6	1223388614
 p027-t507	12	3	8593919		
 p027-t507	12	4	1388961355		
 p027-t507	12	5	1397555274		
-p028-t255	*	*			budget:budget-general exercice:2012 grandeur:ae mission:egalite-des-territoires-logement-et-ville programme:p177 unite:euro
+p028-t255	*	*			budget:budget-general exercice:2012 grandeur:ae maquette:2013 mission:egalite-des-territoires-logement-et-ville programme:p177 unite:euro
 p028-t255	*	3			titre:t3
 p028-t255	*	4			titre:t6
 p028-t255	*	5			etape:lfi
@@ -388,7 +388,7 @@ p028-t255	10	6	1206253547		etape:lfi fonds-de-concours:inclus
 p028-t255	11	3	9619395		
 p028-t255	11	4	1289417969		
 p028-t255	11	6	1299037364		
-p028-t493	*	*			budget:budget-general exercice:2012 grandeur:cp mission:egalite-des-territoires-logement-et-ville programme:p177 unite:euro
+p028-t493	*	*			budget:budget-general exercice:2012 grandeur:cp maquette:2013 mission:egalite-des-territoires-logement-et-ville programme:p177 unite:euro
 p028-t493	*	3			titre:t3
 p028-t493	*	4			titre:t6
 p028-t493	*	5			etape:lfi
@@ -532,7 +532,7 @@ p067-t491	5	3	9430430		action:p109-03 etape:execution
 p067-t491	6	3	4892947897		etape:lfi
 p067-t491	6	4	4892947897		
 p067-t491	10	3	5161083428		etape:execution
-p068-t255	*	*			budget:budget-general exercice:2012 grandeur:ae mission:egalite-des-territoires-logement-et-ville programme:p109 unite:euro
+p068-t255	*	*			budget:budget-general exercice:2012 grandeur:ae maquette:2013 mission:egalite-des-territoires-logement-et-ville programme:p109 unite:euro
 p068-t255	*	3			titre:t6
 p068-t255	0	*			action:p109-01 etape:lfi
 p068-t255	1	*			action:p109-01 etape:execution
@@ -558,7 +558,7 @@ p068-t255	6	3	5490207727
 p068-t255	6	4	5490207727		fonds-de-concours:inclus
 p068-t255	7	3	5749645051		
 p068-t255	7	4	5749645051		
-p068-t447	*	*			budget:budget-general exercice:2012 grandeur:cp mission:egalite-des-territoires-logement-et-ville programme:p109 unite:euro
+p068-t447	*	*			budget:budget-general exercice:2012 grandeur:cp maquette:2013 mission:egalite-des-territoires-logement-et-ville programme:p109 unite:euro
 p068-t447	*	3			titre:t6
 p068-t447	0	*			action:p109-01 etape:lfi
 p068-t447	1	*			action:p109-01 etape:execution
@@ -778,7 +778,7 @@ p107-t254	17	4	1275812		etape:execution
 p107-t254	17	5	519695699		etape:execution
 p107-t254	17	6	283500		
 p107-t254	17	7	588769610		etape:execution
-p108-t255	*	*			budget:budget-general exercice:2012 grandeur:ae mission:egalite-des-territoires-logement-et-ville programme:p135 unite:euro
+p108-t255	*	*			budget:budget-general exercice:2012 grandeur:ae maquette:2013 mission:egalite-des-territoires-logement-et-ville programme:p135 unite:euro
 p108-t255	*	3			titre:t3
 p108-t255	*	4			titre:t5
 p108-t255	*	5			titre:t6
@@ -844,7 +844,7 @@ p108-t255	12	4	1870413		etape:execution
 p108-t255	12	5	427007821		etape:execution
 p108-t255	12	6	1003		
 p108-t255	12	8	478418128		etape:execution
-p108-t533	*	*			budget:budget-general exercice:2012 grandeur:cp mission:egalite-des-territoires-logement-et-ville programme:p135 unite:euro
+p108-t533	*	*			budget:budget-general exercice:2012 grandeur:cp maquette:2013 mission:egalite-des-territoires-logement-et-ville programme:p135 unite:euro
 p108-t533	*	3			titre:t3
 p108-t533	*	4			titre:t5
 p108-t533	*	5			titre:t6
@@ -1078,7 +1078,7 @@ p173-t507	8	6	503687165
 p173-t507	12	3	38503568		
 p173-t507	12	4	432059752		
 p173-t507	12	5	470563320		
-p174-t255	*	*			budget:budget-general exercice:2012 grandeur:ae mission:egalite-des-territoires-logement-et-ville programme:p147 unite:euro
+p174-t255	*	*			budget:budget-general exercice:2012 grandeur:ae maquette:2013 mission:egalite-des-territoires-logement-et-ville programme:p147 unite:euro
 p174-t255	*	3			titre:t3
 p174-t255	*	4			titre:t6
 p174-t255	*	5			etape:lfi
@@ -1130,7 +1130,7 @@ p174-t255	10	6	527440722		etape:lfi fonds-de-concours:inclus
 p174-t255	11	3	37074306		
 p174-t255	11	4	466863886		
 p174-t255	11	6	503938192		
-p174-t493	*	*			budget:budget-general exercice:2012 grandeur:cp mission:egalite-des-territoires-logement-et-ville programme:p147 unite:euro
+p174-t493	*	*			budget:budget-general exercice:2012 grandeur:cp maquette:2013 mission:egalite-des-territoires-logement-et-ville programme:p147 unite:euro
 p174-t493	*	3			titre:t3
 p174-t493	*	4			titre:t6
 p174-t493	*	5			etape:lfi
@@ -1271,7 +1271,7 @@ p215-t483	4	2	816130016
 p215-t483	4	3	1000		
 p215-t483	4	4	816131016		
 p215-t483	4	5	816131016		
-p216-t255	*	*			budget:budget-general etape:lfi exercice:2012 grandeur:ae mission:egalite-des-territoires-logement-et-ville programme:p337 unite:euro
+p216-t255	*	*			budget:budget-general etape:lfi exercice:2012 grandeur:ae maquette:2013 mission:egalite-des-territoires-logement-et-ville programme:p337 unite:euro
 p216-t255	*	2			titre:t2
 p216-t255	*	3			fonds-de-concours:inclus
 p216-t255	2	*			action:p337-01
@@ -1282,7 +1282,7 @@ p216-t255	3	2	109248570
 p216-t255	3	3	109248570		
 p216-t255	4	2	811893580		
 p216-t255	4	3	811893580		
-p216-t445	*	*			budget:budget-general etape:lfi exercice:2012 grandeur:cp mission:egalite-des-territoires-logement-et-ville programme:p337 unite:euro
+p216-t445	*	*			budget:budget-general etape:lfi exercice:2012 grandeur:cp maquette:2013 mission:egalite-des-territoires-logement-et-ville programme:p337 unite:euro
 p216-t445	*	2			titre:t2
 p216-t445	*	3			fonds-de-concours:inclus
 p216-t445	2	*			action:p337-01

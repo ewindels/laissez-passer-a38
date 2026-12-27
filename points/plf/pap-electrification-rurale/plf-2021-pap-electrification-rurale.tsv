@@ -1,8 +1,8 @@
 tableau	rangee	colonne	valeur	facteur	tags
 p014-t249	*	*			budget:budget-general mission:financement-des-aides-aux-collectivites-pour-l-electrification-rurale unite:euro
-p014-t249	*	1			etape:lfi exercice:2020 grandeur:ae
+p014-t249	*	1			etape:lfi exercice:2020 grandeur:ae maquette:2021
 p014-t249	*	2			etape:plf exercice:2021 grandeur:ae
-p014-t249	*	4			etape:lfi exercice:2020 grandeur:cp
+p014-t249	*	4			etape:lfi exercice:2020 grandeur:cp maquette:2021
 p014-t249	*	5			etape:plf exercice:2021 grandeur:cp
 p014-t249	0	*			programme:p793
 p014-t249	1	*			action:p793-03 programme:p793
@@ -99,9 +99,9 @@ p014-t249	18	2	360000000
 p014-t249	18	4	360000000		
 p014-t249	18	5	360000000		
 p015-t249	*	*			budget:budget-general mission:financement-des-aides-aux-collectivites-pour-l-electrification-rurale unite:euro
-p015-t249	5	1	360000000		etape:lfi exercice:2020 grandeur:ae
+p015-t249	5	1	360000000		etape:lfi exercice:2020 grandeur:ae maquette:2021
 p015-t249	5	2	360000000		etape:plf exercice:2021 grandeur:ae
-p015-t249	5	4	360000000		etape:lfi exercice:2020 grandeur:cp
+p015-t249	5	4	360000000		etape:lfi exercice:2020 grandeur:cp maquette:2021
 p015-t249	5	5	360000000		etape:plf exercice:2021 grandeur:cp
 p021-t262	*	*			budget:budget-general etape:plf exercice:2021 grandeur:ae mission:financement-des-aides-aux-collectivites-pour-l-electrification-rurale programme:p793 unite:euro
 p021-t262	*	1			titre:t3
@@ -187,7 +187,7 @@ p021-t484	8	3	98000000
 p021-t484	9	1	300000		
 p021-t484	9	2	353200000		
 p021-t484	9	3	353500000		
-p022-t263	*	*			budget:budget-general etape:lfi exercice:2020 grandeur:ae mission:financement-des-aides-aux-collectivites-pour-l-electrification-rurale programme:p793 unite:euro
+p022-t263	*	*			budget:budget-general etape:lfi exercice:2020 grandeur:ae maquette:2021 mission:financement-des-aides-aux-collectivites-pour-l-electrification-rurale programme:p793 unite:euro
 p022-t263	*	1			titre:t3
 p022-t263	*	2			titre:t6
 p022-t263	0	*			action:p793-03
@@ -225,7 +225,7 @@ p022-t263	7	3	5000000
 p022-t263	8	1	200000		
 p022-t263	8	2	355000000		
 p022-t263	8	3	355200000		
-p022-t471	*	*			budget:budget-general etape:lfi exercice:2020 grandeur:cp mission:financement-des-aides-aux-collectivites-pour-l-electrification-rurale programme:p793 unite:euro
+p022-t471	*	*			budget:budget-general etape:lfi exercice:2020 grandeur:cp maquette:2021 mission:financement-des-aides-aux-collectivites-pour-l-electrification-rurale programme:p793 unite:euro
 p022-t471	*	1			titre:t3
 p022-t471	*	2			titre:t6
 p022-t471	0	*			action:p793-03
@@ -357,12 +357,12 @@ p037-t457	4	1	0		action:p794-06
 p037-t457	5	1	1000000		action:p794-07
 p037-t457	6	1	1000000		action:p794-08
 p037-t457	7	1	6500000		
-p038-t263	*	*			budget:budget-general etape:lfi exercice:2020 grandeur:ae mission:financement-des-aides-aux-collectivites-pour-l-electrification-rurale programme:p794 titre:t6 unite:euro
+p038-t263	*	*			budget:budget-general etape:lfi exercice:2020 grandeur:ae maquette:2021 mission:financement-des-aides-aux-collectivites-pour-l-electrification-rurale programme:p794 titre:t6 unite:euro
 p038-t263	0	1	1000000		action:p794-02
 p038-t263	1	1	3000000		action:p794-03
 p038-t263	2	1	800000		action:p794-04
 p038-t263	3	1	4800000		
-p038-t403	*	*			budget:budget-general etape:lfi exercice:2020 grandeur:cp mission:financement-des-aides-aux-collectivites-pour-l-electrification-rurale programme:p794 titre:t6 unite:euro
+p038-t403	*	*			budget:budget-general etape:lfi exercice:2020 grandeur:cp maquette:2021 mission:financement-des-aides-aux-collectivites-pour-l-electrification-rurale programme:p794 titre:t6 unite:euro
 p038-t403	0	1	1000000		action:p794-02
 p038-t403	1	1	3000000		action:p794-03
 p038-t403	2	1	800000		action:p794-04

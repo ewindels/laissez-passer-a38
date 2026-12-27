@@ -1,8 +1,8 @@
 tableau	rangee	colonne	valeur	facteur	tags
 p012-t249	*	*			budget:budget-general mission:plan-de-relance unite:euro
-p012-t249	*	1			etape:lfi exercice:2020 grandeur:ae
+p012-t249	*	1			etape:lfi exercice:2020 grandeur:ae maquette:2021
 p012-t249	*	2			etape:plf exercice:2021 grandeur:ae
-p012-t249	*	4			etape:lfi exercice:2020 grandeur:cp
+p012-t249	*	4			etape:lfi exercice:2020 grandeur:cp maquette:2021
 p012-t249	*	5			etape:plf exercice:2021 grandeur:cp
 p012-t249	0	*			programme:p362
 p012-t249	1	*			action:p362-01 programme:p362
@@ -139,9 +139,9 @@ p012-t249	26	2	36358840249
 p012-t249	26	4	0		
 p012-t249	26	5	21991951290		
 p013-t249	*	*			budget:budget-general mission:plan-de-relance unite:euro
-p013-t249	16	1	0		etape:lfi exercice:2020 grandeur:ae
+p013-t249	16	1	0		etape:lfi exercice:2020 grandeur:ae maquette:2021
 p013-t249	16	2	36358840249		etape:plf exercice:2021 grandeur:ae
-p013-t249	16	4	0		etape:lfi exercice:2020 grandeur:cp
+p013-t249	16	4	0		etape:lfi exercice:2020 grandeur:cp maquette:2021
 p013-t249	16	5	21991951290		etape:plf exercice:2021 grandeur:cp
 p020-t158	0	6	80000		edition:2021 exercice:2021 indicateur:nombre-de-logements-sortis-du-statut-de-passoire-thermique-grace-a-maprimerenov mission:plan-de-relance point-de-vue:citoyen programme:p362 publication:plf statut:prevision unite:nombre
 p022-t620	*	*			indicateur:emissions-moyennes-de-co2-des-vehicules-neufs mission:plan-de-relance point-de-vue:citoyen programme:p362 publication:plf

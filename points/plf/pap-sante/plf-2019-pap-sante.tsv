@@ -1,8 +1,8 @@
 tableau	rangee	colonne	valeur	facteur	tags
 p011-t243	*	*			budget:budget-general mission:sante unite:euro
-p011-t243	*	1			etape:lfi exercice:2018 grandeur:ae
+p011-t243	*	1			etape:lfi exercice:2018 grandeur:ae maquette:2019
 p011-t243	*	2			etape:plf exercice:2019 grandeur:ae
-p011-t243	*	4			etape:lfi exercice:2018 grandeur:cp
+p011-t243	*	4			etape:lfi exercice:2018 grandeur:cp maquette:2019
 p011-t243	*	5			etape:plf exercice:2019 grandeur:cp
 p011-t243	0	*			programme:p204
 p011-t243	1	*			action:p204-11 programme:p204
@@ -60,9 +60,9 @@ p011-t243	11	2	8000000
 p011-t243	11	4	8000000		
 p011-t243	11	5	8000000		
 p012-t243	*	*			budget:budget-general mission:sante unite:euro
-p012-t243	7	1	1374561825		etape:lfi exercice:2018 grandeur:ae
+p012-t243	7	1	1374561825		etape:lfi exercice:2018 grandeur:ae maquette:2019
 p012-t243	7	2	1422213452		etape:plf exercice:2019 grandeur:ae
-p012-t243	7	4	1375861825		etape:lfi exercice:2018 grandeur:cp
+p012-t243	7	4	1375861825		etape:lfi exercice:2018 grandeur:cp maquette:2019
 p012-t243	7	5	1423513452		etape:plf exercice:2019 grandeur:cp
 p019-t409	*	*			indicateur:prevalence-du-tabagisme-quotidien-en-population-de-15-a-75-ans mission:sante point-de-vue:citoyen programme:p204 publication:plf unite:pourcentage
 p019-t409	0	2	28.7		edition:2019 exercice:2016 statut:realisation
@@ -144,7 +144,7 @@ p023-t497	8	1	1442239
 p023-t497	8	2	349888407		
 p023-t497	8	3	129282806		
 p023-t497	8	4	480613452		
-p024-t255	*	*			budget:budget-general etape:lfi exercice:2018 grandeur:ae mission:sante programme:p204 unite:euro
+p024-t255	*	*			budget:budget-general etape:lfi exercice:2018 grandeur:ae maquette:2019 mission:sante programme:p204 unite:euro
 p024-t255	*	1			titre:t3
 p024-t255	*	2			titre:t6
 p024-t255	0	*			action:p204-11
@@ -178,7 +178,7 @@ p024-t255	7	3	38193804
 p024-t255	8	1	338365633		
 p024-t255	8	2	146476951		
 p024-t255	8	3	484842584		
-p024-t495	*	*			budget:budget-general etape:lfi exercice:2018 grandeur:cp mission:sante programme:p204 unite:euro
+p024-t495	*	*			budget:budget-general etape:lfi exercice:2018 grandeur:cp maquette:2019 mission:sante programme:p204 unite:euro
 p024-t495	*	1			titre:t3
 p024-t495	*	2			titre:t6
 p024-t495	0	*			action:p204-11
@@ -270,11 +270,11 @@ p062-t400	*	*			budget:budget-general etape:plf exercice:2019 grandeur:cp missio
 p062-t400	0	1	934900000		action:p183-02
 p062-t400	1	1	8000000		action:p183-03
 p062-t400	2	1	942900000		
-p063-t259	*	*			budget:budget-general etape:lfi exercice:2018 grandeur:ae mission:sante programme:p183 titre:t6 unite:euro
+p063-t259	*	*			budget:budget-general etape:lfi exercice:2018 grandeur:ae maquette:2019 mission:sante programme:p183 titre:t6 unite:euro
 p063-t259	0	1	881719241		action:p183-02
 p063-t259	1	1	8000000		action:p183-03
 p063-t259	2	1	889719241		
-p063-t400	*	*			budget:budget-general etape:lfi exercice:2018 grandeur:cp mission:sante programme:p183 titre:t6 unite:euro
+p063-t400	*	*			budget:budget-general etape:lfi exercice:2018 grandeur:cp maquette:2019 mission:sante programme:p183 titre:t6 unite:euro
 p063-t400	0	1	881719241		action:p183-02
 p063-t400	1	1	8000000		action:p183-03
 p063-t400	2	1	889719241		
