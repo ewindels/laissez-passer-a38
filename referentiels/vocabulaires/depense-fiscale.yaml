@@ -1,0 +1,7 @@
+cle: depense-fiscale
+sens: une dépense fiscale, par son numéro dans le tome II des Voies et moyens
+absent: toutes les dépenses fiscales (un total), ou une valeur qui n'en est pas une
+# Le numéro imprimé sur la fiche (« 200302 »). Une fiche renumérotée change d'id : le lien entre ses numéros
+# reste à écrire. Les modalités de calcul de l'impôt, numérotées comme elles, ne sont pas des dépenses fiscales.
+ouvert: true
+forme: \d{6}
