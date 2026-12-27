@@ -2,6 +2,28 @@
 {"controle": "chevron-seul", "tableau": "p139-t435"}
 {"controle": "chevron-seul", "tableau": "p225-t342"}
 {"controle": "chevron-seul", "tableau": "p246-t420"}
+{"controle": "contradiction", "tableaux": ["plf-2011-pap-culture#p015-t244", "plf-2011-pap-culture#p024-t255", "plr-2010-rap-culture#p026-t254", "plr-2011-rap-culture#p026-t255"]}
+{"controle": "contradiction", "tableaux": ["plf-2011-pap-culture#p015-t244", "plf-2011-pap-culture#p024-t513", "plr-2010-rap-culture#p027-t254", "plr-2011-rap-culture#p027-t254"]}
+{"controle": "contradiction", "tableaux": ["plf-2011-pap-culture#p015-t244", "plf-2011-pap-culture#p128-t255", "plr-2010-rap-culture#p120-t254", "plr-2011-rap-culture#p133-t255"]}
+{"controle": "contradiction", "tableaux": ["plf-2011-pap-culture#p015-t244", "plf-2011-pap-culture#p128-t417", "plr-2010-rap-culture#p120-t518", "plr-2011-rap-culture#p133-t481"]}
+{"controle": "contradiction", "tableaux": ["plf-2011-pap-culture#p015-t244", "plf-2011-pap-culture#p211-t255", "plr-2010-rap-culture#p200-t254", "plr-2011-rap-culture#p220-t255"]}
+{"controle": "contradiction", "tableaux": ["plf-2011-pap-culture#p015-t244", "plf-2011-pap-culture#p211-t475", "plr-2010-rap-culture#p200-t527", "plr-2011-rap-culture#p220-t514"]}
+{"controle": "contradiction", "tableaux": ["plf-2011-pap-culture#p024-t255", "plr-2010-rap-culture#p026-t254", "plr-2011-rap-culture#p026-t255"]}
+{"controle": "contradiction", "tableaux": ["plf-2011-pap-culture#p024-t513", "plr-2010-rap-culture#p027-t254", "plr-2011-rap-culture#p027-t254"]}
+{"controle": "contradiction", "tableaux": ["plf-2011-pap-culture#p128-t255", "plr-2010-rap-culture#p120-t254", "plr-2011-rap-culture#p133-t255"]}
+{"controle": "contradiction", "tableaux": ["plf-2011-pap-culture#p128-t417", "plr-2010-rap-culture#p120-t518", "plr-2011-rap-culture#p133-t481"]}
+{"controle": "contradiction", "tableaux": ["plf-2011-pap-culture#p211-t255", "plr-2010-rap-culture#p200-t254", "plr-2010-rap-culture#p218-t221", "plr-2011-rap-culture#p220-t255"]}
+{"controle": "contradiction", "tableaux": ["plf-2011-pap-culture#p211-t255", "plr-2010-rap-culture#p200-t254", "plr-2011-rap-culture#p220-t255"]}
+{"controle": "contradiction", "tableaux": ["plf-2011-pap-culture#p211-t475", "plr-2010-rap-culture#p200-t527", "plr-2010-rap-culture#p218-t221", "plr-2011-rap-culture#p220-t514"]}
+{"controle": "contradiction", "tableaux": ["plf-2011-pap-culture#p211-t475", "plr-2010-rap-culture#p200-t527", "plr-2011-rap-culture#p220-t514"]}
+{"controle": "contradiction", "tableaux": ["plr-2010-rap-culture#p016-t242", "plr-2010-rap-culture#p026-t254", "plr-2010-rap-culture#p051-t221", "plr-2011-rap-culture#p014-t242", "plr-2011-rap-culture#p026-t255"]}
+{"controle": "contradiction", "tableaux": ["plr-2010-rap-culture#p016-t242", "plr-2010-rap-culture#p027-t254", "plr-2010-rap-culture#p051-t221", "plr-2011-rap-culture#p014-t242", "plr-2011-rap-culture#p027-t254"]}
+{"controle": "contradiction", "tableaux": ["plr-2010-rap-culture#p016-t242", "plr-2010-rap-culture#p120-t254", "plr-2010-rap-culture#p142-t221", "plr-2011-rap-culture#p014-t242", "plr-2011-rap-culture#p133-t255"]}
+{"controle": "contradiction", "tableaux": ["plr-2010-rap-culture#p016-t242", "plr-2010-rap-culture#p120-t254", "plr-2010-rap-culture#p142-t221", "plr-2011-rap-culture#p014-t242"]}
+{"controle": "contradiction", "tableaux": ["plr-2010-rap-culture#p016-t242", "plr-2010-rap-culture#p120-t518", "plr-2010-rap-culture#p142-t221", "plr-2011-rap-culture#p014-t242", "plr-2011-rap-culture#p133-t481"]}
+{"controle": "contradiction", "tableaux": ["plr-2010-rap-culture#p016-t242", "plr-2010-rap-culture#p120-t518", "plr-2010-rap-culture#p142-t221", "plr-2011-rap-culture#p014-t242"]}
+{"controle": "contradiction", "tableaux": ["plr-2010-rap-culture#p016-t242", "plr-2010-rap-culture#p200-t254", "plr-2010-rap-culture#p218-t221", "plr-2011-rap-culture#p014-t242", "plr-2011-rap-culture#p220-t255"]}
+{"controle": "contradiction", "tableaux": ["plr-2010-rap-culture#p016-t242", "plr-2010-rap-culture#p200-t527", "plr-2010-rap-culture#p218-t221", "plr-2011-rap-culture#p014-t242", "plr-2011-rap-culture#p220-t514"]}
 {"controle": "en-tete-repete", "tableau": "p048-t613"}
 {"controle": "en-tete-repete", "tableau": "p051-t268"}
 {"controle": "en-tete-repete", "tableau": "p066-t482"}
@@ -71,3 +93,5 @@
 {"controle": "en-tete-repete", "tableau": "p308-t131"}
 {"controle": "nombres-isoles", "page": 252}
 {"controle": "rangee-coupee", "tableau": "p258-t152"}
+{"controle": "somme-des-actions", "tableau": "p026-t255"}
+{"controle": "somme-des-actions", "tableau": "p027-t254"}

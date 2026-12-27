@@ -3,6 +3,12 @@
 {"controle": "chevron-seul", "tableau": "p119-t391"}
 {"controle": "chevron-seul", "tableau": "p179-t162"}
 {"controle": "chevron-seul", "tableau": "p221-t409"}
+{"controle": "contradiction", "tableaux": ["plf-2013-pap-cohesion-des-territoires#p012-t244", "plf-2013-pap-cohesion-des-territoires#p086-t255", "plr-2012-rap-cohesion-des-territoires#p102-t254", "plr-2013-rap-cohesion-des-territoires#p108-t255"]}
+{"controle": "contradiction", "tableaux": ["plf-2013-pap-cohesion-des-territoires#p012-t244", "plf-2013-pap-cohesion-des-territoires#p086-t478", "plr-2012-rap-cohesion-des-territoires#p102-t547", "plr-2013-rap-cohesion-des-territoires#p108-t533"]}
+{"controle": "contradiction", "tableaux": ["plf-2013-pap-cohesion-des-territoires#p086-t255", "plr-2012-rap-cohesion-des-territoires#p102-t254", "plr-2013-rap-cohesion-des-territoires#p108-t255"]}
+{"controle": "contradiction", "tableaux": ["plf-2013-pap-cohesion-des-territoires#p086-t478", "plr-2012-rap-cohesion-des-territoires#p102-t547", "plr-2013-rap-cohesion-des-territoires#p108-t533"]}
+{"controle": "contradiction", "tableaux": ["plr-2012-rap-cohesion-des-territoires#p012-t230", "plr-2012-rap-cohesion-des-territoires#p102-t254", "plr-2012-rap-cohesion-des-territoires#p115-t221", "plr-2013-rap-cohesion-des-territoires#p012-t230", "plr-2013-rap-cohesion-des-territoires#p108-t255"]}
+{"controle": "contradiction", "tableaux": ["plr-2012-rap-cohesion-des-territoires#p012-t230", "plr-2012-rap-cohesion-des-territoires#p102-t547", "plr-2012-rap-cohesion-des-territoires#p115-t221", "plr-2013-rap-cohesion-des-territoires#p012-t230", "plr-2013-rap-cohesion-des-territoires#p108-t533"]}
 {"controle": "en-tete-repete", "tableau": "p147-t184"}
 {"controle": "en-tete-repete", "tableau": "p148-t155"}
 {"controle": "en-tete-repete", "tableau": "p148-t346"}

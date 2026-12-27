@@ -1,8 +1,11 @@
+{"controle": "cellules-indiscernables", "tableau": "p017-t198"}
+{"controle": "cellules-indiscernables", "tableau": "p043-t212"}
 {"controle": "chevron-seul", "tableau": "p014-t125"}
 {"controle": "chevron-seul", "tableau": "p015-t188"}
 {"controle": "chevron-seul", "tableau": "p030-t152"}
 {"controle": "chevron-seul", "tableau": "p075-t387"}
 {"controle": "chevron-seul", "tableau": "p078-t288"}
+{"controle": "contradiction", "tableaux": ["plf-2014-vm-t1#p017-t198", "plf-2014-vm-t1#p051-t198"]}
 {"controle": "en-tete-repete", "tableau": "p007-t458"}
 {"controle": "en-tete-repete", "tableau": "p195-t281"}
 {"controle": "en-tete-repete", "tableau": "p196-t168"}

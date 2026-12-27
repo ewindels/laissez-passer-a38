@@ -4,6 +4,10 @@
 {"controle": "chevron-seul", "tableau": "p140-t342"}
 {"controle": "chevron-seul", "tableau": "p185-t148"}
 {"controle": "chevron-seul", "tableau": "p185-t459"}
+{"controle": "contradiction", "tableaux": ["plf-2009-pap-cohesion-des-territoires#p012-t242", "plf-2009-pap-cohesion-des-territoires#p061-t255", "plr-2008-rap-cohesion-des-territoires#p044-t254", "plr-2009-rap-cohesion-des-territoires#p076-t255"]}
+{"controle": "contradiction", "tableaux": ["plf-2009-pap-cohesion-des-territoires#p012-t242", "plf-2009-pap-cohesion-des-territoires#p061-t434", "plr-2008-rap-cohesion-des-territoires#p044-t479", "plr-2009-rap-cohesion-des-territoires#p076-t464"]}
+{"controle": "contradiction", "tableaux": ["plf-2009-pap-cohesion-des-territoires#p061-t255", "plr-2008-rap-cohesion-des-territoires#p044-t254", "plr-2009-rap-cohesion-des-territoires#p076-t255"]}
+{"controle": "contradiction", "tableaux": ["plf-2009-pap-cohesion-des-territoires#p061-t434", "plr-2008-rap-cohesion-des-territoires#p044-t479", "plr-2009-rap-cohesion-des-territoires#p076-t464"]}
 {"controle": "en-tete-repete", "tableau": "p101-t155"}
 {"controle": "en-tete-repete", "tableau": "p101-t357"}
 {"controle": "en-tete-repete", "tableau": "p104-t155"}

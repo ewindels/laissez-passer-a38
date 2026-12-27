@@ -1,4 +1,6 @@
 {"controle": "caractere-prive", "page": 191}
+{"controle": "cellules-indiscernables", "tableau": "p016-t199"}
+{"controle": "cellules-indiscernables", "tableau": "p042-t200"}
 {"controle": "chevron-seul", "tableau": "p015-t191"}
 {"controle": "chevron-seul", "tableau": "p024-t121"}
 {"controle": "chevron-seul", "tableau": "p077-t159"}
@@ -11,6 +13,8 @@
 {"controle": "en-tete-repete", "tableau": "p190-t124"}
 {"controle": "en-tete-repete", "tableau": "p202-t334"}
 {"controle": "en-tete-repete", "tableau": "p202-t548"}
+{"controle": "hors-vocabulaire", "tableau": "p019-t186", "tag": "composante:autres"}
+{"controle": "hors-vocabulaire", "tableau": "p019-t186", "tag": "composante:remboursements-de-prime-pour-l-emploi"}
 {"controle": "montant-en-double", "tableau": "p129-t176"}
 {"controle": "montant-en-double", "tableau": "p140-t224"}
 {"controle": "montant-en-double", "tableau": "p143-t157"}

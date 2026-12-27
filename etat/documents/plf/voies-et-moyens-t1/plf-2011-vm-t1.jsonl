@@ -1,3 +1,7 @@
+{"controle": "cellules-indiscernables", "tableau": "p014-t198"}
+{"controle": "cellules-indiscernables", "tableau": "p017-t198"}
+{"controle": "cellules-indiscernables", "tableau": "p027-t198"}
+{"controle": "cellules-indiscernables", "tableau": "p042-t198"}
 {"controle": "chevron-seul", "tableau": "p013-t188"}
 {"controle": "chevron-seul", "tableau": "p060-t133"}
 {"controle": "chevron-seul", "tableau": "p062-t133"}
@@ -6,6 +10,8 @@
 {"controle": "en-tete-repete", "tableau": "p167-t466"}
 {"controle": "en-tete-repete", "tableau": "p168-t420"}
 {"controle": "en-tete-repete", "tableau": "p169-t160"}
+{"controle": "hors-vocabulaire", "tableau": "p014-t198", "tag": "composante:taxe-interieure-sur-les-produits-petroliers"}
+{"controle": "hors-vocabulaire", "tableau": "p040-t198", "tag": "composante:taxe-interieure-sur-les-produits-petroliers"}
 {"controle": "montant-en-double", "tableau": "p111-t187"}
 {"controle": "montant-illisible", "tableau": "p153-t309"}
 {"controle": "nombres-isoles", "page": 57}

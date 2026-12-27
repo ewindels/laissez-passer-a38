@@ -1,9 +1,14 @@
+{"controle": "cellules-indiscernables", "tableau": "p016-t199"}
+{"controle": "cellules-indiscernables", "tableau": "p038-t200"}
 {"controle": "chevron-seul", "tableau": "p014-t191"}
 {"controle": "chevron-seul", "tableau": "p026-t493"}
 {"controle": "chevron-seul", "tableau": "p074-t145"}
 {"controle": "chevron-seul", "tableau": "p082-t381"}
+{"controle": "contradiction", "tableaux": ["plf-2018-vm-t1#p016-t199", "plf-2018-vm-t1#p028-t186"]}
 {"controle": "en-tete-repete", "tableau": "p007-t619"}
 {"controle": "en-tete-repete", "tableau": "p183-t157"}
+{"controle": "hors-vocabulaire", "tableau": "p019-t186", "tag": "composante:autres"}
+{"controle": "hors-vocabulaire", "tableau": "p019-t186", "tag": "composante:remboursements-de-prime-pour-l-emploi"}
 {"controle": "montant-en-double", "tableau": "p013-t212"}
 {"controle": "montant-en-double", "tableau": "p125-t176"}
 {"controle": "montant-illisible", "tableau": "p136-t171"}

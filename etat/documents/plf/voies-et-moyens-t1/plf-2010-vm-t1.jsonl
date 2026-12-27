@@ -1,3 +1,7 @@
+{"controle": "cellules-indiscernables", "tableau": "p017-t198"}
+{"controle": "cellules-indiscernables", "tableau": "p019-t198"}
+{"controle": "cellules-indiscernables", "tableau": "p031-t198"}
+{"controle": "cellules-indiscernables", "tableau": "p046-t198"}
 {"controle": "chevron-seul", "tableau": "p015-t188"}
 {"controle": "chevron-seul", "tableau": "p016-t115"}
 {"controle": "chevron-seul", "tableau": "p061-t465"}
@@ -6,9 +10,14 @@
 {"controle": "chevron-seul", "tableau": "p064-t115"}
 {"controle": "chevron-seul", "tableau": "p067-t133"}
 {"controle": "chevron-seul", "tableau": "p070-t485"}
+{"controle": "contradiction", "tableaux": ["plf-2010-vm-t1#p017-t198", "plf-2010-vm-t1#p031-t198"]}
 {"controle": "en-tete-repete", "tableau": "p173-t446"}
 {"controle": "en-tete-repete", "tableau": "p174-t392"}
 {"controle": "en-tete-repete", "tableau": "p175-t160"}
+{"controle": "hors-vocabulaire", "tableau": "p017-t198", "tag": "composante:prelevements-sur-les-recettes-de-l-etat-au-profit-des-communautes-europeennes"}
+{"controle": "hors-vocabulaire", "tableau": "p017-t198", "tag": "composante:taxe-interieure-sur-les-produits-petroliers"}
+{"controle": "hors-vocabulaire", "tableau": "p017-t198", "tag": "composante:tipp"}
+{"controle": "hors-vocabulaire", "tableau": "p044-t198", "tag": "composante:taxe-interieure-sur-les-produits-petroliers"}
 {"controle": "montant-illisible", "tableau": "p160-t113"}
 {"controle": "nombres-isoles", "page": 47}
 {"controle": "nombres-isoles", "page": 53}

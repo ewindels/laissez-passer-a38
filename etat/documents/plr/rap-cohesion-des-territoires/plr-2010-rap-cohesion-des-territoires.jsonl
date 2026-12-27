@@ -3,6 +3,16 @@
 {"controle": "chevron-seul", "tableau": "p092-t342"}
 {"controle": "chevron-seul", "tableau": "p152-t342"}
 {"controle": "chevron-seul", "tableau": "p204-t274"}
+{"controle": "contradiction", "tableaux": ["plf-2010-pap-cohesion-des-territoires#p012-t244", "plf-2010-pap-cohesion-des-territoires#p082-t255", "plr-2009-rap-cohesion-des-territoires#p155-t232", "plr-2010-rap-cohesion-des-territoires#p087-t255"]}
+{"controle": "contradiction", "tableaux": ["plf-2010-pap-cohesion-des-territoires#p012-t244", "plf-2010-pap-cohesion-des-territoires#p082-t446", "plr-2009-rap-cohesion-des-territoires#p155-t530", "plr-2010-rap-cohesion-des-territoires#p087-t493"]}
+{"controle": "contradiction", "tableaux": ["plf-2011-pap-cohesion-des-territoires#p012-t244", "plf-2011-pap-cohesion-des-territoires#p152-t255", "plr-2010-rap-cohesion-des-territoires#p146-t254", "plr-2011-rap-cohesion-des-territoires#p155-t255"]}
+{"controle": "contradiction", "tableaux": ["plf-2011-pap-cohesion-des-territoires#p012-t244", "plf-2011-pap-cohesion-des-territoires#p152-t442", "plr-2010-rap-cohesion-des-territoires#p146-t502", "plr-2011-rap-cohesion-des-territoires#p155-t470"]}
+{"controle": "contradiction", "tableaux": ["plf-2011-pap-cohesion-des-territoires#p152-t255", "plr-2010-rap-cohesion-des-territoires#p146-t254", "plr-2011-rap-cohesion-des-territoires#p155-t255"]}
+{"controle": "contradiction", "tableaux": ["plf-2011-pap-cohesion-des-territoires#p152-t442", "plr-2010-rap-cohesion-des-territoires#p146-t502", "plr-2011-rap-cohesion-des-territoires#p155-t470"]}
+{"controle": "contradiction", "tableaux": ["plr-2009-rap-cohesion-des-territoires#p014-t242", "plr-2009-rap-cohesion-des-territoires#p155-t232", "plr-2009-rap-cohesion-des-territoires#p178-t221", "plr-2010-rap-cohesion-des-territoires#p013-t230", "plr-2010-rap-cohesion-des-territoires#p087-t255"]}
+{"controle": "contradiction", "tableaux": ["plr-2009-rap-cohesion-des-territoires#p014-t242", "plr-2009-rap-cohesion-des-territoires#p155-t530", "plr-2009-rap-cohesion-des-territoires#p178-t221", "plr-2010-rap-cohesion-des-territoires#p013-t230", "plr-2010-rap-cohesion-des-territoires#p087-t493"]}
+{"controle": "contradiction", "tableaux": ["plr-2010-rap-cohesion-des-territoires#p013-t230", "plr-2010-rap-cohesion-des-territoires#p146-t254", "plr-2010-rap-cohesion-des-territoires#p166-t221", "plr-2011-rap-cohesion-des-territoires#p012-t230", "plr-2011-rap-cohesion-des-territoires#p155-t255"]}
+{"controle": "contradiction", "tableaux": ["plr-2010-rap-cohesion-des-territoires#p013-t230", "plr-2010-rap-cohesion-des-territoires#p146-t502", "plr-2010-rap-cohesion-des-territoires#p166-t221", "plr-2011-rap-cohesion-des-territoires#p012-t230", "plr-2011-rap-cohesion-des-territoires#p155-t470"]}
 {"controle": "en-tete-repete", "tableau": "p064-t274"}
 {"controle": "en-tete-repete", "tableau": "p113-t320"}
 {"controle": "en-tete-repete", "tableau": "p113-t508"}
