@@ -1,4 +1,4 @@
 tableau	rangee	colonne	valeur	facteur	tags
-p054-t120	*	*			exercice:2021 grandeur:cout impot:impot-sur-le-revenu statut:realisation unite:euro
+p054-t120	*	*			exercice:2021 grandeur:cout impot:impot-sur-le-revenu methode:microsimulation statut:realisation unite:euro
 p054-t120	0	2	11062000000	1000000	dispositif:quotient-conjugal
 p054-t120	1	2	16544000000	1000000	dispositif:quotient-familial
