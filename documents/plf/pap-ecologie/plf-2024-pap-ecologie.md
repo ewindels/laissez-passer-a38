@@ -16397,7 +16397,7 @@ CRÉDITS DE PAIEMENTS
 | + | PLF 2024 | 16 627 551 | 7 529 215 | 0 | 0 | 24 156 766 | 0 |
 | 28 – Personnels œuvrant dans le domaine de la stratégie et de la connaissance des politiques de transition écologique | LFI 2023 | 51 703 398 | 0 | 0 | 0 | 51 703 398 | 0 |
 | + | PLF 2024 | 53 485 173 | 0 | 0 | 0 | 53 485 173 | 0 |
-| Totaux | PLF 2024 | 2 758 093 000 | 187 703 254 | 41 805 854 | 7 810 761 | 2995412869 | 11530000 |
+| Totaux | LFI 2023 | 2 758 093 000 | 187 703 254 | 41 805 854 | 7 810 761 | 2 995 412 869 | 11 530 000 |
 <!-- /tableau -->
 
 <!-- p. 465 -->

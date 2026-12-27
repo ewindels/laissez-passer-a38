@@ -1,0 +1,97 @@
+tableau	rangee	colonne	valeur	facteur	tags
+p011-t250	0	2	1500000000		budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:prets-a-des-etats-etrangers programme:p851 unite:euro
+p011-t250	0	5	311302572		budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:prets-a-des-etats-etrangers programme:p851 unite:euro
+p011-t250	1	2	1000000000		budget:budget-general etape:plf exercice:2023 grandeur:ae mission:prets-a-des-etats-etrangers programme:p851 unite:euro
+p011-t250	1	5	647512269		budget:budget-general etape:plf exercice:2023 grandeur:cp mission:prets-a-des-etats-etrangers programme:p851 unite:euro
+p011-t250	2	2	1500000000		action:p851-01 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:prets-a-des-etats-etrangers programme:p851 unite:euro
+p011-t250	2	5	311302572		action:p851-01 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:prets-a-des-etats-etrangers programme:p851 unite:euro
+p011-t250	3	2	1000000000		action:p851-01 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:prets-a-des-etats-etrangers programme:p851 unite:euro
+p011-t250	3	5	647512269		action:p851-01 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:prets-a-des-etats-etrangers programme:p851 unite:euro
+p011-t250	4	2	224028997		budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:prets-a-des-etats-etrangers programme:p852 unite:euro
+p011-t250	4	5	224028997		budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:prets-a-des-etats-etrangers programme:p852 unite:euro
+p011-t250	5	2	217111952		budget:budget-general etape:plf exercice:2023 grandeur:ae mission:prets-a-des-etats-etrangers programme:p852 unite:euro
+p011-t250	5	5	217111952		budget:budget-general etape:plf exercice:2023 grandeur:cp mission:prets-a-des-etats-etrangers programme:p852 unite:euro
+p011-t250	6	2	224028997		action:p852-01 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:prets-a-des-etats-etrangers programme:p852 unite:euro
+p011-t250	6	5	224028997		action:p852-01 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:prets-a-des-etats-etrangers programme:p852 unite:euro
+p011-t250	7	2	217111952		action:p852-01 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:prets-a-des-etats-etrangers programme:p852 unite:euro
+p011-t250	7	5	217111952		action:p852-01 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:prets-a-des-etats-etrangers programme:p852 unite:euro
+p011-t250	8	5	190000000		budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:prets-a-des-etats-etrangers programme:p853 unite:euro
+p011-t250	9	5	150000000		budget:budget-general etape:plf exercice:2023 grandeur:cp mission:prets-a-des-etats-etrangers programme:p853 unite:euro
+p011-t250	10	5	190000000		action:p853-01 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:prets-a-des-etats-etrangers programme:p853 unite:euro
+p011-t250	11	5	150000000		action:p853-01 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:prets-a-des-etats-etrangers programme:p853 unite:euro
+p011-t250	12	2	1724028997		budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:prets-a-des-etats-etrangers unite:euro
+p011-t250	12	5	725331569		budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:prets-a-des-etats-etrangers unite:euro
+p011-t250	13	2	1217111952		budget:budget-general etape:plf exercice:2023 grandeur:ae mission:prets-a-des-etats-etrangers unite:euro
+p011-t250	13	5	1014624221		budget:budget-general etape:plf exercice:2023 grandeur:cp mission:prets-a-des-etats-etrangers unite:euro
+p020-t263	0	2	1500000000		action:p851-01 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:prets-a-des-etats-etrangers programme:p851 titre:t7 unite:euro
+p020-t263	1	2	1000000000		action:p851-01 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:prets-a-des-etats-etrangers programme:p851 titre:t7 unite:euro
+p020-t263	2	2	1500000000		budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:prets-a-des-etats-etrangers programme:p851 titre:t7 unite:euro
+p020-t263	3	2	1000000000		budget:budget-general etape:plf exercice:2023 grandeur:ae mission:prets-a-des-etats-etrangers programme:p851 titre:t7 unite:euro
+p020-t398	0	2	311302572		action:p851-01 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:prets-a-des-etats-etrangers programme:p851 titre:t7 unite:euro
+p020-t398	1	2	647512269		action:p851-01 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:prets-a-des-etats-etrangers programme:p851 titre:t7 unite:euro
+p020-t398	2	2	311302572		budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:prets-a-des-etats-etrangers programme:p851 titre:t7 unite:euro
+p020-t398	3	2	647512269		budget:budget-general etape:plf exercice:2023 grandeur:cp mission:prets-a-des-etats-etrangers programme:p851 titre:t7 unite:euro
+p022-t258	0	1	0		action:p851-01 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:prets-a-des-etats-etrangers programme:p851 titre:t2 unite:euro
+p022-t258	0	2	1000000000		action:p851-01 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:prets-a-des-etats-etrangers programme:p851 titre:hors-t2 unite:euro
+p022-t258	0	3	1000000000		action:p851-01 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:prets-a-des-etats-etrangers programme:p851 unite:euro
+p022-t258	0	4	0		action:p851-01 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:prets-a-des-etats-etrangers programme:p851 titre:t2 unite:euro
+p022-t258	0	5	647512269		action:p851-01 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:prets-a-des-etats-etrangers programme:p851 titre:hors-t2 unite:euro
+p022-t258	0	6	647512269		action:p851-01 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:prets-a-des-etats-etrangers programme:p851 unite:euro
+p022-t258	1	1	0		budget:budget-general etape:plf exercice:2023 grandeur:ae mission:prets-a-des-etats-etrangers programme:p851 titre:t2 unite:euro
+p022-t258	1	2	1000000000		budget:budget-general etape:plf exercice:2023 grandeur:ae mission:prets-a-des-etats-etrangers programme:p851 titre:hors-t2 unite:euro
+p022-t258	1	3	1000000000		budget:budget-general etape:plf exercice:2023 grandeur:ae mission:prets-a-des-etats-etrangers programme:p851 unite:euro
+p022-t258	1	4	0		budget:budget-general etape:plf exercice:2023 grandeur:cp mission:prets-a-des-etats-etrangers programme:p851 titre:t2 unite:euro
+p022-t258	1	5	647512269		budget:budget-general etape:plf exercice:2023 grandeur:cp mission:prets-a-des-etats-etrangers programme:p851 titre:hors-t2 unite:euro
+p022-t258	1	6	647512269		budget:budget-general etape:plf exercice:2023 grandeur:cp mission:prets-a-des-etats-etrangers programme:p851 unite:euro
+p031-t263	0	2	224028997		action:p852-01 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:prets-a-des-etats-etrangers programme:p852 titre:t7 unite:euro
+p031-t263	1	2	217111952		action:p852-01 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:prets-a-des-etats-etrangers programme:p852 titre:t7 unite:euro
+p031-t263	2	2	224028997		budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:prets-a-des-etats-etrangers programme:p852 titre:t7 unite:euro
+p031-t263	3	2	217111952		budget:budget-general etape:plf exercice:2023 grandeur:ae mission:prets-a-des-etats-etrangers programme:p852 titre:t7 unite:euro
+p031-t398	0	2	224028997		action:p852-01 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:prets-a-des-etats-etrangers programme:p852 titre:t7 unite:euro
+p031-t398	1	2	217111952		action:p852-01 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:prets-a-des-etats-etrangers programme:p852 titre:t7 unite:euro
+p031-t398	2	2	224028997		budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:prets-a-des-etats-etrangers programme:p852 titre:t7 unite:euro
+p031-t398	3	2	217111952		budget:budget-general etape:plf exercice:2023 grandeur:cp mission:prets-a-des-etats-etrangers programme:p852 titre:t7 unite:euro
+p033-t258	0	1	0		action:p852-01 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:prets-a-des-etats-etrangers programme:p852 titre:t2 unite:euro
+p033-t258	0	2	217111952		action:p852-01 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:prets-a-des-etats-etrangers programme:p852 titre:hors-t2 unite:euro
+p033-t258	0	3	217111952		action:p852-01 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:prets-a-des-etats-etrangers programme:p852 unite:euro
+p033-t258	0	4	0		action:p852-01 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:prets-a-des-etats-etrangers programme:p852 titre:t2 unite:euro
+p033-t258	0	5	217111952		action:p852-01 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:prets-a-des-etats-etrangers programme:p852 titre:hors-t2 unite:euro
+p033-t258	0	6	217111952		action:p852-01 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:prets-a-des-etats-etrangers programme:p852 unite:euro
+p033-t258	1	1	0		budget:budget-general etape:plf exercice:2023 grandeur:ae mission:prets-a-des-etats-etrangers programme:p852 titre:t2 unite:euro
+p033-t258	1	2	217111952		budget:budget-general etape:plf exercice:2023 grandeur:ae mission:prets-a-des-etats-etrangers programme:p852 titre:hors-t2 unite:euro
+p033-t258	1	3	217111952		budget:budget-general etape:plf exercice:2023 grandeur:ae mission:prets-a-des-etats-etrangers programme:p852 unite:euro
+p033-t258	1	4	0		budget:budget-general etape:plf exercice:2023 grandeur:cp mission:prets-a-des-etats-etrangers programme:p852 titre:t2 unite:euro
+p033-t258	1	5	217111952		budget:budget-general etape:plf exercice:2023 grandeur:cp mission:prets-a-des-etats-etrangers programme:p852 titre:hors-t2 unite:euro
+p033-t258	1	6	217111952		budget:budget-general etape:plf exercice:2023 grandeur:cp mission:prets-a-des-etats-etrangers programme:p852 unite:euro
+p039-t263	0	2	0		action:p853-01 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:prets-a-des-etats-etrangers programme:p853 titre:t7 unite:euro
+p039-t263	1	2	0		action:p853-01 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:prets-a-des-etats-etrangers programme:p853 titre:t7 unite:euro
+p039-t263	2	2	0		budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:prets-a-des-etats-etrangers programme:p853 titre:t7 unite:euro
+p039-t263	3	2	0		budget:budget-general etape:plf exercice:2023 grandeur:ae mission:prets-a-des-etats-etrangers programme:p853 titre:t7 unite:euro
+p039-t398	0	2	190000000		action:p853-01 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:prets-a-des-etats-etrangers programme:p853 titre:t7 unite:euro
+p039-t398	1	2	150000000		action:p853-01 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:prets-a-des-etats-etrangers programme:p853 titre:t7 unite:euro
+p039-t398	2	2	190000000		budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:prets-a-des-etats-etrangers programme:p853 titre:t7 unite:euro
+p039-t398	3	2	150000000		budget:budget-general etape:plf exercice:2023 grandeur:cp mission:prets-a-des-etats-etrangers programme:p853 titre:t7 unite:euro
+p041-t258	0	1	0		action:p853-01 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:prets-a-des-etats-etrangers programme:p853 titre:t2 unite:euro
+p041-t258	0	2	0		action:p853-01 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:prets-a-des-etats-etrangers programme:p853 titre:hors-t2 unite:euro
+p041-t258	0	3	0		action:p853-01 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:prets-a-des-etats-etrangers programme:p853 unite:euro
+p041-t258	0	4	0		action:p853-01 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:prets-a-des-etats-etrangers programme:p853 titre:t2 unite:euro
+p041-t258	0	5	150000000		action:p853-01 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:prets-a-des-etats-etrangers programme:p853 titre:hors-t2 unite:euro
+p041-t258	0	6	150000000		action:p853-01 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:prets-a-des-etats-etrangers programme:p853 unite:euro
+p041-t258	1	1	0		budget:budget-general etape:plf exercice:2023 grandeur:ae mission:prets-a-des-etats-etrangers programme:p853 titre:t2 unite:euro
+p041-t258	1	2	0		budget:budget-general etape:plf exercice:2023 grandeur:ae mission:prets-a-des-etats-etrangers programme:p853 titre:hors-t2 unite:euro
+p041-t258	1	3	0		budget:budget-general etape:plf exercice:2023 grandeur:ae mission:prets-a-des-etats-etrangers programme:p853 unite:euro
+p041-t258	1	4	0		budget:budget-general etape:plf exercice:2023 grandeur:cp mission:prets-a-des-etats-etrangers programme:p853 titre:t2 unite:euro
+p041-t258	1	5	150000000		budget:budget-general etape:plf exercice:2023 grandeur:cp mission:prets-a-des-etats-etrangers programme:p853 titre:hors-t2 unite:euro
+p041-t258	1	6	150000000		budget:budget-general etape:plf exercice:2023 grandeur:cp mission:prets-a-des-etats-etrangers programme:p853 unite:euro
+p049-t258	0	1	0		action:p854-01 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:prets-a-des-etats-etrangers programme:p854 titre:t2 unite:euro
+p049-t258	0	2	0		action:p854-01 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:prets-a-des-etats-etrangers programme:p854 titre:hors-t2 unite:euro
+p049-t258	0	3	0		action:p854-01 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:prets-a-des-etats-etrangers programme:p854 unite:euro
+p049-t258	0	4	0		action:p854-01 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:prets-a-des-etats-etrangers programme:p854 titre:t2 unite:euro
+p049-t258	0	5	0		action:p854-01 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:prets-a-des-etats-etrangers programme:p854 titre:hors-t2 unite:euro
+p049-t258	0	6	0		action:p854-01 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:prets-a-des-etats-etrangers programme:p854 unite:euro
+p049-t258	1	1	0		budget:budget-general etape:plf exercice:2023 grandeur:ae mission:prets-a-des-etats-etrangers programme:p854 titre:t2 unite:euro
+p049-t258	1	2	0		budget:budget-general etape:plf exercice:2023 grandeur:ae mission:prets-a-des-etats-etrangers programme:p854 titre:hors-t2 unite:euro
+p049-t258	1	3	0		budget:budget-general etape:plf exercice:2023 grandeur:ae mission:prets-a-des-etats-etrangers programme:p854 unite:euro
+p049-t258	1	4	0		budget:budget-general etape:plf exercice:2023 grandeur:cp mission:prets-a-des-etats-etrangers programme:p854 titre:t2 unite:euro
+p049-t258	1	5	0		budget:budget-general etape:plf exercice:2023 grandeur:cp mission:prets-a-des-etats-etrangers programme:p854 titre:hors-t2 unite:euro
+p049-t258	1	6	0		budget:budget-general etape:plf exercice:2023 grandeur:cp mission:prets-a-des-etats-etrangers programme:p854 unite:euro

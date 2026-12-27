@@ -34,12 +34,14 @@ valeurs:
     nom: Accise sur l'électricité
     motifs:
     - ^accise (brute |nette )?sur l electricite\b
+    - ^taxe interieure sur la consommation finale d electricite\b
     - ^fraction percue sur l electricite\b
     - ^electricite\b
   accise-sur-les-gaz-naturels:
     nom: Accise sur les gaz naturels
     motifs:
     - ^accise (brute |nette )?sur les gaz naturels\b
+    - ^taxe interieure sur la consommation de gaz naturel\b
     - ^accise (brute |nette )?sur le gaz\b
     - ^fraction percue sur les gaz naturels\b
     - ^gaz\b

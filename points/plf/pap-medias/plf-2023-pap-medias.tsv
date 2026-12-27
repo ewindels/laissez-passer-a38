@@ -1,0 +1,227 @@
+tableau	rangee	colonne	valeur	facteur	tags
+p013-t250	0	2	350759363		budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:medias-livre-et-industries-culturelles programme:p180 unite:euro
+p013-t250	0	5	350759363		budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:medias-livre-et-industries-culturelles programme:p180 unite:euro
+p013-t250	1	2	372049399		budget:budget-general etape:plf exercice:2023 grandeur:ae mission:medias-livre-et-industries-culturelles programme:p180 unite:euro
+p013-t250	1	5	371009279		budget:budget-general etape:plf exercice:2023 grandeur:cp mission:medias-livre-et-industries-culturelles programme:p180 unite:euro
+p013-t250	2	2	134976239		action:p180-01 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:medias-livre-et-industries-culturelles programme:p180 unite:euro
+p013-t250	2	5	134976239		action:p180-01 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:medias-livre-et-industries-culturelles programme:p180 unite:euro
+p013-t250	3	2	134976239		action:p180-01 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:medias-livre-et-industries-culturelles programme:p180 unite:euro
+p013-t250	3	5	134976239		action:p180-01 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:medias-livre-et-industries-culturelles programme:p180 unite:euro
+p013-t250	4	2	179186325		action:p180-02 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:medias-livre-et-industries-culturelles programme:p180 unite:euro
+p013-t250	4	5	179186325		action:p180-02 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:medias-livre-et-industries-culturelles programme:p180 unite:euro
+p013-t250	5	2	197542361		action:p180-02 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:medias-livre-et-industries-culturelles programme:p180 unite:euro
+p013-t250	5	5	196502241		action:p180-02 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:medias-livre-et-industries-culturelles programme:p180 unite:euro
+p013-t250	6	2	1831660		action:p180-05 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:medias-livre-et-industries-culturelles programme:p180 unite:euro
+p013-t250	6	5	1831660		action:p180-05 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:medias-livre-et-industries-culturelles programme:p180 unite:euro
+p013-t250	7	2	1831660		action:p180-05 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:medias-livre-et-industries-culturelles programme:p180 unite:euro
+p013-t250	7	5	1831660		action:p180-05 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:medias-livre-et-industries-culturelles programme:p180 unite:euro
+p013-t250	8	2	33098639		action:p180-06 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:medias-livre-et-industries-culturelles programme:p180 unite:euro
+p013-t250	8	5	33098639		action:p180-06 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:medias-livre-et-industries-culturelles programme:p180 unite:euro
+p013-t250	9	2	36032639		action:p180-06 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:medias-livre-et-industries-culturelles programme:p180 unite:euro
+p013-t250	9	5	36032639		action:p180-06 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:medias-livre-et-industries-culturelles programme:p180 unite:euro
+p013-t250	10	2	1666500		action:p180-07 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:medias-livre-et-industries-culturelles programme:p180 unite:euro
+p013-t250	10	5	1666500		action:p180-07 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:medias-livre-et-industries-culturelles programme:p180 unite:euro
+p013-t250	11	2	1666500		action:p180-07 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:medias-livre-et-industries-culturelles programme:p180 unite:euro
+p013-t250	11	5	1666500		action:p180-07 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:medias-livre-et-industries-culturelles programme:p180 unite:euro
+p013-t250	12	2	347413280		budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:medias-livre-et-industries-culturelles programme:p334 unite:euro
+p013-t250	12	5	324388626		budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:medias-livre-et-industries-culturelles programme:p334 unite:euro
+p013-t250	13	2	330337709		budget:budget-general etape:plf exercice:2023 grandeur:ae mission:medias-livre-et-industries-culturelles programme:p334 unite:euro
+p013-t250	13	5	333851042		budget:budget-general etape:plf exercice:2023 grandeur:cp mission:medias-livre-et-industries-culturelles programme:p334 unite:euro
+p013-t250	14	2	319710694		action:p334-01 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:medias-livre-et-industries-culturelles programme:p334 unite:euro
+p013-t250	14	5	296686040		action:p334-01 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:medias-livre-et-industries-culturelles programme:p334 unite:euro
+p013-t250	15	2	300673721		action:p334-01 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:medias-livre-et-industries-culturelles programme:p334 unite:euro
+p013-t250	15	5	304187054		action:p334-01 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:medias-livre-et-industries-culturelles programme:p334 unite:euro
+p013-t250	16	2	27702586		action:p334-02 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:medias-livre-et-industries-culturelles programme:p334 unite:euro
+p013-t250	16	5	27702586		action:p334-02 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:medias-livre-et-industries-culturelles programme:p334 unite:euro
+p013-t250	17	2	29663988		action:p334-02 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:medias-livre-et-industries-culturelles programme:p334 unite:euro
+p013-t250	17	5	29663988		action:p334-02 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:medias-livre-et-industries-culturelles programme:p334 unite:euro
+p013-t250	18	2	698172643		budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:medias-livre-et-industries-culturelles unite:euro
+p013-t250	18	5	675147989		budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:medias-livre-et-industries-culturelles unite:euro
+p013-t250	19	2	702387108		budget:budget-general etape:plf exercice:2023 grandeur:ae mission:medias-livre-et-industries-culturelles unite:euro
+p013-t250	19	5	704860321		budget:budget-general etape:plf exercice:2023 grandeur:cp mission:medias-livre-et-industries-culturelles unite:euro
+p030-t263	0	2	21655380		action:p180-01 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:medias-livre-et-industries-culturelles programme:p180 titre:t3 unite:euro
+p030-t263	0	3	113320859		action:p180-01 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:medias-livre-et-industries-culturelles programme:p180 titre:t6 unite:euro
+p030-t263	0	4	134976239		action:p180-01 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:medias-livre-et-industries-culturelles programme:p180 unite:euro
+p030-t263	1	2	21655380		action:p180-01 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:medias-livre-et-industries-culturelles programme:p180 titre:t3 unite:euro
+p030-t263	1	3	113320859		action:p180-01 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:medias-livre-et-industries-culturelles programme:p180 titre:t6 unite:euro
+p030-t263	1	4	134976239		action:p180-01 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:medias-livre-et-industries-culturelles programme:p180 unite:euro
+p030-t263	2	2	0		action:p180-02 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:medias-livre-et-industries-culturelles programme:p180 titre:t3 unite:euro
+p030-t263	2	3	179186325		action:p180-02 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:medias-livre-et-industries-culturelles programme:p180 titre:t6 unite:euro
+p030-t263	2	4	179186325		action:p180-02 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:medias-livre-et-industries-culturelles programme:p180 unite:euro
+p030-t263	3	2	0		action:p180-02 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:medias-livre-et-industries-culturelles programme:p180 titre:t3 unite:euro
+p030-t263	3	3	197542361		action:p180-02 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:medias-livre-et-industries-culturelles programme:p180 titre:t6 unite:euro
+p030-t263	3	4	197542361		action:p180-02 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:medias-livre-et-industries-culturelles programme:p180 unite:euro
+p030-t263	4	2	0		action:p180-05 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:medias-livre-et-industries-culturelles programme:p180 titre:t3 unite:euro
+p030-t263	4	3	1831660		action:p180-05 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:medias-livre-et-industries-culturelles programme:p180 titre:t6 unite:euro
+p030-t263	4	4	1831660		action:p180-05 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:medias-livre-et-industries-culturelles programme:p180 unite:euro
+p030-t263	5	2	0		action:p180-05 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:medias-livre-et-industries-culturelles programme:p180 titre:t3 unite:euro
+p030-t263	5	3	1831660		action:p180-05 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:medias-livre-et-industries-culturelles programme:p180 titre:t6 unite:euro
+p030-t263	5	4	1831660		action:p180-05 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:medias-livre-et-industries-culturelles programme:p180 unite:euro
+p030-t263	6	2	126994		action:p180-06 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:medias-livre-et-industries-culturelles programme:p180 titre:t3 unite:euro
+p030-t263	6	3	32971645		action:p180-06 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:medias-livre-et-industries-culturelles programme:p180 titre:t6 unite:euro
+p030-t263	6	4	33098639		action:p180-06 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:medias-livre-et-industries-culturelles programme:p180 unite:euro
+p030-t263	7	2	126994		action:p180-06 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:medias-livre-et-industries-culturelles programme:p180 titre:t3 unite:euro
+p030-t263	7	3	35905645		action:p180-06 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:medias-livre-et-industries-culturelles programme:p180 titre:t6 unite:euro
+p030-t263	7	4	36032639		action:p180-06 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:medias-livre-et-industries-culturelles programme:p180 unite:euro
+p030-t263	8	2	0		action:p180-07 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:medias-livre-et-industries-culturelles programme:p180 titre:t3 unite:euro
+p030-t263	8	3	1666500		action:p180-07 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:medias-livre-et-industries-culturelles programme:p180 titre:t6 unite:euro
+p030-t263	8	4	1666500		action:p180-07 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:medias-livre-et-industries-culturelles programme:p180 unite:euro
+p030-t263	9	2	0		action:p180-07 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:medias-livre-et-industries-culturelles programme:p180 titre:t3 unite:euro
+p030-t263	9	3	1666500		action:p180-07 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:medias-livre-et-industries-culturelles programme:p180 titre:t6 unite:euro
+p030-t263	9	4	1666500		action:p180-07 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:medias-livre-et-industries-culturelles programme:p180 unite:euro
+p030-t263	10	2	21782374		budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:medias-livre-et-industries-culturelles programme:p180 titre:t3 unite:euro
+p030-t263	10	3	328976989		budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:medias-livre-et-industries-culturelles programme:p180 titre:t6 unite:euro
+p030-t263	10	4	350759363		budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:medias-livre-et-industries-culturelles programme:p180 unite:euro
+p030-t263	11	2	21782374		budget:budget-general etape:plf exercice:2023 grandeur:ae mission:medias-livre-et-industries-culturelles programme:p180 titre:t3 unite:euro
+p030-t263	11	3	350267025		budget:budget-general etape:plf exercice:2023 grandeur:ae mission:medias-livre-et-industries-culturelles programme:p180 titre:t6 unite:euro
+p030-t263	11	4	372049399		budget:budget-general etape:plf exercice:2023 grandeur:ae mission:medias-livre-et-industries-culturelles programme:p180 unite:euro
+p030-t484	0	2	21655380		action:p180-01 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:medias-livre-et-industries-culturelles programme:p180 titre:t3 unite:euro
+p030-t484	0	3	113320859		action:p180-01 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:medias-livre-et-industries-culturelles programme:p180 titre:t6 unite:euro
+p030-t484	0	4	134976239		action:p180-01 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:medias-livre-et-industries-culturelles programme:p180 unite:euro
+p030-t484	1	2	21655380		action:p180-01 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:medias-livre-et-industries-culturelles programme:p180 titre:t3 unite:euro
+p030-t484	1	3	113320859		action:p180-01 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:medias-livre-et-industries-culturelles programme:p180 titre:t6 unite:euro
+p030-t484	1	4	134976239		action:p180-01 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:medias-livre-et-industries-culturelles programme:p180 unite:euro
+p030-t484	2	2	0		action:p180-02 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:medias-livre-et-industries-culturelles programme:p180 titre:t3 unite:euro
+p030-t484	2	3	179186325		action:p180-02 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:medias-livre-et-industries-culturelles programme:p180 titre:t6 unite:euro
+p030-t484	2	4	179186325		action:p180-02 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:medias-livre-et-industries-culturelles programme:p180 unite:euro
+p030-t484	3	2	0		action:p180-02 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:medias-livre-et-industries-culturelles programme:p180 titre:t3 unite:euro
+p030-t484	3	3	196502241		action:p180-02 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:medias-livre-et-industries-culturelles programme:p180 titre:t6 unite:euro
+p030-t484	3	4	196502241		action:p180-02 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:medias-livre-et-industries-culturelles programme:p180 unite:euro
+p030-t484	4	2	0		action:p180-05 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:medias-livre-et-industries-culturelles programme:p180 titre:t3 unite:euro
+p030-t484	4	3	1831660		action:p180-05 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:medias-livre-et-industries-culturelles programme:p180 titre:t6 unite:euro
+p030-t484	4	4	1831660		action:p180-05 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:medias-livre-et-industries-culturelles programme:p180 unite:euro
+p030-t484	5	2	0		action:p180-05 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:medias-livre-et-industries-culturelles programme:p180 titre:t3 unite:euro
+p030-t484	5	3	1831660		action:p180-05 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:medias-livre-et-industries-culturelles programme:p180 titre:t6 unite:euro
+p030-t484	5	4	1831660		action:p180-05 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:medias-livre-et-industries-culturelles programme:p180 unite:euro
+p030-t484	6	2	126994		action:p180-06 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:medias-livre-et-industries-culturelles programme:p180 titre:t3 unite:euro
+p030-t484	6	3	32971645		action:p180-06 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:medias-livre-et-industries-culturelles programme:p180 titre:t6 unite:euro
+p030-t484	6	4	33098639		action:p180-06 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:medias-livre-et-industries-culturelles programme:p180 unite:euro
+p030-t484	7	2	126994		action:p180-06 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:medias-livre-et-industries-culturelles programme:p180 titre:t3 unite:euro
+p030-t484	7	3	35905645		action:p180-06 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:medias-livre-et-industries-culturelles programme:p180 titre:t6 unite:euro
+p030-t484	7	4	36032639		action:p180-06 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:medias-livre-et-industries-culturelles programme:p180 unite:euro
+p030-t484	8	2	0		action:p180-07 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:medias-livre-et-industries-culturelles programme:p180 titre:t3 unite:euro
+p030-t484	8	3	1666500		action:p180-07 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:medias-livre-et-industries-culturelles programme:p180 titre:t6 unite:euro
+p030-t484	8	4	1666500		action:p180-07 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:medias-livre-et-industries-culturelles programme:p180 unite:euro
+p030-t484	9	2	0		action:p180-07 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:medias-livre-et-industries-culturelles programme:p180 titre:t3 unite:euro
+p030-t484	9	3	1666500		action:p180-07 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:medias-livre-et-industries-culturelles programme:p180 titre:t6 unite:euro
+p030-t484	9	4	1666500		action:p180-07 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:medias-livre-et-industries-culturelles programme:p180 unite:euro
+p030-t484	10	2	21782374		budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:medias-livre-et-industries-culturelles programme:p180 titre:t3 unite:euro
+p030-t484	10	3	328976989		budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:medias-livre-et-industries-culturelles programme:p180 titre:t6 unite:euro
+p030-t484	10	4	350759363		budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:medias-livre-et-industries-culturelles programme:p180 unite:euro
+p030-t484	11	2	21782374		budget:budget-general etape:plf exercice:2023 grandeur:cp mission:medias-livre-et-industries-culturelles programme:p180 titre:t3 unite:euro
+p030-t484	11	3	349226905		budget:budget-general etape:plf exercice:2023 grandeur:cp mission:medias-livre-et-industries-culturelles programme:p180 titre:t6 unite:euro
+p030-t484	11	4	371009279		budget:budget-general etape:plf exercice:2023 grandeur:cp mission:medias-livre-et-industries-culturelles programme:p180 unite:euro
+p034-t258	0	1	0		action:p180-01 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:medias-livre-et-industries-culturelles programme:p180 titre:t2 unite:euro
+p034-t258	0	2	134976239		action:p180-01 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:medias-livre-et-industries-culturelles programme:p180 titre:hors-t2 unite:euro
+p034-t258	0	3	134976239		action:p180-01 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:medias-livre-et-industries-culturelles programme:p180 unite:euro
+p034-t258	0	4	0		action:p180-01 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:medias-livre-et-industries-culturelles programme:p180 titre:t2 unite:euro
+p034-t258	0	5	134976239		action:p180-01 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:medias-livre-et-industries-culturelles programme:p180 titre:hors-t2 unite:euro
+p034-t258	0	6	134976239		action:p180-01 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:medias-livre-et-industries-culturelles programme:p180 unite:euro
+p034-t258	1	1	0		action:p180-02 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:medias-livre-et-industries-culturelles programme:p180 titre:t2 unite:euro
+p034-t258	1	2	197542361		action:p180-02 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:medias-livre-et-industries-culturelles programme:p180 titre:hors-t2 unite:euro
+p034-t258	1	3	197542361		action:p180-02 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:medias-livre-et-industries-culturelles programme:p180 unite:euro
+p034-t258	1	4	0		action:p180-02 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:medias-livre-et-industries-culturelles programme:p180 titre:t2 unite:euro
+p034-t258	1	5	196502241		action:p180-02 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:medias-livre-et-industries-culturelles programme:p180 titre:hors-t2 unite:euro
+p034-t258	1	6	196502241		action:p180-02 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:medias-livre-et-industries-culturelles programme:p180 unite:euro
+p034-t258	2	1	0		action:p180-05 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:medias-livre-et-industries-culturelles programme:p180 titre:t2 unite:euro
+p034-t258	2	2	1831660		action:p180-05 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:medias-livre-et-industries-culturelles programme:p180 titre:hors-t2 unite:euro
+p034-t258	2	3	1831660		action:p180-05 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:medias-livre-et-industries-culturelles programme:p180 unite:euro
+p034-t258	2	4	0		action:p180-05 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:medias-livre-et-industries-culturelles programme:p180 titre:t2 unite:euro
+p034-t258	2	5	1831660		action:p180-05 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:medias-livre-et-industries-culturelles programme:p180 titre:hors-t2 unite:euro
+p034-t258	2	6	1831660		action:p180-05 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:medias-livre-et-industries-culturelles programme:p180 unite:euro
+p034-t258	3	1	0		action:p180-06 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:medias-livre-et-industries-culturelles programme:p180 titre:t2 unite:euro
+p034-t258	3	2	36032639		action:p180-06 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:medias-livre-et-industries-culturelles programme:p180 titre:hors-t2 unite:euro
+p034-t258	3	3	36032639		action:p180-06 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:medias-livre-et-industries-culturelles programme:p180 unite:euro
+p034-t258	3	4	0		action:p180-06 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:medias-livre-et-industries-culturelles programme:p180 titre:t2 unite:euro
+p034-t258	3	5	36032639		action:p180-06 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:medias-livre-et-industries-culturelles programme:p180 titre:hors-t2 unite:euro
+p034-t258	3	6	36032639		action:p180-06 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:medias-livre-et-industries-culturelles programme:p180 unite:euro
+p034-t258	4	1	0		action:p180-07 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:medias-livre-et-industries-culturelles programme:p180 titre:t2 unite:euro
+p034-t258	4	2	1666500		action:p180-07 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:medias-livre-et-industries-culturelles programme:p180 titre:hors-t2 unite:euro
+p034-t258	4	3	1666500		action:p180-07 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:medias-livre-et-industries-culturelles programme:p180 unite:euro
+p034-t258	4	4	0		action:p180-07 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:medias-livre-et-industries-culturelles programme:p180 titre:t2 unite:euro
+p034-t258	4	5	1666500		action:p180-07 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:medias-livre-et-industries-culturelles programme:p180 titre:hors-t2 unite:euro
+p034-t258	4	6	1666500		action:p180-07 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:medias-livre-et-industries-culturelles programme:p180 unite:euro
+p034-t258	5	1	0		budget:budget-general etape:plf exercice:2023 grandeur:ae mission:medias-livre-et-industries-culturelles programme:p180 titre:t2 unite:euro
+p034-t258	5	2	372049399		budget:budget-general etape:plf exercice:2023 grandeur:ae mission:medias-livre-et-industries-culturelles programme:p180 titre:hors-t2 unite:euro
+p034-t258	5	3	372049399		budget:budget-general etape:plf exercice:2023 grandeur:ae mission:medias-livre-et-industries-culturelles programme:p180 unite:euro
+p034-t258	5	4	0		budget:budget-general etape:plf exercice:2023 grandeur:cp mission:medias-livre-et-industries-culturelles programme:p180 titre:t2 unite:euro
+p034-t258	5	5	371009279		budget:budget-general etape:plf exercice:2023 grandeur:cp mission:medias-livre-et-industries-culturelles programme:p180 titre:hors-t2 unite:euro
+p034-t258	5	6	371009279		budget:budget-general etape:plf exercice:2023 grandeur:cp mission:medias-livre-et-industries-culturelles programme:p180 unite:euro
+p063-t263	0	2	236873115		action:p334-01 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:medias-livre-et-industries-culturelles programme:p334 titre:t3 unite:euro
+p063-t263	0	3	0		action:p334-01 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:medias-livre-et-industries-culturelles programme:p334 titre:t5 unite:euro
+p063-t263	0	4	19171984		action:p334-01 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:medias-livre-et-industries-culturelles programme:p334 titre:t6 unite:euro
+p063-t263	0	5	63665595		action:p334-01 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:medias-livre-et-industries-culturelles programme:p334 titre:t7 unite:euro
+p063-t263	0	6	319710694		action:p334-01 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:medias-livre-et-industries-culturelles programme:p334 unite:euro
+p063-t263	1	2	244208787		action:p334-01 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:medias-livre-et-industries-culturelles programme:p334 titre:t3 unite:euro
+p063-t263	1	3	30829035		action:p334-01 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:medias-livre-et-industries-culturelles programme:p334 titre:t5 unite:euro
+p063-t263	1	4	25635899		action:p334-01 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:medias-livre-et-industries-culturelles programme:p334 titre:t6 unite:euro
+p063-t263	1	5	0		action:p334-01 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:medias-livre-et-industries-culturelles programme:p334 titre:t7 unite:euro
+p063-t263	1	6	300673721		action:p334-01 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:medias-livre-et-industries-culturelles programme:p334 unite:euro
+p063-t263	2	2	26809880		action:p334-02 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:medias-livre-et-industries-culturelles programme:p334 titre:t3 unite:euro
+p063-t263	2	3	0		action:p334-02 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:medias-livre-et-industries-culturelles programme:p334 titre:t5 unite:euro
+p063-t263	2	4	892706		action:p334-02 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:medias-livre-et-industries-culturelles programme:p334 titre:t6 unite:euro
+p063-t263	2	5	0		action:p334-02 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:medias-livre-et-industries-culturelles programme:p334 titre:t7 unite:euro
+p063-t263	2	6	27702586		action:p334-02 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:medias-livre-et-industries-culturelles programme:p334 unite:euro
+p063-t263	3	2	27775197		action:p334-02 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:medias-livre-et-industries-culturelles programme:p334 titre:t3 unite:euro
+p063-t263	3	3	0		action:p334-02 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:medias-livre-et-industries-culturelles programme:p334 titre:t5 unite:euro
+p063-t263	3	4	1888791		action:p334-02 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:medias-livre-et-industries-culturelles programme:p334 titre:t6 unite:euro
+p063-t263	3	5	0		action:p334-02 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:medias-livre-et-industries-culturelles programme:p334 titre:t7 unite:euro
+p063-t263	3	6	29663988		action:p334-02 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:medias-livre-et-industries-culturelles programme:p334 unite:euro
+p063-t263	4	2	263682995		budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:medias-livre-et-industries-culturelles programme:p334 titre:t3 unite:euro
+p063-t263	4	3	0		budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:medias-livre-et-industries-culturelles programme:p334 titre:t5 unite:euro
+p063-t263	4	4	20064690		budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:medias-livre-et-industries-culturelles programme:p334 titre:t6 unite:euro
+p063-t263	4	5	63665595		budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:medias-livre-et-industries-culturelles programme:p334 titre:t7 unite:euro
+p063-t263	4	6	347413280		budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:medias-livre-et-industries-culturelles programme:p334 unite:euro
+p063-t263	5	2	271983984		budget:budget-general etape:plf exercice:2023 grandeur:ae mission:medias-livre-et-industries-culturelles programme:p334 titre:t3 unite:euro
+p063-t263	5	3	30829035		budget:budget-general etape:plf exercice:2023 grandeur:ae mission:medias-livre-et-industries-culturelles programme:p334 titre:t5 unite:euro
+p063-t263	5	4	27524690		budget:budget-general etape:plf exercice:2023 grandeur:ae mission:medias-livre-et-industries-culturelles programme:p334 titre:t6 unite:euro
+p063-t263	5	5	0		budget:budget-general etape:plf exercice:2023 grandeur:ae mission:medias-livre-et-industries-culturelles programme:p334 titre:t7 unite:euro
+p063-t263	5	6	330337709		budget:budget-general etape:plf exercice:2023 grandeur:ae mission:medias-livre-et-industries-culturelles programme:p334 unite:euro
+p063-t419	0	2	236873115		action:p334-01 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:medias-livre-et-industries-culturelles programme:p334 titre:t3 unite:euro
+p063-t419	0	3	0		action:p334-01 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:medias-livre-et-industries-culturelles programme:p334 titre:t5 unite:euro
+p063-t419	0	4	19171984		action:p334-01 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:medias-livre-et-industries-culturelles programme:p334 titre:t6 unite:euro
+p063-t419	0	5	40640941		action:p334-01 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:medias-livre-et-industries-culturelles programme:p334 titre:t7 unite:euro
+p063-t419	0	6	296686040		action:p334-01 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:medias-livre-et-industries-culturelles programme:p334 unite:euro
+p063-t419	1	2	244208787		action:p334-01 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:medias-livre-et-industries-culturelles programme:p334 titre:t3 unite:euro
+p063-t419	1	3	36652368		action:p334-01 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:medias-livre-et-industries-culturelles programme:p334 titre:t5 unite:euro
+p063-t419	1	4	23325899		action:p334-01 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:medias-livre-et-industries-culturelles programme:p334 titre:t6 unite:euro
+p063-t419	1	5	0		action:p334-01 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:medias-livre-et-industries-culturelles programme:p334 titre:t7 unite:euro
+p063-t419	1	6	304187054		action:p334-01 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:medias-livre-et-industries-culturelles programme:p334 unite:euro
+p063-t419	2	2	26809880		action:p334-02 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:medias-livre-et-industries-culturelles programme:p334 titre:t3 unite:euro
+p063-t419	2	3	0		action:p334-02 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:medias-livre-et-industries-culturelles programme:p334 titre:t5 unite:euro
+p063-t419	2	4	892706		action:p334-02 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:medias-livre-et-industries-culturelles programme:p334 titre:t6 unite:euro
+p063-t419	2	5	0		action:p334-02 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:medias-livre-et-industries-culturelles programme:p334 titre:t7 unite:euro
+p063-t419	2	6	27702586		action:p334-02 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:medias-livre-et-industries-culturelles programme:p334 unite:euro
+p063-t419	3	2	27775197		action:p334-02 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:medias-livre-et-industries-culturelles programme:p334 titre:t3 unite:euro
+p063-t419	3	3	0		action:p334-02 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:medias-livre-et-industries-culturelles programme:p334 titre:t5 unite:euro
+p063-t419	3	4	1888791		action:p334-02 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:medias-livre-et-industries-culturelles programme:p334 titre:t6 unite:euro
+p063-t419	3	5	0		action:p334-02 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:medias-livre-et-industries-culturelles programme:p334 titre:t7 unite:euro
+p063-t419	3	6	29663988		action:p334-02 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:medias-livre-et-industries-culturelles programme:p334 unite:euro
+p063-t419	4	2	263682995		budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:medias-livre-et-industries-culturelles programme:p334 titre:t3 unite:euro
+p063-t419	4	3	0		budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:medias-livre-et-industries-culturelles programme:p334 titre:t5 unite:euro
+p063-t419	4	4	20064690		budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:medias-livre-et-industries-culturelles programme:p334 titre:t6 unite:euro
+p063-t419	4	5	40640941		budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:medias-livre-et-industries-culturelles programme:p334 titre:t7 unite:euro
+p063-t419	4	6	324388626		budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:medias-livre-et-industries-culturelles programme:p334 unite:euro
+p063-t419	5	2	271983984		budget:budget-general etape:plf exercice:2023 grandeur:cp mission:medias-livre-et-industries-culturelles programme:p334 titre:t3 unite:euro
+p063-t419	5	3	36652368		budget:budget-general etape:plf exercice:2023 grandeur:cp mission:medias-livre-et-industries-culturelles programme:p334 titre:t5 unite:euro
+p063-t419	5	4	25214690		budget:budget-general etape:plf exercice:2023 grandeur:cp mission:medias-livre-et-industries-culturelles programme:p334 titre:t6 unite:euro
+p063-t419	5	5	0		budget:budget-general etape:plf exercice:2023 grandeur:cp mission:medias-livre-et-industries-culturelles programme:p334 titre:t7 unite:euro
+p063-t419	5	6	333851042		budget:budget-general etape:plf exercice:2023 grandeur:cp mission:medias-livre-et-industries-culturelles programme:p334 unite:euro
+p068-t258	0	1	0		action:p334-01 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:medias-livre-et-industries-culturelles programme:p334 titre:t2 unite:euro
+p068-t258	0	2	300673721		action:p334-01 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:medias-livre-et-industries-culturelles programme:p334 titre:hors-t2 unite:euro
+p068-t258	0	3	300673721		action:p334-01 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:medias-livre-et-industries-culturelles programme:p334 unite:euro
+p068-t258	0	4	0		action:p334-01 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:medias-livre-et-industries-culturelles programme:p334 titre:t2 unite:euro
+p068-t258	0	5	304187054		action:p334-01 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:medias-livre-et-industries-culturelles programme:p334 titre:hors-t2 unite:euro
+p068-t258	0	6	304187054		action:p334-01 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:medias-livre-et-industries-culturelles programme:p334 unite:euro
+p068-t258	1	1	0		action:p334-02 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:medias-livre-et-industries-culturelles programme:p334 titre:t2 unite:euro
+p068-t258	1	2	29663988		action:p334-02 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:medias-livre-et-industries-culturelles programme:p334 titre:hors-t2 unite:euro
+p068-t258	1	3	29663988		action:p334-02 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:medias-livre-et-industries-culturelles programme:p334 unite:euro
+p068-t258	1	4	0		action:p334-02 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:medias-livre-et-industries-culturelles programme:p334 titre:t2 unite:euro
+p068-t258	1	5	29663988		action:p334-02 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:medias-livre-et-industries-culturelles programme:p334 titre:hors-t2 unite:euro
+p068-t258	1	6	29663988		action:p334-02 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:medias-livre-et-industries-culturelles programme:p334 unite:euro
+p068-t258	2	1	0		budget:budget-general etape:plf exercice:2023 grandeur:ae mission:medias-livre-et-industries-culturelles programme:p334 titre:t2 unite:euro
+p068-t258	2	2	330337709		budget:budget-general etape:plf exercice:2023 grandeur:ae mission:medias-livre-et-industries-culturelles programme:p334 titre:hors-t2 unite:euro
+p068-t258	2	3	330337709		budget:budget-general etape:plf exercice:2023 grandeur:ae mission:medias-livre-et-industries-culturelles programme:p334 unite:euro
+p068-t258	2	4	0		budget:budget-general etape:plf exercice:2023 grandeur:cp mission:medias-livre-et-industries-culturelles programme:p334 titre:t2 unite:euro
+p068-t258	2	5	333851042		budget:budget-general etape:plf exercice:2023 grandeur:cp mission:medias-livre-et-industries-culturelles programme:p334 titre:hors-t2 unite:euro
+p068-t258	2	6	333851042		budget:budget-general etape:plf exercice:2023 grandeur:cp mission:medias-livre-et-industries-culturelles programme:p334 unite:euro

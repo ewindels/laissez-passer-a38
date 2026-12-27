@@ -1,0 +1,133 @@
+tableau	rangee	colonne	valeur	facteur	tags
+p013-t250	0	2	6000000		budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:avances-aux-collectivites-territoriales programme:p832 unite:euro
+p013-t250	0	5	6000000		budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:avances-aux-collectivites-territoriales programme:p832 unite:euro
+p013-t250	1	2	6000000		budget:budget-general etape:plf exercice:2023 grandeur:ae mission:avances-aux-collectivites-territoriales programme:p832 unite:euro
+p013-t250	1	5	6000000		budget:budget-general etape:plf exercice:2023 grandeur:cp mission:avances-aux-collectivites-territoriales programme:p832 unite:euro
+p013-t250	2	2	6000000		action:p832-01 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:avances-aux-collectivites-territoriales programme:p832 unite:euro
+p013-t250	2	5	6000000		action:p832-01 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:avances-aux-collectivites-territoriales programme:p832 unite:euro
+p013-t250	3	2	6000000		action:p832-01 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:avances-aux-collectivites-territoriales programme:p832 unite:euro
+p013-t250	3	5	6000000		action:p832-01 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:avances-aux-collectivites-territoriales programme:p832 unite:euro
+p013-t250	4	2	114871485112		budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:avances-aux-collectivites-territoriales programme:p833 unite:euro
+p013-t250	4	5	114871485112		budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:avances-aux-collectivites-territoriales programme:p833 unite:euro
+p013-t250	5	2	124824461557		budget:budget-general etape:plf exercice:2023 grandeur:ae mission:avances-aux-collectivites-territoriales programme:p833 unite:euro
+p013-t250	5	5	124824461557		budget:budget-general etape:plf exercice:2023 grandeur:cp mission:avances-aux-collectivites-territoriales programme:p833 unite:euro
+p013-t250	6	2	107902773016		action:p833-01 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:avances-aux-collectivites-territoriales programme:p833 unite:euro
+p013-t250	6	5	107902773016		action:p833-01 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:avances-aux-collectivites-territoriales programme:p833 unite:euro
+p013-t250	7	2	118206667516		action:p833-01 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:avances-aux-collectivites-territoriales programme:p833 unite:euro
+p013-t250	7	5	118206667516		action:p833-01 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:avances-aux-collectivites-territoriales programme:p833 unite:euro
+p013-t250	8	2	5404000000		action:p833-02 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:avances-aux-collectivites-territoriales programme:p833 unite:euro
+p013-t250	8	5	5404000000		action:p833-02 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:avances-aux-collectivites-territoriales programme:p833 unite:euro
+p013-t250	9	2	5102000000		action:p833-02 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:avances-aux-collectivites-territoriales programme:p833 unite:euro
+p013-t250	9	5	5102000000		action:p833-02 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:avances-aux-collectivites-territoriales programme:p833 unite:euro
+p013-t250	10	2	974423770		action:p833-03 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:avances-aux-collectivites-territoriales programme:p833 unite:euro
+p013-t250	10	5	974423770		action:p833-03 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:avances-aux-collectivites-territoriales programme:p833 unite:euro
+p013-t250	11	2	994928428		action:p833-03 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:avances-aux-collectivites-territoriales programme:p833 unite:euro
+p013-t250	11	5	994928428		action:p833-03 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:avances-aux-collectivites-territoriales programme:p833 unite:euro
+p013-t250	12	2	590288326		action:p833-04 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:avances-aux-collectivites-territoriales programme:p833 unite:euro
+p013-t250	12	5	590288326		action:p833-04 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:avances-aux-collectivites-territoriales programme:p833 unite:euro
+p013-t250	13	2	520865613		action:p833-04 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:avances-aux-collectivites-territoriales programme:p833 unite:euro
+p013-t250	13	5	520865613		action:p833-04 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:avances-aux-collectivites-territoriales programme:p833 unite:euro
+p013-t250	14	2	114877485112		budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:avances-aux-collectivites-territoriales unite:euro
+p013-t250	14	5	114877485112		budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:avances-aux-collectivites-territoriales unite:euro
+p013-t250	15	2	124830461557		budget:budget-general etape:plf exercice:2023 grandeur:ae mission:avances-aux-collectivites-territoriales unite:euro
+p013-t250	15	5	124830461557		budget:budget-general etape:plf exercice:2023 grandeur:cp mission:avances-aux-collectivites-territoriales unite:euro
+p019-t263	0	2	6000000		action:p832-01 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:avances-aux-collectivites-territoriales programme:p832 titre:t7 unite:euro
+p019-t263	1	2	6000000		action:p832-01 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:avances-aux-collectivites-territoriales programme:p832 titre:t7 unite:euro
+p019-t263	2	2	6000000		budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:avances-aux-collectivites-territoriales programme:p832 titre:t7 unite:euro
+p019-t263	3	2	6000000		budget:budget-general etape:plf exercice:2023 grandeur:ae mission:avances-aux-collectivites-territoriales programme:p832 titre:t7 unite:euro
+p019-t398	0	2	6000000		action:p832-01 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:avances-aux-collectivites-territoriales programme:p832 titre:t7 unite:euro
+p019-t398	1	2	6000000		action:p832-01 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:avances-aux-collectivites-territoriales programme:p832 titre:t7 unite:euro
+p019-t398	2	2	6000000		budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:avances-aux-collectivites-territoriales programme:p832 titre:t7 unite:euro
+p019-t398	3	2	6000000		budget:budget-general etape:plf exercice:2023 grandeur:cp mission:avances-aux-collectivites-territoriales programme:p832 titre:t7 unite:euro
+p021-t258	0	1	0		action:p832-01 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:avances-aux-collectivites-territoriales programme:p832 titre:t2 unite:euro
+p021-t258	0	2	6000000		action:p832-01 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:avances-aux-collectivites-territoriales programme:p832 titre:hors-t2 unite:euro
+p021-t258	0	3	6000000		action:p832-01 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:avances-aux-collectivites-territoriales programme:p832 unite:euro
+p021-t258	0	4	0		action:p832-01 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:avances-aux-collectivites-territoriales programme:p832 titre:t2 unite:euro
+p021-t258	0	5	6000000		action:p832-01 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:avances-aux-collectivites-territoriales programme:p832 titre:hors-t2 unite:euro
+p021-t258	0	6	6000000		action:p832-01 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:avances-aux-collectivites-territoriales programme:p832 unite:euro
+p021-t258	1	1	0		action:p832-02 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:avances-aux-collectivites-territoriales programme:p832 titre:t2 unite:euro
+p021-t258	1	2	0		action:p832-02 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:avances-aux-collectivites-territoriales programme:p832 titre:hors-t2 unite:euro
+p021-t258	1	3	0		action:p832-02 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:avances-aux-collectivites-territoriales programme:p832 unite:euro
+p021-t258	1	4	0		action:p832-02 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:avances-aux-collectivites-territoriales programme:p832 titre:t2 unite:euro
+p021-t258	1	5	0		action:p832-02 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:avances-aux-collectivites-territoriales programme:p832 titre:hors-t2 unite:euro
+p021-t258	1	6	0		action:p832-02 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:avances-aux-collectivites-territoriales programme:p832 unite:euro
+p021-t258	2	1	0		action:p832-03 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:avances-aux-collectivites-territoriales programme:p832 titre:t2 unite:euro
+p021-t258	2	2	0		action:p832-03 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:avances-aux-collectivites-territoriales programme:p832 titre:hors-t2 unite:euro
+p021-t258	2	3	0		action:p832-03 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:avances-aux-collectivites-territoriales programme:p832 unite:euro
+p021-t258	2	4	0		action:p832-03 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:avances-aux-collectivites-territoriales programme:p832 titre:t2 unite:euro
+p021-t258	2	5	0		action:p832-03 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:avances-aux-collectivites-territoriales programme:p832 titre:hors-t2 unite:euro
+p021-t258	2	6	0		action:p832-03 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:avances-aux-collectivites-territoriales programme:p832 unite:euro
+p021-t258	3	1	0		action:p832-04 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:avances-aux-collectivites-territoriales programme:p832 titre:t2 unite:euro
+p021-t258	3	2	0		action:p832-04 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:avances-aux-collectivites-territoriales programme:p832 titre:hors-t2 unite:euro
+p021-t258	3	3	0		action:p832-04 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:avances-aux-collectivites-territoriales programme:p832 unite:euro
+p021-t258	3	4	0		action:p832-04 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:avances-aux-collectivites-territoriales programme:p832 titre:t2 unite:euro
+p021-t258	3	5	0		action:p832-04 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:avances-aux-collectivites-territoriales programme:p832 titre:hors-t2 unite:euro
+p021-t258	3	6	0		action:p832-04 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:avances-aux-collectivites-territoriales programme:p832 unite:euro
+p021-t258	4	1	0		budget:budget-general etape:plf exercice:2023 grandeur:ae mission:avances-aux-collectivites-territoriales programme:p832 titre:t2 unite:euro
+p021-t258	4	2	6000000		budget:budget-general etape:plf exercice:2023 grandeur:ae mission:avances-aux-collectivites-territoriales programme:p832 titre:hors-t2 unite:euro
+p021-t258	4	3	6000000		budget:budget-general etape:plf exercice:2023 grandeur:ae mission:avances-aux-collectivites-territoriales programme:p832 unite:euro
+p021-t258	4	4	0		budget:budget-general etape:plf exercice:2023 grandeur:cp mission:avances-aux-collectivites-territoriales programme:p832 titre:t2 unite:euro
+p021-t258	4	5	6000000		budget:budget-general etape:plf exercice:2023 grandeur:cp mission:avances-aux-collectivites-territoriales programme:p832 titre:hors-t2 unite:euro
+p021-t258	4	6	6000000		budget:budget-general etape:plf exercice:2023 grandeur:cp mission:avances-aux-collectivites-territoriales programme:p832 unite:euro
+p032-t263	0	2	107902773016		action:p833-01 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:avances-aux-collectivites-territoriales programme:p833 titre:t7 unite:euro
+p032-t263	1	2	118206667516		action:p833-01 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:avances-aux-collectivites-territoriales programme:p833 titre:t7 unite:euro
+p032-t263	2	2	5404000000		action:p833-02 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:avances-aux-collectivites-territoriales programme:p833 titre:t7 unite:euro
+p032-t263	3	2	5102000000		action:p833-02 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:avances-aux-collectivites-territoriales programme:p833 titre:t7 unite:euro
+p032-t263	4	2	974423770		action:p833-03 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:avances-aux-collectivites-territoriales programme:p833 titre:t7 unite:euro
+p032-t263	5	2	994928428		action:p833-03 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:avances-aux-collectivites-territoriales programme:p833 titre:t7 unite:euro
+p032-t263	6	2	590288326		action:p833-04 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:avances-aux-collectivites-territoriales programme:p833 titre:t7 unite:euro
+p032-t263	7	2	520865613		action:p833-04 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:avances-aux-collectivites-territoriales programme:p833 titre:t7 unite:euro
+p032-t263	8	2	114871485112		budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:avances-aux-collectivites-territoriales programme:p833 titre:t7 unite:euro
+p032-t263	9	2	124824461557		budget:budget-general etape:plf exercice:2023 grandeur:ae mission:avances-aux-collectivites-territoriales programme:p833 titre:t7 unite:euro
+p032-t470	0	2	107902773016		action:p833-01 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:avances-aux-collectivites-territoriales programme:p833 titre:t7 unite:euro
+p032-t470	1	2	118206667516		action:p833-01 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:avances-aux-collectivites-territoriales programme:p833 titre:t7 unite:euro
+p032-t470	2	2	5404000000		action:p833-02 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:avances-aux-collectivites-territoriales programme:p833 titre:t7 unite:euro
+p032-t470	3	2	5102000000		action:p833-02 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:avances-aux-collectivites-territoriales programme:p833 titre:t7 unite:euro
+p032-t470	4	2	974423770		action:p833-03 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:avances-aux-collectivites-territoriales programme:p833 titre:t7 unite:euro
+p032-t470	5	2	994928428		action:p833-03 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:avances-aux-collectivites-territoriales programme:p833 titre:t7 unite:euro
+p032-t470	6	2	590288326		action:p833-04 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:avances-aux-collectivites-territoriales programme:p833 titre:t7 unite:euro
+p032-t470	7	2	520865613		action:p833-04 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:avances-aux-collectivites-territoriales programme:p833 titre:t7 unite:euro
+p032-t470	8	2	114871485112		budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:avances-aux-collectivites-territoriales programme:p833 titre:t7 unite:euro
+p032-t470	9	2	124824461557		budget:budget-general etape:plf exercice:2023 grandeur:cp mission:avances-aux-collectivites-territoriales programme:p833 titre:t7 unite:euro
+p034-t258	0	1	0		action:p833-01 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:avances-aux-collectivites-territoriales programme:p833 titre:t2 unite:euro
+p034-t258	0	2	118206667516		action:p833-01 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:avances-aux-collectivites-territoriales programme:p833 titre:hors-t2 unite:euro
+p034-t258	0	3	118206667516		action:p833-01 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:avances-aux-collectivites-territoriales programme:p833 unite:euro
+p034-t258	0	4	0		action:p833-01 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:avances-aux-collectivites-territoriales programme:p833 titre:t2 unite:euro
+p034-t258	0	5	118206667516		action:p833-01 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:avances-aux-collectivites-territoriales programme:p833 titre:hors-t2 unite:euro
+p034-t258	0	6	118206667516		action:p833-01 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:avances-aux-collectivites-territoriales programme:p833 unite:euro
+p034-t258	1	1	0		action:p833-02 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:avances-aux-collectivites-territoriales programme:p833 titre:t2 unite:euro
+p034-t258	1	2	5102000000		action:p833-02 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:avances-aux-collectivites-territoriales programme:p833 titre:hors-t2 unite:euro
+p034-t258	1	3	5102000000		action:p833-02 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:avances-aux-collectivites-territoriales programme:p833 unite:euro
+p034-t258	1	4	0		action:p833-02 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:avances-aux-collectivites-territoriales programme:p833 titre:t2 unite:euro
+p034-t258	1	5	5102000000		action:p833-02 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:avances-aux-collectivites-territoriales programme:p833 titre:hors-t2 unite:euro
+p034-t258	1	6	5102000000		action:p833-02 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:avances-aux-collectivites-territoriales programme:p833 unite:euro
+p034-t258	2	1	0		action:p833-03 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:avances-aux-collectivites-territoriales programme:p833 titre:t2 unite:euro
+p034-t258	2	2	994928428		action:p833-03 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:avances-aux-collectivites-territoriales programme:p833 titre:hors-t2 unite:euro
+p034-t258	2	3	994928428		action:p833-03 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:avances-aux-collectivites-territoriales programme:p833 unite:euro
+p034-t258	2	4	0		action:p833-03 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:avances-aux-collectivites-territoriales programme:p833 titre:t2 unite:euro
+p034-t258	2	5	994928428		action:p833-03 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:avances-aux-collectivites-territoriales programme:p833 titre:hors-t2 unite:euro
+p034-t258	2	6	994928428		action:p833-03 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:avances-aux-collectivites-territoriales programme:p833 unite:euro
+p034-t258	3	1	0		action:p833-04 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:avances-aux-collectivites-territoriales programme:p833 titre:t2 unite:euro
+p034-t258	3	2	520865613		action:p833-04 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:avances-aux-collectivites-territoriales programme:p833 titre:hors-t2 unite:euro
+p034-t258	3	3	520865613		action:p833-04 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:avances-aux-collectivites-territoriales programme:p833 unite:euro
+p034-t258	3	4	0		action:p833-04 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:avances-aux-collectivites-territoriales programme:p833 titre:t2 unite:euro
+p034-t258	3	5	520865613		action:p833-04 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:avances-aux-collectivites-territoriales programme:p833 titre:hors-t2 unite:euro
+p034-t258	3	6	520865613		action:p833-04 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:avances-aux-collectivites-territoriales programme:p833 unite:euro
+p034-t258	4	1	0		budget:budget-general etape:plf exercice:2023 grandeur:ae mission:avances-aux-collectivites-territoriales programme:p833 titre:t2 unite:euro
+p034-t258	4	2	124824461557		budget:budget-general etape:plf exercice:2023 grandeur:ae mission:avances-aux-collectivites-territoriales programme:p833 titre:hors-t2 unite:euro
+p034-t258	4	3	124824461557		budget:budget-general etape:plf exercice:2023 grandeur:ae mission:avances-aux-collectivites-territoriales programme:p833 unite:euro
+p034-t258	4	4	0		budget:budget-general etape:plf exercice:2023 grandeur:cp mission:avances-aux-collectivites-territoriales programme:p833 titre:t2 unite:euro
+p034-t258	4	5	124824461557		budget:budget-general etape:plf exercice:2023 grandeur:cp mission:avances-aux-collectivites-territoriales programme:p833 titre:hors-t2 unite:euro
+p034-t258	4	6	124824461557		budget:budget-general etape:plf exercice:2023 grandeur:cp mission:avances-aux-collectivites-territoriales programme:p833 unite:euro
+p047-t258	0	1	0		action:p834-01 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:avances-aux-collectivites-territoriales programme:p834 titre:t2 unite:euro
+p047-t258	0	2	0		action:p834-01 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:avances-aux-collectivites-territoriales programme:p834 titre:hors-t2 unite:euro
+p047-t258	0	3	0		action:p834-01 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:avances-aux-collectivites-territoriales programme:p834 unite:euro
+p047-t258	0	4	0		action:p834-01 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:avances-aux-collectivites-territoriales programme:p834 titre:t2 unite:euro
+p047-t258	0	5	0		action:p834-01 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:avances-aux-collectivites-territoriales programme:p834 titre:hors-t2 unite:euro
+p047-t258	0	6	0		action:p834-01 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:avances-aux-collectivites-territoriales programme:p834 unite:euro
+p047-t258	1	1	0		budget:budget-general etape:plf exercice:2023 grandeur:ae mission:avances-aux-collectivites-territoriales programme:p834 titre:t2 unite:euro
+p047-t258	1	2	0		budget:budget-general etape:plf exercice:2023 grandeur:ae mission:avances-aux-collectivites-territoriales programme:p834 titre:hors-t2 unite:euro
+p047-t258	1	3	0		budget:budget-general etape:plf exercice:2023 grandeur:ae mission:avances-aux-collectivites-territoriales programme:p834 unite:euro
+p047-t258	1	4	0		budget:budget-general etape:plf exercice:2023 grandeur:cp mission:avances-aux-collectivites-territoriales programme:p834 titre:t2 unite:euro
+p047-t258	1	5	0		budget:budget-general etape:plf exercice:2023 grandeur:cp mission:avances-aux-collectivites-territoriales programme:p834 titre:hors-t2 unite:euro
+p047-t258	1	6	0		budget:budget-general etape:plf exercice:2023 grandeur:cp mission:avances-aux-collectivites-territoriales programme:p834 unite:euro

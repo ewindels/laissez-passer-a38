@@ -1,0 +1,291 @@
+tableau	rangee	colonne	valeur	facteur	tags
+p013-t250	0	2	209477535		budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:sante programme:p204 unite:euro
+p013-t250	0	5	212777535		budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:sante programme:p204 unite:euro
+p013-t250	1	2	212791268		budget:budget-general etape:plf exercice:2023 grandeur:ae mission:sante programme:p204 unite:euro
+p013-t250	1	5	216091268		budget:budget-general etape:plf exercice:2023 grandeur:cp mission:sante programme:p204 unite:euro
+p013-t250	2	2	68634965		action:p204-11 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:sante programme:p204 unite:euro
+p013-t250	2	5	70634965		action:p204-11 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:sante programme:p204 unite:euro
+p013-t250	3	2	66478090		action:p204-11 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:sante programme:p204 unite:euro
+p013-t250	3	5	68478090		action:p204-11 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:sante programme:p204 unite:euro
+p013-t250	4	2	1230000		action:p204-12 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:sante programme:p204 unite:euro
+p013-t250	4	5	1230000		action:p204-12 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:sante programme:p204 unite:euro
+p013-t250	5	2	1230000		action:p204-12 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:sante programme:p204 unite:euro
+p013-t250	5	5	1230000		action:p204-12 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:sante programme:p204 unite:euro
+p013-t250	6	2	50808959		action:p204-14 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:sante programme:p204 unite:euro
+p013-t250	6	5	50808959		action:p204-14 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:sante programme:p204 unite:euro
+p013-t250	7	2	52068567		action:p204-14 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:sante programme:p204 unite:euro
+p013-t250	7	5	52068567		action:p204-14 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:sante programme:p204 unite:euro
+p013-t250	8	2	27863046		action:p204-15 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:sante programme:p204 unite:euro
+p013-t250	8	5	27863046		action:p204-15 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:sante programme:p204 unite:euro
+p013-t250	9	2	29874046		action:p204-15 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:sante programme:p204 unite:euro
+p013-t250	9	5	29874046		action:p204-15 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:sante programme:p204 unite:euro
+p013-t250	10	2	1610000		action:p204-16 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:sante programme:p204 unite:euro
+p013-t250	10	5	1610000		action:p204-16 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:sante programme:p204 unite:euro
+p013-t250	11	2	3610000		action:p204-16 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:sante programme:p204 unite:euro
+p013-t250	11	5	3610000		action:p204-16 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:sante programme:p204 unite:euro
+p013-t250	12	2	4179000		action:p204-17 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:sante programme:p204 unite:euro
+p013-t250	12	5	4179000		action:p204-17 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:sante programme:p204 unite:euro
+p013-t250	13	2	4379000		action:p204-17 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:sante programme:p204 unite:euro
+p013-t250	13	5	4379000		action:p204-17 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:sante programme:p204 unite:euro
+p013-t250	14	2	55151565		action:p204-19 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:sante programme:p204 unite:euro
+p013-t250	14	5	56451565		action:p204-19 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:sante programme:p204 unite:euro
+p013-t250	15	2	55151565		action:p204-19 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:sante programme:p204 unite:euro
+p013-t250	15	5	56451565		action:p204-19 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:sante programme:p204 unite:euro
+p013-t250	16	2	1086950000		budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:sante programme:p183 unite:euro
+p013-t250	16	5	1086950000		budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:sante programme:p183 unite:euro
+p013-t250	17	2	1220300000		budget:budget-general etape:plf exercice:2023 grandeur:ae mission:sante programme:p183 unite:euro
+p013-t250	17	5	1220300000		budget:budget-general etape:plf exercice:2023 grandeur:cp mission:sante programme:p183 unite:euro
+p013-t250	18	2	1078950000		action:p183-02 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:sante programme:p183 unite:euro
+p013-t250	18	5	1078950000		action:p183-02 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:sante programme:p183 unite:euro
+p013-t250	19	2	1212300000		action:p183-02 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:sante programme:p183 unite:euro
+p013-t250	19	5	1212300000		action:p183-02 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:sante programme:p183 unite:euro
+p013-t250	20	2	8000000		action:p183-03 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:sante programme:p183 unite:euro
+p013-t250	20	5	8000000		action:p183-03 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:sante programme:p183 unite:euro
+p013-t250	21	2	8000000		action:p183-03 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:sante programme:p183 unite:euro
+p013-t250	21	5	8000000		action:p183-03 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:sante programme:p183 unite:euro
+p013-t250	22	2	1930400000		budget:budget-general etape:plf exercice:2023 grandeur:ae mission:sante programme:p379 unite:euro
+p013-t250	22	5	1930400000		budget:budget-general etape:plf exercice:2023 grandeur:cp mission:sante programme:p379 unite:euro
+p013-t250	23	2	1930400000		action:p379-02 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:sante programme:p379 unite:euro
+p013-t250	23	5	1930400000		action:p379-02 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:sante programme:p379 unite:euro
+p013-t250	24	2	1296427535		budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:sante unite:euro
+p013-t250	24	5	1299727535		budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:sante unite:euro
+p013-t250	25	2	3363491268		budget:budget-general etape:plf exercice:2023 grandeur:ae mission:sante unite:euro
+p013-t250	25	5	3366791268		budget:budget-general etape:plf exercice:2023 grandeur:cp mission:sante unite:euro
+p028-t263	0	2	0		action:p204-11 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:sante programme:p204 titre:t2 unite:euro
+p028-t263	0	3	16325612		action:p204-11 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:sante programme:p204 titre:t3 unite:euro
+p028-t263	0	4	52309353		action:p204-11 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:sante programme:p204 titre:t6 unite:euro
+p028-t263	0	5	68634965		action:p204-11 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:sante programme:p204 unite:euro
+p028-t263	1	2	0		action:p204-11 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:sante programme:p204 titre:t2 unite:euro
+p028-t263	1	3	29565434		action:p204-11 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:sante programme:p204 titre:t3 unite:euro
+p028-t263	1	4	36912656		action:p204-11 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:sante programme:p204 titre:t6 unite:euro
+p028-t263	1	5	66478090		action:p204-11 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:sante programme:p204 unite:euro
+p028-t263	2	2	0		action:p204-12 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:sante programme:p204 titre:t2 unite:euro
+p028-t263	2	3	0		action:p204-12 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:sante programme:p204 titre:t3 unite:euro
+p028-t263	2	4	1230000		action:p204-12 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:sante programme:p204 titre:t6 unite:euro
+p028-t263	2	5	1230000		action:p204-12 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:sante programme:p204 unite:euro
+p028-t263	3	2	0		action:p204-12 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:sante programme:p204 titre:t2 unite:euro
+p028-t263	3	3	0		action:p204-12 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:sante programme:p204 titre:t3 unite:euro
+p028-t263	3	4	1230000		action:p204-12 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:sante programme:p204 titre:t6 unite:euro
+p028-t263	3	5	1230000		action:p204-12 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:sante programme:p204 unite:euro
+p028-t263	4	2	0		action:p204-14 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:sante programme:p204 titre:t2 unite:euro
+p028-t263	4	3	40917959		action:p204-14 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:sante programme:p204 titre:t3 unite:euro
+p028-t263	4	4	9891000		action:p204-14 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:sante programme:p204 titre:t6 unite:euro
+p028-t263	4	5	50808959		action:p204-14 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:sante programme:p204 unite:euro
+p028-t263	5	2	0		action:p204-14 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:sante programme:p204 titre:t2 unite:euro
+p028-t263	5	3	40917959		action:p204-14 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:sante programme:p204 titre:t3 unite:euro
+p028-t263	5	4	11150608		action:p204-14 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:sante programme:p204 titre:t6 unite:euro
+p028-t263	5	5	52068567		action:p204-14 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:sante programme:p204 unite:euro
+p028-t263	6	2	0		action:p204-15 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:sante programme:p204 titre:t2 unite:euro
+p028-t263	6	3	24953046		action:p204-15 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:sante programme:p204 titre:t3 unite:euro
+p028-t263	6	4	2910000		action:p204-15 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:sante programme:p204 titre:t6 unite:euro
+p028-t263	6	5	27863046		action:p204-15 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:sante programme:p204 unite:euro
+p028-t263	7	2	0		action:p204-15 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:sante programme:p204 titre:t2 unite:euro
+p028-t263	7	3	26193046		action:p204-15 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:sante programme:p204 titre:t3 unite:euro
+p028-t263	7	4	3681000		action:p204-15 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:sante programme:p204 titre:t6 unite:euro
+p028-t263	7	5	29874046		action:p204-15 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:sante programme:p204 unite:euro
+p028-t263	8	2	0		action:p204-16 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:sante programme:p204 titre:t2 unite:euro
+p028-t263	8	3	1110000		action:p204-16 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:sante programme:p204 titre:t3 unite:euro
+p028-t263	8	4	500000		action:p204-16 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:sante programme:p204 titre:t6 unite:euro
+p028-t263	8	5	1610000		action:p204-16 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:sante programme:p204 unite:euro
+p028-t263	9	2	0		action:p204-16 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:sante programme:p204 titre:t2 unite:euro
+p028-t263	9	3	3210000		action:p204-16 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:sante programme:p204 titre:t3 unite:euro
+p028-t263	9	4	400000		action:p204-16 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:sante programme:p204 titre:t6 unite:euro
+p028-t263	9	5	3610000		action:p204-16 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:sante programme:p204 unite:euro
+p028-t263	10	2	0		action:p204-17 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:sante programme:p204 titre:t2 unite:euro
+p028-t263	10	3	0		action:p204-17 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:sante programme:p204 titre:t3 unite:euro
+p028-t263	10	4	4179000		action:p204-17 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:sante programme:p204 titre:t6 unite:euro
+p028-t263	10	5	4179000		action:p204-17 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:sante programme:p204 unite:euro
+p028-t263	11	2	0		action:p204-17 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:sante programme:p204 titre:t2 unite:euro
+p028-t263	11	3	0		action:p204-17 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:sante programme:p204 titre:t3 unite:euro
+p028-t263	11	4	4379000		action:p204-17 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:sante programme:p204 titre:t6 unite:euro
+p028-t263	11	5	4379000		action:p204-17 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:sante programme:p204 unite:euro
+p028-t263	12	2	1000000		action:p204-19 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:sante programme:p204 titre:t2 unite:euro
+p028-t263	12	3	3802471		action:p204-19 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:sante programme:p204 titre:t3 unite:euro
+p028-t263	12	4	50349094		action:p204-19 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:sante programme:p204 titre:t6 unite:euro
+p028-t263	12	5	55151565		action:p204-19 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:sante programme:p204 unite:euro
+p028-t263	13	2	1000000		action:p204-19 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:sante programme:p204 titre:t2 unite:euro
+p028-t263	13	3	3802471		action:p204-19 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:sante programme:p204 titre:t3 unite:euro
+p028-t263	13	4	50349094		action:p204-19 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:sante programme:p204 titre:t6 unite:euro
+p028-t263	13	5	55151565		action:p204-19 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:sante programme:p204 unite:euro
+p028-t263	14	2	1000000		budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:sante programme:p204 titre:t2 unite:euro
+p028-t263	14	3	87109088		budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:sante programme:p204 titre:t3 unite:euro
+p028-t263	14	4	121368447		budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:sante programme:p204 titre:t6 unite:euro
+p028-t263	14	5	209477535		budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:sante programme:p204 unite:euro
+p028-t263	15	2	1000000		budget:budget-general etape:plf exercice:2023 grandeur:ae mission:sante programme:p204 titre:t2 unite:euro
+p028-t263	15	3	103688910		budget:budget-general etape:plf exercice:2023 grandeur:ae mission:sante programme:p204 titre:t3 unite:euro
+p028-t263	15	4	108102358		budget:budget-general etape:plf exercice:2023 grandeur:ae mission:sante programme:p204 titre:t6 unite:euro
+p028-t263	15	5	212791268		budget:budget-general etape:plf exercice:2023 grandeur:ae mission:sante programme:p204 unite:euro
+p028-t527	0	2	0		action:p204-11 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:sante programme:p204 titre:t2 unite:euro
+p028-t527	0	3	16325612		action:p204-11 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:sante programme:p204 titre:t3 unite:euro
+p028-t527	0	4	54309353		action:p204-11 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:sante programme:p204 titre:t6 unite:euro
+p028-t527	0	5	70634965		action:p204-11 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:sante programme:p204 unite:euro
+p028-t527	1	2	0		action:p204-11 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:sante programme:p204 titre:t2 unite:euro
+p028-t527	1	3	29565434		action:p204-11 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:sante programme:p204 titre:t3 unite:euro
+p028-t527	1	4	38912656		action:p204-11 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:sante programme:p204 titre:t6 unite:euro
+p028-t527	1	5	68478090		action:p204-11 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:sante programme:p204 unite:euro
+p028-t527	2	2	0		action:p204-12 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:sante programme:p204 titre:t2 unite:euro
+p028-t527	2	3	0		action:p204-12 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:sante programme:p204 titre:t3 unite:euro
+p028-t527	2	4	1230000		action:p204-12 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:sante programme:p204 titre:t6 unite:euro
+p028-t527	2	5	1230000		action:p204-12 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:sante programme:p204 unite:euro
+p028-t527	3	2	0		action:p204-12 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:sante programme:p204 titre:t2 unite:euro
+p028-t527	3	3	0		action:p204-12 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:sante programme:p204 titre:t3 unite:euro
+p028-t527	3	4	1230000		action:p204-12 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:sante programme:p204 titre:t6 unite:euro
+p028-t527	3	5	1230000		action:p204-12 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:sante programme:p204 unite:euro
+p028-t527	4	2	0		action:p204-14 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:sante programme:p204 titre:t2 unite:euro
+p028-t527	4	3	40917959		action:p204-14 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:sante programme:p204 titre:t3 unite:euro
+p028-t527	4	4	9891000		action:p204-14 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:sante programme:p204 titre:t6 unite:euro
+p028-t527	4	5	50808959		action:p204-14 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:sante programme:p204 unite:euro
+p028-t527	5	2	0		action:p204-14 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:sante programme:p204 titre:t2 unite:euro
+p028-t527	5	3	40917959		action:p204-14 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:sante programme:p204 titre:t3 unite:euro
+p028-t527	5	4	11150608		action:p204-14 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:sante programme:p204 titre:t6 unite:euro
+p028-t527	5	5	52068567		action:p204-14 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:sante programme:p204 unite:euro
+p028-t527	6	2	0		action:p204-15 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:sante programme:p204 titre:t2 unite:euro
+p028-t527	6	3	24953046		action:p204-15 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:sante programme:p204 titre:t3 unite:euro
+p028-t527	6	4	2910000		action:p204-15 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:sante programme:p204 titre:t6 unite:euro
+p028-t527	6	5	27863046		action:p204-15 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:sante programme:p204 unite:euro
+p028-t527	7	2	0		action:p204-15 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:sante programme:p204 titre:t2 unite:euro
+p028-t527	7	3	26193046		action:p204-15 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:sante programme:p204 titre:t3 unite:euro
+p028-t527	7	4	3681000		action:p204-15 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:sante programme:p204 titre:t6 unite:euro
+p028-t527	7	5	29874046		action:p204-15 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:sante programme:p204 unite:euro
+p028-t527	8	2	0		action:p204-16 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:sante programme:p204 titre:t2 unite:euro
+p028-t527	8	3	1110000		action:p204-16 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:sante programme:p204 titre:t3 unite:euro
+p028-t527	8	4	500000		action:p204-16 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:sante programme:p204 titre:t6 unite:euro
+p028-t527	8	5	1610000		action:p204-16 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:sante programme:p204 unite:euro
+p028-t527	9	2	0		action:p204-16 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:sante programme:p204 titre:t2 unite:euro
+p028-t527	9	3	3210000		action:p204-16 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:sante programme:p204 titre:t3 unite:euro
+p028-t527	9	4	400000		action:p204-16 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:sante programme:p204 titre:t6 unite:euro
+p028-t527	9	5	3610000		action:p204-16 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:sante programme:p204 unite:euro
+p028-t527	10	2	0		action:p204-17 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:sante programme:p204 titre:t2 unite:euro
+p028-t527	10	3	0		action:p204-17 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:sante programme:p204 titre:t3 unite:euro
+p028-t527	10	4	4179000		action:p204-17 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:sante programme:p204 titre:t6 unite:euro
+p028-t527	10	5	4179000		action:p204-17 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:sante programme:p204 unite:euro
+p028-t527	11	2	0		action:p204-17 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:sante programme:p204 titre:t2 unite:euro
+p028-t527	11	3	0		action:p204-17 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:sante programme:p204 titre:t3 unite:euro
+p028-t527	11	4	4379000		action:p204-17 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:sante programme:p204 titre:t6 unite:euro
+p028-t527	11	5	4379000		action:p204-17 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:sante programme:p204 unite:euro
+p028-t527	12	2	1000000		action:p204-19 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:sante programme:p204 titre:t2 unite:euro
+p028-t527	12	3	3802471		action:p204-19 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:sante programme:p204 titre:t3 unite:euro
+p028-t527	12	4	51649094		action:p204-19 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:sante programme:p204 titre:t6 unite:euro
+p028-t527	12	5	56451565		action:p204-19 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:sante programme:p204 unite:euro
+p028-t527	13	2	1000000		action:p204-19 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:sante programme:p204 titre:t2 unite:euro
+p028-t527	13	3	3802471		action:p204-19 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:sante programme:p204 titre:t3 unite:euro
+p028-t527	13	4	51649094		action:p204-19 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:sante programme:p204 titre:t6 unite:euro
+p028-t527	13	5	56451565		action:p204-19 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:sante programme:p204 unite:euro
+p028-t527	14	2	1000000		budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:sante programme:p204 titre:t2 unite:euro
+p028-t527	14	3	87109088		budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:sante programme:p204 titre:t3 unite:euro
+p028-t527	14	4	124668447		budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:sante programme:p204 titre:t6 unite:euro
+p028-t527	14	5	212777535		budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:sante programme:p204 unite:euro
+p028-t527	15	2	1000000		budget:budget-general etape:plf exercice:2023 grandeur:cp mission:sante programme:p204 titre:t2 unite:euro
+p028-t527	15	3	103688910		budget:budget-general etape:plf exercice:2023 grandeur:cp mission:sante programme:p204 titre:t3 unite:euro
+p028-t527	15	4	111402358		budget:budget-general etape:plf exercice:2023 grandeur:cp mission:sante programme:p204 titre:t6 unite:euro
+p028-t527	15	5	216091268		budget:budget-general etape:plf exercice:2023 grandeur:cp mission:sante programme:p204 unite:euro
+p033-t258	0	1	0		action:p204-11 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:sante programme:p204 titre:t2 unite:euro
+p033-t258	0	2	66478090		action:p204-11 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:sante programme:p204 titre:hors-t2 unite:euro
+p033-t258	0	3	66478090		action:p204-11 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:sante programme:p204 unite:euro
+p033-t258	0	4	0		action:p204-11 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:sante programme:p204 titre:t2 unite:euro
+p033-t258	0	5	68478090		action:p204-11 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:sante programme:p204 titre:hors-t2 unite:euro
+p033-t258	0	6	68478090		action:p204-11 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:sante programme:p204 unite:euro
+p033-t258	1	1	0		action:p204-12 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:sante programme:p204 titre:t2 unite:euro
+p033-t258	1	2	1230000		action:p204-12 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:sante programme:p204 titre:hors-t2 unite:euro
+p033-t258	1	3	1230000		action:p204-12 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:sante programme:p204 unite:euro
+p033-t258	1	4	0		action:p204-12 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:sante programme:p204 titre:t2 unite:euro
+p033-t258	1	5	1230000		action:p204-12 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:sante programme:p204 titre:hors-t2 unite:euro
+p033-t258	1	6	1230000		action:p204-12 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:sante programme:p204 unite:euro
+p033-t258	2	1	0		action:p204-14 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:sante programme:p204 titre:t2 unite:euro
+p033-t258	2	2	52068567		action:p204-14 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:sante programme:p204 titre:hors-t2 unite:euro
+p033-t258	2	3	52068567		action:p204-14 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:sante programme:p204 unite:euro
+p033-t258	2	4	0		action:p204-14 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:sante programme:p204 titre:t2 unite:euro
+p033-t258	2	5	52068567		action:p204-14 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:sante programme:p204 titre:hors-t2 unite:euro
+p033-t258	2	6	52068567		action:p204-14 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:sante programme:p204 unite:euro
+p033-t258	3	1	0		action:p204-15 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:sante programme:p204 titre:t2 unite:euro
+p033-t258	3	2	29874046		action:p204-15 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:sante programme:p204 titre:hors-t2 unite:euro
+p033-t258	3	3	29874046		action:p204-15 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:sante programme:p204 unite:euro
+p033-t258	3	4	0		action:p204-15 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:sante programme:p204 titre:t2 unite:euro
+p033-t258	3	5	29874046		action:p204-15 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:sante programme:p204 titre:hors-t2 unite:euro
+p033-t258	3	6	29874046		action:p204-15 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:sante programme:p204 unite:euro
+p033-t258	4	1	0		action:p204-16 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:sante programme:p204 titre:t2 unite:euro
+p033-t258	4	2	3610000		action:p204-16 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:sante programme:p204 titre:hors-t2 unite:euro
+p033-t258	4	3	3610000		action:p204-16 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:sante programme:p204 unite:euro
+p033-t258	4	4	0		action:p204-16 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:sante programme:p204 titre:t2 unite:euro
+p033-t258	4	5	3610000		action:p204-16 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:sante programme:p204 titre:hors-t2 unite:euro
+p033-t258	4	6	3610000		action:p204-16 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:sante programme:p204 unite:euro
+p033-t258	5	1	0		action:p204-17 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:sante programme:p204 titre:t2 unite:euro
+p033-t258	5	2	4379000		action:p204-17 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:sante programme:p204 titre:hors-t2 unite:euro
+p033-t258	5	3	4379000		action:p204-17 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:sante programme:p204 unite:euro
+p033-t258	5	4	0		action:p204-17 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:sante programme:p204 titre:t2 unite:euro
+p033-t258	5	5	4379000		action:p204-17 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:sante programme:p204 titre:hors-t2 unite:euro
+p033-t258	5	6	4379000		action:p204-17 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:sante programme:p204 unite:euro
+p033-t258	6	1	0		action:p204-18 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:sante programme:p204 titre:t2 unite:euro
+p033-t258	6	2	0		action:p204-18 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:sante programme:p204 titre:hors-t2 unite:euro
+p033-t258	6	3	0		action:p204-18 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:sante programme:p204 unite:euro
+p033-t258	6	4	0		action:p204-18 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:sante programme:p204 titre:t2 unite:euro
+p033-t258	6	5	0		action:p204-18 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:sante programme:p204 titre:hors-t2 unite:euro
+p033-t258	6	6	0		action:p204-18 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:sante programme:p204 unite:euro
+p033-t258	7	1	1000000		action:p204-19 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:sante programme:p204 titre:t2 unite:euro
+p033-t258	7	2	54151565		action:p204-19 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:sante programme:p204 titre:hors-t2 unite:euro
+p033-t258	7	3	55151565		action:p204-19 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:sante programme:p204 unite:euro
+p033-t258	7	4	1000000		action:p204-19 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:sante programme:p204 titre:t2 unite:euro
+p033-t258	7	5	55451565		action:p204-19 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:sante programme:p204 titre:hors-t2 unite:euro
+p033-t258	7	6	56451565		action:p204-19 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:sante programme:p204 unite:euro
+p033-t258	8	1	1000000		budget:budget-general etape:plf exercice:2023 grandeur:ae mission:sante programme:p204 titre:t2 unite:euro
+p033-t258	8	2	211791268		budget:budget-general etape:plf exercice:2023 grandeur:ae mission:sante programme:p204 titre:hors-t2 unite:euro
+p033-t258	8	3	212791268		budget:budget-general etape:plf exercice:2023 grandeur:ae mission:sante programme:p204 unite:euro
+p033-t258	8	4	1000000		budget:budget-general etape:plf exercice:2023 grandeur:cp mission:sante programme:p204 titre:t2 unite:euro
+p033-t258	8	5	215091268		budget:budget-general etape:plf exercice:2023 grandeur:cp mission:sante programme:p204 titre:hors-t2 unite:euro
+p033-t258	8	6	216091268		budget:budget-general etape:plf exercice:2023 grandeur:cp mission:sante programme:p204 unite:euro
+p071-t263	0	2	1078950000		action:p183-02 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:sante programme:p183 titre:t6 unite:euro
+p071-t263	1	2	1212300000		action:p183-02 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:sante programme:p183 titre:t6 unite:euro
+p071-t263	2	2	8000000		action:p183-03 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:sante programme:p183 titre:t6 unite:euro
+p071-t263	3	2	8000000		action:p183-03 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:sante programme:p183 titre:t6 unite:euro
+p071-t263	4	2	1086950000		budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:sante programme:p183 titre:t6 unite:euro
+p071-t263	5	2	1220300000		budget:budget-general etape:plf exercice:2023 grandeur:ae mission:sante programme:p183 titre:t6 unite:euro
+p071-t419	0	2	1078950000		action:p183-02 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:sante programme:p183 titre:t6 unite:euro
+p071-t419	1	2	1212300000		action:p183-02 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:sante programme:p183 titre:t6 unite:euro
+p071-t419	2	2	8000000		action:p183-03 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:sante programme:p183 titre:t6 unite:euro
+p071-t419	3	2	8000000		action:p183-03 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:sante programme:p183 titre:t6 unite:euro
+p071-t419	4	2	1086950000		budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:sante programme:p183 titre:t6 unite:euro
+p071-t419	5	2	1220300000		budget:budget-general etape:plf exercice:2023 grandeur:cp mission:sante programme:p183 titre:t6 unite:euro
+p074-t258	0	1	0		action:p183-02 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:sante programme:p183 titre:t2 unite:euro
+p074-t258	0	2	1212300000		action:p183-02 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:sante programme:p183 titre:hors-t2 unite:euro
+p074-t258	0	3	1212300000		action:p183-02 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:sante programme:p183 unite:euro
+p074-t258	0	4	0		action:p183-02 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:sante programme:p183 titre:t2 unite:euro
+p074-t258	0	5	1212300000		action:p183-02 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:sante programme:p183 titre:hors-t2 unite:euro
+p074-t258	0	6	1212300000		action:p183-02 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:sante programme:p183 unite:euro
+p074-t258	1	1	0		action:p183-03 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:sante programme:p183 titre:t2 unite:euro
+p074-t258	1	2	8000000		action:p183-03 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:sante programme:p183 titre:hors-t2 unite:euro
+p074-t258	1	3	8000000		action:p183-03 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:sante programme:p183 unite:euro
+p074-t258	1	4	0		action:p183-03 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:sante programme:p183 titre:t2 unite:euro
+p074-t258	1	5	8000000		action:p183-03 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:sante programme:p183 titre:hors-t2 unite:euro
+p074-t258	1	6	8000000		action:p183-03 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:sante programme:p183 unite:euro
+p074-t258	2	1	0		budget:budget-general etape:plf exercice:2023 grandeur:ae mission:sante programme:p183 titre:t2 unite:euro
+p074-t258	2	2	1220300000		budget:budget-general etape:plf exercice:2023 grandeur:ae mission:sante programme:p183 titre:hors-t2 unite:euro
+p074-t258	2	3	1220300000		budget:budget-general etape:plf exercice:2023 grandeur:ae mission:sante programme:p183 unite:euro
+p074-t258	2	4	0		budget:budget-general etape:plf exercice:2023 grandeur:cp mission:sante programme:p183 titre:t2 unite:euro
+p074-t258	2	5	1220300000		budget:budget-general etape:plf exercice:2023 grandeur:cp mission:sante programme:p183 titre:hors-t2 unite:euro
+p074-t258	2	6	1220300000		budget:budget-general etape:plf exercice:2023 grandeur:cp mission:sante programme:p183 unite:euro
+p093-t263	0	2	0		action:p379-02 budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:sante programme:p379 titre:t3 unite:euro
+p093-t263	1	2	1930400000		action:p379-02 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:sante programme:p379 titre:t3 unite:euro
+p093-t263	2	2	0		budget:budget-general etape:lfi exercice:2022 grandeur:ae mission:sante programme:p379 titre:t3 unite:euro
+p093-t263	3	2	1930400000		budget:budget-general etape:plf exercice:2023 grandeur:ae mission:sante programme:p379 titre:t3 unite:euro
+p093-t398	0	2	0		action:p379-02 budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:sante programme:p379 titre:t3 unite:euro
+p093-t398	1	2	1930400000		action:p379-02 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:sante programme:p379 titre:t3 unite:euro
+p093-t398	2	2	0		budget:budget-general etape:lfi exercice:2022 grandeur:cp mission:sante programme:p379 titre:t3 unite:euro
+p093-t398	3	2	1930400000		budget:budget-general etape:plf exercice:2023 grandeur:cp mission:sante programme:p379 titre:t3 unite:euro
+p095-t258	0	1	0		action:p379-01 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:sante programme:p379 titre:t2 unite:euro
+p095-t258	0	2	0		action:p379-01 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:sante programme:p379 titre:hors-t2 unite:euro
+p095-t258	0	3	0		action:p379-01 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:sante programme:p379 unite:euro
+p095-t258	0	4	0		action:p379-01 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:sante programme:p379 titre:t2 unite:euro
+p095-t258	0	5	0		action:p379-01 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:sante programme:p379 titre:hors-t2 unite:euro
+p095-t258	0	6	0		action:p379-01 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:sante programme:p379 unite:euro
+p095-t258	1	1	0		action:p379-02 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:sante programme:p379 titre:t2 unite:euro
+p095-t258	1	2	1930400000		action:p379-02 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:sante programme:p379 titre:hors-t2 unite:euro
+p095-t258	1	3	1930400000		action:p379-02 budget:budget-general etape:plf exercice:2023 grandeur:ae mission:sante programme:p379 unite:euro
+p095-t258	1	4	0		action:p379-02 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:sante programme:p379 titre:t2 unite:euro
+p095-t258	1	5	1930400000		action:p379-02 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:sante programme:p379 titre:hors-t2 unite:euro
+p095-t258	1	6	1930400000		action:p379-02 budget:budget-general etape:plf exercice:2023 grandeur:cp mission:sante programme:p379 unite:euro
+p095-t258	2	1	0		budget:budget-general etape:plf exercice:2023 grandeur:ae mission:sante programme:p379 titre:t2 unite:euro
+p095-t258	2	2	1930400000		budget:budget-general etape:plf exercice:2023 grandeur:ae mission:sante programme:p379 titre:hors-t2 unite:euro
+p095-t258	2	3	1930400000		budget:budget-general etape:plf exercice:2023 grandeur:ae mission:sante programme:p379 unite:euro
+p095-t258	2	4	0		budget:budget-general etape:plf exercice:2023 grandeur:cp mission:sante programme:p379 titre:t2 unite:euro
+p095-t258	2	5	1930400000		budget:budget-general etape:plf exercice:2023 grandeur:cp mission:sante programme:p379 titre:hors-t2 unite:euro
+p095-t258	2	6	1930400000		budget:budget-general etape:plf exercice:2023 grandeur:cp mission:sante programme:p379 unite:euro
