@@ -1,0 +1,81 @@
+tableau	rangee	colonne	valeur	facteur	tags
+p039-t267	0	2	4127952655		action:p731-01 budget:budget-general etape:lfi exercice:2026 grandeur:ae mission:participations-financieres-de-l-etat programme:p731 titre:t7 unite:euro
+p039-t267	1	2	1214048530		action:p731-01 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:participations-financieres-de-l-etat programme:p731 titre:t7 unite:euro
+p039-t267	2	2	510000000		action:p731-03 budget:budget-general etape:lfi exercice:2026 grandeur:ae mission:participations-financieres-de-l-etat programme:p731 titre:t7 unite:euro
+p039-t267	3	2	1100000000		action:p731-03 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:participations-financieres-de-l-etat programme:p731 titre:t7 unite:euro
+p039-t267	4	2	735200000		action:p731-04 budget:budget-general etape:lfi exercice:2026 grandeur:ae mission:participations-financieres-de-l-etat programme:p731 titre:t7 unite:euro
+p039-t267	5	2	259500000		action:p731-04 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:participations-financieres-de-l-etat programme:p731 titre:t7 unite:euro
+p039-t267	6	2	10500000		action:p731-05 budget:budget-general etape:lfi exercice:2026 grandeur:ae mission:participations-financieres-de-l-etat programme:p731 titre:t7 unite:euro
+p039-t267	7	2	343400000		action:p731-05 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:participations-financieres-de-l-etat programme:p731 titre:t7 unite:euro
+p039-t267	8	2	40000		action:p731-06 budget:budget-general etape:lfi exercice:2026 grandeur:ae mission:participations-financieres-de-l-etat programme:p731 titre:t7 unite:euro
+p039-t267	9	2	0		action:p731-06 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:participations-financieres-de-l-etat programme:p731 titre:t7 unite:euro
+p039-t267	10	2	5383692655		budget:budget-general etape:lfi exercice:2026 grandeur:ae mission:participations-financieres-de-l-etat programme:p731 titre:t7 unite:euro
+p039-t267	11	2	2916948530		budget:budget-general etape:plf exercice:2027 grandeur:ae mission:participations-financieres-de-l-etat programme:p731 titre:t7 unite:euro
+p039-t485	0	2	4127952655		action:p731-01 budget:budget-general etape:lfi exercice:2026 grandeur:cp mission:participations-financieres-de-l-etat programme:p731 titre:t7 unite:euro
+p039-t485	1	2	1214048530		action:p731-01 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:participations-financieres-de-l-etat programme:p731 titre:t7 unite:euro
+p039-t485	2	2	510000000		action:p731-03 budget:budget-general etape:lfi exercice:2026 grandeur:cp mission:participations-financieres-de-l-etat programme:p731 titre:t7 unite:euro
+p039-t485	3	2	1100000000		action:p731-03 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:participations-financieres-de-l-etat programme:p731 titre:t7 unite:euro
+p039-t485	4	2	735200000		action:p731-04 budget:budget-general etape:lfi exercice:2026 grandeur:cp mission:participations-financieres-de-l-etat programme:p731 titre:t7 unite:euro
+p039-t485	5	2	259500000		action:p731-04 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:participations-financieres-de-l-etat programme:p731 titre:t7 unite:euro
+p039-t485	6	2	10500000		action:p731-05 budget:budget-general etape:lfi exercice:2026 grandeur:cp mission:participations-financieres-de-l-etat programme:p731 titre:t7 unite:euro
+p039-t485	7	2	343400000		action:p731-05 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:participations-financieres-de-l-etat programme:p731 titre:t7 unite:euro
+p039-t485	8	2	40000		action:p731-06 budget:budget-general etape:lfi exercice:2026 grandeur:cp mission:participations-financieres-de-l-etat programme:p731 titre:t7 unite:euro
+p039-t485	9	2	0		action:p731-06 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:participations-financieres-de-l-etat programme:p731 titre:t7 unite:euro
+p039-t485	10	2	5383692655		budget:budget-general etape:lfi exercice:2026 grandeur:cp mission:participations-financieres-de-l-etat programme:p731 titre:t7 unite:euro
+p039-t485	11	2	2916948530		budget:budget-general etape:plf exercice:2027 grandeur:cp mission:participations-financieres-de-l-etat programme:p731 titre:t7 unite:euro
+p041-t254	0	1	0		action:p731-01 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:participations-financieres-de-l-etat programme:p731 titre:t2 unite:euro
+p041-t254	0	2	1214048530		action:p731-01 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:participations-financieres-de-l-etat programme:p731 titre:hors-t2 unite:euro
+p041-t254	0	3	1214048530		action:p731-01 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:participations-financieres-de-l-etat programme:p731 unite:euro
+p041-t254	0	4	0		action:p731-01 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:participations-financieres-de-l-etat programme:p731 titre:t2 unite:euro
+p041-t254	0	5	1214048530		action:p731-01 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:participations-financieres-de-l-etat programme:p731 titre:hors-t2 unite:euro
+p041-t254	0	6	1214048530		action:p731-01 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:participations-financieres-de-l-etat programme:p731 unite:euro
+p041-t254	1	1	0		action:p731-03 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:participations-financieres-de-l-etat programme:p731 titre:t2 unite:euro
+p041-t254	1	2	1100000000		action:p731-03 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:participations-financieres-de-l-etat programme:p731 titre:hors-t2 unite:euro
+p041-t254	1	3	1100000000		action:p731-03 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:participations-financieres-de-l-etat programme:p731 unite:euro
+p041-t254	1	4	0		action:p731-03 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:participations-financieres-de-l-etat programme:p731 titre:t2 unite:euro
+p041-t254	1	5	1100000000		action:p731-03 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:participations-financieres-de-l-etat programme:p731 titre:hors-t2 unite:euro
+p041-t254	1	6	1100000000		action:p731-03 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:participations-financieres-de-l-etat programme:p731 unite:euro
+p041-t254	2	1	0		action:p731-04 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:participations-financieres-de-l-etat programme:p731 titre:t2 unite:euro
+p041-t254	2	2	259500000		action:p731-04 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:participations-financieres-de-l-etat programme:p731 titre:hors-t2 unite:euro
+p041-t254	2	3	259500000		action:p731-04 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:participations-financieres-de-l-etat programme:p731 unite:euro
+p041-t254	2	4	0		action:p731-04 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:participations-financieres-de-l-etat programme:p731 titre:t2 unite:euro
+p041-t254	2	5	259500000		action:p731-04 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:participations-financieres-de-l-etat programme:p731 titre:hors-t2 unite:euro
+p041-t254	2	6	259500000		action:p731-04 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:participations-financieres-de-l-etat programme:p731 unite:euro
+p041-t254	3	1	0		action:p731-05 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:participations-financieres-de-l-etat programme:p731 titre:t2 unite:euro
+p041-t254	3	2	343400000		action:p731-05 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:participations-financieres-de-l-etat programme:p731 titre:hors-t2 unite:euro
+p041-t254	3	3	343400000		action:p731-05 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:participations-financieres-de-l-etat programme:p731 unite:euro
+p041-t254	3	4	0		action:p731-05 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:participations-financieres-de-l-etat programme:p731 titre:t2 unite:euro
+p041-t254	3	5	343400000		action:p731-05 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:participations-financieres-de-l-etat programme:p731 titre:hors-t2 unite:euro
+p041-t254	3	6	343400000		action:p731-05 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:participations-financieres-de-l-etat programme:p731 unite:euro
+p041-t254	4	1	0		action:p731-06 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:participations-financieres-de-l-etat programme:p731 titre:t2 unite:euro
+p041-t254	4	2	0		action:p731-06 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:participations-financieres-de-l-etat programme:p731 titre:hors-t2 unite:euro
+p041-t254	4	3	0		action:p731-06 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:participations-financieres-de-l-etat programme:p731 unite:euro
+p041-t254	4	4	0		action:p731-06 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:participations-financieres-de-l-etat programme:p731 titre:t2 unite:euro
+p041-t254	4	5	0		action:p731-06 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:participations-financieres-de-l-etat programme:p731 titre:hors-t2 unite:euro
+p041-t254	4	6	0		action:p731-06 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:participations-financieres-de-l-etat programme:p731 unite:euro
+p041-t254	5	1	0		budget:budget-general etape:plf exercice:2027 grandeur:ae mission:participations-financieres-de-l-etat programme:p731 titre:t2 unite:euro
+p041-t254	5	2	2916948530		budget:budget-general etape:plf exercice:2027 grandeur:ae mission:participations-financieres-de-l-etat programme:p731 titre:hors-t2 unite:euro
+p041-t254	5	3	2916948530		budget:budget-general etape:plf exercice:2027 grandeur:ae mission:participations-financieres-de-l-etat programme:p731 unite:euro
+p041-t254	5	4	0		budget:budget-general etape:plf exercice:2027 grandeur:cp mission:participations-financieres-de-l-etat programme:p731 titre:t2 unite:euro
+p041-t254	5	5	2916948530		budget:budget-general etape:plf exercice:2027 grandeur:cp mission:participations-financieres-de-l-etat programme:p731 titre:hors-t2 unite:euro
+p041-t254	5	6	2916948530		budget:budget-general etape:plf exercice:2027 grandeur:cp mission:participations-financieres-de-l-etat programme:p731 unite:euro
+p061-t267	0	2	0		action:p732-01 budget:budget-general etape:lfi exercice:2026 grandeur:ae mission:participations-financieres-de-l-etat programme:p732 titre:t7 unite:euro
+p061-t267	1	2	95813812		action:p732-01 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:participations-financieres-de-l-etat programme:p732 titre:t7 unite:euro
+p061-t267	2	2	0		budget:budget-general etape:lfi exercice:2026 grandeur:ae mission:participations-financieres-de-l-etat programme:p732 titre:t7 unite:euro
+p061-t267	3	2	95813812		budget:budget-general etape:plf exercice:2027 grandeur:ae mission:participations-financieres-de-l-etat programme:p732 titre:t7 unite:euro
+p061-t398	0	2	0		action:p732-01 budget:budget-general etape:lfi exercice:2026 grandeur:cp mission:participations-financieres-de-l-etat programme:p732 titre:t7 unite:euro
+p061-t398	1	2	95813812		action:p732-01 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:participations-financieres-de-l-etat programme:p732 titre:t7 unite:euro
+p061-t398	2	2	0		budget:budget-general etape:lfi exercice:2026 grandeur:cp mission:participations-financieres-de-l-etat programme:p732 titre:t7 unite:euro
+p061-t398	3	2	95813812		budget:budget-general etape:plf exercice:2027 grandeur:cp mission:participations-financieres-de-l-etat programme:p732 titre:t7 unite:euro
+p063-t254	0	1	0		action:p732-01 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:participations-financieres-de-l-etat programme:p732 titre:t2 unite:euro
+p063-t254	0	2	95813812		action:p732-01 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:participations-financieres-de-l-etat programme:p732 titre:hors-t2 unite:euro
+p063-t254	0	3	95813812		action:p732-01 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:participations-financieres-de-l-etat programme:p732 unite:euro
+p063-t254	0	4	0		action:p732-01 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:participations-financieres-de-l-etat programme:p732 titre:t2 unite:euro
+p063-t254	0	5	95813812		action:p732-01 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:participations-financieres-de-l-etat programme:p732 titre:hors-t2 unite:euro
+p063-t254	0	6	95813812		action:p732-01 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:participations-financieres-de-l-etat programme:p732 unite:euro
+p063-t254	1	1	0		budget:budget-general etape:plf exercice:2027 grandeur:ae mission:participations-financieres-de-l-etat programme:p732 titre:t2 unite:euro
+p063-t254	1	2	95813812		budget:budget-general etape:plf exercice:2027 grandeur:ae mission:participations-financieres-de-l-etat programme:p732 titre:hors-t2 unite:euro
+p063-t254	1	3	95813812		budget:budget-general etape:plf exercice:2027 grandeur:ae mission:participations-financieres-de-l-etat programme:p732 unite:euro
+p063-t254	1	4	0		budget:budget-general etape:plf exercice:2027 grandeur:cp mission:participations-financieres-de-l-etat programme:p732 titre:t2 unite:euro
+p063-t254	1	5	95813812		budget:budget-general etape:plf exercice:2027 grandeur:cp mission:participations-financieres-de-l-etat programme:p732 titre:hors-t2 unite:euro
+p063-t254	1	6	95813812		budget:budget-general etape:plf exercice:2027 grandeur:cp mission:participations-financieres-de-l-etat programme:p732 unite:euro

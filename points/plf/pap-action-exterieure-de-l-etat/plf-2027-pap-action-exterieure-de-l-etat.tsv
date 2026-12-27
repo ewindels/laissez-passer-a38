@@ -1,0 +1,555 @@
+tableau	rangee	colonne	valeur	facteur	tags
+p012-t193	0	2	2685599416		budget:budget-general etape:lfi exercice:2026 grandeur:ae mission:action-exterieure-de-l-etat programme:p105 unite:euro
+p012-t193	0	5	2690168428		budget:budget-general etape:lfi exercice:2026 grandeur:cp mission:action-exterieure-de-l-etat programme:p105 unite:euro
+p012-t193	1	2	2681809076		budget:budget-general etape:plf exercice:2027 grandeur:ae mission:action-exterieure-de-l-etat programme:p105 unite:euro
+p012-t193	1	5	2691569457		budget:budget-general etape:plf exercice:2027 grandeur:cp mission:action-exterieure-de-l-etat programme:p105 unite:euro
+p012-t193	2	2	132695459		action:p105-01 budget:budget-general etape:lfi exercice:2026 grandeur:ae mission:action-exterieure-de-l-etat programme:p105 unite:euro
+p012-t193	2	5	132695459		action:p105-01 budget:budget-general etape:lfi exercice:2026 grandeur:cp mission:action-exterieure-de-l-etat programme:p105 unite:euro
+p012-t193	3	2	186927436		action:p105-01 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:action-exterieure-de-l-etat programme:p105 unite:euro
+p012-t193	3	5	186927436		action:p105-01 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:action-exterieure-de-l-etat programme:p105 unite:euro
+p012-t193	4	2	170890992		action:p105-02 budget:budget-general etape:lfi exercice:2026 grandeur:ae mission:action-exterieure-de-l-etat programme:p105 unite:euro
+p012-t193	4	5	170890992		action:p105-02 budget:budget-general etape:lfi exercice:2026 grandeur:cp mission:action-exterieure-de-l-etat programme:p105 unite:euro
+p012-t193	5	2	178204665		action:p105-02 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:action-exterieure-de-l-etat programme:p105 unite:euro
+p012-t193	5	5	178204665		action:p105-02 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:action-exterieure-de-l-etat programme:p105 unite:euro
+p012-t193	6	2	93553293		action:p105-03 budget:budget-general etape:lfi exercice:2026 grandeur:ae mission:action-exterieure-de-l-etat programme:p105 unite:euro
+p012-t193	6	5	93553293		action:p105-03 budget:budget-general etape:lfi exercice:2026 grandeur:cp mission:action-exterieure-de-l-etat programme:p105 unite:euro
+p012-t193	7	2	97511722		action:p105-03 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:action-exterieure-de-l-etat programme:p105 unite:euro
+p012-t193	7	5	97511722		action:p105-03 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:action-exterieure-de-l-etat programme:p105 unite:euro
+p012-t193	8	2	602869335		action:p105-04 budget:budget-general etape:lfi exercice:2026 grandeur:ae mission:action-exterieure-de-l-etat programme:p105 unite:euro
+p012-t193	8	5	602869335		action:p105-04 budget:budget-general etape:lfi exercice:2026 grandeur:cp mission:action-exterieure-de-l-etat programme:p105 unite:euro
+p012-t193	9	2	590279223		action:p105-04 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:action-exterieure-de-l-etat programme:p105 unite:euro
+p012-t193	9	5	590279223		action:p105-04 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:action-exterieure-de-l-etat programme:p105 unite:euro
+p012-t193	10	2	118094690		action:p105-05 budget:budget-general etape:lfi exercice:2026 grandeur:ae mission:action-exterieure-de-l-etat programme:p105 unite:euro
+p012-t193	10	5	118094690		action:p105-05 budget:budget-general etape:lfi exercice:2026 grandeur:cp mission:action-exterieure-de-l-etat programme:p105 unite:euro
+p012-t193	11	2	105370279		action:p105-05 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:action-exterieure-de-l-etat programme:p105 unite:euro
+p012-t193	11	5	105370279		action:p105-05 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:action-exterieure-de-l-etat programme:p105 unite:euro
+p012-t193	12	2	300361038		action:p105-06 budget:budget-general etape:lfi exercice:2026 grandeur:ae mission:action-exterieure-de-l-etat programme:p105 unite:euro
+p012-t193	12	5	308699429		action:p105-06 budget:budget-general etape:lfi exercice:2026 grandeur:cp mission:action-exterieure-de-l-etat programme:p105 unite:euro
+p012-t193	13	2	341704403		action:p105-06 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:action-exterieure-de-l-etat programme:p105 unite:euro
+p012-t193	13	5	350042794		action:p105-06 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:action-exterieure-de-l-etat programme:p105 unite:euro
+p012-t193	14	2	787683994		action:p105-07 budget:budget-general etape:lfi exercice:2026 grandeur:ae mission:action-exterieure-de-l-etat programme:p105 unite:euro
+p012-t193	14	5	783914615		action:p105-07 budget:budget-general etape:lfi exercice:2026 grandeur:cp mission:action-exterieure-de-l-etat programme:p105 unite:euro
+p012-t193	15	2	722113229		action:p105-07 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:action-exterieure-de-l-etat programme:p105 unite:euro
+p012-t193	15	5	723535219		action:p105-07 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:action-exterieure-de-l-etat programme:p105 unite:euro
+p012-t193	16	2	178790737		action:p105-08 budget:budget-general etape:lfi exercice:2026 grandeur:ae mission:action-exterieure-de-l-etat programme:p105 unite:euro
+p012-t193	16	5	178790737		action:p105-08 budget:budget-general etape:lfi exercice:2026 grandeur:cp mission:action-exterieure-de-l-etat programme:p105 unite:euro
+p012-t193	17	2	167162952		action:p105-08 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:action-exterieure-de-l-etat programme:p105 unite:euro
+p012-t193	17	5	167162952		action:p105-08 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:action-exterieure-de-l-etat programme:p105 unite:euro
+p012-t193	18	2	214133092		action:p105-09 budget:budget-general etape:lfi exercice:2026 grandeur:ae mission:action-exterieure-de-l-etat programme:p105 unite:euro
+p012-t193	18	5	214133092		action:p105-09 budget:budget-general etape:lfi exercice:2026 grandeur:cp mission:action-exterieure-de-l-etat programme:p105 unite:euro
+p012-t193	19	2	222883936		action:p105-09 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:action-exterieure-de-l-etat programme:p105 unite:euro
+p012-t193	19	5	222883936		action:p105-09 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:action-exterieure-de-l-etat programme:p105 unite:euro
+p012-t193	20	2	66526786		action:p105-10 budget:budget-general etape:lfi exercice:2026 grandeur:ae mission:action-exterieure-de-l-etat programme:p105 unite:euro
+p012-t193	20	5	66526786		action:p105-10 budget:budget-general etape:lfi exercice:2026 grandeur:cp mission:action-exterieure-de-l-etat programme:p105 unite:euro
+p012-t193	21	2	69651231		action:p105-10 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:action-exterieure-de-l-etat programme:p105 unite:euro
+p012-t193	21	5	69651231		action:p105-10 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:action-exterieure-de-l-etat programme:p105 unite:euro
+p012-t193	22	2	20000000		action:p105-12 budget:budget-general etape:lfi exercice:2026 grandeur:ae mission:action-exterieure-de-l-etat programme:p105 unite:euro
+p012-t193	22	5	20000000		action:p105-12 budget:budget-general etape:lfi exercice:2026 grandeur:cp mission:action-exterieure-de-l-etat programme:p105 unite:euro
+p012-t193	24	2	611326220		budget:budget-general etape:lfi exercice:2026 grandeur:ae mission:action-exterieure-de-l-etat programme:p185 unite:euro
+p012-t193	24	5	611326220		budget:budget-general etape:lfi exercice:2026 grandeur:cp mission:action-exterieure-de-l-etat programme:p185 unite:euro
+p012-t193	25	2	606126220		budget:budget-general etape:plf exercice:2027 grandeur:ae mission:action-exterieure-de-l-etat programme:p185 unite:euro
+p012-t193	25	5	606126220		budget:budget-general etape:plf exercice:2027 grandeur:cp mission:action-exterieure-de-l-etat programme:p185 unite:euro
+p012-t193	26	2	103445956		action:p185-08 budget:budget-general etape:lfi exercice:2026 grandeur:ae mission:action-exterieure-de-l-etat programme:p185 unite:euro
+p012-t193	26	5	103445956		action:p185-08 budget:budget-general etape:lfi exercice:2026 grandeur:cp mission:action-exterieure-de-l-etat programme:p185 unite:euro
+p012-t193	27	2	97725942		action:p185-08 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:action-exterieure-de-l-etat programme:p185 unite:euro
+p012-t193	27	5	97725942		action:p185-08 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:action-exterieure-de-l-etat programme:p185 unite:euro
+p012-t193	28	2	56272657		action:p185-09 budget:budget-general etape:lfi exercice:2026 grandeur:ae mission:action-exterieure-de-l-etat programme:p185 unite:euro
+p012-t193	28	5	56272657		action:p185-09 budget:budget-general etape:lfi exercice:2026 grandeur:cp mission:action-exterieure-de-l-etat programme:p185 unite:euro
+p012-t193	29	2	57272657		action:p185-09 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:action-exterieure-de-l-etat programme:p185 unite:euro
+p012-t193	29	5	57272657		action:p185-09 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:action-exterieure-de-l-etat programme:p185 unite:euro
+p012-t193	30	2	427542722		action:p185-10 budget:budget-general etape:lfi exercice:2026 grandeur:ae mission:action-exterieure-de-l-etat programme:p185 unite:euro
+p012-t193	30	5	427542722		action:p185-10 budget:budget-general etape:lfi exercice:2026 grandeur:cp mission:action-exterieure-de-l-etat programme:p185 unite:euro
+p012-t193	31	2	427542722		action:p185-10 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:action-exterieure-de-l-etat programme:p185 unite:euro
+p012-t193	31	5	427542722		action:p185-10 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:action-exterieure-de-l-etat programme:p185 unite:euro
+p012-t193	32	2	24064885		action:p185-11 budget:budget-general etape:lfi exercice:2026 grandeur:ae mission:action-exterieure-de-l-etat programme:p185 unite:euro
+p012-t193	32	5	24064885		action:p185-11 budget:budget-general etape:lfi exercice:2026 grandeur:cp mission:action-exterieure-de-l-etat programme:p185 unite:euro
+p012-t193	33	2	23584899		action:p185-11 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:action-exterieure-de-l-etat programme:p185 unite:euro
+p012-t193	33	5	23584899		action:p185-11 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:action-exterieure-de-l-etat programme:p185 unite:euro
+p012-t193	34	2	152526977		budget:budget-general etape:lfi exercice:2026 grandeur:ae mission:action-exterieure-de-l-etat programme:p151 unite:euro
+p012-t193	34	5	152930677		budget:budget-general etape:lfi exercice:2026 grandeur:cp mission:action-exterieure-de-l-etat programme:p151 unite:euro
+p012-t193	35	2	166473620		budget:budget-general etape:plf exercice:2027 grandeur:ae mission:action-exterieure-de-l-etat programme:p151 unite:euro
+p012-t193	35	5	166684620		budget:budget-general etape:plf exercice:2027 grandeur:cp mission:action-exterieure-de-l-etat programme:p151 unite:euro
+p012-t193	36	2	44182357		action:p151-01 budget:budget-general etape:lfi exercice:2026 grandeur:ae mission:action-exterieure-de-l-etat programme:p151 unite:euro
+p012-t193	36	5	44586057		action:p151-01 budget:budget-general etape:lfi exercice:2026 grandeur:cp mission:action-exterieure-de-l-etat programme:p151 unite:euro
+p012-t193	37	2	58129000		action:p151-01 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:action-exterieure-de-l-etat programme:p151 unite:euro
+p012-t193	37	5	58340000		action:p151-01 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:action-exterieure-de-l-etat programme:p151 unite:euro
+p012-t193	38	2	106144620		action:p151-02 budget:budget-general etape:lfi exercice:2026 grandeur:ae mission:action-exterieure-de-l-etat programme:p151 unite:euro
+p012-t193	38	5	106144620		action:p151-02 budget:budget-general etape:lfi exercice:2026 grandeur:cp mission:action-exterieure-de-l-etat programme:p151 unite:euro
+p012-t193	39	2	106144620		action:p151-02 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:action-exterieure-de-l-etat programme:p151 unite:euro
+p012-t193	39	5	106144620		action:p151-02 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:action-exterieure-de-l-etat programme:p151 unite:euro
+p012-t193	40	2	2200000		action:p151-03 budget:budget-general etape:lfi exercice:2026 grandeur:ae mission:action-exterieure-de-l-etat programme:p151 unite:euro
+p012-t193	40	5	2200000		action:p151-03 budget:budget-general etape:lfi exercice:2026 grandeur:cp mission:action-exterieure-de-l-etat programme:p151 unite:euro
+p012-t193	41	2	2200000		action:p151-03 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:action-exterieure-de-l-etat programme:p151 unite:euro
+p012-t193	41	5	2200000		action:p151-03 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:action-exterieure-de-l-etat programme:p151 unite:euro
+p012-t193	42	2	3449452613		budget:budget-general etape:lfi exercice:2026 grandeur:ae mission:action-exterieure-de-l-etat unite:euro
+p012-t193	42	5	3454425325		budget:budget-general etape:lfi exercice:2026 grandeur:cp mission:action-exterieure-de-l-etat unite:euro
+p012-t193	43	2	3454408916		budget:budget-general etape:plf exercice:2027 grandeur:ae mission:action-exterieure-de-l-etat unite:euro
+p012-t193	43	5	3464380297		budget:budget-general etape:plf exercice:2027 grandeur:cp mission:action-exterieure-de-l-etat unite:euro
+p033-t266	0	2	83158483		action:p105-01 budget:budget-general etape:lfi exercice:2026 grandeur:ae mission:action-exterieure-de-l-etat programme:p105 titre:t2 unite:euro
+p033-t266	0	3	44470665		action:p105-01 budget:budget-general etape:lfi exercice:2026 grandeur:ae mission:action-exterieure-de-l-etat programme:p105 titre:t3 unite:euro
+p033-t266	0	4	0		action:p105-01 budget:budget-general etape:lfi exercice:2026 grandeur:ae mission:action-exterieure-de-l-etat programme:p105 titre:t5 unite:euro
+p033-t266	0	5	5066311		action:p105-01 budget:budget-general etape:lfi exercice:2026 grandeur:ae mission:action-exterieure-de-l-etat programme:p105 titre:t6 unite:euro
+p033-t266	0	6	132695459		action:p105-01 budget:budget-general etape:lfi exercice:2026 grandeur:ae mission:action-exterieure-de-l-etat programme:p105 unite:euro
+p033-t266	1	2	139302460		action:p105-01 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:action-exterieure-de-l-etat programme:p105 titre:t2 unite:euro
+p033-t266	1	3	42411408		action:p105-01 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:action-exterieure-de-l-etat programme:p105 titre:t3 unite:euro
+p033-t266	1	4	0		action:p105-01 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:action-exterieure-de-l-etat programme:p105 titre:t5 unite:euro
+p033-t266	1	5	5213568		action:p105-01 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:action-exterieure-de-l-etat programme:p105 titre:t6 unite:euro
+p033-t266	1	6	186927436		action:p105-01 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:action-exterieure-de-l-etat programme:p105 unite:euro
+p033-t266	2	2	12473772		action:p105-02 budget:budget-general etape:lfi exercice:2026 grandeur:ae mission:action-exterieure-de-l-etat programme:p105 titre:t2 unite:euro
+p033-t266	2	3	15000		action:p105-02 budget:budget-general etape:lfi exercice:2026 grandeur:ae mission:action-exterieure-de-l-etat programme:p105 titre:t3 unite:euro
+p033-t266	2	4	0		action:p105-02 budget:budget-general etape:lfi exercice:2026 grandeur:ae mission:action-exterieure-de-l-etat programme:p105 titre:t5 unite:euro
+p033-t266	2	5	158402220		action:p105-02 budget:budget-general etape:lfi exercice:2026 grandeur:ae mission:action-exterieure-de-l-etat programme:p105 titre:t6 unite:euro
+p033-t266	2	6	170890992		action:p105-02 budget:budget-general etape:lfi exercice:2026 grandeur:ae mission:action-exterieure-de-l-etat programme:p105 unite:euro
+p033-t266	3	2	13930246		action:p105-02 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:action-exterieure-de-l-etat programme:p105 titre:t2 unite:euro
+p033-t266	3	3	15000		action:p105-02 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:action-exterieure-de-l-etat programme:p105 titre:t3 unite:euro
+p033-t266	3	4	0		action:p105-02 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:action-exterieure-de-l-etat programme:p105 titre:t5 unite:euro
+p033-t266	3	5	164259419		action:p105-02 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:action-exterieure-de-l-etat programme:p105 titre:t6 unite:euro
+p033-t266	3	6	178204665		action:p105-02 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:action-exterieure-de-l-etat programme:p105 unite:euro
+p033-t266	4	2	93553293		action:p105-03 budget:budget-general etape:lfi exercice:2026 grandeur:ae mission:action-exterieure-de-l-etat programme:p105 titre:t2 unite:euro
+p033-t266	4	3	0		action:p105-03 budget:budget-general etape:lfi exercice:2026 grandeur:ae mission:action-exterieure-de-l-etat programme:p105 titre:t3 unite:euro
+p033-t266	4	4	0		action:p105-03 budget:budget-general etape:lfi exercice:2026 grandeur:ae mission:action-exterieure-de-l-etat programme:p105 titre:t5 unite:euro
+p033-t266	4	5	0		action:p105-03 budget:budget-general etape:lfi exercice:2026 grandeur:ae mission:action-exterieure-de-l-etat programme:p105 titre:t6 unite:euro
+p033-t266	4	6	93553293		action:p105-03 budget:budget-general etape:lfi exercice:2026 grandeur:ae mission:action-exterieure-de-l-etat programme:p105 unite:euro
+p033-t266	5	2	97511722		action:p105-03 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:action-exterieure-de-l-etat programme:p105 titre:t2 unite:euro
+p033-t266	5	3	0		action:p105-03 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:action-exterieure-de-l-etat programme:p105 titre:t3 unite:euro
+p033-t266	5	4	0		action:p105-03 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:action-exterieure-de-l-etat programme:p105 titre:t5 unite:euro
+p033-t266	5	5	0		action:p105-03 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:action-exterieure-de-l-etat programme:p105 titre:t6 unite:euro
+p033-t266	5	6	97511722		action:p105-03 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:action-exterieure-de-l-etat programme:p105 unite:euro
+p033-t266	6	2	0		action:p105-04 budget:budget-general etape:lfi exercice:2026 grandeur:ae mission:action-exterieure-de-l-etat programme:p105 titre:t2 unite:euro
+p033-t266	6	3	0		action:p105-04 budget:budget-general etape:lfi exercice:2026 grandeur:ae mission:action-exterieure-de-l-etat programme:p105 titre:t3 unite:euro
+p033-t266	6	4	0		action:p105-04 budget:budget-general etape:lfi exercice:2026 grandeur:ae mission:action-exterieure-de-l-etat programme:p105 titre:t5 unite:euro
+p033-t266	6	5	602869335		action:p105-04 budget:budget-general etape:lfi exercice:2026 grandeur:ae mission:action-exterieure-de-l-etat programme:p105 titre:t6 unite:euro
+p033-t266	6	6	602869335		action:p105-04 budget:budget-general etape:lfi exercice:2026 grandeur:ae mission:action-exterieure-de-l-etat programme:p105 unite:euro
+p033-t266	7	2	0		action:p105-04 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:action-exterieure-de-l-etat programme:p105 titre:t2 unite:euro
+p033-t266	7	3	0		action:p105-04 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:action-exterieure-de-l-etat programme:p105 titre:t3 unite:euro
+p033-t266	7	4	0		action:p105-04 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:action-exterieure-de-l-etat programme:p105 titre:t5 unite:euro
+p033-t266	7	5	590279223		action:p105-04 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:action-exterieure-de-l-etat programme:p105 titre:t6 unite:euro
+p033-t266	7	6	590279223		action:p105-04 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:action-exterieure-de-l-etat programme:p105 unite:euro
+p033-t266	8	2	82465495		action:p105-05 budget:budget-general etape:lfi exercice:2026 grandeur:ae mission:action-exterieure-de-l-etat programme:p105 titre:t2 unite:euro
+p033-t266	8	3	5552072		action:p105-05 budget:budget-general etape:lfi exercice:2026 grandeur:ae mission:action-exterieure-de-l-etat programme:p105 titre:t3 unite:euro
+p033-t266	8	4	0		action:p105-05 budget:budget-general etape:lfi exercice:2026 grandeur:ae mission:action-exterieure-de-l-etat programme:p105 titre:t5 unite:euro
+p033-t266	8	5	30077123		action:p105-05 budget:budget-general etape:lfi exercice:2026 grandeur:ae mission:action-exterieure-de-l-etat programme:p105 titre:t6 unite:euro
+p033-t266	8	6	118094690		action:p105-05 budget:budget-general etape:lfi exercice:2026 grandeur:ae mission:action-exterieure-de-l-etat programme:p105 unite:euro
+p033-t266	9	2	69741084		action:p105-05 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:action-exterieure-de-l-etat programme:p105 titre:t2 unite:euro
+p033-t266	9	3	5552072		action:p105-05 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:action-exterieure-de-l-etat programme:p105 titre:t3 unite:euro
+p033-t266	9	4	0		action:p105-05 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:action-exterieure-de-l-etat programme:p105 titre:t5 unite:euro
+p033-t266	9	5	30077123		action:p105-05 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:action-exterieure-de-l-etat programme:p105 titre:t6 unite:euro
+p033-t266	9	6	105370279		action:p105-05 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:action-exterieure-de-l-etat programme:p105 unite:euro
+p033-t266	10	2	160080079		action:p105-06 budget:budget-general etape:lfi exercice:2026 grandeur:ae mission:action-exterieure-de-l-etat programme:p105 titre:t2 unite:euro
+p033-t266	10	3	126669231		action:p105-06 budget:budget-general etape:lfi exercice:2026 grandeur:ae mission:action-exterieure-de-l-etat programme:p105 titre:t3 unite:euro
+p033-t266	10	4	13611728		action:p105-06 budget:budget-general etape:lfi exercice:2026 grandeur:ae mission:action-exterieure-de-l-etat programme:p105 titre:t5 unite:euro
+p033-t266	10	5	0		action:p105-06 budget:budget-general etape:lfi exercice:2026 grandeur:ae mission:action-exterieure-de-l-etat programme:p105 titre:t6 unite:euro
+p033-t266	10	6	300361038		action:p105-06 budget:budget-general etape:lfi exercice:2026 grandeur:ae mission:action-exterieure-de-l-etat programme:p105 unite:euro
+p033-t266	11	2	195023444		action:p105-06 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:action-exterieure-de-l-etat programme:p105 titre:t2 unite:euro
+p033-t266	11	3	133422803		action:p105-06 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:action-exterieure-de-l-etat programme:p105 titre:t3 unite:euro
+p033-t266	11	4	13258156		action:p105-06 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:action-exterieure-de-l-etat programme:p105 titre:t5 unite:euro
+p033-t266	11	5	0		action:p105-06 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:action-exterieure-de-l-etat programme:p105 titre:t6 unite:euro
+p033-t266	11	6	341704403		action:p105-06 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:action-exterieure-de-l-etat programme:p105 unite:euro
+p033-t266	12	2	494792971		action:p105-07 budget:budget-general etape:lfi exercice:2026 grandeur:ae mission:action-exterieure-de-l-etat programme:p105 titre:t2 unite:euro
+p033-t266	12	3	214014984		action:p105-07 budget:budget-general etape:lfi exercice:2026 grandeur:ae mission:action-exterieure-de-l-etat programme:p105 titre:t3 unite:euro
+p033-t266	12	4	78876039		action:p105-07 budget:budget-general etape:lfi exercice:2026 grandeur:ae mission:action-exterieure-de-l-etat programme:p105 titre:t5 unite:euro
+p033-t266	12	5	0		action:p105-07 budget:budget-general etape:lfi exercice:2026 grandeur:ae mission:action-exterieure-de-l-etat programme:p105 titre:t6 unite:euro
+p033-t266	12	6	787683994		action:p105-07 budget:budget-general etape:lfi exercice:2026 grandeur:ae mission:action-exterieure-de-l-etat programme:p105 unite:euro
+p033-t266	13	2	417817524		action:p105-07 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:action-exterieure-de-l-etat programme:p105 titre:t2 unite:euro
+p033-t266	13	3	217314984		action:p105-07 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:action-exterieure-de-l-etat programme:p105 titre:t3 unite:euro
+p033-t266	13	4	86980721		action:p105-07 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:action-exterieure-de-l-etat programme:p105 titre:t5 unite:euro
+p033-t266	13	5	0		action:p105-07 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:action-exterieure-de-l-etat programme:p105 titre:t6 unite:euro
+p033-t266	13	6	722113229		action:p105-07 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:action-exterieure-de-l-etat programme:p105 unite:euro
+p033-t266	14	2	178790737		action:p105-08 budget:budget-general etape:lfi exercice:2026 grandeur:ae mission:action-exterieure-de-l-etat programme:p105 titre:t2 unite:euro
+p033-t266	14	3	0		action:p105-08 budget:budget-general etape:lfi exercice:2026 grandeur:ae mission:action-exterieure-de-l-etat programme:p105 titre:t3 unite:euro
+p033-t266	14	4	0		action:p105-08 budget:budget-general etape:lfi exercice:2026 grandeur:ae mission:action-exterieure-de-l-etat programme:p105 titre:t5 unite:euro
+p033-t266	14	5	0		action:p105-08 budget:budget-general etape:lfi exercice:2026 grandeur:ae mission:action-exterieure-de-l-etat programme:p105 titre:t6 unite:euro
+p033-t266	14	6	178790737		action:p105-08 budget:budget-general etape:lfi exercice:2026 grandeur:ae mission:action-exterieure-de-l-etat programme:p105 unite:euro
+p033-t266	15	2	167162952		action:p105-08 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:action-exterieure-de-l-etat programme:p105 titre:t2 unite:euro
+p033-t266	15	3	0		action:p105-08 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:action-exterieure-de-l-etat programme:p105 titre:t3 unite:euro
+p033-t266	15	4	0		action:p105-08 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:action-exterieure-de-l-etat programme:p105 titre:t5 unite:euro
+p033-t266	15	5	0		action:p105-08 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:action-exterieure-de-l-etat programme:p105 titre:t6 unite:euro
+p033-t266	15	6	167162952		action:p105-08 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:action-exterieure-de-l-etat programme:p105 unite:euro
+p033-t266	16	2	214133092		action:p105-09 budget:budget-general etape:lfi exercice:2026 grandeur:ae mission:action-exterieure-de-l-etat programme:p105 titre:t2 unite:euro
+p033-t266	16	3	0		action:p105-09 budget:budget-general etape:lfi exercice:2026 grandeur:ae mission:action-exterieure-de-l-etat programme:p105 titre:t3 unite:euro
+p033-t266	16	4	0		action:p105-09 budget:budget-general etape:lfi exercice:2026 grandeur:ae mission:action-exterieure-de-l-etat programme:p105 titre:t5 unite:euro
+p033-t266	16	5	0		action:p105-09 budget:budget-general etape:lfi exercice:2026 grandeur:ae mission:action-exterieure-de-l-etat programme:p105 titre:t6 unite:euro
+p033-t266	16	6	214133092		action:p105-09 budget:budget-general etape:lfi exercice:2026 grandeur:ae mission:action-exterieure-de-l-etat programme:p105 unite:euro
+p033-t266	17	2	222883936		action:p105-09 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:action-exterieure-de-l-etat programme:p105 titre:t2 unite:euro
+p033-t266	17	3	0		action:p105-09 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:action-exterieure-de-l-etat programme:p105 titre:t3 unite:euro
+p033-t266	17	4	0		action:p105-09 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:action-exterieure-de-l-etat programme:p105 titre:t5 unite:euro
+p033-t266	17	5	0		action:p105-09 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:action-exterieure-de-l-etat programme:p105 titre:t6 unite:euro
+p033-t266	17	6	222883936		action:p105-09 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:action-exterieure-de-l-etat programme:p105 unite:euro
+p033-t266	18	2	66526786		action:p105-10 budget:budget-general etape:lfi exercice:2026 grandeur:ae mission:action-exterieure-de-l-etat programme:p105 titre:t2 unite:euro
+p033-t266	18	3	0		action:p105-10 budget:budget-general etape:lfi exercice:2026 grandeur:ae mission:action-exterieure-de-l-etat programme:p105 titre:t3 unite:euro
+p033-t266	18	4	0		action:p105-10 budget:budget-general etape:lfi exercice:2026 grandeur:ae mission:action-exterieure-de-l-etat programme:p105 titre:t5 unite:euro
+p033-t266	18	5	0		action:p105-10 budget:budget-general etape:lfi exercice:2026 grandeur:ae mission:action-exterieure-de-l-etat programme:p105 titre:t6 unite:euro
+p033-t266	18	6	66526786		action:p105-10 budget:budget-general etape:lfi exercice:2026 grandeur:ae mission:action-exterieure-de-l-etat programme:p105 unite:euro
+p033-t266	19	2	69651231		action:p105-10 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:action-exterieure-de-l-etat programme:p105 titre:t2 unite:euro
+p033-t266	19	3	0		action:p105-10 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:action-exterieure-de-l-etat programme:p105 titre:t3 unite:euro
+p033-t266	19	4	0		action:p105-10 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:action-exterieure-de-l-etat programme:p105 titre:t5 unite:euro
+p033-t266	19	5	0		action:p105-10 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:action-exterieure-de-l-etat programme:p105 titre:t6 unite:euro
+p033-t266	19	6	69651231		action:p105-10 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:action-exterieure-de-l-etat programme:p105 unite:euro
+p033-t266	20	2	0		action:p105-12 budget:budget-general etape:lfi exercice:2026 grandeur:ae mission:action-exterieure-de-l-etat programme:p105 titre:t2 unite:euro
+p033-t266	20	3	20000000		action:p105-12 budget:budget-general etape:lfi exercice:2026 grandeur:ae mission:action-exterieure-de-l-etat programme:p105 titre:t3 unite:euro
+p033-t266	20	4	0		action:p105-12 budget:budget-general etape:lfi exercice:2026 grandeur:ae mission:action-exterieure-de-l-etat programme:p105 titre:t5 unite:euro
+p033-t266	20	5	0		action:p105-12 budget:budget-general etape:lfi exercice:2026 grandeur:ae mission:action-exterieure-de-l-etat programme:p105 titre:t6 unite:euro
+p033-t266	20	6	20000000		action:p105-12 budget:budget-general etape:lfi exercice:2026 grandeur:ae mission:action-exterieure-de-l-etat programme:p105 unite:euro
+p033-t266	21	2	0		action:p105-12 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:action-exterieure-de-l-etat programme:p105 titre:t2 unite:euro
+p033-t266	21	3	0		action:p105-12 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:action-exterieure-de-l-etat programme:p105 titre:t3 unite:euro
+p033-t266	21	4	0		action:p105-12 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:action-exterieure-de-l-etat programme:p105 titre:t5 unite:euro
+p033-t266	21	5	0		action:p105-12 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:action-exterieure-de-l-etat programme:p105 titre:t6 unite:euro
+p033-t266	21	6	0		action:p105-12 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:action-exterieure-de-l-etat programme:p105 unite:euro
+p033-t266	22	2	1385974708		budget:budget-general etape:lfi exercice:2026 grandeur:ae mission:action-exterieure-de-l-etat programme:p105 titre:t2 unite:euro
+p033-t266	22	3	410721952		budget:budget-general etape:lfi exercice:2026 grandeur:ae mission:action-exterieure-de-l-etat programme:p105 titre:t3 unite:euro
+p033-t266	22	4	92487767		budget:budget-general etape:lfi exercice:2026 grandeur:ae mission:action-exterieure-de-l-etat programme:p105 titre:t5 unite:euro
+p033-t266	22	5	796414989		budget:budget-general etape:lfi exercice:2026 grandeur:ae mission:action-exterieure-de-l-etat programme:p105 titre:t6 unite:euro
+p033-t266	22	6	2685599416		budget:budget-general etape:lfi exercice:2026 grandeur:ae mission:action-exterieure-de-l-etat programme:p105 unite:euro
+p033-t266	23	2	1393024599		budget:budget-general etape:plf exercice:2027 grandeur:ae mission:action-exterieure-de-l-etat programme:p105 titre:t2 unite:euro
+p033-t266	23	3	398716267		budget:budget-general etape:plf exercice:2027 grandeur:ae mission:action-exterieure-de-l-etat programme:p105 titre:t3 unite:euro
+p033-t266	23	4	100238877		budget:budget-general etape:plf exercice:2027 grandeur:ae mission:action-exterieure-de-l-etat programme:p105 titre:t5 unite:euro
+p033-t266	23	5	789829333		budget:budget-general etape:plf exercice:2027 grandeur:ae mission:action-exterieure-de-l-etat programme:p105 titre:t6 unite:euro
+p033-t266	23	6	2681809076		budget:budget-general etape:plf exercice:2027 grandeur:ae mission:action-exterieure-de-l-etat programme:p105 unite:euro
+p033-t640	0	2	83158483		action:p105-01 budget:budget-general etape:lfi exercice:2026 grandeur:cp mission:action-exterieure-de-l-etat programme:p105 titre:t2 unite:euro
+p033-t640	0	3	44470665		action:p105-01 budget:budget-general etape:lfi exercice:2026 grandeur:cp mission:action-exterieure-de-l-etat programme:p105 titre:t3 unite:euro
+p033-t640	0	4	0		action:p105-01 budget:budget-general etape:lfi exercice:2026 grandeur:cp mission:action-exterieure-de-l-etat programme:p105 titre:t5 unite:euro
+p033-t640	0	5	5066311		action:p105-01 budget:budget-general etape:lfi exercice:2026 grandeur:cp mission:action-exterieure-de-l-etat programme:p105 titre:t6 unite:euro
+p033-t640	0	6	132695459		action:p105-01 budget:budget-general etape:lfi exercice:2026 grandeur:cp mission:action-exterieure-de-l-etat programme:p105 unite:euro
+p033-t640	1	2	139302460		action:p105-01 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:action-exterieure-de-l-etat programme:p105 titre:t2 unite:euro
+p033-t640	1	3	42411408		action:p105-01 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:action-exterieure-de-l-etat programme:p105 titre:t3 unite:euro
+p033-t640	1	4	0		action:p105-01 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:action-exterieure-de-l-etat programme:p105 titre:t5 unite:euro
+p033-t640	1	5	5213568		action:p105-01 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:action-exterieure-de-l-etat programme:p105 titre:t6 unite:euro
+p033-t640	1	6	186927436		action:p105-01 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:action-exterieure-de-l-etat programme:p105 unite:euro
+p033-t640	2	2	12473772		action:p105-02 budget:budget-general etape:lfi exercice:2026 grandeur:cp mission:action-exterieure-de-l-etat programme:p105 titre:t2 unite:euro
+p033-t640	2	3	15000		action:p105-02 budget:budget-general etape:lfi exercice:2026 grandeur:cp mission:action-exterieure-de-l-etat programme:p105 titre:t3 unite:euro
+p033-t640	2	4	0		action:p105-02 budget:budget-general etape:lfi exercice:2026 grandeur:cp mission:action-exterieure-de-l-etat programme:p105 titre:t5 unite:euro
+p033-t640	2	5	158402220		action:p105-02 budget:budget-general etape:lfi exercice:2026 grandeur:cp mission:action-exterieure-de-l-etat programme:p105 titre:t6 unite:euro
+p033-t640	2	6	170890992		action:p105-02 budget:budget-general etape:lfi exercice:2026 grandeur:cp mission:action-exterieure-de-l-etat programme:p105 unite:euro
+p033-t640	3	2	13930246		action:p105-02 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:action-exterieure-de-l-etat programme:p105 titre:t2 unite:euro
+p033-t640	3	3	15000		action:p105-02 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:action-exterieure-de-l-etat programme:p105 titre:t3 unite:euro
+p033-t640	3	4	0		action:p105-02 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:action-exterieure-de-l-etat programme:p105 titre:t5 unite:euro
+p033-t640	3	5	164259419		action:p105-02 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:action-exterieure-de-l-etat programme:p105 titre:t6 unite:euro
+p033-t640	3	6	178204665		action:p105-02 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:action-exterieure-de-l-etat programme:p105 unite:euro
+p033-t640	4	2	93553293		action:p105-03 budget:budget-general etape:lfi exercice:2026 grandeur:cp mission:action-exterieure-de-l-etat programme:p105 titre:t2 unite:euro
+p033-t640	4	3	0		action:p105-03 budget:budget-general etape:lfi exercice:2026 grandeur:cp mission:action-exterieure-de-l-etat programme:p105 titre:t3 unite:euro
+p033-t640	4	4	0		action:p105-03 budget:budget-general etape:lfi exercice:2026 grandeur:cp mission:action-exterieure-de-l-etat programme:p105 titre:t5 unite:euro
+p033-t640	4	5	0		action:p105-03 budget:budget-general etape:lfi exercice:2026 grandeur:cp mission:action-exterieure-de-l-etat programme:p105 titre:t6 unite:euro
+p033-t640	4	6	93553293		action:p105-03 budget:budget-general etape:lfi exercice:2026 grandeur:cp mission:action-exterieure-de-l-etat programme:p105 unite:euro
+p033-t640	5	2	97511722		action:p105-03 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:action-exterieure-de-l-etat programme:p105 titre:t2 unite:euro
+p033-t640	5	3	0		action:p105-03 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:action-exterieure-de-l-etat programme:p105 titre:t3 unite:euro
+p033-t640	5	4	0		action:p105-03 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:action-exterieure-de-l-etat programme:p105 titre:t5 unite:euro
+p033-t640	5	5	0		action:p105-03 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:action-exterieure-de-l-etat programme:p105 titre:t6 unite:euro
+p033-t640	5	6	97511722		action:p105-03 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:action-exterieure-de-l-etat programme:p105 unite:euro
+p033-t640	6	2	0		action:p105-04 budget:budget-general etape:lfi exercice:2026 grandeur:cp mission:action-exterieure-de-l-etat programme:p105 titre:t2 unite:euro
+p033-t640	6	3	0		action:p105-04 budget:budget-general etape:lfi exercice:2026 grandeur:cp mission:action-exterieure-de-l-etat programme:p105 titre:t3 unite:euro
+p033-t640	6	4	0		action:p105-04 budget:budget-general etape:lfi exercice:2026 grandeur:cp mission:action-exterieure-de-l-etat programme:p105 titre:t5 unite:euro
+p033-t640	6	5	602869335		action:p105-04 budget:budget-general etape:lfi exercice:2026 grandeur:cp mission:action-exterieure-de-l-etat programme:p105 titre:t6 unite:euro
+p033-t640	6	6	602869335		action:p105-04 budget:budget-general etape:lfi exercice:2026 grandeur:cp mission:action-exterieure-de-l-etat programme:p105 unite:euro
+p033-t640	7	2	0		action:p105-04 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:action-exterieure-de-l-etat programme:p105 titre:t2 unite:euro
+p033-t640	7	3	0		action:p105-04 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:action-exterieure-de-l-etat programme:p105 titre:t3 unite:euro
+p033-t640	7	4	0		action:p105-04 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:action-exterieure-de-l-etat programme:p105 titre:t5 unite:euro
+p033-t640	7	5	590279223		action:p105-04 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:action-exterieure-de-l-etat programme:p105 titre:t6 unite:euro
+p033-t640	7	6	590279223		action:p105-04 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:action-exterieure-de-l-etat programme:p105 unite:euro
+p033-t640	8	2	82465495		action:p105-05 budget:budget-general etape:lfi exercice:2026 grandeur:cp mission:action-exterieure-de-l-etat programme:p105 titre:t2 unite:euro
+p033-t640	8	3	5552072		action:p105-05 budget:budget-general etape:lfi exercice:2026 grandeur:cp mission:action-exterieure-de-l-etat programme:p105 titre:t3 unite:euro
+p033-t640	8	4	0		action:p105-05 budget:budget-general etape:lfi exercice:2026 grandeur:cp mission:action-exterieure-de-l-etat programme:p105 titre:t5 unite:euro
+p033-t640	8	5	30077123		action:p105-05 budget:budget-general etape:lfi exercice:2026 grandeur:cp mission:action-exterieure-de-l-etat programme:p105 titre:t6 unite:euro
+p033-t640	8	6	118094690		action:p105-05 budget:budget-general etape:lfi exercice:2026 grandeur:cp mission:action-exterieure-de-l-etat programme:p105 unite:euro
+p033-t640	9	2	69741084		action:p105-05 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:action-exterieure-de-l-etat programme:p105 titre:t2 unite:euro
+p033-t640	9	3	5552072		action:p105-05 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:action-exterieure-de-l-etat programme:p105 titre:t3 unite:euro
+p033-t640	9	4	0		action:p105-05 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:action-exterieure-de-l-etat programme:p105 titre:t5 unite:euro
+p033-t640	9	5	30077123		action:p105-05 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:action-exterieure-de-l-etat programme:p105 titre:t6 unite:euro
+p033-t640	9	6	105370279		action:p105-05 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:action-exterieure-de-l-etat programme:p105 unite:euro
+p033-t640	10	2	160080079		action:p105-06 budget:budget-general etape:lfi exercice:2026 grandeur:cp mission:action-exterieure-de-l-etat programme:p105 titre:t2 unite:euro
+p033-t640	10	3	132763115		action:p105-06 budget:budget-general etape:lfi exercice:2026 grandeur:cp mission:action-exterieure-de-l-etat programme:p105 titre:t3 unite:euro
+p033-t640	10	4	15856235		action:p105-06 budget:budget-general etape:lfi exercice:2026 grandeur:cp mission:action-exterieure-de-l-etat programme:p105 titre:t5 unite:euro
+p033-t640	10	5	0		action:p105-06 budget:budget-general etape:lfi exercice:2026 grandeur:cp mission:action-exterieure-de-l-etat programme:p105 titre:t6 unite:euro
+p033-t640	10	6	308699429		action:p105-06 budget:budget-general etape:lfi exercice:2026 grandeur:cp mission:action-exterieure-de-l-etat programme:p105 unite:euro
+p033-t640	11	2	195023444		action:p105-06 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:action-exterieure-de-l-etat programme:p105 titre:t2 unite:euro
+p033-t640	11	3	139516687		action:p105-06 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:action-exterieure-de-l-etat programme:p105 titre:t3 unite:euro
+p033-t640	11	4	15502663		action:p105-06 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:action-exterieure-de-l-etat programme:p105 titre:t5 unite:euro
+p033-t640	11	5	0		action:p105-06 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:action-exterieure-de-l-etat programme:p105 titre:t6 unite:euro
+p033-t640	11	6	350042794		action:p105-06 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:action-exterieure-de-l-etat programme:p105 unite:euro
+p033-t640	12	2	494792971		action:p105-07 budget:budget-general etape:lfi exercice:2026 grandeur:cp mission:action-exterieure-de-l-etat programme:p105 titre:t2 unite:euro
+p033-t640	12	3	214006363		action:p105-07 budget:budget-general etape:lfi exercice:2026 grandeur:cp mission:action-exterieure-de-l-etat programme:p105 titre:t3 unite:euro
+p033-t640	12	4	75115281		action:p105-07 budget:budget-general etape:lfi exercice:2026 grandeur:cp mission:action-exterieure-de-l-etat programme:p105 titre:t5 unite:euro
+p033-t640	12	5	0		action:p105-07 budget:budget-general etape:lfi exercice:2026 grandeur:cp mission:action-exterieure-de-l-etat programme:p105 titre:t6 unite:euro
+p033-t640	12	6	783914615		action:p105-07 budget:budget-general etape:lfi exercice:2026 grandeur:cp mission:action-exterieure-de-l-etat programme:p105 unite:euro
+p033-t640	13	2	417817524		action:p105-07 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:action-exterieure-de-l-etat programme:p105 titre:t2 unite:euro
+p033-t640	13	3	217306363		action:p105-07 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:action-exterieure-de-l-etat programme:p105 titre:t3 unite:euro
+p033-t640	13	4	88411332		action:p105-07 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:action-exterieure-de-l-etat programme:p105 titre:t5 unite:euro
+p033-t640	13	5	0		action:p105-07 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:action-exterieure-de-l-etat programme:p105 titre:t6 unite:euro
+p033-t640	13	6	723535219		action:p105-07 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:action-exterieure-de-l-etat programme:p105 unite:euro
+p033-t640	14	2	178790737		action:p105-08 budget:budget-general etape:lfi exercice:2026 grandeur:cp mission:action-exterieure-de-l-etat programme:p105 titre:t2 unite:euro
+p033-t640	14	3	0		action:p105-08 budget:budget-general etape:lfi exercice:2026 grandeur:cp mission:action-exterieure-de-l-etat programme:p105 titre:t3 unite:euro
+p033-t640	14	4	0		action:p105-08 budget:budget-general etape:lfi exercice:2026 grandeur:cp mission:action-exterieure-de-l-etat programme:p105 titre:t5 unite:euro
+p033-t640	14	5	0		action:p105-08 budget:budget-general etape:lfi exercice:2026 grandeur:cp mission:action-exterieure-de-l-etat programme:p105 titre:t6 unite:euro
+p033-t640	14	6	178790737		action:p105-08 budget:budget-general etape:lfi exercice:2026 grandeur:cp mission:action-exterieure-de-l-etat programme:p105 unite:euro
+p033-t640	15	2	167162952		action:p105-08 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:action-exterieure-de-l-etat programme:p105 titre:t2 unite:euro
+p033-t640	15	3	0		action:p105-08 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:action-exterieure-de-l-etat programme:p105 titre:t3 unite:euro
+p033-t640	15	4	0		action:p105-08 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:action-exterieure-de-l-etat programme:p105 titre:t5 unite:euro
+p033-t640	15	5	0		action:p105-08 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:action-exterieure-de-l-etat programme:p105 titre:t6 unite:euro
+p033-t640	15	6	167162952		action:p105-08 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:action-exterieure-de-l-etat programme:p105 unite:euro
+p033-t640	16	2	214133092		action:p105-09 budget:budget-general etape:lfi exercice:2026 grandeur:cp mission:action-exterieure-de-l-etat programme:p105 titre:t2 unite:euro
+p033-t640	16	3	0		action:p105-09 budget:budget-general etape:lfi exercice:2026 grandeur:cp mission:action-exterieure-de-l-etat programme:p105 titre:t3 unite:euro
+p033-t640	16	4	0		action:p105-09 budget:budget-general etape:lfi exercice:2026 grandeur:cp mission:action-exterieure-de-l-etat programme:p105 titre:t5 unite:euro
+p033-t640	16	5	0		action:p105-09 budget:budget-general etape:lfi exercice:2026 grandeur:cp mission:action-exterieure-de-l-etat programme:p105 titre:t6 unite:euro
+p033-t640	16	6	214133092		action:p105-09 budget:budget-general etape:lfi exercice:2026 grandeur:cp mission:action-exterieure-de-l-etat programme:p105 unite:euro
+p033-t640	17	2	222883936		action:p105-09 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:action-exterieure-de-l-etat programme:p105 titre:t2 unite:euro
+p033-t640	17	3	0		action:p105-09 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:action-exterieure-de-l-etat programme:p105 titre:t3 unite:euro
+p033-t640	17	4	0		action:p105-09 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:action-exterieure-de-l-etat programme:p105 titre:t5 unite:euro
+p033-t640	17	5	0		action:p105-09 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:action-exterieure-de-l-etat programme:p105 titre:t6 unite:euro
+p033-t640	17	6	222883936		action:p105-09 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:action-exterieure-de-l-etat programme:p105 unite:euro
+p033-t640	18	2	66526786		action:p105-10 budget:budget-general etape:lfi exercice:2026 grandeur:cp mission:action-exterieure-de-l-etat programme:p105 titre:t2 unite:euro
+p033-t640	18	3	0		action:p105-10 budget:budget-general etape:lfi exercice:2026 grandeur:cp mission:action-exterieure-de-l-etat programme:p105 titre:t3 unite:euro
+p033-t640	18	4	0		action:p105-10 budget:budget-general etape:lfi exercice:2026 grandeur:cp mission:action-exterieure-de-l-etat programme:p105 titre:t5 unite:euro
+p033-t640	18	5	0		action:p105-10 budget:budget-general etape:lfi exercice:2026 grandeur:cp mission:action-exterieure-de-l-etat programme:p105 titre:t6 unite:euro
+p033-t640	18	6	66526786		action:p105-10 budget:budget-general etape:lfi exercice:2026 grandeur:cp mission:action-exterieure-de-l-etat programme:p105 unite:euro
+p033-t640	19	2	69651231		action:p105-10 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:action-exterieure-de-l-etat programme:p105 titre:t2 unite:euro
+p033-t640	19	3	0		action:p105-10 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:action-exterieure-de-l-etat programme:p105 titre:t3 unite:euro
+p033-t640	19	4	0		action:p105-10 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:action-exterieure-de-l-etat programme:p105 titre:t5 unite:euro
+p033-t640	19	5	0		action:p105-10 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:action-exterieure-de-l-etat programme:p105 titre:t6 unite:euro
+p033-t640	19	6	69651231		action:p105-10 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:action-exterieure-de-l-etat programme:p105 unite:euro
+p033-t640	20	2	0		action:p105-12 budget:budget-general etape:lfi exercice:2026 grandeur:cp mission:action-exterieure-de-l-etat programme:p105 titre:t2 unite:euro
+p033-t640	20	3	20000000		action:p105-12 budget:budget-general etape:lfi exercice:2026 grandeur:cp mission:action-exterieure-de-l-etat programme:p105 titre:t3 unite:euro
+p033-t640	20	4	0		action:p105-12 budget:budget-general etape:lfi exercice:2026 grandeur:cp mission:action-exterieure-de-l-etat programme:p105 titre:t5 unite:euro
+p033-t640	20	5	0		action:p105-12 budget:budget-general etape:lfi exercice:2026 grandeur:cp mission:action-exterieure-de-l-etat programme:p105 titre:t6 unite:euro
+p033-t640	20	6	20000000		action:p105-12 budget:budget-general etape:lfi exercice:2026 grandeur:cp mission:action-exterieure-de-l-etat programme:p105 unite:euro
+p033-t640	21	2	0		action:p105-12 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:action-exterieure-de-l-etat programme:p105 titre:t2 unite:euro
+p033-t640	21	3	0		action:p105-12 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:action-exterieure-de-l-etat programme:p105 titre:t3 unite:euro
+p033-t640	21	4	0		action:p105-12 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:action-exterieure-de-l-etat programme:p105 titre:t5 unite:euro
+p033-t640	21	5	0		action:p105-12 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:action-exterieure-de-l-etat programme:p105 titre:t6 unite:euro
+p033-t640	21	6	0		action:p105-12 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:action-exterieure-de-l-etat programme:p105 unite:euro
+p033-t640	22	2	1385974708		budget:budget-general etape:lfi exercice:2026 grandeur:cp mission:action-exterieure-de-l-etat programme:p105 titre:t2 unite:euro
+p033-t640	22	3	416807215		budget:budget-general etape:lfi exercice:2026 grandeur:cp mission:action-exterieure-de-l-etat programme:p105 titre:t3 unite:euro
+p033-t640	22	4	90971516		budget:budget-general etape:lfi exercice:2026 grandeur:cp mission:action-exterieure-de-l-etat programme:p105 titre:t5 unite:euro
+p033-t640	22	5	796414989		budget:budget-general etape:lfi exercice:2026 grandeur:cp mission:action-exterieure-de-l-etat programme:p105 titre:t6 unite:euro
+p033-t640	22	6	2690168428		budget:budget-general etape:lfi exercice:2026 grandeur:cp mission:action-exterieure-de-l-etat programme:p105 unite:euro
+p033-t640	23	2	1393024599		budget:budget-general etape:plf exercice:2027 grandeur:cp mission:action-exterieure-de-l-etat programme:p105 titre:t2 unite:euro
+p033-t640	23	3	404801530		budget:budget-general etape:plf exercice:2027 grandeur:cp mission:action-exterieure-de-l-etat programme:p105 titre:t3 unite:euro
+p033-t640	23	4	103913995		budget:budget-general etape:plf exercice:2027 grandeur:cp mission:action-exterieure-de-l-etat programme:p105 titre:t5 unite:euro
+p033-t640	23	5	789829333		budget:budget-general etape:plf exercice:2027 grandeur:cp mission:action-exterieure-de-l-etat programme:p105 titre:t6 unite:euro
+p033-t640	23	6	2691569457		budget:budget-general etape:plf exercice:2027 grandeur:cp mission:action-exterieure-de-l-etat programme:p105 unite:euro
+p037-t254	0	1	139302460		action:p105-01 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:action-exterieure-de-l-etat programme:p105 titre:t2 unite:euro
+p037-t254	0	2	47624976		action:p105-01 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:action-exterieure-de-l-etat programme:p105 titre:hors-t2 unite:euro
+p037-t254	0	3	186927436		action:p105-01 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:action-exterieure-de-l-etat programme:p105 unite:euro
+p037-t254	0	4	139302460		action:p105-01 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:action-exterieure-de-l-etat programme:p105 titre:t2 unite:euro
+p037-t254	0	5	47624976		action:p105-01 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:action-exterieure-de-l-etat programme:p105 titre:hors-t2 unite:euro
+p037-t254	0	6	186927436		action:p105-01 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:action-exterieure-de-l-etat programme:p105 unite:euro
+p037-t254	1	1	13930246		action:p105-02 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:action-exterieure-de-l-etat programme:p105 titre:t2 unite:euro
+p037-t254	1	2	164274419		action:p105-02 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:action-exterieure-de-l-etat programme:p105 titre:hors-t2 unite:euro
+p037-t254	1	3	178204665		action:p105-02 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:action-exterieure-de-l-etat programme:p105 unite:euro
+p037-t254	1	4	13930246		action:p105-02 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:action-exterieure-de-l-etat programme:p105 titre:t2 unite:euro
+p037-t254	1	5	164274419		action:p105-02 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:action-exterieure-de-l-etat programme:p105 titre:hors-t2 unite:euro
+p037-t254	1	6	178204665		action:p105-02 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:action-exterieure-de-l-etat programme:p105 unite:euro
+p037-t254	2	1	97511722		action:p105-03 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:action-exterieure-de-l-etat programme:p105 titre:t2 unite:euro
+p037-t254	2	2	0		action:p105-03 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:action-exterieure-de-l-etat programme:p105 titre:hors-t2 unite:euro
+p037-t254	2	3	97511722		action:p105-03 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:action-exterieure-de-l-etat programme:p105 unite:euro
+p037-t254	2	4	97511722		action:p105-03 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:action-exterieure-de-l-etat programme:p105 titre:t2 unite:euro
+p037-t254	2	5	0		action:p105-03 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:action-exterieure-de-l-etat programme:p105 titre:hors-t2 unite:euro
+p037-t254	2	6	97511722		action:p105-03 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:action-exterieure-de-l-etat programme:p105 unite:euro
+p037-t254	3	1	0		action:p105-04 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:action-exterieure-de-l-etat programme:p105 titre:t2 unite:euro
+p037-t254	3	2	590279223		action:p105-04 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:action-exterieure-de-l-etat programme:p105 titre:hors-t2 unite:euro
+p037-t254	3	3	590279223		action:p105-04 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:action-exterieure-de-l-etat programme:p105 unite:euro
+p037-t254	3	4	0		action:p105-04 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:action-exterieure-de-l-etat programme:p105 titre:t2 unite:euro
+p037-t254	3	5	590279223		action:p105-04 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:action-exterieure-de-l-etat programme:p105 titre:hors-t2 unite:euro
+p037-t254	3	6	590279223		action:p105-04 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:action-exterieure-de-l-etat programme:p105 unite:euro
+p037-t254	4	1	69741084		action:p105-05 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:action-exterieure-de-l-etat programme:p105 titre:t2 unite:euro
+p037-t254	4	2	35629195		action:p105-05 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:action-exterieure-de-l-etat programme:p105 titre:hors-t2 unite:euro
+p037-t254	4	3	105370279		action:p105-05 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:action-exterieure-de-l-etat programme:p105 unite:euro
+p037-t254	4	4	69741084		action:p105-05 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:action-exterieure-de-l-etat programme:p105 titre:t2 unite:euro
+p037-t254	4	5	35629195		action:p105-05 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:action-exterieure-de-l-etat programme:p105 titre:hors-t2 unite:euro
+p037-t254	4	6	105370279		action:p105-05 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:action-exterieure-de-l-etat programme:p105 unite:euro
+p037-t254	5	1	195023444		action:p105-06 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:action-exterieure-de-l-etat programme:p105 titre:t2 unite:euro
+p037-t254	5	2	146680959		action:p105-06 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:action-exterieure-de-l-etat programme:p105 titre:hors-t2 unite:euro
+p037-t254	5	3	341704403		action:p105-06 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:action-exterieure-de-l-etat programme:p105 unite:euro
+p037-t254	5	4	195023444		action:p105-06 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:action-exterieure-de-l-etat programme:p105 titre:t2 unite:euro
+p037-t254	5	5	155019350		action:p105-06 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:action-exterieure-de-l-etat programme:p105 titre:hors-t2 unite:euro
+p037-t254	5	6	350042794		action:p105-06 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:action-exterieure-de-l-etat programme:p105 unite:euro
+p037-t254	6	1	417817524		action:p105-07 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:action-exterieure-de-l-etat programme:p105 titre:t2 unite:euro
+p037-t254	6	2	304295705		action:p105-07 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:action-exterieure-de-l-etat programme:p105 titre:hors-t2 unite:euro
+p037-t254	6	3	722113229		action:p105-07 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:action-exterieure-de-l-etat programme:p105 unite:euro
+p037-t254	6	4	417817524		action:p105-07 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:action-exterieure-de-l-etat programme:p105 titre:t2 unite:euro
+p037-t254	6	5	305717695		action:p105-07 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:action-exterieure-de-l-etat programme:p105 titre:hors-t2 unite:euro
+p037-t254	6	6	723535219		action:p105-07 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:action-exterieure-de-l-etat programme:p105 unite:euro
+p037-t254	7	1	167162952		action:p105-08 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:action-exterieure-de-l-etat programme:p105 titre:t2 unite:euro
+p037-t254	7	2	0		action:p105-08 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:action-exterieure-de-l-etat programme:p105 titre:hors-t2 unite:euro
+p037-t254	7	3	167162952		action:p105-08 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:action-exterieure-de-l-etat programme:p105 unite:euro
+p037-t254	7	4	167162952		action:p105-08 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:action-exterieure-de-l-etat programme:p105 titre:t2 unite:euro
+p037-t254	7	5	0		action:p105-08 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:action-exterieure-de-l-etat programme:p105 titre:hors-t2 unite:euro
+p037-t254	7	6	167162952		action:p105-08 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:action-exterieure-de-l-etat programme:p105 unite:euro
+p037-t254	8	1	222883936		action:p105-09 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:action-exterieure-de-l-etat programme:p105 titre:t2 unite:euro
+p037-t254	8	2	0		action:p105-09 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:action-exterieure-de-l-etat programme:p105 titre:hors-t2 unite:euro
+p037-t254	8	3	222883936		action:p105-09 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:action-exterieure-de-l-etat programme:p105 unite:euro
+p037-t254	8	4	222883936		action:p105-09 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:action-exterieure-de-l-etat programme:p105 titre:t2 unite:euro
+p037-t254	8	5	0		action:p105-09 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:action-exterieure-de-l-etat programme:p105 titre:hors-t2 unite:euro
+p037-t254	8	6	222883936		action:p105-09 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:action-exterieure-de-l-etat programme:p105 unite:euro
+p037-t254	9	1	69651231		action:p105-10 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:action-exterieure-de-l-etat programme:p105 titre:t2 unite:euro
+p037-t254	9	2	0		action:p105-10 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:action-exterieure-de-l-etat programme:p105 titre:hors-t2 unite:euro
+p037-t254	9	3	69651231		action:p105-10 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:action-exterieure-de-l-etat programme:p105 unite:euro
+p037-t254	9	4	69651231		action:p105-10 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:action-exterieure-de-l-etat programme:p105 titre:t2 unite:euro
+p037-t254	9	5	0		action:p105-10 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:action-exterieure-de-l-etat programme:p105 titre:hors-t2 unite:euro
+p037-t254	9	6	69651231		action:p105-10 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:action-exterieure-de-l-etat programme:p105 unite:euro
+p037-t254	10	1	1393024599		budget:budget-general etape:plf exercice:2027 grandeur:ae mission:action-exterieure-de-l-etat programme:p105 titre:t2 unite:euro
+p037-t254	10	2	1288784477		budget:budget-general etape:plf exercice:2027 grandeur:ae mission:action-exterieure-de-l-etat programme:p105 titre:hors-t2 unite:euro
+p037-t254	10	3	2681809076		budget:budget-general etape:plf exercice:2027 grandeur:ae mission:action-exterieure-de-l-etat programme:p105 unite:euro
+p037-t254	10	4	1393024599		budget:budget-general etape:plf exercice:2027 grandeur:cp mission:action-exterieure-de-l-etat programme:p105 titre:t2 unite:euro
+p037-t254	10	5	1298544858		budget:budget-general etape:plf exercice:2027 grandeur:cp mission:action-exterieure-de-l-etat programme:p105 titre:hors-t2 unite:euro
+p037-t254	10	6	2691569457		budget:budget-general etape:plf exercice:2027 grandeur:cp mission:action-exterieure-de-l-etat programme:p105 unite:euro
+p091-t266	0	2	47212935		action:p185-08 budget:budget-general etape:lfi exercice:2026 grandeur:ae mission:action-exterieure-de-l-etat programme:p185 titre:t3 unite:euro
+p091-t266	0	3	56233021		action:p185-08 budget:budget-general etape:lfi exercice:2026 grandeur:ae mission:action-exterieure-de-l-etat programme:p185 titre:t6 unite:euro
+p091-t266	0	4	103445956		action:p185-08 budget:budget-general etape:lfi exercice:2026 grandeur:ae mission:action-exterieure-de-l-etat programme:p185 unite:euro
+p091-t266	1	2	46712935		action:p185-08 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:action-exterieure-de-l-etat programme:p185 titre:t3 unite:euro
+p091-t266	1	3	51013007		action:p185-08 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:action-exterieure-de-l-etat programme:p185 titre:t6 unite:euro
+p091-t266	1	4	97725942		action:p185-08 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:action-exterieure-de-l-etat programme:p185 unite:euro
+p091-t266	2	2	0		action:p185-09 budget:budget-general etape:lfi exercice:2026 grandeur:ae mission:action-exterieure-de-l-etat programme:p185 titre:t3 unite:euro
+p091-t266	2	3	56272657		action:p185-09 budget:budget-general etape:lfi exercice:2026 grandeur:ae mission:action-exterieure-de-l-etat programme:p185 titre:t6 unite:euro
+p091-t266	2	4	56272657		action:p185-09 budget:budget-general etape:lfi exercice:2026 grandeur:ae mission:action-exterieure-de-l-etat programme:p185 unite:euro
+p091-t266	3	2	0		action:p185-09 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:action-exterieure-de-l-etat programme:p185 titre:t3 unite:euro
+p091-t266	3	3	57272657		action:p185-09 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:action-exterieure-de-l-etat programme:p185 titre:t6 unite:euro
+p091-t266	3	4	57272657		action:p185-09 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:action-exterieure-de-l-etat programme:p185 unite:euro
+p091-t266	4	2	427542722		action:p185-10 budget:budget-general etape:lfi exercice:2026 grandeur:ae mission:action-exterieure-de-l-etat programme:p185 titre:t3 unite:euro
+p091-t266	4	3	0		action:p185-10 budget:budget-general etape:lfi exercice:2026 grandeur:ae mission:action-exterieure-de-l-etat programme:p185 titre:t6 unite:euro
+p091-t266	4	4	427542722		action:p185-10 budget:budget-general etape:lfi exercice:2026 grandeur:ae mission:action-exterieure-de-l-etat programme:p185 unite:euro
+p091-t266	5	2	427542722		action:p185-10 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:action-exterieure-de-l-etat programme:p185 titre:t3 unite:euro
+p091-t266	5	3	0		action:p185-10 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:action-exterieure-de-l-etat programme:p185 titre:t6 unite:euro
+p091-t266	5	4	427542722		action:p185-10 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:action-exterieure-de-l-etat programme:p185 unite:euro
+p091-t266	6	2	764885		action:p185-11 budget:budget-general etape:lfi exercice:2026 grandeur:ae mission:action-exterieure-de-l-etat programme:p185 titre:t3 unite:euro
+p091-t266	6	3	23300000		action:p185-11 budget:budget-general etape:lfi exercice:2026 grandeur:ae mission:action-exterieure-de-l-etat programme:p185 titre:t6 unite:euro
+p091-t266	6	4	24064885		action:p185-11 budget:budget-general etape:lfi exercice:2026 grandeur:ae mission:action-exterieure-de-l-etat programme:p185 unite:euro
+p091-t266	7	2	2379070		action:p185-11 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:action-exterieure-de-l-etat programme:p185 titre:t3 unite:euro
+p091-t266	7	3	21205829		action:p185-11 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:action-exterieure-de-l-etat programme:p185 titre:t6 unite:euro
+p091-t266	7	4	23584899		action:p185-11 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:action-exterieure-de-l-etat programme:p185 unite:euro
+p091-t266	8	2	475520542		budget:budget-general etape:lfi exercice:2026 grandeur:ae mission:action-exterieure-de-l-etat programme:p185 titre:t3 unite:euro
+p091-t266	8	3	135805678		budget:budget-general etape:lfi exercice:2026 grandeur:ae mission:action-exterieure-de-l-etat programme:p185 titre:t6 unite:euro
+p091-t266	8	4	611326220		budget:budget-general etape:lfi exercice:2026 grandeur:ae mission:action-exterieure-de-l-etat programme:p185 unite:euro
+p091-t266	9	2	476634727		budget:budget-general etape:plf exercice:2027 grandeur:ae mission:action-exterieure-de-l-etat programme:p185 titre:t3 unite:euro
+p091-t266	9	3	129491493		budget:budget-general etape:plf exercice:2027 grandeur:ae mission:action-exterieure-de-l-etat programme:p185 titre:t6 unite:euro
+p091-t266	9	4	606126220		budget:budget-general etape:plf exercice:2027 grandeur:ae mission:action-exterieure-de-l-etat programme:p185 unite:euro
+p091-t463	0	2	47212935		action:p185-08 budget:budget-general etape:lfi exercice:2026 grandeur:cp mission:action-exterieure-de-l-etat programme:p185 titre:t3 unite:euro
+p091-t463	0	3	56233021		action:p185-08 budget:budget-general etape:lfi exercice:2026 grandeur:cp mission:action-exterieure-de-l-etat programme:p185 titre:t6 unite:euro
+p091-t463	0	4	103445956		action:p185-08 budget:budget-general etape:lfi exercice:2026 grandeur:cp mission:action-exterieure-de-l-etat programme:p185 unite:euro
+p091-t463	1	2	46712935		action:p185-08 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:action-exterieure-de-l-etat programme:p185 titre:t3 unite:euro
+p091-t463	1	3	51013007		action:p185-08 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:action-exterieure-de-l-etat programme:p185 titre:t6 unite:euro
+p091-t463	1	4	97725942		action:p185-08 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:action-exterieure-de-l-etat programme:p185 unite:euro
+p091-t463	2	2	0		action:p185-09 budget:budget-general etape:lfi exercice:2026 grandeur:cp mission:action-exterieure-de-l-etat programme:p185 titre:t3 unite:euro
+p091-t463	2	3	56272657		action:p185-09 budget:budget-general etape:lfi exercice:2026 grandeur:cp mission:action-exterieure-de-l-etat programme:p185 titre:t6 unite:euro
+p091-t463	2	4	56272657		action:p185-09 budget:budget-general etape:lfi exercice:2026 grandeur:cp mission:action-exterieure-de-l-etat programme:p185 unite:euro
+p091-t463	3	2	0		action:p185-09 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:action-exterieure-de-l-etat programme:p185 titre:t3 unite:euro
+p091-t463	3	3	57272657		action:p185-09 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:action-exterieure-de-l-etat programme:p185 titre:t6 unite:euro
+p091-t463	3	4	57272657		action:p185-09 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:action-exterieure-de-l-etat programme:p185 unite:euro
+p091-t463	4	2	427542722		action:p185-10 budget:budget-general etape:lfi exercice:2026 grandeur:cp mission:action-exterieure-de-l-etat programme:p185 titre:t3 unite:euro
+p091-t463	4	3	0		action:p185-10 budget:budget-general etape:lfi exercice:2026 grandeur:cp mission:action-exterieure-de-l-etat programme:p185 titre:t6 unite:euro
+p091-t463	4	4	427542722		action:p185-10 budget:budget-general etape:lfi exercice:2026 grandeur:cp mission:action-exterieure-de-l-etat programme:p185 unite:euro
+p091-t463	5	2	427542722		action:p185-10 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:action-exterieure-de-l-etat programme:p185 titre:t3 unite:euro
+p091-t463	5	3	0		action:p185-10 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:action-exterieure-de-l-etat programme:p185 titre:t6 unite:euro
+p091-t463	5	4	427542722		action:p185-10 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:action-exterieure-de-l-etat programme:p185 unite:euro
+p091-t463	6	2	764885		action:p185-11 budget:budget-general etape:lfi exercice:2026 grandeur:cp mission:action-exterieure-de-l-etat programme:p185 titre:t3 unite:euro
+p091-t463	6	3	23300000		action:p185-11 budget:budget-general etape:lfi exercice:2026 grandeur:cp mission:action-exterieure-de-l-etat programme:p185 titre:t6 unite:euro
+p091-t463	6	4	24064885		action:p185-11 budget:budget-general etape:lfi exercice:2026 grandeur:cp mission:action-exterieure-de-l-etat programme:p185 unite:euro
+p091-t463	7	2	2379070		action:p185-11 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:action-exterieure-de-l-etat programme:p185 titre:t3 unite:euro
+p091-t463	7	3	21205829		action:p185-11 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:action-exterieure-de-l-etat programme:p185 titre:t6 unite:euro
+p091-t463	7	4	23584899		action:p185-11 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:action-exterieure-de-l-etat programme:p185 unite:euro
+p091-t463	8	2	475520542		budget:budget-general etape:lfi exercice:2026 grandeur:cp mission:action-exterieure-de-l-etat programme:p185 titre:t3 unite:euro
+p091-t463	8	3	135805678		budget:budget-general etape:lfi exercice:2026 grandeur:cp mission:action-exterieure-de-l-etat programme:p185 titre:t6 unite:euro
+p091-t463	8	4	611326220		budget:budget-general etape:lfi exercice:2026 grandeur:cp mission:action-exterieure-de-l-etat programme:p185 unite:euro
+p091-t463	9	2	476634727		budget:budget-general etape:plf exercice:2027 grandeur:cp mission:action-exterieure-de-l-etat programme:p185 titre:t3 unite:euro
+p091-t463	9	3	129491493		budget:budget-general etape:plf exercice:2027 grandeur:cp mission:action-exterieure-de-l-etat programme:p185 titre:t6 unite:euro
+p091-t463	9	4	606126220		budget:budget-general etape:plf exercice:2027 grandeur:cp mission:action-exterieure-de-l-etat programme:p185 unite:euro
+p093-t254	0	1	0		action:p185-08 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:action-exterieure-de-l-etat programme:p185 titre:t2 unite:euro
+p093-t254	0	2	97725942		action:p185-08 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:action-exterieure-de-l-etat programme:p185 titre:hors-t2 unite:euro
+p093-t254	0	3	97725942		action:p185-08 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:action-exterieure-de-l-etat programme:p185 unite:euro
+p093-t254	0	4	0		action:p185-08 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:action-exterieure-de-l-etat programme:p185 titre:t2 unite:euro
+p093-t254	0	5	97725942		action:p185-08 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:action-exterieure-de-l-etat programme:p185 titre:hors-t2 unite:euro
+p093-t254	0	6	97725942		action:p185-08 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:action-exterieure-de-l-etat programme:p185 unite:euro
+p093-t254	1	1	0		action:p185-09 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:action-exterieure-de-l-etat programme:p185 titre:t2 unite:euro
+p093-t254	1	2	57272657		action:p185-09 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:action-exterieure-de-l-etat programme:p185 titre:hors-t2 unite:euro
+p093-t254	1	3	57272657		action:p185-09 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:action-exterieure-de-l-etat programme:p185 unite:euro
+p093-t254	1	4	0		action:p185-09 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:action-exterieure-de-l-etat programme:p185 titre:t2 unite:euro
+p093-t254	1	5	57272657		action:p185-09 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:action-exterieure-de-l-etat programme:p185 titre:hors-t2 unite:euro
+p093-t254	1	6	57272657		action:p185-09 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:action-exterieure-de-l-etat programme:p185 unite:euro
+p093-t254	2	1	0		action:p185-10 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:action-exterieure-de-l-etat programme:p185 titre:t2 unite:euro
+p093-t254	2	2	427542722		action:p185-10 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:action-exterieure-de-l-etat programme:p185 titre:hors-t2 unite:euro
+p093-t254	2	3	427542722		action:p185-10 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:action-exterieure-de-l-etat programme:p185 unite:euro
+p093-t254	2	4	0		action:p185-10 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:action-exterieure-de-l-etat programme:p185 titre:t2 unite:euro
+p093-t254	2	5	427542722		action:p185-10 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:action-exterieure-de-l-etat programme:p185 titre:hors-t2 unite:euro
+p093-t254	2	6	427542722		action:p185-10 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:action-exterieure-de-l-etat programme:p185 unite:euro
+p093-t254	3	1	0		action:p185-11 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:action-exterieure-de-l-etat programme:p185 titre:t2 unite:euro
+p093-t254	3	2	23584899		action:p185-11 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:action-exterieure-de-l-etat programme:p185 titre:hors-t2 unite:euro
+p093-t254	3	3	23584899		action:p185-11 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:action-exterieure-de-l-etat programme:p185 unite:euro
+p093-t254	3	4	0		action:p185-11 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:action-exterieure-de-l-etat programme:p185 titre:t2 unite:euro
+p093-t254	3	5	23584899		action:p185-11 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:action-exterieure-de-l-etat programme:p185 titre:hors-t2 unite:euro
+p093-t254	3	6	23584899		action:p185-11 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:action-exterieure-de-l-etat programme:p185 unite:euro
+p093-t254	4	1	0		budget:budget-general etape:plf exercice:2027 grandeur:ae mission:action-exterieure-de-l-etat programme:p185 titre:t2 unite:euro
+p093-t254	4	2	606126220		budget:budget-general etape:plf exercice:2027 grandeur:ae mission:action-exterieure-de-l-etat programme:p185 titre:hors-t2 unite:euro
+p093-t254	4	3	606126220		budget:budget-general etape:plf exercice:2027 grandeur:ae mission:action-exterieure-de-l-etat programme:p185 unite:euro
+p093-t254	4	4	0		budget:budget-general etape:plf exercice:2027 grandeur:cp mission:action-exterieure-de-l-etat programme:p185 titre:t2 unite:euro
+p093-t254	4	5	606126220		budget:budget-general etape:plf exercice:2027 grandeur:cp mission:action-exterieure-de-l-etat programme:p185 titre:hors-t2 unite:euro
+p093-t254	4	6	606126220		budget:budget-general etape:plf exercice:2027 grandeur:cp mission:action-exterieure-de-l-etat programme:p185 unite:euro
+p129-t266	0	2	24102357		action:p151-01 budget:budget-general etape:lfi exercice:2026 grandeur:ae mission:action-exterieure-de-l-etat programme:p151 titre:t3 unite:euro
+p129-t266	0	3	20080000		action:p151-01 budget:budget-general etape:lfi exercice:2026 grandeur:ae mission:action-exterieure-de-l-etat programme:p151 titre:t6 unite:euro
+p129-t266	0	4	44182357		action:p151-01 budget:budget-general etape:lfi exercice:2026 grandeur:ae mission:action-exterieure-de-l-etat programme:p151 unite:euro
+p129-t266	1	2	38089000		action:p151-01 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:action-exterieure-de-l-etat programme:p151 titre:t3 unite:euro
+p129-t266	1	3	20040000		action:p151-01 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:action-exterieure-de-l-etat programme:p151 titre:t6 unite:euro
+p129-t266	1	4	58129000		action:p151-01 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:action-exterieure-de-l-etat programme:p151 unite:euro
+p129-t266	2	2	0		action:p151-02 budget:budget-general etape:lfi exercice:2026 grandeur:ae mission:action-exterieure-de-l-etat programme:p151 titre:t3 unite:euro
+p129-t266	2	3	106144620		action:p151-02 budget:budget-general etape:lfi exercice:2026 grandeur:ae mission:action-exterieure-de-l-etat programme:p151 titre:t6 unite:euro
+p129-t266	2	4	106144620		action:p151-02 budget:budget-general etape:lfi exercice:2026 grandeur:ae mission:action-exterieure-de-l-etat programme:p151 unite:euro
+p129-t266	3	2	0		action:p151-02 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:action-exterieure-de-l-etat programme:p151 titre:t3 unite:euro
+p129-t266	3	3	106144620		action:p151-02 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:action-exterieure-de-l-etat programme:p151 titre:t6 unite:euro
+p129-t266	3	4	106144620		action:p151-02 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:action-exterieure-de-l-etat programme:p151 unite:euro
+p129-t266	4	2	2200000		action:p151-03 budget:budget-general etape:lfi exercice:2026 grandeur:ae mission:action-exterieure-de-l-etat programme:p151 titre:t3 unite:euro
+p129-t266	4	3	0		action:p151-03 budget:budget-general etape:lfi exercice:2026 grandeur:ae mission:action-exterieure-de-l-etat programme:p151 titre:t6 unite:euro
+p129-t266	4	4	2200000		action:p151-03 budget:budget-general etape:lfi exercice:2026 grandeur:ae mission:action-exterieure-de-l-etat programme:p151 unite:euro
+p129-t266	5	2	2200000		action:p151-03 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:action-exterieure-de-l-etat programme:p151 titre:t3 unite:euro
+p129-t266	5	3	0		action:p151-03 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:action-exterieure-de-l-etat programme:p151 titre:t6 unite:euro
+p129-t266	5	4	2200000		action:p151-03 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:action-exterieure-de-l-etat programme:p151 unite:euro
+p129-t266	6	2	26302357		budget:budget-general etape:lfi exercice:2026 grandeur:ae mission:action-exterieure-de-l-etat programme:p151 titre:t3 unite:euro
+p129-t266	6	3	126224620		budget:budget-general etape:lfi exercice:2026 grandeur:ae mission:action-exterieure-de-l-etat programme:p151 titre:t6 unite:euro
+p129-t266	6	4	152526977		budget:budget-general etape:lfi exercice:2026 grandeur:ae mission:action-exterieure-de-l-etat programme:p151 unite:euro
+p129-t266	7	2	40289000		budget:budget-general etape:plf exercice:2027 grandeur:ae mission:action-exterieure-de-l-etat programme:p151 titre:t3 unite:euro
+p129-t266	7	3	126184620		budget:budget-general etape:plf exercice:2027 grandeur:ae mission:action-exterieure-de-l-etat programme:p151 titre:t6 unite:euro
+p129-t266	7	4	166473620		budget:budget-general etape:plf exercice:2027 grandeur:ae mission:action-exterieure-de-l-etat programme:p151 unite:euro
+p129-t441	0	2	24506057		action:p151-01 budget:budget-general etape:lfi exercice:2026 grandeur:cp mission:action-exterieure-de-l-etat programme:p151 titre:t3 unite:euro
+p129-t441	0	3	20080000		action:p151-01 budget:budget-general etape:lfi exercice:2026 grandeur:cp mission:action-exterieure-de-l-etat programme:p151 titre:t6 unite:euro
+p129-t441	0	4	44586057		action:p151-01 budget:budget-general etape:lfi exercice:2026 grandeur:cp mission:action-exterieure-de-l-etat programme:p151 unite:euro
+p129-t441	1	2	38260000		action:p151-01 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:action-exterieure-de-l-etat programme:p151 titre:t3 unite:euro
+p129-t441	1	3	20080000		action:p151-01 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:action-exterieure-de-l-etat programme:p151 titre:t6 unite:euro
+p129-t441	1	4	58340000		action:p151-01 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:action-exterieure-de-l-etat programme:p151 unite:euro
+p129-t441	2	2	0		action:p151-02 budget:budget-general etape:lfi exercice:2026 grandeur:cp mission:action-exterieure-de-l-etat programme:p151 titre:t3 unite:euro
+p129-t441	2	3	106144620		action:p151-02 budget:budget-general etape:lfi exercice:2026 grandeur:cp mission:action-exterieure-de-l-etat programme:p151 titre:t6 unite:euro
+p129-t441	2	4	106144620		action:p151-02 budget:budget-general etape:lfi exercice:2026 grandeur:cp mission:action-exterieure-de-l-etat programme:p151 unite:euro
+p129-t441	3	2	0		action:p151-02 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:action-exterieure-de-l-etat programme:p151 titre:t3 unite:euro
+p129-t441	3	3	106144620		action:p151-02 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:action-exterieure-de-l-etat programme:p151 titre:t6 unite:euro
+p129-t441	3	4	106144620		action:p151-02 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:action-exterieure-de-l-etat programme:p151 unite:euro
+p129-t441	4	2	2200000		action:p151-03 budget:budget-general etape:lfi exercice:2026 grandeur:cp mission:action-exterieure-de-l-etat programme:p151 titre:t3 unite:euro
+p129-t441	4	3	0		action:p151-03 budget:budget-general etape:lfi exercice:2026 grandeur:cp mission:action-exterieure-de-l-etat programme:p151 titre:t6 unite:euro
+p129-t441	4	4	2200000		action:p151-03 budget:budget-general etape:lfi exercice:2026 grandeur:cp mission:action-exterieure-de-l-etat programme:p151 unite:euro
+p129-t441	5	2	2200000		action:p151-03 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:action-exterieure-de-l-etat programme:p151 titre:t3 unite:euro
+p129-t441	5	3	0		action:p151-03 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:action-exterieure-de-l-etat programme:p151 titre:t6 unite:euro
+p129-t441	5	4	2200000		action:p151-03 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:action-exterieure-de-l-etat programme:p151 unite:euro
+p129-t441	6	2	26706057		budget:budget-general etape:lfi exercice:2026 grandeur:cp mission:action-exterieure-de-l-etat programme:p151 titre:t3 unite:euro
+p129-t441	6	3	126224620		budget:budget-general etape:lfi exercice:2026 grandeur:cp mission:action-exterieure-de-l-etat programme:p151 titre:t6 unite:euro
+p129-t441	6	4	152930677		budget:budget-general etape:lfi exercice:2026 grandeur:cp mission:action-exterieure-de-l-etat programme:p151 unite:euro
+p129-t441	7	2	40460000		budget:budget-general etape:plf exercice:2027 grandeur:cp mission:action-exterieure-de-l-etat programme:p151 titre:t3 unite:euro
+p129-t441	7	3	126224620		budget:budget-general etape:plf exercice:2027 grandeur:cp mission:action-exterieure-de-l-etat programme:p151 titre:t6 unite:euro
+p129-t441	7	4	166684620		budget:budget-general etape:plf exercice:2027 grandeur:cp mission:action-exterieure-de-l-etat programme:p151 unite:euro
+p132-t254	0	1	0		action:p151-01 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:action-exterieure-de-l-etat programme:p151 titre:t2 unite:euro
+p132-t254	0	2	58129000		action:p151-01 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:action-exterieure-de-l-etat programme:p151 titre:hors-t2 unite:euro
+p132-t254	0	3	58129000		action:p151-01 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:action-exterieure-de-l-etat programme:p151 unite:euro
+p132-t254	0	4	0		action:p151-01 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:action-exterieure-de-l-etat programme:p151 titre:t2 unite:euro
+p132-t254	0	5	58340000		action:p151-01 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:action-exterieure-de-l-etat programme:p151 titre:hors-t2 unite:euro
+p132-t254	0	6	58340000		action:p151-01 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:action-exterieure-de-l-etat programme:p151 unite:euro
+p132-t254	1	1	0		action:p151-02 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:action-exterieure-de-l-etat programme:p151 titre:t2 unite:euro
+p132-t254	1	2	106144620		action:p151-02 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:action-exterieure-de-l-etat programme:p151 titre:hors-t2 unite:euro
+p132-t254	1	3	106144620		action:p151-02 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:action-exterieure-de-l-etat programme:p151 unite:euro
+p132-t254	1	4	0		action:p151-02 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:action-exterieure-de-l-etat programme:p151 titre:t2 unite:euro
+p132-t254	1	5	106144620		action:p151-02 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:action-exterieure-de-l-etat programme:p151 titre:hors-t2 unite:euro
+p132-t254	1	6	106144620		action:p151-02 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:action-exterieure-de-l-etat programme:p151 unite:euro
+p132-t254	2	1	0		action:p151-03 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:action-exterieure-de-l-etat programme:p151 titre:t2 unite:euro
+p132-t254	2	2	2200000		action:p151-03 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:action-exterieure-de-l-etat programme:p151 titre:hors-t2 unite:euro
+p132-t254	2	3	2200000		action:p151-03 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:action-exterieure-de-l-etat programme:p151 unite:euro
+p132-t254	2	4	0		action:p151-03 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:action-exterieure-de-l-etat programme:p151 titre:t2 unite:euro
+p132-t254	2	5	2200000		action:p151-03 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:action-exterieure-de-l-etat programme:p151 titre:hors-t2 unite:euro
+p132-t254	2	6	2200000		action:p151-03 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:action-exterieure-de-l-etat programme:p151 unite:euro
+p132-t254	3	1	0		budget:budget-general etape:plf exercice:2027 grandeur:ae mission:action-exterieure-de-l-etat programme:p151 titre:t2 unite:euro
+p132-t254	3	2	166473620		budget:budget-general etape:plf exercice:2027 grandeur:ae mission:action-exterieure-de-l-etat programme:p151 titre:hors-t2 unite:euro
+p132-t254	3	3	166473620		budget:budget-general etape:plf exercice:2027 grandeur:ae mission:action-exterieure-de-l-etat programme:p151 unite:euro
+p132-t254	3	4	0		budget:budget-general etape:plf exercice:2027 grandeur:cp mission:action-exterieure-de-l-etat programme:p151 titre:t2 unite:euro
+p132-t254	3	5	166684620		budget:budget-general etape:plf exercice:2027 grandeur:cp mission:action-exterieure-de-l-etat programme:p151 titre:hors-t2 unite:euro
+p132-t254	3	6	166684620		budget:budget-general etape:plf exercice:2027 grandeur:cp mission:action-exterieure-de-l-etat programme:p151 unite:euro

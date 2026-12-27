@@ -1,0 +1,215 @@
+tableau	rangee	colonne	valeur	facteur	tags
+p012-t262	0	2	344340107		budget:budget-general etape:lfi exercice:2026 grandeur:ae mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p751 unite:euro
+p012-t262	0	5	344340107		budget:budget-general etape:lfi exercice:2026 grandeur:cp mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p751 unite:euro
+p012-t262	1	2	303540107		budget:budget-general etape:plf exercice:2027 grandeur:ae mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p751 unite:euro
+p012-t262	1	5	303540107		budget:budget-general etape:plf exercice:2027 grandeur:cp mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p751 unite:euro
+p012-t262	2	2	204538214		action:p751-01 budget:budget-general etape:lfi exercice:2026 grandeur:ae mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p751 unite:euro
+p012-t262	2	5	204538214		action:p751-01 budget:budget-general etape:lfi exercice:2026 grandeur:cp mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p751 unite:euro
+p012-t262	3	2	203158214		action:p751-01 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p751 unite:euro
+p012-t262	3	5	203158214		action:p751-01 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p751 unite:euro
+p012-t262	4	2	98301893		action:p751-02 budget:budget-general etape:lfi exercice:2026 grandeur:ae mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p751 unite:euro
+p012-t262	4	5	98301893		action:p751-02 budget:budget-general etape:lfi exercice:2026 grandeur:cp mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p751 unite:euro
+p012-t262	5	2	57501893		action:p751-02 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p751 unite:euro
+p012-t262	5	5	57501893		action:p751-02 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p751 unite:euro
+p012-t262	6	2	3800000		action:p751-03 budget:budget-general etape:lfi exercice:2026 grandeur:ae mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p751 unite:euro
+p012-t262	6	5	3800000		action:p751-03 budget:budget-general etape:lfi exercice:2026 grandeur:cp mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p751 unite:euro
+p012-t262	7	2	3800000		action:p751-03 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p751 unite:euro
+p012-t262	7	5	3800000		action:p751-03 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p751 unite:euro
+p012-t262	8	2	37700000		action:p751-04 budget:budget-general etape:lfi exercice:2026 grandeur:ae mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p751 unite:euro
+p012-t262	8	5	37700000		action:p751-04 budget:budget-general etape:lfi exercice:2026 grandeur:cp mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p751 unite:euro
+p012-t262	9	2	39080000		action:p751-04 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p751 unite:euro
+p012-t262	9	5	39080000		action:p751-04 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p751 unite:euro
+p012-t262	10	2	26180665		budget:budget-general etape:lfi exercice:2026 grandeur:ae mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p753 unite:euro
+p012-t262	10	5	26180665		budget:budget-general etape:lfi exercice:2026 grandeur:cp mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p753 unite:euro
+p012-t262	11	2	26180665		budget:budget-general etape:plf exercice:2027 grandeur:ae mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p753 unite:euro
+p012-t262	11	5	26180665		budget:budget-general etape:plf exercice:2027 grandeur:cp mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p753 unite:euro
+p012-t262	12	2	26180665		action:p753-01 budget:budget-general etape:lfi exercice:2026 grandeur:ae mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p753 unite:euro
+p012-t262	12	5	26180665		action:p753-01 budget:budget-general etape:lfi exercice:2026 grandeur:cp mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p753 unite:euro
+p012-t262	13	2	26180665		action:p753-01 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p753 unite:euro
+p012-t262	13	5	26180665		action:p753-01 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p753 unite:euro
+p012-t262	14	2	806735047		budget:budget-general etape:lfi exercice:2026 grandeur:ae mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p754 unite:euro
+p012-t262	14	5	806735047		budget:budget-general etape:lfi exercice:2026 grandeur:cp mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p754 unite:euro
+p012-t262	15	2	836914974		budget:budget-general etape:plf exercice:2027 grandeur:ae mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p754 unite:euro
+p012-t262	15	5	836914974		budget:budget-general etape:plf exercice:2027 grandeur:cp mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p754 unite:euro
+p012-t262	16	2	806735047		action:p754-01 budget:budget-general etape:lfi exercice:2026 grandeur:ae mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p754 unite:euro
+p012-t262	16	5	806735047		action:p754-01 budget:budget-general etape:lfi exercice:2026 grandeur:cp mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p754 unite:euro
+p012-t262	17	2	836914974		action:p754-01 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p754 unite:euro
+p012-t262	17	5	836914974		action:p754-01 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p754 unite:euro
+p012-t262	18	2	751444288		budget:budget-general etape:lfi exercice:2026 grandeur:ae mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p755 unite:euro
+p012-t262	18	5	751444288		budget:budget-general etape:lfi exercice:2026 grandeur:cp mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p755 unite:euro
+p012-t262	19	2	778207619		budget:budget-general etape:plf exercice:2027 grandeur:ae mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p755 unite:euro
+p012-t262	19	5	778207619		budget:budget-general etape:plf exercice:2027 grandeur:cp mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p755 unite:euro
+p012-t262	20	2	751444288		action:p755-01 budget:budget-general etape:lfi exercice:2026 grandeur:ae mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p755 unite:euro
+p012-t262	20	5	751444288		action:p755-01 budget:budget-general etape:lfi exercice:2026 grandeur:cp mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p755 unite:euro
+p012-t262	21	2	778207619		action:p755-01 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p755 unite:euro
+p012-t262	21	5	778207619		action:p755-01 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p755 unite:euro
+p012-t262	22	2	1928700107		budget:budget-general etape:lfi exercice:2026 grandeur:ae mission:controle-de-la-circulation-et-du-stationnement-routiers unite:euro
+p012-t262	22	5	1928700107		budget:budget-general etape:lfi exercice:2026 grandeur:cp mission:controle-de-la-circulation-et-du-stationnement-routiers unite:euro
+p012-t262	23	2	1944843365		budget:budget-general etape:plf exercice:2027 grandeur:ae mission:controle-de-la-circulation-et-du-stationnement-routiers unite:euro
+p012-t262	23	5	1944843365		budget:budget-general etape:plf exercice:2027 grandeur:cp mission:controle-de-la-circulation-et-du-stationnement-routiers unite:euro
+p022-t267	0	2	158238214		action:p751-01 budget:budget-general etape:lfi exercice:2026 grandeur:ae mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p751 titre:t3 unite:euro
+p022-t267	0	3	46300000		action:p751-01 budget:budget-general etape:lfi exercice:2026 grandeur:ae mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p751 titre:t5 unite:euro
+p022-t267	0	4	204538214		action:p751-01 budget:budget-general etape:lfi exercice:2026 grandeur:ae mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p751 unite:euro
+p022-t267	1	2	154358214		action:p751-01 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p751 titre:t3 unite:euro
+p022-t267	1	3	48800000		action:p751-01 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p751 titre:t5 unite:euro
+p022-t267	1	4	203158214		action:p751-01 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p751 unite:euro
+p022-t267	2	2	83301893		action:p751-02 budget:budget-general etape:lfi exercice:2026 grandeur:ae mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p751 titre:t3 unite:euro
+p022-t267	2	3	15000000		action:p751-02 budget:budget-general etape:lfi exercice:2026 grandeur:ae mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p751 titre:t5 unite:euro
+p022-t267	2	4	98301893		action:p751-02 budget:budget-general etape:lfi exercice:2026 grandeur:ae mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p751 unite:euro
+p022-t267	3	2	42501893		action:p751-02 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p751 titre:t3 unite:euro
+p022-t267	3	3	15000000		action:p751-02 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p751 titre:t5 unite:euro
+p022-t267	3	4	57501893		action:p751-02 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p751 unite:euro
+p022-t267	4	2	3800000		action:p751-03 budget:budget-general etape:lfi exercice:2026 grandeur:ae mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p751 titre:t3 unite:euro
+p022-t267	4	3	0		action:p751-03 budget:budget-general etape:lfi exercice:2026 grandeur:ae mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p751 titre:t5 unite:euro
+p022-t267	4	4	3800000		action:p751-03 budget:budget-general etape:lfi exercice:2026 grandeur:ae mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p751 unite:euro
+p022-t267	5	2	3800000		action:p751-03 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p751 titre:t3 unite:euro
+p022-t267	5	3	0		action:p751-03 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p751 titre:t5 unite:euro
+p022-t267	5	4	3800000		action:p751-03 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p751 unite:euro
+p022-t267	6	2	24250000		action:p751-04 budget:budget-general etape:lfi exercice:2026 grandeur:ae mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p751 titre:t3 unite:euro
+p022-t267	6	3	13450000		action:p751-04 budget:budget-general etape:lfi exercice:2026 grandeur:ae mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p751 titre:t5 unite:euro
+p022-t267	6	4	37700000		action:p751-04 budget:budget-general etape:lfi exercice:2026 grandeur:ae mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p751 unite:euro
+p022-t267	7	2	25630000		action:p751-04 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p751 titre:t3 unite:euro
+p022-t267	7	3	13450000		action:p751-04 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p751 titre:t5 unite:euro
+p022-t267	7	4	39080000		action:p751-04 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p751 unite:euro
+p022-t267	8	2	269590107		budget:budget-general etape:lfi exercice:2026 grandeur:ae mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p751 titre:t3 unite:euro
+p022-t267	8	3	74750000		budget:budget-general etape:lfi exercice:2026 grandeur:ae mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p751 titre:t5 unite:euro
+p022-t267	8	4	344340107		budget:budget-general etape:lfi exercice:2026 grandeur:ae mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p751 unite:euro
+p022-t267	9	2	226290107		budget:budget-general etape:plf exercice:2027 grandeur:ae mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p751 titre:t3 unite:euro
+p022-t267	9	3	77250000		budget:budget-general etape:plf exercice:2027 grandeur:ae mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p751 titre:t5 unite:euro
+p022-t267	9	4	303540107		budget:budget-general etape:plf exercice:2027 grandeur:ae mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p751 unite:euro
+p022-t463	0	2	158238214		action:p751-01 budget:budget-general etape:lfi exercice:2026 grandeur:cp mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p751 titre:t3 unite:euro
+p022-t463	0	3	46300000		action:p751-01 budget:budget-general etape:lfi exercice:2026 grandeur:cp mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p751 titre:t5 unite:euro
+p022-t463	0	4	204538214		action:p751-01 budget:budget-general etape:lfi exercice:2026 grandeur:cp mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p751 unite:euro
+p022-t463	1	2	154358214		action:p751-01 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p751 titre:t3 unite:euro
+p022-t463	1	3	48800000		action:p751-01 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p751 titre:t5 unite:euro
+p022-t463	1	4	203158214		action:p751-01 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p751 unite:euro
+p022-t463	2	2	83301893		action:p751-02 budget:budget-general etape:lfi exercice:2026 grandeur:cp mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p751 titre:t3 unite:euro
+p022-t463	2	3	15000000		action:p751-02 budget:budget-general etape:lfi exercice:2026 grandeur:cp mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p751 titre:t5 unite:euro
+p022-t463	2	4	98301893		action:p751-02 budget:budget-general etape:lfi exercice:2026 grandeur:cp mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p751 unite:euro
+p022-t463	3	2	42501893		action:p751-02 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p751 titre:t3 unite:euro
+p022-t463	3	3	15000000		action:p751-02 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p751 titre:t5 unite:euro
+p022-t463	3	4	57501893		action:p751-02 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p751 unite:euro
+p022-t463	4	2	3800000		action:p751-03 budget:budget-general etape:lfi exercice:2026 grandeur:cp mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p751 titre:t3 unite:euro
+p022-t463	4	3	0		action:p751-03 budget:budget-general etape:lfi exercice:2026 grandeur:cp mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p751 titre:t5 unite:euro
+p022-t463	4	4	3800000		action:p751-03 budget:budget-general etape:lfi exercice:2026 grandeur:cp mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p751 unite:euro
+p022-t463	5	2	3800000		action:p751-03 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p751 titre:t3 unite:euro
+p022-t463	5	3	0		action:p751-03 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p751 titre:t5 unite:euro
+p022-t463	5	4	3800000		action:p751-03 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p751 unite:euro
+p022-t463	6	2	24250000		action:p751-04 budget:budget-general etape:lfi exercice:2026 grandeur:cp mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p751 titre:t3 unite:euro
+p022-t463	6	3	13450000		action:p751-04 budget:budget-general etape:lfi exercice:2026 grandeur:cp mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p751 titre:t5 unite:euro
+p022-t463	6	4	37700000		action:p751-04 budget:budget-general etape:lfi exercice:2026 grandeur:cp mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p751 unite:euro
+p022-t463	7	2	25630000		action:p751-04 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p751 titre:t3 unite:euro
+p022-t463	7	3	13450000		action:p751-04 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p751 titre:t5 unite:euro
+p022-t463	7	4	39080000		action:p751-04 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p751 unite:euro
+p022-t463	8	2	269590107		budget:budget-general etape:lfi exercice:2026 grandeur:cp mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p751 titre:t3 unite:euro
+p022-t463	8	3	74750000		budget:budget-general etape:lfi exercice:2026 grandeur:cp mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p751 titre:t5 unite:euro
+p022-t463	8	4	344340107		budget:budget-general etape:lfi exercice:2026 grandeur:cp mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p751 unite:euro
+p022-t463	9	2	226290107		budget:budget-general etape:plf exercice:2027 grandeur:cp mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p751 titre:t3 unite:euro
+p022-t463	9	3	77250000		budget:budget-general etape:plf exercice:2027 grandeur:cp mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p751 titre:t5 unite:euro
+p022-t463	9	4	303540107		budget:budget-general etape:plf exercice:2027 grandeur:cp mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p751 unite:euro
+p025-t254	0	1	0		action:p751-01 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p751 titre:t2 unite:euro
+p025-t254	0	2	203158214		action:p751-01 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p751 titre:hors-t2 unite:euro
+p025-t254	0	3	203158214		action:p751-01 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p751 unite:euro
+p025-t254	0	4	0		action:p751-01 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p751 titre:t2 unite:euro
+p025-t254	0	5	203158214		action:p751-01 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p751 titre:hors-t2 unite:euro
+p025-t254	0	6	203158214		action:p751-01 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p751 unite:euro
+p025-t254	1	1	0		action:p751-02 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p751 titre:t2 unite:euro
+p025-t254	1	2	57501893		action:p751-02 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p751 titre:hors-t2 unite:euro
+p025-t254	1	3	57501893		action:p751-02 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p751 unite:euro
+p025-t254	1	4	0		action:p751-02 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p751 titre:t2 unite:euro
+p025-t254	1	5	57501893		action:p751-02 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p751 titre:hors-t2 unite:euro
+p025-t254	1	6	57501893		action:p751-02 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p751 unite:euro
+p025-t254	2	1	0		action:p751-03 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p751 titre:t2 unite:euro
+p025-t254	2	2	3800000		action:p751-03 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p751 titre:hors-t2 unite:euro
+p025-t254	2	3	3800000		action:p751-03 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p751 unite:euro
+p025-t254	2	4	0		action:p751-03 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p751 titre:t2 unite:euro
+p025-t254	2	5	3800000		action:p751-03 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p751 titre:hors-t2 unite:euro
+p025-t254	2	6	3800000		action:p751-03 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p751 unite:euro
+p025-t254	3	1	0		action:p751-04 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p751 titre:t2 unite:euro
+p025-t254	3	2	39080000		action:p751-04 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p751 titre:hors-t2 unite:euro
+p025-t254	3	3	39080000		action:p751-04 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p751 unite:euro
+p025-t254	3	4	0		action:p751-04 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p751 titre:t2 unite:euro
+p025-t254	3	5	39080000		action:p751-04 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p751 titre:hors-t2 unite:euro
+p025-t254	3	6	39080000		action:p751-04 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p751 unite:euro
+p025-t254	4	1	0		budget:budget-general etape:plf exercice:2027 grandeur:ae mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p751 titre:t2 unite:euro
+p025-t254	4	2	303540107		budget:budget-general etape:plf exercice:2027 grandeur:ae mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p751 titre:hors-t2 unite:euro
+p025-t254	4	3	303540107		budget:budget-general etape:plf exercice:2027 grandeur:ae mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p751 unite:euro
+p025-t254	4	4	0		budget:budget-general etape:plf exercice:2027 grandeur:cp mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p751 titre:t2 unite:euro
+p025-t254	4	5	303540107		budget:budget-general etape:plf exercice:2027 grandeur:cp mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p751 titre:hors-t2 unite:euro
+p025-t254	4	6	303540107		budget:budget-general etape:plf exercice:2027 grandeur:cp mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p751 unite:euro
+p040-t267	0	2	25180665		action:p753-01 budget:budget-general etape:lfi exercice:2026 grandeur:ae mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p753 titre:t3 unite:euro
+p040-t267	0	3	1000000		action:p753-01 budget:budget-general etape:lfi exercice:2026 grandeur:ae mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p753 titre:t5 unite:euro
+p040-t267	0	4	26180665		action:p753-01 budget:budget-general etape:lfi exercice:2026 grandeur:ae mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p753 unite:euro
+p040-t267	1	2	25180665		action:p753-01 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p753 titre:t3 unite:euro
+p040-t267	1	3	1000000		action:p753-01 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p753 titre:t5 unite:euro
+p040-t267	1	4	26180665		action:p753-01 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p753 unite:euro
+p040-t267	2	2	25180665		budget:budget-general etape:lfi exercice:2026 grandeur:ae mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p753 titre:t3 unite:euro
+p040-t267	2	3	1000000		budget:budget-general etape:lfi exercice:2026 grandeur:ae mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p753 titre:t5 unite:euro
+p040-t267	2	4	26180665		budget:budget-general etape:lfi exercice:2026 grandeur:ae mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p753 unite:euro
+p040-t267	3	2	25180665		budget:budget-general etape:plf exercice:2027 grandeur:ae mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p753 titre:t3 unite:euro
+p040-t267	3	3	1000000		budget:budget-general etape:plf exercice:2027 grandeur:ae mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p753 titre:t5 unite:euro
+p040-t267	3	4	26180665		budget:budget-general etape:plf exercice:2027 grandeur:ae mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p753 unite:euro
+p040-t398	0	2	25180665		action:p753-01 budget:budget-general etape:lfi exercice:2026 grandeur:cp mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p753 titre:t3 unite:euro
+p040-t398	0	3	1000000		action:p753-01 budget:budget-general etape:lfi exercice:2026 grandeur:cp mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p753 titre:t5 unite:euro
+p040-t398	0	4	26180665		action:p753-01 budget:budget-general etape:lfi exercice:2026 grandeur:cp mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p753 unite:euro
+p040-t398	1	2	25180665		action:p753-01 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p753 titre:t3 unite:euro
+p040-t398	1	3	1000000		action:p753-01 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p753 titre:t5 unite:euro
+p040-t398	1	4	26180665		action:p753-01 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p753 unite:euro
+p040-t398	2	2	25180665		budget:budget-general etape:lfi exercice:2026 grandeur:cp mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p753 titre:t3 unite:euro
+p040-t398	2	3	1000000		budget:budget-general etape:lfi exercice:2026 grandeur:cp mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p753 titre:t5 unite:euro
+p040-t398	2	4	26180665		budget:budget-general etape:lfi exercice:2026 grandeur:cp mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p753 unite:euro
+p040-t398	3	2	25180665		budget:budget-general etape:plf exercice:2027 grandeur:cp mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p753 titre:t3 unite:euro
+p040-t398	3	3	1000000		budget:budget-general etape:plf exercice:2027 grandeur:cp mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p753 titre:t5 unite:euro
+p040-t398	3	4	26180665		budget:budget-general etape:plf exercice:2027 grandeur:cp mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p753 unite:euro
+p042-t254	0	1	0		action:p753-01 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p753 titre:t2 unite:euro
+p042-t254	0	2	26180665		action:p753-01 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p753 titre:hors-t2 unite:euro
+p042-t254	0	3	26180665		action:p753-01 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p753 unite:euro
+p042-t254	0	4	0		action:p753-01 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p753 titre:t2 unite:euro
+p042-t254	0	5	26180665		action:p753-01 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p753 titre:hors-t2 unite:euro
+p042-t254	0	6	26180665		action:p753-01 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p753 unite:euro
+p042-t254	1	1	0		budget:budget-general etape:plf exercice:2027 grandeur:ae mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p753 titre:t2 unite:euro
+p042-t254	1	2	26180665		budget:budget-general etape:plf exercice:2027 grandeur:ae mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p753 titre:hors-t2 unite:euro
+p042-t254	1	3	26180665		budget:budget-general etape:plf exercice:2027 grandeur:ae mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p753 unite:euro
+p042-t254	1	4	0		budget:budget-general etape:plf exercice:2027 grandeur:cp mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p753 titre:t2 unite:euro
+p042-t254	1	5	26180665		budget:budget-general etape:plf exercice:2027 grandeur:cp mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p753 titre:hors-t2 unite:euro
+p042-t254	1	6	26180665		budget:budget-general etape:plf exercice:2027 grandeur:cp mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p753 unite:euro
+p053-t267	0	2	806735047		action:p754-01 budget:budget-general etape:lfi exercice:2026 grandeur:ae mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p754 titre:t6 unite:euro
+p053-t267	1	2	836914974		action:p754-01 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p754 titre:t6 unite:euro
+p053-t267	2	2	806735047		budget:budget-general etape:lfi exercice:2026 grandeur:ae mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p754 titre:t6 unite:euro
+p053-t267	3	2	836914974		budget:budget-general etape:plf exercice:2027 grandeur:ae mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p754 titre:t6 unite:euro
+p053-t398	0	2	806735047		action:p754-01 budget:budget-general etape:lfi exercice:2026 grandeur:cp mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p754 titre:t6 unite:euro
+p053-t398	1	2	836914974		action:p754-01 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p754 titre:t6 unite:euro
+p053-t398	2	2	806735047		budget:budget-general etape:lfi exercice:2026 grandeur:cp mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p754 titre:t6 unite:euro
+p053-t398	3	2	836914974		budget:budget-general etape:plf exercice:2027 grandeur:cp mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p754 titre:t6 unite:euro
+p055-t254	0	1	0		action:p754-01 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p754 titre:t2 unite:euro
+p055-t254	0	2	836914974		action:p754-01 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p754 titre:hors-t2 unite:euro
+p055-t254	0	3	836914974		action:p754-01 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p754 unite:euro
+p055-t254	0	4	0		action:p754-01 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p754 titre:t2 unite:euro
+p055-t254	0	5	836914974		action:p754-01 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p754 titre:hors-t2 unite:euro
+p055-t254	0	6	836914974		action:p754-01 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p754 unite:euro
+p055-t254	1	1	0		budget:budget-general etape:plf exercice:2027 grandeur:ae mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p754 titre:t2 unite:euro
+p055-t254	1	2	836914974		budget:budget-general etape:plf exercice:2027 grandeur:ae mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p754 titre:hors-t2 unite:euro
+p055-t254	1	3	836914974		budget:budget-general etape:plf exercice:2027 grandeur:ae mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p754 unite:euro
+p055-t254	1	4	0		budget:budget-general etape:plf exercice:2027 grandeur:cp mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p754 titre:t2 unite:euro
+p055-t254	1	5	836914974		budget:budget-general etape:plf exercice:2027 grandeur:cp mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p754 titre:hors-t2 unite:euro
+p055-t254	1	6	836914974		budget:budget-general etape:plf exercice:2027 grandeur:cp mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p754 unite:euro
+p061-t267	0	2	751444288		action:p755-01 budget:budget-general etape:lfi exercice:2026 grandeur:ae mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p755 titre:t3 unite:euro
+p061-t267	1	2	778207619		action:p755-01 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p755 titre:t3 unite:euro
+p061-t267	2	2	751444288		budget:budget-general etape:lfi exercice:2026 grandeur:ae mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p755 titre:t3 unite:euro
+p061-t267	3	2	778207619		budget:budget-general etape:plf exercice:2027 grandeur:ae mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p755 titre:t3 unite:euro
+p061-t398	0	2	751444288		action:p755-01 budget:budget-general etape:lfi exercice:2026 grandeur:cp mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p755 titre:t3 unite:euro
+p061-t398	1	2	778207619		action:p755-01 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p755 titre:t3 unite:euro
+p061-t398	2	2	751444288		budget:budget-general etape:lfi exercice:2026 grandeur:cp mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p755 titre:t3 unite:euro
+p061-t398	3	2	778207619		budget:budget-general etape:plf exercice:2027 grandeur:cp mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p755 titre:t3 unite:euro
+p063-t254	0	1	0		action:p755-01 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p755 titre:t2 unite:euro
+p063-t254	0	2	778207619		action:p755-01 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p755 titre:hors-t2 unite:euro
+p063-t254	0	3	778207619		action:p755-01 budget:budget-general etape:plf exercice:2027 grandeur:ae mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p755 unite:euro
+p063-t254	0	4	0		action:p755-01 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p755 titre:t2 unite:euro
+p063-t254	0	5	778207619		action:p755-01 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p755 titre:hors-t2 unite:euro
+p063-t254	0	6	778207619		action:p755-01 budget:budget-general etape:plf exercice:2027 grandeur:cp mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p755 unite:euro
+p063-t254	1	1	0		budget:budget-general etape:plf exercice:2027 grandeur:ae mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p755 titre:t2 unite:euro
+p063-t254	1	2	778207619		budget:budget-general etape:plf exercice:2027 grandeur:ae mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p755 titre:hors-t2 unite:euro
+p063-t254	1	3	778207619		budget:budget-general etape:plf exercice:2027 grandeur:ae mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p755 unite:euro
+p063-t254	1	4	0		budget:budget-general etape:plf exercice:2027 grandeur:cp mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p755 titre:t2 unite:euro
+p063-t254	1	5	778207619		budget:budget-general etape:plf exercice:2027 grandeur:cp mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p755 titre:hors-t2 unite:euro
+p063-t254	1	6	778207619		budget:budget-general etape:plf exercice:2027 grandeur:cp mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p755 unite:euro
