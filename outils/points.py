@@ -425,8 +425,18 @@ def _regles(cle, code, voc):
     out = {}
     for r in voc.get(cle, {}).get("regles", ()):
         if re.fullmatch(r["motif"], str(code)):
-            out.update(r["implique"])
+            out.update(r.get("implique") or {})
     return out
+
+
+def _remplacer(tags, voc):
+    """Le dernier code à la place d'un code renuméroté (règles `remplace-par`)."""
+    for cle, code in tags.items():
+        for r in voc.get(cle, {}).get("regles", ()):
+            if "remplace-par" in r and re.fullmatch(r["motif"], str(code)):
+                tags[cle] = r["remplace-par"]
+                break
+    return tags
 
 
 def _reciproques(tags, voc):
@@ -528,7 +538,7 @@ def compiler(doc_id, tsv_texte, md_texte, vocs):
             erreurs.append(f"ligne {n} : bloc {p['tableau']} introuvable dans le Markdown")
             continue
 
-        tags = dict(p["tags"])
+        tags = _remplacer(dict(p["tags"]), vocs)
         if "ligne-recette" in tags:
             for k, v in _regles("ligne-recette", tags["ligne-recette"], vocs).items():
                 tags.setdefault(k, v)

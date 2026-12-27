@@ -47,6 +47,7 @@ valeurs:
   donne la `forme` de ses ids.
 - **Une `regle`** déduit des tags d'un code : `motif`, `implique`, `pourquoi`. Si elle est `reciproque`, elle vaut
   aussi dans l'autre sens : un point qui porte tous les tags que le code implique reçoit le code.
+  Avec `remplace-par`, elle remplace un code renuméroté par son dernier code : le `.tsv` garde le code imprimé.
 - **Les motifs** se lisent sur le libellé sans accents ni casse, ancrés au début (`^impot sur le revenu`).
 
 ## Les ids

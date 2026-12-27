@@ -1,7 +1,90 @@
 cle: depense-fiscale
-sens: une dépense fiscale, par son numéro dans le tome II des Voies et moyens
+sens: une dépense fiscale, par son dernier numéro dans le tome II des Voies et moyens
 absent: toutes les dépenses fiscales (un total), ou une valeur qui n'en est pas une
-# Le numéro imprimé sur la fiche (« 200302 »). Une fiche renumérotée change d'id : le lien entre ses numéros
-# reste à écrire. Les modalités de calcul de l'impôt, numérotées comme elles, ne sont pas des dépenses fiscales.
+# Le `.tsv` garde le numéro imprimé sur la fiche (« 200302 ») ; les règles ci-dessous le remplacent à la lecture par
+# son dernier numéro, pour qu'une dépense se suive d'une édition à l'autre. Les modalités de calcul de l'impôt,
+# numérotées comme elles, ne sont pas des dépenses fiscales.
 ouvert: true
 forme: \d{6}
+# Seulement les renumérotations à périmètre égal. Une fusion (140202 dans 140119 en 2011, 730229 dans 730230 en 2021)
+# ou une scission (800118, 800210, 800211 et 800229 en 2021) change ce que le numéro couvre : les numéros restent
+# distincts. Aucun ancien numéro ci-dessous n'a resservi après son remplacement.
+regles:
+- motif: '220202'
+  remplace-par: '210319'
+  pourquoi: "devient 210319 au PLF 2008 (même intitulé et même référence légale, l'ancien numéro disparaît quand le nouveau apparaît)"
+- motif: '300108'
+  remplace-par: '300209'
+  pourquoi: "devient 300209 au PLF 2008 (même intitulé et même référence légale, l'ancien numéro disparaît quand le nouveau apparaît)"
+- motif: '340101'
+  remplace-par: '420105'
+  pourquoi: "devient 420105 au PLF 2008 (même intitulé et même référence légale, l'ancien numéro disparaît quand le nouveau apparaît)"
+- motif: '340104'
+  remplace-par: '420106'
+  pourquoi: "devient 420106 au PLF 2008 (même intitulé et même référence légale, l'ancien numéro disparaît quand le nouveau apparaît)"
+- motif: '340105'
+  remplace-par: '420107'
+  pourquoi: "devient 420107 au PLF 2008 (même intitulé et même référence légale, l'ancien numéro disparaît quand le nouveau apparaît)"
+- motif: '420104'
+  remplace-par: '430101'
+  pourquoi: "devient 430101 au PLF 2008 (même intitulé et même référence légale, l'ancien numéro disparaît quand le nouveau apparaît)"
+- motif: '170401'
+  remplace-par: '250101'
+  pourquoi: "devient 250101 au PLF 2009 (tableau des renumérotations du tome II)"
+- motif: '320107'
+  remplace-par: '300211'
+  pourquoi: "devient 300211 au PLF 2009 (tableau des renumérotations du tome II)"
+- motif: '200308'
+  remplace-par: '220105'
+  pourquoi: "devient 220105 au PLF 2013 (tableau des renumérotations du tome II)"
+- motif: '220103'
+  remplace-par: '230605'
+  pourquoi: "devient 230605 au PLF 2013 (tableau des renumérotations du tome II)"
+- motif: '200309'
+  remplace-par: '230606'
+  pourquoi: "devient 230606 au PLF 2015 (tableau des renumérotations du tome II)"
+- motif: '230302'
+  remplace-par: '200401'
+  pourquoi: "devient 210204 au PLF 2017 (même mesure ; le tableau du tome II imprime par erreur 220104), puis 200401 au PLF 2020"
+- motif: '210204'
+  remplace-par: '200401'
+  pourquoi: "devient 200401 au PLF 2020 (tableau des renumérotations du tome II (une image))"
+- motif: '210205'
+  remplace-par: '200402'
+  pourquoi: "devient 200402 au PLF 2020 (tableau des renumérotations du tome II (une image))"
+- motif: '200404'
+  remplace-par: '230105'
+  pourquoi: "devient 230105 au PLF 2021 (tableau des renumérotations du tome II)"
+- motif: '200405'
+  remplace-par: '230106'
+  pourquoi: "devient 230106 au PLF 2021 (tableau des renumérotations du tome II)"
+- motif: '700102'
+  remplace-par: '720207'
+  pourquoi: "devient 720207 au PLF 2021 (tableau des renumérotations du tome II)"
+- motif: '730225'
+  remplace-par: '710109'
+  pourquoi: "devient 710109 au PLF 2021 (tableau des renumérotations du tome II)"
+- motif: '730307'
+  remplace-par: '710110'
+  pourquoi: "devient 710110 au PLF 2021 (tableau des renumérotations du tome II)"
+- motif: '800103'
+  remplace-par: '800220'
+  pourquoi: "devient 800220 au PLF 2021 (tableau des renumérotations du tome II)"
+- motif: '800114'
+  remplace-par: '840101'
+  pourquoi: "devient 840101 au PLF 2021 (tableau des renumérotations du tome II)"
+- motif: '800219'
+  remplace-par: '830203'
+  pourquoi: "devient 830203 au PLF 2021 (tableau des renumérotations du tome II)"
+- motif: '800302'
+  remplace-par: '800228'
+  pourquoi: "devient 800228 au PLF 2021 (tableau des renumérotations du tome II)"
+- motif: '800403'
+  remplace-par: '800221'
+  pourquoi: "devient 800221 au PLF 2021 (tableau des renumérotations du tome II)"
+- motif: '800404'
+  remplace-par: '800222'
+  pourquoi: "devient 800222 au PLF 2021 (tableau des renumérotations du tome II)"
+- motif: '800405'
+  remplace-par: '800229'
+  pourquoi: "devient 800229 au PLF 2021 (tableau des renumérotations du tome II)"
