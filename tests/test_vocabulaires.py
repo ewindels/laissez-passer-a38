@@ -66,5 +66,20 @@ class TestVocabulaires(unittest.TestCase):
         self.assertIn("n'a pas cette valeur", " | ".join(erreurs["reference.yaml"]))
 
 
+    def test_code_remplace(self):
+        def cle(*regles):
+            return {"cle": "fiche", "sens": "un numéro", "ouvert": True, "forme": r"\d{6}",
+                    "regles": [{"pourquoi": "renumérotée", **r} for r in regles]}
+
+        juste = {"motif": "230302", "remplace-par": "200401"}
+        self.assertEqual(lire(cle(juste))[1], {})
+        for regles, attendu in (
+            ([{"motif": "230302", "remplace-par": "2004"}], "forme"),
+            ([juste, {"motif": "200401", "remplace-par": "210204"}], "lui-même remplacé"),
+            ([{"motif": "230302"}], "remplace-par"),
+        ):
+            self.assertIn(attendu, str(lire(cle(*regles))[1]))
+
+
 if __name__ == "__main__":
     unittest.main()

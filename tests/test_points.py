@@ -76,6 +76,18 @@ class TestPoints(unittest.TestCase):
         self.assertEqual(pts[1]["valeur"], 1200.0)
         self.assertEqual(pts[1]["brut"], "1 200")
 
+    def test_depense_fiscale_renumerotee(self):
+        """Le `.tsv` garde le numéro imprimé ; le point compilé porte le dernier, et le même id que lui."""
+        def compiler(numero):
+            tsv = points.ENTETE + f"\np001-t001\t0\t1\t1000\t\tdepense-fiscale:{numero} exercice:2025 unite:euro\n"
+            pts, es = points.compiler("plf-2026-pap-test", tsv, MD, points.charger_vocabulaires())
+            self.assertEqual(es, [])
+            return pts[0]
+
+        ancien, nouveau = compiler("230302"), compiler("200401")
+        self.assertEqual(ancien["sens"]["depense-fiscale"], "200401")
+        self.assertEqual(ancien["id"], nouveau["id"])
+
     def test_refus_forme(self):
         self.assertIn("en-tête", self.verifier_tmp("mauvais\n"))
         self.assertIn("6 colonnes", self.verifier_tmp(points.ENTETE + "\np001-t001\t0\t1\n"))

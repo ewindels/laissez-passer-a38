@@ -16,6 +16,9 @@
 - **Seulement les tags directs.** Les tags déduits du vocabulaire (`implique`, `regles`, `reciproque`), le
   partage entre `sens` et `rattachement`, l'`id` et la tolérance d'arrondi ne s'écrivent pas dans le `.tsv` :
   ils se recalculent à la lecture à partir de `referentiels/vocabulaires/` et du Markdown.
+- **Le code imprimé, puis le dernier code.** Le `.tsv` porte le numéro de la fiche ; à la lecture, une règle
+  `remplace-par` du vocabulaire le remplace par son dernier numéro (dépenses fiscales renumérotées). On cherche donc
+  une dépense fiscale par son numéro actuel.
 - **Factorisation par tableau, colonne et rangée.** Dans un tableau, les tags partagés par tout le tableau,
   par une colonne ou par une rangée s'écrivent une seule fois avec `*` ; les cellules n'ajoutent que leurs
   tags propres.

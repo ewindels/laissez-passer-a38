@@ -14,7 +14,7 @@ DOSSIER = "referentiels/vocabulaires"
 ID = re.compile(r"[a-z0-9]+(-[a-z0-9]+)*")
 CHAMPS_CLE = {"cle", "sens", "absent", "valeurs", "ouvert", "forme", "regles", "rattachement-avec"}
 CHAMPS_VALEUR = {"nom", "motifs", "implique"}
-CHAMPS_REGLE = {"motif", "implique", "pourquoi", "reciproque"}
+CHAMPS_REGLE = {"motif", "implique", "pourquoi", "reciproque", "remplace-par"}
 
 
 def lire(textes):
@@ -80,10 +80,24 @@ def forme(nom, v):
             not isinstance(r, dict)
             or not regex_valide(r.get("motif"))
             or not r.get("pourquoi")
+            or not (r.get("implique") or r.get("remplace-par"))
         ):
-            es.append("une règle a un `motif` valide, un `implique` et un `pourquoi`")
+            es.append("une règle a un `motif` valide, un `implique` ou un `remplace-par`, et un `pourquoi`")
         elif set(r) - CHAMPS_REGLE:
             es.append(f"règle {r['motif']} : champ inconnu : {', '.join(sorted(set(r) - CHAMPS_REGLE))}")
+        elif "remplace-par" in r:
+            es += remplacement(r["motif"], str(r["remplace-par"]), v)
+    return es
+
+
+def remplacement(motif, nouveau, v):
+    """Un code remplacé l'est en une fois, par un code de la forme attendue qui n'est pas lui-même remplacé."""
+    es = []
+    if not v.get("ouvert") or not re.fullmatch(str(v.get("forme") or ""), nouveau):
+        es.append(f"règle {motif} : `remplace-par` {nouveau} n'a pas la forme d'un code de la clé")
+    if any("remplace-par" in x and regex_valide(x.get("motif")) and re.fullmatch(x["motif"], nouveau)
+           for x in v["regles"] if isinstance(x, dict)):
+        es.append(f"règle {motif} : {nouveau} est lui-même remplacé ; donne le dernier code")
     return es
 
 
