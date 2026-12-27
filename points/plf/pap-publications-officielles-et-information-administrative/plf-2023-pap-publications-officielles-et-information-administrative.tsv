@@ -1,5 +1,5 @@
 tableau	rangee	colonne	valeur	facteur	tags
-p019-t250	*	*			budget:budget-general mission:publications-officielles-et-information-administrative unite:euro
+p019-t250	*	*			budget:budgets-annexes mission:publications-officielles-et-information-administrative unite:euro
 p019-t250	*	2			grandeur:ae
 p019-t250	*	5			grandeur:cp
 p019-t250	0	*			etape:lfi exercice:2022 maquette:2023 programme:p623
@@ -50,7 +50,7 @@ p019-t250	14	2	155379722
 p019-t250	14	5	149350771		
 p019-t250	15	2	152668748		
 p019-t250	15	5	152596351		
-p029-t263	*	*			budget:budget-general grandeur:ae mission:publications-officielles-et-information-administrative programme:p623 unite:euro
+p029-t263	*	*			budget:budgets-annexes grandeur:ae mission:publications-officielles-et-information-administrative programme:p623 unite:euro
 p029-t263	*	2			titre:t3
 p029-t263	*	3			titre:t5
 p029-t263	0	*			action:p623-01 etape:lfi exercice:2022 maquette:2023
@@ -77,7 +77,7 @@ p029-t263	4	4	51112240
 p029-t263	5	2	34271386		
 p029-t263	5	3	11602331		
 p029-t263	5	4	45873717		
-p029-t419	*	*			budget:budget-general grandeur:cp mission:publications-officielles-et-information-administrative programme:p623 unite:euro
+p029-t419	*	*			budget:budgets-annexes grandeur:cp mission:publications-officielles-et-information-administrative programme:p623 unite:euro
 p029-t419	*	2			titre:t3
 p029-t419	*	3			titre:t5
 p029-t419	0	*			action:p623-01 etape:lfi exercice:2022 maquette:2023
@@ -104,7 +104,7 @@ p029-t419	4	4	44942104
 p029-t419	5	2	33641356		
 p029-t419	5	3	13249964		
 p029-t419	5	4	46891320		
-p031-t258	*	*			budget:budget-general etape:plf exercice:2023 mission:publications-officielles-et-information-administrative programme:p623 unite:euro
+p031-t258	*	*			budget:budgets-annexes etape:plf exercice:2023 mission:publications-officielles-et-information-administrative programme:p623 unite:euro
 p031-t258	*	1			grandeur:ae titre:t2
 p031-t258	*	2			grandeur:ae titre:hors-t2
 p031-t258	*	3			grandeur:ae
@@ -131,7 +131,7 @@ p031-t258	2	3	45873717
 p031-t258	2	4	0		
 p031-t258	2	5	46891320		
 p031-t258	2	6	46891320		
-p050-t263	*	*			budget:budget-general grandeur:ae mission:publications-officielles-et-information-administrative programme:p624 unite:euro
+p050-t263	*	*			budget:budgets-annexes grandeur:ae mission:publications-officielles-et-information-administrative programme:p624 unite:euro
 p050-t263	*	2			titre:t2
 p050-t263	*	3			titre:t3
 p050-t263	*	4			titre:t5
@@ -175,7 +175,7 @@ p050-t263	7	2	65315475
 p050-t263	7	3	38192556		
 p050-t263	7	4	3287000		
 p050-t263	7	5	106795031		
-p050-t441	*	*			budget:budget-general grandeur:cp mission:publications-officielles-et-information-administrative programme:p624 unite:euro
+p050-t441	*	*			budget:budgets-annexes grandeur:cp mission:publications-officielles-et-information-administrative programme:p624 unite:euro
 p050-t441	*	2			titre:t2
 p050-t441	*	3			titre:t3
 p050-t441	*	4			titre:t5
@@ -219,7 +219,7 @@ p050-t441	7	2	65315475
 p050-t441	7	3	38192556		
 p050-t441	7	4	2197000		
 p050-t441	7	5	105705031		
-p052-t258	*	*			budget:budget-general etape:plf exercice:2023 mission:publications-officielles-et-information-administrative programme:p624 unite:euro
+p052-t258	*	*			budget:budgets-annexes etape:plf exercice:2023 mission:publications-officielles-et-information-administrative programme:p624 unite:euro
 p052-t258	*	1			grandeur:ae titre:t2
 p052-t258	*	2			grandeur:ae titre:hors-t2
 p052-t258	*	3			grandeur:ae

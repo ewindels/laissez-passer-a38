@@ -1,5 +1,5 @@
 tableau	rangee	colonne	valeur	facteur	tags
-p013-t239	*	*			budget:budget-general mission:avances-aux-collectivites-territoriales unite:euro
+p013-t239	*	*			budget:comptes-speciaux mission:avances-aux-collectivites-territoriales unite:euro
 p013-t239	*	2			grandeur:ae
 p013-t239	*	5			grandeur:cp
 p013-t239	0	*			etape:lfi exercice:2024 maquette:2025 programme:p832
@@ -50,17 +50,17 @@ p013-t239	14	2	132900352566
 p013-t239	14	5	132900352566		
 p013-t239	15	2	134093586081		
 p013-t239	15	5	134093586081		
-p017-t266	*	*			budget:budget-general grandeur:ae mission:avances-aux-collectivites-territoriales programme:p832 titre:t7 unite:euro
+p017-t266	*	*			budget:comptes-speciaux grandeur:ae mission:avances-aux-collectivites-territoriales programme:p832 titre:t7 unite:euro
 p017-t266	0	2	6000000		action:p832-01 etape:lfi exercice:2024 maquette:2025
 p017-t266	1	2	6000000		action:p832-01 etape:plf exercice:2025
 p017-t266	2	2	6000000		etape:lfi exercice:2024 maquette:2025
 p017-t266	3	2	6000000		etape:plf exercice:2025
-p017-t398	*	*			budget:budget-general grandeur:cp mission:avances-aux-collectivites-territoriales programme:p832 titre:t7 unite:euro
+p017-t398	*	*			budget:comptes-speciaux grandeur:cp mission:avances-aux-collectivites-territoriales programme:p832 titre:t7 unite:euro
 p017-t398	0	2	6000000		action:p832-01 etape:lfi exercice:2024 maquette:2025
 p017-t398	1	2	6000000		action:p832-01 etape:plf exercice:2025
 p017-t398	2	2	6000000		etape:lfi exercice:2024 maquette:2025
 p017-t398	3	2	6000000		etape:plf exercice:2025
-p019-t254	*	*			budget:budget-general etape:plf exercice:2025 mission:avances-aux-collectivites-territoriales programme:p832 unite:euro
+p019-t254	*	*			budget:comptes-speciaux etape:plf exercice:2025 mission:avances-aux-collectivites-territoriales programme:p832 unite:euro
 p019-t254	*	1			grandeur:ae titre:t2
 p019-t254	*	2			grandeur:ae titre:hors-t2
 p019-t254	*	3			grandeur:ae
@@ -101,7 +101,7 @@ p019-t254	4	3	6000000
 p019-t254	4	4	0		
 p019-t254	4	5	6000000		
 p019-t254	4	6	6000000		
-p028-t266	*	*			budget:budget-general grandeur:ae mission:avances-aux-collectivites-territoriales programme:p833 titre:t7 unite:euro
+p028-t266	*	*			budget:comptes-speciaux grandeur:ae mission:avances-aux-collectivites-territoriales programme:p833 titre:t7 unite:euro
 p028-t266	0	2	125627068784		action:p833-01 etape:lfi exercice:2024 maquette:2025
 p028-t266	1	2	126692420243		action:p833-01 etape:plf exercice:2025
 p028-t266	2	2	5083438104		action:p833-02 etape:lfi exercice:2024 maquette:2025
@@ -112,7 +112,7 @@ p028-t266	6	2	1103332227		action:p833-04 etape:lfi exercice:2024 maquette:2025
 p028-t266	7	2	1113666148		action:p833-04 etape:plf exercice:2025
 p028-t266	8	2	132894352566		etape:lfi exercice:2024 maquette:2025
 p028-t266	9	2	134087586081		etape:plf exercice:2025
-p028-t471	*	*			budget:budget-general grandeur:cp mission:avances-aux-collectivites-territoriales programme:p833 titre:t7 unite:euro
+p028-t471	*	*			budget:comptes-speciaux grandeur:cp mission:avances-aux-collectivites-territoriales programme:p833 titre:t7 unite:euro
 p028-t471	0	2	125627068784		action:p833-01 etape:lfi exercice:2024 maquette:2025
 p028-t471	1	2	126692420243		action:p833-01 etape:plf exercice:2025
 p028-t471	2	2	5083438104		action:p833-02 etape:lfi exercice:2024 maquette:2025
@@ -123,7 +123,7 @@ p028-t471	6	2	1103332227		action:p833-04 etape:lfi exercice:2024 maquette:2025
 p028-t471	7	2	1113666148		action:p833-04 etape:plf exercice:2025
 p028-t471	8	2	132894352566		etape:lfi exercice:2024 maquette:2025
 p028-t471	9	2	134087586081		etape:plf exercice:2025
-p030-t254	*	*			budget:budget-general etape:plf exercice:2025 mission:avances-aux-collectivites-territoriales programme:p833 unite:euro
+p030-t254	*	*			budget:comptes-speciaux etape:plf exercice:2025 mission:avances-aux-collectivites-territoriales programme:p833 unite:euro
 p030-t254	*	1			grandeur:ae titre:t2
 p030-t254	*	2			grandeur:ae titre:hors-t2
 p030-t254	*	3			grandeur:ae
@@ -164,7 +164,7 @@ p030-t254	4	3	134087586081
 p030-t254	4	4	0		
 p030-t254	4	5	134087586081		
 p030-t254	4	6	134087586081		
-p040-t254	*	*			budget:budget-general etape:plf exercice:2025 mission:avances-aux-collectivites-territoriales programme:p834 unite:euro
+p040-t254	*	*			budget:comptes-speciaux etape:plf exercice:2025 mission:avances-aux-collectivites-territoriales programme:p834 unite:euro
 p040-t254	*	1			grandeur:ae titre:t2
 p040-t254	*	2			grandeur:ae titre:hors-t2
 p040-t254	*	3			grandeur:ae

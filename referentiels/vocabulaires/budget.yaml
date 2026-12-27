@@ -6,5 +6,12 @@ valeurs:
     nom: Budget général
     implique:
       administration: etat
-  # Pour ne pas bloquer : budgets-annexes, comptes-speciaux (le budget annexe ou le compte précis
-  # se lit par sa mission).
+  # Le budget annexe ou le compte précis se lit par sa mission.
+  budgets-annexes:
+    nom: Budgets annexes
+    implique:
+      administration: etat
+  comptes-speciaux:
+    nom: Comptes spéciaux
+    implique:
+      administration: etat

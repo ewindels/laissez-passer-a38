@@ -1,5 +1,5 @@
 tableau	rangee	colonne	valeur	facteur	tags
-p013-t243	*	*			budget:budget-general mission:controle-de-la-circulation-et-du-stationnement-routiers unite:euro
+p013-t243	*	*			budget:comptes-speciaux mission:controle-de-la-circulation-et-du-stationnement-routiers unite:euro
 p013-t243	*	1			etape:lfi exercice:2018 grandeur:ae maquette:2019
 p013-t243	*	2			etape:plf exercice:2019 grandeur:ae
 p013-t243	*	4			etape:lfi exercice:2018 grandeur:cp maquette:2019
@@ -59,7 +59,7 @@ p013-t243	12	1	486570013
 p013-t243	12	2	452435730		
 p013-t243	12	4	486570013		
 p013-t243	12	5	452435730		
-p023-t255	*	*			budget:budget-general etape:plf exercice:2019 grandeur:ae mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p751 unite:euro
+p023-t255	*	*			budget:comptes-speciaux etape:plf exercice:2019 grandeur:ae mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p751 unite:euro
 p023-t255	*	1			titre:t3
 p023-t255	*	2			titre:t5
 p023-t255	*	3			titre:t6
@@ -85,7 +85,7 @@ p023-t255	4	2	81920000
 p023-t255	4	3	250000		
 p023-t255	4	4	15000000		
 p023-t255	4	5	339950000		
-p023-t420	*	*			budget:budget-general etape:plf exercice:2019 grandeur:cp mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p751 unite:euro
+p023-t420	*	*			budget:comptes-speciaux etape:plf exercice:2019 grandeur:cp mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p751 unite:euro
 p023-t420	*	1			titre:t3
 p023-t420	*	2			titre:t5
 p023-t420	*	3			titre:t6
@@ -111,7 +111,7 @@ p023-t420	4	2	81920000
 p023-t420	4	3	250000		
 p023-t420	4	4	15000000		
 p023-t420	4	5	339950000		
-p024-t255	*	*			budget:budget-general etape:lfi exercice:2018 grandeur:ae maquette:2019 mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p751 unite:euro
+p024-t255	*	*			budget:comptes-speciaux etape:lfi exercice:2018 grandeur:ae maquette:2019 mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p751 unite:euro
 p024-t255	*	1			titre:t3
 p024-t255	*	2			titre:t5
 p024-t255	*	3			titre:t7
@@ -134,7 +134,7 @@ p024-t255	4	1	219950100
 p024-t255	4	2	72883120		
 p024-t255	4	3	15000000		
 p024-t255	4	4	307833220		
-p024-t421	*	*			budget:budget-general etape:lfi exercice:2018 grandeur:cp maquette:2019 mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p751 unite:euro
+p024-t421	*	*			budget:comptes-speciaux etape:lfi exercice:2018 grandeur:cp maquette:2019 mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p751 unite:euro
 p024-t421	*	1			titre:t3
 p024-t421	*	2			titre:t5
 p024-t421	*	3			titre:t7
@@ -157,7 +157,7 @@ p024-t421	4	1	219950100
 p024-t421	4	2	72883120		
 p024-t421	4	3	15000000		
 p024-t421	4	4	307833220		
-p026-t224	*	*			budget:budget-general etape:plf exercice:2019 mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p751 unite:euro
+p026-t224	*	*			budget:comptes-speciaux etape:plf exercice:2019 mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p751 unite:euro
 p026-t224	*	2			grandeur:ae titre:hors-t2
 p026-t224	*	3			grandeur:ae
 p026-t224	*	5			grandeur:cp titre:hors-t2
@@ -186,7 +186,7 @@ p026-t224	4	2	339950000
 p026-t224	4	3	339950000		
 p026-t224	4	5	339950000		
 p026-t224	4	6	339950000		
-p041-t255	*	*			budget:budget-general etape:plf exercice:2019 grandeur:ae mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p753 unite:euro
+p041-t255	*	*			budget:comptes-speciaux etape:plf exercice:2019 grandeur:ae mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p753 unite:euro
 p041-t255	*	1			titre:t3
 p041-t255	*	2			titre:t7
 p041-t255	0	*			action:p753-01
@@ -196,7 +196,7 @@ p041-t255	0	3	26200000
 p041-t255	1	1	25200000		
 p041-t255	1	2	1000000		
 p041-t255	1	3	26200000		
-p041-t390	*	*			budget:budget-general etape:plf exercice:2019 grandeur:cp mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p753 unite:euro
+p041-t390	*	*			budget:comptes-speciaux etape:plf exercice:2019 grandeur:cp mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p753 unite:euro
 p041-t390	*	1			titre:t3
 p041-t390	*	2			titre:t7
 p041-t390	0	*			action:p753-01
@@ -206,7 +206,7 @@ p041-t390	0	3	26200000
 p041-t390	1	1	25200000		
 p041-t390	1	2	1000000		
 p041-t390	1	3	26200000		
-p042-t255	*	*			budget:budget-general etape:lfi exercice:2018 grandeur:ae maquette:2019 mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p753 unite:euro
+p042-t255	*	*			budget:comptes-speciaux etape:lfi exercice:2018 grandeur:ae maquette:2019 mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p753 unite:euro
 p042-t255	*	1			titre:t3
 p042-t255	*	2			titre:t7
 p042-t255	0	*			action:p753-01
@@ -216,7 +216,7 @@ p042-t255	0	3	26200000
 p042-t255	1	1	25200000		
 p042-t255	1	2	1000000		
 p042-t255	1	3	26200000		
-p042-t390	*	*			budget:budget-general etape:lfi exercice:2018 grandeur:cp maquette:2019 mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p753 unite:euro
+p042-t390	*	*			budget:comptes-speciaux etape:lfi exercice:2018 grandeur:cp maquette:2019 mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p753 unite:euro
 p042-t390	*	1			titre:t3
 p042-t390	*	2			titre:t7
 p042-t390	0	*			action:p753-01
@@ -226,7 +226,7 @@ p042-t390	0	3	26200000
 p042-t390	1	1	25200000		
 p042-t390	1	2	1000000		
 p042-t390	1	3	26200000		
-p044-t224	*	*			budget:budget-general etape:plf exercice:2019 mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p753 unite:euro
+p044-t224	*	*			budget:comptes-speciaux etape:plf exercice:2019 mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p753 unite:euro
 p044-t224	*	2			grandeur:ae titre:hors-t2
 p044-t224	*	3			grandeur:ae
 p044-t224	*	5			grandeur:cp titre:hors-t2
@@ -240,19 +240,19 @@ p044-t224	1	2	26200000
 p044-t224	1	3	26200000		
 p044-t224	1	5	26200000		
 p044-t224	1	6	26200000		
-p053-t260	*	*			budget:budget-general etape:plf exercice:2019 grandeur:ae mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p754 titre:t6 unite:euro
+p053-t260	*	*			budget:comptes-speciaux etape:plf exercice:2019 grandeur:ae mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p754 titre:t6 unite:euro
 p053-t260	0	1	478065823		action:p754-01
 p053-t260	1	1	478065823		
-p053-t404	*	*			budget:budget-general etape:plf exercice:2019 grandeur:cp mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p754 titre:t6 unite:euro
+p053-t404	*	*			budget:comptes-speciaux etape:plf exercice:2019 grandeur:cp mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p754 titre:t6 unite:euro
 p053-t404	0	1	478065823		action:p754-01
 p053-t404	1	1	478065823		
-p054-t259	*	*			budget:budget-general etape:lfi exercice:2018 grandeur:ae maquette:2019 mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p754 titre:t6 unite:euro
+p054-t259	*	*			budget:comptes-speciaux etape:lfi exercice:2018 grandeur:ae maquette:2019 mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p754 titre:t6 unite:euro
 p054-t259	0	1	516557675		action:p754-01
 p054-t259	1	1	516557675		
-p054-t403	*	*			budget:budget-general etape:lfi exercice:2018 grandeur:cp maquette:2019 mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p754 titre:t6 unite:euro
+p054-t403	*	*			budget:comptes-speciaux etape:lfi exercice:2018 grandeur:cp maquette:2019 mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p754 titre:t6 unite:euro
 p054-t403	0	1	516557675		action:p754-01
 p054-t403	1	1	516557675		
-p056-t224	*	*			budget:budget-general etape:plf exercice:2019 mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p754 unite:euro
+p056-t224	*	*			budget:comptes-speciaux etape:plf exercice:2019 mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p754 unite:euro
 p056-t224	*	2			grandeur:ae titre:hors-t2
 p056-t224	*	3			grandeur:ae
 p056-t224	*	5			grandeur:cp titre:hors-t2
@@ -266,19 +266,19 @@ p056-t224	1	2	478065823
 p056-t224	1	3	478065823		
 p056-t224	1	5	478065823		
 p056-t224	1	6	478065823		
-p061-t260	*	*			budget:budget-general etape:plf exercice:2019 grandeur:ae mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p755 titre:t3 unite:euro
+p061-t260	*	*			budget:comptes-speciaux etape:plf exercice:2019 grandeur:ae mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p755 titre:t3 unite:euro
 p061-t260	0	1	452435730		action:p755-01
 p061-t260	1	1	452435730		
-p061-t379	*	*			budget:budget-general etape:plf exercice:2019 grandeur:cp mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p755 titre:t3 unite:euro
+p061-t379	*	*			budget:comptes-speciaux etape:plf exercice:2019 grandeur:cp mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p755 titre:t3 unite:euro
 p061-t379	0	1	452435730		action:p755-01
 p061-t379	1	1	452435730		
-p062-t259	*	*			budget:budget-general etape:lfi exercice:2018 grandeur:ae maquette:2019 mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p755 titre:t3 unite:euro
+p062-t259	*	*			budget:comptes-speciaux etape:lfi exercice:2018 grandeur:ae maquette:2019 mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p755 titre:t3 unite:euro
 p062-t259	0	1	486570013		action:p755-01
 p062-t259	1	1	486570013		
-p062-t379	*	*			budget:budget-general etape:lfi exercice:2018 grandeur:cp maquette:2019 mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p755 titre:t3 unite:euro
+p062-t379	*	*			budget:comptes-speciaux etape:lfi exercice:2018 grandeur:cp maquette:2019 mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p755 titre:t3 unite:euro
 p062-t379	0	1	486570013		action:p755-01
 p062-t379	1	1	486570013		
-p064-t224	*	*			budget:budget-general etape:plf exercice:2019 mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p755 unite:euro
+p064-t224	*	*			budget:comptes-speciaux etape:plf exercice:2019 mission:controle-de-la-circulation-et-du-stationnement-routiers programme:p755 unite:euro
 p064-t224	*	2			grandeur:ae titre:hors-t2
 p064-t224	*	3			grandeur:ae
 p064-t224	*	5			grandeur:cp titre:hors-t2

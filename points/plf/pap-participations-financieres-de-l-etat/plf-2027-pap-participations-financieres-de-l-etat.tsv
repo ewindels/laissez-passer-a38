@@ -1,5 +1,5 @@
 tableau	rangee	colonne	valeur	facteur	tags
-p039-t267	*	*			budget:budget-general grandeur:ae mission:participations-financieres-de-l-etat programme:p731 titre:t7 unite:euro
+p039-t267	*	*			budget:comptes-speciaux grandeur:ae mission:participations-financieres-de-l-etat programme:p731 titre:t7 unite:euro
 p039-t267	0	2	4127952655		action:p731-01 etape:lfi exercice:2026 maquette:2027
 p039-t267	1	2	1214048530		action:p731-01 etape:plf exercice:2027
 p039-t267	2	2	510000000		action:p731-03 etape:lfi exercice:2026 maquette:2027
@@ -12,7 +12,7 @@ p039-t267	8	2	40000		action:p731-06 etape:lfi exercice:2026 maquette:2027
 p039-t267	9	2	0		action:p731-06 etape:plf exercice:2027
 p039-t267	10	2	5383692655		etape:lfi exercice:2026 maquette:2027
 p039-t267	11	2	2916948530		etape:plf exercice:2027
-p039-t485	*	*			budget:budget-general grandeur:cp mission:participations-financieres-de-l-etat programme:p731 titre:t7 unite:euro
+p039-t485	*	*			budget:comptes-speciaux grandeur:cp mission:participations-financieres-de-l-etat programme:p731 titre:t7 unite:euro
 p039-t485	0	2	4127952655		action:p731-01 etape:lfi exercice:2026 maquette:2027
 p039-t485	1	2	1214048530		action:p731-01 etape:plf exercice:2027
 p039-t485	2	2	510000000		action:p731-03 etape:lfi exercice:2026 maquette:2027
@@ -25,7 +25,7 @@ p039-t485	8	2	40000		action:p731-06 etape:lfi exercice:2026 maquette:2027
 p039-t485	9	2	0		action:p731-06 etape:plf exercice:2027
 p039-t485	10	2	5383692655		etape:lfi exercice:2026 maquette:2027
 p039-t485	11	2	2916948530		etape:plf exercice:2027
-p041-t254	*	*			budget:budget-general etape:plf exercice:2027 mission:participations-financieres-de-l-etat programme:p731 unite:euro
+p041-t254	*	*			budget:comptes-speciaux etape:plf exercice:2027 mission:participations-financieres-de-l-etat programme:p731 unite:euro
 p041-t254	*	1			grandeur:ae titre:t2
 p041-t254	*	2			grandeur:ae titre:hors-t2
 p041-t254	*	3			grandeur:ae
@@ -73,17 +73,17 @@ p041-t254	5	3	2916948530
 p041-t254	5	4	0		
 p041-t254	5	5	2916948530		
 p041-t254	5	6	2916948530		
-p061-t267	*	*			budget:budget-general grandeur:ae mission:participations-financieres-de-l-etat programme:p732 titre:t7 unite:euro
+p061-t267	*	*			budget:comptes-speciaux grandeur:ae mission:participations-financieres-de-l-etat programme:p732 titre:t7 unite:euro
 p061-t267	0	2	0		action:p732-01 etape:lfi exercice:2026 maquette:2027
 p061-t267	1	2	95813812		action:p732-01 etape:plf exercice:2027
 p061-t267	2	2	0		etape:lfi exercice:2026 maquette:2027
 p061-t267	3	2	95813812		etape:plf exercice:2027
-p061-t398	*	*			budget:budget-general grandeur:cp mission:participations-financieres-de-l-etat programme:p732 titre:t7 unite:euro
+p061-t398	*	*			budget:comptes-speciaux grandeur:cp mission:participations-financieres-de-l-etat programme:p732 titre:t7 unite:euro
 p061-t398	0	2	0		action:p732-01 etape:lfi exercice:2026 maquette:2027
 p061-t398	1	2	95813812		action:p732-01 etape:plf exercice:2027
 p061-t398	2	2	0		etape:lfi exercice:2026 maquette:2027
 p061-t398	3	2	95813812		etape:plf exercice:2027
-p063-t254	*	*			budget:budget-general etape:plf exercice:2027 mission:participations-financieres-de-l-etat programme:p732 unite:euro
+p063-t254	*	*			budget:comptes-speciaux etape:plf exercice:2027 mission:participations-financieres-de-l-etat programme:p732 unite:euro
 p063-t254	*	1			grandeur:ae titre:t2
 p063-t254	*	2			grandeur:ae titre:hors-t2
 p063-t254	*	3			grandeur:ae

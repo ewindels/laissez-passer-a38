@@ -1,5 +1,5 @@
 tableau	rangee	colonne	valeur	facteur	tags
-p014-t250	*	*			budget:budget-general mission:prets-et-avances-a-des-particuliers-ou-a-des-organismes-prives unite:euro
+p014-t250	*	*			budget:comptes-speciaux mission:prets-et-avances-a-des-particuliers-ou-a-des-organismes-prives unite:euro
 p014-t250	*	2			grandeur:ae
 p014-t250	*	5			grandeur:cp
 p014-t250	0	*			etape:lfi exercice:2023 maquette:2024 programme:p861
@@ -48,17 +48,17 @@ p014-t250	16	2	275050000
 p014-t250	16	5	494450000		
 p014-t250	17	2	375050000		
 p014-t250	17	5	453250000		
-p019-t265	*	*			budget:budget-general grandeur:ae mission:prets-et-avances-a-des-particuliers-ou-a-des-organismes-prives programme:p861 titre:t7 unite:euro
+p019-t265	*	*			budget:comptes-speciaux grandeur:ae mission:prets-et-avances-a-des-particuliers-ou-a-des-organismes-prives programme:p861 titre:t7 unite:euro
 p019-t265	0	2	50000		action:p861-04 etape:lfi exercice:2023 maquette:2024
 p019-t265	1	2	50000		action:p861-04 etape:plf exercice:2024
 p019-t265	2	2	50000		etape:lfi exercice:2023 maquette:2024
 p019-t265	3	2	50000		etape:plf exercice:2024
-p019-t401	*	*			budget:budget-general grandeur:cp mission:prets-et-avances-a-des-particuliers-ou-a-des-organismes-prives programme:p861 titre:t7 unite:euro
+p019-t401	*	*			budget:comptes-speciaux grandeur:cp mission:prets-et-avances-a-des-particuliers-ou-a-des-organismes-prives programme:p861 titre:t7 unite:euro
 p019-t401	0	2	50000		action:p861-04 etape:lfi exercice:2023 maquette:2024
 p019-t401	1	2	50000		action:p861-04 etape:plf exercice:2024
 p019-t401	2	2	50000		etape:lfi exercice:2023 maquette:2024
 p019-t401	3	2	50000		etape:plf exercice:2024
-p021-t261	*	*			budget:budget-general etape:plf exercice:2024 mission:prets-et-avances-a-des-particuliers-ou-a-des-organismes-prives programme:p861 unite:euro
+p021-t261	*	*			budget:comptes-speciaux etape:plf exercice:2024 mission:prets-et-avances-a-des-particuliers-ou-a-des-organismes-prives programme:p861 unite:euro
 p021-t261	*	1			grandeur:ae titre:t2
 p021-t261	*	2			grandeur:ae titre:hors-t2
 p021-t261	*	3			grandeur:ae
@@ -78,17 +78,17 @@ p021-t261	1	3	50000
 p021-t261	1	4	0		
 p021-t261	1	5	50000		
 p021-t261	1	6	50000		
-p030-t265	*	*			budget:budget-general grandeur:ae mission:prets-et-avances-a-des-particuliers-ou-a-des-organismes-prives programme:p862 titre:t7 unite:euro
+p030-t265	*	*			budget:comptes-speciaux grandeur:ae mission:prets-et-avances-a-des-particuliers-ou-a-des-organismes-prives programme:p862 titre:t7 unite:euro
 p030-t265	0	2	75000000		action:p862-01 etape:lfi exercice:2023 maquette:2024
 p030-t265	1	2	75000000		action:p862-01 etape:plf exercice:2024
 p030-t265	2	2	75000000		etape:lfi exercice:2023 maquette:2024
 p030-t265	3	2	75000000		etape:plf exercice:2024
-p030-t401	*	*			budget:budget-general grandeur:cp mission:prets-et-avances-a-des-particuliers-ou-a-des-organismes-prives programme:p862 titre:t7 unite:euro
+p030-t401	*	*			budget:comptes-speciaux grandeur:cp mission:prets-et-avances-a-des-particuliers-ou-a-des-organismes-prives programme:p862 titre:t7 unite:euro
 p030-t401	0	2	75000000		action:p862-01 etape:lfi exercice:2023 maquette:2024
 p030-t401	1	2	75000000		action:p862-01 etape:plf exercice:2024
 p030-t401	2	2	75000000		etape:lfi exercice:2023 maquette:2024
 p030-t401	3	2	75000000		etape:plf exercice:2024
-p032-t261	*	*			budget:budget-general etape:plf exercice:2024 mission:prets-et-avances-a-des-particuliers-ou-a-des-organismes-prives programme:p862 unite:euro
+p032-t261	*	*			budget:comptes-speciaux etape:plf exercice:2024 mission:prets-et-avances-a-des-particuliers-ou-a-des-organismes-prives programme:p862 unite:euro
 p032-t261	*	1			grandeur:ae titre:t2
 p032-t261	*	2			grandeur:ae titre:hors-t2
 p032-t261	*	3			grandeur:ae
@@ -108,7 +108,7 @@ p032-t261	1	3	75000000
 p032-t261	1	4	0		
 p032-t261	1	5	75000000		
 p032-t261	1	6	75000000		
-p038-t261	*	*			budget:budget-general etape:plf exercice:2024 mission:prets-et-avances-a-des-particuliers-ou-a-des-organismes-prives programme:p878 unite:euro
+p038-t261	*	*			budget:comptes-speciaux etape:plf exercice:2024 mission:prets-et-avances-a-des-particuliers-ou-a-des-organismes-prives programme:p878 unite:euro
 p038-t261	*	1			grandeur:ae titre:t2
 p038-t261	*	2			grandeur:ae titre:hors-t2
 p038-t261	*	3			grandeur:ae
@@ -128,17 +128,17 @@ p038-t261	1	3	0
 p038-t261	1	4	0		
 p038-t261	1	5	0		
 p038-t261	1	6	0		
-p043-t265	*	*			budget:budget-general grandeur:ae mission:prets-et-avances-a-des-particuliers-ou-a-des-organismes-prives programme:p876 titre:t7 unite:euro
+p043-t265	*	*			budget:comptes-speciaux grandeur:ae mission:prets-et-avances-a-des-particuliers-ou-a-des-organismes-prives programme:p876 titre:t7 unite:euro
 p043-t265	0	2	0		action:p876-01 etape:lfi exercice:2023 maquette:2024
 p043-t265	1	2	0		action:p876-01 etape:plf exercice:2024
 p043-t265	2	2	0		etape:lfi exercice:2023 maquette:2024
 p043-t265	3	2	0		etape:plf exercice:2024
-p043-t401	*	*			budget:budget-general grandeur:cp mission:prets-et-avances-a-des-particuliers-ou-a-des-organismes-prives programme:p876 titre:t7 unite:euro
+p043-t401	*	*			budget:comptes-speciaux grandeur:cp mission:prets-et-avances-a-des-particuliers-ou-a-des-organismes-prives programme:p876 titre:t7 unite:euro
 p043-t401	0	2	31000000		action:p876-01 etape:lfi exercice:2023 maquette:2024
 p043-t401	1	2	11000000		action:p876-01 etape:plf exercice:2024
 p043-t401	2	2	31000000		etape:lfi exercice:2023 maquette:2024
 p043-t401	3	2	11000000		etape:plf exercice:2024
-p045-t261	*	*			budget:budget-general etape:plf exercice:2024 mission:prets-et-avances-a-des-particuliers-ou-a-des-organismes-prives programme:p876 unite:euro
+p045-t261	*	*			budget:comptes-speciaux etape:plf exercice:2024 mission:prets-et-avances-a-des-particuliers-ou-a-des-organismes-prives programme:p876 unite:euro
 p045-t261	*	1			grandeur:ae titre:t2
 p045-t261	*	2			grandeur:ae titre:hors-t2
 p045-t261	*	3			grandeur:ae
@@ -158,15 +158,15 @@ p045-t261	1	3	0
 p045-t261	1	4	0		
 p045-t261	1	5	11000000		
 p045-t261	1	6	11000000		
-p052-t265	*	*			budget:budget-general grandeur:ae mission:prets-et-avances-a-des-particuliers-ou-a-des-organismes-prives programme:p869 titre:t7 unite:euro
+p052-t265	*	*			budget:comptes-speciaux grandeur:ae mission:prets-et-avances-a-des-particuliers-ou-a-des-organismes-prives programme:p869 titre:t7 unite:euro
 p052-t265	0	2	200000000		action:p869-01 etape:plf exercice:2024
 p052-t265	2	2	200000000		etape:lfi exercice:2023 maquette:2024
 p052-t265	3	2	300000000		etape:plf exercice:2024
-p052-t401	*	*			budget:budget-general grandeur:cp mission:prets-et-avances-a-des-particuliers-ou-a-des-organismes-prives programme:p869 titre:t7 unite:euro
+p052-t401	*	*			budget:comptes-speciaux grandeur:cp mission:prets-et-avances-a-des-particuliers-ou-a-des-organismes-prives programme:p869 titre:t7 unite:euro
 p052-t401	0	2	388400000		action:p869-01 etape:plf exercice:2024
 p052-t401	2	2	388400000		etape:lfi exercice:2023 maquette:2024
 p052-t401	3	2	367200000		etape:plf exercice:2024
-p054-t261	*	*			budget:budget-general etape:plf exercice:2024 mission:prets-et-avances-a-des-particuliers-ou-a-des-organismes-prives programme:p869 unite:euro
+p054-t261	*	*			budget:comptes-speciaux etape:plf exercice:2024 mission:prets-et-avances-a-des-particuliers-ou-a-des-organismes-prives programme:p869 unite:euro
 p054-t261	*	1			grandeur:ae titre:t2
 p054-t261	*	2			grandeur:ae titre:hors-t2
 p054-t261	*	3			grandeur:ae
@@ -186,7 +186,7 @@ p054-t261	1	3	300000000
 p054-t261	1	4	0		
 p054-t261	1	5	367200000		
 p054-t261	1	6	367200000		
-p068-t261	*	*			budget:budget-general etape:plf exercice:2024 mission:prets-et-avances-a-des-particuliers-ou-a-des-organismes-prives programme:p877 unite:euro
+p068-t261	*	*			budget:comptes-speciaux etape:plf exercice:2024 mission:prets-et-avances-a-des-particuliers-ou-a-des-organismes-prives programme:p877 unite:euro
 p068-t261	*	1			grandeur:ae titre:t2
 p068-t261	*	2			grandeur:ae titre:hors-t2
 p068-t261	*	3			grandeur:ae

@@ -1,5 +1,5 @@
 tableau	rangee	colonne	valeur	facteur	tags
-p014-t249	*	*			budget:budget-general mission:participations-financieres-de-l-etat unite:euro
+p014-t249	*	*			budget:comptes-speciaux mission:participations-financieres-de-l-etat unite:euro
 p014-t249	*	1			etape:lfi exercice:2020 grandeur:ae maquette:2021
 p014-t249	*	2			etape:plf exercice:2021 grandeur:ae
 p014-t249	*	4			etape:lfi exercice:2020 grandeur:cp maquette:2021
@@ -48,12 +48,12 @@ p014-t249	8	1	12180000000
 p014-t249	8	2	13325200000		
 p014-t249	8	4	12180000000		
 p014-t249	8	5	13325200000		
-p015-t249	*	*			budget:budget-general mission:participations-financieres-de-l-etat unite:euro
+p015-t249	*	*			budget:comptes-speciaux mission:participations-financieres-de-l-etat unite:euro
 p015-t249	5	1	12180000000		etape:lfi exercice:2020 grandeur:ae maquette:2021
 p015-t249	5	2	13325200000		etape:plf exercice:2021 grandeur:ae
 p015-t249	5	4	12180000000		etape:lfi exercice:2020 grandeur:cp maquette:2021
 p015-t249	5	5	13325200000		etape:plf exercice:2021 grandeur:cp
-p027-t262	*	*			budget:budget-general etape:plf exercice:2021 grandeur:ae mission:participations-financieres-de-l-etat programme:p731 unite:euro
+p027-t262	*	*			budget:comptes-speciaux etape:plf exercice:2021 grandeur:ae mission:participations-financieres-de-l-etat programme:p731 unite:euro
 p027-t262	*	1			titre:t3
 p027-t262	*	2			titre:t7
 p027-t262	0	*			action:p731-01
@@ -79,7 +79,7 @@ p027-t262	4	3	0
 p027-t262	5	1	0		
 p027-t262	5	2	13225200000		
 p027-t262	5	3	13225200000		
-p027-t449	*	*			budget:budget-general etape:plf exercice:2021 grandeur:cp mission:participations-financieres-de-l-etat programme:p731 unite:euro
+p027-t449	*	*			budget:comptes-speciaux etape:plf exercice:2021 grandeur:cp mission:participations-financieres-de-l-etat programme:p731 unite:euro
 p027-t449	*	1			titre:t3
 p027-t449	*	2			titre:t7
 p027-t449	0	*			action:p731-01
@@ -105,7 +105,7 @@ p027-t449	4	3	0
 p027-t449	5	1	0		
 p027-t449	5	2	13225200000		
 p027-t449	5	3	13225200000		
-p028-t263	*	*			budget:budget-general etape:lfi exercice:2020 grandeur:ae maquette:2021 mission:participations-financieres-de-l-etat programme:p731 unite:euro
+p028-t263	*	*			budget:comptes-speciaux etape:lfi exercice:2020 grandeur:ae maquette:2021 mission:participations-financieres-de-l-etat programme:p731 unite:euro
 p028-t263	*	1			titre:t3
 p028-t263	*	2			titre:t7
 p028-t263	0	*			action:p731-01
@@ -123,7 +123,7 @@ p028-t263	2	3	200000000
 p028-t263	3	1	200000000		
 p028-t263	3	2	9980000000		
 p028-t263	3	3	10180000000		
-p028-t423	*	*			budget:budget-general etape:lfi exercice:2020 grandeur:cp maquette:2021 mission:participations-financieres-de-l-etat programme:p731 unite:euro
+p028-t423	*	*			budget:comptes-speciaux etape:lfi exercice:2020 grandeur:cp maquette:2021 mission:participations-financieres-de-l-etat programme:p731 unite:euro
 p028-t423	*	1			titre:t3
 p028-t423	*	2			titre:t7
 p028-t423	0	*			action:p731-01
@@ -141,7 +141,7 @@ p028-t423	2	3	200000000
 p028-t423	3	1	200000000		
 p028-t423	3	2	9980000000		
 p028-t423	3	3	10180000000		
-p030-t286	*	*			budget:budget-general etape:plf exercice:2021 mission:participations-financieres-de-l-etat programme:p731 unite:euro
+p030-t286	*	*			budget:comptes-speciaux etape:plf exercice:2021 mission:participations-financieres-de-l-etat programme:p731 unite:euro
 p030-t286	*	1			grandeur:ae titre:t2
 p030-t286	*	2			grandeur:ae titre:hors-t2
 p030-t286	*	3			grandeur:ae
@@ -189,19 +189,19 @@ p030-t286	5	3	13225200000
 p030-t286	5	4	0		
 p030-t286	5	5	13225200000		
 p030-t286	5	6	13225200000		
-p043-t262	*	*			budget:budget-general etape:plf exercice:2021 grandeur:ae mission:participations-financieres-de-l-etat programme:p732 titre:t7 unite:euro
+p043-t262	*	*			budget:comptes-speciaux etape:plf exercice:2021 grandeur:ae mission:participations-financieres-de-l-etat programme:p732 titre:t7 unite:euro
 p043-t262	0	1	100000000		action:p732-01
 p043-t262	1	1	100000000		
-p043-t379	*	*			budget:budget-general etape:plf exercice:2021 grandeur:cp mission:participations-financieres-de-l-etat programme:p732 titre:t7 unite:euro
+p043-t379	*	*			budget:comptes-speciaux etape:plf exercice:2021 grandeur:cp mission:participations-financieres-de-l-etat programme:p732 titre:t7 unite:euro
 p043-t379	0	1	100000000		action:p732-01
 p043-t379	1	1	100000000		
-p044-t263	*	*			budget:budget-general etape:lfi exercice:2020 grandeur:ae maquette:2021 mission:participations-financieres-de-l-etat programme:p732 titre:t7 unite:euro
+p044-t263	*	*			budget:comptes-speciaux etape:lfi exercice:2020 grandeur:ae maquette:2021 mission:participations-financieres-de-l-etat programme:p732 titre:t7 unite:euro
 p044-t263	0	1	2000000000		action:p732-01
 p044-t263	1	1	2000000000		
-p044-t380	*	*			budget:budget-general etape:lfi exercice:2020 grandeur:cp maquette:2021 mission:participations-financieres-de-l-etat programme:p732 titre:t7 unite:euro
+p044-t380	*	*			budget:comptes-speciaux etape:lfi exercice:2020 grandeur:cp maquette:2021 mission:participations-financieres-de-l-etat programme:p732 titre:t7 unite:euro
 p044-t380	0	1	2000000000		action:p732-01
 p044-t380	1	1	2000000000		
-p046-t286	*	*			budget:budget-general etape:plf exercice:2021 mission:participations-financieres-de-l-etat programme:p732 unite:euro
+p046-t286	*	*			budget:comptes-speciaux etape:plf exercice:2021 mission:participations-financieres-de-l-etat programme:p732 unite:euro
 p046-t286	*	1			grandeur:ae titre:t2
 p046-t286	*	2			grandeur:ae titre:hors-t2
 p046-t286	*	3			grandeur:ae

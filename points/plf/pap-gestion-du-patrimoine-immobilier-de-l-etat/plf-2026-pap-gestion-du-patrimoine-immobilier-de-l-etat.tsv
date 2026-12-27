@@ -1,5 +1,5 @@
 tableau	rangee	colonne	valeur	facteur	tags
-p014-t225	*	*			budget:budget-general mission:gestion-du-patrimoine-immobilier-de-l-etat unite:euro
+p014-t225	*	*			budget:comptes-speciaux mission:gestion-du-patrimoine-immobilier-de-l-etat unite:euro
 p014-t225	*	2			grandeur:ae
 p014-t225	*	5			grandeur:cp
 p014-t225	0	*			etape:lfi exercice:2025 maquette:2026 programme:p723
@@ -38,7 +38,7 @@ p014-t225	10	2	299700000
 p014-t225	10	5	299700000		
 p014-t225	11	2	210000000		
 p014-t225	11	5	321500000		
-p021-t238	*	*			budget:budget-general etape:plf exercice:2026 mission:gestion-du-patrimoine-immobilier-de-l-etat programme:p721 unite:euro
+p021-t238	*	*			budget:comptes-speciaux etape:plf exercice:2026 mission:gestion-du-patrimoine-immobilier-de-l-etat programme:p721 unite:euro
 p021-t238	*	1			grandeur:ae titre:t2
 p021-t238	*	2			grandeur:ae titre:hors-t2
 p021-t238	*	3			grandeur:ae
@@ -58,7 +58,7 @@ p021-t238	1	3	0
 p021-t238	1	4	0		
 p021-t238	1	5	0		
 p021-t238	1	6	0		
-p030-t251	*	*			budget:budget-general grandeur:ae mission:gestion-du-patrimoine-immobilier-de-l-etat programme:p723 unite:euro
+p030-t251	*	*			budget:comptes-speciaux grandeur:ae mission:gestion-du-patrimoine-immobilier-de-l-etat programme:p723 unite:euro
 p030-t251	*	2			titre:t3
 p030-t251	*	3			titre:t5
 p030-t251	0	*			action:p723-11 etape:lfi exercice:2025 maquette:2026
@@ -101,7 +101,7 @@ p030-t251	8	4	299700000
 p030-t251	9	2	99000000		
 p030-t251	9	3	111000000		
 p030-t251	9	4	210000000		
-p030-t436	*	*			budget:budget-general grandeur:cp mission:gestion-du-patrimoine-immobilier-de-l-etat programme:p723 unite:euro
+p030-t436	*	*			budget:comptes-speciaux grandeur:cp mission:gestion-du-patrimoine-immobilier-de-l-etat programme:p723 unite:euro
 p030-t436	*	2			titre:t3
 p030-t436	*	3			titre:t5
 p030-t436	0	*			action:p723-11 etape:lfi exercice:2025 maquette:2026
@@ -144,7 +144,7 @@ p030-t436	8	4	299700000
 p030-t436	9	2	118000000		
 p030-t436	9	3	203500000		
 p030-t436	9	4	321500000		
-p032-t225	*	*			budget:budget-general etape:plf exercice:2026 mission:gestion-du-patrimoine-immobilier-de-l-etat programme:p723 unite:euro
+p032-t225	*	*			budget:comptes-speciaux etape:plf exercice:2026 mission:gestion-du-patrimoine-immobilier-de-l-etat programme:p723 unite:euro
 p032-t225	*	1			grandeur:ae titre:t2
 p032-t225	*	2			grandeur:ae titre:hors-t2
 p032-t225	*	3			grandeur:ae
